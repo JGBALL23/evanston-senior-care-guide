@@ -860,19 +860,19 @@
    "note": "17 Dec 2026 (cse_014eaiSdSHx3sWUe2zRDcw1N): queued at the end of a session; the IDPH Facility Lookup (llcs.dph.illinois.gov, a script-driven app) must be re-read with a real browser (Playwright) that day before the answer names which records show an Alzheimer's Special Care Program. Fits the 17 Dec live-page allowance (2 used: #379, #380)."
   },
   {
-   "id": "ACQ-1272",
-   "task": "Verify the corrections to parent-serious-mental-illness-care-illinois (commit 13ef716 on claude/guide-serious-mental-illness-care-illinois)",
+   "id": "ACQ-1273",
+   "task": "Verify the corrections to parent-serious-mental-illness-care-illinois (commit 8e682d7 on claude/guide-serious-mental-illness-care-illinois)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:parent-serious-mental-illness-care-illinois:13ef716",
+   "key": "verify:parent-serious-mental-illness-care-illinois:8e682d7",
    "priority": 1,
-   "evidence": "commit 13ef716 (ACQ-1201, per the reader check of 028cf59)",
+   "evidence": "commit 8e682d7 (ACQ-1201, per the reader check of 13ef716)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-17T12:51Z"
+   "found_utc": "2026-12-17T12:53Z"
   }
  ],
  "completed": [
@@ -33374,6 +33374,28 @@
    },
    "done_utc": "2026-12-17T12:51Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1272",
+   "task": "Verify the corrections to parent-serious-mental-illness-care-illinois (commit 13ef716 on claude/guide-serious-mental-illness-care-illinois)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-serious-mental-illness-care-illinois:13ef716",
+   "priority": 1,
+   "evidence": "commit 13ef716 (ACQ-1201, per the reader check of 028cf59)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T12:51Z",
+   "result": "Reader check (fresh agent) of 13ef716: the private-pay fix holds; reopened: the next sentence this screen now pointed at a private-pay move-in screen, while the notice ties the NF LOC/DON requirement to the conversion screen. Fixed in the next commit (the conversion screen).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/parent-serious-mental-illness-care-illinois.md"
+   },
+   "done_utc": "2026-12-17T12:52Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -33384,7 +33406,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside 6-22 Chicago window); resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1271 done 2026-12-17T12:51Z: Reader check (fresh agent) of 028cf59: 4 of 5 changed sentences same scope; reopened: the private-pay sentence (screened only if they later switch to Medicaid)…",
+ "last_verified_action": "ACQ-1272 done 2026-12-17T12:52Z: Reader check (fresh agent) of 13ef716: the private-pay fix holds; reopened: the next sentence this screen now pointed at a private-pay move-in screen, while th…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -34423,16 +34445,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdSHx3sWUe2zRDcw1N",
-   "utc": "2026-12-17T12:51Z",
+   "utc": "2026-12-17T12:53Z",
    "since_utc": "2026-12-17T12:11Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 2071,
+    "tasks": 2173,
     "planning": 274,
     "projects": 62
    },
-   "mark_utc": "2026-12-17T12:51:07Z",
-   "productive_min": 20,
+   "mark_utc": "2026-12-17T12:52:49Z",
+   "productive_min": 22,
    "deliverables": [
     "verdict:illinois-medicaid-look-back-period",
     "verification:ops/reviews/live/illinois-care-facility-complaint.md",
@@ -34442,11 +34464,12 @@
     "project:PJ06 search",
     "review_packet:ops/reviews/parent-serious-mental-illness-care-illinois.md",
     "verification:ops/reviews/parent-serious-mental-illness-care-illinois.md",
+    "verification:ops/reviews/parent-serious-mental-illness-care-illinois.md",
     "verification:ops/reviews/parent-serious-mental-illness-care-illinois.md"
    ],
    "current": {
-    "what": "ACQ-1272",
-    "since_utc": "2026-12-17T12:51Z"
+    "what": "ACQ-1273",
+    "since_utc": "2026-12-17T12:53Z"
    }
   },
   "monitor": {
