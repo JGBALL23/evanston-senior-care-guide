@@ -16922,6 +16922,14 @@ GUIDES = [
                    "Highlands at Westminster Place, Mather Evanston (The), Three Crowns "
                    "Park and Trulee Evanston. They are listed below in alphabetical "
                    "order with the same facts from the state&rsquo;s record for each. "
+                   "Memory care is not a separate license: three of these records, "
+                   "Mather Evanston (The), Three Crowns Park and Trulee Evanston, show "
+                   "an Alzheimer&rsquo;s Special Care Program, as the lookup still did "
+                   "on 17 December 2026. For what that means and how families pay, see "
+                   '<a href="/guides/illinois-memory-care-assisted-living/">memory care '
+                   "in Illinois assisted living</a> and "
+                   '<a href="/guides/pay-for-memory-care-illinois/">how families pay '
+                   "for memory care in Illinois</a>. "
                    "This page does not rank, rate or recommend any of them, and the "
                    "lookup itself is always the current record."),
         "sources": srcs("idph_al_div", "idph_llcs_lookup", "idph_alz_plan", "hfs_slf"),
