@@ -878,6 +878,25 @@
    "found_utc": "2026-12-17T00:07Z",
    "not_before_utc": "2026-12-18T01:00Z",
    "note": "17 Dec 2026: topic qualifies under DEMAND.md evidence (questions families asked in public on a family-caregiver forum and a legal Q&A site, read 17 Dec 2026: parent must move to assisted living or a nursing home mid-lease) but DEMAND.md ## Open already lists three topics, so the annex allows none; building it here is not possible honestly: ilga.gov (735 ILCS 5/9-213.1) did not connect and the Evanston RLTO text (cityofevanston.org, municode) returned 403 from this environment, and a legal page needs both read. Recheck when DEMAND Open has room or the sources can be read; then add the line or build as a review PR against main."
+  },
+  {
+   "id": "ACQ-1241",
+   "task": "Build the guide as a review pull request against main (cites ilga.gov): 'My parent has heart failure: can an Illinois assisted living take them, or is it a nursing home?' Modelled on parkinsons-assisted-living-or-nursing-home-illinois: what 210 ILCS 9/75 and 77 Ill. Adm. Code 295.2000 bar (they name care needs, not diagnoses: 5 or more skilled nursing visits a week, total assistance with 2+ ADLs, IV therapy, stage 3-4 pressure ulcers, the terms for licensed professionals) and what that means for daily weights, fluid limits, diuretics and home oxygen; Medicare after a heart-failure hospital stay (home health: part-time skilled nursing and homebound; Part B cardiac rehab lists 'stable chronic heart failure'; SNF 3-day inpatient rule, 2026 costs); can they live alone; tour questions; links to who-to-call, home-care-or-assisted-living and medicare-durable-medical-equipment-coverage (oxygen). Read every statute and rule sentence at ilga.gov yourself before writing it.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:heart-failure-assisted-living-or-nursing-home-illinois",
+   "evidence": "Search autocomplete, search engine, 17 Dec 2026: 'congestive heart failure assisted living', 'can someone with heart failure live alone', 'should someone with heart failure live alone', 'can someone with congestive heart failure live alone', 'how long can an elderly person live with heart failure'. Sources read 17 Dec 2026 (sub-agent): medicare.gov home-health-services, cardiac-rehabilitation-programs ('Stable chronic heart failure'), skilled-nursing-facility-snf-care; 210 ILCS 9/75 and 77 IAC 295.2000 via FindLaw and Cornell (ilga.gov gave 403 to the sub-agent: must be re-read at ilga before writing). Competitor gap: no Illinois-specific page found; only a Cleveland provider page and a Brookdale blog. No guide on main (112 guides) or drafts mentions heart failure.",
+   "expected_tour_acquisition_value": "Heart failure is a common reason a parent's move is discussed after a hospital stay; a first-screen answer to 'assisted living or nursing home' meets families at the decision stage and links to the tour checklist and who-to-call; feeds Q1-2 decision-stage questions",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review PR against main with the guide built by build-guides.py, all site suites passing, every statute sentence quoted from ilga.gov and checked by quotecheck, plus the review and verify tasks queued under the review annex; or a recorded verdict that the sources do not support the page.",
+   "score": 3.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-17T00:22Z"
   }
  ],
  "completed": [
@@ -33623,9 +33642,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScXLHQECSs7PFWYwZi",
-   "utc": "2026-12-17T00:19Z",
+   "utc": "2026-12-17T00:22Z",
    "since_utc": "2026-12-17T00:19Z",
-   "stock_ready_start": 187
+   "stock_ready_start": 187,
+   "productive_min": 4,
+   "time_s": {
+    "discovery: nothing found": 179,
+    "discovery": 52
+   },
+   "mark_utc": "2026-12-17T00:22:51Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
@@ -43153,6 +43178,36 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-17T00:22Z",
+     "run": "cse_014eaiScXLHQECSs7PFWYwZi",
+     "key": "channels-skokie-immigrant-community-senior-orgs",
+     "avenue": "channels",
+     "lane": null,
+     "candidates": 6,
+     "added": 0,
+     "result": "Sources read 17 Dec 2026 (sub-agent): Hanul Family Alliance (formerly Korean American Senior Center) ACT page and homepage; Indo-American Center homepage and /partners/ (funders only); Chinese Mutual Aid Association Golden Age Club and /work-with-us; CJE Holocaust Community Services (Russian-speaking support group); J…"
+    },
+    {
+     "utc": "2026-12-17T00:22Z",
+     "run": "cse_014eaiScXLHQECSs7PFWYwZi",
+     "key": "search-heart-failure-assisted-living-illinois",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Sources read 17 Dec 2026: search autocomplete ('congestive heart failure assisted living', 'can/should someone with heart failure live alone'); medicare.gov home health, cardiac rehab (lists stable chronic heart failure), SNF pages; 210 ILCS 9/75 and 77 IAC 295.2000 via FindLaw/Cornell (ilga 403 to the sub-agent); com…"
+    },
+    {
+     "utc": "2026-12-17T00:21Z",
+     "run": "cse_014eaiScXLHQECSs7PFWYwZi",
+     "key": "needs-medical-alert-device-coverage-illinois",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Sources read 17 Dec 2026 (by a sub-agent): ilaging.illinois.gov/programs/ehrs.html (EHRS 'Free to eligible older adults', must qualify for CCP, request via Senior HelpLine or CCU); medicare.gov coverage search 'medical alert systems' (no covered item, only 'talk to your doctor'); hfs.illinois.gov Persons who are Elder…"
+    },
+    {
      "utc": "2026-12-17T00:18Z",
      "run": "cse_014eaiSe6uezrPrKCA8uK2bv",
      "key": "needs-parent-moves-out-cook-county-senior-exemption-deferral",
@@ -44698,39 +44753,6 @@
      "added": 0,
      "result": "Tried 4 Dec 2026: theknot.com Evanston reception-venues listing answered 403 to a plain request; opening it in a headless browser was refused by this session's permission check (not retried, no other route sought). Nothing read, nothing applied. Watch: unreadable source; reopens if a session can read a venue listing a…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T17:03Z",
-     "run": "cse_014eaiSeNTo7mbYE4rABvdnf",
-     "key": "frontier-f863",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Tried 4 Dec 2026: web search for Sierra's own text; oreilly.com Badass chapter-04 answered 403 (subscriber wall); stc.org notebook interview now a 'Coming Soon' maintenance page. No primary Sierra text readable this session; a search-result summary is not the source (LEARN.md), so nothing applied to the referrer plann…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T17:02Z",
-     "run": "cse_014eaiSeNTo7mbYE4rABvdnf",
-     "key": "frontier-f865",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 3,
-     "added": 0,
-     "result": "Read 4 Dec 2026: skokielibrary.info home, /services/ and /community-resources with the Older Adults filter (curl): three local service providers with offices (Center of Concern, Meals on Wheels NEI, Skokie Park District), no online guides, no suggest-a-resource route; web search found only past Skokie library programs…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T17:01Z",
-     "run": "cse_014eaiSeNTo7mbYE4rABvdnf",
-     "key": "frontier-f862",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: web search for 2027 senior resource or housing fairs (Evanston, Skokie, Wilmette, Glenview, Northbrook, New Trier) and the City of Evanston Aging Well Series page (curl): only the 2027 Aging Well Expo, Fri 7 May 2027, Levy Senior Center, vendor interest form, 'updates once details are finalized in ear…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
