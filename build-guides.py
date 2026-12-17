@@ -550,6 +550,8 @@ SRC = {
                 'https://hfs.illinois.gov/medicalproviders/pace/zipsearch.html'),
     "mpace": ('Medicare.gov — PACE (Program of All-Inclusive Care for the Elderly)',
              'https://www.medicare.gov/health-drug-plans/health-plans/your-coverage-options/other-medicare-health-plans/PACE'),
+    "mcardiac": ('Medicare.gov — Cardiac rehabilitation programs',
+                 'https://www.medicare.gov/coverage/cardiac-rehabilitation-programs'),
     "mhha": ('Medicare.gov — Home health services',
              'https://www.medicare.gov/coverage/home-health-services'),
     # Medicare home health guide, addition of 2026-12-03 (ESCG worker, ACQ-419).
@@ -23746,6 +23748,263 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "heart-failure-assisted-living-or-nursing-home-illinois",
+        "bridge": ("Whether a community fits a parent with heart failure turns on "
+                   "the help your parent needs each day, which is a separate "
+                   "question from the diagnosis."),
+        "reviewed": "2026-12-17",
+        "title": "Heart Failure: Illinois Assisted Living or Nursing Home?",
+        "h1": "My parent has heart failure: can an Illinois assisted living take them, or is it a nursing home?",
+        "desc": ("What the Illinois assisted living law says about the care a "
+                 "parent with heart failure may need, what Medicare pays after a "
+                 "hospital stay, and what to ask."),
+        "intent": "heart failure assisted living or nursing home Illinois",
+        "answer": ("Illinois law does not name heart failure. Whether an Illinois "
+                   "assisted living can take your parent depends on the help your "
+                   "parent needs and on whether the community can provide or secure "
+                   "it. The Assisted Living and Shared Housing Act bars, among other "
+                   "things, accepting a person who needs total assistance with 2 or "
+                   "more activities of daily living, intravenous therapy unless it is "
+                   "self-administered or given by a qualified, licensed health care "
+                   "professional, or 5 or more skilled nursing visits a week for 3 "
+                   "weeks or more, unless a physician certifies a longer course as "
+                   "temporary and for rehabilitation. The first of those bars does not "
+                   "apply to people with chronic diseases and conditions as defined by "
+                   "rule who can communicate their needs and do not need help with "
+                   "complex medical problems, when the community can accommodate them; "
+                   "and the professional who gives intravenous therapy may not be "
+                   "employed by the community&rsquo;s owner or operator, its parent "
+                   "entity or a related company, except under some life care "
+                   "contracts. Medicare does not pay for "
+                   "long-term care, but it can pay for skilled care after a hospital "
+                   "stay, home health and cardiac rehabilitation when your parent "
+                   "qualifies."),
+        "sources": srcs("ilcs_al_75_cur", "iac_295_2000", "mltc", "msnf",
+                        "mstatusfast", "mhha", "cms_bp7_hh", "mcardiac", "mdme_oxygen"),
+        "body": [
+            ("Who this page covers", [
+                "<p>This page is about assisted living and shared housing "
+                "establishments licensed under the Illinois Assisted Living and "
+                "Shared Housing Act, and the residency rule the Illinois Department "
+                "of Public Health (IDPH) has written for them. It is not medical "
+                "advice: what your parent needs, and how that may change, is a "
+                "question for your parent&rsquo;s doctor and heart team.</p>",
+            ]),
+            ("What the Illinois law looks at", [
+                "<p>Section 75 of the Act begins: &ldquo;No individual shall be "
+                "accepted for residency or remain in residence if the establishment "
+                "cannot provide or secure appropriate services&rdquo;. Subsection (c) "
+                "then lists people who may not be accepted. It lists needs, not "
+                "diagnoses: heart failure is not named, and neither Section 75 nor "
+                "IDPH&rsquo;s residency rule, 77 Ill. Adm. Code 295.2000, mentions "
+                "daily weights, salt or fluid limits, water pills or home oxygen. "
+                "Items on the list that can matter for a parent with heart failure: "
+                "a person may not be accepted if the person</p>"
+                '<ul class="res__list">'
+                "<li>&ldquo;requires total assistance with 2 or more activities of "
+                "daily living&rdquo;;</li>"
+                "<li>&ldquo;requires more than minimal assistance in moving to a safe "
+                "area in an emergency&rdquo;;</li>"
+                "<li>&ldquo;requires intravenous therapy or intravenous feedings "
+                "unless self-administered or administered by a qualified, licensed "
+                "health care professional&rdquo;;</li>"
+                "<li>&ldquo;requires 5 or more skilled nursing visits per week for "
+                "conditions other than those listed in items (13) and (15) of this "
+                "subsection for a period of 3 consecutive weeks or more except when "
+                "the course of treatment is expected to extend beyond a 3-week "
+                "period for rehabilitative purposes and is certified as temporary by "
+                "a physician&rdquo;.</li></ul>",
+                "<p>The first words of Section 75 also matter: a community may not "
+                "accept or keep a person &ldquo;if the establishment does not have "
+                "the staff appropriate in numbers and with appropriate skill to "
+                "provide such services.&rdquo; So two communities can answer the "
+                "same parent differently. Ask each one what it can do, and ask for "
+                "the answer in writing.</p>",
+            ]),
+            ("The exception that may apply, and who may give intravenous therapy", [
+                "<p>Subsection (g) says the items on total assistance with daily "
+                "activities, more than one paid caregiver, moving to a safe area in "
+                "an emergency, and catheter care &ldquo;shall not apply to a "
+                "quadriplegic, paraplegic, or individual with neuro-muscular "
+                "diseases, such as muscular dystrophy and multiple sclerosis, or "
+                "other chronic diseases and conditions as defined by rule if the "
+                "individual is able to communicate his or her needs and does not "
+                "require assistance with complex medical problems, and the "
+                "establishment is able to accommodate the individual&rsquo;s "
+                "needs.&rdquo; IDPH&rsquo;s rule 295.2000 repeats the exception. "
+                "Neither names heart failure, and the exception is not a right to "
+                "be admitted: ask each community whether it would accept your parent "
+                "under it.</p>",
+                "<p>Subsection (h) adds a limit for intravenous therapy, gastrostomy "
+                "feedings, catheter care and sterile wound care: for those items "
+                "&ldquo;a licensed health care professional may not be employed by "
+                "the owner or operator of the establishment, its parent entity, or "
+                "any other entity with ownership common to either the owner or "
+                "operator of the establishment or parent entity&rdquo;, including an "
+                "affiliate. So neither a nurse on the community&rsquo;s own staff nor "
+                "a professional employed by its parent entity or a company under "
+                "common ownership, such as a home health agency the same owner runs, "
+                "meets that item; the professional must come from an organization "
+                "outside that ownership. "
+                "Subsection (i) makes an exception for residents admitted under a "
+                "life care contract to a life care facility that has both an "
+                "assisted living establishment and a skilled nursing facility.</p>",
+            ]),
+            ("If your parent&rsquo;s needs grow", [
+                "<p>Subsection (d) says a resident with a condition on that list "
+                "&ldquo;shall have his or her residency terminated&rdquo;. Subsection "
+                "(e) says residency ends &ldquo;when services available to the "
+                "resident in the establishment are no longer adequate to meet the "
+                "needs of the resident&rdquo;, and that the community must tell the "
+                "resident and the resident&rsquo;s representative, if any, "
+                "&ldquo;when there is a significant change in the resident&rsquo;s "
+                "condition that affects the establishment&rsquo;s ability to meet "
+                "the resident&rsquo;s needs&rdquo;. Heart failure can change after a "
+                "hospital stay, so ask before you choose what the community would do "
+                "then. <a "
+                "href=\"/guides/illinois-assisted-living-involuntary-move-out/\">The "
+                "move-out guide</a> explains the notice and appeal rules.</p>",
+                "<p>Subsection (f) says the rule in subsection (d) does not apply to "
+                "terminally ill residents who receive or would qualify for hospice "
+                "care coordinated by a licensed hospice program or a licensed home "
+                "health agency&rsquo;s professional, when &ldquo;the establishment "
+                "and all parties agree to the continued residency.&rdquo; <a "
+                "href=\"/guides/hospice-in-assisted-living-illinois/\">Hospice in "
+                "Illinois assisted living</a> explains what that means.</p>",
+            ]),
+            ("What Medicare pays after a hospital stay", [
+                "<p>These are Original Medicare&rsquo;s rules as Medicare.gov states "
+                "them. If your parent is in a Medicare Advantage plan, ask the plan "
+                "what it covers, what it charges and which providers it uses.</p>",
+                "<p><strong>Skilled nursing facility care.</strong> Medicare.gov says "
+                "Medicare covers it only after &ldquo;a prior medically necessary "
+                "inpatient hospital stay of at least 3 days in a row&rdquo;, and that "
+                "time &ldquo;under observation or in the emergency room before "
+                "you&rsquo;re admitted doesn&rsquo;t count toward the 3-day qualifying "
+                "inpatient hospital stay, even if you&rsquo;re there overnight.&rdquo; "
+                "For each benefit period in 2026 it gives: days 1 to 20, $0 a day "
+                "after the $1,736 deductible ($1,776 in 2027); days 21 to 100, $217 a "
+                "day ($222 in 2027); after day 100, your parent pays all costs. It "
+                "adds: &ldquo;You don&rsquo;t have to pay the Part A deductible for "
+                "skilled nursing facility care if you already paid it for care you "
+                "got in a hospital during the same benefit period.&rdquo; In a "
+                "Medicare Advantage plan, your parent may be charged copayments "
+                "during the first 20 days.</p>",
+                "<p>Your parent may not need the 3-day inpatient stay if their "
+                "doctor takes part in an Accountable Care Organization approved for "
+                "a &ldquo;Skilled Nursing Facility 3-Day Rule Waiver&rdquo;, and "
+                "Medicare.gov says Medicare Advantage plans may also waive it. "
+                "Without a qualifying stay, Medicare.gov says to ask about care in "
+                "other settings &ldquo;(like home health care)&rdquo; or whether "
+                "&ldquo;other programs (like Medicaid or Veterans&rsquo; "
+                "benefits)&rdquo; can cover the care.</p>",
+                "<p>If your parent has Original Medicare, was hospitalized on or after "
+                "February 14, 2025, was admitted as an inpatient and the hospital "
+                "changed the status to &ldquo;outpatient getting observation "
+                "services&rdquo;, Medicare.gov says your parent should get a "
+                "&ldquo;Medicare Change of Status Notice (CMS-10868)&rdquo; before "
+                "leaving the hospital and has the right to ask the Beneficiary and "
+                "Family Centered Care Quality Improvement Organization (BFCC-QIO) "
+                "for a fast appeal. It says: &ldquo;If possible, it&rsquo;s best to "
+                "file an appeal while you&rsquo;re still in the hospital.&rdquo; It "
+                "adds that &ldquo;you still have appeal rights and can ask for an "
+                "appeal after you leave the hospital.&rdquo; Medicare.gov says to "
+                "follow the instructions on the notice, and: &ldquo;If you can&rsquo;t "
+                "find the notice, contact your local BFCC-QIO to file an "
+                "appeal.&rdquo; In a "
+                "Medicare Advantage plan, ask the plan how to appeal. <a "
+                "href=\"/guides/rehab-hospital-or-nursing-home-rehab-medicare/\">The "
+                "rehab guide</a> explains the choices at discharge.</p>",
+                "<p><strong>Home health.</strong> Medicare.gov lists "
+                "&ldquo;Medically necessary part-time or intermittent skilled nursing "
+                "care&rdquo;, including &ldquo;Monitoring serious illness and unstable "
+                "health status&rdquo;. Your parent must be homebound, which includes: "
+                "&ldquo;You&rsquo;re normally unable to leave your home and leaving "
+                "takes a lot of effort.&rdquo; It also says: &ldquo;You won&rsquo;t "
+                "qualify for home health services if you need more than part-time or "
+                "intermittent skilled care.&rdquo; It says that in most cases "
+                "&ldquo;part-time or intermittent&rdquo; means skilled nursing and "
+                "home health aide services &ldquo;up to 8 hours a day (combined), for "
+                "a maximum of 28 hours a week.&rdquo; It adds that your parent may be "
+                "able to get more for a short time, &ldquo;less than 8 hours a day "
+                "and up to 35 hours a week&rdquo;, if the provider decides it is "
+                "necessary.</p>",
+                "<p>Living in assisted living does not by itself rule out home "
+                "health. CMS&rsquo;s Medicare Benefit Policy Manual says that if the "
+                "assisted living facility is not primarily engaged in providing the "
+                "medical and nursing services it lists, &ldquo;then Medicare will "
+                "cover reasonable and necessary home health care furnished to these "
+                "individuals.&rdquo; It also says claims are denied for home health "
+                "services that duplicate care the facility must give under State "
+                "licensure requirements, and that &ldquo;Medicare coverage would not "
+                "be an optional substitute for the services that a facility is "
+                "required to provide by law to its patients or where the services "
+                "are included in the base contract of the facility.&rdquo; <a "
+                "href=\"/guides/medicare-home-health-care/\">The Medicare home health "
+                "guide</a> has the rest of the conditions.</p>",
+                "<p><strong>Cardiac rehabilitation.</strong> Medicare.gov says: "
+                "&ldquo;Medicare Part B (Medical Insurance) covers regular and "
+                "intensive cardiac rehabilitation programs if you&rsquo;re "
+                "eligible&rdquo;, and its list of conditions that make a person "
+                "eligible includes &ldquo;Stable chronic heart failure&rdquo;. In a "
+                "doctor&rsquo;s office, after the Part B deductible, your parent pays "
+                "20% of the Medicare-approved amount; in a hospital outpatient "
+                "setting there is also a copayment to the hospital.</p>",
+                "<p><strong>Oxygen.</strong> Medicare.gov says Part B &ldquo;covers "
+                "oxygen and oxygen equipment for use in your home, if you&rsquo;re "
+                "eligible&rdquo;. <a "
+                "href=\"/guides/medicare-durable-medical-equipment-coverage/\">The "
+                "medical equipment guide</a> explains the oxygen rules.</p>",
+            ]),
+            ("What Medicare does not pay", [
+                "<p>Medicare.gov says: &ldquo;Medicare doesn&rsquo;t pay for long-term "
+                "care&rdquo;. It describes long-term care as help with &ldquo;basic "
+                "personal tasks of everyday life&rdquo;, such as dressing, bathing "
+                "and using the bathroom. So Medicare does not pay the monthly charge "
+                "of an assisted living community. Medicare.gov adds: &ldquo;Although "
+                "you&rsquo;re not eligible for long-term care under Medicare, you may "
+                "be eligible for it through Medicaid (if you meet eligibility "
+                "requirements in your state), or you can choose to buy private "
+                "long-term care insurance.&rdquo; <a "
+                "href=\"/guides/long-term-care-insurance-assisted-living-illinois/\">The "
+                "long-term care insurance guide</a>, <a "
+                "href=\"/guides/illinois-medicaid-long-term-care/\">the Illinois "
+                "Medicaid long-term care guide</a> and <a "
+                "href=\"/guides/illinois-supportive-living-program/\">the Supportive "
+                "Living guide</a> explain the Illinois options.</p>",
+            ]),
+            ("Questions to ask a community before you choose it", [
+                "<ul>"
+                "<li>Have you cared for residents with heart failure, and what can "
+                "your staff do for them?</li>"
+                "<li>If our parent&rsquo;s doctor asks for daily weights, who weighs "
+                "our parent, who writes it down, and who calls the doctor or us "
+                "when the doctor&rsquo;s limits are passed?</li>"
+                "<li>Can the kitchen follow a salt or fluid limit the doctor sets, "
+                "and how do you track it?</li>"
+                "<li>Who gives medications, and can doses be given at the times the "
+                "doctor sets? <a "
+                "href=\"/guides/assisted-living-medication-help-illinois/\">The "
+                "medication guide</a> explains the levels of help.</li>"
+                "<li>Is a nurse on site, and for which hours? Who responds at night "
+                "if our parent is short of breath?</li>"
+                "<li>Can an outside home health agency visit our parent here?</li>"
+                "<li>If our parent uses oxygen, how is it stored, and who arranges "
+                "refills?</li>"
+                "<li>What change in our parent&rsquo;s condition would lead you to "
+                "give notice under Section 75(e)?</li>"
+                "</ul>",
+                "<p>If you are still working out whether assisted living, a nursing "
+                "home or more help at home fits best, the free <a "
+                "href=\"/\">six-question assessment</a> on this site walks through "
+                "that question. It asks for no name, no email and no phone number "
+                "to see results, and your answers never leave your device. <a "
+                "href=\"/guides/illinois-who-to-call/\">Who to call in Illinois</a> "
+                "lists the state lines that help families decide.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -24362,7 +24621,9 @@ RELATED = {
     "hospital-discharge-not-safe-to-go-home": [
         "parent-keeps-falling-at-home-illinois",
         "rehab-hospital-or-nursing-home-rehab-medicare",
-        "home-care-or-assisted-living-illinois"],
+        # 17 Dec 2026 (ESCG worker ACQ-1241): the heart failure guide replaces
+        # home-care-or-assisted-living-illinois here (it keeps seven other inbound links).
+        "heart-failure-assisted-living-or-nursing-home-illinois"],
     # 13 Dec 2026 (ESCG worker ACQ-922): the guide on talking to a parent
     # about assisted living replaces the falls guide here (it keeps three
     # inbound links).
@@ -24701,10 +24962,17 @@ RELATED = {
         "parent-smokes-assisted-living-nursing-home-illinois"],
     # Parkinson's guide, 13 Dec 2026 (ESCG worker): named from the move-in
     # steps guide and the VA Aid and Attendance guide.
+    # Heart failure guide, 17 Dec 2026 (ESCG worker ACQ-1241).
+    "heart-failure-assisted-living-or-nursing-home-illinois": [
+        "parkinsons-assisted-living-or-nursing-home-illinois",
+        "rehab-hospital-or-nursing-home-rehab-medicare",
+        "assisted-living-medication-help-illinois"],
     "parkinsons-assisted-living-or-nursing-home-illinois": [
         "how-long-to-move-into-assisted-living-illinois",
         "hospice-in-assisted-living-illinois",
-        "va-aid-and-attendance-benefit"],
+        # 17 Dec 2026 (ESCG worker ACQ-1241): the heart failure guide replaces
+        # the VA Aid and Attendance guide here (it keeps six other inbound links).
+        "heart-failure-assisted-living-or-nursing-home-illinois"],
     # Dementia evenings guide, ported 13 Dec 2026 (ESCG worker ACQ-993):
     # named from the memory care and wandering guides.
     "dementia-evenings-getting-harder-illinois": [
@@ -25748,6 +26016,11 @@ CARDS = {
         "Home for a week: touring assisted living",
         "What to check before you arrive, the assessment Illinois requires, "
         "the papers to take home, and who helps after you leave."),
+    "heart-failure-assisted-living-or-nursing-home-illinois": (
+        "Checking a community",
+        "Heart failure: assisted living or nursing home?",
+        "What the Illinois assisted living law says about the care a parent "
+        "with heart failure may need, what Medicare pays, and what to ask."),
     "parkinsons-assisted-living-or-nursing-home-illinois": (
         "Checking a community",
         "Parkinson's: assisted living or nursing home?",
