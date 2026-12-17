@@ -175,7 +175,18 @@ const OWN_SERVICE_SOURCES = {
   // 11 Dec 2026 by the ESCG worker (ACQ-830) after the division sent the
   // physician's report form on request (em-1209val); named under 'Tests
   // changed'; drop this entry and the sentence that cites it to leave it out.
-  "illinois-parent-refuses-to-move-guardianship": ["cookcountyclerkofcourt.org/divisions/probate-division"],
+  // Center for Disability and Elder Law (CDEL), a Cook County legal-aid
+  // nonprofit: its own help for self-represented guardianship petitioners
+  // and how to reach it, never a statement of law. Added 16 Dec 2026 by the
+  // ESCG worker (ACQ-1019) under the owner's standing rule of 15 Dec 2026
+  // (an organisation's own site for its own services); named under 'Tests
+  // changed'; drop these two entries and the sentence that cites them to
+  // leave it out.
+  "illinois-parent-refuses-to-move-guardianship": ["cookcountyclerkofcourt.org/divisions/probate-division",
+    "cdelaw.org/legal-help", "cdelaw.org/contact-us",
+    // Added the same day for the reader check's recommended additions:
+    // CDEL's own help desk page and its own program qualifying page.
+    "cdelaw.org/adult-guardianship-help-desk", "cdelaw.org/qualifying-for-community-programs"],
   // Solid Waste Agency of Lake County: its own Gurnee household chemical
   // waste service (how to reach it, how to book, whom and what it takes),
   // never anything else. The agency wrote on 10 Dec 2026 (em-1210w03) that
