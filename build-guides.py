@@ -150,6 +150,8 @@ SRC = {
                       'https://hfs.illinois.gov/medicalproviders/medicaidreimbursement/supportivelivinging.html'),
     "idph_llcs_lookup": ('Illinois Department of Public Health \u2014 Facility Lookup (Assisted Living/Shared Housing Establishment), read 5 Dec 2026',
                          'https://llcs.dph.illinois.gov/s/facility-lookup'),
+    "idph_llcs_lookup_1217": ('Illinois Department of Public Health \u2014 Facility Lookup (Assisted Living/Shared Housing Establishment), read 17 Dec 2026',
+                              'https://llcs.dph.illinois.gov/s/facility-lookup'),
     "idph_al_div": ('Illinois Department of Public Health \u2014 Assisted Living',
                     'https://dph.illinois.gov/topics-services/health-care-regulation/assisted-living.html'),
     "idph": ('Illinois Department of Public Health — Health Care Report Card',
@@ -13272,6 +13274,102 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "licensed-assisted-living-near-evanston-idph-list",
+        "reviewed": "2026-12-17",
+        "bridge": ("Which places near Evanston hold a license is a separate question "
+                   "from which level of care your parent needs now."),
+        "title": "Licensed Assisted Living Near Evanston: Glenview to Wilmette",
+        "h1": "Which assisted living establishments does Illinois license in the towns around Evanston?",
+        "desc": ("The nine assisted living and shared housing establishments IDPH's "
+                 "lookup lists in Glenview, Lincolnwood, Morton Grove, Niles and "
+                 "Wilmette, read 17 Dec 2026."),
+        "intent": "licensed assisted living skokie wilmette glenview / assisted living near evanston list",
+        "answer": ("<strong>Nine, in five towns.</strong> On 17 December 2026 the "
+                   "Illinois Department of Public Health&rsquo;s licensing lookup "
+                   "listed nine Assisted Living/Shared Housing Establishments with an "
+                   "address in Glenview (three), Lincolnwood (two), Morton Grove (two), "
+                   "Niles (one) or Wilmette (one), and none with an address in Skokie, "
+                   "Kenilworth or Winnetka. Memory care is not a separate license: "
+                   "seven of the nine records show an Alzheimer&rsquo;s Special Care "
+                   "Program. They are listed below in alphabetical order with the same "
+                   "facts from the state&rsquo;s record for each. This page does not "
+                   "rank, rate or recommend any of them, and the lookup itself is "
+                   "always the current record."),
+        "sources": srcs("idph_al_div", "idph_llcs_lookup_1217", "idph_alz_plan", "hfs_slf"),
+        "body": [
+            ("The nine establishments on the state&rsquo;s record", [
+                "<p>Read from IDPH&rsquo;s Facility Lookup, facility type Assisted "
+                "Living/Shared Housing Establishment, on 17 December 2026: every row of "
+                "that facility type was read, and those with an address in Glenview, "
+                "Kenilworth, Lincolnwood, Morton Grove, Niles, Skokie, Wilmette or "
+                "Winnetka were opened. Alphabetical by the name on the record. Each row "
+                "gives the same fields. For Evanston itself, see "
+                '<a href="/guides/licensed-assisted-living-evanston-idph-list/">the '
+                "state&rsquo;s list for Evanston</a>.</p>",
+                "<ul class=\"res__list\">"
+                + '<li><strong>Arbor Terrace Glenview</strong><br>4700 W Lake Avenue, Glenview, IL<br>Licensee on the record: 4700 W Lake Ave Opco LLC<br>License expires: December 29, 2026<br>Units on the record: 59 permanent; 0 floating; 24 Alzheimer&rsquo;s; 0 independent<br>Alzheimer&rsquo;s Special Care Program on the record: Yes</li><li><strong>Artis Senior Living of Wilmette</strong><br>335 Ridge Road, Wilmette, IL<br>Licensee on the record: Artis Senior Living of Wilmette, LLC<br>License expires: February 6, 2027<br>Units on the record: 64 Alzheimer&rsquo;s<br>Alzheimer&rsquo;s Special Care Program on the record: Yes</li><li><strong>Carrington at Lincolnwood</strong><br>3501 Northeast Parkway, Lincolnwood, IL<br>Licensee on the record: TREA SRG Carrington at Lincolnwood Owner LLC<br>License expires: January 26, 2027<br>Units on the record: 88 permanent; 0 floating; 44 Alzheimer&rsquo;s; 251 independent<br>Alzheimer&rsquo;s Special Care Program on the record: Yes</li><li><strong>Celebrate Senior Living of Niles (Assisted Lvg)</strong><br>7000 N Newark Avenue, Niles, IL<br>Licensee on the record: Elevate Saint Andrew LLC<br>License expires: July 31, 2027<br>Units on the record: 39 permanent; 0 floating; 20 Alzheimer&rsquo;s; 0 independent<br>Alzheimer&rsquo;s Special Care Program on the record: Yes</li><li><strong>Emerald Place</strong><br>1879 Chestnut Avenue, Glenview, IL<br>Licensee on the record: Glenview 1879 LLC<br>License expires: April 30, 2027<br>Units on the record: 0 permanent; 0 floating; 66 Alzheimer&rsquo;s; 0 independent<br>Alzheimer&rsquo;s Special Care Program on the record: Yes</li><li><strong>Lincolnwood Place</strong><br>7000 N McCormick Blvd, Lincolnwood, IL<br>Licensee on the record: GA HC REIT II Lincolnwood TRS Sub, LLC<br>License expires: March 29, 2027<br>Units on the record: 45 permanent; 40 floating<br>Alzheimer&rsquo;s Special Care Program on the record: No</li><li><strong>Montclair Senior Living &amp; Memory Care, LLC</strong><br>5520 Lincoln Ave, Morton Grove, IL<br>Licensee on the record: Montclair Senior Living &amp; Memory Care, LLC<br>License expires: August 18, 2027<br>Units on the record: 42 permanent; 0 floating; 44 Alzheimer&rsquo;s; 0 independent<br>Alzheimer&rsquo;s Special Care Program on the record: Yes</li><li><strong>Vi at the Glen (Assisted Living)</strong><br>2401 Indigo Lane, Glenview, IL<br>Licensee on the record: CC Lake LLC<br>License expires: November 18, 2027<br>Units on the record: 23 permanent; 13 Alzheimer&rsquo;s<br>Alzheimer&rsquo;s Special Care Program on the record: Yes</li><li><strong>Wellshire Morton Grove</strong><br>8415 Waukegan Road, Morton Grove, IL<br>Licensee on the record: Wellshire Morton Grove<br>License expires: June 24, 2027<br>Units on the record: 45 permanent<br>Alzheimer&rsquo;s Special Care Program on the record: No</li>' +
+                "</ul>",
+                "<p>Three of these establishments (Arbor Terrace Glenview, Carrington "
+                "at Lincolnwood and Emerald Place) appear twice on the lookup, each time "
+                "with a different licensee, as can happen after a change of ownership. "
+                "Each row above gives the record with the most recent license start "
+                "date.</p>",
+            ]),
+            ("What the record shows, and what it does not", [
+                "<p>The units line uses the field names on IDPH&rsquo;s record "
+                "(permanent, floating, Alzheimer&rsquo;s and independent units) and "
+                "the numbers as the record gives them; where the record leaves a "
+                "field empty, it is left out here. This guide could not find an "
+                "explanation of those field names on IDPH&rsquo;s pages, so it does "
+                "not interpret them: ask the community what its units mean for your "
+                "parent.</p>",
+                "<p>The lookup has one facility type for assisted living and shared "
+                "housing, and these records do not say which of the two an "
+                "establishment is. Memory care is not a separate license: the record "
+                "says whether an establishment has an Alzheimer&rsquo;s Special Care "
+                "Program. For what Illinois requires of dementia care in assisted "
+                "living, see "
+                '<a href="/guides/illinois-memory-care-assisted-living/">memory care '
+                "in Illinois assisted living</a>.</p>",
+                "<p>Who pays: IDPH&rsquo;s Alzheimer&rsquo;s plan says of this "
+                "licensing program: &ldquo;This is a state licensure program with no "
+                "federal oversight, as the residents in both assisted living and memory "
+                "care areas are private pay through an establishment contract.&rdquo; "
+                "Illinois Medicaid&rsquo;s route to assisted-living-style care is a "
+                "separate program, the "
+                '<a href="/guides/illinois-supportive-living-program/">Supportive '
+                "Living Program</a>.</p>",
+                "<p>IDPH says it began licensing these establishments in July 2002 and "
+                "that all establishments are required to submit an annual renewal "
+                "application. A license date can change after this page was read, "
+                "so check the lookup before you rely on one.</p>",
+            ]),
+            ("How to read each record yourself", [
+                "<p>Open IDPH&rsquo;s "
+                '<a href="https://llcs.dph.illinois.gov/s/facility-lookup">Facility '
+                "Lookup</a>, choose the facility type Assisted Living/Shared Housing "
+                "Establishment, and open the establishment&rsquo;s record: it has tabs "
+                "for the facility, its license and its surveys, where the survey "
+                "reports are. For how to read what the state found, see "
+                '<a href="/guides/check-illinois-inspection-records/">how to check an '
+                "Illinois care community&rsquo;s inspection record</a>, and if "
+                "something goes wrong after a move, "
+                '<a href="/guides/illinois-care-facility-complaint/">how to report a '
+                "problem at an Illinois care facility</a>.</p>",
+                "<p>Before you visit any of them, the "
+                '<a href="/#tour">twelve questions to ask on a tour</a> cover what '
+                "the state&rsquo;s record does not. For an establishment whose record "
+                "shows an Alzheimer&rsquo;s Special Care Program, the "
+                '<a href="/guides/illinois-memory-care-assisted-living/">memory care '
+                "guide</a> has its own questions to ask on a memory care tour.</p>",
+                "<p>Prices are not on the state&rsquo;s record and are not on this "
+                "page. For what assisted living costs in this area, see "
+                '<a href="/guides/assisted-living-cost-illinois/">what assisted '
+                "living costs in Evanston and Illinois</a>.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -13979,6 +14077,11 @@ CARDS = {
         "Medicare's own rules say no to grab bars and stair lifts. What a Medicare Advantage "
         "plan may cover, what the VA's HISA grant pays, and where to ask in "
         "Illinois."),
+    "licensed-assisted-living-near-evanston-idph-list": (
+        "Checking a community",
+        "Which assisted living is licensed in the towns around Evanston?",
+        "The nine establishments IDPH's lookup lists in Glenview, Lincolnwood, "
+        "Morton Grove, Niles and Wilmette, alphabetical, with the same facts for each."),
     "licensed-assisted-living-evanston-idph-list": (
         "Checking a community",
         "Which assisted living is licensed in Evanston?",
