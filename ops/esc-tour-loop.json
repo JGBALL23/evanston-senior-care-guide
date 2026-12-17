@@ -34043,10 +34043,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-17T17:23Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup||gsc read 2026-12-16",
-  "picked": "stock:holiday follow-up +10; stock:neighbourhood association empty; stock:retiree and older adults' club empty; stock:home modification empty; discover:seekers empty",
-  "why": "Worked: 10 holiday follow-ups for Tue 22 Dec; 3 stock classes and seekers lens empty; stopped: no-worthwhile-work; resume: planner cooldown 17:53Z"
+  "utc": "2026-12-17T17:25Z",
+  "event": "Make controller: completion of cse_014eaiScuRZYPDZrmaSgH1G9",
+  "picked": "none",
+  "why": "Worked: technical lane planned, live crawl clean (+0); stopped: no-worthwhile-work; resume: backlog discovery due 18:08Z"
  },
  "last_verified_action": "ACQ-1206 done 2026-12-17T15:10Z: 17 Dec 2026: DEMAND.md ## Open on drafts had 2 topics; added the third: parent needs help at home but refuses it (offering help without a power struggle, small…",
  "last_stop": {
@@ -35104,23 +35104,97 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSc4xXHYqiFDuYH3yj3",
-   "utc": "2026-12-17T17:25Z",
-   "since_utc": "2026-12-17T17:23Z",
-   "stock_ready_start": 146,
-   "current": {
-    "what": "plan:technical",
-    "since_utc": "2026-12-17T17:24Z"
-   },
-   "time_s": {
-    "planning": 162
-   },
-   "mark_utc": "2026-12-17T17:25:42Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSc4xXHYqiFDuYH3yj3",
+    "start_utc": "2026-12-17T17:23Z",
+    "end_utc": "2026-12-17T17:25Z",
+    "launch": "completion of cse_014eaiScuRZYPDZrmaSgH1G9",
+    "time_by_kind": {
+     "planning": 3,
+     "close": 0
+    },
+    "helper": {
+     "calls": 10,
+     "chars": 38363,
+     "status_calls": 2,
+     "status_chars": 29390,
+     "status_file_calls": 1,
+     "status_file_chars": 7877,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep"
+     ],
+     "annex_chars": 4767
+    },
+    "outcome": "Worked: technical lane planned, live crawl clean (+0); stopped: no-worthwhile-work; resume: backlog discovery due 18:08Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-12-17T18:08Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.2,
+    "budget_used_hours_7d": 26.6,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "technical: planned, crawl of 120 sitemap URLs, 196 internal and 513 outbound links clean apart from hosts that refuse this environment, /sourcing/ sitemap omission failed gate (deliberate), +0; build, publish, demand, search, conversion, distribution, partnerships cooling until 18 Dec 02:19Z-20 Dec; sweep: none due (operator-next 19:26Z, search-console 19:33Z); fallback resting until 18:08Z; frontier not due; projects none due; stock resting until 20:22Z; package done today; event waits ACQ-848 and ACQ-1009 waiting on Joseph/supervisor, no unapplied owner_decisions for the worker",
+    "resume_when": "backlog discovery due 2026-12-17T18:08Z",
+    "sweep_due_left": [],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 146,
+     "ready_end": 146,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 1,
+     "empty_minutes": 2,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScuRZYPDZrmaSgH1G9",
     "start_utc": "2026-12-17T17:12Z",
@@ -43329,134 +43403,11 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeKs1pDNpJ9EUXNXFT",
-    "start_utc": "2026-12-14T13:52Z",
-    "end_utc": "2026-12-14T14:39Z",
-    "launch": "completion of cse_014eaiSarrV48UZWQixsk73m",
-    "time_by_kind": {
-     "planning": 6,
-     "tasks": 5,
-     "lab": 3,
-     "lab: nothing found": 34,
-     "close": 0
-    },
-    "helper": {
-     "calls": 68,
-     "chars": 178411,
-     "status_calls": 7,
-     "status_chars": 108597,
-     "refused": 3
-    },
-    "refused_by": {
-     "project-discover: An empty sprint is the record of": 2,
-     "close: THE LAB IS OPEN a lens is": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "package",
-      "review"
-     ],
-     "annex_chars": 34825
-    },
-    "outcome": "Worked: ACQ-882 audit holds; found stale 3-month Medicaid rule on prepaid-funeral guide (ACQ-1040); 4 lane plans +0; 3 empty lab sprints; stopped: handover; resume: PJ08 step 15:00Z",
-    "done": 1,
-    "changed": 9,
-    "tasks": "ACQ-882 done; ACQ-076 waiting_on_data; ACQ-1039 queued; ACQ-1040 queued",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T15:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.5,
-    "budget_used_hours_7d": 29.2,
-    "productive_min": 42,
-    "deliverables": [
-     "audit:ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md",
-     "lab:seekers built task:ACQ-1040, task:ACQ-1039"
-    ],
-    "stop_reason": "handover",
-    "considered": "plan partnerships +0 (ACT items handed off or stock-held, stock 266/250); demand +0 (5 web candidates covered or without accepted evidence); publish +0 (all in package #316); build +0 (only open topic is the routine's until 22:34Z); lens seekers built ACQ-1040; open-field, retrospective, experiments empty after real looks; sweeps none due; frontier not due; waiting on Joseph: ACQ-890, 914, 1009, 1013, 1019",
-    "resume_when": "PJ08 step 15:00Z today; 15 Dec 12:30Z ACQ-1039/1040 in package window",
-    "sweep_due_left": [
-     "draft-review",
-     "publish-ready"
-    ],
-    "sessions_24h": 47,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "experiments",
-       "project": null
-      },
-      {
-       "lens": "retrospective",
-       "project": null
-      },
-      {
-       "lens": "open-field",
-       "project": null
-      },
-      {
-       "lens": "seekers",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "calendar"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 266,
-     "ready_end": 266,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 3,
-     "empty_minutes": 34,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "task:ACQ-1040",
-      "task:ACQ-1039"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens calendar",
-     "sweep angles: draft-review, publish-ready",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-17T17:23Z",
-   "eligible_now": 1,
+   "written_utc": "2026-12-17T17:25Z",
+   "eligible_now": 0,
    "next_due": [
     {
      "utc": "2026-12-17T18:08Z",
@@ -43583,7 +43534,7 @@
    "merged_utc": "2026-12-17T15:30Z",
    "supervisor_note": "2026-12-17T15:30Z supervising session: #383 was merged as #385 without #384 (a list naming establishments in five neighbouring towns: the owner's yes is needed, as its own text says) and without #378 (what the State's record says about the four named Evanston establishments, in the title, the first lines and each row: the owner decides). #385 = #383's branch at ff8eefbf plus one ordinary revert of the merge of #378 (d1a41016); main bded404f, tree 6199c8ee = the tree my suites and browser gate ran on. #383 is closed. Both held pull requests stay open and are in excluded until the owner answers line D; do not open their changes as other pull requests."
   },
-  "next_discovery": "Planner cooldown ends 17:53Z and backlog discovery at 18:08Z; sweeps operator-next and search-console from about 19:30Z; the stock rests until 20:22Z after three empty classes (Tue 22 Dec holds 43 of 50). Waiting on Joseph: ACQ-848 (PJ03 test posts yield) and ACQ-1009 (tour-form view tagging decision).",
+  "next_discovery": "Backlog discovery due 18:08Z; sweeps operator-next 19:26Z and search-console 19:33Z; lens operations 19:46Z. Waiting on Joseph/supervisor: ACQ-848 (test-post yield), ACQ-1009 (tour-form source tags).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
