@@ -759,40 +759,6 @@
    "priority": 2,
    "found_utc": "2026-12-17T19:23Z",
    "note": "20:2xZ 17 Dec (cse_014eaiScf2dgJYu4HCzUs43K): today's three new pages are used (#381, drafts eaf412e, #387; owner's page limit of 29 Nov, ops/GOVERNANCE.md line 43), so the task cannot be worked before the next Chicago day. Held as waiting_on_data with its own date instead of status ready: the helper counts every 'ready' task as work now whatever its not_before_utc (loopctl.py status, ready list), which kept Make starting sessions for it. Made ready by the recheck at 12:00Z 18 Dec."
-  },
-  {
-   "id": "ACQ-1304",
-   "task": "Correct the live guide illinois-fide-snp-explained before 1 Jan 2027: it quotes HFS that 'FIDE SNPs will be the only type of D-SNP model available in Illinois', but HFS's Medicaid Managed Care Program Map dated January 1, 2027 (read 17 Dec 2026) lists a second D-SNP type, 'MDSP – MLTSS Dual Eligible Special Needs Plans' (Aetna, Humana Healthy Horizons in IL, Molina, Meridian), beside the four FIDE SNPs. Add one sourced sentence scoped to 2027, read at HFS today; one small review PR against main from claude/fide-snp-2027-mdsp; independent reader checks the changed sentences.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "plan",
-   "key": "fix-live:illinois-fide-snp-explained:mdsp-2027",
-   "evidence": "HFS managedcaremap.pdf (Medicaid Managed Care Program Map, January 1, 2027), read 17 Dec 2026; live page read 17 Dec 2026 (reviewed 27 Nov, 'only type' sentence under 'MMAI ended on 31 December 2025'); Make Search Console read 16 Dec (16 Nov-13 Dec): page 283 impressions, position 20.6, up from 68 in the 2 Dec read.",
-   "expected_tour_acquisition_value": "A dual-eligible family reading the guide from 1 Jan 2027 is not told a false rule about which plans exist; keeps the page that search now shows most for this cluster accurate (trust on a page 283 impressions a month land near).",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "priority": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the sourced 2027 sentence, all five checks and quotecheck pass, independent reader's check says Corrections verified (or reopened and fixed once)",
-   "score": 8.0,
-   "status": "ready",
-   "found_utc": "2026-12-17T21:46Z"
-  },
-  {
-   "id": "ACQ-1306",
-   "task": "Verify the corrections to illinois-fide-snp-explained (commit 96ed366 on claude/fide-snp-2027-mdsp): each changed sentence re-read against its source by an independent reader.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-fide-snp-explained:96ed366",
-   "priority": 1,
-   "evidence": "branch claude/fide-snp-2027-mdsp commit 96ed366 (ACQ-1304)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-17T21:54Z"
   }
  ],
  "completed": [
@@ -34215,6 +34181,65 @@
    },
    "done_utc": "2026-12-17T21:54Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1306",
+   "task": "Verify the corrections to illinois-fide-snp-explained (commit 96ed366 on claude/fide-snp-2027-mdsp): each changed sentence re-read against its source by an independent reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-fide-snp-explained:96ed366",
+   "priority": 1,
+   "evidence": "branch claude/fide-snp-2027-mdsp commit 96ed366 (ACQ-1304)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T21:54Z",
+   "result": "Second independent reader (agent in cse_014eaiSccnCrW2ZjCUDnndFF) checked 96ed366: quotecheck 22/22, 8 cited pages readable; the CountyCare/Blue Cross MDSP exit, the 31 Dec 2026 choose-by deadline, the phone line and the 'does not say' sentence match enrollhfs.illinois.gov/en/news and /en/healthchoice-illinois-ltss as read 17 Dec 2026. Corrections verified. Two recommended additions left open (Meridian enrollment hold; Humana start and switch window to 31 Mar 2027).",
+   "verdicts": [
+    "corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-fide-snp-explained.md"
+   },
+   "done_utc": "2026-12-17T21:57Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-1304",
+   "task": "Correct the live guide illinois-fide-snp-explained before 1 Jan 2027: it quotes HFS that 'FIDE SNPs will be the only type of D-SNP model available in Illinois', but HFS's Medicaid Managed Care Program Map dated January 1, 2027 (read 17 Dec 2026) lists a second D-SNP type, 'MDSP – MLTSS Dual Eligible Special Needs Plans' (Aetna, Humana Healthy Horizons in IL, Molina, Meridian), beside the four FIDE SNPs. Add one sourced sentence scoped to 2027, read at HFS today; one small review PR against main from claude/fide-snp-2027-mdsp; independent reader checks the changed sentences.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "fix-live:illinois-fide-snp-explained:mdsp-2027",
+   "evidence": "HFS managedcaremap.pdf (Medicaid Managed Care Program Map, January 1, 2027), read 17 Dec 2026; live page read 17 Dec 2026 (reviewed 27 Nov, 'only type' sentence under 'MMAI ended on 31 December 2025'); Make Search Console read 16 Dec (16 Nov-13 Dec): page 283 impressions, position 20.6, up from 68 in the 2 Dec read.",
+   "expected_tour_acquisition_value": "A dual-eligible family reading the guide from 1 Jan 2027 is not told a false rule about which plans exist; keeps the page that search now shows most for this cluster accurate (trust on a page 283 impressions a month land near).",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the sourced 2027 sentence, all five checks and quotecheck pass, independent reader's check says Corrections verified (or reopened and fixed once)",
+   "score": 8.0,
+   "status": "done",
+   "found_utc": "2026-12-17T21:46Z",
+   "result": "Review PR #388 against main (claude/fide-snp-2027-mdsp, f56f5a1 + 96ed366). The FIDE SNP guide now says Illinois's Client Enrollment Services calls the dual-eligible MLTSS plans the MLTSS Duals Specialty Program (MDSP); HFS's Managed Care Program Map of 1 Jan 2027 lists four MDSP plans (Aetna, Humana Healthy Horizons in IL, Molina, Meridian); CountyCare and Blue Cross Blue Shield leave MDSP after 31 Dec 2026 and their members must choose a new plan by 31 Dec 2026 (phone 1-877-912-8880, TTY 1-866-565-8576). The original 'only type of D-SNP' quotation was kept: HFS's FIDE page still says it. Checks: build ok, test.js 837/837, check-guides 9360/0, new citations 200, quotecheck 22/22, mobile-nav skipped (websockets). Reader 1 reopened one sentence (scope: both plans plus the deadline); fixed; reader 2: Corrections verified. Time-sensitive: deadline 31 Dec 2026.",
+   "verdicts": [
+    "act"
+   ],
+   "sources": [
+    "https://hfs.illinois.gov/content/dam/soi/en/web/hfs/medicalproviders/cc/documents/managedcaremap.pdf",
+    "https://enrollhfs.illinois.gov/en/news",
+    "https://enrollhfs.illinois.gov/en/healthchoice-illinois-ltss"
+   ],
+   "lesson": "A fast-growing Search Console page is worth one read of its agency's next-year documents: HFS's 2027 map exposed a plan exit with a two-week deadline that no live guide named.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#388"
+   },
+   "done_utc": "2026-12-17T21:57Z"
   }
  ],
  "blocked": [],
@@ -34225,7 +34250,7 @@
   "picked": "none ready",
   "why": "Worked: site checks on main clean (citation FAILs false; Legal Aid Chicago 502 outage), no new query need or reply; stock 7 short left; stopped: no-worthwhile-work; resume: angle 23:49Z, ACQ-1237 01:00Z"
  },
- "last_verified_action": "ACQ-1305 done 2026-12-17T21:54Z: Independent reader (agent in cse_014eaiSccnCrW2ZjCUDnndFF) checked f56f5a1: quotecheck 22/22; four new sentences same scope; one SCOPE DEFECT reopened: the las…",
+ "last_verified_action": "ACQ-1304 done 2026-12-17T21:57Z: Review PR #388 against main (claude/fide-snp-2027-mdsp, f56f5a1 + 96ed366). The FIDE SNP guide now says Illinois's Client Enrollment Services calls the dual-el…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35282,17 +35307,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSccnCrW2ZjCUDnndFF",
-   "utc": "2026-12-17T21:54Z",
+   "utc": "2026-12-17T21:57Z",
    "since_utc": "2026-12-17T21:41Z",
    "stock_ready_start": 146,
    "time_s": {
     "planning": 99,
-    "tasks": 736
+    "tasks": 908
    },
-   "mark_utc": "2026-12-17T21:54:55Z",
-   "productive_min": 4,
+   "mark_utc": "2026-12-17T21:57:47Z",
+   "productive_min": 7,
    "deliverables": [
-    "verification:ops/reviews/live/illinois-fide-snp-explained.md"
+    "verification:ops/reviews/live/illinois-fide-snp-explained.md",
+    "verification:ops/reviews/live/illinois-fide-snp-explained.md",
+    "pr:#388"
    ]
   },
   "monitor": {
@@ -44002,9 +44029,10 @@
     "open_prs": [
      307,
      344,
-     369
+     369,
+     388
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-17T21:18Z",
     "last_plan_result": "17 Dec 21:2xZ fresh run on main: test.js and check-guides.js pass; check-mobile-nav ok; 27 Search Console pages and their 127 internal links all 200; 79 outbound links on the 8 most-visited pages ok except ilga.gov (proxy) and two Westminster pages (403 to curl); check-citations 6 FAIL all false: T…",
