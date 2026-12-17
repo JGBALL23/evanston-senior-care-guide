@@ -736,26 +736,6 @@
    "note": "16 Dec 2026: DEMAND.md ## Open on drafts holds three topics (cap three); ACQ-1206 takes the first slot freed by the 17 Dec drafts run, so this one is rechecked after the 18 Dec run."
   },
   {
-   "id": "ACQ-1212",
-   "task": "Fast-appeal guide: use the Chicago SHIP office's 16 Dec answer (em-1216z06) on what its counsellors do for discharge appeals",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "followup:em-1216z06-reply",
-   "priority": 2,
-   "evidence": "Reply from a person in the em-1207vn thread, 16 Dec 2026 20:06Z (hash in cloud.json outreach_watch): the City's Senior Services Information and Assistance has some SHIP counsellors who can explain Medicare denial notices and appeal rights and deadlines; they educate but do not act as the beneficiary's representative; not every Regional Center has a SHIP counsellor. /guides/medicare-fast-appeal-hospital-rehab-discharge/ position 5.9 (Search Console read of 16 Dec).",
-   "expected_tour_acquisition_value": "A family with a discharge notice learns in one line where free help with the appeal exists and its limit, on a page that already ranks near the top (Q1-3).",
-   "impact": 2,
-   "confidence": 2,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "The City's own SHIP page is re-read; if it supports the line, one review PR against main (claude/<short-name>) adds one cited sentence to the fast-appeal guide's who-can-help part with the independent reader's check and suites passing; or verdict watch/drop with the reason. The reply text itself is never quoted or attributed to a person.",
-   "status": "waiting_on_data",
-   "found_utc": "2026-12-16T21:00Z",
-   "not_before_utc": "2026-12-17T13:20Z",
-   "note": "16 Dec 21:15Z (cse_014eaiSfFcZNyfKjh2mYQXmG): waits only for the daily allowance: six live-page PRs already opened 16 Dec (#363-368). Source re-read today by curl: chicago.gov .../senior/svcs/senior_health_insuranceprogram.html lists among SHIP services 'Providing information about Medicare appeals and beneficiary rights' and says 'Counselor schedules vary by location. Call the Regional Senior Center nearest you before visiting to confirm counselor availability and schedule an appointment.' That supports one sentence: Chicago SHIP counsellors give information on Medicare appeals and rights (not representation is only in the private reply: do not state it unless an official page says so), and the family should call a Regional Senior Center first to confirm a counsellor is there. Build on a fresh clone of main after 13:15Z, under the build annex and an independent reader."
-  },
-  {
    "id": "ACQ-1236",
    "task": "DEMAND.md topic on drafts: 'Can my parent safely stay home alone in Evanston this winter?' (warning signs of cold-related risk from the National Institute on Aging, heating help through Illinois LIHEAP with the earlier 1 October start for people 60 and older and the application route, Illinois winter shut-off protections as the ICC states them, the City of Evanston's warming centers and 311, and when winter worries are a sign it is time to look at more support).",
    "workstream": "demand",
@@ -837,6 +817,21 @@
    "priority": 2,
    "found_utc": "2026-12-17T12:43Z",
    "note": "17 Dec 2026 (cse_014eaiSdSHx3sWUe2zRDcw1N): queued at the end of a session; the IDPH Facility Lookup (llcs.dph.illinois.gov, a script-driven app) must be re-read with a real browser (Playwright) that day before the answer names which records show an Alzheimer's Special Care Program. Fits the 17 Dec live-page allowance (2 used: #379, #380)."
+  },
+  {
+   "id": "ACQ-1274",
+   "task": "Verify the sentences commit 1f12dc9 changed in medicare-fast-appeal-hospital-rehab-discharge (PR #382)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:medicare-fast-appeal-hospital-rehab-discharge:1f12dc9",
+   "priority": 1,
+   "evidence": "PR #382, commit 1f12dc9 on claude/fast-appeal-chicago-ship",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-17T13:16Z"
   }
  ],
  "completed": [
@@ -33410,6 +33405,35 @@
     "ref": "#381"
    },
    "done_utc": "2026-12-17T12:54Z"
+  },
+  {
+   "id": "ACQ-1212",
+   "task": "Fast-appeal guide: use the Chicago SHIP office's 16 Dec answer (em-1216z06) on what its counsellors do for discharge appeals",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "followup:em-1216z06-reply",
+   "priority": 2,
+   "evidence": "Reply from a person in the em-1207vn thread, 16 Dec 2026 20:06Z (hash in cloud.json outreach_watch): the City's Senior Services Information and Assistance has some SHIP counsellors who can explain Medicare denial notices and appeal rights and deadlines; they educate but do not act as the beneficiary's representative; not every Regional Center has a SHIP counsellor. /guides/medicare-fast-appeal-hospital-rehab-discharge/ position 5.9 (Search Console read of 16 Dec).",
+   "expected_tour_acquisition_value": "A family with a discharge notice learns in one line where free help with the appeal exists and its limit, on a page that already ranks near the top (Q1-3).",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "The City's own SHIP page is re-read; if it supports the line, one review PR against main (claude/<short-name>) adds one cited sentence to the fast-appeal guide's who-can-help part with the independent reader's check and suites passing; or verdict watch/drop with the reason. The reply text itself is never quoted or attributed to a person.",
+   "status": "done",
+   "found_utc": "2026-12-16T21:00Z",
+   "not_before_utc": "2026-12-17T13:20Z",
+   "note": "17 Dec 2026 (cse_014eaiSbEBdSLwMaLHKhbv9o): recheck: the daily allowance it waited on has room (2 live-page PRs on 17 Dec: #379, #380); ready.",
+   "result": "Review PR #382 against main (claude/fast-appeal-chicago-ship, 1f12dc9): the fast-appeal guide's 'Where this fits' part now cites the City of Chicago's SHIP page (re-read 17 Dec 2026): it lists among its counselors' services \"Providing information about Medicare appeals and beneficiary rights\" and says \"Counselor schedules vary by location\" (call the Regional Senior Center first), then reminds the reader to call the BFCC-QIO on the notice first because the deadline does not wait. The reply's private wording is not used. chicago.gov added to PRIMARY_HOSTS and named on /sourcing/ (Tests changed). Suites: test.js 837/837, check-guides 8979/0, citations 4 dead on other guides only, quotecheck 35/35 FOUND. Reader check: ACQ-1274, agent in this session.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "382"
+   },
+   "sources": [
+    "https://www.chicago.gov/city/en/depts/fss/provdrs/senior/svcs/senior_health_insuranceprogram.html"
+   ],
+   "done_utc": "2026-12-17T13:16Z"
   }
  ],
  "blocked": [],
@@ -33420,7 +33444,7 @@
   "picked": "ACQ-1070 done, ACQ-1069 done, ACQ-1149 done, ACQ-1201 done, ACQ-1266..1268 done, ACQ-1270..1273 done, ACQ-1144 waiting_on_data (#346 open), ACQ-1269 ready",
   "why": "Worked: 3 review PRs (#379 complaint guide P.A. 104-0778, #380 VA stipend locality, #381 new serious-mental-illness guide), all reader-verified; look-back verdict holds; site-health clean; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1201 done 2026-12-17T12:54Z: Review PR #381 against main (claude/guide-serious-mental-illness-care-illinois, final 8e682d7): new guide parent-serious-mental-illness-care-illinois answering…",
+ "last_verified_action": "ACQ-1212 done 2026-12-17T13:16Z: Review PR #382 against main (claude/fast-appeal-chicago-ship, 1f12dc9): the fast-appeal guide's 'Where this fits' part now cites the City of Chicago's SHIP pag…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -34459,9 +34483,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbEBdSLwMaLHKhbv9o",
-   "utc": "2026-12-17T12:55Z",
+   "utc": "2026-12-17T13:16Z",
    "since_utc": "2026-12-17T12:55Z",
-   "stock_ready_start": 187
+   "stock_ready_start": 187,
+   "time_s": {
+    "tasks": 1287
+   },
+   "mark_utc": "2026-12-17T13:16:27Z",
+   "current": {
+    "what": "ACQ-1274",
+    "since_utc": "2026-12-17T13:16Z"
+   },
+   "deliverables": [
+    "pr:382"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -43141,9 +43176,10 @@
      373,
      374,
      378,
-     380
+     380,
+     382
     ],
-    "owner_open": 11,
+    "owner_open": 12,
     "cooldown_until_utc": "2026-12-17T15:18Z",
     "last_planned_utc": "2026-12-15T15:18Z",
     "last_plan_result": "15 Dec: crawl of main's 110 built pages (c2e299d): every page has one h1, a canonical matching its path, a description and a sitemap entry; title length over 70 is the site-wide ' | Evanston Senior Care Guide' suffix by design; the only duplicate title/description is index.html and its _dist copy (…"
