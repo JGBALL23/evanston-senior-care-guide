@@ -33839,7 +33839,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 17 Dec (one merge, 3 minutes): merge #383. It holds 5 new guides (Skokie who-to-call, refusing to bathe, the long-term care ombudsman, heart failure, serious mental illness) and 11 corrections and additions to live guides, among them the 2027 Medicaid spousal and Medicare Savings figures, the 1 Jan 2027 nursing-home incident-report duty and the Evanston licensed list's memory-care answer. Nothing in it changes how Westminster Place appears, the tour form, consent, privacy or tracking. #345, #346 and #356 have waited since 15-16 Dec. After the merge nothing else is needed: the publish task deploys it and notifies you.",
+  "PACKAGE 17 Dec (one merge, 3 minutes): merge #383. It holds 5 new guides (Skokie who-to-call, refusing to bathe, the long-term care ombudsman, heart failure, serious mental illness) and 12 corrections and additions to live guides, among them the 2027 Medicaid spousal and Medicare Savings figures, the 1 Jan 2027 nursing-home incident-report duty, how to check a pending Medicaid application and the Evanston licensed list's memory-care answer. Nothing in it changes how Westminster Place appears, the tour form, consent, privacy or tracking. #345, #346 and #356 have waited since 15-16 Dec. After the merge nothing else is needed: the publish task deploys it and notifies you.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "C. Tag by arrival channel (a) the two tour-form views and (b) the payment tool's start and finish: the tour-form beacons and the payment tool beacons get the same ?s=<channel> the other tour-path beacons already carry, so each can be read by the post or email that brought the family (the goal's number 2). Yes = the code of C (ACQ-1009: two app.js beacon calls, two test.js tracking lines re-pinned; built and passing 13 Dec) and of #307 (paying-nav.js; left out of today's package because the privacy notice would otherwise be untrue), plus ONE changed sentence in the privacy notice's list ('How visits are counted'), which would then read word for word: “The same one-word note of how you arrived is also attached when you start the questions, open the tour questions, click the tour checklist link, finish the questions, open the tour-inquiry form, submit the form, start or finish the payment navigator, or click through to Westminster Place.” Nothing else in the notice changes; no new data, no cookie, no field or consent change. 1 minute. Tried: every other tour-path step is already tagged; stopped by: what the privacy notice says is yours. Checked 15 Dec (ACQ-1076): with C, every tour-path step carries the note; nothing else needs a change to the notice.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form).",
@@ -34860,7 +34860,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbEBdSLwMaLHKhbv9o",
-   "utc": "2026-12-17T14:12Z",
+   "utc": "2026-12-17T14:16Z",
    "since_utc": "2026-12-17T12:55Z",
    "stock_ready_start": 187,
    "time_s": {
@@ -43256,8 +43256,8 @@
   "package": {
    "pr": 383,
    "branch": "claude/package-20261217",
-   "head": "aa253d9a",
-   "cut_utc": "2026-12-17T14:07Z",
+   "head": "ff8eefbf",
+   "cut_utc": "2026-12-17T14:16Z",
    "contains": [
     347,
     345,
@@ -43274,18 +43274,15 @@
     376,
     378,
     379,
-    381
+    381,
+    367
    ],
    "batch": null,
    "accuracy": 347,
    "out": [
     {
-     "n": 367,
-     "why": "breaks tools/test_discharge_questions_pdf.py: moves a review date the hospital-discharge-questions PDF prints (main passes); fix-pr:367"
-    },
-    {
      "n": 369,
-     "why": "breaks tools/test_discharge_questions_pdf.py: moves a review date the hospital-discharge-questions PDF prints (main passes); fix-pr:369"
+     "why": "fixed (8f5fb47, verified) but its discharge-questions printable line collides with #367's in tools/discharge_questions_sheet.mjs; next package after this merge"
     },
     {
      "n": 344,
