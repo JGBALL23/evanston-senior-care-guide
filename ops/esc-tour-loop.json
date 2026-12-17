@@ -34015,10 +34015,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-17T12:54Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
-  "picked": "ACQ-1070 done, ACQ-1069 done, ACQ-1149 done, ACQ-1201 done, ACQ-1266..1268 done, ACQ-1270..1273 done, ACQ-1144 waiting_on_data (#346 open), ACQ-1269 ready",
-  "why": "Worked: 3 review PRs (#379 complaint guide P.A. 104-0778, #380 VA stipend locality, #381 new serious-mental-illness guide), all reader-verified; look-back verdict holds; site-health clean; stopped: context-full; resume: now"
+  "utc": "2026-12-17T15:02Z",
+  "event": "Make controller: completion of cse_014eaiSdSHx3sWUe2zRDcw1N",
+  "picked": "ACQ-1212 done; ACQ-1269 done; ACQ-1274..1299 done except ACQ-1206 waiting_on_data (DEMAND Open full); ACQ-1284 package done; ACQ-1280 build done; ACQ-1292 publish done",
+  "why": "Worked: package #383 cut (17 PRs, 4 cuts); licensed list for the towns around Evanston built, reviewed, in publish batch #384; Evanston list memory-care answer and status lines on #378; stopped: context-full; resume: next session (plan search and distribution, sweep demand-questions)"
  },
  "last_verified_action": "ACQ-1299 done 2026-12-17T15:02Z: Independent reader (agent with a fresh context, this session) checked 449b00f on PR #384. The 210 ILCS 9/40 quotation now carries all three conditions word for…",
  "last_stop": {
@@ -35075,59 +35075,156 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbEBdSLwMaLHKhbv9o",
-   "utc": "2026-12-17T15:02Z",
-   "since_utc": "2026-12-17T12:55Z",
-   "stock_ready_start": 187,
-   "time_s": {
-    "tasks": 7066,
-    "projects": 62,
-    "planning": 150,
-    "discovery": 105,
-    "lab": 155,
-    "discovery: nothing found": 119
-   },
-   "mark_utc": "2026-12-17T15:02:37Z",
-   "deliverables": [
-    "pr:382",
-    "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
-    "correction:1b4b0da",
-    "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
-    "correction:PR #382",
-    "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
-    "pr:378 (729a1c4)",
-    "project:PJ06 search",
-    "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
-    "lab:conversion built pr:378, task:ACQ-1281, step:PJ06",
-    "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
-    "resource:drafts eaf412e",
-    "publish_pr:383",
-    "correction:5656cbd",
-    "correction:8f5fb47",
-    "review_packet:ops/reviews/licensed-assisted-living-near-evanston-idph-list.md",
-    "verification:ops/reviews/live/illinois-medicaid-pending-nursing-home.md",
-    "verification:ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md",
-    "correction:drafts 19af380",
-    "correction:73fc79d",
-    "verification:ops/reviews/licensed-assisted-living-near-evanston-idph-list.md",
-    "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
-    "publish_pr:384",
-    "pr:378 cc077aa; 384",
-    "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
-    "correction:04949e5",
-    "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
-    "verification:ops/reviews/licensed-assisted-living-near-evanston-idph-list.md",
-    "correction:449b00f",
-    "verification:ops/reviews/licensed-assisted-living-near-evanston-idph-list.md",
-    "project:PJ08 measure",
-    "project:PJ33 investigate"
-   ],
-   "productive_min": 43
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbEBdSLwMaLHKhbv9o",
+    "start_utc": "2026-12-17T12:55Z",
+    "end_utc": "2026-12-17T15:02Z",
+    "launch": "completion of cse_014eaiSdSHx3sWUe2zRDcw1N",
+    "time_by_kind": {
+     "tasks": 118,
+     "projects": 1,
+     "planning": 2,
+     "discovery": 2,
+     "lab": 3,
+     "discovery: nothing found": 2,
+     "close": 0
+    },
+    "helper": {
+     "calls": 205,
+     "chars": 204017,
+     "status_calls": 11,
+     "status_chars": 109378,
+     "status_file_calls": 3,
+     "status_file_chars": 26520,
+     "refused": 1
+    },
+    "refused_by": {
+     "project-step: True": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "monitor",
+      "outreach",
+      "package",
+      "review"
+     ],
+     "annex_chars": 55197
+    },
+    "outcome": "Worked: package #383 cut (17 PRs, 4 cuts); licensed list for the towns around Evanston built, reviewed, in publish batch #384; Evanston list memory-care answer and status lines on #378; stopped: context-full; resume: next session (plan search and distribution, sweep demand-questions)",
+    "done": 28,
+    "changed": 14,
+    "tasks": "ACQ-1212 done; ACQ-1269 done; ACQ-1274..1299 done except ACQ-1206 waiting_on_data (DEMAND Open full); ACQ-1284 package done; ACQ-1280 build done; ACQ-1292 publish done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-17T15:10Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 2.8,
+    "budget_used_hours_7d": 29.0,
+    "productive_min": 43,
+    "deliverables": [
+     "pr:382",
+     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
+     "correction:1b4b0da",
+     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
+     "correction:PR #382",
+     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
+     "pr:378 (729a1c4)",
+     "project:PJ06 search",
+     "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
+     "lab:conversion built pr:378, task:ACQ-1281, step:PJ06",
+     "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
+     "resource:drafts eaf412e",
+     "publish_pr:383",
+     "correction:5656cbd",
+     "correction:8f5fb47",
+     "review_packet:ops/reviews/licensed-assisted-living-near-evanston-idph-list.md",
+     "verification:ops/reviews/live/illinois-medicaid-pending-nursing-home.md",
+     "verification:ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md",
+     "correction:drafts 19af380",
+     "correction:73fc79d",
+     "verification:ops/reviews/licensed-assisted-living-near-evanston-idph-list.md",
+     "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
+     "publish_pr:384",
+     "pr:378 cc077aa; 384",
+     "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md"
+    ],
+    "stop_reason": "context-full",
+    "considered": "Filled by: 17 independent-reader reports, 4 full package suite runs and IDPH browser reads. Worked: ready ACQ-1269 and ACQ-1212; PJ06, PJ08 and PJ33 steps; conversion lens (fix f4daf35); planned partnerships +0 (operator stock 187/150), build +0 (daily guide cap), publish +1 then +0; sweeps draft-review, publish-ready, operator-next (recheck 6 h after today's block), search-presence, asset-gaps and live-accuracy all +0; fallback avenues search +1 (ACQ-1280), quality holds, channels watch (R14). Package cut at 14:0xZ, recut 3 times. Skipped: plan search and distribution, sweep demand-questions (left for the next session because context is full); event wait ACQ-1009 (owner decision C); ACQ-12…",
+    "resume_when": "now: plan for search and distribution and the demand-questions sweep are due",
+    "sweep_due_left": [
+     "demand-questions"
+    ],
+    "sessions_24h": 25,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "channels",
+      "quality",
+      "search"
+     ],
+     "tasks_added": 1,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "conversion",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 3,
+    "stock": {
+     "ready_start": 187,
+     "ready_end": 187,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "pr:378",
+      "task:ACQ-1281",
+      "step:PJ06"
+     ]
+    },
+    "next_work": [
+     "rechecks: ACQ-012",
+     "planning: search, distribution",
+     "sweep angles: demand-questions",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdSHx3sWUe2zRDcw1N",
     "start_utc": "2026-12-17T12:11Z",
@@ -43338,142 +43435,35 @@
     },
     "next_work": [],
     "discovery_room": false
-   },
-   {
-    "run": "cse_014eaiSebpUCtn34ao9cNbXx",
-    "start_utc": "2026-12-14T02:57Z",
-    "end_utc": "2026-12-14T03:29Z",
-    "launch": "completion of cse_014eaiSazmyRSjX94QGKUWi9",
-    "time_by_kind": {
-     "lab: nothing found": 32,
-     "planning": 0,
-     "close": 0
-    },
-    "helper": {
-     "calls": 40,
-     "chars": 151476,
-     "status_calls": 7,
-     "status_chars": 81946,
-     "refused": 5
-    },
-    "refused_by": {
-     "close: THE LAB IS OPEN a lens is": 1,
-     "project-discover: An empty sprint is the record of": 1,
-     "start (annex not read)": 3
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "review"
-     ],
-     "annex_chars": 24929
-    },
-    "outcome": "Worked: sweeps draft-review and publish-ready +0, three empty lab sprints, assumption 4 read; stopped: handover; resume: live-accuracy sweep now, 12:00Z package",
-    "done": 0,
-    "changed": 4,
-    "tasks": "none",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T04:06Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 11.7,
-    "budget_used_hours_7d": 27.4,
-    "productive_min": 33,
-    "deliverables": [],
-    "stop_reason": "handover",
-    "considered": "Event waits ACQ-890/914/1009/1013/1019: no answers. Sweeps draft-review +0 (only drafts-only page has its packet) and publish-ready +0 (it is in open PR #298, unchanged). Lab: objectives empty (Q1-6 trust elements live, status line stale; no current local print directory with an inclusion route); search-demand empty (uncovered top-10 pages at 7-12 impressions, official sources hold the results); assumptions empty (assumption 4 holds in part, research file written). Improvement proposal outlets-full: evidence of 14 Dec appended. Not taken: live-accuracy (due 03:36Z), asset-gaps (04:10Z), planner (04:09Z).",
-    "resume_when": "now: live-accuracy sweep due 03:36Z; otherwise 12:00Z package cut",
-    "sweep_due_left": [],
-    "sessions_24h": 63,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "assumptions",
-       "project": null
-      },
-      {
-       "lens": "search-demand",
-       "project": null
-      },
-      {
-       "lens": "objectives",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "channels"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 266,
-     "ready_end": 266,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 6,
-     "empty_minutes": 67,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "project discovery: lens channels",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-17T12:54Z",
-   "eligible_now": 5,
+   "written_utc": "2026-12-17T15:02Z",
+   "eligible_now": 4,
    "next_due": [
     {
-     "utc": "2026-12-17T13:30Z",
-     "what": "ACQ-1206"
+     "utc": "2026-12-17T15:10Z",
+     "what": "project step"
     },
     {
-     "utc": "2026-12-17T13:30Z",
-     "what": "project discovery: lens conversion"
+     "utc": "2026-12-17T16:00Z",
+     "what": "ACQ-848"
     },
     {
-     "utc": "2026-12-17T13:42Z",
-     "what": "sweep angle search-presence"
+     "utc": "2026-12-17T17:00Z",
+     "what": "project discovery: lens seekers"
     },
     {
-     "utc": "2026-12-17T13:53Z",
-     "what": "planner cooldown ends"
+     "utc": "2026-12-17T19:26Z",
+     "what": "sweep angle operator-next"
     },
     {
-     "utc": "2026-12-17T13:54Z",
-     "what": "sweep angle draft-review"
+     "utc": "2026-12-17T19:33Z",
+     "what": "sweep angle search-console"
     },
     {
-     "utc": "2026-12-17T13:54Z",
-     "what": "sweep angle publish-ready"
+     "utc": "2026-12-17T19:46Z",
+     "what": "project discovery: lens operations"
     }
    ]
   },
