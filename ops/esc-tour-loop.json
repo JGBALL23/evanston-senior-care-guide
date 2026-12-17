@@ -755,9 +755,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with every service line from its own page, check-guides, test.js and quotecheck passing, reviewed by an independent reader with corrections verified",
    "score": 3.0,
-   "status": "ready",
+   "status": "waiting_on_data",
    "priority": 2,
-   "found_utc": "2026-12-17T19:23Z"
+   "found_utc": "2026-12-17T19:23Z",
+   "note": "20:2xZ 17 Dec (cse_014eaiScf2dgJYu4HCzUs43K): today's three new pages are used (#381, drafts eaf412e, #387; owner's page limit of 29 Nov, ops/GOVERNANCE.md line 43), so the task cannot be worked before the next Chicago day. Held as waiting_on_data with its own date instead of status ready: the helper counts every 'ready' task as work now whatever its not_before_utc (loopctl.py status, ready list), which kept Make starting sessions for it. Made ready by the recheck at 12:00Z 18 Dec."
   }
  ],
  "completed": [
@@ -35217,9 +35218,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScf2dgJYu4HCzUs43K",
-   "utc": "2026-12-17T20:11Z",
+   "utc": "2026-12-17T20:15Z",
    "since_utc": "2026-12-17T20:11Z",
-   "stock_ready_start": 146
+   "stock_ready_start": 146,
+   "current": {
+    "what": "project-lab:operations",
+    "since_utc": "2026-12-17T20:13Z"
+   },
+   "time_s": {
+    "tasks": 170,
+    "lab": 83
+   },
+   "mark_utc": "2026-12-17T20:15:13Z",
+   "deliverables": [
+    "lab:operations built packet:ops/research/gsc-2026-12-16-make.md, packet:ops/improve/proposals/2026-12-17-ready-with-fut…"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -65118,14 +65131,29 @@
      "clock_set": "16 Dec 2026, supervising session: due 2026-12-18T19:00Z (last real look 2026-12-14T22:05Z)"
     },
     "operations": {
-     "last_utc": "2026-12-16T19:46Z",
-     "run": "cse_014eaiSfFQuzFQiMASjyrWEE",
+     "last_utc": "2026-12-17T20:15Z",
+     "run": "cse_014eaiScf2dgJYu4HCzUs43K",
      "project": null,
-     "result": "Lens operations, 16 Dec 2026. RECORDS READ: python3 ops/loopctl.py efficiency (15 Dec 19:28Z-16 Dec 19:28Z: 19 sessions, 6.13 h, median 13 min, 13 under 30 min, stops 15 no-worthwhile-work and 4 context-full; 86 tasks; 60 status calls, 918,169 status characters = 52% of 1,751,993 helper characters); planner/improve changes under test; controller/sessions of the last 24 h (start, end, stop, considered); ops/tools/status_digest.py; loopctl.py side_count(). JUDGED FIRST: yesterday's operations change was the status digest and its method line (15 Dec 19:45Z). Today's numbers cannot judge it: side…",
+     "result": "Lens operations, 17 Dec 20:1xZ. Yesterday's change (helper v5.0, no clocks) judged on efficiency 24h: 27 sessions, median 6 min, 22 no-worthwhile-work; its own read is 19 Dec, kept. Costliest habit found: a READY task with a future not_before_utc counts as work now (ACQ-1303), so sessions start and find nothing workable. Fixed the instance (ACQ-1303 to waiting_on_data until 18 Dec 12:00Z) and wrote ops/improve/proposals/2026-12-17-ready-with-future-date.md for the helper fix (with the stock-shortfall evidence; no rule proposed). Built ops/tools/gsc_payload_to_md.py (carries out the 17 Dec pro…",
      "marker": null
     }
    },
    "log": [
+    {
+     "utc": "2026-12-17T20:15Z",
+     "run": "cse_014eaiScf2dgJYu4HCzUs43K",
+     "lens": "operations",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/research/gsc-2026-12-16-make.md",
+      "packet:ops/improve/proposals/2026-12-17-ready-with-future-date.md",
+      "task:ACQ-1303"
+     ],
+     "beyond_cadence": false,
+     "minutes": 0,
+     "result": "Lens operations, 17 Dec 20:1xZ. Yesterday's change (helper v5.0, no clocks) judged on efficiency 24h: 27 sessions, median 6 min, 22 no-worthwhile-work; its own read is 19 Dec, kept. Costliest habit found: a READY task with a future not_before_utc counts as work now (ACQ-1303), so sessions start and find nothing workable. Fixed the instance (ACQ-1303 to waiting_on_data until 18 Dec 12:00Z) and wrote ops/improve/proposals/2026-12-17-ready-with-future-date.md for the helper fix (with the stock-shortfall evidence; no rule proposed). Built ops/tools/gsc_payload_to_md.py (carries out the 17 Dec proposal to keep Make search rows) and used it: ops/research/gsc-2026-12-16-make.md (totals 5405/22/33.0 match the helper's record)."
+    },
     {
      "utc": "2026-12-17T19:25Z",
      "run": "cse_014eaiSdevy2YC743MpYgVNr",
@@ -65862,17 +65890,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "14 Dec 2026, open-field lens, empty sprint (nothing built). Looked outside today: how private schools fill open houses without advertising (web search: ISM on parent ambassadors, Finalsite on parent referrals, Gradelink on shared open-house invitations and reminders). Candidates: (1) current-family ambassadors -> needs Westminster Place to speak for it (outside limits); (2) a \"share this with your brother or sister\" step on the tour checklist -> already PJ21 (family meeting); (3) reminder before the visit -> PJ10 remind-me .ics exists; (4) one group visit day instead of single tour requests -> would speak for the community (outside limits); (5) winter help for a parent living alone (snow shoveling, meals) -> already on evanston-who-to-call (5 Dec). Every candidate is either outside ROLE AND LIMITS or already a project; none built. Better question for this lens: which booked-visit businesses near Evanston publish a visit-preparation sheet that partners hand out, and could one be co-built with a partner that already answered? Built instead from what the lab already knows: PJ17's pending asset, the rate-letter reader note (packet ops/proposals/pj17-rate-letter-reader-note-2026-12-14.md)."
-    },
-    {
-     "utc": "2026-12-14T16:27Z",
-     "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
-     "lens": "seekers",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 10,
-     "result": "Sprint, lens seekers, 14 Dec 2026 (the 14:05 sprint already read calendars, news and decision-stage questions). New angle: public threads from 14 Nov to 14 Dec 2026 where a family asks about care for a parent in Evanston or a North Shore town (sub-agent web search). Result: none in the window. Reddit (r/evanston, r/AgingParents, r/dementia, r/CaregiverSupport, r/chicago) cannot be reached from a worker session, either by search or by fetch. Searches naming the towns return only directories and operators' blogs. Quora and City-Data threads are old (City-Data's Evanston caregiver and assisted-living threads date from about 2008). Nothing was found to build on: empty, said plainly. One line for the supervising session: a weekly look at r/evanston and r/AgingParents sorted by new (assisted living, memory care, Skokie, North Shore) can only be done from a normal browser. It is the one listening venue the worker cannot read."
     }
    ],
    "lenses": [
@@ -66012,7 +66029,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-17T19:25Z",
+    "last_utc": "2026-12-17T20:15Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
