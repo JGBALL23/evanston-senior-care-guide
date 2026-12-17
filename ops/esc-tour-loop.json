@@ -35348,9 +35348,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfAC8gbcc9ZE727vEc",
-   "utc": "2026-12-17T23:56Z",
+   "utc": "2026-12-17T23:59Z",
    "since_utc": "2026-12-17T23:56Z",
-   "stock_ready_start": 146
+   "stock_ready_start": 146,
+   "current": {
+    "what": "plan:conversion",
+    "since_utc": "2026-12-17T23:59Z"
+   },
+   "time_s": {
+    "planning": 181
+   },
+   "mark_utc": "2026-12-17T23:59:01Z"
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
@@ -44016,8 +44024,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-17T15:09Z",
-    "last_plan_result": "17 Dec 15:1xZ: DEMAND.md ## Open on drafts holds 2 of 3; five gated demand topics already wait for slots (ACQ-1206 made ready for the free one; 1207, 1236, 1237, 1257 queue behind it). Adding more would only lengthen the waiting line."
+    "last_planned_utc": "2026-12-17T23:59Z",
+    "last_plan_result": "18 Dec 00:0xZ: DEMAND.md ## Open on drafts holds three topics (paratransit, stroke after rehab, parent refuses help), the cap of three; ACQ-1207/1236/1237/1257 already wait for room. Checked 16 Dec read queries (placement advisor = ACQ-1257, memory care Evanston = PR #378); nothing new passes.",
+    "last_plan_run": "cse_014eaiSfAC8gbcc9ZE727vEc"
    },
    {
     "id": "search",
@@ -44076,8 +44085,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-15T15:49Z",
-    "last_plan_result": "15 Dec: 28-day scoreboard has 4 tour-form views, 4 assessment starts, 2 checklist opens, 0 inquiries: no step near the 30-visitor rule. Conversion PRs #320 #323 #330 #331 #334 #338 are no longer open (package #328 merged 15:29Z): their 28-day measuring windows start now; #307 tracking fix still open; ACQ-515, ACQ-1005, ACQ-1025, ACQ-1057 already wait on reads. No new tracking fault …"
+    "last_planned_utc": "2026-12-17T23:59Z",
+    "last_plan_result": "18 Dec 00:0xZ: outcomes 28d: 6 tour-form views, 5 assessment starts, 2 checklist opens, all under the 30-visitor step threshold; tour form/assessment held to the 25-view review (owner 16 Dec); tracking change ACQ-1009 waits in package. No measured step to change.",
+    "last_plan_run": "cse_014eaiSfAC8gbcc9ZE727vEc"
    },
    {
     "id": "distribution",
@@ -44500,6 +44510,8 @@
    }
   ],
   "log": [
+   "2026-12-17T23:59Z conversion +0: 18 Dec 00:0xZ: outcomes 28d: 6 tour-form views, 5 assessment starts, 2 checklist opens, all under the 30-visitor step threshold; tour form/assessment held to t…",
+   "2026-12-17T23:59Z demand +0: 18 Dec 00:0xZ: DEMAND.md ## Open on drafts holds three topics (paratransit, stroke after rehab, parent refuses help), the cap of three; ACQ-1207/1236/1237/1257…",
    "2026-12-17T23:31Z distribution +0: 17 Dec: evidence read in this session's channel-yield sweep (scoreboard 11-17 Dec, per_tag, posting_cap, NEXT.md s1, growth.json): every slot to 4 Jan has fina…",
    "2026-12-17T23:31Z search +0: 17 Dec, this fire's payload is the same 16 Dec read (16 Nov-13 Dec). Checked the query list for decision-stage queries without a page: 'illinois assisted livin…",
    "2026-12-17T22:59Z build +1: 17 Dec 23:0xZ: next-town ground after Skokie (live), Morton Grove/Niles (#387), Wilmette (ACQ-1303), Glenview (ACQ-1307). Rogers Park/West Ridge passed: chicag…",
@@ -44537,9 +44549,7 @@
    "2026-12-15T15:52Z build +0: 15 Dec: build evidence read with demand: same 4 candidates, none passes the gate; 3 guide PRs already wait in the next package (#335, #339, #342) and ACQ-1063 …",
    "2026-12-15T15:52Z demand +0: 15 Dec: DEMAND.md Open holds 1 topic (licensed places near Evanston). Fresh search for public family questions found 4 candidates: 3 covered or overlapping, 1 …",
    "2026-12-15T15:49Z conversion +0: 15 Dec: 28-day scoreboard has 4 tour-form views, 4 assessment starts, 2 checklist opens, 0 inquiries: no step near the 30-visitor rule. Six conversion PRs open…",
-   "2026-12-15T15:49Z publish +0: 15 Dec 16:00Z: package #328 merged 15:29Z. Of 88 packets in ops/reviews, every publish-ready page is on main (discharge, rate-letter and planner sheets, tour q…",
-   "2026-12-15T15:18Z search +0: 15 Dec: crawl of main's 110 built pages (c2e299d): every page has one h1, a canonical matching its path, a description and a sitemap entry; title length over 7…",
-   "2026-12-15T15:18Z distribution +0: 15 Dec: ops/operator/NEXT.md plans a post for each open Chicago day through 26 Dec, the 27-29 Dec gap is queued (ACQ-848), four topic texts are banked to mid-J…"
+   "2026-12-15T15:49Z publish +0: 15 Dec 16:00Z: package #328 merged 15:29Z. Of 88 packets in ops/reviews, every publish-ready page is on main (discharge, rate-letter and planner sheets, tour q…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
