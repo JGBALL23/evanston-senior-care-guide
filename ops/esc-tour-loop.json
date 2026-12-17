@@ -32580,10 +32580,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-17T00:03Z",
-  "event": "Make controller: completion of cse_014eaiSbwiTLukVBwsRgmG5H",
-  "picked": "ACQ-1236 waiting_on_data",
-  "why": "Worked: 3 fallback avenues, 1 new DEMAND topic queued (waits for Open room); stopped: no-worthwhile-work; resume: SC3 at 01:43Z and sweeps at 02:00Z"
+  "utc": "2026-12-17T00:18Z",
+  "event": "Make controller: completion of cse_014eaiSe6uezrPrKCA8uK2bv",
+  "picked": "ACQ-1237 waiting_on_data, ACQ-1238 done, ACQ-1239 done (reopened), ACQ-1240 done (verified)",
+  "why": "Worked: review PR #375 (Spanish HFS brochures in the live language guide, reader-reopened then verified); 5 fallback avenues, +2 tasks; stopped: no-worthwhile-work; resume: SC3 01:43Z and sweeps from 02:00Z"
  },
  "last_verified_action": "ACQ-1238 done 2026-12-17T00:16Z: Review PR #375 (claude/limited-english-spanish-brochures-20261217, head 50529b0) against main: the live guide parent-limited-english-interpreter-illinois gets …",
  "last_stop": {
@@ -33622,27 +33622,122 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSe6uezrPrKCA8uK2bv",
-   "utc": "2026-12-17T00:18Z",
-   "since_utc": "2026-12-17T00:04Z",
-   "stock_ready_start": 187,
-   "productive_min": 11,
-   "time_s": {
-    "discovery: nothing found": 306,
-    "discovery": 30,
-    "tasks": 546
-   },
-   "mark_utc": "2026-12-17T00:18:42Z",
-   "deliverables": [
-    "verification:ops/reviews/parent-limited-english-interpreter-illinois.md",
-    "verification:ops/reviews/parent-limited-english-interpreter-illinois.md",
-    "pr:375"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSe6uezrPrKCA8uK2bv",
+    "start_utc": "2026-12-17T00:04Z",
+    "end_utc": "2026-12-17T00:18Z",
+    "launch": "completion of cse_014eaiSe6uezrPrKCA8uK2bv",
+    "time_by_kind": {
+     "discovery: nothing found": 5,
+     "discovery": 0,
+     "tasks": 9,
+     "close": 0
+    },
+    "helper": {
+     "calls": 39,
+     "chars": 92311,
+     "status_calls": 3,
+     "status_chars": 50465,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 32734
+    },
+    "outcome": "Worked: review PR #375 (Spanish HFS brochures in the live language guide, reader-reopened then verified); 5 fallback avenues, +2 tasks; stopped: no-worthwhile-work; resume: SC3 01:43Z and sweeps from 02:00Z",
+    "done": 3,
+    "changed": 6,
+    "tasks": "ACQ-1237 waiting_on_data, ACQ-1238 done, ACQ-1239 done (reopened), ACQ-1240 done (verified)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-17T01:43Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 6.8,
+    "budget_used_hours_7d": 27.5,
+    "productive_min": 11,
+    "deliverables": [
+     "verification:ops/reviews/parent-limited-english-interpreter-illinois.md",
+     "verification:ops/reviews/parent-limited-english-interpreter-illinois.md",
+     "pr:375"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Fallback: channels school-district e-flyer boards (no channel takes a non-event caregiving resource, +0); needs renter lease mid-lease move (+1 ACQ-1237, waiting: DEMAND Open full at 3 and ilga/Evanston RLTO unreadable here); search Spanish-language senior-care queries (+1 ACQ-1238, done as PR #375); channels hospice/palliative resource pages (+0, journeycare.org new to pool, stock full 187/150); needs Cook County exemption/deferral on moving out (+0, covered by ACQ-943/1197). No ready tasks, no plan, sweep, frontier, package, project or stock due; lanes cooling: build/publish until 03:09Z, search/distribution 15:18Z, partnerships 13:53Z, demand 15:34Z, technical 17:53Z, conversion 18 Dec 1…",
+    "resume_when": "SC3 scout due 2026-12-17T01:43Z; sweep angles draft-review and publish-ready 02:00Z; ACQ-1237 recheck 2026-12-18T01:00Z or when DEMAND Open has room",
+    "sweep_due_left": [],
+    "sessions_24h": 24,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 5,
+     "avenue_classes": [
+      "channels",
+      "needs",
+      "search"
+     ],
+     "tasks_added": 2,
+     "concluded": {
+      "utc": "2026-12-17T00:18Z",
+      "run": "cse_014eaiSe6uezrPrKCA8uK2bv",
+      "explorations": 5,
+      "avenue_classes": [
+       "channels",
+       "needs",
+       "search"
+      ],
+      "tasks_added": 2,
+      "skipped": null,
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 187,
+     "ready_end": 187,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbdu91kUjAbKL7rLxG",
     "start_utc": "2026-12-17T00:00Z",
@@ -41928,90 +42023,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbyLRym2fvkhSnEMaq",
-    "start_utc": "2026-12-14T00:12Z",
-    "end_utc": "2026-12-14T00:20Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "time_by_kind": {
-     "monitor": 3,
-     "planning": 1,
-     "close": 4
-    },
-    "helper": {
-     "calls": 19,
-     "chars": 85263,
-     "status_calls": 4,
-     "status_chars": 82690,
-     "refused": 2
-    },
-    "outcome": "Worked: monitor (1 genuine Facebook visitor, 0 tour requests, site up), sweeps operator-next and channel-yield (Facebook link-post yield down; stop rule in NEXT.md); stopped: context-full; resume: next session at once",
-    "done": 0,
-    "changed": 3,
-    "tasks": "none (no ready task; ACQ-1008 and ACQ-1012 ready 14 Dec 12:00Z)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T03:36Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 8.7,
-    "budget_used_hours_7d": 34.0,
-    "productive_min": 1,
-    "deliverables": [],
-    "stop_reason": "context-full",
-    "considered": "monitor: done (site 200 x4; 1 genuine Facebook visitor hol-lf-1213; harness and Anthropic-address loads excluded; 0 tour requests; 0 new org replies; open PRs 296-307 clean; #283 cleared as merged; GSC read of 9 Dec already recorded). sweeps: operator-next +0 (NEXT.md current; fb-nsh-1210 resolved, 0 visitors at +48 h; yield check and stop rule added), channel-yield +0 (recorded in channel_yield). lab open-field (beyond cadence): looked at 6 candidates (Community Resource Finder: account; caregiver events post: only one verified Jan 2027 event and host naming rule; VA pay chart: ACQ-810; PJ20 respite: no new evidence; pharmacies: stock class; guide landed beacon: by design); helper refused …",
-    "resume_when": "next session at once: lab sprint on a better open-field question (what the visitors who reached the six questions or the tour form had in common); 14 Dec 12:00Z ACQ-1008 and ACQ-1012 ready and the daily package window; 15 Dec 15:36Z hol-lf…",
-    "sweep_due_left": [],
-    "sessions_24h": 55,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "open-field"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 266,
-     "ready_end": 266,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "project discovery: lens open-field",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-17T00:03Z",
+   "written_utc": "2026-12-17T00:18Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -42115,7 +42130,7 @@
    "merged_main": "6a9b255a",
    "supervisor_note": "2026-12-16T15:30Z: #357 MERGED by the supervising session as you cut it (main 6a9b255a). Everything passed: the suites, the pay plan, the gate 381 of 381, and 207 of 207 quotations by my own fetch; I read Public Act 104-0674 in full text and found every VA rate on VA.gov. Nothing to correct. Two notes for later, neither a task: (1) the sentence 'the center told this guide on 15 December 2026 that the guide's line about it was not accurate' is right for now and goes when the center's own wording arrives; (2) the package text named what it left out and why, which made the review quick."
   },
-  "next_discovery": "Next due: SC3 at 01:43Z, then the draft-review and publish-ready sweeps at 02:00Z and the planner at 03:09Z. ACQ-1217 (assisted living responsible party: read 210 ILCS 9/90 and Part 295) is ready for the next session. Waiting on Joseph: ACQ-1009 (package decision on tour-form source tags); PRs #369 and #370 go into the 17 Dec package.",
+  "next_discovery": "Next: scout SC3 at 01:43Z, sweep angles draft-review and publish-ready at 02:00Z, build/publish planning after 03:09Z; ACQ-1237 (renter lease topic) rechecks 18 Dec 01:00Z. PR #375 (Spanish HFS brochures, reader-verified) joins the next package. Waiting on Joseph: ACQ-1009.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -44719,15 +44734,15 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after a conclusion that added nothing the look rests 3 hours, then 6 (since 16 Dec 2026; the annex still prints 12 and 96).",
    "last_conclusion": {
-    "utc": "2026-12-17T00:03Z",
-    "run": "cse_014eaiSbdu91kUjAbKL7rLxG",
-    "explorations": 3,
+    "utc": "2026-12-17T00:18Z",
+    "run": "cse_014eaiSe6uezrPrKCA8uK2bv",
+    "explorations": 5,
     "avenue_classes": [
      "channels",
      "needs",
      "search"
     ],
-    "tasks_added": 1,
+    "tasks_added": 2,
     "skipped": null,
     "rest_hours": 0
    },
