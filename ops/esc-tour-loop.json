@@ -819,22 +819,19 @@
    "note": "17 Dec 2026 (cse_014eaiSdSHx3sWUe2zRDcw1N): queued at the end of a session; the IDPH Facility Lookup (llcs.dph.illinois.gov, a script-driven app) must be re-read with a real browser (Playwright) that day before the answer names which records show an Alzheimer's Special Care Program. Fits the 17 Dec live-page allowance (2 used: #379, #380)."
   },
   {
-   "id": "ACQ-1275",
-   "task": "Apply the recommended addition from the reader check of 1f12dc9 to medicare-fast-appeal-hospital-rehab-discharge (PR #382): the City page's line for help finding a SHIP counselor (DFSS Senior Services, 312-744-4016), as one commit on PR #382 while it is open, then one reader check",
+   "id": "ACQ-1278",
+   "task": "Verify the sentences commit 5e7588b changed in medicare-fast-appeal-hospital-rehab-discharge (PR #382)",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
-   "key": "improve:fast-appeal-chicago-ship-phone",
-   "priority": 2,
-   "evidence": "ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md, reader check 2026-12-17 of 1f12dc9; City of Chicago SHIP page, 'Need Help Finding a Counselor?'",
-   "expected_tour_acquisition_value": "A family with a discharge notice gets one phone number for free Medicare-appeal information on a page at position 5.9",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
+   "key": "verify-live:medicare-fast-appeal-hospital-rehab-discharge:5e7588b",
+   "priority": 1,
+   "evidence": "PR #382, commit 5e7588b",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "one commit on PR #382 adding the phone line from the City's own page, suites and quotecheck passing, one reader check with Corrections verified",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-17T13:18Z"
+   "found_utc": "2026-12-17T13:20Z"
   }
  ],
  "completed": [
@@ -33459,6 +33456,75 @@
    },
    "done_utc": "2026-12-17T13:17Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1275",
+   "task": "Apply the recommended addition from the reader check of 1f12dc9 to medicare-fast-appeal-hospital-rehab-discharge (PR #382): the City page's line for help finding a SHIP counselor (DFSS Senior Services, 312-744-4016), as one commit on PR #382 while it is open, then one reader check",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "improve:fast-appeal-chicago-ship-phone",
+   "priority": 2,
+   "evidence": "ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md, reader check 2026-12-17 of 1f12dc9; City of Chicago SHIP page, 'Need Help Finding a Counselor?'",
+   "expected_tour_acquisition_value": "A family with a discharge notice gets one phone number for free Medicare-appeal information on a page at position 5.9",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on PR #382 adding the phone line from the City's own page, suites and quotecheck passing, one reader check with Corrections verified",
+   "status": "done",
+   "found_utc": "2026-12-17T13:18Z",
+   "result": "Commit 1b4b0da on PR #382 (claude/fast-appeal-chicago-ship) applies the reader's recommended addition. After the line about calling the Regional Senior Center, the guide now adds: 'For help finding a counselor, the same page says to contact DFSS Senior Services at 312-744-4016.' That wording is taken from the City's page, 'Need Help Finding a Counselor?', re-read on 17 Dec 2026. test.js 837/837; check-guides 8979/0; quotecheck 35/35 FOUND. Reader check queued as ACQ-1276 for an agent in this session.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "1b4b0da"
+   },
+   "done_utc": "2026-12-17T13:18Z",
+   "minutes": 0
+  },
+  {
+   "id": "ACQ-1276",
+   "task": "Verify the sentence commit 1b4b0da changed in medicare-fast-appeal-hospital-rehab-discharge (PR #382)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:medicare-fast-appeal-hospital-rehab-discharge:1b4b0da",
+   "priority": 1,
+   "evidence": "PR #382, commit 1b4b0da on claude/fast-appeal-chicago-ship",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T13:18Z",
+   "result": "Independent reader (agent with a fresh context, this session) checked commit 1b4b0da on PR #382. Quotecheck: 35/35 FOUND. The new sentence (DFSS Senior Services, 312-744-4016) matches the City page's 'Need Help Finding a Counselor?' with the same scope. One correction is required: the sources note says every figure was read on 29 November 2026, but this phone number was read on 17 December 2026. Fix: name it with figures_except. Quotations checked: 35. Claims scope-checked: 2. Scope defects: 0. Corrections required: 1. Reopened.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md"
+   },
+   "done_utc": "2026-12-17T13:20Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1277",
+   "task": "Correct medicare-fast-appeal-hospital-rehab-discharge per the reader check of 1b4b0da: the sources note names the City of Chicago SHIP help line read on 17 Dec 2026 (figures_except), one commit on PR #382",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "correct-live:medicare-fast-appeal-hospital-rehab-discharge:1b4b0da",
+   "priority": 1,
+   "evidence": "ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md, reader check 2026-12-17 of 1b4b0da",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on PR #382, suites pass, reader check queued",
+   "status": "done",
+   "found_utc": "2026-12-17T13:20Z",
+   "result": "Commit 5e7588b on PR #382: the guide gains figures_except, so its sources note now reads '...on 29 November 2026, except the City of Chicago’s SHIP help line, read from the City of Chicago page on 17 December 2026.' check-guides.js footnote-exception list re-pinned (8 to 9 guides) with a dated comment, plus one check pinning the new note (Tests changed). test.js 837/837; check-guides 8980/0. Reader check: ACQ-1278.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "PR #382"
+   },
+   "done_utc": "2026-12-17T13:20Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -33469,7 +33535,7 @@
   "picked": "ACQ-1070 done, ACQ-1069 done, ACQ-1149 done, ACQ-1201 done, ACQ-1266..1268 done, ACQ-1270..1273 done, ACQ-1144 waiting_on_data (#346 open), ACQ-1269 ready",
   "why": "Worked: 3 review PRs (#379 complaint guide P.A. 104-0778, #380 VA stipend locality, #381 new serious-mental-illness guide), all reader-verified; look-back verdict holds; site-health clean; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1274 done 2026-12-17T13:17Z: Independent reader (agent with a fresh context, this session) checked commit 1f12dc9 on PR #382. Quotecheck: 35/35 FOUND, 5 cited pages readable. The two new q…",
+ "last_verified_action": "ACQ-1277 done 2026-12-17T13:20Z: Commit 5e7588b on PR #382: the guide gains figures_except, so its sources note now reads '...on 29 November 2026, except the City of Chicago’s SHIP help line, …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -34508,18 +34574,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbEBdSLwMaLHKhbv9o",
-   "utc": "2026-12-17T13:18Z",
+   "utc": "2026-12-17T13:20Z",
    "since_utc": "2026-12-17T12:55Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 1372
+    "tasks": 1546
    },
-   "mark_utc": "2026-12-17T13:17:52Z",
+   "mark_utc": "2026-12-17T13:20:46Z",
    "deliverables": [
     "pr:382",
-    "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md"
+    "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
+    "correction:1b4b0da",
+    "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
+    "correction:PR #382"
    ],
-   "productive_min": 2
+   "productive_min": 5,
+   "current": {
+    "what": "ACQ-1278",
+    "since_utc": "2026-12-17T13:20Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
