@@ -33415,10 +33415,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-17T08:58Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside 6-22 Chicago window); resume: window opens 12:00Z"
+  "utc": "2026-12-17T12:54Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
+  "picked": "ACQ-1070 done, ACQ-1069 done, ACQ-1149 done, ACQ-1201 done, ACQ-1266..1268 done, ACQ-1270..1273 done, ACQ-1144 waiting_on_data (#346 open), ACQ-1269 ready",
+  "why": "Worked: 3 review PRs (#379 complaint guide P.A. 104-0778, #380 VA stipend locality, #381 new serious-mental-illness guide), all reader-verified; look-back verdict holds; site-health clean; stopped: context-full; resume: now"
  },
  "last_verified_action": "ACQ-1201 done 2026-12-17T12:54Z: Review PR #381 against main (claude/guide-serious-mental-illness-care-illinois, final 8e682d7): new guide parent-serious-mental-illness-care-illinois answering…",
  "last_stop": {
@@ -34458,36 +34458,122 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdSHx3sWUe2zRDcw1N",
-   "utc": "2026-12-17T12:54Z",
-   "since_utc": "2026-12-17T12:11Z",
-   "stock_ready_start": 187,
-   "time_s": {
-    "tasks": 2270,
-    "planning": 274,
-    "projects": 62
-   },
-   "mark_utc": "2026-12-17T12:54:26Z",
-   "productive_min": 23,
-   "deliverables": [
-    "verdict:illinois-medicaid-look-back-period",
-    "verification:ops/reviews/live/illinois-care-facility-complaint.md",
-    "pr:#379",
-    "verification:ops/reviews/live/va-caregiver-support-program.md",
-    "pr:#380",
-    "project:PJ06 search",
-    "review_packet:ops/reviews/parent-serious-mental-illness-care-illinois.md",
-    "verification:ops/reviews/parent-serious-mental-illness-care-illinois.md",
-    "verification:ops/reviews/parent-serious-mental-illness-care-illinois.md",
-    "verification:ops/reviews/parent-serious-mental-illness-care-illinois.md",
-    "verification:ops/reviews/parent-serious-mental-illness-care-illinois.md",
-    "guide:#381"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdSHx3sWUe2zRDcw1N",
+    "start_utc": "2026-12-17T12:11Z",
+    "end_utc": "2026-12-17T12:54Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
+    "time_by_kind": {
+     "tasks": 38,
+     "planning": 5,
+     "projects": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 88,
+     "chars": 112258,
+     "status_calls": 3,
+     "status_chars": 37725,
+     "status_file_calls": 1,
+     "status_file_chars": 8339,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 24929
+    },
+    "outcome": "Worked: 3 review PRs (#379 complaint guide P.A. 104-0778, #380 VA stipend locality, #381 new serious-mental-illness guide), all reader-verified; look-back verdict holds; site-health clean; stopped: context-full; resume: now",
+    "done": 10,
+    "changed": 6,
+    "tasks": "ACQ-1070 done, ACQ-1069 done, ACQ-1149 done, ACQ-1201 done, ACQ-1266..1268 done, ACQ-1270..1273 done, ACQ-1144 waiting_on_data (#346 open), ACQ-1269 ready",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-17T13:30Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 0.7,
+    "budget_used_hours_7d": 27.5,
+    "productive_min": 23,
+    "deliverables": [
+     "verdict:illinois-medicaid-look-back-period",
+     "verification:ops/reviews/live/illinois-care-facility-complaint.md",
+     "pr:#379",
+     "verification:ops/reviews/live/va-caregiver-support-program.md",
+     "pr:#380",
+     "project:PJ06 search",
+     "review_packet:ops/reviews/parent-serious-mental-illness-care-illinois.md",
+     "verification:ops/reviews/parent-serious-mental-illness-care-illinois.md",
+     "verification:ops/reviews/parent-serious-mental-illness-care-illinois.md",
+     "verification:ops/reviews/parent-serious-mental-illness-care-illinois.md",
+     "verification:ops/reviews/parent-serious-mental-illness-care-illinois.md",
+     "guide:#381"
+    ],
+    "stop_reason": "context-full",
+    "considered": "Recheck: 4 ready, ACQ-1144 postponed (PR #346 open). Worked ACQ-1070, 1069, 1149, 1201 with independent readers in session (VA reopened once; new guide reopened three times on single sentences, then verified). Sweep site-health: clean. Project PJ06: standalone Evanston memory-care page would duplicate the licensed list; queued ACQ-1269 instead (needs a Playwright read of the IDPH lookup). Not reached: ACQ-1269, fallback look, package cut (window 14:00-15:00Z). filled by: five independent-reader rounds on the new guide and full suite runs per commit.",
+    "resume_when": "now: ACQ-1269 is ready and the package cut opens at 14:00Z",
+    "sweep_due_left": [
+     "operator-next"
+    ],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 187,
+     "ready_end": 187,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "ready tasks: ACQ-1269",
+     "rechecks: ACQ-1212",
+     "project steps: PJ06",
+     "sweep angles: operator-next",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSadgy72nwaFSHxLf1z",
     "start_utc": "2026-12-17T08:56Z",
@@ -42696,149 +42782,35 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSazmyRSjX94QGKUWi9",
-    "start_utc": "2026-12-14T02:18Z",
-    "end_utc": "2026-12-14T02:56Z",
-    "launch": "completion of cse_014eaiSawot3t13FarEyLtpb",
-    "time_by_kind": {
-     "projects": 3,
-     "lab": 0,
-     "lab: nothing found": 35,
-     "close": 0
-    },
-    "helper": {
-     "calls": 24,
-     "chars": 49175,
-     "status_calls": 1,
-     "status_chars": 28138,
-     "refused": 3
-    },
-    "refused_by": {
-     "close: THE LAB IS OPEN a lens is": 2,
-     "project-discover: An empty sprint is the record of": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "keep"
-     ],
-     "annex_chars": 4767
-    },
-    "outcome": "Worked: built ops/research/tag_read.py for consistent tag reads (PJ03 step); calendar, assets, competitors sprints empty; stopped: handover; resume: next session at once",
-    "done": 0,
-    "changed": 3,
-    "tasks": "none ready",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T03:36Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 11.2,
-    "budget_used_hours_7d": 27.5,
-    "productive_min": 35,
-    "deliverables": [
-     "project:PJ03 execute",
-     "lab:experiments built step:PJ03"
-    ],
-    "stop_reason": "handover",
-    "considered": "Ready 0; event waits 5 (ACQ-890, 914, 1009, 1013, 1019) on Joseph or the supervisor, no owner_decisions entry for the worker unapplied; stock full 266/250; no project step due; lab experiments: built tag_read.py (step PJ03); lab calendar empty (no NWS alert; IRS 502 still 2025; MSP still 2026; HFS work rules, HB3392, CY2027 HH rule already weighed); lab assets empty (partner landings / and /guides/ have clear next steps); lab competitors empty (independent regional guides: print, newsletter, listings all outside limits or held); sweeps none due before 03:36Z; package next 12:00Z",
-    "resume_when": "next session at once (lens objectives), then sweeps from 03:36Z",
-    "sweep_due_left": [],
-    "sessions_24h": 62,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "competitors",
-       "project": null
-      },
-      {
-       "lens": "assets",
-       "project": null
-      },
-      {
-       "lens": "calendar",
-       "project": null
-      },
-      {
-       "lens": "experiments",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "objectives"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 266,
-     "ready_end": 266,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 3,
-     "empty_minutes": 35,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "step:PJ03"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens objectives",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-17T08:58Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-17T12:54Z",
+   "eligible_now": 5,
    "next_due": [
     {
-     "utc": "2026-12-17T09:43Z",
-     "what": "backlog discovery"
+     "utc": "2026-12-17T13:30Z",
+     "what": "ACQ-1206"
     },
     {
-     "utc": "2026-12-17T12:00Z",
-     "what": "ACQ-1069"
+     "utc": "2026-12-17T13:30Z",
+     "what": "project discovery: lens conversion"
     },
     {
-     "utc": "2026-12-17T12:00Z",
-     "what": "ACQ-1070"
+     "utc": "2026-12-17T13:42Z",
+     "what": "sweep angle search-presence"
     },
     {
-     "utc": "2026-12-17T12:00Z",
-     "what": "ACQ-1144"
+     "utc": "2026-12-17T13:53Z",
+     "what": "planner cooldown ends"
     },
     {
-     "utc": "2026-12-17T12:00Z",
-     "what": "ACQ-1149"
+     "utc": "2026-12-17T13:54Z",
+     "what": "sweep angle draft-review"
     },
     {
-     "utc": "2026-12-17T12:00Z",
-     "what": "ACQ-1201"
+     "utc": "2026-12-17T13:54Z",
+     "what": "sweep angle publish-ready"
     }
    ]
   },
@@ -68894,5 +68866,5 @@
    ]
   }
  },
- "next_discovery": "Next due: SC3 at 01:43Z, the draft-review and publish-ready sweeps at 02:00Z, the planner at 03:09Z; the window closes 04:00Z, and backlog discovery is still due before then. Waiting on Joseph: review PRs #371, #372, #373 and #374 (opened 16 Dec by cse_014eaiSbwiTLukVBwsRgmG5H), and ACQ-1009 in the next package."
+ "next_discovery": "ACQ-1269 (licensed-list title/description for Evanston memory-care queries; read the IDPH lookup with Playwright) is ready; the daily package cut is due 14:00-15:00Z and should include PRs #379, #380, #381. ACQ-1144 waits on PR #346. ACQ-1009 waits on Joseph (lettered decision on source-tagged tour-form views)."
 }
