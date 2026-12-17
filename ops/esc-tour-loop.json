@@ -779,6 +779,26 @@
    "priority": 2,
    "score": 3.0,
    "found_utc": "2026-12-17T22:30Z"
+  },
+  {
+   "id": "ACQ-1308",
+   "task": "Build 'Who to call in Rogers Park and West Ridge (Chicago) when an older parent needs help' as a review PR against main on the pattern of skokie-who-to-call (live) and morton-grove-who-to-call (PR #387). Chicago is a different system from the suburbs: the City's Department of Family and Support Services is Chicago's Area Agency on Aging (Senior Services Information and Assistance line 312-744-4016), the Northeast (Levy) Regional Senior Center at 2019 W. Lawrence Ave (312-744-0784), DFSS home-delivered meals and Golden Diners for Chicagoans 60+, CJE SeniorLife care management (cje.net), plus the state lines (Illinois Aging HelpLine, SHIP, APS, ombudsman). Each service from its own page read on the build day (chicago.gov answers curl with a browser user agent; the worker's web fetch tool got 403, so read it by curl); confirm on the DFSS satellite-centre page whether a nearer satellite site serves 60626/60645/60659; nonprofits only where their own page shows the program (Indo-American Center was seen only in third-party listings on 17 Dec). chicago.gov joins PRIMARY_HOSTS under the owner's rule of 15 Dec 2026 and is named under Tests changed. Count the day's new guides first (cap three a day); after ACQ-1303 (Wilmette) and ACQ-1307 (Glenview).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:town-page-rogers-park-west-ridge",
+   "evidence": "Read 17 Dec 2026 by curl: chicago.gov/city/en/depts/fss/provdrs/senior.html (312-744-4016) and .../senior/svcs/regional_senior_centers.html (Northeast (Levy) Regional Senior Center, 2019 W. Lawrence Ave., 312-744-0784; 'contact the Senior Services Information and Assistance line. Call 312-744-4016'). Sub-agent 17 Dec: cje.net/caremanagement opened (773.508.1000, 60+); chipublib.org/locations/121 Rogers Park branch shows no homebound service; searches 'Rogers Park senior services' and 'West Ridge senior services Chicago' return chicago.gov, home-care sellers, aplaceformom.com, juf.org: no neutral local who-to-call page. Rogers Park and West Ridge border Evanston and are inside the operator's area list (stock how, 12 Dec). strategy/diagnosis 17 Dec play (a): one who-to-call page a town for the next ground; Skokie live, Morton Grove/Niles PR #387, Wilmette ACQ-1303, Glenview ACQ-1307; no Chicago neighbourhood page yet (keys town-page-*).",
+   "expected_tour_acquisition_value": "The largest population next to Evanston (two Chicago community areas, roughly 130,000 people) gets a neutral first-call page where today only the City's own page and home-care sellers answer; families on the 'senior services Rogers Park' route reach the six questions and the tour path at Evanston's border, and the page gives a true reason for verify-our-line emails to the Chicago keepers it names.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "not_before_utc": "2026-12-18T12:00Z",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with every service line from its own page read that day, check-guides, test.js and quotecheck passing, reviewed by an independent reader with corrections verified",
+   "score": 4.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-17T22:59Z"
   }
  ],
  "completed": [
@@ -35327,9 +35347,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdsmswkK8VLdPoXVmF",
-   "utc": "2026-12-17T22:56Z",
+   "utc": "2026-12-17T22:59Z",
    "since_utc": "2026-12-17T22:56Z",
-   "stock_ready_start": 146
+   "stock_ready_start": 146,
+   "current": {
+    "what": "plan:build",
+    "since_utc": "2026-12-17T22:57Z"
+   },
+   "time_s": {
+    "planning": 212
+   },
+   "mark_utc": "2026-12-17T22:59:32Z"
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
@@ -43969,10 +43997,10 @@
     ],
     "owner_open": 21,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-17T21:58Z",
-    "last_plan_result": "17 Dec 22:0xZ: next by order. Build evidence new since the 19:24Z pass is this session's lab finding (HFS 2027 map, enrollhfs news), already built as PR #388 (ACQ-1304). Payload Search Console read is the 16 Dec read used all day; no new public-question evidence read; no qualifying new asset.",
+    "last_planned_utc": "2026-12-17T22:59Z",
+    "last_plan_result": "17 Dec 23:0xZ: next-town ground after Skokie (live), Morton Grove/Niles (#387), Wilmette (ACQ-1303), Glenview (ACQ-1307). Rogers Park/West Ridge passed: chicago.gov DFSS senior line and Northeast (Levy) regional centre read by curl today, no neutral local page in search results (ACQ-1308, score 4x3…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSccnCrW2ZjCUDnndFF"
+    "last_plan_run": "cse_014eaiSdsmswkK8VLdPoXVmF"
    },
    {
     "id": "publish",
@@ -44489,6 +44517,7 @@
    }
   ],
   "log": [
+   "2026-12-17T22:59Z build +1: 17 Dec 23:0xZ: next-town ground after Skokie (live), Morton Grove/Niles (#387), Wilmette (ACQ-1303), Glenview (ACQ-1307). Rogers Park/West Ridge passed: chicag…",
    "2026-12-17T22:28Z search +0: 17 Dec 22:5xZ: second by outcomes (13). This fire's Search Console payload is the same 16 Dec 19:11Z read (16 Nov-13 Dec) already planned at 19:43Z, 20:49Z and…",
    "2026-12-17T22:28Z distribution +0: 17 Dec 22:5xZ: first by 28-day outcomes (Facebook 34). Evidence unchanged since the 21:42Z pass: cloud.json metrics last_utc 20:43Z, no new per_tag row; PJ03 p…",
    "2026-12-17T21:58Z build +0: 17 Dec 22:0xZ: next by order. Build evidence new since the 19:24Z pass is this session's lab finding (HFS 2027 map, enrollhfs news), already built as PR #388 (…",
@@ -44527,8 +44556,7 @@
    "2026-12-15T15:18Z search +0: 15 Dec: crawl of main's 110 built pages (c2e299d): every page has one h1, a canonical matching its path, a description and a sitemap entry; title length over 7…",
    "2026-12-15T15:18Z distribution +0: 15 Dec: ops/operator/NEXT.md plans a post for each open Chicago day through 26 Dec, the 27-29 Dec gap is queued (ACQ-848), four topic texts are banked to mid-J…",
    "2026-12-15T01:35Z build +0: 15 Dec: same evidence the asset-gaps sweep read this session (Search Console query rows to 6 Dec against 131 guides on main and DEMAND.md, 14 Dec autocomplete …",
-   "2026-12-15T01:35Z publish +0: 15 Dec: drafts' build-guides.py holds no slug that main lacks, so no reviewed draft page waits for a batch; #316 stays the open publish item. Nothing to packag…",
-   "2026-12-14T17:53Z technical +0: 14 Dec crawl after package #321 merged (main c2e299d): 109 sitemap URLs all 200, no redirects, no noindex, canonicals match; 169 internal links all 200; 449 ou…"
+   "2026-12-15T01:35Z publish +0: 15 Dec: drafts' build-guides.py holds no slug that main lacks, so no reviewed draft page waits for a batch; #316 stays the open publish item. Nothing to packag…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
