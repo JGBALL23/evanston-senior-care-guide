@@ -33,24 +33,6 @@
  },
  "queue": [
   {
-   "id": "ACQ-012",
-   "priority": 2,
-   "status": "waiting_on_data",
-   "workstream": "search_acquisition",
-   "task": "After PR #81 merges, measure homepage impressions and queries containing 'assisted living', 'memory care' or 'Evanston' vs the pre-merge baseline (16 Nov: none).",
-   "evidence": "ACQ-011; baseline Search Console 16 Nov.",
-   "expected_tour_acquisition_value": "Tells whether local tour-intent search is a reachable channel before investing in any local page (owner rule: no new guides without demand).",
-   "executor": "this loop with the operator's Search Console export (bundle with ACQ-005)",
-   "done_when": "With >=14 days of post-merge data: record numbers; if local queries appear at position <=20, propose the next on-page step; if none, record no-change and do not build local pages.",
-   "not_before_utc": "2026-12-17T15:00Z",
-   "note_2026_11_22": "PR #83 adds /assisted-living-evanston/ (merged 21 Nov, not deployed at 22 Nov). Read Search Console per page (homepage vs /assisted-living-evanston/), not as one before/after; baseline for the new page starts at its deploy date.",
-   "not_before": "PR #81 merged and deployed, then 14 days of Search Console data after that deploy",
-   "note_2026_11_26": "Search Console read 25 Nov 20:35Z is here but #81 is still open (clean, in package #91); the task measures after the merge, so it waits on that event instead of a date (avoids empty postponements).",
-   "waiting_for": "14 days of Search Console data after the deploy of 28 Nov 21:30Z (#81 is merged and live)",
-   "note": "2026-11-28 ACQ-017: second baseline marker: the four guide links to /assisted-living-evanston/ went live 2026-11-28T21:30Z (main 86b8b6a). Make Search Console read of 25 Nov (period to 22 Nov) has no row for /assisted-living-evanston/ (0 impressions recorded).",
-   "note_2026_12_12": "Rechecked 12 Dec: newest Search Console read (Make, 9 Dec) covers only to 6 Dec, 8 days after the 28 Nov deploy; 14 days need a read whose period reaches 12 Dec (Make reads weekly). Postponed to 17 Dec."
-  },
-  {
    "id": "ACQ-394",
    "task": "Before the January reminder date passes, prepare a review PR against main that replaces the one reminder line (homepage tour section, assessment result in app.js, holiday-visit guide in build-guides.py) and /downloads/remind-me-january.ics with the next dated moment on strategy/calendar (or removes the line if none fits), keeping its promise: one reminder, nothing collected, link back with a ref tag; update tools/test_reminder_link.py in the same PR with a dated comment. Read cal-jan arrivals in the request log first and record them in the PR body.",
    "workstream": "conversion",
@@ -34010,6 +33992,38 @@
    },
    "done_utc": "2026-12-17T15:02Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-012",
+   "priority": 2,
+   "status": "done",
+   "workstream": "search_acquisition",
+   "task": "After PR #81 merges, measure homepage impressions and queries containing 'assisted living', 'memory care' or 'Evanston' vs the pre-merge baseline (16 Nov: none).",
+   "evidence": "ACQ-011; baseline Search Console 16 Nov.",
+   "expected_tour_acquisition_value": "Tells whether local tour-intent search is a reachable channel before investing in any local page (owner rule: no new guides without demand).",
+   "executor": "this loop with the operator's Search Console export (bundle with ACQ-005)",
+   "done_when": "With >=14 days of post-merge data: record numbers; if local queries appear at position <=20, propose the next on-page step; if none, record no-change and do not build local pages.",
+   "not_before_utc": "2026-12-17T15:00Z",
+   "note_2026_11_22": "PR #83 adds /assisted-living-evanston/ (merged 21 Nov, not deployed at 22 Nov). Read Search Console per page (homepage vs /assisted-living-evanston/), not as one before/after; baseline for the new page starts at its deploy date.",
+   "not_before": "PR #81 merged and deployed, then 14 days of Search Console data after that deploy",
+   "note_2026_11_26": "Search Console read 25 Nov 20:35Z is here but #81 is still open (clean, in package #91); the task measures after the merge, so it waits on that event instead of a date (avoids empty postponements).",
+   "waiting_for": "14 days of Search Console data after the deploy of 28 Nov 21:30Z (#81 is merged and live)",
+   "note": "2026-11-28 ACQ-017: second baseline marker: the four guide links to /assisted-living-evanston/ went live 2026-11-28T21:30Z (main 86b8b6a). Make Search Console read of 25 Nov (period to 22 Nov) has no row for /assisted-living-evanston/ (0 impressions recorded).",
+   "note_2026_12_12": "Rechecked 12 Dec: newest Search Console read (Make, 9 Dec) covers only to 6 Dec, 8 days after the 28 Nov deploy; 14 days need a read whose period reaches 12 Dec (Make reads weekly). Postponed to 17 Dec.",
+   "result": "Measured on Make's Search Console read of 16 Dec (period 16 Nov-13 Dec; covers 15 days after the 28 Nov deploy of #81 and the guide links). Homepage /: 74 impressions, 4 clicks, position 49.5 (baseline 16 Nov: none). /assisted-living-evanston/: 167 impressions, 0 clicks, position 71.1. Queries naming Evanston: 'assisted living cost evanston il' 28 imp pos 73.6; 'memory care evanston il' 15 imp pos 73.1; 'dementia care evanston il' 11 imp pos 90.2. 'assisted living'/'memory care' queries without a town are Medicare-cost queries served by guides (best pos 15.7-20.5). No local query at position <=20, so per done_when: no-change recorded; this task proposes no new local page. Local-intent ranking work continues under program P2/page-ladder (e.g. PR #378 on the licensed list), not from this task.",
+   "verdicts": [
+    "no-change: local queries exist but rank 73-90, none <=20"
+   ],
+   "sources": [
+    "ops/cloud.json scoreboard.search_console_queries and search_console_pages, read 2026-12-16 (Make)"
+   ],
+   "lesson": "Local Evanston queries do appear (54 impressions in 4 weeks) but at page 7-9; the local page earns impressions, not clicks.",
+   "deliverable": {
+    "type": "data",
+    "ref": "ops/cloud.json scoreboard.search_console_pages read 2026-12-16"
+   },
+   "done_utc": "2026-12-17T15:04Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -34020,7 +34034,7 @@
   "picked": "ACQ-1212 done; ACQ-1269 done; ACQ-1274..1299 done except ACQ-1206 waiting_on_data (DEMAND Open full); ACQ-1284 package done; ACQ-1280 build done; ACQ-1292 publish done",
   "why": "Worked: package #383 cut (17 PRs, 4 cuts); licensed list for the towns around Evanston built, reviewed, in publish batch #384; Evanston list memory-care answer and status lines on #378; stopped: context-full; resume: next session (plan search and distribution, sweep demand-questions)"
  },
- "last_verified_action": "ACQ-1299 done 2026-12-17T15:02Z: Independent reader (agent with a fresh context, this session) checked 449b00f on PR #384. The 210 ILCS 9/40 quotation now carries all three conditions word for…",
+ "last_verified_action": "ACQ-012 done 2026-12-17T15:04Z: Measured on Make's Search Console read of 16 Dec (period 16 Nov-13 Dec; covers 15 days after the 28 Nov deploy of #81 and the guide links). Homepage /: 74 impr…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35076,9 +35090,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc3kqcpzyJZTPZQe2u",
-   "utc": "2026-12-17T15:03Z",
+   "utc": "2026-12-17T15:04Z",
    "since_utc": "2026-12-17T15:03Z",
-   "stock_ready_start": 187
+   "stock_ready_start": 187,
+   "productive_min": 0,
+   "deliverables": [
+    "data:ops/cloud.json scoreboard.search_console_pages read 2026-12-16"
+   ],
+   "time_s": {
+    "tasks": 79,
+    "planning": 38
+   },
+   "mark_utc": "2026-12-17T15:04:57Z",
+   "current": {
+    "what": "plan:distribution",
+    "since_utc": "2026-12-17T15:04Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -43821,9 +43848,9 @@
      382
     ],
     "owner_open": 12,
-    "cooldown_until_utc": "2026-12-17T15:18Z",
-    "last_planned_utc": "2026-12-15T15:18Z",
-    "last_plan_result": "15 Dec: crawl of main's 110 built pages (c2e299d): every page has one h1, a canonical matching its path, a description and a sitemap entry; title length over 70 is the site-wide ' | Evanston Senior Care Guide' suffix by design; the only duplicate title/description is index.html and its _dist copy (…"
+    "cooldown_until_utc": "2026-12-19T15:04Z",
+    "last_planned_utc": "2026-12-17T15:04Z",
+    "last_plan_result": "17 Dec: Search Console pages/queries read of 16 Dec (16 Nov-13 Dec). Candidates: (1) does-medicare-pay-for-senior-care 1631 imp pos 37.9, 0 clicks - title/description changed in PR #198 (5 Dec) and figures in #236, inside 28-day rule: measure first; (2) va-caregiver-support-program 593 imp pos 51 -…"
    },
    {
     "id": "technical",
@@ -43874,9 +43901,9 @@
     "plan_cooldown_hours": 48,
     "open_prs": [],
     "owner_open": 0,
-    "cooldown_until_utc": "2026-12-17T15:18Z",
-    "last_planned_utc": "2026-12-15T15:18Z",
-    "last_plan_result": "15 Dec: ops/operator/NEXT.md plans a post for each open Chicago day through 26 Dec, the 27-29 Dec gap is queued (ACQ-848), four topic texts are banked to mid-Jan, and the 14 Dec yield check already redirects topics; no new channel_yield since. No candidate passes gate (3)/(4)."
+    "cooldown_until_utc": "2026-12-19T15:04Z",
+    "last_planned_utc": "2026-12-17T15:04Z",
+    "last_plan_result": "17 Dec: read channel_yield and distribution map items (D1 active, D13 ready for operator, D2/D8/D11/D14/D15/F284a on watch with no reopening event dated, others drop/owner). Operator stock already 187 ready vs target 150 (by_day 50 for 17, 18, 21 Dec), so new post texts would sit unused; the constr…"
    },
    {
     "id": "partnerships",
@@ -44264,6 +44291,8 @@
    }
   ],
   "log": [
+   "2026-12-17T15:04Z distribution +0: 17 Dec: read channel_yield and distribution map items (D1 active, D13 ready for operator, D2/D8/D11/D14/D15/F284a on watch with no reopening event dated, other…",
+   "2026-12-17T15:04Z search +0: 17 Dec: Search Console pages/queries read of 16 Dec (16 Nov-13 Dec). Candidates: (1) does-medicare-pay-for-senior-care 1631 imp pos 37.9, 0 clicks - title/desc…",
    "2026-12-17T14:34Z publish +0: 17 Dec 14:4xZ: the only drafts-only page went into batch #384, which is inside package #383 (third cut). No other page qualifies; nothing to add.",
    "2026-12-17T14:19Z publish +1: 17 Dec 14:2xZ: one drafts-only page, licensed-assisted-living-near-evanston-idph-list, is publish-ready (packet of 17 Dec), with its additions applied in 19af3…",
    "2026-12-17T14:19Z build +0: 17 Dec 14:2xZ: today's new guides already number four (PRs #376, #377 and #381 opened 17 Dec UTC, plus licensed-assisted-living-near-evanston-idph-list built o…",
@@ -44301,9 +44330,7 @@
    "2026-12-12T06:47Z publish +0: 12 Dec 06:5xZ: drafts@HEAD vs main build-guides.py slugs: one drafts page not on main (parent-limited-english-interpreter-illinois), already in open batch #275…",
    "2026-12-12T06:11Z publish +1: 12 Dec: publish lane: one qualifying drafts page, batch #275 opened and the package re-cut (ACQ-880).",
    "2026-12-11T18:18Z technical +0: 11 Dec 2026, clone of main@6e57994 (live per live.json, published 11 Dec 12:31Z): python build-guides.py leaves git clean; test.js 821/821; check-guides.js 691…",
-   "2026-12-11T17:33Z publish +0: 11 Dec 2026: no drafts page outside main; PRs #266 and #267 are review PRs already queued for the 12 Dec package cut; nothing to batch.",
-   "2026-12-11T17:33Z build +0: 11 Dec 2026 17:5xZ: evidence as the asset-gaps sweep this session (Search Console read of 9 Dec, main and drafts slugs, DEMAND.md open topic owned by the 6 AM …",
-   "2026-12-11T11:52Z demand +0: Google autocomplete probes 11 Dec 2026 (18 decision-stage stems) and Make's 9 Dec Search Console read. Candidates: supportive living vs assisted living Illinoi…"
+   "2026-12-11T17:33Z publish +0: 11 Dec 2026: no drafts page outside main; PRs #266 and #267 are review PRs already queued for the 12 Dec package cut; nothing to batch."
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
