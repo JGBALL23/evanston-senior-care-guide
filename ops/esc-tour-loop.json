@@ -33194,10 +33194,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-17T03:43Z",
+  "utc": "2026-12-17T08:58Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Night watch: monitoring only; stopped: no-worthwhile-work; resume: window opens 12:00Z"
+  "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside 6-22 Chicago window); resume: window opens 12:00Z"
  },
  "last_verified_action": "ACQ-1263 done 2026-12-17T02:53Z: HFS renamed its AABD group to 'Aid to the Aged, Blind or Persons with Disabilities' (pages re-read 17 Dec 2026). Two live guides quoted the old wording (quotec…",
  "last_stop": {
@@ -34237,19 +34237,93 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSadgy72nwaFSHxLf1z",
-   "utc": "2026-12-17T08:58Z",
-   "since_utc": "2026-12-17T08:56Z",
-   "stock_ready_start": 187,
-   "time_s": {
-    "monitor": 137
-   },
-   "mark_utc": "2026-12-17T08:58:17Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSadgy72nwaFSHxLf1z",
+    "start_utc": "2026-12-17T08:56Z",
+    "end_utc": "2026-12-17T08:58Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "monitor": 2,
+     "close": 0
+    },
+    "helper": {
+     "calls": 3,
+     "chars": 407,
+     "status_calls": 0,
+     "status_chars": 0,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "4",
+     "annexes": [],
+     "annex_chars": 0
+    },
+    "outcome": "Night watch: monitoring only; stopped: no-worthwhile-work (outside 6-22 Chicago window); resume: window opens 12:00Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 182,
+    "next_due_utc": "2026-12-17T09:43Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 8.0,
+    "budget_used_hours_7d": 27.0,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Outside the operating window (opens 2026-12-17T12:00Z): only the monitoring pass is eligible. Monitor done: site 4/4 200, 4 browser landings, 0 tour requests, 0 org replies, no new merges. No ready tasks; plan, sweep, frontier and package not due; fallback resting until 09:43Z and not eligible at night; ACQ-1009 waits on Joseph (package decision C).",
+    "resume_when": "Operating window opens 2026-12-17T12:00Z (ACQ-1069, 1070, 1144, 1149, 1201 due; package cut 14:00Z); or next night-watch monitor due",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 187,
+     "ready_end": 187,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": false
+   },
    {
     "run": "cse_014eaiSf9EaVoCnD75ZfsoXC",
     "start_utc": "2026-12-17T03:41Z",
@@ -42492,144 +42566,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSawot3t13FarEyLtpb",
-    "start_utc": "2026-12-14T02:02Z",
-    "end_utc": "2026-12-14T02:17Z",
-    "launch": "completion of cse_014eaiSefyzCP6vqeRWXKhWL",
-    "time_by_kind": {
-     "lab": 4,
-     "tasks": 10,
-     "projects": 1,
-     "close": 1
-    },
-    "helper": {
-     "calls": 48,
-     "chars": 55401,
-     "status_calls": 1,
-     "status_chars": 28402,
-     "refused": 6
-    },
-    "refused_by": {
-     "project-discover: An empty sprint is the record of": 5,
-     "close: THE LAB IS OPEN a lens is": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "keep"
-     ],
-     "annex_chars": 4767
-    },
-    "outcome": "Worked: five lab sprints; built ACQ-1023, ACQ-1024, ACQ-1025, closure_watch --flags and two research notes; PJ25 parked; X08 read; stopped: context-full; resume: next session at once",
-    "done": 0,
-    "changed": 8,
-    "tasks": "ACQ-1023 waiting_on_data (15 Dec), ACQ-1024 waiting_on_data (31 Dec), ACQ-1025 waiting_on_data (5 Jan)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T03:36Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 10.6,
-    "budget_used_hours_7d": 28.7,
-    "productive_min": 16,
-    "deliverables": [
-     "lab:local-seo built task:ACQ-1023",
-     "lab:markets built task:ACQ-1024",
-     "lab:seekers built packet:ops/research/closure_watch.py, task:ACQ-1024",
-     "lab:open-field built packet:ops/research/before-first-contact-2026-12-14.md, task:ACQ-1025",
-     "project:PJ25 investigate",
-     "lab:retrospective built packet:ops/research/retrospective-2026-12-14.md"
-    ],
-    "stop_reason": "context-full",
-    "considered": "no meter shown. Filled by: the 30,000-character Control procedure, the first status with addenda (about 26,000 characters), five sub-agent reports (about 2,500 each), GROWTH-LOOP learned/assumptions/idea bank sections, project and lab log prints, and guide text extracts. Lenses: local-seo built ACQ-1023; markets built ACQ-1024 (CMS SFF); seekers built closure_watch --flags and widened ACQ-1024 (19 of 72 nearby homes carry the abuse icon); open-field built before-first-contact research and ACQ-1025 (WelcomeHome 3 Dec 2026: 71% want pricing first); retrospective parked PJ25 and wrote retrospective-2026-12-14 plus a RULE CHALLENGE on night-lab saturation; experiments read X08 (keep to 28 Dec),…",
-    "resume_when": "next session at once while the window is open (closes 04:00Z); sweeps draft-review and publish-ready at 03:36Z; package and ACQ-1011 at 14 Dec 12:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 61,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "retrospective",
-       "project": null
-      },
-      {
-       "lens": "open-field",
-       "project": null
-      },
-      {
-       "lens": "seekers",
-       "project": null
-      },
-      {
-       "lens": "markets",
-       "project": null
-      },
-      {
-       "lens": "local-seo",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "experiments"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 266,
-     "ready_end": 266,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "packet:ops/research/retrospective-2026-12-14.md",
-      "packet:ops/research/before-first-contact-2026-12-14.md",
-      "task:ACQ-1025",
-      "packet:ops/research/closure_watch.py",
-      "task:ACQ-1024",
-      "task:ACQ-1024",
-      "task:ACQ-1023"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens experiments",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-17T03:43Z",
+   "written_utc": "2026-12-17T08:58Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-17T08:43Z",
-     "what": "night watch: monitoring pass"
-    },
     {
      "utc": "2026-12-17T09:43Z",
      "what": "backlog discovery"
@@ -42649,6 +42591,10 @@
     {
      "utc": "2026-12-17T12:00Z",
      "what": "ACQ-1149"
+    },
+    {
+     "utc": "2026-12-17T12:00Z",
+     "what": "ACQ-1201"
     }
    ]
   },
@@ -42727,7 +42673,7 @@
    "merged_main": "6a9b255a",
    "supervisor_note": "2026-12-16T15:30Z: #357 MERGED by the supervising session as you cut it (main 6a9b255a). Everything passed: the suites, the pay plan, the gate 381 of 381, and 207 of 207 quotations by my own fetch; I read Public Act 104-0674 in full text and found every VA rate on VA.gov. Nothing to correct. Two notes for later, neither a task: (1) the sentence 'the center told this guide on 15 December 2026 that the guide's line about it was not accurate' is right for now and goes when the center's own wording arrives; (2) the package text named what it left out and why, which made the review quick."
   },
-  "next_discovery": "Window reopens 12:00Z with ACQ-1069, ACQ-1070, ACQ-1144, ACQ-1149 due; night watch at about 09:00Z; package cut 14:00Z. Waiting on Joseph: ACQ-1009 (tour-form source tags) and the open review PRs.",
+  "next_discovery": "Window opens 12:00Z: ACQ-1069, 1070, 1144, 1149, 1201 come due; package cut 14:00-15:00Z. Waiting on Joseph: decision A (phone number) and C (ACQ-1009 source tags).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
