@@ -832,34 +832,34 @@
    "found_utc": "2026-12-17T13:54Z"
   },
   {
-   "id": "ACQ-1285",
-   "task": "Fix PR #367: tools/test_discharge_questions_pdf.py fails ('reviewed date matches the guide: illinois-medicaid-pending-nursing-home'), because the PR moves that guide's reviewed date without regenerating the hospital-discharge-questions PDF (or adding 'listed'). Make the PR pass every suite without loosening the test.",
+   "id": "ACQ-1287",
+   "task": "Verify the sentences commit 5656cbd changed (the discharge-questions printable's review date for illinois-medicaid-pending-nursing-home) on PR #367",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "fix-pr:367",
+   "key": "verify-live:illinois-medicaid-pending-nursing-home:5656cbd",
    "priority": 1,
-   "evidence": "package cut 17 Dec 2026: suite run on the package branch; main passes the same test",
-   "expected_tour_acquisition_value": "a verified correction reaches families in the next package instead of waiting",
+   "evidence": "PR #367, commit 5656cbd",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "the PR passes test_discharge_questions_pdf.py and every other suite; line in the PR body",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-17T14:02Z"
+   "found_utc": "2026-12-17T14:08Z"
   },
   {
-   "id": "ACQ-1286",
-   "task": "Fix PR #369: tools/test_discharge_questions_pdf.py fails ('reviewed date matches the guide: illinois-nursing-home-bed-hold-hospitalization'), because the PR moves that guide's reviewed date without regenerating the hospital-discharge-questions PDF (or adding 'listed'). Make the PR pass every suite without loosening the test.",
+   "id": "ACQ-1288",
+   "task": "Verify the sentences commit 8f5fb47 changed (the discharge-questions printable's review date for illinois-nursing-home-bed-hold-hospitalization) on PR #369",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "fix-pr:369",
+   "key": "verify-live:illinois-nursing-home-bed-hold-hospitalization:8f5fb47",
    "priority": 1,
-   "evidence": "package cut 17 Dec 2026: suite run on the package branch; main passes the same test",
-   "expected_tour_acquisition_value": "a verified correction reaches families in the next package instead of waiting",
+   "evidence": "PR #369, commit 8f5fb47",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "the PR passes test_discharge_questions_pdf.py and every other suite; line in the PR body",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-17T14:02Z"
+   "found_utc": "2026-12-17T14:08Z"
   }
  ],
  "completed": [
@@ -33692,6 +33692,50 @@
    },
    "done_utc": "2026-12-17T14:07Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-1285",
+   "task": "Fix PR #367: tools/test_discharge_questions_pdf.py fails ('reviewed date matches the guide: illinois-medicaid-pending-nursing-home'), because the PR moves that guide's reviewed date without regenerating the hospital-discharge-questions PDF (or adding 'listed'). Make the PR pass every suite without loosening the test.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "fix-pr:367",
+   "priority": 1,
+   "evidence": "package cut 17 Dec 2026: suite run on the package branch; main passes the same test",
+   "expected_tour_acquisition_value": "a verified correction reaches families in the next package instead of waiting",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the PR passes test_discharge_questions_pdf.py and every other suite; line in the PR body",
+   "status": "done",
+   "found_utc": "2026-12-17T14:02Z",
+   "result": "Commit 5656cbd on PR #367: the hospital-discharge-questions printable (tools/discharge_questions_sheet.mjs) now prints illinois-medicaid-pending-nursing-home's review date as the guide shows it on this branch, 16 December 2026, and the PDF was regenerated. test_discharge_questions_pdf.py now passes (it failed in the 17 Dec package cut); test.js 837/837; check-guides 8979/0; every tools/test_*.py passes. Reader check queued.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "5656cbd"
+   },
+   "done_utc": "2026-12-17T14:08Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-1286",
+   "task": "Fix PR #369: tools/test_discharge_questions_pdf.py fails ('reviewed date matches the guide: illinois-nursing-home-bed-hold-hospitalization'), because the PR moves that guide's reviewed date without regenerating the hospital-discharge-questions PDF (or adding 'listed'). Make the PR pass every suite without loosening the test.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "fix-pr:369",
+   "priority": 1,
+   "evidence": "package cut 17 Dec 2026: suite run on the package branch; main passes the same test",
+   "expected_tour_acquisition_value": "a verified correction reaches families in the next package instead of waiting",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the PR passes test_discharge_questions_pdf.py and every other suite; line in the PR body",
+   "status": "done",
+   "found_utc": "2026-12-17T14:02Z",
+   "result": "Commit 8f5fb47 on PR #369: the hospital-discharge-questions printable (tools/discharge_questions_sheet.mjs) now prints illinois-nursing-home-bed-hold-hospitalization's review date as the guide shows it on this branch, 16 December 2026, and the PDF was regenerated. test_discharge_questions_pdf.py now passes (it failed in the 17 Dec package cut); test.js 837/837; check-guides 8979/0; every tools/test_*.py passes. Reader check queued.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "8f5fb47"
+   },
+   "done_utc": "2026-12-17T14:08Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -33702,7 +33746,7 @@
   "picked": "ACQ-1070 done, ACQ-1069 done, ACQ-1149 done, ACQ-1201 done, ACQ-1266..1268 done, ACQ-1270..1273 done, ACQ-1144 waiting_on_data (#346 open), ACQ-1269 ready",
   "why": "Worked: 3 review PRs (#379 complaint guide P.A. 104-0778, #380 VA stipend locality, #381 new serious-mental-illness guide), all reader-verified; look-back verdict holds; site-health clean; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1284 done 2026-12-17T14:07Z: Package PR #383 (claude/package-20261217, head aa253d9a). It contains 16 PRs: #347 (accuracy), #345, #346, #356, #361, #363, #364, #365, #370, #371, #373, #375…",
+ "last_verified_action": "ACQ-1286 done 2026-12-17T14:08Z: Commit 8f5fb47 on PR #369: the hospital-discharge-questions printable (tools/discharge_questions_sheet.mjs) now prints illinois-nursing-home-bed-hold-hospitali…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -34758,17 +34802,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbEBdSLwMaLHKhbv9o",
-   "utc": "2026-12-17T14:07Z",
+   "utc": "2026-12-17T14:08Z",
    "since_utc": "2026-12-17T12:55Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 3976,
+    "tasks": 4028,
     "projects": 29,
     "planning": 79,
     "discovery": 105,
     "lab": 155
    },
-   "mark_utc": "2026-12-17T14:07:24Z",
+   "mark_utc": "2026-12-17T14:08:16Z",
    "deliverables": [
     "pr:382",
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
@@ -34782,9 +34826,15 @@
     "lab:conversion built pr:378, task:ACQ-1281, step:PJ06",
     "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
     "resource:drafts eaf412e",
-    "publish_pr:383"
+    "publish_pr:383",
+    "correction:5656cbd",
+    "correction:8f5fb47"
    ],
-   "productive_min": 18
+   "productive_min": 19,
+   "current": {
+    "what": "ACQ-1287",
+    "since_utc": "2026-12-17T14:08Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
