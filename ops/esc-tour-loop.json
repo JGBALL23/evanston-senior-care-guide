@@ -800,7 +800,7 @@
   },
   {
    "id": "ACQ-1282",
-   "task": "Apply the recommended addition from the reader review of f4daf35 to licensed-assisted-living-evanston-idph-list (PR #378): one sentence pointing families looking at an establishment with an Alzheimer's Special Care Program to the memory-care guide's tour questions; one commit on #378 after today's package cut (or a new review PR if #378 is merged), then one reader check",
+   "task": "Apply the recommended addition from the reader review of f4daf35 to licensed-assisted-living-evanston-idph-list (PR #378): one sentence pointing families looking at an establishment with an Alzheimer's Special Care Program to the memory-care guide's tour questions; one commit on #378 after today's package cut (or a new review PR if #378 is merged), then one reader check; in the same commit, one sentence (as on the towns-around-Evanston page) saying Trulee Evanston appears twice on the lookup, with different licensees after a change of ownership, and that its row gives the record with the most recent license start date (IDPH lookup read 17 Dec 2026: older record licensee TRULEE EVANSTON, 02/25/2026-02/24/2027; newer Evanston Opco 1 LLC, 11/01/2026-02/28/2027)",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
@@ -34802,17 +34802,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbEBdSLwMaLHKhbv9o",
-   "utc": "2026-12-17T14:08Z",
+   "utc": "2026-12-17T14:09Z",
    "since_utc": "2026-12-17T12:55Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 4028,
+    "tasks": 4086,
     "projects": 29,
     "planning": 79,
     "discovery": 105,
-    "lab": 155
+    "lab": 155,
+    "discovery: nothing found": 0
    },
-   "mark_utc": "2026-12-17T14:08:16Z",
+   "mark_utc": "2026-12-17T14:09:14Z",
    "deliverables": [
     "pr:382",
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
@@ -34830,11 +34831,7 @@
     "correction:5656cbd",
     "correction:8f5fb47"
    ],
-   "productive_min": 19,
-   "current": {
-    "what": "ACQ-1287",
-    "since_utc": "2026-12-17T14:08Z"
-   }
+   "productive_min": 19
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -44317,6 +44314,16 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-17T14:09Z",
+     "run": "cse_014eaiSbEBdSLwMaLHKhbv9o",
+     "key": "quality-evanston-licensed-list-facts-vs-idph-1217",
+     "avenue": "quality",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "17 Dec 2026: the live licensed-assisted-living-evanston-idph-list (main) was compared field by field with IDPH's Facility Lookup, re-read today by headless browser (all four records and the second Trulee record: License Information and Facility tabs). Every licensee, license expiry, unit count and Alzheimer's Special …"
+    },
+    {
      "utc": "2026-12-17T13:28Z",
      "run": "cse_014eaiSbEBdSLwMaLHKhbv9o",
      "key": "search-idph-lookup-readable-near-evanston-towns",
@@ -45872,17 +45879,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 4 Dec 2026: web results for Ridgeville Park District senior programs; ridgeville.org listed (direct fetch of ridgevillepd.org unreachable from here). It describes year-round youth and adult programming and free community events; no older-adult program page or resource list was found; the only senior-specific clas…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T18:20Z",
-     "run": "cse_014eaiSeRAWa1xaXeybm4JHM",
-     "key": "frontier-f873",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 4 Dec 2026 (curl, 200): chicagolighthouse.org/resource-guide/ still carries 'Would like to recommend a resource.' with published addresses, a 'Resources for Seniors' section, a 'Low Vision Services' section and Evanston entries. Clean: the proposal (both bodies) matches the page as it reads today; the operator co…",
      "verdict": "drop"
     }
    ],
