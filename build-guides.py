@@ -296,6 +296,21 @@ SRC = {
     "hb4700_status": ('Illinois General Assembly \u2014 Bill Status of HB 4700 '
                       '(104th General Assembly)',
                       'https://ftp.ilga.gov/Legislation/104/BillStatus/HTML/10400HB4700.html'),
+    # Added 17 Dec 2026 (ESCG worker ACQ-1201) for the serious-mental-illness
+    # guide. 210 ILCS 9/75 read on ftp.ilga.gov (ILGA's file repository) 17 Dec
+    # 2026: (c)(6) severe mental illness, dementia carve-out. HFS SLP screening
+    # notice of 20 Feb 2019 and the Department on Aging's Ombudsman facility
+    # types list read the same day.
+    "ilcs_210_9_75": ('Assisted Living and Shared Housing Act, 210 ILCS 9/75 \u2014 '
+                      'Residency requirements',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K75.htm'),
+    "hfs_slp_screening_2019": ('Illinois HFS Provider Notice, 20 February 2019 \u2014 '
+                               'Preadmission and Conversion Screenings for the Supportive '
+                               'Living Program',
+                               'https://hfs.illinois.gov/medicalproviders/notices/notice.prn190220a.html'),
+    "idoa_facility_types": ('Illinois Department on Aging \u2014 Long-Term Care Ombudsman '
+                            'Program: facility types in Illinois (PDF)',
+                            'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/programs/ltcombudsman/documents/facility-types-in-illinois-with-description-and-laws-and-regs-and-where-to-file-complaint.pdf'),
     "pa_104_0589": ('Public Act 104-0589 \u2014 amends 210 ILCS 9/15',
                     'https://ilga.gov/Legislation/PublicActs/View/104-0589'),
     # P.A. 104-0666 (HB 4612), eff. 1-1-27, read 13 Dec 2026 on ftp.ilga.gov
@@ -23062,6 +23077,138 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "parent-serious-mental-illness-care-illinois",
+        "reviewed": "2026-12-17",
+        "title": "Serious Mental Illness: Where an Older Parent Can Live in Illinois",
+        "h1": "My older parent has schizophrenia or bipolar disorder and needs more care: where can they live in Illinois?",
+        "desc": ("Illinois assisted living may not accept a severe mental illness as "
+                 "the law defines it. Supportive living, nursing homes and SMHRFs "
+                 "screen instead."),
+        "intent": "schizophrenia bipolar serious mental illness older parent assisted living supportive living nursing home illinois",
+        "bridge": ("Knowing which settings the rules leave open is a different "
+                   "question from knowing which one can meet your parent&rsquo;s "
+                   "day-to-day needs now."),
+        "answer": ("<strong>Licensed assisted living in Illinois may not accept a "
+                   "person with a &ldquo;severe mental illness&rdquo; as the Assisted "
+                   "Living and Shared Housing Act defines it, but the other settings "
+                   "screen the person rather than the diagnosis.</strong> "
+                   "Illinois&rsquo;s Supportive Living Program says no one is excluded "
+                   "&ldquo;based solely on the diagnosis of a mental illness&rdquo; when "
+                   "the State&rsquo;s screeners find them eligible; a Medicaid-certified "
+                   "nursing home screens every applicant for serious mental illness "
+                   "before admission; and Specialized Mental Health Rehabilitation "
+                   "Facilities serve adults with serious mental illness."),
+        "sources": srcs("ilcs_210_9_75", "hfs_slp_hcbs", "hfs_slp_screening_2019",
+                        "hfs_preadmission_notice", "idoa_facility_types",
+                        "idoa_ombudsman"),
+        "body": [
+            ("What Illinois assisted living law says", [
+                "<p>Section 75 of the Assisted Living and Shared Housing Act, the law "
+                "that licenses assisted living and shared housing establishments in "
+                "Illinois, lists the people an establishment may not take in. It "
+                "says: &ldquo;A person shall not be accepted for residency if&rdquo;, "
+                "and item (6) of that list is &ldquo;the person has a severe mental "
+                "illness&rdquo;.</p>",
+                "<p>The same item defines the term for that section, and the "
+                "definition is narrower than a diagnosis. It covers a major mental "
+                "disorder &ldquo;where the individual is a person with a substantial "
+                "disability due to mental illness in the areas of self-maintenance, "
+                "social functioning, activities of community living and work "
+                "skills&rdquo;, where the disability &ldquo;is expected to be present "
+                "for a period of not less than one year&rdquo;. It ends: &ldquo;but "
+                "does not mean Alzheimer&#x27;s disease and other forms of dementia "
+                "based on organic or physical disorders&rdquo;. So a parent with "
+                "dementia is not excluded by this item, and whether a parent with "
+                "schizophrenia or bipolar disorder is depends on how the illness "
+                "affects them, which the law does not leave to a diagnosis "
+                "alone.</p>",
+                "<p>The same list also excludes a person who &ldquo;poses a serious "
+                "threat to himself or herself or to others&rdquo;, whatever the "
+                "cause. <a href=\"/guides/who-qualifies-for-assisted-living-illinois/\">"
+                "Does my parent qualify for assisted living?</a> goes through the "
+                "rest of the list.</p>",
+            ]),
+            ("Supportive living: the diagnosis alone does not rule a parent out", [
+                "<p>The Supportive Living Program is the Medicaid-funded "
+                "assisted-living-style program run by the Department of Healthcare "
+                "and Family Services (HFS). Its page lists the eligible population "
+                "as &ldquo;Persons ages 22-64 years with a physical disability or "
+                "persons aged 65 or over&rdquo;, and says: &ldquo;No person shall be "
+                "improperly excluded from or denied participation in the SLP based "
+                "solely on the diagnosis of a mental illness if the State&#x27;s "
+                "designated screeners find the individual otherwise eligible and "
+                "appropriate for services within the Program.&rdquo; It adds that "
+                "after the screening, &ldquo;the SLP Providers shall individually "
+                "assess each eligible applicant in order to determine whether the SLP "
+                "Provider can meet the person&#x27;s needs.&rdquo;</p>",
+                "<p>An HFS notice to supportive living providers dated February 20, "
+                "2019, on the preadmission screening, says: &ldquo;The presence of a "
+                "serious mental illness does not automatically preclude the "
+                "individual&rsquo;s admission to the SLP.&rdquo; Where the screen "
+                "suggests a mental illness, the notice says the Department of Human "
+                "Services&rsquo; Division of Mental Health&rsquo;s designated agency "
+                "&ldquo;completes the additional evaluation to determine the "
+                "seriousness and persistence of risks and needs related to any "
+                "serious mental illness and whether these exceed the capacity of the "
+                "SLP.&rdquo; If it finds needs the program cannot meet, the notice "
+                "says the person &ldquo;will be determined to not be appropriate for "
+                "SLP admission.&rdquo;</p>",
+                "<p><a href=\"/guides/illinois-supportive-living-program/\">The "
+                "Supportive Living Program guide</a> explains how the program is paid "
+                "for and how it differs from licensed assisted living.</p>",
+            ]),
+            ("Nursing homes: a mental-health screen before admission", [
+                "<p>An HFS provider notice of 4 April 2017 on pre-admission screening "
+                "says the PASRR process at a Medicaid-certified nursing facility "
+                "requires that all applicants &ldquo;Be evaluated for serious mental "
+                "illness (SMI) and/or Intellectual/Developmental Disability "
+                "(I/DD).&rdquo; A person with a suspicion of serious mental illness "
+                "is referred on, and where an in-depth evaluation is needed it is "
+                "&ldquo;called &quot;Level II&quot; PASRR&rdquo;, which, the notice "
+                "says, provides &ldquo;a determination of need, determination of "
+                "appropriate setting, and a set of recommendations for services&rdquo;. "
+                "<a href=\"/guides/illinois-nursing-home-preadmission-screening/\">"
+                "Illinois nursing home pre-admission screening</a> explains who does "
+                "these checks and when.</p>",
+            ]),
+            ("Specialized Mental Health Rehabilitation Facilities", [
+                "<p>Illinois also licenses Specialized Mental Health Rehabilitation "
+                "Facilities under the Specialized Mental Health Rehabilitation Act "
+                "(210 ILCS 49) and 77 Ill. Admin. Code 380. The Department on "
+                "Aging&rsquo;s Long-Term Care Ombudsman list of facility types says "
+                "they provide rehabilitation, crisis stabilization and stabilization "
+                "after a crisis, and &ldquo;provide transitional living assistance to "
+                "prepare those with serious mental illness to reintegrate "
+                "successfully into community living settings.&rdquo; The same list "
+                "names the Illinois Department of Public Health, 1-800-252-4343, for "
+                "complaints about them, alongside the Long-Term Care Ombudsman "
+                "Program.</p>",
+            ]),
+            ("Questions to ask, and who to call", [
+                "<ul>"
+                "<li>Ask your parent&rsquo;s psychiatrist or mental-health provider "
+                "to describe, in writing, how the illness affects daily life now: "
+                "self-care, getting along with others, managing medication. That is "
+                "what the assisted living definition and the screens look at.</li>"
+                "<li>Ask an assisted living community how it applies Section 75 to "
+                "your parent, and ask for its answer in writing.</li>"
+                "<li>For supportive living or a nursing home, ask who will do the "
+                "screen, when, and what happens if the evaluation says the setting "
+                "cannot meet your parent&rsquo;s needs.</li>"
+                "</ul>",
+                "<p>For a question or a concern about a care facility, the "
+                "Long-Term Care Ombudsman Program is free and confidential; "
+                '<a href="/guides/illinois-care-facility-complaint/">How to report a '
+                "problem at an Illinois care facility</a> gives its number and "
+                "IDPH&rsquo;s.</p>",
+                "<p>If you are still working out what level of care fits, the free <a "
+                "href=\"/\">six-question assessment</a> on this site walks through "
+                "that question. It asks for no name, no email and no phone number to "
+                "see results, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -23466,7 +23613,7 @@ RELATED = {
     "illinois-supportive-living-program": [
         "illinois-pace-program",
         "pay-for-memory-care-illinois",
-        "assisted-living-money-runs-out-illinois"],
+        "parent-serious-mental-illness-care-illinois"],
     # 11 Dec 2026 (ESCG worker ACQ-851): the closing guide replaces the
     # complaint guide here (the complaint guide keeps four other inbound links).
     "check-illinois-inspection-records": [
@@ -24052,7 +24199,7 @@ RELATED = {
     "who-qualifies-for-assisted-living-illinois": [
         "illinois-assisted-living-involuntary-move-out",
         "illinois-memory-care-assisted-living",
-        "home-care-or-assisted-living-illinois"],
+        "parent-serious-mental-illness-care-illinois"],
     # Smoking guide, 15 Dec 2026 (ESCG worker ACQ-1119): named from the camera
     # guide and the holiday-week touring guide.
     "parent-smokes-assisted-living-nursing-home-illinois": [
@@ -24067,6 +24214,14 @@ RELATED = {
         "what-illinois-assisted-living-must-provide",
         "assisted-living-come-and-go-illinois",
         "illinois-care-facility-complaint"],
+    # Serious-mental-illness guide, 17 Dec 2026 (ESCG worker ACQ-1201): named
+    # from the who-qualifies guide (replacing the home-care-or-assisted-living
+    # guide, which keeps seven inbound) and the Supportive Living Program guide
+    # (replacing the money-runs-out guide, which keeps two).
+    "parent-serious-mental-illness-care-illinois": [
+        "who-qualifies-for-assisted-living-illinois",
+        "illinois-supportive-living-program",
+        "illinois-nursing-home-preadmission-screening"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -25069,6 +25224,11 @@ CARDS = {
         "The state's assisted living page sets no minimum age, Medicare pays "
         "for no long-term care, and state programs draw age lines at 60, 64 "
         "and 65."),
+    "parent-serious-mental-illness-care-illinois": (
+        "Getting oriented",
+        "Serious mental illness: where a parent can live",
+        "What Illinois assisted living law says about severe mental illness, "
+        "and how supportive living, nursing homes and SMHRFs screen instead."),
     "who-qualifies-for-assisted-living-illinois": (
         "Getting oriented",
         "Does my parent qualify for assisted living?",
