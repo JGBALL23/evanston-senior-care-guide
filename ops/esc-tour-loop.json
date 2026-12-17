@@ -631,28 +631,6 @@
    "found_utc": "2026-12-14T17:13Z"
   },
   {
-   "id": "ACQ-1070",
-   "task": "Complaint guide: add the nursing-home incident report duty from 1 Jan 2027 (Public Act 104-0778, 210 ILCS 45/3-610.5) as one sourced sentence in the IDPH Central Complaint Registry section, as a review PR against main once PR #319 (same guide, same sources line) is merged or closed",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "plan",
-   "key": "improve:complaint-guide-pa-104-0778",
-   "evidence": "Public Act 104-0778 (HB 4868) read 14 Dec 2026 on ftp.ilga.gov/Public Acts/104/104-0778.htm: 'Each facility shall notify the Department of any incident or accident that results in serious physical harm or injury to a resident or any situation in which a resident requires immediate medical attention, including admission to a hospital'; '...notify the appropriate regional office of the Department within 24 hours after each reportable incident or accident'; narrative summary 'within 5 business days'. Bill status XML 10400HB4868.xml read 14 Dec 2026: 'Effective Date January 1, 2027', 'Public Act 104-0778'. Site on main has no mention (grep 0778 / 3-610.5). Complaint guide position 11.4 (PJ30 baseline). Scan: ops/research/illinois-2027-laws-gap-scan-2026-12-14.md",
-   "expected_tour_acquisition_value": "keeps a decision-stage page that ranks near page one current for a law that starts 1 Jan 2027; families whose parent was hurt in a nursing home compare settings, and the page's next step leads to the tour checklist",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 2,
-   "not_before_utc": "2026-12-17T12:00Z",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR open against main with the sentence, the two sources (PA 104-0778 and HB 4868 bill status) and an independent reader's verdict holds on the changed sentence; suites pass",
-   "score": 4.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-14T21:03Z",
-   "waiting_for": "PR #319 merged or closed (it edits the same guide and its sources line); then build from current main",
-   "note": "17 Dec 2026 recheck: new Chicago day, the daily allowance it waited for has room; ready."
-  },
-  {
    "id": "ACQ-1072",
    "task": "Evanston who-to-call guide: does its title match the 'Evanston senior services' searches it shows for?",
    "workstream": "search",
@@ -881,21 +859,6 @@
    "found_utc": "2026-12-17T00:57Z",
    "not_before_utc": "2026-12-18T14:00Z",
    "note": "17 Dec 2026: topic qualifies, but DEMAND.md ## Open already lists three topics (read on drafts 17 Dec), so no entry is written now; reopens after the daily drafts routine of 18 Dec may have moved one to Done."
-  },
-  {
-   "id": "ACQ-1266",
-   "task": "Verify the addition to illinois-care-facility-complaint (commit 73bf8e3 on claude/complaint-incident-report-2027, P.A. 104-0778)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-care-facility-complaint:73bf8e3",
-   "priority": 1,
-   "evidence": "commit 73bf8e3 on claude/complaint-incident-report-2027 (ACQ-1070)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-17T12:21Z"
   }
  ],
  "completed": [
@@ -33225,6 +33188,63 @@
    },
    "done_utc": "2026-12-17T12:22Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1266",
+   "task": "Verify the addition to illinois-care-facility-complaint (commit 73bf8e3 on claude/complaint-incident-report-2027, P.A. 104-0778)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-care-facility-complaint:73bf8e3",
+   "priority": 1,
+   "evidence": "commit 73bf8e3 on claude/complaint-incident-report-2027 (ACQ-1070)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T12:21Z",
+   "result": "Independent reader (agent with fresh context, this session) checked commit 73bf8e3 on claude/complaint-incident-report-2027: 1 changed quotation FOUND word for word (Sec. 3-610.5(a)); 24 h / 5 business days match 3-610.5(b) as enacted; effective date January 1, 2027 matches HB 4868 status; scope same; both source links 200. Scope defects 0, corrections 0. Corrections verified. Note outside the commit: footer read date 25 Nov 2026.",
+   "sources": [
+    "https://ftp.ilga.gov/Public%20Acts/104/104-0778.htm",
+    "https://ftp.ilga.gov/Legislation/104/BillStatus/HTML/10400HB4868.html"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-care-facility-complaint.md"
+   },
+   "done_utc": "2026-12-17T12:23Z"
+  },
+  {
+   "id": "ACQ-1070",
+   "task": "Complaint guide: add the nursing-home incident report duty from 1 Jan 2027 (Public Act 104-0778, 210 ILCS 45/3-610.5) as one sourced sentence in the IDPH Central Complaint Registry section, as a review PR against main once PR #319 (same guide, same sources line) is merged or closed",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "improve:complaint-guide-pa-104-0778",
+   "evidence": "Public Act 104-0778 (HB 4868) read 14 Dec 2026 on ftp.ilga.gov/Public Acts/104/104-0778.htm: 'Each facility shall notify the Department of any incident or accident that results in serious physical harm or injury to a resident or any situation in which a resident requires immediate medical attention, including admission to a hospital'; '...notify the appropriate regional office of the Department within 24 hours after each reportable incident or accident'; narrative summary 'within 5 business days'. Bill status XML 10400HB4868.xml read 14 Dec 2026: 'Effective Date January 1, 2027', 'Public Act 104-0778'. Site on main has no mention (grep 0778 / 3-610.5). Complaint guide position 11.4 (PJ30 baseline). Scan: ops/research/illinois-2027-laws-gap-scan-2026-12-14.md",
+   "expected_tour_acquisition_value": "keeps a decision-stage page that ranks near page one current for a law that starts 1 Jan 2027; families whose parent was hurt in a nursing home compare settings, and the page's next step leads to the tour checklist",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "not_before_utc": "2026-12-17T12:00Z",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open against main with the sentence, the two sources (PA 104-0778 and HB 4868 bill status) and an independent reader's verdict holds on the changed sentence; suites pass",
+   "score": 4.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-14T21:03Z",
+   "waiting_for": "PR #319 merged or closed (it edits the same guide and its sources line); then build from current main",
+   "note": "17 Dec 2026 recheck: new Chicago day, the daily allowance it waited for has room; ready.",
+   "result": "Review PR #379 against main (branch claude/complaint-incident-report-2027, commit 73bf8e3): one paragraph in the IDPH Central Complaint Registry section of illinois-care-facility-complaint on the nursing-home incident report duty from 1 Jan 2027 (P.A. 104-0778, 210 ILCS 45/3-610.5: report to IDPH regional office within 24 h, narrative within 5 business days), sources PA 104-0778 and HB 4868 bill status, both read 17 Dec 2026. Suites: build ok, test.js 837/837, check-guides 8979/8979, citations 5 dead (same 5 on main, other pages), mobile-nav SKIP; quotecheck 9/9. Independent reader (ACQ-1266): Corrections verified, 0 scope defects. Tests changed: none.",
+   "sources": [
+    "https://ftp.ilga.gov/Public%20Acts/104/104-0778.htm",
+    "https://ftp.ilga.gov/Legislation/104/BillStatus/HTML/10400HB4868.html"
+   ],
+   "deliverable": {
+    "type": "pr",
+    "ref": "#379"
+   },
+   "done_utc": "2026-12-17T12:23Z"
   }
  ],
  "blocked": [],
@@ -33235,7 +33255,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside 6-22 Chicago window); resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1069 done 2026-12-17T12:22Z: Verdict: the page holds; nothing added. Read 17 Dec 2026: HFS brochure HFS 3191 (hfs3191.html) under 'Transfer of Resources to Qualify for Medical Benefits' an…",
+ "last_verified_action": "ACQ-1070 done 2026-12-17T12:23Z: Review PR #379 against main (branch claude/complaint-incident-report-2027, commit 73bf8e3): one paragraph in the IDPH Central Complaint Registry section of ill…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -34274,16 +34294,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdSHx3sWUe2zRDcw1N",
-   "utc": "2026-12-17T12:22Z",
+   "utc": "2026-12-17T12:23Z",
    "since_utc": "2026-12-17T12:11Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 711
+    "tasks": 731
    },
-   "mark_utc": "2026-12-17T12:22:51Z",
+   "mark_utc": "2026-12-17T12:23:11Z",
    "productive_min": 2,
    "deliverables": [
-    "verdict:illinois-medicaid-look-back-period"
+    "verdict:illinois-medicaid-look-back-period",
+    "verification:ops/reviews/live/illinois-care-facility-complaint.md",
+    "pr:#379"
    ]
   },
   "monitor": {
