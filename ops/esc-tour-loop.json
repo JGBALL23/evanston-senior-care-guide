@@ -799,24 +799,6 @@
    "note": "17 Dec 2026: topic qualifies, but DEMAND.md ## Open already lists three topics (read on drafts 17 Dec), so no entry is written now; reopens after the daily drafts routine of 18 Dec may have moved one to Done."
   },
   {
-   "id": "ACQ-1282",
-   "task": "Apply the recommended addition from the reader review of f4daf35 to licensed-assisted-living-evanston-idph-list (PR #378): one sentence pointing families looking at an establishment with an Alzheimer's Special Care Program to the memory-care guide's tour questions; one commit on #378 after today's package cut (or a new review PR if #378 is merged), then one reader check; in the same commit, one sentence (as on the towns-around-Evanston page) saying Trulee Evanston appears twice on the lookup, with different licensees after a change of ownership, and that its row gives the record with the most recent license start date (IDPH lookup read 17 Dec 2026: older record licensee TRULEE EVANSTON, 02/25/2026-02/24/2027; newer Evanston Opco 1 LLC, 11/01/2026-02/28/2027)",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "improve:licensed-list-memory-care-tour-questions",
-   "priority": 2,
-   "evidence": "ops/reviews/live/licensed-assisted-living-evanston-idph-list.md, reader review 2026-12-17 of f4daf35; IDPH Alzheimer's plan 2026-2029, 'Quality Care Measures'",
-   "expected_tour_acquisition_value": "Memory-care searchers on the licensed list get the dementia-specific tour questions before a visit",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "one commit with the sentence, suites passing, one reader check with Corrections verified",
-   "status": "ready",
-   "found_utc": "2026-12-17T13:53Z"
-  },
-  {
    "id": "ACQ-1290",
    "task": "Verify the corrections to licensed-assisted-living-near-evanston-idph-list (drafts 19af380)",
    "workstream": "build",
@@ -830,6 +812,21 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-17T14:12Z"
+  },
+  {
+   "id": "ACQ-1291",
+   "task": "Verify the sentences commit 73fc79d changed in licensed-assisted-living-evanston-idph-list (PR #378)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:licensed-assisted-living-evanston-idph-list:73fc79d",
+   "priority": 1,
+   "evidence": "PR #378, commit 73fc79d",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-17T14:19Z"
   }
  ],
  "completed": [
@@ -33794,6 +33791,31 @@
     "ref": "drafts 19af380"
    },
    "done_utc": "2026-12-17T14:12Z"
+  },
+  {
+   "id": "ACQ-1282",
+   "task": "Apply the recommended addition from the reader review of f4daf35 to licensed-assisted-living-evanston-idph-list (PR #378): one sentence pointing families looking at an establishment with an Alzheimer's Special Care Program to the memory-care guide's tour questions; one commit on #378 after today's package cut (or a new review PR if #378 is merged), then one reader check; in the same commit, one sentence (as on the towns-around-Evanston page) saying Trulee Evanston appears twice on the lookup, with different licensees after a change of ownership, and that its row gives the record with the most recent license start date (IDPH lookup read 17 Dec 2026: older record licensee TRULEE EVANSTON, 02/25/2026-02/24/2027; newer Evanston Opco 1 LLC, 11/01/2026-02/28/2027)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "improve:licensed-list-memory-care-tour-questions",
+   "priority": 2,
+   "evidence": "ops/reviews/live/licensed-assisted-living-evanston-idph-list.md, reader review 2026-12-17 of f4daf35; IDPH Alzheimer's plan 2026-2029, 'Quality Care Measures'",
+   "expected_tour_acquisition_value": "Memory-care searchers on the licensed list get the dementia-specific tour questions before a visit",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit with the sentence, suites passing, one reader check with Corrections verified",
+   "status": "done",
+   "found_utc": "2026-12-17T13:53Z",
+   "result": "Commit 73fc79d on PR #378 adds two things. (1) The reader's recommended addition: for an establishment whose record shows an Alzheimer's Special Care Program, the memory care guide has its own tour questions. (2) From the 17 Dec quality check: Trulee Evanston appears twice on the lookup with different licensees after a change of ownership, and its row gives the record with the most recent license start date (newest record: Evanston Opco 1 LLC, 11/01/2026-02/28/2027, matching the row). test.js 837/837; check-guides 8979/0; Simple First 381/381; quotecheck 1/1. This commit came after today's package cut, so it goes into the next package. Reader check: ACQ-1291.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "73fc79d"
+   },
+   "done_utc": "2026-12-17T14:19Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -33804,7 +33826,7 @@
   "picked": "ACQ-1070 done, ACQ-1069 done, ACQ-1149 done, ACQ-1201 done, ACQ-1266..1268 done, ACQ-1270..1273 done, ACQ-1144 waiting_on_data (#346 open), ACQ-1269 ready",
   "why": "Worked: 3 review PRs (#379 complaint guide P.A. 104-0778, #380 VA stipend locality, #381 new serious-mental-illness guide), all reader-verified; look-back verdict holds; site-health clean; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1289 done 2026-12-17T14:12Z: Drafts 19af380 applies both recommended additions of the review packet in one commit. (1) After the Supportive Living Program link: the HFS fact sheet's words …",
+ "last_verified_action": "ACQ-1282 done 2026-12-17T14:19Z: Commit 73fc79d on PR #378 adds two things. (1) The reader's recommended addition: for an establishment whose record shows an Alzheimer's Special Care Program, …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -34860,18 +34882,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbEBdSLwMaLHKhbv9o",
-   "utc": "2026-12-17T14:16Z",
+   "utc": "2026-12-17T14:19Z",
    "since_utc": "2026-12-17T12:55Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 4288,
+    "tasks": 4686,
     "projects": 29,
     "planning": 79,
     "discovery": 105,
     "lab": 155,
     "discovery: nothing found": 0
    },
-   "mark_utc": "2026-12-17T14:12:36Z",
+   "mark_utc": "2026-12-17T14:19:14Z",
    "deliverables": [
     "pr:382",
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
@@ -34891,12 +34913,13 @@
     "review_packet:ops/reviews/licensed-assisted-living-near-evanston-idph-list.md",
     "verification:ops/reviews/live/illinois-medicaid-pending-nursing-home.md",
     "verification:ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md",
-    "correction:drafts 19af380"
+    "correction:drafts 19af380",
+    "correction:73fc79d"
    ],
-   "productive_min": 19,
+   "productive_min": 21,
    "current": {
-    "what": "ACQ-1290",
-    "since_utc": "2026-12-17T14:12Z"
+    "what": "ACQ-1291",
+    "since_utc": "2026-12-17T14:19Z"
    }
   },
   "monitor": {
