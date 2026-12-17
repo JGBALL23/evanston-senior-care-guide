@@ -812,6 +812,25 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-17T13:23Z"
+  },
+  {
+   "id": "ACQ-1280",
+   "task": "Build on drafts the DEMAND topic 'Which assisted living and memory care places in Skokie, Wilmette and the towns next to Evanston hold an Illinois license' as a factual state-list page in the form of licensed-assisted-living-evanston-idph-list: open each IDPH Facility Lookup record (Assisted Living/Shared Housing Establishment) with a Wilmette, Lincolnwood, Morton Grove, Glenview or Niles address with the headless browser (the method of 17 Dec in ops/research/idph-evanston-al-2026-12.md), record the same fields for each (licensee, license expiry and status, units, Alzheimer's Special Care Program, latest annual survey), state that the lookup lists no establishment with a Skokie address, alphabetical, no ranking, no prices, no person's name; then quotation checker and an independent reader",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:licensed-al-near-evanston-towns",
+   "evidence": "DEMAND.md ## Open on drafts (07f3938), topic added by the ESCG worker 14 Dec 2026 and open for more than 30 hours (competitor-gap finding: directory pages own Skokie and Wilmette assisted living searches, 14 Dec). ops/research/idph-al-north-shore-list-2026-12.csv (IDPH list read 5 Dec): Wilmette 1, Lincolnwood 2, Morton Grove 2, Glenview 3, Niles 1, Skokie 0 rows, none opened. 17 Dec 2026: the lookup was read from a worker session by headless browser for the first time (ACQ-1269), so the records can be opened without the supervising session. Search presence 17 Dec: directories own 'licensed assisted living evanston illinois' and no result gives the state's record.",
+   "expected_tour_acquisition_value": "Families near Evanston comparing licensed places in the next towns get one official-source list that links the tour checklist and the Evanston list (Q1-2 local intent); a page directories cannot offer, suited to an outside listing",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "page on drafts built by build-guides.py with the five checks passing, quotecheck all FOUND, the topic moved to DEMAND.md ## Done in the build commit, the records read noted in ops/research, and a review task (key review:<slug>) queued for an independent reader",
+   "score": 3.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-17T13:28Z"
   }
  ],
  "completed": [
@@ -34619,15 +34638,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbEBdSLwMaLHKhbv9o",
-   "utc": "2026-12-17T13:26Z",
+   "utc": "2026-12-17T13:28Z",
    "since_utc": "2026-12-17T12:55Z",
    "stock_ready_start": 187,
    "time_s": {
     "tasks": 1773,
     "projects": 29,
-    "planning": 79
+    "planning": 79,
+    "discovery": 105
    },
-   "mark_utc": "2026-12-17T13:26:21Z",
+   "mark_utc": "2026-12-17T13:28:06Z",
    "deliverables": [
     "pr:382",
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
@@ -44092,9 +44112,19 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 3,
    "exhausted_max_hours": 6,
-   "exhausted_until_utc": "2026-12-17T09:43Z",
-   "empty_streak": 2,
+   "exhausted_until_utc": "",
+   "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-17T13:28Z",
+     "run": "cse_014eaiSbEBdSLwMaLHKhbv9o",
+     "key": "search-idph-lookup-readable-near-evanston-towns",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "17 Dec 2026: sources read this session: IDPH Facility Lookup (llcs.dph.illinois.gov), paged in full (653 rows) by headless browser, the first worker read of it; ops/research/idph-al-north-shore-list-2026-12.csv (5 Dec list: Wilmette 1, Lincolnwood 2, Morton Grove 2, Glenview 3, Niles 1, Skokie 0, none opened); DEMAND.…"
+    },
     {
      "utc": "2026-12-17T01:03Z",
      "run": "cse_014eaiSbrBaKpdxAfXjrMF6B",
@@ -45653,17 +45683,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026 (curl, 200): chicagolighthouse.org/resource-guide/ still carries 'Would like to recommend a resource.' with published addresses, a 'Resources for Seniors' section, a 'Low Vision Services' section and Evanston entries. Clean: the proposal (both bodies) matches the page as it reads today; the operator co…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T18:19Z",
-     "run": "cse_014eaiSeRAWa1xaXeybm4JHM",
-     "key": "frontier-f872",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: main's check-guides.js line 1641 checks every description is 60-160 characters, and main's build refuses a guide with no RELATED entry or fewer than RELATED_MIN_INBOUND (2) inbound links; drafts has neither, so the low-vision page passed every drafts gate at 198 characters and failed on port (fixed in #187…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
