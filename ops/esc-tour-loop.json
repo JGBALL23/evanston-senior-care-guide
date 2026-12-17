@@ -900,6 +900,26 @@
    "found_utc": "2026-12-17T00:57Z",
    "not_before_utc": "2026-12-18T14:00Z",
    "note": "17 Dec 2026: topic qualifies, but DEMAND.md ## Open already lists three topics (read on drafts 17 Dec), so no entry is written now; reopens after the daily drafts routine of 18 Dec may have moved one to Done."
+  },
+  {
+   "id": "ACQ-1259",
+   "task": "Live-page improvement (review PR against main, lane search): the licensed list page licensed-assisted-living-evanston-idph-list already states, from IDPH's record, which three Evanston establishments have an Alzheimer's Special Care Program and that 'Memory care is not a separate license', but its title, description and intent name only assisted living. Name memory care in the title and description (facts unchanged, no ranking, Westminster Place's line unchanged) so the page that answers 'memory care evanston il' can be matched to it.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "map_item": "S3",
+   "key": "search:licensed-list-memory-care-title",
+   "evidence": "Make Search Console read 2026-12-16T19:11Z (16 Nov-13 Dec): memory care evanston il 15 impressions pos 73.1; memory care communities evanston il 11 (67.8); memory care facilities evanston il 10 (77.2); memory care facility evanston il 8 (76.9); memory care community evanston il 7 (72.3); dementia care evanston il 11 (90.2); alzheimer's care evanston il 10 (85.6); 0 clicks. Page /guides/licensed-assisted-living-evanston-idph-list/ 21 impressions pos 48.0. Map item S3 reopened by SC3 (ACQ-1258).",
+   "expected_tour_acquisition_value": "Evanston families searching for memory care land on the state's own list of which Evanston establishments hold an Alzheimer's Special Care Program, one step from the tour path",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main changes only that guide's title, desc and intent; five checks and quotation checker pass; an independent reader confirms the new wording matches the page's sourced facts; PR number in planner/lanes[id=search]/open_prs",
+   "score": 9.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-17T01:44Z"
   }
  ],
  "completed": [
@@ -33212,7 +33232,7 @@
     "id": "S3",
     "lane": "local_seo",
     "class": "demand evidence for local-intent searches the site has no page for (memory care, nursing or rehab, independent living, life plan or continuing care, senior living cost, each with Evanston or a North Shore town)",
-    "status": "open",
+    "status": "queued",
     "note": "research only; building any new page is Joseph's decision (no new pages without demonstrated demand), so present the evidence as a proposal | 6 Dec 2026 (ACQ-030): /assisted-living-evanston/ 10 impressions pos 51 (GSC read 2 Dec); no memory-care query with impressions; reopen on a memory-care query naming Evanston or a North Shore town. | 2026-12-13 (SC5, ACQ-997): 9 Dec query list: the only local query is assisted living cost evanston il (14 impressions, position 74.2); no memory-care query naming Evanston or a North Shore town. Still WATCH. | 2026-12-17 (SC3, ACQ-1258): REOPENED on its own condition. Make's Search Console read of 16 Dec (16 Nov-13 Dec) has 8 memory-care or dementia queries naming Evanston: memory care evanston il 15 impressions (pos 73.1), memory care communities evanston il 11 (67.8), dementia care evanston il 11 (90.2), memory care facilities evanston il 10 (77.2), alzheimer's care evanston il 10 (85.6), memory care facility evanston il 8 (76.9), dementia senior care advisor evanston il 8 (59.6), memory care community evanston il 7 (72.3): 80 impressions, 0 clicks. The site has no Evanston memory-care page (both memory-care guides are statewide).",
     "checked_utc": "2026-12-17T01:43Z",
     "verdict": "watch 22 Nov (ACQ-019): memory care demand confirmed (Evanston + Wilmette/Skokie/Glenview/Northbrook); nursing/rehab = facility navigation DROP; IL already covered; CCRC/cost no local demand; directory-owned results; ACQ-030 gated on ACQ-012/017 read"
@@ -34044,7 +34064,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe8aN3dU7mteGueGs3",
-   "utc": "2026-12-17T01:43Z",
+   "utc": "2026-12-17T01:44Z",
    "since_utc": "2026-12-17T01:41Z",
    "stock_ready_start": 187,
    "productive_min": 2,
