@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-17T09:48Z",
-  "last_run_utc": "2026-12-17T09:48Z",
+  "updated_utc": "2026-12-17T15:32Z",
+  "last_run_utc": "2026-12-17T15:32Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -740,7 +740,6 @@
     ]
   },
   "log": [
-    "2026-12-12T21:14Z supervising session: the payment tool is to be rebuilt around affording care (owner, 12 Dec 15:02 Chicago): brief ops/proposals/pay-plan-brief-2026-12-12.md, tasks ACQ-905 (ready, first), ACQ-906 and ACQ-907 (each set ready by the one before); review and family tests by the supervising session before it is proposed to the owner",
     "2026-12-12T21:48Z supervising session: the payment tool's specification is now version 2 (owner, 12 Dec 15:32 Chicago): no question about money, no financial planning, six parts for every resource, free help named, no tour prompt; brief ops/proposals/pay-plan-brief-2026-12-12.md replaced in place, tasks ACQ-905, ACQ-906 and ACQ-907 rewritten before any work began",
     "2026-12-12T22:03Z supervising session EVENING BLOCK (Sat 12 Dec): no reply from a person since the day block; one delay notice (em-1210s26: Gmail is still trying, not a bounce); Facebook identity ok, fb-evsk-1202 and the Everything Evanston post are still with the admins; the worker's last start is still 15:41Z and it resumes about 23:47Z; payment tool: version 2 of the brief is live, ACQ-905 ready and first in line",
     "2026-12-13T00:33Z supervising session: helper v4.11.1. The first session after the day's pause (12 Dec 23:57Z) did the monitoring pass and closed with usage-reserve after two minutes while 100 minutes of room were open, leaving ACQ-905 and the stock for the window twelve hours later. A close with usage-reserve is now refused while budget.over is false and work is eligible; status and the hours rule say that the rolling 24 hours hold until the window is in force (13 Dec 12:00Z). Sandbox: 22 of 22 new checks, 32 of 32 window checks",
@@ -779,7 +778,8 @@
     "2026-12-16T22:45Z supervising session: possible tour inquiry investigated on the owner's word (22:37Z): not a submission (the operator's live check fetched the three counter files; no request reached the form's address in 24 hours; a control showed the counts see that address). Delivery path: same function bundle as the 9 Dec approved test, route answers, collection on, no failure line, no notification today. Tour requests 0. One question to him: a marked test to prove today's delivery.",
     "2026-12-16T22:54Z supervising session: marked test of the tour form 22:53Z on the owner's word: saved (stored and verified by the server) and the notification arrived one second later. Excluded from every count; tour requests stay 0.",
     "2026-12-16T23:05Z supervising session: test record of 22:53Z deleted at 23:04Z on the owner's word (that one record alone; four older records and every setting untouched). Its exclusion from the counts and the record of what was verified stay.",
-    "2026-12-17T09:48Z supervising session, DAILY CHECK 17 Dec: worker 27 sessions, 8.0 h in 24 h, no fault; tour requests 0; 16 Dec 21 visits (browser class), 2 tour-form views (2 toward the review at 25), 1 assessment start; placements live 2 (both read today); inbox: nothing new overnight; 25 pull requests wait for today's package; helper 4.12.4 (status characters counted where they are read); research-lookup verdict."
+    "2026-12-17T09:48Z supervising session, DAILY CHECK 17 Dec: worker 27 sessions, 8.0 h in 24 h, no fault; tour requests 0; 16 Dec 21 visits (browser class), 2 tour-form views (2 toward the review at 25), 1 assessment start; placements live 2 (both read today); inbox: nothing new overnight; 25 pull requests wait for today's package; helper 4.12.4 (status characters counted where they are read); research-lookup verdict.",
+    "2026-12-17T15:32Z supervising session, DAY BLOCK 17 Dec: PACKAGE #385 merged 15:30Z (= #383 without #384 and #378; main bded404f, tree 6199c8ee, 5 new guides, 11 corrections and additions; suites, browser gate 381/381, 621/621 quotations by my own fetch). #383 closed. #384 and #378 wait for the owner (line D)."
   ],
   "next_actions": [
     "Fri 11 Dec 15:10Z day run: read the citation page, then the send round in the order of outreach.next (elected offices without the line first; at most 50; three a day to one large domain; stop for the day at the second bounce); contact forms only where a phone number is not demanded; the reply rate per version goes to the owner that day. No Facebook post: the question posts are stopped; one lead scan a day in the evening run.",
@@ -1047,80 +1047,24 @@
       "live_check": "ten pages fetched: the five that name Westminster Place carry the full footer and state the employment; the general pages carry the default line alone and do not mention Westminster Place; the three printables are byte-identical to main"
     },
     "last_package": {
-      "pr": 357,
-      "merged_utc": "2026-12-16T15:30Z",
-      "main": "6a9b255a",
-      "tree": "798f6b44",
-      "head": "7f6185a5, the worker's cut, merged as it stood",
-      "suites": "all pass on the exact tree: build reproduces _dist with 115 URLs, the suites (test.js 821; check-guides.js 8979; the sheet tests with the new move-out sheet) and tools/test_pay_plan.js (699,854 checks)",
+      "pr": 385,
+      "merged_utc": "2026-12-17T15:30Z",
+      "main": "bded404f",
+      "tree": "6199c8ee",
+      "head": "d1a41016 = the worker's package branch of #383 at ff8eefbf (after the merge of #367) plus one ordinary revert of the merge of #378",
+      "suites": "all pass on the exact tree: build reproduces _dist with 120 URLs; test.js 837; check-guides.js 9,360; the payment tool's screens and tools/test_pay_plan.js (706,670 checks); the sheet and tour-form tests",
       "browser_gate": "381 of 381 (run by the supervising session)",
+      "quotations": "621 of 621 in the 32 changed guides matched by the supervising session's own fetch (620 by tool with the General Assembly pages read through its file mirror; the CMS bulletin of 24 Nov 2026 by a web read)",
+      "numbers": "every telephone number and dollar figure in the five new guides is on a page the guide cites; the Chicago-area median of $7,350 read from the survey tool's own data call",
       "new_guides": [
-        "adult-day-care-evanston",
-        "parent-smokes-assisted-living-nursing-home-illinois",
-        "religious-practice-assisted-living-illinois",
-        "who-qualifies-for-assisted-living-illinois"
+        "elderly-parent-refuses-to-bathe-illinois",
+        "skokie-who-to-call",
+        "illinois-long-term-care-ombudsman",
+        "heart-failure-assisted-living-or-nursing-home-illinois",
+        "parent-serious-mental-illness-care-illinois"
       ],
-      "new_downloads": [
-        "/downloads/assisted-living-move-out-notice-checklist.pdf"
-      ],
-      "changed_urls": [
-        "/downloads/assisted-living-move-out-notice-checklist.pdf",
-        "/guides/adult-day-care-evanston/",
-        "/guides/parent-smokes-assisted-living-nursing-home-illinois/",
-        "/guides/religious-practice-assisted-living-illinois/",
-        "/guides/who-qualifies-for-assisted-living-illinois/",
-        "/downloads/evanston-who-to-call.pdf",
-        "/guides/adult-day-care-medicare-illinois-va/",
-        "/guides/assisted-living-come-and-go-illinois/",
-        "/guides/assisted-living-doctors-illinois/",
-        "/guides/assisted-living-move-in-specials-illinois/",
-        "/guides/camera-in-assisted-living-room-illinois/",
-        "/guides/dementia-evenings-getting-harder-illinois/",
-        "/guides/evanston-respite-care/",
-        "/guides/evanston-who-to-call/",
-        "/guides/how-long-to-move-into-assisted-living-illinois/",
-        "/guides/illinois-assisted-living-involuntary-move-out/",
-        "/guides/illinois-elder-abuse-reporting/",
-        "/guides/illinois-family-caregiver-support-program/",
-        "/guides/illinois-home-delivered-meals/",
-        "/guides/illinois-medicaid-long-term-care/",
-        "/guides/illinois-medicaid-pending-nursing-home/",
-        "/guides/illinois-pace-program/",
-        "/guides/illinois-parent-unsafe-driving-family-report/",
-        "/guides/illinois-who-to-call/",
-        "/guides/",
-        "/guides/lgbtq-parent-assisted-living-illinois/",
-        "/guides/medicare-durable-medical-equipment-coverage/",
-        "/guides/talk-to-parent-about-assisted-living-illinois/",
-        "/guides/tour-assisted-living-holiday-week-evanston/",
-        "/guides/va-aid-and-attendance-benefit/",
-        "/guides/va-veteran-directed-care-program/",
-        "/guides/what-illinois-assisted-living-must-provide/",
-        "/sourcing/"
-      ],
-      "indexnow_first": [
-        "/downloads/assisted-living-move-out-notice-checklist.pdf",
-        "/guides/adult-day-care-evanston/",
-        "/guides/parent-smokes-assisted-living-nursing-home-illinois/",
-        "/guides/religious-practice-assisted-living-illinois/",
-        "/guides/who-qualifies-for-assisted-living-illinois/"
-      ],
-      "content": "four new guides (adult day care near Evanston; who an Illinois assisted living may accept and keep; a parent who smokes; kosher, halal or the Sabbath in assisted living); the VA pension guide on the rates VA posted for 1 December 2026 (and the payment tool's three VA figures); corrections: North Shore Senior Center's own caregiver line on five pages and the who-to-call sheet, the PACE guide's quotation, supportive living residents under Adult Protective Services from 1 January 2027, the Evanston group-dining closure, home oxygen under Medicare; a section on care an assisted living may not take on; the move-out guide's title; a named next step on six more guides; a one-page move-out notice checklist",
-      "check_changes_accepted": [
-        "check-guides.js: PRIMARY_HOSTS gains nssc.org (the owner's yes of 15 Dec 2026, for the center's own services only) with its name on the methodology page; the footnote-exception list re-pinned for the meals and medical-equipment guides (both named in #341 and #343)",
-        "tools/test_move_out_notice_pdf.py: a new test for the new sheet",
-        "test.js untouched"
-      ],
-      "quotations": "207 on the fifteen guide pages with new or changed text, all found by the supervising session's own fetch of 16 Dec (statute and rule pages through ftp.ilga.gov); Public Act 104-0674 read in full text (supportive living struck from the list) and its effective date on the bill's status page; every VA rate and the net worth limit found on VA.gov's pages; the State's adult day rates and the City's numbers found on their pages",
-      "privacy_read": "no script, beacon, form field or stored value changes; the new sheet's guide link carries sheet-moveout, a tag of a kind the notice names from 16 Dec (pull request #362); six more guides carry the g- page tag",
-      "held_out": "#356, #344, #345, #346 (test-line collisions, the worker rebases them); #307 stays open and held (line C)",
-      "note": "merged as it stood; no correcting commit was needed",
-      "live_checked_utc": "2026-12-16T16:35Z",
-      "live_check": "published 16:31Z by the publish task together with #362 (main 4643afd5); 247 of 247 built files equal the live site (115 pages and 132 other files), no difference; sitemap 115; the live privacy page equals the merged build byte for byte",
-      "indexnow_utc": "2026-12-16T16:32Z",
-      "indexnow": "IndexNow 16:32Z: 34 addresses (the five new ones first, the changed pages and sheets, the privacy page); HTTP 200",
-      "announced": "IndexNow 16:32Z: 34 addresses (the five new ones first, the changed pages and sheets, the privacy page); HTTP 200. Search Console: 16:33 to 16:42Z: each of the four new guides was not on Google and indexing was requested (all four confirmed: added to a priority crawl queue); sitemap submitted again and read at once with 115 pages.",
-      "announced_utc": "2026-12-16T16:43Z"
+      "new_source_hosts": "medicaid.gov, www.carescout.com, skokie.org, nilestownshipgov.com, four cdelaw.org pages: each cited for its own programmes, services or data (the owner's rule of 15 Dec 2026)",
+      "held_out": "#384 and #378, for the owner's decision (owner_review_needed line D); #307 as before (line C)"
     },
     "corrections_1208": {
       "pr": 240,
