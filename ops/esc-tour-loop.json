@@ -799,22 +799,34 @@
    "note": "17 Dec 2026: topic qualifies, but DEMAND.md ## Open already lists three topics (read on drafts 17 Dec), so no entry is written now; reopens after the daily drafts routine of 18 Dec may have moved one to Done."
   },
   {
-   "id": "ACQ-1293",
-   "task": "Licensed lists (Evanston on main via a review PR; towns-around-Evanston in its publish batch): show the license status of every row as IDPH's record gives it, with one sentence on what a probationary license is, quoted from the Assisted Living and Shared Housing Act (ilga.gov, read that day; the 5 Dec supervisor guidance: either the status for every row with one sourced sentence, or for none). If the Act's text does not support a clear one-sentence explanation, verdict watch with the reason.",
+   "id": "ACQ-1294",
+   "task": "Verify the sentences commit cc077aa changed in licensed-assisted-living-evanston-idph-list (PR #378)",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
-   "key": "improve:licensed-lists-license-status-sentence",
-   "priority": 3,
-   "evidence": "Reader reviews of 17 Dec 2026 (729a1c4, 73fc79d, drafts eaf412e): Trulee Evanston, Arbor Terrace Glenview and Carrington at Lincolnwood hold 'Probationary' licenses on the lookup; families who open the lookup see it, and the pages say nothing. ops/research/idph-evanston-al-2026-12.md (5 Dec guidance).",
-   "expected_tour_acquisition_value": "a family comparing licensed places reads the state's status with what it means, instead of finding an unexplained word on the lookup; trust in the lists (Q1-6)",
-   "impact": 2,
-   "confidence": 2,
-   "effort": 2,
+   "key": "verify-live:licensed-assisted-living-evanston-idph-list:cc077aa",
+   "priority": 1,
+   "evidence": "PR #378, commit cc077aa",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "review PR(s) with the status line on every row and one quoted Act sentence, suites passing and an independent reader's check; or verdict watch with the reason",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-17T14:21Z"
+   "found_utc": "2026-12-17T14:34Z"
+  },
+  {
+   "id": "ACQ-1295",
+   "task": "Verify the sentences commit aaf1e63 changed in licensed-assisted-living-near-evanston-idph-list (PR #384)",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "verify-live:licensed-assisted-living-near-evanston-idph-list:aaf1e63",
+   "priority": 1,
+   "evidence": "PR #384, commit aaf1e63",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-17T14:34Z"
   }
  ],
  "completed": [
@@ -33872,6 +33884,31 @@
    },
    "done_utc": "2026-12-17T14:23Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1293",
+   "task": "Licensed lists (Evanston on main via a review PR; towns-around-Evanston in its publish batch): show the license status of every row as IDPH's record gives it, with one sentence on what a probationary license is, quoted from the Assisted Living and Shared Housing Act (ilga.gov, read that day; the 5 Dec supervisor guidance: either the status for every row with one sourced sentence, or for none). If the Act's text does not support a clear one-sentence explanation, verdict watch with the reason.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "improve:licensed-lists-license-status-sentence",
+   "priority": 3,
+   "evidence": "Reader reviews of 17 Dec 2026 (729a1c4, 73fc79d, drafts eaf412e): Trulee Evanston, Arbor Terrace Glenview and Carrington at Lincolnwood hold 'Probationary' licenses on the lookup; families who open the lookup see it, and the pages say nothing. ops/research/idph-evanston-al-2026-12.md (5 Dec guidance).",
+   "expected_tour_acquisition_value": "a family comparing licensed places reads the state's status with what it means, instead of finding an unexplained word on the lookup; trust in the lists (Q1-6)",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR(s) with the status line on every row and one quoted Act sentence, suites passing and an independent reader's check; or verdict watch with the reason",
+   "status": "done",
+   "found_utc": "2026-12-17T14:21Z",
+   "result": "Two commits apply the 5 Dec supervisor guidance's second option: every row shows its status, with one sourced sentence. cc077aa on PR #378 (Evanston list): Active for Highlands at Westminster Place, Mather and Three Crowns; Probationary for Trulee. The publish batch PR #384 commit aaf1e63 (towns list): Probationary for Arbor Terrace Glenview and Carrington at Lincolnwood; Active for the other seven. Both statuses come from the lookup read 17 Dec. Each page adds one paragraph quoting 210 ILCS 9/40 (ftp.ilga.gov, read 17 Dec): a probationary license is issued if 'the applicant has not been previously licensed under this Act or if the establishment is not in operation at the time the application is made', and 'A probationary license shall be valid for 120 days unless sooner suspended or revoked.' All three probationary licenses run 119 days. Suites and quotecheck pass on both branches (3/3, 4/4). The drafts copy of the towns page is behind #384 by this commit. Reader checks: ACQ-1294 and ACQ-1295.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "378 cc077aa; 384"
+   },
+   "done_utc": "2026-12-17T14:34Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -33882,7 +33919,7 @@
   "picked": "ACQ-1070 done, ACQ-1069 done, ACQ-1149 done, ACQ-1201 done, ACQ-1266..1268 done, ACQ-1270..1273 done, ACQ-1144 waiting_on_data (#346 open), ACQ-1269 ready",
   "why": "Worked: 3 review PRs (#379 complaint guide P.A. 104-0778, #380 VA stipend locality, #381 new serious-mental-illness guide), all reader-verified; look-back verdict holds; site-health clean; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1292 done 2026-12-17T14:23Z: Publish batch review PR #384 (claude/publish-batch-20261217-1, cd3120e, from main) ports licensed-assisted-living-near-evanston-idph-list from drafts 19af380 a…",
+ "last_verified_action": "ACQ-1293 done 2026-12-17T14:34Z: Two commits apply the 5 Dec supervisor guidance's second option: every row shows its status, with one sourced sentence. cc077aa on PR #378 (Evanston list): Act…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -34938,18 +34975,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbEBdSLwMaLHKhbv9o",
-   "utc": "2026-12-17T14:28Z",
+   "utc": "2026-12-17T14:34Z",
    "since_utc": "2026-12-17T12:55Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 4899,
+    "tasks": 5426,
     "projects": 29,
     "planning": 113,
     "discovery": 105,
     "lab": 155,
     "discovery: nothing found": 119
    },
-   "mark_utc": "2026-12-17T14:25:20Z",
+   "mark_utc": "2026-12-17T14:34:07Z",
    "deliverables": [
     "pr:382",
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
@@ -34973,9 +35010,14 @@
     "correction:73fc79d",
     "verification:ops/reviews/licensed-assisted-living-near-evanston-idph-list.md",
     "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
-    "publish_pr:384"
+    "publish_pr:384",
+    "pr:378 cc077aa; 384"
    ],
-   "productive_min": 25
+   "productive_min": 31,
+   "current": {
+    "what": "ACQ-1294",
+    "since_utc": "2026-12-17T14:34Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
