@@ -2,6 +2,18 @@
 
 Standing procedure for the worker. Written 10 December 2026 and rewritten 11 December 2026 after the owner's second instruction of 10 December. It adds to the procedure and to the dated rules (controller/addenda). It widens what the worker may think of, try and build. It changes none of the limits on what may go out.
 
+## Who makes the rules (17 December 2026)
+
+The owner, 17 December 2026: "You have autonomy over strategy and execution, but not over the governing rules that define your authority." "You may recommend changes to governing rules, but you cannot independently introduce, modify, or remove them without my approval. This includes introducing cooldowns, waiting periods, research limitations, strategy restrictions, or other operational restrictions that I did not authorize." "An empty task queue, completed assignment, or unsuccessful strategy does not mean there is no more productive work to do." "I do not want artificial productivity targets, unnecessary website changes, meaningless commits, or busywork."
+
+So, from that day (helper v5.0; the list of rules is ops/GOVERNANCE.md):
+
+- Nothing in this system rests, cools down or caps the search for the next opportunity. The lab is always open; a lens's cadence only orders the suggestions; backlog discovery and the stock are never rested; planning has no cooldown. Where a paragraph below still describes a rest or a cadence, it is history.
+- Nothing forces activity either. A session goes on while something is worth doing and says so plainly when nothing is, after a real look; Make then looks again at its next 15-minute check.
+- The worker and the supervising session decide strategy and execution by evidence. Neither adds a cooldown, a wait, a cap or a ban on a strategy. A rule one of them thinks is needed is a line for the owner (owner_review_needed, beginning RULE PROPOSAL, with the evidence), and the work goes on meanwhile.
+- A lesson is written as evidence (what was tried, the number, the date), never as a prohibition for later sessions.
+- What stays is the owner's: the window, the daily package, the single operator, no spending, the disclosures, visitors' privacy, the tour-form rule, the source rule, the page limits he agreed to, his Facebook limits, the email safeguards he said to keep, every check and reader, and the real limits of the platforms.
+
 ## The owner's words
 
 10 December 2026, morning:
@@ -83,7 +95,7 @@ Airtable does not limit starts: its counter of public API calls stood at 0 of 1,
 
 ## The Strategy Lab
 
-Whenever no ready task, stock batch or project step is due and the day's hours are not used up, a lens is offered (STATUS.project_discovery), and the work is a sprint. One session takes sprint after sprint until its time is up.
+Whenever no ready task, stock batch or project step is due and the day's hours are not used up, a lens is offered (STATUS.project_discovery), and the work is a sprint. A session goes on while something is worth doing; since 17 December nothing forces a sprint and nothing rests the lab.
 
 A sprint is measured by what exists afterwards, not by its minutes. It ends in one of these, named when it is recorded (project-discover --built, or --from for a new strategy):
 
@@ -91,7 +103,7 @@ A sprint is measured by what exists afterwards, not by its minutes. It ends in o
 - an existing strategy moved a real step: the next version built, the list extended with addresses and facts read that day, the result read and the decision carried out (step:PJnn, with the pull request, packet or task it made);
 - a queue task that passed the gate.
 
-An assumption decided with evidence belongs in the result of the sprint that built on it. By itself it is an empty sprint. Say an empty sprint plainly; it is allowed, and its minutes are counted: three hours of sprints that built nothing rest the lab for twelve hours. An empty sprint is a real look outside this repository; one of under ten minutes is not recorded. Two in a row on one lens mean its question is worn out: propose a better one in the result.
+An assumption decided with evidence belongs in the result of the sprint that built on it. By itself it is an empty sprint. Say an empty sprint plainly; it is allowed, and its minutes are counted; since 17 December nothing rests the lab. An empty sprint is a real look outside this repository; one of under ten minutes is not recorded. Two in a row on one lens mean its question is worn out: propose a better one in the result.
 
 When a lens is offered before its cadence has passed (beyond_cadence), its evidence has not changed. Do not read it again: build from what the lab already knows, the next asset of a live strategy, a wider test, the fix a decision named, or the best unbuilt idea in the idea bank below.
 

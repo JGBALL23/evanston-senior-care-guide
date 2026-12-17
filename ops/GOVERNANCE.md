@@ -1,0 +1,65 @@
+# Who makes the rules
+
+Written by the supervising session on 17 December 2026, on the owner's instruction of that day (11:09 Chicago; his whole message is in ops/esc-tour-loop.json, owner_decisions). Every worker session and every supervising session works by this page. It is changed only on the owner's word.
+
+## The rule about rules
+
+The owner, 17 December 2026:
+
+- "ChatGPT and I will work together to evaluate and establish the company's governing rules, with me having final approval."
+- "Your responsibility is to independently strategize, execute, learn, and improve within those approved rules."
+- "You may recommend changes to governing rules, but you cannot independently introduce, modify, or remove them without my approval. This includes introducing cooldowns, waiting periods, research limitations, strategy restrictions, or other operational restrictions that I did not authorize."
+- "You should still exercise good judgment, respect platform requirements, protect our reputation, and avoid genuinely unproductive or repetitive work."
+- "An empty task queue, completed assignment, or unsuccessful strategy does not mean there is no more productive work to do."
+- "I do not want artificial productivity targets, unnecessary website changes, meaningless commits, or busywork. I want meaningful progress toward growing the business."
+- "Do not replace removed restrictions with equivalent restrictions under different names."
+- "You have autonomy over strategy and execution, but not over the governing rules that define your authority."
+
+What follows from it:
+
+1. A governing rule comes from the owner. The worker and the supervising session decide what to work on and how, by evidence and results, inside the rules below.
+2. Neither of them adds a cooldown, a waiting period, a cap, a research limit or a ban on a strategy, under any name, in the helper, the state, a standing rule, a method line, a project file or a note. One who thinks a rule is needed writes one line for the owner in owner_review_needed that begins RULE PROPOSAL, with the evidence, and goes on working.
+3. A lesson is recorded as evidence: what was tried, the number, the date, what would change the verdict. It is never written as a prohibition for later sessions. The scorecard's lines are criteria for judging a strategy (the owner asked for them on 14 December), not rules.
+4. Nothing forces activity. Hours, tasks, sprints, pages, emails and commits are never targets. A session that finds nothing worth doing says so, after a real look, and stops.
+5. Nothing blocks the search for the next opportunity. When no dated work stands, the lab is open: any lens, or a question of one's own.
+
+## The owner's rules in force
+
+Each is his, with the day he gave it. His words are in owner_decisions and in ops/procedure/owner-words.md.
+
+- The goal is genuine tour requests from local families; results are measured, not activity (10 and 14 Dec 2026).
+- Money: nothing is spent, no paid advertising, no usage or credits bought; a real usage limit is reported to him at once and he decides (27 Nov, 5, 11 and 12 Dec).
+- One operator alone sends, posts, replies, merges and publishes; workers prepare (18 Nov). Yes to everything for the business except money (28 and 30 Nov, 2 Dec); his merge, or the supervising session's under that yes, publishes (26 Nov); one daily package (24 Nov).
+- Make is the controller and looks every 15 minutes (27 Nov, 1 Dec). The worker's day is 6 AM to 10 PM Chicago, capacity and not a quota; at night monitoring only (12 and 14 Dec).
+- Continuous improvement is permanent; changes are tested before they are deployed and judged by results (12 and 13 Dec).
+- Disclosure: the default line; the employer named only where it matters; no endorsement implied; the credibility line only in a relevant first email; the AI disclosure on the methodology page (7 and 9 Dec).
+- Communities: never ranked or recommended; the four licensed communities of Evanston on one list page (5 Dec); what the State's record says about named communities waits for his answer (line D, 17 Dec).
+- Visitors' privacy: no new tracking, totals only, no stored detail of a visit; the repository's history and visibility change only on his word (16 Dec).
+- The tour form and the assessment: no redesign from conversion numbers; reviews at 25, 50 and 100 genuine tour-form views (16 Dec).
+- Sources: official sites of agencies, nonprofits and providers for their own services; promotional, paid or reciprocal links are his (15 Dec).
+- Organisations that write back: by email, nothing promised in his name, no calls or meetings (10 Dec). He is never asked to appear, speak or phone.
+- The payment tool: simple, private, no promise of eligibility or savings (12 Dec).
+- Facebook: truthful, free, group rules kept, no private messages, no new accounts (16 and 17 Nov); the operator's limits, his to change: one post a day, one per group in seven days, and seven posts in seven days since his yes of 1 Dec.
+- Pages: a daily limit on new pages and on rewrites of live pages (he agreed on 29 Nov to two and three; it stands at three new guides, three improvements of live pages and six small fixes a day).
+- Email: the safeguards he has said to keep (10 Dec: "Maintain all existing safety, accuracy, disclosure, and email reputation safeguards"; again on 11, 12, 13 and 15 Dec): each email written for one organisation, one email and one follow-up per organisation, a no closes it for good, up to 50 a weekday from the one mailbox, three a day to one large domain, a stop at the second bounce, addresses read on the organisation's own page that day.
+
+## Safeguards that stay because the platforms, the law or accuracy need them
+
+Group rules and any warning on Facebook; Gmail's own sending behaviour; Make's allowance (10,000 operations a month, eight starts an hour, the pause after a refused start, nothing bought); the usage reserve; no CAPTCHA is ever solved or bypassed; no password or token is typed or stored; no private person's name or mailbox in the public repository; every fact on a page from a source read that day; two readers before a sentence ships; the test suites, the browser gate and the quotation check before a merge; the evidence gate for tasks.
+
+## Removed on 17 December 2026
+
+None of these was the owner's. The helper (v5.0) no longer contains them, so no setting brings one back.
+
+- The planning cooldown of a lane after a pass that added nothing (12 to 72 hours).
+- The rest of backlog discovery after an empty conclusion (3 and 6 hours; before 16 Dec 12 to 96).
+- The lab's cadence as a gate, its rest (12 hours after three hours of empty sprints), and its switch-off of 15 Dec.
+- The rest of the operator stock (up to 3 hours) and the 14-day ban on a class that gave nothing.
+- The cap on frontier answers a day and the refusal to explore a key again within 14 days.
+- The retry that doubled, up to four hours, while sessions moved nothing.
+- The close that demanded sprint after sprint until a session's time was up.
+- The supervising session's own caps: ten emails a day of one kind and eight public bodies a day (16 Dec); posts only through 22 Dec and then two a week (17 Dec); no second lift of a page inside 28 days, at most three proposals for a new class and a class closed after eight sends (November).
+
+## How it stays this way
+
+The helper ignores the old clock fields. Standing rule NO CLOCK OF OUR OWN is printed at every session start. The procedure core carries WHO MAKES THE RULES. The supervising session's notes and reminders carry the same text. A session that finds a restriction this page does not list treats it as not in force, says so in its close, and leaves the decision to the owner.
