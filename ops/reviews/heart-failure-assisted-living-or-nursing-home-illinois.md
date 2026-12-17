@@ -71,3 +71,5 @@ Quotations checked: 21. Claims scope-checked: 33. Scope defects: 3. Corrections 
 Verdict: publish-ready after corrections. All 21 quotations are word-for-word, but three claims are used beyond their scope and must be fixed first: the 75(g) chronic-condition exception to the ADL and emergency-move bars, the 75(h) limit on who may give IV therapy, and the SNF deductible, which is not charged again when already paid for the hospital stay in the same benefit period.
 
 Reader: agent in cse_014eaiScXLHQECSs7PFWYwZi
+
+Corrections applied: claude/guide-heart-failure-assisted-living d361245, 2026-12-17, cse_014eaiScXLHQECSs7PFWYwZi (3 corrections; additions: ACO 3-day waiver and no-qualifying-stay options, observation-status appeal, 2027 figures, assisted living and home health per CMS BPM ch. 7 30.1.2(A), part-time or intermittent hours, private long-term care insurance)
