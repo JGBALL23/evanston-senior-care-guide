@@ -34265,10 +34265,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-17T21:59Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Make; GSC read 2026-12-16T19:11Z)",
-  "picked": "ACQ-1304 done (PR #388), ACQ-1305 done (reopened, fixed), ACQ-1306 done (corrections verified)",
-  "why": "Worked: HFS 2027 map read; PR #388 adds MDSP plans and the 31 Dec 2026 choose-by deadline for CountyCare/Blue Cross members to the FIDE SNP guide (2 reader rounds, verified); stopped: no-worthwhile-work; resume: next Make check or 23:49Z sweep"
+  "utc": "2026-12-17T22:31Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Search Console payload, read 16 Dec 19:11Z)",
+  "picked": "ACQ-1307 added (waiting_on_data to 2026-12-18T12:00Z)",
+  "why": "Worked: lab look queued ACQ-1307 (Glenview who-to-call page from official pages); stopped: no-worthwhile-work; resume: 18 Dec 12:00Z builds ACQ-1303/1307"
  },
  "last_verified_action": "ACQ-1304 done 2026-12-17T21:57Z: Review PR #388 against main (claude/fide-snp-2027-mdsp, f56f5a1 + 96ed366). The FIDE SNP guide now says Illinois's Client Enrollment Services calls the dual-el…",
  "last_stop": {
@@ -35326,25 +35326,124 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdXL4rPPnGvzMiJEtK",
-   "utc": "2026-12-17T22:31Z",
-   "since_utc": "2026-12-17T22:26Z",
-   "stock_ready_start": 146,
-   "time_s": {
-    "planning": 167,
-    "lab": 101,
-    "stock: nothing found": 34
-   },
-   "mark_utc": "2026-12-17T22:31:02Z",
-   "productive_min": 2,
-   "deliverables": [
-    "lab:competitors built task:ACQ-1307"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdXL4rPPnGvzMiJEtK",
+    "start_utc": "2026-12-17T22:26Z",
+    "end_utc": "2026-12-17T22:31Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (Search Console payload, read 16 Dec 19:11Z)",
+    "time_by_kind": {
+     "planning": 3,
+     "lab": 2,
+     "stock: nothing found": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 28,
+     "chars": 90824,
+     "status_calls": 1,
+     "status_chars": 39838,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 2
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 7 the": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 15665
+    },
+    "outcome": "Worked: lab look queued ACQ-1307 (Glenview who-to-call page from official pages); stopped: no-worthwhile-work; resume: 18 Dec 12:00Z builds ACQ-1303/1307",
+    "done": 0,
+    "changed": 4,
+    "tasks": "ACQ-1307 added (waiting_on_data to 2026-12-18T12:00Z)",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-17T23:49Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 4.8,
+    "budget_used_hours_7d": 24.7,
+    "productive_min": 2,
+    "deliverables": [
+     "lab:competitors built task:ACQ-1307"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "plan distribution +0 and search +0 (evidence unchanged since 21:42Z: metrics 20:43Z, same 16 Dec Search Console read); build, partnerships, technical planned +0 at 21:18-21:58Z with nothing new since; lab: competitors lens left (four empty looks 14 Dec), own question next-town page gave ACQ-1307; stock 146/150 (short 7 for 22 Dec): resource-page screened today, all six Glenview keepers already written to, eight other classes gave nothing earlier today and the rest are recorded used up; ACQ-848 and ACQ-1009 wait on the supervising session/package; today's three-page cap used",
+    "resume_when": "2026-12-18T12:00Z window: ACQ-1303 Wilmette and ACQ-1307 Glenview builds; 14:00Z package cut; sweeps channel-yield 23:49Z and draft-review 01:25Z",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-17T22:31Z",
+      "run": "cse_014eaiSdXL4rPPnGvzMiJEtK",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "competitors",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "objectives"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 146,
+     "ready_end": 146,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-1307"
+     ]
+    },
+    "next_work": [
+     "operator stock: short by 7 (first day to fill: 2026-12-22)",
+     "project discovery: lens objectives",
+     "planning: build, publish, demand, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSccnCrW2ZjCUDnndFF",
     "start_utc": "2026-12-17T21:41Z",
@@ -43539,119 +43638,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeWSGS8x4TEFCNJU6r",
-    "start_utc": "2026-12-14T18:10Z",
-    "end_utc": "2026-12-14T18:25Z",
-    "launch": "completion of cse_014eaiSc1xwrNH789e3gvq8V",
-    "time_by_kind": {
-     "lab": 14,
-     "tasks": 1,
-     "close": 1
-    },
-    "helper": {
-     "calls": 36,
-     "chars": 94494,
-     "status_calls": 3,
-     "status_chars": 50120,
-     "refused": 4
-    },
-    "refused_by": {
-     "project-discover: An empty sprint is the record of": 2,
-     "close: THE LAB IS OPEN a lens is": 1,
-     "project-discover (annex not read)": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "review"
-     ],
-     "annex_chars": 24929
-    },
-    "outcome": "Worked: built PR #323 (next step on SHIP and VA guides where email readers landed today), queued ACQ-1057, proposed judging guide visitors by network; stopped: context-full; resume: now",
-    "done": 0,
-    "changed": 4,
-    "tasks": "ACQ-1057 added (waiting_on_data to 15 Dec 12:00Z)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T19:44Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.4,
-    "budget_used_hours_7d": 28.2,
-    "productive_min": 15,
-    "deliverables": [
-     "lab:assumptions built pr:323",
-     "lab:channels built task:ACQ-1057"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the procedure row and core status (about 45,000 characters), Netlify request logs and top-k dumps (about 40,000), build annex; no meter shown. Lens assumptions: built PR #323 and proposal; lens channels: built ACQ-1057 (second PR not opened, fix-PR cap of six for 14 Dec already exceeded; #323 itself may be over it); lens partners: looked, PJ08/14/18/31 all wait on sends or reads dated 16-27 Dec, the two organisations that read guides today were first emailed today, nothing to build before their follow-up window, not recorded (under 10 minutes); event waits ACQ-890, 914, 1009, 1013, 1019 wait on the supervising session; stock resting to 20:22Z; monitor due 21:43Z; package cut done",
-    "resume_when": "now: a fresh session takes the next lab lens (partners or operations 19:44Z)",
-    "sweep_due_left": [],
-    "sessions_24h": 44,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "channels",
-       "project": null
-      },
-      {
-       "lens": "assumptions",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "partners"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 226,
-     "ready_end": 226,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "task:ACQ-1057",
-      "pr:323"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens partners",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-17T21:59Z",
+   "written_utc": "2026-12-17T22:31Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -70068,5 +70058,5 @@
   "revised_by": "supervising session",
   "revised_note": "After the owner's message of 17 Dec 2026, 15:11 Chicago (owner_decisions 2026-12-17T21:11Z): diagnosis rewritten from that day's numbers; Q1's theme names the one constraint; next steps of P1, P2, P4, P5 and P6 brought up to date. Removed, because they were the supervising session's own limits and not the owner's: P2 'one local asset a week'; P5 'at most three proposals per class before a response is seen' and 'No new plain-request class'; P1 'none on an element changed in the last 28 days'; P6 'a change to a step only after 30 genuine visitors' (the owner's rule of 16 Dec stands in its place); the principle that made a page element wait for a measurement. The earlier texts are kept beside the new ones (..._before_1217). This is a way of reading the numbers: it adds no rule, no required step and no report."
  },
- "next_discovery": "Next: ACQ-1303 (Wilmette who-to-call page) from 18 Dec 12:00Z; lab lens competitors; operator stock short 7 for 22 Dec (resource-page class empty today). Waiting on Joseph: PR #387 (Morton Grove page) and #378 in the package; ACQ-848 and ACQ-1009 with the supervising session."
+ "next_discovery": "Next: sweeps channel-yield (23:49Z) and draft-review/publish-ready (01:25Z); 18 Dec 12:00Z builds ACQ-1303 Wilmette and ACQ-1307 Glenview who-to-call pages; 14:00Z package cut. Waiting on Joseph/supervising session: ACQ-848 (posts after 18 Dec), ACQ-1009 (tour-form source tagging)."
 }
