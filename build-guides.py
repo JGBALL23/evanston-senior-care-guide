@@ -23223,7 +23223,9 @@ GUIDES = [
                 "leaving the hospital and has the right to ask the Beneficiary and "
                 "Family Centered Care Quality Improvement Organization (BFCC-QIO) "
                 "for a fast appeal. It says: &ldquo;If possible, it&rsquo;s best to "
-                "file an appeal while you&rsquo;re still in the hospital.&rdquo; In a "
+                "file an appeal while you&rsquo;re still in the hospital.&rdquo; It "
+                "adds that &ldquo;you still have appeal rights and can ask for an "
+                "appeal after you leave the hospital.&rdquo; In a "
                 "Medicare Advantage plan, ask the plan how to appeal. <a "
                 "href=\"/guides/rehab-hospital-or-nursing-home-rehab-medicare/\">The "
                 "rehab guide</a> explains the choices at discharge.</p>",
