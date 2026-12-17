@@ -16910,12 +16910,12 @@ GUIDES = [
         "reviewed": "2026-12-05",
         "bridge": ("A license tells you a community may operate. It cannot tell you "
                    "whether its level of care is the one your parent needs."),
-        "title": "Licensed Assisted Living in Evanston, IL: The State's List",
+        "title": "Licensed Assisted Living and Memory Care in Evanston: The State's List",
         "h1": "Which assisted living establishments does Illinois license in Evanston?",
-        "desc": ("The four assisted living and shared housing establishments "
-                 "IDPH's licensing lookup lists in Evanston, read 5 Dec 2026, with "
-                 "the same official facts for each."),
-        "intent": "assisted living evanston il list / licensed assisted living evanston",
+        "desc": ("The four assisted living establishments in Evanston on IDPH's "
+                 "lookup, read 5 Dec 2026, and the three whose record shows "
+                 "an Alzheimer's Special Care Program."),
+        "intent": "assisted living evanston il list / licensed assisted living evanston / memory care evanston il",
         "answer": ("<strong>Four.</strong> On 5 December 2026 the Illinois Department "
                    "of Public Health&rsquo;s licensing lookup listed four Assisted "
                    "Living/Shared Housing Establishments with an Evanston address: "
