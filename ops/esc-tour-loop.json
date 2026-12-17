@@ -34608,9 +34608,10 @@
    "stock_ready_start": 187,
    "time_s": {
     "tasks": 1773,
-    "projects": 29
+    "projects": 29,
+    "planning": 22
    },
-   "mark_utc": "2026-12-17T13:25:02Z",
+   "mark_utc": "2026-12-17T13:25:24Z",
    "deliverables": [
     "pr:382",
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
@@ -34621,7 +34622,11 @@
     "pr:378 (729a1c4)",
     "project:PJ06 search"
    ],
-   "productive_min": 8
+   "productive_min": 8,
+   "current": {
+    "what": "plan:partnerships",
+    "since_utc": "2026-12-17T13:25Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -43375,9 +43380,9 @@
      366
     ],
     "owner_open": 10,
-    "cooldown_until_utc": "2026-12-17T13:53Z",
-    "last_planned_utc": "2026-12-14T13:53Z",
-    "last_plan_result": "Looked at the 6 ACT map items and stock: W1 and L1 have prepared operator items; D-weak-ties and R14 have prepared emails; D-medicare-home-health and D-stephen-ministry are held by growth.json ready_stock_hold because operator stock is 266 against a target of 250. No candidate passes gate (3): ever…"
+    "cooldown_until_utc": "2026-12-20T13:25Z",
+    "last_planned_utc": "2026-12-17T13:25Z",
+    "last_plan_result": "17 Dec 13:3xZ: checked the 7 ACT map items against growth.json and stock. S3, W1 and L1 already have prepared operator items. D-weak-ties and R14 have prepared emails from earlier passes (condo/co-op management is already a stock class with 7 ready). D-medicare-home-health and D-stephen-ministry: o…"
    }
   ],
   "outcomes": [
@@ -43748,6 +43753,7 @@
    }
   ],
   "log": [
+   "2026-12-17T13:25Z partnerships +0: 17 Dec 13:3xZ: checked the 7 ACT map items against growth.json and stock. S3, W1 and L1 already have prepared operator items. D-weak-ties and R14 have prepared…",
    "2026-12-17T02:42Z publish +0: 17 Dec 02:5xZ: 91 review packets with verdict publish-ready checked against main's _dist/guides and build data: all on main except 12; the 9 guides among them …",
    "2026-12-17T02:42Z build +0: 17 Dec 02:5xZ: evidence read: Make's Search Console read of 16 Dec (already worked by the search-demand lens 16 Dec 19:33Z, no new read since), the queue (buil…",
    "2026-12-16T15:34Z demand +0: 16 Dec 15:3xZ: DEMAND.md ## Open on drafts holds three worker topics (the limit; read 15:2xZ); no Search Console read newer than 9 Dec; today's public-question…",
@@ -43786,8 +43792,7 @@
    "2026-12-11T11:52Z demand +0: Google autocomplete probes 11 Dec 2026 (18 decision-stage stems) and Make's 9 Dec Search Console read. Candidates: supportive living vs assisted living Illinoi…",
    "2026-12-11T09:28Z search +0: 11 Dec 2026: read Make Search Console read of 9 Dec (9 Nov-6 Dec; already in scoreboard), strategy ladder, live titles/descriptions on main dcd6d84. The rung-2…",
    "2026-12-11T06:24Z distribution +0: 11 Dec 2026, same session: after ACQ-848 no further distribution candidate in the evidence read this session (every open group slot to 26 Dec and the January s…",
-   "2026-12-11T06:23Z distribution +1: 11 Dec 2026: read NEXT.md section 1, growth.json ready post_text (26 ready, 14 banked), state.json venues, cloud.json metrics.per_tag. Passed: ACQ-848, texts f…",
-   "2026-12-11T05:47Z partnerships +0: 11 Dec 2026: read opportunity_map referral items with status act (W1 warm outreach: owner's own hands; L1 posting cap: applied; D-weak-ties: CAI Illinois email…"
+   "2026-12-11T06:23Z distribution +1: 11 Dec 2026: read NEXT.md section 1, growth.json ready post_text (26 ready, 14 banked), state.json venues, cloud.json metrics.per_tag. Passed: ACQ-848, texts f…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
