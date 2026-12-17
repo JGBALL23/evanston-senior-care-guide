@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-17T16:13Z",
-  "last_run_utc": "2026-12-17T16:13Z",
+  "updated_utc": "2026-12-17T16:47Z",
+  "last_run_utc": "2026-12-17T16:47Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -740,7 +740,6 @@
     ]
   },
   "log": [
-    "2026-12-12T22:03Z supervising session EVENING BLOCK (Sat 12 Dec): no reply from a person since the day block; one delay notice (em-1210s26: Gmail is still trying, not a bounce); Facebook identity ok, fb-evsk-1202 and the Everything Evanston post are still with the admins; the worker's last start is still 15:41Z and it resumes about 23:47Z; payment tool: version 2 of the brief is live, ACQ-905 ready and first in line",
     "2026-12-13T00:33Z supervising session: helper v4.11.1. The first session after the day's pause (12 Dec 23:57Z) did the monitoring pass and closed with usage-reserve after two minutes while 100 minutes of room were open, leaving ACQ-905 and the stock for the window twelve hours later. A close with usage-reserve is now refused while budget.over is false and work is eligible; status and the hours rule say that the rolling 24 hours hold until the window is in force (13 Dec 12:00Z). Sandbox: 22 of 22 new checks, 32 of 32 window checks",
     "2026-12-13T09:46Z supervising session DAILY CHECK (Sun 13 Dec): the worker ran 8.2 hours in 17 sessions from 01:12Z after helper v4.11.1 (the 23:57Z stop was a fault, fixed); the payment tool's three stages are done, review pull request 283 is with the supervising session and excluded from every package; stock 265 ready, the next five sending days at 50; eleven guides in one night: new guides held to three a day; citation live; no mail from a person in 12 hours; no usage limit",
     "2026-12-13T10:01Z supervising session: independent review of the payment tool, round 1 (pull request 283): suites, gate and a thirteen-family browser walk pass and the official pages re-read agree; ten must-fix findings on how the plan reads (names, length, the calls, Supportive Living's line) in ops/reviews/pay-plan-supervisor-1.md, task ACQ-971",
@@ -779,7 +778,8 @@
     "2026-12-16T23:05Z supervising session: test record of 22:53Z deleted at 23:04Z on the owner's word (that one record alone; four older records and every setting untouched). Its exclusion from the counts and the record of what was verified stay.",
     "2026-12-17T09:48Z supervising session, DAILY CHECK 17 Dec: worker 27 sessions, 8.0 h in 24 h, no fault; tour requests 0; 16 Dec 21 visits (browser class), 2 tour-form views (2 toward the review at 25), 1 assessment start; placements live 2 (both read today); inbox: nothing new overnight; 25 pull requests wait for today's package; helper 4.12.4 (status characters counted where they are read); research-lookup verdict.",
     "2026-12-17T15:32Z supervising session, DAY BLOCK 17 Dec: PACKAGE #385 merged 15:30Z (= #383 without #384 and #378; main bded404f, tree 6199c8ee, 5 new guides, 11 corrections and additions; suites, browser gate 381/381, 621/621 quotations by my own fetch). #383 closed. #384 and #378 wait for the owner (line D).",
-    "2026-12-17T16:13Z supervising session, DAY BLOCK 17 Dec: 50 EMAILS 15:41-16:11Z (30 first contacts in compose windows, 24 of them with the credibility line; 20 replies in their threads: 16 one-time follow-ups and 4 next questions to organisations that answered); every address read today on the organisation's own page; 19 send copies corrected (2 spellings, 17 guesses softened); no delivery notice; one answer, a NO from a library's reference desk (closed for good). Citation read live 15:40Z. Facebook rule read: 4 genuine visits from the posts of 13-15 Dec, the threshold of 3 is met."
+    "2026-12-17T16:13Z supervising session, DAY BLOCK 17 Dec: 50 EMAILS 15:41-16:11Z (30 first contacts in compose windows, 24 of them with the credibility line; 20 replies in their threads: 16 one-time follow-ups and 4 next questions to organisations that answered); every address read today on the organisation's own page; 19 send copies corrected (2 spellings, 17 guesses softened); no delivery notice; one answer, a NO from a library's reference desk (closed for good). Citation read live 15:40Z. Facebook rule read: 4 genuine visits from the posts of 13-15 Dec, the threshold of 3 is met.",
+    "2026-12-17T16:47Z supervising session, DAY BLOCK 17 Dec: PACKAGE #385 LIVE 16:31Z (deploy 6b240e53), live check 252 of 252 equal; IndexNow 35; Search Console requests for the five new guides and the sitemap; contact form fm-1217s submitted 16:14Z; the Skokie library got the published Skokie page in its thread 16:35Z (A-em-1217r1). No delivery notice by 16:46Z."
   ],
   "next_actions": [
     "Fri 11 Dec 15:10Z day run: read the citation page, then the send round in the order of outreach.next (elected offices without the line first; at most 50; three a day to one large domain; stop for the day at the second bounce); contact forms only where a phone number is not demanded; the reply rate per version goes to the owner that day. No Facebook post: the question posts are stopped; one lead scan a day in the evening run.",
@@ -1064,7 +1064,11 @@
         "parent-serious-mental-illness-care-illinois"
       ],
       "new_source_hosts": "medicaid.gov, www.carescout.com, skokie.org, nilestownshipgov.com, four cdelaw.org pages: each cited for its own programmes, services or data (the owner's rule of 15 Dec 2026)",
-      "held_out": "#384 and #378, for the owner's decision (owner_review_needed line D); #307 as before (line C)"
+      "held_out": "#384 and #378, for the owner's decision (owner_review_needed line D); #307 as before (line C)",
+      "live_utc": "2026-12-17T16:31Z",
+      "deploy_id": "6b240e535873350ac51b4e50",
+      "live_check": "16:33-16:35Z, supervising session: 252 files equal the merged build, 0 different, 0 errors; 120 pages, one footer on each; the tools paragraph only on /sourcing/; the office named only on the home page; sitemap 120; the one new page that names Westminster Place is the Skokie who-to-call guide (the standing tour line, as on the Evanston one)",
+      "search": "IndexNow 35 addresses (16:35Z, 200); Search Console: indexing requested for the five new guides (16:37-16:45Z, each 'added to a priority crawl queue'); sitemap resubmitted 16:45Z (Success, 120 discovered)"
     },
     "corrections_1208": {
       "pr": 240,
@@ -8333,6 +8337,37 @@
       "domain_sha256": "abf215c218086e3a",
       "kind": "reply from the library's reference desk seven minutes after the first email: NO, the word our P.S. offers. Not answered; the organisation is closed for good",
       "by": "the organisation"
+    },
+    {
+      "id": "F-fm-1217s",
+      "type": "form",
+      "status": "completed",
+      "utc": "2026-12-17T16:14Z",
+      "tag": "fm-1217s",
+      "domain_sha256": "14a65d7dcf33258b",
+      "msg_sha256": "76e2958709e2a0c2",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "the firm's general contact form (first name, last name, email, message; no telephone field; no CAPTCHA on the page, read before filling); one click on Submit; the page answered 'Thanks for submitting!' and cleared the fields; without the credibility line"
+    },
+    {
+      "id": "A-em-1217r1",
+      "type": "email_reply",
+      "status": "completed",
+      "utc": "2026-12-17T16:35Z",
+      "tag": "em-1217r1",
+      "domain_sha256": "693c79538aee8b60",
+      "msg_sha256": "acc65e7dd348e480",
+      "kind": "our second answer in the library liaison's thread, sent four minutes after the page was live and compared with the merged build: the Skokie who-to-call page (link with the tag em-1217r1); she may link it on the library's new page for older adults, with or without credit; anything wrong on it gets corrected; nothing else promised; the default line, no P.S.",
+      "by": "supervising session, Gmail's own window, thread read first (two messages, no draft), text, one recipient and subject checked before sending"
+    },
+    {
+      "id": "IX-1217",
+      "type": "indexnow",
+      "status": "completed",
+      "utc": "2026-12-17T16:35Z",
+      "kind": "the 35 new and changed addresses of package #385 announced through IndexNow after the live check (api.indexnow.org answered 200)",
+      "by": "supervising session"
     }
   ],
   "measurement_notes": [
