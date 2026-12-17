@@ -34029,10 +34029,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-17T15:02Z",
-  "event": "Make controller: completion of cse_014eaiSdSHx3sWUe2zRDcw1N",
-  "picked": "ACQ-1212 done; ACQ-1269 done; ACQ-1274..1299 done except ACQ-1206 waiting_on_data (DEMAND Open full); ACQ-1284 package done; ACQ-1280 build done; ACQ-1292 publish done",
-  "why": "Worked: package #383 cut (17 PRs, 4 cuts); licensed list for the towns around Evanston built, reviewed, in publish batch #384; Evanston list memory-care answer and status lines on #378; stopped: context-full; resume: next session (plan search and distribution, sweep demand-questions)"
+  "utc": "2026-12-17T15:08Z",
+  "event": "Make controller: completion of cse_014eaiSbEBdSLwMaLHKhbv9o",
+  "picked": "ACQ-012 done; ACQ-1009 still waiting_on_owner (no answer recorded)",
+  "why": "Worked: ACQ-012 measured (local queries rank 73-90, none <=20: no-change); plans and fallback found nothing new; stopped: no-worthwhile-work; resume: PJ03 tag read 15:30Z, ACQ-848 16:00Z"
  },
  "last_verified_action": "ACQ-012 done 2026-12-17T15:04Z: Measured on Make's Search Console read of 16 Dec (period 16 Nov-13 Dec; covers 15 days after the 28 Nov deploy of #81 and the guide links). Homepage /: 74 impr…",
  "last_stop": {
@@ -35089,25 +35089,122 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSc3kqcpzyJZTPZQe2u",
-   "utc": "2026-12-17T15:08Z",
-   "since_utc": "2026-12-17T15:03Z",
-   "stock_ready_start": 187,
-   "productive_min": 5,
-   "deliverables": [
-    "data:ops/cloud.json scoreboard.search_console_pages read 2026-12-16"
-   ],
-   "time_s": {
-    "tasks": 79,
-    "planning": 153,
-    "discovery: nothing found": 73
-   },
-   "mark_utc": "2026-12-17T15:08:05Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSc3kqcpzyJZTPZQe2u",
+    "start_utc": "2026-12-17T15:03Z",
+    "end_utc": "2026-12-17T15:08Z",
+    "launch": "completion of cse_014eaiSbEBdSLwMaLHKhbv9o",
+    "time_by_kind": {
+     "tasks": 1,
+     "planning": 3,
+     "discovery: nothing found": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 20,
+     "chars": 49639,
+     "status_calls": 2,
+     "status_chars": 38743,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 2
+    },
+    "refused_by": {
+     "start (annex not read)": 1,
+     "plan-done (annex not read)": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback"
+     ],
+     "annex_chars": 7805
+    },
+    "outcome": "Worked: ACQ-012 measured (local queries rank 73-90, none <=20: no-change); plans and fallback found nothing new; stopped: no-worthwhile-work; resume: PJ03 tag read 15:30Z, ACQ-848 16:00Z",
+    "done": 1,
+    "changed": 9,
+    "tasks": "ACQ-012 done; ACQ-1009 still waiting_on_owner (no answer recorded)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-17T15:10Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 2.9,
+    "budget_used_hours_7d": 28.5,
+    "productive_min": 5,
+    "deliverables": [
+     "data:ops/cloud.json scoreboard.search_console_pages read 2026-12-16"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "plan search +0 (top pages inside 28-day rule or pending PRs #378/#380, near-page-one under PJ30); plan distribution +0 (stock 187 vs 150, operator cap is the limit); plan demand +0; sweep demand-questions +0 (no DEMAND-grade evidence); explores needs:illinois-state-veterans-homes-admission (covered), needs:dementia-parent-goes-missing-illinois (no evidence), search:medical-power-of-attorney-illinois-query (ACQ-492 28-day), quality:medicare-2027-figures-live-1217 (holds); projects: none due to me (PJ22 15:10Z is an operator send)",
+    "resume_when": "PJ03 combined tag read at 17 Dec 15:30Z; ACQ-848 at 16:00Z; lens seekers 17:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 4,
+     "avenue_classes": [
+      "needs",
+      "quality",
+      "search"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-17T15:08Z",
+      "run": "cse_014eaiSc3kqcpzyJZTPZQe2u",
+      "explorations": 4,
+      "avenue_classes": [
+       "needs",
+       "quality",
+       "search"
+      ],
+      "tasks_added": 0,
+      "skipped": null,
+      "rest_hours": 3
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 187,
+     "ready_end": 187,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "planning: demand"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbEBdSLwMaLHKhbv9o",
     "start_utc": "2026-12-17T12:55Z",
@@ -43369,103 +43466,11 @@
     },
     "next_work": [],
     "discovery_room": false
-   },
-   {
-    "run": "cse_014eaiSf6KU2dmvvJ1jEtvMY",
-    "start_utc": "2026-12-14T03:30Z",
-    "end_utc": "2026-12-14T04:00Z",
-    "launch": "completion of cse_014eaiSebpUCtn34ao9cNbXx",
-    "time_by_kind": {
-     "lab: nothing found": 13,
-     "close": 17
-    },
-    "helper": {
-     "calls": 16,
-     "chars": 47381,
-     "status_calls": 1,
-     "status_chars": 28428,
-     "refused": 3
-    },
-    "refused_by": {
-     "close: HANDOVER is the close of a session": 1,
-     "project-discover: An empty sprint is the record of": 1,
-     "close: TIME IS NOT UP this session has": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "fallback",
-      "keep"
-     ],
-     "annex_chars": 12572
-    },
-    "outcome": "Worked: lab sprint (channels) recorded empty; idea 9 closure watch already built, today's read found no trigger. stopped: time (window closed 04:00Z); resume: window reopens 12:00Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 44,
-    "next_due_utc": "2026-12-14T05:14Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 12.2,
-    "budget_used_hours_7d": 27.8,
-    "productive_min": 11,
-    "deliverables": [],
-    "stop_reason": "time",
-    "considered": "ready: none; sweeps not due (live-accuracy 04:06Z, asset-gaps 04:10Z); plan cooling to 04:09Z; package 12:00Z; monitor not due (last 00:14Z); event_waits ACQ-890/914/1009/1013/1019 unchanged (owner/supervisor); lab lens channels: empty sprint (11 min, two outside sub-agent reads); lens partners left for the next window; operating window closed 04:00Z",
-    "resume_when": "night watch monitoring 05:14Z; window reopens 12:00Z (package cut, lens partners)",
-    "sweep_due_left": [],
-    "sessions_24h": 63,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "channels",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [],
-     "waiting_for": "the usage reserve is in its last quarter (kept for monitoring, the daily package and ready tasks)"
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 266,
-     "ready_end": 266,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 7,
-     "empty_minutes": 78,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [],
-    "discovery_room": false
    }
   ],
   "next": {
-   "written_utc": "2026-12-17T15:02Z",
-   "eligible_now": 4,
+   "written_utc": "2026-12-17T15:08Z",
+   "eligible_now": 1,
    "next_due": [
     {
      "utc": "2026-12-17T15:10Z",
@@ -43480,16 +43485,16 @@
      "what": "project discovery: lens seekers"
     },
     {
+     "utc": "2026-12-17T18:08Z",
+     "what": "backlog discovery"
+    },
+    {
      "utc": "2026-12-17T19:26Z",
      "what": "sweep angle operator-next"
     },
     {
      "utc": "2026-12-17T19:33Z",
      "what": "sweep angle search-console"
-    },
-    {
-     "utc": "2026-12-17T19:46Z",
-     "what": "project discovery: lens operations"
     }
    ]
   },
@@ -43589,7 +43594,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "Due next: plan for search and distribution, sweep demand-questions, then the fallback look. Tomorrow 14:00Z the package takes #384 at 449b00f, #378 beyond 04949e5 if changed, #369 (after #383 merges) and the OUT list of 17 Dec. Waiting on Joseph: merge of package #383 (17 PRs, cut 4 times on 17 Dec); decisions A and C unchanged.",
+  "next_discovery": "Next: PJ03 combined tag read 17 Dec 15:30Z, ACQ-848 at 16:00Z, lens seekers 17:00Z, sweeps operator-next and search-console ~19:30Z. Waiting on Joseph: ACQ-1009 (tour-form view source tag, decision C).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -44615,8 +44620,8 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 3,
    "exhausted_max_hours": 6,
-   "exhausted_until_utc": "",
-   "empty_streak": 0,
+   "exhausted_until_utc": "2026-12-17T18:08Z",
+   "empty_streak": 1,
    "log": [
     {
      "utc": "2026-12-17T15:08Z",
@@ -46185,13 +46190,17 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after a conclusion that added nothing the look rests 3 hours, then 6 (since 16 Dec 2026; the annex still prints 12 and 96).",
    "last_conclusion": {
-    "utc": "2026-12-17T03:43Z",
-    "run": "cse_014eaiSf9EaVoCnD75ZfsoXC",
-    "explorations": 0,
-    "avenue_classes": [],
+    "utc": "2026-12-17T15:08Z",
+    "run": "cse_014eaiSc3kqcpzyJZTPZQe2u",
+    "explorations": 4,
+    "avenue_classes": [
+     "needs",
+     "quality",
+     "search"
+    ],
     "tasks_added": 0,
-    "skipped": "started 03:41Z with 18 minutes of the 06:00-22:00 Chicago window left; the CAPACITY rule makes it monitoring only (night watch) at 04:00Z; 20 avenues were explored 23:37Z-01:03Z",
-    "rest_hours": 6
+    "skipped": null,
+    "rest_hours": 3
    },
    "exhausted_base_hours_was": 12,
    "exhausted_max_hours_was": 96,
