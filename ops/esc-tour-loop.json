@@ -759,6 +759,26 @@
    "priority": 2,
    "found_utc": "2026-12-17T19:23Z",
    "note": "20:2xZ 17 Dec (cse_014eaiScf2dgJYu4HCzUs43K): today's three new pages are used (#381, drafts eaf412e, #387; owner's page limit of 29 Nov, ops/GOVERNANCE.md line 43), so the task cannot be worked before the next Chicago day. Held as waiting_on_data with its own date instead of status ready: the helper counts every 'ready' task as work now whatever its not_before_utc (loopctl.py status, ready list), which kept Make starting sessions for it. Made ready by the recheck at 12:00Z 18 Dec."
+  },
+  {
+   "id": "ACQ-1307",
+   "task": "Build 'Who to call in Glenview when an older parent needs help' as a review PR against main on the pattern of skokie-who-to-call (live) and morton-grove-who-to-call (PR #387): Village of Glenview Senior Services (care management, its own outside-resources list), Glenview Park District's East Wing Senior Center (55+), Northfield Township (Dial-A-Ride coupons, financial assistance, food pantry), Maine Township's Senior Disabled Advocate for the part of Glenview it covers, Glenview Public Library Homebound Delivery, North Shore Senior Center, plus the state lines. Each service from its own page read on the build day; a new government host joins PRIMARY_HOSTS under the owner's rule of 15 Dec 2026 and is named under Tests changed. Count today's new guides first (cap three a day); after ACQ-1303 (Wilmette) if both fall on one day.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:town-page-glenview",
+   "evidence": "Official pages read 17 Dec 2026 (session cse_014eaiSdXL4rPPnGvzMiJEtK, sub-agent): glenview.il.us/625/Senior-Services (care management; lists NSSC and a find-services-by-address portal), glenviewparks.org East Wing Senior Center, northfieldtownship.com/financial-assistance (Dial-A-Ride for income-eligible 65+), mainetown.com general_assistance (Senior Disabled Advocate; township covers parts of Glenview), glenviewpl.org/outreach (Homebound Delivery), nssc.org. No Glenview who-to-call page on main (_dist/guides read 17 Dec: evanston, illinois, skokie only) and no claude/*glenview* branch. strategy/diagnosis of 17 Dec, play (a): one who-to-call page a town for the next towns. Glenview is inside the operator's area list.",
+   "expected_tour_acquisition_value": "A local first-call page for a North Shore town of about 48,000 with none, on the 'who to call / senior services' route families search, leading to the six questions and the tour path; it names six local services whose keepers can be asked to verify their own line (the verify frame, answered about four in ten).",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "not_before_utc": "2026-12-18T12:00Z",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with every service line from its own page read that day, check-guides, test.js and quotecheck passing, reviewed by an independent reader with corrections verified",
+   "status": "waiting_on_data",
+   "priority": 2,
+   "score": 3.0,
+   "found_utc": "2026-12-17T22:30Z"
   }
  ],
  "completed": [
@@ -35307,17 +35327,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdXL4rPPnGvzMiJEtK",
-   "utc": "2026-12-17T22:28Z",
+   "utc": "2026-12-17T22:30Z",
    "since_utc": "2026-12-17T22:26Z",
    "stock_ready_start": 146,
-   "current": {
-    "what": "plan:search",
-    "since_utc": "2026-12-17T22:28Z"
-   },
    "time_s": {
-    "planning": 167
+    "planning": 167,
+    "lab": 101
    },
-   "mark_utc": "2026-12-17T22:28:47Z"
+   "mark_utc": "2026-12-17T22:30:28Z",
+   "productive_min": 2,
+   "deliverables": [
+    "lab:competitors built task:ACQ-1307"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
@@ -65179,13 +65200,11 @@
      "marker": null
     },
     "competitors": {
-     "last_utc": "2026-12-12T18:00Z",
-     "run": "cse_014eaiSdmBWKYt7NbDMfW3hp",
+     "last_utc": "2026-12-17T22:30Z",
+     "run": "cse_014eaiSdXL4rPPnGvzMiJEtK",
      "project": null,
-     "result": "Empty sprint, said plainly (lens competitors, beyond cadence; the lens was already looked at four times today, ops/research/competitor-post-click-steps-2026-12-14.md). New question this time: what dated reason to visit now do communities near Evanston and the directories publish in December 2026? Read today (sub-agent, own pages): The Merion (Evanston) 50% off the first two months, 'Must close by December 31st' (no year shown), booked by phone; Trulee Evanston, Three Crowns Park, Arbor Terrace Glenview ('We don't currently have any events scheduled'), Artis Wilmette: no dated reason. A Place …",
-     "marker": null,
-     "looked_utc": "2026-12-14T21:39Z",
-     "clock_set": "16 Dec 2026, supervising session: due 2026-12-19T18:00Z (last real look 2026-12-14T21:39Z)"
+     "result": "Lab look, 17 Dec 2026 (session cse_014eaiSdXL4rPPnGvzMiJEtK). The suggested lens (competitors) was left for a better question. ops/research/competitor-post-click-steps-2026-12-14.md and december-tour-reasons-2026-12-14.md already record four empty looks on it: every practice that fits inside the limits is already live. Instead I took play (a) of strategy/diagnosis (17 Dec): the next town after Skokie (live), Morton Grove (PR #387) and Wilmette (ACQ-1303, 18 Dec). Sources read today: glenview.il.us/625/Senior-Services; glenviewparks.org East Wing Senior Center; northfieldtownship.com/financial…",
+     "marker": null
     },
     "markets": {
      "last_utc": "2026-12-17T19:25Z",
@@ -65253,6 +65272,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-17T22:30Z",
+     "run": "cse_014eaiSdXL4rPPnGvzMiJEtK",
+     "lens": "competitors",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1307"
+     ],
+     "beyond_cadence": true,
+     "minutes": 2,
+     "result": "Lab look, 17 Dec 2026 (session cse_014eaiSdXL4rPPnGvzMiJEtK). The suggested lens (competitors) was left for a better question. ops/research/competitor-post-click-steps-2026-12-14.md and december-tour-reasons-2026-12-14.md already record four empty looks on it: every practice that fits inside the limits is already live. Instead I took play (a) of strategy/diagnosis (17 Dec): the next town after Skokie (live), Morton Grove (PR #387) and Wilmette (ACQ-1303, 18 Dec). Sources read today: glenview.il.us/625/Senior-Services; glenviewparks.org East Wing Senior Center; northfieldtownship.com/financial-assistance and its home page; mainetown.com general_assistance and its home page; glenviewpl.org/outreach and community-resources; nssc.org; glenview.il.us/596/Fire-Department. glenview.il.us/departments/human-services returned 404. Candidates weighed: (1) Glenview who-to-call page. It passes: six official services, each from its own page, a village page that already lists outside resources (a later verify-our-line target), and no Glenview page on main. Queued as ACQ-1307 for 18 Dec 12:00Z (today's three-page cap is used). (2) A Glenview stock batch to the six keepers now. Not now: verify-our-line needs our line live first; the email goes out after the page merges. (3) Northbrook or Niles next. Not looked at yet: one town at a time, after Wilmette and Glenview are read. Verdict: one build task queued with official evidence. Nothing else built: the page cap is used and the stock for the next sending days is at 146 of 150."
+    },
     {
      "utc": "2026-12-17T21:57Z",
      "run": "cse_014eaiSccnCrW2ZjCUDnndFF",
@@ -65989,20 +66021,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "14 Dec 2026, calendar lens (beyond cadence: built from what the lab knows, no re-read of the lens evidence). Checked the calendar moments for one with no asset: new-year figures (ACQ-043/213/076/201/1018/1050 cover them), MA OEP (banked post), advance-directive registry (PR #294), Endeavor/Aetna (banked post), Lunar New Year (waits on PJ25 22 Dec), Care Collective (PJ26), federal offices (PJ08) all have a plan. One did not: Illinois coverage of treatments that slow Alzheimer's from 1 Jan 2027. Read today outside the repository: P.A. 104-0001 on ftp.ilga.gov and the ilga.gov PDF (Section 25, new 215 ILCS 5/356z.80: group or individual policies and managed care plans amended, delivered, issued or renewed on or after 1 Jan 2027 cover medically necessary diagnostic testing and FDA-approved treatments to slow Alzheimer's or a related dementia; no step therapy; not HFS-contracted managed care plans; State Employees plan from 1 July 2025, which corrects the calendar's 1 Jan 2026). No live page named it. Candidates: (1) one sourced paragraph on the dementia-evaluation guide, the page a family reads at diagnosis: BUILT; (2) the same line on illinois-memory-care-assisted-living: not built, one page first and measure; (3) a January post on the change for town groups: waits until (1) is live; (4) a line for the caregiver-group organisers of PJ26 (a new reason to pass on a page): after (1) is live; (5) a question to the Department of Insurance's consumer page on how families check renewal dates: no official page found yet, watch. Built: review branch claude/alz-treatment-coverage-2027 (78ed3ed), five checks and quotecheck 41/41; independent reader agent ACQ-1052 in this session; after three reader rounds (3 scope defects, then 1 reopened sentence, then Corrections verified), review PR #322 against main."
-    },
-    {
-     "utc": "2026-12-14T17:33Z",
-     "run": "cse_014eaiSd4DAPhr1cgXkNihWE",
-     "lens": "experiments",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ05",
-      "task:ACQ-1051"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "14 Dec 2026, experiments lens, built from what the lab knows (no new test's read date had come: X02 24 Dec, X04 about 16 Dec, X08 28 Dec, PJ08 em-1214x01-x03 at +48 h on 16-17 Dec). Read today outside the repository: Netlify's 24-hour log with query strings. Numbers that moved: operator email tags now bring a large share of guide visits (em-1208p24 11 to the living-alone guide, em-1214b 5 and 4 to home-care and levels of care, em-1210s31 4 to SHIP, em-1211K02 5 to home-modifications, em-1210r25 4 to belongings), the who-to-call PDF via em-1214x01 7, and 6 /?tour=form with 5 tour-form-view beacons (for the monitoring pass). Lesson: the pages the operator's links land on are where a named next step pays first, whatever their search traffic. Built: commit 032f400 on claude/answer-next-visited-1215 adds the line to levels of care (273->112 words), SHIP (257->117) and Parkinson's (271->197), the three this session's first sprint had left out; suites pass, simple_first_check 381/381. ACQ-1051 now opens one PR for ten guides on 15 Dec, and its evidence says which visits were email-tagged. Weighed and not built: a next version of the who-to-call PDF (its +48 h read first), a second cost post (fb-nsh-1210 lesson), a tour-form follow-up (monitoring owns it)."
     }
    ],
    "lenses": [
@@ -66142,7 +66160,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-17T21:57Z",
+    "last_utc": "2026-12-17T22:30Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
