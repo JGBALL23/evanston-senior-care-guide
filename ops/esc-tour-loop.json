@@ -773,7 +773,8 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with the guide built by build-guides.py, every legal sentence quoted from its fetched official page, the five checks and the quotation checker passing, and an independent reader's packet verdict recorded; or a verdict that the sources do not hold up",
    "score": 2.0,
-   "found_utc": "2026-12-16T19:50Z"
+   "found_utc": "2026-12-16T19:50Z",
+   "note": "17 Dec 2026 (fallback avenue search, sub-agent read): further sources for the build, each to be re-read at its own page before use: HFS provider notice prn251021b (2025, says Level II PASRR serious-mental-illness assessments are now done by Maximus) and prn190220a (Level I then DHS-DMH referral; nursing-facility admission waits for the Level II outcome); Specialized Mental Health Rehabilitation Act of 2013 (210 ILCS 49; 77 Ill. Adm. Code 380), for adults 18 and over, not senior-specific; DHS Williams consent decree page (dhs.state.il.us item 98210) and HFS Colbert page for Cook County nursing-facility residents; NPR Illinois / APM Research Lab, 7 Aug 2025, on nursing homes with many residents with serious mental illness. Sec. 75 of 210 ILCS 9 was amended by P.A. 104-191 (eff. 1 Jan 2026): read the current text on ilga.gov before quoting (the sub-agent could not fetch it: 403). SERP 17 Dec for 'assisted living for elderly with mental illness Illinois' and 'nursing home for schizophrenia elderly Illinois': national directories, aspe.hhs.gov 2015 compendium, illinoislegalaid.org, NPR Illinois; no Evanston or North Shore page and no Illinois family-facing explainer."
   },
   {
    "id": "ACQ-1206",
@@ -34021,9 +34022,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbrBaKpdxAfXjrMF6B",
-   "utc": "2026-12-17T00:58Z",
+   "utc": "2026-12-17T01:03Z",
    "since_utc": "2026-12-17T00:58Z",
-   "stock_ready_start": 187
+   "stock_ready_start": 187,
+   "productive_min": 2,
+   "time_s": {
+    "discovery: nothing found": 161,
+    "tasks": 144
+   },
+   "mark_utc": "2026-12-17T01:03:05Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
@@ -43599,6 +43606,36 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-17T01:03Z",
+     "run": "cse_014eaiSbrBaKpdxAfXjrMF6B",
+     "key": "needs-primary-caregiver-hospitalized-parent-alone-illinois",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Question: the family member who cares for a parent at home is suddenly hospitalized; what can an Evanston-area family do that week? Read 17 Dec 2026 (sub-agent, then re-checked by me): medicare.gov SNF page (3-day inpatient rule; observation does not count); ilaging.illinois.gov abuse-reporting page (24-hour APS hotli…"
+    },
+    {
+     "utc": "2026-12-17T01:02Z",
+     "run": "cse_014eaiSbrBaKpdxAfXjrMF6B",
+     "key": "search-elderly-serious-mental-illness-illinois-serp-1217",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Sub-agent web read 17 Dec 2026, facts re-checked by me where reachable: results for 'assisted living for elderly with mental illness Illinois' and 'nursing home for schizophrenia elderly Illinois' show national directories (caring.com, seniorly, aplaceformom), aspe.hhs.gov's 2015 compendium, illinoislegalaid.org, NPR …"
+    },
+    {
+     "utc": "2026-12-17T01:00Z",
+     "run": "cse_014eaiSbrBaKpdxAfXjrMF6B",
+     "key": "quality-jsonld-and-meta-all-live-guides-1217",
+     "avenue": "quality",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 17 Dec 2026: the live sitemap.xml (115 URLs) and every page it lists, fetched and parsed by script. Checked per page: each JSON-LD block parses as JSON, exactly one title, one meta description, canonical equals the URL, exactly one h1, no noindex. Result: all JSON-LD valid on 114 pages (privacy.html has none, as …"
+    },
+    {
      "utc": "2026-12-17T00:57Z",
      "run": "cse_014eaiSeSe4HLZvYpwEcrkWQ",
      "key": "channels-parkinsons-dementia-listing-townships-1217",
@@ -45137,39 +45174,6 @@
      "added": 0,
      "result": "4 Dec 2026: main's check-guides.js line 1641 checks every description is 60-160 characters, and main's build refuses a guide with no RELATED entry or fewer than RELATED_MIN_INBOUND (2) inbound links; drafts has neither, so the low-vision page passed every drafts gate at 198 characters and failed on port (fixed in #187…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T18:19Z",
-     "run": "cse_014eaiSeRAWa1xaXeybm4JHM",
-     "key": "frontier-f871",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "4 Dec 2026: Playwright iPhone 13 on the #187 build (afe0627, _dist served locally): HTTP 200, scrollWidth 390 = clientWidth (no sideways scroll), no page errors, h1 and short answer on the first screen, 11 internal links all to pages on main (5 guides, home, /guides/, #paying-nav, #assessment, /sourcing/, privacy). Cl…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T18:19Z",
-     "run": "cse_014eaiSeRAWa1xaXeybm4JHM",
-     "key": "frontier-f870",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Gmail read only 4 Dec 2026 ~18:20Z: newer_than:1d outside sent, promotions and social: 3 threads, two form-service notifications addressed to another mailbox and one platform notice; 0 human replies, 0 bounces, 0 auto-replies. Tour Inquiry search newer_than:3d: 0. Clean; no ALERT.",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T18:19Z",
-     "run": "cse_014eaiSeRAWa1xaXeybm4JHM",
-     "key": "frontier-f869",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Gmail read only 4 Dec 2026 ~18:20Z: in:sent after:2026/12/04 shows 14 threads: the 13 partner emails of the 14:33-14:41Z batch already inspected in full in F855 and one note to the guide's own address; no send after them. Clean: nothing new to inspect; next check at the next send.",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
