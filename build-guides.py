@@ -920,6 +920,11 @@ SRC = {
                         'https://www.nilestownshipgov.com/205/Legal-Assistance'),
     "niles_twp_pantry": ('Niles Township \u2014 Food Pantry',
                          'https://www.nilestownshipgov.com/162/Food-Pantry'),
+    # Who to call in Morton Grove, 2026-12-17 (ESCG worker ACQ-1144): the
+    # Village of Morton Grove's own page for its own services, read that day
+    # (owner's rule of 15 Dec 2026 on official sites).
+    "mg_family_senior": ('Village of Morton Grove \u2014 Family and Senior Services',
+                         'https://mortongroveil.org/family-and-senior-services/'),
     "idoa_ombudsman_regions": ('Illinois Department on Aging — Regional Long-Term Care Ombudsman Program contact list',
                                'https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html'),
     # Who to call in Evanston, 2026-11-29.
@@ -23691,6 +23696,171 @@ GUIDES = [
     # Ombudsman Program page and its regional contact list (updated 2/17/2025),
     # the City of Evanston's Ombudsman Unit page and 20 ILCS 105/4.04. Offices
     # and role mailboxes only; no person is named.
+    # Who to call in Morton Grove, 17 Dec 2026 (ESCG worker ACQ-1144), on the
+    # pattern of the Skokie page. Sources read that day: the Village of Morton
+    # Grove's Family and Senior Services page, Niles Township's FAQ, Social
+    # Services, Programs and Legal Assistance pages, North Shore Senior
+    # Center's Caregiver Support page and the Department on Aging pages the
+    # Skokie page uses. Offices and role numbers only; no person is named.
+    {
+        "slug": "morton-grove-who-to-call",
+        "bridge": ("Knowing which office answers the phone is one thing; knowing "
+                   "how much help your parent now needs each day is another."),
+        "reviewed": "2026-12-17",
+        "title": "Who to Call in Morton Grove When a Parent Needs Help",
+        "h1": "Who to call in Morton Grove when an older parent needs help",
+        "desc": ("Public offices for Morton Grove families with an older "
+                 "parent: Village Family and Senior Services, Niles Township, "
+                 "the Senior HelpLine and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For most first questions in Morton Grove, start with "
+                   "the Village&rsquo;s Family and Senior Services, "
+                   "847-663-3070.</strong> The Village of Morton Grove&rsquo;s "
+                   "department, at the Civic Center, 6140 Dempster Street, runs "
+                   "a lending closet for health care equipment, free Lyft rides "
+                   "for residents 65 and older, a snow shoveling and lawncare "
+                   "referral list, and a social worker on 847-663-3072. The "
+                   "Illinois Department on Aging&rsquo;s Senior HelpLine, "
+                   "1-800-252-8966, Monday to Friday 8:30 a.m. to 5:00 p.m., "
+                   "links people 60 and older and their caregivers to local "
+                   "services. Niles Township serves the part of Morton Grove east "
+                   "of Harlem Avenue. For suspected abuse, neglect or "
+                   "exploitation of an older person living in the community, "
+                   "the statewide, 24-hour Adult Protective Services Hotline is "
+                   "1-866-800-1409; for a parent in a nursing home, the "
+                   "state&rsquo;s line is the Illinois Department of Public "
+                   "Health&rsquo;s Nursing Home Complaint Hotline, "
+                   "1-800-252-4343."),
+        "sources": srcs("mg_family_senior",
+                        "niles_twp_faq", "niles_twp_social", "niles_twp_legal",
+                        "niles_twp_pantry", "nssc_caregiver",
+                        "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>Village of Morton Grove Family and Senior "
+                "Services.</strong> The Village says the department &ldquo;is "
+                "committed to helping older adults remain healthy, active, and "
+                "independent by offering a wide range of programs, resources, "
+                "and support services.&rdquo; Its page gives "
+                '<a href="tel:+18476633070">847-663-3070</a> for senior '
+                "activities and programs and for the lending closet, and "
+                "seniorservices@mortongroveil.org. Its services are at the "
+                "American Legion Memorial Civic Center, 6140 Dempster "
+                "Street.</p>",
+                "<p><strong>The Village&rsquo;s social worker.</strong> The "
+                "Village says: &ldquo;The Village&rsquo;s Social Worker can "
+                "provide social service assistance to those in need. The "
+                "Social Worker can be reached at 847-663-3072.&rdquo; "
+                '(<a href="tel:+18476633072">847-663-3072</a>.)</p>',
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>The Department on Aging says: &ldquo;To report suspected "
+                "abuse, neglect, exploitation of and self-neglect of an older "
+                "person, call the statewide, 24-hour Adult Protective Services "
+                'Hotline&rdquo;: <a href="tel:+18668001409">1-866-800-1409</a>. '
+                "On the same page it says APS covers &ldquo;adults age 60 or older, "
+                "and adults age 18-59 with disabilities living in the "
+                "community&rdquo;. For a parent who lives in a nursing facility, "
+                "the Department&rsquo;s Report Abuse page says to call the "
+                "Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. "
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in suburban Cook County, the Department&rsquo;s list of "
+                "regional Long-Term Care Ombudsman programs gives Legal Aid "
+                'Chicago, <a href="tel:+18884018200">(888) 401-8200</a>, for '
+                "&ldquo;Suburban Cook County (Except the City of Evanston)&rdquo;.</p>",
+            ]),
+            ("Your parent needs help to keep living at home", [
+                "<p><strong>Equipment to borrow.</strong> The Village&rsquo;s "
+                "Lending Closet &ldquo;contains health care equipment which we "
+                "loan out on a first come/first serve basis.&rdquo; The person "
+                "borrowing must be a Morton Grove resident, items are lent for "
+                "up to 12 months, and the Village says &ldquo;All items are "
+                "free.&rdquo; It also says an item must be returned when the "
+                "person no longer lives in Morton Grove or moves to a nursing "
+                "home. Hours are 9:00 a.m. to 3:30 p.m., Monday to Friday; "
+                "questions to 847-663-3070.</p>",
+                "<p><strong>Rides.</strong> The Seniors Matter Senior Resident "
+                "Ride Share Program, run by the Village with the SafeLIGHT "
+                "Foundation, &ldquo;provides Lyft rides to Morton Grove residents "
+                "aged 65 and older to medical appointments, grocery stores, and "
+                "pharmacies within the boundaries of the Village of Morton "
+                "Grove.&rdquo; The Village says rides to Lutheran General "
+                "Hospital and Skokie Hospital for medical appointments are also "
+                "available, that a rider must be able to enter and leave a "
+                "vehicle without help, and that &ldquo;There is no cost to "
+                "riders.&rdquo; Applications are reviewed by Village staff, and "
+                "the program runs &ldquo;until the limited funds are "
+                "exhausted.&rdquo; Questions to 847-663-3070.</p>",
+                "<p><strong>Snow and lawns.</strong> The Village&rsquo;s Snow "
+                "Shoveling and Lawncare Program gives older residents and people "
+                "with disabilities a list of teenagers who shovel or mow "
+                "&ldquo;at affordable rates&rdquo;; the resident contacts them and "
+                "agrees the work directly. Questions to 847-663-3070.</p>",
+                "<p><strong>A break for the family caregiver.</strong> North "
+                "Shore Senior Center offers respite for a caregiver looking "
+                "after an older adult; among its conditions, the person cared "
+                "for must &ldquo;reside in Evanston, or the townships of Maine, "
+                "New Trier, Niles, or Northfield&rdquo; and have had a care "
+                "coordination assessment with the center in the past 12 months. "
+                "The center says respite &ldquo;can be in-home assistance, adult "
+                "day service for people living with memory loss, or a brief "
+                "stay in a nursing facility.&rdquo; Its Caregiver Support line is "
+                '<a href="tel:+18477846041">847-784-6041</a>, or '
+                "caregiversupport@nssc.org.</p>",
+            ]),
+            ("Money, tax and legal questions", [
+                "<p><strong>Tax returns.</strong> The Village says AARP "
+                "Foundation volunteers help senior residents with their income "
+                "tax returns, free and by appointment only; appointments begin "
+                "in early 2027, booked on 847-663-3070.</p>",
+                "<p><strong>Niles Township.</strong> Asked which communities it "
+                "covers, the township answers that it serves &ldquo;Morton Grove "
+                "(East of Harlem Ave)&rdquo;, among others; an address west of "
+                "Harlem is not on that list. Its Social Services Office is on "
+                '<a href="tel:+18476739300">847-673-9300</a>. The Niles Township '
+                "Food Pantry, at 8341 Lockwood Avenue in Skokie, on "
+                '<a href="tel:+18479830073">847-983-0073</a>, is &ldquo;operated '
+                "for the benefit of Township residents who are in need&rdquo;; "
+                "its page lists its hours.</p>",
+                "<p><strong>A legal question.</strong> Niles Township&rsquo;s "
+                "Senior Legal Help Desk &ldquo;is available to Niles Township "
+                "residents age 60 or older who meet financial eligibility and "
+                "need assistance with a legal question.&rdquo; Appointments are "
+                "required, on Wednesdays from 1 to 5 p.m. at the Niles Township "
+                "Government Office, 5255 Lincoln Avenue, Skokie; to book one, "
+                'call <a href="tel:+17735081000">773-508-1000</a>.</p>',
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices next door, see "
+                '<a href="/guides/skokie-who-to-call/">who to call in '
+                'Skokie</a> and <a href="/guides/evanston-who-to-call/">who to '
+                "call in Evanston</a>. Numbers and hours are as printed on each "
+                "office&rsquo;s own page on 17 December 2026; offices can change "
+                "them, so the sources below link to each page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
     {
         "slug": "illinois-long-term-care-ombudsman",
         "bridge": ("Knowing who can stand up for your parent in a care home is a "
@@ -24626,6 +24796,10 @@ RELATED = {
     "skokie-who-to-call": [
         "evanston-who-to-call",
         "illinois-benefit-access-program",
+        "morton-grove-who-to-call"],
+    "morton-grove-who-to-call": [
+        "skokie-who-to-call",
+        "evanston-who-to-call",
         "illinois-elder-abuse-reporting"],
     "evanston-who-to-call": [
         "illinois-parent-unsafe-driving-family-report",
@@ -25095,7 +25269,7 @@ RELATED = {
     # from the Evanston who-to-call page and the care facility complaint guide.
     "illinois-who-to-call": [
         "evanston-who-to-call",
-        "illinois-elder-abuse-reporting",
+        "morton-grove-who-to-call",
         "skokie-who-to-call"],
     # Medicaid renewal, ported 2026-12-09 (ESCG worker ACQ-796): named from the
     # Medicaid long-term care and pending-application guides.
@@ -25731,6 +25905,11 @@ CARDS = {
         "Who to call in Skokie when a parent needs help",
         "Village human services, Niles Township, the state Senior HelpLine "
         "and abuse reporting, with each office's own number."),
+    "morton-grove-who-to-call": (
+        "Getting oriented",
+        "Who to call in Morton Grove when a parent needs help",
+        "Village family and senior services, Niles Township, the state Senior "
+        "HelpLine and abuse reporting, with each office's own number."),
     "evanston-who-to-call": (
         "Getting oriented",
         "Who to call in Evanston when a parent needs help",
@@ -26535,8 +26714,8 @@ SOURCING_BODY = [
         "Affairs, the Internal Revenue Service for federal tax rules, the "
         "U.S. Department of Housing and Urban Development and the Consumer "
         "Financial Protection Bureau for federal housing-loan rules, the "
-        "Illinois statutes, the City of Evanston, the Village of Skokie, Niles "
-        "Township and the Housing Authority of "
+        "Illinois statutes, the City of Evanston, the Village of Skokie, the Village of "
+        "Morton Grove, Niles Township and the Housing Authority of "
         "Cook County, North Shore Senior Center for its own programs and "
         "contacts, plus the CareScout Cost of Care Survey for typical "
         "prices. A check in the site&rsquo;s build refuses any other website "
