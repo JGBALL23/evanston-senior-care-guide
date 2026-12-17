@@ -799,53 +799,22 @@
    "note": "17 Dec 2026: topic qualifies, but DEMAND.md ## Open already lists three topics (read on drafts 17 Dec), so no entry is written now; reopens after the daily drafts routine of 18 Dec may have moved one to Done."
   },
   {
-   "id": "ACQ-1290",
-   "task": "Verify the corrections to licensed-assisted-living-near-evanston-idph-list (drafts 19af380)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:licensed-assisted-living-near-evanston-idph-list:19af380",
-   "priority": 1,
-   "evidence": "drafts 19af380",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-17T14:12Z"
-  },
-  {
-   "id": "ACQ-1291",
-   "task": "Verify the sentences commit 73fc79d changed in licensed-assisted-living-evanston-idph-list (PR #378)",
+   "id": "ACQ-1293",
+   "task": "Licensed lists (Evanston on main via a review PR; towns-around-Evanston in its publish batch): show the license status of every row as IDPH's record gives it, with one sentence on what a probationary license is, quoted from the Assisted Living and Shared Housing Act (ilga.gov, read that day; the 5 Dec supervisor guidance: either the status for every row with one sourced sentence, or for none). If the Act's text does not support a clear one-sentence explanation, verdict watch with the reason.",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
-   "key": "verify-live:licensed-assisted-living-evanston-idph-list:73fc79d",
-   "priority": 1,
-   "evidence": "PR #378, commit 73fc79d",
-   "expected_tour_acquisition_value": "quality gate before publication",
+   "key": "improve:licensed-lists-license-status-sentence",
+   "priority": 3,
+   "evidence": "Reader reviews of 17 Dec 2026 (729a1c4, 73fc79d, drafts eaf412e): Trulee Evanston, Arbor Terrace Glenview and Carrington at Lincolnwood hold 'Probationary' licenses on the lookup; families who open the lookup see it, and the pages say nothing. ops/research/idph-evanston-al-2026-12.md (5 Dec guidance).",
+   "expected_tour_acquisition_value": "a family comparing licensed places reads the state's status with what it means, instead of finding an unexplained word on the lookup; trust in the lists (Q1-6)",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 2,
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
+   "done_when": "review PR(s) with the status line on every row and one quoted Act sentence, suites passing and an independent reader's check; or verdict watch with the reason",
    "status": "ready",
-   "found_utc": "2026-12-17T14:19Z"
-  },
-  {
-   "id": "ACQ-1292",
-   "task": "Publish batch: port licensed-assisted-living-near-evanston-idph-list from drafts (eaf412e + 19af380) to a review PR against main (claude/publish-batch-20261217-1, from main), as main's 'Publish guide' commits do: GUIDES dict, CARDS entry, SRC entry idph_llcs_lookup_1217, and RELATED entries so the page has the inbound links main's build requires (at least from the Evanston licensed list); build, every suite, quotecheck; once its packet carries 'Corrections verified' for 19af380 (ACQ-1290)",
-   "workstream": "publish",
-   "lane": "publish",
-   "source": "plan",
-   "key": "publish-batch:20261217-1",
-   "evidence": "ops/reviews/licensed-assisted-living-near-evanston-idph-list.md: Verdict publish-ready (review of eaf412e, 17 Dec 2026); recommended additions applied in drafts 19af380, reader check ACQ-1290 in progress; no publish batch PR open (controller/package/batch null)",
-   "expected_tour_acquisition_value": "the towns-around-Evanston license list reaches families through the next package (local intent, Q1-2): directories own these searches and no result gives the state's record",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR 'Publish batch: 1 guide' against main with every suite passing and the packet line in its body; number in planner/lanes[id=publish]/open_prs until the next package holds it",
-   "score": 3.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-17T14:19Z"
+   "found_utc": "2026-12-17T14:21Z"
   }
  ],
  "completed": [
@@ -33835,6 +33804,74 @@
    },
    "done_utc": "2026-12-17T14:19Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1290",
+   "task": "Verify the corrections to licensed-assisted-living-near-evanston-idph-list (drafts 19af380)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:licensed-assisted-living-near-evanston-idph-list:19af380",
+   "priority": 1,
+   "evidence": "drafts 19af380",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T14:12Z",
+   "result": "Independent reader (agent with a fresh context, this session) checked drafts 19af380. Quotecheck: 2/2 FOUND, 4 pages readable. The SLP quotation is word for word under 'What:'. 'Exempt from the Assisted Living and Shared Housing Act' matches the fact sheet's 'Exceptions:', and IDPH lists the Act under Laws & Rules; HFS's 'SLF Listed by County' page loads. The four record tabs and the 'View 2567' links shown for some surveys only were confirmed on the live lookup. Same scope. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/licensed-assisted-living-near-evanston-idph-list.md"
+   },
+   "done_utc": "2026-12-17T14:20Z"
+  },
+  {
+   "id": "ACQ-1291",
+   "task": "Verify the sentences commit 73fc79d changed in licensed-assisted-living-evanston-idph-list (PR #378)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:licensed-assisted-living-evanston-idph-list:73fc79d",
+   "priority": 1,
+   "evidence": "PR #378, commit 73fc79d",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T14:19Z",
+   "result": "Independent reader (agent with a fresh context, this session) checked commit 73fc79d on PR #378. It confirmed both Trulee records on the lookup: older 'Inactive - CHOW', TRULEE EVANSTON, 02/25/2026-02/24/2027; current 'Active', Evanston Opco 1 LLC, 11/01/2026-02/28/2027, units 0/127/33. The row is the later record. The memory-care tour-questions pointer is in scope (main's guide has 'Questions to ask on a memory care tour'). Quotecheck 1/1. Corrections verified. Twice now, readers have noted (not as a correction) that the license status 'Probationary' is shown nowhere: follow-up ACQ-1293.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/licensed-assisted-living-evanston-idph-list.md"
+   },
+   "done_utc": "2026-12-17T14:21Z"
+  },
+  {
+   "id": "ACQ-1292",
+   "task": "Publish batch: port licensed-assisted-living-near-evanston-idph-list from drafts (eaf412e + 19af380) to a review PR against main (claude/publish-batch-20261217-1, from main), as main's 'Publish guide' commits do: GUIDES dict, CARDS entry, SRC entry idph_llcs_lookup_1217, and RELATED entries so the page has the inbound links main's build requires (at least from the Evanston licensed list); build, every suite, quotecheck; once its packet carries 'Corrections verified' for 19af380 (ACQ-1290)",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish-batch:20261217-1",
+   "evidence": "ops/reviews/licensed-assisted-living-near-evanston-idph-list.md: Verdict publish-ready (review of eaf412e, 17 Dec 2026); recommended additions applied in drafts 19af380, reader check ACQ-1290 in progress; no publish batch PR open (controller/package/batch null)",
+   "expected_tour_acquisition_value": "the towns-around-Evanston license list reaches families through the next package (local intent, Q1-2): directories own these searches and no result gives the state's record",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR 'Publish batch: 1 guide' against main with every suite passing and the packet line in its body; number in planner/lanes[id=publish]/open_prs until the next package holds it",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-17T14:19Z",
+   "result": "Publish batch review PR #384 (claude/publish-batch-20261217-1, cd3120e, from main) ports licensed-assisted-living-near-evanston-idph-list from drafts 19af380 as main's 'Publish guide' commits do (GUIDES dict, CARDS, SRC idph_llcs_lookup_1217). RELATED: the new page is named from the Evanston list and inspection-records guides; the dropped cards keep 2 and 8 other inbound links. Suites: test.js 837/837, check-guides 9055/0, every tools/test_*.py, direct_inquiry 29/29, Simple First 381/381, quotecheck 2/2. Packet line in the body. Never merged.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "384"
+   },
+   "done_utc": "2026-12-17T14:23Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -33845,7 +33882,7 @@
   "picked": "ACQ-1070 done, ACQ-1069 done, ACQ-1149 done, ACQ-1201 done, ACQ-1266..1268 done, ACQ-1270..1273 done, ACQ-1144 waiting_on_data (#346 open), ACQ-1269 ready",
   "why": "Worked: 3 review PRs (#379 complaint guide P.A. 104-0778, #380 VA stipend locality, #381 new serious-mental-illness guide), all reader-verified; look-back verdict holds; site-health clean; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1282 done 2026-12-17T14:19Z: Commit 73fc79d on PR #378 adds two things. (1) The reader's recommended addition: for an establishment whose record shows an Alzheimer's Special Care Program, …",
+ "last_verified_action": "ACQ-1292 done 2026-12-17T14:23Z: Publish batch review PR #384 (claude/publish-batch-20261217-1, cd3120e, from main) ports licensed-assisted-living-near-evanston-idph-list from drafts 19af380 a…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -34901,18 +34938,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbEBdSLwMaLHKhbv9o",
-   "utc": "2026-12-17T14:19Z",
+   "utc": "2026-12-17T14:23Z",
    "since_utc": "2026-12-17T12:55Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 4686,
+    "tasks": 4899,
     "projects": 29,
     "planning": 113,
     "discovery": 105,
     "lab": 155,
     "discovery: nothing found": 0
    },
-   "mark_utc": "2026-12-17T14:19:48Z",
+   "mark_utc": "2026-12-17T14:23:21Z",
    "deliverables": [
     "pr:382",
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
@@ -34933,13 +34970,12 @@
     "verification:ops/reviews/live/illinois-medicaid-pending-nursing-home.md",
     "verification:ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md",
     "correction:drafts 19af380",
-    "correction:73fc79d"
+    "correction:73fc79d",
+    "verification:ops/reviews/licensed-assisted-living-near-evanston-idph-list.md",
+    "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
+    "publish_pr:384"
    ],
-   "productive_min": 21,
-   "current": {
-    "what": "plan:publish",
-    "since_utc": "2026-12-17T14:19Z"
-   }
+   "productive_min": 23
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -43319,7 +43355,7 @@
     381,
     367
    ],
-   "batch": null,
+   "batch": 384,
    "accuracy": 347,
    "out": [
     {
@@ -43596,7 +43632,8 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     383
+     383,
+     384
     ],
     "owner_open": 0,
     "cooldown_until_utc": "",

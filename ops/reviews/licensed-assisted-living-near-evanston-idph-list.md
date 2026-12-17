@@ -54,3 +54,4 @@ Independent reader, drafts 19af380, clone /tmp/reader-licensed-assisted-living-n
 - "...open the establishment's record: it has tabs for the facility, its ownership, its license and its surveys, where a report (form 2567) is posted for some surveys." | IDPH Facility Lookup, record page tabs: "Facility Information / Ownership Information / Surveys / License Information"; Surveys tab (Wellshire Morton Grove): "View 2567" on the 06/18/2026 and 07/22/2025 surveys, none on the 02/28/2026 and 12/26/2024 "30D COI = Complaint Original Investigation" surveys | same scope (AL/SH records on the lookup)
 - Links: no link added or changed by 19af380; the internal guides linked in the changed paragraphs (illinois-supportive-living-program, check-illinois-inspection-records, illinois-care-facility-complaint) exist on main.
 Corrections verified
+Corrections verified: 2026-12-17, agent in cse_014eaiSbEBdSLwMaLHKhbv9o
