@@ -77,6 +77,8 @@ RESULT, Tue 15 Dec (supervising session, 15:33-15:51Z): 34 sent (6 follow-ups in
 
 THU 17 DEC, BY PURPOSE (made 16 Dec 2026 by the worker, cse_014eaiScSmSgLR9gjdb4AHnL, sweep operator-next, under section 5 THE DAY AFTER CAPACITY; replaces the WED 16 list, now in NEXT-ARCHIVE.md). Each item checked in ops/growth.json and ops/state.json at that time: status ready, not_before on or before 17 Dec 14:30Z, domain_sha256 present. Every follow-up below was checked against state.json: its thread holds only the first email (no earlier follow-up, answer, decline or bounce), except the four PJ31 items, whose threads hold our email, their answer and our thanks, as PJ31 intends. Stop at the second bounce. Three a day to one large domain: northwestern.edu and nm.org appear in a01, s01 and r02 only if they are on one domain; count at send time. A short day is a right day.
 
+REPLY FIRST, Fri 18 Dec (worker cse_014eaiSavxY6ifUeVrEf2Bfh, 17 Dec): hol-fu-poulos-ev (reply_draft, ops/proposals/reply-law-firm-thanks-2026-12-17.md): in the law firm's thread, which answered our 17 Dec follow-up at 18:53Z with thanks; skip if already answered. The Lake Forest Library reference desk answered NO to em-1216L04 at 15:55Z: nothing more to that library (already closed in growth.json).
+
 WITHDRAWN: em-1207vb (reply_draft): already answered in its thread by the supervising session on 15 Dec 22:03Z (state.json A-em-1207vb); growth.json item closed. em-1215c (a congregation; the class is closed) and em-1208p21 stay out, as before.
 
 Own line first (asks about the organisation's own list or quotes one line of ours):
