@@ -35217,9 +35217,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeTpkT5XrVma1ZBpeD",
-   "utc": "2026-12-17T19:41Z",
+   "utc": "2026-12-17T19:43Z",
    "since_utc": "2026-12-17T19:41Z",
-   "stock_ready_start": 146
+   "stock_ready_start": 146,
+   "productive_min": 0,
+   "deliverables": [
+    "project:PJ01 measure"
+   ],
+   "time_s": {
+    "projects": 141
+   },
+   "mark_utc": "2026-12-17T19:43:21Z"
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -63167,7 +63175,7 @@
     "metric": "Search Console: position and clicks of that page and of its 20 biggest queries (weekly Make read); genuine search visitors to it; checklist opens from it.",
     "why": "Search Console read of 25 Nov 2026 (28 days): this page had 781 of the site's 1,242 impressions at position 32.5 and 0 clicks; 'does medicare cover assisted living' alone 87 impressions. It is the site's largest search asset by far.",
     "plan": "1 Investigate: read the top 5 results for the 10 biggest queries; what they answer that this page does not, how they are structured, their titles and opening lines. 2 Strategy: one written plan (title, description, the first 100 words answering the question directly, sections that match the searches, internal links from the 32 live guides, a related cluster page only if a query group has no answer). 3 Build: one review pull request with the restructured page, sourced to the review rules, independent reader. 4 After his merge: watch position weekly; second iteration from what moved.",
-    "next_step": "Make's Search Console read of about 16 Dec: if the page moved toward the top 10 or brought a click from a family near Evanston, unpark; otherwise the kill rule stands at its 6-week date",
+    "next_step": "9 Jan 2027: apply the kill rule (two iterations, 6 weeks, no position gain) against Make's read nearest that date; unpark earlier only if a weekly read shows the page in the top 20 or a click",
     "kill_when": "Two iterations live for 6 weeks each with no position gain on the main queries: write down why and move effort elsewhere.",
     "stage": "measure",
     "status": "parked",
@@ -63221,10 +63229,16 @@
       "run": "cse_014eaiSemYrHN3kS5S742pYR",
       "result": "Retrospective, 13 Dec 2026: 21 projects live after PJ29 opened (rule: park the weakest above twenty). Ranked by tour requests to expect in the next 30 days (as the 04:39Z retrospective today): the search-and-Bing tier (PJ01, PJ06, PJ13, PJ20) is lowest; of those, PJ01 aims at nationwide Medicare queries (about six in ten impressions with no click, few from families who could tour), while PJ06 and PJ20 are Evanston pages and PJ13 opens every engine. PJ01 parked: no work is due on it before Make's weekly read, which the monitor records anyway. Nothing built by this step.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-17T19:43Z",
+      "run": "cse_014eaiSeTpkT5XrVma1ZBpeD",
+      "result": "Measured 17 Dec 2026 from Make's Search Console read of 16 Dec (16 Nov-13 Dec) against the reads of 2 and 9 Dec: does-medicare-pay-for-senior-care 1,631 impressions, 0 clicks, position 37.9 over 28 days. Derived: 30 Nov-13 Dec 392 impressions (about 28 a day against about 88 over 16-29 Nov) at about position 55; 7-13 Dec, the first week after PR #198's title change, about 152 impressions at about 67. 0 clicks throughout. The unpark condition (toward the top 10 or a click from a family near Evanston) did not occur: stays parked; kill rule judged 9 Jan 2027 (6 weeks after #96). Clicks site-wide come from Illinois-program guides (benefit access 5, estate recovery 2, preadmission screening 1). Record: ops/research/pj01-medicare-page-read-2026-12-17.md.",
+      "stage": "measure"
      }
     ],
-    "not_before_utc": "2026-12-16T20:35Z",
-    "updated_utc": "2026-12-13T07:50Z"
+    "not_before_utc": "2027-01-09T14:00Z",
+    "updated_utc": "2026-12-17T19:43Z"
    },
    {
     "id": "PJ02",
