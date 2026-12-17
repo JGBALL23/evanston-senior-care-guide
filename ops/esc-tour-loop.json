@@ -711,8 +711,8 @@
    "status": "waiting_on_data",
    "priority": 2,
    "found_utc": "2026-12-16T20:15Z",
-   "not_before_utc": "2026-12-17T13:30Z",
-   "note": "16 Dec 2026: DEMAND.md ## Open on drafts already lists three topics (Skokie/Wilmette licensing 14 Dec; driving and stroke 16 Dec), so the annex rule 'keep at most three open' forbids adding this one now. Building it here instead is not clean: drafts' PRIMARY_HOSTS allow only medicare.gov, cms.gov, illinois.gov, va.gov, irs.gov, so the refusal advice (caregiver.org, alz.org) cannot be cited on drafts; a guide would rest on IDoA pages (APS self-neglect, Community Care Program, Senior HelpLine) only. Recheck after the 6 AM drafts routine of 17 Dec: if Open has room, add the line with that scope noted."
+   "not_before_utc": "2026-12-18T13:30Z",
+   "note": "16 Dec 2026: DEMAND.md ## Open on drafts already lists three topics (Skokie/Wilmette licensing 14 Dec; driving and stroke 16 Dec), so the annex rule 'keep at most three open' forbids adding this one now. Building it here instead is not clean: drafts' PRIMARY_HOSTS allow only medicare.gov, cms.gov, illinois.gov, va.gov, irs.gov, so the refusal advice (caregiver.org, alz.org) cannot be cited on drafts; a guide would rest on IDoA pages (APS self-neglect, Community Care Program, Senior HelpLine) only. Recheck after the 6 AM drafts routine of 17 Dec: if Open has room, add the line with that scope noted. | 17 Dec 13:25Z (cse_014eaiSbEBdSLwMaLHKhbv9o): postponement 1: Open on drafts (07f3938) still lists the same three topics after the 6 AM routine; recheck after the 18 Dec routine."
   },
   {
    "id": "ACQ-1207",
@@ -34603,13 +34603,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbEBdSLwMaLHKhbv9o",
-   "utc": "2026-12-17T13:23Z",
+   "utc": "2026-12-17T13:25Z",
    "since_utc": "2026-12-17T12:55Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 1738
+    "tasks": 1773,
+    "projects": 29
    },
-   "mark_utc": "2026-12-17T13:23:58Z",
+   "mark_utc": "2026-12-17T13:25:02Z",
    "deliverables": [
     "pr:382",
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
@@ -34617,13 +34618,10 @@
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
     "correction:PR #382",
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
-    "pr:378 (729a1c4)"
+    "pr:378 (729a1c4)",
+    "project:PJ06 search"
    ],
-   "productive_min": 7,
-   "current": {
-    "what": "ACQ-1279",
-    "since_utc": "2026-12-17T13:23Z"
-   }
+   "productive_min": 8
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -63003,7 +63001,7 @@
     "metric": "Search Console (weekly Make read): impressions, clicks and position for queries naming Evanston plus memory care, dementia or the care type; genuine visitors landing on the page (landed beacons); tour-path steps from it; outside pages that list it (scoreboard placements_live).",
     "why": "Read 28 Nov 2026: (1) Make's Search Console read of 25 Nov (period 26 Oct-22 Nov): one Evanston query (assisted living cost evanston il, 5 impressions, position 78.2), and /assisted-living-evanston/ has no row in the pages list, so local intent, objective Q1-2 (300 local-intent impressions a week by February), has no project and no measured movement. (2) Google autocomplete 28 Nov for Evanston stems returns 'memory care evanston il', 'memory care facilities evanston', 'dementia care evanston' -> memory care, 'nursing home evanston il', 'skilled nursing facility evanston il', 'senior housing evanston il'. (3) The results for 'memory care Evanston IL' (28 Nov) are referral directories (A Place for Mom, Seniorly, Caring, seniors.fyi, memorycarefind, alzheimers.net) whose counts (3 to 148 communities) and prices disagree, plus one official page: the City of Evanston's Dementia Friendly Evanston Resources, which lists memory cafes, adult day services, support groups and outside long-term-care links (level of care, facility-visit checklist, comparing options, paying), so an official-source local explainer can rank and the city's page is a natural listing for one. (4) Coverage: main has /assisted-living-evanston/ and independent-living-evanston; drafts/batch #90 has illinois-memory-care-assisted-living (state rules, verified 26 Nov, no Evanston content); nothing local on memory care. cityofevanston.org and illinois.gov are allowed citation hosts. F06 (27 Nov) closed per-town copies for other towns; this is Evanston itself by care type, not a town clone.",
     "plan": "1 Build: one page on drafts, 'Memory care in Evanston' (how to check whether an Evanston community is licensed for dementia care with IDPH, what Illinois requires, the City's local dementia supports, paying), under ROUTINE.md, quotation checker, independent reader. 2 Publish: into the publish batch when its packet is verified; a review PR linking /assisted-living-evanston/ and the page to each other. 3 Listing: once live, one prepared, asset-led suggestion for the operator to the City's Dementia Friendly Evanston resources page (step 8c only after an ACT verdict on that target). 4 Measure: weekly Make reads for Evanston memory-care queries; 5 next care type (nursing homes and short-term rehab in Evanston) only if the first page gains impressions or a Search Console query names it.",
-    "next_step": "Next: ACQ-1269 (title/description/answer of the licensed list for Evanston memory-care queries), then measure the Evanston memory-care queries 14 days after it is live.",
+    "next_step": "Next: on the next weekly Search Console read by Make (about 23 Dec), compare the Evanston memory-care and dementia queries and the licensed list's row against the before-numbers in #378. If a query names another Evanston care type with no first-screen answer, build that answer as a review PR.",
     "kill_when": "Eight weeks after the page is live with fewer than 20 impressions a week for Evanston memory-care or dementia queries and no outside listing: record why and stop adding Evanston care-type pages.",
     "stage": "search",
     "id": "PJ06",
@@ -63063,11 +63061,17 @@
       "run": "cse_014eaiSdSHx3sWUe2zRDcw1N",
       "result": "Build step, 17 Dec 2026: not built as a standalone page. Checked main and drafts: licensed-assisted-living-evanston-idph-list (live) already gives, for each of the four IDPH-licensed Evanston establishments, whether the state's record shows an Alzheimer's Special Care Program and says memory care is not a separate license; illinois-memory-care-assisted-living covers what Illinois requires and pay-for-memory-care-illinois covers paying. A 'Memory care in Evanston' page would repeat those three (a keyword variant, which build rules forbid), and drafts' citation gate does not allow cityofevanston.org, so the City's dementia supports could not be sourced there. Instead queued ACQ-1269: a review PR making the licensed list's title, description and first screen name memory care in IDPH's terms, for the 16 Dec Search Console queries (memory care evanston il 15 impressions at 73.1 and six more Evanston memory-care/dementia queries, 0 clicks).",
       "stage": "search"
+     },
+     {
+      "utc": "2026-12-17T13:25Z",
+      "run": "cse_014eaiSbEBdSLwMaLHKhbv9o",
+      "result": "17 Dec 2026: ACQ-1269 done as commit 729a1c4 on open PR #378. The licensed list's first-screen answer now names the three Evanston records with an Alzheimer's Special Care Program (IDPH lookup re-read 17 Dec by headless browser, 653 rows paged) and links the memory-care and paying guides. #378 also carries the reader-verified title and description. Before: page 21 impressions, position 48.0; Evanston memory-care queries at positions 67-90, 0 clicks (16 Dec read). Stage 3 (the Dementia Friendly Evanston email) was shipped earlier and stage 5 (nursing-homes-evanston) exists. Reader check of 729a1c4: ACQ-1279.",
+      "stage": "search"
      }
     ],
     "lens": "objectives",
-    "not_before_utc": null,
-    "updated_utc": "2026-12-17T12:43Z"
+    "not_before_utc": "2026-12-23T14:00Z",
+    "updated_utc": "2026-12-17T13:25Z"
    },
    {
     "priority": 3,
