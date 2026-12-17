@@ -35081,13 +35081,13 @@
    "stock_ready_start": 187,
    "time_s": {
     "tasks": 7066,
-    "projects": 29,
+    "projects": 62,
     "planning": 150,
     "discovery": 105,
     "lab": 155,
     "discovery: nothing found": 119
    },
-   "mark_utc": "2026-12-17T15:02:04Z",
+   "mark_utc": "2026-12-17T15:02:37Z",
    "deliverables": [
     "pr:382",
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
@@ -35118,9 +35118,11 @@
     "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
     "verification:ops/reviews/licensed-assisted-living-near-evanston-idph-list.md",
     "correction:449b00f",
-    "verification:ops/reviews/licensed-assisted-living-near-evanston-idph-list.md"
+    "verification:ops/reviews/licensed-assisted-living-near-evanston-idph-list.md",
+    "project:PJ08 measure",
+    "project:PJ33 investigate"
    ],
-   "productive_min": 41
+   "productive_min": 43
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -43571,7 +43573,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "Window opens 12:00Z: ACQ-1069, 1070, 1144, 1149, 1201 come due; package cut 14:00-15:00Z. Waiting on Joseph: decision A (phone number) and C (ACQ-1009 source tags).",
+  "next_discovery": "Due next: plan for search and distribution, sweep demand-questions, then the fallback look. Tomorrow 14:00Z the package takes #384 at 449b00f, #378 beyond 04949e5 if changed, #369 (after #383 merges) and the OUT list of 17 Dec. Waiting on Joseph: merge of package #383 (17 PRs, cut 4 times on 17 Dec); decisions A and C unchanged.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -63656,7 +63658,7 @@
     "metric": "Replies and placements after an offer of the sheet; downloads of the sheet; genuine visitors and tour-form views with a referrer tag.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). By the scoreboard 11 referral emails sent since 18 Nov (the operator's action log holds 13 completed email actions, one of them to a local publication), 0 replies from an organization, 0 placements (ops/cloud.json scoreboard.totals and outside_links). By the records the emails asked organizations to list the guide and linked its home page (ops/state.json outreach.tags; ops/cloud.json outside_links.method); nothing in the records shows an offer of something an office can hand to a family. On 25 Nov the operator held the one allowed follow-up: \"no new content since 18 Nov that would add something useful (a bare reminder would be spam); revisit when a new verified resource ships\" (ops/state.json, P-OUT-FOLLOWUP). The who-to-call page (pull request #106, not yet live when this was written) is the content for such a sheet. The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: an office passes on a printed sheet of local numbers more readily than it adds a link. The kill rule tests it.",
     "plan": "1. A one-page printable of the who-to-call page: the same numbers, each with its source and the date checked, and the standard disclosure line; offered the way the tour checklist is offered. 2. A short page for professionals: what the guide is, the two printables, the disclosure. 3. Follow-up drafts that offer the sheet, through the operator and within his limits. 4. Measure replies, downloads and tagged visitors.",
-    "next_step": "merge of package #357 and the publish task's live notice for the PDF",
+    "next_step": "Next: the operator uses the pj08 offers in replies as they allow; on 24 Dec read the PDF's fetches (Netlify totals, the monitor's pdf_opens) and the referrer-tagged visits from the 17-24 Dec week against the zero before.",
     "kill_when": "By 31 Dec 2026: 20 offers of the sheet made and no reply, no placement and no tagged visitor.",
     "id": "PJ08",
     "status": "waiting",
@@ -63794,10 +63796,16 @@
       "run": "cse_014eaiSf1z1gpkkL6sswfrSW",
       "result": "16 Dec 14:0xZ: the move-out notice checklist (#354) is not live yet: /downloads/assisted-living-move-out-notice-checklist.pdf returns 404 on the site; #354 is inside package #357 (cut 14:01Z), which waits for Joseph's merge. The operator offer and the Netlify request-log read wait for it to be live; nothing to hand out before then.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-17T15:02Z",
+      "run": "cse_014eaiSbEBdSLwMaLHKhbv9o",
+      "result": "17 Dec 2026: package #357 was merged 16 Dec (supervisor note in controller/package/previous), and /downloads/assisted-living-move-out-notice-checklist.pdf now answers 206 on the live site (checked today), so the sheet is live and can be handed out. The prepared offers are ops/proposals/pj08-*.md (advice-ask-grant, desk-copy-sheet, discovery-question, hand-over-moments, offer-template-spin).",
+      "stage": "measure"
      }
     ],
-    "updated_utc": "2026-12-16T14:01Z",
-    "not_before_utc": "2026-12-17T14:00Z",
+    "updated_utc": "2026-12-17T15:02Z",
+    "not_before_utc": "2026-12-24T14:00Z",
     "priority": 1
    },
    {
@@ -64843,7 +64851,7 @@
     "metric": "sheet-dc tagged genuine visitors on the six discharge guides and fetches of /downloads/hospital-discharge-questions.pdf (tag_read.py and the monitor's pdf_opens read); tour-path steps whose arrival note is sheet-dc.",
     "why": "15 Dec 2026 (ACQ-1075): no professional association route passes the email safeguards (ACMA Illinois: presentations and exhibitor fees; NASW Illinois: paid ads $325/month; ALCA Midwest: sponsorship; CMSA Mid-America and SSWLHC: membership, sites 403; IHA and the State: no route); the hospitals' and the State's discharge material is national and misses Illinois screening, bed hold and pending Medicaid; seven of nine best-ranked never-sent guides are this moment (ops/research/ranked-but-never-sent-2026-12-14.md). Built: PR #327.",
     "plan": "1 (15 Dec) the sheet as review PR #327, verified by two independent readers. 2 after merge: the operator's next follow-ups in the classes that already had first emails and meet these families (Long-Term Care Ombudsman, SHIP sites, placement care managers, elder-law offices) offer the sheet for a family facing a discharge, tagged sheet-dc; texts written by the worker under ANNEX outreach. 3 +14 days after the first such send: read sheet-dc. 4 if read > 0: a link to the sheet from the six guides (one review PR).",
-    "next_step": "the first reply from the Ombudsman, a SHIP site, a placement care manager or an elder-law office after PR #327 is live; then +14 days: sheet-dc read",
+    "next_step": "Next: the first reply from the Ombudsman, a SHIP site, a placement care manager or an elder-law office (monitor pass, Gmail hashes); then 14 days later, the sheet-dc read (tag_read.py and pdf_opens).",
     "kill_when": "No sheet-dc genuine visitor and no genuine fetch of the PDF 30 days after the first follow-up offering it ships: stop offering it and say so in the log.",
     "id": "PJ33",
     "status": "active",
@@ -64856,10 +64864,16 @@
       "run": "cse_014eaiSasr1BtKVPWKKTXPjP",
       "result": "Step 2 built (15 Dec 2026): ops/proposals/pj33-discharge-sheet-offer.md, one paragraph offering the sheet, used only in a reply from an office that meets families at a discharge, after PR #327 is merged and the PDF answers 200. Not a new send: the same offices are due their one follow-up on 16 Dec (ACQ-1074), so a second unanswered message would be pressure. Disclosure: the message keeps the employment sentence because the sheet carries a tour line (policy of 7 Dec).",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-17T15:02Z",
+      "run": "cse_014eaiSbEBdSLwMaLHKhbv9o",
+      "result": "17 Dec 2026: /downloads/hospital-discharge-questions.pdf answers 206 on the live site, so PR #327's sheet is live. Package #383 adds #367, which brings the sheet's printed review date for the Medicaid-pending guide in line (fix ACQ-1285, verified). Its bed-hold twin #369 is fixed and verified (8f5fb47) and waits for the next package. The offer paragraph ops/proposals/pj33-discharge-sheet-offer.md is ready for the first reply from an office that meets families at a discharge.",
+      "stage": "investigate"
      }
     ],
-    "not_before_utc": "2026-12-17T14:00Z",
-    "updated_utc": "2026-12-15T01:22Z"
+    "not_before_utc": "2026-12-21T14:00Z",
+    "updated_utc": "2026-12-17T15:02Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
