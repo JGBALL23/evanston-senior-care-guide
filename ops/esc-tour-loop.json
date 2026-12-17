@@ -35218,9 +35218,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "session_014eaiScvqeDVmRdy42pcHCp",
-   "utc": "2026-12-17T21:11Z",
+   "utc": "2026-12-17T21:18Z",
    "since_utc": "2026-12-17T21:11Z",
-   "stock_ready_start": 146
+   "stock_ready_start": 146,
+   "current": {
+    "what": "plan:technical",
+    "since_utc": "2026-12-17T21:12Z"
+   },
+   "time_s": {
+    "planning": 464
+   },
+   "mark_utc": "2026-12-17T21:18:44Z"
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
@@ -43920,8 +43928,9 @@
     ],
     "owner_open": 3,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-17T17:25Z",
-    "last_plan_result": "17 Dec 17:3xZ crawl of live site (main bded404, after package #385): sitemap 200 with 120 URLs, all 200, no redirects, no noindex, canonicals match; 196 internal links all 200; 513 outbound: failures only from hosts that refuse this environment (ilga.gov TLS, consumerfinance.gov 403, legalaidchicag…"
+    "last_planned_utc": "2026-12-17T21:18Z",
+    "last_plan_result": "17 Dec 21:2xZ fresh run on main: test.js and check-guides.js pass; check-mobile-nav ok; 27 Search Console pages and their 127 internal links all 200; 79 outbound links on the 8 most-visited pages ok except ilga.gov (proxy) and two Westminster pages (403 to curl); check-citations 6 FAIL all false: T…",
+    "last_plan_run": "session_014eaiScvqeDVmRdy42pcHCp"
    },
    {
     "id": "conversion",
@@ -44359,6 +44368,7 @@
    }
   ],
   "log": [
+   "2026-12-17T21:18Z technical +0: 17 Dec 21:2xZ fresh run on main: test.js and check-guides.js pass; check-mobile-nav ok; 27 Search Console pages and their 127 internal links all 200; 79 outbou…",
    "2026-12-17T20:49Z search +0: Same 16 Dec read the 19:24Z pass planned (+0, every candidate holds a dated step: PJ01 parked to 9 Jan, PJ30 top-10 titles, ACQ-1072 who-to-call title 23 Dec).…",
    "2026-12-17T20:49Z partnerships +0: Ranked third by 28-day lane visitors (distribution 34, search 13, partnerships 10). Read opportunity_map partnerships items: D-weak-ties (CAI Illinois email sh…",
    "2026-12-17T19:43Z search +0: Looked at Make's 16 Dec read (16 Nov-13 Dec) page by page: Medicare guide 1,631 impr pos 37.9 0 clicks (PJ01 step: parked to 9 Jan kill date); /assisted-living…",
@@ -44397,8 +44407,7 @@
    "2026-12-14T13:56Z demand +0: One sub-agent web pass 14 Dec 2026 (results pages, related questions, forums, official notices) against 103 guide slugs and DEMAND.md: spousal impoverishment i…",
    "2026-12-14T13:53Z partnerships +0: Looked at the 6 ACT map items and stock: W1 and L1 have prepared operator items; D-weak-ties and R14 have prepared emails; D-medicare-home-health and D-stephen…",
    "2026-12-13T16:09Z publish +0: 13 Dec: the only drafts page with a verified packet (dementia-evenings-getting-harder-illinois, round 2 verified) is already in open publish batch #298; publis…",
-   "2026-12-13T16:09Z build +0: 13 Dec 16:1xZ: today's new-guide cap (3/day, Strategy Lab rule) is already passed (PRs #284-#293 new guides; drafts build 6b4f20c dementia-evenings); DEMAND.md…",
-   "2026-12-13T12:03Z demand +0: 13 Dec 2026: DEMAND.md on drafts (read today) already lists three Open topics (memory care when evenings get harder; cameras in an assisted living room; parent…"
+   "2026-12-13T16:09Z build +0: 13 Dec 16:1xZ: today's new-guide cap (3/day, Strategy Lab rule) is already passed (PRs #284-#293 new guides; drafts build 6b4f20c dementia-evenings); DEMAND.md…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
