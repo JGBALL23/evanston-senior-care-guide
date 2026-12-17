@@ -23095,10 +23095,11 @@ GUIDES = [
                    "screen the person rather than the diagnosis.</strong> "
                    "Illinois&rsquo;s Supportive Living Program says no one is excluded "
                    "&ldquo;based solely on the diagnosis of a mental illness&rdquo; when "
-                   "the State&rsquo;s screeners find them eligible; a Medicaid-certified "
-                   "nursing home screens every applicant for serious mental illness "
-                   "before admission; and Specialized Mental Health Rehabilitation "
-                   "Facilities serve adults with serious mental illness."),
+                   "the State&rsquo;s screeners find them eligible; every applicant to a "
+                   "Medicaid-certified nursing home must be screened for serious "
+                   "mental illness before admission; and Specialized Mental Health "
+                   "Rehabilitation Facilities serve people with serious mental "
+                   "illness."),
         "sources": srcs("ilcs_210_9_75", "hfs_slp_hcbs", "hfs_slp_screening_2019",
                         "hfs_preadmission_notice", "idoa_facility_types",
                         "idoa_ombudsman"),
@@ -23125,7 +23126,12 @@ GUIDES = [
                 "alone.</p>",
                 "<p>The same list also excludes a person who &ldquo;poses a serious "
                 "threat to himself or herself or to others&rdquo;, whatever the "
-                "cause. <a href=\"/guides/who-qualifies-for-assisted-living-illinois/\">"
+                "cause. The section applies after move-in too: subsection (d) says "
+                "&ldquo;A resident with a condition listed in items (1) through (15) of "
+                "subsection (c) shall have his or her residency terminated.&rdquo; "
+                '<a href="/guides/illinois-assisted-living-involuntary-move-out/">When '
+                "an Illinois assisted living asks a resident to move out</a> covers how "
+                "much notice it must give. <a href=\"/guides/who-qualifies-for-assisted-living-illinois/\">"
                 "Does my parent qualify for assisted living?</a> goes through the "
                 "rest of the list.</p>",
             ]),
@@ -23142,6 +23148,13 @@ GUIDES = [
                 "after the screening, &ldquo;the SLP Providers shall individually "
                 "assess each eligible applicant in order to determine whether the SLP "
                 "Provider can meet the person&#x27;s needs.&rdquo;</p>",
+                "<p>The same page&rsquo;s eligibility criteria include being "
+                "&ldquo;found to be in need of nursing facility level of care&rdquo; by "
+                "HFS or a designated screening agency, and say a participant "
+                "&ldquo;must contribute all but $90 each month toward lodging, meals, "
+                "and services&rdquo;. Its instruction for getting started is: "
+                "&ldquo;Contact a supportive living program (SLP) directly to assist "
+                "with arranging for required assessments.&rdquo;</p>",
                 "<p>An HFS notice to supportive living providers dated February 20, "
                 "2019, on the preadmission screening, says: &ldquo;The presence of a "
                 "serious mental illness does not automatically preclude the "
@@ -23154,6 +23167,19 @@ GUIDES = [
                 "SLP.&rdquo; If it finds needs the program cannot meet, the notice "
                 "says the person &ldquo;will be determined to not be appropriate for "
                 "SLP admission.&rdquo;</p>",
+                "<p>The same notice says that for a parent aged 60 or over, the "
+                "Department on Aging&rsquo;s contracted Care Coordination Unit "
+                "&ldquo;completes the preadmission screen for individuals aged 60 "
+                "years and older&rdquo;; that &ldquo;The results of the MH PASRR shall "
+                "be made available to all potential participants of the SLP&rdquo;; and "
+                "that a person screened by the Division of Mental Health&rsquo;s agent "
+                "&ldquo;may file an appeal of the determination by sending a written "
+                "request to the Coordinator of PASRR Services, Division of Mental "
+                "Health, 319 East Madison, Ste 3B, Springfield, IL 62701&rdquo;. A "
+                "parent who moves in paying privately is screened later: &ldquo;An "
+                "individual who enters the SLP as private pay and later converts to "
+                "Medicaid while in the SLP, must complete the preadmission screening "
+                "process at that point in time.&rdquo;</p>",
                 "<p><a href=\"/guides/illinois-supportive-living-program/\">The "
                 "Supportive Living Program guide</a> explains how the program is paid "
                 "for and how it differs from licensed assisted living.</p>",
