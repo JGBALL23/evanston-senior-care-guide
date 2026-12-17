@@ -17229,26 +17229,18 @@ GUIDES = [
         "reviewed": "2026-12-05",
         "bridge": ("A license tells you a community may operate. It cannot tell you "
                    "whether its level of care is the one your parent needs."),
-        "title": "Licensed Assisted Living in Evanston and Its Memory Care Programs",
+        "title": "Licensed Assisted Living in Evanston, IL: The State's List",
         "h1": "Which assisted living establishments does Illinois license in Evanston?",
-        "desc": ("Evanston's four assisted living and shared housing establishments "
-                 "on IDPH's lookup, read 5 Dec 2026, and the three with an "
-                 "Alzheimer's Special Care Program."),
-        "intent": "assisted living evanston il list / licensed assisted living evanston / memory care evanston il",
+        "desc": ("The four assisted living and shared housing establishments "
+                 "IDPH's licensing lookup lists in Evanston, read 5 Dec 2026, with "
+                 "the same official facts for each."),
+        "intent": "assisted living evanston il list / licensed assisted living evanston",
         "answer": ("<strong>Four.</strong> On 5 December 2026 the Illinois Department "
                    "of Public Health&rsquo;s licensing lookup listed four Assisted "
                    "Living/Shared Housing Establishments with an Evanston address: "
                    "Highlands at Westminster Place, Mather Evanston (The), Three Crowns "
                    "Park and Trulee Evanston. They are listed below in alphabetical "
                    "order with the same facts from the state&rsquo;s record for each. "
-                   "Memory care is not a separate license: three of these records, "
-                   "Mather Evanston (The), Three Crowns Park and Trulee Evanston, show "
-                   "an Alzheimer&rsquo;s Special Care Program, as the lookup still did "
-                   "on 17 December 2026. For what that means and how families pay, see "
-                   '<a href="/guides/illinois-memory-care-assisted-living/">memory care '
-                   "in Illinois assisted living</a> and "
-                   '<a href="/guides/pay-for-memory-care-illinois/">how families pay '
-                   "for memory care in Illinois</a>. "
                    "This page does not rank, rate or recommend any of them, and the "
                    "lookup itself is always the current record."),
         "sources": srcs("idph_al_div", "idph_llcs_lookup", "idph_alz_plan", "hfs_slf"),
@@ -17279,12 +17271,7 @@ GUIDES = [
                 "housing, and these records do not say which of the two an "
                 "establishment is. Memory care is not a separate license: the record "
                 "says whether an establishment has an Alzheimer&rsquo;s Special Care "
-                "Program. This list covers only that one facility type: IDPH&rsquo;s "
-                "Alzheimer&rsquo;s plan notes that Illinois also has special care unit "
-                "rules for skilled nursing and intermediate care facilities, and rules "
-                "for the dementia care settings of the Supportive Living Program, so "
-                "dementia care in a nursing home or a supportive living setting is not "
-                "on this list. For what Illinois requires of dementia care in assisted "
+                "Program. For what Illinois requires of dementia care in assisted "
                 "living, see "
                 '<a href="/guides/illinois-memory-care-assisted-living/">memory care '
                 "in Illinois assisted living</a>.</p>",
@@ -17313,9 +17300,6 @@ GUIDES = [
                 "something goes wrong after a move, "
                 '<a href="/guides/illinois-care-facility-complaint/">how to report a '
                 "problem at an Illinois care facility</a>.</p>",
-                "<p>Before you visit any of them, the "
-                '<a href="/#tour">twelve questions to ask on a tour</a> cover what '
-                "the state&rsquo;s record does not.</p>",
                 "<p>Prices are not on the state&rsquo;s record and are not on this "
                 "page. For what assisted living costs in this area, see "
                 '<a href="/guides/assisted-living-cost-illinois/">what assisted '
