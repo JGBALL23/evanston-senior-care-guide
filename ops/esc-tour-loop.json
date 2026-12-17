@@ -853,6 +853,25 @@
    "done_when": "packet at ops/reviews/parent-serious-mental-illness-care-illinois.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-12-17T12:42Z"
+  },
+  {
+   "id": "ACQ-1269",
+   "task": "Live-page improvement (review PR against main) to licensed-assisted-living-evanston-idph-list for Evanston memory-care queries: rewrite its title, description and first-screen answer so they name memory care in the state's own terms (whether each listed establishment's IDPH record shows an Alzheimer's Special Care Program, re-read from the IDPH lookup that day), and add one sentence pointing to illinois-memory-care-assisted-living and pay-for-memory-care-illinois. Facts only, alphabetical as now, no ranking or recommendation; keep the page's existing disclosure exactly as the disclosure policy requires (it names Highlands at Westminster Place); no change to how Westminster Place is presented. Record before-numbers from the 16 Dec Search Console read.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:evanston-memory-care-licensed-list-title",
+   "evidence": "Search Console read 16 Dec 2026 (16 Nov-13 Dec): memory care evanston il 15 impressions (73.1), memory care communities evanston il 11 (67.8), memory care facilities evanston il 10 (77.2), memory care facility evanston il 8 (76.9), memory care community evanston il 7 (72.3), dementia care evanston il 11 (90.2), alzheimer's care evanston il 10 (85.6), 0 clicks; /assisted-living-evanston/ 167 (71.1). The licensed list (main, read 17 Dec) already carries each establishment's Alzheimer's Special Care Program field but its title, h1 and description name only assisted living. PJ06 step 17 Dec: a standalone Evanston memory-care page would duplicate it.",
+   "expected_tour_acquisition_value": "Evanston families searching memory care land on an official-source list of the licensed establishments that names memory care on its first screen, and from there reach the tour checklist and the tour path; aims to bring the Evanston memory-care queries from positions 67-90 into the first three pages",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the title, description and answer change, suites and quotecheck passing, before-numbers in its body, independent reader Corrections verified; number in planner/lanes[id=search]/open_prs",
+   "score": 3.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-17T12:43Z"
   }
  ],
  "completed": [
@@ -34338,21 +34357,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdSHx3sWUe2zRDcw1N",
-   "utc": "2026-12-17T12:42Z",
+   "utc": "2026-12-17T12:43Z",
    "since_utc": "2026-12-17T12:11Z",
    "stock_ready_start": 187,
    "time_s": {
     "tasks": 1634,
-    "planning": 274
+    "planning": 274,
+    "projects": 62
    },
-   "mark_utc": "2026-12-17T12:42:48Z",
-   "productive_min": 13,
+   "mark_utc": "2026-12-17T12:43:50Z",
+   "productive_min": 14,
    "deliverables": [
     "verdict:illinois-medicaid-look-back-period",
     "verification:ops/reviews/live/illinois-care-facility-complaint.md",
     "pr:#379",
     "verification:ops/reviews/live/va-caregiver-support-program.md",
-    "pr:#380"
+    "pr:#380",
+    "project:PJ06 search"
    ]
   },
   "monitor": {
@@ -62736,9 +62757,9 @@
     "metric": "Search Console (weekly Make read): impressions, clicks and position for queries naming Evanston plus memory care, dementia or the care type; genuine visitors landing on the page (landed beacons); tour-path steps from it; outside pages that list it (scoreboard placements_live).",
     "why": "Read 28 Nov 2026: (1) Make's Search Console read of 25 Nov (period 26 Oct-22 Nov): one Evanston query (assisted living cost evanston il, 5 impressions, position 78.2), and /assisted-living-evanston/ has no row in the pages list, so local intent, objective Q1-2 (300 local-intent impressions a week by February), has no project and no measured movement. (2) Google autocomplete 28 Nov for Evanston stems returns 'memory care evanston il', 'memory care facilities evanston', 'dementia care evanston' -> memory care, 'nursing home evanston il', 'skilled nursing facility evanston il', 'senior housing evanston il'. (3) The results for 'memory care Evanston IL' (28 Nov) are referral directories (A Place for Mom, Seniorly, Caring, seniors.fyi, memorycarefind, alzheimers.net) whose counts (3 to 148 communities) and prices disagree, plus one official page: the City of Evanston's Dementia Friendly Evanston Resources, which lists memory cafes, adult day services, support groups and outside long-term-care links (level of care, facility-visit checklist, comparing options, paying), so an official-source local explainer can rank and the city's page is a natural listing for one. (4) Coverage: main has /assisted-living-evanston/ and independent-living-evanston; drafts/batch #90 has illinois-memory-care-assisted-living (state rules, verified 26 Nov, no Evanston content); nothing local on memory care. cityofevanston.org and illinois.gov are allowed citation hosts. F06 (27 Nov) closed per-town copies for other towns; this is Evanston itself by care type, not a town clone.",
     "plan": "1 Build: one page on drafts, 'Memory care in Evanston' (how to check whether an Evanston community is licensed for dementia care with IDPH, what Illinois requires, the City's local dementia supports, paying), under ROUTINE.md, quotation checker, independent reader. 2 Publish: into the publish batch when its packet is verified; a review PR linking /assisted-living-evanston/ and the page to each other. 3 Listing: once live, one prepared, asset-led suggestion for the operator to the City's Dementia Friendly Evanston resources page (step 8c only after an ACT verdict on that target). 4 Measure: weekly Make reads for Evanston memory-care queries; 5 next care type (nursing homes and short-term rehab in Evanston) only if the first page gains impressions or a Search Console query names it.",
-    "next_step": "Search Console read of 16 Dec: 8 Evanston memory-care/dementia queries, 80 impressions, positions 60-90, 0 clicks; next: build the dedicated Evanston memory-care page on drafts as the first new guide of 17 Dec (cap of three a day reached on 16 Dec)",
+    "next_step": "Next: ACQ-1269 (title/description/answer of the licensed list for Evanston memory-care queries), then measure the Evanston memory-care queries 14 days after it is live.",
     "kill_when": "Eight weeks after the page is live with fewer than 20 impressions a week for Evanston memory-care or dementia queries and no outside listing: record why and stop adding Evanston care-type pages.",
-    "stage": "build",
+    "stage": "search",
     "id": "PJ06",
     "status": "waiting",
     "added_utc": "2026-11-28T17:45Z",
@@ -62790,11 +62811,17 @@
       "run": "cse_014eaiSfFQuzFQiMASjyrWEE",
       "result": "Measure step, 16 Dec 2026: the decision read has come. Make's Search Console read of 16 Dec (period 16 Nov-13 Dec, ends on 13 Dec, 14 days after #97). /assisted-living-evanston/ 167 impressions, 0 clicks, position 71.1 (9 Dec read: 10, 51.0). Evanston memory-care and dementia queries now appear for the first time, all deep and without a click: memory care evanston il 15 (73.1); memory care communities evanston il 11 (67.8); memory care facilities evanston il 10 (77.2); memory care facility evanston il 8 (76.9); memory care community evanston il 7 (72.3); dementia care evanston il 11 (90.2); alzheimer's care evanston il 10 (85.6); dementia senior care advisor evanston il 8 (59.6): 80 impressions in 8 queries, positions 60-90. Other local rows: assisted living cost evanston il 28 (73.6), assisted living evanston il 10 (63.8), licensed list page 21 (48.0). READING: the F731 rule was written for 'no query appears'; the queries appear but a section on a general page sits on pages 6-9, which is what F731 says a dedicated page fixes. DECISION: plan step 1 (a dedicated 'Memory care in Evanston' page: IDPH licence and Alzheimer's Special Care Program facts, already verified on the licensed list for 3 of 4 Evanston establishments; what Illinois requires; the City's Dementia Friendly Evanston supports; paying), built on drafts under ROUTINE.md with the quotation checker and an independent reader. NOT BUILT TODAY: four new guides already opened today (PRs #358-361), over the three-a-day cap; the licensed list's and /assisted-living-evanston/'s titles are not touched (the latter's 28-day window ends 19 Dec). First build of 17 Dec.",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-17T12:43Z",
+      "run": "cse_014eaiSdSHx3sWUe2zRDcw1N",
+      "result": "Build step, 17 Dec 2026: not built as a standalone page. Checked main and drafts: licensed-assisted-living-evanston-idph-list (live) already gives, for each of the four IDPH-licensed Evanston establishments, whether the state's record shows an Alzheimer's Special Care Program and says memory care is not a separate license; illinois-memory-care-assisted-living covers what Illinois requires and pay-for-memory-care-illinois covers paying. A 'Memory care in Evanston' page would repeat those three (a keyword variant, which build rules forbid), and drafts' citation gate does not allow cityofevanston.org, so the City's dementia supports could not be sourced there. Instead queued ACQ-1269: a review PR making the licensed list's title, description and first screen name memory care in IDPH's terms, for the 16 Dec Search Console queries (memory care evanston il 15 impressions at 73.1 and six more Evanston memory-care/dementia queries, 0 clicks).",
+      "stage": "search"
      }
     ],
     "lens": "objectives",
-    "not_before_utc": "2026-12-17T12:00Z",
-    "updated_utc": "2026-12-16T19:31Z"
+    "not_before_utc": null,
+    "updated_utc": "2026-12-17T12:43Z"
    },
    {
     "priority": 3,
