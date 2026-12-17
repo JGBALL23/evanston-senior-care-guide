@@ -740,6 +740,10 @@ SRC = {
                       'https://hfs.illinois.gov/medicalclients/medicaidguide/apply.html'),
     "hfs_mcg_manage": ('Illinois HFS — Medicaid Customer Guide: Manage My Illinois Medicaid',
                        'https://hfs.illinois.gov/medicalclients/medicaidguide/manage.html'),
+    # Read 16 Dec 2026 (ESCG worker ACQ-1198): what to do while an
+    # application is pending (checking its status, not applying again).
+    "hfs_mcg_after": ('Illinois HFS — Medicaid Customer Guide: After Applying',
+                      'https://hfs.illinois.gov/medicalclients/medicaidguide/afterapplying.html'),
     "abe_apply_form": ('ABE.Illinois.gov — Apply for benefits (application: Approved Representative '
                        'and signature sections)',
                        'https://abe.illinois.gov/access/jsp/access/ABApplyWithoutAccount.jsp'),
@@ -8504,7 +8508,8 @@ GUIDES = [
         "bridge": ("Getting the application decided is a different question from "
                    "knowing whether a nursing home is the right level of care for "
                    "your parent in the first place."),
-        "reviewed": "2026-11-27",
+        "reviewed": "2026-12-16",
+        "listed": "2026-11-27",
         "title": "Medicaid Pending in an Illinois Nursing Home: Who Pays, How Long",
         "h1": "My parent is in an Illinois nursing home and Medicaid is still pending. What happens now?",
         "desc": ("How long Illinois has to decide a long-term care Medicaid "
@@ -8527,7 +8532,8 @@ GUIDES = [
                    "services.&rdquo;"),
         "sources": srcs("oag_ltc_2025", "hfs_pe_notice_2023", "hfs_pe_faq",
                         "hfs_3191", "hfs_fed_medicaid_faq", "hfs_abe_ltc_faq", "hfs_ltc_clients",
-                        "idoa_resident_rights_brochure"),
+                        "idoa_resident_rights_brochure", "hfs_mcg_after",
+                        "abe_apply_form"),
         "body": [
             ("How long Illinois has to decide, and how long it really takes", [
                 "<p>A parent who moves into a nursing home before Medicaid has "
@@ -8681,6 +8687,30 @@ GUIDES = [
                 "pre-admission screening guide</a> explains it.</li>"
                 "<li>Ask the facility whether a pending application has passed "
                 "45 days and been picked up for Provisional Eligibility.</li>"
+                # 16 Dec 2026, ESCG worker ACQ-1198: HFS Medicaid Customer
+                # Guide, After Applying, read 16 Dec 2026.
+                "<li>To check where the application stands: HFS&rsquo;s Medicaid "
+                "guide tells the applicant to call the Department of Human "
+                "Services helpline at 1-800-843-6154, say which program the call "
+                "is about and then &ldquo;case status&rdquo;, and have the "
+                "application tracking number (the &ldquo;T&rdquo; number) to hand "
+                "if possible; it says this reaches a caseworker who can tell you "
+                "whether the application is pending and whether it has been "
+                "processed. The page does not say whether the caseworker will "
+                "discuss the case with a family member. The state&rsquo;s ABE "
+                "application says an approved representative is someone the "
+                "applicant gives permission &ldquo;to receive official information "
+                "about this application&rdquo;, so the call is surest coming from "
+                "your parent or from an approved representative on the case. Do "
+                "not file a second application because the first is slow: HFS "
+                "says, &ldquo;This will cause confusion and additional "
+                "delays.&rdquo;</li>"
+                "<li>If the application is denied because information the State "
+                "asked for was not sent, HFS says: &ldquo;You have 60 days from "
+                "the date of the denial letter to send in the missing "
+                "information. Your application will be re-opened and "
+                "processed.&rdquo; After that, HFS says, &ldquo;If you miss this "
+                "60-day window, you will have to reapply.&rdquo;</li>"
                 "</ul>",
             ]),
             ("Before your parent moves in", [
