@@ -13339,7 +13339,14 @@ GUIDES = [
                 "Illinois Medicaid&rsquo;s route to assisted-living-style care is a "
                 "separate program, the "
                 '<a href="/guides/illinois-supportive-living-program/">Supportive '
-                "Living Program</a>.</p>",
+                "Living Program</a>, which HFS&rsquo;s fact sheet says "
+                "&ldquo;offers older persons (65 +) or persons with physical "
+                "disabilities (ages 22-64) services to remain in a community "
+                "setting.&rdquo; The same fact sheet says certified providers are "
+                "exempt from the Assisted Living and Shared Housing Act, the act "
+                "IDPH&rsquo;s assisted living page lists under its laws and rules, so "
+                "Supportive Living settings are not among the establishments above; "
+                "HFS lists them by county.</p>",
                 "<p>IDPH says it began licensing these establishments in July 2002 and "
                 "that all establishments are required to submit an annual renewal "
                 "application. A license date can change after this page was read, "
@@ -13350,8 +13357,8 @@ GUIDES = [
                 '<a href="https://llcs.dph.illinois.gov/s/facility-lookup">Facility '
                 "Lookup</a>, choose the facility type Assisted Living/Shared Housing "
                 "Establishment, and open the establishment&rsquo;s record: it has tabs "
-                "for the facility, its license and its surveys, where the survey "
-                "reports are. For how to read what the state found, see "
+                "for the facility, its ownership, its license and its surveys, where "
+                "a report (form 2567) is posted for some surveys. For how to read what the state found, see "
                 '<a href="/guides/check-illinois-inspection-records/">how to check an '
                 "Illinois care community&rsquo;s inspection record</a>, and if "
                 "something goes wrong after a move, "
