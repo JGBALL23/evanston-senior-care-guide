@@ -67,6 +67,11 @@ const PRIMARY_HOSTS = [
   // Cook County (income-restricted senior apartments in Evanston).
   "cityofevanston.org", // City of Evanston programs
   "thehacc.org",        // Housing Authority of Cook County
+  // chicago.gov added 2026-12-17 under the owner's source rule of 15 Dec 2026
+  // (an official agency site may be cited for its OWN programs): the City of
+  // Chicago's SHIP page, cited in the fast-appeal guide for what its own
+  // counselors do. ESCG worker ACQ-1212.
+  "chicago.gov",        // City of Chicago programs (its own services only)
   // irs.gov added 2026-11-29 on the owner's yes of 2026-11-28 to the question
   // "May guides cite irs.gov?" (ACQ-212), for federal tax rules only: whether
   // assisted living and memory care costs count as medical expenses is
@@ -2233,6 +2238,8 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "consumerfinance.gov": "Consumer Financial Protection Bureau",
     "hud.gov": "U.S. Department of Housing and Urban Development",
     "nssc.org": "North Shore Senior Center",
+    // 17 Dec 2026 (ESCG worker ACQ-1212): chicago.gov joined PRIMARY_HOSTS.
+    "chicago.gov": "City of Chicago",
   };
   const unnamed = PRIMARY_HOSTS.filter((d) => !NAMED[d] || mt.indexOf(NAMED[d]) === -1);
   check("methodology page names every kind of source the gate lets through", unnamed.length === 0, unnamed.join(" "));

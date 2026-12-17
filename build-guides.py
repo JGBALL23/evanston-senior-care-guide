@@ -958,6 +958,8 @@ SRC = {
     # Fast-appeal guide, observation section, 2026-11-29.
     "medicare_obs_status_appeal": ('Medicare.gov — Appeal when a hospital changes your status from "inpatient" to "outpatient getting observation services"',
                                    'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/appeal-part-a-hospital-status-change'),
+    "chicago_fss_ship": ('City of Chicago, Department of Family and Support Services — Senior Health Insurance Program (SHIP)',
+                         'https://www.chicago.gov/city/en/depts/fss/provdrs/senior/svcs/senior_health_insuranceprogram.html'),
     "medicare_obs_retro_appeal": ('Medicare.gov — Appealing a change in status during a hospital stay',
                                   'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/denial-part-a-hospital-status'),
     "cms_bp_irf": ('CMS — Medicare Benefit Policy Manual, Chapter 1, section 110 '
@@ -8763,7 +8765,7 @@ GUIDES = [
                    "than noon the day before the termination date listed on the "
                    "notice.&rdquo; The notice your parent is given tells you how to "
                    "ask."),
-        "sources": srcs("medicare_fast_appeals", "medicare_discharge_checklist", "medicare_obs_status_appeal", "medicare_obs_retro_appeal"),
+        "sources": srcs("medicare_fast_appeals", "medicare_discharge_checklist", "medicare_obs_status_appeal", "medicare_obs_retro_appeal", "chicago_fss_ship"),
         "body": [
             ("Two settings, two notices", [
                 "<p>Everything turns on a written notice, and which one your "
@@ -8954,7 +8956,16 @@ GUIDES = [
                 "senior care</a> for the others. For free, unbiased help with "
                 "Medicare questions, see "
                 '<a href="/guides/illinois-senior-health-insurance-program/">'
-                "Illinois&rsquo;s Senior Health Insurance Program</a>.</p>",
+                "Illinois&rsquo;s Senior Health Insurance Program</a>. In "
+                "Chicago, the City&rsquo;s "
+                '<a href="https://www.chicago.gov/city/en/depts/fss/provdrs/senior/svcs/senior_health_insuranceprogram.html">'
+                "Senior Health Insurance Program page</a> lists among its "
+                "counselors&rsquo; services &ldquo;Providing information about "
+                "Medicare appeals and beneficiary rights&rdquo; and says "
+                "&ldquo;Counselor schedules vary by location&rdquo;: call the "
+                "Regional Senior Center nearest you before visiting. A fast "
+                "appeal&rsquo;s own deadline does not wait for an appointment, so "
+                "call the BFCC-QIO on the notice first.</p>",
                 "<p>If you are deciding what comes after the discharge, the "
                 '<a href="/">free six-question assessment</a> on this site '
                 "looks at that question directly. It asks for no name, no email "
@@ -25280,7 +25291,8 @@ SOURCING_BODY = [
         "U.S. Department of Housing and Urban Development and the Consumer "
         "Financial Protection Bureau for federal housing-loan rules, the "
         "Illinois statutes, the City of Evanston and the Housing Authority of "
-        "Cook County, North Shore Senior Center for its own programs and "
+        "Cook County, the City of Chicago for its own senior services, North "
+        "Shore Senior Center for its own programs and "
         "contacts, plus the CareScout Cost of Care Survey for typical "
         "prices. A check in the site&rsquo;s build refuses any other website "
         "in a guide&rsquo;s list of sources, with two exceptions.</p>",
