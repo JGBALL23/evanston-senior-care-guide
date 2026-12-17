@@ -900,25 +900,6 @@
    "found_utc": "2026-12-17T00:57Z",
    "not_before_utc": "2026-12-18T14:00Z",
    "note": "17 Dec 2026: topic qualifies, but DEMAND.md ## Open already lists three topics (read on drafts 17 Dec), so no entry is written now; reopens after the daily drafts routine of 18 Dec may have moved one to Done."
-  },
-  {
-   "id": "ACQ-1263",
-   "task": "Correct two live quotations of HFS after HFS renamed its AABD coverage group (read 17 Dec 2026): moving-parent-to-illinois-from-another-state quotes 'Aid to the Aged Blind or Disabled (AABD) provides health coverage to people who are age 65 or older, or are blind, or have a disability.' (introtomedicaid.html now: 'Aid to the Aged, Blind or Persons with Disabilities (AABD) provides health coverage to people who are aged 65 or older, or are blind, or have a disability.'); younger-onset-dementia-care-illinois quotes 'This program is sometimes called Aid to the Aged, Blind, or Disabled (AABD) medical benefits.' (benefitshfs.html now: '...sometimes called Aid to the Aged, Blind or Persons with Disabilities (AABD) medical benefits.'). One review PR against main correcting both quotations and the program name in the same sentences; one independent verify.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "plan",
-   "key": "correct-live:hfs-aabd-rename:20261217",
-   "priority": 1,
-   "evidence": "python3 ops/quotecheck.py --site main@4643afd --all, 17 Dec 2026: 2 NOT FOUND; both HFS pages re-read 17 Dec 2026 (hfs.illinois.gov/medicalclients/medicaidguide/introtomedicaid.html, hfs.illinois.gov/medicalclients/health/benefitshfs.html).",
-   "expected_tour_acquisition_value": "Keeps the quotations on two live guides word-for-word true to the state's current pages, so a family or an agency checking the source finds the same words (trust, P8).",
-   "impact": 2,
-   "confidence": 5,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "A review PR against main changes both quotations to HFS's current wording, quotecheck shows both FOUND, and an independent reader verified the changed sentences.",
-   "score": 10.0,
-   "status": "ready",
-   "found_utc": "2026-12-17T02:50Z"
   }
  ],
  "completed": [
@@ -33115,6 +33096,99 @@
    },
    "done_utc": "2026-12-17T01:54Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1264",
+   "task": "Verify the corrections to moving-parent-to-illinois-from-another-state (commit 1b39a677 on claude/accuracy-20261216)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:moving-parent-to-illinois-from-another-state:1b39a677",
+   "priority": 1,
+   "evidence": "ACQ-1263 correction commit 1b39a677",
+   "expected_tour_acquisition_value": "No changed sentence on a live guide ships before an independent reader checked it.",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T02:51Z",
+   "result": "Independent reader (fresh-context agent, 17 Dec 2026) checked commit 1b39a677 on claude/accuracy-20261216: quotecheck 21/21 found, 9/9 pages read; the new HFS AABD sentence matches introtomedicaid.html character for character; same scope (Illinois Medicaid, AABD group, 65+/blind/disabled); review-date lines correct. Corrections verified.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "https://hfs.illinois.gov/medicalclients/medicaidguide/introtomedicaid.html"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/moving-parent-to-illinois-from-another-state.md"
+   },
+   "done_utc": "2026-12-17T02:53Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-1265",
+   "task": "Verify the corrections to younger-onset-dementia-care-illinois (commit 7d72ad29 on claude/accuracy-20261216)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:younger-onset-dementia-care-illinois:7d72ad29",
+   "priority": 1,
+   "evidence": "ACQ-1263 correction commit 7d72ad29",
+   "expected_tour_acquisition_value": "No changed sentence on a live guide ships before an independent reader checked it.",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T02:51Z",
+   "result": "Independent reader (fresh-context agent, 17 Dec 2026) checked commit 7d72ad29 on claude/accuracy-20261216: quotecheck 26/26 found, 11/11 pages read; the new HFS sentence matches benefitshfs.html character for character; same scope (Illinois, that program only); review dates correct; internal links exist on main. Corrections verified.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "https://hfs.illinois.gov/medicalclients/health/benefitshfs.html"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/younger-onset-dementia-care-illinois.md"
+   },
+   "done_utc": "2026-12-17T02:53Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-1263",
+   "task": "Correct two live quotations of HFS after HFS renamed its AABD coverage group (read 17 Dec 2026): moving-parent-to-illinois-from-another-state quotes 'Aid to the Aged Blind or Disabled (AABD) provides health coverage to people who are age 65 or older, or are blind, or have a disability.' (introtomedicaid.html now: 'Aid to the Aged, Blind or Persons with Disabilities (AABD) provides health coverage to people who are aged 65 or older, or are blind, or have a disability.'); younger-onset-dementia-care-illinois quotes 'This program is sometimes called Aid to the Aged, Blind, or Disabled (AABD) medical benefits.' (benefitshfs.html now: '...sometimes called Aid to the Aged, Blind or Persons with Disabilities (AABD) medical benefits.'). One review PR against main correcting both quotations and the program name in the same sentences; one independent verify.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "correct-live:hfs-aabd-rename:20261217",
+   "priority": 1,
+   "evidence": "python3 ops/quotecheck.py --site main@4643afd --all, 17 Dec 2026: 2 NOT FOUND; both HFS pages re-read 17 Dec 2026 (hfs.illinois.gov/medicalclients/medicaidguide/introtomedicaid.html, hfs.illinois.gov/medicalclients/health/benefitshfs.html).",
+   "expected_tour_acquisition_value": "Keeps the quotations on two live guides word-for-word true to the state's current pages, so a family or an agency checking the source finds the same words (trust, P8).",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review PR against main changes both quotations to HFS's current wording, quotecheck shows both FOUND, and an independent reader verified the changed sentences.",
+   "score": 10.0,
+   "status": "done",
+   "found_utc": "2026-12-17T02:50Z",
+   "result": "HFS renamed its AABD group to 'Aid to the Aged, Blind or Persons with Disabilities' (pages re-read 17 Dec 2026). Two live guides quoted the old wording (quotecheck NOT FOUND). Corrected on the rolling accuracy PR #347 (branch claude/accuracy-20261216): 1b39a677 moving-parent-to-illinois-from-another-state, 7d72ad29 younger-onset-dementia-care-illinois; reviewed 2026-12-17 with listed dates kept. Checks: test.js 821/821, check-guides.js 8673/0, check-mobile-nav pass, quotecheck 21/21 and 26/26. Both commits verified by independent reader agents (ACQ-1264, ACQ-1265). Three other live guides use the old name unquoted (estate recovery, fide-snp, selling-parents-house): not quotations, left as is.",
+   "lesson": "State agencies rename programs quietly; quotecheck --all catches quoted names, but unquoted names on other guides need a separate look.",
+   "sources": [
+    "https://hfs.illinois.gov/medicalclients/medicaidguide/introtomedicaid.html",
+    "https://hfs.illinois.gov/medicalclients/health/benefitshfs.html"
+   ],
+   "deliverable": {
+    "type": "correction",
+    "ref": "PR #347 commits 1b39a677, 7d72ad29"
+   },
+   "done_utc": "2026-12-17T02:53Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -33125,7 +33199,7 @@
   "picked": "ACQ-1258 done, ACQ-1259 done, ACQ-1260 done (reopened), ACQ-1261 done, ACQ-1262 done",
   "why": "Worked: SC3 reopened S3 on Evanston memory-care queries (80 impressions); PR #378 names the licensed list's memory care programs, reader-checked and corrected; stopped: no-worthwhile-work; resume: 03:09Z planner and sweeps"
  },
- "last_verified_action": "ACQ-1262 done 2026-12-17T01:54Z: Independent reader (fresh agent in this session) checked commit 66c7ba2 on PR #378: quotations 1/1 FOUND, title, description and the new sentence on nursing-ho…",
+ "last_verified_action": "ACQ-1263 done 2026-12-17T02:53Z: HFS renamed its AABD group to 'Aid to the Aged, Blind or Persons with Disabilities' (pages re-read 17 Dec 2026). Two live guides quoted the old wording (quotec…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -34164,14 +34238,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSabMKoPM3UXBJw2uiz",
-   "utc": "2026-12-17T02:50Z",
+   "utc": "2026-12-17T02:53Z",
    "since_utc": "2026-12-17T02:41Z",
    "stock_ready_start": 187,
    "time_s": {
-    "planning": 551
+    "planning": 551,
+    "tasks": 210
    },
-   "mark_utc": "2026-12-17T02:50:11Z",
-   "productive_min": 5
+   "mark_utc": "2026-12-17T02:53:41Z",
+   "productive_min": 8,
+   "deliverables": [
+    "verification:ops/reviews/live/moving-parent-to-illinois-from-another-state.md",
+    "verification:ops/reviews/live/younger-onset-dementia-care-illinois.md",
+    "correction:PR #347 commits 1b39a677, 7d72ad29"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"

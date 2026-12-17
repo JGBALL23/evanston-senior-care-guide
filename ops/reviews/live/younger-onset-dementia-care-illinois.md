@@ -60,3 +60,17 @@ Third independent reader, commit 5faccae on claude/younger-onset-slp-dementia-20
 Corrections verified
 Reader: agent in cse_014eaiSbwiTLukVBwsRgmG5H
 Corrections verified: 16 Dec 2026, agent in cse_014eaiSbwiTLukVBwsRgmG5H (5faccae)
+
+## Correction 17 Dec 2026 (ACQ-1263)
+quotecheck --all on main 4643afd, 17 Dec 2026: the HFS quotation NOT FOUND; HFS now names the group "Aid to the Aged, Blind or Persons with Disabilities". Quotation and name replaced with the current source sentence.
+Corrections applied: claude/accuracy-20261216 7d72ad29, 17 Dec 2026, cse_014eaiSabMKoPM3UXBJw2uiz
+
+## Reader check 17 December 2026
+
+Independent reader, commit 7d72ad29 on claude/accuracy-20261216, clone /tmp/reader-younger-onset-dementia-care-illinois (no file changed, nothing committed or pushed). quotecheck.py: 26 quotations, 26 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 11 cited pages, 0 unreadable. I fetched benefitshfs.html, disablities.html and ccp.html myself today (HTTP 200). _dist matches build-guides.py; internal links on the page (/, /guides/, /sourcing/, /privacy.html, /guides/illinois-supportive-living-program/, /guides/illinois-memory-care-assisted-living/, /guides/pay-for-memory-care-illinois/, /guides/dementia-evaluation-parent-illinois/) all exist on origin/main; the cited HFS link is unchanged and resolves.
+
+- Sentence 1: "HFS says of its Medical Benefits program: "This program is sometimes called Aid to the Aged, Blind or Persons with Disabilities (AABD) medical benefits."" Source: https://hfs.illinois.gov/medicalclients/health/benefitshfs.html, heading "Healthcare and Family Services Medical Benefits": "This program is sometimes called Aid to the Aged, Blind or Persons with Disabilities (AABD) medical benefits." FOUND character for character. Same scope (Illinois, HFS Medical Benefits/AABD program only); the sentences after it keep the page's own limits ("You are age 65 or older, or blind or have a permanent disability", under "You may qualify if you meet the following criteria:", plus income and other limits) and say the page covers this one program, not every route into Illinois Medicaid.
+- Sentence 2 (dates): byline "Last reviewed 17 December 2026", footer "Last reviewed 17 December 2026", dateModified 2026-12-17, sitemap lastmod 2026-12-17, and "Every figure on this page was read from the source listed above on 17 December 2026." Same: today the checker read all 11 cited pages and I read the HFS figures myself (DHS Help Line 1-800-842-1461 on benefitshfs.html; (877) 581-3690 and "Under age 60 at time of application" on disablities.html; "60 years old or older" on ccp.html); all match the guide. The unchanged sentence "That page, which we read on 15 December 2026" about the IDPH assisted living page remains literally true and is not contradicted.
+
+Corrections verified
+Reader: agent in cse_014eaiSabMKoPM3UXBJw2uiz

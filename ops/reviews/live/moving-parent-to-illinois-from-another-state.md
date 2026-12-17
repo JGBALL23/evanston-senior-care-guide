@@ -30,3 +30,15 @@ Recommended additions: none.
 
 Quotations checked: 21. Claims scope-checked: 20. Scope defects: 0. Corrections required: 0.
 Verdict: holds
+
+## Correction 17 Dec 2026 (ACQ-1263)
+quotecheck --all on main 4643afd, 17 Dec 2026: the HFS quotation NOT FOUND; HFS now names the group "Aid to the Aged, Blind or Persons with Disabilities". Quotation and name replaced with the current source sentence.
+Corrections applied: claude/accuracy-20261216 1b39a677, 17 Dec 2026, cse_014eaiSabMKoPM3UXBJw2uiz
+
+## Reader check 2026-12-17
+Independent reader, clone of claude/accuracy-20261216 at 7d72ad29 (commit 1b39a677 checked). quotecheck.py: 21 quotations, 21 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 9 cited pages, 0 unreadable. HFS Intro to Medicaid fetched directly today as well.
+- "For an older parent, the HFS coverage group is Aid to the Aged, Blind or Persons with Disabilities: "Aid to the Aged, Blind or Persons with Disabilities (AABD) provides health coverage to people who are aged 65 or older, or are blind, or have a disability."" -- source (hfs.illinois.gov/medicalclients/medicaidguide/introtomedicaid.html, under the heading "Aid to the Aged, Blind or Disabled (AABD)"): "Aid to the Aged, Blind or Persons with Disabilities (AABD) provides health coverage to people who are aged 65 or older, or are blind, or have a disability." FOUND character for character; the name outside the quotation matches the source's body text. Same scope (Illinois Medicaid, the AABD group, people 65+, blind or disabled; the quotation itself states the age-65 condition). No link in the sentence.
+- "Last reviewed 17 December 2026." (byline and footer) and JSON-LD dateModified 2026-12-17 -- matches the correction's date (reviewed 2026-12-17, listed 2026-11-28 kept). Same scope.
+- "Every figure on this page was read from the source listed above on 17 December 2026." -- the correction ran quotecheck --all on 17 Dec 2026 and this check re-read all 9 cited pages today, 21/21 FOUND (2 full months, month before, 60 and 63 days unchanged). Same scope.
+Corrections verified
+Reader: agent in cse_014eaiSabMKoPM3UXBJw2uiz
