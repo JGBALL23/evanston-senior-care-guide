@@ -878,21 +878,6 @@
    "found_utc": "2026-12-17T00:07Z",
    "not_before_utc": "2026-12-18T01:00Z",
    "note": "17 Dec 2026: topic qualifies under DEMAND.md evidence (questions families asked in public on a family-caregiver forum and a legal Q&A site, read 17 Dec 2026: parent must move to assisted living or a nursing home mid-lease) but DEMAND.md ## Open already lists three topics, so the annex allows none; building it here is not possible honestly: ilga.gov (735 ILCS 5/9-213.1) did not connect and the Evanston RLTO text (cityofevanston.org, municode) returned 403 from this environment, and a legal page needs both read. Recheck when DEMAND Open has room or the sources can be read; then add the line or build as a review PR against main."
-  },
-  {
-   "id": "ACQ-1256",
-   "task": "Verify the corrections to wheelchair-assisted-living-illinois (ec43811)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:wheelchair-assisted-living-illinois:ec43811",
-   "priority": 1,
-   "evidence": "correction commit ec43811 on claude/guide-wheelchair-assisted-living (PR #377)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-17T00:51Z"
   }
  ],
  "completed": [
@@ -32945,6 +32930,28 @@
    },
    "done_utc": "2026-12-17T00:51Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1256",
+   "task": "Verify the corrections to wheelchair-assisted-living-illinois (ec43811)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:wheelchair-assisted-living-illinois:ec43811",
+   "priority": 1,
+   "evidence": "correction commit ec43811 on claude/guide-wheelchair-assisted-living (PR #377)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T00:51Z",
+   "result": "Third independent reader checked the one sentence commit ec43811 added ('If this happens, Medicare will pay you later...'): quotecheck 19/19 FOUND, 6 pages readable, wording exact, scope same (Original Medicare rental, Costs heading), no new link. No further findings. Packet line: Corrections verified. PR #377 head ec43811 is publish-ready after corrections with every correction verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/wheelchair-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-17T00:52Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -32955,7 +32962,7 @@
   "picked": "ACQ-1237 waiting_on_data, ACQ-1238 done, ACQ-1239 done (reopened), ACQ-1240 done (verified)",
   "why": "Worked: review PR #375 (Spanish HFS brochures in the live language guide, reader-reopened then verified); 5 fallback avenues, +2 tasks; stopped: no-worthwhile-work; resume: SC3 01:43Z and sweeps from 02:00Z"
  },
- "last_verified_action": "ACQ-1255 done 2026-12-17T00:51Z: Commit ec43811 on PR #377 adds Medicare.gov's sentence 'If this happens, Medicare will pay you later for the amount it covers after your claims have been submi…",
+ "last_verified_action": "ACQ-1256 done 2026-12-17T00:52Z: Third independent reader checked the one sentence commit ec43811 added ('If this happens, Medicare will pay you later...'): quotecheck 19/19 FOUND, 6 pages rea…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -33993,16 +34000,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScXLHQECSs7PFWYwZi",
-   "utc": "2026-12-17T00:51Z",
+   "utc": "2026-12-17T00:52Z",
    "since_utc": "2026-12-17T00:19Z",
    "stock_ready_start": 187,
-   "productive_min": 40,
+   "productive_min": 42,
    "time_s": {
     "discovery: nothing found": 179,
     "discovery": 80,
-    "tasks": 1706
+    "tasks": 1772
    },
-   "mark_utc": "2026-12-17T00:51:45Z",
+   "mark_utc": "2026-12-17T00:52:51Z",
    "deliverables": [
     "guide:PR #376",
     "review_packet:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
@@ -34018,7 +34025,8 @@
     "review_packet:ops/reviews/wheelchair-assisted-living-illinois.md",
     "correction:be8b74f",
     "verification:ops/reviews/wheelchair-assisted-living-illinois.md",
-    "correction:ec43811"
+    "correction:ec43811",
+    "verification:ops/reviews/wheelchair-assisted-living-illinois.md"
    ]
   },
   "monitor": {

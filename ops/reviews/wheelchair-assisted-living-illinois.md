@@ -75,3 +75,12 @@ Corrections verified
 Reader: agent in cse_014eaiScXLHQECSs7PFWYwZi
 
 Corrections applied: claude/guide-wheelchair-assisted-living ec43811, 2026-12-17, cse_014eaiScXLHQECSs7PFWYwZi (recommended addition: Medicare pays later)
+
+## Reader check 2026-12-17 (ec43811)
+
+Commit ec43811, branch claude/guide-wheelchair-assisted-living, read in /tmp/reader-wheelchair-assisted-living-illinois (no file changed). quotecheck.py: 19 quotations, 19 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 6 cited pages, 0 unreadable. Medicare.gov Wheelchairs & scooters "Costs" fetched myself today: wording unchanged. The commit changes one sentence and adds no link; the paragraph's three internal links (medicare-durable-medical-equipment-coverage, illinois-medicaid-long-term-care, long-term-care-insurance-assisted-living-illinois) exist on origin/main.
+
+- "It adds: "If this happens, Medicare will pay you later for the amount it covers after your claims have been submitted and processed by Medicare."" -- Medicare.gov Wheelchairs & scooters, heading "Costs", the sentence right after "For rented DME, make sure the supplier is willing to accept assignment for all rental months, otherwise you'll have to pay the full cost of your DME upfront.": "If this happens, Medicare will pay you later for the amount it covers after your claims have been submitted and processed by Medicare." -- same scope (Part B / Original Medicare, rented DME paid upfront when the supplier will not accept assignment for all rental months; the guide places it directly after its rented-wheelchair quotation, so "this" is the same case, and the paragraph says these are Original Medicare's rules and sends Medicare Advantage members to their plan); recommended addition from the previous check applied, word for word.
+
+Corrections verified
+Reader: agent in cse_014eaiScXLHQECSs7PFWYwZi
