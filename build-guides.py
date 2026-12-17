@@ -685,7 +685,9 @@ SRC = {
     "hfs_mc_map_2027": ('Illinois HFS — Medicaid Managed Care Program Map, January 1, 2027 (PDF)',
                         'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/medicalproviders/cc/documents/managedcaremap.pdf'),
     "enrollhfs_mdsp": ('Illinois Client Enrollment Services (HFS) — MLTSS Duals Specialty Program (MDSP)',
-                       'https://enrollhfs.illinois.gov/'),
+                       'https://enrollhfs.illinois.gov/en/healthchoice-illinois-ltss'),
+    "enrollhfs_news": ('Illinois Client Enrollment Services (HFS) — News: CountyCare and Blue Cross Blue Shield MDSP Program Change',
+                       'https://enrollhfs.illinois.gov/en/news'),
     "hfs_managedcare": ('Illinois HFS — Managed Care (for clients)',
                         'https://hfs.illinois.gov/medicalclients/managedcare.html'),
     "hfs_fed_changes_retro": ('Illinois HFS — How will Federal changes impact Medicaid? (FAQ: When will H.R.1 changes begin impacting Medicaid members?)',
@@ -7917,7 +7919,8 @@ GUIDES = [
                    "December."),
         "sources": srcs("hfs_mmai_end", "hfs_fide_info", "hfs_fide_enroll",
                         "hfs_managedcare", "hfs_fed_changes_medicare",
-                        "hfs_mc_map_2027", "enrollhfs_mdsp"),
+                        "hfs_mc_map_2027", "enrollhfs_mdsp",
+                        "enrollhfs_news"),
         "body": [
             ("MMAI ended on 31 December 2025", [
                 "<p>Illinois HFS states: &ldquo;The Illinois Medicare-Medicaid "
@@ -8029,10 +8032,19 @@ GUIDES = [
                 "dated January 1, 2027 lists four MDSP plans: Aetna MDSP, "
                 "Humana Healthy Horizons in IL MDSP, Molina MDSP and Meridian "
                 "MDSP. Blue Cross Blue Shield and CountyCare are not on that "
-                "list. If your parent was moved into the Blue Cross Blue Shield "
-                "HealthChoice Illinois MLTSS plan when MMAI ended, ask the HFS "
-                "Client Enrollment Broker which plan will cover those services "
-                "from 1 January 2027.</p>",
+                "list.</p>",
+                "<p>Client Enrollment Services says that CountyCare and Blue "
+                "Cross Blue Shield will no longer be part of the MDSP program "
+                "after 31 December 2026, and that a member of either plan must "
+                "choose a new plan by <strong>31 December 2026</strong> for the "
+                "new plan to begin on 1 January 2027. If your parent is in "
+                "either plan for long-term care or waiver services (this "
+                "includes a parent moved into the Blue Cross Blue Shield "
+                "HealthChoice Illinois MLTSS plan when MMAI ended), call Client "
+                "Enrollment Services at 1-877-912-8880 (TTY 1-866-565-8576), "
+                "Monday to Friday, 8 a.m. to 6 p.m.; the call is free. The page "
+                "does not say what happens to a member who has not chosen by "
+                "that date, so ask when you call.</p>",
                 "<p>This guide has not researched HealthChoice Illinois MLTSS "
                 "plans themselves. Ask your parent&rsquo;s care coordinator, "
                 "or the HFS Client Enrollment Broker, which plan your parent is "
