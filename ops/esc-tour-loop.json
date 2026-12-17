@@ -880,19 +880,19 @@
    "note": "17 Dec 2026: topic qualifies under DEMAND.md evidence (questions families asked in public on a family-caregiver forum and a legal Q&A site, read 17 Dec 2026: parent must move to assisted living or a nursing home mid-lease) but DEMAND.md ## Open already lists three topics, so the annex allows none; building it here is not possible honestly: ilga.gov (735 ILCS 5/9-213.1) did not connect and the Evanston RLTO text (cityofevanston.org, municode) returned 403 from this environment, and a legal page needs both read. Recheck when DEMAND Open has room or the sources can be read; then add the line or build as a review PR against main."
   },
   {
-   "id": "ACQ-1252",
-   "task": "Review wheelchair-assisted-living-illinois under the review rules",
+   "id": "ACQ-1254",
+   "task": "Verify the corrections to wheelchair-assisted-living-illinois (be8b74f)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:wheelchair-assisted-living-illinois",
+   "key": "verify:wheelchair-assisted-living-illinois:be8b74f",
    "priority": 1,
-   "evidence": "build commit f340cb6 on claude/guide-wheelchair-assisted-living (PR #377)",
+   "evidence": "correction commit be8b74f on claude/guide-wheelchair-assisted-living (PR #377)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/wheelchair-assisted-living-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-17T00:46Z"
+   "found_utc": "2026-12-17T00:50Z"
   }
  ],
  "completed": [
@@ -32857,6 +32857,50 @@
    },
    "done_utc": "2026-12-17T00:46Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1252",
+   "task": "Review wheelchair-assisted-living-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:wheelchair-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "build commit f340cb6 on claude/guide-wheelchair-assisted-living (PR #377)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/wheelchair-assisted-living-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-17T00:46Z",
+   "result": "Independent reader (agent with a fresh context) reviewed wheelchair-assisted-living-illinois at f340cb6: quotecheck 13/13 FOUND, all 5 cited pages re-read, links exist on main. Two scope defects: 75(d) presented without its 75(f) hospice and 75(g) exception limits; Part B 20% stated without 'if your supplier accepts assignment'. Three recommended additions: 210 ILCS 9/10 lists transferring as an ADL; rental assignment warning; private long-term care insurance. Quotations checked: 13. Claims scope-checked: 28. Scope defects: 2. Corrections required: 2. Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/wheelchair-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-17T00:49Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-1253",
+   "task": "Apply every correction and recommended addition of ops/reviews/wheelchair-assisted-living-illinois.md to the guide on PR #377 in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:wheelchair-assisted-living-illinois:f340cb6",
+   "priority": 1,
+   "evidence": "review packet of 17 Dec 2026 (ACQ-1252): 2 scope defects, 3 recommended additions",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on claude/guide-wheelchair-assisted-living applying the 2 corrections and each addition the cited sources support, suites and quotecheck passing; packet line 'Corrections applied'; verify task queued",
+   "status": "done",
+   "found_utc": "2026-12-17T00:49Z",
+   "result": "Commit be8b74f on PR #377 applies both corrections (75(d) now with the (g) exception and the (f) hospice limit; Part B 20% only if the supplier accepts assignment, may be charged more otherwise) and all 3 additions (210 ILCS 9/10 ADL definition with transferring, read at ftp.ilga.gov 17 Dec 2026; rental assignment warning; private LTC insurance with link). Suites pass; quotecheck 18/18 FOUND. Verification queued.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "be8b74f"
+   },
+   "done_utc": "2026-12-17T00:50Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -32867,7 +32911,7 @@
   "picked": "ACQ-1237 waiting_on_data, ACQ-1238 done, ACQ-1239 done (reopened), ACQ-1240 done (verified)",
   "why": "Worked: review PR #375 (Spanish HFS brochures in the live language guide, reader-reopened then verified); 5 fallback avenues, +2 tasks; stopped: no-worthwhile-work; resume: SC3 01:43Z and sweeps from 02:00Z"
  },
- "last_verified_action": "ACQ-1251 done 2026-12-17T00:46Z: Review PR #377 (claude/guide-wheelchair-assisted-living, head f340cb6, cut from main) adds wheelchair-assisted-living-illinois: 210 ILCS 9/75 (a), (c)(3)-(5), …",
+ "last_verified_action": "ACQ-1253 done 2026-12-17T00:50Z: Commit be8b74f on PR #377 applies both corrections (75(d) now with the (g) exception and the (f) hospice limit; Part B 20% only if the supplier accepts assignm…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -33905,16 +33949,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScXLHQECSs7PFWYwZi",
-   "utc": "2026-12-17T00:46Z",
+   "utc": "2026-12-17T00:50Z",
    "since_utc": "2026-12-17T00:19Z",
    "stock_ready_start": 187,
-   "productive_min": 32,
+   "productive_min": 37,
    "time_s": {
     "discovery: nothing found": 179,
     "discovery": 80,
-    "tasks": 1400
+    "tasks": 1601
    },
-   "mark_utc": "2026-12-17T00:46:39Z",
+   "mark_utc": "2026-12-17T00:50:00Z",
    "deliverables": [
     "guide:PR #376",
     "review_packet:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
@@ -33926,7 +33970,9 @@
     "verification:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
     "correction:5263443",
     "verification:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
-    "guide:PR #377"
+    "guide:PR #377",
+    "review_packet:ops/reviews/wheelchair-assisted-living-illinois.md",
+    "correction:be8b74f"
    ]
   },
   "monitor": {
