@@ -613,6 +613,16 @@ SRC = {
     "va_pcafc_stipend_page": ('VA Caregiver Support Program \u2014 PCAFC Monthly Stipend '
                               '(last updated 14 September 2026)',
         'https://www.caregiver.va.gov/CAREGIVER/support/PCAFC-Stipend.asp'),
+    # OPM 2026 GS tables, read 17 Dec 2026 (ESCG worker ACQ-1149, per the
+    # reader check of 42cb733): Salary Table 2026-CHI, "Effective January 2026";
+    # the 2026 locality pay area definitions list Cook County, IL under
+    # Chicago-Naperville, IL-IN-WI.
+    "opm_gs_2026_chi": ('U.S. Office of Personnel Management \u2014 Salary Table 2026-CHI '
+                        '(Chicago-Naperville, IL-IN-WI)',
+        'https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/salary-tables/26Tables/html/CHI.aspx'),
+    "opm_locality_2026": ('U.S. Office of Personnel Management \u2014 2026 locality pay area '
+                          'definitions',
+        'https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/2026/locality-pay-area-definitions/'),
     "va_pcafc_stipend": ('VA Caregiver Support Program — PCAFC Monthly Stipend fact sheet (updated 5 November 2024)',
         'https://www.caregiver.va.gov/pdfs/FactSheets/Monthly-Caregiver-Stipend-Factsheet.pdf'),
     "va_pgcss_res": ('VA.gov — The Program of General Caregiver Support Services',
@@ -7464,7 +7474,7 @@ GUIDES = [
         "bridge": ("Whether VA will pay a family caregiver says nothing about "
                    "whether the care a parent needs has moved past what one "
                    "caregiver can safely provide at home."),
-        "reviewed": "2026-12-02",
+        "reviewed": "2026-12-17",
         "listed": "2026-11-17",
         # Search title (ESCG worker ACQ-235, 29 Nov 2026): the Search Console read
         # of 25 Nov shows this page for "va caregiver program", "va comprehensive
@@ -7486,7 +7496,7 @@ GUIDES = [
                    "qualify can still get support, without a stipend, through "
                    "VA&rsquo;s Program of General Caregiver Support Services "
                    "(PGCSS)."),
-        "sources": srcs("va_pcafc", "va_pcafc_stipend", "va_pcafc_stipend_page", "va_pgcss_res",
+        "sources": srcs("va_pcafc", "va_pcafc_stipend", "va_pcafc_stipend_page", "opm_gs_2026_chi", "opm_locality_2026", "va_pgcss_res",
                         "va_csp_pgcss", "va_caregiver_teams",
                         "va_lovell_caregiver"),
         "body": [
@@ -7588,12 +7598,17 @@ GUIDES = [
                 "publishes no pay chart or dollar table: the figure it starts from "
                 "is OPM&rsquo;s General Schedule annual rate for grade 4, step 1, "
                 "&ldquo;based on the locality pay area in which the eligible Veteran "
-                "resides.&rdquo; OPM publishes its General Schedule salary tables by "
-                "locality pay area; on OPM&rsquo;s site (read on 17 December 2026) "
-                "the Chicago area&rsquo;s table is the one for the "
-                "Chicago-Naperville, IL-IN-WI locality pay area, and the rate VA "
-                "starts from is the annual rate for grade 4, step 1 in it. For a "
-                "question about a specific stipend, the same page gives VA&rsquo;s "
+                "resides.&rdquo; That is where the veteran lives, not the caregiver. "
+                "OPM publishes its General Schedule salary tables by locality pay "
+                "area, and its 2026 locality pay area definitions (read on 17 "
+                "December 2026) list Cook County, IL, which includes Evanston, in the "
+                "Chicago-Naperville, IL-IN-WI area. So for a veteran who lives in "
+                "Evanston, the rate VA starts from in 2026 is the annual rate for "
+                "grade 4, step 1 in OPM&rsquo;s Salary Table 2026-CHI, which OPM "
+                "marks &ldquo;Effective January 2026&rdquo;; a veteran who lives in "
+                "another pay area uses that area&rsquo;s table, and a later year uses "
+                "that year&rsquo;s table. For questions about caregiver stipends, the "
+                "same page gives VA&rsquo;s "
                 "Caregiver Stipend Team at <strong>1-833-930-0816</strong>, Monday "
                 "through Friday, 8:00 a.m. to 7:00 p.m. Eastern time.</p>",
             ]),
@@ -25300,7 +25315,8 @@ SOURCING_BODY = [
         "Financial Protection Bureau for federal housing-loan rules, the "
         "Illinois statutes, the City of Evanston and the Housing Authority of "
         "Cook County, North Shore Senior Center for its own programs and "
-        "contacts, plus the CareScout Cost of Care Survey for typical "
+        "contacts, the U.S. Office of Personnel Management for its own federal "
+        "pay tables, plus the CareScout Cost of Care Survey for typical "
         "prices. A check in the site&rsquo;s build refuses any other website "
         "in a guide&rsquo;s list of sources, with two exceptions.</p>",
         "<p>The first, and only in the cost guide: a community&rsquo;s own "
