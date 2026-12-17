@@ -676,27 +676,6 @@
    "note": "17 Dec 2026 recheck: PR #346 still open (gh api); postponed 24 h (1st)."
   },
   {
-   "id": "ACQ-1206",
-   "task": "DEMAND.md topic on drafts: 'My parent refuses help at home: what can we do, and when does it become a move or an Adult Protective Services question (Illinois)?' (why older adults refuse help, how to offer it without a power struggle, trial periods and small first services, dementia and lack of insight, the person's right to refuse and where Illinois self-neglect reporting fits). Links to the live talk-to-parent-about-assisted-living, illinois-parent-refuses-to-move-guardianship, illinois-elder-abuse-reporting and home-care-or-assisted-living guides instead of repeating them.",
-   "workstream": "demand",
-   "lane": "demand",
-   "source": "plan",
-   "key": "demand:parent-refuses-help-at-home-illinois",
-   "evidence": "Read 16 Dec 2026: web search for 'elderly parent refuses home care caregiver' returns many pages on this exact question (care.com, aarp.org caregiving, caring.com, homeinstead.com); demand visible but not measured (no autocomplete read). caregiver.org/resource/resistance/ opened ('Don't get into a power struggle', 'You can't make your care receiver do anything'). ilaging.illinois.gov/protectionadvocacy/abuse.html opened (APS investigates self-neglect). Live guides grep 16 Dec: only family-meeting-parent-care-siblings mentions 'refuses help' in passing; the guardianship guide covers refusing a move, not refusing in-home help. To verify before building: alz.org resistance and anosognosia pages, IDoA self-neglect policy (320 ILCS 20), statute-based parts as a review PR against main.",
-   "expected_tour_acquisition_value": "Refusing help at home is the step before most moves; a page that answers it for Illinois meets adult children early in the decision and leads to the talk-to-parent and assessment path.",
-   "impact": 3,
-   "confidence": 2,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "One entry under DEMAND.md ## Open on drafts with the question, the evidence and the official sources (noting which are statute-based and must go to main by review PR), and no overlap with a live guide.",
-   "score": 6.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-16T20:15Z",
-   "not_before_utc": null,
-   "note": "17 Dec 2026 15:1xZ: DEMAND.md ## Open on drafts now lists two topics (driving, stroke; read on drafts 17 Dec), so the slot this task waited for is free; made ready."
-  },
-  {
    "id": "ACQ-1207",
    "task": "DEMAND topic: 'I'm burned out caring for my parent at home: what help exists near Evanston, and is it time for more care?' Queue one DEMAND.md entry (Open, when it has room) with official sources: Illinois Department on Aging caregiver program and Senior HelpLine, AgeOptions family caregiver program, Alzheimer's Association 24/7 Helpline, CJE caregiver resources, North Shore Senior Center.",
    "workstream": "demand",
@@ -34024,6 +34003,40 @@
    },
    "done_utc": "2026-12-17T15:04Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1206",
+   "task": "DEMAND.md topic on drafts: 'My parent refuses help at home: what can we do, and when does it become a move or an Adult Protective Services question (Illinois)?' (why older adults refuse help, how to offer it without a power struggle, trial periods and small first services, dementia and lack of insight, the person's right to refuse and where Illinois self-neglect reporting fits). Links to the live talk-to-parent-about-assisted-living, illinois-parent-refuses-to-move-guardianship, illinois-elder-abuse-reporting and home-care-or-assisted-living guides instead of repeating them.",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:parent-refuses-help-at-home-illinois",
+   "evidence": "Read 16 Dec 2026: web search for 'elderly parent refuses home care caregiver' returns many pages on this exact question (care.com, aarp.org caregiving, caring.com, homeinstead.com); demand visible but not measured (no autocomplete read). caregiver.org/resource/resistance/ opened ('Don't get into a power struggle', 'You can't make your care receiver do anything'). ilaging.illinois.gov/protectionadvocacy/abuse.html opened (APS investigates self-neglect). Live guides grep 16 Dec: only family-meeting-parent-care-siblings mentions 'refuses help' in passing; the guardianship guide covers refusing a move, not refusing in-home help. To verify before building: alz.org resistance and anosognosia pages, IDoA self-neglect policy (320 ILCS 20), statute-based parts as a review PR against main.",
+   "expected_tour_acquisition_value": "Refusing help at home is the step before most moves; a page that answers it for Illinois meets adult children early in the decision and leads to the talk-to-parent and assessment path.",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "One entry under DEMAND.md ## Open on drafts with the question, the evidence and the official sources (noting which are statute-based and must go to main by review PR), and no overlap with a live guide.",
+   "score": 6.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-16T20:15Z",
+   "not_before_utc": null,
+   "note": "17 Dec 2026 15:1xZ: DEMAND.md ## Open on drafts now lists two topics (driving, stroke; read on drafts 17 Dec), so the slot this task waited for is free; made ready.",
+   "result": "17 Dec 2026: DEMAND.md ## Open on drafts had 2 topics; added the third: parent needs help at home but refuses it (offering help without a power struggle, small trials, dementia and lack of insight, when it becomes self-neglect for Illinois APS, when a move is the question). Evidence: DuckDuckGo autocomplete read 17 Dec ('elderly parent refuses help', 'elderly parent needs care but refuses', 'when elderly parents refuse care', 'elderly parent with dementia refuses help'); search results read 16 Dec. Overlap checked against main build-guides.py: illinois-parent-refuses-to-move-guardianship covers refusing a move, not in-home help; entry tells the writer to link it and three other live guides. Statute part (320 ILCS 20) flagged for a review PR against main. Drafts commit 6adb23b.",
+   "deliverable": {
+    "type": "demand_topic",
+    "ref": "drafts 6adb23b"
+   },
+   "sources": [
+    "duckduckgo.com/ac autocomplete 2026-12-17",
+    "build-guides.py on main 2026-12-17",
+    "DEMAND.md on drafts 2026-12-17"
+   ],
+   "lesson": "Open now holds 3 again; ACQ-1207/1236/1237/1257 wait for the 18 Dec drafts run.",
+   "done_utc": "2026-12-17T15:10Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -34034,7 +34047,7 @@
   "picked": "ACQ-012 done; ACQ-1009 still waiting_on_owner (no answer recorded)",
   "why": "Worked: ACQ-012 measured (local queries rank 73-90, none <=20: no-change); plans and fallback found nothing new; stopped: no-worthwhile-work; resume: PJ03 tag read 15:30Z, ACQ-848 16:00Z"
  },
- "last_verified_action": "ACQ-012 done 2026-12-17T15:04Z: Measured on Make's Search Console read of 16 Dec (period 16 Nov-13 Dec; covers 15 days after the 28 Nov deploy of #81 and the guide links). Homepage /: 74 impr…",
+ "last_verified_action": "ACQ-1206 done 2026-12-17T15:10Z: 17 Dec 2026: DEMAND.md ## Open on drafts had 2 topics; added the third: parent needs help at home but refuses it (offering help without a power struggle, small…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35090,18 +35103,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbGJ8eULG2VvEW6fJb",
-   "utc": "2026-12-17T15:09Z",
+   "utc": "2026-12-17T15:10Z",
    "since_utc": "2026-12-17T15:08Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 97,
+    "tasks": 135,
     "planning": 1
    },
-   "mark_utc": "2026-12-17T15:09:38Z",
-   "current": {
-    "what": "plan:demand",
-    "since_utc": "2026-12-17T15:09Z"
-   }
+   "mark_utc": "2026-12-17T15:10:16Z",
+   "productive_min": 1,
+   "deliverables": [
+    "demand_topic:drafts 6adb23b"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
