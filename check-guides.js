@@ -84,6 +84,11 @@ const PRIMARY_HOSTS = [
   // page.
   "consumerfinance.gov", // CFPB, federal housing-loan rules only
   "hud.gov",             // HUD, federal housing-loan rules only
+  // www.carescout.com added 2026-12-15 by the ESCG worker (ACQ-890) under the
+  // owner's rule of 15 Dec 2026 (a publisher's own site for its own data):
+  // the Cost of Care Survey's own online tool, for its regional medians.
+  // Named under Tests changed in its review pull request.
+  "www.carescout.com",   // CareScout's online cost tool, regional medians
   // nssc.org added 2026-12-15 by the ESCG worker (ACQ-1131) on the owner's
   // yes of 15 Dec 2026: North Shore Senior Center's own website may be cited
   // for the center's own services, contacts, eligibility and programs, and
@@ -270,9 +275,16 @@ check("room and board cites the HFS provider notice",
  /expect local quotes to land at or above/i].forEach((re, i) => {
   check("no unsourced local-cost claim, pattern " + (i + 1), !re.test(all), String(re));
 });
+/* 15 Dec 2026 (ESCG worker ACQ-890): the survey's own online tool publishes
+   the Chicago-Naperville-Elgin median ($7,350 a month, 2025, read that day),
+   which covers Evanston, so the page gives it with its date and source and
+   says plainly that there is no median for Evanston itself. Re-pinned from
+   "it does not know"; named under Tests changed. */
 check("the absence of a local median is stated plainly",
-  lc(page["assisted-living-cost-illinois"]).indexOf("publishes no") !== -1 &&
-  lc(page["assisted-living-cost-illinois"]).indexOf("it does not know") !== -1);
+  lc(page["assisted-living-cost-illinois"]).indexOf("publishes no separate median for evanston itself") !== -1 &&
+  page["assisted-living-cost-illinois"].indexOf("$7,350 a month") !== -1 &&
+  lc(page["assisted-living-cost-illinois"]).indexOf("not an evanston price") !== -1 &&
+  page["assisted-living-cost-illinois"].indexOf("www.carescout.com/cost-of-care") !== -1);
 check("the statewide median is labelled statewide",
   lc(page["assisted-living-cost-illinois"]).indexOf("statewide figure, not an evanston figure") !== -1);
 
@@ -542,8 +554,10 @@ check("meals guide: the sources footnote dates the City of Evanston group-dining
   /Every figure on this page was read from the source listed above on 17 November 2026, except the City of Evanston group-dining details, read from the City of Evanston page on 15 December 2026\./.test(flat(page["illinois-home-delivered-meals"])));
 check("SLP guide: the sources footnote dates the 2027 room and board amounts to 9 December 2026",
   /Every figure on this page was read from the source listed above on 18 October 2026, except the 2027 room and board amounts, read from the HFS notice of 7 December 2026 on 9 December 2026\./.test(flat(page["illinois-supportive-living-program"])));
-check("cost guide: the sources footnote dates the Trulee Evanston prices to 12 November 2026",
-  /Every figure on this page was read from the source listed above on 4 November 2026, except Trulee Evanston’s advertised prices, read on 12 November 2026\./.test(flat(page["assisted-living-cost-illinois"])));
+/* 15 Dec 2026 (ESCG worker ACQ-890): the footnote also dates the Chicago-area
+   median from CareScout's online cost tool; re-pinned, named under Tests changed. */
+check("cost guide: the sources footnote dates the Trulee Evanston prices to 12 November 2026 and the Chicago-area median to 15 December 2026",
+  /Every figure on this page was read from the source listed above on 4 November 2026, except Trulee Evanston’s advertised prices, read on 12 November 2026, and the Chicago-area median from CareScout’s online cost tool, read on 15 December 2026\./.test(flat(page["assisted-living-cost-illinois"])));
 /* The only dollar figures allowed in the section are the City's own:
    the coupon price and the two income limits. */
 check("IL guide: no listing-site price is printed",
@@ -2226,6 +2240,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "illinois.gov": "Illinois state agencies",
     "va.gov": "U.S. Department of Veterans Affairs",
     "assets.carescout.com": "CareScout Cost of Care Survey",
+    "www.carescout.com": "CareScout Cost of Care Survey",
     "ilga.gov": "Illinois statutes",
     "cityofevanston.org": "City of Evanston",
     "thehacc.org": "Housing Authority of Cook County",
