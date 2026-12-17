@@ -35105,9 +35105,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScp6MBvKWBw2nfuHAF",
-   "utc": "2026-12-17T17:56Z",
+   "utc": "2026-12-17T18:00Z",
    "since_utc": "2026-12-17T17:56Z",
-   "stock_ready_start": 146
+   "stock_ready_start": 146,
+   "productive_min": 1,
+   "time_s": {
+    "discovery: nothing found": 270,
+    "planning": 0
+   },
+   "mark_utc": "2026-12-17T18:00:30Z"
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -43802,8 +43808,9 @@
     ],
     "owner_open": 12,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-17T15:04Z",
-    "last_plan_result": "17 Dec: Search Console pages/queries read of 16 Dec (16 Nov-13 Dec). Candidates: (1) does-medicare-pay-for-senior-care 1631 imp pos 37.9, 0 clicks - title/description changed in PR #198 (5 Dec) and figures in #236, inside 28-day rule: measure first; (2) va-caregiver-support-program 593 imp pos 51 -…"
+    "last_planned_utc": "2026-12-17T18:00Z",
+    "last_plan_result": "17 Dec 18:2xZ: same Search Console read as the 15:04Z pass (16 Dec, 16 Nov-13 Dec); re-checked the uncovered-looking queries (assisted living ombudsman, BAP license plate discount): covered by live pages; does-medicare-pay-for-senior-care title work is in the open package. Nothing new passes.",
+    "last_plan_run": "cse_014eaiScp6MBvKWBw2nfuHAF"
    },
    {
     "id": "technical",
@@ -43872,8 +43879,9 @@
     ],
     "owner_open": 10,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-17T13:25Z",
-    "last_plan_result": "17 Dec 13:3xZ: checked the 7 ACT map items against growth.json and stock. S3, W1 and L1 already have prepared operator items. D-weak-ties and R14 have prepared emails from earlier passes (condo/co-op management is already a stock class with 7 ready). D-medicare-home-health and D-stephen-ministry: o…"
+    "last_planned_utc": "2026-12-17T18:00Z",
+    "last_plan_result": "17 Dec 18:2xZ: ACT items D-weak-ties, D-medicare-home-health, D-stephen-ministry already carried; R14 (town senior pages) waits on PR #384 being live (open, checked by gh api 18:0xZ); verify-our-line pool on live pages exhausted (explore channels:verify-our-line-pool-live-pages-1217). Candidate con…",
+    "last_plan_run": "cse_014eaiScp6MBvKWBw2nfuHAF"
    }
   ],
   "outcomes": [
@@ -44244,6 +44252,8 @@
    }
   ],
   "log": [
+   "2026-12-17T18:00Z search +0: 17 Dec 18:2xZ: same Search Console read as the 15:04Z pass (16 Dec, 16 Nov-13 Dec); re-checked the uncovered-looking queries (assisted living ombudsman, BAP li…",
+   "2026-12-17T18:00Z partnerships +0: 17 Dec 18:2xZ: ACT items D-weak-ties, D-medicare-home-health, D-stephen-ministry already carried; R14 (town senior pages) waits on PR #384 being live (open, ch…",
    "2026-12-17T17:25Z technical +0: 17 Dec 17:3xZ crawl of live site (main bded404, after package #385): sitemap 200 with 120 URLs, all 200, no redirects, no noindex, canonicals match; 196 intern…",
    "2026-12-17T15:09Z demand +0: 17 Dec 15:1xZ: DEMAND.md ## Open on drafts holds 2 of 3; five gated demand topics already wait for slots (ACQ-1206 made ready for the free one; 1207, 1236, 123…",
    "2026-12-17T15:04Z distribution +0: 17 Dec: read channel_yield and distribution map items (D1 active, D13 ready for operator, D2/D8/D11/D14/D15/F284a on watch with no reopening event dated, other…",
@@ -44281,9 +44291,7 @@
    "2026-12-13T04:07Z build +0: 13 Dec: the 40 Search Console queries with most impressions (Make read 9 Dec) all map to live pages (Medicare and assisted living, nursing home costs, VA careg…",
    "2026-12-12T11:48Z demand +0: Planned on the same evidence as sweep demand-questions in this session (which added ACQ-892); no further candidate passed: trial stay = respite variant, other …",
    "2026-12-12T06:49Z build +0: 12 Dec: build lane evidence read in this session's asset-gaps sweep; its one survivor was added there as ACQ-881 (not counted twice).",
-   "2026-12-12T06:47Z conversion +0: 12 Dec: cloud.json scoreboard.daily last 20 rows: 4 assessment starts, 4 tour-form views, 0 tour requests; no step near 30 genuine visitors, so no measured con…",
-   "2026-12-12T06:47Z publish +0: 12 Dec 06:5xZ: drafts@HEAD vs main build-guides.py slugs: one drafts page not on main (parent-limited-english-interpreter-illinois), already in open batch #275…",
-   "2026-12-12T06:11Z publish +1: 12 Dec: publish lane: one qualifying drafts page, batch #275 opened and the package re-cut (ACQ-880)."
+   "2026-12-12T06:47Z conversion +0: 12 Dec: cloud.json scoreboard.daily last 20 rows: 4 assessment starts, 4 tour-form views, 0 tour requests; no step near 30 genuine visitors, so no measured con…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -44574,6 +44582,36 @@
    "exhausted_until_utc": "",
    "empty_streak": 1,
    "log": [
+    {
+     "utc": "2026-12-17T18:00Z",
+     "run": "cse_014eaiScp6MBvKWBw2nfuHAF",
+     "key": "channels-verify-our-line-pool-live-pages-1217",
+     "avenue": "channels",
+     "lane": null,
+     "candidates": 6,
+     "added": 0,
+     "result": "17 Dec 18:1xZ: the best-answering frame (verify-our-line, 15 of 35) needs organisations named on live pages and never written to. Extracted every outbound domain on main's guides and matched sha256 prefixes against state.json and growth.json: only alz.org, thehacc.org, wilmettepark.org, brain.northwestern.edu, cookcou…"
+    },
+    {
+     "utc": "2026-12-17T18:00Z",
+     "run": "cse_014eaiScp6MBvKWBw2nfuHAF",
+     "key": "search-gsc-1216-uncovered-queries",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "17 Dec 18:2xZ: queries of the Search Console read of 16 Dec (16 Nov-13 Dec, routine-fire payload) with no obvious page were checked against main: 'illinois assisted living ombudsman' (19 imp, pos 45.9) is covered by illinois-long-term-care-ombudsman and illinois-care-facility-complaint (title names assisted living); t…"
+    },
+    {
+     "utc": "2026-12-17T18:00Z",
+     "run": "cse_014eaiScp6MBvKWBw2nfuHAF",
+     "key": "quality-external-source-links-live-1217",
+     "avenue": "quality",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "17 Dec 18:2xZ: every outbound link on main's _dist (117 guide pages plus top pages), 508 unique URLs, fetched with curl -L and a browser user agent: 403 answered 200; 103 on ilga.gov and 1 legalaidchicago.org gave no connection from this environment (whole hosts unreachable here, home pages too: not evidence of a brok…"
+    },
     {
      "utc": "2026-12-17T15:08Z",
      "run": "cse_014eaiSc3kqcpzyJZTPZQe2u",
@@ -46103,39 +46141,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026: PC(USA) Care Partner Toolkit (pcusa.org, June 2026 file, 44 pages, pdftotext). Its congregation quicksheet asks care teams to 'Place regular articles in your church newsletter about services/resources that can benefit persons who are caregiving' and to link families to the Area Agency on Aging; its su…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T18:31Z",
-     "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
-     "key": "frontier-f881",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 3,
-     "added": 0,
-     "result": "Read 4 Dec 2026: kucchurch.org, kenilworthunion.org, winnetkacongregational.org and kenilworthil.gov give no connection from this environment (curl 000); one web search found no Kenilworth Union care page. villageofkenilworth.org answers 200 but is a generic informational WordPress site (home, park, history, beach pag…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T18:28Z",
-     "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
-     "key": "frontier-f880",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 4 Dec 2026: CDC STEADI feet and footwear fact sheet (full PDF), Evanston Foot & Ankle Clinic booking page, web results for podiatry in Evanston, Skokie, Wilmette, Glenview. Referrer class: drop (phone-only practices, no general address or resource list, as F844). Content: the falls guide lacks feet/footwear; sour…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T18:24Z",
-     "run": "cse_014eaiSeVafkbjtx1qi9Vfx3",
-     "key": "frontier-f879",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026 (curl, 200): lincolnwoodil.org/450/55-Adult-Activities lists drop-in fitness, chair yoga, bingo and puzzle events at the Lincolnwood Community Center; no mailto link, no resource list and no submission route. F457 stays watch with the same reopening condition (an email route or a Niles Township reply).",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
