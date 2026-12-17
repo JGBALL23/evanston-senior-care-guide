@@ -119,3 +119,15 @@ Corrections verified
 Reader: agent in cse_014eaiScXLHQECSs7PFWYwZi
 
 Corrections applied: claude/guide-heart-failure-assisted-living 645f9e7, 2026-12-17, cse_014eaiScXLHQECSs7PFWYwZi (round-2 recommended addition: appeal after leaving the hospital)
+
+## Reader check 2026-12-17 (round 3, commit 645f9e7)
+
+Reader: independent agent; clone of claude/guide-heart-failure-assisted-living at 645f9e7. quotecheck: 36 quotations, 36 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 9 cited pages, 0 unreadable. The commit changes one sentence (build-guides.py and the built page match) and adds no link.
+
+1. "It adds that 'you still have appeal rights and can ask for an appeal after you leave the hospital.'" (paragraph opens "If your parent has Original Medicare, was hospitalized on or after February 14, 2025, was admitted as an inpatient and the hospital changed the status to 'outpatient getting observation services'...") Source: Medicare.gov, https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/appeal-part-a-hospital-status-change, filed under "Appeals in Original Medicare", heading "Appeal when a hospital changes your status from 'inpatient' to 'outpatient getting observation services'": "If possible, it's best to file an appeal while you're still in the hospital. However, you still have appeal rights and can ask for an appeal after you leave the hospital." Wording FOUND (only the dropped "However," falls outside the quotation marks). Same scope: payer Original Medicare, a hospital stay on or after February 14, 2025 whose status was changed from inpatient to observation, and the parent after discharge. The guide's paragraph states each of these limits, and the next sentence sends Medicare Advantage members to their plan. It does not call the post-discharge appeal "fast", and the source does not either.
+   Recommended addition, not a defect: the source's next sentences, "Follow the instructions on your 'Medicare Change of Status Notice (CMS-10868).' If you can't find the notice, contact your local BFCC-QIO to file an appeal." Scope: same (Original Medicare, the parent already home). The round-2 recommendation included them. The guide already names the BFCC-QIO in this paragraph, but a family that has no notice would act on the second sentence.
+
+Corrections verified
+Reader: agent in cse_014eaiScXLHQECSs7PFWYwZi
+
+Corrections applied: claude/guide-heart-failure-assisted-living 5263443, 2026-12-17, cse_014eaiScXLHQECSs7PFWYwZi (round-3 recommended addition: notice instructions and BFCC-QIO if the notice cannot be found)
