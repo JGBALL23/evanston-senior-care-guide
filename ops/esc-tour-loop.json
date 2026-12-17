@@ -34342,21 +34342,18 @@
    "since_utc": "2026-12-17T12:11Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 1634
+    "tasks": 1634,
+    "planning": 274
    },
-   "mark_utc": "2026-12-17T12:38:14Z",
-   "productive_min": 12,
+   "mark_utc": "2026-12-17T12:42:48Z",
+   "productive_min": 13,
    "deliverables": [
     "verdict:illinois-medicaid-look-back-period",
     "verification:ops/reviews/live/illinois-care-facility-complaint.md",
     "pr:#379",
     "verification:ops/reviews/live/va-caregiver-support-program.md",
     "pr:#380"
-   ],
-   "current": {
-    "what": "ACQ-1268",
-    "since_utc": "2026-12-17T12:42Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -43691,9 +43688,9 @@
     "evidence": "A crawl of the live sitemap; check-guides.js, test.js and the checklist PDF test on a clone of main.",
     "output": "A review PR for a real defect on a page visitors reach, or a clean verdict.",
     "why": "Broken pages lose visitors and rankings.",
-    "last_checked_utc": "2026-12-14T12:59Z",
-    "next_check_utc": "2026-12-17T12:59Z",
-    "last_result": "Clean, 14 Dec 2026: live sitemap 105 URLs, all HTTP 200 with a phone agent, identical to main d6aa5a0's sitemap.xml (live.json: d6aa5a0 published 13 Dec 20:31Z = origin/main head); tour checklist PDF, January .ics, app/styles/nav/assessment JS and /?tour=form 200. Main d6aa5a0 in a clone: build lea…",
+    "last_checked_utc": "2026-12-17T12:42Z",
+    "next_check_utc": "2026-12-20T12:42Z",
+    "last_result": "Clean, 17 Dec 2026: live sitemap 115 URLs, all HTTP 200 with a phone agent, identical to main 4643afd's sitemap.xml; styles/app/nav/assessment JS, /?tour=form, tour checklist PDF, who-to-call PDF and January .ics 200. Suites on branches cut from main 4643afd today: test.js 837/837, check-guides 897…",
     "last_added": 0
    },
    {
@@ -43743,6 +43740,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-17T12:42Z site-health +0: Clean, 17 Dec 2026: live sitemap 115 URLs, all HTTP 200 with a phone agent, identical to main 4643afd's sitemap.xml; styles/app/nav/assessment JS, /?tour=form,…",
    "2026-12-17T02:53Z asset-gaps +0: 17 Dec: re-read Make's Search Console read of 16 Dec (the only one since 9 Dec, already worked by the 16 Dec search-demand lens): every query cluster with 10+ …",
    "2026-12-17T02:50Z live-accuracy +1: 17 Dec: main now 4643afd (#362 merged); quotecheck --all: 5 guides flagged. Real: moving-parent-to-illinois-from-another-state and younger-onset-dementia-care-…",
    "2026-12-17T01:54Z publish-ready +0: 17 Dec: no drafts-only page exists (draft-review, drafts head 07f3938), so none qualifies for a publish batch; worker guides go as review PRs against main, whi…",
@@ -43801,8 +43799,7 @@
    "2026-12-12T11:48Z demand-questions +1: 12 Dec 2026: coverage grep of main 5f43983 guides for decision-stage gaps (sundowning 0 guides, trial stay 0, second opinion 0, hospice revocation 0), then web…",
    "2026-12-12T06:53Z live-accuracy +1: 12 Dec 2026: quotecheck --all on main (clone 12 Dec): 84 guides; NOT FOUND only in guides that already hold a live packet and cite ilga.gov or other pages unre…",
    "2026-12-12T06:49Z search-console +0: 12 Dec 07:2xZ: newest Search Console read is Make's of 9 Dec 19:41Z (period to 6 Dec), already used by the 9-11 Dec sweeps and the search lane plan of 11 Dec; …",
-   "2026-12-12T06:48Z asset-gaps +1: 12 Dec 2026: no Search Console read newer than Make's 9 Dec (already matched). Fresh search-autocomplete probes (10 stems): 'hospice in assisted living' 10 sug…",
-   "2026-12-12T06:11Z draft-review +0: 12 Dec: drafts e2f99c0 vs main f03f0c4: the only guide on drafts not on main (parent-limited-english-interpreter-illinois) has a packet (ops/reviews/parent-lim…"
+   "2026-12-12T06:48Z asset-gaps +1: 12 Dec 2026: no Search Console read newer than Make's 9 Dec (already matched). Fresh search-autocomplete probes (10 stems): 'hospice in assisted living' 10 sug…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
