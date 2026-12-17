@@ -656,27 +656,6 @@
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
   },
   {
-   "id": "ACQ-1144",
-   "task": "Build 'Who to call in Morton Grove and Niles Township when an older parent needs help' (and Wilmette next) on the pattern of the Skokie page (PR #346), after #346 is merged or closed. Name only public and nonprofit services, each from its own page re-read that day: the Village's Family and Senior Services (social worker, Ride Share for residents 65+, the Health Equipment Lending Closet), the Niles Township Food Pantry and Senior Legal Help Desk, NSSC services for Niles Township residents. Leave out the Morton Grove library's homebound delivery: the library declined a listing on 9 Dec. The page links to the guide's existing pages, not to communities.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:town-page-morton-grove-niles",
-   "evidence": "ACQ-1143 pool check of 16 Dec 2026 (ops/research/2026-12-16-own-line-pool-check.md): seven services that families are sent to, each with its own page, are not named on main's build-guides.py. Morton Grove and Wilmette are towns of the operator's Facebook venues (state.json venues).",
-   "expected_tour_acquisition_value": "A local page for a town next to Evanston that has none: local-intent visitors who reach the guide's tour path from a 'who do I call' search.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "priority": 3,
-   "not_before_utc": null,
-   "status": "ready",
-   "executor": "worker (research and preparation only)",
-   "done_when": "the page is built on drafts with every service line from its own page, check-guides and citations pass, an independent reader has verified it, and the Skokie pattern is followed",
-   "score": 3.0,
-   "found_utc": "2026-12-16T12:17Z",
-   "note": "17 Dec 2026 19:1xZ: its condition holds: PR #346 (Skokie who-to-call) merged 17 Dec 15:30Z (gh api). Made ready by cse_014eaiSdevy2YC743MpYgVNr. Today's new-guide count before it: 2 (PR #381; drafts eaf412e)."
-  },
-  {
    "id": "ACQ-1207",
    "task": "DEMAND topic: 'I'm burned out caring for my parent at home: what help exists near Evanston, and is it time for more care?' Queue one DEMAND.md entry (Open, when it has room) with official sources: Illinois Department on Aging caregiver program and Senior HelpLine, AgeOptions family caregiver program, Alzheimer's Association 24/7 Helpline, CJE caregiver resources, North Shore Senior Center.",
    "workstream": "demand",
@@ -759,21 +738,6 @@
    "found_utc": "2026-12-17T00:57Z",
    "not_before_utc": "2026-12-18T14:00Z",
    "note": "17 Dec 2026: topic qualifies, but DEMAND.md ## Open already lists three topics (read on drafts 17 Dec), so no entry is written now; reopens after the daily drafts routine of 18 Dec may have moved one to Done."
-  },
-  {
-   "id": "ACQ-1301",
-   "task": "Review morton-grove-who-to-call under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:morton-grove-who-to-call",
-   "priority": 1,
-   "evidence": "build commit 7f6f167 on branch claude/morton-grove-who-to-call (ACQ-1144, 17 Dec 2026)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/morton-grove-who-to-call.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-17T19:16Z"
   }
  ],
  "completed": [
@@ -34079,6 +34043,93 @@
    },
    "done_utc": "2026-12-17T18:37Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1301",
+   "task": "Review morton-grove-who-to-call under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:morton-grove-who-to-call",
+   "priority": 1,
+   "evidence": "build commit 7f6f167 on branch claude/morton-grove-who-to-call (ACQ-1144, 17 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/morton-grove-who-to-call.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-17T19:16Z",
+   "result": "Independent reader (agent in this session) reviewed morton-grove-who-to-call at 7f6f167: 17 quotations checked, 36 claims scope-checked, 1 scope defect (ride-share limits missing from the short answer), 2 corrections required (that and an unsupported Civic Center address). Verdict: publish-ready after corrections. Recommended additions: SLP hotline, Maine Township for west of Harlem, tax paperwork rule.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/morton-grove-who-to-call.md"
+   },
+   "done_utc": "2026-12-17T19:21Z",
+   "minutes": 6
+  },
+  {
+   "id": "ACQ-1302",
+   "task": "Verify the corrections to morton-grove-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:morton-grove-who-to-call:2b33b16",
+   "priority": 1,
+   "evidence": "correction commit 2b33b16 on claude/morton-grove-who-to-call, per ops/reviews/morton-grove-who-to-call.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T19:21Z",
+   "result": "Second independent reader (agent in this session) checked the four sentences changed by 2b33b16 (ride-share limits in the short answer, Village Hall address, SLP Complaint Hotline, tax paperwork rule): each matches its source sentence with the same scope; quotecheck 16/16 found, 0 unreadable. Corrections verified. Open recommended addition: Maine Township for addresses west of Harlem (needs Maine Township's own page as a source).",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/morton-grove-who-to-call.md"
+   },
+   "done_utc": "2026-12-17T19:23Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1144",
+   "task": "Build 'Who to call in Morton Grove and Niles Township when an older parent needs help' (and Wilmette next) on the pattern of the Skokie page (PR #346), after #346 is merged or closed. Name only public and nonprofit services, each from its own page re-read that day: the Village's Family and Senior Services (social worker, Ride Share for residents 65+, the Health Equipment Lending Closet), the Niles Township Food Pantry and Senior Legal Help Desk, NSSC services for Niles Township residents. Leave out the Morton Grove library's homebound delivery: the library declined a listing on 9 Dec. The page links to the guide's existing pages, not to communities.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:town-page-morton-grove-niles",
+   "evidence": "ACQ-1143 pool check of 16 Dec 2026 (ops/research/2026-12-16-own-line-pool-check.md): seven services that families are sent to, each with its own page, are not named on main's build-guides.py. Morton Grove and Wilmette are towns of the operator's Facebook venues (state.json venues).",
+   "expected_tour_acquisition_value": "A local page for a town next to Evanston that has none: local-intent visitors who reach the guide's tour path from a 'who do I call' search.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 3,
+   "not_before_utc": null,
+   "status": "done",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the page is built on drafts with every service line from its own page, check-guides and citations pass, an independent reader has verified it, and the Skokie pattern is followed",
+   "score": 3.0,
+   "found_utc": "2026-12-16T12:17Z",
+   "note": "17 Dec 2026 19:1xZ: its condition holds: PR #346 (Skokie who-to-call) merged 17 Dec 15:30Z (gh api). Made ready by cse_014eaiSdevy2YC743MpYgVNr. Today's new-guide count before it: 2 (PR #381; drafts eaf412e).",
+   "result": "Built /guides/morton-grove-who-to-call/ on the Skokie pattern as review PR #387 against main (branch claude/morton-grove-who-to-call, head 2b33b16): Village of Morton Grove Family and Senior Services (social worker, lending closet, ride share with its limits, snow and lawn list, AARP tax help), Niles Township (serves Morton Grove east of Harlem; social services, pantry, legal desk), NSSC caregiver respite, Senior HelpLine, APS, IDPH and SLP hotlines, suburban Cook ombudsman. Built as a PR, not on drafts: the drafts gate does not admit mortongroveil.org and tests are never edited on drafts (Skokie #346 took the same route). Tests changed: PRIMARY_HOSTS + mortongroveil.org, NAMED. Checks: test.js 837/837, check-guides 9437/0, simple-first 381/381, quotecheck 16/16, 10 cited pages 200. Reader: publish-ready after corrections; corrections applied and verified by a second reader. Morton Grove library left out (declined a listing 9 Dec).",
+   "verdicts": [
+    "publish-ready after corrections; corrections verified"
+   ],
+   "sources": [
+    "https://mortongroveil.org/family-and-senior-services/",
+    "https://www.nilestownshipgov.com/237/FAQs",
+    "https://www.nssc.org/programs/caregiver-support/",
+    "https://ilaging.illinois.gov/protectionadvocacy/abuse-reporting.html"
+   ],
+   "lesson": "mortongroveil.org and nssc.org refuse plain curl (403) but answer a browser user agent; quotecheck's UA reads them. Next town: Wilmette (task text), and Maine Township for Morton Grove west of Harlem needs its own host decision.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #387"
+   },
+   "done_utc": "2026-12-17T19:23Z"
   }
  ],
  "blocked": [],
@@ -34089,7 +34140,7 @@
   "picked": "no queue task ready; sweep operator-next +0 (NEXT.md Fri block, text corrections); plan partnerships +0, distribution +0; stock verify-our-line empty; lab markets look empty (ops/research/lab-markets-long-distance-2026-12-17.md)",
   "why": "Worked: Fri 18 Dec send order set; 18 outreach texts fixed before send; markets lab look empty; stopped: context-full; resume: next Make check"
  },
- "last_verified_action": "ACQ-1300 done 2026-12-17T18:37Z: Checked the title and description change of PR #386 (commits ed4e831, bad8f92) with two independent reader agents. First check reopened ed4e831: the descriptio…",
+ "last_verified_action": "ACQ-1144 done 2026-12-17T19:23Z: Built /guides/morton-grove-who-to-call/ on the Skokie pattern as review PR #387 against main (branch claude/morton-grove-who-to-call, head 2b33b16): Village of…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35146,19 +35197,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdevy2YC743MpYgVNr",
-   "utc": "2026-12-17T19:19Z",
+   "utc": "2026-12-17T19:23Z",
    "since_utc": "2026-12-17T19:03Z",
    "stock_ready_start": 146,
-   "productive_min": 1,
+   "productive_min": 9,
    "time_s": {
     "planning": 39,
-    "tasks": 228
+    "tasks": 1184
    },
-   "mark_utc": "2026-12-17T19:07:27Z",
-   "current": {
-    "what": "ACQ-1301",
-    "since_utc": "2026-12-17T19:16Z"
-   }
+   "mark_utc": "2026-12-17T19:23:23Z",
+   "deliverables": [
+    "review_packet:ops/reviews/morton-grove-who-to-call.md",
+    "verification:ops/reviews/morton-grove-who-to-call.md",
+    "guide:PR #387"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -43767,9 +43819,10 @@
      375,
      376,
      377,
-     381
+     381,
+     387
     ],
-    "owner_open": 20,
+    "owner_open": 21,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-17T14:19Z",
     "last_plan_result": "17 Dec 14:2xZ: today's new guides already number four (PRs #376, #377 and #381 opened 17 Dec UTC, plus licensed-assisted-living-near-evanston-idph-list built on drafts this session), above the lab's three-a-day cap. A further page idea goes to DEMAND.md, which still has 2 open topics, both owned by…",
