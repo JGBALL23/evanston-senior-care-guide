@@ -34069,10 +34069,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-17T18:39Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Make; GSC payload read 16 Dec)",
-  "picked": "ACQ-1300 done",
-  "why": "Worked: PR #386 bed-hold title fix (reader-verified after one scope correction); stopped: no-worthwhile-work; resume: next sweep or new evidence"
+  "utc": "2026-12-17T19:02Z",
+  "event": "Make controller: Make timer: recovery, waiting work, wake time or pickup (GSC read of 16 Dec attached)",
+  "picked": "no queue task ready; sweep operator-next +0 (NEXT.md Fri block, text corrections); plan partnerships +0, distribution +0; stock verify-our-line empty; lab markets look empty (ops/research/lab-markets-long-distance-2026-12-17.md)",
+  "why": "Worked: Fri 18 Dec send order set; 18 outreach texts fixed before send; markets lab look empty; stopped: context-full; resume: next Make check"
  },
  "last_verified_action": "ACQ-1300 done 2026-12-17T18:37Z: Checked the title and description change of PR #386 (commits ed4e831, bad8f92) with two independent reader agents. First check reopened ed4e831: the descriptio…",
  "last_stop": {
@@ -35130,25 +35130,110 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdANz324LFLzszs3Bi",
-   "utc": "2026-12-17T19:02Z",
-   "since_utc": "2026-12-17T18:56Z",
-   "stock_ready_start": 146,
-   "time_s": {
-    "stock: nothing found": 129,
-    "planning": 115
-   },
-   "mark_utc": "2026-12-17T19:00:04Z",
-   "productive_min": 2,
-   "current": {
-    "what": "plan:distribution",
-    "since_utc": "2026-12-17T19:00Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdANz324LFLzszs3Bi",
+    "start_utc": "2026-12-17T18:56Z",
+    "end_utc": "2026-12-17T19:02Z",
+    "launch": "Make timer: recovery, waiting work, wake time or pickup (GSC read of 16 Dec attached)",
+    "time_by_kind": {
+     "stock: nothing found": 2,
+     "planning": 2,
+     "close": 2
+    },
+    "helper": {
+     "calls": 31,
+     "chars": 172000,
+     "status_calls": 5,
+     "status_chars": 149645,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 4
+    },
+    "refused_by": {
+     "close: LOOK BEFORE YOU SAY THERE IS NOTHING": 1,
+     "project-discover: An empty sprint is the record of": 2,
+     "close: CONTEXT FULL AFTER 6 MINUTES Say in": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 7818
+    },
+    "outcome": "Worked: Fri 18 Dec send order set; 18 outreach texts fixed before send; markets lab look empty; stopped: context-full; resume: next Make check",
+    "done": 0,
+    "changed": 5,
+    "tasks": "no queue task ready; sweep operator-next +0 (NEXT.md Fri block, text corrections); plan partnerships +0, distribution +0; stock verify-our-line empty; lab markets look empty (ops/research/lab-markets-long-distance-2026-12-17.md)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-17T19:33Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 3.6,
+    "budget_used_hours_7d": 25.6,
+    "productive_min": 2,
+    "deliverables": [],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 31,000-character Airtable procedure, the 39 KB first status, the 30 KB NEXT.md section print, the full owner_decisions dump, the routine-fire payload's GSC rows, and the outreach and keep annexes. Checked: operator-next done; partnerships/distribution planned +0 (R14 waits on open PR #384); verify-our-line pool from live pages used up; memory-care local intent already done (ACQ-1269); markets lens: long-distance families' check-on-parent services read on 7 official town pages, all already on live pages or in the pool; build/publish/demand/search/technical/conversion lanes left for the next session's planning pass",
+    "resume_when": "now: plan.due remains for build, publish, demand, search, technical and conversion; also PR #384 merging (reopens R14), replies to the 18 Dec block, ACQ-848 answer",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "markets"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 146,
+     "ready_end": 146,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 7 (first day to fill: 2026-12-22)",
+     "project discovery: lens markets",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdfZQhEgaDe8SG9Rfe",
     "start_utc": "2026-12-17T18:27Z",
@@ -43327,126 +43412,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdzmZnX9XKypJtyiGq",
-    "start_utc": "2026-12-14T15:15Z",
-    "end_utc": "2026-12-14T15:32Z",
-    "launch": "completion of cse_014eaiScuBSKWeK3Fd39p4DB",
-    "time_by_kind": {
-     "lab": 2,
-     "tasks": 15,
-     "close": 0
-    },
-    "helper": {
-     "calls": 76,
-     "chars": 165267,
-     "status_calls": 3,
-     "status_chars": 49476,
-     "refused": 4
-    },
-    "refused_by": {
-     "close: THE LAB IS OPEN a lens is": 1,
-     "project-discover: An empty sprint is the record of": 3
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "outreach",
-      "package"
-     ],
-     "annex_chars": 30152
-    },
-    "outcome": "Worked: package rebuilt without #307 on claude/package-20261214-no307 (21/21 suites), line C rewritten; Senior Caucus question em-1217z01; assumption 17 proposal; stopped: context-full; resume: next session at once",
-    "done": 1,
-    "changed": 5,
-    "tasks": "ACQ-1047 waiting_on_owner (force-push needed), ACQ-1048 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T17:32Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.3,
-    "budget_used_hours_7d": 26.6,
-    "productive_min": 3,
-    "deliverables": [
-     "lab:assumptions built packet:ops/improve/proposals/2026-12-14-email-yield-assumption.md",
-     "lab:channels built task:ACQ-1048",
-     "email_draft:ops/proposals/lakefront-resource-keepers-2026-12-14.md (em-1217z01)"
-    ],
-    "stop_reason": "context-full",
-    "considered": "no meter shown; filled by: the procedure and status (about 60,000 characters), the package rebuild and its suites, three sub-agent reads. Done: lab assumptions (built proposal), lab channels (built ACQ-1048), ACQ-1047 priority-1 recut (tree rebuilt and checked, head move needs a force-push the worker never does; PR comment not allowed), ACQ-1048. Not reached: lab lens partners. Sweeps none due (freshness 17:32Z); plan cooling to 18:18Z; event waits unchanged.",
-    "resume_when": "at once: lab lens partners; the supervising session moving #316 to 9a7168d",
-    "sweep_due_left": [],
-    "sessions_24h": 50,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "channels",
-       "project": null
-      },
-      {
-       "lens": "assumptions",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "partners"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 266,
-     "ready_end": 267,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "task:ACQ-1048",
-      "packet:ops/improve/proposals/2026-12-14-email-yield-assumption.md"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens partners",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-17T18:39Z",
+   "written_utc": "2026-12-17T19:02Z",
    "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-17T19:26Z",
-     "what": "sweep angle operator-next"
-    },
     {
      "utc": "2026-12-17T19:33Z",
      "what": "sweep angle search-console"
@@ -43466,6 +43437,10 @@
     {
      "utc": "2026-12-18T01:00Z",
      "what": "ACQ-1237"
+    },
+    {
+     "utc": "2026-12-18T01:00Z",
+     "what": "project step"
     }
    ]
   },
@@ -43568,7 +43543,7 @@
    "merged_utc": "2026-12-17T15:30Z",
    "supervisor_note": "2026-12-17T15:30Z supervising session: #383 was merged as #385 without #384 (a list naming establishments in five neighbouring towns: the owner's yes is needed, as its own text says) and without #378 (what the State's record says about the four named Evanston establishments, in the title, the first lines and each row: the owner decides). #385 = #383's branch at ff8eefbf plus one ordinary revert of the merge of #378 (d1a41016); main bded404f, tree 6199c8ee = the tree my suites and browser gate ran on. #383 is closed. Both held pull requests stay open and are in excluded until the owner answers line D; do not open their changes as other pull requests."
   },
-  "next_discovery": "Sweeps operator-next 19:26Z and search-console 19:33Z; lens operations 19:46Z; monitor 20:58Z. Verify-our-line pool on live pages exhausted until PR #384 or a new guide reaches main. Waiting on Joseph/supervisor: ACQ-848 (test-post yield), ACQ-1009 (tour-form source tags).",
+  "next_discovery": "Planning is due for build, publish, demand, search, technical and conversion; the Fri 18 Dec send list is ordered in NEXT.md. Waiting: ACQ-848 (posts after 18 Dec) on the supervising session, ACQ-1009 on the package decision, and R14 on PR #384 merging.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
