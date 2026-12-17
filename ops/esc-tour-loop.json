@@ -34038,6 +34038,32 @@
    "lesson": "Open now holds 3 again; ACQ-1207/1236/1237/1257 wait for the 18 Dec drafts run.",
    "done_utc": "2026-12-17T15:10Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1300",
+   "task": "Verify the title and description changed by commit ed4e831 on claude/bed-hold-title-1217 (PR #386) in illinois-nursing-home-bed-hold-hospitalization",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-bed-hold-hospitalization:ed4e831",
+   "priority": 1,
+   "evidence": "PR #386, commit ed4e831 (17 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T18:34Z",
+   "result": "Checked the title and description change of PR #386 (commits ed4e831, bad8f92) with two independent reader agents. First check reopened ed4e831: the description stated the bed-hold notice rule for every nursing home and every transfer; CMS App. PP 483.15(d) limits it to Medicare/Medicaid-certified homes, with a 24-hour allowance in emergencies. Fixed in bad8f92 (the description now lists topics and states no rule). Second check: Corrections verified, 47/47 quotations FOUND. test.js 837/837, check-guides.js 9360/0, mobile nav pass.",
+   "verdicts": [
+    "ed4e831 reopened",
+    "bad8f92 Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #386; ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md"
+   },
+   "done_utc": "2026-12-17T18:37Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -34048,7 +34074,7 @@
   "picked": "none",
   "why": "Worked: planned partnerships and search, explored quality (508 source links, none broken), search and channels; stock screened in 2 classes, 0 items; nothing passed the gate. stopped: no-worthwhile-work; resume: sweeps from 19:26Z"
  },
- "last_verified_action": "ACQ-1206 done 2026-12-17T15:10Z: 17 Dec 2026: DEMAND.md ## Open on drafts had 2 topics; added the third: parent needs help at home but refuses it (offering help without a power struggle, small…",
+ "last_verified_action": "ACQ-1300 done 2026-12-17T18:37Z: Checked the title and description change of PR #386 (commits ed4e831, bad8f92) with two independent reader agents. First check reopened ed4e831: the descriptio…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35105,9 +35131,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdfZQhEgaDe8SG9Rfe",
-   "utc": "2026-12-17T18:27Z",
+   "utc": "2026-12-17T18:38Z",
    "since_utc": "2026-12-17T18:27Z",
-   "stock_ready_start": 146
+   "stock_ready_start": 146,
+   "time_s": {
+    "planning": 68,
+    "tasks": 584,
+    "lab": 15
+   },
+   "mark_utc": "2026-12-17T18:38:07Z",
+   "productive_min": 4,
+   "deliverables": [
+    "verification:PR #386; ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md",
+    "lab:assets built pr:386"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -43801,9 +43838,10 @@
      374,
      378,
      380,
-     382
+     382,
+     386
     ],
-    "owner_open": 12,
+    "owner_open": 13,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-17T18:00Z",
     "last_plan_result": "17 Dec 17:5x-18:0xZ: same Search Console read as the 15:04Z pass (16 Dec, 16 Nov-13 Dec); re-checked the uncovered-looking queries (assisted living ombudsman, BAP license plate discount): covered by live pages; does-medicare-pay-for-senior-care title work is in the open package. Nothing new passes.",
@@ -43859,8 +43897,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-17T15:04Z",
-    "last_plan_result": "17 Dec: read channel_yield and distribution map items (D1 active, D13 ready for operator, D2/D8/D11/D14/D15/F284a on watch with no reopening event dated, others drop/owner). Operator stock already 187 ready vs target 150 (by_day 50 for 17, 18, 21 Dec), so new post texts would sit unused; the constr…"
+    "last_planned_utc": "2026-12-17T18:28Z",
+    "last_plan_result": "17 Dec 18:4xZ: read channel_yield, distribution map items (D1 active, D13 ready, D2/D8/D11/D14/D15 watch with no reopening event dated) and growth.json posts: post_text ready for every Chicago day 18 Dec-12 Jan and 6 banked for the 2 Jan post-holiday peak (D13); PJ03 yield question waits on the sup…",
+    "last_plan_run": "cse_014eaiSdfZQhEgaDe8SG9Rfe"
    },
    {
     "id": "partnerships",
@@ -44249,6 +44288,7 @@
    }
   ],
   "log": [
+   "2026-12-17T18:28Z distribution +0: 17 Dec 18:4xZ: read channel_yield, distribution map items (D1 active, D13 ready, D2/D8/D11/D14/D15 watch with no reopening event dated) and growth.json posts: …",
    "2026-12-17T18:00Z search +0: 17 Dec 17:5x-18:0xZ: same Search Console read as the 15:04Z pass (16 Dec, 16 Nov-13 Dec); re-checked the uncovered-looking queries (assisted living ombudsman, BAP li…",
    "2026-12-17T18:00Z partnerships +0: 17 Dec 17:5x-18:0xZ: ACT items D-weak-ties, D-medicare-home-health, D-stephen-ministry already carried; R14 (town senior pages) waits on PR #384 being live (open, ch…",
    "2026-12-17T17:25Z technical +0: 17 Dec 17:3xZ crawl of live site (main bded404, after package #385): sitemap 200 with 120 URLs, all 200, no redirects, no noindex, canonicals match; 196 intern…",
@@ -44287,8 +44327,7 @@
    "2026-12-13T04:07Z publish +0: 13 Dec: drafts vs main build-guides.py: two drafts-only slugs (illinois-medicaid-prepaid-funeral, senior-living-no-family-nearby-illinois), both with Correctio…",
    "2026-12-13T04:07Z build +0: 13 Dec: the 40 Search Console queries with most impressions (Make read 9 Dec) all map to live pages (Medicare and assisted living, nursing home costs, VA careg…",
    "2026-12-12T11:48Z demand +0: Planned on the same evidence as sweep demand-questions in this session (which added ACQ-892); no further candidate passed: trial stay = respite variant, other …",
-   "2026-12-12T06:49Z build +0: 12 Dec: build lane evidence read in this session's asset-gaps sweep; its one survivor was added there as ACQ-881 (not counted twice).",
-   "2026-12-12T06:47Z conversion +0: 12 Dec: cloud.json scoreboard.daily last 20 rows: 4 assessment starts, 4 tour-form views, 0 tour requests; no step near 30 genuine visitors, so no measured con…"
+   "2026-12-12T06:49Z build +0: 12 Dec: build lane evidence read in this session's asset-gaps sweep; its one survivor was added there as ACQ-881 (not counted twice)."
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -64918,13 +64957,11 @@
      "marker": null
     },
     "assets": {
-     "last_utc": "2026-12-10T20:30Z",
-     "run": "cse_014eaiSdmBWKYt7NbDMfW3hp",
+     "last_utc": "2026-12-17T18:38Z",
+     "run": "cse_014eaiSdfZQhEgaDe8SG9Rfe",
      "project": null,
-     "result": "Lens assets (beyond cadence; lens evidence not re-read). Looked outside today with two sub-agent passes (web search and page reads, 14 Dec 2026). (1) Top-10 pages with no clicks: all seven are PJ30's (Search Console read of 9 Dec); nothing outside it. (2) The five live printables answer 200 with no X-Robots-Tag and carry document titles, but none is in sitemap.xml; 'assisted living tour checklist printable' and 'senior living tour checklist pdf' are held by national PDFs (caring.com, aplaceformom, ahcancal, mn.gov, Sonida): a sitemap PR would chase national readers, so not built. (3) Local ro…",
-     "marker": null,
-     "looked_utc": "2026-12-14T21:28Z",
-     "clock_set": "16 Dec 2026, supervising session: due 2026-12-17T20:30Z (last real look 2026-12-14T21:28Z)"
+     "result": "Lens assets, 17 Dec 2026 (question 2: pages inside Google's top 10 with no clicks because of title or description). SOURCES READ TODAY: the routine-fire payload's Search Console pages and queries (Make read 16 Dec, 16 Nov-13 Dec); main's build-guides.py and git log for each candidate's title history; PJ30's page list (ops/research/pj30-pages-4-7-readiness-2026-12-14.md, planner/projects PJ30); web search 'nursing home bed hold policy illinois hospital' (hfs.illinois.gov provider notices, medicaidplanningassistance.org 'Nursing Homes and Their Bed-Hold Policies', ilga.gov 89 IAC 140, justicein…",
+     "marker": null
     },
     "benchmarks": {
      "last_utc": "2026-11-28T18:19Z",
@@ -65031,6 +65068,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-17T18:38Z",
+     "run": "cse_014eaiSdfZQhEgaDe8SG9Rfe",
+     "lens": "assets",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:386"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens assets, 17 Dec 2026 (question 2: pages inside Google's top 10 with no clicks because of title or description). SOURCES READ TODAY: the routine-fire payload's Search Console pages and queries (Make read 16 Dec, 16 Nov-13 Dec); main's build-guides.py and git log for each candidate's title history; PJ30's page list (ops/research/pj30-pages-4-7-readiness-2026-12-14.md, planner/projects PJ30); web search 'nursing home bed hold policy illinois hospital' (hfs.illinois.gov provider notices, medicaidplanningassistance.org 'Nursing Homes and Their Bed-Hold Policies', ilga.gov 89 IAC 140, justiceinaging.org); open pull requests. CANDIDATES: (1) illinois-nursing-home-bed-hold-hospitalization: position 6.6, 27 impressions, 0 clicks; query 'bed hold policy for nursing homes' at 3.0; its title never said 'bed hold' (unchanged since publish 29 Nov); not in PJ30 -> BUILT. (2) illinois-parent-unsafe-driving-family-report: position 5.9, 49 impressions, 0 clicks; the title already names the topic in the searcher's words; the page changed 16 Dec (85c6ba5) -> measure first. (3) incontinence-supplies-medicare-medicaid-illinois: 8.7, 26 impressions, 0 clicks; title already the query's question -> no fault to fix. (4) how-long-to-move, fast-appeal, pets, belongings: under 15 impressions each -> too few to read. (5) does-medicare-pay-for-senior-care: 1,631 impressions at 37.9, not top 10; national intent; handled by the search lane's passes of 15:04Z and 18:00Z. BUILT: PR #386 (title 'Nursing Home Bed-Hold in Illinois: Your Parent Goes to the Hospital'; description lists topics, no rule), reader agent reopened the first description for scope (CMS 483.15(d): certified homes; 24 hours in emergencies), fixed, second check Corrections verified. Measure: Search Console read on or after 14 Jan 2027 against 0 clicks from 27 impressions. Verdict: one small evidence-backed title fix built; national-intent page, so expected value is a few clicks a month, not tours; no other top-10 page shows a title fault outside PJ30."
+    },
     {
      "utc": "2026-12-17T17:16Z",
      "run": "cse_014eaiScuRZYPDZrmaSgH1G9",
@@ -65762,17 +65812,6 @@
      "beyond_cadence": true,
      "minutes": 10,
      "result": "Sprint, lens markets, 14 Dec 2026 (the 13:51 sprint today took families with a parent already in a community). Two groups weighed against today's traffic and the records. (1) Older parents who still care for an adult child with an intellectual or developmental disability, whose own move to senior living raises what happens to the child: explored 4 Dec in F824 (Center for Independent Futures, Evanston: no aging or senior-care category on its resource list), with nothing new since. (2) Families facing Parkinson's: in Netlify's 24 h log today the Parkinson's assisted-living-or-nursing-home guide drew 18 requests plus 10 referrals from inside the site, rising. But the organisations that meet these families are already worked: growth.json holds APDA Illinois (em-1214b shipped), the Northwestern movement disorders center's care-partner group (em-1216s01), Rock Steady Boxing in Evanston (em-1217p11) and two Parkinson's physical-therapy practices (em-1215p01, em-1216t02). Nothing new to put in their hands this week: empty, said plainly. Read: the em-1214b, em-1215p01, em-1216s01, em-1216t02 and em-1217p11 tags with Parkinson's-guide visits at their +7-day reads."
-    },
-    {
-     "utc": "2026-12-14T16:06Z",
-     "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
-     "lens": "local-seo",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 10,
-     "result": "Sprint, lens local-seo, 14 Dec 2026. Search Console evidence is unchanged since 9 Dec and was not re-read. Today's one local-search improvement was already made (13:42 sprint, camera guide). Looked outside today (sub-agent web search, top 8 results, non-directory pages opened) at four town queries no earlier sprint had read: 'assisted living Skokie IL' and 'assisted living Wilmette IL' show only directories (seniorliving.org, seniorly.com, aplaceformom.com), so zero independent, local, sourced results; 'senior services Skokie who to call' shows Evanston's page first and no Skokie village page; 'how to choose assisted living North Shore Chicago' shows a community operator's blog and one consumer-ratings guide (FOIA route for IDPH records, nothing local). Weak first pages, but nothing built: the three new guides a day are used (PRs #308, #317, #318); DEMAND.md accepts only Search Console impressions or a family's public question, not a results page; and the Skokie who-to-call sheet waits on the source-host decision (ACQ-914). The finding was added to ACQ-914's note as evidence for that decision."
     }
    ],
    "lenses": [
@@ -65910,9 +65949,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
-    "empty_minutes": 2,
-    "last_utc": "2026-12-17T17:16Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-17T18:38Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
