@@ -138,7 +138,12 @@ IDLE_WAKE_FLOOR = 120
 #     only a run of sprints that built nothing rests the lab;
 #   - the limit of a day is planner/budget_hours_per_day (16) and nothing else. The subscription's own limit
 #     is watched by Make (scenario ESCG Usage Limit Watch), which writes to the owner at once.
-HELPER_VERSION = "4.12.3 (14 Dec 2026)"
+HELPER_VERSION = "4.12.4 (17 Dec 2026)"
+# v4.12.4: STATUS CHARACTERS ARE COUNTED WHERE THEY ARE READ (worker's proposal of 16 Dec 2026, lens operations). The digest
+# script (ops/tools/status_digest.py) runs status with ESCG_STATUS_TO_FILE=1, keeps the full JSON in a file and prints about
+# 1,200 characters. Such a call now adds STATUS_DIGEST_CHARS to status_chars and to chars, and its full length to
+# status_file_chars (status_file_calls counts them). A printed status counts as before. UNDO: remove the branch in side_count().
+STATUS_DIGEST_CHARS = 1200
 # v4.11.1: THE RESERVE HAS ROOM. On 12 Dec 23:57Z the first session after the day's pause did the monitoring pass
 # and closed with usage-reserve while the helper showed 100 minutes of room (55 above the margin): it judged the
 # first ready task longer than the room and, reading the window rule before the window was in force, left the
@@ -289,7 +294,13 @@ def side_count(text, obj=None):
         s["chars"] = int(s.get("chars") or 0) + len(text)
         if CTX.get("cmd") == "status":
             s["status_calls"] = int(s.get("status_calls") or 0) + 1
-            s["status_chars"] = int(s.get("status_chars") or 0) + len(text)
+            if os.environ.get("ESCG_STATUS_TO_FILE") == "1":
+                s["status_file_calls"] = int(s.get("status_file_calls") or 0) + 1
+                s["status_file_chars"] = int(s.get("status_file_chars") or 0) + len(text)
+                s["status_chars"] = int(s.get("status_chars") or 0) + STATUS_DIGEST_CHARS
+                s["chars"] = max(0, int(s.get("chars") or 0) - len(text)) + STATUS_DIGEST_CHARS
+            else:
+                s["status_chars"] = int(s.get("status_chars") or 0) + len(text)
         if isinstance(obj, dict) and (obj.get("refused") or obj.get("rejected") or obj.get("error")):
             s["refused"] = int(s.get("refused") or 0) + 1
             rb_ = s.setdefault("refused_by", {})
@@ -1804,7 +1815,11 @@ def efficiency_view(d, now, days, a, target):
                                                     if kinds.get("stock") else None)},
         "context": {"helper_calls": hp.get("calls"), "helper_chars": hp.get("chars"), "status_calls": hp.get("status_calls"),
                     "status_chars": hp.get("status_chars"),
-                    "status_chars_per_call": int(hp["status_chars"] / hp["status_calls"]) if hp.get("status_calls") else None},
+                    "status_chars_per_call": int(hp["status_chars"] / hp["status_calls"]) if hp.get("status_calls") else None,
+                    "status_calls_by_digest": hp.get("status_file_calls") or 0,
+                    "status_chars_kept_in_files": hp.get("status_file_chars") or 0,
+                    "read_it": "status_chars is what sessions READ since helper 4.12.4 (17 Dec 2026): a digest call counts "
+                               "1,200; before that day every call counted its full output"},
         "rework": {"helper_refusals_and_errors": hp.get("refused"), "items_put_on_hold_by_the_supervisor": holds},
     }
     procs, ann, ann_chars, text_chars = Counter(), Counter(), 0, 0
@@ -3352,6 +3367,8 @@ def main():
                                  "helper": {"calls": int(sd_.get("calls") or 0), "chars": int(sd_.get("chars") or 0),
                                             "status_calls": int(sd_.get("status_calls") or 0),
                                             "status_chars": int(sd_.get("status_chars") or 0),
+                                            "status_file_calls": int(sd_.get("status_file_calls") or 0),
+                                            "status_file_chars": int(sd_.get("status_file_chars") or 0),
                                             "refused": int(sd_.get("refused") or 0)},
                                  "refused_by": dict(sd_.get("refused_by") or {}) if isinstance(sd_.get("refused_by"), dict) else {},
                                  "procedure": {"core": str(sd_.get("core") or "4"),
