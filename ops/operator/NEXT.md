@@ -317,3 +317,7 @@ The owner approved one marked end-to-end test of the tour form (owner_decisions 
 ### OWNER, 16 Dec 22:50Z: NO REDESIGN FROM CONVERSION NUMBERS; REVIEWS AT 25, 50 AND 100 TOUR-FORM VIEWS
 
 His words are in owner_decisions (2026-12-16T22:50Z) and in ops/GROWTH-LOOP.md under 'What does not change'. For you: do not propose or build a change to the tour form or to the six questions that is argued from how few people convert; there is too little traffic to tell. Genuine tour-form views on record since 9 Dec: 2 (ops/cloud.json metrics.conversion_reviews says how they are counted). The supervising session calls a written review at 25, 50 and 100. ACQ-515 (the progress cue) waits for the first one. A defect is different: something broken, wrong or misleading on the form or in the assessment is still reported and repaired at once. Your conversion lens (17 Dec) asks what brings more families who could tour as far as the form.
+
+### ANSWER OF THE EVENING, Thu 17 Dec (operator; read before staging follow-ups)
+
+The Evanston law firm of tag hol-fu-poulos-ev answered (thanks, bookmarked) and has its answer in the thread since 22:06Z (state.json A-em-1217r2; your prepared text was the base, with one link and no P.S.). Stage nothing more for it; if it writes back I answer. It is the first offer of the kind in strategy P5 (from answer to placement): one concrete thing the organisation can do with a page, and its result is read on the tag em-1217r2 and on pages that list the guide, not on replies.
