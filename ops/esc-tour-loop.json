@@ -35307,19 +35307,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSccnCrW2ZjCUDnndFF",
-   "utc": "2026-12-17T21:57Z",
+   "utc": "2026-12-17T21:58Z",
    "since_utc": "2026-12-17T21:41Z",
    "stock_ready_start": 146,
    "time_s": {
     "planning": 99,
-    "tasks": 908
+    "tasks": 908,
+    "lab": 11
    },
-   "mark_utc": "2026-12-17T21:57:47Z",
+   "mark_utc": "2026-12-17T21:57:58Z",
    "productive_min": 7,
    "deliverables": [
     "verification:ops/reviews/live/illinois-fide-snp-explained.md",
     "verification:ops/reviews/live/illinois-fide-snp-explained.md",
-    "pr:#388"
+    "pr:#388",
+    "lab:search-demand built pr:388, task:ACQ-1304"
    ]
   },
   "monitor": {
@@ -65115,10 +65117,10 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-17T20:48Z",
-     "run": "cse_014eaiSavxY6ifUeVrEf2Bfh",
+     "last_utc": "2026-12-17T21:57Z",
+     "run": "cse_014eaiSccnCrW2ZjCUDnndFF",
      "project": null,
-     "result": "Own question (taken instead of the offered competitors lens, which was looked at four times on 12-14 Dec): is the 16 Dec Make Search Console read complete enough to plan the search and demand lanes from? Read this session: the routine-fire payload of this session (read 2026-12-16T19:11Z, period 2026-11-16..2026-12-13), ops/research/gsc-2026-12-16-make.md, ops/research/gsc-2026-12-05.md, cloud.json scoreboard.search_console_queries/pages. Finding: the 170 query rows run in alphabetical order after the one clicked query and stop at \"nursing home abuse hotline illinois\"; no query begins o-z, whi…",
+     "result": "17 Dec 2026, lens search-demand, own question (the offered competitors lens had four empty sprints on 12-14 Dec): the FIDE-SNP guide grew from 68 impressions (2 Dec read) to 283 (16 Dec read, 16 Nov-13 Dec), 0 clicks, position 20.6, and no project covers it. Sources read today: the live page; results lists for 'fide snp', 'fide dsnp', 'illinois dsnp', 'medicare fide'; hfs.illinois.gov fullyintegdesnpii.html, howtoenrollinafidesnp and the Medicaid Managed Care Program Map dated January 1, 2027 (PDF); enrollhfs.illinois.gov home, /en/healthchoice-illinois-ltss and /en/news; cms.gov D-SNP page; …",
      "marker": "2026-12-16T19:11Z"
     },
     "local-intent": {
@@ -65252,6 +65254,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-17T21:57Z",
+     "run": "cse_014eaiSccnCrW2ZjCUDnndFF",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:388",
+      "task:ACQ-1304"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "17 Dec 2026, lens search-demand, own question (the offered competitors lens had four empty sprints on 12-14 Dec): the FIDE-SNP guide grew from 68 impressions (2 Dec read) to 283 (16 Dec read, 16 Nov-13 Dec), 0 clicks, position 20.6, and no project covers it. Sources read today: the live page; results lists for 'fide snp', 'fide dsnp', 'illinois dsnp', 'medicare fide'; hfs.illinois.gov fullyintegdesnpii.html, howtoenrollinafidesnp and the Medicaid Managed Care Program Map dated January 1, 2027 (PDF); enrollhfs.illinois.gov home, /en/healthchoice-illinois-ltss and /en/news; cms.gov D-SNP page; macpac.gov 2027 D-SNP rules. Findings: 'fide snp'/'fide dsnp' results are chess and genetics (the growth is mostly ambiguous national searches, no ranking play); but the 2027 map lists a renamed program, MDSP (the MLTSS plans for dual eligibles), with Aetna, Humana, Molina and Meridian only, and the enrollment site's news says CountyCare and Blue Cross Blue Shield leave MDSP after 31 Dec 2026 and their members must choose a new plan by 31 Dec 2026. CountyCare is the Cook County plan, so Evanston families with a parent in a nursing home, supportive living or a waiver are affected, and no live guide said it. Candidates: (1) retitle toward 'Illinois D-SNP': rejected, HFS and plan sites hold it, gain is non-local clicks; (2) the MDSP name, 2027 plan list and 31 Dec deadline on the guide: BUILT, review PR #388 (two independent reader rounds, Corrections verified); (3) the same deadline on illinois-medicaid-long-term-care: not built, that page speaks of HealthChoice only for renewal; (4) a referral route to plan care coordinators: F916 watch stands. Verdict: one time-sensitive accuracy fix built; the search-ranking question itself is a drop."
+    },
     {
      "utc": "2026-12-17T20:48Z",
      "run": "cse_014eaiSavxY6ifUeVrEf2Bfh",
@@ -65988,20 +66004,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "14 Dec 2026, experiments lens, built from what the lab knows (no new test's read date had come: X02 24 Dec, X04 about 16 Dec, X08 28 Dec, PJ08 em-1214x01-x03 at +48 h on 16-17 Dec). Read today outside the repository: Netlify's 24-hour log with query strings. Numbers that moved: operator email tags now bring a large share of guide visits (em-1208p24 11 to the living-alone guide, em-1214b 5 and 4 to home-care and levels of care, em-1210s31 4 to SHIP, em-1211K02 5 to home-modifications, em-1210r25 4 to belongings), the who-to-call PDF via em-1214x01 7, and 6 /?tour=form with 5 tour-form-view beacons (for the monitoring pass). Lesson: the pages the operator's links land on are where a named next step pays first, whatever their search traffic. Built: commit 032f400 on claude/answer-next-visited-1215 adds the line to levels of care (273->112 words), SHIP (257->117) and Parkinson's (271->197), the three this session's first sprint had left out; suites pass, simple_first_check 381/381. ACQ-1051 now opens one PR for ten guides on 15 Dec, and its evidence says which visits were email-tagged. Weighed and not built: a next version of the who-to-call PDF (its +48 h read first), a second cost post (fb-nsh-1210 lesson), a tour-form follow-up (monitoring owns it)."
-    },
-    {
-     "utc": "2026-12-14T17:30Z",
-     "run": "cse_014eaiSd4DAPhr1cgXkNihWE",
-     "lens": "retrospective",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ05",
-      "task:ACQ-1051"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "14 Dec 2026, retrospective lens (beyond cadence: built from what the lab already knows, no re-read of the record). What has worked in the record: lines that put a named step in front of readers who are already on a page (PJ05: 25 guides given the answer-next line in today's package #321). What has not: channels that need a reply first (PJ02 failed; most email projects waiting on replies). So the sprint widened the PJ05 test to the guides families actually visited today. Looked at today's evidence outside the repository: Netlify's 24-hour browser log on the live site. Candidates: (1) answer-next line on the seven visited guides without one: BUILT; (2) the same on Parkinson's/SHIP/levels-of-care: rejected, their first step already sits about 270 words down; (3) link the live camera guide from the complaint and resident-rights guides (PJ29): held by the 28-day rule, dated 28 Dec and 10 Jan; (4) the 404s for /pricing, /video, /models etc. in the log: scanner noise, not families; (5) a printable for the most-visited VA caregiver guide: no partner asking for it now, left in the idea bank. Built: branch claude/answer-next-visited-1215 (362bd9b), all suites pass; PR opens 15 Dec via ACQ-1051 (the day's six fix PRs were used)."
     }
    ],
    "lenses": [
@@ -66141,7 +66143,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-17T20:48Z",
+    "last_utc": "2026-12-17T21:57Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
