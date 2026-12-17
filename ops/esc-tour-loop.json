@@ -840,21 +840,6 @@
    "note": "17 Dec 2026: topic qualifies, but DEMAND.md ## Open already lists three topics (read on drafts 17 Dec), so no entry is written now; reopens after the daily drafts routine of 18 Dec may have moved one to Done."
   },
   {
-   "id": "ACQ-1268",
-   "task": "Review parent-serious-mental-illness-care-illinois under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:parent-serious-mental-illness-care-illinois",
-   "priority": 1,
-   "evidence": "build commit on claude/guide-serious-mental-illness-care-illinois (ACQ-1201)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/parent-serious-mental-illness-care-illinois.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-17T12:42Z"
-  },
-  {
    "id": "ACQ-1269",
    "task": "Live-page improvement (review PR against main) to licensed-assisted-living-evanston-idph-list for Evanston memory-care queries: rewrite its title, description and first-screen answer so they name memory care in the state's own terms (whether each listed establishment's IDPH record shows an Alzheimer's Special Care Program, re-read from the IDPH lookup that day), and add one sentence pointing to illinois-memory-care-assisted-living and pay-for-memory-care-illinois. Facts only, alphabetical as now, no ranking or recommendation; keep the page's existing disclosure exactly as the disclosure policy requires (it names Highlands at Westminster Place); no change to how Westminster Place is presented. Record before-numbers from the 16 Dec Search Console read.",
    "workstream": "search",
@@ -871,7 +856,23 @@
    "score": 3.0,
    "status": "ready",
    "priority": 2,
-   "found_utc": "2026-12-17T12:43Z"
+   "found_utc": "2026-12-17T12:43Z",
+   "note": "17 Dec 2026 (cse_014eaiSdSHx3sWUe2zRDcw1N): queued at the end of a session; the IDPH Facility Lookup (llcs.dph.illinois.gov, a script-driven app) must be re-read with a real browser (Playwright) that day before the answer names which records show an Alzheimer's Special Care Program. Fits the 17 Dec live-page allowance (2 used: #379, #380)."
+  },
+  {
+   "id": "ACQ-1270",
+   "task": "Verify the corrections to parent-serious-mental-illness-care-illinois (commit e5b6fe2 on claude/guide-serious-mental-illness-care-illinois)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-serious-mental-illness-care-illinois:e5b6fe2",
+   "priority": 1,
+   "evidence": "commit e5b6fe2 (ACQ-1201, per the review packet)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-17T12:45Z"
   }
  ],
  "completed": [
@@ -33308,6 +33309,27 @@
     "ref": "#380"
    },
    "done_utc": "2026-12-17T12:38Z"
+  },
+  {
+   "id": "ACQ-1268",
+   "task": "Review parent-serious-mental-illness-care-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-serious-mental-illness-care-illinois",
+   "priority": 1,
+   "evidence": "build commit on claude/guide-serious-mental-illness-care-illinois (ACQ-1201)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-serious-mental-illness-care-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-17T12:42Z",
+   "result": "Packet at ops/reviews/parent-serious-mental-illness-care-illinois.md by an independent reader agent (fresh context): Quotations checked 17, claims scope-checked 32, scope defects 0, corrections required 2 (Short answer: who performs the nursing-home screen; unsourced adults), 5 recommended additions. Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/parent-serious-mental-illness-care-illinois.md"
+   },
+   "done_utc": "2026-12-17T12:45Z"
   }
  ],
  "blocked": [],
@@ -33318,7 +33340,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside 6-22 Chicago window); resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1149 done 2026-12-17T12:38Z: Review PR #380 against main (claude/va-stipend-locality-table, 42cb733 + 94088dd): one paragraph on va-caregiver-support-program: VA's PCAFC stipend page (upda…",
+ "last_verified_action": "ACQ-1268 done 2026-12-17T12:45Z: Packet at ops/reviews/parent-serious-mental-illness-care-illinois.md by an independent reader agent (fresh context): Quotations checked 17, claims scope-checke…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -34357,15 +34379,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdSHx3sWUe2zRDcw1N",
-   "utc": "2026-12-17T12:43Z",
+   "utc": "2026-12-17T12:46Z",
    "since_utc": "2026-12-17T12:11Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 1634,
+    "tasks": 1737,
     "planning": 274,
     "projects": 62
    },
-   "mark_utc": "2026-12-17T12:43:50Z",
+   "mark_utc": "2026-12-17T12:45:33Z",
    "productive_min": 14,
    "deliverables": [
     "verdict:illinois-medicaid-look-back-period",
@@ -34373,8 +34395,13 @@
     "pr:#379",
     "verification:ops/reviews/live/va-caregiver-support-program.md",
     "pr:#380",
-    "project:PJ06 search"
-   ]
+    "project:PJ06 search",
+    "review_packet:ops/reviews/parent-serious-mental-illness-care-illinois.md"
+   ],
+   "current": {
+    "what": "ACQ-1270",
+    "since_utc": "2026-12-17T12:45Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
