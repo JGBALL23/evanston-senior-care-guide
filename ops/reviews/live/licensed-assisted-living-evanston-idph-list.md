@@ -76,3 +76,32 @@ Note for the owner (not a correction): the active Trulee Evanston record's licen
 Quotations checked: 1. Claims scope-checked: 6. Scope defects: 0. Corrections required: 0.
 Verdict: publish-ready
 Reader: agent in cse_014eaiSbEBdSLwMaLHKhbv9o
+
+## Reader review of commit f4daf35 (2026-12-17)
+
+Commit f4daf35 on claude/licensed-list-memory-care. Reviewed 2026-12-17 by an independent reader in a clean clone at /tmp/reader-licensed-assisted-living-evanston-idph-list. No repository file was changed. The commit adds one sentence, in build-guides.py and in the built page, under "How to read each record yourself", between the Facility Lookup paragraph and the prices paragraph. The rest of the page is unchanged.
+
+Added sentence: "Before you visit any of them, the twelve questions to ask on a tour cover what the state's record does not." The link goes to /#tour.
+
+Quotecheck: 1 quotation on the page (unchanged body), 1 FOUND, 0 NEAR MATCH, 0 NOT FOUND. It read all 4 cited pages, with 0 unreadable. The added sentence has no quotation and no figure from an outside source. I checked the link target on origin/main myself. _dist/index.html has `<section ... id="tour">` with the heading "Twelve questions to ask on a tour" and twelve list items. I also fetched the IDPH Alzheimer's plan PDF myself for the recommended addition below.
+
+| # | Guide's claim | Guide's scope | Source's scope (heading) | Result |
+|---|---|---|---|---|
+| 1 | "twelve questions to ask on a tour" (the figure twelve) | The home page's tour list | Home page on origin/main, section id="tour", heading "Twelve questions to ask on a tour". It has exactly twelve questions; a separate block, "Six more that families suggested", is not counted. | same |
+| 2 | The questions "cover what the state's record does not" | The four Evanston ALSH records on this page: the fields listed (licensee, license expiry, units, Alzheimer's Special Care Program, latest survey) and the survey reports | The twelve cover the base rate and what is billed on top, care-level assessment and price changes, overnight staffing ratio, staff turnover, what happens when needs exceed care, private funds running out, medication management, the director's tenure, the last state survey, a 2am fall, notice of rate increases, and an unannounced mealtime visit. Only one, "What was your last state survey, and may I see it?", is about something on the record, and the home page adds "You can also look it up yourself." The others are about things the page itself says the record lacks ("Prices are not on the state's record"), or about fields the record does not have. The sentence says the questions go beyond the record. It does not say they are complete. | same |
+| 3 | Instruction "Before you visit any of them" | All four establishments, Highlands at Westminster Place included | The home page's tour section is general, for any community. Its link for Westminster Place is labelled "Visiting Westminster Place in Evanston, where I work?", so the employment is disclosed where the reader lands. | same |
+| 4 | Link /#tour | n/a | The anchor exists on origin/main (_dist/index.html, id="tour") | same |
+| 5 | Quotation (unchanged body): "This is a state licensure program with no federal oversight, as the residents in both assisted living and memory care areas are private pay through an establishment contract." | The Illinois ALSH licensing program | IDPH Alzheimer's plan, "Assisted Living Facilities" (the Division of Assisted Living's ALSH establishments, Illinois) | same; FOUND word for word |
+
+Required corrections: none.
+
+## Recommended additions
+
+1. Three of the four establishments show an Alzheimer's Special Care Program, and this page is titled for memory care. The twelve home-page questions include none about a dementia program. The guide that is already linked, memory care in Illinois assisted living (/guides/illinois-memory-care-assisted-living/), has a section "Questions to ask on a memory care tour" on origin/main, which includes "May we see the description of your dementia program that you disclosed to the state?". After the new sentence, add one like this: "If your parent needs memory care, the three with an Alzheimer's Special Care Program can also be asked the questions in <a href="/guides/illinois-memory-care-assisted-living/">memory care in Illinois assisted living</a>, including for the description of their dementia program that Illinois requires them to disclose to the state."
+   Source sentence and scope (IDPH, State of Illinois Alzheimer's Disease Plan 2026–2029, heading "Quality Care Measures"; Illinois, licensed residential care settings that provide specialized dementia care, which covers the three establishments with the program and not Highlands at Westminster Place): "Illinois has an Alzheimer's Disease and Related Dementias Special Care Disclosure Act that requires licensed residential care settings that provide specialized care to individuals with dementia to disclose information about their program to the state agency responsible for licensing of that setting, as outlined in the act."
+
+Reader: agent in cse_014eaiSbEBdSLwMaLHKhbv9o
+
+Quotations checked: 1. Claims scope-checked: 5. Scope defects: 0. Corrections required: 0.
+Verdict: publish-ready
+Reader: agent in cse_014eaiSbEBdSLwMaLHKhbv9o

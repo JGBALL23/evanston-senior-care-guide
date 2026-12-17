@@ -799,38 +799,37 @@
    "note": "17 Dec 2026: topic qualifies, but DEMAND.md ## Open already lists three topics (read on drafts 17 Dec), so no entry is written now; reopens after the daily drafts routine of 18 Dec may have moved one to Done."
   },
   {
-   "id": "ACQ-1280",
-   "task": "Build on drafts the DEMAND topic 'Which assisted living and memory care places in Skokie, Wilmette and the towns next to Evanston hold an Illinois license' as a factual state-list page in the form of licensed-assisted-living-evanston-idph-list: open each IDPH Facility Lookup record (Assisted Living/Shared Housing Establishment) with a Wilmette, Lincolnwood, Morton Grove, Glenview or Niles address with the headless browser (the method of 17 Dec in ops/research/idph-evanston-al-2026-12.md), record the same fields for each (licensee, license expiry and status, units, Alzheimer's Special Care Program, latest annual survey), state that the lookup lists no establishment with a Skokie address, alphabetical, no ranking, no prices, no person's name; then quotation checker and an independent reader",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:licensed-al-near-evanston-towns",
-   "evidence": "DEMAND.md ## Open on drafts (07f3938), topic added by the ESCG worker 14 Dec 2026 and open for more than 30 hours (competitor-gap finding: directory pages own Skokie and Wilmette assisted living searches, 14 Dec). ops/research/idph-al-north-shore-list-2026-12.csv (IDPH list read 5 Dec): Wilmette 1, Lincolnwood 2, Morton Grove 2, Glenview 3, Niles 1, Skokie 0 rows, none opened. 17 Dec 2026: the lookup was read from a worker session by headless browser for the first time (ACQ-1269), so the records can be opened without the supervising session. Search presence 17 Dec: directories own 'licensed assisted living evanston illinois' and no result gives the state's record.",
-   "expected_tour_acquisition_value": "Families near Evanston comparing licensed places in the next towns get one official-source list that links the tour checklist and the Evanston list (Q1-2 local intent); a page directories cannot offer, suited to an outside listing",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "page on drafts built by build-guides.py with the five checks passing, quotecheck all FOUND, the topic moved to DEMAND.md ## Done in the build commit, the records read noted in ops/research, and a review task (key review:<slug>) queued for an independent reader",
-   "score": 3.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-17T13:28Z"
-  },
-  {
-   "id": "ACQ-1281",
-   "task": "Verify the sentence commit f4daf35 changed in licensed-assisted-living-evanston-idph-list (PR #378)",
+   "id": "ACQ-1282",
+   "task": "Apply the recommended addition from the reader review of f4daf35 to licensed-assisted-living-evanston-idph-list (PR #378): one sentence pointing families looking at an establishment with an Alzheimer's Special Care Program to the memory-care guide's tour questions; one commit on #378 after today's package cut (or a new review PR if #378 is merged), then one reader check",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
-   "key": "verify-live:licensed-assisted-living-evanston-idph-list:f4daf35",
+   "key": "improve:licensed-list-memory-care-tour-questions",
+   "priority": 2,
+   "evidence": "ops/reviews/live/licensed-assisted-living-evanston-idph-list.md, reader review 2026-12-17 of f4daf35; IDPH Alzheimer's plan 2026-2029, 'Quality Care Measures'",
+   "expected_tour_acquisition_value": "Memory-care searchers on the licensed list get the dementia-specific tour questions before a visit",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit with the sentence, suites passing, one reader check with Corrections verified",
+   "status": "ready",
+   "found_utc": "2026-12-17T13:53Z"
+  },
+  {
+   "id": "ACQ-1283",
+   "task": "Review licensed-assisted-living-near-evanston-idph-list under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:licensed-assisted-living-near-evanston-idph-list",
    "priority": 1,
-   "evidence": "PR #378, commit f4daf35 on claude/licensed-list-memory-care",
+   "evidence": "drafts eaf412e (build commit, ACQ-1280)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
+   "done_when": "packet at ops/reviews/licensed-assisted-living-near-evanston-idph-list.md with its counts and verdict",
    "status": "ready",
-   "found_utc": "2026-12-17T13:51Z"
+   "found_utc": "2026-12-17T13:54Z"
   }
  ],
  "completed": [
@@ -33594,6 +33593,53 @@
     "ref": "ops/reviews/live/licensed-assisted-living-evanston-idph-list.md"
    },
    "done_utc": "2026-12-17T13:49Z"
+  },
+  {
+   "id": "ACQ-1281",
+   "task": "Verify the sentence commit f4daf35 changed in licensed-assisted-living-evanston-idph-list (PR #378)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:licensed-assisted-living-evanston-idph-list:f4daf35",
+   "priority": 1,
+   "evidence": "PR #378, commit f4daf35 on claude/licensed-list-memory-care",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T13:51Z",
+   "result": "Independent reader (agent with a fresh context, this session) reviewed commit f4daf35 on PR #378. The new sentence ('Before you visit any of them, the twelve questions to ask on a tour cover what the state's record does not.') is correct. Main's #tour section has exactly twelve questions, eleven of them on things the record lacks. The /#tour anchor exists. Quotecheck 1/1 FOUND. Quotations checked: 1. Claims scope-checked: 5. Scope defects: 0. Corrections required: 0. Verdict: publish-ready. Recommended addition: point families looking at the three establishments with an Alzheimer's Special Care Program to the memory-care guide's own tour questions (IDPH Alzheimer's plan, 'Quality Care Measures': the Special Care Disclosure Act). Queued as ACQ-1282.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/licensed-assisted-living-evanston-idph-list.md"
+   },
+   "done_utc": "2026-12-17T13:53Z"
+  },
+  {
+   "id": "ACQ-1280",
+   "task": "Build on drafts the DEMAND topic 'Which assisted living and memory care places in Skokie, Wilmette and the towns next to Evanston hold an Illinois license' as a factual state-list page in the form of licensed-assisted-living-evanston-idph-list: open each IDPH Facility Lookup record (Assisted Living/Shared Housing Establishment) with a Wilmette, Lincolnwood, Morton Grove, Glenview or Niles address with the headless browser (the method of 17 Dec in ops/research/idph-evanston-al-2026-12.md), record the same fields for each (licensee, license expiry and status, units, Alzheimer's Special Care Program, latest annual survey), state that the lookup lists no establishment with a Skokie address, alphabetical, no ranking, no prices, no person's name; then quotation checker and an independent reader",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:licensed-al-near-evanston-towns",
+   "evidence": "DEMAND.md ## Open on drafts (07f3938), topic added by the ESCG worker 14 Dec 2026 and open for more than 30 hours (competitor-gap finding: directory pages own Skokie and Wilmette assisted living searches, 14 Dec). ops/research/idph-al-north-shore-list-2026-12.csv (IDPH list read 5 Dec): Wilmette 1, Lincolnwood 2, Morton Grove 2, Glenview 3, Niles 1, Skokie 0 rows, none opened. 17 Dec 2026: the lookup was read from a worker session by headless browser for the first time (ACQ-1269), so the records can be opened without the supervising session. Search presence 17 Dec: directories own 'licensed assisted living evanston illinois' and no result gives the state's record.",
+   "expected_tour_acquisition_value": "Families near Evanston comparing licensed places in the next towns get one official-source list that links the tour checklist and the Evanston list (Q1-2 local intent); a page directories cannot offer, suited to an outside listing",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "page on drafts built by build-guides.py with the five checks passing, quotecheck all FOUND, the topic moved to DEMAND.md ## Done in the build commit, the records read noted in ops/research, and a review task (key review:<slug>) queued for an independent reader",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-17T13:28Z",
+   "result": "Built on drafts eaf412e: licensed-assisted-living-near-evanston-idph-list, 'Licensed Assisted Living Near Evanston: Glenview to Wilmette'. It lists the nine Assisted Living/Shared Housing Establishments IDPH's lookup shows in Glenview (3), Lincolnwood (2), Morton Grove (2), Niles (1) and Wilmette (1), and states there are none in Skokie, Kenilworth or Winnetka. Each row has the same fields as the Evanston list (licensee, license expiry, units, Alzheimer's Special Care Program; 7 Yes, 2 No). Rows are alphabetical; there are no prices, no ranking and no person's name. It links the Evanston list, the memory-care guide (with its tour questions), /#tour, inspection records, complaints, cost and SLP. IDPH was read by headless browser (653 rows; 12 opened). Five checks: build 82 URLs; test.js 669/669; check-guides 4890/0; citations all 233 resolve; mobile-nav exit 0; quotecheck 1/1. The DEMAND topic moved to Done. Publishing stays Joseph's (the topic line says so). Review: ACQ-1283.",
+   "deliverable": {
+    "type": "resource",
+    "ref": "drafts eaf412e"
+   },
+   "done_utc": "2026-12-17T13:54Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -33604,7 +33650,7 @@
   "picked": "ACQ-1070 done, ACQ-1069 done, ACQ-1149 done, ACQ-1201 done, ACQ-1266..1268 done, ACQ-1270..1273 done, ACQ-1144 waiting_on_data (#346 open), ACQ-1269 ready",
   "why": "Worked: 3 review PRs (#379 complaint guide P.A. 104-0778, #380 VA stipend locality, #381 new serious-mental-illness guide), all reader-verified; look-back verdict holds; site-health clean; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1279 done 2026-12-17T13:49Z: Independent reader (agent with a fresh context, this session) reviewed commit 729a1c4 on PR #378. It re-read the IDPH lookup itself by headless browser: 653 ro…",
+ "last_verified_action": "ACQ-1280 done 2026-12-17T13:54Z: Built on drafts eaf412e: licensed-assisted-living-near-evanston-idph-list, 'Licensed Assisted Living Near Evanston: Glenview to Wilmette'. It lists the nine As…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -34659,16 +34705,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbEBdSLwMaLHKhbv9o",
-   "utc": "2026-12-17T13:51Z",
+   "utc": "2026-12-17T13:54Z",
    "since_utc": "2026-12-17T12:55Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 3028,
+    "tasks": 3208,
     "projects": 29,
     "planning": 79,
-    "discovery": 105
+    "discovery": 105,
+    "lab": 155
    },
-   "mark_utc": "2026-12-17T13:49:01Z",
+   "mark_utc": "2026-12-17T13:54:36Z",
    "deliverables": [
     "pr:382",
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
@@ -34678,12 +34725,15 @@
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
     "pr:378 (729a1c4)",
     "project:PJ06 search",
-    "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md"
+    "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
+    "lab:conversion built pr:378, task:ACQ-1281, step:PJ06",
+    "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
+    "resource:drafts eaf412e"
    ],
-   "productive_min": 9,
+   "productive_min": 13,
    "current": {
-    "what": "ACQ-1281",
-    "since_utc": "2026-12-17T13:51Z"
+    "what": "ACQ-1283",
+    "since_utc": "2026-12-17T13:54Z"
    }
   },
   "monitor": {
@@ -64485,13 +64535,11 @@
      "marker": null
     },
     "conversion": {
-     "last_utc": "2026-12-14T13:30Z",
-     "run": "cse_014eaiSeaQdybRCpmpGcL1p4",
+     "last_utc": "2026-12-17T13:51Z",
+     "run": "cse_014eaiSbEBdSLwMaLHKhbv9o",
      "project": null,
-     "result": "Empty sprint, said plainly (lens conversion, 14 Dec evening). Source that could double: the downsizing consultant who said today she will share our pages with families (em-1211f05; landing /guides/parent-belongings-moving-assisted-living-evanston/). Walked it today on an iPhone 13 profile (Playwright, live site, 200): first screen has the header '6 questions' button, H1, byline and /sourcing/ link, then the short answer; 2,011 words, 17.4 screens; tour-path links at 2.3 screens (quote checklist), 2.7 ('Which care fits? 6 questions'), 13.1 and 16.3 (assessment); 'Tour questions' in the menu. A…",
-     "marker": null,
-     "looked_utc": "2026-12-14T22:43Z",
-     "clock_set": "16 Dec 2026, supervising session: due 2026-12-17T13:30Z (last real look 2026-12-14T22:43Z)"
+     "result": "Lens conversion, 17 Dec 2026. Source that could double: Evanston memory-care and dementia searches (Search Console read of 16 Dec: eight queries naming Evanston, 80 impressions, positions 60-90, 0 clicks). PR #378 points them at the licensed list (title and description; today's commit 729a1c4 adds the first-screen answer naming the three Alzheimer's Special Care Programs, reader-verified publish-ready). Sources opened today: the live licensed list (evanstonseniorcareguide.com/guides/licensed-assisted-living-evanston-idph-list/, 200), walked on an iPhone 13 profile with beacons blocked (no vis…",
+     "marker": null
     },
     "competitors": {
      "last_utc": "2026-12-12T18:00Z",
@@ -64572,6 +64620,21 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-17T13:51Z",
+     "run": "cse_014eaiSbEBdSLwMaLHKhbv9o",
+     "lens": "conversion",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:378",
+      "task:ACQ-1281",
+      "step:PJ06"
+     ],
+     "beyond_cadence": false,
+     "minutes": 0,
+     "result": "Lens conversion, 17 Dec 2026. Source that could double: Evanston memory-care and dementia searches (Search Console read of 16 Dec: eight queries naming Evanston, 80 impressions, positions 60-90, 0 clicks). PR #378 points them at the licensed list (title and description; today's commit 729a1c4 adds the first-screen answer naming the three Alzheimer's Special Care Programs, reader-verified publish-ready). Sources opened today: the live licensed list (evanstonseniorcareguide.com/guides/licensed-assisted-living-evanston-idph-list/, 200), walked on an iPhone 13 profile with beacons blocked (no visit counted); IDPH Facility Lookup (re-read by headless browser); research-index results for 'memory care evanston il' and 'dementia care evanston il' (directories, the City's Dementia Friendly pages at 3 and 7, nothing answers from the state record). Walk: 1,117 words, 11.4 screens. The header carries 'Tour questions' and '6 questions' on screen one; in the body the first named step is 'Which care fits? 6 questions' at 4.7 screens, /assisted-living-evanston/ at 9.6, the assessment at 10.1. A visitor who has just read a list of licensed places usually means to visit one, but the body never names the twelve tour questions. CLEAR FAULT (a next step with no name in the body): fixed now as commit f4daf35 on PR #378, one sentence in 'How to read each record yourself': 'Before you visit any of them, the twelve questions to ask on a tour (/#tour) cover what the state's record does not.' Suites 837/837, 8979/0, Simple First 381/381; reader check ACQ-1281 (agent, this session). No change to the tour form, consent, privacy or Westminster Place wording. The ask itself is not judged: 2 genuine tour-form views to date against the review threshold of 25 (owner rule of 16 Dec). No new project: the fix lives inside PJ06's open step. To measure: tour-path steps (checklist opens, /#tour arrivals) from this page after #378 is live, read at the weekly attribution read."
+    },
     {
      "utc": "2026-12-16T19:46Z",
      "run": "cse_014eaiSfFQuzFQiMASjyrWEE",
@@ -65302,17 +65365,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Sprint, lens conversion, 14 Dec 2026. Source that doubles: the holiday-visit landing (Netlify 24 h today: first among guide URLs, 91 requests bare plus hol-lf-1213 Facebook visits; about 95 sends and follow-ups for 14-23 Dec land on it). Walked it today on an iPhone 13 profile: the header '6 questions' is on the first screen and the in-article g-holiday step is about 1.7 screens down. But the page names no route to the live holiday-week touring guide (Home for a Week: Touring Assisted Living Near Evanston); only the family-meeting and moving-from-another-state guides link to it. A family home for a few days who saw changes has no named step towards seeing communities before they leave. Built: review PR #320 (branch claude/holiday-visit-tour-week-link, 0e8bba0 from main). It adds one sentence in 'Where this fits', is not a related-guides change (that list was changed 13 Dec), adds no new fact, and passes every suite: test.js 821, check-guides 8214, simple_first 381, all tools tests; citations show the same 3 dead links as main. Read 28 Dec: referrals from the holiday-visit guide to the holiday-week guide, and the tour-path steps after them. Stop rule: under 3 by 15 Jan 2027, remove it. The ask itself: 13 tour-form loads in today's 24 h log include tests; as in assumption 3, judge the ask only at 10 genuine form views."
-    },
-    {
-     "utc": "2026-12-14T15:46Z",
-     "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
-     "lens": "partners",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": false,
-     "minutes": 10,
-     "result": "Sprint, lens partners, 14 Dec 2026, empty, said plainly. Records first: every warm answerer in state.json (29 replies from a person) was checked against growth.json; each one not refused already has its next step queued or shipped (PJ14 q-items, PJ31 a-items, em-1208r7, em-1209r3), so the answerer half of the lens question has nothing new. Outside look today (sub-agent, pages opened): organisations that see the moment a home stops working for an older adult (home repair, home modification, fall prevention, home-safety evaluation) in the ten North Shore towns. Found: Rebuilding Together North Suburban Chicago, CJE SeniorLife, Northwestern Medicine fall prevention, Northfield Township; pool-check: all four already in the stock file (shipped em-1211q09; ready em-1216s01 and em-1215s01; duplicate em-1207w). North West Housing Partnership Senior Handyman is outside the area: pool-add rejected. Evanston's senior-services page answered 403; Evanston's minor-repair program and Skokie's home-repair grant came only as search snippets, not read. Nothing built: no new organisation and no new next step passed. Better question for the lens if the next sprint is empty too: which pages that answer engines already cite for Evanston senior-care questions do not yet list the guide (PJ13 panel), rather than more organisation classes. Also checked after the first look: the live Evanston who-to-call sheet already names the City's Handyman program (when available), so the minor-repair snippet adds nothing. Second candidate weighed: independent pharmacies (they keep a customer who moves into assisted living only if the community accepts an outside pharmacy; the medication guide asks 'from which pharmacy?'). Rejected as a repeat: growth.json already holds six independent-pharmacy items (em-1208p23 shipped; em-1215x01-x03, em-1216x01, em-1217x01 ready) and the stock record of 13-14 Dec calls that pool empty. Rejected also: stairlift and medical-alert sellers (their business runs against a move). Third look, idea bank 14 (borrow from other fields; sub-agent opened school, university, dental and venue pages): booking ahead, two or three visits in the first days and a what-to-bring list are already on the live holiday-week tour guide (changed 13 Dec, so not changed again within 28 days); siblings are PJ21's. Proposal for a better lens question filed: ops/improve/proposals/2026-12-14-lab-partners-saturated.md."
     }
    ],
    "lenses": [
@@ -65452,7 +65504,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-16T19:46Z",
+    "last_utc": "2026-12-17T13:51Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
