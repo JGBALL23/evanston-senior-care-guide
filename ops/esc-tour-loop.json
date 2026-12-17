@@ -34043,10 +34043,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-17T17:25Z",
-  "event": "Make controller: completion of cse_014eaiScuRZYPDZrmaSgH1G9",
+  "utc": "2026-12-17T18:02Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup||gsc read 2026-12-16T19:11Z (16 Nov-13 Dec)",
   "picked": "none",
-  "why": "Worked: technical lane planned, live crawl clean (+0); stopped: no-worthwhile-work; resume: backlog discovery due 18:08Z"
+  "why": "Worked: planned partnerships and search, explored quality (508 source links, none broken), search and channels; stock screened in 2 classes, 0 items; nothing passed the gate. stopped: no-worthwhile-work; resume: sweeps from 19:26Z"
  },
  "last_verified_action": "ACQ-1206 done 2026-12-17T15:10Z: 17 Dec 2026: DEMAND.md ## Open on drafts had 2 topics; added the third: parent needs help at home but refuses it (offering help without a power struggle, small…",
  "last_stop": {
@@ -35104,22 +35104,126 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScp6MBvKWBw2nfuHAF",
-   "utc": "2026-12-17T18:02Z",
-   "since_utc": "2026-12-17T17:56Z",
-   "stock_ready_start": 146,
-   "productive_min": 1,
-   "time_s": {
-    "discovery: nothing found": 270,
-    "planning": 0,
-    "stock: nothing found": 74
-   },
-   "mark_utc": "2026-12-17T18:01:44Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScp6MBvKWBw2nfuHAF",
+    "start_utc": "2026-12-17T17:56Z",
+    "end_utc": "2026-12-17T18:02Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup||gsc read 2026-12-16T19:11Z (16 Nov-13 Dec)",
+    "time_by_kind": {
+     "discovery: nothing found": 4,
+     "planning": 0,
+     "stock: nothing found": 1,
+     "close": 1
+    },
+    "helper": {
+     "calls": 39,
+     "chars": 133671,
+     "status_calls": 3,
+     "status_chars": 85883,
+     "status_file_calls": 1,
+     "status_file_chars": 8944,
+     "refused": 1
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 7 the": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 15347
+    },
+    "outcome": "Worked: planned partnerships and search, explored quality (508 source links, none broken), search and channels; stock screened in 2 classes, 0 items; nothing passed the gate. stopped: no-worthwhile-work; resume: sweeps from 19:26Z",
+    "done": 0,
+    "changed": 5,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-17T19:26Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 3.3,
+    "budget_used_hours_7d": 25.9,
+    "productive_min": 1,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "plan partnerships +0 (R14 waits on PR #384, open; verify-our-line pool on live pages exhausted; congregation reframe fails gate: no listing line exists yet); plan search +0 (same GSC read as 15:04Z pass; uncovered-looking queries covered); explore quality external links +0; explore search GSC queries +0; explore channels verify-our-line pool +0; stock: elected office 0 (15 domains read), language-community 0 (12 Dec record; 8 domains pool-checked but not read, left for a later screen); stock short 7 for 22 Dec left unpadded; ACQ-848 and ACQ-1009 still wait on Joseph/supervisor; Airtable Control row carries the note 'PROCEDURE LENGTH IS 31285, VERIFIED CORE HAS 28860: TELL THE SUPERVISING SE…",
+    "resume_when": "sweep operator-next at 19:26Z, search-console at 19:33Z, project discovery 19:46Z, or PR #384 merged",
+    "sweep_due_left": [],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "channels",
+      "quality",
+      "search"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-17T18:02Z",
+      "run": "cse_014eaiScp6MBvKWBw2nfuHAF",
+      "explorations": 3,
+      "avenue_classes": [
+       "channels",
+       "quality",
+       "search"
+      ],
+      "tasks_added": 0,
+      "skipped": null,
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "assets"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 146,
+     "ready_end": 146,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 1,
+     "empty_minutes": 2,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 7 (first day to fill: 2026-12-22)",
+     "project discovery: lens assets",
+     "planning: build, publish, demand, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSc4xXHYqiFDuYH3yj3",
     "start_utc": "2026-12-17T17:23Z",
@@ -43302,126 +43406,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeTPx4zBSazubGTBSJ",
-    "start_utc": "2026-12-14T14:40Z",
-    "end_utc": "2026-12-14T15:04Z",
-    "launch": "completion of cse_014eaiSeKs1pDNpJ9EUXNXFT",
-    "time_by_kind": {
-     "planning": 1,
-     "projects": 3,
-     "tasks": 19,
-     "lab": 0,
-     "close": 2
-    },
-    "helper": {
-     "calls": 48,
-     "chars": 108437,
-     "status_calls": 4,
-     "status_chars": 54892,
-     "refused": 7
-    },
-    "refused_by": {
-     "start (annex not read)": 2,
-     "project-discover: An empty sprint is the record of": 3,
-     "close: HANDOVER is the close of a session": 1,
-     "close: THE LAB IS OPEN a lens is": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "outreach",
-      "review"
-     ],
-     "annex_chars": 27685
-    },
-    "outcome": "Worked: review PR #319 (Public Act 104-0674: supportive-living residents covered by APS from 1 Jan, verified by 3 reader passes); PJ08 step; sweeps empty. stopped: context-full; resume: next session at once",
-    "done": 1,
-    "changed": 6,
-    "tasks": "ACQ-1041 done (verify-live, PR #319); ACQ-1042 waiting_on_data until 15 Dec 12:00Z",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T17:32Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.9,
-    "budget_used_hours_7d": 28.3,
-    "productive_min": 12,
-    "deliverables": [
-     "project:PJ08 measure",
-     "verification:PR #319 (e0b6588); ops/reviews/live/illinois-care-facility-complaint.md",
-     "lab:calendar built pr:319, task:ACQ-1041"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the procedure core and three annexes (keep, build, review, outreach), three full independent-reader briefs (about 6,000 characters each) and six sub-agent reports; no meter shown. Checked: sweeps draft-review +0 and publish-ready +0 (only drafts-only page in PR #298); event waits ACQ-890/914/1009/1013/1019 unchanged; PJ08 step (class used up locally; federal offices change hands 2-3 Jan, calendar moment federal-office-turnover-2027); lab calendar BUILT PR #319 and queued ACQ-1042 (same line on the elder-abuse guide, 15 Dec); lab assets: outside look at hospital discharge pages (no case-management route; hospitals use a vendor search tool) not recordable (helper clock 1 minute), t…",
-    "resume_when": "now: a fresh session for the next lab sprint (lens assets or the next due), then 15 Dec 12:00Z for ACQ-1042, PJ29 and PJ30",
-    "sweep_due_left": [],
-    "sessions_24h": 48,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "calendar",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "assets"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 266,
-     "ready_end": 266,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "pr:319",
-      "task:ACQ-1041"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens assets",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-17T17:25Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-17T18:02Z",
+   "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-17T18:08Z",
-     "what": "backlog discovery"
-    },
     {
      "utc": "2026-12-17T19:26Z",
      "what": "sweep angle operator-next"
@@ -43435,12 +43425,16 @@
      "what": "project discovery: lens operations"
     },
     {
-     "utc": "2026-12-17T20:22Z",
-     "what": "operator stock: its rest ends"
+     "utc": "2026-12-17T20:58Z",
+     "what": "monitor"
     },
     {
-     "utc": "2026-12-17T20:30Z",
-     "what": "project discovery: lens assets"
+     "utc": "2026-12-17T23:49Z",
+     "what": "sweep angle channel-yield"
+    },
+    {
+     "utc": "2026-12-18T01:00Z",
+     "what": "ACQ-1237"
     }
    ]
   },
@@ -43810,7 +43804,7 @@
     "owner_open": 12,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-17T18:00Z",
-    "last_plan_result": "17 Dec 18:2xZ: same Search Console read as the 15:04Z pass (16 Dec, 16 Nov-13 Dec); re-checked the uncovered-looking queries (assisted living ombudsman, BAP license plate discount): covered by live pages; does-medicare-pay-for-senior-care title work is in the open package. Nothing new passes.",
+    "last_plan_result": "17 Dec 17:5x-18:0xZ: same Search Console read as the 15:04Z pass (16 Dec, 16 Nov-13 Dec); re-checked the uncovered-looking queries (assisted living ombudsman, BAP license plate discount): covered by live pages; does-medicare-pay-for-senior-care title work is in the open package. Nothing new passes.",
     "last_plan_run": "cse_014eaiScp6MBvKWBw2nfuHAF"
    },
    {
@@ -43881,7 +43875,7 @@
     "owner_open": 10,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-17T18:00Z",
-    "last_plan_result": "17 Dec 18:2xZ: ACT items D-weak-ties, D-medicare-home-health, D-stephen-ministry already carried; R14 (town senior pages) waits on PR #384 being live (open, checked by gh api 18:0xZ); verify-our-line pool on live pages exhausted (explore channels:verify-our-line-pool-live-pages-1217). Candidate con…",
+    "last_plan_result": "17 Dec 17:5x-18:0xZ: ACT items D-weak-ties, D-medicare-home-health, D-stephen-ministry already carried; R14 (town senior pages) waits on PR #384 being live (open, checked by gh api 17 Dec); verify-our-line pool on live pages exhausted (explore channels:verify-our-line-pool-live-pages-1217). Candidate con…",
     "last_plan_run": "cse_014eaiScp6MBvKWBw2nfuHAF"
    }
   ],
@@ -44253,8 +44247,8 @@
    }
   ],
   "log": [
-   "2026-12-17T18:00Z search +0: 17 Dec 18:2xZ: same Search Console read as the 15:04Z pass (16 Dec, 16 Nov-13 Dec); re-checked the uncovered-looking queries (assisted living ombudsman, BAP li…",
-   "2026-12-17T18:00Z partnerships +0: 17 Dec 18:2xZ: ACT items D-weak-ties, D-medicare-home-health, D-stephen-ministry already carried; R14 (town senior pages) waits on PR #384 being live (open, ch…",
+   "2026-12-17T18:00Z search +0: 17 Dec 17:5x-18:0xZ: same Search Console read as the 15:04Z pass (16 Dec, 16 Nov-13 Dec); re-checked the uncovered-looking queries (assisted living ombudsman, BAP li…",
+   "2026-12-17T18:00Z partnerships +0: 17 Dec 17:5x-18:0xZ: ACT items D-weak-ties, D-medicare-home-health, D-stephen-ministry already carried; R14 (town senior pages) waits on PR #384 being live (open, ch…",
    "2026-12-17T17:25Z technical +0: 17 Dec 17:3xZ crawl of live site (main bded404, after package #385): sitemap 200 with 120 URLs, all 200, no redirects, no noindex, canonicals match; 196 intern…",
    "2026-12-17T15:09Z demand +0: 17 Dec 15:1xZ: DEMAND.md ## Open on drafts holds 2 of 3; five gated demand topics already wait for slots (ACQ-1206 made ready for the free one; 1207, 1236, 123…",
    "2026-12-17T15:04Z distribution +0: 17 Dec: read channel_yield and distribution map items (D1 active, D13 ready for operator, D2/D8/D11/D14/D15/F284a on watch with no reopening event dated, other…",
@@ -44581,7 +44575,7 @@
    "exhausted_base_hours": 3,
    "exhausted_max_hours": 6,
    "exhausted_until_utc": "",
-   "empty_streak": 1,
+   "empty_streak": 2,
    "log": [
     {
      "utc": "2026-12-17T18:00Z",
@@ -44591,7 +44585,7 @@
      "lane": null,
      "candidates": 6,
      "added": 0,
-     "result": "17 Dec 18:1xZ: the best-answering frame (verify-our-line, 15 of 35) needs organisations named on live pages and never written to. Extracted every outbound domain on main's guides and matched sha256 prefixes against state.json and growth.json: only alz.org, thehacc.org, wilmettepark.org, brain.northwestern.edu, cookcou…"
+     "result": "17 Dec 17:5x-18:0xZ: the best-answering frame (verify-our-line, 15 of 35) needs organisations named on live pages and never written to. Extracted every outbound domain on main's guides and matched sha256 prefixes against state.json and growth.json: only alz.org, thehacc.org, wilmettepark.org, brain.northwestern.edu, cookcou…"
     },
     {
      "utc": "2026-12-17T18:00Z",
@@ -44601,7 +44595,7 @@
      "lane": null,
      "candidates": 2,
      "added": 0,
-     "result": "17 Dec 18:2xZ: queries of the Search Console read of 16 Dec (16 Nov-13 Dec, routine-fire payload) with no obvious page were checked against main: 'illinois assisted living ombudsman' (19 imp, pos 45.9) is covered by illinois-long-term-care-ombudsman and illinois-care-facility-complaint (title names assisted living); t…"
+     "result": "17 Dec 17:5x-18:0xZ: queries of the Search Console read of 16 Dec (16 Nov-13 Dec, routine-fire payload) with no obvious page were checked against main: 'illinois assisted living ombudsman' (19 imp, pos 45.9) is covered by illinois-long-term-care-ombudsman and illinois-care-facility-complaint (title names assisted living); t…"
     },
     {
      "utc": "2026-12-17T18:00Z",
@@ -44611,7 +44605,7 @@
      "lane": null,
      "candidates": 0,
      "added": 0,
-     "result": "17 Dec 18:2xZ: every outbound link on main's _dist (117 guide pages plus top pages), 508 unique URLs, fetched with curl -L and a browser user agent: 403 answered 200; 103 on ilga.gov and 1 legalaidchicago.org gave no connection from this environment (whole hosts unreachable here, home pages too: not evidence of a brok…"
+     "result": "17 Dec 17:5x-18:0xZ: every outbound link on main's _dist (117 guide pages plus top pages), 508 unique URLs, fetched with curl -L and a browser user agent: 403 answered 200; 103 on ilga.gov and 1 legalaidchicago.org gave no connection from this environment (whole hosts unreachable here, home pages too: not evidence of a brok…"
     },
     {
      "utc": "2026-12-17T15:08Z",
@@ -46147,17 +46141,17 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key explored before is accepted and marked as a repeat (say what is new with --new-evidence); close refuses no-worthwhile-work until this session has recorded one lab sprint or three avenue classes, or --fallback-skipped says why. No rest follows a conclusion (17 Dec 2026, helper v5.0, on the owner's words of that day).",
    "last_conclusion": {
-    "utc": "2026-12-17T15:08Z",
-    "run": "cse_014eaiSc3kqcpzyJZTPZQe2u",
-    "explorations": 4,
+    "utc": "2026-12-17T18:02Z",
+    "run": "cse_014eaiScp6MBvKWBw2nfuHAF",
+    "explorations": 3,
     "avenue_classes": [
-     "needs",
+     "channels",
      "quality",
      "search"
     ],
     "tasks_added": 0,
     "skipped": null,
-    "rest_hours": 3
+    "rest_hours": 0
    },
    "exhausted_base_hours_was": 12,
    "exhausted_max_hours_was": 96,
@@ -66593,7 +66587,7 @@
      "added": 0,
      "empty": true,
      "ready": 146,
-     "note": "17 Dec 18:3xZ: pool-check of 24 ward, legislator and township domains near Evanston; 15 'new' read: 48th ward site inactive, 46th 'coming soon', 50thward.org (office already written via 50thwardchicago.com), 45th redirects off-site, ward40/41stward/repkifowit no connection, repgong-gershowitz/repmo…"
+     "note": "17 Dec 17:5x-18:0xZ: pool-check of 24 ward, legislator and township domains near Evanston; 15 'new' read: 48th ward site inactive, 46th 'coming soon', 50thward.org (office already written via 50thwardchicago.com), 45th redirects off-site, ward40/41stward/repkifowit no connection, repgong-gershowitz/repmo…"
     },
     {
      "utc": "2026-12-17T18:01Z",
@@ -66602,7 +66596,7 @@
      "added": 0,
      "empty": true,
      "ready": 146,
-     "note": "17 Dec 18:4xZ: the 12 Dec PJ25 read of 27 language-community organisations near Evanston left 7 usable, all written (HANA, JASC, CMAA, Indo-American and others); Hanul runs its own home care and adult day (4 Dec record). Asian Human Services, HIAS Chicago, Arab American Family Services and the other new domains were NOT read this session (pool-check only, no verdict recorded): screen them again in a later session. 0 items."
+     "note": "17 Dec 17:5x-18:0xZ: the 12 Dec PJ25 read of 27 language-community organisations near Evanston left 7 usable, all written (HANA, JASC, CMAA, Indo-American and others); Hanul runs its own home care and adult day (4 Dec record). Asian Human Services, HIAS Chicago, Arab American Family Services and the other new domains were NOT read this session (pool-check only, no verdict recorded): screen them again in a later session. 0 items."
     }
    ],
    "rest_max_hours": 3,
@@ -67916,13 +67910,13 @@
      "class": "elected office",
      "used_up_utc": "2026-12-17T18:01Z",
      "tries": 1,
-     "note": "17 Dec 18:3xZ: pool-check of 24 ward, legislator and township domains near Evanston; 15 'new' read: 48th ward site inactive, 46th 'coming soon', 50thward.org (office already written via 50thwardchicago.com), 45th redirects off-site, ward40…"
+     "note": "17 Dec 17:5x-18:0xZ: pool-check of 24 ward, legislator and township domains near Evanston; 15 'new' read: 48th ward site inactive, 46th 'coming soon', 50thward.org (office already written via 50thwardchicago.com), 45th redirects off-site, ward40…"
     },
     "language-community-organisation": {
      "class": "language-community organisation",
      "used_up_utc": "2026-12-17T18:01Z",
      "tries": 1,
-     "note": "17 Dec 18:4xZ: the 12 Dec PJ25 read of 27 language-community organisations near Evanston left 7 usable, all written (HANA, JASC, CMAA, Indo-American and others); remaining candidates (Hanul: own home care and adult day; Asian Human Service…"
+     "note": "17 Dec 17:5x-18:0xZ: the 12 Dec PJ25 read of 27 language-community organisations near Evanston left 7 usable, all written (HANA, JASC, CMAA, Indo-American and others); remaining candidates (Hanul: own home care and adult day; Asian Human Service…"
     }
    },
    "days_ahead_was": 5,
