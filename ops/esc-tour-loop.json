@@ -34609,9 +34609,9 @@
    "time_s": {
     "tasks": 1773,
     "projects": 29,
-    "planning": 22
+    "planning": 36
    },
-   "mark_utc": "2026-12-17T13:25:24Z",
+   "mark_utc": "2026-12-17T13:25:38Z",
    "deliverables": [
     "pr:382",
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
@@ -34622,9 +34622,9 @@
     "pr:378 (729a1c4)",
     "project:PJ06 search"
    ],
-   "productive_min": 8,
+   "productive_min": 9,
    "current": {
-    "what": "plan:partnerships",
+    "what": "angle:search-presence",
     "since_utc": "2026-12-17T13:25Z"
    }
   },
@@ -43822,9 +43822,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-17T01:54Z",
-    "next_check_utc": "2026-12-17T13:54Z",
-    "last_result": "17 Dec: no drafts-only page exists (draft-review, drafts head 07f3938), so none qualifies for a publish batch; worker guides go as review PRs against main, which reach Joseph through the daily package.",
+    "last_checked_utc": "2026-12-17T13:25Z",
+    "next_check_utc": "2026-12-18T01:25Z",
+    "last_result": "17 Dec 13:3xZ: drafts head 07f3938 unchanged; no drafts-only page, so nothing qualifies for a publish batch. Worker guides go as review PRs against main.",
     "last_added": 0
    },
    {
@@ -43837,9 +43837,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-17T01:54Z",
-    "next_check_utc": "2026-12-17T13:54Z",
-    "last_result": "17 Dec: compared slugs in drafts' build-guides.py (head 07f3938) with main's: no guide is on drafts and not on main; nothing to review.",
+    "last_checked_utc": "2026-12-17T13:25Z",
+    "next_check_utc": "2026-12-18T01:25Z",
+    "last_result": "17 Dec 13:3xZ: drafts head 07f3938 (unchanged); guide slugs on drafts compared with main's build-guides.py: no draft-only guide, so nothing to review.",
     "last_added": 0
    },
    {
@@ -44010,6 +44010,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-17T13:25Z publish-ready +0: 17 Dec 13:3xZ: drafts head 07f3938 unchanged; no drafts-only page, so nothing qualifies for a publish batch. Worker guides go as review PRs against main.",
+   "2026-12-17T13:25Z draft-review +0: 17 Dec 13:3xZ: drafts head 07f3938 (unchanged); guide slugs on drafts compared with main's build-guides.py: no draft-only guide, so nothing to review.",
    "2026-12-17T12:42Z site-health +0: Clean, 17 Dec 2026: live sitemap 115 URLs, all HTTP 200 with a phone agent, identical to main 4643afd's sitemap.xml; styles/app/nav/assessment JS, /?tour=form,…",
    "2026-12-17T02:53Z asset-gaps +0: 17 Dec: re-read Make's Search Console read of 16 Dec (the only one since 9 Dec, already worked by the 16 Dec search-demand lens): every query cluster with 10+ …",
    "2026-12-17T02:50Z live-accuracy +1: 17 Dec: main now 4643afd (#362 merged); quotecheck --all: 5 guides flagged. Real: moving-parent-to-illinois-from-another-state and younger-onset-dementia-care-…",
@@ -44067,9 +44069,7 @@
    "2026-12-13T03:57Z draft-review +0: 13 Dec: drafts d7da318 vs main 5f43983: two guides on drafts not on main (illinois-medicaid-prepaid-funeral, senior-living-no-family-nearby-illinois); both hav…",
    "2026-12-13T03:42Z publish-ready +1: 13 Dec: drafts d7da318 vs main 5f43983: two drafts pages not on main. illinois-medicaid-prepaid-funeral is in open batch #279; senior-living-no-family-nearby-i…",
    "2026-12-12T11:48Z demand-questions +1: 12 Dec 2026: coverage grep of main 5f43983 guides for decision-stage gaps (sundowning 0 guides, trial stay 0, second opinion 0, hospice revocation 0), then web…",
-   "2026-12-12T06:53Z live-accuracy +1: 12 Dec 2026: quotecheck --all on main (clone 12 Dec): 84 guides; NOT FOUND only in guides that already hold a live packet and cite ilga.gov or other pages unre…",
-   "2026-12-12T06:49Z search-console +0: 12 Dec 07:2xZ: newest Search Console read is Make's of 9 Dec 19:41Z (period to 6 Dec), already used by the 9-11 Dec sweeps and the search lane plan of 11 Dec; …",
-   "2026-12-12T06:48Z asset-gaps +1: 12 Dec 2026: no Search Console read newer than Make's 9 Dec (already matched). Fresh search-autocomplete probes (10 stems): 'hospice in assisted living' 10 sug…"
+   "2026-12-12T06:53Z live-accuracy +1: 12 Dec 2026: quotecheck --all on main (clone 12 Dec): 84 guides; NOT FOUND only in guides that already hold a live packet and cite ilga.gov or other pages unre…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
