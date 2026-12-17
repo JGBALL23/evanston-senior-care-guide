@@ -33917,7 +33917,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 17 Dec (one merge, 3 minutes): merge #383. It holds 5 new guides (Skokie who-to-call, refusing to bathe, the long-term care ombudsman, heart failure, serious mental illness) and 12 corrections and additions to live guides, among them the 2027 Medicaid spousal and Medicare Savings figures, the 1 Jan 2027 nursing-home incident-report duty, how to check a pending Medicaid application and the Evanston licensed list's memory-care answer. Nothing in it changes how Westminster Place appears, the tour form, consent, privacy or tracking. #345, #346 and #356 have waited since 15-16 Dec. After the merge nothing else is needed: the publish task deploys it and notifies you.",
+  "PACKAGE 17 Dec (one merge, 3 minutes): merge #383. It holds 6 new guides (the state's licensed assisted living list for the towns around Evanston, Skokie who-to-call, refusing to bathe, the long-term care ombudsman, heart failure, serious mental illness) and 12 corrections and additions to live guides, among them the 2027 Medicaid spousal and Medicare Savings figures, the 1 Jan 2027 nursing-home incident-report duty, how to check a pending Medicaid application and the Evanston licensed list's memory-care answer. Nothing in it changes how Westminster Place appears, the tour form, consent, privacy or tracking. #345, #346 and #356 have waited since 15-16 Dec. After the merge nothing else is needed: the publish task deploys it and notifies you.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "C. Tag by arrival channel (a) the two tour-form views and (b) the payment tool's start and finish: the tour-form beacons and the payment tool beacons get the same ?s=<channel> the other tour-path beacons already carry, so each can be read by the post or email that brought the family (the goal's number 2). Yes = the code of C (ACQ-1009: two app.js beacon calls, two test.js tracking lines re-pinned; built and passing 13 Dec) and of #307 (paying-nav.js; left out of today's package because the privacy notice would otherwise be untrue), plus ONE changed sentence in the privacy notice's list ('How visits are counted'), which would then read word for word: “The same one-word note of how you arrived is also attached when you start the questions, open the tour questions, click the tour checklist link, finish the questions, open the tour-inquiry form, submit the form, start or finish the payment navigator, or click through to Westminster Place.” Nothing else in the notice changes; no new data, no cookie, no field or consent change. 1 minute. Tried: every other tour-path step is already tagged; stopped by: what the privacy notice says is yours. Checked 15 Dec (ACQ-1076): with C, every tour-path step carries the note; nothing else needs a change to the notice.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form).",
@@ -34525,7 +34525,7 @@
     "id": "R14",
     "class": "public offices' seniors resource pages near Evanston (village social-service pages, ward and township senior sections, library older-adult directories) that list outside agencies and lack the statewide lines",
     "status": "act",
-    "note": "2026-12-08 (ACQ-757): the six sites unread on 7 Dec re-tried with a Chrome user agent and the CA bundle plus ops/certs: senatorfine.com, senatorram.com, senatorlauramurphy.com, nbparks.org/programs/seniors/ and winnetkacommunityhouse.org reset the connection on curl, and WebFetch got HTTP 503 for nbparks, senatorfine and Winnetka Community House; New Trier Township /senior-services returned 403 (bot protection). Nothing read, so no verdict on content and no contact written. WATCH: reopen when a session with a real browser (the supervising session's Chrome) can read them; refusals not retried. | 2026-12-07 (SC6 / ACQ-733, ACQ-736): source: em-1207q produced a credit and link on a State representative's seniors page within about two hours (ops/state.json outreach.proofs). ACQ-733 read 54 offices: 10 such pages, none complete; 8 emails or form messages prepared (em-1210p01-08, growth.json, class resource-page); statewide page illinois-who-to-call built on drafts (ACQ-734) for offices outside Evanston. Measure: pages listing the guide (1 on 7 Dec). Recheck the six unreachable sites (two Senate offices, Senate 28, New Trier Township, Northbrook Park District, Winnetka Community House) in a later round.",
+    "note": "2026-12-17 (cse_014eaiSbEBdSLwMaLHKhbv9o, explore channels:town-senior-pages-licensed-list-1217): the official senior pages of Glenview (/625/Senior-Services), Lincolnwood (/464), Morton Grove, Niles (/197, /1281), Wilmette (wilmette.gov /341, /175, /176), Niles Township and Northfield Township were read. None links IDPH's Facility Lookup or any licensed assisted living list; Niles links only dph.illinois.gov's home page. Glenview's page says, re-read by curl today, 'Directories of nursing facilities, retirement homes, and a guide to selecting home health care organizations' (offered, not linked). WATCH: reopen when PR #384 (the state's list for the towns around Evanston) is live on main; then one asset-led suggestion per village, Glenview and Morton Grove first (Morton Grove shows a senior-services email and a contact form). | 2026-12-08 (ACQ-757): the six sites unread on 7 Dec re-tried with a Chrome user agent and the CA bundle plus ops/certs: senatorfine.com, senatorram.com, senatorlauramurphy.com, nbparks.org/programs/seniors/ and winnetkacommunityhouse.org reset the connection on curl, and WebFetch got HTTP 503 for nbparks, senatorfine and Winnetka Community House; New Trier Township /senior-services returned 403 (bot protection). Nothing read, so no verdict on content and no contact written. WATCH: reopen when a session with a real browser (the supervising session's Chrome) can read them; refusals not retried. | 2026-12-07 (SC6 / ACQ-733, ACQ-736): source: em-1207q produced a credit and link on a State representative's seniors page within about two hours (ops/state.json outreach.proofs). ACQ-733 read 54 offices: 10 such pages, none complete; 8 emails or form messages prepared (em-1210p01-08, growth.json, class resource-page); statewide page illinois-who-to-call built on drafts (ACQ-734) for offices outside Evanston. Measure: pages listing the guide (1 on 7 Dec). Recheck the six unreachable sites (two Senate offices, Senate 28, New Trier Township, Northbrook Park District, Winnetka Community House) in a later round.",
     "checked_utc": "2026-12-08T06:15Z",
     "source": "ACQ-733"
    }
@@ -34938,7 +34938,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbEBdSLwMaLHKhbv9o",
-   "utc": "2026-12-17T14:23Z",
+   "utc": "2026-12-17T14:28Z",
    "since_utc": "2026-12-17T12:55Z",
    "stock_ready_start": 187,
    "time_s": {
@@ -34947,9 +34947,9 @@
     "planning": 113,
     "discovery": 105,
     "lab": 155,
-    "discovery: nothing found": 0
+    "discovery: nothing found": 119
    },
-   "mark_utc": "2026-12-17T14:23:21Z",
+   "mark_utc": "2026-12-17T14:25:20Z",
    "deliverables": [
     "pr:382",
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
@@ -34975,7 +34975,7 @@
     "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
     "publish_pr:384"
    ],
-   "productive_min": 23
+   "productive_min": 25
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -43334,8 +43334,8 @@
   "package": {
    "pr": 383,
    "branch": "claude/package-20261217",
-   "head": "ff8eefbf",
-   "cut_utc": "2026-12-17T14:16Z",
+   "head": "460c2137",
+   "cut_utc": "2026-12-17T14:28Z",
    "contains": [
     347,
     345,
@@ -43353,7 +43353,8 @@
     378,
     379,
     381,
-    367
+    367,
+    384
    ],
    "batch": 384,
    "accuracy": 347,
@@ -43632,8 +43633,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     383,
-     384
+     383
     ],
     "owner_open": 0,
     "cooldown_until_utc": "",
@@ -44455,6 +44455,16 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-17T14:25Z",
+     "run": "cse_014eaiSbEBdSLwMaLHKhbv9o",
+     "key": "channels-town-senior-pages-licensed-list-1217",
+     "avenue": "channels",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "17 Dec 2026: a sub-agent read, and I re-read by curl where I quote, the official senior and resource pages of Glenview, Lincolnwood, Morton Grove, Niles, Wilmette, Niles Township and Northfield Township. None links the IDPH lookup or a licensed assisted living list. Glenview offers 'Directories of nursing facilities, …"
+    },
     {
      "utc": "2026-12-17T14:09Z",
      "run": "cse_014eaiSbEBdSLwMaLHKhbv9o",
@@ -46010,17 +46020,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 4 Dec 2026: web results for Chandler-Newberger Center older-adult programs. Its listings are family and children's programs; the city's older-adult programs, resources and Aging Well series run at the Levy Senior Center, already a recorded contact. Drop: no separate older-adult audience; reopen only if the center…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T18:22Z",
-     "run": "cse_014eaiSeVafkbjtx1qi9Vfx3",
-     "key": "frontier-f874",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: web results for Ridgeville Park District senior programs; ridgeville.org listed (direct fetch of ridgevillepd.org unreachable from here). It describes year-round youth and adult programming and free community events; no older-adult program page or resource list was found; the only senior-specific clas…",
      "verdict": "drop"
     }
    ],
