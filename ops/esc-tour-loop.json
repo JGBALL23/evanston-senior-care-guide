@@ -34156,10 +34156,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-17T20:16Z",
-  "event": "Make controller: Make timer: recovery, waiting work, wake time or pickup (gsc read 2026-12-16T19:11Z)",
-  "picked": "ACQ-1303 waiting_on_data (until 2026-12-18T12:00Z, daily page limit used)",
-  "why": "Worked: ops lab fixed why sessions start with nothing workable (ACQ-1303 held to 18 Dec, helper proposal) and saved the 16 Dec Search Console rows with a new tool; stopped: no-worthwhile-work; resume: monitor 20:58Z"
+  "utc": "2026-12-17T20:50Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "none worked (queue holds only dated and owner-waiting tasks)",
+  "why": "Worked: monitor (0 tour requests, 2 org replies), law-firm reply text prepared, Make Search Console query rows found cut at 'n' (proposal filed); stopped: no-worthwhile-work; resume: next due work 18 Dec 01:00Z"
  },
  "last_verified_action": "ACQ-1144 done 2026-12-17T19:23Z: Built /guides/morton-grove-who-to-call/ on the Skokie pattern as review PR #387 against main (branch claude/morton-grove-who-to-call, head 2b33b16): Village of…",
  "last_stop": {
@@ -35217,29 +35217,126 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSavxY6ifUeVrEf2Bfh",
-   "utc": "2026-12-17T20:50Z",
-   "since_utc": "2026-12-17T20:41Z",
-   "stock_ready_start": 146,
-   "time_s": {
-    "monitor": 181,
-    "stock: nothing found": 121,
-    "lab": 121,
-    "planning": 76
-   },
-   "mark_utc": "2026-12-17T20:49:19Z",
-   "deliverables": [
-    "lab:search-demand built packet:ops/improve/proposals/2026-12-17-gsc-query-rows-cut-at-n.md"
-   ],
-   "current": {
-    "what": "plan:search",
-    "since_utc": "2026-12-17T20:49Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSavxY6ifUeVrEf2Bfh",
+    "start_utc": "2026-12-17T20:41Z",
+    "end_utc": "2026-12-17T20:50Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "monitor": 3,
+     "stock: nothing found": 2,
+     "lab": 2,
+     "planning": 1,
+     "close": 1
+    },
+    "helper": {
+     "calls": 34,
+     "chars": 39619,
+     "status_calls": 2,
+     "status_chars": 2400,
+     "status_file_calls": 2,
+     "status_file_chars": 50678,
+     "refused": 1
+    },
+    "refused_by": {
+     "start (annex not read)": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "keep",
+      "monitor",
+      "outreach"
+     ],
+     "annex_chars": 25158
+    },
+    "outcome": "Worked: monitor (0 tour requests, 2 org replies), law-firm reply text prepared, Make Search Console query rows found cut at 'n' (proposal filed); stopped: no-worthwhile-work; resume: next due work 18 Dec 01:00Z",
+    "done": 0,
+    "changed": 7,
+    "tasks": "none worked (queue holds only dated and owner-waiting tasks)",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-17T23:49Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 4.3,
+    "budget_used_hours_7d": 24.7,
+    "productive_min": 0,
+    "deliverables": [
+     "lab:search-demand built packet:ops/improve/proposals/2026-12-17-gsc-query-rows-cut-at-n.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "monitor: done (site OK, 7 beacon visits + tagged guide landings, 0 tour steps, 0 tour requests, 2 replies; GSC read of 16 Dec already recorded); PR check: 16 package PRs merged in #385, 12 dirty PRs already under package OUT, #378/#384 wait on line D; stock: language-community 3 unread domains screened, 0 (4th empty class today; classes in used_up); outreach a: law-firm reply text ready for 18 Dec, library said no (closed); lab: own question, Make query rows stop at n -> ops/improve/proposals/2026-12-17-gsc-query-rows-cut-at-n.md; plan: partnerships +0 (all ACT items handed off or waiting), search +0 (same read planned 19:24Z; query evidence incomplete); distribution waits on supervisor yes…",
+    "resume_when": "18 Dec 01:00Z (ACQ-1237 and a project step), or a reply, a merge, or a complete Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-17T20:50Z",
+      "run": "cse_014eaiSavxY6ifUeVrEf2Bfh",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "search-demand",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "competitors"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 146,
+     "ready_end": 146,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "packet:ops/improve/proposals/2026-12-17-gsc-query-rows-cut-at-n.md"
+     ]
+    },
+    "next_work": [
+     "operator stock: short by 7 (first day to fill: 2026-12-22)",
+     "project discovery: lens competitors",
+     "planning: build, publish, demand, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScf2dgJYu4HCzUs43K",
     "start_utc": "2026-12-17T20:11Z",
@@ -43415,120 +43512,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScuRKy5NmnYHVZVkij",
-    "start_utc": "2026-12-14T17:36Z",
-    "end_utc": "2026-12-14T17:51Z",
-    "launch": "completion of cse_014eaiSd4DAPhr1cgXkNihWE",
-    "time_by_kind": {
-     "tasks": 15,
-     "lab": 0,
-     "close": 0
-    },
-    "helper": {
-     "calls": 31,
-     "chars": 60172,
-     "status_calls": 1,
-     "status_chars": 29003,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "review"
-     ],
-     "annex_chars": 24929
-    },
-    "outcome": "Worked: calendar sprint built PR #322 (Illinois Alzheimer's treatment coverage from 1 Jan 2027 + Medicare Part B rule on the dementia-evaluation guide), verified in three reader rounds; stopped: context-full; resume: at once, lens assets",
-    "done": 3,
-    "changed": 5,
-    "tasks": "ACQ-1052 done, ACQ-1053 done, ACQ-1054 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T19:44Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 4.9,
-    "budget_used_hours_7d": 27.8,
-    "productive_min": 10,
-    "deliverables": [
-     "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
-     "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
-     "publish_pr:PR #322",
-     "lab:calendar built pr:322, task:ACQ-1054"
-    ],
-    "stop_reason": "context-full",
-    "considered": "No meter shown. Filled by: the 26k-character first status, annexes keep, build and review (25k), the Act's text and three full reader reports. Checked: event waits ACQ-890/914/1009/1013/1019 (no new answer in owner_decisions; 15 entries without applied are older supervisor-style records with effects already written); monitor not due (next 21:43Z); package done today; stock resting until 20:22Z; frontier not due; sweep none due; planner cooling until 18:18Z; lab lens calendar: built PR #322; next lens assets left for the next session.",
-    "resume_when": "now: lens assets and the 18:18Z planner pass are due",
-    "sweep_due_left": [],
-    "sessions_24h": 45,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "calendar",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "assets"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 226,
-     "ready_end": 226,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "pr:322",
-      "task:ACQ-1054"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens assets",
-     "planning: technical",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-17T20:16Z",
+   "written_utc": "2026-12-17T20:50Z",
    "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-17T20:58Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-12-17T23:49Z",
      "what": "sweep angle channel-yield"
@@ -43548,6 +43537,10 @@
     {
      "utc": "2026-12-18T01:25Z",
      "what": "sweep angle publish-ready"
+    },
+    {
+     "utc": "2026-12-18T02:34Z",
+     "what": "sweep angle asset-gaps"
     }
    ]
   },
@@ -43650,7 +43643,7 @@
    "merged_utc": "2026-12-17T15:30Z",
    "supervisor_note": "2026-12-17T15:30Z supervising session: #383 was merged as #385 without #384 (a list naming establishments in five neighbouring towns: the owner's yes is needed, as its own text says) and without #378 (what the State's record says about the four named Evanston establishments, in the title, the first lines and each row: the owner decides). #385 = #383's branch at ff8eefbf plus one ordinary revert of the merge of #378 (d1a41016); main bded404f, tree 6199c8ee = the tree my suites and browser gate ran on. #383 is closed. Both held pull requests stay open and are in excluded until the owner answers line D; do not open their changes as other pull requests."
   },
-  "next_discovery": "Monitor due 20:58Z; ACQ-1303 (Wilmette page) becomes workable 18 Dec 12:00Z after the daily page limit resets; package cut 18 Dec 14:00Z. Waiting on Joseph/supervisor: ACQ-848 (Facebook posts after 18 Dec), ACQ-1009 (tour-form source tags decision); helper proposal 2026-12-17-ready-with-future-date for the supervising session.",
+  "next_discovery": "Next: ACQ-1237 and a project step 18 Dec 01:00Z; ACQ-1303 (Wilmette page) 18 Dec 12:00Z; package cut 18 Dec 14:00Z (OUT: 12 PRs conflict with main after #385, #378/#384 wait on line D); lanes build, publish, demand, technical, conversion, distribution not planned this session. Waiting on Joseph/supervisor: ACQ-848 (posts after 18 Dec), ACQ-1009 (tour-form source tags); proposal 2026-12-17-gsc-query-rows-cut-at-n (Make query rows stop at n).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
