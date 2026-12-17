@@ -799,21 +799,6 @@
    "note": "17 Dec 2026: topic qualifies, but DEMAND.md ## Open already lists three topics (read on drafts 17 Dec), so no entry is written now; reopens after the daily drafts routine of 18 Dec may have moved one to Done."
   },
   {
-   "id": "ACQ-1279",
-   "task": "Verify the sentences commit 729a1c4 changed in licensed-assisted-living-evanston-idph-list (PR #378)",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:licensed-assisted-living-evanston-idph-list:729a1c4",
-   "priority": 1,
-   "evidence": "PR #378, commit 729a1c4 on claude/licensed-list-memory-care",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-17T13:23Z"
-  },
-  {
    "id": "ACQ-1280",
    "task": "Build on drafts the DEMAND topic 'Which assisted living and memory care places in Skokie, Wilmette and the towns next to Evanston hold an Illinois license' as a factual state-list page in the form of licensed-assisted-living-evanston-idph-list: open each IDPH Facility Lookup record (Assisted Living/Shared Housing Establishment) with a Wilmette, Lincolnwood, Morton Grove, Glenview or Niles address with the headless browser (the method of 17 Dec in ops/research/idph-evanston-al-2026-12.md), record the same fields for each (licensee, license expiry and status, units, Alzheimer's Special Care Program, latest annual survey), state that the lookup lists no establishment with a Skokie address, alphabetical, no ranking, no prices, no person's name; then quotation checker and an independent reader",
    "workstream": "build",
@@ -831,6 +816,21 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-17T13:28Z"
+  },
+  {
+   "id": "ACQ-1281",
+   "task": "Verify the sentence commit f4daf35 changed in licensed-assisted-living-evanston-idph-list (PR #378)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:licensed-assisted-living-evanston-idph-list:f4daf35",
+   "priority": 1,
+   "evidence": "PR #378, commit f4daf35 on claude/licensed-list-memory-care",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-17T13:51Z"
   }
  ],
  "completed": [
@@ -33573,6 +33573,27 @@
    },
    "lesson": "The IDPH Facility Lookup can be read from a worker session by paging the full list with Playwright; its search fields do not take scripted input.",
    "done_utc": "2026-12-17T13:23Z"
+  },
+  {
+   "id": "ACQ-1279",
+   "task": "Verify the sentences commit 729a1c4 changed in licensed-assisted-living-evanston-idph-list (PR #378)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:licensed-assisted-living-evanston-idph-list:729a1c4",
+   "priority": 1,
+   "evidence": "PR #378, commit 729a1c4 on claude/licensed-list-memory-care",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T13:23Z",
+   "result": "Independent reader (agent with a fresh context, this session) reviewed commit 729a1c4 on PR #378. It re-read the IDPH lookup itself by headless browser: 653 rows, the same four Evanston establishments, Alzheimer's Special Care Program Yes for Mather Evanston (The) (12 units), Three Crowns Park (18) and Trulee Evanston (33), No for Highlands. The sentence and its 17 Dec date are correct, and both links resolve on main. Quotations checked: 1. Claims scope-checked: 6. Scope defects: 0. Corrections required: 0. Verdict: publish-ready. The reader noted, not as a correction, that Trulee's active record says 'Probationary' and an older record says 'Inactive - CHOW'. The page shows no status word for any row, per the 5 Dec supervisor guidance.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/licensed-assisted-living-evanston-idph-list.md"
+   },
+   "done_utc": "2026-12-17T13:49Z"
   }
  ],
  "blocked": [],
@@ -33583,7 +33604,7 @@
   "picked": "ACQ-1070 done, ACQ-1069 done, ACQ-1149 done, ACQ-1201 done, ACQ-1266..1268 done, ACQ-1270..1273 done, ACQ-1144 waiting_on_data (#346 open), ACQ-1269 ready",
   "why": "Worked: 3 review PRs (#379 complaint guide P.A. 104-0778, #380 VA stipend locality, #381 new serious-mental-illness guide), all reader-verified; look-back verdict holds; site-health clean; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1269 done 2026-12-17T13:23Z: Commit 729a1c4 is added to the open PR #378, which already changes this page's title and description, so Joseph still has one decision for this page. No new PR…",
+ "last_verified_action": "ACQ-1279 done 2026-12-17T13:49Z: Independent reader (agent with a fresh context, this session) reviewed commit 729a1c4 on PR #378. It re-read the IDPH lookup itself by headless browser: 653 ro…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -34638,16 +34659,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbEBdSLwMaLHKhbv9o",
-   "utc": "2026-12-17T13:28Z",
+   "utc": "2026-12-17T13:51Z",
    "since_utc": "2026-12-17T12:55Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 1773,
+    "tasks": 3028,
     "projects": 29,
     "planning": 79,
     "discovery": 105
    },
-   "mark_utc": "2026-12-17T13:28:06Z",
+   "mark_utc": "2026-12-17T13:49:01Z",
    "deliverables": [
     "pr:382",
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
@@ -34656,9 +34677,14 @@
     "correction:PR #382",
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
     "pr:378 (729a1c4)",
-    "project:PJ06 search"
+    "project:PJ06 search",
+    "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md"
    ],
-   "productive_min": 9
+   "productive_min": 9,
+   "current": {
+    "what": "ACQ-1281",
+    "since_utc": "2026-12-17T13:51Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"

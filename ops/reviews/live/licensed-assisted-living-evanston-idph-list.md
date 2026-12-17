@@ -49,3 +49,30 @@ Checked commit 66c7ba2 on claude/licensed-list-memory-care in a clean clone. No 
 
 Corrections verified
 Reader: agent in cse_014eaiSe8aN3dU7mteGueGs3
+
+## Reader review of commit 729a1c4 (2026-12-17)
+
+Commit 729a1c4 on claude/licensed-list-memory-care. Reviewed 2026-12-17 by an independent reader in a clean clone at /tmp/reader-licensed-assisted-living-evanston-idph-list. No repository file was changed. The commit changes one passage: the short answer (in build-guides.py and in the built page) gains two sentences, which are reviewed below. The rest of the page is unchanged.
+
+Added sentences: "Memory care is not a separate license: three of these records, Mather Evanston (The), Three Crowns Park and Trulee Evanston, show an Alzheimer's Special Care Program, as the lookup still did on 17 December 2026. For what that means and how families pay, see memory care in Illinois assisted living and how families pay for memory care in Illinois."
+
+Quotecheck: 1 quotation on the page (unchanged body), 1 FOUND, 0 NEAR MATCH, 0 NOT FOUND. It read all 4 cited pages, with 0 unreadable. The added sentences contain no quotation. I re-read the IDPH Facility Lookup myself today with headless Chrome (Playwright). The name and address search fields return nothing when they are filled by script, so I paged through the whole list for the facility type Assisted Living/Shared Housing Establishment (653 results, 66 pages) and opened each Evanston row by position. The only Evanston addresses are Highlands at Westminster Place, Mather Evanston (The), Three Crowns Park and Trulee Evanston. Trulee Evanston appears twice: one record has status "Active" and the other "Inactive - CHOW", and I opened both. Each record has a section headed "Approved Services" with the field "Alzheimer's Special Care Program". That field reads Yes for Mather Evanston (The) (12 Alzheimer's units), Yes for Three Crowns Park (18), Yes for Trulee Evanston on both of its records (33), and No for Highlands at Westminster Place (85 permanent units).
+
+| # | Guide's claim | Guide's scope | Source's scope (heading) | Result |
+|---|---|---|---|---|
+| 1 | "Memory care is not a separate license" | Illinois Assisted Living/Shared Housing establishments on this list | Facility Lookup records, one facility type (ALSH). The dementia program is a field under "Approved Services" on the same ALSH record, and there is no separate facility type for it. IDPH Alzheimer's plan 2026–2029, "Quality Care Measures": "There are basic dementia provisions in the regulations for ALFs (77 IL Adm. Code 295.4060)." The page body already said the same thing and passed review. | same |
+| 2 | Figure "three of these records … show an Alzheimer's Special Care Program", naming Mather Evanston (The), Three Crowns Park and Trulee Evanston | The four Evanston ALSH records on the lookup | Facility Lookup, ALSH type, Evanston records, "Approved Services": Yes for the three named, No for Highlands at Westminster Place. Read again today. | same |
+| 3 | Date "as the lookup still did on 17 December 2026" | The same lookup, the same records | Facility Lookup re-read 17 Dec 2026 (today), with the same result on every record, both Trulee records included | same |
+| 4 | Link "memory care in Illinois assisted living" (/guides/illinois-memory-care-assisted-living/) offered for "what that means" | Illinois assisted living memory care | The guide exists on origin/main. Its subject is what Illinois requires of memory care in IDPH-licensed assisted living, including the Special Care Disclosure Act program disclosure. | same |
+| 5 | Link "how families pay for memory care in Illinois" (/guides/pay-for-memory-care-illinois/) | Paying for memory care in Illinois | The guide exists on origin/main. It says that residents of licensed Illinois assisted living memory care pay privately (IDPH plan) and then covers Supportive Living, nursing homes, the VA and insurance as separate settings or payers. For these four ALSH establishments, a family reaches the private-pay rule first. | same |
+| 6 | Quotation (unchanged body): "This is a state licensure program with no federal oversight, as the residents in both assisted living and memory care areas are private pay through an establishment contract." | The Illinois ALSH licensing program | IDPH Alzheimer's plan, "Assisted Living Facilities" (the Division of Assisted Living's ALSH establishments, Illinois) | same; FOUND word for word |
+
+Required corrections: none.
+
+Recommended additions: none. The family this short answer addresses is looking for dementia care in Evanston. They are told which records show a dementia program, that the lookup is the current record, and where to read about the rules and about paying. The body already says that nursing home special care units and Supportive Living dementia care settings are not on this list.
+
+Note for the owner (not a correction): the active Trulee Evanston record's license status is "Probationary", and a second record for it has status "Inactive - CHOW". This page names neither, which follows the research note's rule of no status word without a sourced explanation. A family that opens the lookup will see both records.
+
+Quotations checked: 1. Claims scope-checked: 6. Scope defects: 0. Corrections required: 0.
+Verdict: publish-ready
+Reader: agent in cse_014eaiSbEBdSLwMaLHKhbv9o
