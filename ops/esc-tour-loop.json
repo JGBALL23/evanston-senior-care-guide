@@ -34042,10 +34042,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-17T15:08Z",
-  "event": "Make controller: completion of cse_014eaiSbEBdSLwMaLHKhbv9o",
-  "picked": "ACQ-012 done; ACQ-1009 still waiting_on_owner (no answer recorded)",
-  "why": "Worked: ACQ-012 measured (local queries rank 73-90, none <=20: no-change); plans and fallback found nothing new; stopped: no-worthwhile-work; resume: PJ03 tag read 15:30Z, ACQ-848 16:00Z"
+  "utc": "2026-12-17T15:11Z",
+  "event": "Make controller: completion of cse_014eaiSc3kqcpzyJZTPZQe2u",
+  "picked": "ACQ-1206 done; PJ22 step recorded (waiting); plan demand +0",
+  "why": "Worked: DEMAND topic added on drafts (parent refuses help at home, 6adb23b) and PJ22 send-day gate checked (104-0666 live); stopped: no-worthwhile-work; resume: project step 15:30Z"
  },
  "last_verified_action": "ACQ-1206 done 2026-12-17T15:10Z: 17 Dec 2026: DEMAND.md ## Open on drafts had 2 topics; added the third: parent needs help at home but refuses it (offering help without a power struggle, small…",
  "last_stop": {
@@ -35102,26 +35102,103 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbGJ8eULG2VvEW6fJb",
-   "utc": "2026-12-17T15:10Z",
-   "since_utc": "2026-12-17T15:08Z",
-   "stock_ready_start": 187,
-   "time_s": {
-    "tasks": 135,
-    "planning": 1,
-    "projects": 30
-   },
-   "mark_utc": "2026-12-17T15:10:46Z",
-   "productive_min": 2,
-   "deliverables": [
-    "demand_topic:drafts 6adb23b",
-    "project:PJ22 distribution"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbGJ8eULG2VvEW6fJb",
+    "start_utc": "2026-12-17T15:08Z",
+    "end_utc": "2026-12-17T15:11Z",
+    "launch": "completion of cse_014eaiSc3kqcpzyJZTPZQe2u",
+    "time_by_kind": {
+     "tasks": 2,
+     "planning": 0,
+     "projects": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 27,
+     "chars": 67473,
+     "status_calls": 4,
+     "status_chars": 30140,
+     "status_file_calls": 3,
+     "status_file_chars": 22234,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep"
+     ],
+     "annex_chars": 17500
+    },
+    "outcome": "Worked: DEMAND topic added on drafts (parent refuses help at home, 6adb23b) and PJ22 send-day gate checked (104-0666 live); stopped: no-worthwhile-work; resume: project step 15:30Z",
+    "done": 1,
+    "changed": 3,
+    "tasks": "ACQ-1206 done; PJ22 step recorded (waiting); plan demand +0",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-12-17T15:30Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.0,
+    "budget_used_hours_7d": 28.1,
+    "productive_min": 2,
+    "deliverables": [
+     "demand_topic:drafts 6adb23b",
+     "project:PJ22 distribution"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "demand: planned +0 (Open back at 3 of 3; four gated topics wait for the 18 Dec drafts run); build cooling until 18 Dec 02:19Z; publish until 18 Dec 02:34Z; search and distribution until 19 Dec 15:04Z; technical until 17 Dec 17:53Z; conversion until 18 Dec 15:49Z; partnerships until 20 Dec 13:25Z; sweep: none due (operator-next 19:26Z, search-console 19:33Z); fallback resting until 18:08Z after an empty look; frontier not due; stock 187 ready vs 150 target; package cut done today; monitor last 08:58Z; ACQ-1009 waits on Joseph's lettered decision (no answer recorded)",
+    "resume_when": "next project step at 15:30Z, ACQ-848 at 16:00Z, lens seekers at 17:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 187,
+     "ready_end": 187,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSc3kqcpzyJZTPZQe2u",
     "start_utc": "2026-12-17T15:03Z",
@@ -43410,96 +43487,14 @@
     },
     "next_work": [],
     "discovery_room": false
-   },
-   {
-    "run": "cse_014eaiSdYRHhaeuFymQc81Uz",
-    "start_utc": "2026-12-14T04:56Z",
-    "end_utc": "2026-12-14T04:58Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "time_by_kind": {
-     "monitor": 2,
-     "close": 0
-    },
-    "helper": {
-     "calls": 8,
-     "chars": 36876,
-     "status_calls": 1,
-     "status_chars": 26422,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "monitor"
-     ],
-     "annex_chars": 9811
-    },
-    "outcome": "Night watch: monitoring only",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 270,
-    "next_due_utc": "2026-12-14T05:46Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 12.2,
-    "budget_used_hours_7d": 27.5,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Outside the 6 AM-10 PM Chicago window (opens 12:00Z): only the monitoring pass is eligible. Monitor done: site 200 x4, 0 genuine visitors, 0 tour requests, 0 org replies, PRs 296-307 open and clean, GSC 9 Dec read already recorded. Ready tasks none; sweeps, package, projects, lab all wait for the window.",
-    "resume_when": "next night-watch monitor (~12h cadence) or window opening at 2026-12-14T12:00Z (package cut, ACQ-972, ACQ-1000)",
-    "sweep_due_left": [],
-    "sessions_24h": 62,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": "the usage reserve is in its last quarter (kept for monitoring, the daily package and ready tasks)"
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 266,
-     "ready_end": 266,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 7,
-     "empty_minutes": 78,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [],
-    "discovery_room": false
    }
   ],
   "next": {
-   "written_utc": "2026-12-17T15:08Z",
-   "eligible_now": 1,
+   "written_utc": "2026-12-17T15:11Z",
+   "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-17T15:10Z",
+     "utc": "2026-12-17T15:30Z",
      "what": "project step"
     },
     {
@@ -43511,16 +43506,16 @@
      "what": "project discovery: lens seekers"
     },
     {
+     "utc": "2026-12-17T17:53Z",
+     "what": "planner cooldown ends"
+    },
+    {
      "utc": "2026-12-17T18:08Z",
      "what": "backlog discovery"
     },
     {
      "utc": "2026-12-17T19:26Z",
      "what": "sweep angle operator-next"
-    },
-    {
-     "utc": "2026-12-17T19:33Z",
-     "what": "sweep angle search-console"
     }
    ]
   },
@@ -43620,7 +43615,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "Next: PJ03 combined tag read 17 Dec 15:30Z, ACQ-848 at 16:00Z, lens seekers 17:00Z, sweeps operator-next and search-console ~19:30Z. Waiting on Joseph: ACQ-1009 (tour-form view source tag, decision C).",
+  "next_discovery": "Next: project step 17 Dec 15:30Z, ACQ-848 at 16:00Z, lens seekers 17:00Z, sweeps operator-next and search-console ~19:30Z; demand topics ACQ-1207/1236/1237/1257 wait for a DEMAND slot after the 18 Dec drafts run. Waiting on Joseph: ACQ-1009 (tour-form view source tag).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
