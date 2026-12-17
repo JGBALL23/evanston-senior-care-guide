@@ -796,9 +796,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with every service line from its own page read that day, check-guides, test.js and quotecheck passing, reviewed by an independent reader with corrections verified",
    "score": 4.0,
-   "status": "ready",
+   "status": "waiting_on_data",
    "priority": 2,
-   "found_utc": "2026-12-17T22:59Z"
+   "found_utc": "2026-12-17T22:59Z",
+   "note": "Queued 17 Dec 23:0xZ behind ACQ-1303 and ACQ-1307 (daily cap of three new guides: 17 Dec already used)."
   }
  ],
  "completed": [
@@ -35347,17 +35348,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdsmswkK8VLdPoXVmF",
-   "utc": "2026-12-17T22:59Z",
+   "utc": "2026-12-17T23:00Z",
    "since_utc": "2026-12-17T22:56Z",
    "stock_ready_start": 146,
-   "current": {
-    "what": "plan:build",
-    "since_utc": "2026-12-17T22:57Z"
-   },
    "time_s": {
-    "planning": 212
+    "planning": 212,
+    "tasks": 8,
+    "lab": 53
    },
-   "mark_utc": "2026-12-17T22:59:32Z"
+   "mark_utc": "2026-12-17T23:00:33Z",
+   "productive_min": 1,
+   "deliverables": [
+    "lab:objectives built task:ACQ-1308"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
@@ -65142,13 +65145,11 @@
    "about": "PROJECT DISCOVERY since 2026-11-28T16:30Z, on Joseph's words of 28 Nov 2026: \"When all frontier questions are exhausted and existing projects are waiting, there is no guaranteed independent project-discovery assignment. Implement a bounded, evidence-based discovery assignment that remains eligible independently of existing project and lane cooldowns, within our usage reserve.\" The helper holds the lenses (PD_LENSES in ops/loopctl.py: objectives, intermediaries, search-demand, local-intent, visitors, calendar, assets, benchmarks) and the method (status prints both under project_discovery when the assignment is due). Eligible when a lens is due, no project step is due, no frontier question is open and the usage reserve has room; it looks at no lane, cooldown or owner limit. Bounds: one lens per cadence (7, 14 or 28 days: how often that evidence changes; the search lens also as soon as a newer Search Console read is recorded), one assignment per session, and a failed project reopens one lens for its replacement. state and log are written by project-discover only. SINCE 2026-11-30 the lenses are listed in planner/project_discovery/lenses: the eight of the helper, word for word, plus a ninth, 'channels' (ways of reaching families that are not a Facebook group post, a referral email or a guide page), on Joseph's words of 29 Nov 2026: \"there are still ways and you have the power to look up any strategy\". A list here replaces the helper's own list, so a new helper release that changes its lenses must be copied into this list.",
    "state": {
     "objectives": {
-     "last_utc": "2026-12-13T14:00Z",
-     "run": "cse_014eaiSdmBWKYt7NbDMfW3hp",
+     "last_utc": "2026-12-17T23:00Z",
+     "run": "cse_014eaiSdsmswkK8VLdPoXVmF",
      "project": null,
-     "result": "Empty sprint, said plainly (lens objectives, beyond cadence; Q1-2 was taken by an earlier sprint today, ops/research/q1-2-question-gaps-2026-12-14.md). Objective taken: Q1-6 (families and search systems can see who writes and reviews the guide and how it is sourced), whose recorded status (1 Dec: 'no trust elements recorded as live') looked stale. Looked today at the live site: /sourcing/ ('How these guides are researched, written and checked') answers 200; every guide's byline and the home page link it; each guide's Article JSON-LD names the author with url /sourcing/ (read on evanston-who-t…",
-     "marker": null,
-     "looked_utc": "2026-12-14T21:50Z",
-     "clock_set": "16 Dec 2026, supervising session: due 2026-12-20T14:00Z (last real look 2026-12-14T21:50Z)"
+     "result": "Lab look, lens objectives (Q1-4 local reach beyond one channel; diagnosis play (a) the next ground), 17 Dec 2026 23:0x-23:2xZ, session cse_014eaiSdsmswkK8VLdPoXVmF. Question: after Skokie, Morton Grove/Niles, Wilmette and Glenview, which ground next to Evanston has families and no neutral first-call page, and is it unwritten for the operator's stock? Sources read today: chicago.gov/city/en/depts/fss/provdrs/senior.html and .../senior/svcs/regional_senior_centers.html (by curl with a browser user agent; the web-fetch tool gets 403): Senior Services Information and Assistance 312-744-4016, Nort…",
+     "marker": null
     },
     "intermediaries": {
      "last_utc": "2026-12-05T19:01Z",
@@ -65293,6 +65294,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-17T23:00Z",
+     "run": "cse_014eaiSdsmswkK8VLdPoXVmF",
+     "lens": "objectives",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1308"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lab look, lens objectives (Q1-4 local reach beyond one channel; diagnosis play (a) the next ground), 17 Dec 2026 23:0x-23:2xZ, session cse_014eaiSdsmswkK8VLdPoXVmF. Question: after Skokie, Morton Grove/Niles, Wilmette and Glenview, which ground next to Evanston has families and no neutral first-call page, and is it unwritten for the operator's stock? Sources read today: chicago.gov/city/en/depts/fss/provdrs/senior.html and .../senior/svcs/regional_senior_centers.html (by curl with a browser user agent; the web-fetch tool gets 403): Senior Services Information and Assistance 312-744-4016, Northeast (Levy) Regional Senior Center 2019 W. Lawrence 312-744-0784; cje.net/caremanagement (773.508.1000, 60+); chipublib.org/locations/121 (Rogers Park branch, no homebound service shown); lincolnwoodil.org/270/Social-Services (village social worker, Rescue Rangers); search results for 'Rogers Park senior services' and 'West Ridge senior services Chicago' (chicago.gov, home-care sellers, aplaceformom.com, juf.org, homeinstead.com: no neutral local page). Records: pool-check of 17 north-side domains, NEXT.md (Rogers Park News rota hol-rp-1223/1230), growth.json fb_group_candidates (empty). Candidates weighed: 1. Who-to-call page for Rogers Park and West Ridge (Chicago), about 130,000 people at Evanston's border, Chicago's own system (DFSS is the Area Agency on Aging): ACT, queued as ACQ-1308 behind Wilmette and Glenview (three new guides a day; 17 Dec used). 2. Stock for 22 Dec (short by 7) from north-side organisations: cje.net shipped, indoamerican.org withdrawn, 49thward held, ward50 no route, jcfs/juf/northsidecommunityresources screened no fit; the 10 'new' domains are chambers, business groups, a university and the library system without a role address or an older-adult tie on record: not padded, no batch. 3. Lincolnwood page: no senior page of its own; Niles Township services already on the Skokie page: drop. 4. Rogers Park Facebook group: already in the rota (hol-rp-1223, hol-rp-1230): nothing new. Verdict: one test moved a real step (ACQ-1308, a page for the largest unserved population next to Evanston, with a true reason for verify-our-line emails to the Chicago keepers it names once live); nothing else worth building now."
+    },
     {
      "utc": "2026-12-17T22:30Z",
      "run": "cse_014eaiSdXL4rPPnGvzMiJEtK",
@@ -66028,20 +66042,6 @@
      "beyond_cadence": true,
      "minutes": 1,
      "result": "Lens assets, 14 Dec 2026 (beyond cadence: built from what the lab knows). Took the better question proposed on 13 Dec (partner landings): looked outside the repository today at staterepkevinolickal.com/seniors-older-adults/ (200, credit present, links /guides/ untagged), the live /guides/ index (who-to-call line and printable in the first screen, nav '6 questions'), the 2-1-1 landing (home page, assessment first) and a full live crawl (109 sitemap URLs, 169 internal links 200). Candidates: (1) six-questions line atop /guides/: not a clear fault, PJ05 reads the answer-next lines to 28 Dec; (2) tagged link ask to the office: measurement only; (3) top-10 title fixes: PJ30 holds them (15 Dec); (4) closure page: exists, watch weekly; (5) a second hand-out: PJ08 read due 16 Dec; (6) the next asset of the 17:50Z calendar sprint, its candidate 3, an existing asset through a new route: BUILT. Built: banked post P-JAN-ALZ (ops/proposals/P-JAN-ALZ-2026-12-14.md; NEXT.md banked list; growth.json ready, not before 4 Jan, only once PR #322 is live): the Illinois coverage change for treatments that slow Alzheimer's from 1 Jan 2027 and the Medicare Part B rule, for families of a parent being checked for memory loss, landing dementia-evaluation-parent-illinois. Claims re-read today: Public Act 104-0001 Sec. 356z.80(a) on ftp.ilga.gov and the medicare.gov antibody page; disclosure_check PASS. Number it moves: tagged visitors, assessment starts and tour-form views at +48 h; stop rule 0 tagged genuine visitors: no second group."
-    },
-    {
-     "utc": "2026-12-14T17:50Z",
-     "run": "cse_014eaiScuRKy5NmnYHVZVkij",
-     "lens": "calendar",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:322",
-      "task:ACQ-1054"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "14 Dec 2026, calendar lens (beyond cadence: built from what the lab knows, no re-read of the lens evidence). Checked the calendar moments for one with no asset: new-year figures (ACQ-043/213/076/201/1018/1050 cover them), MA OEP (banked post), advance-directive registry (PR #294), Endeavor/Aetna (banked post), Lunar New Year (waits on PJ25 22 Dec), Care Collective (PJ26), federal offices (PJ08) all have a plan. One did not: Illinois coverage of treatments that slow Alzheimer's from 1 Jan 2027. Read today outside the repository: P.A. 104-0001 on ftp.ilga.gov and the ilga.gov PDF (Section 25, new 215 ILCS 5/356z.80: group or individual policies and managed care plans amended, delivered, issued or renewed on or after 1 Jan 2027 cover medically necessary diagnostic testing and FDA-approved treatments to slow Alzheimer's or a related dementia; no step therapy; not HFS-contracted managed care plans; State Employees plan from 1 July 2025, which corrects the calendar's 1 Jan 2026). No live page named it. Candidates: (1) one sourced paragraph on the dementia-evaluation guide, the page a family reads at diagnosis: BUILT; (2) the same line on illinois-memory-care-assisted-living: not built, one page first and measure; (3) a January post on the change for town groups: waits until (1) is live; (4) a line for the caregiver-group organisers of PJ26 (a new reason to pass on a page): after (1) is live; (5) a question to the Department of Insurance's consumer page on how families check renewal dates: no official page found yet, watch. Built: review branch claude/alz-treatment-coverage-2027 (78ed3ed), five checks and quotecheck 41/41; independent reader agent ACQ-1052 in this session; after three reader rounds (3 scope defects, then 1 reopened sentence, then Corrections verified), review PR #322 against main."
     }
    ],
    "lenses": [
@@ -66181,7 +66181,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-17T22:30Z",
+    "last_utc": "2026-12-17T23:00Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
