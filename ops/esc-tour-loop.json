@@ -35218,17 +35218,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "session_014eaiScvqeDVmRdy42pcHCp",
-   "utc": "2026-12-17T21:18Z",
+   "utc": "2026-12-17T21:19Z",
    "since_utc": "2026-12-17T21:11Z",
    "stock_ready_start": 146,
-   "current": {
-    "what": "plan:technical",
-    "since_utc": "2026-12-17T21:12Z"
-   },
    "time_s": {
-    "planning": 464
+    "planning": 464,
+    "discovery: nothing found": 50
    },
-   "mark_utc": "2026-12-17T21:18:44Z"
+   "mark_utc": "2026-12-17T21:19:34Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
@@ -44699,6 +44697,36 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-17T21:19Z",
+     "run": "session_014eaiScvqeDVmRdy42pcHCp",
+     "key": "quality-live-links-1217pm",
+     "avenue": "quality",
+     "lane": "technical",
+     "candidates": 6,
+     "added": 0,
+     "result": "Avenue (iv), the same look as this session's technical plan pass: suites on a fresh clone of main pass; all 27 Search Console pages and 127 internal links 200; outbound links on the 8 most-visited pages ok; check-citations' 6 FAILs re-read in Chromium: 5 load (bot walls/PDF), Legal Aid Chicago returns 502 site-wide (t…"
+    },
+    {
+     "utc": "2026-12-17T21:19Z",
+     "run": "session_014eaiScvqeDVmRdy42pcHCp",
+     "key": "channels-replies-1217pm",
+     "avenue": "channels",
+     "lane": "partnerships",
+     "candidates": 2,
+     "added": 0,
+     "result": "Gmail inbox last 24h read 21:3xZ (counts only): 2 organization replies, both already handled: the 18:53Z law-firm reply has its reply text from the 20:4xZ session; the 15:55Z library reference desk answered a one-word no (a decline, nothing to prepare). No new reply-help or referral proposal due; the stock is 146 of 1…"
+    },
+    {
+     "utc": "2026-12-17T21:19Z",
+     "run": "session_014eaiScvqeDVmRdy42pcHCp",
+     "key": "needs-bap-license-plate",
+     "avenue": "needs",
+     "lane": "search",
+     "candidates": 6,
+     "added": 0,
+     "result": "Read the 16 Dec Make query rows (payload of this session) for unanswered needs: license-plate cluster (26 impr, pos 16-43) already in the BAP page title read live today; Medicare-pays-for-AL cluster is PJ01 (parked to 9 Jan); advance directive rows wait on ACQ-456 (registry, Jan); assisted living ombudsman (19 impr) i…"
+    },
+    {
      "utc": "2026-12-17T19:24Z",
      "run": "cse_014eaiSdevy2YC743MpYgVNr",
      "key": "search-x04-x05-reads",
@@ -46221,39 +46249,6 @@
      "added": 0,
      "result": "4 Dec 2026: kumon.com home, its center pages and its assessment page answer 403 with a Cloudflare security verification to curl and to headless Chromium (iPhone profile); only an error page loaded, which shows the site's own first-step wording (\"BOOK A FREE ASSESSMENT\", \"FIND A CENTER NEAR YOU\", a phone number) and no…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T18:37Z",
-     "run": "cse_014eaiSdJDmK2cHoiGqiaSvx",
-     "key": "frontier-f887",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: Think with Google article \"How people decide what to buy lies in the 'messy middle'\" (July 2020, in full) and the report PDF \"Decoding Decisions\" (98 pages; chapters 3-5 read, per-category tables not). Applied to the top Search Console page (does-medicare-pay-for-senior-care, 1,239 impressions, 0 clic…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T18:36Z",
-     "run": "cse_014eaiSdJDmK2cHoiGqiaSvx",
-     "key": "frontier-f886",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 4 Dec 2026 (Gmail, read only): in:sent after:2026/12/04 shows 14 threads, the same 13 partner emails of the 14:33-14:41Z batch (already inspected in full in F855) plus one internal message to the guide's own address; no send after that batch. newer_than:1d outside sent, promotions and social: 3 threads, two web3f…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T18:33Z",
-     "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
-     "key": "frontier-f885",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: grep of ops/strategy, ops/research, ops/reviews finds cdc.gov as a blocker only in F880 (today); owner_review_needed carries no host decision for it; ROUTINE.md (drafts) allows medicare.gov, cms.gov, *.illinois.gov, *.va.gov, assets.carescout.com, irs.gov. The same session found allowed-host sources f…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
