@@ -878,6 +878,21 @@
    "found_utc": "2026-12-17T00:07Z",
    "not_before_utc": "2026-12-18T01:00Z",
    "note": "17 Dec 2026: topic qualifies under DEMAND.md evidence (questions families asked in public on a family-caregiver forum and a legal Q&A site, read 17 Dec 2026: parent must move to assisted living or a nursing home mid-lease) but DEMAND.md ## Open already lists three topics, so the annex allows none; building it here is not possible honestly: ilga.gov (735 ILCS 5/9-213.1) did not connect and the Evanston RLTO text (cityofevanston.org, municode) returned 403 from this environment, and a legal page needs both read. Recheck when DEMAND Open has room or the sources can be read; then add the line or build as a review PR against main."
+  },
+  {
+   "id": "ACQ-1252",
+   "task": "Review wheelchair-assisted-living-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:wheelchair-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "build commit f340cb6 on claude/guide-wheelchair-assisted-living (PR #377)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/wheelchair-assisted-living-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-17T00:46Z"
   }
  ],
  "completed": [
@@ -32809,6 +32824,39 @@
    },
    "done_utc": "2026-12-17T00:44Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1251",
+   "task": "Build the guide as a review pull request against main (cites ilga.gov): 'My parent uses a wheelchair: can an Illinois assisted living take them?' What 210 ILCS 9/75 (c)(3)-(5), (g) and 77 IAC 295.2000 (with its definition of minimal assistance) and 295.4030 (written agreement; assistance by more than one person allowed for safety or exit) say; that the Act names needs and the (g) exception, not wheelchair use; Medicare Part B wheelchairs and scooters for use in the home (medicare.gov); tour questions (transfers at night, evacuation, doorways and bathrooms). Read every sentence at its source before writing it.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:wheelchair-assisted-living-illinois",
+   "evidence": "Search autocomplete, search engine, 17 Dec 2026: 'wheelchair bound assisted living', 'can you be wheelchair bound in assisted living', 'can wheelchair bound people live in assisted living', 'can you be in a wheelchair in assisted living'. 210 ILCS 9/75 (c)(4),(5),(g) and 77 IAC 295.2000 read at ftp.ilga.gov 17 Dec 2026 (75(g) names quadriplegic, paraplegic and neuro-muscular diseases; 295.2000 defines minimal assistance). No guide on main (112) or drafts answers wheelchair use in assisted living; no queued, done or dropped task on it (dupes).",
+   "expected_tour_acquisition_value": "Answers a first-screen decision-stage question families type before touring; links to the tour checklist and assessment; feeds Q1-2 decision-stage questions",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review PR against main with the guide built by build-guides.py, all suites passing, quotecheck all FOUND, independent review and verification done under the review annex; or a recorded verdict that the sources do not support the page.",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-17T00:45Z",
+   "result": "Review PR #377 (claude/guide-wheelchair-assisted-living, head f340cb6, cut from main) adds wheelchair-assisted-living-illinois: 210 ILCS 9/75 (a), (c)(3)-(5), (d), (e), (g); 77 IAC 295.2000 (minimal assistance definition, exception) and 295.4030 (written agreement, more than one person allowed), read at ftp.ilga.gov 17 Dec 2026; Original Medicare Part B wheelchairs and scooters (face-to-face exam, prescription, prior authorization); long-term care not covered; seven tour questions. Named from home-modifications and home-care-or-assisted-living. build ok, test.js 837/837, check-guides 9055/9055, citations 200 (all existing SRC), mobile-nav SKIPPED, quotecheck 13/13 FOUND. Independent review queued.",
+   "sources": [
+    "https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K75.html",
+    "https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20000R.html",
+    "https://ftp.ilga.gov/JCAR/AdminCode/077/077002950D40300R.html",
+    "https://www.medicare.gov/coverage/wheelchairs-scooters",
+    "https://www.medicare.gov/coverage/long-term-care"
+   ],
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #377"
+   },
+   "done_utc": "2026-12-17T00:46Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -32819,7 +32867,7 @@
   "picked": "ACQ-1237 waiting_on_data, ACQ-1238 done, ACQ-1239 done (reopened), ACQ-1240 done (verified)",
   "why": "Worked: review PR #375 (Spanish HFS brochures in the live language guide, reader-reopened then verified); 5 fallback avenues, +2 tasks; stopped: no-worthwhile-work; resume: SC3 01:43Z and sweeps from 02:00Z"
  },
- "last_verified_action": "ACQ-1250 done 2026-12-17T00:44Z: Fifth independent reader checked the one sentence commit 5263443 added (CMS-10868 instructions; 'If you can’t find the notice, contact your local BFCC-QIO to f…",
+ "last_verified_action": "ACQ-1251 done 2026-12-17T00:46Z: Review PR #377 (claude/guide-wheelchair-assisted-living, head f340cb6, cut from main) adds wheelchair-assisted-living-illinois: 210 ILCS 9/75 (a), (c)(3)-(5), …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -33857,16 +33905,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScXLHQECSs7PFWYwZi",
-   "utc": "2026-12-17T00:44Z",
+   "utc": "2026-12-17T00:46Z",
    "since_utc": "2026-12-17T00:19Z",
    "stock_ready_start": 187,
-   "productive_min": 30,
+   "productive_min": 32,
    "time_s": {
     "discovery: nothing found": 179,
-    "discovery": 52,
-    "tasks": 1304
+    "discovery": 80,
+    "tasks": 1400
    },
-   "mark_utc": "2026-12-17T00:44:35Z",
+   "mark_utc": "2026-12-17T00:46:39Z",
    "deliverables": [
     "guide:PR #376",
     "review_packet:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
@@ -33877,7 +33925,8 @@
     "correction:645f9e7",
     "verification:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
     "correction:5263443",
-    "verification:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md"
+    "verification:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
+    "guide:PR #377"
    ]
   },
   "monitor": {
@@ -42571,9 +42620,10 @@
      361,
      370,
      375,
-     376
+     376,
+     377
     ],
-    "owner_open": 18,
+    "owner_open": 19,
     "cooldown_until_utc": "2026-12-17T03:09Z",
     "last_planned_utc": "2026-12-16T15:09Z",
     "last_plan_result": "16 Dec 15:3xZ: five guides built today (PRs #352, #358, #359, #360, #361); under the CAPACITY rule a further page idea today goes to DEMAND.md, not a build task, and families, placements, search and partners come before another page. No new evidence beyond the two built this session. Nothing added.",
@@ -43406,6 +43456,16 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-17T00:45Z",
+     "run": "cse_014eaiScXLHQECSs7PFWYwZi",
+     "key": "search-wheelchair-assisted-living-illinois",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Sources read 17 Dec 2026: search autocomplete for wheelchair, COPD, ALS, Lewy body, MS and amputee with assisted living. Wheelchair: four family-question forms ('can you be wheelchair bound in assisted living'); no guide on main or drafts and no task; Illinois Act 75(c)(4),(5),(g) and rules 295.2000/295.4030 answer it…"
+    },
     {
      "utc": "2026-12-17T00:22Z",
      "run": "cse_014eaiScXLHQECSs7PFWYwZi",
@@ -44970,17 +45030,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 4 Dec 2026: joshbraun.com/principles (whole page) and episode pages /busy/, /thoughts-on-ghosting/ (summaries only, audio not played). Principle 08 (ask, don't convince) is already embodied in the F672 advice-ask arm of PJ08, mid-test until each arm has eight sends (judged 31 Dec 2026); a fourth arm would split u…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T17:03Z",
-     "run": "cse_014eaiSeNTo7mbYE4rABvdnf",
-     "key": "frontier-f861",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Tried 4 Dec 2026: theknot.com Evanston reception-venues listing answered 403 to a plain request; opening it in a headless browser was refused by this session's permission check (not retried, no other route sought). Nothing read, nothing applied. Watch: unreadable source; reopens if a session can read a venue listing a…",
      "verdict": "watch"
     }
    ],
