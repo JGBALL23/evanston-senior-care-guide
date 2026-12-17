@@ -16941,6 +16941,10 @@ GUIDES = [
                 "<ul class=\"res__list\">"
                 + '<li><strong>Highlands at Westminster Place</strong> (the author of this guide works at Westminster Place; see the note below the list)<br>3131 Simpson Street, Evanston, IL 60201<br>Licensee on the record: Presbyterian Homes<br>License expires: April 9, 2027<br>Units on the record: 85 permanent<br>Alzheimer&rsquo;s Special Care Program on the record: No<br>Most recent annual licensure survey: June 5, 2025</li><li><strong>Mather Evanston (The)</strong><br>425 Davis St, Evanston, IL 60201<br>Licensee on the record: The Mather Evanston<br>License expires: July 21, 2027<br>Units on the record: 10 permanent; 12 Alzheimer&rsquo;s<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: July 28, 2026</li><li><strong>Three Crowns Park</strong><br>2323 McDaniel, Evanston, IL 60201<br>Licensee on the record: Three Crowns Park<br>License expires: March 10, 2027<br>Units on the record: 18 Alzheimer&rsquo;s<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: April 7, 2026</li><li><strong>Trulee Evanston</strong><br>1815 Norwood Court, Evanston, IL 60201<br>Licensee on the record: Evanston Opco 1 LLC<br>License expires: February 28, 2027<br>Units on the record: 0 permanent; 127 floating; 33 Alzheimer&rsquo;s; 0 independent<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: February 4, 2026</li>' +
                 "</ul>",
+                "<p>Trulee Evanston appears twice on the lookup, each time with a "
+                "different licensee, as can happen after a change of ownership. Its "
+                "row above gives the record with the most recent license start "
+                "date.</p>",
                 "<p><strong>A note on Westminster Place.</strong> This guide is "
                 "independently developed by an employee of Westminster Place. It is "
                 "not an official Westminster Place website, and I receive no "
@@ -16996,7 +17000,10 @@ GUIDES = [
                 "problem at an Illinois care facility</a>.</p>",
                 "<p>Before you visit any of them, the "
                 '<a href="/#tour">twelve questions to ask on a tour</a> cover what '
-                "the state&rsquo;s record does not.</p>",
+                "the state&rsquo;s record does not. For an establishment whose record "
+                "shows an Alzheimer&rsquo;s Special Care Program, the "
+                '<a href="/guides/illinois-memory-care-assisted-living/">memory care '
+                "guide</a> has its own questions to ask on a memory care tour.</p>",
                 "<p>Prices are not on the state&rsquo;s record and are not on this "
                 "page. For what assisted living costs in this area, see "
                 '<a href="/guides/assisted-living-cost-illinois/">what assisted '
