@@ -33101,10 +33101,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-17T01:03Z",
-  "event": "Make controller: completion of cse_014eaiSeSe4HLZvYpwEcrkWQ",
-  "picked": "ACQ-1201 waiting_on_data (note updated)",
-  "why": "Worked: 3 fallback avenues, no new tasks, ACQ-1201 sources added; stopped: no-worthwhile-work; resume: SC3 at 01:43Z, sweeps at 02:00Z"
+  "utc": "2026-12-17T01:54Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Search Console read 2026-12-16T19:11Z)",
+  "picked": "ACQ-1258 done, ACQ-1259 done, ACQ-1260 done (reopened), ACQ-1261 done, ACQ-1262 done",
+  "why": "Worked: SC3 reopened S3 on Evanston memory-care queries (80 impressions); PR #378 names the licensed list's memory care programs, reader-checked and corrected; stopped: no-worthwhile-work; resume: 03:09Z planner and sweeps"
  },
  "last_verified_action": "ACQ-1262 done 2026-12-17T01:54Z: Independent reader (fresh agent in this session) checked commit 66c7ba2 on PR #378: quotations 1/1 FOUND, title, description and the new sentence on nursing-ho…",
  "last_stop": {
@@ -34144,28 +34144,104 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSe8aN3dU7mteGueGs3",
-   "utc": "2026-12-17T01:54Z",
-   "since_utc": "2026-12-17T01:41Z",
-   "stock_ready_start": 187,
-   "productive_min": 15,
-   "deliverables": [
-    "map_item:S3",
-    "pr:#378",
-    "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
-    "correction:66c7ba2",
-    "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md"
-   ],
-   "time_s": {
-    "tasks": 780,
-    "planning": 20
-   },
-   "mark_utc": "2026-12-17T01:54:20Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSe8aN3dU7mteGueGs3",
+    "start_utc": "2026-12-17T01:41Z",
+    "end_utc": "2026-12-17T01:54Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (Search Console read 2026-12-16T19:11Z)",
+    "time_by_kind": {
+     "tasks": 13,
+     "planning": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 50,
+     "chars": 91787,
+     "status_calls": 3,
+     "status_chars": 42155,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 24929
+    },
+    "outcome": "Worked: SC3 reopened S3 on Evanston memory-care queries (80 impressions); PR #378 names the licensed list's memory care programs, reader-checked and corrected; stopped: no-worthwhile-work; resume: 03:09Z planner and sweeps",
+    "done": 5,
+    "changed": 6,
+    "tasks": "ACQ-1258 done, ACQ-1259 done, ACQ-1260 done (reopened), ACQ-1261 done, ACQ-1262 done",
+    "next": "no",
+    "wake_minutes": 45,
+    "next_due_utc": "2026-12-17T03:09Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 7.7,
+    "budget_used_hours_7d": 27.8,
+    "productive_min": 15,
+    "deliverables": [
+     "map_item:S3",
+     "pr:#378",
+     "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
+     "correction:66c7ba2",
+     "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "scout SC3: 6 candidates, 1 reopened (S3); sweep draft-review +0 and publish-ready +0 (no drafts-only page); watch items' Search Console reopen conditions re-tested: S3 met, T2 not met (no query names a North Shore town); plan cooling until 03:09Z; live-accuracy and asset-gaps due 03:15Z; fallback resting until 04:03Z; frontier not due; no project step or lens due; package done today, next 14:00Z; ACQ-1009 waiting on Joseph",
+    "resume_when": "2026-12-17T03:09Z planner cooldown ends and 03:15Z sweeps; or a merge of #378",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 187,
+     "ready_end": 187,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbrBaKpdxAfXjrMF6B",
     "start_utc": "2026-12-17T00:58Z",
@@ -42504,126 +42580,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSc4zWoQqQuG2w1qLNa",
-    "start_utc": "2026-12-14T00:56Z",
-    "end_utc": "2026-12-14T01:04Z",
-    "launch": "completion of cse_014eaiSdNR3AmaSCkkRMChcw",
-    "time_by_kind": {
-     "tasks": 6,
-     "lab": 1,
-     "close": 1
-    },
-    "helper": {
-     "calls": 32,
-     "chars": 69418,
-     "status_calls": 3,
-     "status_chars": 42196,
-     "refused": 2
-    },
-    "procedure": {
-     "core": "4",
-     "annexes": [],
-     "annex_chars": 0
-    },
-    "outcome": "Worked: audit of the live cost calculator holds (ACQ-1017); 2027 Medicare Savings Program limits queued (ACQ-1018); stopped: context-full; resume: next session at once (lab lens assets)",
-    "done": 1,
-    "changed": 3,
-    "tasks": "ACQ-1017 done, ACQ-1018 waiting_on_data",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T03:36Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 9.4,
-    "budget_used_hours_7d": 30.7,
-    "productive_min": 2,
-    "deliverables": [
-     "audit:ops/reviews/live/senior-care-cost-calculator.md",
-     "lab:experiments built task:ACQ-1017, packet:ops/reviews/live/senior-care-cost-calculator.md",
-     "lab:calendar built task:ACQ-1018"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85K-character v4.4.1 procedure read in full from Airtable, the addenda, status and the project, lab, queue and growth records needed to avoid repeats. Lab: experiments (beyond cadence; outside look 14 Dec: City senior-services page, Evanston caregiver groups Jan 2027, EPL directory still 404, evchicago.org no link at X08's read date; built ACQ-1017 audit, holds); calendar (built ACQ-1018, 2027 MSP limits, Medicare.gov still 2026); assets started, not recorded (under 10 minutes: medicaid-pending at 5.4 has no query data, City e-news route already covered). Outlets full tonight: guide cap and DEMAND Open 3, six fix PRs queued for 14 Dec 12:00Z, stock 266/250, post slots written…",
-    "resume_when": "at once: lab lens assets; 14 Dec 12:00Z the queued PR openings (ACQ-972, 1000, 1008, 1011, 1012, 1014, 1016) and the package cut window",
-    "sweep_due_left": [],
-    "sessions_24h": 59,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "calendar",
-       "project": null
-      },
-      {
-       "lens": "experiments",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "assets"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 266,
-     "ready_end": 266,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "task:ACQ-1018",
-      "task:ACQ-1017",
-      "packet:ops/reviews/live/senior-care-cost-calculator.md"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens assets",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-17T01:03Z",
+   "written_utc": "2026-12-17T01:54Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-17T01:43Z",
-     "what": "SC3"
-    },
-    {
-     "utc": "2026-12-17T02:00Z",
-     "what": "sweep angle draft-review"
-    },
-    {
-     "utc": "2026-12-17T02:00Z",
-     "what": "sweep angle publish-ready"
-    },
     {
      "utc": "2026-12-17T03:09Z",
      "what": "planner cooldown ends"
@@ -42635,6 +42597,18 @@
     {
      "utc": "2026-12-17T03:16Z",
      "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-17T04:00Z",
+     "what": "night watch: monitoring pass"
+    },
+    {
+     "utc": "2026-12-17T04:03Z",
+     "what": "backlog discovery"
+    },
+    {
+     "utc": "2026-12-17T09:01Z",
+     "what": "monitor"
     }
    ]
   },
@@ -42713,7 +42687,7 @@
    "merged_main": "6a9b255a",
    "supervisor_note": "2026-12-16T15:30Z: #357 MERGED by the supervising session as you cut it (main 6a9b255a). Everything passed: the suites, the pay plan, the gate 381 of 381, and 207 of 207 quotations by my own fetch; I read Public Act 104-0674 in full text and found every VA rate on VA.gov. Nothing to correct. Two notes for later, neither a task: (1) the sentence 'the center told this guide on 15 December 2026 that the guide's line about it was not accurate' is right for now and goes when the center's own wording arrives; (2) the package text named what it left out and why, which made the review quick."
   },
-  "next_discovery": "Next due: SC3 at 01:43Z, sweep angles draft-review and publish-ready at 02:00Z, planner cooldown ends 03:09Z; ACQ-1201 (serious-mental-illness guide, sources added 17 Dec) and other builds ready 12:00Z. Waiting on Joseph: ACQ-1009 tour-form source tagging, one decision in the 17 Dec package.",
+  "next_discovery": "Next: planner cooldown ends 03:09Z, sweeps live-accuracy and asset-gaps 03:15Z, night watch from 04:00Z, package cut 14:00Z. PR #378 (licensed list names its memory care programs) is verified and waits for the package; ACQ-1009 (tag tour-form views) waits on Joseph.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
