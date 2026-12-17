@@ -38,3 +38,14 @@ Verdict: publish-ready after corrections
 Reader: agent in cse_014eaiSe8aN3dU7mteGueGs3
 
 Corrections applied: claude/licensed-list-memory-care 66c7ba2, 2026-12-17, cse_014eaiSe8aN3dU7mteGueGs3 (both required corrections and the recommended addition, in one commit; title shortened to "Licensed Assisted Living in Evanston and Its Memory Care Programs" to stay within the 70-character title check, description "with" for "whose record shows" to stay within 160).
+
+## Reader check 2026-12-17
+
+Checked commit 66c7ba2 on claude/licensed-list-memory-care in a clean clone. No repository file was changed. Quotecheck: 1/1 FOUND, 4 cited pages, 0 unreadable. I fetched the Alzheimer's plan PDF myself. Every internal link on the page exists on origin/main.
+
+- Title (in `<title>`, og:title and the JSON-LD headline): "Licensed Assisted Living in Evanston and Its Memory Care Programs". Source: IDPH Alzheimer's plan 2026–2029, "Quality Care Measures": "In addition, Special Care Unit (SCU) regulations exist for skilled nursing and intermediate care facilities (77 IL Adm. Code 300.7000-7080; "Subpart U"). There are basic dementia provisions in the regulations for ALFs (77 IL Adm. Code 295.4060)." The title now ties memory care to the licensed assisted living establishments and no longer calls memory care a license. Same scope.
+- Description (meta, og and JSON-LD): "Evanston's four assisted living and shared housing establishments on IDPH's lookup, read 5 Dec 2026, and the three with an Alzheimer's Special Care Program." Sources: the IDPH Assisted Living page, which says "The Division of Assisted Living is responsible for all state licensure and survey processes for Assisted Living and Shared Housing establishments", and the page body's four Facility Lookup rows, read 5 Dec 2026, of which three say Alzheimer's Special Care Program "Yes". "And shared housing" is restored. "With" in place of "whose record shows" claims nothing beyond the records. Same scope.
+- New body sentence: "This list covers only that one facility type: IDPH's Alzheimer's plan notes that Illinois also has special care unit rules for skilled nursing and intermediate care facilities, and rules for the dementia care settings of the Supportive Living Program, so dementia care in a nursing home or a supportive living setting is not on this list." Source: the plan, "Quality Care Measures", p. 30: "In addition, Special Care Unit (SCU) regulations exist for skilled nursing and intermediate care facilities (77 IL Adm. Code 300.7000-7080; "Subpart U"). … For Supportive Living Programs, there are basic special regulations that apply to the dementia care settings (89 IL Adm. Code 146.600-710)." Both the plan and the sentence limit this to Illinois, and both name the same settings. Same scope.
+
+Corrections verified
+Reader: agent in cse_014eaiSe8aN3dU7mteGueGs3

@@ -900,21 +900,6 @@
    "found_utc": "2026-12-17T00:57Z",
    "not_before_utc": "2026-12-18T14:00Z",
    "note": "17 Dec 2026: topic qualifies, but DEMAND.md ## Open already lists three topics (read on drafts 17 Dec), so no entry is written now; reopens after the daily drafts routine of 18 Dec may have moved one to Done."
-  },
-  {
-   "id": "ACQ-1262",
-   "task": "Verify the sentences commit 66c7ba2 on branch claude/licensed-list-memory-care (PR #378) changed in the page licensed-assisted-living-evanston-idph-list",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "priority": 1,
-   "key": "verify-live:licensed-assisted-living-evanston-idph-list:66c7ba2",
-   "evidence": "commit 66c7ba2 (ACQ-1261)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-17T01:52Z"
   }
  ],
  "completed": [
@@ -33086,6 +33071,31 @@
    },
    "done_utc": "2026-12-17T01:52Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1262",
+   "task": "Verify the sentences commit 66c7ba2 on branch claude/licensed-list-memory-care (PR #378) changed in the page licensed-assisted-living-evanston-idph-list",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "key": "verify-live:licensed-assisted-living-evanston-idph-list:66c7ba2",
+   "evidence": "commit 66c7ba2 (ACQ-1261)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T01:52Z",
+   "result": "Independent reader (fresh agent in this session) checked commit 66c7ba2 on PR #378: quotations 1/1 FOUND, title, description and the new sentence on nursing-home special care units and Supportive Living dementia settings each match their source (IDPH Alzheimer's plan 2026-2029, 'Quality Care Measures'; IDPH Assisted Living page) in scope; links exist on main. Corrections verified. PR #378 is ready for the package.",
+   "verdicts": [
+    "corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/licensed-assisted-living-evanston-idph-list.md"
+   },
+   "done_utc": "2026-12-17T01:54Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -33096,7 +33106,7 @@
   "picked": "ACQ-1201 waiting_on_data (note updated)",
   "why": "Worked: 3 fallback avenues, no new tasks, ACQ-1201 sources added; stopped: no-worthwhile-work; resume: SC3 at 01:43Z, sweeps at 02:00Z"
  },
- "last_verified_action": "ACQ-1261 done 2026-12-17T01:52Z: Commit 66c7ba2 on claude/licensed-list-memory-care (PR #378): title 'Licensed Assisted Living in Evanston and Its Memory Care Programs' (65 chars; the reader's…",
+ "last_verified_action": "ACQ-1262 done 2026-12-17T01:54Z: Independent reader (fresh agent in this session) checked commit 66c7ba2 on PR #378: quotations 1/1 FOUND, title, description and the new sentence on nursing-ho…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -34135,20 +34145,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe8aN3dU7mteGueGs3",
-   "utc": "2026-12-17T01:52Z",
+   "utc": "2026-12-17T01:54Z",
    "since_utc": "2026-12-17T01:41Z",
    "stock_ready_start": 187,
-   "productive_min": 13,
+   "productive_min": 15,
    "deliverables": [
     "map_item:S3",
     "pr:#378",
     "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
-    "correction:66c7ba2"
+    "correction:66c7ba2",
+    "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md"
    ],
    "time_s": {
-    "tasks": 711
+    "tasks": 780
    },
-   "mark_utc": "2026-12-17T01:52:51Z"
+   "mark_utc": "2026-12-17T01:54:00Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
