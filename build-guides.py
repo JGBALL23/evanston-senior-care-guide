@@ -8744,6 +8744,8 @@ GUIDES = [
                "knowing what level of care your parent will need once those days "
                "run out."),
         "reviewed": "2026-11-29",
+        "figures_except": ("the City of Chicago&rsquo;s SHIP help line, read "
+                           "from the City of Chicago page on 17 December 2026"),
         "listed": "2026-11-23",
         "title": "Discharged Too Soon? How a Medicare Fast Appeal Works",
         "h1": "My parent is being discharged from the hospital or from rehab too soon. Can we appeal?",
