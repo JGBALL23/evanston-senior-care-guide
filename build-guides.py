@@ -16910,11 +16910,11 @@ GUIDES = [
         "reviewed": "2026-12-05",
         "bridge": ("A license tells you a community may operate. It cannot tell you "
                    "whether its level of care is the one your parent needs."),
-        "title": "Licensed Assisted Living and Memory Care in Evanston: The State's List",
+        "title": "Licensed Assisted Living in Evanston and Its Memory Care Programs",
         "h1": "Which assisted living establishments does Illinois license in Evanston?",
-        "desc": ("The four assisted living establishments in Evanston on IDPH's "
-                 "lookup, read 5 Dec 2026, and the three whose record shows "
-                 "an Alzheimer's Special Care Program."),
+        "desc": ("Evanston's four assisted living and shared housing establishments "
+                 "on IDPH's lookup, read 5 Dec 2026, and the three with an "
+                 "Alzheimer's Special Care Program."),
         "intent": "assisted living evanston il list / licensed assisted living evanston / memory care evanston il",
         "answer": ("<strong>Four.</strong> On 5 December 2026 the Illinois Department "
                    "of Public Health&rsquo;s licensing lookup listed four Assisted "
@@ -16952,7 +16952,12 @@ GUIDES = [
                 "housing, and these records do not say which of the two an "
                 "establishment is. Memory care is not a separate license: the record "
                 "says whether an establishment has an Alzheimer&rsquo;s Special Care "
-                "Program. For what Illinois requires of dementia care in assisted "
+                "Program. This list covers only that one facility type: IDPH&rsquo;s "
+                "Alzheimer&rsquo;s plan notes that Illinois also has special care unit "
+                "rules for skilled nursing and intermediate care facilities, and rules "
+                "for the dementia care settings of the Supportive Living Program, so "
+                "dementia care in a nursing home or a supportive living setting is not "
+                "on this list. For what Illinois requires of dementia care in assisted "
                 "living, see "
                 '<a href="/guides/illinois-memory-care-assisted-living/">memory care '
                 "in Illinois assisted living</a>.</p>",
