@@ -45,7 +45,31 @@ Each is his, with the day he gave it. His words are in owner_decisions and in op
 
 ## Safeguards that stay because the platforms, the law or accuracy need them
 
-Group rules and any warning on Facebook; Gmail's own sending behaviour; Make's allowance (10,000 operations a month, eight starts an hour, the pause after a refused start, nothing bought); the usage reserve; no CAPTCHA is ever solved or bypassed; no password or token is typed or stored; no private person's name or mailbox in the public repository; every fact on a page from a source read that day; two readers before a sentence ships; the test suites, the browser gate and the quotation check before a merge; the evidence gate for tasks.
+Group rules and any warning on Facebook; Gmail's own sending behaviour; Make's allowance (10,000 operations a month, nothing bought; the numbers that guard it are in the next section, with who set each); no CAPTCHA is ever solved or bypassed; no password or token is typed or stored; no private person's name or mailbox in the public repository; every fact on a page from a source read that day; two readers before a sentence ships; the test suites, the browser gate and the quotation check before a merge; the evidence gate for tasks.
+
+## What still makes the worker wait or stop, and who set each number
+
+The owner asked for this list on 17 December 2026: "clarify the remaining usage reserve and configurable idle waiting restrictions, including their exact active settings and who authorized them." Read that day from the live settings: the helper (5.0.1), the planner's settings, Make's control record.
+
+Set by the owner:
+
+- The working day: 6 AM to 10 PM Chicago, seven days a week (12 Dec). Outside it only the monitoring look runs ("Allow essential email monitoring and urgent alerts outside that window").
+- Make looks every 15 minutes (27 Nov).
+- Nothing is bought: no usage, no Make operations (27 Nov, 11 and 12 Dec). At a real usage limit he is told at once and he decides.
+
+Set by the supervising session. He approved none of these numbers one by one. Each is his to change or remove.
+
+- **Usage reserve.** `planner/budget_hours_per_day` 16 (worker hours in a rolling 24 hours), `budget_margin_minutes` 45, `budget_resume_minutes` 90, no weekly limit. The mechanism is the supervising session's (23 Nov). Its number followed his words each time: none after "It shouldn't be capped" (29 Nov), 8 after "Fine 7 hours of actual progress" (2 Dec), 16 after "approximately 16 hours of meaningful autonomous work per day" (11 Dec). **In force: nothing.** Since his working day began (13 Dec) the helper applies no reserve inside it and refuses a close for usage-reserve while work is eligible. The number would count only if the working day were switched off.
+- **After a session that closes saying nothing is worth doing:** the next start is 15 minutes after its report (`NEXT_CHECK_MIN`, 17 Dec). Make looks on a fixed 15-minute grid, so the start comes at the second look, about 30 minutes after the start before it: seven of seven such closes on the afternoon of 17 Dec.
+- **After a session that had work and moved nothing:** 30 minutes (`planner/retry_minutes`, 11 Dec; since 17 Dec it no longer doubles). It did not happen on 17 Dec.
+- **Idle floor** (`planner/idle_wake_floor_minutes`): 0, off since 11 Dec, and off when the setting is missing.
+- **The last 20 minutes of the working day** start no new session (`chain_stop_minutes`, 13 Dec).
+- **At night** one monitoring look every 5 hours (`night_monitor_hours`, 13 Dec). While nothing else is eligible the next start is the next dated item, not sooner than 30 minutes and not later than 48 hours.
+- **A session told of a usage limit** closes and asks for 120 minutes (procedure, 23 Nov). Make's own watch writes to the owner at once (11 Dec).
+- **Make's control record** (23 and 27 Nov, 1 Dec): at most 8 starts an hour (the platform allows 30); after a start the platform refuses, no start for 30, 60, 120, 240, then 360 minutes; a session that never reports counts as stopped after 220 minutes (a session may run 170); at most 150 operations a day of the record's period for starts and reports, about 27 sessions. Make's own idle check and its pickup are 0 and 0: off.
+- **The lock:** a session that dies holding it blocks the next for up to 90 minutes.
+
+What the numbers come to. The Make plan gives 10,000 operations a month. The 15-minute looks and the watches use about 140 a day (measured 1 to 17 Dec); the rest pays for about 34 session starts a day, one every half hour of the working day. On the afternoon of 17 Dec the worker started that often and seven sessions of eight closed saying nothing was worth doing: worker time is not what holds the business back, and more starts would spend operations without bringing a visitor. The ceiling of 150 operations (about 27 starts) is lower than what the plan pays for. Until 20 Dec the unused allowance of earlier days covers the difference (1,009 operations on 17 Dec); from 21 Dec, when the record's period restarts, a day at that pace would reach the ceiling in the afternoon and the starts would pause until 6 PM Chicago.
 
 ## Removed on 17 December 2026
 

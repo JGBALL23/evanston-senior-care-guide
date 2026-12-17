@@ -123,12 +123,15 @@ WORKSTREAM_LANE = {"build": "build", "assets": "build", "content": "build", "pub
 # inside a window; the retry that doubled while sessions moved nothing; the close that demanded sprint after sprint
 # until a session's time was up. The fields that held those clocks (cooldown_until_utc, exhausted_until_utc,
 # rest_until_utc, always_on, per_day) are no longer read as gates: no setting brings one back.
-# KEPT (his, or a safeguard he named): the operating window; the usage reserve; Make's limits; the evidence gate for
+# KEPT: the operating window (his); the usage reserve (not applied inside it) and Make's limits: numbers of the
+# supervising session, listed with their dates in ops/GOVERNANCE.md, his to change; the evidence gate for
 # tasks; readers, annexes and the daily package; the page limits he agreed to on 29 Nov 2026. And one thing at the
 # close: a session that says nothing is worth doing has looked first: one real lab look (v5.0.1: quick explore
 # records alone do not count; the first v5.0 session made seven +0 records in six minutes and was about to close).
-# AFTER SUCH A CLOSE Make starts the next session at its next 15-minute check (NEXT_CHECK_MIN), as the owner had it
-# set on 29 Nov 2026; nothing chains a session that has just said there is nothing to do, and nothing rests it either.
+# AFTER SUCH A CLOSE the next start is NEXT_CHECK_MIN minutes after the report: a number of the supervising session
+# (17 Dec 2026), not the owner's. Make looks on a fixed 15-minute grid (his, 27 Nov 2026), so the start comes at the
+# second look, about 30 minutes after the start before it. Nothing chains a session that has just said there is
+# nothing to do, and nothing rests it either. Every wait and its source: ops/GOVERNANCE.md.
 WAKE_MIN, WAKE_MAX, WAKE_DEFAULT, WAKE_RETRY = 30, 2880, 720, 120
 NEXT_CHECK_MIN = 15
 NO_REST_PATHS = ("planner/stock/rest_until_utc", "planner/fallback/exhausted_until_utc",
