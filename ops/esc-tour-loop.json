@@ -880,23 +880,19 @@
    "note": "17 Dec 2026: topic qualifies under DEMAND.md evidence (questions families asked in public on a family-caregiver forum and a legal Q&A site, read 17 Dec 2026: parent must move to assisted living or a nursing home mid-lease) but DEMAND.md ## Open already lists three topics, so the annex allows none; building it here is not possible honestly: ilga.gov (735 ILCS 5/9-213.1) did not connect and the Evanston RLTO text (cityofevanston.org, municode) returned 403 from this environment, and a legal page needs both read. Recheck when DEMAND Open has room or the sources can be read; then add the line or build as a review PR against main."
   },
   {
-   "id": "ACQ-1241",
-   "task": "Build the guide as a review pull request against main (cites ilga.gov): 'My parent has heart failure: can an Illinois assisted living take them, or is it a nursing home?' Modelled on parkinsons-assisted-living-or-nursing-home-illinois: what 210 ILCS 9/75 and 77 Ill. Adm. Code 295.2000 bar (they name care needs, not diagnoses: 5 or more skilled nursing visits a week, total assistance with 2+ ADLs, IV therapy, stage 3-4 pressure ulcers, the terms for licensed professionals) and what that means for daily weights, fluid limits, diuretics and home oxygen; Medicare after a heart-failure hospital stay (home health: part-time skilled nursing and homebound; Part B cardiac rehab lists 'stable chronic heart failure'; SNF 3-day inpatient rule, 2026 costs); can they live alone; tour questions; links to who-to-call, home-care-or-assisted-living and medicare-durable-medical-equipment-coverage (oxygen). Read every statute and rule sentence at ilga.gov yourself before writing it.",
+   "id": "ACQ-1242",
+   "task": "Review heart-failure-assisted-living-or-nursing-home-illinois under the review rules",
    "workstream": "build",
    "lane": "build",
-   "source": "plan",
-   "key": "build:heart-failure-assisted-living-or-nursing-home-illinois",
-   "evidence": "Search autocomplete, search engine, 17 Dec 2026: 'congestive heart failure assisted living', 'can someone with heart failure live alone', 'should someone with heart failure live alone', 'can someone with congestive heart failure live alone', 'how long can an elderly person live with heart failure'. Sources read 17 Dec 2026 (sub-agent): medicare.gov home-health-services, cardiac-rehabilitation-programs ('Stable chronic heart failure'), skilled-nursing-facility-snf-care; 210 ILCS 9/75 and 77 IAC 295.2000 via FindLaw and Cornell (ilga.gov gave 403 to the sub-agent: must be re-read at ilga before writing). Competitor gap: no Illinois-specific page found; only a Cleveland provider page and a Brookdale blog. No guide on main (112 guides) or drafts mentions heart failure.",
-   "expected_tour_acquisition_value": "Heart failure is a common reason a parent's move is discussed after a hospital stay; a first-screen answer to 'assisted living or nursing home' meets families at the decision stage and links to the tour checklist and who-to-call; feeds Q1-2 decision-stage questions",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
+   "source": "followup",
+   "key": "review:heart-failure-assisted-living-or-nursing-home-illinois",
+   "priority": 1,
+   "evidence": "build commit 4395edf on claude/guide-heart-failure-assisted-living (PR #376)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "A review PR against main with the guide built by build-guides.py, all site suites passing, every statute sentence quoted from ilga.gov and checked by quotecheck, plus the review and verify tasks queued under the review annex; or a recorded verdict that the sources do not support the page.",
-   "score": 3.0,
+   "done_when": "packet at ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md with its counts and verdict",
    "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-17T00:22Z"
+   "found_utc": "2026-12-17T00:28Z"
   }
  ],
  "completed": [
@@ -32594,6 +32590,42 @@
    },
    "done_utc": "2026-12-17T00:16Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1241",
+   "task": "Build the guide as a review pull request against main (cites ilga.gov): 'My parent has heart failure: can an Illinois assisted living take them, or is it a nursing home?' Modelled on parkinsons-assisted-living-or-nursing-home-illinois: what 210 ILCS 9/75 and 77 Ill. Adm. Code 295.2000 bar (they name care needs, not diagnoses: 5 or more skilled nursing visits a week, total assistance with 2+ ADLs, IV therapy, stage 3-4 pressure ulcers, the terms for licensed professionals) and what that means for daily weights, fluid limits, diuretics and home oxygen; Medicare after a heart-failure hospital stay (home health: part-time skilled nursing and homebound; Part B cardiac rehab lists 'stable chronic heart failure'; SNF 3-day inpatient rule, 2026 costs); can they live alone; tour questions; links to who-to-call, home-care-or-assisted-living and medicare-durable-medical-equipment-coverage (oxygen). Read every statute and rule sentence at ilga.gov yourself before writing it.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:heart-failure-assisted-living-or-nursing-home-illinois",
+   "evidence": "Search autocomplete, search engine, 17 Dec 2026: 'congestive heart failure assisted living', 'can someone with heart failure live alone', 'should someone with heart failure live alone', 'can someone with congestive heart failure live alone', 'how long can an elderly person live with heart failure'. Sources read 17 Dec 2026 (sub-agent): medicare.gov home-health-services, cardiac-rehabilitation-programs ('Stable chronic heart failure'), skilled-nursing-facility-snf-care; 210 ILCS 9/75 and 77 IAC 295.2000 via FindLaw and Cornell (ilga.gov gave 403 to the sub-agent: must be re-read at ilga before writing). Competitor gap: no Illinois-specific page found; only a Cleveland provider page and a Brookdale blog. No guide on main (112 guides) or drafts mentions heart failure.",
+   "expected_tour_acquisition_value": "Heart failure is a common reason a parent's move is discussed after a hospital stay; a first-screen answer to 'assisted living or nursing home' meets families at the decision stage and links to the tour checklist and who-to-call; feeds Q1-2 decision-stage questions",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review PR against main with the guide built by build-guides.py, all site suites passing, every statute sentence quoted from ilga.gov and checked by quotecheck, plus the review and verify tasks queued under the review annex; or a recorded verdict that the sources do not support the page.",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-17T00:22Z",
+   "result": "Review PR #376 (claude/guide-heart-failure-assisted-living, head 4395edf) adds the guide heart-failure-assisted-living-or-nursing-home-illinois: 210 ILCS 9/75 (a), (c)(3), (5), (7), (14), (d), (e), (f) and 77 IAC 295.2000, read at ftp.ilga.gov 17 Dec 2026 (neither names heart failure, daily weights, fluid limits or oxygen); Original Medicare after a hospital stay (SNF 3-day rule and 2026 costs, home health, Part B cardiac rehab 'Stable chronic heart failure', oxygen); long-term care not covered; eight tour questions. Named from the Parkinson's and hospital-discharge guides. build ok, test.js 837/837, check-guides 9055/9055, citations: the guide's 7 all 200 (7 dead elsewhere, pre-existing), mobile-nav SKIPPED, quotecheck 21/21 FOUND. Independent review queued (ACQ-1242).",
+   "sources": [
+    "https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K75.html",
+    "https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20000R.html",
+    "https://www.medicare.gov/coverage/cardiac-rehabilitation-programs",
+    "https://www.medicare.gov/coverage/home-health-services",
+    "https://www.medicare.gov/coverage/skilled-nursing-facility-snf-care",
+    "https://www.medicare.gov/coverage/long-term-care",
+    "https://www.medicare.gov/coverage/oxygen-equipment-accessories"
+   ],
+   "lesson": "ilga.gov needs ops/certs intermediate: curl --cacert (ca-bundle + sectigo pem) works.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #376"
+   },
+   "done_utc": "2026-12-17T00:29Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -32604,7 +32636,7 @@
   "picked": "ACQ-1237 waiting_on_data, ACQ-1238 done, ACQ-1239 done (reopened), ACQ-1240 done (verified)",
   "why": "Worked: review PR #375 (Spanish HFS brochures in the live language guide, reader-reopened then verified); 5 fallback avenues, +2 tasks; stopped: no-worthwhile-work; resume: SC3 01:43Z and sweeps from 02:00Z"
  },
- "last_verified_action": "ACQ-1238 done 2026-12-17T00:16Z: Review PR #375 (claude/limited-english-spanish-brochures-20261217, head 50529b0) against main: the live guide parent-limited-english-interpreter-illinois gets …",
+ "last_verified_action": "ACQ-1241 done 2026-12-17T00:29Z: Review PR #376 (claude/guide-heart-failure-assisted-living, head 4395edf) adds the guide heart-failure-assisted-living-or-nursing-home-illinois: 210 ILCS 9/75 …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -33642,15 +33674,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScXLHQECSs7PFWYwZi",
-   "utc": "2026-12-17T00:22Z",
+   "utc": "2026-12-17T00:29Z",
    "since_utc": "2026-12-17T00:19Z",
    "stock_ready_start": 187,
-   "productive_min": 4,
+   "productive_min": 10,
    "time_s": {
     "discovery: nothing found": 179,
-    "discovery": 52
+    "discovery": 52,
+    "tasks": 378
    },
-   "mark_utc": "2026-12-17T00:22:51Z"
+   "mark_utc": "2026-12-17T00:29:09Z",
+   "deliverables": [
+    "guide:PR #376"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
@@ -42342,9 +42378,10 @@
      360,
      361,
      370,
-     375
+     375,
+     376
     ],
-    "owner_open": 17,
+    "owner_open": 18,
     "cooldown_until_utc": "2026-12-17T03:09Z",
     "last_planned_utc": "2026-12-16T15:09Z",
     "last_plan_result": "16 Dec 15:3xZ: five guides built today (PRs #352, #358, #359, #360, #361); under the CAPACITY rule a further page idea today goes to DEMAND.md, not a build task, and families, placements, search and partners come before another page. No new evidence beyond the two built this session. Nothing added.",
