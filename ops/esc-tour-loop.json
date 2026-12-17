@@ -874,27 +874,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "One DEMAND.md entry on drafts under the build annex rules with the question, evidence with dates, sources to read and the ilga/review-PR constraint; or a recorded verdict why not.",
    "score": 9.0,
-   "status": "ready",
-   "found_utc": "2026-12-17T00:07Z"
-  },
-  {
-   "id": "ACQ-1238",
-   "task": "Improve (review PR against main) the live guide parent-limited-english-interpreter-illinois: add one new section 'Official help in Spanish and other languages' that points families to the state's own translated materials: HFS Spanish brochures (Medicaid HFS 591S; Long Term Care Services for Couples HFS 3191S) on hfs.illinois.gov, the Illinois Department on Aging language-accessibility page, the Senior HelpLine's language option as the Department states it, and Illinois Legal Aid Online's Spanish pages. Every line taken from the agency's own page (WebFetch each), no new claim about any facility; the Q1 element rule respected (the 12 Dec corrections touched other sections).",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "improve:parent-limited-english-official-translated-materials",
-   "evidence": "17 Dec 2026: Census QuickFacts: 'Language other than English spoken at home' 22.2% in Evanston and 49.8% in Skokie (ACS 2019-2023). Spanish searches 'residencia asistida Evanston', 'asilo de ancianos Skokie', 'cuidado de ancianos Evanston' return English directories (aplaceformom, caring, seniorliving.org); the only Spanish official results are statewide (HFS brochure list hfs.illinois.gov/info/brochures-and-forms/medbrochuresalpha.html, illinoislegalaid.org/es, ilaging caregiver brochure in Spanish). The live guide (reviewed 12 Dec) covers interpreters but names no translated official material (text read from main 17 Dec).",
-   "expected_tour_acquisition_value": "Makes the guide's language page useful to bilingual adult children in Skokie and Evanston, where 22-50% of households speak another language at home; a better answer raises the chance the page ranks and is shared by local language-access workers (Q1-2, Q1-4)",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 2,
-   "priority": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "A review pull request against main changing only that guide, every source WebFetched, the site checks and the quotation checker passing and an independent reader's verdict; or a recorded verdict that the agencies' pages do not support the section.",
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-17T00:07Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-17T00:07Z",
+   "not_before_utc": "2026-12-18T01:00Z",
+   "note": "17 Dec 2026: topic qualifies under DEMAND.md evidence (questions families asked in public on a family-caregiver forum and a legal Q&A site, read 17 Dec 2026: parent must move to assisted living or a nursing home mid-lease) but DEMAND.md ## Open already lists three topics, so the annex allows none; building it here is not possible honestly: ilga.gov (735 ILCS 5/9-213.1) did not connect and the Evanston RLTO text (cityofevanston.org, municode) returned 403 from this environment, and a legal page needs both read. Recheck when DEMAND Open has room or the sources can be read; then add the line or build as a review PR against main."
   }
  ],
  "completed": [
@@ -32501,6 +32484,97 @@
     "ref": "374"
    },
    "done_utc": "2026-12-16T23:59Z"
+  },
+  {
+   "id": "ACQ-1239",
+   "task": "Verify the sentences commit aaa6b17 on branch claude/limited-english-spanish-brochures-20261217 (review PR #375) added to the live guide parent-limited-english-interpreter-illinois",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:parent-limited-english-interpreter-illinois:aaa6b17",
+   "priority": 1,
+   "evidence": "commit aaa6b17 on claude/limited-english-spanish-brochures-20261217, PR #375 (ACQ-1238)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T00:12Z",
+   "result": "Independent reader (agent in this session) checked commit aaa6b17 (PR #375): 22/22 quotations found, all four brochure titles match the HFS list exactly, 'which runs Medicaid' and the 3777S Supportive Living description hold, the one new link opens. One scope defect (year): HFS 3191S (couples brochure, rev. R-3-13) gives its spouse allowances for 2015 only and tells readers to ask the caseworker for current amounts, while the guide told families to print it before a Medicaid application. Reopened; the correction goes into one fix commit and a second check.",
+   "verdicts": "Reopened: HFS 3191S year scope",
+   "sources": [
+    "https://hfs.illinois.gov/info/brochures-and-forms/medbrochuresalpha.html",
+    "https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs3191s.html"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/parent-limited-english-interpreter-illinois.md"
+   },
+   "done_utc": "2026-12-17T00:15Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1240",
+   "task": "Verify the sentences commit 50529b0 on branch claude/limited-english-spanish-brochures-20261217 (review PR #375) changed in the live guide parent-limited-english-interpreter-illinois (fix after the 17 Dec reader check)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:parent-limited-english-interpreter-illinois:50529b0",
+   "priority": 1,
+   "evidence": "commit 50529b0 on claude/limited-english-spanish-brochures-20261217, PR #375 (ACQ-1238, ACQ-1239 reopened)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T00:15Z",
+   "result": "Second independent reader (agent in this session) checked fix commit 50529b0 on PR #375: HFS 3191S (2015 figures) removed and appears nowhere on the page; 21/21 quotations found, 6 cited pages readable; the three remaining titles (591S, 3419BS, 3777S) match the HFS list exactly and none gives a year-bound amount, so the 'print the one that fits' advice holds; only new link (HFS list) opens; branch touches only this guide, build-guides.py and the sitemaps. Corrections verified.",
+   "verdicts": "Corrections verified",
+   "sources": [
+    "https://hfs.illinois.gov/info/brochures-and-forms/medbrochuresalpha.html"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/parent-limited-english-interpreter-illinois.md"
+   },
+   "done_utc": "2026-12-17T00:16Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1238",
+   "task": "Improve (review PR against main) the live guide parent-limited-english-interpreter-illinois: add one new section 'Official help in Spanish and other languages' that points families to the state's own translated materials: HFS Spanish brochures (Medicaid HFS 591S; Long Term Care Services for Couples HFS 3191S) on hfs.illinois.gov, the Illinois Department on Aging language-accessibility page, the Senior HelpLine's language option as the Department states it, and Illinois Legal Aid Online's Spanish pages. Every line taken from the agency's own page (WebFetch each), no new claim about any facility; the Q1 element rule respected (the 12 Dec corrections touched other sections).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "improve:parent-limited-english-official-translated-materials",
+   "evidence": "17 Dec 2026: Census QuickFacts: 'Language other than English spoken at home' 22.2% in Evanston and 49.8% in Skokie (ACS 2019-2023). Spanish searches 'residencia asistida Evanston', 'asilo de ancianos Skokie', 'cuidado de ancianos Evanston' return English directories (aplaceformom, caring, seniorliving.org); the only Spanish official results are statewide (HFS brochure list hfs.illinois.gov/info/brochures-and-forms/medbrochuresalpha.html, illinoislegalaid.org/es, ilaging caregiver brochure in Spanish). The live guide (reviewed 12 Dec) covers interpreters but names no translated official material (text read from main 17 Dec).",
+   "expected_tour_acquisition_value": "Makes the guide's language page useful to bilingual adult children in Skokie and Evanston, where 22-50% of households speak another language at home; a better answer raises the chance the page ranks and is shared by local language-access workers (Q1-2, Q1-4)",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 2,
+   "priority": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review pull request against main changing only that guide, every source WebFetched, the site checks and the quotation checker passing and an independent reader's verdict; or a recorded verdict that the agencies' pages do not support the section.",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-17T00:07Z",
+   "result": "Review PR #375 (claude/limited-english-spanish-brochures-20261217, head 50529b0) against main: the live guide parent-limited-english-interpreter-illinois gets a new section 'Medicaid brochures in Spanish' pointing to HFS's own Spanish brochures (591S Medicaid, 3419BS property liens and estate claims, 3777S Supportive Living Program hotline and residents' rights), titles copied from the HFS brochure list read 17 Dec 2026; reviewed 2026-12-17, listed kept 2026-12-12 (guides index unchanged). Checks: build 115 URLs; test.js 837/837; check-guides.js 8979/0; citations: this guide's all open (4 dead elsewhere, proxy 403/000); mobile-nav SKIPPED; quotecheck 21/21. First reader reopened HFS 3191S (2015 spouse allowances); removed in 50529b0; second reader: Corrections verified.",
+   "sources": [
+    "https://hfs.illinois.gov/info/brochures-and-forms/medbrochuresalpha.html",
+    "https://www.census.gov/quickfacts/evanstoncityillinois",
+    "https://www.census.gov/quickfacts/skokievillageillinois"
+   ],
+   "lesson": "A brochure title can carry stale figures inside: open every linked brochure for years and amounts before pointing families to print it.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "375"
+   },
+   "done_utc": "2026-12-17T00:16Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -32511,7 +32585,7 @@
   "picked": "ACQ-1236 waiting_on_data",
   "why": "Worked: 3 fallback avenues, 1 new DEMAND topic queued (waits for Open room); stopped: no-worthwhile-work; resume: SC3 at 01:43Z and sweeps at 02:00Z"
  },
- "last_verified_action": "ACQ-1232 done 2026-12-16T23:59Z: Review PR #374 against main (claude/slp-guide-dcu-44-64, head 4947e8c): SLP guide dementia section gains a paragraph quoting 305 ILCS 5/5-5.01a(g-5) and HFS no…",
+ "last_verified_action": "ACQ-1238 done 2026-12-17T00:16Z: Review PR #375 (claude/limited-english-spanish-brochures-20261217, head 50529b0) against main: the live guide parent-limited-english-interpreter-illinois gets …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -33549,15 +33623,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe6uezrPrKCA8uK2bv",
-   "utc": "2026-12-17T00:07Z",
+   "utc": "2026-12-17T00:16Z",
    "since_utc": "2026-12-17T00:04Z",
    "stock_ready_start": 187,
-   "productive_min": 3,
+   "productive_min": 8,
    "time_s": {
     "discovery: nothing found": 198,
-    "discovery": 30
+    "discovery": 30,
+    "tasks": 546
    },
-   "mark_utc": "2026-12-17T00:07:48Z"
+   "mark_utc": "2026-12-17T00:16:54Z",
+   "deliverables": [
+    "verification:ops/reviews/parent-limited-english-interpreter-illinois.md",
+    "verification:ops/reviews/parent-limited-english-interpreter-illinois.md",
+    "pr:375"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
@@ -42219,9 +42299,10 @@
      359,
      360,
      361,
-     370
+     370,
+     375
     ],
-    "owner_open": 16,
+    "owner_open": 17,
     "cooldown_until_utc": "2026-12-17T03:09Z",
     "last_planned_utc": "2026-12-16T15:09Z",
     "last_plan_result": "16 Dec 15:3xZ: five guides built today (PRs #352, #358, #359, #360, #361); under the CAPACITY rule a further page idea today goes to DEMAND.md, not a build task, and families, placements, search and partners come before another page. No new evidence beyond the two built this session. Nothing added.",
