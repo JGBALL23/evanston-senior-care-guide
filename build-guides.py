@@ -6971,7 +6971,7 @@ GUIDES = [
                    "from knowing which kind of care your veteran parent needs "
                    "now: help at home, a respite stay, assisted living or a "
                    "nursing home."),
-        "reviewed": "2026-12-15",
+        "reviewed": "2026-12-16",
         # Search title (ESCG worker ACQ-284, 29 Nov 2026): the Search Console read
         # of 25 Nov shows this page for "does va pay for nursing home" and "does
         # the va help with nursing home costs" (20 impressions, position 45, 0
@@ -7012,13 +7012,22 @@ GUIDES = [
                 "managed by the state.</p>",
                 "<p>VA&rsquo;s Community Living Center page is direct: "
                 "&ldquo;A Community Living Center (CLC) is a VA Nursing "
-                "Home.&rdquo; It offers nursing-home-level care, including "
-                "help with activities of daily living and 24-hour skilled "
-                "nursing care, and the page says a CLC &ldquo;resembles "
-                "&lsquo;home&rsquo; as much as possible,&rdquo; with "
-                "family-friendly places for visiting, rooms veterans are "
-                "invited to decorate, and pets allowed to visit or live "
-                "there.</p>",
+                "Home.&rdquo; It offers nursing home level of care, which the "
+                "page says &ldquo;includes help with activities of daily "
+                "living and skilled nursing and medical care.&rdquo; The page "
+                "says Community Living Centers "
+                "&ldquo;are designed to feel as much like home as "
+                "possible&rdquo;: veterans are encouraged to personalize "
+                "their living spaces and spend time with family and friends, "
+                "and &ldquo;Pets may be allowed to visit and, in some "
+                "circumstances, live in the Community Living Center.&rdquo; "
+                "Special care for veterans with dementia or other cognitive "
+                "deficits, respite care, and palliative "
+                "and hospice care are on the page&rsquo;s list of services "
+                "that only some Community Living Centers provide, and it says: "
+                "&ldquo;Not all VA Community Living Centers provide all "
+                "services, so contact your local VA medical center to find "
+                "out.&rdquo;</p>",
                 "<p>For a Community Living Center or a community nursing "
                 "home, VA&rsquo;s long-term care overview says VA provides the "
                 "care &ldquo;IF you meet certain eligibility criteria "
@@ -10120,7 +10129,8 @@ GUIDES = [
         "bridge": ("Sorting out coverage for a move is a different question from "
                    "knowing what kind of care your parent will need once they "
                    "are here."),
-        "reviewed": "2026-11-28",
+        "reviewed": "2026-12-17",
+        "listed": "2026-11-28",
         "title": "Moving a Parent to Illinois: Medicare and Medicaid First Steps",
         "h1": "Moving a parent to Illinois from another state: what happens to Medicare and Medicaid?",
         "desc": ("Medicare goes with your parent; Medicaid does not. The plan "
@@ -10232,9 +10242,10 @@ GUIDES = [
                 "provides health coverage for Illinois residents who meet certain "
                 "eligibility criteria including income limits and immigration "
                 "status.&rdquo; For an older parent, the HFS coverage group is Aid to "
-                "the Aged Blind or Disabled: &ldquo;Aid to the Aged Blind or Disabled "
-                "(AABD) provides health coverage to people who are age 65 or older, "
-                "or are blind, or have a disability.&rdquo; HFS suggests a quick "
+                "the Aged, Blind or Persons with Disabilities: &ldquo;Aid to the Aged, "
+                "Blind or Persons with Disabilities (AABD) provides health coverage "
+                "to people who are aged 65 or older, or are blind, or have a "
+                "disability.&rdquo; HFS suggests a quick "
                 "screening first, which asks for basic information about your "
                 "household and income, but adds: "
                 "&ldquo;Even if the screening tool says you may qualify for Medicaid, "
@@ -22351,7 +22362,8 @@ GUIDES = [
     # publish batch, cse_014eaiScu1mPqg7NDDiYtPvs), per ops/reviews/younger-onset-dementia-care-illinois.md.
     {
         "slug": "younger-onset-dementia-care-illinois",
-        "reviewed": "2026-12-15",
+        "reviewed": "2026-12-17",
+        "listed": "2026-12-15",
         "title": "Younger-Onset Dementia: Care and Age Limits in Illinois",
         "h1": "Dementia that began before 65: will Illinois assisted living or memory care take someone that young, and who pays?",
         "desc": ("Illinois' assisted living page sets no minimum age, Medicare "
@@ -22480,7 +22492,8 @@ GUIDES = [
                 "<p><strong>Medicaid for seniors and people with "
                 "disabilities.</strong> HFS says of its Medical Benefits "
                 "program: &ldquo;This program is sometimes called Aid to the "
-                "Aged, Blind, or Disabled (AABD) medical benefits.&rdquo; You may "
+                "Aged, Blind or Persons with Disabilities (AABD) medical "
+                "benefits.&rdquo; You may "
                 "qualify for it if &ldquo;You are age 65 or older, or blind or "
                 "have a permanent disability&rdquo;, along with income and other "
                 "limits on that page. That page covers this one program, not "
