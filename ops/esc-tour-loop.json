@@ -857,6 +857,44 @@
    "found_utc": "2026-12-17T00:03Z",
    "not_before_utc": "2026-12-18T14:00Z",
    "note_1217": "DEMAND.md ## Open already holds three topics (read 17 Dec 2026 00:05Z); the lane allows at most three open. Add when the drafts routine takes one (next run 17 Dec 12:00Z) and Open has room."
+  },
+  {
+   "id": "ACQ-1237",
+   "task": "Demand topic (DEMAND.md entry on drafts): 'My parent rents in Evanston and must move to assisted living or a nursing home mid-lease: what Illinois and Evanston rules allow.' Record the question, the evidence and the source constraints: no statutory early-termination right for a care move was found; Illinois Legal Aid Online says the tenant owes rent for the whole term if they move early unless both sides agree; landlord's duty to mitigate is in 735 ILCS 5/9-213.1 (ilga host, so any guide goes as a review PR against main); Evanston RLTO (amended, in force 1 Jan 2025) must be read for termination or death-of-tenant provisions before any sentence is written.",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:parent-renter-lease-moving-into-care",
+   "evidence": "17 Dec 2026: Illinois Legal Aid Online 'Ending a lease' (illinoislegalaid.org/legal-information/ending-lease) read: 'Getting out of a lease can be difficult unless both parties agree' and 'the tenant must pay rent for the entire lease term even if they move out early'; nothing on care-facility moves. Top five web results for 'break lease move to assisted living Illinois': turbotenant, getjerry, doorloop, caretaker, womenslaw; none local or official. No existing guide on main or drafts covers a renting parent's lease (checked the 117 guide slugs).",
+   "expected_tour_acquisition_value": "Answers a decision-stage blocker (double rent during the move) for Evanston's many older renters, a page families reach while timing an assisted living move; feeds Q1-2 decision-stage questions",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "priority": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "One DEMAND.md entry on drafts under the build annex rules with the question, evidence with dates, sources to read and the ilga/review-PR constraint; or a recorded verdict why not.",
+   "score": 9.0,
+   "status": "ready",
+   "found_utc": "2026-12-17T00:07Z"
+  },
+  {
+   "id": "ACQ-1238",
+   "task": "Improve (review PR against main) the live guide parent-limited-english-interpreter-illinois: add one new section 'Official help in Spanish and other languages' that points families to the state's own translated materials: HFS Spanish brochures (Medicaid HFS 591S; Long Term Care Services for Couples HFS 3191S) on hfs.illinois.gov, the Illinois Department on Aging language-accessibility page, the Senior HelpLine's language option as the Department states it, and Illinois Legal Aid Online's Spanish pages. Every line taken from the agency's own page (WebFetch each), no new claim about any facility; the Q1 element rule respected (the 12 Dec corrections touched other sections).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "improve:parent-limited-english-official-translated-materials",
+   "evidence": "17 Dec 2026: Census QuickFacts: 'Language other than English spoken at home' 22.2% in Evanston and 49.8% in Skokie (ACS 2019-2023). Spanish searches 'residencia asistida Evanston', 'asilo de ancianos Skokie', 'cuidado de ancianos Evanston' return English directories (aplaceformom, caring, seniorliving.org); the only Spanish official results are statewide (HFS brochure list hfs.illinois.gov/info/brochures-and-forms/medbrochuresalpha.html, illinoislegalaid.org/es, ilaging caregiver brochure in Spanish). The live guide (reviewed 12 Dec) covers interpreters but names no translated official material (text read from main 17 Dec).",
+   "expected_tour_acquisition_value": "Makes the guide's language page useful to bilingual adult children in Skokie and Evanston, where 22-50% of households speak another language at home; a better answer raises the chance the page ranks and is shared by local language-access workers (Q1-2, Q1-4)",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 2,
+   "priority": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review pull request against main changing only that guide, every source WebFetched, the site checks and the quotation checker passing and an independent reader's verdict; or a recorded verdict that the agencies' pages do not support the section.",
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-17T00:07Z"
   }
  ],
  "completed": [
@@ -33511,9 +33549,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe6uezrPrKCA8uK2bv",
-   "utc": "2026-12-17T00:04Z",
+   "utc": "2026-12-17T00:07Z",
    "since_utc": "2026-12-17T00:04Z",
-   "stock_ready_start": 187
+   "stock_ready_start": 187,
+   "productive_min": 3,
+   "time_s": {
+    "discovery: nothing found": 198,
+    "discovery": 30
+   },
+   "mark_utc": "2026-12-17T00:07:48Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
@@ -43011,6 +43055,36 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-17T00:07Z",
+     "run": "cse_014eaiSe6uezrPrKCA8uK2bv",
+     "key": "search-spanish-language-senior-care-evanston-skokie",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Read 17 Dec 2026: five Spanish queries (residencia asistida Evanston; cuidado de ancianos Evanston; vida asistida Illinois Medicaid; asilo de ancianos Skokie; ayuda para cuidar a mis padres Illinois): top results English directories or statewide Spanish PDFs (AARP espanol, HFS 591S/3191S, illinoislegalaid.org/es, ilag…"
+    },
+    {
+     "utc": "2026-12-17T00:07Z",
+     "run": "cse_014eaiSe6uezrPrKCA8uK2bv",
+     "key": "needs-parent-renter-lease-moving-into-care",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Read 17 Dec 2026: Illinois Legal Aid Online 'Ending a lease' (tenant owes rent for the whole term if moving early unless both agree; no care-facility exception); tenant-rights.com (not official): medical move only with landlord agreement; top 5 results for 'break lease move to assisted living Illinois' all commercial,…"
+    },
+    {
+     "utc": "2026-12-17T00:07Z",
+     "run": "cse_014eaiSe6uezrPrKCA8uK2bv",
+     "key": "channels-school-district-eflyer-boards",
+     "avenue": "channels",
+     "lane": null,
+     "candidates": 4,
+     "added": 0,
+     "result": "Read 17 Dec 2026 (search snippets; district65.net, eths202.org, newtrier.k12.il.us blocked our fetch): D65 community/contact page snippet: flyers 'must be student and family centered ... cannot be shared on behalf of commercial organizations'; ETHS D202 communications page: no outside-flyer channel, only a nonprofit s…"
+    },
+    {
      "utc": "2026-12-17T00:03Z",
      "run": "cse_014eaiSbdu91kUjAbKL7rLxG",
      "key": "search-senior-living-evanston-paa-questions",
@@ -44560,39 +44634,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 4 Dec 2026: Sethi, iwillteachyoutoberich.com/how-to-write-copy (Steps 1 and 3; launch post 404, not read); cloud.json Search Console queries/pages from the Make read of 2 Dec (page 1239 impressions, 0 clicks, pos 32.4; 'cover' queries ~330 impressions vs 'pay' ~260); build-guides.py on main 209f38e and its log (t…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T15:31Z",
-     "run": "cse_014eaiSf9FpfkjLajgk2jQZM",
-     "key": "frontier-f334",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 4 Dec 2026: the live tagged landing of fb-nsh-1203 on an iPhone 13 viewport (Playwright) and the page text (curl). Clean, as F665 found this morning: 200, tag kept, no errors, H1 and SHIP number on the first screen. The page does not repeat the 7 Dec deadline the post states; it delivers the SHIP help the post of…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T15:15Z",
-     "run": "cse_014eaiSf9FpfkjLajgk2jQZM",
-     "key": "frontier-f859",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 4 Dec 2026: Gmail newer_than:1d outside sent (4 threads), spam (0), bounce and auto-reply search after 2026/12/04 (0). Clean: none of the 13 addresses sent at 14:33-14:41Z bounced or auto-replied; 0 human replies; 0 tour requests. inspect-log line added. Nothing to fix.",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T15:14Z",
-     "run": "cse_014eaiSf9FpfkjLajgk2jQZM",
-     "key": "frontier-f858",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 4 Dec 2026: jamesclear.com/environment-design; the 21 ready email drafts and their proposal files; the 13 sends of 4 Dec. Newer who-to-call drafts already link the PDF directly (one step). Only em-1208c and em-1207m still send readers to the page to find the printable; both are F574 test arms (test and control), …",
      "verdict": "watch"
     }
    ],
