@@ -125,7 +125,8 @@ WORKSTREAM_LANE = {"build": "build", "assets": "build", "content": "build", "pub
 # rest_until_utc, always_on, per_day) are no longer read as gates: no setting brings one back.
 # KEPT (his, or a safeguard he named): the operating window; the usage reserve; Make's limits; the evidence gate for
 # tasks; readers, annexes and the daily package; the page limits he agreed to on 29 Nov 2026. And one thing at the
-# close: a session that says nothing is worth doing has looked first (one lab sprint, or the three avenues).
+# close: a session that says nothing is worth doing has looked first: one real lab look (v5.0.1: quick explore
+# records alone do not count; the first v5.0 session made seven +0 records in six minutes and was about to close).
 # AFTER SUCH A CLOSE Make starts the next session at its next 15-minute check (NEXT_CHECK_MIN), as the owner had it
 # set on 29 Nov 2026; nothing chains a session that has just said there is nothing to do, and nothing rests it either.
 WAKE_MIN, WAKE_MAX, WAKE_DEFAULT, WAKE_RETRY = 30, 2880, 720, 120
@@ -157,7 +158,7 @@ IDLE_WAKE_FLOOR = 120
 #     only a run of sprints that built nothing rests the lab;
 #   - the limit of a day is planner/budget_hours_per_day (16) and nothing else. The subscription's own limit
 #     is watched by Make (scenario ESCG Usage Limit Watch), which writes to the owner at once.
-HELPER_VERSION = "5.0.0 (17 Dec 2026)"
+HELPER_VERSION = "5.0.1 (17 Dec 2026)"
 # v4.12.4: STATUS CHARACTERS ARE COUNTED WHERE THEY ARE READ (worker's proposal of 16 Dec 2026, lens operations). The digest
 # script (ops/tools/status_digest.py) runs status with ESCG_STATUS_TO_FILE=1, keeps the full JSON in a file and prints about
 # 1,200 characters. Such a call now adds STATUS_DIGEST_CHARS to status_chars and to chars, and its full length to
@@ -3179,14 +3180,15 @@ def main():
                            "room, --fallback-skipped does not pass this). Never stop without a close."
                            % (a.stop_reason, max(1, LEARN_MIN_OPEN), st["frontier"].get("this_session")),
                  "next": st["frontier"]["next"]}, 6)
-        looked_ = st["project_discovery"]["this_session"] > 0 or bool(mine)
+        looked_ = st["project_discovery"]["this_session"] > 0        # v5.0.1: a real lab look, not explore records alone
         if (a.stop_reason in NO_WORK_REASONS and st["project_discovery"]["due"] and not looked_
                 and not a.fallback_skipped.strip()):
             out({"refused": True, "wrote": "nothing",
                  "reason": "LOOK BEFORE YOU SAY THERE IS NOTHING. The owner, 17 Dec 2026: 'An empty task queue, completed "
                            "assignment, or unsuccessful strategy does not mean there is no more productive work to do. "
                            "Independently identify other opportunities, explore different approaches, and determine what "
-                           "would provide the greatest value to the company.' This session has recorded no look of its own "
+                           "would provide the greatest value to the company.' This session has recorded no lab look of its own; "
+                           "planning passes, explore records and screened stock classes are checks of what exists, not that look "
                            "(%s of %s hours used today). Do one sprint as project_discovery.how says, on the lens offered "
                            "or on a better question of your own, and record it with project-discover (--built pr:N, "
                            "packet:PATH, task:ID or step:PJnn; --from FILE for a new project; neither = an empty sprint, "
