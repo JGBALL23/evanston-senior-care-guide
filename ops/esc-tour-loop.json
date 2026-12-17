@@ -799,21 +799,6 @@
    "note": "17 Dec 2026: topic qualifies, but DEMAND.md ## Open already lists three topics (read on drafts 17 Dec), so no entry is written now; reopens after the daily drafts routine of 18 Dec may have moved one to Done."
   },
   {
-   "id": "ACQ-1294",
-   "task": "Verify the sentences commit cc077aa changed in licensed-assisted-living-evanston-idph-list (PR #378)",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:licensed-assisted-living-evanston-idph-list:cc077aa",
-   "priority": 1,
-   "evidence": "PR #378, commit cc077aa",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-17T14:34Z"
-  },
-  {
    "id": "ACQ-1295",
    "task": "Verify the sentences commit aaf1e63 changed in licensed-assisted-living-near-evanston-idph-list (PR #384)",
    "workstream": "publish",
@@ -827,6 +812,21 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-17T14:34Z"
+  },
+  {
+   "id": "ACQ-1297",
+   "task": "Verify the sentences commit 04949e5 changed in licensed-assisted-living-evanston-idph-list (PR #378)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:licensed-assisted-living-evanston-idph-list:04949e5",
+   "priority": 1,
+   "evidence": "PR #378, commit 04949e5",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-17T14:43Z"
   }
  ],
  "completed": [
@@ -33909,6 +33909,49 @@
    },
    "done_utc": "2026-12-17T14:34Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-1294",
+   "task": "Verify the sentences commit cc077aa changed in licensed-assisted-living-evanston-idph-list (PR #378)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:licensed-assisted-living-evanston-idph-list:cc077aa",
+   "priority": 1,
+   "evidence": "PR #378, commit cc077aa",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T14:34Z",
+   "result": "Independent reader (agent with a fresh context, this session) reviewed cc077aa on PR #378. All four statuses are correct on today's lookup (Trulee Probationary 2026-11-01 to 2027-02-28), and quotecheck finds 3/3. One SCOPE DEFECT: the quote of 210 ILCS 9/40 left out the condition 'and if the Department determines that the applicant meets the licensure requirements of this Act', which makes the rule broader and could read as failing standards. Recommended additions: what the Act says happens at the end of a probationary license; Trulee's change-of-ownership application. Quotations checked: 3. Claims scope-checked: 10. Scope defects: 1. Corrections required: 1. Verdict: publish-ready after corrections. Correction: ACQ-1296.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/licensed-assisted-living-evanston-idph-list.md"
+   },
+   "done_utc": "2026-12-17T14:41Z"
+  },
+  {
+   "id": "ACQ-1296",
+   "task": "Correct licensed-assisted-living-evanston-idph-list per the reader review of cc077aa (PR #378): quote 210 ILCS 9/40's full condition and add what the section says happens at the end of a probationary license; one commit, then one reader check",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "correct-live:licensed-assisted-living-evanston-idph-list:cc077aa",
+   "priority": 1,
+   "evidence": "ops/reviews/live/licensed-assisted-living-evanston-idph-list.md, reader review 2026-12-17 of cc077aa",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on #378 with the corrected sentence, suites passing, reader check queued",
+   "status": "done",
+   "found_utc": "2026-12-17T14:41Z",
+   "result": "Commit 04949e5 on PR #378 applies the required correction and the reader's first recommended addition. The paragraph now quotes 210 ILCS 9/40 in full: 'If the applicant has not been previously licensed under this Act or if the establishment is not in operation at the time the application is made and if the Department determines that the applicant meets the licensure requirements of this Act, the Department shall issue a probationary license. A probationary license shall be valid for 120 days unless sooner suspended or revoked.' It then paraphrases the section's end-of-term review and the one renewal of up to 120 days. The change-of-ownership addition is not applied: the lookup's application list was not read in this session. Suites pass; quotecheck 2/2. Reader check: ACQ-1297.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "04949e5"
+   },
+   "done_utc": "2026-12-17T14:43Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -33919,7 +33962,7 @@
   "picked": "ACQ-1070 done, ACQ-1069 done, ACQ-1149 done, ACQ-1201 done, ACQ-1266..1268 done, ACQ-1270..1273 done, ACQ-1144 waiting_on_data (#346 open), ACQ-1269 ready",
   "why": "Worked: 3 review PRs (#379 complaint guide P.A. 104-0778, #380 VA stipend locality, #381 new serious-mental-illness guide), all reader-verified; look-back verdict holds; site-health clean; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1293 done 2026-12-17T14:34Z: Two commits apply the 5 Dec supervisor guidance's second option: every row shows its status, with one sourced sentence. cc077aa on PR #378 (Evanston list): Act…",
+ "last_verified_action": "ACQ-1296 done 2026-12-17T14:43Z: Commit 04949e5 on PR #378 applies the required correction and the reader's first recommended addition. The paragraph now quotes 210 ILCS 9/40 in full: 'If the …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -34975,18 +35018,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbEBdSLwMaLHKhbv9o",
-   "utc": "2026-12-17T14:34Z",
+   "utc": "2026-12-17T14:43Z",
    "since_utc": "2026-12-17T12:55Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 5426,
+    "tasks": 5979,
     "projects": 29,
     "planning": 150,
     "discovery": 105,
     "lab": 155,
     "discovery: nothing found": 119
    },
-   "mark_utc": "2026-12-17T14:34:44Z",
+   "mark_utc": "2026-12-17T14:43:57Z",
    "deliverables": [
     "pr:382",
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
@@ -35011,9 +35054,15 @@
     "verification:ops/reviews/licensed-assisted-living-near-evanston-idph-list.md",
     "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
     "publish_pr:384",
-    "pr:378 cc077aa; 384"
+    "pr:378 cc077aa; 384",
+    "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
+    "correction:04949e5"
    ],
-   "productive_min": 32
+   "productive_min": 35,
+   "current": {
+    "what": "ACQ-1297",
+    "since_utc": "2026-12-17T14:43Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
