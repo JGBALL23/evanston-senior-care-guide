@@ -812,21 +812,6 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-17T14:34Z"
-  },
-  {
-   "id": "ACQ-1297",
-   "task": "Verify the sentences commit 04949e5 changed in licensed-assisted-living-evanston-idph-list (PR #378)",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:licensed-assisted-living-evanston-idph-list:04949e5",
-   "priority": 1,
-   "evidence": "PR #378, commit 04949e5",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-17T14:43Z"
   }
  ],
  "completed": [
@@ -33952,6 +33937,28 @@
    },
    "done_utc": "2026-12-17T14:43Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1297",
+   "task": "Verify the sentences commit 04949e5 changed in licensed-assisted-living-evanston-idph-list (PR #378)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:licensed-assisted-living-evanston-idph-list:04949e5",
+   "priority": 1,
+   "evidence": "PR #378, commit 04949e5",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T14:43Z",
+   "result": "Independent reader (agent with a fresh context, this session) checked 04949e5 on PR #378. The full 210 ILCS 9/40 condition is now quoted exactly (quotecheck 2/2; the reader fetched the Act itself), and the end-of-term paraphrase matches the section. Same scope. Corrections verified. Still open (recommended, not a correction): tie Trulee's probationary license to the change-of-ownership application on its record.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/licensed-assisted-living-evanston-idph-list.md"
+   },
+   "done_utc": "2026-12-17T14:45Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -33962,7 +33969,7 @@
   "picked": "ACQ-1070 done, ACQ-1069 done, ACQ-1149 done, ACQ-1201 done, ACQ-1266..1268 done, ACQ-1270..1273 done, ACQ-1144 waiting_on_data (#346 open), ACQ-1269 ready",
   "why": "Worked: 3 review PRs (#379 complaint guide P.A. 104-0778, #380 VA stipend locality, #381 new serious-mental-illness guide), all reader-verified; look-back verdict holds; site-health clean; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1296 done 2026-12-17T14:43Z: Commit 04949e5 on PR #378 applies the required correction and the reader's first recommended addition. The paragraph now quotes 210 ILCS 9/40 in full: 'If the …",
+ "last_verified_action": "ACQ-1297 done 2026-12-17T14:45Z: Independent reader (agent with a fresh context, this session) checked 04949e5 on PR #378. The full 210 ILCS 9/40 condition is now quoted exactly (quotecheck 2/…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35018,18 +35025,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbEBdSLwMaLHKhbv9o",
-   "utc": "2026-12-17T14:43Z",
+   "utc": "2026-12-17T14:50Z",
    "since_utc": "2026-12-17T12:55Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 5979,
+    "tasks": 6068,
     "projects": 29,
     "planning": 150,
     "discovery": 105,
     "lab": 155,
     "discovery: nothing found": 119
    },
-   "mark_utc": "2026-12-17T14:43:57Z",
+   "mark_utc": "2026-12-17T14:45:26Z",
    "deliverables": [
     "pr:382",
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
@@ -35056,13 +35063,10 @@
     "publish_pr:384",
     "pr:378 cc077aa; 384",
     "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
-    "correction:04949e5"
+    "correction:04949e5",
+    "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md"
    ],
-   "productive_min": 35,
-   "current": {
-    "what": "ACQ-1297",
-    "since_utc": "2026-12-17T14:43Z"
-   }
+   "productive_min": 37
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -43421,8 +43425,8 @@
   "package": {
    "pr": 383,
    "branch": "claude/package-20261217",
-   "head": "460c2137",
-   "cut_utc": "2026-12-17T14:28Z",
+   "head": "87d5dca7",
+   "cut_utc": "2026-12-17T14:50Z",
    "contains": [
     347,
     345,
