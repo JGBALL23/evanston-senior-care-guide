@@ -309,6 +309,16 @@ SRC = {
     "hb4700_status": ('Illinois General Assembly \u2014 Bill Status of HB 4700 '
                       '(104th General Assembly)',
                       'https://ftp.ilga.gov/Legislation/104/BillStatus/HTML/10400HB4700.html'),
+    # P.A. 104-0778 (HB 4868), read on ftp.ilga.gov 17 Dec 2026: adds 210 ILCS
+    # 45/3-610.5 (Nursing Home Care Act), incident and accident reporting by the
+    # facility to IDPH within 24 hours, narrative within 5 business days. The
+    # bill status page gives the effective date, January 1, 2027.
+    "pa_104_0778": ('Public Act 104-0778 \u2014 adds Section 3-610.5 to the Nursing '
+                    'Home Care Act (incident and accident reporting)',
+                    'https://ftp.ilga.gov/Public%20Acts/104/104-0778.htm'),
+    "hb4868_status": ('Illinois General Assembly \u2014 Bill Status of HB 4868 '
+                      '(104th General Assembly)',
+                      'https://ftp.ilga.gov/Legislation/104/BillStatus/HTML/10400HB4868.html'),
     "pa_104_0589": ('Public Act 104-0589 \u2014 amends 210 ILCS 9/15',
                     'https://ilga.gov/Legislation/PublicActs/View/104-0589'),
     # P.A. 104-0666 (HB 4612), eff. 1-1-27, read 13 Dec 2026 on ftp.ilga.gov
@@ -3226,7 +3236,7 @@ GUIDES = [
                    "investigates facilities &mdash; call <strong>800-252-4343</strong>, "
                    "Monday&ndash;Friday 8:30 a.m. to 4:30 p.m. You do not have to choose "
                    "just one."),
-        "sources": srcs("idoa_ombudsman", "idoa_ombudsman_contact", "evanston_ombudsman", "idph_ccr", "idph_ccr_form", "hfs_slf", "idoa_aps_program", "pa_104_0674", "hb4700_status"),
+        "sources": srcs("idoa_ombudsman", "idoa_ombudsman_contact", "evanston_ombudsman", "idph_ccr", "idph_ccr_form", "hfs_slf", "idoa_aps_program", "pa_104_0674", "hb4700_status", "pa_104_0778", "hb4868_status"),
         "body": [
             ("Two kinds of help, and when to use each", [
                 "<p>Families searching for how to complain about a care community "
@@ -3305,6 +3315,21 @@ GUIDES = [
                 "may file anonymously or leave contact information to receive written "
                 "notice of the outcome. Describing who, what, when, where and how gives "
                 "investigators the most to work with.</p>",
+                "<p><strong>From 1 January 2027</strong>, Illinois nursing homes also "
+                "have a reporting duty of their own (the Act and the bill&rsquo;s "
+                "status page were read on 17 December 2026). Public Act 104-0778 adds "
+                "a section to the Nursing Home Care Act that says: &ldquo;Each facility "
+                "shall notify the Department of any incident or accident that results "
+                "in serious physical harm or injury to a resident or any situation in "
+                "which a resident requires immediate medical attention, including "
+                "admission to a hospital, as a direct result of an incident or "
+                "accident.&rdquo; The nursing home must notify the department&rsquo;s "
+                "regional office within 24 hours and send a narrative summary within 5 "
+                "business days; the General Assembly&rsquo;s bill status page for the "
+                "bill, HB 4868, gives its effective date as January 1, 2027. The new "
+                "section is part of the Nursing Home Care Act and says nothing about "
+                "assisted living, and the facility&rsquo;s report is its own: a family "
+                "with a concern still uses the hotline or the form above.</p>",
             ]),
             ("If your parent is in a supportive living facility", [
                 "<p>A supportive living facility under Illinois&rsquo;s Supportive "
