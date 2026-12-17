@@ -23191,7 +23191,7 @@ GUIDES = [
                 "converts to Medicaid while in the SLP, must complete the preadmission "
                 "screening process at that point in time.&rdquo; The notice does not say "
                 "whether a parent who keeps paying privately is screened at move-in, so "
-                "ask the facility what it requires. The notice adds that this screen, like the "
+                "ask the facility what it requires. The notice adds that the conversion screen, like the "
                 "preadmission screen, &ldquo;requires the individual to meet the NF LOC "
                 "using the DON, or successor, assessment tool to allow Medicaid "
                 "payment&rdquo; (nursing facility level of care, on the Determination of "
