@@ -607,6 +607,12 @@ SRC = {
         'https://www.caregiver.va.gov/care_caregivers.asp'),
     "va_pcafc": ('VA.gov — Program of Comprehensive Assistance for Family Caregivers',
                 'https://www.va.gov/family-and-caregiver-benefits/health-and-disability/comprehensive-assistance-for-family-caregivers/'),
+    # VA Caregiver Support Program PCAFC stipend page, "Last updated September 14,
+    # 2026", read 17 Dec 2026 (ESCG worker ACQ-1149): formula, no pay chart,
+    # Caregiver Stipend Team 1-833-930-0816.
+    "va_pcafc_stipend_page": ('VA Caregiver Support Program \u2014 PCAFC Monthly Stipend '
+                              '(last updated 14 September 2026)',
+        'https://www.caregiver.va.gov/CAREGIVER/support/PCAFC-Stipend.asp'),
     "va_pcafc_stipend": ('VA Caregiver Support Program — PCAFC Monthly Stipend fact sheet (updated 5 November 2024)',
         'https://www.caregiver.va.gov/pdfs/FactSheets/Monthly-Caregiver-Stipend-Factsheet.pdf'),
     "va_pgcss_res": ('VA.gov — The Program of General Caregiver Support Services',
@@ -7480,7 +7486,7 @@ GUIDES = [
                    "qualify can still get support, without a stipend, through "
                    "VA&rsquo;s Program of General Caregiver Support Services "
                    "(PGCSS)."),
-        "sources": srcs("va_pcafc", "va_pcafc_stipend", "va_pgcss_res",
+        "sources": srcs("va_pcafc", "va_pcafc_stipend", "va_pcafc_stipend_page", "va_pgcss_res",
                         "va_csp_pgcss", "va_caregiver_teams",
                         "va_lovell_caregiver"),
         "body": [
@@ -7577,6 +7583,19 @@ GUIDES = [
                 "announces it. This guide does not calculate an amount for "
                 "any family. Ask the caregiver support team at your VA facility "
                 "what the current figure would be.</p>",
+                "<p>VA&rsquo;s own PCAFC stipend page (last updated September 14, "
+                "2026; read on 17 December 2026) gives the same formula and "
+                "publishes no pay chart or dollar table: the figure it starts from "
+                "is OPM&rsquo;s General Schedule annual rate for grade 4, step 1, "
+                "&ldquo;based on the locality pay area in which the eligible Veteran "
+                "resides.&rdquo; OPM publishes its General Schedule salary tables by "
+                "locality pay area; on OPM&rsquo;s site (read on 17 December 2026) "
+                "the Chicago area&rsquo;s table is the one for the "
+                "Chicago-Naperville, IL-IN-WI locality pay area, and the rate VA "
+                "starts from is the annual rate for grade 4, step 1 in it. For a "
+                "question about a specific stipend, the same page gives VA&rsquo;s "
+                "Caregiver Stipend Team at <strong>1-833-930-0816</strong>, Monday "
+                "through Friday, 8:00 a.m. to 7:00 p.m. Eastern time.</p>",
             ]),
             ("If PCAFC does not fit: general caregiver support", [
                 "<p>VA.gov says PGCSS may be right for a caregiver if all of "
