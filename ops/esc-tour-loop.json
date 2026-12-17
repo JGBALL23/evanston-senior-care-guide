@@ -759,6 +759,25 @@
    "priority": 2,
    "found_utc": "2026-12-17T19:23Z",
    "note": "20:2xZ 17 Dec (cse_014eaiScf2dgJYu4HCzUs43K): today's three new pages are used (#381, drafts eaf412e, #387; owner's page limit of 29 Nov, ops/GOVERNANCE.md line 43), so the task cannot be worked before the next Chicago day. Held as waiting_on_data with its own date instead of status ready: the helper counts every 'ready' task as work now whatever its not_before_utc (loopctl.py status, ready list), which kept Make starting sessions for it. Made ready by the recheck at 12:00Z 18 Dec."
+  },
+  {
+   "id": "ACQ-1304",
+   "task": "Correct the live guide illinois-fide-snp-explained before 1 Jan 2027: it quotes HFS that 'FIDE SNPs will be the only type of D-SNP model available in Illinois', but HFS's Medicaid Managed Care Program Map dated January 1, 2027 (read 17 Dec 2026) lists a second D-SNP type, 'MDSP – MLTSS Dual Eligible Special Needs Plans' (Aetna, Humana Healthy Horizons in IL, Molina, Meridian), beside the four FIDE SNPs. Add one sourced sentence scoped to 2027, read at HFS today; one small review PR against main from claude/fide-snp-2027-mdsp; independent reader checks the changed sentences.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "fix-live:illinois-fide-snp-explained:mdsp-2027",
+   "evidence": "HFS managedcaremap.pdf (Medicaid Managed Care Program Map, January 1, 2027), read 17 Dec 2026; live page read 17 Dec 2026 (reviewed 27 Nov, 'only type' sentence under 'MMAI ended on 31 December 2025'); Make Search Console read 16 Dec (16 Nov-13 Dec): page 283 impressions, position 20.6, up from 68 in the 2 Dec read.",
+   "expected_tour_acquisition_value": "A dual-eligible family reading the guide from 1 Jan 2027 is not told a false rule about which plans exist; keeps the page that search now shows most for this cluster accurate (trust on a page 283 impressions a month land near).",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the sourced 2027 sentence, all five checks and quotecheck pass, independent reader's check says Corrections verified (or reopened and fixed once)",
+   "score": 8.0,
+   "status": "ready",
+   "found_utc": "2026-12-17T21:46Z"
   }
  ],
  "completed": [
@@ -35218,12 +35237,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSccnCrW2ZjCUDnndFF",
-   "utc": "2026-12-17T21:42Z",
+   "utc": "2026-12-17T21:46Z",
    "since_utc": "2026-12-17T21:41Z",
    "stock_ready_start": 146,
    "current": {
-    "what": "plan:search",
-    "since_utc": "2026-12-17T21:42Z"
+    "what": "ACQ-1304",
+    "since_utc": "2026-12-17T21:46Z"
    },
    "time_s": {
     "planning": 99
