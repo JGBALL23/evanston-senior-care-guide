@@ -34245,10 +34245,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-17T21:20Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (GSC read 2026-12-16T19:11Z, same as recorded)",
-  "picked": "none ready",
-  "why": "Worked: site checks on main clean (citation FAILs false; Legal Aid Chicago 502 outage), no new query need or reply; stock 7 short left; stopped: no-worthwhile-work; resume: angle 23:49Z, ACQ-1237 01:00Z"
+  "utc": "2026-12-17T21:59Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Make; GSC read 2026-12-16T19:11Z)",
+  "picked": "ACQ-1304 done (PR #388), ACQ-1305 done (reopened, fixed), ACQ-1306 done (corrections verified)",
+  "why": "Worked: HFS 2027 map read; PR #388 adds MDSP plans and the 31 Dec 2026 choose-by deadline for CountyCare/Blue Cross members to the FIDE SNP guide (2 reader rounds, verified); stopped: no-worthwhile-work; resume: next Make check or 23:49Z sweep"
  },
  "last_verified_action": "ACQ-1304 done 2026-12-17T21:57Z: Review PR #388 against main (claude/fide-snp-2027-mdsp, f56f5a1 + 96ed366). The FIDE SNP guide now says Illinois's Client Enrollment Services calls the dual-el…",
  "last_stop": {
@@ -35306,32 +35306,131 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSccnCrW2ZjCUDnndFF",
-   "utc": "2026-12-17T21:58Z",
-   "since_utc": "2026-12-17T21:41Z",
-   "stock_ready_start": 146,
-   "time_s": {
-    "planning": 134,
-    "tasks": 908,
-    "lab": 11
-   },
-   "mark_utc": "2026-12-17T21:58:33Z",
-   "productive_min": 7,
-   "deliverables": [
-    "verification:ops/reviews/live/illinois-fide-snp-explained.md",
-    "verification:ops/reviews/live/illinois-fide-snp-explained.md",
-    "pr:#388",
-    "lab:search-demand built pr:388, task:ACQ-1304"
-   ],
-   "current": {
-    "what": "plan:build",
-    "since_utc": "2026-12-17T21:58Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSccnCrW2ZjCUDnndFF",
+    "start_utc": "2026-12-17T21:41Z",
+    "end_utc": "2026-12-17T21:59Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (Make; GSC read 2026-12-16T19:11Z)",
+    "time_by_kind": {
+     "planning": 2,
+     "tasks": 15,
+     "lab": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 47,
+     "chars": 174078,
+     "status_calls": 4,
+     "status_chars": 116491,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 2
+    },
+    "refused_by": {
+     "project-discover: An empty sprint is the record of": 1,
+     "close: OPERATOR STOCK is short by 7 the": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 35827
+    },
+    "outcome": "Worked: HFS 2027 map read; PR #388 adds MDSP plans and the 31 Dec 2026 choose-by deadline for CountyCare/Blue Cross members to the FIDE SNP guide (2 reader rounds, verified); stopped: no-worthwhile-work; resume: next Make check or 23:49Z sweep",
+    "done": 3,
+    "changed": 6,
+    "tasks": "ACQ-1304 done (PR #388), ACQ-1305 done (reopened, fixed), ACQ-1306 done (corrections verified)",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-17T23:49Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 4.7,
+    "budget_used_hours_7d": 24.8,
+    "productive_min": 7,
+    "deliverables": [
+     "verification:ops/reviews/live/illinois-fide-snp-explained.md",
+     "verification:ops/reviews/live/illinois-fide-snp-explained.md",
+     "pr:#388",
+     "lab:search-demand built pr:388, task:ACQ-1304"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "plan distribution +0 (posts wait on supervising session ACQ-848), search +0 (same 16 Dec read; query rows cut at n), partnerships +0, build +0 (this session's finding built as #388); lab look search-demand on the FIDE cluster (built #388); competitors lens skipped: four empty sprints 12-14 Dec; publish/demand/technical/conversion not planned: no new evidence since today's passes, conversion steps below 30 visitors; stock short by 7 for 22 Dec not filled (see fallback-skipped)",
+    "resume_when": "sweep channel-yield at 23:49Z; PJ13 Bing read and ACQ-1237 at 01:00Z; package cut 18 Dec 14:00Z puts #388 to Joseph (deadline 31 Dec)",
+    "sweep_due_left": [],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-17T21:59Z",
+      "run": "cse_014eaiSccnCrW2ZjCUDnndFF",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "search-demand",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "competitors"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 146,
+     "ready_end": 146,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "pr:388",
+      "task:ACQ-1304"
+     ]
+    },
+    "next_work": [
+     "operator stock: short by 7 (first day to fill: 2026-12-22)",
+     "project discovery: lens competitors",
+     "planning: publish, demand, technical, conversion",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "session_014eaiScvqeDVmRdy42pcHCp",
     "start_utc": "2026-12-17T21:11Z",
@@ -43517,124 +43616,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSc1xwrNH789e3gvq8V",
-    "start_utc": "2026-12-14T17:59Z",
-    "end_utc": "2026-12-14T18:09Z",
-    "launch": "completion of cse_014eaiSdnjWzYjNzXYcWrqkP",
-    "time_by_kind": {
-     "lab": 9,
-     "tasks": 1,
-     "close": 0
-    },
-    "helper": {
-     "calls": 31,
-     "chars": 84775,
-     "status_calls": 3,
-     "status_chars": 47986,
-     "refused": 5
-    },
-    "refused_by": {
-     "project-discover: An empty sprint is the record of": 2,
-     "project-discover: True": 1,
-     "close: THE LAB IS OPEN a lens is": 2
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep"
-     ],
-     "annex_chars": 17500
-    },
-    "outcome": "Worked: three lab sprints built ACQ-1055 (sibling share line), a DEMAND topic (North Shore licensed list) and ACQ-1056 (who qualifies guide); stopped: context-full; resume: next session, lens assumptions",
-    "done": 0,
-    "changed": 5,
-    "tasks": "ACQ-1055 added (to 15 Dec 13:15Z); ACQ-1056 added (to 15 Dec 13:15Z); ACQ-1035 note updated",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T19:44Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.1,
-    "budget_used_hours_7d": 28.0,
-    "productive_min": 9,
-    "deliverables": [
-     "lab:competitors built task:ACQ-1055",
-     "lab:objectives built packet:ops/research/q1-2-question-gaps-2026-12-14.md",
-     "lab:search-demand built task:ACQ-1056"
-    ],
-    "stop_reason": "context-full",
-    "considered": "competitors: two outside looks, built ACQ-1055; objectives: Q1-2 gaps, built DEMAND topic drafts c8d0b2d (Open now 3); search-demand: autocomplete and three results pages, built ACQ-1056; assumptions lens left for the next session; stock resting to 20:22Z; no ready task, sweep, plan or package due; event waits unchanged. Filled by: no meter shown; the procedure and first status (about 50,000 characters), annexes keep and build, four sub-agent reports, repeated log and h1 reads",
-    "resume_when": "at once: lens assumptions; then lens operations 19:44Z, sweep operator-next 20:16Z, stock 20:22Z; fix PRs and builds from 15 Dec 13:15Z",
-    "sweep_due_left": [],
-    "sessions_24h": 45,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "search-demand",
-       "project": null
-      },
-      {
-       "lens": "objectives",
-       "project": null
-      },
-      {
-       "lens": "competitors",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "assumptions"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 226,
-     "ready_end": 226,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "task:ACQ-1056",
-      "packet:ops/research/q1-2-question-gaps-2026-12-14.md",
-      "task:ACQ-1055"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens assumptions",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-17T21:20Z",
+   "written_utc": "2026-12-17T21:59Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -43762,7 +43747,7 @@
    "merged_utc": "2026-12-17T15:30Z",
    "supervisor_note": "2026-12-17T15:30Z supervising session: #383 was merged as #385 without #384 (a list naming establishments in five neighbouring towns: the owner's yes is needed, as its own text says) and without #378 (what the State's record says about the four named Evanston establishments, in the title, the first lines and each row: the owner decides). #385 = #383's branch at ff8eefbf plus one ordinary revert of the merge of #378 (d1a41016); main bded404f, tree 6199c8ee = the tree my suites and browser gate ran on. #383 is closed. Both held pull requests stay open and are in excluded until the owner answers line D; do not open their changes as other pull requests."
   },
-  "next_discovery": "Next due: sweep angle channel-yield 23:49Z, ACQ-1237 and a project step 01:00Z, draft-review and publish-ready angles 01:25Z. Waiting on the supervising session: ACQ-848 (post slots after 27 Dec), ACQ-1009 (tour-form view tagging). Stock 146/150, 7 short on 22 Dec; congregation class waits on PJ12 read 22 Dec.",
+  "next_discovery": "Next: sweep channel-yield 23:49Z; PJ13 Bing read and ACQ-1237 at 01:00Z; draft-review and publish-ready sweeps 01:25Z. Waiting on Joseph: PR #388 (FIDE SNP guide: CountyCare/Blue Cross MDSP members must choose a new plan by 31 Dec 2026) goes in the 18 Dec package; ACQ-848 and ACQ-1009 wait on the supervising session.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
