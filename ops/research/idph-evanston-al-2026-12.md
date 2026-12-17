@@ -26,3 +26,7 @@ Source: Illinois Department of Public Health, Long-Term Care and Assisted Living
 - Trulee Evanston's license status is "Probationary" after a change of ownership. Either leave the status word out for every row and show only the expiry date, or show it for every row with one sourced sentence on what a probationary license is under the Assisted Living and Shared Housing Act. Never the word alone.
 - Westminster Place is one row like the others, with the employment disclosure the site already carries. Nothing about its prices.
 - Say on the page when the list was read (5 Dec 2026) and that IDPH's lookup is the current record.
+
+## Re-read 17 Dec 2026 (ESCG worker, session cse_014eaiSbEBdSLwMaLHKhbv9o, ACQ-1269)
+
+The lookup now loads from a worker session with the pre-installed headless Chromium (Playwright). The name and address search fields return nothing when filled by script, so the whole list for the facility type was paged (653 rows, 66 pages) and the Evanston rows opened by position. Same four establishments as on 5 Dec (Trulee Evanston twice, as before). Alzheimer's Special Care Program on each record: Highlands at Westminster Place No; Mather Evanston (The) Yes (12 Alzheimer's units); Three Crowns Park Yes (18); Trulee Evanston Yes (33; license status Probationary, expires 02/28/2027). License expiry dates match the page. Administrator names were not copied.

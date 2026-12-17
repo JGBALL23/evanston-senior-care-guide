@@ -84,3 +84,12 @@ Independent reader, commit 1b4b0da on claude/fast-appeal-chicago-ship, clone at 
 Quotations checked: 35 (0 in changed text). Claims scope-checked: 2. Scope defects: 0. Corrections required: 1.
 Reopened: the new phone number (read 17 Dec 2026) contradicts "Every figure on this page was read from the source listed above on 29 November 2026"; the date sentence must name it, or the review date (with dateModified and lastmod) must move to a full re-read on 17 December 2026.
 Reader: agent in cse_014eaiSbEBdSLwMaLHKhbv9o
+
+## Reader check 2026-12-17 (commit 5e7588b)
+
+Independent reader, commit 5e7588b on claude/fast-appeal-chicago-ship, clone at /tmp/reader-medicare-fast-appeal-hospital-rehab-discharge. quotecheck: 35 quotations, 35 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 5 cited pages, 0 unreadable. The one short term not found ("no longer improving") is in the related-guide blurb, which this commit did not change. The commit changes one sentence only, the Sources footnote (build-guides.py "figures_except" and _dist, same text). It adds no link and no quotation. The chicago.gov SHIP page was fetched today (200) and read in full.
+- "Every figure on this page was read from the source listed above on 29 November 2026, except the City of Chicago's SHIP help line, read from the City of Chicago page on 17 December 2026." Source: chicago.gov Senior Health Insurance Program page, heading "Need Help Finding a Counselor?": "Contact DFSS Senior Services for help locating a SHIP counselor or obtaining additional Medicare information. Call 312-744-4016". It matches the page today, and 312-744-4016 is the only figure read after 29 November (the body says "DFSS Senior Services at 312-744-4016"). Same scope (City of Chicago). The sentence is the required correction from the 1b4b0da check, with "from the City of Chicago page" added, so the date sentence and the new figure now agree. "Last reviewed 29 November 2026" and dateModified 2026-11-29 still describe the full review, which the exception sentence now qualifies. Same.
+Quotations checked: 35 (0 in changed text). Claims scope-checked: 1. Scope defects: 0. Corrections required: 0.
+Corrections verified
+Reader: agent in cse_014eaiSbEBdSLwMaLHKhbv9o
+Reader: agent in cse_014eaiSbEBdSLwMaLHKhbv9o

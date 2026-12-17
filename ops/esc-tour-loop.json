@@ -799,39 +799,19 @@
    "note": "17 Dec 2026: topic qualifies, but DEMAND.md ## Open already lists three topics (read on drafts 17 Dec), so no entry is written now; reopens after the daily drafts routine of 18 Dec may have moved one to Done."
   },
   {
-   "id": "ACQ-1269",
-   "task": "Live-page improvement (review PR against main) to licensed-assisted-living-evanston-idph-list for Evanston memory-care queries: rewrite its title, description and first-screen answer so they name memory care in the state's own terms (whether each listed establishment's IDPH record shows an Alzheimer's Special Care Program, re-read from the IDPH lookup that day), and add one sentence pointing to illinois-memory-care-assisted-living and pay-for-memory-care-illinois. Facts only, alphabetical as now, no ranking or recommendation; keep the page's existing disclosure exactly as the disclosure policy requires (it names Highlands at Westminster Place); no change to how Westminster Place is presented. Record before-numbers from the 16 Dec Search Console read.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:evanston-memory-care-licensed-list-title",
-   "evidence": "Search Console read 16 Dec 2026 (16 Nov-13 Dec): memory care evanston il 15 impressions (73.1), memory care communities evanston il 11 (67.8), memory care facilities evanston il 10 (77.2), memory care facility evanston il 8 (76.9), memory care community evanston il 7 (72.3), dementia care evanston il 11 (90.2), alzheimer's care evanston il 10 (85.6), 0 clicks; /assisted-living-evanston/ 167 (71.1). The licensed list (main, read 17 Dec) already carries each establishment's Alzheimer's Special Care Program field but its title, h1 and description name only assisted living. PJ06 step 17 Dec: a standalone Evanston memory-care page would duplicate it.",
-   "expected_tour_acquisition_value": "Evanston families searching memory care land on an official-source list of the licensed establishments that names memory care on its first screen, and from there reach the tour checklist and the tour path; aims to bring the Evanston memory-care queries from positions 67-90 into the first three pages",
-   "impact": 3,
-   "confidence": 2,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the title, description and answer change, suites and quotecheck passing, before-numbers in its body, independent reader Corrections verified; number in planner/lanes[id=search]/open_prs",
-   "score": 3.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-17T12:43Z",
-   "note": "17 Dec 2026 (cse_014eaiSdSHx3sWUe2zRDcw1N): queued at the end of a session; the IDPH Facility Lookup (llcs.dph.illinois.gov, a script-driven app) must be re-read with a real browser (Playwright) that day before the answer names which records show an Alzheimer's Special Care Program. Fits the 17 Dec live-page allowance (2 used: #379, #380)."
-  },
-  {
-   "id": "ACQ-1278",
-   "task": "Verify the sentences commit 5e7588b changed in medicare-fast-appeal-hospital-rehab-discharge (PR #382)",
+   "id": "ACQ-1279",
+   "task": "Verify the sentences commit 729a1c4 changed in licensed-assisted-living-evanston-idph-list (PR #378)",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
-   "key": "verify-live:medicare-fast-appeal-hospital-rehab-discharge:5e7588b",
+   "key": "verify-live:licensed-assisted-living-evanston-idph-list:729a1c4",
    "priority": 1,
-   "evidence": "PR #382, commit 5e7588b",
+   "evidence": "PR #378, commit 729a1c4 on claude/licensed-list-memory-care",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-17T13:20Z"
+   "found_utc": "2026-12-17T13:23Z"
   }
  ],
  "completed": [
@@ -33525,6 +33505,55 @@
    },
    "done_utc": "2026-12-17T13:20Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1278",
+   "task": "Verify the sentences commit 5e7588b changed in medicare-fast-appeal-hospital-rehab-discharge (PR #382)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:medicare-fast-appeal-hospital-rehab-discharge:5e7588b",
+   "priority": 1,
+   "evidence": "PR #382, commit 5e7588b",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T13:20Z",
+   "result": "Independent reader (agent with a fresh context, this session) checked commit 5e7588b on PR #382. Quotecheck: 35/35 FOUND. The sources note now names the City of Chicago SHIP help line read on 17 Dec 2026, and 312-744-4016 still matches 'Need Help Finding a Counselor?' on the City page. No scope defect. Quotations checked: 35. Claims scope-checked: 1. Scope defects: 0. Corrections required: 0. Corrections verified. Every commit on PR #382 is now verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md"
+   },
+   "done_utc": "2026-12-17T13:22Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1269",
+   "task": "Live-page improvement (review PR against main) to licensed-assisted-living-evanston-idph-list for Evanston memory-care queries: rewrite its title, description and first-screen answer so they name memory care in the state's own terms (whether each listed establishment's IDPH record shows an Alzheimer's Special Care Program, re-read from the IDPH lookup that day), and add one sentence pointing to illinois-memory-care-assisted-living and pay-for-memory-care-illinois. Facts only, alphabetical as now, no ranking or recommendation; keep the page's existing disclosure exactly as the disclosure policy requires (it names Highlands at Westminster Place); no change to how Westminster Place is presented. Record before-numbers from the 16 Dec Search Console read.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:evanston-memory-care-licensed-list-title",
+   "evidence": "Search Console read 16 Dec 2026 (16 Nov-13 Dec): memory care evanston il 15 impressions (73.1), memory care communities evanston il 11 (67.8), memory care facilities evanston il 10 (77.2), memory care facility evanston il 8 (76.9), memory care community evanston il 7 (72.3), dementia care evanston il 11 (90.2), alzheimer's care evanston il 10 (85.6), 0 clicks; /assisted-living-evanston/ 167 (71.1). The licensed list (main, read 17 Dec) already carries each establishment's Alzheimer's Special Care Program field but its title, h1 and description name only assisted living. PJ06 step 17 Dec: a standalone Evanston memory-care page would duplicate it.",
+   "expected_tour_acquisition_value": "Evanston families searching memory care land on an official-source list of the licensed establishments that names memory care on its first screen, and from there reach the tour checklist and the tour path; aims to bring the Evanston memory-care queries from positions 67-90 into the first three pages",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the title, description and answer change, suites and quotecheck passing, before-numbers in its body, independent reader Corrections verified; number in planner/lanes[id=search]/open_prs",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-17T12:43Z",
+   "note": "17 Dec 2026 (cse_014eaiSdSHx3sWUe2zRDcw1N): queued at the end of a session; the IDPH Facility Lookup (llcs.dph.illinois.gov, a script-driven app) must be re-read with a real browser (Playwright) that day before the answer names which records show an Alzheimer's Special Care Program. Fits the 17 Dec live-page allowance (2 used: #379, #380).",
+   "result": "Commit 729a1c4 is added to the open PR #378, which already changes this page's title and description, so Joseph still has one decision for this page. No new PR. The first-screen answer now says memory care is not a separate license, and that three records (Mather Evanston (The), Three Crowns Park, Trulee Evanston) show an Alzheimer's Special Care Program, as the IDPH lookup still did on 17 Dec 2026. It then links the memory-care guide and pay-for-memory-care-illinois. The IDPH lookup was re-read today by headless browser (653 rows paged; same four establishments; ASCP values match the page) and the re-read is noted in ops/research/idph-evanston-al-2026-12.md. Highlands at Westminster Place is still presented only by its row. test.js 837/837; check-guides 8979/0; Simple First 381/381; quotecheck 1/1. Before-numbers are in #378's body (page 21 impressions, position 48.0; the Evanston memory-care queries sit at positions 67-90). Reader check: ACQ-1279.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "378 (729a1c4)"
+   },
+   "lesson": "The IDPH Facility Lookup can be read from a worker session by paging the full list with Playwright; its search fields do not take scripted input.",
+   "done_utc": "2026-12-17T13:23Z"
   }
  ],
  "blocked": [],
@@ -33535,7 +33564,7 @@
   "picked": "ACQ-1070 done, ACQ-1069 done, ACQ-1149 done, ACQ-1201 done, ACQ-1266..1268 done, ACQ-1270..1273 done, ACQ-1144 waiting_on_data (#346 open), ACQ-1269 ready",
   "why": "Worked: 3 review PRs (#379 complaint guide P.A. 104-0778, #380 VA stipend locality, #381 new serious-mental-illness guide), all reader-verified; look-back verdict holds; site-health clean; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1277 done 2026-12-17T13:20Z: Commit 5e7588b on PR #382: the guide gains figures_except, so its sources note now reads '...on 29 November 2026, except the City of Chicago’s SHIP help line, …",
+ "last_verified_action": "ACQ-1269 done 2026-12-17T13:23Z: Commit 729a1c4 is added to the open PR #378, which already changes this page's title and description, so Joseph still has one decision for this page. No new PR…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -34574,24 +34603,26 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbEBdSLwMaLHKhbv9o",
-   "utc": "2026-12-17T13:20Z",
+   "utc": "2026-12-17T13:23Z",
    "since_utc": "2026-12-17T12:55Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 1546
+    "tasks": 1738
    },
-   "mark_utc": "2026-12-17T13:20:46Z",
+   "mark_utc": "2026-12-17T13:23:58Z",
    "deliverables": [
     "pr:382",
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
     "correction:1b4b0da",
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
-    "correction:PR #382"
+    "correction:PR #382",
+    "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
+    "pr:378 (729a1c4)"
    ],
-   "productive_min": 5,
+   "productive_min": 7,
    "current": {
-    "what": "ACQ-1278",
-    "since_utc": "2026-12-17T13:20Z"
+    "what": "ACQ-1279",
+    "since_utc": "2026-12-17T13:23Z"
    }
   },
   "monitor": {
