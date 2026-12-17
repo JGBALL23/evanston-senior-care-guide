@@ -44,3 +44,13 @@ Quotations checked: 1. Claims scope-checked: 22. Scope defects: 0. Corrections r
 Verdict: publish-ready
 Reader: agent in cse_014eaiSbEBdSLwMaLHKhbv9o
 Corrections applied: drafts 19af380, 2026-12-17, cse_014eaiSbEBdSLwMaLHKhbv9o
+
+## Reader check 2026-12-17
+
+Independent reader, drafts 19af380, clone /tmp/reader-licensed-assisted-living-near-evanston-idph-list; no file of the repository changed, nothing committed or pushed. quotecheck: 2 quotations, 2 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 4 cited pages, 0 unreadable. HFS Resident Fact Sheet, its "SLF Listed by County" page (200) and IDPH Assisted Living page fetched today; IDPH Facility Lookup opened today in headless Chrome (Wellshire Morton Grove record, all four tabs read).
+
+- "...the Supportive Living Program, which HFS's fact sheet says "offers older persons (65 +) or persons with physical disabilities (ages 22-64) services to remain in a community setting."" | HFS Resident Fact Sheet, "What:": "Affordable assisted living model administered by the Department of Healthcare and Family Services (HFS) that offers older persons (65 +) or persons with physical disabilities (ages 22-64) services to remain in a community setting." | same scope (Illinois SLP, HFS; FOUND word for word)
+- "The same fact sheet says certified providers are exempt from the Assisted Living and Shared Housing Act, the act IDPH's assisted living page lists under its laws and rules, so Supportive Living settings are not among the establishments above; HFS lists them by county." | HFS Resident Fact Sheet, "Exceptions:": "Certified providers are exempt from: Nursing Home Care Act / Health Facilities Planning Act / Assisted Living and Shared Housing Act"; IDPH Assisted Living page, "Laws & Rules": "Assisted Living and Shared Housing - 295 Administrative Code / Assisted Living and Shared Housing Act"; HFS SLF nav: "SLF Listed by County" (/medicalprograms/slf/table.html, 200) | same scope (Illinois SLP certified providers vs IDPH AL/SH licensure)
+- "...open the establishment's record: it has tabs for the facility, its ownership, its license and its surveys, where a report (form 2567) is posted for some surveys." | IDPH Facility Lookup, record page tabs: "Facility Information / Ownership Information / Surveys / License Information"; Surveys tab (Wellshire Morton Grove): "View 2567" on the 06/18/2026 and 07/22/2025 surveys, none on the 02/28/2026 and 12/26/2024 "30D COI = Complaint Original Investigation" surveys | same scope (AL/SH records on the lookup)
+- Links: no link added or changed by 19af380; the internal guides linked in the changed paragraphs (illinois-supportive-living-program, check-illinois-inspection-records, illinois-care-facility-complaint) exist on main.
+Corrections verified
