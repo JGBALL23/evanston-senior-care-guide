@@ -10033,7 +10033,8 @@ GUIDES = [
         "bridge": ("Sorting out coverage for a move is a different question from "
                    "knowing what kind of care your parent will need once they "
                    "are here."),
-        "reviewed": "2026-11-28",
+        "reviewed": "2026-12-17",
+        "listed": "2026-11-28",
         "title": "Moving a Parent to Illinois: Medicare and Medicaid First Steps",
         "h1": "Moving a parent to Illinois from another state: what happens to Medicare and Medicaid?",
         "desc": ("Medicare goes with your parent; Medicaid does not. The plan "
@@ -10145,9 +10146,10 @@ GUIDES = [
                 "provides health coverage for Illinois residents who meet certain "
                 "eligibility criteria including income limits and immigration "
                 "status.&rdquo; For an older parent, the HFS coverage group is Aid to "
-                "the Aged Blind or Disabled: &ldquo;Aid to the Aged Blind or Disabled "
-                "(AABD) provides health coverage to people who are age 65 or older, "
-                "or are blind, or have a disability.&rdquo; HFS suggests a quick "
+                "the Aged, Blind or Persons with Disabilities: &ldquo;Aid to the Aged, "
+                "Blind or Persons with Disabilities (AABD) provides health coverage "
+                "to people who are aged 65 or older, or are blind, or have a "
+                "disability.&rdquo; HFS suggests a quick "
                 "screening first, which asks for basic information about your "
                 "household and income, but adds: "
                 "&ldquo;Even if the screening tool says you may qualify for Medicaid, "
