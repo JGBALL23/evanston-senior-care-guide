@@ -900,19 +900,6 @@
    "found_utc": "2026-12-17T00:57Z",
    "not_before_utc": "2026-12-18T14:00Z",
    "note": "17 Dec 2026: topic qualifies, but DEMAND.md ## Open already lists three topics (read on drafts 17 Dec), so no entry is written now; reopens after the daily drafts routine of 18 Dec may have moved one to Done."
-  },
-  {
-   "id": "ACQ-1258",
-   "task": "Scout SC3 'Our own numbers' (due 17 Dec 01:43Z): what do the site's own records point to that is not on the map? Read the scoreboard in ops/cloud.json, per-tag results, referring sites, and the Search Console read of 16 Dec 19:11Z (16 Nov-13 Dec) carried in the launch payload; put every candidate through opportunity_map/discovery/gate.",
-   "workstream": "search",
-   "scout": "SC3",
-   "evidence": "ops/cloud.json scoreboard; Make Search Console read 2026-12-16T19:11Z (period 2026-11-16..2026-12-13) in the routine-fire payload; opportunity_map/discovery/scouts[SC3]",
-   "expected_tour_acquisition_value": "surfaces measured demand or referral sources not yet on the map, so effort follows what already brings Evanston families",
-   "executor": "worker (research and preparation only)",
-   "done_when": "every candidate from the records has a gate verdict; passing ones are open map items with their source; SC3 last_run_utc, next_due_utc, last_result and interval_days updated by the cadence rule; one line in opportunity_map/discovery/log",
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-17T01:42Z"
   }
  ],
  "completed": [
@@ -32987,6 +32974,27 @@
    },
    "done_utc": "2026-12-17T00:52Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1258",
+   "task": "Scout SC3 'Our own numbers' (due 17 Dec 01:43Z): what do the site's own records point to that is not on the map? Read the scoreboard in ops/cloud.json, per-tag results, referring sites, and the Search Console read of 16 Dec 19:11Z (16 Nov-13 Dec) carried in the launch payload; put every candidate through opportunity_map/discovery/gate.",
+   "workstream": "search",
+   "scout": "SC3",
+   "evidence": "ops/cloud.json scoreboard; Make Search Console read 2026-12-16T19:11Z (period 2026-11-16..2026-12-13) in the routine-fire payload; opportunity_map/discovery/scouts[SC3]",
+   "expected_tour_acquisition_value": "surfaces measured demand or referral sources not yet on the map, so effort follows what already brings Evanston families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "every candidate from the records has a gate verdict; passing ones are open map items with their source; SC3 last_run_utc, next_due_utc, last_result and interval_days updated by the cadence rule; one line in opportunity_map/discovery/log",
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-17T01:42Z",
+   "result": "Read the 16 Dec Search Console read (16 Nov-13 Dec: queries and pages), the cloud.json scoreboard and outside_links. Six candidates through the gate: (1) Medicare-and-nursing-home queries (~225 impressions) - served by does-medicare-pay-for-senior-care, whose title already names nursing homes; on the ladder. (2) advance directive form queries - page ladder-tuned (ACQ-844/846). (3) near-page-one pages (preadmission screening pos 10.7, estate recovery 8.2) - ACQ-987 project. (4) Illinois assisted living ombudsman - built ACQ-1215. (5) assisted living Evanston queries (~70 impressions) - prepared 29 Dec changes. (6) memory-care and dementia queries naming Evanston: 8 queries, 80 impressions, positions 60-90, no Evanston memory-care page - meets S3's recorded reopen condition (ACQ-030): S3 reopened. 0 new items, 1 reopened; SC3 interval 14 -> 7.",
+   "deliverable": {
+    "type": "map_item",
+    "ref": "S3"
+   },
+   "lesson": "A watch item with a written reopen condition is cheap to re-test when a new Search Console read arrives: check every watch item's condition against each read.",
+   "done_utc": "2026-12-17T01:43Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -32997,7 +33005,7 @@
   "picked": "ACQ-1201 waiting_on_data (note updated)",
   "why": "Worked: 3 fallback avenues, no new tasks, ACQ-1201 sources added; stopped: no-worthwhile-work; resume: SC3 at 01:43Z, sweeps at 02:00Z"
  },
- "last_verified_action": "ACQ-1256 done 2026-12-17T00:52Z: Third independent reader checked the one sentence commit ec43811 added ('If this happens, Medicare will pay you later...'): quotecheck 19/19 FOUND, 6 pages rea…",
+ "last_verified_action": "ACQ-1258 done 2026-12-17T01:43Z: Read the 16 Dec Search Console read (16 Nov-13 Dec: queries and pages), the cloud.json scoreboard and outside_links. Six candidates through the gate: (1) Medic…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -33204,9 +33212,9 @@
     "id": "S3",
     "lane": "local_seo",
     "class": "demand evidence for local-intent searches the site has no page for (memory care, nursing or rehab, independent living, life plan or continuing care, senior living cost, each with Evanston or a North Shore town)",
-    "status": "watch",
-    "note": "research only; building any new page is Joseph's decision (no new pages without demonstrated demand), so present the evidence as a proposal | 6 Dec 2026 (ACQ-030): /assisted-living-evanston/ 10 impressions pos 51 (GSC read 2 Dec); no memory-care query with impressions; reopen on a memory-care query naming Evanston or a North Shore town. | 2026-12-13 (SC5, ACQ-997): 9 Dec query list: the only local query is assisted living cost evanston il (14 impressions, position 74.2); no memory-care query naming Evanston or a North Shore town. Still WATCH.",
-    "checked_utc": "2026-12-13T16:33Z",
+    "status": "open",
+    "note": "research only; building any new page is Joseph's decision (no new pages without demonstrated demand), so present the evidence as a proposal | 6 Dec 2026 (ACQ-030): /assisted-living-evanston/ 10 impressions pos 51 (GSC read 2 Dec); no memory-care query with impressions; reopen on a memory-care query naming Evanston or a North Shore town. | 2026-12-13 (SC5, ACQ-997): 9 Dec query list: the only local query is assisted living cost evanston il (14 impressions, position 74.2); no memory-care query naming Evanston or a North Shore town. Still WATCH. | 2026-12-17 (SC3, ACQ-1258): REOPENED on its own condition. Make's Search Console read of 16 Dec (16 Nov-13 Dec) has 8 memory-care or dementia queries naming Evanston: memory care evanston il 15 impressions (pos 73.1), memory care communities evanston il 11 (67.8), dementia care evanston il 11 (90.2), memory care facilities evanston il 10 (77.2), alzheimer's care evanston il 10 (85.6), memory care facility evanston il 8 (76.9), dementia senior care advisor evanston il 8 (59.6), memory care community evanston il 7 (72.3): 80 impressions, 0 clicks. The site has no Evanston memory-care page (both memory-care guides are statewide).",
+    "checked_utc": "2026-12-17T01:43Z",
     "verdict": "watch 22 Nov (ACQ-019): memory care demand confirmed (Evanston + Wilmette/Skokie/Glenview/Northbrook); nursing/rehab = facility navigation DROP; IL already covered; CCRC/cost no local demand; directory-owned results; ACQ-030 gated on ACQ-012/017 read"
    },
    {
@@ -33809,10 +33817,10 @@
      "name": "Our own numbers",
      "question": "What do the site's own records point to that is not on the map?",
      "evidence": "The scoreboard in ops/cloud.json, per-tag results, referring sites not seen before, the weekly Search Console read once the session operator records it, replies and auto-replies.",
-     "interval_days": 14,
-     "last_run_utc": "2026-12-03T01:43Z",
-     "next_due_utc": "2026-12-17T01:43Z",
-     "last_result": "ACQ-441 (3 Dec): 5 candidates from scoreboard, per-tag, Make Search Console read 2 Dec 20:11Z and outreach_watch; 0 passed (all on the map or awaiting measurement), 0 reopened; second empty run, interval 14."
+     "interval_days": 7,
+     "last_run_utc": "2026-12-17T01:43Z",
+     "next_due_utc": "2026-12-24T01:43Z",
+     "last_result": "ACQ-1258 (17 Dec): 6 candidates from the 16 Dec Search Console read, scoreboard and outside_links: Medicare-and-nursing-home query cluster (~225 impressions; served by does-medicare-pay-for-senior-care, title already names nursing homes), advance directive form queries (page already ladder-tuned ACQ-844/846), near-page-one pages (ACQ-987 project), Illinois assisted living ombudsman (built ACQ-1215), assisted living Evanston cluster (prepared changes for 29 Dec) all already on the map or in hand; memory-care queries naming Evanston (80 impressions) REOPEN S3. 1 reopened, interval 7."
     },
     {
      "id": "SC4",
@@ -33965,7 +33973,8 @@
     "2026-12-07T21:36Z SC6 (ACQ-736): 4 candidates, 1 passed (R14 public-office seniors resource pages, act), 0 reopened; interval 15->7.5 (cadence: a run that adds halves it), next due 2026-12-15T09:36Z.",
     "2026-12-13T16:33Z SC5 (ACQ-997): 0 reopened; 2 items -> act (worked classes); notes on S2, S3, R1, D-griefshare-hosts.",
     "2026-12-13T22:05Z SC7 Closure watch added (idea bank 9): first read none near Evanston; method ops/research/closure-watch-2026-12-13.md; next 27 Dec.",
-    "2026-12-15T15:56Z SC6 run: 3 candidates, 0 passed (variation of T2; likely paid; EPL directory page gone). Interval stays 7.5 (first empty run after one that added R14)."
+    "2026-12-15T15:56Z SC6 run: 3 candidates, 0 passed (variation of T2; likely paid; EPL directory page gone). Interval stays 7.5 (first empty run after one that added R14).",
+    "2026-12-17T01:43Z SC3 (ACQ-1258): 6 candidates, 0 new, 1 reopened (S3: memory-care queries naming Evanston, 80 impressions in the 16 Dec read); interval 14->7"
    ]
   }
  },
@@ -34035,9 +34044,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe8aN3dU7mteGueGs3",
-   "utc": "2026-12-17T01:41Z",
+   "utc": "2026-12-17T01:43Z",
    "since_utc": "2026-12-17T01:41Z",
-   "stock_ready_start": 187
+   "stock_ready_start": 187,
+   "productive_min": 2,
+   "deliverables": [
+    "map_item:S3"
+   ],
+   "time_s": {
+    "tasks": 171
+   },
+   "mark_utc": "2026-12-17T01:43:51Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
