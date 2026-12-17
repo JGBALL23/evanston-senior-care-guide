@@ -23086,8 +23086,8 @@ GUIDES = [
                    "communicate their needs, do not need help with complex medical "
                    "problems and the community can accommodate them. Ask each "
                    "community in writing."),
-        "sources": srcs("ilcs_al_75_cur", "iac_295_2000", "iac_295_4030",
-                        "mdme_wheelchairs", "mltc"),
+        "sources": srcs("ilcs_al_75_cur", "ilcs_al_10_repo", "iac_295_2000",
+                        "iac_295_4030", "mdme_wheelchairs", "mltc"),
         "body": [
             ("Who this page covers", [
                 "<p>This page is about assisted living and shared housing "
@@ -23116,7 +23116,10 @@ GUIDES = [
                 "able to respond, with or without assistance, in an emergency to "
                 "protect themselves, given the staffing and construction of the "
                 "building&rdquo;. So the same parent may fit one building and not "
-                "another. A parent who needs two staff members for every transfer "
+                "another. Section 10 of the Act says &ldquo;Activities of daily "
+                "living&rdquo; means &ldquo;eating, dressing, bathing, toileting, "
+                "transferring, or personal hygiene.&rdquo; A parent who needs two "
+                "staff members for every transfer "
                 "meets the second item on the list, unless the exception below "
                 "applies.</p>",
             ]),
@@ -23147,8 +23150,15 @@ GUIDES = [
             ]),
             ("If your parent&rsquo;s needs grow", [
                 "<p>Subsection (d) of Section 75 says a resident with a condition on "
-                "the list &ldquo;shall have his or her residency terminated&rdquo;, "
-                "and subsection (e) says the community must tell the resident, and "
+                "the list &ldquo;shall have his or her residency terminated&rdquo;. "
+                "Two limits apply: the exception above still covers the three items "
+                "about moving and daily care for the groups it names, and subsection "
+                "(f) says subsection (d) does not apply to a terminally ill resident "
+                "who receives or would qualify for hospice care coordinated by a "
+                "licensed hospice program or a licensed home health agency&rsquo;s "
+                "professional, when &ldquo;the establishment and all parties agree to "
+                "the continued residency.&rdquo; Subsection (e) says the community "
+                "must tell the resident, and "
                 "the resident&rsquo;s representative if any, &ldquo;when there is a "
                 "significant change in the resident&rsquo;s condition that affects "
                 "the establishment&rsquo;s ability to meet the resident&rsquo;s "
@@ -23160,7 +23170,13 @@ GUIDES = [
                 "<p>Medicare.gov says: &ldquo;Medicare Part B (Medical Insurance) "
                 "covers wheelchairs and power-operated vehicles (scooters) if "
                 "you&rsquo;re eligible&rdquo;. After the Part B deductible, your "
-                "parent pays 20% of the Medicare-approved amount. For power "
+                "parent pays 20% of the Medicare-approved amount if the supplier "
+                "accepts assignment; Medicare.gov says a supplier that does not "
+                "participate in Medicare or will not accept assignment may charge "
+                "more. For a rented wheelchair it says: &ldquo;make sure the "
+                "supplier is willing to accept assignment for all rental months, "
+                "otherwise you&rsquo;ll have to pay the full cost of your DME "
+                "upfront.&rdquo; For power "
                 "wheelchairs and scooters it says: &ldquo;You must have a "
                 "face-to-face examination and a written prescription from a treating "
                 "provider before Medicare covers a power wheelchair or "
@@ -23172,9 +23188,15 @@ GUIDES = [
                 "medical equipment guide</a> explains renting and buying.</p>",
                 "<p>Medicare.gov also says: &ldquo;Medicare doesn&rsquo;t pay for "
                 "long-term care&rdquo;, so it does not pay the monthly charge of an "
-                "assisted living community. <a "
+                "assisted living community. It adds: &ldquo;Although you&rsquo;re not "
+                "eligible for long-term care under Medicare, you may be eligible for "
+                "it through Medicaid (if you meet eligibility requirements in your "
+                "state), or you can choose to buy private long-term care "
+                "insurance.&rdquo; <a "
                 "href=\"/guides/illinois-medicaid-long-term-care/\">The Illinois "
-                "Medicaid long-term care guide</a> explains the state options.</p>",
+                "Medicaid long-term care guide</a> and <a "
+                "href=\"/guides/long-term-care-insurance-assisted-living-illinois/\">the "
+                "long-term care insurance guide</a> explain the options.</p>",
             ]),
             ("Questions to ask a community before you choose it", [
                 "<ul>"
