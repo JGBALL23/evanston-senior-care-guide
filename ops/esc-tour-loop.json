@@ -34425,7 +34425,7 @@
    "gate": "A candidate becomes a map item only if all five hold. 1 New: it is not on the map and is not a variation of a dropped class (the same audience by the same route). 2 Observed: a source URL or a row in the site's own data shows it exists; no source, no candidate; never add something because it sounds plausible. 3 A path to families: it names how Evanston or North Shore families at or near a senior-living decision would come to see the guide. 4 Legitimate and free: inside the platform's or organization's own rules, disclosed, $0, no unsolicited private messages, nothing in bulk. 5 A first step exists: for the loop (research and preparation), for the designated operator (inside its existing authority) or for Joseph (an owner item with the minutes it takes). A run that finds nothing passes nothing: record the run and its next due date and stop; that record is its result.",
    "cadence": "Effort follows yield. When a scout run adds or reopens at least one item, halve that scout's interval_days, not below 3. After two runs in a row that add and reopen nothing, double it, not above 60. Set next_due_utc to the run time plus interval_days.",
    "search_presence": {
-    "as_of_utc": "2026-12-08T05:19Z",
+    "as_of_utc": "2026-12-17T13:30Z",
     "queries_checked": 20,
     "guide_appears_for": 0,
     "index": "research web-search index (not Google); Google data comes from Search Console (S2)",
@@ -34512,6 +34512,22 @@
       "siblings family meeting": "guides/family-meeting-parent-care-siblings-illinois (in package #263, not live yet)",
       "respite short stay evanston": "guides/evanston-respite-care (short-stay section in #261, package #263)",
       "va caregiver pay chart": "guides/va-caregiver-support-program (stipend example waits on OPM 2027 rates, ACQ-810)"
+     }
+    },
+    "web_2026_12_17": {
+     "source": "research web-search index, read 17 Dec 2026 (not Google)",
+     "checked": [
+      "memory care evanston il",
+      "dementia care evanston il",
+      "licensed assisted living evanston illinois",
+      "medicare fast appeal discharge help illinois"
+     ],
+     "guide_appears_for": 0,
+     "owners": "referral directories (A Place for Mom and its mirrors, Caring, Seniorly, alzheimers.net, seniorliving.org, carelistings) for the three Evanston searches; City of Evanston Dementia Friendly pages at 3 and 7 for dementia care; Medicare.gov pages, an HFS PDF and nolo.com for the fast appeal",
+     "fitting_pages": {
+      "memory/dementia care evanston": "guides/licensed-assisted-living-evanston-idph-list (PR #378: title, description and first-screen answer name the three Alzheimer’s Special Care Programs; no result in the top 8 answers that question from the state record)",
+      "licensed assisted living evanston": "same page, live",
+      "fast appeal help illinois": "guides/medicare-fast-appeal-hospital-rehab-discharge (position 5.9 in Search Console; PR #382 adds Chicago SHIP help)"
      }
     }
    },
@@ -34603,15 +34619,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbEBdSLwMaLHKhbv9o",
-   "utc": "2026-12-17T13:25Z",
+   "utc": "2026-12-17T13:26Z",
    "since_utc": "2026-12-17T12:55Z",
    "stock_ready_start": 187,
    "time_s": {
     "tasks": 1773,
     "projects": 29,
-    "planning": 36
+    "planning": 79
    },
-   "mark_utc": "2026-12-17T13:25:38Z",
+   "mark_utc": "2026-12-17T13:26:21Z",
    "deliverables": [
     "pr:382",
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
@@ -34622,11 +34638,7 @@
     "pr:378 (729a1c4)",
     "project:PJ06 search"
    ],
-   "productive_min": 9,
-   "current": {
-    "what": "angle:search-presence",
-    "since_utc": "2026-12-17T13:25Z"
-   }
+   "productive_min": 9
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -43913,9 +43925,9 @@
     "evidence": "Live web search results for each tracked search, recorded with the date.",
     "output": "Updated search_presence; for a search where a fitting page exists but does not appear, one concrete on-page or internal-link task; for a search with no fitting page, a demand topic.",
     "why": "Search is how families at the decision stage find local help.",
-    "last_checked_utc": "2026-12-14T13:42Z",
-    "next_check_utc": "2026-12-17T13:42Z",
-    "last_result": "14 Dec, research web-search index (not Google), sub-agent: 'respite care evanston il' (care.com, visitingangels.com, seniorhousingnet.com, epl.org, rush.edu), 'illinois medicaid long term care' (hfs.illinois.gov x4, illinois.gov, nolo.com), 'can you put a camera in assisted living room illinois' (i…",
+    "last_checked_utc": "2026-12-17T13:26Z",
+    "next_check_utc": "2026-12-20T13:26Z",
+    "last_result": "17 Dec, sub-agent with the research web-search index (not Google), 4 searches: memory care evanston il, dementia care evanston il, licensed assisted living evanston illinois, medicare fast appeal discharge help illinois. Guide in the top 8 for none. Directories own the Evanston searches; the City's…",
     "last_added": 0
    },
    {
@@ -44003,13 +44015,15 @@
     "evidence": "ops/growth.json ready items (emails, forms, posts, reader notes); ops/state.json (posting cap, each group's last post and rules, closed organisations, replies); the projects whose next step waits for a send or a post; the operator's capacity in ops/GROWTH-LOOP.md.",
     "output": "ops/operator/NEXT.md rewritten for the next block in the format ops/GROWTH-LOOP.md gives: the post for today and each of the next six days; up to 50 emails in sending order, questions and verify emails before offers, tests of new strategies first, at least four strategies represented when the pool allows; forms; other actions; decisions for the supervising session. Stale items withdrawn with the reason. Each waiting project's not_before_utc set to the block that ships its step.",
     "why": "The operator is the only way out of this repository and has one sending block a day. On 10 Dec 2026 three projects waited for posts that had been ready since 4 to 7 Dec and the operator did not know (owner, 10 Dec 2026: \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle\").",
-    "last_checked_utc": "2026-12-16T17:24Z",
-    "next_check_utc": "2026-12-17T13:24Z",
+    "last_checked_utc": "2026-12-17T13:26Z",
+    "next_check_utc": "2026-12-17T19:26Z",
     "last_added": 0,
-    "last_result": "Thu 17 Dec email list rewritten in ops/operator/NEXT.md by purpose (section 5 rule): own-line 5, offices and keepers 15, follow-ups 20 (every thread checked in state.json: first email only, or PJ31 answered threads), 10 'what families ask' across ten classes; Wed 16 list archived; stale reply_draft…"
+    "last_result": "17 Dec 13:3xZ (07:3x Chicago): ops/operator/NEXT.md already holds the Thu 17 Dec block (post plus email list by purpose, written earlier today), and the operator has not shipped it yet. The Fri 18 Dec list depends on today's bounces, replies and post, so it is rewritten after today's block ships (r…"
    }
   ],
   "sweep_log": [
+   "2026-12-17T13:26Z search-presence +0: 17 Dec, sub-agent with the research web-search index (not Google), 4 searches: memory care evanston il, dementia care evanston il, licensed assisted living eva…",
+   "2026-12-17T13:26Z operator-next +0: 17 Dec 13:3xZ (07:3x Chicago): ops/operator/NEXT.md already holds the Thu 17 Dec block (post plus email list by purpose, written earlier today), and the operat…",
    "2026-12-17T13:25Z publish-ready +0: 17 Dec 13:3xZ: drafts head 07f3938 unchanged; no drafts-only page, so nothing qualifies for a publish batch. Worker guides go as review PRs against main.",
    "2026-12-17T13:25Z draft-review +0: 17 Dec 13:3xZ: drafts head 07f3938 (unchanged); guide slugs on drafts compared with main's build-guides.py: no draft-only guide, so nothing to review.",
    "2026-12-17T12:42Z site-health +0: Clean, 17 Dec 2026: live sitemap 115 URLs, all HTTP 200 with a phone agent, identical to main 4643afd's sitemap.xml; styles/app/nav/assessment JS, /?tour=form,…",
@@ -44067,9 +44081,7 @@
    "2026-12-13T04:07Z operator-next +0: 13 Dec: NEXT.md section 2 checked against growth.json: Mon 14 Dec holds 52 ready items dated on or before it, all inside the listed tag ranges (one domain per …",
    "2026-12-13T04:07Z asset-gaps +0: 13 Dec: Search Console queries (Make read 9 Dec, top 40) each map to a live guide; drafts-only pages are both in publish batch #279; DEMAND.md Open holds nothi…",
    "2026-12-13T03:57Z draft-review +0: 13 Dec: drafts d7da318 vs main 5f43983: two guides on drafts not on main (illinois-medicaid-prepaid-funeral, senior-living-no-family-nearby-illinois); both hav…",
-   "2026-12-13T03:42Z publish-ready +1: 13 Dec: drafts d7da318 vs main 5f43983: two drafts pages not on main. illinois-medicaid-prepaid-funeral is in open batch #279; senior-living-no-family-nearby-i…",
-   "2026-12-12T11:48Z demand-questions +1: 12 Dec 2026: coverage grep of main 5f43983 guides for decision-stage gaps (sundowning 0 guides, trial stay 0, second opinion 0, hospice revocation 0), then web…",
-   "2026-12-12T06:53Z live-accuracy +1: 12 Dec 2026: quotecheck --all on main (clone 12 Dec): 84 guides; NOT FOUND only in guides that already hold a live packet and cite ilga.gov or other pages unre…"
+   "2026-12-13T03:42Z publish-ready +1: 13 Dec: drafts d7da318 vs main 5f43983: two drafts pages not on main. illinois-medicaid-prepaid-funeral is in open batch #279; senior-living-no-family-nearby-i…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
