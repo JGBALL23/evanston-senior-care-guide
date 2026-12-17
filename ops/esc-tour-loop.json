@@ -34286,10 +34286,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-17T22:31Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Search Console payload, read 16 Dec 19:11Z)",
-  "picked": "ACQ-1307 added (waiting_on_data to 2026-12-18T12:00Z)",
-  "why": "Worked: lab look queued ACQ-1307 (Glenview who-to-call page from official pages); stopped: no-worthwhile-work; resume: 18 Dec 12:00Z builds ACQ-1303/1307"
+  "utc": "2026-12-17T23:03Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (GSC read 2026-12-16T19:11Z, unchanged)",
+  "picked": "ACQ-1308 added (waiting_on_data until 2026-12-18T12:00Z)",
+  "why": "Worked: queued ACQ-1308 (Rogers Park/West Ridge who-to-call page) and recorded a lab look; north-side stock class screened, nothing usable; stopped: no-worthwhile-work; resume: channel-yield sweep 23:49Z"
  },
  "last_verified_action": "ACQ-1304 done 2026-12-17T21:57Z: Review PR #388 against main (claude/fide-snp-2027-mdsp, f56f5a1 + 96ed366). The FIDE SNP guide now says Illinois's Client Enrollment Services calls the dual-el…",
  "last_stop": {
@@ -35347,25 +35347,126 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdsmswkK8VLdPoXVmF",
-   "utc": "2026-12-17T23:00Z",
-   "since_utc": "2026-12-17T22:56Z",
-   "stock_ready_start": 146,
-   "time_s": {
-    "planning": 212,
-    "tasks": 8,
-    "lab": 53
-   },
-   "mark_utc": "2026-12-17T23:00:33Z",
-   "productive_min": 1,
-   "deliverables": [
-    "lab:objectives built task:ACQ-1308"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdsmswkK8VLdPoXVmF",
+    "start_utc": "2026-12-17T22:56Z",
+    "end_utc": "2026-12-17T23:03Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (GSC read 2026-12-16T19:11Z, unchanged)",
+    "time_by_kind": {
+     "planning": 4,
+     "tasks": 0,
+     "lab": 1,
+     "stock: nothing found": 3,
+     "close": 0
+    },
+    "helper": {
+     "calls": 40,
+     "chars": 129616,
+     "status_calls": 3,
+     "status_chars": 60498,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 4
+    },
+    "refused_by": {
+     "project-discover: An empty sprint is the record of": 2,
+     "close: OPERATOR STOCK is short by 7 the": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 15665
+    },
+    "outcome": "Worked: queued ACQ-1308 (Rogers Park/West Ridge who-to-call page) and recorded a lab look; north-side stock class screened, nothing usable; stopped: no-worthwhile-work; resume: channel-yield sweep 23:49Z",
+    "done": 0,
+    "changed": 3,
+    "tasks": "ACQ-1308 added (waiting_on_data until 2026-12-18T12:00Z)",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-17T23:49Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 4.9,
+    "budget_used_hours_7d": 24.6,
+    "productive_min": 1,
+    "deliverables": [
+     "lab:objectives built task:ACQ-1308"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "plan build +1 (Rogers Park/West Ridge passed with chicago.gov DFSS pages read by curl; Lincolnwood no senior page of its own, Niles Township already on Skokie page). Lanes publish, demand, search, technical, conversion, distribution, partnerships: planned 14:34Z-22:28Z today with +0 on the same evidence; this fire's Search Console payload is the same 16 Dec 19:11Z read, so not repeated. Stock 22 Dec short by 7: north-side older-adult programme class screened (Hanul no fit, Trellus no fit, MAFS no route, the rest written or screened): recorded empty; 19 other classes gave nothing earlier today. Lab: objectives look built ACQ-1308; retrospective lens left (26 tags hold 7 genuine visitors; eve…",
+    "resume_when": "sweep angle channel-yield at 23:49Z; ACQ-1237 and a project step at 01:00Z; Wilmette, Glenview and Rogers Park/West Ridge builds from 2026-12-18T12:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-17T23:03Z",
+      "run": "cse_014eaiSdsmswkK8VLdPoXVmF",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "objectives",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "retrospective"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 146,
+     "ready_end": 146,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-1308"
+     ]
+    },
+    "next_work": [
+     "operator stock: short by 7 (first day to fill: 2026-12-22)",
+     "project discovery: lens retrospective",
+     "planning: publish, demand, search, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdXL4rPPnGvzMiJEtK",
     "start_utc": "2026-12-17T22:26Z",
@@ -43550,131 +43651,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdZ12aRGujy7pM8NmH",
-    "start_utc": "2026-12-14T18:26Z",
-    "end_utc": "2026-12-14T18:48Z",
-    "launch": "completion of cse_014eaiSeWSGS8x4TEFCNJU6r",
-    "time_by_kind": {
-     "tasks": 17,
-     "lab": 4,
-     "close": 1
-    },
-    "helper": {
-     "calls": 44,
-     "chars": 103903,
-     "status_calls": 4,
-     "status_chars": 61413,
-     "refused": 6
-    },
-    "refused_by": {
-     "projects: True": 1,
-     "add: True": 1,
-     "project-discover: An empty sprint is the record of": 3,
-     "close: THE LAB IS OPEN a lens is": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "outreach",
-      "review"
-     ],
-     "annex_chars": 27685
-    },
-    "outcome": "Worked: review PR #324 (unsafe-driving rides paragraph, reader-verified), banked post P-DRIVE, ACQ-1060 queued; stopped: context-full; resume: next session at once (lens markets)",
-    "done": 2,
-    "changed": 7,
-    "tasks": "ACQ-1058 done, ACQ-1059 done, ACQ-1060 queued",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T19:44Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.8,
-    "budget_used_hours_7d": 28.5,
-    "productive_min": 15,
-    "deliverables": [
-     "verification:ops/reviews/live/illinois-parent-unsafe-driving-family-report.md",
-     "pr:324",
-     "lab:partners built pr:324, task:ACQ-1058",
-     "lab:conversion built packet:ops/proposals/P-DRIVE-2026-12-14.md",
-     "lab:local-seo built task:ACQ-1060"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the procedure and annexes keep/outreach/build/review (about 35,000 characters), four independent-reader reports and two research sub-agent reports, two status prints; no meter shown. Lenses: partners built PR #324; conversion built P-DRIVE (two phone walks, no fault); local-seo built ACQ-1060 (four result pages, all directories); markets started, three candidate groups already covered, nothing recorded. Stock resting until 20:22Z; no sweep or project due; event waits need Joseph or the supervisor; 14 Dec live-page and new-guide caps used",
-    "resume_when": "now: the next session takes lens markets with a fresh context; then lens operations 19:44Z",
-    "sweep_due_left": [],
-    "sessions_24h": 44,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "local-seo",
-       "project": null
-      },
-      {
-       "lens": "conversion",
-       "project": null
-      },
-      {
-       "lens": "partners",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "markets"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 226,
-     "ready_end": 226,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "task:ACQ-1060",
-      "packet:ops/proposals/P-DRIVE-2026-12-14.md",
-      "pr:324",
-      "task:ACQ-1058"
-     ]
-    },
-    "next_work": [
-     "ready tasks: ACQ-1060",
-     "project discovery: lens markets",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-17T22:31Z",
+   "written_utc": "2026-12-17T23:03Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -43802,7 +43782,7 @@
    "merged_utc": "2026-12-17T15:30Z",
    "supervisor_note": "2026-12-17T15:30Z supervising session: #383 was merged as #385 without #384 (a list naming establishments in five neighbouring towns: the owner's yes is needed, as its own text says) and without #378 (what the State's record says about the four named Evanston establishments, in the title, the first lines and each row: the owner decides). #385 = #383's branch at ff8eefbf plus one ordinary revert of the merge of #378 (d1a41016); main bded404f, tree 6199c8ee = the tree my suites and browser gate ran on. #383 is closed. Both held pull requests stay open and are in excluded until the owner answers line D; do not open their changes as other pull requests."
   },
-  "next_discovery": "Next: sweep channel-yield 23:49Z; PJ13 Bing read and ACQ-1237 at 01:00Z; draft-review and publish-ready sweeps 01:25Z. Waiting on Joseph: PR #388 (FIDE SNP guide: CountyCare/Blue Cross MDSP members must choose a new plan by 31 Dec 2026) goes in the 18 Dec package; ACQ-848 and ACQ-1009 wait on the supervising session.",
+  "next_discovery": "Next: channel-yield sweep at 23:49Z, ACQ-1237 and a project step at 01:00Z; from 18 Dec 12:00Z the three town pages (Wilmette ACQ-1303, Glenview ACQ-1307, Rogers Park/West Ridge ACQ-1308). Waiting on the supervising session: ACQ-848 post slots; on the package: ACQ-1009.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -66206,14 +66186,6 @@
    "since_utc": "2026-12-11T23:06Z",
    "log": [
     {
-     "utc": "2026-12-12T03:57Z",
-     "run": "cse_014eaiSeXBu9WpN66aN5eowt",
-     "class": "park district",
-     "added": 2,
-     "ready": 121,
-     "note": "2 one-question emails to park districts' 55+ programs (Prospect Heights, Glenview East Wing) for Wed 16 Dec; 13 of 15 out (blocked sites, CAPTCHA-only forms, no older-adult program, or written to before)"
-    },
-    {
      "utc": "2026-12-12T04:16Z",
      "run": "cse_014eaiSeXBu9WpN66aN5eowt",
      "class": "congregation",
@@ -66873,6 +66845,15 @@
      "empty": true,
      "ready": 146,
      "note": "17 Dec 22:4xZ: Glenview keepers of public pages families read, found on their own pages today (Village Senior Services, Park District East Wing, Northfield Township, Maine Township, Glenview library, NSSC): pool-check shows all six domains already written to or screened (em-1207w, em-1207vb, em-121…"
+    },
+    {
+     "utc": "2026-12-17T23:03Z",
+     "run": "cse_014eaiSdsmswkK8VLdPoXVmF",
+     "class": "north-side older-adult programme",
+     "added": 0,
+     "empty": true,
+     "ready": 146,
+     "note": "17 Dec 23:0x-23:1xZ: Chicago North Side organisations with an older-adult program on their own pages (sub-agent read 17 Dec, WebFetch and curl): Northside Community Resources (northsidecr.org, shipped em-1211q11), Metropolitan Family Services (shipped em-1217a04), Catholic Charities (screened 13 De…"
     }
    ],
    "rest_max_hours": 3,
@@ -68077,6 +68058,26 @@
      "v": "walled",
      "c": "language-community organisation",
      "utc": "2026-12-17"
+    },
+    "5263c21ccd43ef02": {
+     "v": "no fit",
+     "c": "north-side older-adult programme",
+     "utc": "2026-12-17"
+    },
+    "c2711c12550beee2": {
+     "v": "no fit",
+     "c": "north-side older-adult programme",
+     "utc": "2026-12-17"
+    },
+    "549b770cb8205412": {
+     "v": "no route",
+     "c": "north-side older-adult programme",
+     "utc": "2026-12-17"
+    },
+    "fa47d7088ebb77df": {
+     "v": "no route",
+     "c": "north-side older-adult programme",
+     "utc": "2026-12-17"
     }
    },
    "classes": {
@@ -68235,6 +68236,12 @@
      "used_up_utc": "2026-12-17T18:58Z",
      "tries": 1,
      "note": "17 Dec 19:2xZ: every outbound non-government domain on the 120+ live guides on main (19 domains) run through pool-check; the 5 'new' ones are already handled under other names (Mesulam: reply thread 8 Dec; ILHousingSearch: verify batch 2; …"
+    },
+    "north-side-older-adult-programme": {
+     "class": "north-side older-adult programme",
+     "used_up_utc": "2026-12-17T23:03Z",
+     "tries": 1,
+     "note": "17 Dec 23:0x-23:1xZ: Chicago North Side organisations with an older-adult program on their own pages (sub-agent read 17 Dec, WebFetch and curl): Northside Community Resources (northsidecr.org, shipped em-1211q11), Metropolitan Family Servi…"
     }
    },
    "days_ahead_was": 5,
