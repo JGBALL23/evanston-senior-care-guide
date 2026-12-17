@@ -424,9 +424,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "three post texts in growth.json ready (tags hol-lf-1227, hol-wil-1228, hol-wnk-1229) each with checks naming the sources read that day and a passing disclosure_check, three rows in NEXT.md section 1, and a one-line note in PJ15 of which hook each slot tests and why",
    "score": 4.5,
-   "status": "waiting_on_data",
+   "status": "waiting_on_owner",
    "found_utc": "2026-12-11T06:23Z",
-   "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
+   "note": "17 Dec 15:45Z: recheck reached; data read (PJ03 log); parked for the decision instead of writing three texts for a channel the check put in question.",
+   "waiting_for": "Supervising session: PJ03 yield check of 17 Dec found the three test posts (hol-lf-1213, fb-wil-1208, fb-wnk-1213) below 3 genuine visitors together (about 2 visitors, 0 onward steps; 0 requests of any kind 16-17 Dec), so per NEXT.md posts after 18 Dec, these 27-29 Dec slots included, need its yes before texts are written."
   },
   {
    "id": "ACQ-887",
@@ -35104,9 +35105,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSepmq8QyKzJopeWyH7",
-   "utc": "2026-12-17T15:41Z",
+   "utc": "2026-12-17T15:43Z",
    "since_utc": "2026-12-17T15:41Z",
-   "stock_ready_start": 187
+   "stock_ready_start": 187,
+   "productive_min": 0,
+   "deliverables": [
+    "project:PJ03 execute"
+   ],
+   "time_s": {
+    "projects": 128,
+    "tasks": 5
+   },
+   "mark_utc": "2026-12-17T15:43:13Z"
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -63309,7 +63319,7 @@
     "metric": "Genuine visitors per post by ref tag, checklist opens and tour-form views from them; posts removed or declined.",
     "why": "Scoreboard 23-26 Nov 2026: Facebook brought 16 of 25 genuine visitors; no other channel has produced a measured visitor. Frontier F05 left it on watch for operator supply.",
     "plan": "1 Investigate: which group posts brought visitors (ref tags), what each group's rules allow, which questions families ask there. 2 Strategy: a four-week calendar per town of genuinely useful posts answering real questions, each pointing to one sourced guide, within group rules. 3 Build: the post texts as prepared items for the outreach operator. 4 Execute only through the operator; measure each post; drop what does not work.",
-    "next_step": "17 Dec 15:30Z combined read of hol-lf-1213, fb-wil-1208 and fb-wnk-1213 (NEXT.md YIELD CHECK: fewer than 3 genuine visitors together makes posts after 18 Dec a supervising-session decision); read each tag with get-topk plus tag_read.py inside Netlify's 24-hour retention",
+    "next_step": "Supervising session decides whether Facebook town-group posts continue after 18 Dec (yield check below 3 genuine visitors); hol-nsh-1218b read at +48 h on 20 Dec",
     "kill_when": "Four weeks of calendar with fewer than 10 genuine visitors in total, or group rules that forbid it.",
     "stage": "execute",
     "status": "waiting",
@@ -63417,10 +63427,16 @@
       "run": "cse_014eaiSemWNvNUkbvF89RZFF",
       "result": "hol-lf-1213 +48 h read, 15 Dec 2026: Netlify get-topk user_agents on the tagged address for the last 24 hours (14 Dec 15:50Z to 15 Dec 15:50Z, the plan's retention limit) run through ops/research/tag_read.py: 1 genuine request (desktop Safari) and 1 GoogleOther crawler. With the interim read of 14 Dec 02:21Z (1 Facebook in-app, 2 desktop browsers) the post stands at about 4 genuine requests at +48 h; 14 Dec 02:21Z to 15:50Z is past retention and unread. No assessment start or tour-form view in the scoreboard for these days. Same size as fb-nsh-1210 (about five readers, 0 onward steps). Fixed tag_read.py: 'GoogleOther', 'Google-Extended' and 'Google-InspectionTool' now count as bots (the script had classed GoogleOther as a person). Also read now, before it leaves retention: fb-wil-1208 (Medicare guide, Wilmette, posted 14 Dec 15:25Z), 14 Dec 15:50Z to 15 Dec 15:50Z: 3 Facebook link previews and 1 Googlebot-Image, 0 genuine requests.",
       "stage": "execute"
+     },
+     {
+      "utc": "2026-12-17T15:43Z",
+      "run": "cse_014eaiSepmq8QyKzJopeWyH7",
+      "result": "PJ03 YIELD CHECK, 17 Dec 2026 (NEXT.md: fewer than 3 genuine visitors from hol-lf-1213, fb-wil-1208 and fb-wnk-1213 together by 17 Dec 15:30Z makes posts after 18 Dec a supervising-session decision). Netlify get-topk user_agents with a URL filter on each tagged address, 16 Dec 15:42Z to 17 Dec 15:42Z: 0 requests of any kind on all three (not even link previews). Cross-check: urls_with_query top 100 for browser HTML in the same window shows no ref= tag of these three. Totals to date: hol-lf-1213 about 4 genuine requests (14-15 Dec reads; cloud.json per_tag 1 genuine visitor, 0 onward steps); fb-wil-1208 0 genuine (15 Dec read: previews and a crawler only); fb-wnk-1213 about 1 (15 Dec monitor note from referrer totals; its first 24 h were not read by tag). Counted as visitors (per_tag), the three posts total about 2, below 3; counted as visits about 5. No assessment start, tour-form view or tour request from any of them. VERDICT: below the threshold in the unit the check was written in, so the posts after 18 Dec (ready hol-wil-1221, hol-wnk-1222 and the planned 27-29 Dec slots of ACQ-848) are a question for the supervising session; hol-nsh-1218b (18 Dec) is unaffected. ACQ-848 set waiting_on_owner for that decision. cloud.json per_tag updated for fb-wil-1208 and fb-wnk-1213.",
+      "stage": "execute"
      }
     ],
-    "not_before_utc": "2026-12-17T15:30Z",
-    "updated_utc": "2026-12-15T15:50Z"
+    "not_before_utc": "2026-12-20T15:30Z",
+    "updated_utc": "2026-12-17T15:43Z"
    },
    {
     "id": "PJ04",
