@@ -49,3 +49,12 @@ Independent reader, commit 79dde4b on claude/medicaid-pending-case-status (clone
 
 Corrections verified
 Reader: agent in cse_014eaiScSmSgLR9gjdb4AHnL
+
+## Reader check 17 Dec 2026
+
+Independent reader, commit 5656cbd on claude/medicaid-pending-case-status (clone in /tmp/reader-illinois-medicaid-pending-nursing-home). The commit changes no sentence of the guide page: it changes one line of tools/discharge_questions_sheet.mjs and regenerates _dist/downloads/hospital-discharge-questions.pdf. quotecheck on the branch page: 25/25 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 2 short terms found, 10 cited pages, 0 unreadable (nothing to fetch by hand). Old and new PDF text compared with pypdf: the only difference is the line below.
+
+- "When Medicaid is still pending at an Illinois nursing home, last reviewed 16 December 2026" (printable, key M; was "27 November 2026"). Source: the guide page on this branch, byline and footer "Last reviewed 16 December 2026", JSON-LD dateModified "2026-12-16" (the reviewed date set by 4faa3d0/79dde4b, whose sentences the 16 Dec reader checks verified). Same: the date now matches the page it describes. The printed link https://evanstonseniorcareguide.com/guides/illinois-medicaid-pending-nursing-home/?ref=sheet-dc points to a guide live on main (main still shows 27 November 2026 until this branch merges; the PDF and the page change ship together on this branch, so the PDF must not be merged without 4faa3d0/79dde4b).
+
+Corrections verified
+Reader: agent in cse_014eaiSbEBdSLwMaLHKhbv9o

@@ -126,3 +126,11 @@ Commit f5fe221 on claude/accuracy-20261213, clone /tmp/reader-illinois-nursing-h
 Corrections verified
 Reader: agent in cse_014eaiSfCfhphfWA3pzJfmqU
 Corrections verified: 2026-12-13, agent in cse_014eaiSfCfhphfWA3pzJfmqU
+
+## Reader check 2026-12-17
+
+Commit 8f5fb47 on claude/ombudsman-regional-first-20261216, clone /tmp/reader-illinois-nursing-home-bed-hold-hospitalization; nothing in the repository changed. The commit changes no sentence of the guide page itself: it changes one entry in tools/discharge_questions_sheet.mjs and regenerates _dist/downloads/hospital-discharge-questions.pdf. quotecheck on the branch page: 47 quotations, 47 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 3 short terms, 0 not found; 8 cited pages, 0 unreadable.
+
+- Changed sentence (printable, entry B): "B Bed holds when a nursing home resident goes to the hospital, last reviewed 16 December 2026" (was "13 December 2026" in main's PDF). Source: the guide on this branch, byline "By Joseph Gonzales. Last reviewed 16 December 2026." and footer "Last reviewed 16 December 2026.", with JSON-LD "dateModified": "2026-12-16". Same scope: the PDF entry names the same guide and the same date as the guide that ships with it on this branch. The date is right only together with that guide; main's guide still reads 13 December 2026, so the PDF must not reach main without the guide. Link (d): the PDF's three link annotations for entry B point to https://evanstonseniorcareguide.com/guides/illinois-nursing-home-bed-hold-hospitalization/?ref=sheet-dc; that guide exists on main (_dist/guides/illinois-nursing-home-bed-hold-hospitalization/index.html) and the live URL returns 200. No other text in the PDF changed for this guide (title unchanged).
+Corrections verified
+Reader: agent in cse_014eaiSbEBdSLwMaLHKhbv9o

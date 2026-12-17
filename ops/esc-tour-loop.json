@@ -817,49 +817,19 @@
    "found_utc": "2026-12-17T13:53Z"
   },
   {
-   "id": "ACQ-1283",
-   "task": "Review licensed-assisted-living-near-evanston-idph-list under the review rules",
+   "id": "ACQ-1290",
+   "task": "Verify the corrections to licensed-assisted-living-near-evanston-idph-list (drafts 19af380)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:licensed-assisted-living-near-evanston-idph-list",
+   "key": "verify:licensed-assisted-living-near-evanston-idph-list:19af380",
    "priority": 1,
-   "evidence": "drafts eaf412e (build commit, ACQ-1280)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/licensed-assisted-living-near-evanston-idph-list.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-17T13:54Z"
-  },
-  {
-   "id": "ACQ-1287",
-   "task": "Verify the sentences commit 5656cbd changed (the discharge-questions printable's review date for illinois-medicaid-pending-nursing-home) on PR #367",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-medicaid-pending-nursing-home:5656cbd",
-   "priority": 1,
-   "evidence": "PR #367, commit 5656cbd",
+   "evidence": "drafts 19af380",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-17T14:08Z"
-  },
-  {
-   "id": "ACQ-1288",
-   "task": "Verify the sentences commit 8f5fb47 changed (the discharge-questions printable's review date for illinois-nursing-home-bed-hold-hospitalization) on PR #369",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-nursing-home-bed-hold-hospitalization:8f5fb47",
-   "priority": 1,
-   "evidence": "PR #369, commit 8f5fb47",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-17T14:08Z"
+   "found_utc": "2026-12-17T14:12Z"
   }
  ],
  "completed": [
@@ -33736,6 +33706,94 @@
    },
    "done_utc": "2026-12-17T14:08Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1283",
+   "task": "Review licensed-assisted-living-near-evanston-idph-list under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:licensed-assisted-living-near-evanston-idph-list",
+   "priority": 1,
+   "evidence": "drafts eaf412e (build commit, ACQ-1280)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/licensed-assisted-living-near-evanston-idph-list.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-17T13:54Z",
+   "result": "Independent reader (agent with a fresh context, this session) reviewed licensed-assisted-living-near-evanston-idph-list at drafts eaf412e. It re-opened all 12 IDPH lookup rows by headless browser: every address, licensee, expiry, unit count and ASCP flag matches, and so do the town counts, 'none in Skokie, Kenilworth or Winnetka', '7 of 9' and the three double listings. The quote was FOUND and used in scope. Every link resolves against main. Quotations checked: 1. Claims scope-checked: 22. Scope defects: 0. Corrections required: 0. Verdict: publish-ready. Two recommended additions (Supportive Living sites are exempt from the AL/SH Act and HFS lists them by county; the Surveys tab posts a form 2567 for some surveys only) are applied as ACQ-1289.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/licensed-assisted-living-near-evanston-idph-list.md"
+   },
+   "done_utc": "2026-12-17T14:09Z"
+  },
+  {
+   "id": "ACQ-1287",
+   "task": "Verify the sentences commit 5656cbd changed (the discharge-questions printable's review date for illinois-medicaid-pending-nursing-home) on PR #367",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-pending-nursing-home:5656cbd",
+   "priority": 1,
+   "evidence": "PR #367, commit 5656cbd",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T14:08Z",
+   "result": "Independent reader (agent with a fresh context, this session) checked commit 5656cbd on PR #367. Only the discharge-questions PDF's entry M changes, from 27 November to 16 December 2026, which matches the guide's 'Last reviewed' on the branch. Quotecheck on the page: 25/25 FOUND, 10 pages readable. The link resolves on main. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-medicaid-pending-nursing-home.md"
+   },
+   "done_utc": "2026-12-17T14:11Z"
+  },
+  {
+   "id": "ACQ-1288",
+   "task": "Verify the sentences commit 8f5fb47 changed (the discharge-questions printable's review date for illinois-nursing-home-bed-hold-hospitalization) on PR #369",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-bed-hold-hospitalization:8f5fb47",
+   "priority": 1,
+   "evidence": "PR #369, commit 8f5fb47",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T14:08Z",
+   "result": "Independent reader (agent with a fresh context, this session) checked commit 8f5fb47 on PR #369. Only the PDF's entry B changes, from 13 December to 16 December 2026, which matches the bed-hold guide on the branch. Quotecheck: 47/47 FOUND, 8 pages readable. The link resolves on main. Corrections verified. (The ombudsman paragraph commits on that branch were verified earlier as ACQ-1214.)",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md"
+   },
+   "done_utc": "2026-12-17T14:11Z",
+   "minutes": 0
+  },
+  {
+   "id": "ACQ-1289",
+   "task": "Improve licensed-assisted-living-near-evanston-idph-list on drafts: apply the two recommended additions of its review packet (Supportive Living settings exempt from the AL/SH Act and listed by HFS by county, with whom SLP serves; survey reports posted for some surveys only) in one commit, then one reader check",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "improve:licensed-assisted-living-near-evanston-idph-list:additions",
+   "priority": 1,
+   "evidence": "ops/reviews/licensed-assisted-living-near-evanston-idph-list.md, review of eaf412e, 17 Dec 2026",
+   "expected_tour_acquisition_value": "a family whose parent will need Medicaid learns where the Supportive Living settings near Evanston are listed",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one drafts commit 'Correct <slug>: ...' with the five checks passing; packet line 'Corrections applied'; verify task queued",
+   "status": "done",
+   "found_utc": "2026-12-17T14:09Z",
+   "result": "Drafts 19af380 applies both recommended additions of the review packet in one commit. (1) After the Supportive Living Program link: the HFS fact sheet's words on whom SLP serves, quoted (\"offers older persons (65 +) or persons with physical disabilities (ages 22-64) services to remain in a community setting.\"), and that certified providers are exempt from the Assisted Living and Shared Housing Act (the act IDPH's assisted living page lists under its laws and rules), so Supportive Living settings are not among the establishments above, and HFS lists them by county. (2) The record tabs now name ownership and say a report (form 2567) is posted for some surveys. Five checks pass; quotecheck 2/2. Verify task ACQ-1290.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts 19af380"
+   },
+   "done_utc": "2026-12-17T14:12Z"
   }
  ],
  "blocked": [],
@@ -33746,7 +33804,7 @@
   "picked": "ACQ-1070 done, ACQ-1069 done, ACQ-1149 done, ACQ-1201 done, ACQ-1266..1268 done, ACQ-1270..1273 done, ACQ-1144 waiting_on_data (#346 open), ACQ-1269 ready",
   "why": "Worked: 3 review PRs (#379 complaint guide P.A. 104-0778, #380 VA stipend locality, #381 new serious-mental-illness guide), all reader-verified; look-back verdict holds; site-health clean; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1286 done 2026-12-17T14:08Z: Commit 8f5fb47 on PR #369: the hospital-discharge-questions printable (tools/discharge_questions_sheet.mjs) now prints illinois-nursing-home-bed-hold-hospitali…",
+ "last_verified_action": "ACQ-1289 done 2026-12-17T14:12Z: Drafts 19af380 applies both recommended additions of the review packet in one commit. (1) After the Supportive Living Program link: the HFS fact sheet's words …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -34802,18 +34860,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbEBdSLwMaLHKhbv9o",
-   "utc": "2026-12-17T14:09Z",
+   "utc": "2026-12-17T14:12Z",
    "since_utc": "2026-12-17T12:55Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 4086,
+    "tasks": 4288,
     "projects": 29,
     "planning": 79,
     "discovery": 105,
     "lab": 155,
     "discovery: nothing found": 0
    },
-   "mark_utc": "2026-12-17T14:09:14Z",
+   "mark_utc": "2026-12-17T14:12:36Z",
    "deliverables": [
     "pr:382",
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
@@ -34829,9 +34887,17 @@
     "resource:drafts eaf412e",
     "publish_pr:383",
     "correction:5656cbd",
-    "correction:8f5fb47"
+    "correction:8f5fb47",
+    "review_packet:ops/reviews/licensed-assisted-living-near-evanston-idph-list.md",
+    "verification:ops/reviews/live/illinois-medicaid-pending-nursing-home.md",
+    "verification:ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md",
+    "correction:drafts 19af380"
    ],
-   "productive_min": 19
+   "productive_min": 19,
+   "current": {
+    "what": "ACQ-1290",
+    "since_utc": "2026-12-17T14:12Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
