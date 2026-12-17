@@ -110,6 +110,12 @@ F = {
     "ccp_line": "1-800-252-8966",
     "csra_2026": "$143,172",
     "csmna_2026": "$4,066.50",
+    # 2027 standards, HFS provider notice of 7 December 2026 (prn261207b), read
+    # 16 Dec 2026: "The CSRA standard will change from $143,172.00 to
+    # $152,016.00" and "The CSMNA standard will change from $4,066.50 to
+    # $4,218.00", effective January 1, 2027 (ESCG worker ACQ-201).
+    "csra_2027": "$152,016",
+    "csmna_2027": "$4,218",
     "hospice_zero": "$0",
     "hospice_rx_copay": "$5",
     "hospice_respite_coins": "5%",
@@ -264,6 +270,13 @@ SRC = {
     # 387 metropolitan areas. Read from the PDF on 2026-11-04.
     "carescout_method": ('CareScout 2025 Cost of Care Survey \u2014 Methodology',
                          'https://assets.carescout.com/x/e3933bfcf1/131168.pdf'),
+    # 15 Dec 2026 (ESCG worker ACQ-890): the survey's own online tool, for its
+    # Chicago-Naperville-Elgin regional medians only; read that day (the tool's
+    # data call POST /cost-of-care/api/cost-of-care {"path":"/state/IL/msas/"}
+    # returns "Chicago Area", "Chicago-Naperville-Elgin", assisted_living 7350
+    # a month, and the Illinois figure the guide prints, so it is one dataset).
+    "carescout_tool": ('CareScout 2025 Cost of Care Survey \u2014 online cost tool, Chicago area',
+                       'https://www.carescout.com/cost-of-care'),
     # The cost guide's one published Evanston example (owner-approved
     # 2026-11-12). Both pages are the community's own, read 12 November 2026.
     "trulee_plans": ('Trulee Evanston \u2014 Floor plans (assisted living prices, read 12 November 2026)',
@@ -296,6 +309,31 @@ SRC = {
     "hb4700_status": ('Illinois General Assembly \u2014 Bill Status of HB 4700 '
                       '(104th General Assembly)',
                       'https://ftp.ilga.gov/Legislation/104/BillStatus/HTML/10400HB4700.html'),
+    # P.A. 104-0778 (HB 4868), read on ftp.ilga.gov 17 Dec 2026: adds 210 ILCS
+    # 45/3-610.5 (Nursing Home Care Act), incident and accident reporting by the
+    # facility to IDPH within 24 hours, narrative within 5 business days. The
+    # bill status page gives the effective date, January 1, 2027.
+    "pa_104_0778": ('Public Act 104-0778 \u2014 adds Section 3-610.5 to the Nursing '
+                    'Home Care Act (incident and accident reporting)',
+                    'https://ftp.ilga.gov/Public%20Acts/104/104-0778.htm'),
+    "hb4868_status": ('Illinois General Assembly \u2014 Bill Status of HB 4868 '
+                      '(104th General Assembly)',
+                      'https://ftp.ilga.gov/Legislation/104/BillStatus/HTML/10400HB4868.html'),
+    # Added 17 Dec 2026 (ESCG worker ACQ-1201) for the serious-mental-illness
+    # guide. 210 ILCS 9/75 read on ftp.ilga.gov (ILGA's file repository) 17 Dec
+    # 2026: (c)(6) severe mental illness, dementia carve-out. HFS SLP screening
+    # notice of 20 Feb 2019 and the Department on Aging's Ombudsman facility
+    # types list read the same day.
+    "ilcs_210_9_75": ('Assisted Living and Shared Housing Act, 210 ILCS 9/75 \u2014 '
+                      'Residency requirements',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K75.htm'),
+    "hfs_slp_screening_2019": ('Illinois HFS Provider Notice, 20 February 2019 \u2014 '
+                               'Preadmission and Conversion Screenings for the Supportive '
+                               'Living Program',
+                               'https://hfs.illinois.gov/medicalproviders/notices/notice.prn190220a.html'),
+    "idoa_facility_types": ('Illinois Department on Aging \u2014 Long-Term Care Ombudsman '
+                            'Program: facility types in Illinois (PDF)',
+                            'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/programs/ltcombudsman/documents/facility-types-in-illinois-with-description-and-laws-and-regs-and-where-to-file-complaint.pdf'),
     "pa_104_0589": ('Public Act 104-0589 \u2014 amends 210 ILCS 9/15',
                     'https://ilga.gov/Legislation/PublicActs/View/104-0589'),
     # P.A. 104-0666 (HB 4612), eff. 1-1-27, read 13 Dec 2026 on ftp.ilga.gov
@@ -412,6 +450,8 @@ SRC = {
                       'https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs591sp.html'),
     "hfs_spousal2026": ('Illinois HFS Provider Notice, 22 January 2026 — 2026 spousal impoverishment standards',
                         'https://hfs.illinois.gov/medicalproviders/notices/notice.prn260122a.html'),
+    "hfs_spousal2027": ('Illinois HFS Provider Notice, 7 December 2026 — Prevention of Spousal Impoverishment Standards for 2027',
+                        'https://hfs.illinois.gov/medicalproviders/notices/notice.prn261207b.html'),
     "hfs_pna2024": ('Illinois HFS Provider Notice, 25 January 2024 — Personal Needs Allowance increase in nursing facilities',
                     'https://hfs.illinois.gov/medicalproviders/notices/notice.prn240125a.html'),
     "idoa_ombudsman": ('Illinois Department on Aging — Long-Term Care Ombudsman Program',
@@ -520,6 +560,11 @@ SRC = {
                'https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs3352.html'),
     "ilaging_msp_chart": ('Illinois Department on Aging — 2026 Medicare Savings Programs chart (QMB, SLMB, QI-1)',
                          'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/ship/documents/medicare-savings-program-chart.pdf'),
+    # Read 16 Dec 2026 (ESCG worker ACQ-1151): "Effective January 1, 2027, the
+    # resource standards for single and married QMBs, SLMBs, and QIs will be,
+    # respectively, $10,320 and $15,470."
+    "cms_cib_20261124": ('CMS Informational Bulletin, 24 November 2026 — 2027 Medicare Savings Program resource standards',
+                         'https://www.medicaid.gov/federal-policy-guidance/downloads/cib11242026.pdf'),
     "mmsp": ('Medicare.gov — Medicare Savings Programs',
              'https://www.medicare.gov/medicare-savings-programs'),
     "hfs_pace": ('Illinois HFS — Program of All-Inclusive Care for the Elderly (PACE)',
@@ -530,6 +575,8 @@ SRC = {
                 'https://hfs.illinois.gov/medicalproviders/pace/zipsearch.html'),
     "mpace": ('Medicare.gov — PACE (Program of All-Inclusive Care for the Elderly)',
              'https://www.medicare.gov/health-drug-plans/health-plans/your-coverage-options/other-medicare-health-plans/PACE'),
+    "mcardiac": ('Medicare.gov — Cardiac rehabilitation programs',
+                 'https://www.medicare.gov/coverage/cardiac-rehabilitation-programs'),
     "mhha": ('Medicare.gov — Home health services',
              'https://www.medicare.gov/coverage/home-health-services'),
     # Medicare home health guide, addition of 2026-12-03 (ESCG worker, ACQ-419).
@@ -599,6 +646,20 @@ SRC = {
                         'https://hcwrpub.dph.illinois.gov/search.aspx'),
     "dph_home_services": ('Illinois Department of Public Health — Home Services Agencies',
         'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/home-services.html'),
+    # 16 Dec 2026 (ESCG worker ACQ-1223, cse_014eaiSbwiTLukVBwsRgmG5H): dementia
+    # training of home care agency staff; Part 973 read with curl on ftp.ilga.gov.
+    "dph_deficiency_guidance": ('Illinois Department of Public Health \u2014 Guidance for Common Deficiency Findings (home health, home services, home nursing)',
+        'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/guidance-for-common-deficiency-findings.html'),
+    "iac_973_140": ('Illinois Administrative Code, 77 Ill. Adm. Code 973.140 \u2014 Alzheimer\u2019s disease and related dementias services: staff training',
+        'https://ftp.ilga.gov/JCAR/AdminCode/077/077009730001400R.html'),
+    "iac_973_130": ('Illinois Administrative Code, 77 Ill. Adm. Code 973.130 \u2014 Alzheimer\u2019s disease and related dementias services: covered entities',
+        'https://ftp.ilga.gov/JCAR/AdminCode/077/077009730001300R.html'),
+    "iac_973_150": ('Illinois Administrative Code, 77 Ill. Adm. Code 973.150 \u2014 Alzheimer\u2019s disease and related dementias services: penalties',
+        'https://ftp.ilga.gov/JCAR/AdminCode/077/077009730001500R.html'),
+    "ilcs_adrd_25": ('Alzheimer\u2019s Disease and Related Dementias Services Act, 410 ILCS 406/25 \u2014 covered services, disclosures (current text, ILGA file repository)',
+        'https://ftp.ilga.gov/ILCS/Ch%200410/Act%200406/041004060K25.html'),
+    "iac_973_120": ('Illinois Administrative Code, 77 Ill. Adm. Code 973.120 \u2014 Alzheimer\u2019s disease and related dementias services: applicability',
+        'https://ftp.ilga.gov/JCAR/AdminCode/077/077009730001200R.html'),
     "dph_home_services_faq": ('Illinois Department of Public Health — Home Services Agency licensing FAQ',
                               'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/home-services/faq.html'),
     "idoa_inhome": ('Illinois Department on Aging — In-Home Care for Seniors',
@@ -679,6 +740,10 @@ SRC = {
                       'https://hfs.illinois.gov/medicalclients/medicaidguide/apply.html'),
     "hfs_mcg_manage": ('Illinois HFS — Medicaid Customer Guide: Manage My Illinois Medicaid',
                        'https://hfs.illinois.gov/medicalclients/medicaidguide/manage.html'),
+    # Read 16 Dec 2026 (ESCG worker ACQ-1198): what to do while an
+    # application is pending (checking its status, not applying again).
+    "hfs_mcg_after": ('Illinois HFS — Medicaid Customer Guide: After Applying',
+                      'https://hfs.illinois.gov/medicalclients/medicaidguide/afterapplying.html'),
     "abe_apply_form": ('ABE.Illinois.gov — Apply for benefits (application: Approved Representative '
                        'and signature sections)',
                        'https://abe.illinois.gov/access/jsp/access/ABApplyWithoutAccount.jsp'),
@@ -826,6 +891,35 @@ SRC = {
                           'https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes/selection.html'),
     "evanston_ombudsman": ('City of Evanston — Long-Term Care Ombudsman',
                            'https://www.cityofevanston.org/departments/health_human_services/ombudsman_unit/index.php'),
+    # Who to call in Skokie, 2026-12-15 (ESCG worker ACQ-914): the Village of
+    # Skokie's and Niles Township's own pages for their own services, read
+    # that day (owner's rule of 15 Dec 2026 on official sites).
+    "skokie_human_services": ('Village of Skokie \u2014 Human Services',
+                              'https://www.skokie.org/1534/Human-Services'),
+    "skokie_senior_disability": ('Village of Skokie \u2014 Senior and Disability Services',
+                                 'https://www.skokie.org/1544/Senior-and-Disability-Services'),
+    "skokie_reassurance": ('Village of Skokie \u2014 Senior Reassurance Program',
+                           'https://www.skokie.org/1543/Senior-Reassurance-Program'),
+    "skokie_ship": ('Village of Skokie \u2014 Senior Health Insurance Program (SHIP)',
+                    'https://www.skokie.org/1542/Senior-Health-Insurance-Program-SHIP'),
+    "skokie_benefit_access": ('Village of Skokie \u2014 Benefit Access Assistance',
+                              'https://www.skokie.org/1536/Benefit-Access-Assistance'),
+    "skokie_transportation": ('Village of Skokie \u2014 Transportation Services',
+                              'https://www.skokie.org/212/Transportation-Services'),
+    "skokie_social_services": ('Village of Skokie \u2014 Social Services and Resource Coordination',
+                               'https://www.skokie.org/211/Social-Services-Resource-Coordination'),
+    "skokie_disability": ('Village of Skokie \u2014 Disability Services and Lending Closet',
+                          'https://www.skokie.org/199/Disability-Services'),
+    "niles_twp_social": ('Niles Township \u2014 Social Services Office',
+                         'https://www.nilestownshipgov.com/167/Social-Services-Office'),
+    "niles_twp_programs": ('Niles Township \u2014 Programs and Assistance',
+                           'https://www.nilestownshipgov.com/170/Programs-Assistance'),
+    "niles_twp_faq": ('Niles Township \u2014 FAQs',
+                      'https://www.nilestownshipgov.com/237/FAQs'),
+    "niles_twp_legal": ('Niles Township \u2014 Legal Assistance',
+                        'https://www.nilestownshipgov.com/205/Legal-Assistance'),
+    "niles_twp_pantry": ('Niles Township \u2014 Food Pantry',
+                         'https://www.nilestownshipgov.com/162/Food-Pantry'),
     "idoa_ombudsman_regions": ('Illinois Department on Aging — Regional Long-Term Care Ombudsman Program contact list',
                                'https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html'),
     # Who to call in Evanston, 2026-11-29.
@@ -1146,6 +1240,17 @@ SRC = {
     # physician's report form on request (em-1209val).
     "cook_clerk_probate": ('Clerk of the Circuit Court of Cook County \u2014 Probate Division, read 11 Dec 2026',
                            'https://www.cookcountyclerkofcourt.org/divisions/probate-division'),
+    # 16 Dec 2026 (ESCG worker ACQ-1019): the Center for Disability and Elder
+    # Law's own pages, for its own guardianship help for self-represented
+    # petitioners and how to reach it (OWN_SERVICE_SOURCES), nothing else.
+    "cdel_legal_help": ('Center for Disability and Elder Law \u2014 Legal Help, read 16 Dec 2026',
+                        'https://www.cdelaw.org/legal-help'),
+    "cdel_contact": ('Center for Disability and Elder Law \u2014 Contact Us, read 16 Dec 2026',
+                     'https://www.cdelaw.org/contact-us'),
+    "cdel_help_desk": ('Center for Disability and Elder Law \u2014 Pro Se Adult Guardianship Help Desk, read 16 Dec 2026',
+                       'https://www.cdelaw.org/adult-guardianship-help-desk'),
+    "cdel_qualify": ('Center for Disability and Elder Law \u2014 Qualifying for Community Programs, read 16 Dec 2026',
+                     'https://www.cdelaw.org/qualifying-for-community-programs'),
     "iepa_hhw_acceptable": ('Illinois EPA \u2014 Household Hazardous Waste: Acceptable Wastes, read 7 Dec 2026',
                             'https://epa.illinois.gov/topics/waste-management/waste-disposal/household-hazardous-waste/acceptable-wastes.html'),
     "iepa_hhw": ('Illinois EPA \u2014 Household Hazardous Wastes, read 7 Dec 2026',
@@ -1334,6 +1439,10 @@ SRC = {
                                  'https://www.medicare.gov/about-us/other-languages'),
     "medicare_your_rights": ('Medicare.gov — Your Medicare rights',
                              'https://www.medicare.gov/basics/your-medicare-rights/your-rights'),
+    # 17 Dec 2026 (ESCG worker ACQ-1238): HFS's own list of its medical
+    # brochures, read for the Spanish titles in the limited-English guide.
+    "hfs_brochures_list": ('Illinois HFS — Medical brochures and forms (alphabetical list)',
+                           'https://hfs.illinois.gov/info/brochures-and-forms/medbrochuresalpha.html'),
     "idoa_language_access": ('Illinois Department on Aging — Language Accessibility',
                              'https://ilaging.illinois.gov/language-accessibility.html'),
     # Hospice in assisted living guide, 12 Dec 2026 (ESCG worker ACQ-881): the
@@ -1638,7 +1747,9 @@ GUIDES = [
         # Accuracy audit 2026-11-27 (ops/reviews/live/assisted-living-cost-illinois.md
         # C1): the Trulee Evanston prices were read on 12 Nov 2026, not on the
         # review date, as the page's own example paragraph and source lines say.
-        "figures_except": "Trulee Evanston’s advertised prices, read on 12 November 2026",
+        "figures_except": ("Trulee Evanston’s advertised prices, read on 12 November 2026, "
+                           "and the Chicago-area median from CareScout’s online "
+                           "cost tool, read on 15 December 2026"),
         "after_section": {"The four costs that surprise families": TOUR_CHECKLIST + TOUR_ASK},
         "bridge": ("A price only means something once you know which kind of care "
                "you are pricing. The same parent can be quoted wildly different "
@@ -1668,7 +1779,7 @@ GUIDES = [
         # One of the original five: it joined the library on 2026-10-18. The
         # re-review moves this page's own date only (see newest_listed).
         "listed": "2026-10-18",
-        "sources": srcs("carescout", "carescout_method", "idph_al_div",
+        "sources": srcs("carescout", "carescout_method", "carescout_tool", "idph_al_div",
                         "ilcs_al_15", "pa_104_0589", "ilcs_al_85", "ilcs_al_90",
                         "hfs_slf", "trulee_plans", "trulee_care"),
         "body": [
@@ -1676,10 +1787,15 @@ GUIDES = [
                 "<p>A median is the middle of a range. Half of Illinois communities "
                 "charge more than " + F["al_median"] + " a month and half charge less. "
                 "It is a statewide figure, not an Evanston figure. CareScout publishes no "
-                "separate median for Evanston or for the north-shore suburbs, so this "
-                "guide will not tell you how local prices compare — it does not know. "
-                "Treat the statewide median as the number that tells you whether a quote "
-                "is roughly normal, not as the number you will pay.</p>",
+                "separate median for Evanston itself. Treat the statewide median as the "
+                "number that tells you whether a quote is roughly normal, not as the "
+                "number you will pay.</p>",
+                "<p>The same survey also publishes medians by metropolitan area. For "
+                "the Chicago, Naperville and Elgin area, which includes Evanston, its "
+                "online cost tool showed <strong>$7,350 a month</strong> for assisted "
+                "living in 2025 (read on 15 December 2026), against the Illinois "
+                "median of " + F["al_median"] + ". That is still a median across the "
+                "whole metropolitan area, not an Evanston price.</p>",
                 "<p>For comparison, the same survey puts the Illinois nursing home "
                 "median at <strong>" + F["nh_semi"] + " a month</strong> for a "
                 "semi-private room and <strong>" + F["nh_private"] + "</strong> for a "
@@ -2846,6 +2962,9 @@ GUIDES = [
         # each from its source read that day. The rest of the page was not
         # re-read in full that day, so the reviewed date stays.
         "reviewed": "2026-11-25",
+        "figures_except": ("the 2027 cut in retroactive coverage, read on 28 November 2026; the house, "
+                           "savings and renewal figures, read on 4 December 2026; and the two 2027 "
+                           "spousal standards, read from HFS’s notice of 7 December 2026 on 16 December 2026"),
         # Joined the library on this date; re-read in full on the review date above
         # (accuracy audit, 25 Nov 2026). Keeps the library-level dates where they were.
         # 14 Dec 2026 (ESCG worker, project PJ30): title, description and the first
@@ -2870,7 +2989,7 @@ GUIDES = [
                    "&ldquo;a little like an insurance deductible,&rdquo; where medical "
                    "bills above a set monthly amount count toward eligibility."),
         "sources": srcs("hfs_ltc_clients", "hfs_ltc_providers", "hfs_spenddown",
-                        "hfs_spousal2026", "hfs_pna2024", "hfs_elderly", "hfs_fed_medicaid_faq",
+                        "hfs_spousal2026", "hfs_spousal2027", "hfs_pna2024", "hfs_elderly", "hfs_fed_medicaid_faq",
                         "hfs_mcg_apply", "hfs_mcg_manage", "abe_apply_form",
                         "il_89iac_120_381", "il_89iac_120_385", "il_89iac_120_382",
                         "il_89iac_120_384",
@@ -3027,28 +3146,32 @@ GUIDES = [
                 "<p>Federal and state rules exist specifically so that one spouse "
                 "entering a nursing home does not force the other into poverty. Illinois "
                 "HFS publishes updated dollar figures for this every year, and for 2026, "
-                "effective 1 January 2026, it sets two of them.</p>",
+                "effective 1 January 2026, it sets two of them. Its notice of 7 December "
+                "2026 raises both from 1 January 2027, and the 2027 figure is given "
+                "beside each one below.</p>",
                 "<p><strong>Neither figure is an amount anyone is promised.</strong> "
                 "Both are ceilings. HFS calls each one a <em>standard</em> and a "
                 "<em>maximum</em>, and in both cases the amount that actually applies to "
                 "a particular couple is worked out by subtracting what the at-home "
                 "spouse already has.</p>",
                 "<p>The <strong>Community Spouse Resource Allowance</strong> standard is "
-                "<strong>" + F["csra_2026"] + "</strong>. HFS describes it as the "
+                "<strong>" + F["csra_2026"] + "</strong> for 2026 and <strong>" + F["csra_2027"] +
+                "</strong> from 1 January 2027. HFS describes it as the "
                 "maximum amount of resources a resident may transfer to a community "
                 "spouse, or to another for that spouse's sole benefit, and states that "
                 "<q>the actual amount a resident may transfer is determined by deducting "
                 "nonexempt resources of the community spouse from the standard</q>. So a "
                 "spouse who already holds countable resources of their own can transfer "
-                "less than " + F["csra_2026"] + " &mdash; possibly much less.</p>",
+                "less than the standard &mdash; possibly much less.</p>",
                 "<p>The <strong>Community Spouse Maintenance Needs Allowance</strong> "
-                "standard is <strong>" + F["csmna_2026"] + " a month</strong>. HFS "
+                "standard is <strong>" + F["csmna_2026"] + " a month</strong> for 2026 and "
+                "<strong>" + F["csmna_2027"] + " a month</strong> from 1 January 2027. HFS "
                 "describes it as the maximum monthly income a resident may give to a "
                 "community spouse, and states that <q>the actual amount a resident may "
                 "give is determined by deducting any gross income of the community "
                 "spouse from the standard</q>. A spouse with their own pension or Social "
                 "Security therefore receives the difference, not the full "
-                + F["csmna_2026"] + ".</p>",
+                "standard.</p>",
                 "<p>This guide deliberately does not do that subtraction for you. It "
                 "depends on which of a household's resources and income the state counts "
                 "and which it exempts, and that determination belongs to the DHS "
@@ -3132,7 +3255,7 @@ GUIDES = [
                    "investigates facilities &mdash; call <strong>800-252-4343</strong>, "
                    "Monday&ndash;Friday 8:30 a.m. to 4:30 p.m. You do not have to choose "
                    "just one."),
-        "sources": srcs("idoa_ombudsman", "idoa_ombudsman_contact", "evanston_ombudsman", "idph_ccr", "idph_ccr_form", "hfs_slf", "idoa_aps_program", "pa_104_0674", "hb4700_status"),
+        "sources": srcs("idoa_ombudsman", "idoa_ombudsman_contact", "evanston_ombudsman", "idph_ccr", "idph_ccr_form", "hfs_slf", "idoa_aps_program", "pa_104_0674", "hb4700_status", "pa_104_0778", "hb4868_status"),
         "body": [
             ("Two kinds of help, and when to use each", [
                 "<p>Families searching for how to complain about a care community "
@@ -3211,6 +3334,21 @@ GUIDES = [
                 "may file anonymously or leave contact information to receive written "
                 "notice of the outcome. Describing who, what, when, where and how gives "
                 "investigators the most to work with.</p>",
+                "<p><strong>From 1 January 2027</strong>, Illinois nursing homes also "
+                "have a reporting duty of their own (the Act and the bill&rsquo;s "
+                "status page were read on 17 December 2026). Public Act 104-0778 adds "
+                "a section to the Nursing Home Care Act that says: &ldquo;Each facility "
+                "shall notify the Department of any incident or accident that results "
+                "in serious physical harm or injury to a resident or any situation in "
+                "which a resident requires immediate medical attention, including "
+                "admission to a hospital, as a direct result of an incident or "
+                "accident.&rdquo; The nursing home must notify the department&rsquo;s "
+                "regional office within 24 hours and send a narrative summary within 5 "
+                "business days; the General Assembly&rsquo;s bill status page for the "
+                "bill, HB 4868, gives its effective date as January 1, 2027. The new "
+                "section is part of the Nursing Home Care Act and says nothing about "
+                "assisted living, and the facility&rsquo;s report is its own: a family "
+                "with a concern still uses the hotline or the form above.</p>",
             ]),
             ("If your parent is in a supportive living facility", [
                 "<p>A supportive living facility under Illinois&rsquo;s Supportive "
@@ -5710,6 +5848,7 @@ GUIDES = [
                "about what kind of care your parent actually needs, or "
                "whether assisted living is even the right next step."),
         "reviewed": "2026-12-13",
+        "figures_except": "the 2027 asset limits, read from CMS’s bulletin of 24 November 2026 on 16 December 2026",
         "listed": "2026-11-17",
         "title": "Illinois Medicare Savings Programs: QMB, SLMB and QI Explained",
         "h1": "Can Illinois help pay my parent's Medicare premium? QMB, SLMB and QI, explained",
@@ -5724,7 +5863,7 @@ GUIDES = [
                    "of the three a person qualifies for, against income and asset "
                    "limits the state republishes every April. Medicare.gov's own "
                    "advice to anyone unsure: &ldquo;Even if you don&rsquo;t think you qualify, you should still apply.&rdquo;"),
-        "sources": srcs("mmsp", "ilaging_msp_chart", "hfs_qmb", "hfs_msp_3757", "hfs_medforms", "hfs_2378m", "extra_help"),
+        "sources": srcs("mmsp", "ilaging_msp_chart", "cms_cib_20261124", "hfs_qmb", "hfs_msp_3757", "hfs_medforms", "hfs_2378m", "extra_help"),
         "body": [
             ("Three programs that pay Medicare costs through Medicaid", [
                 "<p>The Illinois Department on Aging's own chart describes the "
@@ -5780,6 +5919,13 @@ GUIDES = [
                 "same asset limits. <strong>QI</strong>, at 135% FPL, is "
                 "<strong>$1,796 for one person or $2,435 for a couple</strong>, same "
                 "asset limits again.</p>",
+                "<p>For 2027 the federal standards change. A CMS informational bulletin "
+                "of 24 November 2026 says: &ldquo;Effective January 1, "
+                "2027, the resource standards for single and married QMBs, SLMBs, and "
+                "QIs will be, respectively, $10,320 and $15,470.&rdquo; When this guide "
+                "was checked on 16 December 2026, the Department on Aging&rsquo;s chart "
+                "still showed the 2026 limits, so for an application made from January, "
+                "ask DHS (1-800-843-6154) which limit it uses.</p>",
                 "<p>The chart adds three notes worth repeating rather than "
                 "smoothing over: the figures are &ldquo;estimates based on the "
                 "Federal Poverty Level percentages,&rdquo; with the exact figures "
@@ -6452,7 +6598,7 @@ GUIDES = [
                 "this guide can read and quote text from, so it will not "
                 "name a specific agency, address or direct phone number here "
                 "that it did not itself verify on the page. The department&rsquo;s nutrition page says to contact your Area Agency on Aging or a nutrition provider in your area, and it also lists the <strong>Senior HelpLine</strong> at <strong>1-800-252-8966 (711 TRS)</strong> if you would rather ask by phone.</p>",
-                "<p>One local change applies to group dining only. The City of Evanston&rsquo;s Levy Senior Center Senior Social Services page states that &ldquo;The Senior Congregate Meal Program has closed as of August 2026.&rdquo; The same page lists other group meal sites outside Evanston, the first being &ldquo;The Niles Senior Center at 999 Civic Center Drive. 847-588-8420.&rdquo; It lists four more: another in Niles, one on Rand Road, one in Arlington Heights and one in Wheeling. It does not say whether these sites serve Evanston residents, so call before you go. That page says nothing about home-delivered meals, so the closure is no reason to stop asking your Area Agency on Aging about delivery.</p>",
+                "<p>One local change applies to group dining only. The City of Evanston&rsquo;s Levy Senior Center Senior Social Services page states that &ldquo;The Senior Congregate Meal Program has closed as of August 2026.&rdquo; The same page lists other group meal sites outside Evanston, the first being &ldquo;The Niles Senior Center at 999 Civic Center Drive. 847-588-8420.&rdquo; It lists four more: &ldquo;Metropolitan Asian Family Service in Niles, 9015 N. Milwaukee Avenue, 847-824-9414. (South Asian, Vegetarian)&rdquo;; &ldquo;China Buffet, 230 Rand Road, 630-355-4322.&rdquo;, on the days the page gives as &ldquo;Monday, Wednesday, Friday&rdquo;; the Meals on Wheels for Northern Illinois Senior Caf&eacute; at the Arlington Heights Senior Center, 1801 W. Central Road, 847-797-5352; and &ldquo;Village of Wheeling Senior Dining, 100 Community Boulevard, Wheeling. 847-650-0650.&rdquo; It does not say whether these sites serve Evanston residents, so call the number for a site before you go. That page says nothing about home-delivered meals, so the closure is no reason to stop asking your Area Agency on Aging about delivery.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>This is a different program from the one most families "
@@ -6971,7 +7117,7 @@ GUIDES = [
                    "from knowing which kind of care your veteran parent needs "
                    "now: help at home, a respite stay, assisted living or a "
                    "nursing home."),
-        "reviewed": "2026-12-15",
+        "reviewed": "2026-12-16",
         # Search title (ESCG worker ACQ-284, 29 Nov 2026): the Search Console read
         # of 25 Nov shows this page for "does va pay for nursing home" and "does
         # the va help with nursing home costs" (20 impressions, position 45, 0
@@ -7012,13 +7158,22 @@ GUIDES = [
                 "managed by the state.</p>",
                 "<p>VA&rsquo;s Community Living Center page is direct: "
                 "&ldquo;A Community Living Center (CLC) is a VA Nursing "
-                "Home.&rdquo; It offers nursing-home-level care, including "
-                "help with activities of daily living and 24-hour skilled "
-                "nursing care, and the page says a CLC &ldquo;resembles "
-                "&lsquo;home&rsquo; as much as possible,&rdquo; with "
-                "family-friendly places for visiting, rooms veterans are "
-                "invited to decorate, and pets allowed to visit or live "
-                "there.</p>",
+                "Home.&rdquo; It offers nursing home level of care, which the "
+                "page says &ldquo;includes help with activities of daily "
+                "living and skilled nursing and medical care.&rdquo; The page "
+                "says Community Living Centers "
+                "&ldquo;are designed to feel as much like home as "
+                "possible&rdquo;: veterans are encouraged to personalize "
+                "their living spaces and spend time with family and friends, "
+                "and &ldquo;Pets may be allowed to visit and, in some "
+                "circumstances, live in the Community Living Center.&rdquo; "
+                "Special care for veterans with dementia or other cognitive "
+                "deficits, respite care, and palliative "
+                "and hospice care are on the page&rsquo;s list of services "
+                "that only some Community Living Centers provide, and it says: "
+                "&ldquo;Not all VA Community Living Centers provide all "
+                "services, so contact your local VA medical center to find "
+                "out.&rdquo;</p>",
                 "<p>For a Community Living Center or a community nursing "
                 "home, VA&rsquo;s long-term care overview says VA provides the "
                 "care &ldquo;IF you meet certain eligibility criteria "
@@ -7306,7 +7461,7 @@ GUIDES = [
         "bridge": ("Checking that a worker is eligible for this work is a "
                    "different question from knowing whether paid help at home "
                    "is the right level of care for your parent at all."),
-        "reviewed": "2026-12-10",
+        "reviewed": "2026-12-16",
         "listed": "2026-11-17",
         "title": "Is It Safe to Hire a Caregiver Directly for Your Parent in Illinois?",
         "h1": "Is it safe to hire a caregiver directly for your parent in Illinois?",
@@ -7328,7 +7483,9 @@ GUIDES = [
                    "findings of abuse, neglect or misappropriation of "
                    "property."),
         "sources": srcs("idoa_inhome", "dph_hcwr", "dph_hcwr_search", "dph_home_services",
-                        "dph_home_services_faq", "idph_ccr"),
+                        "dph_home_services_faq", "idph_ccr", "dph_deficiency_guidance",
+                        "iac_973_140", "iac_973_120",
+                        "iac_973_130", "iac_973_150", "ilcs_adrd_25"),
         "body": [
             ("Two ways to bring a caregiver into the house", [
                 "<p>The Illinois Department on Aging&rsquo;s page on in-home "
@@ -7373,6 +7530,65 @@ GUIDES = [
                 "qualifications, pass a background check, complete 24 hours "
                 "of pre-service training, and are hired and supervised by an "
                 "in-home services agency.</p>",
+            ]),
+            ("If your parent has dementia: the training Illinois requires of agency staff", [
+                "<p>IDPH&rsquo;s guidance on common deficiency findings, under "
+                "the education requirements for home services and home nursing "
+                "agencies, says: &ldquo;Staff with direct access to clients with "
+                "Alzheimer&rsquo;s disease or related dementia must complete "
+                "minimally six hours of initial training in the first 60 days of "
+                "employment with the dementia related topics listed "
+                "below.&rdquo; The rule behind it, 77 Ill. Adm. Code 973.140, "
+                "applies that to staff &ldquo;hired after June 2, 2019&rdquo; and "
+                "lists the topics, among them &ldquo;Effectively communicating "
+                "with individuals with dementia&rdquo; and &ldquo;Safe "
+                "environments (e.g., wandering)&rdquo;. It does not require the "
+                "six hours of someone who already had at least six hours of "
+                "comparable training, &ldquo;in compliance with licensure or "
+                "certified training requirements&rdquo;, in the year before being "
+                "hired. Because the six hours may be spread over the first 60 "
+                "days, an aide new to the agency may not have finished them yet. "
+                "Separately, the rule says: &ldquo;As of June 2, 2019, staff with "
+                "direct access to clients with dementia shall receive 3 hours of "
+                "advanced training on caring for individuals with Alzheimer's "
+                "disease and related dementias each year&rdquo;, whenever they "
+                "were hired; the initial six hours count for a new staff "
+                "member&rsquo;s first year.</p>",
+                "<p>The rule covers providers that offer dementia care. It says "
+                "&ldquo;Any and all entities providing Alzheimer's disease and "
+                "related dementias services shall comply&rdquo;, and its "
+                "applicability section names entities licensed under the Home "
+                "Health, Home Services, and Home Nursing Agency Licensing Act, "
+                "among others. Its penalties section also reaches an "
+                "&ldquo;individual not covered by subsection (a), that knowingly "
+                "holds himself, herself, or itself out as a provider of "
+                "Alzheimer's disease and related dementias services&rdquo; and "
+                "does not comply. So if you hire someone directly who offers "
+                "dementia care, ask what dementia training they have had and "
+                "whether they meet the rule. Neither the law nor the rule says "
+                "what training applies to a caregiver you hire directly who does "
+                "not present as a dementia-care provider, so ask any caregiver you "
+                "hire for a parent with dementia what dementia training they have "
+                "had.</p>",
+                "<p>If you use an agency, the rule says all required training must "
+                "be documented and that employers &ldquo;shall maintain training "
+                "records and make them available to the Department on "
+                "request&rdquo;. It does not say a family may see those records, "
+                "but you can ask the agency whether the aide it sends has "
+                "completed the dementia training. Before enrolling, ask for the "
+                "written materials the law says &ldquo;shall be provided upon "
+                "admission or enrollment, or earlier upon request&rdquo;: the "
+                "philosophy of the services, the specific services offered, and "
+                "the behavior management tactics and drug therapies used. For a "
+                "parent served at home, neither the law nor the rule says who "
+                "receives them, so ask for them yourself and, if the agency "
+                "declines, have your parent ask. The rule also requires such an "
+                "entity to have "
+                "a care plan for every client with an Alzheimer&rsquo;s or related "
+                "dementia diagnosis. If the care your parent needs is moving "
+                "beyond what an aide at home can give, see "
+                '<a href="/guides/illinois-memory-care-assisted-living/">what '
+                "Illinois requires of memory care in assisted living</a>.</p>",
             ]),
             ("If you hire directly, the check is yours to make", [
                 "<p>IDPH says the Health Care Worker Registry &ldquo;lists "
@@ -8069,7 +8285,8 @@ GUIDES = [
         "bridge": ("Signing paperwork at admission is a different moment from "
                "knowing whether a nursing home is even the right level of care "
                "for your parent in the first place."),
-        "reviewed": "2026-11-23",
+        "reviewed": "2026-12-16",
+        "listed": "2026-11-23",
         "title": "Should You Sign a Nursing Home Contract as Responsible Party?",
         "h1": "Should I sign my parent's nursing home admission contract as the responsible party?",
         "desc": ("Federal law bars a certified nursing home from making you "
@@ -8092,7 +8309,9 @@ GUIDES = [
                    "that money to pay, and the Illinois Department on Aging&rsquo;s "
                    "residents&rsquo; rights brochure states a similar limit in "
                    "its own words."),
-        "sources": srcs("cms_qso2514_nh", "medicare_nh_guide", "idoa_resident_rights_brochure"),
+        "sources": srcs("cms_qso2514_nh", "medicare_nh_guide", "idoa_resident_rights_brochure",
+                        "ilcs_al_90_current", "iac_295_2030",
+                        "idoa_ltc_rights_page", "ilcs_al_85_cur"),
         "body": [
             ("The federal rule, in the regulation's own words", [
                 "<p>The requirement sits in the Medicare and Medicaid "
@@ -8211,20 +8430,56 @@ GUIDES = [
                 "for nursing homes in Medicare and Medicaid adds: &ldquo;File a "
                 "complaint with the State Survey Agency&rdquo;.</p>",
             ]),
-            ("A gap this guide could not close: assisted living", [
+            ("If the contract is for assisted living, not a nursing home", [
                 "<p>CMS&rsquo;s guidance says the federal rule above, 42 CFR "
                 "483.15(a)(3), applies to &ldquo;all certified long term care "
-                "facilities&rdquo;; none of the three sources this guide read "
-                "addresses assisted living or shared housing contracts. This guide "
-                "searched for an equivalent Illinois government page "
-                "addressing responsible-party or guarantor language "
-                "specifically in assisted living contracts and did not find "
-                "one on an allowed host. If your parent is moving into "
-                "assisted living rather than a nursing home, do not assume "
-                "the same federal protection applies &mdash; read carefully any "
-                "signature line that would make you a responsible party or "
-                "guarantor, and ask the establishment "
-                "in writing what liability it creates before signing.</p>",
+                "facilities&rdquo;, and Medicare&rsquo;s guide speaks of nursing "
+                "homes; neither addresses assisted living. The Department on "
+                "Aging&rsquo;s brochure quoted above does: on its residents&rsquo; "
+                "rights page the Department says &ldquo;This brochure is "
+                "appropriate for nursing homes and assisted living.&rdquo; This "
+                "guide also read Illinois&rsquo;s Assisted Living and Shared "
+                "Housing Act on the contract (210 ILCS 9/85, and 9/90 as amended "
+                "effective 1 January 2026) and the Department of Public "
+                "Health&rsquo;s rule on establishment contracts (77 Ill. Adm. Code "
+                "295.2030), all as they read on 16 December 2026.</p>",
+                "<p>Section 85 says the written contract is &ldquo;executed "
+                "between the establishment and each resident or resident&rsquo;s "
+                "representative&rdquo;. Section 90 and the rule describe "
+                "&ldquo;A contract between an establishment and a resident&rdquo;. "
+                "The items it must include name &ldquo;the base rate to be paid "
+                "by the resident&rdquo;, &ldquo;the name of the resident&rsquo;s "
+                "designated representative, if any&rdquo; and &ldquo;the billing "
+                "and payment procedures and requirements&rdquo;, and the rule adds "
+                "that &ldquo;A copy of the establishment contract shall be given "
+                "to the resident or the resident&rsquo;s representative.&rdquo; "
+                "None of these texts mentions a guarantor or makes anyone other "
+                "than the resident responsible for paying. They contain no ban on "
+                "a third-party guarantee like the federal nursing home rule above, "
+                "and no rule allowing one either: they are silent on it.</p>",
+                "<p>The Department on Aging&rsquo;s brochure is plainer. It tells "
+                "residents: &ldquo;Your facility must not require anyone else to "
+                "sign an agreement stating they will pay for your bill unless they "
+                "are your court appointed guardian.&rdquo; That is the "
+                "Department&rsquo;s brochure, not a statute or rule; the Act&rsquo;s "
+                "sections and the rule this guide read do not say the same. So if "
+                "an assisted living contract has a line for you to sign as "
+                "&ldquo;responsible party&rdquo; or guarantor, ask the "
+                "establishment in writing whether that signature makes you "
+                "personally liable for your parent&rsquo;s charges, and whether it "
+                "would accept your signature only as your parent&rsquo;s "
+                "representative, the capacity Section 85 names. If the answer is "
+                "unclear, have an elder law attorney read that line before you "
+                "sign it. Later changes need both sides&rsquo; agreement: the rule "
+                "says &ldquo;Any modifications to the contract shall be made in "
+                "writing and signed by both parties.&rdquo;</p>",
+                "<p>If the establishment insists, help is named in the contract "
+                "itself: the rule requires every assisted living contract to give "
+                "notice of the Department on Aging&rsquo;s Senior Helpline and the "
+                "Long-Term Care Ombudsman Program for help resolving complaints. "
+                "The brochure lists the Senior HelpLine at 1-800-252-8966 (711 "
+                "TRS), and the ombudsman number it lists for Evanston is given "
+                "above.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>This page is about one clause in an admission agreement, "
@@ -8253,7 +8508,8 @@ GUIDES = [
         "bridge": ("Getting the application decided is a different question from "
                    "knowing whether a nursing home is the right level of care for "
                    "your parent in the first place."),
-        "reviewed": "2026-11-27",
+        "reviewed": "2026-12-16",
+        "listed": "2026-11-27",
         "title": "Medicaid Pending in an Illinois Nursing Home: Who Pays, How Long",
         "h1": "My parent is in an Illinois nursing home and Medicaid is still pending. What happens now?",
         "desc": ("How long Illinois has to decide a long-term care Medicaid "
@@ -8276,7 +8532,8 @@ GUIDES = [
                    "services.&rdquo;"),
         "sources": srcs("oag_ltc_2025", "hfs_pe_notice_2023", "hfs_pe_faq",
                         "hfs_3191", "hfs_fed_medicaid_faq", "hfs_abe_ltc_faq", "hfs_ltc_clients",
-                        "idoa_resident_rights_brochure"),
+                        "idoa_resident_rights_brochure", "hfs_mcg_after",
+                        "abe_apply_form"),
         "body": [
             ("How long Illinois has to decide, and how long it really takes", [
                 "<p>A parent who moves into a nursing home before Medicaid has "
@@ -8430,6 +8687,30 @@ GUIDES = [
                 "pre-admission screening guide</a> explains it.</li>"
                 "<li>Ask the facility whether a pending application has passed "
                 "45 days and been picked up for Provisional Eligibility.</li>"
+                # 16 Dec 2026, ESCG worker ACQ-1198: HFS Medicaid Customer
+                # Guide, After Applying, read 16 Dec 2026.
+                "<li>To check where the application stands: HFS&rsquo;s Medicaid "
+                "guide tells the applicant to call the Department of Human "
+                "Services helpline at 1-800-843-6154, say which program the call "
+                "is about and then &ldquo;case status&rdquo;, and have the "
+                "application tracking number (the &ldquo;T&rdquo; number) to hand "
+                "if possible; it says this reaches a caseworker who can tell you "
+                "whether the application is pending and whether it has been "
+                "processed. The page does not say whether the caseworker will "
+                "discuss the case with a family member. The state&rsquo;s ABE "
+                "application says an approved representative is someone the "
+                "applicant gives permission &ldquo;to receive official information "
+                "about this application&rdquo;, so the call is surest coming from "
+                "your parent or from an approved representative on the case. Do "
+                "not file a second application because the first is slow: HFS "
+                "says, &ldquo;This will cause confusion and additional "
+                "delays.&rdquo;</li>"
+                "<li>If the application is denied because information the State "
+                "asked for was not sent, HFS says: &ldquo;You have 60 days from "
+                "the date of the denial letter to send in the missing "
+                "information. Your application will be re-opened and "
+                "processed.&rdquo; After that, HFS says, &ldquo;If you miss this "
+                "60-day window, you will have to reapply.&rdquo;</li>"
                 "</ul>",
             ]),
             ("Before your parent moves in", [
@@ -8583,7 +8864,8 @@ GUIDES = [
     {
         "slug": "illinois-parent-refuses-to-move-guardianship",
         "figures_except": ("the Cook County Clerk\u2019s Probate Division email, phone, room and "
-                           "hours, read on 11 December 2026"),
+                           "hours, read on 11 December 2026, and the Center for Disability and "
+                           "Elder Law\u2019s address, phone, phone-line hours, help desk room and hours, phone-appointment wait and income rules, read on 16 December 2026"),
         "bridge": ("Whether the law lets you decide for your parent is a separate "
                    "question from what level of care your parent actually needs."),
         "reviewed": "2026-11-24",
@@ -8605,7 +8887,8 @@ GUIDES = [
                    "calls guardianship a last resort and says that where possible, "
                    "alternatives should be pursued first."),
         "sources": srcs("gac_fact_sheet", "gac_faq", "idoa_aps_program",
-                        "cook_clerk_probate"),
+                        "cook_clerk_probate", "cdel_legal_help", "cdel_contact",
+                        "cdel_help_desk", "cdel_qualify"),
         "body": [
             ("Where Illinois law starts", [
                 "<p>The Commission&rsquo;s Office of State Guardian is plain that "
@@ -8727,7 +9010,31 @@ GUIDES = [
                 "guardianship can be extremely difficult to revoke. Talking to an "
                 "attorney before filing is sensible; the Commission says an Office "
                 "of State Guardian attorney or a legal assistance agency can be "
-                "consulted by a family filing without one.</p>",
+                "consulted by a family filing without one. In Cook County, the "
+                "Center for Disability and Elder Law, a nonprofit, says it "
+                "&ldquo;helps self-represented petitioners in adult guardianship "
+                "cases&rdquo; and lists an Adult Guardianship Help Desk; its own "
+                "site gives its office as 11 East Adams, Suite 800, Chicago, and "
+                "asks that requests for legal help be made by phone, at "
+                "312-376-1880. Its help desk, where CDEL says its representatives "
+                "help petitioners complete the paperwork for adult guardianship of "
+                "the person while the petitioners represent themselves, is in Room "
+                "CL-29 of the Daley Center, 50 West Washington, from 9 a.m. to 1 "
+                "p.m.; CDEL says &ldquo;No appointment is necessary&rdquo; there, "
+                "that phone appointments can be requested at the same number and "
+                "are generally scheduled within a week, and that the only immediate "
+                "help is at the Daley Center. Its phone lines are open 9 a.m. to "
+                "noon, Monday through Friday, and CDEL says inquiries must come from "
+                "the person seeking legal services, not from family members or "
+                "friends; at the help desk that person is the petitioner, so the "
+                "call comes from the family member who will file. For the help desk, "
+                "CDEL&rsquo;s page on qualifying for its programs says applicants "
+                "&ldquo;may be provided services, regardless of household income and "
+                "dependent on available resources, for assistance with guardianship "
+                "of the person petitions.&rdquo; Where CDEL represents a petitioner in an adult "
+                "guardianship case, the same page says applicants whose household "
+                "income is above its general guidelines may still qualify and are "
+                "charged fees on a sliding-scale basis.</p>",
                 "<p>Often the more useful first step is a calm conversation about "
                 "what kind of help would actually make home safe, or which kind of "
                 "setting would. If you are trying to work that out, the "
@@ -10120,7 +10427,8 @@ GUIDES = [
         "bridge": ("Sorting out coverage for a move is a different question from "
                    "knowing what kind of care your parent will need once they "
                    "are here."),
-        "reviewed": "2026-11-28",
+        "reviewed": "2026-12-17",
+        "listed": "2026-11-28",
         "title": "Moving a Parent to Illinois: Medicare and Medicaid First Steps",
         "h1": "Moving a parent to Illinois from another state: what happens to Medicare and Medicaid?",
         "desc": ("Medicare goes with your parent; Medicaid does not. The plan "
@@ -10232,9 +10540,10 @@ GUIDES = [
                 "provides health coverage for Illinois residents who meet certain "
                 "eligibility criteria including income limits and immigration "
                 "status.&rdquo; For an older parent, the HFS coverage group is Aid to "
-                "the Aged Blind or Disabled: &ldquo;Aid to the Aged Blind or Disabled "
-                "(AABD) provides health coverage to people who are age 65 or older, "
-                "or are blind, or have a disability.&rdquo; HFS suggests a quick "
+                "the Aged, Blind or Persons with Disabilities: &ldquo;Aid to the Aged, "
+                "Blind or Persons with Disabilities (AABD) provides health coverage "
+                "to people who are aged 65 or older, or are blind, or have a "
+                "disability.&rdquo; HFS suggests a quick "
                 "screening first, which asks for basic information about your "
                 "household and income, but adds: "
                 "&ldquo;Even if the screening tool says you may qualify for Medicaid, "
@@ -11454,7 +11763,11 @@ GUIDES = [
                 "email and no phone number, and your answers never leave your "
                 "device. For the other public offices in Evanston, see "
                 '<a href="/guides/evanston-who-to-call/">who to call in Evanston '
-                "when an older parent needs help</a>.</p>",
+                "when an older parent needs help</a>. For the adult day "
+                "programs the City of Evanston lists and how adult day is "
+                "paid, see "
+                '<a href="/guides/adult-day-care-evanston/">adult day care '
+                "near Evanston</a>.</p>",
                 "<p>Numbers and details are as printed on each program&rsquo;s "
                 "own page on 29 November 2026, and the short-stay section as the "
                 "Illinois law and rule read on 11 December 2026. This page does "
@@ -15259,6 +15572,9 @@ GUIDES = [
                    "from working out whether assisted living or memory care is "
                    "actually the right level of care for your parent."),
         "reviewed": "2026-12-03",
+        "figures_except": ("the 2026 CSRA standard, read from HFS’s notice of 22 January 2026 on 7 December 2026, "
+                           "and the 2027 CSRA standard, read from HFS’s notice of 7 December 2026 on 16 December 2026"),
+        "listed": "2026-12-03",
         "title": "Selling Your Parent's House to Pay for Care in Illinois Medicaid",
         "h1": "Should we sell our parent&rsquo;s house before or after a move, and what does it do to Illinois Medicaid?",
         "desc": ("How Illinois HFS rules treat a parent&rsquo;s home while it is "
@@ -15286,7 +15602,7 @@ GUIDES = [
         "sources": srcs("hfs_exempt_resources_rule", "hfs_resources_rule",
                         "hfs_ltc_factors_rule", "idoa_medicaid_limits_2026",
                         "hfs_ltc_brochure", "hfs_estate_liens",
-                        "hfs_spousal2026"),
+                        "hfs_spousal2026", "hfs_spousal2027"),
         "body": [
             ("While your parent lives there, the home is exempt", [
                 "<p>Illinois HFS's administrative rule on exempt resources (89 Ill. "
@@ -15425,6 +15741,9 @@ GUIDES = [
                 "&ldquo;The CSRA standard will change from $135,648.00 to "
                 "$143,172.00.&rdquo; HFS calls it &ldquo;the maximum amount of "
                 "resources a resident may transfer to a community spouse&rdquo;. "
+                "Its notice of 7 December 2026 raises it from 1 January 2027: "
+                "&ldquo;The CSRA standard will change from $143,172.00 to "
+                "$152,016.00.&rdquo; "
                 "The notice does not say what standard applies to a parent getting "
                 "in-home services; the caseworker can say. It also says &ldquo;The "
                 "CSRA determination only occurs once.&rdquo; If the allowance was "
@@ -18730,7 +19049,8 @@ GUIDES = [
         "bridge": ("Knowing how to get an interpreter does not tell you what "
                    "kind of care your parent needs, and that question is worth "
                    "settling before you compare places."),
-        "reviewed": "2026-12-12",
+        "reviewed": "2026-12-17",
+        "listed": "2026-12-12",
         "title": "When a Parent Speaks Little English: Interpreters in Illinois Care",
         "h1": "When a parent speaks little English: interpreters and language help in Illinois senior care",
         "desc": ("What Illinois asks of health facilities for patients with "
@@ -18751,7 +19071,8 @@ GUIDES = [
                    "facility, so on a tour ask the community directly how it "
                    "will speak with your parent every day."),
         "sources": srcs("report_card_laws", "medicare_other_languages",
-                        "medicare_your_rights", "idoa_language_access", "idph_ccr"),
+                        "medicare_your_rights", "idoa_language_access", "idph_ccr",
+                        "hfs_brochures_list"),
         "body": [
             ("What Illinois asks of health facilities", [
                 "<p>The Illinois Health Care Report Card, run by the state, "
@@ -18842,6 +19163,19 @@ GUIDES = [
                 "Friday, 8:30 a.m. to 4:30 p.m. <a href=\"/guides/illinois-care-facility-complaint/\">"
                 "How to make a complaint about a care facility in Illinois</a> "
                 "explains the rest of the process.</p>",
+            ]),
+            ("Medicaid brochures in Spanish", [
+                "<p>The Illinois Department of Healthcare and Family Services "
+                "(HFS), which runs Medicaid, posts some of its brochures in "
+                "Spanish on its <a href=\"https://hfs.illinois.gov/info/brochures-and-forms/medbrochuresalpha.html\">"
+                "brochures and forms page</a>. Among them are &ldquo;Medicaid "
+                "(Spanish) HFS 591S&rdquo;, &ldquo;Property Lien and Estate Claims "
+                "(Spanish) HFS 3419BS&rdquo; and &ldquo;Hotline "
+                "Information &amp; Residents Rights (Spanish) HFS 3777S&rdquo;, which "
+                "is about the Supportive Living Program. If your parent reads "
+                "Spanish better than English, print the one that fits before a "
+                "Medicaid application or a move, so your parent can read it "
+                "before signing anything.</p>",
             ]),
             ("On an assisted living tour: what to ask", [
                 "<p>Because the summary above does not say that assisted living "
@@ -22187,6 +22521,11 @@ GUIDES = [
                 "care or assisted living</a> compares the two, and "
                 '<a href="/guides/levels-of-senior-care-explained/">the levels '
                 "of care</a> sets the options side by side.</p>",
+                "<p>If the person caring at home needs a different kind of "
+                "break, "
+                '<a href="/guides/evanston-respite-care/">respite care in '
+                "Evanston</a> covers the others, including hospice and VA "
+                "respite and a short stay in assisted living.</p>",
                 "<p>If you are not yet sure which level of care your parent "
                 "needs now, the <a href=\"/\">free six-question assessment</a> "
                 "on this site asks for no name, no email and no phone number to "
@@ -22351,7 +22690,8 @@ GUIDES = [
     # publish batch, cse_014eaiScu1mPqg7NDDiYtPvs), per ops/reviews/younger-onset-dementia-care-illinois.md.
     {
         "slug": "younger-onset-dementia-care-illinois",
-        "reviewed": "2026-12-15",
+        "reviewed": "2026-12-17",
+        "listed": "2026-12-15",
         "title": "Younger-Onset Dementia: Care and Age Limits in Illinois",
         "h1": "Dementia that began before 65: will Illinois assisted living or memory care take someone that young, and who pays?",
         "desc": ("Illinois' assisted living page sets no minimum age, Medicare "
@@ -22480,7 +22820,8 @@ GUIDES = [
                 "<p><strong>Medicaid for seniors and people with "
                 "disabilities.</strong> HFS says of its Medical Benefits "
                 "program: &ldquo;This program is sometimes called Aid to the "
-                "Aged, Blind, or Disabled (AABD) medical benefits.&rdquo; You may "
+                "Aged, Blind or Persons with Disabilities (AABD) medical "
+                "benefits.&rdquo; You may "
                 "qualify for it if &ldquo;You are age 65 or older, or blind or "
                 "have a permanent disability&rdquo;, along with income and other "
                 "limits on that page. That page covers this one program, not "
@@ -22516,6 +22857,116 @@ GUIDES = [
                 "through that question. It asks for no name, no email and no "
                 "phone number to see results, and your answers never leave "
                 "your device.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "elderly-parent-refuses-to-bathe-illinois",
+        "bridge": ("Help with bathing a few times a week is one question; "
+                   "whether your parent now needs help with several things "
+                   "every day, and where, is another."),
+        "reviewed": "2026-12-16",
+        "title": "Elderly Parent Refuses to Bathe: Help in Illinois",
+        "h1": "My elderly parent refuses to shower or bathe: what help is there in Illinois?",
+        "desc": ("A parent who won't shower or bathe: Illinois' Community "
+                 "Care Program aides, when Medicare pays for an aide, and "
+                 "where to call first."),
+        "intent": "elderly parent refuses to bathe",
+        "answer": ("In Illinois, the Department on Aging&rsquo;s Community "
+                   "Care Program says its homecare aides &ldquo;assist "
+                   "participants with personal care tasks, such as dressing, "
+                   "bathing, grooming, and following special diets.&rdquo; It "
+                   "is for Illinois residents <strong>60 or older</strong> who "
+                   "are U.S. citizens or eligible non-citizens, have non-exempt "
+                   "assets of " + F["ccp_assets"] + " or less and an assessed "
+                   "need for long-term care, and apply for (and, if eligible, "
+                   "enroll in) Medicaid. The place to start is the "
+                   "Department&rsquo;s <strong>Senior HelpLine, "
+                   + F["ccp_line"] + "</strong>. Original Medicare pays for an "
+                   "aide&rsquo;s help with bathing at home only alongside "
+                   "skilled care, not on its own; a parent in a Medicare "
+                   "Advantage or other Medicare health plan should check with "
+                   "the plan."),
+        "sources": srcs("idoa_ccp", "idoa_helpline", "mhha", "idoa_aps_program"),
+        "body": [
+            ("Help with bathing at home: the Community Care Program", [
+                "<p>The Illinois Department on Aging&rsquo;s page on the "
+                "Community Care Program says: &ldquo;Homecare aides also "
+                "assist participants with personal care tasks, such as "
+                "dressing, bathing, grooming, and following special "
+                "diets.&rdquo; To be eligible, the page lists being "
+                "&ldquo;60 years old or older&rdquo;, being a U.S. citizen or an "
+                "eligible non-citizen, living in Illinois, having non-exempt "
+                "assets of " + F["ccp_assets"] + " or less (your parent&rsquo;s "
+                "home, car and personal furnishings are exempt), having "
+                "&ldquo;an assessed need for long-term care&rdquo;, measured "
+                "by the Determination of Need (DON) assessment, and applying "
+                "for Medicaid and enrolling if eligible.</p>",
+                "<p>The page says services &ldquo;are coordinated on a "
+                "community level by local organizations called Care "
+                "Coordination Units (CCUs)&rdquo;. To find yours, call the "
+                "Senior HelpLine at <strong>" + F["ccp_line"] + "</strong> "
+                "(711 for Illinois Relay), &ldquo;Monday through Friday, "
+                "from 8:30 a.m. to 5:00 p.m.&rdquo; "
+                '<a href="/guides/illinois-community-care-program/">Can my '
+                "parent get paid help at home in Illinois?</a> covers the "
+                "program&rsquo;s other services and how the assessment "
+                "works.</p>",
+            ]),
+            ("What Medicare pays for, and what it does not", [
+                "<p>Medicare&rsquo;s page on home health services covers "
+                "&ldquo;Part-time or intermittent home health aide care (only "
+                "if you&rsquo;re also getting skilled nursing care, physical "
+                "therapy, speech-language pathology services, or occupational "
+                "therapy at the same time)&rdquo;, and its examples include "
+                "&ldquo;Bathing or grooming&rdquo;. Your parent must also need "
+                "part-time or intermittent skilled services and be "
+                "&ldquo;homebound,&rdquo; as the page defines it. With Original "
+                "Medicare, when those conditions are met, &ldquo;You pay "
+                "nothing for covered home health services&rdquo;; a parent in a "
+                "Medicare Advantage Plan or another Medicare health plan should "
+                "check with the plan. To start it, the page says: &ldquo;Before "
+                "you can get home health services, a doctor or health care "
+                "provider (like a nurse practitioner) must see you in person and "
+                "confirm you need home health care.&rdquo; It adds: &ldquo;They "
+                "must also order your care, and a Medicare-certified home health "
+                "agency must provide it.&rdquo;</p>",
+                "<p>Among the things Medicare does not pay for, the same page "
+                "lists &ldquo;Custodial or personal care that helps you with "
+                "daily living activities (like bathing, dressing, or using the "
+                "bathroom), when this is the only care you need&rdquo;. So under "
+                "Original Medicare, a parent whose only need is help with "
+                "bathing does not qualify; a parent in a Medicare Advantage Plan "
+                "or another Medicare health plan should check with the plan "
+                "about its home health benefits. "
+                '<a href="/guides/medicare-home-health-care/">Does Medicare '
+                "pay for a home health aide or nurse at home?</a> explains the conditions in "
+                "full.</p>",
+            ]),
+            ("If your parent keeps refusing", [
+                "<p>Families often find that the hardest part is the refusal "
+                "itself. What lies behind it, and how to approach it, is for "
+                "your parent&rsquo;s doctor to judge, not this guide; you can "
+                "tell the doctor what you have noticed, and since when.</p>",
+                "<p>If you believe your parent can no longer look after "
+                "themselves and is at risk, the Department on Aging says its "
+                "Adult Protective Services Program &ldquo;investigates reports "
+                "of abuse, neglect, exploitation, and self-neglect of adults "
+                "age 60 or older, and adults age 18-59 with disabilities living "
+                "in the community.&rdquo; Its statewide, 24-hour hotline is "
+                "<strong>1-866-800-1409</strong> (711 for Illinois Relay). That "
+                "page does not say that APS can make anyone accept help.</p>",
+            ]),
+            ("When help at home is no longer enough", [
+                "<p>If bathing is one of several things your parent now needs "
+                "help with every day, "
+                '<a href="/guides/home-care-or-assisted-living-illinois/">'
+                "Home care or assisted living for a parent in Illinois</a> "
+                "compares what each costs and what pays for it. "
+                "The free <a href=\"/\">six-question assessment</a> on this "
+                "site walks through how much help your parent needs. It asks "
+                "for no name, no email and no phone number to see results, and "
+                "your answers never leave your device.</p>",
             ]),
         ],
     },
@@ -23062,6 +23513,747 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "skokie-who-to-call",
+        "bridge": ("A list of offices tells you whom to ring; it cannot tell you "
+                   "what kind of help your parent needs now."),
+        "reviewed": "2026-12-15",
+        "title": "Who to Call in Skokie When a Parent Needs Help",
+        "h1": "Who to call in Skokie when an older parent needs help",
+        "desc": ("Public offices that help Skokie families with an older "
+                 "parent: Village human services, Niles Township, the Senior "
+                 "HelpLine and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For most first questions in Skokie, start with the "
+                   "Village&rsquo;s Human Services line, 847-933-8208.</strong> "
+                   "The Village of Skokie&rsquo;s Health and Human Services "
+                   "Department, 5127 Oakton Street, runs check-in calls, help "
+                   "with Benefit Access applications, Medicare counseling, "
+                   "transportation help and a lending closet for mobility "
+                   "equipment. The Illinois Department on Aging&rsquo;s Senior "
+                   "HelpLine, 1-800-252-8966, Monday to Friday 8:30 a.m. to 5:00 "
+                   "p.m., links people 60 and older and their caregivers to "
+                   "local services. Niles Township, which serves Skokie, runs "
+                   "General Assistance, Emergency Assistance, a food pantry and "
+                   "a legal help desk for residents 60 and older who meet its "
+                   "financial eligibility. For suspected abuse, neglect or "
+                   "exploitation of an older person living at home or elsewhere "
+                   "in the community, the statewide, 24-hour Adult Protective "
+                   "Services Hotline is 1-866-800-1409; for a parent in a nursing "
+                   "home, the state&rsquo;s line is the Illinois Department of "
+                   "Public Health&rsquo;s Nursing Home Complaint Hotline, "
+                   "1-800-252-4343."),
+        "sources": srcs("skokie_human_services", "skokie_senior_disability",
+                        "skokie_reassurance", "skokie_ship",
+                        "skokie_benefit_access", "skokie_transportation",
+                        "skokie_social_services", "skokie_disability",
+                        "niles_twp_social", "niles_twp_programs",
+                        "niles_twp_faq", "niles_twp_legal", "niles_twp_pantry",
+                        "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idoa_benefit_access",
+                        "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>Village of Skokie Human Services.</strong> The "
+                "Village&rsquo;s Health and Human Services Department is at 5127 "
+                "Oakton Street. Its Human Services pages give "
+                '<a href="tel:+18479338208">847-933-8208</a>, Monday to Friday '
+                "8:30 a.m. to 5 p.m. The Village says it offers &ldquo;short-term "
+                "counseling, resource navigation, and support to connect "
+                "residents with essential services.&rdquo; Its Senior and "
+                "Disability Services page gives the Village&rsquo;s main number, "
+                '<a href="tel:+18476730500">847-673-0500</a>.</p>',
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>The Department on Aging says: &ldquo;To report suspected "
+                "abuse, neglect, exploitation of and self-neglect of an older "
+                "person, call the statewide, 24-hour Adult Protective Services "
+                'Hotline&rdquo;: <a href="tel:+18668001409">1-866-800-1409</a>. '
+                "On the same page it says APS covers &ldquo;adults age 60 or older, "
+                "and adults age 18-59 with disabilities living in the "
+                "community&rdquo;. For a parent who lives in a nursing facility, "
+                "the Department&rsquo;s Report Abuse page says to call the "
+                "Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For deaf and speech-impaired callers the APS page gives "
+                "Illinois Relay at 711. "
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in suburban Cook County, the Department&rsquo;s list of "
+                "regional Long-Term Care Ombudsman programs gives Legal Aid "
+                'Chicago, <a href="tel:+18884018200">(888) 401-8200</a>, for '
+                "&ldquo;Suburban Cook County (Except the City of Evanston)&rdquo;. "
+                "The list was last updated on 17 February 2025, by its own "
+                "date.</p>",
+            ]),
+            ("Your parent needs help to keep living at home", [
+                "<p><strong>Check-in calls.</strong> The Village&rsquo;s Senior "
+                "Reassurance Program, it says, &ldquo;ensures that seniors receive "
+                "regular check-in phone calls from our compassionate staff, "
+                "providing both practical assistance and emotional "
+                "support.&rdquo; To enrol, call 847-933-8208.</p>",
+                "<p><strong>Equipment to borrow.</strong> &ldquo;The Lending Closet "
+                "provides Skokie residents with a variety of mobility equipment "
+                "available for short-term loan to assist with daily needs.&rdquo; "
+                "The Village says a valid driver&rsquo;s license is required for "
+                "wheelchair loans. Call 847-933-8208.</p>",
+                "<p><strong>Getting around.</strong> For transportation options "
+                "for older residents and people with disabilities, the "
+                "Village&rsquo;s Transportation Services page says to contact the "
+                "Human Services Division at 847-933-8208. For a parent on Illinois "
+                "Medicaid or in a Medicare Advantage plan, the same page says "
+                "non-emergency transportation for medical appointments "
+                "&ldquo;may be covered by Illinois Medicaid or Medicare Advantage "
+                "plans&rdquo; and to contact the plan; it says nothing about "
+                "Original Medicare.</p>",
+            ]),
+            ("Money, benefits and Medicare questions", [
+                "<p><strong>Benefit Access applications.</strong> The Village "
+                "helps Skokie residents apply for the state&rsquo;s Benefit "
+                "Access Program, by appointment at 847-933-8208. It says: "
+                "&ldquo;To be eligible, applicants must be at least 65 years old "
+                "or have a disability and meet low-income requirements.&rdquo; "
+                "The Department on Aging&rsquo;s own age rule also counts a "
+                "parent who becomes 65 during the current year. "
+                '<a href="/guides/illinois-benefit-access-program/">The Benefit '
+                "Access guide</a> explains the program.</p>",
+                "<p><strong>Medicare counseling (SHIP).</strong> The Village "
+                "says &ldquo;The Senior Health Insurance Program (SHIP) provides "
+                "free, year-round health insurance counseling and community "
+                "education for Medicare beneficiaries.&rdquo; Its SHIP page prints "
+                "847-933-8252 to schedule a session, while the page&rsquo;s "
+                "tap-to-call link and the Village&rsquo;s other Human Services "
+                "pages use 847-933-8208.</p>",
+                "<p><strong>Niles Township.</strong> The township&rsquo;s own "
+                "answer to which communities it covers begins &ldquo;Serving "
+                "Skokie, Lincolnwood, Golf&rdquo;. Its Social Services Office is "
+                'on <a href="tel:+18476739300">847-673-9300</a>. Its General '
+                "Assistance is &ldquo;A program that offers financial assistance "
+                "to eligible Niles Township residents who currently have no "
+                "income due to lack of employment or are awaiting a decision on "
+                "their Supplemental Security Income (SSI) or Social Security "
+                "Disability Insurance (SSDI) claim.&rdquo; The township says "
+                "&ldquo;Eligible individuals can receive up to $700 a month toward "
+                "rent or utilities paid directly to the vendor on behalf of the "
+                "client&rdquo;, and that applicants must be 18 or older and "
+                "actively seeking employment or social security benefits, so a "
+                "parent already receiving Social Security is unlikely to fit it. "
+                "For Emergency "
+                "Assistance, it says &ldquo;you must have a 5 day eviction "
+                "notice from a landlord or a disconnection notice from a utility "
+                "company&rdquo;, and that the program &ldquo;is available once in "
+                "a 12-month period per household.&rdquo; The Niles Township Food "
+                'Pantry, on <a href="tel:+18479830073">847-983-0073</a>, is '
+                "&ldquo;operated for the benefit of Township residents who are in "
+                "need&rdquo;; it lists hours Monday to Friday, 9:30 to 11:30 a.m. "
+                "and 1:00 to 3:30 p.m., with Tuesday evening hours from 4:30 to "
+                "6:30 p.m., and says &ldquo;The Food Pantry is closed on the last "
+                "two business days of the month for cleaning and "
+                "restocking.&rdquo;</p>",
+            ]),
+            ("A legal question", [
+                "<p>Niles Township&rsquo;s Senior Legal Help Desk &ldquo;is "
+                "available to Niles Township residents age 60 or older who meet "
+                "financial eligibility and need assistance with a legal "
+                "question.&rdquo; The township says appointments are required, "
+                "on Wednesdays from 1 to 5 p.m. at the Niles Township Government "
+                "Office, 5255 Lincoln Avenue, Skokie; to book one, call "
+                '<a href="tel:+17735081000">773-508-1000</a>.</p>',
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the City of Evanston&rsquo;s own offices next door, see "
+                '<a href="/guides/evanston-who-to-call/">who to call in '
+                "Evanston</a>. Numbers and hours are as printed on each "
+                "office&rsquo;s own page on 15 December 2026; offices can change "
+                "them, so the sources below link to each page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
+    # Long-term care ombudsman by region, 16 Dec 2026 (ESCG worker ACQ-1215).
+    # Sources read that day: the Illinois Department on Aging's Long-Term Care
+    # Ombudsman Program page and its regional contact list (updated 2/17/2025),
+    # the City of Evanston's Ombudsman Unit page and 20 ILCS 105/4.04. Offices
+    # and role mailboxes only; no person is named.
+    {
+        "slug": "illinois-long-term-care-ombudsman",
+        "bridge": ("Knowing who can stand up for your parent in a care home is a "
+                   "different question from knowing what level of care your parent "
+                   "needs now."),
+        "reviewed": "2026-12-16",
+        "title": "Illinois Long-Term Care Ombudsman: Who to Call in Evanston and Cook",
+        "h1": "Who is the ombudsman for my parent's nursing home or assisted living in Illinois?",
+        "desc": ("A free Illinois advocate for nursing home and assisted living "
+                 "residents. The regional office for Evanston, suburban Cook, "
+                 "Chicago and Lake County."),
+        "intent": "illinois assisted living ombudsman nursing home ombudsman Evanston Cook County who to call",
+        "answer": ("Illinois&rsquo;s Long-Term Care Ombudsman Program is free and "
+                   "works for residents. Call the regional program for the area "
+                   "where the facility is: for Evanston, the City of Evanston&rsquo;s "
+                   "Health and Human Services Department, "
+                   '<strong><a href="tel:+18474488696">847-448-8696</a></strong>; for '
+                   "suburban Cook County outside Evanston and for Lake County, Legal "
+                   "Aid Chicago, <strong>(888) 401-8200</strong>; for Chicago, the "
+                   "Chicago Department of Family &amp; Support Services, "
+                   "<strong>(312) 746-7490</strong>. If you do not know the region, "
+                   "call the Senior HelpLine at <strong>1-800-252-8966</strong> "
+                   "(711 TRS)."),
+        "sources": srcs("idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman",
+                        "ilcs_aoa_404"),
+        "body": [
+            ("What the ombudsman does", [
+                "<p>The Illinois Department on Aging describes the Long-Term Care "
+                "Ombudsman Program as a &ldquo;resident-directed advocacy "
+                "program&rdquo; and says: &ldquo;Ombudsmen work to resolve problems "
+                "of individual residents&rdquo;. Its page says &ldquo;The Services "
+                "Provided are Free of Charge&rdquo; and that ombudsmen help by "
+                "&ldquo;Investigating complaints and concerns.&rdquo;</p>",
+                "<p>Two rules shape what a family can expect. The program follows "
+                "your parent, not you: &ldquo;Ombudsman work is directed by the "
+                "resident.&rdquo; And it keeps confidences: &ldquo;Ombudsmen may not "
+                "discuss or disclose any information without the individual&rsquo;s "
+                "permission.&rdquo; If your parent can tell the ombudsman what they "
+                "want, that is what the ombudsman works on. If your parent cannot, "
+                "the same page says ombudsmen visit facilities and &ldquo;provide a "
+                "voice for those unable to speak for themselves.&rdquo;</p>",
+            ]),
+            ("Assisted living and supportive living are included", [
+                "<p>The Department&rsquo;s page speaks of long-term care facilities. "
+                "Illinois law gives the program the job to &ldquo;investigate and "
+                "resolve complaints made by or on behalf of residents of long term "
+                "care facilities, supportive living facilities, and assisted living "
+                "and shared housing establishments&rdquo;, so a parent in assisted "
+                "living can call it as well as a parent in a nursing home.</p>",
+            ]),
+            ("Who can call", [
+                "<p>The Department&rsquo;s list of whom the program serves includes "
+                "&ldquo;Friends and relatives of persons who live in long-term care "
+                "facilities&rdquo; and &ldquo;Individuals and families who are "
+                "considering long-term care facility placement as a long-term care "
+                "option&rdquo;. So you can call before a move, to ask about "
+                "residents&rsquo; rights or what to look for, as well as after "
+                "one.</p>",
+                "<p>Among the reasons to contact an ombudsman, the page lists "
+                "&ldquo;facility regulations&rdquo;, &ldquo;residents&rsquo; "
+                "rights&rdquo; and &ldquo;Involuntary transfers or "
+                "discharges&rdquo;.</p>",
+            ]),
+            ("Which office covers your parent&rsquo;s facility", [
+                "<p>The Department says ombudsmen are &ldquo;assigned to designated "
+                "regions throughout the state of Illinois&rdquo;, and its "
+                '<a href="https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html">regional contact list</a> '
+                "(updated 2/17/2025) gives the office for each area. For the "
+                "places nearest Evanston it lists:</p>",
+                "<ul>"
+                "<li><strong>City of Evanston:</strong> the City of Evanston&rsquo;s "
+                "Health and Human Services Department, 909 Davis Street, "
+                '<a href="tel:+18474488696">(847) 448-8696</a>, '
+                "ombudsman@cityofevanston.org.</li>"
+                "<li><strong>Suburban Cook County, except the City of Evanston:</strong> "
+                "Legal Aid Chicago, (888) 401-8200, ombudsman@legalaidchicago.org.</li>"
+                "<li><strong>City of Chicago:</strong> the Chicago Department of Family "
+                "&amp; Support Services, (312) 746-7490.</li>"
+                "<li><strong>Lake County:</strong> Legal Aid Chicago, (888) 401-8200, "
+                "ombudsman@legalaidchicago.org.</li>"
+                "</ul>",
+                "<p>The City of Evanston&rsquo;s own page gives the same number "
+                "and mailbox: &ldquo;For more information, please call the Ombudsman "
+                "Hotline at 847-448-8696 or email ombudsman@cityofevanston.org.&rdquo; "
+                "For a nursing home that is not in Evanston, it says to call that "
+                "number &ldquo;and you will be referred to the Ombudsman office in "
+                "the correct jurisdiction.&rdquo;</p>",
+                "<p>For a facility anywhere else in Illinois, find its region on the "
+                "Department&rsquo;s list. If you are not sure which region applies, "
+                "the Department&rsquo;s page also offers the Senior HelpLine, "
+                "1-800-252-8966 (711 TRS), and email: &ldquo;Email us at "
+                "Aging.SLTCOProgram@illinois.gov&rdquo;.</p>",
+            ]),
+            ("The ombudsman and a formal complaint are different doors", [
+                "<p>The ombudsman works on your parent&rsquo;s behalf and at their "
+                "direction, and Illinois law says: &ldquo;When necessary and "
+                "appropriate, representatives of the Office shall refer complaints "
+                "to the appropriate regulatory State agency.&rdquo; A complaint about a licensed facility to the Illinois "
+                "Department of Public Health is a separate route, explained in "
+                '<a href="/guides/illinois-care-facility-complaint/">How to report a '
+                "problem at an Illinois care facility</a>. If a nursing home will "
+                "not take your parent back after a hospital stay, see "
+                '<a href="/guides/illinois-nursing-home-bed-hold-hospitalization/">'
+                "bed-hold rules in Illinois</a>; if an assisted living has given "
+                "notice to leave, see "
+                '<a href="/guides/illinois-assisted-living-involuntary-move-out/">'
+                "an assisted living move-out notice in Illinois</a>.</p>",
+                "<p>If your parent still lives at home and gets services from a "
+                "managed care organization through a Dual Eligible Special Needs "
+                "Plan (D-SNP, a Medicare plan for people who also have Medicaid), or "
+                "through one of four Illinois Home and Community Based Services "
+                "waivers, the Department runs a separate program for that: see "
+                '<a href="/guides/illinois-home-care-ombudsman-program/">the Illinois '
+                "Home Care Ombudsman</a>, which explains who it serves.</p>",
+            ]),
+            ("What this guide could not verify", [
+                "<p>The Department&rsquo;s regional list names areas, not towns: it "
+                "does not list which suburbs fall under each office beyond "
+                "&ldquo;Suburban Cook County (Except the City of Evanston)&rdquo;. "
+                "Neither the Department&rsquo;s page nor the City&rsquo;s says how "
+                "quickly an ombudsman responds. Ask when you call.</p>",
+                "<p>If you are also weighing whether your parent&rsquo;s current "
+                'setting still fits, the <a href="/">six-question assessment</a> '
+                "on this site is a place to start.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "heart-failure-assisted-living-or-nursing-home-illinois",
+        "bridge": ("Whether a community fits a parent with heart failure turns on "
+                   "the help your parent needs each day, which is a separate "
+                   "question from the diagnosis."),
+        "reviewed": "2026-12-17",
+        "title": "Heart Failure: Illinois Assisted Living or Nursing Home?",
+        "h1": "My parent has heart failure: can an Illinois assisted living take them, or is it a nursing home?",
+        "desc": ("What the Illinois assisted living law says about the care a "
+                 "parent with heart failure may need, what Medicare pays after a "
+                 "hospital stay, and what to ask."),
+        "intent": "heart failure assisted living or nursing home Illinois",
+        "answer": ("Illinois law does not name heart failure. Whether an Illinois "
+                   "assisted living can take your parent depends on the help your "
+                   "parent needs and on whether the community can provide or secure "
+                   "it. The Assisted Living and Shared Housing Act bars, among other "
+                   "things, accepting a person who needs total assistance with 2 or "
+                   "more activities of daily living, intravenous therapy unless it is "
+                   "self-administered or given by a qualified, licensed health care "
+                   "professional, or 5 or more skilled nursing visits a week for 3 "
+                   "weeks or more, unless a physician certifies a longer course as "
+                   "temporary and for rehabilitation. The first of those bars does not "
+                   "apply to people with chronic diseases and conditions as defined by "
+                   "rule who can communicate their needs and do not need help with "
+                   "complex medical problems, when the community can accommodate them; "
+                   "and the professional who gives intravenous therapy may not be "
+                   "employed by the community&rsquo;s owner or operator, its parent "
+                   "entity or a related company, except under some life care "
+                   "contracts. Medicare does not pay for "
+                   "long-term care, but it can pay for skilled care after a hospital "
+                   "stay, home health and cardiac rehabilitation when your parent "
+                   "qualifies."),
+        "sources": srcs("ilcs_al_75_cur", "iac_295_2000", "mltc", "msnf",
+                        "mstatusfast", "mhha", "cms_bp7_hh", "mcardiac", "mdme_oxygen"),
+        "body": [
+            ("Who this page covers", [
+                "<p>This page is about assisted living and shared housing "
+                "establishments licensed under the Illinois Assisted Living and "
+                "Shared Housing Act, and the residency rule the Illinois Department "
+                "of Public Health (IDPH) has written for them. It is not medical "
+                "advice: what your parent needs, and how that may change, is a "
+                "question for your parent&rsquo;s doctor and heart team.</p>",
+            ]),
+            ("What the Illinois law looks at", [
+                "<p>Section 75 of the Act begins: &ldquo;No individual shall be "
+                "accepted for residency or remain in residence if the establishment "
+                "cannot provide or secure appropriate services&rdquo;. Subsection (c) "
+                "then lists people who may not be accepted. It lists needs, not "
+                "diagnoses: heart failure is not named, and neither Section 75 nor "
+                "IDPH&rsquo;s residency rule, 77 Ill. Adm. Code 295.2000, mentions "
+                "daily weights, salt or fluid limits, water pills or home oxygen. "
+                "Items on the list that can matter for a parent with heart failure: "
+                "a person may not be accepted if the person</p>"
+                '<ul class="res__list">'
+                "<li>&ldquo;requires total assistance with 2 or more activities of "
+                "daily living&rdquo;;</li>"
+                "<li>&ldquo;requires more than minimal assistance in moving to a safe "
+                "area in an emergency&rdquo;;</li>"
+                "<li>&ldquo;requires intravenous therapy or intravenous feedings "
+                "unless self-administered or administered by a qualified, licensed "
+                "health care professional&rdquo;;</li>"
+                "<li>&ldquo;requires 5 or more skilled nursing visits per week for "
+                "conditions other than those listed in items (13) and (15) of this "
+                "subsection for a period of 3 consecutive weeks or more except when "
+                "the course of treatment is expected to extend beyond a 3-week "
+                "period for rehabilitative purposes and is certified as temporary by "
+                "a physician&rdquo;.</li></ul>",
+                "<p>The first words of Section 75 also matter: a community may not "
+                "accept or keep a person &ldquo;if the establishment does not have "
+                "the staff appropriate in numbers and with appropriate skill to "
+                "provide such services.&rdquo; So two communities can answer the "
+                "same parent differently. Ask each one what it can do, and ask for "
+                "the answer in writing.</p>",
+            ]),
+            ("The exception that may apply, and who may give intravenous therapy", [
+                "<p>Subsection (g) says the items on total assistance with daily "
+                "activities, more than one paid caregiver, moving to a safe area in "
+                "an emergency, and catheter care &ldquo;shall not apply to a "
+                "quadriplegic, paraplegic, or individual with neuro-muscular "
+                "diseases, such as muscular dystrophy and multiple sclerosis, or "
+                "other chronic diseases and conditions as defined by rule if the "
+                "individual is able to communicate his or her needs and does not "
+                "require assistance with complex medical problems, and the "
+                "establishment is able to accommodate the individual&rsquo;s "
+                "needs.&rdquo; IDPH&rsquo;s rule 295.2000 repeats the exception. "
+                "Neither names heart failure, and the exception is not a right to "
+                "be admitted: ask each community whether it would accept your parent "
+                "under it.</p>",
+                "<p>Subsection (h) adds a limit for intravenous therapy, gastrostomy "
+                "feedings, catheter care and sterile wound care: for those items "
+                "&ldquo;a licensed health care professional may not be employed by "
+                "the owner or operator of the establishment, its parent entity, or "
+                "any other entity with ownership common to either the owner or "
+                "operator of the establishment or parent entity&rdquo;, including an "
+                "affiliate. So neither a nurse on the community&rsquo;s own staff nor "
+                "a professional employed by its parent entity or a company under "
+                "common ownership, such as a home health agency the same owner runs, "
+                "meets that item; the professional must come from an organization "
+                "outside that ownership. "
+                "Subsection (i) makes an exception for residents admitted under a "
+                "life care contract to a life care facility that has both an "
+                "assisted living establishment and a skilled nursing facility.</p>",
+            ]),
+            ("If your parent&rsquo;s needs grow", [
+                "<p>Subsection (d) says a resident with a condition on that list "
+                "&ldquo;shall have his or her residency terminated&rdquo;. Subsection "
+                "(e) says residency ends &ldquo;when services available to the "
+                "resident in the establishment are no longer adequate to meet the "
+                "needs of the resident&rdquo;, and that the community must tell the "
+                "resident and the resident&rsquo;s representative, if any, "
+                "&ldquo;when there is a significant change in the resident&rsquo;s "
+                "condition that affects the establishment&rsquo;s ability to meet "
+                "the resident&rsquo;s needs&rdquo;. Heart failure can change after a "
+                "hospital stay, so ask before you choose what the community would do "
+                "then. <a "
+                "href=\"/guides/illinois-assisted-living-involuntary-move-out/\">The "
+                "move-out guide</a> explains the notice and appeal rules.</p>",
+                "<p>Subsection (f) says the rule in subsection (d) does not apply to "
+                "terminally ill residents who receive or would qualify for hospice "
+                "care coordinated by a licensed hospice program or a licensed home "
+                "health agency&rsquo;s professional, when &ldquo;the establishment "
+                "and all parties agree to the continued residency.&rdquo; <a "
+                "href=\"/guides/hospice-in-assisted-living-illinois/\">Hospice in "
+                "Illinois assisted living</a> explains what that means.</p>",
+            ]),
+            ("What Medicare pays after a hospital stay", [
+                "<p>These are Original Medicare&rsquo;s rules as Medicare.gov states "
+                "them. If your parent is in a Medicare Advantage plan, ask the plan "
+                "what it covers, what it charges and which providers it uses.</p>",
+                "<p><strong>Skilled nursing facility care.</strong> Medicare.gov says "
+                "Medicare covers it only after &ldquo;a prior medically necessary "
+                "inpatient hospital stay of at least 3 days in a row&rdquo;, and that "
+                "time &ldquo;under observation or in the emergency room before "
+                "you&rsquo;re admitted doesn&rsquo;t count toward the 3-day qualifying "
+                "inpatient hospital stay, even if you&rsquo;re there overnight.&rdquo; "
+                "For each benefit period in 2026 it gives: days 1 to 20, $0 a day "
+                "after the $1,736 deductible ($1,776 in 2027); days 21 to 100, $217 a "
+                "day ($222 in 2027); after day 100, your parent pays all costs. It "
+                "adds: &ldquo;You don&rsquo;t have to pay the Part A deductible for "
+                "skilled nursing facility care if you already paid it for care you "
+                "got in a hospital during the same benefit period.&rdquo; In a "
+                "Medicare Advantage plan, your parent may be charged copayments "
+                "during the first 20 days.</p>",
+                "<p>Your parent may not need the 3-day inpatient stay if their "
+                "doctor takes part in an Accountable Care Organization approved for "
+                "a &ldquo;Skilled Nursing Facility 3-Day Rule Waiver&rdquo;, and "
+                "Medicare.gov says Medicare Advantage plans may also waive it. "
+                "Without a qualifying stay, Medicare.gov says to ask about care in "
+                "other settings &ldquo;(like home health care)&rdquo; or whether "
+                "&ldquo;other programs (like Medicaid or Veterans&rsquo; "
+                "benefits)&rdquo; can cover the care.</p>",
+                "<p>If your parent has Original Medicare, was hospitalized on or after "
+                "February 14, 2025, was admitted as an inpatient and the hospital "
+                "changed the status to &ldquo;outpatient getting observation "
+                "services&rdquo;, Medicare.gov says your parent should get a "
+                "&ldquo;Medicare Change of Status Notice (CMS-10868)&rdquo; before "
+                "leaving the hospital and has the right to ask the Beneficiary and "
+                "Family Centered Care Quality Improvement Organization (BFCC-QIO) "
+                "for a fast appeal. It says: &ldquo;If possible, it&rsquo;s best to "
+                "file an appeal while you&rsquo;re still in the hospital.&rdquo; It "
+                "adds that &ldquo;you still have appeal rights and can ask for an "
+                "appeal after you leave the hospital.&rdquo; Medicare.gov says to "
+                "follow the instructions on the notice, and: &ldquo;If you can&rsquo;t "
+                "find the notice, contact your local BFCC-QIO to file an "
+                "appeal.&rdquo; In a "
+                "Medicare Advantage plan, ask the plan how to appeal. <a "
+                "href=\"/guides/rehab-hospital-or-nursing-home-rehab-medicare/\">The "
+                "rehab guide</a> explains the choices at discharge.</p>",
+                "<p><strong>Home health.</strong> Medicare.gov lists "
+                "&ldquo;Medically necessary part-time or intermittent skilled nursing "
+                "care&rdquo;, including &ldquo;Monitoring serious illness and unstable "
+                "health status&rdquo;. Your parent must be homebound, which includes: "
+                "&ldquo;You&rsquo;re normally unable to leave your home and leaving "
+                "takes a lot of effort.&rdquo; It also says: &ldquo;You won&rsquo;t "
+                "qualify for home health services if you need more than part-time or "
+                "intermittent skilled care.&rdquo; It says that in most cases "
+                "&ldquo;part-time or intermittent&rdquo; means skilled nursing and "
+                "home health aide services &ldquo;up to 8 hours a day (combined), for "
+                "a maximum of 28 hours a week.&rdquo; It adds that your parent may be "
+                "able to get more for a short time, &ldquo;less than 8 hours a day "
+                "and up to 35 hours a week&rdquo;, if the provider decides it is "
+                "necessary.</p>",
+                "<p>Living in assisted living does not by itself rule out home "
+                "health. CMS&rsquo;s Medicare Benefit Policy Manual says that if the "
+                "assisted living facility is not primarily engaged in providing the "
+                "medical and nursing services it lists, &ldquo;then Medicare will "
+                "cover reasonable and necessary home health care furnished to these "
+                "individuals.&rdquo; It also says claims are denied for home health "
+                "services that duplicate care the facility must give under State "
+                "licensure requirements, and that &ldquo;Medicare coverage would not "
+                "be an optional substitute for the services that a facility is "
+                "required to provide by law to its patients or where the services "
+                "are included in the base contract of the facility.&rdquo; <a "
+                "href=\"/guides/medicare-home-health-care/\">The Medicare home health "
+                "guide</a> has the rest of the conditions.</p>",
+                "<p><strong>Cardiac rehabilitation.</strong> Medicare.gov says: "
+                "&ldquo;Medicare Part B (Medical Insurance) covers regular and "
+                "intensive cardiac rehabilitation programs if you&rsquo;re "
+                "eligible&rdquo;, and its list of conditions that make a person "
+                "eligible includes &ldquo;Stable chronic heart failure&rdquo;. In a "
+                "doctor&rsquo;s office, after the Part B deductible, your parent pays "
+                "20% of the Medicare-approved amount; in a hospital outpatient "
+                "setting there is also a copayment to the hospital.</p>",
+                "<p><strong>Oxygen.</strong> Medicare.gov says Part B &ldquo;covers "
+                "oxygen and oxygen equipment for use in your home, if you&rsquo;re "
+                "eligible&rdquo;. <a "
+                "href=\"/guides/medicare-durable-medical-equipment-coverage/\">The "
+                "medical equipment guide</a> explains the oxygen rules.</p>",
+            ]),
+            ("What Medicare does not pay", [
+                "<p>Medicare.gov says: &ldquo;Medicare doesn&rsquo;t pay for long-term "
+                "care&rdquo;. It describes long-term care as help with &ldquo;basic "
+                "personal tasks of everyday life&rdquo;, such as dressing, bathing "
+                "and using the bathroom. So Medicare does not pay the monthly charge "
+                "of an assisted living community. Medicare.gov adds: &ldquo;Although "
+                "you&rsquo;re not eligible for long-term care under Medicare, you may "
+                "be eligible for it through Medicaid (if you meet eligibility "
+                "requirements in your state), or you can choose to buy private "
+                "long-term care insurance.&rdquo; <a "
+                "href=\"/guides/long-term-care-insurance-assisted-living-illinois/\">The "
+                "long-term care insurance guide</a>, <a "
+                "href=\"/guides/illinois-medicaid-long-term-care/\">the Illinois "
+                "Medicaid long-term care guide</a> and <a "
+                "href=\"/guides/illinois-supportive-living-program/\">the Supportive "
+                "Living guide</a> explain the Illinois options.</p>",
+            ]),
+            ("Questions to ask a community before you choose it", [
+                "<ul>"
+                "<li>Have you cared for residents with heart failure, and what can "
+                "your staff do for them?</li>"
+                "<li>If our parent&rsquo;s doctor asks for daily weights, who weighs "
+                "our parent, who writes it down, and who calls the doctor or us "
+                "when the doctor&rsquo;s limits are passed?</li>"
+                "<li>Can the kitchen follow a salt or fluid limit the doctor sets, "
+                "and how do you track it?</li>"
+                "<li>Who gives medications, and can doses be given at the times the "
+                "doctor sets? <a "
+                "href=\"/guides/assisted-living-medication-help-illinois/\">The "
+                "medication guide</a> explains the levels of help.</li>"
+                "<li>Is a nurse on site, and for which hours? Who responds at night "
+                "if our parent is short of breath?</li>"
+                "<li>Can an outside home health agency visit our parent here?</li>"
+                "<li>If our parent uses oxygen, how is it stored, and who arranges "
+                "refills?</li>"
+                "<li>What change in our parent&rsquo;s condition would lead you to "
+                "give notice under Section 75(e)?</li>"
+                "</ul>",
+                "<p>If you are still working out whether assisted living, a nursing "
+                "home or more help at home fits best, the free <a "
+                "href=\"/\">six-question assessment</a> on this site walks through "
+                "that question. It asks for no name, no email and no phone number "
+                "to see results, and your answers never leave your device. <a "
+                "href=\"/guides/illinois-who-to-call/\">Who to call in Illinois</a> "
+                "lists the state lines that help families decide.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "parent-serious-mental-illness-care-illinois",
+        "reviewed": "2026-12-17",
+        "title": "Serious Mental Illness: Where an Older Parent Can Live in Illinois",
+        "h1": "My older parent has schizophrenia or bipolar disorder and needs more care: where can they live in Illinois?",
+        "desc": ("Illinois assisted living may not accept a severe mental illness as "
+                 "the law defines it. Supportive living, nursing homes and SMHRFs "
+                 "screen instead."),
+        "intent": "schizophrenia bipolar serious mental illness older parent assisted living supportive living nursing home illinois",
+        "bridge": ("Knowing which settings the rules leave open is a different "
+                   "question from knowing which one can meet your parent&rsquo;s "
+                   "day-to-day needs now."),
+        "answer": ("<strong>Licensed assisted living in Illinois may not accept a "
+                   "person with a &ldquo;severe mental illness&rdquo; as the Assisted "
+                   "Living and Shared Housing Act defines it, but the other settings "
+                   "screen the person rather than the diagnosis.</strong> "
+                   "Illinois&rsquo;s Supportive Living Program says no one is excluded "
+                   "&ldquo;based solely on the diagnosis of a mental illness&rdquo; when "
+                   "the State&rsquo;s screeners find them eligible; every applicant to a "
+                   "Medicaid-certified nursing home must be screened for serious "
+                   "mental illness before admission; and Specialized Mental Health "
+                   "Rehabilitation Facilities serve people with serious mental "
+                   "illness."),
+        "sources": srcs("ilcs_210_9_75", "hfs_slp_hcbs", "hfs_slp_screening_2019",
+                        "hfs_preadmission_notice", "idoa_facility_types",
+                        "idoa_ombudsman"),
+        "body": [
+            ("What Illinois assisted living law says", [
+                "<p>Section 75 of the Assisted Living and Shared Housing Act, the law "
+                "that licenses assisted living and shared housing establishments in "
+                "Illinois, lists the people an establishment may not take in. It "
+                "says: &ldquo;A person shall not be accepted for residency if&rdquo;, "
+                "and item (6) of that list is &ldquo;the person has a severe mental "
+                "illness&rdquo;.</p>",
+                "<p>The same item defines the term for that section, and the "
+                "definition is narrower than a diagnosis. It covers a major mental "
+                "disorder &ldquo;where the individual is a person with a substantial "
+                "disability due to mental illness in the areas of self-maintenance, "
+                "social functioning, activities of community living and work "
+                "skills&rdquo;, where the disability &ldquo;is expected to be present "
+                "for a period of not less than one year&rdquo;. It ends: &ldquo;but "
+                "does not mean Alzheimer&#x27;s disease and other forms of dementia "
+                "based on organic or physical disorders&rdquo;. So a parent with "
+                "dementia is not excluded by this item, and whether a parent with "
+                "schizophrenia or bipolar disorder is depends on how the illness "
+                "affects them, which the law does not leave to a diagnosis "
+                "alone.</p>",
+                "<p>The same list also excludes a person who &ldquo;poses a serious "
+                "threat to himself or herself or to others&rdquo;, whatever the "
+                "cause. The section applies after move-in too: subsection (d) says "
+                "&ldquo;A resident with a condition listed in items (1) through (15) of "
+                "subsection (c) shall have his or her residency terminated.&rdquo; "
+                "Subsection (f) makes one exception: it does not apply to "
+                "&ldquo;terminally ill residents who receive or would qualify for "
+                "hospice care&rdquo;, where that care is coordinated by a licensed "
+                "hospice program or another licensed professional as the section "
+                "describes &ldquo;and the establishment and all parties agree to the "
+                "continued residency&rdquo;. "
+                '<a href="/guides/illinois-assisted-living-involuntary-move-out/">When '
+                "an Illinois assisted living asks a resident to move out</a> covers how "
+                "much notice it must give. <a href=\"/guides/who-qualifies-for-assisted-living-illinois/\">"
+                "Does my parent qualify for assisted living?</a> goes through the "
+                "rest of the list.</p>",
+            ]),
+            ("Supportive living: the diagnosis alone does not rule a parent out", [
+                "<p>The Supportive Living Program is the Medicaid-funded "
+                "assisted-living-style program run by the Department of Healthcare "
+                "and Family Services (HFS). Its page lists the eligible population "
+                "as &ldquo;Persons ages 22-64 years with a physical disability or "
+                "persons aged 65 or over&rdquo;, and says: &ldquo;No person shall be "
+                "improperly excluded from or denied participation in the SLP based "
+                "solely on the diagnosis of a mental illness if the State&#x27;s "
+                "designated screeners find the individual otherwise eligible and "
+                "appropriate for services within the Program.&rdquo; It adds that "
+                "after the screening, &ldquo;the SLP Providers shall individually "
+                "assess each eligible applicant in order to determine whether the SLP "
+                "Provider can meet the person&#x27;s needs.&rdquo;</p>",
+                "<p>The same page&rsquo;s eligibility criteria include being "
+                "&ldquo;found to be in need of nursing facility level of care&rdquo; by "
+                "HFS or a designated screening agency, and say a participant "
+                "&ldquo;must contribute all but $90 each month toward lodging, meals, "
+                "and services&rdquo;. Its instruction for getting started is: "
+                "&ldquo;Contact a supportive living program (SLP) directly to assist "
+                "with arranging for required assessments.&rdquo;</p>",
+                "<p>An HFS notice to supportive living providers dated February 20, "
+                "2019, on the preadmission screening, says: &ldquo;The presence of a "
+                "serious mental illness does not automatically preclude the "
+                "individual&rsquo;s admission to the SLP.&rdquo; Where the screen "
+                "suggests a mental illness, the notice says the Department of Human "
+                "Services&rsquo; Division of Mental Health&rsquo;s designated agency "
+                "&ldquo;completes the additional evaluation to determine the "
+                "seriousness and persistence of risks and needs related to any "
+                "serious mental illness and whether these exceed the capacity of the "
+                "SLP.&rdquo; If it finds needs the program cannot meet, the notice "
+                "says the person &ldquo;will be determined to not be appropriate for "
+                "SLP admission.&rdquo;</p>",
+                "<p>The same notice says that for a parent aged 60 or over, the "
+                "Department on Aging&rsquo;s contracted Care Coordination Unit "
+                "&ldquo;completes the preadmission screen for individuals aged 60 "
+                "years and older&rdquo;; that &ldquo;The results of the MH PASRR shall "
+                "be made available to all potential participants of the SLP&rdquo;; and "
+                "that a person screened by the Division of Mental Health&rsquo;s agent "
+                "&ldquo;may file an appeal of the determination by sending a written "
+                "request to the Coordinator of PASRR Services, Division of Mental "
+                "Health, 319 East Madison, Ste 3B, Springfield, IL 62701&rdquo;. For "
+                "the level-of-care screen, it says &ldquo;An individual screened by the "
+                "DoA CCU may file an appeal pursuant to 89 Ill. Adm. Code Section "
+                "240&rdquo;.</p>",
+                "<p>Under this notice, a parent who moves in paying privately goes "
+                "through the screening if they later switch to Medicaid while living "
+                "there: &ldquo;An individual who enters the SLP as private pay and later "
+                "converts to Medicaid while in the SLP, must complete the preadmission "
+                "screening process at that point in time.&rdquo; The notice does not say "
+                "whether a parent who keeps paying privately is screened at move-in, so "
+                "ask the facility what it requires. The notice adds that the conversion screen, like the "
+                "preadmission screen, &ldquo;requires the individual to meet the NF LOC "
+                "using the DON, or successor, assessment tool to allow Medicaid "
+                "payment&rdquo; (nursing facility level of care, on the Determination of "
+                "Need assessment). A parent moving to supportive living from a nursing "
+                "home or another supportive living facility, with a history of mental "
+                "illness in the medical history that comes with them, needs the "
+                "mental-health evaluation first: the notice says &ldquo;The additional "
+                "evaluation must be completed prior to the individual&rsquo;s transfer "
+                "to the SLP.&rdquo;</p>",
+                "<p><a href=\"/guides/illinois-supportive-living-program/\">The "
+                "Supportive Living Program guide</a> explains how the program is paid "
+                "for and how it differs from licensed assisted living.</p>",
+            ]),
+            ("Nursing homes: a mental-health screen before admission", [
+                "<p>An HFS provider notice of 4 April 2017 on pre-admission screening "
+                "says the PASRR process at a Medicaid-certified nursing facility "
+                "requires that all applicants &ldquo;Be evaluated for serious mental "
+                "illness (SMI) and/or Intellectual/Developmental Disability "
+                "(I/DD).&rdquo; A person with a suspicion of serious mental illness "
+                "is referred on, and where an in-depth evaluation is needed it is "
+                "&ldquo;called &quot;Level II&quot; PASRR&rdquo;, which, the notice "
+                "says, provides &ldquo;a determination of need, determination of "
+                "appropriate setting, and a set of recommendations for services&rdquo;. "
+                "<a href=\"/guides/illinois-nursing-home-preadmission-screening/\">"
+                "Illinois nursing home pre-admission screening</a> explains who does "
+                "these checks and when.</p>",
+            ]),
+            ("Specialized Mental Health Rehabilitation Facilities", [
+                "<p>Illinois also licenses Specialized Mental Health Rehabilitation "
+                "Facilities under the Specialized Mental Health Rehabilitation Act "
+                "(210 ILCS 49) and 77 Ill. Admin. Code 380. The Department on "
+                "Aging&rsquo;s Long-Term Care Ombudsman list of facility types says "
+                "they provide rehabilitation, crisis stabilization and stabilization "
+                "after a crisis, and &ldquo;provide transitional living assistance to "
+                "prepare those with serious mental illness to reintegrate "
+                "successfully into community living settings.&rdquo; The same list "
+                "names the Illinois Department of Public Health, 1-800-252-4343, for "
+                "complaints about them, alongside the Long-Term Care Ombudsman "
+                "Program.</p>",
+            ]),
+            ("Questions to ask, and who to call", [
+                "<ul>"
+                "<li>Ask your parent&rsquo;s psychiatrist or mental-health provider "
+                "to describe, in writing, how the illness affects daily life now: "
+                "self-care, getting along with others, managing medication. That is "
+                "what the assisted living definition and the screens look at.</li>"
+                "<li>Ask an assisted living community how it applies Section 75 to "
+                "your parent, and ask for its answer in writing.</li>"
+                "<li>For supportive living or a nursing home, ask who will do the "
+                "screen, when, and what happens if the evaluation says the setting "
+                "cannot meet your parent&rsquo;s needs.</li>"
+                "</ul>",
+                "<p>For a question or a concern about a care facility, the "
+                "Long-Term Care Ombudsman Program is free and confidential; "
+                '<a href="/guides/illinois-care-facility-complaint/">How to report a '
+                "problem at an Illinois care facility</a> gives its number and "
+                "IDPH&rsquo;s.</p>",
+                "<p>If you are still working out what level of care fits, the free <a "
+                "href=\"/\">six-question assessment</a> on this site walks through "
+                "that question. It asks for no name, no email and no phone number to "
+                "see results, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -23431,9 +24623,13 @@ RELATED = {
         "adult-day-care-evanston",
         "evanston-who-to-call",
         "medicare-guide-model-dementia-care"],
+    "skokie-who-to-call": [
+        "evanston-who-to-call",
+        "illinois-benefit-access-program",
+        "illinois-elder-abuse-reporting"],
     "evanston-who-to-call": [
         "illinois-parent-unsafe-driving-family-report",
-        "parent-belongings-moving-assisted-living-evanston",
+        "skokie-who-to-call",
         "illinois-who-to-call"],
     "nursing-homes-evanston": [
         "does-medicare-pay-for-senior-care",
@@ -23466,7 +24662,7 @@ RELATED = {
     "illinois-supportive-living-program": [
         "illinois-pace-program",
         "pay-for-memory-care-illinois",
-        "assisted-living-money-runs-out-illinois"],
+        "parent-serious-mental-illness-care-illinois"],
     # 11 Dec 2026 (ESCG worker ACQ-851): the closing guide replaces the
     # complaint guide here (the complaint guide keeps four other inbound links).
     "check-illinois-inspection-records": [
@@ -23558,6 +24754,10 @@ RELATED = {
         "illinois-medicaid-prepaid-funeral",
         "illinois-medicaid-estate-recovery",
         "selling-parents-house-illinois-medicaid"],
+    "illinois-long-term-care-ombudsman": [
+        "illinois-care-facility-complaint",
+        "illinois-nursing-home-resident-rights",
+        "illinois-assisted-living-involuntary-move-out"],
     "illinois-home-care-ombudsman-program": [
         "illinois-elder-abuse-reporting",
         "evanston-who-to-call",
@@ -23574,8 +24774,10 @@ RELATED = {
         "illinois-community-care-program",
         "illinois-supportive-living-program",
         "illinois-home-delivered-meals"],
+    # 16 Dec 2026 (ESCG worker ACQ-1170): the bathing guide replaces
+    # medicare-fast-appeal-hospital-rehab-discharge (keeps 2 inbound).
     "medicare-home-health-care": [
-        "medicare-fast-appeal-hospital-rehab-discharge",
+        "elderly-parent-refuses-to-bathe-illinois",
         "does-medicare-pay-for-palliative-care",
         "illinois-home-caregiver-background-check"],
     "medicare-extra-help-prescription-drug-costs": [
@@ -23623,7 +24825,9 @@ RELATED = {
     "illinois-assisted-living-involuntary-move-out": [
         "parent-nursing-home-assisted-living-closing-illinois",
         "dementia-behavior-assisted-living-illinois",
-        "illinois-assisted-living-rate-increase"],
+        # 16 Dec 2026 (ESCG worker ACQ-1215): the ombudsman guide replaces the
+        # rate-increase guide here (it keeps two other inbound links).
+        "illinois-long-term-care-ombudsman"],
     "illinois-nursing-home-responsible-party": [
         "illinois-nursing-home-resident-rights",
         "illinois-nursing-home-bed-hold-hospitalization",
@@ -23666,7 +24870,9 @@ RELATED = {
     "hospital-discharge-not-safe-to-go-home": [
         "parent-keeps-falling-at-home-illinois",
         "rehab-hospital-or-nursing-home-rehab-medicare",
-        "home-care-or-assisted-living-illinois"],
+        # 17 Dec 2026 (ESCG worker ACQ-1241): the heart failure guide replaces
+        # home-care-or-assisted-living-illinois here (it keeps seven other inbound links).
+        "heart-failure-assisted-living-or-nursing-home-illinois"],
     # 13 Dec 2026 (ESCG worker ACQ-922): the guide on talking to a parent
     # about assisted living replaces the falls guide here (it keeps three
     # inbound links).
@@ -23678,8 +24884,10 @@ RELATED = {
     # guide here (still named from other guides).
     # 13 Dec 2026 (ESCG worker): the move-in-or-assisted-living guide replaces
     # senior-care-cost-calculator here.
+    # 16 Dec 2026 (ESCG worker ACQ-1170): the bathing guide replaces
+    # adult-day-care-medicare-illinois-va (keeps 2 inbound).
     "home-care-or-assisted-living-illinois": [
-        "adult-day-care-medicare-illinois-va",
+        "elderly-parent-refuses-to-bathe-illinois",
         "home-modifications-stair-lift-ramp-illinois",
         "parent-move-in-with-you-or-assisted-living-illinois"],
     "moving-parent-to-illinois-from-another-state": [
@@ -23703,7 +24911,9 @@ RELATED = {
     "illinois-nursing-home-bed-hold-hospitalization": [
         "illinois-nursing-home-resident-rights",
         "hospital-discharge-not-safe-to-go-home",
-        "illinois-care-facility-complaint"],
+        # 16 Dec 2026 (ESCG worker ACQ-1215): the ombudsman guide replaces the
+        # complaint guide here (it keeps six other inbound links).
+        "illinois-long-term-care-ombudsman"],
     # 13 Dec 2026 (ESCG worker): the dementia behaviour guide replaces
     # medicare-guide-model-dementia-care here (it keeps three other inbound links).
     # 13 Dec 2026 (ESCG worker ACQ-993): the dementia evenings guide replaces
@@ -23886,7 +25096,7 @@ RELATED = {
     "illinois-who-to-call": [
         "evanston-who-to-call",
         "illinois-elder-abuse-reporting",
-        "illinois-care-facility-complaint"],
+        "skokie-who-to-call"],
     # Medicaid renewal, ported 2026-12-09 (ESCG worker ACQ-796): named from the
     # Medicaid long-term care and pending-application guides.
     "illinois-medicaid-redetermination-renewal": [
@@ -24001,10 +25211,17 @@ RELATED = {
         "parent-smokes-assisted-living-nursing-home-illinois"],
     # Parkinson's guide, 13 Dec 2026 (ESCG worker): named from the move-in
     # steps guide and the VA Aid and Attendance guide.
+    # Heart failure guide, 17 Dec 2026 (ESCG worker ACQ-1241).
+    "heart-failure-assisted-living-or-nursing-home-illinois": [
+        "parkinsons-assisted-living-or-nursing-home-illinois",
+        "rehab-hospital-or-nursing-home-rehab-medicare",
+        "assisted-living-medication-help-illinois"],
     "parkinsons-assisted-living-or-nursing-home-illinois": [
         "how-long-to-move-into-assisted-living-illinois",
         "hospice-in-assisted-living-illinois",
-        "va-aid-and-attendance-benefit"],
+        # 17 Dec 2026 (ESCG worker ACQ-1241): the heart failure guide replaces
+        # the VA Aid and Attendance guide here (it keeps six other inbound links).
+        "heart-failure-assisted-living-or-nursing-home-illinois"],
     # Dementia evenings guide, ported 13 Dec 2026 (ESCG worker ACQ-993):
     # named from the memory care and wandering guides.
     "dementia-evenings-getting-harder-illinois": [
@@ -24045,6 +25262,12 @@ RELATED = {
         "illinois-memory-care-assisted-living",
         "pay-for-memory-care-illinois",
         "dementia-evaluation-parent-illinois"],
+    # 16 Dec 2026 (ESCG worker ACQ-1170): the bathing guide, named from
+    # home-care-or-assisted-living-illinois and medicare-home-health-care.
+    "elderly-parent-refuses-to-bathe-illinois": [
+        "illinois-community-care-program",
+        "medicare-home-health-care",
+        "home-care-or-assisted-living-illinois"],
     # Who-qualifies guide, 15 Dec 2026 (ESCG worker ACQ-1056): named from the
     # must-provide guide (replacing the cost guide, which keeps six inbound;
     # re-slotted by ACQ-1113 after #337 took the quote-checklist slot) and the
@@ -24052,7 +25275,7 @@ RELATED = {
     "who-qualifies-for-assisted-living-illinois": [
         "illinois-assisted-living-involuntary-move-out",
         "illinois-memory-care-assisted-living",
-        "home-care-or-assisted-living-illinois"],
+        "parent-serious-mental-illness-care-illinois"],
     # Smoking guide, 15 Dec 2026 (ESCG worker ACQ-1119): named from the camera
     # guide and the holiday-week touring guide.
     "parent-smokes-assisted-living-nursing-home-illinois": [
@@ -24067,6 +25290,14 @@ RELATED = {
         "what-illinois-assisted-living-must-provide",
         "assisted-living-come-and-go-illinois",
         "illinois-care-facility-complaint"],
+    # Serious-mental-illness guide, 17 Dec 2026 (ESCG worker ACQ-1201): named
+    # from the who-qualifies guide (replacing the home-care-or-assisted-living
+    # guide, which keeps seven inbound) and the Supportive Living Program guide
+    # (replacing the money-runs-out guide, which keeps two).
+    "parent-serious-mental-illness-care-illinois": [
+        "who-qualifies-for-assisted-living-illinois",
+        "illinois-supportive-living-program",
+        "illinois-nursing-home-preadmission-screening"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -24495,6 +25726,11 @@ CARDS = {
         "Respite care in Evanston",
         "Where an Evanston family caregiver can get a break: the local "
         "Caregiver Resource Center, adult day, hospice and VA respite."),
+    "skokie-who-to-call": (
+        "Getting oriented",
+        "Who to call in Skokie when a parent needs help",
+        "Village human services, Niles Township, the state Senior HelpLine "
+        "and abuse reporting, with each office's own number."),
     "evanston-who-to-call": (
         "Getting oriented",
         "Who to call in Evanston when a parent needs help",
@@ -24606,6 +25842,11 @@ CARDS = {
         "Illinois reviews the five years before a long-term-care application "
         "for gifts and underpriced transfers — what triggers a penalty, what "
         "does not, and when it actually starts, read off HFS's own brochure."),
+    "illinois-long-term-care-ombudsman": (
+        "Checking a community",
+        "Who is the ombudsman for my parent's nursing home or assisted living?",
+        "The free state advocate for residents, and which regional office "
+        "covers Evanston, suburban Cook, Chicago and Lake County."),
     "illinois-home-care-ombudsman-program": (
         "Staying at home",
         "What to do when in-home care isn't working in Illinois",
@@ -25032,6 +26273,11 @@ CARDS = {
         "Home for a week: touring assisted living",
         "What to check before you arrive, the assessment Illinois requires, "
         "the papers to take home, and who helps after you leave."),
+    "heart-failure-assisted-living-or-nursing-home-illinois": (
+        "Checking a community",
+        "Heart failure: assisted living or nursing home?",
+        "What the Illinois assisted living law says about the care a parent "
+        "with heart failure may need, what Medicare pays, and what to ask."),
     "parkinsons-assisted-living-or-nursing-home-illinois": (
         "Checking a community",
         "Parkinson's: assisted living or nursing home?",
@@ -25069,6 +26315,16 @@ CARDS = {
         "The state's assisted living page sets no minimum age, Medicare pays "
         "for no long-term care, and state programs draw age lines at 60, 64 "
         "and 65."),
+    "elderly-parent-refuses-to-bathe-illinois": (
+        "Staying at home",
+        "Elderly parent refuses to shower or bathe",
+        "Illinois' Community Care Program aides, when Medicare pays for "
+        "help with bathing, and where to call first."),
+    "parent-serious-mental-illness-care-illinois": (
+        "Getting oriented",
+        "Serious mental illness: where a parent can live",
+        "What Illinois assisted living law says about severe mental illness, "
+        "and how supportive living, nursing homes and SMHRFs screen instead."),
     "who-qualifies-for-assisted-living-illinois": (
         "Getting oriented",
         "Does my parent qualify for assisted living?",
@@ -25275,11 +26531,12 @@ SOURCING_BODY = [
         "page that was opened and read, never from a search result or from "
         "memory. The sources are the bodies that run the program or set the "
         "rule: Medicare.gov and the Centers for Medicare &amp; Medicaid "
-        "Services, Illinois state agencies, the U.S. Department of Veterans "
+        "Services (with its Medicaid.gov site), Illinois state agencies, the U.S. Department of Veterans "
         "Affairs, the Internal Revenue Service for federal tax rules, the "
         "U.S. Department of Housing and Urban Development and the Consumer "
         "Financial Protection Bureau for federal housing-loan rules, the "
-        "Illinois statutes, the City of Evanston and the Housing Authority of "
+        "Illinois statutes, the City of Evanston, the Village of Skokie, Niles "
+        "Township and the Housing Authority of "
         "Cook County, North Shore Senior Center for its own programs and "
         "contacts, plus the CareScout Cost of Care Survey for typical "
         "prices. A check in the site&rsquo;s build refuses any other website "
