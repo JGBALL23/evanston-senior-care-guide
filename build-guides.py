@@ -1408,6 +1408,10 @@ SRC = {
                                  'https://www.medicare.gov/about-us/other-languages'),
     "medicare_your_rights": ('Medicare.gov — Your Medicare rights',
                              'https://www.medicare.gov/basics/your-medicare-rights/your-rights'),
+    # 17 Dec 2026 (ESCG worker ACQ-1238): HFS's own list of its medical
+    # brochures, read for the Spanish titles in the limited-English guide.
+    "hfs_brochures_list": ('Illinois HFS — Medical brochures and forms (alphabetical list)',
+                           'https://hfs.illinois.gov/info/brochures-and-forms/medbrochuresalpha.html'),
     "idoa_language_access": ('Illinois Department on Aging — Language Accessibility',
                              'https://ilaging.illinois.gov/language-accessibility.html'),
     # Hospice in assisted living guide, 12 Dec 2026 (ESCG worker ACQ-881): the
@@ -18973,7 +18977,8 @@ GUIDES = [
         "bridge": ("Knowing how to get an interpreter does not tell you what "
                    "kind of care your parent needs, and that question is worth "
                    "settling before you compare places."),
-        "reviewed": "2026-12-12",
+        "reviewed": "2026-12-17",
+        "listed": "2026-12-12",
         "title": "When a Parent Speaks Little English: Interpreters in Illinois Care",
         "h1": "When a parent speaks little English: interpreters and language help in Illinois senior care",
         "desc": ("What Illinois asks of health facilities for patients with "
@@ -18994,7 +18999,8 @@ GUIDES = [
                    "facility, so on a tour ask the community directly how it "
                    "will speak with your parent every day."),
         "sources": srcs("report_card_laws", "medicare_other_languages",
-                        "medicare_your_rights", "idoa_language_access", "idph_ccr"),
+                        "medicare_your_rights", "idoa_language_access", "idph_ccr",
+                        "hfs_brochures_list"),
         "body": [
             ("What Illinois asks of health facilities", [
                 "<p>The Illinois Health Care Report Card, run by the state, "
@@ -19085,6 +19091,19 @@ GUIDES = [
                 "Friday, 8:30 a.m. to 4:30 p.m. <a href=\"/guides/illinois-care-facility-complaint/\">"
                 "How to make a complaint about a care facility in Illinois</a> "
                 "explains the rest of the process.</p>",
+            ]),
+            ("Medicaid brochures in Spanish", [
+                "<p>The Illinois Department of Healthcare and Family Services "
+                "(HFS), which runs Medicaid, posts some of its brochures in "
+                "Spanish on its <a href=\"https://hfs.illinois.gov/info/brochures-and-forms/medbrochuresalpha.html\">"
+                "brochures and forms page</a>. Among them are &ldquo;Medicaid "
+                "(Spanish) HFS 591S&rdquo;, &ldquo;Property Lien and Estate Claims "
+                "(Spanish) HFS 3419BS&rdquo; and &ldquo;Hotline "
+                "Information &amp; Residents Rights (Spanish) HFS 3777S&rdquo;, which "
+                "is about the Supportive Living Program. If your parent reads "
+                "Spanish better than English, print the one that fits before a "
+                "Medicaid application or a move, so your parent can read it "
+                "before signing anything.</p>",
             ]),
             ("On an assisted living tour: what to ask", [
                 "<p>Because the summary above does not say that assisted living "
