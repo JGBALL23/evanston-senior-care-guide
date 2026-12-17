@@ -34069,10 +34069,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-17T18:02Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup||gsc read 2026-12-16T19:11Z (16 Nov-13 Dec)",
-  "picked": "none",
-  "why": "Worked: planned partnerships and search, explored quality (508 source links, none broken), search and channels; stock screened in 2 classes, 0 items; nothing passed the gate. stopped: no-worthwhile-work; resume: sweeps from 19:26Z"
+  "utc": "2026-12-17T18:39Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Make; GSC payload read 16 Dec)",
+  "picked": "ACQ-1300 done",
+  "why": "Worked: PR #386 bed-hold title fix (reader-verified after one scope correction); stopped: no-worthwhile-work; resume: next sweep or new evidence"
  },
  "last_verified_action": "ACQ-1300 done 2026-12-17T18:37Z: Checked the title and description change of PR #386 (commits ed4e831, bad8f92) with two independent reader agents. First check reopened ed4e831: the descriptio…",
  "last_stop": {
@@ -35130,26 +35130,127 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdfZQhEgaDe8SG9Rfe",
-   "utc": "2026-12-17T18:38Z",
-   "since_utc": "2026-12-17T18:27Z",
-   "stock_ready_start": 146,
-   "time_s": {
-    "planning": 68,
-    "tasks": 584,
-    "lab": 15
-   },
-   "mark_utc": "2026-12-17T18:38:07Z",
-   "productive_min": 4,
-   "deliverables": [
-    "verification:PR #386; ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md",
-    "lab:assets built pr:386"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdfZQhEgaDe8SG9Rfe",
+    "start_utc": "2026-12-17T18:27Z",
+    "end_utc": "2026-12-17T18:39Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (Make; GSC payload read 16 Dec)",
+    "time_by_kind": {
+     "planning": 1,
+     "tasks": 10,
+     "lab": 0,
+     "stock: nothing found": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 27,
+     "chars": 147264,
+     "status_calls": 3,
+     "status_chars": 93964,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 1
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 7 the": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 27980
+    },
+    "outcome": "Worked: PR #386 bed-hold title fix (reader-verified after one scope correction); stopped: no-worthwhile-work; resume: next sweep or new evidence",
+    "done": 1,
+    "changed": 4,
+    "tasks": "ACQ-1300 done",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-17T19:26Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 3.5,
+    "budget_used_hours_7d": 25.7,
+    "productive_min": 4,
+    "deliverables": [
+     "verification:PR #386; ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md",
+     "lab:assets built pr:386"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "plan distribution +0 (posts ready every day to 12 Jan, 6 banked for the 2 Jan peak; PJ03 waits on ACQ-848); lab assets: PR #386 built and verified; other top-10 no-click pages already measured (unsafe-driving changed 16 Dec), title already matches query (incontinence) or under 15 impressions; search 18:00Z, partnerships 18:00Z, technical 17:25Z, demand 15:09Z planned +0 on the same evidence today; conversion: no change before 25 tour-form views (6); stock 143/150 (22 Dec short 7): holiday follow-up pool exhausted (stock-batch --empty), verify-our-line pool used up today (18:00Z explore), 24 classes gave nothing 13-17 Dec, congregations 0 of 7 and home health 0 of 14 held awaiting a changed …",
+    "resume_when": "sweep angle operator-next at 19:26Z, search-console 19:33Z, monitor 20:58Z, or a new Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-17T18:39Z",
+      "run": "cse_014eaiSdfZQhEgaDe8SG9Rfe",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "assets",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "markets"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 146,
+     "ready_end": 146,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "pr:386"
+     ]
+    },
+    "next_work": [
+     "operator stock: short by 7 (first day to fill: 2026-12-22)",
+     "project discovery: lens markets",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScp6MBvKWBw2nfuHAF",
     "start_utc": "2026-12-17T17:56Z",
@@ -43324,131 +43425,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScuBSKWeK3Fd39p4DB",
-    "start_utc": "2026-12-14T15:04Z",
-    "end_utc": "2026-12-14T15:14Z",
-    "launch": "completion of cse_014eaiSeTPx4zBSazubGTBSJ",
-    "time_by_kind": {
-     "lab": 7,
-     "tasks": 3,
-     "close": 0
-    },
-    "helper": {
-     "calls": 42,
-     "chars": 88166,
-     "status_calls": 4,
-     "status_chars": 58573,
-     "refused": 3
-    },
-    "refused_by": {
-     "close: THE LAB IS OPEN a lens is": 1,
-     "project-discover: An empty sprint is the record of": 1,
-     "close: HANDOVER is the close of a session": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep"
-     ],
-     "annex_chars": 17500
-    },
-    "outcome": "Worked: 4 lab sprints built ACQ-1043, ACQ-1044 (for 15 Dec) and did ACQ-1045 (PDF opens counted: 44 fetches, 0 genuine); ACQ-1046 dropped as a duplicate of ACQ-1042; DEMAND topic on drafts; stopped: context-full; resume: next session at once",
-    "done": 1,
-    "changed": 7,
-    "tasks": "ACQ-1045 done; ACQ-1043 waiting_on_data (15 Dec 13:15Z); ACQ-1044 waiting_on_data (15 Dec 13:15Z); ACQ-1046 waiting_on_data (15 Dec 13:15Z)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T17:32Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.0,
-    "budget_used_hours_7d": 26.7,
-    "productive_min": 9,
-    "deliverables": [
-     "lab:assets built task:ACQ-1043",
-     "lab:competitors built task:ACQ-1044",
-     "lab:objectives built task:ACQ-1045",
-     "data:ops/cloud.json metrics/pdf_opens",
-     "lab:search-demand built task:ACQ-1046"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: no meter shown; the 25,000-character first status and procedure, five sub-agent reports, Netlify request reads and two annexes. Lenses: assets built ACQ-1043 + DEMAND bfa626f/79269e8 (210 ILCS 9/75(h) read at ftp.ilga.gov); competitors built ACQ-1044; objectives built ACQ-1045 (worked, done); search-demand built ACQ-1046 (no Search Console read newer than 9 Dec). Today's caps used: 3 new guides (#308, #317, #318), 6 fix PRs, two law updates (#314, #319); stock 266 of 250. Event waits ACQ-890/914/1009/1013/1019 unchanged (decisions pending). Monitor not due until 21:43Z; package done today; plan, sweep and frontier not due. Note for PJ30: page 4 (complaint guide) has PR #319 open.",
-    "resume_when": "next session at once; ACQ-1043, ACQ-1044 and ACQ-1046 ready 15 Dec 13:15Z; Search Console read about 16 Dec",
-    "sweep_due_left": [],
-    "sessions_24h": 49,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "search-demand",
-       "project": null
-      },
-      {
-       "lens": "objectives",
-       "project": null
-      },
-      {
-       "lens": "competitors",
-       "project": null
-      },
-      {
-       "lens": "assets",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "assumptions"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 266,
-     "ready_end": 266,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "task:ACQ-1046",
-      "task:ACQ-1045",
-      "task:ACQ-1044",
-      "task:ACQ-1043"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens assumptions",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-17T18:02Z",
+   "written_utc": "2026-12-17T18:39Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -65976,14 +65956,6 @@
    "since_utc": "2026-12-11T23:06Z",
    "log": [
     {
-     "utc": "2026-12-12T03:14Z",
-     "run": "cse_014eaiSbvYWXGN8SKn6mvDAU",
-     "class": "independent pharmacy",
-     "added": 1,
-     "ready": 105,
-     "note": "1 one-question email to an independent pharmacy that packages and delivers medications for assisted living residents (Dundee Pharmacy, Northbrook) for Wed 16 Dec, no link; the other North Shore independents were already written to, closed, moved, or print no email"
-    },
-    {
      "utc": "2026-12-12T03:18Z",
      "run": "cse_014eaiSbvYWXGN8SKn6mvDAU",
      "class": "therapy practice",
@@ -66638,6 +66610,15 @@
      "empty": true,
      "ready": 146,
      "note": "17 Dec 17:5x-18:0xZ: the 12 Dec PJ25 read of 27 language-community organisations near Evanston left 7 usable, all written (HANA, JASC, CMAA, Indo-American and others); Hanul runs its own home care and adult day (4 Dec record). Asian Human Services, HIAS Chicago, Arab American Family Services and the other new domains were NOT read this session (pool-check only, no verdict recorded): screen them again in a later session. 0 items."
+    },
+    {
+     "utc": "2026-12-17T18:39Z",
+     "run": "cse_014eaiSdfZQhEgaDe8SG9Rfe",
+     "class": "holiday follow-up",
+     "added": 0,
+     "empty": true,
+     "ready": 146,
+     "note": "17 Dec 18:5xZ: script over ops/growth.json shipped first emails (classes of idea 16, sent by 15 Dec) minus follow-ups queued, replies, email_replies, bounces, auto-replies and closed_for_good: 16 left, all already screened by the 18:00Z sixth set (ops/proposals/holiday-followups-2026-12-17.md: agen…"
     }
    ],
    "rest_max_hours": 3,
@@ -67958,6 +67939,12 @@
      "used_up_utc": "2026-12-17T18:01Z",
      "tries": 1,
      "note": "17 Dec 17:5x-18:0xZ: the 12 Dec PJ25 read of 27 language-community organisations near Evanston left 7 usable, all written (HANA, JASC, CMAA, Indo-American and others); remaining candidates (Hanul: own home care and adult day; Asian Human Service…"
+    },
+    "holiday-follow-up": {
+     "class": "holiday follow-up",
+     "used_up_utc": "2026-12-17T18:39Z",
+     "tries": 1,
+     "note": "17 Dec 18:5xZ: script over ops/growth.json shipped first emails (classes of idea 16, sent by 15 Dec) minus follow-ups queued, replies, email_replies, bounces, auto-replies and closed_for_good: 16 left, all already screened by the 18:00Z si…"
     }
    },
    "days_ahead_was": 5,
@@ -69783,5 +69770,5 @@
    ]
   }
  },
- "next_discovery": "ACQ-1269 (licensed-list title/description for Evanston memory-care queries; read the IDPH lookup with Playwright) is ready; the daily package cut is due 14:00-15:00Z and should include PRs #379, #380, #381. ACQ-1144 waits on PR #346. ACQ-1009 waits on Joseph (lettered decision on source-tagged tour-form views)."
+ "next_discovery": "PR #386 (bed-hold title/description, reader-verified) joins the next package cut (18 Dec 14:00Z); measure on a Search Console read on or after 14 Jan 2027. Next: sweep operator-next and search-console 19:26-19:33Z, monitor 20:58Z; PJ03 yield question (ACQ-848) and tag-by-source decision (ACQ-1009) wait on the supervising session and the package. Supervising session: the Airtable Control row check field reads PROCEDURE LENGTH IS 31285, VERIFIED CORE HAS 28860 (procedure revised 17 Dec)."
 }
