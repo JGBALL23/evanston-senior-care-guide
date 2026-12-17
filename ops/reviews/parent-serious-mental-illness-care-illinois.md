@@ -101,3 +101,13 @@ Fourth independent reader, commit 13ef716 on claude/guide-serious-mental-illness
 Quotations checked: 30. Claims scope-checked: 3 sentences in the changed paragraph. Scope defects: 1. Corrections required: 1.
 Reopened: after the inserted "does not say" sentence, "The notice adds that this screen ..." points at a private-pay move-in screen; HFS notice 20 Feb 2019, Conversion Screens, ties the NF LOC/DON requirement to the conversion screen only; replace "this screen" with "the conversion screen" (or move the sentence before the "does not say" sentence).
 Corrections applied: 8e682d7, 2026-12-17, cse_014eaiSdSHx3sWUe2zRDcw1N
+
+## Reader check 17 Dec 2026
+
+Fifth independent reader, commit 8e682d7 on claude/guide-serious-mental-illness-care-illinois, cloned to /tmp/reader5-parent-serious-mental-illness-care-illinois; no repository file changed, nothing committed or pushed, no one contacted. quotecheck: 30 quotations, 30 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 6 cited pages, 0 unreadable; whole output read. Fetched myself today: HFS notice prn190220a (200; Conversion Screens read in full). The commit changes one phrase ("this screen" to "the conversion screen") in build-guides.py and the built page alike; it adds no link and changes no figure or date.
+
+- "The notice adds that the conversion screen, like the preadmission screen, "requires the individual to meet the NF LOC using the DON, or successor, assessment tool to allow Medicaid payment" (nursing facility level of care, on the Determination of Need assessment)." | HFS notice 20 Feb 2019, Conversion Screens: "As with the preadmission screen, a conversion screen requires the individual to meet the NF LOC using the DON, or successor, assessment tool to allow Medicaid payment." (preceded by "The SLP should contact their BLTC regional office to schedule a conversion screen when the resident becomes Medicaid-eligible.") | same scope (the screen on conversion to Medicaid, for Medicaid payment); the sentence no longer attaches the requirement to a private-pay move-in screen. Correction of the 13ef716 check verified.
+
+Quotations checked: 30. Claims scope-checked: 1 changed sentence. Scope defects: 0. Corrections required: 0.
+Corrections verified
+Reader: agent in cse_014eaiSdSHx3sWUe2zRDcw1N

@@ -694,27 +694,6 @@
    "note": "17 Dec 2026 recheck: PR #346 still open (gh api); postponed 24 h (1st)."
   },
   {
-   "id": "ACQ-1201",
-   "task": "Build, as a review pull request against main (statute-based: 210 ILCS 9/75 and 89 Ill. Adm. Code 146 are on ilga.gov, which drafts' check-guides.js does not allow), a guide in a family's words: 'My older parent has schizophrenia or bipolar disorder and needs more care: where can they live in Illinois?' Answer from each source's own page re-read that day: the Assisted Living and Shared Housing Act's 'severe mental illness' exclusion (75(c)) and its dementia carve-out; the Supportive Living Program's rule that no one is excluded based solely on a mental-illness diagnosis when screeners find them eligible (HFS SLP page / 89 IAC 146), with the DHS-DMH PASRR referral for people leaving a nursing facility; Specialized Mental Health Rehabilitation Facilities (210 ILCS 49, IDPH, 77 IAC 380) and who they serve; PASRR Level II for nursing homes (link the live preadmission-screening guide); who to call first (the parent's psychiatric provider, the local mental-health authority, NAMI's family programs). Link who-qualifies-for-assisted-living-illinois and what-illinois-assisted-living-must-provide; no community is ranked or named.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:parent-serious-mental-illness-where-to-live-illinois",
-   "evidence": "Fallback avenue needs, 16 Dec 2026 (sub-agent web read): public family questions on AgingCare ('how do you care for an elderly person with mental illness', a family reporting that assisted livings 'do not take people with a primary diagnosis of mental illness'), Caring.com ('How do you move a schizophrenic into assisted living') and the AARP caregiving community ('Mental Illness v Dementia Elderly'). Results for 'assisted living for someone with schizophrenia Illinois' (chicago.gov, caring.com, aplaceformom.com, seniorly.com, recovery.com) give no Illinois answer. Live guides who-qualifies-for-assisted-living-illinois and what-illinois-assisted-living-must-provide name the 75(c) exclusion but not where such a parent can go; no guide on main or drafts covers SLP's non-exclusion rule or SMHRFs; DEMAND.md Open is full (3).",
-   "expected_tour_acquisition_value": "Families told 'assisted living will not take her' get the Illinois options that can (SLP, SMHRF, nursing home with PASRR) and reach the guide's care-level tools; a decision-stage question no Illinois result answers.",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 3,
-   "priority": 3,
-   "not_before_utc": "2026-12-17T12:00Z",
-   "status": "ready",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the guide built by build-guides.py, every legal sentence quoted from its fetched official page, the five checks and the quotation checker passing, and an independent reader's packet verdict recorded; or a verdict that the sources do not hold up",
-   "score": 2.0,
-   "found_utc": "2026-12-16T19:50Z",
-   "note": "17 Dec 2026 recheck: new Chicago day, the daily allowance it waited for has room; ready."
-  },
-  {
    "id": "ACQ-1206",
    "task": "DEMAND.md topic on drafts: 'My parent refuses help at home: what can we do, and when does it become a move or an Adult Protective Services question (Illinois)?' (why older adults refuse help, how to offer it without a power struggle, trial periods and small first services, dementia and lack of insight, the person's right to refuse and where Illinois self-neglect reporting fits). Links to the live talk-to-parent-about-assisted-living, illinois-parent-refuses-to-move-guardianship, illinois-elder-abuse-reporting and home-care-or-assisted-living guides instead of repeating them.",
    "workstream": "demand",
@@ -858,21 +837,6 @@
    "priority": 2,
    "found_utc": "2026-12-17T12:43Z",
    "note": "17 Dec 2026 (cse_014eaiSdSHx3sWUe2zRDcw1N): queued at the end of a session; the IDPH Facility Lookup (llcs.dph.illinois.gov, a script-driven app) must be re-read with a real browser (Playwright) that day before the answer names which records show an Alzheimer's Special Care Program. Fits the 17 Dec live-page allowance (2 used: #379, #380)."
-  },
-  {
-   "id": "ACQ-1273",
-   "task": "Verify the corrections to parent-serious-mental-illness-care-illinois (commit 8e682d7 on claude/guide-serious-mental-illness-care-illinois)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:parent-serious-mental-illness-care-illinois:8e682d7",
-   "priority": 1,
-   "evidence": "commit 8e682d7 (ACQ-1201, per the reader check of 13ef716)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-17T12:53Z"
   }
  ],
  "completed": [
@@ -33396,6 +33360,56 @@
    },
    "done_utc": "2026-12-17T12:52Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1273",
+   "task": "Verify the corrections to parent-serious-mental-illness-care-illinois (commit 8e682d7 on claude/guide-serious-mental-illness-care-illinois)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-serious-mental-illness-care-illinois:8e682d7",
+   "priority": 1,
+   "evidence": "commit 8e682d7 (ACQ-1201, per the reader check of 13ef716)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T12:53Z",
+   "result": "Reader check (fresh agent) of 8e682d7: the changed sentence (the conversion screen) has the same scope as HFS notice 20 Feb 2019, Conversion Screens; 30/30 quotations found; Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/parent-serious-mental-illness-care-illinois.md"
+   },
+   "done_utc": "2026-12-17T12:54Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-1201",
+   "task": "Build, as a review pull request against main (statute-based: 210 ILCS 9/75 and 89 Ill. Adm. Code 146 are on ilga.gov, which drafts' check-guides.js does not allow), a guide in a family's words: 'My older parent has schizophrenia or bipolar disorder and needs more care: where can they live in Illinois?' Answer from each source's own page re-read that day: the Assisted Living and Shared Housing Act's 'severe mental illness' exclusion (75(c)) and its dementia carve-out; the Supportive Living Program's rule that no one is excluded based solely on a mental-illness diagnosis when screeners find them eligible (HFS SLP page / 89 IAC 146), with the DHS-DMH PASRR referral for people leaving a nursing facility; Specialized Mental Health Rehabilitation Facilities (210 ILCS 49, IDPH, 77 IAC 380) and who they serve; PASRR Level II for nursing homes (link the live preadmission-screening guide); who to call first (the parent's psychiatric provider, the local mental-health authority, NAMI's family programs). Link who-qualifies-for-assisted-living-illinois and what-illinois-assisted-living-must-provide; no community is ranked or named.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:parent-serious-mental-illness-where-to-live-illinois",
+   "evidence": "Fallback avenue needs, 16 Dec 2026 (sub-agent web read): public family questions on AgingCare ('how do you care for an elderly person with mental illness', a family reporting that assisted livings 'do not take people with a primary diagnosis of mental illness'), Caring.com ('How do you move a schizophrenic into assisted living') and the AARP caregiving community ('Mental Illness v Dementia Elderly'). Results for 'assisted living for someone with schizophrenia Illinois' (chicago.gov, caring.com, aplaceformom.com, seniorly.com, recovery.com) give no Illinois answer. Live guides who-qualifies-for-assisted-living-illinois and what-illinois-assisted-living-must-provide name the 75(c) exclusion but not where such a parent can go; no guide on main or drafts covers SLP's non-exclusion rule or SMHRFs; DEMAND.md Open is full (3).",
+   "expected_tour_acquisition_value": "Families told 'assisted living will not take her' get the Illinois options that can (SLP, SMHRF, nursing home with PASRR) and reach the guide's care-level tools; a decision-stage question no Illinois result answers.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 3,
+   "not_before_utc": "2026-12-17T12:00Z",
+   "status": "done",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the guide built by build-guides.py, every legal sentence quoted from its fetched official page, the five checks and the quotation checker passing, and an independent reader's packet verdict recorded; or a verdict that the sources do not hold up",
+   "score": 2.0,
+   "found_utc": "2026-12-16T19:50Z",
+   "note": "17 Dec 2026 recheck: new Chicago day, the daily allowance it waited for has room; ready.",
+   "result": "Review PR #381 against main (claude/guide-serious-mental-illness-care-illinois, final 8e682d7): new guide parent-serious-mental-illness-care-illinois answering where an older parent with schizophrenia or bipolar disorder can live in Illinois: 210 ILCS 9/75(c)(6), (d), (f); SLP non-exclusion, screening, appeals, conversion (HFS SLP page, HFS notice 20 Feb 2019); PASRR for Medicaid-certified nursing homes (HFS notice 4 Apr 2017); SMHRFs (IDoA facility-types list). Suites 837/837, 9055/9055, citations 5 dead (same as main), quotecheck 30/30. Independent review: publish-ready after corrections; corrections and additions applied, then three re-checks each reopened one sentence until Corrections verified on 8e682d7.",
+   "lesson": "Inserting a sentence can change what a following 'this' refers to: re-read the next sentence after every inserted one.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "#381"
+   },
+   "done_utc": "2026-12-17T12:54Z"
   }
  ],
  "blocked": [],
@@ -33406,7 +33420,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside 6-22 Chicago window); resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1272 done 2026-12-17T12:52Z: Reader check (fresh agent) of 13ef716: the private-pay fix holds; reopened: the next sentence this screen now pointed at a private-pay move-in screen, while th…",
+ "last_verified_action": "ACQ-1201 done 2026-12-17T12:54Z: Review PR #381 against main (claude/guide-serious-mental-illness-care-illinois, final 8e682d7): new guide parent-serious-mental-illness-care-illinois answering…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -34445,16 +34459,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdSHx3sWUe2zRDcw1N",
-   "utc": "2026-12-17T12:53Z",
+   "utc": "2026-12-17T12:54Z",
    "since_utc": "2026-12-17T12:11Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 2173,
+    "tasks": 2270,
     "planning": 274,
     "projects": 62
    },
-   "mark_utc": "2026-12-17T12:52:49Z",
-   "productive_min": 22,
+   "mark_utc": "2026-12-17T12:54:26Z",
+   "productive_min": 23,
    "deliverables": [
     "verdict:illinois-medicaid-look-back-period",
     "verification:ops/reviews/live/illinois-care-facility-complaint.md",
@@ -34465,12 +34479,10 @@
     "review_packet:ops/reviews/parent-serious-mental-illness-care-illinois.md",
     "verification:ops/reviews/parent-serious-mental-illness-care-illinois.md",
     "verification:ops/reviews/parent-serious-mental-illness-care-illinois.md",
-    "verification:ops/reviews/parent-serious-mental-illness-care-illinois.md"
-   ],
-   "current": {
-    "what": "ACQ-1273",
-    "since_utc": "2026-12-17T12:53Z"
-   }
+    "verification:ops/reviews/parent-serious-mental-illness-care-illinois.md",
+    "verification:ops/reviews/parent-serious-mental-illness-care-illinois.md",
+    "guide:#381"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -43092,9 +43104,10 @@
      370,
      375,
      376,
-     377
+     377,
+     381
     ],
-    "owner_open": 19,
+    "owner_open": 20,
     "cooldown_until_utc": "2026-12-17T14:42Z",
     "last_planned_utc": "2026-12-17T02:42Z",
     "last_plan_result": "17 Dec 02:5xZ: evidence read: Make's Search Console read of 16 Dec (already worked by the search-demand lens 16 Dec 19:33Z, no new read since), the queue (build tasks ACQ-1144 and ACQ-1201 already queued for 17 Dec 12:00Z) and open PRs against main (#358-#361, #370, #376, #377 are new guides built …",
