@@ -668,13 +668,13 @@
    "confidence": 3,
    "effort": 3,
    "priority": 3,
-   "not_before_utc": "2026-12-18T12:00Z",
-   "status": "waiting_on_data",
+   "not_before_utc": null,
+   "status": "ready",
    "executor": "worker (research and preparation only)",
    "done_when": "the page is built on drafts with every service line from its own page, check-guides and citations pass, an independent reader has verified it, and the Skokie pattern is followed",
    "score": 3.0,
    "found_utc": "2026-12-16T12:17Z",
-   "note": "17 Dec 2026 recheck: PR #346 still open (gh api); postponed 24 h (1st)."
+   "note": "17 Dec 2026 19:1xZ: its condition holds: PR #346 (Skokie who-to-call) merged 17 Dec 15:30Z (gh api). Made ready by cse_014eaiSdevy2YC743MpYgVNr. Today's new-guide count before it: 2 (PR #381; drafts eaf412e)."
   },
   {
    "id": "ACQ-1207",
@@ -759,6 +759,21 @@
    "found_utc": "2026-12-17T00:57Z",
    "not_before_utc": "2026-12-18T14:00Z",
    "note": "17 Dec 2026: topic qualifies, but DEMAND.md ## Open already lists three topics (read on drafts 17 Dec), so no entry is written now; reopens after the daily drafts routine of 18 Dec may have moved one to Done."
+  },
+  {
+   "id": "ACQ-1301",
+   "task": "Review morton-grove-who-to-call under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:morton-grove-who-to-call",
+   "priority": 1,
+   "evidence": "build commit 7f6f167 on branch claude/morton-grove-who-to-call (ACQ-1144, 17 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/morton-grove-who-to-call.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-17T19:16Z"
   }
  ],
  "completed": [
@@ -35131,17 +35146,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdevy2YC743MpYgVNr",
-   "utc": "2026-12-17T19:06Z",
+   "utc": "2026-12-17T19:19Z",
    "since_utc": "2026-12-17T19:03Z",
    "stock_ready_start": 146,
    "productive_min": 1,
    "time_s": {
-    "planning": 39
+    "planning": 39,
+    "tasks": 228
    },
-   "mark_utc": "2026-12-17T19:03:39Z",
+   "mark_utc": "2026-12-17T19:07:27Z",
    "current": {
-    "what": "discover:experiments",
-    "since_utc": "2026-12-17T19:05Z"
+    "what": "ACQ-1301",
+    "since_utc": "2026-12-17T19:16Z"
    }
   },
   "monitor": {
