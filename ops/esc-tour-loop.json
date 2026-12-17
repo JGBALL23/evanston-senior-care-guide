@@ -35090,18 +35090,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc3kqcpzyJZTPZQe2u",
-   "utc": "2026-12-17T15:06Z",
+   "utc": "2026-12-17T15:07Z",
    "since_utc": "2026-12-17T15:03Z",
    "stock_ready_start": 187,
-   "productive_min": 2,
+   "productive_min": 5,
    "deliverables": [
     "data:ops/cloud.json scoreboard.search_console_pages read 2026-12-16"
    ],
    "time_s": {
     "tasks": 79,
-    "planning": 153
+    "planning": 153,
+    "discovery: nothing found": 42
    },
-   "mark_utc": "2026-12-17T15:06:52Z"
+   "mark_utc": "2026-12-17T15:07:34Z"
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -44618,6 +44619,36 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-17T15:07Z",
+     "run": "cse_014eaiSc3kqcpzyJZTPZQe2u",
+     "key": "search-medical-power-of-attorney-illinois-query",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "17 Dec: Search Console read 16 Dec: 'medical power of attorney illinois' 16 imp pos 25.2; page illinois-advance-directive-power-of-attorney 199 imp pos 49, 0 clicks. A title/description change is the obvious fix, but ACQ-492 already waits on the 28-day window of the first change (from 28 Dec) and ACQ-456 waits on the …"
+    },
+    {
+     "utc": "2026-12-17T15:07Z",
+     "run": "cse_014eaiSc3kqcpzyJZTPZQe2u",
+     "key": "needs-dementia-parent-goes-missing-illinois",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "17 Dec: candidate 'my parent with dementia wandered off: what do Illinois police and the State do (endangered missing person advisory)'. Coverage check: dementia-evenings-getting-harder-illinois and two other guides cover wandering risk; no page on the missing-person response. Gate (1) fails: no Search Console query a…"
+    },
+    {
+     "utc": "2026-12-17T15:07Z",
+     "run": "cse_014eaiSc3kqcpzyJZTPZQe2u",
+     "key": "needs-illinois-state-veterans-homes-admission",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "17 Dec: candidate 'can my veteran parent enter an Illinois State Veterans Home and what does it cost' (official pages veterans.illinois.gov homes FAQ and Manteno page opened by sub-agent 17 Dec). Already covered: va-nursing-home-and-respite-care has section 'Illinois also runs its own State Veterans Homes' (drafts bui…"
+    },
+    {
      "utc": "2026-12-17T14:25Z",
      "run": "cse_014eaiSbEBdSLwMaLHKhbv9o",
      "key": "channels-town-senior-pages-licensed-list-1217",
@@ -46149,39 +46180,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 4 Dec 2026: web results for the House of Worship. Its programs are devotional programs, tours and talks for visitors; no older-adult, caregiver or resource-list page was found (its former home for the aged closed in 2001). Drop: no channel to families at a care decision; congregational care in general is covered …",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T18:24Z",
-     "run": "cse_014eaiSeVafkbjtx1qi9Vfx3",
-     "key": "frontier-f877",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: web results for musicinst.org adult studies. It offers adult classes, a chorale and a 50-plus New Horizons Band (Winnetka campus); no resource page or family audience. Drop: active learners, not families at a care decision, and no page that lists outside resources; reopen only if it publishes a resour…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T18:24Z",
-     "run": "cse_014eaiSeVafkbjtx1qi9Vfx3",
-     "key": "frontier-f876",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: web results for villageofgolf.us and its area-services page. Golf (about 500 residents) keeps no regular Village Hall hours and points residents to Niles Township and North Shore Senior Center for services, both already recorded. Drop: no own resource list or audience beyond those; reopen only if the …",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T18:24Z",
-     "run": "cse_014eaiSeVafkbjtx1qi9Vfx3",
-     "key": "frontier-f875",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: web results for Chandler-Newberger Center older-adult programs. Its listings are family and children's programs; the city's older-adult programs, resources and Aging Well series run at the Levy Senior Center, already a recorded contact. Drop: no separate older-adult audience; reopen only if the center…",
      "verdict": "drop"
     }
    ],
