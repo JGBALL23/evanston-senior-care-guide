@@ -16994,6 +16994,9 @@ GUIDES = [
                 "something goes wrong after a move, "
                 '<a href="/guides/illinois-care-facility-complaint/">how to report a '
                 "problem at an Illinois care facility</a>.</p>",
+                "<p>Before you visit any of them, the "
+                '<a href="/#tour">twelve questions to ask on a tour</a> cover what '
+                "the state&rsquo;s record does not.</p>",
                 "<p>Prices are not on the state&rsquo;s record and are not on this "
                 "page. For what assisted living costs in this area, see "
                 '<a href="/guides/assisted-living-cost-illinois/">what assisted '
