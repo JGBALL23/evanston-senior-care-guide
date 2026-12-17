@@ -690,11 +690,11 @@
    "executor": "worker (research and preparation only)",
    "done_when": "One entry under DEMAND.md ## Open on drafts with the question, the evidence and the official sources (noting which are statute-based and must go to main by review PR), and no overlap with a live guide.",
    "score": 6.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-16T20:15Z",
-   "not_before_utc": "2026-12-18T13:30Z",
-   "note": "16 Dec 2026: DEMAND.md ## Open on drafts already lists three topics (Skokie/Wilmette licensing 14 Dec; driving and stroke 16 Dec), so the annex rule 'keep at most three open' forbids adding this one now. Building it here instead is not clean: drafts' PRIMARY_HOSTS allow only medicare.gov, cms.gov, illinois.gov, va.gov, irs.gov, so the refusal advice (caregiver.org, alz.org) cannot be cited on drafts; a guide would rest on IDoA pages (APS self-neglect, Community Care Program, Senior HelpLine) only. Recheck after the 6 AM drafts routine of 17 Dec: if Open has room, add the line with that scope noted. | 17 Dec 13:25Z (cse_014eaiSbEBdSLwMaLHKhbv9o): postponement 1: Open on drafts (07f3938) still lists the same three topics after the 6 AM routine; recheck after the 18 Dec routine."
+   "not_before_utc": null,
+   "note": "17 Dec 2026 15:1xZ: DEMAND.md ## Open on drafts now lists two topics (driving, stroke; read on drafts 17 Dec), so the slot this task waited for is free; made ready."
   },
   {
    "id": "ACQ-1207",
@@ -35090,9 +35090,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbGJ8eULG2VvEW6fJb",
-   "utc": "2026-12-17T15:08Z",
+   "utc": "2026-12-17T15:09Z",
    "since_utc": "2026-12-17T15:08Z",
-   "stock_ready_start": 187
+   "stock_ready_start": 187,
+   "time_s": {
+    "tasks": 97,
+    "planning": 1
+   },
+   "mark_utc": "2026-12-17T15:09:38Z",
+   "current": {
+    "what": "plan:demand",
+    "since_utc": "2026-12-17T15:09Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -43824,9 +43833,9 @@
     "plan_cooldown_hours": 24,
     "open_prs": [],
     "owner_open": 0,
-    "cooldown_until_utc": "2026-12-17T15:34Z",
-    "last_planned_utc": "2026-12-16T15:34Z",
-    "last_plan_result": "16 Dec 15:3xZ: DEMAND.md ## Open on drafts holds three worker topics (the limit; read 15:2xZ); no Search Console read newer than 9 Dec; today's public-question evidence was gated into PRs #359-#361 and those three entries. Nothing can be added."
+    "cooldown_until_utc": "2026-12-18T15:09Z",
+    "last_planned_utc": "2026-12-17T15:09Z",
+    "last_plan_result": "17 Dec 15:1xZ: DEMAND.md ## Open on drafts holds 2 of 3; five gated demand topics already wait for slots (ACQ-1206 made ready for the free one; 1207, 1236, 1237, 1257 queue behind it). Adding more would only lengthen the waiting line."
    },
    {
     "id": "search",
@@ -44295,6 +44304,7 @@
    }
   ],
   "log": [
+   "2026-12-17T15:09Z demand +0: 17 Dec 15:1xZ: DEMAND.md ## Open on drafts holds 2 of 3; five gated demand topics already wait for slots (ACQ-1206 made ready for the free one; 1207, 1236, 123…",
    "2026-12-17T15:04Z distribution +0: 17 Dec: read channel_yield and distribution map items (D1 active, D13 ready for operator, D2/D8/D11/D14/D15/F284a on watch with no reopening event dated, other…",
    "2026-12-17T15:04Z search +0: 17 Dec: Search Console pages/queries read of 16 Dec (16 Nov-13 Dec). Candidates: (1) does-medicare-pay-for-senior-care 1631 imp pos 37.9, 0 clicks - title/desc…",
    "2026-12-17T14:34Z publish +0: 17 Dec 14:4xZ: the only drafts-only page went into batch #384, which is inside package #383 (third cut). No other page qualifies; nothing to add.",
@@ -44333,8 +44343,7 @@
    "2026-12-12T06:47Z conversion +0: 12 Dec: cloud.json scoreboard.daily last 20 rows: 4 assessment starts, 4 tour-form views, 0 tour requests; no step near 30 genuine visitors, so no measured con…",
    "2026-12-12T06:47Z publish +0: 12 Dec 06:5xZ: drafts@HEAD vs main build-guides.py slugs: one drafts page not on main (parent-limited-english-interpreter-illinois), already in open batch #275…",
    "2026-12-12T06:11Z publish +1: 12 Dec: publish lane: one qualifying drafts page, batch #275 opened and the package re-cut (ACQ-880).",
-   "2026-12-11T18:18Z technical +0: 11 Dec 2026, clone of main@6e57994 (live per live.json, published 11 Dec 12:31Z): python build-guides.py leaves git clean; test.js 821/821; check-guides.js 691…",
-   "2026-12-11T17:33Z publish +0: 11 Dec 2026: no drafts page outside main; PRs #266 and #267 are review PRs already queued for the 12 Dec package cut; nothing to batch."
+   "2026-12-11T18:18Z technical +0: 11 Dec 2026, clone of main@6e57994 (live per live.json, published 11 Dec 12:31Z): python build-guides.py leaves git clean; test.js 821/821; check-guides.js 691…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
