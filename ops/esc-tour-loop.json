@@ -631,27 +631,6 @@
    "found_utc": "2026-12-14T17:13Z"
   },
   {
-   "id": "ACQ-1069",
-   "task": "Look-back guide (live): compare the exempt transfers HFS lists in its own look-back material (brochure hfs3191 and the HFS guide that Public Act 103-0997 requires) with the page's section 'Transfers that do not trigger a penalty'. Add each exempt transfer HFS names and the page omits (for example a transfer to a spouse, to a blind or disabled child, or the home to a caregiver child), each with its HFS sentence. Changes in one review PR against main, then one independent reader check. If HFS's own pages do not list them, the verdict is that the page already holds and nothing is added.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:lookback-exempt-transfers",
-   "evidence": "Search Console read 9 Dec 2026: /guides/illinois-medicaid-look-back-period/ 49 impressions, position 20.8, no click. Today's results page (14 Dec 2026, lens search-demand) for 'illinois medicaid look back period' and '... 5 year look back exceptions': held by ilga.gov 305 ILCS 5/12-4.59, Public Act 103-0997 (an HFS guide on look-back exceptions from 1 July 2025), illinoislegalaid.org and findlaw. The search page's AI answer could not give a full list of exceptions. The live page (main _dist, read 14 Dec) has an exceptions section citing only brochure hfs3191, and no mention of a disabled child, a caregiver child, trusts or 103-0997.",
-   "expected_tour_acquisition_value": "a fuller answer to the exceptions question that families search before moving money for nursing or Supportive Living care; aims at positions 20.8 to 10 or better, so the search visitors who reach the guide's next step (the six questions) rise",
-   "impact": 2,
-   "confidence": 2,
-   "effort": 2,
-   "priority": 3,
-   "not_before_utc": "2026-12-17T12:00Z",
-   "executor": "worker (research and preparation only)",
-   "done_when": "a review PR adding each HFS-listed exempt transfer that the page omits, with its source sentence, and an independent reader's check of the changed sentences; or a verdict, with the HFS sentences read, that the page already holds",
-   "score": 2.0,
-   "status": "ready",
-   "found_utc": "2026-12-14T19:56Z",
-   "note": "17 Dec 2026 recheck: new Chicago day, the daily allowance it waited for has room; ready."
-  },
-  {
    "id": "ACQ-1070",
    "task": "Complaint guide: add the nursing-home incident report duty from 1 Jan 2027 (Public Act 104-0778, 210 ILCS 45/3-610.5) as one sourced sentence in the IDPH Central Complaint Registry section, as a review PR against main once PR #319 (same guide, same sources line) is merged or closed",
    "workstream": "technical",
@@ -902,6 +881,21 @@
    "found_utc": "2026-12-17T00:57Z",
    "not_before_utc": "2026-12-18T14:00Z",
    "note": "17 Dec 2026: topic qualifies, but DEMAND.md ## Open already lists three topics (read on drafts 17 Dec), so no entry is written now; reopens after the daily drafts routine of 18 Dec may have moved one to Done."
+  },
+  {
+   "id": "ACQ-1266",
+   "task": "Verify the addition to illinois-care-facility-complaint (commit 73bf8e3 on claude/complaint-incident-report-2027, P.A. 104-0778)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-care-facility-complaint:73bf8e3",
+   "priority": 1,
+   "evidence": "commit 73bf8e3 on claude/complaint-incident-report-2027 (ACQ-1070)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-17T12:21Z"
   }
  ],
  "completed": [
@@ -33191,6 +33185,46 @@
    },
    "done_utc": "2026-12-17T02:53Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1069",
+   "task": "Look-back guide (live): compare the exempt transfers HFS lists in its own look-back material (brochure hfs3191 and the HFS guide that Public Act 103-0997 requires) with the page's section 'Transfers that do not trigger a penalty'. Add each exempt transfer HFS names and the page omits (for example a transfer to a spouse, to a blind or disabled child, or the home to a caregiver child), each with its HFS sentence. Changes in one review PR against main, then one independent reader check. If HFS's own pages do not list them, the verdict is that the page already holds and nothing is added.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:lookback-exempt-transfers",
+   "evidence": "Search Console read 9 Dec 2026: /guides/illinois-medicaid-look-back-period/ 49 impressions, position 20.8, no click. Today's results page (14 Dec 2026, lens search-demand) for 'illinois medicaid look back period' and '... 5 year look back exceptions': held by ilga.gov 305 ILCS 5/12-4.59, Public Act 103-0997 (an HFS guide on look-back exceptions from 1 July 2025), illinoislegalaid.org and findlaw. The search page's AI answer could not give a full list of exceptions. The live page (main _dist, read 14 Dec) has an exceptions section citing only brochure hfs3191, and no mention of a disabled child, a caregiver child, trusts or 103-0997.",
+   "expected_tour_acquisition_value": "a fuller answer to the exceptions question that families search before moving money for nursing or Supportive Living care; aims at positions 20.8 to 10 or better, so the search visitors who reach the guide's next step (the six questions) rise",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 2,
+   "priority": 3,
+   "not_before_utc": "2026-12-17T12:00Z",
+   "executor": "worker (research and preparation only)",
+   "done_when": "a review PR adding each HFS-listed exempt transfer that the page omits, with its source sentence, and an independent reader's check of the changed sentences; or a verdict, with the HFS sentences read, that the page already holds",
+   "score": 2.0,
+   "status": "done",
+   "found_utc": "2026-12-14T19:56Z",
+   "note": "17 Dec 2026 recheck: new Chicago day, the daily allowance it waited for has room; ready.",
+   "result": "Verdict: the page holds; nothing added. Read 17 Dec 2026: HFS brochure HFS 3191 (hfs3191.html) under 'Transfer of Resources to Qualify for Medical Benefits' and 'Protecting Property for Your Community Spouse' names only the minimal consistent gift, the transfer to a spouse or for the spouse's sole benefit, getting the property back, and a hardship exception. The live page carries all four (the exceptions section plus its own hardship section). HFS's Long Term Care client page (hfs.illinois.gov/medicalclients/ltc) links no look-back guide or calculator; HFS's ABE long-term-care FAQ (ltc_faq.pdf) mentions asset transfers only in an application-status question. No HFS guide under 305 ILCS 5/12-4.59 (P.A. 103-0997) was found on hfs.illinois.gov by search today, so there is no HFS sentence for a disabled child, a caregiver child or a trust. IDHS's caseworker manual WAG 07-02-20 (dhs.state.il.us) may list exempt transfers but answered 503 today; it is not an HFS page and was not used.",
+   "verdicts": [
+    {
+     "target": "illinois-medicaid-look-back-period: Transfers that do not trigger a penalty",
+     "verdict": "holds"
+    }
+   ],
+   "sources": [
+    "https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs3191.html",
+    "https://hfs.illinois.gov/medicalclients/ltc",
+    "https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/ltc_faq.pdf"
+   ],
+   "lesson": "HFS has not posted the look-back guide that 305 ILCS 5/12-4.59 requires from 1 July 2025 (not found 17 Dec 2026); a later look can recheck for it.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "illinois-medicaid-look-back-period"
+   },
+   "done_utc": "2026-12-17T12:22Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -33201,7 +33235,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside 6-22 Chicago window); resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1263 done 2026-12-17T02:53Z: HFS renamed its AABD group to 'Aid to the Aged, Blind or Persons with Disabilities' (pages re-read 17 Dec 2026). Two live guides quoted the old wording (quotec…",
+ "last_verified_action": "ACQ-1069 done 2026-12-17T12:22Z: Verdict: the page holds; nothing added. Read 17 Dec 2026: HFS brochure HFS 3191 (hfs3191.html) under 'Transfer of Resources to Qualify for Medical Benefits' an…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -34240,13 +34274,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdSHx3sWUe2zRDcw1N",
-   "utc": "2026-12-17T12:12Z",
+   "utc": "2026-12-17T12:22Z",
    "since_utc": "2026-12-17T12:11Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 76
+    "tasks": 711
    },
-   "mark_utc": "2026-12-17T12:12:16Z"
+   "mark_utc": "2026-12-17T12:22:51Z",
+   "productive_min": 2,
+   "deliverables": [
+    "verdict:illinois-medicaid-look-back-period"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -42951,9 +42989,10 @@
      347,
      356,
      367,
-     369
+     369,
+     379
     ],
-    "owner_open": 6,
+    "owner_open": 7,
     "cooldown_until_utc": "2026-12-17T17:53Z",
     "last_planned_utc": "2026-12-14T17:53Z",
     "last_plan_result": "14 Dec crawl after package #321 merged (main c2e299d): 109 sitemap URLs all 200, no redirects, no noindex, canonicals match; 169 internal links all 200; 449 outbound: consumerfinance.gov and legalaidchicago.org 200 with a browser agent (403/reset only to a script agent), ilga.gov hosts unreachable …"
