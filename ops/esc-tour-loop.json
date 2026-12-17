@@ -32957,10 +32957,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-17T00:18Z",
+  "utc": "2026-12-17T00:53Z",
   "event": "Make controller: completion of cse_014eaiSe6uezrPrKCA8uK2bv",
-  "picked": "ACQ-1237 waiting_on_data, ACQ-1238 done, ACQ-1239 done (reopened), ACQ-1240 done (verified)",
-  "why": "Worked: review PR #375 (Spanish HFS brochures in the live language guide, reader-reopened then verified); 5 fallback avenues, +2 tasks; stopped: no-worthwhile-work; resume: SC3 01:43Z and sweeps from 02:00Z"
+  "picked": "ACQ-1241 done, ACQ-1242 done, ACQ-1243 done, ACQ-1244 done (reopened), ACQ-1245 done, ACQ-1246 done, ACQ-1247 done, ACQ-1248 done, ACQ-1249 done, ACQ-1250 done, ACQ-1251 done, ACQ-1252 done, ACQ-1253 done, ACQ-1254 done, ACQ-1255 done, ACQ-1256 done",
+  "why": "Worked: two new decision-stage guides built as review PRs #376 (heart failure) and #377 (wheelchair), each independently reviewed, corrected and verified; stopped: context-full; resume: next session continues backlog discovery"
  },
  "last_verified_action": "ACQ-1256 done 2026-12-17T00:52Z: Third independent reader checked the one sentence commit ec43811 added ('If this happens, Medicare will pay you later...'): quotecheck 19/19 FOUND, 6 pages rea…",
  "last_stop": {
@@ -33999,40 +33999,123 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScXLHQECSs7PFWYwZi",
-   "utc": "2026-12-17T00:52Z",
-   "since_utc": "2026-12-17T00:19Z",
-   "stock_ready_start": 187,
-   "productive_min": 42,
-   "time_s": {
-    "discovery: nothing found": 179,
-    "discovery": 80,
-    "tasks": 1772
-   },
-   "mark_utc": "2026-12-17T00:52:51Z",
-   "deliverables": [
-    "guide:PR #376",
-    "review_packet:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
-    "correction:d361245",
-    "verification:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
-    "correction:165ab3a",
-    "verification:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
-    "correction:645f9e7",
-    "verification:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
-    "correction:5263443",
-    "verification:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
-    "guide:PR #377",
-    "review_packet:ops/reviews/wheelchair-assisted-living-illinois.md",
-    "correction:be8b74f",
-    "verification:ops/reviews/wheelchair-assisted-living-illinois.md",
-    "correction:ec43811",
-    "verification:ops/reviews/wheelchair-assisted-living-illinois.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScXLHQECSs7PFWYwZi",
+    "start_utc": "2026-12-17T00:19Z",
+    "end_utc": "2026-12-17T00:53Z",
+    "launch": "completion of cse_014eaiSe6uezrPrKCA8uK2bv",
+    "time_by_kind": {
+     "discovery: nothing found": 3,
+     "discovery": 1,
+     "tasks": 30,
+     "close": 0
+    },
+    "helper": {
+     "calls": 99,
+     "chars": 112344,
+     "status_calls": 4,
+     "status_chars": 58072,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 32734
+    },
+    "outcome": "Worked: two new decision-stage guides built as review PRs #376 (heart failure) and #377 (wheelchair), each independently reviewed, corrected and verified; stopped: context-full; resume: next session continues backlog discovery",
+    "done": 16,
+    "changed": 18,
+    "tasks": "ACQ-1241 done, ACQ-1242 done, ACQ-1243 done, ACQ-1244 done (reopened), ACQ-1245 done, ACQ-1246 done, ACQ-1247 done, ACQ-1248 done, ACQ-1249 done, ACQ-1250 done, ACQ-1251 done, ACQ-1252 done, ACQ-1253 done, ACQ-1254 done, ACQ-1255 done, ACQ-1256 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-17T01:43Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 7.4,
+    "budget_used_hours_7d": 28.0,
+    "productive_min": 42,
+    "deliverables": [
+     "guide:PR #376",
+     "review_packet:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
+     "correction:d361245",
+     "verification:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
+     "correction:165ab3a",
+     "verification:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
+     "correction:645f9e7",
+     "verification:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
+     "correction:5263443",
+     "verification:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
+     "guide:PR #377",
+     "review_packet:ops/reviews/wheelchair-assisted-living-illinois.md",
+     "correction:be8b74f",
+     "verification:ops/reviews/wheelchair-assisted-living-illinois.md",
+     "correction:ec43811",
+     "verification:ops/reviews/wheelchair-assisted-living-illinois.md"
+    ],
+    "stop_reason": "context-full",
+    "considered": "Fallback avenues: needs-medical-alert-device-coverage-illinois (0, already on live falls and CCP guides), search-heart-failure-assisted-living-illinois (+1, built PR #376), channels-skokie-immigrant-community-senior-orgs (0, no sharing route; Interagency Network costs money), search-wheelchair-assisted-living-illinois (+1, built PR #377). Frontier not due; package not due (14:00Z); monitor not due (last 21:01Z); sweeps and planning cooling (next 01:43Z SC3, 02:00Z draft-review/publish-ready). ACQ-1009 waiting on Joseph. Filled by: two guide builds with nine reader rounds (review, corrections, five verification checks) and their source reads.",
+    "resume_when": "Now: backlog discovery is still due (fallback.due true); next scheduled items SC3 at 01:43Z and sweep angles at 02:00Z; package cut 14:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 25,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 4,
+     "avenue_classes": [
+      "channels",
+      "needs",
+      "search"
+     ],
+     "tasks_added": 2,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 187,
+     "ready_end": 187,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSe6uezrPrKCA8uK2bv",
     "start_utc": "2026-12-17T00:04Z",
@@ -42349,88 +42432,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeZ7F4bRBUEq8jcEtA",
-    "start_utc": "2026-12-14T00:21Z",
-    "end_utc": "2026-12-14T00:31Z",
-    "launch": "completion of cse_014eaiSbyLRym2fvkhSnEMaq",
-    "time_by_kind": {
-     "close": 11
-    },
-    "helper": {
-     "calls": 12,
-     "chars": 40201,
-     "status_calls": 1,
-     "status_chars": 29287,
-     "refused": 3
-    },
-    "outcome": "Worked: open-field look (3 outside reads, live-link check), nothing buildable; PJ13 panel and em-1207vo updated; stopped: context-full; resume: next sprint, 12:00Z package",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T03:36Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 8.9,
-    "budget_used_hours_7d": 33.5,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85 KB Airtable procedure, the full first status (about 26 KB), three research sub-agent reports and state-file reads. Lab open-field, not recorded (under 10 min by the helper clock): (A) first-contact barriers, ASHA/ProMatura 2026 report re-read here ('Sharing contact information is the biggest barrier'): the site already says no name/no email beside every ask; (B) free first-visit channels: Patch bars commercial events and lists only events; the other routes are already in the records; Endeavor Emerald Circle is not local (drop); (C) Evanston resource pages: the City Senior Services page links the parked evanstoncarenetwork.org; the City has used its one follow-up, so the no…",
-    "resume_when": "next session: lab sprint (better question proposed: which outside page that Evanston families already use could carry one line, and who keeps it); 03:36Z draft-review sweep; 12:00Z package and PJ29/PJ30",
-    "sweep_due_left": [],
-    "sessions_24h": 56,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "open-field"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 266,
-     "ready_end": 266,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "project discovery: lens open-field",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-17T00:18Z",
+   "written_utc": "2026-12-17T00:53Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -42534,7 +42539,7 @@
    "merged_main": "6a9b255a",
    "supervisor_note": "2026-12-16T15:30Z: #357 MERGED by the supervising session as you cut it (main 6a9b255a). Everything passed: the suites, the pay plan, the gate 381 of 381, and 207 of 207 quotations by my own fetch; I read Public Act 104-0674 in full text and found every VA rate on VA.gov. Nothing to correct. Two notes for later, neither a task: (1) the sentence 'the center told this guide on 15 December 2026 that the guide's line about it was not accurate' is right for now and goes when the center's own wording arrives; (2) the package text named what it left out and why, which made the review quick."
   },
-  "next_discovery": "Next: scout SC3 at 01:43Z, sweep angles draft-review and publish-ready at 02:00Z, build/publish planning after 03:09Z; ACQ-1237 (renter lease topic) rechecks 18 Dec 01:00Z. PR #375 (Spanish HFS brochures, reader-verified) joins the next package. Waiting on Joseph: ACQ-1009.",
+  "next_discovery": "Next due: SC3 at 01:43Z, sweep angles draft-review and publish-ready at 02:00Z, planner cooldown ends 03:09Z; backlog discovery still due (needs, search, channels explored this session). PRs #376 (heart failure) and #377 (wheelchair) are review-complete and wait for the 14:00Z package cut; ACQ-1009 waits on Joseph (tour-form source tags).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
