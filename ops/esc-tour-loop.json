@@ -32468,10 +32468,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-16T23:59Z",
-  "event": "Make controller: completion of cse_014eaiSe3PpPFXfAw445H188",
-  "picked": "ACQ-1217 done (PR #371); ACQ-1223 done (PR #373); ACQ-1224 done (PR #372); ACQ-1232 done (PR #374); reader tasks ACQ-1220, 1221, 1222, 1225 to 1231, 1233 to 1235 done",
-  "why": "Worked: 4 review PRs (#371 AL contract signing, #372 and #374 SLP dementia units from 44, #373 home-care dementia training), each reader-verified; stopped: context-full; resume: next session continues the backlog look"
+  "utc": "2026-12-17T00:03Z",
+  "event": "Make controller: completion of cse_014eaiSbwiTLukVBwsRgmG5H",
+  "picked": "ACQ-1236 waiting_on_data",
+  "why": "Worked: 3 fallback avenues, 1 new DEMAND topic queued (waits for Open room); stopped: no-worthwhile-work; resume: SC3 at 01:43Z and sweeps at 02:00Z"
  },
  "last_verified_action": "ACQ-1232 done 2026-12-16T23:59Z: Review PR #374 against main (claude/slp-guide-dcu-44-64, head 4947e8c): SLP guide dementia section gains a paragraph quoting 305 ILCS 5/5-5.01a(g-5) and HFS no…",
  "last_stop": {
@@ -33510,22 +33510,116 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbdu91kUjAbKL7rLxG",
-   "utc": "2026-12-17T00:03Z",
-   "since_utc": "2026-12-17T00:00Z",
-   "stock_ready_start": 187,
-   "productive_min": 4,
-   "time_s": {
-    "discovery: nothing found": 178,
-    "discovery": 48,
-    "tasks": 0
-   },
-   "mark_utc": "2026-12-17T00:03:46Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbdu91kUjAbKL7rLxG",
+    "start_utc": "2026-12-17T00:00Z",
+    "end_utc": "2026-12-17T00:03Z",
+    "launch": "completion of cse_014eaiSbwiTLukVBwsRgmG5H",
+    "time_by_kind": {
+     "discovery: nothing found": 3,
+     "discovery": 1,
+     "tasks": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 18,
+     "chars": 56631,
+     "status_calls": 2,
+     "status_chars": 38365,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "keep"
+     ],
+     "annex_chars": 12572
+    },
+    "outcome": "Worked: 3 fallback avenues, 1 new DEMAND topic queued (waits for Open room); stopped: no-worthwhile-work; resume: SC3 at 01:43Z and sweeps at 02:00Z",
+    "done": 0,
+    "changed": 2,
+    "tasks": "ACQ-1236 waiting_on_data",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-17T01:43Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 6.6,
+    "budget_used_hours_7d": 27.4,
+    "productive_min": 4,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "event wait ACQ-1009: no owner answer; no ready tasks, plan not due (cooldown to 03:09Z), sweep none due (draft-review, publish-ready at 02:00Z), frontier not due, package not due (14:00Z). Fallback: channels congregational health ministries (drop), needs parent home alone in winter (+1, ACQ-1236), search senior-living Evanston questions (0, only gap duplicated an explored key).",
+    "resume_when": "2026-12-17T01:43Z SC3 due; sweeps draft-review and publish-ready at 02:00Z; DEMAND Open room after the 12:00Z drafts run",
+    "sweep_due_left": [],
+    "sessions_24h": 23,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "channels",
+      "needs",
+      "search"
+     ],
+     "tasks_added": 1,
+     "concluded": {
+      "utc": "2026-12-17T00:03Z",
+      "run": "cse_014eaiSbdu91kUjAbKL7rLxG",
+      "explorations": 3,
+      "avenue_classes": [
+       "channels",
+       "needs",
+       "search"
+      ],
+      "tasks_added": 1,
+      "skipped": null,
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 187,
+     "ready_end": 187,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbwiTLukVBwsRgmG5H",
     "start_utc": "2026-12-16T23:22Z",
@@ -41788,88 +41882,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeNkeZPs4txJCsVtQV",
-    "start_utc": "2026-12-13T23:22Z",
-    "end_utc": "2026-12-13T23:27Z",
-    "launch": "completion of cse_014eaiSeasutg2h5Qfsh51W1",
-    "time_by_kind": {
-     "close": 6
-    },
-    "helper": {
-     "calls": 12,
-     "chars": 107382,
-     "status_calls": 6,
-     "status_chars": 103848,
-     "refused": 2
-    },
-    "outcome": "Worked: open-field look (5 transfer candidates, none buildable inside limits: 2 change the tour form, 3 already covered); Gmail 0 tour requests; stopped: context-full; resume: next session takes the 00:02Z monitor and the next lens",
-    "done": 0,
-    "changed": 0,
-    "tasks": "-",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-12-14T00:02Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 8.6,
-    "budget_used_hours_7d": 33.9,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85k-character procedure, status output, two Netlify top-URL pages and the outside-research report. Checked: ready none; stock not due (266 ready); projects none due (PJ29/PJ30/ACQ-1008/1011/1012 scheduled 14 Dec 12:00Z); frontier not due; package done today; lens open-field: sub-agent outside look 13 Dec (ASHA 2026 report, Further 8 Dec 2025, venue blogs, Northwestern HR page, Fox 32 HB1226, CDC falls) gave form-field changes (forbidden), employer desks (D9 tried), driving review (guide live), PT clinics (no evidence); repo checks: AWV already on holiday guide, 2027 Medicare figures already live, HFS/VA 2027 figures queued (ACQ-201, ACQ-076). The helper refused the empty-spri…",
-    "resume_when": "2026-12-14T00:02Z monitor due, then the next lab sprint; window open to 04:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 55,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "open-field"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 266,
-     "ready_end": 266,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "project discovery: lens open-field",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-16T23:59Z",
+   "written_utc": "2026-12-17T00:03Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -44581,15 +44597,15 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after a conclusion that added nothing the look rests 3 hours, then 6 (since 16 Dec 2026; the annex still prints 12 and 96).",
    "last_conclusion": {
-    "utc": "2026-12-16T23:21Z",
-    "run": "cse_014eaiSe3PpPFXfAw445H188",
+    "utc": "2026-12-17T00:03Z",
+    "run": "cse_014eaiSbdu91kUjAbKL7rLxG",
     "explorations": 3,
     "avenue_classes": [
+     "channels",
      "needs",
-     "quality",
      "search"
     ],
-    "tasks_added": 2,
+    "tasks_added": 1,
     "skipped": null,
     "rest_hours": 0
    },
