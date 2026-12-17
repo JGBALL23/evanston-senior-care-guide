@@ -778,6 +778,21 @@
    "score": 8.0,
    "status": "ready",
    "found_utc": "2026-12-17T21:46Z"
+  },
+  {
+   "id": "ACQ-1306",
+   "task": "Verify the corrections to illinois-fide-snp-explained (commit 96ed366 on claude/fide-snp-2027-mdsp): each changed sentence re-read against its source by an independent reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-fide-snp-explained:96ed366",
+   "priority": 1,
+   "evidence": "branch claude/fide-snp-2027-mdsp commit 96ed366 (ACQ-1304)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-17T21:54Z"
   }
  ],
  "completed": [
@@ -34170,6 +34185,36 @@
     "ref": "PR #387"
    },
    "done_utc": "2026-12-17T19:23Z"
+  },
+  {
+   "id": "ACQ-1305",
+   "task": "Verify the corrections to illinois-fide-snp-explained (commit f56f5a1 on claude/fide-snp-2027-mdsp): each changed sentence re-read against its source by an independent reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-fide-snp-explained:f56f5a1",
+   "priority": 1,
+   "evidence": "branch claude/fide-snp-2027-mdsp commit f56f5a1 (ACQ-1304)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T21:51Z",
+   "result": "Independent reader (agent in cse_014eaiSccnCrW2ZjCUDnndFF) checked f56f5a1: quotecheck 22/22; four new sentences same scope; one SCOPE DEFECT reopened: the last sentence limited the CountyCare/Blue Cross Blue Shield MDSP exit to former BCBS MMAI members and omitted the source's deadline (must choose a new plan by 31 Dec 2026 for 1 Jan 2027); the enrollment-site source linked its home page. Re-read the news item and MDSP page myself (enrollhfs.illinois.gov/en/news and /en/healthchoice-illinois-ltss, 17 Dec 2026), applied all findings plus the TTY addition in 96ed366; second check queued as its own verify task.",
+   "verdicts": [
+    "reopened"
+   ],
+   "sources": [
+    "https://enrollhfs.illinois.gov/en/news",
+    "https://enrollhfs.illinois.gov/en/healthchoice-illinois-ltss",
+    "https://hfs.illinois.gov/content/dam/soi/en/web/hfs/medicalproviders/cc/documents/managedcaremap.pdf"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-fide-snp-explained.md"
+   },
+   "done_utc": "2026-12-17T21:54Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -34180,7 +34225,7 @@
   "picked": "none ready",
   "why": "Worked: site checks on main clean (citation FAILs false; Legal Aid Chicago 502 outage), no new query need or reply; stock 7 short left; stopped: no-worthwhile-work; resume: angle 23:49Z, ACQ-1237 01:00Z"
  },
- "last_verified_action": "ACQ-1144 done 2026-12-17T19:23Z: Built /guides/morton-grove-who-to-call/ on the Skokie pattern as review PR #387 against main (branch claude/morton-grove-who-to-call, head 2b33b16): Village of…",
+ "last_verified_action": "ACQ-1305 done 2026-12-17T21:54Z: Independent reader (agent in cse_014eaiSccnCrW2ZjCUDnndFF) checked f56f5a1: quotecheck 22/22; four new sentences same scope; one SCOPE DEFECT reopened: the las…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35237,17 +35282,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSccnCrW2ZjCUDnndFF",
-   "utc": "2026-12-17T21:46Z",
+   "utc": "2026-12-17T21:54Z",
    "since_utc": "2026-12-17T21:41Z",
    "stock_ready_start": 146,
-   "current": {
-    "what": "ACQ-1304",
-    "since_utc": "2026-12-17T21:46Z"
-   },
    "time_s": {
-    "planning": 99
+    "planning": 99,
+    "tasks": 736
    },
-   "mark_utc": "2026-12-17T21:42:39Z"
+   "mark_utc": "2026-12-17T21:54:55Z",
+   "productive_min": 4,
+   "deliverables": [
+    "verification:ops/reviews/live/illinois-fide-snp-explained.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
