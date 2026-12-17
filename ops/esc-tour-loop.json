@@ -35105,9 +35105,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc4xXHYqiFDuYH3yj3",
-   "utc": "2026-12-17T17:23Z",
+   "utc": "2026-12-17T17:25Z",
    "since_utc": "2026-12-17T17:23Z",
-   "stock_ready_start": 146
+   "stock_ready_start": 146,
+   "current": {
+    "what": "plan:technical",
+    "since_utc": "2026-12-17T17:24Z"
+   },
+   "time_s": {
+    "planning": 162
+   },
+   "mark_utc": "2026-12-17T17:25:42Z"
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -43854,9 +43862,9 @@
      379
     ],
     "owner_open": 7,
-    "cooldown_until_utc": "2026-12-17T17:53Z",
-    "last_planned_utc": "2026-12-14T17:53Z",
-    "last_plan_result": "14 Dec crawl after package #321 merged (main c2e299d): 109 sitemap URLs all 200, no redirects, no noindex, canonicals match; 169 internal links all 200; 449 outbound: consumerfinance.gov and legalaidchicago.org 200 with a browser agent (403/reset only to a script agent), ilga.gov hosts unreachable …"
+    "cooldown_until_utc": "2026-12-20T17:25Z",
+    "last_planned_utc": "2026-12-17T17:25Z",
+    "last_plan_result": "17 Dec 17:3xZ crawl of live site (main bded404, after package #385): sitemap 200 with 120 URLs, all 200, no redirects, no noindex, canonicals match; 196 internal links all 200; 513 outbound: failures only from hosts that refuse this environment (ilga.gov TLS, consumerfinance.gov 403, legalaidchicag…"
    },
    {
     "id": "conversion",
@@ -44274,6 +44282,7 @@
    }
   ],
   "log": [
+   "2026-12-17T17:25Z technical +0: 17 Dec 17:3xZ crawl of live site (main bded404, after package #385): sitemap 200 with 120 URLs, all 200, no redirects, no noindex, canonicals match; 196 intern…",
    "2026-12-17T15:09Z demand +0: 17 Dec 15:1xZ: DEMAND.md ## Open on drafts holds 2 of 3; five gated demand topics already wait for slots (ACQ-1206 made ready for the free one; 1207, 1236, 123…",
    "2026-12-17T15:04Z distribution +0: 17 Dec: read channel_yield and distribution map items (D1 active, D13 ready for operator, D2/D8/D11/D14/D15/F284a on watch with no reopening event dated, other…",
    "2026-12-17T15:04Z search +0: 17 Dec: Search Console pages/queries read of 16 Dec (16 Nov-13 Dec). Candidates: (1) does-medicare-pay-for-senior-care 1631 imp pos 37.9, 0 clicks - title/desc…",
@@ -44312,8 +44321,7 @@
    "2026-12-12T06:49Z build +0: 12 Dec: build lane evidence read in this session's asset-gaps sweep; its one survivor was added there as ACQ-881 (not counted twice).",
    "2026-12-12T06:47Z conversion +0: 12 Dec: cloud.json scoreboard.daily last 20 rows: 4 assessment starts, 4 tour-form views, 0 tour requests; no step near 30 genuine visitors, so no measured con…",
    "2026-12-12T06:47Z publish +0: 12 Dec 06:5xZ: drafts@HEAD vs main build-guides.py slugs: one drafts page not on main (parent-limited-english-interpreter-illinois), already in open batch #275…",
-   "2026-12-12T06:11Z publish +1: 12 Dec: publish lane: one qualifying drafts page, batch #275 opened and the package re-cut (ACQ-880).",
-   "2026-12-11T18:18Z technical +0: 11 Dec 2026, clone of main@6e57994 (live per live.json, published 11 Dec 12:31Z): python build-guides.py leaves git clean; test.js 821/821; check-guides.js 691…"
+   "2026-12-12T06:11Z publish +1: 12 Dec: publish lane: one qualifying drafts page, batch #275 opened and the package re-cut (ACQ-880)."
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
