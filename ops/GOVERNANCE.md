@@ -83,6 +83,7 @@ None of these was the owner's. The helper (v5.0) no longer contains them, so no 
 - The retry that doubled, up to four hours, while sessions moved nothing.
 - The close that demanded sprint after sprint until a session's time was up.
 - The supervising session's own caps: ten emails a day of one kind and eight public bodies a day (16 Dec); posts only through 22 Dec and then two a week (17 Dec); no second lift of a page inside 28 days, at most three proposals for a new class and a class closed after eight sends (November).
+- Found in the plan itself (strategy/programs) on the evening of 17 December and removed then: "one local asset a week"; "at most three proposals per class before a response is seen"; "No new plain-request class"; "none on an element changed in the last 28 days"; "a change to a step only after 30 genuine visitors reached it" (the owner's rule of 16 Dec on the tour form stands in its place); and the principle that made a page element wait for a measurement. The earlier texts are kept beside the new ones in the loop file.
 
 ## How it stays this way
 
