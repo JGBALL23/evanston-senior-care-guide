@@ -35090,22 +35090,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc3kqcpzyJZTPZQe2u",
-   "utc": "2026-12-17T15:04Z",
+   "utc": "2026-12-17T15:06Z",
    "since_utc": "2026-12-17T15:03Z",
    "stock_ready_start": 187,
-   "productive_min": 0,
+   "productive_min": 2,
    "deliverables": [
     "data:ops/cloud.json scoreboard.search_console_pages read 2026-12-16"
    ],
    "time_s": {
     "tasks": 79,
-    "planning": 38
+    "planning": 153
    },
-   "mark_utc": "2026-12-17T15:04:57Z",
-   "current": {
-    "what": "plan:distribution",
-    "since_utc": "2026-12-17T15:04Z"
-   }
+   "mark_utc": "2026-12-17T15:06:52Z"
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -44405,9 +44401,9 @@
     "evidence": "The demand lane's evidence: public Q&A sites, forums, community boards and news comment sections (type, venue kind and date only); Search Console queries when available.",
     "output": "Topics committed to DEMAND.md's Open list on drafts, at most three open at once (step 7). Deliverable type demand_topic.",
     "why": "Each topic becomes a guide draft at 6 AM the next morning.",
-    "last_checked_utc": "2026-12-16T15:16Z",
-    "next_check_utc": "2026-12-17T15:16Z",
-    "last_result": "16 Dec 15:2xZ: DEMAND.md ## Open on drafts already holds three worker topics (neighbouring-town license list 14 Dec; transportation after driving 16 Dec; after a stroke 16 Dec), the limit, so no topic may be added; today's autocomplete and forum reads (needs avenues 12:49Z-14:45Z) were already gate…",
+    "last_checked_utc": "2026-12-17T15:06Z",
+    "next_check_utc": "2026-12-18T15:06Z",
+    "last_result": "17 Dec: DEMAND.md Open has 2 worker topics (room for 1). Read Search Console queries of 16 Dec (40 rows): all map to existing guides or pending PRs (Medicare/AL family, ombudsman, responsible party #371, FIDE-SNP, POA, meals, Evanston memory care #378). Sub-agent web pass: (1) family reporting of a…",
     "last_added": 0,
     "topic_rule": "In force from 7 Dec 2026 (ACQ-703, Search Console week 28 Nov-4 Dec against 21-27 Nov: Illinois-named guides +36%, VA guides +63%, national Medicare-topic guides -62%): take new guide topics where the answer is Illinois's, the VA's or Evanston's to give (a State program, form, right, deadline or office); national Medicare-only questions wait. Ends when the 9 Dec or 16 Dec Make read shows the Medicare-topic family recovering (impressions a week back above the Illinois-named family's) or the Illinois and VA families no longer rising; the next search-console sweep records which."
    },
@@ -44548,6 +44544,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-17T15:06Z demand-questions +0: 17 Dec: DEMAND.md Open has 2 worker topics (room for 1). Read Search Console queries of 16 Dec (40 rows): all map to existing guides or pending PRs (Medicare/A…",
    "2026-12-17T14:34Z live-accuracy +0: 17 Dec 14:3xZ: main is unchanged (4643afd) since this angle's quotecheck --all earlier today, whose findings are queued (ACQ-1263). This session also checked t…",
    "2026-12-17T14:34Z asset-gaps +0: 17 Dec 14:3xZ: no new evidence since this angle's run earlier today. The latest Search Console read is still Make's of 16 Dec. Today's new-guide count (4) is a…",
    "2026-12-17T13:26Z search-presence +0: 17 Dec, sub-agent with the research web-search index (not Google), 4 searches: memory care evanston il, dementia care evanston il, licensed assisted living eva…",
@@ -44606,8 +44603,7 @@
    "2026-12-13T12:03Z demand-questions +0: 13 Dec 2026: DEMAND.md on drafts (read today) already lists three Open topics (memory care when evenings get harder; cameras in an assisted living room; parent…",
    "2026-12-13T06:57Z search-console +0: 13 Dec: newest Search Console read is still Make's of 9 Dec (period to 6 Dec), already used; no gsc payload this session (payload is a completion label). Nothi…",
    "2026-12-13T04:13Z live-accuracy +0: 13 Dec: quotecheck --all over the 90 live guides in a main clone: 76 guides all quotations FOUND, 0 NEAR MATCH anywhere. 14 guides show NOT FOUND, each traced:…",
-   "2026-12-13T04:07Z operator-next +0: 13 Dec: NEXT.md section 2 checked against growth.json: Mon 14 Dec holds 52 ready items dated on or before it, all inside the listed tag ranges (one domain per …",
-   "2026-12-13T04:07Z asset-gaps +0: 13 Dec: Search Console queries (Make read 9 Dec, top 40) each map to a live guide; drafts-only pages are both in publish batch #279; DEMAND.md Open holds nothi…"
+   "2026-12-13T04:07Z operator-next +0: 13 Dec: NEXT.md section 2 checked against growth.json: Mon 14 Dec holds 52 ready items dated on or before it, all inside the listed tag ranges (one domain per …"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
