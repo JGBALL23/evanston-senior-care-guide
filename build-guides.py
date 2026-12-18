@@ -682,6 +682,12 @@ SRC = {
                         'https://hfs.illinois.gov/medicalproviders/cc/mmai/howtoenrollinafidesnp'),
     "hfs_fide_info": ('Illinois HFS — Fully Integrated Dual Eligible Special Needs Plans in Illinois',
                       'https://hfs.illinois.gov/medicalproviders/cc/mmai/fullyintegdesnpii.html'),
+    "hfs_mc_map_2027": ('Illinois HFS — Medicaid Managed Care Program Map, January 1, 2027 (PDF)',
+                        'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/medicalproviders/cc/documents/managedcaremap.pdf'),
+    "enrollhfs_mdsp": ('Illinois Client Enrollment Services (HFS) — MLTSS Duals Specialty Program (MDSP)',
+                       'https://enrollhfs.illinois.gov/en/healthchoice-illinois-ltss'),
+    "enrollhfs_news": ('Illinois Client Enrollment Services (HFS) — News: CountyCare and Blue Cross Blue Shield MDSP Program Change',
+                       'https://enrollhfs.illinois.gov/en/news'),
     "hfs_managedcare": ('Illinois HFS — Managed Care (for clients)',
                         'https://hfs.illinois.gov/medicalclients/managedcare.html'),
     "hfs_fed_changes_retro": ('Illinois HFS — How will Federal changes impact Medicaid? (FAQ: When will H.R.1 changes begin impacting Medicaid members?)',
@@ -7895,7 +7901,7 @@ GUIDES = [
                    "and Medicaid coverage is a different question from knowing "
                    "whether the care it arranges is still the right amount of "
                    "help."),
-        "reviewed": "2026-11-27",
+        "reviewed": "2026-12-17",
         "listed": "2026-11-17",
         "title": "Illinois FIDE SNP (D-SNP): What Replaced MMAI for Dual Eligibles",
         "h1": "What happened to my parent&rsquo;s MMAI plan, and what is a FIDE SNP?",
@@ -7917,7 +7923,9 @@ GUIDES = [
                    "Medicare Open Enrollment Period runs from 15 October to 7 "
                    "December."),
         "sources": srcs("hfs_mmai_end", "hfs_fide_info", "hfs_fide_enroll",
-                        "hfs_managedcare", "hfs_fed_changes_medicare"),
+                        "hfs_managedcare", "hfs_fed_changes_medicare",
+                        "hfs_mc_map_2027", "enrollhfs_mdsp",
+                        "enrollhfs_news"),
         "body": [
             ("MMAI ended on 31 December 2025", [
                 "<p>Illinois HFS states: &ldquo;The Illinois Medicare-Medicaid "
@@ -8021,6 +8029,27 @@ GUIDES = [
                 "those services, and adds: &ldquo;Currently, to switch plans, "
                 "members must call the HFS Client Enrollment Broker at "
                 "1-877-912-8880.&rdquo;</p>",
+                "<p>Illinois&rsquo;s Client Enrollment Services site now calls "
+                "these plans the MLTSS Duals Specialty Program (MDSP). It says "
+                "that a person who receives managed long-term services and "
+                "supports must enroll in an MDSP plan for those services, by "
+                "calling 1-877-912-8880. HFS&rsquo;s Medicaid Managed Care Program Map "
+                "dated January 1, 2027 lists four MDSP plans: Aetna MDSP, "
+                "Humana Healthy Horizons in IL MDSP, Molina MDSP and Meridian "
+                "MDSP. Blue Cross Blue Shield and CountyCare are not on that "
+                "list.</p>",
+                "<p>Client Enrollment Services says that CountyCare and Blue "
+                "Cross Blue Shield will no longer be part of the MDSP program "
+                "after 31 December 2026, and that a member of either plan must "
+                "choose a new plan by <strong>31 December 2026</strong> for the "
+                "new plan to begin on 1 January 2027. If your parent is in "
+                "either plan for long-term care or waiver services (this "
+                "includes a parent moved into the Blue Cross Blue Shield "
+                "HealthChoice Illinois MLTSS plan when MMAI ended), call Client "
+                "Enrollment Services at 1-877-912-8880 (TTY 1-866-565-8576), "
+                "Monday to Friday, 8 a.m. to 6 p.m.; the call is free. The page "
+                "does not say what happens to a member who has not chosen by "
+                "that date, so ask when you call.</p>",
                 "<p>This guide has not researched HealthChoice Illinois MLTSS "
                 "plans themselves. Ask your parent&rsquo;s care coordinator, "
                 "or the HFS Client Enrollment Broker, which plan your parent is "
