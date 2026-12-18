@@ -774,21 +774,6 @@
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
   },
   {
-   "id": "ACQ-1344",
-   "priority": 1,
-   "status": "ready",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "recut-pr:380",
-   "task": "Cut pull request #380 again from main so that its verified work can ship (RE-CUT ON MAIN: python3 ops/loopctl.py unshipped prints the method)",
-   "evidence": "controller/package/out of the cut of 2026-12-18T14:01Z: conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/di…",
-   "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of waiting unmerged; nothing new is researched or written",
-   "executor": "worker (research and preparation only)",
-   "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
-   "found_utc": "2026-12-18T18:09Z"
-  },
-  {
    "id": "ACQ-1345",
    "priority": 1,
    "status": "ready",
@@ -35221,6 +35206,28 @@
    },
    "done_utc": "2026-12-18T18:41Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1344",
+   "priority": 1,
+   "status": "done",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "recut-pr:380",
+   "task": "Cut pull request #380 again from main so that its verified work can ship (RE-CUT ON MAIN: python3 ops/loopctl.py unshipped prints the method)",
+   "evidence": "controller/package/out of the cut of 2026-12-18T14:01Z: conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/di…",
+   "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of waiting unmerged; nothing new is researched or written",
+   "executor": "worker (research and preparation only)",
+   "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
+   "found_utc": "2026-12-18T18:09Z",
+   "result": "Re-cut #380 (VA caregiver guide: stipend and 2026 OPM Chicago locality table) from main as #405, branch claude/va-stipend-locality-table-r2 (448694f). build-guides.py clean; host list union (opm.gov). Suites: build ok, test.js 837/837, check-guides.js 9589/0. Independent reader (agent in cse_014eaiSbvgwZexrjwWT5kFU3): page, table and sourcing phrase identical; Re-cut verified: identical. #380 superseded; search open_prs 380->405.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #405"
+   },
+   "done_utc": "2026-12-18T18:42Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -35231,7 +35238,7 @@
   "picked": "ACQ-1309 done (PR #394), ACQ-1332 done (reader reopened 93a678a for scope; corrected in 2746899), ACQ-1333 done (corrections verified)",
   "why": "Worked: PR #394 gives the top click page (Benefit Access) the $10 plate fee from the statute, reader-verified; Mon 21 Dec send list ordered; +1 stock email; stopped: no-worthwhile-work; resume: 19:03Z search-console sweep or a new read/reply"
  },
- "last_verified_action": "ACQ-1343 done 2026-12-18T18:41Z: Re-cut #377 (new guide wheelchair-assisted-living-illinois) from main 25d2e8b2 as #404, branch claude/guide-wheelchair-assisted-living-r2 (e775cfb). Guide entr…",
+ "last_verified_action": "ACQ-1344 done 2026-12-18T18:42Z: Re-cut #380 (VA caregiver guide: stipend and 2026 OPM Chicago locality table) from main as #405, branch claude/va-stipend-locality-table-r2 (448694f). build-gu…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36290,7 +36297,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbvgwZexrjwWT5kFU3",
-   "utc": "2026-12-18T18:41Z",
+   "utc": "2026-12-18T18:42Z",
    "since_utc": "2026-12-18T18:26Z",
    "stock_ready_start": 105,
    "productive_min": 10,
@@ -36304,12 +36311,13 @@
     "pr:PR #401",
     "pr:PR #402",
     "pr:PR #403",
-    "pr:PR #404"
+    "pr:PR #404",
+    "pr:PR #405"
    ],
    "time_s": {
-    "tasks": 959
+    "tasks": 962
    },
-   "mark_utc": "2026-12-18T18:41:59Z"
+   "mark_utc": "2026-12-18T18:42:02Z"
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -44709,10 +44717,6 @@
      "why": "collides with #387 in changed lines of build-guides.py and check-guides.js (town pages' shared sources sentence, link order, host list); clean with main alone; next package"
     },
     {
-     "n": 380,
-     "why": "conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/discharge_questions_sheet.mjs; its branch needs a refresh on main first"
-    },
-    {
      "n": 382,
      "why": "conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/discharge_questions_sheet.mjs; its branch needs a refresh on main first"
     }
@@ -44739,7 +44743,8 @@
     369,
     372,
     374,
-    377
+    377,
+    380
    ],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": [],
@@ -45010,7 +45015,7 @@
      402,
      403,
      378,
-     380,
+     405,
      382,
      386,
      393,
