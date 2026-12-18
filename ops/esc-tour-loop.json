@@ -36405,9 +36405,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbSL7rfKCPUDvd5xkX",
-   "utc": "2026-12-18T19:07Z",
+   "utc": "2026-12-18T19:08Z",
    "since_utc": "2026-12-18T19:07Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "current": {
+    "what": "plan:distribution",
+    "since_utc": "2026-12-18T19:08Z"
+   },
+   "time_s": {
+    "planning": 83
+   },
+   "mark_utc": "2026-12-18T19:08:23Z"
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -45225,9 +45233,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-18T17:27Z",
-    "last_plan_result": "18 Dec 17:3xZ: first by 28-day outcomes (Facebook 34). Evidence unchanged since the 16:42Z pass: Gmail inbox has nothing after 15:24Z (one bounce already seen), no new per_tag row, posts after 18 Dec still wait on ACQ-848 (supervisor yield verdict). No candidate with new evidence.",
-    "last_plan_run": "cse_014eaiSeqE7pMjfHVbBuw4Sc"
+    "last_planned_utc": "2026-12-18T19:08Z",
+    "last_plan_result": "18 Dec 19:1xZ: first by 28-day outcomes (Facebook 34). No Gmail after 15:24Z, no per-tag read since the 17:27Z pass (monitor next 20:58Z); after-holiday slots remain ACQ-848 (waiting on supervisor yield verdict); 7 ACT map items unchanged with their handoffs already prepared. No candidate with new …",
+    "last_plan_run": "cse_014eaiSbSL7rfKCPUDvd5xkX"
    },
    {
     "id": "partnerships",
@@ -45243,9 +45251,9 @@
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-18T16:42Z",
-    "last_plan_result": "18 Dec 16:4xZ: Gmail newer_than:1d shows no message after 15:24Z (the 550 rejection already handled at 15:59Z); no new ACT map item, no new reply; same evidence as the 15:59Z pass, nothing new to gate.",
-    "last_plan_run": "cse_014eaiSdxMhdcUM9BHF9rQZR"
+    "last_planned_utc": "2026-12-18T19:08Z",
+    "last_plan_result": "18 Dec 19:1xZ: Gmail newer_than:1d -in:sent shows nothing after 15:24Z (library liaison 15:00Z reply already has a prepared draft; Wilmette club 550 bounce already closed); no new ACT map item, no new org reply; evidence unchanged since the 16:42Z pass, so no candidate passes gate (1).",
+    "last_plan_run": "cse_014eaiSbSL7rfKCPUDvd5xkX"
    }
   ],
   "outcomes": [
@@ -45634,6 +45642,8 @@
    }
   ],
   "log": [
+   "2026-12-18T19:08Z distribution +0: 18 Dec 19:1xZ: first by 28-day outcomes (Facebook 34). No Gmail after 15:24Z, no per-tag read since the 17:27Z pass (monitor next 20:58Z); after-holiday slots …",
+   "2026-12-18T19:08Z partnerships +0: 18 Dec 19:1xZ: Gmail newer_than:1d -in:sent shows nothing after 15:24Z (library liaison 15:00Z reply already has a prepared draft; Wilmette club 550 bounce alr…",
    "2026-12-18T17:43Z technical +0: 18 Dec 17:3x-17:4xZ, fresh after package #392 (main 25d2e8b): test.js 837/837, check-guides.js 9589 pass, check-mobile-nav ok; live sitemap 123 URLs all 200 wi…",
    "2026-12-18T17:27Z search +0: 18 Dec 17:3xZ: second by outcomes (13). This fire's Search Console payload is again the 16 Dec 19:11Z read (16 Nov-13 Dec) planned at 15:57Z and on 17 Dec; eve…",
    "2026-12-18T17:27Z distribution +0: 18 Dec 17:3xZ: first by 28-day outcomes (Facebook 34). Evidence unchanged since the 16:42Z pass: Gmail inbox has nothing after 15:24Z (one bounce already seen)…",
@@ -45671,9 +45681,7 @@
    "2026-12-17T21:42Z search +0: 17 Dec 21:5xZ: second by outcomes (13 search visitors). The fire payload's Search Console read is the same 16 Dec 19:11Z read (16 Nov-13 Dec) the 19:43Z and 20…",
    "2026-12-17T21:42Z distribution +0: 17 Dec 21:5xZ: ranked first by 28-day outcomes (34 Facebook visitors). Evidence unchanged since the 19:00Z pass: metrics last_utc 20:43Z; per_tag hol-lf-1213 1…",
    "2026-12-17T21:18Z technical +0: 17 Dec 21:2xZ fresh run on main: test.js and check-guides.js pass; check-mobile-nav ok; 27 Search Console pages and their 127 internal links all 200; 79 outbou…",
-   "2026-12-17T20:49Z search +0: Same 16 Dec read the 19:24Z pass planned (+0, every candidate holds a dated step: PJ01 parked to 9 Jan, PJ30 top-10 titles, ACQ-1072 who-to-call title 23 Dec).…",
-   "2026-12-17T20:49Z partnerships +0: Ranked third by 28-day lane visitors (distribution 34, search 13, partnerships 10). Read opportunity_map partnerships items: D-weak-ties (CAI Illinois email sh…",
-   "2026-12-17T19:43Z search +0: Looked at Make's 16 Dec read (16 Nov-13 Dec) page by page: Medicare guide 1,631 impr pos 37.9 0 clicks (PJ01 step: parked to 9 Jan kill date); /assisted-living…"
+   "2026-12-17T20:49Z search +0: Same 16 Dec read the 19:24Z pass planned (+0, every candidate holds a dated step: PJ01 parked to 9 Jan, PJ30 top-10 titles, ACQ-1072 who-to-call title 23 Dec).…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
