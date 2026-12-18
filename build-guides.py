@@ -23561,6 +23561,8 @@ GUIDES = [
         "bridge": ("A list of offices tells you whom to ring; it cannot tell you "
                    "what kind of help your parent needs now."),
         "reviewed": "2026-12-15",
+        # 18 Dec 2026 (ACQ-1328, per ops/reviews/live/skokie-who-to-call.md).
+        "figures_except": "North Shore Senior Center&rsquo;s, read on 18 December 2026",
         "title": "Who to Call in Skokie When a Parent Needs Help",
         "h1": "Who to call in Skokie when an older parent needs help",
         "desc": ("Public offices that help Skokie families with an older "
@@ -23664,11 +23666,14 @@ GUIDES = [
                 # Morton Grove page; North Shore Senior Center's own Caregiver
                 # Support page read 18 Dec 2026.
                 "<p><strong>A break for the family caregiver.</strong> North "
-                "Shore Senior Center offers respite for a caregiver looking "
-                "after an older adult; among its conditions, the person cared "
-                "for must &ldquo;reside in Evanston, or the townships of Maine, "
-                "New Trier, Niles, or Northfield&rdquo; and have had a care "
-                "coordination assessment with the center in the past 12 months. "
+                "Shore Senior Center says the primary caregiver of an older "
+                "adult with physical or cognitive limitations may be eligible "
+                "for respite; among its conditions, the person cared for must "
+                "&ldquo;reside in Evanston, or the townships of Maine, New "
+                "Trier, Niles, or Northfield&rdquo; (Skokie is in Niles "
+                "Township) and must be open to one of the center&rsquo;s care "
+                "coordinators, with a comprehensive care coordination "
+                "assessment in the past 12 months. "
                 "The center says respite &ldquo;can be in-home assistance, adult "
                 "day service for people living with memory loss, or a brief "
                 "stay in a nursing facility.&rdquo; Its Caregiver Support line is "
