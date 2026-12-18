@@ -802,14 +802,14 @@
    "found_utc": "2026-12-18T16:02Z"
   },
   {
-   "id": "ACQ-1329",
-   "task": "Verify the sentences commit c0aba24 on branch claude/skokie-caregiver-line changed in skokie-who-to-call (North Shore Senior Center caregiver line), by an independent reader.",
+   "id": "ACQ-1330",
+   "task": "Verify the corrections to skokie-who-to-call: commit 4840c4b on branch claude/skokie-caregiver-line, by an independent reader.",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
-   "key": "verify-live:skokie-who-to-call:c0aba24",
+   "key": "verify-live:skokie-who-to-call:4840c4b",
    "priority": 1,
-   "evidence": "commit c0aba24 on claude/skokie-caregiver-line (ACQ-1328)",
+   "evidence": "commit 4840c4b on claude/skokie-caregiver-line (ACQ-1328), reader packet ops/reviews/live/skokie-who-to-call.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
@@ -817,7 +817,25 @@
    "confidence": 4,
    "effort": 1,
    "status": "ready",
-   "found_utc": "2026-12-18T16:07Z"
+   "found_utc": "2026-12-18T16:10Z"
+  },
+  {
+   "id": "ACQ-1331",
+   "task": "Verify the corrections to morton-grove-who-to-call: commit 76f9715 on branch claude/skokie-caregiver-line, by an independent reader.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:morton-grove-who-to-call:76f9715",
+   "priority": 1,
+   "evidence": "commit 76f9715 on claude/skokie-caregiver-line (ACQ-1328), reader packet ops/reviews/live/skokie-who-to-call.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "ready",
+   "found_utc": "2026-12-18T16:10Z"
   }
  ],
  "completed": [
@@ -34805,6 +34823,37 @@
    },
    "done_utc": "2026-12-18T14:01Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1329",
+   "task": "Verify the sentences commit c0aba24 on branch claude/skokie-caregiver-line changed in skokie-who-to-call (North Shore Senior Center caregiver line), by an independent reader.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:skokie-who-to-call:c0aba24",
+   "priority": 1,
+   "evidence": "commit c0aba24 on claude/skokie-caregiver-line (ACQ-1328)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-18T16:07Z",
+   "result": "Independent reader (agent in cse_014eaiScjHNKwz4Pu9cdu7ef) checked c0aba24: 20/20 quotations FOUND (fresh cache), 11 claims scope-checked, 1 scope defect (respite offered to any caregiver; source limits it to the primary caregiver of an older adult with physical and/or cognitive limitations, and the cared-for person must be open to an NSSC care coordinator), 1 date defect (footnote still said every figure read 15 Dec). Verdict: publish-ready after corrections. Both applied in the next commit on the branch; re-verification queued as its own task. Reader noted the same scope defect is live on morton-grove-who-to-call (main).",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "sources": [
+    "ops/reviews/live/skokie-who-to-call.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/skokie-who-to-call.md"
+   },
+   "done_utc": "2026-12-18T16:10Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -34815,7 +34864,7 @@
   "picked": "none queued; lab assumptions recorded; plan demand +0, conversion +0; stock verify-our-line +2, aging-in-place village empty",
   "why": "Worked: assumption 7 tested (1 of 3 checkable yeses placed; placement_watch 2 of 16), 2 verify emails for the rides guide live in #392, library reply draft; stopped: no-worthwhile-work; resume: 17:59Z sweep or a reply"
  },
- "last_verified_action": "ACQ-1327 done 2026-12-18T14:01Z: Package PR #392 (claude/package-20261218, head 3d593286, from main bded404f), cut 14:01Z: contains #388 (FIDE SNP MDSP 2027, 31 Dec deadline), #386 (bed-hold t…",
+ "last_verified_action": "ACQ-1329 done 2026-12-18T16:10Z: Independent reader (agent in cse_014eaiScjHNKwz4Pu9cdu7ef) checked c0aba24: 20/20 quotations FOUND (fresh cache), 11 claims scope-checked, 1 scope defect (resp…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35872,22 +35921,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScjHNKwz4Pu9cdu7ef",
-   "utc": "2026-12-18T16:09Z",
+   "utc": "2026-12-18T16:10Z",
    "since_utc": "2026-12-18T15:56Z",
    "stock_ready_start": 148,
    "time_s": {
     "planning": 207,
     "lab": 131,
-    "discovery": 42
+    "discovery": 42,
+    "tasks": 483
    },
-   "mark_utc": "2026-12-18T16:02:20Z",
-   "productive_min": 2,
+   "mark_utc": "2026-12-18T16:10:23Z",
+   "productive_min": 5,
    "deliverables": [
-    "lab:partners built packet:ops/proposals/reply-nssc-correction-live-2026-12-18.md"
+    "lab:partners built packet:ops/proposals/reply-nssc-correction-live-2026-12-18.md",
+    "verification:ops/reviews/live/skokie-who-to-call.md"
    ],
    "current": {
-    "what": "ACQ-1329",
-    "since_utc": "2026-12-18T16:07Z"
+    "what": "ACQ-1330",
+    "since_utc": "2026-12-18T16:10Z"
    }
   },
   "monitor": {

@@ -38,3 +38,5 @@ quotecheck: 20 quotations, 20 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 19 cited pages, 
 
 Quotations checked: 2 changed (20 on the page, all FOUND). Claims scope-checked: 11. Scope defects: 1. Corrections required: 2.
 Verdict: publish-ready after corrections
+
+Corrections applied: claude/skokie-caregiver-line 4840c4b, 2026-12-18, cse_014eaiScjHNKwz4Pu9cdu7ef (both required corrections; footnote via figures_except; check-guides.js re-pinned)
