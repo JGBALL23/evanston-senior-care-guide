@@ -34741,10 +34741,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-18T08:58Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none (monitor pass only)",
-  "why": "Night watch: monitoring only; site OK, 0 tour requests, 13 open PRs dirty vs main noted for the package cut; stopped: no-worthwhile-work (window closed); resume: window opens 12:00Z"
+  "utc": "2026-12-18T12:35Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16T19:11Z)",
+  "picked": "ACQ-1310 done (PR #389); ACQ-1311 done (PR #390); ACQ-1303 done (PR #391); ACQ-1322 done (review); ACQ-1325 done (reopened 2, fixed fc4008af); ACQ-1326 done (verified); ACQ-1207 dropped (covered); ACQ-1307/1308 to 19 Dec; ACQ-1323/1324 added for 19/20 Dec",
+  "why": "Worked: 3 review PRs (#389 rides, #390 stroke, #391 Wilmette who-to-call, reader-verified); stopped: no-worthwhile-work; resume: package cut 14:00Z"
  },
  "last_verified_action": "ACQ-1207 dropped 2026-12-18T12:34Z: Verdict drop (18 Dec 2026): the topic would be a near-duplicate of live guides (build rule: never a near-duplicate or keyword variant). Main bded404 read: illi…",
  "last_stop": {
@@ -35802,31 +35802,133 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdWv1PtHvYY6zZDtXk",
-   "utc": "2026-12-18T12:34Z",
-   "since_utc": "2026-12-18T12:12Z",
-   "stock_ready_start": 146,
-   "time_s": {
-    "tasks": 619,
-    "planning": 613,
-    "stock: nothing found": 139
-   },
-   "mark_utc": "2026-12-18T12:34:51Z",
-   "deliverables": [
-    "publish_pr:PR #389",
-    "publish_pr:PR #390",
-    "review_packet:ops/reviews/wilmette-who-to-call.md",
-    "verification:ops/reviews/wilmette-who-to-call.md",
-    "verification:ops/reviews/wilmette-who-to-call.md",
-    "publish_pr:PR #391",
-    "verdict:ACQ-1207"
-   ],
-   "productive_min": 6
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdWv1PtHvYY6zZDtXk",
+    "start_utc": "2026-12-18T12:12Z",
+    "end_utc": "2026-12-18T12:35Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16T19:11Z)",
+    "time_by_kind": {
+     "tasks": 10,
+     "planning": 10,
+     "stock: nothing found": 2,
+     "close": 0
+    },
+    "helper": {
+     "calls": 93,
+     "chars": 130813,
+     "status_calls": 2,
+     "status_chars": 51212,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 7
+    },
+    "refused_by": {
+     "start (annex not read)": 3,
+     "project-discover: An empty sprint is the record of": 3,
+     "close: LOOK BEFORE YOU SAY THERE IS NOTHING": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 27980
+    },
+    "outcome": "Worked: 3 review PRs (#389 rides, #390 stroke, #391 Wilmette who-to-call, reader-verified); stopped: no-worthwhile-work; resume: package cut 14:00Z",
+    "done": 7,
+    "changed": 10,
+    "tasks": "ACQ-1310 done (PR #389); ACQ-1311 done (PR #390); ACQ-1303 done (PR #391); ACQ-1322 done (review); ACQ-1325 done (reopened 2, fixed fc4008af); ACQ-1326 done (verified); ACQ-1207 dropped (covered); ACQ-1307/1308 to 19 Dec; ACQ-1323/1324 added for 19/20 Dec",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-18T13:30Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 0.4,
+    "budget_used_hours_7d": 23.8,
+    "productive_min": 6,
+    "deliverables": [
+     "publish_pr:PR #389",
+     "publish_pr:PR #390",
+     "review_packet:ops/reviews/wilmette-who-to-call.md",
+     "verification:ops/reviews/wilmette-who-to-call.md",
+     "verification:ops/reviews/wilmette-who-to-call.md",
+     "publish_pr:PR #391",
+     "verdict:ACQ-1207"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "keep: 5 rechecks (3 ready, 2 postponed: 3-a-day page limit used by #389 #390 #391); sweep page-ladder +0 (16 Dec read, rungs recorded; candidates pending in PRs or changed within days); sweep seasonal +0 (every moment to 1 Feb has an asset or dated step); plan build +2 (Lincolnwood, Northbrook); other lanes planned 02:28-03:15Z today +0, no new evidence; ACQ-1207 dropped; stock verify-our-line rescreened (Skokie/Morton Grove/Wilmette keepers all written to), other classes used up; lab: two real looks (town search gap: 5 searches, 3 pages; Benefit Access 1 Jan 2027: 2 official pages, 2 searches) found nothing to build; drafts push window closed 10:45-13:15Z; package not due until 14:00Z",
+    "resume_when": "14:00Z package cut; 13:30Z lab lens open-field; 19 Dec 12:00Z Glenview, Rogers Park, Lincolnwood town pages",
+    "sweep_due_left": [
+     "draft-review",
+     "publish-ready"
+    ],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-18T12:35Z",
+      "run": "cse_014eaiSdWv1PtHvYY6zZDtXk",
+      "explorations": 0,
+      "avenue_classes": [],
+      "tasks_added": 0,
+      "skipped": "lab looks done (ops/research/lab-town-search-gap-2026-12-18.md, ops/research/lab-calendar-bap-2026-12-18.md) but project-discover refused to record them: sub-agents read the pages in 2 minutes, under…",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "calendar"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 146,
+     "ready_end": 146,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 7 (first day to fill: 2026-12-22)",
+     "project discovery: lens calendar",
+     "planning: publish, demand, search, technical",
+     "sweep angles: draft-review, publish-ready",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSd6jibZmW2yv5qMfni",
     "start_utc": "2026-12-18T08:56Z",
@@ -43947,149 +44049,35 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdmBWKYt7NbDMfW3hp",
-    "start_utc": "2026-12-14T21:23Z",
-    "end_utc": "2026-12-14T22:01Z",
-    "launch": "completion of cse_014eaiScGFgMi6z7Du7HAMVm",
-    "time_by_kind": {
-     "lab": 5,
-     "lab: nothing found": 33,
-     "close": 0
-    },
-    "helper": {
-     "calls": 33,
-     "chars": 81086,
-     "status_calls": 2,
-     "status_chars": 39821,
-     "refused": 5
-    },
-    "refused_by": {
-     "project-discover: An empty sprint is the record of": 3,
-     "close: THE LAB IS OPEN a lens is": 2
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep"
-     ],
-     "annex_chars": 17500
-    },
-    "outcome": "Worked: 4 lab sprints (assets built ACQ-1072; competitors, objectives, search-demand empty); stopped: handover after three empty sprints; resume: next session, fresh eyes",
-    "done": 0,
-    "changed": 2,
-    "tasks": "ACQ-1072 added (waiting, not before 16 Dec)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T23:36Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 8.9,
-    "budget_used_hours_7d": 26.9,
-    "productive_min": 36,
-    "deliverables": [
-     "lab:assets built task:ACQ-1072"
-    ],
-    "stop_reason": "handover",
-    "considered": "event_waits: 5, all on the supervising session, unchanged. Lab: assets (built task ACQ-1072, who-to-call title vs local 'senior services' searches; printables not in sitemap, national checklist queries, dropped); competitors (December tour reasons near Evanston: 0 of 9 communities dated beyond The Merion's year-end discount, already answered by the move-in specials guide; empty); objectives (Q1-6 trust elements live; sitemap and reviewedBy candidates dropped; empty); search-demand (no read since 9 Dec; empty). Lens assumptions next. Stock resting until 23:36Z. No ready task, sweep, plan or frontier due. PR allowance for 14 Dec used (19 PRs). Evidence added to ops/improve/proposals/2026-12-1…",
-    "resume_when": "now: next session with lens assumptions; 2026-12-14T23:36Z stock rest ends; 2026-12-15T12:00Z package window",
-    "sweep_due_left": [],
-    "sessions_24h": 41,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "search-demand",
-       "project": null
-      },
-      {
-       "lens": "objectives",
-       "project": null
-      },
-      {
-       "lens": "competitors",
-       "project": null
-      },
-      {
-       "lens": "assets",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "assumptions"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 242,
-     "ready_end": 242,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 3,
-     "empty_minutes": 33,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "task:ACQ-1072"
-     ]
-    },
-    "next_work": [
-     "ready tasks: ACQ-1072",
-     "project discovery: lens assumptions",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-18T08:58Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-18T12:35Z",
+   "eligible_now": 6,
    "next_due": [
     {
-     "utc": "2026-12-18T12:00Z",
-     "what": "ACQ-1303"
+     "utc": "2026-12-18T13:30Z",
+     "what": "project discovery: lens open-field"
     },
     {
-     "utc": "2026-12-18T12:00Z",
-     "what": "ACQ-1307"
+     "utc": "2026-12-18T14:00Z",
+     "what": "ACQ-1236"
     },
     {
-     "utc": "2026-12-18T12:00Z",
-     "what": "ACQ-1308"
+     "utc": "2026-12-18T14:00Z",
+     "what": "ACQ-1257"
     },
     {
-     "utc": "2026-12-18T12:00Z",
-     "what": "ACQ-1310"
+     "utc": "2026-12-18T14:00Z",
+     "what": "project step"
     },
     {
-     "utc": "2026-12-18T12:00Z",
-     "what": "ACQ-1311"
+     "utc": "2026-12-18T14:00Z",
+     "what": "daily package cut"
     },
     {
-     "utc": "2026-12-18T12:00Z",
-     "what": "operating window opens"
+     "utc": "2026-12-18T14:30Z",
+     "what": "sweep angle asset-gaps"
     }
    ]
   },
@@ -44192,7 +44180,7 @@
    "merged_utc": "2026-12-17T15:30Z",
    "supervisor_note": "2026-12-17T15:30Z supervising session: #383 was merged as #385 without #384 (a list naming establishments in five neighbouring towns: the owner's yes is needed, as its own text says) and without #378 (what the State's record says about the four named Evanston establishments, in the title, the first lines and each row: the owner decides). #385 = #383's branch at ff8eefbf plus one ordinary revert of the merge of #378 (d1a41016); main bded404f, tree 6199c8ee = the tree my suites and browser gate ran on. #383 is closed. Both held pull requests stay open and are in excluded until the owner answers line D; do not open their changes as other pull requests."
   },
-  "next_discovery": "Window opens 12:00Z: build tasks ACQ-1303, 1307, 1308, 1310, 1311 due, demand ACQ-1207/1236/1257 at 13:30-14:00Z, package cut 14:00-15:00Z (13 open PRs dirty vs main to sort). Waiting on Joseph: ACQ-848 (supervising session), ACQ-1009 (tour-form view tag decision).",
+  "next_discovery": "Next: 13:30Z lab lens open-field, 14:00Z daily package cut (now holding #389, #390, #391 among others), 19 Dec 12:00Z town pages Glenview, Rogers Park and Lincolnwood (ACQ-1307, 1308, 1323), 20 Dec Northbrook (ACQ-1324). Waiting on Joseph: ACQ-1009 (tour-form source tagging decision), ACQ-848 (supervising session, PJ03 post yield).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -45243,7 +45231,7 @@
    "exhausted_base_hours": 3,
    "exhausted_max_hours": 6,
    "exhausted_until_utc": "",
-   "empty_streak": 6,
+   "empty_streak": 7,
    "log": [
     {
      "utc": "2026-12-17T21:19Z",
@@ -46803,12 +46791,12 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key explored before is accepted and marked as a repeat (say what is new with --new-evidence). Explore records are checks of what exists: they do not open the way to a close for no-worthwhile-work. That close needs one real lab look by this session (project_discovery.how, recorded with project-discover), or --fallback-skipped with the reason. No rest follows a conclusion (17 Dec 2026, helper v5.0, on the owner's words of that day).",
    "last_conclusion": {
-    "utc": "2026-12-18T03:42Z",
-    "run": "cse_014eaiSdnaqE3EZX9wrMJJAp",
+    "utc": "2026-12-18T12:35Z",
+    "run": "cse_014eaiSdWv1PtHvYY6zZDtXk",
     "explorations": 0,
     "avenue_classes": [],
     "tasks_added": 0,
-    "skipped": "night watch: window closes 04:00Z, a stock batch needs about 40 minutes of research; 22 Dec stock is not needed before the 12:00Z window",
+    "skipped": "lab looks done (ops/research/lab-town-search-gap-2026-12-18.md, ops/research/lab-calendar-bap-2026-12-18.md) but project-discover refused to record them: sub-agents read the pages in 2 minutes, under…",
     "rest_hours": 0
    },
    "exhausted_base_hours_was": 12,
