@@ -116,3 +116,5 @@ Undo: planner/project_discovery/always_on true and cadence_hours from cadence_wa
 - Changed: the helper (v5.0) has no cooldown, rest, cadence gate, daily cap or doubling retry, and no close that forces sprints. The lab is always open; a session that says nothing is worth doing has looked first, and Make looks again at its next 15-minute check. Texts brought in line: three standing rules, the lab's and the stock's instructions, annexes fallback, keep and outreach, the scorecard (lines 3, 4, 7), the growth loop, the operator's notes. New: ops/GOVERNANCE.md.
 - Kept: everything the owner set or named (the list is in ops/GOVERNANCE.md).
 - Measured by: what the looks ship and what that brings (placements, visits, tour-path steps); hours are reported, never a target. Baseline: 17 Dec to 17:17Z as above. Reads: 19 and 24 Dec. If empty looks pass a third of session time on two days, that goes to the owner as evidence with a recommendation; no brake is added here.
+
+- 2026-12-18 package-one-cut: kept (18 Dec). Ready at the 15:10 UTC block on 16, 17 and 18 Dec; one cut on 18 Dec, four on 17 Dec without lateness. Evidence, not a rule.
