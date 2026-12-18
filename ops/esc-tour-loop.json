@@ -781,42 +781,6 @@
    "priority": 2,
    "found_utc": "2026-12-18T12:23Z",
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
-  },
-  {
-   "id": "ACQ-1330",
-   "task": "Verify the corrections to skokie-who-to-call: commit 4840c4b on branch claude/skokie-caregiver-line, by an independent reader.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:skokie-who-to-call:4840c4b",
-   "priority": 1,
-   "evidence": "commit 4840c4b on claude/skokie-caregiver-line (ACQ-1328), reader packet ops/reviews/live/skokie-who-to-call.md",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-18T16:10Z"
-  },
-  {
-   "id": "ACQ-1331",
-   "task": "Verify the corrections to morton-grove-who-to-call: commit 76f9715 on branch claude/skokie-caregiver-line, by an independent reader.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:morton-grove-who-to-call:76f9715",
-   "priority": 1,
-   "evidence": "commit 76f9715 on claude/skokie-caregiver-line (ACQ-1328), reader packet ops/reviews/live/skokie-who-to-call.md",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-18T16:10Z"
   }
  ],
  "completed": [
@@ -34866,6 +34830,67 @@
     "ref": "393"
    },
    "done_utc": "2026-12-18T16:11Z"
+  },
+  {
+   "id": "ACQ-1331",
+   "task": "Verify the corrections to morton-grove-who-to-call: commit 76f9715 on branch claude/skokie-caregiver-line, by an independent reader.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:morton-grove-who-to-call:76f9715",
+   "priority": 1,
+   "evidence": "commit 76f9715 on claude/skokie-caregiver-line (ACQ-1328), reader packet ops/reviews/live/skokie-who-to-call.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-18T16:10Z",
+   "result": "Fresh reader (agent in cse_014eaiScjHNKwz4Pu9cdu7ef) checked 76f9715 on PR #393: the changed respite sentence on morton-grove-who-to-call matches the NSSC 'Respite for the Caregiver' scope (primary caregiver; residence; care-coordinator and 12-month assessment); 16/16 quotations FOUND; 0 scope defects, 0 corrections; page's 17 Dec dates hold. Corrections verified. Recommended additions (not defects): ask about cost when calling; GUIDE respite only with its Medicare scope stated.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "ops/reviews/live/morton-grove-who-to-call.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/morton-grove-who-to-call.md"
+   },
+   "done_utc": "2026-12-18T16:12Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-1330",
+   "task": "Verify the corrections to skokie-who-to-call: commit 4840c4b on branch claude/skokie-caregiver-line, by an independent reader.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:skokie-who-to-call:4840c4b",
+   "priority": 1,
+   "evidence": "commit 4840c4b on claude/skokie-caregiver-line (ACQ-1328), reader packet ops/reviews/live/skokie-who-to-call.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-18T16:10Z",
+   "result": "Fresh reader (agent in cse_014eaiScjHNKwz4Pu9cdu7ef) checked 4840c4b on PR #393: respite sentence now matches the NSSC source's scope (primary caregiver of an older adult with physical and/or cognitive limitations; residence rule quoted exactly; Skokie in Niles Township per the cited township FAQ; care-coordinator and comprehensive 12-month assessment); footnote exception date correct; 20/20 quotations FOUND (empty cache), 19 pages readable, links 200. Corrections verified. Every commit on PR #393 is now covered by an independent reader; PR ready for the next package. Open recommended additions (not defects): cost line; GUIDE respite with Medicare scope.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "ops/reviews/live/skokie-who-to-call.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/skokie-who-to-call.md"
+   },
+   "done_utc": "2026-12-18T16:12Z"
   }
  ],
  "blocked": [],
@@ -34876,7 +34901,7 @@
   "picked": "none queued; lab assumptions recorded; plan demand +0, conversion +0; stock verify-our-line +2, aging-in-place village empty",
   "why": "Worked: assumption 7 tested (1 of 3 checkable yeses placed; placement_watch 2 of 16), 2 verify emails for the rides guide live in #392, library reply draft; stopped: no-worthwhile-work; resume: 17:59Z sweep or a reply"
  },
- "last_verified_action": "ACQ-1328 done 2026-12-18T16:11Z: Review PR #393 against main (branch claude/skokie-caregiver-line): skokie-who-to-call gains North Shore Senior Center's caregiver line (respite with its condit…",
+ "last_verified_action": "ACQ-1330 done 2026-12-18T16:12Z: Fresh reader (agent in cse_014eaiScjHNKwz4Pu9cdu7ef) checked 4840c4b on PR #393: respite sentence now matches the NSSC source's scope (primary caregiver of an …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35933,26 +35958,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScjHNKwz4Pu9cdu7ef",
-   "utc": "2026-12-18T16:11Z",
+   "utc": "2026-12-18T16:12Z",
    "since_utc": "2026-12-18T15:56Z",
    "stock_ready_start": 148,
    "time_s": {
     "planning": 207,
     "lab": 131,
     "discovery": 42,
-    "tasks": 556
+    "tasks": 637
    },
-   "mark_utc": "2026-12-18T16:11:36Z",
-   "productive_min": 5,
+   "mark_utc": "2026-12-18T16:12:57Z",
+   "productive_min": 6,
    "deliverables": [
     "lab:partners built packet:ops/proposals/reply-nssc-correction-live-2026-12-18.md",
     "verification:ops/reviews/live/skokie-who-to-call.md",
-    "pr:393"
-   ],
-   "current": {
-    "what": "ACQ-1330",
-    "since_utc": "2026-12-18T16:10Z"
-   }
+    "pr:393",
+    "verification:ops/reviews/live/morton-grove-who-to-call.md",
+    "verification:ops/reviews/live/skokie-who-to-call.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
