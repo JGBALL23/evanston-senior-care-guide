@@ -35453,10 +35453,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-18T19:06Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup||gsc read 2026-12-16T19:11Z",
-  "picked": "ACQ-1334..ACQ-1345 done (re-cuts #395-#406); ACQ-1025 done #407; ACQ-1346 done (#407 e2be688); ACQ-496 done #408; ACQ-499 done #409; ACQ-620 done #410; ACQ-621 done #411; ACQ-503 done #412; ACQ-411 done #413; ACQ-451 done #414; ACQ-1024 done #415; ACQ-527 done (already on main); ACQ-457 dropped; ACQ-603 dropped",
-  "why": "Worked: 12 stuck PRs re-cut on main and reader-verified (#395-#406), 9 live-page improvements as review PRs (#407-#415), 3 verdicts; stopped: context-full; resume: next session at once"
+  "utc": "2026-12-18T19:27Z",
+  "event": "Make controller: completion of cse_014eaiSbvgwZexrjwWT5kFU3",
+  "picked": "ACQ-1347 done (PR #416); ACQ-1348 done (reopened); ACQ-1349 done (reopened); ACQ-1350 done (verified)",
+  "why": "Worked: lab look (markets) found older parents of adults with disabilities unserved; built caregiver-guide section, 3 reader passes, review PR #416; stopped: context-full; resume: next Make check"
  },
  "last_verified_action": "ACQ-1347 done 2026-12-18T19:27Z: Review PR #416 against main (branch claude/caregiver-guide-older-parents-disability, head e1f772e): new section on /guides/illinois-family-caregiver-support-pr…",
  "last_stop": {
@@ -36516,29 +36516,126 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbSL7rfKCPUDvd5xkX",
-   "utc": "2026-12-18T19:27Z",
-   "since_utc": "2026-12-18T19:07Z",
-   "stock_ready_start": 106,
-   "time_s": {
-    "planning": 83,
-    "lab": 142,
-    "tasks": 985
-   },
-   "mark_utc": "2026-12-18T19:27:10Z",
-   "deliverables": [
-    "lab:markets built task:ACQ-1347",
-    "verification:ops/reviews/live/illinois-family-caregiver-support-program.md",
-    "verification:ops/reviews/live/illinois-family-caregiver-support-program.md",
-    "verification:ops/reviews/live/illinois-family-caregiver-support-program.md",
-    "pr:416"
-   ],
-   "productive_min": 8
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbSL7rfKCPUDvd5xkX",
+    "start_utc": "2026-12-18T19:07Z",
+    "end_utc": "2026-12-18T19:27Z",
+    "launch": "completion of cse_014eaiSbvgwZexrjwWT5kFU3",
+    "time_by_kind": {
+     "planning": 1,
+     "lab": 2,
+     "tasks": 16,
+     "close": 0
+    },
+    "helper": {
+     "calls": 47,
+     "chars": 112103,
+     "status_calls": 4,
+     "status_chars": 46871,
+     "status_file_calls": 3,
+     "status_file_chars": 32486,
+     "refused": 1
+    },
+    "refused_by": {
+     "help: True": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 32906
+    },
+    "outcome": "Worked: lab look (markets) found older parents of adults with disabilities unserved; built caregiver-guide section, 3 reader passes, review PR #416; stopped: context-full; resume: next Make check",
+    "done": 4,
+    "changed": 6,
+    "tasks": "ACQ-1347 done (PR #416); ACQ-1348 done (reopened); ACQ-1349 done (reopened); ACQ-1350 done (verified)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-18T20:15Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 4.1,
+    "budget_used_hours_7d": 24.3,
+    "productive_min": 8,
+    "deliverables": [
+     "lab:markets built task:ACQ-1347",
+     "verification:ops/reviews/live/illinois-family-caregiver-support-program.md",
+     "verification:ops/reviews/live/illinois-family-caregiver-support-program.md",
+     "verification:ops/reviews/live/illinois-family-caregiver-support-program.md",
+     "pr:416"
+    ],
+    "stop_reason": "context-full",
+    "class": "continuing",
+    "stop": null,
+    "considered": "filled by: the 42 KB first status print, the 31.5 KB procedure, annexes keep, fallback, build (12.7 KB) and review, three 4.2 KB reader briefs and their reports, raw web pages read for the lab look. Planned partnerships +0 and distribution +0 (no Gmail after 15:24Z, no new per-tag read); lab look markets +1 task (ACQ-1347). Not reached: search, build, technical, conversion lanes (planned +0 at 17:27-17:43Z on unchanged evidence), stock (44 short), lab lens search-demand.",
+    "resume_when": "at once: plan, stock and lab remain eligible; a fresh session has room",
+    "sweep_due_left": [],
+    "sessions_24h": 25,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "markets",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "search-demand"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-1347"
+     ]
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens search-demand",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbvgwZexrjwWT5kFU3",
     "start_utc": "2026-12-18T18:26Z",
@@ -44849,92 +44946,10 @@
      "sweep angles: asset-gaps, demand-questions, live-accuracy, search-console"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSaqfJSpvbLjt7yzScS",
-    "start_utc": "2026-12-15T08:56Z",
-    "end_utc": "2026-12-15T08:57Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "time_by_kind": {
-     "monitor": 2,
-     "close": 0
-    },
-    "helper": {
-     "calls": 7,
-     "chars": 36675,
-     "status_calls": 1,
-     "status_chars": 26272,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "monitor"
-     ],
-     "annex_chars": 9811
-    },
-    "outcome": "Night watch: monitoring only; site ok, 0 tour requests; stopped: no-worthwhile-work; resume: window opens 12:00Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 183,
-    "next_due_utc": "2026-12-15T09:36Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 11.4,
-    "budget_used_hours_7d": 25.7,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Outside the 6 AM-10 PM Chicago window: only the monitoring pass is eligible (addendum CAPACITY). Monitor done: site 4/4 ok, Gmail 0 tour requests and 0 new org replies, Netlify 0 genuine visitors, PRs unchanged, GSC read already recorded. Package, ready tasks (none ready), sweeps, frontier and fallback not eligible until 12:00Z.",
-    "resume_when": "2026-12-15T12:00Z when the operating window opens (package cut and ACQ-515, ACQ-1020, ACQ-1023, ACQ-1028 come due)",
-    "sweep_due_left": [],
-    "sessions_24h": 32,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 248,
-     "ready_end": 248,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 5,
-     "empty_minutes": 58,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [],
-    "discovery_room": false
    }
   ],
   "next": {
-   "written_utc": "2026-12-18T19:06Z",
+   "written_utc": "2026-12-18T19:27Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -45019,7 +45034,7 @@
    "merged_utc": "2026-12-18T15:17Z",
    "supervisor_note": "2026-12-18T15:17Z merged by the supervising session at the cut's own head 3d593286 (main 25d2e8b2, tree c7c5ddff = the tree my suites, browser gate, quotation and number checks ran on); live 15:31Z. #391 waits for the next package."
   },
-  "next_discovery": "Next due: project discovery lens operations 20:15Z, monitor 20:58Z, sweeps draft-review/publish-ready 00:58Z; ACQ-1308 (Rogers Park/West Ridge town page) from 19 Dec 12:00Z; the 19 Dec package cut (14:00Z) carries 21 new review PRs of 18 Dec (#395-#415, twelve of them re-cuts that supersede #344-#382). Waiting on Joseph: ACQ-1009 (lettered decision), ACQ-848 (supervising session).",
+  "next_discovery": "Next: project discovery (lens search-demand or operations), monitor at 20:58Z, sweeps draft-review and publish-ready at 00:58Z; stock is 44 short of 150 (fill 23 Dec). PR #416 (caregiver guide section for older parents of adults with disabilities) waits on Joseph in the next package; once live, a prepared handoff to Evanston developmental-disability organizations becomes possible. ACQ-848 and ACQ-1009 wait on the supervisor/owner.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
