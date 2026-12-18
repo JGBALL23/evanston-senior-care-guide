@@ -222,6 +222,8 @@ SRC = {
                       'https://hfs.illinois.gov/medicalproviders/medicaidreimbursement/supportivelivinging.html'),
     "idph_llcs_lookup": ('Illinois Department of Public Health \u2014 Facility Lookup (Assisted Living/Shared Housing Establishment), read 5 Dec 2026',
                          'https://llcs.dph.illinois.gov/s/facility-lookup'),
+    "ilga_alsha_40": ('Illinois General Assembly \u2014 210 ILCS 9/40, Assisted Living and Shared Housing Act: Probationary licenses',
+                      'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K40.html'),
     "idph_al_div": ('Illinois Department of Public Health \u2014 Assisted Living',
                     'https://dph.illinois.gov/topics-services/health-care-regulation/assisted-living.html'),
     # 2026-11-06, the independent-living guide's Evanston section. Each page
@@ -17272,29 +17274,55 @@ GUIDES = [
         "reviewed": "2026-12-05",
         "bridge": ("A license tells you a community may operate. It cannot tell you "
                    "whether its level of care is the one your parent needs."),
-        "title": "Licensed Assisted Living in Evanston, IL: The State's List",
+        "title": "Licensed Assisted Living in Evanston and Its Memory Care Programs",
         "h1": "Which assisted living establishments does Illinois license in Evanston?",
-        "desc": ("The four assisted living and shared housing establishments "
-                 "IDPH's licensing lookup lists in Evanston, read 5 Dec 2026, with "
-                 "the same official facts for each."),
-        "intent": "assisted living evanston il list / licensed assisted living evanston",
+        "desc": ("Evanston's four assisted living and shared housing establishments "
+                 "on IDPH's lookup, read 5 Dec 2026, and the three with an "
+                 "Alzheimer's Special Care Program."),
+        "intent": "assisted living evanston il list / licensed assisted living evanston / memory care evanston il",
         "answer": ("<strong>Four.</strong> On 5 December 2026 the Illinois Department "
                    "of Public Health&rsquo;s licensing lookup listed four Assisted "
                    "Living/Shared Housing Establishments with an Evanston address: "
                    "Highlands at Westminster Place, Mather Evanston (The), Three Crowns "
                    "Park and Trulee Evanston. They are listed below in alphabetical "
                    "order with the same facts from the state&rsquo;s record for each. "
+                   "Memory care is not a separate license: three of these records, "
+                   "Mather Evanston (The), Three Crowns Park and Trulee Evanston, show "
+                   "an Alzheimer&rsquo;s Special Care Program, as the lookup still did "
+                   "on 17 December 2026. For what that means and how families pay, see "
+                   '<a href="/guides/illinois-memory-care-assisted-living/">memory care '
+                   "in Illinois assisted living</a> and "
+                   '<a href="/guides/pay-for-memory-care-illinois/">how families pay '
+                   "for memory care in Illinois</a>. "
                    "This page does not rank, rate or recommend any of them, and the "
                    "lookup itself is always the current record."),
-        "sources": srcs("idph_al_div", "idph_llcs_lookup", "idph_alz_plan", "hfs_slf"),
+        "sources": srcs("idph_al_div", "ilga_alsha_40", "idph_llcs_lookup", "idph_alz_plan", "hfs_slf"),
         "body": [
             ("The four establishments on the state&rsquo;s record", [
                 "<p>Read from IDPH&rsquo;s Facility Lookup, facility type Assisted "
                 "Living/Shared Housing Establishment, on 5 December 2026. Alphabetical "
                 "by the name on the record. Each row gives the same fields.</p>",
                 "<ul class=\"res__list\">"
-                + '<li><strong>Highlands at Westminster Place</strong> (the author of this guide works at Westminster Place; see the note below the list)<br>3131 Simpson Street, Evanston, IL 60201<br>Licensee on the record: Presbyterian Homes<br>License expires: April 9, 2027<br>Units on the record: 85 permanent<br>Alzheimer&rsquo;s Special Care Program on the record: No<br>Most recent annual licensure survey: June 5, 2025</li><li><strong>Mather Evanston (The)</strong><br>425 Davis St, Evanston, IL 60201<br>Licensee on the record: The Mather Evanston<br>License expires: July 21, 2027<br>Units on the record: 10 permanent; 12 Alzheimer&rsquo;s<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: July 28, 2026</li><li><strong>Three Crowns Park</strong><br>2323 McDaniel, Evanston, IL 60201<br>Licensee on the record: Three Crowns Park<br>License expires: March 10, 2027<br>Units on the record: 18 Alzheimer&rsquo;s<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: April 7, 2026</li><li><strong>Trulee Evanston</strong><br>1815 Norwood Court, Evanston, IL 60201<br>Licensee on the record: Evanston Opco 1 LLC<br>License expires: February 28, 2027<br>Units on the record: 0 permanent; 127 floating; 33 Alzheimer&rsquo;s; 0 independent<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: February 4, 2026</li>' +
+                + '<li><strong>Highlands at Westminster Place</strong> (the author of this guide works at Westminster Place; see the note below the list)<br>3131 Simpson Street, Evanston, IL 60201<br>Licensee on the record: Presbyterian Homes<br>License status on the record: Active<br>License expires: April 9, 2027<br>Units on the record: 85 permanent<br>Alzheimer&rsquo;s Special Care Program on the record: No<br>Most recent annual licensure survey: June 5, 2025</li><li><strong>Mather Evanston (The)</strong><br>425 Davis St, Evanston, IL 60201<br>Licensee on the record: The Mather Evanston<br>License status on the record: Active<br>License expires: July 21, 2027<br>Units on the record: 10 permanent; 12 Alzheimer&rsquo;s<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: July 28, 2026</li><li><strong>Three Crowns Park</strong><br>2323 McDaniel, Evanston, IL 60201<br>Licensee on the record: Three Crowns Park<br>License status on the record: Active<br>License expires: March 10, 2027<br>Units on the record: 18 Alzheimer&rsquo;s<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: April 7, 2026</li><li><strong>Trulee Evanston</strong><br>1815 Norwood Court, Evanston, IL 60201<br>Licensee on the record: Evanston Opco 1 LLC<br>License status on the record: Probationary<br>License expires: February 28, 2027<br>Units on the record: 0 permanent; 127 floating; 33 Alzheimer&rsquo;s; 0 independent<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: February 4, 2026</li>' +
                 "</ul>",
+                "<p>License status is the word the record showed for the current "
+                "license when the lookup was read on 17 December 2026. "
+                "Illinois&rsquo;s Assisted Living and Shared Housing Act says: "
+                "&ldquo;If the applicant has not been previously licensed under this "
+                "Act or if the establishment is not in operation at the time the "
+                "application is made and if the Department determines that the "
+                "applicant meets the licensure requirements of this Act, the "
+                "Department shall issue a probationary license. A probationary "
+                "license shall be valid for 120 days unless sooner suspended or "
+                "revoked.&rdquo; The same section says that within the last 30 days "
+                "of a probationary license the Department reviews the establishment "
+                "and, if it meets the requirements, issues a license; if it does not "
+                "but has made substantial progress, the probationary license may be "
+                "renewed once, for up to 120 days.</p>",
+                "<p>Trulee Evanston appears twice on the lookup, each time with a "
+                "different licensee, as can happen after a change of ownership. Its "
+                "row above gives the record with the most recent license start "
+                "date.</p>",
                 "<p><strong>A note on Westminster Place.</strong> This guide is "
                 "independently developed by an employee of Westminster Place. It is "
                 "not an official Westminster Place website, and I receive no "
@@ -17314,7 +17342,12 @@ GUIDES = [
                 "housing, and these records do not say which of the two an "
                 "establishment is. Memory care is not a separate license: the record "
                 "says whether an establishment has an Alzheimer&rsquo;s Special Care "
-                "Program. For what Illinois requires of dementia care in assisted "
+                "Program. This list covers only that one facility type: IDPH&rsquo;s "
+                "Alzheimer&rsquo;s plan notes that Illinois also has special care unit "
+                "rules for skilled nursing and intermediate care facilities, and rules "
+                "for the dementia care settings of the Supportive Living Program, so "
+                "dementia care in a nursing home or a supportive living setting is not "
+                "on this list. For what Illinois requires of dementia care in assisted "
                 "living, see "
                 '<a href="/guides/illinois-memory-care-assisted-living/">memory care '
                 "in Illinois assisted living</a>.</p>",
@@ -17343,6 +17376,12 @@ GUIDES = [
                 "something goes wrong after a move, "
                 '<a href="/guides/illinois-care-facility-complaint/">how to report a '
                 "problem at an Illinois care facility</a>.</p>",
+                "<p>Before you visit any of them, the "
+                '<a href="/#tour">twelve questions to ask on a tour</a> cover what '
+                "the state&rsquo;s record does not. For an establishment whose record "
+                "shows an Alzheimer&rsquo;s Special Care Program, the "
+                '<a href="/guides/illinois-memory-care-assisted-living/">memory care '
+                "guide</a> has its own questions to ask on a memory care tour.</p>",
                 "<p>Prices are not on the state&rsquo;s record and are not on this "
                 "page. For what assisted living costs in this area, see "
                 '<a href="/guides/assisted-living-cost-illinois/">what assisted '
