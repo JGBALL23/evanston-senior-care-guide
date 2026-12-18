@@ -35341,10 +35341,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-18T17:57Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc payload read 2026-12-16T19:11Z)",
-  "picked": "ACQ-1309 done (PR #394), ACQ-1332 done (reader reopened 93a678a for scope; corrected in 2746899), ACQ-1333 done (corrections verified)",
-  "why": "Worked: PR #394 gives the top click page (Benefit Access) the $10 plate fee from the statute, reader-verified; Mon 21 Dec send list ordered; +1 stock email; stopped: no-worthwhile-work; resume: 19:03Z search-console sweep or a new read/reply"
+  "utc": "2026-12-18T19:06Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup||gsc read 2026-12-16T19:11Z",
+  "picked": "ACQ-1334..ACQ-1345 done (re-cuts #395-#406); ACQ-1025 done #407; ACQ-1346 done (#407 e2be688); ACQ-496 done #408; ACQ-499 done #409; ACQ-620 done #410; ACQ-621 done #411; ACQ-503 done #412; ACQ-411 done #413; ACQ-451 done #414; ACQ-1024 done #415; ACQ-527 done (already on main); ACQ-457 dropped; ACQ-603 dropped",
+  "why": "Worked: 12 stuck PRs re-cut on main and reader-verified (#395-#406), 9 live-page improvements as review PRs (#407-#415), 3 verdicts; stopped: context-full; resume: next session at once"
  },
  "last_verified_action": "ACQ-1346 done 2026-12-18T18:55Z: Applied on the open review PR #407 (branch claude/al-evanston-cost-first, commit e2be688) rather than a second PR on the same page: the first-screen sentence a…",
  "last_stop": {
@@ -36404,53 +36404,146 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbvgwZexrjwWT5kFU3",
-   "utc": "2026-12-18T19:06Z",
-   "since_utc": "2026-12-18T18:26Z",
-   "stock_ready_start": 105,
-   "productive_min": 15,
-   "deliverables": [
-    "pr:PR #395",
-    "pr:PR #396",
-    "pr:PR #397",
-    "pr:PR #398",
-    "pr:PR #399",
-    "pr:PR #400",
-    "pr:PR #401",
-    "pr:PR #402",
-    "pr:PR #403",
-    "pr:PR #404",
-    "pr:PR #405",
-    "pr:PR #406",
-    "pr:PR #407",
-    "pr:PR #408",
-    "pr:PR #409",
-    "pr:PR #410",
-    "verdict:main build-guides.py RELATED illinois-parent-unsafe-driving-family-report",
-    "verdict:main build-guides.py RELATED; GSC payload 2026-12-16 read",
-    "pr:PR #411",
-    "pr:PR #412",
-    "pr:PR #413",
-    "verdict:naccra.com 403 on 2026-12-18; check-guides.js PRIMARY_HOSTS",
-    "pr:PR #414",
-    "pr:PR #415",
-    "correction:PR #407 commit e2be688",
-    "stock:Parkinson's and memory-cafe programmes +1 (ready 106 of 150)"
-   ],
-   "time_s": {
-    "tasks": 1768,
-    "planning": 13,
-    "lab: nothing found": 104,
-    "stock": 298,
-    "stock: nothing found": 220
-   },
-   "mark_utc": "2026-12-18T19:06:03Z",
-   "stock_ready_last": 106
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbvgwZexrjwWT5kFU3",
+    "start_utc": "2026-12-18T18:26Z",
+    "end_utc": "2026-12-18T19:06Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup||gsc read 2026-12-16T19:11Z",
+    "time_by_kind": {
+     "tasks": 29,
+     "planning": 0,
+     "lab: nothing found": 2,
+     "stock": 5,
+     "stock: nothing found": 4,
+     "close": 1
+    },
+    "helper": {
+     "calls": 164,
+     "chars": 250655,
+     "status_calls": 4,
+     "status_chars": 134685,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 1
+    },
+    "refused_by": {
+     "add: same key as ACQ 1308 queue waiting": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 27980
+    },
+    "outcome": "Worked: 12 stuck PRs re-cut on main and reader-verified (#395-#406), 9 live-page improvements as review PRs (#407-#415), 3 verdicts; stopped: context-full; resume: next session at once",
+    "done": 25,
+    "changed": 4,
+    "tasks": "ACQ-1334..ACQ-1345 done (re-cuts #395-#406); ACQ-1025 done #407; ACQ-1346 done (#407 e2be688); ACQ-496 done #408; ACQ-499 done #409; ACQ-620 done #410; ACQ-621 done #411; ACQ-503 done #412; ACQ-411 done #413; ACQ-451 done #414; ACQ-1024 done #415; ACQ-527 done (already on main); ACQ-457 dropped; ACQ-603 dropped",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-18T20:15Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 3.8,
+    "budget_used_hours_7d": 24.0,
+    "productive_min": 15,
+    "deliverables": [
+     "pr:PR #395",
+     "pr:PR #396",
+     "pr:PR #397",
+     "pr:PR #398",
+     "pr:PR #399",
+     "pr:PR #400",
+     "pr:PR #401",
+     "pr:PR #402",
+     "pr:PR #403",
+     "pr:PR #404",
+     "pr:PR #405",
+     "pr:PR #406",
+     "pr:PR #407",
+     "pr:PR #408",
+     "pr:PR #409",
+     "pr:PR #410",
+     "verdict:main build-guides.py RELATED illinois-parent-unsafe-driving-family-report",
+     "verdict:main build-guides.py RELATED; GSC payload 2026-12-16 read",
+     "pr:PR #411",
+     "pr:PR #412",
+     "pr:PR #413",
+     "verdict:naccra.com 403 on 2026-12-18; check-guides.js PRIMARY_HOSTS",
+     "pr:PR #414",
+     "pr:PR #415",
+     "correction:PR #407 commit e2be688"
+    ],
+    "stop_reason": "context-full",
+    "class": "continuing",
+    "stop": null,
+    "considered": "Filled by: 34 sub-agent hand-backs (independent readers for 12 re-cuts and 10 live-page changes, 3 research agents) and the diffs of 12 re-cuts. Ready queue worked to empty. Sweep search-console +0 (no read newer than 16 Dec). Lab lens assets: empty look (title side done earlier today; next town page already queued as ACQ-1308 behind the 3-guides-a-day limit used by #389-#391). Stock: Parkinson's and memory-cafe +1 (em-1223p01 for 23 Dec), stroke and aphasia support +0 (2 sites walled, listed). Plan not due (pipeline 3). Package cut done today (#392 merged). Monitor not due (last 08:58Z). Waiting on Joseph: ACQ-1009, ACQ-848. Procedure field note: the Control row's check field says the proc…",
+    "resume_when": "at once: a fresh session with an empty context; project discovery lens operations due 20:15Z, monitor 20:58Z",
+    "sweep_due_left": [],
+    "sessions_24h": 25,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "assets",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "markets"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 105,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 1,
+     "empty_minutes": 1,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens markets",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeqE7pMjfHVbBuw4Sc",
     "start_utc": "2026-12-18T17:26Z",
@@ -44710,98 +44803,12 @@
     },
     "next_work": [],
     "discovery_room": false
-   },
-   {
-    "run": "cse_014eaiScY5RogQkrsSheXsyw",
-    "start_utc": "2026-12-15T04:11Z",
-    "end_utc": "2026-12-15T04:13Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "time_by_kind": {
-     "monitor": 2,
-     "close": 0
-    },
-    "helper": {
-     "calls": 8,
-     "chars": 36778,
-     "status_calls": 1,
-     "status_chars": 26213,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "monitor"
-     ],
-     "annex_chars": 9811
-    },
-    "outcome": "Night watch: monitoring only; site ok, 2 genuine visitors, 0 tour requests, 1 org reply already answered; stopped: no-worthwhile-work (window closed); resume: window opens 2026-12-15T12:00Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 270,
-    "next_due_utc": "2026-12-15T06:01Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 11.4,
-    "budget_used_hours_7d": 26.3,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Outside the 6-22 Chicago window: only the monitor was eligible (done). Package next due 12:00Z; ready tasks ACQ-515, ACQ-1020, ACQ-1023 due 12:00Z; planner cooling until 06:01Z; sweep, frontier, fallback, projects, stock not due; 5 event waits on the supervising session or package (ACQ-890, 914, 1009, 1013, 1019).",
-    "resume_when": "operating window opens 2026-12-15T12:00Z (package cut and ready tasks), or the next monitor at 09:04Z",
-    "sweep_due_left": [],
-    "sessions_24h": 32,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 248,
-     "ready_end": 248,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 5,
-     "empty_minutes": 58,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [],
-    "discovery_room": false
    }
   ],
   "next": {
-   "written_utc": "2026-12-18T17:57Z",
+   "written_utc": "2026-12-18T19:06Z",
    "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-18T19:03Z",
-     "what": "sweep angle search-console"
-    },
     {
      "utc": "2026-12-18T20:15Z",
      "what": "project discovery: lens operations"
@@ -44821,6 +44828,10 @@
     {
      "utc": "2026-12-19T02:38Z",
      "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-19T02:38Z",
+     "what": "sweep angle live-accuracy"
     }
    ]
   },
@@ -44880,7 +44891,7 @@
    "merged_utc": "2026-12-18T15:17Z",
    "supervisor_note": "2026-12-18T15:17Z merged by the supervising session at the cut's own head 3d593286 (main 25d2e8b2, tree c7c5ddff = the tree my suites, browser gate, quotation and number checks ran on); live 15:31Z. #391 waits for the next package."
   },
-  "next_discovery": "Next: sweep search-console 19:03Z, lab lens operations 20:15Z, monitor 20:58Z, package cut 19 Dec 14:00Z (PR #394, reader-verified, is ready for it; open recommended additions R3/R4 in its packet). Stock: Wed 23 Dec 5 of 50, but 21 first emails roll from Mon 21; most classes screened used up 13-18 Dec. Waiting on Joseph or the supervisor: ACQ-848 (post yield verdict), ACQ-1009 (tour-form view tag), line D (#378, #384).",
+  "next_discovery": "Next due: project discovery lens operations 20:15Z, monitor 20:58Z, sweeps draft-review/publish-ready 00:58Z; ACQ-1308 (Rogers Park/West Ridge town page) from 19 Dec 12:00Z; the 19 Dec package cut (14:00Z) carries 21 new review PRs of 18 Dec (#395-#415, twelve of them re-cuts that supersede #344-#382). Waiting on Joseph: ACQ-1009 (lettered decision), ACQ-848 (supervising session).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
