@@ -81,6 +81,8 @@ ADDED FOR TUE 22 DEC (worker cse_014eaiSdxMhdcUM9BHF9rQZR, 18 Dec, stock class h
 
 ADDED FOR TUE 22 DEC, also (same worker, lab): em-1222h03 (Northwestern Hearing Aid Laboratory: one link for its Hearing Loss Support page, our hearing-aid cost page; northwestern.edu domain count applies). Text in ops/proposals/hearing-aid-lab-2026-12-18.md.
 
+ADDED FOR WED 23 DEC (worker cse_014eaiSbvgwZexrjwWT5kFU3, 18 Dec, stock class Parkinson's and memory-cafe programmes): em-1223p01 (Northwestern Medicine Parkinson's Disease and Movement Disorders Center, care partner group and Parkinson's Players in Edgewater; one question, no link; movementdisorders@nm.org as printed on parkinsons.northwestern.edu; the day's only nm.org send). Text in ops/proposals/nm-parkinsons-care-partners-2026-12-18.md; Gmail in:sent to that address first.
+
 ADDED FOR WED 23 DEC, FIRST (worker cse_014eaiSe2s5bHRjWBTYRown9, 18 Dec, verify-our-line on the rides guide live since 15:31Z today in package #392): em-1223v01 (HFS Non-Emergency Transportation mailbox, illinois.gov: the day's only send to that domain unless others are added) and em-1223v02 (Pace Passenger Services: which reservation line an Evanston rider calls). Texts in ops/proposals/verify-rides-guide-2026-12-18.md; send only while /guides/senior-transportation-evanston/ answers 200; Gmail in:sent to each address first.
 
 (Thursday 17 Dec list and earlier notes follow.)
