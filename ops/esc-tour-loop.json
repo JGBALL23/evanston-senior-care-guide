@@ -163,28 +163,6 @@
    "note": "Titles and descriptions of both pages changed 29-30 Nov; the 28-day rule holds this until the Search Console reads after 28 Dec measure the first change."
   },
   {
-   "id": "ACQ-499",
-   "task": "Live-page addition (from F318): in assisted-living-quote-checklist-illinois, in 'The checklist: is everything in writing?', add one line on medication help: which of the three levels the quote includes and what each costs, sourced to 77 Ill. Adm. Code 295.4010(g)(5): the service plan states 'Whether the resident requires medication reminders, supervision of self-administered medication, or medication administration' (and 295.4010(b)(3): a registered nurse joins the plan when the resident receives 'medication administration'). Read on ftp.ilga.gov 3 Dec 2026; re-read the same day and cite ilga.gov. Scope: licensed Illinois assisted living and shared housing establishments. Small review PR from current main, reader-verified.",
-   "workstream": "conversion",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-F318-quote-checklist-medication",
-   "evidence": "F318 3 Dec 2026: the live quote checklist (reviewed 1 Dec) never mentions medication; 77 IAC 295.4010 read on ftp.ilga.gov; the move-timing guide already quotes the same rule for the service plan.",
-   "expected_tour_acquisition_value": "A family comparing quotes before a tour asks about the line item most likely to change the monthly price; the checklist stays the tool they bring to tours.",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the line, build and suites pass, quotation checker FOUND, reader verified",
-   "score": 8.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-03T10:35Z",
-   "note": "Quote checklist changed 1 Dec; 28-day rule until 29 Dec.",
-   "held_until_before_1218": "2026-12-29T15:00Z",
-   "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first."
-  },
-  {
    "id": "ACQ-503",
    "task": "Live-page improvement (review PR against main) on illinois-parent-refuses-to-move-guardianship: in 'Before you file', after the calm-conversation sentence, add one clearly-advice line that offers the parent a short menu of concrete options, each linked to a live guide (a few hours of in-home help -> home-care-or-assisted-living-illinois; an adult day program -> adult-day-care-medicare-illinois-va; a short respite stay -> evanston-respite-care), and suggests asking which one the parent would try first. No new factual claim; build, every suite, reader verify-live.",
    "workstream": "conversion",
@@ -35266,6 +35244,34 @@
     "ref": "PR #408"
    },
    "done_utc": "2026-12-18T18:44Z"
+  },
+  {
+   "id": "ACQ-499",
+   "task": "Live-page addition (from F318): in assisted-living-quote-checklist-illinois, in 'The checklist: is everything in writing?', add one line on medication help: which of the three levels the quote includes and what each costs, sourced to 77 Ill. Adm. Code 295.4010(g)(5): the service plan states 'Whether the resident requires medication reminders, supervision of self-administered medication, or medication administration' (and 295.4010(b)(3): a registered nurse joins the plan when the resident receives 'medication administration'). Read on ftp.ilga.gov 3 Dec 2026; re-read the same day and cite ilga.gov. Scope: licensed Illinois assisted living and shared housing establishments. Small review PR from current main, reader-verified.",
+   "workstream": "conversion",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F318-quote-checklist-medication",
+   "evidence": "F318 3 Dec 2026: the live quote checklist (reviewed 1 Dec) never mentions medication; 77 IAC 295.4010 read on ftp.ilga.gov; the move-timing guide already quotes the same rule for the service plan.",
+   "expected_tour_acquisition_value": "A family comparing quotes before a tour asks about the line item most likely to change the monthly price; the checklist stays the tool they bring to tours.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the line, build and suites pass, quotation checker FOUND, reader verified",
+   "score": 8.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-03T10:35Z",
+   "note": "Quote checklist changed 1 Dec; 28-day rule until 29 Dec.",
+   "held_until_before_1218": "2026-12-29T15:00Z",
+   "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first.",
+   "result": "Review PR #409 (claude/quote-checklist-medication-help, 998bdc7): one checklist line on medication help in assisted-living-quote-checklist-illinois, quoting 77 IAC 295.4010(g)(5) and (b)(3), re-read on ftp.ilga.gov 18 Dec 2026; iac_295_4010 added to sources. Suites: build ok, test.js 837/837, check-guides.js 9589/0, quotecheck 25/25 FOUND. Independent reader (agent in cse_014eaiSbvgwZexrjwWT5kFU3): both quotations exact, same scope; Corrections verified (noted (b)(3)'s third case not mentioned; not a defect).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #409"
+   },
+   "done_utc": "2026-12-18T18:45Z"
   }
  ],
  "blocked": [],
@@ -35276,7 +35282,7 @@
   "picked": "ACQ-1309 done (PR #394), ACQ-1332 done (reader reopened 93a678a for scope; corrected in 2746899), ACQ-1333 done (corrections verified)",
   "why": "Worked: PR #394 gives the top click page (Benefit Access) the $10 plate fee from the statute, reader-verified; Mon 21 Dec send list ordered; +1 stock email; stopped: no-worthwhile-work; resume: 19:03Z search-console sweep or a new read/reply"
  },
- "last_verified_action": "ACQ-496 done 2026-12-18T18:44Z: Review PR #408 (claude/estate-recovery-hardship-sentence, 8722e43): the quoted HFS Short Guide sentence in illinois-medicaid-estate-recovery now ends as HFS en…",
+ "last_verified_action": "ACQ-499 done 2026-12-18T18:45Z: Review PR #409 (claude/quote-checklist-medication-help, 998bdc7): one checklist line on medication help in assisted-living-quote-checklist-illinois, quoting 77…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36335,7 +36341,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbvgwZexrjwWT5kFU3",
-   "utc": "2026-12-18T18:44Z",
+   "utc": "2026-12-18T18:45Z",
    "since_utc": "2026-12-18T18:26Z",
    "stock_ready_start": 105,
    "productive_min": 10,
@@ -36353,12 +36359,13 @@
     "pr:PR #405",
     "pr:PR #406",
     "pr:PR #407",
-    "pr:PR #408"
+    "pr:PR #408",
+    "pr:PR #409"
    ],
    "time_s": {
-    "tasks": 1102
+    "tasks": 1157
    },
-   "mark_utc": "2026-12-18T18:44:22Z",
+   "mark_utc": "2026-12-18T18:45:17Z",
    "current": {
     "what": "ACQ-620",
     "since_utc": "2026-12-18T18:44Z"
@@ -45101,9 +45108,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     407
+     407,
+     409
     ],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-18T15:31Z",
     "last_plan_result": "18 Dec: outcomes --days 28: 6 tour-form views, 5 assessment starts, 0 inquiries; no step has the 30 genuine visitors the lane requires, and the owner held the form and assessment until 25 genuine tour-form views (16 Dec). The one tracking fix (ACQ-1009, form views by source) waits on his lettered d…",
