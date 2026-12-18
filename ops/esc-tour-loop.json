@@ -36399,7 +36399,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbvgwZexrjwWT5kFU3",
-   "utc": "2026-12-18T18:54Z",
+   "utc": "2026-12-18T18:55Z",
    "since_utc": "2026-12-18T18:26Z",
    "stock_ready_start": 105,
    "productive_min": 13,
@@ -36430,13 +36430,10 @@
     "pr:PR #415"
    ],
    "time_s": {
-    "tasks": 1739
+    "tasks": 1739,
+    "planning": 13
    },
-   "mark_utc": "2026-12-18T18:54:59Z",
-   "current": {
-    "what": "ACQ-1346",
-    "since_utc": "2026-12-18T18:52Z"
-   }
+   "mark_utc": "2026-12-18T18:55:12Z"
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -45757,9 +45754,9 @@
     "evidence": "The operator's Search Console record in state.json and scoreboard.search_console.",
     "output": "Demand topics for queries with no page; a title or description fix task for a low click-through page (search lane capacity permitting). No new read is a one-line result.",
     "why": "Real queries are the strongest demand evidence the site can get.",
-    "last_checked_utc": "2026-12-17T19:03Z",
-    "next_check_utc": "2026-12-18T19:03Z",
-    "last_result": "17 Dec 19:1xZ: no Search Console read newer than Make's of 16 Dec 19:11Z (period 16 Nov-13 Dec), which lens search-demand used on 16 Dec and lens assets reused at 18:38Z today; scoreboard and state.json hold nothing newer. No new read: nothing to add.",
+    "last_checked_utc": "2026-12-18T18:55Z",
+    "next_check_utc": "2026-12-19T18:55Z",
+    "last_result": "18 Dec 18:5xZ: the session's launch payload carries Make's Search Console read of 16 Dec 19:11Z (period 16 Nov-13 Dec), the same read already in scoreboard.search_console and used on 16 and 17 Dec; no newer read. No new read: nothing to add.",
     "last_added": 0
    },
    {
@@ -45870,6 +45867,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-18T18:55Z search-console +0: 18 Dec 18:5xZ: the session's launch payload carries Make's Search Console read of 16 Dec 19:11Z (period 16 Nov-13 Dec), the same read already in scoreboard.sea…",
    "2026-12-18T17:32Z operator-next +0: 18 Dec 17:4xZ: Friday's block result is in (state.json 15:57Z: all 47 sent, one address refused and closed), so NEXT.md section 2 now holds MON 21 DEC in sendi…",
    "2026-12-18T14:59Z operator-next +0: 18 Dec 15:3xZ: growth.json shows the Fri 18 Dec block in progress (51 ready, 1 shipped at the 15:10Z sending block); NEXT.md section 2 already holds Friday's l…",
    "2026-12-18T14:59Z demand-questions +0: 18 Dec 15:2xZ: drafts DEMAND.md ## Open holds 3 topics (help-refusal, Evanston lease before a move, staying home alone in winter) = the three-open limit of the…",
@@ -45928,8 +45926,7 @@
    "2026-12-14T17:13Z freshness +1: 14 Dec 2026: grepped main _dist guides for 2026 dollar figures without a 2027 counterpart and checked them against CMS CMCS bulletin 24 Nov 2026 (cib11242026.p…",
    "2026-12-14T14:40Z publish-ready +0: 14 Dec 14:40Z: the only drafts-only page, dementia-evenings-getting-harder-illinois (counts line, publish-ready after corrections, Corrections verified), is in…",
    "2026-12-14T14:40Z draft-review +0: 14 Dec 14:40Z: drafts b515724 (DEMAND.md only since c41127e) vs main: the one guide on drafts not on main, dementia-evenings-getting-harder-illinois, already h…",
-   "2026-12-14T13:42Z search-presence +0: 14 Dec, research web-search index (not Google), sub-agent: 'respite care evanston il' (care.com, visitingangels.com, seniorhousingnet.com, epl.org, rush.edu), …",
-   "2026-12-14T13:33Z live-accuracy +0: 14 Dec: quotecheck --all on main d6aa5a0 (every live guide; every live guide already has a packet in ops/reviews/live/): all quotations FOUND except (a) indepe…"
+   "2026-12-14T13:42Z search-presence +0: 14 Dec, research web-search index (not Google), sub-agent: 'respite care evanston il' (care.com, visitingangels.com, seniorhousingnet.com, epl.org, rush.edu), …"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
