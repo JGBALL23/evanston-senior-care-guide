@@ -507,6 +507,12 @@ SRC = {
                         'https://www.va.gov/health-care/how-to-apply/'),
     "va_90": ('VA.gov — $90 VA pension rate in a Medicaid-covered nursing facility',
               'https://www.va.gov/resources/90-va-pension-rate-if-youre-in-a-medicaid-covered-nursing-facility/'),
+    # 2026-12-18 (ESCG worker ACQ-1347): both read 18 Dec 2026, for older
+    # parents caring for an adult son or daughter with a disability.
+    "acl_nfcsp": ('U.S. Administration for Community Living \u2014 National Family Caregiver Support Program',
+                  'https://acl.gov/programs/support-caregivers/national-family-caregiver-support-program'),
+    "idhs_puns_faq": ('Illinois DHS \u2014 PUNS Frequently Asked Questions (Developmental Disabilities)',
+                      'https://dhs.illinois.gov/page.aspx?item=85196'),
     "idoa_caregiver": ('Illinois Department on Aging — Family Caregiver Support Program',
                        'https://ilaging.illinois.gov/programs/caregiver/program.html'),
     "idoa_crc": ('Illinois Department on Aging — Family and Caregiver Resource Centers',
@@ -4662,7 +4668,7 @@ GUIDES = [
         "bridge": ("Finding help for yourself as the caregiver is a different "
                "question from knowing whether your parent's needs have moved "
                "past what any amount of help at home can cover."),
-        "reviewed": "2026-12-13",
+        "reviewed": "2026-12-18",
         "listed": "2026-10-29",
         "title": "Illinois Family Caregiver Support Program, Explained",
         "h1": "Is there help for the caregiver, not just the parent, in Illinois?",
@@ -4684,7 +4690,8 @@ GUIDES = [
                    "statewide office &mdash; so the way in is the Senior "
                    "HelpLine, not a form."),
         "sources": srcs("idoa_caregiver", "idoa_crc", "idoa_crc2",
-                        "idoa_caregiver_links", "ageoptions_trualta", "nssc_caregiver"),
+                        "idoa_caregiver_links", "ageoptions_trualta", "nssc_caregiver",
+                        "acl_nfcsp", "idhs_puns_faq"),
         "body": [
             ("What the program actually is", [
                 "<p>The Illinois Department on Aging says this program grew "
@@ -4768,6 +4775,48 @@ GUIDES = [
                 "list applies in your case, that answer lives with your local "
                 "Area Agency on Aging or Caregiver Resource Center, not on a "
                 "page written in Springfield.</p>",
+            ]),
+            ("If you are an older parent caring for an adult son or daughter with a disability", [
+                "<p>Federal law counts a group of caregivers that the Illinois "
+                "Department on Aging&rsquo;s program page does not name. The U.S. "
+                "Administration for Community Living, which runs the National "
+                "Family Caregiver Support Program that this Illinois program "
+                "grew out of, lists among the caregivers eligible for its "
+                "services &ldquo;Older relatives, including parents, age 55 and "
+                "older providing care to adults ages 18-59 with "
+                "disabilities&rdquo;. The Department&rsquo;s page names caregivers "
+                "of an older person and grandparents and other relatives raising "
+                "children, and says nothing either way about a parent caring for "
+                "a grown son or daughter.</p>",
+                "<p>Near Evanston, the local respite is written for the care of "
+                "an older person. North Shore Senior Center&rsquo;s caregiver "
+                "support page says the person cared for &ldquo;Must be age 60 or "
+                "older or has a diagnosis of dementia or other degenerative "
+                "condition&rdquo;, and it does not mention adults with "
+                "developmental disabilities. So if you are in your seventies and "
+                "your son is in his forties, ask the center&rsquo;s Caregiver "
+                "Support line (below) or the Senior HelpLine what they can offer "
+                "you as the caregiver, and do not assume its respite list "
+                "covers your family.</p>",
+                "<p>Your son or daughter&rsquo;s own services come through a "
+                "different department. The Illinois Department of Human "
+                "Services describes PUNS as &ldquo;a database of Illinois "
+                "children, adolescents, and adults with developmental "
+                "disabilities who want or need developmental disability "
+                "services&rdquo;, and says that individuals and their family "
+                "&ldquo;must meet with their local Independent Service "
+                "Coordination (ISC) Agency to complete PUNS enrollment.&rdquo; "
+                "To find that agency it gives the IDHS Office Locator and a "
+                "phone line, <strong>1-888-DD-PLANS</strong> (1-866-226-6758 "
+                "TTY), which &ldquo;can connect your call to the ISC Agency "
+                "serving your area.&rdquo; The same page adds: &ldquo;Enrolling "
+                "on PUNS does not guarantee eligibility for services or that "
+                "services will be provided.&rdquo;</p>",
+                "<p>This matters for your own plans as much as your "
+                "child&rsquo;s. A parent weighing a move to senior living often "
+                "cannot settle it until there is a plan for the adult child who "
+                "lives at home, and that plan starts with the call above, so it "
+                "is worth making before a crisis rather than after one.</p>",
             ]),
             ("How to start", [
                 "<p>Call the <strong>Senior HelpLine</strong> on "
@@ -27334,7 +27383,8 @@ SOURCING_BODY = [
         "Affairs, the Internal Revenue Service for federal tax rules, the "
         "U.S. Department of Housing and Urban Development and the Consumer "
         "Financial Protection Bureau for federal housing-loan rules, the "
-        "Illinois statutes, the City of Evanston, the Village of Skokie, the Village of "
+        "U.S. Administration for Community Living for federal caregiver-program "
+        "rules, the Illinois statutes, the City of Evanston, the Village of Skokie, the Village of "
         "Morton Grove, Niles Township and the Housing Authority of "
         "Cook County, North Shore Senior Center for its own programs and "
         "contacts, plus the CareScout Cost of Care Survey for typical "
