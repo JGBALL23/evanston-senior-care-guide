@@ -800,6 +800,27 @@
    "priority": 2,
    "found_utc": "2026-12-17T22:59Z",
    "note": "Queued 17 Dec 23:0xZ behind ACQ-1303 and ACQ-1307 (daily cap of three new guides: 17 Dec already used)."
+  },
+  {
+   "id": "ACQ-1309",
+   "task": "Live-page improvement (review PR against main, lane search) to illinois-benefit-access-program, the site's top click page (Search Console read of 16 Dec: 438 impressions, 5 clicks, position 18.1): its section 'What this guide did not find' says no Department page states the license plate fee. The Department on Aging's own press release 25844 (ilaging.illinois.gov/press-release.25844.html, 28 Dec 2022, read 18 Dec 2026) says qualifying drivers 'will pay only $10 for their license plate stickers', 'a decrease from $24', under Public Act 102-0807 from 1 Jan 2023. FIRST confirm the fee is still $10 today from the statute 625 ILCS 5/3-806.3 on ilga.gov (403 from this cloud session on 18 Dec) or the Secretary of State's fee page (403 too), and check that 2026 bills SB3484 / HB4843 (104th GA, seen in results 18 Dec, not read) did not change it. If confirmed: replace the 'did not find' sentence with the sourced fee sentence (one vehicle per household stays), one PR, reader-verified per RECORDS. If no current official source can be read: update to waiting_on_data naming the read needed.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:bap-plate-fee-amount",
+   "evidence": "Search Console read 16 Dec 2026 (period 16 Nov-13 Dec): queries 'benefit access program license plate discount' 10 impr pos 16.6, 'dept of aging license plate discount' 8 at 39.5, 'illinois dept of aging license plate discount' 4 at 38.0, 'discount license plates illinois' 4 at 42.8; page /guides/illinois-benefit-access-program/ 438 impr, 5 clicks, pos 18.1. IDoA press release 25844 read 18 Dec 2026. Live text read in main build-guides.py 18 Dec 2026 (section 'What this guide did not find'). Audit packet ops/reviews/live/illinois-benefit-access-program.md row 11 recorded the gap.",
+   "expected_tour_acquisition_value": "Answers the dollar question that plate-discount searchers ask on the page that already earns the most search clicks; lifts its relevance for about 26 monthly plate-discount impressions now at positions 16-43 and keeps families who arrive there on a page that links the local routes.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Fee confirmed current from an official source read that day and a reader-verified review PR against main opened, or the task updated to waiting_on_data with the exact read that is missing.",
+   "score": 3.0,
+   "status": "waiting_on_data",
+   "priority": 2,
+   "found_utc": "2026-12-18T00:29Z",
+   "not_before_utc": "2026-12-19T01:00Z",
+   "note": "18 Dec 00:5xZ: worked at once. Confirmed from IDoA press release 25844 (28 Dec 2022): $10 sticker from 1 Jan 2023 under P.A. 102-0807. Current confirmation failed: ilga.gov statute 625 ILCS 5/3-806.3 and the Secretary of State fee page both answered 403 to this cloud session (WebFetch and curl); not retried. Two 2026 bills (SB3484, HB4843) appear in search results for the fee and were not readable. Needed: one read of the statute's current text (or ilsos.gov fees) from a session or browser that can open ilga.gov, then the one-sentence PR."
   }
  ],
  "completed": [
@@ -35348,9 +35369,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXB5SbUMs1HJyviYk",
-   "utc": "2026-12-18T00:26Z",
+   "utc": "2026-12-18T00:29Z",
    "since_utc": "2026-12-18T00:26Z",
-   "stock_ready_start": 146
+   "stock_ready_start": 146,
+   "current": {
+    "what": "ACQ-1309",
+    "since_utc": "2026-12-18T00:29Z"
+   },
+   "time_s": {
+    "tasks": 224,
+    "lab": 0,
+    "planning": 4
+   },
+   "mark_utc": "2026-12-18T00:29:48Z",
+   "deliverables": [
+    "lab:local-seo built task:ACQ-1309"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
@@ -44026,9 +44060,9 @@
     ],
     "owner_open": 7,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-17T23:31Z",
-    "last_plan_result": "17 Dec, this fire's payload is the same 16 Dec read (16 Nov-13 Dec). Checked the query list for decision-stage queries without a page: 'illinois assisted living ombudsman' (19 impressions, 45.9) has a page, /guides/illinois-long-term-care-ombudsman/ (live 200, in sitemap, title/description/canonica…",
-    "last_plan_run": "cse_014eaiSf8G3Qdkbp6vabeNmB"
+    "last_planned_utc": "2026-12-18T00:29Z",
+    "last_plan_result": "18 Dec 00:5xZ via lab look: GSC read 16 Dec; memory-care cluster held by PR #378, Medicare/VA under measurement; new: BAP plate-fee amount gap (ACQ-1309, waiting on a readable current statute)",
+    "last_plan_run": "cse_014eaiSbXB5SbUMs1HJyviYk"
    },
    {
     "id": "technical",
@@ -44488,6 +44522,7 @@
    }
   ],
   "log": [
+   "2026-12-18T00:29Z search +1: 18 Dec 00:5xZ via lab look: GSC read 16 Dec; memory-care cluster held by PR #378, Medicare/VA under measurement; new: BAP plate-fee amount gap (ACQ-1309, waiti…",
    "2026-12-17T23:59Z conversion +0: 18 Dec 00:0xZ: outcomes 28d: 6 tour-form views, 5 assessment starts, 2 checklist opens, all under the 30-visitor step threshold; tour form/assessment held to t…",
    "2026-12-17T23:59Z demand +0: 18 Dec 00:0xZ: DEMAND.md ## Open on drafts holds three topics (paratransit, stroke after rehab, parent refuses help), the cap of three; ACQ-1207/1236/1237/1257…",
    "2026-12-17T23:31Z distribution +0: 17 Dec: evidence read in this session's channel-yield sweep (scoreboard 11-17 Dec, per_tag, posting_cap, NEXT.md s1, growth.json): every slot to 4 Jan has fina…",
@@ -44526,8 +44561,7 @@
    "2026-12-16T03:22Z publish +0: 16 Dec 03:2xZ: every guide packet with a publish-ready verdict (and corrections verified) not yet on main is already in an open review PR (#335 adult-day-care-…",
    "2026-12-15T15:52Z build +0: 15 Dec: build evidence read with demand: same 4 candidates, none passes the gate; 3 guide PRs already wait in the next package (#335, #339, #342) and ACQ-1063 …",
    "2026-12-15T15:52Z demand +0: 15 Dec: DEMAND.md Open holds 1 topic (licensed places near Evanston). Fresh search for public family questions found 4 candidates: 3 covered or overlapping, 1 …",
-   "2026-12-15T15:49Z conversion +0: 15 Dec: 28-day scoreboard has 4 tour-form views, 4 assessment starts, 2 checklist opens, 0 inquiries: no step near the 30-visitor rule. Six conversion PRs open…",
-   "2026-12-15T15:49Z publish +0: 15 Dec 16:00Z: package #328 merged 15:29Z. Of 88 packets in ops/reviews, every publish-ready page is on main (discharge, rate-letter and planner sheets, tour q…"
+   "2026-12-15T15:49Z conversion +0: 15 Dec: 28-day scoreboard has 4 tour-form views, 4 assessment starts, 2 checklist opens, 0 inquiries: no step near the 30-visitor rule. Six conversion PRs open…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -65215,11 +65249,11 @@
      "clock_set": "16 Dec 2026, supervising session: due 2026-12-18T15:30Z (last real look 2026-12-14T23:29Z)"
     },
     "local-seo": {
-     "last_utc": "2026-12-14T22:49Z",
-     "run": "cse_014eaiScFyZ7AQLjE54hKGNe",
+     "last_utc": "2026-12-18T00:29Z",
+     "run": "cse_014eaiSbXB5SbUMs1HJyviYk",
      "project": null,
-     "result": "Lens local-seo, 14 Dec 2026 evening, beyond cadence (lens evidence unchanged; not re-read). Today's caps were already used: three new guides, the live-page PR allowance (#312, #314, #315) and the day's local-search improvement. So I built from what the lab already knows, the next step of the one local-seo candidate kept at 18:47 (ACQ-1060, adult day near Evanston; page one shows no independent guide). Candidates compared: (1) source pack for ACQ-1060: KEPT, because it saves the 15 Dec build its first reads and decides whether a new page is warranted; (2) build the guide tonight on a branch: r…",
-     "marker": null
+     "result": "Lab look, lens local-seo, 18 Dec 2026 (session cse_014eaiSbXB5SbUMs1HJyviYk). Question of my own inside the lens: which local or Illinois decision query has a page of ours near page one that misses the answer searchers want? Sources read today: Make's Search Console read in this session's fire payload (16 Dec 19:11Z, period 16 Nov-13 Dec); web results for 'dept of aging license plate discount illinois', 'Benefit Access license plate renewal $10 Illinois 2026' and the SOS fee query; ilaging.illinois.gov/press-release.25844.html; ilaging.illinois.gov/benefitsaccess/license-plate-discount.html; …",
+     "marker": "2026-12-16T19:11Z"
     },
     "retrospective": {
      "last_utc": "2026-12-17T23:30Z",
@@ -65262,6 +65296,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-18T00:29Z",
+     "run": "cse_014eaiSbXB5SbUMs1HJyviYk",
+     "lens": "local-seo",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1309"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lab look, lens local-seo, 18 Dec 2026 (session cse_014eaiSbXB5SbUMs1HJyviYk). Question of my own inside the lens: which local or Illinois decision query has a page of ours near page one that misses the answer searchers want? Sources read today: Make's Search Console read in this session's fire payload (16 Dec 19:11Z, period 16 Nov-13 Dec); web results for 'dept of aging license plate discount illinois', 'Benefit Access license plate renewal $10 Illinois 2026' and the SOS fee query; ilaging.illinois.gov/press-release.25844.html; ilaging.illinois.gov/benefitsaccess/license-plate-discount.html; ilga.gov 625 ILCS 5/3-806.3 (403); ilsos.gov fees page (403); main build-guides.py (BAP guide text); ops/research/page-one-local-searches-2026-12-03.md, retrospective-2026-12-17.md, ops/reviews/live/illinois-benefit-access-program.md; open PR list. Candidates weighed: (1) memory-care Evanston cluster (~80 impressions at 60-90): already in PR #378 awaiting Joseph; no second change. (2) Medicare/assisted living and VA caregiver zero-click giants: under measurement (ACQ-492 from 28 Dec, ACQ-620, ACQ-810, PR #380); nothing new. (3) NEW: the top click page (Benefit Access, pos 18.1) says no Department page gives the plate fee, while the Department's own release gives $10 (from $24) since 2023; plate-discount queries carry ~26 impressions at 16-43. Queued as ACQ-1309; its current-fee confirmation is blocked here by 403 on ilga.gov and ilsos.gov, so it waits for one readable statute read. Verdict: one small real candidate found and queued (ACQ-1309, waiting on a current-source read); nothing built this session because the fee cannot be confirmed current from a source this session can open."
+    },
     {
      "utc": "2026-12-17T23:30Z",
      "run": "cse_014eaiSf8G3Qdkbp6vabeNmB",
@@ -65997,19 +66044,6 @@
      "beyond_cadence": true,
      "minutes": 3,
      "result": "Lens objectives, 14 Dec 2026 (beyond cadence; earlier objectives reads today not repeated). Objective taken: Q1-2 (every decision-stage question an Evanston family searches has one page that answers it). Look outside today (sub-agent): searches for assisted living and memory care in Evanston, Skokie and Wilmette, Illinois Medicaid and cost questions, and tour-question pages (seniorliving.org Skokie and Wilmette pages, seniorly.com, miradorliving.com, thehacc.org, affordablehousingonline.com, caring.com memory-care questions, alz.org tip sheet, illinois.gov licensing page), checked against the live /guides/ index and sitemap. 21 questions covered; 4 not: (1) licensed assisted living in Skokie, Wilmette and neighbouring towns, and how to check a license: KEPT, local intent next to Evanston, IDPH is an official source; (2) shared housing vs assisted living establishment: dropped, niche, the license guide can carry it; (3) subsidized senior apartment waitlists: dropped for now, it does not lead toward an assisted living tour; (4) a memory care community's antipsychotic policy: dropped for now, no Illinois assisted living source found, needs a source read first. Built: DEMAND.md topic on drafts (commit c8d0b2d), for the build plan, not a fourth new guide today. Number: Search Console impressions for Skokie or Wilmette assisted living queries (baseline 0 recorded), read after the page is live."
-    },
-    {
-     "utc": "2026-12-14T18:03Z",
-     "run": "cse_014eaiSc1xwrNH789e3gvq8V",
-     "lens": "competitors",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1055"
-     ],
-     "beyond_cadence": true,
-     "minutes": 2,
-     "result": "Lens competitors, 14 Dec 2026 (beyond cadence; earlier reads today of directories, placement advisers and regional guides not repeated). Two looks outside today by sub-agents. (1) Holiday first-visit practices near Evanston: chestnutsquare.info Dec 2026 calendar (a marketing open house, public access not stated), Patch Glenview open house (Dec 2025, by reservation), presbyterianliving.org events (none now), seniorlifestyle.com short-term stays, benchmarkseniorliving.com winter respite as a trial, sunriseseniorliving.com holiday-visit page, firstlighthomecare.com printable, Patch Skokie 1 Dec 2026 (no senior-living open houses). (2) What a family gets after the first click: Sunrise (Book a Tour, email share, reply in 24 hours), Brookdale (ungated visit checklist and decision worksheet), Belmont Village Glenview (quiz, downloads), Arbor (gated checklist), CarePatrol (10-sign self-check on screen), A Place for Mom Evanston (cost on screen, advisor). Our two holiday guides read live: noticed-changes has a sibling share line, the holiday-week touring guide has none (main SHARE_GUIDES checked). Candidates: printable holiday checklist (live, PJ15); tour-while-in-town page (live); respite as first try (linked; PJ20 parked); list of communities' holiday events (dropped: presents particular communities, events not public); 'what happens next' after a tour request (dropped: would promise for Westminster Place); cost on screen (ACQ-890 waits on a source decision); sibling share line on the touring guide (KEPT). Built: task ACQ-1055 (review PR against main, one SHARE_GUIDES line, from 15 Dec 13:15Z because today's six fix PRs are used) and research note ops/research/holiday-first-visit-practices-2026-12-14.md."
     }
    ],
    "lenses": [
@@ -66149,7 +66183,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-17T23:30Z",
+    "last_utc": "2026-12-18T00:29Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
