@@ -844,22 +844,22 @@
    "note": "18 Dec 2026 (cse_014eaiScAxgJM2DEpqHjaG4Q): guide built and pushed to claude/guide-stroke-assisted-living-illinois, first commit 9c62948 from main bded404, final 22c4e3e after two correction rounds; packet Corrections verified (ACQ-1312 to ACQ-1316) (title 'After a Stroke: Home, Illinois Assisted Living or a Nursing Home?'). Checks: test.js 837/837; check-guides.js 9436 passed, 0 failed; check-citations.sh 6 dead, all pre-existing on main and not cited by this guide (the sixth, legalaidchicago, flaked and gave 200 to a direct curl); check-mobile-nav SKIPPED (websockets missing); quotecheck 49/49 FOUND at 22c4e3e, 8 pages, 0 unreadable. PR NOT opened: the owner's three-new-guides-a-day limit was reached on 17 Dec Chicago. Next: after 12:00Z, count the day's new guides, then open the PR with the body in ops/improve/stroke-pr-body-2026-12-18.md (already carries the reader results; update the quotecheck line to 49/49), and move the DEMAND.md stroke line to Done on drafts."
   },
   {
-   "id": "ACQ-1317",
-   "task": "Review senior-transportation-evanston under the review rules (branch claude/guide-senior-transportation-evanston, commit 4ef361c)",
+   "id": "ACQ-1318",
+   "task": "Correct senior-transportation-evanston on branch claude/guide-senior-transportation-evanston: apply all 6 required corrections and the 7 recommended additions of ops/reviews/senior-transportation-evanston.md in one commit",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:senior-transportation-evanston",
+   "key": "correct:senior-transportation-evanston:4ef361c",
    "priority": 1,
-   "evidence": "build commit 4ef361c2282240a4e2ee1945e74f791d9238d07e on claude/guide-senior-transportation-evanston (ACQ-1310, 18 Dec 2026)",
-   "expected_tour_acquisition_value": "quality gate before publication",
+   "evidence": "packet ops/reviews/senior-transportation-evanston.md (ACQ-1317, 18 Dec 2026), verdict publish-ready after corrections",
+   "expected_tour_acquisition_value": "clears the page for the package",
    "impact": 3,
    "confidence": 4,
    "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/senior-transportation-evanston.md with its counts and verdict",
+   "done_when": "one commit on the branch applying every correction and addition, checks and quotecheck pass; verify task queued",
    "status": "ready",
-   "found_utc": "2026-12-18T01:41Z"
+   "found_utc": "2026-12-18T01:45Z"
   }
  ],
  "completed": [
@@ -34493,6 +34493,30 @@
    },
    "done_utc": "2026-12-18T01:42Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1317",
+   "task": "Review senior-transportation-evanston under the review rules (branch claude/guide-senior-transportation-evanston, commit 4ef361c)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:senior-transportation-evanston",
+   "priority": 1,
+   "evidence": "build commit 4ef361c2282240a4e2ee1945e74f791d9238d07e on claude/guide-senior-transportation-evanston (ACQ-1310, 18 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/senior-transportation-evanston.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-18T01:41Z",
+   "result": "Independent reader (agent with a fresh context, this session) reviewed commit 4ef361c on claude/guide-senior-transportation-evanston: 24/24 quotations FOUND, 7 pages readable and re-read in full, all internal links on main. 44 claims scope-checked, 9 scope defects in 6 corrections: the Medicare ambulance quotation cut before its hospital/CAH/REH/SNF condition; Original Medicare (Part B) rules presented for every Medicare parent (add MA rules from the compare page); Medicaid 'arranges' rides only for managed care; the HFS 1-855 line's purpose; Access Evanston's income condition; the City's questions number (Senior Services 847-866-2919). 7 recommended additions. Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/senior-transportation-evanston.md"
+   },
+   "done_utc": "2026-12-18T01:45Z"
   }
  ],
  "blocked": [],
@@ -34503,7 +34527,7 @@
   "picked": "ACQ-1309 waiting_on_data",
   "why": "Worked: lab look queued ACQ-1309 (BAP plate fee, waiting on current source); congregation stock class empty; stopped: no-worthwhile-work; resume: due items 01:00Z"
  },
- "last_verified_action": "ACQ-1237 done 2026-12-18T01:42Z: DEMAND.md entry added on drafts (ae34396, 18 Dec 2026) under ## Open: a renting parent's lease when moving into assisted living or a nursing home, with the evi…",
+ "last_verified_action": "ACQ-1317 done 2026-12-18T01:45Z: Independent reader (agent with a fresh context, this session) reviewed commit 4ef361c on claude/guide-senior-transportation-evanston: 24/24 quotations FOUND, 7…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35560,16 +35584,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScAxgJM2DEpqHjaG4Q",
-   "utc": "2026-12-18T01:42Z",
+   "utc": "2026-12-18T01:45Z",
    "since_utc": "2026-12-18T00:56Z",
    "stock_ready_start": 146,
    "productive_min": 16,
    "time_s": {
     "planning": 258,
-    "tasks": 2484,
+    "tasks": 2668,
     "lab": 19
    },
-   "mark_utc": "2026-12-18T01:42:01Z",
+   "mark_utc": "2026-12-18T01:45:05Z",
    "deliverables": [
     "review_packet:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md",
     "lab:seekers built task:ACQ-1311, task:ACQ-1310",
@@ -35577,8 +35601,13 @@
     "verification:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md",
     "correction:22c4e3e5e566a92a2201b1e2b16544a39ea241f1",
     "verification:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md",
-    "demand_topic:drafts ae34396"
-   ]
+    "demand_topic:drafts ae34396",
+    "review_packet:ops/reviews/senior-transportation-evanston.md"
+   ],
+   "current": {
+    "what": "ACQ-1318",
+    "since_utc": "2026-12-18T01:45Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
