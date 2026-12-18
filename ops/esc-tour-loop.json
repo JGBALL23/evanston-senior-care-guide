@@ -345,28 +345,6 @@
    "found_utc": "2026-12-14T01:03Z"
   },
   {
-   "id": "ACQ-1024",
-   "task": "check-illinois-inspection-records (live, position 9.6): one sourced passage on the two warnings Medicare puts on a nursing home, the abuse icon on Care Compare and CMS's Special Focus Facility list (with its candidate table): what each means in CMS's own words, how a family checks a home, the ombudsman as the second source; as a review PR",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:inspection-records-sff",
-   "priority": 3,
-   "evidence": "Read 14 Dec 2026 (sub-agent, re-read by the task that day): CMS nursing-homes page (cms.gov/medicare/health-safety-standards/certification-compliance/nursing-homes, 200) links 'SFF Posting with Candidate List - November 2026' (cms.gov/files/document/sff-posting-candidate-list-november-2026.pdf), Tables A current SFF, B graduated, C left Medicare/Medicaid, D candidates. CMS's words: 'a list of nursing homes that have a history of serious quality issues and are included in a special program to stimulate improvements in their quality of care'; 'this home is being closely monitored and will be inspected twice as often as other nursing homes'; 'We advise interpreting this information cautiously and supplementing it with information from the ombudsman's office'. One north-side Chicago home (ZIP 60640) is a Table D candidate; no Evanston or North Shore home is on any table. No IDPH or Ombudsman page explains the list to families. The live guide explains Care Compare's star ratings and IDPH violation reports but never the SFF list (grep of main's _dist, 14 Dec). Search Console (9 Dec read): 7 impressions at 9.6, a page near page one (P1 ladder). cms.gov is a primary host in check-guides.js. Open PR #90 also touches this guide: check for overlap first. ADDED 14 Dec (same sprint): Care Compare provider information (data.cms.gov dataset 4pq5-n9py, processing date 1 Nov 2026), read with ops/research/closure_watch.py --flags: 19 of the 72 nursing homes in the North Shore towns and north-side ZIPs near Evanston carry Medicare's abuse icon (Illinois: 185 of 663), one carries 'SFF Candidate'. Neither this guide nor nursing-homes-evanston mentions the abuse icon (grep of main's _dist, 14 Dec). So about one home in four that a family near here compares carries a warning the guide never explains.",
-   "expected_tour_acquisition_value": "a family comparing places before tours gets the one federal warning list it would otherwise miss, on a page near Google's first page; read by position and clicks at Make's reads and by tour-path steps from its landings",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main from claude/inspection-records-warnings: one passage after the star-rating passage that explains the abuse icon and the SFF list, including the candidate table, quoting CMS's or Medicare's own description and caution for each and naming no facility. A count ('about one in four homes near Evanston', with its date) may be used only if re-read that day with closure_watch.py --flags. Pages re-read that day and cited. No other change; if the guide's section changed in the last 28 days, wait and say so. Five checks and quotecheck pass; an independent reader checks the passage; the PR enters the next package",
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-14T02:08Z",
-   "waiting_for": "28-day window: the guide Care Compare section changed in 9ed1bc6 (2 Dec 2026); a new passage there waits until 30 Dec",
-   "held_until_before_1218": "2026-12-31T12:00Z",
-   "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first."
-  },
-  {
    "id": "ACQ-1050",
    "task": "2027 home equity limit on the live guide selling-parents-house-illinois-medicaid: it gives the Home Equity Limit as $752,000 for 2026 from the Department on Aging's 2026 standards sheet (the federal minimum). CMS's CMCS Informational Bulletin of 24 Nov 2026 (2027 SSI, Spousal Impoverishment and Medicare Savings Program Resource Standards, medicaid.gov cib11242026.pdf, fetched 14 Dec 2026) sets the 2027 home equity limits at a minimum of $780,000 and a maximum of $1,172,000, effective 1 Jan 2027. When the Department on Aging (or HFS) posts its 2027 standards, prepare one small tested review pull request against main (claude/home-equity-2027) adding the 2027 figure beside the 2026 one with its Illinois source sentence; if Illinois has not posted by the not_before date, cite the CMS bulletin for the federal minimum only, stating that Illinois uses the minimum only if an Illinois source says so.",
    "workstream": "technical",
@@ -35324,6 +35302,34 @@
     "ref": "PR #414"
    },
    "done_utc": "2026-12-18T18:54Z"
+  },
+  {
+   "id": "ACQ-1024",
+   "task": "check-illinois-inspection-records (live, position 9.6): one sourced passage on the two warnings Medicare puts on a nursing home, the abuse icon on Care Compare and CMS's Special Focus Facility list (with its candidate table): what each means in CMS's own words, how a family checks a home, the ombudsman as the second source; as a review PR",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:inspection-records-sff",
+   "priority": 3,
+   "evidence": "Read 14 Dec 2026 (sub-agent, re-read by the task that day): CMS nursing-homes page (cms.gov/medicare/health-safety-standards/certification-compliance/nursing-homes, 200) links 'SFF Posting with Candidate List - November 2026' (cms.gov/files/document/sff-posting-candidate-list-november-2026.pdf), Tables A current SFF, B graduated, C left Medicare/Medicaid, D candidates. CMS's words: 'a list of nursing homes that have a history of serious quality issues and are included in a special program to stimulate improvements in their quality of care'; 'this home is being closely monitored and will be inspected twice as often as other nursing homes'; 'We advise interpreting this information cautiously and supplementing it with information from the ombudsman's office'. One north-side Chicago home (ZIP 60640) is a Table D candidate; no Evanston or North Shore home is on any table. No IDPH or Ombudsman page explains the list to families. The live guide explains Care Compare's star ratings and IDPH violation reports but never the SFF list (grep of main's _dist, 14 Dec). Search Console (9 Dec read): 7 impressions at 9.6, a page near page one (P1 ladder). cms.gov is a primary host in check-guides.js. Open PR #90 also touches this guide: check for overlap first. ADDED 14 Dec (same sprint): Care Compare provider information (data.cms.gov dataset 4pq5-n9py, processing date 1 Nov 2026), read with ops/research/closure_watch.py --flags: 19 of the 72 nursing homes in the North Shore towns and north-side ZIPs near Evanston carry Medicare's abuse icon (Illinois: 185 of 663), one carries 'SFF Candidate'. Neither this guide nor nursing-homes-evanston mentions the abuse icon (grep of main's _dist, 14 Dec). So about one home in four that a family near here compares carries a warning the guide never explains.",
+   "expected_tour_acquisition_value": "a family comparing places before tours gets the one federal warning list it would otherwise miss, on a page near Google's first page; read by position and clicks at Make's reads and by tour-path steps from its landings",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main from claude/inspection-records-warnings: one passage after the star-rating passage that explains the abuse icon and the SFF list, including the candidate table, quoting CMS's or Medicare's own description and caution for each and naming no facility. A count ('about one in four homes near Evanston', with its date) may be used only if re-read that day with closure_watch.py --flags. Pages re-read that day and cited. No other change; if the guide's section changed in the last 28 days, wait and say so. Five checks and quotecheck pass; an independent reader checks the passage; the PR enters the next package",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-14T02:08Z",
+   "waiting_for": "28-day window: the guide Care Compare section changed in 9ed1bc6 (2 Dec 2026); a new passage there waits until 30 Dec",
+   "held_until_before_1218": "2026-12-31T12:00Z",
+   "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first.",
+   "result": "Review PR #415 (claude/inspection-records-cms-warnings, 13cc2c7): two paragraphs in check-illinois-inspection-records quoting Medicare booklet 02174 (abuse and special-focus symbols on Care Compare) and CMS's SFF posting of November 2026 (candidate table; CMS's suggestions to families considering admission: ask staff, call the State Ombudsman), both read 18 Dec 2026; 2 new SRC entries. Suites: build ok, test.js 837/837, check-guides.js 9589/0, quotecheck 12/12 FOUND. Independent reader (agent in cse_014eaiSbvgwZexrjwWT5kFU3): word for word, same scope; Corrections verified.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #415"
+   },
+   "done_utc": "2026-12-18T18:54Z"
   }
  ],
  "blocked": [],
@@ -35334,7 +35340,7 @@
   "picked": "ACQ-1309 done (PR #394), ACQ-1332 done (reader reopened 93a678a for scope; corrected in 2746899), ACQ-1333 done (corrections verified)",
   "why": "Worked: PR #394 gives the top click page (Benefit Access) the $10 plate fee from the statute, reader-verified; Mon 21 Dec send list ordered; +1 stock email; stopped: no-worthwhile-work; resume: 19:03Z search-console sweep or a new read/reply"
  },
- "last_verified_action": "ACQ-451 done 2026-12-18T18:54Z: Review PR #414 (claude/ltc-claim-denial-partnership, ef20359): two sourced additions to long-term-care-insurance-assisted-living-illinois read on ftp.ilga.gov …",
+ "last_verified_action": "ACQ-1024 done 2026-12-18T18:54Z: Review PR #415 (claude/inspection-records-cms-warnings, 13cc2c7): two paragraphs in check-illinois-inspection-records quoting Medicare booklet 02174 (abuse and…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36420,12 +36426,13 @@
     "pr:PR #412",
     "pr:PR #413",
     "verdict:naccra.com 403 on 2026-12-18; check-guides.js PRIMARY_HOSTS",
-    "pr:PR #414"
+    "pr:PR #414",
+    "pr:PR #415"
    ],
    "time_s": {
-    "tasks": 1721
+    "tasks": 1739
    },
-   "mark_utc": "2026-12-18T18:54:41Z",
+   "mark_utc": "2026-12-18T18:54:59Z",
    "current": {
     "what": "ACQ-1346",
     "since_utc": "2026-12-18T18:52Z"
@@ -45133,9 +45140,10 @@
      410,
      411,
      413,
-     414
+     414,
+     415
     ],
-    "owner_open": 14,
+    "owner_open": 15,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-18T17:27Z",
     "last_plan_result": "18 Dec 17:3xZ: second by outcomes (13). This fire's Search Console payload is again the 16 Dec 19:11Z read (16 Nov-13 Dec) planned at 15:57Z and on 17 Dec; every page-level candidate already holds a dated task (ACQ-1309 BAP, ACQ-1072 who-to-call, ACQ-492, PJ01 parked to 9 Jan). Nothing new to gate.",
