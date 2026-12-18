@@ -34746,6 +34746,28 @@
    "lesson": "The task's original evidence (official pages and a coverage gap) is not the evidence DEMAND.md accepts; autocomplete read the same day supplied it.",
    "done_utc": "2026-12-18T13:16Z",
    "minutes": 14
+  },
+  {
+   "id": "ACQ-1327",
+   "task": "Cut the daily package",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "package:20261218",
+   "priority": 1,
+   "evidence": "daily package rule",
+   "expected_tour_acquisition_value": "one approval a day puts finished work in front of families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
+   "status": "done",
+   "found_utc": "2026-12-18T14:00Z",
+   "result": "Package PR #392 (claude/package-20261218, head 3d593286, from main bded404f), cut 14:01Z: contains #388 (FIDE SNP MDSP 2027, 31 Dec deadline), #386 (bed-hold title), #387 (Morton Grove who-to-call), #389 (senior transportation Evanston), #390 (stroke guide); #389 and #390 joined by a SOURCES-LIST UNION (whole entries added at the end of GUIDES and RELATED; file parses; each page's built HTML identical to its branch). Suites: test.js 837/837, check-guides 9589/0, test_paying_nav 1046494/0, direct_inquiry 29/29, 9 .mjs and 10 .py suites pass; second build leaves status empty. OUT: #391 (collides with #387 in changed lines); #344 #358 #359 #360 #366 #368 #369 #372 #374 #377 #380 #382 conflict with main itself since #385. Excluded #307 #378 #384. controller/package and owner_review_needed line 1 rewritten; publish lane open_prs [392].",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #392"
+   },
+   "done_utc": "2026-12-18T14:01Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -34756,7 +34778,7 @@
   "picked": "ACQ-1310 done (PR #389); ACQ-1311 done (PR #390); ACQ-1303 done (PR #391); ACQ-1322 done (review); ACQ-1325 done (reopened 2, fixed fc4008af); ACQ-1326 done (verified); ACQ-1207 dropped (covered); ACQ-1307/1308 to 19 Dec; ACQ-1323/1324 added for 19/20 Dec",
   "why": "Worked: 3 review PRs (#389 rides, #390 stroke, #391 Wilmette who-to-call, reader-verified); stopped: no-worthwhile-work; resume: package cut 14:00Z"
  },
- "last_verified_action": "ACQ-1236 done 2026-12-18T13:16Z: DEMAND.md ## Open on drafts now holds the winter topic (commit b54920f, pushed 13:16Z, outside 10:45-13:15): 'Can my parent safely stay home alone in Evanston …",
+ "last_verified_action": "ACQ-1327 done 2026-12-18T14:01Z: Package PR #392 (claude/package-20261218, head 3d593286, from main bded404f), cut 14:01Z: contains #388 (FIDE SNP MDSP 2027, 31 Dec deadline), #386 (bed-hold t…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -34791,7 +34813,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE: nothing to merge. The package of 17 Dec was merged by the supervising session at 15:30Z as #385 (5 new guides, 11 corrections and additions) and is published by the publish task. Two parts of it wait for you: line D.",
+  "PACKAGE 18 Dec (one merge, 3 minutes): merge #392. It holds the FIDE SNP guide's 2027 plan list and the 31 Dec deadline for CountyCare and Blue Cross members to choose a new plan (#388, time-critical), three new guides (rides for a parent who no longer drives in Evanston #389; after a stroke: home, assisted living or a nursing home #390; who to call in Morton Grove #387) and the bed-hold guide's title (#386); nothing touches the tour form, privacy notice, tracking or how Westminster Place appears; every suite passes. After the merge the publish task puts it live by itself. Left out: #391 Wilmette (collides with #387, next package) and 12 verified pull requests that conflict with main since #385 (listed in #392's OUT).",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "C. Tag by arrival channel (a) the two tour-form views and (b) the payment tool's start and finish: the tour-form beacons and the payment tool beacons get the same ?s=<channel> the other tour-path beacons already carry, so each can be read by the post or email that brought the family (the goal's number 2). Yes = the code of C (ACQ-1009: two app.js beacon calls, two test.js tracking lines re-pinned; built and passing 13 Dec) and of #307 (paying-nav.js; left out of today's package because the privacy notice would otherwise be untrue), plus ONE changed sentence in the privacy notice's list ('How visits are counted'), which would then read word for word: “The same one-word note of how you arrived is also attached when you start the questions, open the tour questions, click the tour checklist link, finish the questions, open the tour-inquiry form, submit the form, start or finish the payment navigator, or click through to Westminster Place.” Nothing else in the notice changes; no new data, no cookie, no field or consent change. 1 minute. Tried: every other tour-path step is already tagged; stopped by: what the privacy notice says is yours. Checked 15 Dec (ACQ-1076): with C, every tour-path step carries the note; nothing else needs a change to the notice.",
   "D. What the State's record says about named communities. Two finished pieces wait, both read from IDPH's public licensing lookup, nothing ranked or recommended: (1) #378 changes the Evanston list page: its title and first lines would say which three of the four establishments show an Alzheimer's Special Care Program on their record (Highlands at Westminster Place is the one that does not), and each row would print its license status (three Active; one, Trulee Evanston, Probationary, as the worker read it on 17 Dec; under 210 ILCS 9/40 that is the license a new licensee gets, but a reader can take it for a penalty). (2) #384 is a new page with the nine licensed establishments in Glenview, Lincolnwood, Morton Grove, Niles and Wilmette and the same record fields (two show Probationary). Yes = both go into the next package; 'without license status', 'Evanston only' or 'no' = say which. 1 minute. Tried: both are built and passed their checks; stopped by: naming communities beyond the one Evanston list, and what your site says about your employer and its neighbours, is yours.",
@@ -35813,27 +35835,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb2uUAQEmi1tSNjZiN",
-   "utc": "2026-12-18T13:23Z",
+   "utc": "2026-12-18T14:01Z",
    "since_utc": "2026-12-18T12:56Z",
    "stock_ready_start": 146,
-   "productive_min": 15,
+   "productive_min": 16,
    "time_s": {
     "planning": 333,
     "discovery: nothing found": 90,
-    "tasks": 820,
+    "tasks": 3444,
     "lab": 13,
     "projects": 36
    },
-   "mark_utc": "2026-12-18T13:17:32Z",
+   "mark_utc": "2026-12-18T14:01:16Z",
    "deliverables": [
     "demand_topic:drafts b54920f",
     "lab:calendar built task:ACQ-1236",
-    "project:PJ23 investigate"
-   ],
-   "current": {
-    "what": "plan:partnerships",
-    "since_utc": "2026-12-18T13:17Z"
-   }
+    "project:PJ23 investigate",
+    "publish_pr:PR #392"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -44113,78 +44132,71 @@
   },
   "procedure": "v5 (14 Dec 2026): the text of v4.4.1 in a core (the Airtable field, 28,860 characters) and annexes (ops/procedure, printed per step with `annex NAME`); helper 4.12.1. Before it: v4.3.3 with the daily package and the independent reader (25 Nov 2026 15:29Z: a reviewer agent inside the session checks what the session wrote, so a check no l",
   "package": {
-   "pr": 385,
-   "branch": "claude/package-20261217b",
-   "head": "d1a41016",
-   "cut_utc": "2026-12-17T14:50Z",
+   "pr": 392,
+   "branch": "claude/package-20261218",
+   "head": "3d593286",
+   "cut_utc": "2026-12-18T14:01Z",
    "contains": [
-    347,
-    345,
-    346,
-    356,
-    361,
-    363,
-    364,
-    365,
-    370,
-    371,
-    373,
-    375,
-    376,
-    379,
-    381,
-    367
+    388,
+    386,
+    387,
+    389,
+    390
    ],
    "batch": 384,
-   "accuracy": 347,
+   "accuracy": null,
    "out": [
     {
-     "n": 369,
-     "why": "fixed (8f5fb47, verified) but its discharge-questions printable line collides with #367's in tools/discharge_questions_sheet.mjs; next package after this merge"
+     "n": 391,
+     "why": "collides with #387 in changed lines of build-guides.py and check-guides.js (town pages' shared sources sentence, link order, host list); clean with main alone; next package"
     },
     {
      "n": 344,
-     "why": "build-guides.py collides with another PR in this package (changes lines, not only additions); clean with main alone"
+     "why": "conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/discharge_questions_sheet.mjs; its branch needs a refresh on main first"
     },
     {
      "n": 358,
-     "why": "build-guides.py collides with another PR in this package (changes lines, not only additions); clean with main alone"
-    },
-    {
-     "n": 372,
-     "why": "build-guides.py collides with another PR in this package (changes lines, not only additions); clean with main alone"
-    },
-    {
-     "n": 377,
-     "why": "build-guides.py collides with another PR in this package (changes lines, not only additions); clean with main alone"
+     "why": "conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/discharge_questions_sheet.mjs; its branch needs a refresh on main first"
     },
     {
      "n": 359,
-     "why": "check-guides.js (test file) collides with another PR in this package; clean with main alone"
+     "why": "conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/discharge_questions_sheet.mjs; its branch needs a refresh on main first"
     },
     {
      "n": 360,
-     "why": "check-guides.js (test file) collides with another PR in this package; clean with main alone"
+     "why": "conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/discharge_questions_sheet.mjs; its branch needs a refresh on main first"
     },
     {
      "n": 366,
-     "why": "check-guides.js (test file) collides with another PR in this package; clean with main alone"
+     "why": "conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/discharge_questions_sheet.mjs; its branch needs a refresh on main first"
     },
     {
      "n": 368,
-     "why": "check-guides.js (test file) collides with another PR in this package; clean with main alone"
+     "why": "conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/discharge_questions_sheet.mjs; its branch needs a refresh on main first"
+    },
+    {
+     "n": 369,
+     "why": "conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/discharge_questions_sheet.mjs; its branch needs a refresh on main first"
+    },
+    {
+     "n": 372,
+     "why": "conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/discharge_questions_sheet.mjs; its branch needs a refresh on main first"
     },
     {
      "n": 374,
-     "why": "check-guides.js (test file) collides with another PR in this package; clean with main alone"
+     "why": "conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/discharge_questions_sheet.mjs; its branch needs a refresh on main first"
+    },
+    {
+     "n": 377,
+     "why": "conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/discharge_questions_sheet.mjs; its branch needs a refresh on main first"
     },
     {
      "n": 380,
-     "why": "check-guides.js (test file) collides with another PR in this package; clean with main alone"
+     "why": "conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/discharge_questions_sheet.mjs; its branch needs a refresh on main first"
     },
     {
      "n": 382,
-     "why": "check-guides.js (test file) collides with another PR in this package; clean with main alone"
+     "why": "conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/discharge_questions_sheet.mjs; its branch needs a refresh on main first"
     }
    ],
    "excluded": [
@@ -44201,14 +44213,12 @@
     324,
     383
    ],
-   "previous": {
-    "pr": 357,
-    "merged_utc": "2026-12-16T15:30Z"
-   },
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": [],
-   "merged_utc": "2026-12-17T15:30Z",
-   "supervisor_note": "2026-12-17T15:30Z supervising session: #383 was merged as #385 without #384 (a list naming establishments in five neighbouring towns: the owner's yes is needed, as its own text says) and without #378 (what the State's record says about the four named Evanston establishments, in the title, the first lines and each row: the owner decides). #385 = #383's branch at ff8eefbf plus one ordinary revert of the merge of #378 (d1a41016); main bded404f, tree 6199c8ee = the tree my suites and browser gate ran on. #383 is closed. Both held pull requests stay open and are in excluded until the owner answers line D; do not open their changes as other pull requests."
+   "previous": {
+    "pr": 385,
+    "merged_utc": "2026-12-17T15:30Z"
+   }
   },
   "next_discovery": "Next: 13:30Z lab lens open-field, 14:00Z daily package cut (now holding #389, #390, #391 among others), 19 Dec 12:00Z town pages Glenview, Rogers Park and Lincolnwood (ACQ-1307, 1308, 1323), 20 Dec Northbrook (ACQ-1324). Waiting on Joseph: ACQ-1009 (tour-form source tagging decision), ACQ-848 (supervising session, PJ03 post yield).",
   "addenda": [
@@ -44426,7 +44436,9 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
+    "open_prs": [
+     392
+    ],
     "owner_open": 0,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-17T14:34Z",
