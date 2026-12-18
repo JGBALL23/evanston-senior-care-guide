@@ -1477,7 +1477,12 @@ def report_view(d, now, cloud):
                "tours_confirmed": oc7.get("tours_confirmed"),
                "note": "qualified visits = genuine_visitors of the scoreboard; tour requests = its tour_requests (a "
                        "notification email or a POST answered 200); family inquiries are the same count until another "
-                       "way to ask exists; a date without a row is unmeasured, not zero"}
+                       "way to ask exists; a date without a row is unmeasured, not zero",
+               "comparability": "From 16 Dec 2026 (the owner's privacy rule of that day) visits are read from the host's "
+                                "totals for browser-class requests. Single visits are no longer classified, so the "
+                                "source 'other' holds automated and own checks that cannot be taken out one by one. A "
+                                "rise across that day is not growth: compare search, facebook and referral and the "
+                                "tour-path steps, never the total."}
     except Exception as e:
         res = {"error": "scoreboard not readable: %s" % e}
     rv = pl.get("revenue") if isinstance(pl.get("revenue"), dict) else {}
