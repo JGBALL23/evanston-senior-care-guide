@@ -1472,9 +1472,13 @@ def report_view(d, now, cloud):
     try:
         oc1, oc7 = outcomes_view(cloud, now, 1), outcomes_view(cloud, now, 7)
         res = {"yesterday_and_today": oc1["window"], "last_7_days": oc7["window"], "the_7_days_before": oc7["previous"],
-               "placements_live": (oc7.get("referrals") or {}).get("placements_live"),
+               "pages_of_others_that_list_the_guide": (oc7.get("referrals") or {}).get("placements_live"),
                "replies_from_organisations": (oc7.get("referrals") or {}).get("org_replies"),
                "tours_confirmed": oc7.get("tours_confirmed"),
+               "families_placed_confirmed": "not recorded: no file holds a confirmed move-in; only the owner or a community can confirm one",
+               "two_meanings_of_placement": "The files' word 'placement' (placements_live) means a page of another "
+                                            "organisation that lists the guide. A family placed in a community is a "
+                                            "different thing and is not measured anywhere yet. Never report the first as the second.",
                "note": "qualified visits = genuine_visitors of the scoreboard; tour requests = its tour_requests (a "
                        "notification email or a POST answered 200); family inquiries are the same count until another "
                        "way to ask exists; a date without a row is unmeasured, not zero",
