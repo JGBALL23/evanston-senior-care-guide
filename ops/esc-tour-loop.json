@@ -35509,6 +35509,36 @@
     "ref": "PR #391"
    },
    "done_utc": "2026-12-18T20:32Z"
+  },
+  {
+   "id": "ACQ-1353",
+   "task": "Re-cut the Wilmette who-to-call page of PR #391 from current main (it conflicts in check-guides.js and build-guides.py with #387, merged in package #392), word for word, read again by the independent reader; open the review PR.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "priority": 1,
+   "key": "recut:391",
+   "evidence": "ACQ-1352 (18 Dec 20:3xZ): #391 dirty after #392 merged 15:17Z; test-file conflict not resolvable in place.",
+   "expected_tour_acquisition_value": "Gets a verified first-call page for a North Shore town of about 28,000 to a state Joseph can merge in one click.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main from current main with all suites and quotecheck passing and every changed sentence read by an independent reader",
+   "status": "done",
+   "found_utc": "2026-12-18T20:34Z",
+   "result": "PR #417 (claude/wilmette-who-to-call-r2) opened 18 Dec: the #391 page cut again from main after #392; SRC, GUIDES, RELATED, CARDS, sourcing line and check-guides.js (wilmette.gov kept beside mortongroveil.org) applied by script word for word; built page diffed against #391's: one line differs, the bridge, rewritten because it duplicated Morton Grove's and failed 'every bridge is written for its own topic'. New bridge read by an independent reader (sub-agent, fresh context): holds (noted the page also lists statewide lines; minor, not false). check-guides 9667/0, test.js 837/837, mobile nav pass, quotecheck 28/28 found, 11 pages, every cited URL 200. #391 left open for Joseph; body says #417 replaces it.",
+   "verdicts": [
+    {
+     "target": "PR #391",
+     "verdict": "superseded by #417 (Joseph closes)"
+    }
+   ],
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #417"
+   },
+   "done_utc": "2026-12-18T20:34Z"
   }
  ],
  "blocked": [],
@@ -35519,7 +35549,7 @@
   "picked": "none worked; ACQ-848 and ACQ-1009 still waiting_on_owner",
   "why": "Worked: planned demand and search (+0, no new evidence), one competitors lab look (empty sprint); stopped: no-worthwhile-work; resume: monitor 20:58Z or a new Search Console read"
  },
- "last_verified_action": "ACQ-1352 done 2026-12-18T20:32Z: PR #391 (Wilmette who-to-call) merged with origin/main in a clone 18 Dec 20:3xZ: conflicts in build-guides.py (SRC and GUIDES: Wilmette entries vs the merged M…",
+ "last_verified_action": "ACQ-1353 done 2026-12-18T20:34Z: PR #417 (claude/wilmette-who-to-call-r2) opened 18 Dec: the #391 page cut again from main after #392; SRC, GUIDES, RELATED, CARDS, sourcing line and check-guid…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36577,22 +36607,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf2zYW9xjs1JHX4XE3",
-   "utc": "2026-12-18T20:32Z",
+   "utc": "2026-12-18T20:34Z",
    "since_utc": "2026-12-18T20:26Z",
    "stock_ready_start": 106,
    "productive_min": 1,
    "deliverables": [
     "lab:operations built packet:ops/tools/since_last.py, packet:ops/improve/proposals/2026-12-18-since-last-digest.md",
     "verdict:PR #378",
-    "verdict:PR #391"
+    "verdict:PR #391",
+    "publish_pr:PR #417"
    ],
    "time_s": {
     "lab": 165,
     "planning": 20,
     "monitor": 145,
-    "tasks": 39
+    "tasks": 194
    },
-   "mark_utc": "2026-12-18T20:32:09Z",
+   "mark_utc": "2026-12-18T20:34:44Z",
    "current": {
     "what": "plan:search",
     "since_utc": "2026-12-18T20:29Z"
@@ -45344,7 +45375,8 @@
      398,
      404,
      391,
-     416
+     416,
+     417
     ],
     "owner_open": 25,
     "cooldown_until_utc": "",

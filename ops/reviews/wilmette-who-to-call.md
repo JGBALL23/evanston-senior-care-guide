@@ -108,3 +108,5 @@ Commit fc4008af on claude/guide-wilmette-who-to-call, read in /tmp/reader-wilmet
 Quotations checked: 28. Claims scope-checked: 4. Scope defects: 0. Corrections required: 0.
 Corrections verified
 Reader: agent in cse_014eaiSdWv1PtHvYY6zZDtXk
+
+Re-cut 18 Dec 2026 (cse_014eaiSf2zYW9xjs1JHX4XE3): PR #417 from current main replaces #391; page word for word except the bridge sentence (duplicate of Morton Grove), now "These Wilmette and North Shore numbers tell you whom to call; they cannot tell you how much daily help your parent needs now." Corrections verified: 2026-12-18, independent automated reader (sub-agent): holds.
