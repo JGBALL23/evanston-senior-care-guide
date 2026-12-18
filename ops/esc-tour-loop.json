@@ -35666,9 +35666,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbjg9vx5npGYSSAZcT",
-   "utc": "2026-12-18T03:11Z",
+   "utc": "2026-12-18T03:12Z",
    "since_utc": "2026-12-18T03:11Z",
-   "stock_ready_start": 146
+   "stock_ready_start": 146,
+   "current": {
+    "what": "plan:search",
+    "since_utc": "2026-12-18T03:12Z"
+   },
+   "time_s": {
+    "planning": 119
+   },
+   "mark_utc": "2026-12-18T03:12:59Z"
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
@@ -44345,9 +44353,9 @@
     ],
     "owner_open": 7,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-18T01:00Z",
-    "last_plan_result": "18 Dec 2026: GSC 16 Nov-13 Dec (Make read 16 Dec) checked for ladder gaps without a queued or recent task: Medicare/assisted-living cluster on does-medicare-pay-for-senior-care worked through PR #93/#167/#198 and backlinks #176 (measure first); al-evanston cost first screen queued as ACQ-1025; 'ass…",
-    "last_plan_run": "cse_014eaiScAxgJM2DEpqHjaG4Q"
+    "last_planned_utc": "2026-12-18T03:12Z",
+    "last_plan_result": "GSC read of 16 Dec (period 16 Nov-13 Dec, Make payload) checked query by query against queue/completed keys and live pages: Medicare-assisted-living cluster (does-medicare-pay-for-senior-care, 1631 impr, pos 37.9) changed in PR #198/#236 and inside its measurement window; CMS-10106 already in title…",
+    "last_plan_run": "cse_014eaiSbjg9vx5npGYSSAZcT"
    },
    {
     "id": "technical",
@@ -44807,6 +44815,7 @@
    }
   ],
   "log": [
+   "2026-12-18T03:12Z search +0: GSC read of 16 Dec (period 16 Nov-13 Dec, Make payload) checked query by query against queue/completed keys and live pages: Medicare-assisted-living cluster (d…",
    "2026-12-18T02:28Z partnerships +0: 18 Dec 02:31Z: ACT items D-weak-ties, D-medicare-home-health, D-stephen-ministry and R14 all carry dated handoffs (3-17 Dec); operator stock holds 146 of 150 w…",
    "2026-12-18T02:28Z distribution +0: 18 Dec 02:30Z: growth.json holds 36 post_text items ready (holiday and rate posts booked per group into 6 Jan at the 7-day gap, plus unassigned January texts) …",
    "2026-12-18T01:00Z search +0: 18 Dec 2026: GSC 16 Nov-13 Dec (Make read 16 Dec) checked for ladder gaps without a queued or recent task: Medicare/assisted-living cluster on does-medicare-pa…",
@@ -44845,8 +44854,7 @@
    "2026-12-17T02:42Z build +0: 17 Dec 02:5xZ: evidence read: Make's Search Console read of 16 Dec (already worked by the search-demand lens 16 Dec 19:33Z, no new read since), the queue (buil…",
    "2026-12-16T15:34Z demand +0: 16 Dec 15:3xZ: DEMAND.md ## Open on drafts holds three worker topics (the limit; read 15:2xZ); no Search Console read newer than 9 Dec; today's public-question…",
    "2026-12-16T15:09Z publish +0: 16 Dec: the new guides go to main as their own review PRs (#358-#361), each reviewed and verified there; the package PR #357 is open for today's cut. No drafts…",
-   "2026-12-16T15:09Z build +0: 16 Dec 15:3xZ: five guides built today (PRs #352, #358, #359, #360, #361); under the CAPACITY rule a further page idea today goes to DEMAND.md, not a build tas…",
-   "2026-12-16T03:22Z build +0: 16 Dec 03:2xZ: no evidence newer than the 15 Dec 15:52Z pass: drafts has no commit since then (no new DEMAND entry), the only Search Console data is the 9 Dec …"
+   "2026-12-16T15:09Z build +0: 16 Dec 15:3xZ: five guides built today (PRs #352, #358, #359, #360, #361); under the CAPACITY rule a further page idea today goes to DEMAND.md, not a build tas…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
