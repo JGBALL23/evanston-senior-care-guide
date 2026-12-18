@@ -1015,6 +1015,10 @@ SRC = {
             'https://www.medicare.gov/coverage/physical-therapy-services'),
     "mirf": ('Medicare.gov — Inpatient rehabilitation care',
              'https://www.medicare.gov/coverage/inpatient-rehabilitation-care'),
+    # Stroke guide, 18 Dec 2026 (ESCG worker ACQ-1311): read with WebFetch and
+    # curl on medicare.gov; swallowing and cognitive skills, Part B cost, no cap.
+    "mslp": ('Medicare.gov — Speech-language pathology services',
+             'https://www.medicare.gov/coverage/speech-language-pathology-services'),
     "cms_awv_hcp": ('CMS — Annual Wellness Visit (guidance for health care providers)',
                     'https://www.cms.gov/medicare/coverage/preventive-services/medicare-wellness-visits/annual-wellness-visit'),
     "mappeal_status_change": ('Medicare.gov — Appeal a hospital status change (inpatient to observation)',
@@ -24698,6 +24702,316 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "stroke-assisted-living-or-nursing-home-illinois",
+        "bridge": ("Knowing what the rules allow after a stroke is a different "
+                   "question from knowing how much help your parent needs each day "
+                   "once rehab ends."),
+        "reviewed": "2026-12-18",
+        "title": "After a Stroke: Home, Illinois Assisted Living or a Nursing Home?",
+        "h1": "My parent had a stroke: after the hospital and rehab, can they go home, move to assisted living in Illinois, or do they need a nursing home?",
+        "desc": ("Medicare rehab first, then what an Illinois assisted living may "
+                 "not accept or keep, mapped to transfers, swallowing, speech and "
+                 "memory after a stroke."),
+        "intent": "parent had a stroke assisted living or nursing home Illinois after rehab",
+        "answer": ("<strong>Illinois law does not name stroke; it looks at the help "
+                   "your parent needs.</strong> For rehab first, Medicare "
+                   "pays for an inpatient rehabilitation facility when a provider "
+                   "certifies the need for intensive rehabilitation, and for a "
+                   "skilled nursing facility, in most cases, after a qualifying "
+                   "inpatient hospital stay of at least 3 days in a row. After that, "
+                   "the Assisted Living and Shared Housing Act bars an assisted living "
+                   "from accepting or keeping a person who, among other things, needs "
+                   "total assistance with 2 or more activities of daily living "
+                   "(transferring and eating are two of them) or needs more than one "
+                   "paid caregiver at a time for one of them (unless the Act&rsquo;s "
+                   "exception applies: it covers people with certain chronic "
+                   "conditions who can communicate their needs and do not need help "
+                   "with complex medical problems, where the community can meet their "
+                   "needs), cannot "
+                   "communicate their needs and has no "
+                   "appointed representative living there with a prior relationship to them, or needs gastrostomy "
+                   "feedings unless self-administered or given by a licensed health "
+                   "care professional. Medicare does not pay for long-term care in "
+                   "any of these settings."),
+        "sources": srcs("mirf", "msnf", "mslp", "ilcs_al_75_cur", "ilcs_al_10_cur",
+                        "iac_295_2000", "mhha", "mltc"),
+        "body": [
+            ("Who this page covers", [
+                "<p>This page is for a family whose parent has had a stroke and is "
+                "in hospital or in rehab, and who is being asked where the parent "
+                "will go next. It covers Original Medicare&rsquo;s rehab rules as "
+                "Medicare.gov states them, and the Illinois law for assisted living "
+                "and shared housing establishments. It is not medical advice: what "
+                "your parent can do now, and what may still improve, is a question "
+                "for your parent&rsquo;s doctors and therapists. If your parent is in "
+                "a Medicare Advantage plan, ask the plan what it covers and which "
+                "providers it uses.</p>",
+            ]),
+            ("Rehab first: a rehab hospital or a skilled nursing facility", [
+                "<p><strong>Inpatient rehabilitation facility.</strong> Medicare.gov "
+                "says Part A covers medically necessary care in an inpatient "
+                "rehabilitation facility or unit, and that &ldquo;Your health care "
+                "provider must certify that you have a medical condition requiring "
+                "intensive rehabilitation, continued medical supervision, and "
+                "coordinated care from your providers.&rdquo; Covered care includes "
+                "physical therapy, occupational therapy and speech-language "
+                "pathology. For each benefit period in 2026 it gives: days 1 to 60, "
+                "$0 a day after the $1,736 deductible ($1,776 in 2027); days 61 to "
+                "90, $434 a day ($444 in 2027); and &ldquo;Days 91-150: You pay "
+                "$868 each day ($888 in 2027) while using your 60 lifetime reserve "
+                "days.&rdquo; Then: &ldquo;After Day 150: You pay all costs.&rdquo; "
+                "Your parent does not pay that "
+                "deductible again if, for example, &ldquo;You&rsquo;re transferred "
+                "to an inpatient rehabilitation facility directly from an acute care "
+                "hospital.&rdquo;</p>",
+                "<p><strong>Skilled nursing facility (SNF).</strong> Under Original "
+                "Medicare, Medicare.gov says Medicare covers SNF care only after "
+                "&ldquo;a prior medically necessary inpatient hospital stay of at "
+                "least 3 days in a row&rdquo;, but Medicare.gov says your parent "
+                "&ldquo;may not need&rdquo; that 3-day stay if the doctor takes part "
+                "in an Accountable Care Organization approved for a &ldquo;Skilled "
+                "Nursing Facility 3-Day Rule Waiver&rdquo;, and to &ldquo;Always ask "
+                "your doctor or hospital staff if Medicare will cover your SNF "
+                "stay.&rdquo; It adds: &ldquo;Medicare "
+                "Advantage Plans may also waive the 3-day minimum inpatient hospital "
+                "stay.&rdquo; So in a plan, ask the plan. &ldquo;Time you spend at "
+                "the hospital under observation or in the emergency room before "
+                "you&#x27;re admitted doesn&#x27;t count toward the 3-day qualifying "
+                "inpatient hospital stay, even if you&#x27;re there overnight.&rdquo; "
+                "Without a qualifying stay, Medicare.gov says to &ldquo;ask if you can "
+                "get care in other settings (like home health care) or if any other "
+                "programs (like Medicaid or Veterans&rsquo; benefits) can cover your "
+                "SNF care.&rdquo; It also says your parent must enter the SNF &ldquo;within a "
+                "short time (generally 30 days) of leaving the hospital.&rdquo; A "
+                "doctor or other provider must decide that your parent needs daily "
+                "skilled care. Covered services include physical therapy, "
+                "occupational therapy and speech-language pathology services "
+                "&ldquo;(if they&#x27;re needed to meet your health goal)&rdquo;. "
+                "Under Original Medicare, for each benefit period in 2026: days 1 to "
+                "20, $0 a day after the "
+                "$1,736 deductible ($1,776 in 2027), which is not charged again if "
+                "already paid for a hospital stay in the same benefit period; days "
+                "21 to 100, $217 a day ($222 in 2027); after that, your parent pays "
+                "all costs. In a Medicare Advantage plan, Medicare.gov says: "
+                "&ldquo;you may be charged copayments during the first 20 "
+                "days.&rdquo; Check with the plan. Medicare.gov adds: &ldquo;Part A limits SNF coverage to "
+                "100 days in each benefit period.&rdquo; Coverage is not only for "
+                "getting better: one condition it lists is that &ldquo;You need "
+                "skilled nursing care or therapy to improve or maintain your current "
+                "condition, or to prevent or delay it from getting worse.&rdquo;</p>",
+                "<p>Medicare.gov also says: &ldquo;Many nursing homes also offer "
+                "skilled nursing facility care.&rdquo; A stay for rehab in a nursing "
+                "home is not the same as moving there for good. <a "
+                "href=\"/guides/rehab-hospital-or-nursing-home-rehab-medicare/\">Rehab "
+                "hospital or nursing home rehab?</a> compares the two benefits in "
+                "detail.</p>",
+            ]),
+            ("What the Illinois assisted living law looks at", [
+                "<p>Section 75 of the Assisted Living and Shared Housing Act begins: "
+                "&ldquo;No individual shall be accepted for residency or remain in "
+                "residence if the establishment cannot provide or secure appropriate "
+                "services&rdquo;. It then lists people who may not be accepted. The "
+                "list names needs, not diagnoses: stroke is not named in Section 75 "
+                "or in the Illinois Department of Public Health&rsquo;s residency "
+                "rule, 77 Ill. Adm. Code 295.2000. Section 10 of the Act defines the "
+                "term the list relies on: &ldquo;Activities of daily living&rdquo; "
+                "means &ldquo;eating, dressing, bathing, toileting, transferring, or "
+                "personal hygiene.&rdquo;</p>",
+                "<p>Below, each common area of need after a stroke is set beside the "
+                "item of Section 75(c) that speaks to it. Whether an item applies to "
+                "your parent depends on how much help they need, not on the "
+                "diagnosis.</p>",
+                "<p>One more item matters if your parent will still need nursing "
+                "after rehab. A person may not be accepted if &ldquo;the person "
+                "requires 5 or more skilled nursing visits per week for conditions "
+                "other than those listed in items (13) and (15) of this subsection "
+                "for a period of 3 consecutive weeks or more except when the course "
+                "of treatment is expected to extend beyond a 3-week period for "
+                "rehabilitative purposes and is certified as temporary by a "
+                "physician&rdquo;.</p>",
+            ]),
+            ("Transfers, walking and getting out in an emergency", [
+                "<p>A person may not be accepted if the person</p>"
+                '<ul class="res__list">'
+                "<li>&ldquo;requires total assistance with 2 or more activities of "
+                "daily living&rdquo;;</li>"
+                "<li>&ldquo;requires the assistance of more than one paid caregiver "
+                "at any given time with an activity of daily living&rdquo;;</li>"
+                "<li>&ldquo;requires more than minimal assistance in moving to a safe "
+                "area in an emergency&rdquo;.</li></ul>"
+                "<p>Transferring is one of the activities of daily living, so a "
+                "parent who needs two paid caregivers at once to move from bed to "
+                "chair falls within the second item, and a parent who needs total help with "
+                "transfers and with one other activity, such as dressing, falls "
+                "within the first. IDPH&rsquo;s rule explains minimal assistance: it "
+                "&ldquo;means that the resident is able to respond, with or without "
+                "assistance, in an emergency to protect themselves, given the "
+                "staffing and construction of the building&rdquo;. So ask each "
+                "community how its building and its night staffing affect that "
+                "answer.</p>",
+                "<p>Subsection (g) says those three items, and the catheter item, "
+                "&ldquo;shall not apply to a quadriplegic, paraplegic, or individual "
+                "with neuro-muscular diseases, such as muscular dystrophy and "
+                "multiple sclerosis, or other chronic diseases and conditions as "
+                "defined by rule if the individual is able to communicate his or her "
+                "needs and does not require assistance with complex medical "
+                "problems, and the establishment is able to accommodate the "
+                "individual&#x27;s needs.&rdquo; Neither the Act nor rule 295.2000 "
+                "names stroke there, and the exception is not a right to be "
+                "admitted: ask each community whether it would consider your parent "
+                "under it, and for its answer in writing.</p>",
+            ]),
+            ("Swallowing and feeding", [
+                "<p>Eating is an activity of daily living, so total help with eating "
+                "counts toward the &ldquo;total assistance with 2 or more activities "
+                "of daily living&rdquo; item above. A feeding tube is a separate "
+                "item: a person may not be accepted if the person &ldquo;requires "
+                "gastrostomy feedings unless self-administered or administered by a "
+                "licensed health care professional&rdquo;. Subsection (h) adds that, "
+                "for that item, &ldquo;a licensed health care professional may not "
+                "be employed by the owner or operator of the establishment, its "
+                "parent entity, or any other entity with ownership common to either "
+                "the owner or operator of the establishment or parent entity&rdquo;, "
+                "so the professional must come from outside that ownership, unless "
+                "your parent is admitted under a life care contract at a life care "
+                "facility that has both an assisted living establishment and a "
+                "skilled nursing facility: subsection (i) says &ldquo;Subsection (h) "
+                "is not applicable&rdquo; to those residents, and adds: &ldquo;A "
+                "licensed health care professional providing health-related or "
+                "supportive services at a life care assisted living or shared "
+                "housing establishment must be employed by an entity licensed by the "
+                "Department under the Nursing Home Care Act or the Home Health, Home "
+                "Services, and Home Nursing Agency Licensing Act.&rdquo; The Act "
+                "and the rule do not mention modified diets or thickened liquids; "
+                "ask each community what its kitchen and staff can do, in "
+                "writing.</p>",
+                "<p>For therapy, Medicare.gov says speech-language pathology "
+                "services provide evaluation and treatment to regain and strengthen "
+                "speech and language skills, and: &ldquo;This includes cognitive and "
+                "swallowing skills, or therapy to improve or maintain current "
+                "function or slow decline.&rdquo; For outpatient services, after the "
+                "Part B deductible your parent pays 20% of the Medicare-approved "
+                "amount, and &ldquo;There&#x27;s no limit on how much Medicare pays "
+                "for your medically necessary outpatient speech-language pathology "
+                "services in one calendar year.&rdquo;</p>",
+            ]),
+            ("Speech, language and communicating needs", [
+                "<p>A person may not be accepted if &ldquo;the person is not able "
+                "to communicate his or her needs and no resident representative "
+                "residing in the establishment, and with a prior relationship to the "
+                "person, has been appointed to direct the provision of "
+                "services&rdquo;. IDPH&rsquo;s rule words it as not able to "
+                "communicate their needs &ldquo;in any manner&rdquo;. Neither text names "
+                "aphasia or says how clearly a person must speak. If your parent communicates by gestures, a board or a "
+                "device, ask the community how its staff would learn and use "
+                "it.</p>",
+            ]),
+            ("Memory and thinking", [
+                "<p>Section 75 does not exclude dementia: its severe mental illness "
+                "item says that term &ldquo;does not mean Alzheimer&#x27;s disease "
+                "and other forms of dementia based on organic or physical "
+                "disorders&rdquo;. The item on posing &ldquo;a serious threat to "
+                "himself or herself or to others&rdquo; applies whatever the cause. "
+                "If memory or judgment has changed after the stroke, ask whether "
+                "the community offers a memory care unit and what it discloses "
+                "about it. <a "
+                "href=\"/guides/illinois-memory-care-assisted-living/\">Memory care "
+                "in Illinois assisted living</a> explains the extra rules.</p>",
+            ]),
+            ("If needs change after move-in", [
+                "<p>Subsection (d) says a resident with a condition on that list "
+                "&ldquo;shall have his or her residency terminated.&rdquo; Subsection "
+                "(e) says residency ends &ldquo;when services available to the "
+                "resident in the establishment are no longer adequate to meet the "
+                "needs of the resident&rdquo;, and that the community must tell the "
+                "resident and the resident&#x27;s representative, if any, "
+                "&ldquo;when there is a significant change in the resident&#x27;s "
+                "condition that affects the establishment&#x27;s ability to meet the "
+                "resident&#x27;s needs.&rdquo; A second stroke or a fall can change "
+                "the answer, so ask before you choose what the community would do "
+                "then. <a "
+                "href=\"/guides/illinois-assisted-living-involuntary-move-out/\">The "
+                "move-out guide</a> explains the notice and appeal rules.</p>",
+            ]),
+            ("When a nursing home is the setting", [
+                "<p>If your parent&rsquo;s needs fall within the Section 75(c) list "
+                "and no exception applies, a licensed assisted living establishment "
+                "may not accept them; the choices that remain include care at home "
+                "with help and a nursing home. A long stay in a nursing home is "
+                "paid differently from rehab there. Medicare.gov says: &ldquo;Long-term "
+                "care is different from skilled nursing facility care.&rdquo; It says "
+                "that Medicare and most health insurance &ldquo;don&rsquo;t pay for "
+                "long-term care services, including care in a nursing home or in "
+                "the community.&rdquo; It adds: &ldquo;Although you&rsquo;re not "
+                "eligible for long-term care under Medicare, you may be eligible for "
+                "it through Medicaid (if you meet eligibility requirements in your "
+                "state), or you can choose to buy private long-term care "
+                "insurance.&rdquo; <a "
+                "href=\"/guides/illinois-nursing-home-preadmission-screening/\">Illinois "
+                "nursing home pre-admission screening</a> explains the checks before "
+                "admission, and <a "
+                "href=\"/guides/illinois-medicaid-long-term-care/\">the Illinois "
+                "Medicaid long-term care guide</a> explains how Medicaid pays.</p>",
+            ]),
+            ("Going home with help", [
+                "<p>Medicare home health can continue therapy at home. Medicare.gov "
+                "lists physical therapy, occupational therapy and speech-language "
+                "pathology services, and home health aide care, including help with "
+                "walking and feeding, &ldquo;only if you&rsquo;re also getting "
+                "skilled nursing care, physical therapy, speech-language pathology "
+                "services, or occupational therapy at the same time&rdquo;. Your "
+                "parent must be homebound, which includes: &ldquo;You&rsquo;re "
+                "normally unable to leave your home and leaving takes a lot of "
+                "effort.&rdquo; Medicare does not pay for &ldquo;24-hour-a-day care "
+                "at your home&rdquo;, or for custodial or personal care when that is "
+                "the only care your parent needs. In most cases &ldquo;part-time or "
+                "intermittent&rdquo; means skilled nursing and home health aide "
+                "services &ldquo;up to 8 hours a day (combined), for a maximum of 28 "
+                "hours a week.&rdquo; Medicare.gov says: &ldquo;You pay nothing for "
+                "covered home health services.&rdquo; For Medicare-covered medical "
+                "equipment, after the Part B deductible, it says &ldquo;you pay 20% "
+                "of the Medicare-approved amount for Medicare-covered medical "
+                "equipment.&rdquo; In a Medicare Advantage plan or "
+                "another Medicare health plan, it says to &ldquo;check with your plan "
+                "for more information about your home health benefits.&rdquo; <a "
+                "href=\"/guides/medicare-home-health-care/\">The Medicare home health "
+                "guide</a> has the rest of the conditions, and <a "
+                "href=\"/guides/illinois-community-care-program/\">the Community Care "
+                "Program guide</a> explains the state&rsquo;s in-home help.</p>",
+            ]),
+            ("When rehab says your parent cannot live alone", [
+                "<p>Two existing guides cover what to do next, so they "
+                "are not repeated here: <a "
+                "href=\"/guides/hospital-discharge-not-safe-to-go-home/\">The "
+                "hospital says my parent is ready to leave, but they can&rsquo;t "
+                "safely go home</a> covers the discharge plan and your part in it, "
+                "and <a "
+                "href=\"/guides/medicare-fast-appeal-hospital-rehab-discharge/\">Discharged "
+                "too soon? How a Medicare fast appeal works</a> covers the notices "
+                "and deadlines if you think Medicare-covered care is ending too "
+                "early.</p>",
+                "<ul>"
+                "<li>Ask the therapists which tasks your parent cannot yet do safely "
+                "alone (transfers, the toilet, meals, medicines, getting out in an "
+                "emergency), and whether one helper or two is needed. Those are the "
+                "facts Section 75 turns on.</li>"
+                "<li>Ask an assisted living community to assess your parent before "
+                "discharge if it can, and ask how it applies Section 75 to them, in "
+                "writing.</li>"
+                "<li>If home is the plan, ask who will order home health. Medicare.gov "
+                "says that if your parent&rsquo;s provider decides they need it, "
+                "&ldquo;they should give you a list of agencies that serve your "
+                "area&rdquo;.</li>"
+                "</ul>",
+                "<p>If you are still working out whether assisted living, a nursing "
+                "home or more help at home fits best, the free <a "
+                "href=\"/\">six-question assessment</a> on this site walks through "
+                "that question. It asks for no name, no email and no phone number "
+                "to see results, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -25379,7 +25693,9 @@ RELATED = {
         "home-care-or-assisted-living-illinois",
         "assisted-living-tax-deduction-parent"],
     "rehab-hospital-or-nursing-home-rehab-medicare": [
-        "does-medicare-pay-for-senior-care",
+        # 18 Dec 2026 (ESCG worker ACQ-1311): the stroke guide replaces
+        # does-medicare-pay-for-senior-care here (it keeps four inbound links).
+        "stroke-assisted-living-or-nursing-home-illinois",
         "medicare-fast-appeal-hospital-rehab-discharge",
         "hospital-discharge-not-safe-to-go-home"],
     # 2026-11-30: adult day care guide (publish batch 20261130-1); named from
@@ -25667,7 +25983,9 @@ RELATED = {
     "heart-failure-assisted-living-or-nursing-home-illinois": [
         "parkinsons-assisted-living-or-nursing-home-illinois",
         "rehab-hospital-or-nursing-home-rehab-medicare",
-        "assisted-living-medication-help-illinois"],
+        # 18 Dec 2026 (ESCG worker ACQ-1311): the stroke guide replaces the
+        # medication-help guide here (it keeps three inbound links).
+        "stroke-assisted-living-or-nursing-home-illinois"],
     "parkinsons-assisted-living-or-nursing-home-illinois": [
         "how-long-to-move-into-assisted-living-illinois",
         "hospice-in-assisted-living-illinois",
@@ -25756,6 +26074,14 @@ RELATED = {
         "illinois-parent-unsafe-driving-family-report",
         "illinois-benefit-access-program",
         "home-care-or-assisted-living-illinois"],
+    # Stroke guide, 18 Dec 2026 (ESCG worker ACQ-1311): named from the rehab
+    # guide (replacing does-medicare-pay-for-senior-care, which keeps four
+    # inbound) and the heart failure guide (replacing the medication-help
+    # guide, which keeps three).
+    "stroke-assisted-living-or-nursing-home-illinois": [
+        "rehab-hospital-or-nursing-home-rehab-medicare",
+        "hospital-discharge-not-safe-to-go-home",
+        "who-qualifies-for-assisted-living-illinois"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -26808,6 +27134,11 @@ CARDS = {
         "Kosher, halal or the Sabbath in assisted living",
         "Illinois rules protect a resident's religion and diet but name no "
         "religious diet and set no price: what to ask and get in writing."),
+    "stroke-assisted-living-or-nursing-home-illinois": (
+        "Checking a community",
+        "After a stroke: home, assisted living or nursing home?",
+        "Medicare rehab first, then what an Illinois assisted living may not "
+        "accept or keep: transfers, swallowing, speech and memory."),
 }
 
 
