@@ -231,26 +231,6 @@
    "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first."
   },
   {
-   "id": "ACQ-621",
-   "task": "Recommended addition from the reader check of 5 Dec 2026 (ops/reviews/live/illinois-senior-health-insurance-program.md) to the live guide illinois-senior-health-insurance-program: for a parent over 75, without a Medigap policy or past the 45-day birthday window, the IDoA Medicare Choices Guide 2026 p. 12 'Guaranteed Issue Policies from a Guaranteed Issue Company' (the 2026 guaranteed-issue company and its note that some of its plans have underwriting), quoted exactly with its year. One commit, one reader check; review PR from current main after the Birthday Law PR merges and outside the element's 28-day window",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "improve:ship-guaranteed-issue-company-2026",
-   "priority": 2,
-   "evidence": "reader check 5 Dec 2026 of 90c98cc; https://ilaging.illinois.gov/content/dam/soi/en/web/aging/ship/documents/medicare-choices.pdf p. 12 read 5 Dec 2026",
-   "expected_tour_acquisition_value": "a family whose parent missed the window still gets a route, so the guide stays the place they come back to",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "commit with the addition on a review PR, build and suites pass, quotations FOUND, reader check verified",
-   "status": "ready",
-   "found_utc": "2026-12-05T05:13Z",
-   "held_until_before_1218": "2027-01-02T15:00Z",
-   "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first."
-  },
-  {
    "id": "ACQ-747",
    "task": "Tour checklist printable (senior-living-tour-checklist.pdf): set its footer to the 7 Dec 2026 default line ('Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication.') while keeping 'It ranks no community ...', the educational line and the tour line 'where the author works' word for word. The PDF has no generator in the repository: rebuild it from an HTML source (as tools/who_to_call_sheet.mjs does for the who-to-call sheet) that reproduces every other line, item and link of the current file exactly, re-run tools/link_checklist_pdf.py and tools/tour_line_checklist_pdf.py (or their equivalent in the new generator), re-pin tools/test_checklist_pdf.py (line 92) with a dated comment, and offer it as a small review PR against main (or on top of #228 while it is open). Independent reader over every changed line.",
    "workstream": "site",
@@ -35292,6 +35272,33 @@
    },
    "done_utc": "2026-12-18T18:47Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-621",
+   "task": "Recommended addition from the reader check of 5 Dec 2026 (ops/reviews/live/illinois-senior-health-insurance-program.md) to the live guide illinois-senior-health-insurance-program: for a parent over 75, without a Medigap policy or past the 45-day birthday window, the IDoA Medicare Choices Guide 2026 p. 12 'Guaranteed Issue Policies from a Guaranteed Issue Company' (the 2026 guaranteed-issue company and its note that some of its plans have underwriting), quoted exactly with its year. One commit, one reader check; review PR from current main after the Birthday Law PR merges and outside the element's 28-day window",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "improve:ship-guaranteed-issue-company-2026",
+   "priority": 2,
+   "evidence": "reader check 5 Dec 2026 of 90c98cc; https://ilaging.illinois.gov/content/dam/soi/en/web/aging/ship/documents/medicare-choices.pdf p. 12 read 5 Dec 2026",
+   "expected_tour_acquisition_value": "a family whose parent missed the window still gets a route, so the guide stays the place they come back to",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "commit with the addition on a review PR, build and suites pass, quotations FOUND, reader check verified",
+   "status": "done",
+   "found_utc": "2026-12-05T05:13Z",
+   "held_until_before_1218": "2027-01-02T15:00Z",
+   "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first.",
+   "result": "Review PR #411 (claude/ship-guaranteed-issue-2026, 6dad481): one paragraph in illinois-senior-health-insurance-program quoting the IDoA Medicare Choices Guide 2026 printed p. 12 (re-read 18 Dec): option for 65+ outside enrollment periods, the 2026 insurer and its underwriting note. Heading cited by page because check-guides.js's honesty gate bans 'guaranteed' (gate unchanged). Suites: build ok, test.js 837/837, check-guides.js 9589/0, quotecheck 19/19 FOUND. Independent reader (agent in cse_014eaiSbvgwZexrjwWT5kFU3): 4 quotations exact, same scope; Corrections verified. Re-read the 2027 guide when published (insurer named for 2026 only).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #411"
+   },
+   "lesson": "check-guides.js bans the word 'guaranteed' site-wide; cite a source heading containing it by page.",
+   "done_utc": "2026-12-18T18:47Z"
   }
  ],
  "blocked": [],
@@ -35302,7 +35309,7 @@
   "picked": "ACQ-1309 done (PR #394), ACQ-1332 done (reader reopened 93a678a for scope; corrected in 2746899), ACQ-1333 done (corrections verified)",
   "why": "Worked: PR #394 gives the top click page (Benefit Access) the $10 plate fee from the statute, reader-verified; Mon 21 Dec send list ordered; +1 stock email; stopped: no-worthwhile-work; resume: 19:03Z search-console sweep or a new read/reply"
  },
- "last_verified_action": "ACQ-457 dropped 2026-12-18T18:47Z: Verdict: DROP, on evidence read 18 Dec 2026 on main. (1) The premise has changed: illinois-senior-health-insurance-program is now named in RELATED by 5 guides …",
+ "last_verified_action": "ACQ-621 done 2026-12-18T18:47Z: Review PR #411 (claude/ship-guaranteed-issue-2026, 6dad481): one paragraph in illinois-senior-health-insurance-program quoting the IDoA Medicare Choices Guide …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36383,12 +36390,17 @@
     "pr:PR #409",
     "pr:PR #410",
     "verdict:main build-guides.py RELATED illinois-parent-unsafe-driving-family-report",
-    "verdict:main build-guides.py RELATED; GSC payload 2026-12-16 read"
+    "verdict:main build-guides.py RELATED; GSC payload 2026-12-16 read",
+    "pr:PR #411"
    ],
    "time_s": {
-    "tasks": 1261
+    "tasks": 1306
    },
-   "mark_utc": "2026-12-18T18:47:01Z"
+   "mark_utc": "2026-12-18T18:47:46Z",
+   "current": {
+    "what": "ACQ-411",
+    "since_utc": "2026-12-18T18:47Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -45089,9 +45101,10 @@
      393,
      394,
      408,
-     410
+     410,
+     411
     ],
-    "owner_open": 11,
+    "owner_open": 12,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-18T17:27Z",
     "last_plan_result": "18 Dec 17:3xZ: second by outcomes (13). This fire's Search Console payload is again the 16 Dec 19:11Z read (16 Nov-13 Dec) planned at 15:57Z and on 17 Dec; every page-level candidate already holds a dated task (ACQ-1309 BAP, ACQ-1072 who-to-call, ACQ-492, PJ01 parked to 9 Jan). Nothing new to gate.",
