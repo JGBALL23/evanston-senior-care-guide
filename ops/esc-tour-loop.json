@@ -35820,11 +35820,13 @@
    "time_s": {
     "planning": 303,
     "discovery: nothing found": 90,
-    "tasks": 820
+    "tasks": 820,
+    "lab": 13
    },
-   "mark_utc": "2026-12-18T13:16:13Z",
+   "mark_utc": "2026-12-18T13:16:26Z",
    "deliverables": [
-    "demand_topic:drafts b54920f"
+    "demand_topic:drafts b54920f",
+    "lab:calendar built task:ACQ-1236"
    ]
   },
   "monitor": {
@@ -65592,10 +65594,10 @@
      "marker": null
     },
     "calendar": {
-     "last_utc": "2026-12-15T00:08Z",
-     "run": "cse_014eaiSbYQVP1qBpmxiGJoYR",
+     "last_utc": "2026-12-18T13:16Z",
+     "run": "cse_014eaiSb2uUAQEmi1tSNjZiN",
      "project": null,
-     "result": "Empty sprint, said plainly (lens calendar, 15 Dec 2026). I read the 19 moments in strategy/calendar and checked the ones that fall in the next eight weeks against what exists today. New-year figures (1 Jan): main's build-guides.py already carries the 2027 Medicare figures beside the 2026 ones (Part A deductible $1,736, $1,776 in 2027; Part B deductible $283, $292 in 2027), through merged PRs #236 and #245, plus #247 for Supportive Living and #281 for Extra Help. The 1 Jan 2027 Illinois law moments each have a PR or a banked post: POLST registry #294, camera #317, home-services referral #314, …",
+     "result": "Lab look, calendar lens, own question (the first hard cold: can a parent stay home alone), 18 Dec 2026 13:01-13:17Z. Sources read today: cedaorg.net/bills (LIHEAP 2026-27 priority from 1 Oct for age 60+, call centre); dceo.illinois.gov LIHEAP pages and state-plan results; cityofevanston.org and its govdelivery bulletins, Patch, Daily Northwestern, Evanstonian (warming notices: latest Jan-Feb 2026, none for Dec 2026 yet); law.cornell.edu / ilga.gov 83 Ill. Adm. Code 280.135 (1 Dec-31 Mar); duckduckgo.com autocomplete (heating assistance for seniors; dangers of cold weather for seniors; when ag…",
      "marker": null
     },
     "assets": {
@@ -65704,6 +65706,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-18T13:16Z",
+     "run": "cse_014eaiSb2uUAQEmi1tSNjZiN",
+     "lens": "calendar",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1236"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lab look, calendar lens, own question (the first hard cold: can a parent stay home alone), 18 Dec 2026 13:01-13:17Z. Sources read today: cedaorg.net/bills (LIHEAP 2026-27 priority from 1 Oct for age 60+, call centre); dceo.illinois.gov LIHEAP pages and state-plan results; cityofevanston.org and its govdelivery bulletins, Patch, Daily Northwestern, Evanstonian (warming notices: latest Jan-Feb 2026, none for Dec 2026 yet); law.cornell.edu / ilga.gov 83 Ill. Adm. Code 280.135 (1 Dec-31 Mar); duckduckgo.com autocomplete (heating assistance for seniors; dangers of cold weather for seniors; when aging parents can't live alone); icc.illinois.gov (500) and nia.nih.gov (405) unreadable. Candidates: (1) operator post on a City warming notice: already banked as P-WINTER with a weather trigger; nothing new. (2) the winter page itself: the step that reaches families soonest; queued to the drafts routine via DEMAND.md (b54920f, task ACQ-1236). (3) a snow-help organisations channel: already in growth.json (em-1215n13, TeenLink). Verdict: no new strategy; the look moved ACQ-1236 to a DEMAND entry with accepted evidence; nothing else worth building now."
+    },
     {
      "utc": "2026-12-18T01:19Z",
      "run": "cse_014eaiScAxgJM2DEpqHjaG4Q",
@@ -66440,19 +66455,6 @@
      "beyond_cadence": true,
      "minutes": 13,
      "result": "Lens assumptions, 14 Dec 2026 (beyond cadence; PJ19's far-away read of 11 Dec not repeated). Assumption taken: 1, the decider is near Evanston, in its measurement half: would our counts drop an out-of-state son or daughter? Read today: the monitor's genuine rule in ops/cloud.json (US residential network, any state: that worry is false); live app.js, nav.js and guides.js (guide pages send no /t/ beacon by design); the 14 Dec night-watch line that called guide hits with no beacon crawlers; the Netlify request log for the last 24 hours, 14 browser hits on the living-alone guide and the one direct home landing with referrer ?tour=form, each checked by request detail and RDAP: mail scanner burst, Microsoft Boydton and Azure San Antonio addresses, Hong Kong, the US centre point. All correctly excluded by network; no visitor known lost. Verdict CHANGE: keep the decision half (PJ19 stands); the stated 'no beacon' test is invalid on guides. Candidates weighed: (1) monitor rule by network plus asset fetch (proposed), (2) guide landing beacon in nav.js (a counting change: lettered decision for the supervising session, not built by the worker), (3) a far-away-family page (dropped: PJ19 found no such families), (4) new guide (dropped: three today already), (5) re-reading assumption 7 (left: PJ31 covers it). Written: ops/research/assumption-decider-near-evanston-2026-12-14.md, ops/improve/proposals/2026-12-14-guide-reader-classification.md, GROWTH-LOOP assumption 1 READ line and new assumption 18. Second look the same day: the 24-hour log by client address (browser HTML hits, status 200, and /styles.css fetches): almost all from data centres (worker checks, cloud providers, mail scanners); three likely readers of guides that afternoon (em-1210s31, em-1208p41 and one from a mail client's web page), none able to send a beacon; added to the proposal (point C: the centre point means place unknown) for the 21:43Z monitor. BUILT: review PR #323 against main, the existing named next step (6 questions) under the short answer on the two guides those email readers landed on that lacked it: SHIP (first step was 257 words down) and VA Aid and Attendance (432); build, test.js 821/821, check-guides 8521/8521, mobile nav, simple-first 381/381 pass; 3 dead citations pre-existing on other pages."
-    },
-    {
-     "utc": "2026-12-14T18:09Z",
-     "run": "cse_014eaiSc1xwrNH789e3gvq8V",
-     "lens": "search-demand",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1056"
-     ],
-     "beyond_cadence": true,
-     "minutes": 3,
-     "result": "Lens search-demand, 14 Dec 2026 (no Search Console read newer than 9 Dec, so the evidence was today's search pages). Looked outside today (sub-agents): Google suggest and DuckDuckGo autocomplete for 15 local and decision seeds, checked against the live sitemap and main's h1 list; first results pages for 'memory care Evanston IL', 'assisted living Skokie IL' and 'what qualifies for assisted living Illinois'. Results: the two local queries are held by directories in all top 8 places (the City of Evanston dementia-friendly resource page at 10), the site in none; the qualifying query is held by an old federal PDF, trade-group PDFs and the statute and rule pages, with no page written for families. Candidates: (1) who an Illinois assisted living may accept: a section is queued as ACQ-1035, but a section on a page titled for what must be provided will not answer the query: KEPT as a dedicated guide; (2) memory care Evanston: PJ06 owns it, waits for its 16 Dec read; (3) Skokie and Wilmette assisted living: today's DEMAND topic (drafts c8d0b2d); (4) how to pay for assisted living in Illinois: the payment tool (PJ32) and its guides cover it; (5) when is it time / signs: guides live. Built: task ACQ-1056, a family-written guide for the qualifying question as a review PR against main from 15 Dec (today's three new guides are used: #308, #317, #318), coordinated with ACQ-1035 so the two pages do not repeat each other."
     }
    ],
    "lenses": [
@@ -66592,7 +66594,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-18T01:19Z",
+    "last_utc": "2026-12-18T13:16Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },

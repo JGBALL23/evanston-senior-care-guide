@@ -8,3 +8,5 @@ Candidates weighed:
 3. ICC winter disconnection rule: unread today (500); left to the build, which must read it before any claim.
 
 Verdict: no new strategy; the look confirms ACQ-1236's evidence and timing, which this session works at 13:30Z. Empty sprint, recorded as such.
+
+Added 13:17Z: also read a web search on the Illinois winter disconnection rule (83 Ill. Adm. Code 280.135 on law.cornell.edu and ilga.gov titles: 'Winter Disconnection of Residential Heating Services, December 1 through March 31'; the ICC's Dec 2025 notice; not yet a 2026-27 notice) and DuckDuckGo autocomplete for winter and heating-help searches by or for older adults. Result: the winter topic went to DEMAND.md ## Open on drafts (b54920f, ACQ-1236 done), the third and last open slot.
