@@ -34773,10 +34773,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-18T12:35Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16T19:11Z)",
-  "picked": "ACQ-1310 done (PR #389); ACQ-1311 done (PR #390); ACQ-1303 done (PR #391); ACQ-1322 done (review); ACQ-1325 done (reopened 2, fixed fc4008af); ACQ-1326 done (verified); ACQ-1207 dropped (covered); ACQ-1307/1308 to 19 Dec; ACQ-1323/1324 added for 19/20 Dec",
-  "why": "Worked: 3 review PRs (#389 rides, #390 stroke, #391 Wilmette who-to-call, reader-verified); stopped: no-worthwhile-work; resume: package cut 14:00Z"
+  "utc": "2026-12-18T14:02Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Make; GSC read of 16 Dec in payload)",
+  "picked": "ACQ-1236 done; ACQ-1327 done; ACQ-1257 waiting_on_data to 19 Dec 13:30Z (DEMAND Open full)",
+  "why": "Worked: package #392 cut (FIDE SNP 31 Dec deadline, 3 new guides, bed-hold title), winter demand topic on drafts, law-office reply draft, PJ23 step; stopped: no-worthwhile-work; resume: 14:30Z sweeps"
  },
  "last_verified_action": "ACQ-1327 done 2026-12-18T14:01Z: Package PR #392 (claude/package-20261218, head 3d593286, from main bded404f), cut 14:01Z: contains #388 (FIDE SNP MDSP 2027, 31 Dec deadline), #386 (bed-hold t…",
  "last_stop": {
@@ -35834,30 +35834,140 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSb2uUAQEmi1tSNjZiN",
-   "utc": "2026-12-18T14:01Z",
-   "since_utc": "2026-12-18T12:56Z",
-   "stock_ready_start": 146,
-   "productive_min": 16,
-   "time_s": {
-    "planning": 333,
-    "discovery: nothing found": 90,
-    "tasks": 3444,
-    "lab": 13,
-    "projects": 36
-   },
-   "mark_utc": "2026-12-18T14:01:16Z",
-   "deliverables": [
-    "demand_topic:drafts b54920f",
-    "lab:calendar built task:ACQ-1236",
-    "project:PJ23 investigate",
-    "publish_pr:PR #392"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSb2uUAQEmi1tSNjZiN",
+    "start_utc": "2026-12-18T12:56Z",
+    "end_utc": "2026-12-18T14:02Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (Make; GSC read of 16 Dec in payload)",
+    "time_by_kind": {
+     "planning": 6,
+     "discovery: nothing found": 2,
+     "tasks": 57,
+     "lab": 0,
+     "projects": 1,
+     "stock: nothing found": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 80,
+     "chars": 211370,
+     "status_calls": 8,
+     "status_chars": 110118,
+     "status_file_calls": 4,
+     "status_file_chars": 40130,
+     "refused": 5
+    },
+    "refused_by": {
+     "start (annex not read)": 2,
+     "project-discover: An empty sprint is the record of": 1,
+     "close: OPERATOR STOCK is short by 7 the": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "outreach",
+      "package",
+      "review"
+     ],
+     "annex_chars": 45723
+    },
+    "outcome": "Worked: package #392 cut (FIDE SNP 31 Dec deadline, 3 new guides, bed-hold title), winter demand topic on drafts, law-office reply draft, PJ23 step; stopped: no-worthwhile-work; resume: 14:30Z sweeps",
+    "done": 3,
+    "changed": 10,
+    "tasks": "ACQ-1236 done; ACQ-1327 done; ACQ-1257 waiting_on_data to 19 Dec 13:30Z (DEMAND Open full)",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-18T14:37Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 1.5,
+    "budget_used_hours_7d": 24.3,
+    "productive_min": 16,
+    "deliverables": [
+     "demand_topic:drafts b54920f",
+     "lab:calendar built task:ACQ-1236",
+     "project:PJ23 investigate",
+     "publish_pr:PR #392"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Sweeps draft-review +0, publish-ready +0. Plans distribution +0 (law-office answer handled by 8a reply draft), search +0 (payload = 16 Dec read; queries cut after n), partnerships +0 (law office has no resources page). Explore channels:winter-snow-help +0 (P-WINTER banked). Lab look calendar (winter cold) built ACQ-1236. Stock 146/150 (22 Dec short 7): township class screened, used up; all other classes marked used up; not padded. Package: 12 verified PRs (#344 #358 #359 #360 #366 #368 #369 #372 #374 #377 #380 #382) conflict with main since #385 in changed lines; #391 waits on #387. Airtable Control row flags 'PROCEDURE LENGTH IS 31559, VERIFIED CORE HAS 28860: TELL THE SUPERVISING SESSION'…",
+    "resume_when": "14:30Z sweep asset-gaps, 14:37Z live-accuracy, 14:59Z operator-next; 19 Dec 13:30Z ACQ-1257; a merge of #392",
+    "sweep_due_left": [
+     "asset-gaps"
+    ],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 1,
+     "avenue_classes": [
+      "channels"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-18T14:02Z",
+      "run": "cse_014eaiSb2uUAQEmi1tSNjZiN",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "calendar",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "open-field"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 146,
+     "ready_end": 146,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-1236"
+     ]
+    },
+    "next_work": [
+     "operator stock: short by 7 (first day to fill: 2026-12-22)",
+     "project discovery: lens open-field",
+     "planning: build, publish, demand, technical",
+     "sweep angles: asset-gaps",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdWv1PtHvYY6zZDtXk",
     "start_utc": "2026-12-18T12:12Z",
@@ -43996,137 +44106,35 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSarXdvt3P5ZGECuvbG",
-    "start_utc": "2026-12-14T22:02Z",
-    "end_utc": "2026-12-14T22:08Z",
-    "launch": "completion of cse_014eaiSdmBWKYt7NbDMfW3hp",
-    "time_by_kind": {
-     "tasks": 1,
-     "lab": 3,
-     "close": 3
-    },
-    "helper": {
-     "calls": 44,
-     "chars": 120010,
-     "status_calls": 2,
-     "status_chars": 40000,
-     "refused": 3
-    },
-    "refused_by": {
-     "close: THE LAB IS OPEN a lens is": 1,
-     "project-discover: An empty sprint is the record of": 1,
-     "close: HANDOVER is the close of a session": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "keep",
-      "outreach"
-     ],
-     "annex_chars": 7523
-    },
-    "outcome": "Worked: ACQ-1072 waiting_on_data; lab built banked post P-CLOSER (assumption 19); channels look found only tried or account-gated routes; stopped: context-full; resume: next session now, stock rest ends 23:36Z",
-    "done": 0,
-    "changed": 2,
-    "tasks": "ACQ-1072 waiting_on_data",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T23:36Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 9.0,
-    "budget_used_hours_7d": 26.8,
-    "productive_min": 3,
-    "deliverables": [
-     "lab:assumptions built packet:ops/proposals/P-CLOSER-2026-12-14.md"
-    ],
-    "stop_reason": "context-full",
-    "considered": "no meter shown. Filled by: the procedure row (about 20,000 characters), the first status with lens texts and addenda (about 26,000), annexes keep and outreach, GROWTH-LOOP sections Assumptions and Idea bank, the project list, two sub-agent reports, live page reads. Work: ACQ-1072 deferred to 16 Dec 21:00Z (no Search Console read after 9 Dec). Event waits ACQ-890/914/1009/1013/1019 on the supervising session. Plan, sweep, scouts, map items, projects, package: none due. Lab assumptions: BUILT P-CLOSER. Lab channels: real look (sub-agent plus own curls): RoundTable news@ (PJ02 failed), Evanston Now and RoundTable calendars CitySpark login (account), Patch bizpost composer (account, F280), Nort…",
-    "resume_when": "now: a fresh session takes the channels lens or the next; 2026-12-14T23:36Z stock rest ends; 2026-12-15T00:00Z ACQ-998",
-    "sweep_due_left": [],
-    "sessions_24h": 42,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "assumptions",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "channels"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 242,
-     "ready_end": 242,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "packet:ops/proposals/P-CLOSER-2026-12-14.md"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens channels",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-18T12:35Z",
-   "eligible_now": 6,
+   "written_utc": "2026-12-18T14:02Z",
+   "eligible_now": 5,
    "next_due": [
     {
-     "utc": "2026-12-18T13:30Z",
-     "what": "project discovery: lens open-field"
+     "utc": "2026-12-18T14:37Z",
+     "what": "sweep angle live-accuracy"
     },
     {
-     "utc": "2026-12-18T14:00Z",
-     "what": "ACQ-1236"
+     "utc": "2026-12-18T14:59Z",
+     "what": "sweep angle operator-next"
     },
     {
-     "utc": "2026-12-18T14:00Z",
-     "what": "ACQ-1257"
+     "utc": "2026-12-18T15:06Z",
+     "what": "sweep angle demand-questions"
     },
     {
-     "utc": "2026-12-18T14:00Z",
-     "what": "project step"
+     "utc": "2026-12-18T15:30Z",
+     "what": "project discovery: lens experiments"
     },
     {
-     "utc": "2026-12-18T14:00Z",
-     "what": "daily package cut"
+     "utc": "2026-12-18T19:00Z",
+     "what": "project discovery: lens assumptions"
     },
     {
-     "utc": "2026-12-18T14:30Z",
-     "what": "sweep angle asset-gaps"
+     "utc": "2026-12-18T19:03Z",
+     "what": "sweep angle search-console"
     }
    ]
   },
@@ -44220,7 +44228,7 @@
     "merged_utc": "2026-12-17T15:30Z"
    }
   },
-  "next_discovery": "Next: 13:30Z lab lens open-field, 14:00Z daily package cut (now holding #389, #390, #391 among others), 19 Dec 12:00Z town pages Glenview, Rogers Park and Lincolnwood (ACQ-1307, 1308, 1323), 20 Dec Northbrook (ACQ-1324). Waiting on Joseph: ACQ-1009 (tour-form source tagging decision), ACQ-848 (supervising session, PJ03 post yield).",
+  "next_discovery": "Next: 14:30Z sweep asset-gaps, 14:37Z live-accuracy, 14:59Z operator-next; 19 Dec 13:30Z ACQ-1257 (DEMAND Open full until the drafts routine takes a topic). Waiting on Joseph: package #392 (merge), decisions A, C, D. Twelve verified PRs conflict with main since #385 and need refreshed branches before any package can carry them.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -66643,14 +66651,6 @@
    "since_utc": "2026-12-11T23:06Z",
    "log": [
     {
-     "utc": "2026-12-12T05:21Z",
-     "run": "cse_014eaiSapSsJchSUzUZYAgV3",
-     "class": "condo / co-op management",
-     "added": 6,
-     "ready": 141,
-     "note": "6 one-question emails (no link) for Tue 15 Dec: 4 condo management firms (Evanston, Skokie, Winnetka, Chicago with Evanston page), 1 Edgewater building office, 1 Edgewater residents' newsletter"
-    },
-    {
      "utc": "2026-12-12T05:29Z",
      "run": "cse_014eaiSapSsJchSUzUZYAgV3",
      "class": "alumni/retiree",
@@ -67316,6 +67316,15 @@
      "empty": true,
      "ready": 146,
      "note": "18 Dec: screened again for a new reason (skokie-who-to-call live 17 Dec; Wilmette page in PR #391): the keepers of its lines (skokie.org, nilestownshipgov.com, skokielibrary.info, skokieparks.org) and of Morton Grove's (mortongroveil.org) and Wilmette's (wilmette.gov closed, wilmettelibrary.info, n…"
+    },
+    {
+     "utc": "2026-12-18T14:01Z",
+     "run": "cse_014eaiSb2uUAQEmi1tSNjZiN",
+     "class": "township",
+     "added": 0,
+     "empty": true,
+     "ready": 146,
+     "note": "18 Dec 14:05Z: the townships whose residents fit (Niles: nilestownshipgov.com already written to; New Trier em-1217t01 shipped; Maine em-1210p08 shipped; Northfield in the stock file as em-1207w); guessed domains nilestownshipil.gov, nilestownship.org, northfieldtwp.com do not resolve (wrong domain…"
     }
    ],
    "rest_max_hours": 3,
@@ -68610,6 +68619,31 @@
      "v": "no fit",
      "c": "library",
      "utc": "2026-12-18"
+    },
+    "1f50ed2ccbdf1e84": {
+     "v": "out of area",
+     "c": "township",
+     "utc": "2026-12-18"
+    },
+    "c91248c2d73c1c49": {
+     "v": "out of area",
+     "c": "township",
+     "utc": "2026-12-18"
+    },
+    "1db268bd28d92d73": {
+     "v": "wrong domain",
+     "c": "township",
+     "utc": "2026-12-18"
+    },
+    "2baa97ddbb320699": {
+     "v": "wrong domain",
+     "c": "township",
+     "utc": "2026-12-18"
+    },
+    "5584672b63896f05": {
+     "v": "wrong domain",
+     "c": "township",
+     "utc": "2026-12-18"
     }
    },
    "classes": {
@@ -68792,6 +68826,12 @@
      "used_up_utc": "2026-12-18T00:31Z",
      "tries": 1,
      "note": "18 Dec 01:0xZ: 17 Evanston/Wilmette congregation domains pool-checked: 7 already written to or in stock (First Pres Evanston, Lake Street, Beth Emet, Unitarian, St Mark's, JRC x2), 1 walled before (Kenilworth Union). Of 10 new: Second Bapt…"
+    },
+    "township": {
+     "class": "township",
+     "used_up_utc": "2026-12-18T14:01Z",
+     "tries": 1,
+     "note": "18 Dec 14:05Z: the townships whose residents fit (Niles: nilestownshipgov.com already written to; New Trier em-1217t01 shipped; Maine em-1210p08 shipped; Northfield in the stock file as em-1207w); guessed domains nilestownshipil.gov, niles…"
     }
    },
    "days_ahead_was": 5,
