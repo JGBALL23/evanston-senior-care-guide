@@ -783,25 +783,6 @@
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
   },
   {
-   "id": "ACQ-1328",
-   "task": "Live-page improvement (review PR against main) to skokie-who-to-call: add one sourced line on caregiver help for Skokie families, North Shore Senior Center's Caregiver Support line (847-784-6041, caregiversupport@nssc.org) for Niles Township, as on the sibling page morton-grove-who-to-call (PR #387) and evanston-respite-care (PR #343). Quote the centre's own Caregiver Support page and the Department on Aging's caregiver resource center list (Evanston & Niles Townships); independent reader before the PR is marked ready.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "improve:skokie-who-to-call-caregiver-line",
-   "evidence": "Live page read 18 Dec 2026 16:0xZ (curl): skokie-who-to-call names the Senior HelpLine and Niles Township but no caregiver resource center (0 mentions of North Shore Senior Center); morton-grove-who-to-call (same township) and evanston-respite-care give 847-784-6041. ilaging.illinois.gov/programs/caregiver/crc2.html lists North Shore Senior Center for Evanston & Niles Townships (read 15 Dec, ACQ-1125). Skokie Public Library's older-adults liaison is reading the page now and said on 18 Dec 15:00Z they would say if anything is missing (Gmail, hash only).",
-   "expected_tour_acquisition_value": "Completes the page a library keeper is reviewing for its own older-adults page (a placement route, assumption 20) and gives Skokie caregivers, families near a care decision, the respite and caregiver-support contact they otherwise lack.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "A review PR against main adds the line to skokie-who-to-call with both sources cited, builds and passes test.js, check-guides.js and check-citations; an independent reader finds every quotation and no scope defect (or its corrections are applied and verified); PR number appended to the lane's open_prs.",
-   "score": 6.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-18T16:02Z"
-  },
-  {
    "id": "ACQ-1330",
    "task": "Verify the corrections to skokie-who-to-call: commit 4840c4b on branch claude/skokie-caregiver-line, by an independent reader.",
    "workstream": "search",
@@ -34854,6 +34835,37 @@
    },
    "done_utc": "2026-12-18T16:10Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1328",
+   "task": "Live-page improvement (review PR against main) to skokie-who-to-call: add one sourced line on caregiver help for Skokie families, North Shore Senior Center's Caregiver Support line (847-784-6041, caregiversupport@nssc.org) for Niles Township, as on the sibling page morton-grove-who-to-call (PR #387) and evanston-respite-care (PR #343). Quote the centre's own Caregiver Support page and the Department on Aging's caregiver resource center list (Evanston & Niles Townships); independent reader before the PR is marked ready.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:skokie-who-to-call-caregiver-line",
+   "evidence": "Live page read 18 Dec 2026 16:0xZ (curl): skokie-who-to-call names the Senior HelpLine and Niles Township but no caregiver resource center (0 mentions of North Shore Senior Center); morton-grove-who-to-call (same township) and evanston-respite-care give 847-784-6041. ilaging.illinois.gov/programs/caregiver/crc2.html lists North Shore Senior Center for Evanston & Niles Townships (read 15 Dec, ACQ-1125). Skokie Public Library's older-adults liaison is reading the page now and said on 18 Dec 15:00Z they would say if anything is missing (Gmail, hash only).",
+   "expected_tour_acquisition_value": "Completes the page a library keeper is reviewing for its own older-adults page (a placement route, assumption 20) and gives Skokie caregivers, families near a care decision, the respite and caregiver-support contact they otherwise lack.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review PR against main adds the line to skokie-who-to-call with both sources cited, builds and passes test.js, check-guides.js and check-citations; an independent reader finds every quotation and no scope defect (or its corrections are applied and verified); PR number appended to the lane's open_prs.",
+   "score": 6.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-18T16:02Z",
+   "result": "Review PR #393 against main (branch claude/skokie-caregiver-line): skokie-who-to-call gains North Shore Senior Center's caregiver line (respite with its conditions, Skokie in Niles Township, 847-784-6041, caregiversupport@nssc.org; source nssc_caregiver, read 18 Dec) and its footnote names that later read date; morton-grove-who-to-call's same respite sentence corrected for scope (primary caregiver of an older adult with physical or cognitive limitations; care-coordinator condition), a defect the reader found on main. Tests changed: check-guides.js footnote-exception list re-pinned (+1 check). test.js 837/837, check-guides 9590/0, quotecheck 20/20 and 16/16, citations 200. Reader of c0aba24: publish-ready after corrections (both applied); corrections 4840c4b and 76f9715 under independent check (ACQ-1330, ACQ-1331).",
+   "sources": [
+    "https://www.nssc.org/programs/caregiver-support/ (read 18 Dec 2026)",
+    "https://ilaging.illinois.gov/programs/caregiver/crc2.html",
+    "ops/reviews/live/skokie-who-to-call.md"
+   ],
+   "lesson": "check-citations.sh leaves .ilga-bundle.pem in the working tree; check git status before git add -A on a site clone.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "393"
+   },
+   "done_utc": "2026-12-18T16:11Z"
   }
  ],
  "blocked": [],
@@ -34864,7 +34876,7 @@
   "picked": "none queued; lab assumptions recorded; plan demand +0, conversion +0; stock verify-our-line +2, aging-in-place village empty",
   "why": "Worked: assumption 7 tested (1 of 3 checkable yeses placed; placement_watch 2 of 16), 2 verify emails for the rides guide live in #392, library reply draft; stopped: no-worthwhile-work; resume: 17:59Z sweep or a reply"
  },
- "last_verified_action": "ACQ-1329 done 2026-12-18T16:10Z: Independent reader (agent in cse_014eaiScjHNKwz4Pu9cdu7ef) checked c0aba24: 20/20 quotations FOUND (fresh cache), 11 claims scope-checked, 1 scope defect (resp…",
+ "last_verified_action": "ACQ-1328 done 2026-12-18T16:11Z: Review PR #393 against main (branch claude/skokie-caregiver-line): skokie-who-to-call gains North Shore Senior Center's caregiver line (respite with its condit…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35921,20 +35933,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScjHNKwz4Pu9cdu7ef",
-   "utc": "2026-12-18T16:10Z",
+   "utc": "2026-12-18T16:11Z",
    "since_utc": "2026-12-18T15:56Z",
    "stock_ready_start": 148,
    "time_s": {
     "planning": 207,
     "lab": 131,
     "discovery": 42,
-    "tasks": 483
+    "tasks": 556
    },
-   "mark_utc": "2026-12-18T16:10:23Z",
+   "mark_utc": "2026-12-18T16:11:36Z",
    "productive_min": 5,
    "deliverables": [
     "lab:partners built packet:ops/proposals/reply-nssc-correction-live-2026-12-18.md",
-    "verification:ops/reviews/live/skokie-who-to-call.md"
+    "verification:ops/reviews/live/skokie-who-to-call.md",
+    "pr:393"
    ],
    "current": {
     "what": "ACQ-1330",
@@ -44599,9 +44612,10 @@
      378,
      380,
      382,
-     386
+     386,
+     393
     ],
-    "owner_open": 7,
+    "owner_open": 8,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-18T15:57Z",
     "last_plan_result": "18 Dec 16:0xZ: this run's payload carries the same Search Console read as the 00:29Z, 01:00Z, 03:12Z, 13:01Z and 14:38Z passes (read 2026-12-16T19:11Z, period 16 Nov-13 Dec). Spot-checked queries with impressions >=10 against live pages (responsible party, ombudsman, home-delivered meals, estate PO…",
