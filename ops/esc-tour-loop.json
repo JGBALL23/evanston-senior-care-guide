@@ -720,28 +720,6 @@
    "note": "Queued 17 Dec 23:0xZ behind ACQ-1303 and ACQ-1307 (daily cap of three new guides: 17 Dec already used). 18 Dec (cse_014eaiSdWv1PtHvYY6zZDtXk): todays three new pages go to ACQ-1310, ACQ-1311 (built, PR only) and ACQ-1303 Wilmette (queued first); postponed one day (1st postponement)."
   },
   {
-   "id": "ACQ-1309",
-   "task": "Live-page improvement (review PR against main, lane search) to illinois-benefit-access-program, the site's top click page (Search Console read of 16 Dec: 438 impressions, 5 clicks, position 18.1): its section 'What this guide did not find' says no Department page states the license plate fee. The Department on Aging's own press release 25844 (ilaging.illinois.gov/press-release.25844.html, 28 Dec 2022, read 18 Dec 2026) says qualifying drivers 'will pay only $10 for their license plate stickers', 'a decrease from $24', under Public Act 102-0807 from 1 Jan 2023. FIRST confirm the fee is still $10 today from the statute 625 ILCS 5/3-806.3 on ilga.gov (403 from this cloud session on 18 Dec) or the Secretary of State's fee page (403 too), and check that 2026 bills SB3484 / HB4843 (104th GA, seen in results 18 Dec, not read) did not change it. If confirmed: replace the 'did not find' sentence with the sourced fee sentence (one vehicle per household stays), one PR, reader-verified per RECORDS. If no current official source can be read: update to waiting_on_data naming the read needed.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:bap-plate-fee-amount",
-   "evidence": "Search Console read 16 Dec 2026 (period 16 Nov-13 Dec): queries 'benefit access program license plate discount' 10 impr pos 16.6, 'dept of aging license plate discount' 8 at 39.5, 'illinois dept of aging license plate discount' 4 at 38.0, 'discount license plates illinois' 4 at 42.8; page /guides/illinois-benefit-access-program/ 438 impr, 5 clicks, pos 18.1. IDoA press release 25844 read 18 Dec 2026. Live text read in main build-guides.py 18 Dec 2026 (section 'What this guide did not find'). Audit packet ops/reviews/live/illinois-benefit-access-program.md row 11 recorded the gap.",
-   "expected_tour_acquisition_value": "Answers the dollar question that plate-discount searchers ask on the page that already earns the most search clicks; lifts its relevance for about 26 monthly plate-discount impressions now at positions 16-43 and keeps families who arrive there on a page that links the local routes.",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "Fee confirmed current from an official source read that day and a reader-verified review PR against main opened, or the task updated to waiting_on_data with the exact read that is missing.",
-   "score": 3.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-18T00:29Z",
-   "not_before_utc": null,
-   "note": "18 Dec 00:5xZ: worked at once. Confirmed from IDoA press release 25844 (28 Dec 2022): $10 sticker from 1 Jan 2023 under P.A. 102-0807. Current confirmation failed: ilga.gov statute 625 ILCS 5/3-806.3 and the Secretary of State fee page both answered 403 to this cloud session (WebFetch and curl); not retried. Two 2026 bills (SB3484, HB4843) appear in search results for the fee and were not readable. Needed: one read of the statute's current text (or ilsos.gov fees) from a session or browser that can open ilga.gov, then the one-sentence PR. 18 Dec 17:4xZ (cse_014eaiSeqE7pMjfHVbBuw4Sc): the readable statute read the task waited for is available: ILGA's public file repository (ftp.ilga.gov, 'synchronized nightly from ILGA production systems'; the route check-citations.sh uses, with the repository's own intermediate certificate) returned 625 ILCS 5/3-806.3 today: 'shall be $10 instead of the fee otherwise provided', source line ending 'P.A. 102-807, eff. 1-1-23' with no later act, so SB3484/HB4843 have not changed it. Made ready.",
-   "note_append": "18 Dec 17:4xZ (cse_014eaiSeqE7pMjfHVbBuw4Sc): the readable statute read the task waited for is available: ILGA's public file repository (ftp.ilga.gov, 'synchronized nightly from ILGA production systems'; the route check-citations.sh uses, with the repository's own intermediate certificate) returned 625 ILCS 5/3-806.3 today: 'shall be $10 instead of the fee otherwise provided', source line ending 'P.A. 102-807, eff. 1-1-23' with no later act, so SB3484/HB4843 have not changed it. Made ready."
-  },
-  {
    "id": "ACQ-1323",
    "workstream": "build",
    "lane": "build",
@@ -782,24 +760,6 @@
    "priority": 2,
    "found_utc": "2026-12-18T12:23Z",
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
-  },
-  {
-   "id": "ACQ-1333",
-   "task": "Verify the sentences commit 2746899 on branch claude/bap-plate-fee (PR #394) changed in the page illinois-benefit-access-program",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:illinois-benefit-access-program:2746899",
-   "priority": 1,
-   "evidence": "PR #394, correction commit 2746899 after reader check of 93a678a",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-18T17:52Z"
   }
  ],
  "completed": [
@@ -34938,6 +34898,67 @@
    ],
    "done_utc": "2026-12-18T17:52Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1333",
+   "task": "Verify the sentences commit 2746899 on branch claude/bap-plate-fee (PR #394) changed in the page illinois-benefit-access-program",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-benefit-access-program:2746899",
+   "priority": 1,
+   "evidence": "PR #394, correction commit 2746899 after reader check of 93a678a",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-18T17:52Z",
+   "result": "Independent reader (fresh agent, this session) checked 2746899 on PR #394: quotecheck 17/17 FOUND, six cited pages read, statute via ILGA's file repository (source line ends P.A. 102-807, eff. 1-1-23). Plate-fee sentence now matches 625 ILCS 5/3-806.3's scope (standard passenger plates, motor vehicles and RVs at 8,000 lb or less, any special plate the owner is otherwise eligible for); widow/widower sentence matches the section; footnote dates the $10/$24 figures to 18 Dec 2026. Corrections verified. Open recommended additions (not bars): R4 surcharges under Section 3-806 not collected from approved owners; R3 Secretary of State number from the 2022 release, to confirm on a current page first.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-benefit-access-program.md (Reader check 2026-12-18, 2746899)"
+   },
+   "verdicts": [
+    "corrections verified"
+   ],
+   "done_utc": "2026-12-18T17:54Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-1309",
+   "task": "Live-page improvement (review PR against main, lane search) to illinois-benefit-access-program, the site's top click page (Search Console read of 16 Dec: 438 impressions, 5 clicks, position 18.1): its section 'What this guide did not find' says no Department page states the license plate fee. The Department on Aging's own press release 25844 (ilaging.illinois.gov/press-release.25844.html, 28 Dec 2022, read 18 Dec 2026) says qualifying drivers 'will pay only $10 for their license plate stickers', 'a decrease from $24', under Public Act 102-0807 from 1 Jan 2023. FIRST confirm the fee is still $10 today from the statute 625 ILCS 5/3-806.3 on ilga.gov (403 from this cloud session on 18 Dec) or the Secretary of State's fee page (403 too), and check that 2026 bills SB3484 / HB4843 (104th GA, seen in results 18 Dec, not read) did not change it. If confirmed: replace the 'did not find' sentence with the sourced fee sentence (one vehicle per household stays), one PR, reader-verified per RECORDS. If no current official source can be read: update to waiting_on_data naming the read needed.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:bap-plate-fee-amount",
+   "evidence": "Search Console read 16 Dec 2026 (period 16 Nov-13 Dec): queries 'benefit access program license plate discount' 10 impr pos 16.6, 'dept of aging license plate discount' 8 at 39.5, 'illinois dept of aging license plate discount' 4 at 38.0, 'discount license plates illinois' 4 at 42.8; page /guides/illinois-benefit-access-program/ 438 impr, 5 clicks, pos 18.1. IDoA press release 25844 read 18 Dec 2026. Live text read in main build-guides.py 18 Dec 2026 (section 'What this guide did not find'). Audit packet ops/reviews/live/illinois-benefit-access-program.md row 11 recorded the gap.",
+   "expected_tour_acquisition_value": "Answers the dollar question that plate-discount searchers ask on the page that already earns the most search clicks; lifts its relevance for about 26 monthly plate-discount impressions now at positions 16-43 and keeps families who arrive there on a page that links the local routes.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Fee confirmed current from an official source read that day and a reader-verified review PR against main opened, or the task updated to waiting_on_data with the exact read that is missing.",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-18T00:29Z",
+   "not_before_utc": null,
+   "note": "18 Dec 00:5xZ: worked at once. Confirmed from IDoA press release 25844 (28 Dec 2022): $10 sticker from 1 Jan 2023 under P.A. 102-0807. Current confirmation failed: ilga.gov statute 625 ILCS 5/3-806.3 and the Secretary of State fee page both answered 403 to this cloud session (WebFetch and curl); not retried. Two 2026 bills (SB3484, HB4843) appear in search results for the fee and were not readable. Needed: one read of the statute's current text (or ilsos.gov fees) from a session or browser that can open ilga.gov, then the one-sentence PR. 18 Dec 17:4xZ (cse_014eaiSeqE7pMjfHVbBuw4Sc): the readable statute read the task waited for is available: ILGA's public file repository (ftp.ilga.gov, 'synchronized nightly from ILGA production systems'; the route check-citations.sh uses, with the repository's own intermediate certificate) returned 625 ILCS 5/3-806.3 today: 'shall be $10 instead of the fee otherwise provided', source line ending 'P.A. 102-807, eff. 1-1-23' with no later act, so SB3484/HB4843 have not changed it. Made ready.",
+   "note_append": "18 Dec 17:4xZ (cse_014eaiSeqE7pMjfHVbBuw4Sc): the readable statute read the task waited for is available: ILGA's public file repository (ftp.ilga.gov, 'synchronized nightly from ILGA production systems'; the route check-citations.sh uses, with the repository's own intermediate certificate) returned 625 ILCS 5/3-806.3 today: 'shall be $10 instead of the fee otherwise provided', source line ending 'P.A. 102-807, eff. 1-1-23' with no later act, so SB3484/HB4843 have not changed it. Made ready.",
+   "result": "Fee confirmed current: 625 ILCS 5/3-806.3 read 18 Dec 2026 from ILGA's public file repository ('$10 instead of the fee otherwise provided'; last amended by P.A. 102-807, eff. 1-1-23; no 2026 act) and IDoA press release 25844 ('will pay only $10 for their license plate stickers', 'a decrease from $24'). Review PR #394 (claude/bap-plate-fee, head 2746899) against main: the Benefit Access guide (top click page, 438 impr, pos 18.1) now states the $10 fee with its full statutory scope, one reduced fee per 12 months, the vanity/special-plate add-on not reduced, widows and widowers for the eligible year; the 'did not find' sentence narrowed; two sources; footnote dates the fee figures. Tests changed: check-guides.js footnote-exception list re-pinned (+1 pin). test.js 837/837, check-guides 9590/0, quotecheck 17/17, both new citations 200. Reader: 93a678a reopened (scope), 2746899 corrections verified (ACQ-1332, ACQ-1333).",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #394"
+   },
+   "sources": [
+    "https://www.ilga.gov/Documents/legislation/ilcs/documents/062500050K3-806.3.htm",
+    "https://ilaging.illinois.gov/press-release.25844.html"
+   ],
+   "lesson": "ilga.gov statutes that 403 from cloud sessions are readable from ftp.ilga.gov with the repository's own intermediate certificate (the route check-citations.sh uses); a task waiting only on an ilga.gov read can be worked at once.",
+   "done_utc": "2026-12-18T17:54Z"
   }
  ],
  "blocked": [],
@@ -34948,7 +34969,7 @@
   "picked": "none ready; plan partnerships +0, distribution +0; stock hospice grief support +2, YMCA class 0; lab channels built em-1222h03",
   "why": "Worked: 3 first emails for Tue 22 Dec (two hospice grief teams, Northwestern Hearing Aid Lab); stopped: no-worthwhile-work; resume: new Search Console read, a reply, or the 17:59Z sweep"
  },
- "last_verified_action": "ACQ-1332 done 2026-12-18T17:52Z: Independent reader (agent with a fresh context, this session) checked 93a678a on PR #394: quotecheck 17/17 FOUND, all six cited pages read; statute read from I…",
+ "last_verified_action": "ACQ-1309 done 2026-12-18T17:54Z: Fee confirmed current: 625 ILCS 5/3-806.3 read 18 Dec 2026 from ILGA's public file repository ('$10 instead of the fee otherwise provided'; last amended by P.A…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36005,17 +36026,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeqE7pMjfHVbBuw4Sc",
-   "utc": "2026-12-18T17:52Z",
+   "utc": "2026-12-18T17:55Z",
    "since_utc": "2026-12-18T17:26Z",
    "stock_ready_start": 104,
    "time_s": {
     "planning": 1066,
-    "tasks": 520
+    "tasks": 665
    },
-   "mark_utc": "2026-12-18T17:52:26Z",
-   "productive_min": 5,
+   "mark_utc": "2026-12-18T17:54:51Z",
+   "productive_min": 8,
    "deliverables": [
-    "verification:ops/reviews/live/illinois-benefit-access-program.md (Reader check 2026-12-18, 93a678a)"
+    "verification:ops/reviews/live/illinois-benefit-access-program.md (Reader check 2026-12-18, 93a678a)",
+    "verification:ops/reviews/live/illinois-benefit-access-program.md (Reader check 2026-12-18, 2746899)",
+    "publish_pr:PR #394"
    ]
   },
   "monitor": {
@@ -44711,9 +44734,10 @@
      380,
      382,
      386,
-     393
+     393,
+     394
     ],
-    "owner_open": 8,
+    "owner_open": 9,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-18T17:27Z",
     "last_plan_result": "18 Dec 17:3xZ: second by outcomes (13). This fire's Search Console payload is again the 16 Dec 19:11Z read (16 Nov-13 Dec) planned at 15:57Z and on 17 Dec; every page-level candidate already holds a dated task (ACQ-1309 BAP, ACQ-1072 who-to-call, ACQ-492, PJ01 parked to 9 Jan). Nothing new to gate.",
