@@ -1,0 +1,11 @@
+Calendar lens, 18 Dec 2026 (cse_014eaiSdWv1PtHvYY6zZDtXk), day sprint. Question narrowed to the site's best-performing page: will anything about the Illinois Benefit Access Program (Ride Free / Reduced Fare and the licence plate discount; guide illinois-benefit-access-program, 438 impressions and 5 clicks in the 16 Dec read) change on or around 1 January 2027 that the live guide lacks? With it, the same session's town-search look (ops/research/lab-town-search-gap-2026-12-18.md).
+
+Read today (sub-agent, 18 Dec 2026): the live guide (reviewed 25 Nov 2026: $33,562 / $44,533 / $55,500; online only; up to 8 weeks; eligibility two years, reapply from 90 days before expiry); ilaging.illinois.gov/benefitsaccess.html (same three limits; "Paper applications are not available."; no 2027 notice); ilaging.illinois.gov/benefitsaccess/license-plate-discount.html (no fee, no 2027 text; one vehicle per household); web search "Benefit Access Program 2027 Illinois" and "Illinois license plate discount 2027" (a 2023 news item on P.A. 102-0807, the $10 sticker; HB4060 of the 104th GA, which a summary says would index property-tax-relief income limits from 1 Jan 2027, referred to Rules 20 May 2025, not law). Not readable from here: ilsos.gov (403), ilga.gov (403), the RTA page (redirects to a NITA page that answered 404).
+
+Candidates weighed:
+1. A 1 Jan 2027 Benefit Access change on the guide: none found on the Department's own pages; nothing to build.
+2. HB4060: stalled bill, unverified text, not about Benefit Access: no action; a reader who can open ilga.gov can confirm when it matters.
+3. The plate-discount fee: the guide says it found no fee on the Department's page; P.A. 102-0807 is a 2023 change already in effect and outside this lens. No action from a news snippet.
+4. Town pages (same session's look): gap confirmed for Wilmette, Skokie and most of all Northbrook; weaker for Glenview and Lincolnwood; keepers noted on ACQ-1307 and ACQ-1323; queue order unchanged.
+
+Verdict: no dated moment in the next 75 days needs a new asset for the Benefit Access guide, and the town-page queue stands; an empty sprint, said plainly. Read again after 1 January 2027 when the Department posts any new limits.
