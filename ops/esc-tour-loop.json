@@ -35453,10 +35453,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-18T19:27Z",
-  "event": "Make controller: completion of cse_014eaiSbvgwZexrjwWT5kFU3",
-  "picked": "ACQ-1347 done (PR #416); ACQ-1348 done (reopened); ACQ-1349 done (reopened); ACQ-1350 done (verified)",
-  "why": "Worked: lab look (markets) found older parents of adults with disabilities unserved; built caregiver-guide section, 3 reader passes, review PR #416; stopped: context-full; resume: next Make check"
+  "utc": "2026-12-18T19:30Z",
+  "event": "Make controller: completion of cse_014eaiSbSL7rfKCPUDvd5xkX",
+  "picked": "none",
+  "why": "Worked: planned search and conversion (+0, no new evidence), one search-demand lab look (empty); stopped: no-worthwhile-work; resume: monitor 20:58Z or new Search Console read"
  },
  "last_verified_action": "ACQ-1347 done 2026-12-18T19:27Z: Review PR #416 against main (branch claude/caregiver-guide-older-parents-disability, head e1f772e): new section on /guides/illinois-family-caregiver-support-pr…",
  "last_stop": {
@@ -36516,21 +36516,140 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeAuGAUKQbvW1LWcGu",
-   "utc": "2026-12-18T19:30Z",
-   "since_utc": "2026-12-18T19:28Z",
-   "stock_ready_start": 106,
-   "time_s": {
-    "planning": 44,
-    "lab: nothing found": 70
-   },
-   "mark_utc": "2026-12-18T19:29:54Z",
-   "productive_min": 2
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeAuGAUKQbvW1LWcGu",
+    "start_utc": "2026-12-18T19:28Z",
+    "end_utc": "2026-12-18T19:30Z",
+    "launch": "completion of cse_014eaiSbSL7rfKCPUDvd5xkX",
+    "time_by_kind": {
+     "planning": 1,
+     "lab: nothing found": 1,
+     "close": 1
+    },
+    "helper": {
+     "calls": 22,
+     "chars": 106825,
+     "status_calls": 1,
+     "status_chars": 43188,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 3
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 44 the": 3
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "keep"
+     ],
+     "annex_chars": 12744
+    },
+    "outcome": "Worked: planned search and conversion (+0, no new evidence), one search-demand lab look (empty); stopped: no-worthwhile-work; resume: monitor 20:58Z or new Search Console read",
+    "done": 0,
+    "changed": 3,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-18T20:15Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 4.2,
+    "budget_used_hours_7d": 24.3,
+    "productive_min": 2,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "class": "searched-nothing",
+    "stop": {
+     "reconsidered": "Zero genuine tour requests in 28 days (102 qualified visitors, 6 tour-form views). Search is the only channel rising four weeks running, but the newest Search Console read (16 Dec, period to 13 Dec) is fully assigned to live projects with dated steps (PJ01 9 Jan, PJ06 and PJ30 23 Dec). Facebook yield is with the supervising session (ACQ-848); the tour-source tag waits on the 19 Dec package (ACQ-1009). Email outreach reaches about one visitor per 50-100 sends and its nearby pool is close to used up. Weighed: another email class, a new lens, an advance-directive or FIDE-SNP page change: all low value today or waiting on evidence.",
+     "open": {
+      "operator stock": {
+       "basis": "low-value",
+       "why": "21 and 22 Dec are full at 50; 23 Dec has 6. Today's eight batches added 0-2 items each, 34 classes are used up, and the ledger rates first-contact offers about one visitor per 50-100 sends, so another screened class wou…"
+      },
+      "project discovery": {
+       "basis": "needs-evidence",
+       "why": "One real lab look was recorded this session (search-demand, empty: every cluster is held by a live project or was changed within 28 days). It needs the next weekly Make Search Console read (period ending 20 Dec); the op…"
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "Search and conversion were planned this session (+0); distribution and partnerships at 19:08Z (+0); build, publish, demand and technical earlier today. Main has not changed since 15:17Z and the metrics window not since …"
+      },
+      "backlog discovery": {
+       "basis": "needs-evidence",
+       "why": "The lab look covered the search avenue, and 40 explores in the last 14 days covered the needs, channels and quality avenues. No avenue has evidence newer than its last pass; the next monitor window (20:58Z) or Search Co…"
+      }
+     }
+    },
+    "considered": "plan search +0 (same 16 Dec read); plan conversion +0 (metrics unchanged since 08:58Z); lab search-demand empty (clusters held by PJ01/PJ06/PJ30 or changed within 28 days); stock: 21-22 Dec full, 23 Dec at 6, pool near used up; event waits ACQ-848 supervisor, ACQ-1009 package 19 Dec; monitor not due until 20:58Z",
+    "resume_when": "monitor at 20:58Z; lens operations 20:15Z; next weekly Search Console read; package cut 19 Dec 14:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-18T19:30Z",
+      "run": "cse_014eaiSeAuGAUKQbvW1LWcGu",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "search-demand",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "competitors"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 1,
+     "empty_minutes": 1,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens competitors",
+     "planning: build, publish, demand, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbSL7rfKCPUDvd5xkX",
     "start_utc": "2026-12-18T19:07Z",
@@ -44840,124 +44959,10 @@
      "sweep angles: asset-gaps, demand-questions, live-accuracy, search-console"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSewzuQHXk7kxRt2JnK",
-    "start_utc": "2026-12-15T12:11Z",
-    "end_utc": "2026-12-15T13:12Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (Make timer; GSC payload read 2026-12-09)",
-    "time_by_kind": {
-     "tasks": 57,
-     "close": 5
-    },
-    "helper": {
-     "calls": 100,
-     "chars": 138157,
-     "status_calls": 6,
-     "status_chars": 93768,
-     "refused": 2
-    },
-    "refused_by": {
-     "start (annex not read)": 2
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "package",
-      "review"
-     ],
-     "annex_chars": 34825
-    },
-    "outcome": "Worked: package #328 cut four times (13 PRs, 24/24 suites); #329 to #333 opened; 4 corrections verified by readers; stopped: context-full; resume: now",
-    "done": 16,
-    "changed": 6,
-    "tasks": "ACQ-1086 done, ACQ-1087 done, ACQ-1085 done, ACQ-1028 done, ACQ-1040 done, ACQ-1088 done(reopened->fixed), ACQ-1089 done, ACQ-1051 done, ACQ-1023 done, ACQ-1039 done, ACQ-1090 done(reopened->fixed), ACQ-1091 done(reopened->fixed), ACQ-1092 done, ACQ-1093 done, ACQ-1020 done; ACQ-1057/1035/1042/1069/1070/515 waiting",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-15T14:12Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 1.0,
-    "budget_used_hours_7d": 25.9,
-    "productive_min": 21,
-    "deliverables": [
-     "publish_pr:PR #328",
-     "pr:PR #329",
-     "pr:PR #330",
-     "pr:PR #302",
-     "correction:claude/accuracy-20261214@5700802",
-     "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md",
-     "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md",
-     "pr:PR #331",
-     "pr:PR #332",
-     "correction:claude/accuracy-20261214@8fbec9b",
-     "verification:ops/reviews/live/talk-to-parent-about-assisted-living-illinois.md",
-     "verification:ops/reviews/live/talk-to-parent-about-assisted-living-illinois.md",
-     "verification:ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md",
-     "pr:PR #333",
-     "verification:ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: four full 24-suite package runs, five independent-reader briefs and reports, PR diffs; no meter shown. Remaining ready: ACQ-1060, ACQ-998 (builds, 75 min each), sweep asset-gaps; live-page cap of 15 Dec used (#329, #332, #333); ACQ-1057 waits #331; projects PJ30/PJ08/PJ05 PR steps need 16 Dec allowance",
-    "resume_when": "now: ACQ-1060, ACQ-998 and sweep asset-gaps are ready for the next session",
-    "sweep_due_left": [
-     "asset-gaps",
-     "demand-questions",
-     "live-accuracy",
-     "search-console"
-    ],
-    "sessions_24h": 32,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 248,
-     "ready_end": 248,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 5,
-     "empty_minutes": 58,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "ready tasks: ACQ-1060, ACQ-998",
-     "rechecks: ACQ-1043, ACQ-1044, ACQ-1055, ACQ-1056, ACQ-1066",
-     "scouts: SC6",
-     "project steps: PJ08, PJ05, PJ30",
-     "sweep angles: asset-gaps, demand-questions, live-accuracy, search-console"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-18T19:27Z",
+   "written_utc": "2026-12-18T19:30Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -45042,7 +45047,7 @@
    "merged_utc": "2026-12-18T15:17Z",
    "supervisor_note": "2026-12-18T15:17Z merged by the supervising session at the cut's own head 3d593286 (main 25d2e8b2, tree c7c5ddff = the tree my suites, browser gate, quotation and number checks ran on); live 15:31Z. #391 waits for the next package."
   },
-  "next_discovery": "Next: project discovery (lens search-demand or operations), monitor at 20:58Z, sweeps draft-review and publish-ready at 00:58Z; stock is 44 short of 150 (fill 23 Dec). PR #416 (caregiver guide section for older parents of adults with disabilities) waits on Joseph in the next package; once live, a prepared handoff to Evanston developmental-disability organizations becomes possible. ACQ-848 and ACQ-1009 wait on the supervisor/owner.",
+  "next_discovery": "Next: project-discovery lens operations at 20:15Z and the monitor at 20:58Z; the 19 Dec package cut at 14:00Z carries ACQ-1009 (tour-form source tag). Waiting on Joseph or the supervising session: ACQ-848 (Facebook test-post yield).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
