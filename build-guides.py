@@ -25727,8 +25727,11 @@ RELATED = {
         "independent-living-evanston",
         "levels-of-senior-care-explained",
         "check-illinois-inspection-records"],
+    # 18 Dec 2026 (ESCG worker ACQ-411): the family caregiver support guide
+    # replaces illinois-community-care-program here (the body already links it;
+    # it keeps 5 other inbound links).
     "illinois-hire-family-member-caregiver": [
-        "illinois-community-care-program",
+        "illinois-family-caregiver-support-program",
         "illinois-home-caregiver-background-check",
         "home-care-or-assisted-living-illinois"],
     # 14 Dec 2026 (ESCG worker ACQ-972, merge of main): the move-in specials
