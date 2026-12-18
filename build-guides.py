@@ -24441,8 +24441,8 @@ GUIDES = [
                 "or other health care provider that says the ambulance transportation "
                 "is medically necessary.&rdquo; Its example is someone with end-stage "
                 "renal disease travelling between home and a dialysis facility.</p>",
-                "<p>For a parent who gets scheduled, non-emergency ambulance "
-                "transportation for three or more round trips in a 10-day period, or at "
+                "<p>For a parent in Original Medicare who gets scheduled, non-emergency "
+                "ambulance transportation for three or more round trips in a 10-day period, or at "
                 "least once a week for three weeks or more, the page describes a Medicare demonstration: &ldquo;Under this "
                 "demonstration, your ambulance company may send a request for prior "
                 "authorization to Medicare before your fourth round trip in a 30-day "
