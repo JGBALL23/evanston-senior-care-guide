@@ -656,27 +656,6 @@
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
   },
   {
-   "id": "ACQ-1207",
-   "task": "DEMAND topic: 'I'm burned out caring for my parent at home: what help exists near Evanston, and is it time for more care?' Queue one DEMAND.md entry (Open, when it has room) with official sources: Illinois Department on Aging caregiver program and Senior HelpLine, AgeOptions family caregiver program, Alzheimer's Association 24/7 Helpline, CJE caregiver resources, North Shore Senior Center.",
-   "workstream": "demand",
-   "lane": "demand",
-   "source": "plan",
-   "key": "demand:caregiver-burnout-evanston",
-   "evidence": "Web search 16 Dec 2026 (worker sub-agent): 'caregiver burnout Evanston' top results are home-care agency marketing (brightstarcare.com northbrook-evanston), urmc.rochester.edu, extension.illinois.edu, rush.edu; no Evanston city, nonprofit or guide page. 'caregiver burnout when to consider assisted living' led by eldercarealliance.org, wtop.com, aplaceformom.com, consumeraffairs.com, caring.com, none local. Live guides illinois-family-caregiver-support-program and evanston-respite-care (read 16 Dec) never say 'burnout' and do not tie caregiver exhaustion to the decision about more care. Official pages read: alz.org/illinois (24/7 Helpline 800.272.3900), ilaging.illinois.gov/programs/caregiver.html (Senior HelpLine 1-800-252-8966), cje.net. AgeOptions and City of Evanston pages not yet verified (redirect/404).",
-   "expected_tour_acquisition_value": "Burnout is the moment a family caring at home starts weighing assisted living; a local page that answers it with official help first and then the six tour questions reaches families at the decision stage (Q1-2, P2).",
-   "impact": 3,
-   "confidence": 2,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "When DEMAND.md ## Open has room (after the drafts routine takes an entry), one entry is added on drafts with every source verified on the organisation's own page (AgeOptions and City of Evanston re-read); or a verdict drop if an existing live guide already answers it.",
-   "score": 3.0,
-   "status": "waiting_on_data",
-   "priority": 2,
-   "found_utc": "2026-12-16T20:20Z",
-   "not_before_utc": "2026-12-18T13:30Z",
-   "note": "16 Dec 2026: DEMAND.md ## Open on drafts holds three topics (cap three); ACQ-1206 takes the first slot freed by the 17 Dec drafts run, so this one is rechecked after the 18 Dec run."
-  },
-  {
    "id": "ACQ-1236",
    "task": "DEMAND.md topic on drafts: 'Can my parent safely stay home alone in Evanston this winter?' (warning signs of cold-related risk from the National Institute on Aging, heating help through Illinois LIHEAP with the earlier 1 October start for people 60 and older and the application route, Illinois winter shut-off protections as the ICC states them, the City of Evanston's warming centers and 311, and when winter worries are a sign it is time to look at more support).",
    "workstream": "demand",
@@ -34726,6 +34705,37 @@
    },
    "done_utc": "2026-12-18T12:30Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1207",
+   "task": "DEMAND topic: 'I'm burned out caring for my parent at home: what help exists near Evanston, and is it time for more care?' Queue one DEMAND.md entry (Open, when it has room) with official sources: Illinois Department on Aging caregiver program and Senior HelpLine, AgeOptions family caregiver program, Alzheimer's Association 24/7 Helpline, CJE caregiver resources, North Shore Senior Center.",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:caregiver-burnout-evanston",
+   "evidence": "Web search 16 Dec 2026 (worker sub-agent): 'caregiver burnout Evanston' top results are home-care agency marketing (brightstarcare.com northbrook-evanston), urmc.rochester.edu, extension.illinois.edu, rush.edu; no Evanston city, nonprofit or guide page. 'caregiver burnout when to consider assisted living' led by eldercarealliance.org, wtop.com, aplaceformom.com, consumeraffairs.com, caring.com, none local. Live guides illinois-family-caregiver-support-program and evanston-respite-care (read 16 Dec) never say 'burnout' and do not tie caregiver exhaustion to the decision about more care. Official pages read: alz.org/illinois (24/7 Helpline 800.272.3900), ilaging.illinois.gov/programs/caregiver.html (Senior HelpLine 1-800-252-8966), cje.net. AgeOptions and City of Evanston pages not yet verified (redirect/404).",
+   "expected_tour_acquisition_value": "Burnout is the moment a family caring at home starts weighing assisted living; a local page that answers it with official help first and then the six tour questions reaches families at the decision stage (Q1-2, P2).",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "When DEMAND.md ## Open has room (after the drafts routine takes an entry), one entry is added on drafts with every source verified on the organisation's own page (AgeOptions and City of Evanston re-read); or a verdict drop if an existing live guide already answers it.",
+   "score": 3.0,
+   "status": "dropped",
+   "priority": 2,
+   "found_utc": "2026-12-16T20:20Z",
+   "not_before_utc": "2026-12-18T13:30Z",
+   "note": "16 Dec 2026: DEMAND.md ## Open on drafts holds three topics (cap three); ACQ-1206 takes the first slot freed by the 17 Dec drafts run, so this one is rechecked after the 18 Dec run.",
+   "result": "Verdict drop (18 Dec 2026): the topic would be a near-duplicate of live guides (build rule: never a near-duplicate or keyword variant). Main bded404 read: illinois-family-caregiver-support-program (\"Is there help for the caregiver, not just the parent, in Illinois?\": the program, what it connects to, respite in the Department words, how to start) and evanston-respite-care (NSSC and the state resource centers, CCP adult day, caregiver sick or in hospital, hospice, veteran, dementia, a short stay) answer what help exists near Evanston; home-care-or-assisted-living-illinois and how-to-talk-about-assisted-living answer the more-care decision. DEMAND.md Open has room (2 of 3) but this topic would add no question these pages leave open; the slot stays for a topic with its own evidence.",
+   "verdicts": [
+    "burnout topic: DROP (covered by four live guides)"
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "ACQ-1207"
+   },
+   "done_utc": "2026-12-18T12:34Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -34736,7 +34746,7 @@
   "picked": "none (monitor pass only)",
   "why": "Night watch: monitoring only; site OK, 0 tour requests, 13 open PRs dirty vs main noted for the package cut; stopped: no-worthwhile-work (window closed); resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1303 done 2026-12-18T12:30Z: Review PR #391 against main from claude/guide-wilmette-who-to-call (from main bded404; build ae33103, corrections 1f6eb1e0 and fc4008af): Who to call in Wilmet…",
+ "last_verified_action": "ACQ-1207 dropped 2026-12-18T12:34Z: Verdict drop (18 Dec 2026): the topic would be a near-duplicate of live guides (build rule: never a near-duplicate or keyword variant). Main bded404 read: illi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35793,28 +35803,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdWv1PtHvYY6zZDtXk",
-   "utc": "2026-12-18T12:32Z",
+   "utc": "2026-12-18T12:34Z",
    "since_utc": "2026-12-18T12:12Z",
    "stock_ready_start": 146,
    "time_s": {
-    "tasks": 469,
+    "tasks": 619,
     "planning": 613,
     "stock: nothing found": 139
    },
-   "mark_utc": "2026-12-18T12:32:21Z",
+   "mark_utc": "2026-12-18T12:34:51Z",
    "deliverables": [
     "publish_pr:PR #389",
     "publish_pr:PR #390",
     "review_packet:ops/reviews/wilmette-who-to-call.md",
     "verification:ops/reviews/wilmette-who-to-call.md",
     "verification:ops/reviews/wilmette-who-to-call.md",
-    "publish_pr:PR #391"
+    "publish_pr:PR #391",
+    "verdict:ACQ-1207"
    ],
-   "productive_min": 5,
-   "current": {
-    "what": "discover:calendar",
-    "since_utc": "2026-12-18T12:32Z"
-   }
+   "productive_min": 6
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
