@@ -34896,10 +34896,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-18T16:13Z",
-  "event": "Make controller: Make timer: recovery, waiting work, wake time or pickup (GSC read 2026-12-16, unchanged)",
-  "picked": "ACQ-1328 done (PR #393), ACQ-1329 done, ACQ-1330 done, ACQ-1331 done",
-  "why": "Worked: review PR #393 (Skokie page gains North Shore Senior Center caregiver line; Morton Grove respite scope fixed), all commits reader-verified; NSSC 'correction is live' reply for operator; stopped: no-worthwhile-work; resume: 17:59Z sweep operator-next"
+  "utc": "2026-12-18T17:00Z",
+  "event": "Make controller: Make timer: recovery, waiting work, wake time or pickup (GSC read 2026-12-16T19:11Z, same as earlier passes)",
+  "picked": "none ready; plan partnerships +0, distribution +0; stock hospice grief support +2, YMCA class 0; lab channels built em-1222h03",
+  "why": "Worked: 3 first emails for Tue 22 Dec (two hospice grief teams, Northwestern Hearing Aid Lab); stopped: no-worthwhile-work; resume: new Search Console read, a reply, or the 17:59Z sweep"
  },
  "last_verified_action": "ACQ-1330 done 2026-12-18T16:12Z: Fresh reader (agent in cse_014eaiScjHNKwz4Pu9cdu7ef) checked 4840c4b on PR #393: respite sentence now matches the NSSC source's scope (primary caregiver of an …",
  "last_stop": {
@@ -35957,28 +35957,126 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdxMhdcUM9BHF9rQZR",
-   "utc": "2026-12-18T17:00Z",
-   "since_utc": "2026-12-18T16:41Z",
-   "stock_ready_start": 101,
-   "time_s": {
-    "planning": 92,
-    "stock": 410,
-    "stock: nothing found": 233,
-    "lab": 423
-   },
-   "mark_utc": "2026-12-18T17:00:18Z",
-   "stock_ready_last": 103,
-   "deliverables": [
-    "stock:hospice grief support +2 (ready 103 of 150)",
-    "lab:channels built packet:ops/proposals/hearing-aid-lab-2026-12-18.md"
-   ],
-   "productive_min": 7
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdxMhdcUM9BHF9rQZR",
+    "start_utc": "2026-12-18T16:41Z",
+    "end_utc": "2026-12-18T17:00Z",
+    "launch": "Make timer: recovery, waiting work, wake time or pickup (GSC read 2026-12-16T19:11Z, same as earlier passes)",
+    "time_by_kind": {
+     "planning": 2,
+     "stock": 7,
+     "stock: nothing found": 4,
+     "lab": 7,
+     "close": 0
+    },
+    "helper": {
+     "calls": 97,
+     "chars": 208350,
+     "status_calls": 4,
+     "status_chars": 89368,
+     "status_file_calls": 2,
+     "status_file_chars": 21776,
+     "refused": 4
+    },
+    "refused_by": {
+     "project-discover: An empty sprint is the record of": 4
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 15665
+    },
+    "outcome": "Worked: 3 first emails for Tue 22 Dec (two hospice grief teams, Northwestern Hearing Aid Lab); stopped: no-worthwhile-work; resume: new Search Console read, a reply, or the 17:59Z sweep",
+    "done": 0,
+    "changed": 5,
+    "tasks": "none ready; plan partnerships +0, distribution +0; stock hospice grief support +2, YMCA class 0; lab channels built em-1222h03",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-18T17:59Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 2.6,
+    "budget_used_hours_7d": 23.2,
+    "productive_min": 7,
+    "deliverables": [
+     "stock:hospice grief support +2 (ready 103 of 150)",
+     "lab:channels built packet:ops/proposals/hearing-aid-lab-2026-12-18.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "owner_decisions: none unapplied for the worker; event waits ACQ-848 and ACQ-1009 still waiting on the supervisor and Joseph; plan partnerships and distribution +0 (Gmail shows nothing after 15:24Z, the same evidence as the 15:57-15:59Z passes); build, publish, demand, search, technical and conversion were planned 15:04-15:57Z with +0 on the same evidence, and the payload's Search Console read is unchanged since 16 Dec, so planning them again would repeat that scan; stock: hospice grief support +2 (about 20 sites read, the rest written to, form-only, walled or dead), YMCA class 0, home-delivered meal providers (the guide names only offices already written to); lab channels: six looks (site a…",
+    "resume_when": "sweep operator-next at 17:59Z, a new Search Console read in the payload, a reply from an organisation, or the merge of #391 (Wilmette verify pool)",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-18T17:00Z",
+      "run": "cse_014eaiSdxMhdcUM9BHF9rQZR",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "channels",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "conversion"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 101,
+     "ready_end": 104,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "packet:ops/proposals/hearing-aid-lab-2026-12-18.md"
+     ]
+    },
+    "next_work": [
+     "operator stock: short by 46 (first day to fill: 2026-12-22)",
+     "project discovery: lens conversion",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScjHNKwz4Pu9cdu7ef",
     "start_utc": "2026-12-18T15:56Z",
@@ -44170,114 +44268,10 @@
     },
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSasr1BtKVPWKKTXPjP",
-    "start_utc": "2026-12-15T01:11Z",
-    "end_utc": "2026-12-15T01:36Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc payload read 2026-12-09)",
-    "time_by_kind": {
-     "projects": 10,
-     "tasks": 10,
-     "planning": 5,
-     "close": 0
-    },
-    "helper": {
-     "calls": 90,
-     "chars": 122477,
-     "status_calls": 5,
-     "status_chars": 61279,
-     "refused": 5
-    },
-    "refused_by": {
-     "start (annex not read)": 1,
-     "project-step: True": 1,
-     "add: True": 3
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "monitor",
-      "outreach",
-      "review"
-     ],
-     "annex_chars": 37496
-    },
-    "outcome": "Worked: discharge-staff channels mapped and an Illinois discharge-questions printable built (PR #327, verified); attribution read and proposal; 3 VA guides corrected after VA.gov rewrites (#325, verified). stopped: no-worthwhile-work; resume: 02:40Z sweeps",
-    "done": 10,
-    "changed": 12,
-    "tasks": "ACQ-1075 done, ACQ-1076 done, ACQ-1077 done, ACQ-1078 done, ACQ-1079 done, ACQ-1080 done, ACQ-1081 done, ACQ-1082 done, ACQ-1083 done, ACQ-1084 done; PJ33 added and stepped",
-    "next": "no",
-    "wake_minutes": 34,
-    "next_due_utc": "2026-12-15T02:40Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 11.4,
-    "budget_used_hours_7d": 27.8,
-    "productive_min": 13,
-    "deliverables": [
-     "publish_pr:PR #327; ops/research/hospital-discharge-channels-2026-12-15.md; PJ33",
-     "data:ops/research/attribution_read.py; ops/research/attribution-within-the-notice-2026-12-15.md; ops/improve/proposals/…",
-     "project:PJ33 investigate",
-     "correction:efc7c5a (PR #325); ops/reviews/live/va-home-based-primary-care-and-aide.md",
-     "correction:5f4a457 (PR #325); ops/reviews/live/va-nursing-home-and-respite-care.md",
-     "correction:66df043 (PR #325); ops/reviews/live/va-veteran-directed-care-program.md",
-     "verification:ops/reviews/live/va-home-based-primary-care-and-aide.md (Reader check 2026-12-15)",
-     "verification:ops/reviews/live/va-veteran-directed-care-program.md (Reader check 2026-12-15)",
-     "verification:ops/reviews/live/va-nursing-home-and-respite-care.md (Reader check 2026-12-15)",
-     "verification:ops/reviews/live/va-home-based-primary-care-and-aide.md (Reader check 490d53a)",
-     "verification:ops/reviews/live/va-veteran-directed-care-program.md (Reader check 1e6d663)"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready tasks: all 10 done. Sweeps: asset-gaps +0 (GSC rows vs 131 guides), live-accuracy +3 (VA.gov rewrites; audits done and verified). Plan: build +0, publish +0 (no draft-only slugs). Other lanes cooling: demand until 13:56Z, search 09:25Z, technical 17 Dec, conversion 06:47Z, distribution 06:01Z, partnerships 17 Dec. Fallback resting until 12:14Z; frontier not due; stock not due; project discovery not due; PJ33 next step waits on a reply after #327 is live; package window 12:00Z. Note: the discharge sheet's two readers had briefs written before ANNEX review was read this session (not the word-for-word brief); the VA checks used the exact brief.",
-    "resume_when": "2026-12-15T02:40Z sweep angles draft-review and publish-ready",
-    "sweep_due_left": [],
-    "sessions_24h": 35,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 248,
-     "ready_end": 248,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 5,
-     "empty_minutes": 58,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-18T16:13Z",
+   "written_utc": "2026-12-18T17:00Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -44398,7 +44392,7 @@
    "merged_utc": "2026-12-18T15:17Z",
    "supervisor_note": "2026-12-18T15:17Z merged by the supervising session at the cut's own head 3d593286 (main 25d2e8b2, tree c7c5ddff = the tree my suites, browser gate, quotation and number checks ran on); live 15:31Z. #391 waits for the next package."
   },
-  "next_discovery": "Next: 17:59Z sweep operator-next, 19:03Z search-console angle, lab lens channels; PR #393 (Skokie caregiver line, Morton Grove respite scope) fully reader-verified for the next package; NSSC closing reply ready for the operator. Waiting on Joseph: ACQ-848 (after-holiday post slots), ACQ-1009 (tour-form source tags).",
+  "next_discovery": "Next: sweep operator-next 17:59Z, search-console sweep 19:03Z, monitor 20:58Z. Stock for Wed 23 Dec is short (5 of 50) but the pool near Evanston is worked class by class; Wilmette verify emails wait on the merge of #391. Waiting on Joseph or the supervisor: ACQ-848 (post yield verdict), ACQ-1009 (tour-form view tag).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
