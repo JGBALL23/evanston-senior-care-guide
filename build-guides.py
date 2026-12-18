@@ -9083,6 +9083,15 @@ GUIDES = [
                 "setting would. If you are trying to work that out, the "
                 "<a href=\"/\">free six-question assessment</a> on the home page "
                 "is a private place to start.</p>",
+                "<p>A suggestion from this guide, not a rule: instead of a "
+                "yes-or-no question about moving, offer your parent a short menu "
+                "and ask which one they would try first. It might be a few hours "
+                "of help at home each week (<a "
+                "href=\"/guides/home-care-or-assisted-living-illinois/\">home care "
+                "or assisted living</a> compares the two), an <a "
+                "href=\"/guides/adult-day-care-evanston/\">adult day program</a> "
+                "a few days a week, or <a href=\"/guides/evanston-respite-care/\">a "
+                "short respite stay</a> that gives the family caregiver a break.</p>",
             ]),
         ],
     },
