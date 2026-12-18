@@ -6825,6 +6825,10 @@ GUIDES = [
         # Joined the library on this date; re-read in full on the review date above
         # (accuracy audit, 25 Nov 2026). Keeps the library-level dates where they were.
         "listed": "2026-11-17",
+        # 2026-12-18 (ACQ-1309): the plate fee figures ($10, $24) were read on
+        # 18 December 2026, after the review date.
+        "figures_except": ("the license plate fee figures ($10 and $24), read on "
+                           "18 December 2026"),
         "title": "Illinois Benefit Access Program: License Plate Discount, Free Rides",
         "h1": "Illinois Benefit Access Program: free transit and a cheaper license plate",
         "desc": ("Illinois Benefit Access: a license plate sticker discount and free "
@@ -6869,15 +6873,18 @@ GUIDES = [
                 "registration fee at <strong>$10</strong>, &ldquo;instead of the fee otherwise "
                 "provided&rdquo;, for a vehicle owner approved for benefits under the Senior "
                 "Citizens and Persons with Disabilities Property Tax Relief Act, or that "
-                "person&rsquo;s spouse, on standard passenger car plates and on some special "
-                "plates (625 ILCS 5/3-806.3). The Department&rsquo;s release of 28 December 2022 "
+                "person&rsquo;s spouse, on passenger cars with standard plates, on motor "
+                "vehicles and recreational vehicles registered at 8,000 pounds or less, and "
+                "on any special plate the owner is otherwise eligible for (625 ILCS "
+                "5/3-806.3). The Department&rsquo;s release of 28 December 2022 "
                 "ties that fee to this program: drivers who qualify for Benefit Access "
                 "&ldquo;will pay only $10 for their license plate stickers,&rdquo; &ldquo;a "
                 "decrease from $24&rdquo; at the time, from January 1, 2023. The same section "
                 "of the law allows only one reduced fee in any 12-month period on one "
                 "person&rsquo;s eligibility, whether the car is theirs or their spouse&rsquo;s, "
                 "and the extra fee for vanity, personalized or special plates is not "
-                "reduced.</p>",
+                "reduced. A widow or widower of an approved person also gets the $10 fee "
+                "for the registration year in which that person was eligible.</p>",
             ]),
             ("Who qualifies", [
                 "<p>Age or disability: the Department&rsquo;s main Benefit "

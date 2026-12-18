@@ -580,8 +580,15 @@ check("IL guide: the sources footnote says the listing-website figures did not c
    Still exact: these nine guides and no other.
    Merged 2026-12-16 (ESCG worker ACQ-1156): union of both sides. Still exact:
    these 11 guides and no other. */
+/* Re-pinned 2026-12-18 (ESCG worker ACQ-1309, PR #394; reader check in
+   ops/reviews/live/illinois-benefit-access-program.md): the Benefit Access guide now
+   prints the license plate fee ($10, $24) read on 18 Dec 2026, not on its 25 Nov
+   review date, so its footnote names that exception. Still exact: these 12 guides
+   and no other. */
 check("only the guides listed here carry a footnote exception",
-  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,illinois-home-delivered-meals,illinois-medicaid-long-term-care,illinois-medicare-savings-program,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,medicare-durable-medical-equipment-coverage,parent-belongings-moving-assisted-living-evanston,selling-parents-house-illinois-medicaid");
+  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,illinois-benefit-access-program,illinois-home-delivered-meals,illinois-medicaid-long-term-care,illinois-medicare-savings-program,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,medicare-durable-medical-equipment-coverage,parent-belongings-moving-assisted-living-evanston,selling-parents-house-illinois-medicaid");
+check("Benefit Access guide: the sources footnote dates the license plate fee figures to 18 December 2026",
+  /Every figure on this page was read from the source listed above on 25 November 2026, except the license plate fee figures \(\$10 and \$24\), read on 18 December 2026\./.test(flat(page["illinois-benefit-access-program"])));
 check("medical-equipment guide: the sources footnote dates the home oxygen figures to 15 December 2026",
   /Every figure on this page was read from the source listed above on 17 November 2026, except the home oxygen figures, read from Medicare\.gov&rsquo;s oxygen page on 15 December 2026\./.test(flat(page["medicare-durable-medical-equipment-coverage"])));
 check("meals guide: the sources footnote dates the City of Evanston group-dining details to 15 December 2026",
