@@ -511,6 +511,24 @@
    "priority": 2,
    "found_utc": "2026-12-18T12:23Z",
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
+  },
+  {
+   "id": "ACQ-1354",
+   "task": "Decide and, if it still holds, re-cut PR #378 (licensed list: name its memory care programs in the title) from current main. The 18 Dec package (#392) rewrote the licensed-list guide's intro and dropped its memory-care sentence and two links; first read main's page and #378's diff, judge whether the title change still answers the Evanston memory-care queries (Search Console 16 Dec: 'memory care evanston il' 15 impressions at 73, 'memory care facilities evanston il' 10 at 77), then cut only what still applies from main word for word, with an independent reader for every changed sentence; or record a verdict that #392 superseded it.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "priority": 1,
+   "key": "recut:378",
+   "evidence": "ACQ-1351 (18 Dec 20:3xZ): #378 dirty after #392; source conflict on the licensed-list intro and body.",
+   "expected_tour_acquisition_value": "A local memory-care search page that can merge; Evanston memory-care queries are local intent near a tour decision.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR from current main with suites, quotecheck and an independent reader passing, or a verdict that #392 superseded #378 with the evidence",
+   "status": "ready",
+   "found_utc": "2026-12-18T20:35Z"
   }
  ],
  "completed": [
@@ -35544,10 +35562,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-18T20:00Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (payload GSC read 2026-12-16)",
-  "picked": "none worked; ACQ-848 and ACQ-1009 still waiting_on_owner",
-  "why": "Worked: planned demand and search (+0, no new evidence), one competitors lab look (empty sprint); stopped: no-worthwhile-work; resume: monitor 20:58Z or a new Search Console read"
+  "utc": "2026-12-18T20:35Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-1351 done, ACQ-1352 done, ACQ-1353 done, ACQ-1354 ready",
+  "why": "Worked: monitor found package #392 merged and live, #378/#391 conflicting; re-cut Wilmette page as PR #417; since_last tool built; stopped: context-full; resume: next session takes ACQ-1354"
  },
  "last_verified_action": "ACQ-1353 done 2026-12-18T20:34Z: PR #417 (claude/wilmette-who-to-call-r2) opened 18 Dec: the #391 page cut again from main after #392; SRC, GUIDES, RELATED, CARDS, sourcing line and check-guid…",
  "last_stop": {
@@ -36606,33 +36624,128 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSf2zYW9xjs1JHX4XE3",
-   "utc": "2026-12-18T20:34Z",
-   "since_utc": "2026-12-18T20:26Z",
-   "stock_ready_start": 106,
-   "productive_min": 1,
-   "deliverables": [
-    "lab:operations built packet:ops/tools/since_last.py, packet:ops/improve/proposals/2026-12-18-since-last-digest.md",
-    "verdict:PR #378",
-    "verdict:PR #391",
-    "publish_pr:PR #417"
-   ],
-   "time_s": {
-    "lab": 165,
-    "planning": 20,
-    "monitor": 145,
-    "tasks": 194
-   },
-   "mark_utc": "2026-12-18T20:34:44Z",
-   "current": {
-    "what": "plan:search",
-    "since_utc": "2026-12-18T20:29Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-18T20:31Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSf2zYW9xjs1JHX4XE3",
+    "start_utc": "2026-12-18T20:26Z",
+    "end_utc": "2026-12-18T20:35Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "lab": 3,
+     "planning": 0,
+     "monitor": 2,
+     "tasks": 3,
+     "close": 1
+    },
+    "helper": {
+     "calls": 42,
+     "chars": 190760,
+     "status_calls": 5,
+     "status_chars": 126986,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 4
+    },
+    "refused_by": {
+     "start (annex not read)": 3,
+     "close: CONTEXT FULL AFTER 9 MINUTES Say in": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "monitor"
+     ],
+     "annex_chars": 27441
+    },
+    "outcome": "Worked: monitor found package #392 merged and live, #378/#391 conflicting; re-cut Wilmette page as PR #417; since_last tool built; stopped: context-full; resume: next session takes ACQ-1354",
+    "done": 4,
+    "changed": 6,
+    "tasks": "ACQ-1351 done, ACQ-1352 done, ACQ-1353 done, ACQ-1354 ready",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-19T00:58Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 4.4,
+    "budget_used_hours_7d": 23.1,
+    "productive_min": 1,
+    "deliverables": [
+     "lab:operations built packet:ops/tools/since_last.py, packet:ops/improve/proposals/2026-12-18-since-last-digest.md",
+     "verdict:PR #378",
+     "verdict:PR #391",
+     "publish_pr:PR #417"
+    ],
+    "stop_reason": "context-full",
+    "class": "continuing",
+    "stop": null,
+    "considered": "filled by: the 33,700-character Control-row procedure, three annexes (keep, monitor, build ~27,000), the full status and addenda/methods print, four raw Netlify topk JSON results (~25,000), three Gmail search results with full metadata, two git conflict diffs of build-guides.py and check-guides.js and the #391 source diff (~15,000) for the re-cut; note the container clock read 20:26Z-20:35Z across work that took well over an hour of turns, so elapsed minutes here are understated. Work: plan distribution +0 and search +0 (no new input since 19:57Z; Gmail none after 15:24Z); lab operations: since_last.py + proposal; monitor: site ok, 10 visitors, 0 tour steps, 0 tour requests, +1 org reply (4…",
+    "resume_when": "now: ACQ-1354 is ready for a fresh session",
+    "sweep_due_left": [],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "operations",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "objectives"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "packet:ops/tools/since_last.py",
+      "packet:ops/improve/proposals/2026-12-18-since-last-digest.md"
+     ]
+    },
+    "next_work": [
+     "ready tasks: ACQ-1354",
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens objectives",
+     "planning: build, publish, demand, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSc3VDuZm2hkmsvxsy6",
     "start_utc": "2026-12-18T19:56Z",
@@ -44979,131 +45092,12 @@
      "sweep angles: asset-gaps, demand-questions, live-accuracy, search-console"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSerFdM14qcbzYGKjGn",
-    "start_utc": "2026-12-15T13:40Z",
-    "end_utc": "2026-12-15T14:25Z",
-    "launch": "completion of cse_014eaiSbtFqoJ2sXHk2HuPkd",
-    "time_by_kind": {
-     "tasks": 40,
-     "close": 5
-    },
-    "helper": {
-     "calls": 73,
-     "chars": 125065,
-     "status_calls": 4,
-     "status_chars": 65164,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "package",
-      "review"
-     ],
-     "annex_chars": 30058
-    },
-    "outcome": "Worked: package recut twice (#334, #336, #337, #338 into #328, 24/24 suites); younger-onset dementia guide built on drafts and verified; doctors guide PR #337 and result sibling-share PR #338 built and verified; stopped: context-full; resume: next session at once (ACQ-1056, planning, sweeps)",
-    "done": 12,
-    "changed": 6,
-    "tasks": "ACQ-998 done, ACQ-1100 done, ACQ-1101 done, ACQ-1102 done (reopened 1), ACQ-1103 done, ACQ-1043 done (#337), ACQ-1104 done, ACQ-1105 done, ACQ-1106 done, ACQ-1107 done, ACQ-1044 done (#338), ACQ-1108 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-15T15:00Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 2.2,
-    "budget_used_hours_7d": 26.8,
-    "productive_min": 22,
-    "deliverables": [
-     "guide:drafts a9ede82",
-     "review_packet:ops/reviews/younger-onset-dementia-care-illinois.md",
-     "correction:drafts 08b3679",
-     "verification:ops/reviews/younger-onset-dementia-care-illinois.md",
-     "verification:ops/reviews/younger-onset-dementia-care-illinois.md",
-     "pr:#337",
-     "review_packet:ops/reviews/assisted-living-doctors-illinois.md",
-     "correction:#337 9b662a8",
-     "verification:ops/reviews/assisted-living-doctors-illinois.md",
-     "correction:#337 348942a",
-     "pr:#338",
-     "verification:ops/reviews/live/share-assessment-result.md"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the procedure core read from Airtable (about 28,000 characters), the first status (29,600), the package, build and review annexes (30,000), raw statute and HFS page text read for two guides, six independent-reader reports and two PR bodies. Checked this session: package recut (done twice, 13:46Z and 14:25Z); ready tasks ACQ-998, ACQ-1043, ACQ-1044 done with their readers; ACQ-1056 not started (next session); plan.due true and sweeps asset-gaps, demand-questions, draft-review, live-accuracy, publish-ready, search-console due, not taken (context); project PJ08 due, not taken; monitor not due (last 08:57Z); frontier not due.",
-    "resume_when": "at once: ACQ-1056 (who qualifies for assisted living, review PR against main), planning pass, due sweeps, project PJ08 step; the younger-onset guide on drafts is publish-ready with corrections verified, so the next publish batch can port i…",
-    "sweep_due_left": [
-     "asset-gaps",
-     "demand-questions",
-     "draft-review",
-     "live-accuracy",
-     "publish-ready",
-     "search-console"
-    ],
-    "sessions_24h": 33,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 248,
-     "ready_end": 248,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 5,
-     "empty_minutes": 58,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "ready tasks: ACQ-1056",
-     "scouts: SC6",
-     "project steps: PJ08, PJ05, PJ30",
-     "planning: build, publish, demand, search",
-     "sweep angles: asset-gaps, demand-questions, draft-review, live-accuracy, publish-ready, search-console",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-18T20:00Z",
-   "eligible_now": 4,
+   "written_utc": "2026-12-18T20:35Z",
+   "eligible_now": 5,
    "next_due": [
-    {
-     "utc": "2026-12-18T20:15Z",
-     "what": "project discovery: lens operations"
-    },
-    {
-     "utc": "2026-12-18T20:58Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-12-19T00:58Z",
      "what": "sweep angle draft-review"
@@ -45119,6 +45113,14 @@
     {
      "utc": "2026-12-19T02:38Z",
      "what": "sweep angle live-accuracy"
+    },
+    {
+     "utc": "2026-12-19T04:00Z",
+     "what": "night watch: monitoring pass"
+    },
+    {
+     "utc": "2026-12-19T08:31Z",
+     "what": "monitor"
     }
    ]
   },
@@ -72016,5 +72018,5 @@
   },
   "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
  },
- "next_discovery": "Next due: monitor at 20:58Z; lab lenses operations and objectives (from 20:15Z); builds ACQ-1307, 1308 and 1323 on 19 Dec 12:00Z; operator stock for 23 Dec (6 of 50). Waiting on Joseph or the supervising session: ACQ-848 (after-holiday post slots) and ACQ-1009 (tour-form source tags decision)."
+ "next_discovery": "Next: ACQ-1354 (decide or re-cut #378 on the licensed list after #392), then the town pages from 19 Dec 12:00Z and the 19 Dec package (with #417 replacing #391). Waiting on Joseph: after-holiday post slots (ACQ-848), tour-form tagging (ACQ-1009), the private-table question of the 18 Dec audit."
 }
