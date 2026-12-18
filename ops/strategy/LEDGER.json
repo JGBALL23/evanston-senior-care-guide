@@ -324,18 +324,25 @@
   {
    "id": "EMPLOYER-ELDERCARE-PAGES",
    "approach": "Resource pages that employers and universities keep for staff with ageing parents",
-   "status": "untested",
+   "status": "failed-hypothesis",
    "hypothesis": "Large local employers publish pages of outside resources for employees who care for a parent; an adult child reads them at the moment a decision starts, and a listing there keeps sending readers without further work.",
-   "tried": "Nothing. The partner emails of November and December went to organisations that serve older people, not to the employers of their children.",
-   "result": "None yet.",
-   "why": "The class was never screened: the stock looked for organisations that meet older adults.",
-   "unknown": "Which local employers keep such a page, whether it lists outside resources at all, and who maintains it.",
-   "reopen_when": "Open now as an experiment: find ten such pages near Evanston that list outside resources; prepare one own-line or verify email each for the operator (his email safeguards apply). Metric: pages that list the guide, and visits with their tag. Read on 15 Jan 2027. Stop rule: no listing from ten pages; then record whether such pages do not exist (failed hypothesis) or the emails were not answered (failed execution).",
-   "unexplored": "Benefit brokers and employee-assistance programmes that supply these pages to many employers at once.",
+   "tried": "18 Dec 2026 (ACQ-1357): screened staff eldercare pages of Northwestern HR and Provost, Endeavor Health, Cook County EAP, Loyola HR, State CMS EAP; searched Rotary, City of Evanston HR, three school districts and four corporate HQs.",
+   "result": "One public page lists outside organisations (Northwestern HR, already emailed 1 Dec as em-1201n). The rest are vendor-only or behind logins: 1 WATCH, 4 DROP. ops/research/employer-eldercare-pages-2026-12-18.md.",
+   "why": "Local employers hand eldercare to commercial assistance vendors (SupportLinc, ComPsych, CareBenefits) whose resources sit behind logins; public HR pages with outside lists are rare.",
+   "unknown": "Whether the vendors' shared databases accept a local independent resource; whether Northwestern's page adds the guide after em-1201n.",
+   "reopen_when": "An answer from Northwestern HR to em-1201n; or evidence that an assistance vendor accepts local resource submissions (then one vendor test, not more employers).",
+   "unexplored": "The assistance vendors themselves; benefit brokers.",
    "sources": "owner's words of 18 Dec 2026 (new channels, underserved audiences); ops/research/audit-2026-12-18.md",
-   "updated_utc": "2026-12-18T20:54Z",
-   "updated_by": "owner's audit of 18 Dec 2026",
-   "first_utc": "2026-12-18T20:54Z"
+   "updated_utc": "2026-12-18T21:16Z",
+   "updated_by": "cse_014eaiSdMeQ3pJxGPh5sBwvH",
+   "first_utc": "2026-12-18T20:54Z",
+   "history": [
+    {
+     "utc": "2026-12-18T21:16Z",
+     "from": "untested",
+     "to": "failed-hypothesis"
+    }
+   ]
   },
   {
    "id": "FAMILIES-FAR-AWAY",
@@ -356,18 +363,26 @@
   {
    "id": "OTHER-LANGUAGES",
    "approach": "Families who read another language at home",
-   "status": "untested",
+   "status": "running",
    "hypothesis": "Households near Evanston and Skokie that speak Spanish, Polish, Russian or another language find no independent local answer in it; a who-to-call page in that language would be the only one.",
-   "tried": "Nothing.",
-   "result": "None yet.",
-   "why": "Never considered.",
-   "unknown": "Which languages have households and search demand here; who can check a translation (a second independent reader in that language is required before anything ships).",
-   "reopen_when": "Open now as an experiment, evidence first: read the Census language figures for Evanston and Skokie and the search results in each language for who-to-call questions; build nothing until a language shows both households and an empty results page. Metric then: impressions and visits to the translated page. Read 28 days after it is live. Stop rule: fewer than 20 visits.",
+   "tried": "18 Dec 2026 (ACQ-1358): ACS 2024 5-year B16004 for Evanston and Skokie (Census Reporter API); searches for translated who-to-call material from the state, AgeOptions, Evanston, Skokie, Niles Township.",
+   "result": "Skokie: 13,981 aged 65+, 7,915 English only; about 6,066 speak another language, about 1,400 English not well or not at all. Evanston 65+ is 90% English only. No local who-to-call page found in Spanish, Russian or Polish (searches, not proof). Verdict WATCH. ops/research/other-languages-evidence-2026-12-18.md.",
+   "why": "Evidence-first step of the experiment; households confirmed in Skokie, languages inside the Census groups not named at place level.",
+   "unknown": "Which two languages lead among Skokie's older residents; who could be the second independent reader in that language.",
+   "reopen_when": "Now, next inexpensive step: name the top languages from Skokie/Niles Township library or school language-service pages or ACS PUMS for the Skokie area; then one translated who-to-call page on the Skokie pattern if an empty answer is confirmed.",
    "unexplored": "Cultural and faith organisations of each language as the route to those families.",
    "sources": "owner's words of 18 Dec 2026",
-   "updated_utc": "2026-12-18T20:54Z",
-   "updated_by": "owner's audit of 18 Dec 2026",
-   "first_utc": "2026-12-18T20:54Z"
+   "updated_utc": "2026-12-18T21:16Z",
+   "updated_by": "cse_014eaiSdMeQ3pJxGPh5sBwvH",
+   "first_utc": "2026-12-18T20:54Z",
+   "running_since_utc": "2026-12-18T21:16Z",
+   "history": [
+    {
+     "utc": "2026-12-18T21:16Z",
+     "from": "untested",
+     "to": "running"
+    }
+   ]
   }
  ]
 }

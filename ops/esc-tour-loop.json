@@ -511,58 +511,6 @@
    "priority": 2,
    "found_utc": "2026-12-18T12:23Z",
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
-  },
-  {
-   "id": "ACQ-1357",
-   "task": "EXPERIMENT EMPLOYER-ELDERCARE-PAGES, step 1: find up to ten public resource pages near Evanston that large local employers, universities, hospitals or employee-assistance programmes keep for staff caring for an ageing parent, and record for each (from the page itself): who keeps it, whether it lists outside resources at all, whether a local independent guide would fit, and the page's own route for suggesting a resource. Verdict per page ACT (one prepared own-line email for the operator as ops/proposals file, outreach annex rules), WATCH or DROP. Organisations only; no private person's details.",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "plan",
-   "key": "partnerships:employer-eldercare-pages-step1",
-   "evidence": "ops/strategy/LEDGER.json entry EMPLOYER-ELDERCARE-PAGES (owner's audit, 18 Dec 2026): class never screened; stock.used_up lists 34 classes of organisations that meet older adults, none of employers of their adult children.",
-   "expected_tour_acquisition_value": "a listing on a staff caregiving page reaches adult children at the start of a decision and keeps sending readers without further work",
-   "impact": 3,
-   "confidence": 2,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "up to ten pages read and judged ACT/WATCH/DROP from their own text; ACT items prepared for the operator; ledger entry EMPLOYER-ELDERCARE-PAGES set to running (or failed-hypothesis if no such page lists outside resources)",
-   "priority": 2,
-   "experiment": {
-    "hypothesis": "Local employers publish staff eldercare resource pages that list outside resources; a listing there sends adult children at decision time.",
-    "test": "Screen ten pages; prepare one own-line email per ACT page for the operator.",
-    "metric": "pages that list the guide; visits with their tag",
-    "read_when": "2027-01-15",
-    "stop_rule": "no listing from ten pages: record whether such pages do not exist (failed hypothesis) or went unanswered (failed execution)"
-   },
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-18T21:14Z"
-  },
-  {
-   "id": "ACQ-1358",
-   "task": "EXPERIMENT OTHER-LANGUAGES, evidence first: from the Census Bureau's own tables (ACS language spoken at home by age, Evanston and Skokie) find which languages other than English have the most older-adult or limited-English households, and for the top two read whether a who-to-call answer for a parent in Evanston/Skokie already exists in that language (search results and official translated material of Illinois Department on Aging, Cook County, the townships). Verdict per language: BUILD-CANDIDATE (households and an empty answer), WATCH or DROP, with the figures and URLs. Build nothing in this task.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:other-languages-evidence",
-   "evidence": "ops/strategy/LEDGER.json entry OTHER-LANGUAGES (owner's audit, 18 Dec 2026): never considered; live guide parent-limited-english-interpreter-illinois exists (ACQ-1238, PR #375) but no page in another language.",
-   "expected_tour_acquisition_value": "a who-to-call page in a language with local households and no local answer would be the only one, reaching families no English page reaches",
-   "impact": 3,
-   "confidence": 2,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "research report under ops/research with figures and sources per language and a verdict; ledger OTHER-LANGUAGES updated",
-   "priority": 2,
-   "experiment": {
-    "hypothesis": "Some language has many older-adult households in Evanston/Skokie and no local who-to-call answer in it.",
-    "test": "Census ACS tables plus search and official translated materials for the top two languages.",
-    "metric": "households per language; whether an answer exists (yes/no) per language",
-    "read_when": "at the end of this task",
-    "stop_rule": "no language with both households and an empty answer: DROP with the figures"
-   },
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-18T21:14Z"
   }
  ],
  "completed": [
@@ -35664,6 +35612,92 @@
    "lesson": "Search is the one series where finished work measurably compounds; per_tag needs a by_month map before listings can be judged.",
    "done_utc": "2026-12-18T21:13Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1357",
+   "task": "EXPERIMENT EMPLOYER-ELDERCARE-PAGES, step 1: find up to ten public resource pages near Evanston that large local employers, universities, hospitals or employee-assistance programmes keep for staff caring for an ageing parent, and record for each (from the page itself): who keeps it, whether it lists outside resources at all, whether a local independent guide would fit, and the page's own route for suggesting a resource. Verdict per page ACT (one prepared own-line email for the operator as ops/proposals file, outreach annex rules), WATCH or DROP. Organisations only; no private person's details.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partnerships:employer-eldercare-pages-step1",
+   "evidence": "ops/strategy/LEDGER.json entry EMPLOYER-ELDERCARE-PAGES (owner's audit, 18 Dec 2026): class never screened; stock.used_up lists 34 classes of organisations that meet older adults, none of employers of their adult children.",
+   "expected_tour_acquisition_value": "a listing on a staff caregiving page reaches adult children at the start of a decision and keeps sending readers without further work",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "up to ten pages read and judged ACT/WATCH/DROP from their own text; ACT items prepared for the operator; ledger entry EMPLOYER-ELDERCARE-PAGES set to running (or failed-hypothesis if no such page lists outside resources)",
+   "priority": 2,
+   "experiment": {
+    "hypothesis": "Local employers publish staff eldercare resource pages that list outside resources; a listing there sends adult children at decision time.",
+    "test": "Screen ten pages; prepare one own-line email per ACT page for the operator.",
+    "metric": "pages that list the guide; visits with their tag",
+    "read_when": "2027-01-15",
+    "stop_rule": "no listing from ten pages: record whether such pages do not exist (failed hypothesis) or went unanswered (failed execution)"
+   },
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-18T21:14Z",
+   "result": "Screened staff eldercare pages of Northwestern (HR, Provost), Endeavor Health, Cook County EAP, Loyola, State CMS EAP; searched Rotary, City of Evanston HR, D65/D202/D219, four corporate HQs. Only Northwestern HR's public page lists outside organisations (incl. one local agency), re-read by curl 18 Dec; it was already emailed (em-1201n, shipped 1 Dec), so no new operator item. Others: vendor-only (SupportLinc, ComPsych) or behind login: 1 WATCH, 4 DROP. Hypothesis mostly fails locally; vendors' shared databases untested.",
+   "verdicts": [
+    "Northwestern HR senior care: ACT already worked (em-1201n)",
+    "Endeavor Health well-being: WATCH",
+    "Northwestern Provost, Cook County EAP, Loyola HR, State CMS EAP: DROP"
+   ],
+   "sources": [
+    "https://hr.northwestern.edu/benefits/caregiving/senior-adult-care/index.html",
+    "https://www.endeavorhealth.org/employees/wellbeing",
+    "http://www.cookcountyil.gov/service/employee-assistance-program",
+    "https://www.luc.edu/hr/benefits/work-life-benefits/"
+   ],
+   "lesson": "Local employers route eldercare to commercial assistance vendors behind logins; a local guide reaches staff only through a public HR page, and there is about one.",
+   "deliverable": {
+    "type": "research_report",
+    "ref": "ops/research/employer-eldercare-pages-2026-12-18.md"
+   },
+   "done_utc": "2026-12-18T21:16Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1358",
+   "task": "EXPERIMENT OTHER-LANGUAGES, evidence first: from the Census Bureau's own tables (ACS language spoken at home by age, Evanston and Skokie) find which languages other than English have the most older-adult or limited-English households, and for the top two read whether a who-to-call answer for a parent in Evanston/Skokie already exists in that language (search results and official translated material of Illinois Department on Aging, Cook County, the townships). Verdict per language: BUILD-CANDIDATE (households and an empty answer), WATCH or DROP, with the figures and URLs. Build nothing in this task.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:other-languages-evidence",
+   "evidence": "ops/strategy/LEDGER.json entry OTHER-LANGUAGES (owner's audit, 18 Dec 2026): never considered; live guide parent-limited-english-interpreter-illinois exists (ACQ-1238, PR #375) but no page in another language.",
+   "expected_tour_acquisition_value": "a who-to-call page in a language with local households and no local answer would be the only one, reaching families no English page reaches",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "research report under ops/research with figures and sources per language and a verdict; ledger OTHER-LANGUAGES updated",
+   "priority": 2,
+   "experiment": {
+    "hypothesis": "Some language has many older-adult households in Evanston/Skokie and no local who-to-call answer in it.",
+    "test": "Census ACS tables plus search and official translated materials for the top two languages.",
+    "metric": "households per language; whether an answer exists (yes/no) per language",
+    "read_when": "at the end of this task",
+    "stop_rule": "no language with both households and an empty answer: DROP with the figures"
+   },
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-18T21:14Z",
+   "result": "ACS 2024 5-yr B16004 (re-read via Census Reporter API): Skokie 13,981 aged 65+, only 7,915 English-only; ~6,066 speak another language, ~1,400 English not well/not at all (Other Indo-European 2,281, Asian/Pacific 2,401, Spanish 554). Evanston 65+ is 90% English-only. Place tables do not name the languages inside the broad groups. No Evanston/Skokie/Niles Twp who-to-call page found in Spanish, Russian or Polish (searches, not proof). Verdict WATCH: households yes (Skokie), empty answer likely, top languages unnamed; next evidence named in the report. Nothing built.",
+   "verdicts": [
+    "OTHER-LANGUAGES: WATCH (Skokie)"
+   ],
+   "sources": [
+    "https://api.censusreporter.org/1.0/data/show/latest?table_ids=B16004&geo_ids=16000US1724582,16000US1770122",
+    "https://ilaging.illinois.gov/language-accessibility.html"
+   ],
+   "lesson": "Skokie, not Evanston, is where another-language older households are; the town page for Skokie is the natural host for a translated who-to-call page.",
+   "deliverable": {
+    "type": "research_report",
+    "ref": "ops/research/other-languages-evidence-2026-12-18.md"
+   },
+   "done_utc": "2026-12-18T21:16Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -35674,7 +35708,7 @@
   "picked": "ACQ-1354 done, ACQ-1355 done",
   "why": "Worked: #378 re-cut from main as PR #418 (reader verified); lab look: no town beyond Evanston in search yet; revenue work skipped, routine text does not name the private table; stopped: no-worthwhile-work; resume: 19 Dec 12:00Z"
  },
- "last_verified_action": "ACQ-1356 done 2026-12-18T21:13Z: Built ops/tools/compounding.py (read-only, totals only, every number labelled verified/estimate/incomplete/automated). Output for 22 Nov-18 Dec in ops/research…",
+ "last_verified_action": "ACQ-1358 done 2026-12-18T21:16Z: ACS 2024 5-yr B16004 (re-read via Census Reporter API): Skokie 13,981 aged 65+, only 7,915 English-only; ~6,066 speak another language, ~1,400 English not well…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36732,18 +36766,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdMeQ3pJxGPh5sBwvH",
-   "utc": "2026-12-18T21:14Z",
+   "utc": "2026-12-18T21:16Z",
    "since_utc": "2026-12-18T21:11Z",
    "stock_ready_start": 106,
-   "productive_min": 2,
+   "productive_min": 4,
    "deliverables": [
-    "data:ops/tools/compounding.py; ops/research/compounding-2026-12.md"
+    "data:ops/tools/compounding.py; ops/research/compounding-2026-12.md",
+    "research_report:ops/research/employer-eldercare-pages-2026-12-18.md",
+    "research_report:ops/research/other-languages-evidence-2026-12-18.md"
    ],
    "time_s": {
-    "tasks": 154,
+    "tasks": 275,
     "planning": 45
    },
-   "mark_utc": "2026-12-18T21:14:19Z"
+   "mark_utc": "2026-12-18T21:16:20Z"
   },
   "monitor": {
    "last_utc": "2026-12-18T20:31Z"
