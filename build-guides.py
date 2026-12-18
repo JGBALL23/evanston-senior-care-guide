@@ -24273,16 +24273,19 @@ GUIDES = [
         "answer": ("<strong>An Evanston parent who no longer drives has five places to "
                    "look, and each has its own rules.</strong> Pace runs ADA paratransit "
                    "for riders certified by the Northern Illinois Transit Authority "
-                   "(NITA); Illinois Medicaid arranges rides to medical appointments; the "
+                   "(NITA); a parent in an Illinois Medicaid managed care plan books rides "
+                   "to medical appointments through the plan, and one on fee-for-service "
+                   "Medicaid gets a list of ride providers from Transdev; the "
                    "City&rsquo;s Access Evanston program offers $5 taxi coupons or a "
                    "City-matched transportation debit card to enrolled residents; NITA "
                    "gives reduced fares to riders 65 and over and free rides to those "
-                   "enrolled in the state&rsquo;s Benefit Access program; and Medicare "
-                   "may pay for a non-emergency ambulance in some cases, with a "
-                   "doctor&rsquo;s written order."),
+                   "enrolled in the state&rsquo;s Benefit Access program; and Original "
+                   "Medicare may pay for a non-emergency ambulance in some cases, with a "
+                   "doctor&rsquo;s written order (a Medicare Advantage plan sets its own "
+                   "costs and may need prior approval)."),
         "sources": srcs("nita_accessible_transit", "nita_fares",
                         "idoa_benefit_access_ridefree", "idoa_benefit_access_faq",
-                        "evanston_access", "hfs_nemt", "mambulance"),
+                        "evanston_access", "hfs_nemt", "mambulance", "mcompare_ma"),
         "body": [
             ("Pace ADA paratransit, and how a parent gets certified", [
                 "<p>NITA describes ADA paratransit as &ldquo;a shared ride, advanced "
@@ -24315,7 +24318,10 @@ GUIDES = [
                 "until one does, and the decision comes by letter. Eligibility may be "
                 "unconditional (all trips), conditional (some trips) or temporary. A "
                 "parent who disagrees with a decision may appeal, and &ldquo;All "
-                "requests for an appeal must be in writing&rdquo;. Renewing a "
+                "requests for an appeal must be in writing and should be mailed "
+                "to&rdquo; the NITA ADA Certification Appeals Program, Northern "
+                "Illinois Transit Authority, 175 W. Jackson Blvd., Suite 1550, "
+                "Chicago, IL 60604. Renewing a "
                 "certification is a 30-minute phone interview, booked through the same "
                 "number.</p>",
             ]),
@@ -24330,11 +24336,16 @@ GUIDES = [
                 "this fee-for-service) should visit www.netspap.com or call Transdev at "
                 "877-725-0569. HFS is plain about what that call does: &ldquo;Transdev "
                 "does not schedule transportation but can provide a list of providers "
-                "to contact.&rdquo; If you do not know which kind of coverage your "
-                "parent has, the HFS page gives an automated line, 1-855-828-4995, "
-                "where you key in their Medicaid Recipient Identification Number (RIN) "
-                "or ask for a live agent. The HFS page does not list which trips are "
-                "covered, so ask the plan, or Transdev, before you book.</p>",
+                "to contact.&rdquo;</p>",
+                "<p>HFS says a parent in managed care will have had an enrollment "
+                "packet and a membership card from the plan. If you know your parent "
+                "is in a plan but not which one, HFS gives an automated line, "
+                "1-855-828-4995, where you key in their Medicaid Recipient "
+                "Identification Number (RIN) or ask for a live agent. The HFS page "
+                "does not list which trips are covered, so ask the plan, or Transdev, "
+                "before you book. For other help, HFS says: &ldquo;If you need any "
+                "additional help, email the HFS Non-Emergency Transportation at "
+                "HFS.Transportation@illinois.gov.&rdquo;</p>",
             ]),
             ("Access Evanston: taxi coupons or a transportation debit card", [
                 "<p>The City of Evanston&rsquo;s Access Evanston program includes a "
@@ -24342,7 +24353,8 @@ GUIDES = [
                 "&ldquo;The Access Evanston Program is available to individuals "
                 "residing in zip codes 60201 and 60202.&rdquo; The transportation "
                 "program is listed for individuals 65 and over or under 65 with a "
-                "disability, and the page describes it this way: &ldquo;The City of "
+                "disability, provided they meet its income requirements, and the page "
+                "describes it this way: &ldquo;The City of "
                 "Evanston offers a choice of two special low-cost transportation "
                 "options to Evanston seniors over the age of 65, and residents with "
                 "disabilities over the age of 18 and are enrolled in the Access "
@@ -24356,19 +24368,30 @@ GUIDES = [
                 "buy up to 25 coupons a month; from $17,501 to $35,000 a year, up to "
                 "15. Coupons are sold at the Levy Senior Center, 300 Dodge Ave., by "
                 "mail or by phone on 847-448-8250. The City does not replace lost or "
-                "stolen coupons.</p>",
+                "stolen coupons. If a family member rides along, &ldquo;There is an "
+                "additional $1 fee for each additional passenger, paid directly to cab "
+                "driver.&rdquo;</p>",
+                "<p>For a parent who needs an accessible ride, the City&rsquo;s page "
+                "says the coupons can be used on a CJE Shalom Bus: &ldquo;Call CJE at "
+                "773-508-1300 the day before your trip to schedule ride. Rides may be "
+                "scheduled beginning at 10 a.m. with completion of service by 3 p.m. "
+                "Monday through Friday.&rdquo; For the debit card, the page says Curb "
+                "Mobility manages fleets of wheelchair-accessible vehicles in the "
+                "Chicagoland area and that the card can pay for those rides.</p>",
                 "<p><strong>Transportation debit card.</strong> For trips outside "
                 "Evanston or by other kinds of ground transport, the rider loads their "
                 "own money onto a card and the City matches it. Below $17,500 a year "
                 "(one-person household) the rider can load up to $125: &ldquo;City "
                 "will match the amount up to $125 for a total not to exceed "
                 "$250/month.&rdquo; From $17,501 to $35,000 the figures are $75 and "
-                "$150 a month. The City lists Pace paratransit ticket purchases among "
+                "$150 a month. The page gives no subsidy group for a one-person "
+                "household with income above $35,000. The City lists Pace paratransit ticket purchases among "
                 "the uses. &ldquo;For security reasons, transportation debit cards "
                 "must be picked up in-person by the cardholder; debit cards will not "
                 "be mailed.&rdquo;</p>",
                 "<p>The page gives these income bands only for a one-person "
-                "household, so for a couple ask the Levy Senior Center (847-448-8250). "
+                "household, so for a couple ask the City&rsquo;s Senior Services on "
+                "847-866-2919 or aging@cityofevanston.org. "
                 "Apply in person at any City community center, including the Levy "
                 "Senior Center, with proof of age, Evanston residency, income (last "
                 "year&rsquo;s tax return, or a Social Security award letter if taxes "
@@ -24390,28 +24413,62 @@ GUIDES = [
                 "three, and an applicant must be 65 or older by 31 December of the "
                 "current year, or 16 or older and totally disabled before 1 January of "
                 "this year, and live in "
-                "Illinois. Benefit Access eligibility lasts two years; the Department "
-                "says: &ldquo;Every other year, submit a completed Benefit Access "
-                "Application.&rdquo; Once found eligible, complete NITA&rsquo;s Ride "
+                "Illinois. For a married parent: &ldquo;You must include your "
+                "spouse&#x27;s income if married and living together on December 31 of "
+                "last year.&rdquo; If one or both spouses lived in a nursing home, the "
+                "Department says each should complete a separate application. Benefit "
+                "Access eligibility lasts two years, and &ldquo;You may file again "
+                "beginning 90 days before your eligibility expires.&rdquo; The ride-free "
+                "page says: &ldquo;Every other year, submit a completed Benefit Access "
+                "Application.&rdquo; &ldquo;The Ride Free Transit benefit will be "
+                "available to the transit district the following day you are "
+                "approved.&rdquo; Once found eligible, complete NITA&rsquo;s Ride "
                 "Free application. <a href=\"/guides/illinois-benefit-access-program/\">"
                 "The Benefit Access guide</a> covers the application; the Senior "
                 "HelpLine is 1-800-252-8966.</p>",
             ]),
             ("When Medicare pays for a ride", [
-                "<p>Medicare.gov&rsquo;s ambulance page says Part B "
+                "<p>Medicare.gov&rsquo;s ambulance page gives the rules for Original "
+                "Medicare (Part B). It says that under Original Medicare, Part B "
                 "&ldquo;covers ground ambulance transportation when traveling in any "
-                "other vehicle could endanger your health&rdquo;, and only to the "
-                "nearest appropriate facility. For a planned trip: &ldquo;In some "
+                "other vehicle could endanger your health&rdquo;, when your parent needs "
+                "medically necessary services from a hospital, a critical access "
+                "hospital, a rural emergency hospital or a skilled nursing facility, "
+                "and only to the nearest appropriate facility that can give that care. "
+                "For a planned trip, under Original Medicare: &ldquo;In some "
                 "cases, Medicare may pay for medically necessary, non-emergency "
                 "ambulance transportation if you have a written order from your doctor "
                 "or other health care provider that says the ambulance transportation "
                 "is medically necessary.&rdquo; Its example is someone with end-stage "
                 "renal disease travelling between home and a dialysis facility.</p>",
-                "<p>For a non-emergency trip that the ambulance company believes "
-                "Medicare may not pay for, it must give your parent an Advance "
-                "Beneficiary Notice of Noncoverage (ABN). When Medicare does pay, "
-                "&ldquo;After you meet the Part B deductible, you pay 20% of the "
-                "Medicare-approved amount.&rdquo;</p>",
+                "<p>For a parent who gets scheduled, non-emergency ambulance "
+                "transportation for three or more round trips in a 10-day period, or at "
+                "least once a week for three weeks or more, the page describes a Medicare demonstration: &ldquo;Under this "
+                "demonstration, your ambulance company may send a request for prior "
+                "authorization to Medicare before your fourth round trip in a 30-day "
+                "period.&rdquo; &ldquo;If your prior authorization request isn&#x27;t "
+                "approved and you continue getting these services, Medicare will deny "
+                "the claim and the ambulance company may bill you for all "
+                "charges.&rdquo; Either your parent or the ambulance company may ask "
+                "for prior authorization.</p>",
+                "<p>Under Original Medicare, for a non-emergency trip that the "
+                "ambulance company believes Medicare may not pay for, it must give "
+                "your parent an Advance Beneficiary Notice of Noncoverage (ABN). When "
+                "Original Medicare pays, &ldquo;After you meet the Part B deductible, "
+                "you pay 20% of the Medicare-approved amount.&rdquo; Medicare.gov&rsquo;s "
+                "comparison page says that with Original Medicare &ldquo;You can choose "
+                "to buy Medigap to help pay your out-of-pocket costs that Medicare "
+                "doesn&#x27;t cover (like your 20% coinsurance). Or, you can use "
+                "coverage from a current or former employer or union, or Medicaid (if "
+                "you have it).&rdquo;</p>",
+                "<p>If your parent is in a Medicare Advantage plan, the ambulance page "
+                "does not say. Medicare.gov&rsquo;s comparison page says &ldquo;Plans "
+                "must cover all medically necessary services that Original Medicare "
+                "covers.&rdquo;, but &ldquo;Plans may have different out-of-pocket "
+                "costs for certain services.&rdquo; and &ldquo;You may need to get "
+                "approval (prior authorization) from your plan before it covers certain "
+                "services or supplies.&rdquo; Call the number on the plan card before "
+                "booking.</p>",
             ]),
             ("When getting around decides whether home still works", [
                 "<p>Rides solve some problems and not others. A parent who can book a "
