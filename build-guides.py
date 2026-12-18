@@ -246,6 +246,11 @@ SRC = {
                    'https://nita.illinois.gov/riders/free-and-reduced-fare-programs'),
     "evanston_access": ('City of Evanston \u2014 Access Evanston Program',
                         'https://www.cityofevanston.org/accessevanston'),
+    # Added 18 Dec 2026 (ESCG worker ACQ-1310) for the senior-transportation
+    # guide: NITA's ADA paratransit and certification page, read that day.
+    "nita_accessible_transit": ('Northern Illinois Transit Authority \u2014 Accessible '
+                                'transit and ADA Paratransit certification',
+                                'https://nita.illinois.gov/riders/accessible-transit'),
     "hacc_evanston": ('Housing Authority of Cook County \u2014 senior apartments in '
                       'Evanston',
                       'https://thehacc.org/property/ann-rainey-apartments/'),
@@ -682,6 +687,12 @@ SRC = {
                         'https://hfs.illinois.gov/medicalproviders/cc/mmai/howtoenrollinafidesnp'),
     "hfs_fide_info": ('Illinois HFS — Fully Integrated Dual Eligible Special Needs Plans in Illinois',
                       'https://hfs.illinois.gov/medicalproviders/cc/mmai/fullyintegdesnpii.html'),
+    "hfs_mc_map_2027": ('Illinois HFS — Medicaid Managed Care Program Map, January 1, 2027 (PDF)',
+                        'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/medicalproviders/cc/documents/managedcaremap.pdf'),
+    "enrollhfs_mdsp": ('Illinois Client Enrollment Services (HFS) — MLTSS Duals Specialty Program (MDSP)',
+                       'https://enrollhfs.illinois.gov/en/healthchoice-illinois-ltss'),
+    "enrollhfs_news": ('Illinois Client Enrollment Services (HFS) — News: CountyCare and Blue Cross Blue Shield MDSP Program Change',
+                       'https://enrollhfs.illinois.gov/en/news'),
     "hfs_managedcare": ('Illinois HFS — Managed Care (for clients)',
                         'https://hfs.illinois.gov/medicalclients/managedcare.html'),
     "hfs_fed_changes_retro": ('Illinois HFS — How will Federal changes impact Medicaid? (FAQ: When will H.R.1 changes begin impacting Medicaid members?)',
@@ -920,6 +931,11 @@ SRC = {
                         'https://www.nilestownshipgov.com/205/Legal-Assistance'),
     "niles_twp_pantry": ('Niles Township \u2014 Food Pantry',
                          'https://www.nilestownshipgov.com/162/Food-Pantry'),
+    # Who to call in Morton Grove, 2026-12-17 (ESCG worker ACQ-1144): the
+    # Village of Morton Grove's own page for its own services, read that day
+    # (owner's rule of 15 Dec 2026 on official sites).
+    "mg_family_senior": ('Village of Morton Grove \u2014 Family and Senior Services',
+                         'https://mortongroveil.org/family-and-senior-services/'),
     "idoa_ombudsman_regions": ('Illinois Department on Aging — Regional Long-Term Care Ombudsman Program contact list',
                                'https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html'),
     # Who to call in Evanston, 2026-11-29.
@@ -999,6 +1015,10 @@ SRC = {
             'https://www.medicare.gov/coverage/physical-therapy-services'),
     "mirf": ('Medicare.gov — Inpatient rehabilitation care',
              'https://www.medicare.gov/coverage/inpatient-rehabilitation-care'),
+    # Stroke guide, 18 Dec 2026 (ESCG worker ACQ-1311): read with WebFetch and
+    # curl on medicare.gov; swallowing and cognitive skills, Part B cost, no cap.
+    "mslp": ('Medicare.gov — Speech-language pathology services',
+             'https://www.medicare.gov/coverage/speech-language-pathology-services'),
     "cms_awv_hcp": ('CMS — Annual Wellness Visit (guidance for health care providers)',
                     'https://www.cms.gov/medicare/coverage/preventive-services/medicare-wellness-visits/annual-wellness-visit'),
     "mappeal_status_change": ('Medicare.gov — Appeal a hospital status change (inpatient to observation)',
@@ -7890,7 +7910,7 @@ GUIDES = [
                    "and Medicaid coverage is a different question from knowing "
                    "whether the care it arranges is still the right amount of "
                    "help."),
-        "reviewed": "2026-11-27",
+        "reviewed": "2026-12-17",
         "listed": "2026-11-17",
         "title": "Illinois FIDE SNP (D-SNP): What Replaced MMAI for Dual Eligibles",
         "h1": "What happened to my parent&rsquo;s MMAI plan, and what is a FIDE SNP?",
@@ -7912,7 +7932,9 @@ GUIDES = [
                    "Medicare Open Enrollment Period runs from 15 October to 7 "
                    "December."),
         "sources": srcs("hfs_mmai_end", "hfs_fide_info", "hfs_fide_enroll",
-                        "hfs_managedcare", "hfs_fed_changes_medicare"),
+                        "hfs_managedcare", "hfs_fed_changes_medicare",
+                        "hfs_mc_map_2027", "enrollhfs_mdsp",
+                        "enrollhfs_news"),
         "body": [
             ("MMAI ended on 31 December 2025", [
                 "<p>Illinois HFS states: &ldquo;The Illinois Medicare-Medicaid "
@@ -8016,6 +8038,27 @@ GUIDES = [
                 "those services, and adds: &ldquo;Currently, to switch plans, "
                 "members must call the HFS Client Enrollment Broker at "
                 "1-877-912-8880.&rdquo;</p>",
+                "<p>Illinois&rsquo;s Client Enrollment Services site now calls "
+                "these plans the MLTSS Duals Specialty Program (MDSP). It says "
+                "that a person who receives managed long-term services and "
+                "supports must enroll in an MDSP plan for those services, by "
+                "calling 1-877-912-8880. HFS&rsquo;s Medicaid Managed Care Program Map "
+                "dated January 1, 2027 lists four MDSP plans: Aetna MDSP, "
+                "Humana Healthy Horizons in IL MDSP, Molina MDSP and Meridian "
+                "MDSP. Blue Cross Blue Shield and CountyCare are not on that "
+                "list.</p>",
+                "<p>Client Enrollment Services says that CountyCare and Blue "
+                "Cross Blue Shield will no longer be part of the MDSP program "
+                "after 31 December 2026, and that a member of either plan must "
+                "choose a new plan by <strong>31 December 2026</strong> for the "
+                "new plan to begin on 1 January 2027. If your parent is in "
+                "either plan for long-term care or waiver services (this "
+                "includes a parent moved into the Blue Cross Blue Shield "
+                "HealthChoice Illinois MLTSS plan when MMAI ended), call Client "
+                "Enrollment Services at 1-877-912-8880 (TTY 1-866-565-8576), "
+                "Monday to Friday, 8 a.m. to 6 p.m.; the call is free. The page "
+                "does not say what happens to a member who has not chosen by "
+                "that date, so ask when you call.</p>",
                 "<p>This guide has not researched HealthChoice Illinois MLTSS "
                 "plans themselves. Ask your parent&rsquo;s care coordinator, "
                 "or the HFS Client Enrollment Broker, which plan your parent is "
@@ -12112,11 +12155,11 @@ GUIDES = [
                    "still the right level of care for them going forward."),
         "reviewed": "2026-12-13",
         "listed": "2026-11-29",
-        "title": "If Your Parent in a Nursing Home Goes to the Hospital",
+        "title": "Nursing Home Bed-Hold in Illinois: Your Parent Goes to the Hospital",
         "h1": "My parent is in a nursing home and went to the hospital. Will they hold the bed, who pays, and do they have to take my parent back?",
-        "desc": ("What federal nursing home rules and Illinois Medicaid policy say "
-                 "about holding a bed during a hospital stay, who pays, and your "
-                 "parent&rsquo;s right to come back."),
+        "desc": ("The bed-hold notice, who pays to hold the bed in Illinois, and "
+                 "your parent&rsquo;s right to return to the nursing home after a "
+                 "hospital stay."),
         "intent": "nursing home resident hospitalized — bed-hold and readmission rights",
         "answer": ("<strong>Federal rules require every nursing home certified "
                    "for Medicare or Medicaid to give your parent (and you, if you "
@@ -23691,6 +23734,176 @@ GUIDES = [
     # Ombudsman Program page and its regional contact list (updated 2/17/2025),
     # the City of Evanston's Ombudsman Unit page and 20 ILCS 105/4.04. Offices
     # and role mailboxes only; no person is named.
+    # Who to call in Morton Grove, 17 Dec 2026 (ESCG worker ACQ-1144), on the
+    # pattern of the Skokie page. Sources read that day: the Village of Morton
+    # Grove's Family and Senior Services page, Niles Township's FAQ, Social
+    # Services, Programs and Legal Assistance pages, North Shore Senior
+    # Center's Caregiver Support page and the Department on Aging pages the
+    # Skokie page uses. Offices and role numbers only; no person is named.
+    {
+        "slug": "morton-grove-who-to-call",
+        "bridge": ("Knowing which office answers the phone is one thing; knowing "
+                   "how much help your parent now needs each day is another."),
+        "reviewed": "2026-12-17",
+        "title": "Who to Call in Morton Grove When a Parent Needs Help",
+        "h1": "Who to call in Morton Grove when an older parent needs help",
+        "desc": ("Public offices for Morton Grove families with an older "
+                 "parent: Village Family and Senior Services, Niles Township, "
+                 "the Senior HelpLine and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For most first questions in Morton Grove, start with "
+                   "the Village&rsquo;s Family and Senior Services, "
+                   "847-663-3070.</strong> The Village of Morton Grove&rsquo;s "
+                   "department runs a lending closet for health care equipment, "
+                   "free Lyft rides within the Village to medical appointments, "
+                   "grocery stores and pharmacies for residents 65 and older who "
+                   "can get in and out of a car without help, a snow shoveling and lawncare "
+                   "referral list, and a social worker on 847-663-3072. The "
+                   "Illinois Department on Aging&rsquo;s Senior HelpLine, "
+                   "1-800-252-8966, Monday to Friday 8:30 a.m. to 5:00 p.m., "
+                   "links people 60 and older and their caregivers to local "
+                   "services. Niles Township serves the part of Morton Grove east "
+                   "of Harlem Avenue. For suspected abuse, neglect or "
+                   "exploitation of an older person living in the community, "
+                   "the statewide, 24-hour Adult Protective Services Hotline is "
+                   "1-866-800-1409; for a parent in a nursing home, the "
+                   "state&rsquo;s line is the Illinois Department of Public "
+                   "Health&rsquo;s Nursing Home Complaint Hotline, "
+                   "1-800-252-4343."),
+        "sources": srcs("mg_family_senior",
+                        "niles_twp_faq", "niles_twp_social", "niles_twp_legal",
+                        "niles_twp_pantry", "nssc_caregiver",
+                        "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>Village of Morton Grove Family and Senior "
+                "Services.</strong> The Village says the department &ldquo;is "
+                "committed to helping older adults remain healthy, active, and "
+                "independent by offering a wide range of programs, resources, "
+                "and support services.&rdquo; Its page gives "
+                '<a href="tel:+18476633070">847-663-3070</a> for senior '
+                "activities and programs and for the lending closet, and "
+                "seniorservices@mortongroveil.org, and gives the Village Hall "
+                "address as 6101 Capulina Avenue.</p>",
+                "<p><strong>The Village&rsquo;s social worker.</strong> The "
+                "Village says: &ldquo;The Village&rsquo;s Social Worker can "
+                "provide social service assistance to those in need. The "
+                "Social Worker can be reached at 847-663-3072.&rdquo; "
+                '(<a href="tel:+18476633072">847-663-3072</a>.)</p>',
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>The Department on Aging says: &ldquo;To report suspected "
+                "abuse, neglect, exploitation of and self-neglect of an older "
+                "person, call the statewide, 24-hour Adult Protective Services "
+                'Hotline&rdquo;: <a href="tel:+18668001409">1-866-800-1409</a>. '
+                "On the same page it says APS covers &ldquo;adults age 60 or older, "
+                "and adults age 18-59 with disabilities living in the "
+                "community&rdquo;. For a parent who lives in a nursing facility, "
+                "the Department&rsquo;s Report Abuse page says to call the "
+                "Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and Family "
+                "Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in suburban Cook County, the Department&rsquo;s list of "
+                "regional Long-Term Care Ombudsman programs gives Legal Aid "
+                'Chicago, <a href="tel:+18884018200">(888) 401-8200</a>, for '
+                "&ldquo;Suburban Cook County (Except the City of Evanston)&rdquo;.</p>",
+            ]),
+            ("Your parent needs help to keep living at home", [
+                "<p><strong>Equipment to borrow.</strong> The Village&rsquo;s "
+                "Lending Closet &ldquo;contains health care equipment which we "
+                "loan out on a first come/first serve basis.&rdquo; The person "
+                "borrowing must be a Morton Grove resident, items are lent for "
+                "up to 12 months, and the Village says &ldquo;All items are "
+                "free.&rdquo; It also says an item must be returned when the "
+                "person no longer lives in Morton Grove or moves to a nursing "
+                "home. Hours are 9:00 a.m. to 3:30 p.m., Monday to Friday; "
+                "questions to 847-663-3070.</p>",
+                "<p><strong>Rides.</strong> The Seniors Matter Senior Resident "
+                "Ride Share Program, run by the Village with the SafeLIGHT "
+                "Foundation, &ldquo;provides Lyft rides to Morton Grove residents "
+                "aged 65 and older to medical appointments, grocery stores, and "
+                "pharmacies within the boundaries of the Village of Morton "
+                "Grove.&rdquo; The Village says rides to Lutheran General "
+                "Hospital and Skokie Hospital for medical appointments are also "
+                "available, that a rider must be able to enter and leave a "
+                "vehicle without help, and that &ldquo;There is no cost to "
+                "riders.&rdquo; Applications are reviewed by Village staff, and "
+                "the program runs &ldquo;until the limited funds are "
+                "exhausted.&rdquo; Questions to 847-663-3070.</p>",
+                "<p><strong>Snow and lawns.</strong> The Village&rsquo;s Snow "
+                "Shoveling and Lawncare Program gives older residents and people "
+                "with disabilities a list of teenagers who shovel or mow "
+                "&ldquo;at affordable rates&rdquo;; the resident contacts them and "
+                "agrees the work directly. Questions to 847-663-3070.</p>",
+                "<p><strong>A break for the family caregiver.</strong> North "
+                "Shore Senior Center offers respite for a caregiver looking "
+                "after an older adult; among its conditions, the person cared "
+                "for must &ldquo;reside in Evanston, or the townships of Maine, "
+                "New Trier, Niles, or Northfield&rdquo; and have had a care "
+                "coordination assessment with the center in the past 12 months. "
+                "The center says respite &ldquo;can be in-home assistance, adult "
+                "day service for people living with memory loss, or a brief "
+                "stay in a nursing facility.&rdquo; Its Caregiver Support line is "
+                '<a href="tel:+18477846041">847-784-6041</a>, or '
+                "caregiversupport@nssc.org.</p>",
+            ]),
+            ("Money, tax and legal questions", [
+                "<p><strong>Tax returns.</strong> The Village says AARP "
+                "Foundation volunteers help senior residents with their income "
+                "tax returns, free and by appointment only; appointments begin "
+                "in early 2027, booked on 847-663-3070. The senior must pick up "
+                "the paperwork at the Morton Grove Civic Center, 6140 Dempster "
+                "Street, at least four days before the appointment.</p>",
+                "<p><strong>Niles Township.</strong> Asked which communities it "
+                "covers, the township answers that it serves &ldquo;Morton Grove "
+                "(East of Harlem Ave)&rdquo;, among others; an address west of "
+                "Harlem is not on that list. Its Social Services Office is on "
+                '<a href="tel:+18476739300">847-673-9300</a>. The Niles Township '
+                "Food Pantry, at 8341 Lockwood Avenue in Skokie, on "
+                '<a href="tel:+18479830073">847-983-0073</a>, is &ldquo;operated '
+                "for the benefit of Township residents who are in need&rdquo;; "
+                "its page lists its hours.</p>",
+                "<p><strong>A legal question.</strong> Niles Township&rsquo;s "
+                "Senior Legal Help Desk &ldquo;is available to Niles Township "
+                "residents age 60 or older who meet financial eligibility and "
+                "need assistance with a legal question.&rdquo; Appointments are "
+                "required, on Wednesdays from 1 to 5 p.m. at the Niles Township "
+                "Government Office, 5255 Lincoln Avenue, Skokie; to book one, "
+                'call <a href="tel:+17735081000">773-508-1000</a>.</p>',
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices next door, see "
+                '<a href="/guides/skokie-who-to-call/">who to call in '
+                'Skokie</a> and <a href="/guides/evanston-who-to-call/">who to '
+                "call in Evanston</a>. Numbers and hours are as printed on each "
+                "office&rsquo;s own page on 17 December 2026; offices can change "
+                "them, so the sources below link to each page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
     {
         "slug": "illinois-long-term-care-ombudsman",
         "bridge": ("Knowing who can stand up for your parent in a care home is a "
@@ -24254,6 +24467,551 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "senior-transportation-evanston",
+        "reviewed": "2026-12-18",
+        "title": "Rides for a Parent Who No Longer Drives in Evanston",
+        "h1": "My parent in Evanston has stopped driving. How do they get to the doctor and the shops?",
+        "desc": ("Pace ADA paratransit, Medicaid rides to appointments, Access Evanston "
+                 "taxi coupons and debit card, free and reduced transit fares, and when "
+                 "Medicare pays."),
+        "intent": "senior transportation evanston parent no longer drives paratransit taxi coupons medicaid rides reduced fare",
+        "bridge": ("Working out how your parent will get about is a different question "
+                   "from working out how much help they need at home each day."),
+        "answer": ("<strong>An Evanston parent who no longer drives has five places to "
+                   "look, and each has its own rules.</strong> Pace runs ADA paratransit "
+                   "for riders certified by the Northern Illinois Transit Authority "
+                   "(NITA); a parent in an Illinois Medicaid managed care plan books rides "
+                   "to medical appointments through the plan, and one on fee-for-service "
+                   "Medicaid gets a list of ride providers from Transdev; the "
+                   "City&rsquo;s Access Evanston program offers $5 taxi coupons or a "
+                   "City-matched transportation debit card to enrolled residents; NITA "
+                   "gives reduced fares to riders 65 and over and free rides to those "
+                   "enrolled in the state&rsquo;s Benefit Access program; and Original "
+                   "Medicare may pay for a non-emergency ambulance in some cases, with a "
+                   "doctor&rsquo;s written order (a Medicare Advantage plan sets its own "
+                   "costs and may need prior approval)."),
+        "sources": srcs("nita_accessible_transit", "nita_fares",
+                        "idoa_benefit_access_ridefree", "idoa_benefit_access_faq",
+                        "evanston_access", "hfs_nemt", "mambulance", "mcompare_ma"),
+        "body": [
+            ("Pace ADA paratransit, and how a parent gets certified", [
+                "<p>NITA describes ADA paratransit as &ldquo;a shared ride, advanced "
+                "reservation, origin-to-destination transportation service for "
+                "individuals who, because of their disability, are unable to use CTA "
+                "or Pace fixed route transit service for some or all of their "
+                "trip.&rdquo; Its page says: &ldquo;Pace operates ADA Paratransit "
+                "service for the entire NITA region.&rdquo; and &ldquo;ADA Paratransit "
+                "users must make a reservation the day before a trip.&rdquo; The "
+                "service runs on the same days and hours as the buses and trains in "
+                "the area, and only within three-quarters of a mile of a CTA or Pace "
+                "bus route or a CTA train station.</p>",
+                "<p>The fare: &ldquo;Traditional ADA Paratransit service continues at "
+                "$3.25 per ride and eligible riders may take as many ADA Paratransit "
+                "trips as they wish.&rdquo; The same page adds: &ldquo;ADA certified "
+                "riders can continue to ride free on CTA, Metra, and Pace fixed "
+                "routes.&rdquo;</p>",
+                "<p>Age alone does not qualify a parent: NITA certifies riders by "
+                "their ability to use the regular buses and trains. To apply, call "
+                "NITA&rsquo;s ADA Paratransit Certification program at 312-663-HELP "
+                "(4357), 8:00 a.m. to 5:00 p.m., Monday to Friday. On the first call "
+                "your parent answers a few screening questions and is mailed a flyer; "
+                "to go on, they call back to book an in-person interview and bring a "
+                "photo ID. They may be asked to complete a physical assessment of "
+                "about 30 minutes. &ldquo;Transportation to and from this appointment "
+                "will be provided at no charge if requested.&rdquo;</p>",
+                "<p>&ldquo;All ADA Paratransit certification decisions are made within "
+                "21 days of the completion of the interview and assessment.&rdquo; If "
+                "no decision comes in that time, NITA says it will provide the service "
+                "until one does, and the decision comes by letter. Eligibility may be "
+                "unconditional (all trips), conditional (some trips) or temporary. A "
+                "parent who disagrees with a decision may appeal, and &ldquo;All "
+                "requests for an appeal must be in writing and should be mailed "
+                "to&rdquo; the NITA ADA Certification Appeals Program, Northern "
+                "Illinois Transit Authority, 175 W. Jackson Blvd., Suite 1550, "
+                "Chicago, IL 60604. Renewing a "
+                "certification is a 30-minute phone interview, booked through the same "
+                "number.</p>",
+            ]),
+            ("Rides to medical appointments for a parent on Medicaid", [
+                "<p>The Illinois Department of Healthcare and Family Services (HFS) "
+                "says that &ldquo;Most Medicaid customers are required to enroll in a "
+                "Managed Care Organization (MCO).&rdquo; For them: &ldquo;Managed Care "
+                "customers should contact the phone number on the back of their "
+                "membership card to schedule transportation.&rdquo; HFS adds that each "
+                "plan has its own requirements for scheduling.</p>",
+                "<p>A parent on Medicaid who is not in a managed care plan (HFS calls "
+                "this fee-for-service) should visit www.netspap.com or call Transdev at "
+                "877-725-0569. HFS is plain about what that call does: &ldquo;Transdev "
+                "does not schedule transportation but can provide a list of providers "
+                "to contact.&rdquo;</p>",
+                "<p>HFS says a parent in managed care will have had an enrollment "
+                "packet and a membership card from the plan. If you know your parent "
+                "is in a plan but not which one, HFS gives an automated line, "
+                "1-855-828-4995, where you key in their Medicaid Recipient "
+                "Identification Number (RIN) or ask for a live agent. The HFS page "
+                "does not list which trips are covered, so ask the plan, or Transdev, "
+                "before you book. For other help, HFS says: &ldquo;If you need any "
+                "additional help, email the HFS Non-Emergency Transportation at "
+                "HFS.Transportation@illinois.gov.&rdquo;</p>",
+            ]),
+            ("Access Evanston: taxi coupons or a transportation debit card", [
+                "<p>The City of Evanston&rsquo;s Access Evanston program includes a "
+                "Subsidized Transportation Program. The City&rsquo;s page says: "
+                "&ldquo;The Access Evanston Program is available to individuals "
+                "residing in zip codes 60201 and 60202.&rdquo; The transportation "
+                "program is listed for individuals 65 and over or under 65 with a "
+                "disability, provided they meet its income requirements, and the page "
+                "describes it this way: &ldquo;The City of "
+                "Evanston offers a choice of two special low-cost transportation "
+                "options to Evanston seniors over the age of 65, and residents with "
+                "disabilities over the age of 18 and are enrolled in the Access "
+                "Evanston program.&rdquo; &ldquo;Enrollment must be renewed on an "
+                "annual basis. Participants will not be notified when their benefits "
+                "are set to expire.&rdquo;</p>",
+                "<p><strong>Taxi coupons.</strong> &ldquo;Each one-way coupon purchased "
+                "from the City of Evanston costs $5 to the rider.&rdquo; The coupons "
+                "pay for taxi rides anywhere in Evanston, with no stops on the way. A "
+                "rider with an income below $17,500 a year (one-person household) may "
+                "buy up to 25 coupons a month; from $17,501 to $35,000 a year, up to "
+                "15. Coupons are sold at the Levy Senior Center, 300 Dodge Ave., by "
+                "mail or by phone on 847-448-8250. The City does not replace lost or "
+                "stolen coupons. If a family member rides along, &ldquo;There is an "
+                "additional $1 fee for each additional passenger, paid directly to cab "
+                "driver.&rdquo;</p>",
+                "<p>For a parent who needs an accessible ride, the City&rsquo;s page "
+                "says the coupons can be used on a CJE Shalom Bus: &ldquo;Call CJE at "
+                "773-508-1300 the day before your trip to schedule ride. Rides may be "
+                "scheduled beginning at 10 a.m. with completion of service by 3 p.m. "
+                "Monday through Friday.&rdquo; For the debit card, the page says Curb "
+                "Mobility manages fleets of wheelchair-accessible vehicles in the "
+                "Chicagoland area and that the card can pay for those rides.</p>",
+                "<p><strong>Transportation debit card.</strong> For trips outside "
+                "Evanston or by other kinds of ground transport, the rider loads their "
+                "own money onto a card and the City matches it. Below $17,500 a year "
+                "(one-person household) the rider can load up to $125: &ldquo;City "
+                "will match the amount up to $125 for a total not to exceed "
+                "$250/month.&rdquo; From $17,501 to $35,000 the figures are $75 and "
+                "$150 a month. The page gives no subsidy group for a one-person "
+                "household with income above $35,000. The City lists Pace paratransit ticket purchases among "
+                "the uses. &ldquo;For security reasons, transportation debit cards "
+                "must be picked up in-person by the cardholder; debit cards will not "
+                "be mailed.&rdquo;</p>",
+                "<p>The page gives these income bands only for a one-person "
+                "household, so for a couple ask the City&rsquo;s Senior Services on "
+                "847-866-2919 or aging@cityofevanston.org. "
+                "Apply in person at any City community center, including the Levy "
+                "Senior Center, with proof of age, Evanston residency, income (last "
+                "year&rsquo;s tax return, or a Social Security award letter if taxes "
+                "are not filed) and, under 65, disability.</p>",
+            ]),
+            ("Reduced and free fares on CTA, Metra and Pace", [
+                "<p>NITA&rsquo;s fare page says: &ldquo;All individuals 65 years old and "
+                "over who are ineligible for the NITA Ride Free Program are eligible to "
+                "receive a reduced fare permit.&rdquo; A valid Medicare card also "
+                "qualifies. &ldquo;Reduced Fare Permits do not auto-renew.&rdquo; "
+                "Apply on NITA&rsquo;s Fare Programs Portal or call NITA Customer "
+                "Service on 312-913-3110 for a paper application.</p>",
+                "<p>Free rides on CTA, Metra and Pace fixed-route services go through "
+                "the state first: &ldquo;Eligibility in the Illinois Department on "
+                "Aging&rsquo;s Benefit Access Program (BAP) is required in order to be "
+                "found eligible for the NITA Ride Free program.&rdquo; The Department "
+                "on Aging&rsquo;s income limits for the ride-free transit benefit are "
+                "$33,562 for a household of one, $44,533 for two and $55,500 for "
+                "three, and an applicant must be 65 or older by 31 December of the "
+                "current year, or 16 or older and totally disabled before 1 January of "
+                "this year, and live in "
+                "Illinois. For a married parent: &ldquo;You must include your "
+                "spouse&#x27;s income if married and living together on December 31 of "
+                "last year.&rdquo; If one or both spouses lived in a nursing home, the "
+                "Department says each should complete a separate application. Benefit "
+                "Access eligibility lasts two years, and &ldquo;You may file again "
+                "beginning 90 days before your eligibility expires.&rdquo; The ride-free "
+                "page says: &ldquo;Every other year, submit a completed Benefit Access "
+                "Application.&rdquo; &ldquo;The Ride Free Transit benefit will be "
+                "available to the transit district the following day you are "
+                "approved.&rdquo; Once found eligible, complete NITA&rsquo;s Ride "
+                "Free application. <a href=\"/guides/illinois-benefit-access-program/\">"
+                "The Benefit Access guide</a> covers the application; the Senior "
+                "HelpLine is 1-800-252-8966.</p>",
+            ]),
+            ("When Medicare pays for a ride", [
+                "<p>Medicare.gov&rsquo;s ambulance page gives the rules for Original "
+                "Medicare (Part B). It says that under Original Medicare, Part B "
+                "&ldquo;covers ground ambulance transportation when traveling in any "
+                "other vehicle could endanger your health&rdquo;, when your parent needs "
+                "medically necessary services from a hospital, a critical access "
+                "hospital, a rural emergency hospital or a skilled nursing facility, "
+                "and only to the nearest appropriate facility that can give that care. "
+                "For a planned trip, under Original Medicare: &ldquo;In some "
+                "cases, Medicare may pay for medically necessary, non-emergency "
+                "ambulance transportation if you have a written order from your doctor "
+                "or other health care provider that says the ambulance transportation "
+                "is medically necessary.&rdquo; Its example is someone with end-stage "
+                "renal disease travelling between home and a dialysis facility.</p>",
+                "<p>For a parent in Original Medicare who gets scheduled, non-emergency "
+                "ambulance transportation for three or more round trips in a 10-day period, or at "
+                "least once a week for three weeks or more, the page describes a Medicare demonstration: &ldquo;Under this "
+                "demonstration, your ambulance company may send a request for prior "
+                "authorization to Medicare before your fourth round trip in a 30-day "
+                "period.&rdquo; &ldquo;If your prior authorization request isn&#x27;t "
+                "approved and you continue getting these services, Medicare will deny "
+                "the claim and the ambulance company may bill you for all "
+                "charges.&rdquo; Either your parent or the ambulance company may ask "
+                "for prior authorization.</p>",
+                "<p>Under Original Medicare, for a non-emergency trip that the "
+                "ambulance company believes Medicare may not pay for, it must give "
+                "your parent an Advance Beneficiary Notice of Noncoverage (ABN). When "
+                "Original Medicare pays, &ldquo;After you meet the Part B deductible, "
+                "you pay 20% of the Medicare-approved amount.&rdquo; Medicare.gov&rsquo;s "
+                "comparison page says that with Original Medicare &ldquo;You can choose "
+                "to buy Medigap to help pay your out-of-pocket costs that Medicare "
+                "doesn&#x27;t cover (like your 20% coinsurance). Or, you can use "
+                "coverage from a current or former employer or union, or Medicaid (if "
+                "you have it).&rdquo;</p>",
+                "<p>If your parent is in a Medicare Advantage plan, the ambulance page "
+                "does not say. Medicare.gov&rsquo;s comparison page says &ldquo;Plans "
+                "must cover all medically necessary services that Original Medicare "
+                "covers.&rdquo;, but &ldquo;Plans may have different out-of-pocket "
+                "costs for certain services.&rdquo; and &ldquo;You may need to get "
+                "approval (prior authorization) from your plan before it covers certain "
+                "services or supplies.&rdquo; Call the number on the plan card before "
+                "booking.</p>",
+            ]),
+            ("When getting around decides whether home still works", [
+                "<p>Rides solve some problems and not others. A parent who can book a "
+                "paratransit trip the day before, or phone for a taxi with a coupon, "
+                "may manage well at home. A parent who cannot plan a trip, or who has "
+                "stopped going out at all, is telling you something about daily life "
+                "that a fare permit will not fix.</p>",
+                "<p>This site covers the next questions elsewhere: "
+                '<a href="/guides/home-care-or-assisted-living-illinois/">home care '
+                "or assisted living</a> compares the two; "
+                '<a href="/guides/independent-living-evanston/">independent living '
+                "in Evanston</a> explains what that option is; and "
+                '<a href="/guides/parent-living-alone-lonely-illinois/">a parent who '
+                "lives alone and is lonely</a> lists help for a parent who no longer "
+                "gets out. If the car keys have not gone yet, "
+                '<a href="/guides/illinois-parent-unsafe-driving-family-report/">'
+                "the guide to a parent&rsquo;s unsafe driving</a> explains what an "
+                "Illinois family can do.</p>",
+                "<p>If you are still working out what level of care fits, the free <a "
+                "href=\"/\">six-question assessment</a> on this site walks through "
+                "that question. It asks for no name, no email and no phone number to "
+                "see results, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "stroke-assisted-living-or-nursing-home-illinois",
+        "bridge": ("Knowing what the rules allow after a stroke is a different "
+                   "question from knowing how much help your parent needs each day "
+                   "once rehab ends."),
+        "reviewed": "2026-12-18",
+        "title": "After a Stroke: Home, Illinois Assisted Living or a Nursing Home?",
+        "h1": "My parent had a stroke: after the hospital and rehab, can they go home, move to assisted living in Illinois, or do they need a nursing home?",
+        "desc": ("Medicare rehab first, then what an Illinois assisted living may "
+                 "not accept or keep, mapped to transfers, swallowing, speech and "
+                 "memory after a stroke."),
+        "intent": "parent had a stroke assisted living or nursing home Illinois after rehab",
+        "answer": ("<strong>Illinois law does not name stroke; it looks at the help "
+                   "your parent needs.</strong> For rehab first, Medicare "
+                   "pays for an inpatient rehabilitation facility when a provider "
+                   "certifies the need for intensive rehabilitation, and for a "
+                   "skilled nursing facility, in most cases, after a qualifying "
+                   "inpatient hospital stay of at least 3 days in a row. After that, "
+                   "the Assisted Living and Shared Housing Act bars an assisted living "
+                   "from accepting or keeping a person who, among other things, needs "
+                   "total assistance with 2 or more activities of daily living "
+                   "(transferring and eating are two of them) or needs more than one "
+                   "paid caregiver at a time for one of them (unless the Act&rsquo;s "
+                   "exception applies: it covers people with certain chronic "
+                   "conditions who can communicate their needs and do not need help "
+                   "with complex medical problems, where the community can meet their "
+                   "needs), cannot "
+                   "communicate their needs and has no "
+                   "appointed representative living there with a prior relationship to them, or needs gastrostomy "
+                   "feedings unless self-administered or given by a licensed health "
+                   "care professional. Medicare does not pay for long-term care in "
+                   "any of these settings."),
+        "sources": srcs("mirf", "msnf", "mslp", "ilcs_al_75_cur", "ilcs_al_10_cur",
+                        "iac_295_2000", "mhha", "mltc"),
+        "body": [
+            ("Who this page covers", [
+                "<p>This page is for a family whose parent has had a stroke and is "
+                "in hospital or in rehab, and who is being asked where the parent "
+                "will go next. It covers Original Medicare&rsquo;s rehab rules as "
+                "Medicare.gov states them, and the Illinois law for assisted living "
+                "and shared housing establishments. It is not medical advice: what "
+                "your parent can do now, and what may still improve, is a question "
+                "for your parent&rsquo;s doctors and therapists. If your parent is in "
+                "a Medicare Advantage plan, ask the plan what it covers and which "
+                "providers it uses.</p>",
+            ]),
+            ("Rehab first: a rehab hospital or a skilled nursing facility", [
+                "<p><strong>Inpatient rehabilitation facility.</strong> Medicare.gov "
+                "says Part A covers medically necessary care in an inpatient "
+                "rehabilitation facility or unit, and that &ldquo;Your health care "
+                "provider must certify that you have a medical condition requiring "
+                "intensive rehabilitation, continued medical supervision, and "
+                "coordinated care from your providers.&rdquo; Covered care includes "
+                "physical therapy, occupational therapy and speech-language "
+                "pathology. For each benefit period in 2026 it gives: days 1 to 60, "
+                "$0 a day after the $1,736 deductible ($1,776 in 2027); days 61 to "
+                "90, $434 a day ($444 in 2027); and &ldquo;Days 91-150: You pay "
+                "$868 each day ($888 in 2027) while using your 60 lifetime reserve "
+                "days.&rdquo; Then: &ldquo;After Day 150: You pay all costs.&rdquo; "
+                "Your parent does not pay that "
+                "deductible again if, for example, &ldquo;You&rsquo;re transferred "
+                "to an inpatient rehabilitation facility directly from an acute care "
+                "hospital.&rdquo;</p>",
+                "<p><strong>Skilled nursing facility (SNF).</strong> Under Original "
+                "Medicare, Medicare.gov says Medicare covers SNF care only after "
+                "&ldquo;a prior medically necessary inpatient hospital stay of at "
+                "least 3 days in a row&rdquo;, but Medicare.gov says your parent "
+                "&ldquo;may not need&rdquo; that 3-day stay if the doctor takes part "
+                "in an Accountable Care Organization approved for a &ldquo;Skilled "
+                "Nursing Facility 3-Day Rule Waiver&rdquo;, and to &ldquo;Always ask "
+                "your doctor or hospital staff if Medicare will cover your SNF "
+                "stay.&rdquo; It adds: &ldquo;Medicare "
+                "Advantage Plans may also waive the 3-day minimum inpatient hospital "
+                "stay.&rdquo; So in a plan, ask the plan. &ldquo;Time you spend at "
+                "the hospital under observation or in the emergency room before "
+                "you&#x27;re admitted doesn&#x27;t count toward the 3-day qualifying "
+                "inpatient hospital stay, even if you&#x27;re there overnight.&rdquo; "
+                "Without a qualifying stay, Medicare.gov says to &ldquo;ask if you can "
+                "get care in other settings (like home health care) or if any other "
+                "programs (like Medicaid or Veterans&rsquo; benefits) can cover your "
+                "SNF care.&rdquo; It also says your parent must enter the SNF &ldquo;within a "
+                "short time (generally 30 days) of leaving the hospital.&rdquo; A "
+                "doctor or other provider must decide that your parent needs daily "
+                "skilled care. Covered services include physical therapy, "
+                "occupational therapy and speech-language pathology services "
+                "&ldquo;(if they&#x27;re needed to meet your health goal)&rdquo;. "
+                "Under Original Medicare, for each benefit period in 2026: days 1 to "
+                "20, $0 a day after the "
+                "$1,736 deductible ($1,776 in 2027), which is not charged again if "
+                "already paid for a hospital stay in the same benefit period; days "
+                "21 to 100, $217 a day ($222 in 2027); after that, your parent pays "
+                "all costs. In a Medicare Advantage plan, Medicare.gov says: "
+                "&ldquo;you may be charged copayments during the first 20 "
+                "days.&rdquo; Check with the plan. Medicare.gov adds: &ldquo;Part A limits SNF coverage to "
+                "100 days in each benefit period.&rdquo; Coverage is not only for "
+                "getting better: one condition it lists is that &ldquo;You need "
+                "skilled nursing care or therapy to improve or maintain your current "
+                "condition, or to prevent or delay it from getting worse.&rdquo;</p>",
+                "<p>Medicare.gov also says: &ldquo;Many nursing homes also offer "
+                "skilled nursing facility care.&rdquo; A stay for rehab in a nursing "
+                "home is not the same as moving there for good. <a "
+                "href=\"/guides/rehab-hospital-or-nursing-home-rehab-medicare/\">Rehab "
+                "hospital or nursing home rehab?</a> compares the two benefits in "
+                "detail.</p>",
+            ]),
+            ("What the Illinois assisted living law looks at", [
+                "<p>Section 75 of the Assisted Living and Shared Housing Act begins: "
+                "&ldquo;No individual shall be accepted for residency or remain in "
+                "residence if the establishment cannot provide or secure appropriate "
+                "services&rdquo;. It then lists people who may not be accepted. The "
+                "list names needs, not diagnoses: stroke is not named in Section 75 "
+                "or in the Illinois Department of Public Health&rsquo;s residency "
+                "rule, 77 Ill. Adm. Code 295.2000. Section 10 of the Act defines the "
+                "term the list relies on: &ldquo;Activities of daily living&rdquo; "
+                "means &ldquo;eating, dressing, bathing, toileting, transferring, or "
+                "personal hygiene.&rdquo;</p>",
+                "<p>Below, each common area of need after a stroke is set beside the "
+                "item of Section 75(c) that speaks to it. Whether an item applies to "
+                "your parent depends on how much help they need, not on the "
+                "diagnosis.</p>",
+                "<p>One more item matters if your parent will still need nursing "
+                "after rehab. A person may not be accepted if &ldquo;the person "
+                "requires 5 or more skilled nursing visits per week for conditions "
+                "other than those listed in items (13) and (15) of this subsection "
+                "for a period of 3 consecutive weeks or more except when the course "
+                "of treatment is expected to extend beyond a 3-week period for "
+                "rehabilitative purposes and is certified as temporary by a "
+                "physician&rdquo;.</p>",
+            ]),
+            ("Transfers, walking and getting out in an emergency", [
+                "<p>A person may not be accepted if the person</p>"
+                '<ul class="res__list">'
+                "<li>&ldquo;requires total assistance with 2 or more activities of "
+                "daily living&rdquo;;</li>"
+                "<li>&ldquo;requires the assistance of more than one paid caregiver "
+                "at any given time with an activity of daily living&rdquo;;</li>"
+                "<li>&ldquo;requires more than minimal assistance in moving to a safe "
+                "area in an emergency&rdquo;.</li></ul>"
+                "<p>Transferring is one of the activities of daily living, so a "
+                "parent who needs two paid caregivers at once to move from bed to "
+                "chair falls within the second item, and a parent who needs total help with "
+                "transfers and with one other activity, such as dressing, falls "
+                "within the first. IDPH&rsquo;s rule explains minimal assistance: it "
+                "&ldquo;means that the resident is able to respond, with or without "
+                "assistance, in an emergency to protect themselves, given the "
+                "staffing and construction of the building&rdquo;. So ask each "
+                "community how its building and its night staffing affect that "
+                "answer.</p>",
+                "<p>Subsection (g) says those three items, and the catheter item, "
+                "&ldquo;shall not apply to a quadriplegic, paraplegic, or individual "
+                "with neuro-muscular diseases, such as muscular dystrophy and "
+                "multiple sclerosis, or other chronic diseases and conditions as "
+                "defined by rule if the individual is able to communicate his or her "
+                "needs and does not require assistance with complex medical "
+                "problems, and the establishment is able to accommodate the "
+                "individual&#x27;s needs.&rdquo; Neither the Act nor rule 295.2000 "
+                "names stroke there, and the exception is not a right to be "
+                "admitted: ask each community whether it would consider your parent "
+                "under it, and for its answer in writing.</p>",
+            ]),
+            ("Swallowing and feeding", [
+                "<p>Eating is an activity of daily living, so total help with eating "
+                "counts toward the &ldquo;total assistance with 2 or more activities "
+                "of daily living&rdquo; item above. A feeding tube is a separate "
+                "item: a person may not be accepted if the person &ldquo;requires "
+                "gastrostomy feedings unless self-administered or administered by a "
+                "licensed health care professional&rdquo;. Subsection (h) adds that, "
+                "for that item, &ldquo;a licensed health care professional may not "
+                "be employed by the owner or operator of the establishment, its "
+                "parent entity, or any other entity with ownership common to either "
+                "the owner or operator of the establishment or parent entity&rdquo;, "
+                "so the professional must come from outside that ownership, unless "
+                "your parent is admitted under a life care contract at a life care "
+                "facility that has both an assisted living establishment and a "
+                "skilled nursing facility: subsection (i) says &ldquo;Subsection (h) "
+                "is not applicable&rdquo; to those residents, and adds: &ldquo;A "
+                "licensed health care professional providing health-related or "
+                "supportive services at a life care assisted living or shared "
+                "housing establishment must be employed by an entity licensed by the "
+                "Department under the Nursing Home Care Act or the Home Health, Home "
+                "Services, and Home Nursing Agency Licensing Act.&rdquo; The Act "
+                "and the rule do not mention modified diets or thickened liquids; "
+                "ask each community what its kitchen and staff can do, in "
+                "writing.</p>",
+                "<p>For therapy, Medicare.gov says speech-language pathology "
+                "services provide evaluation and treatment to regain and strengthen "
+                "speech and language skills, and: &ldquo;This includes cognitive and "
+                "swallowing skills, or therapy to improve or maintain current "
+                "function or slow decline.&rdquo; For outpatient services, after the "
+                "Part B deductible your parent pays 20% of the Medicare-approved "
+                "amount, and &ldquo;There&#x27;s no limit on how much Medicare pays "
+                "for your medically necessary outpatient speech-language pathology "
+                "services in one calendar year.&rdquo;</p>",
+            ]),
+            ("Speech, language and communicating needs", [
+                "<p>A person may not be accepted if &ldquo;the person is not able "
+                "to communicate his or her needs and no resident representative "
+                "residing in the establishment, and with a prior relationship to the "
+                "person, has been appointed to direct the provision of "
+                "services&rdquo;. IDPH&rsquo;s rule words it as not able to "
+                "communicate their needs &ldquo;in any manner&rdquo;. Neither text names "
+                "aphasia or says how clearly a person must speak. If your parent communicates by gestures, a board or a "
+                "device, ask the community how its staff would learn and use "
+                "it.</p>",
+            ]),
+            ("Memory and thinking", [
+                "<p>Section 75 does not exclude dementia: its severe mental illness "
+                "item says that term &ldquo;does not mean Alzheimer&#x27;s disease "
+                "and other forms of dementia based on organic or physical "
+                "disorders&rdquo;. The item on posing &ldquo;a serious threat to "
+                "himself or herself or to others&rdquo; applies whatever the cause. "
+                "If memory or judgment has changed after the stroke, ask whether "
+                "the community offers a memory care unit and what it discloses "
+                "about it. <a "
+                "href=\"/guides/illinois-memory-care-assisted-living/\">Memory care "
+                "in Illinois assisted living</a> explains the extra rules.</p>",
+            ]),
+            ("If needs change after move-in", [
+                "<p>Subsection (d) says a resident with a condition on that list "
+                "&ldquo;shall have his or her residency terminated.&rdquo; Subsection "
+                "(e) says residency ends &ldquo;when services available to the "
+                "resident in the establishment are no longer adequate to meet the "
+                "needs of the resident&rdquo;, and that the community must tell the "
+                "resident and the resident&#x27;s representative, if any, "
+                "&ldquo;when there is a significant change in the resident&#x27;s "
+                "condition that affects the establishment&#x27;s ability to meet the "
+                "resident&#x27;s needs.&rdquo; A second stroke or a fall can change "
+                "the answer, so ask before you choose what the community would do "
+                "then. <a "
+                "href=\"/guides/illinois-assisted-living-involuntary-move-out/\">The "
+                "move-out guide</a> explains the notice and appeal rules.</p>",
+            ]),
+            ("When a nursing home is the setting", [
+                "<p>If your parent&rsquo;s needs fall within the Section 75(c) list "
+                "and no exception applies, a licensed assisted living establishment "
+                "may not accept them; the choices that remain include care at home "
+                "with help and a nursing home. A long stay in a nursing home is "
+                "paid differently from rehab there. Medicare.gov says: &ldquo;Long-term "
+                "care is different from skilled nursing facility care.&rdquo; It says "
+                "that Medicare and most health insurance &ldquo;don&rsquo;t pay for "
+                "long-term care services, including care in a nursing home or in "
+                "the community.&rdquo; It adds: &ldquo;Although you&rsquo;re not "
+                "eligible for long-term care under Medicare, you may be eligible for "
+                "it through Medicaid (if you meet eligibility requirements in your "
+                "state), or you can choose to buy private long-term care "
+                "insurance.&rdquo; <a "
+                "href=\"/guides/illinois-nursing-home-preadmission-screening/\">Illinois "
+                "nursing home pre-admission screening</a> explains the checks before "
+                "admission, and <a "
+                "href=\"/guides/illinois-medicaid-long-term-care/\">the Illinois "
+                "Medicaid long-term care guide</a> explains how Medicaid pays.</p>",
+            ]),
+            ("Going home with help", [
+                "<p>Medicare home health can continue therapy at home. Medicare.gov "
+                "lists physical therapy, occupational therapy and speech-language "
+                "pathology services, and home health aide care, including help with "
+                "walking and feeding, &ldquo;only if you&rsquo;re also getting "
+                "skilled nursing care, physical therapy, speech-language pathology "
+                "services, or occupational therapy at the same time&rdquo;. Your "
+                "parent must be homebound, which includes: &ldquo;You&rsquo;re "
+                "normally unable to leave your home and leaving takes a lot of "
+                "effort.&rdquo; Medicare does not pay for &ldquo;24-hour-a-day care "
+                "at your home&rdquo;, or for custodial or personal care when that is "
+                "the only care your parent needs. In most cases &ldquo;part-time or "
+                "intermittent&rdquo; means skilled nursing and home health aide "
+                "services &ldquo;up to 8 hours a day (combined), for a maximum of 28 "
+                "hours a week.&rdquo; Medicare.gov says: &ldquo;You pay nothing for "
+                "covered home health services.&rdquo; For Medicare-covered medical "
+                "equipment, after the Part B deductible, it says &ldquo;you pay 20% "
+                "of the Medicare-approved amount for Medicare-covered medical "
+                "equipment.&rdquo; In a Medicare Advantage plan or "
+                "another Medicare health plan, it says to &ldquo;check with your plan "
+                "for more information about your home health benefits.&rdquo; <a "
+                "href=\"/guides/medicare-home-health-care/\">The Medicare home health "
+                "guide</a> has the rest of the conditions, and <a "
+                "href=\"/guides/illinois-community-care-program/\">the Community Care "
+                "Program guide</a> explains the state&rsquo;s in-home help.</p>",
+            ]),
+            ("When rehab says your parent cannot live alone", [
+                "<p>Two existing guides cover what to do next, so they "
+                "are not repeated here: <a "
+                "href=\"/guides/hospital-discharge-not-safe-to-go-home/\">The "
+                "hospital says my parent is ready to leave, but they can&rsquo;t "
+                "safely go home</a> covers the discharge plan and your part in it, "
+                "and <a "
+                "href=\"/guides/medicare-fast-appeal-hospital-rehab-discharge/\">Discharged "
+                "too soon? How a Medicare fast appeal works</a> covers the notices "
+                "and deadlines if you think Medicare-covered care is ending too "
+                "early.</p>",
+                "<ul>"
+                "<li>Ask the therapists which tasks your parent cannot yet do safely "
+                "alone (transfers, the toilet, meals, medicines, getting out in an "
+                "emergency), and whether one helper or two is needed. Those are the "
+                "facts Section 75 turns on.</li>"
+                "<li>Ask an assisted living community to assess your parent before "
+                "discharge if it can, and ask how it applies Section 75 to them, in "
+                "writing.</li>"
+                "<li>If home is the plan, ask who will order home health. Medicare.gov "
+                "says that if your parent&rsquo;s provider decides they need it, "
+                "&ldquo;they should give you a list of agencies that serve your "
+                "area&rdquo;.</li>"
+                "</ul>",
+                "<p>If you are still working out whether assisted living, a nursing "
+                "home or more help at home fits best, the free <a "
+                "href=\"/\">six-question assessment</a> on this site walks through "
+                "that question. It asks for no name, no email and no phone number "
+                "to see results, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -24626,6 +25384,10 @@ RELATED = {
     "skokie-who-to-call": [
         "evanston-who-to-call",
         "illinois-benefit-access-program",
+        "morton-grove-who-to-call"],
+    "morton-grove-who-to-call": [
+        "skokie-who-to-call",
+        "evanston-who-to-call",
         "illinois-elder-abuse-reporting"],
     "evanston-who-to-call": [
         "illinois-parent-unsafe-driving-family-report",
@@ -24931,7 +25693,9 @@ RELATED = {
         "home-care-or-assisted-living-illinois",
         "assisted-living-tax-deduction-parent"],
     "rehab-hospital-or-nursing-home-rehab-medicare": [
-        "does-medicare-pay-for-senior-care",
+        # 18 Dec 2026 (ESCG worker ACQ-1311): the stroke guide replaces
+        # does-medicare-pay-for-senior-care here (it keeps four inbound links).
+        "stroke-assisted-living-or-nursing-home-illinois",
         "medicare-fast-appeal-hospital-rehab-discharge",
         "hospital-discharge-not-safe-to-go-home"],
     # 2026-11-30: adult day care guide (publish batch 20261130-1); named from
@@ -24988,10 +25752,12 @@ RELATED = {
     # the guardianship guide (replacing the advance directive guide, which
     # keeps 3 inbound) and the who-to-call guide (replacing the Community Care
     # Program guide, which keeps 6).
+    # 18 Dec 2026 (ESCG worker ACQ-1310): the senior-transportation guide
+    # replaces the home-care-or-assisted-living guide here (it keeps six inbound).
     "illinois-parent-unsafe-driving-family-report": [
         "illinois-parent-refuses-to-move-guardianship",
         "dementia-evaluation-parent-illinois",
-        "home-care-or-assisted-living-illinois"],
+        "senior-transportation-evanston"],
     # 12 Dec 2026 (ESCG worker ACQ-865): the pets guide replaces the quote
     # checklist here (the checklist keeps three other inbound links).
     "how-long-to-move-into-assisted-living-illinois": [
@@ -25044,8 +25810,10 @@ RELATED = {
     # guide (replacing independent-living-evanston, which keeps 3 inbound)
     # and from the equipment guide (replacing medicare-home-health-care,
     # which keeps 3).
+    # 18 Dec 2026 (ESCG worker ACQ-1310): the senior-transportation guide
+    # replaces the home-delivered-meals guide here (it keeps two inbound).
     "parent-living-alone-lonely-illinois": [
-        "illinois-home-delivered-meals",
+        "senior-transportation-evanston",
         "adult-day-care-medicare-illinois-va",
         "parent-hearing-loss-hearing-aids-illinois"],
     # 4 Dec 2026 (ESCG worker ACQ-614): the parent-losing-sight guide, named
@@ -25095,7 +25863,7 @@ RELATED = {
     # from the Evanston who-to-call page and the care facility complaint guide.
     "illinois-who-to-call": [
         "evanston-who-to-call",
-        "illinois-elder-abuse-reporting",
+        "morton-grove-who-to-call",
         "skokie-who-to-call"],
     # Medicaid renewal, ported 2026-12-09 (ESCG worker ACQ-796): named from the
     # Medicaid long-term care and pending-application guides.
@@ -25215,7 +25983,9 @@ RELATED = {
     "heart-failure-assisted-living-or-nursing-home-illinois": [
         "parkinsons-assisted-living-or-nursing-home-illinois",
         "rehab-hospital-or-nursing-home-rehab-medicare",
-        "assisted-living-medication-help-illinois"],
+        # 18 Dec 2026 (ESCG worker ACQ-1311): the stroke guide replaces the
+        # medication-help guide here (it keeps three inbound links).
+        "stroke-assisted-living-or-nursing-home-illinois"],
     "parkinsons-assisted-living-or-nursing-home-illinois": [
         "how-long-to-move-into-assisted-living-illinois",
         "hospice-in-assisted-living-illinois",
@@ -25298,6 +26068,20 @@ RELATED = {
         "who-qualifies-for-assisted-living-illinois",
         "illinois-supportive-living-program",
         "illinois-nursing-home-preadmission-screening"],
+    # Senior-transportation guide, 18 Dec 2026 (ESCG worker ACQ-1310): named
+    # from the unsafe-driving guide and the lonely-parent guide.
+    "senior-transportation-evanston": [
+        "illinois-parent-unsafe-driving-family-report",
+        "illinois-benefit-access-program",
+        "home-care-or-assisted-living-illinois"],
+    # Stroke guide, 18 Dec 2026 (ESCG worker ACQ-1311): named from the rehab
+    # guide (replacing does-medicare-pay-for-senior-care, which keeps four
+    # inbound) and the heart failure guide (replacing the medication-help
+    # guide, which keeps three).
+    "stroke-assisted-living-or-nursing-home-illinois": [
+        "rehab-hospital-or-nursing-home-rehab-medicare",
+        "hospital-discharge-not-safe-to-go-home",
+        "who-qualifies-for-assisted-living-illinois"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -25731,6 +26515,11 @@ CARDS = {
         "Who to call in Skokie when a parent needs help",
         "Village human services, Niles Township, the state Senior HelpLine "
         "and abuse reporting, with each office's own number."),
+    "morton-grove-who-to-call": (
+        "Getting oriented",
+        "Who to call in Morton Grove when a parent needs help",
+        "Village family and senior services, Niles Township, the state Senior "
+        "HelpLine and abuse reporting, with each office's own number."),
     "evanston-who-to-call": (
         "Getting oriented",
         "Who to call in Evanston when a parent needs help",
@@ -26127,6 +26916,11 @@ CARDS = {
         "What to do with a parent's belongings before a move",
         "What the City of Evanston collects after a move-out, where medicines "
         "and electronics go, and the IRS rule on donated goods."),
+    "senior-transportation-evanston": (
+        "Staying at home",
+        "Rides for a parent who no longer drives",
+        "Pace ADA paratransit, Medicaid rides to appointments, Access Evanston "
+        "taxi coupons and debit card, transit fares, and Medicare ambulance rules."),
     "parent-living-alone-lonely-illinois": (
         "Staying at home",
         "My parent lives alone and is lonely: what help is there?",
@@ -26340,6 +27134,11 @@ CARDS = {
         "Kosher, halal or the Sabbath in assisted living",
         "Illinois rules protect a resident's religion and diet but name no "
         "religious diet and set no price: what to ask and get in writing."),
+    "stroke-assisted-living-or-nursing-home-illinois": (
+        "Checking a community",
+        "After a stroke: home, assisted living or nursing home?",
+        "Medicare rehab first, then what an Illinois assisted living may not "
+        "accept or keep: transfers, swallowing, speech and memory."),
 }
 
 
@@ -26535,8 +27334,8 @@ SOURCING_BODY = [
         "Affairs, the Internal Revenue Service for federal tax rules, the "
         "U.S. Department of Housing and Urban Development and the Consumer "
         "Financial Protection Bureau for federal housing-loan rules, the "
-        "Illinois statutes, the City of Evanston, the Village of Skokie, Niles "
-        "Township and the Housing Authority of "
+        "Illinois statutes, the City of Evanston, the Village of Skokie, the Village of "
+        "Morton Grove, Niles Township and the Housing Authority of "
         "Cook County, North Shore Senior Center for its own programs and "
         "contacts, plus the CareScout Cost of Care Survey for typical "
         "prices. A check in the site&rsquo;s build refuses any other website "
