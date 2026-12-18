@@ -843,19 +843,19 @@
    "found_utc": "2026-12-18T12:23Z"
   },
   {
-   "id": "ACQ-1325",
+   "id": "ACQ-1326",
    "task": "Verify the corrections to wilmette-who-to-call",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:wilmette-who-to-call:1f6eb1e0",
+   "key": "verify:wilmette-who-to-call:fc4008af",
    "priority": 1,
-   "evidence": "correction commit 1f6eb1e0 on claude/guide-wilmette-who-to-call",
+   "evidence": "correction commit fc4008af on claude/guide-wilmette-who-to-call",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-18T12:26Z"
+   "found_utc": "2026-12-18T12:28Z"
   }
  ],
  "completed": [
@@ -34688,6 +34688,28 @@
     "ref": "ops/reviews/wilmette-who-to-call.md"
    },
    "done_utc": "2026-12-18T12:25Z"
+  },
+  {
+   "id": "ACQ-1325",
+   "task": "Verify the corrections to wilmette-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:wilmette-who-to-call:1f6eb1e0",
+   "priority": 1,
+   "evidence": "correction commit 1f6eb1e0 on claude/guide-wilmette-who-to-call",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-18T12:26Z",
+   "result": "Reader check of 1f6eb1e0 (agent in cse_014eaiSdWv1PtHvYY6zZDtXk): 27/27 found; C1, C2, A1 hours, A2, A3 quotations hold; reopened two sentences (ETS gave only north/south limits; CCP attributed to case managers). Both fixed with the reader-recommended exempt-assets/DON addition in fc4008af (28/28 found, test.js 837/837, check-guides 9438/0); second check queued as its own verify task.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/wilmette-who-to-call.md"
+   },
+   "done_utc": "2026-12-18T12:28Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -34698,7 +34720,7 @@
   "picked": "none (monitor pass only)",
   "why": "Night watch: monitoring only; site OK, 0 tour requests, 13 open PRs dirty vs main noted for the package cut; stopped: no-worthwhile-work (window closed); resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1322 done 2026-12-18T12:25Z: Independent reader (agent in cse_014eaiSdWv1PtHvYY6zZDtXk) reviewed wilmette-who-to-call at ae33103: quotecheck 22/22 found, 11 pages read, all links good. Quo…",
+ "last_verified_action": "ACQ-1325 done 2026-12-18T12:28Z: Reader check of 1f6eb1e0 (agent in cse_014eaiSdWv1PtHvYY6zZDtXk): 27/27 found; C1, C2, A1 hours, A2, A3 quotations hold; reopened two sentences (ETS gave only …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35755,23 +35777,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdWv1PtHvYY6zZDtXk",
-   "utc": "2026-12-18T12:26Z",
+   "utc": "2026-12-18T12:28Z",
    "since_utc": "2026-12-18T12:12Z",
    "stock_ready_start": 146,
    "time_s": {
-    "tasks": 192,
+    "tasks": 368,
     "planning": 613
    },
-   "mark_utc": "2026-12-18T12:25:25Z",
+   "mark_utc": "2026-12-18T12:28:21Z",
    "deliverables": [
     "publish_pr:PR #389",
     "publish_pr:PR #390",
-    "review_packet:ops/reviews/wilmette-who-to-call.md"
+    "review_packet:ops/reviews/wilmette-who-to-call.md",
+    "verification:ops/reviews/wilmette-who-to-call.md"
    ],
-   "productive_min": 1,
+   "productive_min": 3,
    "current": {
-    "what": "ACQ-1325",
-    "since_utc": "2026-12-18T12:26Z"
+    "what": "ACQ-1326",
+    "since_utc": "2026-12-18T12:28Z"
    }
   },
   "monitor": {
