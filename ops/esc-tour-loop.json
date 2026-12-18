@@ -774,21 +774,6 @@
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
   },
   {
-   "id": "ACQ-1339",
-   "priority": 1,
-   "status": "ready",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "recut-pr:368",
-   "task": "Cut pull request #368 again from main so that its verified work can ship (RE-CUT ON MAIN: python3 ops/loopctl.py unshipped prints the method)",
-   "evidence": "controller/package/out of the cut of 2026-12-18T14:01Z: conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/di…",
-   "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of waiting unmerged; nothing new is researched or written",
-   "executor": "worker (research and preparation only)",
-   "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
-   "found_utc": "2026-12-18T18:09Z"
-  },
-  {
    "id": "ACQ-1340",
    "priority": 1,
    "status": "ready",
@@ -35186,6 +35171,28 @@
    },
    "done_utc": "2026-12-18T18:37Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1339",
+   "priority": 1,
+   "status": "done",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "recut-pr:368",
+   "task": "Cut pull request #368 again from main so that its verified work can ship (RE-CUT ON MAIN: python3 ops/loopctl.py unshipped prints the method)",
+   "evidence": "controller/package/out of the cut of 2026-12-18T14:01Z: conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/di…",
+   "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of waiting unmerged; nothing new is researched or written",
+   "executor": "worker (research and preparation only)",
+   "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
+   "found_utc": "2026-12-18T18:09Z",
+   "result": "Re-cut #368 (home care or assisted living: live-in wage rules section) from main 25d2e8b2 as #400, branch claude/home-care-live-in-section-r2 (80c26b3). Only #368's own changes, word for word; SRC and host list union; sourcing sentence keeps main's bodies plus #368's DOL phrase; footnote-exception list re-pinned as the union (12 guides), named under Tests changed. Suites: build ok, test.js 837/837, check-guides.js 9590/0. Independent reader (agent in cse_014eaiSbvgwZexrjwWT5kFU3): all added text identical; one related card from main differs; Re-cut verified: identical. #368 superseded; search open_prs 368->400.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #400"
+   },
+   "done_utc": "2026-12-18T18:37Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -35196,7 +35203,7 @@
   "picked": "ACQ-1309 done (PR #394), ACQ-1332 done (reader reopened 93a678a for scope; corrected in 2746899), ACQ-1333 done (corrections verified)",
   "why": "Worked: PR #394 gives the top click page (Benefit Access) the $10 plate fee from the statute, reader-verified; Mon 21 Dec send list ordered; +1 stock email; stopped: no-worthwhile-work; resume: 19:03Z search-console sweep or a new read/reply"
  },
- "last_verified_action": "ACQ-1338 done 2026-12-18T18:37Z: Re-cut #366 (belongings guide: Winnetka medication drop-box and sharps service) from main 25d2e8b2 as #399, branch claude/winnetka-medicine-dropbox-r2 (4557fc1…",
+ "last_verified_action": "ACQ-1339 done 2026-12-18T18:37Z: Re-cut #368 (home care or assisted living: live-in wage rules section) from main 25d2e8b2 as #400, branch claude/home-care-live-in-section-r2 (80c26b3). Only #…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36264,12 +36271,13 @@
     "pr:PR #396",
     "pr:PR #397",
     "pr:PR #398",
-    "pr:PR #399"
+    "pr:PR #399",
+    "pr:PR #400"
    ],
    "time_s": {
-    "tasks": 671
+    "tasks": 676
    },
-   "mark_utc": "2026-12-18T18:37:11Z"
+   "mark_utc": "2026-12-18T18:37:16Z"
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -44669,10 +44677,6 @@
      "why": "collides with #387 in changed lines of build-guides.py and check-guides.js (town pages' shared sources sentence, link order, host list); clean with main alone; next package"
     },
     {
-     "n": 368,
-     "why": "conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/discharge_questions_sheet.mjs; its branch needs a refresh on main first"
-    },
-    {
      "n": 369,
      "why": "conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/discharge_questions_sheet.mjs; its branch needs a refresh on main first"
     },
@@ -44714,7 +44718,8 @@
     358,
     359,
     360,
-    366
+    366,
+    368
    ],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": [],
@@ -44981,7 +44986,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     368,
+     400,
      372,
      374,
      378,
