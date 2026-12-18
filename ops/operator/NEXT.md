@@ -69,6 +69,8 @@ TEXTS CORRECTED 17 Dec 19:3xZ on the supervising session's note (2) and (1) of t
 
 ADDED FOR TUE 22 DEC (worker cse_014eaiSdxMhdcUM9BHF9rQZR, 18 Dec, stock class hospice grief support; first contacts with the credibility line): em-1222h01 (JourneyCare grief support) and em-1222h02 (Residential Hospice bereavement services), each pointing to /guides/parent-living-alone-lonely-illinois/ for the widowed parent now at home. Texts in ops/proposals/hospice-grief-teams-2026-12-18.md; Gmail in:sent to each domain first (em-1222h02: residentialhospice.com and residentialhealthcaregroup.com); send only while the page answers 200 and the office's page still names the guide.
 
+ADDED FOR TUE 22 DEC, also (same worker, lab): em-1222h03 (Northwestern Hearing Aid Laboratory: one link for its Hearing Loss Support page, our hearing-aid cost page; northwestern.edu domain count applies). Text in ops/proposals/hearing-aid-lab-2026-12-18.md.
+
 ADDED FOR WED 23 DEC, FIRST (worker cse_014eaiSe2s5bHRjWBTYRown9, 18 Dec, verify-our-line on the rides guide live since 15:31Z today in package #392): em-1223v01 (HFS Non-Emergency Transportation mailbox, illinois.gov: the day's only send to that domain unless others are added) and em-1223v02 (Pace Passenger Services: which reservation line an Evanston rider calls). Texts in ops/proposals/verify-rides-guide-2026-12-18.md; send only while /guides/senior-transportation-evanston/ answers 200; Gmail in:sent to each address first.
 
 (Thursday 17 Dec list and earlier notes follow.)
