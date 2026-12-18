@@ -10,7 +10,7 @@ Review pull request (ESCG worker, task ACQ-1311). Not merged by the worker.
 - node check-guides.js: 9436 passed, 0 failed (9436 checks)
 - sh check-citations.sh: 6 dead citation(s) (all pre-existing URLs on other pages: truleeevanston.com x2, nssc.org, medicaid.gov cib11242026.pdf, legalaidchicago.org x2, which is intermittent and returned 200 on main's run; every URL this guide cites is 200)
 - python check-mobile-nav.py: SKIPPED (the `websockets` package is not installed here)
-- quotecheck: 35/35 found, 0 NEAR MATCH, 0 NOT FOUND; 2 short terms found; 8 cited pages, 0 unreadable
+- quotecheck (22c4e3e): 49/49 found, 0 NEAR MATCH, 0 NOT FOUND; 3 short terms found; 8 cited pages, 0 unreadable
 
 Tests changed: none.
 
