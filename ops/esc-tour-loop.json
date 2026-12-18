@@ -34604,10 +34604,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-18T03:42Z",
+  "utc": "2026-12-18T08:58Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Night watch: monitoring only; site ok, 0 tour requests, 1 new org reply recorded by hash; stopped: no-worthwhile-work (window closes 04:00Z); resume: window opens 12:00Z"
+  "picked": "none (monitor pass only)",
+  "why": "Night watch: monitoring only; site OK, 0 tour requests, 13 open PRs dirty vs main noted for the package cut; stopped: no-worthwhile-work (window closed); resume: window opens 12:00Z"
  },
  "last_verified_action": "ACQ-1321 done 2026-12-18T01:56Z: Independent reader (agent with a fresh context, this session) checked the one sentence 2bf2a77 changed: now scoped to Original Medicare, matching medicare.gov …",
  "last_stop": {
@@ -35665,19 +35665,97 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSd6jibZmW2yv5qMfni",
-   "utc": "2026-12-18T08:58Z",
-   "since_utc": "2026-12-18T08:56Z",
-   "stock_ready_start": 146,
-   "time_s": {
-    "monitor": 126
-   },
-   "mark_utc": "2026-12-18T08:58:06Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSd6jibZmW2yv5qMfni",
+    "start_utc": "2026-12-18T08:56Z",
+    "end_utc": "2026-12-18T08:58Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "monitor": 2,
+     "close": 0
+    },
+    "helper": {
+     "calls": 5,
+     "chars": 10241,
+     "status_calls": 0,
+     "status_chars": 0,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "4",
+     "annexes": [
+      "monitor"
+     ],
+     "annex_chars": 9811
+    },
+    "outcome": "Night watch: monitoring only; site OK, 0 tour requests, 13 open PRs dirty vs main noted for the package cut; stopped: no-worthwhile-work (window closed); resume: window opens 12:00Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none (monitor pass only)",
+    "next": "no",
+    "wake_minutes": 182,
+    "next_due_utc": "2026-12-18T12:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 6.6,
+    "budget_used_hours_7d": 23.5,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Window closed until 12:00Z: only the monitoring pass is eligible (addendum NO CLOCK OF OUR OWN, night watch). Monitor done: site, Netlify totals, Gmail, PR states. Ready tasks 0; ACQ-1303/1307/1308/1310/1311 due 12:00Z; package cut 14:00Z; ACQ-848 and ACQ-1009 waiting on owner. Control-row note: the Airtable row shows a field saying procedure length 31559 vs verified core 28860, to tell the supervising session.",
+    "resume_when": "operating window opens 2026-12-18T12:00Z (ACQ-1303, 1307, 1308, 1310, 1311 due)",
+    "sweep_due_left": [],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": "the usage reserve is in its last quarter (kept for monitoring, the daily package and ready tasks)"
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 146,
+     "ready_end": 146,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": false
+   },
    {
     "run": "cse_014eaiSdnaqE3EZX9wrMJJAp",
     "start_utc": "2026-12-18T03:41Z",
@@ -43828,127 +43906,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScGFgMi6z7Du7HAMVm",
-    "start_utc": "2026-12-14T21:16Z",
-    "end_utc": "2026-12-14T21:23Z",
-    "launch": "completion of cse_014eaiSbFmNTcdtumxVAVtsJ",
-    "time_by_kind": {
-     "tasks": 5,
-     "lab": 2,
-     "close": 0
-    },
-    "helper": {
-     "calls": 22,
-     "chars": 110218,
-     "status_calls": 2,
-     "status_chars": 63177,
-     "refused": 2
-    },
-    "refused_by": {
-     "project-discover: An empty sprint is the record of": 1,
-     "close: THE LAB IS OPEN a lens is": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "outreach"
-     ],
-     "annex_chars": 20256
-    },
-    "outcome": "Worked: calendar sprint built banked post P-TAX-EXEMPT; duplicate ACQ-1071 dropped; stopped: context-full; resume: next session takes lens assets",
-    "done": 0,
-    "changed": 3,
-    "tasks": "ACQ-1071 dropped (duplicate of ACQ-943)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T23:36Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 8.2,
-    "budget_used_hours_7d": 26.4,
-    "productive_min": 6,
-    "deliverables": [
-     "none:ACQ-943",
-     "lab:calendar built packet:ops/proposals/P-TAX-EXEMPT-2026-12-14.md"
-    ],
-    "stop_reason": "context-full",
-    "considered": "Context: no meter shown. Filled by: procedure core (~25k chars), first status with addenda (~17k), annexes keep, outreach and build (~22k), two sub-agent reports, repo and live-page reads for duplicate checks (calendar moments, closure watch, PJ05, growth.json posts, disclosure policy). Keep: 5 event waits all on supervisor decisions, none answered; no ready task, open item or scout due; plan cooling to 01:57Z; package cut done; stock resting to 23:36Z. Lab: calendar sprint built P-TAX-EXEMPT; lens assets offered next, left to a fresh session (its printable/reader build would not fit this context).",
-    "resume_when": "now: lens assets is due in a fresh session; stock rest ends 23:36Z; ACQ-998 at 00:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 43,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "calendar",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "assets"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 242,
-     "ready_end": 242,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "packet:ops/proposals/P-TAX-EXEMPT-2026-12-14.md"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens assets",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-18T03:42Z",
-   "eligible_now": 4,
+   "written_utc": "2026-12-18T08:58Z",
+   "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-18T05:57Z",
-     "what": "sweep angle seasonal"
-    },
-    {
-     "utc": "2026-12-18T06:01Z",
-     "what": "sweep angle page-ladder"
-    },
-    {
-     "utc": "2026-12-18T08:42Z",
-     "what": "night watch: monitoring pass"
-    },
     {
      "utc": "2026-12-18T12:00Z",
      "what": "ACQ-1303"
@@ -43960,6 +43923,18 @@
     {
      "utc": "2026-12-18T12:00Z",
      "what": "ACQ-1308"
+    },
+    {
+     "utc": "2026-12-18T12:00Z",
+     "what": "ACQ-1310"
+    },
+    {
+     "utc": "2026-12-18T12:00Z",
+     "what": "ACQ-1311"
+    },
+    {
+     "utc": "2026-12-18T12:00Z",
+     "what": "operating window opens"
     }
    ]
   },
@@ -44062,7 +44037,7 @@
    "merged_utc": "2026-12-17T15:30Z",
    "supervisor_note": "2026-12-17T15:30Z supervising session: #383 was merged as #385 without #384 (a list naming establishments in five neighbouring towns: the owner's yes is needed, as its own text says) and without #378 (what the State's record says about the four named Evanston establishments, in the title, the first lines and each row: the owner decides). #385 = #383's branch at ff8eefbf plus one ordinary revert of the merge of #378 (d1a41016); main bded404f, tree 6199c8ee = the tree my suites and browser gate ran on. #383 is closed. Both held pull requests stay open and are in excluded until the owner answers line D; do not open their changes as other pull requests."
   },
-  "next_discovery": "Window opens 12:00Z: ACQ-1303 and ACQ-1307 due, operator stock short 7 for 22 Dec, lab lens calendar, package cut 14:00Z. Waiting on Joseph/supervisor: ACQ-848 (PJ03 yield), ACQ-1009 (tour-form source tag).",
+  "next_discovery": "Window opens 12:00Z: build tasks ACQ-1303, 1307, 1308, 1310, 1311 due, demand ACQ-1207/1236/1257 at 13:30-14:00Z, package cut 14:00-15:00Z (13 open PRs dirty vs main to sort). Waiting on Joseph: ACQ-848 (supervising session), ACQ-1009 (tour-form view tag decision).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
