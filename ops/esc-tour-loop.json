@@ -698,27 +698,6 @@
    "note_1217": "DEMAND.md ## Open already holds three topics (read 17 Dec 2026 00:05Z); the lane allows at most three open. Add when the drafts routine takes one (next run 17 Dec 12:00Z) and Open has room."
   },
   {
-   "id": "ACQ-1237",
-   "task": "Demand topic (DEMAND.md entry on drafts): 'My parent rents in Evanston and must move to assisted living or a nursing home mid-lease: what Illinois and Evanston rules allow.' Record the question, the evidence and the source constraints: no statutory early-termination right for a care move was found; Illinois Legal Aid Online says the tenant owes rent for the whole term if they move early unless both sides agree; landlord's duty to mitigate is in 735 ILCS 5/9-213.1 (ilga host, so any guide goes as a review PR against main); Evanston RLTO (amended, in force 1 Jan 2025) must be read for termination or death-of-tenant provisions before any sentence is written.",
-   "workstream": "demand",
-   "lane": "demand",
-   "source": "plan",
-   "key": "demand:parent-renter-lease-moving-into-care",
-   "evidence": "17 Dec 2026: Illinois Legal Aid Online 'Ending a lease' (illinoislegalaid.org/legal-information/ending-lease) read: 'Getting out of a lease can be difficult unless both parties agree' and 'the tenant must pay rent for the entire lease term even if they move out early'; nothing on care-facility moves. Top five web results for 'break lease move to assisted living Illinois': turbotenant, getjerry, doorloop, caretaker, womenslaw; none local or official. No existing guide on main or drafts covers a renting parent's lease (checked the 117 guide slugs).",
-   "expected_tour_acquisition_value": "Answers a decision-stage blocker (double rent during the move) for Evanston's many older renters, a page families reach while timing an assisted living move; feeds Q1-2 decision-stage questions",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "priority": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "One DEMAND.md entry on drafts under the build annex rules with the question, evidence with dates, sources to read and the ilga/review-PR constraint; or a recorded verdict why not.",
-   "score": 9.0,
-   "status": "waiting_on_data",
-   "found_utc": "2026-12-17T00:07Z",
-   "not_before_utc": "2026-12-19T13:30Z",
-   "note": "17 Dec 2026: topic qualifies under DEMAND.md evidence (questions families asked in public on a family-caregiver forum and a legal Q&A site, read 17 Dec 2026) but DEMAND.md ## Open lists three topics, so the annex allows none; ilga.gov 735 ILCS 5/9-213.1 and the Evanston RLTO were unreadable then. 18 Dec 2026 recheck (cse_014eaiScAxgJM2DEpqHjaG4Q, postponement 2): Open still holds three; the two worker-added topics open >30h (transportation, stroke) were taken up as ACQ-1310/ACQ-1311 but held by the three-new-guides-a-day limit (17 Dec Chicago already had three), so no slot frees before the next Chicago day. Recheck after those builds land and the 6 AM routine has run."
-  },
-  {
    "id": "ACQ-1257",
    "task": "DEMAND topic (DEMAND.md entry on drafts, when ## Open has room): 'A free senior placement advisor offered to help us find assisted living near Evanston: who pays them, what do they do, how is that different from a paid geriatric care manager, and what should we ask before relying on one?' Record the question, the evidence and the source constraints: Illinois rules on referral agencies must be checked at an official source before any claim (P.A. 104-0666 concerns home services referral agencies; check whether anything applies to housing placement), no firm is named, no community is ranked or recommended; the disclosure rule applies because the guide itself leads to tour requests.",
    "workstream": "demand",
@@ -863,6 +842,24 @@
    "found_utc": "2026-12-18T00:59Z",
    "not_before_utc": "2026-12-18T12:00Z",
    "note": "18 Dec 2026 (cse_014eaiScAxgJM2DEpqHjaG4Q): guide built and pushed to claude/guide-stroke-assisted-living-illinois, first commit 9c62948 from main bded404, final 22c4e3e after two correction rounds; packet Corrections verified (ACQ-1312 to ACQ-1316) (title 'After a Stroke: Home, Illinois Assisted Living or a Nursing Home?'). Checks: test.js 837/837; check-guides.js 9436 passed, 0 failed; check-citations.sh 6 dead, all pre-existing on main and not cited by this guide (the sixth, legalaidchicago, flaked and gave 200 to a direct curl); check-mobile-nav SKIPPED (websockets missing); quotecheck 49/49 FOUND at 22c4e3e, 8 pages, 0 unreadable. PR NOT opened: the owner's three-new-guides-a-day limit was reached on 17 Dec Chicago. Next: after 12:00Z, count the day's new guides, then open the PR with the body in ops/improve/stroke-pr-body-2026-12-18.md (already carries the reader results; update the quotecheck line to 49/49), and move the DEMAND.md stroke line to Done on drafts."
+  },
+  {
+   "id": "ACQ-1317",
+   "task": "Review senior-transportation-evanston under the review rules (branch claude/guide-senior-transportation-evanston, commit 4ef361c)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:senior-transportation-evanston",
+   "priority": 1,
+   "evidence": "build commit 4ef361c2282240a4e2ee1945e74f791d9238d07e on claude/guide-senior-transportation-evanston (ACQ-1310, 18 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/senior-transportation-evanston.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-18T01:41Z"
   }
  ],
  "completed": [
@@ -34468,6 +34465,34 @@
    },
    "done_utc": "2026-12-18T01:31Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1237",
+   "task": "Demand topic (DEMAND.md entry on drafts): 'My parent rents in Evanston and must move to assisted living or a nursing home mid-lease: what Illinois and Evanston rules allow.' Record the question, the evidence and the source constraints: no statutory early-termination right for a care move was found; Illinois Legal Aid Online says the tenant owes rent for the whole term if they move early unless both sides agree; landlord's duty to mitigate is in 735 ILCS 5/9-213.1 (ilga host, so any guide goes as a review PR against main); Evanston RLTO (amended, in force 1 Jan 2025) must be read for termination or death-of-tenant provisions before any sentence is written.",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:parent-renter-lease-moving-into-care",
+   "evidence": "17 Dec 2026: Illinois Legal Aid Online 'Ending a lease' (illinoislegalaid.org/legal-information/ending-lease) read: 'Getting out of a lease can be difficult unless both parties agree' and 'the tenant must pay rent for the entire lease term even if they move out early'; nothing on care-facility moves. Top five web results for 'break lease move to assisted living Illinois': turbotenant, getjerry, doorloop, caretaker, womenslaw; none local or official. No existing guide on main or drafts covers a renting parent's lease (checked the 117 guide slugs).",
+   "expected_tour_acquisition_value": "Answers a decision-stage blocker (double rent during the move) for Evanston's many older renters, a page families reach while timing an assisted living move; feeds Q1-2 decision-stage questions",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "priority": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "One DEMAND.md entry on drafts under the build annex rules with the question, evidence with dates, sources to read and the ilga/review-PR constraint; or a recorded verdict why not.",
+   "score": 9.0,
+   "status": "done",
+   "found_utc": "2026-12-17T00:07Z",
+   "not_before_utc": "2026-12-19T13:30Z",
+   "note": "17 Dec 2026: topic qualifies under DEMAND.md evidence (questions families asked in public on a family-caregiver forum and a legal Q&A site, read 17 Dec 2026) but DEMAND.md ## Open lists three topics, so the annex allows none; ilga.gov 735 ILCS 5/9-213.1 and the Evanston RLTO were unreadable then. 18 Dec 2026 recheck (cse_014eaiScAxgJM2DEpqHjaG4Q, postponement 2): Open still holds three; the two worker-added topics open >30h (transportation, stroke) were taken up as ACQ-1310/ACQ-1311 but held by the three-new-guides-a-day limit (17 Dec Chicago already had three), so no slot frees before the next Chicago day. Recheck after those builds land and the 6 AM routine has run.",
+   "result": "DEMAND.md entry added on drafts (ae34396, 18 Dec 2026) under ## Open: a renting parent's lease when moving into assisted living or a nursing home, with the evidence (public questions on a family-caregiver forum and a legal Q&A site, and search results with no local or official page, read 17 Dec 2026), the source read (Illinois Legal Aid Online 'Ending a lease'), the sources still to read (735 ILCS 5/9-213.1; Evanston RLTO as in force 1 Jan 2025) and the constraint that the page goes as a review PR against main. Room came from moving the transportation and stroke topics to Done (drafts 13dd1e8).",
+   "deliverable": {
+    "type": "demand_topic",
+    "ref": "drafts ae34396"
+   },
+   "done_utc": "2026-12-18T01:42Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -34478,7 +34503,7 @@
   "picked": "ACQ-1309 waiting_on_data",
   "why": "Worked: lab look queued ACQ-1309 (BAP plate fee, waiting on current source); congregation stock class empty; stopped: no-worthwhile-work; resume: due items 01:00Z"
  },
- "last_verified_action": "ACQ-1316 done 2026-12-18T01:31Z: Independent reader (agent with a fresh context, this session) checked the four sentences 22c4e3e changed: 49/49 quotations FOUND, 8 pages readable, no links ch…",
+ "last_verified_action": "ACQ-1237 done 2026-12-18T01:42Z: DEMAND.md entry added on drafts (ae34396, 18 Dec 2026) under ## Open: a renting parent's lease when moving into assisted living or a nursing home, with the evi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35535,28 +35560,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScAxgJM2DEpqHjaG4Q",
-   "utc": "2026-12-18T01:32Z",
+   "utc": "2026-12-18T01:42Z",
    "since_utc": "2026-12-18T00:56Z",
    "stock_ready_start": 146,
    "productive_min": 16,
    "time_s": {
     "planning": 258,
-    "tasks": 1863,
+    "tasks": 2484,
     "lab": 19
    },
-   "mark_utc": "2026-12-18T01:31:40Z",
+   "mark_utc": "2026-12-18T01:42:01Z",
    "deliverables": [
     "review_packet:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md",
     "lab:seekers built task:ACQ-1311, task:ACQ-1310",
     "correction:ea44cc591be32bd958cf2c759a6f5d5e15ed862c",
     "verification:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md",
     "correction:22c4e3e5e566a92a2201b1e2b16544a39ea241f1",
-    "verification:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md"
-   ],
-   "current": {
-    "what": "ACQ-1310",
-    "since_utc": "2026-12-18T01:31Z"
-   }
+    "verification:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md",
+    "demand_topic:drafts ae34396"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
