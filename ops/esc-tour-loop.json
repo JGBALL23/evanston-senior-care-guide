@@ -844,22 +844,22 @@
    "note": "18 Dec 2026 (cse_014eaiScAxgJM2DEpqHjaG4Q): guide built and pushed to claude/guide-stroke-assisted-living-illinois, first commit 9c62948 from main bded404, final 22c4e3e after two correction rounds; packet Corrections verified (ACQ-1312 to ACQ-1316) (title 'After a Stroke: Home, Illinois Assisted Living or a Nursing Home?'). Checks: test.js 837/837; check-guides.js 9436 passed, 0 failed; check-citations.sh 6 dead, all pre-existing on main and not cited by this guide (the sixth, legalaidchicago, flaked and gave 200 to a direct curl); check-mobile-nav SKIPPED (websockets missing); quotecheck 49/49 FOUND at 22c4e3e, 8 pages, 0 unreadable. PR NOT opened: the owner's three-new-guides-a-day limit was reached on 17 Dec Chicago. Next: after 12:00Z, count the day's new guides, then open the PR with the body in ops/improve/stroke-pr-body-2026-12-18.md (already carries the reader results; update the quotecheck line to 49/49), and move the DEMAND.md stroke line to Done on drafts."
   },
   {
-   "id": "ACQ-1319",
-   "task": "Verify the corrections to senior-transportation-evanston (commit 809d2d8 on claude/guide-senior-transportation-evanston)",
+   "id": "ACQ-1320",
+   "task": "Correct senior-transportation-evanston on branch claude/guide-senior-transportation-evanston: apply the 1 reopened correction of the Reader check 2026-12-18 in ops/reviews/senior-transportation-evanston.md",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:senior-transportation-evanston:809d2d8",
+   "key": "correct:senior-transportation-evanston:809d2d8",
    "priority": 1,
-   "evidence": "correction commit 809d2d8 (ACQ-1318, 18 Dec 2026)",
-   "expected_tour_acquisition_value": "quality gate before publication",
+   "evidence": "packet ops/reviews/senior-transportation-evanston.md (ACQ-1317, 18 Dec 2026), Reader check of 809d2d8 reopened 1",
+   "expected_tour_acquisition_value": "clears the page for the package",
    "impact": 3,
    "confidence": 4,
    "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
+   "done_when": "one commit on the branch applying every correction and addition, checks and quotecheck pass; verify task queued",
    "status": "ready",
-   "found_utc": "2026-12-18T01:49Z"
+   "found_utc": "2026-12-18T01:51Z"
   }
  ],
  "completed": [
@@ -34542,6 +34542,31 @@
    },
    "done_utc": "2026-12-18T01:49Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1319",
+   "task": "Verify the corrections to senior-transportation-evanston (commit 809d2d8 on claude/guide-senior-transportation-evanston)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:senior-transportation-evanston:809d2d8",
+   "priority": 1,
+   "evidence": "correction commit 809d2d8 (ACQ-1318, 18 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-18T01:49Z",
+   "result": "Independent reader (agent with a fresh context, this session) checked the sentences 809d2d8 changed: 36/36 quotations FOUND, 8 pages readable, links good. C1-C6 and all additions verified same scope. Reopened 1: the scheduled-ambulance prior-authorization paragraph does not say it applies to Original Medicare; it must begin 'For a parent in Original Medicare who gets scheduled, non-emergency ambulance transportation ...'.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/senior-transportation-evanston.md"
+   },
+   "done_utc": "2026-12-18T01:51Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -34552,7 +34577,7 @@
   "picked": "ACQ-1309 waiting_on_data",
   "why": "Worked: lab look queued ACQ-1309 (BAP plate fee, waiting on current source); congregation stock class empty; stopped: no-worthwhile-work; resume: due items 01:00Z"
  },
- "last_verified_action": "ACQ-1318 done 2026-12-18T01:49Z: Commit 809d2d8 on claude/guide-senior-transportation-evanston applies C1-C6 (ambulance destination condition; Original Medicare scoping plus a Medicare Advanta…",
+ "last_verified_action": "ACQ-1319 done 2026-12-18T01:51Z: Independent reader (agent with a fresh context, this session) checked the sentences 809d2d8 changed: 36/36 quotations FOUND, 8 pages readable, links good. C1-C…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35609,16 +35634,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScAxgJM2DEpqHjaG4Q",
-   "utc": "2026-12-18T01:49Z",
+   "utc": "2026-12-18T01:51Z",
    "since_utc": "2026-12-18T00:56Z",
    "stock_ready_start": 146,
-   "productive_min": 20,
+   "productive_min": 23,
    "time_s": {
     "planning": 258,
-    "tasks": 2928,
+    "tasks": 3069,
     "lab": 19
    },
-   "mark_utc": "2026-12-18T01:49:25Z",
+   "mark_utc": "2026-12-18T01:51:46Z",
    "deliverables": [
     "review_packet:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md",
     "lab:seekers built task:ACQ-1311, task:ACQ-1310",
@@ -35628,11 +35653,12 @@
     "verification:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md",
     "demand_topic:drafts ae34396",
     "review_packet:ops/reviews/senior-transportation-evanston.md",
-    "correction:809d2d867ea5d5a21a6f753a7c33f0d3466fc223"
+    "correction:809d2d867ea5d5a21a6f753a7c33f0d3466fc223",
+    "verification:ops/reviews/senior-transportation-evanston.md"
    ],
    "current": {
-    "what": "ACQ-1319",
-    "since_utc": "2026-12-18T01:49Z"
+    "what": "ACQ-1320",
+    "since_utc": "2026-12-18T01:51Z"
    }
   },
   "monitor": {
