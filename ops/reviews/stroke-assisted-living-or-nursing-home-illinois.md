@@ -115,3 +115,5 @@ Recommended additions (not defects; apply as Improve, verify in a later session)
 Quotations checked: 46. Claims scope-checked: 11. Scope defects: 2. Corrections required: 2.
 Reopened: the Short answer's 75(g) exception leaves out the condition "does not require assistance with complex medical problems", and the body's ACO sentence says "unless" where Medicare.gov says the patient "may not need" the 3-day stay and should ask; corrected wording above.
 Reader: agent in cse_014eaiScAxgJM2DEpqHjaG4Q
+
+Corrections applied: claude/guide-stroke-assisted-living-illinois 22c4e3e, 2026-12-18, cse_014eaiScAxgJM2DEpqHjaG4Q (reopened 75(g) and ACO sentences; additions B1, B2; quotecheck 49/49 FOUND)

@@ -865,22 +865,22 @@
    "note": "18 Dec 2026 (cse_014eaiScAxgJM2DEpqHjaG4Q): guide built and pushed to claude/guide-stroke-assisted-living-illinois, commit 9c62948 from main bded404 (title 'After a Stroke: Home, Illinois Assisted Living or a Nursing Home?'). Checks: test.js 837/837; check-guides.js 9436 passed, 0 failed; check-citations.sh 6 dead, all pre-existing on main and not cited by this guide (the sixth, legalaidchicago, flaked and gave 200 to a direct curl); check-mobile-nav SKIPPED (websockets missing); quotecheck 35/35 FOUND, 8 pages, 0 unreadable. PR NOT opened: the owner's three-new-guides-a-day limit was reached on 17 Dec Chicago. Next: after 12:00Z, count the day's new guides, then open the PR with the body in ops/improve/stroke-pr-body-2026-12-18.md (add the reader result from ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md, ACQ-1312), and move the DEMAND.md stroke line to Done on drafts."
   },
   {
-   "id": "ACQ-1315",
-   "task": "Correct stroke-assisted-living-or-nursing-home-illinois on branch claude/guide-stroke-assisted-living-illinois: apply the 2 reopened corrections and recommended additions B1, B2 of the Reader check 2026-12-18 in ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md in one commit",
+   "id": "ACQ-1316",
+   "task": "Verify the corrections to stroke-assisted-living-or-nursing-home-illinois (commit 22c4e3e on claude/guide-stroke-assisted-living-illinois)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "correct:stroke-assisted-living-or-nursing-home-illinois:ea44cc5",
+   "key": "verify:stroke-assisted-living-or-nursing-home-illinois:22c4e3e",
    "priority": 1,
-   "evidence": "packet ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md (ACQ-1312, 18 Dec 2026), Reader check of ea44cc5 reopened 2",
-   "expected_tour_acquisition_value": "clears the page for the package",
+   "evidence": "correction commit 22c4e3e (ACQ-1315, 18 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "impact": 3,
    "confidence": 4,
    "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "one commit on the branch applying every correction and addition, checks and quotecheck pass; verify task queued",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-18T01:25Z"
+   "found_utc": "2026-12-18T01:29Z"
   }
  ],
  "completed": [
@@ -34436,6 +34436,31 @@
    },
    "done_utc": "2026-12-18T01:25Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1315",
+   "task": "Correct stroke-assisted-living-or-nursing-home-illinois on branch claude/guide-stroke-assisted-living-illinois: apply the 2 reopened corrections and recommended additions B1, B2 of the Reader check 2026-12-18 in ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:stroke-assisted-living-or-nursing-home-illinois:ea44cc5",
+   "priority": 1,
+   "evidence": "packet ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md (ACQ-1312, 18 Dec 2026), Reader check of ea44cc5 reopened 2",
+   "expected_tour_acquisition_value": "clears the page for the package",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on the branch applying every correction and addition, checks and quotecheck pass; verify task queued",
+   "status": "done",
+   "found_utc": "2026-12-18T01:25Z",
+   "result": "Commit 22c4e3e on claude/guide-stroke-assisted-living-illinois: Short answer's 75(g) exception now names all its conditions including no help with complex medical problems; ACO waiver now 'may not need' plus Medicare.gov's 'Always ask your doctor or hospital staff if Medicare will cover your SNF stay.'; B1 DME 20% after the Part B deductible; B2 75(i) second sentence. test.js 837/837, check-guides.js 9436/0, citations: 6 dead all on main and not cited here (one legalaidchicago flake), mobile-nav skipped; quotecheck 49/49 FOUND.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "22c4e3e5e566a92a2201b1e2b16544a39ea241f1"
+   },
+   "done_utc": "2026-12-18T01:29Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -34446,7 +34471,7 @@
   "picked": "ACQ-1309 waiting_on_data",
   "why": "Worked: lab look queued ACQ-1309 (BAP plate fee, waiting on current source); congregation stock class empty; stopped: no-worthwhile-work; resume: due items 01:00Z"
  },
- "last_verified_action": "ACQ-1314 done 2026-12-18T01:25Z: Independent reader (agent with a fresh context, this session) checked the 11 sentences ea44cc5 changed: 46/46 quotations FOUND, 8 pages readable, 210 ILCS 9/75…",
+ "last_verified_action": "ACQ-1315 done 2026-12-18T01:29Z: Commit 22c4e3e on claude/guide-stroke-assisted-living-illinois: Short answer's 75(g) exception now names all its conditions including no help with complex medi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35503,25 +35528,26 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScAxgJM2DEpqHjaG4Q",
-   "utc": "2026-12-18T01:25Z",
+   "utc": "2026-12-18T01:29Z",
    "since_utc": "2026-12-18T00:56Z",
    "stock_ready_start": 146,
-   "productive_min": 9,
+   "productive_min": 14,
    "time_s": {
     "planning": 258,
-    "tasks": 1510,
+    "tasks": 1744,
     "lab": 19
    },
-   "mark_utc": "2026-12-18T01:25:47Z",
+   "mark_utc": "2026-12-18T01:29:41Z",
    "deliverables": [
     "review_packet:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md",
     "lab:seekers built task:ACQ-1311, task:ACQ-1310",
     "correction:ea44cc591be32bd958cf2c759a6f5d5e15ed862c",
-    "verification:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md"
+    "verification:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md",
+    "correction:22c4e3e5e566a92a2201b1e2b16544a39ea241f1"
    ],
    "current": {
-    "what": "ACQ-1315",
-    "since_utc": "2026-12-18T01:25Z"
+    "what": "ACQ-1316",
+    "since_utc": "2026-12-18T01:29Z"
    }
   },
   "monitor": {
