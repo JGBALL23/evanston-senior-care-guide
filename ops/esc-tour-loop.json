@@ -36026,20 +36026,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeqE7pMjfHVbBuw4Sc",
-   "utc": "2026-12-18T17:55Z",
+   "utc": "2026-12-18T17:57Z",
    "since_utc": "2026-12-18T17:26Z",
    "stock_ready_start": 104,
    "time_s": {
     "planning": 1066,
-    "tasks": 665
+    "tasks": 665,
+    "lab": 20,
+    "stock": 107
    },
-   "mark_utc": "2026-12-18T17:54:51Z",
-   "productive_min": 8,
+   "mark_utc": "2026-12-18T17:56:58Z",
+   "productive_min": 10,
    "deliverables": [
     "verification:ops/reviews/live/illinois-benefit-access-program.md (Reader check 2026-12-18, 93a678a)",
     "verification:ops/reviews/live/illinois-benefit-access-program.md (Reader check 2026-12-18, 2746899)",
-    "publish_pr:PR #394"
-   ]
+    "publish_pr:PR #394",
+    "lab:conversion built pr:394, task:ACQ-1309",
+    "stock:sensory-loss support +1 (ready 105 of 150)"
+   ],
+   "stock_ready_last": 105
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -65920,10 +65925,10 @@
      "marker": null
     },
     "conversion": {
-     "last_utc": "2026-12-17T13:51Z",
-     "run": "cse_014eaiSbEBdSLwMaLHKhbv9o",
+     "last_utc": "2026-12-18T17:55Z",
+     "run": "cse_014eaiSeqE7pMjfHVbBuw4Sc",
      "project": null,
-     "result": "Lens conversion, 17 Dec 2026. Source that could double: Evanston memory-care and dementia searches (Search Console read of 16 Dec: eight queries naming Evanston, 80 impressions, positions 60-90, 0 clicks). PR #378 points them at the licensed list (title and description; today's commit 729a1c4 adds the first-screen answer naming the three Alzheimer's Special Care Programs, reader-verified publish-ready). Sources opened today: the live licensed list (evanstonseniorcareguide.com/guides/licensed-assisted-living-evanston-idph-list/, 200), walked on an iPhone 13 profile with beacons blocked (no vis…",
+     "result": "Lab look, lens conversion widened to the search side of the ask, 18 Dec 2026 17:28-17:55Z (worker cse_014eaiSeqE7pMjfHVbBuw4Sc). Part 1 (17:28Z): the Facebook cost-calculator landing walked to the tour form on an iPhone 13 profile; nothing at fault; nearest communities (Three Crowns Park: home-vs-move calculator, 'Schedule a Visit' form; The Mather Evanston press page; Arbor Glenview cost article: home-vs-move framing, phone and 'Schedule a Tour') and directories read today; every fitting practice already live (ops/research/lab-conversion-calculator-2026-12-18.md). Part 2: which local decisio…",
      "marker": null
     },
     "competitors": {
@@ -65991,6 +65996,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-18T17:55Z",
+     "run": "cse_014eaiSeqE7pMjfHVbBuw4Sc",
+     "lens": "conversion",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:394",
+      "task:ACQ-1309"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lab look, lens conversion widened to the search side of the ask, 18 Dec 2026 17:28-17:55Z (worker cse_014eaiSeqE7pMjfHVbBuw4Sc). Part 1 (17:28Z): the Facebook cost-calculator landing walked to the tour form on an iPhone 13 profile; nothing at fault; nearest communities (Three Crowns Park: home-vs-move calculator, 'Schedule a Visit' form; The Mather Evanston press page; Arbor Glenview cost article: home-vs-move framing, phone and 'Schedule a Tour') and directories read today; every fitting practice already live (ops/research/lab-conversion-calculator-2026-12-18.md). Part 2: which local decision-stage search would bring visitors who could tour? This fire's Search Console rows (16 Nov-13 Dec) hold about 80 impressions for Evanston memory and dementia care queries (memory care evanston il 15 at 73.1, communities 11, facilities 10, facility 8, community 7, dementia care evanston il 11 at 90.2, alzheimer's care evanston il 10 at 85.6) and none clicks. The live licensed list page (read today: title 'Licensed Assisted Living in Evanston, IL: The State's List'; body lists each establishment's Alzheimer's Special Care Program from IDPH's record) is the page that answers them, but neither title nor description says memory care. Found already built: PR #378 (open, GitHub dirty against main) retitles it for exactly these queries, reader-verified (ACQ-1259 to ACQ-1297), and is on controller/package/excluded by the owner's 'package without' word: not reopened by the worker. Also read: twelve finished PRs (#344, #358-#360, #366, #368, #369, #372, #374, #377, #380, #382) are out of packages because their branches conflict with main since #385; refresh tasks ACQ-1208 to ACQ-1210 found the RELATED-map conflict is not the worker's to resolve. That cluster was already weighed by today's local-seo look and #378 is line D with the owner: nothing new asked. Part 3, built from what the lab knew: the local-seo look's one real candidate, ACQ-1309 (top click page, plate fee), waited only on a statute read that 403s on www.ilga.gov; ILGA's file repository (the route check-citations.sh uses) served 625 ILCS 5/3-806.3 today, so the task was worked at once: PR #394, reader-reopened for scope, corrected, reader-verified. Enough evidence to judge it: the plate-discount queries (~26 impressions at 16-43) in the first 28-day Search Console read after #394 is live."
+    },
     {
      "utc": "2026-12-18T17:00Z",
      "run": "cse_014eaiSdxMhdcUM9BHF9rQZR",
@@ -66726,19 +66745,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens seekers, 14 Dec 2026 (third and fourth seekers looks today took new angles, not the earlier ones). Two sub-agent passes outside today: (1) triggers for 14-24 Dec near Evanston (respiratory illness in Illinois, winter weather notices, December local media on older adults alone or discharge delays, Medicare changes from 1 Jan 2027): nothing dated December for Illinois; the 2027 Medicare amounts are already handled (ACQ-043, PR #236). (2) What families type when they need a place within days ('emergency respite care Evanston', 'short term assisted living stay north shore holidays', 'memory care immediate availability Evanston', 'where can mom go when caregiver is sick Illinois', 'assisted living waitlist Evanston'): directories and chain providers hold page one; the site is in none; the Illinois Respite Coalition's Emergency Respite Care Program (one-time funding when the caregiver is ill or hospitalized and no other funding exists) is on thin pages only, and our Evanston respite guide does not mention it (main grep). Candidates: (a) emergency-respite paragraph on the live Evanston respite guide (KEPT; gate passed; live-page caps used today, so from 15 Dec 13:15Z; source-host rule noted: dscc.uic.edu is not an allowed host); (b) a 72-hour placement guide (a fourth new guide today: left, the cap); (c) vacancy or waitlist information (would present particular communities: dropped); (d) a holiday short-stay post (P-DRIVE and hol-* fill the slots: left); (e) respiratory-season hook (no Illinois data: dropped). BUILT: task ACQ-1066. Number: impressions for emergency respite + Evanston queries after merge (baseline 0); respite page to 6-questions clicks. Stop rule: no impressions in 45 days means no further emergency pages."
-    },
-    {
-     "utc": "2026-12-14T19:02Z",
-     "run": "cse_014eaiScETXHwXFTJLfAHGLN",
-     "lens": "markets",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1063"
-     ],
-     "beyond_cadence": true,
-     "minutes": 1,
-     "result": "Lens markets, 14 Dec 2026 (beyond cadence; lens evidence not re-read). Two groups looked at outside today by sub-agent web passes. (A) Older parents with a long-standing serious mental illness: HFS SLP page and notice prn190220a, Part 380 (SMHRF), NAMI Chicago, Thresholds, Metro Family Services read; a build task failed the gate (1.33: small reach, weak path to a tour; the PASRR guide already covers screening); not rephrased. (B) Families whose parent keeps kosher, Sabbath, halal or another religious practice, in Skokie, West Rogers Park and Evanston: 77 Ill. Adm. Code 295.8000 (Cornell copy: 'The establishment shall work with residents to accommodate residents' preferences'; 'This Section in no way limits a resident's choice regarding his/her diet') and 295.6000 (free exercise of religion); page one for 'kosher assisted living Skokie' is the JUF Guide and directories, and the 'questions to ask' results are national articles citing no Illinois rule. About 25,000 Jewish residents in West Rogers Park, nearly all Orthodox (WBEZ 2023), Skokie 67,824 (2020 census). Candidates: (1) a guide with the Illinois rules and the tour questions (KEPT, gate passed); (2) a DEMAND topic (no accepted evidence type: left); (3) an operator email to CJE or JUF (they are providers or list providers; no line of ours yet: after the page exists); (4) a post (no page yet); (5) halal-only page (no local evidence found: folded into 1). BUILT: task ACQ-1063 (lane build, review PR against main from 16 Dec 12:00Z because of the guide cap). Number: impressions for kosher/halal assisted living queries in Search Console after it is live (baseline 0); tour-checklist opens from the page. Stop rule: no impressions 45 days after it is live means no further pages on this theme. Note: a permission check refused one direct statute fetch from ilga.gov this session; not retried."
     }
    ],
    "lenses": [
@@ -66878,7 +66884,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-18T17:00Z",
+    "last_utc": "2026-12-18T17:55Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -66902,14 +66908,6 @@
    "how": "OPERATOR STOCK (owner, 11 Dec 2026: \"maximum productive utilization, not artificial activity\"). The operator sends up to 50 prepared emails each weekday at 15:10 UTC and one post a day; nothing else reaches people, and on 11 Dec the stock covered one of the next five days. STATUS.stock shows the next three sending days (by_day) and fill_first, the nearest day that still has fewer than 50: a new item's not_before_utc is 14:30Z on fill_first, never a later day while a nearer one is short (an item goes out on or after its day; what a day cannot take rolls to the next). Work in batches of 10 to 15, one class per batch. (1) python3 ops/loopctl.py start stock:<class>. (2) Every sending day should carry at least ten verify-our-line emails while organisations with a line of ours remain or can be given one within the gates: it is the frame people answer (15 of 35); date such an email for the weekday after its line is live. PLACEMENTS ARE THE MEASURE (the worker's test of assumption 17, 14 Dec 2026: 262 emails in 28 days brought about one visitor per 50 to 100 sends, and the two live placements are the only outreach results still sending families). At least half of each day's first emails go to keepers of a public page or bulletin that families read (villages, townships, libraries, park-district 55-plus programs, senior centres, hospital and library family-resource pages), each asking for one line or offering the one thing that keeper needs. A class with no reply from a person in 14 or more sends has not paid as it was written (evidence: ops/state.json outreach.replies_by_version): before more of the same goes to it, change the message, the route or the page; that judgment is yours. Guides that rank on Google's first two pages and were never sent (ops/research/ranked-but-never-sent-2026-12-14.md) go to the people who meet those families as their classes reopen. Three sending days are enough: more is surplus nobody ships, and 50 a weekday is the operator's ceiling, not a number to fill. Choose the class by what gets answers and reaches families (ops/state.json outreach.replies_by_version; ops/GROWTH-LOOP.md, What has been learned): FIRST a question about one line of ours that names the organisation (verify-our-line; write the line or the page first, as a review pull request, where it does not exist yet), and the questions of live projects that need enough sends to be read (four emails prove nothing: PJ12, PJ14, PJ16, PJ18, PJ23); THEN organisations with an audience of families (newsletters, resource pages, congregations, employers' benefits desks, parent, alumni and neighbourhood groups); offers to agencies last (they have answered least). CLASSES BARELY WORKED SO FAR (12 Dec; orgs_contacted shows who is taken): congregations and their care ministries, parish nurses and bulletins, town by town; employers' benefits and human-resources desks (hospitals, universities, school districts, city and county staff); condominium and co-operative boards and their managers; neighbourhood and block associations and their newsletters; alumni and faculty-retiree associations; adult day services; geriatric care managers; hospital and rehabilitation social-work and case-management departments; physicians', audiology and therapy practices; independent pharmacies; financial planners and accountants with older clients; funeral homes' aftercare programmes; park districts' and libraries' older-adult programmes in towns not yet written to. (3) For each organisation: never written to before (ops/state.json outreach.orgs_contacted_sha256 and outreach.closed_for_good, and the items already in ops/growth.json: one organisation, one email), its own page read today, a text no other organisation could receive, one page of ours that fits, the tag, the default line, the credibility line only where ops/operator/disclosure-policy.md section 9 allows it, the P.S. opt-out last. WHO CAN BE WRITTEN TO (a missing role address does not put an organisation out): (a) a role or general address the organisation prints on its own page, on its own domain or a free-mail address that carries the organisation's name: send_to and send_to_page; (b) a named person's business mailbox that the organisation prints as its contact for the matter (owner, attorney, director, coordinator): the item carries send_to_page with the page and the words beside the address, and neither the address nor the person's name; the operator reads it at send time; (c) only a contact form: type form_message with form_url and fields_checked, out when it demands a telephone number or shows a CAPTCHA today; prefer (a) and (b). Out: a private person's own mailbox (free mail under a person's name), an address found only on another site, a guessed address. MX lookup of the domain for (a) and (b). (4) Enter each in ops/growth.json ready exactly like the items already there (status ready, type email_draft, for operator, tag, org, class, subject, page, not_before_utc, domain_sha256, credibility and credibility_rule, file, note), the text in ops/proposals; run ops/operator/disclosure_check.py and ops/operator/similarity_guard.py over the batch together with the texts already ready for the same day, and rewrite what they hold back. (5) Bring ops/operator/NEXT.md section 2 up to date, validate, then python3 ops/loopctl.py stock-batch <class> --result \"<how many, for which send day, which page they point to>\" (it counts what ops/growth.json shows), commit, and count the batch in CHANGED. Then the next batch, another class. Never pad: an organisation that does not fit is left out. THE AREA AND THE FIT (12 Dec, after the first night): an organisation is written to when its people live in Evanston, on the North Shore (Skokie, Lincolnwood, Wilmette to Highland Park, Glenview, Northbrook, Morton Grove, Niles, Park Ridge) or within about seven miles of Evanston on Chicago's North Side (Rogers Park, West Ridge, Edgewater, Andersonville, Uptown, North Park, Sauganash, Forest Glen, Lincoln Square, Ravenswood, Bowmanville); farther away only when its own page shows work with older adults or family caregivers. A neighbourhood, civic or hobby group fits only when its own page shows something for older neighbours (a seniors committee, a help-your-neighbour programme, a resources column) or a newsletter that carries community resources: a festival or a meeting date is not a fact to write from, and a question about care sent to people whose page shows no tie to it is the padding this stock excludes. THE ONE FOLLOW-UP is a class of its own until 22 Dec (ops/GROWTH-LOOP.md, idea 16): type followup_draft, counted here. THE POOL DECIDES: at one email per organisation the pool near Evanston is finite; when forty minutes of research give fewer than three items, that class is used up. Sites that refuse automated reading: list them once in ops/operator/walled-sites.md (name, town, class, address of the page); the operator may read them in the owner's browser when a sending day is not covered. A class that fails today (a wall, a dead site, a pool used up) is no reason to stop: take the next class. When three classes in a row gave nothing, go on with the projects and the lab and say so at the close; nothing rests the stock (17 Dec 2026). Posts: keep seven days ready in NEXT.md section 1 the same way. REMEMBERED (helper v4.11): before you read organisations run python3 ops/loopctl.py pool-check <domains>: it says which are written to, in the stock, on hold or screened before, and gives the hash of the new ones; read only the new ones, and record every one you reject with pool-add --class CLASS --verdict '<no route | no fit | out of area | walled | wrong domain>' <domains>. A class that gave nothing is recorded with stock-batch CLASS --empty --result '<what was read, why nothing>': STATUS.stock.used_up lists such classes with the day they gave nothing: screen one again when you have a reason it would give something now (a new list, a new route, a new page that fits). THE PAYMENT TOOL (supervising session task ACQ-1006, 13 Dec 2026; project PJ32): in NEW first-contact emails from 14 Dec 2026 to organisations whose own families ask about cost (SHIP sites, township and city senior services, hospital and rehab discharge planners, libraries, faith communities' care ministries, home care agencies), and only where it fits the email's one question, add this one sentence before the closing lines: \"If families ask you how care could be paid for, the guide now has a free four-question tool that lists programs and benefits that may help and the free calls that can check them, without asking about money: https://evanstonseniorcareguide.com/?ref=<the email's tag>#paying-nav\" Keep the email's own tag (no new tag); the link makes it a tour-path link, so the email carries the employment sentence with the tour clause (disclosure_check.py says so). Never a second email to anyone already written to for this, except the one follow-up the rules allow; never in a reply, a verify-our-line email, an elected office's email or a post.",
    "since_utc": "2026-12-11T23:06Z",
    "log": [
-    {
-     "utc": "2026-12-12T07:06Z",
-     "run": "cse_014eaiSaoeFCJMdE2tuhrFBc",
-     "class": "retiree and older adults' club",
-     "added": 2,
-     "ready": 162,
-     "note": "2 question emails (no link): The Village Chicago for 15 Dec, Chicago PrimeTimers for 16 Dec; 3 of the batch left out. Two other classes screened this session (park district and municipal senior programmes; hospital social work, dementia programmes and adult day) gave nothing new: 17 of 18 qualifyin…"
-    },
     {
      "utc": "2026-12-12T07:36Z",
      "run": "cse_014eaiSaoeFCJMdE2tuhrFBc",
@@ -67580,6 +67578,14 @@
      "empty": true,
      "ready": 103,
      "note": "18 Dec: McGaw YMCA Evanston home and contact pages print no address and no older-adult resource page (as on 4 Dec, F596); Lattof YMCA site did not answer; North Suburban YMCA already followed up (hol-fu-nsymca); YMCA of Metro Chicago has no north-side branch page that fits. Nothing written."
+    },
+    {
+     "utc": "2026-12-18T17:56Z",
+     "run": "cse_014eaiSeqE7pMjfHVbBuw4Sc",
+     "class": "sensory-loss support",
+     "added": 1,
+     "ready": 105,
+     "note": "1 first contact for Tue 22 Dec (em-1222h04, NUCASLL Evanston hearing classes for adults and their communication partners; question frame, no link). Screened by web search 18 Dec: hearing-loss and low-vision groups near Evanston: Chicago Lighthouse and the Northbrook low vision fair already shipped,…"
     }
    ],
    "rest_max_hours": 3,
@@ -68973,6 +68979,11 @@
     "86348fd9a54e9b65": {
      "v": "no fit",
      "c": "resource-page",
+     "utc": "2026-12-18"
+    },
+    "764bcc0a9bd9dafa": {
+     "v": "out of area",
+     "c": "sensory-loss support",
      "utc": "2026-12-18"
     }
    },
