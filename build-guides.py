@@ -920,6 +920,23 @@ SRC = {
                         'https://www.nilestownshipgov.com/205/Legal-Assistance'),
     "niles_twp_pantry": ('Niles Township \u2014 Food Pantry',
                          'https://www.nilestownshipgov.com/162/Food-Pantry'),
+    # Who to call in Wilmette, 2026-12-18 (ESCG worker ACQ-1303): the Village
+    # of Wilmette's own pages for its own services, North Shore Senior
+    # Center's own program pages and the Wilmette Public Library's own
+    # delivery page, read that day (owner's rule of 15 Dec 2026 on official
+    # sites).
+    "wil_senior_callin": ('Village of Wilmette \u2014 Senior Services (Senior Call-In Program)',
+                          'https://www.wilmette.gov/341/Senior-Services'),
+    "wil_social": ('Village of Wilmette \u2014 Police Social Services',
+                   'https://www.wilmette.gov/343/Social-Services'),
+    "nssc_support": ('North Shore Senior Center \u2014 Support and Resources',
+                     'https://www.nssc.org/programs/support-and-resources/'),
+    "nssc_memory": ('North Shore Senior Center \u2014 Memory Care Programs',
+                    'https://www.nssc.org/programs/memory-care-programs/'),
+    "nssc_how": ('North Shore Senior Center \u2014 House of Welcome Adult Day Program',
+                 'https://www.nssc.org/programs/memory-care-programs/adult-day-program/'),
+    "wil_library_delivery": ('Wilmette Public Library \u2014 Delivery Services',
+                             'https://www.wilmettelibrary.info/about-us/delivery-services'),
     "idoa_ombudsman_regions": ('Illinois Department on Aging — Regional Long-Term Care Ombudsman Program contact list',
                                'https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html'),
     # Who to call in Evanston, 2026-11-29.
@@ -23691,6 +23708,181 @@ GUIDES = [
     # Ombudsman Program page and its regional contact list (updated 2/17/2025),
     # the City of Evanston's Ombudsman Unit page and 20 ILCS 105/4.04. Offices
     # and role mailboxes only; no person is named.
+    # Who to call in Wilmette, 18 Dec 2026 (ESCG worker ACQ-1303), on the
+    # pattern of the Skokie page. Sources read that day: the Village of
+    # Wilmette's Senior Services and Social Services pages, North Shore Senior
+    # Center's Support and Resources, Caregiver Support, Memory Care Programs
+    # and House of Welcome pages, the Wilmette Public Library's Delivery
+    # Services page and the Department on Aging pages the Skokie page uses.
+    # New Trier Township's own site refused automated reading that day, so
+    # the township is not described. Offices and role numbers only; no
+    # person is named.
+    {
+        "slug": "wilmette-who-to-call",
+        "bridge": ("Knowing which office answers the phone is one thing; knowing "
+                   "how much help your parent now needs each day is another."),
+        "reviewed": "2026-12-18",
+        "title": "Who to Call in Wilmette When a Parent Needs Help",
+        "h1": "Who to call in Wilmette when an older parent needs help",
+        "desc": ("Public offices for Wilmette families with an older parent: "
+                 "the police daily call-in, North Shore Senior Center, the "
+                 "Senior HelpLine and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For most first questions about an older parent in "
+                   "Wilmette, start with North Shore Senior Center, "
+                   "847-784-6000, or the state&rsquo;s Senior HelpLine, "
+                   "1-800-252-8966.</strong> The center, at 161 Northfield Road "
+                   "in Northfield, has case managers who help with "
+                   "&ldquo;applying for benefits, arranging for help in the "
+                   "home, receiving home-delivered meals, or gaining access to "
+                   "medical care&rdquo;, after an assessment; that line is "
+                   "847-784-6040. The Illinois Department on Aging&rsquo;s Senior "
+                   "HelpLine, Monday to Friday 8:30 a.m. to 5:00 p.m., links "
+                   "people 60 and older and their caregivers to local services. "
+                   "For a parent who lives alone, the Wilmette Police "
+                   "Department runs a daily call-in program on "
+                   "847-256-1200. For suspected abuse, neglect or exploitation "
+                   "of an older person living in the community, the statewide, "
+                   "24-hour Adult Protective Services Hotline is 1-866-800-1409; "
+                   "for a parent in a nursing home, the state&rsquo;s line is "
+                   "the Illinois Department of Public Health&rsquo;s Nursing "
+                   "Home Complaint Hotline, 1-800-252-4343."),
+        "sources": srcs("nssc_support", "nssc_caregiver", "nssc_memory",
+                        "nssc_how", "wil_senior_callin", "wil_social",
+                        "wil_library_delivery",
+                        "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>North Shore Senior Center case management.</strong> "
+                "The center says: &ldquo;Our case managers can assist eligible "
+                "individuals with various facets of community support.&rdquo; It "
+                "names &ldquo;applying for benefits, arranging for help in the "
+                "home, receiving home-delivered meals, or gaining access to "
+                "medical care&rdquo; as common issues, and says the program "
+                "&ldquo;requires an assessment to determine an individual&rsquo;s "
+                "needs before a plan of care can be implemented.&rdquo; Call "
+                '<a href="tel:+18477846040">847-784-6040</a>. The center&rsquo;s '
+                "main line is "
+                '<a href="tel:+18477846000">847-784-6000</a>, at 161 Northfield '
+                "Road, Northfield. On the same page it says its trained "
+                "volunteers give free benefits counseling, including the Senior "
+                "Health Insurance Program (SHIP) for Medicare questions.</p>",
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+                "<p><strong>The Village&rsquo;s police counselor.</strong> The "
+                "Village of Wilmette says its Police Counselor &ldquo;is "
+                "available for residents to call to obtain resource or referral "
+                "information&rdquo;, and that &ldquo;Social Services will respond "
+                "to geriatric concerns by helping to link the elderly residents "
+                "with the appropriate services.&rdquo; Its page gives the Social "
+                'Services Counselor&rsquo;s line, <a href="tel:+18478537566">'
+                "847-853-7566</a>, at the police station, 3220 Big Tree Lane.</p>",
+            ]),
+            ("A parent who lives alone", [
+                "<p><strong>Senior Call-In Program.</strong> The Wilmette Police "
+                "Department &ldquo;offers a daily call-in program.&rdquo; Once "
+                "accepted, the resident is to &ldquo;Call the police department "
+                "at 847-256-1200 every day between 6 am and 10 am.&rdquo; The "
+                "Village says that if the call has not come by 10 a.m., a "
+                "telecommunicator calls to check, and if there is no answer "
+                "&ldquo;an officer will be sent to your home&rdquo;. To enroll, "
+                "the resident completes a one-page application and a "
+                "hold-harmless waiver and gives the department a key to the "
+                "home, brought in person with the forms to 3220 Big Tree Lane; "
+                "the Village asks people not to mail them. Questions to "
+                '<a href="tel:+18478537553">847-853-7553</a>.</p>',
+                "<p><strong>Library books at home.</strong> The Wilmette Public "
+                "Library offers home delivery &ldquo;to Wilmette and Kenilworth "
+                "patrons who are valid Wilmette cardholders and are unable to "
+                "come to the library due to a temporary or permanent disabling "
+                "condition.&rdquo; It says &ldquo;Deliveries are scheduled every "
+                "other week.&rdquo; To set it up, its page gives the Senior "
+                'Services librarian&rsquo;s line, <a href="tel:+18472566965">'
+                "847-256-6965</a>.</p>",
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>The Department on Aging says: &ldquo;To report suspected "
+                "abuse, neglect, exploitation of and self-neglect of an older "
+                "person, call the statewide, 24-hour Adult Protective Services "
+                'Hotline&rdquo;: <a href="tel:+18668001409">1-866-800-1409</a>. '
+                "On the same page it says APS covers &ldquo;adults age 60 or older, "
+                "and adults age 18-59 with disabilities living in the "
+                "community&rdquo;. For a parent who lives in a nursing facility, "
+                "the Department&rsquo;s Report Abuse page says to call the "
+                "Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and Family "
+                "Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in suburban Cook County, the Department&rsquo;s list of "
+                "regional Long-Term Care Ombudsman programs gives Legal Aid "
+                'Chicago, <a href="tel:+18884018200">(888) 401-8200</a>, for '
+                "&ldquo;Suburban Cook County (Except the City of Evanston)&rdquo;.</p>",
+            ]),
+            ("Rides, memory loss and a break for the caregiver", [
+                "<p><strong>Rides to the doctor or dentist.</strong> North Shore "
+                "Senior Center&rsquo;s Escorted Transportation Service is "
+                "&ldquo;a volunteer-based program that provides independent older "
+                "adults age 60+ and individuals with disabilities age 18&ndash;59 "
+                "with occasional rides to medical and dental appointments.&rdquo; "
+                "The center says &ldquo;There are no fees for this service&rdquo;, "
+                "that &ldquo;ETS is open to residents of Northfield and New Trier "
+                "townships&rdquo;, that registration is required, that drivers "
+                "cannot accommodate wheelchairs and that at least 7 days&rsquo; "
+                "notice is needed. Register on "
+                '<a href="tel:+18472426257">847-242-6257</a>; registered riders '
+                'request rides on <a href="tel:+18477846053">847-784-6053</a>. '
+                "Ask the center whether your parent&rsquo;s address is in its "
+                "area.</p>",
+                "<p><strong>Memory loss.</strong> The center&rsquo;s Memory "
+                "Caf&eacute; is &ldquo;a friendly, and supportive space for people "
+                "with memory loss and their care partners&rdquo;, meeting "
+                "&ldquo;on the second Monday of every month&rdquo;; "
+                "&ldquo;People living with memory loss must attend with a care "
+                "partner.&rdquo; Its House of Welcome Adult Day Program, at 1779 "
+                "Winnetka Road in Northfield, is a day program for people with "
+                'memory loss; call <a href="tel:+18472426250">847-242-6250</a>. '
+                "Both pages give registration details.</p>",
+                "<p><strong>A break for the family caregiver.</strong> The "
+                "center says &ldquo;Respite can be in-home assistance, adult day "
+                "service for people living with memory loss, or a brief stay in "
+                "a nursing facility.&rdquo; Among its eligibility requirements, "
+                "the person cared for must &ldquo;reside in Evanston, or the "
+                "townships of Maine, New Trier, Niles, or Northfield&rdquo; and "
+                "have had a comprehensive care coordination assessment with the "
+                "center in the past 12 months. Its Caregiver Support line is "
+                '<a href="tel:+18477846041">847-784-6041</a>, or '
+                "caregiversupport@nssc.org.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices next door, see "
+                '<a href="/guides/evanston-who-to-call/">who to call in '
+                'Evanston</a> and <a href="/guides/skokie-who-to-call/">who to '
+                "call in Skokie</a>. Numbers and hours are as printed on each "
+                "office&rsquo;s own page on 18 December 2026; offices can change "
+                "them, so the sources below link to each page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
     {
         "slug": "illinois-long-term-care-ombudsman",
         "bridge": ("Knowing who can stand up for your parent in a care home is a "
@@ -24621,7 +24813,7 @@ RELATED = {
     # RELATED check confirms it keeps at least two inbound links).
     "evanston-respite-care": [
         "adult-day-care-evanston",
-        "evanston-who-to-call",
+        "wilmette-who-to-call",
         "medicare-guide-model-dementia-care"],
     "skokie-who-to-call": [
         "evanston-who-to-call",
@@ -24629,8 +24821,12 @@ RELATED = {
         "illinois-elder-abuse-reporting"],
     "evanston-who-to-call": [
         "illinois-parent-unsafe-driving-family-report",
-        "skokie-who-to-call",
+        "wilmette-who-to-call",
         "illinois-who-to-call"],
+    "wilmette-who-to-call": [
+        "evanston-who-to-call",
+        "skokie-who-to-call",
+        "illinois-elder-abuse-reporting"],
     "nursing-homes-evanston": [
         "does-medicare-pay-for-senior-care",
         "check-illinois-inspection-records",
@@ -25726,6 +25922,11 @@ CARDS = {
         "Respite care in Evanston",
         "Where an Evanston family caregiver can get a break: the local "
         "Caregiver Resource Center, adult day, hospice and VA respite."),
+    "wilmette-who-to-call": (
+        "Getting oriented",
+        "Who to call in Wilmette when a parent needs help",
+        "North Shore Senior Center, the police daily call-in, the state Senior "
+        "HelpLine and abuse reporting, with each office's own number."),
     "skokie-who-to-call": (
         "Getting oriented",
         "Who to call in Skokie when a parent needs help",
@@ -26535,8 +26736,8 @@ SOURCING_BODY = [
         "Affairs, the Internal Revenue Service for federal tax rules, the "
         "U.S. Department of Housing and Urban Development and the Consumer "
         "Financial Protection Bureau for federal housing-loan rules, the "
-        "Illinois statutes, the City of Evanston, the Village of Skokie, Niles "
-        "Township and the Housing Authority of "
+        "Illinois statutes, the City of Evanston, the Village of Skokie, the Village "
+        "of Wilmette, Niles Township and the Housing Authority of "
         "Cook County, North Shore Senior Center for its own programs and "
         "contacts, plus the CareScout Cost of Care Survey for typical "
         "prices. A check in the site&rsquo;s build refuses any other website "

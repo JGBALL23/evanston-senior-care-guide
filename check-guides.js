@@ -105,6 +105,11 @@ const PRIMARY_HOSTS = [
   // Named under Tests changed in the review pull request.
   "skokie.org",          // Village of Skokie programs
   "nilestownshipgov.com", // Niles Township programs
+  // wilmette.gov added 2026-12-18 by the ESCG worker (ACQ-1303) under the
+  // same owner's rule of 15 Dec 2026: the Village of Wilmette's own official
+  // site for its own services and contacts. Named under Tests changed in the
+  // review pull request.
+  "wilmette.gov",        // Village of Wilmette programs
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
@@ -164,6 +169,12 @@ const OWN_SERVICE_SOURCES = {
   // change in its review pull request; drop this entry and the commit that
   // adds the paragraph to leave it out.
   "parent-living-alone-lonely-illinois": ["wilmettepark.org/mallinckrodt-center/"],
+  // Wilmette Public Library: its own home delivery service (who qualifies,
+  // how often, how to set it up), never anything else. Added 18 Dec 2026 by
+  // the ESCG worker (ACQ-1303); named under 'Tests changed' in its review
+  // pull request; drop this entry and the paragraph that cites it to leave
+  // it out.
+  "wilmette-who-to-call": ["wilmettelibrary.info/about-us/"],
   // Habitat Health: its own locations page, for where its own PACE centers
   // operate, never anything else. Added 11 Dec 2026 by the ESCG worker
   // (ACQ-830) after the operator answered a verify email (em-1210w04); named
@@ -2276,6 +2287,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "thehacc.org": "Housing Authority of Cook County",
     "skokie.org": "Village of Skokie",
     "nilestownshipgov.com": "Niles Township",
+    "wilmette.gov": "Village of Wilmette",
     "irs.gov": "Internal Revenue Service",
     "consumerfinance.gov": "Consumer Financial Protection Bureau",
     "hud.gov": "U.S. Department of Housing and Urban Development",
