@@ -781,6 +781,25 @@
    "priority": 2,
    "found_utc": "2026-12-18T12:23Z",
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
+  },
+  {
+   "id": "ACQ-1328",
+   "task": "Live-page improvement (review PR against main) to skokie-who-to-call: add one sourced line on caregiver help for Skokie families, North Shore Senior Center's Caregiver Support line (847-784-6041, caregiversupport@nssc.org) for Niles Township, as on the sibling page morton-grove-who-to-call (PR #387) and evanston-respite-care (PR #343). Quote the centre's own Caregiver Support page and the Department on Aging's caregiver resource center list (Evanston & Niles Townships); independent reader before the PR is marked ready.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:skokie-who-to-call-caregiver-line",
+   "evidence": "Live page read 18 Dec 2026 16:0xZ (curl): skokie-who-to-call names the Senior HelpLine and Niles Township but no caregiver resource center (0 mentions of North Shore Senior Center); morton-grove-who-to-call (same township) and evanston-respite-care give 847-784-6041. ilaging.illinois.gov/programs/caregiver/crc2.html lists North Shore Senior Center for Evanston & Niles Townships (read 15 Dec, ACQ-1125). Skokie Public Library's older-adults liaison is reading the page now and said on 18 Dec 15:00Z they would say if anything is missing (Gmail, hash only).",
+   "expected_tour_acquisition_value": "Completes the page a library keeper is reviewing for its own older-adults page (a placement route, assumption 20) and gives Skokie caregivers, families near a care decision, the respite and caregiver-support contact they otherwise lack.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review PR against main adds the line to skokie-who-to-call with both sources cited, builds and passes test.js, check-guides.js and check-citations; an independent reader finds every quotation and no scope defect (or its corrections are applied and verified); PR number appended to the lane's open_prs.",
+   "score": 6.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-18T16:02Z"
   }
  ],
  "completed": [
@@ -35835,14 +35854,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScjHNKwz4Pu9cdu7ef",
-   "utc": "2026-12-18T16:01Z",
+   "utc": "2026-12-18T16:02Z",
    "since_utc": "2026-12-18T15:56Z",
    "stock_ready_start": 148,
    "time_s": {
     "planning": 207,
-    "lab": 131
+    "lab": 131,
+    "discovery": 42
    },
-   "mark_utc": "2026-12-18T16:01:38Z",
+   "mark_utc": "2026-12-18T16:02:20Z",
    "productive_min": 2,
    "deliverables": [
     "lab:partners built packet:ops/proposals/reply-nssc-correction-live-2026-12-18.md"
@@ -45300,8 +45320,18 @@
    "exhausted_base_hours": 3,
    "exhausted_max_hours": 6,
    "exhausted_until_utc": "",
-   "empty_streak": 7,
+   "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-18T16:02Z",
+     "run": "cse_014eaiScjHNKwz4Pu9cdu7ef",
+     "key": "quality-skokie-who-to-call-caregiver-line",
+     "avenue": "quality",
+     "lane": "search",
+     "candidates": 1,
+     "added": 1,
+     "result": "18 Dec 16:0xZ: read live skokie-who-to-call, morton-grove-who-to-call, evanston-respite-care, evanston-who-to-call, illinois-family-caregiver-support-program by curl. Skokie page has no caregiver resource center line although the state's list names North Shore Senior Center for Niles Township and the sibling Morton Gr…"
+    },
     {
      "utc": "2026-12-18T13:02Z",
      "run": "cse_014eaiSb2uUAQEmi1tSNjZiN",
@@ -46842,17 +46872,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 4 Dec 2026 (headless Chromium, iPhone profile): orangetheory.com home with the free-class offer and its terms (first-time local visitors 18+, participating studios, pre-exercise screening). Its first-visit mechanism: remove the readiness barrier (\"You don't need to be fit to get started. Just show up\"), \"More per…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T18:38Z",
-     "run": "cse_014eaiSdJDmK2cHoiGqiaSvx",
-     "key": "frontier-f889",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: gottman.com \"How to Fight Smarter: Soften Your Start-Up\" and \"Turn Towards Instead of Away\" (both in full; research on married couples only). Mechanism: the first minutes set the end of a hard talk; complain without blame, \"I\" statements, describe without judging. Our banked post P-TALK-F747 (not befo…",
      "verdict": "watch"
     }
    ],
