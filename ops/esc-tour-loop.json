@@ -35493,7 +35493,6 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 18 Dec (one merge, 3 minutes): merge #392. It holds the FIDE SNP guide's 2027 plan list and the 31 Dec deadline for CountyCare and Blue Cross members to choose a new plan (#388, time-critical), three new guides (rides for a parent who no longer drives in Evanston #389; after a stroke: home, assisted living or a nursing home #390; who to call in Morton Grove #387) and the bed-hold guide's title (#386); nothing touches the tour form, privacy notice, tracking or how Westminster Place appears; every suite passes. After the merge the publish task puts it live by itself. Left out: #391 Wilmette (collides with #387, next package) and 12 verified pull requests that conflict with main since #385 (listed in #392's OUT).",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "C. Tag by arrival channel (a) the two tour-form views and (b) the payment tool's start and finish: the tour-form beacons and the payment tool beacons get the same ?s=<channel> the other tour-path beacons already carry, so each can be read by the post or email that brought the family (the goal's number 2). Yes = the code of C (ACQ-1009: two app.js beacon calls, two test.js tracking lines re-pinned; built and passing 13 Dec) and of #307 (paying-nav.js; left out of today's package because the privacy notice would otherwise be untrue), plus ONE changed sentence in the privacy notice's list ('How visits are counted'), which would then read word for word: “The same one-word note of how you arrived is also attached when you start the questions, open the tour questions, click the tour checklist link, finish the questions, open the tour-inquiry form, submit the form, start or finish the payment navigator, or click through to Westminster Place.” Nothing else in the notice changes; no new data, no cookie, no field or consent change. 1 minute. Tried: every other tour-path step is already tagged; stopped by: what the privacy notice says is yours. Checked 15 Dec (ACQ-1076): with C, every tour-path step carries the note; nothing else needs a change to the notice.",
   "D. What the State's record says about named communities. Two finished pieces wait, both read from IDPH's public licensing lookup, nothing ranked or recommended: (1) #378 changes the Evanston list page: its title and first lines would say which three of the four establishments show an Alzheimer's Special Care Program on their record (Highlands at Westminster Place is the one that does not), and each row would print its license status (three Active; one, Trulee Evanston, Probationary, as the worker read it on 17 Dec; under 210 ILCS 9/40 that is the license a new licensee gets, but a reader can take it for a penalty). (2) #384 is a new page with the nine licensed establishments in Glenview, Lincolnwood, Morton Grove, Niles and Wilmette and the same record fields (two show Probationary). Yes = both go into the next package; 'without license status', 'Evanston only' or 'no' = say which. 1 minute. Tried: both are built and passed their checks; stopped by: naming communities beyond the one Evanston list, and what your site says about your employer and its neighbours, is yours.",
@@ -36517,7 +36516,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf2zYW9xjs1JHX4XE3",
-   "utc": "2026-12-18T20:28Z",
+   "utc": "2026-12-18T20:31Z",
    "since_utc": "2026-12-18T20:26Z",
    "stock_ready_start": 106,
    "productive_min": 1,
@@ -36525,12 +36524,18 @@
     "lab:operations built packet:ops/tools/since_last.py, packet:ops/improve/proposals/2026-12-18-since-last-digest.md"
    ],
    "time_s": {
-    "lab": 165
+    "lab": 165,
+    "planning": 20,
+    "monitor": 145
    },
-   "mark_utc": "2026-12-18T20:28:45Z"
+   "mark_utc": "2026-12-18T20:31:30Z",
+   "current": {
+    "what": "plan:search",
+    "since_utc": "2026-12-18T20:29Z"
+   }
   },
   "monitor": {
-   "last_utc": "2026-12-18T08:58Z"
+   "last_utc": "2026-12-18T20:31Z"
   },
   "sessions": [
    {
@@ -45274,9 +45279,6 @@
      397,
      398,
      404,
-     387,
-     389,
-     390,
      391,
      416
     ],
@@ -45297,9 +45299,7 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     392
-    ],
+    "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-18T14:59Z",
@@ -45341,7 +45341,6 @@
      378,
      405,
      406,
-     386,
      393,
      394,
      408,
@@ -45351,11 +45350,11 @@
      414,
      415
     ],
-    "owner_open": 15,
+    "owner_open": 14,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-18T19:57Z",
-    "last_plan_result": "18 Dec 20:0xZ: routine-fire payload carries the Search Console read of 2026-12-16T19:11Z, already in the scoreboard (5,405 impr, 22 clicks); no newer read, no new crawl defect; the medicare-assisted-living cluster on does-medicare-pay-for-senior-care is already measured under ACQ-492 (28-day window…",
-    "last_plan_run": "cse_014eaiSc3VDuZm2hkmsvxsy6"
+    "last_planned_utc": "2026-12-18T20:29Z",
+    "last_plan_result": "18 Dec 20:3xZ: payload carries the same Search Console read of 2026-12-16T19:11Z already in the scoreboard and planned at 17:27Z, 19:28Z and 19:57Z; 15 search PRs unshipped (owner_wip 15) cover the ranked pages; ACQ-1072 recheck 23 Dec. No new evidence, no candidate.",
+    "last_plan_run": "cse_014eaiSf2zYW9xjs1JHX4XE3"
    },
    {
     "id": "technical",
@@ -45369,10 +45368,9 @@
     "open_prs": [
      307,
      395,
-     401,
-     388
+     401
     ],
-    "owner_open": 4,
+    "owner_open": 3,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-18T17:43Z",
     "last_plan_result": "18 Dec 17:3x-17:4xZ, fresh after package #392 (main 25d2e8b): test.js 837/837, check-guides.js 9589 pass, check-mobile-nav ok; live sitemap 123 URLs all 200 with title and canonical (rides and stroke pages present); 132 unique internal links all 200. check-citations: 6 of 509 'dead' (Trulee x2, NSS…",
@@ -45411,9 +45409,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-18T19:08Z",
-    "last_plan_result": "18 Dec 19:1xZ: first by 28-day outcomes (Facebook 34). No Gmail after 15:24Z, no per-tag read since the 17:27Z pass (monitor next 20:58Z); after-holiday slots remain ACQ-848 (waiting on supervisor yield verdict); 7 ACT map items unchanged with their handoffs already prepared. No candidate with new …",
-    "last_plan_run": "cse_014eaiSbSL7rfKCPUDvd5xkX"
+    "last_planned_utc": "2026-12-18T20:29Z",
+    "last_plan_result": "18 Dec 20:3xZ: first by 28-day outcomes (Facebook 34). since_last.py: nothing changed in ops files since 20:00Z end; Gmail after:2026/12/18 -in:sent shows no message after 15:24Z (one bounce already handled); after-holiday slots wait on ACQ-848 (owner); no new per-tag read (monitor next 20:58Z). No…",
+    "last_plan_run": "cse_014eaiSf2zYW9xjs1JHX4XE3"
    },
    {
     "id": "partnerships",
@@ -45820,6 +45818,8 @@
    }
   ],
   "log": [
+   "2026-12-18T20:29Z search +0: 18 Dec 20:3xZ: payload carries the same Search Console read of 2026-12-16T19:11Z already in the scoreboard and planned at 17:27Z, 19:28Z and 19:57Z; 15 search …",
+   "2026-12-18T20:29Z distribution +0: 18 Dec 20:3xZ: first by 28-day outcomes (Facebook 34). since_last.py: nothing changed in ops files since 20:00Z end; Gmail after:2026/12/18 -in:sent shows no m…",
    "2026-12-18T19:57Z search +0: 18 Dec 20:0xZ: routine-fire payload carries the Search Console read of 2026-12-16T19:11Z, already in the scoreboard (5,405 impr, 22 clicks); no newer read, no …",
    "2026-12-18T19:57Z demand +0: 18 Dec 20:0xZ: DEMAND.md ## Open on drafts holds 3 topics (refuses-help, lease-break, winter-alone): at the limit of three, so no entry can be added; payload G…",
    "2026-12-18T19:28Z conversion +0: 18 Dec 19:3xZ: metrics last_utc still 08:58Z (no new monitor window); 28 days: 6 tour-form views, 5 assessment starts, 0 inquiries, same as the 15:31Z pass; no…",
@@ -45857,9 +45857,7 @@
    "2026-12-17T23:31Z search +0: 17 Dec, this fire's payload is the same 16 Dec read (16 Nov-13 Dec). Checked the query list for decision-stage queries without a page: 'illinois assisted livin…",
    "2026-12-17T22:59Z build +1: 17 Dec 23:0xZ: next-town ground after Skokie (live), Morton Grove/Niles (#387), Wilmette (ACQ-1303), Glenview (ACQ-1307). Rogers Park/West Ridge passed: chicag…",
    "2026-12-17T22:28Z search +0: 17 Dec 22:5xZ: second by outcomes (13). This fire's Search Console payload is the same 16 Dec 19:11Z read (16 Nov-13 Dec) already planned at 19:43Z, 20:49Z and…",
-   "2026-12-17T22:28Z distribution +0: 17 Dec 22:5xZ: first by 28-day outcomes (Facebook 34). Evidence unchanged since the 21:42Z pass: cloud.json metrics last_utc 20:43Z, no new per_tag row; PJ03 p…",
-   "2026-12-17T21:58Z build +0: 17 Dec 22:0xZ: next by order. Build evidence new since the 19:24Z pass is this session's lab finding (HFS 2027 map, enrollhfs news), already built as PR #388 (…",
-   "2026-12-17T21:58Z partnerships +0: 17 Dec 22:0xZ: third by outcomes (10 visitors). opportunity_map partnership items unchanged since the 20:49Z pass (act: D-weak-ties, D-medicare-home-health, D-…"
+   "2026-12-17T22:28Z distribution +0: 17 Dec 22:5xZ: first by 28-day outcomes (Facebook 34). Evidence unchanged since the 21:42Z pass: cloud.json metrics last_utc 20:43Z, no new per_tag row; PJ03 p…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
