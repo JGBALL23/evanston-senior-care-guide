@@ -132,3 +132,15 @@ Reopened: "his diagnosis decides it" presents the first of North Shore Senior Ce
 
 Reader: agent in cse_014eaiSbSL7rfKCPUDvd5xkX
 Corrections applied: claude/caregiver-guide-older-parents-disability e1f772e, 2026-12-18, cse_014eaiSbSL7rfKCPUDvd5xkX
+
+## Reader check 2026-12-18 (e1f772e)
+
+Independent reader, branch claude/caregiver-guide-older-parents-disability at e1f772e (commit for ACQ-1349, on top of 2b791f4). The commit changes one sentence, identically in _dist/guides/illinois-family-caregiver-support-program/index.html and build-guides.py. quotecheck: 18/18 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 4 short terms (0 not found), 8 cited pages, 0 unreadable; it read nssc.org/programs/caregiver-support/ today and prints the full requirements list after quotation 14 (a direct fetch from this session returned 403 to curl, so the checker's reading is the one relied on). Links: the commit adds and removes no link.
+
+- "So if you are in your seventies and your son is in his forties, his diagnosis settles only the first of the center's requirements: a degenerative condition can meet it at any age, while a developmental disability alone is not named, and the other requirements listed below (where he lives, who cares for him, caregiver stress and a center care-coordination assessment) still apply." Source: nssc.org caregiver support page, heading "Respite for the Caregiver": "Eligibility requirements: Must be age 60 or older or has a diagnosis of dementia or other degenerative condition Must reside with family caregiver or receives significant care from a family member Must reside in Evanston, or the townships of Maine, New Trier, Niles, or Northfield There is some indication of caregiver stress Must be open to a NSSC care coordinator and have had a comprehensive care coordination assessment in the past 12 months". The diagnosis is now limited to the first of the five requirements; the four others are named in the sentence, and "listed below" is true: the "How to start" section lists all five in full (lives with or gets significant care from a family member; Evanston or Maine, New Trier, Niles or Northfield Township; caregiver stress; open to a center care coordinator with an assessment in the past 12 months). Place (NSSC service area) and person (the son as the person cared for) match. Same scope.
+- Quotation in the same paragraph, "Must be age 60 or older or has a diagnosis of dementia or other degenerative condition": unchanged and FOUND exact under "Respite for the Caregiver". Same scope.
+
+Corrections verified
+
+Reader: agent in cse_014eaiSbSL7rfKCPUDvd5xkX
+Corrections verified: 2026-12-18, agent in cse_014eaiSbSL7rfKCPUDvd5xkX (claude/caregiver-guide-older-parents-disability e1f772e; 96c64c1 and 2b791f4 checked first, their findings applied)

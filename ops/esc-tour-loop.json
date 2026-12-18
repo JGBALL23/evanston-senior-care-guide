@@ -511,40 +511,6 @@
    "priority": 2,
    "found_utc": "2026-12-18T12:23Z",
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
-  },
-  {
-   "id": "ACQ-1347",
-   "task": "Live-page improvement (review PR against main) on /guides/illinois-family-caregiver-support-program/: add one short cited section for older parents (55+) who still care for an adult son or daughter (18-59) with a disability. Federal law makes them an eligible caregiver group of the National Family Caregiver Support Program that the Illinois Caregiver Resource Centers run (ACL program page, 'Older relatives, including parents, age 55 and older providing care to adults ages 18-59 with disabilities', last modified 18 Mar 2026), while the Illinois Department on Aging's caregiver page names only grandparents and relative caregivers of children. Say plainly what the page does and does not promise: ask the local Caregiver Resource Center (North Shore Senior Center for Evanston and Niles Townships, already on the page) whether it serves this group, and for the adult child's own services the IDHS developmental-disability route: PUNS enrolment through the local Independent Service Coordination agency, found through 1-888-DD-PLANS (IDHS PUNS FAQ, updated July 2025). One sentence on why it matters for a move: a parent weighing senior living often cannot plan it until the adult child's plan is known. Every fact from its own page read on the build day; no new tracking; no promise of eligibility.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:caregiver-guide-older-parents-adult-child-disability",
-   "evidence": "Lab look, lens markets, 18 Dec 2026 19:2xZ (cse_014eaiSbSL7rfKCPUDvd5xkX): acl.gov/programs/support-caregivers/national-family-caregiver-support-program read 18 Dec (eligible populations under the 2020 OAA reauthorization; last modified 03/18/2026); ilaging.illinois.gov/programs/caregiver/program.html read 18 Dec (names an informal provider of care to an older individual, and grandparents/relatives of children, not older parents of adults with disabilities); dhs.state.il.us item 85196 PUNS FAQ (updated July 2025: enrolment only through the local ISC agency; 1-888-DD-PLANS, TTY 866-226-6758); The Arc of Illinois 'Planning for the Future' (May 2024: Planning category for when a caregiver becomes ill or dies; selection only from Seeking Services). Live site _dist/guides read 18 Dec: none of 120 guides names this caregiver group, PUNS or the ISC route for a family; the caregiver guide has 5 impressions at position 10.4 (scoreboard search_console_pages). No open PR touches this section (open PRs listed 18 Dec: #413 touches only a related link on the hire-family-member guide).",
-   "expected_tour_acquisition_value": "Reaches a group no local page answers: parents in their 60s to 80s whose own move to senior living waits on a plan for an adult child with a developmental disability. Moves qualified visitors (search and partner links to the caregiver guide) and later referrals: once live, the section is the asset a prepared handoff to Evanston's own developmental-disability organizations can point to. Read: page impressions and clicks in Search Console at 28 days, and the tour path from that page.",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main adding the section, every claim quoted from its own official page read that day and passing quotecheck, check-guides, test.js and check-citations; reviewed by an independent reader with corrections verified; PR number appended to planner/lanes[id=build]/open_prs",
-   "score": 4.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-18T19:10Z"
-  },
-  {
-   "id": "ACQ-1350",
-   "task": "Verify the sentences commit e1f772e on branch claude/caregiver-guide-older-parents-disability changed in illinois-family-caregiver-support-program (independent reader).",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify-live:illinois-family-caregiver-support-program:e1f772e",
-   "priority": 1,
-   "evidence": "commit e1f772e on claude/caregiver-guide-older-parents-disability (ACQ-1347)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-18T19:25Z"
   }
  ],
  "completed": [
@@ -35422,6 +35388,66 @@
    },
    "done_utc": "2026-12-18T19:25Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1350",
+   "task": "Verify the sentences commit e1f772e on branch claude/caregiver-guide-older-parents-disability changed in illinois-family-caregiver-support-program (independent reader).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:illinois-family-caregiver-support-program:e1f772e",
+   "priority": 1,
+   "evidence": "commit e1f772e on claude/caregiver-guide-older-parents-disability (ACQ-1347)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-18T19:25Z",
+   "result": "Third independent reader (agent in cse_014eaiSbSL7rfKCPUDvd5xkX) checked e1f772e: the one changed sentence now limits the diagnosis to the first of North Shore Senior Center's five respite requirements and names the other four; 18/18 quotations found, 8/8 pages read. Corrections verified. Review PR #416 opened.",
+   "verdicts": [
+    "corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-family-caregiver-support-program.md"
+   },
+   "done_utc": "2026-12-18T19:27Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1347",
+   "task": "Live-page improvement (review PR against main) on /guides/illinois-family-caregiver-support-program/: add one short cited section for older parents (55+) who still care for an adult son or daughter (18-59) with a disability. Federal law makes them an eligible caregiver group of the National Family Caregiver Support Program that the Illinois Caregiver Resource Centers run (ACL program page, 'Older relatives, including parents, age 55 and older providing care to adults ages 18-59 with disabilities', last modified 18 Mar 2026), while the Illinois Department on Aging's caregiver page names only grandparents and relative caregivers of children. Say plainly what the page does and does not promise: ask the local Caregiver Resource Center (North Shore Senior Center for Evanston and Niles Townships, already on the page) whether it serves this group, and for the adult child's own services the IDHS developmental-disability route: PUNS enrolment through the local Independent Service Coordination agency, found through 1-888-DD-PLANS (IDHS PUNS FAQ, updated July 2025). One sentence on why it matters for a move: a parent weighing senior living often cannot plan it until the adult child's plan is known. Every fact from its own page read on the build day; no new tracking; no promise of eligibility.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:caregiver-guide-older-parents-adult-child-disability",
+   "evidence": "Lab look, lens markets, 18 Dec 2026 19:2xZ (cse_014eaiSbSL7rfKCPUDvd5xkX): acl.gov/programs/support-caregivers/national-family-caregiver-support-program read 18 Dec (eligible populations under the 2020 OAA reauthorization; last modified 03/18/2026); ilaging.illinois.gov/programs/caregiver/program.html read 18 Dec (names an informal provider of care to an older individual, and grandparents/relatives of children, not older parents of adults with disabilities); dhs.state.il.us item 85196 PUNS FAQ (updated July 2025: enrolment only through the local ISC agency; 1-888-DD-PLANS, TTY 866-226-6758); The Arc of Illinois 'Planning for the Future' (May 2024: Planning category for when a caregiver becomes ill or dies; selection only from Seeking Services). Live site _dist/guides read 18 Dec: none of 120 guides names this caregiver group, PUNS or the ISC route for a family; the caregiver guide has 5 impressions at position 10.4 (scoreboard search_console_pages). No open PR touches this section (open PRs listed 18 Dec: #413 touches only a related link on the hire-family-member guide).",
+   "expected_tour_acquisition_value": "Reaches a group no local page answers: parents in their 60s to 80s whose own move to senior living waits on a plan for an adult child with a developmental disability. Moves qualified visitors (search and partner links to the caregiver guide) and later referrals: once live, the section is the asset a prepared handoff to Evanston's own developmental-disability organizations can point to. Read: page impressions and clicks in Search Console at 28 days, and the tour path from that page.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main adding the section, every claim quoted from its own official page read that day and passing quotecheck, check-guides, test.js and check-citations; reviewed by an independent reader with corrections verified; PR number appended to planner/lanes[id=build]/open_prs",
+   "score": 4.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-18T19:10Z",
+   "result": "Review PR #416 against main (branch claude/caregiver-guide-older-parents-disability, head e1f772e): new section on /guides/illinois-family-caregiver-support-program/ for parents 55+ caring for an adult son or daughter with a disability: ACL's federal eligible group (quoted), the Department on Aging's page not clearly covering it, North Shore Senior Center's respite scope (diagnosis settles only the first of five requirements), the IDHS PUNS/ISC route for developmental disabilities only (1-888-DD-PLANS, locator), a plain statement for other disabilities, and why it matters for a parent's own move. acl.gov added to PRIMARY_HOSTS and NAMED and to /sourcing/ (Tests changed). test.js 837/837, check-guides 9589/0, citations: 6 pre-existing 403/000 hosts, new sources 200, quotecheck 18/18. Three independent readers: two reopens applied, third: Corrections verified.",
+   "verdicts": [
+    "publish-ready after corrections; corrections verified"
+   ],
+   "sources": [
+    "https://acl.gov/programs/support-caregivers/national-family-caregiver-support-program",
+    "https://dhs.illinois.gov/page.aspx?item=85196",
+    "https://ilaging.illinois.gov/programs/caregiver/program.html",
+    "https://www.nssc.org/programs/caregiver-support/"
+   ],
+   "lesson": "A new caregiver-group claim needed three reader passes: scope of the state page's eligibility clause, the PUNS route's disability limit, and a respite test with several requirements. Name every requirement of a local program when quoting one.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "416"
+   },
+   "done_utc": "2026-12-18T19:27Z"
   }
  ],
  "blocked": [],
@@ -35432,7 +35458,7 @@
   "picked": "ACQ-1334..ACQ-1345 done (re-cuts #395-#406); ACQ-1025 done #407; ACQ-1346 done (#407 e2be688); ACQ-496 done #408; ACQ-499 done #409; ACQ-620 done #410; ACQ-621 done #411; ACQ-503 done #412; ACQ-411 done #413; ACQ-451 done #414; ACQ-1024 done #415; ACQ-527 done (already on main); ACQ-457 dropped; ACQ-603 dropped",
   "why": "Worked: 12 stuck PRs re-cut on main and reader-verified (#395-#406), 9 live-page improvements as review PRs (#407-#415), 3 verdicts; stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-1349 done 2026-12-18T19:25Z: Second independent reader (agent in cse_014eaiSbSL7rfKCPUDvd5xkX) checked 2b791f4: 18/18 quotations found, seven of eight changed sentences hold (Department cl…",
+ "last_verified_action": "ACQ-1347 done 2026-12-18T19:27Z: Review PR #416 against main (branch claude/caregiver-guide-older-parents-disability, head e1f772e): new section on /guides/illinois-family-caregiver-support-pr…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36491,21 +36517,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbSL7rfKCPUDvd5xkX",
-   "utc": "2026-12-18T19:25Z",
+   "utc": "2026-12-18T19:27Z",
    "since_utc": "2026-12-18T19:07Z",
    "stock_ready_start": 106,
    "time_s": {
     "planning": 83,
     "lab": 142,
-    "tasks": 883
+    "tasks": 985
    },
-   "mark_utc": "2026-12-18T19:25:28Z",
+   "mark_utc": "2026-12-18T19:27:10Z",
    "deliverables": [
     "lab:markets built task:ACQ-1347",
     "verification:ops/reviews/live/illinois-family-caregiver-support-program.md",
-    "verification:ops/reviews/live/illinois-family-caregiver-support-program.md"
+    "verification:ops/reviews/live/illinois-family-caregiver-support-program.md",
+    "verification:ops/reviews/live/illinois-family-caregiver-support-program.md",
+    "pr:416"
    ],
-   "productive_min": 6
+   "productive_min": 8
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -45190,9 +45218,10 @@
      387,
      389,
      390,
-     391
+     391,
+     416
     ],
-    "owner_open": 24,
+    "owner_open": 25,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-18T12:24Z",
     "last_plan_result": "Build lane, 18 Dec: next town pages after Wilmette (PR today), Glenview and Rogers Park (19 Dec). Added Lincolnwood (19 Dec, third page that day) and Northbrook (20 Dec) on diagnosis play (a) and the verify-frame yield (19 of 41); held as waiting_on_data to their day by the three-a-day page limit. …",
