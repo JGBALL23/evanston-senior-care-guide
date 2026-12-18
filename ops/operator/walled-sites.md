@@ -64,7 +64,7 @@ Seen 13 Dec 2026 by cse_014eaiScieAmBKzULZvaANP1 (funeral homes with grief suppo
 | St. Catherine Labouré | Glenview | congregation | https://stcatherinelaboure.com | 13 Dec 2026, cse_014eaiSdTyu3xF9ryGeZtyN2 (403 or no content to automated reading) |
 | Chabad of Glenview | Glenview | congregation | https://www.chabadofglenview.com | 13 Dec 2026, cse_014eaiSdTyu3xF9ryGeZtyN2 (403 or no content to automated reading) |
 | Woman's Club of Evanston | Evanston | civic and service club | https://wcofe.org | 13 Dec 2026, cse_014eaiSduRMBNr9Xb8GWFbma (refused or unreachable to automated reading) |
-| Woman's Club of Wilmette | Wilmette | civic and service club | https://wcw.clubexpress.com | 13 Dec 2026, cse_014eaiSduRMBNr9Xb8GWFbma (refused or unreachable to automated reading) |
+| Woman's Club of Wilmette | Wilmette | civic and service club | https://wcw.clubexpress.com | 13 Dec 2026, cse_014eaiSduRMBNr9Xb8GWFbma (refused or unreachable to automated reading); 18 Dec 2026: printed membership address rejects mail (550 5.4.1); Contact Us form behind reCAPTCHA |
 | League of Women Voters of Evanston | Evanston | civic and service club | (own site; search "LWV Evanston") | 13 Dec 2026, cse_014eaiSduRMBNr9Xb8GWFbma (refused or unreachable to automated reading) |
 | League of Women Voters of Winnetka-Northfield-Kenilworth | Winnetka | civic and service club | https://lwv-wnk.org | 13 Dec 2026, cse_014eaiSduRMBNr9Xb8GWFbma (refused or unreachable to automated reading) |
 | Kiwanis Club of Glenview-Northbrook | Glenview | civic and service club | https://k06062.site.kiwanis.org | 13 Dec 2026, cse_014eaiSduRMBNr9Xb8GWFbma (Cloudflare check) |
