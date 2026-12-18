@@ -511,6 +511,25 @@
    "priority": 2,
    "found_utc": "2026-12-18T12:23Z",
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
+  },
+  {
+   "id": "ACQ-1359",
+   "task": "Prepare one post text for the operator for the public Facebook group 'Celebrate Skokie' (group:396381339860593, about 8.6K members) that points Skokie families to the live page 'Who to call in Skokie when an older parent needs help' (/guides/skokie-who-to-call/, live since 17 Dec 2026). The group's rule read on 12 Dec 2026 was 'every post must be about Skokie itself; no place for a general guide': the town page now makes a post about Skokie itself possible. Written under ANNEX outreach (disclosure from ops/operator/disclosure-policy.md, tag, checked through ops/operator/disclosure_check.py), with the instruction that the operator re-reads the group's rules and asks the admins first if a business tie needs approval; entered in ops/growth.json and ops/operator/NEXT.md. Not posted by the worker.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "distribution:celebrate-skokie-town-page",
+   "evidence": "ops/state.json venue group:396381339860593 (rules read 12 Dec 2026: Skokie-only posts); ledger FB-LINK-POSTS reopen_when 'A new town page gives a local landing for a group not yet posted to'; skokie-who-to-call live 17 Dec 2026 (package #385); ledger OTHER-LANGUAGES: Skokie 13,981 residents aged 65+ (ACS).",
+   "expected_tour_acquisition_value": "Reaches Skokie households (next to Evanston) in a group of about 8.6K members never posted to; FB link posts gave 34 of 112 qualified visits in 28 days; a local who-to-call page is the tour path's first step for a family starting to look.",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "One post text in ops/proposals, passed by disclosure_check.py, entered in growth.json (ready) and NEXT.md with the admin-check instruction; or a verdict that the group's current public rules exclude it.",
+   "score": 6.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-18T21:43Z"
   }
  ],
  "completed": [
@@ -36766,9 +36785,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeZY3PGqYdoQMgbdkF",
-   "utc": "2026-12-18T21:41Z",
+   "utc": "2026-12-18T21:43Z",
    "since_utc": "2026-12-18T21:41Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "current": {
+    "what": "discover:model",
+    "since_utc": "2026-12-18T21:42Z"
+   },
+   "time_s": {
+    "planning": 139
+   },
+   "mark_utc": "2026-12-18T21:43:19Z"
   },
   "monitor": {
    "last_utc": "2026-12-18T20:31Z"
@@ -45719,9 +45746,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-18T20:45Z",
-    "last_plan_result": "18 Dec 20:5xZ: first by 28-day outcomes (Facebook 34). since_last.py: no ops-file change since the 20:35Z end; Gmail after:2026/12/18 -in:sent: nothing new after 15:24Z except notification mail; after-holiday slots still wait on ACQ-848 (owner). Evidence unchanged since the 20:29Z pass: no candidat…",
-    "last_plan_run": "cse_014eaiSbpPBjMbej5UWtqsEa"
+    "last_planned_utc": "2026-12-18T21:43Z",
+    "last_plan_result": "Read ledger FB-LINK-POSTS (exhausted-market; reopen when a town page gives a local landing), venues in state.json (12 Dec rule reads), ACQ-848/1073 waits. Passed: Celebrate Skokie post for the Skokie town page (live 17 Dec). Not added: Morton Grove group bans business posts; Everything Niles has no…",
+    "last_plan_run": "cse_014eaiSeZY3PGqYdoQMgbdkF"
    },
    {
     "id": "partnerships",
@@ -46128,6 +46155,7 @@
    }
   ],
   "log": [
+   "2026-12-18T21:43Z distribution +1: Read ledger FB-LINK-POSTS (exhausted-market; reopen when a town page gives a local landing), venues in state.json (12 Dec rule reads), ACQ-848/1073 waits. Pass…",
    "2026-12-18T21:14Z search +1: 18 Dec 21:2xZ: Search Console read unchanged (16 Dec); compounding report (ACQ-1356) shows older pages ~133 impr/page vs ~47; untested OTHER-LANGUAGES added as…",
    "2026-12-18T21:14Z partnerships +1: 18 Dec 21:2xZ: ledger read; untested EMPLOYER-ELDERCARE-PAGES has no task; added as experiment ACQ-1357 (screen ten staff caregiving pages). Other partnership …",
    "2026-12-18T20:45Z search +0: 18 Dec 20:5xZ: Search Console read is still that of 16 Dec 19:11Z; the memory-care cluster now carries PR #418 (re-cut of #378, this session); ACQ-1072 recheck…",
@@ -46166,8 +46194,7 @@
    "2026-12-18T01:00Z build +2: 18 Dec 2026: DEMAND.md Open on drafts holds 3 worker-added topics; two open >30h without the 6 AM routine writing them (transportation 9cf784f 16 Dec 12:54Z; s…",
    "2026-12-18T00:29Z search +1: 18 Dec 00:5xZ via lab look: GSC read 16 Dec; memory-care cluster held by PR #378, Medicare/VA under measurement; new: BAP plate-fee amount gap (ACQ-1309, waiti…",
    "2026-12-17T23:59Z conversion +0: 18 Dec 00:0xZ: outcomes 28d: 6 tour-form views, 5 assessment starts, 2 checklist opens, all under the 30-visitor step threshold; tour form/assessment held to t…",
-   "2026-12-17T23:59Z demand +0: 18 Dec 00:0xZ: DEMAND.md ## Open on drafts holds three topics (paratransit, stroke after rehab, parent refuses help), the cap of three; ACQ-1207/1236/1237/1257…",
-   "2026-12-17T23:31Z distribution +0: 17 Dec: evidence read in this session's channel-yield sweep (scoreboard 11-17 Dec, per_tag, posting_cap, NEXT.md s1, growth.json): every slot to 4 Jan has fina…"
+   "2026-12-17T23:59Z demand +0: 18 Dec 00:0xZ: DEMAND.md ## Open on drafts holds three topics (paratransit, stroke after rehab, parent refuses help), the cap of three; ACQ-1207/1236/1237/1257…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
