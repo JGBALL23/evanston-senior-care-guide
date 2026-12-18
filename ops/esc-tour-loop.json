@@ -35453,21 +35453,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScAxgJM2DEpqHjaG4Q",
-   "utc": "2026-12-18T01:18Z",
+   "utc": "2026-12-18T01:19Z",
    "since_utc": "2026-12-18T00:56Z",
    "stock_ready_start": 146,
    "productive_min": 2,
    "time_s": {
     "planning": 258,
-    "tasks": 1113
+    "tasks": 1113,
+    "lab": 19
    },
-   "mark_utc": "2026-12-18T01:18:51Z",
+   "mark_utc": "2026-12-18T01:19:10Z",
    "current": {
-    "what": "discover:seekers",
-    "since_utc": "2026-12-18T01:15Z"
+    "what": "ACQ-1313",
+    "since_utc": "2026-12-18T01:19Z"
    },
    "deliverables": [
-    "review_packet:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md"
+    "review_packet:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md",
+    "lab:seekers built task:ACQ-1311, task:ACQ-1310"
    ]
   },
   "monitor": {
@@ -65353,10 +65355,10 @@
      "marker": null
     },
     "seekers": {
-     "last_utc": "2026-12-17T17:16Z",
-     "run": "cse_014eaiScuRZYPDZrmaSgH1G9",
+     "last_utc": "2026-12-18T01:19Z",
+     "run": "cse_014eaiScAxgJM2DEpqHjaG4Q",
      "project": null,
-     "result": "Lens seekers, 17 Dec 2026 (fifth seekers look since 14 Dec; angle not used before: what ranks for ten family queries this week and dated caregiver events 17 Dec-15 Jan on hosts' own pages). SOURCES READ TODAY (one sub-agent pass, web search summaries plus host pages): results for ten queries (assisted living / memory care Evanston, holiday respite North Shore, \"my mother can't live alone\" Illinois, discharge Evanston, holiday talk about assisted living, Illinois Senior HelpLine, caregiver group Evanston January 2027, Skokie senior services, Wilmette senior resources): directories (aplaceformo…",
+     "result": "Lens seekers, 18 Dec 2026 (cse_014eaiScAxgJM2DEpqHjaG4Q). Searches run today the way a family near Evanston would ('Evanston senior living holiday events December 2026 families caregivers workshop'; 'mom fell needs assisted living Evanston where to start'). Results: directories (caring.com, aplaceformom, seniorliving.org, seniorly, care.com) dominate the decision search; no family guide shows. Local venues found: the CJE Care Collective dementia-caregiver social hour at Evanston Public Library (next 26 Jan 2027, then 23 Mar 2027); a monthly dementia caregiver group listed at a senior communit…",
      "marker": null
     },
     "open-field": {
@@ -65386,6 +65388,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-18T01:19Z",
+     "run": "cse_014eaiScAxgJM2DEpqHjaG4Q",
+     "lens": "seekers",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1311",
+      "task:ACQ-1310"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens seekers, 18 Dec 2026 (cse_014eaiScAxgJM2DEpqHjaG4Q). Searches run today the way a family near Evanston would ('Evanston senior living holiday events December 2026 families caregivers workshop'; 'mom fell needs assisted living Evanston where to start'). Results: directories (caring.com, aplaceformom, seniorliving.org, seniorly, care.com) dominate the decision search; no family guide shows. Local venues found: the CJE Care Collective dementia-caregiver social hour at Evanston Public Library (next 26 Jan 2027, then 23 Mar 2027); a monthly dementia caregiver group listed at a senior community; EPL's community-organizations directory. Checked against our records: cje.net and epl.org domain hashes are already in ops/state.json (contacted), and the EPL directory was handled in pj23-directory-map (11 Dec) and growth.json. The NWS active alerts for Cook/Lake show no winter event today, so the banked winter posts wait. Candidates weighed: (1) a January caregiver-group mention via CJE (rejected: one email per organisation, already written to); (2) a directory listing push (rejected: done 11 Dec, measure first); (3) a new page for 'fell, now what' (rejected: parent-keeps-falling-at-home-illinois and hospital-discharge pages exist; the stroke guide built this session covers the rehab-to-placement step). Nothing new built in the lab; this session's built work is the stroke guide (ACQ-1311, branch claude/guide-stroke-assisted-living-illinois) and the transportation research (ACQ-1310)."
+    },
     {
      "utc": "2026-12-18T00:29Z",
      "run": "cse_014eaiSbXB5SbUMs1HJyviYk",
@@ -66121,19 +66137,6 @@
      "beyond_cadence": true,
      "minutes": 3,
      "result": "Lens search-demand, 14 Dec 2026 (no Search Console read newer than 9 Dec, so the evidence was today's search pages). Looked outside today (sub-agents): Google suggest and DuckDuckGo autocomplete for 15 local and decision seeds, checked against the live sitemap and main's h1 list; first results pages for 'memory care Evanston IL', 'assisted living Skokie IL' and 'what qualifies for assisted living Illinois'. Results: the two local queries are held by directories in all top 8 places (the City of Evanston dementia-friendly resource page at 10), the site in none; the qualifying query is held by an old federal PDF, trade-group PDFs and the statute and rule pages, with no page written for families. Candidates: (1) who an Illinois assisted living may accept: a section is queued as ACQ-1035, but a section on a page titled for what must be provided will not answer the query: KEPT as a dedicated guide; (2) memory care Evanston: PJ06 owns it, waits for its 16 Dec read; (3) Skokie and Wilmette assisted living: today's DEMAND topic (drafts c8d0b2d); (4) how to pay for assisted living in Illinois: the payment tool (PJ32) and its guides cover it; (5) when is it time / signs: guides live. Built: task ACQ-1056, a family-written guide for the qualifying question as a review PR against main from 15 Dec (today's three new guides are used: #308, #317, #318), coordinated with ACQ-1035 so the two pages do not repeat each other."
-    },
-    {
-     "utc": "2026-12-14T18:06Z",
-     "run": "cse_014eaiSc1xwrNH789e3gvq8V",
-     "lens": "objectives",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/research/q1-2-question-gaps-2026-12-14.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 3,
-     "result": "Lens objectives, 14 Dec 2026 (beyond cadence; earlier objectives reads today not repeated). Objective taken: Q1-2 (every decision-stage question an Evanston family searches has one page that answers it). Look outside today (sub-agent): searches for assisted living and memory care in Evanston, Skokie and Wilmette, Illinois Medicaid and cost questions, and tour-question pages (seniorliving.org Skokie and Wilmette pages, seniorly.com, miradorliving.com, thehacc.org, affordablehousingonline.com, caring.com memory-care questions, alz.org tip sheet, illinois.gov licensing page), checked against the live /guides/ index and sitemap. 21 questions covered; 4 not: (1) licensed assisted living in Skokie, Wilmette and neighbouring towns, and how to check a license: KEPT, local intent next to Evanston, IDPH is an official source; (2) shared housing vs assisted living establishment: dropped, niche, the license guide can carry it; (3) subsidized senior apartment waitlists: dropped for now, it does not lead toward an assisted living tour; (4) a memory care community's antipsychotic policy: dropped for now, no Illinois assisted living source found, needs a source read first. Built: DEMAND.md topic on drafts (commit c8d0b2d), for the build plan, not a fourth new guide today. Number: Search Console impressions for Skokie or Wilmette assisted living queries (baseline 0 recorded), read after the page is live."
     }
    ],
    "lenses": [
@@ -66273,7 +66276,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-18T00:29Z",
+    "last_utc": "2026-12-18T01:19Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
