@@ -34286,10 +34286,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-17T23:31Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc payload read 16 Dec 19:11Z)",
-  "picked": "none",
-  "why": "Worked: channel-yield sweep, stock (elder law used up), retrospective lab look (PJ21 parked), search and distribution planned +0"
+  "utc": "2026-12-18T00:02Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (GSC payload read 2026-12-16)",
+  "picked": "none worked; ACQ-848, ACQ-1009 waiting on owner (unchanged)",
+  "why": "Worked: demand +0, conversion +0, lab look (seekers) and lending-closet stock class found nothing new; stopped: no-worthwhile-work; resume: ACQ-1237 and project step 01:00Z"
  },
  "last_verified_action": "ACQ-1304 done 2026-12-17T21:57Z: Review PR #388 against main (claude/fide-snp-2027-mdsp, f56f5a1 + 96ed366). The FIDE SNP guide now says Illinois's Client Enrollment Services calls the dual-el…",
  "last_stop": {
@@ -35347,23 +35347,118 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSfAC8gbcc9ZE727vEc",
-   "utc": "2026-12-17T23:59Z",
-   "since_utc": "2026-12-17T23:56Z",
-   "stock_ready_start": 146,
-   "current": {
-    "what": "plan:conversion",
-    "since_utc": "2026-12-17T23:59Z"
-   },
-   "time_s": {
-    "planning": 181
-   },
-   "mark_utc": "2026-12-17T23:59:01Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSfAC8gbcc9ZE727vEc",
+    "start_utc": "2026-12-17T23:56Z",
+    "end_utc": "2026-12-18T00:02Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (GSC payload read 2026-12-16)",
+    "time_by_kind": {
+     "planning": 3,
+     "stock: nothing found": 3,
+     "close": 0
+    },
+    "helper": {
+     "calls": 28,
+     "chars": 85627,
+     "status_calls": 2,
+     "status_chars": 41388,
+     "status_file_calls": 1,
+     "status_file_chars": 9460,
+     "refused": 5
+    },
+    "refused_by": {
+     "project-discover: An empty sprint is the record of": 4,
+     "close: OPERATOR STOCK is short by 7 the": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 15665
+    },
+    "outcome": "Worked: demand +0, conversion +0, lab look (seekers) and lending-closet stock class found nothing new; stopped: no-worthwhile-work; resume: ACQ-1237 and project step 01:00Z",
+    "done": 0,
+    "changed": 3,
+    "tasks": "none worked; ACQ-848, ACQ-1009 waiting on owner (unchanged)",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-18T01:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 5.1,
+    "budget_used_hours_7d": 24.0,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "plan demand +0 (DEMAND Open full at 3; ACQ-1207/1236/1237/1257 wait for room); plan conversion +0 (tour-path steps under 30); other lanes planned 14:34-23:31Z on the same 16 Dec GSC read, not repeated; lab look seekers: 12+ outside pages read today (City bulletin 10 Dec, Dementia Friendly Evanston page, directories, North Shore and Cook County news), every trigger already covered by a live page, PR or dated task; stock class equipment lending closet screened, empty (pool used up); ACQ-1237 sources (Evanston RLTO on municode 403, City PDFs 404, ilga 403) still unreadable",
+    "resume_when": "ACQ-1237 and project step at 2026-12-18T01:00Z; sweeps draft-review and publish-ready at 01:25Z; package cut 14:00Z; a new Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-18T00:02Z",
+      "run": "cse_014eaiSfAC8gbcc9ZE727vEc",
+      "explorations": 0,
+      "avenue_classes": [],
+      "tasks_added": 0,
+      "skipped": "lab look recorded as refused by the helper's 10-minute floor: the look read 12+ outside pages in about 3 wall-clock minutes; not padded with idle time",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "local-seo"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 146,
+     "ready_end": 146,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 7 (first day to fill: 2026-12-22)",
+     "project discovery: lens local-seo",
+     "planning: build, publish, search, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSf8G3Qdkbp6vabeNmB",
     "start_utc": "2026-12-17T23:26Z",
@@ -43540,129 +43635,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdhidkc8pTAtRsYr6i",
-    "start_utc": "2026-12-14T19:09Z",
-    "end_utc": "2026-12-14T19:16Z",
-    "launch": "completion of cse_014eaiScETXHwXFTJLfAHGLN",
-    "time_by_kind": {
-     "lab": 7,
-     "close": 1
-    },
-    "helper": {
-     "calls": 30,
-     "chars": 72054,
-     "status_calls": 2,
-     "status_chars": 37799,
-     "refused": 3
-    },
-    "refused_by": {
-     "close: THE LAB IS OPEN a lens is": 1,
-     "project-discover: An empty sprint is the record of": 2
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "outreach"
-     ],
-     "annex_chars": 20256
-    },
-    "outcome": "Worked: 4 lab sprints built winter-safety posts P-WINTER (Evanston) and P-WINTER-SKO (Skokie), test X14, calendar spacing with S09; stopped: context-full; resume: next session at once",
-    "done": 0,
-    "changed": 4,
-    "tasks": "none ready (all queued wait on data to 15 Dec+ or on Joseph)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T19:44Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 6.2,
-    "budget_used_hours_7d": 28.3,
-    "productive_min": 6,
-    "deliverables": [
-     "lab:open-field built packet:ops/proposals/P-WINTER-2026-12-14.md",
-     "lab:retrospective built packet:ops/proposals/P-WINTER-2026-12-14.md",
-     "lab:experiments built packet:ops/experiments.md",
-     "lab:calendar built packet:ops/proposals/P-WINTER-2026-12-14.md"
-    ],
-    "stop_reason": "context-full",
-    "considered": "no meter shown; filled by: the 25k-character Airtable procedure, the first status (~30k with addenda and lab how), annexes keep/outreach/build, two sub-agent reports, growth.json and NEXT.md reads. Event waits ACQ-890/914/1009/1013/1019: no answers, left. Lab: open-field built P-WINTER; retrospective left for the wider test, built P-WINTER-SKO (only Skokie had an official snow-help fact; Wilmette, Winnetka, Glenview and Lincolnwood none; townships and chicago.gov unreadable); experiments built X14; calendar linked winter-weather moment and spacing with P-JAN-S09-L1 (no NWS alert ILZ014). Assets lens started: snow-program route already used (ACQ-511/647/727), not recorded (no outside look). …",
-    "resume_when": "at once: next session takes lens assets, lens operations (19:44Z), sweep operator-next (20:16Z), stock after 20:22Z",
-    "sweep_due_left": [],
-    "sessions_24h": 44,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "calendar",
-       "project": null
-      },
-      {
-       "lens": "experiments",
-       "project": null
-      },
-      {
-       "lens": "retrospective",
-       "project": null
-      },
-      {
-       "lens": "open-field",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "assets"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 226,
-     "ready_end": 226,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "packet:ops/proposals/P-WINTER-2026-12-14.md",
-      "packet:ops/experiments.md",
-      "packet:ops/proposals/P-WINTER-2026-12-14.md",
-      "packet:ops/proposals/P-WINTER-2026-12-14.md"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens assets",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-17T23:31Z",
+   "written_utc": "2026-12-18T00:02Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -43790,7 +43766,7 @@
    "merged_utc": "2026-12-17T15:30Z",
    "supervisor_note": "2026-12-17T15:30Z supervising session: #383 was merged as #385 without #384 (a list naming establishments in five neighbouring towns: the owner's yes is needed, as its own text says) and without #378 (what the State's record says about the four named Evanston establishments, in the title, the first lines and each row: the owner decides). #385 = #383's branch at ff8eefbf plus one ordinary revert of the merge of #378 (d1a41016); main bded404f, tree 6199c8ee = the tree my suites and browser gate ran on. #383 is closed. Both held pull requests stay open and are in excluded until the owner answers line D; do not open their changes as other pull requests."
   },
-  "next_discovery": "Next: ACQ-1237 and a project step at 18 Dec 01:00Z, sweeps draft-review and publish-ready at 01:25Z, the package cut at 14:00Z. Waiting on Joseph or the supervising session: ACQ-848 (Facebook test-post yield) and ACQ-1009 (tour-form view tagging, lettered decision).",
+  "next_discovery": "Next: ACQ-1237 and a project step at 18 Dec 01:00Z (ACQ-1237 still blocked: DEMAND Open full; Evanston RLTO and ilga unreadable from here), sweeps draft-review and publish-ready at 01:25Z, package cut 14:00Z. Waiting on Joseph or the supervising session: ACQ-848, ACQ-1009. For the supervising session: the Airtable Control row shows a check field saying PROCEDURE LENGTH IS 31559, VERIFIED CORE HAS 28860; and the lab-look 10-minute floor refused a look that read 12+ outside pages in about 3 minutes of wall-clock time.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -44838,7 +44814,7 @@
    "exhausted_base_hours": 3,
    "exhausted_max_hours": 6,
    "exhausted_until_utc": "",
-   "empty_streak": 2,
+   "empty_streak": 3,
    "log": [
     {
      "utc": "2026-12-17T21:19Z",
@@ -46398,16 +46374,12 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key explored before is accepted and marked as a repeat (say what is new with --new-evidence). Explore records are checks of what exists: they do not open the way to a close for no-worthwhile-work. That close needs one real lab look by this session (project_discovery.how, recorded with project-discover), or --fallback-skipped with the reason. No rest follows a conclusion (17 Dec 2026, helper v5.0, on the owner's words of that day).",
    "last_conclusion": {
-    "utc": "2026-12-17T21:20Z",
-    "run": "session_014eaiScvqeDVmRdy42pcHCp",
-    "explorations": 3,
-    "avenue_classes": [
-     "channels",
-     "needs",
-     "quality"
-    ],
+    "utc": "2026-12-18T00:02Z",
+    "run": "cse_014eaiSfAC8gbcc9ZE727vEc",
+    "explorations": 0,
+    "avenue_classes": [],
     "tasks_added": 0,
-    "skipped": "stock 7 short on 22 Dec cannot honestly be filled now: every class but congregation recorded used up 13-17 Dec; congregation answered 0 of 10 and waits on the PJ12 read of 22 Dec for a changed messag…",
+    "skipped": "lab look recorded as refused by the helper's 10-minute floor: the look read 12+ outside pages in about 3 wall-clock minutes; not padded with idle time",
     "rest_hours": 0
    },
    "exhausted_base_hours_was": 12,
@@ -66200,14 +66172,6 @@
    "since_utc": "2026-12-11T23:06Z",
    "log": [
     {
-     "utc": "2026-12-12T04:20Z",
-     "run": "cse_014eaiSeXBu9WpN66aN5eowt",
-     "class": "employer benefits desk",
-     "added": 1,
-     "ready": 129,
-     "note": "1 one-question email (NEIU HR, EAP lists elder care) for Fri 18 Dec; 17 of 18 employers out: no printed desk address, vendor-run EAP, domain written to before, or sites refusing reads"
-    },
-    {
      "utc": "2026-12-12T04:27Z",
      "run": "cse_014eaiSeXBu9WpN66aN5eowt",
      "class": "practice serving older adults",
@@ -66869,6 +66833,15 @@
      "empty": true,
      "ready": 146,
      "note": "17 Dec 23:5xZ: two web searches (Evanston, Skokie, Northbrook, Glenview, Wilmette elder law) gave mostly directories; pool-check: peckritchey.com in stock (em-1217m06), stotis-baird.com shipped (fm-1217s), jeffreystorylaw.com screened 13 Dec (no route); heartlandlawfirm.com (Glenview, Elder Law pra…"
+    },
+    {
+     "utc": "2026-12-18T00:02Z",
+     "run": "cse_014eaiSfAC8gbcc9ZE727vEc",
+     "class": "equipment lending closet",
+     "added": 0,
+     "empty": true,
+     "ready": 146,
+     "note": "18 Dec 00:0xZ: read SRA Lab Life Center lending-closet directory and a web search for North Shore loan closets (Highland Park, Northfield Twp, Vernon Twp, Bloom Twp listed); the near closets sit with village/township offices already written to (pool-check: cityhpil, mainetown, newtriertownship, nil…"
     }
    ],
    "rest_max_hours": 3,
@@ -68103,6 +68076,11 @@
      "v": "wrong domain",
      "c": "elder law and estate planning",
      "utc": "2026-12-17"
+    },
+    "e43dccad23863a09": {
+     "v": "wrong domain",
+     "c": "equipment lending closet",
+     "utc": "2026-12-18"
     }
    },
    "classes": {
@@ -68273,6 +68251,12 @@
      "used_up_utc": "2026-12-17T23:29Z",
      "tries": 1,
      "note": "17 Dec 23:5xZ: two web searches (Evanston, Skokie, Northbrook, Glenview, Wilmette elder law) gave mostly directories; pool-check: peckritchey.com in stock (em-1217m06), stotis-baird.com shipped (fm-1217s), jeffreystorylaw.com screened 13 D…"
+    },
+    "equipment-lending-closet": {
+     "class": "equipment lending closet",
+     "used_up_utc": "2026-12-18T00:02Z",
+     "tries": 1,
+     "note": "18 Dec 00:0xZ: read SRA Lab Life Center lending-closet directory and a web search for North Shore loan closets (Highland Park, Northfield Twp, Vernon Twp, Bloom Twp listed); the near closets sit with village/township offices already writte…"
     }
    },
    "days_ahead_was": 5,
