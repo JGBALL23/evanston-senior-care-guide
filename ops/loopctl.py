@@ -571,6 +571,43 @@ def strategy_brief(d, now):
 
 
 
+def status_digest(st, path):
+    """v5.1b (18 Dec 2026): what a session decides on, for its second and later status calls. The worker's own
+    ops/tools/status_digest.py (15 Dec) did this from outside and was used by some sessions only: on 18 Dec two
+    sessions read 127,000 and 135,000 characters of status in five and four calls. The whole status is in a file."""
+    def g(*ks):
+        v = st
+        for k in ks:
+            if not isinstance(v, dict):
+                return None
+            v = v.get(k)
+        return v
+    ids = lambda xs: [x.get("id") if isinstance(x, dict) else x for x in (xs or [])]
+    return {
+        "digest": "from its second status a session gets this digest; the whole status is in %s (read a field with "
+                  "python3 -c) and `status --full` prints it" % path,
+        "now": st.get("now"), "helper": st.get("helper"),
+        "lock": {"live": g("lock", "live"), "holder": g("lock", "holder")},
+        "work_now": st.get("work_now"), "eligible": st.get("eligible"), "budget_over": g("budget", "over"),
+        "window": {"open": g("window", "open"), "minutes_left": g("window", "minutes_left")},
+        "ready": [{"id": t.get("id"), "lane": t.get("lane") or t.get("workstream"), "p": t.get("priority"),
+                   "task": short(t.get("task") or t.get("title") or "", 90)}
+                  for t in (st.get("ready") or []) if isinstance(t, dict)],
+        "ready_next_session": ids(st.get("ready_next_session")),
+        "event_waits": ids(st.get("event_waits")), "recheck_due": ids(st.get("recheck_due")),
+        "open_items": len(st.get("open_items") or []), "scouts_due": len(st.get("scouts_due") or []),
+        "monitor_due": g("monitor", "due"), "plan": {"due": g("plan", "due"), "plannable": g("plan", "plannable")},
+        "sweep_due": ids(g("sweep", "due")), "fallback_due": g("fallback", "due"), "frontier_due": g("frontier", "due"),
+        "projects_due": g("projects", "due"),
+        "stock": {"due": g("stock", "due"), "short_by": g("stock", "short_by"), "fill_first": g("stock", "fill_first")},
+        "lab": {"due": g("project_discovery", "due"), "lens": g("project_discovery", "lens", "id")},
+        "package": {"due": g("package", "due"), "recut_due": g("package", "recut_due")},
+        "unshipped": {"due": g("unshipped", "due"), "without_task": g("unshipped", "without_task")},
+        "strategy_review_due": g("strategy", "review_due"), "annexes_read_first": g("annexes", "read_first"),
+        "next_due": (st.get("next_due") or [])[:4], "wake_minutes": st.get("wake_minutes"),
+    }
+
+
 def economy(st):
     """A long text is printed in full once per session; later status calls carry a pointer (status --full
     prints everything again). On 12 Dec a status was 26,000 characters, 17,000 of them the same standing
@@ -2457,6 +2494,17 @@ def main():
                 st["strategy"]["brief"] = strategy_brief(d, now)
         st["ledger"] = ledger_brief(ledger_load())
         economy(st)
+        sd2_ = side_get()
+        if (CTX.get("sid") and not CTX.get("full") and int(sd2_.get("status_calls") or 0) >= 1
+                and os.environ.get("ESCG_STATUS_TO_FILE") != "1"):
+            path_ = os.environ.get("ESCG_STATUS_FILE") or "/tmp/status.json"
+            try:
+                with open(path_, "w", encoding="utf-8") as fh_:
+                    json.dump(st, fh_, ensure_ascii=False, indent=1)
+            except OSError:
+                path_ = None
+            if path_:
+                out(status_digest(st, path_))
         out(st)
 
     if cmd == "method-add":
