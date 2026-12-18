@@ -35735,10 +35735,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-18T21:19Z",
-  "event": "Make controller: Make timer: recovery/waiting work/pickup; gsc read 2026-12-16",
-  "picked": "ACQ-1356 done, ACQ-1357 done, ACQ-1358 done",
-  "why": "Worked: compounding report tool, employer eldercare screen (failed hypothesis), Skokie other-language evidence (watch); stopped: no-worthwhile-work; resume: next Search Console read or reads of 21-26 Dec"
+  "utc": "2026-12-18T21:46Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
+  "picked": "ACQ-1359 done",
+  "why": "Worked: Celebrate Skokie post prepared; revenue recommendation (private table) verified and handed to the owner; stopped: no-worthwhile-work; resume: next sweeps 00:58Z or owner answers"
  },
  "last_verified_action": "ACQ-1359 done 2026-12-18T21:44Z: Post text P-SKOKIE prepared for Celebrate Skokie (public, about 8.6K members, never posted to; rule read 12 Dec: posts about Skokie only). It points to the Sko…",
  "last_stop": {
@@ -36797,25 +36797,144 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeZY3PGqYdoQMgbdkF",
-   "utc": "2026-12-18T21:45Z",
-   "since_utc": "2026-12-18T21:41Z",
-   "stock_ready_start": 106,
-   "time_s": {
-    "planning": 139,
-    "tasks": 43,
-    "lab: nothing found": 59
-   },
-   "mark_utc": "2026-12-18T21:45:01Z",
-   "productive_min": 0,
-   "deliverables": [
-    "post_text:ops/proposals/P-SKOKIE-2026-12-18.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-18T20:31Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeZY3PGqYdoQMgbdkF",
+    "start_utc": "2026-12-18T21:41Z",
+    "end_utc": "2026-12-18T21:46Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
+    "time_by_kind": {
+     "planning": 2,
+     "tasks": 1,
+     "lab: nothing found": 1,
+     "close": 1
+    },
+    "helper": {
+     "calls": 29,
+     "chars": 102318,
+     "status_calls": 1,
+     "status_chars": 44075,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 1
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 44 the": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 22273
+    },
+    "outcome": "Worked: Celebrate Skokie post prepared; revenue recommendation (private table) verified and handed to the owner; stopped: no-worthwhile-work; resume: next sweeps 00:58Z or owner answers",
+    "done": 1,
+    "changed": 4,
+    "tasks": "ACQ-1359 done",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-19T00:58Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 4.8,
+    "budget_used_hours_7d": 21.4,
+    "productive_min": 0,
+    "deliverables": [
+     "post_text:ops/proposals/P-SKOKIE-2026-12-18.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "What holds the business back today, by the numbers (outcomes --days 28): 112 qualified visitors, 6 tour-form views, 0 tour requests; search 22 clicks on 5,405 impressions, mostly national Medicare queries; Facebook link posts fading (exhausted-market); 262 emails gave about one visit per 50-100 sends. Revenue: none and no mechanism; this session moved the model lens to a recommendation in the private table that now waits on the owner's answers (MODEL needs-owner). Weighed: a FAMILIES-FAR-AWAY page (untested in the ledger) - not built now because 25 build-lane pages and about 20 review PRs already wait on the owner and a new guide adds to that pile before anything ships; a Celebrate Skokie p…",
+     "open": {
+      "operator stock": {
+       "basis": "low-value",
+       "why": "Short by 44 only for 23 Dec. Every class in the stock's own list gave nothing when screened 13-18 Dec, and the two new town pages' organisations are all on record (pool-check run now). Writing more first emails to used-…"
+      },
+      "project discovery": {
+       "basis": "owner-approval",
+       "why": "This session took the lens that matters most to his objectives now (model): the next step there is his answer on his employment position, a legal consultation and which lines are in scope. The retrospective lens was the…"
+      },
+      "planning": {
+       "basis": "low-value",
+       "why": "Distribution planned this session (+1, done). Search and partnerships were planned at 21:14Z today on the same evidence; build has 25 pages unshipped; other lanes wait on read dates (23 Dec Search Console, 21/24/26/27 D…"
+      },
+      "backlog discovery": {
+       "basis": "external-event",
+       "why": "The ledger's running approaches all have read dates between 21 Dec and 4 Jan; the frontier is not due (open 0, explored 991). New evidence arrives with the next Search Console read, the 21 Dec discharge read and the own…"
+      }
+     }
+    },
+    "considered": "plan distribution +1 (ACQ-1359); lab lens model worked in the private table (empty sprint in repo by design, ledger MODEL needs-owner); stock screened by pool-check on town-page domains (all taken); other lanes planned 21:14Z today; event waits ACQ-848, ACQ-1009 still waiting on the supervising session/owner; monitor not due (20:31Z)",
+    "resume_when": "sweeps draft-review/publish-ready at 2026-12-19T00:58Z; owner answers in the private table or package; Search Console read of 23 Dec",
+    "sweep_due_left": [],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-18T21:46Z",
+      "run": "cse_014eaiSeZY3PGqYdoQMgbdkF",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "model",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "retrospective"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 1,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens retrospective",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdMeQ3pJxGPh5sBwvH",
     "start_utc": "2026-12-18T21:11Z",
@@ -45220,117 +45339,10 @@
     },
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSemWNvNUkbvF89RZFF",
-    "start_utc": "2026-12-15T15:48Z",
-    "end_utc": "2026-12-15T15:53Z",
-    "launch": "completion of cse_014eaiSeP41jiixyNerZDVuL",
-    "time_by_kind": {
-     "planning": 2,
-     "projects": 1,
-     "discovery: nothing found": 3,
-     "close": 0
-    },
-    "helper": {
-     "calls": 38,
-     "chars": 77717,
-     "status_calls": 2,
-     "status_chars": 35691,
-     "refused": 2
-    },
-    "refused_by": {
-     "close: backlog discovery is due and this session": 2
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "fallback",
-      "keep",
-      "outreach"
-     ],
-     "annex_chars": 28061
-    },
-    "outcome": "Worked: 4 lane plans, operator-next sweep, PJ03 tag read and 2 avenues; nothing new passed the gate; stopped: no-worthwhile-work; resume: 19:32Z lens, 16 Dec 12:00Z package",
-    "done": 0,
-    "changed": 8,
-    "tasks": "none ready; PJ03 step recorded (waiting to 17 Dec 15:30Z)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-15T19:32Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.6,
-    "budget_used_hours_7d": 26.3,
-    "productive_min": 3,
-    "deliverables": [
-     "project:PJ03 execute"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "sweep operator-next +0 (Tuesday 15 Dec block not shipped at 15:50Z; list already ordered; brief set); plan publish +0 (all publish-ready pages on main or in #335/#339/#342), conversion +0 (no step near 30 visitors; #320-#338 just merged, windows start), demand +0 and build +0 (4 candidates: 3 covered, 1 gap with undated evidence, watch); PJ03 +48 h read: hol-lf-1213 about 4 genuine requests, fb-wil-1208 0; tag_read.py now classes GoogleOther as a bot; explore needs +0 (watch), quality +0 (package #328 links clean). Skipped: search, technical, distribution, partnerships lanes cooling until 17 Dec; ACQ-1063 and other tasks waiting on data until 16 Dec 12:00Z or later; project discovery lens o…",
-    "resume_when": "19:32Z project discovery lens operations; 20:57Z monitor; 21:48Z operator-next recheck after Tuesday's block ships; 16 Dec 12:00Z package cut and ACQ-1035/1042/1063/1069 ready",
-    "sweep_due_left": [],
-    "sessions_24h": 32,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 2,
-     "avenue_classes": [
-      "needs",
-      "quality"
-     ],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-15T15:53Z",
-      "run": "cse_014eaiSemWNvNUkbvF89RZFF",
-      "explorations": 2,
-      "avenue_classes": [
-       "needs",
-       "quality"
-      ],
-      "tasks_added": 0,
-      "skipped": "the third avenue class (search or channels) was explored at 15:26Z by the previous session (search-oxygen-copd, channels-nu-neighborhood-news) with no new evidence since; a repeat 30 minutes later wo…",
-      "rest_hours": 12
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 248,
-     "ready_end": 248,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 5,
-     "empty_minutes": 58,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "scouts: SC6"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-18T21:19Z",
+   "written_utc": "2026-12-18T21:46Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -72291,5 +72303,5 @@
   },
   "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
  },
- "next_discovery": "Next due: the Make Search Console read (about 23 Dec) for search, GEOGRAPHY and town pages; reads of ANSWER-TO-PLACEMENT and DISCHARGE on 21, 24 and 26 Dec; OTHER-LANGUAGES next step is an ACS PUMS read by age for Skokie. Waiting on Joseph: ACQ-848 (after-holiday post slots) and ACQ-1009 (tour-form view tag), COMMUNITY-NAME, LOCAL-PRESS, NEXTDOOR."
+ "next_discovery": "Next: sweeps draft-review and publish-ready at 00:58Z, asset-gaps and live-accuracy 02:38Z; window closes 04:00Z. Waits on Joseph: the revenue recommendation in the private table (MODEL), package decisions (lines C and D), 25 build-lane pages to publish. P-SKOKIE post ready for the operator."
 }
