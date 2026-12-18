@@ -801,48 +801,6 @@
    "found_utc": "2026-12-18T00:29Z",
    "not_before_utc": "2026-12-19T01:00Z",
    "note": "18 Dec 00:5xZ: worked at once. Confirmed from IDoA press release 25844 (28 Dec 2022): $10 sticker from 1 Jan 2023 under P.A. 102-0807. Current confirmation failed: ilga.gov statute 625 ILCS 5/3-806.3 and the Secretary of State fee page both answered 403 to this cloud session (WebFetch and curl); not retried. Two 2026 bills (SB3484, HB4843) appear in search results for the fee and were not readable. Needed: one read of the statute's current text (or ilsos.gov fees) from a session or browser that can open ilga.gov, then the one-sentence PR."
-  },
-  {
-   "id": "ACQ-1310",
-   "task": "Build guide on drafts from DEMAND.md Open topic added by the ESCG worker 2026-12-16 (open >30h, routine did not write it): 'My parent in Evanston can't drive anymore: how do they get to the doctor and around town' (Pace ADA paratransit and certification, Medicaid non-emergency medical rides for a parent at home, the City's Levy Center bus, Access Evanston taxi coupons / transportation debit card, NITA Reduced Fare and Ride Free), and when rides decide stay-home versus move. Slug senior-transportation-evanston.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:senior-transportation-evanston",
-   "evidence": "DEMAND.md Open line (drafts 9cf784f, 2026-12-16): search autocomplete 'evanston senior transportation', 'does medicare pay for senior transportation', 'elderly parent can t drive anymore' (2026-12-16); search results show only the City page and directories, no family guide. GSC 16 Nov-13 Dec has no transport query but the unsafe-driving guide got 49 impressions. No slug on main or drafts covers it (checked 18 Dec 2026).",
-   "expected_tour_acquisition_value": "A decision-stage page for Evanston families whose parent stopped driving, the moment many weigh staying home against moving; links to the tour path; feeds Q1-2.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "priority": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "Guide committed on drafts meeting ROUTINE.md with the five check lines and quotation checker all FOUND, topic moved to DEMAND.md Done in the same commit; review task queued for an independent reader.",
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-18T00:58Z",
-   "not_before_utc": "2026-12-18T12:00Z",
-   "note": "18 Dec 2026 (cse_014eaiScAxgJM2DEpqHjaG4Q): guide built from main bded404 on claude/guide-senior-transportation-evanston: first 4ef361c, final 2bf2a77 ('Rides for a Parent Who No Longer Drives in Evanston'); packet ops/reviews/senior-transportation-evanston.md ends Corrections verified (ACQ-1317 to ACQ-1321). Checks at 2bf2a77: test.js 837/837, check-guides.js 9436/0, citations 6 dead all pre-existing on main and not cited here, mobile-nav skipped (websockets missing); quotecheck 36/36. PR NOT opened: the owner's three-new-guides-a-day limit was reached on 17 Dec Chicago. Next: after 12:00Z count the day's new guides (this and ACQ-1311 stroke make two), then open the PR with the body in ops/improve/transport-pr-body-2026-12-18.md; if main moved, rebase-check the branch first. DEMAND.md line already moved to Done (drafts 13dd1e8). 12:1xZ 18 Dec (cse_014eaiSdWv1PtHvYY6zZDtXk): new Chicago day; no new-guide PR or drafts build yet today (0 of 3); made ready."
-  },
-  {
-   "id": "ACQ-1311",
-   "task": "Build guide as a review pull request against main from DEMAND.md Open topic added by the ESCG worker 2026-12-16 (open >30h, routine did not write it; its sources include 77 Ill. Adm. Code 295 on ilga.gov, not an allowed drafts host): 'My parent had a stroke: after the hospital and rehab, can they go home, move to assisted living in Illinois, or do they need a nursing home'. Slug stroke-assisted-living-or-nursing-home-illinois, on the pattern of the live heart-failure and Parkinson's guides.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:stroke-assisted-living-or-nursing-home-illinois",
-   "evidence": "DEMAND.md Open line (drafts 07faf41, 2026-12-16): search autocomplete 'assisted living for stroke patients', 'nursing home for stroke patients', 'long term care facilities for stroke patients' (16 Dec 2026); questions families asked in public on a caregiver forum (16 Dec 2026). No slug on main or drafts covers stroke (checked 18 Dec 2026; main has the heart-failure and Parkinson's equivalents).",
-   "expected_tour_acquisition_value": "Decision-stage page for families choosing between home, assisted living and nursing home after a parent's stroke, the moment a tour is next; feeds Q1-2.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "priority": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "Review PR against main with the guide meeting ROUTINE.md standards, five checks and quotation checker all FOUND; topic moved to DEMAND.md Done on drafts; independent reader check of the PR recorded.",
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-18T00:59Z",
-   "not_before_utc": "2026-12-18T12:00Z",
-   "note": "18 Dec 2026 (cse_014eaiScAxgJM2DEpqHjaG4Q): guide built and pushed to claude/guide-stroke-assisted-living-illinois, first commit 9c62948 from main bded404, final 22c4e3e after two correction rounds; packet Corrections verified (ACQ-1312 to ACQ-1316) (title 'After a Stroke: Home, Illinois Assisted Living or a Nursing Home?'). Checks: test.js 837/837; check-guides.js 9436 passed, 0 failed; check-citations.sh 6 dead, all pre-existing on main and not cited by this guide (the sixth, legalaidchicago, flaked and gave 200 to a direct curl); check-mobile-nav SKIPPED (websockets missing); quotecheck 49/49 FOUND at 22c4e3e, 8 pages, 0 unreadable. PR NOT opened: the owner's three-new-guides-a-day limit was reached on 17 Dec Chicago. Next: after 12:00Z, count the day's new guides, then open the PR with the body in ops/improve/stroke-pr-body-2026-12-18.md (already carries the reader results; update the quotecheck line to 49/49), and move the DEMAND.md stroke line to Done on drafts. DEMAND.md line moved to Done (drafts 13dd1e8). 12:1xZ 18 Dec (cse_014eaiSdWv1PtHvYY6zZDtXk): new Chicago day; no new-guide PR or drafts build yet today (0 of 3); made ready."
   }
  ],
  "completed": [
@@ -34600,6 +34558,60 @@
    },
    "done_utc": "2026-12-18T01:56Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1310",
+   "task": "Build guide on drafts from DEMAND.md Open topic added by the ESCG worker 2026-12-16 (open >30h, routine did not write it): 'My parent in Evanston can't drive anymore: how do they get to the doctor and around town' (Pace ADA paratransit and certification, Medicaid non-emergency medical rides for a parent at home, the City's Levy Center bus, Access Evanston taxi coupons / transportation debit card, NITA Reduced Fare and Ride Free), and when rides decide stay-home versus move. Slug senior-transportation-evanston.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:senior-transportation-evanston",
+   "evidence": "DEMAND.md Open line (drafts 9cf784f, 2026-12-16): search autocomplete 'evanston senior transportation', 'does medicare pay for senior transportation', 'elderly parent can t drive anymore' (2026-12-16); search results show only the City page and directories, no family guide. GSC 16 Nov-13 Dec has no transport query but the unsafe-driving guide got 49 impressions. No slug on main or drafts covers it (checked 18 Dec 2026).",
+   "expected_tour_acquisition_value": "A decision-stage page for Evanston families whose parent stopped driving, the moment many weigh staying home against moving; links to the tour path; feeds Q1-2.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Guide committed on drafts meeting ROUTINE.md with the five check lines and quotation checker all FOUND, topic moved to DEMAND.md Done in the same commit; review task queued for an independent reader.",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-18T00:58Z",
+   "not_before_utc": "2026-12-18T12:00Z",
+   "note": "18 Dec 2026 (cse_014eaiScAxgJM2DEpqHjaG4Q): guide built from main bded404 on claude/guide-senior-transportation-evanston: first 4ef361c, final 2bf2a77 ('Rides for a Parent Who No Longer Drives in Evanston'); packet ops/reviews/senior-transportation-evanston.md ends Corrections verified (ACQ-1317 to ACQ-1321). Checks at 2bf2a77: test.js 837/837, check-guides.js 9436/0, citations 6 dead all pre-existing on main and not cited here, mobile-nav skipped (websockets missing); quotecheck 36/36. PR NOT opened: the owner's three-new-guides-a-day limit was reached on 17 Dec Chicago. Next: after 12:00Z count the day's new guides (this and ACQ-1311 stroke make two), then open the PR with the body in ops/improve/transport-pr-body-2026-12-18.md; if main moved, rebase-check the branch first. DEMAND.md line already moved to Done (drafts 13dd1e8). 12:1xZ 18 Dec (cse_014eaiSdWv1PtHvYY6zZDtXk): new Chicago day; no new-guide PR or drafts build yet today (0 of 3); made ready.",
+   "result": "Review PR #389 opened against main from claude/guide-senior-transportation-evanston at 2bf2a77 (main still bded404, branch up to date): 'Rides for a Parent Who No Longer Drives in Evanston'. Body from ops/improve/transport-pr-body-2026-12-18.md: checks test.js 837/837, check-guides 9436/0, citations 6 dead all pre-existing, mobile-nav skipped, quotecheck 36/36; packet ops/reviews/senior-transportation-evanston.md ends Corrections verified. First of today's three new pages (18 Dec Chicago). Not merged.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #389"
+   },
+   "done_utc": "2026-12-18T12:13Z"
+  },
+  {
+   "id": "ACQ-1311",
+   "task": "Build guide as a review pull request against main from DEMAND.md Open topic added by the ESCG worker 2026-12-16 (open >30h, routine did not write it; its sources include 77 Ill. Adm. Code 295 on ilga.gov, not an allowed drafts host): 'My parent had a stroke: after the hospital and rehab, can they go home, move to assisted living in Illinois, or do they need a nursing home'. Slug stroke-assisted-living-or-nursing-home-illinois, on the pattern of the live heart-failure and Parkinson's guides.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:stroke-assisted-living-or-nursing-home-illinois",
+   "evidence": "DEMAND.md Open line (drafts 07faf41, 2026-12-16): search autocomplete 'assisted living for stroke patients', 'nursing home for stroke patients', 'long term care facilities for stroke patients' (16 Dec 2026); questions families asked in public on a caregiver forum (16 Dec 2026). No slug on main or drafts covers stroke (checked 18 Dec 2026; main has the heart-failure and Parkinson's equivalents).",
+   "expected_tour_acquisition_value": "Decision-stage page for families choosing between home, assisted living and nursing home after a parent's stroke, the moment a tour is next; feeds Q1-2.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Review PR against main with the guide meeting ROUTINE.md standards, five checks and quotation checker all FOUND; topic moved to DEMAND.md Done on drafts; independent reader check of the PR recorded.",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-18T00:59Z",
+   "not_before_utc": "2026-12-18T12:00Z",
+   "note": "18 Dec 2026 (cse_014eaiScAxgJM2DEpqHjaG4Q): guide built and pushed to claude/guide-stroke-assisted-living-illinois, first commit 9c62948 from main bded404, final 22c4e3e after two correction rounds; packet Corrections verified (ACQ-1312 to ACQ-1316) (title 'After a Stroke: Home, Illinois Assisted Living or a Nursing Home?'). Checks: test.js 837/837; check-guides.js 9436 passed, 0 failed; check-citations.sh 6 dead, all pre-existing on main and not cited by this guide (the sixth, legalaidchicago, flaked and gave 200 to a direct curl); check-mobile-nav SKIPPED (websockets missing); quotecheck 49/49 FOUND at 22c4e3e, 8 pages, 0 unreadable. PR NOT opened: the owner's three-new-guides-a-day limit was reached on 17 Dec Chicago. Next: after 12:00Z, count the day's new guides, then open the PR with the body in ops/improve/stroke-pr-body-2026-12-18.md (already carries the reader results; update the quotecheck line to 49/49), and move the DEMAND.md stroke line to Done on drafts. DEMAND.md line moved to Done (drafts 13dd1e8). 12:1xZ 18 Dec (cse_014eaiSdWv1PtHvYY6zZDtXk): new Chicago day; no new-guide PR or drafts build yet today (0 of 3); made ready.",
+   "result": "Review PR #390 opened against main from claude/guide-stroke-assisted-living-illinois at 22c4e3e (main still bded404, branch up to date): 'After a Stroke: Home, Illinois Assisted Living or a Nursing Home?'. Body from ops/improve/stroke-pr-body-2026-12-18.md (quotecheck line already 49/49): test.js 837/837, check-guides 9436/0, citations 6 dead all pre-existing, mobile-nav skipped; packet Corrections verified; DEMAND.md line on drafts already Done (13dd1e8). Second of today's three new pages. Not merged.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #390"
+   },
+   "done_utc": "2026-12-18T12:13Z"
   }
  ],
  "blocked": [],
@@ -34610,7 +34622,7 @@
   "picked": "none (monitor pass only)",
   "why": "Night watch: monitoring only; site OK, 0 tour requests, 13 open PRs dirty vs main noted for the package cut; stopped: no-worthwhile-work (window closed); resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1321 done 2026-12-18T01:56Z: Independent reader (agent with a fresh context, this session) checked the one sentence 2bf2a77 changed: now scoped to Original Medicare, matching medicare.gov …",
+ "last_verified_action": "ACQ-1311 done 2026-12-18T12:13Z: Review PR #390 opened against main from claude/guide-stroke-assisted-living-illinois at 22c4e3e (main still bded404, branch up to date): 'After a Stroke: Home,…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35667,13 +35679,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdWv1PtHvYY6zZDtXk",
-   "utc": "2026-12-18T12:12Z",
+   "utc": "2026-12-18T12:13Z",
    "since_utc": "2026-12-18T12:12Z",
    "stock_ready_start": 146,
    "time_s": {
-    "tasks": 29
+    "tasks": 64
    },
-   "mark_utc": "2026-12-18T12:12:29Z"
+   "mark_utc": "2026-12-18T12:13:04Z",
+   "deliverables": [
+    "publish_pr:PR #389",
+    "publish_pr:PR #390"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -44238,9 +44254,11 @@
      359,
      360,
      377,
-     387
+     387,
+     389,
+     390
     ],
-    "owner_open": 21,
+    "owner_open": 23,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-18T01:00Z",
     "last_plan_result": "18 Dec 2026: DEMAND.md Open on drafts holds 3 worker-added topics; two open >30h without the 6 AM routine writing them (transportation 9cf784f 16 Dec 12:54Z; stroke 07faf41 16 Dec 14:06Z). Both pass the gate (public search-autocomplete and forum evidence, no slug on main or drafts). Added ACQ-1310 …",
