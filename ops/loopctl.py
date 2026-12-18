@@ -161,7 +161,39 @@ IDLE_WAKE_FLOOR = 120
 #     only a run of sprints that built nothing rests the lab;
 #   - the limit of a day is planner/budget_hours_per_day (16) and nothing else. The subscription's own limit
 #     is watched by Make (scenario ESCG Usage Limit Watch), which writes to the owner at once.
-HELPER_VERSION = "5.0.1 (17 Dec 2026)"
+# THE STOP STANDARD AND THE WIDER FIELD, v5.1 (18 Dec 2026). The owner, 18 Dec 2026, in a fresh conversation in which he
+# had the whole system audited (his words are in owner_decisions under that date and in ops/GOVERNANCE.md):
+# "An empty queue, completed assignment, unsuccessful strategy, exhausted outreach category or single unsuccessful research
+# attempt is insufficient by itself to conclude that no worthwhile work exists." "When existing work is exhausted,
+# independently reconsider the business's current constraints and alternative approaches." "Continue when worthwhile
+# authorized opportunities remain. Stop when further work genuinely offers insufficient expected business value, requires
+# unavailable evidence, depends on external events, reaches a real resource limitation or requires owner approval."
+# "Never manufacture activity, redundant research, unnecessary website changes or low-value deliverables to occupy time."
+# "Allow promising new hypotheses to proceed through inexpensive, measurable experiments even when historical performance
+# data does not yet exist." "Do not independently introduce permanent restrictions, arbitrary cooldowns, quotas, research
+# caps, eligibility barriers or mandatory activity requirements that I have not authorized."
+# THE AUDIT of that day (ops/research/audit-2026-12-18.md): in the 24 hours to 17:00Z, 28 sessions held 6 h 14 min; 27
+# closed with no-worthwhile-work, 18 of them after recording deliverables; every close since v5.0 left four or five kinds
+# of work eligible; the next session, a median 25 minutes later, built something in two cases of three. Twelve verified
+# pull requests had been unmergeable for a day and appeared in no list of work. Each start read about 160,000 characters
+# before working. WHAT CHANGED HERE:
+#   - close: a close for lack of work, while work is open, carries a STOP STATEMENT (--stop-file): what was reconsidered
+#     and, for each kind of open work, which of his five reasons holds today. A statement of judgment: no count, no
+#     minutes, no forced sprint. The session record keeps it, and every session gets a class (report).
+#   - project-discover: the ten-minute floor for an empty look is gone (an unlisted wait of 12 Dec): a look is recorded
+#     with its minutes as they were.
+#   - add: an EXPERIMENT (hypothesis, test, metric, read_when, stop_rule) needs no history and is not held to the score
+#     floor; a lane with much unshipped work no longer refuses tasks (the limit of 27 Nov was the supervising
+#     session's and stood in no list): status shows the unshipped work instead, and shipping it is eligible work.
+#   - unshipped / unshipped-queue: verified pull requests the package left out for a conflict with main are work
+#     (RE-CUT ON MAIN), not a footnote.
+#   - ledger / ledger-set: ops/strategy/LEDGER.json, one entry per approach: what was tried, what came of it, whether
+#     the execution failed, the hypothesis failed or the market is used up, what is unknown, what would reopen it.
+#   - report: the owner's measures, each on its own line (execution in 24 hours and in the working day, productive,
+#     research, idle, deliverables, strategies, experiments, visits, inquiries, tour requests, placements, revenue).
+#   - PD_LENSES: two sentences that the list of 17 Dec named as removed were still in the built-in lenses; gone.
+# UNDO: git revert of the commit that carries this text; the state keeps every earlier text beside the new one.
+HELPER_VERSION = "5.1 (18 Dec 2026)"
 # v4.12.4: STATUS CHARACTERS ARE COUNTED WHERE THEY ARE READ (worker's proposal of 16 Dec 2026, lens operations). The digest
 # script (ops/tools/status_digest.py) runs status with ESCG_STATUS_TO_FILE=1, keeps the full JSON in a file and prints about
 # 1,200 characters. Such a call now adds STATUS_DIGEST_CHARS to status_chars and to chars, and its full length to
@@ -235,6 +267,33 @@ FB_MIN_AVENUES, FB_RECHECK_DAYS, FB_BASE_H, FB_MAX_H, FB_LOG_KEEP = 3, 14, 12, 9
 HANDOFF_SESSIONS_24H = None   # no cap on sessions in 24 hours unless planner/handoff_sessions_24h sets one
 PKG_WINDOW = ("05:00", "10:30")
 NO_WORK_REASONS = ("no-worthwhile-work", "approval-pending")
+# v5.1: the owner's five reasons to stop (18 Dec 2026), as words a stop statement uses for each kind of open work
+STOP_BASES = ("low-value", "needs-evidence", "external-event", "resource-limit", "owner-approval")
+STOP_BASES_MEAN = {"low-value": "further work on it offers insufficient expected business value today (say why)",
+                   "needs-evidence": "it requires evidence that is not available yet (say which and when)",
+                   "external-event": "it depends on an event outside the worker (a date, a reply, a merge, a read: say which)",
+                   "resource-limit": "a real resource limit holds it (time left, context, a usage limit, a page or send limit of the owner's)",
+                   "owner-approval": "it needs the owner (say where the recommendation for him stands)"}
+STOP_RECONSIDERED_MIN, STOP_WHY_MIN = 200, 40
+EXPERIMENT_KEYS = ("hypothesis", "test", "metric", "read_when", "stop_rule")
+LEDGER_STATUSES = ("untested", "running", "working", "failed-execution", "failed-hypothesis", "exhausted-market",
+                   "needs-owner", "parked")
+LEDGER_NEED = ("id", "approach", "status", "tried", "result", "why", "unknown", "reopen_when")
+UNSHIPPED_HOW = (
+    "RE-CUT ON MAIN (v5.1, 18 Dec 2026). A verified pull request that conflicts with main in a source file is never "
+    "resolved by hand inside a merge; it is cut again from main. (1) Clone main to /tmp/recut and create "
+    "claude/<old-branch>-r2 from origin/main (r3 if r2 exists). (2) Re-apply only what the old pull request itself added "
+    "or changed (git diff $(git merge-base origin/main OLD) OLD shows it): its entries, its page text, its tests, word for "
+    "word. Where both sides only add entries, keep both (SOURCES-LIST UNION). Where the build's own rules force a choice "
+    "that is not a sentence, a figure, a title or a source (a related-guide slot, the order of links, an entry in a host "
+    "list), make the choice the build accepts and name it in the pull request. Never reword a sentence, change a figure "
+    "or drop a source to make it fit: if the page text itself collides with a newer verified change to the same passage, "
+    "finish the task with that verdict and name the sentence. (3) python build-guides.py, every suite, the browser gate "
+    "where ANNEX build asks for it. (4) INDEPENDENT READER (ANNEX review): the reader compares the built page of the old "
+    "head with the new one and confirms that every sentence, figure, title and source is identical; differences in "
+    "related links or cards are listed. (5) Open the new review pull request (the old title plus ' (re-cut on main)', the "
+    "old number in its body), add it to its lane's open_prs, add the old number to controller/package/superseded and take "
+    "it out of controller/package/out. Never force-push and never close the old pull request.")
 TS = re.compile(r"^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})(?::(\d{2})(?:\.\d+)?)?Z$")
 DATE_KEYS = ("not_before_utc", "recheck_utc")
 WAIT_KEYS = ("not_before", "waiting_for", "why_blocked", "depends_on", "done_when")
@@ -380,7 +439,7 @@ ANNEX_NAMES = ("monitor", "keep", "fallback", "review", "build", "package", "out
 HANDOVER_EMPTY = 3
 REVIEW_KEYS = ("review", "rereview", "verify", "verify-live", "reverify", "correct", "correct-live", "audit",
                "additions", "fix-round")
-BUILD_KEYS = ("build", "build-pr", "improve", "publish", "publish-batch", "demand", "refresh-pr", "fix",
+BUILD_KEYS = ("build", "build-pr", "improve", "publish", "publish-batch", "demand", "refresh-pr", "recut-pr", "fix",
               "after-merge", "reply-fix")
 BUILD_LANES = ("build", "publish", "demand", "improve")
 ANNEX_GATED = ("start", "monitor-done", "explore", "frontier-add", "plan-done", "stock-batch", "project-discover")
@@ -497,7 +556,10 @@ def strategy_brief(d, now):
     today = now.strftime("%Y-%m-%d")
     q = next((x for x in (s_.get("quarters") or [])
               if isinstance(x, dict) and str(x.get("from")) <= today <= str(x.get("to"))), None)
-    return {"north_star": s_.get("north_star"), "time_split": s_.get("time_split"),
+    oo_ = s_.get("owner_objectives") if isinstance(s_.get("owner_objectives"), dict) else None
+    return {"owner_objectives": ({"said": oo_.get("said_utc"), "words": oo_.get("words"),
+                                 "against_the_plan": short(oo_.get("against_the_plan") or "", 420)} if oo_ else None),
+            "north_star": s_.get("north_star"), "time_split": s_.get("time_split"),
             "quarter": ({"id": q.get("id"), "theme": q.get("theme"),
                          "objectives": ["%s %s" % (o.get("id"), short(o.get("text") or "", 110))
                                         for o in (q.get("objectives") or []) if isinstance(o, dict)]} if q else None),
@@ -663,11 +725,14 @@ def plan_view(d, now, pipeline):
         cool, cooling = None, False        # v5.0: no planning cooldown (owner, 17 Dec 2026)
         mine_ = bool(holder_) and ln.get("last_plan_run") == holder_
         live = sum(1 for t in queue if t.get("status") in (READY, WAIT_DATA) and lane_of(t) == lid)
+        # v5.1 (owner, 18 Dec 2026: no eligibility barrier he did not authorize): the limit of items waiting on a merge
+        # was the supervising session's (27 Nov) and stood in no list of 17 Dec. It closes nothing any more:
+        # "saturated" stays false for every reader of this view, and the count is shown as unshipped work.
         lanes.append({"id": lid, "order": ln.get("order"), "enabled": bool(ln.get("enabled", True)),
                       "owner_wip": wip, "wip_limit": limit, "in_package": packed,
-                      "saturated": wip >= limit, "cooling_until": fmt(cool) if cooling else None,
+                      "saturated": False, "unshipped": wip, "cooling_until": fmt(cool) if cooling else None,
                       "live_tasks": live, "last_planned_utc": ln.get("last_planned_utc") or None,
-                      "plannable": bool(ln.get("enabled", True)) and wip < limit and not mine_,
+                      "plannable": bool(ln.get("enabled", True)) and not mine_,
                       "planned_this_session": mine_,
                       "_cool": cool if cooling else None})
     plannable = [x["id"] for x in lanes if x["plannable"]]
@@ -1044,8 +1109,9 @@ PD_LENSES = (
                  "professionals, employers and congregations, and the public pages of every institution you consider.",
      "question": "Which class of intermediary that meets Evanston and North Shore families at the decision point "
                  "shows evidence of reach and has a published route that has not been developed into a project? Has "
-                 "the event that reopens a watch verdict happened? A class with eight or more shipped actions and "
-                 "no response stays closed."},
+                 "the event that reopens a watch verdict happened? For a class that gave "
+                 "nothing, the ledger says whether the execution failed, the hypothesis failed or the pool is used up, "
+                 "and what would reopen it (python3 ops/loopctl.py ledger)."},
     {"id": "search-demand", "cadence_hours": 168, "marker": "search_console_read",
      "name": "Search demand the site already touches",
      "evidence": "The newest Search Console read in ops/cloud.json (scoreboard.search_console_queries and "
@@ -1067,8 +1133,8 @@ PD_LENSES = (
                  "assessment starts, tour-form views) since this lens was last examined, and the Netlify "
                  "observability tool for the last 24 hours.",
      "question": "Which source or page already brings genuine local visitors and deserves a project that multiplies "
-                 "it? Which page receives visitors and offers them no next step toward the tour path? A conversion "
-                 "change waits until 30 genuine visitors have reached the step; measuring it does not."},
+                 "it? Which page receives visitors and offers them no next step toward the tour path? The tour "
+                 "form and the assessment are the owner's until his reviews at 25, 50 and 100 genuine tour-form views."},
     {"id": "calendar", "cadence_hours": 336, "name": "Dated moments in the next 75 days",
      "evidence": "strategy/calendar and the official pages that set dates in the next 75 days (enrollment periods, "
                  "benefit and rule changes on 1 January, tax season, winter and holiday patterns), read by you today.",
@@ -1202,6 +1268,241 @@ def project_discovery_view(d, now, run=None, room=True, projects_due=False, fron
             "_later": later}
 
 
+def unshipped_view(d):
+    """v5.1: verified work that cannot reach the site as it stands. The package cut names under controller/package/out
+    the pull requests it left out; those left out for a conflict with main stay unmergeable until someone cuts them
+    again from main (on 18 Dec 2026 twelve had waited a day and stood in no list of work). due while one of them has
+    no live task keyed recut-pr:<n>. Read only."""
+    pk = (d.get("controller") or {}).get("package")
+    pk = pk if isinstance(pk, dict) else {}
+    gone = {n for k_ in ("superseded", "excluded") for n in (pk.get(k_) or []) if isinstance(n, int) and not isinstance(n, bool)}
+    live = {norm_key(str(t.get("key") or "")) for t in (d.get("queue") or [])
+            if isinstance(t, dict) and t.get("status") in (READY, WAIT_DATA, WAIT_OWNER)}
+    done = {norm_key(str(t.get("key") or "")) for t in (d.get("completed") or [])[-400:] if isinstance(t, dict)}
+    stuck = []
+    for o in (pk.get("out") or []):
+        if not isinstance(o, dict):
+            continue
+        n = o.get("n")
+        why = str(o.get("why") or "")
+        if not isinstance(n, int) or isinstance(n, bool) or n in gone:
+            continue
+        if "conflict" not in why.lower() and "refresh on main" not in why.lower():
+            continue        # left out for this cut only (it collides with a pull request inside the package): next cut takes it
+        key = norm_key("recut-pr:%d" % n)
+        stuck.append({"pr": n, "why": short(why, 120), "task": "queued" if key in live else ("worked" if key in done else None)})
+    todo = [s_["pr"] for s_ in stuck if not s_["task"]]
+    cfg = (d.get("planner") or {}).get("unshipped")
+    how = cfg.get("how") if isinstance(cfg, dict) and isinstance(cfg.get("how"), str) and cfg.get("how").strip() else UNSHIPPED_HOW
+    return {"stuck": stuck, "without_task": todo, "due": bool(todo),
+            "next": ("python3 ops/loopctl.py unshipped-queue adds one ready task per pull request (key recut-pr:<n>)" if todo else None),
+            "how": how if todo else None}
+
+
+def session_class(stop_reason, nxt, tb, deliverables, done, changed):
+    """v5.1 (owner, 18 Dec 2026: "A session that produced meaningful work and subsequently exhausted its available
+    opportunities must be distinguishable from a genuinely unproductive session."). One word per session."""
+    tb = tb if isinstance(tb, dict) else {}
+    kinds_ = [k for k in tb if k != "close"]
+    if kinds_ and all(k == "monitor" for k in kinds_) and not deliverables and not done:
+        return "monitor-only"
+    if nxt == "yes":
+        return "continuing"
+    if stop_reason in NO_WORK_REASONS:
+        return "productive-then-exhausted" if (deliverables or done > 0) else "searched-nothing"
+    if stop_reason == "time":
+        return "worked-to-time"
+    if stop_reason in ("context-full", "usage-limit", "usage-reserve", "store-error", "permission-refused", "permission", "handover"):
+        return "cut-short" if (deliverables or done > 0 or changed > 0) else "cut-short-nothing-built"
+    return "other"
+
+
+def open_kinds(st):
+    """The kinds of open work a stop statement answers for: eligible_work without the monitoring pass."""
+    kinds = []
+    for w_ in eligible_work(st):
+        k_ = w_.split(":")[0].strip().lower()
+        if k_ != "monitoring pass" and k_ not in kinds:
+            kinds.append(k_)
+    return kinds
+
+
+def stop_statement(path, kinds):
+    """v5.1 THE STOP STANDARD: read and check the stop file. Returns (record, problems). It checks that the
+    statement is there and complete; whether it is true is read afterwards in the record (report, stop_quality)."""
+    if not path:
+        return None, ["no --stop-file was given"]
+    try:
+        with open(path, encoding="utf-8") as fh:
+            sf = json.load(fh)
+    except (OSError, ValueError, UnicodeDecodeError) as e:
+        return None, ["the stop file could not be read as JSON: %s" % e]
+    if not isinstance(sf, dict):
+        return None, ["the stop file must hold one JSON object"]
+    problems = []
+    rec = str(sf.get("reconsidered") or "").strip()
+    if len(rec) < STOP_RECONSIDERED_MIN:
+        problems.append("reconsidered: say what holds the business back today by the numbers and which other approaches "
+                        "you weighed (at least %d characters; it has %d)" % (STOP_RECONSIDERED_MIN, len(rec)))
+    given = sf.get("open") if isinstance(sf.get("open"), dict) else {}
+    given = {str(k).strip().lower(): v for k, v in given.items()}
+    kept = {}
+    for k_ in kinds:
+        e_ = given.get(k_)
+        if not isinstance(e_, dict):
+            problems.append("open[%r] is missing" % k_)
+            continue
+        basis, why = str(e_.get("basis") or "").strip().lower(), str(e_.get("why") or "").strip()
+        if basis not in STOP_BASES:
+            problems.append("open[%r].basis must be one of %s" % (k_, " | ".join(STOP_BASES)))
+        if len(why) < STOP_WHY_MIN:
+            problems.append("open[%r].why: the reason for this kind of work today (at least %d characters)" % (k_, STOP_WHY_MIN))
+        kept[k_] = {"basis": basis, "why": short(why, 220)}
+    return {"reconsidered": short(rec, 700), "open": kept}, problems
+
+
+def ledger_path():
+    return os.path.join(CTX.get("loopdir") or "ops", "strategy", "LEDGER.json")
+
+
+def ledger_load():
+    try:
+        with open(ledger_path(), encoding="utf-8") as fh:
+            led = json.load(fh)
+    except (OSError, ValueError):
+        return {"about": "", "entries": []}
+    if not isinstance(led, dict) or not isinstance(led.get("entries"), list):
+        return {"about": "", "entries": []}
+    return led
+
+
+def ledger_brief(led):
+    """A few characters per approach: what the status and a session at the end of its list need."""
+    from collections import Counter
+    es = [e for e in led.get("entries") or [] if isinstance(e, dict)]
+    return {"entries": len(es), "by_status": dict(Counter(str(e.get("status")) for e in es)),
+            "untested": [e.get("id") for e in es if e.get("status") == "untested"][:20],
+            "needs_owner": [e.get("id") for e in es if e.get("status") == "needs-owner"][:20],
+            "read": "python3 ops/loopctl.py ledger (one line each) | ledger ID (one in full) | ledger-set --from FILE"}
+
+
+def report_view(d, now, cloud):
+    """v5.1 (owner, 18 Dec 2026, PERFORMANCE MEASUREMENT): each of his measures on its own line. Read only.
+    Execution is session time; productive, research and overhead split it by the kind each record carries;
+    idle is the time of the working day with no session. Results come from the scoreboard and are never estimated."""
+    from collections import Counter
+    c = d.get("controller") or {}
+    pl = d.get("planner") or {}
+    ss = []
+    for s_ in c.get("sessions") or []:
+        a0, b0 = parse_ts(s_.get("start_utc")), parse_ts(s_.get("end_utc"))
+        if a0 and b0:
+            ss.append((a0, b0, s_))
+    lk = c.get("lock") or {}
+    live0 = parse_ts(lk.get("since_utc") or lk.get("utc")) if lk.get("holder") else None
+
+    def span(lo, hi):
+        """Sessions overlapping [lo, hi): minutes inside it, and the records that ended inside it."""
+        mins, rows = 0.0, []
+        for a0, b0, s_ in ss:
+            ov = (min(b0, hi) - max(a0, lo)).total_seconds() / 60
+            if ov > 0 or (a0 == b0 and lo <= a0 < hi):
+                mins += max(0.0, ov)
+                if lo <= b0 <= hi:
+                    rows.append(s_)
+        if live0 is not None and live0 < hi:
+            mins += max(0.0, (min(now, hi) - max(live0, lo)).total_seconds() / 60)
+        return mins, rows
+
+    day = now - dt.timedelta(hours=24)
+    m24, r24 = span(day, now)
+    kinds = Counter()
+    for s_ in r24:
+        for k_, v_ in (s_.get("time_by_kind") or {}).items():
+            kinds[k_] += int(v_ or 0)
+    productive = sum(v for k, v in kinds.items() if k in ("tasks", "stock", "projects", "monitor", "package"))
+    research = sum(v for k, v in kinds.items() if k.split(":")[0] in ("lab", "discovery", "planning") or k == "stock" + NOTHING)
+    nothing = sum(v for k, v in kinds.items() if k.endswith(NOTHING))
+    recorded = sum(kinds.values())
+    overhead = max(0, int(round(m24)) - recorded) + kinds.get("close", 0)
+    classes = Counter()
+    for s_ in r24:
+        classes[s_.get("class") or session_class(s_.get("stop_reason"), s_.get("next"), s_.get("time_by_kind"),
+                                                 s_.get("deliverables") or [], int(s_.get("done") or 0),
+                                                 int(s_.get("changed") or 0))] += 1
+    deliv = Counter()
+    for s_ in r24:
+        for x in s_.get("deliverables") or []:
+            deliv[str(x).split(":")[0]] += 1
+    done24 = [t for t in d.get("completed") or [] if (parse_ts(t.get("done_utc")) or day) > day]
+    # the working day
+    wd = None
+    cfg = window_cfg(d)
+    if cfg is not None:
+        is_open, o, cl, nxt = window_times(cfg, now)
+        end = min(now, cl)
+        wm, wr = span(o, end)
+        elapsed = max(0.0, (end - o).total_seconds() / 60)
+        wd = {"opened_utc": fmt(o), "closes_utc": fmt(cl), "open_now": bool(is_open),
+              "elapsed_minutes": int(round(elapsed)), "execution_minutes": int(round(wm)),
+              "idle_minutes": int(round(max(0.0, elapsed - wm))),
+              "share_of_elapsed_in_sessions": round(wm / elapsed, 2) if elapsed else None, "sessions_closed": len(wr)}
+    # the stop statements of the day and what followed them
+    closes = [s_ for s_ in r24 if s_.get("stop_reason") in NO_WORK_REASONS and s_.get("class") != "monitor-only"]
+    stated = [s_ for s_ in closes if isinstance(s_.get("stop"), dict)]
+    bases = Counter(e_.get("basis") for s_ in stated for e_ in (s_["stop"].get("open") or {}).values() if isinstance(e_, dict))
+    order = sorted(ss, key=lambda x: x[0])
+    followed = 0
+    for a0, b0, s_ in order:
+        if s_ not in closes:
+            continue
+        nx = next((x for x in order if x[0] >= b0 and x[2] is not s_), None)
+        if nx and (nx[0] - b0) <= dt.timedelta(minutes=60) and (nx[2].get("deliverables") or []):
+            followed += 1
+    # strategies and experiments
+    led = ledger_load()
+    es = [e for e in led.get("entries") or [] if isinstance(e, dict)]
+    new_s = [e.get("id") for e in es if (parse_ts(e.get("first_utc")) or day) > day and e.get("first_utc")]
+    started = [e.get("id") for e in es if (parse_ts(e.get("running_since_utc")) or day) > day and e.get("running_since_utc")]
+    exp_tasks = [t.get("id") for pool in ("queue", "completed") for t in (d.get(pool) or [])
+                 if isinstance(t, dict) and isinstance(t.get("experiment"), dict) and (parse_ts(t.get("found_utc")) or day) > day]
+    pj_new = [p_.get("id") for p_ in (pl.get("projects") or []) if isinstance(p_, dict)
+              and (parse_ts(p_.get("added_utc") or p_.get("started_utc")) or day) > day and (p_.get("added_utc") or p_.get("started_utc"))]
+    # results
+    try:
+        oc1, oc7 = outcomes_view(cloud, now, 1), outcomes_view(cloud, now, 7)
+        res = {"yesterday_and_today": oc1["window"], "last_7_days": oc7["window"], "the_7_days_before": oc7["previous"],
+               "placements_live": (oc7.get("referrals") or {}).get("placements_live"),
+               "replies_from_organisations": (oc7.get("referrals") or {}).get("org_replies"),
+               "tours_confirmed": oc7.get("tours_confirmed"),
+               "note": "qualified visits = genuine_visitors of the scoreboard; tour requests = its tour_requests (a "
+                       "notification email or a POST answered 200); family inquiries are the same count until another "
+                       "way to ask exists; a date without a row is unmeasured, not zero"}
+    except Exception as e:
+        res = {"error": "scoreboard not readable: %s" % e}
+    rv = pl.get("revenue") if isinstance(pl.get("revenue"), dict) else {}
+    return {
+        "as_of_utc": fmt(now), "helper": HELPER_VERSION,
+        "execution": {"rolling_24h_minutes": int(round(m24)), "rolling_24h_hours": round(m24 / 60, 2),
+                      "rolling_24h_sessions_closed": len(r24), "working_day": wd,
+                      "note": "the session log keeps the newest 80 sessions; rolling 24 hours include the night watch"},
+        "time_24h_minutes": {"productive_work": productive, "research_and_learning": research,
+                             "of_research_that_found_nothing": nothing, "overhead_reading_and_closing": overhead,
+                             "by_kind": dict(kinds.most_common())},
+        "sessions_24h_by_class": dict(classes),
+        "deliverables_24h": {"recorded": sum(deliv.values()), "by_type": dict(deliv.most_common()), "tasks_completed": len(done24)},
+        "strategy_24h": {"new_strategies_recorded": new_s, "experiments_started": sorted(set(started + exp_tasks + pj_new)),
+                         "ledger_by_status": dict(Counter(str(e.get("status")) for e in es))},
+        "results": res,
+        "revenue": {"actual_recorded": rv.get("actual", 0), "opportunities_open": rv.get("opportunities_open"),
+                    "note": rv.get("note") or "no revenue is recorded and the guide has no way of earning yet; revenue ideas and "
+                                              "their figures are kept outside this public repository (planner/revenue/where)"},
+        "stops_24h": {"closes_for_lack_of_work": len(closes), "with_a_stop_statement": len(stated),
+                      "reasons_given": dict(bases),
+                      "followed_within_60_minutes_by_a_session_that_built": followed,
+                      "note": "the last number is evidence for judging the stops, never a target and never a gate"}}
+
+
 def eligible_work(st):
     """What a new session would find to do, in the order it is taken: for the session record and the report."""
     w = []
@@ -1209,6 +1510,9 @@ def eligible_work(st):
         w.append("daily package cut")
     if st.get("ready"):
         w.append("ready tasks: " + ", ".join(str(t.get("id")) for t in st["ready"][:6]))
+    if (st.get("unshipped") or {}).get("due"):
+        w.append("unshipped work: %d verified pull requests cannot merge until they are cut again from main (%s)"
+                 % (len(st["unshipped"]["without_task"]), ", ".join("#%s" % n for n in st["unshipped"]["without_task"][:8])))
     if (st.get("stock") or {}).get("starts_sessions"):
         w.append("operator stock: short by %s (first day to fill: %s)" % (st["stock"]["short_by"], st["stock"].get("fill_first")))
     if st.get("recheck_due"):
@@ -1466,12 +1770,14 @@ def compute(d, now, monitor_hours, run=None, _probe=False, closing=None):
     if pkv["_next"] is not None:
         future.append((pkv["_next"], "daily package cut"))
     pkv.pop("_next", None)
+    usv = unshipped_view(d)
 
     if w_closed:
         def _off(v):
             return [] if isinstance(v, list) else (False if isinstance(v, bool) or v is None else v)
         ready, recheck, open_items, scouts_due, handoff, pipeline = [], [], [], [], [], 0
         plan["due"] = False
+        usv["due"] = False
         sweep["due"] = []
         fbv["due"] = False
         pkv["due"], pkv["recut_due"] = False, False
@@ -1484,7 +1790,8 @@ def compute(d, now, monitor_hours, run=None, _probe=False, closing=None):
     next_due = future[0][0] if future else None
     eligible = (pipeline + len(handoff) + (1 if plan["due"] else 0) + len(sweep["due"]) + (1 if fbv["due"] else 0)
                 + (1 if pkv["due"] else 0) + (1 if frv["starts_sessions"] else 0) + len(pjv["due"] if pjv["starts_sessions"] else [])
-                + (1 if pdv["starts_sessions"] else 0) + (1 if skv["starts_sessions"] else 0))
+                + (1 if pdv["starts_sessions"] else 0) + (1 if skv["starts_sessions"] else 0)
+                + (1 if usv["due"] else 0))
     # The wake time is the first moment at which a session would really find work. Since 27 Nov 2026 Make's
     # timer looks every 15 minutes (Core plan), so a wake set one grace before something that has no grace
     # (the package window) would start a session that finds nothing due. Candidates: every due time and
@@ -1526,6 +1833,7 @@ def compute(d, now, monitor_hours, run=None, _probe=False, closing=None):
         "frontier": frv,
         "strategy": strategy_view(d, now),
         "package": pkv,
+        "unshipped": usv,
         "addenda": addenda_view(d, now),
         "budget": bud_now,
         "window": wst,
@@ -1997,6 +2305,7 @@ def main():
     p.add_argument("--class", dest="klass", default="")
     p.add_argument("--state")
     p.add_argument("--core", default="")
+    p.add_argument("--stop-file", dest="stop_file", default="")
     a = p.parse_args()
 
     if a.result_file:
@@ -2137,6 +2446,7 @@ def main():
                                     "session; none whose step you do not reach"}
             if isinstance(st.get("strategy"), dict):
                 st["strategy"]["brief"] = strategy_brief(d, now)
+        st["ledger"] = ledger_brief(ledger_load())
         economy(st)
         out(st)
 
@@ -2423,6 +2733,22 @@ def main():
             fail("the file must hold one JSON object")
         queue = d.setdefault("queue", [])
         if cmd == "add":
+            # v5.1 EXPERIMENT (owner, 18 Dec 2026: "Allow promising new hypotheses to proceed through inexpensive,
+            # measurable experiments even when historical performance data does not yet exist. Do not require an
+            # entirely new strategy to have already demonstrated success before it can be tested."). A task that carries
+            # "experiment": {hypothesis, test, metric, read_when, stop_rule} states what it expects instead of citing a
+            # history it cannot have: its evidence may be the reasoning, and the score floor does not reject it.
+            exp_ = patch.get("experiment")
+            if exp_ is not None:
+                if not isinstance(exp_, dict):
+                    fail("experiment must be an object with: " + ", ".join(EXPERIMENT_KEYS))
+                miss_e = [k for k in EXPERIMENT_KEYS if not str(exp_.get(k) or "").strip()]
+                if miss_e:
+                    fail("an experiment also needs: " + ", ".join(miss_e) + " (hypothesis: what you expect and why; test: "
+                         "the smallest real test and what goes out; metric: the number it should move and its value today; "
+                         "read_when: the day or event at which it is read; stop_rule: what ends it)")
+                if not patch.get("evidence"):
+                    patch["evidence"] = "HYPOTHESIS, no history yet: " + short(str(exp_["hypothesis"]), 300)
             need = ("task", "workstream", "evidence", "expected_tour_acquisition_value", "executor", "done_when")
             missing = [k for k in need if not patch.get(k)]
             if missing:
@@ -2442,15 +2768,14 @@ def main():
                     fail("impact, confidence and effort must be whole numbers from 1 to 5")
                 score = round(impact * conf / effort, 2)
                 floor = float((d.get("planner") or {}).get("min_score", PLAN_MIN_SCORE))
-                if score < floor:
-                    out({"rejected": True, "reason": "score %.2f is below %.2f: not worth a session" % (score, floor)}, 5)
+                if score < floor and not isinstance(exp_, dict):
+                    out({"rejected": True, "reason": "score %.2f is below %.2f: not worth a session (a new idea without a "
+                         "history is added as an EXPERIMENT: \"experiment\": {hypothesis, test, metric, read_when, "
+                         "stop_rule}; the floor does not reject it)" % (score, floor)}, 5)
                 patch["score"] = score
                 lanes = {x["id"]: x for x in plan_view(d, now, 0)["lanes"]}
                 if lane not in lanes:
                     fail("unknown lane: %s (known: %s)" % (lane, ", ".join(sorted(lanes))))
-                if lanes[lane]["saturated"]:
-                    out({"rejected": True, "reason": "lane %s already has %d of %d items waiting on Joseph or the operator"
-                         % (lane, lanes[lane]["owner_wip"], lanes[lane]["wip_limit"])}, 5)
             if patch.get("key") and not a.allow_repeat:
                 k = norm_key(patch["key"])
                 for pool in ("queue", "completed", "blocked"):
@@ -2776,15 +3101,11 @@ def main():
         sprint_min = max(0, int((now - since_).total_seconds() // 60)) if since_ else 0
         look_min = pdc.get("empty_min_look")
         look_min = look_min if isinstance(look_min, int) and not isinstance(look_min, bool) and look_min >= 0 else LAB_EMPTY_MIN_LOOK
-        if not built and not a.src and sprint_min < look_min:
-            out({"rejected": True, "wrote": "nothing",
-                 "reason": "An empty sprint is the record of a real look that found nothing worth building: outside this "
-                           "repository, today (step 2 of project_discovery.how), with the candidates you weighed. This one "
-                           "took %d minutes%s, so it is not a look and is not recorded. Do one of three things: do the look; "
-                           "build from what the lab already knows and record that with --built; or leave the lens and take "
-                           "other eligible work."
-                           % (sprint_min, "" if since_ else " (no start discover:%s was recorded)" % lens["id"]),
-                 "lens": lens["id"], "minutes": sprint_min, "least_minutes": look_min}, 5)
+        # v5.1: no floor of minutes (owner, 18 Dec 2026: no mandatory activity requirement that he did not authorize; the
+        # ten minutes were the supervising session's of 12 Dec and stood in no list). A look is recorded with the minutes
+        # it took; "quick" marks a short empty one for whoever reads the record. What makes a look real is in its result
+        # (the sources opened today, the candidates weighed, the verdict), which --result still has to carry.
+        quick_ = bool(not built and not a.src and sprint_min < look_min)
         new_id = new_project(pl.setdefault("projects", []), load(a.src), run, lens["id"]) if a.src else None
         if new_id:
             built.insert(0, "project:" + new_id)
@@ -2801,7 +3122,7 @@ def main():
         lab["last_utc"] = fmt(now)
         entry = {"utc": fmt(now), "run": run, "lens": lens["id"], "added": 1 if new_id else 0, "project": new_id,
                  "built": built, "beyond_cadence": bool(pdv.get("beyond_cadence")), "minutes": sprint_min,
-                 "result": short(a.result, PD_RESULT_KEEP)}
+                 "quick": quick_, "result": short(a.result, PD_RESULT_KEEP)}
         pdc.setdefault("state", {})[lens["id"]] = {"last_utc": fmt(now), "run": run, "project": new_id,
                                                    "result": short(a.result, 600),
                                                    "marker": EVIDENCE.get(lens.get("marker")) if lens.get("marker") else None}
@@ -2962,6 +3283,112 @@ def main():
         mins = end_current(c, "angle:" + args[0], now) if c["lock"].get("holder") else None
         save(target, d)
         out({"angle": args[0], "added": a.added, "next_check_utc": ang["next_check_utc"], "minutes": mins})
+
+    if cmd == "unshipped":
+        v_ = unshipped_view(d)
+        v_["how"] = v_["how"] or UNSHIPPED_HOW
+        out(v_)
+
+    if cmd == "unshipped-queue":
+        usv_ = unshipped_view(d)
+        cut_ = str(((d.get("controller") or {}).get("package") or {}).get("cut_utc") or "")
+        added_ = []
+        for s_ in usv_["stuck"]:
+            if s_["task"]:
+                continue
+            t_ = {"id": next_id(d), "priority": 1, "status": READY, "workstream": "technical", "lane": "technical",
+                  "source": "followup", "key": "recut-pr:%d" % s_["pr"],
+                  "task": "Cut pull request #%d again from main so that its verified work can ship (RE-CUT ON MAIN: "
+                          "python3 ops/loopctl.py unshipped prints the method)" % s_["pr"],
+                  "evidence": "controller/package/out of the cut of %s: %s" % (cut_ or "the last package", s_["why"]),
+                  "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of "
+                                                     "waiting unmerged; nothing new is researched or written",
+                  "executor": "worker (research and preparation only)",
+                  "done_when": "a new review pull request cut from current main carries the same verified text (independent "
+                               "reader: every sentence, figure, title and source identical), every suite passes and the old "
+                               "number is in controller/package/superseded; or the verdict that a newer verified change "
+                               "replaced it, naming the sentence",
+                  "found_utc": fmt(now)}
+            d.setdefault("queue", []).append(t_)
+            added_.append(t_["id"])
+        if added_:
+            save(target, d)
+        out({"added": added_, "for_pull_requests": [s_["pr"] for s_ in usv_["stuck"] if not s_["task"]],
+             "already_had_a_task": [s_["pr"] for s_ in usv_["stuck"] if s_["task"]],
+             "how": "python3 ops/loopctl.py unshipped prints RE-CUT ON MAIN; read ANNEX build and ANNEX review first"})
+
+    if cmd == "ledger":
+        led_ = ledger_load()
+        es_ = [e for e in led_["entries"] if isinstance(e, dict)]
+        if args:
+            e_ = next((e for e in es_ if norm_key(str(e.get("id"))) == norm_key(args[0])), None)
+            if e_ is None:
+                fail("no ledger entry %s; there are: %s" % (args[0], ", ".join(str(e.get("id")) for e in es_) or "none"))
+            out(e_)
+        from collections import Counter as Counter_
+        out({"about": short(led_.get("about") or "", 700),
+             "by_status": dict(Counter_(str(e.get("status")) for e in es_)),
+             "entries": [{"id": e.get("id"), "approach": short(e.get("approach") or "", 80), "status": e.get("status"),
+                          "result": short(e.get("result") or "", 130), "reopen_when": short(e.get("reopen_when") or "", 130)}
+                         for e in es_],
+             "statuses": {"untested": "an idea nobody has tried", "running": "a test is out, with its read date",
+                          "working": "it has moved one of the numbers", "failed-execution": "the idea was not tested: the "
+                          "try itself went wrong (say how) and a clean try is open", "failed-hypothesis": "a clean try "
+                          "showed the idea wrong as stated (the underlying opportunity may live in another form)",
+                          "exhausted-market": "it worked or could work, but the pool it draws on is used up for now",
+                          "needs-owner": "it waits for something only the owner can give; the recommendation is written",
+                          "parked": "set aside for a reason that names what would bring it back"},
+             "how": "ledger ID prints one entry in full; ledger-set --from FILE adds or updates one (id, approach, status, "
+                    "tried, result, why, unknown, reopen_when; optional hypothesis, unexplored, sources). Read it before a "
+                    "look and before a stop statement; write to it when a strategy starts, is read or stops."})
+
+    if cmd == "ledger-set":
+        if not a.src:
+            fail("--from FILE is required: one JSON object with " + ", ".join(LEDGER_NEED))
+        e_ = load(a.src)
+        if not isinstance(e_, dict):
+            fail("the file must hold one JSON object")
+        led_ = ledger_load()
+        es_ = led_["entries"]
+        old_ = next((e for e in es_ if isinstance(e, dict) and norm_key(str(e.get("id"))) == norm_key(str(e_.get("id")))), None)
+        merged_ = dict(old_ or {})
+        merged_.update(e_)
+        miss_ = [k for k in LEDGER_NEED if not str(merged_.get(k) or "").strip()]
+        if miss_:
+            fail("the entry is missing: " + ", ".join(miss_) + " (tried: what was done, how much and when; result: the "
+                 "numbers; why: why it went that way; unknown: what the tries could not show; reopen_when: what would "
+                 "justify taking it up again)")
+        if merged_["status"] not in LEDGER_STATUSES:
+            fail("status must be one of: " + ", ".join(LEDGER_STATUSES))
+        money_ = re.search(r"\b(referral fee|commission rate|per lead|per move-in|pricing|price point|revenue share|"
+                           r"sponsor(?:ship)? fee|monetis|monetiz)", json.dumps(merged_).lower())
+        if money_ and not merged_.get("public_safe"):
+            fail("this entry reads like a money or business-plan note (%s): the repository is public. Keep how the guide "
+                 "could earn, prices, fees and terms in the private table (procedure: AIRTABLE) and put here only the "
+                 "approach by name with 'see the private table'. If the words are harmless here, add \"public_safe\": "
+                 "true." % money_.group(1))
+        merged_["updated_utc"] = fmt(now)
+        merged_["updated_by"] = a.run or holder_ or "supervising session"
+        merged_.setdefault("first_utc", fmt(now))
+        if merged_["status"] == "running" and not merged_.get("running_since_utc"):
+            merged_["running_since_utc"] = fmt(now)
+        if old_ is not None and old_.get("status") != merged_["status"]:
+            merged_.setdefault("history", []).append({"utc": fmt(now), "from": old_.get("status"), "to": merged_["status"]})
+        if old_ is None:
+            es_.append(merged_)
+        else:
+            es_[es_.index(old_)] = merged_
+        os.makedirs(os.path.dirname(ledger_path()), exist_ok=True)
+        with open(ledger_path(), "w", encoding="utf-8") as fh_:
+            fh_.write(json.dumps(led_, indent=1, ensure_ascii=False) + "\n")
+        out({"ok": True, "id": merged_["id"], "status": merged_["status"], "new": old_ is None, "entries": len(es_)})
+
+    if cmd == "report":
+        try:
+            cloud_ = load(a.cloud)
+        except (OSError, ValueError):
+            cloud_ = {}
+        out(report_view(d, now, cloud_))
 
     if cmd == "metrics":
         days = max(1, a.days)
@@ -3214,6 +3641,40 @@ def main():
                            "if the session is out of time, close with --stop-reason time instead." % a.stop_reason,
                  "lens": st["project_discovery"]["lens"], "how": st["project_discovery"]["how"],
                  "recent": st["project_discovery"]["recent"]}, 6)
+        # THE STOP STANDARD (v5.1; owner, 18 Dec 2026). While work is open, a close for lack of work says what was
+        # reconsidered and, for each kind of open work, which of his five reasons holds today. It asks for a judgment in
+        # writing, never for a further sprint, a count or minutes; the record keeps it, and `report` shows afterwards how
+        # often the next session built what a statement had set aside. At night (window closed) nothing is open and
+        # nothing is asked.
+        stop_rec = None
+        kinds_open = open_kinds(st)
+        if a.stop_reason in NO_WORK_REASONS and kinds_open:
+            stop_rec, problems_ = stop_statement(a.stop_file, kinds_open)
+            if problems_:
+                out({"refused": True, "wrote": "nothing",
+                     "reason": "THE STOP STANDARD (owner, 18 Dec 2026): 'An empty queue, completed assignment, unsuccessful "
+                               "strategy, exhausted outreach category or single unsuccessful research attempt is insufficient "
+                               "by itself to conclude that no worthwhile work exists.' 'When existing work is exhausted, "
+                               "independently reconsider the business's current constraints and alternative approaches.' "
+                               "'Continue when worthwhile authorized opportunities remain. Stop when further work genuinely "
+                               "offers insufficient expected business value, requires unavailable evidence, depends on "
+                               "external events, reaches a real resource limitation or requires owner approval.' 'Never "
+                               "manufacture activity.' WORK IS STILL OPEN (open_work). Before a close with %s, write a stop "
+                               "file (JSON, shape below) and pass --stop-file FILE: reconsidered = what holds the business "
+                               "back today by the numbers and which other approaches you weighed (python3 ops/loopctl.py "
+                               "ledger shows what was tried, why each thing stopped and what would reopen it); open = for "
+                               "EACH kind of open work, which of the five reasons holds today and why. This is a statement "
+                               "of judgment, not a task: nothing here asks for a further sprint, a count or minutes, and a "
+                               "padded statement is worse than a short true one. If, writing it, you see open work with "
+                               "real expected value, do that instead of closing: a start costs a full read of the procedure "
+                               "and the next session would only find the same thing half an hour later. What needs the "
+                               "owner is no reason to stop the rest: write the recommendation for him (what it is, what it "
+                               "is worth, what it costs him, the smallest step) and go on. Other reasons to end a session "
+                               "stay as they are: time, context-full, usage-limit, store-error, permission-refused."
+                               % a.stop_reason,
+                     "open_work": eligible_work(st), "problems": problems_, "the_five_reasons": STOP_BASES_MEAN,
+                     "stop_file_shape": {"reconsidered": "<text>",
+                                         "open": {k_: {"basis": " | ".join(STOP_BASES), "why": "<text>"} for k_ in kinds_open}}}, 6)
         pd_done = st["project_discovery"]["this_session"] > 0
         if a.stop_reason in NO_WORK_REASONS and st["fallback"]["due"] and pd_done:
             # the session did the deeper form of discovery: three avenue classes are not asked of it as well,
@@ -3419,6 +3880,10 @@ def main():
                                  "productive_min": int(c["lock"].get("productive_min") or 0) if c["lock"].get("holder") == run else 0,
                                  "deliverables": (c["lock"].get("deliverables") or [])[:25] if c["lock"].get("holder") == run else [],
                                  "stop_reason": a.stop_reason or ("continuing" if nxt == "yes" else "not recorded"),
+                                 "class": session_class(a.stop_reason, nxt, tb_,
+                                                        (c["lock"].get("deliverables") or []) if c["lock"].get("holder") == run else [],
+                                                        a.done, a.changed),
+                                 "stop": stop_rec,
                                  "considered": short(a.considered, 700), "resume_when": short(a.resume_when, 240),
                                  "sweep_due_left": [x["id"] for x in st["sweep"]["due"]],
                                  "sessions_24h": sessions_24h,

@@ -88,3 +88,27 @@ None of these was the owner's. The helper (v5.0) no longer contains them, so no 
 ## How it stays this way
 
 The helper ignores the old clock fields. Standing rule NO CLOCK OF OUR OWN is printed at every session start. The procedure core carries WHO MAKES THE RULES. The supervising session's notes and reminders carry the same text. A session that finds a restriction this page does not list treats it as not in force, says so in its close, and leaves the decision to the owner.
+
+## 18 December 2026: the owner had the system audited in a fresh conversation
+
+His words of that day are in owner_decisions (2026-12-18T17:34Z). What was found and changed: ops/research/audit-2026-12-18.md. For the supervising session: these changes are his instruction, heard by the session that made them. Do not undo them as a defect; a change you think is needed goes to him as a RULE PROPOSAL.
+
+**His standard for stopping** (it replaces every count, floor and sprint rule):
+
+- "An empty queue, completed assignment, unsuccessful strategy, exhausted outreach category or single unsuccessful research attempt is insufficient by itself to conclude that no worthwhile work exists."
+- "When existing work is exhausted, independently reconsider the business's current constraints and alternative approaches. Use judgment to determine whether further investigation has meaningful expected value."
+- "Continue when worthwhile authorized opportunities remain. Stop when further work genuinely offers insufficient expected business value, requires unavailable evidence, depends on external events, reaches a real resource limitation or requires owner approval."
+- "Never manufacture activity, redundant research, unnecessary website changes or low-value deliverables to occupy time."
+
+**And for the field of work:**
+
+- "A shortage of email prospects does not establish a shortage of business opportunities."
+- "Allow promising new hypotheses to proceed through inexpensive, measurable experiments even when historical performance data does not yet exist."
+- "Where an opportunity requires additional authorization, prepare a concrete recommendation and continue other independent work."
+- "Do not independently introduce permanent restrictions, arbitrary cooldowns, quotas, research caps, eligibility barriers or mandatory activity requirements that I have not authorized."
+
+**Corrections to this page's own lists of 17 December.** Named there as removed, but still in force until 18 Dec: the 28-day rule (twelve tasks were still held by it); "a class closed after eight sends" (in the channels lens and the helper's built-in lenses); "a change to a step only after 30 genuine visitors" (in the conversion lane, map item C3 and the helper's built-in lenses). Missing from the list of what still made the worker wait or stop, and removed on 18 Dec: a floor of ten minutes before an empty look could be recorded (helper, 12 Dec); a limit of 30 items waiting for a merge that closed a lane to new tasks, planning and sweeps (27 Nov). Also the supervising session's, and removed: "Never how they earn" (competitors lens); routes that need the owner "stay closed" (GROWTH-LOOP.md). Not changed by the audit, because the reminders' texts were left untouched: their rule never to raise again what he was asked once. What waits for him is now kept on one board in the private table; carrying its first lines into his morning message is the supervising session's to take up.
+
+**What still makes the worker wait or stop, as of 18 December.** His: the working day; Make's 15-minute look; nothing bought; the email safeguards; the Facebook limits; the daily page limits; the tour form and assessment reviews. The supervising session's, unchanged and his to change: the next start 15 minutes after a close for lack of work; 30 minutes after a session that had work and moved nothing; no new session in the last 20 minutes of the day; the night watch every 5 hours; 120 minutes after a session is told of a usage limit; Make's control record (8 starts an hour, the pauses after a refused start, 220 minutes for a session that never reports, 150 operations a day); the lock (90 minutes). New on 18 Dec and not a wait: the stop statement at a close for lack of work, which implements his standard above.
+
+**Where money is written.** This repository is public. How the guide could earn, prices, fees, terms and his revenue figure are in the Airtable table 'Strategy (private)', which the worker reads and writes. Nothing of it is written here.
