@@ -865,22 +865,22 @@
    "note": "18 Dec 2026 (cse_014eaiScAxgJM2DEpqHjaG4Q): guide built and pushed to claude/guide-stroke-assisted-living-illinois, commit 9c62948 from main bded404 (title 'After a Stroke: Home, Illinois Assisted Living or a Nursing Home?'). Checks: test.js 837/837; check-guides.js 9436 passed, 0 failed; check-citations.sh 6 dead, all pre-existing on main and not cited by this guide (the sixth, legalaidchicago, flaked and gave 200 to a direct curl); check-mobile-nav SKIPPED (websockets missing); quotecheck 35/35 FOUND, 8 pages, 0 unreadable. PR NOT opened: the owner's three-new-guides-a-day limit was reached on 17 Dec Chicago. Next: after 12:00Z, count the day's new guides, then open the PR with the body in ops/improve/stroke-pr-body-2026-12-18.md (add the reader result from ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md, ACQ-1312), and move the DEMAND.md stroke line to Done on drafts."
   },
   {
-   "id": "ACQ-1312",
-   "task": "Review stroke-assisted-living-or-nursing-home-illinois under the review rules (branch claude/guide-stroke-assisted-living-illinois, commit 9c62948)",
+   "id": "ACQ-1313",
+   "task": "Correct stroke-assisted-living-or-nursing-home-illinois on branch claude/guide-stroke-assisted-living-illinois: apply all 5 required corrections and the 5 recommended additions of ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md in one commit",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:stroke-assisted-living-or-nursing-home-illinois",
+   "key": "correct:stroke-assisted-living-or-nursing-home-illinois:9c62948",
    "priority": 1,
-   "evidence": "build commit 9c6294891bc3335b71a8768207dc2db54ba51510 on claude/guide-stroke-assisted-living-illinois (ACQ-1311, 18 Dec 2026)",
-   "expected_tour_acquisition_value": "quality gate before publication",
+   "evidence": "packet ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md (ACQ-1312, 18 Dec 2026), verdict publish-ready after corrections",
+   "expected_tour_acquisition_value": "clears the page for the package",
    "impact": 3,
    "confidence": 4,
    "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md with its counts and verdict",
+   "done_when": "one commit on the branch applying every correction and addition, checks and quotecheck pass; verify task queued",
    "status": "ready",
-   "found_utc": "2026-12-18T01:14Z"
+   "found_utc": "2026-12-18T01:18Z"
   }
  ],
  "completed": [
@@ -34362,6 +34362,30 @@
     "ref": "#388"
    },
    "done_utc": "2026-12-17T21:57Z"
+  },
+  {
+   "id": "ACQ-1312",
+   "task": "Review stroke-assisted-living-or-nursing-home-illinois under the review rules (branch claude/guide-stroke-assisted-living-illinois, commit 9c62948)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:stroke-assisted-living-or-nursing-home-illinois",
+   "priority": 1,
+   "evidence": "build commit 9c6294891bc3335b71a8768207dc2db54ba51510 on claude/guide-stroke-assisted-living-illinois (ACQ-1311, 18 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-18T01:14Z",
+   "result": "Independent reader (agent with a fresh context, this session) reviewed commit 9c62948 on claude/guide-stroke-assisted-living-illinois. 37 quotations FOUND; all 8 cited pages and all 58 sections of 210 ILCS 9 read today; figures and 11 links hold. 55 claims scope-checked, 5 scope defects: the 3-day SNF rule without its ACO and Medicare Advantage waivers (body and Short answer), SNF days 1-20 at $0 without 'Under Original Medicare', the Short answer's assisted living bars without the 75(g) exception, and the 75(h) outside-professional rule without the 75(i) life-care exception. 5 recommended additions. Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md"
+   },
+   "done_utc": "2026-12-18T01:18Z"
   }
  ],
  "blocked": [],
@@ -34372,7 +34396,7 @@
   "picked": "ACQ-1309 waiting_on_data",
   "why": "Worked: lab look queued ACQ-1309 (BAP plate fee, waiting on current source); congregation stock class empty; stopped: no-worthwhile-work; resume: due items 01:00Z"
  },
- "last_verified_action": "ACQ-1304 done 2026-12-17T21:57Z: Review PR #388 against main (claude/fide-snp-2027-mdsp, f56f5a1 + 96ed366). The FIDE SNP guide now says Illinois's Client Enrollment Services calls the dual-el…",
+ "last_verified_action": "ACQ-1312 done 2026-12-18T01:18Z: Independent reader (agent with a fresh context, this session) reviewed commit 9c62948 on claude/guide-stroke-assisted-living-illinois. 37 quotations FOUND; all…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35429,19 +35453,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScAxgJM2DEpqHjaG4Q",
-   "utc": "2026-12-18T01:15Z",
+   "utc": "2026-12-18T01:18Z",
    "since_utc": "2026-12-18T00:56Z",
    "stock_ready_start": 146,
    "productive_min": 2,
    "time_s": {
     "planning": 258,
-    "tasks": 904
+    "tasks": 1113
    },
-   "mark_utc": "2026-12-18T01:15:22Z",
+   "mark_utc": "2026-12-18T01:18:51Z",
    "current": {
-    "what": "ACQ-1312",
-    "since_utc": "2026-12-18T01:14Z"
-   }
+    "what": "discover:seekers",
+    "since_utc": "2026-12-18T01:15Z"
+   },
+   "deliverables": [
+    "review_packet:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
