@@ -36517,17 +36517,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeAuGAUKQbvW1LWcGu",
-   "utc": "2026-12-18T19:28Z",
+   "utc": "2026-12-18T19:30Z",
    "since_utc": "2026-12-18T19:28Z",
    "stock_ready_start": 106,
-   "current": {
-    "what": "plan:conversion",
-    "since_utc": "2026-12-18T19:28Z"
-   },
    "time_s": {
-    "planning": 44
+    "planning": 44,
+    "lab: nothing found": 70
    },
-   "mark_utc": "2026-12-18T19:28:44Z"
+   "mark_utc": "2026-12-18T19:29:54Z",
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -66450,10 +66448,10 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-17T21:57Z",
-     "run": "cse_014eaiSccnCrW2ZjCUDnndFF",
+     "last_utc": "2026-12-18T19:29Z",
+     "run": "cse_014eaiSeAuGAUKQbvW1LWcGu",
      "project": null,
-     "result": "17 Dec 2026, lens search-demand, own question (the offered competitors lens had four empty sprints on 12-14 Dec): the FIDE-SNP guide grew from 68 impressions (2 Dec read) to 283 (16 Dec read, 16 Nov-13 Dec), 0 clicks, position 20.6, and no project covers it. Sources read today: the live page; results lists for 'fide snp', 'fide dsnp', 'illinois dsnp', 'medicare fide'; hfs.illinois.gov fullyintegdesnpii.html, howtoenrollinafidesnp and the Medicaid Managed Care Program Map dated January 1, 2027 (PDF); enrollhfs.illinois.gov home, /en/healthchoice-illinois-ltss and /en/news; cms.gov D-SNP page; …",
+     "result": "Lab look, lens search-demand, 18 Dec 2026 (cse_014eaiSeAuGAUKQbvW1LWcGu). SOURCES READ: ops/cloud.json scoreboard search_console_queries and search_console_pages (Make read of 16 Dec, period 16 Nov-13 Dec, still the newest); ops/research/gsc-2026-12-16-make.md; ops/research/retrospective-2026-12-17.md; planner/projects (PJ01-PJ33); loopctl research medicare-pay; ledger; live page illinois-fide-snp-explained (title and description, reviewed 17 Dec); web results pages read today for \"advance directive form illinois\" (IDPH, IDoA, illinois.gov, GAC 2025 guide, SRAlab, NM, Rocket Lawyer lead) and …",
      "marker": "2026-12-16T19:11Z"
     },
     "local-intent": {
@@ -66577,6 +66575,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-18T19:29Z",
+     "run": "cse_014eaiSeAuGAUKQbvW1LWcGu",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "quick": true,
+     "result": "Lab look, lens search-demand, 18 Dec 2026 (cse_014eaiSeAuGAUKQbvW1LWcGu). SOURCES READ: ops/cloud.json scoreboard search_console_queries and search_console_pages (Make read of 16 Dec, period 16 Nov-13 Dec, still the newest); ops/research/gsc-2026-12-16-make.md; ops/research/retrospective-2026-12-17.md; planner/projects (PJ01-PJ33); loopctl research medicare-pay; ledger; live page illinois-fide-snp-explained (title and description, reviewed 17 Dec); web results pages read today for \"advance directive form illinois\" (IDPH, IDoA, illinois.gov, GAC 2025 guide, SRAlab, NM, Rocket Lawyer lead) and \"fide snp illinois 2027 plans\" (all chess-federation results: the acronym is ambiguous to search engines). CANDIDATES WEIGHED: (1) Medicare and assisted-living cluster (does-medicare-pay-for-senior-care 1,631 impr at 37.9, 0 clicks): held by PJ01 (parked to 9 Jan) and the 28-day rule on the elements changed in #198/#236; not a new gap. (2) Evanston memory/dementia/cost queries at 64-90: held by PJ06 (next step 23 Dec). (3) Pages at 8-20 without clicks: PJ30 (23 Dec). (4) advance-directive/POA (199 impr at 49; 'advance directive form illinois' 32 at 50): the results page is state agencies' own form pages; our page already names both agencies' free forms and #294 added the 2027 registry; a reachable gain is not visible against official form hosts: rejected. (5) FIDE SNP (283 impr at 20.6; fide-snp/fide dsnp/illinois dsnp about 80 impr at 33-41): title and description already the query's words, reviewed 17 Dec; the bare acronym draws chess results, so the reachable traffic is the 'illinois dsnp' and 'fide snp' phrasing it already answers: measure first. (6) elder-abuse-reporting (142 at 35.4) and care-facility-complaint (114 at 22.6, 1 click): both worked this month (#379 incident-report paragraph 17 Dec): measure. Verdict: empty sprint. Every cluster with impressions in this read has a live project or an element changed inside the last 28 days; the lens needs the next weekly Make read (period ending 20 Dec) to show anything new."
+    },
     {
      "utc": "2026-12-18T19:10Z",
      "run": "cse_014eaiSbSL7rfKCPUDvd5xkX",
@@ -67313,19 +67323,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens experiments, 14 Dec 2026. No read date of a running test has come since 17:33Z: X02 reads 24 Dec, X04 about 16 Dec, X08 28 Dec, and PJ08's email tags at +48 h on 16-17 Dec. Nothing to read. Built: this session's winter posts, which had no entry in ops/experiments.md, were entered as X14. It records the number, the baseline (hol-lf-1213: 1 tagged genuine visitor, no onward step, 13 Dec), the read at +48 h, and the stop and widen rules. Rule for widening: a town gets a text only when an official local fact has been read for it. Today only Evanston and Skokie qualified; Wilmette, Winnetka, Glenview and Lincolnwood show no program. So the operator's first ship will be read as a test, not just counted as a post."
-    },
-    {
-     "utc": "2026-12-14T19:15Z",
-     "run": "cse_014eaiSdhidkc8pTAtRsYr6i",
-     "lens": "retrospective",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/proposals/P-WINTER-2026-12-14.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 2,
-     "result": "Lens retrospective, 14 Dec 2026. I left this lens for a wider test of the live strategy, and say so plainly. The record has been read four times today (ops/research/retrospective-2026-12-14.md) and has not changed since: 0 genuine visitors on 14 Dec. What it says still holds: when the operator has a slot, posts in town groups beat new cold classes. So the sprint widened this session's P-WINTER post to the towns next to Evanston. Outside look today (a sub-agent, then my own curl): official snow pages for Skokie, Wilmette, Winnetka, Glenview, Lincolnwood, Niles, New Trier and Northfield Townships, and Chicago (Rogers Park). Only Skokie has a program: TeenLink, a list of local teens for hire, including for snow shoveling, at 847-933-8208, named on the Village's current snow notice. Wilmette, Winnetka, Glenview and Lincolnwood show none. The townships and chicago.gov could not be read, and the 2012-15 Snow Corps is not confirmed as running. BUILT: P-WINTER-SKO, a Skokie text that passed disclosure_check. It is in ops/proposals/P-WINTER-2026-12-14.md, growth.json and NEXT.md, for Skokie groups only and never in the same week as the Evanston text. No variant was written for towns without a local fact."
     }
    ],
    "lenses": [
@@ -67465,9 +67462,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
-    "empty_minutes": 0,
-    "last_utc": "2026-12-18T19:10Z",
+    "empty_streak": 1,
+    "empty_minutes": 1,
+    "last_utc": "2026-12-18T19:29Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
