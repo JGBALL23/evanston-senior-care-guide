@@ -511,6 +511,25 @@
    "priority": 2,
    "found_utc": "2026-12-18T12:23Z",
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
+  },
+  {
+   "id": "ACQ-1347",
+   "task": "Live-page improvement (review PR against main) on /guides/illinois-family-caregiver-support-program/: add one short cited section for older parents (55+) who still care for an adult son or daughter (18-59) with a disability. Federal law makes them an eligible caregiver group of the National Family Caregiver Support Program that the Illinois Caregiver Resource Centers run (ACL program page, 'Older relatives, including parents, age 55 and older providing care to adults ages 18-59 with disabilities', last modified 18 Mar 2026), while the Illinois Department on Aging's caregiver page names only grandparents and relative caregivers of children. Say plainly what the page does and does not promise: ask the local Caregiver Resource Center (North Shore Senior Center for Evanston and Niles Townships, already on the page) whether it serves this group, and for the adult child's own services the IDHS developmental-disability route: PUNS enrolment through the local Independent Service Coordination agency, found through 1-888-DD-PLANS (IDHS PUNS FAQ, updated July 2025). One sentence on why it matters for a move: a parent weighing senior living often cannot plan it until the adult child's plan is known. Every fact from its own page read on the build day; no new tracking; no promise of eligibility.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:caregiver-guide-older-parents-adult-child-disability",
+   "evidence": "Lab look, lens markets, 18 Dec 2026 19:2xZ (cse_014eaiSbSL7rfKCPUDvd5xkX): acl.gov/programs/support-caregivers/national-family-caregiver-support-program read 18 Dec (eligible populations under the 2020 OAA reauthorization; last modified 03/18/2026); ilaging.illinois.gov/programs/caregiver/program.html read 18 Dec (names an informal provider of care to an older individual, and grandparents/relatives of children, not older parents of adults with disabilities); dhs.state.il.us item 85196 PUNS FAQ (updated July 2025: enrolment only through the local ISC agency; 1-888-DD-PLANS, TTY 866-226-6758); The Arc of Illinois 'Planning for the Future' (May 2024: Planning category for when a caregiver becomes ill or dies; selection only from Seeking Services). Live site _dist/guides read 18 Dec: none of 120 guides names this caregiver group, PUNS or the ISC route for a family; the caregiver guide has 5 impressions at position 10.4 (scoreboard search_console_pages). No open PR touches this section (open PRs listed 18 Dec: #413 touches only a related link on the hire-family-member guide).",
+   "expected_tour_acquisition_value": "Reaches a group no local page answers: parents in their 60s to 80s whose own move to senior living waits on a plan for an adult child with a developmental disability. Moves qualified visitors (search and partner links to the caregiver guide) and later referrals: once live, the section is the asset a prepared handoff to Evanston's own developmental-disability organizations can point to. Read: page impressions and clicks in Search Console at 28 days, and the tour path from that page.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main adding the section, every claim quoted from its own official page read that day and passing quotecheck, check-guides, test.js and check-citations; reviewed by an independent reader with corrections verified; PR number appended to planner/lanes[id=build]/open_prs",
+   "score": 4.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-18T19:10Z"
   }
  ],
  "completed": [
@@ -36405,17 +36424,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbSL7rfKCPUDvd5xkX",
-   "utc": "2026-12-18T19:08Z",
+   "utc": "2026-12-18T19:10Z",
    "since_utc": "2026-12-18T19:07Z",
    "stock_ready_start": 106,
    "current": {
-    "what": "plan:distribution",
-    "since_utc": "2026-12-18T19:08Z"
+    "what": "lab:markets",
+    "since_utc": "2026-12-18T19:10Z"
    },
    "time_s": {
-    "planning": 83
+    "planning": 83,
+    "lab": 142
    },
-   "mark_utc": "2026-12-18T19:08:23Z"
+   "mark_utc": "2026-12-18T19:10:45Z",
+   "deliverables": [
+    "lab:markets built task:ACQ-1347"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -66376,10 +66399,10 @@
      "marker": null
     },
     "markets": {
-     "last_utc": "2026-12-17T19:25Z",
-     "run": "cse_014eaiSdevy2YC743MpYgVNr",
+     "last_utc": "2026-12-18T19:10Z",
+     "run": "cse_014eaiSbSL7rfKCPUDvd5xkX",
      "project": null,
-     "result": "Lens markets, 17 Dec 2026 (cse_014eaiSdevy2YC743MpYgVNr). Group: Morton Grove families with an older parent (the village next to Skokie, whose families the operator's Facebook venues reach). No local page or office list on the site answered \"whom do I call first in Morton Grove\". The Village's own page lists services the site never named. SOURCES READ TODAY (outside the repository): mortongroveil.org/family-and-senior-services/ (social worker 847-663-3072, Lending Closet, Senior Resident Ride Share with its limits, snow and lawn list, AARP tax help); nilestownshipgov.com FAQs (serves \"Morton …",
+     "result": "Lab look, lens markets, 18 Dec 2026 (cse_014eaiSbSL7rfKCPUDvd5xkX). Group: older parents (55 to 80s) near Evanston who still care at home for an adult son or daughter with an intellectual or developmental disability; their own move to senior living usually waits on the adult child's plan. Earlier markets looks took Morton Grove, closures, vision and hearing loss, LGBTQ, languages; this group had no look (repo search: PUNS 0 mentions, 'developmental disab' 4, none as a market). SOURCES READ TODAY: ACL National Family Caregiver Support Program page (modified 18 Mar 2026: 'Older relatives, inclu…",
      "marker": null
     },
     "experiments": {
@@ -66433,6 +66456,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-18T19:10Z",
+     "run": "cse_014eaiSbSL7rfKCPUDvd5xkX",
+     "lens": "markets",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1347"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lab look, lens markets, 18 Dec 2026 (cse_014eaiSbSL7rfKCPUDvd5xkX). Group: older parents (55 to 80s) near Evanston who still care at home for an adult son or daughter with an intellectual or developmental disability; their own move to senior living usually waits on the adult child's plan. Earlier markets looks took Morton Grove, closures, vision and hearing loss, LGBTQ, languages; this group had no look (repo search: PUNS 0 mentions, 'developmental disab' 4, none as a market). SOURCES READ TODAY: ACL National Family Caregiver Support Program page (modified 18 Mar 2026: 'Older relatives, including parents, age 55 and older providing care to adults ages 18-59 with disabilities' are eligible); IL Department on Aging caregiver program page (does not name this group); IDHS PUNS FAQ (updated July 2025: enrol only through the local ISC agency; 1-888-DD-PLANS); The Arc of Illinois 'Planning for the Future' (May 2024: Planning vs Seeking Services categories; caregiver illness or death). Site: none of 120 live guides names the group, PUNS or the ISC route; the caregiver-support guide (5 impressions, position 10.4) is the natural home. How many: not counted locally today (no official local count found); the national State of the States series is the source to cite if a number is ever needed. How they would find it: search on the caregiver guide, and later the Evanston developmental-disability organizations (Center for Independent Futures, 1015 Davis St, appears in IDHS's provider list) as a partner route once the section is live. Smallest thing this week: one cited section on the live caregiver guide (ACQ-1347, review PR). Not built: a new guide (cap and 'new guide is not the default'); a partner email before there is a live asset to point to. Read: Search Console impressions/clicks for the page at 28 days and tour-path steps from it."
+    },
     {
      "utc": "2026-12-18T18:57Z",
      "run": "cse_014eaiSbvgwZexrjwWT5kFU3",
@@ -67168,19 +67205,6 @@
      "beyond_cadence": true,
      "minutes": 2,
      "result": "Lens retrospective, 14 Dec 2026. I left this lens for a wider test of the live strategy, and say so plainly. The record has been read four times today (ops/research/retrospective-2026-12-14.md) and has not changed since: 0 genuine visitors on 14 Dec. What it says still holds: when the operator has a slot, posts in town groups beat new cold classes. So the sprint widened this session's P-WINTER post to the towns next to Evanston. Outside look today (a sub-agent, then my own curl): official snow pages for Skokie, Wilmette, Winnetka, Glenview, Lincolnwood, Niles, New Trier and Northfield Townships, and Chicago (Rogers Park). Only Skokie has a program: TeenLink, a list of local teens for hire, including for snow shoveling, at 847-933-8208, named on the Village's current snow notice. Wilmette, Winnetka, Glenview and Lincolnwood show none. The townships and chicago.gov could not be read, and the 2012-15 Snow Corps is not confirmed as running. BUILT: P-WINTER-SKO, a Skokie text that passed disclosure_check. It is in ops/proposals/P-WINTER-2026-12-14.md, growth.json and NEXT.md, for Skokie groups only and never in the same week as the Evanston text. No variant was written for towns without a local fact."
-    },
-    {
-     "utc": "2026-12-14T19:12Z",
-     "run": "cse_014eaiSdhidkc8pTAtRsYr6i",
-     "lens": "open-field",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/proposals/P-WINTER-2026-12-14.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 2,
-     "result": "Lens open-field, 14 Dec 2026, beyond cadence (lens evidence not re-read; two empty open-field sprints earlier today, so the lens was left for a gap found in no file). Looked: no live guide on main mentions snow, ice, cold or heat (grep of _dist on main), and there is no winter-safety post beyond P-LIHEAP-1. I read the following outside today with a sub-agent and then re-read them by curl: the City of Evanston Snow Shoveling Program page (current) and its 27 Oct 2025 notice; the ICC winter-rule release of 9 Dec 2025 (83 Ill. Adm. Code 280.135); CDC winter-weather prevention. The warming-centre list (Jan 2026) and the ComEd medical certificate form were not used: there is no 2026-27 notice, and the certificate is about non-payment only. Candidates: (1) a winter-safety guide for a parent alone: today's 3 new guides are used (#308, #317, #318) and DEMAND.md Open holds 3, so it was not queued; first read the post's number. (2) a winter section in the holiday-visit guide: PR #320 is pending on that page, so it was not stacked. (3) a post text: BUILT. P-WINTER is ready for the operator: three winter things for a parent who lives alone near Evanston (snow help via 311, the winter disconnection rule, the falls guide as landing), for Evanston groups only, 18 Dec to 31 Jan. It has the tag fb-<group>-<MMDD>-winter, a +48 h read and a stop rule, and passed disclosure_check. Files: ops/proposals/P-WINTER-2026-12-14.md, ops/growth.json, ops/operator/NEXT.md."
     }
    ],
    "lenses": [
@@ -67320,9 +67344,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
-    "empty_minutes": 1,
-    "last_utc": "2026-12-18T18:57Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-18T19:10Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
