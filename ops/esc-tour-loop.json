@@ -35835,9 +35835,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe2s5bHRjWBTYRown9",
-   "utc": "2026-12-18T15:26Z",
+   "utc": "2026-12-18T15:29Z",
    "since_utc": "2026-12-18T15:26Z",
-   "stock_ready_start": 146
+   "stock_ready_start": 146,
+   "productive_min": 2,
+   "deliverables": [
+    "lab:assumptions built packet:ops/research/assumption-answer-is-placement-2026-12-18.md"
+   ],
+   "time_s": {
+    "lab": 236
+   },
+   "mark_utc": "2026-12-18T15:29:56Z"
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -65733,13 +65741,11 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-15T19:00Z",
-     "run": "cse_014eaiSarXdvt3P5ZGECuvbG",
+     "last_utc": "2026-12-18T15:29Z",
+     "run": "cse_014eaiSe2s5bHRjWBTYRown9",
      "project": null,
-     "result": "Sprint, lens assumptions (beyond cadence; built from what the lab knows plus a look outside today). New assumption 19: 'the family we serve has a parent who already lives near Evanston'. PJ19 (failed) read only the child-elsewhere direction; the holiday visit also brings a parent from another state to a child who lives here, and that family would choose near the child. Looked today (sub-agent web search): no published share of move-ins relocating near a child; a Chicago-area referral agency (CarePatrol Chicagoland South) publishes 'Moving a Parent Closer to Family in Chicago, IL'; no Evanston…",
-     "marker": null,
-     "looked_utc": "2026-12-14T22:05Z",
-     "clock_set": "16 Dec 2026, supervising session: due 2026-12-18T19:00Z (last real look 2026-12-14T22:05Z)"
+     "result": "Assumptions lens, 18 Dec 2026: took assumption 7 (answering offices pass the guide on without a reason and a thing to pass on), the one that governs how every answer in the operator stock is followed up. Read today: ops/state.json actions (40 replies from a person), placement_watch.py on its 16 pages (2 placements: the State representative's page and the 2-1-1 record; 14 pages with neither name nor domain; 0 unreadable), the 49th Ward seniors page and the 48th Ward health-safety page (both 200, none of the lines offered on 8 Dec). Finding: of 3 'will share / updated / will keep' answers that …",
+     "marker": null
     },
     "operations": {
      "last_utc": "2026-12-17T20:15Z",
@@ -65750,6 +65756,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-18T15:29Z",
+     "run": "cse_014eaiSe2s5bHRjWBTYRown9",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/research/assumption-answer-is-placement-2026-12-18.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "result": "Assumptions lens, 18 Dec 2026: took assumption 7 (answering offices pass the guide on without a reason and a thing to pass on), the one that governs how every answer in the operator stock is followed up. Read today: ops/state.json actions (40 replies from a person), placement_watch.py on its 16 pages (2 placements: the State representative's page and the 2-1-1 record; 14 pages with neither name nor domain; 0 unreadable), the 49th Ward seniors page and the 48th Ward health-safety page (both 200, none of the lines offered on 8 Dec). Finding: of 3 'will share / updated / will keep' answers that can be checked, 1 placed; 4 more cannot be observed. Exact paste-ready lines were not enough (49th Ward). Both placements came from a keeper already doing the work (a maintained contacts page; a directory's record review). Verdict CHANGED; GROWTH-LOOP item 7 updated, assumption 20 added (keepers place what fits a process they already run). Candidates for a project: (a) keepers with a process under way: already PJ14, PJ16, PJ23, PJ31; (b) a placement re-ask to the two ward offices: their one follow-up was used 15 Dec, so none; (c) the Skokie library's page for older adults: answered 16-17 Dec in its thread, waits on the library. No new project; the change is in how placements are counted and which keeper is asked first. File: ops/research/assumption-answer-is-placement-2026-12-18.md"
+    },
     {
      "utc": "2026-12-18T15:02Z",
      "run": "cse_014eaiSdZW3JHJA7JyCMgZd2",
@@ -66485,20 +66504,6 @@
      "beyond_cadence": true,
      "minutes": 3,
      "result": "Lens conversion, 14 Dec 2026 (beyond cadence; the 13 Dec walk of the email landing is not repeated). Source taken: the unsafe-driving guide, which PR #324 (this session) makes a better landing for families whose parent has been told to stop driving. Walked it today on an iPhone 13 profile against a local build of claude/unsafe-driving-rides (no live visit, so no false visitor; beacons blocked). The named step \"Which care fits? 6 questions\" is 3.8 screens down; \"Take the free assessment\" is at 18.9; the header has \"6 questions\" and \"Tour questions\" on screen one. Suspected fault: the in-body \"six-question assessment\" link goes to \"/\" rather than \"/#assessment\" (29 guides do the same). Checked the home page on the same profile: \"Start the 6 questions\" is at 0.6 of the first screen, so \"/\" works and nothing is broken. The remaining gap (named step under the short answer) is already ACQ-1057, queued for 15 Dec 12:00Z because today's live-page caps are used. Candidates weighed: (1) a fix to the \"/\" links: rejected, not a fault; (2) pulling ACQ-1057 forward: rejected, today's caps are used and #324 is already over; (3) a second PR on the same guide: rejected, element pending in #324; (4) an operator packet for driver-rehab programs: rejected, the class has no email route (partners sprint); (5) re-reading the communities' ask pages: rejected, beyond cadence. Views needed to judge the ask: about 30 genuine tour-path arrivals per variant (procedure rule). SECOND WALK, same sprint: the most-sent email landing (noticed-changes-in-parent-holiday-visit, 47 ready emails), local build of main c2e299d, iPhone 13 profile, beacons intercepted. Named step at 2.1 screens (/?ref=g-holiday#assessment), printable at 7.4, calendar reminder at 14.4. Clicking through kept the arrival tag (landed, assessment-started and assessment-completed all carried s=em-test); the six questions answered in 7 taps; the result shows the tour asks. The several names for one tour action are already open as S07/S20 (F119), waiting on measurement: not repeated. No clear fault found. BUILT (third candidate, from the partners finding): banked post P-DRIVE (ops/proposals/P-DRIVE-2026-12-14.md; growth.json post_text; NEXT.md banked line). It reaches families home for the holidays who are worried about a parent's driving, in one Evanston or North Shore group from 21 Dec once #324 is live, and leads to the unsafe-driving guide, the 6 questions and the tour path. The claims were read today, and disclosure_check --kind fb passes. Number: tagged genuine visitors and assessment starts at +48 h. Stop rule: 0 at +48 h means no second group."
-    },
-    {
-     "utc": "2026-12-14T18:43Z",
-     "run": "cse_014eaiSdZ12aRGujy7pM8NmH",
-     "lens": "partners",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:324",
-      "task:ACQ-1058"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens partners, 14 Dec 2026 (beyond cadence: the lens evidence was not read again; instead a class found in no file here). Class: clinical driver-rehabilitation programs (a parent told to stop driving is often near a move). Read today by one sub-agent pass: program pages of NM Marianjoy, Rush, Ascension Alexian Brothers, the Shirley Ryan LIFE Center listing and Endeavor/NorthShore. Result: none publishes a general email (phone or physician order only), and phoning is off limits, so the class is DROP as an email class (pool-add for 3 new domains). Found: no program page and not our live unsafe-driving guide tells a family what to do after a stop result. Queued ACQ-1058 (search lane: a next-steps section on the live guide as a review PR). File: ops/research/driver-rehab-partners-2026-12-14.md. BUILT from that finding in the same sprint: review PR #324 adds a rides paragraph to the live unsafe-driving guide (NITA reduced fare, Ride Free steps and limits, Access Evanston coupons). Independent reader verified it after three rounds (ACQ-1058, ACQ-1059). Read date: tagged and organic visitors to the guide 28 days after merge. Stop rule: if no visitor reaches the 6 questions from it in 60 days, the paragraph stays for its own use but nothing more is built on this theme."
     }
    ],
    "lenses": [
@@ -66638,7 +66643,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-18T15:02Z",
+    "last_utc": "2026-12-18T15:29Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
