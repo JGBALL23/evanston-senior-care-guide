@@ -734,10 +734,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with every service line from its own page, check-guides, test.js and quotecheck passing, reviewed by an independent reader with corrections verified",
    "score": 3.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-17T19:23Z",
-   "note": "20:2xZ 17 Dec (cse_014eaiScf2dgJYu4HCzUs43K): today's three new pages are used (#381, drafts eaf412e, #387; owner's page limit of 29 Nov, ops/GOVERNANCE.md line 43), so the task cannot be worked before the next Chicago day. Held as waiting_on_data with its own date instead of status ready: the helper counts every 'ready' task as work now whatever its not_before_utc (loopctl.py status, ready list), which kept Make starting sessions for it. Made ready by the recheck at 12:00Z 18 Dec."
+   "note": "20:2xZ 17 Dec (cse_014eaiScf2dgJYu4HCzUs43K): today's three new pages are used (#381, drafts eaf412e, #387; owner's page limit of 29 Nov, ops/GOVERNANCE.md line 43), so the task cannot be worked before the next Chicago day. Held as waiting_on_data with its own date instead of status ready: the helper counts every 'ready' task as work now whatever its not_before_utc (loopctl.py status, ready list), which kept Make starting sessions for it. Made ready by the recheck at 12:00Z 18 Dec. 12:1xZ 18 Dec (cse_014eaiSdWv1PtHvYY6zZDtXk): new Chicago day; no new-guide PR or drafts build yet today (0 of 3); made ready."
   },
   {
    "id": "ACQ-1307",
@@ -751,13 +751,14 @@
    "impact": 3,
    "confidence": 3,
    "effort": 3,
-   "not_before_utc": "2026-12-18T12:00Z",
+   "not_before_utc": "2026-12-19T12:00Z",
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with every service line from its own page read that day, check-guides, test.js and quotecheck passing, reviewed by an independent reader with corrections verified",
    "status": "waiting_on_data",
    "priority": 2,
    "score": 3.0,
-   "found_utc": "2026-12-17T22:30Z"
+   "found_utc": "2026-12-17T22:30Z",
+   "note": "18 Dec (cse_014eaiSdWv1PtHvYY6zZDtXk): todays three new pages go to ACQ-1310, ACQ-1311 (built, PR only) and ACQ-1303 Wilmette (queued first); postponed one day (1st postponement)."
   },
   {
    "id": "ACQ-1308",
@@ -771,14 +772,14 @@
    "impact": 4,
    "confidence": 3,
    "effort": 3,
-   "not_before_utc": "2026-12-18T12:00Z",
+   "not_before_utc": "2026-12-19T12:00Z",
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with every service line from its own page read that day, check-guides, test.js and quotecheck passing, reviewed by an independent reader with corrections verified",
    "score": 4.0,
    "status": "waiting_on_data",
    "priority": 2,
    "found_utc": "2026-12-17T22:59Z",
-   "note": "Queued 17 Dec 23:0xZ behind ACQ-1303 and ACQ-1307 (daily cap of three new guides: 17 Dec already used)."
+   "note": "Queued 17 Dec 23:0xZ behind ACQ-1303 and ACQ-1307 (daily cap of three new guides: 17 Dec already used). 18 Dec (cse_014eaiSdWv1PtHvYY6zZDtXk): todays three new pages go to ACQ-1310, ACQ-1311 (built, PR only) and ACQ-1303 Wilmette (queued first); postponed one day (1st postponement)."
   },
   {
    "id": "ACQ-1309",
@@ -817,10 +818,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "Guide committed on drafts meeting ROUTINE.md with the five check lines and quotation checker all FOUND, topic moved to DEMAND.md Done in the same commit; review task queued for an independent reader.",
    "score": 3.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-18T00:58Z",
    "not_before_utc": "2026-12-18T12:00Z",
-   "note": "18 Dec 2026 (cse_014eaiScAxgJM2DEpqHjaG4Q): guide built from main bded404 on claude/guide-senior-transportation-evanston: first 4ef361c, final 2bf2a77 ('Rides for a Parent Who No Longer Drives in Evanston'); packet ops/reviews/senior-transportation-evanston.md ends Corrections verified (ACQ-1317 to ACQ-1321). Checks at 2bf2a77: test.js 837/837, check-guides.js 9436/0, citations 6 dead all pre-existing on main and not cited here, mobile-nav skipped (websockets missing); quotecheck 36/36. PR NOT opened: the owner's three-new-guides-a-day limit was reached on 17 Dec Chicago. Next: after 12:00Z count the day's new guides (this and ACQ-1311 stroke make two), then open the PR with the body in ops/improve/transport-pr-body-2026-12-18.md; if main moved, rebase-check the branch first. DEMAND.md line already moved to Done (drafts 13dd1e8)."
+   "note": "18 Dec 2026 (cse_014eaiScAxgJM2DEpqHjaG4Q): guide built from main bded404 on claude/guide-senior-transportation-evanston: first 4ef361c, final 2bf2a77 ('Rides for a Parent Who No Longer Drives in Evanston'); packet ops/reviews/senior-transportation-evanston.md ends Corrections verified (ACQ-1317 to ACQ-1321). Checks at 2bf2a77: test.js 837/837, check-guides.js 9436/0, citations 6 dead all pre-existing on main and not cited here, mobile-nav skipped (websockets missing); quotecheck 36/36. PR NOT opened: the owner's three-new-guides-a-day limit was reached on 17 Dec Chicago. Next: after 12:00Z count the day's new guides (this and ACQ-1311 stroke make two), then open the PR with the body in ops/improve/transport-pr-body-2026-12-18.md; if main moved, rebase-check the branch first. DEMAND.md line already moved to Done (drafts 13dd1e8). 12:1xZ 18 Dec (cse_014eaiSdWv1PtHvYY6zZDtXk): new Chicago day; no new-guide PR or drafts build yet today (0 of 3); made ready."
   },
   {
    "id": "ACQ-1311",
@@ -838,10 +839,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "Review PR against main with the guide meeting ROUTINE.md standards, five checks and quotation checker all FOUND; topic moved to DEMAND.md Done on drafts; independent reader check of the PR recorded.",
    "score": 3.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-18T00:59Z",
    "not_before_utc": "2026-12-18T12:00Z",
-   "note": "18 Dec 2026 (cse_014eaiScAxgJM2DEpqHjaG4Q): guide built and pushed to claude/guide-stroke-assisted-living-illinois, first commit 9c62948 from main bded404, final 22c4e3e after two correction rounds; packet Corrections verified (ACQ-1312 to ACQ-1316) (title 'After a Stroke: Home, Illinois Assisted Living or a Nursing Home?'). Checks: test.js 837/837; check-guides.js 9436 passed, 0 failed; check-citations.sh 6 dead, all pre-existing on main and not cited by this guide (the sixth, legalaidchicago, flaked and gave 200 to a direct curl); check-mobile-nav SKIPPED (websockets missing); quotecheck 49/49 FOUND at 22c4e3e, 8 pages, 0 unreadable. PR NOT opened: the owner's three-new-guides-a-day limit was reached on 17 Dec Chicago. Next: after 12:00Z, count the day's new guides, then open the PR with the body in ops/improve/stroke-pr-body-2026-12-18.md (already carries the reader results; update the quotecheck line to 49/49), and move the DEMAND.md stroke line to Done on drafts. DEMAND.md line moved to Done (drafts 13dd1e8)."
+   "note": "18 Dec 2026 (cse_014eaiScAxgJM2DEpqHjaG4Q): guide built and pushed to claude/guide-stroke-assisted-living-illinois, first commit 9c62948 from main bded404, final 22c4e3e after two correction rounds; packet Corrections verified (ACQ-1312 to ACQ-1316) (title 'After a Stroke: Home, Illinois Assisted Living or a Nursing Home?'). Checks: test.js 837/837; check-guides.js 9436 passed, 0 failed; check-citations.sh 6 dead, all pre-existing on main and not cited by this guide (the sixth, legalaidchicago, flaked and gave 200 to a direct curl); check-mobile-nav SKIPPED (websockets missing); quotecheck 49/49 FOUND at 22c4e3e, 8 pages, 0 unreadable. PR NOT opened: the owner's three-new-guides-a-day limit was reached on 17 Dec Chicago. Next: after 12:00Z, count the day's new guides, then open the PR with the body in ops/improve/stroke-pr-body-2026-12-18.md (already carries the reader results; update the quotecheck line to 49/49), and move the DEMAND.md stroke line to Done on drafts. DEMAND.md line moved to Done (drafts 13dd1e8). 12:1xZ 18 Dec (cse_014eaiSdWv1PtHvYY6zZDtXk): new Chicago day; no new-guide PR or drafts build yet today (0 of 3); made ready."
   }
  ],
  "completed": [
@@ -35668,7 +35669,11 @@
    "holder": "cse_014eaiSdWv1PtHvYY6zZDtXk",
    "utc": "2026-12-18T12:12Z",
    "since_utc": "2026-12-18T12:12Z",
-   "stock_ready_start": 146
+   "stock_ready_start": 146,
+   "time_s": {
+    "tasks": 29
+   },
+   "mark_utc": "2026-12-18T12:12:29Z"
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
