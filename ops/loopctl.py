@@ -3373,7 +3373,7 @@ def main():
                            r"sponsor(?:ship)? fee|monetis|monetiz)", json.dumps(merged_).lower())
         if money_ and not merged_.get("public_safe"):
             fail("this entry reads like a money or business-plan note (%s): the repository is public. Keep how the guide "
-                 "could earn, prices, fees and terms out of it: that subject waits for the owner (planner/revenue). Put here only the "
+                 "could earn, prices, fees and terms out of it: they go in the private table (core: AIRTABLE). Put here only the "
                  "approach by name. If the words are harmless here, add \"public_safe\": "
                  "true." % money_.group(1))
         merged_["updated_utc"] = fmt(now)
