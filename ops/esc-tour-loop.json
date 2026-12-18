@@ -34604,10 +34604,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-18T01:59Z",
-  "event": "Make controller: Make timer: recovery, waiting work, wake time or pickup (GSC payload read 16 Dec)",
-  "picked": "ACQ-1310 waiting_on_data (branch 2bf2a77 verified), ACQ-1311 waiting_on_data (branch 22c4e3e verified), ACQ-1312..1321 done, ACQ-1237 done",
-  "why": "Worked: built the stroke and the senior-transportation guides as review branches, each verified by independent readers; PRs held by the 3-new-guides-a-day limit until the next Chicago day; renter-lease demand topic added; PJ13 Bing read (0 pages). stopped: no-worthwhile-work; resume: 12:00Z, open both PRs"
+  "utc": "2026-12-18T02:42Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16T19:11Z)",
+  "picked": "none (no ready tasks; ACQ-848, ACQ-1009 waiting_on_owner)",
+  "why": "Worked: planned distribution and partnerships (+0, outlets full), swept asset-gaps and live-accuracy (+0; quotecheck --all on main bded404 clean), calendar lab look found the Wilmette PL caregiver-finances program 20 Jan (recorded on the calendar); stopped: no-worthwhile-work; resume: new Search Console read, owner answers on ACQ-848/1009, or 12:00Z window"
  },
  "last_verified_action": "ACQ-1321 done 2026-12-18T01:56Z: Independent reader (agent with a fresh context, this session) checked the one sentence 2bf2a77 changed: now scoped to Original Medicare, matching medicare.gov …",
  "last_stop": {
@@ -35665,24 +35665,116 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdKtjaq8JfaJoN9rkv",
-   "utc": "2026-12-18T02:41Z",
-   "since_utc": "2026-12-18T02:26Z",
-   "stock_ready_start": 146,
-   "time_s": {
-    "planning": 672
-   },
-   "mark_utc": "2026-12-18T02:37:12Z",
-   "productive_min": 3,
-   "current": {
-    "what": "discover:calendar",
-    "since_utc": "2026-12-18T02:39Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdKtjaq8JfaJoN9rkv",
+    "start_utc": "2026-12-18T02:26Z",
+    "end_utc": "2026-12-18T02:42Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16T19:11Z)",
+    "time_by_kind": {
+     "planning": 11,
+     "close": 5
+    },
+    "helper": {
+     "calls": 40,
+     "chars": 96628,
+     "status_calls": 3,
+     "status_chars": 58956,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 4
+    },
+    "refused_by": {
+     "project-discover: An empty sprint is the record of": 4
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 15665
+    },
+    "outcome": "Worked: planned distribution and partnerships (+0, outlets full), swept asset-gaps and live-accuracy (+0; quotecheck --all on main bded404 clean), calendar lab look found the Wilmette PL caregiver-finances program 20 Jan (recorded on the calendar); stopped: no-worthwhile-work; resume: new Search Console read, owner answers on ACQ-848/1009, or 12:00Z window",
+    "done": 0,
+    "changed": 6,
+    "tasks": "none (no ready tasks; ACQ-848, ACQ-1009 waiting_on_owner)",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-18T04:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 6.5,
+    "budget_used_hours_7d": 24.1,
+    "productive_min": 3,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "plan distribution +0 (36 post texts booked into Jan, ACQ-848 waits on PJ03 verdict, no NWS alert); plan partnerships +0 (ACT items have handoffs, stock 146/150, every referral class used up 13-18 Dec); sweep asset-gaps +0 (same GSC read of 16 Dec, every query cluster has a live guide); sweep live-accuracy +0 (main moved; quotecheck --all clean; legalaidchicago quotations confirmed by fetch); IRS Pub 502 still 2025 (ACQ-887 waits to 21 Dec); lab calendar: library calendars of Wilmette, Northbrook, Highland Park, Evanston, Glenview, Lake Forest read for 4 Jan-28 Feb; one family-caregiver program found (recorded), Medicare seminars rejected; stock short 7 for 22 Dec but all classes used up; se…",
+    "resume_when": "a new Search Console read from Make, an answer on ACQ-848 or ACQ-1009, the 12:00Z window open (ACQ-1303, ACQ-1307, sweeps seasonal and page-ladder), or the 04:00Z night watch",
+    "sweep_due_left": [],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-18T02:42Z",
+      "run": "cse_014eaiSdKtjaq8JfaJoN9rkv",
+      "explorations": 0,
+      "avenue_classes": [],
+      "tasks_added": 0,
+      "skipped": "the calendar lab look was done (two sub-agent passes plus six library calendars read by the worker) but project-discover refused it at 2 minutes of measured time against a 10-minute floor; the sessio…",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "calendar"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 146,
+     "ready_end": 146,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 7 (first day to fill: 2026-12-22)",
+     "project discovery: lens calendar",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScAxgJM2DEpqHjaG4Q",
     "start_utc": "2026-12-18T00:56Z",
@@ -43862,126 +43954,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSamfw2JTZ9JR7KKiZz",
-    "start_utc": "2026-12-14T20:30Z",
-    "end_utc": "2026-12-14T20:39Z",
-    "launch": "completion of cse_014eaiSefWxuZSXTzaDCnbG5",
-    "time_by_kind": {
-     "stock": 6,
-     "stock: nothing found": 1,
-     "projects": 1,
-     "lab": 0,
-     "close": 1
-    },
-    "helper": {
-     "calls": 38,
-     "chars": 83175,
-     "status_calls": 4,
-     "status_chars": 64714,
-     "refused": 2
-    },
-    "refused_by": {
-     "close: THE LAB IS OPEN a lens is": 1,
-     "close: CONTEXT FULL AFTER 8 MINUTES Say in": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "keep",
-      "outreach"
-     ],
-     "annex_chars": 7523
-    },
-    "outcome": "Worked: 16 holiday follow-ups for Mon 21 Dec (PJ15 step; stock 242/250); veterans, civic, practices empty, stock rests to 23:36Z; stopped: context-full; resume: fresh session now",
-    "done": 0,
-    "changed": 3,
-    "tasks": "none queued; stock batch holiday follow-up +16; PJ15 step",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T21:43Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 7.5,
-    "budget_used_hours_7d": 26.9,
-    "productive_min": 1,
-    "deliverables": [
-     "stock:holiday follow-up +16 (ready 242 of 250)",
-     "project:PJ15 measure",
-     "lab:conversion built step:PJ15, packet:ops/proposals/holiday-followups-2026-12-14.md"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 37 KB first status (stock.how and lab.how printed in full), the Airtable procedure text, owner_decisions printed whole, three proposal files and NEXT.md excerpts, the 48-row candidate list, 16 organisation pages grepped, three web searches, a Gmail bounce search with full thread previews, and the 16 texts written in full. Work: ready none; event_waits ACQ-890/914/1009/1013/1019 waiting on Joseph or supervisor; verify-our-line pool: no new organisation with an address on main since 13 Dec; holiday follow-up +16 for 21 Dec; congregations closed 13 Dec; veterans, civic clubs, practices empty, stock rested to 23:36Z; lab conversion: built step PJ15, holiday page walked at phone w…",
-    "resume_when": "now, a fresh session for lab lens local-seo; stock rest ends 2026-12-14T23:36Z; monitor 21:43Z",
-    "sweep_due_left": [],
-    "sessions_24h": 43,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "conversion",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "local-seo"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 226,
-     "ready_end": 242,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "step:PJ15",
-      "packet:ops/proposals/holiday-followups-2026-12-14.md"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens local-seo",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-18T01:59Z",
+   "written_utc": "2026-12-18T02:42Z",
    "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-18T02:34Z",
-     "what": "sweep angle asset-gaps"
-    },
-    {
-     "utc": "2026-12-18T02:34Z",
-     "what": "sweep angle live-accuracy"
-    },
     {
      "utc": "2026-12-18T04:00Z",
      "what": "night watch: monitoring pass"
@@ -43997,6 +43975,14 @@
     {
      "utc": "2026-12-18T08:44Z",
      "what": "monitor"
+    },
+    {
+     "utc": "2026-12-18T12:00Z",
+     "what": "ACQ-1303"
+    },
+    {
+     "utc": "2026-12-18T12:00Z",
+     "what": "ACQ-1307"
     }
    ]
   },
@@ -45147,7 +45133,7 @@
    "exhausted_base_hours": 3,
    "exhausted_max_hours": 6,
    "exhausted_until_utc": "",
-   "empty_streak": 3,
+   "empty_streak": 4,
    "log": [
     {
      "utc": "2026-12-17T21:19Z",
@@ -46707,12 +46693,12 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key explored before is accepted and marked as a repeat (say what is new with --new-evidence). Explore records are checks of what exists: they do not open the way to a close for no-worthwhile-work. That close needs one real lab look by this session (project_discovery.how, recorded with project-discover), or --fallback-skipped with the reason. No rest follows a conclusion (17 Dec 2026, helper v5.0, on the owner's words of that day).",
    "last_conclusion": {
-    "utc": "2026-12-18T00:02Z",
-    "run": "cse_014eaiSfAC8gbcc9ZE727vEc",
+    "utc": "2026-12-18T02:42Z",
+    "run": "cse_014eaiSdKtjaq8JfaJoN9rkv",
     "explorations": 0,
     "avenue_classes": [],
     "tasks_added": 0,
-    "skipped": "lab look recorded as refused by the helper's 10-minute floor: the look read 12+ outside pages in about 3 wall-clock minutes; not padded with idle time",
+    "skipped": "the calendar lab look was done (two sub-agent passes plus six library calendars read by the worker) but project-discover refused it at 2 minutes of measured time against a 10-minute floor; the sessio…",
     "rest_hours": 0
    },
    "exhausted_base_hours_was": 12,
@@ -70519,5 +70505,5 @@
   "revised_by": "supervising session",
   "revised_note": "After the owner's message of 17 Dec 2026, 15:11 Chicago (owner_decisions 2026-12-17T21:11Z): diagnosis rewritten from that day's numbers; Q1's theme names the one constraint; next steps of P1, P2, P4, P5 and P6 brought up to date. Removed, because they were the supervising session's own limits and not the owner's: P2 'one local asset a week'; P5 'at most three proposals per class before a response is seen' and 'No new plain-request class'; P1 'none on an element changed in the last 28 days'; P6 'a change to a step only after 30 genuine visitors' (the owner's rule of 16 Dec stands in its place); the principle that made a page element wait for a measurement. The earlier texts are kept beside the new ones (..._before_1217). This is a way of reading the numbers: it adds no rule, no required step and no report."
  },
- "next_discovery": "Next: ACQ-1237 recheck and a project step at 01:00Z, sweep angles draft-review/publish-ready at 01:25Z, lens calendar, stock short 7 for 22 Dec (congregation class screened empty 18 Dec), package cut 14:00Z. ACQ-1309 (Benefit Access plate fee) waits for a readable current statute; ACQ-848 and ACQ-1009 wait on the supervisor and Joseph."
+ "next_discovery": "Next due: night watch 04:00Z, then sweeps seasonal (05:57Z) and page-ladder (06:01Z), ACQ-1303/1307 at 12:00Z, package cut 14:00Z. Waiting on Joseph via the supervising session: ACQ-848 (PJ03 test-post yield) and ACQ-1009 (tag tour-form views by source); a calendar lab look early January should re-read Skokie, Winnetka-Northfield, Highland Park and township calendars once winter programs post."
 }
