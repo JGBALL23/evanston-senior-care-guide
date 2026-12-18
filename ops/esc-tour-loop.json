@@ -772,21 +772,6 @@
    "priority": 2,
    "found_utc": "2026-12-18T12:23Z",
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
-  },
-  {
-   "id": "ACQ-1345",
-   "priority": 1,
-   "status": "ready",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "recut-pr:382",
-   "task": "Cut pull request #382 again from main so that its verified work can ship (RE-CUT ON MAIN: python3 ops/loopctl.py unshipped prints the method)",
-   "evidence": "controller/package/out of the cut of 2026-12-18T14:01Z: conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/di…",
-   "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of waiting unmerged; nothing new is researched or written",
-   "executor": "worker (research and preparation only)",
-   "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
-   "found_utc": "2026-12-18T18:09Z"
   }
  ],
  "completed": [
@@ -35228,6 +35213,28 @@
    },
    "done_utc": "2026-12-18T18:42Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1345",
+   "priority": 1,
+   "status": "done",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "recut-pr:382",
+   "task": "Cut pull request #382 again from main so that its verified work can ship (RE-CUT ON MAIN: python3 ops/loopctl.py unshipped prints the method)",
+   "evidence": "controller/package/out of the cut of 2026-12-18T14:01Z: conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/di…",
+   "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of waiting unmerged; nothing new is researched or written",
+   "executor": "worker (research and preparation only)",
+   "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
+   "found_utc": "2026-12-18T18:09Z",
+   "result": "Re-cut #382 (fast-appeal guide: Chicago SHIP counselors) from main as #406, branch claude/fast-appeal-chicago-ship-r2 (5cdf567). Sourcing sentence keeps main's bodies plus #382's City of Chicago phrase; footnote-exception list re-pinned as the union (12 guides), #382's footnote check word for word; merge-order note on the shared list with #395 and #400 in the PR. Suites: build ok, test.js 837/837, check-guides.js 9590/0. Independent reader (agent in cse_014eaiSbvgwZexrjwWT5kFU3): page, phrase and test identical; Re-cut verified: identical. #382 superseded; search open_prs 382->406.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #406"
+   },
+   "done_utc": "2026-12-18T18:42Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -35238,7 +35245,7 @@
   "picked": "ACQ-1309 done (PR #394), ACQ-1332 done (reader reopened 93a678a for scope; corrected in 2746899), ACQ-1333 done (corrections verified)",
   "why": "Worked: PR #394 gives the top click page (Benefit Access) the $10 plate fee from the statute, reader-verified; Mon 21 Dec send list ordered; +1 stock email; stopped: no-worthwhile-work; resume: 19:03Z search-console sweep or a new read/reply"
  },
- "last_verified_action": "ACQ-1344 done 2026-12-18T18:42Z: Re-cut #380 (VA caregiver guide: stipend and 2026 OPM Chicago locality table) from main as #405, branch claude/va-stipend-locality-table-r2 (448694f). build-gu…",
+ "last_verified_action": "ACQ-1345 done 2026-12-18T18:42Z: Re-cut #382 (fast-appeal guide: Chicago SHIP counselors) from main as #406, branch claude/fast-appeal-chicago-ship-r2 (5cdf567). Sourcing sentence keeps main's…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36312,12 +36319,13 @@
     "pr:PR #402",
     "pr:PR #403",
     "pr:PR #404",
-    "pr:PR #405"
+    "pr:PR #405",
+    "pr:PR #406"
    ],
    "time_s": {
-    "tasks": 962
+    "tasks": 966
    },
-   "mark_utc": "2026-12-18T18:42:02Z"
+   "mark_utc": "2026-12-18T18:42:06Z"
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -44715,10 +44723,6 @@
     {
      "n": 391,
      "why": "collides with #387 in changed lines of build-guides.py and check-guides.js (town pages' shared sources sentence, link order, host list); clean with main alone; next package"
-    },
-    {
-     "n": 382,
-     "why": "conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/discharge_questions_sheet.mjs; its branch needs a refresh on main first"
     }
    ],
    "excluded": [
@@ -44744,7 +44748,8 @@
     372,
     374,
     377,
-    380
+    380,
+    382
    ],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": [],
@@ -45016,7 +45021,7 @@
      403,
      378,
      405,
-     382,
+     406,
      386,
      393,
      394
