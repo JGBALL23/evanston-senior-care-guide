@@ -89,3 +89,5 @@ A5. IRF days beyond 90 (Original Medicare, IRF, 2026). medicare.gov IRF "Costs":
 Quotations checked: 37. Claims scope-checked: 55. Scope defects: 5. Corrections required: 5.
 Verdict: publish-ready after corrections (all 37 quotations are word-perfect and every figure and link holds today, but five sentences state a rule more widely than the source: the 3-day SNF rule without its ACO and Medicare Advantage waivers (body and Short answer), the SNF day 1-20 cost without the Medicare Advantage copayment, the Short answer's assisted living bars without the 75(g) exception, and the 75(h) outside-professional rule without the 75(i) life care exception).
 Reader: agent in cse_014eaiScAxgJM2DEpqHjaG4Q
+
+Corrections applied: claude/guide-stroke-assisted-living-illinois ea44cc5, 2026-12-18, cse_014eaiScAxgJM2DEpqHjaG4Q (C1-C5 and recommended additions A1-A5; quotecheck 46/46 FOUND)

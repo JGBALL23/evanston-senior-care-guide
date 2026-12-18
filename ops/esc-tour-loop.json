@@ -865,22 +865,22 @@
    "note": "18 Dec 2026 (cse_014eaiScAxgJM2DEpqHjaG4Q): guide built and pushed to claude/guide-stroke-assisted-living-illinois, commit 9c62948 from main bded404 (title 'After a Stroke: Home, Illinois Assisted Living or a Nursing Home?'). Checks: test.js 837/837; check-guides.js 9436 passed, 0 failed; check-citations.sh 6 dead, all pre-existing on main and not cited by this guide (the sixth, legalaidchicago, flaked and gave 200 to a direct curl); check-mobile-nav SKIPPED (websockets missing); quotecheck 35/35 FOUND, 8 pages, 0 unreadable. PR NOT opened: the owner's three-new-guides-a-day limit was reached on 17 Dec Chicago. Next: after 12:00Z, count the day's new guides, then open the PR with the body in ops/improve/stroke-pr-body-2026-12-18.md (add the reader result from ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md, ACQ-1312), and move the DEMAND.md stroke line to Done on drafts."
   },
   {
-   "id": "ACQ-1313",
-   "task": "Correct stroke-assisted-living-or-nursing-home-illinois on branch claude/guide-stroke-assisted-living-illinois: apply all 5 required corrections and the 5 recommended additions of ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md in one commit",
+   "id": "ACQ-1314",
+   "task": "Verify the corrections to stroke-assisted-living-or-nursing-home-illinois (commit ea44cc5 on claude/guide-stroke-assisted-living-illinois)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "correct:stroke-assisted-living-or-nursing-home-illinois:9c62948",
+   "key": "verify:stroke-assisted-living-or-nursing-home-illinois:ea44cc5",
    "priority": 1,
-   "evidence": "packet ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md (ACQ-1312, 18 Dec 2026), verdict publish-ready after corrections",
-   "expected_tour_acquisition_value": "clears the page for the package",
+   "evidence": "correction commit ea44cc5 (ACQ-1313, 18 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "impact": 3,
    "confidence": 4,
    "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "one commit on the branch applying every correction and addition, checks and quotecheck pass; verify task queued",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-18T01:18Z"
+   "found_utc": "2026-12-18T01:23Z"
   }
  ],
  "completed": [
@@ -34386,6 +34386,31 @@
     "ref": "ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md"
    },
    "done_utc": "2026-12-18T01:18Z"
+  },
+  {
+   "id": "ACQ-1313",
+   "task": "Correct stroke-assisted-living-or-nursing-home-illinois on branch claude/guide-stroke-assisted-living-illinois: apply all 5 required corrections and the 5 recommended additions of ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:stroke-assisted-living-or-nursing-home-illinois:9c62948",
+   "priority": 1,
+   "evidence": "packet ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md (ACQ-1312, 18 Dec 2026), verdict publish-ready after corrections",
+   "expected_tour_acquisition_value": "clears the page for the package",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on the branch applying every correction and addition, checks and quotecheck pass; verify task queued",
+   "status": "done",
+   "found_utc": "2026-12-18T01:18Z",
+   "result": "Commit ea44cc5 on claude/guide-stroke-assisted-living-illinois applies all five required corrections (75(g) exception in the Short answer; 'Under Original Medicare' with the ACO 3-day waiver and Medicare Advantage waiver; 'Under Original Medicare' on SNF days 1-20 with the MA copayment sentence; 75(i) life-care exception; 'in most cases' in the Short answer's SNF clause) and the five recommended additions (observation stays, no qualifying stay, 75(c)(14), home health $0 and plan check, IRF days 91-150 and after day 150). Checks: test.js 837/837, check-guides.js 9436 passed 0 failed, check-citations 5 dead all pre-existing on main, mobile-nav skipped (websockets missing); quotecheck 46/46 FOUND.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "ea44cc591be32bd958cf2c759a6f5d5e15ed862c"
+   },
+   "done_utc": "2026-12-18T01:23Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -34396,7 +34421,7 @@
   "picked": "ACQ-1309 waiting_on_data",
   "why": "Worked: lab look queued ACQ-1309 (BAP plate fee, waiting on current source); congregation stock class empty; stopped: no-worthwhile-work; resume: due items 01:00Z"
  },
- "last_verified_action": "ACQ-1312 done 2026-12-18T01:18Z: Independent reader (agent with a fresh context, this session) reviewed commit 9c62948 on claude/guide-stroke-assisted-living-illinois. 37 quotations FOUND; all…",
+ "last_verified_action": "ACQ-1313 done 2026-12-18T01:23Z: Commit ea44cc5 on claude/guide-stroke-assisted-living-illinois applies all five required corrections (75(g) exception in the Short answer; 'Under Original Medi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35453,23 +35478,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScAxgJM2DEpqHjaG4Q",
-   "utc": "2026-12-18T01:19Z",
+   "utc": "2026-12-18T01:23Z",
    "since_utc": "2026-12-18T00:56Z",
    "stock_ready_start": 146,
-   "productive_min": 2,
+   "productive_min": 6,
    "time_s": {
     "planning": 258,
-    "tasks": 1113,
+    "tasks": 1349,
     "lab": 19
    },
-   "mark_utc": "2026-12-18T01:19:10Z",
-   "current": {
-    "what": "ACQ-1313",
-    "since_utc": "2026-12-18T01:19Z"
-   },
+   "mark_utc": "2026-12-18T01:23:06Z",
    "deliverables": [
     "review_packet:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md",
-    "lab:seekers built task:ACQ-1311, task:ACQ-1310"
+    "lab:seekers built task:ACQ-1311, task:ACQ-1310",
+    "correction:ea44cc591be32bd958cf2c759a6f5d5e15ed862c"
    ]
   },
   "monitor": {
