@@ -73,3 +73,5 @@ Seen 13 Dec 2026 by cse_014eaiScieAmBKzULZvaANP1 (funeral homes with grief suppo
 | Skokie podiatry practice | Skokie | physician, audiology or therapy practice | https://www.skokiepodiatry.com/ | 14 Dec 2026, cse_014eaiSda4GLCq6tLfT8XJ58 (Cloudflare or 403) |
 | Dr. Robert Gerber (practice site) | North Shore | physician, audiology or therapy practice | https://www.drrobertgerber.com/ | 14 Dec 2026, cse_014eaiSda4GLCq6tLfT8XJ58 (Cloudflare or 403) |
 | Wilmette Family Dental | Wilmette | physician, audiology or therapy practice | https://wilmettefamilydental.com/ | 14 Dec 2026, cse_014eaiSda4GLCq6tLfT8XJ58 (Cloudflare) |
+- Chicago Aphasia Network (Lakeview support group at Gill Park; a coffee chat at 1107 W Berwyn, Edgewater/Andersonville), class stroke and aphasia support, https://chicagoaphasianetwork.org/ (did not load from the worker's session, 18 Dec 2026; details seen only on an aphasia.org listing)
+- Just ASK (virtual aphasia and care-partner groups), class stroke and aphasia support, https://justaskaphasia.org/ (did not load from the worker's session, 18 Dec 2026)
