@@ -3689,6 +3689,9 @@ def main():
                                "stay as they are: time, context-full, usage-limit, store-error, permission-refused."
                                % a.stop_reason,
                      "open_work": eligible_work(st), "problems": problems_, "the_five_reasons": STOP_BASES_MEAN,
+                     "untested_in_the_ledger": ["%s: %s" % (e_.get("id"), short(e_.get("approach") or "", 80))
+                                                for e_ in ledger_load()["entries"]
+                                                if isinstance(e_, dict) and e_.get("status") == "untested"],
                      "stop_file_shape": {"reconsidered": "<text>",
                                          "open": {k_: {"basis": " | ".join(STOP_BASES), "why": "<text>"} for k_ in kinds_open}}}, 6)
         pd_done = st["project_discovery"]["this_session"] > 0
