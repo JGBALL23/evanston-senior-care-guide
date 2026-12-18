@@ -584,28 +584,6 @@
    "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first."
   },
   {
-   "id": "ACQ-1025",
-   "task": "/assisted-living-evanston/ (live, the tour landing page): the cost answer on the first screen, one sentence after the short answer with the sourced Illinois median and an in-page link to 'What does assisted living cost in Evanston?', as a review PR",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "plan",
-   "key": "conversion:al-evanston-cost-first-screen",
-   "priority": 2,
-   "evidence": "Read 14 Dec 2026 (ops/research/before-first-contact-2026-12-14.md): WelcomeHome 'Voice of the Senior' study, PR Newswire 3 Dec 2026: 'Among older adults open to senior living but not yet searching, 71% say costs and pricing are the information they would want first'; 47% of prospects who ruled a community out after a tour cite pricing or payment options. On main's /assisted-living-evanston/ (14 Dec) the cost section starts 453 words into a 1,361-word page. Today's results page for 'assisted living Evanston IL cost' is directories with conflicting averages ($3,930-$5,917). Element history: first screen changed 5 Dec (f0ffbd7), cost section 8 Dec (a231793), so both are inside the 28-day window until 2 and 5 Jan. ACQ-1023 (title, 15 Dec) must be live and measured separately, and this task waits behind it. January rate letters (PJ17) arrive the same weeks.",
-   "expected_tour_acquisition_value": "the first thing most families want answered sits on the first screen of the page that leads to a tour; read: tour-checklist opens, assessment starts and tour-form views from /assisted-living-evanston/ landings, before and after",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main from claude/al-evanston-cost-first: one sentence on the first screen giving the CareScout Illinois median as the cost section states it (same figure, same 'not an Evanston quote' caution) with an in-page link; no new figure, no Westminster Place price, nothing else changed; the WelcomeHome release re-read and named in the PR body, not on the page; every suite and the simple-first budget pass; an independent reader checks the sentence; before-numbers in the PR body; the PR enters the next package",
-   "score": 9.0,
-   "status": "ready",
-   "found_utc": "2026-12-14T02:15Z",
-   "waiting_for": "28-day window on the first screen (5 Dec) and cost section (8 Dec); after ACQ-1023 is live",
-   "held_until_before_1218": "2027-01-05T12:00Z",
-   "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first."
-  },
-  {
    "id": "ACQ-1050",
    "task": "2027 home equity limit on the live guide selling-parents-house-illinois-medicaid: it gives the Home Equity Limit as $752,000 for 2026 from the Department on Aging's 2026 standards sheet (the federal minimum). CMS's CMCS Informational Bulletin of 24 Nov 2026 (2027 SSI, Spousal Impoverishment and Medicare Savings Program Resource Standards, medicaid.gov cib11242026.pdf, fetched 14 Dec 2026) sets the 2027 home equity limits at a minimum of $780,000 and a maximum of $1,172,000, effective 1 Jan 2027. When the Department on Aging (or HFS) posts its 2027 standards, prepare one small tested review pull request against main (claude/home-equity-2027) adding the 2027 figure beside the 2026 one with its Illinois source sentence; if Illinois has not posted by the not_before date, cite the CMS bulletin for the federal minimum only, stating that Illinois uses the minimum only if an Illinois source says so.",
    "workstream": "technical",
@@ -772,6 +750,24 @@
    "priority": 2,
    "found_utc": "2026-12-18T12:23Z",
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
+  },
+  {
+   "id": "ACQ-1346",
+   "task": "/assisted-living-evanston/ (live): the cost section's CareScout Illinois median ($6,219 per month) is, in the source's Assisted Living Community table, the monthly cost of a private one-bedroom; the page does not say so. Add the scope in the source's words to the cost section (and the first-screen sentence if #407 has merged), re-reading the PDF that day; small review PR against main, reader-verified.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "scope:al-evanston-carescout-private-one-bedroom",
+   "priority": 2,
+   "evidence": "Independent reader of ACQ-1025, 18 Dec 2026: CareScout 'Cost of Care Survey 2025 - Ranked Median Costs by State Data Tables' (298701), Assisted Living Community table, Illinois row $6,219 monthly, column 'private, one bedroom'; the page's cost section (on main since 8 Dec) states the median without that scope.",
+   "expected_tour_acquisition_value": "an accurate cost figure on the page that leads to tour requests; a scope gap on a figure families compare against quotes",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "PDF re-read the same day; the scope stated in the source's words; build, suites and simple-first pass; review PR open; reader verified",
+   "status": "ready",
+   "found_utc": "2026-12-18T18:42Z"
   }
  ],
  "completed": [
@@ -35235,6 +35231,35 @@
    },
    "done_utc": "2026-12-18T18:42Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1025",
+   "task": "/assisted-living-evanston/ (live, the tour landing page): the cost answer on the first screen, one sentence after the short answer with the sourced Illinois median and an in-page link to 'What does assisted living cost in Evanston?', as a review PR",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "conversion:al-evanston-cost-first-screen",
+   "priority": 2,
+   "evidence": "Read 14 Dec 2026 (ops/research/before-first-contact-2026-12-14.md): WelcomeHome 'Voice of the Senior' study, PR Newswire 3 Dec 2026: 'Among older adults open to senior living but not yet searching, 71% say costs and pricing are the information they would want first'; 47% of prospects who ruled a community out after a tour cite pricing or payment options. On main's /assisted-living-evanston/ (14 Dec) the cost section starts 453 words into a 1,361-word page. Today's results page for 'assisted living Evanston IL cost' is directories with conflicting averages ($3,930-$5,917). Element history: first screen changed 5 Dec (f0ffbd7), cost section 8 Dec (a231793), so both are inside the 28-day window until 2 and 5 Jan. ACQ-1023 (title, 15 Dec) must be live and measured separately, and this task waits behind it. January rate letters (PJ17) arrive the same weeks.",
+   "expected_tour_acquisition_value": "the first thing most families want answered sits on the first screen of the page that leads to a tour; read: tour-checklist opens, assessment starts and tour-form views from /assisted-living-evanston/ landings, before and after",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main from claude/al-evanston-cost-first: one sentence on the first screen giving the CareScout Illinois median as the cost section states it (same figure, same 'not an Evanston quote' caution) with an in-page link; no new figure, no Westminster Place price, nothing else changed; the WelcomeHome release re-read and named in the PR body, not on the page; every suite and the simple-first budget pass; an independent reader checks the sentence; before-numbers in the PR body; the PR enters the next package",
+   "score": 9.0,
+   "status": "done",
+   "found_utc": "2026-12-14T02:15Z",
+   "waiting_for": "28-day window on the first screen (5 Dec) and cost section (8 Dec); after ACQ-1023 is live",
+   "held_until_before_1218": "2027-01-05T12:00Z",
+   "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first.",
+   "result": "Review PR #407 (branch claude/al-evanston-cost-first, a230486) against main: one sentence under 'Start here' on /assisted-living-evanston/ giving the CareScout Illinois statewide median ($6,219/month) exactly as the page's cost section states it, same 'not an Evanston quote' caution, in-page link to the cost section (id=cost added). No new figure, no Westminster Place price, nothing else changed. WelcomeHome release (PR Newswire, 3 Dec 2026) re-read 18 Dec and quoted in the PR body only. Before-numbers in PR body: GSC 16 Nov-13 Dec 167 impressions, 0 clicks, position 71.1. Suites: build ok, test.js 837/837, check-guides.js 9589/0, simple_first_check 381/381. Independent reader (agent in cse_014eaiSbvgwZexrjwWT5kFU3): figure and scope match the CareScout PDF table row; Corrections verified. Reader noted the PDF's monthly column is private one-bedroom, unstated on the page before this change: queued as its own task.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #407"
+   },
+   "lesson": "The landing page's cost figure is a private one-bedroom median in the source; the page never said so.",
+   "done_utc": "2026-12-18T18:42Z"
   }
  ],
  "blocked": [],
@@ -35245,7 +35270,7 @@
   "picked": "ACQ-1309 done (PR #394), ACQ-1332 done (reader reopened 93a678a for scope; corrected in 2746899), ACQ-1333 done (corrections verified)",
   "why": "Worked: PR #394 gives the top click page (Benefit Access) the $10 plate fee from the statute, reader-verified; Mon 21 Dec send list ordered; +1 stock email; stopped: no-worthwhile-work; resume: 19:03Z search-console sweep or a new read/reply"
  },
- "last_verified_action": "ACQ-1345 done 2026-12-18T18:42Z: Re-cut #382 (fast-appeal guide: Chicago SHIP counselors) from main as #406, branch claude/fast-appeal-chicago-ship-r2 (5cdf567). Sourcing sentence keeps main's…",
+ "last_verified_action": "ACQ-1025 done 2026-12-18T18:42Z: Review PR #407 (branch claude/al-evanston-cost-first, a230486) against main: one sentence under 'Start here' on /assisted-living-evanston/ giving the CareScout…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36320,12 +36345,13 @@
     "pr:PR #403",
     "pr:PR #404",
     "pr:PR #405",
-    "pr:PR #406"
+    "pr:PR #406",
+    "pr:PR #407"
    ],
    "time_s": {
-    "tasks": 966
+    "tasks": 994
    },
-   "mark_utc": "2026-12-18T18:42:06Z"
+   "mark_utc": "2026-12-18T18:42:34Z"
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -45062,8 +45088,10 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     407
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-18T15:31Z",
     "last_plan_result": "18 Dec: outcomes --days 28: 6 tour-form views, 5 assessment starts, 0 inquiries; no step has the 30 genuine visitors the lane requires, and the owner held the form and assessment until 25 genuine tour-form views (16 Dec). The one tracking fix (ACQ-1009, form views by source) waits on his lettered d…",
