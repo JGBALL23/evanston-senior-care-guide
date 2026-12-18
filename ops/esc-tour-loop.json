@@ -532,19 +532,19 @@
    "found_utc": "2026-12-18T19:10Z"
   },
   {
-   "id": "ACQ-1349",
-   "task": "Verify the sentences commit 2b791f4 on branch claude/caregiver-guide-older-parents-disability changed in illinois-family-caregiver-support-program (independent reader).",
+   "id": "ACQ-1350",
+   "task": "Verify the sentences commit e1f772e on branch claude/caregiver-guide-older-parents-disability changed in illinois-family-caregiver-support-program (independent reader).",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify-live:illinois-family-caregiver-support-program:2b791f4",
+   "key": "verify-live:illinois-family-caregiver-support-program:e1f772e",
    "priority": 1,
-   "evidence": "commit 2b791f4 on claude/caregiver-guide-older-parents-disability (ACQ-1347)",
+   "evidence": "commit e1f772e on claude/caregiver-guide-older-parents-disability (ACQ-1347)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-18T19:23Z"
+   "found_utc": "2026-12-18T19:25Z"
   }
  ],
  "completed": [
@@ -35396,6 +35396,32 @@
    },
    "done_utc": "2026-12-18T19:23Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1349",
+   "task": "Verify the sentences commit 2b791f4 on branch claude/caregiver-guide-older-parents-disability changed in illinois-family-caregiver-support-program (independent reader).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:illinois-family-caregiver-support-program:2b791f4",
+   "priority": 1,
+   "evidence": "commit 2b791f4 on claude/caregiver-guide-older-parents-disability (ACQ-1347)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-18T19:23Z",
+   "result": "Second independent reader (agent in cse_014eaiSbSL7rfKCPUDvd5xkX) checked 2b791f4: 18/18 quotations found, seven of eight changed sentences hold (Department clause, PUNS limited to developmental disabilities, locator instruction, other-disabilities statement, 'for a developmental disability' plan sentence). Reopened one: 'his diagnosis decides it' read the first of North Shore Senior Center's five respite requirements as the whole test. Corrected in e1f772e (diagnosis settles only the first requirement; the others listed below still apply); a third reader checks it.",
+   "verdicts": [
+    "reopened",
+    "corrections applied e1f772e"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-family-caregiver-support-program.md"
+   },
+   "done_utc": "2026-12-18T19:25Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -35406,7 +35432,7 @@
   "picked": "ACQ-1334..ACQ-1345 done (re-cuts #395-#406); ACQ-1025 done #407; ACQ-1346 done (#407 e2be688); ACQ-496 done #408; ACQ-499 done #409; ACQ-620 done #410; ACQ-621 done #411; ACQ-503 done #412; ACQ-411 done #413; ACQ-451 done #414; ACQ-1024 done #415; ACQ-527 done (already on main); ACQ-457 dropped; ACQ-603 dropped",
   "why": "Worked: 12 stuck PRs re-cut on main and reader-verified (#395-#406), 9 live-page improvements as review PRs (#407-#415), 3 verdicts; stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-1348 done 2026-12-18T19:23Z: Independent reader (agent in cse_014eaiSbSL7rfKCPUDvd5xkX) checked commit 96c64c1: 18/18 quotations found, all four new sources read, phones match; Reopened on…",
+ "last_verified_action": "ACQ-1349 done 2026-12-18T19:25Z: Second independent reader (agent in cse_014eaiSbSL7rfKCPUDvd5xkX) checked 2b791f4: 18/18 quotations found, seven of eight changed sentences hold (Department cl…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36465,20 +36491,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbSL7rfKCPUDvd5xkX",
-   "utc": "2026-12-18T19:23Z",
+   "utc": "2026-12-18T19:25Z",
    "since_utc": "2026-12-18T19:07Z",
    "stock_ready_start": 106,
    "time_s": {
     "planning": 83,
     "lab": 142,
-    "tasks": 765
+    "tasks": 883
    },
-   "mark_utc": "2026-12-18T19:23:30Z",
+   "mark_utc": "2026-12-18T19:25:28Z",
    "deliverables": [
     "lab:markets built task:ACQ-1347",
+    "verification:ops/reviews/live/illinois-family-caregiver-support-program.md",
     "verification:ops/reviews/live/illinois-family-caregiver-support-program.md"
    ],
-   "productive_min": 4
+   "productive_min": 6
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
