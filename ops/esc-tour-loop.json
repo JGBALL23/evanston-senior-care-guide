@@ -163,30 +163,6 @@
    "note": "5 Dec 2026 (cse_014eaiSepAd2utNdhF7wqbY3): blocked. The tour checklist PDF on main has no source in the repository (no HTML, no generator; it is Chromium/Skia output, and tools/link_checklist_pdf.py and tools/tour_line_checklist_pdf.py only add link annotations and one footer line to the original content stream, which tools/test_checklist_pdf.py requires to stay byte for byte). 'Regenerate with the site's own script' is therefore impossible: adding a question row inside section 2 or 4 means re-laying out every row below it in a hand-edited content stream of an owner-approved asset, which the test forbids. Reopens when a source file or generator for the checklist exists (supervising session: rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs), then add the question in one review PR."
   },
   {
-   "id": "ACQ-603",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "executor": "worker (research and preparation only)",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
-   "priority": 2,
-   "task": "After package #168 (which carries #180 on illinois-life-plan-contracts) is live and outside the element's 28-day window or as the next PR on that page: in 'Ask them to send these first' item 2, add asking for the latest actuarial review (whether fees are set to cover what contracts promise over residents' lifetimes), citing NaCCRA's 12 May 2025 post 'Understand the Value Behind Your Life Plan Contract'. Verify both quotations against the raw page with quotecheck first (the 4 Dec read went through a summarizer); drop the quotes and the change if they are not FOUND.",
-   "key": "search:life-plan-actuarial-review-naccra",
-   "evidence": "F781 (NaCCRA home, Consumer Guides, Online Resources, news, 12 May 2025 post read 4 Dec 2026 via WebFetch; Consumer's Guide PDF 403).",
-   "expected_tour_acquisition_value": "Gives life plan buyers in Evanston and the North Shore the residents' own advocate's check, strengthening the BUYER guide that leads to tours.",
-   "done_when": "review PR against main with the sourced addition, quotecheck FOUND, build and all suites pass, verify-live reader task queued; or dropped if quotes cannot be verified",
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-04T10:12Z",
-   "not_before": "package #168 must be merged and live on main first",
-   "recheck_note": "7 Dec 2026 (cse_014eaiSd6XoPtRVbEkeucEna): package #168 (with #180) merged 4 Dec, so the page condition holds. The remaining blocker is the official Illinois basis: ilga.gov 210 ILCS 40 answered 503 to WebFetch and failed TLS via curl on 7 Dec, as on 6 Dec. naccra.com is still outside the citation gate. Next try 8 Dec; if ilga.gov still cannot be read or says nothing on actuarial soundness, drop the change (done_when allows).",
-   "note": "8 Dec 2026 recheck: #168 (with #180) merged 4 Dec 2026, so the illinois-life-plan-contracts checklist changed within 28 days; the one-change-per-element rule holds this addition until 1 Jan 2027. Not a data delay.",
-   "held_until_before_1218": "2027-01-02T15:00Z",
-   "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first."
-  },
-  {
    "id": "ACQ-747",
    "task": "Tour checklist printable (senior-living-tour-checklist.pdf): set its footer to the 7 Dec 2026 default line ('Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication.') while keeping 'It ranks no community ...', the educational line and the tour line 'where the author works' word for word. The PDF has no generator in the repository: rebuild it from an HTML source (as tools/who_to_call_sheet.mjs does for the who-to-call sheet) that reproduces every other line, item and link of the current file exactly, re-run tools/link_checklist_pdf.py and tools/tour_line_checklist_pdf.py (or their equivalent in the new generator), re-pin tools/test_checklist_pdf.py (line 92) with a dated comment, and offer it as a small review PR against main (or on top of #228 while it is open). Independent reader over every changed line.",
    "workstream": "site",
@@ -35311,6 +35287,37 @@
     "ref": "PR #413"
    },
    "done_utc": "2026-12-18T18:49Z"
+  },
+  {
+   "id": "ACQ-603",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "priority": 2,
+   "task": "After package #168 (which carries #180 on illinois-life-plan-contracts) is live and outside the element's 28-day window or as the next PR on that page: in 'Ask them to send these first' item 2, add asking for the latest actuarial review (whether fees are set to cover what contracts promise over residents' lifetimes), citing NaCCRA's 12 May 2025 post 'Understand the Value Behind Your Life Plan Contract'. Verify both quotations against the raw page with quotecheck first (the 4 Dec read went through a summarizer); drop the quotes and the change if they are not FOUND.",
+   "key": "search:life-plan-actuarial-review-naccra",
+   "evidence": "F781 (NaCCRA home, Consumer Guides, Online Resources, news, 12 May 2025 post read 4 Dec 2026 via WebFetch; Consumer's Guide PDF 403).",
+   "expected_tour_acquisition_value": "Gives life plan buyers in Evanston and the North Shore the residents' own advocate's check, strengthening the BUYER guide that leads to tours.",
+   "done_when": "review PR against main with the sourced addition, quotecheck FOUND, build and all suites pass, verify-live reader task queued; or dropped if quotes cannot be verified",
+   "score": 6.0,
+   "status": "dropped",
+   "found_utc": "2026-12-04T10:12Z",
+   "not_before": "package #168 must be merged and live on main first",
+   "recheck_note": "7 Dec 2026 (cse_014eaiSd6XoPtRVbEkeucEna): package #168 (with #180) merged 4 Dec, so the page condition holds. The remaining blocker is the official Illinois basis: ilga.gov 210 ILCS 40 answered 503 to WebFetch and failed TLS via curl on 7 Dec, as on 6 Dec. naccra.com is still outside the citation gate. Next try 8 Dec; if ilga.gov still cannot be read or says nothing on actuarial soundness, drop the change (done_when allows).",
+   "note": "8 Dec 2026 recheck: #168 (with #180) merged 4 Dec 2026, so the illinois-life-plan-contracts checklist changed within 28 days; the one-change-per-element rule holds this addition until 1 Jan 2027. Not a data delay.",
+   "held_until_before_1218": "2027-01-02T15:00Z",
+   "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first.",
+   "result": "Verdict: DROP (done_when's drop branch). (1) The quotations cannot be verified against the raw page: naccra.com/understand-the-value-behind-your-life-plan-contract/ answered HTTP 403 to a direct fetch on 18 Dec 2026, and the 4 Dec read went through a summarizer. (2) The source falls outside the owner's citation rule of 15 Dec 2026 (an organization's official site only for its OWN programs, services, contacts and eligibility): NaCCRA's advice on asking for an actuarial review is general guidance, not its own program, and naccra is not in check-guides.js PRIMARY_HOSTS or OWN_SERVICE_SOURCES. Reopen only with an official Illinois source for the same question (e.g. what the Life Care Facilities Act or IDPH requires a life care provider to disclose about its finances), read on its own page.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "naccra.com 403 on 2026-12-18; check-guides.js PRIMARY_HOSTS"
+   },
+   "done_utc": "2026-12-18T18:52Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -35321,7 +35328,7 @@
   "picked": "ACQ-1309 done (PR #394), ACQ-1332 done (reader reopened 93a678a for scope; corrected in 2746899), ACQ-1333 done (corrections verified)",
   "why": "Worked: PR #394 gives the top click page (Benefit Access) the $10 plate fee from the statute, reader-verified; Mon 21 Dec send list ordered; +1 stock email; stopped: no-worthwhile-work; resume: 19:03Z search-console sweep or a new read/reply"
  },
- "last_verified_action": "ACQ-411 done 2026-12-18T18:49Z: Review PR #413 (claude/hire-family-caregiver-support-link, bff1a68 + b18c8ac): RELATED of illinois-hire-family-member-caregiver names illinois-family-caregiver…",
+ "last_verified_action": "ACQ-603 dropped 2026-12-18T18:52Z: Verdict: DROP (done_when's drop branch). (1) The quotations cannot be verified against the raw page: naccra.com/understand-the-value-behind-your-life-plan-cont…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36380,10 +36387,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbvgwZexrjwWT5kFU3",
-   "utc": "2026-12-18T18:49Z",
+   "utc": "2026-12-18T18:52Z",
    "since_utc": "2026-12-18T18:26Z",
    "stock_ready_start": 105,
-   "productive_min": 12,
+   "productive_min": 13,
    "deliverables": [
     "pr:PR #395",
     "pr:PR #396",
@@ -36405,16 +36412,13 @@
     "verdict:main build-guides.py RELATED; GSC payload 2026-12-16 read",
     "pr:PR #411",
     "pr:PR #412",
-    "pr:PR #413"
+    "pr:PR #413",
+    "verdict:naccra.com 403 on 2026-12-18; check-guides.js PRIMARY_HOSTS"
    ],
    "time_s": {
-    "tasks": 1436
+    "tasks": 1562
    },
-   "mark_utc": "2026-12-18T18:49:56Z",
-   "current": {
-    "what": "ACQ-451",
-    "since_utc": "2026-12-18T18:49Z"
-   }
+   "mark_utc": "2026-12-18T18:52:02Z"
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
