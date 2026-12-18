@@ -35835,21 +35835,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdZW3JHJA7JyCMgZd2",
-   "utc": "2026-12-18T15:02Z",
+   "utc": "2026-12-18T15:04Z",
    "since_utc": "2026-12-18T14:56Z",
    "stock_ready_start": 146,
    "time_s": {
-    "planning": 238,
+    "planning": 366,
     "projects": 153,
     "lab": 13
    },
-   "mark_utc": "2026-12-18T15:02:44Z",
+   "mark_utc": "2026-12-18T15:04:52Z",
    "productive_min": 5,
    "deliverables": [
     "project:PJ15 measure",
     "project:PJ12 investigate",
     "lab:experiments built step:PJ15, step:PJ12, packet:ops/proposals/holiday-followups-variant-b-2026-12-18.md"
-   ]
+   ],
+   "current": {
+    "what": "plan:technical",
+    "since_utc": "2026-12-18T15:03Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -44531,9 +44535,9 @@
     ],
     "owner_open": 4,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-17T21:18Z",
-    "last_plan_result": "17 Dec 21:2xZ fresh run on main: test.js and check-guides.js pass; check-mobile-nav ok; 27 Search Console pages and their 127 internal links all 200; 79 outbound links on the 8 most-visited pages ok except ilga.gov (proxy) and two Westminster pages (403 to curl); check-citations 6 FAIL all false: T…",
-    "last_plan_run": "session_014eaiScvqeDVmRdy42pcHCp"
+    "last_planned_utc": "2026-12-18T15:04Z",
+    "last_plan_result": "18 Dec 16:1xZ crawl of the live sitemap: 119 pages all 200; every internal link 200; external links: 105 unreachable from this sandbox only (ilga.gov hosts and legalaidchicago.org are outside its proxy; legalaidchicago.org read through a web fetch: live), 7 consumerfinance.gov 403 to a script but 2…",
+    "last_plan_run": "cse_014eaiSdZW3JHJA7JyCMgZd2"
    },
    {
     "id": "conversion",
@@ -44972,6 +44976,7 @@
    }
   ],
   "log": [
+   "2026-12-18T15:04Z technical +0: 18 Dec 16:1xZ crawl of the live sitemap: 119 pages all 200; every internal link 200; external links: 105 unreachable from this sandbox only (ilga.gov hosts and…",
    "2026-12-18T14:59Z publish +0: 18 Dec 15:2xZ: every ops/reviews packet with a publish-ready verdict was checked against main's built guides and the open publish batch (#20261217-1) and open …",
    "2026-12-18T14:38Z search +0: 18 Dec 14:4xZ: this run's payload carries the same Search Console read as 16 Dec (read 2026-12-16T19:11Z, period 16 Nov-13 Dec); the 03:12Z and 13:01Z passes c…",
    "2026-12-18T14:38Z distribution +0: 18 Dec 14:4xZ: checked for evidence newer than the 13:01Z pass: Gmail inbox newer_than:1d shows no new organisation reply (the Evanston law office's answer of …",
@@ -45010,8 +45015,7 @@
    "2026-12-17T17:25Z technical +0: 17 Dec 17:3xZ crawl of live site (main bded404, after package #385): sitemap 200 with 120 URLs, all 200, no redirects, no noindex, canonicals match; 196 intern…",
    "2026-12-17T15:09Z demand +0: 17 Dec 15:1xZ: DEMAND.md ## Open on drafts holds 2 of 3; five gated demand topics already wait for slots (ACQ-1206 made ready for the free one; 1207, 1236, 123…",
    "2026-12-17T15:04Z distribution +0: 17 Dec: read channel_yield and distribution map items (D1 active, D13 ready for operator, D2/D8/D11/D14/D15/F284a on watch with no reopening event dated, other…",
-   "2026-12-17T15:04Z search +0: 17 Dec: Search Console pages/queries read of 16 Dec (16 Nov-13 Dec). Candidates: (1) does-medicare-pay-for-senior-care 1631 imp pos 37.9, 0 clicks - title/desc…",
-   "2026-12-17T14:34Z publish +0: 17 Dec 14:4xZ: the only drafts-only page went into batch #384, which is inside package #383 (third cut). No other page qualifies; nothing to add."
+   "2026-12-17T15:04Z search +0: 17 Dec: Search Console pages/queries read of 16 Dec (16 Nov-13 Dec). Candidates: (1) does-medicare-pay-for-senior-care 1631 imp pos 37.9, 0 clicks - title/desc…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
