@@ -24,8 +24,8 @@
   ]
  },
  "metrics": {
-  "last_utc": "2026-12-18T03:42Z",
-  "window_utc": "2026-12-17T20:43Z/2026-12-18T03:42Z",
+  "last_utc": "2026-12-18T08:58Z",
+  "window_utc": "2026-12-18T03:42Z/2026-12-18T08:58Z",
   "note": "incremental since previous window; Netlify totals only (get-topk): referrers (a site's NAME only is kept, never the address of the page), urls_with_query (browser and text/plain), user_agent_categories; no request logs or request detail for visits, no client-address or country list (rule VISITORS' PRIVACY, as revised 16 Dec 2026)",
   "per_tag": {
    "fb-wil-1118": {
@@ -300,8 +300,8 @@
  "site": {
   "fail_count": 0,
   "down_since_utc": null,
-  "last_check_utc": "2026-12-18T03:42Z",
-  "last_check_method": "curl (cse_014eaiSdnaqE3EZX9wrMJJAp): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF /downloads/senior-living-tour-checklist.pdf 200 (35526 bytes)"
+  "last_check_utc": "2026-12-18T08:58Z",
+  "last_check_method": "curl (cse_014eaiSd6jibZmW2yv5qMfni): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF 200 (35526 bytes)"
  },
  "recovery": {
   "last_attempt_utc": "2026-11-18T01:39Z",
@@ -397,6 +397,7 @@
  },
  "demand_candidates": [],
  "log": [
+  "2026-12-18T08:58Z worker monitor (night watch cse_014eaiSd6jibZmW2yv5qMfni): site 4/4 200; browser totals since 03:42Z small (home 9, ~8 guide pages, google 2); 0 tour requests (no POST to /api/plan-visit; only notification is the 16 Dec marked test); organization messages since last pass all already recorded by hash (org_replies 41); Search Console read 16 Dec 19:11Z already recorded (payload repeats it); PRs: #385 merged earlier, 17 open, mergeable_state dirty on #344, #358, #359, #360, #366, #368, #369, #372, #374, #377, #378, #380, #382, clean on #307, #386-388: for the 14:00Z package cut (OUT or refresh-pr).",
   "2026-12-18T03:42Z worker monitor (night watch cse_014eaiSdnaqE3EZX9wrMJJAp): site 4/4 200; since 20:43Z browser HTML page views about 110 in Netlify totals (home 34, ?tour=form 3, /assisted-living-evanston/ 4, ?ref=em-1129a 3; external referrer google 5), per-tag rows not re-split this pass; 0 tour requests (no POST to /api/plan-visit; the one notification in 3 days is the marked test of 16 Dec, excluded); 1 new organization reply by hash (elder law thread), org_replies 41; Search Console read 16 Dec 19:11Z already recorded; PRs not re-checked (window closing).",
   "2026-12-17T03:43Z worker monitor (night watch cse_014eaiSf9EaVoCnD75ZfsoXC): site 4/4 200; 5 genuine visits since 20:58Z (direct); 0 tour requests (the one notification is the marked test, excluded); 2 new organization messages recorded by hash (1 reply in an outreach thread, org_replies 38; 1 new thread from a library), both already answered by the operator; PRs: no new merges, dirty #358-360 already under package OUT; Search Console read 16 Dec 19:11Z already recorded.",
   "2026-12-16T22:54Z supervising session: MARKED TEST 22:53Z on the owner's word (tag test-do-not-count): the form saved and the notification arrived one second later. Not a visit, not a tour-form view, not a tour request: excluded (inquiries.excluded_tests, metrics.tour_path_read). Tour requests stay 0.",
@@ -455,8 +456,7 @@
   "2026-11-22T04:24Z run: site OK; 0 genuine, 0 tour requests; no org replies; no PR merges or deploys; bot/preview traffic only; no new evidence -> no loop task",
   "2026-11-22T05:24Z run: site OK; 0 genuine, 0 tour requests; no org replies; no PR merges or deploys; bot/preview traffic only; no new evidence -> no loop task",
   "2026-11-22T06:24Z run: 0 tour requests; site OK (deploy 6b0238b3); metrics 05:24Z-06:24Z 0 genuine; no org replies; no PR merges; no new loop task",
-  "2026-11-22T08:24Z run: 0 tour requests; site OK (deploy 6b0238b3); metrics 06:24Z-08:24Z 0 genuine (07:24Z run absent, window covers it); no org replies; no PR merges; no new loop task",
-  "2026-12-03T02:50Z worker: FOR THE OPERATOR (supervising session): ACQ-444 needs the IDPH facility lookup (llcs.dph.illinois.gov/s/facility-lookup) read in Chrome: Evanston assisted living, shared housing and dementia-program rows saved to ops/research/idph-evanston-al-2026-12.csv on ops/operator-state; the portal does not load in a cloud session (scripts 400). Own test loads 3 Dec ~02:45Z tagged ref=cwv-test (5)."
+  "2026-11-22T08:24Z run: 0 tour requests; site OK (deploy 6b0238b3); metrics 06:24Z-08:24Z 0 genuine (07:24Z run absent, window covers it); no org replies; no PR merges; no new loop task"
  ],
  "facebook_interruptions_past": [
   {
@@ -1310,6 +1310,16 @@
     "tour_requests": 0,
     "form_saves_unconfirmed": 0,
     "note": "00:00-02:58 Chicago (night watch cse_014eaiSadgy72nwaFSHxLf1z, totals, browser): 3 landed (direct); 0 checklist-click, 0 assessment-started, 0 tour-form views; 0 POST /api/plan-visit; 0 tour requests (Gmail). | 02:58-14:43 Chicago (cse_014eaiSavxY6ifUeVrEf2Bfh, 20:43Z, totals, browser): 7 landed (6 direct, 1 google); 1 viewed-costs; 0 checklist-click, 0 assessment-started, 0 tour-form views; 0 POST /api/plan-visit; 0 tour requests (Gmail: only the excluded 16 Dec test). Guide landings (urls_with_query, browser, text/html; guides fire no beacon): tagged outreach addresses em-1216a01 3, hsp-fu-moments 2, em-1208r2 2, em-1209vag 2, uby-ah-acdf-dbef 1 requests; user_agents over the seven tagged addresses: 3 ESCG-harness and 1 Facebook preview excluded, 14 requests from browser agents (one Linux Chrome/124 agent typical of mail link scanners), not split per tag, so per_tag is not raised; no tour-path step followed. The g-* home-page refs (2-3 each) are crawls of guides' CTA links, not visits."
+   },
+   {
+    "date_chicago": "2026-12-18",
+    "genuine_visitors": null,
+    "by_source": null,
+    "checklist_opens": null,
+    "assessment_starts": null,
+    "tour_form_views": null,
+    "tour_requests": 0,
+    "note": "21:42 17 Dec to 02:57 Chicago (night watch cse_014eaiSd6jibZmW2yv5qMfni, Netlify totals, browser class only): home 9 page requests, about 8 guide page requests, external referrer google 2 (others direct/empty; 1 spam referrer, wp scanners excluded); no /t/ tour-path beacon in the top URLs; 0 POST /api/plan-visit; 0 tour requests (the one Tour Inquiry notification in 3 days is the marked test, excluded). Per-tag split not made."
    }
   ],
   "totals": {
