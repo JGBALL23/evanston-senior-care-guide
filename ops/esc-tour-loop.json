@@ -229,28 +229,6 @@
    "note": "5 Dec 2026 (cse_014eaiSepAd2utNdhF7wqbY3): blocked. The tour checklist PDF on main has no source in the repository (no HTML, no generator; it is Chromium/Skia output, and tools/link_checklist_pdf.py and tools/tour_line_checklist_pdf.py only add link annotations and one footer line to the original content stream, which tools/test_checklist_pdf.py requires to stay byte for byte). 'Regenerate with the site's own script' is therefore impossible: adding a question row inside section 2 or 4 means re-laying out every row below it in a hand-edited content stream of an owner-approved asset, which the test forbids. Reopens when a source file or generator for the checklist exists (supervising session: rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs), then add the question in one review PR."
   },
   {
-   "id": "ACQ-527",
-   "task": "Live-page link fix (from F529): the guide illinois-parent-unsafe-driving-family-report (live since package #159, 3 Dec 2026) tells a family how to ask the state to review a parent's driving but never says how the parent gets around afterwards. The live guide independent-living-evanston already has a sourced item 'Getting around without the car' (NITA reduced fare and Ride Free, Access Evanston $5 taxi coupons or matched transportation card, applications at City community centers). After the driving guide's 28-day window, a small review PR against main from current main adding one sentence or a RELATED entry that points the driving guide's reader to that section (re-read the City's Access Evanston page first; tests re-pinned only if one pins the list).",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-f529-driving-guide-rides-link",
-   "evidence": "Main 8bf3790 read 3 Dec 2026: build-guides.py entry illinois-parent-unsafe-driving-family-report has 0 mentions of ride, transport, taxi, Pace or township, and links only /guides/illinois-parent-refuses-to-move-guardianship/ and /guides/evanston-who-to-call/; independent-living-evanston holds the sourced 'Getting around without the car' item (sources read 6 Nov, audited 26 Nov 2026). Live URL answers 200 (curl, 3 Dec 2026). Guide went live with package #159 merged 3 Dec 2026, so it is inside the 28-day rule until 31 Dec.",
-   "expected_tour_acquisition_value": "A family that has just taken the car keys meets the next practical question (how will Mom get around) on the same site, keeping them on the path to care options and a tour instead of leaving to search again.",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "priority": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "a tested review PR against main adding the link, every suite passing, reader check of any changed sentence; or a verdict with the reason",
-   "status": "ready",
-   "not_before": "28 days after the guide went live (3 Dec 2026)",
-   "score": 8.0,
-   "found_utc": "2026-12-03T20:52Z",
-   "held_until_before_1218": "2026-12-31T15:00Z",
-   "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first."
-  },
-  {
    "id": "ACQ-603",
    "workstream": "search",
    "lane": "search",
@@ -271,26 +249,6 @@
    "not_before": "package #168 must be merged and live on main first",
    "recheck_note": "7 Dec 2026 (cse_014eaiSd6XoPtRVbEkeucEna): package #168 (with #180) merged 4 Dec, so the page condition holds. The remaining blocker is the official Illinois basis: ilga.gov 210 ILCS 40 answered 503 to WebFetch and failed TLS via curl on 7 Dec, as on 6 Dec. naccra.com is still outside the citation gate. Next try 8 Dec; if ilga.gov still cannot be read or says nothing on actuarial soundness, drop the change (done_when allows).",
    "note": "8 Dec 2026 recheck: #168 (with #180) merged 4 Dec 2026, so the illinois-life-plan-contracts checklist changed within 28 days; the one-change-per-element rule holds this addition until 1 Jan 2027. Not a data delay.",
-   "held_until_before_1218": "2027-01-02T15:00Z",
-   "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first."
-  },
-  {
-   "id": "ACQ-620",
-   "task": "Recommended additions from the reader check of 5 Dec 2026 (ops/reviews/live/does-medicare-pay-for-senior-care.md, check of 879d1b2) to the live guide does-medicare-pay-for-senior-care, GUIDE sentence: CMS GUIDE FAQ 'however, caregivers are still eligible for GUIDE Caregiver Education and Support' (after the respite exclusion) and the eligibility line 'Has not elected the Medicare hospice benefit'. One commit, one reader check; review PR from current main after the caregiver-training PR merges and outside the element's 28-day window",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "improve:medicare-guide-caregiver-support-hospice",
-   "priority": 2,
-   "evidence": "reader check 5 Dec 2026 of 879d1b2; https://www.cms.gov/priorities/innovation/guide/faqs read 5 Dec 2026",
-   "expected_tour_acquisition_value": "the site's largest search page gives the family caregiver the support they still qualify for, so the family keeps trusting the guide",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "commit with both additions on a review PR, build and suites pass, quotations FOUND, reader check verified",
-   "status": "ready",
-   "found_utc": "2026-12-05T05:12Z",
    "held_until_before_1218": "2027-01-02T15:00Z",
    "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first."
   },
@@ -35272,6 +35230,61 @@
     "ref": "PR #409"
    },
    "done_utc": "2026-12-18T18:45Z"
+  },
+  {
+   "id": "ACQ-620",
+   "task": "Recommended additions from the reader check of 5 Dec 2026 (ops/reviews/live/does-medicare-pay-for-senior-care.md, check of 879d1b2) to the live guide does-medicare-pay-for-senior-care, GUIDE sentence: CMS GUIDE FAQ 'however, caregivers are still eligible for GUIDE Caregiver Education and Support' (after the respite exclusion) and the eligibility line 'Has not elected the Medicare hospice benefit'. One commit, one reader check; review PR from current main after the caregiver-training PR merges and outside the element's 28-day window",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "improve:medicare-guide-caregiver-support-hospice",
+   "priority": 2,
+   "evidence": "reader check 5 Dec 2026 of 879d1b2; https://www.cms.gov/priorities/innovation/guide/faqs read 5 Dec 2026",
+   "expected_tour_acquisition_value": "the site's largest search page gives the family caregiver the support they still qualify for, so the family keeps trusting the guide",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "commit with both additions on a review PR, build and suites pass, quotations FOUND, reader check verified",
+   "status": "done",
+   "found_utc": "2026-12-05T05:12Z",
+   "held_until_before_1218": "2027-01-02T15:00Z",
+   "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first.",
+   "result": "Review PR #410 (claude/medicare-guide-faq-additions, ff27875): both recommended additions from the 5 Dec reader check applied to does-medicare-pay-for-senior-care in CMS GUIDE FAQ words (re-read 18 Dec): 'Has not elected the Medicare hospice benefit' and 'however, caregivers are still eligible for GUIDE Caregiver Education and Support'. Caregiver-training dependency already on main. Suites: build ok, test.js 837/837, check-guides.js 9589/0, quotecheck 32/32 FOUND. Independent reader (agent in cse_014eaiSbvgwZexrjwWT5kFU3): both exact, same scope; Corrections verified.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #410"
+   },
+   "done_utc": "2026-12-18T18:46Z"
+  },
+  {
+   "id": "ACQ-527",
+   "task": "Live-page link fix (from F529): the guide illinois-parent-unsafe-driving-family-report (live since package #159, 3 Dec 2026) tells a family how to ask the state to review a parent's driving but never says how the parent gets around afterwards. The live guide independent-living-evanston already has a sourced item 'Getting around without the car' (NITA reduced fare and Ride Free, Access Evanston $5 taxi coupons or matched transportation card, applications at City community centers). After the driving guide's 28-day window, a small review PR against main from current main adding one sentence or a RELATED entry that points the driving guide's reader to that section (re-read the City's Access Evanston page first; tests re-pinned only if one pins the list).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-f529-driving-guide-rides-link",
+   "evidence": "Main 8bf3790 read 3 Dec 2026: build-guides.py entry illinois-parent-unsafe-driving-family-report has 0 mentions of ride, transport, taxi, Pace or township, and links only /guides/illinois-parent-refuses-to-move-guardianship/ and /guides/evanston-who-to-call/; independent-living-evanston holds the sourced 'Getting around without the car' item (sources read 6 Nov, audited 26 Nov 2026). Live URL answers 200 (curl, 3 Dec 2026). Guide went live with package #159 merged 3 Dec 2026, so it is inside the 28-day rule until 31 Dec.",
+   "expected_tour_acquisition_value": "A family that has just taken the car keys meets the next practical question (how will Mom get around) on the same site, keeping them on the path to care options and a tour instead of leaving to search again.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "priority": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a tested review PR against main adding the link, every suite passing, reader check of any changed sentence; or a verdict with the reason",
+   "status": "done",
+   "not_before": "28 days after the guide went live (3 Dec 2026)",
+   "score": 8.0,
+   "found_utc": "2026-12-03T20:52Z",
+   "held_until_before_1218": "2026-12-31T15:00Z",
+   "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first.",
+   "result": "Verdict: already done on main. The driving guide illinois-parent-unsafe-driving-family-report already names senior-transportation-evanston (live 18 Dec 2026, ACQ-1310: Pace ADA paratransit, Medicaid rides, Access Evanston taxi coupons, reduced fares) in its RELATED entry, which answers 'how does the parent get around afterwards' with a dedicated guide rather than the independent-living section this task proposed. No further change: a second link to the same need would be a near-duplicate.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "main build-guides.py RELATED illinois-parent-unsafe-driving-family-report"
+   },
+   "done_utc": "2026-12-18T18:46Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -35282,7 +35295,7 @@
   "picked": "ACQ-1309 done (PR #394), ACQ-1332 done (reader reopened 93a678a for scope; corrected in 2746899), ACQ-1333 done (corrections verified)",
   "why": "Worked: PR #394 gives the top click page (Benefit Access) the $10 plate fee from the statute, reader-verified; Mon 21 Dec send list ordered; +1 stock email; stopped: no-worthwhile-work; resume: 19:03Z search-console sweep or a new read/reply"
  },
- "last_verified_action": "ACQ-499 done 2026-12-18T18:45Z: Review PR #409 (claude/quote-checklist-medication-help, 998bdc7): one checklist line on medication help in assisted-living-quote-checklist-illinois, quoting 77…",
+ "last_verified_action": "ACQ-527 done 2026-12-18T18:46Z: Verdict: already done on main. The driving guide illinois-parent-unsafe-driving-family-report already names senior-transportation-evanston (live 18 Dec 2026, A…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36341,10 +36354,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbvgwZexrjwWT5kFU3",
-   "utc": "2026-12-18T18:45Z",
+   "utc": "2026-12-18T18:46Z",
    "since_utc": "2026-12-18T18:26Z",
    "stock_ready_start": 105,
-   "productive_min": 10,
+   "productive_min": 11,
    "deliverables": [
     "pr:PR #395",
     "pr:PR #396",
@@ -36360,16 +36373,14 @@
     "pr:PR #406",
     "pr:PR #407",
     "pr:PR #408",
-    "pr:PR #409"
+    "pr:PR #409",
+    "pr:PR #410",
+    "verdict:main build-guides.py RELATED illinois-parent-unsafe-driving-family-report"
    ],
    "time_s": {
-    "tasks": 1157
+    "tasks": 1237
    },
-   "mark_utc": "2026-12-18T18:45:17Z",
-   "current": {
-    "what": "ACQ-620",
-    "since_utc": "2026-12-18T18:44Z"
-   }
+   "mark_utc": "2026-12-18T18:46:37Z"
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -45069,9 +45080,10 @@
      386,
      393,
      394,
-     408
+     408,
+     410
     ],
-    "owner_open": 10,
+    "owner_open": 11,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-18T17:27Z",
     "last_plan_result": "18 Dec 17:3xZ: second by outcomes (13). This fire's Search Console payload is again the 16 Dec 19:11Z read (16 Nov-13 Dec) planned at 15:57Z and on 17 Dec; every page-level candidate already holds a dated task (ACQ-1309 BAP, ACQ-1072 who-to-call, ACQ-492, PJ01 parked to 9 Jan). Nothing new to gate.",
