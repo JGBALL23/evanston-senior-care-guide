@@ -23732,8 +23732,8 @@ GUIDES = [
                    "Wilmette, start with North Shore Senior Center, "
                    "847-784-6000, or the state&rsquo;s Senior HelpLine, "
                    "1-800-252-8966.</strong> The center, at 161 Northfield Road "
-                   "in Northfield, has case managers who help with "
-                   "&ldquo;applying for benefits, arranging for help in the "
+                   "in Northfield, has case managers who help eligible people "
+                   "with &ldquo;applying for benefits, arranging for help in the "
                    "home, receiving home-delivered meals, or gaining access to "
                    "medical care&rdquo;, after an assessment; that line is "
                    "847-784-6040. The Illinois Department on Aging&rsquo;s Senior "
@@ -23768,6 +23768,16 @@ GUIDES = [
                 "Road, Northfield. On the same page it says its trained "
                 "volunteers give free benefits counseling, including the Senior "
                 "Health Insurance Program (SHIP) for Medicare questions.</p>",
+                "<p><strong>State-funded help at home.</strong> Case managers "
+                "there also handle the state&rsquo;s Community Care Program, "
+                "which the center says &ldquo;provides eligible older adults "
+                "with comprehensive care coordination, in-home homemaker "
+                "services to assist with personal care and household tasks, "
+                "emergency home response services, and automated medication "
+                "dispensers.&rdquo; Its page lists who is eligible, including "
+                "&ldquo;60 years old or older&rdquo;, &ldquo;A resident of "
+                "Illinois&rdquo; and &ldquo;non-exempt assets of $17,500 or "
+                "less&rdquo;; call 847-784-6040.</p>",
                 "<p><strong>Illinois Senior HelpLine</strong>, "
                 '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
                 "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
@@ -23842,7 +23852,13 @@ GUIDES = [
                 "that &ldquo;ETS is open to residents of Northfield and New Trier "
                 "townships&rdquo;, that registration is required, that drivers "
                 "cannot accommodate wheelchairs and that at least 7 days&rsquo; "
-                "notice is needed. Register on "
+                "notice is needed. It takes rides only to appointments "
+                "scheduled between 9 a.m. and 3:30 p.m., Monday through Friday, "
+                "and only to places inside its boundaries, Howard Street in "
+                "Evanston to Half Day Road in Highland Park; the center says "
+                "&ldquo;Lake Forest Hospital, Lutheran General Hospital, and "
+                "Northwestern Memorial Hospital&rdquo; are outside its service "
+                "area. Register on "
                 '<a href="tel:+18472426257">847-242-6257</a>; registered riders '
                 'request rides on <a href="tel:+18477846053">847-784-6053</a>. '
                 "Ask the center whether your parent&rsquo;s address is in its "
@@ -23850,12 +23866,15 @@ GUIDES = [
                 "<p><strong>Memory loss.</strong> The center&rsquo;s Memory "
                 "Caf&eacute; is &ldquo;a friendly, and supportive space for people "
                 "with memory loss and their care partners&rdquo;, meeting "
-                "&ldquo;on the second Monday of every month&rdquo;; "
-                "&ldquo;People living with memory loss must attend with a care "
-                "partner.&rdquo; Its House of Welcome Adult Day Program, at 1779 "
+                "&ldquo;on the second Monday of every month&rdquo;; the "
+                "center asks people to register by email or on "
+                '<a href="tel:+18477846041">847-784-6041</a>. '
+                "Its House of Welcome Adult Day Program, at 1779 "
                 "Winnetka Road in Northfield, is a day program for people with "
                 'memory loss; call <a href="tel:+18472426250">847-242-6250</a>. '
-                "Both pages give registration details.</p>",
+                "Its page lists morning and afternoon sessions at $100 a day "
+                "and a full day at $150, and says &ldquo;To secure a spot, a "
+                "1-month payment in advance is required.&rdquo;</p>",
                 "<p><strong>A break for the family caregiver.</strong> The "
                 "center says &ldquo;Respite can be in-home assistance, adult day "
                 "service for people living with memory loss, or a brief stay in "
