@@ -35838,14 +35838,11 @@
    "utc": "2026-12-18T14:59Z",
    "since_utc": "2026-12-18T14:56Z",
    "stock_ready_start": 146,
-   "current": {
-    "what": "plan:publish",
-    "since_utc": "2026-12-18T14:57Z"
-   },
    "time_s": {
-    "planning": 200
+    "planning": 238
    },
-   "mark_utc": "2026-12-18T14:59:20Z"
+   "mark_utc": "2026-12-18T14:59:58Z",
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -45082,9 +45079,9 @@
     "evidence": "The demand lane's evidence: public Q&A sites, forums, community boards and news comment sections (type, venue kind and date only); Search Console queries when available.",
     "output": "Topics committed to DEMAND.md's Open list on drafts, at most three open at once (step 7). Deliverable type demand_topic.",
     "why": "Each topic becomes a guide draft at 6 AM the next morning.",
-    "last_checked_utc": "2026-12-17T15:06Z",
-    "next_check_utc": "2026-12-18T15:06Z",
-    "last_result": "17 Dec: DEMAND.md Open has 2 worker topics (room for 1). Read Search Console queries of 16 Dec (40 rows): all map to existing guides or pending PRs (Medicare/AL family, ombudsman, responsible party #371, FIDE-SNP, POA, meals, Evanston memory care #378). Sub-agent web pass: (1) family reporting of a…",
+    "last_checked_utc": "2026-12-18T14:59Z",
+    "next_check_utc": "2026-12-19T14:59Z",
+    "last_result": "18 Dec 15:2xZ: drafts DEMAND.md ## Open holds 3 topics (help-refusal, Evanston lease before a move, staying home alone in winter) = the three-open limit of the demand lane's output; ACQ-1257 already waits for the next free slot (19 Dec 13:30Z). This run's Search Console payload is the same 16 Dec r…",
     "last_added": 0,
     "topic_rule": "In force from 7 Dec 2026 (ACQ-703, Search Console week 28 Nov-4 Dec against 21-27 Nov: Illinois-named guides +36%, VA guides +63%, national Medicare-topic guides -62%): take new guide topics where the answer is Illinois's, the VA's or Evanston's to give (a State program, form, right, deadline or office); national Medicare-only questions wait. Ends when the 9 Dec or 16 Dec Make read shows the Medicare-topic family recovering (impressions a week back above the Illinois-named family's) or the Illinois and VA families no longer rising; the next search-console sweep records which."
    },
@@ -45218,13 +45215,15 @@
     "evidence": "ops/growth.json ready items (emails, forms, posts, reader notes); ops/state.json (posting cap, each group's last post and rules, closed organisations, replies); the projects whose next step waits for a send or a post; the operator's capacity in ops/GROWTH-LOOP.md.",
     "output": "ops/operator/NEXT.md rewritten for the next block in the format ops/GROWTH-LOOP.md gives: the post for today and each of the next six days; up to 50 emails in sending order, questions and verify emails before offers, tests of new strategies first, at least four strategies represented when the pool allows; forms; other actions; decisions for the supervising session. Stale items withdrawn with the reason. Each waiting project's not_before_utc set to the block that ships its step.",
     "why": "The operator is the only way out of this repository and has one sending block a day. On 10 Dec 2026 three projects waited for posts that had been ready since 4 to 7 Dec and the operator did not know (owner, 10 Dec 2026: \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle\").",
-    "last_checked_utc": "2026-12-17T18:59Z",
-    "next_check_utc": "2026-12-18T14:59Z",
+    "last_checked_utc": "2026-12-18T14:59Z",
+    "next_check_utc": "2026-12-18T17:59Z",
     "last_added": 0,
-    "last_result": "17 Dec 19:3xZ: Thu 17 Dec block shipped in full (51 in growth.json, supervising session's RESULT). NEXT.md section 2 now opens with the Fri 18 Dec list in sending order (3 verify-our-line, 23 questions, 21 follow-ups; posts unchanged, after-18-Dec posts wait on ACQ-848). Applied the operator's two …"
+    "last_result": "18 Dec 15:3xZ: growth.json shows the Fri 18 Dec block in progress (51 ready, 1 shipped at the 15:10Z sending block); NEXT.md section 2 already holds Friday's list in sending order (written 17 Dec 19:3xZ). Monday 21 Dec's order depends on Friday's RESULT (bounces, answers, closures, rollovers), so t…"
    }
   ],
   "sweep_log": [
+   "2026-12-18T14:59Z operator-next +0: 18 Dec 15:3xZ: growth.json shows the Fri 18 Dec block in progress (51 ready, 1 shipped at the 15:10Z sending block); NEXT.md section 2 already holds Friday's l…",
+   "2026-12-18T14:59Z demand-questions +0: 18 Dec 15:2xZ: drafts DEMAND.md ## Open holds 3 topics (help-refusal, Evanston lease before a move, staying home alone in winter) = the three-open limit of the…",
    "2026-12-18T14:38Z live-accuracy +0: 18 Dec 14:4xZ: main still at bded404 (merge of #385, 17 Dec), the commit quotecheck --all was run on at 02:37Z; no guide changed since, so no new NOT FOUND can…",
    "2026-12-18T14:38Z asset-gaps +0: 18 Dec 14:4xZ: evidence unchanged since 02:30Z (same Search Console read of 16 Dec in this payload; every query cluster with 8+ impressions maps to a live guid…",
    "2026-12-18T12:58Z publish-ready +0: 18 Dec 13:15Z: only qualifying page licensed-assisted-living-near-evanston-idph-list is in open Publish batch PR #384 (head 449b00f, open, unmerged); its draft…",
@@ -45282,9 +45281,7 @@
    "2026-12-14T14:40Z draft-review +0: 14 Dec 14:40Z: drafts b515724 (DEMAND.md only since c41127e) vs main: the one guide on drafts not on main, dementia-evenings-getting-harder-illinois, already h…",
    "2026-12-14T13:42Z search-presence +0: 14 Dec, research web-search index (not Google), sub-agent: 'respite care evanston il' (care.com, visitingangels.com, seniorhousingnet.com, epl.org, rush.edu), …",
    "2026-12-14T13:33Z live-accuracy +0: 14 Dec: quotecheck --all on main d6aa5a0 (every live guide; every live guide already has a packet in ops/reviews/live/): all quotations FOUND except (a) indepe…",
-   "2026-12-14T13:28Z asset-gaps +0: 14 Dec: answered from this session's fresh autocomplete read (sub-agent, decision-stage seeds) against the 105 slugs on main plus the four new guides in packag…",
-   "2026-12-14T13:28Z demand-questions +1: 14 Dec: DEMAND.md Open has one topic (younger-onset dementia) after the camera and leave topics moved to Done (drafts b515724). Sub-agent autocomplete read of …",
-   "2026-12-14T12:59Z site-health +0: Clean, 14 Dec 2026: live sitemap 105 URLs, all HTTP 200 with a phone agent, identical to main d6aa5a0's sitemap.xml (live.json: d6aa5a0 published 13 Dec 20:31Z…"
+   "2026-12-14T13:28Z asset-gaps +0: 14 Dec: answered from this session's fresh autocomplete read (sub-agent, decision-stage seeds) against the 105 slugs on main plus the four new guides in packag…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
