@@ -782,6 +782,24 @@
    "priority": 2,
    "found_utc": "2026-12-18T12:23Z",
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
+  },
+  {
+   "id": "ACQ-1333",
+   "task": "Verify the sentences commit 2746899 on branch claude/bap-plate-fee (PR #394) changed in the page illinois-benefit-access-program",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-benefit-access-program:2746899",
+   "priority": 1,
+   "evidence": "PR #394, correction commit 2746899 after reader check of 93a678a",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-18T17:52Z"
   }
  ],
  "completed": [
@@ -34892,6 +34910,34 @@
     "ref": "ops/reviews/live/skokie-who-to-call.md"
    },
    "done_utc": "2026-12-18T16:12Z"
+  },
+  {
+   "id": "ACQ-1332",
+   "task": "Verify the sentences commit 93a678a on branch claude/bap-plate-fee (PR #394) changed in the page illinois-benefit-access-program",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-benefit-access-program:93a678a",
+   "priority": 1,
+   "evidence": "PR #394, commit 93a678a (ACQ-1309)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-18T17:49Z",
+   "result": "Independent reader (agent with a fresh context, this session) checked 93a678a on PR #394: quotecheck 17/17 FOUND, all six cited pages read; statute read from ILGA's file mirror. One SCOPE DEFECT: the $10 sentence limited the fee to standard passenger plates and 'some' special plates, while 625 ILCS 5/3-806.3 also covers motor vehicles and RVs registered at 8,000 pounds or less and, since 2017, any special plate the owner is otherwise eligible for. Other changed sentences same scope. Recommended additions: widows and widowers (same section); Secretary of State number from the 2022 release (to confirm on a current page first, not added). Note: footnote date. Reopened; correction applied as 2746899 (scope sentence, widows line, footnote exception), queued for a second reader.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-benefit-access-program.md (Reader check 2026-12-18, 93a678a)"
+   },
+   "verdicts": [
+    "reopened: scope defect"
+   ],
+   "done_utc": "2026-12-18T17:52Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -34902,7 +34948,7 @@
   "picked": "none ready; plan partnerships +0, distribution +0; stock hospice grief support +2, YMCA class 0; lab channels built em-1222h03",
   "why": "Worked: 3 first emails for Tue 22 Dec (two hospice grief teams, Northwestern Hearing Aid Lab); stopped: no-worthwhile-work; resume: new Search Console read, a reply, or the 17:59Z sweep"
  },
- "last_verified_action": "ACQ-1330 done 2026-12-18T16:12Z: Fresh reader (agent in cse_014eaiScjHNKwz4Pu9cdu7ef) checked 4840c4b on PR #393: respite sentence now matches the NSSC source's scope (primary caregiver of an …",
+ "last_verified_action": "ACQ-1332 done 2026-12-18T17:52Z: Independent reader (agent with a fresh context, this session) checked 93a678a on PR #394: quotecheck 17/17 FOUND, all six cited pages read; statute read from I…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35959,19 +36005,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeqE7pMjfHVbBuw4Sc",
-   "utc": "2026-12-18T17:45Z",
+   "utc": "2026-12-18T17:52Z",
    "since_utc": "2026-12-18T17:26Z",
    "stock_ready_start": 104,
    "time_s": {
     "planning": 1066,
-    "tasks": 124
+    "tasks": 520
    },
-   "mark_utc": "2026-12-18T17:45:50Z",
-   "productive_min": 2,
-   "current": {
-    "what": "discover:conversion",
-    "since_utc": "2026-12-18T17:44Z"
-   }
+   "mark_utc": "2026-12-18T17:52:26Z",
+   "productive_min": 5,
+   "deliverables": [
+    "verification:ops/reviews/live/illinois-benefit-access-program.md (Reader check 2026-12-18, 93a678a)"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
