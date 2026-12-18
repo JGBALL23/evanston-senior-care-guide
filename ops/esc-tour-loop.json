@@ -511,24 +511,6 @@
    "priority": 2,
    "found_utc": "2026-12-18T12:23Z",
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
-  },
-  {
-   "id": "ACQ-1354",
-   "task": "Decide and, if it still holds, re-cut PR #378 (licensed list: name its memory care programs in the title) from current main. The 18 Dec package (#392) rewrote the licensed-list guide's intro and dropped its memory-care sentence and two links; first read main's page and #378's diff, judge whether the title change still answers the Evanston memory-care queries (Search Console 16 Dec: 'memory care evanston il' 15 impressions at 73, 'memory care facilities evanston il' 10 at 77), then cut only what still applies from main word for word, with an independent reader for every changed sentence; or record a verdict that #392 superseded it.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "priority": 1,
-   "key": "recut:378",
-   "evidence": "ACQ-1351 (18 Dec 20:3xZ): #378 dirty after #392; source conflict on the licensed-list intro and body.",
-   "expected_tour_acquisition_value": "A local memory-care search page that can merge; Evanston memory-care queries are local intent near a tour decision.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR from current main with suites, quotecheck and an independent reader passing, or a verdict that #392 superseded #378 with the evidence",
-   "status": "ready",
-   "found_utc": "2026-12-18T20:35Z"
   }
  ],
  "completed": [
@@ -35557,6 +35539,53 @@
     "ref": "PR #417"
    },
    "done_utc": "2026-12-18T20:34Z"
+  },
+  {
+   "id": "ACQ-1355",
+   "task": "Verify the re-cut of licensed-assisted-living-evanston-idph-list at c6aa4bb (claude/licensed-list-memory-care-recut)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "priority": 1,
+   "key": "verify-live:licensed-assisted-living-evanston-idph-list:c6aa4bb",
+   "evidence": "ACQ-1354 re-cut c6aa4bb from main 25d2e8b",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-18T20:42Z",
+   "result": "Reader check of c6aa4bb (re-cut of #378 on claude/licensed-list-memory-care-recut). An independent agent with a fresh context ran quotecheck (2/2 FOUND, 5 of 5 cited pages read). It re-read 210 ILCS 9/40, the IDPH Alzheimer's plan and the IDPH assisted living page today, and checked every link against main. Every changed sentence has the same scope as its source: Corrections verified. It could not re-read the IDPH Facility Lookup today; those values are dated 17 Dec, when a reader checked them. Still open from an earlier review, not a defect: naming Trulee's change-of-ownership application.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/licensed-assisted-living-evanston-idph-list.md"
+   },
+   "done_utc": "2026-12-18T20:45Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-1354",
+   "task": "Decide and, if it still holds, re-cut PR #378 (licensed list: name its memory care programs in the title) from current main. The 18 Dec package (#392) rewrote the licensed-list guide's intro and dropped its memory-care sentence and two links; first read main's page and #378's diff, judge whether the title change still answers the Evanston memory-care queries (Search Console 16 Dec: 'memory care evanston il' 15 impressions at 73, 'memory care facilities evanston il' 10 at 77), then cut only what still applies from main word for word, with an independent reader for every changed sentence; or record a verdict that #392 superseded it.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "priority": 1,
+   "key": "recut:378",
+   "evidence": "ACQ-1351 (18 Dec 20:3xZ): #378 dirty after #392; source conflict on the licensed-list intro and body.",
+   "expected_tour_acquisition_value": "A local memory-care search page that can merge; Evanston memory-care queries are local intent near a tour decision.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR from current main with suites, quotecheck and an independent reader passing, or a verdict that #392 superseded #378 with the evidence",
+   "status": "done",
+   "found_utc": "2026-12-18T20:35Z",
+   "result": "#392 did not supersede #378. Main's licensed-list guide is still #378's base text: no memory-care sentence and no title change. #378 became dirty only from neighbouring edits in build-guides.py. Applied #378's diff (4643afd..04949e5) to main 25d2e8b with git apply --3way: it applied cleanly. A byte comparison found the guide dict and the ilga_alsha_40 source identical to 04949e5. Checks: build OK (123 URLs), test.js 837/837, check-guides 9589/0, citations 7 dead (none on this page), mobile-nav skipped, quotecheck 2/2. Independent reader (ACQ-1355): corrections verified. Review PR #418 opened from claude/licensed-list-memory-care-recut at c6aa4bb; its body says it supersedes #378. The title still answers the Evanston memory-care queries (SC 16 Dec: 8 queries, 80 impressions, positions 60-90).",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #418"
+   },
+   "lesson": "Check whether a PR is dirty from neighbouring edits before assuming its content was superseded. Here the page's own text on main was unchanged, and a 3-way apply re-cut it word for word.",
+   "done_utc": "2026-12-18T20:45Z"
   }
  ],
  "blocked": [],
@@ -35567,7 +35596,7 @@
   "picked": "ACQ-1351 done, ACQ-1352 done, ACQ-1353 done, ACQ-1354 ready",
   "why": "Worked: monitor found package #392 merged and live, #378/#391 conflicting; re-cut Wilmette page as PR #417; since_last tool built; stopped: context-full; resume: next session takes ACQ-1354"
  },
- "last_verified_action": "ACQ-1353 done 2026-12-18T20:34Z: PR #417 (claude/wilmette-who-to-call-r2) opened 18 Dec: the #391 page cut again from main after #392; SRC, GUIDES, RELATED, CARDS, sourcing line and check-guid…",
+ "last_verified_action": "ACQ-1354 done 2026-12-18T20:45Z: #392 did not supersede #378. Main's licensed-list guide is still #378's base text: no memory-care sentence and no title change. #378 became dirty only from nei…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36625,9 +36654,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbpPBjMbej5UWtqsEa",
-   "utc": "2026-12-18T20:35Z",
+   "utc": "2026-12-18T20:45Z",
    "since_utc": "2026-12-18T20:35Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "productive_min": 3,
+   "deliverables": [
+    "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
+    "publish_pr:PR #418"
+   ],
+   "time_s": {
+    "tasks": 614
+   },
+   "mark_utc": "2026-12-18T20:45:14Z"
   },
   "monitor": {
    "last_utc": "2026-12-18T20:31Z"
@@ -45448,9 +45486,10 @@
      411,
      413,
      414,
-     415
+     415,
+     418
     ],
-    "owner_open": 14,
+    "owner_open": 15,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-18T20:29Z",
     "last_plan_result": "18 Dec 20:3xZ: payload carries the same Search Console read of 2026-12-16T19:11Z already in the scoreboard and planned at 17:27Z, 19:28Z and 19:57Z; 15 search PRs unshipped (owner_wip 15) cover the ranked pages; ACQ-1072 recheck 23 Dec. No new evidence, no candidate.",
