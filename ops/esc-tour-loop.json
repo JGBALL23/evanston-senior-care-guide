@@ -55,28 +55,6 @@
    "note": "F48 (2 Dec 2026, NPR Training and Lenfest newsletter guides): article pages carry most traffic (Lenfest); our guide pages hold almost all Search Console impressions but none offers the reminder except the holiday-visit guide. When rolling the date, weigh offering the next reminder on guide pages too, decided by the cal-jan count; ops/strategy/F48-newsletter-practitioners.md."
   },
   {
-   "id": "ACQ-411",
-   "task": "Live-page link fix (from F52): the guide illinois-hire-family-member-caregiver (a relative doing the caregiving) links neither /guides/evanston-respite-care/ nor /guides/illinois-family-caregiver-support-program/. After its 28-day window, read its arrivals and next clicks, then a small review PR against main adding one of them to its RELATED entry (or a sentence with a sourced line from the support-program guide), tests re-pinned only if one pins the list.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-f52-hire-family-caregiver-respite-link",
-   "evidence": "Family Caregiver Alliance, 'Taking Care of YOU: Self-Care for Family Caregivers' (caregiver.org; read 2 Dec 2026): sample goals 'Take a break from caregiving.' and 'Get help with caregiving tasks like bathing and preparing meals.' Main _dist read 2 Dec 2026: the guide's outbound guide links are community-care-program, home-caregiver-background-check, home-care-or-assisted-living-illinois and levels-of-senior-care-explained; no respite or caregiver-support link, though both guides are live. Guide published 1 Dec 2026 (36117c5), so its related links are inside the 28-day rule until 29 Dec.",
-   "expected_tour_acquisition_value": "A relative caring at home reaches the respite and support guides, the step before considering a community; keeps an exhausted caregiver on the site's path toward care options and a tour.",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "priority": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "a tested review PR against main adding the link, every suite passing, reader check of any changed sentence; or a verdict with the reason",
-   "status": "ready",
-   "not_before": "28 days after the guide went live (1 Dec 2026)",
-   "score": 8.0,
-   "found_utc": "2026-12-02T05:35Z",
-   "held_until_before_1218": "2026-12-29T15:00Z",
-   "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first."
-  },
-  {
    "id": "ACQ-451",
    "task": "Live-page addition (from F184): in long-term-care-insurance-assisted-living-illinois, section 'If the claim stalls or is refused', add one sourced sentence: when a claim is denied and the insured asks in writing, the insurer must answer within 60 days with the reasons and make related information available. Verify the wording against 215 ILCS 5/351A-9.3 on ilga.gov first; small review PR against main from claude/<name>, reader-verified. ALSO IN THE SAME COMMIT (from F303, 3 Dec 2026): one sourced passage on Illinois Partnership policies for a family whose parent may later need Medicaid. HFS's rule 89 Ill. Adm. Code 120.382(a)(2) (read 3 Dec 2026 on ftp.ilga.gov; Source: amended at 47 Ill. Reg. 14104, effective 21 Sep 2023): resources are disregarded 'equal in amount to the benefits paid on behalf of a person under a qualified long term care insurance policy'; 'Policies written in Illinois are approved by the Director of the Illinois Department of Insurance under the Qualified Long Term Care Insurance Partnership (QLTCIP) program (50 Ill. Adm. Code 2012)'; 'the extent to which the disregard is applied to a resource will depend and may vary with the underlying equity value'. Statute: 215 ILCS 132/10 and 132/15 (the $1-for-$1 asset rule). Scope: Medicaid (AABD) eligibility in Illinois, only for a qualified Partnership policy; tell the family to ask the insurer whether the policy is a Partnership policy (check the 50 Ill. Adm. Code 2012 disclosure wording on ftp.ilga.gov before quoting it). Cite ilga.gov only (allowed host). One task, one commit, one reader check for both additions (ONE CHECK rule).",
    "workstream": "search",
@@ -35305,6 +35283,34 @@
     "ref": "PR #412"
    },
    "done_utc": "2026-12-18T18:49Z"
+  },
+  {
+   "id": "ACQ-411",
+   "task": "Live-page link fix (from F52): the guide illinois-hire-family-member-caregiver (a relative doing the caregiving) links neither /guides/evanston-respite-care/ nor /guides/illinois-family-caregiver-support-program/. After its 28-day window, read its arrivals and next clicks, then a small review PR against main adding one of them to its RELATED entry (or a sentence with a sourced line from the support-program guide), tests re-pinned only if one pins the list.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-f52-hire-family-caregiver-respite-link",
+   "evidence": "Family Caregiver Alliance, 'Taking Care of YOU: Self-Care for Family Caregivers' (caregiver.org; read 2 Dec 2026): sample goals 'Take a break from caregiving.' and 'Get help with caregiving tasks like bathing and preparing meals.' Main _dist read 2 Dec 2026: the guide's outbound guide links are community-care-program, home-caregiver-background-check, home-care-or-assisted-living-illinois and levels-of-senior-care-explained; no respite or caregiver-support link, though both guides are live. Guide published 1 Dec 2026 (36117c5), so its related links are inside the 28-day rule until 29 Dec.",
+   "expected_tour_acquisition_value": "A relative caring at home reaches the respite and support guides, the step before considering a community; keeps an exhausted caregiver on the site's path toward care options and a tour.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "priority": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a tested review PR against main adding the link, every suite passing, reader check of any changed sentence; or a verdict with the reason",
+   "status": "done",
+   "not_before": "28 days after the guide went live (1 Dec 2026)",
+   "score": 8.0,
+   "found_utc": "2026-12-02T05:35Z",
+   "held_until_before_1218": "2026-12-29T15:00Z",
+   "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first.",
+   "result": "Review PR #413 (claude/hire-family-caregiver-support-link, bff1a68 + b18c8ac): RELATED of illinois-hire-family-member-caregiver names illinois-family-caregiver-support-program in place of the community care program (body already links it; keeps 5 inbound). First reader reopened the existing card text ('Illinois funds respite, counseling and training' overstated the guide); card reworded to the guide's scope (funds a program that connects caregivers to them); second reader: Corrections verified. Suites: build ok, test.js 837/837, check-guides.js 9589/0. Note: the first reader agent made one add_repo call (forbidden by ROLE AND LIMITS); it changed nothing.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #413"
+   },
+   "done_utc": "2026-12-18T18:49Z"
   }
  ],
  "blocked": [],
@@ -35315,7 +35321,7 @@
   "picked": "ACQ-1309 done (PR #394), ACQ-1332 done (reader reopened 93a678a for scope; corrected in 2746899), ACQ-1333 done (corrections verified)",
   "why": "Worked: PR #394 gives the top click page (Benefit Access) the $10 plate fee from the statute, reader-verified; Mon 21 Dec send list ordered; +1 stock email; stopped: no-worthwhile-work; resume: 19:03Z search-console sweep or a new read/reply"
  },
- "last_verified_action": "ACQ-503 done 2026-12-18T18:49Z: Review PR #412 (claude/guardianship-options-menu, 58873ee): one paragraph in 'Before you file' on illinois-parent-refuses-to-move-guardianship, marked as the g…",
+ "last_verified_action": "ACQ-411 done 2026-12-18T18:49Z: Review PR #413 (claude/hire-family-caregiver-support-link, bff1a68 + b18c8ac): RELATED of illinois-hire-family-member-caregiver names illinois-family-caregiver…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36398,14 +36404,15 @@
     "verdict:main build-guides.py RELATED illinois-parent-unsafe-driving-family-report",
     "verdict:main build-guides.py RELATED; GSC payload 2026-12-16 read",
     "pr:PR #411",
-    "pr:PR #412"
+    "pr:PR #412",
+    "pr:PR #413"
    ],
    "time_s": {
-    "tasks": 1405
+    "tasks": 1436
    },
-   "mark_utc": "2026-12-18T18:49:25Z",
+   "mark_utc": "2026-12-18T18:49:56Z",
    "current": {
-    "what": "ACQ-1024",
+    "what": "ACQ-451",
     "since_utc": "2026-12-18T18:49Z"
    }
   },
@@ -45109,9 +45116,10 @@
      394,
      408,
      410,
-     411
+     411,
+     413
     ],
-    "owner_open": 12,
+    "owner_open": 13,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-18T17:27Z",
     "last_plan_result": "18 Dec 17:3xZ: second by outcomes (13). This fire's Search Console payload is again the 16 Dec 19:11Z read (16 Nov-13 Dec) planned at 15:57Z and on 17 Dec; every page-level candidate already holds a dated task (ACQ-1309 BAP, ACQ-1072 who-to-call, ACQ-492, PJ01 parked to 9 Jan). Nothing new to gate.",
