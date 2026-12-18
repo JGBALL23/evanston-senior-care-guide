@@ -803,21 +803,6 @@
    "note": "18 Dec 00:5xZ: worked at once. Confirmed from IDoA press release 25844 (28 Dec 2022): $10 sticker from 1 Jan 2023 under P.A. 102-0807. Current confirmation failed: ilga.gov statute 625 ILCS 5/3-806.3 and the Secretary of State fee page both answered 403 to this cloud session (WebFetch and curl); not retried. Two 2026 bills (SB3484, HB4843) appear in search results for the fee and were not readable. Needed: one read of the statute's current text (or ilsos.gov fees) from a session or browser that can open ilga.gov, then the one-sentence PR."
   },
   {
-   "id": "ACQ-1322",
-   "task": "Review wilmette-who-to-call under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:wilmette-who-to-call",
-   "priority": 1,
-   "evidence": "build commit ae33103 on claude/guide-wilmette-who-to-call (ACQ-1303)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/wilmette-who-to-call.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-18T12:21Z"
-  },
-  {
    "id": "ACQ-1323",
    "workstream": "build",
    "lane": "build",
@@ -856,6 +841,21 @@
    "status": "waiting_on_data",
    "priority": 2,
    "found_utc": "2026-12-18T12:23Z"
+  },
+  {
+   "id": "ACQ-1325",
+   "task": "Verify the corrections to wilmette-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:wilmette-who-to-call:1f6eb1e0",
+   "priority": 1,
+   "evidence": "correction commit 1f6eb1e0 on claude/guide-wilmette-who-to-call",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-18T12:26Z"
   }
  ],
  "completed": [
@@ -34667,6 +34667,27 @@
     "ref": "PR #390"
    },
    "done_utc": "2026-12-18T12:13Z"
+  },
+  {
+   "id": "ACQ-1322",
+   "task": "Review wilmette-who-to-call under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:wilmette-who-to-call",
+   "priority": 1,
+   "evidence": "build commit ae33103 on claude/guide-wilmette-who-to-call (ACQ-1303)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/wilmette-who-to-call.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-18T12:21Z",
+   "result": "Independent reader (agent in cse_014eaiSdWv1PtHvYY6zZDtXk) reviewed wilmette-who-to-call at ae33103: quotecheck 22/22 found, 11 pages read, all links good. Quotations checked 22, claims scope-checked 42, scope defects 2, corrections required 2 (C1 'eligible' dropped from the case-management line in the short answer; C2 the Memory Cafe care-partner rule is printed only for the January session). Recommended additions A1 ETS service-area limits and hours, A2 House of Welcome rates, A3 Community Care Program eligibility. Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/wilmette-who-to-call.md"
+   },
+   "done_utc": "2026-12-18T12:25Z"
   }
  ],
  "blocked": [],
@@ -34677,7 +34698,7 @@
   "picked": "none (monitor pass only)",
   "why": "Night watch: monitoring only; site OK, 0 tour requests, 13 open PRs dirty vs main noted for the package cut; stopped: no-worthwhile-work (window closed); resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1311 done 2026-12-18T12:13Z: Review PR #390 opened against main from claude/guide-stroke-assisted-living-illinois at 22c4e3e (main still bded404, branch up to date): 'After a Stroke: Home,…",
+ "last_verified_action": "ACQ-1322 done 2026-12-18T12:25Z: Independent reader (agent in cse_014eaiSdWv1PtHvYY6zZDtXk) reviewed wilmette-who-to-call at ae33103: quotecheck 22/22 found, 11 pages read, all links good. Quo…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35734,22 +35755,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdWv1PtHvYY6zZDtXk",
-   "utc": "2026-12-18T12:24Z",
+   "utc": "2026-12-18T12:26Z",
    "since_utc": "2026-12-18T12:12Z",
    "stock_ready_start": 146,
    "time_s": {
-    "tasks": 110,
+    "tasks": 192,
     "planning": 613
    },
-   "mark_utc": "2026-12-18T12:24:03Z",
+   "mark_utc": "2026-12-18T12:25:25Z",
    "deliverables": [
     "publish_pr:PR #389",
-    "publish_pr:PR #390"
+    "publish_pr:PR #390",
+    "review_packet:ops/reviews/wilmette-who-to-call.md"
    ],
    "productive_min": 1,
    "current": {
-    "what": "plan:auto",
-    "since_utc": "2026-12-18T12:23Z"
+    "what": "ACQ-1325",
+    "since_utc": "2026-12-18T12:26Z"
    }
   },
   "monitor": {
