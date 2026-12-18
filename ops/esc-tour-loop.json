@@ -511,6 +511,58 @@
    "priority": 2,
    "found_utc": "2026-12-18T12:23Z",
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
+  },
+  {
+   "id": "ACQ-1357",
+   "task": "EXPERIMENT EMPLOYER-ELDERCARE-PAGES, step 1: find up to ten public resource pages near Evanston that large local employers, universities, hospitals or employee-assistance programmes keep for staff caring for an ageing parent, and record for each (from the page itself): who keeps it, whether it lists outside resources at all, whether a local independent guide would fit, and the page's own route for suggesting a resource. Verdict per page ACT (one prepared own-line email for the operator as ops/proposals file, outreach annex rules), WATCH or DROP. Organisations only; no private person's details.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partnerships:employer-eldercare-pages-step1",
+   "evidence": "ops/strategy/LEDGER.json entry EMPLOYER-ELDERCARE-PAGES (owner's audit, 18 Dec 2026): class never screened; stock.used_up lists 34 classes of organisations that meet older adults, none of employers of their adult children.",
+   "expected_tour_acquisition_value": "a listing on a staff caregiving page reaches adult children at the start of a decision and keeps sending readers without further work",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "up to ten pages read and judged ACT/WATCH/DROP from their own text; ACT items prepared for the operator; ledger entry EMPLOYER-ELDERCARE-PAGES set to running (or failed-hypothesis if no such page lists outside resources)",
+   "priority": 2,
+   "experiment": {
+    "hypothesis": "Local employers publish staff eldercare resource pages that list outside resources; a listing there sends adult children at decision time.",
+    "test": "Screen ten pages; prepare one own-line email per ACT page for the operator.",
+    "metric": "pages that list the guide; visits with their tag",
+    "read_when": "2027-01-15",
+    "stop_rule": "no listing from ten pages: record whether such pages do not exist (failed hypothesis) or went unanswered (failed execution)"
+   },
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-18T21:14Z"
+  },
+  {
+   "id": "ACQ-1358",
+   "task": "EXPERIMENT OTHER-LANGUAGES, evidence first: from the Census Bureau's own tables (ACS language spoken at home by age, Evanston and Skokie) find which languages other than English have the most older-adult or limited-English households, and for the top two read whether a who-to-call answer for a parent in Evanston/Skokie already exists in that language (search results and official translated material of Illinois Department on Aging, Cook County, the townships). Verdict per language: BUILD-CANDIDATE (households and an empty answer), WATCH or DROP, with the figures and URLs. Build nothing in this task.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:other-languages-evidence",
+   "evidence": "ops/strategy/LEDGER.json entry OTHER-LANGUAGES (owner's audit, 18 Dec 2026): never considered; live guide parent-limited-english-interpreter-illinois exists (ACQ-1238, PR #375) but no page in another language.",
+   "expected_tour_acquisition_value": "a who-to-call page in a language with local households and no local answer would be the only one, reaching families no English page reaches",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "research report under ops/research with figures and sources per language and a verdict; ledger OTHER-LANGUAGES updated",
+   "priority": 2,
+   "experiment": {
+    "hypothesis": "Some language has many older-adult households in Evanston/Skokie and no local who-to-call answer in it.",
+    "test": "Census ACS tables plus search and official translated materials for the top two languages.",
+    "metric": "households per language; whether an answer exists (yes/no) per language",
+    "read_when": "at the end of this task",
+    "stop_rule": "no language with both households and an empty answer: DROP with the figures"
+   },
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-18T21:14Z"
   }
  ],
  "completed": [
@@ -36680,7 +36732,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdMeQ3pJxGPh5sBwvH",
-   "utc": "2026-12-18T21:13Z",
+   "utc": "2026-12-18T21:14Z",
    "since_utc": "2026-12-18T21:11Z",
    "stock_ready_start": 106,
    "productive_min": 2,
@@ -36688,9 +36740,10 @@
     "data:ops/tools/compounding.py; ops/research/compounding-2026-12.md"
    ],
    "time_s": {
-    "tasks": 154
+    "tasks": 154,
+    "planning": 45
    },
-   "mark_utc": "2026-12-18T21:13:34Z"
+   "mark_utc": "2026-12-18T21:14:19Z"
   },
   "monitor": {
    "last_utc": "2026-12-18T20:31Z"
@@ -45541,9 +45594,9 @@
     ],
     "owner_open": 15,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-18T20:45Z",
-    "last_plan_result": "18 Dec 20:5xZ: Search Console read is still that of 16 Dec 19:11Z; the memory-care cluster now carries PR #418 (re-cut of #378, this session); ACQ-1072 recheck 23 Dec. No new evidence: no candidate.",
-    "last_plan_run": "cse_014eaiSbpPBjMbej5UWtqsEa"
+    "last_planned_utc": "2026-12-18T21:14Z",
+    "last_plan_result": "18 Dec 21:2xZ: Search Console read unchanged (16 Dec); compounding report (ACQ-1356) shows older pages ~133 impr/page vs ~47; untested OTHER-LANGUAGES added as evidence-first experiment ACQ-1358. No new SC data for page fixes.",
+    "last_plan_run": "cse_014eaiSdMeQ3pJxGPh5sBwvH"
    },
    {
     "id": "technical",
@@ -45616,9 +45669,9 @@
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-18T19:08Z",
-    "last_plan_result": "18 Dec 19:1xZ: Gmail newer_than:1d -in:sent shows nothing after 15:24Z (library liaison 15:00Z reply already has a prepared draft; Wilmette club 550 bounce already closed); no new ACT map item, no new org reply; evidence unchanged since the 16:42Z pass, so no candidate passes gate (1).",
-    "last_plan_run": "cse_014eaiSbSL7rfKCPUDvd5xkX"
+    "last_planned_utc": "2026-12-18T21:14Z",
+    "last_plan_result": "18 Dec 21:2xZ: ledger read; untested EMPLOYER-ELDERCARE-PAGES has no task; added as experiment ACQ-1357 (screen ten staff caregiving pages). Other partnership candidates rest on reads due 24/26 Dec.",
+    "last_plan_run": "cse_014eaiSdMeQ3pJxGPh5sBwvH"
    }
   ],
   "outcomes": [
@@ -46007,6 +46060,8 @@
    }
   ],
   "log": [
+   "2026-12-18T21:14Z search +1: 18 Dec 21:2xZ: Search Console read unchanged (16 Dec); compounding report (ACQ-1356) shows older pages ~133 impr/page vs ~47; untested OTHER-LANGUAGES added as…",
+   "2026-12-18T21:14Z partnerships +1: 18 Dec 21:2xZ: ledger read; untested EMPLOYER-ELDERCARE-PAGES has no task; added as experiment ACQ-1357 (screen ten staff caregiving pages). Other partnership …",
    "2026-12-18T20:45Z search +0: 18 Dec 20:5xZ: Search Console read is still that of 16 Dec 19:11Z; the memory-care cluster now carries PR #418 (re-cut of #378, this session); ACQ-1072 recheck…",
    "2026-12-18T20:45Z distribution +0: 18 Dec 20:5xZ: first by 28-day outcomes (Facebook 34). since_last.py: no ops-file change since the 20:35Z end; Gmail after:2026/12/18 -in:sent: nothing new aft…",
    "2026-12-18T20:29Z search +0: 18 Dec 20:3xZ: payload carries the same Search Console read of 2026-12-16T19:11Z already in the scoreboard and planned at 17:27Z, 19:28Z and 19:57Z; 15 search …",
@@ -46044,9 +46099,7 @@
    "2026-12-18T00:29Z search +1: 18 Dec 00:5xZ via lab look: GSC read 16 Dec; memory-care cluster held by PR #378, Medicare/VA under measurement; new: BAP plate-fee amount gap (ACQ-1309, waiti…",
    "2026-12-17T23:59Z conversion +0: 18 Dec 00:0xZ: outcomes 28d: 6 tour-form views, 5 assessment starts, 2 checklist opens, all under the 30-visitor step threshold; tour form/assessment held to t…",
    "2026-12-17T23:59Z demand +0: 18 Dec 00:0xZ: DEMAND.md ## Open on drafts holds three topics (paratransit, stroke after rehab, parent refuses help), the cap of three; ACQ-1207/1236/1237/1257…",
-   "2026-12-17T23:31Z distribution +0: 17 Dec: evidence read in this session's channel-yield sweep (scoreboard 11-17 Dec, per_tag, posting_cap, NEXT.md s1, growth.json): every slot to 4 Jan has fina…",
-   "2026-12-17T23:31Z search +0: 17 Dec, this fire's payload is the same 16 Dec read (16 Nov-13 Dec). Checked the query list for decision-stage queries without a page: 'illinois assisted livin…",
-   "2026-12-17T22:59Z build +1: 17 Dec 23:0xZ: next-town ground after Skokie (live), Morton Grove/Niles (#387), Wilmette (ACQ-1303), Glenview (ACQ-1307). Rogers Park/West Ridge passed: chicag…"
+   "2026-12-17T23:31Z distribution +0: 17 Dec: evidence read in this session's channel-yield sweep (scoreboard 11-17 Dec, per_tag, posting_cap, NEXT.md s1, growth.json): every slot to 4 Jan has fina…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
