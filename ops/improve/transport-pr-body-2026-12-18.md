@@ -4,7 +4,7 @@ Review pull request (ESCG worker, task ACQ-1310). Not merged by the worker.
 
 **Evidence:** search autocomplete and search results read 16 Dec 2026 show families looking for rides for an older parent who has stopped driving in Evanston; no guide on main gives paratransit certification, Medicaid rides and the Access Evanston transport options in one place.
 
-**Checks (final commit 809d2d8, after the reader's corrections C1-C6 and additions A1-A7):**
+**Checks (final commit 2bf2a77, after the reader's corrections C1-C6, additions A1-A7 and the 18 Dec reader check):**
 - python build-guides.py: sitemap.xml regenerated with 121 URLs
 - node test.js: 837/837 passed
 - node check-guides.js: 9436 passed, 0 failed (9436 checks)

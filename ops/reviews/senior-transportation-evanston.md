@@ -118,3 +118,5 @@ Commit 809d2d867ea5d5a21a6f753a7c33f0d3466fc223, branch claude/guide-senior-tran
 
 Reopened: the scheduled-ambulance demonstration paragraph under "When Medicare pays for a ride" does not say it applies to Original Medicare; it must read "For a parent in Original Medicare who gets scheduled, non-emergency ambulance transportation ..." (all other changed sentences verified, 36/36 quotations FOUND, links good).
 Reader: agent in cse_014eaiScAxgJM2DEpqHjaG4Q
+
+Corrections applied: claude/guide-senior-transportation-evanston 2bf2a77, 2026-12-18, cse_014eaiScAxgJM2DEpqHjaG4Q (ambulance prior-authorization paragraph scoped to Original Medicare; quotecheck 36/36 FOUND)
