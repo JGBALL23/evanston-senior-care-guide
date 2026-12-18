@@ -1,0 +1,19 @@
+Open-field lens, 18 Dec 2026 (cse_014eaiSdwYqpJH8zKrmB4oGK): where does the grown child who flies in for the holidays stay, and does anything there reach them?
+
+Transfer tried: venues and clinics that live on booked visits win first visits from people already in town for another reason (hotel concierge lists, visitor-bureau pages). Searched the repository first (research: hotel, airbnb, explore evanston, concierge): only F253 (hotel steps of service, a page-design idea), nothing on lodging as a route to visiting families.
+
+Read today (web search, 18 Dec 2026):
+- "Evanston hotel visiting family member senior living assisted living nearby stay": results are senior-living directories (caring.com, seniorly.com, seniorliving.org, seniors.fyi), one chain extended-stay hotel (Hyatt House Chicago/Evanston, hyatt.com and travelocity.com) and hotels.com widgets "hotels near Evanston Hospital". No local page that speaks to families visiting a parent.
+- "Explore Evanston visitor guide resources plan your visit": the City's visitors page (cityofevanston.org/visitors) points only to tourism, dining and events (Enjoy Evanston); the rest are travel aggregators (Expedia, Kayak, Wanderlog, Travelocity). No resource section for families or older residents.
+
+- "Endeavor Health Evanston Hospital visitors lodging family resources": the result list shows a northshore.org Evanston Hospital hotels-and-restaurants page (predating the Endeavor brand; fetched today: HTTP 503) naming nearby hotels, one in an ICU family assistance programme; endeavorhealth.org/patients-visitors/your-hospital-visit (fetched today) has visitor guidelines, hours, amenities and patient services (interpreters, spiritual care) and no lodging, discharge or community-resource section.
+- Second transfer, private-school open days (web search today: ISM, NAIS, an archdiocese planning guide, a school-marketing playbook): first visits come mostly from current families inviting friends, personal written invitations and reminders to registered families.
+
+Candidates and verdicts:
+1. Visitor-bureau line (cityofevanston.org/visitors, Enjoy Evanston): DROP. Pages carry tourism only; a care resource line has no fit there, and the City's senior services are already written to (pool).
+2. Extended-stay hotels near Evanston Hospital and downtown (chain properties): DROP. No published local resource list or role address; the only route is a front desk in person, which is closed (owner's standing rule on appearing in person).
+3. "Hotels near the community" as a page of ours for visiting families: DROP. Not decision-stage; the holiday-visit and tour-in-holiday-week guides already serve that family (both live).
+4. Hospital visitor pages as a route to the family of a patient facing discharge: DROP. The live Endeavor visitor page has no community-resource section to hold a line; hospital social work was already written to (stock class used up 13 Dec).
+5. Private-school transfer, current families invite friends: DROP for this site. The analogue is a community's own residents' families, which is Westminster Place's marketing and outside what this guide may speak for; reminders to registered families would change the tour form's path, which waits for the owner's review at 25 genuine tour-form views.
+6. Third transfer, a small local guide that became the place newcomers start (web search today; closest named case a Knoxville newsroom's "moving here" guide, mobile-first because its readers are new and busy): DROP as new work. Its family here is the parent moving closer to a child near Evanston, already served by the live moving-parent-to-illinois-from-another-state guide and the banked post P-CLOSER (from 20 Dec).
+No project, nothing built. Number it would have moved: genuine visitors tagged from lodging routes (baseline 0). Stop rule: reopen only if a local lodging or visitor page is found that lists community resources for residents' families.
