@@ -862,25 +862,7 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-18T00:59Z",
    "not_before_utc": "2026-12-18T12:00Z",
-   "note": "18 Dec 2026 (cse_014eaiScAxgJM2DEpqHjaG4Q): guide built and pushed to claude/guide-stroke-assisted-living-illinois, commit 9c62948 from main bded404 (title 'After a Stroke: Home, Illinois Assisted Living or a Nursing Home?'). Checks: test.js 837/837; check-guides.js 9436 passed, 0 failed; check-citations.sh 6 dead, all pre-existing on main and not cited by this guide (the sixth, legalaidchicago, flaked and gave 200 to a direct curl); check-mobile-nav SKIPPED (websockets missing); quotecheck 35/35 FOUND, 8 pages, 0 unreadable. PR NOT opened: the owner's three-new-guides-a-day limit was reached on 17 Dec Chicago. Next: after 12:00Z, count the day's new guides, then open the PR with the body in ops/improve/stroke-pr-body-2026-12-18.md (add the reader result from ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md, ACQ-1312), and move the DEMAND.md stroke line to Done on drafts."
-  },
-  {
-   "id": "ACQ-1316",
-   "task": "Verify the corrections to stroke-assisted-living-or-nursing-home-illinois (commit 22c4e3e on claude/guide-stroke-assisted-living-illinois)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:stroke-assisted-living-or-nursing-home-illinois:22c4e3e",
-   "priority": 1,
-   "evidence": "correction commit 22c4e3e (ACQ-1315, 18 Dec 2026)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-18T01:29Z"
+   "note": "18 Dec 2026 (cse_014eaiScAxgJM2DEpqHjaG4Q): guide built and pushed to claude/guide-stroke-assisted-living-illinois, first commit 9c62948 from main bded404, final 22c4e3e after two correction rounds; packet Corrections verified (ACQ-1312 to ACQ-1316) (title 'After a Stroke: Home, Illinois Assisted Living or a Nursing Home?'). Checks: test.js 837/837; check-guides.js 9436 passed, 0 failed; check-citations.sh 6 dead, all pre-existing on main and not cited by this guide (the sixth, legalaidchicago, flaked and gave 200 to a direct curl); check-mobile-nav SKIPPED (websockets missing); quotecheck 49/49 FOUND at 22c4e3e, 8 pages, 0 unreadable. PR NOT opened: the owner's three-new-guides-a-day limit was reached on 17 Dec Chicago. Next: after 12:00Z, count the day's new guides, then open the PR with the body in ops/improve/stroke-pr-body-2026-12-18.md (already carries the reader results; update the quotecheck line to 49/49), and move the DEMAND.md stroke line to Done on drafts."
   }
  ],
  "completed": [
@@ -34461,6 +34443,31 @@
    },
    "done_utc": "2026-12-18T01:29Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-1316",
+   "task": "Verify the corrections to stroke-assisted-living-or-nursing-home-illinois (commit 22c4e3e on claude/guide-stroke-assisted-living-illinois)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:stroke-assisted-living-or-nursing-home-illinois:22c4e3e",
+   "priority": 1,
+   "evidence": "correction commit 22c4e3e (ACQ-1315, 18 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-18T01:29Z",
+   "result": "Independent reader (agent with a fresh context, this session) checked the four sentences 22c4e3e changed: 49/49 quotations FOUND, 8 pages readable, no links changed; 75(g) exception with all three conditions, ACO 'may not need' plus 'Always ask...', 75(i) second sentence and DME 20% each same scope. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md"
+   },
+   "done_utc": "2026-12-18T01:31Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -34471,7 +34478,7 @@
   "picked": "ACQ-1309 waiting_on_data",
   "why": "Worked: lab look queued ACQ-1309 (BAP plate fee, waiting on current source); congregation stock class empty; stopped: no-worthwhile-work; resume: due items 01:00Z"
  },
- "last_verified_action": "ACQ-1315 done 2026-12-18T01:29Z: Commit 22c4e3e on claude/guide-stroke-assisted-living-illinois: Short answer's 75(g) exception now names all its conditions including no help with complex medi…",
+ "last_verified_action": "ACQ-1316 done 2026-12-18T01:31Z: Independent reader (agent with a fresh context, this session) checked the four sentences 22c4e3e changed: 49/49 quotations FOUND, 8 pages readable, no links ch…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35528,27 +35535,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScAxgJM2DEpqHjaG4Q",
-   "utc": "2026-12-18T01:29Z",
+   "utc": "2026-12-18T01:31Z",
    "since_utc": "2026-12-18T00:56Z",
    "stock_ready_start": 146,
-   "productive_min": 14,
+   "productive_min": 16,
    "time_s": {
     "planning": 258,
-    "tasks": 1744,
+    "tasks": 1839,
     "lab": 19
    },
-   "mark_utc": "2026-12-18T01:29:41Z",
+   "mark_utc": "2026-12-18T01:31:16Z",
    "deliverables": [
     "review_packet:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md",
     "lab:seekers built task:ACQ-1311, task:ACQ-1310",
     "correction:ea44cc591be32bd958cf2c759a6f5d5e15ed862c",
     "verification:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md",
-    "correction:22c4e3e5e566a92a2201b1e2b16544a39ea241f1"
-   ],
-   "current": {
-    "what": "ACQ-1316",
-    "since_utc": "2026-12-18T01:29Z"
-   }
+    "correction:22c4e3e5e566a92a2201b1e2b16544a39ea241f1",
+    "verification:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
