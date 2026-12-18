@@ -35369,9 +35369,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScAxgJM2DEpqHjaG4Q",
-   "utc": "2026-12-18T00:56Z",
+   "utc": "2026-12-18T00:57Z",
    "since_utc": "2026-12-18T00:56Z",
-   "stock_ready_start": 146
+   "stock_ready_start": 146,
+   "productive_min": 2,
+   "time_s": {
+    "planning": 111
+   },
+   "mark_utc": "2026-12-18T00:57:51Z"
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
@@ -44584,9 +44589,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-17T13:25Z",
-    "next_check_utc": "2026-12-18T01:25Z",
-    "last_result": "17 Dec 13:3xZ: drafts head 07f3938 unchanged; no drafts-only page, so nothing qualifies for a publish batch. Worker guides go as review PRs against main.",
+    "last_checked_utc": "2026-12-18T00:57Z",
+    "next_check_utc": "2026-12-18T12:57Z",
+    "last_result": "18 Dec 2026: only qualifying page (licensed-assisted-living-near-evanston-idph-list) is already in open Publish batch #384 (claude/publish-batch-20261217-1, head 449b00f), whose text is ahead of drafts by two verified updates (aaf1e63, 449b00f); drafts has not changed since the port. Nothing to add.",
     "last_added": 0
    },
    {
@@ -44599,9 +44604,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-17T13:25Z",
-    "next_check_utc": "2026-12-18T01:25Z",
-    "last_result": "17 Dec 13:3xZ: drafts head 07f3938 (unchanged); guide slugs on drafts compared with main's build-guides.py: no draft-only guide, so nothing to review.",
+    "last_checked_utc": "2026-12-18T00:57Z",
+    "next_check_utc": "2026-12-18T12:57Z",
+    "last_result": "18 Dec 2026: drafts vs main slugs: 1 drafts-only page (licensed-assisted-living-near-evanston-idph-list); it has a packet with counts line, verdict publish-ready, corrections applied and verified. No draft without a packet.",
     "last_added": 0
    },
    {
@@ -44772,6 +44777,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-18T00:57Z publish-ready +0: 18 Dec 2026: only qualifying page (licensed-assisted-living-near-evanston-idph-list) is already in open Publish batch #384 (claude/publish-batch-20261217-1, he…",
+   "2026-12-18T00:57Z draft-review +0: 18 Dec 2026: drafts vs main slugs: 1 drafts-only page (licensed-assisted-living-near-evanston-idph-list); it has a packet with counts line, verdict publish-rea…",
    "2026-12-17T23:27Z channel-yield +0: Read 17 Dec 23:4xZ: cloud.json scoreboard 11-17 Dec (12 Dec unread) and attribution_read.py; state.json posting_cap and actions; growth.json ready; NEXT.md s1.…",
    "2026-12-17T19:03Z search-console +0: 17 Dec 19:1xZ: no Search Console read newer than Make's of 16 Dec 19:11Z (period 16 Nov-13 Dec), which lens search-demand used on 16 Dec and lens assets reused…",
    "2026-12-17T18:59Z operator-next +0: 17 Dec 19:3xZ: Thu 17 Dec block shipped in full (51 in growth.json, supervising session's RESULT). NEXT.md section 2 now opens with the Fri 18 Dec list in send…",
@@ -44829,9 +44836,7 @@
    "2026-12-14T00:16Z operator-next +0: 14 Dec: NEXT.md checked against state.json posts and growth.json: fb-nsh-1210 visible since 11 Dec 22:15Z (12 Dec line resolved; 18 Dec North Shore condition m…",
    "2026-12-13T16:10Z asset-gaps +0: 13 Dec: fresh web searches (sub-agent) against the 102 slugs on main and drafts: two possible gaps (community-spouse allowances when one parent enters a nursin…",
    "2026-12-13T16:06Z live-accuracy +1: quotecheck --all on main da965db (13 Dec): every live guide's quotations FOUND except one NOT FOUND in independent-living-evanston, a false positive (the Sourc…",
-   "2026-12-13T15:37Z publish-ready +0: 13 Dec: package #295 (with batch #279) merged 15:21Z and live 15:31Z (live.json). Only drafts page not on main is dementia-evenings-getting-harder-illinois, wh…",
-   "2026-12-13T15:36Z draft-review +1: 13 Dec: drafts 6b4f20c vs main: one guide on drafts not on main without a packet: dementia-evenings-getting-harder-illinois (built 13 Dec by another worker ses…",
-   "2026-12-13T12:03Z demand-questions +0: 13 Dec 2026: DEMAND.md on drafts (read today) already lists three Open topics (memory care when evenings get harder; cameras in an assisted living room; parent…"
+   "2026-12-13T15:37Z publish-ready +0: 13 Dec: package #295 (with batch #279) merged 15:21Z and live 15:31Z (live.json). Only drafts page not on main is dementia-evenings-getting-harder-illinois, wh…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
