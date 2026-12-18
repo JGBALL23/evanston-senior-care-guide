@@ -719,27 +719,6 @@
    "note": "17 Dec 2026: topic qualifies, but DEMAND.md ## Open already lists three topics (read on drafts 17 Dec), so no entry is written now; reopens after the daily drafts routine of 18 Dec may have moved one to Done."
   },
   {
-   "id": "ACQ-1303",
-   "task": "Build 'Who to call in Wilmette when an older parent needs help' as a review PR against main on the pattern of skokie-who-to-call and morton-grove-who-to-call (PR #387): the Village of Wilmette's own senior and human-services pages, New Trier Township's own pages for Wilmette residents, NSSC's own programs (the Wilmette centre, Memory Cafe, House of Welcome adult day, respite), the Wilmette library's delivery service only if its own page offers it, plus the state lines. Each service from its own page read that day; a new government host joins PRIMARY_HOSTS under the owner's rule of 15 Dec 2026 and is named under Tests changed. Count today's new guides first (cap three a day).",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:town-page-wilmette",
-   "evidence": "ACQ-1143 pool check of 16 Dec 2026 (ops/research/2026-12-16-own-line-pool-check.md): Wilmette's library delivery and NSSC's House of Welcome and Memory Cafe are not named on main; ACQ-1144 (17 Dec) names Wilmette as the next town page; Wilmette is a town of the operator's Facebook venues. No wilmette who-to-call slug on main (build-guides.py read 17 Dec).",
-   "expected_tour_acquisition_value": "A local first-call page for a North Shore town that has none, on the route families search ('who to call' / senior services) and leading to the six questions and the tour path; it also names local services whose keepers can be asked about their own line (the verify frame, about four in ten answered).",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "not_before_utc": "2026-12-18T12:00Z",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with every service line from its own page, check-guides, test.js and quotecheck passing, reviewed by an independent reader with corrections verified",
-   "score": 3.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-17T19:23Z",
-   "note": "20:2xZ 17 Dec (cse_014eaiScf2dgJYu4HCzUs43K): today's three new pages are used (#381, drafts eaf412e, #387; owner's page limit of 29 Nov, ops/GOVERNANCE.md line 43), so the task cannot be worked before the next Chicago day. Held as waiting_on_data with its own date instead of status ready: the helper counts every 'ready' task as work now whatever its not_before_utc (loopctl.py status, ready list), which kept Make starting sessions for it. Made ready by the recheck at 12:00Z 18 Dec. 12:1xZ 18 Dec (cse_014eaiSdWv1PtHvYY6zZDtXk): new Chicago day; no new-guide PR or drafts build yet today (0 of 3); made ready."
-  },
-  {
    "id": "ACQ-1307",
    "task": "Build 'Who to call in Glenview when an older parent needs help' as a review PR against main on the pattern of skokie-who-to-call (live) and morton-grove-who-to-call (PR #387): Village of Glenview Senior Services (care management, its own outside-resources list), Glenview Park District's East Wing Senior Center (55+), Northfield Township (Dial-A-Ride coupons, financial assistance, food pantry), Maine Township's Senior Disabled Advocate for the part of Glenview it covers, Glenview Public Library Homebound Delivery, North Shore Senior Center, plus the state lines. Each service from its own page read on the build day; a new government host joins PRIMARY_HOSTS under the owner's rule of 15 Dec 2026 and is named under Tests changed. Count today's new guides first (cap three a day); after ACQ-1303 (Wilmette) if both fall on one day.",
    "workstream": "build",
@@ -841,21 +820,6 @@
    "status": "waiting_on_data",
    "priority": 2,
    "found_utc": "2026-12-18T12:23Z"
-  },
-  {
-   "id": "ACQ-1326",
-   "task": "Verify the corrections to wilmette-who-to-call",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:wilmette-who-to-call:fc4008af",
-   "priority": 1,
-   "evidence": "correction commit fc4008af on claude/guide-wilmette-who-to-call",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-18T12:28Z"
   }
  ],
  "completed": [
@@ -34710,6 +34674,56 @@
    },
    "done_utc": "2026-12-18T12:28Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1326",
+   "task": "Verify the corrections to wilmette-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:wilmette-who-to-call:fc4008af",
+   "priority": 1,
+   "evidence": "correction commit fc4008af on claude/guide-wilmette-who-to-call",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-18T12:28Z",
+   "result": "Reader check of fc4008af (agent in cse_014eaiSdWv1PtHvYY6zZDtXk): 28/28 quotations found; ETS four boundaries, hospitals, CCP attribution, exempt-assets and DON lines same scope. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/wilmette-who-to-call.md"
+   },
+   "done_utc": "2026-12-18T12:30Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1303",
+   "task": "Build 'Who to call in Wilmette when an older parent needs help' as a review PR against main on the pattern of skokie-who-to-call and morton-grove-who-to-call (PR #387): the Village of Wilmette's own senior and human-services pages, New Trier Township's own pages for Wilmette residents, NSSC's own programs (the Wilmette centre, Memory Cafe, House of Welcome adult day, respite), the Wilmette library's delivery service only if its own page offers it, plus the state lines. Each service from its own page read that day; a new government host joins PRIMARY_HOSTS under the owner's rule of 15 Dec 2026 and is named under Tests changed. Count today's new guides first (cap three a day).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:town-page-wilmette",
+   "evidence": "ACQ-1143 pool check of 16 Dec 2026 (ops/research/2026-12-16-own-line-pool-check.md): Wilmette's library delivery and NSSC's House of Welcome and Memory Cafe are not named on main; ACQ-1144 (17 Dec) names Wilmette as the next town page; Wilmette is a town of the operator's Facebook venues. No wilmette who-to-call slug on main (build-guides.py read 17 Dec).",
+   "expected_tour_acquisition_value": "A local first-call page for a North Shore town that has none, on the route families search ('who to call' / senior services) and leading to the six questions and the tour path; it also names local services whose keepers can be asked about their own line (the verify frame, about four in ten answered).",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "not_before_utc": "2026-12-18T12:00Z",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with every service line from its own page, check-guides, test.js and quotecheck passing, reviewed by an independent reader with corrections verified",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-17T19:23Z",
+   "note": "20:2xZ 17 Dec (cse_014eaiScf2dgJYu4HCzUs43K): today's three new pages are used (#381, drafts eaf412e, #387; owner's page limit of 29 Nov, ops/GOVERNANCE.md line 43), so the task cannot be worked before the next Chicago day. Held as waiting_on_data with its own date instead of status ready: the helper counts every 'ready' task as work now whatever its not_before_utc (loopctl.py status, ready list), which kept Make starting sessions for it. Made ready by the recheck at 12:00Z 18 Dec. 12:1xZ 18 Dec (cse_014eaiSdWv1PtHvYY6zZDtXk): new Chicago day; no new-guide PR or drafts build yet today (0 of 3); made ready.",
+   "result": "Review PR #391 against main from claude/guide-wilmette-who-to-call (from main bded404; build ae33103, corrections 1f6eb1e0 and fc4008af): Who to call in Wilmette. NSSC case management and CCP, Senior HelpLine, Wilmette police counselor and Senior Call-In, library home delivery, APS/IDPH/SLP/ombudsman, ETS with hours and boundaries, Memory Cafe, House of Welcome with rates, respite. New Trier Township site refused automated reading (403), so not described. Checks: test.js 837/837, check-guides 9438/0, citations 9 dead = main 6 + 3 nssc.org 403 to the script (pages open, quotecheck read them), mobile-nav skipped, quotecheck 28/28. Packet: review publish-ready after corrections, two reader checks, Corrections verified. Tests changed: wilmette.gov PRIMARY_HOSTS/NAMED; OWN_SERVICE_SOURCES library entry. Third new page of 18 Dec Chicago.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #391"
+   },
+   "done_utc": "2026-12-18T12:30Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -34720,7 +34734,7 @@
   "picked": "none (monitor pass only)",
   "why": "Night watch: monitoring only; site OK, 0 tour requests, 13 open PRs dirty vs main noted for the package cut; stopped: no-worthwhile-work (window closed); resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1325 done 2026-12-18T12:28Z: Reader check of 1f6eb1e0 (agent in cse_014eaiSdWv1PtHvYY6zZDtXk): 27/27 found; C1, C2, A1 hours, A2, A3 quotations hold; reopened two sentences (ETS gave only …",
+ "last_verified_action": "ACQ-1303 done 2026-12-18T12:30Z: Review PR #391 against main from claude/guide-wilmette-who-to-call (from main bded404; build ae33103, corrections 1f6eb1e0 and fc4008af): Who to call in Wilmet…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35777,25 +35791,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdWv1PtHvYY6zZDtXk",
-   "utc": "2026-12-18T12:28Z",
+   "utc": "2026-12-18T12:30Z",
    "since_utc": "2026-12-18T12:12Z",
    "stock_ready_start": 146,
    "time_s": {
-    "tasks": 368,
+    "tasks": 469,
     "planning": 613
    },
-   "mark_utc": "2026-12-18T12:28:21Z",
+   "mark_utc": "2026-12-18T12:30:02Z",
    "deliverables": [
     "publish_pr:PR #389",
     "publish_pr:PR #390",
     "review_packet:ops/reviews/wilmette-who-to-call.md",
-    "verification:ops/reviews/wilmette-who-to-call.md"
+    "verification:ops/reviews/wilmette-who-to-call.md",
+    "verification:ops/reviews/wilmette-who-to-call.md",
+    "publish_pr:PR #391"
    ],
-   "productive_min": 3,
-   "current": {
-    "what": "ACQ-1326",
-    "since_utc": "2026-12-18T12:28Z"
-   }
+   "productive_min": 5
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -44362,9 +44374,10 @@
      377,
      387,
      389,
-     390
+     390,
+     391
     ],
-    "owner_open": 23,
+    "owner_open": 24,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-18T12:24Z",
     "last_plan_result": "Build lane, 18 Dec: next town pages after Wilmette (PR today), Glenview and Rogers Park (19 Dec). Added Lincolnwood (19 Dec, third page that day) and Northbrook (20 Dec) on diagnosis play (a) and the verify-frame yield (19 of 41); held as waiting_on_data to their day by the three-a-day page limit. …",
