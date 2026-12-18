@@ -34604,10 +34604,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-18T00:31Z",
-  "event": "Make controller: Make timer: recovery/waiting work/wake; GSC payload 16 Dec read",
-  "picked": "ACQ-1309 waiting_on_data",
-  "why": "Worked: lab look queued ACQ-1309 (BAP plate fee, waiting on current source); congregation stock class empty; stopped: no-worthwhile-work; resume: due items 01:00Z"
+  "utc": "2026-12-18T01:59Z",
+  "event": "Make controller: Make timer: recovery, waiting work, wake time or pickup (GSC payload read 16 Dec)",
+  "picked": "ACQ-1310 waiting_on_data (branch 2bf2a77 verified), ACQ-1311 waiting_on_data (branch 22c4e3e verified), ACQ-1312..1321 done, ACQ-1237 done",
+  "why": "Worked: built the stroke and the senior-transportation guides as review branches, each verified by independent readers; PRs held by the 3-new-guides-a-day limit until the next Chicago day; renter-lease demand topic added; PJ13 Bing read (0 pages). stopped: no-worthwhile-work; resume: 12:00Z, open both PRs"
  },
  "last_verified_action": "ACQ-1321 done 2026-12-18T01:56Z: Independent reader (agent with a fresh context, this session) checked the one sentence 2bf2a77 changed: now scoped to Original Medicare, matching medicare.gov …",
  "last_stop": {
@@ -35665,39 +35665,142 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScAxgJM2DEpqHjaG4Q",
-   "utc": "2026-12-18T01:59Z",
-   "since_utc": "2026-12-18T00:56Z",
-   "stock_ready_start": 146,
-   "productive_min": 31,
-   "time_s": {
-    "planning": 258,
-    "tasks": 3356,
-    "lab": 19,
-    "projects": 70,
-    "stock: nothing found": 114
-   },
-   "mark_utc": "2026-12-18T01:59:37Z",
-   "deliverables": [
-    "review_packet:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md",
-    "lab:seekers built task:ACQ-1311, task:ACQ-1310",
-    "correction:ea44cc591be32bd958cf2c759a6f5d5e15ed862c",
-    "verification:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md",
-    "correction:22c4e3e5e566a92a2201b1e2b16544a39ea241f1",
-    "verification:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md",
-    "demand_topic:drafts ae34396",
-    "review_packet:ops/reviews/senior-transportation-evanston.md",
-    "correction:809d2d867ea5d5a21a6f753a7c33f0d3466fc223",
-    "verification:ops/reviews/senior-transportation-evanston.md",
-    "correction:2bf2a77b62cc0b6f34384c4107f476d402342173",
-    "verification:ops/reviews/senior-transportation-evanston.md",
-    "project:PJ13 measure"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScAxgJM2DEpqHjaG4Q",
+    "start_utc": "2026-12-18T00:56Z",
+    "end_utc": "2026-12-18T01:59Z",
+    "launch": "Make timer: recovery, waiting work, wake time or pickup (GSC payload read 16 Dec)",
+    "time_by_kind": {
+     "planning": 4,
+     "tasks": 56,
+     "lab": 0,
+     "projects": 1,
+     "stock: nothing found": 2,
+     "close": 0
+    },
+    "helper": {
+     "calls": 131,
+     "chars": 154660,
+     "status_calls": 4,
+     "status_chars": 66949,
+     "status_file_calls": 1,
+     "status_file_chars": 9961,
+     "refused": 2
+    },
+    "refused_by": {
+     "project-discover: An empty sprint is the record of": 1,
+     "close: OPERATOR STOCK is short by 7 the": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 35827
+    },
+    "outcome": "Worked: built the stroke and the senior-transportation guides as review branches, each verified by independent readers; PRs held by the 3-new-guides-a-day limit until the next Chicago day; renter-lease demand topic added; PJ13 Bing read (0 pages). stopped: no-worthwhile-work; resume: 12:00Z, open both PRs",
+    "done": 11,
+    "changed": 13,
+    "tasks": "ACQ-1310 waiting_on_data (branch 2bf2a77 verified), ACQ-1311 waiting_on_data (branch 22c4e3e verified), ACQ-1312..1321 done, ACQ-1237 done",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-18T02:34Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 6.2,
+    "budget_used_hours_7d": 24.9,
+    "productive_min": 31,
+    "deliverables": [
+     "review_packet:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md",
+     "lab:seekers built task:ACQ-1311, task:ACQ-1310",
+     "correction:ea44cc591be32bd958cf2c759a6f5d5e15ed862c",
+     "verification:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md",
+     "correction:22c4e3e5e566a92a2201b1e2b16544a39ea241f1",
+     "verification:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md",
+     "demand_topic:drafts ae34396",
+     "review_packet:ops/reviews/senior-transportation-evanston.md",
+     "correction:809d2d867ea5d5a21a6f753a7c33f0d3466fc223",
+     "verification:ops/reviews/senior-transportation-evanston.md",
+     "correction:2bf2a77b62cc0b6f34384c4107f476d402342173",
+     "verification:ops/reviews/senior-transportation-evanston.md",
+     "project:PJ13 measure"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "sweeps draft-review +0 and publish-ready +0 (only drafts-only page already in open batch #384); plan build +2; plan search +0 (Medicare cluster worked in #93/#167/#198, AL cost first screen queued ACQ-1025, responsible-party AL already answered); lab calendar (P.A. 104-0589 already read; no NWS winter alert) and seekers (CJE/EPL already contacted); PJ13 step; stock: library class screened, 0 of 2 new domains fit, every other class marked used up 13-18 Dec, stock 146/150; publish/demand/technical/conversion/distribution/partnerships planned by sessions within the last 3 to 12 hours and not re-planned without new evidence; ACQ-848 and ACQ-1009 waiting on the supervising session; renter-lease …",
+    "resume_when": "2026-12-18T12:00Z: new Chicago day; open the stroke and transportation PRs from ops/improve bodies after counting the day's new guides; package cut 14:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 25,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-18T01:59Z",
+      "run": "cse_014eaiScAxgJM2DEpqHjaG4Q",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "seekers",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "calendar"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 146,
+     "ready_end": 146,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-1311",
+      "task:ACQ-1310"
+     ]
+    },
+    "next_work": [
+     "operator stock: short by 7 (first day to fill: 2026-12-22)",
+     "project discovery: lens calendar",
+     "planning: publish, demand, technical, conversion",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbXB5SbUMs1HJyviYk",
     "start_utc": "2026-12-18T00:26Z",
@@ -43854,155 +43957,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSefWxuZSXTzaDCnbG5",
-    "start_utc": "2026-12-14T19:27Z",
-    "end_utc": "2026-12-14T20:29Z",
-    "launch": "completion of cse_014eaiSeuYKY7okLGfg8vXRE",
-    "time_by_kind": {
-     "lab": 7,
-     "lab: nothing found": 54,
-     "tasks": 0,
-     "planning": 1,
-     "close": 0
-    },
-    "helper": {
-     "calls": 55,
-     "chars": 116800,
-     "status_calls": 4,
-     "status_chars": 60922,
-     "refused": 6
-    },
-    "refused_by": {
-     "project-discover: An empty sprint is the record of": 5,
-     "close: THE LAB IS OPEN a lens is": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "outreach"
-     ],
-     "annex_chars": 20256
-    },
-    "outcome": "Worked: built ACQ-1069, a helper proposal and Tue's 50-email block; 5 empty lab looks; stopped: handover; resume: operator stock and monitor 21:43Z",
-    "done": 0,
-    "changed": 5,
-    "tasks": "ACQ-1069 waiting_on_data (added, held to 15 Dec 12:00Z)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T21:43Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 7.4,
-    "budget_used_hours_7d": 27.3,
-    "productive_min": 56,
-    "deliverables": [
-     "lab:operations built packet:ops/improve/proposals/2026-12-14-empty-sprint-minutes-floor.md",
-     "lab:search-demand built task:ACQ-1069"
-    ],
-    "stop_reason": "handover",
-    "considered": "event waits ACQ-890/914/1009/1013/1019: no answers to apply. Lab: operations built the proposal on the empty-sprint minutes floor (41 refusals in 24 h); competitors empty after three outside looks (APFM, Hebrew SeniorLife, Sunrise; Belmont Glenview, Three Crowns Park, North Shore Place, Brookdale Northbrook; seniorliving.org, carescout, City of Evanston, IDoA): every fitting practice already live; objectives empty (curl checks of placements); search-demand built ACQ-1069; assumptions empty (local news, 429s); channels empty (City pages' keeper already in the work); partners empty (Gmail: 0 organisation replies, 0 tour requests). Sweep operator-next: Tue 15 Dec block consolidated. Stock rest…",
-    "resume_when": "now: operator stock batch (short by 36), then monitor at 21:43Z",
-    "sweep_due_left": [],
-    "sessions_24h": 42,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "partners",
-       "project": null
-      },
-      {
-       "lens": "channels",
-       "project": null
-      },
-      {
-       "lens": "assumptions",
-       "project": null
-      },
-      {
-       "lens": "search-demand",
-       "project": null
-      },
-      {
-       "lens": "objectives",
-       "project": null
-      },
-      {
-       "lens": "competitors",
-       "project": null
-      },
-      {
-       "lens": "operations",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "conversion"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 226,
-     "ready_end": 226,
-     "target": 250,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 3,
-     "empty_minutes": 31,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "task:ACQ-1069",
-      "packet:ops/improve/proposals/2026-12-14-empty-sprint-minutes-floor.md"
-     ]
-    },
-    "next_work": [
-     "operator stock: short by 36 (first day to fill: 2026-12-21)",
-     "project discovery: lens conversion",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-18T00:31Z",
-   "eligible_now": 5,
+   "written_utc": "2026-12-18T01:59Z",
+   "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-18T01:00Z",
-     "what": "project step"
-    },
-    {
-     "utc": "2026-12-18T01:25Z",
-     "what": "sweep angle draft-review"
-    },
-    {
-     "utc": "2026-12-18T01:25Z",
-     "what": "sweep angle publish-ready"
-    },
     {
      "utc": "2026-12-18T02:34Z",
      "what": "sweep angle asset-gaps"
@@ -44014,6 +43974,18 @@
     {
      "utc": "2026-12-18T04:00Z",
      "what": "night watch: monitoring pass"
+    },
+    {
+     "utc": "2026-12-18T05:57Z",
+     "what": "sweep angle seasonal"
+    },
+    {
+     "utc": "2026-12-18T06:01Z",
+     "what": "sweep angle page-ladder"
+    },
+    {
+     "utc": "2026-12-18T08:44Z",
+     "what": "monitor"
     }
    ]
   },
@@ -44116,7 +44088,7 @@
    "merged_utc": "2026-12-17T15:30Z",
    "supervisor_note": "2026-12-17T15:30Z supervising session: #383 was merged as #385 without #384 (a list naming establishments in five neighbouring towns: the owner's yes is needed, as its own text says) and without #378 (what the State's record says about the four named Evanston establishments, in the title, the first lines and each row: the owner decides). #385 = #383's branch at ff8eefbf plus one ordinary revert of the merge of #378 (d1a41016); main bded404f, tree 6199c8ee = the tree my suites and browser gate ran on. #383 is closed. Both held pull requests stay open and are in excluded until the owner answers line D; do not open their changes as other pull requests."
   },
-  "next_discovery": "Next: ACQ-1237 and a project step at 18 Dec 01:00Z (ACQ-1237 still blocked: DEMAND Open full; Evanston RLTO and ilga unreadable from here), sweeps draft-review and publish-ready at 01:25Z, package cut 14:00Z. Waiting on Joseph or the supervising session: ACQ-848, ACQ-1009. For the supervising session: the Airtable Control row shows a check field saying PROCEDURE LENGTH IS 31559, VERIFIED CORE HAS 28860; and the lab-look 10-minute floor refused a look that read 12+ outside pages in about 3 minutes of wall-clock time.",
+  "next_discovery": "From 12:00Z 18 Dec: open the two verified guide PRs held by the daily limit (stroke: claude/guide-stroke-assisted-living-illinois 22c4e3e, ACQ-1311; transportation: claude/guide-senior-transportation-evanston 2bf2a77, ACQ-1310; bodies in ops/improve/) after counting the day's new guides; sweeps asset-gaps and live-accuracy due 02:34Z; package cut 14:00Z. Waiting on the supervising session: ACQ-848 (post slots) and ACQ-1009 (tour-form view tag decision).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
