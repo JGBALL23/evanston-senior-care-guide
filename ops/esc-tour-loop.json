@@ -35591,10 +35591,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-18T20:35Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-1351 done, ACQ-1352 done, ACQ-1353 done, ACQ-1354 ready",
-  "why": "Worked: monitor found package #392 merged and live, #378/#391 conflicting; re-cut Wilmette page as PR #417; since_last tool built; stopped: context-full; resume: next session takes ACQ-1354"
+  "utc": "2026-12-18T20:47Z",
+  "event": "Make controller: completion of cse_014eaiSf2zYW9xjs1JHX4XE3",
+  "picked": "ACQ-1354 done, ACQ-1355 done",
+  "why": "Worked: #378 re-cut from main as PR #418 (reader verified); lab look: no town beyond Evanston in search yet; revenue work skipped, routine text does not name the private table; stopped: no-worthwhile-work; resume: 19 Dec 12:00Z"
  },
  "last_verified_action": "ACQ-1354 done 2026-12-18T20:45Z: #392 did not supersede #378. Main's licensed-list guide is still #378's base text: no memory-care sentence and no title change. #378 became dirty only from nei…",
  "last_stop": {
@@ -36653,26 +36653,146 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbpPBjMbej5UWtqsEa",
-   "utc": "2026-12-18T20:47Z",
-   "since_utc": "2026-12-18T20:35Z",
-   "stock_ready_start": 106,
-   "productive_min": 3,
-   "deliverables": [
-    "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
-    "publish_pr:PR #418"
-   ],
-   "time_s": {
-    "tasks": 614,
-    "planning": 29,
-    "lab: nothing found": 86
-   },
-   "mark_utc": "2026-12-18T20:47:09Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-18T20:31Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbpPBjMbej5UWtqsEa",
+    "start_utc": "2026-12-18T20:35Z",
+    "end_utc": "2026-12-18T20:47Z",
+    "launch": "completion of cse_014eaiSf2zYW9xjs1JHX4XE3",
+    "time_by_kind": {
+     "tasks": 10,
+     "planning": 0,
+     "lab: nothing found": 1,
+     "close": 1
+    },
+    "helper": {
+     "calls": 34,
+     "chars": 179968,
+     "status_calls": 3,
+     "status_chars": 103263,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 1
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 44 the": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 35006
+    },
+    "outcome": "Worked: #378 re-cut from main as PR #418 (reader verified); lab look: no town beyond Evanston in search yet; revenue work skipped, routine text does not name the private table; stopped: no-worthwhile-work; resume: 19 Dec 12:00Z",
+    "done": 2,
+    "changed": 4,
+    "tasks": "ACQ-1354 done, ACQ-1355 done",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-19T00:58Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 4.6,
+    "budget_used_hours_7d": 22.5,
+    "productive_min": 3,
+    "deliverables": [
+     "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
+     "publish_pr:PR #418"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "By the numbers: 112 qualified visitors in 28 days (about 13 a week), 6 tour-form views, 0 inquiries, Search Console 22 clicks on 5,405 impressions. Evanston decision queries sit at positions 56 to 90. No query names any other town (16 Dec read, 107 queries). Weighed: (a) revenue (MODEL), which needs the owner to name the private table in the routine text; (b) GEOGRAPHY, which has no search signal yet, read today and recorded in the ledger; (c) more town pages, but the owner's limit of three new guides a day is used for 18 Dec, and Glenview, Lincolnwood and Rogers Park are queued for 19 Dec; (d) more first emails, but EMAIL-OFFER is a failed hypothesis (about 1 visitor per 50 to 100 sends) a…",
+     "open": {
+      "operator stock": {
+       "basis": "low-value",
+       "why": "21 and 22 Dec are full (50 each); 23 Dec is short. Every class on the barely-worked list gave nothing between 13 and 18 Dec, and first-contact emails measured about one visitor per 50 to 100 sends. The frame that works …"
+      },
+      "project discovery": {
+       "basis": "needs-evidence",
+       "why": "This session's lab look (lens objectives) found the open tests waiting on dated reads (21 to 30 Dec), and GEOGRAPHY has no signal yet. A new project now would duplicate PJ06, PJ12, PJ14 or TOWN-PAGES before their reads."
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "distribution and search were planned again this session with +0: no new Search Console read since 16 Dec, no new per-tag row, no new organisation reply in Gmail since 15:24Z. partnerships: the same Gmail check, nothing …"
+      },
+      "backlog discovery": {
+       "basis": "owner-approval",
+       "why": "The build lane's next pages are capped for today by the owner's three-a-day rule and queued for 19 Dec 12:00Z. 25 build and 15 search PRs wait on the owner's merge, and a second change to a pending element is not planne…"
+      }
+     }
+    },
+    "considered": "ACQ-1354 re-cut (done, PR #418); ACQ-1355 reader (done); plan distribution +0 and search +0 (evidence unchanged since 20:29Z); partnerships: Gmail checked, nothing new; lab lens objectives (GEOGRAPHY read, ledger updated); stock: judged low-value (classes used up, 21-22 Dec full); MODEL/private table: skipped, routine text does not name it (addendum 18 Dec); build: owner's 3-a-day limit used, ACQ-1307/1308/1323 at 19 Dec 12:00Z; ACQ-848 and ACQ-1009 wait on the owner",
+    "resume_when": "19 Dec 12:00Z window opens: build tasks ACQ-1307, ACQ-1308 and ACQ-1323 become workable; sweeps draft-review and publish-ready at 00:58Z",
+    "sweep_due_left": [],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-18T20:47Z",
+      "run": "cse_014eaiSbpPBjMbej5UWtqsEa",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "objectives",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "retrospective"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 1,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens retrospective",
+     "planning: build, publish, demand, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSf2zYW9xjs1JHX4XE3",
     "start_utc": "2026-12-18T20:26Z",
@@ -45025,120 +45145,11 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScu1mPqg7NDDiYtPvs",
-    "start_utc": "2026-12-15T14:26Z",
-    "end_utc": "2026-12-15T15:02Z",
-    "launch": "completion of cse_014eaiSerFdM14qcbzYGKjGn",
-    "time_by_kind": {
-     "projects": 11,
-     "tasks": 18,
-     "planning": 0,
-     "close": 7
-    },
-    "helper": {
-     "calls": 55,
-     "chars": 99652,
-     "status_calls": 2,
-     "status_chars": 40517,
-     "refused": 3
-    },
-    "refused_by": {
-     "start (annex not read)": 1,
-     "show: not found PJ30": 1,
-     "close: work that belongs in today s package": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "package",
-      "review"
-     ],
-     "annex_chars": 30058
-    },
-    "outcome": "Worked: new guide PR #339 (who qualifies for assisted living) and publish batch #340 (younger-onset dementia), reader-checked; #340 in package #328 (7th cut), #339 out pending fix ACQ-1113; stopped: context-full",
-    "done": 5,
-    "changed": 11,
-    "tasks": "ACQ-1056 done, ACQ-1109 done, ACQ-1110 done, ACQ-1111 done, ACQ-1112 done, ACQ-1113 queued",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-15T15:57Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.8,
-    "budget_used_hours_7d": 26.3,
-    "productive_min": 13,
-    "deliverables": [
-     "project:PJ30 search",
-     "project:PJ05 measure",
-     "project:PJ08 measure",
-     "review_packet:ops/reviews/who-qualifies-for-assisted-living-illinois.md",
-     "verification:ops/reviews/who-qualifies-for-assisted-living-illinois.md",
-     "publish_pr:PR #339",
-     "verification:ops/reviews/younger-onset-dementia-care-illinois.md",
-     "publish_pr:PR #340"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: large build-guides.py diffs and merges, four reader briefs and reports, the package recut and 24 suites; no meter shown. Projects PJ30, PJ05, PJ08: waiting to 16 Dec 12:00Z (15 Dec PR allowance used by #329-#338). Sweeps draft-review and publish-ready done; asset-gaps, demand-questions, live-accuracy, search-console left for the next session. Package: seventh cut done at 15:02Z. Plan, frontier, stock, project discovery not due.",
-    "resume_when": "now: sweeps asset-gaps, demand-questions, live-accuracy and search-console are due; ACQ-1113 after #328 merges",
-    "sweep_due_left": [
-     "asset-gaps",
-     "demand-questions",
-     "live-accuracy",
-     "search-console"
-    ],
-    "sessions_24h": 33,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 3,
-    "stock": {
-     "ready_start": 248,
-     "ready_end": 248,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 5,
-     "empty_minutes": 58,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "ready tasks: ACQ-1113",
-     "rechecks: ACQ-076, ACQ-497, ACQ-500",
-     "scouts: SC6",
-     "sweep angles: asset-gaps, demand-questions, live-accuracy, search-console"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-18T20:35Z",
-   "eligible_now": 5,
+   "written_utc": "2026-12-18T20:47Z",
+   "eligible_now": 4,
    "next_due": [
     {
      "utc": "2026-12-19T00:58Z",
@@ -45222,7 +45233,7 @@
    "merged_utc": "2026-12-18T15:17Z",
    "supervisor_note": "2026-12-18T15:17Z merged by the supervising session at the cut's own head 3d593286 (main 25d2e8b2, tree c7c5ddff = the tree my suites, browser gate, quotation and number checks ran on); live 15:31Z. #391 waits for the next package."
   },
-  "next_discovery": "Next: project-discovery lens operations at 20:15Z and the monitor at 20:58Z; the 19 Dec package cut at 14:00Z carries ACQ-1009 (tour-form source tag). Waiting on Joseph or the supervising session: ACQ-848 (Facebook test-post yield).",
+  "next_discovery": "Next: at 19 Dec 12:00Z the build tasks ACQ-1307, ACQ-1308 and ACQ-1323 (town pages) become workable; sweeps draft-review and publish-ready at 00:58Z; the 23 Dec stock is short by 44. Waiting on Joseph: PR #418 (supersedes #378), ACQ-848, ACQ-1009, and the routine-text edit that would open revenue work in the private table.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
