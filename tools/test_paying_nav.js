@@ -16,7 +16,8 @@
      lines, the worksheet marked optional;
    - the families of the brief, rendered;
    - privacy: no storage, no cookie, nothing written to the address, and the
-     only requests are the two unchanged beacons, with no parameters;
+     only requests are the two unchanged beacons, whose one parameter is the
+     arrival channel ?s=, read the way app.js reads it (13 Dec 2026);
    - the descriptions of the tool in index.html, app.js and build-guides.py
      describe the new tool, and "Nothing is decided and no financial details
      are asked for." stands word for word.
@@ -170,6 +171,24 @@ const fetches = [...read("paying-nav.js").matchAll(/fetch\(([^,)]+)/g)].map((m) 
 ok(fetches.length === 1 && fetches[0] === "path", "one fetch, for the beacons only");
 ok(JSON.stringify(NAV.BEACONS) === JSON.stringify({ "pay-nav-started": "/t/pay-nav-started.txt", "pay-nav-completed": "/t/pay-nav-completed.txt" }), "the two beacons are unchanged, with no parameters");
 for (const b of Object.values(NAV.BEACONS)) ok(fs.existsSync(path.join(ROOT, "_dist", b)), "beacon file exists: " + b);
+/* 13 Dec 2026, tracking fix (task ACQ-1007): both beacons carry the arrival
+   channel as ?s=, the same token app.js sends with landed, completed and
+   planSubmit, so the tool's starts can be read per post and email tag. */
+const fakeWin = (search, referrer) => ({ location: { search, hostname: "evanstonseniorcareguide.com" }, document: { referrer: referrer || "" } });
+ok(NAV.beaconUrl("pay-nav-started", fakeWin("?ref=fb-evsk-0107-pay", "")) === "/t/pay-nav-started.txt?s=fb-evsk-0107-pay", "a tagged arrival's start beacon carries its tag");
+ok(NAV.beaconUrl("pay-nav-completed", fakeWin("?ref=fb-evsk-0107-pay", "")) === "/t/pay-nav-completed.txt?s=fb-evsk-0107-pay", "a tagged arrival's completed beacon carries its tag");
+ok(NAV.beaconUrl("pay-nav-started", fakeWin("", "")) === "/t/pay-nav-started.txt?s=direct", "a direct arrival's start beacon carries s=direct");
+ok(NAV.beaconUrl("pay-nav-started", fakeWin("?utm_source=News Letter!", "")) === "/t/pay-nav-started.txt?s=newsletter", "utm_source wins and is sanitised as in app.js");
+ok(NAV.beaconUrl("pay-nav-started", fakeWin("", "https://www.facebook.com/some/post")) === "/t/pay-nav-started.txt?s=facebook", "an outside referrer gives its host label only, never the URL");
+ok(NAV.beaconUrl("pay-nav-started", fakeWin("", "https://evanstonseniorcareguide.com/guides/")) === "/t/pay-nav-started.txt?s=direct", "a same-site referrer is direct");
+ok(NAV.beaconUrl("pay-nav-started", fakeWin("?ref=" + "a".repeat(40), "")).endsWith("?s=" + "a".repeat(24)), "the tag is capped at 24 characters");
+ok(NAV.beaconUrl("pay-nav-started", null) === "/t/pay-nav-started.txt?s=direct", "no window: s=direct, no error");
+ok(NAV.beaconUrl("bogus", fakeWin("", "")) === null, "only the two beacons exist");
+ok(/const path = beaconUrl\(name, root\);/.test(read("paying-nav.js")), "beacon() fetches the tagged URL");
+{ const app = read("app.js"); const nav = read("paying-nav.js");
+  const body = (s, from) => s.slice(s.indexOf("const params = new URLSearchParams", s.indexOf(from)), s.indexOf("return clean || \"direct\";", s.indexOf(from)));
+  const norm = (s) => s.replace("w.document && w.document.referrer", "document.referrer").replace("new URL(w.document.referrer)", "new URL(document.referrer)").replace(/\bw\./g, "window.").replace(/\s+/g, " ").trim();
+  ok(norm(body(nav, "function channel(w)")) === norm(body(app, "function channel()")), "the tool reads the channel the same way app.js does"); }
 ok(!/tour|westminster/i.test(read("paying-nav.js").replace(/\/\*[\s\S]*?\*\//g, "")), "no tour link or Westminster Place in the tool's code");
 
 /* 5. The assessment's entry button still carries its care type. */
