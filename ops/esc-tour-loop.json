@@ -34896,10 +34896,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-18T15:35Z",
-  "event": "Make controller: Make timer: recovery, waiting work, wake time or pickup (payload carried the 16 Dec Search Console read)",
-  "picked": "none queued; lab assumptions recorded; plan demand +0, conversion +0; stock verify-our-line +2, aging-in-place village empty",
-  "why": "Worked: assumption 7 tested (1 of 3 checkable yeses placed; placement_watch 2 of 16), 2 verify emails for the rides guide live in #392, library reply draft; stopped: no-worthwhile-work; resume: 17:59Z sweep or a reply"
+  "utc": "2026-12-18T16:13Z",
+  "event": "Make controller: Make timer: recovery, waiting work, wake time or pickup (GSC read 2026-12-16, unchanged)",
+  "picked": "ACQ-1328 done (PR #393), ACQ-1329 done, ACQ-1330 done, ACQ-1331 done",
+  "why": "Worked: review PR #393 (Skokie page gains North Shore Senior Center caregiver line; Morton Grove respite scope fixed), all commits reader-verified; NSSC 'correction is live' reply for operator; stopped: no-worthwhile-work; resume: 17:59Z sweep operator-next"
  },
  "last_verified_action": "ACQ-1330 done 2026-12-18T16:12Z: Fresh reader (agent in cse_014eaiScjHNKwz4Pu9cdu7ef) checked 4840c4b on PR #393: respite sentence now matches the NSSC source's scope (primary caregiver of an …",
  "last_stop": {
@@ -35957,31 +35957,135 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScjHNKwz4Pu9cdu7ef",
-   "utc": "2026-12-18T16:13Z",
-   "since_utc": "2026-12-18T15:56Z",
-   "stock_ready_start": 148,
-   "time_s": {
-    "planning": 207,
-    "lab": 131,
-    "discovery": 42,
-    "tasks": 637,
-    "stock: nothing found": 37
-   },
-   "mark_utc": "2026-12-18T16:13:34Z",
-   "productive_min": 6,
-   "deliverables": [
-    "lab:partners built packet:ops/proposals/reply-nssc-correction-live-2026-12-18.md",
-    "verification:ops/reviews/live/skokie-who-to-call.md",
-    "pr:393",
-    "verification:ops/reviews/live/morton-grove-who-to-call.md",
-    "verification:ops/reviews/live/skokie-who-to-call.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScjHNKwz4Pu9cdu7ef",
+    "start_utc": "2026-12-18T15:56Z",
+    "end_utc": "2026-12-18T16:13Z",
+    "launch": "Make timer: recovery, waiting work, wake time or pickup (GSC read 2026-12-16, unchanged)",
+    "time_by_kind": {
+     "planning": 3,
+     "lab": 2,
+     "discovery": 1,
+     "tasks": 11,
+     "stock: nothing found": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 69,
+     "chars": 126397,
+     "status_calls": 3,
+     "status_chars": 43012,
+     "status_file_calls": 2,
+     "status_file_chars": 19747,
+     "refused": 3
+    },
+    "refused_by": {
+     "show: not found ACQ 1328": 1,
+     "close: OPERATOR STOCK is short by 49 the": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 35827
+    },
+    "outcome": "Worked: review PR #393 (Skokie page gains North Shore Senior Center caregiver line; Morton Grove respite scope fixed), all commits reader-verified; NSSC 'correction is live' reply for operator; stopped: no-worthwhile-work; resume: 17:59Z sweep operator-next",
+    "done": 4,
+    "changed": 8,
+    "tasks": "ACQ-1328 done (PR #393), ACQ-1329 done, ACQ-1330 done, ACQ-1331 done",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-18T17:59Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 2.3,
+    "budget_used_hours_7d": 23.0,
+    "productive_min": 6,
+    "deliverables": [
+     "lab:partners built packet:ops/proposals/reply-nssc-correction-live-2026-12-18.md",
+     "verification:ops/reviews/live/skokie-who-to-call.md",
+     "pr:393",
+     "verification:ops/reviews/live/morton-grove-who-to-call.md",
+     "verification:ops/reviews/live/skokie-who-to-call.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "plan: distribution +0 (no new post evidence; Gmail 1d read), search +0 (same GSC read as five earlier passes), partnerships +0 (Wilmette club 550 5.4.1 already closed by supervisor; its form is behind reCAPTCHA); build/publish/demand/technical/conversion planned +0 earlier today with no new evidence since; event waits ACQ-848 and ACQ-1009 wait on Joseph/supervisor; stock short 49: verify-our-line screened empty this session (all organisations on live pages already written to), township/village/retiree-club classes screened empty today by other sessions, no new list or route; lab look partners recorded (placements 2 of 16 unchanged; NSSC loop closed); explore quality: Skokie caregiver gap le…",
+    "resume_when": "17:59Z sweep angle operator-next; 19:03Z search-console angle; a new Search Console read, an organisation reply, or a merge of #393",
+    "sweep_due_left": [],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 1,
+     "avenue_classes": [
+      "quality"
+     ],
+     "tasks_added": 1,
+     "concluded": {
+      "utc": "2026-12-18T16:13Z",
+      "run": "cse_014eaiScjHNKwz4Pu9cdu7ef",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "partners",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "channels"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 148,
+     "ready_end": 101,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "packet:ops/proposals/reply-nssc-correction-live-2026-12-18.md"
+     ]
+    },
+    "next_work": [
+     "operator stock: short by 49 (first day to fill: 2026-12-22)",
+     "project discovery: lens channels",
+     "planning: build, publish, demand, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSe2s5bHRjWBTYRown9",
     "start_utc": "2026-12-18T15:26Z",
@@ -44155,107 +44259,10 @@
     },
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScwgkDeiH8fHPeAhTT",
-    "start_utc": "2026-12-15T00:09Z",
-    "end_utc": "2026-12-15T00:14Z",
-    "launch": "completion of cse_014eaiSbYQVP1qBpmxiGJoYR",
-    "time_by_kind": {
-     "tasks": 5,
-     "close": 0
-    },
-    "helper": {
-     "calls": 15,
-     "chars": 63603,
-     "status_calls": 2,
-     "status_chars": 34915,
-     "refused": 2
-    },
-    "refused_by": {
-     "pool-add: True": 1,
-     "close: backlog discovery is due and this session": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "fallback",
-      "outreach"
-     ],
-     "annex_chars": 23294
-    },
-    "outcome": "Worked: ACQ-1074, 6 in-thread follow-ups naming ranked never-sent guides to ombudsman and SHIP offices, first on 16 Dec; stopped: no-worthwhile-work; resume: sweep angles from 01:28Z",
-    "done": 1,
-    "changed": 1,
-    "tasks": "ACQ-1074 done",
-    "next": "no",
-    "wake_minutes": 44,
-    "next_due_utc": "2026-12-15T01:28Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 11.0,
-    "budget_used_hours_7d": 27.6,
-    "productive_min": 5,
-    "deliverables": [
-     "email_draft:ops/proposals/ranked-pages-followups-2026-12-15.md (em-1216z01 to z06)"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ACQ-1074 done; plan not due (cooldown to 01:57Z); sweep.due empty (asset-gaps 01:28Z, live-accuracy 01:33Z, draft-review and publish-ready 02:40Z); frontier not due; projects none due; project discovery not due (calendar lens empty 00:08Z); stock not due (242 ready); package not due (12:00Z); event waits ACQ-890, 914, 1009, 1013, 1019 wait on the supervising session; part 3 of ACQ-1074 already searched SHIP sites, CCUs and memory cafes near Evanston (none new)",
-    "resume_when": "2026-12-15T01:28Z sweep angle asset-gaps",
-    "sweep_due_left": [],
-    "sessions_24h": 40,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-15T00:14Z",
-      "run": "cse_014eaiScwgkDeiH8fHPeAhTT",
-      "explorations": 0,
-      "avenue_classes": [],
-      "tasks_added": 0,
-      "skipped": "addendum of 15 Dec 00:08Z (capacity, not a quota): with nothing eligible close at once, never a filler task or a second look at searched ground; 13 fallback avenues of 12-13 Dec added 0-1 each and th…",
-      "rest_hours": 12
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 242,
-     "ready_end": 248,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 5,
-     "empty_minutes": 58,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-18T15:35Z",
+   "written_utc": "2026-12-18T16:13Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -44376,7 +44383,7 @@
    "merged_utc": "2026-12-18T15:17Z",
    "supervisor_note": "2026-12-18T15:17Z merged by the supervising session at the cut's own head 3d593286 (main 25d2e8b2, tree c7c5ddff = the tree my suites, browser gate, quotation and number checks ran on); live 15:31Z. #391 waits for the next package."
   },
-  "next_discovery": "Next: sweep operator-next 17:59Z, search-console 19:03Z, project discovery (operations) 20:15Z, monitor 20:58Z. Stock for Wed 23 Dec is 2 short (48 of 50); verify replies from HFS and Pace (em-1223v01/v02) become same-day PRs to the rides guide. Waiting on Joseph: decision C (ACQ-1009 tour-form views by source) and ACQ-848 (supervisor yield check).",
+  "next_discovery": "Next: 17:59Z sweep operator-next, 19:03Z search-console angle, lab lens channels; PR #393 (Skokie caregiver line, Morton Grove respite scope) fully reader-verified for the next package; NSSC closing reply ready for the operator. Waiting on Joseph: ACQ-848 (after-holiday post slots), ACQ-1009 (tour-form source tags).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
