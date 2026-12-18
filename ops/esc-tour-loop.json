@@ -511,25 +511,6 @@
    "priority": 2,
    "found_utc": "2026-12-18T12:23Z",
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
-  },
-  {
-   "id": "ACQ-1359",
-   "task": "Prepare one post text for the operator for the public Facebook group 'Celebrate Skokie' (group:396381339860593, about 8.6K members) that points Skokie families to the live page 'Who to call in Skokie when an older parent needs help' (/guides/skokie-who-to-call/, live since 17 Dec 2026). The group's rule read on 12 Dec 2026 was 'every post must be about Skokie itself; no place for a general guide': the town page now makes a post about Skokie itself possible. Written under ANNEX outreach (disclosure from ops/operator/disclosure-policy.md, tag, checked through ops/operator/disclosure_check.py), with the instruction that the operator re-reads the group's rules and asks the admins first if a business tie needs approval; entered in ops/growth.json and ops/operator/NEXT.md. Not posted by the worker.",
-   "workstream": "distribution",
-   "lane": "distribution",
-   "source": "plan",
-   "key": "distribution:celebrate-skokie-town-page",
-   "evidence": "ops/state.json venue group:396381339860593 (rules read 12 Dec 2026: Skokie-only posts); ledger FB-LINK-POSTS reopen_when 'A new town page gives a local landing for a group not yet posted to'; skokie-who-to-call live 17 Dec 2026 (package #385); ledger OTHER-LANGUAGES: Skokie 13,981 residents aged 65+ (ACS).",
-   "expected_tour_acquisition_value": "Reaches Skokie households (next to Evanston) in a group of about 8.6K members never posted to; FB link posts gave 34 of 112 qualified visits in 28 days; a local who-to-call page is the tour path's first step for a family starting to look.",
-   "impact": 3,
-   "confidence": 2,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "One post text in ops/proposals, passed by disclosure_check.py, entered in growth.json (ready) and NEXT.md with the admin-check instruction; or a verdict that the group's current public rules exclude it.",
-   "score": 6.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-18T21:43Z"
   }
  ],
  "completed": [
@@ -35717,6 +35698,38 @@
    },
    "done_utc": "2026-12-18T21:16Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1359",
+   "task": "Prepare one post text for the operator for the public Facebook group 'Celebrate Skokie' (group:396381339860593, about 8.6K members) that points Skokie families to the live page 'Who to call in Skokie when an older parent needs help' (/guides/skokie-who-to-call/, live since 17 Dec 2026). The group's rule read on 12 Dec 2026 was 'every post must be about Skokie itself; no place for a general guide': the town page now makes a post about Skokie itself possible. Written under ANNEX outreach (disclosure from ops/operator/disclosure-policy.md, tag, checked through ops/operator/disclosure_check.py), with the instruction that the operator re-reads the group's rules and asks the admins first if a business tie needs approval; entered in ops/growth.json and ops/operator/NEXT.md. Not posted by the worker.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "distribution:celebrate-skokie-town-page",
+   "evidence": "ops/state.json venue group:396381339860593 (rules read 12 Dec 2026: Skokie-only posts); ledger FB-LINK-POSTS reopen_when 'A new town page gives a local landing for a group not yet posted to'; skokie-who-to-call live 17 Dec 2026 (package #385); ledger OTHER-LANGUAGES: Skokie 13,981 residents aged 65+ (ACS).",
+   "expected_tour_acquisition_value": "Reaches Skokie households (next to Evanston) in a group of about 8.6K members never posted to; FB link posts gave 34 of 112 qualified visits in 28 days; a local who-to-call page is the tour path's first step for a family starting to look.",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "One post text in ops/proposals, passed by disclosure_check.py, entered in growth.json (ready) and NEXT.md with the admin-check instruction; or a verdict that the group's current public rules exclude it.",
+   "score": 6.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-18T21:43Z",
+   "result": "Post text P-SKOKIE prepared for Celebrate Skokie (public, about 8.6K members, never posted to; rule read 12 Dec: posts about Skokie only). It points to the Skokie who-to-call page (live 17 Dec), with facts re-read on the live page today and the Facebook default disclosure line; disclosure_check --kind fb PASS. Entered in growth.json (ready) and NEXT.md section 1 with the instruction to re-read the group's rules and ask the admins first if needed. Not posted (operator ships). Read at +48 h after posting: tagged genuine visitors, assessment starts, tour-form views.",
+   "deliverable": {
+    "type": "post_text",
+    "ref": "ops/proposals/P-SKOKIE-2026-12-18.md"
+   },
+   "sources": [
+    "https://evanstonseniorcareguide.com/guides/skokie-who-to-call/ (read 18 Dec 2026)",
+    "ops/state.json venue group:396381339860593",
+    "ops/operator/disclosure-policy.md"
+   ],
+   "lesson": "A town page reopens a town group whose rule is 'about this town only'; the operator confirms the rule on the day.",
+   "done_utc": "2026-12-18T21:44Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -35727,7 +35740,7 @@
   "picked": "ACQ-1356 done, ACQ-1357 done, ACQ-1358 done",
   "why": "Worked: compounding report tool, employer eldercare screen (failed hypothesis), Skokie other-language evidence (watch); stopped: no-worthwhile-work; resume: next Search Console read or reads of 21-26 Dec"
  },
- "last_verified_action": "ACQ-1358 done 2026-12-18T21:16Z: ACS 2024 5-yr B16004 (re-read via Census Reporter API): Skokie 13,981 aged 65+, only 7,915 English-only; ~6,066 speak another language, ~1,400 English not well…",
+ "last_verified_action": "ACQ-1359 done 2026-12-18T21:44Z: Post text P-SKOKIE prepared for Celebrate Skokie (public, about 8.6K members, never posted to; rule read 12 Dec: posts about Skokie only). It points to the Sko…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36785,17 +36798,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeZY3PGqYdoQMgbdkF",
-   "utc": "2026-12-18T21:43Z",
+   "utc": "2026-12-18T21:44Z",
    "since_utc": "2026-12-18T21:41Z",
    "stock_ready_start": 106,
-   "current": {
-    "what": "discover:model",
-    "since_utc": "2026-12-18T21:42Z"
-   },
    "time_s": {
-    "planning": 139
+    "planning": 139,
+    "tasks": 43
    },
-   "mark_utc": "2026-12-18T21:43:19Z"
+   "mark_utc": "2026-12-18T21:44:02Z",
+   "productive_min": 0,
+   "deliverables": [
+    "post_text:ops/proposals/P-SKOKIE-2026-12-18.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-18T20:31Z"

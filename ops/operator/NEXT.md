@@ -12,6 +12,9 @@ YIELD CHECK, 14 Dec 2026 00:40Z (worker cse_014eaiSbyLRym2fvkhSnEMaq, angles ope
 
 ## 1. POST (one a Chicago day, 9:00 to 19:00 Chicago, the group's rules read again on the day)
 
+NEW, 18 Dec 2026 (worker cse_014eaiSeZY3PGqYdoQMgbdkF, ACQ-1359): P-SKOKIE, a post for Celebrate Skokie (8.6K members, never posted to; its rule takes posts about Skokie only, and the Skokie town page now gives one). Text in ops/proposals/P-SKOKIE-2026-12-18.md and growth.json (P-SKOKIE). Re-read the group's rules on the day; ask the admins first if they require it. Tag fb-csk-<MMDD>. Any free post day; it does not replace a planned slot.
+
+
 | Day | Tag | Group | Why this post now |
 |---|---|---|---|
 | Sat 12 Dec | none | | No group was open. fb-nsh-1210 was approved by the North Shore admins on 11 Dec (visible by 22:15Z, state.json posts); nothing is pending there now, so the 18 Dec post's condition is met. Its +48 h read (13 Dec 22:15Z, worker 14 Dec 00:40Z): 0 genuine visitors with the tag in the monitors' records and in Netlify's last 24 hours. |
