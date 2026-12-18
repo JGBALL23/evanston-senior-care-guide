@@ -530,6 +530,21 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-18T19:10Z"
+  },
+  {
+   "id": "ACQ-1349",
+   "task": "Verify the sentences commit 2b791f4 on branch claude/caregiver-guide-older-parents-disability changed in illinois-family-caregiver-support-program (independent reader).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:illinois-family-caregiver-support-program:2b791f4",
+   "priority": 1,
+   "evidence": "commit 2b791f4 on claude/caregiver-guide-older-parents-disability (ACQ-1347)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-18T19:23Z"
   }
  ],
  "completed": [
@@ -35355,6 +35370,32 @@
     "ref": "PR #407 commit e2be688"
    },
    "done_utc": "2026-12-18T18:55Z"
+  },
+  {
+   "id": "ACQ-1348",
+   "task": "Verify the sentences commit 96c64c1 on branch claude/caregiver-guide-older-parents-disability changed in illinois-family-caregiver-support-program (independent reader).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:illinois-family-caregiver-support-program:96c64c1",
+   "priority": 1,
+   "evidence": "commit 96c64c1 on claude/caregiver-guide-older-parents-disability (ACQ-1347)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-18T19:20Z",
+   "result": "Independent reader (agent in cse_014eaiSbSL7rfKCPUDvd5xkX) checked commit 96c64c1: 18/18 quotations found, all four new sources read, phones match; Reopened on two scope issues in four sentences: (1) the Department on Aging's eligibility clause does mention people with developmental disabilities, so 'does not name' / 'says nothing either way' was wrong; (2) PUNS and 1-888-DD-PLANS are for developmental disabilities only, while the section addressed any disability. Two recommended additions (degenerative condition at any age; locator dropdown). All applied in 2b791f4 on the same branch; a second reader checks them (verify-live:...:2b791f4).",
+   "verdicts": [
+    "reopened",
+    "corrections applied 2b791f4"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-family-caregiver-support-program.md"
+   },
+   "done_utc": "2026-12-18T19:23Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -35365,7 +35406,7 @@
   "picked": "ACQ-1334..ACQ-1345 done (re-cuts #395-#406); ACQ-1025 done #407; ACQ-1346 done (#407 e2be688); ACQ-496 done #408; ACQ-499 done #409; ACQ-620 done #410; ACQ-621 done #411; ACQ-503 done #412; ACQ-411 done #413; ACQ-451 done #414; ACQ-1024 done #415; ACQ-527 done (already on main); ACQ-457 dropped; ACQ-603 dropped",
   "why": "Worked: 12 stuck PRs re-cut on main and reader-verified (#395-#406), 9 live-page improvements as review PRs (#407-#415), 3 verdicts; stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-1346 done 2026-12-18T18:55Z: Applied on the open review PR #407 (branch claude/al-evanston-cost-first, commit e2be688) rather than a second PR on the same page: the first-screen sentence a…",
+ "last_verified_action": "ACQ-1348 done 2026-12-18T19:23Z: Independent reader (agent in cse_014eaiSbSL7rfKCPUDvd5xkX) checked commit 96c64c1: 18/18 quotations found, all four new sources read, phones match; Reopened on…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36424,21 +36465,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbSL7rfKCPUDvd5xkX",
-   "utc": "2026-12-18T19:10Z",
+   "utc": "2026-12-18T19:23Z",
    "since_utc": "2026-12-18T19:07Z",
    "stock_ready_start": 106,
-   "current": {
-    "what": "lab:markets",
-    "since_utc": "2026-12-18T19:10Z"
-   },
    "time_s": {
     "planning": 83,
-    "lab": 142
+    "lab": 142,
+    "tasks": 765
    },
-   "mark_utc": "2026-12-18T19:10:45Z",
+   "mark_utc": "2026-12-18T19:23:30Z",
    "deliverables": [
-    "lab:markets built task:ACQ-1347"
-   ]
+    "lab:markets built task:ACQ-1347",
+    "verification:ops/reviews/live/illinois-family-caregiver-support-program.md"
+   ],
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
