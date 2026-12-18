@@ -141,28 +141,6 @@
    "note": "Titles and descriptions of both pages changed 29-30 Nov; the 28-day rule holds this until the Search Console reads after 28 Dec measure the first change."
   },
   {
-   "id": "ACQ-503",
-   "task": "Live-page improvement (review PR against main) on illinois-parent-refuses-to-move-guardianship: in 'Before you file', after the calm-conversation sentence, add one clearly-advice line that offers the parent a short menu of concrete options, each linked to a live guide (a few hours of in-home help -> home-care-or-assisted-living-illinois; an adult day program -> adult-day-care-medicare-illinois-va; a short respite stay -> evanston-respite-care), and suggests asking which one the parent would try first. No new factual claim; build, every suite, reader verify-live.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "plan",
-   "key": "frontier-F387-choice-menu-refuses-to-move",
-   "evidence": "Frontier F387, 3 Dec 2026: Knowledge at Wharton, 'Changing Someone's Mind: A Powerful New Approach' (Berger, The Catalyst): 'No one likes to feel like someone is trying to influence them'; 'Allow people to choose a path from a selection of your choice'; 'Asking questions instead shifts the listener's role'. Main 3 Dec 2026: the guide ends with 'Often the more useful first step is a calm conversation...' and offers no concrete choices. Page published 25 Nov 2026, so the 28-day rule holds the element until 23 Dec 2026.",
-   "expected_tour_acquisition_value": "the hardest reader (a parent refusing help) gets a menu the adult child can offer; links move readers to respite and adult-day guides one step from a visit",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
-   "priority": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main open with the line, build and all suites pass, verify-live task finished by an independent reader; or dropped if the page has been changed by then",
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-03T18:13Z",
-   "note": "28-day rule: illinois-parent-refuses-to-move-guardianship published 25 Nov 2026; element eligible 23 Dec 2026.",
-   "held_until_before_1218": "2026-12-23T15:00Z",
-   "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first."
-  },
-  {
    "id": "ACQ-515",
    "task": "HELD BY THE OWNER'S WORD OF 16 DEC 2026 (owner_decisions 2026-12-16T22:50Z): the assessment and the tour form are not changed for conversion before the review at 25 genuine tour-form views. At each recheck read metrics.conversion_reviews in ops/cloud.json; while no review is on record there, postpone again and build nothing. | Assessment progress cue (review PR against main, app.js only, under the home page's 28-day and 30-visitor rules; record the before-numbers first): today, after the visitor answers 'Who are we thinking about?', question one shows 'Question 1 of 6' and '0% complete' with an empty bar. Make the bar count that answered step honestly, e.g. the bar and percentage over 7 steps with 1 done ('Question 1 of 6' text unchanged, '14% complete'), so the visitor sees the assessment as begun, not as not-yet-started. No change to the questions, the result, the tour form, its consent or privacy text, or what is measured. Metric: the existing funnel beacons (assessment started vs result shown) for 28 days before vs 28 days after.",
    "workstream": "conversion",
@@ -35299,6 +35277,34 @@
    },
    "lesson": "check-guides.js bans the word 'guaranteed' site-wide; cite a source heading containing it by page.",
    "done_utc": "2026-12-18T18:47Z"
+  },
+  {
+   "id": "ACQ-503",
+   "task": "Live-page improvement (review PR against main) on illinois-parent-refuses-to-move-guardianship: in 'Before you file', after the calm-conversation sentence, add one clearly-advice line that offers the parent a short menu of concrete options, each linked to a live guide (a few hours of in-home help -> home-care-or-assisted-living-illinois; an adult day program -> adult-day-care-medicare-illinois-va; a short respite stay -> evanston-respite-care), and suggests asking which one the parent would try first. No new factual claim; build, every suite, reader verify-live.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "frontier-F387-choice-menu-refuses-to-move",
+   "evidence": "Frontier F387, 3 Dec 2026: Knowledge at Wharton, 'Changing Someone's Mind: A Powerful New Approach' (Berger, The Catalyst): 'No one likes to feel like someone is trying to influence them'; 'Allow people to choose a path from a selection of your choice'; 'Asking questions instead shifts the listener's role'. Main 3 Dec 2026: the guide ends with 'Often the more useful first step is a calm conversation...' and offers no concrete choices. Page published 25 Nov 2026, so the 28-day rule holds the element until 23 Dec 2026.",
+   "expected_tour_acquisition_value": "the hardest reader (a parent refusing help) gets a menu the adult child can offer; links move readers to respite and adult-day guides one step from a visit",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "priority": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the line, build and all suites pass, verify-live task finished by an independent reader; or dropped if the page has been changed by then",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-03T18:13Z",
+   "note": "28-day rule: illinois-parent-refuses-to-move-guardianship published 25 Nov 2026; element eligible 23 Dec 2026.",
+   "held_until_before_1218": "2026-12-23T15:00Z",
+   "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first.",
+   "result": "Review PR #412 (claude/guardianship-options-menu, 58873ee): one paragraph in 'Before you file' on illinois-parent-refuses-to-move-guardianship, marked as the guide's suggestion, offering a menu (help at home, adult day, respite) each linked to a live guide; no new factual claim. Suites: build ok, test.js 837/837, check-guides.js 9589/0. Independent reader (agent in cse_014eaiSbvgwZexrjwWT5kFU3): no unsourced claim, links exist and fit; Corrections verified.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #412"
+   },
+   "done_utc": "2026-12-18T18:49Z"
   }
  ],
  "blocked": [],
@@ -35309,7 +35315,7 @@
   "picked": "ACQ-1309 done (PR #394), ACQ-1332 done (reader reopened 93a678a for scope; corrected in 2746899), ACQ-1333 done (corrections verified)",
   "why": "Worked: PR #394 gives the top click page (Benefit Access) the $10 plate fee from the statute, reader-verified; Mon 21 Dec send list ordered; +1 stock email; stopped: no-worthwhile-work; resume: 19:03Z search-console sweep or a new read/reply"
  },
- "last_verified_action": "ACQ-621 done 2026-12-18T18:47Z: Review PR #411 (claude/ship-guaranteed-issue-2026, 6dad481): one paragraph in illinois-senior-health-insurance-program quoting the IDoA Medicare Choices Guide …",
+ "last_verified_action": "ACQ-503 done 2026-12-18T18:49Z: Review PR #412 (claude/guardianship-options-menu, 58873ee): one paragraph in 'Before you file' on illinois-parent-refuses-to-move-guardianship, marked as the g…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36368,7 +36374,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbvgwZexrjwWT5kFU3",
-   "utc": "2026-12-18T18:47Z",
+   "utc": "2026-12-18T18:49Z",
    "since_utc": "2026-12-18T18:26Z",
    "stock_ready_start": 105,
    "productive_min": 12,
@@ -36391,15 +36397,16 @@
     "pr:PR #410",
     "verdict:main build-guides.py RELATED illinois-parent-unsafe-driving-family-report",
     "verdict:main build-guides.py RELATED; GSC payload 2026-12-16 read",
-    "pr:PR #411"
+    "pr:PR #411",
+    "pr:PR #412"
    ],
    "time_s": {
-    "tasks": 1306
+    "tasks": 1405
    },
-   "mark_utc": "2026-12-18T18:47:46Z",
+   "mark_utc": "2026-12-18T18:49:25Z",
    "current": {
-    "what": "ACQ-411",
-    "since_utc": "2026-12-18T18:47Z"
+    "what": "ACQ-1024",
+    "since_utc": "2026-12-18T18:49Z"
    }
   },
   "monitor": {
@@ -45142,9 +45149,10 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      407,
-     409
+     409,
+     412
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-18T15:31Z",
     "last_plan_result": "18 Dec: outcomes --days 28: 6 tour-form views, 5 assessment starts, 0 inquiries; no step has the 30 genuine visitors the lane requires, and the owner held the form and assessment until 25 genuine tour-form views (16 Dec). The one tracking fix (ACQ-1009, form views by source) waits on his lettered d…",
