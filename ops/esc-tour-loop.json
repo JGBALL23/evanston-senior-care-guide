@@ -511,24 +511,6 @@
    "priority": 2,
    "found_utc": "2026-12-18T12:23Z",
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
-  },
-  {
-   "id": "ACQ-1346",
-   "task": "/assisted-living-evanston/ (live): the cost section's CareScout Illinois median ($6,219 per month) is, in the source's Assisted Living Community table, the monthly cost of a private one-bedroom; the page does not say so. Add the scope in the source's words to the cost section (and the first-screen sentence if #407 has merged), re-reading the PDF that day; small review PR against main, reader-verified.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "followup",
-   "key": "scope:al-evanston-carescout-private-one-bedroom",
-   "priority": 2,
-   "evidence": "Independent reader of ACQ-1025, 18 Dec 2026: CareScout 'Cost of Care Survey 2025 - Ranked Median Costs by State Data Tables' (298701), Assisted Living Community table, Illinois row $6,219 monthly, column 'private, one bedroom'; the page's cost section (on main since 8 Dec) states the median without that scope.",
-   "expected_tour_acquisition_value": "an accurate cost figure on the page that leads to tour requests; a scope gap on a figure families compare against quotes",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "PDF re-read the same day; the scope stated in the source's words; build, suites and simple-first pass; review PR open; reader verified",
-   "status": "ready",
-   "found_utc": "2026-12-18T18:42Z"
   }
  ],
  "completed": [
@@ -35330,6 +35312,30 @@
     "ref": "PR #415"
    },
    "done_utc": "2026-12-18T18:54Z"
+  },
+  {
+   "id": "ACQ-1346",
+   "task": "/assisted-living-evanston/ (live): the cost section's CareScout Illinois median ($6,219 per month) is, in the source's Assisted Living Community table, the monthly cost of a private one-bedroom; the page does not say so. Add the scope in the source's words to the cost section (and the first-screen sentence if #407 has merged), re-reading the PDF that day; small review PR against main, reader-verified.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "scope:al-evanston-carescout-private-one-bedroom",
+   "priority": 2,
+   "evidence": "Independent reader of ACQ-1025, 18 Dec 2026: CareScout 'Cost of Care Survey 2025 - Ranked Median Costs by State Data Tables' (298701), Assisted Living Community table, Illinois row $6,219 monthly, column 'private, one bedroom'; the page's cost section (on main since 8 Dec) states the median without that scope.",
+   "expected_tour_acquisition_value": "an accurate cost figure on the page that leads to tour requests; a scope gap on a figure families compare against quotes",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "PDF re-read the same day; the scope stated in the source's words; build, suites and simple-first pass; review PR open; reader verified",
+   "status": "done",
+   "found_utc": "2026-12-18T18:42Z",
+   "result": "Applied on the open review PR #407 (branch claude/al-evanston-cost-first, commit e2be688) rather than a second PR on the same page: the first-screen sentence and the cost section of /assisted-living-evanston/ now say the $6,219 CareScout median is 'its monthly rate for a private, one-bedroom unit', from the Assisted Living Community table's footnote 2 'As reported, monthly rate, private, one bedroom' (PDF re-read 18 Dec 2026). No figure changed. Suites: build ok, test.js 837/837, check-guides.js 9589/0, simple_first_check 381/381. Independent reader (agent in cse_014eaiSbvgwZexrjwWT5kFU3): same source row and footnote, sentences agree, nothing else changed; Corrections verified. PR #407 body updated.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "PR #407 commit e2be688"
+   },
+   "done_utc": "2026-12-18T18:55Z"
   }
  ],
  "blocked": [],
@@ -35340,7 +35346,7 @@
   "picked": "ACQ-1309 done (PR #394), ACQ-1332 done (reader reopened 93a678a for scope; corrected in 2746899), ACQ-1333 done (corrections verified)",
   "why": "Worked: PR #394 gives the top click page (Benefit Access) the $10 plate fee from the statute, reader-verified; Mon 21 Dec send list ordered; +1 stock email; stopped: no-worthwhile-work; resume: 19:03Z search-console sweep or a new read/reply"
  },
- "last_verified_action": "ACQ-1024 done 2026-12-18T18:54Z: Review PR #415 (claude/inspection-records-cms-warnings, 13cc2c7): two paragraphs in check-illinois-inspection-records quoting Medicare booklet 02174 (abuse and…",
+ "last_verified_action": "ACQ-1346 done 2026-12-18T18:55Z: Applied on the open review PR #407 (branch claude/al-evanston-cost-first, commit e2be688) rather than a second PR on the same page: the first-screen sentence a…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36427,13 +36433,14 @@
     "pr:PR #413",
     "verdict:naccra.com 403 on 2026-12-18; check-guides.js PRIMARY_HOSTS",
     "pr:PR #414",
-    "pr:PR #415"
+    "pr:PR #415",
+    "correction:PR #407 commit e2be688"
    ],
    "time_s": {
-    "tasks": 1739,
+    "tasks": 1768,
     "planning": 13
    },
-   "mark_utc": "2026-12-18T18:55:12Z"
+   "mark_utc": "2026-12-18T18:55:41Z"
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
