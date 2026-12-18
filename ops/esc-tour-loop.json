@@ -34604,10 +34604,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-18T02:42Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16T19:11Z)",
-  "picked": "none (no ready tasks; ACQ-848, ACQ-1009 waiting_on_owner)",
-  "why": "Worked: planned distribution and partnerships (+0, outlets full), swept asset-gaps and live-accuracy (+0; quotecheck --all on main bded404 clean), calendar lab look found the Wilmette PL caregiver-finances program 20 Jan (recorded on the calendar); stopped: no-worthwhile-work; resume: new Search Console read, owner answers on ACQ-848/1009, or 12:00Z window"
+  "utc": "2026-12-18T03:16Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc payload read 2026-12-16T19:11Z)",
+  "picked": "none worked; plan:search +0, plan:partnerships +0",
+  "why": "Worked: planned search and partnerships (0 passed the gate: every GSC gap and ACT target already queued or done); calendar lab look found all three 1 Jan 2027 Illinois assisted-living laws already on live guides. stopped: no-worthwhile-work; resume: 12:00Z window opens (ACQ-1303/1307/1308/1310/1311 builds due)"
  },
  "last_verified_action": "ACQ-1321 done 2026-12-18T01:56Z: Independent reader (agent with a fresh context, this session) checked the one sentence 2bf2a77 changed: now scoped to Original Medicare, matching medicare.gov …",
  "last_stop": {
@@ -35665,23 +35665,117 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbjg9vx5npGYSSAZcT",
-   "utc": "2026-12-18T03:15Z",
-   "since_utc": "2026-12-18T03:11Z",
-   "stock_ready_start": 146,
-   "current": {
-    "what": "plan:partnerships",
-    "since_utc": "2026-12-18T03:15Z"
-   },
-   "time_s": {
-    "planning": 290
-   },
-   "mark_utc": "2026-12-18T03:15:50Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbjg9vx5npGYSSAZcT",
+    "start_utc": "2026-12-18T03:11Z",
+    "end_utc": "2026-12-18T03:16Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc payload read 2026-12-16T19:11Z)",
+    "time_by_kind": {
+     "planning": 5,
+     "close": 0
+    },
+    "helper": {
+     "calls": 24,
+     "chars": 84204,
+     "status_calls": 2,
+     "status_chars": 49252,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 5
+    },
+    "refused_by": {
+     "project-discover: An empty sprint is the record of": 4,
+     "close: OPERATOR STOCK is short by 7 the": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 15665
+    },
+    "outcome": "Worked: planned search and partnerships (0 passed the gate: every GSC gap and ACT target already queued or done); calendar lab look found all three 1 Jan 2027 Illinois assisted-living laws already on live guides. stopped: no-worthwhile-work; resume: 12:00Z window opens (ACQ-1303/1307/1308/1310/1311 builds due)",
+    "done": 0,
+    "changed": 2,
+    "tasks": "none worked; plan:search +0, plan:partnerships +0",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-18T04:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 6.6,
+    "budget_used_hours_7d": 24.1,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "search: GSC 16 Dec read vs queue/live pages, all covered (ACQ-1025, 1309, 1217, F541, PR #198/#236 inside window); partnerships: 7 ACT items all prepared or measuring, R14 sites still 403/503; calendar lens: 20 moments plus web look at 1 Jan 2027 laws (P.A. 104-0589, 104-0494, home-care referral rule), Cook County exemptions, 2027 PNA bills: all covered or nothing enacted (ops/research/lab-calendar-2026-12-18.md); other lanes: two lanes per planning pass used; event waits ACQ-848, ACQ-1009 on owner/supervisor; stock 146/150, every class listed used_up gave nothing 13-18 Dec",
+    "resume_when": "2026-12-18T12:00Z operating window opens: builds ACQ-1303, 1307, 1308, 1310, 1311 fall due; night watch monitor 04:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-18T03:16Z",
+      "run": "cse_014eaiSbjg9vx5npGYSSAZcT",
+      "explorations": 0,
+      "avenue_classes": [],
+      "tasks_added": 0,
+      "skipped": "Stock short 7 only for Tue 22 Dec: every class gave nothing in the last 1-5 days (congregation and equipment lending 18 Dec, holiday follow-up, elder law, elected office, home modification 17 Dec) an…",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "calendar"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 146,
+     "ready_end": 146,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 7 (first day to fill: 2026-12-22)",
+     "project discovery: lens calendar",
+     "planning: build, publish, demand, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdKtjaq8JfaJoN9rkv",
     "start_utc": "2026-12-18T02:26Z",
@@ -43841,133 +43935,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeCtKnVc554pgHciQ7",
-    "start_utc": "2026-12-14T20:39Z",
-    "end_utc": "2026-12-14T20:56Z",
-    "launch": "completion of cse_014eaiSamfw2JTZ9JR7KKiZz",
-    "time_by_kind": {
-     "projects": 16,
-     "lab": 0,
-     "close": 1
-    },
-    "helper": {
-     "calls": 40,
-     "chars": 120866,
-     "status_calls": 5,
-     "status_chars": 93992,
-     "refused": 4
-    },
-    "refused_by": {
-     "project-discover: An empty sprint is the record of": 3,
-     "close: HANDOVER is the close of a session": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep"
-     ],
-     "annex_chars": 17500
-    },
-    "outcome": "Worked: 3 assets built (PJ30 move-out title and description; preadmission inbound link; move-out notice printable), each reader-verified; stopped: context-full; resume: next session at once",
-    "done": 0,
-    "changed": 4,
-    "tasks": "no queue tasks; lab steps PJ30 x2, PJ08",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T21:43Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 7.8,
-    "budget_used_hours_7d": 26.7,
-    "productive_min": 6,
-    "deliverables": [
-     "project:PJ30 search",
-     "lab:local-seo built step:PJ30",
-     "project:PJ30 search",
-     "lab:markets built step:PJ30",
-     "project:PJ30 search",
-     "lab:seekers built step:PJ30",
-     "project:PJ08 measure",
-     "lab:open-field built step:PJ08"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: no meter shown; my estimate is well past half the window. The Control procedure (about 25k characters), the first status with addenda, the keep and build annexes, the GROWTH-LOOP sections, the guide texts and seven sub-agent reports. Lenses: local-seo built PJ30 (28-day rule found on pages 4, 5, 7; page 6 spec and branch); markets closure look found nothing current, then left for PJ30; seekers (this week's triggers, public questions) found nothing, then left for the PJ30 page 5 link; open-field built the move-out printable (PJ08); experiments: no test read due (X01 18 Dec, X04/X05 about 16 Dec), P-WINTER facts already read today. Today's live-page allowance was used (#312, #314, …",
-    "resume_when": "now: the next session takes the next lens, or the 21:43Z monitor; PRs from 15 Dec 12:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 43,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "open-field",
-       "project": null
-      },
-      {
-       "lens": "seekers",
-       "project": null
-      },
-      {
-       "lens": "markets",
-       "project": null
-      },
-      {
-       "lens": "local-seo",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "experiments"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 4,
-    "stock": {
-     "ready_start": 242,
-     "ready_end": 242,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "step:PJ08",
-      "step:PJ30",
-      "step:PJ30",
-      "step:PJ30"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens experiments",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-18T02:42Z",
+   "written_utc": "2026-12-18T03:16Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -44095,7 +44066,7 @@
    "merged_utc": "2026-12-17T15:30Z",
    "supervisor_note": "2026-12-17T15:30Z supervising session: #383 was merged as #385 without #384 (a list naming establishments in five neighbouring towns: the owner's yes is needed, as its own text says) and without #378 (what the State's record says about the four named Evanston establishments, in the title, the first lines and each row: the owner decides). #385 = #383's branch at ff8eefbf plus one ordinary revert of the merge of #378 (d1a41016); main bded404f, tree 6199c8ee = the tree my suites and browser gate ran on. #383 is closed. Both held pull requests stay open and are in excluded until the owner answers line D; do not open their changes as other pull requests."
   },
-  "next_discovery": "From 12:00Z 18 Dec: open the two verified guide PRs held by the daily limit (stroke: claude/guide-stroke-assisted-living-illinois 22c4e3e, ACQ-1311; transportation: claude/guide-senior-transportation-evanston 2bf2a77, ACQ-1310; bodies in ops/improve/) after counting the day's new guides; sweeps asset-gaps and live-accuracy due 02:34Z; package cut 14:00Z. Waiting on the supervising session: ACQ-848 (post slots) and ACQ-1009 (tour-form view tag decision).",
+  "next_discovery": "Next: 04:00Z night watch monitor; 12:00Z window opens with builds ACQ-1303, 1307, 1308, 1310, 1311 and demand topics ACQ-1207, 1236, 1257 due; stock short 7 for 22 Dec. Waiting on Joseph/supervisor: ACQ-848 post slots 27-29 Dec, ACQ-1009 tour-form view tag.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -45143,7 +45114,7 @@
    "exhausted_base_hours": 3,
    "exhausted_max_hours": 6,
    "exhausted_until_utc": "",
-   "empty_streak": 4,
+   "empty_streak": 5,
    "log": [
     {
      "utc": "2026-12-17T21:19Z",
@@ -46703,12 +46674,12 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key explored before is accepted and marked as a repeat (say what is new with --new-evidence). Explore records are checks of what exists: they do not open the way to a close for no-worthwhile-work. That close needs one real lab look by this session (project_discovery.how, recorded with project-discover), or --fallback-skipped with the reason. No rest follows a conclusion (17 Dec 2026, helper v5.0, on the owner's words of that day).",
    "last_conclusion": {
-    "utc": "2026-12-18T02:42Z",
-    "run": "cse_014eaiSdKtjaq8JfaJoN9rkv",
+    "utc": "2026-12-18T03:16Z",
+    "run": "cse_014eaiSbjg9vx5npGYSSAZcT",
     "explorations": 0,
     "avenue_classes": [],
     "tasks_added": 0,
-    "skipped": "the calendar lab look was done (two sub-agent passes plus six library calendars read by the worker) but project-discover refused it at 2 minutes of measured time against a 10-minute floor; the sessio…",
+    "skipped": "Stock short 7 only for Tue 22 Dec: every class gave nothing in the last 1-5 days (congregation and equipment lending 18 Dec, holiday follow-up, elder law, elected office, home modification 17 Dec) an…",
     "rest_hours": 0
    },
    "exhausted_base_hours_was": 12,
