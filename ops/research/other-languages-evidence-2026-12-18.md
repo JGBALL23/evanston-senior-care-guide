@@ -23,3 +23,11 @@ So about 6,066 Skokie residents 65 and over speak another language at home, and 
 ## Verdict
 
 WATCH, not BUILD yet. Households: yes, Skokie (not Evanston) has a large older population that speaks other languages, about 1,400 with limited English. Empty answer: likely, not proven. Missing: which languages the Skokie 65+ groups are (the Census tables at place level do not split them). Next inexpensive evidence: the Skokie and Niles Township school or library language-service pages, or ACS PUMS for the Skokie area, to name the top two languages; then one who-to-call page in the top language, which needs a second independent reader in that language before anything ships (ledger rule).
+
+## Second look, same session (sub-agent; the worker's own curl of the first page was redirected, so not re-read)
+
+- District 73.5 hosts a "Village of Skokie Programs and Services" sheet in 11 languages (Arabic, Bosnian, Filipino, Gujarati, Persian, Romanian, Russian, Spanish, Urdu, Vietnamese, English): sd735.org/news/1741098/skokie-programs-services. General village services, nothing for older adults; so a translated local answer of a general kind exists.
+- Skokie Park District (search snippet): "more than 90 languages spoken in its 25,000-plus homes". Catholic Charities (northwest suburbs, not Skokie): Russian, Gujarati and Korean among the most common languages of the seniors it serves.
+- No source names the top languages of Skokie's older residents; ACS PUMS by age (LANP by AGEP) is the one source that would, and it was not reachable from this session.
+
+Reading: the older non-English households are spread over many languages, none shown to dominate; one translated page would reach a fraction of the ~1,400 with limited English, and each language needs its own independent reader. Kept as WATCH; the next step is the PUMS read.

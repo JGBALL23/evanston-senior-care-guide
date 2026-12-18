@@ -35703,10 +35703,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-18T20:47Z",
-  "event": "Make controller: completion of cse_014eaiSf2zYW9xjs1JHX4XE3",
-  "picked": "ACQ-1354 done, ACQ-1355 done",
-  "why": "Worked: #378 re-cut from main as PR #418 (reader verified); lab look: no town beyond Evanston in search yet; revenue work skipped, routine text does not name the private table; stopped: no-worthwhile-work; resume: 19 Dec 12:00Z"
+  "utc": "2026-12-18T21:19Z",
+  "event": "Make controller: Make timer: recovery/waiting work/pickup; gsc read 2026-12-16",
+  "picked": "ACQ-1356 done, ACQ-1357 done, ACQ-1358 done",
+  "why": "Worked: compounding report tool, employer eldercare screen (failed hypothesis), Skokie other-language evidence (watch); stopped: no-worthwhile-work; resume: next Search Console read or reads of 21-26 Dec"
  },
  "last_verified_action": "ACQ-1358 done 2026-12-18T21:16Z: ACS 2024 5-yr B16004 (re-read via Census Reporter API): Skokie 13,981 aged 65+, only 7,915 English-only; ~6,066 speak another language, ~1,400 English not well…",
  "last_stop": {
@@ -36765,26 +36765,149 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdMeQ3pJxGPh5sBwvH",
-   "utc": "2026-12-18T21:16Z",
-   "since_utc": "2026-12-18T21:11Z",
-   "stock_ready_start": 106,
-   "productive_min": 4,
-   "deliverables": [
-    "data:ops/tools/compounding.py; ops/research/compounding-2026-12.md",
-    "research_report:ops/research/employer-eldercare-pages-2026-12-18.md",
-    "research_report:ops/research/other-languages-evidence-2026-12-18.md"
-   ],
-   "time_s": {
-    "tasks": 275,
-    "planning": 45
-   },
-   "mark_utc": "2026-12-18T21:16:20Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-18T20:31Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdMeQ3pJxGPh5sBwvH",
+    "start_utc": "2026-12-18T21:11Z",
+    "end_utc": "2026-12-18T21:19Z",
+    "launch": "Make timer: recovery/waiting work/pickup; gsc read 2026-12-16",
+    "time_by_kind": {
+     "tasks": 5,
+     "planning": 1,
+     "lab": 2,
+     "close": 0
+    },
+    "helper": {
+     "calls": 35,
+     "chars": 99689,
+     "status_calls": 1,
+     "status_chars": 43747,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 2
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 44 the": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 9540
+    },
+    "outcome": "Worked: compounding report tool, employer eldercare screen (failed hypothesis), Skokie other-language evidence (watch); stopped: no-worthwhile-work; resume: next Search Console read or reads of 21-26 Dec",
+    "done": 3,
+    "changed": 5,
+    "tasks": "ACQ-1356 done, ACQ-1357 done, ACQ-1358 done",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-19T00:58Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 4.7,
+    "budget_used_hours_7d": 22.0,
+    "productive_min": 5,
+    "deliverables": [
+     "data:ops/tools/compounding.py; ops/research/compounding-2026-12.md",
+     "research_report:ops/research/employer-eldercare-pages-2026-12-18.md",
+     "research_report:ops/research/other-languages-evidence-2026-12-18.md",
+     "lab:markets built task:ACQ-1357, task:ACQ-1358"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "What holds the business back today: 0 genuine tour requests ever (verified, Gmail); 112 visits/visitors in 28 days, 34 of them from Facebook link posts (now an exhausted market), 13 from search; search grows (22 clicks per 28 days, 5,405 impressions on the 16 Dec read) and older pages draw about 3x the impressions per page of younger ones (ACQ-1356, estimate). Weighed this session: the ledger in full; the two untested approaches without tasks were taken to a first real test (employer staff eldercare pages: failed hypothesis, one public page and it was emailed 1 Dec; other languages: Skokie has ~6,066 residents 65+ speaking another language, ~1,400 with limited English, spread over many lang…",
+     "open": {
+      "operator stock": {
+       "basis": "low-value",
+       "why": "All 34 classes in stock.used_up gave nothing between 13 and 18 Dec; EMAIL-OFFER is a failed hypothesis (about one visit per 50-100 sends) and EMAIL-VERIFY-LINE is exhausted until new town pages name new services; 21 and…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "Lens markets was looked at this session and recorded with what it built; the remaining due lens, retrospective, would repeat ops/research/audit-2026-12-18.md written earlier today, with no new outcome since (0 tour requ…"
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "Partnerships and search were planned this session (+1 each, both worked); every other lane was planned earlier today with +0 on the same 16 Dec Search Console read, and DEMAND.md Open is full. New candidates need the ne…"
+      },
+      "backlog discovery": {
+       "basis": "low-value",
+       "why": "Every open lane was planned within the last nine hours on unchanged evidence and this session ran a lab look of its own (lens markets) outside the repository; a fallback sweep now would re-read the same files and record…"
+      }
+     }
+    },
+    "considered": "ready ACQ-1356 worked; plan: partnerships +1, search +1 (both worked); other lanes planned earlier today +0 on unchanged SC read; event waits ACQ-848, ACQ-1009 still waiting on Joseph's package answers; lab lens markets (languages, employers); stock: all classes used up 13-18 Dec, 21-22 Dec full; monitor not due (20:31Z); package done today",
+    "resume_when": "the next Make Search Console read (about 23 Dec), ANSWER-TO-PLACEMENT and DISCHARGE reads on 21/24/26 Dec, an organisation reply, or a new town page that reopens verify-our-line",
+    "sweep_due_left": [],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-18T21:19Z",
+      "run": "cse_014eaiSdMeQ3pJxGPh5sBwvH",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "markets",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "retrospective"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-1357",
+      "task:ACQ-1358"
+     ]
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens retrospective",
+     "planning: build, publish, demand, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbpPBjMbej5UWtqsEa",
     "start_utc": "2026-12-18T20:35Z",
@@ -45160,120 +45283,10 @@
      "scouts: SC6"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeP41jiixyNerZDVuL",
-    "start_utc": "2026-12-15T15:03Z",
-    "end_utc": "2026-12-15T15:47Z",
-    "launch": "completion of cse_014eaiScu1mPqg7NDDiYtPvs",
-    "time_by_kind": {
-     "tasks": 34,
-     "planning": 2,
-     "discovery": 8,
-     "discovery: nothing found": 0,
-     "close": 0
-    },
-    "helper": {
-     "calls": 316,
-     "chars": 356462,
-     "status_calls": 5,
-     "status_chars": 68401,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "fallback",
-      "keep",
-      "review"
-     ],
-     "annex_chars": 32734
-    },
-    "outcome": "Worked: review PRs #341 (meals Evanston group-dining closure; home oxygen) and #342 (new smoking guide), both reader-verified; #339 merged with main and clean; stopped: context-full; resume: next session at once for operator-next, project step and planning",
-    "done": 9,
-    "changed": 14,
-    "tasks": "ACQ-497 done, ACQ-500 done, ACQ-1114 done, ACQ-1115 done, ACQ-1116 done, ACQ-1117 done, ACQ-1119 done, ACQ-1120 done, ACQ-1121 done, ACQ-1113 done, ACQ-1118 waiting_on_owner (#341 merge), ACQ-076 postponed to 16 Dec",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-15T16:00Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 3.6,
-    "budget_used_hours_7d": 27.1,
-    "productive_min": 24,
-    "deliverables": [
-     "verification:ops/reviews/live/illinois-home-delivered-meals.md",
-     "verification:ops/reviews/live/illinois-home-delivered-meals.md",
-     "verification:ops/reviews/live/medicare-durable-medical-equipment-coverage.md",
-     "verification:ops/reviews/live/medicare-durable-medical-equipment-coverage.md",
-     "pr:#341",
-     "pr:#341",
-     "review_packet:ops/reviews/parent-smokes-assisted-living-nursing-home-illinois.md",
-     "verification:ops/reviews/parent-smokes-assisted-living-nursing-home-illinois.md",
-     "guide:#342",
-     "pr:#339"
-    ],
-    "stop_reason": "context-full",
-    "considered": "Context: no meter shown; filled by: five independent-reader rounds and one builder agent (each report ~2-3k chars), two manual merge resolutions of build-guides.py against main after #328, and two guide edits with full suite runs. Checked: keep (event waits: #328 merged -> ACQ-1113 ready; rechecks ACQ-076 VA table not posted, ACQ-497/500 ready); plan distribution +0 (posts planned to 26 Dec, gap queued ACQ-848) and search +0 (crawl of 110 pages, no gap); sweeps search-console, asset-gaps, demand-questions, live-accuracy +0 (no new evidence since earlier today); fallback avenues needs:smoking +1, search:oxygen-copd +0 (folded into ACQ-1035), channels:nu-neighborhood-news +0. Not reached: swe…",
-    "resume_when": "at once: a fresh session for operator-next, the 16:00Z project step and planning; PR merges of #339/#341/#342 via the package",
-    "sweep_due_left": [
-     "operator-next"
-    ],
-    "sessions_24h": 31,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 3,
-     "avenue_classes": [
-      "channels",
-      "needs",
-      "search"
-     ],
-     "tasks_added": 1,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 248,
-     "ready_end": 248,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 5,
-     "empty_minutes": 58,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "scouts: SC6",
-     "planning: build, publish, demand, conversion",
-     "sweep angles: operator-next",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-18T20:47Z",
+   "written_utc": "2026-12-18T21:19Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -66830,10 +66843,10 @@
      "marker": null
     },
     "markets": {
-     "last_utc": "2026-12-18T19:10Z",
-     "run": "cse_014eaiSbSL7rfKCPUDvd5xkX",
+     "last_utc": "2026-12-18T21:18Z",
+     "run": "cse_014eaiSdMeQ3pJxGPh5sBwvH",
      "project": null,
-     "result": "Lab look, lens markets, 18 Dec 2026 (cse_014eaiSbSL7rfKCPUDvd5xkX). Group: older parents (55 to 80s) near Evanston who still care at home for an adult son or daughter with an intellectual or developmental disability; their own move to senior living usually waits on the adult child's plan. Earlier markets looks took Morton Grove, closures, vision and hearing loss, LGBTQ, languages; this group had no look (repo search: PUNS 0 mentions, 'developmental disab' 4, none as a market). SOURCES READ TODAY: ACL National Family Caregiver Support Program page (modified 18 Mar 2026: 'Older relatives, inclu…",
+     "result": "Lens markets (own question: families who read another language at home, and staff of local employers). Looked outside the repository this session: ACS 2024 B16004 for Evanston and Skokie (re-read via Census Reporter), state and local translated material, Skokie library and district language pages, six employer and EAP eldercare pages. Candidates: (1) a translated who-to-call page for Skokie's older residents: about 6,066 aged 65+ speak another language, ~1,400 limited English, but spread over many languages with none shown to lead and a general village sheet already in 11 languages; not built…",
      "marker": null
     },
     "experiments": {
@@ -66887,6 +66900,21 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-18T21:18Z",
+     "run": "cse_014eaiSdMeQ3pJxGPh5sBwvH",
+     "lens": "markets",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1357",
+      "task:ACQ-1358"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lens markets (own question: families who read another language at home, and staff of local employers). Looked outside the repository this session: ACS 2024 B16004 for Evanston and Skokie (re-read via Census Reporter), state and local translated material, Skokie library and district language pages, six employer and EAP eldercare pages. Candidates: (1) a translated who-to-call page for Skokie's older residents: about 6,066 aged 65+ speak another language, ~1,400 limited English, but spread over many languages with none shown to lead and a general village sheet already in 11 languages; not built: language unnamed, reader per language needed. Next step ACS PUMS by age. (2) Employer staff eldercare pages: only one public page lists outside resources (already emailed 1 Dec); others vendor-only: ledger failed-hypothesis; untested route is the assistance vendors themselves. (3) Compounding read (ACQ-1356): older pages carry ~3x the search impressions per page; supports improving ranked pages over new ones, already the search lane's practice. No new project started: nothing here would reach families within the read window by more than the ongoing projects."
+    },
     {
      "utc": "2026-12-18T20:47Z",
      "run": "cse_014eaiSbpPBjMbej5UWtqsEa",
@@ -67621,19 +67649,6 @@
      "beyond_cadence": true,
      "minutes": 11,
      "result": "Competitor post-click steps, read 14 Dec 2026 (lens competitors, the better question proposed earlier today: which step after the first click carries a family from reading to a booked visit that our most-landed guides lack) Pages read today by a sub-agent: aplaceformom.com tips-for-community-tours article and its Evanston listing; hebrewseniorlife.org tour-questions article; sunriseseniorliving.com resources index. Seen only in search results (not opened): the caring.com tour checklist PDF, the Seniorly/CareScout checklist article and the Kisco checklist PDF. Brookdale, Benchmark, Senior Lifestyle, Presbyterian Homes and Evanston-area community sites: not reached (403/404). Practices seen on several sites: 1. A printable tour-questions checklist, offered at the top and again mid-page of the tour article. LIVE here: /downloads/senior-living-tour-checklist.pdf is linked from /assisted-living-evanston/ and the holiday-week tour guide. 2. The article ends by handing the family to an advisor (\"Talk to a local advisor for FREE\", \"Connect Now\"). NOT FOR US: the guide is no referral service and never ranks or recommends communities. 3. A short quiz or care assessment comes before any tour step; listing pages have a compare tool (up to 4). The quiz is LIVE here: the six questions (/#assessment), linked about 4 times from each guide (checked on illinois-benefit-access-program, illinois-nursing-home-preadmission-screening, illinois-medicaid-estate-recovery and levels-of-senior-care-explained). A compare tool would present particular communities, so it is out under the Westminster Place and no-ranking rules. A blank comparison sheet is covered by the quote checklist guide. Not found anywhere: a public confirmation or next-steps page, an \"email me this checklist\" offer. Verdict: nothing to build. Every practice that fits inside the limits is already live. This is the fourth empty sprint on this lens today. Proposed: rest the lens until PJ05's g- tags and PJ15's holiday tags have been read (17 to 28 Dec), then ask from the reader's side: which landed guide sends visitors to /#assessment, and where do they stop? Second look, the same session: the communities' own sites near Evanston. Read today: belmontvillage.com (Glenview page and its tour page), threecrownspark.org (home page and its visit page), seniorlifestyle.com (North Shore Place page) and brookdale.com (Brookdale Northbrook page). Artis Wilmette and Trulee Evanston returned 503. On two or more of these sites: a short respite stay as a first try (three sites); a downloadable guide, brochure or FAQ (three); a virtual or personalised video tour (two); a dated open house (one, 26 Jan). Weighed: (a) respite as the first visit. Covered already: the Evanston respite guide is live and linked from the holiday tour guide, and PJ20 is parked on its search rule. Three communities offering short stays is supply, not demand, so it is not the reopening evidence PJ20 names. (b) A downloadable guide: live (five printables under /downloads). (c) Video tours and open houses belong to the communities. Listing them would present particular communities: dropped, as on 14 Dec. (d) A \"what happens at your first visit\" explainer: no site promises anything concrete (lunch, written pricing, meeting a nurse), and the tour checklist already covers what to ask. Verdict unchanged: nothing to build, so this is recorded as an empty sprint. Third candidate, built on the strongest evidence of the second look (short stays offered by three communities near Evanston): a holiday-travel respite post linking the live Evanston respite guide, for a group that publishes at once. Dropped. A respite post already exists (fb-evsk-1209a, ready). It is held because the Evanston/Skokie group has a post pending since 2 Dec, and the supervising session ruled on 13 Dec that it stays held. Every open group-day through 27 Dec is already booked in ops/operator/NEXT.md. The 14 Dec yield check also makes posts after 18 Dec a question for t…"
-    },
-    {
-     "utc": "2026-12-14T19:32Z",
-     "run": "cse_014eaiSefWxuZSXTzaDCnbG5",
-     "lens": "operations",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/improve/proposals/2026-12-14-empty-sprint-minutes-floor.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens operations, 14 Dec 2026. Yesterday's change (handover close after three empty sprints): kept. Efficiency for the last 24 hours shows 4 handovers and no misuse. Largest waste today: the empty-sprint minutes floor. It was refused 41 times in 24 hours, the commonest refusal, and refused this session's two real sub-agent looks at 3 and 4 minutes. The fix is in the helper, so it is written as a proposal: ops/improve/proposals/2026-12-14-empty-sprint-minutes-floor.md (the evidence, the number to move with its baseline of 41, a 24-hour test with an undo rule). Nothing loosened: the proposal keeps the rest clock and the plain empty record."
     }
    ],
    "lenses": [
@@ -67773,9 +67788,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
+    "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-18T20:47Z",
+    "last_utc": "2026-12-18T21:18Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -72196,5 +72211,5 @@
   },
   "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
  },
- "next_discovery": "Next: ACQ-1354 (decide or re-cut #378 on the licensed list after #392), then the town pages from 19 Dec 12:00Z and the 19 Dec package (with #417 replacing #391). Waiting on Joseph: after-holiday post slots (ACQ-848), tour-form tagging (ACQ-1009), the private-table question of the 18 Dec audit."
+ "next_discovery": "Next due: the Make Search Console read (about 23 Dec) for search, GEOGRAPHY and town pages; reads of ANSWER-TO-PLACEMENT and DISCHARGE on 21, 24 and 26 Dec; OTHER-LANGUAGES next step is an ACS PUMS read by age for Skokie. Waiting on Joseph: ACQ-848 (after-holiday post slots) and ACQ-1009 (tour-form view tag), COMMUNITY-NAME, LOCAL-PRESS, NEXTDOOR."
 }
