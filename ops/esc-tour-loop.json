@@ -36517,9 +36517,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf2zYW9xjs1JHX4XE3",
-   "utc": "2026-12-18T20:26Z",
+   "utc": "2026-12-18T20:28Z",
    "since_utc": "2026-12-18T20:26Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "productive_min": 1,
+   "deliverables": [
+    "lab:operations built packet:ops/tools/since_last.py, packet:ops/improve/proposals/2026-12-18-since-last-digest.md"
+   ],
+   "time_s": {
+    "lab": 165
+   },
+   "mark_utc": "2026-12-18T20:28:45Z"
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -66595,14 +66603,29 @@
      "marker": null
     },
     "operations": {
-     "last_utc": "2026-12-17T20:15Z",
-     "run": "cse_014eaiScf2dgJYu4HCzUs43K",
+     "last_utc": "2026-12-18T20:28Z",
+     "run": "cse_014eaiSf2zYW9xjs1JHX4XE3",
      "project": null,
-     "result": "Lens operations, 17 Dec 20:1xZ. Yesterday's change (helper v5.0, no clocks) judged on efficiency 24h: 27 sessions, median 6 min, 22 no-worthwhile-work; its own read is 19 Dec, kept. Costliest habit found: a READY task with a future not_before_utc counts as work now (ACQ-1303), so sessions start and find nothing workable. Fixed the instance (ACQ-1303 to waiting_on_data until 18 Dec 12:00Z) and wrote ops/improve/proposals/2026-12-17-ready-with-future-date.md for the helper fix (with the stock-shortfall evidence; no rule proposed). Built ops/tools/gsc_payload_to_md.py (carries out the 17 Dec pro…",
+     "result": "Lens operations, 18 Dec 20:3xZ. Yesterday's change judged: helper v5.0 (no clock of our own, 17 Dec) - kept, it is the owner's rule; today's numbers show its cost: 25 sessions in 24 h, median 9 min, 21 under 30 min, 23 closed no-worthwhile-work, ~174,000 characters read each; the six plan passes 19:08Z-19:57Z all added 0, each re-deriving that no input had moved. Costliest habit: re-planning lanes without first checking whether any input changed. Fixed inside limits: ops/tools/since_last.py (read-only; prints in ~400-1,000 chars what moved since the previous end commit: others' commits, owner…",
      "marker": null
     }
    },
    "log": [
+    {
+     "utc": "2026-12-18T20:28Z",
+     "run": "cse_014eaiSf2zYW9xjs1JHX4XE3",
+     "lens": "operations",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/tools/since_last.py",
+      "packet:ops/improve/proposals/2026-12-18-since-last-digest.md"
+     ],
+     "beyond_cadence": false,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lens operations, 18 Dec 20:3xZ. Yesterday's change judged: helper v5.0 (no clock of our own, 17 Dec) - kept, it is the owner's rule; today's numbers show its cost: 25 sessions in 24 h, median 9 min, 21 under 30 min, 23 closed no-worthwhile-work, ~174,000 characters read each; the six plan passes 19:08Z-19:57Z all added 0, each re-deriving that no input had moved. Costliest habit: re-planning lanes without first checking whether any input changed. Fixed inside limits: ops/tools/since_last.py (read-only; prints in ~400-1,000 chars what moved since the previous end commit: others' commits, owner decisions, queue changes, dates passed, monitor read, tour-form views/requests, inquiries, scoreboard, operator files); tested against the two previous end commits. Helper/status part and a possible Make start condition written as ops/improve/proposals/2026-12-18-since-last-digest.md for the supervising session (the start condition is a RULE PROPOSAL for Joseph, not applied)."
+    },
     {
      "utc": "2026-12-18T19:59Z",
      "run": "cse_014eaiSc3VDuZm2hkmsvxsy6",
@@ -67337,19 +67360,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens assets, 14 Dec 2026 (beyond cadence, so the evidence was not read again; built from what the lab knows). Existing asset, new format: the live rate-increase guide (position 2.5) is now a one-page printable, 'A rate increase letter from your parent's assisted living: an Illinois checklist'. Why now: under 295.2030 a fee change needs 30 days' written notice, so the letters for 1 January increases are already with families, and many will read them on the holiday visit. These families already pay for assisted living, live nearby, and compare at the yearly increase (PJ17). It is for intermediaries to hand out: ombudsman volunteers, care managers, elder-law offices, and PJ17 reader-note hosts. Built: tools/rate_letter_sheet.mjs, the PDF, and tools/test_rate_letter_pdf.py, which checks every rule sentence word for word against the built guide. Tag sheet-rate. There is no change to the guide page itself (PJ17 step 2 is after 5 Jan). Reader review: 3 corrections and 1 addition, all applied; a second reader verified them. Review PR #326. Candidates weighed: a bundle of guides for one decision (no distributor named); title fixes for top-10 pages (PJ30 already covers them); a respite printable (PJ20 is parked on zero respite queries); a hospice-family sheet (PJ27 is waiting on replies); the rate sheet. The rate sheet was chosen as the only one that is timely now and fits an existing channel. Read: sheet-rate visitors and PDF fetches at +7 days after the merge, and on 31 Jan (the PJ17 kill rule)."
-    },
-    {
-     "utc": "2026-12-14T19:15Z",
-     "run": "cse_014eaiSdhidkc8pTAtRsYr6i",
-     "lens": "calendar",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/proposals/P-WINTER-2026-12-14.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens calendar, 14 Dec 2026 (beyond cadence). Moment taken: winter-weather (December to March, on the event), whose only asset was P-JAN-S09-L1, a fall-and-Medicare text fired on an NWS advisory or snow emergency. Outside look today: api.weather.gov active alerts for Cook zone ILZ014: none, so the event text is not due. Found: this session's P-WINTER and P-WINTER-SKO land on the same falls guide as S09, so posts in one group could collide. Built: (1) spacing in growth.json and the proposal file: never the same group or week as S09; P-WINTER goes first, before the weather, and S09 waits for the event; (2) the calendar moment now names both assets and X14. Not added: a moment for the warming-centre list, because Evanston's last list (Jan 2026) was for one cold snap, with no 2026-27 notice."
     }
    ],
    "lenses": [
@@ -67489,9 +67499,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 2,
-    "empty_minutes": 1,
-    "last_utc": "2026-12-18T19:59Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-18T20:28Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
