@@ -35835,14 +35835,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdZW3JHJA7JyCMgZd2",
-   "utc": "2026-12-18T14:59Z",
+   "utc": "2026-12-18T15:02Z",
    "since_utc": "2026-12-18T14:56Z",
    "stock_ready_start": 146,
    "time_s": {
-    "planning": 238
+    "planning": 238,
+    "projects": 153,
+    "lab": 13
    },
-   "mark_utc": "2026-12-18T14:59:58Z",
-   "productive_min": 2
+   "mark_utc": "2026-12-18T15:02:44Z",
+   "productive_min": 5,
+   "deliverables": [
+    "project:PJ15 measure",
+    "project:PJ12 investigate",
+    "lab:experiments built step:PJ15, step:PJ12, packet:ops/proposals/holiday-followups-variant-b-2026-12-18.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -64700,7 +64707,7 @@
     "metric": "Replies from a person per email sent, by frame (ops/state.json outreach.replies_by_version); outside pages that name or link the guide; visits from the em- ref tags of these texts.",
     "why": "ops/state.json outreach.replies_by_version, counted 10 Dec 2026: verify-our-line 11 of 35; verify frame for a new listing 3 of 6; own texts offering a page or printable 6 of 105; template versions A-D 1 of 64 (a no). Handed over 10 Dec in ops/GROWTH-LOOP.md (retrospective and partners).",
     "plan": "1 (10 Dec, done): the 7 follow-ups due 11 Dec (em-1211f01-f07, first contacts of 4 Dec) rewritten as one question quoting one live line each; guard and disclosure check pass. 2 Read on 18 Dec (4 business days after the 11 Dec send): replies from a person to f01-f07 against the offer texts of the same round. 3 If at least 2 of 7 answer: write every follow-up due from 14 Dec in this frame and draft the next 10 first contacts to organisations not named in the guides as a question too; read again after 10 more. 4 If 0 or 1 of 7: stop the frame for organisations our pages do not name, keep it for verify emails.",
-    "next_step": "Replies to em-1218v01/v02/v03 read on 22 Dec; a reply with a rule becomes a same-day review PR",
+    "next_step": "em-1218v01-v03 replies on 22 Dec; X02 read on 24 Dec with the one-question first contacts of 17 Dec",
     "kill_when": "0 or 1 reply from a person in the first 7, or fewer than 3 in the first 17 question emails to organisations our pages do not name.",
     "lane": "partnerships",
     "id": "PJ12",
@@ -64726,11 +64733,17 @@
       "run": "cse_014eaiSdJYrtgECijzcxS2jg",
       "result": "13 Dec 2026 (lens markets sprint). The verify pool of 05:02Z was built from main before package #295 went live at 15:31Z. Diffed outside URLs on main today (5f43983 vs da965db): 20 new, of which two are organisations' own pages (ilaging.illinois.gov CCRS page, hfs.illinois.gov LTC pages), the rest statutes. Built em-1218v03: one-question verify email to the Illinois Department on Aging's general Senior HelpLine mailbox (printed on ilaging.illinois.gov/contactus.html, read 13 Dec), asking whether our line on the new private-caregiver guide is fair: that the Department's pages do not say whether the Community Care Program can serve someone in a licensed assisted living that is not a CCRS or pay for an aide the family hired. Live sentences re-read; CCRS source sentence FOUND (curl 13 Dec). disclosure_check PASS, similarity_guard PASS with v01/v02. File ops/proposals/verify-our-line-2026-12-13b.md; growth.json ready; NEXT.md 18 Dec line. HFS LTC pages: our new lines quote HFS for Medicaid rules already verified in review; no open question to ask, not used.",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-18T15:02Z",
+      "run": "cse_014eaiSdZW3JHJA7JyCMgZd2",
+      "result": "Read of X01 on its date, 18 Dec 2026 (cse_014eaiSdZW3JHJA7JyCMgZd2): em-1211f01-f07 (sent 11 Dec 15:45-15:49Z) drew 1 reply from a person in 7 (em-1211f05, 14 Dec: a downsizing consultant will share the planner; the question itself unanswered); 0 placements seen. The pre-set stop rule '0 or 1 reply in the first 7' is met: X01 STOPPED as written and moved to Finished in ops/experiments.md. Beside it, follow-ups asking one question about the recipient's OWN page or service (em-1214q, em-1215q, em-1216q, em-1216z, 17 Dec follow-ups) drew 5 of 26, all from public offices. Lesson recorded: a question about our line is still an offer to a private business; the frame that is answered is a question only that office can answer about its own work. The project's own measure (em-1218v01-v03 replies on 22 Dec) stands.",
+      "stage": "investigate"
      }
     ],
     "lens": "partners",
     "not_before_utc": "2026-12-22T15:00Z",
-    "updated_utc": "2026-12-13T19:02Z"
+    "updated_utc": "2026-12-18T15:02Z"
    },
    {
     "name": "Get the guide into Bing's index (and so DuckDuckGo, Yahoo and Copilot)",
@@ -64808,7 +64821,7 @@
     "metric": "Genuine visitors with a hol- ref tag (posts, reader notes, follow-ups), assessment starts and completions, tour-form views and tour requests from them, 15 Dec 2026 to 20 Jan 2027. Baseline, all sources together, 26 Nov to 10 Dec: 38 genuine visitors, 4 assessment starts, 4 tour-form views, 0 requests.",
     "why": "Supervising session, 11 Dec 2026. Scoreboard 10 Dec: about 2 genuine visitors a day, 0 tour requests. Map item D13 (ACQ-033, 22 Nov): trade sources put the year's inquiry peak just after the holiday visits and local outlets carry such pieces each year; it has waited as 'ready for operator' as a single post hook. Link posts in town groups brought 30 genuine visitors with everyday hooks (22 Nov to 10 Dec). The window opens within days and comes once a year. The evidence to read first is in the plan; if it does not hold, close this.",
     "plan": "1 EVIDENCE today: what the allowed official hosts tell families to look for when they visit an older relative; what local outlets and communities near Evanston ran in December and January of the last two years; the D13 record. 2 BUILD: (a) if the allowed sources carry it, 'The holiday visit: what to notice, and who to call near Evanston', a short page with a one-page printable, every point sourced, ending in the six questions (tag hol-); if they do not, no page: the six questions are the landing; (b) one seasonal line above the six questions on the home page for 18 Dec to 20 Jan, inside the home page's word budget, taken out on 21 Jan. 3 HAND TO THE OPERATOR through ops/operator/NEXT.md: a post for each open group between 18 Dec and 4 Jan (one per group, different first lines: before the visit what to look for, after it what you noticed and the six questions); a reader note for the newsletters project; where an organisation has answered us, its one follow-up is unused and it fits, a follow-up that gives it the printable for the families it will see in January. 4 MEASURE each post at +48 h by tag, and the whole each week. 5 JANUARY: 'how to see a community before you fly home' with the tour checklist; decide from the numbers what continues.",
-    "next_step": "hol-rp-1230 +48 h read on 1 Jan; 21 Dec follow-ups read for replies 23 Dec; supervising-session decision on posts after 18 Dec (PJ03)",
+    "next_step": "X15 read Mon 21 Dec 13:00Z: replies to the ~41 holiday follow-ups of 16-18 Dec; apply variant B if fewer than 3",
     "kill_when": "By 5 Jan 2027 fewer than 20 genuine hol- visitors in all and no assessment start among them.",
     "id": "PJ15",
     "status": "waiting",
@@ -64881,10 +64894,16 @@
       "run": "cse_014eaiSepmq8QyKzJopeWyH7",
       "result": "17 Dec 2026: the step's reads cannot be done yet: hol-rp-1230 is not posted before 30 Dec, so its +48 h read is 1 Jan at the earliest, and the 21 Dec follow-ups are not sent. Linked: ACQ-848 (27-29 Dec slots, PJ15 step 4) is now waiting on the supervising session after PJ03's yield check of 17 Dec put the town-group posts in question. Date moved to the first read that can exist.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-18T15:02Z",
+      "run": "cse_014eaiSdZW3JHJA7JyCMgZd2",
+      "result": "Step of 18 Dec 2026 (experiments lens, cse_014eaiSdZW3JHJA7JyCMgZd2). Read the holiday follow-ups against the other follow-ups from ops/growth.json (shipped items by class and date) and ops/state.json actions (replies from a person by tag): holiday follow-ups 16-17 Dec 1 of 21 (an Evanston law firm, 17 Dec); one-question follow-ups about the recipient's own page or service 14-17 Dec 5 of 26; offer texts 6 of 105 (R1). Confounded by recipient type (all 5 answers from public offices). 20 more holiday follow-ups are in today's block and 27 are dated 21-22 Dec (16 Mon, 11 Tue). Registered X15 in ops/experiments.md with a pre-set rule read Mon 21 Dec 13:00Z: fewer than 3 replies in about 41 -> change one thing, the closing question, to one question about the recipient's own service. Built that next version now: ops/proposals/holiday-followups-variant-b-2026-12-18.md (27 closing lines, one per item), and a gate note at the top of NEXT.md section 2 so the Monday session applies it before the 15:10Z block.",
+      "stage": "measure"
      }
     ],
-    "not_before_utc": "2026-12-23T15:00Z",
-    "updated_utc": "2026-12-17T15:43Z"
+    "not_before_utc": "2026-12-21T13:00Z",
+    "updated_utc": "2026-12-18T15:02Z"
    },
    {
     "name": "Reader notes in newsletters that older North Shore households already receive",
@@ -65694,13 +65713,11 @@
      "marker": null
     },
     "experiments": {
-     "last_utc": "2026-12-15T15:30Z",
-     "run": "cse_014eaiScFyZ7AQLjE54hKGNe",
+     "last_utc": "2026-12-18T15:02Z",
+     "run": "cse_014eaiSdZW3JHJA7JyCMgZd2",
      "project": null,
-     "result": "Empty sprint, said plainly (lens experiments, 14 Dec, about 23:18Z). I read ops/experiments.md's twelve running rows against today's date. No read date has come since the 21:08Z experiments sprint. X01 reads 18 Dec, X03 31 Dec, X04 and X05 at Make's first Search Console read (about 16 Dec), X06 4 Jan, X08 was read at 02:20Z with its kill clock to 28 Dec, X10 24 Dec, X11 weekly from 18 Dec, X12 22 Dec, X13 28 days after live. X14 (winter posts) reads +48 h after each ship, and growth.json shows both winter posts as ready, not before 18 Dec 15:00Z, so none has shipped. X02 is read per round, wi…",
-     "marker": null,
-     "looked_utc": "2026-12-14T23:29Z",
-     "clock_set": "16 Dec 2026, supervising session: due 2026-12-18T15:30Z (last real look 2026-12-14T23:29Z)"
+     "result": "Experiments lens, 18 Dec 2026 15:3x-16:0xZ (cse_014eaiSdZW3JHJA7JyCMgZd2). Read: ops/experiments.md (all 14 running rows and their read dates), ops/growth.json (shipped follow-ups by class and date; ready items for 18, 21, 22 Dec), ops/state.json actions (replies from a person by tag; the kind line of each follow-up), planner/projects PJ12, PJ15, PJ23; python3 ops/loopctl.py research experiments. Rows due: X01 (read 18 Dec) and X11 (weekly from 18 Dec). X11 was read today 13:17Z by PJ23's step (2-1-1 record unchanged, AgeOptions follow-up unanswered): not repeated. X02, X10, X12 read on 22-24…",
+     "marker": null
     },
     "local-seo": {
      "last_utc": "2026-12-18T00:29Z",
@@ -65748,6 +65765,21 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-18T15:02Z",
+     "run": "cse_014eaiSdZW3JHJA7JyCMgZd2",
+     "lens": "experiments",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ15",
+      "step:PJ12",
+      "packet:ops/proposals/holiday-followups-variant-b-2026-12-18.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 2,
+     "result": "Experiments lens, 18 Dec 2026 15:3x-16:0xZ (cse_014eaiSdZW3JHJA7JyCMgZd2). Read: ops/experiments.md (all 14 running rows and their read dates), ops/growth.json (shipped follow-ups by class and date; ready items for 18, 21, 22 Dec), ops/state.json actions (replies from a person by tag; the kind line of each follow-up), planner/projects PJ12, PJ15, PJ23; python3 ops/loopctl.py research experiments. Rows due: X01 (read 18 Dec) and X11 (weekly from 18 Dec). X11 was read today 13:17Z by PJ23's step (2-1-1 record unchanged, AgeOptions follow-up unanswered): not repeated. X02, X10, X12 read on 22-24 Dec; X03-X07, X13 later; X14 waits on posts held by ACQ-848. Candidates weighed: (1) X01 by its stop rule: 1 of 7 -> STOP, lesson written (done). (2) The holiday follow-ups, a frame no row was reading although 20 go out today and 27 are dated 21-22 Dec: 1 of 21 so far against 5 of 26 for own-service questions -> new row X15 with a pre-set Monday read and its next version built now (done). (3) Stop the holiday follow-ups now: rejected, the read is two days old, confounded by recipient type, and Monday's 16 go to public offices, the group that answers. (4) Rewrite first-contact stock for 21-22 Dec into the question frame: not needed, the stock items of 17-23 Dec already ask one question (em-1217t, a, g). Verdict: one strategy moved a real step: X01 closed on its rule; X15 registered with its variant B ready (27 closing lines) and a gate in NEXT.md, so the next 27 sends test the frame that is answered if the offer frame keeps failing."
+    },
     {
      "utc": "2026-12-18T14:38Z",
      "run": "cse_014eaiSdwYqpJH8zKrmB4oGK",
@@ -66482,19 +66514,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens partners, 14 Dec 2026 (beyond cadence: the lens evidence was not read again; instead a class found in no file here). Class: clinical driver-rehabilitation programs (a parent told to stop driving is often near a move). Read today by one sub-agent pass: program pages of NM Marianjoy, Rush, Ascension Alexian Brothers, the Shirley Ryan LIFE Center listing and Endeavor/NorthShore. Result: none publishes a general email (phone or physician order only), and phoning is off limits, so the class is DROP as an email class (pool-add for 3 new domains). Found: no program page and not our live unsafe-driving guide tells a family what to do after a stop result. Queued ACQ-1058 (search lane: a next-steps section on the live guide as a review PR). File: ops/research/driver-rehab-partners-2026-12-14.md. BUILT from that finding in the same sprint: review PR #324 adds a rides paragraph to the live unsafe-driving guide (NITA reduced fare, Ride Free steps and limits, Access Evanston coupons). Independent reader verified it after three rounds (ACQ-1058, ACQ-1059). Read date: tagged and organic visitors to the guide 28 days after merge. Stop rule: if no visitor reaches the 6 questions from it in 60 days, the paragraph stays for its own use but nothing more is built on this theme."
-    },
-    {
-     "utc": "2026-12-14T18:24Z",
-     "run": "cse_014eaiSeWSGS8x4TEFCNJU6r",
-     "lens": "channels",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1057"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens channels, 14 Dec 2026 (beyond cadence: built from what the lab knows instead of re-reading the lens evidence; lens left for the next asset of a live strategy, the email channel's landings). Read today: ops/growth.json links to guides, counted per guide, against main's ANSWER_NEXT list (build-guides.py, main at c2e299d); built main pages measured for the first tour-path link: respite 414 (skipped: its short answer changed in #312 today), independent living 172 (has a tour link), Medicaid-pending 456, talk-to-parent 330, unsafe driving 420, holiday-week touring 247 (new today, skipped), cost calculator 383 (a tool, skipped), nursing homes (open #302, skipped), rate increase (PJ17 holds it to 5 Jan). Candidates weighed: (1) a second answer-next PR now (rejected: the day's fix PRs already exceed six, addendum of 1 Dec; #323 itself may be over the cap and is the supervising session's to hold); (2) queue it for tomorrow (built: ACQ-1057, waits to 15 Dec 12:00Z); (3) a respite line (rejected, element changed today); (4) a calculator line (rejected, tool page); (5) re-reading channel yields (rejected, beyond cadence)."
     }
    ],
    "lenses": [
@@ -66632,9 +66651,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
-    "empty_minutes": 10,
-    "last_utc": "2026-12-18T14:38Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-18T15:02Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
