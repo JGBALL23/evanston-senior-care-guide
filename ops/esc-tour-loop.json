@@ -120,28 +120,6 @@
    "note": "3 Dec 2026: due when the registry should be live (1 Jan 2027); first working day after."
   },
   {
-   "id": "ACQ-457",
-   "task": "Live-page link (from F226): in illinois-benefit-access-program (the site's best-performing guide), add one related link to illinois-senior-health-insurance-program where the guide names the Senior HelpLine or Medicare help, so the SHIP guide (no impressions, map I06a) gets a link from a page Google shows. Small review PR against main from claude/<name>; the link sentence is reader-checked like any change.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-f226-bap-to-ship-link",
-   "priority": 3,
-   "evidence": "IDoA FY25 Annual Report (read 3 Dec 2026): the Senior HelpLine 'answered 135,995 calls'; 'Approximately 43 percent ... regarding the Benefit Access Program'; 'Medicare counseling, private health insurance and related health coverage plans were 12 percent'. Make read 2 Dec: BAP guide 145 impressions, 3 clicks, position 13.6; SHIP guide absent. BAP guide links CCP but not SHIP (grep, 3 Dec).",
-   "expected_tour_acquisition_value": "helps Google find and index the SHIP guide through the site's strongest page; families calling about one state program usually need the next",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "link added; build and all suites pass; review PR open; reader check finished",
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-03T05:49Z",
-   "note": "3 Dec 2026: the BAP guide changed 3 Dec (package #154, online-application link) and is reviewed 25 Nov: held by the 28-day rule.",
-   "held_until_before_1218": "2026-12-23T15:00Z",
-   "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first."
-  },
-  {
    "id": "ACQ-492",
    "task": "After the 28-day window (from 28 Dec 2026), if the Search Console reads show the first change did not lift clicks: (1) va-caregiver-support-program title: write out the acronym PCAFC (GOV.UK 'Write clear titles': 'If the abbreviation is not well known, write it out in full if you use it in a title'), using the searched words 'Comprehensive Assistance for Family Caregivers'; (2) illinois-advance-directive-power-of-attorney description: add the public's term 'medical power of attorney' (query 'medical power of attorney illinois', 13 impressions, position 23.6), within 160 characters, ending with a full stop. One small review PR against main, both checked by an independent reader.",
    "workstream": "search",
@@ -35285,6 +35263,35 @@
    },
    "done_utc": "2026-12-18T18:46Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-457",
+   "task": "Live-page link (from F226): in illinois-benefit-access-program (the site's best-performing guide), add one related link to illinois-senior-health-insurance-program where the guide names the Senior HelpLine or Medicare help, so the SHIP guide (no impressions, map I06a) gets a link from a page Google shows. Small review PR against main from claude/<name>; the link sentence is reader-checked like any change.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-f226-bap-to-ship-link",
+   "priority": 3,
+   "evidence": "IDoA FY25 Annual Report (read 3 Dec 2026): the Senior HelpLine 'answered 135,995 calls'; 'Approximately 43 percent ... regarding the Benefit Access Program'; 'Medicare counseling, private health insurance and related health coverage plans were 12 percent'. Make read 2 Dec: BAP guide 145 impressions, 3 clicks, position 13.6; SHIP guide absent. BAP guide links CCP but not SHIP (grep, 3 Dec).",
+   "expected_tour_acquisition_value": "helps Google find and index the SHIP guide through the site's strongest page; families calling about one state program usually need the next",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "link added; build and all suites pass; review PR open; reader check finished",
+   "score": 6.0,
+   "status": "dropped",
+   "found_utc": "2026-12-03T05:49Z",
+   "note": "3 Dec 2026: the BAP guide changed 3 Dec (package #154, online-application link) and is reviewed 25 Nov: held by the 28-day rule.",
+   "held_until_before_1218": "2026-12-23T15:00Z",
+   "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first.",
+   "result": "Verdict: DROP, on evidence read 18 Dec 2026 on main. (1) The premise has changed: illinois-senior-health-insurance-program is now named in RELATED by 5 guides (medicare-savings-program, fide-snp, moving-parent, dental, hearing-loss), two of them with Search Console impressions (FIDE-SNP 283, MSP 47, period 16 Nov-13 Dec). (2) The BAP guide's three RELATED slots (MSP, Extra Help, home-delivered meals) each hold a guide with exactly 2 inbound links, so none can be replaced (RELATED_MIN_INBOUND 2). (3) An in-body sentence would add a new source and claim to the site's best page for a weak intent match: its queries are the license-plate discount and the application (e.g. 'benefit access program license plate discount', 'illinois department on aging benefit access application'), not Medicare plan choice. Reopen if SHIP-guide impressions stay at zero after its new inbound links have been crawled, or if BAP queries about Medicare appear.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "main build-guides.py RELATED; GSC payload 2026-12-16 read"
+   },
+   "done_utc": "2026-12-18T18:47Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -35295,7 +35302,7 @@
   "picked": "ACQ-1309 done (PR #394), ACQ-1332 done (reader reopened 93a678a for scope; corrected in 2746899), ACQ-1333 done (corrections verified)",
   "why": "Worked: PR #394 gives the top click page (Benefit Access) the $10 plate fee from the statute, reader-verified; Mon 21 Dec send list ordered; +1 stock email; stopped: no-worthwhile-work; resume: 19:03Z search-console sweep or a new read/reply"
  },
- "last_verified_action": "ACQ-527 done 2026-12-18T18:46Z: Verdict: already done on main. The driving guide illinois-parent-unsafe-driving-family-report already names senior-transportation-evanston (live 18 Dec 2026, A…",
+ "last_verified_action": "ACQ-457 dropped 2026-12-18T18:47Z: Verdict: DROP, on evidence read 18 Dec 2026 on main. (1) The premise has changed: illinois-senior-health-insurance-program is now named in RELATED by 5 guides …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36354,10 +36361,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbvgwZexrjwWT5kFU3",
-   "utc": "2026-12-18T18:46Z",
+   "utc": "2026-12-18T18:47Z",
    "since_utc": "2026-12-18T18:26Z",
    "stock_ready_start": 105,
-   "productive_min": 11,
+   "productive_min": 12,
    "deliverables": [
     "pr:PR #395",
     "pr:PR #396",
@@ -36375,12 +36382,13 @@
     "pr:PR #408",
     "pr:PR #409",
     "pr:PR #410",
-    "verdict:main build-guides.py RELATED illinois-parent-unsafe-driving-family-report"
+    "verdict:main build-guides.py RELATED illinois-parent-unsafe-driving-family-report",
+    "verdict:main build-guides.py RELATED; GSC payload 2026-12-16 read"
    ],
    "time_s": {
-    "tasks": 1237
+    "tasks": 1261
    },
-   "mark_utc": "2026-12-18T18:46:37Z"
+   "mark_utc": "2026-12-18T18:47:01Z"
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
