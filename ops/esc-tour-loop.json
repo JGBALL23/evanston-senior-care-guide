@@ -34773,10 +34773,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-18T14:02Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Make; GSC read of 16 Dec in payload)",
-  "picked": "ACQ-1236 done; ACQ-1327 done; ACQ-1257 waiting_on_data to 19 Dec 13:30Z (DEMAND Open full)",
-  "why": "Worked: package #392 cut (FIDE SNP 31 Dec deadline, 3 new guides, bed-hold title), winter demand topic on drafts, law-office reply draft, PJ23 step; stopped: no-worthwhile-work; resume: 14:30Z sweeps"
+  "utc": "2026-12-18T14:39Z",
+  "event": "Make controller: Make API fire: timer start (recovery, waiting work, wake time or pickup) with Search Console payload read 2026-12-16T19:11Z",
+  "picked": "none ready; event waits ACQ-848 and ACQ-1009 unchanged (waiting on owner/supervisor)",
+  "why": "Worked: open-field lab look (lodging, hospital visitor pages, school and newcomer-guide transfers) found nothing to build; plan distribution/search and sweeps asset-gaps/live-accuracy +0 on unchanged evidence; stopped: no-worthwhile-work; resume: sweep operator-next 14:59Z"
  },
  "last_verified_action": "ACQ-1327 done 2026-12-18T14:01Z: Package PR #392 (claude/package-20261218, head 3d593286, from main bded404f), cut 14:01Z: contains #388 (FIDE SNP MDSP 2027, 31 Dec deadline), #386 (bed-hold t…",
  "last_stop": {
@@ -35834,21 +35834,124 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdwYqpJH8zKrmB4oGK",
-   "utc": "2026-12-18T14:38Z",
-   "since_utc": "2026-12-18T14:26Z",
-   "stock_ready_start": 146,
-   "productive_min": 13,
-   "time_s": {
-    "lab: nothing found": 751,
-    "planning": 11
-   },
-   "mark_utc": "2026-12-18T14:38:42Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdwYqpJH8zKrmB4oGK",
+    "start_utc": "2026-12-18T14:26Z",
+    "end_utc": "2026-12-18T14:39Z",
+    "launch": "Make API fire: timer start (recovery, waiting work, wake time or pickup) with Search Console payload read 2026-12-16T19:11Z",
+    "time_by_kind": {
+     "lab: nothing found": 13,
+     "planning": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 47,
+     "chars": 108901,
+     "status_calls": 2,
+     "status_chars": 41962,
+     "status_file_calls": 1,
+     "status_file_chars": 10034,
+     "refused": 3
+    },
+    "refused_by": {
+     "project-discover: An empty sprint is the record of": 2,
+     "close: OPERATOR STOCK is short by 7 the": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 15665
+    },
+    "outcome": "Worked: open-field lab look (lodging, hospital visitor pages, school and newcomer-guide transfers) found nothing to build; plan distribution/search and sweeps asset-gaps/live-accuracy +0 on unchanged evidence; stopped: no-worthwhile-work; resume: sweep operator-next 14:59Z",
+    "done": 0,
+    "changed": 3,
+    "tasks": "none ready; event waits ACQ-848 and ACQ-1009 unchanged (waiting on owner/supervisor)",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-18T19:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 1.7,
+    "budget_used_hours_7d": 24.4,
+    "productive_min": 13,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "distribution +0 (no new reply since 01:00Z, scoreboard unchanged); search +0 (same GSC read); asset-gaps +0; live-accuracy +0 (main bded404 unchanged); stock short 7 for Mon 22 Dec only: not re-screened (see fallback-skipped); lab open-field empty (6 candidates dropped, ops/research/lab-open-field-visiting-family-lodging-2026-12-18.md); partnerships planned 13:17Z +0, no new evidence; build lane planned 12:24Z +2; publish/demand/technical/conversion: no new evidence since their last passes",
+    "resume_when": "sweep operator-next at 14:59Z, demand-questions at 15:06Z, lab lens experiments at 15:30Z, or a new Search Console read or organisation reply",
+    "sweep_due_left": [
+     "demand-questions",
+     "operator-next"
+    ],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-18T14:39Z",
+      "run": "cse_014eaiSdwYqpJH8zKrmB4oGK",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "open-field",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "experiments"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 146,
+     "ready_end": 146,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 1,
+     "empty_minutes": 10,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 7 (first day to fill: 2026-12-22)",
+     "project discovery: lens experiments",
+     "planning: build, publish, demand, technical",
+     "sweep angles: demand-questions, operator-next",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSb2uUAQEmi1tSNjZiN",
     "start_utc": "2026-12-18T12:56Z",
@@ -44007,135 +44110,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeaQdybRCpmpGcL1p4",
-    "start_utc": "2026-12-14T22:09Z",
-    "end_utc": "2026-12-14T22:43Z",
-    "launch": "completion of cse_014eaiSarXdvt3P5ZGECuvbG",
-    "time_by_kind": {
-     "lab: nothing found": 34,
-     "projects": 0,
-     "close": 0
-    },
-    "helper": {
-     "calls": 28,
-     "chars": 55929,
-     "status_calls": 1,
-     "status_chars": 29486,
-     "refused": 6
-    },
-    "refused_by": {
-     "project-discover: An empty sprint is the record of": 2,
-     "close: THE LAB IS OPEN a lens is": 2,
-     "help: True": 2
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "keep"
-     ],
-     "annex_chars": 4767
-    },
-    "outcome": "Worked: three lab sprints (channels, partners, conversion) looked outside and walked the belongings landing on a phone, found nothing to build; PJ18 first pass-on yes recorded; stopped: handover; resume: next session, fresh eyes",
-    "done": 0,
-    "changed": 3,
-    "tasks": "none",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T23:36Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 9.5,
-    "budget_used_hours_7d": 26.7,
-    "productive_min": 31,
-    "deliverables": [
-     "project:PJ18 measure"
-    ],
-    "stop_reason": "handover",
-    "considered": "ready tasks none; event waits ACQ-890/914/1009/1013/1019 unmet (supervisor/package decisions); owner_decisions none unapplied for worker; monitor done 21:04Z; package cut today; plan cooling to 01:57Z; sweeps none due (asset-gaps 01:28Z); stock resting to 23:36Z; frontier not due; lab: channels empty (Patch, RoundTable, Evanston Now, Journal & Topics, Daily Herald, EPL directory 404, city/AAA/findhelp; Reddit read refused by permission check, not retried; ops/research/channels-look-2026-12-14b.md), partners empty (ombudsman, SHIP, geriatrics, CJE, LGBTQ programs: covered or no route), conversion empty (belongings landing walked on iPhone 13, no clear fault); next lens local-seo left for the…",
-    "resume_when": "now: next session takes lens local-seo; 23:36Z operator stock rest ends; 00:00Z ACQ-998",
-    "sweep_due_left": [],
-    "sessions_24h": 42,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "conversion",
-       "project": null
-      },
-      {
-       "lens": "partners",
-       "project": null
-      },
-      {
-       "lens": "channels",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "local-seo"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 242,
-     "ready_end": 242,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 3,
-     "empty_minutes": 30,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "project discovery: lens local-seo",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-18T14:02Z",
-   "eligible_now": 5,
+   "written_utc": "2026-12-18T14:39Z",
+   "eligible_now": 6,
    "next_due": [
-    {
-     "utc": "2026-12-18T14:37Z",
-     "what": "sweep angle live-accuracy"
-    },
-    {
-     "utc": "2026-12-18T14:59Z",
-     "what": "sweep angle operator-next"
-    },
-    {
-     "utc": "2026-12-18T15:06Z",
-     "what": "sweep angle demand-questions"
-    },
-    {
-     "utc": "2026-12-18T15:30Z",
-     "what": "project discovery: lens experiments"
-    },
     {
      "utc": "2026-12-18T19:00Z",
      "what": "project discovery: lens assumptions"
@@ -44143,6 +44123,22 @@
     {
      "utc": "2026-12-18T19:03Z",
      "what": "sweep angle search-console"
+    },
+    {
+     "utc": "2026-12-18T20:15Z",
+     "what": "project discovery: lens operations"
+    },
+    {
+     "utc": "2026-12-18T20:58Z",
+     "what": "monitor"
+    },
+    {
+     "utc": "2026-12-19T00:58Z",
+     "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-19T00:58Z",
+     "what": "sweep angle publish-ready"
     }
    ]
   },
@@ -70839,5 +70835,5 @@
   "revised_by": "supervising session",
   "revised_note": "After the owner's message of 17 Dec 2026, 15:11 Chicago (owner_decisions 2026-12-17T21:11Z): diagnosis rewritten from that day's numbers; Q1's theme names the one constraint; next steps of P1, P2, P4, P5 and P6 brought up to date. Removed, because they were the supervising session's own limits and not the owner's: P2 'one local asset a week'; P5 'at most three proposals per class before a response is seen' and 'No new plain-request class'; P1 'none on an element changed in the last 28 days'; P6 'a change to a step only after 30 genuine visitors' (the owner's rule of 16 Dec stands in its place); the principle that made a page element wait for a measurement. The earlier texts are kept beside the new ones (..._before_1217). This is a way of reading the numbers: it adds no rule, no required step and no report."
  },
- "next_discovery": "Next due: night watch 04:00Z, then sweeps seasonal (05:57Z) and page-ladder (06:01Z), ACQ-1303/1307 at 12:00Z, package cut 14:00Z. Waiting on Joseph via the supervising session: ACQ-848 (PJ03 test-post yield) and ACQ-1009 (tag tour-form views by source); a calendar lab look early January should re-read Skokie, Winnetka-Northfield, Highland Park and township calendars once winter programs post."
+ "next_discovery": "Next due: sweeps operator-next (14:59Z) and demand-questions (15:06Z), lab lens experiments (15:30Z); operator stock short 7 for Mon 22 Dec with six classes empty in a row today. Waiting on Joseph/supervisor: ACQ-848 (test-post yield check) and ACQ-1009 (tour-form source tag, lettered decision)."
 }
