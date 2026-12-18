@@ -734,11 +734,12 @@
    "executor": "worker (research and preparation only)",
    "done_when": "Fee confirmed current from an official source read that day and a reader-verified review PR against main opened, or the task updated to waiting_on_data with the exact read that is missing.",
    "score": 3.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-18T00:29Z",
-   "not_before_utc": "2026-12-19T01:00Z",
-   "note": "18 Dec 00:5xZ: worked at once. Confirmed from IDoA press release 25844 (28 Dec 2022): $10 sticker from 1 Jan 2023 under P.A. 102-0807. Current confirmation failed: ilga.gov statute 625 ILCS 5/3-806.3 and the Secretary of State fee page both answered 403 to this cloud session (WebFetch and curl); not retried. Two 2026 bills (SB3484, HB4843) appear in search results for the fee and were not readable. Needed: one read of the statute's current text (or ilsos.gov fees) from a session or browser that can open ilga.gov, then the one-sentence PR."
+   "not_before_utc": null,
+   "note": "18 Dec 00:5xZ: worked at once. Confirmed from IDoA press release 25844 (28 Dec 2022): $10 sticker from 1 Jan 2023 under P.A. 102-0807. Current confirmation failed: ilga.gov statute 625 ILCS 5/3-806.3 and the Secretary of State fee page both answered 403 to this cloud session (WebFetch and curl); not retried. Two 2026 bills (SB3484, HB4843) appear in search results for the fee and were not readable. Needed: one read of the statute's current text (or ilsos.gov fees) from a session or browser that can open ilga.gov, then the one-sentence PR. 18 Dec 17:4xZ (cse_014eaiSeqE7pMjfHVbBuw4Sc): the readable statute read the task waited for is available: ILGA's public file repository (ftp.ilga.gov, 'synchronized nightly from ILGA production systems'; the route check-citations.sh uses, with the repository's own intermediate certificate) returned 625 ILCS 5/3-806.3 today: 'shall be $10 instead of the fee otherwise provided', source line ending 'P.A. 102-807, eff. 1-1-23' with no later act, so SB3484/HB4843 have not changed it. Made ready.",
+   "note_append": "18 Dec 17:4xZ (cse_014eaiSeqE7pMjfHVbBuw4Sc): the readable statute read the task waited for is available: ILGA's public file repository (ftp.ilga.gov, 'synchronized nightly from ILGA production systems'; the route check-citations.sh uses, with the repository's own intermediate certificate) returned 625 ILCS 5/3-806.3 today: 'shall be $10 instead of the fee otherwise provided', source line ending 'P.A. 102-807, eff. 1-1-23' with no later act, so SB3484/HB4843 have not changed it. Made ready."
   },
   {
    "id": "ACQ-1323",
@@ -35958,17 +35959,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeqE7pMjfHVbBuw4Sc",
-   "utc": "2026-12-18T17:43Z",
+   "utc": "2026-12-18T17:45Z",
    "since_utc": "2026-12-18T17:26Z",
    "stock_ready_start": 104,
    "time_s": {
-    "planning": 1066
+    "planning": 1066,
+    "tasks": 124
    },
-   "mark_utc": "2026-12-18T17:43:46Z",
+   "mark_utc": "2026-12-18T17:45:50Z",
    "productive_min": 2,
    "current": {
-    "what": "plan:technical",
-    "since_utc": "2026-12-18T17:32Z"
+    "what": "discover:conversion",
+    "since_utc": "2026-12-18T17:44Z"
    }
   },
   "monitor": {
