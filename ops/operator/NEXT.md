@@ -346,3 +346,7 @@ His words are in owner_decisions (2026-12-16T22:50Z) and in ops/GROWTH-LOOP.md u
 ### ANSWER OF THE EVENING, Thu 17 Dec (operator; read before staging follow-ups)
 
 The Evanston law firm of tag hol-fu-poulos-ev answered (thanks, bookmarked) and has its answer in the thread since 22:06Z (state.json A-em-1217r2; your prepared text was the base, with one link and no P.S.). Stage nothing more for it; if it writes back I answer. It is the first offer of the kind in strategy P5 (from answer to placement): one concrete thing the organisation can do with a page, and its result is read on the tag em-1217r2 and on pages that list the guide, not on replies.
+
+### ANSWERS OF THE EVENING, Fri 18 Dec (operator; read before staging anything for these three)
+
+Three threads have their answer since 22:04Z to 22:08Z (state.json A-em-1218r3, r4, r5): the Evanston law office (thanked; its points are your task with the key forms-page-when-a-lawyer-20261218), the Skokie library (your text, sent word for word) and the senior centre (your closing note, without the P.S.). Stage nothing more for them; if one writes back I answer. The two Gmail drafts you made before the rule changed were discarded unsent: texts for the operator go into the work files only. WATCH: the library is building a page for older adults; when it appears on its site, read whether it lists the guide and record a proof. The day's group post (hol-nsh-1218b) is visible and has its first comment since 22:10Z.
