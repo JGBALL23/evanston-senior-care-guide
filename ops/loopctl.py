@@ -1516,6 +1516,11 @@ def report_view(d, now, cloud):
                "two_meanings_of_placement": "The files' word 'placement' (placements_live) means a page of another "
                                             "organisation that lists the guide. A family placed in a community is a "
                                             "different thing and is not measured anywhere yet. Never report the first as the second.",
+               "labels": {"tour_requests": "verified: a notification email or a POST answered 200",
+                          "visits_until_2026-12-15": "estimate: each visit was classified by a reader",
+                          "visits_from_2026-12-16": "incomplete: host totals for browser-class requests, automated and own checks included",
+                          "completed_tours_move_ins_revenue": "not recorded: verified only when the owner or a community confirms; kept outside this repository",
+                          "sessions_hours_deliverables": "automated activity: what the worker recorded about its own work"},
                "note": "qualified visits = genuine_visitors of the scoreboard; tour requests = its tour_requests (a "
                        "notification email or a POST answered 200); family inquiries are the same count until another "
                        "way to ask exists; a date without a row is unmeasured, not zero",
