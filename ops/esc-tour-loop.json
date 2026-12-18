@@ -35835,9 +35835,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdZW3JHJA7JyCMgZd2",
-   "utc": "2026-12-18T14:56Z",
+   "utc": "2026-12-18T14:59Z",
    "since_utc": "2026-12-18T14:56Z",
-   "stock_ready_start": 146
+   "stock_ready_start": 146,
+   "current": {
+    "what": "plan:publish",
+    "since_utc": "2026-12-18T14:57Z"
+   },
+   "time_s": {
+    "planning": 200
+   },
+   "mark_utc": "2026-12-18T14:59:20Z"
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -44455,10 +44463,11 @@
     ],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-17T14:34Z",
-    "last_plan_result": "17 Dec 14:4xZ: the only drafts-only page went into batch #384, which is inside package #383 (third cut). No other page qualifies; nothing to add.",
+    "last_planned_utc": "2026-12-18T14:59Z",
+    "last_plan_result": "18 Dec 15:2xZ: every ops/reviews packet with a publish-ready verdict was checked against main's built guides and the open publish batch (#20261217-1) and open PRs: all are live, in batch, or in their own open review PR (#358 #359 #360 #377 #387 #389 #390 #391). Trial merge of origin/main into the 1…",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
-    "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
+    "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request",
+    "last_plan_run": "cse_014eaiSdZW3JHJA7JyCMgZd2"
    },
    {
     "id": "demand",
@@ -44959,6 +44968,7 @@
    }
   ],
   "log": [
+   "2026-12-18T14:59Z publish +0: 18 Dec 15:2xZ: every ops/reviews packet with a publish-ready verdict was checked against main's built guides and the open publish batch (#20261217-1) and open …",
    "2026-12-18T14:38Z search +0: 18 Dec 14:4xZ: this run's payload carries the same Search Console read as 16 Dec (read 2026-12-16T19:11Z, period 16 Nov-13 Dec); the 03:12Z and 13:01Z passes c…",
    "2026-12-18T14:38Z distribution +0: 18 Dec 14:4xZ: checked for evidence newer than the 13:01Z pass: Gmail inbox newer_than:1d shows no new organisation reply (the Evanston law office's answer of …",
    "2026-12-18T13:17Z partnerships +0: 18 Dec 13:20Z: new evidence since 03:15 = the Evanston law office's answer (18 Dec 01:00Z; reply draft prepared under step 8a) and PJ23's re-read (2-1-1 live, …",
@@ -44997,8 +45007,7 @@
    "2026-12-17T15:09Z demand +0: 17 Dec 15:1xZ: DEMAND.md ## Open on drafts holds 2 of 3; five gated demand topics already wait for slots (ACQ-1206 made ready for the free one; 1207, 1236, 123…",
    "2026-12-17T15:04Z distribution +0: 17 Dec: read channel_yield and distribution map items (D1 active, D13 ready for operator, D2/D8/D11/D14/D15/F284a on watch with no reopening event dated, other…",
    "2026-12-17T15:04Z search +0: 17 Dec: Search Console pages/queries read of 16 Dec (16 Nov-13 Dec). Candidates: (1) does-medicare-pay-for-senior-care 1631 imp pos 37.9, 0 clicks - title/desc…",
-   "2026-12-17T14:34Z publish +0: 17 Dec 14:4xZ: the only drafts-only page went into batch #384, which is inside package #383 (third cut). No other page qualifies; nothing to add.",
-   "2026-12-17T14:19Z publish +1: 17 Dec 14:2xZ: one drafts-only page, licensed-assisted-living-near-evanston-idph-list, is publish-ready (packet of 17 Dec), with its additions applied in 19af3…"
+   "2026-12-17T14:34Z publish +0: 17 Dec 14:4xZ: the only drafts-only page went into batch #384, which is inside package #383 (third cut). No other page qualifies; nothing to add."
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
