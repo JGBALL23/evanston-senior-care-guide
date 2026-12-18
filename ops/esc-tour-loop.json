@@ -36405,10 +36405,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbvgwZexrjwWT5kFU3",
-   "utc": "2026-12-18T18:55Z",
+   "utc": "2026-12-18T18:57Z",
    "since_utc": "2026-12-18T18:26Z",
    "stock_ready_start": 105,
-   "productive_min": 13,
+   "productive_min": 14,
    "deliverables": [
     "pr:PR #395",
     "pr:PR #396",
@@ -36438,9 +36438,10 @@
    ],
    "time_s": {
     "tasks": 1768,
-    "planning": 13
+    "planning": 13,
+    "lab: nothing found": 104
    },
-   "mark_utc": "2026-12-18T18:55:41Z"
+   "mark_utc": "2026-12-18T18:57:25Z"
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -66308,10 +66309,10 @@
      "marker": null
     },
     "assets": {
-     "last_utc": "2026-12-17T18:38Z",
-     "run": "cse_014eaiSdfZQhEgaDe8SG9Rfe",
+     "last_utc": "2026-12-18T18:57Z",
+     "run": "cse_014eaiSbvgwZexrjwWT5kFU3",
      "project": null,
-     "result": "Lens assets, 17 Dec 2026 (question 2: pages inside Google's top 10 with no clicks because of title or description). SOURCES READ TODAY: the routine-fire payload's Search Console pages and queries (Make read 16 Dec, 16 Nov-13 Dec); main's build-guides.py and git log for each candidate's title history; PJ30's page list (ops/research/pj30-pages-4-7-readiness-2026-12-14.md, planner/projects PJ30); web search 'nursing home bed hold policy illinois hospital' (hfs.illinois.gov provider notices, medicaidplanningassistance.org 'Nursing Homes and Their Bed-Hold Policies', ilga.gov 89 IAC 140, justicein…",
+     "result": "Lab look, lens assets, 18 Dec 2026 18:58-19:0xZ (cse_014eaiSbvgwZexrjwWT5kFU3). Read first: research unsafe-driving/preadmission/bed-hold (5, 19 and 7 files), the close of the earlier lab-assets look today (title side done: unsafe-driving changed 16 Dec, incontinence title already matches), ops/research/gsc-2026-12-16-make.md (top-10 pages with 0 clicks: unsafe-driving 49 impr pos 5.9, bed-hold 27 at 6.6, how-long-to-move 13 at 6.1, incontinence 26 at 8.7), and the ledger. Candidates compared: (1) a second title change on unsafe-driving: rejected, changed 16 Dec and Make's query rows stop at …",
      "marker": null
     },
     "benchmarks": {
@@ -66407,6 +66408,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-18T18:57Z",
+     "run": "cse_014eaiSbvgwZexrjwWT5kFU3",
+     "lens": "assets",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "quick": true,
+     "result": "Lab look, lens assets, 18 Dec 2026 18:58-19:0xZ (cse_014eaiSbvgwZexrjwWT5kFU3). Read first: research unsafe-driving/preadmission/bed-hold (5, 19 and 7 files), the close of the earlier lab-assets look today (title side done: unsafe-driving changed 16 Dec, incontinence title already matches), ops/research/gsc-2026-12-16-make.md (top-10 pages with 0 clicks: unsafe-driving 49 impr pos 5.9, bed-hold 27 at 6.6, how-long-to-move 13 at 6.1, incontinence 26 at 8.7), and the ledger. Candidates compared: (1) a second title change on unsafe-driving: rejected, changed 16 Dec and Make's query rows stop at 'n', so its driving queries are not visible to judge a title against; (2) a printable bundle of the Medicare and cost pages for intermediaries: rejected for today, the hospital-discharge sheet (PJ33) already covers the intermediary route and was offered only in replies; (3) GEOGRAPHY (ledger: the one untested approach; EMAIL-VERIFY-LINE reopens with each town page, about 4 in 10 answered): chosen, the next town page beside Evanston is Rogers Park/West Ridge, but it is already queued as ACQ-1308 (not before 19 Dec 12:00Z, the day's three-new-guides limit used by #389, #390, #391), and the gate rejected my duplicate. Nothing new built by this look; the work it points to is dated for tomorrow's window. Also this session: 20 review PRs (12 re-cuts, 8 live-page improvements) and a stock research batch on Parkinson's/memory-café programmes in progress."
+    },
     {
      "utc": "2026-12-18T17:55Z",
      "run": "cse_014eaiSeqE7pMjfHVbBuw4Sc",
@@ -67143,19 +67156,6 @@
      "beyond_cadence": true,
      "minutes": 2,
      "result": "Lens open-field, 14 Dec 2026, beyond cadence (lens evidence not re-read; two empty open-field sprints earlier today, so the lens was left for a gap found in no file). Looked: no live guide on main mentions snow, ice, cold or heat (grep of _dist on main), and there is no winter-safety post beyond P-LIHEAP-1. I read the following outside today with a sub-agent and then re-read them by curl: the City of Evanston Snow Shoveling Program page (current) and its 27 Oct 2025 notice; the ICC winter-rule release of 9 Dec 2025 (83 Ill. Adm. Code 280.135); CDC winter-weather prevention. The warming-centre list (Jan 2026) and the ComEd medical certificate form were not used: there is no 2026-27 notice, and the certificate is about non-payment only. Candidates: (1) a winter-safety guide for a parent alone: today's 3 new guides are used (#308, #317, #318) and DEMAND.md Open holds 3, so it was not queued; first read the post's number. (2) a winter section in the holiday-visit guide: PR #320 is pending on that page, so it was not stacked. (3) a post text: BUILT. P-WINTER is ready for the operator: three winter things for a parent who lives alone near Evanston (snow help via 311, the winter disconnection rule, the falls guide as landing), for Evanston groups only, 18 Dec to 31 Jan. It has the tag fb-<group>-<MMDD>-winter, a +48 h read and a stop rule, and passed disclosure_check. Files: ops/proposals/P-WINTER-2026-12-14.md, ops/growth.json, ops/operator/NEXT.md."
-    },
-    {
-     "utc": "2026-12-14T19:08Z",
-     "run": "cse_014eaiScETXHwXFTJLfAHGLN",
-     "lens": "seekers",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1066"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens seekers, 14 Dec 2026 (third and fourth seekers looks today took new angles, not the earlier ones). Two sub-agent passes outside today: (1) triggers for 14-24 Dec near Evanston (respiratory illness in Illinois, winter weather notices, December local media on older adults alone or discharge delays, Medicare changes from 1 Jan 2027): nothing dated December for Illinois; the 2027 Medicare amounts are already handled (ACQ-043, PR #236). (2) What families type when they need a place within days ('emergency respite care Evanston', 'short term assisted living stay north shore holidays', 'memory care immediate availability Evanston', 'where can mom go when caregiver is sick Illinois', 'assisted living waitlist Evanston'): directories and chain providers hold page one; the site is in none; the Illinois Respite Coalition's Emergency Respite Care Program (one-time funding when the caregiver is ill or hospitalized and no other funding exists) is on thin pages only, and our Evanston respite guide does not mention it (main grep). Candidates: (a) emergency-respite paragraph on the live Evanston respite guide (KEPT; gate passed; live-page caps used today, so from 15 Dec 13:15Z; source-host rule noted: dscc.uic.edu is not an allowed host); (b) a 72-hour placement guide (a fourth new guide today: left, the cap); (c) vacancy or waitlist information (would present particular communities: dropped); (d) a holiday short-stay post (P-DRIVE and hol-* fill the slots: left); (e) respiratory-season hook (no Illinois data: dropped). BUILT: task ACQ-1066. Number: impressions for emergency respite + Evanston queries after merge (baseline 0); respite page to 6-questions clicks. Stop rule: no impressions in 45 days means no further emergency pages."
     }
    ],
    "lenses": [
@@ -67295,9 +67295,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
-    "empty_minutes": 0,
-    "last_utc": "2026-12-18T17:55Z",
+    "empty_streak": 1,
+    "empty_minutes": 1,
+    "last_utc": "2026-12-18T18:57Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
