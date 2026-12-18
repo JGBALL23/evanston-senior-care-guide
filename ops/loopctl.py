@@ -3548,20 +3548,27 @@ def main():
                            "eighteen sessions on 12 Dec closed this way inside half an hour, and what cannot be named "
                            "cannot be fixed. Nothing else changes." % elapsed,
                  "elapsed_minutes": elapsed}, 6)
+        # v5.1: a complete stop statement answers for the stock too (owner, 18 Dec 2026: no mandatory activity that he
+        # did not authorize; a reason in writing takes the place of one more class screened).
+        pre_stop_ok_ = False
+        if a.stop_reason in NO_WORK_REASONS and a.stop_file:
+            pre_stop_ok_ = not stop_statement(a.stop_file, open_kinds(st))[1]
         tried_ = sum(1 for e_ in ((pl.get("stock") or {}).get("log") or [])
                      if isinstance(e_, dict) and e_.get("run") == run and e_.get("empty"))
         stock0_ = c["lock"].get("stock_ready_start") if c["lock"].get("holder") == run else None
         grew_ = isinstance(stock0_, int) and isinstance(st["stock"].get("ready"), int) and st["stock"]["ready"] > stock0_
         if (a.stop_reason in NO_WORK_REASONS and st["stock"]["due"] and not tried_ and not grew_
-                and not a.fallback_skipped.strip()):
-            out({"refused": True, "wrote": "nothing",
+                and not a.fallback_skipped.strip() and not pre_stop_ok_):
+            out({"refused": True, "wrote": "nothing", "open_work": open_kinds(st),
                  "reason": "OPERATOR STOCK is short by %s: the operator sends up to %s each weekday and nothing else "
                            "reaches people. Ready by sending day: %s; date new items for %s first (planner/stock). "
-                           "Before closing with %s, write the next batch as stock.how says and commit it. One class that "
-                           "fails today is no reason to stop: take the next class. A class that gives nothing is recorded "
-                           "with stock-batch CLASS --empty --result TEXT; after one such record, or a batch added, this "
-                           "check passes (so far this session: %d). If the stock cannot honestly be filled now, repeat "
-                           "close with --fallback-skipped \"<the reason>\". Nothing rests the stock any more. "
+                           "Before closing with %s, either write the next batch as stock.how says and commit it, or say why not: "
+                           "whether one more class is worth screening is your judgment (the ledger says which pools are "
+                           "used up). A class that gives nothing is recorded with stock-batch CLASS --empty --result TEXT "
+                           "(so far this session: %d). If filling the stock has no real expected value today, give the "
+                           "reason for 'operator stock' in a complete stop statement (close --stop-file; open_work lists "
+                           "the kinds it must answer) or repeat close with --fallback-skipped \"<the reason>\". No "
+                           "class has to be screened in order to close. "
                            "If the session is out of time, close "
                            "with --stop-reason time; if your working context is too large, --stop-reason context-full; "
                            "if a usage limit, a store error or a refused permission stops it, --stop-reason usage-limit, "
