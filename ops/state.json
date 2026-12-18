@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-17T22:10Z",
-  "last_run_utc": "2026-12-17T22:10Z",
+  "updated_utc": "2026-12-18T09:43Z",
+  "last_run_utc": "2026-12-18T09:43Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -740,7 +740,6 @@
     ]
   },
   "log": [
-    "2026-12-13T09:46Z supervising session DAILY CHECK (Sun 13 Dec): the worker ran 8.2 hours in 17 sessions from 01:12Z after helper v4.11.1 (the 23:57Z stop was a fault, fixed); the payment tool's three stages are done, review pull request 283 is with the supervising session and excluded from every package; stock 265 ready, the next five sending days at 50; eleven guides in one night: new guides held to three a day; citation live; no mail from a person in 12 hours; no usage limit",
     "2026-12-13T10:01Z supervising session: independent review of the payment tool, round 1 (pull request 283): suites, gate and a thirteen-family browser walk pass and the official pages re-read agree; ten must-fix findings on how the plan reads (names, length, the calls, Supportive Living's line) in ops/reviews/pay-plan-supervisor-1.md, task ACQ-971",
     "2026-12-13T12:54Z supervising session: review of the payment tool, round 2 (pull request 283 at 3aef8d1): round 1 accepted (the plan opens at under half its former length; suites, gate and a thirteen-family walk pass); seven small findings, the printed plan first, in ops/reviews/pay-plan-supervisor-2.md, task ACQ-980",
     "2026-12-13T14:08Z supervising session: the worker was idle from 12:23Z to its own wake at 14:35Z: the 12:17Z session met a refused close (the lab was open), left its lock to expire and reported to the controller with a wake of its own, so it ended without a close. Standing rule added (a session ends only through close); task ACQ-980 (payment tool, round 2) has been ready since 12:54Z and is first in line",
@@ -779,7 +778,8 @@
     "2026-12-17T15:32Z supervising session, DAY BLOCK 17 Dec: PACKAGE #385 merged 15:30Z (= #383 without #384 and #378; main bded404f, tree 6199c8ee, 5 new guides, 11 corrections and additions; suites, browser gate 381/381, 621/621 quotations by my own fetch). #383 closed. #384 and #378 wait for the owner (line D).",
     "2026-12-17T16:13Z supervising session, DAY BLOCK 17 Dec: 50 EMAILS 15:41-16:11Z (30 first contacts in compose windows, 24 of them with the credibility line; 20 replies in their threads: 16 one-time follow-ups and 4 next questions to organisations that answered); every address read today on the organisation's own page; 19 send copies corrected (2 spellings, 17 guesses softened); no delivery notice; one answer, a NO from a library's reference desk (closed for good). Citation read live 15:40Z. Facebook rule read: 4 genuine visits from the posts of 13-15 Dec, the threshold of 3 is met.",
     "2026-12-17T16:47Z supervising session, DAY BLOCK 17 Dec: PACKAGE #385 LIVE 16:31Z (deploy 6b240e53), live check 252 of 252 equal; IndexNow 35; Search Console requests for the five new guides and the sitemap; contact form fm-1217s submitted 16:14Z; the Skokie library got the published Skokie page in its thread 16:35Z (A-em-1217r1). No delivery notice by 16:46Z.",
-    "2026-12-17T22:10Z supervising session, evening block 17 Dec: one answer from a person (an Evanston law firm: thanks, page bookmarked), answered 22:06Z with one page to pass on and one question (A-em-1217r2); the library's no of the afternoon was already closed; no bounce from the day's 50. Facebook: identity ok, no warning, no comment or reaction on the three visible posts of the last seven days; three posts still with their groups' admins. Tour requests 0. The worker's annex fallback was corrected at 21:25Z and the next session read it and closed normally."
+    "2026-12-17T22:10Z supervising session, evening block 17 Dec: one answer from a person (an Evanston law firm: thanks, page bookmarked), answered 22:06Z with one page to pass on and one question (A-em-1217r2); the library's no of the afternoon was already closed; no bounce from the day's 50. Facebook: identity ok, no warning, no comment or reaction on the three visible posts of the last seven days; three posts still with their groups' admins. Tour requests 0. The worker's annex fallback was corrected at 21:25Z and the next session read it and closed normally.",
+    "2026-12-18T09:43Z supervising session, daily check 18 Dec: tour requests 0; the State representative's citation live; the law firm answered our question (what families get wrong: waiting too long, do-it-yourself wills and powers of attorney), to be answered at the evening block; worker 26 sessions in 24 h, 6.0 of 6.6 hours ended in something built, town who-to-call pages queued for Wilmette, Glenview and Rogers Park/West Ridge; no fault."
   ],
   "next_actions": [
     "Fri 11 Dec 15:10Z day run: read the citation page, then the send round in the order of outreach.next (elected offices without the line first; at most 50; three a day to one large domain; stop for the day at the second bounce); contact forms only where a phone number is not demanded; the reply rate per version goes to the owner that day. No Facebook post: the question posts are stopped; one lead scan a day in the evening run.",
@@ -2006,6 +2006,11 @@
             "utc": "2026-12-17T15:40Z",
             "result": "live: the page names the guide and links to /guides/",
             "by": "supervising session, day block, before the first send that carries the line (a plain request with a browser's user agent)"
+          },
+          {
+            "utc": "2026-12-18T09:43Z",
+            "result": "live: the page names the guide and links to /guides/",
+            "by": "supervising session, daily check (a plain request with a browser's user agent)"
           }
         ],
         "used_since": "2026-12-10: home page recognition block (PR 252) and the credibility line in eligible first-contact emails (disclosure-policy.md section 9)",
