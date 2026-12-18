@@ -821,6 +821,44 @@
    "found_utc": "2026-12-18T00:29Z",
    "not_before_utc": "2026-12-19T01:00Z",
    "note": "18 Dec 00:5xZ: worked at once. Confirmed from IDoA press release 25844 (28 Dec 2022): $10 sticker from 1 Jan 2023 under P.A. 102-0807. Current confirmation failed: ilga.gov statute 625 ILCS 5/3-806.3 and the Secretary of State fee page both answered 403 to this cloud session (WebFetch and curl); not retried. Two 2026 bills (SB3484, HB4843) appear in search results for the fee and were not readable. Needed: one read of the statute's current text (or ilsos.gov fees) from a session or browser that can open ilga.gov, then the one-sentence PR."
+  },
+  {
+   "id": "ACQ-1310",
+   "task": "Build guide on drafts from DEMAND.md Open topic added by the ESCG worker 2026-12-16 (open >30h, routine did not write it): 'My parent in Evanston can't drive anymore: how do they get to the doctor and around town' (Pace ADA paratransit and certification, Medicaid non-emergency medical rides for a parent at home, the City's Levy Center bus, Access Evanston taxi coupons / transportation debit card, NITA Reduced Fare and Ride Free), and when rides decide stay-home versus move. Slug senior-transportation-evanston.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:senior-transportation-evanston",
+   "evidence": "DEMAND.md Open line (drafts 9cf784f, 2026-12-16): search autocomplete 'evanston senior transportation', 'does medicare pay for senior transportation', 'elderly parent can t drive anymore' (2026-12-16); search results show only the City page and directories, no family guide. GSC 16 Nov-13 Dec has no transport query but the unsafe-driving guide got 49 impressions. No slug on main or drafts covers it (checked 18 Dec 2026).",
+   "expected_tour_acquisition_value": "A decision-stage page for Evanston families whose parent stopped driving, the moment many weigh staying home against moving; links to the tour path; feeds Q1-2.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Guide committed on drafts meeting ROUTINE.md with the five check lines and quotation checker all FOUND, topic moved to DEMAND.md Done in the same commit; review task queued for an independent reader.",
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-18T00:58Z"
+  },
+  {
+   "id": "ACQ-1311",
+   "task": "Build guide as a review pull request against main from DEMAND.md Open topic added by the ESCG worker 2026-12-16 (open >30h, routine did not write it; its sources include 77 Ill. Adm. Code 295 on ilga.gov, not an allowed drafts host): 'My parent had a stroke: after the hospital and rehab, can they go home, move to assisted living in Illinois, or do they need a nursing home'. Slug stroke-assisted-living-or-nursing-home-illinois, on the pattern of the live heart-failure and Parkinson's guides.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:stroke-assisted-living-or-nursing-home-illinois",
+   "evidence": "DEMAND.md Open line (drafts 07faf41, 2026-12-16): search autocomplete 'assisted living for stroke patients', 'nursing home for stroke patients', 'long term care facilities for stroke patients' (16 Dec 2026); questions families asked in public on a caregiver forum (16 Dec 2026). No slug on main or drafts covers stroke (checked 18 Dec 2026; main has the heart-failure and Parkinson's equivalents).",
+   "expected_tour_acquisition_value": "Decision-stage page for families choosing between home, assisted living and nursing home after a parent's stroke, the moment a tour is next; feeds Q1-2.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Review PR against main with the guide meeting ROUTINE.md standards, five checks and quotation checker all FOUND; topic moved to DEMAND.md Done on drafts; independent reader check of the PR recorded.",
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-18T00:59Z"
   }
  ],
  "completed": [
@@ -35369,14 +35407,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScAxgJM2DEpqHjaG4Q",
-   "utc": "2026-12-18T00:57Z",
+   "utc": "2026-12-18T01:00Z",
    "since_utc": "2026-12-18T00:56Z",
    "stock_ready_start": 146,
    "productive_min": 2,
    "time_s": {
-    "planning": 111
+    "planning": 258
    },
-   "mark_utc": "2026-12-18T00:57:51Z"
+   "mark_utc": "2026-12-18T01:00:18Z",
+   "current": {
+    "what": "plan:search",
+    "since_utc": "2026-12-18T01:00Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
@@ -43998,10 +44040,10 @@
     ],
     "owner_open": 21,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-17T22:59Z",
-    "last_plan_result": "17 Dec 23:0xZ: next-town ground after Skokie (live), Morton Grove/Niles (#387), Wilmette (ACQ-1303), Glenview (ACQ-1307). Rogers Park/West Ridge passed: chicago.gov DFSS senior line and Northeast (Levy) regional centre read by curl today, no neutral local page in search results (ACQ-1308, score 4x3…",
+    "last_planned_utc": "2026-12-18T01:00Z",
+    "last_plan_result": "18 Dec 2026: DEMAND.md Open on drafts holds 3 worker-added topics; two open >30h without the 6 AM routine writing them (transportation 9cf784f 16 Dec 12:54Z; stroke 07faf41 16 Dec 14:06Z). Both pass the gate (public search-autocomplete and forum evidence, no slug on main or drafts). Added ACQ-1310 …",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSdsmswkK8VLdPoXVmF"
+    "last_plan_run": "cse_014eaiScAxgJM2DEpqHjaG4Q"
    },
    {
     "id": "publish",
@@ -44058,9 +44100,9 @@
     ],
     "owner_open": 7,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-18T00:29Z",
-    "last_plan_result": "18 Dec 00:5xZ via lab look: GSC read 16 Dec; memory-care cluster held by PR #378, Medicare/VA under measurement; new: BAP plate-fee amount gap (ACQ-1309, waiting on a readable current statute)",
-    "last_plan_run": "cse_014eaiSbXB5SbUMs1HJyviYk"
+    "last_planned_utc": "2026-12-18T01:00Z",
+    "last_plan_result": "18 Dec 2026: GSC 16 Nov-13 Dec (Make read 16 Dec) checked for ladder gaps without a queued or recent task: Medicare/assisted-living cluster on does-medicare-pay-for-senior-care worked through PR #93/#167/#198 and backlinks #176 (measure first); al-evanston cost first screen queued as ACQ-1025; 'ass…",
+    "last_plan_run": "cse_014eaiScAxgJM2DEpqHjaG4Q"
    },
    {
     "id": "technical",
@@ -44520,6 +44562,8 @@
    }
   ],
   "log": [
+   "2026-12-18T01:00Z search +0: 18 Dec 2026: GSC 16 Nov-13 Dec (Make read 16 Dec) checked for ladder gaps without a queued or recent task: Medicare/assisted-living cluster on does-medicare-pa…",
+   "2026-12-18T01:00Z build +2: 18 Dec 2026: DEMAND.md Open on drafts holds 3 worker-added topics; two open >30h without the 6 AM routine writing them (transportation 9cf784f 16 Dec 12:54Z; s…",
    "2026-12-18T00:29Z search +1: 18 Dec 00:5xZ via lab look: GSC read 16 Dec; memory-care cluster held by PR #378, Medicare/VA under measurement; new: BAP plate-fee amount gap (ACQ-1309, waiti…",
    "2026-12-17T23:59Z conversion +0: 18 Dec 00:0xZ: outcomes 28d: 6 tour-form views, 5 assessment starts, 2 checklist opens, all under the 30-visitor step threshold; tour form/assessment held to t…",
    "2026-12-17T23:59Z demand +0: 18 Dec 00:0xZ: DEMAND.md ## Open on drafts holds three topics (paratransit, stroke after rehab, parent refuses help), the cap of three; ACQ-1207/1236/1237/1257…",
@@ -44557,9 +44601,7 @@
    "2026-12-16T15:09Z build +0: 16 Dec 15:3xZ: five guides built today (PRs #352, #358, #359, #360, #361); under the CAPACITY rule a further page idea today goes to DEMAND.md, not a build tas…",
    "2026-12-16T03:22Z build +0: 16 Dec 03:2xZ: no evidence newer than the 15 Dec 15:52Z pass: drafts has no commit since then (no new DEMAND entry), the only Search Console data is the 9 Dec …",
    "2026-12-16T03:22Z publish +0: 16 Dec 03:2xZ: every guide packet with a publish-ready verdict (and corrections verified) not yet on main is already in an open review PR (#335 adult-day-care-…",
-   "2026-12-15T15:52Z build +0: 15 Dec: build evidence read with demand: same 4 candidates, none passes the gate; 3 guide PRs already wait in the next package (#335, #339, #342) and ACQ-1063 …",
-   "2026-12-15T15:52Z demand +0: 15 Dec: DEMAND.md Open holds 1 topic (licensed places near Evanston). Fresh search for public family questions found 4 candidates: 3 covered or overlapping, 1 …",
-   "2026-12-15T15:49Z conversion +0: 15 Dec: 28-day scoreboard has 4 tour-form views, 4 assessment starts, 2 checklist opens, 0 inquiries: no step near the 30-visitor rule. Six conversion PRs open…"
+   "2026-12-15T15:52Z build +0: 15 Dec: build evidence read with demand: same 4 candidates, none passes the gate; 3 guide PRs already wait in the next package (#335, #339, #342) and ACQ-1063 …"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
