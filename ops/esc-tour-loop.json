@@ -34964,10 +34964,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-18T17:00Z",
-  "event": "Make controller: Make timer: recovery, waiting work, wake time or pickup (GSC read 2026-12-16T19:11Z, same as earlier passes)",
-  "picked": "none ready; plan partnerships +0, distribution +0; stock hospice grief support +2, YMCA class 0; lab channels built em-1222h03",
-  "why": "Worked: 3 first emails for Tue 22 Dec (two hospice grief teams, Northwestern Hearing Aid Lab); stopped: no-worthwhile-work; resume: new Search Console read, a reply, or the 17:59Z sweep"
+  "utc": "2026-12-18T17:57Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc payload read 2026-12-16T19:11Z)",
+  "picked": "ACQ-1309 done (PR #394), ACQ-1332 done (reader reopened 93a678a for scope; corrected in 2746899), ACQ-1333 done (corrections verified)",
+  "why": "Worked: PR #394 gives the top click page (Benefit Access) the $10 plate fee from the statute, reader-verified; Mon 21 Dec send list ordered; +1 stock email; stopped: no-worthwhile-work; resume: 19:03Z search-console sweep or a new read/reply"
  },
  "last_verified_action": "ACQ-1309 done 2026-12-18T17:54Z: Fee confirmed current: 625 ILCS 5/3-806.3 read 18 Dec 2026 from ILGA's public file repository ('$10 instead of the fee otherwise provided'; last amended by P.A…",
  "last_stop": {
@@ -36025,31 +36025,133 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeqE7pMjfHVbBuw4Sc",
-   "utc": "2026-12-18T17:57Z",
-   "since_utc": "2026-12-18T17:26Z",
-   "stock_ready_start": 104,
-   "time_s": {
-    "planning": 1066,
-    "tasks": 665,
-    "lab": 20,
-    "stock": 107
-   },
-   "mark_utc": "2026-12-18T17:56:58Z",
-   "productive_min": 10,
-   "deliverables": [
-    "verification:ops/reviews/live/illinois-benefit-access-program.md (Reader check 2026-12-18, 93a678a)",
-    "verification:ops/reviews/live/illinois-benefit-access-program.md (Reader check 2026-12-18, 2746899)",
-    "publish_pr:PR #394",
-    "lab:conversion built pr:394, task:ACQ-1309",
-    "stock:sensory-loss support +1 (ready 105 of 150)"
-   ],
-   "stock_ready_last": 105
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeqE7pMjfHVbBuw4Sc",
+    "start_utc": "2026-12-18T17:26Z",
+    "end_utc": "2026-12-18T17:57Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc payload read 2026-12-16T19:11Z)",
+    "time_by_kind": {
+     "planning": 18,
+     "tasks": 11,
+     "lab": 0,
+     "stock": 2,
+     "close": 0
+    },
+    "helper": {
+     "calls": 66,
+     "chars": 140904,
+     "status_calls": 4,
+     "status_chars": 44241,
+     "status_file_calls": 3,
+     "status_file_chars": 29943,
+     "refused": 6
+    },
+    "refused_by": {
+     "project-discover: An empty sprint is the record of": 4,
+     "close: OPERATOR STOCK is short by 46 the": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 35827
+    },
+    "outcome": "Worked: PR #394 gives the top click page (Benefit Access) the $10 plate fee from the statute, reader-verified; Mon 21 Dec send list ordered; +1 stock email; stopped: no-worthwhile-work; resume: 19:03Z search-console sweep or a new read/reply",
+    "done": 3,
+    "changed": 7,
+    "tasks": "ACQ-1309 done (PR #394), ACQ-1332 done (reader reopened 93a678a for scope; corrected in 2746899), ACQ-1333 done (corrections verified)",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-18T19:03Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 3.1,
+    "budget_used_hours_7d": 23.3,
+    "productive_min": 10,
+    "deliverables": [
+     "verification:ops/reviews/live/illinois-benefit-access-program.md (Reader check 2026-12-18, 93a678a)",
+     "verification:ops/reviews/live/illinois-benefit-access-program.md (Reader check 2026-12-18, 2746899)",
+     "publish_pr:PR #394",
+     "lab:conversion built pr:394, task:ACQ-1309",
+     "stock:sensory-loss support +1 (ready 105 of 150)"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "owner_decisions: none unapplied for the worker; event waits ACQ-848, ACQ-1009 still on supervisor/owner; plan distribution +0 and search +0 (payload is the same 16 Dec read; Gmail nothing new after 15:24Z, both open replies already have drafts ready), technical +0 (after #392: suites pass, 123 sitemap URLs and 132 internal links 200, the 6 'dead' citations open in a real browser); build, publish, demand, conversion and partnerships not planned again: same evidence as the 15:04-16:42Z passes; build is at the day's three-guide cap (ACQ-1308 due 19 Dec 12:00Z); sweep operator-next: Mon 21 Dec list written in NEXT.md; lab conversion: calculator landing walked, nearest communities read, memory-c…",
+    "resume_when": "sweep search-console at 19:03Z, a new Search Console read in the payload, an organisation's reply, or the 19 Dec package cut",
+    "sweep_due_left": [],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-18T17:57Z",
+      "run": "cse_014eaiSeqE7pMjfHVbBuw4Sc",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "conversion",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "assets"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 104,
+     "ready_end": 105,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "pr:394",
+      "task:ACQ-1309"
+     ]
+    },
+    "next_work": [
+     "operator stock: short by 45 (first day to fill: 2026-12-23)",
+     "project discovery: lens assets",
+     "planning: build, publish, demand, conversion",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdxMhdcUM9BHF9rQZR",
     "start_utc": "2026-12-18T16:41Z",
@@ -44271,99 +44373,12 @@
     },
     "next_work": [],
     "discovery_room": false
-   },
-   {
-    "run": "cse_014eaiSdmdnzxYe3DJ2NQmQa",
-    "start_utc": "2026-12-15T02:11Z",
-    "end_utc": "2026-12-15T02:12Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc payload read 2026-12-09)",
-    "time_by_kind": {
-     "planning": 1,
-     "close": 0
-    },
-    "helper": {
-     "calls": 11,
-     "chars": 55930,
-     "status_calls": 2,
-     "status_chars": 35002,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "review"
-     ],
-     "annex_chars": 20162
-    },
-    "outcome": "Worked: draft-review and publish-ready sweeps found nothing (dementia-evenings merged via PR #298). stopped: no-worthwhile-work; resume: night watch 04:00Z or window opens 12:00Z",
-    "done": 0,
-    "changed": 2,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 108,
-    "next_due_utc": "2026-12-15T04:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 11.5,
-    "budget_used_hours_7d": 26.7,
-    "productive_min": 1,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "sweep draft-review: 0 (no drafts-only guide); sweep publish-ready: 0 (PR #298 merged); plan not due (cooldown to 06:01Z); frontier, fallback (resting until 12:14Z), projects, project discovery, stock, package (window 12:00Z): none due; 5 event waits on owner/supervisor (ACQ-890, 914, 1009, 1013, 1019)",
-    "resume_when": "night watch monitor at 04:00Z; operating window opens 12:00Z (package cut, ACQ-515, ACQ-1020)",
-    "sweep_due_left": [],
-    "sessions_24h": 35,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 248,
-     "ready_end": 248,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 5,
-     "empty_minutes": 58,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-18T17:00Z",
+   "written_utc": "2026-12-18T17:57Z",
    "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-18T17:59Z",
-     "what": "sweep angle operator-next"
-    },
     {
      "utc": "2026-12-18T19:03Z",
      "what": "sweep angle search-console"
@@ -44383,6 +44398,10 @@
     {
      "utc": "2026-12-19T00:58Z",
      "what": "sweep angle publish-ready"
+    },
+    {
+     "utc": "2026-12-19T02:38Z",
+     "what": "sweep angle asset-gaps"
     }
    ]
   },
@@ -44478,7 +44497,7 @@
    "merged_utc": "2026-12-18T15:17Z",
    "supervisor_note": "2026-12-18T15:17Z merged by the supervising session at the cut's own head 3d593286 (main 25d2e8b2, tree c7c5ddff = the tree my suites, browser gate, quotation and number checks ran on); live 15:31Z. #391 waits for the next package."
   },
-  "next_discovery": "Next: sweep operator-next 17:59Z, search-console sweep 19:03Z, monitor 20:58Z. Stock for Wed 23 Dec is short (5 of 50) but the pool near Evanston is worked class by class; Wilmette verify emails wait on the merge of #391. Waiting on Joseph or the supervisor: ACQ-848 (post yield verdict), ACQ-1009 (tour-form view tag).",
+  "next_discovery": "Next: sweep search-console 19:03Z, lab lens operations 20:15Z, monitor 20:58Z, package cut 19 Dec 14:00Z (PR #394, reader-verified, is ready for it; open recommended additions R3/R4 in its packet). Stock: Wed 23 Dec 5 of 50, but 21 first emails roll from Mon 21; most classes screened used up 13-18 Dec. Waiting on Joseph or the supervisor: ACQ-848 (post yield verdict), ACQ-1009 (tour-form view tag), line D (#378, #384).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
