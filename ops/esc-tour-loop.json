@@ -35835,7 +35835,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe2s5bHRjWBTYRown9",
-   "utc": "2026-12-18T15:29Z",
+   "utc": "2026-12-18T15:31Z",
    "since_utc": "2026-12-18T15:26Z",
    "stock_ready_start": 146,
    "productive_min": 2,
@@ -35843,9 +35843,15 @@
     "lab:assumptions built packet:ops/research/assumption-answer-is-placement-2026-12-18.md"
    ],
    "time_s": {
-    "lab": 236
+    "lab": 236,
+    "stock: nothing found": 64,
+    "planning": 25
    },
-   "mark_utc": "2026-12-18T15:29:56Z"
+   "mark_utc": "2026-12-18T15:31:25Z",
+   "current": {
+    "what": "plan:conversion",
+    "since_utc": "2026-12-18T15:31Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -44479,9 +44485,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-17T23:59Z",
-    "last_plan_result": "18 Dec 00:0xZ: DEMAND.md ## Open on drafts holds three topics (paratransit, stroke after rehab, parent refuses help), the cap of three; ACQ-1207/1236/1237/1257 already wait for room. Checked 16 Dec read queries (placement advisor = ACQ-1257, memory care Evanston = PR #378); nothing new passes.",
-    "last_plan_run": "cse_014eaiSfAC8gbcc9ZE727vEc"
+    "last_planned_utc": "2026-12-18T15:31Z",
+    "last_plan_result": "18 Dec: DEMAND.md ## Open on drafts holds three topics (refusing help at home, 17 Dec; lease before a care move, 18 Dec; winter alone at home, 18 Dec): the lane's output limit (never more than three open) is reached, and ACQ-1257 (placement advisors) already waits for room. Search Console payload i…",
+    "last_plan_run": "cse_014eaiSe2s5bHRjWBTYRown9"
    },
    {
     "id": "search",
@@ -44540,9 +44546,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-17T23:59Z",
-    "last_plan_result": "18 Dec 00:0xZ: outcomes 28d: 6 tour-form views, 5 assessment starts, 2 checklist opens, all under the 30-visitor step threshold; tour form/assessment held to the 25-view review (owner 16 Dec); tracking change ACQ-1009 waits in package. No measured step to change.",
-    "last_plan_run": "cse_014eaiSfAC8gbcc9ZE727vEc"
+    "last_planned_utc": "2026-12-18T15:31Z",
+    "last_plan_result": "18 Dec: outcomes --days 28: 6 tour-form views, 5 assessment starts, 0 inquiries; no step has the 30 genuine visitors the lane requires, and the owner held the form and assessment until 25 genuine tour-form views (16 Dec). The one tracking fix (ACQ-1009, form views by source) waits on his lettered d…",
+    "last_plan_run": "cse_014eaiSe2s5bHRjWBTYRown9"
    },
    {
     "id": "distribution",
@@ -44965,6 +44971,8 @@
    }
   ],
   "log": [
+   "2026-12-18T15:31Z conversion +0: 18 Dec: outcomes --days 28: 6 tour-form views, 5 assessment starts, 0 inquiries; no step has the 30 genuine visitors the lane requires, and the owner held the …",
+   "2026-12-18T15:31Z demand +0: 18 Dec: DEMAND.md ## Open on drafts holds three topics (refusing help at home, 17 Dec; lease before a care move, 18 Dec; winter alone at home, 18 Dec): the lan…",
    "2026-12-18T15:04Z technical +0: 18 Dec 16:1xZ crawl of the live sitemap: 119 pages all 200; every internal link 200; external links: 105 unreachable from this sandbox only (ilga.gov hosts and…",
    "2026-12-18T14:59Z publish +0: 18 Dec 15:2xZ: every ops/reviews packet with a publish-ready verdict was checked against main's built guides and the open publish batch (#20261217-1) and open …",
    "2026-12-18T14:38Z search +0: 18 Dec 14:4xZ: this run's payload carries the same Search Console read as 16 Dec (read 2026-12-16T19:11Z, period 16 Nov-13 Dec); the 03:12Z and 13:01Z passes c…",
@@ -45002,9 +45010,7 @@
    "2026-12-17T18:00Z search +0: 17 Dec 17:5x-18:0xZ: same Search Console read as the 15:04Z pass (16 Dec, 16 Nov-13 Dec); re-checked the uncovered-looking queries (assisted living ombudsman, BAP li…",
    "2026-12-17T18:00Z partnerships +0: 17 Dec 17:5x-18:0xZ: ACT items D-weak-ties, D-medicare-home-health, D-stephen-ministry already carried; R14 (town senior pages) waits on PR #384 being live (open, ch…",
    "2026-12-17T17:25Z technical +0: 17 Dec 17:3xZ crawl of live site (main bded404, after package #385): sitemap 200 with 120 URLs, all 200, no redirects, no noindex, canonicals match; 196 intern…",
-   "2026-12-17T15:09Z demand +0: 17 Dec 15:1xZ: DEMAND.md ## Open on drafts holds 2 of 3; five gated demand topics already wait for slots (ACQ-1206 made ready for the free one; 1207, 1236, 123…",
-   "2026-12-17T15:04Z distribution +0: 17 Dec: read channel_yield and distribution map items (D1 active, D13 ready for operator, D2/D8/D11/D14/D15/F284a on watch with no reopening event dated, other…",
-   "2026-12-17T15:04Z search +0: 17 Dec: Search Console pages/queries read of 16 Dec (16 Nov-13 Dec). Candidates: (1) does-medicare-pay-for-senior-care 1631 imp pos 37.9, 0 clicks - title/desc…"
+   "2026-12-17T15:09Z demand +0: 17 Dec 15:1xZ: DEMAND.md ## Open on drafts holds 2 of 3; five gated demand topics already wait for slots (ACQ-1206 made ready for the free one; 1207, 1236, 123…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -66668,14 +66674,6 @@
    "since_utc": "2026-12-11T23:06Z",
    "log": [
     {
-     "utc": "2026-12-12T05:29Z",
-     "run": "cse_014eaiSapSsJchSUzUZYAgV3",
-     "class": "alumni/retiree",
-     "added": 2,
-     "ready": 143,
-     "note": "2 one-question emails (no link) for Tue 15 Dec: NU Alumnae, North Shore & Chicago MOAA chapter; 9 of 11 qualifying groups already written to"
-    },
-    {
      "utc": "2026-12-12T05:45Z",
      "run": "cse_014eaiSapSsJchSUzUZYAgV3",
      "class": "care manager",
@@ -67342,6 +67340,15 @@
      "empty": true,
      "ready": 146,
      "note": "18 Dec 14:05Z: the townships whose residents fit (Niles: nilestownshipgov.com already written to; New Trier em-1217t01 shipped; Maine em-1210p08 shipped; Northfield in the stock file as em-1207w); guessed domains nilestownshipil.gov, nilestownship.org, northfieldtwp.com do not resolve (wrong domain…"
+    },
+    {
+     "utc": "2026-12-18T15:31Z",
+     "run": "cse_014eaiSe2s5bHRjWBTYRown9",
+     "class": "aging-in-place village",
+     "added": 0,
+     "empty": true,
+     "ready": 146,
+     "note": "18 Dec: Chicago-area villages screened by web search and pool-check: Edgewater Village Chicago and The Village Chicago already in the stock (shipped), North Shore Village written to in November; no other village in the area with a page of its own found. Nothing new."
     }
    ],
    "rest_max_hours": 3,
@@ -68849,6 +68856,12 @@
      "used_up_utc": "2026-12-18T14:01Z",
      "tries": 1,
      "note": "18 Dec 14:05Z: the townships whose residents fit (Niles: nilestownshipgov.com already written to; New Trier em-1217t01 shipped; Maine em-1210p08 shipped; Northfield in the stock file as em-1207w); guessed domains nilestownshipil.gov, niles…"
+    },
+    "aging-in-place-village": {
+     "class": "aging-in-place village",
+     "used_up_utc": "2026-12-18T15:31Z",
+     "tries": 1,
+     "note": "18 Dec: Chicago-area villages screened by web search and pool-check: Edgewater Village Chicago and The Village Chicago already in the stock (shipped), North Shore Village written to in November; no other village in the area with a page of …"
     }
    },
    "days_ahead_was": 5,
