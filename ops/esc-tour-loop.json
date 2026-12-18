@@ -163,27 +163,6 @@
    "note": "Titles and descriptions of both pages changed 29-30 Nov; the 28-day rule holds this until the Search Console reads after 28 Dec measure the first change."
   },
   {
-   "id": "ACQ-496",
-   "task": "Recommended addition left open by the reader check of 30 Nov 2026 (ops/reviews/live/illinois-medicaid-estate-recovery.md, 3da572e): the guide quotes HFS's Short Guide 'An undue hardship does not exist solely because recovery would prevent applicants from receiving an inheritance.' but stops mid-sentence; add the rest in HFS's words: 'or when the hardship was created by using estate planning methods in order to avoid estate recovery.' (re-read the Short Guide the same day). Scope: applicants for an Illinois HFS estate-claim hardship waiver. Small review PR from current main, reader-verified.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "improve:estate-recovery-hardship-sentence",
-   "priority": 2,
-   "evidence": "Reader check 2026-11-30 'Recommended addition (not a defect): the rest of that sentence' left 'for a later Improve' and never queued (queue and completed searched 3 Dec 2026). Guide: 86 impressions at position 7.6 (Make read 2 Dec).",
-   "expected_tour_acquisition_value": "Keeps one of the site's best-ranked pages complete and exact on the condition families ask about; protects its position.",
-   "impact": 2,
-   "confidence": 5,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the completed sentence, build and suites pass, quotation checker FOUND, reader verified",
-   "status": "ready",
-   "found_utc": "2026-12-03T10:28Z",
-   "note": "Guide changed 30 Nov (3da572e); 28-day rule until 28 Dec.",
-   "held_until_before_1218": "2026-12-28T15:00Z",
-   "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first."
-  },
-  {
    "id": "ACQ-499",
    "task": "Live-page addition (from F318): in assisted-living-quote-checklist-illinois, in 'The checklist: is everything in writing?', add one line on medication help: which of the three levels the quote includes and what each costs, sourced to 77 Ill. Adm. Code 295.4010(g)(5): the service plan states 'Whether the resident requires medication reminders, supervision of self-administered medication, or medication administration' (and 295.4010(b)(3): a registered nurse joins the plan when the resident receives 'medication administration'). Read on ftp.ilga.gov 3 Dec 2026; re-read the same day and cite ilga.gov. Scope: licensed Illinois assisted living and shared housing establishments. Small review PR from current main, reader-verified.",
    "workstream": "conversion",
@@ -35260,6 +35239,33 @@
    },
    "lesson": "The landing page's cost figure is a private one-bedroom median in the source; the page never said so.",
    "done_utc": "2026-12-18T18:42Z"
+  },
+  {
+   "id": "ACQ-496",
+   "task": "Recommended addition left open by the reader check of 30 Nov 2026 (ops/reviews/live/illinois-medicaid-estate-recovery.md, 3da572e): the guide quotes HFS's Short Guide 'An undue hardship does not exist solely because recovery would prevent applicants from receiving an inheritance.' but stops mid-sentence; add the rest in HFS's words: 'or when the hardship was created by using estate planning methods in order to avoid estate recovery.' (re-read the Short Guide the same day). Scope: applicants for an Illinois HFS estate-claim hardship waiver. Small review PR from current main, reader-verified.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "improve:estate-recovery-hardship-sentence",
+   "priority": 2,
+   "evidence": "Reader check 2026-11-30 'Recommended addition (not a defect): the rest of that sentence' left 'for a later Improve' and never queued (queue and completed searched 3 Dec 2026). Guide: 86 impressions at position 7.6 (Make read 2 Dec).",
+   "expected_tour_acquisition_value": "Keeps one of the site's best-ranked pages complete and exact on the condition families ask about; protects its position.",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the completed sentence, build and suites pass, quotation checker FOUND, reader verified",
+   "status": "done",
+   "found_utc": "2026-12-03T10:28Z",
+   "note": "Guide changed 30 Nov (3da572e); 28-day rule until 28 Dec.",
+   "held_until_before_1218": "2026-12-28T15:00Z",
+   "released_1218": "18 Dec 2026: this task was held only by the 28-day rule (one change per element, then wait), which was the supervising session's and was named as removed on 17 Dec (ops/GOVERNANCE.md) while the hold itself stayed. Released. The owner's daily page limits still apply: take it when a slot is free, and read the page as it is today first.",
+   "result": "Review PR #408 (claude/estate-recovery-hardship-sentence, 8722e43): the quoted HFS Short Guide sentence in illinois-medicaid-estate-recovery now ends as HFS ends it ('or when the hardship was created by using estate planning methods in order to avoid estate recovery.'), PDF re-read 18 Dec 2026. Suites: build ok, test.js 837/837, check-guides.js 9589/0, quotecheck 14/14 FOUND. Independent reader (agent in cse_014eaiSbvgwZexrjwWT5kFU3) read the PDF itself: word for word, same scope (heirs/legatees applying for an HFS hardship waiver); Corrections verified.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #408"
+   },
+   "done_utc": "2026-12-18T18:44Z"
   }
  ],
  "blocked": [],
@@ -35270,7 +35276,7 @@
   "picked": "ACQ-1309 done (PR #394), ACQ-1332 done (reader reopened 93a678a for scope; corrected in 2746899), ACQ-1333 done (corrections verified)",
   "why": "Worked: PR #394 gives the top click page (Benefit Access) the $10 plate fee from the statute, reader-verified; Mon 21 Dec send list ordered; +1 stock email; stopped: no-worthwhile-work; resume: 19:03Z search-console sweep or a new read/reply"
  },
- "last_verified_action": "ACQ-1025 done 2026-12-18T18:42Z: Review PR #407 (branch claude/al-evanston-cost-first, a230486) against main: one sentence under 'Start here' on /assisted-living-evanston/ giving the CareScout…",
+ "last_verified_action": "ACQ-496 done 2026-12-18T18:44Z: Review PR #408 (claude/estate-recovery-hardship-sentence, 8722e43): the quoted HFS Short Guide sentence in illinois-medicaid-estate-recovery now ends as HFS en…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36329,7 +36335,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbvgwZexrjwWT5kFU3",
-   "utc": "2026-12-18T18:42Z",
+   "utc": "2026-12-18T18:44Z",
    "since_utc": "2026-12-18T18:26Z",
    "stock_ready_start": 105,
    "productive_min": 10,
@@ -36346,12 +36352,17 @@
     "pr:PR #404",
     "pr:PR #405",
     "pr:PR #406",
-    "pr:PR #407"
+    "pr:PR #407",
+    "pr:PR #408"
    ],
    "time_s": {
-    "tasks": 994
+    "tasks": 1102
    },
-   "mark_utc": "2026-12-18T18:42:34Z"
+   "mark_utc": "2026-12-18T18:44:22Z",
+   "current": {
+    "what": "ACQ-620",
+    "since_utc": "2026-12-18T18:44Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -45050,9 +45061,10 @@
      406,
      386,
      393,
-     394
+     394,
+     408
     ],
-    "owner_open": 9,
+    "owner_open": 10,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-18T17:27Z",
     "last_plan_result": "18 Dec 17:3xZ: second by outcomes (13). This fire's Search Console payload is again the 16 Dec 19:11Z read (16 Nov-13 Dec) planned at 15:57Z and on 17 Dec; every page-level candidate already holds a dated task (ACQ-1309 BAP, ACQ-1072 who-to-call, ACQ-492, PJ01 parked to 9 Jan). Nothing new to gate.",
