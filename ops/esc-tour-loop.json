@@ -35448,6 +35448,67 @@
     "ref": "416"
    },
    "done_utc": "2026-12-18T19:27Z"
+  },
+  {
+   "id": "ACQ-1351",
+   "task": "Refresh PR #378 (GitHub mergeable_state dirty after the package #392 merge of 18 Dec 15:17Z): in a clone, check out its branch, git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; a conflict in a source file goes under OUT in the next package with the two changes that collide.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "key": "refresh-pr:378",
+   "evidence": "gh api pulls/378 18 Dec 20:3xZ: open, mergeable_state dirty; #386-#390 and #392 merged 15:17Z.",
+   "expected_tour_acquisition_value": "Keeps a verified change mergeable so Joseph can ship it with one click; a dirty PR cannot reach families.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "PR #378 shows mergeable_state clean after a non-force push with the checks passing, or a source-file conflict is named for the next package",
+   "status": "done",
+   "found_utc": "2026-12-18T20:31Z",
+   "result": "PR #378 (licensed list, memory care title) merged with origin/main in a clone 18 Dec 20:3xZ: conflicts in build-guides.py (the licensed-list guide: main's package rewrote the intro and dropped the memory-care sentence and its two links; the branch adds a tour-questions paragraph and the ilga_alsha_40 source) and the built page. A source-file conflict that changes sentences: not the worker's to resolve; merge aborted, nothing pushed. For the next package under OUT: #378 collides with the 18 Dec package (#392) on the licensed-list guide's intro and body; it needs a fresh cut from main (unshipped-queue) or Joseph closing it.",
+   "verdicts": [
+    {
+     "target": "PR #378",
+     "verdict": "OUT: source conflict with #392"
+    }
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR #378"
+   },
+   "lesson": "Town and list PRs that touch the same guide or the PRIMARY_HOSTS list collide whenever another lands first; cut them again from main right after a package merge.",
+   "done_utc": "2026-12-18T20:32Z"
+  },
+  {
+   "id": "ACQ-1352",
+   "task": "Refresh PR #391 (GitHub mergeable_state dirty after the package #392 merge of 18 Dec 15:17Z): in a clone, check out its branch, git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; a conflict in a source file goes under OUT in the next package with the two changes that collide.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "key": "refresh-pr:391",
+   "evidence": "gh api pulls/391 18 Dec 20:3xZ: open, mergeable_state dirty; #386-#390 and #392 merged 15:17Z.",
+   "expected_tour_acquisition_value": "Keeps a verified change mergeable so Joseph can ship it with one click; a dirty PR cannot reach families.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "PR #391 shows mergeable_state clean after a non-force push with the checks passing, or a source-file conflict is named for the next package",
+   "status": "done",
+   "found_utc": "2026-12-18T20:31Z",
+   "result": "PR #391 (Wilmette who-to-call) merged with origin/main in a clone 18 Dec 20:3xZ: conflicts in build-guides.py (SRC and GUIDES: Wilmette entries vs the merged Morton Grove entries, both adds), check-guides.js (PRIMARY_HOSTS and the host-name map: wilmette.gov vs mortongroveil.org), sitemap.xml and built files. The build-guides.py part is the SOURCES-LIST UNION case, but check-guides.js is a test file, which the rule leaves unresolved; merge aborted, nothing pushed. For the next package under OUT: #391 collides with #387 (Morton Grove, merged 15:17Z) in check-guides.js and build-guides.py; the fix is a fresh cut of the Wilmette page from current main with both hosts kept (unshipped-queue), read again by the independent reader.",
+   "verdicts": [
+    {
+     "target": "PR #391",
+     "verdict": "OUT: test-file conflict with #387"
+    }
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR #391"
+   },
+   "done_utc": "2026-12-18T20:32Z"
   }
  ],
  "blocked": [],
@@ -35458,7 +35519,7 @@
   "picked": "none worked; ACQ-848 and ACQ-1009 still waiting_on_owner",
   "why": "Worked: planned demand and search (+0, no new evidence), one competitors lab look (empty sprint); stopped: no-worthwhile-work; resume: monitor 20:58Z or a new Search Console read"
  },
- "last_verified_action": "ACQ-1347 done 2026-12-18T19:27Z: Review PR #416 against main (branch claude/caregiver-guide-older-parents-disability, head e1f772e): new section on /guides/illinois-family-caregiver-support-pr…",
+ "last_verified_action": "ACQ-1352 done 2026-12-18T20:32Z: PR #391 (Wilmette who-to-call) merged with origin/main in a clone 18 Dec 20:3xZ: conflicts in build-guides.py (SRC and GUIDES: Wilmette entries vs the merged M…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36516,19 +36577,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf2zYW9xjs1JHX4XE3",
-   "utc": "2026-12-18T20:31Z",
+   "utc": "2026-12-18T20:32Z",
    "since_utc": "2026-12-18T20:26Z",
    "stock_ready_start": 106,
    "productive_min": 1,
    "deliverables": [
-    "lab:operations built packet:ops/tools/since_last.py, packet:ops/improve/proposals/2026-12-18-since-last-digest.md"
+    "lab:operations built packet:ops/tools/since_last.py, packet:ops/improve/proposals/2026-12-18-since-last-digest.md",
+    "verdict:PR #378",
+    "verdict:PR #391"
    ],
    "time_s": {
     "lab": 165,
     "planning": 20,
-    "monitor": 145
+    "monitor": 145,
+    "tasks": 39
    },
-   "mark_utc": "2026-12-18T20:31:30Z",
+   "mark_utc": "2026-12-18T20:32:09Z",
    "current": {
     "what": "plan:search",
     "since_utc": "2026-12-18T20:29Z"
