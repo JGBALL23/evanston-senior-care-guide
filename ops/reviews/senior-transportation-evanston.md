@@ -87,3 +87,5 @@ A7. Further Medicaid help. HFS, "For more information": "If you need any additio
 Quotations checked: 24. Claims scope-checked: 44. Scope defects: 9. Corrections required: 6.
 Verdict: publish-ready after corrections — all 24 quotations are word-for-word and every link works, but the Medicare section gives Original Medicare (Part B) rules as if they applied to every parent and drops the hospital/CAH/REH/SNF destination condition, and four smaller scope slips (Medicaid "arranges" in the Short answer, the HFS line's purpose, the Access Evanston income condition, the wrong City number for questions) need the corrections above.
 Reader: agent in cse_014eaiScAxgJM2DEpqHjaG4Q
+
+Corrections applied: claude/guide-senior-transportation-evanston 809d2d8, 2026-12-18, cse_014eaiScAxgJM2DEpqHjaG4Q (C1-C6 and recommended additions A1-A7; quotecheck 36/36 FOUND)

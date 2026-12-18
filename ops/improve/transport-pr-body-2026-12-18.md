@@ -4,13 +4,13 @@ Review pull request (ESCG worker, task ACQ-1310). Not merged by the worker.
 
 **Evidence:** search autocomplete and search results read 16 Dec 2026 show families looking for rides for an older parent who has stopped driving in Evanston; no guide on main gives paratransit certification, Medicaid rides and the Access Evanston transport options in one place.
 
-**Checks (final commit 4ef361c):**
+**Checks (final commit 809d2d8, after the reader's corrections C1-C6 and additions A1-A7):**
 - python build-guides.py: sitemap.xml regenerated with 121 URLs
 - node test.js: 837/837 passed
 - node check-guides.js: 9436 passed, 0 failed (9436 checks)
 - sh check-citations.sh: 6 dead citation(s) (the same 6 on main, other pages; every URL this guide cites returns 200)
 - python check-mobile-nav.py: SKIPPED (the `websockets` package is not installed here)
-- quotecheck: 24 quotations, 24 found, 0 NEAR MATCH, 0 NOT FOUND (24/24 found, 7 cited pages, 0 unreadable)
+- quotecheck: 36 quotations, 36 found, 0 NEAR MATCH, 0 NOT FOUND (36/36 found, 8 cited pages, 0 unreadable)
 
 Tests changed: none.
 
