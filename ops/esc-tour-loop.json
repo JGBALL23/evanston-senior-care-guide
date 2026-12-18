@@ -35666,16 +35666,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScAxgJM2DEpqHjaG4Q",
-   "utc": "2026-12-18T01:56Z",
+   "utc": "2026-12-18T01:57Z",
    "since_utc": "2026-12-18T00:56Z",
    "stock_ready_start": 146,
-   "productive_min": 29,
+   "productive_min": 31,
    "time_s": {
     "planning": 258,
     "tasks": 3356,
-    "lab": 19
+    "lab": 19,
+    "projects": 70
    },
-   "mark_utc": "2026-12-18T01:56:33Z",
+   "mark_utc": "2026-12-18T01:57:43Z",
    "deliverables": [
     "review_packet:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md",
     "lab:seekers built task:ACQ-1311, task:ACQ-1310",
@@ -35688,7 +35689,8 @@
     "correction:809d2d867ea5d5a21a6f753a7c33f0d3466fc223",
     "verification:ops/reviews/senior-transportation-evanston.md",
     "correction:2bf2a77b62cc0b6f34384c4107f476d402342173",
-    "verification:ops/reviews/senior-transportation-evanston.md"
+    "verification:ops/reviews/senior-transportation-evanston.md",
+    "project:PJ13 measure"
    ]
   },
   "monitor": {
@@ -64607,7 +64609,7 @@
     "metric": "Pages of the site Bing shows for site:evanstonseniorcareguide.com (baseline 0, 10 Dec 2026); bingbot requests and bing.com or duckduckgo.com referrers in Netlify's 24-hour log.",
     "why": "10 Dec 2026: bing.com shows no page of the site for site: and 'There are no results' for the quoted name; 3 Dec 2026 (F380): DuckDuckGo 0 results for site: and absent from its top 10 for the two queries where Google ranks the guide 7.6 and 13.6; 27 Nov 2026 (F17): last IndexNow submission 18 Nov (33 URLs), main now has 87 sitemap URLs; the IndexNow key file is live (200, 10 Dec). The decision drafted on S10 on 27 Nov was never put in front of anyone.",
     "plan": "1 (10 Dec, done): the exact IndexNow submission of main's 87 sitemap URLs prepared for the supervising session (ops/proposals/indexnow-2026-12-10.md and .json) and the line put in tomorrow's package. 2 The supervising session submits (free, no account) and, if the owner agrees, adds the same step to the publish-after-merge task. 3 Read at +7 and +14 days after an accepted submission: Bing site: count, bingbot and Bing/DDG referrers. 4 Still 0 at +14 days: one ONLY YOU line for the Bing Webmaster Tools sign-in, then stop.",
-    "next_step": "Read on 18 Dec 2026 (+7 days): pages Bing shows for site:evanstonseniorcareguide.com and for the site's name; bingbot requests and bing.com or duckduckgo.com referrers in Netlify's 24-hour log; AND the answer panel of ops/research/assumption-families-start-on-google-2026-12-11.md (same five questions and the name, cited or not, which sources; baseline 0 of 5). Then the same on 25 Dec. After each publish list changed pages in ops/operator/NEXT.md. Also record, for the cost question, whether the answer states an assisted living price for Evanston or the Chicago area and which source it gives (Senior Housing News, 3 Dec 2026: AI-quoted senior living prices averaged 13% above published ones; added 14 Dec by the open-field sprint).",
+    "next_step": "Next read 25 Dec 2026 (+14 days): Bing site: count, bingbot count, Bing/DDG referrers, and the five-question answer panel; if Bing still shows 0 pages, the kill rule applies: one ONLY YOU line for Bing Webmaster Tools sign-in, then stop.",
     "kill_when": "14 days after an accepted IndexNow submission Bing still shows no page of the site: record it, one Webmaster Tools line for the owner, stop.",
     "stage": "measure",
     "priority": 2,
@@ -64632,11 +64634,17 @@
       "run": "cse_014eaiSapv9DvM8GzKCYaWRa",
       "result": "Step from the assumptions lens, 11 Dec 2026 (ops/research/assumption-families-start-on-google-2026-12-11.md). Read today: Argentum research of 3 Dec 2026 (AI answers on 98.8% of 250 senior-living question searches; directories about 66% of AI sources, operators' sites 13%; AI uses a site more when it ranks first for its own name); Search Influence survey of 23 Oct 2026 (43% start with search or AI; 65% click a cited source most of the time). Baseline panel asked today through an AI search tool: five local questions (assisted living cost Evanston; who to call for an aging parent in Evanston; respite care Evanston short stay; memory care options Evanston; Illinois assisted living rate increase notice) and the site's name: the guide cited in 0 of 5 and returned for 0 of 2 name searches; the removed EPL directory cited in 3 of 5, the City's Dementia Friendly Evanston page in 2 of 5, ilga.gov for the rate question. Artifact: the research file and the panel; the project's read now includes it.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-18T01:57Z",
+      "run": "cse_014eaiScAxgJM2DEpqHjaG4Q",
+      "result": "Read 18 Dec 2026 (+7 days after the accepted IndexNow submission of 11 Dec), artifact this record: bing.com 'site:evanstonseniorcareguide.com' (US, en-US, automated client) shows no page of the site and falls back to unrelated results (YouTube help pages), i.e. 0 pages (baseline 0); bing.com quoted name 'Evanston Senior Care Guide': the site absent from the top 9 (directories and the City's pages hold them). Netlify 24-hour log (site e25a95a5, to 01:57Z): bingbot/2.0 made 61 requests with 0 errors, so Bing crawls but does not show; no bing.com or duckduckgo.com referrer in the top 30 referrers (Google appears). DuckDuckGo html endpoint returned no result list to this client (unreadable, not zero). The answer-panel half of the step (five questions of ops/research/assumption-families-start-on-google-2026-12-11.md) was not run this session.",
+      "stage": "measure"
      }
     ],
     "lens": "local-seo",
-    "not_before_utc": "2026-12-18T01:00Z",
-    "updated_utc": "2026-12-11T02:26Z"
+    "not_before_utc": "2026-12-25T15:00Z",
+    "updated_utc": "2026-12-18T01:57Z"
    },
    {
     "name": "From a kind reply to a listing: offices that keep a residents' resource page",
