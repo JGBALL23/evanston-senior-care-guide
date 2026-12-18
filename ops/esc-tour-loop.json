@@ -774,21 +774,6 @@
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
   },
   {
-   "id": "ACQ-1342",
-   "priority": 1,
-   "status": "ready",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "recut-pr:374",
-   "task": "Cut pull request #374 again from main so that its verified work can ship (RE-CUT ON MAIN: python3 ops/loopctl.py unshipped prints the method)",
-   "evidence": "controller/package/out of the cut of 2026-12-18T14:01Z: conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/di…",
-   "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of waiting unmerged; nothing new is researched or written",
-   "executor": "worker (research and preparation only)",
-   "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
-   "found_utc": "2026-12-18T18:09Z"
-  },
-  {
    "id": "ACQ-1343",
    "priority": 1,
    "status": "ready",
@@ -35207,6 +35192,28 @@
    },
    "done_utc": "2026-12-18T18:39Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1342",
+   "priority": 1,
+   "status": "done",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "recut-pr:374",
+   "task": "Cut pull request #374 again from main so that its verified work can ship (RE-CUT ON MAIN: python3 ops/loopctl.py unshipped prints the method)",
+   "evidence": "controller/package/out of the cut of 2026-12-18T14:01Z: conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/di…",
+   "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of waiting unmerged; nothing new is researched or written",
+   "executor": "worker (research and preparation only)",
+   "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
+   "found_utc": "2026-12-18T18:09Z",
+   "result": "Re-cut #374 (Supportive Living guide: dementia care settings from age 44) from main as #403, branch claude/slp-guide-dcu-44-64-r2 (4b4075b). build-guides.py clean; SLP footnote assertion re-pinned as #374 did, main's newer cost-guide assertion kept (named under Tests changed). Suites: build ok, test.js 837/837, check-guides.js 9589/0. Independent reader (agent in cse_014eaiSbvgwZexrjwWT5kFU3): page, source and assertion identical; Re-cut verified: identical. #374 superseded; search open_prs 374->403.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #403"
+   },
+   "done_utc": "2026-12-18T18:40Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -35217,7 +35224,7 @@
   "picked": "ACQ-1309 done (PR #394), ACQ-1332 done (reader reopened 93a678a for scope; corrected in 2746899), ACQ-1333 done (corrections verified)",
   "why": "Worked: PR #394 gives the top click page (Benefit Access) the $10 plate fee from the statute, reader-verified; Mon 21 Dec send list ordered; +1 stock email; stopped: no-worthwhile-work; resume: 19:03Z search-console sweep or a new read/reply"
  },
- "last_verified_action": "ACQ-1341 done 2026-12-18T18:39Z: Re-cut #372 (younger-onset dementia guide: SLP dementia care units from age 44, from 1 Jan 2027 pending CMS approval) from main as #402, branch claude/younger-…",
+ "last_verified_action": "ACQ-1342 done 2026-12-18T18:40Z: Re-cut #374 (Supportive Living guide: dementia care settings from age 44) from main as #403, branch claude/slp-guide-dcu-44-64-r2 (4b4075b). build-guides.py cl…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36276,7 +36283,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbvgwZexrjwWT5kFU3",
-   "utc": "2026-12-18T18:39Z",
+   "utc": "2026-12-18T18:40Z",
    "since_utc": "2026-12-18T18:26Z",
    "stock_ready_start": 105,
    "productive_min": 9,
@@ -36288,12 +36295,13 @@
     "pr:PR #399",
     "pr:PR #400",
     "pr:PR #401",
-    "pr:PR #402"
+    "pr:PR #402",
+    "pr:PR #403"
    ],
    "time_s": {
-    "tasks": 838
+    "tasks": 842
    },
-   "mark_utc": "2026-12-18T18:39:58Z"
+   "mark_utc": "2026-12-18T18:40:02Z"
   },
   "monitor": {
    "last_utc": "2026-12-18T08:58Z"
@@ -44693,10 +44701,6 @@
      "why": "collides with #387 in changed lines of build-guides.py and check-guides.js (town pages' shared sources sentence, link order, host list); clean with main alone; next package"
     },
     {
-     "n": 374,
-     "why": "conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/discharge_questions_sheet.mjs; its branch needs a refresh on main first"
-    },
-    {
      "n": 377,
      "why": "conflicts with main itself since #385 merged (17 Dec), in changed lines of build-guides.py, check-guides.js or tools/discharge_questions_sheet.mjs; its branch needs a refresh on main first"
     },
@@ -44729,7 +44733,8 @@
     366,
     368,
     369,
-    372
+    372,
+    374
    ],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": [],
@@ -44998,7 +45003,7 @@
     "open_prs": [
      400,
      402,
-     374,
+     403,
      378,
      380,
      382,
