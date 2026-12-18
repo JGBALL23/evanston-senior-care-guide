@@ -817,10 +817,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "Guide committed on drafts meeting ROUTINE.md with the five check lines and quotation checker all FOUND, topic moved to DEMAND.md Done in the same commit; review task queued for an independent reader.",
    "score": 3.0,
-   "status": "ready",
+   "status": "waiting_on_data",
    "found_utc": "2026-12-18T00:58Z",
    "not_before_utc": "2026-12-18T12:00Z",
-   "note": "18 Dec 2026 (cse_014eaiScAxgJM2DEpqHjaG4Q): held, not built. The owner's limit of three new guides a day was already reached on 17 Dec Chicago (#381, drafts resource eaf412e, #387). Research is done and verified 18 Dec: ops/research/senior-transportation-evanston-notes-2026-12-18.md. Route change: build as a review PR against main (claude/guide-senior-transportation-evanston), because drafts' gate does not allow cityofevanston.org (Access Evanston) and main's does. Move the DEMAND.md Open line to Done on drafts when the PR opens. Count the day's new guides first. Taken up again in the same session at 01:33Z as a branch build from main (no PR until the next Chicago day)."
+   "note": "18 Dec 2026 (cse_014eaiScAxgJM2DEpqHjaG4Q): guide built from main bded404 on claude/guide-senior-transportation-evanston: first 4ef361c, final 2bf2a77 ('Rides for a Parent Who No Longer Drives in Evanston'); packet ops/reviews/senior-transportation-evanston.md ends Corrections verified (ACQ-1317 to ACQ-1321). Checks at 2bf2a77: test.js 837/837, check-guides.js 9436/0, citations 6 dead all pre-existing on main and not cited here, mobile-nav skipped (websockets missing); quotecheck 36/36. PR NOT opened: the owner's three-new-guides-a-day limit was reached on 17 Dec Chicago. Next: after 12:00Z count the day's new guides (this and ACQ-1311 stroke make two), then open the PR with the body in ops/improve/transport-pr-body-2026-12-18.md; if main moved, rebase-check the branch first. DEMAND.md line already moved to Done (drafts 13dd1e8)."
   },
   {
    "id": "ACQ-1311",
@@ -841,25 +841,7 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-18T00:59Z",
    "not_before_utc": "2026-12-18T12:00Z",
-   "note": "18 Dec 2026 (cse_014eaiScAxgJM2DEpqHjaG4Q): guide built and pushed to claude/guide-stroke-assisted-living-illinois, first commit 9c62948 from main bded404, final 22c4e3e after two correction rounds; packet Corrections verified (ACQ-1312 to ACQ-1316) (title 'After a Stroke: Home, Illinois Assisted Living or a Nursing Home?'). Checks: test.js 837/837; check-guides.js 9436 passed, 0 failed; check-citations.sh 6 dead, all pre-existing on main and not cited by this guide (the sixth, legalaidchicago, flaked and gave 200 to a direct curl); check-mobile-nav SKIPPED (websockets missing); quotecheck 49/49 FOUND at 22c4e3e, 8 pages, 0 unreadable. PR NOT opened: the owner's three-new-guides-a-day limit was reached on 17 Dec Chicago. Next: after 12:00Z, count the day's new guides, then open the PR with the body in ops/improve/stroke-pr-body-2026-12-18.md (already carries the reader results; update the quotecheck line to 49/49), and move the DEMAND.md stroke line to Done on drafts."
-  },
-  {
-   "id": "ACQ-1321",
-   "task": "Verify the corrections to senior-transportation-evanston (commit 2bf2a77 on claude/guide-senior-transportation-evanston)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:senior-transportation-evanston:2bf2a77",
-   "priority": 1,
-   "evidence": "correction commit 2bf2a77 (ACQ-1320, 18 Dec 2026)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-18T01:55Z"
+   "note": "18 Dec 2026 (cse_014eaiScAxgJM2DEpqHjaG4Q): guide built and pushed to claude/guide-stroke-assisted-living-illinois, first commit 9c62948 from main bded404, final 22c4e3e after two correction rounds; packet Corrections verified (ACQ-1312 to ACQ-1316) (title 'After a Stroke: Home, Illinois Assisted Living or a Nursing Home?'). Checks: test.js 837/837; check-guides.js 9436 passed, 0 failed; check-citations.sh 6 dead, all pre-existing on main and not cited by this guide (the sixth, legalaidchicago, flaked and gave 200 to a direct curl); check-mobile-nav SKIPPED (websockets missing); quotecheck 49/49 FOUND at 22c4e3e, 8 pages, 0 unreadable. PR NOT opened: the owner's three-new-guides-a-day limit was reached on 17 Dec Chicago. Next: after 12:00Z, count the day's new guides, then open the PR with the body in ops/improve/stroke-pr-body-2026-12-18.md (already carries the reader results; update the quotecheck line to 49/49), and move the DEMAND.md stroke line to Done on drafts. DEMAND.md line moved to Done (drafts 13dd1e8)."
   }
  ],
  "completed": [
@@ -34592,6 +34574,31 @@
    },
    "done_utc": "2026-12-18T01:55Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1321",
+   "task": "Verify the corrections to senior-transportation-evanston (commit 2bf2a77 on claude/guide-senior-transportation-evanston)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:senior-transportation-evanston:2bf2a77",
+   "priority": 1,
+   "evidence": "correction commit 2bf2a77 (ACQ-1320, 18 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-18T01:55Z",
+   "result": "Independent reader (agent with a fresh context, this session) checked the one sentence 2bf2a77 changed: now scoped to Original Medicare, matching medicare.gov ambulance-services 'Coverage details' (Covered by Part B); 36/36 quotations FOUND, 8 pages readable. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/senior-transportation-evanston.md"
+   },
+   "done_utc": "2026-12-18T01:56Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -34602,7 +34609,7 @@
   "picked": "ACQ-1309 waiting_on_data",
   "why": "Worked: lab look queued ACQ-1309 (BAP plate fee, waiting on current source); congregation stock class empty; stopped: no-worthwhile-work; resume: due items 01:00Z"
  },
- "last_verified_action": "ACQ-1320 done 2026-12-18T01:55Z: Commit 2bf2a77 on claude/guide-senior-transportation-evanston: the scheduled-ambulance demonstration paragraph now opens 'For a parent in Original Medicare who…",
+ "last_verified_action": "ACQ-1321 done 2026-12-18T01:56Z: Independent reader (agent with a fresh context, this session) checked the one sentence 2bf2a77 changed: now scoped to Original Medicare, matching medicare.gov …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -35659,16 +35666,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScAxgJM2DEpqHjaG4Q",
-   "utc": "2026-12-18T01:55Z",
+   "utc": "2026-12-18T01:56Z",
    "since_utc": "2026-12-18T00:56Z",
    "stock_ready_start": 146,
-   "productive_min": 27,
+   "productive_min": 29,
    "time_s": {
     "planning": 258,
-    "tasks": 3278,
+    "tasks": 3356,
     "lab": 19
    },
-   "mark_utc": "2026-12-18T01:55:15Z",
+   "mark_utc": "2026-12-18T01:56:33Z",
    "deliverables": [
     "review_packet:ops/reviews/stroke-assisted-living-or-nursing-home-illinois.md",
     "lab:seekers built task:ACQ-1311, task:ACQ-1310",
@@ -35680,12 +35687,9 @@
     "review_packet:ops/reviews/senior-transportation-evanston.md",
     "correction:809d2d867ea5d5a21a6f753a7c33f0d3466fc223",
     "verification:ops/reviews/senior-transportation-evanston.md",
-    "correction:2bf2a77b62cc0b6f34384c4107f476d402342173"
-   ],
-   "current": {
-    "what": "ACQ-1321",
-    "since_utc": "2026-12-18T01:55Z"
-   }
+    "correction:2bf2a77b62cc0b6f34384c4107f476d402342173",
+    "verification:ops/reviews/senior-transportation-evanston.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
