@@ -201,6 +201,16 @@ function isPrimarySource(href) {
    ACQ-396, ACQ-513, ACQ-516, ACQ-517 and ACQ-520. Whoever merges reads every
    sentence that cites one of these and holds it to that scope, and a guide
    that uses one must still carry at least two primary sources of its own. */
+/* Elderwerks Educational Services (Palatine; not-for-profit): its own pages, for
+   its own free guidance service, its own funding statement, its network and its
+   contact line, never anything else. It asked to be listed on 19 Dec 2026 and
+   nothing was asked or offered in return. Added 19 Dec 2026 by the ESCG worker
+   (ACQ-1393) under the owner's source rule of 15 Dec 2026 (an organisation's own
+   site for its own services); named under 'Tests changed' in its review pull
+   request; drop these entries and the section "Help choosing senior housing" to
+   leave it out. */
+const ELDERWERKS_OWN = ["elderwerks.org/about/default.aspx", "elderwerks.org/default.aspx",
+  "elderwerks.org/list.aspx", "elderwerks.org/contact.aspx"];
 const OWN_SERVICE_SOURCES = {
   // Skokie Hoarding Task Force (City of Evanston a member): its own 2024 guide,
   // published by CJE SeniorLife, for who the task force is, how to reach it and
@@ -217,7 +227,7 @@ const OWN_SERVICE_SOURCES = {
   "illinois-family-caregiver-support-program": ["ageoptions.org/"],
   // Progress Center for Independent Living, the Center for Independent Living
   // for suburban Cook County: its own services.
-  "evanston-who-to-call": ["progresscil.org/"],
+  "evanston-who-to-call": ["progresscil.org/", ...ELDERWERKS_OWN],
   // ILHousingSearch.org, the State's housing locator: what the locator is and
   // how to reach its call center.
   "independent-living-evanston": ["ilhousingsearch.org/"],
@@ -243,7 +253,12 @@ const OWN_SERVICE_SOURCES = {
   // the ESCG worker (ACQ-1303); named under 'Tests changed' in its review
   // pull request; drop this entry and the paragraph that cites it to leave
   // it out.
-  "wilmette-who-to-call": ["wilmettelibrary.info/about-us/"],
+  "wilmette-who-to-call": ["wilmettelibrary.info/about-us/", ...ELDERWERKS_OWN],
+  // Elderwerks (19 Dec 2026, ACQ-1393): see ELDERWERKS_OWN above.
+  "skokie-who-to-call": ELDERWERKS_OWN,
+  "morton-grove-who-to-call": ELDERWERKS_OWN,
+  "glenview-who-to-call": ELDERWERKS_OWN,
+  "lincolnwood-who-to-call": ELDERWERKS_OWN,
   // Habitat Health: its own locations page, for where its own PACE centers
   // operate, never anything else. Added 11 Dec 2026 by the ESCG worker
   // (ACQ-830) after the operator answered a verify email (em-1210w04); named
@@ -699,12 +714,18 @@ check("IL guide: the sources footnote says the listing-website figures did not c
 /* Merged 2026-12-19 (ESCG worker ACQ-1394, #423 cut again after the re-cut row #426):
    union of both sides; adds evanston-who-to-call and morton-grove-who-to-call.
    Still exact: these 20 guides and no other. */
+/* Re-pinned 2026-12-19 (ESCG worker ACQ-1393): the Wilmette who-to-call page
+   (reviewed 18 Dec) now prints Elderwerks Educational Services' line, read on
+   19 Dec 2026, so its footnote names that exception. Still exact: these 21
+   guides and no other. */
 check("only the guides listed here carry a footnote exception",
-  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,assisted-living-money-runs-out-illinois,evanston-who-to-call,home-care-or-assisted-living-illinois,illinois-benefit-access-program,illinois-fide-snp-explained,illinois-home-delivered-meals,illinois-medicaid-long-term-care,illinois-medicare-savings-program,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,long-term-care-insurance-assisted-living-illinois,medicare-durable-medical-equipment-coverage,medicare-fast-appeal-hospital-rehab-discharge,morton-grove-who-to-call,parent-belongings-moving-assisted-living-evanston,selling-parents-house-illinois-medicaid,skokie-who-to-call");
+  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,assisted-living-money-runs-out-illinois,evanston-who-to-call,home-care-or-assisted-living-illinois,illinois-benefit-access-program,illinois-fide-snp-explained,illinois-home-delivered-meals,illinois-medicaid-long-term-care,illinois-medicare-savings-program,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,long-term-care-insurance-assisted-living-illinois,medicare-durable-medical-equipment-coverage,medicare-fast-appeal-hospital-rehab-discharge,morton-grove-who-to-call,parent-belongings-moving-assisted-living-evanston,selling-parents-house-illinois-medicaid,skokie-who-to-call,wilmette-who-to-call");
 /* Re-pinned 2026-12-19 (ESCG worker ACQ-1394, decision on #423 asked in #426): the
-   Skokie footnote names both exceptions joined with "and"; both dates as read. */
-check("Skokie who-to-call: the sources footnote dates North Shore Senior Center's figures to 18 December 2026 and IDPH's complaint hotline hours to 19 December 2026",
-  /Every figure on this page was read from the source listed above on 15 December 2026, except North Shore Senior Center&rsquo;s, read on 18 December 2026, and the Illinois Department of Public Health&rsquo;s complaint hotline hours, read on 19 December 2026\./.test(flat(page["skokie-who-to-call"])));
+   Skokie footnote names both exceptions joined with "and"; both dates as read.
+   Re-pinned again 2026-12-19 (ESCG worker ACQ-1393): Elderwerks Educational
+   Services' line, read on 19 December 2026, is the third exception. */
+check("Skokie who-to-call: the sources footnote dates North Shore Senior Center's figures to 18 December 2026 and IDPH's complaint hotline hours and Elderwerks' line to 19 December 2026",
+  /Every figure on this page was read from the source listed above on 15 December 2026, except North Shore Senior Center&rsquo;s, read on 18 December 2026, the Illinois Department of Public Health&rsquo;s complaint hotline hours, read on 19 December 2026, and Elderwerks Educational Services&rsquo;, read on 19 December 2026\./.test(flat(page["skokie-who-to-call"])));
 check("Benefit Access guide: the sources footnote dates the license plate fee figures to 18 December 2026",
   /Every figure on this page was read from the source listed above on 25 November 2026, except the license plate fee figures \(\$10 and \$24\), read on 18 December 2026\./.test(flat(page["illinois-benefit-access-program"])));
 check("home care guide: the sources footnote dates the wage rules to 16 December 2026",
