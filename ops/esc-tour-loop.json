@@ -477,7 +477,7 @@
   },
   {
    "id": "ACQ-1398",
-   "task": "EXPERIMENT LOCAL-OPTIONS: show the options on the local decision pages. (a) /assisted-living-evanston/: bring the four establishments on the State's licensed list onto the page itself, the same official facts for each, alphabetical, with the page's existing disclosure and no rating, as the page of 5 Dec (licensed-assisted-living-evanston-idph-list) already does. (b) One new page for the memory-care searches: the Evanston establishments whose State record shows an Alzheimer's Special Care Program, the same facts for each, what the record does not show, the questions for a memory-care visit, how it is paid for. (c) Each page links the neighbouring town's page where one exists. AUDIENCE: adult children choosing for a parent in or near Evanston now. Read ANNEX build and ANNEX review first; no community is ranked, rated or recommended.",
+   "task": "LINE D REVIEW 1 and 2 (EXPERIMENT LOCAL-OPTIONS). REVIEW ONLY (owner, 19 Dec 2026: \"Prepare the widened Line D community comparison pages for my review before publication.\"): build it as a DRAFT pull request against main whose title begins 'OWNER REVIEW (line D):', add its number to controller/package/excluded the moment it is open (python3 ops/loopctl.py append controller/package/excluded N), and leave it out of every cut until owner_decisions holds his yes for this page by name. Preparing is not publishing. Standing page rules unchanged: no community ranked, rated or recommended; alphabetical; the same fields for each; every fact with its source and the day it was read; where Westminster Place is named, both disclosure sentences. (a) /assisted-living-evanston/: bring the four establishments on the State's licensed list onto the page itself as one comparison table (name, address, licensee, license status with the statute's meaning of 'probationary' beside it, units by kind as the record names them, Alzheimer's Special Care Program yes or no, most recent annual licensure survey), then, only where the community's OWN site says it, which levels of care are on the same campus and whether it is an entrance-fee contract or a monthly rental. Keep the page's tour link and disclosure as they are. (b) One new page for the memory-care searches (six wordings, 13 to 23 impressions each at positions 69 to 80 in the read of 19 Dec): the Evanston establishments whose State record shows an Alzheimer's Special Care Program, the same facts for each, what the record does not show, the questions for a memory-care visit, how it is paid for. (c) Each page links the neighbouring towns' page (#384) where it exists. Two pull requests, one page each. AUDIENCE: adult children choosing for a parent in or near Evanston now. Read ANNEX build and ANNEX review first. Also write ops/reviews/owner/<slug>.md, one screen for him: what the page says about each named place in one line, what a reader could take amiss (a probationary license, a low federal rating, his employer beside its neighbours), and his choices (yes / yes without <field> / no).",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
@@ -488,8 +488,8 @@
    "impact": 4,
    "confidence": 3,
    "effort": 2,
-   "executor": "worker (review pull requests); the supervising session merges with the package",
-   "done_when": "both pages live through the package with their review packets; the experiment's read dates entered as dated checks; ledger LOCAL-INTENT updated with what was built",
+   "executor": "worker (draft review pull request, excluded from the package); the owner answers after seeing the page",
+   "done_when": "two draft pull requests open and excluded, each built page passing the suites, each with its ops/reviews/owner note; the facts of 17 Dec re-read on IDPH's lookup the day the page is built",
    "experiment": {
     "hypothesis": "A family that searches 'assisted living evanston il' or 'memory care evanston il' wants the actual options. A page that shows them from the State's record will rise from positions 65-78 and earn its first clicks; a page of general guidance will not.",
     "test": "The two pages as described, nothing else changed on them for eight weeks.",
@@ -497,10 +497,10 @@
     "read_when": "The Search Console reads nearest 16 Jan 2027 and 13 Feb 2027.",
     "stop_rule": "CONTINUE and extend to the next towns (Skokie, Wilmette, Glenview, Northbrook) and care types if by 13 Feb either family averages position 30 or better, or the two pages have 10 or more clicks in 28 days. STOP making pages of this kind if both families are still worse than position 50 with the pages indexed: then the lack is outside links, not page content, and the effort goes to earning them."
    },
-   "status": "waiting_on_owner",
+   "status": "ready",
    "found_utc": "2026-12-19T18:32Z",
-   "waiting_for": "Owner line D of the open package (naming communities' State-record facts beyond the one Evanston list, and which establishments show an Alzheimer's Special Care Program; PR #418 already builds that for the Evanston list and is excluded from the package until he answers). Part (a) also changes how Westminster Place is presented on /assisted-living-evanston/ (its row among four on the page that carries the Westminster Place tour link), which ROLE AND LIMITS reserves to him. On 'yes' to D: (b) is #418 plus a memory-care section, (c) links #384's page; (a) needs his explicit yes as a lettered line.",
-   "note": "19 Dec (cse_014eaiSePdF7ueLrr3eM1J2G): checked before building; nothing built, so no duplicate of #418 enters the queue. The 17 Dec IDPH read (ops/research/idph-evanston-al-2026-12.md) holds the facts the page would use."
+   "waiting_for": null,
+   "note": "19 Dec 22:15Z: the owner asked for these pages to be prepared for his review (owner_decisions of that time). That releases the BUILDING of both parts, the Westminster Place row included: he sees it before anyone else does. Publication still needs his yes per page. The earlier note (nothing built, to avoid a duplicate of #418) is answered by building on #418's own branch content: cut from main, re-apply #418's facts, then add what is new."
   },
   {
    "id": "ACQ-1399",
@@ -585,6 +585,85 @@
    "found_utc": "2026-12-19T18:32Z",
    "waiting_for": "Merge of PR #431 (the 1 January 2027 page) and PR #430 (2027 home equity limits) with the package, ideally before 1 January. Then (c): one offer of the page, in their own threads, to organisations that answered before, prepared for the supervising session under ANNEX outreach; (d) a 1 February note only to those who said yes.",
    "note": "19 Dec (cse_014eaiSePdF7ueLrr3eM1J2G): (a) audited every page quoting figures that change on 1 Jan: Medicare, Extra Help, MSP, CSRA/CSMNA, SLP and VA figures were already brought up to date by earlier sessions; the one gap, the 2027 federal home equity limit on the house-selling guide, is PR #430 (reader-verified). (b) built as PR #431 (reviewed, 8 corrections plus 5 additions applied, verified)."
+  },
+  {
+   "id": "ACQ-1413",
+   "task": "LINE D REVIEW 3: nursing homes and short-term rehab in Evanston, with Medicare's own facts. REVIEW ONLY (owner, 19 Dec 2026: \"Prepare the widened Line D community comparison pages for my review before publication.\"): build it as a DRAFT pull request against main whose title begins 'OWNER REVIEW (line D):', add its number to controller/package/excluded the moment it is open (python3 ops/loopctl.py append controller/package/excluded N), and leave it out of every cut until owner_decisions holds his yes for this page by name. Preparing is not publishing. Standing page rules unchanged: no community ranked, rated or recommended; alphabetical; the same fields for each; every fact with its source and the day it was read; where Westminster Place is named, both disclosure sentences. Bring onto /guides/nursing-homes-evanston/ one table of every Medicare-certified nursing home with an Evanston address, read from Medicare's Care Compare (or CMS's provider data file) on the day of the build: name, address, certified beds, ownership type as CMS gives it, the overall rating and its three parts (health inspections, staffing, quality measures), the date of the last standard health inspection, and any special-focus or abuse-icon status CMS shows. One paragraph on how CMS says each rating is made and what it does not measure; the page's discharge questions stay. If a facility is part of Westminster Place, its row is like the others and carries the disclosure. Also write ops/reviews/owner/<slug>.md, one screen for him: what the page says about each named place in one line, what a reader could take amiss (a probationary license, a low federal rating, his employer beside its neighbours), and his choices (yes / yes without <field> / no).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "linereview:nursing-homes-evanston",
+   "priority": 2,
+   "evidence": "ops/research/gsc-2026-12-19-chrome.md: 'nursing home evanston il' 13 impressions at 78.8, 'nursing homes evanston il' 12 at 85.7, 'skilled nursing evanston il' 9 at 77.9, 'skilled nursing facility evanston il' 9 at 83.9, 'long term care evanston il' 5 at 76.4; ops/research/decision-search-map.md counts 48 such impressions waiting on this decision",
+   "expected_tour_acquisition_value": "families choosing a rehab or nursing home in a day or two at hospital discharge; the federal ratings in one local table are what they search for and what no local page shows",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (draft review pull request, excluded from the package); the owner answers after seeing the page",
+   "done_when": "draft pull request open and excluded, page passing the suites, ops/reviews/owner note written",
+   "status": "ready",
+   "found_utc": "2026-12-19T22:29Z"
+  },
+  {
+   "id": "ACQ-1414",
+   "task": "LINE D REVIEW 4: what each Evanston community itself publishes about price. REVIEW ONLY (owner, 19 Dec 2026: \"Prepare the widened Line D community comparison pages for my review before publication.\"): build it as a DRAFT pull request against main whose title begins 'OWNER REVIEW (line D):', add its number to controller/package/excluded the moment it is open (python3 ops/loopctl.py append controller/package/excluded N), and leave it out of every cut until owner_decisions holds his yes for this page by name. Preparing is not publishing. Standing page rules unchanged: no community ranked, rated or recommended; alphabetical; the same fields for each; every fact with its source and the day it was read; where Westminster Place is named, both disclosure sentences. A new page for the largest Evanston choosing query. For each of the four licensed establishments, and for independent living where the same campus offers it: the figures the community prints on its OWN website on the day of the build (starting monthly rate, entrance fee, community fee, care-level charges), each with its page address and date, and the plain words 'does not publish a price' where it prints none. Above the table: CareScout's survey figure the site already cites, as context, and the sentence that a published starting rate is not a quote. Below: what to ask for in writing (the site's existing list). Read each community's own pages first and record what exists in ops/research/ before building; if fewer than two publish any figure, the page says so plainly and is still built: that fact is the answer a family is searching for. NOTE FOR THE OWNER IN THE REVIEW FILE: the sources rule of 15 Dec names a provider's own programs, services, contacts and eligibility; a published price is none of those words, so his yes on this page settles whether it may be cited. Also write ops/reviews/owner/<slug>.md, one screen for him: what the page says about each named place in one line, what a reader could take amiss (a probationary license, a low federal rating, his employer beside its neighbours), and his choices (yes / yes without <field> / no).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "linereview:prices-evanston",
+   "priority": 2,
+   "evidence": "ops/research/gsc-2026-12-19-chrome.md: 'assisted living cost evanston il' 42 impressions at position 73.4, the largest Evanston choosing query of the read; /guides/assisted-living-cost-illinois/ answers it with a statewide median only",
+   "expected_tour_acquisition_value": "cost is the first question of a family that is choosing; a page with what each place prints, dated and sourced, is the page they would open and return to",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (draft review pull request, excluded from the package); the owner answers after seeing the page",
+   "done_when": "research file with each community's published figures or their absence; draft pull request open and excluded; ops/reviews/owner note written",
+   "status": "ready",
+   "found_utc": "2026-12-19T22:29Z"
+  },
+  {
+   "id": "ACQ-1415",
+   "task": "LINE D REVIEW 5 (EXPERIMENT LIFE-PLAN-AUDIENCE): life plan communities in Evanston, from the public record. REVIEW ONLY (owner, 19 Dec 2026: \"Prepare the widened Line D community comparison pages for my review before publication.\"): build it as a DRAFT pull request against main whose title begins 'OWNER REVIEW (line D):', add its number to controller/package/excluded the moment it is open (python3 ops/loopctl.py append controller/package/excluded N), and leave it out of every cut until owner_decisions holds his yes for this page by name. Preparing is not publishing. Standing page rules unchanged: no community ranked, rated or recommended; alphabetical; the same fields for each; every fact with its source and the day it was read; where Westminster Place is named, both disclosure sentences. A new page for people comparing entrance-fee communities: which Evanston communities hold a permit under the Illinois Life Care Facilities Act (read from IDPH's own list or page for that Act on the day of the build), and for each, from its OWN site, the contract types it names, whether it prints entrance fees and refund terms, which levels of care are on the campus, and whether it states an accreditation; then what Illinois law requires such a community to disclose before a contract, with the page's existing guide /guides/illinois-life-plan-contracts/ linked. Pull request #10 (1 Nov, statewide contracts guide, never merged) may hold usable sourced text: read it before writing. Also write ops/reviews/owner/<slug>.md, one screen for him: what the page says about each named place in one line, what a reader could take amiss (a probationary license, a low federal rating, his employer beside its neighbours), and his choices (yes / yes without <field> / no).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "linereview:life-plan-evanston",
+   "priority": 2,
+   "evidence": "HYPOTHESIS, little history: 'ccrc evanston il' 6 impressions at 72.2 (read of 19 Dec). The reason to test it is the audience: the site's one request is a tour of an entrance-fee campus, while its clicks come from pages on Benefit Access, Medicaid and preadmission screening, whose readers are mostly not looking for one",
+   "expected_tour_acquisition_value": "the readers most likely to ask for the tour the site already offers are older adults and children comparing entrance-fee communities; today the site has no local page for them",
+   "impact": 4,
+   "confidence": 2,
+   "effort": 3,
+   "executor": "worker (draft review pull request, excluded from the package); the owner answers after seeing the page",
+   "done_when": "draft pull request open and excluded, ops/reviews/owner note written, ledger entry LIFE-PLAN-AUDIENCE updated with what was built",
+   "experiment": {
+    "hypothesis": "People comparing entrance-fee communities in Evanston search by 'ccrc', 'life plan', 'retirement community' and by community name, and they are the visitors who fit the tour request the site already has. A sourced comparison of what each community publishes will draw them where pages on public benefits do not.",
+    "test": "One page as described, shown to the owner first; after his yes, live and unchanged for eight weeks.",
+    "metric": "Impressions and clicks on queries with ccrc, life plan, retirement community or entrance fee plus Evanston (6 impressions, 0 clicks in the read of 19 Dec); tour-form views that follow a visit to the page (0 today).",
+    "read_when": "The Search Console reads four and eight weeks after it goes live.",
+    "stop_rule": "CONTINUE to Wilmette, Glenview, Northbrook and Lake Forest if after eight weeks the page has 100 impressions or 5 clicks on such queries, or one tour-form view follows it. STOP if it has under 30 impressions after eight weeks indexed: then these searches are made by community name, and the effort goes to the record pages of LINE D REVIEW 6."
+   },
+   "status": "ready",
+   "found_utc": "2026-12-19T22:29Z"
+  },
+  {
+   "id": "ACQ-1416",
+   "task": "LINE D REVIEW 6 (ledger COMMUNITY-NAME): a page of public record for searches by a community's name, two pages as the pattern. REVIEW ONLY (owner, 19 Dec 2026: \"Prepare the widened Line D community comparison pages for my review before publication.\"): build it as a DRAFT pull request against main whose title begins 'OWNER REVIEW (line D):', add its number to controller/package/excluded the moment it is open (python3 ops/loopctl.py append controller/package/excluded N), and leave it out of every cut until owner_decisions holds his yes for this page by name. Preparing is not publishing. Standing page rules unchanged: no community ranked, rated or recommended; alphabetical; the same fields for each; every fact with its source and the day it was read; where Westminster Place is named, both disclosure sentences. Build the pattern on two establishments so he sees both hard cases: Highlands at Westminster Place (his employer) and Trulee Evanston (a probationary license after a change of licensee). Each page: what the State's license record shows today, field by field with the read date; the dates of the annual licensure surveys on record; where IDPH publishes findings or complaints for this kind of establishment and what it shows for this one, or the plain statement that it publishes none and how a family requests the record (the site's /guides/check-illinois-inspection-records/); what the record cannot tell; the questions to ask on a visit. No review, opinion, rating or adjective about the place; nothing from review sites. Also write ops/reviews/owner/<slug>.md, one screen for him: what the page says about each named place in one line, what a reader could take amiss (a probationary license, a low federal rating, his employer beside its neighbours), and his choices (yes / yes without <field> / no).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "linereview:community-record-pattern",
+   "priority": 3,
+   "evidence": "ledger COMMUNITY-NAME (needs-owner since 18 Dec): families search each community by name with 'cost', 'reviews', 'license', 'complaints'; no page of ours can appear for those searches; ops/research/idph-evanston-al-2026-12.md holds the record facts of 17 Dec",
+   "expected_tour_acquisition_value": "searches by a community's name are made by families already choosing among named places; a neutral record page is the only way the guide can be found by them, and the same template extends to every licensed establishment on the North Shore list",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (draft review pull request, excluded from the package); the owner answers after seeing the page",
+   "done_when": "two draft pull requests open and excluded, each with its ops/reviews/owner note; ledger COMMUNITY-NAME updated (still needs-owner until his yes)",
+   "status": "ready",
+   "found_utc": "2026-12-19T22:29Z"
   }
  ],
  "completed": [
@@ -73259,6 +73338,25 @@
    "source": "the owner, in the supervising chat (Fri 18 Dec 2026, 15:24 Chicago); a note the audit's conversation prepared and he sent as his own",
    "for": "supervisor",
    "applied": "18 Dec 2026, by the supervising session, after reading his words of 17:34Z and 19:54Z and both sections of 18 December in ops/GOVERNANCE.md. Read first-hand: helper 5.1; core v5.3 in the Control row (33,727 characters, check 4f069cead450); the annex codes; the worker's routine text (changed 21:17Z: it names the table 'Strategy (private)' for reading and writing, rows only). Done: the fourteen pull requests that #395 to #406, #417 and #418 replace are closed with a note naming the replacement (branches kept); #418 stays out of packages with #384 until his answer to line D; the lens 'model' is back in the lab; the table's row on who may use it says the worker may. Nothing of the audit was undone. The supervising reminders no longer carry a never-again list: what waits for him stays on the board in the private table and in his morning message until he answers. VERIFIED LIVE the same hour: the worker session cse_014eaiSeZY3PGqYdoQMgbdkF (21:41Z to 21:46Z, the first under his new routine text) took the lens 'model', read the private table and signed two of its rows with its RUN; the ledger entry MODEL now waits for his answers. All four supervising reminders were rewritten in place (21:44Z to 21:47Z), and the board in the private table carries each open decision with a recommendation."
+  },
+  {
+   "utc": "2026-12-19T22:15Z",
+   "source": "the owner, in the audit's conversation (Sat 19 Dec 2026, 16:15 Chicago), after reading its growth report",
+   "for": "worker",
+   "words": [
+    "Our immediate priority is customer acquisition for Evanston Senior Care Guide.",
+    "I want you to focus on three outcomes: 1. Getting families actively searching for senior living to discover us. 2. Building enough trust and differentiation for them to choose us. 3. Generating genuine inquiries, completed tours and eventually move-ins.",
+    "I noticed that several recent worker sessions continue ending with no-worthwhile-work. Investigate whether valuable customer acquisition opportunities are being overlooked and whether the worker is using the latest available evidence.",
+    "Our latest Search Console report shows 30 clicks, yet a recent worker assessment still references 22.",
+    "I want customer acquisition to become the worker's central strategic priority across future sessions.",
+    "Prioritize executable experiments that can bring actual families to the business. Avoid unnecessary website maintenance, repetitive research and activity that produces no meaningful business value.",
+    "Preserve our senior living specialization, existing technical improvements, privacy safeguards and approval requirements.",
+    "Prepare the widened Line D community comparison pages for my review before publication. Present any remaining owner decisions that materially prevent customer acquisition.",
+    "[One sentence about work on how the guide earns later: kept in the private table, not written here.]",
+    "Our first major milestone is a genuine family inquiry. Our larger objective is a repeatable customer acquisition system that compounds over time."
+   ],
+   "means": "A reading by the session that heard him, not a rule of its own. (1) LINE D: he asked for the pages to be PREPARED for his review. Building them is released; publishing is not. Each is a draft pull request, excluded from the package, until he says yes to that page by name: tasks ACQ-1398 and the four keyed linereview:*. #418 and #384 are built already and go to him as they are. (2) THE NEWEST READ: the Search Console read of 19 Dec (20 Nov to 17 Dec: 30 clicks, 5,720 impressions, position 32.5) has been in ops/research/gsc-2026-12-19-chrome.md since 15:39Z and is on the scoreboard since this entry; plans made after 15:39Z from the read of 16 Dec used an old read. (3) A BUILT PULL REQUEST DOES NOT WAIT FOR HIM: packages are merged every day by the supervising session at the day block; 'waiting on the owner's merge' was written in six stop statements today and is not so. Only a lettered line on his board waits for him. (4) Nothing here sets a number of sessions, pages or minutes.",
+   "recorded_by": "Claude, the owner's audit session of 18 and 19 Dec"
   }
  ],
  "strategy": {
@@ -74393,7 +74491,16 @@
     "[A revenue figure and a date: kept in the private table, never written here.]"
    ],
    "and": "\"Website development, email outreach, partnerships, SEO, Facebook, content creation and automation are methods of achieving these objectives. They are not the objectives themselves.\"",
-   "against_the_plan": "Read on 18 Dec 2026: north_star, the quarters and the programs serve objectives 1 and 2 and part of 4. Objectives 3 and 6 have no project, no measure and no way of earning behind them, and the plan's own working targets (3 tour requests a month by August 2027, 4 by December 2027) would not reach them even if every one were met. He named monetization a primary objective on 18 Dec 2026 and authorized the work: the work is done in the private table, by his own sessions now and by the worker once its routine text names the table. The plan's texts are left as they are: the next monthly review rebuilds the quarter objectives from these six, and a change of direction goes to the owner as a decision, never applied silently."
+   "against_the_plan": "Read on 18 Dec 2026: north_star, the quarters and the programs serve objectives 1 and 2 and part of 4. Objectives 3 and 6 have no project, no measure and no way of earning behind them, and the plan's own working targets (3 tour requests a month by August 2027, 4 by December 2027) would not reach them even if every one were met. He named monetization a primary objective on 18 Dec 2026 and authorized the work: the work is done in the private table, by his own sessions now and by the worker once its routine text names the table. The plan's texts are left as they are: the next monthly review rebuilds the quarter objectives from these six, and a change of direction goes to the owner as a decision, never applied silently.",
+   "priority_now": {
+    "said_utc": "2026-12-19T22:15Z",
+    "words": [
+     "Our immediate priority is customer acquisition for Evanston Senior Care Guide.",
+     "1. Getting families actively searching for senior living to discover us. 2. Building enough trust and differentiation for them to choose us. 3. Generating genuine inquiries, completed tours and eventually move-ins.",
+     "Our first major milestone is a genuine family inquiry. Our larger objective is a repeatable customer acquisition system that compounds over time.",
+     "Avoid unnecessary website maintenance, repetitive research and activity that produces no meaningful business value."
+    ]
+   }
   },
   "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
  },
