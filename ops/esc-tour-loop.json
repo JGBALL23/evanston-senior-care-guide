@@ -537,6 +537,39 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-19T12:38Z"
+  },
+  {
+   "id": "ACQ-1375",
+   "task": "Fix: IDPH complaint line for a parent in assisted living on the live who-to-call pages (Evanston, Skokie, Morton Grove)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "fix:who-to-call-assisted-living-line",
+   "priority": 1,
+   "evidence": "Reader of lincolnwood-who-to-call 19 Dec (ops/reviews/lincolnwood-who-to-call.md row 20): no complaint line for licensed assisted living; same gap on main's three who-to-call pages (built pages read 19 Dec).",
+   "expected_tour_acquisition_value": "Correct first-call advice for families whose parent is already in assisted living, on three live local pages.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with checks passing, the added sentences verified by an independent reader",
+   "status": "ready",
+   "found_utc": "2026-12-19T12:40Z"
+  },
+  {
+   "id": "ACQ-1376",
+   "task": "Verify the corrections to who-to-call-assisted-living-line",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:who-to-call-assisted-living-line:c0b8f36b",
+   "priority": 1,
+   "evidence": "commit c0b8f36b on claude/who-to-call-assisted-living-line (PR #423)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-19T12:40Z"
   }
  ],
  "completed": [
@@ -37164,7 +37197,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc3BrfGhbM3BfgiVHF",
-   "utc": "2026-12-19T12:38Z",
+   "utc": "2026-12-19T12:40Z",
    "since_utc": "2026-12-19T12:11Z",
    "stock_ready_start": 106,
    "time_s": {
@@ -37182,7 +37215,11 @@
     "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md",
     "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md",
     "review_packet:ops/reviews/lincolnwood-who-to-call.md"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-1375",
+    "since_utc": "2026-12-19T12:40Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
@@ -46348,9 +46385,10 @@
     "open_prs": [
      307,
      395,
-     401
+     401,
+     423
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-18T17:43Z",
     "last_plan_result": "18 Dec 17:3x-17:4xZ, fresh after package #392 (main 25d2e8b): test.js 837/837, check-guides.js 9589 pass, check-mobile-nav ok; live sitemap 123 URLs all 200 with title and canonical (rides and stroke pages present); 132 unique internal links all 200. check-citations: 6 of 509 'dead' (Trulee x2, NSS…",
