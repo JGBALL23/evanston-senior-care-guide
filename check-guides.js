@@ -2416,8 +2416,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "hud.gov": "U.S. Department of Housing and Urban Development",
     "nssc.org": "North Shore Senior Center",
     "villageofwinnetka.org": "Village of Winnetka",
-    // 2026-12-16 (ESCG worker ACQ-1164): the Illinois Department of Human
-    // 2026-12-16 (ESCG worker ACQ-1169): the Illinois Department of Human
+    // 2026-12-16 (ESCG worker ACQ-1164, ACQ-1169): the Illinois Department of Human
     // Services is an Illinois state agency on its own older host.
     "dhs.state.il.us": "Illinois state agencies",
     "dol.gov": "U.S. Department of Labor",
