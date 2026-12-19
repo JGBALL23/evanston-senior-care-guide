@@ -477,33 +477,6 @@
    "not_before_utc": "2026-12-20T15:40Z"
   },
   {
-   "id": "ACQ-1398",
-   "task": "LINE D REVIEW 1 and 2 (EXPERIMENT LOCAL-OPTIONS). REVIEW ONLY (owner, 19 Dec 2026: \"Prepare the widened Line D community comparison pages for my review before publication.\"): build it as a DRAFT pull request against main whose title begins 'OWNER REVIEW (line D):', add its number to controller/package/excluded the moment it is open (python3 ops/loopctl.py append controller/package/excluded N), and leave it out of every cut until owner_decisions holds his yes for this page by name. Preparing is not publishing. Standing page rules unchanged: no community ranked, rated or recommended; alphabetical; the same fields for each; every fact with its source and the day it was read; where Westminster Place is named, both disclosure sentences. (a) /assisted-living-evanston/: bring the four establishments on the State's licensed list onto the page itself as one comparison table (name, address, licensee, license status with the statute's meaning of 'probationary' beside it, units by kind as the record names them, Alzheimer's Special Care Program yes or no, most recent annual licensure survey), then, only where the community's OWN site says it, which levels of care are on the same campus and whether it is an entrance-fee contract or a monthly rental. Keep the page's tour link and disclosure as they are. (b) One new page for the memory-care searches (six wordings, 13 to 23 impressions each at positions 69 to 80 in the read of 19 Dec): the Evanston establishments whose State record shows an Alzheimer's Special Care Program, the same facts for each, what the record does not show, the questions for a memory-care visit, how it is paid for. (c) Each page links the neighbouring towns' page (#384) where it exists. Two pull requests, one page each. AUDIENCE: adult children choosing for a parent in or near Evanston now. Read ANNEX build and ANNEX review first. Also write ops/reviews/owner/<slug>.md, one screen for him: what the page says about each named place in one line, what a reader could take amiss (a probationary license, a low federal rating, his employer beside its neighbours), and his choices (yes / yes without <field> / no).",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "exp:local-options",
-   "priority": 1,
-   "evidence": "ops/research/growth-evidence-2026-12-19.md (owner's growth investigation, 19 Dec 2026), sections 1 and 2: 24 local queries, about 300 impressions and 0 clicks in 28 days; /assisted-living-evanston/ at position 72.6 gives guidance without the options; ledger LOCAL-INTENT",
-   "expected_tour_acquisition_value": "the only searches made by families who are choosing here; a page that answers them is the shortest path from search to a tour request",
-   "impact": 4,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (draft review pull request, excluded from the package); the owner answers after seeing the page",
-   "done_when": "two draft pull requests open and excluded, each built page passing the suites, each with its ops/reviews/owner note; the facts of 17 Dec re-read on IDPH's lookup the day the page is built",
-   "experiment": {
-    "hypothesis": "A family that searches 'assisted living evanston il' or 'memory care evanston il' wants the actual options. A page that shows them from the State's record will rise from positions 65-78 and earn its first clicks; a page of general guidance will not.",
-    "test": "The two pages as described, nothing else changed on them for eight weeks.",
-    "metric": "Average position and clicks of the assisted-living and the memory-care query families in Search Console; tour-form views that follow a visit to either page.",
-    "read_when": "The Search Console reads nearest 16 Jan 2027 and 13 Feb 2027.",
-    "stop_rule": "CONTINUE and extend to the next towns (Skokie, Wilmette, Glenview, Northbrook) and care types if by 13 Feb either family averages position 30 or better, or the two pages have 10 or more clicks in 28 days. STOP making pages of this kind if both families are still worse than position 50 with the pages indexed: then the lack is outside links, not page content, and the effort goes to earning them."
-   },
-   "status": "ready",
-   "found_utc": "2026-12-19T18:32Z",
-   "waiting_for": null,
-   "note": "19 Dec 22:15Z: the owner asked for these pages to be prepared for his review (owner_decisions of that time). That releases the BUILDING of both parts, the Westminster Place row included: he sees it before anyone else does. Publication still needs his yes per page. The earlier note (nothing built, to avoid a duplicate of #418) is answered by building on #418's own branch content: cut from main, re-apply #418's facts, then add what is new."
-  },
-  {
    "id": "ACQ-1399",
    "task": "EXPERIMENT EASIER-LOCAL-SEARCHES: win the local searches where no national directory is strong. (a) Rebuild /guides/evanston-respite-care/ around what the searcher needs: who offers a short stay or respite at home locally according to their own published pages, how each is paid for, how to arrange it, the State's respite help. (b) One new page listing the caregiver support groups and dementia programmes that meet in or near Evanston (host, schedule as published, contact, source and read date). (c) Each host is asked to check its own line by the verify-our-line frame, through the supervising session under the existing email rules. AUDIENCE: spouses and adult children caring at home in Evanston and Skokie, weeks or months before a move.",
    "workstream": "search",
@@ -37137,6 +37110,49 @@
    },
    "done_utc": "2026-12-19T22:12Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1398",
+   "task": "LINE D REVIEW 1 and 2 (EXPERIMENT LOCAL-OPTIONS). REVIEW ONLY (owner, 19 Dec 2026: \"Prepare the widened Line D community comparison pages for my review before publication.\"): build it as a DRAFT pull request against main whose title begins 'OWNER REVIEW (line D):', add its number to controller/package/excluded the moment it is open (python3 ops/loopctl.py append controller/package/excluded N), and leave it out of every cut until owner_decisions holds his yes for this page by name. Preparing is not publishing. Standing page rules unchanged: no community ranked, rated or recommended; alphabetical; the same fields for each; every fact with its source and the day it was read; where Westminster Place is named, both disclosure sentences. (a) /assisted-living-evanston/: bring the four establishments on the State's licensed list onto the page itself as one comparison table (name, address, licensee, license status with the statute's meaning of 'probationary' beside it, units by kind as the record names them, Alzheimer's Special Care Program yes or no, most recent annual licensure survey), then, only where the community's OWN site says it, which levels of care are on the same campus and whether it is an entrance-fee contract or a monthly rental. Keep the page's tour link and disclosure as they are. (b) One new page for the memory-care searches (six wordings, 13 to 23 impressions each at positions 69 to 80 in the read of 19 Dec): the Evanston establishments whose State record shows an Alzheimer's Special Care Program, the same facts for each, what the record does not show, the questions for a memory-care visit, how it is paid for. (c) Each page links the neighbouring towns' page (#384) where it exists. Two pull requests, one page each. AUDIENCE: adult children choosing for a parent in or near Evanston now. Read ANNEX build and ANNEX review first. Also write ops/reviews/owner/<slug>.md, one screen for him: what the page says about each named place in one line, what a reader could take amiss (a probationary license, a low federal rating, his employer beside its neighbours), and his choices (yes / yes without <field> / no).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "exp:local-options",
+   "priority": 1,
+   "evidence": "ops/research/growth-evidence-2026-12-19.md (owner's growth investigation, 19 Dec 2026), sections 1 and 2: 24 local queries, about 300 impressions and 0 clicks in 28 days; /assisted-living-evanston/ at position 72.6 gives guidance without the options; ledger LOCAL-INTENT",
+   "expected_tour_acquisition_value": "the only searches made by families who are choosing here; a page that answers them is the shortest path from search to a tour request",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (draft review pull request, excluded from the package); the owner answers after seeing the page",
+   "done_when": "two draft pull requests open and excluded, each built page passing the suites, each with its ops/reviews/owner note; the facts of 17 Dec re-read on IDPH's lookup the day the page is built",
+   "experiment": {
+    "hypothesis": "A family that searches 'assisted living evanston il' or 'memory care evanston il' wants the actual options. A page that shows them from the State's record will rise from positions 65-78 and earn its first clicks; a page of general guidance will not.",
+    "test": "The two pages as described, nothing else changed on them for eight weeks.",
+    "metric": "Average position and clicks of the assisted-living and the memory-care query families in Search Console; tour-form views that follow a visit to either page.",
+    "read_when": "The Search Console reads nearest 16 Jan 2027 and 13 Feb 2027.",
+    "stop_rule": "CONTINUE and extend to the next towns (Skokie, Wilmette, Glenview, Northbrook) and care types if by 13 Feb either family averages position 30 or better, or the two pages have 10 or more clicks in 28 days. STOP making pages of this kind if both families are still worse than position 50 with the pages indexed: then the lack is outside links, not page content, and the effort goes to earning them."
+   },
+   "status": "done",
+   "found_utc": "2026-12-19T18:32Z",
+   "waiting_for": null,
+   "note": "19 Dec 22:15Z: the owner asked for these pages to be prepared for his review (owner_decisions of that time). That releases the BUILDING of both parts, the Westminster Place row included: he sees it before anyone else does. Publication still needs his yes per page. The earlier note (nothing built, to avoid a duplicate of #418) is answered by building on #418's own branch content: cut from main, re-apply #418's facts, then add what is new.",
+   "result": "Two DRAFT review PRs against main, both in controller/package/excluded until the owner's yes per page. #432 (claude/line-d-assisted-living-evanston-options, 32cee83): /assisted-living-evanston/ gains one table of the four IDPH-listed Evanston establishments (address, licensee, license status with 210 ILCS 9/40 beside Probationary, expiry, units, Alzheimer's Special Care Program, latest annual licensure survey), plus two rows labelled as each community's own website (other care on campus; entrance fee or monthly rental, or 'does not say'). Disclosure asterisk on Westminster Place; tour link unchanged. #433 (claude/line-d-memory-care-evanston, 22193fb): new guide memory-care-evanston, the three establishments with the Program on record, what the record does not show, visit questions, how it is paid for; one test assertion widened (Trulee list) and listed under Tests changed. IDPH lookup re-read 19 Dec 22:45-22:53Z by a sub-agent (654 rows paged): unchanged from 17 Dec. Suites pass on both (837/837; 9667 and 9743 checks, 0 failed); quotecheck 4/4 on #433. #384 link not added: not on main. Owner notes ops/reviews/owner/assisted-living-evanston.md and memory-care-evanston.md. Independent readers: ACQ-1417, ACQ-1418.",
+   "verdicts": [],
+   "sources": [
+    "https://llcs.dph.illinois.gov/s/facility-lookup",
+    "https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K40.html",
+    "https://www.presbyterianliving.org/our-locations/westminster-place/",
+    "https://www.threecrownspark.org/",
+    "https://www.mather.com/communities/the-mather",
+    "https://truleeevanston.com/"
+   ],
+   "lesson": "Community websites behind Cloudflare refuse curl; the pre-installed headless Chromium reads them (innerText) for exact wording. #433 overlaps #418's memory-care retitle: the owner note asks him to choose one framing.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#432, #433"
+   },
+   "done_utc": "2026-12-19T23:00Z"
   }
  ],
  "blocked": [],
@@ -37147,7 +37163,7 @@
   "picked": "ACQ-1412 done",
   "why": "Worked: ACQ-1412 replay shows the stock/plan start-rule proposal would suppress 0 of 35 off-schedule starts; lab assumption 21 recorded; stopped: no-worthwhile-work; resume: 23:27Z sweep"
  },
- "last_verified_action": "ACQ-1412 done 2026-12-19T22:12Z: Replay written into ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md. 79 starts in the last 80 session records: 17 chained, 27 dated, 35 …",
+ "last_verified_action": "ACQ-1398 done 2026-12-19T23:00Z: Two DRAFT review PRs against main, both in controller/package/excluded until the owner's yes per page. #432 (claude/line-d-assisted-living-evanston-options, 32…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38207,13 +38223,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdUMUTKoYwk78kDmwj",
-   "utc": "2026-12-19T22:59Z",
+   "utc": "2026-12-19T23:00Z",
    "since_utc": "2026-12-19T22:41Z",
    "stock_ready_start": 106,
    "current": {
     "what": "ACQ-1418",
     "since_utc": "2026-12-19T22:59Z"
-   }
+   },
+   "deliverables": [
+    "pr:#432, #433"
+   ],
+   "time_s": {
+    "tasks": 1153
+   },
+   "mark_utc": "2026-12-19T23:00:13Z"
   },
   "monitor": {
    "last_utc": "2026-12-19T20:43Z"
@@ -73398,7 +73421,8 @@
     "Our first major milestone is a genuine family inquiry. Our larger objective is a repeatable customer acquisition system that compounds over time."
    ],
    "means": "A reading by the session that heard him, not a rule of its own. (1) LINE D: he asked for the pages to be PREPARED for his review. Building them is released; publishing is not. Each is a draft pull request, excluded from the package, until he says yes to that page by name: tasks ACQ-1398 and the four keyed linereview:*. #418 and #384 are built already and go to him as they are. (2) THE NEWEST READ: the Search Console read of 19 Dec (20 Nov to 17 Dec: 30 clicks, 5,720 impressions, position 32.5) has been in ops/research/gsc-2026-12-19-chrome.md since 15:39Z and is on the scoreboard since this entry; plans made after 15:39Z from the read of 16 Dec used an old read. (3) A BUILT PULL REQUEST DOES NOT WAIT FOR HIM: packages are merged every day by the supervising session at the day block; 'waiting on the owner's merge' was written in six stop statements today and is not so. Only a lettered line on his board waits for him. (4) Nothing here sets a number of sessions, pages or minutes.",
-   "recorded_by": "Claude, the owner's audit session of 18 and 19 Dec"
+   "recorded_by": "Claude, the owner's audit session of 18 and 19 Dec",
+   "applied": "19 Dec 2026 23:00Z, ESCG worker cse_014eaiSdUMUTKoYwk78kDmwj: Line D reviews 1 and 2 prepared as DRAFT PRs #432 and #433, both in controller/package/excluded until his yes per page; owner notes in ops/reviews/owner/. Reviews 3 to 6 remain queued (ACQ-1413 to ACQ-1416). Nothing published."
   }
  ],
  "strategy": {
