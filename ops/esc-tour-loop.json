@@ -620,21 +620,6 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-19T23:19Z"
-  },
-  {
-   "id": "ACQ-1428",
-   "task": "Verify the corrections to assisted-living-cost-evanston",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify:assisted-living-cost-evanston:e5d35f0",
-   "priority": 1,
-   "evidence": "PR #437 commit e5d35f0",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-19T23:20Z"
   }
  ],
  "completed": [
@@ -37395,6 +37380,28 @@
     "ref": "ops/reviews/memory-care-evanston.md"
    },
    "done_utc": "2026-12-19T23:20Z"
+  },
+  {
+   "id": "ACQ-1428",
+   "task": "Verify the corrections to assisted-living-cost-evanston",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify:assisted-living-cost-evanston:e5d35f0",
+   "priority": 1,
+   "evidence": "PR #437 commit e5d35f0",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-19T23:20Z",
+   "result": "Independent agent checked e5d35f0 (PR #437): all four changed sentences match their sources in scope; quotecheck 7/7, 8 pages readable. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/assisted-living-cost-evanston.md"
+   },
+   "done_utc": "2026-12-19T23:22Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -37405,7 +37412,7 @@
   "picked": "ACQ-1412 done",
   "why": "Worked: ACQ-1412 replay shows the stock/plan start-rule proposal would suppress 0 of 35 off-schedule starts; lab assumption 21 recorded; stopped: no-worthwhile-work; resume: 23:27Z sweep"
  },
- "last_verified_action": "ACQ-1425 done 2026-12-19T23:20Z: Independent agent checked 3bc7ca2 (PR #433): both changed sentences match their sources word for word and in scope. Corrections verified.",
+ "last_verified_action": "ACQ-1428 done 2026-12-19T23:22Z: Independent agent checked e5d35f0 (PR #437): all four changed sentences match their sources in scope; quotecheck 7/7, 8 pages readable. Corrections verified.",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38465,7 +38472,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdUMUTKoYwk78kDmwj",
-   "utc": "2026-12-19T23:20Z",
+   "utc": "2026-12-19T23:22Z",
    "since_utc": "2026-12-19T22:41Z",
    "stock_ready_start": 106,
    "deliverables": [
@@ -38480,17 +38487,14 @@
     "verification:ops/reviews/memory-care-evanston.md",
     "review_packet:ops/reviews/norwood-court-evanston-state-record.md",
     "review_packet:ops/reviews/assisted-living-cost-evanston.md",
-    "verification:ops/reviews/memory-care-evanston.md"
+    "verification:ops/reviews/memory-care-evanston.md",
+    "verification:ops/reviews/assisted-living-cost-evanston.md"
    ],
    "time_s": {
-    "tasks": 2371
+    "tasks": 2484
    },
-   "mark_utc": "2026-12-19T23:20:31Z",
-   "productive_min": 15,
-   "current": {
-    "what": "ACQ-1426",
-    "since_utc": "2026-12-19T23:18Z"
-   }
+   "mark_utc": "2026-12-19T23:22:24Z",
+   "productive_min": 17
   },
   "monitor": {
    "last_utc": "2026-12-19T20:43Z"
