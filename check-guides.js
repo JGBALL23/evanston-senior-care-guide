@@ -580,8 +580,13 @@ check("IL guide: the sources footnote says the listing-website figures did not c
    Still exact: these nine guides and no other.
    Merged 2026-12-16 (ESCG worker ACQ-1156): union of both sides. Still exact:
    these 11 guides and no other. */
+/* Re-pinned 2026-12-19 (ESCG worker ACQ-1375, PR "Who-to-call pages: the IDPH
+   complaint line for a parent in assisted living"): the Evanston, Skokie and
+   Morton Grove who-to-call pages now print IDPH's complaint hotline hours,
+   read on 19 December 2026, so their footnotes name that exception. Still
+   exact: these 14 guides and no other. */
 check("only the guides listed here carry a footnote exception",
-  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,illinois-home-delivered-meals,illinois-medicaid-long-term-care,illinois-medicare-savings-program,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,medicare-durable-medical-equipment-coverage,parent-belongings-moving-assisted-living-evanston,selling-parents-house-illinois-medicaid");
+  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,evanston-who-to-call,illinois-home-delivered-meals,illinois-medicaid-long-term-care,illinois-medicare-savings-program,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,medicare-durable-medical-equipment-coverage,morton-grove-who-to-call,parent-belongings-moving-assisted-living-evanston,selling-parents-house-illinois-medicaid,skokie-who-to-call");
 check("medical-equipment guide: the sources footnote dates the home oxygen figures to 15 December 2026",
   /Every figure on this page was read from the source listed above on 17 November 2026, except the home oxygen figures, read from Medicare\.gov&rsquo;s oxygen page on 15 December 2026\./.test(flat(page["medicare-durable-medical-equipment-coverage"])));
 check("meals guide: the sources footnote dates the City of Evanston group-dining details to 15 December 2026",
