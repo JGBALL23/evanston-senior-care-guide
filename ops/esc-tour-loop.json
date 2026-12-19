@@ -37721,9 +37721,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdSdnh2f6vbxP6drrN",
-   "utc": "2026-12-19T17:11Z",
+   "utc": "2026-12-19T17:13Z",
    "since_utc": "2026-12-19T17:11Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "productive_min": 1,
+   "time_s": {
+    "lab: nothing found": 120
+   },
+   "mark_utc": "2026-12-19T17:13:00Z"
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
@@ -68287,10 +68292,10 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-18T19:29Z",
-     "run": "cse_014eaiSeAuGAUKQbvW1LWcGu",
+     "last_utc": "2026-12-19T17:13Z",
+     "run": "cse_014eaiSdSdnh2f6vbxP6drrN",
      "project": null,
-     "result": "Lab look, lens search-demand, 18 Dec 2026 (cse_014eaiSeAuGAUKQbvW1LWcGu). SOURCES READ: ops/cloud.json scoreboard search_console_queries and search_console_pages (Make read of 16 Dec, period 16 Nov-13 Dec, still the newest); ops/research/gsc-2026-12-16-make.md; ops/research/retrospective-2026-12-17.md; planner/projects (PJ01-PJ33); loopctl research medicare-pay; ledger; live page illinois-fide-snp-explained (title and description, reviewed 17 Dec); web results pages read today for \"advance directive form illinois\" (IDPH, IDoA, illinois.gov, GAC 2025 guide, SRAlab, NM, Rocket Lawyer lead) and …",
+     "result": "Lab look 19 Dec 2026, lens search-demand (cse_014eaiSdSdnh2f6vbxP6drrN). Read first: ledger (LOCAL-INTENT, SEARCH-STATEWIDE, GEOGRAPHY), research on preadmission, estate-recovery, unsafe-driving, bed-hold, incontinence and does-medicare-pay-for-senior-care (all handled today or inside the 28-day rule), and the routine-fire payload, which carries the 16 Dec read (16 Nov-13 Dec) that earlier passes already put through the gate. New look outside the repository: today's results page for the Illinois variant 'does medicare pay for assisted living in illinois' (38 impressions, our position 73). Pag…",
      "marker": "2026-12-16T19:11Z"
     },
     "local-intent": {
@@ -68421,6 +68426,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-19T17:13Z",
+     "run": "cse_014eaiSdSdnh2f6vbxP6drrN",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "quick": true,
+     "result": "Lab look 19 Dec 2026, lens search-demand (cse_014eaiSdSdnh2f6vbxP6drrN). Read first: ledger (LOCAL-INTENT, SEARCH-STATEWIDE, GEOGRAPHY), research on preadmission, estate-recovery, unsafe-driving, bed-hold, incontinence and does-medicare-pay-for-senior-care (all handled today or inside the 28-day rule), and the routine-fire payload, which carries the 16 Dec read (16 Nov-13 Dec) that earlier passes already put through the gate. New look outside the repository: today's results page for the Illinois variant 'does medicare pay for assisted living in illinois' (38 impressions, our position 73). Page one: national directories (caring.com x3, seniorhousingnet, miradorliving), Nolo, Illinois Legal Aid Online (two pages), AARP, an AgingCare forum. No state agency page and no independent local guide. Our existing pages (does-medicare-pay-for-senior-care, illinois-supportive-living-program, assisted-living-cost-illinois) already answer it, including the Supportive Living Program and SHIP. The gap is authority (links), the same 'why' as LOCAL-INTENT; a new or rewritten page would be content the site already has. Verdict: no project, nothing built. What would change it: the 18:55Z read showing this cluster moving, or a placement on a page that ranks for it."
+    },
     {
      "utc": "2026-12-19T16:43Z",
      "run": "cse_014eaiSd4VH1GDiP6GN26ShU",
@@ -69158,19 +69175,6 @@
      "beyond_cadence": true,
      "minutes": 11,
      "result": "Empty sprint, said plainly (lens competitors, beyond cadence; the lens was already looked at four times today, ops/research/competitor-post-click-steps-2026-12-14.md). New question this time: what dated reason to visit now do communities near Evanston and the directories publish in December 2026? Read today (sub-agent, own pages): The Merion (Evanston) 50% off the first two months, 'Must close by December 31st' (no year shown), booked by phone; Trulee Evanston, Three Crowns Park, Arbor Terrace Glenview ('We don't currently have any events scheduled'), Artis Wilmette: no dated reason. A Place for Mom Evanston page: 'Pricing promotion expiring soon' badges on four communities outside Evanston, no terms; CareScout: none; caring.com 403. Holiday open-house hits were 2025 events. Second look (sub-agent, to complete the first): Lincolnwood Place (seminars 'Dec 16' and 'Jan 19', no year, no tour offer), The Lodge of Northbrook, Brookdale Northbrook, Mather: no dated 2026/2027 reason to visit; Chestnut Square only a 2025 listing; caring.com 403. 0 of 9 communities show a dated reason beyond The Merion's discount. So the practice seen is a year-end move-in discount with a deadline; the guide's honest form of it, the move-in specials guide (what to check before you sign), is already built (PR #308, in package #321). Nothing else to build: no community runs a dated tour event to point families at, and ranking or promoting a community's offer is outside the limits. Proposal unchanged: rest this lens until PJ05 and PJ15 tags are read (17 to 28 Dec)."
-    },
-    {
-     "utc": "2026-12-14T21:28Z",
-     "run": "cse_014eaiSdmBWKYt7NbDMfW3hp",
-     "lens": "assets",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1072"
-     ],
-     "beyond_cadence": true,
-     "minutes": 3,
-     "result": "Lens assets (beyond cadence; lens evidence not re-read). Looked outside today with two sub-agent passes (web search and page reads, 14 Dec 2026). (1) Top-10 pages with no clicks: all seven are PJ30's (Search Console read of 9 Dec); nothing outside it. (2) The five live printables answer 200 with no X-Robots-Tag and carry document titles, but none is in sitemap.xml; 'assisted living tour checklist printable' and 'senior living tour checklist pdf' are held by national PDFs (caring.com, aplaceformom, ahcancal, mn.gov, Sonida): a sitemap PR would chase national readers, so not built. (3) Local route for the who-to-call sheet: 'Evanston senior services', '... phone number', 'Evanston aging services' and 'who to call elderly parent Evanston' are led by cityofevanston.org pages titled 'Senior Services' and by epl.org 'Senior Services' directory results; the EPL directory answers 404 today (root and senior category), as PJ23 recorded 11 Dec, so those slots are stale. Our domain in none of the five. Our page's title ('Who to Call in Evanston When a Parent Needs Help') carries none of the searchers' words. Built: task ACQ-1072 (lane search, not before 16 Dec): at the first Search Console read after 13 Dec, if the page shows for 'senior services', 'aging' or 'who to call' queries, one review PR puts those words into its title and description (the live-page rule needs a query it already shows for, so no PR today; 19 PRs were opened on 14 Dec, past the fix allowance). Weighed and dropped: an EPL directory listing (gone), a checklist PDF landing page (national query, not families near Evanston)."
     }
    ],
    "lenses": [
@@ -69321,9 +69325,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
-    "empty_minutes": 0,
-    "last_utc": "2026-12-19T16:43Z",
+    "empty_streak": 2,
+    "empty_minutes": 1,
+    "last_utc": "2026-12-19T17:13Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
