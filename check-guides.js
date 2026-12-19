@@ -691,10 +691,20 @@ check("IL guide: the sources footnote says the listing-website figures did not c
    18 Dec 2026, not on its 25 Nov review date, so its footnote names that exception.
    Still exact: these 12 guides and no other. */
 /* Merged 2026-12-19 (ESCG worker ACQ-1391, re-cut row, #414): union of both sides. Still exact: these 18 guides and no other. */
+/* Re-pinned 2026-12-19 (ESCG worker ACQ-1375, PR "Who-to-call pages: the IDPH
+   complaint line for a parent in assisted living"): the Evanston, Skokie and
+   Morton Grove who-to-call pages now print IDPH's complaint hotline hours,
+   read on 19 December 2026, so their footnotes name that exception. Still
+   exact: these 14 guides and no other. */
+/* Merged 2026-12-19 (ESCG worker ACQ-1394, #423 cut again after the re-cut row #426):
+   union of both sides; adds evanston-who-to-call and morton-grove-who-to-call.
+   Still exact: these 20 guides and no other. */
 check("only the guides listed here carry a footnote exception",
-  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,assisted-living-money-runs-out-illinois,home-care-or-assisted-living-illinois,illinois-benefit-access-program,illinois-fide-snp-explained,illinois-home-delivered-meals,illinois-medicaid-long-term-care,illinois-medicare-savings-program,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,long-term-care-insurance-assisted-living-illinois,medicare-durable-medical-equipment-coverage,medicare-fast-appeal-hospital-rehab-discharge,parent-belongings-moving-assisted-living-evanston,selling-parents-house-illinois-medicaid,skokie-who-to-call");
-check("Skokie who-to-call: the sources footnote dates North Shore Senior Center's figures to 18 December 2026",
-  /Every figure on this page was read from the source listed above on 15 December 2026, except North Shore Senior Center&rsquo;s, read on 18 December 2026\./.test(flat(page["skokie-who-to-call"])));
+  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,assisted-living-money-runs-out-illinois,evanston-who-to-call,home-care-or-assisted-living-illinois,illinois-benefit-access-program,illinois-fide-snp-explained,illinois-home-delivered-meals,illinois-medicaid-long-term-care,illinois-medicare-savings-program,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,long-term-care-insurance-assisted-living-illinois,medicare-durable-medical-equipment-coverage,medicare-fast-appeal-hospital-rehab-discharge,morton-grove-who-to-call,parent-belongings-moving-assisted-living-evanston,selling-parents-house-illinois-medicaid,skokie-who-to-call");
+/* Re-pinned 2026-12-19 (ESCG worker ACQ-1394, decision on #423 asked in #426): the
+   Skokie footnote names both exceptions joined with "and"; both dates as read. */
+check("Skokie who-to-call: the sources footnote dates North Shore Senior Center's figures to 18 December 2026 and IDPH's complaint hotline hours to 19 December 2026",
+  /Every figure on this page was read from the source listed above on 15 December 2026, except North Shore Senior Center&rsquo;s, read on 18 December 2026, and the Illinois Department of Public Health&rsquo;s complaint hotline hours, read on 19 December 2026\./.test(flat(page["skokie-who-to-call"])));
 check("Benefit Access guide: the sources footnote dates the license plate fee figures to 18 December 2026",
   /Every figure on this page was read from the source listed above on 25 November 2026, except the license plate fee figures \(\$10 and \$24\), read on 18 December 2026\./.test(flat(page["illinois-benefit-access-program"])));
 check("home care guide: the sources footnote dates the wage rules to 16 December 2026",
