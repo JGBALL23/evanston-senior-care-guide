@@ -936,6 +936,29 @@ SRC = {
     # (owner's rule of 15 Dec 2026 on official sites).
     "mg_family_senior": ('Village of Morton Grove \u2014 Family and Senior Services',
                          'https://mortongroveil.org/family-and-senior-services/'),
+    # Rogers Park and West Ridge who-to-call (ESCG worker ACQ-1308, 19 Dec
+    # 2026): the City of Chicago's own pages for its own senior services,
+    # read that day by curl (owner's rule of 15 Dec 2026 on official sites).
+    "chi_dfss_senior": ('City of Chicago \u2014 DFSS Senior Services',
+                        'https://www.chicago.gov/city/en/depts/fss/provdrs/senior.html'),
+    "chi_dfss_ia": ('City of Chicago \u2014 Senior Services Information and Assessment Assistance',
+                    'https://www.chicago.gov/city/en/depts/fss/provdrs/senior/svcs/information_and_assessment.html'),
+    "chi_dfss_ccu": ('City of Chicago \u2014 Care Coordination Unit (CCU) Referrals',
+                     'https://www.chicago.gov/city/en/depts/fss/provdrs/senior/svcs/care-coordination-unit--ccu-s--referrals.html'),
+    "chi_dfss_centers": ('City of Chicago \u2014 DFSS Regional and Satellite Senior Centers',
+                         'https://www.chicago.gov/city/en/depts/fss/provdrs/senior/svcs/regional_senior_centers.html'),
+    "chi_dfss_satellite": ('City of Chicago \u2014 DFSS Satellite Senior Centers',
+                           'https://www.chicago.gov/city/en/depts/fss/provdrs/senior/svcs/satellite_seniorcenters.html'),
+    "chi_dfss_hdm": ('City of Chicago \u2014 Home Delivered Meals',
+                     'https://www.chicago.gov/city/en/depts/fss/provdrs/senior/svcs/home-delivered-meals.html'),
+    "chi_dfss_diners": ('City of Chicago \u2014 Golden Diners Program',
+                        'https://www.chicago.gov/city/en/depts/fss/provdrs/senior/svcs/congregate-dining-program--golden-diners-program-.html'),
+    "chi_dfss_ship": ('City of Chicago \u2014 Insurance Counseling for Seniors (SHIP)',
+                      'https://www.chicago.gov/city/en/depts/fss/provdrs/senior/svcs/senior_health_insuranceprogram.html'),
+    "chi_dfss_aps": ('City of Chicago \u2014 Report Adult Abuse, Neglect or Exploitation',
+                     'https://www.chicago.gov/city/en/depts/fss/provdrs/senior/svcs/adult-protective-services--.html'),
+    "chi_dfss_ombudsman": ('City of Chicago \u2014 Ombudsman Program',
+                           'https://www.chicago.gov/city/en/depts/fss/provdrs/senior/svcs/ombudsman-program.html'),
     "idoa_ombudsman_regions": ('Illinois Department on Aging — Regional Long-Term Care Ombudsman Program contact list',
                                'https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html'),
     # Who to call in Evanston, 2026-11-29.
@@ -25012,6 +25035,152 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "rogers-park-west-ridge-who-to-call",
+        "bridge": ("The City can send a case manager or a meal; deciding how much "
+                   "daily care your parent needs is still a family question."),
+        "reviewed": "2026-12-19",
+        "title": "Who to Call in Rogers Park and West Ridge When a Parent Needs Help",
+        "h1": "Who to call in Rogers Park and West Ridge (Chicago) when an older parent needs help",
+        "desc": ("Chicago offices for Rogers Park and West Ridge families with "
+                 "an older parent: the City's senior line, meals, senior "
+                 "centers and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For most first questions in Rogers Park or West "
+                   "Ridge, start with the City of Chicago&rsquo;s Senior Services "
+                   "Information and Assistance line, 312-744-4016.</strong> "
+                   "Chicago&rsquo;s Department of Family and Support Services "
+                   "(DFSS) runs the City&rsquo;s senior services, and the line is "
+                   "the number its pages give for questions about services, "
+                   "home-delivered meals and referrals to a Care Coordination Unit "
+                   "for an older adult who needs help at home. The Illinois "
+                   "Department on Aging&rsquo;s Senior HelpLine, 1-800-252-8966, "
+                   "is the statewide line. For suspected abuse, neglect or "
+                   "exploitation of an older person living in the community, the "
+                   "statewide, 24-hour Adult Protective Services Hotline is "
+                   "1-866-800-1409; for a parent in a nursing home, the "
+                   "state&rsquo;s line is the Illinois Department of Public "
+                   "Health&rsquo;s Nursing Home Complaint Hotline, "
+                   "1-800-252-4343."),
+        "sources": srcs("chi_dfss_senior", "chi_dfss_ia", "chi_dfss_ccu",
+                        "chi_dfss_centers", "chi_dfss_satellite", "chi_dfss_hdm",
+                        "chi_dfss_diners", "chi_dfss_ship", "chi_dfss_aps",
+                        "chi_dfss_ombudsman", "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>City of Chicago Senior Services Information and "
+                "Assistance</strong>, "
+                '<a href="tel:+13127444016">312-744-4016</a>. DFSS says '
+                "Information and Assessment &ldquo;serves as a one-stop resource "
+                "for eldercare services available through the Chicago Department "
+                "of Family and Support Services and other service "
+                "providers.&rdquo; It says &ldquo;Central Information and "
+                "Assessment is located at City Hall, with additional community "
+                "access available through DFSS Regional Senior Centers.&rdquo; "
+                "Requests can also be made online from that page.</p>",
+                "<p><strong>Help at home through a Care Coordination "
+                "Unit.</strong> DFSS says Care Coordination Units &ldquo;serve as "
+                "central access points for older adults who have intensive "
+                "long-term care needs.&rdquo; An older adult who needs in-home "
+                "services, home-delivered meals, personal care or other support "
+                "may contact the unit serving their community; the City&rsquo;s "
+                "referral page gives 312-744-4016 and "
+                "aging@cityofchicago.org.</p>",
+                "<p><strong>A well-being check.</strong> The City says "
+                "&ldquo;Requests for senior well-being checks can be submitted "
+                "through 311 or through the City of Chicago 311 website.&rdquo; "
+                "If someone is in danger right now, call 911.</p>",
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>The Department on Aging says: &ldquo;To report suspected "
+                "abuse, neglect, exploitation of and self-neglect of an older "
+                "person, call the statewide, 24-hour Adult Protective Services "
+                'Hotline&rdquo;: <a href="tel:+18668001409">1-866-800-1409</a>. '
+                "On the same page it says APS covers &ldquo;adults age 60 or older, "
+                "and adults age 18-59 with disabilities living in the "
+                "community&rdquo;. The City of Chicago&rsquo;s own page points "
+                "Chicago families to the same statewide hotline. For a parent "
+                "who lives in a nursing facility, the Department&rsquo;s Report "
+                "Abuse page says to call the Illinois Department of Public "
+                "Health&rsquo;s Nursing Home Complaint Hotline, "
+                '<a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and Family "
+                "Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report.</p>",
+                "<p><strong>A parent in a care facility in Chicago.</strong> The "
+                "Department on Aging&rsquo;s list of regional Long-Term Care "
+                "Ombudsman programs gives the Chicago Department of Family &amp; "
+                "Support Services for the City of Chicago, "
+                '<a href="tel:+13127467490">(312) 746-7490</a>. The City&rsquo;s '
+                "own Ombudsman page says to &ldquo;Call or email DFSS Senior "
+                "Services and request a referral to the City of Chicago "
+                "Long-Term Care Ombudsman Program&rdquo;, on 312-744-4016.</p>",
+            ]),
+            ("Meals, senior centers and Medicare questions", [
+                "<p><strong>Meals at home.</strong> The City&rsquo;s Home "
+                "Delivered Meal Program is for Chicago residents &ldquo;60 years "
+                "of age and older, who are frail and/ or homebound because of "
+                "illness, incapacitating disability, or are otherwise "
+                "isolated.&rdquo; The City says &ldquo;An in-home assessment is "
+                "conducted by a case manager to determine eligibility for this "
+                "program&rdquo;, and that a contribution is suggested but no "
+                "client is turned away for not paying. Ask on "
+                '<a href="tel:+13127444016">312-744-4016</a>.</p>',
+                "<p><strong>A meal with company.</strong> The Golden Diners "
+                "Program offers people 60 and older, and their spouses of any "
+                "age, a daily meal at about 50 community sites across Chicago. "
+                "The City&rsquo;s list of sites in its Northeast Region includes "
+                "Caroline Hedger Apartments, 6400 N. Sheridan Road "
+                "(773-743-7273), and the Edgewater Satellite Senior Center, 5917 "
+                "N. Broadway (312-742-5323); the page gives each site&rsquo;s "
+                "serving time.</p>",
+                "<p><strong>Senior centers.</strong> The City says its Regional "
+                "Senior Centers &ldquo;provide information, assessments, benefits "
+                "assistance, recreation, education, health and wellness programs "
+                "and connections to additional senior services.&rdquo; Its "
+                "Northeast (Levy) Regional Senior Center is at 2019 W. Lawrence "
+                'Ave., <a href="tel:+13127440784">312-744-0784</a>. Among its '
+                "satellite centers, the Edgewater Satellite Senior Center at 5917 "
+                "N. Broadway is open Monday to Friday, 8:30 a.m. to 4:30 p.m.; "
+                "the City asks people to call a center before visiting.</p>",
+                "<p><strong>Medicare questions.</strong> The City says its "
+                "Senior Health Insurance Program counselors &ldquo;provide free, "
+                "confidential and objective insurance counseling for Medicare "
+                "beneficiaries, their families and caregivers&rdquo;, and that "
+                "they &ldquo;do not sell insurance or recommend a specific "
+                "insurance company.&rdquo; The Northeast (Levy) Regional Senior "
+                "Center is one of its counseling locations; call before visiting "
+                "to confirm a counselor&rsquo;s schedule.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices next door, see "
+                '<a href="/guides/evanston-who-to-call/">who to call in '
+                'Evanston</a> and <a href="/guides/skokie-who-to-call/">who to '
+                "call in Skokie</a>. Numbers, addresses and hours are as printed "
+                "on each office&rsquo;s own page on 19 December 2026; offices can "
+                "change them, so the sources below link to each page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
 ]
 
 
@@ -25389,8 +25558,16 @@ RELATED = {
         "skokie-who-to-call",
         "evanston-who-to-call",
         "illinois-elder-abuse-reporting"],
+    # Rogers Park and West Ridge who-to-call (ESCG worker ACQ-1308, 19 Dec 2026).
+    "rogers-park-west-ridge-who-to-call": [
+        "evanston-who-to-call",
+        "illinois-home-delivered-meals",
+        "illinois-elder-abuse-reporting"],
+    # 19 Dec 2026 (ESCG worker ACQ-1308): the Rogers Park and West Ridge page,
+    # Evanston's neighbour to the south, replaces the unsafe-driving guide here
+    # (the build's RELATED check confirms that guide keeps its inbound links).
     "evanston-who-to-call": [
-        "illinois-parent-unsafe-driving-family-report",
+        "rogers-park-west-ridge-who-to-call",
         "skokie-who-to-call",
         "illinois-who-to-call"],
     "nursing-homes-evanston": [
@@ -25546,10 +25723,12 @@ RELATED = {
         "illinois-medicare-savings-program",
         "parent-dental-dentures-medicare-medicaid-illinois",
         "illinois-benefit-access-program"],
+    # 19 Dec 2026 (ESCG worker ACQ-1308): Chicago's own home-delivered meals
+    # line, on the Rogers Park page, replaces the home care ombudsman card here.
     "illinois-home-delivered-meals": [
         "illinois-benefit-access-program",
         "parent-living-alone-lonely-illinois",
-        "illinois-home-care-ombudsman-program"],
+        "rogers-park-west-ridge-who-to-call"],
     "illinois-elder-abuse-reporting": [
         "illinois-parent-refuses-to-move-guardianship",
         "illinois-home-care-ombudsman-program",
@@ -26515,6 +26694,11 @@ CARDS = {
         "Who to call in Skokie when a parent needs help",
         "Village human services, Niles Township, the state Senior HelpLine "
         "and abuse reporting, with each office's own number."),
+    "rogers-park-west-ridge-who-to-call": (
+        "Getting oriented",
+        "Who to call in Rogers Park and West Ridge when a parent needs help",
+        "Chicago's senior services line, care coordination, meals, senior "
+        "centers, Medicare counseling and abuse reporting, with numbers."),
     "morton-grove-who-to-call": (
         "Getting oriented",
         "Who to call in Morton Grove when a parent needs help",
@@ -27335,7 +27519,7 @@ SOURCING_BODY = [
         "U.S. Department of Housing and Urban Development and the Consumer "
         "Financial Protection Bureau for federal housing-loan rules, the "
         "Illinois statutes, the City of Evanston, the Village of Skokie, the Village of "
-        "Morton Grove, Niles Township and the Housing Authority of "
+        "Morton Grove, the City of Chicago, Niles Township and the Housing Authority of "
         "Cook County, North Shore Senior Center for its own programs and "
         "contacts, plus the CareScout Cost of Care Survey for typical "
         "prices. A check in the site&rsquo;s build refuses any other website "

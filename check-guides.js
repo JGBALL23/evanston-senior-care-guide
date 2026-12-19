@@ -110,6 +110,11 @@ const PRIMARY_HOSTS = [
   // official site for its own services, contacts and eligibility. Named under
   // Tests changed in the review pull request.
   "mortongroveil.org",    // Village of Morton Grove programs
+  // chicago.gov added 2026-12-19 by the ESCG worker (ACQ-1308) under the
+  // same owner's rule of 15 Dec 2026: the City of Chicago's own official
+  // site for its own senior services, contacts and eligibility. Named under
+  // Tests changed in the review pull request.
+  "chicago.gov",          // City of Chicago programs
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
@@ -2282,6 +2287,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "skokie.org": "Village of Skokie",
     "nilestownshipgov.com": "Niles Township",
     "mortongroveil.org": "Village of Morton Grove",
+    "chicago.gov": "City of Chicago",
     "irs.gov": "Internal Revenue Service",
     "consumerfinance.gov": "Consumer Financial Protection Bureau",
     "hud.gov": "U.S. Department of Housing and Urban Development",
