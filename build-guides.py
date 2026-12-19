@@ -2107,10 +2107,13 @@ GUIDES = [
                 "paying coinsurance, from providers who take part. CMS says the model is "
                 "only for people with Parts A and B who are &ldquo;not enrolled in "
                 "Medicare Advantage, including Special Needs Plans, or PACE "
-                "programs&rdquo;. For a parent in assisted living, CMS says the community "
+                "programs&rdquo;, and its list of who is eligible also includes "
+                "&ldquo;Has not elected the Medicare hospice benefit&rdquo;. For a "
+                "parent in assisted living, CMS says the community "
                 "must be one &ldquo;that has agreed to partner with a GUIDE "
                 "Participant&rdquo;, that such residents &ldquo;are not eligible for GUIDE "
-                "Respite Services&rdquo;, and that &ldquo;As of July 2026, patients "
+                "Respite Services, however, caregivers are still eligible for GUIDE "
+                "Caregiver Education and Support&rdquo;, and that &ldquo;As of July 2026, patients "
                 "living in a memory care unit are not eligible for GUIDE.&rdquo; See "
                 '<a href="/guides/medicare-guide-model-dementia-care/">Does Medicare '
                 "help with dementia care and respite for a parent at home?</a></p>",
