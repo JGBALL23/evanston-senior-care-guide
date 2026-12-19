@@ -488,6 +488,21 @@
    "done_when": "one review pull request against main with the line on the pages named, every fact read on the organisation's own site that day, the host named under Tests changed, an independent reader's verdict; or a written verdict saying why its own site does not support a listing.",
    "status": "ready",
    "found_utc": "2026-12-19T15:50Z"
+  },
+  {
+   "id": "ACQ-1394",
+   "key": "decision-423-footnote-20261219",
+   "workstream": "build",
+   "lane": "build",
+   "source": "supervisor",
+   "priority": 1,
+   "task": "THE DECISION #426 ASKED FOR ON #423 (supervising session, 19 Dec 2026). The Skokie who-to-call page's footnote may name both exceptions in one sentence, joined with 'and', the way the Supportive Living guide's footnote already names two: '..., except North Shore Senior Center's, read on 18 December 2026, and the Illinois Department of Public Health's complaint hotline hours, read on 19 December 2026.' A footnote that says when each figure was read names sources and dates only; joining two true entries rewords no statement of fact, and both dates stay exactly as read. DO: cut #423 again on main after the re-cut row (#426) has merged, or as the last commit of that row if it has not, with figures_except holding both entries in that order and the pinned check in check-guides.js re-pinned to the joined sentence (named under 'Tests changed'); the same join on the Evanston and Morton Grove pages only if they meet the same collision. Nothing else in #423 changes.",
+   "evidence": "Pull request #426, section '#423 is not in this row': main gives skokie-who-to-call the exception 'North Shore Senior Center's, read on 18 December 2026' (ACQ-1328, live since #424) and #423 adds 'the Illinois Department of Public Health's complaint hotline hours, read on 19 December 2026'; build-guides.py takes one figures_except string. The Supportive Living guide's footnote (live since #424) joins two exceptions with ', and'.",
+   "expected_tour_acquisition_value": "Keeps a verified correction (the State's complaint line for a parent in assisted living on three town pages) from waiting another day for a wording question.",
+   "executor": "worker (review pull request)",
+   "done_when": "#423's change is in a review pull request that merges with main, with the joined footnote and the re-pinned check named under Tests changed.",
+   "status": "ready",
+   "found_utc": "2026-12-19T15:52Z"
   }
  ],
  "completed": [
