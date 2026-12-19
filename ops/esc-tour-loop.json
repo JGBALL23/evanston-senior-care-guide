@@ -491,6 +491,25 @@
    "done_when": "one review pull request from claude/recut-row-20261219 against main that GitHub reports mergeable, build and every suite pass, an independent reader confirmed text identity with the old heads, and the old numbers are in controller/package/superseded",
    "status": "ready",
    "found_utc": "2026-12-19T15:29Z"
+  },
+  {
+   "id": "ACQ-1392",
+   "task": "Preadmission screening guide (live, position 10.1 for 'what is a uai screening', 15 impressions, no click; the page never says 'UAI'): find out from official sources whether Illinois uses an assessment called UAI (or a 'Uniform Assessment' tool) in nursing home preadmission screening. If an official Illinois source (HFS, IDoA, Illinois Register) names it, prepare a small review pull request against main adding one sourced sentence (and, only if the source supports it, the term in the description); if the term belongs to another state's process (for example Virginia's Uniform Assessment Instrument), finish with verdict DROP and the source that shows it.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:preadmission-uai-term",
+   "evidence": "ops/research/gsc-2026-12-19-chrome.md (Search Console read of 19 Dec 2026, period 20 Nov-17 Dec): query 'what is a uai screening' 0 clicks, 15 impressions, position 10.1; page /guides/illinois-nursing-home-preadmission-screening/ 2 clicks, 254 impressions, position 10.8; the built page on main has no 'UAI' or 'Uniform Assessment' (grep, 19 Dec 2026).",
+   "expected_tour_acquisition_value": "a page already at the top of page two for a question families ask at the nursing-home/assisted-living decision gets the term searchers use, or a verdict that the query is another state's and needs nothing",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "verdict ACT with a review pull request (one sourced sentence, checked by an independent reader) or DROP with the official source that places the term elsewhere",
+   "score": 4.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-19T15:38Z"
   }
  ],
  "completed": [
@@ -37563,7 +37582,11 @@
    "current": {
     "what": "ACQ-1391",
     "since_utc": "2026-12-19T15:29Z"
-   }
+   },
+   "time_s": {
+    "planning": 766
+   },
+   "mark_utc": "2026-12-19T15:38:46Z"
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
@@ -46960,9 +46983,9 @@
     ],
     "owner_open": 15,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-19T13:01Z",
-    "last_plan_result": "19 Dec 13:0xZ: newest Search Console read still 16 Dec (period to 13 Dec), already planned from at 01:27Z; 6 search tasks live and 15 unshipped PRs; next reads 23 and 30 Dec. Nothing passed the gate: no new evidence.",
-    "last_plan_run": "cse_014eaiSacivyS9nmbwNw6PmR"
+    "last_planned_utc": "2026-12-19T15:38Z",
+    "last_plan_result": "19 Dec 15:4xZ: new Search Console read (ops/research/gsc-2026-12-19-chrome.md, 20 Nov-17 Dec, 30 clicks/5,720 impressions). Near-page-one queries checked against live pages: 'what is a uai screening' 10.1 -> preadmission guide lacks the term (task added); 'form cms-10106' already in that page's tit…",
+    "last_plan_run": "cse_014eaiSbnR7fhhLYKo3GSjsy"
    },
    {
     "id": "technical",
@@ -47428,6 +47451,7 @@
    }
   ],
   "log": [
+   "2026-12-19T15:38Z search +1: 19 Dec 15:4xZ: new Search Console read (ops/research/gsc-2026-12-19-chrome.md, 20 Nov-17 Dec, 30 clicks/5,720 impressions). Near-page-one queries checked again…",
    "2026-12-19T14:58Z technical +0: 19 Dec 15:1xZ crawl of the live site: sitemap 123 URLs all 200, no redirects; 190 internal links all 200; robots.txt consistent with sitemap. 519 outbound link…",
    "2026-12-19T14:33Z distribution +0: 19 Dec 14:4xZ: no scoreboard row newer than the 08:43Z monitor; FB-LINK-POSTS still exhausted-market in the ledger with its reopen condition (new town page in …",
    "2026-12-19T14:33Z partnerships +0: 19 Dec 14:4xZ: ranked first by outcomes 28d (42 org replies). New evidence since the 13:28Z pass: inbox read (counts only) shows 4 threads today, none from an …",
@@ -47466,8 +47490,7 @@
    "2026-12-18T14:59Z publish +0: 18 Dec 15:2xZ: every ops/reviews packet with a publish-ready verdict was checked against main's built guides and the open publish batch (#20261217-1) and open …",
    "2026-12-18T14:38Z search +0: 18 Dec 14:4xZ: this run's payload carries the same Search Console read as 16 Dec (read 2026-12-16T19:11Z, period 16 Nov-13 Dec); the 03:12Z and 13:01Z passes c…",
    "2026-12-18T14:38Z distribution +0: 18 Dec 14:4xZ: checked for evidence newer than the 13:01Z pass: Gmail inbox newer_than:1d shows no new organisation reply (the Evanston law office's answer of …",
-   "2026-12-18T13:17Z partnerships +0: 18 Dec 13:20Z: new evidence since 03:15 = the Evanston law office's answer (18 Dec 01:00Z; reply draft prepared under step 8a) and PJ23's re-read (2-1-1 live, …",
-   "2026-12-18T13:01Z search +0: 18 Dec 13:06Z: routine-fire payload carries the same Search Console read as 16 Dec (period 16 Nov-13 Dec, read 2026-12-16T19:11Z; queries again cut after 'n', …"
+   "2026-12-18T13:17Z partnerships +0: 18 Dec 13:20Z: new evidence since 03:15 = the Evanston law office's answer (18 Dec 01:00Z; reply draft prepared under step 8a) and PJ23's re-read (2-1-1 live, …"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
