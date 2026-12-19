@@ -36632,10 +36632,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-19T15:41Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Make payload with the 16 Dec Search Console read)",
-  "picked": "ACQ-1391 done, ACQ-1392 done",
-  "why": "Worked: re-cut row PR #426 (14 stuck PRs from #424, reader-verified); search planned from the 19 Dec Search Console read (UAI: DROP); stopped: no-worthwhile-work; resume: #426 merges or new evidence"
+  "utc": "2026-12-19T16:20Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
+  "picked": "ACQ-1394 done (PR #427); ACQ-1395 done (verified); ACQ-1393 done (PR #428); ACQ-1396 done (publish-ready)",
+  "why": "Worked: PR #427 (#423 on the re-cut row, Skokie footnote joined) and PR #428 (Elderwerks listing on six town pages), both verified by readers; stopped: context-full; resume: next session continues planning and stock"
  },
  "last_verified_action": "ACQ-1393 done 2026-12-19T16:19Z: PR #428 against main from claude/elderwerks-listing-20261219 (844f78a, stacked on #427 and #426, so it merges in any order). It adds a 'Help choosing senior ho…",
  "last_stop": {
@@ -37695,29 +37695,127 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSax3Gp3Wa9aTQuo76Z",
-   "utc": "2026-12-19T16:20Z",
-   "since_utc": "2026-12-19T16:12Z",
-   "stock_ready_start": 106,
-   "deliverables": [
-    "verification:ops/reviews/live/who-to-call-assisted-living-line.md",
-    "pr:PR #427",
-    "verification:ops/reviews/live/elderwerks-listing.md",
-    "pr:PR #428",
-    "lab:channels built pr:428"
-   ],
-   "time_s": {
-    "tasks": 416,
-    "planning": 40,
-    "lab": 14
-   },
-   "mark_utc": "2026-12-19T16:19:50Z",
-   "productive_min": 1
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSax3Gp3Wa9aTQuo76Z",
+    "start_utc": "2026-12-19T16:12Z",
+    "end_utc": "2026-12-19T16:20Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
+    "time_by_kind": {
+     "tasks": 7,
+     "planning": 1,
+     "lab": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 51,
+     "chars": 183061,
+     "status_calls": 6,
+     "status_chars": 109948,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 1
+    },
+    "refused_by": {
+     "close: CONTEXT FULL AFTER 8 MINUTES Say in": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 29702
+    },
+    "outcome": "Worked: PR #427 (#423 on the re-cut row, Skokie footnote joined) and PR #428 (Elderwerks listing on six town pages), both verified by readers; stopped: context-full; resume: next session continues planning and stock",
+    "done": 4,
+    "changed": 8,
+    "tasks": "ACQ-1394 done (PR #427); ACQ-1395 done (verified); ACQ-1393 done (PR #428); ACQ-1396 done (publish-ready)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-19T18:55Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 2.1,
+    "budget_used_hours_7d": 20.0,
+    "productive_min": 1,
+    "deliverables": [
+     "verification:ops/reviews/live/who-to-call-assisted-living-line.md",
+     "pr:PR #427",
+     "verification:ops/reviews/live/elderwerks-listing.md",
+     "pr:PR #428",
+     "lab:channels built pr:428"
+    ],
+    "stop_reason": "context-full",
+    "class": "continuing",
+    "stop": null,
+    "considered": "filled by: the 34,000-character Control procedure plus four annexes (keep, build, review, outreach, about 33,000 characters together); the first status dump (47 KB) read by accident; two full reader briefs of about 6,000 characters each; the merge-conflict printout of check-guides.js and build-guides.py; raw text from eight Elderwerks pages; a 3,000-character private-table row written. Work: ready tasks ACQ-1393 and ACQ-1394 worked, plus their reader tasks (two agents). Event waits: ACQ-1390 still waits (#426 open); ACQ-848 and ACQ-1009 wait on the supervisor or owner. Plan: search +0 (the 16 Dec Search Console read was already gated by ACQ-1258) and partnerships +0 (its one new answer is A…",
+    "resume_when": "Now: a fresh session continues with plan.due lanes, stock for 23 Dec and the 18:55Z search-console sweep",
+    "sweep_due_left": [],
+    "sessions_24h": 25,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "channels",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "conversion"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "pr:428"
+     ]
+    },
+    "next_work": [
+     "unshipped work: 1 verified pull requests cannot merge until they are cut again from main (#423)",
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens conversion",
+     "planning: build, publish, demand, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbnR7fhhLYKo3GSjsy",
     "start_utc": "2026-12-19T15:26Z",
@@ -46579,117 +46677,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSf3LsyhVBNxpsLs8Sy",
-    "start_utc": "2026-12-16T14:24Z",
-    "end_utc": "2026-12-16T14:56Z",
-    "launch": "completion of cse_014eaiSfGDmSH9g4WMMfmaAd",
-    "time_by_kind": {
-     "tasks": 32,
-     "discovery": 1,
-     "close": 0
-    },
-    "helper": {
-     "calls": 58,
-     "chars": 76653,
-     "status_calls": 2,
-     "status_chars": 34695,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "fallback",
-      "keep",
-      "review"
-     ],
-     "annex_chars": 32734
-    },
-    "outcome": "Worked: two new guides as review PRs #359 (parent drinking) and #360 (parent depressed), both reader-reviewed with corrections verified; stopped: context-full; resume: next session takes ACQ-1170 and ACQ-1173",
-    "done": 7,
-    "changed": 9,
-    "tasks": "ACQ-1164 done, ACQ-1165 done, ACQ-1166 done, ACQ-1167 done, ACQ-1168 done, ACQ-1169 done, ACQ-1171 done, ACQ-1172 done; added ACQ-1170 ready, ACQ-1173 ready",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-16T15:00Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 2.7,
-    "budget_used_hours_7d": 27.4,
-    "productive_min": 21,
-    "deliverables": [
-     "review_packet:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
-     "verification:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
-     "verification:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
-     "verification:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
-     "guide:PR #359",
-     "review_packet:ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md",
-     "verification:ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md",
-     "guide:PR #360"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: four independent reader rounds on the drinking guide (two reopenings on 210 ILCS 9/75(f) and (g)) plus two on the depression guide, each with long statute and source reads. Fallback avenue needs explored (+2); channels and search not explored this session because context was full. Event waits ACQ-1009, ACQ-1019, ACQ-1118 (PR #341 open), ACQ-1156 (package PR #357 open) unchanged. No sweep, plan, package or monitor due.",
-    "resume_when": "now: ACQ-1170 (refuses-to-bathe guide) and ACQ-1173 (additions to PR #360) are ready",
-    "sweep_due_left": [
-     "asset-gaps",
-     "demand-questions",
-     "live-accuracy",
-     "search-console"
-    ],
-    "sessions_24h": 18,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 1,
-     "avenue_classes": [
-      "needs"
-     ],
-     "tasks_added": 2,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 210,
-     "ready_end": 210,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "ready tasks: ACQ-1170, ACQ-1173",
-     "planning: build, publish",
-     "sweep angles: asset-gaps, demand-questions, live-accuracy, search-console",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-19T15:41Z",
+   "written_utc": "2026-12-19T16:20Z",
    "eligible_now": 5,
    "next_due": [
     {
@@ -73702,5 +73693,5 @@
   },
   "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
  },
- "next_discovery": "#426 (re-cut row of 14) and #423 (Skokie footnote decision) wait on Joseph; ACQ-1390 starts when #426 merges. Next due: sweep search-console 18:55Z, lens operations 20:28Z; operator stock for 23 Dec (short 44) after Monday replies."
+ "next_discovery": "Next: #426, then #427 and #428 (stacked; merging #428 carries all three) wait for the daily package. #423 is superseded by #427. Once #426 is live, its town pages reopen verify-our-line emails for Wilmette, Glenview, Lincolnwood and Rogers Park. Stock is 44 short for Wed 23 Dec. Lanes build, publish, demand, technical, conversion and distribution are still to plan. Search Console sweep due 18:55Z."
 }
