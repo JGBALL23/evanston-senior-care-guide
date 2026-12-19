@@ -37682,21 +37682,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSax3Gp3Wa9aTQuo76Z",
-   "utc": "2026-12-19T16:17Z",
+   "utc": "2026-12-19T16:18Z",
    "since_utc": "2026-12-19T16:12Z",
    "stock_ready_start": 106,
    "current": {
-    "what": "ACQ-1396",
-    "since_utc": "2026-12-19T16:16Z"
+    "what": "plan:partnerships",
+    "since_utc": "2026-12-19T16:18Z"
    },
    "deliverables": [
     "verification:ops/reviews/live/who-to-call-assisted-living-line.md",
     "pr:PR #427"
    ],
    "time_s": {
-    "tasks": 320
+    "tasks": 320,
+    "planning": 40
    },
-   "mark_utc": "2026-12-19T16:17:20Z"
+   "mark_utc": "2026-12-19T16:18:00Z"
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
@@ -47013,7 +47014,7 @@
      422,
      427
     ],
-    "owner_open": 28,
+    "owner_open": 29,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-19T13:28Z",
     "last_plan_result": "19 Dec 13:3xZ: DEMAND.md Open holds 3 topics (refusing help, lease, winter alone), all the daily routine's; town pages built this morning (#420-#423), Northbrook waits (ACQ-1324); Search Console read unchanged since 16 Dec. 0 candidates that are not duplicates.",
@@ -47085,9 +47086,9 @@
     ],
     "owner_open": 15,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-19T15:38Z",
-    "last_plan_result": "19 Dec 15:4xZ: new Search Console read (ops/research/gsc-2026-12-19-chrome.md, 20 Nov-17 Dec, 30 clicks/5,720 impressions). Near-page-one queries checked against live pages: 'what is a uai screening' 10.1 -> preadmission guide lacks the term (task added); 'form cms-10106' already in that page's tit…",
-    "last_plan_run": "cse_014eaiSbnR7fhhLYKo3GSjsy"
+    "last_planned_utc": "2026-12-19T16:18Z",
+    "last_plan_result": "Looked at the routine-fire payload's Search Console read (read 16 Dec 19:11Z, 16 Nov-13 Dec): it is the same read ACQ-1258 already put through the gate on 17 Dec (Medicare/assisted-living cluster on does-medicare-pay-for-senior-care at about position 30-60, VA caregiver page 593 impressions at 51).…",
+    "last_plan_run": "cse_014eaiSax3Gp3Wa9aTQuo76Z"
    },
    {
     "id": "technical",
@@ -47163,9 +47164,9 @@
     ],
     "owner_open": 2,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-19T14:33Z",
-    "last_plan_result": "19 Dec 14:4xZ: ranked first by outcomes 28d (42 org replies). New evidence since the 13:28Z pass: inbox read (counts only) shows 4 threads today, none from an organisation (2 form-tool notices, 2 automated); map unchanged; no new reply to act on.",
-    "last_plan_run": "cse_014eaiSeSEkD5wJ7H6rYioQw"
+    "last_planned_utc": "2026-12-19T16:18Z",
+    "last_plan_result": "Read state.json organisation answers P-em-* through 19 Dec. The one new answer (an organisation asking to be listed, 19 Dec) is already task ACQ-1393, worked this session (branch claude/elderwerks-listing-20261219). The other answers from 10-18 Dec are completed in the operator's file, and none car…",
+    "last_plan_run": "cse_014eaiSax3Gp3Wa9aTQuo76Z"
    }
   ],
   "outcomes": [
@@ -47554,6 +47555,8 @@
    }
   ],
   "log": [
+   "2026-12-19T16:18Z partnerships +0: Read state.json organisation answers P-em-* through 19 Dec. The one new answer (an organisation asking to be listed, 19 Dec) is already task ACQ-1393, worked t…",
+   "2026-12-19T16:18Z search +0: Looked at the routine-fire payload's Search Console read (read 16 Dec 19:11Z, 16 Nov-13 Dec): it is the same read ACQ-1258 already put through the gate on 17 D…",
    "2026-12-19T15:38Z search +1: 19 Dec 15:4xZ: new Search Console read (ops/research/gsc-2026-12-19-chrome.md, 20 Nov-17 Dec, 30 clicks/5,720 impressions). Near-page-one queries checked again…",
    "2026-12-19T14:58Z technical +0: 19 Dec 15:1xZ crawl of the live site: sitemap 123 URLs all 200, no redirects; 190 internal links all 200; robots.txt consistent with sitemap. 519 outbound link…",
    "2026-12-19T14:33Z distribution +0: 19 Dec 14:4xZ: no scoreboard row newer than the 08:43Z monitor; FB-LINK-POSTS still exhausted-market in the ledger with its reopen condition (new town page in …",
@@ -47591,9 +47594,7 @@
    "2026-12-18T15:31Z demand +0: 18 Dec: DEMAND.md ## Open on drafts holds three topics (refusing help at home, 17 Dec; lease before a care move, 18 Dec; winter alone at home, 18 Dec): the lan…",
    "2026-12-18T15:04Z technical +0: 18 Dec 16:1xZ crawl of the live sitemap: 119 pages all 200; every internal link 200; external links: 105 unreachable from this sandbox only (ilga.gov hosts and…",
    "2026-12-18T14:59Z publish +0: 18 Dec 15:2xZ: every ops/reviews packet with a publish-ready verdict was checked against main's built guides and the open publish batch (#20261217-1) and open …",
-   "2026-12-18T14:38Z search +0: 18 Dec 14:4xZ: this run's payload carries the same Search Console read as 16 Dec (read 2026-12-16T19:11Z, period 16 Nov-13 Dec); the 03:12Z and 13:01Z passes c…",
-   "2026-12-18T14:38Z distribution +0: 18 Dec 14:4xZ: checked for evidence newer than the 13:01Z pass: Gmail inbox newer_than:1d shows no new organisation reply (the Evanston law office's answer of …",
-   "2026-12-18T13:17Z partnerships +0: 18 Dec 13:20Z: new evidence since 03:15 = the Evanston law office's answer (18 Dec 01:00Z; reply draft prepared under step 8a) and PJ23's re-read (2-1-1 live, …"
+   "2026-12-18T14:38Z search +0: 18 Dec 14:4xZ: this run's payload carries the same Search Console read as 16 Dec (read 2026-12-16T19:11Z, period 16 Nov-13 Dec); the 03:12Z and 13:01Z passes c…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
