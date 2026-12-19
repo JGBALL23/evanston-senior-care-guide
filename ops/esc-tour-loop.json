@@ -35818,6 +35818,52 @@
     "ref": "#419"
    },
    "done_utc": "2026-12-19T00:56Z"
+  },
+  {
+   "id": "ACQ-1363",
+   "task": "EXPERIMENT OTHER-LANGUAGES step 2: name the top languages of older residents near Evanston/Skokie from ACS PUMS (LANP by AGEP, ENG) for the two 2020 PUMAs covering Evanston, Skokie, Niles, Morton Grove; rank by limited-English 65+; verdict per language. Build nothing.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:other-languages-pums",
+   "evidence": "ops/strategy/LEDGER.json OTHER-LANGUAGES reopen_when (18 Dec 2026): 'next inexpensive step: ... ACS PUMS for the Skokie area'; ops/research/other-languages-evidence-2026-12-18.md",
+   "expected_tour_acquisition_value": "decides whether a translated who-to-call page could reach several hundred limited-English older households near Evanston that no local page serves",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "research report under ops/research with figures, method and sources per language and a verdict; ledger OTHER-LANGUAGES updated",
+   "experiment": {
+    "hypothesis": "One or two languages account for most limited-English older residents near Evanston",
+    "test": "ACS 2019-2023 PUMS, 65+, LANP x ENG, PUMAs 17-03107 and 17-03108",
+    "metric": "limited-English 65+ residents per language",
+    "read_when": "2026-12-19",
+    "stop_rule": "no language above ~300 limited-English older residents: DROP the page idea"
+   },
+   "score": 4.5,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-19T02:32Z",
+   "result": "ACS 2019-2023 PUMS (Illinois person file, www2.census.gov, read 19 Dec), persons 65+, survey years 2022-23, PUMAs 17-03107 (Evanston & Niles East) and 17-03108 (Maine & Niles West): about 67,500 aged 65+, 37% speak another language at home. Limited-English 65+ by language (one-year estimates, small samples): Polish ~710 (concentrated in Niles/Morton Grove/Park Ridge), Urdu ~585, Spanish ~540, Tagalog/Filipino ~430 (largest group of speakers, 4,540, but 91% speak English well), Korean ~405, Assyrian ~370, Greek ~350. No language dominates. Verdict: BUILD-CANDIDATE Polish, then Spanish; WATCH Urdu, Korean, Assyrian. Stop rule (no language above ~300) not met. Census Data API now requires a key: not requested.",
+   "verdicts": [
+    "Polish: BUILD-CANDIDATE",
+    "Spanish: BUILD-CANDIDATE (second)",
+    "Urdu, Korean, Assyrian: WATCH",
+    "Tagalog/Filipino: DROP for translation (speak English well)"
+   ],
+   "sources": [
+    "https://www2.census.gov/programs-surveys/acs/data/pums/2023/5-Year/csv_pil.zip",
+    "https://www2.census.gov/programs-surveys/acs/tech_docs/pums/data_dict/PUMS_Data_Dictionary_2019-2023.txt",
+    "https://www2.census.gov/geo/docs/maps-data/data/rel2020/2020_Census_Tract_to_2020_PUMA.txt",
+    "https://api.censusreporter.org/1.0/geo/latest/79500US1703107"
+   ],
+   "lesson": "The Census Data API needs a key since 2026; the PUMS CSV on www2.census.gov is open and answers language-by-age questions for PUMAs.",
+   "deliverable": {
+    "type": "research_report",
+    "ref": "ops/research/other-languages-pums-2026-12-19.md"
+   },
+   "done_utc": "2026-12-19T02:32Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -35828,7 +35874,7 @@
   "picked": "none worked; no ready tasks",
   "why": "Worked: corrected ledger FAMILIES-FAR-AWAY (page already live), planned build +0, lab seekers looked; stopped: no-worthwhile-work; resume: sweeps due 02:38Z, Search Console read 23 Dec"
  },
- "last_verified_action": "ACQ-1360 done 2026-12-19T00:56Z: Review PR #419 against main for the live guide illinois-advance-directive-power-of-attorney. (a) New section on what the free state form does and does not do, …",
+ "last_verified_action": "ACQ-1363 done 2026-12-19T02:32Z: ACS 2019-2023 PUMS (Illinois person file, www2.census.gov, read 19 Dec), persons 65+, survey years 2022-23, PUMAs 17-03107 (Evanston & Niles East) and 17-03108…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36886,15 +36932,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdsP58kRHKS8BQwg5E",
-   "utc": "2026-12-19T02:29Z",
+   "utc": "2026-12-19T02:32Z",
    "since_utc": "2026-12-19T02:26Z",
    "stock_ready_start": 106,
    "productive_min": 2,
    "time_s": {
     "planning": 172,
-    "lab: nothing found": 63
+    "lab: nothing found": 63,
+    "tasks": 138
    },
-   "mark_utc": "2026-12-19T02:29:55Z"
+   "mark_utc": "2026-12-19T02:32:13Z",
+   "deliverables": [
+    "research_report:ops/research/other-languages-pums-2026-12-19.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-18T20:31Z"
