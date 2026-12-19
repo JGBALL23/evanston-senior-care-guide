@@ -36475,10 +36475,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-19T14:01Z",
+  "utc": "2026-12-19T14:35Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
-  "picked": "ACQ-1389 done",
-  "why": "Worked: package #424 cut (15 verified PRs, 23 suites pass), P-SKOKIE into the free Sat slot, 2 lanes planned +0, assumptions lab empty (Bing/DDG unreadable here); stopped: no-worthwhile-work; resume: sweeps 14:28Z"
+  "picked": "ACQ-1390 waiting_on_owner",
+  "why": "Worked: ACQ-1390 findings filed (build PR waits for #424); sweeps asset-gaps and live-accuracy +0; plan partnerships/distribution +0; stopped: no-worthwhile-work; resume: #424 merge or a new Search Console read"
  },
  "last_verified_action": "ACQ-1389 done 2026-12-19T14:00Z: Package #424 cut at 14:01Z on claude/package-20261219 (head 05cfdd28, from main 25d2e8b2): 15 verified review PRs merged clean (#393, #396, #399, #401-#403, #4…",
  "last_stop": {
@@ -37538,25 +37538,150 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeSEkD5wJ7H6rYioQw",
-   "utc": "2026-12-19T14:34Z",
-   "since_utc": "2026-12-19T14:26Z",
-   "stock_ready_start": 106,
-   "time_s": {
-    "tasks": 154,
-    "planning": 341
-   },
-   "mark_utc": "2026-12-19T14:34:15Z",
-   "productive_min": 0,
-   "current": {
-    "what": "plan:distribution",
-    "since_utc": "2026-12-19T14:33Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeSEkD5wJ7H6rYioQw",
+    "start_utc": "2026-12-19T14:26Z",
+    "end_utc": "2026-12-19T14:35Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
+    "time_by_kind": {
+     "tasks": 3,
+     "planning": 6,
+     "lab: nothing found": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 37,
+     "chars": 117872,
+     "status_calls": 3,
+     "status_chars": 47014,
+     "status_file_calls": 2,
+     "status_file_chars": 22373,
+     "refused": 4
+    },
+    "refused_by": {
+     "start (annex not read)": 1,
+     "close: OPERATOR STOCK is short by 44 the": 2,
+     "close: LOOK BEFORE YOU SAY THERE IS NOTHING": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep"
+     ],
+     "annex_chars": 18590
+    },
+    "outcome": "Worked: ACQ-1390 findings filed (build PR waits for #424); sweeps asset-gaps and live-accuracy +0; plan partnerships/distribution +0; stopped: no-worthwhile-work; resume: #424 merge or a new Search Console read",
+    "done": 0,
+    "changed": 4,
+    "tasks": "ACQ-1390 waiting_on_owner",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-19T18:55Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 1.6,
+    "budget_used_hours_7d": 21.7,
+    "productive_min": 1,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "class": "searched-nothing",
+    "stop": {
+     "reconsidered": "RECONSIDERED (19 Dec 14:2x-14:5xZ): the business constraint is not a shortage of finished work but of shipping and reach. 28 build pages and 15 stuck PRs wait for package #424 and the owner's lines; the town pages that would reopen Facebook posts and verify-line emails (#417, #420-#422) are not live; the revenue line (MODEL) is at the owner's questions, and the supervising session already read the two Illinois provisions this morning (private table row of 19 Dec), so the ledger's worker step for MODEL is used. Search Console read is unchanged (16 Dec), inbox has no new organisation reply today, and main has not moved since 02:28Z. LAB LOOK (my own): lens model in the private strategy table:…",
+     "open": {
+      "operator stock": {
+       "basis": "low-value",
+       "why": "106 items already cover 21 and 22 Dec in full; the 44 short fall on 23 Dec, the day before Christmas Eve. The ledger puts first-offer emails at about one visit per 50 to 100 sends (EMAIL-OFFER failed-hypothesis) and ver…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "my lab look this session took lens model (private strategy table): every revenue row ends in the owner's questions and the worker step its ledger entry named was done by the supervising session this morning. The offered…"
+      },
+      "planning": {
+       "basis": "low-value",
+       "why": "partnerships and distribution planned this session (+0, no new reply or scoreboard row); build, search, technical, conversion and publish were planned 1 to 14 hours ago on the same evidence (Search Console read of 16 De…"
+      },
+      "sweep angles": {
+       "basis": "low-value",
+       "why": "asset-gaps and live-accuracy done this session (+0); demand-questions comes due at 14:59Z but DEMAND.md Open already holds its three-topic limit (ACQ-1257 waits for the slot); search-console waits for a new read (extern…"
+      },
+      "backlog discovery": {
+       "basis": "low-value",
+       "why": "replaced this session by the lab look; frontier not due; ACQ-1390 part 2 waits for #424 to merge (external-event); ACQ-848 and ACQ-1009 are owner-approval."
+      }
+     }
+    },
+    "considered": "ACQ-1390 (part 1 done, part 2 waits on #424); asset-gaps +0; live-accuracy +0 (quotecheck --all: 7 guides with NOT FOUND, all from unreadable hosts or short terms); plan partnerships +0, distribution +0; lab: lens model, empty (owner questions only); publish batch check (only candidate in #384); stock not filled (low-value, see stop file); demand-questions Open list full",
+    "resume_when": "#424 merged on main (ACQ-1390 part 2, stuck PR re-cuts), a new Search Console read, an organisation reply, or the 18:55Z search-console sweep",
+    "sweep_due_left": [
+     "demand-questions"
+    ],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-19T14:35Z",
+      "run": "cse_014eaiSeSEkD5wJ7H6rYioQw",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "model",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "partners"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 9,
+     "empty_minutes": 3,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens partners",
+     "planning: build, publish, demand, search",
+     "sweep angles: demand-questions",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScgA6oNAdRbuFeRDK2",
     "start_utc": "2026-12-19T13:26Z",
@@ -46353,128 +46478,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScy4rFiQsBs3vebcUu",
-    "start_utc": "2026-12-16T12:11Z",
-    "end_utc": "2026-12-16T12:50Z",
-    "launch": "Make API fire (timer: recovery, waiting work, wake time or pickup; gsc read 2026-12-09)",
-    "time_by_kind": {
-     "tasks": 23,
-     "projects": 12,
-     "discovery": 3,
-     "discovery: nothing found": 0,
-     "close": 0
-    },
-    "helper": {
-     "calls": 85,
-     "chars": 121647,
-     "status_calls": 4,
-     "status_chars": 59023,
-     "refused": 3
-    },
-    "refused_by": {
-     "help: True": 1,
-     "project-step: True": 2
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "fallback",
-      "keep",
-      "outreach",
-      "review"
-     ],
-     "annex_chars": 35490
-    },
-    "outcome": "Worked: 10 tasks and 3 project steps; 7 review PRs opened (#348-#354), among them a new religious-practice guide and the P.A. 104-0674 line, all reader-verified; own-line loop judged (pool spent); stopped: context-full; resume: at once for the 14:00Z package cut",
-    "done": 10,
-    "changed": 9,
-    "tasks": "ACQ-1143 done, ACQ-1035 done (#348), ACQ-1145 done, ACQ-1042 done (#349), ACQ-1146 done, ACQ-1063 done (#352), ACQ-1147 done, ACQ-1148 done, ACQ-1057 done (#353), ACQ-1144 added (waiting to 17 Dec), ACQ-1149 added (waiting to 17 Dec), ACQ-1069/1070 to 17 Dec (live-page allowance used), ACQ-515 to 28 Dec; PJ30 step (#350 #351), PJ05 step (#353), PJ08 step (#354)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-16T14:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 0.7,
-    "budget_used_hours_7d": 26.2,
-    "productive_min": 20,
-    "deliverables": [
-     "research_report:ops/research/2026-12-16-own-line-pool-check.md",
-     "verification:ops/reviews/live/what-illinois-assisted-living-must-provide.md",
-     "pr:348",
-     "verification:ops/reviews/live/illinois-elder-abuse-reporting.md",
-     "pr:349",
-     "project:PJ30 search",
-     "review_packet:ops/reviews/religious-practice-assisted-living-illinois.md",
-     "verification:ops/reviews/religious-practice-assisted-living-illinois.md",
-     "guide:PR #352",
-     "pr:353",
-     "project:PJ05 measure",
-     "project:PJ08 measure"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: five annexes (keep, outreach, build 12.7k, review 7.4k, fallback 7.8k), the 29k first status, four independent-reader briefs with their reports, two research sub-agent reports, suite and citation logs, at about 40 minutes. Done: every ready task; projects PJ30, PJ05, PJ08; three avenues: search (VA stipend +1), needs (APS online reporting, none exists: 0), quality (quotecheck on 7 top-impression guides: 0 defects; legalaidchicago.org unreachable from this environment). Left: package cut (window opens 14:00Z), a further opportunity look (fallback still due: channels/partners avenues first), ACQ-1069/1070/1149 (live-page allowance used until 17 Dec 12:00Z).",
-    "resume_when": "at once: a fresh session for the 14:00Z package cut and the next opportunity look",
-    "sweep_due_left": [],
-    "sessions_24h": 18,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 3,
-     "avenue_classes": [
-      "needs",
-      "quality",
-      "search"
-     ],
-     "tasks_added": 1,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 3,
-    "stock": {
-     "ready_start": 210,
-     "ready_end": 210,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "project steps: PJ08",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-19T14:01Z",
-   "eligible_now": 6,
+   "written_utc": "2026-12-19T14:35Z",
+   "eligible_now": 5,
    "next_due": [
-    {
-     "utc": "2026-12-19T14:59Z",
-     "what": "sweep angle demand-questions"
-    },
     {
      "utc": "2026-12-19T18:55Z",
      "what": "sweep angle search-console"
@@ -46494,6 +46503,10 @@
     {
      "utc": "2026-12-20T01:00Z",
      "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-20T01:00Z",
+     "what": "sweep angle publish-ready"
     }
    ]
   },
@@ -46642,7 +46655,7 @@
     "note": "each old pull request got a comment naming its replacement; branches are kept"
    }
   },
-  "next_discovery": "Next: sweeps asset-gaps and live-accuracy at 14:28Z, demand-questions 14:59Z, search-console 18:55Z; package #424 (15 PRs) waits for Joseph's merge, then the 15 held PRs (#394-#423, incl. four town pages) go into the next package. Waiting on Joseph: lines A, C, D and the owner-only items.",
+  "next_discovery": "Next due: sweep search-console 18:55Z, monitor 20:43Z; ACQ-1390 part 2 once #424 merges. Waiting on Joseph: #424 and the board lines in the private table.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -68182,14 +68195,26 @@
      "marker": null
     },
     "model": {
-     "last_utc": "2026-12-18T21:45Z",
-     "run": "cse_014eaiSeZY3PGqYdoQMgbdkF",
+     "last_utc": "2026-12-19T14:35Z",
+     "run": "cse_014eaiSeSEkD5wJ7H6rYioQw",
      "project": null,
-     "result": "Lab lens model, 18 Dec 2026 (worker cse_014eaiSeZY3PGqYdoQMgbdkF). The first worker pass on the private table (the access works: this RUN signed two rows). SOURCES READ TODAY: the private table's seven rows; ftc.gov Native Advertising guide for businesses; 16 CFR 255.5 and 16 CFR 465.6 (law.cornell.edu); 42 U.S.C. 1320a-7b(b) (law.cornell.edu); ops/state.json replies (counted by kind only); ops/research/pa-104-0666-home-services-referrals-2026-12-13.md. The official Illinois statute site could not be read from this session (two Illinois kickback provisions known from search snippets only, mar…",
+     "result": "19 Dec 14:4xZ, lens model (chosen over the offered lens partners, which has an empty streak of 8 and no new replies today). Read the private strategy table (Strategy (private), 8 rows). The ledger entry MODEL named one worker step (read the two Illinois provisions on paid referrals at the official site); the supervising session did it this morning (row of 19 Dec: 740 ILCS 92/5 and 305 ILCS 5/8A-3 quoted, plain reading added). Every revenue line (A placement fee, B services, C sponsorship, D underwriting) now ends in the owner's questions: employer conflict policy, attorney consultation (a cos…",
      "marker": null
     }
    },
    "log": [
+    {
+     "utc": "2026-12-19T14:35Z",
+     "run": "cse_014eaiSeSEkD5wJ7H6rYioQw",
+     "lens": "model",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "19 Dec 14:4xZ, lens model (chosen over the offered lens partners, which has an empty streak of 8 and no new replies today). Read the private strategy table (Strategy (private), 8 rows). The ledger entry MODEL named one worker step (read the two Illinois provisions on paid referrals at the official site); the supervising session did it this morning (row of 19 Dec: 740 ILCS 92/5 and 305 ILCS 5/8A-3 quoted, plain reading added). Every revenue line (A placement fee, B services, C sponsorship, D underwriting) now ends in the owner's questions: employer conflict policy, attorney consultation (a cost), whether line B is in scope. No step a worker can verify or build without those answers; nothing written to the table (no new fact). Empty sprint, said plainly. The board row already carries the questions; nothing to add."
+    },
     {
      "utc": "2026-12-19T13:29Z",
      "run": "cse_014eaiScgA6oNAdRbuFeRDK2",
@@ -68927,19 +68952,6 @@
      "beyond_cadence": true,
      "minutes": 4,
      "result": "Seekers lens: two outside looks (this week's triggers near Evanston; public family questions Oct-Dec 2026) found no new group to build for; left the lens for PJ30, the live local-search strategy, and built page 5's allowed element: branch claude/near-page-one-preadmission-link (3958149), a true inbound link to the pre-admission screening guide (184 impressions, position 11.7, only 5 inbound links) from the Medicaid long-term care guide; reader holds; suites pass; PR on 15 Dec."
-    },
-    {
-     "utc": "2026-12-14T20:47Z",
-     "run": "cse_014eaiSeCtKnVc554pgHciQ7",
-     "lens": "markets",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ30"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Built page 6 of PJ30 ahead of its PR day: branch claude/near-page-one-move-out (f447bca), title and description of illinois-assisted-living-involuntary-move-out in the words today's results pages use (eviction, 30 days' notice, appeal, emergency exception), no fact changed; suites pass; independent reader verdict holds (IDPH form read today). PR to be opened on 15 Dec within that day's allowance."
     }
    ],
    "lenses": [
@@ -69090,9 +69102,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 8,
+    "empty_streak": 9,
     "empty_minutes": 3,
-    "last_utc": "2026-12-19T13:29Z",
+    "last_utc": "2026-12-19T14:35Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -73517,5 +73529,5 @@
   },
   "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
  },
- "next_discovery": "Next: the daily package cut at 14:00Z (include #420-#423 town pages and live fix, all reader-verified, and PR #384), then sweeps operator-next, live-accuracy, asset-gaps and demand-questions (13:32-14:59Z). ACQ-1257 rechecks DEMAND Open on 20 Dec 13:30Z. PJ07 (em-1129a reader on 18-19 Dec, no reply) is read on 28 Dec. Waiting on Joseph: ACQ-848 post slots, ACQ-1009 tracking decision, MODEL in the private table."
+ "next_discovery": "Next due: sweep search-console 18:55Z, monitor 20:43Z; ACQ-1390 part 2 (shared-list build PR) once #424 merges. Waiting on Joseph: package #424, board lines in the private table (line D #418/#384, ACQ-1009 arrival tag, revenue questions)."
 }
