@@ -155,6 +155,14 @@ const PRIMARY_HOSTS = [
   // site for its own services and contacts. Named under Tests changed in the
   // review pull request.
   "wilmette.gov",        // Village of Wilmette programs
+  // Added 2026-12-19 by the ESCG worker (ACQ-1307) under the same owner's
+  // rule of 15 Dec 2026: each government body's own official site for its
+  // own services, contacts and eligibility. Named under Tests changed in the
+  // review pull request.
+  "glenview.il.us",       // Village of Glenview programs
+  "northfieldtownship.com", // Northfield Township programs
+  "mainetown.com",        // Maine Township programs
+  "glenviewpl.org",       // Glenview Public Library's own services
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
@@ -2387,6 +2395,10 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "nilestownshipgov.com": "Niles Township",
     "mortongroveil.org": "Village of Morton Grove",
     "wilmette.gov": "Village of Wilmette",
+    "glenview.il.us": "Village of Glenview",
+    "northfieldtownship.com": "Northfield Township",
+    "mainetown.com": "Maine Township",
+    "glenviewpl.org": "Glenview Public Library",
     "irs.gov": "Internal Revenue Service",
     "consumerfinance.gov": "Consumer Financial Protection Bureau",
     "hud.gov": "U.S. Department of Housing and Urban Development",
