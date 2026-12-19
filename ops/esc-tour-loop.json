@@ -448,39 +448,6 @@
    "priority": 2,
    "found_utc": "2026-12-18T12:23Z",
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
-  },
-  {
-   "id": "ACQ-1375",
-   "task": "Fix: IDPH complaint line for a parent in assisted living on the live who-to-call pages (Evanston, Skokie, Morton Grove)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "fix:who-to-call-assisted-living-line",
-   "priority": 1,
-   "evidence": "Reader of lincolnwood-who-to-call 19 Dec (ops/reviews/lincolnwood-who-to-call.md row 20): no complaint line for licensed assisted living; same gap on main's three who-to-call pages (built pages read 19 Dec).",
-   "expected_tour_acquisition_value": "Correct first-call advice for families whose parent is already in assisted living, on three live local pages.",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with checks passing, the added sentences verified by an independent reader",
-   "status": "ready",
-   "found_utc": "2026-12-19T12:40Z"
-  },
-  {
-   "id": "ACQ-1388",
-   "task": "Verify the corrections to who-to-call-assisted-living-line",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:who-to-call-assisted-living-line:dd7d4bcb",
-   "priority": 1,
-   "evidence": "commit dd7d4bcb (#423)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-19T12:56Z"
   }
  ],
  "completed": [
@@ -36411,6 +36378,52 @@
     "ref": "ops/reviews/lincolnwood-who-to-call.md"
    },
    "done_utc": "2026-12-19T12:56Z"
+  },
+  {
+   "id": "ACQ-1388",
+   "task": "Verify the corrections to who-to-call-assisted-living-line",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:who-to-call-assisted-living-line:dd7d4bcb",
+   "priority": 1,
+   "evidence": "commit dd7d4bcb (#423)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-19T12:56Z",
+   "result": "Three reader agents checked dd7d4bcb (#423) on evanston, skokie and morton-grove: IDPH named in both sentences; quotecheck 19/21/19 found; Corrections verified on all three.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/who-to-call-assisted-living-line.md"
+   },
+   "done_utc": "2026-12-19T12:59Z"
+  },
+  {
+   "id": "ACQ-1375",
+   "task": "Fix: IDPH complaint line for a parent in assisted living on the live who-to-call pages (Evanston, Skokie, Morton Grove)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "fix:who-to-call-assisted-living-line",
+   "priority": 1,
+   "evidence": "Reader of lincolnwood-who-to-call 19 Dec (ops/reviews/lincolnwood-who-to-call.md row 20): no complaint line for licensed assisted living; same gap on main's three who-to-call pages (built pages read 19 Dec).",
+   "expected_tour_acquisition_value": "Correct first-call advice for families whose parent is already in assisted living, on three live local pages.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with checks passing, the added sentences verified by an independent reader",
+   "status": "done",
+   "found_utc": "2026-12-19T12:40Z",
+   "result": "PR #423: one sentence on the live Evanston, Skokie and Morton Grove who-to-call pages giving IDPH's Central Complaint Registry hotline for a parent in licensed assisted living (form: 24/7 and the immediate-risk instruction; complaints page: weekday hours, read 19 Dec), footnote exception dating it (check-guides pin re-pinned, Tests changed). Reader rounds: 3 reviews, 3 checks; last: Corrections verified on all three pages. test.js 837/837, check-guides 9589/0. Gap found by the Lincolnwood reader.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #423"
+   },
+   "done_utc": "2026-12-19T12:59Z",
+   "minutes": 19
   }
  ],
  "blocked": [],
@@ -36421,7 +36434,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only"
  },
- "last_verified_action": "ACQ-1323 done 2026-12-19T12:56Z: PR #422 'Who to call in Lincolnwood' built from the Village's own pages and Niles Township (lincolnwoodil.org joins PRIMARY_HOSTS, Tests changed). Reader revie…",
+ "last_verified_action": "ACQ-1375 done 2026-12-19T12:59Z: PR #423: one sentence on the live Evanston, Skokie and Morton Grove who-to-call pages giving IDPH's Central Complaint Registry hotline for a parent in licensed…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -37479,14 +37492,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc3BrfGhbM3BfgiVHF",
-   "utc": "2026-12-19T12:56Z",
+   "utc": "2026-12-19T12:59Z",
    "since_utc": "2026-12-19T12:11Z",
    "stock_ready_start": 106,
    "time_s": {
-    "tasks": 2704
+    "tasks": 2884
    },
-   "mark_utc": "2026-12-19T12:56:04Z",
-   "productive_min": 19,
+   "mark_utc": "2026-12-19T12:59:04Z",
+   "productive_min": 38,
    "deliverables": [
     "pr:PR #384 commit 6707a31",
     "review_packet:ops/reviews/glenview-who-to-call.md",
@@ -37513,12 +37526,10 @@
     "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md",
     "verification:ops/reviews/live/who-to-call-assisted-living-line.md",
     "guide:ops/reviews/rogers-park-west-ridge-who-to-call.md",
-    "guide:ops/reviews/lincolnwood-who-to-call.md"
-   ],
-   "current": {
-    "what": "ACQ-1375",
-    "since_utc": "2026-12-19T12:40Z"
-   }
+    "guide:ops/reviews/lincolnwood-who-to-call.md",
+    "verification:ops/reviews/live/who-to-call-assisted-living-line.md",
+    "pr:PR #423"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
