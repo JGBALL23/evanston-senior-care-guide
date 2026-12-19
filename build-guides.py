@@ -1092,6 +1092,13 @@ SRC = {
                      'https://www.chicago.gov/city/en/depts/fss/provdrs/senior/svcs/adult-protective-services--.html'),
     "chi_dfss_ombudsman": ('City of Chicago \u2014 Ombudsman Program',
                            'https://www.chicago.gov/city/en/depts/fss/provdrs/senior/svcs/ombudsman-program.html'),
+    # Lincolnwood who-to-call (ESCG worker ACQ-1323, 19 Dec 2026): the
+    # Village of Lincolnwood's own page for its own services, read that day
+    # (owner's rule of 15 Dec 2026 on official sites).
+    "lw_social": ('Village of Lincolnwood \u2014 Social Services',
+                  'https://www.lincolnwoodil.org/270/Social-Services'),
+    "lw_rescue": ('Village of Lincolnwood \u2014 Rescue Rangers',
+                  'https://www.lincolnwoodil.org/433/Rescue-Rangers'),
     "idoa_ombudsman_regions": ('Illinois Department on Aging — Regional Long-Term Care Ombudsman Program contact list',
                                'https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html'),
     # Who to call in Evanston, 2026-11-29.
@@ -26861,6 +26868,169 @@ GUIDES = [
         ],
         "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
+    {
+        "slug": "lincolnwood-who-to-call",
+        "bridge": ("The Village social worker can link your parent to services; "
+                   "how much care your parent needs each day is a separate question."),
+        "reviewed": "2026-12-19",
+        "title": "Who to Call in Lincolnwood When a Parent Needs Help",
+        "h1": "Who to call in Lincolnwood when an older parent needs help",
+        "desc": ("Public offices for Lincolnwood families with an older parent: "
+                 "the Village social worker, Niles Township, the Senior "
+                 "HelpLine and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For most first questions in Lincolnwood, start with "
+                   "the Village&rsquo;s social worker, 847-745-4755.</strong> The "
+                   "Village of Lincolnwood says it employs a full-time Licensed "
+                   "Clinical Social Worker who offers crisis counseling, case "
+                   "management and short-term services at no cost to Village "
+                   "residents, and who meets with older residents to link them "
+                   "with services. Lincolnwood is in Niles Township, whose Social "
+                   "Services Office is on 847-673-9300. The Illinois Department "
+                   "on Aging&rsquo;s Senior HelpLine, 1-800-252-8966, Monday to "
+                   "Friday 8:30 a.m. to 5:00 p.m., links people 60 and older and "
+                   "their caregivers to local services. For suspected abuse, "
+                   "neglect or exploitation of an older person living in the "
+                   "community, the statewide, 24-hour Adult Protective Services "
+                   "Hotline is 1-866-800-1409; for a parent in a nursing home or a licensed assisted living "
+                   "facility, the state&rsquo;s line is the Illinois Department of "
+                   "Public Health&rsquo;s complaint hotline, 1-800-252-4343, which "
+                   "the Department&rsquo;s complaints page lists as Monday to Friday "
+                   "8:30 a.m. to 4:30 p.m. and its complaint form as available 24 hours a day, 7 days a "
+                   "week; the form says to call it if a resident&rsquo;s immediate "
+                   "health or safety is at risk; for a parent in a Supportive Living Program setting, it "
+                   "is the Illinois Department of Healthcare and Family "
+                   "Services&rsquo; SLP Complaint Hotline, 1-844-528-8444."),
+        "sources": srcs("lw_social", "lw_rescue", "niles_twp_faq", "niles_twp_social",
+                        "niles_twp_legal", "niles_twp_pantry", "nssc_caregiver",
+                        "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idph_ccr", "idph_ccr_form",
+                        "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>The Village of Lincolnwood&rsquo;s social "
+                "worker.</strong> The Village says: &ldquo;The Village employs a "
+                "full-time Licensed Clinical Social Worker who offers crisis "
+                "counseling, advocacy for orders of protection, case management, "
+                "and short-term services at no cost to Village residents.&rdquo; "
+                "Among the social worker&rsquo;s roles it lists: &ldquo;Responds to "
+                "senior concerns by meeting with them and helping to link aged "
+                "residents with appropriate services&rdquo;. Appointments are on "
+                '<a href="tel:+18477454755">847-745-4755</a>.</p>',
+                "<p><strong>Niles Township.</strong> Asked which communities it "
+                "covers, the township lists Lincolnwood among them. Its Social "
+                "Services Office is on "
+                '<a href="tel:+18476739300">847-673-9300</a>.</p>',
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>The Department on Aging says: &ldquo;To report suspected "
+                "abuse, neglect, exploitation of and self-neglect of an older "
+                "person, call the statewide, 24-hour Adult Protective Services "
+                'Hotline&rdquo;: <a href="tel:+18668001409">1-866-800-1409</a>. '
+                "On the same page it says APS covers &ldquo;adults age 60 or older, "
+                "and adults age 18-59 with disabilities living in the "
+                "community&rdquo;. For a parent who lives in a nursing facility, "
+                "the Department&rsquo;s Report Abuse page says to call the "
+                "Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and Family "
+                "Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. That page '
+                "names no line for a licensed assisted living facility outside "
+                "the Supportive Living Program. The Illinois Department of "
+                "Public Health&rsquo;s complaint form lists &ldquo;nursing homes, "
+                "skilled nursing homes, licensed facilities for individuals with "
+                "intellectual disability, and assisted living facilities&rdquo; "
+                "among the places complaints on that form may concern. The form gives the Department&rsquo;s Central "
+                "Complaint Registry hotline, 800-252-4343, as &ldquo;Available 24 hours a day - 7 days "
+                "per week&rdquo; and says: &ldquo;If a resident&rsquo;s immediate "
+                "health and/or safety are at risk please call 800-252-4343 to "
+                "speak with an IDPH representative.&rdquo; The Department&rsquo;s "
+                "complaints page lists weekday hours for the same number, Monday "
+                "to Friday 8:30 a.m. to 4:30 p.m. "
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report.</p>",
+                "<p>The Village says its social worker also assists victims and "
+                "family members during crises, elder abuse among them, on "
+                "847-745-4755.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in suburban Cook County, the Department&rsquo;s list of "
+                "regional Long-Term Care Ombudsman programs gives Legal Aid "
+                'Chicago, <a href="tel:+18884018200">(888) 401-8200</a>, for '
+                "&ldquo;Suburban Cook County (Except the City of Evanston)&rdquo;.</p>",
+            ]),
+            ("Your parent needs help to keep living at home", [
+                "<p><strong>Snow, pets and garbage toters.</strong> The "
+                "Village&rsquo;s Rescue Rangers program &ldquo;is a resource for "
+                "senior and disabled residents who lack the physical or financial "
+                "ability to complete daily tasks such as shoveling snow, walking "
+                "pets, or bringing out and returning garbage toters.&rdquo; The "
+                "helpers are local middle and high school students; the Village&rsquo;s "
+                "Social Services page says they earn about $12 an hour and its "
+                "Rescue Rangers page says about $10, the exact amount agreed "
+                "between the resident and the student. To hire one, call "
+                '<a href="tel:+18477454717">847-745-4717</a>; the Village says '
+                "you can also register online at lincolnwoodil.org/rescuerangers.</p>",
+                "<p><strong>A break for the family caregiver.</strong> North "
+                "Shore Senior Center offers respite for a caregiver looking "
+                "after an older adult; among its conditions, the person cared "
+                "for must &ldquo;reside in Evanston, or the townships of Maine, "
+                "New Trier, Niles, or Northfield&rdquo; and have had a care "
+                "coordination assessment with the center in the past 12 months. "
+                "The center says respite &ldquo;can be in-home assistance, adult "
+                "day service for people living with memory loss, or a brief "
+                "stay in a nursing facility.&rdquo; Its Caregiver Support line is "
+                '<a href="tel:+18477846041">847-784-6041</a>, or '
+                "caregiversupport@nssc.org.</p>",
+            ]),
+            ("Money, food and legal questions", [
+                "<p><strong>Emergency funds.</strong> The Village says its social "
+                "worker &ldquo;Provides Salvation Army emergency funds to "
+                "individuals and families who are in need of assistance.&rdquo; "
+                "Appointments on 847-745-4755.</p>",
+                "<p><strong>Food.</strong> The Niles Township Food Pantry, at "
+                "8341 Lockwood Avenue in Skokie, on "
+                '<a href="tel:+18479830073">847-983-0073</a>, is &ldquo;operated '
+                "for the benefit of Township residents who are in need&rdquo;; "
+                "its page lists its hours and says &ldquo;The Food Pantry is "
+                "closed on the last two business days of the month for cleaning "
+                "and restocking.&rdquo;</p>",
+                "<p><strong>A legal question.</strong> Niles Township calls its "
+                "Legal Help Desk &ldquo;a new, free, weekly program&rdquo;; it "
+                "&ldquo;is available to Niles Township "
+                "residents age 60 or older who meet financial eligibility and "
+                "need assistance with a legal question.&rdquo; Appointments are "
+                "required, on Wednesdays from 1 to 5 p.m. at the Niles Township "
+                "Government Office, 5255 Lincoln Avenue, Skokie; to book one, "
+                'call <a href="tel:+17735081000">773-508-1000</a>.</p>',
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices next door, see "
+                '<a href="/guides/skokie-who-to-call/">who to call in '
+                'Skokie</a> and <a href="/guides/evanston-who-to-call/">who to '
+                "call in Evanston</a>. Numbers and hours are as printed on each "
+                "office&rsquo;s own page on 19 December 2026; offices can change "
+                "them, so the sources below link to each page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
 ]
 
 
@@ -27230,9 +27400,17 @@ RELATED = {
         "adult-day-care-evanston",
         "wilmette-who-to-call",
         "medicare-guide-model-dementia-care"],
+    # Lincolnwood who-to-call (ESCG worker ACQ-1323, 19 Dec 2026).
+    "lincolnwood-who-to-call": [
+        "skokie-who-to-call",
+        "evanston-who-to-call",
+        "illinois-elder-abuse-reporting"],
+    # 19 Dec 2026 (ESCG worker ACQ-1323): Lincolnwood, Skokie's neighbour in
+    # Niles Township, replaces the Benefit Access card here (the build's
+    # RELATED check confirms that guide keeps its inbound links).
     "skokie-who-to-call": [
         "evanston-who-to-call",
-        "illinois-benefit-access-program",
+        "lincolnwood-who-to-call",
         "morton-grove-who-to-call"],
     # Glenview who-to-call (ESCG worker ACQ-1307, 19 Dec 2026).
     "glenview-who-to-call": [
@@ -27754,10 +27932,13 @@ RELATED = {
     # from the Evanston who-to-call page and the care facility complaint guide.
     # 19 Dec 2026 (ESCG worker ACQ-1307): Glenview replaces Morton Grove here;
     # Morton Grove keeps its links from the Skokie and Glenview pages.
+    # 19 Dec 2026 (ESCG worker ACQ-1323): Lincolnwood replaces Skokie here.
+    # 19 Dec 2026 (ESCG worker ACQ-1391, re-cut row): both changes kept, each in
+    # the slot its own pull request changed.
     "illinois-who-to-call": [
         "evanston-who-to-call",
         "glenview-who-to-call",
-        "skokie-who-to-call"],
+        "lincolnwood-who-to-call"],
     # Medicaid renewal, ported 2026-12-09 (ESCG worker ACQ-796): named from the
     # Medicaid long-term care and pending-application guides.
     "illinois-medicaid-redetermination-renewal": [
@@ -28458,6 +28639,11 @@ CARDS = {
         "Who to call in Rogers Park and West Ridge when a parent needs help",
         "Chicago's senior services line, care coordination, meals, senior "
         "centers, Medicare counseling and abuse reporting, with numbers."),
+    "lincolnwood-who-to-call": (
+        "Getting oriented",
+        "Who to call in Lincolnwood when a parent needs help",
+        "The Village social worker, Niles Township, the state Senior HelpLine "
+        "and abuse reporting, with each office's own number."),
     "morton-grove-who-to-call": (
         "Getting oriented",
         "Who to call in Morton Grove when a parent needs help",
@@ -29305,13 +29491,14 @@ SOURCING_BODY = [
         "Administration for Community Living for federal caregiver-program "
         "rules, the Illinois statutes, the City of Evanston, the Village of"
         " Skokie, the Village of Morton Grove, the Village of Wilmette, the"
-        " Village of Glenview, Niles Township, Northfield Township, Maine "
-        "Township, the Glenview Public Library and the Housing Authority of"
-        " Cook County, the City of Chicago for its own senior services, "
-        "North Shore Senior Center for its own programs and contacts, the "
-        "Village of Winnetka for its own services, the U.S. Office of "
-        "Personnel Management for its own federal pay tables, plus the "
-        "CareScout Cost of Care Survey for typical "
+        " Village of Glenview, the Village of Lincolnwood, Niles Township, "
+        "Northfield Township, Maine Township, the Glenview Public Library "
+        "and the Housing Authority of Cook County, the City of Chicago for "
+        "its own senior services, North Shore Senior Center for its own "
+        "programs and contacts, the Village of Winnetka for its own "
+        "services, the U.S. Office of Personnel Management for its own "
+        "federal pay tables, plus the CareScout Cost of Care Survey for "
+        "typical "
         "prices. A check in the site&rsquo;s build refuses any other website "
         "in a guide&rsquo;s list of sources, with two exceptions.</p>",
         "<p>The first, and only in the cost guide: a community&rsquo;s own "

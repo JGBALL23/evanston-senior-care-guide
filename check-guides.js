@@ -168,6 +168,11 @@ const PRIMARY_HOSTS = [
   // site for its own senior services, contacts and eligibility. Named under
   // Tests changed in the review pull request.
   "chicago.gov",          // City of Chicago programs
+  // lincolnwoodil.org added 2026-12-19 by the ESCG worker (ACQ-1323) under
+  // the same owner's rule of 15 Dec 2026: the Village of Lincolnwood's own
+  // official site for its own services and contacts. Named under Tests
+  // changed in the review pull request.
+  "lincolnwoodil.org",    // Village of Lincolnwood programs
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
@@ -2405,6 +2410,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "mainetown.com": "Maine Township",
     "glenviewpl.org": "Glenview Public Library",
     "chicago.gov": "City of Chicago",
+    "lincolnwoodil.org": "Village of Lincolnwood",
     "irs.gov": "Internal Revenue Service",
     "consumerfinance.gov": "Consumer Financial Protection Bureau",
     "hud.gov": "U.S. Department of Housing and Urban Development",
