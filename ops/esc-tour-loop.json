@@ -473,24 +473,6 @@
     "type": "audit",
     "ref": "ops/improve/proposals/2026-12-19-shared-lists-collisions.md"
    }
-  },
-  {
-   "id": "ACQ-1391",
-   "task": "RE-CUT ROW of 19 Dec: cut again in a row from main, on one branch claude/recut-row-20261219, the 15 verified pull requests left out of package #424 (#394 #395 #397 #398 #400 #404 #405 #406 #414 #416 #417 #420 #421 #422 #423), oldest first, one commit per old pull request, as STATUS.unshipped.how (IN A ROW) says; build, every suite, independent reader comparing built pages; one review pull request; old numbers into controller/package/superseded.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "recut-row:20261219",
-   "priority": 1,
-   "evidence": "#424 merged into main 2026-12-19T15:20Z; GitHub reports all 15 pull requests in controller/package/out mergeable=false (dirty) at 15:3xZ, 19 Dec 2026; loopctl unshipped did not list them.",
-   "expected_tour_acquisition_value": "15 verified pages and corrections (new guides, town who-to-call pages, corrections) can reach families in the next package instead of staying stuck",
-   "impact": 4,
-   "confidence": 4,
-   "effort": 4,
-   "executor": "worker (review pull request); the supervising session merges with the package",
-   "done_when": "one review pull request from claude/recut-row-20261219 against main that GitHub reports mergeable, build and every suite pass, an independent reader confirmed text identity with the old heads, and the old numbers are in controller/package/superseded",
-   "status": "ready",
-   "found_utc": "2026-12-19T15:29Z"
   }
  ],
  "completed": [
@@ -36526,6 +36508,31 @@
    },
    "done_utc": "2026-12-19T15:39Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1391",
+   "task": "RE-CUT ROW of 19 Dec: cut again in a row from main, on one branch claude/recut-row-20261219, the 15 verified pull requests left out of package #424 (#394 #395 #397 #398 #400 #404 #405 #406 #414 #416 #417 #420 #421 #422 #423), oldest first, one commit per old pull request, as STATUS.unshipped.how (IN A ROW) says; build, every suite, independent reader comparing built pages; one review pull request; old numbers into controller/package/superseded.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "recut-row:20261219",
+   "priority": 1,
+   "evidence": "#424 merged into main 2026-12-19T15:20Z; GitHub reports all 15 pull requests in controller/package/out mergeable=false (dirty) at 15:3xZ, 19 Dec 2026; loopctl unshipped did not list them.",
+   "expected_tour_acquisition_value": "15 verified pages and corrections (new guides, town who-to-call pages, corrections) can reach families in the next package instead of staying stuck",
+   "impact": 4,
+   "confidence": 4,
+   "effort": 4,
+   "executor": "worker (review pull request); the supervising session merges with the package",
+   "done_when": "one review pull request from claude/recut-row-20261219 against main that GitHub reports mergeable, build and every suite pass, an independent reader confirmed text identity with the old heads, and the old numbers are in controller/package/superseded",
+   "status": "done",
+   "found_utc": "2026-12-19T15:29Z",
+   "result": "PR #426 (claude/recut-row-20261219, head 51302fda) re-cuts 14 of the 15 pull requests left out of #424 (#394 #395 #397 #398 #400 #404 #405 #406 #414 #416 #417 #420 #421 #422), in a row from main c4a2f89, one commit per old PR. Build OK; check-guides 10207/0; test.js 837/837; 7 citations new in the row that return 403 here all opened by web fetch. Independent reader (agent in this session): 'Verdict: identical apart from class A'. Build-forced choices named in the PR: the publishers sentence (Chicago named once), 4 related-guide slots. #423 NOT re-cut: its Skokie footnote exception collides with main's verified ACQ-1328 exception in the same sentence; it needs a decision (keep both clauses joined, or one). The 14 old numbers are in controller/package/superseded.",
+   "lesson": "loopctl unshipped listed none of the 15 although GitHub reported all dirty 10 minutes after #424 merged; check mergeable directly after a package merge. A string-list union must never apply to prose fragments: the sourcing sentence needs its own builder.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "426"
+   },
+   "done_utc": "2026-12-19T15:40Z"
   }
  ],
  "blocked": [],
@@ -36536,7 +36543,7 @@
   "picked": "none",
   "why": "Worked: demand sweep +0, technical plan +0 (clean live crawl), lab partners empty; stopped: no-worthwhile-work; resume: sweep search-console 18:55Z or a new Search Console read"
  },
- "last_verified_action": "ACQ-1392 done 2026-12-19T15:39Z: DROP. 'UAI' is the Uniform Assessment Instrument of other states, not an Illinois term. Virginia's rule 22VAC40-73-440 (law.lis.virginia.gov, read 19 Dec 2026)…",
+ "last_verified_action": "ACQ-1391 done 2026-12-19T15:40Z: PR #426 (claude/recut-row-20261219, head 51302fda) re-cuts 14 of the 15 pull requests left out of #424 (#394 #395 #397 #398 #400 #404 #405 #406 #414 #416 #417 …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -37595,17 +37602,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbnR7fhhLYKo3GSjsy",
-   "utc": "2026-12-19T15:39Z",
+   "utc": "2026-12-19T15:40Z",
    "since_utc": "2026-12-19T15:26Z",
    "stock_ready_start": 106,
    "time_s": {
     "planning": 766,
-    "tasks": 57
+    "tasks": 104
    },
-   "mark_utc": "2026-12-19T15:39:43Z",
+   "mark_utc": "2026-12-19T15:40:30Z",
    "productive_min": 2,
    "deliverables": [
-    "verdict:ACQ-1392"
+    "verdict:ACQ-1392",
+    "pr:426"
    ]
   },
   "monitor": {
@@ -46608,62 +46616,6 @@
    "accuracy": null,
    "out": [
     {
-     "n": 394,
-     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
-    },
-    {
-     "n": 395,
-     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
-    },
-    {
-     "n": 397,
-     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
-    },
-    {
-     "n": 398,
-     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
-    },
-    {
-     "n": 400,
-     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
-    },
-    {
-     "n": 404,
-     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
-    },
-    {
-     "n": 405,
-     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
-    },
-    {
-     "n": 406,
-     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
-    },
-    {
-     "n": 414,
-     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
-    },
-    {
-     "n": 416,
-     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
-    },
-    {
-     "n": 417,
-     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
-    },
-    {
-     "n": 420,
-     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
-    },
-    {
-     "n": 421,
-     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
-    },
-    {
-     "n": 422,
-     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
-    },
-    {
      "n": 423,
      "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
     }
@@ -46694,7 +46646,21 @@
     380,
     382,
     391,
-    378
+    378,
+    394,
+    395,
+    397,
+    398,
+    400,
+    404,
+    405,
+    406,
+    414,
+    416,
+    417,
+    420,
+    421,
+    422
    ],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": [],
@@ -47020,9 +46986,10 @@
      307,
      395,
      401,
-     423
+     423,
+     426
     ],
-    "owner_open": 4,
+    "owner_open": 5,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-19T14:58Z",
     "last_plan_result": "19 Dec 15:1xZ crawl of the live site: sitemap 123 URLs all 200, no redirects; 190 internal links all 200; robots.txt consistent with sitemap. 519 outbound links: 406 200; ftp.ilga.gov serves an incomplete TLS chain (pages load in browsers, 200 with chain check off); www.ilga.gov and medicaid.gov an…",
