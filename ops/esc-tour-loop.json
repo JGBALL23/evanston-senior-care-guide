@@ -583,24 +583,6 @@
    "found_utc": "2026-12-19T18:32Z"
   },
   {
-   "id": "ACQ-1403",
-   "task": "DECISION-SEARCH MAP: one table, kept in ops/research and refreshed at every Search Console read, of the searches a choosing family makes here: care type (assisted living, memory care, independent living, nursing home, respite, adult day, home care, adviser, cost) by town (Evanston first, then the towns of the IDPH list), each with the guide's position and impressions at the last read, the page that should answer it, and what that page lacks (the options, a price, an outside link). The gaps on the map are the plan for the search and build lanes: a lane pass that finds no new evidence reads the map instead of recording +0.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "tool:decision-search-map",
-   "priority": 2,
-   "evidence": "ops/research/growth-evidence-2026-12-19.md (owner's growth investigation, 19 Dec 2026), section 1; today's lane passes: 'planned +0, no new evidence' in eleven sessions while 24 local queries stood without a page that answers them",
-   "expected_tour_acquisition_value": "turns the search record into a standing list of the pages that choosing families are missing, so that page work follows local demand instead of statewide topics",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research file; no page changed by this task)",
-   "done_when": "ops/research/decision-search-map.md exists with every local query of the 19 Dec read placed on it and the first ten gaps named; the method for refreshing it is one line in planner methods",
-   "status": "ready",
-   "found_utc": "2026-12-19T18:32Z"
-  },
-  {
    "id": "ACQ-1406",
    "task": "Verify the corrections to selling-parents-house-illinois-medicaid",
    "workstream": "technical",
@@ -36869,6 +36851,32 @@
    },
    "lesson": "The OIG advisory opinion is the only official text that states how a placement agency is paid; it binds only its requestor, so the page quotes it as one case.",
    "done_utc": "2026-12-19T18:58Z"
+  },
+  {
+   "id": "ACQ-1403",
+   "task": "DECISION-SEARCH MAP: one table, kept in ops/research and refreshed at every Search Console read, of the searches a choosing family makes here: care type (assisted living, memory care, independent living, nursing home, respite, adult day, home care, adviser, cost) by town (Evanston first, then the towns of the IDPH list), each with the guide's position and impressions at the last read, the page that should answer it, and what that page lacks (the options, a price, an outside link). The gaps on the map are the plan for the search and build lanes: a lane pass that finds no new evidence reads the map instead of recording +0.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "tool:decision-search-map",
+   "priority": 2,
+   "evidence": "ops/research/growth-evidence-2026-12-19.md (owner's growth investigation, 19 Dec 2026), section 1; today's lane passes: 'planned +0, no new evidence' in eleven sessions while 24 local queries stood without a page that answers them",
+   "expected_tour_acquisition_value": "turns the search record into a standing list of the pages that choosing families are missing, so that page work follows local demand instead of statewide topics",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research file; no page changed by this task)",
+   "done_when": "ops/research/decision-search-map.md exists with every local query of the 19 Dec read placed on it and the first ten gaps named; the method for refreshing it is one line in planner methods",
+   "status": "done",
+   "found_utc": "2026-12-19T18:32Z",
+   "result": "ops/research/decision-search-map.md: all 24 local queries of the 19 Dec Search Console read (302 impressions, 0 clicks, all Evanston) placed by care type with position, answering page, what it lacks and open work; first ten gaps ranked. 141 of 302 impressions (memory care, dementia, assisted-living options) and the nursing-home 48 wait on the same owner question (line D / how Westminster Place is presented beside its neighbours). Refresh method added to planner/improve/methods.",
+   "deliverable": {
+    "type": "research_report",
+    "ref": "ops/research/decision-search-map.md"
+   },
+   "lesson": "The local search gap is mostly one owner decision, not missing work.",
+   "done_utc": "2026-12-19T18:59Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -36879,7 +36887,7 @@
   "picked": "none",
   "why": "Worked: planned distribution and partnerships (+0, no new evidence), lab look on objectives (no new project), ledger MODEL updated; stopped: no-worthwhile-work; resume: next Search Console read or 24 Dec reads"
  },
- "last_verified_action": "ACQ-1400 done 2026-12-19T18:58Z: Built the page as review PR #429 (claude/who-helps-choose-20261219): who pays a 'free' placement adviser, quoted from OIG Advisory Opinion 14-01 with its own l…",
+ "last_verified_action": "ACQ-1403 done 2026-12-19T18:59Z: ops/research/decision-search-map.md: all 24 local queries of the 19 Dec Search Console read (302 impressions, 0 clicks, all Evanston) placed by care type with …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -37938,23 +37946,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSePdF7ueLrr3eM1J2G",
-   "utc": "2026-12-19T18:58Z",
+   "utc": "2026-12-19T18:59Z",
    "since_utc": "2026-12-19T18:41Z",
    "stock_ready_start": 106,
    "time_s": {
-    "tasks": 1054
+    "tasks": 1121
    },
-   "mark_utc": "2026-12-19T18:58:34Z",
+   "mark_utc": "2026-12-19T18:59:41Z",
    "deliverables": [
     "review_packet:ops/reviews/senior-living-adviser-who-pays-illinois.md",
     "verification:ops/reviews/senior-living-adviser-who-pays-illinois.md",
-    "guide:PR #429"
+    "guide:PR #429",
+    "research_report:ops/research/decision-search-map.md"
    ],
-   "productive_min": 2,
-   "current": {
-    "what": "ACQ-1406",
-    "since_utc": "2026-12-19T18:58Z"
-   }
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
@@ -72104,6 +72109,11 @@
      "utc": "2026-12-16T09:54Z",
      "run": "supervisor",
      "text": "MONITOR check c also keeps inbox mail to the guide's address in a NEW thread: hash plus priority (correction, question, relationship, pitch, decline, thanks, auto). A correction: a priority-1 verification task at once. See the 16 Dec inbox proposal."
+    },
+    {
+     "utc": "2026-12-19T19:05Z",
+     "run": "cse_014eaiSePdF7ueLrr3eM1J2G",
+     "text": "DECISION-SEARCH MAP: at every new Search Console read, re-place every query naming a town in ops/research/decision-search-map.md (care type, impressions, position, answering page, what it lacks, open work) and re-rank the first ten gaps; a search or build lane pass with no other new evidence works the top gap that needs no owner decision."
     }
    ],
    "log": [
