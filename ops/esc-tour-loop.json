@@ -37721,9 +37721,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdXErLDMmfRRrHcWJK",
-   "utc": "2026-12-19T17:41Z",
+   "utc": "2026-12-19T17:45Z",
    "since_utc": "2026-12-19T17:41Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "productive_min": 2,
+   "time_s": {
+    "lab: nothing found": 252,
+    "planning": 7
+   },
+   "mark_utc": "2026-12-19T17:45:19Z"
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
@@ -47215,9 +47221,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-19T16:24Z",
-    "last_plan_result": "19 Dec 16:5xZ: no scoreboard row newer than the 08:43Z monitor; FB-LINK-POSTS still exhausted-market with its reopen condition (a new town page live: #417 #420-#422 are not yet merged); ACQ-848 waits on the owner. Nothing added.",
-    "last_plan_run": "cse_014eaiSbAmVTEHoTwGd3NgvX"
+    "last_planned_utc": "2026-12-19T17:45Z",
+    "last_plan_result": "Looked at: lane_visitors 34 (Facebook), ledger FB-LINK-POSTS exhausted-market, stock 106 ready with every class marked used up, no new town page since the 16:24 pass. Nothing passed: a new post or email class needs a new town page or a hook read at +48h (ledger reopen_when), neither present today.",
+    "last_plan_run": "cse_014eaiSdXErLDMmfRRrHcWJK"
    },
    {
     "id": "partnerships",
@@ -47235,9 +47241,9 @@
     ],
     "owner_open": 3,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-19T16:24Z",
-    "last_plan_result": "19 Dec 16:5xZ: no organisation answer since the 16:18Z pass (ACQ-1393 became PR #428); verify-our-line emails for Wilmette, Glenview, Lincolnwood and Rogers Park reopen only when #426/#417/#420-#422 are live. Nothing added.",
-    "last_plan_run": "cse_014eaiSbAmVTEHoTwGd3NgvX"
+    "last_planned_utc": "2026-12-19T17:45Z",
+    "last_plan_result": "Looked at: outcomes 28d (42 org replies, 2 live placements), ledger ANSWER-TO-PLACEMENT (reads due 24 and 26 Dec), map items with ACT (none open), today's competitor look (advisors reach families through discharge planners and chambers). Nothing passed: the discharge route is running (DISCHARGE), c…",
+    "last_plan_run": "cse_014eaiSdXErLDMmfRRrHcWJK"
    }
   ],
   "outcomes": [
@@ -47626,6 +47632,8 @@
    }
   ],
   "log": [
+   "2026-12-19T17:45Z distribution +0: Looked at: lane_visitors 34 (Facebook), ledger FB-LINK-POSTS exhausted-market, stock 106 ready with every class marked used up, no new town page since the 16:2…",
+   "2026-12-19T17:45Z partnerships +0: Looked at: outcomes 28d (42 org replies, 2 live placements), ledger ANSWER-TO-PLACEMENT (reads due 24 and 26 Dec), map items with ACT (none open), today's comp…",
    "2026-12-19T16:24Z partnerships +0: 19 Dec 16:5xZ: no organisation answer since the 16:18Z pass (ACQ-1393 became PR #428); verify-our-line emails for Wilmette, Glenview, Lincolnwood and Rogers Pa…",
    "2026-12-19T16:24Z search +0: 19 Dec 16:5xZ: no Search Console read newer than the 15:38Z pass's (20 Nov-17 Dec), already put through the gate at 15:38Z and 16:18Z; the search-console sweep…",
    "2026-12-19T16:24Z distribution +0: 19 Dec 16:5xZ: no scoreboard row newer than the 08:43Z monitor; FB-LINK-POSTS still exhausted-market with its reopen condition (a new town page live: #417 #420…",
@@ -47663,9 +47671,7 @@
    "2026-12-18T19:08Z partnerships +0: 18 Dec 19:1xZ: Gmail newer_than:1d -in:sent shows nothing after 15:24Z (library liaison 15:00Z reply already has a prepared draft; Wilmette club 550 bounce alr…",
    "2026-12-18T17:43Z technical +0: 18 Dec 17:3x-17:4xZ, fresh after package #392 (main 25d2e8b): test.js 837/837, check-guides.js 9589 pass, check-mobile-nav ok; live sitemap 123 URLs all 200 wi…",
    "2026-12-18T17:27Z search +0: 18 Dec 17:3xZ: second by outcomes (13). This fire's Search Console payload is again the 16 Dec 19:11Z read (16 Nov-13 Dec) planned at 15:57Z and on 17 Dec; eve…",
-   "2026-12-18T17:27Z distribution +0: 18 Dec 17:3xZ: first by 28-day outcomes (Facebook 34). Evidence unchanged since the 16:42Z pass: Gmail inbox has nothing after 15:24Z (one bounce already seen)…",
-   "2026-12-18T16:42Z distribution +0: 18 Dec 16:4xZ: no new Gmail since 15:24Z, no new per-tag read since the 15:57Z pass; after-holiday slots are ACQ-848 (waiting on supervisor yield verdict); not…",
-   "2026-12-18T16:42Z partnerships +0: 18 Dec 16:4xZ: Gmail newer_than:1d shows no message after 15:24Z (the 550 rejection already handled at 15:59Z); no new ACT map item, no new reply; same evidenc…"
+   "2026-12-18T17:27Z distribution +0: 18 Dec 17:3xZ: first by 28-day outcomes (Facebook 34). Evidence unchanged since the 16:42Z pass: Gmail inbox has nothing after 15:24Z (one bounce already seen)…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -68359,10 +68365,10 @@
      "marker": null
     },
     "competitors": {
-     "last_utc": "2026-12-18T19:59Z",
-     "run": "cse_014eaiSc3VDuZm2hkmsvxsy6",
+     "last_utc": "2026-12-19T17:45Z",
+     "run": "cse_014eaiSdXErLDMmfRRrHcWJK",
      "project": null,
-     "result": "Lens competitors, 18 Dec 2026 (session cse_014eaiSc3VDuZm2hkmsvxsy6). New question for this lens, not one asked on 14 Dec: which elements do the pages that hold page one for 'assisted living evanston il', 'memory care evanston il' and 'assisted living cost evanston il' give a family at the point of choosing, and which of them does /assisted-living-evanston/ (position 71) lack that a neutral guide could give? Read today, through a sub-agent: aplaceformom.com Evanston assisted living and memory care pages; carescout.com Evanston assisted living page (Seniorly now redirects there); seniorliving.…",
+     "result": "Lens competitors, 19 Dec 2026. Question: what changed since 4 Dec (F632) in who meets North Shore families at the point of choosing, and how they reach and earn. Read today (sub-agent, web): three placement-advisor franchises cover the North Shore (one new office in 2026), all 'no cost to families', none states who pays; their route is professionals (a referral-partners pitch to discharge planners) and chamber membership; the Palatine not-for-profit is grant-funded; no Illinois placement-agency law found (not conclusive). Candidates: (a) family page on how free placement services are paid and…",
      "marker": null
     },
     "markets": {
@@ -68430,6 +68436,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-19T17:45Z",
+     "run": "cse_014eaiSdXErLDMmfRRrHcWJK",
+     "lens": "competitors",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 2,
+     "quick": true,
+     "result": "Lens competitors, 19 Dec 2026. Question: what changed since 4 Dec (F632) in who meets North Shore families at the point of choosing, and how they reach and earn. Read today (sub-agent, web): three placement-advisor franchises cover the North Shore (one new office in 2026), all 'no cost to families', none states who pays; their route is professionals (a referral-partners pitch to discharge planners) and chamber membership; the Palatine not-for-profit is grant-funded; no Illinois placement-agency law found (not conclusive). Candidates: (a) family page on how free placement services are paid and what to ask: owner decision (touches how the guide earns), recorded in the private table, not built; (b) discharge-planner route: already ledger DISCHARGE, reads 24 and 26 Dec; (c) chamber listings: need the owner (fee, his name). Nothing built. Note: ops/research/lab-competitors-placement-advisors-2026-12-19.md."
+    },
     {
      "utc": "2026-12-19T17:13Z",
      "run": "cse_014eaiSdSdnh2f6vbxP6drrN",
@@ -69168,17 +69186,6 @@
      "beyond_cadence": true,
      "minutes": 11,
      "result": "Empty sprint, said plainly (lens objectives, beyond cadence; Q1-2 was taken by an earlier sprint today, ops/research/q1-2-question-gaps-2026-12-14.md). Objective taken: Q1-6 (families and search systems can see who writes and reviews the guide and how it is sourced), whose recorded status (1 Dec: 'no trust elements recorded as live') looked stale. Looked today at the live site: /sourcing/ ('How these guides are researched, written and checked') answers 200; every guide's byline and the home page link it; each guide's Article JSON-LD names the author with url /sourcing/ (read on evanston-who-to-call). So the parts of Q1-6 that need no decision are live; the objective's status line is for the monthly review (strategy-review:202612) to rewrite, not for a sprint. Candidates weighed: (1) add /sourcing/ to sitemap.xml (it is not listed; build-guides.py says 'the sitemap is unchanged' by design): dropped, every page links it, so crawlers already reach it, and 19 PRs were opened today; (2) an Organization or reviewedBy block in the structured data: dropped, it would describe review by a person, which the owner's rule of 9 Dec forbids implying; (3) a Q1-1 'met' record (tour-path counts in every scoreboard row, target 15 Dec): for the monthly review, not a sprint. Nothing built."
-    },
-    {
-     "utc": "2026-12-14T21:39Z",
-     "run": "cse_014eaiSdmBWKYt7NbDMfW3hp",
-     "lens": "competitors",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 11,
-     "result": "Empty sprint, said plainly (lens competitors, beyond cadence; the lens was already looked at four times today, ops/research/competitor-post-click-steps-2026-12-14.md). New question this time: what dated reason to visit now do communities near Evanston and the directories publish in December 2026? Read today (sub-agent, own pages): The Merion (Evanston) 50% off the first two months, 'Must close by December 31st' (no year shown), booked by phone; Trulee Evanston, Three Crowns Park, Arbor Terrace Glenview ('We don't currently have any events scheduled'), Artis Wilmette: no dated reason. A Place for Mom Evanston page: 'Pricing promotion expiring soon' badges on four communities outside Evanston, no terms; CareScout: none; caring.com 403. Holiday open-house hits were 2025 events. Second look (sub-agent, to complete the first): Lincolnwood Place (seminars 'Dec 16' and 'Jan 19', no year, no tour offer), The Lodge of Northbrook, Brookdale Northbrook, Mather: no dated 2026/2027 reason to visit; Chestnut Square only a 2025 listing; caring.com 403. 0 of 9 communities show a dated reason beyond The Merion's discount. So the practice seen is a year-end move-in discount with a deadline; the guide's honest form of it, the move-in specials guide (what to check before you sign), is already built (PR #308, in package #321). Nothing else to build: no community runs a dated tour event to point families at, and ranking or promoting a community's offer is outside the limits. Proposal unchanged: rest this lens until PJ05 and PJ15 tags are read (17 to 28 Dec)."
     }
    ],
    "lenses": [
@@ -69329,9 +69336,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 2,
-    "empty_minutes": 1,
-    "last_utc": "2026-12-19T17:13Z",
+    "empty_streak": 3,
+    "empty_minutes": 3,
+    "last_utc": "2026-12-19T17:45Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
