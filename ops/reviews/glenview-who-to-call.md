@@ -97,3 +97,4 @@ Independent reader, commit 7e7ecc18 on claude/glenview-who-to-call, clone at /tm
 
 Corrections verified
 Reader: agent in cse_014eaiSc3BrfGhbM3BfgiVHF
+Corrections applied: claude/glenview-who-to-call 0ae8504c, 2026-12-19, cse_014eaiSc3BrfGhbM3BfgiVHF (IDPH complaint line for assisted living, the gap the Lincolnwood reader found)
