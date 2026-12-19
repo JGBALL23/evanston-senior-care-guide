@@ -511,21 +511,6 @@
    "priority": 2,
    "found_utc": "2026-12-18T12:23Z",
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
-  },
-  {
-   "id": "ACQ-1360",
-   "key": "forms-page-when-a-lawyer-20261218",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "supervisor",
-   "priority": 1,
-   "task": "ACT ON THE LAW OFFICE'S ANSWER OF 18 DEC. An Evanston estate-planning attorney answered our question 'what do families most often get wrong before they reach you?' (thread of tag em-1217r2; thanked by the supervising session at 22:04Z on 18 Dec: stage no further email to that office). His points are an informed reader's view, NOT facts to print: (1) families wait too long; (2) do-it-yourself wills and powers of attorney are often signed or witnessed incorrectly and fail when they are needed; (3) in his reading the Illinois statutory short form power of attorney for health care restricts the withdrawal of life-sustaining treatment more than most people want; (4) lawyers are hard to reach, so a family should look for one who takes a first call or offers a free consultation, and careful drafting costs money. DO, as one review pull request against main for the live guide illinois-advance-directive-power-of-attorney: (a) a short passage on what the free forms do and do not do and when a lawyer is worth asking, each sentence from an official source read that day; (b) the signing formalities in plain words (who must witness, who may not) for the health care power of attorney and, in one sentence, for a will, from the statute itself (755 ILCS 45/4-5.1 and 4-10; 755 ILCS 5/4-3); (c) check that the page's free legal aid entry still holds, and add how to find a lawyer who offers a first consultation ONLY if an official referral service's own page says so (a bar association's own page for its own service passes the owner's SOURCE RULE of 15 Dec); (d) VERIFY point (3) at the source before a word of it reaches the page: read what the current statutory form (755 ILCS 45/4-10) offers on life-sustaining treatment and whether the person may write their own instructions; report in the pull request what the statute says in its own words; never write that the form is too restrictive, and never give legal advice. No attorney's name, no firm's name and no fee of a named business in the repository or on the page. Read the General Assembly's pages the way check-citations.sh does; if they cannot be read, name each passage in the pull request so that the supervising session, which can read them, checks it before the merge.",
-   "evidence": "The attorney's answer of 18 Dec 2026 01:00Z in the thread of em-1217r2 (ops/state.json actions P-em-1217r2). The guide is the page offered to his office on 17 Dec for callers it cannot take on. A page that says honestly when free forms are not enough is one a law office can hand on.",
-   "expected_tour_acquisition_value": "Indirect: a planning page a local law office is willing to pass to callers; families who plan ahead are the ones who later choose care.",
-   "executor": "worker (review pull request)",
-   "done_when": "one review pull request against main for that guide, every added sentence read at its official source that day and an independent reader's verdict; or a written verdict per point saying where the page already covers it or why no official source supports it.",
-   "status": "ready",
-   "found_utc": "2026-12-18T22:14Z"
   }
  ],
  "completed": [
@@ -35745,6 +35730,94 @@
    "lesson": "A town page reopens a town group whose rule is 'about this town only'; the operator confirms the rule on the day.",
    "done_utc": "2026-12-18T21:44Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1361",
+   "key": "verify-live:illinois-advance-directive-power-of-attorney:a9ef3dc",
+   "task": "Verify the corrections to illinois-advance-directive-power-of-attorney (commit a9ef3dc on claude/advance-directive-forms-lawyer-20261219, ACQ-1360)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "evidence": "commit a9ef3dc",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-19T00:51Z",
+   "result": "Independent reader agent checked every sentence a9ef3dc changed: 7 of 8 hold at source and scope (755 ILCS 45/4-10 quotes, 5/4-3 will rule, Legal Aid Chicago probate line, property-POA link). Reopened the witness bullet: it gave only the 4-5.1 list, narrower than the state form's own witness statement ('not related to the principal, the agent, or the successor agent(s) by blood, marriage, or adoption'). Fixed in 53445a6; second check queued as ACQ-1362. Reader: agent in cse_014eaiSbVdJnvMW64ogwy5Pf.",
+   "verdicts": [
+    "reopened: witness bullet scope"
+   ],
+   "sources": [
+    "ftp.ilga.gov 755 ILCS 45/4-5.1, 45/4-10, 5/4-3",
+    "IDPH POA form PDF",
+    "legalaidchicago.org eligibility page"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-advance-directive-power-of-attorney.md"
+   },
+   "done_utc": "2026-12-19T00:54Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-1362",
+   "key": "verify-live:illinois-advance-directive-power-of-attorney:53445a6",
+   "task": "Verify the corrected witness bullet on illinois-advance-directive-power-of-attorney (second round, branch claude/advance-directive-forms-lawyer-20261219, ACQ-1360)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "evidence": "reader check 2026-12-19 reopened a9ef3dc",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-19T00:54Z",
+   "result": "Second-round independent reader check of 53445a6 (witness bullet): quotation FOUND, form statement and 755 ILCS 45/4-5.1 extras at same scope; 'Corrections verified'. Reader: agent in cse_014eaiSbVdJnvMW64ogwy5Pf.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-advance-directive-power-of-attorney.md"
+   },
+   "done_utc": "2026-12-19T00:56Z"
+  },
+  {
+   "id": "ACQ-1360",
+   "key": "forms-page-when-a-lawyer-20261218",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "priority": 1,
+   "task": "ACT ON THE LAW OFFICE'S ANSWER OF 18 DEC. An Evanston estate-planning attorney answered our question 'what do families most often get wrong before they reach you?' (thread of tag em-1217r2; thanked by the supervising session at 22:04Z on 18 Dec: stage no further email to that office). His points are an informed reader's view, NOT facts to print: (1) families wait too long; (2) do-it-yourself wills and powers of attorney are often signed or witnessed incorrectly and fail when they are needed; (3) in his reading the Illinois statutory short form power of attorney for health care restricts the withdrawal of life-sustaining treatment more than most people want; (4) lawyers are hard to reach, so a family should look for one who takes a first call or offers a free consultation, and careful drafting costs money. DO, as one review pull request against main for the live guide illinois-advance-directive-power-of-attorney: (a) a short passage on what the free forms do and do not do and when a lawyer is worth asking, each sentence from an official source read that day; (b) the signing formalities in plain words (who must witness, who may not) for the health care power of attorney and, in one sentence, for a will, from the statute itself (755 ILCS 45/4-5.1 and 4-10; 755 ILCS 5/4-3); (c) check that the page's free legal aid entry still holds, and add how to find a lawyer who offers a first consultation ONLY if an official referral service's own page says so (a bar association's own page for its own service passes the owner's SOURCE RULE of 15 Dec); (d) VERIFY point (3) at the source before a word of it reaches the page: read what the current statutory form (755 ILCS 45/4-10) offers on life-sustaining treatment and whether the person may write their own instructions; report in the pull request what the statute says in its own words; never write that the form is too restrictive, and never give legal advice. No attorney's name, no firm's name and no fee of a named business in the repository or on the page. Read the General Assembly's pages the way check-citations.sh does; if they cannot be read, name each passage in the pull request so that the supervising session, which can read them, checks it before the merge.",
+   "evidence": "The attorney's answer of 18 Dec 2026 01:00Z in the thread of em-1217r2 (ops/state.json actions P-em-1217r2). The guide is the page offered to his office on 17 Dec for callers it cannot take on. A page that says honestly when free forms are not enough is one a law office can hand on.",
+   "expected_tour_acquisition_value": "Indirect: a planning page a local law office is willing to pass to callers; families who plan ahead are the ones who later choose care.",
+   "executor": "worker (review pull request)",
+   "done_when": "one review pull request against main for that guide, every added sentence read at its official source that day and an independent reader's verdict; or a written verdict per point saying where the page already covers it or why no official source supports it.",
+   "status": "done",
+   "found_utc": "2026-12-18T22:14Z",
+   "result": "Review PR #419 against main for the live guide illinois-advance-directive-power-of-attorney. (a) New section on what the free state form does and does not do, from 755 ILCS 45/4-10 (broad grant incl. life-sustaining measures; optional statements; limitations section; health care only; other forms need no witness; notice suggests asking an attorney). (b) Witness bullet: form's own statement plus 4-5.1's physician assistant and corporate-operator rule (the page had omitted the PA); will signing from 755 ILCS 5/4-3. (c) Legal Aid Chicago entry re-read: holds. Bar referral service not added: its host is not in OWN_SERVICE_SOURCES (gate change = owner decision for the package). (d) Statute's words reported in the PR: the form grants power to withdraw life-sustaining measures and lets the person write limits; nothing printed on restrictiveness. Two reader rounds: reopened once, then verified. Checks: test 837/837, check-guides 9589/0, new ILGA citations 200.",
+   "verdicts": [
+    "a: added",
+    "b: added + correction",
+    "c: holds; referral service needs owner decision on source host",
+    "d: statute verified, reported in PR"
+   ],
+   "sources": [
+    "ftp.ilga.gov 755 ILCS 45/4-5.1, 45/4-10, 5/4-3 (19 Dec 2026)",
+    "IDPH POA form PDF",
+    "legalaidchicago.org How We Help and eligibility pages (web fetch, 19 Dec 2026)",
+    "chicagobar.org/lrs (read, not cited)"
+   ],
+   "lesson": "The state form's witness statement is wider than 755 ILCS 45/4-5.1 (any relative by blood, marriage or adoption); a witness list quoted from the statute alone narrows what the form asks.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#419"
+   },
+   "done_utc": "2026-12-19T00:56Z"
   }
  ],
  "blocked": [],
@@ -35755,7 +35828,7 @@
   "picked": "ACQ-1359 done",
   "why": "Worked: Celebrate Skokie post prepared; revenue recommendation (private table) verified and handed to the owner; stopped: no-worthwhile-work; resume: next sweeps 00:58Z or owner answers"
  },
- "last_verified_action": "ACQ-1359 done 2026-12-18T21:44Z: Post text P-SKOKIE prepared for Celebrate Skokie (public, about 8.6K members, never posted to; rule read 12 Dec: posts about Skokie only). It points to the Sko…",
+ "last_verified_action": "ACQ-1360 done 2026-12-19T00:56Z: Review PR #419 against main for the live guide illinois-advance-directive-power-of-attorney. (a) New section on what the free state form does and does not do, …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36813,9 +36886,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbVdJnvMW64ogwy5Pf",
-   "utc": "2026-12-19T00:41Z",
+   "utc": "2026-12-19T00:56Z",
    "since_utc": "2026-12-19T00:41Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "productive_min": 4,
+   "deliverables": [
+    "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
+    "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
+    "pr:#419"
+   ],
+   "time_s": {
+    "tasks": 888,
+    "planning": 28
+   },
+   "mark_utc": "2026-12-19T00:56:16Z",
+   "current": {
+    "what": "plan:search",
+    "since_utc": "2026-12-19T00:54Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-18T20:31Z"
@@ -45734,9 +45822,9 @@
     ],
     "owner_open": 15,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-18T21:14Z",
-    "last_plan_result": "18 Dec 21:2xZ: Search Console read unchanged (16 Dec); compounding report (ACQ-1356) shows older pages ~133 impr/page vs ~47; untested OTHER-LANGUAGES added as evidence-first experiment ACQ-1358. No new SC data for page fixes.",
-    "last_plan_run": "cse_014eaiSdMeQ3pJxGPh5sBwvH"
+    "last_planned_utc": "2026-12-19T00:54Z",
+    "last_plan_result": "Looked at the Search Console read in this session's payload (read 16 Dec, 16 Nov-13 Dec; same read SC3/ACQ-1258 already worked): the largest gap, does-medicare-pay-for-senior-care (1,631 impressions, 0 clicks, pos 37.9), has PR #410 pending and its title already names the query; va-caregiver title …",
+    "last_plan_run": "cse_014eaiSbVdJnvMW64ogwy5Pf"
    },
    {
     "id": "technical",
@@ -45805,9 +45893,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     399
+     399,
+     419
     ],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-18T21:14Z",
     "last_plan_result": "18 Dec 21:2xZ: ledger read; untested EMPLOYER-ELDERCARE-PAGES has no task; added as experiment ACQ-1357 (screen ten staff caregiving pages). Other partnership candidates rest on reads due 24/26 Dec.",
@@ -46200,6 +46289,7 @@
    }
   ],
   "log": [
+   "2026-12-19T00:54Z search +0: Looked at the Search Console read in this session's payload (read 16 Dec, 16 Nov-13 Dec; same read SC3/ACQ-1258 already worked): the largest gap, does-medicare…",
    "2026-12-18T21:43Z distribution +1: Read ledger FB-LINK-POSTS (exhausted-market; reopen when a town page gives a local landing), venues in state.json (12 Dec rule reads), ACQ-848/1073 waits. Pass…",
    "2026-12-18T21:14Z search +1: 18 Dec 21:2xZ: Search Console read unchanged (16 Dec); compounding report (ACQ-1356) shows older pages ~133 impr/page vs ~47; untested OTHER-LANGUAGES added as…",
    "2026-12-18T21:14Z partnerships +1: 18 Dec 21:2xZ: ledger read; untested EMPLOYER-ELDERCARE-PAGES has no task; added as experiment ACQ-1357 (screen ten staff caregiving pages). Other partnership …",
@@ -46238,8 +46328,7 @@
    "2026-12-18T01:00Z search +0: 18 Dec 2026: GSC 16 Nov-13 Dec (Make read 16 Dec) checked for ladder gaps without a queued or recent task: Medicare/assisted-living cluster on does-medicare-pa…",
    "2026-12-18T01:00Z build +2: 18 Dec 2026: DEMAND.md Open on drafts holds 3 worker-added topics; two open >30h without the 6 AM routine writing them (transportation 9cf784f 16 Dec 12:54Z; s…",
    "2026-12-18T00:29Z search +1: 18 Dec 00:5xZ via lab look: GSC read 16 Dec; memory-care cluster held by PR #378, Medicare/VA under measurement; new: BAP plate-fee amount gap (ACQ-1309, waiti…",
-   "2026-12-17T23:59Z conversion +0: 18 Dec 00:0xZ: outcomes 28d: 6 tour-form views, 5 assessment starts, 2 checklist opens, all under the 30-visitor step threshold; tour form/assessment held to t…",
-   "2026-12-17T23:59Z demand +0: 18 Dec 00:0xZ: DEMAND.md ## Open on drafts holds three topics (paratransit, stroke after rehab, parent refuses help), the cap of three; ACQ-1207/1236/1237/1257…"
+   "2026-12-17T23:59Z conversion +0: 18 Dec 00:0xZ: outcomes 28d: 6 tour-form views, 5 assessment starts, 2 checklist opens, all under the 30-visitor step threshold; tour form/assessment held to t…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
