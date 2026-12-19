@@ -38063,9 +38063,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdL6tATui7s6AMhz5r",
-   "utc": "2026-12-19T21:11Z",
+   "utc": "2026-12-19T21:12Z",
    "since_utc": "2026-12-19T21:11Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "current": {
+    "what": "plan:technical",
+    "since_utc": "2026-12-19T21:12Z"
+   },
+   "time_s": {
+    "planning": 95
+   },
+   "mark_utc": "2026-12-19T21:12:35Z"
   },
   "monitor": {
    "last_utc": "2026-12-19T20:43Z"
@@ -47701,9 +47709,9 @@
     ],
     "owner_open": 6,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-19T16:24Z",
-    "last_plan_result": "19 Dec 16:5xZ: no new evidence since the 14:58Z full crawl (sitemap 123 all 200, 190 internal links 200); the one technical item found this session, #423 left in package/out though #427 supersedes it, was fixed in the loop file (ACQ-1397). Nothing added.",
-    "last_plan_run": "cse_014eaiSbAmVTEHoTwGd3NgvX"
+    "last_planned_utc": "2026-12-19T21:12Z",
+    "last_plan_result": "19 Dec 21:2xZ: evidence = the full live crawl of all 124 sitemap URLs at 19:18Z today (all 200, one h1, self-canonical) and no deploy since; the one structural defect known (shared hand-edited lists making build PRs collide, 15 left out of #424) is already ACQ-1390 (dupe by key). Nothing new passed…",
+    "last_plan_run": "cse_014eaiSdL6tATui7s6AMhz5r"
    },
    {
     "id": "conversion",
@@ -48149,6 +48157,7 @@
    }
   ],
   "log": [
+   "2026-12-19T21:12Z technical +0: 19 Dec 21:2xZ: evidence = the full live crawl of all 124 sitemap URLs at 19:18Z today (all 200, one h1, self-canonical) and no deploy since; the one structural…",
    "2026-12-19T20:13Z partnerships +0: 19 Dec ~20:30Z: checked IDPH home services page today (200; no P.A. 104-0666 flyer or licence check yet), so ACQ-1401 keeps its 5 Jan date; ANSWER-TO-PLACEMENT…",
    "2026-12-19T20:13Z search +0: 19 Dec ~20:30Z: read page one for 'memory care Evanston IL' today (national directories + City Dementia Friendly page) against decision-search-map gaps 1-10: t…",
    "2026-12-19T19:18Z build +0: 19 Dec 19:3xZ: 31 build PRs already wait unshipped (re-cut row #426 open; #429-#431 opened today); no new Search Console read, reply or merge since the 16:23Z …",
@@ -48187,8 +48196,7 @@
    "2026-12-18T20:29Z search +0: 18 Dec 20:3xZ: payload carries the same Search Console read of 2026-12-16T19:11Z already in the scoreboard and planned at 17:27Z, 19:28Z and 19:57Z; 15 search …",
    "2026-12-18T20:29Z distribution +0: 18 Dec 20:3xZ: first by 28-day outcomes (Facebook 34). since_last.py: nothing changed in ops files since 20:00Z end; Gmail after:2026/12/18 -in:sent shows no m…",
    "2026-12-18T19:57Z search +0: 18 Dec 20:0xZ: routine-fire payload carries the Search Console read of 2026-12-16T19:11Z, already in the scoreboard (5,405 impr, 22 clicks); no newer read, no …",
-   "2026-12-18T19:57Z demand +0: 18 Dec 20:0xZ: DEMAND.md ## Open on drafts holds 3 topics (refuses-help, lease-break, winter-alone): at the limit of three, so no entry can be added; payload G…",
-   "2026-12-18T19:28Z conversion +0: 18 Dec 19:3xZ: metrics last_utc still 08:58Z (no new monitor window); 28 days: 6 tour-form views, 5 assessment starts, 0 inquiries, same as the 15:31Z pass; no…"
+   "2026-12-18T19:57Z demand +0: 18 Dec 20:0xZ: DEMAND.md ## Open on drafts holds 3 topics (refuses-help, lease-break, winter-alone): at the limit of three, so no entry can be added; payload G…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
