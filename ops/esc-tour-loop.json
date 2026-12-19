@@ -512,64 +512,64 @@
    "found_utc": "2026-12-19T12:40Z"
   },
   {
-   "id": "ACQ-1376",
-   "task": "Verify the corrections to who-to-call-assisted-living-line",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:who-to-call-assisted-living-line:c0b8f36b",
-   "priority": 1,
-   "evidence": "commit c0b8f36b on claude/who-to-call-assisted-living-line (PR #423)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-19T12:40Z"
-  },
-  {
-   "id": "ACQ-1377",
-   "task": "Verify the corrections to lincolnwood-who-to-call",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:lincolnwood-who-to-call:ed435d32",
-   "priority": 1,
-   "evidence": "correction commit ed435d32 on claude/lincolnwood-who-to-call (PR #422)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-19T12:42Z"
-  },
-  {
-   "id": "ACQ-1378",
+   "id": "ACQ-1380",
    "task": "Verify the corrections to glenview-who-to-call",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:glenview-who-to-call:8114260e",
+   "key": "verify:glenview-who-to-call:0274a32a+749ae9cb",
    "priority": 1,
-   "evidence": "correction commit 8114260e on claude/glenview-who-to-call (PR #420)",
+   "evidence": "commits 0274a32a and 749ae9cb (#420)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-19T12:42Z"
+   "found_utc": "2026-12-19T12:45Z"
   },
   {
-   "id": "ACQ-1379",
+   "id": "ACQ-1381",
+   "task": "Verify the corrections to lincolnwood-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:lincolnwood-who-to-call:2e3d9bb2+3bd7ec0b",
+   "priority": 1,
+   "evidence": "commits 2e3d9bb2 and 3bd7ec0b (#422)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-19T12:45Z"
+  },
+  {
+   "id": "ACQ-1382",
    "task": "Verify the corrections to rogers-park-west-ridge-who-to-call",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:rogers-park-west-ridge-who-to-call:bba61000",
+   "key": "verify:rogers-park-west-ridge-who-to-call:467ef5c0+814566fd",
    "priority": 1,
-   "evidence": "correction commit bba61000 on claude/rogers-park-west-ridge-who-to-call (PR #421)",
+   "evidence": "commits 467ef5c0 and 814566fd (#421)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-19T12:42Z"
+   "found_utc": "2026-12-19T12:45Z"
+  },
+  {
+   "id": "ACQ-1383",
+   "task": "Verify the corrections to who-to-call-assisted-living-line",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:who-to-call-assisted-living-line:6086fb91+0033e106",
+   "priority": 1,
+   "evidence": "commits 6086fb91 and 0033e106 (#423)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-19T12:45Z"
   }
  ],
  "completed": [
@@ -36192,6 +36192,90 @@
     "ref": "ops/reviews/rogers-park-west-ridge-who-to-call.md"
    },
    "done_utc": "2026-12-19T12:42Z"
+  },
+  {
+   "id": "ACQ-1377",
+   "task": "Verify the corrections to lincolnwood-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:lincolnwood-who-to-call:ed435d32",
+   "priority": 1,
+   "evidence": "correction commit ed435d32 on claude/lincolnwood-who-to-call (PR #422)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-19T12:42Z",
+   "result": "Reader agent checked ed435d32 (lincolnwood): IDPH 24/7 line, SLP line, both Rescue Rangers rates hold; quotecheck 17/17; Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/lincolnwood-who-to-call.md"
+   },
+   "done_utc": "2026-12-19T12:45Z"
+  },
+  {
+   "id": "ACQ-1378",
+   "task": "Verify the corrections to glenview-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:glenview-who-to-call:8114260e",
+   "priority": 1,
+   "evidence": "correction commit 8114260e on claude/glenview-who-to-call (PR #420)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-19T12:42Z",
+   "result": "Reader agent checked 8114260e (glenview): IDPH 24/7 line and SLP line hold; quotecheck 23/23; Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/glenview-who-to-call.md"
+   },
+   "done_utc": "2026-12-19T12:45Z"
+  },
+  {
+   "id": "ACQ-1379",
+   "task": "Verify the corrections to rogers-park-west-ridge-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:rogers-park-west-ridge-who-to-call:bba61000",
+   "priority": 1,
+   "evidence": "correction commit bba61000 on claude/rogers-park-west-ridge-who-to-call (PR #421)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-19T12:42Z",
+   "result": "Reader agent reopened bba61000 (rogers park): short answer dropped the complaints page's weekday hours; reworded on all three town pages to give both (814566fd, 749ae9cb, 3bd7ec0b) with the form-scope fix of the #423 reader; final check follows.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/rogers-park-west-ridge-who-to-call.md"
+   },
+   "done_utc": "2026-12-19T12:45Z"
+  },
+  {
+   "id": "ACQ-1376",
+   "task": "Verify the corrections to who-to-call-assisted-living-line",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:who-to-call-assisted-living-line:c0b8f36b",
+   "priority": 1,
+   "evidence": "commit c0b8f36b on claude/who-to-call-assisted-living-line (PR #423)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-19T12:40Z",
+   "result": "Three reader agents checked c0b8f36b (#423): evanston publish-ready; morton-grove and skokie flagged the weekday-only hours (fixed 6086fb91) and skokie the registry-wide scope of the form's list (fixed 0033e106 on all six pages); skokie footer dates the page 15 Dec, the new sentence carries its own 19 Dec read date. Final check follows.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/who-to-call-assisted-living-line.md"
+   },
+   "done_utc": "2026-12-19T12:45Z"
   }
  ],
  "blocked": [],
@@ -36202,7 +36286,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only"
  },
- "last_verified_action": "ACQ-1374 done 2026-12-19T12:42Z: Reader agent reopened the check of rogers-park-west-ridge-who-to-call: IDPH hotline given as weekday-only though the cited complaint form says 'Available 24 ho…",
+ "last_verified_action": "ACQ-1376 done 2026-12-19T12:45Z: Three reader agents checked c0b8f36b (#423): evanston publish-ready; morton-grove and skokie flagged the weekday-only hours (fixed 6086fb91) and skokie the reg…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -37260,13 +37344,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc3BrfGhbM3BfgiVHF",
-   "utc": "2026-12-19T12:42Z",
+   "utc": "2026-12-19T12:45Z",
    "since_utc": "2026-12-19T12:11Z",
    "stock_ready_start": 106,
    "time_s": {
-    "tasks": 1905
+    "tasks": 2096
    },
-   "mark_utc": "2026-12-19T12:42:45Z",
+   "mark_utc": "2026-12-19T12:45:56Z",
    "productive_min": 19,
    "deliverables": [
     "pr:PR #384 commit 6707a31",
@@ -37280,7 +37364,11 @@
     "review_packet:ops/reviews/lincolnwood-who-to-call.md",
     "verification:ops/reviews/lincolnwood-who-to-call.md",
     "verification:ops/reviews/glenview-who-to-call.md",
-    "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md"
+    "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md",
+    "verification:ops/reviews/lincolnwood-who-to-call.md",
+    "verification:ops/reviews/glenview-who-to-call.md",
+    "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md",
+    "verification:ops/reviews/live/who-to-call-assisted-living-line.md"
    ],
    "current": {
     "what": "ACQ-1375",
