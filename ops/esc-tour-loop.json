@@ -585,21 +585,6 @@
    "found_utc": "2026-12-19T18:32Z",
    "waiting_for": "Merge of PR #431 (the 1 January 2027 page) and PR #430 (2027 home equity limits) with the package, ideally before 1 January. Then (c): one offer of the page, in their own threads, to organisations that answered before, prepared for the supervising session under ANNEX outreach; (d) a 1 February note only to those who said yes.",
    "note": "19 Dec (cse_014eaiSePdF7ueLrr3eM1J2G): (a) audited every page quoting figures that change on 1 Jan: Medicare, Extra Help, MSP, CSRA/CSMNA, SLP and VA figures were already brought up to date by earlier sessions; the one gap, the 2027 federal home equity limit on the house-selling guide, is PR #430 (reader-verified). (b) built as PR #431 (reviewed, 8 corrections plus 5 additions applied, verified)."
-  },
-  {
-   "id": "ACQ-1412",
-   "key": "replay-stock-due-proposal-20261219",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "supervisor",
-   "priority": 3,
-   "task": "THE REPLAY YOUR RULE PROPOSAL NAMES (ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md). The proposal is on the owner's board with the recommendation 'not yet: first the replay'; it is his to approve, and nothing in the helper changes before he does. DO, without touching the live system: run the session log's last 80 sessions through the two changed conditions (stock.due only while a class is outside used_up or a used_up class has reached its reopen date; plan.due only when a lane's named evidence is newer than its last plan pass) and write into that proposal file, under a heading 'Replay of <date>': (1) how many of those sessions would not have been started; (2) how many of the sessions that would not have started built or shipped something, each named with what it built (these are the cost); (3) how many minutes and how many Make operations the others used; (4) what cannot be replayed from the records, said plainly. Where a session's start reasons are not on record, say so and give the bound instead of a guess. No change to ops/loopctl.py, to the procedure or to Make.",
-   "evidence": "The proposal's own section 'How to test it without touching the live system'; 19 Dec: 22 of 28 sessions in 24 hours closed for lack of work with a median of 5 minutes, while 5 of the 23 lab looks in those sessions built something.",
-   "expected_tour_acquisition_value": "None directly. It gives the owner the number he needs to decide a change to when sessions start: usage saved against work that would have been lost.",
-   "executor": "worker (analysis, no change to the helper)",
-   "done_when": "the proposal file holds the replay section with the four counts, or says exactly which of them the records cannot support.",
-   "status": "ready",
-   "found_utc": "2026-12-19T22:10Z"
   }
  ],
  "completed": [
@@ -37010,6 +36995,37 @@
    },
    "done_utc": "2026-12-19T19:15Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1412",
+   "key": "replay-stock-due-proposal-20261219",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "supervisor",
+   "priority": 3,
+   "task": "THE REPLAY YOUR RULE PROPOSAL NAMES (ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md). The proposal is on the owner's board with the recommendation 'not yet: first the replay'; it is his to approve, and nothing in the helper changes before he does. DO, without touching the live system: run the session log's last 80 sessions through the two changed conditions (stock.due only while a class is outside used_up or a used_up class has reached its reopen date; plan.due only when a lane's named evidence is newer than its last plan pass) and write into that proposal file, under a heading 'Replay of <date>': (1) how many of those sessions would not have been started; (2) how many of the sessions that would not have started built or shipped something, each named with what it built (these are the cost); (3) how many minutes and how many Make operations the others used; (4) what cannot be replayed from the records, said plainly. Where a session's start reasons are not on record, say so and give the bound instead of a guess. No change to ops/loopctl.py, to the procedure or to Make.",
+   "evidence": "The proposal's own section 'How to test it without touching the live system'; 19 Dec: 22 of 28 sessions in 24 hours closed for lack of work with a median of 5 minutes, while 5 of the 23 lab looks in those sessions built something.",
+   "expected_tour_acquisition_value": "None directly. It gives the owner the number he needs to decide a change to when sessions start: usage saved against work that would have been lost.",
+   "executor": "worker (analysis, no change to the helper)",
+   "done_when": "the proposal file holds the replay section with the four counts, or says exactly which of them the records cannot support.",
+   "status": "done",
+   "found_utc": "2026-12-19T22:10Z",
+   "result": "Replay written into ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md. 79 starts in the last 80 session records: 17 chained, 27 dated, 35 undated. At all 35 undated starts the previous close also listed backlog discovery and the lab (project discovery) as eligible, so the two changed conditions would have suppressed 0 sessions and 0 deliverables. If widened to the lab and backlog discovery, 17 of the 35 (384 minutes in all) built or shipped something (PRs #386, #388, #392-#398, #424, #426-#428 and research). Make operations per session are not recorded; start reasons and plan-evidence dates are not on record, so the plan.due half cannot be replayed alone.",
+   "verdicts": [
+    "proposal as written: no effect on starts (0 of 35)",
+    "widening to lab and backlog discovery: would cost 17 productive sessions"
+   ],
+   "sources": [
+    "controller/sessions (80 records)",
+    "ops/loopctl.py eligible computation"
+   ],
+   "lesson": "Session records carry no start reasons or Make operations; a replay of eligibility rules can only bound them from the previous close's next_work.",
+   "deliverable": {
+    "type": "research_report",
+    "ref": "ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md"
+   },
+   "done_utc": "2026-12-19T22:12Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -37020,7 +37036,7 @@
   "picked": "none worked; ACQ-1390, ACQ-1402 still waiting (#426, #430, #431 unmerged)",
   "why": "Worked: event waits checked (no change), demand and conversion planned +0, lab look found Google referrals up to 21 on 19 Dec; stopped: no-worthwhile-work; resume: 23:27Z sweep"
  },
- "last_verified_action": "ACQ-1411 done 2026-12-19T19:15Z: Reader checked 608a844 (spousal allowances apply to a parent in long-term care; CSRA once-only): Corrections verified. Review PR opened.",
+ "last_verified_action": "ACQ-1412 done 2026-12-19T22:12Z: Replay written into ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md. 79 starts in the last 80 session records: 17 chained, 27 dated, 35 …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38080,9 +38096,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaVqvvNaxMTe13oqU1",
-   "utc": "2026-12-19T22:11Z",
+   "utc": "2026-12-19T22:12Z",
    "since_utc": "2026-12-19T22:11Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "productive_min": 1,
+   "deliverables": [
+    "research_report:ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md"
+   ],
+   "time_s": {
+    "tasks": 115
+   },
+   "mark_utc": "2026-12-19T22:12:55Z"
   },
   "monitor": {
    "last_utc": "2026-12-19T20:43Z"
