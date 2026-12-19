@@ -36538,10 +36538,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-19T15:00Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
-  "picked": "none",
-  "why": "Worked: demand sweep +0, technical plan +0 (clean live crawl), lab partners empty; stopped: no-worthwhile-work; resume: sweep search-console 18:55Z or a new Search Console read"
+  "utc": "2026-12-19T15:41Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Make payload with the 16 Dec Search Console read)",
+  "picked": "ACQ-1391 done, ACQ-1392 done",
+  "why": "Worked: re-cut row PR #426 (14 stuck PRs from #424, reader-verified); search planned from the 19 Dec Search Console read (UAI: DROP); stopped: no-worthwhile-work; resume: #426 merges or new evidence"
  },
  "last_verified_action": "ACQ-1391 done 2026-12-19T15:40Z: PR #426 (claude/recut-row-20261219, head 51302fda) re-cuts 14 of the 15 pull requests left out of #424 (#394 #395 #397 #398 #400 #404 #405 #406 #414 #416 #417 …",
  "last_stop": {
@@ -37601,25 +37601,147 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbnR7fhhLYKo3GSjsy",
-   "utc": "2026-12-19T15:40Z",
-   "since_utc": "2026-12-19T15:26Z",
-   "stock_ready_start": 106,
-   "time_s": {
-    "planning": 766,
-    "tasks": 104
-   },
-   "mark_utc": "2026-12-19T15:40:30Z",
-   "productive_min": 2,
-   "deliverables": [
-    "verdict:ACQ-1392",
-    "pr:426"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbnR7fhhLYKo3GSjsy",
+    "start_utc": "2026-12-19T15:26Z",
+    "end_utc": "2026-12-19T15:41Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (Make payload with the 16 Dec Search Console read)",
+    "time_by_kind": {
+     "planning": 13,
+     "tasks": 2,
+     "close": 1
+    },
+    "helper": {
+     "calls": 33,
+     "chars": 117162,
+     "status_calls": 2,
+     "status_chars": 46378,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 2
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 44 the": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 26019
+    },
+    "outcome": "Worked: re-cut row PR #426 (14 stuck PRs from #424, reader-verified); search planned from the 19 Dec Search Console read (UAI: DROP); stopped: no-worthwhile-work; resume: #426 merges or new evidence",
+    "done": 2,
+    "changed": 4,
+    "tasks": "ACQ-1391 done, ACQ-1392 done",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-19T18:55Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 1.9,
+    "budget_used_hours_7d": 20.2,
+    "productive_min": 2,
+    "deliverables": [
+     "verdict:ACQ-1392",
+     "pr:426"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "By the numbers (outcomes 28d, 19 Dec read): 112 qualified visitors, 6 tour-form views, 0 inquiries; Search Console 30 clicks on 5,720 impressions at position 32.5, with Evanston choosing queries (assisted living, memory and dementia care in Evanston) at 64-90. What holds the business back is ranking for local choosing searches and turning readers into tour requests, not the number of pages: 28 finished worker pages and 14 re-cut changes (#426) await Joseph's merge. Weighed: more search changes from the new read (done: one task, DROP; the rest already answered or pending), a new guide (DEMAND full; the routine's), more operator emails for 23 Dec, and the Evanston landing page (outside the wo…",
+     "open": {
+      "unshipped work": {
+       "basis": "owner-approval",
+       "why": "The 14 stuck pull requests are re-cut in #426 and verified by an independent reader; #423 waits on a decision whether its Skokie footnote clause may be joined with main's verified one."
+      },
+      "operator stock": {
+       "basis": "needs-evidence",
+       "why": "21 and 22 Dec are full (50 each); 23 Dec, the first short day, is four days off with sessions on 20-22 Dec to fill it, and the replies to Monday's first 50 sends (replies_by_version) are the evidence that should choose …"
+      },
+      "project discovery": {
+       "basis": "owner-approval",
+       "why": "My lab look (channels, with the new Search Console read) found that the Evanston choosing queries can only be won by /assisted-living-evanston/, whose presentation of Westminster Place is Joseph's to change; the next le…"
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "Search was planned this session from the 19 Dec read (+1, worked to a verdict); the other seven lanes were planned +0 today and nothing newer than that read has arrived."
+      },
+      "backlog discovery": {
+       "basis": "low-value",
+       "why": "The fallback avenues would re-read the evidence the lanes were planned from today: the read is used, DEMAND Open is full, every publish-ready packet is in an open pull request, the technical backlog is in #426."
+      }
+     }
+    },
+    "considered": "search +1 (new GSC read); build/demand full (DEMAND Open 3); publish all in open PRs; technical: #426 opened, #423 needs decision; distribution/partnerships/conversion planned +0 today, no new evidence; stock 106 ready through 22 Dec; lab channels look",
+    "resume_when": "#426 merges (then ACQ-1390 and #423's decision), or the next scheduled sweep search-console 18:55Z",
+    "sweep_due_left": [],
+    "sessions_24h": 25,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-19T15:41Z",
+      "run": "cse_014eaiSbnR7fhhLYKo3GSjsy",
+      "explorations": 0,
+      "avenue_classes": [],
+      "tasks_added": 0,
+      "skipped": "the avenues would re-read the evidence every lane was planned from today (stop statement)",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "channels"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 10,
+     "empty_minutes": 3,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "unshipped work: 1 verified pull requests cannot merge until they are cut again from main (#423)",
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens channels",
+     "planning: build, publish, demand, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeY5EwnRaEpbtxneZS",
     "start_utc": "2026-12-19T14:56Z",
@@ -46454,114 +46576,11 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSfGDmSH9g4WMMfmaAd",
-    "start_utc": "2026-12-16T14:03Z",
-    "end_utc": "2026-12-16T14:23Z",
-    "launch": "completion of cse_014eaiSf1z1gpkkL6sswfrSW",
-    "time_by_kind": {
-     "discovery": 6,
-     "tasks": 15,
-     "discovery: nothing found": 0,
-     "close": 0
-    },
-    "helper": {
-     "calls": 88,
-     "chars": 149794,
-     "status_calls": 3,
-     "status_chars": 50991,
-     "refused": 2
-    },
-    "refused_by": {
-     "start (annex not read)": 2
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "fallback",
-      "keep",
-      "review"
-     ],
-     "annex_chars": 32734
-    },
-    "outcome": "Worked: hoarding guide built as PR #358, reviewed, corrected, verified; stroke DEMAND topic; 5 avenues explored, ACQ-1164 ready; stopped: context-full; resume: now for ACQ-1164",
-    "done": 5,
-    "changed": 9,
-    "tasks": "ACQ-1158 done, ACQ-1159 dropped, ACQ-1160 done, ACQ-1161 done, ACQ-1162 done, ACQ-1163 done, ACQ-1164 ready",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-16T15:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.2,
-    "budget_used_hours_7d": 27.2,
-    "productive_min": 13,
-    "deliverables": [
-     "demand_topic:drafts 07f3938",
-     "verdict:PR #339, PR #348",
-     "guide:PR #358",
-     "review_packet:ops/reviews/parent-hoarding-unsafe-home-illinois.md",
-     "correction:6b890ef",
-     "verification:6b890ef"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: two independent-reader passes and a full guide build (build-guides.py, ROUTINE.md, check suites) plus five research avenues. Avenues: needs stroke (+1 DEMAND), channels Oakton/Dementia Friendly Evanston/veterans/VA (0: watch DFE), search AL-to-nursing-home (+1, dropped as near-duplicate of open PRs #339/#348), needs hoarding (+1, built PR #358), needs parent drinking (+1, ACQ-1164 ready). Event waits unchanged (#341, #357 open; ACQ-1009, ACQ-1019 owner). No plan, sweep, frontier, project or package due during the session.",
-    "resume_when": "now: ACQ-1164 is ready for a fresh session; then project step 15:00Z and sweeps from 15:15Z",
-    "sweep_due_left": [],
-    "sessions_24h": 18,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 5,
-     "avenue_classes": [
-      "channels",
-      "needs",
-      "search"
-     ],
-     "tasks_added": 4,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 210,
-     "ready_end": 210,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "ready tasks: ACQ-1164",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-19T15:00Z",
-   "eligible_now": 4,
+   "written_utc": "2026-12-19T15:41Z",
+   "eligible_now": 5,
    "next_due": [
     {
      "utc": "2026-12-19T18:55Z",
@@ -46617,7 +46636,7 @@
    "out": [
     {
      "n": 423,
-     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
+     "why": "not in the re-cut row #426 (19 Dec, ACQ-1391): its skokie-who-to-call figures_except ('the Illinois Department of Public Health&rsquo;s complaint hotline hours, read on 19 December 2026') collides with main's verified ACQ-1328 exception ('North Shore Senior Center&rsquo;s, read on 18 December 2026') in the same footnote sentence; needs a decision whether both clauses may be joined"
     }
    ],
    "excluded": [
@@ -47767,7 +47786,7 @@
    "exhausted_base_hours": 3,
    "exhausted_max_hours": 6,
    "exhausted_until_utc": "",
-   "empty_streak": 1,
+   "empty_streak": 2,
    "log": [
     {
      "utc": "2026-12-18T16:02Z",
@@ -49325,12 +49344,12 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key explored before is accepted and marked as a repeat (say what is new with --new-evidence). Explore records are checks of what exists: they do not open the way to a close for no-worthwhile-work. That close needs one real lab look by this session (project_discovery.how, recorded with project-discover), or --fallback-skipped with the reason, and the stop statement the helper asks for (THE STOP STANDARD, helper 5.1, owner 18 Dec 2026). No rest follows a conclusion (17 Dec 2026, helper v5.0, on the owner's words of that day).",
    "last_conclusion": {
-    "utc": "2026-12-19T03:27Z",
-    "run": "cse_014eaiSaqJU4mCyfGG7hk5Y7",
+    "utc": "2026-12-19T15:41Z",
+    "run": "cse_014eaiSbnR7fhhLYKo3GSjsy",
     "explorations": 0,
     "avenue_classes": [],
     "tasks_added": 0,
-    "skipped": "about 30 minutes left before the operating window closed at 04:00Z; three avenue classes with real page reads do not fit; the next window opens 12:00Z",
+    "skipped": "the avenues would re-read the evidence every lane was planned from today (stop statement)",
     "rest_hours": 0
    },
    "exhausted_base_hours_was": 12,
@@ -73567,5 +73586,5 @@
   },
   "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
  },
- "next_discovery": "Next: sweep search-console at 18:55Z, lab lens channels, monitor at 20:43Z; the 23 Dec Search Console read reopens LOCAL-INTENT, TOWN-PAGES and GEOGRAPHY. Waiting on Joseph: ACQ-848, ACQ-1009, ACQ-1390 (#424 merge), and the needs-owner ledger entries."
+ "next_discovery": "#426 (re-cut row of 14) and #423 (Skokie footnote decision) wait on Joseph; ACQ-1390 starts when #426 merges. Next due: sweep search-console 18:55Z, lens operations 20:28Z; operator stock for 23 Dec (short 44) after Monday replies."
 }
