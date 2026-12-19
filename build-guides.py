@@ -5978,7 +5978,16 @@ GUIDES = [
                 "prohibited from serving as your agent, and state the "
                 "agent's powers, but it need not be witnessed or conform in "
                 "any other respect to the statutory health care power.&rdquo; "
-                "The same notice adds: &ldquo;If you have questions about the "
+                # 19 Dec 2026 (supervising session, package review): the notice's
+                # "need not be witnessed" stands beside 755 ILCS 45/4-5.1(a), read
+                # the same day on ftp.ilga.gov, which asks for a witness on every
+                # health care agency; the guide prints both and takes the safe side.
+                "Section 4-5.1 of the same Act, on who may witness, begins: "
+                "&ldquo;Every health care agency shall bear the signature of a "
+                "witness to the signing of the agency.&rdquo; So have any such "
+                "document witnessed too, and ask a lawyer before relying on a "
+                "form other than the state&rsquo;s. "
+                "The form&rsquo;s notice itself adds: &ldquo;If you have questions about the "
                 "use of any form, you may want to consult your physician, "
                 "other health care provider, and/or an attorney.&rdquo;</p>",
                 "<p>None of the free state forms is a will, and a will has "
