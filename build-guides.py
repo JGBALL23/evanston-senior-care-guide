@@ -25058,14 +25058,15 @@ GUIDES = [
                    "For suspected abuse, neglect or exploitation "
                    "of an older person living in the community, the statewide, "
                    "24-hour Adult Protective Services Hotline is 1-866-800-1409; "
-                   "for a parent in a nursing home, the state&rsquo;s line is the "
-                   "Illinois Department of Public Health&rsquo;s Nursing Home "
-                   "Complaint Hotline, 1-800-252-4343."),
+                   "for a parent in a nursing home or an assisted living facility, "
+                   "the state&rsquo;s line is the Illinois Department of Public "
+                   "Health&rsquo;s complaint hotline, 1-800-252-4343, Monday to "
+                   "Friday 8:30 a.m. to 4:30 p.m."),
         "sources": srcs("glv_senior", "nft_about", "nft_financial",
                         "nft_pantry", "maine_map", "maine_ga", "niles_twp_faq",
                         "niles_twp_social", "glpl_access",
                         "nssc_caregiver", "idoa_helpline", "idoa_aps_program",
-                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+                        "idoa_abuse_reporting", "idph_ccr", "idph_ccr_form", "idoa_ombudsman_regions"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>Village of Glenview Senior Services.</strong> The "
@@ -25120,7 +25121,16 @@ GUIDES = [
                 "line. For a parent in a Supportive Living Program setting, the "
                 "same page gives the Illinois Department of Healthcare and Family "
                 "Services&rsquo; SLP Complaint Hotline, "
-                '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="tel:+18445288444">1-844-528-8444</a>. That page '
+                "names no line for a licensed assisted living facility outside "
+                "the Supportive Living Program. The Illinois Department of "
+                "Public Health&rsquo;s complaint form lists &ldquo;nursing homes, "
+                "skilled nursing homes, licensed facilities for individuals with "
+                "intellectual disability, and assisted living facilities&rdquo; "
+                "among the places its Central Complaint Registry covers, and the "
+                "Department&rsquo;s complaints page gives that registry&rsquo;s "
+                "hotline as 800-252-4343, Monday to Friday 8:30 a.m. to 4:30 "
+                "p.m. "
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
                 "report.</p>",
