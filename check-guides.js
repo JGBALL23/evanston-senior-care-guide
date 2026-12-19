@@ -103,6 +103,12 @@ const PRIMARY_HOSTS = [
   // for the center's own services, contacts, eligibility and programs, and
   // for nothing else. Named under 'Tests changed' in its review pull request.
   "nssc.org",            // North Shore Senior Center, its own programs only
+  // acl.gov added 2026-12-18 by the ESCG worker (ACQ-1347) under the owner's
+  // source rule of 15 Dec 2026: the federal agency that runs the National
+  // Family Caregiver Support Program, cited for that program's own eligible
+  // caregiver groups; no illinois.gov page states them. Named under Tests
+  // changed in its review pull request.
+  "acl.gov",             // ACL, federal caregiver-program rules only
   // skokie.org and nilestownshipgov.com added 2026-12-15 by the ESCG worker
   // (ACQ-914) under the owner's rule of 15 Dec 2026: a government body's own
   // official site for its own services, contacts and eligibility. Both are
@@ -2382,6 +2388,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "opm.gov": "Office of Personnel Management",
     // 17 Dec 2026 (ESCG worker ACQ-1212): chicago.gov joined PRIMARY_HOSTS.
     "chicago.gov": "City of Chicago",
+    "acl.gov": "Administration for Community Living",
   };
   const unnamed = PRIMARY_HOSTS.filter((d) => !NAMED[d] || mt.indexOf(NAMED[d]) === -1);
   check("methodology page names every kind of source the gate lets through", unnamed.length === 0, unnamed.join(" "));
