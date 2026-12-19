@@ -1,0 +1,10 @@
+Lab look (lens open-field), 19 Dec 2026, ESCG worker cse_014eaiSdL6tATui7s6AMhz5r: are new senior living communities opening near Evanston, so that a guide on checking a community that is not open yet could meet families early?
+
+Sources read today: evanstonnow.com (Pioneer Place redevelopment, 16 Nov 2026; re-read by this session: "Three Crowns Park broke ground Monday", "convert 80 now-vacant studio apartments into 21 one- and two-bedroom units", "construction is expected to take around 18 months"); cityofevanston.org weekly City Manager memos of 20 Feb 2026 (1629 Chicago Ave: conversion of a building's independent living units to assisted living, application pending staff review; no later outcome found) and 10 Jul 2026 (Pioneer building, assisted living to independent living); northbrook.il.us board summary of 11 Aug 2026 (preliminary review of an affordable senior living facility at 333 Skokie Blvd, concept only); therecordnorthshore.org 16 Dec 2026 (Wilmette convent site sold to a home developer, senior housing not pursued); dph.illinois.gov assisted living page and the Life Care permit form (permit required for life care contracts; life-safety surveys prior to licensure). ilga.gov refused automated reading (403), so the statute text was not quoted.
+
+Candidates weighed:
+1. A guide "checking a community that is not open yet" (licence, deposit, entrance-fee permit). No new community is opening in the area in 2026-27, so no family near Evanston faces this decision now. Dropped: low value today.
+2. Watching the two Evanston conversions (assisted living capacity added at 1629 Chicago Ave; removed in the Pioneer building). Writing about them names communities' facts beyond the one Evanston list, which is the owner's open line D (ACQ-1398). Not built; noted for that decision.
+3. Northbrook 333 Skokie Blvd affordable senior living: concept stage, unverified detail. Watch: a formal application on the Village's agenda.
+
+Verdict: empty sprint. No test built; nothing in the area makes a pre-opening guide worth a page today. Reopen when a new licensed community in the area files for opening or a 2027 opening is announced.
