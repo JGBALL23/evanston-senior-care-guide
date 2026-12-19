@@ -222,11 +222,6 @@ SRC = {
                       'https://hfs.illinois.gov/medicalproviders/medicaidreimbursement/supportivelivinging.html'),
     "idph_llcs_lookup": ('Illinois Department of Public Health \u2014 Facility Lookup (Assisted Living/Shared Housing Establishment), read 5 Dec 2026',
                          'https://llcs.dph.illinois.gov/s/facility-lookup'),
-    # Line D review 3 (19 Dec 2026): CMS's own pages for the Evanston list.
-    "cms_five_star": ('Centers for Medicare & Medicaid Services \u2014 Five-Star Quality Rating System',
-                      'https://www.cms.gov/medicare/health-safety-standards/certification-compliance/five-star-quality-rating-system'),
-    "cms_five_star_guide": ('Centers for Medicare & Medicaid Services \u2014 Care Compare Nursing Home Five-Star Quality Rating System: Technical Users\u2019 Guide (September 2026)',
-                            'https://www.cms.gov/medicare/provider-enrollment-and-certification/certificationandcomplianc/downloads/usersguide.pdf'),
     "idph_al_div": ('Illinois Department of Public Health \u2014 Assisted Living',
                     'https://dph.illinois.gov/topics-services/health-care-regulation/assisted-living.html'),
     # 2026-11-06, the independent-living guide's Evanston section. Each page
@@ -11248,7 +11243,7 @@ GUIDES = [
                    "own long-term care ombudsman, run by the City, who also helps "
                    "families who are only considering a nursing home."),
         "sources": srcs("msnf", "medicare_snf_hub", "medicare_ltc", "mcompare",
-                        "cms_five_star", "cms_five_star_guide", "idph_nh",
+                        "cms_five_star", "cms_five_star_tug", "idph_nh",
                         "idph_nh_selection", "evanston_ombudsman",
                         "idoa_ombudsman_regions", "hfs_ltss_ltc",
                         "idhs_locator_60201", "idhs_locator_60202",
