@@ -36998,10 +36998,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-19T18:14Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Make API trigger)",
-  "picked": "none",
-  "why": "Worked: planned distribution and partnerships (+0, no new evidence), lab look on objectives (no new project), ledger MODEL updated; stopped: no-worthwhile-work; resume: next Search Console read or 24 Dec reads"
+  "utc": "2026-12-19T19:15Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (payload: GSC read of 16 Dec)",
+  "picked": "ACQ-1398 waiting_on_owner (line D); ACQ-1399 waiting_on_data (host pages unreadable here); ACQ-1400 done (#429); ACQ-1401 waiting_on_data (no official home-care agency list; IDPH flyer); ACQ-1402 waiting_on_owner (merge #430/#431); ACQ-1403 done; ACQ-1404..1411 review/verify done",
+  "why": "Worked: 3 review PRs (#429 adviser guide, #430 2027 home equity, #431 1 Jan 2027 changes), all reader-verified; decision-search map; stopped: context-full; resume: next session"
  },
  "last_verified_action": "ACQ-1411 done 2026-12-19T19:15Z: Reader checked 608a844 (spousal allowances apply to a parent in long-term care; CSRA once-only): Corrections verified. Review PR opened.",
  "last_stop": {
@@ -38061,35 +38061,130 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSePdF7ueLrr3eM1J2G",
-   "utc": "2026-12-19T19:15Z",
-   "since_utc": "2026-12-19T18:41Z",
-   "stock_ready_start": 106,
-   "time_s": {
-    "tasks": 1957,
-    "planning": 52,
-    "lab": 43
-   },
-   "mark_utc": "2026-12-19T19:15:12Z",
-   "deliverables": [
-    "review_packet:ops/reviews/senior-living-adviser-who-pays-illinois.md",
-    "verification:ops/reviews/senior-living-adviser-who-pays-illinois.md",
-    "guide:PR #429",
-    "research_report:ops/research/decision-search-map.md",
-    "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md",
-    "lab:markets built pr:429",
-    "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md",
-    "review_packet:ops/reviews/new-year-changes-older-parents-illinois.md",
-    "verification:ops/reviews/new-year-changes-older-parents-illinois.md",
-    "verification:ops/reviews/new-year-changes-older-parents-illinois.md",
-    "verification:ops/reviews/new-year-changes-older-parents-illinois.md"
-   ],
-   "productive_min": 11
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSePdF7ueLrr3eM1J2G",
+    "start_utc": "2026-12-19T18:41Z",
+    "end_utc": "2026-12-19T19:15Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (payload: GSC read of 16 Dec)",
+    "time_by_kind": {
+     "tasks": 33,
+     "planning": 1,
+     "lab": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 104,
+     "chars": 210602,
+     "status_calls": 5,
+     "status_chars": 101865,
+     "status_file_calls": 1,
+     "status_file_chars": 12354,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 35006
+    },
+    "outcome": "Worked: 3 review PRs (#429 adviser guide, #430 2027 home equity, #431 1 Jan 2027 changes), all reader-verified; decision-search map; stopped: context-full; resume: next session",
+    "done": 11,
+    "changed": 12,
+    "tasks": "ACQ-1398 waiting_on_owner (line D); ACQ-1399 waiting_on_data (host pages unreadable here); ACQ-1400 done (#429); ACQ-1401 waiting_on_data (no official home-care agency list; IDPH flyer); ACQ-1402 waiting_on_owner (merge #430/#431); ACQ-1403 done; ACQ-1404..1411 review/verify done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-19T20:43Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 2.9,
+    "budget_used_hours_7d": 18.7,
+    "productive_min": 11,
+    "deliverables": [
+     "review_packet:ops/reviews/senior-living-adviser-who-pays-illinois.md",
+     "verification:ops/reviews/senior-living-adviser-who-pays-illinois.md",
+     "guide:PR #429",
+     "research_report:ops/research/decision-search-map.md",
+     "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md",
+     "lab:markets built pr:429",
+     "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md",
+     "review_packet:ops/reviews/new-year-changes-older-parents-illinois.md",
+     "verification:ops/reviews/new-year-changes-older-parents-illinois.md",
+     "verification:ops/reviews/new-year-changes-older-parents-illinois.md",
+     "verification:ops/reviews/new-year-changes-older-parents-illinois.md"
+    ],
+    "stop_reason": "context-full",
+    "class": "continuing",
+    "stop": null,
+    "considered": "Event waits ACQ-848/1009/1390 unchanged (#426 open). Ready tasks 1398-1403 all worked. Sweep search-console +0 (19 Dec read used for the map). Lab lens markets: no new project (local demand blocked on owner line D: 141+48 of 302 local impressions). Stock not screened: every class marked used up 13-18 Dec. A browser read of nssc.org was refused by the permission check (not retried). Control row flag: procedure length 33727 vs verified core 28860, tell the supervising session. Filled by: four independent-reader rounds on the 1 January page plus three guide builds.",
+    "resume_when": "Next session at once for remaining due work (monitor 20:43Z, sweeps); Joseph's answer on line D; merges of #429-#431",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "markets",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "retrospective"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "pr:429"
+     ]
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens retrospective",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSf7KVdY2oWw7rKnMMe",
     "start_utc": "2026-12-19T18:12Z",
@@ -47070,126 +47165,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSfFQuzFQiMASjyrWEE",
-    "start_utc": "2026-12-16T19:26Z",
-    "end_utc": "2026-12-16T19:46Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (with Search Console read 2026-12-16T19:11Z)",
-    "time_by_kind": {
-     "projects": 6,
-     "lab": 14,
-     "planning": 0,
-     "close": 0
-    },
-    "helper": {
-     "calls": 31,
-     "chars": 101048,
-     "status_calls": 6,
-     "status_chars": 69513,
-     "refused": 2
-    },
-    "refused_by": {
-     "help: True": 2
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "fallback",
-      "keep"
-     ],
-     "annex_chars": 12572
-    },
-    "outcome": "Worked: 16 Dec Search Console read recorded (5405 impressions, 22 clicks); PJ06 moved (Evanston memory-care page first build 17 Dec); operations proposal; stopped: no-worthwhile-work; resume: ACQ-1072 21:00Z, monitor 21:13Z",
-    "done": 0,
-    "changed": 5,
-    "tasks": "none ready; PJ06 step (waiting to 17 Dec 12:00Z); ACQ-1009 still waiting on owner",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-16T21:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.6,
-    "budget_used_hours_7d": 27.5,
-    "productive_min": 2,
-    "deliverables": [
-     "project:PJ06 build",
-     "lab:search-demand built step:PJ06",
-     "lab:operations built packet:ops/improve/proposals/2026-12-16-status-chars-measured-at-the-reader.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "event wait ACQ-1009: no owner answer recorded, left; lens search-demand: Medicare, VA, nursing-home-Medicare, bed-hold, FIDE, ombudsman, CMS-10106 clusters weighed, only PJ06 moved (new-guide cap 3/day reached by #358-361, fix allowance used by #350,#351,#363-367); angle search-console swept on the same read +0; lens operations: digest kept, measurement proposal filed; monitor not due until 21:13Z; package done today; stock at target",
-    "resume_when": "ACQ-1072 due 21:00Z; monitor 21:13Z; PJ06 build 17 Dec 12:00Z; next Search Console read about 23 Dec",
-    "sweep_due_left": [],
-    "sessions_24h": 19,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-16T19:46Z",
-      "run": "cse_014eaiSfFQuzFQiMASjyrWEE",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "operations",
-       "project": null
-      },
-      {
-       "lens": "search-demand",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 187,
-     "ready_end": 187,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "packet:ops/improve/proposals/2026-12-16-status-chars-measured-at-the-reader.md",
-      "step:PJ06"
-     ]
-    },
-    "next_work": [
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-19T18:14Z",
+   "written_utc": "2026-12-19T19:15Z",
    "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-19T18:55Z",
-     "what": "sweep angle search-console"
-    },
     {
      "utc": "2026-12-19T20:43Z",
      "what": "monitor"
@@ -47209,6 +47190,10 @@
     {
      "utc": "2026-12-20T02:33Z",
      "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-20T04:00Z",
+     "what": "night watch: monitoring pass"
     }
    ]
   },
@@ -74205,5 +74190,5 @@
   },
   "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
  },
- "next_discovery": "Next due: sweep search-console 18:55Z (needs a read newer than 16 Dec), monitor 20:43Z; dated reads 23, 24 and 26 Dec. Waiting on Joseph: lines C and D, Facebook groups, revenue-model questions (private table); #426 and #428 open."
+ "next_discovery": "Due next: monitor 20:43Z; sweeps channel-yield, draft-review, publish-ready. Waiting on Joseph: line D (memory care and named-community records, #418/#384; also unlocks ACQ-1398 and most local search demand), merges of #429, #430, #431 (431 best before 1 Jan), #426 re-cut row (then ACQ-1390)."
 }
