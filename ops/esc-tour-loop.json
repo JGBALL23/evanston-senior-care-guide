@@ -35869,10 +35869,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-19T02:33Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc payload 16 Dec read)",
-  "picked": "ACQ-1363 done",
-  "why": "Worked: live-accuracy check of new main clean (352/352), PUMS read names Polish/Urdu/Spanish as top limited-English 65+ languages; stopped: no-worthwhile-work; resume: 12:00Z window"
+  "utc": "2026-12-19T02:59Z",
+  "event": "Make controller: Make timer: recovery, waiting work, wake time or pickup; gsc read 2026-12-16 (unchanged)",
+  "picked": "none ready; ACQ-848 waiting_on_owner, ACQ-1009 waiting_on_owner (unchanged)",
+  "why": "Worked: one open-field lab look (senior fairs, in-person first-visit routes), nothing new beyond F535/F266; stopped: no-worthwhile-work; resume: Search Console read of 23 Dec, ledger reads 21-26 Dec, or Joseph's answer on ACQ-848/ACQ-1009"
  },
  "last_verified_action": "ACQ-1363 done 2026-12-19T02:32Z: ACS 2019-2023 PUMS (Illinois person file, www2.census.gov, read 19 Dec), persons 65+, survey years 2022-23, PUMAs 17-03107 (Evanston & Niles East) and 17-03108…",
  "last_stop": {
@@ -36931,20 +36931,138 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSchD78Jp6QHFxUrBP3",
-   "utc": "2026-12-19T02:58Z",
-   "since_utc": "2026-12-19T02:56Z",
-   "stock_ready_start": 106,
-   "productive_min": 2,
-   "time_s": {
-    "lab: nothing found": 154
-   },
-   "mark_utc": "2026-12-19T02:58:34Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-18T20:31Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSchD78Jp6QHFxUrBP3",
+    "start_utc": "2026-12-19T02:56Z",
+    "end_utc": "2026-12-19T02:59Z",
+    "launch": "Make timer: recovery, waiting work, wake time or pickup; gsc read 2026-12-16 (unchanged)",
+    "time_by_kind": {
+     "lab: nothing found": 3,
+     "close": 1
+    },
+    "helper": {
+     "calls": 40,
+     "chars": 178449,
+     "status_calls": 3,
+     "status_chars": 94009,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 2
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 44 the": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep"
+     ],
+     "annex_chars": 5857
+    },
+    "outcome": "Worked: one open-field lab look (senior fairs, in-person first-visit routes), nothing new beyond F535/F266; stopped: no-worthwhile-work; resume: Search Console read of 23 Dec, ledger reads 21-26 Dec, or Joseph's answer on ACQ-848/ACQ-1009",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none ready; ACQ-848 waiting_on_owner, ACQ-1009 waiting_on_owner (unchanged)",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-19T04:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 5.3,
+    "budget_used_hours_7d": 21.5,
+    "productive_min": 2,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "class": "searched-nothing",
+    "stop": {
+     "reconsidered": "The binding constraint is still families reaching the tour ask: 6 tour-form views and 0 inquiries in 28 days against 112 qualified visits (34 Facebook, 13 search, 11 referral, 54 other). The Search Console data in this launch is the same 16 Dec read already worked by the passes at 00:54Z, 01:27Z and 02:01Z. Ledger read: running approaches all have dated reads (21, 23, 24, 26, 28, 30 Dec); five need Joseph. Weighed this session: in-person first-visit routes (senior fairs, open houses, trial stays) in an open-field lab look, which found only what F535 and F266 already hold.",
+     "open": {
+      "operator stock": {
+       "basis": "low-value",
+       "why": "Every outreach class is recorded as used up (13-18 Dec, STATUS.stock.used_up), 106 items are ready for 21-23 Dec, and the ledger marks EMAIL-OFFER failed-hypothesis (about one visit per 50-100 sends) and EMAIL-VERIFY-LI…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "One real lab look this session (open-field: senior fairs and in-person first-visit routes; outside hosts read 19 Dec incl. cityofevanston.org, skokieparks.org, ilaging.illinois.gov, patch.com) found nothing beyond F535/…"
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "Three planning passes in the last two hours added nothing from this same 16 Dec Search Console read; the 23 Dec read and the ledger reads of 21-26 Dec are what would change the candidates."
+      },
+      "backlog discovery": {
+       "basis": "low-value",
+       "why": "Fallback avenues (needs, search, channels, quality) were explored 16-18 Dec with 0-1 added each, and none of their evidence has changed since; the operating window also closes at 04:00Z."
+      }
+     }
+    },
+    "considered": "event waits ACQ-848/ACQ-1009: conditions not met; owner_decisions: no new worker entry; plan lanes: same 16 Dec Search Console read as passes at 00:54Z/01:27Z/02:01Z, skipped as needs-evidence; lab open-field: empty sprint; stock: classes used up; frontier not due; package not due; monitor not due (night watch 04:00Z)",
+    "resume_when": "Search Console read of 23 Dec; ledger reads of 21, 24, 26 Dec; Joseph's answer on ACQ-848 or ACQ-1009; operating window reopens 12:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 24,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-19T02:59Z",
+      "run": "cse_014eaiSchD78Jp6QHFxUrBP3",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "open-field",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "experiments"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 6,
+     "empty_minutes": 3,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens experiments",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdsP58kRHKS8BQwg5E",
     "start_utc": "2026-12-19T02:26Z",
@@ -45555,100 +45673,10 @@
      "sweep angles: channel-yield"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbznzf6X2VNtq1UvAW",
-    "start_utc": "2026-12-15T22:11Z",
-    "end_utc": "2026-12-15T22:47Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-09)",
-    "time_by_kind": {
-     "tasks": 36,
-     "close": 0
-    },
-    "helper": {
-     "calls": 35,
-     "chars": 66158,
-     "status_calls": 2,
-     "status_chars": 35477,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "review"
-     ],
-     "annex_chars": 24929
-    },
-    "outcome": "Worked: NSSC caregiver-line correction built as review PR #343 and verified by five independent readers over four rounds; stopped: no-worthwhile-work; resume: sweep channel-yield 00:16Z",
-    "done": 5,
-    "changed": 6,
-    "tasks": "ACQ-1126 done, ACQ-1127 done, ACQ-1128 done, ACQ-1129 done, ACQ-1130 done",
-    "next": "no",
-    "wake_minutes": 59,
-    "next_due_utc": "2026-12-16T00:16Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.6,
-    "budget_used_hours_7d": 26.1,
-    "productive_min": 29,
-    "deliverables": [
-     "pr:PR #343",
-     "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-A.md, -reader-B.md",
-     "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-C.md",
-     "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-D.md",
-     "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-E.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready: ACQ-1126 worked (PR #343) plus verify rounds ACQ-1127..1130; event waits: ACQ-1118 (#341 not merged), ACQ-890/914/1009/1013/1019 waiting on owner/supervisor; plan cooling until 03:49Z; sweeps none due (channel-yield 00:16Z, draft-review/publish-ready 02:55Z, asset-gaps/live-accuracy 03:18Z); fallback resting until 03:53Z; frontier, projects, stock, lab, package not due",
-    "resume_when": "2026-12-16T00:16Z sweep angle channel-yield, or the owner's yes on nssc.org as a source host",
-    "sweep_due_left": [],
-    "sessions_24h": 18,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 210,
-     "ready_end": 210,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-19T02:33Z",
+   "written_utc": "2026-12-19T02:59Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -72614,5 +72642,5 @@
   },
   "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
  },
- "next_discovery": "Next due: sweeps asset-gaps and live-accuracy at 02:38Z, night watch 04:00Z, then the dated town builds ACQ-1307/1308/1323 at 12:00Z (they refill the 23 Dec stock with verify-our-line pools); FAMILIES-FAR-AWAY now running, read at the 23 and 30 Dec Search Console reads. Waiting on Joseph: merges of PRs #418 and #407, ACQ-848 and ACQ-1009 decisions."
+ "next_discovery": "Next: night monitoring pass at 04:00Z; the operating window reopens at 12:00Z (ACQ-1307/1308 at 12:00Z). The Search Console read of 23 Dec and the ledger reads of 21-26 Dec are the next new evidence. Waiting on Joseph: ACQ-848 (after-holiday post slots) and ACQ-1009 (tour-form view tag)."
 }
