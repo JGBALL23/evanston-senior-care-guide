@@ -496,8 +496,10 @@
     "read_when": "The Search Console reads nearest 16 Jan 2027 and 13 Feb 2027.",
     "stop_rule": "CONTINUE and extend to the next towns (Skokie, Wilmette, Glenview, Northbrook) and care types if by 13 Feb either family averages position 30 or better, or the two pages have 10 or more clicks in 28 days. STOP making pages of this kind if both families are still worse than position 50 with the pages indexed: then the lack is outside links, not page content, and the effort goes to earning them."
    },
-   "status": "ready",
-   "found_utc": "2026-12-19T18:32Z"
+   "status": "waiting_on_owner",
+   "found_utc": "2026-12-19T18:32Z",
+   "waiting_for": "Owner line D of the open package (naming communities' State-record facts beyond the one Evanston list, and which establishments show an Alzheimer's Special Care Program; PR #418 already builds that for the Evanston list and is excluded from the package until he answers). Part (a) also changes how Westminster Place is presented on /assisted-living-evanston/ (its row among four on the page that carries the Westminster Place tour link), which ROLE AND LIMITS reserves to him. On 'yes' to D: (b) is #418 plus a memory-care section, (c) links #384's page; (a) needs his explicit yes as a lettered line.",
+   "note": "19 Dec (cse_014eaiSePdF7ueLrr3eM1J2G): checked before building; nothing built, so no duplicate of #418 enters the queue. The 17 Dec IDPH read (ops/research/idph-evanston-al-2026-12.md) holds the facts the page would use."
   },
   {
    "id": "ACQ-1399",
@@ -521,8 +523,11 @@
     "read_when": "The Search Console reads nearest 16 Jan 2027 and 13 Feb 2027.",
     "stop_rule": "CONTINUE with the same two pages for Skokie, Wilmette and Glenview if either search reaches page one or a host links the page. STOP adding pages of this kind if by 13 Feb neither search has moved and no host links; the two pages stay."
    },
-   "status": "ready",
-   "found_utc": "2026-12-19T18:32Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-19T18:32Z",
+   "not_before_utc": "2026-12-20T15:00Z",
+   "waiting_for": "(b) needs the host pages read in a normal browser: North Shore Senior Center's caregiver page (blocks this session; the browser read was refused by the permission check, not retried) and the Evanston Public Library's two event listings (redirect away from this session). The supervising session can read them and add them to ops/research/caregiver-support-evanston-2026-12-19.md; then the page is built. (a) verdict measure-first: the respite page was corrected 15 Dec and already covers what the searcher needs; read its position at the next Search Console read.",
+   "note": "19 Dec (cse_014eaiSePdF7ueLrr3eM1J2G): City of Evanston Dementia Friendly page read today: two memory cafés with day, time and place, a virtual dementia family support group, choir; recorded in ops/research/caregiver-support-evanston-2026-12-19.md. (c) waits on the page."
   },
   {
    "id": "ACQ-1400",
@@ -37865,9 +37870,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSePdF7ueLrr3eM1J2G",
-   "utc": "2026-12-19T18:41Z",
+   "utc": "2026-12-19T18:46Z",
    "since_utc": "2026-12-19T18:41Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "current": {
+    "what": "ACQ-1399",
+    "since_utc": "2026-12-19T18:43Z"
+   },
+   "time_s": {
+    "tasks": 331
+   },
+   "mark_utc": "2026-12-19T18:46:31Z"
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
