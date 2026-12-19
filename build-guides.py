@@ -941,6 +941,8 @@ SRC = {
     # (owner's rule of 15 Dec 2026 on official sites).
     "lw_social": ('Village of Lincolnwood \u2014 Social Services',
                   'https://www.lincolnwoodil.org/270/Social-Services'),
+    "lw_rescue": ('Village of Lincolnwood \u2014 Rescue Rangers',
+                  'https://www.lincolnwoodil.org/433/Rescue-Rangers'),
     "idoa_ombudsman_regions": ('Illinois Department on Aging — Regional Long-Term Care Ombudsman Program contact list',
                                'https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html'),
     # Who to call in Evanston, 2026-11-29.
@@ -25041,12 +25043,14 @@ GUIDES = [
                    "their caregivers to local services. For suspected abuse, "
                    "neglect or exploitation of an older person living in the "
                    "community, the statewide, 24-hour Adult Protective Services "
-                   "Hotline is 1-866-800-1409; for a parent in a nursing home or "
-                   "an assisted living facility, the state&rsquo;s line is the "
-                   "Illinois Department of Public Health&rsquo;s complaint "
-                   "hotline, 1-800-252-4343, Monday to Friday 8:30 a.m. to 4:30 "
-                   "p.m."),
-        "sources": srcs("lw_social", "niles_twp_faq", "niles_twp_social",
+                   "Hotline is 1-866-800-1409; for a parent in a nursing home or a licensed assisted living "
+                   "facility, the state&rsquo;s line is the Illinois Department of "
+                   "Public Health&rsquo;s complaint hotline, 1-800-252-4343, which "
+                   "its complaint form gives as available 24 hours a day, 7 days a "
+                   "week; for a parent in a Supportive Living Program setting, it "
+                   "is the Illinois Department of Healthcare and Family "
+                   "Services&rsquo; SLP Complaint Hotline, 1-844-528-8444."),
+        "sources": srcs("lw_social", "lw_rescue", "niles_twp_faq", "niles_twp_social",
                         "niles_twp_legal", "niles_twp_pantry", "nssc_caregiver",
                         "idoa_helpline", "idoa_aps_program",
                         "idoa_abuse_reporting", "idph_ccr", "idph_ccr_form",
@@ -25097,9 +25101,13 @@ GUIDES = [
                 "skilled nursing homes, licensed facilities for individuals with "
                 "intellectual disability, and assisted living facilities&rdquo; "
                 "among the places its Central Complaint Registry covers, and the "
-                "Department&rsquo;s complaints page gives that registry&rsquo;s "
-                "hotline as 800-252-4343, Monday to Friday 8:30 a.m. to 4:30 "
-                "p.m. "
+                "Department&rsquo;s complaint form gives that registry&rsquo;s "
+                "hotline, 800-252-4343, as &ldquo;Available 24 hours a day - 7 days "
+                "per week&rdquo; and says: &ldquo;If a resident&rsquo;s immediate "
+                "health and/or safety are at risk please call 800-252-4343 to "
+                "speak with an IDPH representative.&rdquo; The Department&rsquo;s "
+                "complaints page lists weekday hours for the same number, Monday "
+                "to Friday 8:30 a.m. to 4:30 p.m. "
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
                 "report.</p>",
@@ -25118,8 +25126,9 @@ GUIDES = [
                 "senior and disabled residents who lack the physical or financial "
                 "ability to complete daily tasks such as shoveling snow, walking "
                 "pets, or bringing out and returning garbage toters.&rdquo; The "
-                "helpers are local middle and high school students; the Village "
-                "says they earn about $12 an hour, the exact amount agreed "
+                "helpers are local middle and high school students; the Village&rsquo;s "
+                "Social Services page says they earn about $12 an hour and its "
+                "Rescue Rangers page says about $10, the exact amount agreed "
                 "between the resident and the student. To hire one, call "
                 '<a href="tel:+18477454717">847-745-4717</a>; the Village says '
                 "you can also register online at lincolnwoodil.org/rescuerangers.</p>",
