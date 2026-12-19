@@ -178,6 +178,12 @@ SRC = {
                      'https://hfs.illinois.gov/medicalproviders/ltss/ltc.html'),
     # Read 13 Dec 2026 (ESCG worker, local-seo lens): for ZIP 60201 the
     # locator lists one Family Community Resource Center, Lincolnwood.
+    # 15 Dec 2026 (ESCG worker ACQ-1132, directory audit): each agency's own
+    # contact page, for its own lines (read that day).
+    "hfs_contacts": ('Illinois HFS \u2014 Medical Programs contacts',
+                     'https://hfs.illinois.gov/medicalclients/medicaidguide/contacts.html'),
+    "idhs_contact": ('Illinois Department of Human Services \u2014 Contact IDHS',
+                     'https://dhs.illinois.gov/page.aspx?item=29757'),
     "idhs_locator_60201": ('Illinois DHS \u2014 Office Locator: Family Community Resource Center for ZIP 60201',
                            'https://dhs.illinois.gov/page.aspx?module=12&officetype=5&county=Cook&zip=60201'),
     "idhs_locator_60202": ('Illinois DHS \u2014 Office Locator: Family Community Resource Center for ZIP 60202',
@@ -8079,6 +8085,8 @@ GUIDES = [
     },
     {
         "slug": "illinois-fide-snp-explained",
+        # 15 Dec 2026 (ESCG worker ACQ-1132, directory audit, after reader check A).
+        "figures_except": "the IDHS Customer Help Line and its hours, read on 15 December 2026",
         "bridge": ("Knowing which plan now handles your parent&rsquo;s Medicare "
                    "and Medicaid coverage is a different question from knowing "
                    "whether the care it arranges is still the right amount of "
@@ -8107,7 +8115,7 @@ GUIDES = [
         "sources": srcs("hfs_mmai_end", "hfs_fide_info", "hfs_fide_enroll",
                         "hfs_managedcare", "hfs_fed_changes_medicare",
                         "hfs_mc_map_2027", "enrollhfs_mdsp",
-                        "enrollhfs_news"),
+                        "enrollhfs_news", "idhs_contact"),
         "body": [
             ("MMAI ended on 31 December 2025", [
                 "<p>Illinois HFS states: &ldquo;The Illinois Medicare-Medicaid "
@@ -8178,11 +8186,18 @@ GUIDES = [
                 "verified right away, 90 days to send current immigration "
                 "documents. If you are unsure of your parent&rsquo;s status, HFS "
                 "lists its Health Benefits Hotline, 1-877-805-5312 (TTY "
-                "1-877-204-1012), and the IDHS Customer Help Line, "
-                "1-800-843-6154 (TTY 1-877-734-7429). It also says "
+                "1-877-204-1012); for questions about case status, benefits, "
+                "services or eligibility, IDHS&rsquo;s own contact page gives its "
+                "Customer Help Line, 1-800-843-6154 (TTY 1-866-324-5553), staffed "
+                "8:30 a.m. to 5 p.m., Monday through Friday, except State "
+                "holidays. HFS also says "
                 "&ldquo;Emergency Medicaid will continue to be available for "
                 "qualifying emergency medical needs regardless of noncitizen "
-                "status.&rdquo;</p>",
+                "status.&rdquo; It pays for treatment of an emergency medical "
+                "condition for people who &ldquo;Meet all Medicaid eligibility "
+                "rules (including income eligibility and Illinois residency) "
+                "except immigration status&rdquo; and present with a qualifying "
+                "medical emergency.</p>",
                 "<p>HFS says a person is not eligible if they are under 21, "
                 "receive developmental disability institutional services or "
                 "take part in the HCBS waiver for Adults with Developmental "
@@ -14747,6 +14762,8 @@ GUIDES = [
     },
     {
         "slug": "assisted-living-money-runs-out-illinois",
+        # 15 Dec 2026 (ESCG worker ACQ-1132, directory audit, after reader check A).
+        "figures_except": "the HFS and IDHS contact lines, read on 15 December 2026",
         "bridge": ("Knowing what happens when the money runs out is a different "
                    "question from knowing which level of care your parent needs "
                    "now."),
@@ -14776,8 +14793,8 @@ GUIDES = [
                    "settings are exempt from the law behind that process."),
         "sources": srcs("medicare_ltc_cov", "hfs_slp", "hfs_slf", "hfs_ltc_clients",
                         "idoa_state_federal_book", "idph_al_itr_form", "hfs_slp_complaint",
-                        "idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman", "hfs_slp_locate", "hfs_slp_cook", "hfs_3191",
-                        "hfs_slp_resident_complaint"),
+                        "idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman", "hfs_slp_locate",
+                        "hfs_slp_cook", "hfs_3191", "hfs_slp_resident_complaint", "hfs_contacts"),
         "body": [
             ("Medicare and most health insurance will not step in", [
                 "<p>Families often hope that when savings run low, Medicare will "
@@ -14852,9 +14869,13 @@ GUIDES = [
                 "nursing home, SLF or home and community-based services.&rdquo; The "
                 "rules are in "
                 '<a href="/guides/illinois-medicaid-look-back-period/">the Illinois '
-                "Medicaid look-back period</a>. For more information, the "
-                "Department on Aging&rsquo;s booklet gives the HFS number as "
-                "<strong>1-800-226-0768</strong> (TTY 1-866-214-8325), and the fact "
+                "Medicaid look-back period</a>. For questions about benefits and "
+                "covered services, HFS&rsquo;s own contacts page gives its Health "
+                "Benefits Hotline as <strong>1-800-226-0768</strong> (TTY "
+                "1-877-204-1012); for questions about, or help with, a Medicaid "
+                "application, the same page gives the Department of Human "
+                "Services Customer Helpline, <strong>1-800-843-6154</strong> (TTY "
+                "1-800-447-6404); and the fact "
                 "sheet gives HFS&rsquo;s Bureau of Long-Term Care as "
                 "<strong>217-782-0545 or 844-528-8444</strong> (toll free).</p>",
             ]),
@@ -22973,8 +22994,8 @@ GUIDES = [
         "sources": srcs("idph_al_div", "idph_alz_page", "medicare_ltc_cov",
                         "medicare_signup_disability", "hfs_slp_hcbs", "hfs_slf",
                         "idoa_ccp", "hfs_pd_waiver", "hfs_aabd_medical",
-                        "hfs_hbwd", "idoa_alz_dementia", "ilcs_pac_5_501a",
-                        "hfs_notice_slp_dcu_u65"),
+                        "hfs_hbwd", "idoa_alz_dementia", "ilcs_pac_5_501a", "hfs_notice_slp_dcu_u65",
+                        "idhs_contact"),
         "body": [
             ("Dementia before 65 is less common, which is why the rules feel built for someone else", [
                 "<p>The Illinois Department of Public Health says that "
@@ -23106,8 +23127,13 @@ GUIDES = [
                 "qualify for it if &ldquo;You are age 65 or older, or blind or "
                 "have a permanent disability&rdquo;, along with income and other "
                 "limits on that page. That page covers this one program, not "
-                "every route into Illinois Medicaid; HFS gives the DHS Help Line, "
-                "1-800-842-1461, for questions about applying. For someone still "
+                "every route into Illinois Medicaid. For questions about case status, "
+                "benefits, services or eligibility, the Department of Human "
+                "Services&rsquo; own contact page gives its Customer Help Line, "
+                "1-800-843-6154 (TTY 1-866-324-5553), staffed 8:30 a.m. to 5 "
+                "p.m., Monday through Friday, except State holidays; HFS&rsquo;s "
+                "program page still gives the DHS Help Line as 1-800-842-1461, "
+                "a number IDHS&rsquo;s own contact page does not give. For someone still "
                 "working, HFS says: &ldquo;If you are an individual with a "
                 "disability, between the ages of 16 and 64 and working, you may "
                 "qualify for HBWD.&rdquo;</p>",

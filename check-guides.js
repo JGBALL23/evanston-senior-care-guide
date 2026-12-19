@@ -602,8 +602,14 @@ check("IL guide: the sources footnote says the listing-website figures did not c
    review date, so its footnote names that exception. Still exact: these 12 guides
    and no other. */
 /* Merged 2026-12-19 (ESCG worker ACQ-1391, re-cut row, #394): union of both sides. Still exact: these 13 guides and no other. */
+/* these 11 guides and no other.
+   Re-cut on main 2026-12-18 (ESCG worker ACQ-1334, PR #344 directory audit of 15 Dec,
+   ACQ-1132): assisted-living-money-runs-out-illinois and illinois-fide-snp-explained
+   also carry contact lines read that day from the running agency's own page. Union
+   of both sides. Still exact: these 13 guides and no other. */
+/* Merged 2026-12-19 (ESCG worker ACQ-1391, re-cut row, #395): union of both sides. Still exact: these 15 guides and no other. */
 check("only the guides listed here carry a footnote exception",
-  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,illinois-benefit-access-program,illinois-home-delivered-meals,illinois-medicaid-long-term-care,illinois-medicare-savings-program,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,medicare-durable-medical-equipment-coverage,parent-belongings-moving-assisted-living-evanston,selling-parents-house-illinois-medicaid,skokie-who-to-call");
+  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,assisted-living-money-runs-out-illinois,illinois-benefit-access-program,illinois-fide-snp-explained,illinois-home-delivered-meals,illinois-medicaid-long-term-care,illinois-medicare-savings-program,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,medicare-durable-medical-equipment-coverage,parent-belongings-moving-assisted-living-evanston,selling-parents-house-illinois-medicaid,skokie-who-to-call");
 check("Skokie who-to-call: the sources footnote dates North Shore Senior Center's figures to 18 December 2026",
   /Every figure on this page was read from the source listed above on 15 December 2026, except North Shore Senior Center&rsquo;s, read on 18 December 2026\./.test(flat(page["skokie-who-to-call"])));
 check("Benefit Access guide: the sources footnote dates the license plate fee figures to 18 December 2026",
