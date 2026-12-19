@@ -490,19 +490,22 @@
    "found_utc": "2026-12-19T15:50Z"
   },
   {
-   "id": "ACQ-1394",
-   "key": "decision-423-footnote-20261219",
-   "workstream": "build",
-   "lane": "build",
-   "source": "supervisor",
+   "id": "ACQ-1396",
+   "task": "Verify the Elderwerks listing on claude/elderwerks-listing-20261219 (commit 844f78a): the section 'Help choosing senior housing' and the footnote changes it made on the six North Shore who-to-call pages",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "followup",
+   "key": "verify:elderwerks-listing:844f78a",
    "priority": 1,
-   "task": "THE DECISION #426 ASKED FOR ON #423 (supervising session, 19 Dec 2026). The Skokie who-to-call page's footnote may name both exceptions in one sentence, joined with 'and', the way the Supportive Living guide's footnote already names two: '..., except North Shore Senior Center's, read on 18 December 2026, and the Illinois Department of Public Health's complaint hotline hours, read on 19 December 2026.' A footnote that says when each figure was read names sources and dates only; joining two true entries rewords no statement of fact, and both dates stay exactly as read. DO: cut #423 again on main after the re-cut row (#426) has merged, or as the last commit of that row if it has not, with figures_except holding both entries in that order and the pinned check in check-guides.js re-pinned to the joined sentence (named under 'Tests changed'); the same join on the Evanston and Morton Grove pages only if they meet the same collision. Nothing else in #423 changes.",
-   "evidence": "Pull request #426, section '#423 is not in this row': main gives skokie-who-to-call the exception 'North Shore Senior Center's, read on 18 December 2026' (ACQ-1328, live since #424) and #423 adds 'the Illinois Department of Public Health's complaint hotline hours, read on 19 December 2026'; build-guides.py takes one figures_except string. The Supportive Living guide's footnote (live since #424) joins two exceptions with ', and'.",
-   "expected_tour_acquisition_value": "Keeps a verified correction (the State's complaint line for a parent in assisted living on three town pages) from waiting another day for a wording question.",
-   "executor": "worker (review pull request)",
-   "done_when": "#423's change is in a review pull request that merges with main, with the joined footnote and the re-pinned check named under Tests changed.",
+   "evidence": "commit 844f78a on claude/elderwerks-listing-20261219 (ACQ-1393)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-19T15:52Z"
+   "found_utc": "2026-12-19T16:16Z"
   }
  ],
  "completed": [
@@ -36563,6 +36566,53 @@
     "ref": "426"
    },
    "done_utc": "2026-12-19T15:40Z"
+  },
+  {
+   "id": "ACQ-1395",
+   "task": "Verify the re-cut of #423 on claude/row-423-20261219 (commit 28d24c7): the sentences it changed in evanston-who-to-call, skokie-who-to-call and morton-grove-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:skokie-who-to-call:28d24c7",
+   "priority": 1,
+   "evidence": "commit 28d24c7 on claude/row-423-20261219 (ACQ-1394)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-19T16:14Z",
+   "result": "An independent reader agent with a fresh context checked commit 28d24c7 on claude/row-423-20261219. quotecheck found every quotation: Evanston 19/19, Skokie 23/23 and Morton Grove 19/19, with no cited page unreadable. It fetched the IDPH complaints page and form itself. The Skokie join keeps both dates as read, and every link exists on main. Corrections verified. Two items stay open and are not defects: the Evanston section line dates the offices' figures to 3, 5 or 8 Dec while the footer says 15 Dec (this predates the commit), and the reader's earlier recommended additions (the IDPH online portal leaves out assisted living; the form's email and fax route).",
+   "verdicts": "Corrections verified",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/who-to-call-assisted-living-line.md"
+   },
+   "done_utc": "2026-12-19T16:17Z"
+  },
+  {
+   "id": "ACQ-1394",
+   "key": "decision-423-footnote-20261219",
+   "workstream": "build",
+   "lane": "build",
+   "source": "supervisor",
+   "priority": 1,
+   "task": "THE DECISION #426 ASKED FOR ON #423 (supervising session, 19 Dec 2026). The Skokie who-to-call page's footnote may name both exceptions in one sentence, joined with 'and', the way the Supportive Living guide's footnote already names two: '..., except North Shore Senior Center's, read on 18 December 2026, and the Illinois Department of Public Health's complaint hotline hours, read on 19 December 2026.' A footnote that says when each figure was read names sources and dates only; joining two true entries rewords no statement of fact, and both dates stay exactly as read. DO: cut #423 again on main after the re-cut row (#426) has merged, or as the last commit of that row if it has not, with figures_except holding both entries in that order and the pinned check in check-guides.js re-pinned to the joined sentence (named under 'Tests changed'); the same join on the Evanston and Morton Grove pages only if they meet the same collision. Nothing else in #423 changes.",
+   "evidence": "Pull request #426, section '#423 is not in this row': main gives skokie-who-to-call the exception 'North Shore Senior Center's, read on 18 December 2026' (ACQ-1328, live since #424) and #423 adds 'the Illinois Department of Public Health's complaint hotline hours, read on 19 December 2026'; build-guides.py takes one figures_except string. The Supportive Living guide's footnote (live since #424) joins two exceptions with ', and'.",
+   "expected_tour_acquisition_value": "Keeps a verified correction (the State's complaint line for a parent in assisted living on three town pages) from waiting another day for a wording question.",
+   "executor": "worker (review pull request)",
+   "done_when": "#423's change is in a review pull request that merges with main, with the joined footnote and the re-pinned check named under Tests changed.",
+   "status": "done",
+   "found_utc": "2026-12-19T15:52Z",
+   "result": "PR #427 against main from claude/row-423-20261219: #423's change (ACQ-1375) cut again as one commit (28d24c7) on the head of the re-cut row #426, so merging #427 carries #426 too. The Skokie footnote and section line join North Shore Senior Center's exception (18 Dec) and IDPH's hotline-hours exception (19 Dec) with 'and'. Tests changed: the pinned footnote-exception list is now both sides united (20 guides, still exact), and the Skokie footnote check is re-pinned to the joined sentence. build: 131 URLs; check-guides 10207/0; test.js 837/837. An independent reader agent found Corrections verified (ACQ-1395). #423 and #426 stay open: the package should carry #427 in place of both.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #427"
+   },
+   "lesson": "Branching a follow-up from the open row's head (the publish-batch pattern) avoids a second re-cut: the PR merges whether or not the row merges first.",
+   "done_utc": "2026-12-19T16:17Z"
   }
  ],
  "blocked": [],
@@ -36573,7 +36623,7 @@
   "picked": "ACQ-1391 done, ACQ-1392 done",
   "why": "Worked: re-cut row PR #426 (14 stuck PRs from #424, reader-verified); search planned from the 19 Dec Search Console read (UAI: DROP); stopped: no-worthwhile-work; resume: #426 merges or new evidence"
  },
- "last_verified_action": "ACQ-1391 done 2026-12-19T15:40Z: PR #426 (claude/recut-row-20261219, head 51302fda) re-cuts 14 of the 15 pull requests left out of #424 (#394 #395 #397 #398 #400 #404 #405 #406 #414 #416 #417 …",
+ "last_verified_action": "ACQ-1394 done 2026-12-19T16:17Z: PR #427 against main from claude/row-423-20261219: #423's change (ACQ-1375) cut again as one commit (28d24c7) on the head of the re-cut row #426, so merging #4…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -37632,9 +37682,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSax3Gp3Wa9aTQuo76Z",
-   "utc": "2026-12-19T16:12Z",
+   "utc": "2026-12-19T16:17Z",
    "since_utc": "2026-12-19T16:12Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "current": {
+    "what": "ACQ-1396",
+    "since_utc": "2026-12-19T16:16Z"
+   },
+   "deliverables": [
+    "verification:ops/reviews/live/who-to-call-assisted-living-line.md",
+    "pr:PR #427"
+   ],
+   "time_s": {
+    "tasks": 320
+   },
+   "mark_utc": "2026-12-19T16:17:20Z"
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
@@ -46948,7 +47010,8 @@
      417,
      420,
      421,
-     422
+     422,
+     427
     ],
     "owner_open": 28,
     "cooldown_until_utc": "",
