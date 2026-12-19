@@ -37539,9 +37539,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeY5EwnRaEpbtxneZS",
-   "utc": "2026-12-19T14:56Z",
+   "utc": "2026-12-19T14:57Z",
    "since_utc": "2026-12-19T14:56Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "productive_min": 0,
+   "time_s": {
+    "planning": 80
+   },
+   "mark_utc": "2026-12-19T14:57:20Z"
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
@@ -47515,9 +47520,9 @@
     "evidence": "The demand lane's evidence: public Q&A sites, forums, community boards and news comment sections (type, venue kind and date only); Search Console queries when available.",
     "output": "Topics committed to DEMAND.md's Open list on drafts, at most three open at once (step 7). Deliverable type demand_topic.",
     "why": "Each topic becomes a guide draft at 6 AM the next morning.",
-    "last_checked_utc": "2026-12-18T14:59Z",
-    "next_check_utc": "2026-12-19T14:59Z",
-    "last_result": "18 Dec 15:2xZ: drafts DEMAND.md ## Open holds 3 topics (help-refusal, Evanston lease before a move, staying home alone in winter) = the three-open limit of the demand lane's output; ACQ-1257 already waits for the next free slot (19 Dec 13:30Z). This run's Search Console payload is the same 16 Dec r…",
+    "last_checked_utc": "2026-12-19T14:57Z",
+    "next_check_utc": "2026-12-20T14:57Z",
+    "last_result": "19 Dec 15:0xZ: drafts DEMAND.md ## Open still holds the same 3 topics (help-refusal, Evanston lease before a move, staying home alone in winter) = the lane's three-open limit; the drafts routine has not moved any to Done since 18 Dec; ACQ-1257 already waits for the next free slot. No new topic can …",
     "last_added": 0,
     "topic_rule": "In force from 7 Dec 2026 (ACQ-703, Search Console week 28 Nov-4 Dec against 21-27 Nov: Illinois-named guides +36%, VA guides +63%, national Medicare-topic guides -62%): take new guide topics where the answer is Illinois's, the VA's or Evanston's to give (a State program, form, right, deadline or office); national Medicare-only questions wait. Ends when the 9 Dec or 16 Dec Make read shows the Medicare-topic family recovering (impressions a week back above the Illinois-named family's) or the Illinois and VA families no longer rising; the next search-console sweep records which."
    },
@@ -47659,6 +47664,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-19T14:57Z demand-questions +0: 19 Dec 15:0xZ: drafts DEMAND.md ## Open still holds the same 3 topics (help-refusal, Evanston lease before a move, staying home alone in winter) = the lane's t…",
    "2026-12-19T14:34Z live-accuracy +0: 19 Dec 14:5xZ: quotecheck --all on main 25d2e8b (build reproduces main byte for byte): 121 guides, all quotations FOUND except 7 guides. None is a source chang…",
    "2026-12-19T14:33Z asset-gaps +0: 19 Dec 14:3xZ: Search Console read unchanged (16 Dec, to 13 Dec; also in this session's launch payload). Re-checked the payload's query clusters with 8+ impres…",
    "2026-12-19T13:28Z operator-next +0: 19 Dec 13:4xZ: read state.json and growth.json changes since 18 Dec 17:32Z. hol-nsh-1218b approved and live 18 Dec (comment 22:10Z), +48h read 20 Dec 22:10Z; f…",
@@ -47717,8 +47723,7 @@
    "2026-12-15T15:18Z asset-gaps +0: 15 Dec 15:20Z: no evidence newer than the 01:35Z pass of this angle and the build plan (same Search Console read of 9 Dec, no new DEMAND evidence, no new chann…",
    "2026-12-15T15:15Z search-console +0: 15 Dec: no Search Console read newer than Make's read of 9 Dec 19:41Z (period 9 Nov-6 Dec) already used on 13 Dec; state.json search_console last checked 18 No…",
    "2026-12-15T14:55Z publish-ready +0: 15 Dec: younger-onset-dementia-care-illinois qualified (publish-ready after corrections, Corrections verified); no open batch (#90 superseded). Ported as publi…",
-   "2026-12-15T14:55Z draft-review +0: 15 Dec: one page on drafts is not on main (younger-onset-dementia-care-illinois) and it has a packet with counts line and Corrections verified; nothing to revi…",
-   "2026-12-15T02:12Z publish-ready +0: 15 Dec: no drafts-only page remains (dementia-evenings-getting-harder-illinois merged to main via PR #298; drafts changed only DEMAND.md since) -> nothing to p…"
+   "2026-12-15T14:55Z draft-review +0: 15 Dec: one page on drafts is not on main (younger-onset-dementia-care-illinois) and it has a packet with counts line and Corrections verified; nothing to revi…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
