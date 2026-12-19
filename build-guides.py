@@ -222,6 +222,9 @@ SRC = {
                       'https://hfs.illinois.gov/medicalproviders/medicaidreimbursement/supportivelivinging.html'),
     "idph_llcs_lookup": ('Illinois Department of Public Health \u2014 Facility Lookup (Assisted Living/Shared Housing Establishment), read 5 Dec 2026',
                          'https://llcs.dph.illinois.gov/s/facility-lookup'),
+    # Line D (19 Dec 2026): the lookup as read for the Line D pages.
+    "idph_llcs_lookup_1219": ('Illinois Department of Public Health \u2014 Facility Lookup (Assisted Living/Shared Housing Establishment), read 19 Dec 2026',
+                              'https://llcs.dph.illinois.gov/s/facility-lookup'),
     # Line D review 2 (19 Dec 2026): the statute on probationary licenses, as in #418.
     "ilga_alsha_40": ('Illinois General Assembly \u2014 210 ILCS 9/40, Assisted Living and Shared Housing Act: Probationary licenses',
                       'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K40.html'),
@@ -25443,7 +25446,7 @@ GUIDES = [
                    "state&rsquo;s record for each. This page does not rank, rate "
                    "or recommend any of them, and the lookup itself is always "
                    "the current record."),
-        "sources": srcs("idph_llcs_lookup", "idph_al_div", "ilga_alsha_40",
+        "sources": srcs("idph_llcs_lookup_1219", "idph_al_div", "ilga_alsha_40",
                         "idph_alz_plan", "medicare_ltc_cov", "hfs_slf"),
         "body": [
             ("The three establishments with an Alzheimer&rsquo;s Special Care Program on the record", [
@@ -25454,7 +25457,7 @@ GUIDES = [
                 "<ul class=\"res__list\">"
                 "<li><strong>Mather Evanston (The)</strong><br>425 Davis St, Evanston, IL 60201<br>Licensee on the record: The Mather Evanston<br>License status on the record: Active<br>License expires: July 21, 2027<br>Units on the record: 10 permanent; 12 Alzheimer&rsquo;s<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: July 28, 2026</li>"
                 "<li><strong>Three Crowns Park</strong><br>2323 McDaniel, Evanston, IL 60201<br>Licensee on the record: Three Crowns Park<br>License status on the record: Active<br>License expires: March 10, 2027<br>Units on the record: 18 Alzheimer&rsquo;s<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: April 7, 2026</li>"
-                "<li><strong>Trulee Evanston</strong><br>1815 Norwood Court, Evanston, IL 60201<br>Licensee on the record: Evanston Opco 1 LLC<br>License status on the record: Probationary (see below)<br>License expires: February 28, 2027<br>Units on the record: 0 permanent; 127 floating; 33 Alzheimer&rsquo;s; 0 independent<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: February 4, 2026</li>"
+                "<li><strong>Trulee Evanston</strong><br>1815 Norwood Court, Evanston, IL 60201<br>Licensee on the record: Evanston Opco 1 LLC<br>License status on the record: Probationary (see below)<br>License expires: February 28, 2027<br>Units on the record: 0 permanent; 127 floating; 33 Alzheimer&rsquo;s; 0 independent<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: February 4, 2026 (under the previous licensee; the current licensee&rsquo;s license began November 1, 2026)</li>"
                 "</ul>",
                 "<p>License status is the word the record showed for the current "
                 "license. Illinois&rsquo;s Assisted Living and Shared Housing Act "
@@ -25519,11 +25522,15 @@ GUIDES = [
                 "licensure program with no federal oversight, as the residents in "
                 "both assisted living and memory care areas are private pay through "
                 "an establishment contract.&rdquo; Medicare does not pay for "
-                "long-term care of this kind. For a family that cannot pay "
-                "privately, Illinois&rsquo; Supportive Living Program, paid through "
-                "Medicaid, has dementia care settings; IDPH&rsquo;s plan says "
-                "&ldquo;There are currently 20 SLP dementia care settings with "
-                "approximately 520 apartments.&rdquo; "
+                "long-term care of this kind. For a parent with a low income who "
+                "cannot pay privately, Illinois&rsquo; Supportive Living Program, an "
+                "alternative to nursing home care, has dementia care settings. For a "
+                "resident covered by Medicaid, Medicaid pays for the services, but "
+                "IDPH&rsquo;s plan says &ldquo;The resident is responsible for paying "
+                "the cost of room and board to the SLP provider,&rdquo; and HFS says "
+                "most residents also pay part of the cost of care from their income. "
+                "IDPH&rsquo;s plan says &ldquo;There are currently 20 SLP dementia care "
+                "settings with approximately 520 apartments&rdquo; in Illinois. "
                 '<a href="/guides/pay-for-memory-care-illinois/">How families pay '
                 "for memory care in Illinois</a> goes through each option.</p>",
             ]),
