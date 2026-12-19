@@ -23561,6 +23561,8 @@ GUIDES = [
         "bridge": ("A list of offices tells you whom to ring; it cannot tell you "
                    "what kind of help your parent needs now."),
         "reviewed": "2026-12-15",
+        # 18 Dec 2026 (ACQ-1328, per ops/reviews/live/skokie-who-to-call.md).
+        "figures_except": "North Shore Senior Center&rsquo;s, read on 18 December 2026",
         "title": "Who to Call in Skokie When a Parent Needs Help",
         "h1": "Who to call in Skokie when an older parent needs help",
         "desc": ("Public offices that help Skokie families with an older "
@@ -23594,7 +23596,7 @@ GUIDES = [
                         "niles_twp_faq", "niles_twp_legal", "niles_twp_pantry",
                         "idoa_helpline", "idoa_aps_program",
                         "idoa_abuse_reporting", "idoa_benefit_access",
-                        "idoa_ombudsman_regions"),
+                        "idoa_ombudsman_regions", "nssc_caregiver"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>Village of Skokie Human Services.</strong> The "
@@ -23660,6 +23662,23 @@ GUIDES = [
                 "&ldquo;may be covered by Illinois Medicaid or Medicare Advantage "
                 "plans&rdquo; and to contact the plan; it says nothing about "
                 "Original Medicare.</p>",
+                # 18 Dec 2026 (ESCG worker ACQ-1328): caregiver line, as on the
+                # Morton Grove page; North Shore Senior Center's own Caregiver
+                # Support page read 18 Dec 2026.
+                "<p><strong>A break for the family caregiver.</strong> North "
+                "Shore Senior Center says the primary caregiver of an older "
+                "adult with physical or cognitive limitations may be eligible "
+                "for respite; among its conditions, the person cared for must "
+                "&ldquo;reside in Evanston, or the townships of Maine, New "
+                "Trier, Niles, or Northfield&rdquo; (Skokie is in Niles "
+                "Township) and must be open to one of the center&rsquo;s care "
+                "coordinators, with a comprehensive care coordination "
+                "assessment in the past 12 months. "
+                "The center says respite &ldquo;can be in-home assistance, adult "
+                "day service for people living with memory loss, or a brief "
+                "stay in a nursing facility.&rdquo; Its Caregiver Support line is "
+                '<a href="tel:+18477846041">847-784-6041</a>, or '
+                "caregiversupport@nssc.org.</p>",
             ]),
             ("Money, benefits and Medicare questions", [
                 "<p><strong>Benefit Access applications.</strong> The Village "
@@ -23723,7 +23742,8 @@ GUIDES = [
                 "<p>For the City of Evanston&rsquo;s own offices next door, see "
                 '<a href="/guides/evanston-who-to-call/">who to call in '
                 "Evanston</a>. Numbers and hours are as printed on each "
-                "office&rsquo;s own page on 15 December 2026; offices can change "
+                "office&rsquo;s own page on 15 December 2026 (North Shore Senior "
+                "Center&rsquo;s caregiver line on 18 December 2026); offices can change "
                 "them, so the sources below link to each page.</p>",
             ]),
         ],
@@ -23853,11 +23873,13 @@ GUIDES = [
                 "&ldquo;at affordable rates&rdquo;; the resident contacts them and "
                 "agrees the work directly. Questions to 847-663-3070.</p>",
                 "<p><strong>A break for the family caregiver.</strong> North "
-                "Shore Senior Center offers respite for a caregiver looking "
-                "after an older adult; among its conditions, the person cared "
-                "for must &ldquo;reside in Evanston, or the townships of Maine, "
-                "New Trier, Niles, or Northfield&rdquo; and have had a care "
-                "coordination assessment with the center in the past 12 months. "
+                "Shore Senior Center says the primary caregiver of an older "
+                "adult with physical or cognitive limitations may be eligible "
+                "for respite; among its conditions, the person cared for must "
+                "&ldquo;reside in Evanston, or the townships of Maine, New "
+                "Trier, Niles, or Northfield&rdquo; and must be open to one of "
+                "the center&rsquo;s care coordinators, with a comprehensive "
+                "care coordination assessment in the past 12 months. "
                 "The center says respite &ldquo;can be in-home assistance, adult "
                 "day service for people living with memory loss, or a brief "
                 "stay in a nursing facility.&rdquo; Its Caregiver Support line is "
