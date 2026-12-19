@@ -110,6 +110,11 @@ const PRIMARY_HOSTS = [
   // official site for its own services, contacts and eligibility. Named under
   // Tests changed in the review pull request.
   "mortongroveil.org",    // Village of Morton Grove programs
+  // villageofwinnetka.org added 2026-12-16 by the ESCG worker (ACQ-1191) under
+  // the owner's source rule of 15 Dec 2026: a public body's official site cited
+  // for its own services (the Fire Department's medication drop-box and sharps
+  // service). Named under 'Tests changed' in its review pull request.
+  "villageofwinnetka.org", // Village of Winnetka, its own services
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
@@ -2299,6 +2304,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "consumerfinance.gov": "Consumer Financial Protection Bureau",
     "hud.gov": "U.S. Department of Housing and Urban Development",
     "nssc.org": "North Shore Senior Center",
+    "villageofwinnetka.org": "Village of Winnetka",
   };
   const unnamed = PRIMARY_HOSTS.filter((d) => !NAMED[d] || mt.indexOf(NAMED[d]) === -1);
   check("methodology page names every kind of source the gate lets through", unnamed.length === 0, unnamed.join(" "));
