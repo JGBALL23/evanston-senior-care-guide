@@ -11299,7 +11299,7 @@ GUIDES = [
                    "and the others below are on a "
                    "<a href=\"/downloads/evanston-who-to-call.pdf\">one-page "
                    "printable sheet</a>."),
-        "sources": srcs("progresscil_home", "progresscil_services", "progresscil_faq",
+        "sources": srcs("idph_ccr", "idph_ccr_form", "progresscil_home", "progresscil_services", "progresscil_faq",
                         "evanston_senior_services", "evanston_senior_resources",
                         "levy_center", "idoa_helpline", "idoa_ccp",
                         "idoa_aps_program", "idoa_abuse_reporting",
@@ -11354,6 +11354,13 @@ GUIDES = [
                 "and for someone in a Supportive Living Program setting to the "
                 "Department of Healthcare and Family Services&rsquo; SLP Complaint "
                 'Hotline, <a href="tel:+18445288444">1-844-528-8444</a>. '
+                "For a parent in a licensed assisted living facility, the Illinois "
+                "Department of Public Health&rsquo;s complaint form lists &ldquo;nursing "
+                "homes, skilled nursing homes, licensed facilities for individuals "
+                "with intellectual disability, and assisted living facilities&rdquo; "
+                "among the places its Central Complaint Registry covers; its "
+                "complaints page, read 19 December 2026, gives that registry&rsquo;s "
+                "hotline as 800-252-4343, Monday to Friday 8:30 a.m. to 4:30 p.m. "
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
                 "report.</p>",
@@ -23586,7 +23593,7 @@ GUIDES = [
                    "home, the state&rsquo;s line is the Illinois Department of "
                    "Public Health&rsquo;s Nursing Home Complaint Hotline, "
                    "1-800-252-4343."),
-        "sources": srcs("skokie_human_services", "skokie_senior_disability",
+        "sources": srcs("idph_ccr", "idph_ccr_form", "skokie_human_services", "skokie_senior_disability",
                         "skokie_reassurance", "skokie_ship",
                         "skokie_benefit_access", "skokie_transportation",
                         "skokie_social_services", "skokie_disability",
@@ -23627,7 +23634,15 @@ GUIDES = [
                 'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
                 '<a href="/guides/illinois-care-facility-complaint/">how to '
                 "report a problem at an Illinois care facility</a> covers that "
-                "line. For deaf and speech-impaired callers the APS page gives "
+                "line. "
+                "For a parent in a licensed assisted living facility, the Illinois "
+                "Department of Public Health&rsquo;s complaint form lists &ldquo;nursing "
+                "homes, skilled nursing homes, licensed facilities for individuals "
+                "with intellectual disability, and assisted living facilities&rdquo; "
+                "among the places its Central Complaint Registry covers; its "
+                "complaints page, read 19 December 2026, gives that registry&rsquo;s "
+                "hotline as 800-252-4343, Monday to Friday 8:30 a.m. to 4:30 p.m. "
+                "For deaf and speech-impaired callers the APS page gives "
                 "Illinois Relay at 711. "
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
@@ -23774,7 +23789,8 @@ GUIDES = [
                         "niles_twp_faq", "niles_twp_social", "niles_twp_legal",
                         "niles_twp_pantry", "nssc_caregiver",
                         "idoa_helpline", "idoa_aps_program",
-                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+                        "idoa_abuse_reporting", "idph_ccr", "idph_ccr_form",
+                        "idoa_ombudsman_regions"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>Village of Morton Grove Family and Senior "
@@ -23816,6 +23832,13 @@ GUIDES = [
                 "same page gives the Illinois Department of Healthcare and Family "
                 "Services&rsquo; SLP Complaint Hotline, "
                 '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                "For a parent in a licensed assisted living facility, the Illinois "
+                "Department of Public Health&rsquo;s complaint form lists &ldquo;nursing "
+                "homes, skilled nursing homes, licensed facilities for individuals "
+                "with intellectual disability, and assisted living facilities&rdquo; "
+                "among the places its Central Complaint Registry covers; its "
+                "complaints page, read 19 December 2026, gives that registry&rsquo;s "
+                "hotline as 800-252-4343, Monday to Friday 8:30 a.m. to 4:30 p.m. "
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
                 "report.</p>",
