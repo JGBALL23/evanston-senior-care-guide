@@ -491,25 +491,6 @@
    "done_when": "one review pull request from claude/recut-row-20261219 against main that GitHub reports mergeable, build and every suite pass, an independent reader confirmed text identity with the old heads, and the old numbers are in controller/package/superseded",
    "status": "ready",
    "found_utc": "2026-12-19T15:29Z"
-  },
-  {
-   "id": "ACQ-1392",
-   "task": "Preadmission screening guide (live, position 10.1 for 'what is a uai screening', 15 impressions, no click; the page never says 'UAI'): find out from official sources whether Illinois uses an assessment called UAI (or a 'Uniform Assessment' tool) in nursing home preadmission screening. If an official Illinois source (HFS, IDoA, Illinois Register) names it, prepare a small review pull request against main adding one sourced sentence (and, only if the source supports it, the term in the description); if the term belongs to another state's process (for example Virginia's Uniform Assessment Instrument), finish with verdict DROP and the source that shows it.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:preadmission-uai-term",
-   "evidence": "ops/research/gsc-2026-12-19-chrome.md (Search Console read of 19 Dec 2026, period 20 Nov-17 Dec): query 'what is a uai screening' 0 clicks, 15 impressions, position 10.1; page /guides/illinois-nursing-home-preadmission-screening/ 2 clicks, 254 impressions, position 10.8; the built page on main has no 'UAI' or 'Uniform Assessment' (grep, 19 Dec 2026).",
-   "expected_tour_acquisition_value": "a page already at the top of page two for a question families ask at the nursing-home/assisted-living decision gets the term searchers use, or a verdict that the query is another state's and needs nothing",
-   "impact": 2,
-   "confidence": 2,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "verdict ACT with a review pull request (one sourced sentence, checked by an independent reader) or DROP with the official source that places the term elsewhere",
-   "score": 4.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-19T15:38Z"
   }
  ],
  "completed": [
@@ -36507,6 +36488,44 @@
     "ref": "PR #424"
    },
    "done_utc": "2026-12-19T14:00Z"
+  },
+  {
+   "id": "ACQ-1392",
+   "task": "Preadmission screening guide (live, position 10.1 for 'what is a uai screening', 15 impressions, no click; the page never says 'UAI'): find out from official sources whether Illinois uses an assessment called UAI (or a 'Uniform Assessment' tool) in nursing home preadmission screening. If an official Illinois source (HFS, IDoA, Illinois Register) names it, prepare a small review pull request against main adding one sourced sentence (and, only if the source supports it, the term in the description); if the term belongs to another state's process (for example Virginia's Uniform Assessment Instrument), finish with verdict DROP and the source that shows it.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:preadmission-uai-term",
+   "evidence": "ops/research/gsc-2026-12-19-chrome.md (Search Console read of 19 Dec 2026, period 20 Nov-17 Dec): query 'what is a uai screening' 0 clicks, 15 impressions, position 10.1; page /guides/illinois-nursing-home-preadmission-screening/ 2 clicks, 254 impressions, position 10.8; the built page on main has no 'UAI' or 'Uniform Assessment' (grep, 19 Dec 2026).",
+   "expected_tour_acquisition_value": "a page already at the top of page two for a question families ask at the nursing-home/assisted-living decision gets the term searchers use, or a verdict that the query is another state's and needs nothing",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "verdict ACT with a review pull request (one sourced sentence, checked by an independent reader) or DROP with the official source that places the term elsewhere",
+   "score": 4.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-19T15:38Z",
+   "result": "DROP. 'UAI' is the Uniform Assessment Instrument of other states, not an Illinois term. Virginia's rule 22VAC40-73-440 (law.lis.virginia.gov, read 19 Dec 2026) says 'All residents of and applicants to assisted living facilities shall be assessed face to face using the uniform assessment instrument'; Kansas and Idaho also name a UAI. Illinois HFS's notice of 14 Feb 2025 'Long Term Care Admission Screening and Assessment Requirements' (read 19 Dec 2026) names the Level I PASRR screen, the Level II assessment, AssessmentPro and the Determination of Need, and no 'UAI' or 'uniform assessment'; a search of illinois.gov for 'UAI' found no long-term care use. Adding the term to the Illinois guide would draw readers from other states and say something no Illinois source says, so no change.",
+   "verdicts": [
+    {
+     "target": "illinois-nursing-home-preadmission-screening: add 'UAI'",
+     "verdict": "DROP",
+     "why": "term not used by Illinois; it is Virginia's (and Kansas's, Idaho's) instrument"
+    }
+   ],
+   "sources": [
+    "https://law.lis.virginia.gov/admincode/title22/agency40/chapter73/section440/",
+    "https://hfs.illinois.gov/medicalproviders/notices/notice.prn250214b.html"
+   ],
+   "lesson": "A near-page-one query can come from another state's vocabulary; check the term against the state's own sources before adding it to a page.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "ACQ-1392"
+   },
+   "done_utc": "2026-12-19T15:39Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -36517,7 +36536,7 @@
   "picked": "none",
   "why": "Worked: demand sweep +0, technical plan +0 (clean live crawl), lab partners empty; stopped: no-worthwhile-work; resume: sweep search-console 18:55Z or a new Search Console read"
  },
- "last_verified_action": "ACQ-1389 done 2026-12-19T14:00Z: Package #424 cut at 14:01Z on claude/package-20261219 (head 05cfdd28, from main 25d2e8b2): 15 verified review PRs merged clean (#393, #396, #399, #401-#403, #4…",
+ "last_verified_action": "ACQ-1392 done 2026-12-19T15:39Z: DROP. 'UAI' is the Uniform Assessment Instrument of other states, not an Illinois term. Virginia's rule 22VAC40-73-440 (law.lis.virginia.gov, read 19 Dec 2026)…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -37576,17 +37595,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbnR7fhhLYKo3GSjsy",
-   "utc": "2026-12-19T15:38Z",
+   "utc": "2026-12-19T15:39Z",
    "since_utc": "2026-12-19T15:26Z",
    "stock_ready_start": 106,
-   "current": {
-    "what": "ACQ-1391",
-    "since_utc": "2026-12-19T15:29Z"
-   },
    "time_s": {
-    "planning": 766
+    "planning": 766,
+    "tasks": 57
    },
-   "mark_utc": "2026-12-19T15:38:46Z"
+   "mark_utc": "2026-12-19T15:39:43Z",
+   "productive_min": 2,
+   "deliverables": [
+    "verdict:ACQ-1392"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
