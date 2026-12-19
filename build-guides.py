@@ -3652,7 +3652,9 @@ GUIDES = [
                 "applicant cannot qualify for a hardship waiver if they are not an "
                 "heir or legatee (named in the Will),&rdquo; and that &ldquo;An "
                 "undue hardship does not exist solely because recovery would "
-                "prevent applicants from receiving an inheritance.&rdquo; For the "
+                "prevent applicants from receiving an inheritance or when the "
+                "hardship was created by using estate planning methods in order "
+                "to avoid estate recovery.&rdquo; For the "
                 "family-business ground it adds that the property must produce "
                 "&ldquo;50% or more of their livelihood.&rdquo;</p>",
                 "<p>Where to send it: HFS&rsquo;s Hardship Waiver page says the "
