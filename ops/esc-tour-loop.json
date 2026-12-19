@@ -37725,19 +37725,17 @@
    "since_utc": "2026-12-19T16:21Z",
    "stock_ready_start": 106,
    "deliverables": [
-    "verdict:PR 423"
+    "verdict:PR 423",
+    "lab:operations built packet:ops/improve/proposals/2026-12-19-unshipped-knows-recut-prs.md"
    ],
    "time_s": {
     "tasks": 47,
     "planning": 88,
-    "lab: nothing found": 46
+    "lab: nothing found": 46,
+    "lab": 45
    },
-   "mark_utc": "2026-12-19T16:24:01Z",
-   "productive_min": 1,
-   "current": {
-    "what": "plan:partnerships",
-    "since_utc": "2026-12-19T16:24Z"
-   }
+   "mark_utc": "2026-12-19T16:24:46Z",
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
@@ -68388,10 +68386,10 @@
      "marker": null
     },
     "operations": {
-     "last_utc": "2026-12-18T20:28Z",
-     "run": "cse_014eaiSf2zYW9xjs1JHX4XE3",
+     "last_utc": "2026-12-19T16:24Z",
+     "run": "cse_014eaiSbAmVTEHoTwGd3NgvX",
      "project": null,
-     "result": "Lens operations, 18 Dec 20:3xZ. Yesterday's change judged: helper v5.0 (no clock of our own, 17 Dec) - kept, it is the owner's rule; today's numbers show its cost: 25 sessions in 24 h, median 9 min, 21 under 30 min, 23 closed no-worthwhile-work, ~174,000 characters read each; the six plan passes 19:08Z-19:57Z all added 0, each re-deriving that no input had moved. Costliest habit: re-planning lanes without first checking whether any input changed. Fixed inside limits: ops/tools/since_last.py (read-only; prints in ~400-1,000 chars what moved since the previous end commit: others' commits, owner…",
+     "result": "19 Dec, lens operations. Yesterday's and today's change judged: the re-cut row (#426) and its follow-on #427 worked (both mergeable clean, verified), keep. The habit that cost most this session: a stuck pull request already replaced by a verified re-cut (#427 for #423) was queued again because the earlier session skipped step (5) of RE-CUT ON MAIN and the helper cannot see the replacement; this session wrote and then withdrew a wrong verdict. Fixed the record (423 into package/superseded, out of package/out) and wrote ops/improve/proposals/2026-12-19-unshipped-knows-recut-prs.md for the super…",
      "marker": null
     },
     "model": {
@@ -68403,6 +68401,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-19T16:24Z",
+     "run": "cse_014eaiSbAmVTEHoTwGd3NgvX",
+     "lens": "operations",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/improve/proposals/2026-12-19-unshipped-knows-recut-prs.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "19 Dec, lens operations. Yesterday's and today's change judged: the re-cut row (#426) and its follow-on #427 worked (both mergeable clean, verified), keep. The habit that cost most this session: a stuck pull request already replaced by a verified re-cut (#427 for #423) was queued again because the earlier session skipped step (5) of RE-CUT ON MAIN and the helper cannot see the replacement; this session wrote and then withdrew a wrong verdict. Fixed the record (423 into package/superseded, out of package/out) and wrote ops/improve/proposals/2026-12-19-unshipped-knows-recut-prs.md for the supervising session (evidence, number, test, undo). No check loosened."
+    },
     {
      "utc": "2026-12-19T16:22Z",
      "run": "cse_014eaiSbAmVTEHoTwGd3NgvX",
@@ -69140,19 +69152,6 @@
      "beyond_cadence": true,
      "minutes": 5,
      "result": "Lens calendar (beyond cadence), built one banked post. Looked outside today with two sub-agent passes (web search and page reads, 14 Dec 2026): (1) dated moments 15 Dec 2026 to 28 Feb 2027 near Evanston beyond the 19 tracked: none confirmed on an opened page (EPL dementia workshop and Evanston Memory Cafe only as recurring patterns in snippets, epl.org/memory-care 404; EPL caregiver group page dated 2025; hfs.illinois.gov SLP resident fact sheet: no 2027 change, already handled by ACQ-213). (2) The county-senior-exemptions moment (no plan on the calendar): Cook County Senior Exemption and Senior Freeze after a move to assisted living; ilga.gov and the Assessor pages refused the sub-agent (403), snippets only. Queued as ACQ-1071, then found it duplicates ACQ-943 (PR #291 merged 13 Dec; the section is live on /guides/independent-living-evanston/, read by curl today) and dropped it. Candidates also weighed in the repo: winter respiratory peak -> discharge (duplicate of banked P-JAN-S12-DISCH), memory cafe organisers (City Senior Services emailed 3 Dec), Lunar New Year (waits on PJ25 read 22 Dec), tax deferral (reminder line only). BUILT: banked post P-TAX-EXEMPT (ops/proposals/P-TAX-EXEMPT-2026-12-14.md, growth.json, NEXT.md): Cook County families keeping a parent's house during an assisted-living move, landing the live exemption section of /guides/independent-living-evanston/, tag fb-<group>-<MMDD>-tax, held until the Assessor posts its 2027 filing period; claims from the live page read today, disclosure_check fb PASS. Better question for this lens: which tracked moment has a live asset but no operator slot or post in its window (the exemption section of #291 for the Assessor's spring filing season is one; dates not yet posted)."
-    },
-    {
-     "utc": "2026-12-14T21:15Z",
-     "run": "cse_014eaiSbFmNTcdtumxVAVtsJ",
-     "lens": "retrospective",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ05"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens retrospective, left for a wider test of a live strategy, said plainly: the record was read four times today and has not changed. What has worked: a named step in front of readers already on a page (PJ05). Looked today outside the repository: Netlify's request log since 09:43Z for guide pages, and the live pages themselves (curl of 37 requested guides, word count from the H1 to the first tour-path link). Eight requested guides had no named step under the short answer; four are decision-stage pages for families choosing care (dementia evenings, Evanston respite, move-in specials, LGBTQ parent); the other four (Medicare GUIDE model, fast appeal, hiring a family caregiver, dental) are benefit pages, left out. Built branch claude/answer-next-visited-1214b (f4164f68), suites pass; PR on 15 Dec."
     }
    ],
    "lenses": [
@@ -69303,9 +69302,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
+    "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-19T16:22Z",
+    "last_utc": "2026-12-19T16:24Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
