@@ -845,6 +845,10 @@ SRC = {
                          'https://ftp.ilga.gov/JCAR/AdminCode/089/089001200H03810R.html'),
     "il_89iac_120_382": ('89 Ill. Adm. Code 120.382 — Resource Disregard (HFS rule)',
                          'https://ftp.ilga.gov/JCAR/AdminCode/089/089001200H03820R.html'),
+    # 18 Dec 2026 (ESCG worker ACQ-451): the Illinois Insurance Code's
+    # claim-denial section for long-term care insurance, read on ftp.ilga.gov.
+    "ilcs_215_351a_9_3": ('215 ILCS 5/351A-9.3 \u2014 Claim denial; explanation (long-term care insurance)',
+                          'https://ftp.ilga.gov/ILCS/Ch%200215/Act%200005/021500050K351A-9.3.html'),
     "il_89iac_120_384": ('89 Ill. Adm. Code 120.384 — Spenddown of Resources (HFS rule)',
                          'https://ftp.ilga.gov/JCAR/AdminCode/089/089001200H03840R.html'),
     "il_89iac_120_385": ('89 Ill. Adm. Code 120.385 — Factors Affecting Eligibility for Long Term '
@@ -9751,6 +9755,10 @@ GUIDES = [
     },
     {
         "slug": "long-term-care-insurance-assisted-living-illinois",
+        # 18 Dec 2026 (ESCG worker ACQ-451): the claim-denial deadline and the
+        # Partnership disregard were read that day, after the review date.
+        "figures_except": ("the 60-day claim-denial deadline in 215 ILCS 5/351A-9.3 and "
+                           "HFS&rsquo;s Partnership rule, read on ftp.ilga.gov on 18 December 2026"),
         "bridge": ("Whether a policy will pay is a separate question from which "
                    "level of care your parent actually needs now."),
         "reviewed": "2026-11-25",
@@ -9770,7 +9778,8 @@ GUIDES = [
                    "their own policy, so the first step is to find it and read "
                    "three parts: who qualifies, where care is covered and when "
                    "payments start."),
-        "sources": srcs("idoi_ltc", "ship_ltc_shoppers_guide", "idoi_complaints", "ship_ltc", "hfs_slp"),
+        "sources": srcs("idoi_ltc", "ship_ltc_shoppers_guide", "idoi_complaints", "ship_ltc", "hfs_slp",
+                        "ilcs_215_351a_9_3", "il_89iac_120_382"),
         "body": [
             ("Start with the policy, not the sales brochure", [
                 "<p>The Department of Insurance tells policyholders to read the "
@@ -9880,6 +9889,15 @@ GUIDES = [
                 "calls by noting the name of the person you speak to, the date of "
                 "the call and a brief summary of the conversation. Keep copies of "
                 "all written communications.&rdquo;</p>",
+                "<p>If the insurer denies the claim, ask in writing why. Illinois "
+                "law, 215 ILCS 5/351A-9.3, says that if a claim under a long-term "
+                "care insurance contract is denied, the issuer, &ldquo;within 60 "
+                "days after receipt of a written request by a policyholder or "
+                "certificate holder or a policyholder's or certificate holder's "
+                "representative&rdquo;, shall &ldquo;provide a written explanation "
+                "of the reasons for the denial&rdquo; and &ldquo;make available all "
+                "information directly related to the denial.&rdquo; Keep a copy of "
+                "the request and note the date it arrived.</p>",
                 "<p>If that does not resolve it, the Department handles complaints "
                 "that &ldquo;may include coverage issues, claim disputes, premiums, "
                 "policy cancellations, refunds, and sales "
@@ -9915,6 +9933,20 @@ GUIDES = [
                 "care at home. The Illinois Department on Aging&rsquo;s SHIP page on "
                 "long-term care insurance lists its Senior HelpLine, "
                 "<strong>1-800-252-8966</strong>.</p>",
+                "<p><strong>If the policy is a Partnership policy.</strong> When HFS "
+                "counts an older person&rsquo;s resources for Medicaid (AABD), its "
+                "rule, 89 Ill. Adm. Code 120.382, disregards &ldquo;Resources equal "
+                "in amount to the benefits paid on behalf of a person under a "
+                "qualified long term care insurance policy&rdquo;, and says "
+                "&ldquo;Policies written in Illinois are approved by the Director "
+                "of the Illinois Department of Insurance under the Qualified Long "
+                "Term Care Insurance Partnership (QLTCIP) program&rdquo;. It adds "
+                "that &ldquo;the extent to which the disregard is applied to a "
+                "resource will depend and may vary with the underlying equity "
+                "value&rdquo; the person holds in it. So if Medicaid may be needed "
+                "later, ask the insurer in writing whether your parent&rsquo;s "
+                "policy is a qualified Partnership policy, and keep a record of "
+                "every benefit it pays.</p>",
                 "<p>If you are still working out whether assisted living is the "
                 "right level of care, the <a href=\"/\">free six-question "
                 "assessment</a> on the home page is a private place to start.</p>",
