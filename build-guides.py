@@ -222,6 +222,9 @@ SRC = {
                       'https://hfs.illinois.gov/medicalproviders/medicaidreimbursement/supportivelivinging.html'),
     "idph_llcs_lookup": ('Illinois Department of Public Health \u2014 Facility Lookup (Assisted Living/Shared Housing Establishment), read 5 Dec 2026',
                          'https://llcs.dph.illinois.gov/s/facility-lookup'),
+    # Line D review 6 (19 Dec 2026): the lookup as read for the community pages.
+    "idph_llcs_lookup_1219": ('Illinois Department of Public Health \u2014 Facility Lookup (Assisted Living/Shared Housing Establishment), read 19 Dec 2026',
+                              'https://llcs.dph.illinois.gov/s/facility-lookup'),
     "idph_al_div": ('Illinois Department of Public Health \u2014 Assisted Living',
                     'https://dph.illinois.gov/topics-services/health-care-regulation/assisted-living.html'),
     # 2026-11-06, the independent-living guide's Evanston section. Each page
@@ -25415,6 +25418,46 @@ GUIDES = [
             ]),
         ],
     },
+    # Line D review 6 (ledger COMMUNITY-NAME; owner, 19 Dec 2026: "Prepare the
+    # widened Line D community comparison pages for my review before
+    # publication."). ESCG worker ACQ-1416, cse_014eaiSdUMUTKoYwk78kDmwj.
+    # IDPH Facility Lookup read 19 Dec 2026. No rating, review or adjective.
+    {
+        "slug": "highlands-evanston-state-record",
+        "reviewed": "2026-12-19",
+        "bridge": ("A license record tells you a community may operate and when the "
+                   "state last surveyed it. It cannot tell you whether its care fits "
+                   "your parent."),
+        "title": "Highlands at Westminster Place, Evanston: The State's Record",
+        "h1": "What does the state's license record show for the Highlands assisted living at 3131 Simpson Street, Evanston?",
+        "desc": "IDPH's license record for Highlands at Westminster Place, Evanston, read 19 Dec 2026: licensee, units, dementia program, surveys, and what to ask.",
+        "intent": "highlands simpson street evanston license / complaints / inspection",
+        "answer": ("<strong>Highlands at Westminster Place is an Assisted Living/Shared Housing Establishment licensed by the Illinois Department of Public Health.</strong> This page gives what IDPH&rsquo;s licensing lookup showed for it on 19 December 2026, field by field, and the dates of the annual licensure surveys on its record. It does not rank, rate or recommend it, and the lookup itself is always the current record."),
+        "sources": srcs("idph_llcs_lookup_1219", "idph_al_div", "ilcs_al_110", "iac_al_1020", "ilcs_alz_15"),
+        "body": [
+            ("The license record, field by field", [
+                "<p>Read from IDPH&rsquo;s Facility Lookup, facility type Assisted Living/Shared Housing Establishment, on 19 December 2026. The record also names an administrator; a person&rsquo;s name is not copied here.</p>",
+                "<ul class=\"res__list\"><li><strong>Name on the record:</strong> Highlands at Westminster Place</li><li><strong>Address:</strong> 3131 Simpson Street, Evanston, IL 60201</li><li><strong>Facility type:</strong> Assisted Living/Shared Housing Establishment</li><li><strong>Facility status:</strong> Active</li><li><strong>Licensee:</strong> Presbyterian Homes</li><li><strong>License status:</strong> Active</li><li><strong>Current license:</strong> April 10, 2026 to April 9, 2027</li><li><strong>Units:</strong> 85 permanent</li><li><strong>Alzheimer&rsquo;s Special Care Program:</strong> No</li></ul>",
+                "<p>The record shows no Alzheimer&rsquo;s Special Care Program for this establishment. Westminster Place&rsquo;s own website lists memory care on its campus; this assisted living record does not say under which license that care is given, so ask which license covers it and check that record too.</p>",
+            ]),
+            ("Annual licensure surveys on the record", [
+                "<p>The record&rsquo;s Surveys tab lists each survey by its exit date and type. These are the surveys whose type includes &ldquo;Annual Licensure Only&rdquo;, newest first:</p>",
+                "<ul class=\"res__list\"><li>June 5, 2025</li><li>July 12, 2023</li></ul>",
+            ]),
+            ("Where IDPH publishes findings, and what it shows here", [
+                "<p>The same tab lists other surveys too, such as investigations of incidents the establishment reported and of complaints, and for some surveys it offers the statement of deficiencies (form 2567) to view. This page does not list, count or summarize them: they need context a page like this cannot give. Open the record yourself, choose the Surveys tab, and read each report in full.</p>",
+                "<p>The law calls for an unannounced state visit to each assisted living establishment every year. Illinois rules also require the establishment to make its most recent survey results, and any statement of correction still in effect, available for review. The rule is written for residents, so a community may not have to show a family before move-in; ask anyway, and ask how each finding was corrected. <a href=\"/guides/check-illinois-inspection-records/\">How to check an Illinois care community&rsquo;s inspection record</a> explains the steps.</p>",
+            ]),
+            ("What the record cannot tell you", [
+                "<p>The record does not show prices, whether an apartment is free, how many staff are on duty at night, how care is planned, or what residents and families think. Memory care is not a separate license: the record says only whether there is an approved Alzheimer&rsquo;s Special Care Program and how many units it lists.</p>",
+                "<p><strong>A note on Westminster Place.</strong> This guide is independently developed by an employee of Westminster Place: the author works at Westminster Place. It is not an official Westminster Place website, and I receive no referral fees from Westminster Place. This page gives the state&rsquo;s record and nothing more, as <a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the state&rsquo;s list of licensed assisted living in Evanston</a> does for all four Evanston establishments.</p>",
+            ]),
+            ("Questions to ask on a visit", [
+                "<ul class=\"res__list\"><li>What is each part of this campus licensed as, and under which name is it on the state&rsquo;s lookup?</li><li>May we see your most recent state survey results and any statement of correction still in effect?</li><li>For memory care: may we see the written disclosure of your dementia program, including staffing, activities and costs?</li><li>What would make a resident have to move out, and how much notice is given?</li><li>What does the contract say my parent will pay, and what changes the price?</li></ul>",
+                "<p>Take the <a href=\"/#tour\">twelve questions to ask on a tour</a> as well; they cover what no state record does.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -25832,7 +25875,9 @@ RELATED = {
     # complaint guide here (the complaint guide keeps four other inbound links).
     "check-illinois-inspection-records": [
         "parent-nursing-home-assisted-living-closing-illinois",
-        "illinois-assisted-living-involuntary-move-out",
+        # 19 Dec 2026 (ESCG worker ACQ-1416): the community page replaces the
+        # involuntary move-out guide (keeps 9 inbound).
+        "highlands-evanston-state-record",
         # 2026-12-03 (ESCG worker, ACQ-393): the move-in steps guide replaces
         # the memory care guide here (memory care keeps 5 inbound).
         # 5 Dec 2026 (ESCG worker ACQ-444): the state's list of licensed
@@ -26246,10 +26291,16 @@ RELATED = {
     # here (it keeps six other inbound links).
     # 13 Dec 2026 (ESCG worker ACQ-939): the LGBTQ parent guide replaces
     # illinois-memory-care-assisted-living here (it keeps six other inbound links).
+    "highlands-evanston-state-record": [
+        "licensed-assisted-living-evanston-idph-list",
+        "check-illinois-inspection-records",
+        "illinois-memory-care-assisted-living"],
     "licensed-assisted-living-evanston-idph-list": [
         "check-illinois-inspection-records",
         "lgbtq-parent-assisted-living-illinois",
-        "assisted-living-medication-help-illinois"],
+        # 19 Dec 2026 (ESCG worker ACQ-1416, Line D review 6): the community
+        # page replaces the medication guide (keeps 2 inbound).
+        "highlands-evanston-state-record"],
     # 6 Dec 2026 (ESCG worker ACQ-484): named from the money-runs-out guide
     # (replacing the Supportive Living guide, which keeps 4 inbound) and the
     # life insurance guide (replacing Medicaid long-term care, which keeps 7).
@@ -27363,6 +27414,10 @@ CARDS = {
         "Medicare's own rules say no to grab bars and stair lifts. What a Medicare Advantage "
         "plan may cover, what the VA's HISA grant pays, and where to ask in "
         "Illinois."),
+    "highlands-evanston-state-record": (
+        "Checking a community",
+        "The state's record for the assisted living at 3131 Simpson Street",
+        "IDPH's license record field by field, the annual licensure surveys on record, and what the record cannot tell you."),
     "licensed-assisted-living-evanston-idph-list": (
         "Checking a community",
         "Which assisted living is licensed in Evanston?",
