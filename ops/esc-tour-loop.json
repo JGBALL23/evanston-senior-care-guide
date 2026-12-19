@@ -35888,10 +35888,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-19T04:00Z",
+  "utc": "2026-12-19T08:43Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-1364 ready (added)",
-  "why": "Worked night watch: site 4/4 OK, 0 tour requests, no new org replies, #384 dirty queued as ACQ-1364; stopped: time (operating window closed 04:00Z); resume: window opens 12:00Z"
+  "picked": "none",
+  "why": "Night watch: monitoring only"
  },
  "last_verified_action": "ACQ-1363 done 2026-12-19T02:32Z: ACS 2019-2023 PUMS (Illinois person file, www2.census.gov, read 19 Dec), persons 65+, survey years 2022-23, PUMAs 17-03107 (Evanston & Niles East) and 17-03108…",
  "last_stop": {
@@ -36950,19 +36950,99 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbswFVSLoSwBCqGFGv",
-   "utc": "2026-12-19T08:43Z",
-   "since_utc": "2026-12-19T08:41Z",
-   "stock_ready_start": 106,
-   "time_s": {
-    "monitor": 122
-   },
-   "mark_utc": "2026-12-19T08:43:02Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbswFVSLoSwBCqGFGv",
+    "start_utc": "2026-12-19T08:41Z",
+    "end_utc": "2026-12-19T08:43Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "monitor": 2,
+     "close": 0
+    },
+    "helper": {
+     "calls": 7,
+     "chars": 40635,
+     "status_calls": 1,
+     "status_chars": 30232,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "monitor"
+     ],
+     "annex_chars": 9811
+    },
+    "outcome": "Night watch: monitoring only",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 197,
+    "next_due_utc": "2026-12-19T12:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.4,
+    "budget_used_hours_7d": 20.4,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "class": "monitor-only",
+    "stop": null,
+    "considered": "Outside the 6 AM-10 PM Chicago window (02:4x Chicago): only the monitoring pass is eligible. Monitor done: site 4/4 200, tiny night traffic, 0 POST, 0 tour requests, 0 new org replies, Search Console read of 16 Dec already recorded, PRs unchanged (#384 dirty with ACQ-1364 queued). Ready tasks, sweeps, planning, frontier and package not eligible until the window opens; waiting on Joseph: ACQ-848, ACQ-1009.",
+    "resume_when": "Window opens 2026-12-19T12:00Z (ACQ-1307, ACQ-1308, ACQ-1323 due; package cut 14:00Z)",
+    "sweep_due_left": [],
+    "sessions_24h": 25,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": "the usage reserve is in its last quarter (kept for monitoring, the daily package and ready tasks)"
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 6,
+     "empty_minutes": 3,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": false
+   },
    {
     "run": "cse_014eaiSbpEFvufhcKwEhhn4Z",
     "start_utc": "2026-12-19T03:56Z",
@@ -45640,101 +45720,12 @@
     },
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSe5ttDu6gQ91snVoTN",
-    "start_utc": "2026-12-16T02:26Z",
-    "end_utc": "2026-12-16T02:28Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "time_by_kind": {
-     "planning": 2,
-     "close": 1
-    },
-    "helper": {
-     "calls": 17,
-     "chars": 70744,
-     "status_calls": 2,
-     "status_chars": 34665,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "monitor",
-      "review"
-     ],
-     "annex_chars": 34740
-    },
-    "outcome": "Worked: draft-review and publish-ready swept (nothing on drafts off main); owner's 15 Dec inbox request applied as a proposal; stopped: no-worthwhile-work; resume: sweeps due 03:18Z",
-    "done": 0,
-    "changed": 3,
-    "tasks": "none; sweeps draft-review +0, publish-ready +0; owner decision 2026-12-15T21:57Z applied",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-12-16T03:18Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.3,
-    "budget_used_hours_7d": 25.8,
-    "productive_min": 2,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "event waits ACQ-1009/1013/1019 waiting on owner or supervisor, ACQ-1118 PR #341 still open; sweep draft-review +0 (78 drafts slugs all on main); sweep publish-ready +0; plan cooling until 03:49Z; fallback resting until 03:53Z; frontier not due; projects none due; stock 210 ready, not due; package next 14:00Z; monitor not due (last 20:44Z); GSC read 2026-12-09 already recorded",
-    "resume_when": "sweep angles asset-gaps and live-accuracy due 2026-12-16T03:18Z",
-    "sweep_due_left": [],
-    "sessions_24h": 16,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 210,
-     "ready_end": 210,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-19T04:00Z",
+   "written_utc": "2026-12-19T08:43Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-19T08:58Z",
-     "what": "night watch: monitoring pass"
-    },
     {
      "utc": "2026-12-19T12:00Z",
      "what": "ACQ-1307"
@@ -45754,6 +45745,10 @@
     {
      "utc": "2026-12-19T12:56Z",
      "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-19T12:56Z",
+     "what": "sweep angle publish-ready"
     }
    ]
   },
@@ -72694,5 +72689,5 @@
   },
   "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
  },
- "next_discovery": "Night watch monitor due 08:58Z; window opens 12:00Z with ACQ-1307, ACQ-1308, ACQ-1323 and ACQ-1364 (refresh dirty PR #384). Waiting on Joseph: owner_review_needed lines A, C and the #384/#418 line; ACQ-848, ACQ-1009."
+ "next_discovery": "Window opens 12:00Z: ACQ-1307, ACQ-1308, ACQ-1323 and ACQ-1364 (refresh #384); package cut 14:00Z. Waiting on Joseph: ACQ-848, ACQ-1009."
 }
