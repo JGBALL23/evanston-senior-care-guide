@@ -36429,10 +36429,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-19T08:43Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Night watch: monitoring only"
+  "utc": "2026-12-19T12:59Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (with GSC read of 16 Dec)",
+  "picked": "ACQ-1364 done; ACQ-1307 done (#420); ACQ-1308 done (#421); ACQ-1323 done (#422); ACQ-1375 done (#423); reviews/verifies ACQ-1365..1374, 1376..1388 done",
+  "why": "Worked: 3 new town who-to-call pages built and reader-verified (PRs #420 Glenview, #421 Rogers Park/West Ridge, #422 Lincolnwood), live-page fix #423 verified, #384 made mergeable; stopped: context-full; resume: 13:30Z items and 14:00Z package cut"
  },
  "last_verified_action": "ACQ-1375 done 2026-12-19T12:59Z: PR #423: one sentence on the live Evanston, Skokie and Morton Grove who-to-call pages giving IDPH's Central Complaint Registry hotline for a parent in licensed…",
  "last_stop": {
@@ -37491,50 +37491,140 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSc3BrfGhbM3BfgiVHF",
-   "utc": "2026-12-19T12:59Z",
-   "since_utc": "2026-12-19T12:11Z",
-   "stock_ready_start": 106,
-   "time_s": {
-    "tasks": 2884
-   },
-   "mark_utc": "2026-12-19T12:59:04Z",
-   "productive_min": 38,
-   "deliverables": [
-    "pr:PR #384 commit 6707a31",
-    "review_packet:ops/reviews/glenview-who-to-call.md",
-    "verification:ops/reviews/glenview-who-to-call.md",
-    "review_packet:ops/reviews/rogers-park-west-ridge-who-to-call.md",
-    "verification:ops/reviews/glenview-who-to-call.md",
-    "guide:PR #420",
-    "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md",
-    "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md",
-    "review_packet:ops/reviews/lincolnwood-who-to-call.md",
-    "verification:ops/reviews/lincolnwood-who-to-call.md",
-    "verification:ops/reviews/glenview-who-to-call.md",
-    "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md",
-    "verification:ops/reviews/lincolnwood-who-to-call.md",
-    "verification:ops/reviews/glenview-who-to-call.md",
-    "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md",
-    "verification:ops/reviews/live/who-to-call-assisted-living-line.md",
-    "verification:ops/reviews/glenview-who-to-call.md",
-    "verification:ops/reviews/lincolnwood-who-to-call.md",
-    "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md",
-    "verification:ops/reviews/live/who-to-call-assisted-living-line.md",
-    "verification:ops/reviews/glenview-who-to-call.md",
-    "verification:ops/reviews/lincolnwood-who-to-call.md",
-    "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md",
-    "verification:ops/reviews/live/who-to-call-assisted-living-line.md",
-    "guide:ops/reviews/rogers-park-west-ridge-who-to-call.md",
-    "guide:ops/reviews/lincolnwood-who-to-call.md",
-    "verification:ops/reviews/live/who-to-call-assisted-living-line.md",
-    "pr:PR #423"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSc3BrfGhbM3BfgiVHF",
+    "start_utc": "2026-12-19T12:11Z",
+    "end_utc": "2026-12-19T12:59Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (with GSC read of 16 Dec)",
+    "time_by_kind": {
+     "tasks": 48,
+     "close": 0
+    },
+    "helper": {
+     "calls": 136,
+     "chars": 168663,
+     "status_calls": 4,
+     "status_chars": 47857,
+     "status_file_calls": 3,
+     "status_file_chars": 33102,
+     "refused": 1
+    },
+    "refused_by": {
+     "start (annex not read)": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 26019
+    },
+    "outcome": "Worked: 3 new town who-to-call pages built and reader-verified (PRs #420 Glenview, #421 Rogers Park/West Ridge, #422 Lincolnwood), live-page fix #423 verified, #384 made mergeable; stopped: context-full; resume: 13:30Z items and 14:00Z package cut",
+    "done": 25,
+    "changed": 6,
+    "tasks": "ACQ-1364 done; ACQ-1307 done (#420); ACQ-1308 done (#421); ACQ-1323 done (#422); ACQ-1375 done (#423); reviews/verifies ACQ-1365..1374, 1376..1388 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-19T13:30Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 0.8,
+    "budget_used_hours_7d": 21.1,
+    "productive_min": 38,
+    "deliverables": [
+     "pr:PR #384 commit 6707a31",
+     "review_packet:ops/reviews/glenview-who-to-call.md",
+     "verification:ops/reviews/glenview-who-to-call.md",
+     "review_packet:ops/reviews/rogers-park-west-ridge-who-to-call.md",
+     "verification:ops/reviews/glenview-who-to-call.md",
+     "guide:PR #420",
+     "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md",
+     "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md",
+     "review_packet:ops/reviews/lincolnwood-who-to-call.md",
+     "verification:ops/reviews/lincolnwood-who-to-call.md",
+     "verification:ops/reviews/glenview-who-to-call.md",
+     "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md",
+     "verification:ops/reviews/lincolnwood-who-to-call.md",
+     "verification:ops/reviews/glenview-who-to-call.md",
+     "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md",
+     "verification:ops/reviews/live/who-to-call-assisted-living-line.md",
+     "verification:ops/reviews/glenview-who-to-call.md",
+     "verification:ops/reviews/lincolnwood-who-to-call.md",
+     "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md",
+     "verification:ops/reviews/live/who-to-call-assisted-living-line.md",
+     "verification:ops/reviews/glenview-who-to-call.md",
+     "verification:ops/reviews/lincolnwood-who-to-call.md",
+     "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md",
+     "verification:ops/reviews/live/who-to-call-assisted-living-line.md",
+     "guide:ops/reviews/rogers-park-west-ridge-who-to-call.md"
+    ],
+    "stop_reason": "context-full",
+    "class": "continuing",
+    "stop": null,
+    "considered": "Ready tasks all worked. Keep: event waits ACQ-848, ACQ-1009 still wait on the supervising session (no applied owner_decisions for worker); rechecks ACQ-1307/1308/1323 set ready and built. Lab lens experiments: no read date reached today (X10 24 Dec, X08 28 Dec, X03 31 Dec). Stock due (106 of 150) not worked: every class listed used_up within the last week. Filled by: 26 independent-reader agent rounds (reviews and re-checks of four PRs across six pages) and their reports.",
+    "resume_when": "2026-12-19T13:30Z (ACQ-1257, sweep operator-next) and the 14:00Z daily package cut",
+    "sweep_due_left": [
+     "draft-review",
+     "publish-ready"
+    ],
+    "sessions_24h": 24,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "experiments"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 6,
+     "empty_minutes": 3,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens experiments",
+     "planning: build, publish, demand, search",
+     "sweep angles: draft-review, publish-ready",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbswFVSLoSwBCqGFGv",
     "start_utc": "2026-12-19T08:41Z",
@@ -46210,123 +46300,35 @@
     },
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSfEAjyF5y8zkn3dVkJ",
-    "start_utc": "2026-12-16T03:11Z",
-    "end_utc": "2026-12-16T03:22Z",
-    "launch": "Make timer: recovery, waiting work, wake time or pickup (gsc read 9 Dec)",
-    "time_by_kind": {
-     "planning": 6,
-     "tasks": 6,
-     "close": 0
-    },
-    "helper": {
-     "calls": 38,
-     "chars": 74662,
-     "status_calls": 2,
-     "status_chars": 34431,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "review"
-     ],
-     "annex_chars": 24929
-    },
-    "outcome": "Worked: PACE guide quotation corrected after Habitat Health changed its page (PR #347, reader-verified); stopped: no-worthwhile-work; resume: window opens 12:00Z",
-    "done": 2,
-    "changed": 5,
-    "tasks": "ACQ-1141 done, ACQ-1142 done",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-12-16T03:53Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.4,
-    "budget_used_hours_7d": 25.8,
-    "productive_min": 11,
-    "deliverables": [
-     "correction:PR #347 (3431f5c)",
-     "verification:ops/reviews/live/illinois-pace-program.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "angle live-accuracy: main moved to 270e32a, quotecheck --all re-run, 1 new NOT FOUND (PACE) -> ACQ-1141/1142 done; angle asset-gaps: +0, no evidence newer than 15 Dec; plan publish +0 (all publish-ready pages already in open PRs), plan build +0 (drafts unchanged, same 9 Dec GSC read); other lanes cooling (demand to 16 Dec 15:52Z, search to 17 Dec 15:18Z, technical to 17 Dec 17:53Z); fallback resting until 03:53Z and window closes 04:00Z; frontier and project discovery not due",
-    "resume_when": "operating window opens 2026-12-16T12:00Z (ACQ-1035, ACQ-1042), package cut 14:00Z; night watch monitoring from 04:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 17,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 210,
-     "ready_end": 210,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-19T08:43Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-19T12:59Z",
+   "eligible_now": 6,
    "next_due": [
     {
-     "utc": "2026-12-19T12:00Z",
-     "what": "ACQ-1307"
+     "utc": "2026-12-19T13:30Z",
+     "what": "ACQ-1257"
     },
     {
-     "utc": "2026-12-19T12:00Z",
-     "what": "ACQ-1308"
+     "utc": "2026-12-19T13:32Z",
+     "what": "sweep angle operator-next"
     },
     {
-     "utc": "2026-12-19T12:00Z",
-     "what": "ACQ-1323"
+     "utc": "2026-12-19T14:00Z",
+     "what": "daily package cut"
     },
     {
-     "utc": "2026-12-19T12:00Z",
-     "what": "operating window opens"
+     "utc": "2026-12-19T14:28Z",
+     "what": "sweep angle asset-gaps"
     },
     {
-     "utc": "2026-12-19T12:56Z",
-     "what": "sweep angle draft-review"
+     "utc": "2026-12-19T14:28Z",
+     "what": "sweep angle live-accuracy"
     },
     {
-     "utc": "2026-12-19T12:56Z",
-     "what": "sweep angle publish-ready"
+     "utc": "2026-12-19T14:59Z",
+     "what": "sweep angle demand-questions"
     }
    ]
   },
@@ -73275,5 +73277,5 @@
   },
   "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
  },
- "next_discovery": "Window opens 12:00Z: ACQ-1307, ACQ-1308, ACQ-1323 and ACQ-1364 (refresh #384); package cut 14:00Z. Waiting on Joseph: ACQ-848, ACQ-1009."
+ "next_discovery": "Next: ACQ-1257 and sweep operator-next at 13:30Z, the daily package cut at 14:00Z (include #420, #421, #422 town pages and #423 live fix, all reader-verified 19 Dec; #420/#422 overlap at illinois-who-to-call RELATED and all three append to GUIDES). Waiting on Joseph: #384 line, ACQ-848 post slots, ACQ-1009 tour-form-view tag."
 }
