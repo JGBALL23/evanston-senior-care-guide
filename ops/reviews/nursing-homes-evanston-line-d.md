@@ -63,3 +63,21 @@ Verdict: publish-ready after corrections
 
 Reader: agent in cse_014eaiSdUMUTKoYwk78kDmwj
 Corrections applied: claude/line-d-nursing-homes-evanston 38b2cfe (C1 and R1; R2 not applied: outside this change), 2026-12-19, cse_014eaiSdUMUTKoYwk78kDmwj
+
+## Reader check 2026-12-19
+
+Commit 38b2cfe, branch claude/line-d-nursing-homes-evanston, read in /tmp/reader-nursing-homes-evanston-v. quotecheck: 4 quotations, 4 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 14 cited pages, 0 unreadable; the one short term not found ("no longer improving", Related guides blurb) is unchanged by this commit and was cleared as row 34. CMS Provider Information file downloaded myself today (data.cms.gov dataset 4pq5-n9py, NH_ProviderInfo_Nov2026.csv, modified 2026-11-01, released 2026-12-02, still the current distribution; field "Provider Type"). The commit adds no link; _dist matches a fresh build of build-guides.py (no diff).
+- C1 "This page explains public rules and official tools from the sources listed below. It lists the Medicare-certified nursing homes in Evanston as CMS records them, with CMS's own ratings, and does not rank, rate or recommend any of them." / Source: the page's own section "The eight Medicare-certified nursing homes in Evanston": "This page does not rank, rate or recommend any of them; Care Compare is always the current record." with eight named homes and "Overall rating: N of 5 stars" / Same scope (this page; Medicare-certified homes with an Evanston, IL address, CMS Nov 2026 file); the false "does not name, rate" sentence is gone.
+- R1 Alden Estates of Evanston "Certified for: Medicare and Medicaid" / CMS Provider Information (Nov 2026), "Provider Type": ALDEN ESTATES OF EVANSTON "Medicare and Medicaid" / Same scope (federal certification record, Nov 2026 file, as the list intro states).
+- R1 Aliya of Evanston "Certified for: Medicare and Medicaid" / Same file, ALIYA OF EVANSTON "Medicare and Medicaid" / Same scope.
+- R1 Alpine Care of Evanston "Certified for: Medicare and Medicaid" / Same file, Alpine Care of Evanston "Medicare and Medicaid" / Same scope.
+- R1 Dobson Plaza "Certified for: Medicare and Medicaid" / Same file, DOBSON PLAZA "Medicare and Medicaid" / Same scope.
+- R1 Mather Evanston, The "Certified for: Medicare" / Same file, MATHER EVANSTON, THE "Medicare" / Same scope; together with the IDPH advice already on the page ("If you think the person is eligible for Medicaid assistance, look for a home certified for this program.", Illinois, Medicaid-eligible person) it now tells a Medicaid family this home is not Medicaid-certified.
+- R1 Pearl of Evanston, The "Certified for: Medicare and Medicaid" / Same file, PEARL OF EVANSTON,THE "Medicare and Medicaid" / Same scope.
+- R1 Three Crowns Park "Certified for: Medicare" / Same file, THREE CROWNS PARK "Medicare" / Same scope (as for Mather).
+- R1 Westminster Place "Certified for: Medicare and Medicaid" / Same file, WESTMINSTER PLACE "Medicare and Medicaid" / Same scope.
+- List completeness rechecked: the file has eight rows for Evanston, IL (ZIPs 60201-60203); the ninth "Evanston" row, Rocky Mountain Care - Evanston, is in WY 82930 and correctly not listed.
+- R2 (observation-status appeal) not applied in this commit, as the packet records; it remains an open recommended addition, not a bar.
+Corrections verified
+
+Corrections verified: 2026-12-19, agent in cse_014eaiSdUMUTKoYwk78kDmwj (Reader check above)

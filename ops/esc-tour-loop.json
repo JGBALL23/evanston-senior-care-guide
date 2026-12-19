@@ -562,24 +562,6 @@
    "not_before_utc": "2026-12-20T15:40Z"
   },
   {
-   "id": "ACQ-1414",
-   "task": "LINE D REVIEW 4: what each Evanston community itself publishes about price. REVIEW ONLY (owner, 19 Dec 2026: \"Prepare the widened Line D community comparison pages for my review before publication.\"): build it as a DRAFT pull request against main whose title begins 'OWNER REVIEW (line D):', add its number to controller/package/excluded the moment it is open (python3 ops/loopctl.py append controller/package/excluded N), and leave it out of every cut until owner_decisions holds his yes for this page by name. Preparing is not publishing. Standing page rules unchanged: no community ranked, rated or recommended; alphabetical; the same fields for each; every fact with its source and the day it was read; where Westminster Place is named, both disclosure sentences. A new page for the largest Evanston choosing query. For each of the four licensed establishments, and for independent living where the same campus offers it: the figures the community prints on its OWN website on the day of the build (starting monthly rate, entrance fee, community fee, care-level charges), each with its page address and date, and the plain words 'does not publish a price' where it prints none. Above the table: CareScout's survey figure the site already cites, as context, and the sentence that a published starting rate is not a quote. Below: what to ask for in writing (the site's existing list). Read each community's own pages first and record what exists in ops/research/ before building; if fewer than two publish any figure, the page says so plainly and is still built: that fact is the answer a family is searching for. NOTE FOR THE OWNER IN THE REVIEW FILE: the sources rule of 15 Dec names a provider's own programs, services, contacts and eligibility; a published price is none of those words, so his yes on this page settles whether it may be cited. Also write ops/reviews/owner/<slug>.md, one screen for him: what the page says about each named place in one line, what a reader could take amiss (a probationary license, a low federal rating, his employer beside its neighbours), and his choices (yes / yes without <field> / no).",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "linereview:prices-evanston",
-   "priority": 2,
-   "evidence": "ops/research/gsc-2026-12-19-chrome.md: 'assisted living cost evanston il' 42 impressions at position 73.4, the largest Evanston choosing query of the read; /guides/assisted-living-cost-illinois/ answers it with a statewide median only",
-   "expected_tour_acquisition_value": "cost is the first question of a family that is choosing; a page with what each place prints, dated and sourced, is the page they would open and return to",
-   "impact": 4,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (draft review pull request, excluded from the package); the owner answers after seeing the page",
-   "done_when": "research file with each community's published figures or their absence; draft pull request open and excluded; ops/reviews/owner note written",
-   "status": "ready",
-   "found_utc": "2026-12-19T22:29Z"
-  },
-  {
    "id": "ACQ-1415",
    "task": "LINE D REVIEW 5 (EXPERIMENT LIFE-PLAN-AUDIENCE): life plan communities in Evanston, from the public record. REVIEW ONLY (owner, 19 Dec 2026: \"Prepare the widened Line D community comparison pages for my review before publication.\"): build it as a DRAFT pull request against main whose title begins 'OWNER REVIEW (line D):', add its number to controller/package/excluded the moment it is open (python3 ops/loopctl.py append controller/package/excluded N), and leave it out of every cut until owner_decisions holds his yes for this page by name. Preparing is not publishing. Standing page rules unchanged: no community ranked, rated or recommended; alphabetical; the same fields for each; every fact with its source and the day it was read; where Westminster Place is named, both disclosure sentences. A new page for people comparing entrance-fee communities: which Evanston communities hold a permit under the Illinois Life Care Facilities Act (read from IDPH's own list or page for that Act on the day of the build), and for each, from its OWN site, the contract types it names, whether it prints entrance fees and refund terms, which levels of care are on the campus, and whether it states an accreditation; then what Illinois law requires such a community to disclose before a contract, with the page's existing guide /guides/illinois-life-plan-contracts/ linked. Pull request #10 (1 Nov, statewide contracts guide, never merged) may hold usable sourced text: read it before writing. Also write ops/reviews/owner/<slug>.md, one screen for him: what the page says about each named place in one line, what a reader could take amiss (a probationary license, a low federal rating, his employer beside its neighbours), and his choices (yes / yes without <field> / no).",
    "workstream": "search",
@@ -635,21 +617,6 @@
    "found_utc": "2026-12-19T23:11Z"
   },
   {
-   "id": "ACQ-1421",
-   "task": "Verify the corrections to nursing-homes-evanston",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify:nursing-homes-evanston:38b2cfe",
-   "priority": 1,
-   "evidence": "PR #434 commit 38b2cfe",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-19T23:11Z"
-  },
-  {
    "id": "ACQ-1422",
    "task": "Review highlands-evanston-state-record (PR #435) under the review rules",
    "workstream": "search",
@@ -678,6 +645,21 @@
    "done_when": "packet at ops/reviews/norwood-court-evanston-state-record.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-12-19T23:11Z"
+  },
+  {
+   "id": "ACQ-1424",
+   "task": "Review assisted-living-cost-evanston (PR #437) under the review rules",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "review:assisted-living-cost-evanston",
+   "priority": 1,
+   "evidence": "PR #437 commit ff26053 on claude/line-d-evanston-prices",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/assisted-living-cost-evanston.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-19T23:15Z"
   }
  ],
  "completed": [
@@ -37264,6 +37246,58 @@
    },
    "done_utc": "2026-12-19T23:11Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-1414",
+   "task": "LINE D REVIEW 4: what each Evanston community itself publishes about price. REVIEW ONLY (owner, 19 Dec 2026: \"Prepare the widened Line D community comparison pages for my review before publication.\"): build it as a DRAFT pull request against main whose title begins 'OWNER REVIEW (line D):', add its number to controller/package/excluded the moment it is open (python3 ops/loopctl.py append controller/package/excluded N), and leave it out of every cut until owner_decisions holds his yes for this page by name. Preparing is not publishing. Standing page rules unchanged: no community ranked, rated or recommended; alphabetical; the same fields for each; every fact with its source and the day it was read; where Westminster Place is named, both disclosure sentences. A new page for the largest Evanston choosing query. For each of the four licensed establishments, and for independent living where the same campus offers it: the figures the community prints on its OWN website on the day of the build (starting monthly rate, entrance fee, community fee, care-level charges), each with its page address and date, and the plain words 'does not publish a price' where it prints none. Above the table: CareScout's survey figure the site already cites, as context, and the sentence that a published starting rate is not a quote. Below: what to ask for in writing (the site's existing list). Read each community's own pages first and record what exists in ops/research/ before building; if fewer than two publish any figure, the page says so plainly and is still built: that fact is the answer a family is searching for. NOTE FOR THE OWNER IN THE REVIEW FILE: the sources rule of 15 Dec names a provider's own programs, services, contacts and eligibility; a published price is none of those words, so his yes on this page settles whether it may be cited. Also write ops/reviews/owner/<slug>.md, one screen for him: what the page says about each named place in one line, what a reader could take amiss (a probationary license, a low federal rating, his employer beside its neighbours), and his choices (yes / yes without <field> / no).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "linereview:prices-evanston",
+   "priority": 2,
+   "evidence": "ops/research/gsc-2026-12-19-chrome.md: 'assisted living cost evanston il' 42 impressions at position 73.4, the largest Evanston choosing query of the read; /guides/assisted-living-cost-illinois/ answers it with a statewide median only",
+   "expected_tour_acquisition_value": "cost is the first question of a family that is choosing; a page with what each place prints, dated and sourced, is the page they would open and return to",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (draft review pull request, excluded from the package); the owner answers after seeing the page",
+   "done_when": "research file with each community's published figures or their absence; draft pull request open and excluded; ops/reviews/owner note written",
+   "status": "done",
+   "found_utc": "2026-12-19T22:29Z",
+   "result": "Research file ops/research/evanston-published-prices-2026-12-19.md (each community's own pages, read 19 Dec; key figures re-read word for word). DRAFT review PR #437 (claude/line-d-evanston-prices, ff26053), in controller/package/excluded: new guide assisted-living-cost-evanston. Only Trulee prints AL and MC prices; The Mather prints an IL entrance fee; Three Crowns Park prints none; Westminster Place's IL entrance fee is NOT shown (standing rule: no Westminster Place prices), said plainly with disclosure. CareScout median as context, 'a starting price is not a quote', what to ask in writing. Tests changed (listed in PR): COMMUNITY_PRICE_PAGES entry, Trulee list, methodology-page wording 'two cost guides'. Suites pass (837/837; 9743 checks, 0 failed); quotecheck 6/6. Owner note asks his decision under the 15 Dec source rule.",
+   "sources": [
+    "https://thematherevanston.com/floor-plans/",
+    "https://www.threecrownspark.org/senior-living-community/life-plan-community-cost-evanston-il/",
+    "https://truleeevanston.com/floor-plans/",
+    "https://truleeevanston.com/your-choice/"
+   ],
+   "lesson": "The Mather's own site is thematherevanston.com (mather.com/communities/the-mather is its jobs page). 'guaranteed' is a banned word in check-guides even inside a quotation.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#437"
+   },
+   "done_utc": "2026-12-19T23:15Z"
+  },
+  {
+   "id": "ACQ-1421",
+   "task": "Verify the corrections to nursing-homes-evanston",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify:nursing-homes-evanston:38b2cfe",
+   "priority": 1,
+   "evidence": "PR #434 commit 38b2cfe",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-19T23:11Z",
+   "result": "Independent agent checked the sentences changed by 38b2cfe (PR #434): C1 sentence and the eight 'Certified for' lines match CMS's Provider Information file (Nov 2026). Corrections verified. R2 (observation-status appeal) remains a recommended addition, not applied.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/nursing-homes-evanston-line-d.md"
+   },
+   "done_utc": "2026-12-19T23:15Z"
   }
  ],
  "blocked": [],
@@ -37274,7 +37308,7 @@
   "picked": "ACQ-1412 done",
   "why": "Worked: ACQ-1412 replay shows the stock/plan start-rule proposal would suppress 0 of 35 off-schedule starts; lab assumption 21 recorded; stopped: no-worthwhile-work; resume: 23:27Z sweep"
  },
- "last_verified_action": "ACQ-1419 done 2026-12-19T23:11Z: Independent reader (agent) reviewed nursing-homes-evanston at b46c82e: 4 quotations, 34 claims, 0 scope defects, 1 correction; Verdict: publish-ready after cor…",
+ "last_verified_action": "ACQ-1421 done 2026-12-19T23:15Z: Independent agent checked the sentences changed by 38b2cfe (PR #434): C1 sentence and the eight 'Certified for' lines match CMS's Provider Information file (No…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38334,7 +38368,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdUMUTKoYwk78kDmwj",
-   "utc": "2026-12-19T23:11Z",
+   "utc": "2026-12-19T23:15Z",
    "since_utc": "2026-12-19T22:41Z",
    "stock_ready_start": 106,
    "deliverables": [
@@ -38342,13 +38376,19 @@
     "pr:#434",
     "pr:#435, #436",
     "review_packet:ops/reviews/memory-care-evanston.md",
-    "review_packet:ops/reviews/nursing-homes-evanston-line-d.md"
+    "review_packet:ops/reviews/nursing-homes-evanston-line-d.md",
+    "pr:#437",
+    "verification:ops/reviews/nursing-homes-evanston-line-d.md"
    ],
    "time_s": {
-    "tasks": 1848
+    "tasks": 2082
    },
-   "mark_utc": "2026-12-19T23:11:48Z",
-   "productive_min": 12
+   "mark_utc": "2026-12-19T23:15:42Z",
+   "productive_min": 12,
+   "current": {
+    "what": "ACQ-1423",
+    "since_utc": "2026-12-19T23:12Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-19T20:43Z"
@@ -47687,7 +47727,8 @@
     433,
     434,
     435,
-    436
+    436,
+    437
    ],
    "superseded": [
     90,
@@ -48041,9 +48082,10 @@
      433,
      434,
      435,
-     436
+     436,
+     437
     ],
-    "owner_open": 20,
+    "owner_open": 21,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-19T20:13Z",
     "last_plan_result": "19 Dec ~20:30Z: read page one for 'memory care Evanston IL' today (national directories + City Dementia Friendly page) against decision-search-map gaps 1-10: the top three gaps (memory care 80, options 61, nursing homes 48 impressions) need owner line D / the Westminster Place presentation answer; …",
