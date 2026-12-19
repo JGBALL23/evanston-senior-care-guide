@@ -131,7 +131,9 @@ const COMMUNITY_PRICE_PAGES = {
      approval; to drop it, remove this entry and the page. */
   "assisted-living-cost-evanston": [
     "https://thematherevanston.com/floor-plans/",
+    "https://www.thematherevanston.com/about-the-mather/life-plan-community/",
     "https://www.threecrownspark.org/senior-living-community/life-plan-community-cost-evanston-il/",
+    "https://www.threecrownspark.org/best-assisted-living-community/memory-care-center-evanston-il/",
     "https://truleeevanston.com/floor-plans/",
     "https://truleeevanston.com/your-choice/",
   ],
