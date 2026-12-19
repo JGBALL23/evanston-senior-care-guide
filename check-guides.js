@@ -54,6 +54,10 @@ const PRIMARY_HOSTS = [
   "cms.gov",           // CMS rules, fact sheets, manuals
   "illinois.gov",      // HFS, Dept on Aging, IDPH, report card
   "va.gov",            // VA pension, Aid & Attendance, survivors
+  // medicaid.gov added 2026-12-16 (ESCG worker ACQ-1151) under the owner's
+  // source rule of 15 Dec 2026: CMS's own bulletin on the 2027 Medicare
+  // Savings Program resource standards, cited for CMS's own program figures.
+  "medicaid.gov",
   "assets.carescout.com", // the Cost of Care Survey PDF, exact host only
   // ilga.gov added 2026-11-04 for the cost guide's Evanston section: what an
   // Illinois assisted living contract must state is written only in the
@@ -84,11 +88,28 @@ const PRIMARY_HOSTS = [
   // page.
   "consumerfinance.gov", // CFPB, federal housing-loan rules only
   "hud.gov",             // HUD, federal housing-loan rules only
+  // www.carescout.com added 2026-12-15 by the ESCG worker (ACQ-890) under the
+  // owner's rule of 15 Dec 2026 (a publisher's own site for its own data):
+  // the Cost of Care Survey's own online tool, for its regional medians.
+  // Named under Tests changed in its review pull request.
+  "www.carescout.com",   // CareScout's online cost tool, regional medians
   // nssc.org added 2026-12-15 by the ESCG worker (ACQ-1131) on the owner's
   // yes of 15 Dec 2026: North Shore Senior Center's own website may be cited
   // for the center's own services, contacts, eligibility and programs, and
   // for nothing else. Named under 'Tests changed' in its review pull request.
   "nssc.org",            // North Shore Senior Center, its own programs only
+  // skokie.org and nilestownshipgov.com added 2026-12-15 by the ESCG worker
+  // (ACQ-914) under the owner's rule of 15 Dec 2026: a government body's own
+  // official site for its own services, contacts and eligibility. Both are
+  // public bodies publishing their own programs, as cityofevanston.org is.
+  // Named under Tests changed in the review pull request.
+  "skokie.org",          // Village of Skokie programs
+  "nilestownshipgov.com", // Niles Township programs
+  // mortongroveil.org added 2026-12-17 by the ESCG worker (ACQ-1144) under
+  // the same owner's rule of 15 Dec 2026: the Village of Morton Grove's own
+  // official site for its own services, contacts and eligibility. Named under
+  // Tests changed in the review pull request.
+  "mortongroveil.org",    // Village of Morton Grove programs
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
@@ -159,7 +180,18 @@ const OWN_SERVICE_SOURCES = {
   // 11 Dec 2026 by the ESCG worker (ACQ-830) after the division sent the
   // physician's report form on request (em-1209val); named under 'Tests
   // changed'; drop this entry and the sentence that cites it to leave it out.
-  "illinois-parent-refuses-to-move-guardianship": ["cookcountyclerkofcourt.org/divisions/probate-division"],
+  // Center for Disability and Elder Law (CDEL), a Cook County legal-aid
+  // nonprofit: its own help for self-represented guardianship petitioners
+  // and how to reach it, never a statement of law. Added 16 Dec 2026 by the
+  // ESCG worker (ACQ-1019) under the owner's standing rule of 15 Dec 2026
+  // (an organisation's own site for its own services); named under 'Tests
+  // changed'; drop these two entries and the sentence that cites them to
+  // leave it out.
+  "illinois-parent-refuses-to-move-guardianship": ["cookcountyclerkofcourt.org/divisions/probate-division",
+    "cdelaw.org/legal-help", "cdelaw.org/contact-us",
+    // Added the same day for the reader check's recommended additions:
+    // CDEL's own help desk page and its own program qualifying page.
+    "cdelaw.org/adult-guardianship-help-desk", "cdelaw.org/qualifying-for-community-programs"],
   // Solid Waste Agency of Lake County: its own Gurnee household chemical
   // waste service (how to reach it, how to book, whom and what it takes),
   // never anything else. The agency wrote on 10 Dec 2026 (em-1210w03) that
@@ -270,9 +302,16 @@ check("room and board cites the HFS provider notice",
  /expect local quotes to land at or above/i].forEach((re, i) => {
   check("no unsourced local-cost claim, pattern " + (i + 1), !re.test(all), String(re));
 });
+/* 15 Dec 2026 (ESCG worker ACQ-890): the survey's own online tool publishes
+   the Chicago-Naperville-Elgin median ($7,350 a month, 2025, read that day),
+   which covers Evanston, so the page gives it with its date and source and
+   says plainly that there is no median for Evanston itself. Re-pinned from
+   "it does not know"; named under Tests changed. */
 check("the absence of a local median is stated plainly",
-  lc(page["assisted-living-cost-illinois"]).indexOf("publishes no") !== -1 &&
-  lc(page["assisted-living-cost-illinois"]).indexOf("it does not know") !== -1);
+  lc(page["assisted-living-cost-illinois"]).indexOf("publishes no separate median for evanston itself") !== -1 &&
+  page["assisted-living-cost-illinois"].indexOf("$7,350 a month") !== -1 &&
+  lc(page["assisted-living-cost-illinois"]).indexOf("not an evanston price") !== -1 &&
+  page["assisted-living-cost-illinois"].indexOf("www.carescout.com/cost-of-care") !== -1);
 check("the statewide median is labelled statewide",
   lc(page["assisted-living-cost-illinois"]).indexOf("statewide figure, not an evanston figure") !== -1);
 
@@ -534,16 +573,25 @@ check("IL guide: the sources footnote says the listing-website figures did not c
    now prints home oxygen figures read from Medicare.gov on 15 Dec 2026, not on
    its 17 Nov review date, so its footnote names that exception. Still exact:
    these eight guides and no other. */
-check("only the IL, cost, SLP, PACE, moving-belongings, guardianship, meals and medical-equipment guides carry a footnote exception",
-  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,illinois-home-delivered-meals,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,medicare-durable-medical-equipment-coverage,parent-belongings-moving-assisted-living-evanston");
+/* Re-pinned 2026-12-16 (ESCG worker ACQ-201 and ACQ-1151; reader check in
+   ops/reviews/live/illinois-medicaid-long-term-care.md): the Medicaid long-term care,
+   selling-the-house and Medicare Savings Program guides now print 2027 figures read
+   on 16 Dec 2026, not on their review dates, so each footnote names that exception.
+   Still exact: these nine guides and no other.
+   Merged 2026-12-16 (ESCG worker ACQ-1156): union of both sides. Still exact:
+   these 11 guides and no other. */
+check("only the guides listed here carry a footnote exception",
+  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,illinois-home-delivered-meals,illinois-medicaid-long-term-care,illinois-medicare-savings-program,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,medicare-durable-medical-equipment-coverage,parent-belongings-moving-assisted-living-evanston,selling-parents-house-illinois-medicaid");
 check("medical-equipment guide: the sources footnote dates the home oxygen figures to 15 December 2026",
   /Every figure on this page was read from the source listed above on 17 November 2026, except the home oxygen figures, read from Medicare\.gov&rsquo;s oxygen page on 15 December 2026\./.test(flat(page["medicare-durable-medical-equipment-coverage"])));
 check("meals guide: the sources footnote dates the City of Evanston group-dining details to 15 December 2026",
   /Every figure on this page was read from the source listed above on 17 November 2026, except the City of Evanston group-dining details, read from the City of Evanston page on 15 December 2026\./.test(flat(page["illinois-home-delivered-meals"])));
 check("SLP guide: the sources footnote dates the 2027 room and board amounts to 9 December 2026",
   /Every figure on this page was read from the source listed above on 18 October 2026, except the 2027 room and board amounts, read from the HFS notice of 7 December 2026 on 9 December 2026\./.test(flat(page["illinois-supportive-living-program"])));
-check("cost guide: the sources footnote dates the Trulee Evanston prices to 12 November 2026",
-  /Every figure on this page was read from the source listed above on 4 November 2026, except Trulee Evanston’s advertised prices, read on 12 November 2026\./.test(flat(page["assisted-living-cost-illinois"])));
+/* 15 Dec 2026 (ESCG worker ACQ-890): the footnote also dates the Chicago-area
+   median from CareScout's online cost tool; re-pinned, named under Tests changed. */
+check("cost guide: the sources footnote dates the Trulee Evanston prices to 12 November 2026 and the Chicago-area median to 15 December 2026",
+  /Every figure on this page was read from the source listed above on 4 November 2026, except Trulee Evanston’s advertised prices, read on 12 November 2026, and the Chicago-area median from CareScout’s online cost tool, read on 15 December 2026\./.test(flat(page["assisted-living-cost-illinois"])));
 /* The only dollar figures allowed in the section are the City's own:
    the coupon price and the two income limits. */
 check("IL guide: no listing-site price is printed",
@@ -2225,10 +2273,15 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "cms.gov": "Centers for Medicare & Medicaid Services",
     "illinois.gov": "Illinois state agencies",
     "va.gov": "U.S. Department of Veterans Affairs",
+    "medicaid.gov": "Medicaid.gov",
     "assets.carescout.com": "CareScout Cost of Care Survey",
+    "www.carescout.com": "CareScout Cost of Care Survey",
     "ilga.gov": "Illinois statutes",
     "cityofevanston.org": "City of Evanston",
     "thehacc.org": "Housing Authority of Cook County",
+    "skokie.org": "Village of Skokie",
+    "nilestownshipgov.com": "Niles Township",
+    "mortongroveil.org": "Village of Morton Grove",
     "irs.gov": "Internal Revenue Service",
     "consumerfinance.gov": "Consumer Financial Protection Bureau",
     "hud.gov": "U.S. Department of Housing and Urban Development",
