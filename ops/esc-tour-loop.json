@@ -36999,10 +36999,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-19T20:14Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup||gsc||read=2026-12-16T19:11Z (repeat of the 16 Dec read)",
-  "picked": "none ready; ACQ-1390, 1398, 1402, 848, 1009 waiting_on_owner unchanged; ACQ-1401 waiting_on_data unchanged",
-  "why": "Worked: planned search and partnerships (+0), lab look empty; stopped: no-worthwhile-work; resume: 20 Dec 12:00Z Northbrook build or an owner answer/merge"
+  "utc": "2026-12-19T20:44Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "none",
+  "why": "Worked: monitor (site ok, 0 tour requests, +1 org reply) and a calendar lab look (nothing new); stopped: no-worthwhile-work; resume: package cut 20 Dec 14:00Z, a merge or a new Search Console read"
  },
  "last_verified_action": "ACQ-1411 done 2026-12-19T19:15Z: Reader checked 608a844 (spousal allowances apply to a parent in long-term care; CSRA once-only): Corrections verified. Review PR opened.",
  "last_stop": {
@@ -38062,19 +38062,140 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbNkKbNbX8qoHWEBmQ",
-   "utc": "2026-12-19T20:43Z",
-   "since_utc": "2026-12-19T20:41Z",
-   "stock_ready_start": 106,
-   "time_s": {
-    "monitor": 123
-   },
-   "mark_utc": "2026-12-19T20:43:03Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-19T20:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbNkKbNbX8qoHWEBmQ",
+    "start_utc": "2026-12-19T20:41Z",
+    "end_utc": "2026-12-19T20:44Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "monitor": 2,
+     "lab: nothing found": 1,
+     "close": 1
+    },
+    "helper": {
+     "calls": 17,
+     "chars": 105228,
+     "status_calls": 1,
+     "status_chars": 44345,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 2
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 44 the": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep",
+      "monitor"
+     ],
+     "annex_chars": 15668
+    },
+    "outcome": "Worked: monitor (site ok, 0 tour requests, +1 org reply) and a calendar lab look (nothing new); stopped: no-worthwhile-work; resume: package cut 20 Dec 14:00Z, a merge or a new Search Console read",
+    "done": 0,
+    "changed": 2,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-19T23:27Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 3.1,
+    "budget_used_hours_7d": 18.0,
+    "productive_min": 1,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "class": "searched-nothing",
+    "stop": {
+     "reconsidered": "What holds the business back today, by the numbers: 0 family inquiries in 28 days against 112 qualified visitors (34 facebook, 31 search, 11 referral); Search Console 5,405 impressions and 22 clicks at average position 33 (16 Nov-13 Dec, unchanged since 16 Dec); 31 worker-built pages and about 25 review pull requests (#384-#431) waiting on the owner's merge; 262 outreach emails sent with 43 organization replies and 2 live placements. Approaches weighed: the calendar lens (looked at this session: every dated moment in the next 75 days already has a page, PR or dated task; three looks yesterday), re-planning the eight lanes (all planned 16:22Z-20:13Z today from the same evidence), operator st…",
+     "open": {
+      "operator stock": {
+       "basis": "needs-evidence",
+       "why": "21 and 22 Dec are full; 23 Dec is short by 44, but all 26 classes are recorded as giving nothing 13-18 Dec and the ledger reads first-contact emails as failed-hypothesis (about one visit per 50-100 sends) and verify-our…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "Calendar lens examined this session and recorded empty; three calendar looks yesterday; the binding constraint is the owner's merge backlog, not a missing idea. The next lens (open-field) is left for a session with fres…"
+      },
+      "planning": {
+       "basis": "low-value",
+       "why": "All eight lanes were planned between 16:22Z and 20:13Z today from the same evidence; no merge, Search Console read or reply has arrived since, so re-planning would only rephrase queued or rejected candidates."
+      },
+      "backlog discovery": {
+       "basis": "low-value",
+       "why": "The independent backlog fallback would draw on the same unchanged evidence (Search Console 16 Dec, no merge since 15:32Z, no new reply needing work); 991 explored frontier questions already cover the avenues."
+      }
+     }
+    },
+    "considered": "monitor done; calendar lens (empty, all moments covered); 8 lanes planned earlier today, no new evidence; stock classes all used up; frontier not due; unshipped none; owner waits ACQ-848/1009/1390/1398/1402",
+    "resume_when": "daily package cut 2026-12-20T14:00Z, an owner merge, a new Search Console read or an organization reply",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-19T20:44Z",
+      "run": "cse_014eaiSbNkKbNbX8qoHWEBmQ",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "calendar",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "open-field"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 4,
+     "empty_minutes": 1,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens open-field",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbiirrrCsCEjqJaige",
     "start_utc": "2026-12-19T20:11Z",
@@ -47142,113 +47263,10 @@
     },
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSc4itUxFyneJSkH9o7",
-    "start_utc": "2026-12-16T20:16Z",
-    "end_utc": "2026-12-16T20:20Z",
-    "launch": "completion of cse_014eaiSaTqt2R9Jyz7Sfy8YJ",
-    "time_by_kind": {
-     "discovery: nothing found": 4,
-     "tasks": 1,
-     "discovery": 0,
-     "close": 0
-    },
-    "helper": {
-     "calls": 66,
-     "chars": 152977,
-     "status_calls": 4,
-     "status_chars": 57314,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "fallback",
-      "keep"
-     ],
-     "annex_chars": 12572
-    },
-    "outcome": "Worked: 3 discovery avenues, +1 demand topic parked (ACQ-1207); stopped: no-worthwhile-work; resume: ACQ-1072 at 21:00Z",
-    "done": 0,
-    "changed": 2,
-    "tasks": "ACQ-1207 waiting_on_data (new)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-16T21:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.2,
-    "budget_used_hours_7d": 27.3,
-    "productive_min": 1,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "quality: live sitemap vs main guides, statuses, canonicals, noindex: clean, +0; needs: caregiver burnout near Evanston: +1 ACQ-1207 (waits for DEMAND Open room, 18 Dec); search: Medicare plan change on moving to assisted living/nursing home: live guide already answers, +0. Channels not explored: four channels avenues today all +0 and the research index shows employers, schools, congregations, Stephen Ministry, Rotary, hospital discharge already covered. ACQ-1072 not ready until 20:30Z (note for it: the 16 Dec Search Console read's per-query rows were not stored; the lens that read them named no who-to-call or senior-services query; today's fix PR allowance is used, so verdict likely watch t…",
-    "resume_when": "ACQ-1072 due 21:00Z; monitor 21:13Z",
-    "sweep_due_left": [],
-    "sessions_24h": 23,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 3,
-     "avenue_classes": [
-      "needs",
-      "quality",
-      "search"
-     ],
-     "tasks_added": 1,
-     "concluded": {
-      "utc": "2026-12-16T20:20Z",
-      "run": "cse_014eaiSc4itUxFyneJSkH9o7",
-      "explorations": 3,
-      "avenue_classes": [
-       "needs",
-       "quality",
-       "search"
-      ],
-      "tasks_added": 1,
-      "skipped": null,
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 187,
-     "ready_end": 187,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-19T20:14Z",
+   "written_utc": "2026-12-19T20:44Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -47272,8 +47290,8 @@
      "what": "night watch: monitoring pass"
     },
     {
-     "utc": "2026-12-20T09:28Z",
-     "what": "sweep angle operator-next"
+     "utc": "2026-12-20T08:43Z",
+     "what": "monitor"
     }
    ]
   },
@@ -68819,10 +68837,10 @@
      "marker": null
     },
     "calendar": {
-     "last_utc": "2026-12-19T02:29Z",
-     "run": "cse_014eaiSdsP58kRHKS8BQwg5E",
+     "last_utc": "2026-12-19T20:43Z",
+     "run": "cse_014eaiSbNkKbNbX8qoHWEBmQ",
      "project": null,
-     "result": "Calendar lens, 19 Dec 2026 02:3xZ (cse_014eaiSdsP58kRHKS8BQwg5E). Sources read today: web search for the Illinois Secretary of State Advance Directive Registry (results: ilga.gov 15 ILCS 305/34; P.A. 103-0908 text on ilga.gov; codes.findlaw.com 15 ILCS 305/34; IDPH POLST Registry Advisory Committee report 2020 on beta.ilga.gov); web search of ilsos.gov for the registry (no Secretary of State page returned); ILGA Public Acts index for P.A. 104-0051 (HB 1712, \"DPH-POLST TRAINING\", effective 1 Jan 2026: provider training, not the registry); ilga.gov ftp text unreachable from this environment (TL…",
+     "result": "Calendar lens, 19 Dec 2026 20:41Z session (cse_014eaiSbNkKbNbX8qoHWEBmQ). Read today: strategy/calendar/moments; research files lab-calendar-2026-12-18 (three looks yesterday: night, BAP, winter); main's build-guides.py for MA OEP (1 Jan-31 Mar: covered in does-medicare-pay-for-senior-care and the SHIP guide, banked post P-JAN-MAOEP), Cook County Senior Exemption/Senior Freeze after a move (covered by ACQ-943 section in independent-living-evanston); queue: 1 Jan 2027 page (PR #431), 2027 home equity (PR #430), MSP 2027 (ACQ-1018), tax season (ACQ-887), AD registry (ACQ-456), Public Act 104-05…",
      "marker": null
     },
     "assets": {
@@ -68932,6 +68950,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-19T20:43Z",
+     "run": "cse_014eaiSbNkKbNbX8qoHWEBmQ",
+     "lens": "calendar",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Calendar lens, 19 Dec 2026 20:41Z session (cse_014eaiSbNkKbNbX8qoHWEBmQ). Read today: strategy/calendar/moments; research files lab-calendar-2026-12-18 (three looks yesterday: night, BAP, winter); main's build-guides.py for MA OEP (1 Jan-31 Mar: covered in does-medicare-pay-for-senior-care and the SHIP guide, banked post P-JAN-MAOEP), Cook County Senior Exemption/Senior Freeze after a move (covered by ACQ-943 section in independent-living-evanston); queue: 1 Jan 2027 page (PR #431), 2027 home equity (PR #430), MSP 2027 (ACQ-1018), tax season (ACQ-887), AD registry (ACQ-456), Public Act 104-0509 (ACQ-927). Every dated moment in the next 75 days has an asset, a pull request or a dated task; no new moment found. What did change since yesterday: nothing in the evidence (Search Console read still 16 Dec 19:11Z). Binding constraint read from STATUS: 31 worker-built pages and ~25 review PRs (#384-#431) wait on the owner's merge; 0 inquiries in 28 days against 112 qualified visitors. More pages or a fourth calendar look would add to an outlet already full; the value is in shipping what is built (tomorrow's package cut, 20 Dec 14:00Z). No project started."
+    },
     {
      "utc": "2026-12-19T20:13Z",
      "run": "cse_014eaiSbiirrrCsCEjqJaige",
@@ -69676,17 +69706,6 @@
      "beyond_cadence": true,
      "minutes": 5,
      "result": "Lens local-seo, 14 Dec 2026 evening, beyond cadence (lens evidence unchanged; not re-read). Today's caps were already used: three new guides, the live-page PR allowance (#312, #314, #315) and the day's local-search improvement. So I built from what the lab already knows, the next step of the one local-seo candidate kept at 18:47 (ACQ-1060, adult day near Evanston; page one shows no independent guide). Candidates compared: (1) source pack for ACQ-1060: KEPT, because it saves the 15 Dec build its first reads and decides whether a new page is warranted; (2) build the guide tonight on a branch: rejected, it would get around the three-guides-a-day cap; (3) deepen the statewide guide's 'Finding a program near Evanston' section: rejected tonight because the live-page allowance is used; the pack names it as the fallback; (4) re-read Search Console: rejected, there is no read newer than 9 Dec; (5) PJ30 page 6: already specced at 20:41. Read today (sub-agent, and I re-read 3 pages myself): ilaging.illinois.gov adult-day, ccp and current-rates (ADS S5100 $16.84/hour, the rate paid to providers); IDoA ProviderProfileSearch for ZIP 60201 (the CCU is North Shore Senior Center in Northfield; 11 Cook County ADS providers, none in Evanston); the City of Evanston's senior_resources page (Senior Services 847-866-2919, CJE Senior Life Day Program, AgeOptions), its senior_services and dementia pages; the va.gov ADHC page; the hfs.illinois.gov elderly waiver page. ilga.gov did not load (TLS without ops/certs; 403): the build must use the ops/certs route. Found a discrepancy for the build to resolve: the live statewide guide names CJE at West Howard Street, Evanston (from the meal list), while the state ADS search lists no Evanston site. Built: ops/research/adult-day-evanston-sources-2026-12-14.md, an official-source pack for the build. It is not an operator send packet. ACQ-1060's evidence now points to it, and the guide goes as a review PR against main (it cites cityofevanston.org, which drafts does not allow). Number: Evanston adult-day impressions and clicks after the guide is live (baseline 0)."
-    },
-    {
-     "utc": "2026-12-14T22:43Z",
-     "run": "cse_014eaiSeaQdybRCpmpGcL1p4",
-     "lens": "conversion",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 10,
-     "result": "Empty sprint, said plainly (lens conversion, 14 Dec evening). Source that could double: the downsizing consultant who said today she will share our pages with families (em-1211f05; landing /guides/parent-belongings-moving-assisted-living-evanston/). Walked it today on an iPhone 13 profile (Playwright, live site, 200): first screen has the header '6 questions' button, H1, byline and /sourcing/ link, then the short answer; 2,011 words, 17.4 screens; tour-path links at 2.3 screens (quote checklist), 2.7 ('Which care fits? 6 questions'), 13.1 and 16.3 (assessment); 'Tour questions' in the menu. A visitor from this source has usually chosen a community already, so the ask that fits is the apartment visit, which the short answer names first ('Ask the community first what the apartment already has, measure it'). Nothing clearly at fault, so nothing to fix (BUILD WHAT YOU FIND needs a clear fault). Enough views to judge the ask on this landing: about 30 genuine visits from the em-1211f05 tag, read 11 Jan 2027 with PJ18; today 0. Look took about 4 minutes of wall time; the rest of the helper's 10 was a wait for its floor."
     }
    ],
    "lenses": [
@@ -69837,9 +69856,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 3,
+    "empty_streak": 4,
     "empty_minutes": 1,
-    "last_utc": "2026-12-19T20:13Z",
+    "last_utc": "2026-12-19T20:43Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -74270,5 +74289,5 @@
   },
   "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
  },
- "next_discovery": "Next: monitoring pass at 20:43Z+ due by MONITOR_HOURS, ACQ-1324 Northbrook build from 20 Dec 12:00Z, ACQ-1005 payment-tool read at 20 Dec 20:31Z, ACQ-887 tax editions 21 Dec. Waits on Joseph: line D (local options, memory care, nursing homes), the package merge of #426 and #429-#431."
+ "next_discovery": "Next due: daily package cut 20 Dec 14:00Z (31 built pages and ~25 review PRs wait on the owner, incl. #430/#431 for 1 January); sweep channel-yield 23:27Z. Waiting on Joseph: ACQ-848, 1009, 1390, 1398, 1402."
 }
