@@ -37492,9 +37492,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSacivyS9nmbwNw6PmR",
-   "utc": "2026-12-19T13:00Z",
+   "utc": "2026-12-19T13:01Z",
    "since_utc": "2026-12-19T13:00Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "productive_min": 2,
+   "time_s": {
+    "planning": 79
+   },
+   "mark_utc": "2026-12-19T13:01:19Z",
+   "current": {
+    "what": "plan:search",
+    "since_utc": "2026-12-19T13:01Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
@@ -46683,9 +46692,9 @@
     ],
     "owner_open": 15,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-19T01:27Z",
-    "last_plan_result": "19 Dec 01:3xZ: same Search Console read (16 Dec, period 16 Nov-13 Dec) as the 00:54Z pass; its gaps already have PRs or tasks (PR #410, ACQ-1072, ACQ-492). No new read, so no new candidate passed; the local-intent gap goes to the lab look (local-seo) this session.",
-    "last_plan_run": "cse_014eaiSdGHBZqMUz6aveKkPA"
+    "last_planned_utc": "2026-12-19T13:01Z",
+    "last_plan_result": "19 Dec 13:0xZ: newest Search Console read still 16 Dec (period to 13 Dec), already planned from at 01:27Z; 6 search tasks live and 15 unshipped PRs; next reads 23 and 30 Dec. Nothing passed the gate: no new evidence.",
+    "last_plan_run": "cse_014eaiSacivyS9nmbwNw6PmR"
    },
    {
     "id": "technical",
@@ -46741,9 +46750,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-19T01:27Z",
-    "last_plan_result": "19 Dec 01:3xZ: outcomes 28d (distribution 34 of 112 visits, all FB-LINK-POSTS, ledger exhausted-market); no new venue, reply or read since the 18 Dec 21:43Z pass; ACQ-848 waits on owner, ACQ-1073 on 27 Dec. Nothing passed the gate: no new evidence.",
-    "last_plan_run": "cse_014eaiSdGHBZqMUz6aveKkPA"
+    "last_planned_utc": "2026-12-19T13:01Z",
+    "last_plan_result": "19 Dec 13:0xZ: outcomes 28d distribution 34 of 112 (all FB-LINK-POSTS, ledger exhausted-market); scoreboard rows to 18 Dec show 0 facebook visits since 15 Dec; no new venue, reply or read since the 01:27Z pass; ACQ-848 waits on owner, ACQ-1073 on 27 Dec. Nothing passed the gate: no new evidence.",
+    "last_plan_run": "cse_014eaiSacivyS9nmbwNw6PmR"
    },
    {
     "id": "partnerships",
@@ -47151,6 +47160,8 @@
    }
   ],
   "log": [
+   "2026-12-19T13:01Z search +0: 19 Dec 13:0xZ: newest Search Console read still 16 Dec (period to 13 Dec), already planned from at 01:27Z; 6 search tasks live and 15 unshipped PRs; next reads…",
+   "2026-12-19T13:01Z distribution +0: 19 Dec 13:0xZ: outcomes 28d distribution 34 of 112 (all FB-LINK-POSTS, ledger exhausted-market); scoreboard rows to 18 Dec show 0 facebook visits since 15 Dec;…",
    "2026-12-19T02:01Z build +0: 19 Dec 02:0xZ: candidate was the ledger's open experiment FAMILIES-FAR-AWAY (one page for families deciding from another city). Dupes on main and drafts: tour-…",
    "2026-12-19T01:27Z search +0: 19 Dec 01:3xZ: same Search Console read (16 Dec, period 16 Nov-13 Dec) as the 00:54Z pass; its gaps already have PRs or tasks (PR #410, ACQ-1072, ACQ-492). No …",
    "2026-12-19T01:27Z distribution +0: 19 Dec 01:3xZ: outcomes 28d (distribution 34 of 112 visits, all FB-LINK-POSTS, ledger exhausted-market); no new venue, reply or read since the 18 Dec 21:43Z pa…",
@@ -47188,9 +47199,7 @@
    "2026-12-18T12:24Z build +2: Build lane, 18 Dec: next town pages after Wilmette (PR today), Glenview and Rogers Park (19 Dec). Added Lincolnwood (19 Dec, third page that day) and Northbroo…",
    "2026-12-18T03:15Z partnerships +0: 18 Dec: all 7 ACT map items read (S3 PR #378 measuring; W1 owner-only; L1 test running; D-weak-ties kill 8 Jan; D-medicare-home-health and D-stephen-ministry w…",
    "2026-12-18T03:12Z search +0: GSC read of 16 Dec (period 16 Nov-13 Dec, Make payload) checked query by query against queue/completed keys and live pages: Medicare-assisted-living cluster (d…",
-   "2026-12-18T02:28Z partnerships +0: 18 Dec 02:31Z: ACT items D-weak-ties, D-medicare-home-health, D-stephen-ministry and R14 all carry dated handoffs (3-17 Dec); operator stock holds 146 of 150 w…",
-   "2026-12-18T02:28Z distribution +0: 18 Dec 02:30Z: growth.json holds 36 post_text items ready (holiday and rate posts booked per group into 6 Jan at the 7-day gap, plus unassigned January texts) …",
-   "2026-12-18T01:00Z search +0: 18 Dec 2026: GSC 16 Nov-13 Dec (Make read 16 Dec) checked for ladder gaps without a queued or recent task: Medicare/assisted-living cluster on does-medicare-pa…"
+   "2026-12-18T02:28Z partnerships +0: 18 Dec 02:31Z: ACT items D-weak-ties, D-medicare-home-health, D-stephen-ministry and R14 all carry dated handoffs (3-17 Dec); operator stock holds 146 of 150 w…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -47220,9 +47229,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-19T00:56Z",
-    "next_check_utc": "2026-12-19T12:56Z",
-    "last_result": "19 Dec 00:58Z: only qualifying page licensed-assisted-living-near-evanston-idph-list is in open Publish batch PR #384 (head 449b00f, open); drafts text unchanged since 19af380, before the port. Nothing to add.",
+    "last_checked_utc": "2026-12-19T13:00Z",
+    "next_check_utc": "2026-12-20T01:00Z",
+    "last_result": "19 Dec 13:2xZ: only qualifying page licensed-assisted-living-near-evanston-idph-list is in open Publish batch PR #384 (head 6707a31, open, unmerged); drafts text unchanged since 19af380, before the port. Nothing to add.",
     "last_added": 0
    },
    {
@@ -47235,9 +47244,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-19T00:56Z",
-    "next_check_utc": "2026-12-19T12:56Z",
-    "last_result": "19 Dec 00:58Z: drafts (b54920f) vs main (25d2e8b) slugs: 1 drafts-only page, licensed-assisted-living-near-evanston-idph-list, packet ends 'Corrections verified'; build-guides.py on drafts last changed 19af380 (17 Dec). No draft without a packet.",
+    "last_checked_utc": "2026-12-19T13:00Z",
+    "next_check_utc": "2026-12-20T01:00Z",
+    "last_result": "19 Dec 13:1xZ: drafts b54920f vs main 25d2e8b: one drafts-only slug, licensed-assisted-living-near-evanston-idph-list, packet ends Corrections verified; no drafts commit to build-guides.py since 19af380. No draft without a packet.",
     "last_added": 0
    },
    {
@@ -47409,6 +47418,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-19T13:00Z publish-ready +0: 19 Dec 13:2xZ: only qualifying page licensed-assisted-living-near-evanston-idph-list is in open Publish batch PR #384 (head 6707a31, open, unmerged); drafts te…",
+   "2026-12-19T13:00Z draft-review +0: 19 Dec 13:1xZ: drafts b54920f vs main 25d2e8b: one drafts-only slug, licensed-assisted-living-near-evanston-idph-list, packet ends Corrections verified; no dra…",
    "2026-12-19T02:28Z asset-gaps +0: 19 Dec 02:5xZ: same Search Console read (16 Dec). Checked the one cluster near a gap: 'assisted living responsible party' (13 impr, pos 31.5) is already answer…",
    "2026-12-19T02:28Z live-accuracy +0: 19 Dec 02:4xZ: main moved bded404 -> 25d2e8b (18 Dec package #386-#390 via #392). quotecheck on the 11 guides it changed: 352 quotations, 352 FOUND, 0 NEAR, 0 …",
    "2026-12-19T00:56Z publish-ready +0: 19 Dec 00:58Z: only qualifying page licensed-assisted-living-near-evanston-idph-list is in open Publish batch PR #384 (head 449b00f, open); drafts text unchang…",
@@ -47466,9 +47477,7 @@
    "2026-12-15T02:12Z publish-ready +0: 15 Dec: no drafts-only page remains (dementia-evenings-getting-harder-illinois merged to main via PR #298; drafts changed only DEMAND.md since) -> nothing to p…",
    "2026-12-15T02:12Z draft-review +0: 15 Dec: drafts c8d0b2d (DEMAND.md only since b515724) vs main c2e299d: no guide page on drafts is missing from main; dementia-evenings-getting-harder-illinois …",
    "2026-12-15T01:26Z live-accuracy +3: 15 Dec: quotecheck --all on main c2e299d. New since 14 Dec: three VA guides quote VA.gov sentences the cited pages no longer contain (va-home-based-primary-car…",
-   "2026-12-15T01:24Z asset-gaps +0: 15 Dec: checked the Search Console query rows of the latest read (period ending 6 Dec, in the fire payload) against the 131 guides on main and DEMAND.md: every…",
-   "2026-12-14T19:57Z operator-next +0: 14 Dec ~20:00Z: Monday's block shipped (39 sent, 0 bounces, per the supervising session's RESULT line). Tuesday 15 Dec consolidated into one ordered list of 50…",
-   "2026-12-14T17:13Z competitor-gaps +0: 14 Dec 2026: candidates from the routine payload's Search Console read (9 Nov-6 Dec): does-medicare-pay-for-senior-care 1479 impr, va-caregiver-support-program…"
+   "2026-12-15T01:24Z asset-gaps +0: 15 Dec: checked the Search Console query rows of the latest read (period ending 6 Dec, in the fire payload) against the 131 guides on main and DEMAND.md: every…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
