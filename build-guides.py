@@ -302,6 +302,18 @@ SRC = {
     "ilcs_sos_34": ('Secretary of State Act, 15 ILCS 305/34 \u2014 '
                     'Advance Directive Registry',
                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/001503050K34.htm'),
+    # 755 ILCS 45/4-5.1, 45/4-10 and 5/4-3, read on ftp.ilga.gov 19 Dec 2026
+    # (ESCG worker ACQ-1360): who may witness a health care power of attorney,
+    # the statutory short form, and how a will is signed and witnessed.
+    "ilcs_poa_4_5_1": ('Illinois Power of Attorney Act, 755 ILCS 45/4-5.1 \u2014 '
+                       'limitations on who may witness health care agencies',
+                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500450K4-5.1.htm'),
+    "ilcs_poa_4_10": ('Illinois Power of Attorney Act, 755 ILCS 45/4-10 \u2014 '
+                      'statutory short form power of attorney for health care',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500450K4-10.htm'),
+    "ilcs_probate_4_3": ('Probate Act of 1975, 755 ILCS 5/4-3 \u2014 '
+                         'signing and attestation of a will',
+                         'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500050K4-3.htm'),
     # P.A. 104-0674 (HB 4700), read on ftp.ilga.gov 14 Dec 2026: strikes
     # supportive living facilities from the APS Act's list of places that are
     # not a "domestic living situation" (320 ILCS 20/2(d)(9)) and adds assisted
@@ -595,6 +607,12 @@ SRC = {
                 'https://ilaging.illinois.gov/forprofessionals/areaagenciesonaging.html'),
     "idoa_nutrition": ('Illinois Department on Aging — Senior Nutrition Program',
                        'https://ilaging.illinois.gov/programs/nutrition.html'),
+    "idoa_self_neglect_brochure": ('Illinois Department on Aging — Self-Neglect (#Engage2Change brochure)',
+                                  'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/engage/documents/engage2change-self-neglect-brochure.pdf'),
+    "idoa_aps_after_report": ('Illinois Department on Aging — What Happens After a Report Is Made',
+                             'https://ilaging.illinois.gov/protectionadvocacy/abuse-after-report.html'),
+    "cje_hoarding_guide": ('Skokie Hoarding Task Force — Hoarding Task Force Guide (2024, published by CJE SeniorLife)',
+                          'https://cje.net/wp-content/uploads/2024/08/Hoarding-Task-Force-Field-Guide-2024.pdf'),
     "idoa_aps_definitions": ('Illinois Department on Aging — APS Definitions',
                             'https://ilaging.illinois.gov/protectionadvocacy/aps-definitions.html'),
     "idoa_aps_program": ('Illinois Department on Aging — Adult Protective Services (APS)',
@@ -665,6 +683,13 @@ SRC = {
         'https://ftp.ilga.gov/ILCS/Ch%200410/Act%200406/041004060K25.html'),
     "iac_973_120": ('Illinois Administrative Code, 77 Ill. Adm. Code 973.120 \u2014 Alzheimer\u2019s disease and related dementias services: applicability',
         'https://ftp.ilga.gov/JCAR/AdminCode/077/077009730001200R.html'),
+    # 16 Dec 2026 (ESCG worker ACQ-1224, cse_014eaiSbwiTLukVBwsRgmG5H): SLP dementia
+    # care units from age 44, subject to federal approval. Statute read with curl on
+    # ftp.ilga.gov; its source line ends "104-852, eff. 8-21-26.)".
+    "ilcs_pac_5_501a": ('Illinois Public Aid Code, 305 ILCS 5/5-5.01a \u2014 supportive living facilities (current text, ILGA file repository)',
+        'https://ftp.ilga.gov/ILCS/Ch%200305/Act%200005/030500050K5-5.01a.html'),
+    "hfs_notice_slp_dcu_u65": ('Illinois Department of Healthcare and Family Services \u2014 Provider notice: Supportive Living Program Dementia Care Admissions for Residents Under 65 Years Old (14 December 2026)',
+        'https://hfs.illinois.gov/medicalproviders/notices/notice.prn261214b.html'),
     "dph_home_services_faq": ('Illinois Department of Public Health — Home Services Agency licensing FAQ',
                               'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/home-services/faq.html'),
     "idoa_inhome": ('Illinois Department on Aging — In-Home Care for Seniors',
@@ -703,6 +728,12 @@ SRC = {
                      'https://hfs.illinois.gov/medicalproviders/cc/mmai.html'),
     "hfs_slp_locate": ('Illinois HFS — Supportive Living Program locations by county',
                        'https://hfs.illinois.gov/medicalprograms/slf/locate.html'),
+    # 16 Dec 2026 (ESCG worker ACQ-1232, cse_014eaiSbwiTLukVBwsRgmG5H): SLP dementia
+    # care settings from age 44, subject to federal approval.
+    "slp_pac_5_501a": ('Illinois Public Aid Code, 305 ILCS 5/5-5.01a \u2014 supportive living facilities (current text, ILGA file repository)',
+        'https://ftp.ilga.gov/ILCS/Ch%200305/Act%200005/030500050K5-5.01a.html'),
+    "slp_hfs_notice_dcu_u65": ('Illinois Department of Healthcare and Family Services \u2014 Provider notice: Supportive Living Program Dementia Care Admissions for Residents Under 65 Years Old (14 December 2026)',
+        'https://hfs.illinois.gov/medicalproviders/notices/notice.prn261214b.html'),
     "hfs_slp_cook": ('Illinois HFS — Cook County Supportive Living Program sites',
                      'https://hfs.illinois.gov/medicalprograms/slf/cook.html'),
     "hfs_slp_resident": ('Illinois HFS — Supportive Living Program resident fact sheet',
@@ -722,6 +753,12 @@ SRC = {
                           'https://www.cms.gov/medicare/provider-enrollment-and-certification/certificationandcomplianc/downloads/usersguide.pdf'),
     "idph_ltc_report_2025": ('Illinois Department of Public Health — Long-term Care Annual Report 2025',
                              'https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/health-care-regulation/nursing-homes/ltc-report-2025.pdf'),
+    # 18 Dec 2026 (ESCG worker ACQ-1024): Medicare's booklet on choosing a nursing
+    # home (its two Care Compare warnings) and CMS's Special Focus Facility posting.
+    "medicare_choose_nh": ('Medicare.gov \u2014 Your Guide to Choosing a Nursing Home or Other Long-Term Services & Supports (PDF)',
+                           'https://www.medicare.gov/publications/02174-your-guide-to-choosing-a-nursing-home.pdf'),
+    "cms_sff_list": ('CMS \u2014 Special Focus Facility posting with candidate list, November 2026 (PDF)',
+                     'https://www.cms.gov/files/document/sff-posting-candidate-list-november-2026.pdf'),
     "cms_five_star": ('CMS — Five-Star Quality Rating System',
                       'https://www.cms.gov/medicare/health-safety-standards/certification-compliance/five-star-quality-rating-system'),
     "cms_qso2514_nh": ('CMS — QSO-25-14-NH, Revised Long-Term Care Surveyor Guidance '
@@ -1271,6 +1308,15 @@ SRC = {
                        'https://www.cdelaw.org/adult-guardianship-help-desk'),
     "cdel_qualify": ('Center for Disability and Elder Law \u2014 Qualifying for Community Programs, read 16 Dec 2026',
                      'https://www.cdelaw.org/qualifying-for-community-programs'),
+    # 16 Dec 2026 (ESCG worker ACQ-1191): the Village of Winnetka's own Fire
+    # Department pages for its own medication drop-box and sharps service; the
+    # Village confirmed the line by email the same day (em-1209w06).
+    "winnetka_walkin": ('Village of Winnetka \u2014 Fire Department Walk-In Services, read 16 Dec 2026',
+                        'https://www.villageofwinnetka.org/422/Walk-In-Services'),
+    "winnetka_meds": ('Village of Winnetka \u2014 Expired/Unused Medications, read 16 Dec 2026',
+                      'https://www.villageofwinnetka.org/424/ExpiredUnused-Medications'),
+    "winnetka_sharps": ('Village of Winnetka \u2014 Sharps Disposal Program, read 16 Dec 2026',
+                        'https://www.villageofwinnetka.org/425/Sharps-Disposal-Program'),
     "iepa_hhw_acceptable": ('Illinois EPA \u2014 Household Hazardous Waste: Acceptable Wastes, read 7 Dec 2026',
                             'https://epa.illinois.gov/topics/waste-management/waste-disposal/household-hazardous-waste/acceptable-wastes.html'),
     "iepa_hhw": ('Illinois EPA \u2014 Household Hazardous Wastes, read 7 Dec 2026',
@@ -2079,10 +2125,13 @@ GUIDES = [
                 "paying coinsurance, from providers who take part. CMS says the model is "
                 "only for people with Parts A and B who are &ldquo;not enrolled in "
                 "Medicare Advantage, including Special Needs Plans, or PACE "
-                "programs&rdquo;. For a parent in assisted living, CMS says the community "
+                "programs&rdquo;, and its list of who is eligible also includes "
+                "&ldquo;Has not elected the Medicare hospice benefit&rdquo;. For a "
+                "parent in assisted living, CMS says the community "
                 "must be one &ldquo;that has agreed to partner with a GUIDE "
                 "Participant&rdquo;, that such residents &ldquo;are not eligible for GUIDE "
-                "Respite Services&rdquo;, and that &ldquo;As of July 2026, patients "
+                "Respite Services, however, caregivers are still eligible for GUIDE "
+                "Caregiver Education and Support&rdquo;, and that &ldquo;As of July 2026, patients "
                 "living in a memory care unit are not eligible for GUIDE.&rdquo; See "
                 '<a href="/guides/medicare-guide-model-dementia-care/">Does Medicare '
                 "help with dementia care and respite for a parent at home?</a></p>",
@@ -2363,7 +2412,10 @@ GUIDES = [
         # The 2027 amounts were added on 9 Dec 2026 without a full re-read of the
         # page, so the review date stays and this names the exception (ACQ-213).
         "figures_except": ("the 2027 room and board amounts, read from the HFS "
-                           "notice of 7 December 2026 on 9 December 2026"),
+                           "notice of 7 December 2026 on 9 December 2026, and the "
+                           "ages 44 to 64 for dementia care settings, read from 305 "
+                           "ILCS 5/5-5.01a and the HFS notice of 14 December 2026 on "
+                           "16 December 2026"),
         "bridge": ("Supportive Living is one setting among several, and it only helps "
                "if it is the setting your parent needs. The program cannot tell "
                "you whether it is."),
@@ -2380,7 +2432,7 @@ GUIDES = [
                    "<strong>group care credit</strong> calculated from their own income, "
                    "and keeps a personal needs allowance of <strong>" + F["pna"] +
                    " a month</strong>."),
-        "sources": srcs("hfs_slf", "hfs_slp", "hfs_rb", "hfs_rb_2027", "hfs_slp_admission_2026", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025", "hfs_nemt", "mambulance", "mcompare_ma"),
+        "sources": srcs("hfs_slf", "hfs_slp", "hfs_rb", "hfs_rb_2027", "hfs_slp_admission_2026", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025", "hfs_nemt", "mambulance", "mcompare_ma", "slp_pac_5_501a", "slp_hfs_notice_dcu_u65"),
         "body": [
             ("What it is, and what it is not", [
                 "<p>A Supportive Living facility is not the same thing as a private-pay "
@@ -2479,6 +2531,21 @@ GUIDES = [
                 "daily scheduled activities,&rdquo; and that twenty Supportive "
                 "Living sites are certified dementia care settings, with more "
                 "than 520 apartments.</p>",
+                "<p>The age line is due to change, subject to federal approval. "
+                "Illinois&rsquo;s Public Aid Code now says: &ldquo;Subject to "
+                "federal approval, beginning January 1, 2027, any individual age 44 "
+                "to 64 who is diagnosed as having Alzheimer's disease or a related "
+                "dementia and is determined to be a person with a disability by the "
+                "Social Security Administration shall be eligible for services in a "
+                "supportive living dementia care setting if the individual meets all "
+                "other eligibility requirements&rdquo;. HFS&rsquo;s notice to "
+                "providers of 14 December 2026 says the change is &ldquo;pending "
+                "approval from The Centers for Medicare &amp; Medicaid Services "
+                "(CMS)&rdquo;, and adds: &ldquo;The Department of Healthcare and "
+                "Family Services (HFS) submitted a waiver amendment to CMS to allow "
+                "for these changes.&rdquo; Until that approval comes, read the list&rsquo;s "
+                "&ldquo;age 65+&rdquo; note as current, and ask HFS or the facility "
+                "whether it has.</p>",
                 "<p>Near Evanston the choice is narrow. HFS&rsquo;s Cook County "
                 "list, read on 17 November 2026, shows no Supportive Living site "
                 "in Evanston, Skokie, Wilmette, Niles, Morton Grove, "
@@ -2570,7 +2637,7 @@ GUIDES = [
                    "to show you its most recent state survey. Illinois rules require it "
                    "to make the results available for residents to review, so ask "
                    "before your parent becomes one."),
-        "sources": srcs("mcompare", "cms_five_star", "cms_five_star_tug", "idoa_ombudsman", "idph_nh", "idph_nh_quarterly", "ilcs_nh_3_210",
+        "sources": srcs("mcompare", "cms_five_star", "cms_five_star_tug", "medicare_choose_nh", "cms_sff_list", "idoa_ombudsman", "idph_nh", "idph_nh_quarterly", "ilcs_nh_3_210",
                         "ilcs_nh_aa", "ilcs_nh_a", "ilcs_nh_b", "ilcs_nh_c",
                         "ilcs_al_10", "idph_al_div", "ilcs_al_110", "iac_al_1020",
                         "ilcs_alz_15", "idph_ltc_report_2025"),
@@ -2625,6 +2692,25 @@ GUIDES = [
                 "how shifts are assigned, and how often agency staff fill in. Compare the "
                 "answers to the published figure. A community whose answers match its "
                 "data has told you something real; so has one where they do not.</p>",
+                "<p><strong>Two warnings to look for.</strong> Medicare&rsquo;s "
+                "booklet on choosing a nursing home explains two symbols on Care "
+                "Compare. Under &ldquo;Alert for abuse&rdquo;: &ldquo;If you see this "
+                "symbol next to a nursing home&rsquo;s name, it means that the nursing "
+                "home has been cited for issues related to abuse.&rdquo; Under "
+                "&ldquo;Alerts for special focus facilities&rdquo;: &ldquo;If you see "
+                "this symbol instead of a star rating, it means that the nursing home "
+                "has a history of serious quality issues.&rdquo; Search the home by "
+                "name on Care Compare and look beside its name and its rating.</p>",
+                "<p>CMS also publishes the Special Focus Facility list as a PDF, with "
+                "a table of candidates; of those, it says: &ldquo;These are nursing "
+                "homes that qualify to be selected as an SFF.&rdquo; For a family "
+                "&ldquo;considering admission to a nursing home included on this "
+                "list&rdquo;, CMS suggests you &ldquo;Ask the nursing home staff what "
+                "they are doing to improve the quality of care for residents in the "
+                "nursing home&rdquo; and &ldquo;Call your local State Ombudsman, "
+                "Administration on Aging, and local groups to find out more about the "
+                "nursing home.&rdquo; In Illinois the ombudsman is the Department on "
+                "Aging&rsquo;s program named above.</p>",
                 "<p>Note the scope limit honestly: Care Compare covers nursing homes "
                 "certified by Medicare or Medicaid. "
                 "Assisted living is licensed by the state rather than Medicare-certified, "
@@ -3606,7 +3692,9 @@ GUIDES = [
                 "applicant cannot qualify for a hardship waiver if they are not an "
                 "heir or legatee (named in the Will),&rdquo; and that &ldquo;An "
                 "undue hardship does not exist solely because recovery would "
-                "prevent applicants from receiving an inheritance.&rdquo; For the "
+                "prevent applicants from receiving an inheritance or when the "
+                "hardship was created by using estate planning methods in order "
+                "to avoid estate recovery.&rdquo; For the "
                 "family-business ground it adds that the property must produce "
                 "&ldquo;50% or more of their livelihood.&rdquo;</p>",
                 "<p>Where to send it: HFS&rsquo;s Hardship Waiver page says the "
@@ -4920,6 +5008,19 @@ GUIDES = [
                 "policy, and notes: &ldquo;Public Act 103-0747 revised with new updates "
                 "starting 1/1/2026.&rdquo; A SHIP counselor can go through the plans "
                 "with your parent before the 45 days run out.</p>",
+                "<p><strong>If your parent is 65 or older and outside every "
+                "enrollment window.</strong> The same 2026 guide, on its page 12, "
+                "says that for people 65 or older who are not in an "
+                "Open Enrollment Period or a Special Enrollment Period &ldquo;there is "
+                "still an option to get a Supplemental plan.&rdquo; It says one "
+                "insurer in Illinois &ldquo;offers policies to anyone over the age of "
+                "65 in ANY health condition, throughout the year at the same premium "
+                "rate as anyone in the same policy class&rdquo;, names it as Blue Cross "
+                "Blue Shield of Illinois, &ldquo;a Guarantee Issue Company in "
+                "2026&rdquo;, and adds: &ldquo;NOTE: BC/BS also has some plans with "
+                "underwriting.&rdquo; Ask which of its plans are sold that way, and ask "
+                "a SHIP counselor to compare the premium with your parent&rsquo;s "
+                "current coverage before changing anything.</p>",
                 "<p>The same Medicare.gov page names SHIP directly as the "
                 "free, no-strings-attached help for using those tools: "
                 "&ldquo;Get free personalized health insurance counseling. "
@@ -5622,7 +5723,7 @@ GUIDES = [
         "bridge": ("Naming who decides your parent&rsquo;s medical care is a "
                "different question from knowing what kind of care they "
                "actually need right now."),
-        "reviewed": "2026-12-13",
+        "reviewed": "2026-12-19",
         "listed": "2026-11-17",
         "title": "Illinois Advance Directive Forms and Health Care Power of Attorney",
         "h1": "Does my parent need a power of attorney for health care in Illinois?",
@@ -5646,7 +5747,8 @@ GUIDES = [
         "sources": srcs("idph_adv_directives", "ilaging_adv_directives",
                         "ilaging_legal_assistance", "idph_poa_form",
                         "lac_how_we_help", "lac_eligible",
-                        "ilcs_sos_34"),
+                        "ilcs_sos_34", "ilcs_poa_4_5_1", "ilcs_poa_4_10",
+                        "ilcs_probate_4_3"),
         "body": [
             ("The four advance directives Illinois recognizes", [
                 "<p>The Illinois Department of Public Health describes four "
@@ -5719,14 +5821,21 @@ GUIDES = [
                 "<li>Optionally, which of two statements about "
                 "life-sustaining treatment fits your parent&rsquo;s wishes, "
                 "and any limits they want to put on the agent</li>"
-                "<li>One adult witness who is not the agent or a successor "
-                "agent; not related to your parent or to the agents by blood, "
-                "marriage or adoption; not your parent&rsquo;s physician, "
-                "advanced practice registered nurse, dentist, podiatric "
-                "physician, optometrist or psychologist, or a relative of one; "
-                "and not an owner or operator (or a relative of one) of the "
-                "health care facility where your parent is a patient or "
-                "resident</li></ul>",
+                "<li>One witness, at least 18 years old, who can truthfully sign "
+                "the form&rsquo;s own witness statement: not the agent or a "
+                "successor agent; &ldquo;not related to the principal, the "
+                "agent, or the successor agent(s) by blood, marriage, or "
+                "adoption&rdquo; (so no relative of your parent, of the agent "
+                "or of any successor agent); not your parent&rsquo;s "
+                "physician, advanced practice registered nurse, dentist, "
+                "podiatric physician, optometrist or psychologist, or a "
+                "relative of one; and not an owner or operator (or a relative "
+                "of one) of the health care facility where your parent is a "
+                "patient or resident. Illinois law (755 ILCS 45/4-5.1) also "
+                "bars your parent&rsquo;s physician assistant, or a relative "
+                "of one, and for a corporate operator its directors and "
+                "executive officers, but not other employees such as social "
+                "workers or nurses</li></ul>",
                 "<p>The form&rsquo;s own instructions say: &ldquo;There is no "
                 "need to have the form notarized.&rdquo; Once it is signed, "
                 "they say to give a copy to the agent and to each successor "
@@ -5844,6 +5953,44 @@ GUIDES = [
                 "We Help page</a>, which goes to Illinois Legal Aid Online, or "
                 "call <strong>312-341-1070</strong>; it says &ldquo;we do not "
                 "accept requests for assistance by email&rdquo;.</p>",
+            ]),
+            ("What the free form does not do, and when to ask a lawyer", [
+                "<p>The state&rsquo;s short form gives the agent wide power. In "
+                "the words of the form set out in Illinois law (755 ILCS "
+                "45/4-10), the grant &ldquo;is intended to be as broad as "
+                "possible so that my agent will have the authority to make any "
+                "decision I could make to obtain or terminate any type of "
+                "health care, including withdrawal of nutrition and hydration "
+                "and other life-sustaining measures.&rdquo; Your parent can "
+                "narrow it: the form offers two optional statements about "
+                "life-sustaining treatment, of which your parent may choose "
+                "one, and a section headed &ldquo;SPECIFIC LIMITATIONS TO MY "
+                "AGENT'S DECISION-MAKING AUTHORITY&rdquo;, where the form "
+                "says your parent may limit the agent&rsquo;s powers or "
+                "&ldquo;prescribe special rules&rdquo; in their own words.</p>",
+                "<p>The form covers health care only. Bills, bank accounts and "
+                "property need a separate document; see "
+                '<a href="/guides/illinois-power-of-attorney-for-property/">'
+                "Power of Attorney for Property in Illinois, Explained</a>. "
+                "Your parent does not have to use the state form at all: its "
+                "own notice says any other document &ldquo;must be executed by "
+                "you, designate an agent who is over 18 years of age and not "
+                "prohibited from serving as your agent, and state the "
+                "agent's powers, but it need not be witnessed or conform in "
+                "any other respect to the statutory health care power.&rdquo; "
+                "The same notice adds: &ldquo;If you have questions about the "
+                "use of any form, you may want to consult your physician, "
+                "other health care provider, and/or an attorney.&rdquo;</p>",
+                "<p>None of the free state forms is a will, and a will has "
+                "stricter signing rules than the one witness and no notary of "
+                "the health care form. Under the Probate Act (755 ILCS 5/4-3), "
+                "&ldquo;Every will shall be in writing, signed by the testator "
+                "or by some person in his presence and by his direction and "
+                "attested in the presence of the testator by 2 or more "
+                "credible witnesses.&rdquo; Legal Aid Chicago&rsquo;s "
+                "eligibility page lists probate (wills and estates) among the "
+                "matters it does not handle, while saying it does do powers of "
+                "attorney.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>None of this decides what kind of care is right for your "
@@ -9083,6 +9230,15 @@ GUIDES = [
                 "setting would. If you are trying to work that out, the "
                 "<a href=\"/\">free six-question assessment</a> on the home page "
                 "is a private place to start.</p>",
+                "<p>A suggestion from this guide, not a rule: instead of a "
+                "yes-or-no question about moving, offer your parent a short menu "
+                "and ask which one they would try first. It might be a few hours "
+                "of help at home each week (<a "
+                "href=\"/guides/home-care-or-assisted-living-illinois/\">home care "
+                "or assisted living</a> compares the two), an <a "
+                "href=\"/guides/adult-day-care-evanston/\">adult day program</a> "
+                "a few days a week, or <a href=\"/guides/evanston-respite-care/\">a "
+                "short respite stay</a> that gives the family caregiver a break.</p>",
             ]),
         ],
     },
@@ -12153,7 +12309,7 @@ GUIDES = [
         "bridge": ("Getting your parent&rsquo;s bed back after a hospital stay is a "
                    "different question from knowing whether this nursing home is "
                    "still the right level of care for them going forward."),
-        "reviewed": "2026-12-13",
+        "reviewed": "2026-12-16",
         "listed": "2026-11-29",
         "title": "Nursing Home Bed-Hold in Illinois: Your Parent Goes to the Hospital",
         "h1": "My parent is in a nursing home and went to the hospital. Will they hold the bed, who pays, and do they have to take my parent back?",
@@ -12195,7 +12351,7 @@ GUIDES = [
                    "resident, CMS&rsquo;s guidance says this applies &ldquo;even if the residents have "
                    "outstanding Medicaid balances.&rdquo;"),
         "sources": srcs("cms_appendix_pp_232", "hfs_bedreserve_2012", "hfs_140_523",
-                        "ilcs_nh_3_401_1", "ilcs_nh_3_403", "idoa_ombudsman"),
+                        "ilcs_nh_3_401_1", "ilcs_nh_3_403", "idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman"),
         "body": [
             ("The facility must give you written notice of its bed-hold policy", [
                 "<p>CMS&rsquo;s guidance to surveyors on 42 CFR 483.15(d) says "
@@ -12403,9 +12559,8 @@ GUIDES = [
                 "and state law, and says ombudsmen &ldquo;work to resolve "
                 "problems of individual residents,&rdquo; and the same page says "
                 "&ldquo;The Services Provided are Free of Charge.&rdquo; "
-                "Reach it through the Senior HelpLine at 1-800-252-8966 (711 "
-                "TRS) or by email at Aging.SLTCOProgram@illinois.gov, or ask for "
-                "the regional Long-Term Care Ombudsman Program in your area. Family "
+                'Start with the regional Long-Term Care Ombudsman Program for the area where the facility is. For a facility in Evanston, the Department on Aging&rsquo;s <a href="https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html">list of regional ombudsman programs</a> names the City of Evanston&rsquo;s Health and Human Services Department, and the City&rsquo;s page says to call its Ombudsman Hotline at <a href="tel:+18474488696">847-448-8696</a> or email ombudsman@cityofevanston.org. For a facility elsewhere, find its region on that list (for suburban Cook County outside Evanston it names Legal Aid Chicago, (888) 401-8200). If you do not know the region, call the Senior HelpLine at 1-800-252-8966 (711 TRS). The City&rsquo;s page adds that for a nursing home that is not in Evanston you can call the same number and be referred to the ombudsman office for that area. The Department&rsquo;s program also takes email at Aging.SLTCOProgram@illinois.gov. '
+                "Family "
                 "members can call, but the program follows your parent&rsquo;s "
                 "wishes: &ldquo;Ombudsman work is directed by the "
                 "resident.&rdquo;</p>",
@@ -13639,7 +13794,7 @@ GUIDES = [
         "sources": srcs("idoa_resident_rights_brochure", "idoa_ltc_rights_page",
                         "idoa_state_federal_book", "idph_al_div", "idph_al_itr_form",
                         "idoa_ombudsman", "medicare_ltc_cov",
-                        "ilcs_al_90_current", "iac_295_2030"),
+                        "ilcs_al_90_current", "iac_295_2030", "iac_295_4010"),
         "body": [
             ("What the state says the contract must show", [
                 "<p>Families usually get a price in pieces: a monthly figure on a "
@@ -13712,6 +13867,15 @@ GUIDES = [
                 "apartment, what does the second person pay?</li>"
                 "<li><strong>The written care plan.</strong> When will it be written, "
                 "and do the services in it match the services in the quote?</li>"
+                "<li><strong>Medication help.</strong> Illinois&rsquo; assisted "
+                "living rules say a resident&rsquo;s service plan shall address "
+                "&ldquo;Whether the resident requires medication reminders, "
+                "supervision of self-administered medication, or medication "
+                "administration.&rdquo; Which of the three will your parent "
+                "receive, is it in the base rate or the care level, and what does "
+                "it cost? The same rule says a registered nurse helps develop the "
+                "plan if the resident is receiving &ldquo;nursing services or "
+                "medication administration&rdquo;.</li>"
                 "<li><strong>The bill.</strong> Will each statement be itemized, so "
                 "you can match every charge to a line of the contract?</li>"
                 "</ul>"
@@ -14560,7 +14724,7 @@ GUIDES = [
         "bridge": ("Knowing what happens when the money runs out is a different "
                    "question from knowing which level of care your parent needs "
                    "now."),
-        "reviewed": "2026-12-11",
+        "reviewed": "2026-12-16",
         "listed": "2026-12-02",
         "title": "When a Parent's Money Runs Out in Illinois Assisted Living",
         "h1": "What happens when your parent&rsquo;s money runs out in an Illinois assisted living?",
@@ -14586,7 +14750,7 @@ GUIDES = [
                    "settings are exempt from the law behind that process."),
         "sources": srcs("medicare_ltc_cov", "hfs_slp", "hfs_slf", "hfs_ltc_clients",
                         "idoa_state_federal_book", "idph_al_itr_form", "hfs_slp_complaint",
-                        "idoa_ombudsman", "hfs_slp_locate", "hfs_slp_cook", "hfs_3191",
+                        "idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman", "hfs_slp_locate", "hfs_slp_cook", "hfs_3191",
                         "hfs_slp_resident_complaint"),
         "body": [
             ("Medicare and most health insurance will not step in", [
@@ -14707,9 +14871,8 @@ GUIDES = [
                 "establishment until a decision is rendered.&rdquo; The Department on "
                 "Aging&rsquo;s Long-Term Care Ombudsman Program, which the form says "
                 "must receive the notice, lists &ldquo;Involuntary transfers or "
-                "discharges&rdquo; among the reasons to contact an ombudsman; reach "
-                "it through the <strong>Senior HelpLine at 1-800-252-8966</strong> "
-                "(711 TRS).</p>",
+                "discharges&rdquo; among the reasons to contact an ombudsman. Start with "
+                'the regional Long-Term Care Ombudsman Program for the area where the facility is. For a facility in Evanston, the Department on Aging&rsquo;s <a href="https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html">list of regional ombudsman programs</a> names the City of Evanston&rsquo;s Health and Human Services Department, and the City&rsquo;s page says to call its Ombudsman Hotline at <a href="tel:+18474488696">847-448-8696</a> or email ombudsman@cityofevanston.org. For a facility elsewhere, find its region on that list (for suburban Cook County outside Evanston it names Legal Aid Chicago, (888) 401-8200). If you do not know the region, call the Senior HelpLine at 1-800-252-8966 (711 TRS).</p>',
                 "<p>This IDPH process does not cover a certified Supportive Living "
                 "setting, which HFS says is exempt from the Assisted Living and Shared "
                 "Housing Act. The HFS pages read for this guide do not say what notice "
@@ -14765,8 +14928,8 @@ GUIDES = [
                 "after one. The Department on Aging&rsquo;s Long-Term Care Ombudsman "
                 "Program lists among the people it serves &ldquo;Individuals and "
                 "families who are considering long-term care facility placement as a "
-                "long-term care option&rdquo;. Reach it through the "
-                "<strong>Senior HelpLine at 1-800-252-8966</strong> (711 TRS).</p>",
+                "long-term care option&rdquo;. Start with "
+                'the regional Long-Term Care Ombudsman Program for the area where the facility is. For a facility in Evanston, the Department on Aging&rsquo;s <a href="https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html">list of regional ombudsman programs</a> names the City of Evanston&rsquo;s Health and Human Services Department, and the City&rsquo;s page says to call its Ombudsman Hotline at <a href="tel:+18474488696">847-448-8696</a> or email ombudsman@cityofevanston.org. For a facility elsewhere, find its region on that list (for suburban Cook County outside Evanston it names Legal Aid Chicago, (888) 401-8200). If you do not know the region, call the Senior HelpLine at 1-800-252-8966 (711 TRS).</p>',
             ]),
             ("What this guide could not verify", [
                 "<p>The HFS pages read for this guide do not say how long a parent "
@@ -14784,7 +14947,7 @@ GUIDES = [
         "bridge": ("Knowing whether your parents can stay together is a different "
                    "question from knowing what level of care each of them needs "
                    "now."),
-        "reviewed": "2026-12-10",
+        "reviewed": "2026-12-16",
         "listed": "2026-12-02",
         "title": "Can a Couple Share Illinois Assisted Living if Only One Needs Care?",
         "h1": "Can your parents live together in an Illinois assisted living when only one of them needs the care?",
@@ -14807,7 +14970,7 @@ GUIDES = [
                    "shall be terminated. Ask before you sign what would then happen for "
                    "the other parent."),
         "sources": srcs("ilcs_al_10_repo", "iac_295_200", "iac_295_4010", "iac_295_2030",
-                        "ilcs_al_75", "ilcs_al_150", "idoa_ombudsman",
+                        "ilcs_al_75", "ilcs_al_150", "idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman",
                         "ilcs_aoa_404"),
         "body": [
             ("Sharing one apartment is allowed", [
@@ -14967,8 +15130,8 @@ GUIDES = [
                 "<p>The Department on Aging&rsquo;s Long-Term Care Ombudsman Program "
                 "lists among the people it serves &ldquo;Individuals and families who "
                 "are considering long-term care facility placement as a long-term care "
-                "option&rdquo;. Reach it through the "
-                "<strong>Senior HelpLine at 1-800-252-8966</strong> (711 TRS).</p>",
+                "option&rdquo;. Start with "
+                'the regional Long-Term Care Ombudsman Program for the area where the facility is. For a facility in Evanston, the Department on Aging&rsquo;s <a href="https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html">list of regional ombudsman programs</a> names the City of Evanston&rsquo;s Health and Human Services Department, and the City&rsquo;s page says to call its Ombudsman Hotline at <a href="tel:+18474488696">847-448-8696</a> or email ombudsman@cityofevanston.org. For a facility elsewhere, find its region on that list (for suburban Cook County outside Evanston it names Legal Aid Chicago, (888) 401-8200). If you do not know the region, call the Senior HelpLine at 1-800-252-8966 (711 TRS).</p>',
                 "<p>That page speaks of long-term care facilities and does not mention "
                 "assisted living. Illinois law gives the Program the job to "
                 "&ldquo;investigate and resolve complaints made by or on behalf of "
@@ -16166,7 +16329,8 @@ GUIDES = [
     {
         "slug": "parent-belongings-moving-assisted-living-evanston",
         "figures_except": ("the IDPH Environmental Toxicology Program\u2019s TTY line and email "
-                           "address, read on 11 December 2026"),
+                           "address, read on 11 December 2026, and the Winnetka Fire Department\u2019s "
+                           "medication and sharps details, read on 16 December 2026"),
         "bridge": ("Sorting out what to do with the furniture is a separate "
                    "question from whether the move is the right level of care for "
                    "your parent."),
@@ -16194,7 +16358,8 @@ GUIDES = [
         "sources": srcs("evanston_special_pickups", "evanston_special_collection", "irs_p526",
                         "iepa_hhw_mercury", "iepa_hhw_acceptable", "iepa_hhw", "iepa_hhw_collections",
                         "idph_toxicology",
-                        "swalco_hcw", "swalco_accepted", "swalco_contact"),
+                        "swalco_hcw", "swalco_accepted", "swalco_contact",
+                        "winnetka_walkin", "winnetka_meds", "winnetka_sharps"),
         "body": [
             ("Before anything is given away", [
                 "<p>What the apartment already includes, and how much room there is, "
@@ -16267,6 +16432,27 @@ GUIDES = [
                 "and creams. Needles and other sharps go instead to the Evanston Fire "
                 "Department, 909 Lake St., Monday to Friday from 8 a.m. to 4 p.m., in "
                 "a sealed sharps container.</p>",
+                "<p>If your parent lives in Winnetka, the Village&rsquo;s own pages say "
+                "residents may bring expired or unused medications to the Winnetka "
+                "Fire Station, 428 Green Bay Road, where the collection drop-box is in "
+                "the front lobby vestibule, weekdays from 8:30 a.m. to 5 p.m. The box "
+                "&ldquo;cannot accept liquid or loose medications&rdquo;; for liquid "
+                "medication, the page says to check with the prescribing pharmacy, and "
+                "adds that the Winnetka Police Department holds a DEA Drug Take-Back "
+                "one-day event twice a year, usually in spring and fall, that "
+                "&ldquo;is able to accept liquid medications&rdquo;; the dates are "
+                "posted in the News section of the Village website. "
+                "For sharps, the Fire Department accepts containers of needles, "
+                "syringes, Epi Pens and diabetic finger prick cartridges, Monday "
+                "through Friday from 8:30 a.m. to 5 p.m.; it offers biohazard sharps "
+                "containers for use at home, and asks that you bring a filled one in "
+                "and exchange it for a new one rather than use a coffee can. It "
+                "accepts nothing from businesses, schools or institutions, so this is "
+                "for your parent&rsquo;s own household sharps; for other drop-off "
+                "places it points to the Solid Waste Agency of Northern Cook County "
+                "(SWANCC) at 847-724-9205. The "
+                "Village says there is no charge for these walk-in services; questions "
+                "go to 847-501-6029.</p>",
                 "<p>The same page lists the Levy Senior Center, 300 Dodge Ave., and "
                 "the Evanston Ecology Center, 2024 McCormick Blvd., as places to drop "
                 "off cable receivers, mobile phones, computer monitors, laptops and "
@@ -20988,7 +21174,8 @@ GUIDES = [
         "slug": "dementia-behavior-assisted-living-illinois",
         "bridge": ("Whether a parent with dementia can stay depends on what the "
                    "community has tried, not only on what happened."),
-        "reviewed": "2026-12-13",
+        "reviewed": "2026-12-16",
+        "listed": "2026-12-13",
         "title": "Dementia and Aggression: Must My Parent Leave Assisted Living?",
         "h1": "My parent with dementia has become aggressive: can an Illinois assisted living or memory care make them leave?",
         "desc": ("What Illinois law says when a parent with dementia becomes "
@@ -21012,7 +21199,7 @@ GUIDES = [
                    "a hospital stay the Act limits when a community may refuse to take "
                    "a resident back."),
         "sources": srcs("ilcs_al_150", "ilcs_al_75", "ilcs_al_80_cur",
-                        "ilcs_al_10_repo", "mh_inpatient", "idoa_ombudsman"),
+                        "ilcs_al_10_repo", "mh_inpatient", "idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman"),
         "body": [
             ("Who this page covers", [
                 "<p>This page is about assisted living and shared housing "
@@ -21165,9 +21352,10 @@ GUIDES = [
                 "offices the Act says must receive a move-out notice. The Illinois "
                 "Department on Aging says: &ldquo;Ombudsmen work to resolve problems "
                 "of individual residents&rdquo;. Its page says you can reach an "
-                "ombudsman by calling the Department&rsquo;s Senior HelpLine, "
-                "1-800-252-8966, by email, or through the regional Long-Term Care "
-                "Ombudsman Program for your area. <a "
+                "ombudsman through the Senior HelpLine, by email, or through the "
+                "regional program for your area. Start with "
+                'the regional Long-Term Care Ombudsman Program for the area where the facility is. For a facility in Evanston, the Department on Aging&rsquo;s <a href="https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html">list of regional ombudsman programs</a> names the City of Evanston&rsquo;s Health and Human Services Department, and the City&rsquo;s page says to call its Ombudsman Hotline at <a href="tel:+18474488696">847-448-8696</a> or email ombudsman@cityofevanston.org. For a facility elsewhere, find its region on that list (for suburban Cook County outside Evanston it names Legal Aid Chicago, (888) 401-8200). If you do not know the region, call the Senior HelpLine at 1-800-252-8966 (711 TRS). '
+                "<a "
                 "href=\"/guides/illinois-care-facility-complaint/\">The complaint "
                 "guide</a> explains how to file a complaint about a licensed care "
                 "facility with the state.</p>",
@@ -21824,7 +22012,8 @@ GUIDES = [
         "bridge": ("A good offer settles what the first months will cost; it does "
                    "not settle whether assisted living is the level of care your "
                    "parent needs."),
-        "reviewed": "2026-12-13",
+        "reviewed": "2026-12-16",
+        "listed": "2026-12-13",
         "title": "Assisted Living Move-In Specials in Illinois: What to Check",
         "h1": "Assisted living move-in specials in Illinois: what to check before you sign",
         "desc": ("A discount for the first months or a waived community fee: what "
@@ -21844,7 +22033,7 @@ GUIDES = [
                    "service plan. So ask for the special in the contract, and "
                    "ask what the monthly bill will be once it ends."),
         "sources": srcs("ilcs_al_90_cur", "ilcs_al_85_cur", "iac_295_2030",
-                        "ilcs_al_10_cur", "idph_al_div", "idoa_ombudsman",
+                        "ilcs_al_10_cur", "idph_al_div", "idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman",
                         "hfs_slp"),
         "body": [
             ("What Illinois law says about move-in specials", [
@@ -22059,8 +22248,8 @@ GUIDES = [
                 "and the Department on Aging lists among the people it serves "
                 "&ldquo;Individuals and families who are considering long-term "
                 "care facility placement as a long-term care option&rdquo;, so you "
-                "can ask before you sign. Call the <strong>Senior HelpLine at "
-                "1-800-252-8966 (711 TRS)</strong>.</p>",
+                "can ask before you sign. Start with "
+                'the regional Long-Term Care Ombudsman Program for the area where the facility is. For a facility in Evanston, the Department on Aging&rsquo;s <a href="https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html">list of regional ombudsman programs</a> names the City of Evanston&rsquo;s Health and Human Services Department, and the City&rsquo;s page says to call its Ombudsman Hotline at <a href="tel:+18474488696">847-448-8696</a> or email ombudsman@cityofevanston.org. For a facility elsewhere, find its region on that list (for suburban Cook County outside Evanston it names Legal Aid Chicago, (888) 401-8200). If you do not know the region, call the Senior HelpLine at 1-800-252-8966 (711 TRS).</p>',
                 "<p>IDPH&rsquo;s Assisted Living page links to a complaint form, "
                 "online and as a PDF. "
                 '<a href="/guides/illinois-care-facility-complaint/">How to file a '
@@ -22758,7 +22947,8 @@ GUIDES = [
         "sources": srcs("idph_al_div", "idph_alz_page", "medicare_ltc_cov",
                         "medicare_signup_disability", "hfs_slp_hcbs", "hfs_slf",
                         "idoa_ccp", "hfs_pd_waiver", "hfs_aabd_medical",
-                        "hfs_hbwd", "idoa_alz_dementia"),
+                        "hfs_hbwd", "idoa_alz_dementia", "ilcs_pac_5_501a",
+                        "hfs_notice_slp_dcu_u65"),
         "body": [
             ("Dementia before 65 is less common, which is why the rules feel built for someone else", [
                 "<p>The Illinois Department of Public Health says that "
@@ -22833,7 +23023,29 @@ GUIDES = [
                 "provider must designate which of these two populations it will "
                 "serve.&rdquo; The page does not say whether dementia alone "
                 "counts as a physical disability for someone under 65; ask HFS "
-                "before counting on it. HFS also says: &ldquo;Contact a "
+                "before counting on it. A change is coming for its dementia care "
+                "units. Illinois&rsquo;s Public Aid Code now says: &ldquo;Subject "
+                "to federal approval, beginning January 1, 2027, any individual "
+                "age 44 to 64 who is diagnosed as having Alzheimer's disease or a "
+                "related dementia and is determined to be a person with a "
+                "disability by the Social Security Administration shall be "
+                "eligible for services in a supportive living dementia care "
+                "setting if the individual meets all other eligibility "
+                "requirements&rdquo;. HFS&rsquo;s notice to providers of 14 "
+                "December 2026 says the change is &ldquo;pending approval from The "
+                "Centers for Medicare &amp; Medicaid Services (CMS)&rdquo; and that "
+                "HFS &ldquo;submitted a waiver amendment to CMS&rdquo;. So if that "
+                "approval comes, a parent aged 44 to 64 with dementia whom Social "
+                "Security has found disabled may qualify for a Supportive Living "
+                "dementia care unit from 1 January 2027, but only if they also "
+                "meet the program&rsquo;s other eligibility rules for those units. "
+                "The notice says that &ldquo;SLP Dementia Care Units (DCUs) may "
+                "accept&rdquo; people aged 44 through 64 with an early-onset "
+                "dementia diagnosis as Social Security defines it, so this new "
+                "route leads only to sites with a dementia care unit, and each unit "
+                "decides; it does not say whether a site without one may take them "
+                "under the 22-64 physical-disability rule. Ask HFS or the program "
+                "whether approval has come. HFS also says: &ldquo;Contact a "
                 "supportive living program (SLP) directly to assist with "
                 "arranging for required assessments.&rdquo; <a href=\"/guides/illinois-supportive-living-program/\">Illinois "
                 "Supportive Living Program, explained</a> covers the rest of "
@@ -23561,6 +23773,8 @@ GUIDES = [
         "bridge": ("A list of offices tells you whom to ring; it cannot tell you "
                    "what kind of help your parent needs now."),
         "reviewed": "2026-12-15",
+        # 18 Dec 2026 (ACQ-1328, per ops/reviews/live/skokie-who-to-call.md).
+        "figures_except": "North Shore Senior Center&rsquo;s, read on 18 December 2026",
         "title": "Who to Call in Skokie When a Parent Needs Help",
         "h1": "Who to call in Skokie when an older parent needs help",
         "desc": ("Public offices that help Skokie families with an older "
@@ -23594,7 +23808,7 @@ GUIDES = [
                         "niles_twp_faq", "niles_twp_legal", "niles_twp_pantry",
                         "idoa_helpline", "idoa_aps_program",
                         "idoa_abuse_reporting", "idoa_benefit_access",
-                        "idoa_ombudsman_regions"),
+                        "idoa_ombudsman_regions", "nssc_caregiver"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>Village of Skokie Human Services.</strong> The "
@@ -23660,6 +23874,23 @@ GUIDES = [
                 "&ldquo;may be covered by Illinois Medicaid or Medicare Advantage "
                 "plans&rdquo; and to contact the plan; it says nothing about "
                 "Original Medicare.</p>",
+                # 18 Dec 2026 (ESCG worker ACQ-1328): caregiver line, as on the
+                # Morton Grove page; North Shore Senior Center's own Caregiver
+                # Support page read 18 Dec 2026.
+                "<p><strong>A break for the family caregiver.</strong> North "
+                "Shore Senior Center says the primary caregiver of an older "
+                "adult with physical or cognitive limitations may be eligible "
+                "for respite; among its conditions, the person cared for must "
+                "&ldquo;reside in Evanston, or the townships of Maine, New "
+                "Trier, Niles, or Northfield&rdquo; (Skokie is in Niles "
+                "Township) and must be open to one of the center&rsquo;s care "
+                "coordinators, with a comprehensive care coordination "
+                "assessment in the past 12 months. "
+                "The center says respite &ldquo;can be in-home assistance, adult "
+                "day service for people living with memory loss, or a brief "
+                "stay in a nursing facility.&rdquo; Its Caregiver Support line is "
+                '<a href="tel:+18477846041">847-784-6041</a>, or '
+                "caregiversupport@nssc.org.</p>",
             ]),
             ("Money, benefits and Medicare questions", [
                 "<p><strong>Benefit Access applications.</strong> The Village "
@@ -23723,7 +23954,8 @@ GUIDES = [
                 "<p>For the City of Evanston&rsquo;s own offices next door, see "
                 '<a href="/guides/evanston-who-to-call/">who to call in '
                 "Evanston</a>. Numbers and hours are as printed on each "
-                "office&rsquo;s own page on 15 December 2026; offices can change "
+                "office&rsquo;s own page on 15 December 2026 (North Shore Senior "
+                "Center&rsquo;s caregiver line on 18 December 2026); offices can change "
                 "them, so the sources below link to each page.</p>",
             ]),
         ],
@@ -23853,11 +24085,13 @@ GUIDES = [
                 "&ldquo;at affordable rates&rdquo;; the resident contacts them and "
                 "agrees the work directly. Questions to 847-663-3070.</p>",
                 "<p><strong>A break for the family caregiver.</strong> North "
-                "Shore Senior Center offers respite for a caregiver looking "
-                "after an older adult; among its conditions, the person cared "
-                "for must &ldquo;reside in Evanston, or the townships of Maine, "
-                "New Trier, Niles, or Northfield&rdquo; and have had a care "
-                "coordination assessment with the center in the past 12 months. "
+                "Shore Senior Center says the primary caregiver of an older "
+                "adult with physical or cognitive limitations may be eligible "
+                "for respite; among its conditions, the person cared for must "
+                "&ldquo;reside in Evanston, or the townships of Maine, New "
+                "Trier, Niles, or Northfield&rdquo; and must be open to one of "
+                "the center&rsquo;s care coordinators, with a comprehensive "
+                "care coordination assessment in the past 12 months. "
                 "The center says respite &ldquo;can be in-home assistance, adult "
                 "day service for people living with memory loss, or a brief "
                 "stay in a nursing facility.&rdquo; Its Caregiver Support line is "
@@ -25012,6 +25246,166 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "parent-hoarding-unsafe-home-illinois",
+        "bridge": ("Making the house safe enough is one question; whether your "
+               "parent needs more help than the house can ever give them is "
+               "another."),
+        "reviewed": "2026-12-16",
+        "title": "Parent Hoarding and the Home Is Unsafe: Who to Call in Illinois",
+        "h1": "My parent's home is so cluttered it is unsafe, and they refuse help: what can we do in Illinois?",
+        "desc": ("A parent's hoarding near Evanston: the local hoarding task "
+                 "force, when Illinois treats it as self-neglect, and why a "
+                 "forced clean-out backfires."),
+        "intent": "how-to / safety",
+        "answer": ("Start with the person, not the pile. Near Evanston, the "
+                   "<strong>Skokie Hoarding Task Force</strong>, whose members "
+                   "include the City of Evanston, names CJE SeniorLife Care "
+                   "Management (773-508-1310 or 773-508-1311) as its contact. "
+                   "If you believe your parent is in danger and they are 60 or "
+                   "older (or 18 to 59 with a disability) and living in their "
+                   "own home, the Illinois <strong>Adult Protective Services "
+                   "hotline, 1-866-800-1409</strong>, takes reports of "
+                   "self-neglect 24 hours a day. Clutter alone is not enough: the Illinois "
+                   "Department on Aging says &ldquo;Hoarding can fall under the "
+                   "self-neglect category only when the hoarding behavior and "
+                   "situation meets the threshold in which the person is "
+                   "endangered.&rdquo; A parent who is able to decide can also "
+                   "say no to help."),
+        "sources": srcs("cje_hoarding_guide", "idoa_self_neglect_brochure",
+                        "idoa_abuse_reporting", "idoa_aps_after_report"),
+        "body": [
+            ("What the local task force's guide says to look for", [
+                "<p>The Skokie Hoarding Task Force&rsquo;s 2024 guide, published "
+                "by CJE SeniorLife, is written for families as well as "
+                "professionals. Its list of health and safety risks reads like "
+                "the reasons families start worrying: &ldquo;Increased risk of "
+                "fall and injuries&rdquo;, &ldquo;Medication "
+                "Mismanagement&rdquo;, &ldquo;Bills/property taxes not being "
+                "paid or taxes not filed&rdquo;, &ldquo;Fire hazards caused by "
+                "blocked exits and large amounts of flammable items&rdquo;, and "
+                "&ldquo;Emergency response personnel may not be able to "
+                "navigate inside the home&rdquo;. It suggests asking about "
+                "medications, memory, mobility, food, the last visit to a "
+                "primary care doctor and the bills, and says that where basic "
+                "needs are not being met, the next step is a professional or "
+                "911.</p>",
+                "<p>The same guide advises against the clean-out many families "
+                "plan for a weekend visit. In its words, clearing the home "
+                "without the person&rsquo;s permission or involvement means "
+                "&ldquo;The individual&rsquo;s trust will be lost&rdquo;, and the "
+                "home fills up again because the behavior itself has not been "
+                "addressed. If a forced clean-out is judged medically or legally "
+                "necessary anyway, the guide says mental health staff should be "
+                "there when your parent comes back into the home and available "
+                "afterwards. Treatment and the reasons behind hoarding are "
+                "medical questions for your parent&rsquo;s doctor; this guide "
+                "does not cover them.</p>",
+            ]),
+            ("Who to call near Evanston", [
+                "<p>The <strong>Skokie Hoarding Task Force</strong> wrote its "
+                "guide &ldquo;for use by professionals and consumers who may "
+                "encounter hoarding&rdquo;. Its members, as the 2024 guide lists "
+                "them, include the City of Evanston, CJE SeniorLife Care "
+                "Management, North Shore Senior Center, Metropolitan Family "
+                "Services, the Josselyn Center, the Village of Skokie and the "
+                "Cook County Sheriff&rsquo;s Office, among others. For more "
+                "information it names CJE SeniorLife Care Management at "
+                "<strong>773-508-1310 or 773-508-1311</strong>. The guide is "
+                "dated 2024, so confirm the details when you call.</p>",
+                "<p>The guide also lists, for general care management and "
+                "other questions about adults aged 60 or older, CJE SeniorLife "
+                "at 773-508-1000 and North Shore Senior Center at 847-864-3721. "
+                "For Adult Protective Services it names Metropolitan Family "
+                "Services, whose area includes Evanston and Skokie: its APS line, "
+                "312-986-4332, is listed for Monday to Friday, 8:30am to 5pm, "
+                "and its Skokie office at 847-425-7500. Outside those hours the "
+                "state&rsquo;s 24-hour hotline below is the number.</p>",
+                "<p>Not sure it is serious enough? The task force guide says "
+                "&ldquo;It is always useful to call (without giving the "
+                "individual&rsquo;s name) if you are unsure&rdquo; whether the "
+                "situation meets the program&rsquo;s requirements. It adds that a "
+                "report can also cover hoarding caused by, or not prevented by, "
+                "someone the older adult has a relationship with, and that the "
+                "requirements for that kind of report (passive neglect) "
+                "&ldquo;can be less stringent than for self-neglect&rdquo;.</p>",
+                "<p>For a crisis the same guide is plain: if the person "
+                "&ldquo;is overtly psychotic or appears to be a danger to self "
+                "or others&rdquo;, call 911; if there is no imminent risk of "
+                "harm, call 988, the mental health crisis line.</p>",
+                "<p>If your parent is in Evanston and you need the wider list of "
+                "local offices, "
+                '<a href="/guides/evanston-who-to-call/">Who to call in '
+                "Evanston</a> gathers them in one place.</p>",
+            ]),
+            ("When it counts as self-neglect: Adult Protective Services", [
+                "<p>Illinois Adult Protective Services (APS), run by the "
+                "Department on Aging, takes reports about adults age 60 or "
+                "older, and adults age 18&ndash;59 with disabilities, living in "
+                "the community. Its self-neglect brochure is careful about "
+                "hoarding. It says &ldquo;Hoarding can fall under the "
+                "self-neglect category only when the hoarding behavior and "
+                "situation meets the threshold in which the person is "
+                "endangered&rdquo;, and that &ldquo;problems such as "
+                "homelessness, alcoholism, substance abuse or hoarding do not "
+                "in and of themselves rise to the danger levels that would "
+                "allow for APS to intervene.&rdquo; A caseworker decides that, "
+                "not the family: on whether you need to be sure before "
+                "reporting, the brochure answers that &ldquo;you should call if "
+                "you suspect.&rdquo;</p>",
+                "<p>To report, call the statewide, 24-hour Adult Protective "
+                "Services Hotline, <strong>1-866-800-1409</strong>. The "
+                "Department&rsquo;s reporting page says &ldquo;Anonymous reports "
+                "are accepted.&rdquo; Its page on what happens after a report "
+                "says a caseworker responds by severity, &ldquo;within 24 hours "
+                "for life threatening situations&rdquo; and within 72 hours for "
+                "most neglect and non-threatening physical abuse situations; it "
+                "does not give a separate time for a self-neglect report, so say "
+                "plainly on the call if you think your parent is in danger "
+                "now. If your parent lives in a nursing facility, the reporting "
+                "page sends you instead to the Illinois Department of Public "
+                "Health&rsquo;s Nursing Home Complaint Hotline, 1-800-252-4343; "
+                "in a Supportive Living Program setting, to the Department of "
+                "Healthcare and Family Services&rsquo; SLP Complaint Hotline, "
+                "1-844-528-8444. "
+                '<a href="/guides/illinois-elder-abuse-reporting/">What to do '
+                "about suspected elder abuse or neglect at home</a> explains "
+                "the hotline and what each term covers.</p>",
+            ]),
+            ("If your parent says no", [
+                "<p>APS cannot make a capable adult accept help. The "
+                "Department on Aging&rsquo;s page on what happens after a report "
+                "says &ldquo;a competent person may refuse an assessment and "
+                "may refuse all services and interventions&rdquo;, and its "
+                "brochure says the program &ldquo;is based on the adult&rsquo;s "
+                "right to self-determination&rdquo;. Where a person has "
+                "dementia or another cognitive impairment, the same page says "
+                "the APS provider agency in some cases petitions the court for "
+                "guardianship, and that &ldquo;Guardianship and/or alternative "
+                "long-term care residential services are always the last "
+                "resort.&rdquo;</p>",
+                "<p>That leaves most of the work with the family: keep visiting, "
+                "keep the doctor involved, and start with what makes the home "
+                "dangerous: the task force guide&rsquo;s list of fire and "
+                "building code problems begins with blocked exits and includes "
+                "a stove, refrigerator or sink that does not work. If your parent "
+                "rents, the guide notes that the landlord is usually responsible "
+                "for repairing those, unless the lease says otherwise, and that "
+                "the tenant must then give the landlord access. "
+                '<a href="/guides/illinois-parent-refuses-to-move-guardianship/">'
+                "My parent is not safe at home but refuses to move</a> covers "
+                "what families can do before and after it comes to "
+                "guardianship.</p>",
+                "<p>If the home cannot be made safe, or your parent cannot keep "
+                "up with meals, medicines and bills even once it is cleared, "
+                "the question becomes how much help they need and where. The "
+                "free <a href=\"/\">six-question assessment</a> on this site "
+                "walks through that question. It asks for no name, no email "
+                "and no phone number to see results, and your answers never "
+                "leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -25390,7 +25784,7 @@ RELATED = {
         "evanston-who-to-call",
         "illinois-elder-abuse-reporting"],
     "evanston-who-to-call": [
-        "illinois-parent-unsafe-driving-family-report",
+        "parent-hoarding-unsafe-home-illinois",
         "skokie-who-to-call",
         "illinois-who-to-call"],
     "nursing-homes-evanston": [
@@ -25552,7 +25946,7 @@ RELATED = {
         "illinois-home-care-ombudsman-program"],
     "illinois-elder-abuse-reporting": [
         "illinois-parent-refuses-to-move-guardianship",
-        "illinois-home-care-ombudsman-program",
+        "parent-hoarding-unsafe-home-illinois",
         "elderly-parent-scammed-illinois"],
     "illinois-benefit-access-program": [
         "illinois-medicare-savings-program",
@@ -25727,8 +26121,11 @@ RELATED = {
         "independent-living-evanston",
         "levels-of-senior-care-explained",
         "check-illinois-inspection-records"],
+    # 18 Dec 2026 (ESCG worker ACQ-411): the family caregiver support guide
+    # replaces illinois-community-care-program here (the body already links it;
+    # it keeps 5 other inbound links).
     "illinois-hire-family-member-caregiver": [
-        "illinois-community-care-program",
+        "illinois-family-caregiver-support-program",
         "illinois-home-caregiver-background-check",
         "home-care-or-assisted-living-illinois"],
     # 14 Dec 2026 (ESCG worker ACQ-972, merge of main): the move-in specials
@@ -26082,6 +26479,14 @@ RELATED = {
         "rehab-hospital-or-nursing-home-rehab-medicare",
         "hospital-discharge-not-safe-to-go-home",
         "who-qualifies-for-assisted-living-illinois"],
+    # 16 Dec 2026 (ESCG worker ACQ-1160): the hoarding guide, named from the
+    # elder-abuse guide (replacing illinois-home-care-ombudsman-program, which
+    # keeps 2 inbound) and from evanston-who-to-call (replacing
+    # illinois-parent-unsafe-driving-family-report, which keeps 2).
+    "parent-hoarding-unsafe-home-illinois": [
+        "illinois-elder-abuse-reporting",
+        "illinois-parent-refuses-to-move-guardianship",
+        "parent-belongings-moving-assisted-living-evanston"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -26604,9 +27009,11 @@ CARDS = {
     "illinois-family-caregiver-support-program": (
         "Staying at home",
         "Is there help for the caregiver, not just the parent?",
-        "Illinois funds respite, counseling and training for the person "
-        "doing the caring, delivered through a local Caregiver Resource "
-        "Center — what it covers, and what it does not say."),
+        # 18 Dec 2026 (ESCG worker ACQ-411, reader check): the program, not
+        # each service, is what Illinois funds; it connects caregivers to them.
+        "Illinois funds a program that connects the person doing the caring "
+        "to respite, counseling and training through a local Caregiver "
+        "Resource Center — what it covers, and what it does not say."),
     "illinois-senior-health-insurance-program": (
         "Medicare",
         "Free help choosing a Medicare plan in Illinois",
@@ -27139,6 +27546,12 @@ CARDS = {
         "After a stroke: home, assisted living or nursing home?",
         "Medicare rehab first, then what an Illinois assisted living may not "
         "accept or keep: transfers, swallowing, speech and memory."),
+    "parent-hoarding-unsafe-home-illinois": (
+        "Staying at home",
+        "Parent hoarding and the home is unsafe",
+        "A local hoarding task force to call, when Adult Protective "
+        "Services treats hoarding as self-neglect, and why a forced "
+        "clean-out tends to backfire."),
 }
 
 
@@ -27337,7 +27750,7 @@ SOURCING_BODY = [
         "Illinois statutes, the City of Evanston, the Village of Skokie, the Village of "
         "Morton Grove, Niles Township and the Housing Authority of "
         "Cook County, North Shore Senior Center for its own programs and "
-        "contacts, plus the CareScout Cost of Care Survey for typical "
+        "contacts, the Village of Winnetka for its own services, plus the CareScout Cost of Care Survey for typical "
         "prices. A check in the site&rsquo;s build refuses any other website "
         "in a guide&rsquo;s list of sources, with two exceptions.</p>",
         "<p>The first, and only in the cost guide: a community&rsquo;s own "

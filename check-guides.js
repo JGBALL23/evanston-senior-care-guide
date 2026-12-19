@@ -110,6 +110,11 @@ const PRIMARY_HOSTS = [
   // official site for its own services, contacts and eligibility. Named under
   // Tests changed in the review pull request.
   "mortongroveil.org",    // Village of Morton Grove programs
+  // villageofwinnetka.org added 2026-12-16 by the ESCG worker (ACQ-1191) under
+  // the owner's source rule of 15 Dec 2026: a public body's official site cited
+  // for its own services (the Fire Department's medication drop-box and sharps
+  // service). Named under 'Tests changed' in its review pull request.
+  "villageofwinnetka.org", // Village of Winnetka, its own services
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
@@ -139,6 +144,12 @@ function isPrimarySource(href) {
    sentence that cites one of these and holds it to that scope, and a guide
    that uses one must still carry at least two primary sources of its own. */
 const OWN_SERVICE_SOURCES = {
+  // Skokie Hoarding Task Force (City of Evanston a member): its own 2024 guide,
+  // published by CJE SeniorLife, for who the task force is, how to reach it and
+  // the steps it advises, never a medical or legal statement. Proposed by the
+  // ESCG worker (ACQ-1160) under the owner's rule of 15 Dec 2026 as a named
+  // check change in its review pull request.
+  "parent-hoarding-unsafe-home-illinois": ["cje.net/wp-content/uploads/2024/08/Hoarding-Task-Force-Field-Guide-2024.pdf"],
   // Alzheimer's Association: the 24/7 Helpline and its support groups only
   // (its help-support pages), never its statistics or research pages.
   "illinois-memory-care-assisted-living": ["alz.org/help-support/"],
@@ -580,14 +591,24 @@ check("IL guide: the sources footnote says the listing-website figures did not c
    Still exact: these nine guides and no other.
    Merged 2026-12-16 (ESCG worker ACQ-1156): union of both sides. Still exact:
    these 11 guides and no other. */
+/* Re-pinned 2026-12-18 (ESCG worker ACQ-1328; reader check in
+   ops/reviews/live/skokie-who-to-call.md): the Skokie who-to-call page now prints
+   North Shore Senior Center's caregiver line, read on 18 Dec 2026, not on its
+   15 Dec review date, so its footnote names that exception. Still exact:
+   these 12 guides and no other. */
 check("only the guides listed here carry a footnote exception",
-  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,illinois-home-delivered-meals,illinois-medicaid-long-term-care,illinois-medicare-savings-program,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,medicare-durable-medical-equipment-coverage,parent-belongings-moving-assisted-living-evanston,selling-parents-house-illinois-medicaid");
+  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,illinois-home-delivered-meals,illinois-medicaid-long-term-care,illinois-medicare-savings-program,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,medicare-durable-medical-equipment-coverage,parent-belongings-moving-assisted-living-evanston,selling-parents-house-illinois-medicaid,skokie-who-to-call");
+check("Skokie who-to-call: the sources footnote dates North Shore Senior Center's figures to 18 December 2026",
+  /Every figure on this page was read from the source listed above on 15 December 2026, except North Shore Senior Center&rsquo;s, read on 18 December 2026\./.test(flat(page["skokie-who-to-call"])));
 check("medical-equipment guide: the sources footnote dates the home oxygen figures to 15 December 2026",
   /Every figure on this page was read from the source listed above on 17 November 2026, except the home oxygen figures, read from Medicare\.gov&rsquo;s oxygen page on 15 December 2026\./.test(flat(page["medicare-durable-medical-equipment-coverage"])));
 check("meals guide: the sources footnote dates the City of Evanston group-dining details to 15 December 2026",
   /Every figure on this page was read from the source listed above on 17 November 2026, except the City of Evanston group-dining details, read from the City of Evanston page on 15 December 2026\./.test(flat(page["illinois-home-delivered-meals"])));
-check("SLP guide: the sources footnote dates the 2027 room and board amounts to 9 December 2026",
-  /Every figure on this page was read from the source listed above on 18 October 2026, except the 2027 room and board amounts, read from the HFS notice of 7 December 2026 on 9 December 2026\./.test(flat(page["illinois-supportive-living-program"])));
+// 16 Dec 2026 (ESCG worker ACQ-1232): the footnote also names the ages 44 to 64
+// for dementia care settings, read from 305 ILCS 5/5-5.01a and the HFS notice of
+// 14 December 2026 on 16 December 2026 (independent reader's correction).
+check("SLP guide: the sources footnote dates the 2027 room and board amounts to 9 December 2026 and the dementia ages to 16 December 2026",
+  /Every figure on this page was read from the source listed above on 18 October 2026, except the 2027 room and board amounts, read from the HFS notice of 7 December 2026 on 9 December 2026, and the ages 44 to 64 for dementia care settings, read from 305 ILCS 5\/5-5\.01a and the HFS notice of 14 December 2026 on 16 December 2026\./.test(flat(page["illinois-supportive-living-program"])));
 /* 15 Dec 2026 (ESCG worker ACQ-890): the footnote also dates the Chicago-area
    median from CareScout's online cost tool; re-pinned, named under Tests changed. */
 check("cost guide: the sources footnote dates the Trulee Evanston prices to 12 November 2026 and the Chicago-area median to 15 December 2026",
@@ -2286,6 +2307,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "consumerfinance.gov": "Consumer Financial Protection Bureau",
     "hud.gov": "U.S. Department of Housing and Urban Development",
     "nssc.org": "North Shore Senior Center",
+    "villageofwinnetka.org": "Village of Winnetka",
   };
   const unnamed = PRIMARY_HOSTS.filter((d) => !NAMED[d] || mt.indexOf(NAMED[d]) === -1);
   check("methodology page names every kind of source the gate lets through", unnamed.length === 0, unnamed.join(" "));
