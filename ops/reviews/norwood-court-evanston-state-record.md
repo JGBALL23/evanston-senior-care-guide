@@ -83,3 +83,14 @@ Verdict: publish-ready after corrections
 
 Reader: agent in cse_014eaiSdUMUTKoYwk78kDmwj
 Corrections applied: claude/line-d-community-trulee c5bdaac (corrections 1 and 2; recommended additions not applied), 2026-12-19, cse_014eaiSdUMUTKoYwk78kDmwj
+
+## Reader check 2026-12-19
+
+Independent reader. Branch claude/line-d-community-trulee at c5bdaac, cloned to /tmp/reader-norwood-v; no file changed, nothing committed, pushed or sent. Ran quotecheck.py --slug norwood-court-evanston-state-record and read its whole output: the 1 quotation (210 ILCS 9/40) is FOUND; the short terms "Inactive - CHOW", "Annual Licensure Only" and "View 2567" are NOT FOUND, because the checker cannot render the IDPH Facility Lookup (a Salesforce page). This reader loaded the lookup in headless Chrome today, opened both "TRULEE EVANSTON" records and read all four tabs of each. All three terms are on the page. The commit changes only these two sentences, in build-guides.py and in _dist, and no links.
+
+- "All four were made before the current licensee's license began on November 1, 2026, so none of them surveyed the establishment under its current licensee." Source: IDPH Facility Lookup, Active record, License Information tab: "Evanston Opco 1 LLC ... Effective Date 11/01/2026 Expiration Date 02/28/2027 Status Probationary" (its only licence row). Surveys tab, rows "Annual Lic. Only = Annual Licensure Only Survey": exit dates 02/04/2026, 04/02/2025, 05/02/2024 and 04/20/2023, all before 11/01/2026. The sentence no longer names who held the licence in April 2023, which the record does not show (the "Inactive - CHOW" record's TRULEE EVANSTON licence rows begin 02/25/2024). Same scope.
+- "...and for some surveys it offers a document to view, labelled "View 2567"." Source: the same lookup, Surveys tab (identical on both records). Some survey rows carry a link labelled "View 2567" (the 04/02/2025 row also has "View 2567/POC"), and others have no link. The sentence no longer says what form 2567 is, which no cited page states, and quotes the label exactly. Same scope.
+
+Corrections verified
+
+Corrections verified: 2026-12-19, agent in cse_014eaiSdUMUTKoYwk78kDmwj (Reader check above)
