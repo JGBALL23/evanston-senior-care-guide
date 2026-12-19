@@ -71,6 +71,11 @@ const PRIMARY_HOSTS = [
   // Cook County (income-restricted senior apartments in Evanston).
   "cityofevanston.org", // City of Evanston programs
   "thehacc.org",        // Housing Authority of Cook County
+  // chicago.gov added 2026-12-17 under the owner's source rule of 15 Dec 2026
+  // (an official agency site may be cited for its OWN programs): the City of
+  // Chicago's SHIP page, cited in the fast-appeal guide for what its own
+  // counselors do. ESCG worker ACQ-1212.
+  "chicago.gov",        // City of Chicago programs (its own services only)
   // irs.gov added 2026-11-29 on the owner's yes of 2026-11-28 to the question
   // "May guides cite irs.gov?" (ACQ-212), for federal tax rules only: whether
   // assisted living and memory care costs count as medical expenses is
@@ -98,6 +103,12 @@ const PRIMARY_HOSTS = [
   // for the center's own services, contacts, eligibility and programs, and
   // for nothing else. Named under 'Tests changed' in its review pull request.
   "nssc.org",            // North Shore Senior Center, its own programs only
+  // acl.gov added 2026-12-18 by the ESCG worker (ACQ-1347) under the owner's
+  // source rule of 15 Dec 2026: the federal agency that runs the National
+  // Family Caregiver Support Program, cited for that program's own eligible
+  // caregiver groups; no illinois.gov page states them. Named under Tests
+  // changed in its review pull request.
+  "acl.gov",             // ACL, federal caregiver-program rules only
   // skokie.org and nilestownshipgov.com added 2026-12-15 by the ESCG worker
   // (ACQ-914) under the owner's rule of 15 Dec 2026: a government body's own
   // official site for its own services, contacts and eligibility. Both are
@@ -115,6 +126,53 @@ const PRIMARY_HOSTS = [
   // for its own services (the Fire Department's medication drop-box and sharps
   // service). Named under 'Tests changed' in its review pull request.
   "villageofwinnetka.org", // Village of Winnetka, its own services
+  // dhs.state.il.us added 2026-12-16 by the ESCG worker (ACQ-1164) under the
+  // owner's rule of 15 Dec 2026: an official agency site may be cited for its
+  // OWN programs and contacts. The Illinois Department of Human Services is a
+  // state agency; cited for its own Illinois Helpline for Opioids and Other
+  // Substances only. Named under "Tests changed" in the pull request.
+  // dhs.state.il.us added 2026-12-16 by the ESCG worker (ACQ-1169) under the
+  // owner's rule of 15 Dec 2026: an official agency site may be cited for its
+  // OWN programs and contacts. The Illinois Department of Human Services is a
+  // state agency; cited for the crisis and help lines it lists. The same
+  // entry is proposed in PR #359; keep one when both merge.
+  "dhs.state.il.us",     // Illinois DHS, its own programs and contacts only
+  // dol.gov added 2026-12-16 by the ESCG worker (ACQ-1202) under the owner's
+  // standing rule of 15 Dec 2026 (an official agency's site for its own
+  // rules): for federal wage rules only. Whether a family that employs a
+  // live-in caregiver owes overtime is written by the Department of Labor's
+  // Wage and Hour Division. Named under 'Tests changed' in its review PR.
+  "dol.gov",             // U.S. Department of Labor, federal wage rules only
+  // opm.gov added 2026-12-17 by the ESCG worker (ACQ-1149) under the owner's
+  // rule of 15 Dec 2026 (an official site of a government agency may be cited
+  // for its own programs): VA sets the caregiver stipend from OPM's General
+  // Schedule table for the veteran's locality pay area, and only OPM publishes
+  // those tables and the pay area definitions. Named under 'Tests changed' in
+  // its review pull request.
+  "opm.gov",             // U.S. Office of Personnel Management, its own GS pay tables only
+  // wilmette.gov added 2026-12-18 by the ESCG worker (ACQ-1303) under the
+  // same owner's rule of 15 Dec 2026: the Village of Wilmette's own official
+  // site for its own services and contacts. Named under Tests changed in the
+  // review pull request.
+  "wilmette.gov",        // Village of Wilmette programs
+  // Added 2026-12-19 by the ESCG worker (ACQ-1307) under the same owner's
+  // rule of 15 Dec 2026: each government body's own official site for its
+  // own services, contacts and eligibility. Named under Tests changed in the
+  // review pull request.
+  "glenview.il.us",       // Village of Glenview programs
+  "northfieldtownship.com", // Northfield Township programs
+  "mainetown.com",        // Maine Township programs
+  "glenviewpl.org",       // Glenview Public Library's own services
+  // chicago.gov added 2026-12-19 by the ESCG worker (ACQ-1308) under the
+  // same owner's rule of 15 Dec 2026: the City of Chicago's own official
+  // site for its own senior services, contacts and eligibility. Named under
+  // Tests changed in the review pull request.
+  "chicago.gov",          // City of Chicago programs
+  // lincolnwoodil.org added 2026-12-19 by the ESCG worker (ACQ-1323) under
+  // the same owner's rule of 15 Dec 2026: the Village of Lincolnwood's own
+  // official site for its own services and contacts. Named under Tests
+  // changed in the review pull request.
+  "lincolnwoodil.org",    // Village of Lincolnwood programs
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
@@ -143,6 +201,16 @@ function isPrimarySource(href) {
    ACQ-396, ACQ-513, ACQ-516, ACQ-517 and ACQ-520. Whoever merges reads every
    sentence that cites one of these and holds it to that scope, and a guide
    that uses one must still carry at least two primary sources of its own. */
+/* Elderwerks Educational Services (Palatine; not-for-profit): its own pages, for
+   its own free guidance service, its own funding statement, its network and its
+   contact line, never anything else. It asked to be listed on 19 Dec 2026 and
+   nothing was asked or offered in return. Added 19 Dec 2026 by the ESCG worker
+   (ACQ-1393) under the owner's source rule of 15 Dec 2026 (an organisation's own
+   site for its own services); named under 'Tests changed' in its review pull
+   request; drop these entries and the section "Help choosing senior housing" to
+   leave it out. */
+const ELDERWERKS_OWN = ["elderwerks.org/about/default.aspx", "elderwerks.org/default.aspx",
+  "elderwerks.org/list.aspx", "elderwerks.org/contact.aspx"];
 const OWN_SERVICE_SOURCES = {
   // Skokie Hoarding Task Force (City of Evanston a member): its own 2024 guide,
   // published by CJE SeniorLife, for who the task force is, how to reach it and
@@ -159,7 +227,7 @@ const OWN_SERVICE_SOURCES = {
   "illinois-family-caregiver-support-program": ["ageoptions.org/"],
   // Progress Center for Independent Living, the Center for Independent Living
   // for suburban Cook County: its own services.
-  "evanston-who-to-call": ["progresscil.org/"],
+  "evanston-who-to-call": ["progresscil.org/", ...ELDERWERKS_OWN],
   // ILHousingSearch.org, the State's housing locator: what the locator is and
   // how to reach its call center.
   "independent-living-evanston": ["ilhousingsearch.org/"],
@@ -180,6 +248,17 @@ const OWN_SERVICE_SOURCES = {
   // change in its review pull request; drop this entry and the commit that
   // adds the paragraph to leave it out.
   "parent-living-alone-lonely-illinois": ["wilmettepark.org/mallinckrodt-center/"],
+  // Wilmette Public Library: its own home delivery service (who qualifies,
+  // how often, how to set it up), never anything else. Added 18 Dec 2026 by
+  // the ESCG worker (ACQ-1303); named under 'Tests changed' in its review
+  // pull request; drop this entry and the paragraph that cites it to leave
+  // it out.
+  "wilmette-who-to-call": ["wilmettelibrary.info/about-us/", ...ELDERWERKS_OWN],
+  // Elderwerks (19 Dec 2026, ACQ-1393): see ELDERWERKS_OWN above.
+  "skokie-who-to-call": ELDERWERKS_OWN,
+  "morton-grove-who-to-call": ELDERWERKS_OWN,
+  "glenview-who-to-call": ELDERWERKS_OWN,
+  "lincolnwood-who-to-call": ELDERWERKS_OWN,
   // Habitat Health: its own locations page, for where its own PACE centers
   // operate, never anything else. Added 11 Dec 2026 by the ESCG worker
   // (ACQ-830) after the operator answered a verify email (em-1210w04); named
@@ -596,10 +675,63 @@ check("IL guide: the sources footnote says the listing-website figures did not c
    North Shore Senior Center's caregiver line, read on 18 Dec 2026, not on its
    15 Dec review date, so its footnote names that exception. Still exact:
    these 12 guides and no other. */
+/* Re-pinned 2026-12-18 (ESCG worker ACQ-1309, PR #394; reader check in
+   ops/reviews/live/illinois-benefit-access-program.md): the Benefit Access guide now
+   prints the license plate fee ($10, $24) read on 18 Dec 2026, not on its 25 Nov
+   review date, so its footnote names that exception. Still exact: these 12 guides
+   and no other. */
+/* Merged 2026-12-19 (ESCG worker ACQ-1391, re-cut row, #394): union of both sides. Still exact: these 13 guides and no other. */
+/* these 11 guides and no other.
+   Re-cut on main 2026-12-18 (ESCG worker ACQ-1334, PR #344 directory audit of 15 Dec,
+   ACQ-1132): assisted-living-money-runs-out-illinois and illinois-fide-snp-explained
+   also carry contact lines read that day from the running agency's own page. Union
+   of both sides. Still exact: these 13 guides and no other. */
+/* Merged 2026-12-19 (ESCG worker ACQ-1391, re-cut row, #395): union of both sides. Still exact: these 15 guides and no other. */
+/* these 11 guides and no other.
+   Re-cut on main 2026-12-18 (ESCG worker ACQ-1339, PR #368; ACQ-1204, reader check
+   of 16 Dec 2026 in ops/reviews/live/home-care-or-assisted-living-illinois.md): the
+   home care or assisted living guide now prints federal and Illinois wage rules read
+   from the Department of Labor on 16 Dec 2026, not on its 27 Nov review date, so its
+   footnote names that exception. Union of both sides. Still exact: these 12 guides */
+/* Merged 2026-12-19 (ESCG worker ACQ-1391, re-cut row, #400): union of both sides. Still exact: these 16 guides and no other. */
+/* these 11 guides and no other.
+   Re-cut on main 2026-12-18 (ESCG worker ACQ-1345, PR #382; ACQ-1277, reader check
+   of 17 Dec 2026 in ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md):
+   the fast-appeal guide now prints the City of Chicago's SHIP help line read on
+   17 Dec 2026, not on its 29 Nov review date, so its footnote names that
+   exception. Union of both sides. Still exact: these 12 guides and no other. */
+/* Merged 2026-12-19 (ESCG worker ACQ-1391, re-cut row, #406): union of both sides. Still exact: these 17 guides and no other. */
+/* Re-pinned 2026-12-18 (ESCG worker ACQ-451): the long-term care insurance guide
+   now prints the 60-day claim-denial deadline and HFS's Partnership rule, read on
+   18 Dec 2026, not on its 25 Nov review date, so its footnote names that exception.
+   Still exact: these 12 guides and no other. */
+/* Merged 2026-12-19 (ESCG worker ACQ-1391, re-cut row, #414): union of both sides. Still exact: these 18 guides and no other. */
+/* Re-pinned 2026-12-19 (ESCG worker ACQ-1375, PR "Who-to-call pages: the IDPH
+   complaint line for a parent in assisted living"): the Evanston, Skokie and
+   Morton Grove who-to-call pages now print IDPH's complaint hotline hours,
+   read on 19 December 2026, so their footnotes name that exception. Still
+   exact: these 14 guides and no other. */
+/* Merged 2026-12-19 (ESCG worker ACQ-1394, #423 cut again after the re-cut row #426):
+   union of both sides; adds evanston-who-to-call and morton-grove-who-to-call.
+   Still exact: these 20 guides and no other. */
+/* Re-pinned 2026-12-19 (ESCG worker ACQ-1393): the Wilmette who-to-call page
+   (reviewed 18 Dec) now prints Elderwerks Educational Services' line, read on
+   19 Dec 2026, so its footnote names that exception. Still exact: these 21
+   guides and no other. */
 check("only the guides listed here carry a footnote exception",
-  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,illinois-home-delivered-meals,illinois-medicaid-long-term-care,illinois-medicare-savings-program,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,medicare-durable-medical-equipment-coverage,parent-belongings-moving-assisted-living-evanston,selling-parents-house-illinois-medicaid,skokie-who-to-call");
-check("Skokie who-to-call: the sources footnote dates North Shore Senior Center's figures to 18 December 2026",
-  /Every figure on this page was read from the source listed above on 15 December 2026, except North Shore Senior Center&rsquo;s, read on 18 December 2026\./.test(flat(page["skokie-who-to-call"])));
+  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,assisted-living-money-runs-out-illinois,evanston-who-to-call,home-care-or-assisted-living-illinois,illinois-benefit-access-program,illinois-fide-snp-explained,illinois-home-delivered-meals,illinois-medicaid-long-term-care,illinois-medicare-savings-program,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,long-term-care-insurance-assisted-living-illinois,medicare-durable-medical-equipment-coverage,medicare-fast-appeal-hospital-rehab-discharge,morton-grove-who-to-call,parent-belongings-moving-assisted-living-evanston,selling-parents-house-illinois-medicaid,skokie-who-to-call,wilmette-who-to-call");
+/* Re-pinned 2026-12-19 (ESCG worker ACQ-1394, decision on #423 asked in #426): the
+   Skokie footnote names both exceptions joined with "and"; both dates as read.
+   Re-pinned again 2026-12-19 (ESCG worker ACQ-1393): Elderwerks Educational
+   Services' line, read on 19 December 2026, is the third exception. */
+check("Skokie who-to-call: the sources footnote dates North Shore Senior Center's figures to 18 December 2026 and IDPH's complaint hotline hours and Elderwerks' line to 19 December 2026",
+  /Every figure on this page was read from the source listed above on 15 December 2026, except North Shore Senior Center&rsquo;s, read on 18 December 2026, the Illinois Department of Public Health&rsquo;s complaint hotline hours, read on 19 December 2026, and Elderwerks Educational Services&rsquo;, read on 19 December 2026\./.test(flat(page["skokie-who-to-call"])));
+check("Benefit Access guide: the sources footnote dates the license plate fee figures to 18 December 2026",
+  /Every figure on this page was read from the source listed above on 25 November 2026, except the license plate fee figures \(\$10 and \$24\), read on 18 December 2026\./.test(flat(page["illinois-benefit-access-program"])));
+check("home care guide: the sources footnote dates the wage rules to 16 December 2026",
+  /Every figure on this page was read from the source listed above on 27 November 2026, except the federal and Illinois wage rules in the section on round-the-clock care at home, read from the Department of Labor pages on 16 December 2026\./.test(flat(page["home-care-or-assisted-living-illinois"])));
+check("fast-appeal guide: the sources footnote dates the City of Chicago SHIP help line to 17 December 2026",
+  /Every figure on this page was read from the source listed above on 29 November 2026, except the City of Chicago&rsquo;s SHIP help line, read from the City of Chicago page on 17 December 2026\./.test(flat(page["medicare-fast-appeal-hospital-rehab-discharge"])));
 check("medical-equipment guide: the sources footnote dates the home oxygen figures to 15 December 2026",
   /Every figure on this page was read from the source listed above on 17 November 2026, except the home oxygen figures, read from Medicare\.gov&rsquo;s oxygen page on 15 December 2026\./.test(flat(page["medicare-durable-medical-equipment-coverage"])));
 check("meals guide: the sources footnote dates the City of Evanston group-dining details to 15 December 2026",
@@ -2303,11 +2435,26 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "skokie.org": "Village of Skokie",
     "nilestownshipgov.com": "Niles Township",
     "mortongroveil.org": "Village of Morton Grove",
+    "wilmette.gov": "Village of Wilmette",
+    "glenview.il.us": "Village of Glenview",
+    "northfieldtownship.com": "Northfield Township",
+    "mainetown.com": "Maine Township",
+    "glenviewpl.org": "Glenview Public Library",
+    "chicago.gov": "City of Chicago",
+    "lincolnwoodil.org": "Village of Lincolnwood",
     "irs.gov": "Internal Revenue Service",
     "consumerfinance.gov": "Consumer Financial Protection Bureau",
     "hud.gov": "U.S. Department of Housing and Urban Development",
     "nssc.org": "North Shore Senior Center",
     "villageofwinnetka.org": "Village of Winnetka",
+    // 2026-12-16 (ESCG worker ACQ-1164, ACQ-1169): the Illinois Department of Human
+    // Services is an Illinois state agency on its own older host.
+    "dhs.state.il.us": "Illinois state agencies",
+    "dol.gov": "U.S. Department of Labor",
+    "opm.gov": "Office of Personnel Management",
+    // 17 Dec 2026 (ESCG worker ACQ-1212): chicago.gov joined PRIMARY_HOSTS.
+    "chicago.gov": "City of Chicago",
+    "acl.gov": "Administration for Community Living",
   };
   const unnamed = PRIMARY_HOSTS.filter((d) => !NAMED[d] || mt.indexOf(NAMED[d]) === -1);
   check("methodology page names every kind of source the gate lets through", unnamed.length === 0, unnamed.join(" "));
