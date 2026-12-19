@@ -13686,7 +13686,7 @@ GUIDES = [
         "sources": srcs("idoa_resident_rights_brochure", "idoa_ltc_rights_page",
                         "idoa_state_federal_book", "idph_al_div", "idph_al_itr_form",
                         "idoa_ombudsman", "medicare_ltc_cov",
-                        "ilcs_al_90_current", "iac_295_2030"),
+                        "ilcs_al_90_current", "iac_295_2030", "iac_295_4010"),
         "body": [
             ("What the state says the contract must show", [
                 "<p>Families usually get a price in pieces: a monthly figure on a "
@@ -13759,6 +13759,15 @@ GUIDES = [
                 "apartment, what does the second person pay?</li>"
                 "<li><strong>The written care plan.</strong> When will it be written, "
                 "and do the services in it match the services in the quote?</li>"
+                "<li><strong>Medication help.</strong> Illinois&rsquo; assisted "
+                "living rules say a resident&rsquo;s service plan shall address "
+                "&ldquo;Whether the resident requires medication reminders, "
+                "supervision of self-administered medication, or medication "
+                "administration.&rdquo; Which of the three will your parent "
+                "receive, is it in the base rate or the care level, and what does "
+                "it cost? The same rule says a registered nurse helps develop the "
+                "plan if the resident is receiving &ldquo;nursing services or "
+                "medication administration&rdquo;.</li>"
                 "<li><strong>The bill.</strong> Will each statement be itemized, so "
                 "you can match every charge to a line of the contract?</li>"
                 "</ul>"
