@@ -37982,20 +37982,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSePdF7ueLrr3eM1J2G",
-   "utc": "2026-12-19T19:03Z",
+   "utc": "2026-12-19T19:04Z",
    "since_utc": "2026-12-19T18:41Z",
    "stock_ready_start": 106,
    "time_s": {
     "tasks": 1296,
-    "planning": 52
+    "planning": 52,
+    "lab": 43
    },
-   "mark_utc": "2026-12-19T19:03:28Z",
+   "mark_utc": "2026-12-19T19:04:11Z",
    "deliverables": [
     "review_packet:ops/reviews/senior-living-adviser-who-pays-illinois.md",
     "verification:ops/reviews/senior-living-adviser-who-pays-illinois.md",
     "guide:PR #429",
     "research_report:ops/research/decision-search-map.md",
-    "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md"
+    "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md",
+    "lab:markets built pr:429"
    ],
    "productive_min": 3
   },
@@ -68715,10 +68717,10 @@
      "marker": null
     },
     "markets": {
-     "last_utc": "2026-12-18T21:18Z",
-     "run": "cse_014eaiSdMeQ3pJxGPh5sBwvH",
+     "last_utc": "2026-12-19T19:04Z",
+     "run": "cse_014eaiSePdF7ueLrr3eM1J2G",
      "project": null,
-     "result": "Lens markets (own question: families who read another language at home, and staff of local employers). Looked outside the repository this session: ACS 2024 B16004 for Evanston and Skokie (re-read via Census Reporter), state and local translated material, Skokie library and district language pages, six employer and EAP eldercare pages. Candidates: (1) a translated who-to-call page for Skokie's older residents: about 6,066 aged 65+ speak another language, ~1,400 limited English, but spread over many languages with none shown to lead and a general village sheet already in 11 languages; not built…",
+     "result": "Lens markets (families nobody near here serves well), 19 Dec 2026, from today's evidence: the Search Console read of 19 Dec (20 Nov-17 Dec), the decision-search map built this session, ledger GEOGRAPHY and LOCAL-INTENT. Question asked: which group of families within reach has a need no local page answers and can be reached this week without the owner? (1) Families choosing in Evanston: 24 queries, 302 impressions, 0 clicks; 141 (memory care, dementia, assisted-living options) plus 48 (nursing homes) want the named options, which is owner line D (#418, #384) and the Westminster Place presentat…",
      "marker": null
     },
     "experiments": {
@@ -68779,6 +68781,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-19T19:04Z",
+     "run": "cse_014eaiSePdF7ueLrr3eM1J2G",
+     "lens": "markets",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:429"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lens markets (families nobody near here serves well), 19 Dec 2026, from today's evidence: the Search Console read of 19 Dec (20 Nov-17 Dec), the decision-search map built this session, ledger GEOGRAPHY and LOCAL-INTENT. Question asked: which group of families within reach has a need no local page answers and can be reached this week without the owner? (1) Families choosing in Evanston: 24 queries, 302 impressions, 0 clicks; 141 (memory care, dementia, assisted-living options) plus 48 (nursing homes) want the named options, which is owner line D (#418, #384) and the Westminster Place presentation question: no independent build is possible, and building more general pages would not answer them (ledger SEARCH-STATEWIDE). (2) Families in the next towns: still no town other than Evanston at 5 or more impressions; the Skokie and Morton Grove pages went live 17-18 Dec and are not yet in the read: GEOGRAPHY reopens at the next read. (3) Families choosing through a helper: answered this session by PR #429 (who pays a placement adviser) and the 1 January 2027 page (people who advise families, NOTE-FOR-ADVISERS). (4) Caregivers at home in Evanston (respite, support groups): the page waits on host pages that this session cannot read (NSSC blocks; library redirects). No new project: every group with evidence is either served by work built today, waiting on the next read, or waiting on owner line D. The decision that would unlock most local demand is D; its evidence (141 + 48 of 302 local impressions) is now in ops/research/decision-search-map.md for the next package."
+    },
     {
      "utc": "2026-12-19T18:13Z",
      "run": "cse_014eaiSf7KVdY2oWw7rKnMMe",
@@ -69519,17 +69535,6 @@
      "beyond_cadence": true,
      "minutes": 2,
      "result": "Sprint, lens assumptions (beyond cadence; built from what the lab knows plus a look outside today). New assumption 19: 'the family we serve has a parent who already lives near Evanston'. PJ19 (failed) read only the child-elsewhere direction; the holiday visit also brings a parent from another state to a child who lives here, and that family would choose near the child. Looked today (sub-agent web search): no published share of move-ins relocating near a child; a Chicago-area referral agency (CarePatrol Chicagoland South) publishes 'Moving a Parent Closer to Family in Chicago, IL'; no Evanston forum thread. Decision: change, small test, no new page: the live guide moving-parent-to-illinois-from-another-state is the landing (200, six questions on first screen). BUILT: banked post P-CLOSER (ops/proposals/P-CLOSER-2026-12-14.md; Medicare.gov and HFS sentences re-read today; disclosure_check fb PASS), growth.json ready P-CLOSER-1 (banked, from 20 Dec), NEXT.md line, assumption 19 added to GROWTH-LOOP.md. Read: fb-<group>-<MMDD>-closer at +48 h; stop rule 0 tagged genuine visitors: no second group."
-    },
-    {
-     "utc": "2026-12-14T22:01Z",
-     "run": "cse_014eaiSdmBWKYt7NbDMfW3hp",
-     "lens": "search-demand",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 11,
-     "result": "Empty sprint, said plainly (lens search-demand). Its evidence has not changed: the newest Search Console query and page rows are Make's read of 9 Dec (40 queries); the next read is expected about 16 Dec (PJ06, PJ30, ACQ-1072 wait on it). Looked at the read's local and Illinois queries: the only town-named one, 'assisted living cost evanston il' (14 impressions, position 74.2), is already handled (page-one-local-searches-2026-12-03.md prepares the cost sentence and link on /assisted-living-evanston/ for 29 Dec; ACQ-890 waits on a source-host decision for the cost guide); 'advance directive form illinois' (23, 49.3), 'medical power of attorney illinois' (14, 25.5) and 'illinois assisted living ombudsman' (15, 44.2) are statewide, not decision-stage for a tour, and each page was changed within 28 days or sits in PJ30's ladder order. Earlier today the web-search side of this lens was read for local queries in the assets sprint (five Evanston senior-services searches, our domain in none; ACQ-1072 built). Candidates weighed: a title change for the advance-directive page (dropped: statewide form-seekers, not families choosing care), a Skokie or Wilmette cost page (dropped: no query names either town; DEMAND.md already holds the Skokie/Wilmette licence topic). Nothing built; the lens should wait for the 16 Dec read."
     }
    ],
    "lenses": [
@@ -69680,9 +69685,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 4,
-    "empty_minutes": 3,
-    "last_utc": "2026-12-19T18:13Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-19T19:04Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
