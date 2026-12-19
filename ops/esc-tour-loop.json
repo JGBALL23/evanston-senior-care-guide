@@ -465,8 +465,14 @@
    "effort": 3,
    "executor": "worker (review pull request); the supervising session merges with the package",
    "done_when": "python3 build-guides.py writes every file of _dist byte for byte as before the change (the proof that no page changed); every suite passes; the review pull request lists each shared place with what now writes it, and each place left by hand with the reason; a rehearsal in a scratch clone shows two new-guide pull requests cut from the same main merging one after the other without a conflict in a source file. Or: the proposal file, with the same rehearsal as its evidence.",
-   "status": "ready",
-   "found_utc": "2026-12-19T14:18Z"
+   "status": "waiting_on_owner",
+   "found_utc": "2026-12-19T14:18Z",
+   "waiting_for": "Package #424 merged on main (the task's ORDER: the build PR is cut from main only after that merge). Test: GET pulls/424 merged_at set.",
+   "progress": "19 Dec 2026 (cse_014eaiSeSEkD5wJ7H6rYioQw): part 1 done: ops/improve/proposals/2026-12-19-shared-lists-collisions.md lists 8 shared places from #394-#422 with (a)/(b) per place and reasons; part 2 (build PR plus two-branch rehearsal) waits for #424.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/improve/proposals/2026-12-19-shared-lists-collisions.md"
+   }
   }
  ],
  "completed": [
@@ -37533,9 +37539,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeSEkD5wJ7H6rYioQw",
-   "utc": "2026-12-19T14:26Z",
+   "utc": "2026-12-19T14:28Z",
    "since_utc": "2026-12-19T14:26Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "time_s": {
+    "tasks": 154
+   },
+   "mark_utc": "2026-12-19T14:28:34Z"
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
