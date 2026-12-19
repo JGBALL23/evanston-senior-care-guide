@@ -782,7 +782,7 @@ def plan_view(d, now, pipeline):
         # was the supervising session's (27 Nov) and stood in no list of 17 Dec. It closes nothing any more:
         # "saturated" stays false for every reader of this view, and the count is shown as unshipped work.
         lanes.append({"id": lid, "order": ln.get("order"), "enabled": bool(ln.get("enabled", True)),
-                      "owner_wip": wip, "wip_limit": limit, "in_package": packed,
+                      "owner_wip": wip, "in_package": packed,     # 19 Dec 2026: "wip_limit" is no longer shown: it closes nothing since 18 Dec, yet sessions still gave "29 of a 30 limit" as a reason not to plan
                       "saturated": False, "unshipped": wip, "cooling_until": fmt(cool) if cooling else None,
                       "live_tasks": live, "last_planned_utc": ln.get("last_planned_utc") or None,
                       "plannable": bool(ln.get("enabled", True)) and not mine_,
@@ -1332,6 +1332,9 @@ def unshipped_view(d):
     live = {norm_key(str(t.get("key") or "")) for t in (d.get("queue") or [])
             if isinstance(t, dict) and t.get("status") in (READY, WAIT_DATA, WAIT_OWNER)}
     done = {norm_key(str(t.get("key") or "")) for t in (d.get("completed") or [])[-400:] if isinstance(t, dict)}
+    recent_prs_ = [t for t in (d.get("completed") or [])[-150:] if isinstance(t, dict)
+                   and isinstance(t.get("deliverable"), dict) and t["deliverable"].get("type") in ("pr", "publish_pr")
+                   and not str(t.get("key") or "").startswith("recut-pr:")]
     stuck = []
     # 19 Dec 2026: a pull request left out because it collides with one INSIDE the package does not wait for "the next
     # cut": it conflicts with main as soon as that package is merged (15 were left out of #424 this way and none of
@@ -1350,7 +1353,21 @@ def unshipped_view(d):
                 and not (after_merge_ and "collide" in why.lower())):
             continue        # left out for this cut only, and the package it collides with is not merged yet
         key = norm_key("recut-pr:%d" % n)
-        stuck.append({"pr": n, "why": short(why, 120), "task": "queued" if key in live else ("worked" if key in done else None)})
+        row_ = {"pr": n, "why": short(why, 120), "task": "queued" if key in live else ("worked" if key in done else None)}
+        # 19 Dec 2026, on the worker's proposal ops/improve/proposals/2026-12-19-unshipped-knows-recut-prs.md: on that day
+        # a session cut #423 again although a finished task had already done it (PR #427); only the package record was
+        # behind. A finished task of the last 150 whose deliverable is a pull request and whose task or result names
+        # "#n" beside "cut again" or "re-cut" is shown here, to be LOOKED AT FIRST. It decides nothing: a result can
+        # also say "#n NOT re-cut", so the session reads it. UNDO: remove see_first.
+        pat_ = re.compile(r"#%d(?!\d)" % n)
+        for t_ in reversed(recent_prs_):
+            txt_ = "%s %s" % (t_.get("task") or "", t_.get("result") or "")
+            if pat_.search(txt_) and re.search(r"cut again|re-cut|recut", txt_, re.I):
+                row_["see_first"] = {"task": t_.get("id"), "pull_request": (t_.get("deliverable") or {}).get("ref"),
+                                     "why": "this finished task names #%d beside a re-cut: if it replaced #%d, do step 5 "
+                                            "(superseded, out) and cut nothing; if it says #%d was NOT cut again, carry on" % (n, n, n)}
+                break
+        stuck.append(row_)
     todo = [s_["pr"] for s_ in stuck if not s_["task"]]
     cfg = (d.get("planner") or {}).get("unshipped")
     how = cfg.get("how") if isinstance(cfg, dict) and isinstance(cfg.get("how"), str) and cfg.get("how").strip() else UNSHIPPED_HOW

@@ -162,3 +162,20 @@ What it does not solve. A day's new pull requests are still cut from main one by
 Tried and not used: a tool that merges such pull requests mechanically. It could take 4 of the 15; the rest need a person's reading, so the method above stays by hand, as on 18 Dec.
 
 UNDO: in ops/loopctl.py remove after_merge_ from the condition in unshipped_view and the IN A ROW sentences from UNSHIPPED_HOW (or set planner/unshipped/how to another text).
+
+## 19 December 2026 (afternoon): the growth investigation he asked for
+
+The owner, 19 Dec 12:12 Chicago: "Translate your strongest findings into actionable experiments, business assets and worker assignments." "Each experiment should have a hypothesis, intended audience, execution method, success metric, evaluation date and evidence-based continuation or stopping criteria." "Do not introduce artificial activity, arbitrary restrictions, mandatory execution durations or unnecessary work." "Keep sensitive commercial research and financial objectives in Strategy (private)."
+
+What was added (no rule, wait, cap or quota among it):
+- ops/research/growth-evidence-2026-12-19.md: the facts and sources behind the experiments. How the guide itself may earn is not in it.
+- Five experiments and one tool in the queue (keys exp:local-options, exp:easier-local-searches, exp:who-helps-choose, exp:home-care-state-list, exp:note-for-advisers, tool:decision-search-map), each with its hypothesis, audience, method, measure, read dates and the rule for going on or stopping. Four new ledger entries (untested). They are assignments, not standing duties: each ends at its own stop rule.
+- The commercial side (ways of earning, figures, what needs his yes) is in the private table only.
+
+Helper, two corrections found while reading the day's short sessions:
+- unshipped: a stuck pull request that a finished task already cut again is shown with see_first (the worker's proposal of 19 Dec, in a cautious form: it points, it does not decide, because a result can also say "#n NOT re-cut").
+- plan: wip_limit is no longer printed. It has closed nothing since 18 Dec, yet sessions of 19 Dec still gave "29 unshipped of a 30 limit" as a reason not to plan.
+
+What the reading of the short sessions showed (15 of 28 sessions since the audit lasted five minutes or less; twelve found nothing): the looks were honest but small. A pass that plans on unchanged evidence and one outside look of a minute or two cannot find what a day's reading finds, and one candidate page was set aside as needing the owner when it did not. Nothing was changed to make sessions longer. The queue now holds work that takes hours, and the decision-search map gives a lane pass something to read besides the site total.
+
+UNDO: drop the six tasks (finish --status dropped) and set the four ledger entries to parked; in ops/loopctl.py remove see_first from unshipped_view and print wip_limit again in plan_view.

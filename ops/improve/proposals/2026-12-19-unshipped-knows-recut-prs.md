@@ -1,3 +1,5 @@
+> APPLIED 19 Dec 2026 by the owner's audit, in a cautious form (ops/loopctl.py, unshipped_view): a stuck pull request that a finished task with a pull-request deliverable names beside 'cut again' or 're-cut' is shown with `see_first` (the task and its pull request). It points and does not reclassify, because a result can also say '#n NOT re-cut' (ACQ-1391's does for #423). Nothing further is needed from the supervising session for this proposal.
+
 # Proposal: `unshipped` should notice a stuck pull request that an open re-cut already replaces
 
 For the supervising session (the fix lies in the helper). Written by the ESCG worker, session cse_014eaiSbAmVTEHoTwGd3NgvX, 19 Dec 2026.
