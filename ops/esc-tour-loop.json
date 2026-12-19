@@ -592,21 +592,6 @@
    "found_utc": "2026-12-19T23:11Z"
   },
   {
-   "id": "ACQ-1423",
-   "task": "Review norwood-court-evanston-state-record (PR #436) under the review rules",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "review:norwood-court-evanston-state-record",
-   "priority": 1,
-   "evidence": "PR #436 commit aceb11a",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/norwood-court-evanston-state-record.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-19T23:11Z"
-  },
-  {
    "id": "ACQ-1424",
    "task": "Review assisted-living-cost-evanston (PR #437) under the review rules",
    "workstream": "search",
@@ -650,6 +635,21 @@
    "done_when": "packet at ops/reviews/life-plan-communities-evanston.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-12-19T23:18Z"
+  },
+  {
+   "id": "ACQ-1427",
+   "task": "Verify the corrections to norwood-court-evanston-state-record",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify:norwood-court-evanston-state-record:c5bdaac",
+   "priority": 1,
+   "evidence": "PR #436 commit c5bdaac",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-19T23:19Z"
   }
  ],
  "completed": [
@@ -37347,6 +37347,27 @@
     "ref": "ops/reviews/memory-care-evanston.md"
    },
    "done_utc": "2026-12-19T23:18Z"
+  },
+  {
+   "id": "ACQ-1423",
+   "task": "Review norwood-court-evanston-state-record (PR #436) under the review rules",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "review:norwood-court-evanston-state-record",
+   "priority": 1,
+   "evidence": "PR #436 commit aceb11a",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/norwood-court-evanston-state-record.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-19T23:11Z",
+   "result": "Independent reader (agent) reviewed norwood-court-evanston-state-record at aceb11a: 3 quotations, 24 claims, 1 scope defect, 2 corrections; Verdict: publish-ready after corrections. Both applied in c5bdaac. Verification queued.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/norwood-court-evanston-state-record.md"
+   },
+   "done_utc": "2026-12-19T23:19Z"
   }
  ],
  "blocked": [],
@@ -37357,7 +37378,7 @@
   "picked": "ACQ-1412 done",
   "why": "Worked: ACQ-1412 replay shows the stock/plan start-rule proposal would suppress 0 of 35 off-schedule starts; lab assumption 21 recorded; stopped: no-worthwhile-work; resume: 23:27Z sweep"
  },
- "last_verified_action": "ACQ-1420 done 2026-12-19T23:18Z: Independent agent checked e37fff5 (PR #433): corrections 1 and 3 hold; correction 2 reopened (comma inside a quotation where the source has a period). Fixed in…",
+ "last_verified_action": "ACQ-1423 done 2026-12-19T23:19Z: Independent reader (agent) reviewed norwood-court-evanston-state-record at aceb11a: 3 quotations, 24 claims, 1 scope defect, 2 corrections; Verdict: publish-re…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38417,7 +38438,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdUMUTKoYwk78kDmwj",
-   "utc": "2026-12-19T23:18Z",
+   "utc": "2026-12-19T23:19Z",
    "since_utc": "2026-12-19T22:41Z",
    "stock_ready_start": 106,
    "deliverables": [
@@ -38429,13 +38450,18 @@
     "pr:#437",
     "verification:ops/reviews/nursing-homes-evanston-line-d.md",
     "pr:#438",
-    "verification:ops/reviews/memory-care-evanston.md"
+    "verification:ops/reviews/memory-care-evanston.md",
+    "review_packet:ops/reviews/norwood-court-evanston-state-record.md"
    ],
    "time_s": {
-    "tasks": 2260
+    "tasks": 2312
    },
-   "mark_utc": "2026-12-19T23:18:40Z",
-   "productive_min": 15
+   "mark_utc": "2026-12-19T23:19:32Z",
+   "productive_min": 15,
+   "current": {
+    "what": "ACQ-1426",
+    "since_utc": "2026-12-19T23:18Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-19T20:43Z"
