@@ -36491,6 +36491,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
+  "PACKAGE 19 Dec (one merge, about 5 minutes): merge #424. It holds 15 verified review pull requests: one new guide (parent hoarding and an unsafe home), the 1 January 2027 Supportive Living dementia ages on two guides, the advance-directive witness rule from the Evanston law office's answer, and 11 corrections and additions to live guides; nothing changes how Westminster Place appears, the tour form, the privacy notice or tracking. All 23 suites pass. 15 more (#394-#423, among them the Wilmette, Glenview, Rogers Park and Lincolnwood town pages) collide with this package's changes and go into the next one. After the merge nothing else is needed: the publish-after-merge task deploys it and notifies you.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "C. Tag by arrival channel (a) the two tour-form views and (b) the payment tool's start and finish: the tour-form beacons and the payment tool beacons get the same ?s=<channel> the other tour-path beacons already carry, so each can be read by the post or email that brought the family (the goal's number 2). Yes = the code of C (ACQ-1009: two app.js beacon calls, two test.js tracking lines re-pinned; built and passing 13 Dec) and of #307 (paying-nav.js; left out of today's package because the privacy notice would otherwise be untrue), plus ONE changed sentence in the privacy notice's list ('How visits are counted'), which would then read word for word: “The same one-word note of how you arrived is also attached when you start the questions, open the tour questions, click the tour checklist link, finish the questions, open the tour-inquiry form, submit the form, start or finish the payment navigator, or click through to Westminster Place.” Nothing else in the notice changes; no new data, no cookie, no field or consent change. 1 minute. Tried: every other tour-path step is already tagged; stopped by: what the privacy notice says is yours. Checked 15 Dec (ACQ-1076): with C, every tour-path step carries the note; nothing else needs a change to the notice.",
   "D. What the State's record says about named communities. Two finished pieces wait, both read from IDPH's public licensing lookup, nothing ranked or recommended: (1) #418 (the re-cut of #378, which is closed) changes the Evanston list page: its title and first lines would say which three of the four establishments show an Alzheimer's Special Care Program on their record (Highlands at Westminster Place is the one that does not), and each row would print its license status (three Active; one, Trulee Evanston, Probationary, as the worker read it on 17 Dec; under 210 ILCS 9/40 that is the license a new licensee gets, but a reader can take it for a penalty). (2) #384 is a new page with the nine licensed establishments in Glenview, Lincolnwood, Morton Grove, Niles and Wilmette and the same record fields (two show Probationary). Yes = both go into the next package; 'without license status', 'Evanston only' or 'no' = say which. 1 minute. Tried: both are built and passed their checks; stopped by: naming communities beyond the one Evanston list, and what your site says about your employer and its neighbours, is yours.",
@@ -37514,7 +37515,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScgA6oNAdRbuFeRDK2",
-   "utc": "2026-12-19T14:00Z",
+   "utc": "2026-12-19T14:01Z",
    "since_utc": "2026-12-19T13:26Z",
    "stock_ready_start": 106,
    "productive_min": 1,
@@ -46415,20 +46416,91 @@
   },
   "procedure": "v5 (14 Dec 2026): the text of v4.4.1 in a core (the Airtable field, 28,860 characters) and annexes (ops/procedure, printed per step with `annex NAME`); helper 4.12.1. Before it: v4.3.3 with the daily package and the independent reader (25 Nov 2026 15:29Z: a reviewer agent inside the session checks what the session wrote, so a check no l",
   "package": {
-   "pr": 392,
-   "branch": "claude/package-20261218",
-   "head": "3d593286",
-   "cut_utc": "2026-12-18T14:01Z",
+   "pr": 424,
+   "branch": "claude/package-20261219",
+   "head": "05cfdd28",
+   "cut_utc": "2026-12-19T14:01Z",
    "contains": [
-    388,
-    386,
-    387,
-    389,
-    390
+    393,
+    396,
+    399,
+    401,
+    402,
+    403,
+    407,
+    408,
+    409,
+    410,
+    411,
+    412,
+    413,
+    415,
+    419
    ],
-   "batch": 384,
+   "batch": null,
    "accuracy": null,
-   "out": [],
+   "out": [
+    {
+     "n": 394,
+     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
+    },
+    {
+     "n": 395,
+     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
+    },
+    {
+     "n": 397,
+     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
+    },
+    {
+     "n": 398,
+     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
+    },
+    {
+     "n": 400,
+     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
+    },
+    {
+     "n": 404,
+     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
+    },
+    {
+     "n": 405,
+     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
+    },
+    {
+     "n": 406,
+     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
+    },
+    {
+     "n": 414,
+     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
+    },
+    {
+     "n": 416,
+     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
+    },
+    {
+     "n": 417,
+     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
+    },
+    {
+     "n": 420,
+     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
+    },
+    {
+     "n": 421,
+     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
+    },
+    {
+     "n": 422,
+     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
+    },
+    {
+     "n": 423,
+     "why": "merges clean with main alone; collides with a pull request in #424 in changed lines (build-guides.py, check-guides.js or built pages); next package after #424 merges"
+    }
+   ],
    "excluded": [
     307,
     384,
@@ -46460,10 +46532,9 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": [],
    "previous": {
-    "pr": 385,
-    "merged_utc": "2026-12-17T15:30Z"
+    "pr": 392,
+    "merged_utc": "2026-12-18T15:17Z"
    },
-   "merged_utc": "2026-12-18T15:17Z",
    "supervisor_note": "2026-12-18T15:17Z merged by the supervising session at the cut's own head 3d593286 (main 25d2e8b2, tree c7c5ddff = the tree my suites, browser gate, quotation and number checks ran on); live 15:31Z. #391 waits for the next package.",
    "excluded_why_1218": "#418 is the re-cut of #378 and carries the same change: what the Evanston list page says from the State's licensing record. It waits, like #384, for the owner's answer to line D; #307 waits for line C.",
    "closed_as_superseded_1218": {
@@ -46709,7 +46780,9 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
+    "open_prs": [
+     424
+    ],
     "owner_open": 0,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-18T14:59Z",
