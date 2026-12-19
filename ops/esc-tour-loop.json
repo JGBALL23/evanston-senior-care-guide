@@ -516,19 +516,34 @@
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
   },
   {
-   "id": "ACQ-1365",
-   "task": "Review glenview-who-to-call under the review rules",
+   "id": "ACQ-1366",
+   "task": "Review rogers-park-west-ridge-who-to-call under the review rules",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:glenview-who-to-call",
+   "key": "review:rogers-park-west-ridge-who-to-call",
    "priority": 1,
-   "evidence": "build commit 982e058a on claude/glenview-who-to-call (ACQ-1307)",
+   "evidence": "build commit 848c6974 on claude/rogers-park-west-ridge-who-to-call (ACQ-1308), PR #421",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/glenview-who-to-call.md with its counts and verdict",
+   "done_when": "packet at ops/reviews/rogers-park-west-ridge-who-to-call.md with its counts and verdict",
    "status": "ready",
-   "found_utc": "2026-12-19T12:26Z"
+   "found_utc": "2026-12-19T12:29Z"
+  },
+  {
+   "id": "ACQ-1367",
+   "task": "Verify the corrections to glenview-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:glenview-who-to-call:bceee723",
+   "priority": 1,
+   "evidence": "correction commit bceee723 on claude/glenview-who-to-call (PR #420), per ops/reviews/glenview-who-to-call.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-19T12:30Z"
   }
  ],
  "completed": [
@@ -35909,6 +35924,27 @@
    "lesson": "An end-of-GUIDES append collision is a union merge, not a collision of two changes; rebuild settles the built files.",
    "done_utc": "2026-12-19T12:23Z",
    "minutes": 11
+  },
+  {
+   "id": "ACQ-1365",
+   "task": "Review glenview-who-to-call under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:glenview-who-to-call",
+   "priority": 1,
+   "evidence": "build commit 982e058a on claude/glenview-who-to-call (ACQ-1307)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/glenview-who-to-call.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-19T12:26Z",
+   "result": "Independent reader (agent) reviewed glenview-who-to-call at 982e058a: 16/16 quotations found, 37 claims scope-checked, 3 scope defects (Dial-A-Ride residency, SHAP year, Northfield appointment rule), 3 recommended additions (MaineLines, SHAP filing, Maine LIHEAP). Verdict: publish-ready after corrections. All six applied in one commit bceee723 on PR #420 (checks pass, quotecheck 18/18); one verify task follows.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/glenview-who-to-call.md"
+   },
+   "done_utc": "2026-12-19T12:30Z"
   }
  ],
  "blocked": [],
@@ -35919,7 +35955,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only"
  },
- "last_verified_action": "ACQ-1364 done 2026-12-19T12:23Z: PR #384 refreshed: merged origin/main into claude/publish-batch-20261217-1 (commit 6707a31, no force). The only source conflict was an append collision at the …",
+ "last_verified_action": "ACQ-1365 done 2026-12-19T12:30Z: Independent reader (agent) reviewed glenview-who-to-call at 982e058a: 16/16 quotations found, 37 claims scope-checked, 3 scope defects (Dial-A-Ride residency, …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -36977,20 +37013,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc3BrfGhbM3BfgiVHF",
-   "utc": "2026-12-19T12:27Z",
+   "utc": "2026-12-19T12:30Z",
    "since_utc": "2026-12-19T12:11Z",
    "stock_ready_start": 106,
    "time_s": {
-    "tasks": 739
+    "tasks": 1176
    },
-   "mark_utc": "2026-12-19T12:23:19Z",
+   "mark_utc": "2026-12-19T12:30:36Z",
    "productive_min": 11,
    "deliverables": [
-    "pr:PR #384 commit 6707a31"
+    "pr:PR #384 commit 6707a31",
+    "review_packet:ops/reviews/glenview-who-to-call.md"
    ],
    "current": {
-    "what": "ACQ-1365",
-    "since_utc": "2026-12-19T12:26Z"
+    "what": "ACQ-1367",
+    "since_utc": "2026-12-19T12:30Z"
    }
   },
   "monitor": {
@@ -46067,9 +46104,10 @@
      404,
      416,
      417,
-     420
+     420,
+     421
     ],
-    "owner_open": 26,
+    "owner_open": 27,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-19T02:01Z",
     "last_plan_result": "19 Dec 02:0xZ: candidate was the ledger's open experiment FAMILIES-FAR-AWAY (one page for families deciding from another city). Dupes on main and drafts: tour-assisted-living-holiday-week-evanston (live, PR #290) already serves that family, plus noticed-changes-in-parent-holiday-visit and senior-li…",
