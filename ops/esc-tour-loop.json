@@ -38096,17 +38096,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaVqvvNaxMTe13oqU1",
-   "utc": "2026-12-19T22:12Z",
+   "utc": "2026-12-19T22:13Z",
    "since_utc": "2026-12-19T22:11Z",
    "stock_ready_start": 106,
    "productive_min": 1,
    "deliverables": [
-    "research_report:ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md"
+    "research_report:ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md",
+    "lab:assumptions built packet:ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md"
    ],
    "time_s": {
-    "tasks": 115
+    "tasks": 115,
+    "lab": 25
    },
-   "mark_utc": "2026-12-19T22:12:55Z"
+   "mark_utc": "2026-12-19T22:13:20Z"
   },
   "monitor": {
    "last_utc": "2026-12-19T20:43Z"
@@ -69035,10 +69037,10 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-19T13:29Z",
-     "run": "cse_014eaiScgA6oNAdRbuFeRDK2",
+     "last_utc": "2026-12-19T22:13Z",
+     "run": "cse_014eaiSaVqvvNaxMTe13oqU1",
      "project": null,
-     "result": "Lens assumptions, 19 Dec 2026 (worker cse_014eaiScgA6oNAdRbuFeRDK2). Assumption taken: 11 (a line on an office's resource page is worth what answer engines send), with assumption 2 and ledger ANSWER-ENGINES / PJ13, because its failure would redirect the directory and placement work. What would show it false: answer engines and Bing-based search citing none of the resource pages that list the guide, for local questions. Sources read today (by a research agent, 13:29Z, curl with a browser user agent): bing.com site:evanstonseniorcareguide.com; bing.com for five local questions (who to call Evan…",
+     "result": "Lens assumptions. Took the assumption behind the open RULE PROPOSAL of 19 Dec (short sessions are caused by the stock start reason), because its failure decides whether the owner's board acts on it. Would show it false: an off-schedule start whose previous close listed other eligible work than stock and plan. Looked: controller/sessions, 80 records 16-19 Dec, and the eligible computation in ops/loopctl.py. Result: false at 35 of 35 off-schedule starts (lab and backlog discovery eligible too). Decision: change: the proposal as written has no effect; recommendation on the board is no; assumptio…",
      "marker": null
     },
     "operations": {
@@ -69057,6 +69059,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-19T22:13Z",
+     "run": "cse_014eaiSaVqvvNaxMTe13oqU1",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lens assumptions. Took the assumption behind the open RULE PROPOSAL of 19 Dec (short sessions are caused by the stock start reason), because its failure decides whether the owner's board acts on it. Would show it false: an off-schedule start whose previous close listed other eligible work than stock and plan. Looked: controller/sessions, 80 records 16-19 Dec, and the eligible computation in ops/loopctl.py. Result: false at 35 of 35 off-schedule starts (lab and backlog discovery eligible too). Decision: change: the proposal as written has no effect; recommendation on the board is no; assumption 21 added to GROWTH-LOOP. No new project: the remaining question (lab empty-streak rest) is a governing rule for the owner."
+    },
     {
      "utc": "2026-12-19T21:44Z",
      "run": "cse_014eaiSe5eFQGcTxygzKUSGE",
@@ -69800,17 +69816,6 @@
      "beyond_cadence": true,
      "minutes": 12,
      "result": "Empty sprint, said plainly (lens seekers, 14 Dec, about 23:07Z). Inside: ops/cloud.json daily notes for 7 to 14 Dec. There were 0 to 6 genuine visitors a day and 0 today. The only funnel steps of the fortnight were on 8 Dec: 2 assessment starts and 3 tour-form views, from direct, email-tagged and listing visitors, none from search or a guide landing. Assumption 5 already records this. Outside, today (a sub-agent): public threads from 1 Nov to 14 Dec 2026 where families near Evanston ask about senior care. City-Data's Chicago and Chicago Suburbs boards had none on their first pages; the most recent such threads date from April 2008. Reddit could not be read: the search tool refuses reddit.com and the JSON endpoint answered 403. The sub-agent's attempt at an archive route was stopped by the session's permission check and was not pursued. So that part of the lens evidence (public threads where families ask) is not readable from a worker session. Candidates: none new. Families choosing now are reached through the live strategies (PJ15 holiday visit, ACQ-1073 for hospital pages, stock). The look agrees with GROWTH-LOOP 'families do not ask in these town groups'. Nothing built."
-    },
-    {
-     "utc": "2026-12-14T23:06Z",
-     "run": "cse_014eaiScFyZ7AQLjE54hKGNe",
-     "lens": "open-field",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 11,
-     "result": "Empty sprint, said plainly (lens open-field, 14 Dec evening). This record also carries the seekers look made just before it, which was not recorded on its own: the helper's 10-minute floor (proposal ops/improve/proposals/2026-12-14-empty-sprint-minutes-floor.md, already filed today). SEEKERS (sub-agent, 14 Dec): the site is absent from five family-phrased queries (holiday respite, 'assisted living for my mom Evanston', after a hospital stay, memory care openings, North Shore short stays); directories and providers lead. Calendars: an Alzheimer's Association caregiver group at Evanston Public Library on 15 Dec (a meeting for its members, so speaking there needs a person: closed); Patch's calendar needs a log-in (closed). News: first flurries, the Evanston Hospital nurses' union vote, and the planned Endeavor and Rush merger: no family decision follows this week. Every candidate maps to a live page or strategy (respite: PJ20 reopen rule not met; discharge: ACQ-1073; falls: the most sent page). OPEN FIELD (sub-agent, 14 Dec: transfers from other fields with published numbers): (1) the appointment made for the person (Rutgers 2017 flu-shot study, 16% vs 5%): we cannot book for a community or promise for one: closed; (2) prompting for a date and a time (PNAS 2011, +4.2 points): already studied as ops/strategy/L09-if-then-plans.md and held until the checklist has 30 opens (2 so far): not new; (3) a shorter lead form (one firm's 2008 test; others found the opposite): the tour form's fields are never changed: closed; (4) a simpler campus-visit sign-up with follow-up (vendor case study, bundled changes): no clean number, and there is no follow-up channel without the operator: left. One more lead: an epl.org link ranked for 'senior living after hospital stay Evanston'. Every Evanston Public Library community-directory page it points to answers 404 (checked today); this is already known (39 mentions in the loop file; assumption 11). Nothing built. No idea here is in no file of this repository and also testable within the limits."
     }
    ],
    "lenses": [
@@ -69961,9 +69966,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 6,
-    "empty_minutes": 6,
-    "last_utc": "2026-12-19T21:44Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-19T22:13Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
