@@ -126,6 +126,12 @@ const PRIMARY_HOSTS = [
   // state agency; cited for the crisis and help lines it lists. The same
   // entry is proposed in PR #359; keep one when both merge.
   "dhs.state.il.us",     // Illinois DHS, its own programs and contacts only
+  // dol.gov added 2026-12-16 by the ESCG worker (ACQ-1202) under the owner's
+  // standing rule of 15 Dec 2026 (an official agency's site for its own
+  // rules): for federal wage rules only. Whether a family that employs a
+  // live-in caregiver owes overtime is written by the Department of Labor's
+  // Wage and Hour Division. Named under 'Tests changed' in its review PR.
+  "dol.gov",             // U.S. Department of Labor, federal wage rules only
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
@@ -619,12 +625,21 @@ check("IL guide: the sources footnote says the listing-website figures did not c
    also carry contact lines read that day from the running agency's own page. Union
    of both sides. Still exact: these 13 guides and no other. */
 /* Merged 2026-12-19 (ESCG worker ACQ-1391, re-cut row, #395): union of both sides. Still exact: these 15 guides and no other. */
+/* these 11 guides and no other.
+   Re-cut on main 2026-12-18 (ESCG worker ACQ-1339, PR #368; ACQ-1204, reader check
+   of 16 Dec 2026 in ops/reviews/live/home-care-or-assisted-living-illinois.md): the
+   home care or assisted living guide now prints federal and Illinois wage rules read
+   from the Department of Labor on 16 Dec 2026, not on its 27 Nov review date, so its
+   footnote names that exception. Union of both sides. Still exact: these 12 guides */
+/* Merged 2026-12-19 (ESCG worker ACQ-1391, re-cut row, #400): union of both sides. Still exact: these 16 guides and no other. */
 check("only the guides listed here carry a footnote exception",
-  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,assisted-living-money-runs-out-illinois,illinois-benefit-access-program,illinois-fide-snp-explained,illinois-home-delivered-meals,illinois-medicaid-long-term-care,illinois-medicare-savings-program,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,medicare-durable-medical-equipment-coverage,parent-belongings-moving-assisted-living-evanston,selling-parents-house-illinois-medicaid,skokie-who-to-call");
+  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,assisted-living-money-runs-out-illinois,home-care-or-assisted-living-illinois,illinois-benefit-access-program,illinois-fide-snp-explained,illinois-home-delivered-meals,illinois-medicaid-long-term-care,illinois-medicare-savings-program,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,medicare-durable-medical-equipment-coverage,parent-belongings-moving-assisted-living-evanston,selling-parents-house-illinois-medicaid,skokie-who-to-call");
 check("Skokie who-to-call: the sources footnote dates North Shore Senior Center's figures to 18 December 2026",
   /Every figure on this page was read from the source listed above on 15 December 2026, except North Shore Senior Center&rsquo;s, read on 18 December 2026\./.test(flat(page["skokie-who-to-call"])));
 check("Benefit Access guide: the sources footnote dates the license plate fee figures to 18 December 2026",
   /Every figure on this page was read from the source listed above on 25 November 2026, except the license plate fee figures \(\$10 and \$24\), read on 18 December 2026\./.test(flat(page["illinois-benefit-access-program"])));
+check("home care guide: the sources footnote dates the wage rules to 16 December 2026",
+  /Every figure on this page was read from the source listed above on 27 November 2026, except the federal and Illinois wage rules in the section on round-the-clock care at home, read from the Department of Labor pages on 16 December 2026\./.test(flat(page["home-care-or-assisted-living-illinois"])));
 check("medical-equipment guide: the sources footnote dates the home oxygen figures to 15 December 2026",
   /Every figure on this page was read from the source listed above on 17 November 2026, except the home oxygen figures, read from Medicare\.gov&rsquo;s oxygen page on 15 December 2026\./.test(flat(page["medicare-durable-medical-equipment-coverage"])));
 check("meals guide: the sources footnote dates the City of Evanston group-dining details to 15 December 2026",
@@ -2337,6 +2352,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     // 2026-12-16 (ESCG worker ACQ-1169): the Illinois Department of Human
     // Services is an Illinois state agency on its own older host.
     "dhs.state.il.us": "Illinois state agencies",
+    "dol.gov": "U.S. Department of Labor",
   };
   const unnamed = PRIMARY_HOSTS.filter((d) => !NAMED[d] || mt.indexOf(NAMED[d]) === -1);
   check("methodology page names every kind of source the gate lets through", unnamed.length === 0, unnamed.join(" "));
