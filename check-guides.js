@@ -115,6 +115,12 @@ const PRIMARY_HOSTS = [
   // for its own services (the Fire Department's medication drop-box and sharps
   // service). Named under 'Tests changed' in its review pull request.
   "villageofwinnetka.org", // Village of Winnetka, its own services
+  // dhs.state.il.us added 2026-12-16 by the ESCG worker (ACQ-1164) under the
+  // owner's rule of 15 Dec 2026: an official agency site may be cited for its
+  // OWN programs and contacts. The Illinois Department of Human Services is a
+  // state agency; cited for its own Illinois Helpline for Opioids and Other
+  // Substances only. Named under "Tests changed" in the pull request.
+  "dhs.state.il.us",     // Illinois DHS, its own programs and contacts only
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
@@ -2322,6 +2328,9 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "hud.gov": "U.S. Department of Housing and Urban Development",
     "nssc.org": "North Shore Senior Center",
     "villageofwinnetka.org": "Village of Winnetka",
+    // 2026-12-16 (ESCG worker ACQ-1164): the Illinois Department of Human
+    // Services is an Illinois state agency on its own older host.
+    "dhs.state.il.us": "Illinois state agencies",
   };
   const unnamed = PRIMARY_HOSTS.filter((d) => !NAMED[d] || mt.indexOf(NAMED[d]) === -1);
   check("methodology page names every kind of source the gate lets through", unnamed.length === 0, unnamed.join(" "));
