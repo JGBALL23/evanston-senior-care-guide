@@ -132,6 +132,13 @@ const PRIMARY_HOSTS = [
   // live-in caregiver owes overtime is written by the Department of Labor's
   // Wage and Hour Division. Named under 'Tests changed' in its review PR.
   "dol.gov",             // U.S. Department of Labor, federal wage rules only
+  // opm.gov added 2026-12-17 by the ESCG worker (ACQ-1149) under the owner's
+  // rule of 15 Dec 2026 (an official site of a government agency may be cited
+  // for its own programs): VA sets the caregiver stipend from OPM's General
+  // Schedule table for the veteran's locality pay area, and only OPM publishes
+  // those tables and the pay area definitions. Named under 'Tests changed' in
+  // its review pull request.
+  "opm.gov",             // U.S. Office of Personnel Management, its own GS pay tables only
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
@@ -2353,6 +2360,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     // Services is an Illinois state agency on its own older host.
     "dhs.state.il.us": "Illinois state agencies",
     "dol.gov": "U.S. Department of Labor",
+    "opm.gov": "Office of Personnel Management",
   };
   const unnamed = PRIMARY_HOSTS.filter((d) => !NAMED[d] || mt.indexOf(NAMED[d]) === -1);
   check("methodology page names every kind of source the gate lets through", unnamed.length === 0, unnamed.join(" "));
