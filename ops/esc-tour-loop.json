@@ -37721,16 +37721,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbAmVTEHoTwGd3NgvX",
-   "utc": "2026-12-19T16:21Z",
+   "utc": "2026-12-19T16:22Z",
    "since_utc": "2026-12-19T16:21Z",
    "stock_ready_start": 106,
    "deliverables": [
     "verdict:PR 423"
    ],
    "time_s": {
-    "tasks": 47
+    "tasks": 47,
+    "planning": 25
    },
-   "mark_utc": "2026-12-19T16:21:47Z"
+   "mark_utc": "2026-12-19T16:22:12Z",
+   "current": {
+    "what": "plan:conversion",
+    "since_utc": "2026-12-19T16:22Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
@@ -47095,9 +47100,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-18T19:57Z",
-    "last_plan_result": "18 Dec 20:0xZ: DEMAND.md ## Open on drafts holds 3 topics (refuses-help, lease-break, winter-alone): at the limit of three, so no entry can be added; payload GSC queries (16 Dec read) checked against drafts build-guides.py: 'illinois assisted living ombudsman' (19 impr) is covered by existing ombud…",
-    "last_plan_run": "cse_014eaiSc3VDuZm2hkmsvxsy6"
+    "last_planned_utc": "2026-12-19T16:22Z",
+    "last_plan_result": "19 Dec 16:3xZ: DEMAND.md ## Open on drafts holds three topics (parent refuses help, lease before a move, winter alone), the limit; the qualifying placement-advisor topic is already ACQ-1257 waiting for room (not_before 20 Dec 13:30Z). No room, nothing added.",
+    "last_plan_run": "cse_014eaiSbAmVTEHoTwGd3NgvX"
    },
    {
     "id": "search",
@@ -47168,9 +47173,9 @@
     ],
     "owner_open": 3,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-18T19:28Z",
-    "last_plan_result": "18 Dec 19:3xZ: metrics last_utc still 08:58Z (no new monitor window); 28 days: 6 tour-form views, 5 assessment starts, 0 inquiries, same as the 15:31Z pass; no step has the volume the lane requires and the owner holds the form until 25 genuine views; no defect found; nothing to add.",
-    "last_plan_run": "cse_014eaiSeAuGAUKQbvW1LWcGu",
+    "last_planned_utc": "2026-12-19T16:22Z",
+    "last_plan_result": "19 Dec 16:3xZ: outcomes 28d: 6 tour-form views, 5 assessment starts, 2 checklist opens, 0 inquiries; the owner's rule of 16 Dec holds form and assessment changes until 25 genuine tour-form views; no defect reported in the 08:43Z monitor; the measured steps already have tasks (ACQ-1005 payment tool …",
+    "last_plan_run": "cse_014eaiSbAmVTEHoTwGd3NgvX",
     "evidence_before_1218": "Genuine visitors measured at each step (cloud.json metrics and scoreboard). A conversion change waits for 30 genuine visitors at that step; tracking fixes are the exception."
    },
    {
@@ -47596,6 +47601,8 @@
    }
   ],
   "log": [
+   "2026-12-19T16:22Z conversion +0: 19 Dec 16:3xZ: outcomes 28d: 6 tour-form views, 5 assessment starts, 2 checklist opens, 0 inquiries; the owner's rule of 16 Dec holds form and assessment chang…",
+   "2026-12-19T16:22Z demand +0: 19 Dec 16:3xZ: DEMAND.md ## Open on drafts holds three topics (parent refuses help, lease before a move, winter alone), the limit; the qualifying placement-adv…",
    "2026-12-19T16:18Z partnerships +0: Read state.json organisation answers P-em-* through 19 Dec. The one new answer (an organisation asking to be listed, 19 Dec) is already task ACQ-1393, worked t…",
    "2026-12-19T16:18Z search +0: Looked at the routine-fire payload's Search Console read (read 16 Dec 19:11Z, 16 Nov-13 Dec): it is the same read ACQ-1258 already put through the gate on 17 D…",
    "2026-12-19T15:38Z search +1: 19 Dec 15:4xZ: new Search Console read (ops/research/gsc-2026-12-19-chrome.md, 20 Nov-17 Dec, 30 clicks/5,720 impressions). Near-page-one queries checked again…",
@@ -47633,9 +47640,7 @@
    "2026-12-18T15:57Z distribution +0: 18 Dec 16:0xZ: new evidence since the 14:38Z pass: Gmail newer_than:1d shows the library liaison's 15:00Z answer (reply draft already prepared, 814fc9b) and on…",
    "2026-12-18T15:31Z conversion +0: 18 Dec: outcomes --days 28: 6 tour-form views, 5 assessment starts, 0 inquiries; no step has the 30 genuine visitors the lane requires, and the owner held the …",
    "2026-12-18T15:31Z demand +0: 18 Dec: DEMAND.md ## Open on drafts holds three topics (refusing help at home, 17 Dec; lease before a care move, 18 Dec; winter alone at home, 18 Dec): the lan…",
-   "2026-12-18T15:04Z technical +0: 18 Dec 16:1xZ crawl of the live sitemap: 119 pages all 200; every internal link 200; external links: 105 unreachable from this sandbox only (ilga.gov hosts and…",
-   "2026-12-18T14:59Z publish +0: 18 Dec 15:2xZ: every ops/reviews packet with a publish-ready verdict was checked against main's built guides and the open publish batch (#20261217-1) and open …",
-   "2026-12-18T14:38Z search +0: 18 Dec 14:4xZ: this run's payload carries the same Search Console read as 16 Dec (read 2026-12-16T19:11Z, period 16 Nov-13 Dec); the 03:12Z and 13:01Z passes c…"
+   "2026-12-18T15:04Z technical +0: 18 Dec 16:1xZ crawl of the live sitemap: 119 pages all 200; every internal link 200; external links: 105 unreachable from this sandbox only (ilga.gov hosts and…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
