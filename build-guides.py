@@ -25527,8 +25527,9 @@ GUIDES = [
                 "alternative to nursing home care, has dementia care settings. For a "
                 "resident covered by Medicaid, Medicaid pays for the services, but "
                 "IDPH&rsquo;s plan says &ldquo;The resident is responsible for paying "
-                "the cost of room and board to the SLP provider,&rdquo; and HFS says "
-                "most residents also pay part of the cost of care from their income. "
+                "the cost of room and board to the SLP provider.&rdquo; HFS says "
+                "most residents covered by Medicaid also pay part of the cost of care "
+                "from their income. "
                 "IDPH&rsquo;s plan says &ldquo;There are currently 20 SLP dementia care "
                 "settings with approximately 520 apartments&rdquo; in Illinois. "
                 '<a href="/guides/pay-for-memory-care-illinois/">How families pay '
