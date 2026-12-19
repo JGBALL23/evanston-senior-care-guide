@@ -25896,6 +25896,172 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "wheelchair-assisted-living-illinois",
+        "bridge": ("A wheelchair tells a community how your parent gets around; "
+                   "what level of care fits depends on everything else your parent "
+                   "needs help with."),
+        "reviewed": "2026-12-17",
+        "title": "Wheelchair Users in Illinois Assisted Living",
+        "h1": "My parent uses a wheelchair: can an Illinois assisted living take them?",
+        "desc": ("What Illinois assisted living law says about transfers, "
+                 "emergencies and the exception for some conditions, what "
+                 "Medicare pays for a wheelchair, and what to ask."),
+        "intent": "can you be in a wheelchair in assisted living Illinois",
+        "answer": ("Illinois law does not bar wheelchair users from assisted living. "
+                   "It looks at the help a person needs. The Assisted Living and "
+                   "Shared Housing Act bars accepting a person who needs total "
+                   "assistance with 2 or more activities of daily living, the help of "
+                   "more than one paid caregiver at a time with one of them, or more "
+                   "than minimal assistance in moving to a safe area in an emergency. "
+                   "Those bars do not apply to people who are quadriplegic or "
+                   "paraplegic, or who have neuro-muscular diseases or other chronic "
+                   "diseases and conditions as defined by rule, if they can "
+                   "communicate their needs, do not need help with complex medical "
+                   "problems and the community can accommodate them. Ask each "
+                   "community in writing."),
+        "sources": srcs("ilcs_al_75_cur", "ilcs_al_10_repo", "iac_295_2000",
+                        "iac_295_4030", "mdme_wheelchairs", "mltc"),
+        "body": [
+            ("Who this page covers", [
+                "<p>This page is about assisted living and shared housing "
+                "establishments licensed under the Illinois Assisted Living and "
+                "Shared Housing Act, and the rules the Illinois Department of Public "
+                "Health (IDPH) has written for them. It is not medical advice: what "
+                "your parent needs is a question for your parent&rsquo;s doctor and "
+                "therapists.</p>",
+            ]),
+            ("What the Illinois law looks at", [
+                "<p>The Act does not mention wheelchairs in its list of people a "
+                "community may not accept. It lists needs. Section 75 begins: "
+                "&ldquo;No individual shall be accepted for residency or remain in "
+                "residence if the establishment cannot provide or secure appropriate "
+                "services&rdquo;. Three items in subsection (c) are about moving and "
+                "daily care. A person may not be accepted if the person:</p>"
+                '<ul class="res__list">'
+                "<li>&ldquo;requires total assistance with 2 or more activities of "
+                "daily living&rdquo;;</li>"
+                "<li>&ldquo;requires the assistance of more than one paid caregiver "
+                "at any given time with an activity of daily living&rdquo;;</li>"
+                "<li>&ldquo;requires more than minimal assistance in moving to a safe "
+                "area in an emergency&rdquo;.</li></ul>",
+                "<p>IDPH&rsquo;s residency rule, 77 Ill. Adm. Code 295.2000, explains "
+                "the last item: &ldquo;minimal assistance means that the resident is "
+                "able to respond, with or without assistance, in an emergency to "
+                "protect themselves, given the staffing and construction of the "
+                "building&rdquo;. So the same parent may fit one building and not "
+                "another. Section 10 of the Act says &ldquo;Activities of daily "
+                "living&rdquo; means &ldquo;eating, dressing, bathing, toileting, "
+                "transferring, or personal hygiene.&rdquo; A parent who needs two "
+                "staff members for every transfer "
+                "meets the second item on the list, unless the exception below "
+                "applies.</p>",
+            ]),
+            ("The exception that may apply", [
+                "<p>Rule 295.2000 says those three items, and the catheter item, "
+                "&ldquo;shall not apply to individuals who are quadriplegic or "
+                "paraplegic, or individuals with neuro-muscular diseases, such as "
+                "muscular dystrophy and multiple sclerosis, or other chronic diseases "
+                "and conditions if the individual is able to communicate their needs "
+                "and does not require assistance with complex medical problems, and "
+                "the establishment is able to accommodate the individual&rsquo;s "
+                "needs.&rdquo; Section 75(g) of the Act says the same, and limits the "
+                "other chronic diseases and conditions to those &ldquo;as defined by "
+                "rule&rdquo;.</p>",
+                "<p>If a community accepts a person who is quadriplegic or "
+                "paraplegic or who has a neuro-muscular disease, rule 295.4030 says: "
+                "&ldquo;The resident and the establishment shall enter into a written "
+                "agreement describing how the special needs of the resident shall be "
+                "met. Assistance by more than one person is allowed for safety "
+                "reasons or if, once transferred, the resident can exit the building "
+                "with minimal or no assistance in a wheelchair or motorized "
+                "scooter.&rdquo;</p>",
+                "<p>The exception is not a right to be admitted: it applies only "
+                "when the community is able to accommodate your parent&rsquo;s needs. "
+                "<a href=\"/guides/parkinsons-assisted-living-or-nursing-home-illinois/\">"
+                "The Parkinson&rsquo;s guide</a> explains how it works for one "
+                "condition.</p>",
+            ]),
+            ("If your parent&rsquo;s needs grow", [
+                "<p>Subsection (d) of Section 75 says a resident with a condition on "
+                "the list &ldquo;shall have his or her residency terminated&rdquo;. "
+                "Two limits apply: the exception above still covers the three items "
+                "about moving and daily care for the groups it names, and subsection "
+                "(f) says subsection (d) does not apply to a terminally ill resident "
+                "who receives or would qualify for hospice care coordinated by a "
+                "licensed hospice program or a licensed home health agency&rsquo;s "
+                "professional, when &ldquo;the establishment and all parties agree to "
+                "the continued residency.&rdquo; Subsection (e) says the community "
+                "must tell the resident, and "
+                "the resident&rsquo;s representative if any, &ldquo;when there is a "
+                "significant change in the resident&rsquo;s condition that affects "
+                "the establishment&rsquo;s ability to meet the resident&rsquo;s "
+                "needs&rdquo;. <a "
+                "href=\"/guides/illinois-assisted-living-involuntary-move-out/\">The "
+                "move-out guide</a> explains the notice and appeal rules.</p>",
+            ]),
+            ("What Medicare pays for a wheelchair, and what it does not", [
+                "<p>Medicare.gov says: &ldquo;Medicare Part B (Medical Insurance) "
+                "covers wheelchairs and power-operated vehicles (scooters) if "
+                "you&rsquo;re eligible&rdquo;. After the Part B deductible, your "
+                "parent pays 20% of the Medicare-approved amount if the supplier "
+                "accepts assignment; Medicare.gov says a supplier that does not "
+                "participate in Medicare or will not accept assignment may charge "
+                "more. For a rented wheelchair it says: &ldquo;make sure the "
+                "supplier is willing to accept assignment for all rental months, "
+                "otherwise you&rsquo;ll have to pay the full cost of your DME "
+                "upfront.&rdquo; It adds: &ldquo;If this happens, Medicare will pay you "
+                "later for the amount it covers after your claims have been submitted "
+                "and processed by Medicare.&rdquo; For power "
+                "wheelchairs and scooters it says: &ldquo;You must have a "
+                "face-to-face examination and a written prescription from a treating "
+                "provider before Medicare covers a power wheelchair or "
+                "scooter.&rdquo; It adds that Medicare pays only when the supplier is "
+                "enrolled in Medicare, and that some power wheelchairs need prior "
+                "approval, which the supplier usually requests. These are Original "
+                "Medicare&rsquo;s rules; in a Medicare Advantage plan, ask the plan. "
+                "<a href=\"/guides/medicare-durable-medical-equipment-coverage/\">The "
+                "medical equipment guide</a> explains renting and buying.</p>",
+                "<p>Medicare.gov also says: &ldquo;Medicare doesn&rsquo;t pay for "
+                "long-term care&rdquo;, so it does not pay the monthly charge of an "
+                "assisted living community. It adds: &ldquo;Although you&rsquo;re not "
+                "eligible for long-term care under Medicare, you may be eligible for "
+                "it through Medicaid (if you meet eligibility requirements in your "
+                "state), or you can choose to buy private long-term care "
+                "insurance.&rdquo; <a "
+                "href=\"/guides/illinois-medicaid-long-term-care/\">The Illinois "
+                "Medicaid long-term care guide</a> and <a "
+                "href=\"/guides/long-term-care-insurance-assisted-living-illinois/\">the "
+                "long-term care insurance guide</a> explain the options.</p>",
+            ]),
+            ("Questions to ask a community before you choose it", [
+                "<ul>"
+                "<li>Have you accepted residents who use a wheelchair all day, and "
+                "under which part of Section 75?</li>"
+                "<li>How many staff help with a transfer, and who helps at night?</li>"
+                "<li>How would our parent get to a safe area in an emergency, given "
+                "your staffing at night and this building?</li>"
+                "<li>If you accept our parent under the exception, will you put in "
+                "writing how you will meet our parent&rsquo;s needs, as rule 295.4030 "
+                "requires for the groups it names?</li>"
+                "<li>Can our parent reach the bathroom, shower, dining room and "
+                "outdoor areas in the wheelchair without help?</li>"
+                "<li>Can an outside physical or occupational therapist visit "
+                "here?</li>"
+                "<li>What change in our parent&rsquo;s condition would lead you to "
+                "give notice under Section 75(e)?</li>"
+                "</ul>",
+                "<p>If you are still working out whether assisted living, a nursing "
+                "home or more help at home fits best, the free <a "
+                "href=\"/\">six-question assessment</a> on this site walks through "
+                "that question. It asks for no name, no email and no phone number "
+                "to see results, and your answers never leave your device. <a "
+                "href=\"/guides/home-modifications-stair-lift-ramp-illinois/\">The "
+                "home modifications guide</a> covers ramps and lifts if your parent "
+                "stays home.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -26730,7 +26896,9 @@ RELATED = {
     "home-modifications-stair-lift-ramp-illinois": [
         "medicare-durable-medical-equipment-coverage",
         "parent-keeps-falling-at-home-illinois",
-        "illinois-community-care-program"],
+        # 17 Dec 2026 (ESCG worker ACQ-1251): the wheelchair guide replaces the
+        # Community Care Program guide here (it keeps four other inbound links).
+        "wheelchair-assisted-living-illinois"],
     # 12 Dec 2026 (ESCG worker ACQ-874): the medication guide replaces assisted-living-cost-illinois
     # here (it keeps six other inbound links).
     # 13 Dec 2026 (ESCG worker ACQ-939): the LGBTQ parent guide replaces
@@ -26876,6 +27044,11 @@ RELATED = {
         "parent-smokes-assisted-living-nursing-home-illinois"],
     # Parkinson's guide, 13 Dec 2026 (ESCG worker): named from the move-in
     # steps guide and the VA Aid and Attendance guide.
+    # Wheelchair guide, 17 Dec 2026 (ESCG worker ACQ-1251).
+    "wheelchair-assisted-living-illinois": [
+        "parkinsons-assisted-living-or-nursing-home-illinois",
+        "medicare-durable-medical-equipment-coverage",
+        "illinois-assisted-living-involuntary-move-out"],
     # Heart failure guide, 17 Dec 2026 (ESCG worker ACQ-1241).
     "heart-failure-assisted-living-or-nursing-home-illinois": [
         "parkinsons-assisted-living-or-nursing-home-illinois",
@@ -26883,8 +27056,12 @@ RELATED = {
         # 18 Dec 2026 (ESCG worker ACQ-1311): the stroke guide replaces the
         # medication-help guide here (it keeps three inbound links).
         "stroke-assisted-living-or-nursing-home-illinois"],
+    # 18 Dec 2026 (ESCG worker ACQ-1343, re-cut of #377 on main): the wheelchair
+    # guide replaces how-long-to-move-into-assisted-living-illinois here (it keeps
+    # two other inbound links); main had already given the home-care guide's slot
+    # that #377 used to the bathing guide.
     "parkinsons-assisted-living-or-nursing-home-illinois": [
-        "how-long-to-move-into-assisted-living-illinois",
+        "wheelchair-assisted-living-illinois",
         "hospice-in-assisted-living-illinois",
         # 17 Dec 2026 (ESCG worker ACQ-1241): the heart failure guide replaces
         # the VA Aid and Attendance guide here (it keeps six other inbound links).
@@ -27995,6 +28172,11 @@ CARDS = {
         "Heart failure: assisted living or nursing home?",
         "What the Illinois assisted living law says about the care a parent "
         "with heart failure may need, what Medicare pays, and what to ask."),
+    "wheelchair-assisted-living-illinois": (
+        "Checking a community",
+        "Wheelchair users in Illinois assisted living",
+        "What the Illinois assisted living law says about transfers and "
+        "emergencies, the exception for some conditions, and what to ask."),
     "parkinsons-assisted-living-or-nursing-home-illinois": (
         "Checking a community",
         "Parkinson's: assisted living or nursing home?",
