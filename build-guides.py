@@ -222,6 +222,11 @@ SRC = {
                       'https://hfs.illinois.gov/medicalproviders/medicaidreimbursement/supportivelivinging.html'),
     "idph_llcs_lookup": ('Illinois Department of Public Health \u2014 Facility Lookup (Assisted Living/Shared Housing Establishment), read 5 Dec 2026',
                          'https://llcs.dph.illinois.gov/s/facility-lookup'),
+    # Line D review 3 (19 Dec 2026): CMS's own pages for the Evanston list.
+    "cms_five_star": ('Centers for Medicare & Medicaid Services \u2014 Five-Star Quality Rating System',
+                      'https://www.cms.gov/medicare/health-safety-standards/certification-compliance/five-star-quality-rating-system'),
+    "cms_five_star_guide": ('Centers for Medicare & Medicaid Services \u2014 Care Compare Nursing Home Five-Star Quality Rating System: Technical Users\u2019 Guide (September 2026)',
+                            'https://www.cms.gov/medicare/provider-enrollment-and-certification/certificationandcomplianc/downloads/usersguide.pdf'),
     "idph_al_div": ('Illinois Department of Public Health \u2014 Assisted Living',
                     'https://dph.illinois.gov/topics-services/health-care-regulation/assisted-living.html'),
     # 2026-11-06, the independent-living guide's Evanston section. Each page
@@ -11220,7 +11225,7 @@ GUIDES = [
         "slug": "nursing-homes-evanston",
         "bridge": ("Knowing how rehab is paid for does not tell you whether your "
                    "parent needs a nursing home at all, or something lighter."),
-        "reviewed": "2026-12-13",
+        "reviewed": "2026-12-19",
         "listed": "2026-11-29",
         "title": "Nursing Homes and Short-Term Rehab in Evanston, IL",
         "h1": "Nursing homes and short-term rehab in Evanston: what to check and what Medicare pays",
@@ -11242,7 +11247,8 @@ GUIDES = [
                    "Public Health&rsquo;s records, and know that Evanston has its "
                    "own long-term care ombudsman, run by the City, who also helps "
                    "families who are only considering a nursing home."),
-        "sources": srcs("msnf", "medicare_snf_hub", "medicare_ltc", "mcompare", "idph_nh",
+        "sources": srcs("msnf", "medicare_snf_hub", "medicare_ltc", "mcompare",
+                        "cms_five_star", "cms_five_star_guide", "idph_nh",
                         "idph_nh_selection", "evanston_ombudsman",
                         "idoa_ombudsman_regions", "hfs_ltss_ltc",
                         "idhs_locator_60201", "idhs_locator_60202",
@@ -11385,6 +11391,42 @@ GUIDES = [
                 "for Medicare, Medicaid or both; whether it has a bed now; and, for "
                 "rehab, what therapy your parent would get each day and who decides "
                 "when it ends.</p>"
+            ]),
+            ("The eight Medicare-certified nursing homes in Evanston", [
+                "<p>Read on 19 December 2026 from the Centers for Medicare &amp; "
+                "Medicaid Services&rsquo; Provider Information file for nursing "
+                "homes, the data behind "
+                '<a href="https://www.medicare.gov/care-compare/">Care Compare</a> '
+                "(processing date November 1, 2026): every Medicare-certified "
+                "nursing home with an Evanston "
+                "address. Alphabetical, with the same fields for each. This page "
+                "does not rank, rate or recommend any of them; Care Compare is "
+                "always the current record.</p>",
+                "<ul class=\"res__list\"><li><strong>Alden Estates of Evanston</strong><br>2520 Gross Point Road, Evanston, IL 60201<br>Certified beds: 99<br>Ownership type: For profit - Corporation<br>Overall rating: 5 of 5 stars (health inspections 5, staffing 4, quality measures 4)<br>Last standard health inspection: December 19, 2025<br>Special focus status: None<br>Abuse icon: No</li><li><strong>Aliya of Evanston</strong><br>1300 Oak Avenue, Evanston, IL 60201<br>Certified beds: 57<br>Ownership type: For profit - Limited Liability company<br>Overall rating: 4 of 5 stars (health inspections 3, staffing 2, quality measures 5)<br>Last standard health inspection: November 20, 2025<br>Special focus status: None<br>Abuse icon: No</li><li><strong>Alpine Care of Evanston</strong><br>500 Asbury Street, Evanston, IL 60202<br>Certified beds: 124<br>Ownership type: For profit - Limited Liability company<br>Overall rating: 3 of 5 stars (health inspections 3, staffing 3, quality measures 3)<br>Last standard health inspection: December 5, 2025<br>Special focus status: None<br>Abuse icon: No</li><li><strong>Dobson Plaza</strong><br>120 Dodge Avenue, Evanston, IL 60202<br>Certified beds: 97<br>Ownership type: For profit - Limited Liability company<br>Overall rating: 5 of 5 stars (health inspections 5, staffing 3, quality measures 3)<br>Last standard health inspection: August 7, 2025<br>Special focus status: None<br>Abuse icon: No</li><li><strong>Mather Evanston, The</strong><br>425 Davis Street, Evanston, IL 60201<br>Certified beds: 37<br>Ownership type: Non profit - Corporation<br>Overall rating: 5 of 5 stars (health inspections 5, staffing 5, quality measures 4)<br>Last standard health inspection: March 20, 2025<br>Special focus status: None<br>Abuse icon: No</li><li><strong>Pearl of Evanston, The</strong><br>820 Foster Street, Evanston, IL 60201<br>Certified beds: 158<br>Ownership type: For profit - Limited Liability company<br>Overall rating: 5 of 5 stars (health inspections 4, staffing 3, quality measures 5)<br>Last standard health inspection: May 14, 2026<br>Special focus status: None<br>Abuse icon: No</li><li><strong>Three Crowns Park</strong><br>2323 McDaniel Ave, Evanston, IL 60201<br>Certified beds: 34<br>Ownership type: Non profit - Corporation<br>Overall rating: 2 of 5 stars (health inspections 2, staffing 4, quality measures 3)<br>Last standard health inspection: June 11, 2026<br>Special focus status: None<br>Abuse icon: Yes</li><li><strong>Westminster Place</strong> (the author of this guide works at Westminster Place; see the note below the list)<br>3200 Grant Street, Evanston, IL 60201<br>Certified beds: 105<br>Ownership type: Non profit - Other<br>Overall rating: 5 of 5 stars (health inspections 5, staffing 5, quality measures 5)<br>Last standard health inspection: August 15, 2025<br>Special focus status: None<br>Abuse icon: No</li></ul>",
+                "<p><strong>How CMS makes the ratings.</strong> CMS says: "
+                "&ldquo;There is one Overall 5-star rating for each nursing home, "
+                "and separate ratings for health inspections, staffing and quality "
+                "measures.&rdquo; It also cautions: &ldquo;No rating system can "
+                "address all of the important considerations that go into a "
+                "decision about which nursing home may be best for a particular "
+                "person.&rdquo; Its examples are specialty care, such as "
+                "specialized rehabilitation or dementia care, and how easy it will "
+                "be for family members to visit, and it suggests a visit and "
+                "local sources such as the ombudsman alongside the ratings. "
+                "CMS&rsquo;s technical guide (September 2026) says the abuse icon "
+                "marks a nursing home cited for abuse where residents were found "
+                "to be harmed, on its most recent standard inspection or a "
+                "complaint or infection control inspection in the past 12 months, "
+                "or cited for abuse where residents were potentially harmed in "
+                "both its latest and its previous inspection cycle; a home with "
+                "the icon has its health inspection rating capped at two stars. "
+                "None of the eight is a Special Focus Facility or a candidate on "
+                "this file.</p>",
+                "<p><strong>A note on Westminster Place.</strong> This guide is "
+                "independently developed by an employee of Westminster Place. It "
+                "is not an official Westminster Place website, and I receive no "
+                "referral fees from Westminster Place. Its nursing home is listed "
+                "here like the others: CMS&rsquo;s record, nothing more.</p>",
             ]),
             ("Evanston has its own long-term care ombudsman", [
                 "<p>Illinois&rsquo; long-term care ombudsman program is run "
