@@ -592,36 +592,6 @@
    "found_utc": "2026-12-19T23:11Z"
   },
   {
-   "id": "ACQ-1424",
-   "task": "Review assisted-living-cost-evanston (PR #437) under the review rules",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "review:assisted-living-cost-evanston",
-   "priority": 1,
-   "evidence": "PR #437 commit ff26053 on claude/line-d-evanston-prices",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/assisted-living-cost-evanston.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-19T23:15Z"
-  },
-  {
-   "id": "ACQ-1425",
-   "task": "Verify the corrections to memory-care-evanston",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify:memory-care-evanston:3bc7ca2",
-   "priority": 1,
-   "evidence": "PR #433 commit 3bc7ca2",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-19T23:18Z"
-  },
-  {
    "id": "ACQ-1426",
    "task": "Review life-plan-communities-evanston (PR #438) under the review rules",
    "workstream": "search",
@@ -650,6 +620,21 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-19T23:19Z"
+  },
+  {
+   "id": "ACQ-1428",
+   "task": "Verify the corrections to assisted-living-cost-evanston",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify:assisted-living-cost-evanston:e5d35f0",
+   "priority": 1,
+   "evidence": "PR #437 commit e5d35f0",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-19T23:20Z"
   }
  ],
  "completed": [
@@ -37368,6 +37353,48 @@
     "ref": "ops/reviews/norwood-court-evanston-state-record.md"
    },
    "done_utc": "2026-12-19T23:19Z"
+  },
+  {
+   "id": "ACQ-1424",
+   "task": "Review assisted-living-cost-evanston (PR #437) under the review rules",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "review:assisted-living-cost-evanston",
+   "priority": 1,
+   "evidence": "PR #437 commit ff26053 on claude/line-d-evanston-prices",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/assisted-living-cost-evanston.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-19T23:15Z",
+   "result": "Independent reader reviewed assisted-living-cost-evanston at ff26053: 7 quotations, 23 claims, 1 scope defect, 2 corrections; publish-ready after corrections. Applied in e5d35f0 with recommended additions 1 and 2 (two more named community pages, listed under Tests changed). Verification queued.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/assisted-living-cost-evanston.md"
+   },
+   "done_utc": "2026-12-19T23:20Z"
+  },
+  {
+   "id": "ACQ-1425",
+   "task": "Verify the corrections to memory-care-evanston",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify:memory-care-evanston:3bc7ca2",
+   "priority": 1,
+   "evidence": "PR #433 commit 3bc7ca2",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-19T23:18Z",
+   "result": "Independent agent checked 3bc7ca2 (PR #433): both changed sentences match their sources word for word and in scope. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/memory-care-evanston.md"
+   },
+   "done_utc": "2026-12-19T23:20Z"
   }
  ],
  "blocked": [],
@@ -37378,7 +37405,7 @@
   "picked": "ACQ-1412 done",
   "why": "Worked: ACQ-1412 replay shows the stock/plan start-rule proposal would suppress 0 of 35 off-schedule starts; lab assumption 21 recorded; stopped: no-worthwhile-work; resume: 23:27Z sweep"
  },
- "last_verified_action": "ACQ-1423 done 2026-12-19T23:19Z: Independent reader (agent) reviewed norwood-court-evanston-state-record at aceb11a: 3 quotations, 24 claims, 1 scope defect, 2 corrections; Verdict: publish-re…",
+ "last_verified_action": "ACQ-1425 done 2026-12-19T23:20Z: Independent agent checked 3bc7ca2 (PR #433): both changed sentences match their sources word for word and in scope. Corrections verified.",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38438,7 +38465,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdUMUTKoYwk78kDmwj",
-   "utc": "2026-12-19T23:19Z",
+   "utc": "2026-12-19T23:20Z",
    "since_utc": "2026-12-19T22:41Z",
    "stock_ready_start": 106,
    "deliverables": [
@@ -38451,12 +38478,14 @@
     "verification:ops/reviews/nursing-homes-evanston-line-d.md",
     "pr:#438",
     "verification:ops/reviews/memory-care-evanston.md",
-    "review_packet:ops/reviews/norwood-court-evanston-state-record.md"
+    "review_packet:ops/reviews/norwood-court-evanston-state-record.md",
+    "review_packet:ops/reviews/assisted-living-cost-evanston.md",
+    "verification:ops/reviews/memory-care-evanston.md"
    ],
    "time_s": {
-    "tasks": 2312
+    "tasks": 2371
    },
-   "mark_utc": "2026-12-19T23:19:32Z",
+   "mark_utc": "2026-12-19T23:20:31Z",
    "productive_min": 15,
    "current": {
     "what": "ACQ-1426",

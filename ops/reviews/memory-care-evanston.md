@@ -60,3 +60,14 @@ Independent reader, commit e37fff5 on claude/line-d-memory-care-evanston (clone 
 Reopened: the quotation "The resident is responsible for paying the cost of room and board to the SLP provider," ends with a comma inside the quotation marks where the source has a period; end it "...to the SLP provider." and make the HFS clause its own sentence scoped to "residents covered by Medicaid".
 
 Corrections applied: claude/line-d-memory-care-evanston 3bc7ca2 (the reopened quotation), 2026-12-19, cse_014eaiSdUMUTKoYwk78kDmwj
+
+## Reader check 2026-12-19 (3bc7ca2)
+
+Independent reader, commit 3bc7ca2 on claude/line-d-memory-care-evanston (clone in /tmp/reader-memory-care-evanston-v2; nothing changed, committed or pushed). The commit changes one paragraph ("How memory care is paid for") identically in build-guides.py and _dist/guides/memory-care-evanston/index.html. quotecheck: 5 quotations, 5 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 6 cited pages, 0 unreadable; the earlier note on quotation 4 (final punctuation not in the source) is gone. I re-fetched the HFS SLP Resident Fact Sheet myself today (HTTP 200). Links in the paragraph: /guides/pay-for-memory-care-illinois/ exists on origin/main; the other internal guide links on the page (licensed-assisted-living-evanston-idph-list, check-illinois-inspection-records, illinois-memory-care-assisted-living) also exist on origin/main.
+
+- "For a resident covered by Medicaid, Medicaid pays for the services, but IDPH's plan says "The resident is responsible for paying the cost of room and board to the SLP provider."" Source: IDPH Alzheimer's plan 2026-2029, "Supportive Living Program Settings": "HFS has obtained a "waiver" to allow payment for services not routinely covered by Medicaid. ... The resident is responsible for paying the cost of room and board to the SLP provider." FOUND, word-perfect, ends with the source's period. Same scope (Illinois SLP resident; guide narrows to a Medicaid-covered resident, which the source covers).
+- "HFS says most residents covered by Medicaid also pay part of the cost of care from their income." Source: HFS SLP Resident Fact Sheet, "Resident's Cost of Care Liability": "An individual covered under Medicaid living in a Supportive Living Provider (SLP) will have a patient liability/group care credit (GCC). ... All countable income minus allowable deductions ... will be used to calculate the patient liability/group care credit. ... Most SLP residents will have both a room and board charge and a GCC/patient liability cost. The only time a SLP resident will not have a GCC is when their income is equal to the SSI amount. ... Medicaid will pay the remainder." Same scope (payer Medicaid; Illinois SLP resident; "most", with the SSI-level exception left implicit by "most").
+
+Corrections verified
+
+Corrections verified: 2026-12-19, agent in cse_014eaiSdUMUTKoYwk78kDmwj (Reader check 3bc7ca2 above)
