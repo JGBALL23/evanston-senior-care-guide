@@ -467,7 +467,7 @@
    "done_when": "python3 build-guides.py writes every file of _dist byte for byte as before the change (the proof that no page changed); every suite passes; the review pull request lists each shared place with what now writes it, and each place left by hand with the reason; a rehearsal in a scratch clone shows two new-guide pull requests cut from the same main merging one after the other without a conflict in a source file. Or: the proposal file, with the same rehearsal as its evidence.",
    "status": "waiting_on_owner",
    "found_utc": "2026-12-19T14:18Z",
-   "waiting_for": "Package #424 merged on main (the task's ORDER: the build PR is cut from main only after that merge). Test: GET pulls/424 merged_at set.",
+   "waiting_for": "The re-cut row merged on main: the 15 pull requests left out of #424 are cut again in a row once #424 is merged (python3 ops/loopctl.py unshipped) and go out with the package after #424. The build pull request is cut from main after THAT merge, or it collides with the row, which edits the very lines this task moves. Test: no number of the 19 Dec controller/package/out is left outside superseded, and the row's pull request has merged_at set. (Corrected by the audit on 19 Dec: the task's ORDER meant the row's package, not #424.)",
    "progress": "19 Dec 2026 (cse_014eaiSeSEkD5wJ7H6rYioQw): part 1 done: ops/improve/proposals/2026-12-19-shared-lists-collisions.md lists 8 shared places from #394-#422 with (a)/(b) per place and reasons; part 2 (build PR plus two-branch rehearsal) waits for #424.",
    "deliverable": {
     "type": "audit",
