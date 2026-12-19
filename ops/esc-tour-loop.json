@@ -473,6 +473,24 @@
     "type": "audit",
     "ref": "ops/improve/proposals/2026-12-19-shared-lists-collisions.md"
    }
+  },
+  {
+   "id": "ACQ-1391",
+   "task": "RE-CUT ROW of 19 Dec: cut again in a row from main, on one branch claude/recut-row-20261219, the 15 verified pull requests left out of package #424 (#394 #395 #397 #398 #400 #404 #405 #406 #414 #416 #417 #420 #421 #422 #423), oldest first, one commit per old pull request, as STATUS.unshipped.how (IN A ROW) says; build, every suite, independent reader comparing built pages; one review pull request; old numbers into controller/package/superseded.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "recut-row:20261219",
+   "priority": 1,
+   "evidence": "#424 merged into main 2026-12-19T15:20Z; GitHub reports all 15 pull requests in controller/package/out mergeable=false (dirty) at 15:3xZ, 19 Dec 2026; loopctl unshipped did not list them.",
+   "expected_tour_acquisition_value": "15 verified pages and corrections (new guides, town who-to-call pages, corrections) can reach families in the next package instead of staying stuck",
+   "impact": 4,
+   "confidence": 4,
+   "effort": 4,
+   "executor": "worker (review pull request); the supervising session merges with the package",
+   "done_when": "one review pull request from claude/recut-row-20261219 against main that GitHub reports mergeable, build and every suite pass, an independent reader confirmed text identity with the old heads, and the old numbers are in controller/package/superseded",
+   "status": "ready",
+   "found_utc": "2026-12-19T15:29Z"
   }
  ],
  "completed": [
@@ -37539,9 +37557,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbnR7fhhLYKo3GSjsy",
-   "utc": "2026-12-19T15:26Z",
+   "utc": "2026-12-19T15:38Z",
    "since_utc": "2026-12-19T15:26Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "current": {
+    "what": "ACQ-1391",
+    "since_utc": "2026-12-19T15:29Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
