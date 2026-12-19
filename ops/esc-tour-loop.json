@@ -429,28 +429,6 @@
    "note_1218": "18 Dec 13:17Z: Open is full again (3 of 3) after ACQ-1236's winter topic (b54920f). Recheck after the 19 Dec 12:00Z drafts routine run, outside 10:45-13:15Z."
   },
   {
-   "id": "ACQ-1307",
-   "task": "Build 'Who to call in Glenview when an older parent needs help' as a review PR against main on the pattern of skokie-who-to-call (live) and morton-grove-who-to-call (PR #387): Village of Glenview Senior Services (care management, its own outside-resources list), Glenview Park District's East Wing Senior Center (55+), Northfield Township (Dial-A-Ride coupons, financial assistance, food pantry), Maine Township's Senior Disabled Advocate for the part of Glenview it covers, Glenview Public Library Homebound Delivery, North Shore Senior Center, plus the state lines. Each service from its own page read on the build day; a new government host joins PRIMARY_HOSTS under the owner's rule of 15 Dec 2026 and is named under Tests changed. Count today's new guides first (cap three a day); after ACQ-1303 (Wilmette) if both fall on one day.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:town-page-glenview",
-   "evidence": "Official pages read 17 Dec 2026 (session cse_014eaiSdXL4rPPnGvzMiJEtK, sub-agent): glenview.il.us/625/Senior-Services (care management; lists NSSC and a find-services-by-address portal), glenviewparks.org East Wing Senior Center, northfieldtownship.com/financial-assistance (Dial-A-Ride for income-eligible 65+), mainetown.com general_assistance (Senior Disabled Advocate; township covers parts of Glenview), glenviewpl.org/outreach (Homebound Delivery), nssc.org. No Glenview who-to-call page on main (_dist/guides read 17 Dec: evanston, illinois, skokie only) and no claude/*glenview* branch. strategy/diagnosis of 17 Dec, play (a): one who-to-call page a town for the next towns. Glenview is inside the operator's area list.",
-   "expected_tour_acquisition_value": "A local first-call page for a North Shore town of about 48,000 with none, on the 'who to call / senior services' route families search, leading to the six questions and the tour path; it names six local services whose keepers can be asked to verify their own line (the verify frame, answered about four in ten).",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "not_before_utc": "2026-12-19T12:00Z",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with every service line from its own page read that day, check-guides, test.js and quotecheck passing, reviewed by an independent reader with corrections verified",
-   "status": "ready",
-   "priority": 2,
-   "score": 3.0,
-   "found_utc": "2026-12-17T22:30Z",
-   "note": "18 Dec (cse_014eaiSdWv1PtHvYY6zZDtXk): todays three new pages go to ACQ-1310, ACQ-1311 (built, PR only) and ACQ-1303 Wilmette (queued first); postponed one day (1st postponement). 18 Dec lab look (ops/research/lab-town-search-gap-2026-12-18.md): Village senior page is now glenview.il.us/senior-services (/Pages/SeniorServices.aspx answers 404); Glenview library's 'Resources for Older Adults' post links it and is the keeper to ask once this page is live.",
-   "note_1219": "19 Dec recheck (cse_014eaiSc3BrfGhbM3BfgiVHF): new Chicago day, postponement reason (yesterdays page limit) no longer holds; ready."
-  },
-  {
    "id": "ACQ-1308",
    "task": "Build 'Who to call in Rogers Park and West Ridge (Chicago) when an older parent needs help' as a review PR against main on the pattern of skokie-who-to-call (live) and morton-grove-who-to-call (PR #387). Chicago is a different system from the suburbs: the City's Department of Family and Support Services is Chicago's Area Agency on Aging (Senior Services Information and Assistance line 312-744-4016), the Northeast (Levy) Regional Senior Center at 2019 W. Lawrence Ave (312-744-0784), DFSS home-delivered meals and Golden Diners for Chicagoans 60+, CJE SeniorLife care management (cje.net), plus the state lines (Illinois Aging HelpLine, SHIP, APS, ombudsman). Each service from its own page read on the build day (chicago.gov answers curl with a browser user agent; the worker's web fetch tool got 403, so read it by curl); confirm on the DFSS satellite-centre page whether a nearer satellite site serves 60626/60645/60659; nonprofits only where their own page shows the program (Indo-American Center was seen only in third-party listings on 17 Dec). chicago.gov joins PRIMARY_HOSTS under the owner's rule of 15 Dec 2026 and is named under Tests changed. Count the day's new guides first (cap three a day); after ACQ-1303 (Wilmette) and ACQ-1307 (Glenview).",
    "workstream": "build",
@@ -531,34 +509,19 @@
    "found_utc": "2026-12-19T12:32Z"
   },
   {
-   "id": "ACQ-1369",
-   "task": "Verify the corrections to glenview-who-to-call",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:glenview-who-to-call:7e7ecc18",
-   "priority": 1,
-   "evidence": "correction commit 7e7ecc18 on claude/glenview-who-to-call (PR #420)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-19T12:33Z"
-  },
-  {
-   "id": "ACQ-1370",
+   "id": "ACQ-1371",
    "task": "Verify the corrections to rogers-park-west-ridge-who-to-call",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:rogers-park-west-ridge-who-to-call:b890675a",
+   "key": "verify:rogers-park-west-ridge-who-to-call:db753a0e",
    "priority": 1,
-   "evidence": "correction commit b890675a on claude/rogers-park-west-ridge-who-to-call (PR #421)",
+   "evidence": "correction commit db753a0e on claude/rogers-park-west-ridge-who-to-call (PR #421)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-19T12:33Z"
+   "found_utc": "2026-12-19T12:35Z"
   }
  ],
  "completed": [
@@ -36002,6 +35965,79 @@
     "ref": "ops/reviews/rogers-park-west-ridge-who-to-call.md"
    },
    "done_utc": "2026-12-19T12:33Z"
+  },
+  {
+   "id": "ACQ-1369",
+   "task": "Verify the corrections to glenview-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:glenview-who-to-call:7e7ecc18",
+   "priority": 1,
+   "evidence": "correction commit 7e7ecc18 on claude/glenview-who-to-call (PR #420)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-19T12:33Z",
+   "result": "Reader agent checked 7e7ecc18 on PR #420: Niles Township lines (FAQ 'Glenview (South of Central Ave)', 847-673-9300) and the Maine LIHEAP quotation hold; quotecheck 20/20; 'Corrections verified'.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/glenview-who-to-call.md"
+   },
+   "done_utc": "2026-12-19T12:35Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-1307",
+   "task": "Build 'Who to call in Glenview when an older parent needs help' as a review PR against main on the pattern of skokie-who-to-call (live) and morton-grove-who-to-call (PR #387): Village of Glenview Senior Services (care management, its own outside-resources list), Glenview Park District's East Wing Senior Center (55+), Northfield Township (Dial-A-Ride coupons, financial assistance, food pantry), Maine Township's Senior Disabled Advocate for the part of Glenview it covers, Glenview Public Library Homebound Delivery, North Shore Senior Center, plus the state lines. Each service from its own page read on the build day; a new government host joins PRIMARY_HOSTS under the owner's rule of 15 Dec 2026 and is named under Tests changed. Count today's new guides first (cap three a day); after ACQ-1303 (Wilmette) if both fall on one day.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:town-page-glenview",
+   "evidence": "Official pages read 17 Dec 2026 (session cse_014eaiSdXL4rPPnGvzMiJEtK, sub-agent): glenview.il.us/625/Senior-Services (care management; lists NSSC and a find-services-by-address portal), glenviewparks.org East Wing Senior Center, northfieldtownship.com/financial-assistance (Dial-A-Ride for income-eligible 65+), mainetown.com general_assistance (Senior Disabled Advocate; township covers parts of Glenview), glenviewpl.org/outreach (Homebound Delivery), nssc.org. No Glenview who-to-call page on main (_dist/guides read 17 Dec: evanston, illinois, skokie only) and no claude/*glenview* branch. strategy/diagnosis of 17 Dec, play (a): one who-to-call page a town for the next towns. Glenview is inside the operator's area list.",
+   "expected_tour_acquisition_value": "A local first-call page for a North Shore town of about 48,000 with none, on the 'who to call / senior services' route families search, leading to the six questions and the tour path; it names six local services whose keepers can be asked to verify their own line (the verify frame, answered about four in ten).",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "not_before_utc": "2026-12-19T12:00Z",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with every service line from its own page read that day, check-guides, test.js and quotecheck passing, reviewed by an independent reader with corrections verified",
+   "status": "done",
+   "priority": 2,
+   "score": 3.0,
+   "found_utc": "2026-12-17T22:30Z",
+   "note": "18 Dec (cse_014eaiSdWv1PtHvYY6zZDtXk): todays three new pages go to ACQ-1310, ACQ-1311 (built, PR only) and ACQ-1303 Wilmette (queued first); postponed one day (1st postponement). 18 Dec lab look (ops/research/lab-town-search-gap-2026-12-18.md): Village senior page is now glenview.il.us/senior-services (/Pages/SeniorServices.aspx answers 404); Glenview library's 'Resources for Older Adults' post links it and is the keeper to ask once this page is live.",
+   "note_1219": "19 Dec recheck (cse_014eaiSc3BrfGhbM3BfgiVHF): new Chicago day, postponement reason (yesterdays page limit) no longer holds; ready.",
+   "result": "PR #420 'Who to call in Glenview' built from 12 official pages read 19 Dec (Village Senior Services, Northfield, Maine and Niles Townships, Glenview library, NSSC, state lines). Reviewed by an independent reader agent (16 quotations, 37 claims; 3 scope defects + 3 additions), all applied in bceee723 and verified; a builder-found gap (Niles Township serves Glenview south of Central) and one optional addition applied in 7e7ecc18 and verified. Final: test.js 837/837, check-guides 9666/0, quotecheck 20/20. Tests changed: 4 hosts to PRIMARY_HOSTS (owner's rule of 15 Dec). Packet ops/reviews/glenview-who-to-call.md: publish-ready after corrections, corrections verified.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #420"
+   },
+   "lesson": "A township's own FAQ list of towns served is the check for town pages that straddle townships; read every township whose FAQ names the town.",
+   "done_utc": "2026-12-19T12:35Z"
+  },
+  {
+   "id": "ACQ-1370",
+   "task": "Verify the corrections to rogers-park-west-ridge-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:rogers-park-west-ridge-who-to-call:b890675a",
+   "priority": 1,
+   "evidence": "correction commit b890675a on claude/rogers-park-west-ridge-who-to-call (PR #421)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-19T12:33Z",
+   "result": "Reader agent checked b890675a on PR #421: CCU scope fix and Golden Diners line verified; the APS provider sentence reopened (quoted from the Senior HelpLine page, not Report Abuse; placed after facility hotlines; map tool unlinked). Fixed in db753a0e as the reader worded it; one more check follows.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/rogers-park-west-ridge-who-to-call.md"
+   },
+   "done_utc": "2026-12-19T12:35Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -36012,7 +36048,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only"
  },
- "last_verified_action": "ACQ-1366 done 2026-12-19T12:33Z: Reader agent reviewed rogers-park-west-ridge-who-to-call at 848c6974: 13/13 quotations, 32 claims scope-checked, 1 scope defect (CCU contact needs 'who has fun…",
+ "last_verified_action": "ACQ-1370 done 2026-12-19T12:35Z: Reader agent checked b890675a on PR #421: CCU scope fix and Golden Diners line verified; the APS provider sentence reopened (quoted from the Senior HelpLine pa…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -37070,23 +37106,26 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc3BrfGhbM3BfgiVHF",
-   "utc": "2026-12-19T12:33Z",
+   "utc": "2026-12-19T12:35Z",
    "since_utc": "2026-12-19T12:11Z",
    "stock_ready_start": 106,
    "time_s": {
-    "tasks": 1348
+    "tasks": 1488
    },
-   "mark_utc": "2026-12-19T12:33:28Z",
-   "productive_min": 11,
+   "mark_utc": "2026-12-19T12:35:48Z",
+   "productive_min": 15,
    "deliverables": [
     "pr:PR #384 commit 6707a31",
     "review_packet:ops/reviews/glenview-who-to-call.md",
     "verification:ops/reviews/glenview-who-to-call.md",
-    "review_packet:ops/reviews/rogers-park-west-ridge-who-to-call.md"
+    "review_packet:ops/reviews/rogers-park-west-ridge-who-to-call.md",
+    "verification:ops/reviews/glenview-who-to-call.md",
+    "guide:PR #420",
+    "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md"
    ],
    "current": {
-    "what": "ACQ-1369",
-    "since_utc": "2026-12-19T12:33Z"
+    "what": "ACQ-1371",
+    "since_utc": "2026-12-19T12:35Z"
    }
   },
   "monitor": {
