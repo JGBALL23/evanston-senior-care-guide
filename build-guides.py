@@ -25058,10 +25058,13 @@ GUIDES = [
                    "For suspected abuse, neglect or exploitation "
                    "of an older person living in the community, the statewide, "
                    "24-hour Adult Protective Services Hotline is 1-866-800-1409; "
-                   "for a parent in a nursing home or an assisted living facility, "
-                   "the state&rsquo;s line is the Illinois Department of Public "
-                   "Health&rsquo;s complaint hotline, 1-800-252-4343, Monday to "
-                   "Friday 8:30 a.m. to 4:30 p.m."),
+                   "for a parent in a nursing home or a licensed assisted living "
+                   "facility, the state&rsquo;s line is the Illinois Department of "
+                   "Public Health&rsquo;s complaint hotline, 1-800-252-4343, which "
+                   "its complaint form gives as available 24 hours a day, 7 days a "
+                   "week; for a parent in a Supportive Living Program setting, it "
+                   "is the Illinois Department of Healthcare and Family "
+                   "Services&rsquo; SLP Complaint Hotline, 1-844-528-8444."),
         "sources": srcs("glv_senior", "nft_about", "nft_financial",
                         "nft_pantry", "maine_map", "maine_ga", "niles_twp_faq",
                         "niles_twp_social", "glpl_access",
@@ -25128,9 +25131,13 @@ GUIDES = [
                 "skilled nursing homes, licensed facilities for individuals with "
                 "intellectual disability, and assisted living facilities&rdquo; "
                 "among the places its Central Complaint Registry covers, and the "
-                "Department&rsquo;s complaints page gives that registry&rsquo;s "
-                "hotline as 800-252-4343, Monday to Friday 8:30 a.m. to 4:30 "
-                "p.m. "
+                "Department&rsquo;s complaint form gives that registry&rsquo;s "
+                "hotline, 800-252-4343, as &ldquo;Available 24 hours a day - 7 days "
+                "per week&rdquo; and says: &ldquo;If a resident&rsquo;s immediate "
+                "health and/or safety are at risk please call 800-252-4343 to "
+                "speak with an IDPH representative.&rdquo; The Department&rsquo;s "
+                "complaints page lists weekday hours for the same number, Monday "
+                "to Friday 8:30 a.m. to 4:30 p.m. "
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
                 "report.</p>",
