@@ -145,3 +145,20 @@ What was changed (helper only; no rule, wait or cap added, and Make untouched).
 - A start that comes much later than one timer period after a short wake is shown to the new session (controller_check) and counted in `report` (controller_24h). The helper cannot read Make; it can see the result. Evidence, never a gate.
 
 For the supervising session: when controller_24h shows a late start, read wake_at in Make's record V3 against the close's report_to_make. A corrective report through the controller's own input (scenario 7147057, next "no", the helper's wake_minutes, a run id of its own) sets wake_at without writing the record directly.
+
+## 19 December 2026 (later): pull requests left out for a collision are cut again in a row
+
+The owner, 18 Dec 13:54 Chicago: "Test the changes, observe live execution and verify that previous problems do not return." "Proceed with authorized implementation rather than stopping at recommendations."
+
+What was seen. The package of 19 Dec (#424) took 15 pull requests and left 15 out (#394, #395, #397, #398, #400, #404 to #406, #414, #416, #417, #420 to #423), each because it collides with one inside the package. A rehearsal in a scratch clone (main plus #424, then each of the 15 merged in turn) showed two things. None of the 15 merges with main once #424 is in it. And only 4 of the 15 collide by pure addition; the other 11 meet in a line both sides changed: the sentence that names the publishers, a list of related guides, a srcs() list on a shared page, a pinned list or count in check-guides.js. The helper of 18 Dec assumed "the next cut takes it" for such a pull request and gave it no task, and RE-CUT ON MAIN cut each stuck one from main alone, so a second wave would have collided with itself at the following cut. Twelve stranded pull requests was the audit's finding of 18 Dec; this was the same dead end by another door, and the audit's own two assumptions led to it.
+
+What was changed (helper only: the audit's own unshipped view and its method text; no annex, no rule of the procedure, no wait, cap or quota).
+- unshipped: a pull request left out because it collides with one inside the package counts as stuck from the moment that package is merged (controller/package/merged_utc at or after cut_utc). Before the merge it is left alone: there is nothing to cut it on.
+- RE-CUT ON MAIN gains a last part, IN A ROW: several stuck at once are cut on one branch from main, oldest first, one commit per old pull request, and go out as one review pull request. A list, a count, or a sentence that only names sources or places takes each pull request's entry in turn; every other sentence, figure, title and source stays word for word, as before.
+- Not changed: the accuracy rule (no sentence is reworded to fit), the independent reader, every suite, the package rules, who merges.
+
+What it does not solve. A day's new pull requests are still cut from main one by one, so those that touch the same lists still collide at the cut and ship a day later, after one more cut. The cause is in how the site is built: every new guide or source has to edit the same few lines by hand. A task in the technical lane (key tool:build-shared-lists) asks the worker to remove that cause or to say why it cannot be removed; it is a recommendation carried as a task, not a rule.
+
+Tried and not used: a tool that merges such pull requests mechanically. It could take 4 of the 15; the rest need a person's reading, so the method above stays by hand, as on 18 Dec.
+
+UNDO: in ops/loopctl.py remove after_merge_ from the condition in unshipped_view and the IN A ROW sentences from UNSHIPPED_HOW (or set planner/unshipped/how to another text).

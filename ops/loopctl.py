@@ -293,7 +293,22 @@ UNSHIPPED_HOW = (
     "head with the new one and confirms that every sentence, figure, title and source is identical; differences in "
     "related links or cards are listed. (5) Open the new review pull request (the old title plus ' (re-cut on main)', the "
     "old number in its body), add it to its lane's open_prs, add the old number to controller/package/superseded and take "
-    "it out of controller/package/out. Never force-push and never close the old pull request.")
+    "it out of controller/package/out. Never force-push and never close the old pull request. "
+    "IN A ROW (19 Dec 2026: the package took 15 pull requests and left 15 out because they collided with one inside it; "
+    "none of the 15 merged with main once the package was in it, and cut again one by one from main they would have "
+    "collided with each other at the next cut). Pull requests that add a guide or a source change the same lines: the "
+    "lists in build-guides.py, the lists of related guides, the sentence that names the publishers, and the pinned "
+    "lists and counts in check-guides.js. So when more than one is stuck, cut them in ONE clone on ONE branch "
+    "(claude/recut-row-YYYYMMDD from origin/main), oldest first, one commit per old pull request, each on top of the "
+    "one before. A list, a count, or a sentence that only names sources or places takes each pull request's entry in "
+    "turn (the SOURCES-LIST UNION of step 2: every entry of both, nothing else changed); every other sentence, figure, "
+    "title and source stays word for word. Build after each commit; every suite at the end. Steps 3 and 4 for the "
+    "row, the reader going through it one old pull request at a time. ONE review pull request for the row ('Re-cut "
+    "row of <date>: #a, #b, ...', every old number with its old title in the body); every old number goes to "
+    "superseded and out of controller/package/out; the row's pull request is listed in open_prs of every lane an old "
+    "one stood in; each recut-pr task is finished with the row's pull request as its deliverable. One that cannot be "
+    "re-applied without changing its own sentence, figure, title or source is left out of the row and its task "
+    "finished with that verdict.")
 TS = re.compile(r"^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})(?::(\d{2})(?:\.\d+)?)?Z$")
 DATE_KEYS = ("not_before_utc", "recheck_utc")
 WAIT_KEYS = ("not_before", "waiting_for", "why_blocked", "depends_on", "done_when")
@@ -1318,6 +1333,12 @@ def unshipped_view(d):
             if isinstance(t, dict) and t.get("status") in (READY, WAIT_DATA, WAIT_OWNER)}
     done = {norm_key(str(t.get("key") or "")) for t in (d.get("completed") or [])[-400:] if isinstance(t, dict)}
     stuck = []
+    # 19 Dec 2026: a pull request left out because it collides with one INSIDE the package does not wait for "the next
+    # cut": it conflicts with main as soon as that package is merged (15 were left out of #424 this way and none of
+    # them merged with main afterwards). Until the merge there is nothing to cut it on; from the merge on it is stuck
+    # like the others. UNDO: remove after_merge_ from the condition below.
+    merged_, cut_ = parse_ts(pk.get("merged_utc")), parse_ts(pk.get("cut_utc"))
+    after_merge_ = bool(merged_ and cut_ and merged_ >= cut_)
     for o in (pk.get("out") or []):
         if not isinstance(o, dict):
             continue
@@ -1325,15 +1346,18 @@ def unshipped_view(d):
         why = str(o.get("why") or "")
         if not isinstance(n, int) or isinstance(n, bool) or n in gone:
             continue
-        if "conflict" not in why.lower() and "refresh on main" not in why.lower():
-            continue        # left out for this cut only (it collides with a pull request inside the package): next cut takes it
+        if ("conflict" not in why.lower() and "refresh on main" not in why.lower()
+                and not (after_merge_ and "collide" in why.lower())):
+            continue        # left out for this cut only, and the package it collides with is not merged yet
         key = norm_key("recut-pr:%d" % n)
         stuck.append({"pr": n, "why": short(why, 120), "task": "queued" if key in live else ("worked" if key in done else None)})
     todo = [s_["pr"] for s_ in stuck if not s_["task"]]
     cfg = (d.get("planner") or {}).get("unshipped")
     how = cfg.get("how") if isinstance(cfg, dict) and isinstance(cfg.get("how"), str) and cfg.get("how").strip() else UNSHIPPED_HOW
     return {"stuck": stuck, "without_task": todo, "due": bool(todo),
-            "next": ("python3 ops/loopctl.py unshipped-queue adds one ready task per pull request (key recut-pr:<n>)" if todo else None),
+            "next": (("python3 ops/loopctl.py unshipped-queue adds one ready task per pull request (key recut-pr:<n>)"
+                      + ("; %d are stuck at once: cut them IN A ROW (how, last part), not one by one from main" % len(todo)
+                         if len(todo) > 1 else "")) if todo else None),
             "how": how if todo else None}
 
 
@@ -3404,13 +3428,16 @@ def main():
         usv_ = unshipped_view(d)
         cut_ = str(((d.get("controller") or {}).get("package") or {}).get("cut_utc") or "")
         added_ = []
+        many_ = sum(1 for s_ in usv_["stuck"] if not s_["task"]) > 1
         for s_ in usv_["stuck"]:
             if s_["task"]:
                 continue
             t_ = {"id": next_id(d), "priority": 1, "status": READY, "workstream": "technical", "lane": "technical",
                   "source": "followup", "key": "recut-pr:%d" % s_["pr"],
                   "task": "Cut pull request #%d again from main so that its verified work can ship (RE-CUT ON MAIN: "
-                          "python3 ops/loopctl.py unshipped prints the method)" % s_["pr"],
+                          "python3 ops/loopctl.py unshipped prints the method)%s" % (
+                              s_["pr"], "; several are stuck at once: IN A ROW (the method's last part), one branch and "
+                                        "one review pull request for all of them" if many_ else ""),
                   "evidence": "controller/package/out of the cut of %s: %s" % (cut_ or "the last package", s_["why"]),
                   "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of "
                                                      "waiting unmerged; nothing new is researched or written",
@@ -3426,7 +3453,8 @@ def main():
             save(target, d)
         out({"added": added_, "for_pull_requests": [s_["pr"] for s_ in usv_["stuck"] if not s_["task"]],
              "already_had_a_task": [s_["pr"] for s_ in usv_["stuck"] if s_["task"]],
-             "how": "python3 ops/loopctl.py unshipped prints RE-CUT ON MAIN; read ANNEX build and ANNEX review first"})
+             "how": "python3 ops/loopctl.py unshipped prints RE-CUT ON MAIN; read ANNEX build and ANNEX review first"
+                    + ("; %d at once: IN A ROW (its last part)" % len(added_) if len(added_) > 1 else "")})
 
     if cmd == "ledger":
         led_ = ledger_load()
