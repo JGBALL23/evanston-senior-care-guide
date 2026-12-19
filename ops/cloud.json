@@ -24,8 +24,8 @@
   ]
  },
  "metrics": {
-  "last_utc": "2026-12-18T20:31Z",
-  "window_utc": "2026-12-18T08:58Z/2026-12-18T20:31Z",
+  "last_utc": "2026-12-19T04:05Z",
+  "window_utc": "2026-12-18T20:31Z/2026-12-19T04:05Z",
   "note": "incremental since previous window; Netlify totals only (get-topk): referrers (a site's NAME only is kept, never the address of the page), urls_with_query (browser and text/plain), user_agent_categories; no request logs or request detail for visits, no client-address or country list (rule VISITORS' PRIVACY, as revised 16 Dec 2026)",
   "per_tag": {
    "fb-wil-1118": {
@@ -309,8 +309,8 @@
  "site": {
   "fail_count": 0,
   "down_since_utc": null,
-  "last_check_utc": "2026-12-18T20:31Z",
-  "last_check_method": "curl (cse_014eaiSf2zYW9xjs1JHX4XE3): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF 200 (35526 bytes); the home page's CareScout cost-survey PDF answers 404 to a script and 200 to a browser agent (bot gating, not a defect)"
+  "last_check_utc": "2026-12-19T04:05Z",
+  "last_check_method": "curl (cse_014eaiSbpEFvufhcKwEhhn4Z): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF 200 (35526 bytes)"
  },
  "recovery": {
   "last_attempt_utc": "2026-11-18T01:39Z",
@@ -406,6 +406,7 @@
  },
  "demand_candidates": [],
  "log": [
+  "2026-12-19T04:05Z worker monitor (night watch cse_014eaiSbpEFvufhcKwEhhn4Z): site 4/4 200; small evening traffic (google 7, facebook 2 incl. hol-nsh-1218b 1); 0 POST, 0 tour requests; no new org replies since 20:31Z; Search Console read 16 Dec 19:11Z already recorded; #392 merged earlier; #384 dirty (task ACQ-1364 refresh-pr:384), all other open PRs clean",
   "2026-12-18T20:31Z worker monitor: site ok; 10 genuine visitors 02:58-14:4x Chicago (1 email-tag); 0 tour-path steps, 0 tour requests; +1 org reply (42); package #392 with #386-#390 merged 15:17Z and live (5 pages checked 200); #378 and #391 dirty",
   "2026-12-18T08:58Z worker monitor (night watch cse_014eaiSd6jibZmW2yv5qMfni): site 4/4 200; browser totals since 03:42Z small (home 9, ~8 guide pages, google 2); 0 tour requests (no POST to /api/plan-visit; only notification is the 16 Dec marked test); organization messages since last pass all already recorded by hash (org_replies 41); Search Console read 16 Dec 19:11Z already recorded (payload repeats it); PRs: #385 merged earlier, 17 open, mergeable_state dirty on #344, #358, #359, #360, #366, #368, #369, #372, #374, #377, #378, #380, #382, clean on #307, #386-388: for the 14:00Z package cut (OUT or refresh-pr).",
   "2026-12-18T03:42Z worker monitor (night watch cse_014eaiSdnaqE3EZX9wrMJJAp): site 4/4 200; since 20:43Z browser HTML page views about 110 in Netlify totals (home 34, ?tour=form 3, /assisted-living-evanston/ 4, ?ref=em-1129a 3; external referrer google 5), per-tag rows not re-split this pass; 0 tour requests (no POST to /api/plan-visit; the one notification in 3 days is the marked test of 16 Dec, excluded); 1 new organization reply by hash (elder law thread), org_replies 41; Search Console read 16 Dec 19:11Z already recorded; PRs not re-checked (window closing).",
@@ -464,8 +465,7 @@
   "2026-11-22T02:24Z run: site OK; 0 genuine, 0 tour requests; no org replies; no PR merges or deploys; FB scanner/preview traffic only; no new evidence -> no loop task",
   "2026-11-22T03:24Z run: site OK; 0 genuine, 0 tour requests; no org replies; no PR merges or deploys; scanner/preview traffic only (.env probe burst, all 404); no new evidence -> no loop task",
   "2026-11-22T04:24Z run: site OK; 0 genuine, 0 tour requests; no org replies; no PR merges or deploys; bot/preview traffic only; no new evidence -> no loop task",
-  "2026-11-22T05:24Z run: site OK; 0 genuine, 0 tour requests; no org replies; no PR merges or deploys; bot/preview traffic only; no new evidence -> no loop task",
-  "2026-11-22T06:24Z run: 0 tour requests; site OK (deploy 6b0238b3); metrics 05:24Z-06:24Z 0 genuine; no org replies; no PR merges; no new loop task"
+  "2026-11-22T05:24Z run: site OK; 0 genuine, 0 tour requests; no org replies; no PR merges or deploys; bot/preview traffic only; no new evidence -> no loop task"
  ],
  "facebook_interruptions_past": [
   {
@@ -784,7 +784,7 @@
   ],
   "last_utc": "2026-12-18T20:31Z",
   "note": "16 Dec 21:05Z worker: 5 messages from a person since the 09:13Z read (4 organisations; one thread new); counted as 4 replies (township thanks folded into its thread).",
-  "inbox_check_utc": "2026-12-11T12:03Z",
+  "inbox_check_utc": "2026-12-19T04:05Z",
   "inbox_check": "I01-I07 inspection 2026-12-01T16:45Z: all 13 outreach threads sent since 17 Nov read across every tab, spam and trash. Replies 0; bounces 0; spam empty; automatic replies 1 (Northwestern HR Benefits Well-being, 18 Nov, Personal tab, separate thread: answers within 2-3 business days and routes general wellbeing and caregiving questions to its AskHR desk). | 2026-12-03T16:43Z: in:inbox newer_than:3d: 0 tour inquiries; 2 automatic replies, separate threads, not counted as replies: HR Benefits Well-being auto-reply again (3 Dec), and Meals on Wheels Northeastern Illinois out-of-office saying the addressed staff member is no longer with the organization (3 Dec) = that outreach did not reach a reader; a different published address is needed before any follow-up. Hashes in auto_replies. | 2026-12-03T16:56Z F350: 23 sent threads since 17 Nov read by recipient kind: 19 general or role addresses, 3 named-staff addresses (all sent 18-25 Nov from the second identity, already in the ACQ-379 corrected-first-email set, no bounce or auto-reply from them), 1 role address that forwards to a departed staff member (MOW NEI, re-route em-1207m prepared). 2 self-tests to the guide's own address.",
   "auto_replies": [
    {
@@ -1340,7 +1340,7 @@
     "assessment_starts": 0,
     "tour_form_views": 0,
     "tour_requests": 0,
-    "note": "21:42 17 Dec to 02:57 Chicago (night watch cse_014eaiSd6jibZmW2yv5qMfni, Netlify totals, browser class only): home 9 page requests, about 8 guide page requests, external referrer google 2 (others direct/empty; 1 spam referrer, wp scanners excluded); no /t/ tour-path beacon in the top URLs; 0 POST /api/plan-visit; 0 tour requests (the one Tour Inquiry notification in 3 days is the marked test, excluded). Per-tag split not made. | 02:58-14:4x Chicago (cse_014eaiSf2zYW9xjs1JHX4XE3, totals, browser): 11 landed (8 direct, 2 em-1129a = 1 reader, 1 g-slp); 2 viewed-costs, 1 viewed-tour-questions; 0 checklist-click, 0 assessment-started, 0 tour-form views; 0 POST /api/plan-visit; 0 tour requests. Google referred 6 guide-page requests (no beacon on guides; not counted). The 21:42-02:57 night part stays uncounted as visitors."
+    "note": "21:42 17 Dec to 02:57 Chicago (night watch cse_014eaiSd6jibZmW2yv5qMfni, Netlify totals, browser class only): home 9 page requests, about 8 guide page requests, external referrer google 2 (others direct/empty; 1 spam referrer, wp scanners excluded); no /t/ tour-path beacon in the top URLs; 0 POST /api/plan-visit; 0 tour requests (the one Tour Inquiry notification in 3 days is the marked test, excluded). Per-tag split not made. | 02:58-14:4x Chicago (cse_014eaiSf2zYW9xjs1JHX4XE3, totals, browser): 11 landed (8 direct, 2 em-1129a = 1 reader, 1 g-slp); 2 viewed-costs, 1 viewed-tour-questions; 0 checklist-click, 0 assessment-started, 0 tour-form views; 0 POST /api/plan-visit; 0 tour requests. Google referred 6 guide-page requests (no beacon on guides; not counted). The 21:42-02:57 night part stays uncounted as visitors. | 14:31-22:0x Chicago (night watch cse_014eaiSbpEFvufhcKwEhhn4Z, Netlify totals, browser class, text/html): home 12 plain + g-* home refs 9 (g-nhevanston 4, g-aide, g-meds, g-mustprovide, g-comego, g-camera 1 each); about 30 guide page requests; google referrer 7, m.facebook 2; holiday post tag hol-nsh-1218b 1 landing plus 1 untagged fbclid landing on the same holiday guide; em-1207vb 1; 0 POST requests (0 /api/plan-visit); 0 tour requests (Gmail: only the excluded 16 Dec test). Not split into visitors; counts above not added to genuine_visitors (totals only, unverified)."
    }
   ],
   "totals": {

@@ -511,6 +511,25 @@
    "priority": 2,
    "found_utc": "2026-12-18T12:23Z",
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
+  },
+  {
+   "id": "ACQ-1364",
+   "task": "Refresh PR #384 (GitHub mergeable_state dirty, read 19 Dec 04:0xZ after the package #392 merge of 18 Dec 15:17Z): in a clone, check out its branch, git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; a conflict in a source file goes under OUT in the next package with the two changes that collide. #384 stays out of packages until Joseph answers its line in owner_review_needed; this only keeps it mergeable.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "key": "refresh-pr:384",
+   "evidence": "gh api pulls/384 19 Dec 04:0xZ: open, mergeable_state dirty; every other open PR in the lanes reads clean.",
+   "expected_tour_acquisition_value": "Keeps a built page mergeable so Joseph can ship it with one click once he answers.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "PR #384 shows mergeable_state clean after a non-force push with the checks passing, or a source-file conflict is named for the next package",
+   "status": "ready",
+   "not_before_utc": "2026-12-19T12:00Z",
+   "found_utc": "2026-12-19T03:58Z"
   }
  ],
  "completed": [
@@ -36932,12 +36951,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbpEFvufhcKwEhhn4Z",
-   "utc": "2026-12-19T03:56Z",
+   "utc": "2026-12-19T03:58Z",
    "since_utc": "2026-12-19T03:56Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "time_s": {
+    "monitor": 134
+   },
+   "mark_utc": "2026-12-19T03:58:14Z"
   },
   "monitor": {
-   "last_utc": "2026-12-18T20:31Z"
+   "last_utc": "2026-12-19T03:58Z"
   },
   "sessions": [
    {
