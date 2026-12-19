@@ -424,9 +424,10 @@
    "status": "waiting_on_data",
    "priority": 2,
    "found_utc": "2026-12-17T00:57Z",
-   "not_before_utc": "2026-12-19T13:30Z",
+   "not_before_utc": "2026-12-20T13:30Z",
    "note": "17 Dec 2026: topic qualifies, but DEMAND.md ## Open already lists three topics (read on drafts 17 Dec), so no entry is written now; reopens after the daily drafts routine of 18 Dec may have moved one to Done.",
-   "note_1218": "18 Dec 13:17Z: Open is full again (3 of 3) after ACQ-1236's winter topic (b54920f). Recheck after the 19 Dec 12:00Z drafts routine run, outside 10:45-13:15Z."
+   "note_1218": "18 Dec 13:17Z: Open is full again (3 of 3) after ACQ-1236's winter topic (b54920f). Recheck after the 19 Dec 12:00Z drafts routine run, outside 10:45-13:15Z.",
+   "note_1219": "19 Dec 13:0xZ: drafts b54920f, DEMAND.md ## Open still lists three topics (refuses-help 17 Dec, lease 18 Dec, winter 18 Dec); the 19 Dec 12:00Z drafts routine had not committed yet. No room: no entry written. Recheck after the 20 Dec routine run, outside 10:45-13:15Z."
   },
   {
    "id": "ACQ-1324",
@@ -37492,17 +37493,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSacivyS9nmbwNw6PmR",
-   "utc": "2026-12-19T13:01Z",
+   "utc": "2026-12-19T13:03Z",
    "since_utc": "2026-12-19T13:00Z",
    "stock_ready_start": 106,
    "productive_min": 2,
    "time_s": {
-    "planning": 79
+    "planning": 79,
+    "tasks": 135,
+    "lab: nothing found": 4
    },
-   "mark_utc": "2026-12-19T13:01:19Z",
+   "mark_utc": "2026-12-19T13:03:38Z",
    "current": {
-    "what": "plan:search",
-    "since_utc": "2026-12-19T13:01Z"
+    "what": "ACQ-1257",
+    "since_utc": "2026-12-19T13:03Z"
    }
   },
   "monitor": {
@@ -66531,6 +66534,12 @@
       "run": "cse_014eaiSdcwQdfsZtSFAd26tQ",
       "result": "Parked by the retrospective lens, 12 Dec 2026 (23 live, ranked by tour requests to expect). One aging-in-place village (Evanston's south border) as a listing partner: one proposal shipped 7 Dec, nothing at +72 h (no evchicago.org referrer, no ?ref=em-1129a, no reply, no link on /housing, /social-services-support, /resources, read 10 Dec). Even a listing on one village page reaches few families at a decision; the same shape is tested more widely by PJ14 (offices with resource pages) and PJ23 (directories). No further send of this kind.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-19T13:03Z",
+      "run": "cse_014eaiSacivyS9nmbwNw6PmR",
+      "result": "Signal after parking (experiments lens): the monitor rows of 18 Dec and Netlify topk for the 24h to 19 Dec 13:0xZ (browser class, totals only) show ?ref=em-1129a landings again: 2 home landings with an empty referrer (an email link) and about 60 onward requests referred from em-1129a pages (supportive living, levels of care, independent living guides), i.e. one engaged reader 11-12 days after the 7 Dec send. Gmail: the thread still holds only the sent message (no reply). evchicago.org /, /housing, /resources: no link to the guide (curl, 19 Dec). Read: the email was opened and read by someone (recipient or a forward); no listing or reply yet. Kill clock 28 Dec unchanged; at that read count this reader as 1 tagged genuine visitor, not a placement.",
+      "stage": "measure"
      }
     ],
     "lens": "intermediaries",
@@ -67901,10 +67910,10 @@
      "marker": null
     },
     "experiments": {
-     "last_utc": "2026-12-18T15:02Z",
-     "run": "cse_014eaiSdZW3JHJA7JyCMgZd2",
+     "last_utc": "2026-12-19T13:03Z",
+     "run": "cse_014eaiSacivyS9nmbwNw6PmR",
      "project": null,
-     "result": "Experiments lens, 18 Dec 2026 15:3x-16:0xZ (cse_014eaiSdZW3JHJA7JyCMgZd2). Read: ops/experiments.md (all 14 running rows and their read dates), ops/growth.json (shipped follow-ups by class and date; ready items for 18, 21, 22 Dec), ops/state.json actions (replies from a person by tag; the kind line of each follow-up), planner/projects PJ12, PJ15, PJ23; python3 ops/loopctl.py research experiments. Rows due: X01 (read 18 Dec) and X11 (weekly from 18 Dec). X11 was read today 13:17Z by PJ23's step (2-1-1 record unchanged, AgeOptions follow-up unanswered): not repeated. X02, X10, X12 read on 22-24…",
+     "result": "Lens experiments, 19 Dec 2026 13:0xZ. Read ops/experiments.md (12 running): no read date falls on 19 Dec (X12 22 Dec, X10 24 Dec, X08/PJ07 28 Dec, X03 31 Dec, X06 4 Jan). X11 (directories) weekly read from 18 Dec: Netlify observability keeps 24 h on this plan; top-40 browser referrers for 18 Dec 13:0xZ to 19 Dec 13:0xZ hold no 211metrochicago, AgeOptions or findhelp referrer; cloud.json per_tag ls-1205a still 1 genuine visitor; owner's rescore stays at 30 days live (10 Jan). New movement found: ?ref=em-1129a (X08/PJ07, parked 12 Dec) carried one engaged reader on 18-19 Dec (2 home landings wi…",
      "marker": null
     },
     "local-seo": {
@@ -67958,6 +67967,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-19T13:03Z",
+     "run": "cse_014eaiSacivyS9nmbwNw6PmR",
+     "lens": "experiments",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens experiments, 19 Dec 2026 13:0xZ. Read ops/experiments.md (12 running): no read date falls on 19 Dec (X12 22 Dec, X10 24 Dec, X08/PJ07 28 Dec, X03 31 Dec, X06 4 Jan). X11 (directories) weekly read from 18 Dec: Netlify observability keeps 24 h on this plan; top-40 browser referrers for 18 Dec 13:0xZ to 19 Dec 13:0xZ hold no 211metrochicago, AgeOptions or findhelp referrer; cloud.json per_tag ls-1205a still 1 genuine visitor; owner's rescore stays at 30 days live (10 Jan). New movement found: ?ref=em-1129a (X08/PJ07, parked 12 Dec) carried one engaged reader on 18-19 Dec (2 home landings with empty referrer, about 60 onward requests across supportive living, levels of care and independent living guides); Gmail thread with evchicago.org holds only the 7 Dec send; evchicago.org /, /housing, /resources carry no link (curl 19 Dec). Recorded in PJ07's log; no new version built: one reader without reply or listing does not justify another send of a form the retrospective parked, and the kill clock (28 Dec) reads it. Considered and not taken: the three open DEMAND topics (belong to the 6 AM routine; refuses-help overlaps illinois-parent-refuses-to-move-guardianship's self-neglect section and its how-to part has no allowed-host source; lease and winter need statute or city hosts not allowed on drafts), stock (every class used up), distribution/search planning (no evidence newer than the 01:27Z passes)."
+    },
     {
      "utc": "2026-12-19T02:58Z",
      "run": "cse_014eaiSchD78Jp6QHFxUrBP3",
@@ -68697,20 +68718,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens local-seo, 14 Dec 2026, beyond cadence (lens evidence unchanged): built the next step of the live strategy PJ30 instead of re-reading Search Console. Found that 15 Dec's planned pages 4 and 5 (and 7) would break the 28-day rule on titles (changed 5 Dec and 26 Nov per main's git history); re-planned 15 Dec to page 6 alone with a ready spec from today's results pages for three move-out queries (official texts and legal-aid pages lead; our site absent; no title gives the answer). File: ops/research/pj30-pages-4-7-readiness-2026-12-14.md. Today's live-page allowance was already used (#312, #314, #315), so no PR tonight."
-    },
-    {
-     "utc": "2026-12-14T20:38Z",
-     "run": "cse_014eaiSamfw2JTZ9JR7KKiZz",
-     "lens": "conversion",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ15",
-      "packet:ops/proposals/holiday-followups-2026-12-14.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "14 Dec 2026: the one holiday follow-up widened to the first emails of 11 to 14 Dec. Script over ops/state.json actions found 48 organisations with one email, no reply, decline or bounce and no follow-up queued; 16 in idea 16's classes kept (senior centres and a senior-centre foundation, two libraries, three townships, a village's social services, caregiver and care-partner groups, a resource list, a neighbourhood association, a civic club's dementia salon), 32 left out (agencies that sell care, funeral homes, movers, elected and ward offices, closed congregation class). Gmail: no message from any of the 16 domains; own pages re-read with curl today. Texts written one by one, disclosure_check 16 PASS, similarity_guard 0 held of 1830 pairs with the 45 earlier follow-ups. Dated Mon 21 Dec 14:30Z, not after 23 Dec, in ops/growth.json and ops/operator/NEXT.md. PJ15 now carries 61 in-thread follow-ups to the holiday-visit page. Read hol-fu- tagged visitors and replies with PJ15 on 5 Jan 2027."
     }
    ],
    "lenses": [
@@ -68861,9 +68868,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 6,
+    "empty_streak": 7,
     "empty_minutes": 3,
-    "last_utc": "2026-12-19T02:58Z",
+    "last_utc": "2026-12-19T13:03Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
