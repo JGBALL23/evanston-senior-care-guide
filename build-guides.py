@@ -580,7 +580,7 @@ SRC = {
     # Read 16 Dec 2026 (ESCG worker ACQ-1151): "Effective January 1, 2027, the
     # resource standards for single and married QMBs, SLMBs, and QIs will be,
     # respectively, $10,320 and $15,470."
-    "cms_cib_20261124": ('CMS Informational Bulletin, 24 November 2026 — 2027 Medicare Savings Program resource standards',
+    "cms_cib_20261124": ('CMS Informational Bulletin, 24 November 2026 — 2027 SSI, Spousal Impoverishment, and Medicare Savings Program Resource Standards (PDF)',
                          'https://www.medicaid.gov/federal-policy-guidance/downloads/cib11242026.pdf'),
     "mmsp": ('Medicare.gov — Medicare Savings Programs',
              'https://www.medicare.gov/medicare-savings-programs'),
@@ -25415,6 +25415,136 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "new-year-changes-older-parents-illinois",
+        "reviewed": "2026-12-19",
+        "bridge": ("A list of new figures tells you what changes on 1 January; it "
+                   "does not tell you which kind of care your parent needs now."),
+        "title": "What Changes on 1 January 2027 for Older Parents in Illinois",
+        "h1": ("What changes on 1 January 2027 for a family caring for an older "
+               "parent in Illinois?"),
+        "desc": ("Medicare's 2027 premium and deductibles, Illinois Medicaid's "
+                 "new figures and shorter retroactive coverage, and two Supportive "
+                 "Living and assisted living rules."),
+        "intent": "what changes january 2027 medicare medicaid illinois seniors",
+        "answer": ("<strong>Ten changes, each read on 19 December 2026 from the "
+                   "agency that sets it.</strong> Under Original Medicare, the "
+                   "standard Part B premium rises from $202.90 to $209.40 a month "
+                   "and the Part B deductible from $283 to $292; the Part A hospital "
+                   "deductible rises from $1,736 to $1,776, and skilled nursing "
+                   "coinsurance for days 21 to 100 from $217 to $222 a day. In "
+                   "Illinois Medicaid, retroactive coverage drops from three months "
+                   "to two, and the allowances for a spouse who stays at home rise. "
+                   "Supportive Living room and board rises, its dementia care units "
+                   "may open to people aged 44 to 64 if the federal government "
+                   "approves, and assisted living establishments may refer residents "
+                   "only to licensed home services providers they have no contract "
+                   "with. Each change is below, with the guide that explains it."),
+        "sources": srcs("mcosts", "msnf", "extra_help", "cms_cib_20261124",
+                        "hfs_fed_changes_retro", "hfs_spousal2027",
+                        "idoa_medicaid_limits_2026", "hfs_rb_2027",
+                        "hfs_notice_slp_dcu_u65", "pa_104_0666"),
+        "body": [
+            ("Medicare", [
+                "<p>These are Original Medicare&rsquo;s amounts as Medicare.gov "
+                "gives them. A Medicare Advantage Plan sets its own costs, so a "
+                "parent in one should check the plan&rsquo;s 2027 documents.</p>",
+                "<ul>"
+                "<li><strong>Part B premium:</strong> Medicare.gov gives "
+                "&ldquo;$202.90 each month ($209.40 in 2027) (or higher depending "
+                "on your income)&rdquo;.</li>"
+                "<li><strong>Part B deductible:</strong> $283 in 2026, $292 in "
+                "2027, before Original Medicare starts to pay.</li>"
+                "<li><strong>Part A hospital deductible:</strong> $1,736 for each "
+                "benefit period in 2026, $1,776 in 2027.</li>"
+                "<li><strong>Skilled nursing facility, days 21 to 100:</strong> "
+                "Medicare.gov&rsquo;s skilled nursing page says &ldquo;You pay $217 "
+                "each day ($222 in 2027).&rdquo; Days 1 to 20 stay at $0 a day "
+                "after the Part A deductible, which is not charged again if it was "
+                "already paid for a hospital stay in the same benefit period.</li>"
+                "<li><strong>Extra Help with drug costs:</strong> for 2027, "
+                "Medicare.gov lists a $0 plan premium and a $0 plan deductible, "
+                "and, at a plan&rsquo;s participating pharmacies, up to $5.80 for "
+                "each generic drug and up to $14.40 for each brand-name drug.</li>"
+                "<li><strong>Medicare Savings Programs:</strong> a CMS bulletin of "
+                "24 November 2026 says: &ldquo;Effective January 1, 2027, the "
+                "resource standards for single and married QMBs, SLMBs, and QIs "
+                "will be, respectively, $10,320 and $15,470.&rdquo; Illinois sets "
+                "its own income limits and asset rules for these programs; the "
+                '<a href="/guides/illinois-medicare-savings-program/">Medicare '
+                "Savings Program guide</a> gives them.</li>"
+                "</ul>",
+                "<p>What Medicare covers in each setting is in "
+                '<a href="/guides/does-medicare-pay-for-senior-care/">does Medicare '
+                "pay for senior care?</a></p>",
+            ]),
+            ("Illinois Medicaid", [
+                "<ul>"
+                "<li><strong>Retroactive coverage:</strong> HFS says: "
+                "&ldquo;Effective January 1, 2027, retroactive coverage will be "
+                "decreased from 3 months to 2 months for all Illinois Medicaid "
+                "customers.&rdquo; For a parent who has already had care they "
+                "cannot pay for, the month of application matters more from "
+                "January.</li>"
+                "<li><strong>A spouse who stays at home:</strong> HFS&rsquo;s notice "
+                "of 7 December 2026 says: &ldquo;The CSRA standard will change from "
+                "$143,172.00 to $152,016.00.&rdquo; and &ldquo;The CSMNA standard "
+                "will change from $4,066.50 to $4,218.00&rdquo;. These are maximums: "
+                "the notice says the amount actually allowed is found by deducting "
+                "the community spouse&rsquo;s own nonexempt resources, or gross "
+                "income, from the standard.</li>"
+                "<li><strong>The home equity limit:</strong> the CMS bulletin of 24 "
+                "November 2026 lists the 2027 federal home equity limits as a "
+                "minimum of $780,000 and a maximum of $1,172,000. On 19 December "
+                "2026 the Illinois Department on Aging&rsquo;s standards sheet "
+                "still showed its 2026 figure, a Home Equity Limit of $752,000, "
+                "so ask the caseworker which figure applies to an application in "
+                "2027.</li>"
+                "</ul>",
+                "<p>How these rules work together is in "
+                '<a href="/guides/illinois-medicaid-long-term-care/">Illinois '
+                "Medicaid for long-term care</a>.</p>",
+            ]),
+            ("Supportive Living and assisted living", [
+                "<ul>"
+                "<li><strong>Supportive Living room and board:</strong> HFS&rsquo;s "
+                "notice of 7 December 2026 says the amount for a single occupancy "
+                "apartment &ldquo;will increase from $874.00 per resident per month "
+                "to $909.00 per resident per month&rdquo;, and for a double "
+                "occupancy apartment from $625.50 to $652.00 per resident per "
+                "month.</li>"
+                "<li><strong>Dementia care units for younger people:</strong> an "
+                "HFS notice of 14 December 2026 says that from January 1, 2027, "
+                "&ldquo;pending approval from The Centers for Medicare &amp; "
+                "Medicaid Services (CMS)&rdquo;, Supportive Living dementia care "
+                "units may accept people aged 44 through 64 with an early-onset "
+                "dementia diagnosis. The "
+                '<a href="/guides/illinois-supportive-living-program/">Supportive '
+                "Living guide</a> covers the other eligibility rules.</li>"
+                "<li><strong>Referrals to home care agencies:</strong> Public Act "
+                "104-0666, which takes effect on January 1, 2027, says: &ldquo;An "
+                "establishment shall only make referrals to its residents for home "
+                "services providers that are licensed under the Home Health, Home "
+                "Services, and Home Nursing Agency Licensing Act.&rdquo; It defines "
+                "a referral as directing a resident to a provider the establishment "
+                "has no contract with. What this means when a parent in assisted "
+                "living needs an aide is in "
+                '<a href="/guides/private-caregiver-in-assisted-living-illinois/">hiring '
+                "a private caregiver in assisted living</a>.</li>"
+                "</ul>",
+            ]),
+            ("What this page does not cover", [
+                "<p>This page lists changes read from official sources on 19 "
+                "December 2026. Agencies can publish more before or after 1 "
+                "January, and a Medicare Advantage or Part D plan&rsquo;s own 2027 "
+                "costs are in that plan&rsquo;s documents, not here. If you are "
+                "still working out which kind of care your parent needs, the free "
+                "<a href=\"/\">six-question assessment</a> on this site asks for "
+                "no name, no email and no phone number, and your answers never "
+                "leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -25851,8 +25981,10 @@ RELATED = {
         "illinois-money-management-program",
         "illinois-hire-family-member-caregiver",
         "adult-day-care-medicare-illinois-va"],
+    # 19 Dec 2026 (ESCG worker ACQ-1402): the 1 January 2027 changes page
+    # replaces illinois-medicaid-estate-recovery here (it keeps 3 inbound).
     "illinois-medicaid-long-term-care": [
-        "illinois-medicaid-estate-recovery",
+        "new-year-changes-older-parents-illinois",
         "illinois-medicaid-redetermination-renewal",
         "illinois-medicaid-pending-nursing-home"],
     # 13 Dec 2026 (ESCG worker ACQ-939): the LGBTQ parent guide replaces
@@ -25931,8 +26063,10 @@ RELATED = {
         "senior-living-no-family-nearby-illinois",
         "illinois-power-of-attorney-for-property",
         "illinois-nursing-home-responsible-party"],
+    # 19 Dec 2026 (ESCG worker ACQ-1402): the 1 January 2027 changes page
+    # replaces illinois-senior-health-insurance-program here (it keeps 4 inbound).
     "illinois-medicare-savings-program": [
-        "illinois-senior-health-insurance-program",
+        "new-year-changes-older-parents-illinois",
         "illinois-fide-snp-explained",
         "medicare-extra-help-prescription-drug-costs"],
     "illinois-pace-program": [
@@ -26496,6 +26630,10 @@ RELATED = {
         "illinois-elder-abuse-reporting",
         "illinois-parent-refuses-to-move-guardianship",
         "parent-belongings-moving-assisted-living-evanston"],
+    "new-year-changes-older-parents-illinois": [
+        "illinois-medicaid-long-term-care",
+        "does-medicare-pay-for-senior-care",
+        "illinois-supportive-living-program"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -27561,6 +27699,11 @@ CARDS = {
         "A local hoarding task force to call, when Adult Protective "
         "Services treats hoarding as self-neglect, and why a forced "
         "clean-out tends to backfire."),
+    "new-year-changes-older-parents-illinois": (
+        "Getting oriented",
+        "What changes for older parents on 1 January 2027",
+        "Medicare's 2027 amounts, Illinois Medicaid's new figures and "
+        "retroactive coverage, Supportive Living and a referral rule."),
 }
 
 
