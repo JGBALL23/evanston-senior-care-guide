@@ -136,3 +136,59 @@
     } catch (err) { /* a broken href must never break the click */ }
   }, true);
 })();
+
+/* Optional email question. Keep all composition in the visitor's mail app.
+   Do not include the URL, assessment answers or any tracking parameters. */
+(function () {
+  "use strict";
+  var nav = document.querySelector("nav.nav");
+  if (!nav || document.getElementById("guide-question")) return;
+  var address = "evanstonseniorcareguide@gmail.com";
+  var box = document.createElement("details");
+  box.id = "guide-question";
+  box.innerHTML = [
+    '<summary>Ask a question <span aria-hidden="true">+</span></summary>',
+    '<div class="ask-panel">',
+    '<p><strong>What would you like to know?</strong><br>Ask about costs, comparing communities or where to start. No tour required.</p>',
+    '<p>Your email goes to Joseph at Evanston Senior Care Guide. He replies by email. Please leave out names of people receiving care, medical details and documents. For general questions only, never emergencies.</p>',
+    '<a class="ask-compose">Open email app &#8599;</a>',
+    '<p>Prefer webmail? Email <span class="ask-address"></span></p>',
+    '</div>'
+  ].join("");
+  box.querySelector(".ask-address").textContent = address;
+  box.querySelector("a").href = "mailto:" + address + "?subject=" +
+    encodeURIComponent("ESCG question");
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    var copy = document.createElement("button");
+    copy.type = "button";
+    copy.textContent = "Copy email address";
+    var status = document.createElement("span");
+    status.setAttribute("role", "status");
+    copy.addEventListener("click", function () {
+      navigator.clipboard.writeText(address).then(function () {
+        status.textContent = " Address copied.";
+      }, function () {
+        status.textContent = " Select the address above to copy it.";
+      });
+    });
+    box.lastElementChild.append(copy, status);
+  }
+  var sheet = document.createElement("style");
+  sheet.textContent = [
+    "#guide-question{background:var(--paper-warm,#f5f0e8);color:#16242a;text-align:center;font-size:1rem;line-height:1.5;border-bottom:1px solid #e6e0d5}",
+    "#guide-question summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:.7em;min-height:46px;font-weight:650;color:#783823;padding:0 1em}",
+    "#guide-question summary::-webkit-details-marker{display:none}",
+    "#guide-question summary span{font-size:1.3em}",
+    "#guide-question[open] summary span{transform:rotate(45deg)}",
+    "#guide-question :focus-visible{outline:3px solid #16574f;outline-offset:-3px}",
+    "#guide-question .ask-panel{max-width:36rem;margin:auto;text-align:left;padding:.5rem 1rem 1.25rem;overflow-wrap:anywhere}",
+    "#guide-question p{margin:0 0 .9rem}",
+    "#guide-question .ask-address{user-select:all}",
+    "#guide-question .ask-compose{display:inline-block;padding:.75rem 1rem;background:#16242a;color:white;border-radius:.55rem;margin-bottom:1rem;text-decoration:underline}",
+    "#guide-question .ask-compose:focus-visible{outline-color:white}",
+    "#guide-question button{font:inherit;min-height:44px;cursor:pointer;border:1px solid currentColor;color:#783823;background:white;border-radius:.55rem;padding:.4rem .8rem}",
+    "@media print{#guide-question{display:none}}"
+  ].join("\n");
+  document.head.appendChild(sheet);
+  nav.insertAdjacentElement("afterend", box);
+})();
