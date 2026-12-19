@@ -25130,7 +25130,7 @@ GUIDES = [
                 "Public Health&rsquo;s complaint form lists &ldquo;nursing homes, "
                 "skilled nursing homes, licensed facilities for individuals with "
                 "intellectual disability, and assisted living facilities&rdquo; "
-                "among the places its Central Complaint Registry covers, and the "
+                "among the places complaints on that form may concern, and the "
                 "Department&rsquo;s complaint form gives that registry&rsquo;s "
                 "hotline, 800-252-4343, as &ldquo;Available 24 hours a day - 7 days "
                 "per week&rdquo; and says: &ldquo;If a resident&rsquo;s immediate "
