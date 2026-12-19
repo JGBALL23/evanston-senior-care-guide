@@ -583,19 +583,34 @@
    "found_utc": "2026-12-19T18:32Z"
   },
   {
-   "id": "ACQ-1406",
+   "id": "ACQ-1407",
    "task": "Verify the corrections to selling-parents-house-illinois-medicaid",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:selling-parents-house-illinois-medicaid:4cbad02",
+   "key": "verify-live:selling-parents-house-illinois-medicaid:34a2f47",
    "priority": 1,
-   "evidence": "commit 4cbad02 on claude/home-equity-2027-20261219 (ACQ-1402)",
+   "evidence": "commit 34a2f47 on claude/home-equity-2027-20261219",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-19T18:58Z"
+   "found_utc": "2026-12-19T19:02Z"
+  },
+  {
+   "id": "ACQ-1408",
+   "task": "Review new-year-changes-older-parents-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:new-year-changes-older-parents-illinois",
+   "priority": 1,
+   "evidence": "build commit 03db549 on claude/january-2027-changes-20261219 (ACQ-1402)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/new-year-changes-older-parents-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-19T19:02Z"
   }
  ],
  "completed": [
@@ -36877,6 +36892,27 @@
    "lesson": "The local search gap is mostly one owner decision, not missing work.",
    "done_utc": "2026-12-19T18:59Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1406",
+   "task": "Verify the corrections to selling-parents-house-illinois-medicaid",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:selling-parents-house-illinois-medicaid:4cbad02",
+   "priority": 1,
+   "evidence": "commit 4cbad02 on claude/home-equity-2027-20261219 (ACQ-1402)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-19T18:58Z",
+   "result": "Independent reader checked 4cbad02: paragraph, figures ($780,000 / $1,172,000), quotation and footnote hold with the same scope; reopened over the source label only (named the MSP part of the bulletin). Relabelled in 34a2f47; its check is a new task.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/selling-parents-house-illinois-medicaid.md"
+   },
+   "done_utc": "2026-12-19T19:02Z"
   }
  ],
  "blocked": [],
@@ -36887,7 +36923,7 @@
   "picked": "none",
   "why": "Worked: planned distribution and partnerships (+0, no new evidence), lab look on objectives (no new project), ledger MODEL updated; stopped: no-worthwhile-work; resume: next Search Console read or 24 Dec reads"
  },
- "last_verified_action": "ACQ-1403 done 2026-12-19T18:59Z: ops/research/decision-search-map.md: all 24 local queries of the 19 Dec Search Console read (302 impressions, 0 clicks, all Evanston) placed by care type with …",
+ "last_verified_action": "ACQ-1406 done 2026-12-19T19:02Z: Independent reader checked 4cbad02: paragraph, figures ($780,000 / $1,172,000), quotation and footnote hold with the same scope; reopened over the source label…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -37946,18 +37982,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSePdF7ueLrr3eM1J2G",
-   "utc": "2026-12-19T18:59Z",
+   "utc": "2026-12-19T19:03Z",
    "since_utc": "2026-12-19T18:41Z",
    "stock_ready_start": 106,
    "time_s": {
-    "tasks": 1121
+    "tasks": 1296,
+    "planning": 52
    },
-   "mark_utc": "2026-12-19T18:59:41Z",
+   "mark_utc": "2026-12-19T19:03:28Z",
    "deliverables": [
     "review_packet:ops/reviews/senior-living-adviser-who-pays-illinois.md",
     "verification:ops/reviews/senior-living-adviser-who-pays-illinois.md",
     "guide:PR #429",
-    "research_report:ops/research/decision-search-map.md"
+    "research_report:ops/research/decision-search-map.md",
+    "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md"
    ],
    "productive_min": 3
   },
@@ -48082,9 +48120,9 @@
     "evidence": "The operator's Search Console record in state.json and scoreboard.search_console.",
     "output": "Demand topics for queries with no page; a title or description fix task for a low click-through page (search lane capacity permitting). No new read is a one-line result.",
     "why": "Real queries are the strongest demand evidence the site can get.",
-    "last_checked_utc": "2026-12-18T18:55Z",
-    "next_check_utc": "2026-12-19T18:55Z",
-    "last_result": "18 Dec 18:5xZ: the session's launch payload carries Make's Search Console read of 16 Dec 19:11Z (period 16 Nov-13 Dec), the same read already in scoreboard.search_console and used on 16 and 17 Dec; no newer read. No new read: nothing to add.",
+    "last_checked_utc": "2026-12-19T19:03Z",
+    "next_check_utc": "2026-12-20T19:03Z",
+    "last_result": "19 Dec read (supervising session, gsc-2026-12-19-chrome.md, 20 Nov-17 Dec) is newer than the 16 Dec read. Local queries: all 24 placed on ops/research/decision-search-map.md (ACQ-1403); 141 of 302 local impressions wait on owner line D. Adviser query answered by PR #429. Low click-through near page…",
     "last_added": 0
    },
    {
@@ -48195,6 +48233,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-19T19:03Z search-console +0: 19 Dec read (supervising session, gsc-2026-12-19-chrome.md, 20 Nov-17 Dec) is newer than the 16 Dec read. Local queries: all 24 placed on ops/research/decision…",
    "2026-12-19T14:57Z demand-questions +0: 19 Dec 15:0xZ: drafts DEMAND.md ## Open still holds the same 3 topics (help-refusal, Evanston lease before a move, staying home alone in winter) = the lane's t…",
    "2026-12-19T14:34Z live-accuracy +0: 19 Dec 14:5xZ: quotecheck --all on main 25d2e8b (build reproduces main byte for byte): 121 guides, all quotations FOUND except 7 guides. None is a source chang…",
    "2026-12-19T14:33Z asset-gaps +0: 19 Dec 14:3xZ: Search Console read unchanged (16 Dec, to 13 Dec; also in this session's launch payload). Re-checked the payload's query clusters with 8+ impres…",
@@ -48253,8 +48292,7 @@
    "2026-12-15T15:18Z demand-questions +0: 15 Dec 15:20Z: no public-question or Search Console evidence newer than the 14 Dec autocomplete read whose candidates were already gated; DEMAND.md Open unchan…",
    "2026-12-15T15:18Z asset-gaps +0: 15 Dec 15:20Z: no evidence newer than the 01:35Z pass of this angle and the build plan (same Search Console read of 9 Dec, no new DEMAND evidence, no new chann…",
    "2026-12-15T15:15Z search-console +0: 15 Dec: no Search Console read newer than Make's read of 9 Dec 19:41Z (period 9 Nov-6 Dec) already used on 13 Dec; state.json search_console last checked 18 No…",
-   "2026-12-15T14:55Z publish-ready +0: 15 Dec: younger-onset-dementia-care-illinois qualified (publish-ready after corrections, Corrections verified); no open batch (#90 superseded). Ported as publi…",
-   "2026-12-15T14:55Z draft-review +0: 15 Dec: one page on drafts is not on main (younger-onset-dementia-care-illinois) and it has a packet with counts line and Corrections verified; nothing to revi…"
+   "2026-12-15T14:55Z publish-ready +0: 15 Dec: younger-onset-dementia-care-illinois qualified (publish-ready after corrections, Corrections verified); no open batch (#90 superseded). Ported as publi…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
