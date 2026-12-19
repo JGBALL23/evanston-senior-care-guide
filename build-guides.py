@@ -629,6 +629,12 @@ SRC = {
                                 'https://ilaging.illinois.gov/benefitsaccess/eligibility-20and-20frequently-asked-questions.html'),
     "idoa_benefit_access_ridefree": ('Illinois Department on Aging — Benefit Access, Ride Free Transit Benefit',
                                      'https://ilaging.illinois.gov/benefitsaccess/ride-free-transit-benefit.html'),
+    # 625 ILCS 5/3-806.3 read 18 Dec 2026 from ILGA's file repository (ftp.ilga.gov, synchronized
+    # nightly); its source line ends with P.A. 102-807, eff. 1-1-23, and no later act.
+    "ilcs_plate_fee_seniors": ('Illinois Vehicle Code, 625 ILCS 5/3-806.3 \u2014 Senior citizens (reduced registration fee)',
+                               'https://www.ilga.gov/Documents/legislation/ilcs/documents/062500050K3-806.3.htm'),
+    "idoa_plate_fee_2022": ('Illinois Department on Aging \u2014 press release, 28 December 2022: License Plate Fees for Low-Income Older Drivers, Persons With Disabilities to Drop in 2023',
+                            'https://ilaging.illinois.gov/press-release.25844.html'),
     "mdme_canes": ('Medicare.gov — Canes',
                   'https://www.medicare.gov/coverage/canes'),
     "mdme_commodes": ('Medicare.gov — Commode chairs',
@@ -6966,6 +6972,10 @@ GUIDES = [
         # Joined the library on this date; re-read in full on the review date above
         # (accuracy audit, 25 Nov 2026). Keeps the library-level dates where they were.
         "listed": "2026-11-17",
+        # 2026-12-18 (ACQ-1309): the plate fee figures ($10, $24) were read on
+        # 18 December 2026, after the review date.
+        "figures_except": ("the license plate fee figures ($10 and $24), read on "
+                           "18 December 2026"),
         "title": "Illinois Benefit Access Program: License Plate Discount, Free Rides",
         "h1": "Illinois Benefit Access Program: free transit and a cheaper license plate",
         "desc": ("Illinois Benefit Access: a license plate sticker discount and free "
@@ -6991,7 +7001,8 @@ GUIDES = [
                    "Department&rsquo;s Benefit Access page</a>, and "
                    "eligibility can take up to eight weeks to determine."),
         "sources": srcs("idoa_benefit_access", "idoa_benefit_access_faq",
-                        "idoa_benefit_access_ridefree", "evanston_senior_social_services"),
+                        "idoa_benefit_access_ridefree", "evanston_senior_social_services",
+                        "ilcs_plate_fee_seniors", "idoa_plate_fee_2022"),
         "body": [
             ("What the program actually gives you", [
                 "<p>The Illinois Department on Aging describes Benefit "
@@ -7005,6 +7016,22 @@ GUIDES = [
                 "<p>The Department&rsquo;s pages describe no separate cash payment or rebate &mdash; the benefit is the "
                 "transit ride and the plate discount themselves, not a "
                 "check.</p>",
+                "<p><strong>What the plate discount is worth.</strong> Illinois law sets the "
+                "registration fee at <strong>$10</strong>, &ldquo;instead of the fee otherwise "
+                "provided&rdquo;, for a vehicle owner approved for benefits under the Senior "
+                "Citizens and Persons with Disabilities Property Tax Relief Act, or that "
+                "person&rsquo;s spouse, on passenger cars with standard plates, on motor "
+                "vehicles and recreational vehicles registered at 8,000 pounds or less, and "
+                "on any special plate the owner is otherwise eligible for (625 ILCS "
+                "5/3-806.3). The Department&rsquo;s release of 28 December 2022 "
+                "ties that fee to this program: drivers who qualify for Benefit Access "
+                "&ldquo;will pay only $10 for their license plate stickers,&rdquo; &ldquo;a "
+                "decrease from $24&rdquo; at the time, from January 1, 2023. The same section "
+                "of the law allows only one reduced fee in any 12-month period on one "
+                "person&rsquo;s eligibility, whether the car is theirs or their spouse&rsquo;s, "
+                "and the extra fee for vanity, personalized or special plates is not "
+                "reduced. A widow or widower of an approved person also gets the $10 fee "
+                "for the registration year in which that person was eligible.</p>",
             ]),
             ("Who qualifies", [
                 "<p>Age or disability: the Department&rsquo;s main Benefit "
@@ -7091,11 +7118,10 @@ GUIDES = [
                 "call.&rdquo;</p>",
             ]),
             ("What this guide did not find", [
-                "<p>None of the three Department pages this guide read "
-                "states a specific dollar value for the license plate "
-                "discount itself &mdash; that fee is set by the Secretary of "
-                "State, not the Department on Aging, and this guide will "
-                "not borrow a figure from a page it did not read. The pages "
+                "<p>None of the three Department program pages this guide read "
+                "states the license plate fee; the $10 figure above comes from "
+                "the statute itself and the Department&rsquo;s own 2022 release. "
+                "The program pages "
                 "also do not describe how the Ride Free transit benefit "
                 "interacts with any separate paratransit program a county "
                 "or transit district might run; the only instruction given "
@@ -27747,10 +27773,11 @@ SOURCING_BODY = [
         "Affairs, the Internal Revenue Service for federal tax rules, the "
         "U.S. Department of Housing and Urban Development and the Consumer "
         "Financial Protection Bureau for federal housing-loan rules, the "
-        "Illinois statutes, the City of Evanston, the Village of Skokie, the Village of "
-        "Morton Grove, Niles Township and the Housing Authority of "
-        "Cook County, North Shore Senior Center for its own programs and "
-        "contacts, the Village of Winnetka for its own services, plus the CareScout Cost of Care Survey for typical "
+        "Illinois statutes, the City of Evanston, the Village of Skokie, "
+        "the Village of Morton Grove, Niles Township and the Housing "
+        "Authority of Cook County, North Shore Senior Center for its own "
+        "programs and contacts, the Village of Winnetka for its own "
+        "services, plus the CareScout Cost of Care Survey for typical "
         "prices. A check in the site&rsquo;s build refuses any other website "
         "in a guide&rsquo;s list of sources, with two exceptions.</p>",
         "<p>The first, and only in the cost guide: a community&rsquo;s own "
