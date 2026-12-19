@@ -25106,7 +25106,13 @@ GUIDES = [
                 'Hotline&rdquo;: <a href="tel:+18668001409">1-866-800-1409</a>. '
                 "On the same page it says APS covers &ldquo;adults age 60 or older, "
                 "and adults age 18-59 with disabilities living in the "
-                "community&rdquo;. The City of Chicago&rsquo;s own page points "
+                "community&rdquo;. For a parent living in the community, the "
+                "Department&rsquo;s Senior HelpLine page adds, under Report Abuse: "
+                "&ldquo;For more information, you may also call your local Adult "
+                "Protective Services Provider Agency using our map tool.&rdquo; "
+                "That tool is the Department&rsquo;s "
+                '<a href="https://webapps.illinois.gov/AGE/ProviderProfileSearch">Find '
+                "a Provider</a> search. The City of Chicago&rsquo;s own page points "
                 "Chicago families to the same statewide hotline. For a parent "
                 "who lives in a nursing facility, the Department&rsquo;s Report "
                 "Abuse page says to call the Illinois Department of Public "
@@ -25120,9 +25126,7 @@ GUIDES = [
                 '<a href="tel:+18445288444">1-844-528-8444</a>. '
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
-                "report. The Department&rsquo;s Report Abuse page adds: &ldquo;For "
-                "more information, you may also call your local Adult Protective "
-                "Services Provider Agency using our map tool.&rdquo;</p>",
+                "report.</p>",
                 "<p><strong>A parent in a care facility in Chicago.</strong> The "
                 "Department on Aging&rsquo;s list of regional Long-Term Care "
                 "Ombudsman programs gives the Chicago Department of Family &amp; "
