@@ -115,6 +115,12 @@ const PRIMARY_HOSTS = [
   // for its own services (the Fire Department's medication drop-box and sharps
   // service). Named under 'Tests changed' in its review pull request.
   "villageofwinnetka.org", // Village of Winnetka, its own services
+  // oig.hhs.gov added 2026-12-19 by the ESCG worker (ACQ-1400) under the
+  // owner's source rule of 15 Dec 2026: the HHS Office of Inspector General's
+  // own advisory opinion, cited for what it says about the arrangement it
+  // reviewed. A federal government host, the same class as cms.gov. Named
+  // under 'Tests changed' in its review pull request.
+  "oig.hhs.gov",          // HHS OIG advisory opinions, their own text only
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
@@ -2308,6 +2314,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "hud.gov": "U.S. Department of Housing and Urban Development",
     "nssc.org": "North Shore Senior Center",
     "villageofwinnetka.org": "Village of Winnetka",
+    "oig.hhs.gov": "HHS Office of Inspector General",
   };
   const unnamed = PRIMARY_HOSTS.filter((d) => !NAMED[d] || mt.indexOf(NAMED[d]) === -1);
   check("methodology page names every kind of source the gate lets through", unnamed.length === 0, unnamed.join(" "));
