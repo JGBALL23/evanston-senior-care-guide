@@ -577,19 +577,19 @@
    "found_utc": "2026-12-19T23:24Z"
   },
   {
-   "id": "ACQ-1431",
+   "id": "ACQ-1432",
    "task": "Verify the corrections to assisted-living-evanston",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
-   "key": "verify:assisted-living-evanston:895da9d",
+   "key": "verify:assisted-living-evanston:b6976aa",
    "priority": 1,
-   "evidence": "PR #432 commit 895da9d",
+   "evidence": "PR #432 commit b6976aa",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-19T23:29Z"
+   "found_utc": "2026-12-19T23:31Z"
   }
  ],
  "completed": [
@@ -37477,6 +37477,27 @@
     "ref": "ops/reviews/assisted-living-evanston.md"
    },
    "done_utc": "2026-12-19T23:29Z"
+  },
+  {
+   "id": "ACQ-1431",
+   "task": "Verify the corrections to assisted-living-evanston",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify:assisted-living-evanston:895da9d",
+   "priority": 1,
+   "evidence": "PR #432 commit 895da9d",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-19T23:29Z",
+   "result": "Independent agent checked 895da9d (PR #432): Three Crowns Park cell holds; Westminster Place cell reopened (quotation lost the source's independent-living limit). Fixed in b6976aa. A fresh check is queued.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/assisted-living-evanston.md"
+   },
+   "done_utc": "2026-12-19T23:31Z"
   }
  ],
  "blocked": [],
@@ -37487,7 +37508,7 @@
   "picked": "ACQ-1412 done",
   "why": "Worked: ACQ-1412 replay shows the stock/plan start-rule proposal would suppress 0 of 35 off-schedule starts; lab assumption 21 recorded; stopped: no-worthwhile-work; resume: 23:27Z sweep"
  },
- "last_verified_action": "ACQ-1417 done 2026-12-19T23:29Z: Independent reader reviewed /assisted-living-evanston/ at 32cee83: 16 quotations, 21 claims, 2 scope defects (both in the Contract row), 2 corrections; publish…",
+ "last_verified_action": "ACQ-1431 done 2026-12-19T23:31Z: Independent agent checked 895da9d (PR #432): Three Crowns Park cell holds; Westminster Place cell reopened (quotation lost the source's independent-living limi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38547,7 +38568,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdUMUTKoYwk78kDmwj",
-   "utc": "2026-12-19T23:29Z",
+   "utc": "2026-12-19T23:31Z",
    "since_utc": "2026-12-19T22:41Z",
    "stock_ready_start": 106,
    "deliverables": [
@@ -38568,13 +38589,14 @@
     "review_packet:ops/reviews/highlands-evanston-state-record.md",
     "verification:ops/reviews/life-plan-communities-evanston.md",
     "verification:ops/reviews/norwood-court-evanston-state-record.md",
-    "review_packet:ops/reviews/assisted-living-evanston.md"
+    "review_packet:ops/reviews/assisted-living-evanston.md",
+    "verification:ops/reviews/assisted-living-evanston.md"
    ],
    "time_s": {
-    "tasks": 2889,
+    "tasks": 2999,
     "planning": 28
    },
-   "mark_utc": "2026-12-19T23:29:37Z",
+   "mark_utc": "2026-12-19T23:31:27Z",
    "productive_min": 18
   },
   "monitor": {
