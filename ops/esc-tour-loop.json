@@ -37539,13 +37539,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeSEkD5wJ7H6rYioQw",
-   "utc": "2026-12-19T14:28Z",
+   "utc": "2026-12-19T14:33Z",
    "since_utc": "2026-12-19T14:26Z",
    "stock_ready_start": 106,
    "time_s": {
-    "tasks": 154
+    "tasks": 154,
+    "planning": 279
    },
-   "mark_utc": "2026-12-19T14:28:34Z"
+   "mark_utc": "2026-12-19T14:33:13Z",
+   "productive_min": 0
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
@@ -47434,9 +47436,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-19T02:28Z",
-    "next_check_utc": "2026-12-19T14:28Z",
-    "last_result": "19 Dec 02:5xZ: same Search Console read (16 Dec). Checked the one cluster near a gap: 'assisted living responsible party' (13 impr, pos 31.5) is already answered by ACQ-1217 / PR #371 (AL section of the responsible-party guide, read from 210 ILCS 9/90 on 16 Dec). Other 8+ impression clusters map to…",
+    "last_checked_utc": "2026-12-19T14:33Z",
+    "next_check_utc": "2026-12-20T02:33Z",
+    "last_result": "19 Dec 14:3xZ: Search Console read unchanged (16 Dec, to 13 Dec; also in this session's launch payload). Re-checked the payload's query clusters with 8+ impressions against main 25d2e8b and drafts: Benefit Access (application, license plate, eligibility notice) -> illinois-benefit-access-program; h…",
     "last_added": 0
    },
    {
@@ -47638,6 +47640,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-19T14:33Z asset-gaps +0: 19 Dec 14:3xZ: Search Console read unchanged (16 Dec, to 13 Dec; also in this session's launch payload). Re-checked the payload's query clusters with 8+ impres…",
    "2026-12-19T13:28Z operator-next +0: 19 Dec 13:4xZ: read state.json and growth.json changes since 18 Dec 17:32Z. hol-nsh-1218b approved and live 18 Dec (comment 22:10Z), +48h read 20 Dec 22:10Z; f…",
    "2026-12-19T13:00Z publish-ready +0: 19 Dec 13:2xZ: only qualifying page licensed-assisted-living-near-evanston-idph-list is in open Publish batch PR #384 (head 6707a31, open, unmerged); drafts te…",
    "2026-12-19T13:00Z draft-review +0: 19 Dec 13:1xZ: drafts b54920f vs main 25d2e8b: one drafts-only slug, licensed-assisted-living-near-evanston-idph-list, packet ends Corrections verified; no dra…",
@@ -47696,8 +47699,7 @@
    "2026-12-15T14:55Z publish-ready +0: 15 Dec: younger-onset-dementia-care-illinois qualified (publish-ready after corrections, Corrections verified); no open batch (#90 superseded). Ported as publi…",
    "2026-12-15T14:55Z draft-review +0: 15 Dec: one page on drafts is not on main (younger-onset-dementia-care-illinois) and it has a packet with counts line and Corrections verified; nothing to revi…",
    "2026-12-15T02:12Z publish-ready +0: 15 Dec: no drafts-only page remains (dementia-evenings-getting-harder-illinois merged to main via PR #298; drafts changed only DEMAND.md since) -> nothing to p…",
-   "2026-12-15T02:12Z draft-review +0: 15 Dec: drafts c8d0b2d (DEMAND.md only since b515724) vs main c2e299d: no guide page on drafts is missing from main; dementia-evenings-getting-harder-illinois …",
-   "2026-12-15T01:26Z live-accuracy +3: 15 Dec: quotecheck --all on main c2e299d. New since 14 Dec: three VA guides quote VA.gov sentences the cited pages no longer contain (va-home-based-primary-car…"
+   "2026-12-15T02:12Z draft-review +0: 15 Dec: drafts c8d0b2d (DEMAND.md only since b515724) vs main c2e299d: no guide page on drafts is missing from main; dementia-evenings-getting-harder-illinois …"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
