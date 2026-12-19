@@ -179,3 +179,24 @@ Helper, two corrections found while reading the day's short sessions:
 What the reading of the short sessions showed (15 of 28 sessions since the audit lasted five minutes or less; twelve found nothing): the looks were honest but small. A pass that plans on unchanged evidence and one outside look of a minute or two cannot find what a day's reading finds, and one candidate page was set aside as needing the owner when it did not. Nothing was changed to make sessions longer. The queue now holds work that takes hours, and the decision-search map gives a lane pass something to read besides the site total.
 
 UNDO: drop the six tasks (finish --status dropped) and set the four ledger entries to parked; in ops/loopctl.py remove see_first from unshipped_view and print wip_limit again in plan_view.
+
+## 19 December 2026 (evening): acquisition first, the newest evidence, and line D pages prepared for his review
+
+The owner, 19 Dec 16:15 Chicago (owner_decisions 2026-12-19T22:15Z): "Our immediate priority is customer acquisition for Evanston Senior Care Guide." "Investigate whether valuable customer acquisition opportunities are being overlooked and whether the worker is using the latest available evidence." "Our latest Search Console report shows 30 clicks, yet a recent worker assessment still references 22." "Prepare the widened Line D community comparison pages for my review before publication." "Avoid unnecessary website maintenance, repetitive research and activity that produces no meaningful business value." "Preserve our senior living specialization, existing technical improvements, privacy safeguards and approval requirements."
+
+What the eight sessions of 19:16Z to 22:13Z showed (all closed for lack of work after two to nine minutes):
+- An old read. The Search Console read of 19 Dec lay in ops/research/gsc-2026-12-19-chrome.md from 15:39Z; the scoreboard's newest row was the read of 16 Dec. Every plan and stop statement in between gave "no new read" as its reason and 22 clicks as the number.
+- An old count. The build lane showed 31 unshipped after the package of 19 Dec had merged; three pull requests were open. Four stop statements gave the 31 as the reason not to build.
+- A sum that did not add up. A day whose visitors were not separated yet added 18 to search and nothing to the total: 13 and 31 were both written that evening.
+- A wrong owner. Six stop statements said built pages waited "on the owner's merge". The supervising session merges the daily package; nothing built waits for him unless it stands as a lettered line on his board.
+The stops themselves were mostly sound: what the worker may do alone was spent or waiting for a dated read, and what would reach choosing families (named communities, press, a neighbourhood page) stood behind an answer of his.
+
+What changed (no rule, wait, cap or quota among it):
+- ops/cloud.json: the read of 19 Dec is the first row of scoreboard.search_console, with its 107 page rows and 150 query rows.
+- ops/loopctl.py: (1) a read file newer than the newest scoreboard row is shown in status under evidence, counts as work a session can do, and moves the lens marker; (2) outcomes gives the newest read by its own time and shows a not-yet-separated day apart from the sums; (3) plan counts a lane's unshipped work from the pull requests really open (open_prs less merged, superseded and held) and says who merges; (4) the first status prints strategy/owner_objectives/priority_now; (5) update answers with a note when a wait for a merge is parked as the owner's.
+- LINE D, REVIEW ONLY: tasks ACQ-1398 and the four keyed linereview:* build the pages as DRAFT pull requests, each excluded from the package the moment it opens, each with a one-screen note for him under ops/reviews/owner/. Preparing is released; publishing needs his yes for that page by name. #418 and #384, built earlier, go to him as they are.
+- ACQ-1390 and ACQ-1402 waited for a merge under waiting_on_owner, which the event check skips: both are waiting_on_data with a time after the next merge.
+
+A reading, not a rule: his words of 12:12 Chicago the same day were "Implement authorized improvements and prepare everything else for execution." A page that waits only for his yes can be prepared the same way, as a draft he can look at, instead of standing as a sentence on his board. Nothing requires it.
+
+UNDO: in ops/loopctl.py remove the blocks marked "19 Dec 2026" in main (search_console_file_ahead), outcomes (partial, search_console_latest), plan_view (wip_shown, who_merges), strategy_brief (priority_now), compute (evidence) and update (note_); finish the five line D tasks with --status dropped; the scoreboard row stays, it is a fact.

@@ -573,6 +573,8 @@ def strategy_brief(d, now):
               if isinstance(x, dict) and str(x.get("from")) <= today <= str(x.get("to"))), None)
     oo_ = s_.get("owner_objectives") if isinstance(s_.get("owner_objectives"), dict) else None
     return {"owner_objectives": ({"said": oo_.get("said_utc"), "words": oo_.get("words"),
+                                 # 19 Dec 2026: what he named as the priority now, in his words, before the six objectives
+                                 **({"priority_now": oo_.get("priority_now")} if oo_.get("priority_now") else {}),
                                  "against_the_plan": short(oo_.get("against_the_plan") or "", 420)} if oo_ else None),
             "north_star": s_.get("north_star"), "time_split": s_.get("time_split"),
             "quarter": ({"id": q.get("id"), "theme": q.get("theme"),
@@ -618,6 +620,7 @@ def status_digest(st, path):
         "lab": {"due": g("project_discovery", "due"), "lens": g("project_discovery", "lens", "id")},
         "package": {"due": g("package", "due"), "recut_due": g("package", "recut_due")},
         "unshipped": {"due": g("unshipped", "due"), "without_task": g("unshipped", "without_task")},
+        "evidence": st.get("evidence"),
         "strategy_review_due": g("strategy", "review_due"), "annexes_read_first": g("annexes", "read_first"),
         "controller_check": st.get("controller_check"),
         "next_due": (st.get("next_due") or [])[:4], "wake_minutes": st.get("wake_minutes"),
@@ -768,12 +771,30 @@ def plan_view(d, now, pipeline):
     queue = d.get("queue") or []
     inside = package_inside(d)
     holder_ = ((d.get("controller") or {}).get("lock") or {}).get("holder")
+    pk20_ = (d.get("controller") or {}).get("package")
+    pk20_ = pk20_ if isinstance(pk20_, dict) else {}
+    ints_ = lambda xs: {n for n in (xs or []) if isinstance(n, int) and not isinstance(n, bool)}
+    m20_, c20_ = parse_ts(pk20_.get("merged_utc")), parse_ts(pk20_.get("cut_utc"))
+    merged_in_ = (ints_(pk20_.get("contains")) | ints_([pk20_.get("pr"), pk20_.get("batch"), pk20_.get("accuracy")])) if (m20_ and c20_ and m20_ >= c20_) else set()
+    superseded_, held_ = ints_(pk20_.get("superseded")), ints_(pk20_.get("excluded"))
     lanes = []
     for ln in sorted(pl.get("lanes") or [], key=lambda x: (x.get("order", 99), str(x.get("id")))):
         lid = ln.get("id")
         waiting = sum(1 for t in queue if t.get("status") == WAIT_OWNER and lane_of(t) == lid)
         packed = len({p for p in (ln.get("open_prs") or []) if isinstance(p, int) and not isinstance(p, bool) and p in inside})
         wip = max(as_one(waiting, packed), as_one(int(ln.get("owner_open") or 0), packed))
+        # 19 Dec 2026 (owner: "whether the worker is using the latest available evidence"). owner_open and open_prs are
+        # kept by hand and were not brought down after the package of 19 Dec merged: that evening the build lane showed
+        # 31 "unshipped" where three pull requests were open, and four stop statements gave the 31 as the reason not to
+        # build. The count is now made from open_prs less what the package record says is merged, superseded or held
+        # for an answer of his; the hand-kept number stays visible as owner_wip.
+        opn_ = [p for p in (ln.get("open_prs") or []) if isinstance(p, int) and not isinstance(p, bool)]
+        waits_ = [p for p in opn_ if p not in merged_in_ and p not in superseded_ and p not in held_]
+        held_here_ = [p for p in opn_ if p in held_]
+        if ln.get("open_prs") is not None:
+            wip_shown = len(waits_)
+        else:
+            wip_shown = wip
         limit = int(ln.get("owner_wip_limit", 3))
         cool, cooling = None, False        # v5.0: no planning cooldown (owner, 17 Dec 2026)
         mine_ = bool(holder_) and ln.get("last_plan_run") == holder_
@@ -783,7 +804,8 @@ def plan_view(d, now, pipeline):
         # "saturated" stays false for every reader of this view, and the count is shown as unshipped work.
         lanes.append({"id": lid, "order": ln.get("order"), "enabled": bool(ln.get("enabled", True)),
                       "owner_wip": wip, "in_package": packed,     # 19 Dec 2026: "wip_limit" is no longer shown: it closes nothing since 18 Dec, yet sessions still gave "29 of a 30 limit" as a reason not to plan
-                      "saturated": False, "unshipped": wip, "cooling_until": fmt(cool) if cooling else None,
+                      "saturated": False, "unshipped": wip_shown, "cooling_until": fmt(cool) if cooling else None,
+                      **({"unshipped_prs": waits_} if waits_ else {}), **({"held_for_owner_prs": held_here_} if held_here_ else {}),
                       "live_tasks": live, "last_planned_utc": ln.get("last_planned_utc") or None,
                       "plannable": bool(ln.get("enabled", True)) and not mine_,
                       "planned_this_session": mine_,
@@ -798,6 +820,9 @@ def plan_view(d, now, pipeline):
         x.pop("_cool", None)
     return {"enabled": bool(pl.get("enabled", True)), "low_water": low, "pipeline": pipeline, "due": due,
             "plannable": plannable, "saturated": [x["id"] for x in lanes if x["saturated"]],
+            "who_merges": "An open pull request waits for the next daily cut (14:00Z; merged by the supervising session at "
+                          "about 15:10Z under the owner's standing yes), not for the owner. Only a lettered line on his board, "
+                          "and a pull request held for one (held_for_owner_prs), waits for him.",
             "lanes": lanes, "_wake": wake}
 
 
@@ -1637,6 +1662,10 @@ def eligible_work(st):
         w.append("daily package cut")
     if st.get("ready"):
         w.append("ready tasks: " + ", ".join(str(t.get("id")) for t in st["ready"][:6]))
+    if (st.get("evidence") or {}).get("search_console_on_file_not_on_scoreboard"):
+        e_ = st["evidence"]["search_console_on_file_not_on_scoreboard"]
+        w.append("newer evidence: the Search Console read of %s is on file (%s) and not on the scoreboard (newest row %s): "
+                 "enter its totals row first, then plan from it" % (e_.get("read_day"), e_.get("file"), e_.get("scoreboard_newest")))
     if (st.get("unshipped") or {}).get("due"):
         w.append("unshipped work: %d verified pull requests cannot merge until they are cut again from main (%s)"
                  % (len(st["unshipped"]["without_task"]), ", ".join("#%s" % n for n in st["unshipped"]["without_task"][:8])))
@@ -1961,6 +1990,14 @@ def compute(d, now, monitor_hours, run=None, _probe=False, closing=None):
         "strategy": strategy_view(d, now),
         "package": pkv,
         "unshipped": usv,
+        "evidence": {"search_console_newest": EVIDENCE.get("search_console_read"),
+                     **({"search_console_on_file_not_on_scoreboard": EVIDENCE["search_console_file_ahead"],
+                         "how": "A read newer than the scoreboard's newest row is on file. Enter it before any plan or stop "
+                                "statement cites Search Console: one row at the FRONT of scoreboard.search_console in "
+                                "ops/cloud.json {read_utc, period, impressions, clicks, average_position, source, note} "
+                                "with the file's own totals, and its page and query rows in search_console_pages and "
+                                "search_console_queries (ANNEX monitor, step e)."}
+                        if EVIDENCE.get("search_console_file_ahead") else {})},
         "addenda": addenda_view(d, now),
         "budget": bud_now,
         "window": wst,
@@ -2002,6 +2039,7 @@ def outcomes_view(cloud, now, days):
         src = {}
         unknown = {f: 0 for f in fields}
         have = 0
+        partial = {}
         for day in dates:
             r = rows.get(day)
             if not r:
@@ -2013,13 +2051,22 @@ def outcomes_view(cloud, now, days):
                     unknown[f] += 1
                 else:
                     tot[f] += v
+            # 19 Dec 2026: a day whose visitors are not separated yet (genuine_visitors null) used to add its by_source
+            # counts all the same: on 19 Dec the total stayed 112 while search rose from 13 to 31, and stop statements
+            # of the same evening gave both. Such a day's counts are shown apart and added to nothing.
+            if num(r.get("genuine_visitors")) is None and any(num(v) is not None and v for v in (r.get("by_source") or {}).values()):
+                partial[day] = {k: v for k, v in (r.get("by_source") or {}).items() if num(v) is not None and v}
+                continue
             for k, v in (r.get("by_source") or {}).items():
                 if num(v) is not None:
                     src[k] = src.get(k, 0) + v
         return {"from": dates[-1], "to": dates[0], "days_with_rows": have, "qualified_visitors": tot["genuine_visitors"],
                 "by_source": src, "tour_form_views": tot["tour_form_views"], "checklist_opens": tot["checklist_opens"],
                 "assessment_starts": tot["assessment_starts"], "inquiries": tot["tour_requests"],
-                "unreadable_days": {f: n for f, n in unknown.items() if n}}
+                "unreadable_days": {f: n for f, n in unknown.items() if n},
+                **({"days_not_separated_yet": partial,
+                    "days_not_separated_note": "page requests by referrer on a day whose visitors are not separated yet: "
+                                               "not visitors, and in none of the sums above"} if partial else {})}
 
     cur, prev = window(0), window(days)
     totals = sb.get("totals") or {}
@@ -2029,7 +2076,11 @@ def outcomes_view(cloud, now, days):
             "referrals": {"org_replies": totals.get("org_replies"), "placements_live": totals.get("placements_live"),
                           "referral_emails_sent": totals.get("referral_emails_sent")},
             "tours_confirmed": totals.get("tours_confirmed"),
-            "search_console_latest": sc[0] if sc else None,
+            # 19 Dec 2026: the newest read by its own time, not the first row of the list; and a read that is on file
+            # but not yet on the scoreboard is named beside it
+            "search_console_latest": (max((r for r in sc if isinstance(r, dict)), key=lambda r: str(r.get("read_utc") or ""))
+                                      if any(isinstance(r, dict) for r in sc) else None),
+            "search_console_on_file_not_on_scoreboard": EVIDENCE.get("search_console_file_ahead"),
             "lane_visitors": {"distribution": src.get("facebook", 0), "partnerships": src.get("referral", 0),
                               "search": src.get("search", 0), "other": src.get("other", 0)},
             "note": "Counts come only from the monitor's scoreboard rows; a date without a row is unmeasured, not zero."}
@@ -2457,6 +2508,27 @@ def main():
             rows_ = ((json.load(fh).get("scoreboard") or {}).get("search_console") or [])
         reads_ = sorted(str(r.get("read_utc")) for r in rows_ if isinstance(r, dict) and r.get("read_utc"))
         EVIDENCE["search_console_read"] = reads_[-1] if reads_ else None
+    except Exception:
+        pass
+    # 19 Dec 2026 (owner: "whether the worker is using the latest available evidence"). That day a Search Console read
+    # lay in ops/research/gsc-2026-12-19-chrome.md from 15:39Z (30 clicks) while the scoreboard's newest row was the
+    # read of 16 Dec (22 clicks): for seven hours every plan and stop statement used the old read and named "no new
+    # read" as its reason. A read file newer than the newest scoreboard row is now shown in status, counts as work a
+    # session can do (enter its totals row: ANNEX monitor, step e) and moves the lens marker. UNDO: remove this block.
+    try:
+        rdir_ = os.path.join(os.path.dirname(a.loop) or ".", "research")
+        newest_ = None
+        for f_ in sorted(os.listdir(rdir_), reverse=True):
+            if re.match(r"gsc-\d{4}-\d{2}-\d{2}.*\.md$", f_):
+                with open(os.path.join(rdir_, f_), encoding="utf-8") as fh:
+                    if re.match(r"# Search Console (read|rows)", fh.readline()):
+                        newest_ = f_
+                        break
+        on_board_ = str(EVIDENCE.get("search_console_read") or "")[:10]
+        if newest_ and newest_[4:14] > on_board_:
+            EVIDENCE["search_console_file_ahead"] = {"file": "ops/research/" + newest_, "read_day": newest_[4:14],
+                                                     "scoreboard_newest": on_board_ or None}
+            EVIDENCE["search_console_read"] = "%s (on file: %s)" % (newest_[4:14], newest_)
     except Exception:
         pass
     cmd, args = a.cmd, a.args
@@ -2956,7 +3028,16 @@ def main():
         task.update(patch)
         if cmd == "update":
             save(target, d)
-            out({"updated": task["id"], "status": task.get("status")})
+            wf_ = str(task.get("waiting_for") or "")
+            note_ = None
+            # 19 Dec 2026: six stop statements of that day said built pages waited "on the owner's merge". A task parked
+            # as waiting_on_owner is also left out of the event checks (annexes_due), so a merge would not wake it.
+            if (task.get("status") == WAIT_OWNER and re.search(r"\bmerge|\bpackage\b", wf_, re.I)
+                    and not re.search(r"\bline [A-Z]\b|\bhis yes\b|\banswer|\bdecision|\bdecide", wf_, re.I)):
+                note_ = ("this task waits for a merge, and merges are not the owner's: the supervising session merges the daily "
+                         "package at about 15:10Z. Park it as waiting_on_data with not_before_utc after that merge, so the event "
+                         "check wakes it; waiting_on_owner is for a lettered line on his board.")
+            out({"updated": task["id"], "status": task.get("status"), **({"note": note_} if note_ else {})})
         task["status"] = a.status
         task["done_utc"] = fmt(now)
         deliv = task.get("deliverable")
