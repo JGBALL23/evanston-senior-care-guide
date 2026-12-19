@@ -25445,10 +25445,10 @@ GUIDES = [
             ("Annual licensure surveys on the record", [
                 "<p>The record&rsquo;s Surveys tab lists each survey by its exit date and type. These are the surveys whose type includes &ldquo;Annual Licensure Only&rdquo;, newest first:</p>",
                 "<ul class=\"res__list\"><li>February 4, 2026</li><li>April 2, 2025</li><li>May 2, 2024</li><li>April 20, 2023</li></ul>",
-                "<p>All four were made before the current licensee&rsquo;s license began on November 1, 2026, so they record the establishment under its previous licensee.</p>",
+                "<p>All four were made before the current licensee&rsquo;s license began on November 1, 2026, so none of them surveyed the establishment under its current licensee.</p>",
             ]),
             ("Where IDPH publishes findings, and what it shows here", [
-                "<p>The same tab lists other surveys too, such as investigations of incidents the establishment reported and of complaints, and for some surveys it offers the statement of deficiencies (form 2567) to view. This page does not list, count or summarize them: they need context a page like this cannot give. Open the record yourself, choose the Surveys tab, and read each report in full.</p>",
+                "<p>The same tab lists other surveys too, such as investigations of incidents the establishment reported and of complaints, and for some surveys it offers a document to view, labelled &ldquo;View 2567&rdquo;. This page does not list, count or summarize them: they need context a page like this cannot give. Open the record yourself, choose the Surveys tab, and read each report in full.</p>",
                 "<p>The law calls for an unannounced state visit to each assisted living establishment every year. Illinois rules also require the establishment to make its most recent survey results, and any statement of correction still in effect, available for review. The rule is written for residents, so a community may not have to show a family before move-in; ask anyway, and ask how each finding was corrected. <a href=\"/guides/check-illinois-inspection-records/\">How to check an Illinois care community&rsquo;s inspection record</a> explains the steps.</p>",
             ]),
             ("What the record cannot tell you", [
