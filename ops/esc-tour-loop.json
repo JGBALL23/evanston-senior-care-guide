@@ -530,32 +530,6 @@
    "note": "19 Dec (cse_014eaiSePdF7ueLrr3eM1J2G): City of Evanston Dementia Friendly page read today: two memory cafés with day, time and place, a virtual dementia family support group, choir; recorded in ops/research/caregiver-support-evanston-2026-12-19.md. (c) waits on the page."
   },
   {
-   "id": "ACQ-1400",
-   "task": "EXPERIMENT WHO-HELPS-CHOOSE: one page on who helps a family choose a community and how each helper is paid: free placement and referral services (who pays them, in the words of public records: OIG Advisory Opinion 14-01, the Senate Aging Committee's letter of June 2024, published franchise disclosures), advisers paid by the family, care managers, the free public lines (Senior HelpLine, the ombudsman), and the questions to ask any helper before giving a phone number. Verified claims only; no service named as better or worse; the guide's own position stated as it stands today. This page describes the field. It needs no owner decision and changes nothing about how the guide itself is funded. AUDIENCE: families about to call a 'free' service, and the people and answer engines they ask.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "exp:who-helps-choose",
-   "priority": 2,
-   "evidence": "ops/research/growth-evidence-2026-12-19.md (owner's growth investigation, 19 Dec 2026), sections 1, 3 and 4: a query for a 'senior care advisor' in Evanston appears in our record; families trust named people over sites; the lab look of 19 Dec 17:45Z (lens competitors) found this page and set it aside as needing the owner, which it does not",
-   "expected_tour_acquisition_value": "a page no local source has, quotable by answer engines and by people who advise families; it gives the guide a reason to be linked that does not depend on rank",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "public_safe": true,
-   "executor": "worker (review pull request)",
-   "done_when": "page live through the package with its review packet; read dates entered; ledger entry WHO-HELPS-CHOOSE kept",
-   "experiment": {
-    "hypothesis": "Families and the answer engines they ask look for a plain account of who helps them choose and how each helper is paid; a sourced local page will earn impressions on adviser searches and be linked or quoted.",
-    "test": "The page, plus its mention in the next note to organisations that have answered before.",
-    "metric": "Impressions and clicks on queries with adviser, placement or 'free' in them; outside pages that link it; replies that mention it.",
-    "read_when": "The Search Console reads nearest 16 Jan 2027 and 13 Feb 2027.",
-    "stop_rule": "CONTINUE with a one-page print sheet of the questions if the page has 50 or more impressions in 28 days or one outside link by 13 Feb. Otherwise it stays live and gets no follow-up."
-   },
-   "status": "ready",
-   "found_utc": "2026-12-19T18:32Z"
-  },
-  {
    "id": "ACQ-1401",
    "task": "EXPERIMENT HOME-CARE-STATE-LIST: (a) a plain page on the rule that starts on 1 January 2027 (Public Act 104-0666: assisted living, shared housing, community living and life care facilities may refer a resident only to LICENSED home care providers when they have no contract with the provider; IDPH's flyer when it is published; how anyone checks a licence). Read the Act itself. (b) A page that lists, from IDPH's licence lookup, the home services, home nursing and home health agencies with an office in Evanston or the nearest towns: the same official facts for each, alphabetical, with the read date; no agency ranked or recommended. (c) One verify-our-line email to each listed agency, prepared for the supervising session under the existing email rules. AUDIENCE: families arranging help at home; staff who must now refer only to licensed agencies; the agencies themselves.",
    "workstream": "partnerships",
@@ -577,8 +551,11 @@
     "read_when": "23 Jan 2027 for answers; the Search Console and scoreboard reads nearest 13 Feb 2027 for links and visits.",
     "stop_rule": "CONTINUE with the same list for Skokie, Wilmette and Glenview if two of the three numbers are met. STOP the lists (the page on the rule stays) if fewer than 3 of 20 agencies answer and nothing links."
    },
-   "status": "ready",
-   "found_utc": "2026-12-19T18:32Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-19T18:32Z",
+   "not_before_utc": "2027-01-05T15:00Z",
+   "waiting_for": "IDPH's one-page flyer under P.A. 104-0666 (it must say how to verify that an agency is licensed) or any current official list of licensed home services, home nursing and home health agencies. Read 19 Dec 2026: IDPH's LLCS Facility Lookup offers only three facility types (Assisted Living/Shared Housing Establishment, Specialized Mental Health Rehabilitation Facility, Long Term Care Facility), no home care agencies; IDPH's home services page and FAQ link forms and applications, no directory or lookup; the State open-data home services directory is described as of October 2024, too old to publish as the current record. (a) on its own is already on main: private-caregiver-in-assisted-living-illinois, section 'If you ask the community to recommend an agency', quotes the Act's referral rule, its definition of referral and the flyer duty; a separate page now would be a near-duplicate (ANNEX build, Build (1)). On the flyer's publication: (a) becomes a short page built around the flyer's own verification method, (b) the list from whatever official record the flyer names, (c) the emails.",
+   "note": "19 Dec (cse_014eaiSePdF7ueLrr3eM1J2G): checked the three official routes; nothing built."
   },
   {
    "id": "ACQ-1402",
@@ -622,6 +599,21 @@
    "done_when": "ops/research/decision-search-map.md exists with every local query of the 19 Dec read placed on it and the first ten gaps named; the method for refreshing it is one line in planner methods",
    "status": "ready",
    "found_utc": "2026-12-19T18:32Z"
+  },
+  {
+   "id": "ACQ-1406",
+   "task": "Verify the corrections to selling-parents-house-illinois-medicaid",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:selling-parents-house-illinois-medicaid:4cbad02",
+   "priority": 1,
+   "evidence": "commit 4cbad02 on claude/home-equity-2027-20261219 (ACQ-1402)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-19T18:58Z"
   }
  ],
  "completed": [
@@ -36801,6 +36793,82 @@
     "ref": "PR 427"
    },
    "done_utc": "2026-12-19T16:21Z"
+  },
+  {
+   "id": "ACQ-1404",
+   "task": "Review senior-living-adviser-who-pays-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:senior-living-adviser-who-pays-illinois",
+   "priority": 1,
+   "evidence": "build commit 740501a on claude/who-helps-choose-20261219 (ACQ-1400)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/senior-living-adviser-who-pays-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-19T18:53Z",
+   "result": "Independent reader (agent in this session) reviewed senior-living-adviser-who-pays-illinois at 740501a: Quotations checked 14, claims scope-checked 26, scope defects 0, corrections required 0. Verdict: publish-ready. Two recommended additions (HelpLine audience; City ombudsman refers outside-Evanston questions) applied in dffa1af; their check is ACQ-1405.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/senior-living-adviser-who-pays-illinois.md"
+   },
+   "done_utc": "2026-12-19T18:57Z"
+  },
+  {
+   "id": "ACQ-1405",
+   "task": "Verify the corrections to senior-living-adviser-who-pays-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:senior-living-adviser-who-pays-illinois:dffa1af",
+   "priority": 1,
+   "evidence": "commit dffa1af on claude/who-helps-choose-20261219",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-19T18:57Z",
+   "result": "Independent reader (agent in this session) checked the two sentences dffa1af added (HelpLine audience; ombudsman referral outside Evanston): both quotations word for word and in scope. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/senior-living-adviser-who-pays-illinois.md"
+   },
+   "done_utc": "2026-12-19T18:58Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1400",
+   "task": "EXPERIMENT WHO-HELPS-CHOOSE: one page on who helps a family choose a community and how each helper is paid: free placement and referral services (who pays them, in the words of public records: OIG Advisory Opinion 14-01, the Senate Aging Committee's letter of June 2024, published franchise disclosures), advisers paid by the family, care managers, the free public lines (Senior HelpLine, the ombudsman), and the questions to ask any helper before giving a phone number. Verified claims only; no service named as better or worse; the guide's own position stated as it stands today. This page describes the field. It needs no owner decision and changes nothing about how the guide itself is funded. AUDIENCE: families about to call a 'free' service, and the people and answer engines they ask.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "exp:who-helps-choose",
+   "priority": 2,
+   "evidence": "ops/research/growth-evidence-2026-12-19.md (owner's growth investigation, 19 Dec 2026), sections 1, 3 and 4: a query for a 'senior care advisor' in Evanston appears in our record; families trust named people over sites; the lab look of 19 Dec 17:45Z (lens competitors) found this page and set it aside as needing the owner, which it does not",
+   "expected_tour_acquisition_value": "a page no local source has, quotable by answer engines and by people who advise families; it gives the guide a reason to be linked that does not depend on rank",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "public_safe": true,
+   "executor": "worker (review pull request)",
+   "done_when": "page live through the package with its review packet; read dates entered; ledger entry WHO-HELPS-CHOOSE kept",
+   "experiment": {
+    "hypothesis": "Families and the answer engines they ask look for a plain account of who helps them choose and how each helper is paid; a sourced local page will earn impressions on adviser searches and be linked or quoted.",
+    "test": "The page, plus its mention in the next note to organisations that have answered before.",
+    "metric": "Impressions and clicks on queries with adviser, placement or 'free' in them; outside pages that link it; replies that mention it.",
+    "read_when": "The Search Console reads nearest 16 Jan 2027 and 13 Feb 2027.",
+    "stop_rule": "CONTINUE with a one-page print sheet of the questions if the page has 50 or more impressions in 28 days or one outside link by 13 Feb. Otherwise it stays live and gets no follow-up."
+   },
+   "status": "done",
+   "found_utc": "2026-12-19T18:32Z",
+   "result": "Built the page as review PR #429 (claude/who-helps-choose-20261219): who pays a 'free' placement adviser, quoted from OIG Advisory Opinion 14-01 with its own limits; five questions to ask any helper; free public help (Senior HelpLine, State and Evanston ombudsman, IDPH list); default disclosure line; no service named or ranked. Tests changed: PRIMARY_HOSTS + oig.hhs.gov and its methodology name. Review packet publish-ready (14 quotations, 26 claims, 0 defects), two recommended additions applied and verified. The Senate Aging Committee letter of June 2024 could not be read at source (casey.senate.gov unreachable), so it is named only as not verified. Read dates: Search Console reads nearest 16 Jan and 13 Feb 2027.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #429"
+   },
+   "lesson": "The OIG advisory opinion is the only official text that states how a placement agency is paid; it binds only its requestor, so the page quotes it as one case.",
+   "done_utc": "2026-12-19T18:58Z"
   }
  ],
  "blocked": [],
@@ -36811,7 +36879,7 @@
   "picked": "none",
   "why": "Worked: planned distribution and partnerships (+0, no new evidence), lab look on objectives (no new project), ledger MODEL updated; stopped: no-worthwhile-work; resume: next Search Console read or 24 Dec reads"
  },
- "last_verified_action": "ACQ-1397 done 2026-12-19T16:21Z: Verdict: #423 cannot be cut again on main without changing a sentence. Checked 19 Dec 16:3xZ against main: skokie-who-to-call already carries main's verified A…",
+ "last_verified_action": "ACQ-1400 done 2026-12-19T18:58Z: Built the page as review PR #429 (claude/who-helps-choose-20261219): who pays a 'free' placement adviser, quoted from OIG Advisory Opinion 14-01 with its own l…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -37870,17 +37938,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSePdF7ueLrr3eM1J2G",
-   "utc": "2026-12-19T18:46Z",
+   "utc": "2026-12-19T18:58Z",
    "since_utc": "2026-12-19T18:41Z",
    "stock_ready_start": 106,
-   "current": {
-    "what": "ACQ-1399",
-    "since_utc": "2026-12-19T18:43Z"
-   },
    "time_s": {
-    "tasks": 331
+    "tasks": 1054
    },
-   "mark_utc": "2026-12-19T18:46:31Z"
+   "mark_utc": "2026-12-19T18:58:34Z",
+   "deliverables": [
+    "review_packet:ops/reviews/senior-living-adviser-who-pays-illinois.md",
+    "verification:ops/reviews/senior-living-adviser-who-pays-illinois.md",
+    "guide:PR #429"
+   ],
+   "productive_min": 2,
+   "current": {
+    "what": "ACQ-1406",
+    "since_utc": "2026-12-19T18:58Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
@@ -47313,9 +47387,10 @@
      420,
      421,
      422,
-     427
+     427,
+     429
     ],
-    "owner_open": 29,
+    "owner_open": 30,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-19T16:23Z",
     "last_plan_result": "19 Dec 16:5xZ: today's three new-guide pull requests (#420 Glenview, #421 Rogers Park-West Ridge, #422 Lincolnwood) already fill the three-a-day page limit; the lane holds 29 unshipped of 30; Northbrook (ACQ-1324) waits on its date. Nothing added.",
