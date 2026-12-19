@@ -38063,9 +38063,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbiirrrCsCEjqJaige",
-   "utc": "2026-12-19T20:11Z",
+   "utc": "2026-12-19T20:13Z",
    "since_utc": "2026-12-19T20:11Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "productive_min": 2,
+   "time_s": {
+    "lab: nothing found": 154,
+    "planning": 13
+   },
+   "mark_utc": "2026-12-19T20:13:47Z"
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
@@ -47631,9 +47637,9 @@
     ],
     "owner_open": 15,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-19T19:18Z",
-    "last_plan_result": "19 Dec 19:3xZ: crawled all 124 sitemap URLs live: all 200, one h1 each, self-canonical, unique titles, descriptions present except /privacy.html (privacy notice is outside the worker's remit; no SEO value). No Search Console read newer than 16 Dec; 8 search PRs wait in the package path. Nothing pas…",
-    "last_plan_run": "cse_014eaiSbVg3MvLomZb4mzXeN"
+    "last_planned_utc": "2026-12-19T20:13Z",
+    "last_plan_result": "19 Dec ~20:30Z: read page one for 'memory care Evanston IL' today (national directories + City Dementia Friendly page) against decision-search-map gaps 1-10: the top three gaps (memory care 80, options 61, nursing homes 48 impressions) need owner line D / the Westminster Place presentation answer; …",
+    "last_plan_run": "cse_014eaiSbiirrrCsCEjqJaige"
    },
    {
     "id": "technical",
@@ -47711,9 +47717,9 @@
     ],
     "owner_open": 3,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-19T18:13Z",
-    "last_plan_result": "Looked at ledger ANSWER-TO-PLACEMENT (running; reads 24 Dec PJ14, 26 Dec PJ31), PR #428 listing for the organisation that asked (open, in package path), EMAIL-VERIFY-LINE exhausted until new town pages, private-table partner row (paid listing declined by recommendation). No candidate with new evide…",
-    "last_plan_run": "cse_014eaiSf7KVdY2oWw7rKnMMe"
+    "last_planned_utc": "2026-12-19T20:13Z",
+    "last_plan_result": "19 Dec ~20:30Z: checked IDPH home services page today (200; no P.A. 104-0666 flyer or licence check yet), so ACQ-1401 keeps its 5 Jan date; ANSWER-TO-PLACEMENT reads are 24 and 26 Dec; PR #428 (listing an organisation asked for) waits in the package path; EPL and Evanston Care Network directories a…",
+    "last_plan_run": "cse_014eaiSbiirrrCsCEjqJaige"
    }
   ],
   "outcomes": [
@@ -48102,6 +48108,8 @@
    }
   ],
   "log": [
+   "2026-12-19T20:13Z partnerships +0: 19 Dec ~20:30Z: checked IDPH home services page today (200; no P.A. 104-0666 flyer or licence check yet), so ACQ-1401 keeps its 5 Jan date; ANSWER-TO-PLACEMENT…",
+   "2026-12-19T20:13Z search +0: 19 Dec ~20:30Z: read page one for 'memory care Evanston IL' today (national directories + City Dementia Friendly page) against decision-search-map gaps 1-10: t…",
    "2026-12-19T19:18Z build +0: 19 Dec 19:3xZ: 31 build PRs already wait unshipped (re-cut row #426 open; #429-#431 opened today); no new Search Console read, reply or merge since the 16:23Z …",
    "2026-12-19T19:18Z search +0: 19 Dec 19:3xZ: crawled all 124 sitemap URLs live: all 200, one h1 each, self-canonical, unique titles, descriptions present except /privacy.html (privacy notic…",
    "2026-12-19T18:13Z partnerships +0: Looked at ledger ANSWER-TO-PLACEMENT (running; reads 24 Dec PJ14, 26 Dec PJ31), PR #428 listing for the organisation that asked (open, in package path), EMAIL-…",
@@ -48139,9 +48147,7 @@
    "2026-12-18T20:29Z distribution +0: 18 Dec 20:3xZ: first by 28-day outcomes (Facebook 34). since_last.py: nothing changed in ops files since 20:00Z end; Gmail after:2026/12/18 -in:sent shows no m…",
    "2026-12-18T19:57Z search +0: 18 Dec 20:0xZ: routine-fire payload carries the Search Console read of 2026-12-16T19:11Z, already in the scoreboard (5,405 impr, 22 clicks); no newer read, no …",
    "2026-12-18T19:57Z demand +0: 18 Dec 20:0xZ: DEMAND.md ## Open on drafts holds 3 topics (refuses-help, lease-break, winter-alone): at the limit of three, so no entry can be added; payload G…",
-   "2026-12-18T19:28Z conversion +0: 18 Dec 19:3xZ: metrics last_utc still 08:58Z (no new monitor window); 28 days: 6 tour-form views, 5 assessment starts, 0 inquiries, same as the 15:31Z pass; no…",
-   "2026-12-18T19:28Z search +0: 18 Dec 19:3xZ: second by 28-day outcomes (13). Search Console evidence is still the 16 Dec 19:11Z Make read (16 Nov-13 Dec) planned at 17:27Z and earlier; main…",
-   "2026-12-18T19:08Z distribution +0: 18 Dec 19:1xZ: first by 28-day outcomes (Facebook 34). No Gmail after 15:24Z, no per-tag read since the 17:27Z pass (monitor next 20:58Z); after-holiday slots …"
+   "2026-12-18T19:28Z conversion +0: 18 Dec 19:3xZ: metrics last_utc still 08:58Z (no new monitor window); 28 days: 6 tour-form views, 5 assessment starts, 0 inquiries, same as the 15:31Z pass; no…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -68869,10 +68875,10 @@
      "marker": null
     },
     "seekers": {
-     "last_utc": "2026-12-19T02:01Z",
-     "run": "cse_014eaiSc3rYim46g94qJNH2v",
+     "last_utc": "2026-12-19T20:13Z",
+     "run": "cse_014eaiSbiirrrCsCEjqJaige",
      "project": null,
-     "result": "Lens seekers, 19 Dec 2026 ~02:00Z (cse_014eaiSc3rYim46g94qJNH2v). Question: which families within reach decide this week or next, and where could the guide be in front of them within seven days at no cost? Read today: web results for 'long distance caregiver aging parent Evanston Illinois help', 'how to care for aging parent from out of state Illinois checklist', 'touring assisted living over the holidays visiting parent Evanston North Shore' (page one: national tip sheets, aggregators, provider blogs on holiday tours; no Evanston page for the family deciding from afar), 'Evanston senior news…",
+     "result": "Lens seekers (own question: what can reach a family choosing memory care or assisted living in Evanston this week without an owner decision?), 19 Dec 2026 ~20:30Z, cse_014eaiSbiirrrCsCEjqJaige. Read today outside the repository: web results pages for 'memory care Evanston IL' (page one: aplaceformom.com twice, seniorly.com, caring.com, alzheimers.net, visitingangels.com, memorycarefind.com, assistedlivingmagazine.com, seniorhousingnet.com, and the City of Evanston's Dementia Friendly Evanston resources page); 'Evanston senior resources guide 2026 aging families assisted living options list' (…",
      "marker": null
     },
     "open-field": {
@@ -68905,6 +68911,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-19T20:13Z",
+     "run": "cse_014eaiSbiirrrCsCEjqJaige",
+     "lens": "seekers",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "quick": true,
+     "result": "Lens seekers (own question: what can reach a family choosing memory care or assisted living in Evanston this week without an owner decision?), 19 Dec 2026 ~20:30Z, cse_014eaiSbiirrrCsCEjqJaige. Read today outside the repository: web results pages for 'memory care Evanston IL' (page one: aplaceformom.com twice, seniorly.com, caring.com, alzheimers.net, visitingangels.com, memorycarefind.com, assistedlivingmagazine.com, seniorhousingnet.com, and the City of Evanston's Dementia Friendly Evanston resources page); 'Evanston senior resources guide 2026 aging families assisted living options list' (caring.com, seniorliving.org, seniorly.com, miradorliving.com, City of Evanston Senior Services and Senior Resources pages, epl.org community directory URLs, bbb.org, checkbook.org); 'IDPH flyer home care agency licensed verify Public Act 104-0666' (my.ilga.gov P.A. 104-0666 text; IDPH home services, home health, home nursing and placement FAQ pages; no flyer); curl of dph.illinois.gov home-services page (200, no mention of a flyer, 104-0666 or a licence check) and assisted-living page (404). Records read: ops/research/decision-search-map.md, ledger (27 entries), lab-town-search-gap-2026-12-18.md, pj23-directory-map-2026-12-11.md, resource-page-offices-2026-12.md (EPL and Evanston Care Network already examined), queue (every task waiting on a date, the owner or the row merge). Candidates weighed: (1) a local memory-care options page: page one is national directories plus the City's dementia page; the guide's answer needs naming establishments from the State record = owner line D (ACQ-1398, #418): needs-owner, not new. (2) EPL community directory listing: URLs still indexed but examined 1, 3, 18 Dec (404): nothing new. (3) City Dementia Friendly / Senior Resources pages: organisations already emailed (EMAIL-VERIFY-LINE). (4) HOME-CARE-STATE-LIST: IDPH flyer still not published on IDPH's pages read today; ACQ-1401 stays on its 5 Jan date. (5) Payment-tool first read ACQ-1005 is due 20 Dec 20:31Z, not now. Verdict: empty sprint. The independent lever named by the map (outside links to local pages) and the largest gaps (memory care 80, options 61 impressions) wait on owner line D and the Westminster Place presentation question; nothing worth building tonight without it."
+    },
     {
      "utc": "2026-12-19T19:44Z",
      "run": "cse_014eaiSdJAYRtxnNGx6mSwYp",
@@ -69648,17 +69666,6 @@
      "beyond_cadence": true,
      "minutes": 10,
      "result": "Empty sprint, said plainly (lens conversion, 14 Dec evening). Source that could double: the downsizing consultant who said today she will share our pages with families (em-1211f05; landing /guides/parent-belongings-moving-assisted-living-evanston/). Walked it today on an iPhone 13 profile (Playwright, live site, 200): first screen has the header '6 questions' button, H1, byline and /sourcing/ link, then the short answer; 2,011 words, 17.4 screens; tour-path links at 2.3 screens (quote checklist), 2.7 ('Which care fits? 6 questions'), 13.1 and 16.3 (assessment); 'Tour questions' in the menu. A visitor from this source has usually chosen a community already, so the ask that fits is the apartment visit, which the short answer names first ('Ask the community first what the apartment already has, measure it'). Nothing clearly at fault, so nothing to fix (BUILD WHAT YOU FIND needs a clear fault). Enough views to judge the ask on this landing: about 30 genuine visits from the em-1211f05 tag, read 11 Jan 2027 with PJ18; today 0. Look took about 4 minutes of wall time; the rest of the helper's 10 was a wait for its floor."
-    },
-    {
-     "utc": "2026-12-14T22:33Z",
-     "run": "cse_014eaiSeaQdybRCpmpGcL1p4",
-     "lens": "partners",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 10,
-     "result": "Empty sprint, said plainly (lens partners, 14 Dec evening). Records first: the one new answer since the last partners sprint (em-1211f05, a downsizing consultant who will share the planner; thanked in the thread at 22:10Z) was recorded on PJ18 (no build: she asked for nothing; a second message would be an offer). Looked outside today (sub-agent, 9 tool uses) for kinds of people who meet families at the decision and are in no class we write to: Long-Term Care Ombudsman (Evanston, City HHS; suburban Cook, Legal Aid Chicago; both role addresses on the Department on Aging's regional list) - already in ops/research/named-organisations-2026-12.md with verify emails sent; Medicare SHIP sites (Skokie Human Services: phone only, no role address found; touches costs, not placement); Northwestern and Endeavor Health geriatrics (no role address or family resource list found); CJE Holocaust Community Services (contact form and phone only; narrow); LGBTQ older adults (North Shore Senior Center already written to; AgeOptions Thrive with Pride serves suburban Cook, North Shore coverage unconfirmed; Center on Halsted is Chicago). Nothing new passes the gate; nothing built. Wall time of the look about 3 minutes; the rest of the helper's 10 was a wait for its floor (proposal 2026-12-14-empty-sprint-minutes-floor)."
     }
    ],
    "lenses": [
@@ -69809,9 +69816,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 2,
-    "empty_minutes": 0,
-    "last_utc": "2026-12-19T19:44Z",
+    "empty_streak": 3,
+    "empty_minutes": 1,
+    "last_utc": "2026-12-19T20:13Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
