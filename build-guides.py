@@ -302,6 +302,18 @@ SRC = {
     "ilcs_sos_34": ('Secretary of State Act, 15 ILCS 305/34 \u2014 '
                     'Advance Directive Registry',
                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/001503050K34.htm'),
+    # 755 ILCS 45/4-5.1, 45/4-10 and 5/4-3, read on ftp.ilga.gov 19 Dec 2026
+    # (ESCG worker ACQ-1360): who may witness a health care power of attorney,
+    # the statutory short form, and how a will is signed and witnessed.
+    "ilcs_poa_4_5_1": ('Illinois Power of Attorney Act, 755 ILCS 45/4-5.1 \u2014 '
+                       'limitations on who may witness health care agencies',
+                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500450K4-5.1.htm'),
+    "ilcs_poa_4_10": ('Illinois Power of Attorney Act, 755 ILCS 45/4-10 \u2014 '
+                      'statutory short form power of attorney for health care',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500450K4-10.htm'),
+    "ilcs_probate_4_3": ('Probate Act of 1975, 755 ILCS 5/4-3 \u2014 '
+                         'signing and attestation of a will',
+                         'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500050K4-3.htm'),
     # P.A. 104-0674 (HB 4700), read on ftp.ilga.gov 14 Dec 2026: strikes
     # supportive living facilities from the APS Act's list of places that are
     # not a "domestic living situation" (320 ILCS 20/2(d)(9)) and adds assisted
@@ -5622,7 +5634,7 @@ GUIDES = [
         "bridge": ("Naming who decides your parent&rsquo;s medical care is a "
                "different question from knowing what kind of care they "
                "actually need right now."),
-        "reviewed": "2026-12-13",
+        "reviewed": "2026-12-19",
         "listed": "2026-11-17",
         "title": "Illinois Advance Directive Forms and Health Care Power of Attorney",
         "h1": "Does my parent need a power of attorney for health care in Illinois?",
@@ -5646,7 +5658,8 @@ GUIDES = [
         "sources": srcs("idph_adv_directives", "ilaging_adv_directives",
                         "ilaging_legal_assistance", "idph_poa_form",
                         "lac_how_we_help", "lac_eligible",
-                        "ilcs_sos_34"),
+                        "ilcs_sos_34", "ilcs_poa_4_5_1", "ilcs_poa_4_10",
+                        "ilcs_probate_4_3"),
         "body": [
             ("The four advance directives Illinois recognizes", [
                 "<p>The Illinois Department of Public Health describes four "
@@ -5719,14 +5732,19 @@ GUIDES = [
                 "<li>Optionally, which of two statements about "
                 "life-sustaining treatment fits your parent&rsquo;s wishes, "
                 "and any limits they want to put on the agent</li>"
-                "<li>One adult witness who is not the agent or a successor "
-                "agent; not related to your parent or to the agents by blood, "
-                "marriage or adoption; not your parent&rsquo;s physician, "
-                "advanced practice registered nurse, dentist, podiatric "
+                "<li>One witness, at least 18 years old. Illinois law (755 ILCS "
+                "45/4-5.1) says none of these may witness it: the agent or a "
+                "successor agent; a parent, sibling or descendant of your "
+                "parent or of any agent or successor agent, or the spouse of "
+                "one of them, whether by blood, marriage or adoption; your "
+                "parent&rsquo;s attending physician, advanced practice "
+                "registered nurse, physician assistant, dentist, podiatric "
                 "physician, optometrist or psychologist, or a relative of one; "
-                "and not an owner or operator (or a relative of one) of the "
-                "health care facility where your parent is a patient or "
-                "resident</li></ul>",
+                "and an owner or operator of a health care facility where your "
+                "parent is a patient or resident, or a relative of one. For a "
+                "corporate operator that includes its directors and executive "
+                "officers, but not other employees such as social workers or "
+                "nurses</li></ul>",
                 "<p>The form&rsquo;s own instructions say: &ldquo;There is no "
                 "need to have the form notarized.&rdquo; Once it is signed, "
                 "they say to give a copy to the agent and to each successor "
@@ -5844,6 +5862,44 @@ GUIDES = [
                 "We Help page</a>, which goes to Illinois Legal Aid Online, or "
                 "call <strong>312-341-1070</strong>; it says &ldquo;we do not "
                 "accept requests for assistance by email&rdquo;.</p>",
+            ]),
+            ("What the free form does not do, and when to ask a lawyer", [
+                "<p>The state&rsquo;s short form gives the agent wide power. In "
+                "the words of the form set out in Illinois law (755 ILCS "
+                "45/4-10), the grant &ldquo;is intended to be as broad as "
+                "possible so that my agent will have the authority to make any "
+                "decision I could make to obtain or terminate any type of "
+                "health care, including withdrawal of nutrition and hydration "
+                "and other life-sustaining measures.&rdquo; Your parent can "
+                "narrow it: the form offers two optional statements about "
+                "life-sustaining treatment, of which your parent may choose "
+                "one, and a section headed &ldquo;SPECIFIC LIMITATIONS TO MY "
+                "AGENT'S DECISION-MAKING AUTHORITY&rdquo;, where the form "
+                "says your parent may limit the agent&rsquo;s powers or "
+                "&ldquo;prescribe special rules&rdquo; in their own words.</p>",
+                "<p>The form covers health care only. Bills, bank accounts and "
+                "property need a separate document; see "
+                '<a href="/guides/illinois-power-of-attorney-for-property/">'
+                "Power of Attorney for Property in Illinois, Explained</a>. "
+                "Your parent does not have to use the state form at all: its "
+                "own notice says any other document &ldquo;must be executed by "
+                "you, designate an agent who is over 18 years of age and not "
+                "prohibited from serving as your agent, and state the "
+                "agent's powers, but it need not be witnessed or conform in "
+                "any other respect to the statutory health care power.&rdquo; "
+                "The same notice adds: &ldquo;If you have questions about the "
+                "use of any form, you may want to consult your physician, "
+                "other health care provider, and/or an attorney.&rdquo;</p>",
+                "<p>None of the free state forms is a will, and a will has "
+                "stricter signing rules than the one witness and no notary of "
+                "the health care form. Under the Probate Act (755 ILCS 5/4-3), "
+                "&ldquo;Every will shall be in writing, signed by the testator "
+                "or by some person in his presence and by his direction and "
+                "attested in the presence of the testator by 2 or more "
+                "credible witnesses.&rdquo; Legal Aid Chicago&rsquo;s "
+                "eligibility page lists probate (wills and estates) among the "
+                "matters it does not handle, while saying it does do powers of "
+                "attorney.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>None of this decides what kind of care is right for your "
