@@ -936,6 +936,23 @@ SRC = {
     # (owner's rule of 15 Dec 2026 on official sites).
     "mg_family_senior": ('Village of Morton Grove \u2014 Family and Senior Services',
                          'https://mortongroveil.org/family-and-senior-services/'),
+    # Glenview who-to-call (ESCG worker ACQ-1307, 19 Dec 2026): each office's
+    # own page for its own services, contacts and eligibility, read that day
+    # (owner's rule of 15 Dec 2026 on official sites).
+    "glv_senior": ('Village of Glenview \u2014 Senior Services',
+                   'https://www.glenview.il.us/625/Senior-Services'),
+    "nft_financial": ('Northfield Township \u2014 Financial Assistance and Dial-A-Ride',
+                      'https://northfieldtownship.com/financial-assistance/'),
+    "nft_about": ('Northfield Township \u2014 What is Township Government?',
+                  'https://northfieldtownship.com/what-is-township-government/'),
+    "nft_pantry": ('Northfield Township \u2014 Food Pantry',
+                   'https://northfieldtownship.com/food-pantry/'),
+    "maine_ga": ('Maine Township \u2014 General Assistance, Senior Disabled Advocate and SHIP',
+                 'https://www.mainetown.com/departments/general_assistance/index.php'),
+    "maine_map": ('Maine Township \u2014 Township map and boundaries',
+                  'https://www.mainetown.com/community/township_map.php'),
+    "glpl_access": ('Glenview Public Library \u2014 Accessibility Services',
+                    'https://glenviewpl.org/accessibility/'),
     "idoa_ombudsman_regions": ('Illinois Department on Aging — Regional Long-Term Care Ombudsman Program contact list',
                                'https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html'),
     # Who to call in Evanston, 2026-11-29.
@@ -25012,6 +25029,183 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "glenview-who-to-call",
+        "bridge": ("A Glenview office can lend a walker or arrange a taxi coupon; "
+                   "it cannot tell you how much daily help your parent now needs."),
+        "reviewed": "2026-12-19",
+        "title": "Who to Call in Glenview When a Parent Needs Help",
+        "h1": "Who to call in Glenview when an older parent needs help",
+        "desc": ("Public offices for Glenview families with an older parent: "
+                 "Village Senior Services, Northfield and Maine Townships, the "
+                 "Senior HelpLine and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For most first questions in Glenview, start with "
+                   "the Village&rsquo;s Senior Services, (847) 904-4366.</strong> "
+                   "Its Senior Services Coordinator works on the main floor of "
+                   "Village Hall, 2500 East Lake Avenue, from 8:30 a.m. to 3:30 "
+                   "p.m., Monday to Friday, and the Village lists counseling, "
+                   "care management for older people living at home, help with "
+                   "Medicare and benefits, and an equipment loan closet among "
+                   "its services. The Illinois Department on Aging&rsquo;s Senior "
+                   "HelpLine, 1-800-252-8966, Monday to Friday 8:30 a.m. to 5:00 "
+                   "p.m., links people 60 and older and their caregivers to "
+                   "local services. Most of Glenview is in Northfield Township, "
+                   "847-724-8300; the part of Glenview inside Maine "
+                   "Township&rsquo;s boundaries is served by Maine Township, "
+                   "847-297-2510. For suspected abuse, neglect or exploitation "
+                   "of an older person living in the community, the statewide, "
+                   "24-hour Adult Protective Services Hotline is 1-866-800-1409; "
+                   "for a parent in a nursing home, the state&rsquo;s line is the "
+                   "Illinois Department of Public Health&rsquo;s Nursing Home "
+                   "Complaint Hotline, 1-800-252-4343."),
+        "sources": srcs("glv_senior", "nft_about", "nft_financial",
+                        "nft_pantry", "maine_map", "maine_ga", "glpl_access",
+                        "nssc_caregiver", "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>Village of Glenview Senior Services.</strong> The "
+                "Village says it works with North Shore Senior Center on several "
+                "specialized services for older adults and their families. Its "
+                "Senior Services Coordinator is on the main floor of Village "
+                "Hall, 2500 East Lake Avenue, from 8:30 a.m. to 3:30 p.m., "
+                "Monday to Friday, unless otherwise posted; the phone is "
+                '<a href="tel:+18479044366">(847) 904-4366</a>. Among the '
+                "services the Village lists are &ldquo;Care management for older "
+                "individuals living independently at home&rdquo;, counseling for "
+                "older adults and their families, support groups, help with "
+                "Medicare, health insurance and benefit programs, and "
+                "&ldquo;Screening and counseling for those considering moving to "
+                "a nursing home&rdquo;.</p>",
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+                "<p><strong>Which township.</strong> Northfield Township says it "
+                "represents &ldquo;most of Northbrook, Glenview and part of "
+                "Northfield&rdquo;; its office is at 2550 Waukegan Road, Glenview, "
+                '<a href="tel:+18477248300">847-724-8300</a>. Maine Township gives '
+                "its boundaries as Mt. Prospect Avenue on the west, Central Road "
+                "on the north, Harlem Avenue on the east and Devon Avenue on the "
+                "south, and says they include parts of Glenview; its office is at "
+                "1700 Ballard Road, Park Ridge, "
+                '<a href="tel:+18472972510">847-297-2510</a>.</p>',
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>The Department on Aging says: &ldquo;To report suspected "
+                "abuse, neglect, exploitation of and self-neglect of an older "
+                "person, call the statewide, 24-hour Adult Protective Services "
+                'Hotline&rdquo;: <a href="tel:+18668001409">1-866-800-1409</a>. '
+                "On the same page it says APS covers &ldquo;adults age 60 or older, "
+                "and adults age 18-59 with disabilities living in the "
+                "community&rdquo;. For a parent who lives in a nursing facility, "
+                "the Department&rsquo;s Report Abuse page says to call the "
+                "Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and Family "
+                "Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in suburban Cook County, the Department&rsquo;s list of "
+                "regional Long-Term Care Ombudsman programs gives Legal Aid "
+                'Chicago, <a href="tel:+18884018200">(888) 401-8200</a>, for '
+                "&ldquo;Suburban Cook County (Except the City of Evanston)&rdquo;.</p>",
+            ]),
+            ("Your parent needs help to keep living at home", [
+                "<p><strong>Equipment to borrow.</strong> The Village says: "
+                "&ldquo;Glenview seniors are able to borrow equipment for three "
+                "months at no charge.&rdquo; Its list includes canes, walkers, "
+                "wheelchairs, commodes, a raised toilet seat with arms, and bath "
+                "and transfer benches. Call "
+                '<a href="tel:+18479044366">(847) 904-4366</a> to check what is '
+                "available and to reserve an item.</p>",
+                "<p><strong>Taxi fares.</strong> Northfield Township&rsquo;s "
+                "Dial-A-Ride gives discount taxi coupons to income-eligible "
+                "residents 65 and older, and to income-eligible residents 18 and "
+                "older with permanent disabilities, for trips to "
+                "&ldquo;vital services, such as medical, nutritional services and "
+                "access to employment.&rdquo; The township says the discount comes "
+                "off the metered fare and that &ldquo;Travel is not restricted to "
+                "within the Northfield Township boundaries.&rdquo; Ask on "
+                '<a href="tel:+18477248300">847-724-8300</a>.</p>',
+                "<p><strong>Library books at home.</strong> The Glenview Public "
+                "Library&rsquo;s Homebound Delivery Service is for &ldquo;adult "
+                "residents of Glenview who are confined to their homes and are "
+                "unable to visit the Glenview Public Library due to a permanent "
+                "or temporary disability or illness.&rdquo; A library volunteer "
+                "brings and collects materials every four weeks; to register, "
+                '<a href="tel:+18477297500">847-729-7500</a>, extension 2618.</p>',
+                "<p><strong>A break for the family caregiver.</strong> North "
+                "Shore Senior Center offers respite for a caregiver looking "
+                "after an older adult; among its conditions, the person cared "
+                "for must &ldquo;reside in Evanston, or the townships of Maine, "
+                "New Trier, Niles, or Northfield&rdquo; and have had a care "
+                "coordination assessment with the center in the past 12 months. "
+                "The center says respite &ldquo;can be in-home assistance, adult "
+                "day service for people living with memory loss, or a brief "
+                "stay in a nursing facility.&rdquo; Its Caregiver Support line is "
+                '<a href="tel:+18477846041">847-784-6041</a>, or '
+                "caregiversupport@nssc.org.</p>",
+            ]),
+            ("Money, housing and insurance questions", [
+                "<p><strong>Help with property tax or rent.</strong> The "
+                "Village&rsquo;s 2027 Senior Housing Assistance Program is "
+                "&ldquo;designed to help eligible Glenview residents with their "
+                "property taxes or rent.&rdquo; To qualify, the Village says a "
+                "recipient must be at least 62 and have lived in the Village for "
+                "at least two years, with income below $23,940 for one person or "
+                "$32,460 for two. Completed applications with all their documents "
+                "are accepted until 4:30 p.m. on Friday, February 19, 2027; "
+                "questions and in-person appointments on "
+                '<a href="tel:+18479044366">(847) 904-4366</a>.</p>',
+                "<p><strong>Northfield Township.</strong> The township runs "
+                "general and emergency financial assistance and a one-time "
+                "energy cost relief payment for low-income households, by "
+                "appointment in person or by phone on "
+                '<a href="tel:+18477248300">847-724-8300</a>. Its food pantry is '
+                "for township residents facing food insecurity, who apply with "
+                "an intake form, photo ID showing an address in the township and "
+                "proof of residence; questions to 847-724-8300, extension "
+                "105.</p>",
+                "<p><strong>Maine Township.</strong> For a parent who lives in the "
+                "part of Glenview inside Maine Township, the township says its "
+                "Senior Disabled Advocate &ldquo;acts as a clearing house for "
+                "programs sponsored not only by the township, but also by the "
+                "state, county, and local government.&rdquo; It also says &ldquo;A "
+                "trained Senior Health Insurance Program (SHIP) representative "
+                "can answer questions on health insurance benefits and coverage, "
+                "particularly Medicare, Medicare Supplements, and Long Term Care "
+                "Insurance.&rdquo; Its General Assistance line is "
+                '<a href="tel:+18472972510">847-297-2510</a>, extension 236.</p>',
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices nearby, see "
+                '<a href="/guides/morton-grove-who-to-call/">who to call in '
+                'Morton Grove</a>, <a href="/guides/skokie-who-to-call/">who to '
+                'call in Skokie</a> and <a href="/guides/evanston-who-to-call/">who '
+                "to call in Evanston</a>. Numbers, hours and income limits are as "
+                "printed on each office&rsquo;s own page on 19 December 2026; "
+                "offices can change them, so the sources below link to each "
+                "page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
 ]
 
 
@@ -25385,10 +25579,18 @@ RELATED = {
         "evanston-who-to-call",
         "illinois-benefit-access-program",
         "morton-grove-who-to-call"],
+    # Glenview who-to-call (ESCG worker ACQ-1307, 19 Dec 2026).
+    "glenview-who-to-call": [
+        "morton-grove-who-to-call",
+        "skokie-who-to-call",
+        "illinois-elder-abuse-reporting"],
+    # 19 Dec 2026 (ESCG worker ACQ-1307): the Glenview page, next door,
+    # replaces illinois-elder-abuse-reporting here (the build's RELATED check
+    # confirms that guide keeps its inbound links).
     "morton-grove-who-to-call": [
         "skokie-who-to-call",
         "evanston-who-to-call",
-        "illinois-elder-abuse-reporting"],
+        "glenview-who-to-call"],
     "evanston-who-to-call": [
         "illinois-parent-unsafe-driving-family-report",
         "skokie-who-to-call",
@@ -25861,9 +26063,11 @@ RELATED = {
         "hospice-in-assisted-living-illinois"],
     # Who to call in Illinois, ported 2026-12-08 (ESCG worker ACQ-751): named
     # from the Evanston who-to-call page and the care facility complaint guide.
+    # 19 Dec 2026 (ESCG worker ACQ-1307): Glenview replaces Morton Grove here;
+    # Morton Grove keeps its links from the Skokie and Glenview pages.
     "illinois-who-to-call": [
         "evanston-who-to-call",
-        "morton-grove-who-to-call",
+        "glenview-who-to-call",
         "skokie-who-to-call"],
     # Medicaid renewal, ported 2026-12-09 (ESCG worker ACQ-796): named from the
     # Medicaid long-term care and pending-application guides.
@@ -26515,6 +26719,11 @@ CARDS = {
         "Who to call in Skokie when a parent needs help",
         "Village human services, Niles Township, the state Senior HelpLine "
         "and abuse reporting, with each office's own number."),
+    "glenview-who-to-call": (
+        "Getting oriented",
+        "Who to call in Glenview when a parent needs help",
+        "Village senior services, Northfield and Maine Townships, the state "
+        "Senior HelpLine and abuse reporting, with each office's own number."),
     "morton-grove-who-to-call": (
         "Getting oriented",
         "Who to call in Morton Grove when a parent needs help",
@@ -27335,7 +27544,8 @@ SOURCING_BODY = [
         "U.S. Department of Housing and Urban Development and the Consumer "
         "Financial Protection Bureau for federal housing-loan rules, the "
         "Illinois statutes, the City of Evanston, the Village of Skokie, the Village of "
-        "Morton Grove, Niles Township and the Housing Authority of "
+        "Morton Grove, the Village of Glenview, Niles Township, Northfield "
+        "Township, Maine Township, the Glenview Public Library and the Housing Authority of "
         "Cook County, North Shore Senior Center for its own programs and "
         "contacts, plus the CareScout Cost of Care Survey for typical "
         "prices. A check in the site&rsquo;s build refuses any other website "
