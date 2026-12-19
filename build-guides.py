@@ -26038,8 +26038,11 @@ RELATED = {
         "independent-living-evanston",
         "levels-of-senior-care-explained",
         "check-illinois-inspection-records"],
+    # 18 Dec 2026 (ESCG worker ACQ-411): the family caregiver support guide
+    # replaces illinois-community-care-program here (the body already links it;
+    # it keeps 5 other inbound links).
     "illinois-hire-family-member-caregiver": [
-        "illinois-community-care-program",
+        "illinois-family-caregiver-support-program",
         "illinois-home-caregiver-background-check",
         "home-care-or-assisted-living-illinois"],
     # 14 Dec 2026 (ESCG worker ACQ-972, merge of main): the move-in specials
@@ -26923,9 +26926,11 @@ CARDS = {
     "illinois-family-caregiver-support-program": (
         "Staying at home",
         "Is there help for the caregiver, not just the parent?",
-        "Illinois funds respite, counseling and training for the person "
-        "doing the caring, delivered through a local Caregiver Resource "
-        "Center — what it covers, and what it does not say."),
+        # 18 Dec 2026 (ESCG worker ACQ-411, reader check): the program, not
+        # each service, is what Illinois funds; it connects caregivers to them.
+        "Illinois funds a program that connects the person doing the caring "
+        "to respite, counseling and training through a local Caregiver "
+        "Resource Center — what it covers, and what it does not say."),
     "illinois-senior-health-insurance-program": (
         "Medicare",
         "Free help choosing a Medicare plan in Illinois",
