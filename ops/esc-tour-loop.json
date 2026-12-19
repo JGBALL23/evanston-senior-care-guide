@@ -583,19 +583,19 @@
    "found_utc": "2026-12-19T18:32Z"
   },
   {
-   "id": "ACQ-1409",
+   "id": "ACQ-1410",
    "task": "Verify the corrections to new-year-changes-older-parents-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:new-year-changes-older-parents-illinois:83b3131",
+   "key": "verify:new-year-changes-older-parents-illinois:935ec5f",
    "priority": 1,
-   "evidence": "commit 83b3131 on claude/january-2027-changes-20261219",
+   "evidence": "commit 935ec5f on claude/january-2027-changes-20261219",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-19T19:08Z"
+   "found_utc": "2026-12-19T19:11Z"
   }
  ],
  "completed": [
@@ -36940,6 +36940,28 @@
     "ref": "ops/reviews/new-year-changes-older-parents-illinois.md"
    },
    "done_utc": "2026-12-19T19:08Z"
+  },
+  {
+   "id": "ACQ-1409",
+   "task": "Verify the corrections to new-year-changes-older-parents-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:new-year-changes-older-parents-illinois:83b3131",
+   "priority": 1,
+   "evidence": "commit 83b3131 on claude/january-2027-changes-20261219",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-19T19:08Z",
+   "result": "Reader checked 83b3131: every changed sentence in scope except the answer box's spousal-allowance sentence (once-only rule belongs to the CSRA only). Reopened; fixed in 935ec5f with the reader's sentence; final check queued.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/new-year-changes-older-parents-illinois.md"
+   },
+   "done_utc": "2026-12-19T19:11Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -36950,7 +36972,7 @@
   "picked": "none",
   "why": "Worked: planned distribution and partnerships (+0, no new evidence), lab look on objectives (no new project), ledger MODEL updated; stopped: no-worthwhile-work; resume: next Search Console read or 24 Dec reads"
  },
- "last_verified_action": "ACQ-1408 done 2026-12-19T19:08Z: Independent reader reviewed new-year-changes-older-parents-illinois at 03db549: 9 quotations, 28 claims, 7 scope defects, 8 corrections; Verdict: publish-ready…",
+ "last_verified_action": "ACQ-1409 done 2026-12-19T19:11Z: Reader checked 83b3131: every changed sentence in scope except the answer box's spousal-allowance sentence (once-only rule belongs to the CSRA only). Reopened;…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38009,15 +38031,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSePdF7ueLrr3eM1J2G",
-   "utc": "2026-12-19T19:09Z",
+   "utc": "2026-12-19T19:12Z",
    "since_utc": "2026-12-19T18:41Z",
    "stock_ready_start": 106,
    "time_s": {
-    "tasks": 1578,
+    "tasks": 1758,
     "planning": 52,
     "lab": 43
    },
-   "mark_utc": "2026-12-19T19:08:53Z",
+   "mark_utc": "2026-12-19T19:11:53Z",
    "deliverables": [
     "review_packet:ops/reviews/senior-living-adviser-who-pays-illinois.md",
     "verification:ops/reviews/senior-living-adviser-who-pays-illinois.md",
@@ -38026,12 +38048,13 @@
     "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md",
     "lab:markets built pr:429",
     "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md",
-    "review_packet:ops/reviews/new-year-changes-older-parents-illinois.md"
+    "review_packet:ops/reviews/new-year-changes-older-parents-illinois.md",
+    "verification:ops/reviews/new-year-changes-older-parents-illinois.md"
    ],
-   "productive_min": 3,
+   "productive_min": 7,
    "current": {
-    "what": "ACQ-1409",
-    "since_utc": "2026-12-19T19:08Z"
+    "what": "ACQ-1410",
+    "since_utc": "2026-12-19T19:11Z"
    }
   },
   "monitor": {
