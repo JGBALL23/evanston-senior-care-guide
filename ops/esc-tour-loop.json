@@ -36657,10 +36657,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-19T17:13Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: one lab look (search-demand, Illinois Medicare results page, no build); stopped: no-worthwhile-work; resume: 18:55Z Search Console sweep"
+  "utc": "2026-12-19T17:45Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (payload: Search Console read of 16 Dec, already recorded)",
+  "picked": "none worked; ACQ-848, ACQ-1009, ACQ-1390 still waiting (#426 open)",
+  "why": "Worked: lab look on competitors (placement advisors), owner decision recorded privately, two lanes planned +0; stopped: no-worthwhile-work; resume: 18:55Z sweep or #426 merge"
  },
  "last_verified_action": "ACQ-1397 done 2026-12-19T16:21Z: Verdict: #423 cannot be cut again on main without changing a sentence. Checked 19 Dec 16:3xZ against main: skokie-who-to-call already carries main's verified A…",
  "last_stop": {
@@ -37720,21 +37720,139 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdXErLDMmfRRrHcWJK",
-   "utc": "2026-12-19T17:45Z",
-   "since_utc": "2026-12-19T17:41Z",
-   "stock_ready_start": 106,
-   "productive_min": 2,
-   "time_s": {
-    "lab: nothing found": 252,
-    "planning": 7
-   },
-   "mark_utc": "2026-12-19T17:45:19Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdXErLDMmfRRrHcWJK",
+    "start_utc": "2026-12-19T17:41Z",
+    "end_utc": "2026-12-19T17:45Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (payload: Search Console read of 16 Dec, already recorded)",
+    "time_by_kind": {
+     "lab: nothing found": 4,
+     "planning": 0,
+     "close": 1
+    },
+    "helper": {
+     "calls": 22,
+     "chars": 67126,
+     "status_calls": 0,
+     "status_chars": 0,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 2
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 44 the": 2
+    },
+    "procedure": {
+     "core": "4",
+     "annexes": [
+      "keep"
+     ],
+     "annex_chars": 5857
+    },
+    "outcome": "Worked: lab look on competitors (placement advisors), owner decision recorded privately, two lanes planned +0; stopped: no-worthwhile-work; resume: 18:55Z sweep or #426 merge",
+    "done": 0,
+    "changed": 4,
+    "tasks": "none worked; ACQ-848, ACQ-1009, ACQ-1390 still waiting (#426 open)",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-19T18:55Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 2.3,
+    "budget_used_hours_7d": 18.3,
+    "productive_min": 2,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "class": "searched-nothing",
+    "stop": {
+     "reconsidered": "the business's binding constraint is unchanged since this morning: about 3 qualified visits a day, 0 tour requests, and almost no outside links to the local-intent pages (ledger LOCAL-INTENT). Every approach in the ledger was read: the running ones (ANSWER-TO-PLACEMENT, TOWN-PAGES, DISCHARGE, DIRECTORIES, ANSWER-ENGINES, TOUR-ASK, PRINTABLES, PEOPLE-WHOSE-WORK-MOVES, FAMILIES-FAR-AWAY) all have dated reads (23, 24, 26, 30 Dec) or wait for the re-cut row #426 to merge; the needs-owner ones (MODEL, COMMUNITY-NAME, LOCAL-PRESS, NEXTDOOR, OTHER-LANGUAGES) wait for Joseph; GEOGRAPHY waits for the 23 and 30 Dec Search Console reads. This session did a real outside look (lens competitors: placemen…",
+     "open": {
+      "operator stock": {
+       "basis": "low-value",
+       "why": "21 and 22 Dec are full (50 each); 23 Dec has 6. Every class in STATUS.stock.used_up gave nothing between 13 and 18 Dec, the email approach is recorded failed-hypothesis (EMAIL-OFFER, about one visit per 50-100 sends) an…"
+      },
+      "project discovery": {
+       "basis": "owner-approval",
+       "why": "The lab look of this session (competitors) found one candidate that needs Joseph (a family page on how free placement services are paid; it touches how the guide may earn) and two already running or needing his fee and …"
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "All eight lanes were planned at 16:22-16:24Z today; this session planned partnerships and distribution again (+0 each). The evidence the lanes name (Search Console read of 16 Dec, scoreboard, map items) has not changed …"
+      },
+      "backlog discovery": {
+       "basis": "needs-evidence",
+       "why": "The fallback avenues and 991 frontier questions are explored; the frontier is not due and holds no open question; new evidence (a read, a reply, a merge of #426) is what reopens them."
+      }
+     }
+    },
+    "considered": "event waits: #424 merged but the re-cut row #426 is open, so ACQ-1390 stays waiting; ACQ-848 and ACQ-1009 wait on the supervising session and the package. Plan: partnerships +0, distribution +0 (same evidence as the 16:24 pass). Lab lens competitors: outside look done, one owner decision (private table row of 19 Dec). Stock: not screened (all classes used up 13-18 Dec, no reopen condition). Frontier not due. Package done today.",
+    "resume_when": "the sweep angle search-console at 18:55Z, a merge of #426, a new Search Console read, or the owner's answer on the private-table decisions",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-19T17:45Z",
+      "run": "cse_014eaiSdXErLDMmfRRrHcWJK",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "competitors",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "objectives"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 3,
+     "empty_minutes": 3,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens objectives",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdSdnh2f6vbxP6drrN",
     "start_utc": "2026-12-19T17:11Z",
@@ -46660,101 +46778,10 @@
     },
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScSmSgLR9gjdb4AHnL",
-    "start_utc": "2026-12-16T17:11Z",
-    "end_utc": "2026-12-16T17:24Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-09)",
-    "time_by_kind": {
-     "tasks": 11,
-     "planning": 2,
-     "close": 0
-    },
-    "helper": {
-     "calls": 37,
-     "chars": 80056,
-     "status_calls": 3,
-     "status_chars": 41511,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "outreach",
-      "review"
-     ],
-     "annex_chars": 27685
-    },
-    "outcome": "Worked: acted on two office answers (1a no source, 1b watch, Maine Twp fact kept), PR #367 Medicaid-pending case-status step reader-verified, Thu 17 Dec operator list by purpose; stopped: no-worthwhile-work; resume: lens channels 18:30Z",
-    "done": 4,
-    "changed": 6,
-    "tasks": "ACQ-1197 done; ACQ-1198 done (PR #367); ACQ-1199 done (reopened scope, corrected 79dde4b); ACQ-1200 done (corrections verified)",
-    "next": "no",
-    "wake_minutes": 66,
-    "next_due_utc": "2026-12-16T18:30Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.2,
-    "budget_used_hours_7d": 28.2,
-    "productive_min": 8,
-    "deliverables": [
-     "verdict:ops/research/office-answers-2026-12-16.md",
-     "verification:ops/reviews/live/illinois-medicaid-pending-nursing-home.md",
-     "verification:ops/reviews/live/illinois-medicaid-pending-nursing-home.md",
-     "pr:#367"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready tasks: ACQ-1197 done, follow-ups ACQ-1198-1200 done; sweep operator-next done (+0, NEXT.md rewritten); plan not due (no plannable lane); fallback resting until 19:17Z after three empty looks at 16:04Z; frontier not due; projects none due; stock 187 of 150, not due; package cut done today, next 17 Dec 14:00Z; monitor done 09:13Z, not due; step 8: no new evidence-backed item beyond the 187 ready",
-    "resume_when": "project discovery lens channels due 18:30Z (Make starts the next session)",
-    "sweep_due_left": [],
-    "sessions_24h": 18,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 187,
-     "ready_end": 187,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 1,
-     "empty_minutes": 4,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-19T17:13Z",
+   "written_utc": "2026-12-19T17:45Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -73764,5 +73791,5 @@
   },
   "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
  },
- "next_discovery": "Next: search-console sweep 18:55Z (a read newer than 17 Dec, query rows for the unsafe-driving guide), monitor 20:43Z; lab lens competitors if new evidence. #420-#422 and #426-#428 wait in the daily package; stock 44 short for 23 Dec until the new town pages are live. Waiting on Joseph: MODEL and the other needs-owner ledger entries in the private table."
+ "next_discovery": "Next: sweep angle search-console at 18:55Z; ACQ-1390 opens when the re-cut row #426 merges; placement reads 24 and 26 Dec; Search Console reads 23 and 30 Dec. Waiting on Joseph: the revenue-model decisions and the new competitors row in the private table (line A open or not)."
 }
