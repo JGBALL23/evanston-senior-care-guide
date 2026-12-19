@@ -449,6 +449,24 @@
    "priority": 2,
    "found_utc": "2026-12-18T12:23Z",
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
+  },
+  {
+   "id": "ACQ-1390",
+   "task": "Make two pull requests that each add a guide or a source mergeable one after the other without a second cut by hand. Today each such pull request edits the same lines by hand: the sentence on the sourcing page that names the publishers; lists of related guides and srcs(...) lists on shared pages; pinned lists of slugs and counts in check-guides.js. Find every such place (the pull requests #394 to #423 show them) and choose per place, with the reason: (a) the build or the test derives it from each guide's or source's own entry (a field or flag on that entry), or (b) it stays by hand. No sentence, figure, title or source of any page changes. No check is weakened: where a pinned list is a guard, the guard stays (for example the entry carries the flag and the test compares page and flag); every changed test is named under Tests changed. If the better answer is a change of procedure rather than of the build (for example the day's list-touching pull requests built in a row on one branch, as the publish batch already does), write that as a proposal for the supervising session in ops/improve/proposals/ instead.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "tool:build-shared-lists",
+   "priority": 2,
+   "evidence": "ops/GOVERNANCE.md, 19 December 2026 (later). Package #424 (19 Dec) took 15 pull requests and left 15 out for colliding with one inside it. In a scratch clone none of the 15 merged with main plus #424; 11 of the 15 met in a line both sides had changed, among them the publishers' sentence (#405, #406, #420, #422), related-guide lists (#417, #421), a srcs() list (#395) and pinned lists or counts in check-guides.js (#394, #400, #414).",
+   "expected_tour_acquisition_value": "finished, verified pages reach families the day they are finished instead of a day later after a second cut by hand; the daily re-cut work ends",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (review pull request); the supervising session merges with the package",
+   "done_when": "python3 build-guides.py writes every file of _dist byte for byte as before the change (the proof that no page changed); every suite passes; the review pull request lists each shared place with what now writes it, and each place left by hand with the reason; a rehearsal in a scratch clone shows two new-guide pull requests cut from the same main merging one after the other without a conflict in a source file. Or: the proposal file, with the same rehearsal as its evidence.",
+   "status": "ready",
+   "found_utc": "2026-12-19T14:18Z"
   }
  ],
  "completed": [
