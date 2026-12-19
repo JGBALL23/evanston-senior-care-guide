@@ -36886,9 +36886,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdsP58kRHKS8BQwg5E",
-   "utc": "2026-12-19T02:26Z",
+   "utc": "2026-12-19T02:28Z",
    "since_utc": "2026-12-19T02:26Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "productive_min": 1,
+   "time_s": {
+    "planning": 148
+   },
+   "mark_utc": "2026-12-19T02:28:28Z"
   },
   "monitor": {
    "last_utc": "2026-12-18T20:31Z"
@@ -46491,9 +46496,9 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-18T14:38Z",
-    "next_check_utc": "2026-12-19T02:38Z",
-    "last_result": "18 Dec 14:4xZ: main still at bded404 (merge of #385, 17 Dec), the commit quotecheck --all was run on at 02:37Z; no guide changed since, so no new NOT FOUND can exist. +0.",
+    "last_checked_utc": "2026-12-19T02:28Z",
+    "next_check_utc": "2026-12-19T14:28Z",
+    "last_result": "19 Dec 02:4xZ: main moved bded404 -> 25d2e8b (18 Dec package #386-#390 via #392). quotecheck on the 11 guides it changed: 352 quotations, 352 FOUND, 0 NEAR, 0 NOT FOUND; one term NOT FOUND ('no longer improving' in fide-snp) is a related-guide blurb, not a sourced claim. All 11 have pre-merge revie…",
     "last_added": 0
    },
    {
@@ -46650,6 +46655,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-19T02:28Z live-accuracy +0: 19 Dec 02:4xZ: main moved bded404 -> 25d2e8b (18 Dec package #386-#390 via #392). quotecheck on the 11 guides it changed: 352 quotations, 352 FOUND, 0 NEAR, 0 …",
    "2026-12-19T00:56Z publish-ready +0: 19 Dec 00:58Z: only qualifying page licensed-assisted-living-near-evanston-idph-list is in open Publish batch PR #384 (head 449b00f, open); drafts text unchang…",
    "2026-12-19T00:56Z draft-review +0: 19 Dec 00:58Z: drafts (b54920f) vs main (25d2e8b) slugs: 1 drafts-only page, licensed-assisted-living-near-evanston-idph-list, packet ends 'Corrections verifie…",
    "2026-12-18T18:55Z search-console +0: 18 Dec 18:5xZ: the session's launch payload carries Make's Search Console read of 16 Dec 19:11Z (period 16 Nov-13 Dec), the same read already in scoreboard.sea…",
@@ -46708,8 +46714,7 @@
    "2026-12-15T01:24Z asset-gaps +0: 15 Dec: checked the Search Console query rows of the latest read (period ending 6 Dec, in the fire payload) against the 131 guides on main and DEMAND.md: every…",
    "2026-12-14T19:57Z operator-next +0: 14 Dec ~20:00Z: Monday's block shipped (39 sent, 0 bounces, per the supervising session's RESULT line). Tuesday 15 Dec consolidated into one ordered list of 50…",
    "2026-12-14T17:13Z competitor-gaps +0: 14 Dec 2026: candidates from the routine payload's Search Console read (9 Nov-6 Dec): does-medicare-pay-for-senior-care 1479 impr, va-caregiver-support-program…",
-   "2026-12-14T17:13Z freshness +1: 14 Dec 2026: grepped main _dist guides for 2026 dollar figures without a 2027 counterpart and checked them against CMS CMCS bulletin 24 Nov 2026 (cib11242026.p…",
-   "2026-12-14T14:40Z publish-ready +0: 14 Dec 14:40Z: the only drafts-only page, dementia-evenings-getting-harder-illinois (counts line, publish-ready after corrections, Corrections verified), is in…"
+   "2026-12-14T17:13Z freshness +1: 14 Dec 2026: grepped main _dist guides for 2026 dollar figures without a 2027 counterpart and checked them against CMS CMCS bulletin 24 Nov 2026 (cib11242026.p…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
