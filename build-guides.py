@@ -741,6 +741,12 @@ SRC = {
                           'https://www.cms.gov/medicare/provider-enrollment-and-certification/certificationandcomplianc/downloads/usersguide.pdf'),
     "idph_ltc_report_2025": ('Illinois Department of Public Health — Long-term Care Annual Report 2025',
                              'https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/health-care-regulation/nursing-homes/ltc-report-2025.pdf'),
+    # 18 Dec 2026 (ESCG worker ACQ-1024): Medicare's booklet on choosing a nursing
+    # home (its two Care Compare warnings) and CMS's Special Focus Facility posting.
+    "medicare_choose_nh": ('Medicare.gov \u2014 Your Guide to Choosing a Nursing Home or Other Long-Term Services & Supports (PDF)',
+                           'https://www.medicare.gov/publications/02174-your-guide-to-choosing-a-nursing-home.pdf'),
+    "cms_sff_list": ('CMS \u2014 Special Focus Facility posting with candidate list, November 2026 (PDF)',
+                     'https://www.cms.gov/files/document/sff-posting-candidate-list-november-2026.pdf'),
     "cms_five_star": ('CMS — Five-Star Quality Rating System',
                       'https://www.cms.gov/medicare/health-safety-standards/certification-compliance/five-star-quality-rating-system'),
     "cms_qso2514_nh": ('CMS — QSO-25-14-NH, Revised Long-Term Care Surveyor Guidance '
@@ -2619,7 +2625,7 @@ GUIDES = [
                    "to show you its most recent state survey. Illinois rules require it "
                    "to make the results available for residents to review, so ask "
                    "before your parent becomes one."),
-        "sources": srcs("mcompare", "cms_five_star", "cms_five_star_tug", "idoa_ombudsman", "idph_nh", "idph_nh_quarterly", "ilcs_nh_3_210",
+        "sources": srcs("mcompare", "cms_five_star", "cms_five_star_tug", "medicare_choose_nh", "cms_sff_list", "idoa_ombudsman", "idph_nh", "idph_nh_quarterly", "ilcs_nh_3_210",
                         "ilcs_nh_aa", "ilcs_nh_a", "ilcs_nh_b", "ilcs_nh_c",
                         "ilcs_al_10", "idph_al_div", "ilcs_al_110", "iac_al_1020",
                         "ilcs_alz_15", "idph_ltc_report_2025"),
@@ -2674,6 +2680,25 @@ GUIDES = [
                 "how shifts are assigned, and how often agency staff fill in. Compare the "
                 "answers to the published figure. A community whose answers match its "
                 "data has told you something real; so has one where they do not.</p>",
+                "<p><strong>Two warnings to look for.</strong> Medicare&rsquo;s "
+                "booklet on choosing a nursing home explains two symbols on Care "
+                "Compare. Under &ldquo;Alert for abuse&rdquo;: &ldquo;If you see this "
+                "symbol next to a nursing home&rsquo;s name, it means that the nursing "
+                "home has been cited for issues related to abuse.&rdquo; Under "
+                "&ldquo;Alerts for special focus facilities&rdquo;: &ldquo;If you see "
+                "this symbol instead of a star rating, it means that the nursing home "
+                "has a history of serious quality issues.&rdquo; Search the home by "
+                "name on Care Compare and look beside its name and its rating.</p>",
+                "<p>CMS also publishes the Special Focus Facility list as a PDF, with "
+                "a table of candidates; of those, it says: &ldquo;These are nursing "
+                "homes that qualify to be selected as an SFF.&rdquo; For a family "
+                "&ldquo;considering admission to a nursing home included on this "
+                "list&rdquo;, CMS suggests you &ldquo;Ask the nursing home staff what "
+                "they are doing to improve the quality of care for residents in the "
+                "nursing home&rdquo; and &ldquo;Call your local State Ombudsman, "
+                "Administration on Aging, and local groups to find out more about the "
+                "nursing home.&rdquo; In Illinois the ombudsman is the Department on "
+                "Aging&rsquo;s program named above.</p>",
                 "<p>Note the scope limit honestly: Care Compare covers nursing homes "
                 "certified by Medicare or Medicaid. "
                 "Assisted living is licensed by the state rather than Medicare-certified, "
