@@ -25082,7 +25082,8 @@ GUIDES = [
                 "<p><strong>Help at home through a Care Coordination "
                 "Unit.</strong> DFSS says Care Coordination Units &ldquo;serve as "
                 "central access points for older adults who have intensive "
-                "long-term care needs.&rdquo; An older adult who needs in-home "
+                "long-term care needs.&rdquo; An older adult who has functional "
+                "limitations and needs in-home "
                 "services, home-delivered meals, personal care or other support "
                 "may contact the unit serving their community; the City&rsquo;s "
                 "referral page gives 312-744-4016 and "
@@ -25119,7 +25120,9 @@ GUIDES = [
                 '<a href="tel:+18445288444">1-844-528-8444</a>. '
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
-                "report.</p>",
+                "report. The Department&rsquo;s Report Abuse page adds: &ldquo;For "
+                "more information, you may also call your local Adult Protective "
+                "Services Provider Agency using our map tool.&rdquo;</p>",
                 "<p><strong>A parent in a care facility in Chicago.</strong> The "
                 "Department on Aging&rsquo;s list of regional Long-Term Care "
                 "Ombudsman programs gives the Chicago Department of Family &amp; "
@@ -25146,7 +25149,10 @@ GUIDES = [
                 "Caroline Hedger Apartments, 6400 N. Sheridan Road "
                 "(773-743-7273), and the Edgewater Satellite Senior Center, 5917 "
                 "N. Broadway (312-742-5323); the page gives each site&rsquo;s "
-                "serving time.</p>",
+                "serving time. The City says: &ldquo;Call DFSS Senior Services "
+                "with questions or to request meal reservation "
+                "information.&rdquo; The number is "
+                '<a href="tel:+13127444016">312-744-4016</a>.</p>',
                 "<p><strong>Senior centers.</strong> The City says its Regional "
                 "Senior Centers &ldquo;provide information, assessments, benefits "
                 "assistance, recreation, education, health and wellness programs "
