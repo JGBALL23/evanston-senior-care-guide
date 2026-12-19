@@ -544,6 +544,21 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-19T12:30Z"
+  },
+  {
+   "id": "ACQ-1368",
+   "task": "Review lincolnwood-who-to-call under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:lincolnwood-who-to-call",
+   "priority": 1,
+   "evidence": "build commit 982e058a on claude/lincolnwood-who-to-call (ACQ-1307)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/lincolnwood-who-to-call.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-19T12:32Z"
   }
  ],
  "completed": [
@@ -37013,7 +37028,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc3BrfGhbM3BfgiVHF",
-   "utc": "2026-12-19T12:30Z",
+   "utc": "2026-12-19T12:32Z",
    "since_utc": "2026-12-19T12:11Z",
    "stock_ready_start": 106,
    "time_s": {
@@ -37026,7 +37041,7 @@
     "review_packet:ops/reviews/glenview-who-to-call.md"
    ],
    "current": {
-    "what": "ACQ-1367",
+    "what": "ACQ-1323",
     "since_utc": "2026-12-19T12:30Z"
    }
   },
@@ -46105,9 +46120,10 @@
      416,
      417,
      420,
-     421
+     421,
+     422
     ],
-    "owner_open": 27,
+    "owner_open": 28,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-19T02:01Z",
     "last_plan_result": "19 Dec 02:0xZ: candidate was the ledger's open experiment FAMILIES-FAR-AWAY (one page for families deciding from another city). Dupes on main and drafts: tour-assisted-living-holiday-week-evanston (live, PR #290) already serves that family, plus noticed-changes-in-parent-holiday-visit and senior-li…",
