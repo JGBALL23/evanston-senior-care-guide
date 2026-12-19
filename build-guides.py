@@ -222,6 +222,17 @@ SRC = {
                       'https://hfs.illinois.gov/medicalproviders/medicaidreimbursement/supportivelivinging.html'),
     "idph_llcs_lookup": ('Illinois Department of Public Health \u2014 Facility Lookup (Assisted Living/Shared Housing Establishment), read 5 Dec 2026',
                          'https://llcs.dph.illinois.gov/s/facility-lookup'),
+    # Line D review 4 (19 Dec 2026): each community's own price pages, read that day.
+    "idph_llcs_lookup_1219": ('Illinois Department of Public Health \u2014 Facility Lookup (Assisted Living/Shared Housing Establishment), read 19 Dec 2026',
+                              'https://llcs.dph.illinois.gov/s/facility-lookup'),
+    "mather_floorplans_1219": ('The Mather (Evanston) \u2014 Floor plans (entrance fees, read 19 December 2026)',
+                               'https://thematherevanston.com/floor-plans/'),
+    "tcp_cost_1219": ('Three Crowns Park \u2014 Life Plan community cost (read 19 December 2026)',
+                      'https://www.threecrownspark.org/senior-living-community/life-plan-community-cost-evanston-il/'),
+    "trulee_plans_1219": ('Trulee Evanston \u2014 Floor plans (prices, read 19 December 2026)',
+                          'https://truleeevanston.com/floor-plans/'),
+    "trulee_care_1219": ('Trulee Evanston \u2014 Your Choice care program (read 19 December 2026)',
+                         'https://truleeevanston.com/your-choice/'),
     "idph_al_div": ('Illinois Department of Public Health \u2014 Assisted Living',
                     'https://dph.illinois.gov/topics-services/health-care-regulation/assisted-living.html'),
     # 2026-11-06, the independent-living guide's Evanston section. Each page
@@ -25415,6 +25426,40 @@ GUIDES = [
             ]),
         ],
     },
+    # Line D review 4 (owner, 19 Dec 2026: "Prepare the widened Line D community
+    # comparison pages for my review before publication."). ESCG worker
+    # ACQ-1414, cse_014eaiSdUMUTKoYwk78kDmwj. Each community's own pages read
+    # 19 Dec 2026 (ops/research/evanston-published-prices-2026-12-19.md).
+    # No Westminster Place price (standing rule).
+    {
+        "slug": "assisted-living-cost-evanston",
+        "reviewed": "2026-12-19",
+        "bridge": ("A published starting price tells you where a conversation "
+                   "begins. It cannot tell you what your parent&rsquo;s care will "
+                   "cost there."),
+        "title": "Assisted Living Cost in Evanston: What Each Community Publishes",
+        "h1": "What do Evanston's licensed assisted living communities publish about their prices?",
+        "desc": ("What each of Evanston's four licensed assisted living "
+                 "communities prints about price on its own website, read 19 Dec "
+                 "2026, and what to get in writing."),
+        "intent": "assisted living cost evanston il / evanston assisted living prices",
+        "answer": "<strong>Only one of the four prints an assisted living price on its own website.</strong> On 19 December 2026, of the four assisted living establishments that the Illinois Department of Public Health lists in Evanston, Trulee Evanston printed starting prices for assisted living and memory care; The Mather and Westminster Place printed a starting entrance fee for independent living only; Three Crowns Park printed no price. A published starting price is not a quote. This page does not rank, rate or recommend any of them.",
+        "sources": srcs("carescout", "idph_llcs_lookup_1219", "mather_floorplans_1219",
+                        "tcp_cost_1219", "trulee_plans_1219", "trulee_care_1219"),
+        "body": [
+            ("Before the figures: a starting price is not a quote", [
+                "<p>For context, the CareScout 2025 Cost of Care Survey reports an Illinois statewide median of $6,219 per month for assisted living, its monthly rate for a private, one-bedroom unit. That is not an Evanston quote. A price a community prints is a starting point for the smallest or least expensive option; what your parent would pay depends on the apartment, the care they are assessed to need and any fees, and it can change. Get a dated, written estimate.</p>",
+            ]),
+            ("What each community prints, read 19 December 2026", [
+                "<p>The four are the establishments on IDPH&rsquo;s licensing lookup with an Evanston address, in alphabetical order by the name on the state&rsquo;s record, with each community&rsquo;s own name beside it where it differs. Every figure is copied from the community&rsquo;s own website as it read on 19 December 2026; where a site printed none, it says so.</p>",
+                "<ul class=\"res__list\"><li><strong>Highlands at Westminster Place (Westminster Place)</strong><br>Assisted living: does not publish a price<br>Memory care: does not publish a price<br>Independent living on the same campus: Westminster Place&rsquo;s pricing page prints a starting entrance fee for its Independent Living homes. This guide does not repeat it, because the author works at Westminster Place; see the note below.<br>Community or move-in fee: none printed</li><li><strong>Mather Evanston (The) (The Mather)</strong><br>Assisted living: does not publish a price<br>Memory care: does not publish a price<br>Independent living on the same campus: <a href=\"https://thematherevanston.com/floor-plans/\">Its floor plans page</a> says: &ldquo;Our Entrance Fees are based on the size and location of the home you choose. They start at $734,900* and are 80% refundable&rdquo;, and it gives a maximum of 150 days for the refund. Its footnote: &ldquo;Prices effective January 1, 2026, and are subject to change without notice.&rdquo; It names a monthly fee but prints no figure for it.<br>Community or move-in fee: none printed</li><li><strong>Three Crowns Park</strong><br>Assisted living: does not publish a price<br>Memory care: does not publish a price<br>Independent living on the same campus: <a href=\"https://www.threecrownspark.org/senior-living-community/life-plan-community-cost-evanston-il/\">Its cost page</a> names three entrance fee options (90 percent, 50 percent and 0 percent refundable) and prints no amount for any of them.<br>Community or move-in fee: none printed</li><li><strong>Trulee Evanston</strong><br>Assisted living: <a href=\"https://truleeevanston.com/floor-plans/\">Its floor plans page</a>: &ldquo;Prices starting at&rdquo; $7,575 for a studio, $9,475 for one bedroom and $11,325 for two bedrooms; the page does not say per what period. <a href=\"https://truleeevanston.com/your-choice/\">Its care program page</a>: &ldquo;For just $1,850* per month, our all-inclusive Your Choice program ensures you will have access to everything you need to live comfortably in Assisted Living for one fee.&rdquo; The asterisk reads &ldquo;does not include monthly rental rate&rdquo;.<br>Memory care: Private studio, &ldquo;Prices starting at $11,750&rdquo;; the page says &ldquo;Rates listed include the cost of care for each memory care floor plan.&rdquo;<br>Independent living on the same campus: &ldquo;Prices starting at&rdquo; $7,275 for one bedroom and $9,025 for two bedrooms.<br>Community or move-in fee: none printed</li></ul>",
+                "<p><strong>A note on Westminster Place.</strong> This guide is independently developed by an employee of Westminster Place: the author works at Westminster Place. It is not an official Westminster Place website, and I receive no referral fees from Westminster Place. Its own pricing page is linked from its website; this guide does not print its prices.</p>",
+            ]),
+            ("What to ask for in writing", [
+                "<ul class=\"res__list\"><li>What daily help is included in the quoted price?</li><li>How are changing care needs assessed, and what costs more?</li><li>What are the move-in fees, annual increases and exit terms?</li><li>For an entrance fee: how much is refundable, when, and to whom?</li><li>Can you put the complete expected monthly price in writing, with the date?</li></ul><p>Then compare like with like: <a href=\"/guides/assisted-living-cost-illinois/\">what assisted living costs in Illinois</a> explains the charges that can surprise families, and <a href=\"/guides/illinois-life-plan-contracts/\">Life Plan contracts and entrance fees in Illinois</a> covers the 14-day right to cancel and the refund notice.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -26094,7 +26139,9 @@ RELATED = {
     "senior-care-cost-calculator": [
         "assisted-living-cost-illinois",
         "home-care-or-assisted-living-illinois",
-        "assisted-living-tax-deduction-parent"],
+        # 19 Dec 2026 (ESCG worker ACQ-1414, Line D review 4): the Evanston
+        # price page replaces the tax deduction guide (keeps 2 inbound).
+        "assisted-living-cost-evanston"],
     "rehab-hospital-or-nursing-home-rehab-medicare": [
         # 18 Dec 2026 (ESCG worker ACQ-1311): the stroke guide replaces
         # does-medicare-pay-for-senior-care here (it keeps four inbound links).
@@ -26246,10 +26293,16 @@ RELATED = {
     # here (it keeps six other inbound links).
     # 13 Dec 2026 (ESCG worker ACQ-939): the LGBTQ parent guide replaces
     # illinois-memory-care-assisted-living here (it keeps six other inbound links).
+    "assisted-living-cost-evanston": [
+        "assisted-living-cost-illinois",
+        "illinois-life-plan-contracts",
+        "licensed-assisted-living-evanston-idph-list"],
     "licensed-assisted-living-evanston-idph-list": [
         "check-illinois-inspection-records",
         "lgbtq-parent-assisted-living-illinois",
-        "assisted-living-medication-help-illinois"],
+        # 19 Dec 2026 (ESCG worker ACQ-1414, Line D review 4): the Evanston
+        # price page replaces the medication guide (keeps 2 inbound).
+        "assisted-living-cost-evanston"],
     # 6 Dec 2026 (ESCG worker ACQ-484): named from the money-runs-out guide
     # (replacing the Supportive Living guide, which keeps 4 inbound) and the
     # life insurance guide (replacing Medicaid long-term care, which keeps 7).
@@ -27363,6 +27416,11 @@ CARDS = {
         "Medicare's own rules say no to grab bars and stair lifts. What a Medicare Advantage "
         "plan may cover, what the VA's HISA grant pays, and where to ask in "
         "Illinois."),
+    "assisted-living-cost-evanston": (
+        "Costs",
+        "What do Evanston communities publish about price?",
+        "What each of the four licensed Evanston assisted living communities prints "
+        "about price on its own website, and what to get in writing."),
     "licensed-assisted-living-evanston-idph-list": (
         "Checking a community",
         "Which assisted living is licensed in Evanston?",
@@ -27762,7 +27820,7 @@ SOURCING_BODY = [
         "contacts, the Village of Winnetka for its own services, plus the CareScout Cost of Care Survey for typical "
         "prices. A check in the site&rsquo;s build refuses any other website "
         "in a guide&rsquo;s list of sources, with two exceptions.</p>",
-        "<p>The first, and only in the cost guide: a community&rsquo;s own "
+        "<p>The first, and only in the two cost guides: a community&rsquo;s own "
         "website is used for that community&rsquo;s own advertised prices, "
         "and the guide says so where the figures appear.</p>",
         "<p>The second, in a small number of named guides: an "
