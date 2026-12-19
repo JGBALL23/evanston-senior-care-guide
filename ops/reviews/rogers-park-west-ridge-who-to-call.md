@@ -58,3 +58,5 @@ These are not defects and do not block publish-ready. Apply them like correction
 Quotations checked: 13. Claims scope-checked: 32. Scope defects: 1. Corrections required: 1.
 Verdict: publish-ready after corrections
 Reader: agent in cse_014eaiSc3BrfGhbM3BfgiVHF
+
+Corrections applied: claude/rogers-park-west-ridge-who-to-call b890675a, 2026-12-19, cse_014eaiSc3BrfGhbM3BfgiVHF (CCU scope correction and two recommended additions)

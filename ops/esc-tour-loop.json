@@ -516,36 +516,6 @@
    "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
   },
   {
-   "id": "ACQ-1366",
-   "task": "Review rogers-park-west-ridge-who-to-call under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:rogers-park-west-ridge-who-to-call",
-   "priority": 1,
-   "evidence": "build commit 848c6974 on claude/rogers-park-west-ridge-who-to-call (ACQ-1308), PR #421",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/rogers-park-west-ridge-who-to-call.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-19T12:29Z"
-  },
-  {
-   "id": "ACQ-1367",
-   "task": "Verify the corrections to glenview-who-to-call",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:glenview-who-to-call:bceee723",
-   "priority": 1,
-   "evidence": "correction commit bceee723 on claude/glenview-who-to-call (PR #420), per ops/reviews/glenview-who-to-call.md",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-19T12:30Z"
-  },
-  {
    "id": "ACQ-1368",
    "task": "Review lincolnwood-who-to-call under the review rules",
    "workstream": "build",
@@ -559,6 +529,36 @@
    "done_when": "packet at ops/reviews/lincolnwood-who-to-call.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-12-19T12:32Z"
+  },
+  {
+   "id": "ACQ-1369",
+   "task": "Verify the corrections to glenview-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:glenview-who-to-call:7e7ecc18",
+   "priority": 1,
+   "evidence": "correction commit 7e7ecc18 on claude/glenview-who-to-call (PR #420)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-19T12:33Z"
+  },
+  {
+   "id": "ACQ-1370",
+   "task": "Verify the corrections to rogers-park-west-ridge-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:rogers-park-west-ridge-who-to-call:b890675a",
+   "priority": 1,
+   "evidence": "correction commit b890675a on claude/rogers-park-west-ridge-who-to-call (PR #421)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-19T12:33Z"
   }
  ],
  "completed": [
@@ -35960,6 +35960,48 @@
     "ref": "ops/reviews/glenview-who-to-call.md"
    },
    "done_utc": "2026-12-19T12:30Z"
+  },
+  {
+   "id": "ACQ-1367",
+   "task": "Verify the corrections to glenview-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:glenview-who-to-call:bceee723",
+   "priority": 1,
+   "evidence": "correction commit bceee723 on claude/glenview-who-to-call (PR #420), per ops/reviews/glenview-who-to-call.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-19T12:30Z",
+   "result": "Reader agent checked commit bceee723 on PR #420 (glenview-who-to-call): all 6 changed sentences match their sources, quotecheck 18/18, 'Corrections verified'. One optional addition (LIHEAP 1 Nov open period) and a builder-found gap (Niles Township serves Glenview south of Central Ave) applied in 7e7ecc18; one more check follows.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/glenview-who-to-call.md"
+   },
+   "done_utc": "2026-12-19T12:33Z"
+  },
+  {
+   "id": "ACQ-1366",
+   "task": "Review rogers-park-west-ridge-who-to-call under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:rogers-park-west-ridge-who-to-call",
+   "priority": 1,
+   "evidence": "build commit 848c6974 on claude/rogers-park-west-ridge-who-to-call (ACQ-1308), PR #421",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/rogers-park-west-ridge-who-to-call.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-19T12:29Z",
+   "result": "Reader agent reviewed rogers-park-west-ridge-who-to-call at 848c6974: 13/13 quotations, 32 claims scope-checked, 1 scope defect (CCU contact needs 'who has functional limitations'), 2 recommended additions (Golden Diners reservations line, local APS provider map). Verdict: publish-ready after corrections. All applied in b890675a on PR #421 (checks pass, quotecheck 15/15); one verify task follows.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/rogers-park-west-ridge-who-to-call.md"
+   },
+   "done_utc": "2026-12-19T12:33Z"
   }
  ],
  "blocked": [],
@@ -35970,7 +36012,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only"
  },
- "last_verified_action": "ACQ-1365 done 2026-12-19T12:30Z: Independent reader (agent) reviewed glenview-who-to-call at 982e058a: 16/16 quotations found, 37 claims scope-checked, 3 scope defects (Dial-A-Ride residency, …",
+ "last_verified_action": "ACQ-1366 done 2026-12-19T12:33Z: Reader agent reviewed rogers-park-west-ridge-who-to-call at 848c6974: 13/13 quotations, 32 claims scope-checked, 1 scope defect (CCU contact needs 'who has fun…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -37028,21 +37070,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc3BrfGhbM3BfgiVHF",
-   "utc": "2026-12-19T12:32Z",
+   "utc": "2026-12-19T12:33Z",
    "since_utc": "2026-12-19T12:11Z",
    "stock_ready_start": 106,
    "time_s": {
-    "tasks": 1176
+    "tasks": 1348
    },
-   "mark_utc": "2026-12-19T12:30:36Z",
+   "mark_utc": "2026-12-19T12:33:28Z",
    "productive_min": 11,
    "deliverables": [
     "pr:PR #384 commit 6707a31",
-    "review_packet:ops/reviews/glenview-who-to-call.md"
+    "review_packet:ops/reviews/glenview-who-to-call.md",
+    "verification:ops/reviews/glenview-who-to-call.md",
+    "review_packet:ops/reviews/rogers-park-west-ridge-who-to-call.md"
    ],
    "current": {
-    "what": "ACQ-1323",
-    "since_utc": "2026-12-19T12:30Z"
+    "what": "ACQ-1369",
+    "since_utc": "2026-12-19T12:33Z"
    }
   },
   "monitor": {
