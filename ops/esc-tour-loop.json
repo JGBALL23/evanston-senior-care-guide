@@ -36642,14 +36642,14 @@
    "executor": "worker (research and preparation only)",
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-19T16:21Z",
-   "result": "Verdict: #423 cannot be cut again on main without changing a sentence. Checked 19 Dec 16:3xZ against main: skokie-who-to-call already carries main's verified ACQ-1328 figures_except clause (\"North Shore Senior Center&rsquo;s, read on 18 December 2026\"); #423 sets the same field to \"the Illinois Department of Public Health&rsquo;s complaint hotline hours, read on 19 December 2026\". The field renders one sentence, so re-applying #423 word for word would overwrite main's verified clause, and joining both would be new wording. The rest of #423 (Evanston and Morton Grove figures_except, idph_ccr sources on the three pages, the Morton Grove closing sentence, check-guides.js) has no collision. Needs one choice by the supervising session: the joined Skokie clause (both read dates) or one of the two; after that the re-cut is mechanical. #426 (the 14-PR row) is open and mergeable; cutting #423 after #426 merges avoids a second collision. No pull request opened.",
+   "result": "Corrected 19 Dec 16:5xZ: #423 was already cut again as PR #427 (claude/row-423-20261219, ACQ-1394, decided by the supervising session: the Skokie footnote joins both exceptions with 'and'; reader ACQ-1395 Corrections verified; GitHub reports #427 mergeable clean). The earlier session did not do step (5) of RE-CUT ON MAIN, so 'unshipped' kept listing #423: this task added 423 to controller/package/superseded and took it out of controller/package/out. No new pull request; #423 stays open, not to be merged. (My first verdict here, 'needs a decision', was written before I found #427 and is withdrawn.)",
    "verdicts": [
-    "#423: needs-decision (Skokie figures_except sentence collides with ACQ-1328 on main)"
+    "#423: superseded by #427 (already re-cut and verified)"
    ],
-   "lesson": "A single-value field shared by two verified changes is a sentence collision, not a list union.",
+   "lesson": "Before re-cutting a stuck pull request, list open pull requests for one that names it (here #427 named #423 in its title); a re-cut that skips step (5) leaves the old number in package/out.",
    "deliverable": {
-    "type": "verdict",
-    "ref": "PR 423"
+    "type": "verification",
+    "ref": "PR 427"
    },
    "done_utc": "2026-12-19T16:21Z"
   }
@@ -46771,12 +46771,7 @@
    ],
    "batch": null,
    "accuracy": null,
-   "out": [
-    {
-     "n": 423,
-     "why": "not in the re-cut row #426 (19 Dec, ACQ-1391): its skokie-who-to-call figures_except ('the Illinois Department of Public Health&rsquo;s complaint hotline hours, read on 19 December 2026') collides with main's verified ACQ-1328 exception ('North Shore Senior Center&rsquo;s, read on 18 December 2026') in the same footnote sentence; needs a decision whether both clauses may be joined"
-    }
-   ],
+   "out": [],
    "excluded": [
     307,
     384,
@@ -46817,7 +46812,8 @@
     417,
     420,
     421,
-    422
+    422,
+    423
    ],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": [],
