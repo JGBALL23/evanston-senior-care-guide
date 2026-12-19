@@ -604,6 +604,7 @@ def status_digest(st, path):
         "package": {"due": g("package", "due"), "recut_due": g("package", "recut_due")},
         "unshipped": {"due": g("unshipped", "due"), "without_task": g("unshipped", "without_task")},
         "strategy_review_due": g("strategy", "review_due"), "annexes_read_first": g("annexes", "read_first"),
+        "controller_check": st.get("controller_check"),
         "next_due": (st.get("next_due") or [])[:4], "wake_minutes": st.get("wake_minutes"),
     }
 
@@ -1423,6 +1424,38 @@ def ledger_brief(led):
             "read": "python3 ops/loopctl.py ledger (one line each) | ledger ID (one in full) | ledger-set --from FILE"}
 
 
+def wake_checks(sessions, now, hours=24, running=None):
+    """v5.1c (19 Dec 2026): did the controller start the next session when the helper's wake value said it would?
+    On 18 Dec a session sent Make 216 minutes where the helper had printed 15, and Make waited. The helper cannot
+    read Make, but it sees the result: a close with next 'no' and a short wake, followed by a start much later than
+    one timer period after that wake. Evidence only; nothing is gated by it."""
+    ss = sorted([s_ for s_ in (sessions or []) if isinstance(s_, dict) and parse_ts(s_.get("start_utc"))],
+                key=lambda s_: s_.get("start_utc"))
+    late, checked = [], 0
+    for i_, a_ in enumerate(ss):
+        e_ = parse_ts(a_.get("end_utc"))
+        w_ = a_.get("wake_minutes")
+        if a_.get("next") != "no" or not e_ or not isinstance(w_, int) or isinstance(w_, bool) or w_ > 60:
+            continue
+        if now - e_ > dt.timedelta(hours=hours):
+            continue
+        nx_ = ss[i_ + 1] if i_ + 1 < len(ss) else None
+        run_ = running if (not nx_ and running and running > e_) else None    # a session that holds the lock now
+        t_ = parse_ts(nx_.get("start_utc")) if nx_ else (run_ or now)
+        gap_ = int((t_ - e_).total_seconds() // 60)
+        started_ = bool(nx_ or run_)
+        if started_:
+            checked += 1
+        if gap_ > w_ + 21:
+            late.append({"closed_utc": a_.get("end_utc"), "run": a_.get("run"), "helper_wake_minutes": w_,
+                         "next_start_utc": (nx_.get("start_utc") if nx_ else fmt(run_)) if started_ else None,
+                         "minutes_until_next_start": gap_ if started_ else None,
+                         "minutes_without_a_start_so_far": None if started_ else gap_})
+    return {"closes_checked": checked, "next_start_later_than_wake_plus_21_minutes": len(late), "late": late[-6:],
+            "note": "a late start after a short wake means the controller did not get, or did not use, the helper's "
+                    "value: compare wake_at in Make's record V3 with the close's report_to_make. Evidence, never a gate."}
+
+
 def report_view(d, now, cloud):
     """v5.1 (owner, 18 Dec 2026, PERFORMANCE MEASUREMENT): each of his measures on its own line. Read only.
     Execution is session time; productive, research and overhead split it by the kind each record carries;
@@ -1548,6 +1581,8 @@ def report_view(d, now, cloud):
         "revenue": {"actual_recorded": rv.get("actual", 0), "opportunities_open": rv.get("opportunities_open"),
                     "note": rv.get("note") or "no revenue is recorded and the guide has no way of earning yet; revenue ideas and "
                                               "their figures are kept outside this public repository (planner/revenue/where)"},
+        "controller_24h": wake_checks(c.get("sessions"), now, running=(
+            parse_ts((c.get("lock") or {}).get("since_utc")) if (c.get("lock") or {}).get("holder") else None)),
         "stops_24h": {"closes_for_lack_of_work": len(closes), "with_a_stop_statement": len(stated),
                       "reasons_given": dict(bases),
                       "followed_within_60_minutes_by_a_session_that_built": followed,
@@ -2498,6 +2533,20 @@ def main():
             if isinstance(st.get("strategy"), dict):
                 st["strategy"]["brief"] = strategy_brief(d, now)
         st["ledger"] = ledger_brief(ledger_load())
+        cs_ = (d.get("controller") or {}).get("sessions") or []
+        lk_ = (d.get("controller") or {}).get("lock") or {}
+        wc_ = wake_checks(cs_, now, running=(parse_ts(lk_.get("since_utc")) if lk_.get("holder") else None))
+        st["controller_check"] = ({"late_start_after_the_last_report": wc_["late"][-1], "note": wc_["note"],
+                                   "say": "name this in your OUTCOME in a few words (the supervising session reads it)"}
+                                  if wc_["late"] and wc_["late"][-1].get("closed_utc") == ((cs_ or [{}])[0] or {}).get("end_utc")
+                                  else None)
+        if CTX.get("sid") and not st.get("work_now"):
+            st["report_to_make"] = {"tool": "the Make connector's scenarios_run, once", "scenarioId": 7147057, "responsive": True,
+                                    "data": {"run_id": CTX.get("sid"), "next": "no", "done": "0",
+                                             "outcome": short("Nothing due; resume: %s %s" % (
+                                                 st.get("next_due_utc") or "", ((st.get("next_due") or [{}])[0] or {}).get("what") or ""), 250),
+                                             "wake_minutes": str(st.get("wake_minutes"))},
+                                    "rule": "Nothing is due (procedure step 3): pass data exactly as printed, every value unchanged."}
         economy(st)
         sd2_ = side_get()
         if (CTX.get("sid") and not CTX.get("full") and int(sd2_.get("status_calls") or 0) >= 1
@@ -3991,12 +4040,23 @@ def main():
         d["last_run"] = {"utc": fmt(now), "event": "Make controller: " + (a.launch or "start"),
                          "picked": a.tasks or "none", "why": a.outcome}
         save(target, d)
-        out({"next": nxt, "wake_minutes": wake, "done": a.done, "eligible_left": st["eligible"],
-             "next_work": next_work, "wake_utc": st.get("wake_utc"),
+        rep_data_ = {"run_id": run, "next": nxt, "done": str(a.done), "outcome": short(a.outcome or "", 250)}
+        if nxt != "yes" and wake is not None:
+            rep_data_["wake_minutes"] = str(wake)
+        out({"report_to_make": {"tool": "the Make connector's scenarios_run, once", "scenarioId": 7147057, "responsive": True,
+                                "data": rep_data_,
+                                "rule": "Pass data exactly as printed, every value unchanged. wake_minutes is the helper's "
+                                        "calculation and the controller obeys it to the minute. Never replace it with your "
+                                        "own estimate of when work resumes, whatever your resume condition says: on 18 Dec "
+                                        "2026 a session sent 216 where the helper printed 15, and Make waited 216 minutes "
+                                        "inside the working day. Leave wake_minutes out only when it is not printed here."},
+             "next": nxt, "wake_minutes": wake, "done": a.done, "eligible_left": st["eligible"],
+             "next_work": next_work,
+             "for_next_discovery_only_never_for_make": {"next_due_utc": st["next_due_utc"], "status_wake_utc": st.get("wake_utc")},
              "project_discovery": {k: st["project_discovery"][k] for k in ("lenses_due", "waiting_for", "this_session")},
              "stock": {k: st["stock"][k] for k in ("ready", "target", "due", "short_by", "by_day", "fill_first", "resting_until")},
              "discovery_room": bool(st["fallback"]["room"]),
-             "next_due_utc": st["next_due_utc"], "budget": bud, "sessions_24h": sessions_24h,
+             "budget": bud, "sessions_24h": sessions_24h,
              "handoff_tasks_for_next_session": [t.get("id") for t in blocked_here],
              "handoff_waits_for_next_due_session": handoff_wait, "handoff_why": handoff_why,
              "make_ops_today_estimate": ops_today, "make_ops_per_day": mops, "make_ops_why": ops_why,
