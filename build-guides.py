@@ -25053,14 +25053,17 @@ GUIDES = [
                    "local services. Most of Glenview is in Northfield Township, "
                    "847-724-8300; the part of Glenview inside Maine "
                    "Township&rsquo;s boundaries is served by Maine Township, "
-                   "847-297-2510. For suspected abuse, neglect or exploitation "
+                   "847-297-2510, and Niles Township, 847-673-9300, lists "
+                   "Glenview south of Central Avenue among the places it serves. "
+                   "For suspected abuse, neglect or exploitation "
                    "of an older person living in the community, the statewide, "
                    "24-hour Adult Protective Services Hotline is 1-866-800-1409; "
                    "for a parent in a nursing home, the state&rsquo;s line is the "
                    "Illinois Department of Public Health&rsquo;s Nursing Home "
                    "Complaint Hotline, 1-800-252-4343."),
         "sources": srcs("glv_senior", "nft_about", "nft_financial",
-                        "nft_pantry", "maine_map", "maine_ga", "glpl_access",
+                        "nft_pantry", "maine_map", "maine_ga", "niles_twp_faq",
+                        "niles_twp_social", "glpl_access",
                         "nssc_caregiver", "idoa_helpline", "idoa_aps_program",
                         "idoa_abuse_reporting", "idoa_ombudsman_regions"),
         "body": [
@@ -25092,7 +25095,13 @@ GUIDES = [
                 "on the north, Harlem Avenue on the east and Devon Avenue on the "
                 "south, and says they include parts of Glenview; its office is at "
                 "1700 Ballard Road, Park Ridge, "
-                '<a href="tel:+18472972510">847-297-2510</a>.</p>',
+                '<a href="tel:+18472972510">847-297-2510</a>. Asked which '
+                "communities it covers, Niles Township answers that it serves "
+                "&ldquo;Glenview (South of Central Ave)&rdquo;, among others; its "
+                "Social Services Office is on "
+                '<a href="tel:+18476739300">847-673-9300</a>. If you are not sure '
+                "which township your parent&rsquo;s address is in, ask the "
+                "Village&rsquo;s Senior Services.</p>",
             ]),
             ("Your parent may be unsafe, abused, neglected or exploited", [
                 "<p>If someone is in danger right now, call 911 first.</p>",
@@ -25202,7 +25211,9 @@ GUIDES = [
                 "help low-income persons with a one-time credit toward their "
                 "winter utility bills&rdquo;, and the township says households "
                 "with at least one member aged 60 or older are among those who "
-                "can apply first. Its General Assistance line is "
+                "can apply first; it adds: &ldquo;Starting November 1, all other "
+                "Cook County households can apply with the rest of the households "
+                "from priority group 1.&rdquo; Its General Assistance line is "
                 '<a href="tel:+18472972510">847-297-2510</a>, extension 236.</p>',
             ]),
             ("Where this fits with the rest of this site", [
