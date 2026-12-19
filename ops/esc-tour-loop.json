@@ -592,21 +592,6 @@
    "found_utc": "2026-12-19T23:11Z"
   },
   {
-   "id": "ACQ-1426",
-   "task": "Review life-plan-communities-evanston (PR #438) under the review rules",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "review:life-plan-communities-evanston",
-   "priority": 1,
-   "evidence": "PR #438 commit 9eab0a4",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/life-plan-communities-evanston.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-19T23:18Z"
-  },
-  {
    "id": "ACQ-1427",
    "task": "Verify the corrections to norwood-court-evanston-state-record",
    "workstream": "search",
@@ -620,6 +605,21 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-19T23:19Z"
+  },
+  {
+   "id": "ACQ-1429",
+   "task": "Verify the corrections to life-plan-communities-evanston",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify:life-plan-communities-evanston:bd4f5d5",
+   "priority": 1,
+   "evidence": "PR #438 commit bd4f5d5",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-19T23:23Z"
   }
  ],
  "completed": [
@@ -37402,6 +37402,27 @@
    },
    "done_utc": "2026-12-19T23:22Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1426",
+   "task": "Review life-plan-communities-evanston (PR #438) under the review rules",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "review:life-plan-communities-evanston",
+   "priority": 1,
+   "evidence": "PR #438 commit 9eab0a4",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/life-plan-communities-evanston.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-19T23:18Z",
+   "result": "Independent reader reviewed life-plan-communities-evanston at 9eab0a4: 11 quotations, 30 claims, 1 scope defect, 2 corrections (IDPH does link a 2021 permit-holder list; Westminster Place's own address is 3200 Grant Street); publish-ready after corrections. Applied in bd4f5d5 with IDPH contact details. Verification queued.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/life-plan-communities-evanston.md"
+   },
+   "done_utc": "2026-12-19T23:23Z"
   }
  ],
  "blocked": [],
@@ -37412,7 +37433,7 @@
   "picked": "ACQ-1412 done",
   "why": "Worked: ACQ-1412 replay shows the stock/plan start-rule proposal would suppress 0 of 35 off-schedule starts; lab assumption 21 recorded; stopped: no-worthwhile-work; resume: 23:27Z sweep"
  },
- "last_verified_action": "ACQ-1428 done 2026-12-19T23:22Z: Independent agent checked e5d35f0 (PR #437): all four changed sentences match their sources in scope; quotecheck 7/7, 8 pages readable. Corrections verified.",
+ "last_verified_action": "ACQ-1426 done 2026-12-19T23:23Z: Independent reader reviewed life-plan-communities-evanston at 9eab0a4: 11 quotations, 30 claims, 1 scope defect, 2 corrections (IDPH does link a 2021 permit-ho…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38472,7 +38493,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdUMUTKoYwk78kDmwj",
-   "utc": "2026-12-19T23:22Z",
+   "utc": "2026-12-19T23:23Z",
    "since_utc": "2026-12-19T22:41Z",
    "stock_ready_start": 106,
    "deliverables": [
@@ -38488,13 +38509,14 @@
     "review_packet:ops/reviews/norwood-court-evanston-state-record.md",
     "review_packet:ops/reviews/assisted-living-cost-evanston.md",
     "verification:ops/reviews/memory-care-evanston.md",
-    "verification:ops/reviews/assisted-living-cost-evanston.md"
+    "verification:ops/reviews/assisted-living-cost-evanston.md",
+    "review_packet:ops/reviews/life-plan-communities-evanston.md"
    ],
    "time_s": {
-    "tasks": 2484,
+    "tasks": 2542,
     "planning": 28
    },
-   "mark_utc": "2026-12-19T23:22:52Z",
+   "mark_utc": "2026-12-19T23:23:50Z",
    "productive_min": 18
   },
   "monitor": {
