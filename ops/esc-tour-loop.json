@@ -37493,18 +37493,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScgA6oNAdRbuFeRDK2",
-   "utc": "2026-12-19T13:28Z",
+   "utc": "2026-12-19T13:29Z",
    "since_utc": "2026-12-19T13:26Z",
    "stock_ready_start": 106,
-   "productive_min": 0,
+   "productive_min": 1,
    "time_s": {
-    "planning": 152
+    "planning": 152,
+    "lab: nothing found": 71
    },
-   "mark_utc": "2026-12-19T13:28:32Z",
-   "current": {
-    "what": "plan:build",
-    "since_utc": "2026-12-19T13:28Z"
-   }
+   "mark_utc": "2026-12-19T13:29:43Z"
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
@@ -67990,10 +67987,10 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-18T15:29Z",
-     "run": "cse_014eaiSe2s5bHRjWBTYRown9",
+     "last_utc": "2026-12-19T13:29Z",
+     "run": "cse_014eaiScgA6oNAdRbuFeRDK2",
      "project": null,
-     "result": "Assumptions lens, 18 Dec 2026: took assumption 7 (answering offices pass the guide on without a reason and a thing to pass on), the one that governs how every answer in the operator stock is followed up. Read today: ops/state.json actions (40 replies from a person), placement_watch.py on its 16 pages (2 placements: the State representative's page and the 2-1-1 record; 14 pages with neither name nor domain; 0 unreadable), the 49th Ward seniors page and the 48th Ward health-safety page (both 200, none of the lines offered on 8 Dec). Finding: of 3 'will share / updated / will keep' answers that …",
+     "result": "Lens assumptions, 19 Dec 2026 (worker cse_014eaiScgA6oNAdRbuFeRDK2). Assumption taken: 11 (a line on an office's resource page is worth what answer engines send), with assumption 2 and ledger ANSWER-ENGINES / PJ13, because its failure would redirect the directory and placement work. What would show it false: answer engines and Bing-based search citing none of the resource pages that list the guide, for local questions. Sources read today (by a research agent, 13:29Z, curl with a browser user agent): bing.com site:evanstonseniorcareguide.com; bing.com for five local questions (who to call Evan…",
      "marker": null
     },
     "operations": {
@@ -68012,6 +68009,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-19T13:29Z",
+     "run": "cse_014eaiScgA6oNAdRbuFeRDK2",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens assumptions, 19 Dec 2026 (worker cse_014eaiScgA6oNAdRbuFeRDK2). Assumption taken: 11 (a line on an office's resource page is worth what answer engines send), with assumption 2 and ledger ANSWER-ENGINES / PJ13, because its failure would redirect the directory and placement work. What would show it false: answer engines and Bing-based search citing none of the resource pages that list the guide, for local questions. Sources read today (by a research agent, 13:29Z, curl with a browser user agent): bing.com site:evanstonseniorcareguide.com; bing.com for five local questions (who to call Evanston, Evanston senior services, assisted living Evanston IL, Skokie senior services, Medicare assisted living Illinois); html.duckduckgo.com for the same. Found: DuckDuckGo answered with a challenge page (HTTP 202), no results. Bing answered 200 but its results do not match the queries (site: query returned a retailer's boot pages; three of five local questions returned dictionary and call-app sites). Only 'Evanston senior services' and the Skokie question looked like real results (cityofevanston.org 2nd; skokie.gov 2nd); the guide did not appear in any of them. Candidates weighed: (a) read the PJ13 panel early from this session: not possible, the route gives degraded results; (b) a different instrument (the supervising session's own browser, or Bing Webmaster Tools once signed in) for the 25 Dec read: this is already PJ13's plan and kill rule; nothing new to build. Verdict: empty sprint. Assumption 11 stays untested. Learned: a worker session cannot read Bing or DuckDuckGo results reliably through its proxy (19 Dec 2026: off-topic Bing results, DDG challenge), so the 25 Dec PJ13 read must use the supervising session's browser; noted for the package's FOR THE OPERATOR line."
+    },
     {
      "utc": "2026-12-19T13:03Z",
      "run": "cse_014eaiSacivyS9nmbwNw6PmR",
@@ -68750,19 +68759,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Built page 6 of PJ30 ahead of its PR day: branch claude/near-page-one-move-out (f447bca), title and description of illinois-assisted-living-involuntary-move-out in the words today's results pages use (eviction, 30 days' notice, appeal, emergency exception), no fact changed; suites pass; independent reader verdict holds (IDPH form read today). PR to be opened on 15 Dec within that day's allowance."
-    },
-    {
-     "utc": "2026-12-14T20:41Z",
-     "run": "cse_014eaiSeCtKnVc554pgHciQ7",
-     "lens": "local-seo",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ30"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens local-seo, 14 Dec 2026, beyond cadence (lens evidence unchanged): built the next step of the live strategy PJ30 instead of re-reading Search Console. Found that 15 Dec's planned pages 4 and 5 (and 7) would break the 28-day rule on titles (changed 5 Dec and 26 Nov per main's git history); re-planned 15 Dec to page 6 alone with a ready spec from today's results pages for three move-out queries (official texts and legal-aid pages lead; our site absent; no title gives the answer). File: ops/research/pj30-pages-4-7-readiness-2026-12-14.md. Today's live-page allowance was already used (#312, #314, #315), so no PR tonight."
     }
    ],
    "lenses": [
@@ -68913,9 +68909,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 7,
+    "empty_streak": 8,
     "empty_minutes": 3,
-    "last_utc": "2026-12-19T13:03Z",
+    "last_utc": "2026-12-19T13:29Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
