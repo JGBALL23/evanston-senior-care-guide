@@ -25511,7 +25511,10 @@ GUIDES = [
                 "Department says its staff &ldquo;can help you locate services in "
                 "your community, evaluate your needs and answer your questions, "
                 "connect you with local care coordination services, and provide "
-                "helpful information, assistance, and literature.&rdquo;</p>",
+                "helpful information, assistance, and literature.&rdquo; The "
+                "same page describes the HelpLine as linking &ldquo;individuals "
+                "aged 60 and older and their caregivers&rdquo; to local resources "
+                "and support services.</p>",
                 "<p><strong>The Long-Term Care Ombudsman.</strong> The "
                 "Department&rsquo;s ombudsman page says: &ldquo;The Services "
                 "Provided are Free of Charge&rdquo;, and lists among those the "
@@ -25520,7 +25523,9 @@ GUIDES = [
                 "care option&rdquo;. The City of Evanston&rsquo;s Long-Term "
                 "Care Ombudsman page lists, among the reasons to contact it, &ldquo;To seek information about long-term care "
                 "facilities&rdquo;, and gives its Ombudsman Hotline, "
-                "847-448-8696.</p>",
+                "847-448-8696. For a nursing home outside Evanston, the same "
+                "page says to call that number and &ldquo;you will be referred "
+                "to the Ombudsman office in the correct jurisdiction.&rdquo;</p>",
                 "<p><strong>The state&rsquo;s own record.</strong> The Illinois "
                 "Department of Public Health licenses assisted living. "
                 '<a href="/guides/licensed-assisted-living-evanston-idph-list/">The '
