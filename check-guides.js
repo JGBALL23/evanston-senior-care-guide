@@ -211,6 +211,14 @@ const OWN_SERVICE_SOURCES = {
   // request; drop this entry and the commit that adds the paragraph to leave
   // it out.
   "parent-belongings-moving-assisted-living-evanston": ["swalco.org/"],
+  /* 19 Dec 2026 (ESCG worker ACQ-1415, Line D review 5, draft review pull
+     request): each Evanston Life Plan community's own pages, for what it
+     says of its own contracts, refunds and care. The owner's merge is the
+     approval; to drop it, remove this entry and the page. */
+  "life-plan-communities-evanston": ["thematherevanston.com/about-the-mather/",
+    "thematherevanston.com/life-at-the-mather/health-care/",
+    "threecrownspark.org/senior-living-community/",
+    "presbyterianliving.org/our-locations/westminster-place/"],
 };
 function isOwnServiceSource(slug, href) {
   const m = /^https?:\/\/([^/"?#]+)(\/[^"?#]*)?/.exec(String(href).replace(/^href="/, ""));
