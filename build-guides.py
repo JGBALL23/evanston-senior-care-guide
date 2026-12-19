@@ -25046,8 +25046,10 @@ GUIDES = [
                    "Hotline is 1-866-800-1409; for a parent in a nursing home or a licensed assisted living "
                    "facility, the state&rsquo;s line is the Illinois Department of "
                    "Public Health&rsquo;s complaint hotline, 1-800-252-4343, which "
-                   "its complaint form gives as available 24 hours a day, 7 days a "
-                   "week; for a parent in a Supportive Living Program setting, it "
+                   "the Department&rsquo;s complaints page lists as Monday to Friday "
+                   "8:30 a.m. to 4:30 p.m. and its complaint form as available 24 "
+                   "hours a day, 7 days a week for a resident whose health or safety "
+                   "is at immediate risk; for a parent in a Supportive Living Program setting, it "
                    "is the Illinois Department of Healthcare and Family "
                    "Services&rsquo; SLP Complaint Hotline, 1-844-528-8444."),
         "sources": srcs("lw_social", "lw_rescue", "niles_twp_faq", "niles_twp_social",
