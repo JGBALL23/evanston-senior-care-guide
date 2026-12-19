@@ -38062,14 +38062,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbVg3MvLomZb4mzXeN",
-   "utc": "2026-12-19T19:17Z",
+   "utc": "2026-12-19T19:18Z",
    "since_utc": "2026-12-19T19:16Z",
    "stock_ready_start": 106,
    "productive_min": 1,
    "time_s": {
-    "lab: nothing found": 92
+    "lab: nothing found": 92,
+    "planning": 49
    },
-   "mark_utc": "2026-12-19T19:17:32Z"
+   "mark_utc": "2026-12-19T19:18:21Z",
+   "current": {
+    "what": "plan:build",
+    "since_utc": "2026-12-19T19:18Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
@@ -47515,10 +47520,10 @@
     ],
     "owner_open": 31,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-19T16:23Z",
-    "last_plan_result": "19 Dec 16:5xZ: today's three new-guide pull requests (#420 Glenview, #421 Rogers Park-West Ridge, #422 Lincolnwood) already fill the three-a-day page limit; the lane holds 29 unshipped of 30; Northbrook (ACQ-1324) waits on its date. Nothing added.",
+    "last_planned_utc": "2026-12-19T19:18Z",
+    "last_plan_result": "19 Dec 19:3xZ: 31 build PRs already wait unshipped (re-cut row #426 open; #429-#431 opened today); no new Search Console read, reply or merge since the 16:23Z pass; 'a new guide is not the default' (lab rule) and three guides were built in the last 24 h. Candidates from the same evidence would repe…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSbAmVTEHoTwGd3NgvX"
+    "last_plan_run": "cse_014eaiSbVg3MvLomZb4mzXeN"
    },
    {
     "id": "publish",
@@ -47585,9 +47590,9 @@
     ],
     "owner_open": 15,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-19T16:24Z",
-    "last_plan_result": "19 Dec 16:5xZ: no Search Console read newer than the 15:38Z pass's (20 Nov-17 Dec), already put through the gate at 15:38Z and 16:18Z; the search-console sweep is due 18:55Z. Nothing added.",
-    "last_plan_run": "cse_014eaiSbAmVTEHoTwGd3NgvX"
+    "last_planned_utc": "2026-12-19T19:18Z",
+    "last_plan_result": "19 Dec 19:3xZ: crawled all 124 sitemap URLs live: all 200, one h1 each, self-canonical, unique titles, descriptions present except /privacy.html (privacy notice is outside the worker's remit; no SEO value). No Search Console read newer than 16 Dec; 8 search PRs wait in the package path. Nothing pas…",
+    "last_plan_run": "cse_014eaiSbVg3MvLomZb4mzXeN"
    },
    {
     "id": "technical",
@@ -48056,6 +48061,8 @@
    }
   ],
   "log": [
+   "2026-12-19T19:18Z build +0: 19 Dec 19:3xZ: 31 build PRs already wait unshipped (re-cut row #426 open; #429-#431 opened today); no new Search Console read, reply or merge since the 16:23Z …",
+   "2026-12-19T19:18Z search +0: 19 Dec 19:3xZ: crawled all 124 sitemap URLs live: all 200, one h1 each, self-canonical, unique titles, descriptions present except /privacy.html (privacy notic…",
    "2026-12-19T18:13Z partnerships +0: Looked at ledger ANSWER-TO-PLACEMENT (running; reads 24 Dec PJ14, 26 Dec PJ31), PR #428 listing for the organisation that asked (open, in package path), EMAIL-…",
    "2026-12-19T18:13Z distribution +0: Looked at outcomes --days 28 (distribution 34 visits, all Facebook), ledger FB-LINK-POSTS (exhausted-market: 29 visits in first 12 days, 5 in next 14), PJ03/PJ…",
    "2026-12-19T17:45Z distribution +0: Looked at: lane_visitors 34 (Facebook), ledger FB-LINK-POSTS exhausted-market, stock 106 ready with every class marked used up, no new town page since the 16:2…",
@@ -48093,9 +48100,7 @@
    "2026-12-18T19:57Z demand +0: 18 Dec 20:0xZ: DEMAND.md ## Open on drafts holds 3 topics (refuses-help, lease-break, winter-alone): at the limit of three, so no entry can be added; payload G…",
    "2026-12-18T19:28Z conversion +0: 18 Dec 19:3xZ: metrics last_utc still 08:58Z (no new monitor window); 28 days: 6 tour-form views, 5 assessment starts, 0 inquiries, same as the 15:31Z pass; no…",
    "2026-12-18T19:28Z search +0: 18 Dec 19:3xZ: second by 28-day outcomes (13). Search Console evidence is still the 16 Dec 19:11Z Make read (16 Nov-13 Dec) planned at 17:27Z and earlier; main…",
-   "2026-12-18T19:08Z distribution +0: 18 Dec 19:1xZ: first by 28-day outcomes (Facebook 34). No Gmail after 15:24Z, no per-tag read since the 17:27Z pass (monitor next 20:58Z); after-holiday slots …",
-   "2026-12-18T19:08Z partnerships +0: 18 Dec 19:1xZ: Gmail newer_than:1d -in:sent shows nothing after 15:24Z (library liaison 15:00Z reply already has a prepared draft; Wilmette club 550 bounce alr…",
-   "2026-12-18T17:43Z technical +0: 18 Dec 17:3x-17:4xZ, fresh after package #392 (main 25d2e8b): test.js 837/837, check-guides.js 9589 pass, check-mobile-nav ok; live sitemap 123 URLs all 200 wi…"
+   "2026-12-18T19:08Z distribution +0: 18 Dec 19:1xZ: first by 28-day outcomes (Facebook 34). No Gmail after 15:24Z, no per-tag read since the 17:27Z pass (monitor next 20:58Z); after-holiday slots …"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
