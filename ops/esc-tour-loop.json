@@ -36657,10 +36657,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-19T16:20Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
-  "picked": "ACQ-1394 done (PR #427); ACQ-1395 done (verified); ACQ-1393 done (PR #428); ACQ-1396 done (publish-ready)",
-  "why": "Worked: PR #427 (#423 on the re-cut row, Skokie footnote joined) and PR #428 (Elderwerks listing on six town pages), both verified by readers; stopped: context-full; resume: next session continues planning and stock"
+  "utc": "2026-12-19T16:25Z",
+  "event": "Make controller: completion of cse_014eaiSax3Gp3Wa9aTQuo76Z",
+  "picked": "ACQ-1397 done",
+  "why": "Worked: #423 found already re-cut as #427 and package record fixed; all lanes planned +0; two lab looks (no conversion defect; helper proposal); stopped: no-worthwhile-work; resume: search-console sweep 18:55Z"
  },
  "last_verified_action": "ACQ-1397 done 2026-12-19T16:21Z: Verdict: #423 cannot be cut again on main without changing a sentence. Checked 19 Dec 16:3xZ against main: skokie-who-to-call already carries main's verified A…",
  "last_stop": {
@@ -37720,27 +37720,147 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbAmVTEHoTwGd3NgvX",
-   "utc": "2026-12-19T16:24Z",
-   "since_utc": "2026-12-19T16:21Z",
-   "stock_ready_start": 106,
-   "deliverables": [
-    "verdict:PR 423",
-    "lab:operations built packet:ops/improve/proposals/2026-12-19-unshipped-knows-recut-prs.md"
-   ],
-   "time_s": {
-    "tasks": 47,
-    "planning": 88,
-    "lab: nothing found": 46,
-    "lab": 45
-   },
-   "mark_utc": "2026-12-19T16:24:46Z",
-   "productive_min": 2
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbAmVTEHoTwGd3NgvX",
+    "start_utc": "2026-12-19T16:21Z",
+    "end_utc": "2026-12-19T16:25Z",
+    "launch": "completion of cse_014eaiSax3Gp3Wa9aTQuo76Z",
+    "time_by_kind": {
+     "tasks": 1,
+     "planning": 1,
+     "lab: nothing found": 1,
+     "lab": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 53,
+     "chars": 117959,
+     "status_calls": 2,
+     "status_chars": 49034,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 3
+    },
+    "refused_by": {
+     "start (annex not read)": 1,
+     "close: OPERATOR STOCK is short by 44 the": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 9540
+    },
+    "outcome": "Worked: #423 found already re-cut as #427 and package record fixed; all lanes planned +0; two lab looks (no conversion defect; helper proposal); stopped: no-worthwhile-work; resume: search-console sweep 18:55Z",
+    "done": 1,
+    "changed": 5,
+    "tasks": "ACQ-1397 done",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-19T18:55Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.1,
+    "budget_used_hours_7d": 19.5,
+    "productive_min": 2,
+    "deliverables": [
+     "verdict:PR 423",
+     "lab:operations built packet:ops/improve/proposals/2026-12-19-unshipped-knows-recut-prs.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "What holds the business back by the numbers (28 days): 112 qualified visits (Facebook 34, search 13, referral 11), 6 tour-form views, 5 assessment starts, 0 inquiries; search grows (5,720 impressions) but mostly for national questions. Weighed this session: the stuck pull request #423 (already re-cut as #427; package record fixed), all eight planning lanes against today's evidence, the ledger (10 running approaches with read dates 21-30 Dec, 5 needs-owner, GEOGRAPHY untested until the 23 Dec read), a lab look at the ask (live path from the commonest landings to the tour form on phone and laptop: no defect), an operations look (helper proposal for the supervising session), and the operator s…",
+     "open": {
+      "operator stock": {
+       "basis": "needs-evidence",
+       "why": "All 34 referral classes are recorded used up within the last week and none has a new list, route or page; offer emails are failed-hypothesis (about 1 visit per 50-100 sends) and verify-our-line exhausted in the ledger. …"
+      },
+      "project discovery": {
+       "basis": "needs-evidence",
+       "why": "Two lab looks taken this session (conversion: no defect; operations: one proposal built). The next lens, assets, asks which top-10 pages lose clicks to their title: today's 15:38Z search pass already checked near-page-o…"
+      },
+      "backlog discovery": {
+       "basis": "external-event",
+       "why": "All 21 open queue tasks wait on a date (20 Dec to January), on data or on the owner; none is due before the 18:55Z search-console sweep. Every lane was planned this session with +0 for the reasons recorded in plan-done …"
+      }
+     }
+    },
+    "considered": "unshipped #423 (superseded by #427, fixed); plan: demand +0 (Open full), conversion +0 (owner hold to 25 views), build +0 (3 new guides today), publish +0 (all live or in PRs), technical/distribution/search/partnerships +0 (no evidence newer than today's passes); lab: conversion (no defect), operations (proposal); assets lens until the 18:55Z read; stock 44 short for 23 Dec: all classes used up, next pool = new town pages once merged",
+    "resume_when": "search-console sweep 18:55Z; monitor 20:43Z; the daily package merge putting the new town pages live",
+    "sweep_due_left": [],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-19T16:25Z",
+      "run": "cse_014eaiSbAmVTEHoTwGd3NgvX",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "operations",
+       "project": null
+      },
+      {
+       "lens": "conversion",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "assets"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "packet:ops/improve/proposals/2026-12-19-unshipped-knows-recut-prs.md"
+     ]
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens assets",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSax3Gp3Wa9aTQuo76Z",
     "start_utc": "2026-12-19T16:12Z",
@@ -46602,133 +46722,15 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbBtDquFDAZQPt5WB7",
-    "start_utc": "2026-12-16T14:57Z",
-    "end_utc": "2026-12-16T15:34Z",
-    "launch": "completion of cse_014eaiSf3LsyhVBNxpsLs8Sy",
-    "time_by_kind": {
-     "tasks": 26,
-     "planning": 6,
-     "projects": 0,
-     "lab: nothing found": 6,
-     "close": 0
-    },
-    "helper": {
-     "calls": 128,
-     "chars": 263483,
-     "status_calls": 13,
-     "status_chars": 142515,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "fallback",
-      "keep",
-      "monitor",
-      "outreach",
-      "review"
-     ],
-     "annex_chars": 45301
-    },
-    "outcome": "Worked: bathing-refusal guide PR #361 (reviewed, corrections verified), PR #360 additions verified, VA CLC page correction on #347 verified, monitoring moved to totals only, PR #362 read; stopped: no-worthwhile-work; resume: Search Console read tonight or operator-next 17:28Z",
-    "done": 10,
-    "changed": 9,
-    "tasks": "ACQ-1170 done, ACQ-1174 done, ACQ-1175 done, ACQ-1173 done, ACQ-1176 done, ACQ-1177 done, ACQ-1178 done, ACQ-1179 done, ACQ-1180 done (not posted as a PR comment: outside limits), ACQ-1181 done; PJ17 step",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-16T17:28Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.3,
-    "budget_used_hours_7d": 27.6,
-    "productive_min": 13,
-    "deliverables": [
-     "guide:PR #361",
-     "review_packet:ops/reviews/elderly-parent-refuses-to-bathe-illinois.md",
-     "correction:230b0cd (PR #360)",
-     "verification:ops/reviews/elderly-parent-refuses-to-bathe-illinois.md",
-     "project:PJ17 build",
-     "verification:ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md",
-     "correction:4925da0 (PR #347)",
-     "verification:ops/reviews/live/va-nursing-home-and-respite-care.md",
-     "correction:c4f064f (PR #347)",
-     "data:ops/research/monitoring-vs-notice-2026-12-16.md",
-     "review_packet:ops/reviews/privacy-notice-pr362-independent-read-2026-12-16.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "plan build +0 and publish +0 (five guides today, PR route), demand +0 (DEMAND Open 3/3); sweeps search-console +0 (no read since 9 Dec; Make reads Wednesdays ~20:00Z), live-accuracy +1 (VA CLC page reworded), demand-questions +0, asset-gaps +0; project PJ17 step (rate-letter PDF into reader-note handoff); lens partners: empty sprint after a 24-page outside look, City pages added to placement watch; fallback: avenues covered by the partners look this session; channels mined (stock 210 of target 150), page outlets full today, one quality sweep already done",
-    "resume_when": "operator-next sweep at 17:28Z, the Search Console read expected about 20:00Z, lens channels at 18:30Z, or a merge of #347/#357/#360/#361",
-    "sweep_due_left": [],
-    "sessions_24h": 18,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-16T15:34Z",
-      "run": "cse_014eaiSbBtDquFDAZQPt5WB7",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "partners",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 210,
-     "ready_end": 210,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 1,
-     "empty_minutes": 4,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-19T16:20Z",
-   "eligible_now": 5,
+   "written_utc": "2026-12-19T16:25Z",
+   "eligible_now": 3,
    "next_due": [
     {
      "utc": "2026-12-19T18:55Z",
      "what": "sweep angle search-console"
-    },
-    {
-     "utc": "2026-12-19T20:28Z",
-     "what": "project discovery: lens operations"
     },
     {
      "utc": "2026-12-19T20:43Z",
@@ -46745,6 +46747,10 @@
     {
      "utc": "2026-12-20T01:00Z",
      "what": "sweep angle publish-ready"
+    },
+    {
+     "utc": "2026-12-20T02:33Z",
+     "what": "sweep angle asset-gaps"
     }
    ]
   },
@@ -73730,5 +73736,5 @@
   },
   "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
  },
- "next_discovery": "Next: #426, then #427 and #428 (stacked; merging #428 carries all three) wait for the daily package. #423 is superseded by #427. Once #426 is live, its town pages reopen verify-our-line emails for Wilmette, Glenview, Lincolnwood and Rogers Park. Stock is 44 short for Wed 23 Dec. Lanes build, publish, demand, technical, conversion and distribution are still to plan. Search Console sweep due 18:55Z."
+ "next_discovery": "Next: search-console sweep 18:55Z, lens operations/assets afterwards, monitor 20:43Z. #426, #427, #428 wait in the daily package (#423 superseded by #427, recorded). Stock is 44 short for Wed 23 Dec; the new town pages reopen verify-our-line emails once live. Proposal for the supervising session: ops/improve/proposals/2026-12-19-unshipped-knows-recut-prs.md."
 }
