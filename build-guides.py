@@ -595,6 +595,12 @@ SRC = {
                 'https://ilaging.illinois.gov/forprofessionals/areaagenciesonaging.html'),
     "idoa_nutrition": ('Illinois Department on Aging — Senior Nutrition Program',
                        'https://ilaging.illinois.gov/programs/nutrition.html'),
+    "idoa_self_neglect_brochure": ('Illinois Department on Aging — Self-Neglect (#Engage2Change brochure)',
+                                  'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/engage/documents/engage2change-self-neglect-brochure.pdf'),
+    "idoa_aps_after_report": ('Illinois Department on Aging — What Happens After a Report Is Made',
+                             'https://ilaging.illinois.gov/protectionadvocacy/abuse-after-report.html'),
+    "cje_hoarding_guide": ('Skokie Hoarding Task Force — Hoarding Task Force Guide (2024, published by CJE SeniorLife)',
+                          'https://cje.net/wp-content/uploads/2024/08/Hoarding-Task-Force-Field-Guide-2024.pdf'),
     "idoa_aps_definitions": ('Illinois Department on Aging — APS Definitions',
                             'https://ilaging.illinois.gov/protectionadvocacy/aps-definitions.html'),
     "idoa_aps_program": ('Illinois Department on Aging — Adult Protective Services (APS)',
@@ -25034,6 +25040,166 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "parent-hoarding-unsafe-home-illinois",
+        "bridge": ("Making the house safe enough is one question; whether your "
+               "parent needs more help than the house can ever give them is "
+               "another."),
+        "reviewed": "2026-12-16",
+        "title": "Parent Hoarding and the Home Is Unsafe: Who to Call in Illinois",
+        "h1": "My parent's home is so cluttered it is unsafe, and they refuse help: what can we do in Illinois?",
+        "desc": ("A parent's hoarding near Evanston: the local hoarding task "
+                 "force, when Illinois treats it as self-neglect, and why a "
+                 "forced clean-out backfires."),
+        "intent": "how-to / safety",
+        "answer": ("Start with the person, not the pile. Near Evanston, the "
+                   "<strong>Skokie Hoarding Task Force</strong>, whose members "
+                   "include the City of Evanston, names CJE SeniorLife Care "
+                   "Management (773-508-1310 or 773-508-1311) as its contact. "
+                   "If you believe your parent is in danger and they are 60 or "
+                   "older (or 18 to 59 with a disability) and living in their "
+                   "own home, the Illinois <strong>Adult Protective Services "
+                   "hotline, 1-866-800-1409</strong>, takes reports of "
+                   "self-neglect 24 hours a day. Clutter alone is not enough: the Illinois "
+                   "Department on Aging says &ldquo;Hoarding can fall under the "
+                   "self-neglect category only when the hoarding behavior and "
+                   "situation meets the threshold in which the person is "
+                   "endangered.&rdquo; A parent who is able to decide can also "
+                   "say no to help."),
+        "sources": srcs("cje_hoarding_guide", "idoa_self_neglect_brochure",
+                        "idoa_abuse_reporting", "idoa_aps_after_report"),
+        "body": [
+            ("What the local task force's guide says to look for", [
+                "<p>The Skokie Hoarding Task Force&rsquo;s 2024 guide, published "
+                "by CJE SeniorLife, is written for families as well as "
+                "professionals. Its list of health and safety risks reads like "
+                "the reasons families start worrying: &ldquo;Increased risk of "
+                "fall and injuries&rdquo;, &ldquo;Medication "
+                "Mismanagement&rdquo;, &ldquo;Bills/property taxes not being "
+                "paid or taxes not filed&rdquo;, &ldquo;Fire hazards caused by "
+                "blocked exits and large amounts of flammable items&rdquo;, and "
+                "&ldquo;Emergency response personnel may not be able to "
+                "navigate inside the home&rdquo;. It suggests asking about "
+                "medications, memory, mobility, food, the last visit to a "
+                "primary care doctor and the bills, and says that where basic "
+                "needs are not being met, the next step is a professional or "
+                "911.</p>",
+                "<p>The same guide advises against the clean-out many families "
+                "plan for a weekend visit. In its words, clearing the home "
+                "without the person&rsquo;s permission or involvement means "
+                "&ldquo;The individual&rsquo;s trust will be lost&rdquo;, and the "
+                "home fills up again because the behavior itself has not been "
+                "addressed. If a forced clean-out is judged medically or legally "
+                "necessary anyway, the guide says mental health staff should be "
+                "there when your parent comes back into the home and available "
+                "afterwards. Treatment and the reasons behind hoarding are "
+                "medical questions for your parent&rsquo;s doctor; this guide "
+                "does not cover them.</p>",
+            ]),
+            ("Who to call near Evanston", [
+                "<p>The <strong>Skokie Hoarding Task Force</strong> wrote its "
+                "guide &ldquo;for use by professionals and consumers who may "
+                "encounter hoarding&rdquo;. Its members, as the 2024 guide lists "
+                "them, include the City of Evanston, CJE SeniorLife Care "
+                "Management, North Shore Senior Center, Metropolitan Family "
+                "Services, the Josselyn Center, the Village of Skokie and the "
+                "Cook County Sheriff&rsquo;s Office, among others. For more "
+                "information it names CJE SeniorLife Care Management at "
+                "<strong>773-508-1310 or 773-508-1311</strong>. The guide is "
+                "dated 2024, so confirm the details when you call.</p>",
+                "<p>The guide also lists, for general care management and "
+                "other questions about adults aged 60 or older, CJE SeniorLife "
+                "at 773-508-1000 and North Shore Senior Center at 847-864-3721. "
+                "For Adult Protective Services it names Metropolitan Family "
+                "Services, whose area includes Evanston and Skokie: its APS line, "
+                "312-986-4332, is listed for Monday to Friday, 8:30am to 5pm, "
+                "and its Skokie office at 847-425-7500. Outside those hours the "
+                "state&rsquo;s 24-hour hotline below is the number.</p>",
+                "<p>Not sure it is serious enough? The task force guide says "
+                "&ldquo;It is always useful to call (without giving the "
+                "individual&rsquo;s name) if you are unsure&rdquo; whether the "
+                "situation meets the program&rsquo;s requirements. It adds that a "
+                "report can also cover hoarding caused by, or not prevented by, "
+                "someone the older adult has a relationship with, and that the "
+                "requirements for that kind of report (passive neglect) "
+                "&ldquo;can be less stringent than for self-neglect&rdquo;.</p>",
+                "<p>For a crisis the same guide is plain: if the person "
+                "&ldquo;is overtly psychotic or appears to be a danger to self "
+                "or others&rdquo;, call 911; if there is no imminent risk of "
+                "harm, call 988, the mental health crisis line.</p>",
+                "<p>If your parent is in Evanston and you need the wider list of "
+                "local offices, "
+                '<a href="/guides/evanston-who-to-call/">Who to call in '
+                "Evanston</a> gathers them in one place.</p>",
+            ]),
+            ("When it counts as self-neglect: Adult Protective Services", [
+                "<p>Illinois Adult Protective Services (APS), run by the "
+                "Department on Aging, takes reports about adults age 60 or "
+                "older, and adults age 18&ndash;59 with disabilities, living in "
+                "the community. Its self-neglect brochure is careful about "
+                "hoarding. It says &ldquo;Hoarding can fall under the "
+                "self-neglect category only when the hoarding behavior and "
+                "situation meets the threshold in which the person is "
+                "endangered&rdquo;, and that &ldquo;problems such as "
+                "homelessness, alcoholism, substance abuse or hoarding do not "
+                "in and of themselves rise to the danger levels that would "
+                "allow for APS to intervene.&rdquo; A caseworker decides that, "
+                "not the family: on whether you need to be sure before "
+                "reporting, the brochure answers that &ldquo;you should call if "
+                "you suspect.&rdquo;</p>",
+                "<p>To report, call the statewide, 24-hour Adult Protective "
+                "Services Hotline, <strong>1-866-800-1409</strong>. The "
+                "Department&rsquo;s reporting page says &ldquo;Anonymous reports "
+                "are accepted.&rdquo; Its page on what happens after a report "
+                "says a caseworker responds by severity, &ldquo;within 24 hours "
+                "for life threatening situations&rdquo; and within 72 hours for "
+                "most neglect and non-threatening physical abuse situations; it "
+                "does not give a separate time for a self-neglect report, so say "
+                "plainly on the call if you think your parent is in danger "
+                "now. If your parent lives in a nursing facility, the reporting "
+                "page sends you instead to the Illinois Department of Public "
+                "Health&rsquo;s Nursing Home Complaint Hotline, 1-800-252-4343; "
+                "in a Supportive Living Program setting, to the Department of "
+                "Healthcare and Family Services&rsquo; SLP Complaint Hotline, "
+                "1-844-528-8444. "
+                '<a href="/guides/illinois-elder-abuse-reporting/">What to do '
+                "about suspected elder abuse or neglect at home</a> explains "
+                "the hotline and what each term covers.</p>",
+            ]),
+            ("If your parent says no", [
+                "<p>APS cannot make a capable adult accept help. The "
+                "Department on Aging&rsquo;s page on what happens after a report "
+                "says &ldquo;a competent person may refuse an assessment and "
+                "may refuse all services and interventions&rdquo;, and its "
+                "brochure says the program &ldquo;is based on the adult&rsquo;s "
+                "right to self-determination&rdquo;. Where a person has "
+                "dementia or another cognitive impairment, the same page says "
+                "the APS provider agency in some cases petitions the court for "
+                "guardianship, and that &ldquo;Guardianship and/or alternative "
+                "long-term care residential services are always the last "
+                "resort.&rdquo;</p>",
+                "<p>That leaves most of the work with the family: keep visiting, "
+                "keep the doctor involved, and start with what makes the home "
+                "dangerous: the task force guide&rsquo;s list of fire and "
+                "building code problems begins with blocked exits and includes "
+                "a stove, refrigerator or sink that does not work. If your parent "
+                "rents, the guide notes that the landlord is usually responsible "
+                "for repairing those, unless the lease says otherwise, and that "
+                "the tenant must then give the landlord access. "
+                '<a href="/guides/illinois-parent-refuses-to-move-guardianship/">'
+                "My parent is not safe at home but refuses to move</a> covers "
+                "what families can do before and after it comes to "
+                "guardianship.</p>",
+                "<p>If the home cannot be made safe, or your parent cannot keep "
+                "up with meals, medicines and bills even once it is cleared, "
+                "the question becomes how much help they need and where. The "
+                "free <a href=\"/\">six-question assessment</a> on this site "
+                "walks through that question. It asks for no name, no email "
+                "and no phone number to see results, and your answers never "
+                "leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -25412,7 +25578,7 @@ RELATED = {
         "evanston-who-to-call",
         "illinois-elder-abuse-reporting"],
     "evanston-who-to-call": [
-        "illinois-parent-unsafe-driving-family-report",
+        "parent-hoarding-unsafe-home-illinois",
         "skokie-who-to-call",
         "illinois-who-to-call"],
     "nursing-homes-evanston": [
@@ -25574,7 +25740,7 @@ RELATED = {
         "illinois-home-care-ombudsman-program"],
     "illinois-elder-abuse-reporting": [
         "illinois-parent-refuses-to-move-guardianship",
-        "illinois-home-care-ombudsman-program",
+        "parent-hoarding-unsafe-home-illinois",
         "elderly-parent-scammed-illinois"],
     "illinois-benefit-access-program": [
         "illinois-medicare-savings-program",
@@ -26104,6 +26270,14 @@ RELATED = {
         "rehab-hospital-or-nursing-home-rehab-medicare",
         "hospital-discharge-not-safe-to-go-home",
         "who-qualifies-for-assisted-living-illinois"],
+    # 16 Dec 2026 (ESCG worker ACQ-1160): the hoarding guide, named from the
+    # elder-abuse guide (replacing illinois-home-care-ombudsman-program, which
+    # keeps 2 inbound) and from evanston-who-to-call (replacing
+    # illinois-parent-unsafe-driving-family-report, which keeps 2).
+    "parent-hoarding-unsafe-home-illinois": [
+        "illinois-elder-abuse-reporting",
+        "illinois-parent-refuses-to-move-guardianship",
+        "parent-belongings-moving-assisted-living-evanston"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -27161,6 +27335,12 @@ CARDS = {
         "After a stroke: home, assisted living or nursing home?",
         "Medicare rehab first, then what an Illinois assisted living may not "
         "accept or keep: transfers, swallowing, speech and memory."),
+    "parent-hoarding-unsafe-home-illinois": (
+        "Staying at home",
+        "Parent hoarding and the home is unsafe",
+        "A local hoarding task force to call, when Adult Protective "
+        "Services treats hoarding as self-neglect, and why a forced "
+        "clean-out tends to backfire."),
 }
 
 
