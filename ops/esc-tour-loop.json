@@ -579,23 +579,10 @@
     "read_when": "31 Jan 2027 and 28 Feb 2027.",
     "stop_rule": "CONTINUE monthly if 10 or more say yes or 3 or more name a use. STOP the note if fewer than 4 say yes by 28 Feb; the January page stays as the yearly update."
    },
-   "status": "ready",
-   "found_utc": "2026-12-19T18:32Z"
-  },
-  {
-   "id": "ACQ-1411",
-   "task": "Verify the corrections to new-year-changes-older-parents-illinois",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:new-year-changes-older-parents-illinois:608a844",
-   "priority": 1,
-   "evidence": "commit 608a844 on claude/january-2027-changes-20261219",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-19T19:13Z"
+   "status": "waiting_on_owner",
+   "found_utc": "2026-12-19T18:32Z",
+   "waiting_for": "Merge of PR #431 (the 1 January 2027 page) and PR #430 (2027 home equity limits) with the package, ideally before 1 January. Then (c): one offer of the page, in their own threads, to organisations that answered before, prepared for the supervising session under ANNEX outreach; (d) a 1 February note only to those who said yes.",
+   "note": "19 Dec (cse_014eaiSePdF7ueLrr3eM1J2G): (a) audited every page quoting figures that change on 1 Jan: Medicare, Extra Help, MSP, CSRA/CSMNA, SLP and VA figures were already brought up to date by earlier sessions; the one gap, the 2027 federal home equity limit on the house-selling guide, is PR #430 (reader-verified). (b) built as PR #431 (reviewed, 8 corrections plus 5 additions applied, verified)."
   }
  ],
  "completed": [
@@ -36984,6 +36971,28 @@
    },
    "done_utc": "2026-12-19T19:13Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1411",
+   "task": "Verify the corrections to new-year-changes-older-parents-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:new-year-changes-older-parents-illinois:608a844",
+   "priority": 1,
+   "evidence": "commit 608a844 on claude/january-2027-changes-20261219",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-19T19:13Z",
+   "result": "Reader checked 608a844 (spousal allowances apply to a parent in long-term care; CSRA once-only): Corrections verified. Review PR opened.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/new-year-changes-older-parents-illinois.md"
+   },
+   "done_utc": "2026-12-19T19:15Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -36994,7 +37003,7 @@
   "picked": "none",
   "why": "Worked: planned distribution and partnerships (+0, no new evidence), lab look on objectives (no new project), ledger MODEL updated; stopped: no-worthwhile-work; resume: next Search Console read or 24 Dec reads"
  },
- "last_verified_action": "ACQ-1410 done 2026-12-19T19:13Z: Reader checked 935ec5f: referral wording holds; the answer-box spousal sentence still limited the income allowance to a parent entering care. Reopened; fixed i…",
+ "last_verified_action": "ACQ-1411 done 2026-12-19T19:15Z: Reader checked 608a844 (spousal allowances apply to a parent in long-term care; CSRA once-only): Corrections verified. Review PR opened.",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38053,15 +38062,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSePdF7ueLrr3eM1J2G",
-   "utc": "2026-12-19T19:13Z",
+   "utc": "2026-12-19T19:15Z",
    "since_utc": "2026-12-19T18:41Z",
    "stock_ready_start": 106,
    "time_s": {
-    "tasks": 1852,
+    "tasks": 1957,
     "planning": 52,
     "lab": 43
    },
-   "mark_utc": "2026-12-19T19:13:27Z",
+   "mark_utc": "2026-12-19T19:15:12Z",
    "deliverables": [
     "review_packet:ops/reviews/senior-living-adviser-who-pays-illinois.md",
     "verification:ops/reviews/senior-living-adviser-who-pays-illinois.md",
@@ -38072,13 +38081,10 @@
     "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md",
     "review_packet:ops/reviews/new-year-changes-older-parents-illinois.md",
     "verification:ops/reviews/new-year-changes-older-parents-illinois.md",
+    "verification:ops/reviews/new-year-changes-older-parents-illinois.md",
     "verification:ops/reviews/new-year-changes-older-parents-illinois.md"
    ],
-   "productive_min": 9,
-   "current": {
-    "what": "ACQ-1411",
-    "since_utc": "2026-12-19T19:13Z"
-   }
+   "productive_min": 11
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
@@ -47512,9 +47518,10 @@
      421,
      422,
      427,
-     429
+     429,
+     431
     ],
-    "owner_open": 30,
+    "owner_open": 31,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-19T16:23Z",
     "last_plan_result": "19 Dec 16:5xZ: today's three new-guide pull requests (#420 Glenview, #421 Rogers Park-West Ridge, #422 Lincolnwood) already fill the three-a-day page limit; the lane holds 29 unshipped of 30; Northbrook (ACQ-1324) waits on its date. Nothing added.",
