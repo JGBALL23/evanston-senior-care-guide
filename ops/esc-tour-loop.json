@@ -36657,10 +36657,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-19T16:25Z",
-  "event": "Make controller: completion of cse_014eaiSax3Gp3Wa9aTQuo76Z",
-  "picked": "ACQ-1397 done",
-  "why": "Worked: #423 found already re-cut as #427 and package record fixed; all lanes planned +0; two lab looks (no conversion defect; helper proposal); stopped: no-worthwhile-work; resume: search-console sweep 18:55Z"
+  "utc": "2026-12-19T16:44Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
+  "picked": "none",
+  "why": "Worked: lab look assets (no project; unsafe-driving title needs query rows); stopped: no-worthwhile-work; resume: search-console sweep 18:55Z"
  },
  "last_verified_action": "ACQ-1397 done 2026-12-19T16:21Z: Verdict: #423 cannot be cut again on main without changing a sentence. Checked 19 Dec 16:3xZ against main: skokie-who-to-call already carries main's verified A…",
  "last_stop": {
@@ -37720,15 +37720,138 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSd4VH1GDiP6GN26ShU",
-   "utc": "2026-12-19T16:41Z",
-   "since_utc": "2026-12-19T16:41Z",
-   "stock_ready_start": 106
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSd4VH1GDiP6GN26ShU",
+    "start_utc": "2026-12-19T16:41Z",
+    "end_utc": "2026-12-19T16:44Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
+    "time_by_kind": {
+     "lab: nothing found": 3,
+     "close": 1
+    },
+    "helper": {
+     "calls": 18,
+     "chars": 57704,
+     "status_calls": 0,
+     "status_chars": 0,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 2
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 44 the": 2
+    },
+    "procedure": {
+     "core": "4",
+     "annexes": [
+      "keep"
+     ],
+     "annex_chars": 5857
+    },
+    "outcome": "Worked: lab look assets (no project; unsafe-driving title needs query rows); stopped: no-worthwhile-work; resume: search-console sweep 18:55Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-19T18:55Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 2.2,
+    "budget_used_hours_7d": 18.9,
+    "productive_min": 1,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "class": "searched-nothing",
+    "stop": {
+     "reconsidered": "What holds the business back today by the numbers: 112 qualified visitors, 6 tour-form views and 0 inquiries in 28 days; Search Console 5,405 impressions, 22 clicks (16 Nov-13 Dec). The levers that move this now are shipping: re-cut row #426, #427 and the six North Shore town pages #428 are open and unmerged (checked 16:44Z), and ACQ-1390, the stock's next pool and the town-page verify-our-line emails all start when they merge. I read the ledger (23 entries: FB link posts and verify-line emails exhausted, offer emails failed hypothesis, GEOGRAPHY untested until the 23 and 30 Dec reads, five needs-owner entries already presented) and took one lab look of my own (lens assets): the four top-10…",
+     "open": {
+      "operator stock": {
+       "basis": "needs-evidence",
+       "why": "106 ready covers 21 and 22 Dec in full; 23 Dec is 44 short. stock.used_up records every class in the area as giving nothing between 13 and 18 Dec and no new list, route or fitting page exists today. The new pool is the …"
+      },
+      "project discovery": {
+       "basis": "needs-evidence",
+       "why": "One real look this session (lens assets, recorded empty with reasons). The remaining lens search-demand rests on the same 16 Dec Search Console read already examined by ACQ-1258 and today's search pass; the next read ar…"
+      },
+      "planning": {
+       "basis": "low-value",
+       "why": "All eight lanes were planned +0 at 16:22-16:24Z today on the same evidence and nothing new has arrived since; a second pass 20 minutes later would repeat it."
+      },
+      "backlog discovery": {
+       "basis": "low-value",
+       "why": "Three sessions today (15:26, 16:12, 16:21Z) ran planning, unshipped, lab and fallback looks on identical evidence; a fourth pass now is redundant research. It reopens on a merge of #426/#427/#428, the 18:55Z read, or a …"
+      }
+     }
+    },
+    "considered": "event waits ACQ-1390 (#426 open), ACQ-848, ACQ-1009 unchanged; plan: all 8 lanes planned +0 at 16:22-16:24Z, no newer evidence; lab assets: 4 zero-click top-10 pages, none actionable now; stock: classes used up, next pool town pages after merge; monitor not due; package done today",
+    "resume_when": "search-console sweep 18:55Z, or #426/#427/#428 merging",
+    "sweep_due_left": [],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-19T16:44Z",
+      "run": "cse_014eaiSd4VH1GDiP6GN26ShU",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "assets",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "search-demand"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 1,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens search-demand",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbAmVTEHoTwGd3NgvX",
     "start_utc": "2026-12-19T16:21Z",
@@ -46611,124 +46734,11 @@
     },
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdC1ieoM2xkpzReazQ",
-    "start_utc": "2026-12-16T15:35Z",
-    "end_utc": "2026-12-16T15:54Z",
-    "launch": "completion of cse_014eaiSbBtDquFDAZQPt5WB7",
-    "time_by_kind": {
-     "tasks": 10,
-     "discovery: nothing found": 9,
-     "discovery": 0,
-     "close": 0
-    },
-    "helper": {
-     "calls": 86,
-     "chars": 157684,
-     "status_calls": 5,
-     "status_chars": 76168,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "fallback",
-      "keep",
-      "review"
-     ],
-     "annex_chars": 32734
-    },
-    "outcome": "Worked: four left-out PRs re-merged with main; PRs #363 meal-site phones and #364 respite/adult-day links, both reader-verified; privacy scrub of single-visit notes; PR #362 re-read (1 sentence reopened). stopped: no-worthwhile-work; resume: sweep operator-next 17:28Z",
-    "done": 7,
-    "changed": 12,
-    "tasks": "ACQ-1156 done, ACQ-1118 done, ACQ-1182 done, ACQ-1185 done, ACQ-1186 done, ACQ-1184 done, ACQ-1183 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-16T17:28Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.6,
-    "budget_used_hours_7d": 27.9,
-    "productive_min": 11,
-    "deliverables": [
-     "pr:#356, #344, #345, #346 (merge commits 1477472f, 7638dea8, 146d97a0, c523c2b2)",
-     "verification:ops/reviews/live/illinois-home-delivered-meals.md",
-     "pr:#363",
-     "verification:ops/reviews/live/evanston-respite-care.md, ops/reviews/live/adult-day-care-evanston.md",
-     "pr:#364",
-     "data:ops/research/monitoring-vs-notice-2026-12-16.md#Scrub",
-     "verification:ops/reviews/privacy-notice-pr362-independent-read-2026-12-16.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "event waits: ACQ-1118 and ACQ-1156 released by merges of #341 and #357 and worked; ACQ-1009, ACQ-1019 still wait on owner decisions. Fallback: needs:hospital-delirium (drop: no allowed-host source), needs:not-eating (drop: covered by meals guide; Medicare MNT not applicable), search:respite-care-evanston (+1, PR #364), quality:package-357-live-deploy (0: new pages 404, deploy is the manual publish step). Sweeps none due (operator-next 17:28Z, search-console 20:11Z); plan not due; frontier not due; projects none due; lab lenses channels 18:30Z, operations 19:45Z; package done today, next 17 Dec 14:00Z; monitor last 09:13Z, not due. Supervisor tasks ACQ-1183, ACQ-1184 worked. Not done: ops/st…",
-    "resume_when": "2026-12-16T17:28Z sweep angle operator-next, or a merge or deploy of package #357's pages",
-    "sweep_due_left": [],
-    "sessions_24h": 17,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 4,
-     "avenue_classes": [
-      "needs",
-      "quality",
-      "search"
-     ],
-     "tasks_added": 1,
-     "concluded": {
-      "utc": "2026-12-16T15:54Z",
-      "run": "cse_014eaiSdC1ieoM2xkpzReazQ",
-      "explorations": 4,
-      "avenue_classes": [
-       "needs",
-       "quality",
-       "search"
-      ],
-      "tasks_added": 1,
-      "skipped": null,
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 210,
-     "ready_end": 198,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 1,
-     "empty_minutes": 4,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-19T16:25Z",
-   "eligible_now": 3,
+   "written_utc": "2026-12-19T16:44Z",
+   "eligible_now": 4,
    "next_due": [
     {
      "utc": "2026-12-19T18:55Z",
@@ -68303,10 +68313,10 @@
      "marker": null
     },
     "assets": {
-     "last_utc": "2026-12-18T18:57Z",
-     "run": "cse_014eaiSbvgwZexrjwWT5kFU3",
+     "last_utc": "2026-12-19T16:43Z",
+     "run": "cse_014eaiSd4VH1GDiP6GN26ShU",
      "project": null,
-     "result": "Lab look, lens assets, 18 Dec 2026 18:58-19:0xZ (cse_014eaiSbvgwZexrjwWT5kFU3). Read first: research unsafe-driving/preadmission/bed-hold (5, 19 and 7 files), the close of the earlier lab-assets look today (title side done: unsafe-driving changed 16 Dec, incontinence title already matches), ops/research/gsc-2026-12-16-make.md (top-10 pages with 0 clicks: unsafe-driving 49 impr pos 5.9, bed-hold 27 at 6.6, how-long-to-move 13 at 6.1, incontinence 26 at 8.7), and the ledger. Candidates compared: (1) a second title change on unsafe-driving: rejected, changed 16 Dec and Make's query rows stop at …",
+     "result": "Lens assets, 19 Dec 2026 (second question: pages inside Google's top 10 with no clicks). Evidence: Make Search Console read of 16 Dec (16 Nov-13 Dec, ops/research/gsc-2026-12-16-make.md) and main's build-guides.py history. Four pages sit at average position 5.9-8.7 with 0 clicks: unsafe-driving (49 impressions, pos 5.9), bed-hold (27, 6.6), incontinence supplies (26, 8.7), how-long-to-move (13, 6.1). Bed-hold: title and description already changed by PR #386 (merged after the read's period), so measure it first. How-long-to-move: changed 13 Dec (move-in sheet) and in the re-cut work; measure …",
      "marker": null
     },
     "benchmarks": {
@@ -68409,6 +68419,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-19T16:43Z",
+     "run": "cse_014eaiSd4VH1GDiP6GN26ShU",
+     "lens": "assets",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens assets, 19 Dec 2026 (second question: pages inside Google's top 10 with no clicks). Evidence: Make Search Console read of 16 Dec (16 Nov-13 Dec, ops/research/gsc-2026-12-16-make.md) and main's build-guides.py history. Four pages sit at average position 5.9-8.7 with 0 clicks: unsafe-driving (49 impressions, pos 5.9), bed-hold (27, 6.6), incontinence supplies (26, 8.7), how-long-to-move (13, 6.1). Bed-hold: title and description already changed by PR #386 (merged after the read's period), so measure it first. How-long-to-move: changed 13 Dec (move-in sheet) and in the re-cut work; measure first. Unsafe-driving: title unchanged since 3 Dec, but the read carries no query rows for it (only queries with 3+ impressions, none naming driving), so a new title would be a guess; the next read (sweep search-console 18:55Z) may carry its queries. Incontinence: 26 impressions a month, about one click at stake, not an Evanston senior-living decision. Verdict: no project; the one candidate with value (unsafe-driving title) needs-evidence: its query rows from the next Search Console read."
+    },
     {
      "utc": "2026-12-19T16:24Z",
      "run": "cse_014eaiSbAmVTEHoTwGd3NgvX",
@@ -69147,19 +69169,6 @@
      "beyond_cadence": true,
      "minutes": 3,
      "result": "Lens assets (beyond cadence; lens evidence not re-read). Looked outside today with two sub-agent passes (web search and page reads, 14 Dec 2026). (1) Top-10 pages with no clicks: all seven are PJ30's (Search Console read of 9 Dec); nothing outside it. (2) The five live printables answer 200 with no X-Robots-Tag and carry document titles, but none is in sitemap.xml; 'assisted living tour checklist printable' and 'senior living tour checklist pdf' are held by national PDFs (caring.com, aplaceformom, ahcancal, mn.gov, Sonida): a sitemap PR would chase national readers, so not built. (3) Local route for the who-to-call sheet: 'Evanston senior services', '... phone number', 'Evanston aging services' and 'who to call elderly parent Evanston' are led by cityofevanston.org pages titled 'Senior Services' and by epl.org 'Senior Services' directory results; the EPL directory answers 404 today (root and senior category), as PJ23 recorded 11 Dec, so those slots are stale. Our domain in none of the five. Our page's title ('Who to Call in Evanston When a Parent Needs Help') carries none of the searchers' words. Built: task ACQ-1072 (lane search, not before 16 Dec): at the first Search Console read after 13 Dec, if the page shows for 'senior services', 'aging' or 'who to call' queries, one review PR puts those words into its title and description (the live-page rule needs a query it already shows for, so no PR today; 19 PRs were opened on 14 Dec, past the fix allowance). Weighed and dropped: an EPL directory listing (gone), a checklist PDF landing page (national query, not families near Evanston)."
-    },
-    {
-     "utc": "2026-12-14T21:22Z",
-     "run": "cse_014eaiScGFgMi6z7Du7HAMVm",
-     "lens": "calendar",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/proposals/P-TAX-EXEMPT-2026-12-14.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 5,
-     "result": "Lens calendar (beyond cadence), built one banked post. Looked outside today with two sub-agent passes (web search and page reads, 14 Dec 2026): (1) dated moments 15 Dec 2026 to 28 Feb 2027 near Evanston beyond the 19 tracked: none confirmed on an opened page (EPL dementia workshop and Evanston Memory Cafe only as recurring patterns in snippets, epl.org/memory-care 404; EPL caregiver group page dated 2025; hfs.illinois.gov SLP resident fact sheet: no 2027 change, already handled by ACQ-213). (2) The county-senior-exemptions moment (no plan on the calendar): Cook County Senior Exemption and Senior Freeze after a move to assisted living; ilga.gov and the Assessor pages refused the sub-agent (403), snippets only. Queued as ACQ-1071, then found it duplicates ACQ-943 (PR #291 merged 13 Dec; the section is live on /guides/independent-living-evanston/, read by curl today) and dropped it. Candidates also weighed in the repo: winter respiratory peak -> discharge (duplicate of banked P-JAN-S12-DISCH), memory cafe organisers (City Senior Services emailed 3 Dec), Lunar New Year (waits on PJ25 read 22 Dec), tax deferral (reminder line only). BUILT: banked post P-TAX-EXEMPT (ops/proposals/P-TAX-EXEMPT-2026-12-14.md, growth.json, NEXT.md): Cook County families keeping a parent's house during an assisted-living move, landing the live exemption section of /guides/independent-living-evanston/, tag fb-<group>-<MMDD>-tax, held until the Assessor posts its 2027 filing period; claims from the live page read today, disclosure_check fb PASS. Better question for this lens: which tracked moment has a live asset but no operator slot or post in its window (the exemption section of #291 for the Assessor's spring filing season is one; dates not yet posted)."
     }
    ],
    "lenses": [
@@ -69310,9 +69319,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
+    "empty_streak": 1,
     "empty_minutes": 0,
-    "last_utc": "2026-12-19T16:24Z",
+    "last_utc": "2026-12-19T16:43Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -73738,5 +73747,5 @@
   },
   "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
  },
- "next_discovery": "Next: search-console sweep 18:55Z, lens operations/assets afterwards, monitor 20:43Z. #426, #427, #428 wait in the daily package (#423 superseded by #427, recorded). Stock is 44 short for Wed 23 Dec; the new town pages reopen verify-our-line emails once live. Proposal for the supervising session: ops/improve/proposals/2026-12-19-unshipped-knows-recut-prs.md."
+ "next_discovery": "Next: search-console sweep 18:55Z (check whether the read carries query rows for the unsafe-driving guide: title candidate), monitor 20:43Z. #426, #427, #428 wait in the daily package; ACQ-1390 starts when #426 merges. Stock 44 short for 23 Dec until the new town pages are live."
 }
