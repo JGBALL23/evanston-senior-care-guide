@@ -37031,10 +37031,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-19T21:44Z",
-  "event": "Make controller: API timer start (recovery/waiting work); payload carried the 16 Dec Search Console read already on record",
-  "picked": "none worked; ACQ-1390, ACQ-1402 still waiting (#426, #430, #431 unmerged)",
-  "why": "Worked: event waits checked (no change), demand and conversion planned +0, lab look found Google referrals up to 21 on 19 Dec; stopped: no-worthwhile-work; resume: 23:27Z sweep"
+  "utc": "2026-12-19T22:13Z",
+  "event": "Make controller: API timer start (recovery, waiting work, wake time or pickup); payload carried the 16 Dec Search Console read already on record",
+  "picked": "ACQ-1412 done",
+  "why": "Worked: ACQ-1412 replay shows the stock/plan start-rule proposal would suppress 0 of 35 off-schedule starts; lab assumption 21 recorded; stopped: no-worthwhile-work; resume: 23:27Z sweep"
  },
  "last_verified_action": "ACQ-1412 done 2026-12-19T22:12Z: Replay written into ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md. 79 starts in the last 80 session records: 17 chained, 27 dated, 35 …",
  "last_stop": {
@@ -38095,25 +38095,145 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSaVqvvNaxMTe13oqU1",
-   "utc": "2026-12-19T22:13Z",
-   "since_utc": "2026-12-19T22:11Z",
-   "stock_ready_start": 106,
-   "productive_min": 1,
-   "deliverables": [
-    "research_report:ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md",
-    "lab:assumptions built packet:ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md"
-   ],
-   "time_s": {
-    "tasks": 115,
-    "lab": 25
-   },
-   "mark_utc": "2026-12-19T22:13:20Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-19T20:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSaVqvvNaxMTe13oqU1",
+    "start_utc": "2026-12-19T22:11Z",
+    "end_utc": "2026-12-19T22:13Z",
+    "launch": "API timer start (recovery, waiting work, wake time or pickup); payload carried the 16 Dec Search Console read already on record",
+    "time_by_kind": {
+     "tasks": 2,
+     "lab": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 14,
+     "chars": 73968,
+     "status_calls": 1,
+     "status_chars": 44593,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 1
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 44 the": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "keep"
+     ],
+     "annex_chars": 14844
+    },
+    "outcome": "Worked: ACQ-1412 replay shows the stock/plan start-rule proposal would suppress 0 of 35 off-schedule starts; lab assumption 21 recorded; stopped: no-worthwhile-work; resume: 23:27Z sweep",
+    "done": 1,
+    "changed": 3,
+    "tasks": "ACQ-1412 done",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-19T23:27Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 3.3,
+    "budget_used_hours_7d": 17.9,
+    "productive_min": 1,
+    "deliverables": [
+     "research_report:ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md",
+     "lab:assumptions built packet:ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "What holds the business back by the numbers: 0 tour requests from the form to date, Search Console 16 Nov-13 Dec about 5,900 impressions and 31 clicks, the biggest page (does Medicare pay for senior care, 1,631 impressions) at position 38 with 0 clicks; Google referrals up to 21 on 19 Dec. Weighed: more stock, replanning, another lab lens, a Medicare-page rewrite (already pending as a review change, no newer read). The one ready task (ACQ-1412) is done and this session's lab look tested the assumption behind the open rule proposal (assumption 21). The launch payload carries the 16 Dec read already on record; no merge of #424, #426, #430, #431 and no owner answer since 21:44Z.",
+     "open": {
+      "operator stock": {
+       "basis": "low-value",
+       "why": "Every class is in used_up (each gave nothing on its last screen, 13-18 Dec) and 106 items fill 21 and 22 Dec; assumption 17 shows first emails rarely become placements, so a batch from used-up pools would be padding."
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "One real lab look done this session (assumptions lens, built the replay packet); six empty sprints today and no new evidence since the last, so another lens now would repeat them."
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "Every lane was planned +0 between 16:22Z and 21:44Z today; no lane's named evidence (Search Console read, reply, merge, owner answer) is newer than that pass."
+      },
+      "backlog discovery": {
+       "basis": "needs-evidence",
+       "why": "The needs, search, quality and channels avenues were explored in today's sessions with no new input since 21:44Z; a repeat would be redundant research."
+      }
+     }
+    },
+    "considered": "ready: ACQ-1412 done; lab: assumptions lens, built packet (replay); plan: all lanes planned +0 earlier today with no newer evidence; stock: every class used up, 106 ready; backlog discovery: no new input since 21:44Z; sweeps next at 23:27Z; waiting on Joseph: ACQ-848, 1009, 1390, 1398, 1402",
+    "resume_when": "sweep angle channel-yield at 2026-12-19T23:27Z, a new Search Console read, a merge of #424/#430/#431 or an owner answer",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-19T22:13Z",
+      "run": "cse_014eaiSaVqvvNaxMTe13oqU1",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "assumptions",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "model"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "packet:ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md"
+     ]
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens model",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSe5eFQGcTxygzKUSGE",
     "start_utc": "2026-12-19T21:41Z",
@@ -47248,132 +47368,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSe3PpPFXfAw445H188",
-    "start_utc": "2026-12-16T22:56Z",
-    "end_utc": "2026-12-16T23:21Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16T19:11Z)",
-    "time_by_kind": {
-     "tasks": 23,
-     "discovery": 1,
-     "discovery: nothing found": 1,
-     "close": 0
-    },
-    "helper": {
-     "calls": 62,
-     "chars": 92404,
-     "status_calls": 3,
-     "status_chars": 46194,
-     "refused": 1
-    },
-    "refused_by": {
-     "start (annex not read)": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "fallback",
-      "keep",
-      "review"
-     ],
-     "annex_chars": 32734
-    },
-    "outcome": "Worked: PR #369 regional ombudsman first on 5 live guides; PR #370 new long-term care ombudsman guide, both reader-verified; stopped: no-worthwhile-work; resume: SC3 01:43Z or ACQ-1217",
-    "done": 6,
-    "changed": 9,
-    "tasks": "ACQ-1213 done, ACQ-1214 done, ACQ-1215 done, ACQ-1216 done, ACQ-1218 done (reopened, fixed), ACQ-1219 done, ACQ-1217 ready (next session)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-17T01:43Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.9,
-    "budget_used_hours_7d": 27.0,
-    "productive_min": 9,
-    "deliverables": [
-     "verification:ops/reviews/live/ombudsman-regional-first-20261216.md",
-     "pr:369",
-     "review_packet:ops/reviews/illinois-long-term-care-ombudsman.md",
-     "verification:ops/reviews/illinois-long-term-care-ombudsman.md",
-     "verification:ops/reviews/illinois-long-term-care-ombudsman.md",
-     "guide:370"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready: ACQ-1213 done; fallback: search ltc-ombudsman query +1 (built, PR #370); needs AL responsible party +1 (ACQ-1217, left for the next session after a permission check refused an ilga.gov read; not retried); quality dead citations 0 (bot blocks and 000s already known); channels: City ombudsman coalition already on watch (F171a, 3 Dec), and legislators, ward newsletters, townships, Endeavor, discharge planners and parish nurses all explored before, so nothing new; frontier not due; sweeps cooling until 02:00Z; planner cooling until 03:09Z; ACQ-1009 waiting on Joseph",
-    "resume_when": "SC3 at 2026-12-17T01:43Z, sweeps at 02:00Z, or a session for ACQ-1217",
-    "sweep_due_left": [],
-    "sessions_24h": 23,
-    "handoff": {
-     "tasks_for_next_session": [
-      "ACQ-1217"
-     ],
-     "waits_for_next_due_session": false,
-     "why": null,
-     "make_ops_today_estimate": 55
-    },
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 3,
-     "avenue_classes": [
-      "needs",
-      "quality",
-      "search"
-     ],
-     "tasks_added": 2,
-     "concluded": {
-      "utc": "2026-12-16T23:21Z",
-      "run": "cse_014eaiSe3PpPFXfAw445H188",
-      "explorations": 3,
-      "avenue_classes": [
-       "needs",
-       "quality",
-       "search"
-      ],
-      "tasks_added": 2,
-      "skipped": null,
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 187,
-     "ready_end": 187,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "ready tasks: ACQ-1217",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-19T21:44Z",
+   "written_utc": "2026-12-19T22:13Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -47504,7 +47502,7 @@
    "merged_utc": "2026-12-19T15:20Z",
    "excluded_why_1219": "#428 (the Elderwerks listing on six who-to-call pages) waits for the owner's yes. The supervising session offered the listing in its email of 19 Dec before he had decided; his rule for conversations with organisations leaves a listing to him (disclosure policy, section 10: nothing is promised unless already decided by the owner). #428 is one commit on top of #427: CUT THE PACKAGE FROM #427 (the re-cut row with #423); #428 stays open on top of it and goes into the next package after his yes. Recorded 2026-12-19T22:10Z."
   },
-  "next_discovery": "Next due: sweep search-console 18:55Z, monitor 20:43Z; ACQ-1390 part 2 once #424 merges. Waiting on Joseph: #424 and the board lines in the private table.",
+  "next_discovery": "Next: sweep channel-yield at 23:27Z, then draft-review and publish-ready at 01:00Z; the lab lens model is next. Waiting on Joseph: merges of #424/#430/#431 and package decisions (ACQ-848, 1009, 1390, 1398, 1402). Note for the supervising session: the Control row flag field reads that the Procedure length (33727) differs from the verified core (28860).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
