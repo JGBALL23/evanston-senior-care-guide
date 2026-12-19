@@ -25041,14 +25041,16 @@ GUIDES = [
                    "their caregivers to local services. For suspected abuse, "
                    "neglect or exploitation of an older person living in the "
                    "community, the statewide, 24-hour Adult Protective Services "
-                   "Hotline is 1-866-800-1409; for a parent in a nursing home, the "
-                   "state&rsquo;s line is the Illinois Department of Public "
-                   "Health&rsquo;s Nursing Home Complaint Hotline, "
-                   "1-800-252-4343."),
+                   "Hotline is 1-866-800-1409; for a parent in a nursing home or "
+                   "an assisted living facility, the state&rsquo;s line is the "
+                   "Illinois Department of Public Health&rsquo;s complaint "
+                   "hotline, 1-800-252-4343, Monday to Friday 8:30 a.m. to 4:30 "
+                   "p.m."),
         "sources": srcs("lw_social", "niles_twp_faq", "niles_twp_social",
                         "niles_twp_legal", "niles_twp_pantry", "nssc_caregiver",
                         "idoa_helpline", "idoa_aps_program",
-                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+                        "idoa_abuse_reporting", "idph_ccr", "idph_ccr_form",
+                        "idoa_ombudsman_regions"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>The Village of Lincolnwood&rsquo;s social "
@@ -25088,7 +25090,16 @@ GUIDES = [
                 "line. For a parent in a Supportive Living Program setting, the "
                 "same page gives the Illinois Department of Healthcare and Family "
                 "Services&rsquo; SLP Complaint Hotline, "
-                '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="tel:+18445288444">1-844-528-8444</a>. That page '
+                "names no line for a licensed assisted living facility outside "
+                "the Supportive Living Program. The Illinois Department of "
+                "Public Health&rsquo;s complaint form lists &ldquo;nursing homes, "
+                "skilled nursing homes, licensed facilities for individuals with "
+                "intellectual disability, and assisted living facilities&rdquo; "
+                "among the places its Central Complaint Registry covers, and the "
+                "Department&rsquo;s complaints page gives that registry&rsquo;s "
+                "hotline as 800-252-4343, Monday to Friday 8:30 a.m. to 4:30 "
+                "p.m. "
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
                 "report.</p>",
@@ -25110,7 +25121,8 @@ GUIDES = [
                 "helpers are local middle and high school students; the Village "
                 "says they earn about $12 an hour, the exact amount agreed "
                 "between the resident and the student. To hire one, call "
-                '<a href="tel:+18477454717">847-745-4717</a>.</p>',
+                '<a href="tel:+18477454717">847-745-4717</a>; the Village says '
+                "you can also register online at lincolnwoodil.org/rescuerangers.</p>",
                 "<p><strong>A break for the family caregiver.</strong> North "
                 "Shore Senior Center offers respite for a caregiver looking "
                 "after an older adult; among its conditions, the person cared "
@@ -25132,9 +25144,12 @@ GUIDES = [
                 "8341 Lockwood Avenue in Skokie, on "
                 '<a href="tel:+18479830073">847-983-0073</a>, is &ldquo;operated '
                 "for the benefit of Township residents who are in need&rdquo;; "
-                "its page lists its hours.</p>",
-                "<p><strong>A legal question.</strong> Niles Township&rsquo;s "
-                "Senior Legal Help Desk &ldquo;is available to Niles Township "
+                "its page lists its hours and says &ldquo;The Food Pantry is "
+                "closed on the last two business days of the month for cleaning "
+                "and restocking.&rdquo;</p>",
+                "<p><strong>A legal question.</strong> Niles Township calls its "
+                "Legal Help Desk &ldquo;a new, free, weekly program&rdquo;; it "
+                "&ldquo;is available to Niles Township "
                 "residents age 60 or older who meet financial eligibility and "
                 "need assistance with a legal question.&rdquo; Appointments are "
                 "required, on Wednesdays from 1 to 5 p.m. at the Niles Township "
