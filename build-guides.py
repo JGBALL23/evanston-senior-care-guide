@@ -898,6 +898,14 @@ SRC = {
                         'https://ilga.gov/Legislation/PublicActs/View/104-0001'),
     "medicare_cog": ('Medicare.gov — Cognitive assessment & care plan services',
                      'https://www.medicare.gov/coverage/cognitive-assessment-care-plan-services'),
+    "medicare_depression_screening": ('Medicare.gov \u2014 Depression screening',
+                                      'https://www.medicare.gov/coverage/depression-screening'),
+    "medicare_mh_outpatient_dep": ('Medicare.gov \u2014 Mental health care (outpatient)',
+                                   'https://www.medicare.gov/coverage/mental-health-care-outpatient'),
+    "idhs_resources_988": ('Illinois Department of Human Services \u2014 Resources (988 and helplines)',
+                           'https://www.dhs.state.il.us/page.aspx?item=172735'),
+    "idoa_self_neglect_dep": ('Illinois Department on Aging \u2014 Self-Neglect (#Engage2Change brochure)',
+                              'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/engage/documents/engage2change-self-neglect-brochure.pdf'),
     "idoa_helpline": ('Illinois Department on Aging — Senior HelpLine',
                       'https://ilaging.illinois.gov/resources/helpline-main.html'),
     "idoa_aaa_list": ('Illinois Department on Aging — Area Agencies on Aging list',
@@ -25469,6 +25477,152 @@ GUIDES = [
         ],
     },
     {
+        "slug": "elderly-parent-depressed-wont-get-help-illinois",
+        "bridge": ("Getting your parent to a doctor is one question; whether "
+                   "they still have the help they need day to day, and where, "
+                   "is another."),
+        "reviewed": "2026-12-16",
+        "title": "Elderly Parent Depressed and Won't Get Help: Illinois",
+        "h1": "My elderly parent seems depressed and won't get help: what can we do in Illinois?",
+        "desc": ("A parent who seems depressed: Medicare's yearly depression "
+                 "screening, what Part B pays for counseling, the 988 line, "
+                 "and Illinois' Senior HelpLine."),
+        "intent": "elderly parent depressed won't get help",
+        "answer": ("Start with a primary care visit. Medicare Part B covers "
+                   "&ldquo;One depression screening each year&rdquo;, given "
+                   "in a primary care doctor&rsquo;s office or clinic, and "
+                   "under Part B your parent pays nothing if the provider "
+                   "accepts assignment (in a Medicare Advantage plan, ask the "
+                   "plan). If your parent may be in crisis, Medicare&rsquo;s "
+                   "page says to &ldquo;call or text 988&rdquo;, and to call "
+                   "911 for an immediate medical crisis. For local help in "
+                   "Illinois, the Department on Aging&rsquo;s <strong>Senior "
+                   "HelpLine, 1-800-252-8966</strong>, links people 60 and "
+                   "older and their caregivers to services. A parent who is "
+                   "able to decide can still say no."),
+        "sources": srcs("medicare_depression_screening", "medicare_mh_outpatient_dep",
+                        "idhs_resources_988", "idoa_helpline",
+                        "idoa_self_neglect_dep"),
+        "body": [
+            ("What Medicare covers: the yearly screening, then counseling", [
+                "<p>Medicare&rsquo;s page on depression screening describes it "
+                "plainly: &ldquo;During the screening, your doctor or other "
+                "health care provider will ask you questions to find out if you "
+                "have depression.&rdquo; It sets two conditions: &ldquo;You must "
+                "get the screening in a primary care setting (like a "
+                "doctor&rsquo;s office) where you can get follow-up treatment "
+                "and/or referrals to a mental health provider&rdquo;, and it is "
+                "covered &ldquo;Once a year.&rdquo; On cost, &ldquo;You pay "
+                "nothing if your provider accepts assignment&rdquo;, but "
+                "&ldquo;If you need follow-up treatments or go to a mental "
+                "health care provider, you may have to pay a copayment or "
+                "coinsurance.&rdquo; The page describes Part B; it "
+                "does not say how a Medicare Advantage plan handles the "
+                "screening, so a parent in one should ask the plan.</p>",
+                "<p>If the screening finds depression, Medicare&rsquo;s page on "
+                "outpatient mental health care says Part B covers "
+                "&ldquo;Individual and group psychotherapy with doctors (or with "
+                "certain other Medicare-enrolled licensed professionals, as the "
+                "state where you get the services allows)&rdquo; and "
+                "&ldquo;Family counseling, if the main purpose is to help with "
+                "your treatment.&rdquo; The same list includes &ldquo;Safety "
+                "planning interventions if you&rsquo;re at risk of suicide or "
+                "overdose.&rdquo; and notes that the one-time &ldquo;Welcome to "
+                "Medicare&rdquo; preventive visit includes &ldquo;a review of "
+                "your possible risk factors for depression.&rdquo; For a parent "
+                "who has had Part B for longer, the list adds a yearly "
+                "&ldquo;Wellness&rdquo; visit: &ldquo;Talk to your doctor or "
+                "other health care provider about changes in your mental health "
+                "since your last visit.&rdquo; Its list of providers includes "
+                "psychiatrists, clinical psychologists, clinical social workers, "
+                "nurse practitioners and mental health counselors. A parent "
+                "covered by Part B pays a share for those visits: &ldquo;After "
+                "you meet the Part B deductible, you pay 20% of the "
+                "Medicare-approved amount for visits to your health care "
+                "provider to diagnose or treat your condition.&rdquo; In a "
+                "hospital outpatient clinic or department, the page adds, "
+                "&ldquo;you may have to pay an additional copayment or "
+                "coinsurance to the hospital&rdquo;. Among the settings where "
+                "these Part B services are usually given, the page lists "
+                "&ldquo;Through telehealth&rdquo;, which may help with a parent "
+                "who will not go out; ask the provider whether they offer it. "
+                "It gives no figures for a "
+                "Medicare Advantage plan. Whether your parent is depressed, and "
+                "what treatment fits, is for a clinician to judge, not this "
+                "guide.</p>",
+            ]),
+            ("If you are worried about their safety", [
+                "<p>Medicare&rsquo;s outpatient mental health page says: "
+                "&ldquo;If you or someone you know is in crisis, call or text "
+                "988 or chat 988lifeline.org. Call 911 if you&rsquo;re in "
+                "immediate medical crisis.&rdquo; The Illinois Department of "
+                "Human Services&rsquo; resources page gives the same line: "
+                "&ldquo;Call or Text 9-8-8 if you or someone you know is "
+                "struggling with thoughts of suicide or facing a mental health "
+                "or substance use crisis.&rdquo; It says &ldquo;988 is a "
+                "confidential lifeline and services are available 24/7, 365 "
+                "days a year.&rdquo; For help finding mental health care when it "
+                "is not a crisis, the same page lists the DHS Helpline: "
+                "&ldquo;Call DHS's Helpline at 833-234-6343 (833-2-FIND-HELP) "
+                "or text &quot;HELP&quot; to 833234.&rdquo; The same number is "
+                "the Illinois Helpline for Opioids and Other Substances, for "
+                "substance use. You can call on your parent&rsquo;s behalf "
+                "if you are the one who is worried.</p>",
+            ]),
+            ("Local help in Illinois: the Senior HelpLine", [
+                "<p>The Illinois Department on Aging&rsquo;s Senior HelpLine is "
+                "<strong>1-800-252-8966</strong>, Monday through Friday, 8:30 "
+                "a.m. to 5:00 p.m. (711 for Illinois Relay). The Department says "
+                "it links &ldquo;individuals aged 60 and older and their "
+                "caregivers to local resources and support services in their "
+                "communities&rdquo;, and that its staff &ldquo;briefly assess "
+                "needs, send literature, and write referrals&rdquo; for "
+                "services that include care coordination, transportation and "
+                "nutrition services. The page does not list mental health "
+                "treatment among them, so for that the doctor is the route; the "
+                "HelpLine is for the practical help around it.</p>",
+                "<p>If your parent lives alone and is withdrawing from people, "
+                '<a href="/guides/parent-living-alone-lonely-illinois/">My '
+                "parent lives alone and is lonely</a> covers what Illinois "
+                "offers for that.</p>",
+            ]),
+            ("If your parent says no", [
+                "<p>Families often find the hardest part is that the parent "
+                "refuses. Illinois Adult Protective Services (APS) can look into "
+                "self-neglect of an adult 60 or older, or 18 to 59 with a "
+                "disability, who lives in their own home, and the Department on "
+                "Aging&rsquo;s self-neglect brochure notes that &ldquo;many of "
+                "the individuals who self-neglect refused medical care, refused "
+                "to take medications or otherwise engaged in behavior "
+                "detrimental to their health care.&rdquo; But it also says "
+                "&ldquo;A trained caseworker will analyze the person&rsquo;s "
+                "mental and physical condition and the situation at hand to make "
+                "the proper determination&rdquo;, and &ldquo;Anyone who is "
+                "suspected of self-neglect has the right to decline "
+                "services.&rdquo; The brochure says the APS program &ldquo;is "
+                "based on the adult&rsquo;s right to self-determination; no "
+                "decisions are made about the adult without the adult&rsquo;s "
+                "involvement and consent.&rdquo; That speaks only for APS. On "
+                "whether to call at all, it says &ldquo;you should call if you "
+                "suspect.&rdquo; The statewide, 24-hour Adult Protective "
+                "Services Hotline, listed on the Senior HelpLine page, is "
+                "<strong>1-866-800-1409</strong>. If your parent is in danger, "
+                "call or text 988, or call 911, as above. If you are worried "
+                "about whether they can make decisions at all, "
+                '<a href="/guides/illinois-parent-refuses-to-move-guardianship/">'
+                "My parent is not safe at home but refuses to move</a> covers "
+                "what Illinois allows.</p>",
+                "<p>If your parent will not go, you can still tell their "
+                "doctor what you have seen, and when. If you are starting to "
+                "wonder whether they can keep living as they do, the free "
+                "<a href=\"/\">six-question assessment</a> on this site walks "
+                "through how much help they need. It asks for no name, no email "
+                "and no phone number to see results, and your answers never "
+                "leave your device.</p>",
+            ]),
+        ],
+    },
+    {
         "slug": "elderly-parent-drinking-too-much-illinois",
         "bridge": ("Getting help with the drinking is one question; how much "
                    "day-to-day help your parent needs, and where they can get "
@@ -26265,8 +26419,10 @@ RELATED = {
     # 13 Dec 2026 (ESCG worker ACQ-922): the guide on talking to a parent
     # about assisted living replaces the family-meeting guide here (it keeps
     # two inbound links; the build check holds every guide at two or more).
+    # 16 Dec 2026 (ESCG worker ACQ-1169): the depression guide replaces
+    # illinois-parent-unsafe-driving-family-report (keeps 2 inbound).
     "illinois-parent-refuses-to-move-guardianship": [
-        "illinois-parent-unsafe-driving-family-report",
+        "elderly-parent-depressed-wont-get-help-illinois",
         "noticed-changes-in-parent-holiday-visit",
         "talk-to-parent-about-assisted-living-illinois"],
     "medicare-fast-appeal-hospital-rehab-discharge": [
@@ -26473,9 +26629,13 @@ RELATED = {
     # which keeps 3).
     # 18 Dec 2026 (ESCG worker ACQ-1310): the senior-transportation guide
     # replaces the home-delivered-meals guide here (it keeps two inbound).
+    # 16 Dec 2026 (ESCG worker ACQ-1169): the depression guide replaces
+    # illinois-home-delivered-meals (keeps 2 inbound).
+    # 18 Dec 2026 (ESCG worker ACQ-1337, re-cut of #360 on main): both kept;
+    # the depression guide takes the adult-day guide's slot.
     "parent-living-alone-lonely-illinois": [
         "senior-transportation-evanston",
-        "adult-day-care-medicare-illinois-va",
+        "elderly-parent-depressed-wont-get-help-illinois",
         "parent-hearing-loss-hearing-aids-illinois"],
     # 4 Dec 2026 (ESCG worker ACQ-614): the parent-losing-sight guide, named
     # from the equipment guide (replacing does-medicare-pay-for-senior-care,
@@ -26755,10 +26915,20 @@ RELATED = {
         "parent-belongings-moving-assisted-living-evanston"],
     # 16 Dec 2026 (ESCG worker ACQ-1164): the drinking guide, named from
     # assisted-living-come-and-go-illinois and noticed-changes-in-parent-holiday-visit.
+    # 19 Dec 2026 (ESCG worker ACQ-1391, re-cut row): the unsafe-driving guide
+    # replaces parent-keeps-falling-at-home-illinois here (it keeps 3 inbound), so
+    # that the unsafe-driving guide keeps 2 inbound after the hoarding and
+    # depression guides each took one of its slots.
     "elderly-parent-drinking-too-much-illinois": [
-        "parent-keeps-falling-at-home-illinois",
+        "illinois-parent-unsafe-driving-family-report",
         "illinois-elder-abuse-reporting",
         "assisted-living-come-and-go-illinois"],
+    # 16 Dec 2026 (ESCG worker ACQ-1169): the depression guide, named from
+    # parent-living-alone-lonely-illinois and illinois-parent-refuses-to-move-guardianship.
+    "elderly-parent-depressed-wont-get-help-illinois": [
+        "parent-living-alone-lonely-illinois",
+        "illinois-parent-refuses-to-move-guardianship",
+        "illinois-who-to-call"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -27830,6 +28000,11 @@ CARDS = {
         "Medicare's free yearly alcohol screening, the state's 24/7 "
         "substance use helpline, when drinking is self-neglect, and what "
         "to ask an assisted living."),
+    "elderly-parent-depressed-wont-get-help-illinois": (
+        "Staying at home",
+        "Elderly parent depressed and won't get help",
+        "Medicare's free yearly depression screening, what Part B pays "
+        "for counseling, the 988 line, and Illinois' Senior HelpLine."),
 }
 
 
