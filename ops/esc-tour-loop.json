@@ -37696,24 +37696,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSax3Gp3Wa9aTQuo76Z",
-   "utc": "2026-12-19T16:19Z",
+   "utc": "2026-12-19T16:20Z",
    "since_utc": "2026-12-19T16:12Z",
    "stock_ready_start": 106,
-   "current": {
-    "what": "plan:partnerships",
-    "since_utc": "2026-12-19T16:18Z"
-   },
    "deliverables": [
     "verification:ops/reviews/live/who-to-call-assisted-living-line.md",
     "pr:PR #427",
     "verification:ops/reviews/live/elderwerks-listing.md",
-    "pr:PR #428"
+    "pr:PR #428",
+    "lab:channels built pr:428"
    ],
    "time_s": {
     "tasks": 416,
-    "planning": 40
+    "planning": 40,
+    "lab": 14
    },
-   "mark_utc": "2026-12-19T16:19:36Z"
+   "mark_utc": "2026-12-19T16:19:50Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
@@ -68284,10 +68283,10 @@
      "marker": null
     },
     "channels": {
-     "last_utc": "2026-12-18T17:00Z",
-     "run": "cse_014eaiSdxMhdcUM9BHF9rQZR",
+     "last_utc": "2026-12-19T16:19Z",
+     "run": "cse_014eaiSax3Gp3Wa9aTQuo76Z",
      "project": null,
-     "result": "Lab look, lens channels, 18 Dec 2026 (worker cse_014eaiSdxMhdcUM9BHF9rQZR). Question taken: which page families near Evanston and the North Shore already read for a parent's care does not yet name the guide, and what would its keeper need. Sources read today: (1) this worker's web search for the site's own name: no page of evanstonseniorcareguide.com returned, results are caring.com, care.com, seniorliving.org, epl.org directory and the City of Evanston's Dementia Friendly Evanston Resources page (same absence as recorded 13 Dec; PJ13 evidence, nothing new to build: announcing pages is the su…",
+     "result": "Lens channels, question 1 (a page families read that does not name the guide, and what its keeper needs). Read today: the free senior-housing advisory that asked to be listed (19 Dec). Its own Directory of Partners and Support Services and its printed Senior Resource Directory (350+ pages, 10,000 copies, distributed twice a year; next edition printing January 2027) are pages that families and discharge planners read when they choose. As its Sponsorship page reads, though, a line there comes with advertising or with network membership. That makes it spending, or a paid or reciprocal arrangemen…",
      "marker": null
     },
     "partners": {
@@ -68376,6 +68375,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-19T16:19Z",
+     "run": "cse_014eaiSax3Gp3Wa9aTQuo76Z",
+     "lens": "channels",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:428"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lens channels, question 1 (a page families read that does not name the guide, and what its keeper needs). Read today: the free senior-housing advisory that asked to be listed (19 Dec). Its own Directory of Partners and Support Services and its printed Senior Resource Directory (350+ pages, 10,000 copies, distributed twice a year; next edition printing January 2027) are pages that families and discharge planners read when they choose. As its Sponsorship page reads, though, a line there comes with advertising or with network membership. That makes it spending, or a paid or reciprocal arrangement, so it is the owner's decision; the recommendation (not to buy, not to ask for anything in return) is in the private table row. What its keeper needed from us, a free and neutral listing, was built: PR #428. Question 2 (a way of reaching families not yet tried): none new with a first test this week. The town pages for Wilmette, Glenview, Lincolnwood and Rogers Park in #426 each name about fifteen local services, so they reopen EMAIL-VERIFY-LINE for those towns once #426 is live (ledger reopen_when). That waits on the merge."
+    },
     {
      "utc": "2026-12-19T14:59Z",
      "run": "cse_014eaiSeY5EwnRaEpbtxneZS",
@@ -69111,19 +69124,6 @@
      "beyond_cadence": true,
      "minutes": 10,
      "result": "Empty sprint, said plainly (lens experiments, beyond cadence, so the lens evidence was not re-read). Checked in the repo first: the next versions I considered already exist (P-WINTER other towns: only Evanston and Skokie have a program, read 14 Dec; a January rate-letter post: rate-nsh-0105 and rate-wil-0111 already in growth.json; PJ23 directory map complete; PJ30 pages 4-7 all built). Outside look today (sub-agent, web search and page reads): Illinois laws from 1 Jan 2027 not yet on the site. Found HB 4868 (nursing homes report incidents to IDPH), HB 4509, PA 104-0490 (no hospital lien on a main home), SB 2771 (988 display), others minor; ilga.gov refused the sub-agent so no statute was read. Item 1 verified on ftp.ilga.gov (Public Act 104-0778, effective January 1, 2027) and queued as ACQ-1070 for after #319; item 3 read as PA 104-0490. Nothing built: none reaches a family near a tour within seven days, and the one that fits a ranking page (complaint guide) is blocked by pending PR #319. Recorded in ops/research/illinois-2027-laws-gap-scan-2026-12-14.md with the next step after #319 settles."
-    },
-    {
-     "utc": "2026-12-14T20:55Z",
-     "run": "cse_014eaiSeCtKnVc554pgHciQ7",
-     "lens": "open-field",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ08"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Open-field lens, 14 Dec 2026: outside read today (City of Evanston ombudsman page, Illinois Legal Aid Online discharge pages, IDPH termination form, Consumer Voice fact sheets) found no Illinois one-page family handout on assisted living move-out notices; only IDPH's form and the rules state the 30-day notice, the 10-day hearing request and the right to stay together. Built it: branch claude/move-out-notice-sheet (ab6472b), tools/move_out_notice_sheet.mjs, _dist/downloads/assisted-living-move-out-notice-checklist.pdf (one US Letter page, ref sheet-moveout, standard disclosure footer and untagged tour line) and tools/test_move_out_notice_pdf.py (every rule sentence and phone number word for word on the guide page; sources are the guide's citations); test.js 821/821. Independent reader: defects in the first version (Evanston hotline without the guide's 'ask whether it covers assisted living'; unpaid charges read as the only reason; form vs notice wording), all fixed, re-read: holds. Families reached: those holding a move-out notice, who will soon look for another place; handed out by ombudsman volunteers, care managers and elder-law offices. PR when the next day's allowance has room (after the PJ30 PRs); the operator offer waits until the PDF is live."
     }
    ],
    "lenses": [
@@ -69274,9 +69274,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 10,
-    "empty_minutes": 3,
-    "last_utc": "2026-12-19T14:59Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-19T16:19Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
