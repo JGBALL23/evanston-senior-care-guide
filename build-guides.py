@@ -580,7 +580,7 @@ SRC = {
     # Read 16 Dec 2026 (ESCG worker ACQ-1151): "Effective January 1, 2027, the
     # resource standards for single and married QMBs, SLMBs, and QIs will be,
     # respectively, $10,320 and $15,470."
-    "cms_cib_20261124": ('CMS Informational Bulletin, 24 November 2026 — 2027 Medicare Savings Program resource standards',
+    "cms_cib_20261124": ('CMS Informational Bulletin, 24 November 2026 — 2027 SSI, Spousal Impoverishment, and Medicare Savings Program Resource Standards (PDF)',
                          'https://www.medicaid.gov/federal-policy-guidance/downloads/cib11242026.pdf'),
     "mmsp": ('Medicare.gov — Medicare Savings Programs',
              'https://www.medicare.gov/medicare-savings-programs'),
