@@ -36627,6 +36627,31 @@
    },
    "lesson": "An organisation's own site can show how it is funded; quoting that line plainly lets the listing stay neutral.",
    "done_utc": "2026-12-19T16:19Z"
+  },
+  {
+   "id": "ACQ-1397",
+   "priority": 1,
+   "status": "done",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "recut-pr:423",
+   "task": "Cut pull request #423 again from main so that its verified work can ship (RE-CUT ON MAIN: python3 ops/loopctl.py unshipped prints the method)",
+   "evidence": "controller/package/out of the cut of 2026-12-19T14:01Z: not in the re-cut row #426 (19 Dec, ACQ-1391): its skokie-who-to-call figures_except ('the Illinois Department of Publi…",
+   "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of waiting unmerged; nothing new is researched or written",
+   "executor": "worker (research and preparation only)",
+   "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
+   "found_utc": "2026-12-19T16:21Z",
+   "result": "Verdict: #423 cannot be cut again on main without changing a sentence. Checked 19 Dec 16:3xZ against main: skokie-who-to-call already carries main's verified ACQ-1328 figures_except clause (\"North Shore Senior Center&rsquo;s, read on 18 December 2026\"); #423 sets the same field to \"the Illinois Department of Public Health&rsquo;s complaint hotline hours, read on 19 December 2026\". The field renders one sentence, so re-applying #423 word for word would overwrite main's verified clause, and joining both would be new wording. The rest of #423 (Evanston and Morton Grove figures_except, idph_ccr sources on the three pages, the Morton Grove closing sentence, check-guides.js) has no collision. Needs one choice by the supervising session: the joined Skokie clause (both read dates) or one of the two; after that the re-cut is mechanical. #426 (the 14-PR row) is open and mergeable; cutting #423 after #426 merges avoids a second collision. No pull request opened.",
+   "verdicts": [
+    "#423: needs-decision (Skokie figures_except sentence collides with ACQ-1328 on main)"
+   ],
+   "lesson": "A single-value field shared by two verified changes is a sentence collision, not a list union.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR 423"
+   },
+   "done_utc": "2026-12-19T16:21Z"
   }
  ],
  "blocked": [],
@@ -36637,7 +36662,7 @@
   "picked": "ACQ-1394 done (PR #427); ACQ-1395 done (verified); ACQ-1393 done (PR #428); ACQ-1396 done (publish-ready)",
   "why": "Worked: PR #427 (#423 on the re-cut row, Skokie footnote joined) and PR #428 (Elderwerks listing on six town pages), both verified by readers; stopped: context-full; resume: next session continues planning and stock"
  },
- "last_verified_action": "ACQ-1393 done 2026-12-19T16:19Z: PR #428 against main from claude/elderwerks-listing-20261219 (844f78a, stacked on #427 and #426, so it merges in any order). It adds a 'Help choosing senior ho…",
+ "last_verified_action": "ACQ-1397 done 2026-12-19T16:21Z: Verdict: #423 cannot be cut again on main without changing a sentence. Checked 19 Dec 16:3xZ against main: skokie-who-to-call already carries main's verified A…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -37698,7 +37723,14 @@
    "holder": "cse_014eaiSbAmVTEHoTwGd3NgvX",
    "utc": "2026-12-19T16:21Z",
    "since_utc": "2026-12-19T16:21Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "deliverables": [
+    "verdict:PR 423"
+   ],
+   "time_s": {
+    "tasks": 47
+   },
+   "mark_utc": "2026-12-19T16:21:47Z"
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
