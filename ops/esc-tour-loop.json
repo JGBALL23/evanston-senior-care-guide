@@ -560,21 +560,6 @@
    "waiting_for": "PR #431 (the 1 January 2027 page) and PR #430 (2027 home equity limits) live through the daily package of 20 Dec, which the supervising session merges at about 15:10Z. Not a wait for the owner.",
    "note": "19 Dec (cse_014eaiSePdF7ueLrr3eM1J2G): (a) audited every page quoting figures that change on 1 Jan: Medicare, Extra Help, MSP, CSRA/CSMNA, SLP and VA figures were already brought up to date by earlier sessions; the one gap, the 2027 federal home equity limit on the house-selling guide, is PR #430 (reader-verified). (b) built as PR #431 (reviewed, 8 corrections plus 5 additions applied, verified).",
    "not_before_utc": "2026-12-20T15:40Z"
-  },
-  {
-   "id": "ACQ-1430",
-   "task": "Verify the corrections to highlands-evanston-state-record",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify:highlands-evanston-state-record:0246fa2",
-   "priority": 1,
-   "evidence": "PR #435 commit 0246fa2",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-19T23:24Z"
   }
  ],
  "completed": [
@@ -37505,17 +37490,38 @@
     "ref": "ops/reviews/assisted-living-evanston.md"
    },
    "done_utc": "2026-12-19T23:32Z"
+  },
+  {
+   "id": "ACQ-1430",
+   "task": "Verify the corrections to highlands-evanston-state-record",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify:highlands-evanston-state-record:0246fa2",
+   "priority": 1,
+   "evidence": "PR #435 commit 0246fa2",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-19T23:24Z",
+   "result": "Independent agent checked 0246fa2 (PR #435): both changed sentences match the IDPH record (headless Chrome). Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/highlands-evanston-state-record.md"
+   },
+   "done_utc": "2026-12-19T23:40Z"
   }
  ],
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-19T22:13Z",
-  "event": "Make controller: API timer start (recovery, waiting work, wake time or pickup); payload carried the 16 Dec Search Console read already on record",
-  "picked": "ACQ-1412 done",
-  "why": "Worked: ACQ-1412 replay shows the stock/plan start-rule proposal would suppress 0 of 35 off-schedule starts; lab assumption 21 recorded; stopped: no-worthwhile-work; resume: 23:27Z sweep"
+  "utc": "2026-12-19T23:40Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (payload with GSC read of 16 Dec)",
+  "picked": "ACQ-1398 done, ACQ-1413 done, ACQ-1414 done, ACQ-1415 done, ACQ-1416 done, ACQ-1417..1432 reviews and verifications done",
+  "why": "Worked: Line D reviews 1-6 built as 7 draft PRs (#432-#438), each independently reviewed and its corrections verified; all excluded until the owner's yes; stopped: context-full; resume: next session for stock and lab"
  },
- "last_verified_action": "ACQ-1432 done 2026-12-19T23:32Z: Independent agent checked b6976aa (PR #432): the Westminster Place cell now keeps the source's independent-living limit; quotecheck 13/13 on a scratch copy (th…",
+ "last_verified_action": "ACQ-1430 done 2026-12-19T23:40Z: Independent agent checked 0246fa2 (PR #435): both changed sentences match the IDPH record (headless Chrome). Corrections verified.",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38574,43 +38580,132 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdUMUTKoYwk78kDmwj",
-   "utc": "2026-12-19T23:32Z",
-   "since_utc": "2026-12-19T22:41Z",
-   "stock_ready_start": 106,
-   "deliverables": [
-    "pr:#432, #433",
-    "pr:#434",
-    "pr:#435, #436",
-    "review_packet:ops/reviews/memory-care-evanston.md",
-    "review_packet:ops/reviews/nursing-homes-evanston-line-d.md",
-    "pr:#437",
-    "verification:ops/reviews/nursing-homes-evanston-line-d.md",
-    "pr:#438",
-    "verification:ops/reviews/memory-care-evanston.md",
-    "review_packet:ops/reviews/norwood-court-evanston-state-record.md",
-    "review_packet:ops/reviews/assisted-living-cost-evanston.md",
-    "verification:ops/reviews/memory-care-evanston.md",
-    "verification:ops/reviews/assisted-living-cost-evanston.md",
-    "review_packet:ops/reviews/life-plan-communities-evanston.md",
-    "review_packet:ops/reviews/highlands-evanston-state-record.md",
-    "verification:ops/reviews/life-plan-communities-evanston.md",
-    "verification:ops/reviews/norwood-court-evanston-state-record.md",
-    "review_packet:ops/reviews/assisted-living-evanston.md",
-    "verification:ops/reviews/assisted-living-evanston.md",
-    "verification:ops/reviews/assisted-living-evanston.md"
-   ],
-   "time_s": {
-    "tasks": 3069,
-    "planning": 28
-   },
-   "mark_utc": "2026-12-19T23:32:37Z",
-   "productive_min": 18
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-19T20:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdUMUTKoYwk78kDmwj",
+    "start_utc": "2026-12-19T22:41Z",
+    "end_utc": "2026-12-19T23:40Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (payload with GSC read of 16 Dec)",
+    "time_by_kind": {
+     "tasks": 59,
+     "planning": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 135,
+     "chars": 122288,
+     "status_calls": 2,
+     "status_chars": 47969,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 26019
+    },
+    "outcome": "Worked: Line D reviews 1-6 built as 7 draft PRs (#432-#438), each independently reviewed and its corrections verified; all excluded until the owner's yes; stopped: context-full; resume: next session for stock and lab",
+    "done": 21,
+    "changed": 30,
+    "tasks": "ACQ-1398 done, ACQ-1413 done, ACQ-1414 done, ACQ-1415 done, ACQ-1416 done, ACQ-1417..1432 reviews and verifications done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-20T01:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 4.3,
+    "budget_used_hours_7d": 18.5,
+    "productive_min": 18,
+    "deliverables": [
+     "pr:#432, #433",
+     "pr:#434",
+     "pr:#435, #436",
+     "review_packet:ops/reviews/memory-care-evanston.md",
+     "review_packet:ops/reviews/nursing-homes-evanston-line-d.md",
+     "pr:#437",
+     "verification:ops/reviews/nursing-homes-evanston-line-d.md",
+     "pr:#438",
+     "verification:ops/reviews/memory-care-evanston.md",
+     "review_packet:ops/reviews/norwood-court-evanston-state-record.md",
+     "review_packet:ops/reviews/assisted-living-cost-evanston.md",
+     "verification:ops/reviews/memory-care-evanston.md",
+     "verification:ops/reviews/assisted-living-cost-evanston.md",
+     "review_packet:ops/reviews/life-plan-communities-evanston.md",
+     "review_packet:ops/reviews/highlands-evanston-state-record.md",
+     "verification:ops/reviews/life-plan-communities-evanston.md",
+     "verification:ops/reviews/norwood-court-evanston-state-record.md",
+     "review_packet:ops/reviews/assisted-living-evanston.md",
+     "verification:ops/reviews/assisted-living-evanston.md",
+     "verification:ops/reviews/assisted-living-evanston.md",
+     "verification:ops/reviews/highlands-evanston-state-record.md"
+    ],
+    "stop_reason": "context-full",
+    "class": "continuing",
+    "stop": null,
+    "considered": "Line D tasks ACQ-1398, 1413-1416: built. Reviews and verifications ACQ-1417-1432: done by fresh agents. Sweep channel-yield: +0 (no tag gave a tour-path step in 7 days). Event waits ACQ-848, ACQ-1009: waiting on Joseph. Stock (44 short) and lab (search-demand): not reached, context. Package: not due (next 2026-12-20T14:00Z).",
+    "resume_when": "Now: a fresh session for operator stock and the lab; sweeps draft-review/publish-ready at 2026-12-20T01:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "search-demand",
+      "local-seo"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens search-demand, local-seo",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSaVqvvNaxMTe13oqU1",
     "start_utc": "2026-12-19T22:11Z",
@@ -47766,127 +47861,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbwiTLukVBwsRgmG5H",
-    "start_utc": "2026-12-16T23:22Z",
-    "end_utc": "2026-12-16T23:59Z",
-    "launch": "completion of cse_014eaiSe3PpPFXfAw445H188",
-    "time_by_kind": {
-     "tasks": 35,
-     "discovery": 1,
-     "discovery: nothing found": 1,
-     "close": 0
-    },
-    "helper": {
-     "calls": 120,
-     "chars": 131882,
-     "status_calls": 3,
-     "status_chars": 45936,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "fallback",
-      "keep",
-      "review"
-     ],
-     "annex_chars": 32734
-    },
-    "outcome": "Worked: 4 review PRs (#371 AL contract signing, #372 and #374 SLP dementia units from 44, #373 home-care dementia training), each reader-verified; stopped: context-full; resume: next session continues the backlog look",
-    "done": 4,
-    "changed": 16,
-    "tasks": "ACQ-1217 done (PR #371); ACQ-1223 done (PR #373); ACQ-1224 done (PR #372); ACQ-1232 done (PR #374); reader tasks ACQ-1220, 1221, 1222, 1225 to 1231, 1233 to 1235 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-17T01:43Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 6.5,
-    "budget_used_hours_7d": 27.4,
-    "productive_min": 32,
-    "deliverables": [
-     "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
-     "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
-     "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
-     "pr:371",
-     "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
-     "verification:ops/reviews/live/younger-onset-dementia-care-illinois.md",
-     "verification:ops/reviews/live/younger-onset-dementia-care-illinois.md",
-     "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
-     "verification:ops/reviews/live/younger-onset-dementia-care-illinois.md",
-     "pr:372",
-     "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
-     "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
-     "pr:373",
-     "verification:ops/reviews/live/illinois-supportive-living-program.md",
-     "verification:ops/reviews/live/illinois-supportive-living-program.md",
-     "verification:ops/reviews/live/illinois-supportive-living-program.md",
-     "pr:374"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: 13 independent-reader rounds across 4 pages (each reopened at least once except #371's last two), plus the sources read for them. Fallback avenues recorded: search dementia-care-evanston-serp-1216 (+1), needs state-agency-notices-nov-dec-2026 (+1), channels younger-onset-dementia-family-programs (+0: UChicago phone only, Rush Without Warning watch). Follow-up from today's finding: SLP guide (+1, PR #374). Not explored: quality avenue (one ran 23:17Z today); frontier not due; plan cooling until 03:09Z; sweeps due 02:00Z; no projects or lens due; package done today.",
-    "resume_when": "now: a fresh session can continue the backlog look (fallback still due) until the window closes at 04:00Z; then SC3 at 01:43Z and the sweeps at 02:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 22,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 3,
-     "avenue_classes": [
-      "channels",
-      "needs",
-      "search"
-     ],
-     "tasks_added": 2,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 187,
-     "ready_end": 187,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-19T22:13Z",
+   "written_utc": "2026-12-19T23:40Z",
    "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-19T23:27Z",
-     "what": "sweep angle channel-yield"
-    },
     {
      "utc": "2026-12-20T01:00Z",
      "what": "sweep angle draft-review"
@@ -47906,6 +47886,10 @@
     {
      "utc": "2026-12-20T08:43Z",
      "what": "monitor"
+    },
+    {
+     "utc": "2026-12-20T09:28Z",
+     "what": "sweep angle operator-next"
     }
    ]
   },
@@ -74949,5 +74933,5 @@
   },
   "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
  },
- "next_discovery": "Next: channel-yield sweep 23:27Z, draft-review and publish-ready sweeps 20 Dec 01:00Z; 20 Dec 12:00Z ACQ-1324 (Northbrook), ACQ-1257, ACQ-1399, then ACQ-1005 at 20:31Z. Google referrals rose to 21 on 19 Dec: read which queries at the 23 Dec Search Console read. Waiting on Joseph: re-cut row #426, #429-#431, line D, MODEL."
+ "next_discovery": "Line D reviews 1-6 are prepared as DRAFT PRs #432-#438, each reviewed and its corrections verified by independent agents, all in controller/package/excluded until the owner says yes per page (owner notes in ops/reviews/owner/). Next: operator stock (44 short for 21-23 Dec) and a lab look (lens search-demand), then sweeps draft-review/publish-ready at 01:00Z."
 }

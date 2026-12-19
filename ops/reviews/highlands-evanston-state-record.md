@@ -40,3 +40,14 @@ Verdict: publish-ready after corrections
 
 Reader: agent in cse_014eaiSdUMUTKoYwk78kDmwj
 Corrections applied: claude/line-d-community-highlands 0246fa2 (the required correction; also the "View 2567" wording found by the reader of #436; recommended additions not applied), 2026-12-19, cse_014eaiSdUMUTKoYwk78kDmwj
+
+## Reader check 2026-12-19
+
+Commit 0246fa2, branch claude/line-d-community-highlands, read in /tmp/reader-highlands-v (no file changed, nothing committed). Checker: 0 quotations, 2 short terms NOT FOUND ("Annual Licensure Only", "View 2567"), 5 cited pages, 0 unreadable. The checker's copy of the script-rendered IDPH Facility Lookup holds no record text. I opened it myself in headless Chrome on 19 Dec 2026: Facility Type "Assisted Living/Shared Housing Establishment", name "HIGHLANDS AT WESTMINSTER PLACE", then the Facility Information and Surveys tabs. Both changed sentences are the same in _dist/guides/highlands-evanston-state-record/index.html and build-guides.py. Links in the section are unchanged and resolve on origin/main (/guides/check-illinois-inspection-records/, /guides/licensed-assisted-living-evanston-idph-list/).
+
+- "The same tab lists other surveys too, such as investigations of incidents the establishment reported and of complaints, and for some surveys it offers a document to view, labelled “View 2567”." Source: IDPH Facility Lookup, Highlands at Westminster Place, Surveys tab. Four of the six rows (07/31/2026 "7D FRI = Facility Reported Incident", 09/05/2025 "30D COI = Complaint Original Investigation", 06/05/2025 "Annual Lic. Only = Annual Licensure Only Survey", 05/09/2025 "7D FRI = Facility Reported Incident") carry the link "View 2567"; the rows dated 09/07/2023 and 07/12/2023 do not. The quoted label is FOUND character for character on the cited page the checker could not read. Same scope: this establishment's Surveys tab; "for some surveys" matches four of six rows.
+- "In IDPH’s assisted living record, memory care is not a separate license: the record says only whether the establishment has an approved Alzheimer’s Special Care Program and how many Alzheimer’s units it lists (none are listed here)." Source: same record, Facility Information tab, "Assisted Living / Shared Housing Details": "Number of Permanent Units (Not Floating) 85 / Number of Floating Units / Number of Alzheimer's Units / Number of Independent Units" (Alzheimer's field blank), and "Approved Services: Alzheimer's Special Care Program No". Same scope: the assisted living/shared housing record of this establishment; "Alzheimer’s units" now names the source's field, and "none are listed here" matches the blank field. The required correction is applied as written in the review.
+
+Corrections verified
+
+Corrections verified: 2026-12-19, agent in cse_014eaiSdUMUTKoYwk78kDmwj (Reader check above)
