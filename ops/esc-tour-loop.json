@@ -36999,10 +36999,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-19T19:44Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (payload: GSC read of 16 Dec, already recorded)",
-  "picked": "ACQ-1401 waiting_on_data (rechecked)",
-  "why": "Worked: rechecked event waits; lab look on the IDPH home-care flyer for ACQ-1401 (still unpublished); stopped: no-worthwhile-work; resume: 20:43Z monitor, #426 merge or 23 Dec Search Console read"
+  "utc": "2026-12-19T20:14Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup||gsc||read=2026-12-16T19:11Z (repeat of the 16 Dec read)",
+  "picked": "none ready; ACQ-1390, 1398, 1402, 848, 1009 waiting_on_owner unchanged; ACQ-1401 waiting_on_data unchanged",
+  "why": "Worked: planned search and partnerships (+0), lab look empty; stopped: no-worthwhile-work; resume: 20 Dec 12:00Z Northbrook build or an owner answer/merge"
  },
  "last_verified_action": "ACQ-1411 done 2026-12-19T19:15Z: Reader checked 608a844 (spousal allowances apply to a parent in long-term care; CSRA once-only): Corrections verified. Review PR opened.",
  "last_stop": {
@@ -38062,21 +38062,140 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbiirrrCsCEjqJaige",
-   "utc": "2026-12-19T20:13Z",
-   "since_utc": "2026-12-19T20:11Z",
-   "stock_ready_start": 106,
-   "productive_min": 2,
-   "time_s": {
-    "lab: nothing found": 154,
-    "planning": 13
-   },
-   "mark_utc": "2026-12-19T20:13:47Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-19T08:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbiirrrCsCEjqJaige",
+    "start_utc": "2026-12-19T20:11Z",
+    "end_utc": "2026-12-19T20:14Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup||gsc||read=2026-12-16T19:11Z (repeat of the 16 Dec read)",
+    "time_by_kind": {
+     "lab: nothing found": 3,
+     "planning": 0,
+     "close": 1
+    },
+    "helper": {
+     "calls": 23,
+     "chars": 112190,
+     "status_calls": 1,
+     "status_chars": 44685,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 2
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 44 the": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep"
+     ],
+     "annex_chars": 5857
+    },
+    "outcome": "Worked: planned search and partnerships (+0), lab look empty; stopped: no-worthwhile-work; resume: 20 Dec 12:00Z Northbrook build or an owner answer/merge",
+    "done": 0,
+    "changed": 2,
+    "tasks": "none ready; ACQ-1390, 1398, 1402, 848, 1009 waiting_on_owner unchanged; ACQ-1401 waiting_on_data unchanged",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-19T23:27Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 3.0,
+    "budget_used_hours_7d": 18.1,
+    "productive_min": 2,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "class": "searched-nothing",
+    "stop": {
+     "reconsidered": "What holds the business back today: 0 inquiries and 6 tour-form views in 28 days; 112 qualified visitors (34 Facebook, 13 search, 11 referral); local pages sit at positions 64-90 and 189 of the 302 local impressions (memory care, assisted-living options, nursing homes) need the owner's line D and the Westminster Place presentation answer. Weighed tonight: a local memory-care page (page one read today: national directories plus the City's dementia page; blocked by line D), library and City directories (already examined: 404 or not a fit), the HOME-CARE-STATE-LIST experiment (IDPH flyer under P.A. 104-0666 still not on IDPH's page read today), caregiver-group page (needs a normal-browser read…",
+     "open": {
+      "operator stock": {
+       "basis": "low-value",
+       "why": "106 ready cover 21 and 22 Dec in full; every class listed in stock.used_up gave nothing on its last screening between 13 and 18 Dec, and 23 Dec is the day before Christmas Eve. Screening a used-up class again without a …"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "One real lab look this session (seekers lens with my own question: memory-care page one, City and library resource pages, IDPH flyer): empty. The remaining lens (calendar) was examined at 02:29Z today and its next dated…"
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "Search and partnerships planned this session (+0); build, publish, demand, technical, conversion and distribution were planned +0 between 16:22Z and 19:18Z today. No Search Console read, reply, merge or owner answer has…"
+      },
+      "backlog discovery": {
+       "basis": "needs-evidence",
+       "why": "Covered by this session's project discovery; the remaining backlog items all wait on dated reads (20 Dec payment read and Northbrook build, 21 Dec tax editions, 23 Dec title check, 24/26 Dec placement reads) or the owne…"
+      }
+     }
+    },
+    "considered": "event waits (row #426, #430, #431 open: unchanged); plan search +0, partnerships +0; lab seekers empty (memory-care SERP, City and library pages, IDPH flyer check); calendar lens read 02:29Z today; stock: every class used up 13-18 Dec; frontier not due; unshipped none; monitor not due (last 08:43Z)",
+    "resume_when": "2026-12-20T12:00Z (ACQ-1324 Northbrook build) or an owner answer to line D or a package merge",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-19T20:14Z",
+      "run": "cse_014eaiSbiirrrCsCEjqJaige",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "seekers",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "calendar"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 3,
+     "empty_minutes": 1,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens calendar",
+     "planning: build, publish, demand, technical",
+     "backlog discovery",
+     "monitoring pass"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdJAYRtxnNGx6mSwYp",
     "start_utc": "2026-12-19T19:41Z",
@@ -47120,120 +47239,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSaTqt2R9Jyz7Sfy8YJ",
-    "start_utc": "2026-12-16T20:12Z",
-    "end_utc": "2026-12-16T20:16Z",
-    "launch": "completion of cse_014eaiSejngYboTWtsvbdMf1",
-    "time_by_kind": {
-     "discovery": 3,
-     "discovery: nothing found": 0,
-     "tasks": 1,
-     "close": 0
-    },
-    "helper": {
-     "calls": 30,
-     "chars": 85552,
-     "status_calls": 2,
-     "status_chars": 38181,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "fallback",
-      "keep"
-     ],
-     "annex_chars": 25305
-    },
-    "outcome": "Worked: fallback 3 avenues (needs +1 ACQ-1206, search 0, channels drop); ACQ-1206 waits for room in DEMAND Open; stopped: no-worthwhile-work; resume: ACQ-1072 due 21:00Z, monitor 21:13Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "ACQ-1206 waiting_on_data",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-16T21:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.1,
-    "budget_used_hours_7d": 27.5,
-    "productive_min": 2,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "fallback: needs-parent-refuses-home-caregiver-illinois +1; search-affordable-senior-apartments-evanston 0 (aggregators, off care path, no citable apply facts); channels-senior-building-service-coordinators drop (no public role at Evanston/Skokie buildings). Frontier not due; sweeps none due (draft-review, publish-ready at 02:00Z); planner cooling until 03:09Z; package done today; monitor next 21:13Z; ACQ-1072 not before 21:00Z; ACQ-1009 waiting on Joseph (package decision).",
-    "resume_when": "ACQ-1072 at 21:00Z (30-min grace: 20:30Z), monitor at 21:13Z",
-    "sweep_due_left": [],
-    "sessions_24h": 22,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 3,
-     "avenue_classes": [
-      "channels",
-      "needs",
-      "search"
-     ],
-     "tasks_added": 1,
-     "concluded": {
-      "utc": "2026-12-16T20:16Z",
-      "run": "cse_014eaiSaTqt2R9Jyz7Sfy8YJ",
-      "explorations": 3,
-      "avenue_classes": [
-       "channels",
-       "needs",
-       "search"
-      ],
-      "tasks_added": 1,
-      "skipped": null,
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 187,
-     "ready_end": 187,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-19T19:44Z",
+   "written_utc": "2026-12-19T20:14Z",
    "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-19T20:43Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-12-19T23:27Z",
      "what": "sweep angle channel-yield"
@@ -47253,6 +47264,10 @@
     {
      "utc": "2026-12-20T04:00Z",
      "what": "night watch: monitoring pass"
+    },
+    {
+     "utc": "2026-12-20T09:28Z",
+     "what": "sweep angle operator-next"
     }
    ]
   },
@@ -47356,7 +47371,7 @@
    },
    "merged_utc": "2026-12-19T15:20Z"
   },
-  "next_discovery": "Next due: sweep search-console 18:55Z, monitor 20:43Z; ACQ-1390 part 2 once #424 merges. Waiting on Joseph: #424 and the board lines in the private table.",
+  "next_discovery": "Next: monitoring pass at 20:43Z+ due by MONITOR_HOURS, ACQ-1324 Northbrook build from 20 Dec 12:00Z, ACQ-1005 payment-tool read at 20 Dec 20:31Z, ACQ-887 tax editions 21 Dec. Waits on Joseph: line D (local options, memory care, nursing homes), the package merge of #426 and #429-#431.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
