@@ -35869,10 +35869,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-19T02:01Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read of 16 Dec)",
-  "picked": "none worked; no ready tasks",
-  "why": "Worked: corrected ledger FAMILIES-FAR-AWAY (page already live), planned build +0, lab seekers looked; stopped: no-worthwhile-work; resume: sweeps due 02:38Z, Search Console read 23 Dec"
+  "utc": "2026-12-19T02:33Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc payload 16 Dec read)",
+  "picked": "ACQ-1363 done",
+  "why": "Worked: live-accuracy check of new main clean (352/352), PUMS read names Polish/Urdu/Spanish as top limited-English 65+ languages; stopped: no-worthwhile-work; resume: 12:00Z window"
  },
  "last_verified_action": "ACQ-1363 done 2026-12-19T02:32Z: ACS 2019-2023 PUMS (Illinois person file, www2.census.gov, read 19 Dec), persons 65+, survey years 2022-23, PUMAs 17-03107 (Evanston & Niles East) and 17-03108…",
  "last_stop": {
@@ -36931,25 +36931,143 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdsP58kRHKS8BQwg5E",
-   "utc": "2026-12-19T02:32Z",
-   "since_utc": "2026-12-19T02:26Z",
-   "stock_ready_start": 106,
-   "productive_min": 2,
-   "time_s": {
-    "planning": 172,
-    "lab: nothing found": 63,
-    "tasks": 138
-   },
-   "mark_utc": "2026-12-19T02:32:13Z",
-   "deliverables": [
-    "research_report:ops/research/other-languages-pums-2026-12-19.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-18T20:31Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdsP58kRHKS8BQwg5E",
+    "start_utc": "2026-12-19T02:26Z",
+    "end_utc": "2026-12-19T02:33Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc payload 16 Dec read)",
+    "time_by_kind": {
+     "planning": 3,
+     "lab: nothing found": 1,
+     "tasks": 2,
+     "close": 1
+    },
+    "helper": {
+     "calls": 30,
+     "chars": 163417,
+     "status_calls": 3,
+     "status_chars": 94089,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 2
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 44 the": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep"
+     ],
+     "annex_chars": 18590
+    },
+    "outcome": "Worked: live-accuracy check of new main clean (352/352), PUMS read names Polish/Urdu/Spanish as top limited-English 65+ languages; stopped: no-worthwhile-work; resume: 12:00Z window",
+    "done": 1,
+    "changed": 4,
+    "tasks": "ACQ-1363 done",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-19T04:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 5.3,
+    "budget_used_hours_7d": 21.5,
+    "productive_min": 2,
+    "deliverables": [
+     "research_report:ops/research/other-languages-pums-2026-12-19.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "Reconsidered (19 Dec 02:3xZ, run cse_014eaiSdsP58kRHKS8BQwg5E): what holds the business back is too few local visitors reaching the tour form (112 qualified visits in 28 days, 0 inquiries). This session ran the live-accuracy sweep on the new main (352/352 quotations found), the asset-gaps sweep (every 8+ impression query maps to a live guide or a PR), the calendar lab lens (registry not yet open; other dated moments banked), and the ledger's one open inexpensive step (OTHER-LANGUAGES: PUMS read done, now a decision for the owner). Window closes 04:00Z; next opens 12:00Z.",
+     "open": {
+      "operator stock": {
+       "basis": "low-value",
+       "why": "106 items ready cover 21 and 22 Dec in full; every class in the stock is recorded as used up between 13 and 18 Dec (gave nothing), and the ledger records EMAIL-OFFER as failed-hypothesis (about one visit per 50-100 send…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "one real lab look tonight (calendar lens, empty sprint, sources read today); the remaining lens (open-field) was swept by earlier sessions on 18 Dec, and the strongest new lead the ledger held (OTHER-LANGUAGES) was adva…"
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "build, search and distribution were planned with +0 between 00:54Z and 02:01Z on the same evidence (Search Console read of 16 Dec, unchanged scoreboard); partnerships/conversion/technical have no new reply, read or defe…"
+      },
+      "backlog discovery": {
+       "basis": "low-value",
+       "why": "the fallback avenues were explored 40 times recently (fallback.recent_count 40); nothing has changed in the evidence since; the next new evidence is the 23 Dec Search Console read and the 21/24/26 Dec ledger reads."
+      }
+     }
+    },
+    "considered": "sweeps live-accuracy (+0, 352/352 FOUND on 11 changed guides) and asset-gaps (+0); lab calendar (empty sprint: AD registry not open); ledger OTHER-LANGUAGES step 2 done (ACQ-1363) -> needs-owner; plan lanes skipped: build/search/distribution planned +0 tonight on the same evidence; stock: all classes used up; Control row field says procedure length 33727 vs verified core 28860 - tell the supervising session",
+    "resume_when": "12:00Z window opens; Search Console read of 23 Dec; owner's answer on a Polish page",
+    "sweep_due_left": [],
+    "sessions_24h": 24,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-19T02:33Z",
+      "run": "cse_014eaiSdsP58kRHKS8BQwg5E",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "calendar",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "open-field"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 5,
+     "empty_minutes": 2,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens open-field",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSc3rYim46g94qJNH2v",
     "start_utc": "2026-12-19T01:56Z",
@@ -45520,103 +45638,12 @@
     },
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbvP5pb6T85P1aQS9B",
-    "start_utc": "2026-12-15T21:26Z",
-    "end_utc": "2026-12-15T21:28Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (Make API fire with gsc read of 9 Dec)",
-    "time_by_kind": {
-     "planning": 3,
-     "close": 0
-    },
-    "helper": {
-     "calls": 9,
-     "chars": 43553,
-     "status_calls": 2,
-     "status_chars": 35425,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "keep",
-      "outreach"
-     ],
-     "annex_chars": 7523
-    },
-    "outcome": "Worked: Wed 16 Dec operator list of 50 ordered, 21 moved to Thu, stored texts in American spelling; stopped: no-worthwhile-work; resume: sweep channel-yield 16 Dec 00:16Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none (sweep operator-next +0)",
-    "next": "no",
-    "wake_minutes": 138,
-    "next_due_utc": "2026-12-16T00:16Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.0,
-    "budget_used_hours_7d": 25.6,
-    "productive_min": 2,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "event waits: ACQ-1118 (PR #341 still open), ACQ-890/914/1009/1013/1019 waiting on owner or supervisor, unchanged; owner_decisions: 15 entries without applied text are records with effect lines (no for=worker), left alone; sweep operator-next done; no ready task, plan not due (cooldown to 16 Dec 03:49Z), frontier, fallback (resting until 16 Dec 03:53Z), projects, project discovery and stock not due; monitor done 20:44Z",
-    "resume_when": "sweep angle channel-yield at 2026-12-16T00:16Z, then draft-review and publish-ready at 02:55Z",
-    "sweep_due_left": [],
-    "sessions_24h": 20,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 210,
-     "ready_end": 210,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-19T02:01Z",
+   "written_utc": "2026-12-19T02:33Z",
    "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-19T02:38Z",
-     "what": "sweep angle asset-gaps"
-    },
-    {
-     "utc": "2026-12-19T02:38Z",
-     "what": "sweep angle live-accuracy"
-    },
     {
      "utc": "2026-12-19T04:00Z",
      "what": "night watch: monitoring pass"
@@ -45632,6 +45659,14 @@
     {
      "utc": "2026-12-19T12:00Z",
      "what": "ACQ-1308"
+    },
+    {
+     "utc": "2026-12-19T12:00Z",
+     "what": "ACQ-1323"
+    },
+    {
+     "utc": "2026-12-19T12:00Z",
+     "what": "operating window opens"
     }
    ]
   },
@@ -45710,7 +45745,7 @@
     "note": "each old pull request got a comment naming its replacement; branches are kept"
    }
   },
-  "next_discovery": "Next: at 19 Dec 12:00Z the build tasks ACQ-1307, ACQ-1308 and ACQ-1323 (town pages) become workable; sweeps draft-review and publish-ready at 00:58Z; the 23 Dec stock is short by 44. Waiting on Joseph: PR #418 (supersedes #378), ACQ-848, ACQ-1009, and the routine-text edit that would open revenue work in the private table.",
+  "next_discovery": "Next: the 12:00Z window session (monitor 08:31Z, ACQ-1307/1308 at 12:00Z); Search Console read 23 Dec; ledger reads 21, 24, 26 Dec. Waiting on Joseph: OTHER-LANGUAGES (one Polish who-to-call page as an experiment; ROUTINE.md requires English), MODEL, COMMUNITY-NAME, LOCAL-PRESS, NEXTDOOR.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
