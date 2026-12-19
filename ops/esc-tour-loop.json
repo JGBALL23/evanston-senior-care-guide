@@ -605,24 +605,6 @@
    "found_utc": "2026-12-19T22:29Z"
   },
   {
-   "id": "ACQ-1416",
-   "task": "LINE D REVIEW 6 (ledger COMMUNITY-NAME): a page of public record for searches by a community's name, two pages as the pattern. REVIEW ONLY (owner, 19 Dec 2026: \"Prepare the widened Line D community comparison pages for my review before publication.\"): build it as a DRAFT pull request against main whose title begins 'OWNER REVIEW (line D):', add its number to controller/package/excluded the moment it is open (python3 ops/loopctl.py append controller/package/excluded N), and leave it out of every cut until owner_decisions holds his yes for this page by name. Preparing is not publishing. Standing page rules unchanged: no community ranked, rated or recommended; alphabetical; the same fields for each; every fact with its source and the day it was read; where Westminster Place is named, both disclosure sentences. Build the pattern on two establishments so he sees both hard cases: Highlands at Westminster Place (his employer) and Trulee Evanston (a probationary license after a change of licensee). Each page: what the State's license record shows today, field by field with the read date; the dates of the annual licensure surveys on record; where IDPH publishes findings or complaints for this kind of establishment and what it shows for this one, or the plain statement that it publishes none and how a family requests the record (the site's /guides/check-illinois-inspection-records/); what the record cannot tell; the questions to ask on a visit. No review, opinion, rating or adjective about the place; nothing from review sites. Also write ops/reviews/owner/<slug>.md, one screen for him: what the page says about each named place in one line, what a reader could take amiss (a probationary license, a low federal rating, his employer beside its neighbours), and his choices (yes / yes without <field> / no).",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "linereview:community-record-pattern",
-   "priority": 3,
-   "evidence": "ledger COMMUNITY-NAME (needs-owner since 18 Dec): families search each community by name with 'cost', 'reviews', 'license', 'complaints'; no page of ours can appear for those searches; ops/research/idph-evanston-al-2026-12.md holds the record facts of 17 Dec",
-   "expected_tour_acquisition_value": "searches by a community's name are made by families already choosing among named places; a neutral record page is the only way the guide can be found by them, and the same template extends to every licensed establishment on the North Shore list",
-   "impact": 4,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (draft review pull request, excluded from the package); the owner answers after seeing the page",
-   "done_when": "two draft pull requests open and excluded, each with its ops/reviews/owner note; ledger COMMUNITY-NAME updated (still needs-owner until his yes)",
-   "status": "ready",
-   "found_utc": "2026-12-19T22:29Z"
-  },
-  {
    "id": "ACQ-1417",
    "task": "Review assisted-living-evanston (PR #432, the four licensed establishments section) under the review rules",
    "workstream": "search",
@@ -638,34 +620,64 @@
    "found_utc": "2026-12-19T22:56Z"
   },
   {
-   "id": "ACQ-1418",
-   "task": "Review memory-care-evanston (PR #433) under the review rules",
+   "id": "ACQ-1420",
+   "task": "Verify the corrections to memory-care-evanston",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
-   "key": "review:memory-care-evanston",
+   "key": "verify:memory-care-evanston:e37fff5",
    "priority": 1,
-   "evidence": "PR #433 commit 22193fb on claude/line-d-memory-care-evanston (ACQ-1398)",
+   "evidence": "PR #433 commit e37fff5",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/memory-care-evanston.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-19T22:59Z"
+   "found_utc": "2026-12-19T23:11Z"
   },
   {
-   "id": "ACQ-1419",
-   "task": "Review nursing-homes-evanston (PR #434) under the review rules",
+   "id": "ACQ-1421",
+   "task": "Verify the corrections to nursing-homes-evanston",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
-   "key": "review:nursing-homes-evanston:b46c82e",
+   "key": "verify:nursing-homes-evanston:38b2cfe",
    "priority": 1,
-   "evidence": "PR #434 commit b46c82e on claude/line-d-nursing-homes-evanston (ACQ-1413)",
+   "evidence": "PR #434 commit 38b2cfe",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/nursing-homes-evanston-line-d.md with its counts and verdict (the older packet nursing-homes-evanston.md is kept)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-19T23:06Z"
+   "found_utc": "2026-12-19T23:11Z"
+  },
+  {
+   "id": "ACQ-1422",
+   "task": "Review highlands-evanston-state-record (PR #435) under the review rules",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "review:highlands-evanston-state-record",
+   "priority": 1,
+   "evidence": "PR #435 commit af9fec9",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/highlands-evanston-state-record.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-19T23:11Z"
+  },
+  {
+   "id": "ACQ-1423",
+   "task": "Review norwood-court-evanston-state-record (PR #436) under the review rules",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "review:norwood-court-evanston-state-record",
+   "priority": 1,
+   "evidence": "PR #436 commit aceb11a",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/norwood-court-evanston-state-record.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-19T23:11Z"
   }
  ],
  "completed": [
@@ -37181,6 +37193,77 @@
    },
    "done_utc": "2026-12-19T23:06Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-1416",
+   "task": "LINE D REVIEW 6 (ledger COMMUNITY-NAME): a page of public record for searches by a community's name, two pages as the pattern. REVIEW ONLY (owner, 19 Dec 2026: \"Prepare the widened Line D community comparison pages for my review before publication.\"): build it as a DRAFT pull request against main whose title begins 'OWNER REVIEW (line D):', add its number to controller/package/excluded the moment it is open (python3 ops/loopctl.py append controller/package/excluded N), and leave it out of every cut until owner_decisions holds his yes for this page by name. Preparing is not publishing. Standing page rules unchanged: no community ranked, rated or recommended; alphabetical; the same fields for each; every fact with its source and the day it was read; where Westminster Place is named, both disclosure sentences. Build the pattern on two establishments so he sees both hard cases: Highlands at Westminster Place (his employer) and Trulee Evanston (a probationary license after a change of licensee). Each page: what the State's license record shows today, field by field with the read date; the dates of the annual licensure surveys on record; where IDPH publishes findings or complaints for this kind of establishment and what it shows for this one, or the plain statement that it publishes none and how a family requests the record (the site's /guides/check-illinois-inspection-records/); what the record cannot tell; the questions to ask on a visit. No review, opinion, rating or adjective about the place; nothing from review sites. Also write ops/reviews/owner/<slug>.md, one screen for him: what the page says about each named place in one line, what a reader could take amiss (a probationary license, a low federal rating, his employer beside its neighbours), and his choices (yes / yes without <field> / no).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "linereview:community-record-pattern",
+   "priority": 3,
+   "evidence": "ledger COMMUNITY-NAME (needs-owner since 18 Dec): families search each community by name with 'cost', 'reviews', 'license', 'complaints'; no page of ours can appear for those searches; ops/research/idph-evanston-al-2026-12.md holds the record facts of 17 Dec",
+   "expected_tour_acquisition_value": "searches by a community's name are made by families already choosing among named places; a neutral record page is the only way the guide can be found by them, and the same template extends to every licensed establishment on the North Shore list",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (draft review pull request, excluded from the package); the owner answers after seeing the page",
+   "done_when": "two draft pull requests open and excluded, each with its ops/reviews/owner note; ledger COMMUNITY-NAME updated (still needs-owner until his yes)",
+   "status": "done",
+   "found_utc": "2026-12-19T22:29Z",
+   "result": "Two DRAFT review PRs, both in controller/package/excluded: #435 /guides/highlands-evanston-state-record/ (af9fec9) and #436 /guides/norwood-court-evanston-state-record/ (Trulee Evanston, 910f537; one test list widened, under Tests changed). Each: IDPH license record field by field (read 19 Dec 2026), annual licensure survey dates on record, where IDPH shows findings (Surveys tab, some 2567s) without listing or counting other surveys, what the record cannot tell, visit questions, Westminster Place disclosure. Slugs, h1 and index cards give the street address: the guides index must not name Westminster Place or Trulee (check-guides.js); page titles carry the names. Suites pass (837/837; 9743 checks, 0 failed). Related-guide slots conflict across #433/#435/#436: re-cut on merge. Owner notes written. Ledger COMMUNITY-NAME updated (still needs-owner).",
+   "sources": [
+    "https://llcs.dph.illinois.gov/s/facility-lookup"
+   ],
+   "lesson": "Guide slugs may hold no digits (card title regex), and h1, intent and slug all go into the guides index's search terms, where Westminster and Trulee may not appear.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#435, #436"
+   },
+   "done_utc": "2026-12-19T23:10Z"
+  },
+  {
+   "id": "ACQ-1418",
+   "task": "Review memory-care-evanston (PR #433) under the review rules",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "review:memory-care-evanston",
+   "priority": 1,
+   "evidence": "PR #433 commit 22193fb on claude/line-d-memory-care-evanston (ACQ-1398)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/memory-care-evanston.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-19T22:59Z",
+   "result": "Independent reader (agent) reviewed memory-care-evanston at 22193fb: 4 quotations, 15 claims, 2 scope defects, 3 corrections; Verdict: publish-ready after corrections. All three applied in e37fff5 (Trulee survey under previous licensee; Supportive Living scope; lookup read date label). Verification queued.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/memory-care-evanston.md"
+   },
+   "done_utc": "2026-12-19T23:11Z"
+  },
+  {
+   "id": "ACQ-1419",
+   "task": "Review nursing-homes-evanston (PR #434) under the review rules",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "review:nursing-homes-evanston:b46c82e",
+   "priority": 1,
+   "evidence": "PR #434 commit b46c82e on claude/line-d-nursing-homes-evanston (ACQ-1413)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/nursing-homes-evanston-line-d.md with its counts and verdict (the older packet nursing-homes-evanston.md is kept)",
+   "status": "done",
+   "found_utc": "2026-12-19T23:06Z",
+   "result": "Independent reader (agent) reviewed nursing-homes-evanston at b46c82e: 4 quotations, 34 claims, 0 scope defects, 1 correction; Verdict: publish-ready after corrections. C1 and R1 applied in 38b2cfe. Verification queued.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/nursing-homes-evanston-line-d.md"
+   },
+   "done_utc": "2026-12-19T23:11Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -37191,7 +37274,7 @@
   "picked": "ACQ-1412 done",
   "why": "Worked: ACQ-1412 replay shows the stock/plan start-rule proposal would suppress 0 of 35 off-schedule starts; lab assumption 21 recorded; stopped: no-worthwhile-work; resume: 23:27Z sweep"
  },
- "last_verified_action": "ACQ-1413 done 2026-12-19T23:06Z: DRAFT review PR #434 (claude/line-d-nursing-homes-evanston, b46c82e), in controller/package/excluded. /guides/nursing-homes-evanston/ gains a section listing a…",
+ "last_verified_action": "ACQ-1419 done 2026-12-19T23:11Z: Independent reader (agent) reviewed nursing-homes-evanston at b46c82e: 4 quotations, 34 claims, 0 scope defects, 1 correction; Verdict: publish-ready after cor…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38251,22 +38334,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdUMUTKoYwk78kDmwj",
-   "utc": "2026-12-19T23:06Z",
+   "utc": "2026-12-19T23:11Z",
    "since_utc": "2026-12-19T22:41Z",
    "stock_ready_start": 106,
    "deliverables": [
     "pr:#432, #433",
-    "pr:#434"
+    "pr:#434",
+    "pr:#435, #436",
+    "review_packet:ops/reviews/memory-care-evanston.md",
+    "review_packet:ops/reviews/nursing-homes-evanston-line-d.md"
    ],
    "time_s": {
-    "tasks": 1525
+    "tasks": 1848
    },
-   "mark_utc": "2026-12-19T23:06:25Z",
-   "productive_min": 6,
-   "current": {
-    "what": "ACQ-1419",
-    "since_utc": "2026-12-19T23:06Z"
-   }
+   "mark_utc": "2026-12-19T23:11:48Z",
+   "productive_min": 12
   },
   "monitor": {
    "last_utc": "2026-12-19T20:43Z"
@@ -47603,7 +47685,9 @@
     428,
     432,
     433,
-    434
+    434,
+    435,
+    436
    ],
    "superseded": [
     90,
@@ -47955,9 +48039,11 @@
      418,
      432,
      433,
-     434
+     434,
+     435,
+     436
     ],
-    "owner_open": 18,
+    "owner_open": 20,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-19T20:13Z",
     "last_plan_result": "19 Dec ~20:30Z: read page one for 'memory care Evanston IL' today (national directories + City Dementia Friendly page) against decision-search-map gaps 1-10: the top three gaps (memory care 80, options 61, nursing homes 48 impressions) need owner line D / the Westminster Place presentation answer; …",

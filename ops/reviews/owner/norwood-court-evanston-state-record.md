@@ -1,0 +1,19 @@
+# Owner review: /guides/norwood-court-evanston-state-record/ (Line D, review 6b, community-name pattern)
+
+For Joseph. One screen. Pull request: #436 (draft, excluded from every package until you say yes to this page by name). ESCG worker, ACQ-1416, cse_014eaiSdUMUTKoYwk78kDmwj, 19 Dec 2026.
+
+## What the page says about Trulee Evanston
+
+State record (IDPH, 19 Dec 2026): Active; licensee Evanston Opco 1 LLC; license status Probationary, Nov 1, 2026 to Feb 28, 2027, with 210 ILCS 9/40 quoted and explained beside it; 127 floating and 33 Alzheimer's units; Program Yes; a second "Inactive - CHOW" record (earlier licensee) listing the same surveys; annual licensure surveys Feb 4, 2026, Apr 2, 2025, May 2, 2024 and Apr 20, 2023. Other surveys are mentioned as existing, not listed or counted. It states that the author works at Westminster Place and takes no referral fees.
+
+## What a reader could take amiss
+
+- Westminster's employee publishing a page on a competitor that leads with "Probationary". The statute beside it explains the word as the normal status after a change of licensee. The page still exists for a competitor's name searches.
+- Its slug, h1 and index card give the address, not the name, because a test forbids the guides index from naming Trulee. The page title names it.
+- The test that limits which guides may name Trulee widens by one (your merge approves that).
+
+## Your choices
+
+- yes (publish as built)
+- yes without the license-status line
+- no
