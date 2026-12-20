@@ -38487,10 +38487,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-20T22:37Z",
-  "event": "Make controller: completion of cse_014eaiSavsLASkaHQjPhUFp7",
-  "picked": "ACQ-1465 done, ACQ-1466 done, ACQ-1467 done, ACQ-1469 done, ACQ-1470 done, ACQ-1471 done; ACQ-1468 (supervisor's hello@ line) left ready",
-  "why": "Worked: winter-at-home guide built, reviewed, corrected, verified and put in publish PR #446; SC4 scout and channels lab look empty; stopped: context-full; resume: next session for operator stock (23 Dec short 44), ACQ-1468 and the lease topic"
+  "utc": "2026-12-20T22:43Z",
+  "event": "Make controller: completion of cse_014eaiScWzwPgLSVrW3XHNwe",
+  "picked": "ACQ-1468 waiting_on_data",
+  "why": "Worked: ACQ-1468 set to the 21 Dec package cut; search and conversion planned +0; conversion lab look empty. stopped: no-worthwhile-work; resume: 01:30Z angles or the 21 Dec package cut"
  },
  "last_verified_action": "ACQ-1471 done 2026-12-20T22:36Z: Publish batch PR #446 (branch claude/publish-batch-20261220-1, cut from main d8b03b6, commit 573f871) ports parent-home-alone-winter-heat-illinois from drafts …",
  "last_stop": {
@@ -39568,22 +39568,143 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbqiJYauYD3nnaCNt2",
-   "utc": "2026-12-20T22:42Z",
-   "since_utc": "2026-12-20T22:37Z",
-   "stock_ready_start": 106,
-   "time_s": {
-    "tasks": 56,
-    "planning": 198,
-    "lab: nothing found": 89
-   },
-   "mark_utc": "2026-12-20T22:42:43Z",
-   "productive_min": 1
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-20T21:00Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbqiJYauYD3nnaCNt2",
+    "start_utc": "2026-12-20T22:37Z",
+    "end_utc": "2026-12-20T22:43Z",
+    "launch": "completion of cse_014eaiScWzwPgLSVrW3XHNwe",
+    "time_by_kind": {
+     "tasks": 1,
+     "planning": 3,
+     "lab: nothing found": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 29,
+     "chars": 112201,
+     "status_calls": 2,
+     "status_chars": 47826,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 2
+    },
+    "refused_by": {
+     "start (annex not read)": 1,
+     "close: OPERATOR STOCK is short by 44 the": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep"
+     ],
+     "annex_chars": 27577
+    },
+    "outcome": "Worked: ACQ-1468 set to the 21 Dec package cut; search and conversion planned +0; conversion lab look empty. stopped: no-worthwhile-work; resume: 01:30Z angles or the 21 Dec package cut",
+    "done": 0,
+    "changed": 4,
+    "tasks": "ACQ-1468 waiting_on_data",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-21T01:30Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 5.8,
+    "budget_used_hours_7d": 18.0,
+    "productive_min": 1,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "class": "searched-nothing",
+    "stop": {
+     "reconsidered": "By the numbers (outcomes 28 days to 20 Dec): 112 qualified visitors, 30 search clicks at average position 32.5, 6 tour-form views, 0 inquiries. The limit is visitors, not the ask (lab look today found no fault on the path). Weighed: the search gaps of the decision-search map (1, 2, 3, 5 wait on owner line D / Westminster Place presentation; 4 and 8 are in the package and are read after merge), ANSWER_NEXT on five lightly clicked guides (low value), a timeline-first quiz or gated download like the competitors (owner's ask review; data collection), the ledger's untested approaches (GEOGRAPHY waits for the 23 and 30 Dec reads; EASIER-LOCAL-SEARCHES and HOME-CARE-STATE-LIST are queued experimen…",
+     "open": {
+      "operator stock": {
+       "basis": "low-value",
+       "why": "106 ready, every sending day through 22 Dec at 50; ledger EMAIL-OFFER failed-hypothesis and EMAIL-VERIFY-LINE exhausted-market, and every class in stock.used_up gave nothing on its last screen; more emails to the same c…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "One real look on the conversion lens this session (4 outside hosts, empty: no fault on the path, and the ask cannot be judged on 6 tour-form views). The remaining lens (assets) points at building another page while 90+ …"
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "Search and conversion planned +0 this session; build, demand and search were planned between 17:18Z and 22:13Z today on the same evidence; no Search Console read or reply has arrived since. ACQ-1468 waits for the 21 Dec…"
+      },
+      "backlog discovery": {
+       "basis": "needs-evidence",
+       "why": "Frontier not due (0 open); channels, search and needs avenues were explored in the last 14 days with no new evidence since; quality audits run under the live-accuracy angle due 02:07Z."
+      }
+     }
+    },
+    "considered": "ACQ-1468 (package cut 21 Dec); plan search +0 (no new SC read); plan conversion +0 (phone/laptop walk, no defect); lab conversion empty (4 outside hosts read, 1 down); ledger untested 3 (queued or waiting on reads); stock low-value (classes used up); frontier not due; angles due from 01:30Z",
+    "resume_when": "2026-12-21T01:30Z sweep angles draft-review and publish-ready, or the 21 Dec package cut at 14:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-20T22:43Z",
+      "run": "cse_014eaiSbqiJYauYD3nnaCNt2",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "conversion",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "assets"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 9,
+     "empty_minutes": 2,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens assets",
+     "planning: build, publish, demand, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScWzwPgLSVrW3XHNwe",
     "start_utc": "2026-12-20T22:12Z",
@@ -49268,124 +49389,11 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdsmswkK8VLdPoXVmF",
-    "start_utc": "2026-12-17T22:56Z",
-    "end_utc": "2026-12-17T23:03Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (GSC read 2026-12-16T19:11Z, unchanged)",
-    "time_by_kind": {
-     "planning": 4,
-     "tasks": 0,
-     "lab": 1,
-     "stock: nothing found": 3,
-     "close": 0
-    },
-    "helper": {
-     "calls": 40,
-     "chars": 129616,
-     "status_calls": 3,
-     "status_chars": 60498,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 4
-    },
-    "refused_by": {
-     "project-discover: An empty sprint is the record of": 2,
-     "close: OPERATOR STOCK is short by 7 the": 2
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "fallback",
-      "keep",
-      "outreach"
-     ],
-     "annex_chars": 15665
-    },
-    "outcome": "Worked: queued ACQ-1308 (Rogers Park/West Ridge who-to-call page) and recorded a lab look; north-side stock class screened, nothing usable; stopped: no-worthwhile-work; resume: channel-yield sweep 23:49Z",
-    "done": 0,
-    "changed": 3,
-    "tasks": "ACQ-1308 added (waiting_on_data until 2026-12-18T12:00Z)",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-17T23:49Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 4.9,
-    "budget_used_hours_7d": 24.6,
-    "productive_min": 1,
-    "deliverables": [
-     "lab:objectives built task:ACQ-1308"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "plan build +1 (Rogers Park/West Ridge passed with chicago.gov DFSS pages read by curl; Lincolnwood no senior page of its own, Niles Township already on Skokie page). Lanes publish, demand, search, technical, conversion, distribution, partnerships: planned 14:34Z-22:28Z today with +0 on the same evidence; this fire's Search Console payload is the same 16 Dec 19:11Z read, so not repeated. Stock 22 Dec short by 7: north-side older-adult programme class screened (Hanul no fit, Trellus no fit, MAFS no route, the rest written or screened): recorded empty; 19 other classes gave nothing earlier today. Lab: objectives look built ACQ-1308; retrospective lens left (26 tags hold 7 genuine visitors; eve…",
-    "resume_when": "sweep angle channel-yield at 23:49Z; ACQ-1237 and a project step at 01:00Z; Wilmette, Glenview and Rogers Park/West Ridge builds from 2026-12-18T12:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-17T23:03Z",
-      "run": "cse_014eaiSdsmswkK8VLdPoXVmF",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "objectives",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "retrospective"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 146,
-     "ready_end": 146,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "task:ACQ-1308"
-     ]
-    },
-    "next_work": [
-     "operator stock: short by 7 (first day to fill: 2026-12-22)",
-     "project discovery: lens retrospective",
-     "planning: publish, demand, search, technical",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-20T22:37Z",
-   "eligible_now": 5,
+   "written_utc": "2026-12-20T22:43Z",
+   "eligible_now": 4,
    "next_due": [
     {
      "utc": "2026-12-21T01:30Z",
@@ -76567,5 +76575,5 @@
   },
   "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
  },
- "next_discovery": "Next: ACQ-1468 (supervisor's hello@ line into the next package), operator stock for 23 Dec (short 44), the renter's-lease topic as a review PR against main, lens conversion; package cut 21 Dec 14:00Z carries publish PR #446 (winter-at-home guide). Waiting on Joseph: line D community pages (#418, #432-438, #384)."
+ "next_discovery": "Next: sweep angles draft-review and publish-ready at 01:30Z, live-accuracy 02:07Z; the 21 Dec package cut at 14:00Z carries #444 (ACQ-1468); lens assets; operator stock for 23 Dec short 44 (classes used up: a new class or route is needed). Waiting on Joseph: owner line D / Westminster Place presentation (memory care, dementia, nursing homes search gaps)."
 }
