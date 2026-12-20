@@ -38054,10 +38054,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-20T15:29Z",
-  "event": "Make controller: Make API: timer start (recovery, waiting work, wake time or pickup) with a 16 Dec Search Console read",
-  "picked": "ACQ-1450 waiting_on_data, ACQ-1451 waiting_on_data, ACQ-1390 waiting_on_data, ACQ-1402 waiting_on_data",
-  "why": "Worked: rechecks postponed (#442 unmerged), 2 lanes planned +0, one empty lab sprint; stopped: no-worthwhile-work; resume: #442 merge or new SC read"
+  "utc": "2026-12-20T16:12Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
+  "picked": "ACQ-1452 done, ACQ-1453 done, ACQ-1454 done",
+  "why": "Worked: #427 test decision applied (e297278), IDHS TTY correction PR #443 reader-verified, lab tool fix; stopped: no-worthwhile-work; resume: 19:03Z sweep, 20:58Z monitor, 22:10Z PJ03 read"
  },
  "last_verified_action": "ACQ-1453 done 2026-12-20T16:08Z: Both pages re-read 20 Dec: HFS contacts prints DHS Customer Helpline TTY 1-800-447-6404; IDHS Contact IDHS prints 1-866-324-5553 TTY (same voice line 1-800-843…",
  "last_stop": {
@@ -39133,28 +39133,159 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdE2FbEqeQPVn2kYZy",
-   "utc": "2026-12-20T16:11Z",
-   "since_utc": "2026-12-20T15:57Z",
-   "stock_ready_start": 106,
-   "productive_min": 12,
-   "deliverables": [
-    "pr:#427 e297278",
-    "verification:ops/reviews/live/assisted-living-money-runs-out-illinois.md",
-    "correction:#443 905a3d5",
-    "lab:operations built packet:ops/tools/since_last.py"
-   ],
-   "time_s": {
-    "tasks": 717,
-    "planning": 86,
-    "lab": 40
-   },
-   "mark_utc": "2026-12-20T16:11:03Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdE2FbEqeQPVn2kYZy",
+    "start_utc": "2026-12-20T15:57Z",
+    "end_utc": "2026-12-20T16:12Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
+    "time_by_kind": {
+     "tasks": 12,
+     "planning": 1,
+     "lab": 1,
+     "projects": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 54,
+     "chars": 154157,
+     "status_calls": 4,
+     "status_chars": 48567,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 3
+    },
+    "refused_by": {
+     "project-discover: True": 1,
+     "close: growth projects have a due next step": 1,
+     "close: OPERATOR STOCK is short by 44 the": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 35006
+    },
+    "outcome": "Worked: #427 test decision applied (e297278), IDHS TTY correction PR #443 reader-verified, lab tool fix; stopped: no-worthwhile-work; resume: 19:03Z sweep, 20:58Z monitor, 22:10Z PJ03 read",
+    "done": 3,
+    "changed": 7,
+    "tasks": "ACQ-1452 done, ACQ-1453 done, ACQ-1454 done",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-20T19:03Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 2.3,
+    "budget_used_hours_7d": 16.0,
+    "productive_min": 12,
+    "deliverables": [
+     "pr:#427 e297278",
+     "verification:ops/reviews/live/assisted-living-money-runs-out-illinois.md",
+     "correction:#443 905a3d5",
+     "lab:operations built packet:ops/tools/since_last.py",
+     "project:PJ03 execute"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "By the numbers (outcomes 28d to 20 Dec): 112 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries. The constraint is still conversion of visits to a tour ask and search reach beyond the Medicare head terms (does-medicare-pay pages at position 30+). Package #442 put 9 new pages, 4 of them town pages, on main at 15:30Z; they are not live until the publish-after-merge task deploys (about 16:31Z). That deploy reopens town verify-line emails and town posts (ledger EMAIL-VERIFY-LINE, FB-LINK-POSTS), but the operator items for Wilmette, Glenview, Lincolnwood and Rogers Park already exist in growth.json (ready or hold), and the partnerships/distribution pass at 15:27Z weighed the…",
+     "open": {
+      "operator stock": {
+       "basis": "low-value",
+       "why": "short by 44 for 23 Dec, but every class is marked used up 13-20 Dec and the new town pages are not live yet; padding it would be busywork."
+      },
+      "scouts": {
+       "basis": "needs-evidence",
+       "why": "no scout is due (scouts_due 0) and no input to them changed since their last run."
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "one real lab look this session (operations): judged since_last.py keep, built its deploy field; the next lens (assumptions) was looked at today with empty results, and the remaining costs already have proposals with the…"
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "technical and build planned +0 this session on the #442 merge; the other six planned 14:28-15:27Z today; no Search Console read newer than 19 Dec 15:31Z, no reply, no new question since."
+      },
+      "backlog discovery": {
+       "basis": "needs-evidence",
+       "why": "avenues: frontier not due; channels/needs rest on the #442 town pages (deploy pending ~16:31Z) and the 23 Dec Search Console read; search has no read newer than 19 Dec 15:31Z already planned on; quality: this session's …"
+      }
+     }
+    },
+    "considered": "plan:technical +0 (#442 merged 15:30Z; live sitemap 124 vs main 133: deploy pending, publish-after-merge runs ~:31, not a defect); plan:build +0; other lanes planned 12:32-15:27Z today; event waits ACQ-848/1009/1435 unchanged (owner/supervisor); PJ03 step recorded, read due 22:10Z (interim read impossible: Netlify site ID not in store); lab operations: since_last.py deploy field built; ledger untested entries wait on dated reads; stock short 44, classes used up; owner_decisions: nothing new for the worker; Control row length flag already recorded as stale (store core_chars 33727)",
+    "resume_when": "sweep search-console 19:03Z; monitor 20:58Z (confirms #442 deploy); PJ03 +48h read 22:10Z; next package cut with #427 and #443",
+    "sweep_due_left": [],
+    "sessions_24h": 33,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-20T16:12Z",
+      "run": "cse_014eaiSdE2FbEqeQPVn2kYZy",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "operations",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "assumptions"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "packet:ops/tools/since_last.py"
+     ]
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "scouts: SC5",
+     "project discovery: lens assumptions",
+     "planning: publish, demand, search, conversion",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScz7qpJquHY251HH57",
     "start_utc": "2026-12-20T15:26Z",
@@ -48709,138 +48840,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdfZQhEgaDe8SG9Rfe",
-    "start_utc": "2026-12-17T18:27Z",
-    "end_utc": "2026-12-17T18:39Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (Make; GSC payload read 16 Dec)",
-    "time_by_kind": {
-     "planning": 1,
-     "tasks": 10,
-     "lab": 0,
-     "stock: nothing found": 1,
-     "close": 0
-    },
-    "helper": {
-     "calls": 27,
-     "chars": 147264,
-     "status_calls": 3,
-     "status_chars": 93964,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 1
-    },
-    "refused_by": {
-     "close: OPERATOR STOCK is short by 7 the": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "outreach",
-      "review"
-     ],
-     "annex_chars": 27980
-    },
-    "outcome": "Worked: PR #386 bed-hold title fix (reader-verified after one scope correction); stopped: no-worthwhile-work; resume: next sweep or new evidence",
-    "done": 1,
-    "changed": 4,
-    "tasks": "ACQ-1300 done",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-17T19:26Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 3.5,
-    "budget_used_hours_7d": 25.7,
-    "productive_min": 4,
-    "deliverables": [
-     "verification:PR #386; ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md",
-     "lab:assets built pr:386"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "plan distribution +0 (posts ready every day to 12 Jan, 6 banked for the 2 Jan peak; PJ03 waits on ACQ-848); lab assets: PR #386 built and verified; other top-10 no-click pages already measured (unsafe-driving changed 16 Dec), title already matches query (incontinence) or under 15 impressions; search 18:00Z, partnerships 18:00Z, technical 17:25Z, demand 15:09Z planned +0 on the same evidence today; conversion: no change before 25 tour-form views (6); stock 143/150 (22 Dec short 7): holiday follow-up pool exhausted (stock-batch --empty), verify-our-line pool used up today (18:00Z explore), 24 classes gave nothing 13-17 Dec, congregations 0 of 7 and home health 0 of 14 held awaiting a changed …",
-    "resume_when": "sweep angle operator-next at 19:26Z, search-console 19:33Z, monitor 20:58Z, or a new Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 28,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-17T18:39Z",
-      "run": "cse_014eaiSdfZQhEgaDe8SG9Rfe",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "assets",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "markets"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 146,
-     "ready_end": 146,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "pr:386"
-     ]
-    },
-    "next_work": [
-     "operator stock: short by 7 (first day to fill: 2026-12-22)",
-     "project discovery: lens markets",
-     "planning: build, publish, demand, search",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-20T15:29Z",
-   "eligible_now": 4,
+   "written_utc": "2026-12-20T16:12Z",
+   "eligible_now": 5,
    "next_due": [
-    {
-     "utc": "2026-12-20T15:30Z",
-     "what": "project step"
-    },
-    {
-     "utc": "2026-12-20T16:24Z",
-     "what": "project discovery: lens operations"
-    },
-    {
-     "utc": "2026-12-20T16:33Z",
-     "what": "SC5"
-    },
     {
      "utc": "2026-12-20T19:03Z",
      "what": "sweep angle search-console"
@@ -48852,6 +48857,18 @@
     {
      "utc": "2026-12-20T20:58Z",
      "what": "monitor"
+    },
+    {
+     "utc": "2026-12-20T22:10Z",
+     "what": "project step"
+    },
+    {
+     "utc": "2026-12-20T22:28Z",
+     "what": "SC4"
+    },
+    {
+     "utc": "2026-12-21T01:30Z",
+     "what": "sweep angle draft-review"
     }
    ]
   },
@@ -68711,7 +68728,7 @@
     "metric": "Genuine visitors per post by ref tag, checklist opens and tour-form views from them; posts removed or declined.",
     "why": "Scoreboard 23-26 Nov 2026: Facebook brought 16 of 25 genuine visitors; no other channel has produced a measured visitor. Frontier F05 left it on watch for operator supply.",
     "plan": "1 Investigate: which group posts brought visitors (ref tags), what each group's rules allow, which questions families ask there. 2 Strategy: a four-week calendar per town of genuinely useful posts answering real questions, each pointing to one sourced guide, within group rules. 3 Build: the post texts as prepared items for the outreach operator. 4 Execute only through the operator; measure each post; drop what does not work.",
-    "next_step": "Supervising session decides whether Facebook town-group posts continue after 18 Dec (yield check below 3 genuine visitors); hol-nsh-1218b read at +48 h on 20 Dec",
+    "next_step": "hol-nsh-1218b +48 h read at 2026-12-20T22:10Z (tag_read.py on get-topk user_agents for the tagged address; site ID to be taken from the monitor's own notes); then the supervising session's decision on posts after 18 Dec (ACQ-848)",
     "kill_when": "Four weeks of calendar with fewer than 10 genuine visitors in total, or group rules that forbid it.",
     "stage": "execute",
     "status": "waiting",
@@ -68825,10 +68842,16 @@
       "run": "cse_014eaiSepmq8QyKzJopeWyH7",
       "result": "PJ03 YIELD CHECK, 17 Dec 2026 (NEXT.md: fewer than 3 genuine visitors from hol-lf-1213, fb-wil-1208 and fb-wnk-1213 together by 17 Dec 15:30Z makes posts after 18 Dec a supervising-session decision). Netlify get-topk user_agents with a URL filter on each tagged address, 16 Dec 15:42Z to 17 Dec 15:42Z: 0 requests of any kind on all three (not even link previews). Cross-check: urls_with_query top 100 for browser HTML in the same window shows no ref= tag of these three. Totals to date: hol-lf-1213 about 4 genuine requests (14-15 Dec reads; cloud.json per_tag 1 genuine visitor, 0 onward steps); fb-wil-1208 0 genuine (15 Dec read: previews and a crawler only); fb-wnk-1213 about 1 (15 Dec monitor note from referrer totals; its first 24 h were not read by tag). Counted as visitors (per_tag), the three posts total about 2, below 3; counted as visits about 5. No assessment start, tour-form view or tour request from any of them. VERDICT: below the threshold in the unit the check was written in, so the posts after 18 Dec (ready hol-wil-1221, hol-wnk-1222 and the planned 27-29 Dec slots of ACQ-848) are a question for the supervising session; hol-nsh-1218b (18 Dec) is unaffected. ACQ-848 set waiting_on_owner for that decision. cloud.json per_tag updated for fb-wil-1208 and fb-wnk-1213.",
       "stage": "execute"
+     },
+     {
+      "utc": "2026-12-20T16:12Z",
+      "run": "cse_014eaiSdE2FbEqeQPVn2kYZy",
+      "result": "20 Dec 16:2xZ: hol-nsh-1218b's first comment with the link went up 18 Dec 22:10Z, so its +48 h read falls at 20 Dec 22:10Z and is not yet due. An interim read now, to keep hours that Netlify's 24-hour retention will drop, was not possible: the Netlify site ID is in none of the ops files, and the observability tool with the domain as site returned empty lists even unfiltered (not a valid zero; not counted). Nothing else changed: the continue/stop decision on town posts after 18 Dec is still the supervising session's (ACQ-848). Note for the next read: #442 (merged 15:30Z, deploy expected ~16:31Z) adds four town who-to-call pages, which the ledger names as the reopen condition for FB-LINK-POSTS.",
+      "stage": "execute"
      }
     ],
-    "not_before_utc": "2026-12-20T15:30Z",
-    "updated_utc": "2026-12-17T15:43Z"
+    "not_before_utc": "2026-12-20T22:10Z",
+    "updated_utc": "2026-12-20T16:12Z"
    },
    {
     "id": "PJ04",
@@ -75913,5 +75936,5 @@
   },
   "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
  },
- "next_discovery": "Next: package PR #442 merge unblocks ACQ-1390/1402/1450/1451 (rechecks 21 Dec 15:40Z); ACQ-1399 and the tax-season update due 21 Dec 15:00Z; Search Console reads 23 and 30 Dec. Waiting on Joseph: ACQ-848, ACQ-1009, ACQ-1435 and the needs-owner ledger entries."
+ "next_discovery": "Next: #442 deploy (publish-after-merge ~16:31Z) puts 4 town pages live, check at the 20:58Z monitor; sweep search-console 19:03Z; PJ03 hol-nsh-1218b +48 h read 22:10Z; #427 (test fixed) and #443 (IDHS TTY, verified) wait for the next cut; ACQ-1390/1402/1450/1451 rechecks 21 Dec 15:40Z; Search Console reads 23 and 30 Dec. Waiting on Joseph: ACQ-848, ACQ-1009, ACQ-1435 and the needs-owner ledger entries."
 }
