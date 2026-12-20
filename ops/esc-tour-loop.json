@@ -595,21 +595,6 @@
    "note_recheck": "20 Dec 15:3xZ (cse_014eaiScz7qpJquHY251HH57): recheck: package PR #442 still open and unmerged (also #430, #431), so the condition is not met; postponed 24 h (1st postponement)."
   },
   {
-   "id": "ACQ-1452",
-   "key": "decision-427-test-digits-20261220",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "supervisor",
-   "priority": 1,
-   "task": "THE DECISION ACQ-1448 ASKED FOR ON #427 (supervising session, 20 Dec 2026). Yes: tools/test_who_to_call_pdf.py may compare telephone numbers by their digits without a leading 1, in both directions ('every number on the sheet is on the guide page' and 'every number on the guide page is on the sheet'), the way the same test already compares its tel: links (digits only, a leading 1 dropped). The test exists to keep the page and the sheet on the same numbers; '800-252-4343' inside the IDPH form's own sentence and '1-800-252-4343' on the sheet are one number, so a comparison by digits keeps what the test protects, and a number missing from either side still fails. The quotation stays word for word. DO: one edit in the test (one normalising helper used by both checks; the failure message still prints the numbers as written), named under 'Tests changed' in #427; rebuild; every suite; then #427 is free for the next cut. Nothing else in #427 changes. #428 stays out of every cut until the owner says yes.",
-   "evidence": "ACQ-1448's own finding: PHONE = (?:1-)?\\d{3}-\\d{3}-\\d{4} matches both forms and the two sets are compared as written (tools/test_who_to_call_pdf.py, the two checks after sheet_nums and guide_nums); a few lines below, the same file already drops non-digits and a leading 1 for the tel: links.",
-   "expected_tour_acquisition_value": "Lets the verified complaint line for a parent in assisted living reach the who-to-call pages and the printable sheet in the next package.",
-   "executor": "worker (review pull request)",
-   "done_when": "#427's branch passes tools/test_who_to_call_pdf.py and every other suite with that one test edit named under 'Tests changed'.",
-   "status": "ready",
-   "found_utc": "2026-12-20T15:32Z"
-  },
-  {
    "id": "ACQ-1453",
    "key": "correct-idhs-tty-money-runs-out-20261220",
    "workstream": "build",
@@ -38013,6 +37998,29 @@
    },
    "done_utc": "2026-12-20T14:01Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1452",
+   "key": "decision-427-test-digits-20261220",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "supervisor",
+   "priority": 1,
+   "task": "THE DECISION ACQ-1448 ASKED FOR ON #427 (supervising session, 20 Dec 2026). Yes: tools/test_who_to_call_pdf.py may compare telephone numbers by their digits without a leading 1, in both directions ('every number on the sheet is on the guide page' and 'every number on the guide page is on the sheet'), the way the same test already compares its tel: links (digits only, a leading 1 dropped). The test exists to keep the page and the sheet on the same numbers; '800-252-4343' inside the IDPH form's own sentence and '1-800-252-4343' on the sheet are one number, so a comparison by digits keeps what the test protects, and a number missing from either side still fails. The quotation stays word for word. DO: one edit in the test (one normalising helper used by both checks; the failure message still prints the numbers as written), named under 'Tests changed' in #427; rebuild; every suite; then #427 is free for the next cut. Nothing else in #427 changes. #428 stays out of every cut until the owner says yes.",
+   "evidence": "ACQ-1448's own finding: PHONE = (?:1-)?\\d{3}-\\d{3}-\\d{4} matches both forms and the two sets are compared as written (tools/test_who_to_call_pdf.py, the two checks after sheet_nums and guide_nums); a few lines below, the same file already drops non-digits and a leading 1 for the tel: links.",
+   "expected_tour_acquisition_value": "Lets the verified complaint line for a parent in assisted living reach the who-to-call pages and the printable sheet in the next package.",
+   "executor": "worker (review pull request)",
+   "done_when": "#427's branch passes tools/test_who_to_call_pdf.py and every other suite with that one test edit named under 'Tests changed'.",
+   "status": "done",
+   "found_utc": "2026-12-20T15:32Z",
+   "result": "Applied the decision on #427: tools/test_who_to_call_pdf.py now compares phone numbers by digits with one leading 1 dropped (one helper, both directions), as its tel: check already did. Commit e297278 on claude/row-423-20261219. Before: FAIL on 800-252-4343; after: PASS. Negative check: altering one guide number still fails. All suites: test.js 837/837, check-guides.js 10207/0, every tools/test_*.py pass; check-mobile-nav skipped (no websockets); check-citations 2 connection failures (legalaidchicago.org, 000) from this environment, untouched pages. #427 body updated under 'Tests changed' with how to drop it. Nothing else in #427 changed; #428 untouched.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#427 e297278"
+   },
+   "lesson": "A test that compares strings of numbers should normalise as its sibling check does.",
+   "done_utc": "2026-12-20T16:05Z",
+   "minutes": 8
   }
  ],
  "blocked": [],
@@ -38023,7 +38031,7 @@
   "picked": "ACQ-1450 waiting_on_data, ACQ-1451 waiting_on_data, ACQ-1390 waiting_on_data, ACQ-1402 waiting_on_data",
   "why": "Worked: rechecks postponed (#442 unmerged), 2 lanes planned +0, one empty lab sprint; stopped: no-worthwhile-work; resume: #442 merge or new SC read"
  },
- "last_verified_action": "ACQ-1449 done 2026-12-20T14:01Z: Package PR #442 (claude/package-20261220, head db433fb1, cut from main 544adc8 at 14:01Z) holds #426 (14 re-cut PRs), #430, #431 and #441: 9 new guides and 8 l…",
+ "last_verified_action": "ACQ-1452 done 2026-12-20T16:05Z: Applied the decision on #427: tools/test_who_to_call_pdf.py now compares phone numbers by digits with one leading 1 dropped (one helper, both directions), as i…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -39098,9 +39106,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdE2FbEqeQPVn2kYZy",
-   "utc": "2026-12-20T15:57Z",
+   "utc": "2026-12-20T16:05Z",
    "since_utc": "2026-12-20T15:57Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "productive_min": 8,
+   "deliverables": [
+    "pr:#427 e297278"
+   ],
+   "time_s": {
+    "tasks": 493
+   },
+   "mark_utc": "2026-12-20T16:05:13Z"
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
