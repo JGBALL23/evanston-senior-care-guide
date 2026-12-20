@@ -593,36 +593,6 @@
    "not_before_utc": "2026-12-21T15:40Z",
    "waiting_for": "Package PR #442 to merge (open, unmerged at 14:27Z; the package record says #429 and #440 are cut again on main after this merge, since both conflict with it in check-guides.js and _dist/sourcing). Cut both IN A ROW on main once #442 is in main.",
    "note_recheck": "20 Dec 15:3xZ (cse_014eaiScz7qpJquHY251HH57): recheck: package PR #442 still open and unmerged (also #430, #431), so the condition is not met; postponed 24 h (1st postponement)."
-  },
-  {
-   "id": "ACQ-1453",
-   "key": "correct-idhs-tty-money-runs-out-20261220",
-   "workstream": "build",
-   "lane": "build",
-   "source": "supervisor",
-   "priority": 2,
-   "task": "A CORRECTION FOUND IN THE PACKAGE REVIEW OF 20 DEC (supervising session). assisted-living-money-runs-out-illinois prints the Department of Human Services Customer Helpline as 1-800-843-6154 (TTY 1-800-447-6404), as HFS's contacts page gives it. IDHS's own contact page gives the same voice number with TTY 1-866-324-5553, and two other guides in the same package (the FIDE-SNP guide and the younger-onset dementia guide) print that one. The owner's source rule of 15 Dec 2026: 'When an official government directory conflicts with the organization directly administering the service, investigate the discrepancy and prioritize the most current verified information.' DO: read both pages again; in the money-runs-out guide give the TTY that IDHS's own page prints for its own line, say in a clause that HFS's page prints another, add idhs_contact to the guide's sources and keep its footnote true; a review pull request for the next cut. If the two pages agree by then, print what they agree on and close this.",
-   "evidence": "Both pages read by the supervising session on 20 Dec 2026: hfs.illinois.gov/medicalclients/medicaidguide/contacts.html ('Illinois Department of Human Services (DHS) Customer Helpline ... TTY: 1-800-447-6404') and dhs.illinois.gov/page.aspx?item=29757 ('Customer Help Line: 1-800-843-6154 · 1-866-324-5553 TTY'). The sentence went live with package #442; it is attributed to HFS's page, so it is accurate as written, but the administering agency's own number comes first under the rule.",
-   "expected_tour_acquisition_value": "A deaf or hard-of-hearing caller reaches the helpline on the number its own agency prints; the guide stays accurate where two State pages differ.",
-   "executor": "worker (review pull request)",
-   "done_when": "A review pull request changes that one sentence and its sources, with both pages re-read that day.",
-   "status": "ready",
-   "found_utc": "2026-12-20T15:32Z"
-  },
-  {
-   "id": "ACQ-1454",
-   "task": "Verify the corrections to assisted-living-money-runs-out-illinois (commit 905a3d5 on claude/idhs-tty-money-runs-out-20261220)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:assisted-living-money-runs-out-illinois:905a3d5",
-   "priority": 1,
-   "evidence": "commit 905a3d5 (ACQ-1453)",
-   "expected_tour_acquisition_value": "quality gate before the correction reaches the package",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-20T16:06Z"
   }
  ],
  "completed": [
@@ -38036,6 +38006,49 @@
    "lesson": "A test that compares strings of numbers should normalise as its sibling check does.",
    "done_utc": "2026-12-20T16:05Z",
    "minutes": 8
+  },
+  {
+   "id": "ACQ-1454",
+   "task": "Verify the corrections to assisted-living-money-runs-out-illinois (commit 905a3d5 on claude/idhs-tty-money-runs-out-20261220)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:assisted-living-money-runs-out-illinois:905a3d5",
+   "priority": 1,
+   "evidence": "commit 905a3d5 (ACQ-1453)",
+   "expected_tour_acquisition_value": "quality gate before the correction reaches the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-20T16:06Z",
+   "result": "Independent reader (agent with fresh context) checked commit 905a3d5's changed sentences: quotecheck 30/30 found, 16 cited pages readable; both IDHS and HFS contact pages fetched 20 Dec (200); TTY sentence credits each number to the page that prints it, same line and readers, no scope defect; footnote, new source and links hold. 'Corrections verified' under 'Reader check 2026-12-20' in ops/reviews/live/assisted-living-money-runs-out-illinois.md.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/assisted-living-money-runs-out-illinois.md"
+   },
+   "done_utc": "2026-12-20T16:08Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-1453",
+   "key": "correct-idhs-tty-money-runs-out-20261220",
+   "workstream": "build",
+   "lane": "build",
+   "source": "supervisor",
+   "priority": 2,
+   "task": "A CORRECTION FOUND IN THE PACKAGE REVIEW OF 20 DEC (supervising session). assisted-living-money-runs-out-illinois prints the Department of Human Services Customer Helpline as 1-800-843-6154 (TTY 1-800-447-6404), as HFS's contacts page gives it. IDHS's own contact page gives the same voice number with TTY 1-866-324-5553, and two other guides in the same package (the FIDE-SNP guide and the younger-onset dementia guide) print that one. The owner's source rule of 15 Dec 2026: 'When an official government directory conflicts with the organization directly administering the service, investigate the discrepancy and prioritize the most current verified information.' DO: read both pages again; in the money-runs-out guide give the TTY that IDHS's own page prints for its own line, say in a clause that HFS's page prints another, add idhs_contact to the guide's sources and keep its footnote true; a review pull request for the next cut. If the two pages agree by then, print what they agree on and close this.",
+   "evidence": "Both pages read by the supervising session on 20 Dec 2026: hfs.illinois.gov/medicalclients/medicaidguide/contacts.html ('Illinois Department of Human Services (DHS) Customer Helpline ... TTY: 1-800-447-6404') and dhs.illinois.gov/page.aspx?item=29757 ('Customer Help Line: 1-800-843-6154 · 1-866-324-5553 TTY'). The sentence went live with package #442; it is attributed to HFS's page, so it is accurate as written, but the administering agency's own number comes first under the rule.",
+   "expected_tour_acquisition_value": "A deaf or hard-of-hearing caller reaches the helpline on the number its own agency prints; the guide stays accurate where two State pages differ.",
+   "executor": "worker (review pull request)",
+   "done_when": "A review pull request changes that one sentence and its sources, with both pages re-read that day.",
+   "status": "done",
+   "found_utc": "2026-12-20T15:32Z",
+   "result": "Both pages re-read 20 Dec: HFS contacts prints DHS Customer Helpline TTY 1-800-447-6404; IDHS Contact IDHS prints 1-866-324-5553 TTY (same voice line 1-800-843-6154). They still differ, so the money-runs-out guide now gives IDHS's own TTY and says HFS's page prints another; idhs_contact added to sources; footnote exception extended (TTY read 20 Dec); reviewed and library dates unchanged. Commit 905a3d5 on claude/idhs-tty-money-runs-out-20261220, review PR #443 against main. test.js 837/837, check-guides.js 10359/0, tools tests pass, quotecheck 30/30. Independent reader (ACQ-1454): Corrections verified. Ready for the next cut.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "#443 905a3d5"
+   },
+   "done_utc": "2026-12-20T16:08Z"
   }
  ],
  "blocked": [],
@@ -38046,7 +38059,7 @@
   "picked": "ACQ-1450 waiting_on_data, ACQ-1451 waiting_on_data, ACQ-1390 waiting_on_data, ACQ-1402 waiting_on_data",
   "why": "Worked: rechecks postponed (#442 unmerged), 2 lanes planned +0, one empty lab sprint; stopped: no-worthwhile-work; resume: #442 merge or new SC read"
  },
- "last_verified_action": "ACQ-1452 done 2026-12-20T16:05Z: Applied the decision on #427: tools/test_who_to_call_pdf.py now compares phone numbers by digits with one leading 1 dropped (one helper, both directions), as i…",
+ "last_verified_action": "ACQ-1453 done 2026-12-20T16:08Z: Both pages re-read 20 Dec: HFS contacts prints DHS Customer Helpline TTY 1-800-447-6404; IDHS Contact IDHS prints 1-866-324-5553 TTY (same voice line 1-800-843…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -39121,21 +39134,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdE2FbEqeQPVn2kYZy",
-   "utc": "2026-12-20T16:07Z",
+   "utc": "2026-12-20T16:08Z",
    "since_utc": "2026-12-20T15:57Z",
    "stock_ready_start": 106,
-   "productive_min": 8,
+   "productive_min": 11,
    "deliverables": [
-    "pr:#427 e297278"
+    "pr:#427 e297278",
+    "verification:ops/reviews/live/assisted-living-money-runs-out-illinois.md",
+    "correction:#443 905a3d5"
    ],
    "time_s": {
-    "tasks": 493
+    "tasks": 717
    },
-   "mark_utc": "2026-12-20T16:05:13Z",
-   "current": {
-    "what": "ACQ-1454",
-    "since_utc": "2026-12-20T16:06Z"
-   }
+   "mark_utc": "2026-12-20T16:08:57Z"
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"

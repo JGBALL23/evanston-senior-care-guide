@@ -115,3 +115,16 @@ Corrections verified
 
 Reader: agent in cse_014eaiSbrPEABwb3UDqPWVbb
 Corrections verified: 2026-12-11, agent in cse_014eaiSbrPEABwb3UDqPWVbb (commits 80b136a and d8d65c4, PR #268)
+
+## Reader check 2026-12-20
+
+Independent reader, clone of claude/idhs-tty-money-runs-out-20261220 at 905a3d5 in /tmp/reader-assisted-living-money-runs-out-illinois. quotecheck: 30 quotations, 30 found, 0 near match, 0 not found, 16 cited pages, 0 unreadable. I fetched both contact pages myself today: https://dhs.illinois.gov/page.aspx?item=29757 (HTTP 200, redirects to www.dhs.state.il.us/?item=29757, title "Contact IDHS") and https://hfs.illinois.gov/medicalclients/medicaidguide/contacts.html (HTTP 200). build-guides.py and the built page carry the same text; idhs_contact is defined in the sources table. The paragraph's internal links (/guides/illinois-supportive-living-program/, /guides/illinois-medicaid-look-back-period/) exist on main. No file of the repository changed.
+
+- "for questions about, or help with, a Medicaid application, the same page gives the Department of Human Services Customer Helpline, 1-800-843-6154." Source, HFS Medical Programs contacts, under "Useful Contacts", "Illinois Department of Human Services (DHS) Customer Helpline": "Find a local Family Community Resource Center (FCRC), report changes ... or if you have questions about or need help with a Medicaid application. Phone (toll-free): 1-800-843-6154". Same scope (Illinois Medicaid applicants and enrollees).
+- "For that line's TTY, IDHS's own contact page gives 1-866-324-5553; HFS's page prints another, 1-800-447-6404." Source, Contact IDHS, heading "Contact IDHS": "Customer Help Line: 1-800-843-6154 · 1-866-324-5553 TTY ... Use the IDHS Customer Help Line for questions about case status, benefits, services or eligibility." (same number repeated in the page footer, "IDHS Help Line 1-800-843-6154 1-866-324-5553 TTY"); HFS contacts, same entry as above: "TTY: 1-800-447-6404". Same line (same voice number 1-800-843-6154), same scope; both figures read correctly today and the sentence attributes each to the page that prints it.
+- "The fact sheet gives HFS's Bureau of Long-Term Care as 217-782-0545 or 844-528-8444 (toll free)." Only split off into its own sentence; text unchanged from the version verified 2026-12-11. Same scope.
+- Footnote: "Every figure on this page was read from the source listed above on 16 December 2026, except the HFS and IDHS contact lines, read on 15 December 2026, and the TTY number IDHS's own page gives for its Customer Help Line, read on 20 December 2026." Holds: 1-866-324-5553 TTY is on the IDHS page today, and the other contact figures still read as the guide gives them (HFS Health Benefits Hotline 1-800-226-0768, TTY 1-877-204-1012).
+- Sources list: new entry "Illinois Department of Human Services — Contact IDHS" links to https://dhs.illinois.gov/page.aspx?item=29757, the page the TTY is read from. Holds.
+
+Corrections verified
+Reader: agent in cse_014eaiSdE2FbEqeQPVn2kYZy
