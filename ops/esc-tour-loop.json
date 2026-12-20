@@ -37704,10 +37704,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-20T03:46Z",
+  "utc": "2026-12-20T08:58Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: night monitor (site ok, 0 tour requests, 0 new replies) and one empty lab look; stopped: no-worthwhile-work; resume: 12:00Z window, stock for 23 Dec, cut 14:00Z"
+  "picked": "ACQ-1439 ready (added)",
+  "why": "Worked: night monitor (site ok, 0 tour requests, 0 new replies; #384 dirty again -> ACQ-1439 queued); stopped: no-worthwhile-work; resume: 12:00Z window opens"
  },
  "last_verified_action": "ACQ-1438 done 2026-12-20T00:53Z: Read 20 Dec 2026: IDPH's Life Care Facilities Program page links a PDF labelled 'Permit Holder Application (External Use)' whose own title is 'Life Care Facili…",
  "last_stop": {
@@ -38768,19 +38768,99 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSc9xQVFP5J7mzskR6u",
-   "utc": "2026-12-20T08:58Z",
-   "since_utc": "2026-12-20T08:57Z",
-   "stock_ready_start": 106,
-   "time_s": {
-    "monitor": 74
-   },
-   "mark_utc": "2026-12-20T08:58:14Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSc9xQVFP5J7mzskR6u",
+    "start_utc": "2026-12-20T08:57Z",
+    "end_utc": "2026-12-20T08:58Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "monitor": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 11,
+     "chars": 46808,
+     "status_calls": 1,
+     "status_chars": 31454,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "monitor"
+     ],
+     "annex_chars": 9811
+    },
+    "outcome": "Worked: night monitor (site ok, 0 tour requests, 0 new replies; #384 dirty again -> ACQ-1439 queued); stopped: no-worthwhile-work; resume: 12:00Z window opens",
+    "done": 0,
+    "changed": 1,
+    "tasks": "ACQ-1439 ready (added)",
+    "next": "no",
+    "wake_minutes": 182,
+    "next_due_utc": "2026-12-20T12:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.9,
+    "budget_used_hours_7d": 16.3,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "class": "monitor-only",
+    "stop": null,
+    "considered": "Night watch: window closed until 12:00Z, only the monitoring pass is eligible. Monitor a-f done; g not yet due (before 05:00 Chicago). No ready tasks this session; sweep, plan, frontier, fallback, lab and stock not eligible at night.",
+    "resume_when": "Operating window opens 2026-12-20T12:00Z (ACQ-1439, ACQ-1324, package cut 14:00Z), or the next night watch",
+    "sweep_due_left": [],
+    "sessions_24h": 32,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": "the usage reserve is in its last quarter (kept for monitoring, the daily package and ready tasks)"
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 11,
+     "empty_minutes": 3,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": false
+   },
    {
     "run": "cse_014eaiSeEofeAQnugrWW6KHj",
     "start_utc": "2026-12-20T03:41Z",
@@ -48193,163 +48273,12 @@
      "planning: demand"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbEBdSLwMaLHKhbv9o",
-    "start_utc": "2026-12-17T12:55Z",
-    "end_utc": "2026-12-17T15:02Z",
-    "launch": "completion of cse_014eaiSdSHx3sWUe2zRDcw1N",
-    "time_by_kind": {
-     "tasks": 118,
-     "projects": 1,
-     "planning": 2,
-     "discovery": 2,
-     "lab": 3,
-     "discovery: nothing found": 2,
-     "close": 0
-    },
-    "helper": {
-     "calls": 205,
-     "chars": 204017,
-     "status_calls": 11,
-     "status_chars": 109378,
-     "status_file_calls": 3,
-     "status_file_chars": 26520,
-     "refused": 1
-    },
-    "refused_by": {
-     "project-step: True": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "fallback",
-      "keep",
-      "monitor",
-      "outreach",
-      "package",
-      "review"
-     ],
-     "annex_chars": 55197
-    },
-    "outcome": "Worked: package #383 cut (17 PRs, 4 cuts); licensed list for the towns around Evanston built, reviewed, in publish batch #384; Evanston list memory-care answer and status lines on #378; stopped: context-full; resume: next session (plan search and distribution, sweep demand-questions)",
-    "done": 28,
-    "changed": 14,
-    "tasks": "ACQ-1212 done; ACQ-1269 done; ACQ-1274..1299 done except ACQ-1206 waiting_on_data (DEMAND Open full); ACQ-1284 package done; ACQ-1280 build done; ACQ-1292 publish done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-17T15:10Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 2.8,
-    "budget_used_hours_7d": 29.0,
-    "productive_min": 43,
-    "deliverables": [
-     "pr:382",
-     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
-     "correction:1b4b0da",
-     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
-     "correction:PR #382",
-     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
-     "pr:378 (729a1c4)",
-     "project:PJ06 search",
-     "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
-     "lab:conversion built pr:378, task:ACQ-1281, step:PJ06",
-     "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
-     "resource:drafts eaf412e",
-     "publish_pr:383",
-     "correction:5656cbd",
-     "correction:8f5fb47",
-     "review_packet:ops/reviews/licensed-assisted-living-near-evanston-idph-list.md",
-     "verification:ops/reviews/live/illinois-medicaid-pending-nursing-home.md",
-     "verification:ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md",
-     "correction:drafts 19af380",
-     "correction:73fc79d",
-     "verification:ops/reviews/licensed-assisted-living-near-evanston-idph-list.md",
-     "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
-     "publish_pr:384",
-     "pr:378 cc077aa; 384",
-     "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md"
-    ],
-    "stop_reason": "context-full",
-    "considered": "Filled by: 17 independent-reader reports, 4 full package suite runs and IDPH browser reads. Worked: ready ACQ-1269 and ACQ-1212; PJ06, PJ08 and PJ33 steps; conversion lens (fix f4daf35); planned partnerships +0 (operator stock 187/150), build +0 (daily guide cap), publish +1 then +0; sweeps draft-review, publish-ready, operator-next (recheck 6 h after today's block), search-presence, asset-gaps and live-accuracy all +0; fallback avenues search +1 (ACQ-1280), quality holds, channels watch (R14). Package cut at 14:0xZ, recut 3 times. Skipped: plan search and distribution, sweep demand-questions (left for the next session because context is full); event wait ACQ-1009 (owner decision C); ACQ-12…",
-    "resume_when": "now: plan for search and distribution and the demand-questions sweep are due",
-    "sweep_due_left": [
-     "demand-questions"
-    ],
-    "sessions_24h": 25,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 3,
-     "avenue_classes": [
-      "channels",
-      "quality",
-      "search"
-     ],
-     "tasks_added": 1,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "conversion",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 3,
-    "stock": {
-     "ready_start": 187,
-     "ready_end": 187,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "pr:378",
-      "task:ACQ-1281",
-      "step:PJ06"
-     ]
-    },
-    "next_work": [
-     "rechecks: ACQ-012",
-     "planning: search, distribution",
-     "sweep angles: demand-questions",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-20T03:46Z",
-   "eligible_now": 4,
+   "written_utc": "2026-12-20T08:58Z",
+   "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-20T08:43Z",
-     "what": "night watch: monitoring pass"
-    },
-    {
-     "utc": "2026-12-20T09:28Z",
-     "what": "sweep angle operator-next"
-    },
     {
      "utc": "2026-12-20T12:00Z",
      "what": "ACQ-1324"
@@ -48365,6 +48294,14 @@
     {
      "utc": "2026-12-20T12:47Z",
      "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-20T12:47Z",
+     "what": "sweep angle publish-ready"
+    },
+    {
+     "utc": "2026-12-20T13:26Z",
+     "what": "sweep angle search-presence"
     }
    ]
   },
@@ -48478,7 +48415,7 @@
    "merged_utc": "2026-12-19T15:20Z",
    "excluded_why_1219": "#428 (the Elderwerks listing on six who-to-call pages) waits for the owner's yes. The supervising session offered the listing in its email of 19 Dec before he had decided; his rule for conversations with organisations leaves a listing to him (disclosure policy, section 10: nothing is promised unless already decided by the owner). #428 is one commit on top of #427: CUT THE PACKAGE FROM #427 (the re-cut row with #423); #428 stays open on top of it and goes into the next package after his yes. Recorded 2026-12-19T22:10Z."
   },
-  "next_discovery": "Next: night watch 08:43Z; at 12:00Z ACQ-1324 (Northbrook who-to-call) and operator stock for 23 Dec (6 of 50); package cut 14:00Z. Waits on Joseph: lines A, C, D (#418/#384/#432-#438), E (#428), ACQ-1435 hub answers.",
+  "next_discovery": "Operating window opens 12:00Z: ACQ-1439 (refresh #384, dirty after #424 merged) and ACQ-1324 come due, then the 14:00Z package cut. Waiting on Joseph: ACQ-848, ACQ-1009, ACQ-1435 and package lines A, C, D, E (Elderwerks listing #428).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
