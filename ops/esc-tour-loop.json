@@ -593,6 +593,26 @@
    "not_before_utc": "2026-12-21T15:40Z",
    "waiting_for": "Package PR #442 to merge (open, unmerged at 14:27Z; the package record says #429 and #440 are cut again on main after this merge, since both conflict with it in check-guides.js and _dist/sourcing). Cut both IN A ROW on main once #442 is in main.",
    "note_recheck": "20 Dec 15:3xZ (cse_014eaiScz7qpJquHY251HH57): recheck: package PR #442 still open and unmerged (also #430, #431), so the condition is not met; postponed 24 h (1st postponement)."
+  },
+  {
+   "id": "ACQ-1458",
+   "task": "LAUNCH CHECKLIST AFTER THE CONTACT CHANGE (owner_decisions 2026-12-20T17:32Z (5)). Once pull requests #444 and #445 are BOTH merged and live, make one small pull request that changes only LAUNCH-CHECKLIST.md, section 'Standing obligations': the hello@ address carries the published notice's promise of a deletion or disclosure answer within 30 days; the Gmail account's older address still receives the tour notifications and must stay monitored for them. Nothing else. If either pull request is closed unmerged, drop this task.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "docs:checklist-contact-after-444-445",
+   "priority": 4,
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-21T15:40Z",
+   "waiting_for": "#444 and #445 merged and live (ops/live.json)",
+   "evidence": "PR #444 adds a hello@ line next to the line that ties the 30-day promise to the older address; PR #445 moves the promise to hello@ and leaves the checklist alone so the two cannot conflict",
+   "expected_tour_acquisition_value": "none; keeps the operating document true",
+   "impact": 1,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (one documentation pull request in a package)",
+   "done_when": "the checklist says which address carries which duty, after both are live",
+   "found_utc": "2026-12-20T17:47Z"
   }
  ],
  "completed": [
@@ -49025,7 +49045,8 @@
     437,
     438,
     439,
-    444
+    444,
+    445
    ],
    "superseded": [
     90,
@@ -74957,6 +74978,18 @@
    "means": "A reading by the session that heard him, not a rule of its own. ops/operator/sender-transition.md is updated to match. (1) PUBLIC CONTACT = hello@evanstonseniorcareguide.com: the footer line on every guide, the sourcing page's error line and the privacy notice's removal address (he named 'the public contact address'; the removal address is one; if he says otherwise that part is dropped). Task ACQ-1455 is now READY: build the draft pull request now; it stays in controller/package/excluded until the supervising session records BOTH (a) alias delivery verified: a message written to hello@ found in the domain mailbox, and (b) the monitoring gate in (4). Then it goes into the next package. (2) OUTREACH from the domain outreach address under the name 'Joseph Gonzales', in the steps of sender-transition.md, only after the monitoring gate, the domain account signed in in the operator's Chrome profile, and the name 'Joseph Gonzales' read on the settings page or on a sent copy. (3) PRESERVED, unchanged: every Gmail thread stays in the Gmail account and is answered from it; the Gmail account's forwarding; the tour notifications (the mail service's test sender to the Gmail account's older address; PLAN_VISIT_NOTIFY_TO unchanged); the tour-path test and its address. (4) MONITORING GATE (his words: 'Verify that the worker and operator can monitor both inboxes before completing the transition'). Since about 16:50Z the account has a SECOND set of Gmail tools for the domain account (tools named mcp__Gmail_<id>__..., whose description reads 'Account address: <an address on the guide's own domain>'); read-only searches through them worked in the audit's conversation. A chat or a scheduled task has those tools only if the connector is turned on for it; each verifies for itself. FOR THE WORKER, at your next session: (a) record in the session's note whether your tools include the domain account's Gmail tools. If yes, run ONE read-only search there (newer_than:3d, metadata only) and record 'domain mailbox: readable, N threads'. If no, record 'domain mailbox: not readable' and add ONE line to owner_review_needed: 'ADD THE NEW MAILBOX TO THE WORKER: in the scheduled task ESCG Queue Worker (API), turn on the second Gmail connector (the domain account). Until then the worker cannot see replies to the new address or mail to hello@.' (b) From then on monitor step c also reads the domain mailbox: an organisation reply is a message in a thread that also holds a message sent from the domain address (hash it into outreach_watch.replies_alerted as today); mail written to any address on the guide's own domain (To or Cc) by anyone else is ALERTED the same way as a tour request; a message whose To and Cc hold no address on the guide's domain is a forwarded copy of Gmail-account mail and is handled there, never counted twice; a bounce to the domain address counts against the sending steps. (c) Your duplicate check (outreach step c) also searches the domain mailbox's in:sent. (d) Read only: never send, draft, label, archive, mark or delete anything in the domain mailbox. FOR THE SUPERVISOR: (a) check your own chat's tools for the domain account's Gmail tools, run one read-only search, and record 'applied' with the result; (b) at each run check whether the domain account is signed in in your Chrome profile (the authuser link opens a mailbox whose title carries the domain address); (c) once it is, set the domain address's sender name to 'Joseph Gonzales' (his instruction; Settings, Accounts, Send mail as, edit info), the one setting changed there, and read it back; (d) read the domain mailbox through the connector each run; Chrome only to send; (e) record each gate as it passes, on the board line for this transition. (5) ALIAS: verifying it needs one message written to hello@. A test email needs his approval (his rule of 15:53Z); the audit asked him for it. No session sends a test email before his yes.",
    "recorded_by": "Claude, the owner's audit session of 18 to 20 Dec",
    "applied": "20 Dec 2026, 16:58Z, by the supervising session. GATE 1 (the operator reads the domain mailbox with its own tools): NOT PASSED. This conversation's tools hold one Gmail connector, for the Gmail account; the domain account's Gmail tools are not among them (a tool search and a refresh of the connected servers, 16:57Z). Only the owner can turn that connector on for this conversation. GATE 2 is the worker's to record. GATE 3 (signed in in the operator's Chrome profile): NOT PASSED at 16:58Z: the link naming the domain account fell back to another account; the tab was closed at once and nothing was read. GATE 4 (the name 'Joseph Gonzales'): waits for gate 3; it is the one setting the operator would change in that mailbox, and it asks him for a yes to that change in its own conversation first (he can also set it himself). GATE 5 (alias): no test email was sent; a message he writes to hello@ himself from any other address verifies it without one. Each gate is read again at every run and recorded on the board line. Until gates 1 to 4 have passed every send leaves from the Gmail account as today. GATE 2 NOT PASSED 2026-12-20T17:42Z: the worker task has no tools for the domain mailbox; only the owner can turn that connector on for the task ESCG Queue Worker (API). (Session cse_014eaiSc34B9u23gA28KjrnW: a tool search for Gmail listed one Gmail tool set only, for the Gmail account, not the domain; no read was made.)"
+  },
+  {
+   "utc": "2026-12-20T17:32Z",
+   "source": "the owner, in the audit's conversation (Sun 20 Dec 2026, 11:32 Chicago), answering its two questions",
+   "for": "supervisor and worker",
+   "words": [
+    "Yes. Verify hello@ with a test email and prepare the privacy-notice change as a separate held pull request.",
+    "Verify the updated sender name, Joseph Gonzales.",
+    "Keep existing outreach and tour notifications operational throughout the transition."
+   ],
+   "means": "A reading by the session that heard him, not a rule of its own. (1) GATE 5 PASSED, 17:35:47Z: one plain test message, no links, from the guide's Gmail account (its own window, /u/5/, From the Gmail address, one recipient, guard passed) to hello@evanstonseniorcareguide.com; it arrived in the domain mailbox the same second, addressed to hello@ (read through the domain account's Gmail tools). Exactly one copy in the Gmail account's Sent; no draft left. It is the owner-approved alias test, not outreach: no action in state.json. (2) PULL REQUEST #445 (branch claude/privacy-contact-hello, head 84d71ba), built by the owner's audit session because the worker's rules do not let it edit the privacy notice: the removal address under 'Asking to be removed' and in the note at the top becomes hello@; 'Last updated: 20 December 2026'; a dated change-log entry; test.js moves the date pin with a dated comment and pins the new address. All 24 suites the publish check runs pass on it, and on a scratch merge with #444 (no conflicts). It is in controller/package/excluded. It leaves excluded together with #444, in the same package, when gates 1, 2 and 5 have passed (5 has). (3) SENDER NAME 'Joseph Gonzales' (gate 4): NOT YET VERIFIED. No message has been sent from the domain address since his test of 15:39Z, which shows 'Evanston Senior Care Guide Gonzales', and the setting cannot be read: the domain account is still not signed in in the operator's Chrome profile (17:34Z). It is verified the moment it is: Settings, Accounts, 'Send mail as' shows the name, and the first sent copy is read back as the procedure says. Nothing is sent from the domain address before it. (4) THROUGHOUT THE TRANSITION: the existing outreach rounds keep leaving from the Gmail account as today, and the tour notification (its function, its environment variables, the address it is sent to) is not touched by anyone. (5) AFTER #444 AND #445 ARE BOTH LIVE: LAUNCH-CHECKLIST.md 'Standing obligations' should say that hello@ carries the notice's 30-day promise and that the Gmail account's older address still receives the tour notifications (task ACQ-1458).",
+   "recorded_by": "Claude, the owner's audit session of 18 to 20 Dec"
   }
  ],
  "strategy": {
