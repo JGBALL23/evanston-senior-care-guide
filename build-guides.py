@@ -973,6 +973,27 @@ SRC = {
     # (owner's rule of 15 Dec 2026 on official sites).
     "mg_family_senior": ('Village of Morton Grove \u2014 Family and Senior Services',
                          'https://mortongroveil.org/family-and-senior-services/'),
+    # Northbrook who-to-call (ESCG worker ACQ-1324, 20 Dec 2026): each office's
+    # own page for its own services, contacts and eligibility, read that day
+    # (owner's rule of 15 Dec 2026 on official sites).
+    "nb_senior": ('Village of Northbrook \u2014 Senior Services',
+                  'https://www.northbrook.il.us/210/Senior-Services'),
+    "nb_taxi": ('Village of Northbrook \u2014 Subsidized Taxi Program',
+                'https://www.northbrook.il.us/827/Subsidized-Taxi-Program'),
+    "nb_taxi_faq": ('Village of Northbrook \u2014 Senior Services questions and answers',
+                    'https://www.northbrook.il.us/m/faq?cat=16'),
+    "nft_financial": ('Northfield Township \u2014 Financial Assistance and Dial-A-Ride',
+                      'https://northfieldtownship.com/financial-assistance/'),
+    "nft_about": ('Northfield Township \u2014 What is Township Government?',
+                  'https://northfieldtownship.com/what-is-township-government/'),
+    "nft_pantry": ('Northfield Township \u2014 Food Pantry',
+                   'https://northfieldtownship.com/food-pantry/'),
+    "nssc_support": ('North Shore Senior Center \u2014 Support and Resources',
+                     'https://www.nssc.org/programs/support-and-resources/'),
+    "nssc_aps": ('North Shore Senior Center \u2014 Adult Protective Services',
+                 'https://www.nssc.org/programs/adult-protective-services/'),
+    "nbpl_home": ('Northbrook Public Library \u2014 Home Delivery Service',
+                  'https://www.northbrook.info/home-delivery-service/'),
     "idoa_ombudsman_regions": ('Illinois Department on Aging — Regional Long-Term Care Ombudsman Program contact list',
                                'https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html'),
     # Who to call in Evanston, 2026-11-29.
@@ -25415,7 +25436,178 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "northbrook-who-to-call",
+        "bridge": ("A Northbrook office can arrange a ride or bring library books "
+                   "to the door; it cannot tell you how much daily help your "
+                   "parent now needs."),
+        "reviewed": "2026-12-20",
+        "title": "Who to Call in Northbrook When a Parent Needs Help",
+        "h1": "Who to call in Northbrook when an older parent needs help",
+        "desc": ("Public offices for Northbrook families with an older parent: "
+                 "Northfield Township, the Village taxi subsidy, the Senior "
+                 "HelpLine and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>Northbrook has no single senior office to call first: "
+                   "the Village keeps a directory of services, and Northfield "
+                   "Township, 847-724-8300, which represents most of Northbrook, "
+                   "handles financial assistance, discount taxi coupons and a food "
+                   "pantry.</strong> The Illinois Department on Aging&rsquo;s Senior "
+                   "HelpLine, 1-800-252-8966, Monday to Friday 8:30 a.m. to 5:00 "
+                   "p.m., links people 60 and older and their caregivers to local "
+                   "services. The Village&rsquo;s own Subsidized Taxicab Program is "
+                   "for residents of the incorporated Village who are 55 or older "
+                   "or disabled; to register, 847-664-4038. For suspected abuse, "
+                   "neglect or exploitation of an older person living in the "
+                   "community, the statewide, 24-hour Adult Protective Services "
+                   "Hotline is 1-866-800-1409; for a parent in a nursing home, the "
+                   "state&rsquo;s line is the Illinois Department of Public "
+                   "Health&rsquo;s Nursing Home Complaint Hotline, 1-800-252-4343."),
+        "sources": srcs("nb_senior", "nb_taxi", "nb_taxi_faq", "nft_about",
+                        "nft_financial", "nft_pantry", "nssc_support",
+                        "nssc_caregiver", "nssc_aps", "nbpl_home",
+                        "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>Northfield Township.</strong> The township describes "
+                "itself as &ldquo;Representing most of Northbrook, Glenview and "
+                "part of Northfield&rdquo;. Its office is at 2550 Waukegan Road, "
+                'Glenview, <a href="tel:+18477248300">847-724-8300</a>.</p>',
+                "<p><strong>The Village of Northbrook.</strong> The Village&rsquo;s "
+                "Senior Services page holds a Senior Services Directory, "
+                "&ldquo;resources to help connect caregivers, seniors and their "
+                "families to information which may help fill your needs&rdquo;; it "
+                "adds that the listings are not all-inclusive and that &ldquo;the "
+                "Village does not recommend any one service.&rdquo; Village Hall is "
+                "at 1225 Cedar Lane, "
+                '<a href="tel:+18472725050">847-272-5050</a>.</p>',
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>The Department on Aging says: &ldquo;To report suspected "
+                "abuse, neglect, exploitation of and self-neglect of an older "
+                "person, call the statewide, 24-hour Adult Protective Services "
+                'Hotline&rdquo;: <a href="tel:+18668001409">1-866-800-1409</a>. '
+                "On the same page it says APS covers &ldquo;adults age 60 or older, "
+                "and adults age 18-59 with disabilities living in the "
+                "community&rdquo;. North Shore Senior Center says it provides "
+                "Adult Protective Services to residents of several townships, "
+                "Northfield among them; for more information about those "
+                "services it gives "
+                '<a href="tel:+18477846000">847-784-6000</a>. For a parent who '
+                "lives in a nursing facility, the Department&rsquo;s Report Abuse "
+                "page says to call the Illinois Department of Public "
+                "Health&rsquo;s Nursing Home Complaint Hotline, "
+                '<a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and Family "
+                "Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in suburban Cook County, the Department&rsquo;s list of "
+                "regional Long-Term Care Ombudsman programs gives Legal Aid "
+                'Chicago, <a href="tel:+18884018200">(888) 401-8200</a>, for '
+                "&ldquo;Suburban Cook County (Except the City of Evanston)&rdquo;.</p>",
+            ]),
+            ("Your parent needs help to keep living at home", [
+                "<p><strong>The Village taxi subsidy.</strong> The Village says "
+                "its Subsidized Taxicab Program offers &ldquo;residents of "
+                "incorporated Village of Northbrook who are 55 years or older or "
+                "disabled an affordable transportation option.&rdquo; At the start "
+                "of each month &ldquo;16 ride subsidies are automatically "
+                "loaded&rdquo; to the rider&rsquo;s swipe card, &ldquo;Each ride "
+                "subsidy has a value of $5&rdquo;, and unused subsidies do not "
+                "carry over. The Village&rsquo;s questions page says the program "
+                "is open &ldquo;regardless of individual income&rdquo; and that "
+                "&ldquo;unincorporated Northbrook residents are not "
+                "eligible&rdquo;; to register, apply in person at the Village Hall "
+                'cashier&rsquo;s desk or call <a href="tel:+18476644038">847-664-4038</a> '
+                "for an application by mail, with proof of residency.</p>",
+                "<p><strong>Township taxi coupons.</strong> Northfield "
+                "Township&rsquo;s Dial-A-Ride gives discount taxi coupons to "
+                "&ldquo;income-eligible residents with permanent disabilities (age "
+                "18 and over) and income-eligible senior citizens (age 65 and "
+                "over)&rdquo; of the township, for &ldquo;access to vital services, "
+                "such as medical, nutritional services and access to "
+                "employment&rdquo;. The township says &ldquo;Travel is not "
+                "restricted to within the Northfield Township boundaries.&rdquo; "
+                'Ask on <a href="tel:+18477248300">847-724-8300</a>.</p>',
+                "<p><strong>A volunteer driver to the doctor.</strong> North Shore "
+                "Senior Center&rsquo;s Escorted Transportation Service gives "
+                "&ldquo;independent older adults age 60+ and individuals with "
+                "disabilities age 18&ndash;59&rdquo; occasional rides to medical and "
+                "dental appointments, Monday to Friday, for appointments between "
+                "9 a.m. and 3:30 p.m., with no fee. The center says &ldquo;ETS is "
+                "open to residents of Northfield and New Trier townships&rdquo;, "
+                "that drivers cannot take wheelchairs, and that &ldquo;At least 7 "
+                "days advance notice is required.&rdquo; Registration is required: "
+                '<a href="tel:+18472426257">847-242-6257</a>; once registered, '
+                'the ride request line is <a href="tel:+18477846053">847-784-6053</a>.</p>',
+                "<p><strong>Library books at home.</strong> The Northbrook Public "
+                "Library offers &ldquo;free delivery and pickup of library "
+                "materials for Northbrook residents of any age who are "
+                "temporarily or permanently homebound due to age, illness, "
+                "disability, or mobility issues.&rdquo; A valid Northbrook Public "
+                "Library card in good standing is required; to start, "
+                '<a href="tel:+18472722830">847-272-2830</a>.</p>',
+                "<p><strong>A break for the family caregiver.</strong> North "
+                "Shore Senior Center offers respite for a caregiver looking "
+                "after an older adult; among its conditions, the person cared "
+                "for must &ldquo;reside in Evanston, or the townships of Maine, "
+                "New Trier, Niles, or Northfield&rdquo; and must be open to one of "
+                "the center&rsquo;s care coordinators, with a comprehensive care "
+                "coordination assessment. The center says respite can be at "
+                "home, at an adult day service or a brief stay in a nursing "
+                "facility. Its Caregiver Support line is "
+                '<a href="tel:+18477846041">847-784-6041</a>, or '
+                "caregiversupport@nssc.org.</p>",
+            ]),
+            ("Money and food", [
+                "<p><strong>Northfield Township.</strong> For general and "
+                "emergency financial assistance, the township says to call "
+                '<a href="tel:+18477248300">847-724-8300</a>, extension 213 or '
+                "217, to ask for help or see if you qualify. Its energy cost "
+                "relief is &ldquo;a one-time benefit paid directly to the utility "
+                "companies&rdquo; for low-income households; residents apply by "
+                "appointment, in person at the township office or by phone, on "
+                "847-724-8300. Its food pantry is for township residents facing "
+                "food insecurity, who apply with an intake form, a photo ID "
+                "&ldquo;which includes an address within the Township&rdquo; and "
+                "proof of residence; questions to 847-724-8300, extension "
+                "105.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices nearby, see "
+                '<a href="/guides/skokie-who-to-call/">who to call in '
+                'Skokie</a>, <a href="/guides/morton-grove-who-to-call/">who to '
+                'call in Morton Grove</a> and <a href="/guides/evanston-who-to-call/">who '
+                "to call in Evanston</a>. Numbers, hours and rules are as "
+                "printed on each office&rsquo;s own page on 20 December 2026; "
+                "offices can change them, so the sources below link to each "
+                "page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
 ]
+
 
 
 
@@ -25761,6 +25953,11 @@ def local_al_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # Northbrook who-to-call (ESCG worker ACQ-1324, 20 Dec 2026).
+    "northbrook-who-to-call": [
+        "senior-transportation-evanston",
+        "skokie-who-to-call",
+        "illinois-elder-abuse-reporting"],
     # Talking to a parent, ported 2026-12-13 (ESCG worker ACQ-922): named from
     # the holiday-visit and parent-refuses-to-move guides.
     # 14 Dec 2026 (ESCG worker ACQ-928): the parent-wants-to-leave guide
@@ -26160,8 +26357,11 @@ RELATED = {
     # Program guide, which keeps 6).
     # 18 Dec 2026 (ESCG worker ACQ-1310): the senior-transportation guide
     # replaces the home-care-or-assisted-living guide here (it keeps six inbound).
+    # 20 Dec 2026 (ESCG worker ACQ-1324): the Northbrook page (rides for a
+    # parent who stops driving) replaces the guardianship guide here (the
+    # build's RELATED check confirms that guide keeps its inbound links).
     "illinois-parent-unsafe-driving-family-report": [
-        "illinois-parent-refuses-to-move-guardianship",
+        "northbrook-who-to-call",
         "dementia-evaluation-parent-illinois",
         "senior-transportation-evanston"],
     # 12 Dec 2026 (ESCG worker ACQ-865): the pets guide replaces the quote
@@ -26476,10 +26676,14 @@ RELATED = {
         "illinois-nursing-home-preadmission-screening"],
     # Senior-transportation guide, 18 Dec 2026 (ESCG worker ACQ-1310): named
     # from the unsafe-driving guide and the lonely-parent guide.
+    # 20 Dec 2026 (ESCG worker ACQ-1324): the Northbrook page, with its taxi
+    # subsidy, township coupons and volunteer drivers, replaces the
+    # home-care-or-assisted-living guide here (the build's RELATED check
+    # confirms that guide keeps its inbound links).
     "senior-transportation-evanston": [
         "illinois-parent-unsafe-driving-family-report",
         "illinois-benefit-access-program",
-        "home-care-or-assisted-living-illinois"],
+        "northbrook-who-to-call"],
     # Stroke guide, 18 Dec 2026 (ESCG worker ACQ-1311): named from the rehab
     # guide (replacing does-medicare-pay-for-senior-care, which keeps four
     # inbound) and the heart failure guide (replacing the medication-help
@@ -26914,6 +27118,11 @@ def category_count(cat):
 
 
 CARDS = {
+    "northbrook-who-to-call": (
+        "Getting oriented",
+        "Who to call in Northbrook when a parent needs help",
+        "Northfield Township, the Village taxi subsidy, North Shore Senior "
+        "Center, the state Senior HelpLine and abuse reporting."),
     "assisted-living-doctors-illinois": (
         "Checking a community",
         "Do Illinois assisted living communities have doctors?",
@@ -27757,7 +27966,8 @@ SOURCING_BODY = [
         "U.S. Department of Housing and Urban Development and the Consumer "
         "Financial Protection Bureau for federal housing-loan rules, the "
         "Illinois statutes, the City of Evanston, the Village of Skokie, the Village of "
-        "Morton Grove, Niles Township and the Housing Authority of "
+        "Morton Grove, the Village of Northbrook, Niles Township, Northfield "
+        "Township, the Northbrook Public Library and the Housing Authority of "
         "Cook County, North Shore Senior Center for its own programs and "
         "contacts, the Village of Winnetka for its own services, plus the CareScout Cost of Care Survey for typical "
         "prices. A check in the site&rsquo;s build refuses any other website "
