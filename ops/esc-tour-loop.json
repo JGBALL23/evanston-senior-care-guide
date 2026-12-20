@@ -38154,10 +38154,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-20T18:17Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc payload read 2026-12-16)",
+  "utc": "2026-12-20T18:43Z",
+  "event": "Make controller: Make API fire: timer start (recovery, waiting work, wake time or pickup) with a 16 Dec Search Console read",
   "picked": "none",
-  "why": "Worked: planned partnerships and distribution (0 new, no fresh evidence); lab look on referral-agency rules added to the private table; stopped: no-worthwhile-work; resume: sweep search-console 19:03Z"
+  "why": "Worked: search-console sweep (no new read) and one empty lab look; stopped: no-worthwhile-work; resume: ACQ-1005 at 20:31Z or new evidence"
  },
  "last_verified_action": "ACQ-1457 done 2026-12-20T17:42Z: GATE 2 NOT PASSED 2026-12-20T17:42Z: the worker task has no tools for the domain mailbox; only the owner can turn that connector on for the task ESCG Queue Wor…",
  "last_stop": {
@@ -39235,20 +39235,139 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSavWk4xBpW42k45Knr",
-   "utc": "2026-12-20T18:42Z",
-   "since_utc": "2026-12-20T18:41Z",
-   "stock_ready_start": 106,
-   "productive_min": 0,
-   "time_s": {
-    "planning": 76
-   },
-   "mark_utc": "2026-12-20T18:42:16Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSavWk4xBpW42k45Knr",
+    "start_utc": "2026-12-20T18:41Z",
+    "end_utc": "2026-12-20T18:43Z",
+    "launch": "Make API fire: timer start (recovery, waiting work, wake time or pickup) with a 16 Dec Search Console read",
+    "time_by_kind": {
+     "planning": 1,
+     "lab: nothing found": 1,
+     "close": 1
+    },
+    "helper": {
+     "calls": 13,
+     "chars": 91370,
+     "status_calls": 1,
+     "status_chars": 46035,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 2
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 44 the": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep"
+     ],
+     "annex_chars": 5857
+    },
+    "outcome": "Worked: search-console sweep (no new read) and one empty lab look; stopped: no-worthwhile-work; resume: ACQ-1005 at 20:31Z or new evidence",
+    "done": 0,
+    "changed": 2,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-20T20:31Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 2.7,
+    "budget_used_hours_7d": 15.6,
+    "productive_min": 1,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "class": "searched-nothing",
+    "stop": {
+     "reconsidered": "What holds the business back: zero genuine tour requests; qualified visits come mainly from search (19 Dec read: most impressions on Medicare and benefits pages, local decision queries at positions 55-90) and from Facebook posts whose market the ledger marks exhausted. Weighed: re-planning all eight lanes (each planned today +0, last at 18:16Z, no new read, reply or merge since), the search-console sweep (done, no newer read than 19 Dec), a lab look of my own (lens seekers: SERPs and forum searches show only aggregator directories, no public family thread, an old 2017 closure; empty), the operator stock (21-22 Dec full), the untested ledger entries GEOGRAPHY, EASIER-LOCAL-SEARCHES and HOME-…",
+     "open": {
+      "operator stock": {
+       "basis": "low-value",
+       "why": "21 and 22 Dec hold 50 each; only 23 Dec is short. The ledger rates first-offer emails failed-hypothesis (about one visit per 50-100 sends) and verify-our-line exhausted-market; 34 classes are listed used up, the newest …"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "One real look this session (lens seekers, recorded empty with sources). The next lens, partners, draws on the same organisation pools the stock shows used up; nothing changed in that evidence today."
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "Every lane was planned today with +0, the latest 25 minutes before this session; no new Search Console read, reply, merge or measurement has arrived since. A new read, the 21 Dec package merge or a reply reopens it."
+      },
+      "backlog discovery": {
+       "basis": "needs-evidence",
+       "why": "Its avenues read the same evidence the planning passes read within the last 90 minutes; frontier is not due (0 open). New evidence (Search Console, a reply, the monitor at 20:58Z) reopens it."
+      }
+     }
+    },
+    "considered": "sweep search-console +0 (no read newer than 19 Dec); lab lens seekers empty; plan due but every lane planned today +0 with no new evidence since; stock 106 ready, 34 classes used up; owner-held PRs and ACQ-848/1009/1435 wait on Joseph",
+    "resume_when": "ACQ-1005 due 20:31Z; monitor 20:58Z; a new Search Console read, reply or merge",
+    "sweep_due_left": [],
+    "sessions_24h": 32,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-20T18:43Z",
+      "run": "cse_014eaiSavWk4xBpW42k45Knr",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "seekers",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "partners"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 5,
+     "empty_minutes": 2,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens partners",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdaiTtN4jMBj3UChRB",
     "start_utc": "2026-12-20T18:11Z",
@@ -48904,129 +49023,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSavxY6ifUeVrEf2Bfh",
-    "start_utc": "2026-12-17T20:41Z",
-    "end_utc": "2026-12-17T20:50Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "time_by_kind": {
-     "monitor": 3,
-     "stock: nothing found": 2,
-     "lab": 2,
-     "planning": 1,
-     "close": 1
-    },
-    "helper": {
-     "calls": 34,
-     "chars": 39619,
-     "status_calls": 2,
-     "status_chars": 2400,
-     "status_file_calls": 2,
-     "status_file_chars": 50678,
-     "refused": 1
-    },
-    "refused_by": {
-     "start (annex not read)": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "fallback",
-      "keep",
-      "monitor",
-      "outreach"
-     ],
-     "annex_chars": 25158
-    },
-    "outcome": "Worked: monitor (0 tour requests, 2 org replies), law-firm reply text prepared, Make Search Console query rows found cut at 'n' (proposal filed); stopped: no-worthwhile-work; resume: next due work 18 Dec 01:00Z",
-    "done": 0,
-    "changed": 7,
-    "tasks": "none worked (queue holds only dated and owner-waiting tasks)",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-17T23:49Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 4.3,
-    "budget_used_hours_7d": 24.7,
-    "productive_min": 0,
-    "deliverables": [
-     "lab:search-demand built packet:ops/improve/proposals/2026-12-17-gsc-query-rows-cut-at-n.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "monitor: done (site OK, 7 beacon visits + tagged guide landings, 0 tour steps, 0 tour requests, 2 replies; GSC read of 16 Dec already recorded); PR check: 16 package PRs merged in #385, 12 dirty PRs already under package OUT, #378/#384 wait on line D; stock: language-community 3 unread domains screened, 0 (4th empty class today; classes in used_up); outreach a: law-firm reply text ready for 18 Dec, library said no (closed); lab: own question, Make query rows stop at n -> ops/improve/proposals/2026-12-17-gsc-query-rows-cut-at-n.md; plan: partnerships +0 (all ACT items handed off or waiting), search +0 (same read planned 19:24Z; query evidence incomplete); distribution waits on supervisor yes…",
-    "resume_when": "18 Dec 01:00Z (ACQ-1237 and a project step), or a reply, a merge, or a complete Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 26,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-17T20:50Z",
-      "run": "cse_014eaiSavxY6ifUeVrEf2Bfh",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "search-demand",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "competitors"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 146,
-     "ready_end": 146,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "packet:ops/improve/proposals/2026-12-17-gsc-query-rows-cut-at-n.md"
-     ]
-    },
-    "next_work": [
-     "operator stock: short by 7 (first day to fill: 2026-12-22)",
-     "project discovery: lens competitors",
-     "planning: build, publish, demand, technical",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-20T18:17Z",
+   "written_utc": "2026-12-20T18:43Z",
    "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-20T19:03Z",
-     "what": "sweep angle search-console"
-    },
     {
      "utc": "2026-12-20T20:31Z",
      "what": "ACQ-1005"
@@ -49046,6 +49048,10 @@
     {
      "utc": "2026-12-21T01:30Z",
      "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-21T01:30Z",
+     "what": "sweep angle publish-ready"
     }
    ]
   },
@@ -70701,10 +70707,10 @@
      "marker": null
     },
     "seekers": {
-     "last_utc": "2026-12-20T01:14Z",
-     "run": "cse_014eaiSafXbpRqLbbL5FNJzu",
+     "last_utc": "2026-12-20T18:42Z",
+     "run": "cse_014eaiSavWk4xBpW42k45Knr",
      "project": null,
-     "result": "Lab look, 20 Dec 2026 (cse_014eaiSafXbpRqLbbL5FNJzu), lens seekers (own question, taken instead of the offered partners lens, which was looked at empty on 16 Dec and whose stock classes are all used up 13-18 Dec). Question: which free public events for families of older adults or family caregivers fall between 21 Dec 2026 and 31 Jan 2027 in Evanston, the North Shore towns or Rogers Park/Edgewater, where the organiser keeps a public resources list the guide could join? Read today (sub-agent, organisers' own pages): one event in the window and area: CJE SeniorLife's caregiver social hour at Eva…",
+     "result": "Lens seekers, 20 Dec 18:4xZ. Read today: web results for Evanston senior-center holiday events (only 2017-2025 bulletins and the Levy events page surface; no 2026 calendar item a family would act on), \"moving mom to assisted living Evanston after holidays\" and a forum search for Evanston assisted living or memory care threads (results are aggregator directories only: A Place for Mom, Caring.com, Seniorly, seniorliving.org; no public family thread). Two leads checked and dropped: an Evanston assisted-living closure on Patch is from Jan 2017 (old, not a family deciding now); a newer community w…",
      "marker": null
     },
     "open-field": {
@@ -70737,6 +70743,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-20T18:42Z",
+     "run": "cse_014eaiSavWk4xBpW42k45Knr",
+     "lens": "seekers",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens seekers, 20 Dec 18:4xZ. Read today: web results for Evanston senior-center holiday events (only 2017-2025 bulletins and the Levy events page surface; no 2026 calendar item a family would act on), \"moving mom to assisted living Evanston after holidays\" and a forum search for Evanston assisted living or memory care threads (results are aggregator directories only: A Place for Mom, Caring.com, Seniorly, seniorliving.org; no public family thread). Two leads checked and dropped: an Evanston assisted-living closure on Patch is from Jan 2017 (old, not a family deciding now); a newer community whose state licence shows pending on a directory is already covered by the guide's IDPH licensed list on main. No family group deciding within seven days that the guide could reach at no cost was found beyond what running entries (holiday follow-up stock, town pages, directories) already cover. Empty look."
+    },
     {
      "utc": "2026-12-20T18:16Z",
      "run": "cse_014eaiSdaiTtN4jMBj3UChRB",
@@ -71469,19 +71487,6 @@
      "beyond_cadence": false,
      "minutes": 10,
      "result": "Open-field lens, 18 Dec 2026 (cse_014eaiSdwYqpJH8zKrmB4oGK): where does the grown child who flies in for the holidays stay, and does anything there reach them? Transfer tried: venues and clinics that live on booked visits win first visits from people already in town for another reason (hotel concierge lists, visitor-bureau pages). Searched the repository first (research: hotel, airbnb, explore evanston, concierge): only F253 (hotel steps of service, a page-design idea), nothing on lodging as a route to visiting families. Read today (web search, 18 Dec 2026): - \"Evanston hotel visiting family member senior living assisted living nearby stay\": results are senior-living directories (caring.com, seniorly.com, seniorliving.org, seniors.fyi), one chain extended-stay hotel (Hyatt House Chicago/Evanston, hyatt.com and travelocity.com) and hotels.com widgets \"hotels near Evanston Hospital\". No local page that speaks to families visiting a parent. - \"Explore Evanston visitor guide resources plan your visit\": the City's visitors page (cityofevanston.org/visitors) points only to tourism, dining and events (Enjoy Evanston); the rest are travel aggregators (Expedia, Kayak, Wanderlog, Travelocity). No resource section for families or older residents. - \"Endeavor Health Evanston Hospital visitors lodging family resources\": the result list shows a northshore.org Evanston Hospital hotels-and-restaurants page (predating the Endeavor brand; fetched today: HTTP 503) naming nearby hotels, one in an ICU family assistance programme; endeavorhealth.org/patients-visitors/your-hospital-visit (fetched today) has visitor guidelines, hours, amenities and patient services (interpreters, spiritual care) and no lodging, discharge or community-resource section. - Second transfer, private-school open days (web search today: ISM, NAIS, an archdiocese planning guide, a school-marketing playbook): first visits come mostly from current families inviting friends, personal written invitations and reminders to registered families. Candidates and verdicts: 1. Visitor-bureau line (cityofevanston.org/visitors, Enjoy Evanston): DROP. Pages carry tourism only; a care resource line has no fit there, and the City's senior services are already written to (pool). 2. Extended-stay hotels near Evanston Hospital and downtown (chain properties): DROP. No published local resource list or role address; the only route is a front desk in person, which is closed (owner's standing rule on appearing in person). 3. \"Hotels near the community\" as a page of ours for visiting families: DROP. Not decision-stage; the holiday-visit and tour-in-holiday-week guides already serve that family (both live). 4. Hospital visitor pages as a route to the family of a patient facing discharge: DROP. The live Endeavor visitor page has no community-resource section to hold a line; hospital social work was already written to (stock class used up 13 Dec). 5. Private-school transfer, current families invite friends: DROP for this site. The analogue is a community's own residents' families, which is Westminster Place's marketing and outside what this guide may speak for; reminders to registered families would change the tour form's path, which waits for the owner's review at 25 genuine tour-form views. 6. Third transfer, a small local guide that became the place newcomers start (web search today; closest named case a Knoxville newsroom's \"moving here\" guide, mobile-first because its readers are new and busy): DROP as new work. Its family here is the parent moving closer to a child near Evanston, already served by the live moving-parent-to-illinois-from-another-state guide and the banked post P-CLOSER (from 20 Dec). No project, nothing built. Number it would have moved: genuine visitors tagged from lodging routes (baseline 0). Stop rule: reopen only if a local lodging or visitor page is found that lists community resources for residents' families."
-    },
-    {
-     "utc": "2026-12-18T13:16Z",
-     "run": "cse_014eaiSb2uUAQEmi1tSNjZiN",
-     "lens": "calendar",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1236"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lab look, calendar lens, own question (the first hard cold: can a parent stay home alone), 18 Dec 2026 13:01-13:17Z. Sources read today: cedaorg.net/bills (LIHEAP 2026-27 priority from 1 Oct for age 60+, call centre); dceo.illinois.gov LIHEAP pages and state-plan results; cityofevanston.org and its govdelivery bulletins, Patch, Daily Northwestern, Evanstonian (warming notices: latest Jan-Feb 2026, none for Dec 2026 yet); law.cornell.edu / ilga.gov 83 Ill. Adm. Code 280.135 (1 Dec-31 Mar); duckduckgo.com autocomplete (heating assistance for seniors; dangers of cold weather for seniors; when aging parents can't live alone); icc.illinois.gov (500) and nia.nih.gov (405) unreadable. Candidates: (1) operator post on a City warming notice: already banked as P-WINTER with a weather trigger; nothing new. (2) the winter page itself: the step that reaches families soonest; queued to the drafts routine via DEMAND.md (b54920f, task ACQ-1236). (3) a snow-help organisations channel: already in growth.json (em-1215n13, TeenLink). Verdict: no new strategy; the look moved ACQ-1236 to a DEMAND entry with accepted evidence; nothing else worth building now."
     }
    ],
    "lenses": [
@@ -71632,9 +71637,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 4,
+    "empty_streak": 5,
     "empty_minutes": 2,
-    "last_utc": "2026-12-20T18:16Z",
+    "last_utc": "2026-12-20T18:42Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -76154,5 +76159,5 @@
   },
   "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
  },
- "next_discovery": "Next due: sweep angle search-console at 19:03Z, ACQ-1005 at 20:31Z, monitor at 20:58Z; Search Console reads 23 and 30 Dec reopen GEOGRAPHY, TOWN-PAGES and the seekers lens. Waiting on Joseph: the held search PRs (#418, #432-#438), the hub ACQ-1435, the tour-form tag ACQ-1009 and the MODEL lines in the private table."
+ "next_discovery": "ACQ-1005 comes due 20:31Z and the monitor 20:58Z; operator stock for 23 Dec (short by 44) and lens partners are open for the next session with new evidence. Waiting on Joseph: held PRs #418 #432-438 #307 #444 #445 #428, ACQ-848, ACQ-1009, ACQ-1435. Note for the supervising session: the Control row carries a flag that the procedure text length (33727) differs from the verified core (28860)."
 }
