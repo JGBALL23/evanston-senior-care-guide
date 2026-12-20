@@ -38751,9 +38751,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScwb3mq5KxkHAwpujr",
-   "utc": "2026-12-20T02:41Z",
+   "utc": "2026-12-20T02:43Z",
    "since_utc": "2026-12-20T02:41Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "time_s": {
+    "planning": 101,
+    "lab: nothing found": 22
+   },
+   "mark_utc": "2026-12-20T02:43:03Z",
+   "productive_min": 0
   },
   "monitor": {
    "last_utc": "2026-12-19T20:43Z"
@@ -48638,9 +48644,9 @@
     ],
     "owner_open": 22,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-20T00:53Z",
-    "last_plan_result": "Read the decision-search map (19 Dec read, 302 local impressions) and the search queue: gaps 1,2,3,5 (memory care, AL options, nursing homes, dementia; 222 impr.) wait on owner line D / ACQ-1435; 4 and 8 are in the package (#407, #429) to measure after merge; 6 measure; 7 waits on host pages (ACQ-1…",
-    "last_plan_run": "cse_014eaiScoNvhEKbj5Guhy8E1"
+    "last_planned_utc": "2026-12-20T02:42Z",
+    "last_plan_result": "No Search Console read newer than 19 Dec 15:31Z (the routine payload repeats the 16 Dec read, period 16 Nov-13 Dec). Decision-search map top gaps 1,2,3,5 wait on owner line D / Westminster Place presentation (ACQ-1435, #418); 4 and 8 wait in the package (#407, #429); ACQ-1072 and ACQ-1399 already h…",
+    "last_plan_run": "cse_014eaiScwb3mq5KxkHAwpujr"
    },
    {
     "id": "technical",
@@ -48698,9 +48704,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-20T00:13Z",
-    "last_plan_result": "Distribution items, scouts and channel_yield re-read; FB-LINK-POSTS is exhausted-market, ACQ-848 (after-holiday slots) waits on the supervising session's PJ03 decision, ACQ-1073 waits for 27 Dec; no new evidence since the 18:13Z pass. Nothing passes the gate.",
-    "last_plan_run": "cse_014eaiSaeXaJvektAkpsCjDF"
+    "last_planned_utc": "2026-12-20T02:42Z",
+    "last_plan_result": "Evidence: outcomes 28d (facebook 34 of 112 qualified visits, ledger FB-LINK-POSTS exhausted-market, ACQ-848 waits on supervising session's PJ03 yield call), ACQ-1073 and ACQ-1402 dated. Every stock class marked used up 13-18 Dec with no new town page since. No candidate with new evidence; +0.",
+    "last_plan_run": "cse_014eaiScwb3mq5KxkHAwpujr"
    },
    {
     "id": "partnerships",
@@ -49109,6 +49115,8 @@
    }
   ],
   "log": [
+   "2026-12-20T02:42Z distribution +0: Evidence: outcomes 28d (facebook 34 of 112 qualified visits, ledger FB-LINK-POSTS exhausted-market, ACQ-848 waits on supervising session's PJ03 yield call), AC…",
+   "2026-12-20T02:42Z search +0: No Search Console read newer than 19 Dec 15:31Z (the routine payload repeats the 16 Dec read, period 16 Nov-13 Dec). Decision-search map top gaps 1,2,3,5 wait …",
    "2026-12-20T01:43Z publish +0: 20 Dec 02:00Z: guide dirs drafts (79) vs main (120): 1 drafts-only page, licensed-assisted-living-near-evanston-idph-list, already in open Publish batch #384; …",
    "2026-12-20T00:53Z search +0: Read the decision-search map (19 Dec read, 302 local impressions) and the search queue: gaps 1,2,3,5 (memory care, AL options, nursing homes, dementia; 222 imp…",
    "2026-12-20T00:49Z build +0: Affordable senior buildings page: no Search Console query for it; taken instead as experiment ACQ-1437 on the live independent-living guide. No other build can…",
@@ -49146,9 +49154,7 @@
    "2026-12-19T13:01Z distribution +0: 19 Dec 13:0xZ: outcomes 28d distribution 34 of 112 (all FB-LINK-POSTS, ledger exhausted-market); scoreboard rows to 18 Dec show 0 facebook visits since 15 Dec;…",
    "2026-12-19T02:01Z build +0: 19 Dec 02:0xZ: candidate was the ledger's open experiment FAMILIES-FAR-AWAY (one page for families deciding from another city). Dupes on main and drafts: tour-…",
    "2026-12-19T01:27Z search +0: 19 Dec 01:3xZ: same Search Console read (16 Dec, period 16 Nov-13 Dec) as the 00:54Z pass; its gaps already have PRs or tasks (PR #410, ACQ-1072, ACQ-492). No …",
-   "2026-12-19T01:27Z distribution +0: 19 Dec 01:3xZ: outcomes 28d (distribution 34 of 112 visits, all FB-LINK-POSTS, ledger exhausted-market); no new venue, reply or read since the 18 Dec 21:43Z pa…",
-   "2026-12-19T00:54Z search +0: Looked at the Search Console read in this session's payload (read 16 Dec, 16 Nov-13 Dec; same read SC3/ACQ-1258 already worked): the largest gap, does-medicare…",
-   "2026-12-18T21:43Z distribution +1: Read ledger FB-LINK-POSTS (exhausted-market; reopen when a town page gives a local landing), venues in state.json (12 Dec rule reads), ACQ-848/1073 waits. Pass…"
+   "2026-12-19T01:27Z distribution +0: 19 Dec 01:3xZ: outcomes 28d (distribution 34 of 112 visits, all FB-LINK-POSTS, ledger exhausted-market); no new venue, reply or read since the 18 Dec 21:43Z pa…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -69820,10 +69826,10 @@
      "marker": null
     },
     "channels": {
-     "last_utc": "2026-12-19T16:19Z",
-     "run": "cse_014eaiSax3Gp3Wa9aTQuo76Z",
+     "last_utc": "2026-12-20T02:43Z",
+     "run": "cse_014eaiScwb3mq5KxkHAwpujr",
      "project": null,
-     "result": "Lens channels, question 1 (a page families read that does not name the guide, and what its keeper needs). Read today: the free senior-housing advisory that asked to be listed (19 Dec). Its own Directory of Partners and Support Services and its printed Senior Resource Directory (350+ pages, 10,000 copies, distributed twice a year; next edition printing January 2027) are pages that families and discharge planners read when they choose. As its Sponsorship page reads, though, a line there comes with advertising or with network membership. That makes it spending, or a paid or reciprocal arrangemen…",
+     "result": "Lens channels, 20 Dec 2026 02:5xZ, own look by reconsidering the constraint rather than re-reading sources. Read: outcomes 28d (112 qualified visits, 6 tour-form views, 0 inquiries), the ledger (29 entries), the queue (25 tasks: 0 ready; 18 dated waiting_on_data, 3 waiting_on_owner, 2 blocked), the decision-search map of 19 Dec and the routine payload (the 16 Dec Search Console read, older than the 19 Dec read on file). Finding: the binding constraint is not a missing channel. Local choosing searches (302 impressions, 0 clicks) sit at positions 53-90; 141 of them wait on one owner decision (l…",
      "marker": null
     },
     "partners": {
@@ -69912,6 +69918,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-20T02:43Z",
+     "run": "cse_014eaiScwb3mq5KxkHAwpujr",
+     "lens": "channels",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens channels, 20 Dec 2026 02:5xZ, own look by reconsidering the constraint rather than re-reading sources. Read: outcomes 28d (112 qualified visits, 6 tour-form views, 0 inquiries), the ledger (29 entries), the queue (25 tasks: 0 ready; 18 dated waiting_on_data, 3 waiting_on_owner, 2 blocked), the decision-search map of 19 Dec and the routine payload (the 16 Dec Search Console read, older than the 19 Dec read on file). Finding: the binding constraint is not a missing channel. Local choosing searches (302 impressions, 0 clicks) sit at positions 53-90; 141 of them wait on one owner decision (line D / Westminster Place presentation, ACQ-1435, #418) and the rest on outside links or on the package merge of 20 Dec (~15:10Z: #407, #429, #430, #431). Candidate channels re-weighed against the ledger: answer engines (running, re-read 27 Dec), Patch/RoundTable (LOCAL-PRESS needs owner), Nextdoor (needs owner), podcasts (dropped with reason), libraries and hospitals (0 ACT, no lists that take outside sites). None has new evidence since the last look 2h ago, and the operator stock classes were all used up 13-18 Dec with no new town page. Nothing built: building now would be activity, not reach. Next real evidence: package merge 20 Dec, Search Console reads 23 and 30 Dec, PJ14/PJ31 reads 24 and 26 Dec."
+    },
     {
      "utc": "2026-12-20T02:13Z",
      "run": "cse_014eaiSdCaSgTsAZQVjDoCfF",
@@ -70661,19 +70679,6 @@
      "beyond_cadence": false,
      "minutes": 0,
      "result": "Lens operations, 16 Dec 2026. RECORDS READ: python3 ops/loopctl.py efficiency (15 Dec 19:28Z-16 Dec 19:28Z: 19 sessions, 6.13 h, median 13 min, 13 under 30 min, stops 15 no-worthwhile-work and 4 context-full; 86 tasks; 60 status calls, 918,169 status characters = 52% of 1,751,993 helper characters); planner/improve changes under test; controller/sessions of the last 24 h (start, end, stop, considered); ops/tools/status_digest.py; loopctl.py side_count(). JUDGED FIRST: yesterday's operations change was the status digest and its method line (15 Dec 19:45Z). Today's numbers cannot judge it: side_count() adds every status output to status_chars, also when the digest writes it to a file, so 15,302 characters a call is the helper's output, not what sessions read. KEEP the digest (this session read 1,100-character digests after one full first status); CORRECT the measure. Other changes under test are not due (package-one-cut reads 18 Dec, look-when-queue-empty 19 Dec): today's package was cut once and done, no recut refused. LARGEST WASTE OF THE DAY: unmeasured context; second, short sessions (13 of 19 under 30 minutes) are mostly night watch and empty looks the 16 Dec rests already address. BUILT: status_digest.py now runs the helper with ESCG_STATUS_TO_FILE=1 (no effect until the helper reads it); proposal ops/improve/proposals/2026-12-16-status-chars-measured-at-the-reader.md for the supervising session (counter split read/written, number: status characters read per call under 3,000 within a week, deliverables per session hour not lower; test; undo). Nothing loosened. Verdict: one measurement fix proposed, the digest kept."
-    },
-    {
-     "utc": "2026-12-16T19:33Z",
-     "run": "cse_014eaiSfFQuzFQiMASjyrWEE",
-     "lens": "search-demand",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ06"
-     ],
-     "beyond_cadence": false,
-     "minutes": 1,
-     "result": "Lens search-demand, 16 Dec 2026, on Make's Search Console read of 16 Dec (16 Nov-13 Dec: 5,405 impressions, 22 clicks, position 33.0; weekly impressions 1242, 1219, 1346, 1598). SOURCES READ TODAY: the read itself (queries and pages in the routine payload, row now on scoreboard.search_console); main's build-guides.py titles of 8 pages; results page 'memory care Evanston IL' (aplaceformom.com twice, seniorly.com, caring.com, alzheimers.net, cityofevanston.org Dementia Friendly Evanston Resources, memorycarefind.com, seniorhousingnet.com: directories that disagree on counts 8/48/86 and still list a closed community; the City's page is the one official result); results page 'bed hold policy for nursing homes Illinois' (hfs.illinois.gov provider notices, ilga.gov 89 IAC 140, illinoislegalaid.org, dph.illinois.gov). CANDIDATES WEIGHED: (1) Evanston memory care: 8 queries, 80 impressions, positions 60-90, 0 clicks, the first time they appear; PJ06 was waiting on exactly this read: MOVED (step recorded; dedicated page is the first build of 17 Dec; four new guides already opened today, #358-361, over the cap of three). (2) Medicare and assisted living/nursing home cluster (does-medicare-pay-for-senior-care 1,631 impressions, 37.9, 0 clicks): the title already names both; elements changed in PR #198 (5 Dec) and #236 pending: inside the 28-day rule, nothing to plan. (3) VA caregiver page 593 impressions, 51.0: ACQ-492 waits on the 28 Dec window. (4) Nursing-home-Medicare queries (~200 impressions): answered by the same Medicare page's title; a second page would split it: dropped. (5) Bed-hold page 27 impressions, 6.6, 0 clicks; title lacks 'bed hold' ('bed hold policy for nursing homes' 3 impressions, position 3.0): real but about one click a month and today's fix allowance is used (#350, #351, #363-367): not queued. (6) FIDE SNP 283 at 20.6 is PJ01's; preadmission and estate recovery are PJ30's; ombudsman and CMS-10106 queries are already answered by titles of live pages. Verdict: one existing project moved (PJ06); no new strategy; nothing else passes."
     }
    ],
    "lenses": [
@@ -70824,9 +70829,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 7,
+    "empty_streak": 8,
     "empty_minutes": 0,
-    "last_utc": "2026-12-20T02:13Z",
+    "last_utc": "2026-12-20T02:43Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
