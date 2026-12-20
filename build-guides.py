@@ -13391,10 +13391,9 @@ GUIDES = [
         "title": "When Refusing Help at Home Becomes Self-Neglect in Illinois",
         "h1": ("My parent needs help at home but refuses it. When does that "
                "become self-neglect in Illinois?"),
-        "desc": ("Illinois defines self-neglect in its own Adult Protective "
-                 "Services policy, and that policy also says what happens when "
-                 "an adult declines help &mdash; read off the department's own "
-                 "document, not a guess."),
+        "desc": ("Illinois defines self-neglect in its Adult Protective "
+                 "Services policy, which also says what happens when an adult "
+                 "declines help."),
         "intent": "safety / legal",
         "answer": ("<strong>Illinois does not treat a parent's refusal of help "
                    "as self-neglect on its own.</strong> The Illinois "
@@ -13447,7 +13446,7 @@ GUIDES = [
                 "point this guide could find.</p>",
             ]),
             ("Who Adult Protective Services covers, and how to reach it", [
-                "<p>The Department on Aging&rsquo;s own page on this programme "
+                "<p>The Department on Aging&rsquo;s own page on this program "
                 "states that APS &ldquo;investigates reports of abuse, "
                 "neglect, exploitation, and self-neglect of adults age 60 or "
                 "older, and adults age 18-59 with disabilities living in the "
