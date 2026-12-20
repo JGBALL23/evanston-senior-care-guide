@@ -39179,14 +39179,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeySiWd1VA6hdjC1ZT",
-   "utc": "2026-12-20T16:44Z",
+   "utc": "2026-12-20T16:46Z",
    "since_utc": "2026-12-20T16:41Z",
    "stock_ready_start": 106,
    "time_s": {
     "planning": 153,
-    "tasks": 67
+    "tasks": 67,
+    "lab: nothing found": 90
    },
-   "mark_utc": "2026-12-20T16:44:40Z",
+   "mark_utc": "2026-12-20T16:46:10Z",
    "productive_min": 1,
    "deliverables": [
     "map_item:opportunity_map items I02a, S6, D-estate-sales; scout SC5"
@@ -70591,10 +70592,10 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-19T22:13Z",
-     "run": "cse_014eaiSaVqvvNaxMTe13oqU1",
+     "last_utc": "2026-12-20T16:46Z",
+     "run": "cse_014eaiSeySiWd1VA6hdjC1ZT",
      "project": null,
-     "result": "Lens assumptions. Took the assumption behind the open RULE PROPOSAL of 19 Dec (short sessions are caused by the stock start reason), because its failure decides whether the owner's board acts on it. Would show it false: an off-schedule start whose previous close listed other eligible work than stock and plan. Looked: controller/sessions, 80 records 16-19 Dec, and the eligible computation in ops/loopctl.py. Result: false at 35 of 35 off-schedule starts (lab and backlog discovery eligible too). Decision: change: the proposal as written has no effect; recommendation on the board is no; assumptio…",
+     "result": "Lab look, lens assumptions, 20 Dec 2026 (worker cse_014eaiSeySiWd1VA6hdjC1ZT). Assumption taken: 11 with LOCAL-INTENT, \"a line on a page that ranks for local choosing searches is worth more than our own rank\" (if false, the placement work on local pages would be the wrong lever). Look made today outside the repository: web search for six Evanston choosing queries (memory care, assisted living, assisted living cost, nursing home, senior living resources, dementia care; sub-agent read, pages opened). Result: evanstonseniorcareguide.com in none of the six. Page one is directories and operators i…",
      "marker": null
     },
     "operations": {
@@ -70613,6 +70614,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-20T16:46Z",
+     "run": "cse_014eaiSeySiWd1VA6hdjC1ZT",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lab look, lens assumptions, 20 Dec 2026 (worker cse_014eaiSeySiWd1VA6hdjC1ZT). Assumption taken: 11 with LOCAL-INTENT, \"a line on a page that ranks for local choosing searches is worth more than our own rank\" (if false, the placement work on local pages would be the wrong lever). Look made today outside the repository: web search for six Evanston choosing queries (memory care, assisted living, assisted living cost, nursing home, senior living resources, dementia care; sub-agent read, pages opened). Result: evanstonseniorcareguide.com in none of the six. Page one is directories and operators in every case; \"assisted living evanston il\", \"assisted living cost evanston\" and \"nursing home evanston il\" show no non-directory page at all. The only non-directory results are three City of Evanston Senior Services pages (Dementia Friendly Evanston resources, Dementia Friendly Evanston, Senior Resources) and the Evanston Public Library housing directory (404 today). Same shape as the page-one read of 3 Dec (page-one-local-searches-2026-12-03.md), 17 days on. Decision: KEEP the assumption. The City's dementia resources page is still the one placement target that ranks for the memory-care and dementia searches; it is already written to and watched (placement_watch city-dementia-friendly, city-senior-resources; growth.json). No new target, so nothing built: an empty sprint. What would change it: a page one that shows a hospital, township or news resource page, or a placement on a City page (placement_watch). New candidate moves: none beyond what is queued."
+    },
     {
      "utc": "2026-12-20T16:11Z",
      "run": "cse_014eaiSdE2FbEqeQPVn2kYZy",
@@ -71350,19 +71363,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens retrospective, 17 Dec 2026. Sources opened this session: ops/cloud.json scoreboard 20 Nov-17 Dec and metrics.per_tag; loopctl outcomes --days 28; ops/research/attribution_read.py; ops/state.json replies_by_version, posting_cap, posts, actions; planner/projects (21 live); the Search Console read in this session's fire payload (read 16 Dec, period 16 Nov-13 Dec); the 13 and 14 Dec retrospectives; queue items ACQ-492, ACQ-620, ACQ-810. Numbers: 0 tour requests; 102 genuine visitors in 28 days (other 45, Facebook 34, search 13, referral 10); search impressions by week 1242, 1219, 1346, 1598 and clicks 2, 6, 5, 9, the only channel rising four weeks running; Facebook link posts since 10 Dec 0-1 visitor each at +48 h against about 4 in November; email pool near Evanston used up class by class (elder law added tonight, 27 classes on used_up). Shape: what stays in place and is found again (pages near page one, 2-1-1 and the representative's page, a printable) keeps sending families; one-off pushes fade. Ranking written in ops/research/retrospective-2026-12-17.md (PJ15, PJ30, PJ06, PJ23/PJ14 first; PJ21 last). Decision: parked PJ21 (21 live, the weakest above twenty); its post and page stay. No new project: the strongest candidate (titles of the two zero-click pages) is already in measurement (ACQ-492 from 28 Dec). Recommendations for the next month (not rules): slots to what stays found (PJ30, PJ14, PJ23) before new one-off classes; operator email slots shift from new first emails to follow-ups in answering threads and verify-our-line."
-    },
-    {
-     "utc": "2026-12-17T23:00Z",
-     "run": "cse_014eaiSdsmswkK8VLdPoXVmF",
-     "lens": "objectives",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1308"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lab look, lens objectives (Q1-4 local reach beyond one channel; diagnosis play (a) the next ground), 17 Dec 2026 23:0x-23:2xZ, session cse_014eaiSdsmswkK8VLdPoXVmF. Question: after Skokie, Morton Grove/Niles, Wilmette and Glenview, which ground next to Evanston has families and no neutral first-call page, and is it unwritten for the operator's stock? Sources read today: chicago.gov/city/en/depts/fss/provdrs/senior.html and .../senior/svcs/regional_senior_centers.html (by curl with a browser user agent; the web-fetch tool gets 403): Senior Services Information and Assistance 312-744-4016, Northeast (Levy) Regional Senior Center 2019 W. Lawrence 312-744-0784; cje.net/caremanagement (773.508.1000, 60+); chipublib.org/locations/121 (Rogers Park branch, no homebound service shown); lincolnwoodil.org/270/Social-Services (village social worker, Rescue Rangers); search results for 'Rogers Park senior services' and 'West Ridge senior services Chicago' (chicago.gov, home-care sellers, aplaceformom.com, juf.org, homeinstead.com: no neutral local page). Records: pool-check of 17 north-side domains, NEXT.md (Rogers Park News rota hol-rp-1223/1230), growth.json fb_group_candidates (empty). Candidates weighed: 1. Who-to-call page for Rogers Park and West Ridge (Chicago), about 130,000 people at Evanston's border, Chicago's own system (DFSS is the Area Agency on Aging): ACT, queued as ACQ-1308 behind Wilmette and Glenview (three new guides a day; 17 Dec used). 2. Stock for 22 Dec (short by 7) from north-side organisations: cje.net shipped, indoamerican.org withdrawn, 49thward held, ward50 no route, jcfs/juf/northsidecommunityresources screened no fit; the 10 'new' domains are chambers, business groups, a university and the library system without a role address or an older-adult tie on record: not padded, no batch. 3. Lincolnwood page: no senior page of its own; Niles Township services already on the Skokie page: drop. 4. Rogers Park Facebook group: already in the rota (hol-rp-1223, hol-rp-1230): nothing new. Verdict: one test moved a real step (ACQ-1308, a page for the largest unserved population next to Evanston, with a true reason for verify-our-line emails to the Chicago keepers it names once live); nothing else worth building now."
     }
    ],
    "lenses": [
@@ -71513,9 +71513,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
+    "empty_streak": 1,
     "empty_minutes": 0,
-    "last_utc": "2026-12-20T16:11Z",
+    "last_utc": "2026-12-20T16:46Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
