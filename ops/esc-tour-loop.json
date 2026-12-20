@@ -39390,10 +39390,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSavsLASkaHQjPhUFp7",
-   "utc": "2026-12-20T21:06Z",
+   "utc": "2026-12-20T21:07Z",
    "since_utc": "2026-12-20T19:41Z",
    "stock_ready_start": 106,
-   "productive_min": 0,
+   "productive_min": 1,
    "deliverables": [
     "verification:owner_decisions 2026-12-20T16:43Z",
     "data:ops/cloud.json experiments/pay-plan-live",
@@ -39406,13 +39406,10 @@
    "time_s": {
     "tasks": 3428,
     "planning": 63,
-    "monitor": 1658
+    "monitor": 1658,
+    "lab: nothing found": 48
    },
-   "mark_utc": "2026-12-20T21:06:49Z",
-   "current": {
-    "what": "plan:distribution",
-    "since_utc": "2026-12-20T19:43Z"
-   }
+   "mark_utc": "2026-12-20T21:07:37Z"
   },
   "monitor": {
    "last_utc": "2026-12-20T21:00Z"
@@ -70891,10 +70888,10 @@
      "marker": null
     },
     "experiments": {
-     "last_utc": "2026-12-20T02:13Z",
-     "run": "cse_014eaiSdCaSgTsAZQVjDoCfF",
+     "last_utc": "2026-12-20T21:07Z",
+     "run": "cse_014eaiSavsLASkaHQjPhUFp7",
      "project": null,
-     "result": "Lab look, 20 Dec 2026 02:2xZ (ESCG worker cse_014eaiSdCaSgTsAZQVjDoCfF), lens experiments (own question, taken instead of the offered channels lens, looked at 19 Dec 16:19Z with no new evidence since): has the Google-referred traffic that the 21:44Z look found moved since, and does it point anywhere new? Read today: Netlify topk (totals only, text/html, browser class) 19 Dec 06:00Z to 20 Dec 02:20Z. Google referrer 25 requests (21 at 21:44Z: +4 in 4.5 hours, the same pace); internal home-page referrals 31. Top landed URLs: home 61, va-caregiver-support-program 12, assisted-living-evanston 9, …",
+     "result": "Lens experiments, read 20 Dec 2026 ~21:1xZ. Tests whose read date has come or whose numbers moved: (1) payment tool (ACQ-1005): read today, too little data (0 genuine starts in the kept windows; host logs held only two whole-beacon sweeps); next read 3 Jan. (2) fb-lf-1215 (Lake Forest post, 20 Dec 15:37Z): 3 tagged landings in the first ~5 hours, the best first-day count of any post since 13 Dec (hol-lf-1213 had 1 genuine in total); its +48 h read with onward steps is 22 Dec 15:37Z, so no keep/change/stop yet. (3) X11 directories: in the host's last 24 hours no ls- tagged request (ls-1205a, l…",
      "marker": null
     },
     "local-seo": {
@@ -70948,6 +70945,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-20T21:07Z",
+     "run": "cse_014eaiSavsLASkaHQjPhUFp7",
+     "lens": "experiments",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens experiments, read 20 Dec 2026 ~21:1xZ. Tests whose read date has come or whose numbers moved: (1) payment tool (ACQ-1005): read today, too little data (0 genuine starts in the kept windows; host logs held only two whole-beacon sweeps); next read 3 Jan. (2) fb-lf-1215 (Lake Forest post, 20 Dec 15:37Z): 3 tagged landings in the first ~5 hours, the best first-day count of any post since 13 Dec (hol-lf-1213 had 1 genuine in total); its +48 h read with onward steps is 22 Dec 15:37Z, so no keep/change/stop yet. (3) X11 directories: in the host's last 24 hours no ls- tagged request (ls-1205a, ls-1211a/b); earlier days not kept; the owner's rescore at 30 days is 28 Dec. (4) X15 holiday follow-ups: its read is fixed at Mon 21 Dec 13:00Z, before that day's block; reading it a day early would miss weekend replies and change nothing. (5) Domain mailbox now readable (gate 2 passed today): it makes replies to the new outreach address measurable once sends move there; no test can start before the supervisor's gates 3-5. No project found: each moved number has a fixed read in the next 48 hours; building a next version before those reads would be a change without evidence."
+    },
     {
      "utc": "2026-12-20T19:15Z",
      "run": "cse_014eaiSdFKtmurPEJwu6iarw",
@@ -71678,21 +71687,6 @@
      "beyond_cadence": true,
      "minutes": 1,
      "result": "Assumptions lens, 18 Dec 2026: took assumption 7 (answering offices pass the guide on without a reason and a thing to pass on), the one that governs how every answer in the operator stock is followed up. Read today: ops/state.json actions (40 replies from a person), placement_watch.py on its 16 pages (2 placements: the State representative's page and the 2-1-1 record; 14 pages with neither name nor domain; 0 unreadable), the 49th Ward seniors page and the 48th Ward health-safety page (both 200, none of the lines offered on 8 Dec). Finding: of 3 'will share / updated / will keep' answers that can be checked, 1 placed; 4 more cannot be observed. Exact paste-ready lines were not enough (49th Ward). Both placements came from a keeper already doing the work (a maintained contacts page; a directory's record review). Verdict CHANGED; GROWTH-LOOP item 7 updated, assumption 20 added (keepers place what fits a process they already run). Candidates for a project: (a) keepers with a process under way: already PJ14, PJ16, PJ23, PJ31; (b) a placement re-ask to the two ward offices: their one follow-up was used 15 Dec, so none; (c) the Skokie library's page for older adults: answered 16-17 Dec in its thread, waits on the library. No new project; the change is in how placements are counted and which keeper is asked first. File: ops/research/assumption-answer-is-placement-2026-12-18.md"
-    },
-    {
-     "utc": "2026-12-18T15:02Z",
-     "run": "cse_014eaiSdZW3JHJA7JyCMgZd2",
-     "lens": "experiments",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ15",
-      "step:PJ12",
-      "packet:ops/proposals/holiday-followups-variant-b-2026-12-18.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 2,
-     "result": "Experiments lens, 18 Dec 2026 15:3x-16:0xZ (cse_014eaiSdZW3JHJA7JyCMgZd2). Read: ops/experiments.md (all 14 running rows and their read dates), ops/growth.json (shipped follow-ups by class and date; ready items for 18, 21, 22 Dec), ops/state.json actions (replies from a person by tag; the kind line of each follow-up), planner/projects PJ12, PJ15, PJ23; python3 ops/loopctl.py research experiments. Rows due: X01 (read 18 Dec) and X11 (weekly from 18 Dec). X11 was read today 13:17Z by PJ23's step (2-1-1 record unchanged, AgeOptions follow-up unanswered): not repeated. X02, X10, X12 read on 22-24 Dec; X03-X07, X13 later; X14 waits on posts held by ACQ-848. Candidates weighed: (1) X01 by its stop rule: 1 of 7 -> STOP, lesson written (done). (2) The holiday follow-ups, a frame no row was reading although 20 go out today and 27 are dated 21-22 Dec: 1 of 21 so far against 5 of 26 for own-service questions -> new row X15 with a pre-set Monday read and its next version built now (done). (3) Stop the holiday follow-ups now: rejected, the read is two days old, confounded by recipient type, and Monday's 16 go to public offices, the group that answers. (4) Rewrite first-contact stock for 21-22 Dec into the question frame: not needed, the stock items of 17-23 Dec already ask one question (em-1217t, a, g). Verdict: one strategy moved a real step: X01 closed on its rule; X15 registered with its variant B ready (27 closing lines) and a gate in NEXT.md, so the next 27 sends test the frame that is answered if the offer frame keeps failing."
     }
    ],
    "lenses": [
@@ -71843,9 +71837,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 6,
+    "empty_streak": 7,
     "empty_minutes": 2,
-    "last_utc": "2026-12-20T19:15Z",
+    "last_utc": "2026-12-20T21:07Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
