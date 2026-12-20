@@ -535,6 +535,24 @@
    "executor": "worker (draft review pull request, excluded from the package); the owner answers after seeing the page",
    "done_when": "draft pull request open and excluded, ops/reviews/owner note written",
    "found_utc": "2026-12-20T00:37Z"
+  },
+  {
+   "id": "ACQ-1448",
+   "task": "Fix PR #427 (claude/row-423-20261219): with it merged onto main, tools/test_who_to_call_pdf.py fails 'every number on the guide page is on the sheet' (['800-252-4343'], the IDPH complaint line the PR adds to the Evanston who-to-call page but not to the printable sheet). Add the line to the sheet source the test reads, or scope the test's exception the way #427's Skokie footnote does, rebuild, run every suite, independent reader on the changed sheet line.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "fix-pr:427",
+   "priority": 1,
+   "evidence": "Package dry run of 20 Dec 13:4xZ on a branch cut from main 544adc8: test_who_to_call_pdf.py passes after #426 and fails from the #427 merge onward; main alone passes.",
+   "expected_tour_acquisition_value": "Lets the verified IDPH complaint-line change reach families on the who-to-call pages and its printable in the next package.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "#427's branch passes tools/test_who_to_call_pdf.py and every other suite, and a reader has verified the changed sheet line.",
+   "status": "ready",
+   "found_utc": "2026-12-20T13:46Z"
   }
  ],
  "completed": [
@@ -38988,15 +39006,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2qmxS2FF3V693fL4",
-   "utc": "2026-12-20T13:38Z",
+   "utc": "2026-12-20T13:46Z",
    "since_utc": "2026-12-20T13:28Z",
    "stock_ready_start": 106,
    "time_s": {
     "planning": 152,
-    "tasks": 470
+    "tasks": 470,
+    "lab: nothing found": 493
    },
-   "mark_utc": "2026-12-20T13:38:22Z",
-   "productive_min": 4,
+   "mark_utc": "2026-12-20T13:46:35Z",
+   "productive_min": 9,
    "deliverables": [
     "verification:ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md",
     "publish_pr:PR #441"
@@ -70125,10 +70144,10 @@
      "marker": null
     },
     "markets": {
-     "last_utc": "2026-12-19T19:04Z",
-     "run": "cse_014eaiSePdF7ueLrr3eM1J2G",
+     "last_utc": "2026-12-20T13:46Z",
+     "run": "cse_014eaiSc2qmxS2FF3V693fL4",
      "project": null,
-     "result": "Lens markets (families nobody near here serves well), 19 Dec 2026, from today's evidence: the Search Console read of 19 Dec (20 Nov-17 Dec), the decision-search map built this session, ledger GEOGRAPHY and LOCAL-INTENT. Question asked: which group of families within reach has a need no local page answers and can be reached this week without the owner? (1) Families choosing in Evanston: 24 queries, 302 impressions, 0 clicks; 141 (memory care, dementia, assisted-living options) plus 48 (nursing homes) want the named options, which is owner line D (#418, #384) and the Westminster Place presentat…",
+     "result": "Lens markets, 20 Dec 2026 (cse_014eaiSc2qmxS2FF3V693fL4). This look covered the repository only, through its research index and the ledger. It looked for a group of families the guide does not serve yet. Each candidate group already has a live guide, a ledger entry or a research file: veterans (F254, F261, pj-veterans), adult children far away (FAMILIES-FAR-AWAY, running), couples with different care needs (live guide), LGBTQ parents (live guide), people who are deaf or have low vision (F438, F630, the interpreter guide), hospice (two live guides), other languages (OTHER-LANGUAGES, needs the …",
      "marker": null
     },
     "experiments": {
@@ -70189,6 +70208,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-20T13:46Z",
+     "run": "cse_014eaiSc2qmxS2FF3V693fL4",
+     "lens": "markets",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 4,
+     "quick": true,
+     "result": "Lens markets, 20 Dec 2026 (cse_014eaiSc2qmxS2FF3V693fL4). This look covered the repository only, through its research index and the ledger. It looked for a group of families the guide does not serve yet. Each candidate group already has a live guide, a ledger entry or a research file: veterans (F254, F261, pj-veterans), adult children far away (FAMILIES-FAR-AWAY, running), couples with different care needs (live guide), LGBTQ parents (live guide), people who are deaf or have low vision (F438, F630, the interpreter guide), hospice (two live guides), other languages (OTHER-LANGUAGES, needs the owner; Korean in F703), affordable housing (parked, waiting for a citable list), pets (live guide), Medicaid pending (S04). No new group with evidence turned up, so no project was started. The evidence points elsewhere: what limits growth is reach, not a missing group. Local pages sit on pages 6 to 9 of the search results, 141 of 302 local impressions wait on owner line D (decision-search map of 19 Dec), and the running experiments are read on 23 and 30 Dec. Not done: a look outside the repository at public family questions."
+    },
     {
      "utc": "2026-12-20T12:27Z",
      "run": "cse_014eaiSew7ZzrT2xtDGvSWV5",
@@ -70932,20 +70963,6 @@
      "beyond_cadence": false,
      "minutes": 0,
      "result": "Lens operations, 17 Dec 20:1xZ. Yesterday's change (helper v5.0, no clocks) judged on efficiency 24h: 27 sessions, median 6 min, 22 no-worthwhile-work; its own read is 19 Dec, kept. Costliest habit found: a READY task with a future not_before_utc counts as work now (ACQ-1303), so sessions start and find nothing workable. Fixed the instance (ACQ-1303 to waiting_on_data until 18 Dec 12:00Z) and wrote ops/improve/proposals/2026-12-17-ready-with-future-date.md for the helper fix (with the stock-shortfall evidence; no rule proposed). Built ops/tools/gsc_payload_to_md.py (carries out the 17 Dec proposal to keep Make search rows) and used it: ops/research/gsc-2026-12-16-make.md (totals 5405/22/33.0 match the helper's record)."
-    },
-    {
-     "utc": "2026-12-17T19:25Z",
-     "run": "cse_014eaiSdevy2YC743MpYgVNr",
-     "lens": "markets",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:387",
-      "task:ACQ-1303"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens markets, 17 Dec 2026 (cse_014eaiSdevy2YC743MpYgVNr). Group: Morton Grove families with an older parent (the village next to Skokie, whose families the operator's Facebook venues reach). No local page or office list on the site answered \"whom do I call first in Morton Grove\". The Village's own page lists services the site never named. SOURCES READ TODAY (outside the repository): mortongroveil.org/family-and-senior-services/ (social worker 847-663-3072, Lending Closet, Senior Resident Ride Share with its limits, snow and lawn list, AARP tax help); nilestownshipgov.com FAQs (serves \"Morton Grove (East of Harlem Ave)\"), Social Services, Legal Assistance and Food Pantry; nssc.org Caregiver Support (respite for residents of Maine and Niles Townships); ilaging.illinois.gov HelpLine, APS, Report Abuse (SLP hotline) and the ombudsman list. Candidates weighed: (1) a Morton Grove first-call page: BUILT as review PR #387 (ACQ-1144). Two independent readers reviewed it, and the corrections were applied and verified. (2) A Wilmette page, the next town: queued as ACQ-1303 for 18 Dec, because today's three new guides are used. (3) A Maine Township line for Morton Grove west of Harlem: not built, because it needs Maine Township's own site as a source, which is a new host. (4) Emails to the Morton Grove offices: not added, because the Village and the township were already written to on 19 Nov, 3 Dec and 7 Dec. Once #387 is live, a verify-our-line question about the new lines reopens the frame that gets answers. How it is read: genuine visitors to /guides/morton-grove-who-to-call/ and onward steps, 28 days after it is live; then the keepers' answers to a verify question about their line. Verdict: one page built, one next page queued."
     }
    ],
    "lenses": [
@@ -71096,9 +71113,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 12,
-    "empty_minutes": 3,
-    "last_utc": "2026-12-20T12:27Z",
+    "empty_streak": 13,
+    "empty_minutes": 7,
+    "last_utc": "2026-12-20T13:46Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
