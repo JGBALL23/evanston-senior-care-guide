@@ -407,29 +407,6 @@
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
   },
   {
-   "id": "ACQ-1257",
-   "task": "DEMAND topic (DEMAND.md entry on drafts, when ## Open has room): 'A free senior placement advisor offered to help us find assisted living near Evanston: who pays them, what do they do, how is that different from a paid geriatric care manager, and what should we ask before relying on one?' Record the question, the evidence and the source constraints: Illinois rules on referral agencies must be checked at an official source before any claim (P.A. 104-0666 concerns home services referral agencies; check whether anything applies to housing placement), no firm is named, no community is ranked or recommended; the disclosure rule applies because the guide itself leads to tour requests.",
-   "workstream": "demand",
-   "lane": "demand",
-   "source": "plan",
-   "key": "demand:free-placement-advisor-vs-care-manager",
-   "evidence": "17 Dec 2026: web search for 'senior care consultant Evanston' returns placement-advisor and care-manager pages (a franchise home-care page for Evanston read 17 Dec 2026: 'Our senior housing advisory services are FREE to our clients and you are under no obligation to select our recommendation'); Google autocomplete read 17 Dec 2026 for 'are senior placement services': 'what is senior placement services', 'placement agencies for seniors near me', 'is senior care services a scam'. No live slug or DEMAND.md topic covers placement advisors or care managers (checked 17 Dec against sitemap.xml on main and DEMAND.md on drafts). Prior: F632 (4 Dec) studied advisors' pages for our own tour path, not a family-facing answer.",
-   "expected_tour_acquisition_value": "Families who meet a free advisor are days from choosing; an honest page on how advisors are paid keeps them on the guide's own path (licensed list, quote checklist, tour checklist); feeds Q1-2 decision-stage questions",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "One DEMAND.md entry on drafts under the build annex rules with the question, evidence with dates, sources to read and the Illinois-rule check named; or a recorded verdict why not.",
-   "score": 9.0,
-   "status": "waiting_on_data",
-   "priority": 2,
-   "found_utc": "2026-12-17T00:57Z",
-   "not_before_utc": "2026-12-20T13:30Z",
-   "note": "17 Dec 2026: topic qualifies, but DEMAND.md ## Open already lists three topics (read on drafts 17 Dec), so no entry is written now; reopens after the daily drafts routine of 18 Dec may have moved one to Done.",
-   "note_1218": "18 Dec 13:17Z: Open is full again (3 of 3) after ACQ-1236's winter topic (b54920f). Recheck after the 19 Dec 12:00Z drafts routine run, outside 10:45-13:15Z.",
-   "note_1219": "19 Dec 13:0xZ: drafts b54920f, DEMAND.md ## Open still lists three topics (refuses-help 17 Dec, lease 18 Dec, winter 18 Dec); the 19 Dec 12:00Z drafts routine had not committed yet. No room: no entry written. Recheck after the 20 Dec routine run, outside 10:45-13:15Z."
-  },
-  {
    "id": "ACQ-1390",
    "task": "Make two pull requests that each add a guide or a source mergeable one after the other without a second cut by hand. Today each such pull request edits the same lines by hand: the sentence on the sourcing page that names the publishers; lists of related guides and srcs(...) lists on shared pages; pinned lists of slugs and counts in check-guides.js. Find every such place (the pull requests #394 to #423 show them) and choose per place, with the reason: (a) the build or the test derives it from each guide's or source's own entry (a field or flag on that entry), or (b) it stays by hand. No sentence, figure, title or source of any page changes. No check is weakened: where a pinned list is a guard, the guard stays (for example the entry carries the flag and the test compares page and flag); every changed test is named under Tests changed. If the better answer is a change of procedure rather than of the build (for example the day's list-touching pull requests built in a row on one branch, as the publish batch already does), write that as a proposal for the supervising session in ops/improve/proposals/ instead. ORDER: finding the places can start at once; the pull request itself is cut from main only after the package that carries the re-cut row of 19 Dec has merged, or it collides with that row.",
    "workstream": "technical",
@@ -37845,6 +37822,36 @@
    },
    "done_utc": "2026-12-20T13:20Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1257",
+   "task": "DEMAND topic (DEMAND.md entry on drafts, when ## Open has room): 'A free senior placement advisor offered to help us find assisted living near Evanston: who pays them, what do they do, how is that different from a paid geriatric care manager, and what should we ask before relying on one?' Record the question, the evidence and the source constraints: Illinois rules on referral agencies must be checked at an official source before any claim (P.A. 104-0666 concerns home services referral agencies; check whether anything applies to housing placement), no firm is named, no community is ranked or recommended; the disclosure rule applies because the guide itself leads to tour requests.",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:free-placement-advisor-vs-care-manager",
+   "evidence": "17 Dec 2026: web search for 'senior care consultant Evanston' returns placement-advisor and care-manager pages (a franchise home-care page for Evanston read 17 Dec 2026: 'Our senior housing advisory services are FREE to our clients and you are under no obligation to select our recommendation'); Google autocomplete read 17 Dec 2026 for 'are senior placement services': 'what is senior placement services', 'placement agencies for seniors near me', 'is senior care services a scam'. No live slug or DEMAND.md topic covers placement advisors or care managers (checked 17 Dec against sitemap.xml on main and DEMAND.md on drafts). Prior: F632 (4 Dec) studied advisors' pages for our own tour path, not a family-facing answer.",
+   "expected_tour_acquisition_value": "Families who meet a free advisor are days from choosing; an honest page on how advisors are paid keeps them on the guide's own path (licensed list, quote checklist, tour checklist); feeds Q1-2 decision-stage questions",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "One DEMAND.md entry on drafts under the build annex rules with the question, evidence with dates, sources to read and the Illinois-rule check named; or a recorded verdict why not.",
+   "score": 9.0,
+   "status": "dropped",
+   "priority": 2,
+   "found_utc": "2026-12-17T00:57Z",
+   "not_before_utc": "2026-12-20T13:30Z",
+   "note": "17 Dec 2026: topic qualifies, but DEMAND.md ## Open already lists three topics (read on drafts 17 Dec), so no entry is written now; reopens after the daily drafts routine of 18 Dec may have moved one to Done.",
+   "note_1218": "18 Dec 13:17Z: Open is full again (3 of 3) after ACQ-1236's winter topic (b54920f). Recheck after the 19 Dec 12:00Z drafts routine run, outside 10:45-13:15Z.",
+   "note_1219": "19 Dec 13:0xZ: drafts b54920f, DEMAND.md ## Open still lists three topics (refuses-help 17 Dec, lease 18 Dec, winter 18 Dec); the 19 Dec 12:00Z drafts routine had not committed yet. No room: no entry written. Recheck after the 20 Dec routine run, outside 10:45-13:15Z.",
+   "result": "Verdict: drop as already covered. The topic (who pays a free senior placement advisor, how that differs from a geriatric care manager, what to ask) was built on 19 Dec as review PR #429, 'New guide: a free senior living adviser, who pays them (Illinois)' (ledger WHO-HELPS-CHOOSE, waiting on the package merge). A DEMAND.md entry now would be a near-duplicate of an existing page, which ANNEX build forbids.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR #429"
+   },
+   "done_utc": "2026-12-20T13:27Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -37855,7 +37862,7 @@
   "picked": "ACQ-1439 ready (added)",
   "why": "Worked: night monitor (site ok, 0 tour requests, 0 new replies; #384 dirty again -> ACQ-1439 queued); stopped: no-worthwhile-work; resume: 12:00Z window opens"
  },
- "last_verified_action": "ACQ-1445 done 2026-12-20T13:20Z: Independent reader checked drafts 0f1e780: the referral sentence and the case-plan sentence are now limited to their source headings (items 1b, 1c and 2b for p…",
+ "last_verified_action": "ACQ-1257 dropped 2026-12-20T13:27Z: Verdict: drop as already covered. The topic (who pays a free senior placement advisor, how that differs from a geriatric care manager, what to ask) was built o…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38721,7 +38728,7 @@
    "gate": "A candidate becomes a map item only if all five hold. 1 New: it is not on the map and is not a variation of a dropped class (the same audience by the same route). 2 Observed: a source URL or a row in the site's own data shows it exists; no source, no candidate; never add something because it sounds plausible. 3 A path to families: it names how Evanston or North Shore families at or near a senior-living decision would come to see the guide. 4 Legitimate and free: inside the platform's or organization's own rules, disclosed, $0, no unsolicited private messages, nothing in bulk. 5 A first step exists: for the loop (research and preparation), for the designated operator (inside its existing authority) or for Joseph (an owner item with the minutes it takes). A run that finds nothing passes nothing: record the run and its next due date and stop; that record is its result.",
    "cadence": "Effort follows yield. When a scout run adds or reopens at least one item, halve that scout's interval_days, not below 3. After two runs in a row that add and reopen nothing, double it, not above 60. Set next_due_utc to the run time plus interval_days.",
    "search_presence": {
-    "as_of_utc": "2026-12-17T13:30Z",
+    "as_of_utc": "2026-12-20T13:3xZ",
     "queries_checked": 20,
     "guide_appears_for": 0,
     "index": "research web-search index (not Google); Google data comes from Search Console (S2)",
@@ -38825,6 +38832,21 @@
       "licensed assisted living evanston": "same page, live",
       "fast appeal help illinois": "guides/medicare-fast-appeal-hospital-rehab-discharge (position 5.9 in Search Console; PR #382 adds Chicago SHIP help)"
      }
+    },
+    "web_2026_12_20": {
+     "source": "research web-search index, read 20 Dec 2026 (not Google)",
+     "checked": [
+      "respite care for elderly parent Evanston IL",
+      "memory care evanston il",
+      "Northbrook IL senior services who to call aging parent"
+     ],
+     "guide_appears_for": 0,
+     "owners": "directories (A Place for Mom, Seniorly, Caring, seniorhousingnet), home-care franchises (Visiting Angels Northbrook, Home Instead, Senior Helpers, Homewatch), epl.org community directory, City of Evanston Dementia Friendly Evanston Resources page",
+     "fitting_pages": {
+      "respite care evanston": "guides/evanston-respite-care (live; not on page one)",
+      "memory care evanston il": "line D #433 (held for the owner)",
+      "northbrook who to call": "PR #440 (built and verified 20 Dec; no public office ranks for this search)"
+     }
     }
    },
    "log": [
@@ -38915,10 +38937,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSew7ZzrT2xtDGvSWV5",
-   "utc": "2026-12-20T13:20Z",
+   "utc": "2026-12-20T13:27Z",
    "since_utc": "2026-12-20T12:11Z",
    "stock_ready_start": 106,
-   "productive_min": 17,
+   "productive_min": 20,
    "deliverables": [
     "pr:#384 @ 7adfc17",
     "guide:PR #440 @ ac79da7b",
@@ -38927,14 +38949,15 @@
     "review_packet:ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md",
     "correction:drafts 218bcfd",
     "verification:ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md (Reopened)",
-    "verification:ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md; drafts 0f1e780"
+    "verification:ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md; drafts 0f1e780",
+    "verdict:PR #429"
    ],
    "time_s": {
-    "tasks": 3997,
-    "planning": 111,
+    "tasks": 4003,
+    "planning": 533,
     "lab: nothing found": 70
    },
-   "mark_utc": "2026-12-20T13:20:38Z"
+   "mark_utc": "2026-12-20T13:27:46Z"
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
@@ -49467,9 +49490,9 @@
     "evidence": "Live web search results for each tracked search, recorded with the date.",
     "output": "Updated search_presence; for a search where a fitting page exists but does not appear, one concrete on-page or internal-link task; for a search with no fitting page, a demand topic.",
     "why": "Search is how families at the decision stage find local help.",
-    "last_checked_utc": "2026-12-17T13:26Z",
-    "next_check_utc": "2026-12-20T13:26Z",
-    "last_result": "17 Dec, sub-agent with the research web-search index (not Google), 4 searches: memory care evanston il, dementia care evanston il, licensed assisted living evanston illinois, medicare fast appeal discharge help illinois. Guide in the top 8 for none. Directories own the Evanston searches; the City's…",
+    "last_checked_utc": "2026-12-20T13:27Z",
+    "next_check_utc": "2026-12-23T13:27Z",
+    "last_result": "20 Dec 13:3xZ, research web-search index, 3 searches: respite care for elderly parent Evanston, memory care evanston il, Northbrook senior services who to call. The guide is on page one for none. Directories, franchises, the EPL directory and the City's dementia-friendly page own them. Fitting page…",
     "last_added": 0
    },
    {
@@ -49565,6 +49588,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-20T13:27Z search-presence +0: 20 Dec 13:3xZ, research web-search index, 3 searches: respite care for elderly parent Evanston, memory care evanston il, Northbrook senior services who to call…",
    "2026-12-20T12:26Z operator-next +0: 20 Dec 12:4xZ: re-read state.json and growth.json changes since the 19 Dec 13:4xZ pass. Only commit fba1a33 (supervisor daily check, 09:57Z) touched them: log …",
    "2026-12-20T02:13Z asset-gaps +0: 20 Dec 02:3xZ: no Search Console read newer than the 19 Dec Chrome read (already swept 14:33Z and by the 00:49Z build plan). New tonight: Netlify totals 19 Dec…",
    "2026-12-20T00:47Z publish-ready +0: The only qualifying drafts page (licensed-assisted-living-near-evanston-idph-list) is already in open publish batch #384, held for the owner (line D). No other…",
@@ -49623,8 +49647,7 @@
    "2026-12-16T02:27Z publish-ready +0: 16 Dec: no page on drafts is missing from main (78 drafts slugs all on main; younger-onset published via #340). Nothing qualifies for a publish batch.",
    "2026-12-16T02:27Z draft-review +0: 16 Dec: drafts build-guides.py lists 78 slugs, main 107; every drafts slug is on main (younger-onset-dementia-care-illinois now on main). No draft without a pa…",
    "2026-12-15T23:49Z channel-yield +0: Read 15 Dec (23:5xZ): cloud.json scoreboard.daily 8-15 Dec and metrics.per_tag; ops/research/attribution_read.py; state.json posting_cap and posts; growth.json…",
-   "2026-12-15T21:28Z operator-next +0: 15 Dec 21:5xZ: the Tue 15 block shipped (state.json: post fb-wnk-1213, 34 emails, stopped at the second bounce). NEXT.md section 2 now holds one ordered WED 16…",
-   "2026-12-15T15:48Z operator-next +0: 15 Dec 15:50Z: NEXT.md section 2 already holds the ordered TUE 15 DEC list of 50 (written 14 Dec ~20:00Z) and the WED 16 DEC follow-ups em-1216z01-z06 at the t…"
+   "2026-12-15T21:28Z operator-next +0: 15 Dec 21:5xZ: the Tue 15 block shipped (state.json: post fb-wnk-1213, 34 emails, stopped at the second bounce). NEXT.md section 2 now holds one ordered WED 16…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
