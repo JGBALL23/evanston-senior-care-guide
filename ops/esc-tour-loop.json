@@ -38988,14 +38988,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2qmxS2FF3V693fL4",
-   "utc": "2026-12-20T13:37Z",
+   "utc": "2026-12-20T13:38Z",
    "since_utc": "2026-12-20T13:28Z",
    "stock_ready_start": 106,
    "time_s": {
-    "planning": 123,
+    "planning": 152,
     "tasks": 470
    },
-   "mark_utc": "2026-12-20T13:37:53Z",
+   "mark_utc": "2026-12-20T13:38:22Z",
    "productive_min": 4,
    "deliverables": [
     "verification:ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md",
@@ -49591,9 +49591,9 @@
     "evidence": "A crawl of the live sitemap; check-guides.js, test.js and the checklist PDF test on a clone of main.",
     "output": "A review PR for a real defect on a page visitors reach, or a clean verdict.",
     "why": "Broken pages lose visitors and rankings.",
-    "last_checked_utc": "2026-12-17T12:42Z",
-    "next_check_utc": "2026-12-20T12:42Z",
-    "last_result": "Clean, 17 Dec 2026: live sitemap 115 URLs, all HTTP 200 with a phone agent, identical to main 4643afd's sitemap.xml; styles/app/nav/assessment JS, /?tour=form, tour checklist PDF, who-to-call PDF and January .ics 200. Suites on branches cut from main 4643afd today: test.js 837/837, check-guides 897…",
+    "last_checked_utc": "2026-12-20T13:38Z",
+    "next_check_utc": "2026-12-23T13:38Z",
+    "last_result": "Clean, 20 Dec 13:4xZ: live sitemap 124 URLs all HTTP 200 with a phone agent, the same as main 544adc8's sitemap.xml (only the new #441 page, not yet merged, is missing); styles/app/nav/assessment JS, /?tour=form and all 8 /downloads PDFs return 200. Suites on a branch cut from main 544adc8 today (f…",
     "last_added": 0
    },
    {
@@ -49644,6 +49644,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-20T13:38Z site-health +0: Clean, 20 Dec 13:4xZ: live sitemap 124 URLs all HTTP 200 with a phone agent, the same as main 544adc8's sitemap.xml (only the new #441 page, not yet merged, is…",
    "2026-12-20T13:30Z publish-ready +1: parent-refuses-help-at-home-self-neglect-illinois qualifies (publish-ready after corrections, Corrections verified 20 Dec) and is in no open PR; licensed-assis…",
    "2026-12-20T13:30Z draft-review +0: drafts 0f1e780 vs main: two guide pages not on main; licensed-assisted-living-near-evanston-idph-list (packet, corrections verified, in #384) and parent-refuse…",
    "2026-12-20T13:27Z search-presence +0: 20 Dec 13:3xZ, research web-search index, 3 searches: respite care for elderly parent Evanston, memory care evanston il, Northbrook senior services who to call…",
@@ -49702,8 +49703,7 @@
    "2026-12-16T14:00Z draft-review +0: 16 Dec 14:05Z: compared slugs in drafts' build-guides.py (head 9cf784f) with main's: no guide is on drafts and not on main (the worker builds new guides as rev…",
    "2026-12-16T03:22Z asset-gaps +0: 16 Dec 03:2xZ: no evidence newer than the 15 Dec passes: drafts unchanged since 15:50Z, Search Console still the 9 Dec read, open build PRs (#335, #339, #342, …",
    "2026-12-16T03:16Z live-accuracy +1: 16 Dec 03:1xZ: main moved to 270e32a after the 15 Dec check, so quotecheck --all re-run: 1 new NOT FOUND, illinois-pace-program (Habitat Health locations page …",
-   "2026-12-16T02:27Z publish-ready +0: 16 Dec: no page on drafts is missing from main (78 drafts slugs all on main; younger-onset published via #340). Nothing qualifies for a publish batch.",
-   "2026-12-16T02:27Z draft-review +0: 16 Dec: drafts build-guides.py lists 78 slugs, main 107; every drafts slug is on main (younger-onset-dementia-care-illinois now on main). No draft without a pa…"
+   "2026-12-16T02:27Z publish-ready +0: 16 Dec: no page on drafts is missing from main (78 drafts slugs all on main; younger-onset published via #340). Nothing qualifies for a publish batch."
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
