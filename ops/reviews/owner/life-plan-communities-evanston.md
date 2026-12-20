@@ -22,3 +22,5 @@ No prices for anyone. IDPH's permit-holder list (last updated 2021) includes all
 - yes without the refund-terms field
 - yes after you ask IDPH's Life Care Program which of the three hold permits
 - no
+
+- 20 Dec 2026, 16:02Z (supervising session, day block of 20 Dec, second part): #438's nine quotations and two quoted terms were found on the community pages it names; the State's permit list holds all three communities (it spells the third 'Westmininster Place', at 3200 Grant Street). One remark: 'last updated in 2021' is the list file's own date (created February 2019, changed October 2021); the newest permit on it is dated 2018.

@@ -26,3 +26,5 @@ None is a Special Focus Facility or candidate. Ownership type is printed as CMS 
 - yes without the ratings (name, address, beds, ownership, last inspection, special focus and abuse icon only)
 - yes without the abuse-icon field
 - no
+
+- 20 Dec 2026, 15:59Z (supervising session, day block of 20 Dec, second part): every field #434 prints for the eight nursing homes read against CMS's own Provider Information data service (address, certification, certified beds, ownership type, the overall rating and its three parts, the last standard health inspection, special focus status and the abuse icon; processing date 1 Nov 2026): all match, and the service returns these eight records and no other for an Evanston, Illinois address.

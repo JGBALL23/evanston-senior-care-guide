@@ -19,3 +19,5 @@ State record (IDPH, 19 Dec 2026): Active; licensee Evanston Opco 1 LLC; license 
 - no
 
 - 20 Dec 2026, between 15:38Z and 15:50Z (supervising session, in the owner's browser): the record's fields, the license dates (1 November 2026 to 28 February 2027, Probationary), the second record's status ('Inactive - CHOW') and the annual surveys of 4 February 2026, 2 April 2025 and 2 May 2024 read against IDPH's Facility Lookup: all match. Two items not read by me yet: the earlier record's licensee name and the survey of 20 April 2023.
+
+- 20 Dec 2026, between 15:53Z and 15:56Z (supervising session, day block of 20 Dec, second part, in the owner's browser): the two items left open above are read. The earlier record's licensee is Trulee Evanston (its license row still reads Active, 25 February 2026 to 24 February 2027, under the facility status 'Inactive - CHOW'); both records list 18 surveys with the same four annual licensure surveys, the oldest on 20 April 2023. Every statement of #436 about the State's record matches.

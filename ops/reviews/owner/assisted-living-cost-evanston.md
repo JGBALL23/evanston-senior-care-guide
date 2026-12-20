@@ -21,3 +21,5 @@ For Joseph. One screen. Pull request: #437 (draft, excluded from every package u
 - yes, and show Westminster Place's published independent-living entrance fee like the others
 - yes without the independent-living entrance fees (assisted living and memory care only)
 - no
+
+- 20 Dec 2026, 16:01Z (supervising session, day block of 20 Dec, second part): #437's seven quotations and two quoted terms were found on the community pages it names; its ten dollar figures are on those pages, and the pages print no other dollar figure (The Mather $734,900; Trulee $7,275, $9,025, $7,575, $9,475, $11,325, $11,750, $1,850 and $2,000; Three Crowns Park none). No Westminster Place price is printed.
