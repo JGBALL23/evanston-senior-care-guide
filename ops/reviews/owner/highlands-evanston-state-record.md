@@ -19,3 +19,5 @@ State record (IDPH, 19 Dec 2026): Active; licensee Presbyterian Homes; license A
 - no (the pattern without your employer: publish only #436 or neither)
 
 - 20 Dec 2026 (supervising session, daily check): a fact for the memory-care sentence. Westminster Place's own page (presbyterianliving.org/our-locations/westminster-place/, read 20 Dec 2026) places memory care in "our specialized Foster Pavilion in the McGaw Care Center community". One more choice for you: yes, with that sentence and its source in place of 'ask which license covers it'. Nothing in the draft is changed until you say so.
+
+- 20 Dec 2026, 15:55Z (supervising session, in the owner's browser): every field of the record on this page read against IDPH's Facility Lookup, and both annual survey dates (5 June 2025, 12 July 2023): all match.
