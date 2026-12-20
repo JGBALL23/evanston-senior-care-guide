@@ -535,6 +535,25 @@
    "executor": "worker (draft review pull request, excluded from the package); the owner answers after seeing the page",
    "done_when": "draft pull request open and excluded, ops/reviews/owner note written",
    "found_utc": "2026-12-20T00:37Z"
+  },
+  {
+   "id": "ACQ-1446",
+   "task": "Publish package: port parent-refuses-help-at-home-self-neglect-illinois from drafts 0f1e780 to a review pull request against main (branch claude/publish-batch-20261220-1), one commit for the page, following main's 'Publish guide' pattern; run main's suites.",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish-batch:20261220-1",
+   "evidence": "ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md: verdict publish-ready after corrections; 'Corrections verified: 2026-12-20'; page absent from main (find of _dist/guides on main 20 Dec) and from every open pull request (open PR list read 20 Dec).",
+   "expected_tour_acquisition_value": "A verified guide for families whose parent refuses help at home becomes publishable in the daily package; a family in that situation is near a care decision and reaches the tour path from the guide.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Review PR open against main with the page ported word for word from drafts, main's test.js and check-guides.js pass, PR number appended to planner/lanes[id=publish]/open_prs.",
+   "score": 6.0,
+   "status": "ready",
+   "found_utc": "2026-12-20T13:30Z"
   }
  ],
  "completed": [
@@ -38937,7 +38956,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2qmxS2FF3V693fL4",
-   "utc": "2026-12-20T13:29Z",
+   "utc": "2026-12-20T13:30Z",
    "since_utc": "2026-12-20T13:28Z",
    "stock_ready_start": 106,
    "current": {
@@ -38945,9 +38964,9 @@
     "since_utc": "2026-12-20T13:29Z"
    },
    "time_s": {
-    "planning": 95
+    "planning": 123
    },
-   "mark_utc": "2026-12-20T13:29:35Z"
+   "mark_utc": "2026-12-20T13:30:03Z"
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
@@ -49400,10 +49419,10 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-20T00:47Z",
-    "next_check_utc": "2026-12-20T12:47Z",
-    "last_result": "The only qualifying drafts page (licensed-assisted-living-near-evanston-idph-list) is already in open publish batch #384, held for the owner (line D). No other page qualifies.",
-    "last_added": 0
+    "last_checked_utc": "2026-12-20T13:30Z",
+    "next_check_utc": "2026-12-21T01:30Z",
+    "last_result": "parent-refuses-help-at-home-self-neglect-illinois qualifies (publish-ready after corrections, Corrections verified 20 Dec) and is in no open PR; licensed-assisted-living-near-evanston-idph-list stays in #384 held for line D. One publish-batch task added.",
+    "last_added": 1
    },
    {
     "id": "draft-review",
@@ -49415,9 +49434,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-20T00:47Z",
-    "next_check_utc": "2026-12-20T12:47Z",
-    "last_result": "drafts vs main slugs: one page not on main (licensed-assisted-living-near-evanston-idph-list); it has a packet with corrections verified. Nothing to review.",
+    "last_checked_utc": "2026-12-20T13:30Z",
+    "next_check_utc": "2026-12-21T01:30Z",
+    "last_result": "drafts 0f1e780 vs main: two guide pages not on main; licensed-assisted-living-near-evanston-idph-list (packet, corrections verified, in #384) and parent-refuses-help-at-home-self-neglect-illinois (packet of 20 Dec, corrections verified by ACQ-1444/1445). Nothing without a packet.",
     "last_added": 0
    },
    {
@@ -49589,6 +49608,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-20T13:30Z publish-ready +1: parent-refuses-help-at-home-self-neglect-illinois qualifies (publish-ready after corrections, Corrections verified 20 Dec) and is in no open PR; licensed-assis…",
+   "2026-12-20T13:30Z draft-review +0: drafts 0f1e780 vs main: two guide pages not on main; licensed-assisted-living-near-evanston-idph-list (packet, corrections verified, in #384) and parent-refuse…",
    "2026-12-20T13:27Z search-presence +0: 20 Dec 13:3xZ, research web-search index, 3 searches: respite care for elderly parent Evanston, memory care evanston il, Northbrook senior services who to call…",
    "2026-12-20T12:26Z operator-next +0: 20 Dec 12:4xZ: re-read state.json and growth.json changes since the 19 Dec 13:4xZ pass. Only commit fba1a33 (supervisor daily check, 09:57Z) touched them: log …",
    "2026-12-20T02:13Z asset-gaps +0: 20 Dec 02:3xZ: no Search Console read newer than the 19 Dec Chrome read (already swept 14:33Z and by the 00:49Z build plan). New tonight: Netlify totals 19 Dec…",
@@ -49646,9 +49667,7 @@
    "2026-12-16T03:22Z asset-gaps +0: 16 Dec 03:2xZ: no evidence newer than the 15 Dec passes: drafts unchanged since 15:50Z, Search Console still the 9 Dec read, open build PRs (#335, #339, #342, …",
    "2026-12-16T03:16Z live-accuracy +1: 16 Dec 03:1xZ: main moved to 270e32a after the 15 Dec check, so quotecheck --all re-run: 1 new NOT FOUND, illinois-pace-program (Habitat Health locations page …",
    "2026-12-16T02:27Z publish-ready +0: 16 Dec: no page on drafts is missing from main (78 drafts slugs all on main; younger-onset published via #340). Nothing qualifies for a publish batch.",
-   "2026-12-16T02:27Z draft-review +0: 16 Dec: drafts build-guides.py lists 78 slugs, main 107; every drafts slug is on main (younger-onset-dementia-care-illinois now on main). No draft without a pa…",
-   "2026-12-15T23:49Z channel-yield +0: Read 15 Dec (23:5xZ): cloud.json scoreboard.daily 8-15 Dec and metrics.per_tag; ops/research/attribution_read.py; state.json posting_cap and posts; growth.json…",
-   "2026-12-15T21:28Z operator-next +0: 15 Dec 21:5xZ: the Tue 15 block shipped (state.json: post fb-wnk-1213, 34 emails, stopped at the second bounce). NEXT.md section 2 now holds one ordered WED 16…"
+   "2026-12-16T02:27Z draft-review +0: 16 Dec: drafts build-guides.py lists 78 slugs, main 107; every drafts slug is on main (younger-onset-dementia-care-illinois now on main). No draft without a pa…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
