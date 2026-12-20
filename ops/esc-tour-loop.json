@@ -593,25 +593,6 @@
    "not_before_utc": "2026-12-21T15:40Z",
    "waiting_for": "Package PR #442 to merge (open, unmerged at 14:27Z; the package record says #429 and #440 are cut again on main after this merge, since both conflict with it in check-guides.js and _dist/sourcing). Cut both IN A ROW on main once #442 is in main.",
    "note_recheck": "20 Dec 15:3xZ (cse_014eaiScz7qpJquHY251HH57): recheck: package PR #442 still open and unmerged (also #430, #431), so the condition is not met; postponed 24 h (1st postponement)."
-  },
-  {
-   "id": "ACQ-1455",
-   "task": "PUBLIC CONTACT ADDRESS hello@evanstonseniorcareguide.com (owner, 20 Dec 2026 16:43Z: \"Use hello@evanstonseniorcareguide.com as the public contact address once alias delivery is verified.\"). BUILD NOW as a DRAFT pull request against main titled 'OWNER-APPROVED, HELD: public contact hello@evanstonseniorcareguide.com'; add its number to controller/package/excluded the moment it is open (python3 ops/loopctl.py append controller/package/excluded N). The change, and nothing else: build-guides.py, the footer line 'Questions or a correction? Write to ...' (its mailto and its text, line 27516 on main d8b03b6) and the sourcing page's 'To report an error, write to ...' (line 29952); check-guides.js line 2389, the expectation for that sourcing line; staged/privacy.html, the removal address in 'Asking to be removed' (line 377) and the note at the top (line 29); LAUNCH-CHECKLIST.md line 65: hello@ is the address that must stay monitored for the 30-day promise, and the Gmail account's older address still receives the tour notifications. Rebuild _dist (131 pages carry the footer today, plus /sourcing/ and privacy.html), run every suite; all pass. One-screen note in ops/reviews/owner/public-contact-hello.md. Do not touch netlify/functions/plan-visit.mjs or any tour-notification setting, and do not write the domain OUTREACH address anywhere in the repository. The pull request leaves controller/package/excluded only when the supervising session records both gates of owner_decisions 2026-12-20T16:43Z (alias delivery verified; the worker and the operator can read both mailboxes).",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "ownerreview:public-contact-address",
-   "priority": 3,
-   "status": "ready",
-   "waiting_for": "",
-   "evidence": "owner_decisions 2026-12-20T15:53Z and 2026-12-20T16:43Z; ops/operator/sender-transition.md; main d8b03b6: build-guides.py 27516 and 29952, check-guides.js 2389, staged/privacy.html 29 and 377 (test.js 922 and 1365 only require that a deletion address exists in the removal section), LAUNCH-CHECKLIST.md 65",
-   "expected_tour_acquisition_value": "small and indirect: a contact on the guide's own domain reads as an established publication to a family or a partner checking who is behind a page",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (one draft pull request, excluded until both gates are recorded; the supervising session merges it in a package after that)",
-   "done_when": "draft pull request open with every suite passing, its number in controller/package/excluded, the owner note written",
-   "found_utc": "2026-12-20T16:26Z"
   }
  ],
  "completed": [
@@ -38093,6 +38074,32 @@
    },
    "done_utc": "2026-12-20T16:44Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1455",
+   "task": "PUBLIC CONTACT ADDRESS hello@evanstonseniorcareguide.com (owner, 20 Dec 2026 16:43Z: \"Use hello@evanstonseniorcareguide.com as the public contact address once alias delivery is verified.\"). BUILD NOW as a DRAFT pull request against main titled 'OWNER-APPROVED, HELD: public contact hello@evanstonseniorcareguide.com'; add its number to controller/package/excluded the moment it is open (python3 ops/loopctl.py append controller/package/excluded N). The change, and nothing else: build-guides.py, the footer line 'Questions or a correction? Write to ...' (its mailto and its text, line 27516 on main d8b03b6) and the sourcing page's 'To report an error, write to ...' (line 29952); check-guides.js line 2389, the expectation for that sourcing line; staged/privacy.html, the removal address in 'Asking to be removed' (line 377) and the note at the top (line 29); LAUNCH-CHECKLIST.md line 65: hello@ is the address that must stay monitored for the 30-day promise, and the Gmail account's older address still receives the tour notifications. Rebuild _dist (131 pages carry the footer today, plus /sourcing/ and privacy.html), run every suite; all pass. One-screen note in ops/reviews/owner/public-contact-hello.md. Do not touch netlify/functions/plan-visit.mjs or any tour-notification setting, and do not write the domain OUTREACH address anywhere in the repository. The pull request leaves controller/package/excluded only when the supervising session records both gates of owner_decisions 2026-12-20T16:43Z (alias delivery verified; the worker and the operator can read both mailboxes).",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "ownerreview:public-contact-address",
+   "priority": 3,
+   "status": "done",
+   "waiting_for": "",
+   "evidence": "owner_decisions 2026-12-20T15:53Z and 2026-12-20T16:43Z; ops/operator/sender-transition.md; main d8b03b6: build-guides.py 27516 and 29952, check-guides.js 2389, staged/privacy.html 29 and 377 (test.js 922 and 1365 only require that a deletion address exists in the removal section), LAUNCH-CHECKLIST.md 65",
+   "expected_tour_acquisition_value": "small and indirect: a contact on the guide's own domain reads as an established publication to a family or a partner checking who is behind a page",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (one draft pull request, excluded until both gates are recorded; the supervising session merges it in a package after that)",
+   "done_when": "draft pull request open with every suite passing, its number in controller/package/excluded, the owner note written",
+   "found_utc": "2026-12-20T16:26Z",
+   "result": "Draft PR #444 'OWNER-APPROVED, HELD: public contact hello@evanstonseniorcareguide.com' opened from claude/public-contact-hello (5fd94f8) against main d8b03b6 and added to controller/package/excluded. Changed: build-guides.py footer and /sourcing/ error line, check-guides.js 2389 re-pinned with dated comment, LAUNCH-CHECKLIST hello@ monitored; _dist rebuilt (131 pages carry hello@, none the old address). Suites: test.js 837/837, check-guides.js 10359/10359, build OK, citations 14 dead (bot blocks on untouched sources), mobile-nav skipped. NOT done: staged/privacy.html (line 29 comment and line 377 removal address) because ROLE AND LIMITS forbids changing the privacy notice; a task cannot widen that. Raised as a lettered owner decision. Owner note ops/reviews/owner/public-contact-hello.md.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #444"
+   },
+   "lesson": "A task that names the privacy notice is held to ROLE AND LIMITS: build the rest and raise the notice edit as a decision.",
+   "done_utc": "2026-12-20T17:16Z"
   }
  ],
  "blocked": [],
@@ -38103,7 +38110,7 @@
   "picked": "ACQ-1456 done",
   "why": "Worked: SC5 recheck moved 3 map items, 2 lanes planned (0 new), lab look empty; stopped: no-worthwhile-work; resume: next Search Console read or an owner answer"
  },
- "last_verified_action": "ACQ-1456 done 2026-12-20T16:44Z: Checked every watch, waiting and owner item with a testable condition against state.json (by domain hash), owner_decisions and completed tasks, plus two live U…",
+ "last_verified_action": "ACQ-1455 done 2026-12-20T17:16Z: Draft PR #444 'OWNER-APPROVED, HELD: public contact hello@evanstonseniorcareguide.com' opened from claude/public-contact-hello (5fd94f8) against main d8b03b6 a…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38145,7 +38152,8 @@
   "E. THE ELDERWERKS LISTING (#428) waits for your yes. A not-for-profit that gives families free guidance on senior housing asked on 19 Dec to be listed, if the listing is free and the guide takes no referral fees. The listing is built: one short section, 'Help choosing senior housing', on six North Shore who-to-call pages, with its phone number and how it says it is funded. The answer sent to it the same day offered the listing before you had decided, so the pull request stays out of packages until you say yes. Nothing was asked or offered in return. Recommendation: yes. One word.",
   "F. A SECOND, SMALLER REQUEST (put to you by the audit on 19 Dec): may the site offer, beside the tour request, a question a family can send and have answered by email, and may it be answered without you? It would take an email address and a question, and the operator would read both in the guide's mailbox in order to answer, which it does not do today; the consent words and one privacy sentence would be yours to approve first. Recommendation: yes, with answers written only from the guide's published, sourced pages, each naming the office to call, never promising eligibility, coverage or savings, and every question and answer shown to you the next morning for the first month. Two minutes.",
   "FOR THE OPERATOR (nothing for you to do). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). DONE 6 Dec by the supervising session: Search Console indexing requested for the Evanston list page, the stair-lift guide and /assisted-living-evanston/ (the day's quota then ran out; the reverse mortgage guide and the retitled guides follow from 7 Dec); sitemap resubmitted (83 pages read); 2-1-1 Metro Chicago listing application submitted (ls-1205a; they review it); ACQ-444 built and live (#199). LISTINGS: New Trier Township's Resource Directory read in a browser on 6 Dec: it lists the Township's funded nonprofit agency partners and has no add-a-listing form: not applicable. DRAFTS GATE (ACQ-525): not synced, decided 6 Dec: the daily drafts routine stays as the owner left it; guides that cite statutes, City pages or an organisation's own page are built as review pull requests against main, where the gate has those hosts. TOUR PATH: the owner asked for the marked end-to-end test in the supervising chat on 8 Dec (Chicago). It ran on 9 Dec 02:04 to 02:06Z from his own Chrome with the arrival tag test-do-not-count: one submission named TEST-DO-NOT-CONTACT E2E-TEST (reference e8a32a23), stored and verified by the server, notification delivered at 02:06:15Z. It is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. The next marked test runs only on the owner's word.",
-  "AUDIT OF 18 DEC, WHAT ONLY YOU CAN DO. Done by you on 18 Dec: the new text of the task 'ESCG Queue Worker (API)' is saved (21:17Z), and the supervising session has your note (15:24 Chicago). Still yours, each with its evidence and a recommendation on the board in the private table: your answers on lines A, C and D, the Evanston Now essay (the draft is in your Claude chat; submit through their contact form), the Nextdoor page and the engaged-visit count; and the questions in the private table's row 'Revenue models: assessment and recommendation'. MAIL ON THE GUIDE'S OWN DOMAIN (your words of 20 Dec, 15:53Z and 16:43Z). Nothing is sent from the domain address, and hello@ is on no page, until the gates of ops/operator/sender-transition.md have passed. Yours, as read at 16:58Z: (1) turn the domain account's Gmail connector on for the supervising conversation, which has only the Gmail account's (and for the task 'ESCG Queue Worker (API)' if the worker's next session reports that it cannot read that mailbox); (2) sign in to the domain account in the Chrome profile the operator works in (not signed in at 16:58Z); (3) the name 'Joseph Gonzales' on the domain address: say yes in the supervising conversation and the operator sets it once you are signed in, or set it yourself; (4) one message written to hello@, by you from any other address, or your yes to a test email. Until then every send leaves from the Gmail address as today."
+  "AUDIT OF 18 DEC, WHAT ONLY YOU CAN DO. Done by you on 18 Dec: the new text of the task 'ESCG Queue Worker (API)' is saved (21:17Z), and the supervising session has your note (15:24 Chicago). Still yours, each with its evidence and a recommendation on the board in the private table: your answers on lines A, C and D, the Evanston Now essay (the draft is in your Claude chat; submit through their contact form), the Nextdoor page and the engaged-visit count; and the questions in the private table's row 'Revenue models: assessment and recommendation'. MAIL ON THE GUIDE'S OWN DOMAIN (your words of 20 Dec, 15:53Z and 16:43Z). Nothing is sent from the domain address, and hello@ is on no page, until the gates of ops/operator/sender-transition.md have passed. Yours, as read at 16:58Z: (1) turn the domain account's Gmail connector on for the supervising conversation, which has only the Gmail account's (and for the task 'ESCG Queue Worker (API)' if the worker's next session reports that it cannot read that mailbox); (2) sign in to the domain account in the Chrome profile the operator works in (not signed in at 16:58Z); (3) the name 'Joseph Gonzales' on the domain address: say yes in the supervising conversation and the operator sets it once you are signed in, or set it yourself; (4) one message written to hello@, by you from any other address, or your yes to a test email. Until then every send leaves from the Gmail address as today.",
+  "RULE CHECK (ACQ-1455, PR #444): the task asked to change the removal address in staged/privacy.html; ROLE AND LIMITS forbids changing the privacy notice, so #444 leaves it untouched. Decision for Joseph: should the published privacy notice name hello@evanstonseniorcareguide.com as the removal address? Recommendation: yes once alias delivery is verified, as its own small pull request he approves."
  ],
  "hourly_backlog_policy": {
   "enabled": true,
@@ -39179,9 +39187,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScFsrV77U9r56qqBoC",
-   "utc": "2026-12-20T17:11Z",
+   "utc": "2026-12-20T17:16Z",
    "since_utc": "2026-12-20T17:11Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "deliverables": [
+    "pr:PR #444"
+   ],
+   "time_s": {
+    "tasks": 350
+   },
+   "mark_utc": "2026-12-20T17:16:50Z"
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
@@ -48967,7 +48982,8 @@
     436,
     437,
     438,
-    439
+    439,
+    444
    ],
    "superseded": [
     90,
@@ -49383,7 +49399,8 @@
     "open_prs": [
      307,
      426,
-     430
+     430,
+     444
     ],
     "owner_open": 6,
     "cooldown_until_utc": "",
