@@ -25452,7 +25452,10 @@ GUIDES = [
                    "the Village keeps a directory of services, and Northfield "
                    "Township, 847-724-8300, which represents most of Northbrook, "
                    "handles financial assistance, discount taxi coupons and a food "
-                   "pantry.</strong> The Illinois Department on Aging&rsquo;s Senior "
+                   "pantry.</strong> The township&rsquo;s page does not say which "
+                   "township serves the rest of Northbrook; the Senior HelpLine "
+                   "says it can help you locate services in your community. "
+                   "The Illinois Department on Aging&rsquo;s Senior "
                    "HelpLine, 1-800-252-8966, Monday to Friday 8:30 a.m. to 5:00 "
                    "p.m., links people 60 and older and their caregivers to local "
                    "services. The Village&rsquo;s own Subsidized Taxicab Program is "
@@ -25501,7 +25504,8 @@ GUIDES = [
                 "Adult Protective Services to residents of several townships, "
                 "Northfield among them; for more information about those "
                 "services it gives "
-                '<a href="tel:+18477846000">847-784-6000</a>. For a parent who '
+                '<a href="tel:+18477846000">847-784-6000</a> or aps@nssc.org. '
+                "For a parent who "
                 "lives in a nursing facility, the Department&rsquo;s Report Abuse "
                 "page says to call the Illinois Department of Public "
                 "Health&rsquo;s Nursing Home Complaint Hotline, "
@@ -25511,7 +25515,11 @@ GUIDES = [
                 "line. For a parent in a Supportive Living Program setting, the "
                 "same page gives the Illinois Department of Healthcare and Family "
                 "Services&rsquo; SLP Complaint Hotline, "
-                '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="tel:+18445288444">1-844-528-8444</a>. The Report Abuse '
+                "page names no line for a parent in an assisted living "
+                'facility; <a href="/guides/illinois-care-facility-complaint/">how '
+                "to report a problem at an Illinois care facility</a> covers "
+                "that case. "
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
                 "report.</p>",
@@ -25534,7 +25542,8 @@ GUIDES = [
                 "&ldquo;unincorporated Northbrook residents are not "
                 "eligible&rdquo;; to register, apply in person at the Village Hall "
                 'cashier&rsquo;s desk or call <a href="tel:+18476644038">847-664-4038</a> '
-                "for an application by mail, with proof of residency.</p>",
+                "for an application by mail, with proof of residency; the "
+                "program page also links the application form.</p>",
                 "<p><strong>Township taxi coupons.</strong> Northfield "
                 "Township&rsquo;s Dial-A-Ride gives discount taxi coupons to "
                 "&ldquo;income-eligible residents with permanent disabilities (age "
@@ -25552,7 +25561,13 @@ GUIDES = [
                 "9 a.m. and 3:30 p.m., with no fee. The center says &ldquo;ETS is "
                 "open to residents of Northfield and New Trier townships&rdquo;, "
                 "that drivers cannot take wheelchairs, and that &ldquo;At least 7 "
-                "days advance notice is required.&rdquo; Registration is required: "
+                "days advance notice is required.&rdquo; It is meant for the "
+                "occasional appointment, not several a week, and the ride&rsquo;s "
+                "destination must lie within the center&rsquo;s boundaries: Half "
+                "Day Road in Highland Park to the north, Howard Street in "
+                "Evanston to the south, Lake Michigan to the east, and "
+                "Interstate 294 or, further south, Milwaukee Avenue to the "
+                "west. Registration is required: "
                 '<a href="tel:+18472426257">847-242-6257</a>; once registered, '
                 'the ride request line is <a href="tel:+18477846053">847-784-6053</a>.</p>',
                 "<p><strong>Library books at home.</strong> The Northbrook Public "
@@ -25564,13 +25579,18 @@ GUIDES = [
                 '<a href="tel:+18472722830">847-272-2830</a>.</p>',
                 "<p><strong>A break for the family caregiver.</strong> North "
                 "Shore Senior Center offers respite for a caregiver looking "
-                "after an older adult; among its conditions, the person cared "
-                "for must &ldquo;reside in Evanston, or the townships of Maine, "
-                "New Trier, Niles, or Northfield&rdquo; and must be open to one of "
-                "the center&rsquo;s care coordinators, with a comprehensive care "
-                "coordination assessment. The center says respite can be at "
-                "home, at an adult day service or a brief stay in a nursing "
-                "facility. Its Caregiver Support line is "
+                "after an older adult. Its conditions: the person cared for is "
+                "60 or older or has a diagnosis of dementia or another "
+                "degenerative condition, lives with the family caregiver or "
+                "gets significant care from a family member, must &ldquo;reside "
+                "in Evanston, or the townships of Maine, New Trier, Niles, or "
+                "Northfield&rdquo;, and must be open to one of the center&rsquo;s "
+                "care coordinators and have had a comprehensive care "
+                "coordination assessment in the past 12 months; and there is "
+                "some sign of caregiver stress. The center says respite can be "
+                "in-home help, adult day service for people living with memory "
+                "loss, or a brief stay in a nursing facility. Its Caregiver "
+                "Support line is "
                 '<a href="tel:+18477846041">847-784-6041</a>, or '
                 "caregiversupport@nssc.org.</p>",
             ]),
@@ -25583,9 +25603,12 @@ GUIDES = [
                 "companies&rdquo; for low-income households; residents apply by "
                 "appointment, in person at the township office or by phone, on "
                 "847-724-8300. Its food pantry is for township residents facing "
-                "food insecurity, who apply with an intake form, a photo ID "
-                "&ldquo;which includes an address within the Township&rdquo; and "
-                "proof of residence; questions to 847-724-8300, extension "
+                "food insecurity, who apply with an intake form, a copy of an "
+                "unexpired, government-issued photo ID &ldquo;which includes an "
+                "address within the Township&rdquo; for every adult 18 or older "
+                "who lives permanently in the household, and an official dated "
+                "document proving residence, such as a current lease or utility "
+                "bill; questions to 847-724-8300, extension "
                 "105.</p>",
             ]),
             ("Where this fits with the rest of this site", [
