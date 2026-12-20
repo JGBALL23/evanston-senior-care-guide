@@ -592,7 +592,7 @@ SRC = {
     # Read 16 Dec 2026 (ESCG worker ACQ-1151): "Effective January 1, 2027, the
     # resource standards for single and married QMBs, SLMBs, and QIs will be,
     # respectively, $10,320 and $15,470."
-    "cms_cib_20261124": ('CMS Informational Bulletin, 24 November 2026 — 2027 Medicare Savings Program resource standards',
+    "cms_cib_20261124": ('CMS Informational Bulletin, 24 November 2026 — 2027 SSI, Spousal Impoverishment, and Medicare Savings Program Resource Standards (PDF)',
                          'https://www.medicaid.gov/federal-policy-guidance/downloads/cib11242026.pdf'),
     "mmsp": ('Medicare.gov — Medicare Savings Programs',
              'https://www.medicare.gov/medicare-savings-programs'),
@@ -16136,7 +16136,8 @@ GUIDES = [
                    "actually the right level of care for your parent."),
         "reviewed": "2026-12-03",
         "figures_except": ("the 2026 CSRA standard, read from HFS’s notice of 22 January 2026 on 7 December 2026, "
-                           "and the 2027 CSRA standard, read from HFS’s notice of 7 December 2026 on 16 December 2026"),
+                           "the 2027 CSRA standard, read from HFS’s notice of 7 December 2026 on 16 December 2026, "
+                           "and the 2027 federal home equity limits, read from CMS’s bulletin of 24 November 2026 on 19 December 2026"),
         "listed": "2026-12-03",
         "title": "Selling Your Parent's House to Pay for Care in Illinois Medicaid",
         "h1": "Should we sell our parent&rsquo;s house before or after a move, and what does it do to Illinois Medicaid?",
@@ -16165,7 +16166,7 @@ GUIDES = [
         "sources": srcs("hfs_exempt_resources_rule", "hfs_resources_rule",
                         "hfs_ltc_factors_rule", "idoa_medicaid_limits_2026",
                         "hfs_ltc_brochure", "hfs_estate_liens",
-                        "hfs_spousal2026", "hfs_spousal2027"),
+                        "hfs_spousal2026", "hfs_spousal2027", "cms_cib_20261124"),
         "body": [
             ("While your parent lives there, the home is exempt", [
                 "<p>Illinois HFS's administrative rule on exempt resources (89 Ill. "
@@ -16216,6 +16217,15 @@ GUIDES = [
                 "is reissued every year &mdash; do not carry it past 2026; ask "
                 "the FCRC handling the "
                 "application for the current year's figure.</p>",
+                "<p>For 2027, the federal figures are already out. A CMS "
+                "informational bulletin of 24 November 2026 lists the 2027 home "
+                "equity limits as a minimum of $780,000 and a maximum of "
+                "$1,172,000, and says: &ldquo;States must update their standards "
+                "in accordance with this information for the changes that become "
+                "effective on January 1, 2027.&rdquo; When this guide was checked "
+                "on 19 December 2026, the Department on Aging&rsquo;s standards "
+                "sheet still showed its 2026 figure, so ask the FCRC which limit "
+                "Illinois applies to an application in 2027.</p>",
                 "<p>HFS's rule also states the equity limit does not apply at "
                 "all &mdash; whatever the home is worth &mdash; when certain "
                 "people are &ldquo;lawfully residing in the person's home&rdquo;: "
