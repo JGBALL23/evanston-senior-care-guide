@@ -598,21 +598,6 @@
    "found_utc": "2026-12-20T17:47Z"
   },
   {
-   "id": "ACQ-1467",
-   "task": "Review parent-home-alone-winter-heat-illinois under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:parent-home-alone-winter-heat-illinois",
-   "priority": 1,
-   "evidence": "drafts commit f46134f (ACQ-1466)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/parent-home-alone-winter-heat-illinois.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-20T22:20Z"
-  },
-  {
    "id": "ACQ-1468",
    "key": "package-444-hello-20261220",
    "workstream": "technical",
@@ -626,6 +611,21 @@
    "done_when": "The package of 21 Dec contains #444, or its 'out' list says why not.",
    "status": "ready",
    "found_utc": "2026-12-20T22:20Z"
+  },
+  {
+   "id": "ACQ-1470",
+   "task": "Verify the corrections to parent-home-alone-winter-heat-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-home-alone-winter-heat-illinois:4303290",
+   "priority": 1,
+   "evidence": "drafts commit 4303290 (ACQ-1469)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-20T22:26Z"
   }
  ],
  "completed": [
@@ -38408,6 +38408,49 @@
    },
    "done_utc": "2026-12-20T22:20Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1467",
+   "task": "Review parent-home-alone-winter-heat-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-home-alone-winter-heat-illinois",
+   "priority": 1,
+   "evidence": "drafts commit f46134f (ACQ-1466)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-home-alone-winter-heat-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-20T22:20Z",
+   "result": "Independent reader agent reviewed parent-home-alone-winter-heat-illinois at drafts f46134f: 12 quotations FOUND, 37 claims scope-checked, 4 scope defects (answer-box winter rule missing 'eligible' and 'primary source of home heating'; 30-day decision only once complete and connected; DPA paragraph missing 'primary source of space heating'; Reconnection Assistance missing 'energy source needed for heating' and delivered-fuel case), 9 recommended additions. Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/parent-home-alone-winter-heat-illinois.md"
+   },
+   "done_utc": "2026-12-20T22:24Z"
+  },
+  {
+   "id": "ACQ-1469",
+   "task": "Correct parent-home-alone-winter-heat-illinois per ops/reviews/parent-home-alone-winter-heat-illinois.md: all 4 corrections and the recommended additions in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:parent-home-alone-winter-heat-illinois:1",
+   "priority": 1,
+   "evidence": "review packet of 20 Dec 2026 (ACQ-1467), verdict publish-ready after corrections",
+   "expected_tour_acquisition_value": "the page reaches publish-ready so it can enter the next publish batch while winter questions are live",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one drafts commit with every correction and addition the cited pages support; checks pass; verify task queued",
+   "status": "done",
+   "found_utc": "2026-12-20T22:25Z",
+   "result": "Applied all 4 required corrections and 7 of 9 recommended additions in one drafts commit 4303290 (its message names ACQ-1468 by mistake; this is ACQ-1469). Not applied: R2 (the packet itself says confirm with the local agency first) and R8 (ilga.gov not an allowed host, so 'each year' is not written). Checks: build ok, test.js 669/669, check-guides 5006/0, citations 240 resolve, mobile-nav skipped; quotecheck 12/12. Verify task queued for an independent reader.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts 4303290"
+   },
+   "done_utc": "2026-12-20T22:26Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -38418,7 +38461,7 @@
   "picked": "ACQ-1459 done, ACQ-1005 done, ACQ-1460 done, ACQ-1461 done, ACQ-1462 done, ACQ-1463 done, ACQ-1464 done; PJ03 step recorded",
   "why": "Worked: gate 2 passed (domain mailbox readable), payment tool read (too little data), monitor (0 tour requests), 5 held PRs refreshed clean, PJ03 post read; stopped: time; resume: SC4 22:28Z"
  },
- "last_verified_action": "ACQ-1466 done 2026-12-20T22:20Z: Built parent-home-alone-winter-heat-illinois on drafts (f46134f). Sources, all read 2026-12-20 on allowed hosts: IDPH Cold Weather Health and Safety; DCEO LIHE…",
+ "last_verified_action": "ACQ-1469 done 2026-12-20T22:26Z: Applied all 4 required corrections and 7 of 9 recommended additions in one drafts commit 4303290 (its message names ACQ-1468 by mistake; this is ACQ-1469). Not…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -39495,19 +39538,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScWzwPgLSVrW3XHNwe",
-   "utc": "2026-12-20T22:23Z",
+   "utc": "2026-12-20T22:26Z",
    "since_utc": "2026-12-20T22:12Z",
    "stock_ready_start": 106,
    "time_s": {
     "planning": 68,
-    "tasks": 419,
+    "tasks": 564,
     "lab: nothing found": 211
    },
-   "mark_utc": "2026-12-20T22:23:38Z",
+   "mark_utc": "2026-12-20T22:26:03Z",
    "productive_min": 2,
    "deliverables": [
     "verdict:opportunity_map/discovery/scouts[id=SC4]",
-    "guide:drafts f46134f"
+    "guide:drafts f46134f",
+    "review_packet:ops/reviews/parent-home-alone-winter-heat-illinois.md",
+    "correction:drafts 4303290"
    ]
   },
   "monitor": {
