@@ -39390,9 +39390,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScWzwPgLSVrW3XHNwe",
-   "utc": "2026-12-20T22:12Z",
+   "utc": "2026-12-20T22:13Z",
    "since_utc": "2026-12-20T22:12Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "current": {
+    "what": "plan:search",
+    "since_utc": "2026-12-20T22:13Z"
+   },
+   "time_s": {
+    "planning": 68
+   },
+   "mark_utc": "2026-12-20T22:13:08Z"
   },
   "monitor": {
    "last_utc": "2026-12-20T21:00Z"
@@ -49613,9 +49621,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-20T14:28Z",
-    "last_plan_result": "20 Dec 14:3xZ: DEMAND.md ## Open on drafts (44eef40) now holds 2 topics (lease before a move, winter alone; parent-refuses built 12:14Z), so one slot is free. Candidates from the Search Console query list in this run's launch data (read of 16 Dec; the 19 Dec read is newer and already used): every f…",
-    "last_plan_run": "cse_014eaiSezQ2Ek6oVrB2diCkn"
+    "last_planned_utc": "2026-12-20T22:13Z",
+    "last_plan_result": "Read Search Console 24h query list of 20 Dec (ops/research/gsc-2026-12-20-chrome.md) and DEMAND.md Open (2 of 3). Candidates: smoking in nursing homes (pos 24-26), cameras in IL nursing homes (pos 29), parent wants to leave assisted living (pos 46), Medicare and assisted living, ombudsman, advance …",
+    "last_plan_run": "cse_014eaiScWzwPgLSVrW3XHNwe"
    },
    {
     "id": "search",
@@ -49638,9 +49646,9 @@
     ],
     "owner_open": 22,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-20T17:18Z",
-    "last_plan_result": "20 Dec 17:4xZ: no Search Console read newer than 19 Dec 15:31Z (planned from at 14:28Z and 16:43Z); today's results pages for medicare senior living, fide snp illinois, preadmission screening show no reachable gain (lab look); Evanston clusters covered by held #432-#438. Nothing new passes gate (1).",
-    "last_plan_run": "cse_014eaiScFsrV77U9r56qqBoC"
+    "last_planned_utc": "2026-12-20T22:13Z",
+    "last_plan_result": "Same 20 Dec Search Console read: 19 of 56 queries name Evanston plus a kind of care, all at positions 23-98. The pages that would answer them are the community and Evanston pages held for the owner's review (held_for_owner_prs 418, 432-438, his board line 1); planning a second change to those eleme…",
+    "last_plan_run": "cse_014eaiScWzwPgLSVrW3XHNwe"
    },
    {
     "id": "technical",
@@ -50117,6 +50125,8 @@
    }
   ],
   "log": [
+   "2026-12-20T22:13Z search +0: Same 20 Dec Search Console read: 19 of 56 queries name Evanston plus a kind of care, all at positions 23-98. The pages that would answer them are the community…",
+   "2026-12-20T22:13Z demand +0: Read Search Console 24h query list of 20 Dec (ops/research/gsc-2026-12-20-chrome.md) and DEMAND.md Open (2 of 3). Candidates: smoking in nursing homes (pos 24-…",
    "2026-12-20T19:43Z distribution +0: Read the distribution ACT/watch items and the ledger: FB-LINK-POSTS exhausted-market (reopens on a new town landing or a hook read beating the old ones); X14 w…",
    "2026-12-20T19:43Z partnerships +0: Read the 4 partnerships ACT map items, R14 and the ledger: D-medicare-home-health and the others already worked (emails shipped, replies being read); R14 (town…",
    "2026-12-20T19:13Z technical +0: 20 Dec 19:2xZ: new evidence since 16:10Z is the deploy of #442 (main d8b03b6). Live sitemap 133 URLs = main's 133; all 133 return 200; the 9 new pages each hav…",
@@ -50154,9 +50164,7 @@
    "2026-12-20T00:13Z distribution +0: Distribution items, scouts and channel_yield re-read; FB-LINK-POSTS is exhausted-market, ACQ-848 (after-holiday slots) waits on the supervising session's PJ03 …",
    "2026-12-20T00:13Z partnerships +0: Map items in referral_partnerships with ACT and channel_yield re-read; no new reply, map item or verdict since the 20:13Z pass (no Gmail read: monitor not due)…",
    "2026-12-19T21:43Z conversion +0: 19 Dec 21:5xZ: outcomes 28d = 6 tour-form views, 5 assessment starts, 0 inquiries; owner's word of 16 Dec holds form and assessment changes until 25 genuine to…",
-   "2026-12-19T21:43Z demand +0: 19 Dec 21:5xZ: re-read the Search Console read of 16 Dec (payload; already recorded) for queries without an answering page: the only uncovered-looking local-in…",
-   "2026-12-19T21:12Z technical +0: 19 Dec 21:2xZ: evidence = the full live crawl of all 124 sitemap URLs at 19:18Z today (all 200, one h1, self-canonical) and no deploy since; the one structural…",
-   "2026-12-19T20:13Z partnerships +0: 19 Dec ~20:30Z: checked IDPH home services page today (200; no P.A. 104-0666 flyer or licence check yet), so ACQ-1401 keeps its 5 Jan date; ANSWER-TO-PLACEMENT…"
+   "2026-12-19T21:43Z demand +0: 19 Dec 21:5xZ: re-read the Search Console read of 16 Dec (payload; already recorded) for queries without an answering page: the only uncovered-looking local-in…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -75230,7 +75238,8 @@
     "Once I sign into [the domain outreach address; kept in the private table, not written here] in the operator's Chrome profile, verify the live configuration before activating professional-domain outreach.",
     "Do not send test emails without approval. Continue existing authorized operations uninterrupted. Report what was implemented, verified and remains outstanding."
    ],
-   "means": "A reading by the session that heard him, not a rule of its own. (1) SUPERVISOR: every automated email and reply from the domain mailbox goes out with the prepared closing only (the default line, his name lines, the credibility line where it applies, the P.S. last). ops/operator/strip-signature.js removes his signature in the compose or reply box before the guard: mkbatch_send.py runs it in every domain batch, mkreply_pretype.py gives the reply recipe its pre-type and pre-send steps. An error starting with SIGNATURE, or the guard's 'signature present', blocks that send: no retry by hand, no switch to the Gmail address, no loosening; the Check log and one sentence to him in the day's line (sender-transition.md, 'Sending from the domain mailbox'). (2) SUPERVISOR: gate 6, the LIVE CHECK, runs in your own tab as soon as the domain account is signed in in your Chrome profile (gate 3): the account, the sender name, the signature settings (read only), one new email and one reply in dry run with nothing sent and the drafts discarded, recorded in ops/state.json outreach.domain_live_check. mkbatch_send.py builds no domain batch until that record says passed for the address. Domain outreach starts after gates 1 to 4 and 6. (3) WORKER: his direction on what outreach carries: a plain, personal message written for a human answer, aimed at trusted partnerships, qualified family inquiries and booked tours; nothing promotional is added to it (no logo, button, banner or signature block), and the disclosure, credibility and opt-out rules stand as they are. (4) No test email without his yes. Everything from the Gmail address is unchanged: its batches are byte for byte as before, and the limits, steps, duplicate checks and monitoring of both mailboxes stand. What was tested and what is still open: ops/GOVERNANCE.md, '20 December 2026 (20:54Z)'."
+   "means": "A reading by the session that heard him, not a rule of its own. (1) SUPERVISOR: every automated email and reply from the domain mailbox goes out with the prepared closing only (the default line, his name lines, the credibility line where it applies, the P.S. last). ops/operator/strip-signature.js removes his signature in the compose or reply box before the guard: mkbatch_send.py runs it in every domain batch, mkreply_pretype.py gives the reply recipe its pre-type and pre-send steps. An error starting with SIGNATURE, or the guard's 'signature present', blocks that send: no retry by hand, no switch to the Gmail address, no loosening; the Check log and one sentence to him in the day's line (sender-transition.md, 'Sending from the domain mailbox'). (2) SUPERVISOR: gate 6, the LIVE CHECK, runs in your own tab as soon as the domain account is signed in in your Chrome profile (gate 3): the account, the sender name, the signature settings (read only), one new email and one reply in dry run with nothing sent and the drafts discarded, recorded in ops/state.json outreach.domain_live_check. mkbatch_send.py builds no domain batch until that record says passed for the address. Domain outreach starts after gates 1 to 4 and 6. (3) WORKER: his direction on what outreach carries: a plain, personal message written for a human answer, aimed at trusted partnerships, qualified family inquiries and booked tours; nothing promotional is added to it (no logo, button, banner or signature block), and the disclosure, credibility and opt-out rules stand as they are. (4) No test email without his yes. Everything from the Gmail address is unchanged: its batches are byte for byte as before, and the limits, steps, duplicate checks and monitoring of both mailboxes stand. What was tested and what is still open: ops/GOVERNANCE.md, '20 December 2026 (20:54Z)'.",
+   "applied": "2026-12-20T22:3xZ worker cse_014eaiScWzwPgLSVrW3XHNwe: worker part (3) taken as standing direction for every outreach text the worker prepares (plain personal message written for a human answer; no logo, button, banner or signature block; disclosure, credibility and opt-out rules unchanged). Parts (1), (2) and (4) are the supervisor's; no worker task needed and no test email prepared."
   }
  ],
  "strategy": {
