@@ -579,6 +579,32 @@
    "executor": "worker (draft review pull request, excluded from the package); the owner answers after seeing the page",
    "done_when": "draft pull request open and excluded, ops/reviews/owner note written",
    "found_utc": "2026-12-20T00:37Z"
+  },
+  {
+   "id": "ACQ-1437",
+   "task": "AFFORDABLE SENIOR BUILDINGS IN EVANSTON (experiment, live-page improvement). In a clone of main, add to the live guide independent-living-evanston, in its 'If market-rate independent living is out of reach' item, the income-restricted senior buildings with an Evanston address from HUD's Multifamily Assisted record and the Housing Authority of Cook County's own pages (register: ops/research/evanston-community-register-2026-12.md: Ebenezer Primm Towers 1001 Emerson St, Section 8 elderly; Jacob Blake Manor 1615 Emerson St, Section 202; Evanston Senior Redevelopment 1900 Sherman Ave / 2300 Noyes Ct, 62+ and disability preference; Ann Rainey Apartments 1011 Howard St, 62+), each re-read the day of the build, with who qualifies and how each takes applications as its own page or HUD says, alphabetical, no ranking, no prices other than the stated rent rule. Review PR from claude/<name> against main under ANNEX build (Improve, live page), quotecheck, five checks, independent reader. If the build session judges that naming buildings belongs to the owner's open line-D/hub question (ACQ-1435), stop and record that as needs-owner instead.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:affordable-senior-buildings-evanston",
+   "priority": 2,
+   "evidence": "Lab look 20 Dec 2026 (local-seo lens): first page for 'senior apartments evanston il' and 'low income senior housing evanston' is listing sites and directories; the City's resource guide found is dated 2017 and lists two buildings; HACC has only per-building pages; evanstonseniorcareguide.com absent. Register of 20 Dec: 4 subsidized senior buildings; live guide independent-living-evanston names none by name (one HACC building described).",
+   "expected_tour_acquisition_value": "families of low-income parents searching for senior apartments reach a current, complete local list; a page the Evanston Public Library housing directory (epl.org community-organizations-directory, housing) could reasonably link; trust for the guide's other pages",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (review pull request against main; never merged by the worker)",
+   "done_when": "review PR open with the four buildings sourced and dated, checks passing, reader verified; or a needs-owner verdict recorded",
+   "experiment": {
+    "hypothesis": "A current, sourced list of Evanston's subsidized senior buildings answers a weak first page and draws search visitors and a local link.",
+    "test": "Add the list to the live independent-living-evanston guide by review PR.",
+    "metric": "Search Console impressions and clicks for queries containing 'senior apartments' or 'senior housing' with 'evanston', and visits to the guide.",
+    "read_when": "6 weeks after the merge",
+    "stop_rule": "Under 20 impressions for those queries 8 weeks after the merge: no further work on this angle."
+   },
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-20T00:48Z"
   }
  ],
  "completed": [
@@ -38674,7 +38700,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf9tmJk8nQexXjtXhy",
-   "utc": "2026-12-20T00:47Z",
+   "utc": "2026-12-20T00:48Z",
    "since_utc": "2026-12-20T00:41Z",
    "stock_ready_start": 106,
    "deliverables": [
@@ -38684,10 +38710,11 @@
    ],
    "time_s": {
     "tasks": 304,
-    "planning": 61
+    "planning": 61,
+    "lab: nothing found": 94
    },
-   "mark_utc": "2026-12-20T00:47:05Z",
-   "productive_min": 3
+   "mark_utc": "2026-12-20T00:48:39Z",
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-19T20:43Z"
@@ -69663,11 +69690,11 @@
      "marker": null
     },
     "local-seo": {
-     "last_utc": "2026-12-19T19:44Z",
-     "run": "cse_014eaiSdJAYRtxnNGx6mSwYp",
+     "last_utc": "2026-12-20T00:48Z",
+     "run": "cse_014eaiSf9tmJk8nQexXjtXhy",
      "project": null,
-     "result": "Empty sprint, said plainly. I left the offered lens (local-seo: its decision-search map was rebuilt from the same 16 Dec read at 19:0xZ today and Bing/DDG were read today, so a second pass would repeat it) for a question of my own: can the untested ledger entry HOME-CARE-STATE-LIST (ACQ-1401) move before 1 Jan 2027, when P.A. 104-0666's licensed-only home-care referral rule starts? Read 19 Dec 2026 by a sub-agent: IDPH pages for home health, home services and home services/nursing placement (no flyer, no license-verification text); data.illinois.gov IDPH Home Health Agency Directory (search s…",
-     "marker": "2026-12-16T19:11Z"
+     "result": "Lab look, lens local-seo, 20 Dec 2026 (ESCG worker cse_014eaiSf9tmJk8nQexXjtXhy). Read page one today for six local queries (senior apartments, low income senior housing, independent living, memory care, nursing homes, senior living, each with Evanston): all weak or mixed (national directories, listing sites); evanstonseniorcareguide.com in none. Candidates: (1) NEW: a current sourced list of Evanston's four subsidized senior buildings (HUD, HACC; City guide found is from 2017) on the live independent-living guide: queued as experiment ACQ-1437, ledger AFFORDABLE-SENIOR-HOUSING. (2) memory ca…",
+     "marker": "2026-12-19T15:31Z"
     },
     "retrospective": {
      "last_utc": "2026-12-19T19:17Z",
@@ -69713,6 +69740,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-20T00:48Z",
+     "run": "cse_014eaiSf9tmJk8nQexXjtXhy",
+     "lens": "local-seo",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": false,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lab look, lens local-seo, 20 Dec 2026 (ESCG worker cse_014eaiSf9tmJk8nQexXjtXhy). Read page one today for six local queries (senior apartments, low income senior housing, independent living, memory care, nursing homes, senior living, each with Evanston): all weak or mixed (national directories, listing sites); evanstonseniorcareguide.com in none. Candidates: (1) NEW: a current sourced list of Evanston's four subsidized senior buildings (HUD, HACC; City guide found is from 2017) on the live independent-living guide: queued as experiment ACQ-1437, ledger AFFORDABLE-SENIOR-HOUSING. (2) memory care / nursing homes / assisted living pages: built, held for the owner (line D, #418, #432, #434). (3) outside links: the Evanston Public Library housing directory (epl.org community-organizations-directory, housing) appears for four of the six queries and the Levy Senior Center's dementia-friendly resources page for memory care: the keepers to ask once a local page is live; an operator item, not written this session."
+    },
     {
      "utc": "2026-12-20T00:13Z",
      "run": "cse_014eaiSaeXaJvektAkpsCjDF",
@@ -70461,17 +70500,6 @@
      "beyond_cadence": true,
      "minutes": 14,
      "result": "Empty sprint, said plainly (lens calendar, 15 Dec 2026). I read the 19 moments in strategy/calendar and checked the ones that fall in the next eight weeks against what exists today. New-year figures (1 Jan): main's build-guides.py already carries the 2027 Medicare figures beside the 2026 ones (Part A deductible $1,736, $1,776 in 2027; Part B deductible $283, $292 in 2027), through merged PRs #236 and #245, plus #247 for Supportive Living and #281 for Extra Help. The 1 Jan 2027 Illinois law moments each have a PR or a banked post: POLST registry #294, camera #317, home-services referral #314, Alzheimer's treatment coverage #322 with P-JAN-ALZ, and APS for supportive living #319. MA open enrollment and Endeavor/Aetna are banked (P-JAN-MAOEP, P-JAN-AET), the holiday visits are PJ15, and the January rate letters are PJ17. Winter weather moment: the NWS API (api.weather.gov alerts for zones ILZ014 and ILZ006, read today) shows 0 active alerts, so the banked P-WINTER post keeps its 18 Dec slot and is not moved forward. Lunar New Year (6 Feb), tax season and the tax-deferral deadline already have notes. No calendar moment in the next eight weeks lacks an asset. Nothing built."
-    },
-    {
-     "utc": "2026-12-14T23:54Z",
-     "run": "cse_014eaiSbYQVP1qBpmxiGJoYR",
-     "lens": "retrospective",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 10,
-     "result": "Empty sprint, said plainly (lens retrospective, 14 Dec, late evening). Outside look today by a sub-agent. A web search tool and Bing were read; DuckDuckGo showed a CAPTCHA. Queries: site:evanstonseniorcareguide.com and seven family queries (assisted living Evanston IL, memory care Evanston, respite care Evanston, who to call elderly parent Evanston, senior living tour checklist, assisted living rate increase Illinois, parent noticed changes holiday visit). The guide appeared in none. Directories lead the local queries (seniorliving.org, caring.com, aplaceformom.com, seniorly.com). Home-care franchises lead respite. Statute and state pages lead the rate-increase query. For 'who to call elderly parent Evanston', epl.org holds three of the top eight places and cityofevanston.org one: the library's own resource pages are where that searcher lands. Pool-check epl.org shows it was already written to (on record in state.json; ops/proposals/resource-page-offices-2026-12.md). One email per organisation means no new item. Bing's site: operator was ignored by the fetch, so the PJ13 read stays on 18 Dec as planned. Candidates weighed: a second ask to the library (not allowed), a page for the 'who to call' query (the live who-to-call guide and PDF already exist), and a respite or directory listing (PJ23 owns it, read 18 Dec). Nothing built. Follow-up the same sprint: the library's community organisations directory (the Senior Services category that the 29 Nov record names) answers 404 at three URLs today (BiblioCommons site), so a listing there is not possible. This matches assumption 11's note that the directory has been removed since 1 Dec. Second look the same sprint (sub-agent, 17 non-commercial pages opened today, from seven local searches). No page names the guide. Only two point families to independent printables. One is the City of Evanston's Dementia Friendly Evanston resources page (an Alzheimer's Association home-safety checklist, a Medicare nursing-home checklist PDF, a free legal-help PDF). The other is the Illinois Department on Aging caregiver-links page (AARP guides, a state-programs PDF; phones only, no address). The Levy Senior Center resources page, North Shore Senior Center, Morton Grove, CHA and JUF point to providers or their own forms. Candidate weighed: ask the city's aging division whether our who-to-call or holiday-visit printable fits the dementia-friendly list. It falls under one organisation, one email: cityofevanston.org was already written to, and a placement ask there belongs in an open thread (PJ31 / PJ14), not a new first email. The state page prints no address. Nothing built. Proposed better question for this lens: 'which page a family reaches first already links printables, and is any thread with its keeper open?' Third check: the city thread. The City's Senior Services (Dementia Friendly Evanston) item went out 30 Nov, and its one follow-up went out 3 Dec (em-1128c). Six other city addresses were written to between 7 and 11 Dec, and the 311 answer of 9 Dec closed the verify request. No thread is open for a new ask. What next month should do differently, from today's reads: the near-Evanston pool of non-commercial pages that families reach is written to almost entirely; three stock classes gave nothing tonight and 7 of 11 new sites would not load through the proxy; and the guide shows for none of seven family queries. Operator slots should move from new first emails to the open threads that already answered (PJ14, PJ31) and to post tests read by tagged visitors, with search left to PJ06, PJ13 and PJ30 until their reads on 16 to 18 Dec."
     }
    ],
    "lenses": [
@@ -70622,9 +70650,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 2,
+    "empty_streak": 3,
     "empty_minutes": 0,
-    "last_utc": "2026-12-20T00:13Z",
+    "last_utc": "2026-12-20T00:48Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
