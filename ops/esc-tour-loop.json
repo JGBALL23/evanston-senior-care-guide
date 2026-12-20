@@ -608,6 +608,21 @@
    "done_when": "A review pull request changes that one sentence and its sources, with both pages re-read that day.",
    "status": "ready",
    "found_utc": "2026-12-20T15:32Z"
+  },
+  {
+   "id": "ACQ-1454",
+   "task": "Verify the corrections to assisted-living-money-runs-out-illinois (commit 905a3d5 on claude/idhs-tty-money-runs-out-20261220)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:assisted-living-money-runs-out-illinois:905a3d5",
+   "priority": 1,
+   "evidence": "commit 905a3d5 (ACQ-1453)",
+   "expected_tour_acquisition_value": "quality gate before the correction reaches the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-20T16:06Z"
   }
  ],
  "completed": [
@@ -39106,7 +39121,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdE2FbEqeQPVn2kYZy",
-   "utc": "2026-12-20T16:05Z",
+   "utc": "2026-12-20T16:07Z",
    "since_utc": "2026-12-20T15:57Z",
    "stock_ready_start": 106,
    "productive_min": 8,
@@ -39116,7 +39131,11 @@
    "time_s": {
     "tasks": 493
    },
-   "mark_utc": "2026-12-20T16:05:13Z"
+   "mark_utc": "2026-12-20T16:05:13Z",
+   "current": {
+    "what": "ACQ-1454",
+    "since_utc": "2026-12-20T16:06Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
@@ -49167,9 +49186,10 @@
      427,
      429,
      431,
-     440
+     440,
+     443
     ],
-    "owner_open": 32,
+    "owner_open": 33,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-20T12:32Z",
     "last_plan_result": "20 Dec 12:3xZ: Northbrook built this session (PR #440, verified). Ledger TOWN-PAGES: 7 town pages built, 4 still unmerged (#417, #420, #421, #422), and the first Search Console reads are on 23 and 30 Dec. A further town page before those reads would add pages ahead of the evidence the strategy is w…",
