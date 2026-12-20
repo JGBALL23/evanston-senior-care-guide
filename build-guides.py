@@ -660,6 +660,17 @@ SRC = {
                              'https://www.medicare.gov/basics/your-medicare-rights/your-rights'),
     "idoa_language_access": ('Illinois Department on Aging — Language Accessibility',
                              'https://ilaging.illinois.gov/language-accessibility.html'),
+    # Winter at home for an older parent, read 2026-12-20 (ESCG worker).
+    "dceo_liheap": ('Illinois Department of Commerce and Economic Opportunity \u2014 Utility Bill Assistance (LIHEAP)',
+                    'https://dceo.illinois.gov/communityservices/utilitybillassistance.html'),
+    "dceo_liheap_apply": ('Illinois Department of Commerce and Economic Opportunity \u2014 LIHEAP: How To Apply',
+                          'https://dceo.illinois.gov/communityservices/utilitybillassistance/howtoapply.html'),
+    "dceo_liheap_faqs": ('Illinois Department of Commerce and Economic Opportunity \u2014 LIHEAP: Frequently Asked Questions',
+                         'https://dceo.illinois.gov/communityservices/utilitybillassistance/faqs.html'),
+    "icc_winter_rule_2025": ('Illinois Commerce Commission \u2014 Illinois winter disconnection rule in effect through March (news release, 9 December 2025)',
+                             'https://www.illinois.gov/content/dam/soi/en/web/illinois/iisnewsattachments/31990-120925-12.09.25-winter-weather.pdf.pdf'),
+    "idph_cold_weather": ('Illinois Department of Public Health \u2014 Cold Weather Health and Safety',
+                          'https://dph.illinois.gov/topics-services/prevention-wellness/cold-weather-health-and-safety.html'),
 }
 
 
@@ -13554,6 +13565,186 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "parent-home-alone-winter-heat-illinois",
+        "bridge": ("Whether your parent can keep the heat on is a separate "
+                   "question from whether living alone is still the right "
+                   "amount of care for them."),
+        "reviewed": "2026-12-20",
+        "title": "Is My Parent Safe Home Alone This Winter? Heat, Bills and Shut-Offs in Illinois",
+        "h1": ("Can my parent safely stay home alone this winter in Illinois, "
+               "and what help is there with heat?"),
+        "desc": ("Illinois's cold-weather warning signs for older adults, LIHEAP "
+                 "help with heating bills, and the winter rule that limits "
+                 "utility shut-offs."),
+        "intent": "staying at home / costs",
+        "answer": ("<strong>A cold house is a health risk for an older "
+                   "parent, not only a comfort problem.</strong> The Illinois Department of Public Health "
+                   "(IDPH) warns that &ldquo;Even mildly cool indoor "
+                   "temperatures of 60 degrees to 65 degrees F for an extended "
+                   "period of time can trigger hypothermia&rdquo;, and that "
+                   "older adults are particularly at risk. If the worry is the "
+                   "bill, Illinois&rsquo;s Low Income Home Energy Assistance "
+                   "Program (LIHEAP) began taking applications from adults aged "
+                   "60 and older on 1 October 2026, and the Illinois Commerce "
+                   "Commission describes a winter rule, in effect from 1 "
+                   "December to 31 March, that limits gas and electric "
+                   "shut-offs for homes heated by gas or electricity."),
+        "sources": srcs("idph_cold_weather", "dceo_liheap", "dceo_liheap_apply",
+                        "dceo_liheap_faqs", "icc_winter_rule_2025"),
+        "body": [
+            ("Why the cold is a bigger risk for an older parent", [
+                "<p>IDPH&rsquo;s cold-weather page names hypothermia and "
+                "frostbite as the most common cold-related health problems, "
+                "and explains why an older parent is more exposed: &ldquo;Older "
+                "adults often make less body heat because of a slower "
+                "metabolism and less physical activity.&rdquo; It also warns "
+                "that low body temperature affects the brain, so a person may "
+                "not realise it is happening. The risk is not only outdoors: "
+                "&ldquo;Even mildly cool indoor temperatures of 60 degrees to "
+                "65 degrees F for an extended period of time can trigger "
+                "hypothermia.&rdquo; A parent who turns the thermostat down "
+                "to save money may be taking exactly that risk.</p>",
+                "<p>IDPH&rsquo;s advice is direct: &ldquo;If you are 65 years "
+                "of age or older, check the temperature in your home often "
+                "during severely cold weather.&rdquo; It also asks people to "
+                "check on older friends and neighbours often to make sure "
+                "their homes are adequately heated. The warning signs it lists "
+                "for adults are shivering, exhaustion, confusion, fumbling "
+                "hands, memory loss, slurred speech and drowsiness. If you "
+                "notice them, IDPH says to take the person&rsquo;s "
+                "temperature, and that below 95&deg;F the situation is an "
+                "emergency that needs medical attention immediately.</p>",
+                "<p>Two more points on the same page matter for a parent who "
+                "lives alone. Snow shovelling: IDPH notes that &ldquo;Cold "
+                "weather itself, without any physical exertion, puts an extra "
+                "strain on your heart&rdquo;, and advises anyone with heart "
+                "trouble or a chronic health condition to talk to their health "
+                "care provider before shovelling. Makeshift heating: its "
+                "reminders include &ldquo;Do not use a gas oven to heat your "
+                "home.&rdquo; and never using a generator indoors, even with "
+                "doors or windows open, because of carbon monoxide.</p>",
+            ]),
+            ("Help with the heating bill: LIHEAP", [
+                "<p>The Illinois Department of Commerce and Economic "
+                "Opportunity (DCEO) runs LIHEAP, which it says &ldquo;helps "
+                "eligible low-income households pay for home energy services "
+                "(primarily heating during winter months).&rdquo; Its How to "
+                "Apply page states: &ldquo;The LIHEAP application period is "
+                "October 1, 2026, to August 13, 2027, or until funding is "
+                "exhausted.&rdquo; Older adults aged 60 and over were in the "
+                "group that could apply from 1 October 2026; other "
+                "income-eligible households could start on 1 November "
+                "2026.</p>",
+                "<p><strong>Income.</strong> For customers of Ameren Illinois, "
+                "ComEd, Nicor Gas, North Shore Gas and Peoples Gas, DCEO "
+                "measures the household&rsquo;s combined gross income for the "
+                "30 days before the application against 300% of the Federal "
+                "Poverty Guidelines. Its table for the 2027 program year gives "
+                "$3,990 for 30 days ($47,880 a year) for a household of one, "
+                "and $5,410 for 30 days ($64,920 a year) for a household of "
+                "two. DCEO adds that the state reserves the right to adjust "
+                "these levels based on federal funding, so treat them as the "
+                "published limits, not a promise of a benefit. A parent whose "
+                "heat is included in the rent is not shut out: &ldquo;If you "
+                "rent, and your heat is included in the rent, you may be "
+                "eligible for a LIHEAP benefit.&rdquo;</p>",
+                "<p><strong>How to apply.</strong> DCEO directs applicants to "
+                "submit an online Request for Services form at "
+                "helpillinoisfamilies.com, after which the local agency for "
+                "the county contacts them by email or phone to confirm "
+                "eligibility and work out the benefit. Applicants can also go "
+                "to their local agency directly, and the Help Illinois "
+                "Families call center on <strong>1-833-711-0374</strong> "
+                "gives live help with the form. If your parent cannot get to "
+                "an application site, DCEO&rsquo;s FAQ says a phone "
+                "application, a home visit or a mail-in application may be "
+                "used, and lists when local agency staff make a home "
+                "visit.</p>",
+                "<p><strong>What to have ready.</strong> DCEO lists proof of "
+                "the last 30 days&rsquo; income for each household member "
+                "(for example a Social Security, VA or DHS benefit), a recent "
+                "heating or electric bill if the household pays it directly, "
+                "Social Security cards or ITINs where people have them, and a "
+                "rental agreement if the heat is included in the rent. Its FAQ "
+                "says a complete application is approved or denied within 30 "
+                "days, and that &ldquo;LIHEAP provides a one-time benefit per "
+                "Program Year to eligible customers.&rdquo; Income-eligible "
+                "LIHEAP customers of the five utilities named above also receive a monthly "
+                "discount on their natural gas bill through the "
+                "state&rsquo;s Low Income Discounts, according to the same "
+                "How to Apply page.</p>",
+            ]),
+            ("Can the heat be shut off in winter?", [
+                "<p>The most recent reminder this guide found from the "
+                "Illinois Commerce Commission (ICC), dated 9 December 2025, "
+                "describes the state&rsquo;s winter weather rule as in effect "
+                "from 1 December to 31 March. It says the rule "
+                "&ldquo;limits utilities from disconnecting eligible "
+                "customers who use electric or gas as their primary source of "
+                "home heating.&rdquo; LIHEAP and Percentage of Income Payment "
+                "Plan (PIPP) participants, electric space-heating customers, "
+                "and military personnel and veterans &ldquo;cannot be "
+                "disconnected if they fall behind on their utility "
+                "bills&rdquo;; the rule does not cover disconnections for "
+                "theft, tampering or safety.</p>",
+                "<p>For other households that heated with gas or electricity "
+                "the previous winter, the ICC says the utility cannot "
+                "disconnect for non-payment unless it has offered a Deferred "
+                "Payment Agreement with a down payment of no more than 10 "
+                "percent, given contact details for aid agencies, the customer "
+                "has refused the agreement, and the notice rules have been "
+                "met. The ICC also says the rule protects residential "
+                "customers from disconnection when temperatures are forecast "
+                "at or below 32&deg;F, and on days before holidays and "
+                "weekends when the forecast is expected to drop to freezing. "
+                "If service has already been cut off, the ICC tells customers "
+                "to contact the utility about reconnection for less than the "
+                "full amount owed, and its Consumer Services Division is on "
+                "<strong>1-800-524-0795</strong>.</p>",
+                "<p>LIHEAP itself has an emergency route. DCEO&rsquo;s FAQ "
+                "describes Reconnection Assistance for a household that is "
+                "disconnected or has a disconnection notice within the next "
+                "seven days, subject to funding, and says crisis assistance "
+                "is provided within 48 hours of a complete application, or "
+                "within 18 hours if the temperature is below 32&deg;F at that "
+                "time.</p>",
+            ]),
+            ("When winter worries mean it is time for more help", [
+                "<p>None of the official pages above tells a family when a "
+                "parent should stop living alone, and this guide will not "
+                "invent a rule. But a winter that brings confusion, a cold "
+                "house the parent did not notice, a fall on ice or a stove "
+                "used for heat is information worth acting on. If loneliness "
+                "and isolation are part of the picture, "
+                '<a href="/guides/parent-living-alone-lonely-illinois/">My '
+                "parent lives alone and is lonely: what help is there?</a> "
+                "covers the state&rsquo;s own programs; if falls are the "
+                "worry, see "
+                '<a href="/guides/parent-keeps-falling-at-home-illinois/">My '
+                "parent keeps falling at home</a>. For help in the home paid "
+                "for by the state, see "
+                '<a href="/guides/illinois-community-care-program/">the '
+                "Illinois Community Care Program</a>, and to weigh help at "
+                "home against a move, "
+                '<a href="/guides/home-care-or-assisted-living-illinois/">Home '
+                "care or assisted living for a parent in Illinois</a>. The "
+                '<a href="/">free six-question assessment</a> on the home page '
+                "is a private way to see which level of care your "
+                "parent&rsquo;s situation points to.</p>",
+            ]),
+            ("What this guide will not tell you", [
+                "<p>This guide does not list warming centres, local emergency "
+                "numbers or which utility serves a particular street, because "
+                "the official pages it is allowed to cite do not give them for "
+                "Evanston. For those, use the City of Evanston&rsquo;s own "
+                "notices and the name on your parent&rsquo;s bill. It also "
+                "does not say how much a LIHEAP benefit will be: DCEO says the "
+                "local agency determines the amount once eligibility is "
+                "confirmed.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -14332,6 +14523,11 @@ CARDS = {
         "There is no official test for ‘it’s time’ — what to "
         "rule out first, the wandering risk Illinois’s own data describes, "
         "and when it becomes a safety emergency."),
+    "parent-home-alone-winter-heat-illinois": (
+        "Staying at home",
+        "Is my parent safe home alone this winter?",
+        "Cold-weather warning signs IDPH lists for older adults, LIHEAP help "
+        "with heating bills, and Illinois's winter limit on shut-offs."),
 }
 
 
