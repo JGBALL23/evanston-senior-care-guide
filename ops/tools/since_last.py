@@ -90,5 +90,19 @@ if S0 and S1 and json.dumps(S0, sort_keys=True) != json.dumps(S1, sort_keys=True
 if G0 and G1 and json.dumps(G0, sort_keys=True) != json.dumps(G1, sort_keys=True):
     ch["growth_json"] = "changed"
 out["changed"] = ch or "nothing in the ops files since the previous end commit"
-out["not_visible_here"] = "Gmail, Search Console beyond the payload, the live site, open PR states: check those that your work needs"
+# 20 Dec 2026 (lab, lens operations): a session at 16:1xZ found the pages of a package merged at 15:30Z
+# answering 404 and spent several reads establishing that the publish-after-merge task simply had not run
+# yet (it deploys at about :31). One read-only ls-remote answers it: is main ahead of the commit live.json
+# records as deployed? Pages added by the newer commits are then expected to 404 until that task runs.
+try:
+    L = json.load(open("ops/live.json"))
+    head = (git("ls-remote", "origin", "refs/heads/main").split() or [""])[0]
+    out["deploy"] = {"main_head": head[:7], "live_main": (L.get("main") or "")[:7],
+                     "live_published_utc": L.get("published_utc"),
+                     "main_ahead_of_live": bool(head) and head != L.get("main"),
+                     "read": "main_ahead_of_live true: pages from the newer merges 404 until 'ESCG publish after merge' deploys "
+                             "(it has run at about :31 past the hour after a merge); not a site defect on its own"}
+except Exception as e:
+    out["deploy"] = {"error": str(e)[:120]}
+out["not_visible_here"] = "Gmail, Search Console beyond the payload, the live site itself, open PR states: check those that your work needs"
 print(json.dumps(out, indent=1, ensure_ascii=False))

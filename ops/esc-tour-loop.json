@@ -39134,19 +39134,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdE2FbEqeQPVn2kYZy",
-   "utc": "2026-12-20T16:08Z",
+   "utc": "2026-12-20T16:11Z",
    "since_utc": "2026-12-20T15:57Z",
    "stock_ready_start": 106,
-   "productive_min": 11,
+   "productive_min": 12,
    "deliverables": [
     "pr:#427 e297278",
     "verification:ops/reviews/live/assisted-living-money-runs-out-illinois.md",
-    "correction:#443 905a3d5"
+    "correction:#443 905a3d5",
+    "lab:operations built packet:ops/tools/since_last.py"
    ],
    "time_s": {
-    "tasks": 717
+    "tasks": 717,
+    "planning": 86,
+    "lab": 40
    },
-   "mark_utc": "2026-12-20T16:08:57Z"
+   "mark_utc": "2026-12-20T16:11:03Z"
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
@@ -49202,10 +49205,10 @@
     ],
     "owner_open": 33,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-20T12:32Z",
-    "last_plan_result": "20 Dec 12:3xZ: Northbrook built this session (PR #440, verified). Ledger TOWN-PAGES: 7 town pages built, 4 still unmerged (#417, #420, #421, #422), and the first Search Console reads are on 23 and 30 Dec. A further town page before those reads would add pages ahead of the evidence the strategy is w…",
+    "last_planned_utc": "2026-12-20T16:10Z",
+    "last_plan_result": "20 Dec 16:1xZ: since 12:32Z the one new build item (IDHS TTY correction) is done as #443 with reader verification; #427 freed (ACQ-1452). No Search Console read newer than 19 Dec 15:31Z, no new public question; 4 build PRs unshipped wait on the next cut. Nothing passes the gate on the same evidence.",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSew7ZzrT2xtDGvSWV5"
+    "last_plan_run": "cse_014eaiSdE2FbEqeQPVn2kYZy"
    },
    {
     "id": "publish",
@@ -49286,9 +49289,9 @@
     ],
     "owner_open": 6,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-20T12:33Z",
-    "last_plan_result": "20 Dec 12:4xZ: the monitor's 08:58Z site checks were 4/4 200. This session ran the repository suites on main plus PR #440 (test.js 837/837, check-guides 9744/0); check-citations failures are bot blocks (403/000) on pages quotecheck reads. Unshipped: none due. #384 refreshed clean (ACQ-1439). No def…",
-    "last_plan_run": "cse_014eaiSew7ZzrT2xtDGvSWV5"
+    "last_planned_utc": "2026-12-20T16:10Z",
+    "last_plan_result": "20 Dec 16:1xZ: new evidence since 12:33Z is the #442 merge (main d8b03b6, 15:30Z). Live sitemap 124 URLs, all 200; main has 133: the 9 new pages 404 live because the publish-after-merge task deploys at :31 (live.json last 19 Dec 16:31Z), not a defect. Nothing for the lane until the deploy is live; …",
+    "last_plan_run": "cse_014eaiSdE2FbEqeQPVn2kYZy"
    },
    {
     "id": "conversion",
@@ -49728,6 +49731,8 @@
    }
   ],
   "log": [
+   "2026-12-20T16:10Z build +0: 20 Dec 16:1xZ: since 12:32Z the one new build item (IDHS TTY correction) is done as #443 with reader verification; #427 freed (ACQ-1452). No Search Console rea…",
+   "2026-12-20T16:10Z technical +0: 20 Dec 16:1xZ: new evidence since 12:33Z is the #442 merge (main d8b03b6, 15:30Z). Live sitemap 124 URLs, all 200; main has 133: the 9 new pages 404 live becau…",
    "2026-12-20T15:27Z distribution +0: 20 Dec 15:3xZ: Gmail 24h: no reply or tour request; scoreboard outcomes 28d unchanged (facebook 34 visitors); ACQ-848 still waits on the supervising session's …",
    "2026-12-20T15:27Z partnerships +0: 20 Dec 15:3xZ: Gmail last 24h rechecked: 0 organization replies, 0 tour requests (only a Workspace notice and the 19 Dec Search Console mail); ACT map items an…",
    "2026-12-20T14:28Z search +0: 20 Dec 14:3xZ: no Search Console read newer than 19 Dec 15:31Z (the launch data carries the older 16 Dec read). Local-intent gaps in it (dementia care evanston…",
@@ -49765,9 +49770,7 @@
    "2026-12-19T17:45Z partnerships +0: Looked at: outcomes 28d (42 org replies, 2 live placements), ledger ANSWER-TO-PLACEMENT (reads due 24 and 26 Dec), map items with ACT (none open), today's comp…",
    "2026-12-19T16:24Z partnerships +0: 19 Dec 16:5xZ: no organisation answer since the 16:18Z pass (ACQ-1393 became PR #428); verify-our-line emails for Wilmette, Glenview, Lincolnwood and Rogers Pa…",
    "2026-12-19T16:24Z search +0: 19 Dec 16:5xZ: no Search Console read newer than the 15:38Z pass's (20 Nov-17 Dec), already put through the gate at 15:38Z and 16:18Z; the search-console sweep…",
-   "2026-12-19T16:24Z distribution +0: 19 Dec 16:5xZ: no scoreboard row newer than the 08:43Z monitor; FB-LINK-POSTS still exhausted-market with its reopen condition (a new town page live: #417 #420…",
-   "2026-12-19T16:24Z technical +0: 19 Dec 16:5xZ: no new evidence since the 14:58Z full crawl (sitemap 123 all 200, 190 internal links 200); the one technical item found this session, #423 left …",
-   "2026-12-19T16:24Z publish +0: 19 Dec 16:5xZ: every ops/reviews packet with a publish-ready verdict checked against main's _dist: all live, or in an open review PR (#384 #397 #398 #404 #417 …"
+   "2026-12-19T16:24Z distribution +0: 19 Dec 16:5xZ: no scoreboard row newer than the 08:43Z monitor; FB-LINK-POSTS still exhausted-market with its reopen condition (a new town page live: #417 #420…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -70516,10 +70519,10 @@
      "marker": null
     },
     "operations": {
-     "last_utc": "2026-12-19T16:24Z",
-     "run": "cse_014eaiSbAmVTEHoTwGd3NgvX",
+     "last_utc": "2026-12-20T16:11Z",
+     "run": "cse_014eaiSdE2FbEqeQPVn2kYZy",
      "project": null,
-     "result": "19 Dec, lens operations. Yesterday's and today's change judged: the re-cut row (#426) and its follow-on #427 worked (both mergeable clean, verified), keep. The habit that cost most this session: a stuck pull request already replaced by a verified re-cut (#427 for #423) was queued again because the earlier session skipped step (5) of RE-CUT ON MAIN and the helper cannot see the replacement; this session wrote and then withdrew a wrong verdict. Fixed the record (423 into package/superseded, out of package/out) and wrote ops/improve/proposals/2026-12-19-unshipped-knows-recut-prs.md for the super…",
+     "result": "Lens operations, 20 Dec 16:2xZ. Judged yesterday's change first: ops/tools/since_last.py (18 Dec) KEEP - run this session it showed at once the supervisor's #427 decision and the package correction, the two tasks this session finished. Efficiency 19 Dec 16:10Z to 20 Dec 16:10Z: 32 sessions, median 3 min, 28 under 30 min, 26 no-worthwhile-work, 27 empty lab sprints; status read via digest. The biggest cost (sessions that start, re-derive that nothing moved, and close) already has two proposals waiting with the supervising session (2026-12-18-since-last-digest, 2026-12-19-stock-due-when-every-c…",
      "marker": null
     },
     "model": {
@@ -70531,6 +70534,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-20T16:11Z",
+     "run": "cse_014eaiSdE2FbEqeQPVn2kYZy",
+     "lens": "operations",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/tools/since_last.py"
+     ],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "quick": false,
+     "result": "Lens operations, 20 Dec 16:2xZ. Judged yesterday's change first: ops/tools/since_last.py (18 Dec) KEEP - run this session it showed at once the supervisor's #427 decision and the package correction, the two tasks this session finished. Efficiency 19 Dec 16:10Z to 20 Dec 16:10Z: 32 sessions, median 3 min, 28 under 30 min, 26 no-worthwhile-work, 27 empty lab sprints; status read via digest. The biggest cost (sessions that start, re-derive that nothing moved, and close) already has two proposals waiting with the supervising session (2026-12-18-since-last-digest, 2026-12-19-stock-due-when-every-class-used-up); a third would repeat them, so none written. The cost this session met: about six reads to establish that 9 pages of package #442 (merged 15:30Z) answering 404 live meant the publish-after-merge task had not run yet (live.json main 544adc8, 19 Dec 16:31Z), not a defect. Built: since_last.py now prints deploy {main_head, live_main, main_ahead_of_live} from one read-only ls-remote. Tested 20 Dec: d8b03b6 ahead of 544adc8, true. Number it should move: reads spent on a pending deploy (about 6 to 1); undo: remove the deploy block."
+    },
     {
      "utc": "2026-12-20T15:28Z",
      "run": "cse_014eaiScz7qpJquHY251HH57",
@@ -71267,19 +71284,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lab look, lens objectives (Q1-4 local reach beyond one channel; diagnosis play (a) the next ground), 17 Dec 2026 23:0x-23:2xZ, session cse_014eaiSdsmswkK8VLdPoXVmF. Question: after Skokie, Morton Grove/Niles, Wilmette and Glenview, which ground next to Evanston has families and no neutral first-call page, and is it unwritten for the operator's stock? Sources read today: chicago.gov/city/en/depts/fss/provdrs/senior.html and .../senior/svcs/regional_senior_centers.html (by curl with a browser user agent; the web-fetch tool gets 403): Senior Services Information and Assistance 312-744-4016, Northeast (Levy) Regional Senior Center 2019 W. Lawrence 312-744-0784; cje.net/caremanagement (773.508.1000, 60+); chipublib.org/locations/121 (Rogers Park branch, no homebound service shown); lincolnwoodil.org/270/Social-Services (village social worker, Rescue Rangers); search results for 'Rogers Park senior services' and 'West Ridge senior services Chicago' (chicago.gov, home-care sellers, aplaceformom.com, juf.org, homeinstead.com: no neutral local page). Records: pool-check of 17 north-side domains, NEXT.md (Rogers Park News rota hol-rp-1223/1230), growth.json fb_group_candidates (empty). Candidates weighed: 1. Who-to-call page for Rogers Park and West Ridge (Chicago), about 130,000 people at Evanston's border, Chicago's own system (DFSS is the Area Agency on Aging): ACT, queued as ACQ-1308 behind Wilmette and Glenview (three new guides a day; 17 Dec used). 2. Stock for 22 Dec (short by 7) from north-side organisations: cje.net shipped, indoamerican.org withdrawn, 49thward held, ward50 no route, jcfs/juf/northsidecommunityresources screened no fit; the 10 'new' domains are chambers, business groups, a university and the library system without a role address or an older-adult tie on record: not padded, no batch. 3. Lincolnwood page: no senior page of its own; Niles Township services already on the Skokie page: drop. 4. Rogers Park Facebook group: already in the rota (hol-rp-1223, hol-rp-1230): nothing new. Verdict: one test moved a real step (ACQ-1308, a page for the largest unserved population next to Evanston, with a true reason for verify-our-line emails to the Chicago keepers it names once live); nothing else worth building now."
-    },
-    {
-     "utc": "2026-12-17T22:30Z",
-     "run": "cse_014eaiSdXL4rPPnGvzMiJEtK",
-     "lens": "competitors",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1307"
-     ],
-     "beyond_cadence": true,
-     "minutes": 2,
-     "result": "Lab look, 17 Dec 2026 (session cse_014eaiSdXL4rPPnGvzMiJEtK). The suggested lens (competitors) was left for a better question. ops/research/competitor-post-click-steps-2026-12-14.md and december-tour-reasons-2026-12-14.md already record four empty looks on it: every practice that fits inside the limits is already live. Instead I took play (a) of strategy/diagnosis (17 Dec): the next town after Skokie (live), Morton Grove (PR #387) and Wilmette (ACQ-1303, 18 Dec). Sources read today: glenview.il.us/625/Senior-Services; glenviewparks.org East Wing Senior Center; northfieldtownship.com/financial-assistance and its home page; mainetown.com general_assistance and its home page; glenviewpl.org/outreach and community-resources; nssc.org; glenview.il.us/596/Fire-Department. glenview.il.us/departments/human-services returned 404. Candidates weighed: (1) Glenview who-to-call page. It passes: six official services, each from its own page, a village page that already lists outside resources (a later verify-our-line target), and no Glenview page on main. Queued as ACQ-1307 for 18 Dec 12:00Z (today's three-page cap is used). (2) A Glenview stock batch to the six keepers now. Not now: verify-our-line needs our line live first; the email goes out after the page merges. (3) Northbrook or Niles next. Not looked at yet: one town at a time, after Wilmette and Glenview are read. Verdict: one build task queued with official evidence. Nothing else built: the page cap is used and the stock for the next sending days is at 146 of 150."
     }
    ],
    "lenses": [
@@ -71430,9 +71434,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 16,
-    "empty_minutes": 7,
-    "last_utc": "2026-12-20T15:28Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-20T16:11Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
