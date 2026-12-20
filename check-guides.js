@@ -457,9 +457,16 @@ check("Evanston section: the example sits right after the starting-price paragra
    IDPH's lookup, so the state's list page names Trulee Evanston as one row
    of four. Still exactly these two guides, and never the guides index or
    the home page. */
-check("only the cost guide and the state's licensed list name Trulee Evanston",
+/* 19 Dec 2026 (ESCG worker ACQ-1416, Line D review 6, draft review pull
+   request): the page of the state's record for the establishment at 1815
+   Norwood Court names Trulee Evanston. Still an exact list, now of three
+   guides; the guides index and the home page still may not name it, so that
+   page's slug, h1 and card give the address, not the name. The owner's merge
+   is the approval; to drop it, restore the two-guide list and remove the
+   page. */
+check("only the cost guide, the state's licensed list and the 1815 Norwood Court record page name Trulee Evanston",
   SLUGS.filter((s) => /trulee/i.test(page[s])).sort().join(",") ===
-    "assisted-living-cost-illinois,licensed-assisted-living-evanston-idph-list" &&
+    "assisted-living-cost-illinois,licensed-assisted-living-evanston-idph-list,norwood-court-evanston-state-record" &&
   !/trulee/i.test(indexPage) && !/trulee/i.test(read(path.join(DIST, "index.html"))));
 check("Evanston section: says no Evanston median is published",
   evLc.indexOf("no survey we know of publishes an assisted living median for evanston") !== -1);

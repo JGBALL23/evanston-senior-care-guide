@@ -228,6 +228,11 @@ SRC = {
                       'https://hfs.illinois.gov/medicalproviders/medicaidreimbursement/supportivelivinging.html'),
     "idph_llcs_lookup": ('Illinois Department of Public Health \u2014 Facility Lookup (Assisted Living/Shared Housing Establishment), read 5 Dec 2026',
                          'https://llcs.dph.illinois.gov/s/facility-lookup'),
+    # Line D review 6 (19 Dec 2026): the lookup as read for the community pages.
+    "idph_llcs_lookup_1219": ('Illinois Department of Public Health \u2014 Facility Lookup (Assisted Living/Shared Housing Establishment), read 19 Dec 2026',
+                              'https://llcs.dph.illinois.gov/s/facility-lookup'),
+    "ilga_alsha_40": ('Illinois General Assembly \u2014 210 ILCS 9/40, Assisted Living and Shared Housing Act: Probationary licenses',
+                      'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K40.html'),
     "idph_al_div": ('Illinois Department of Public Health \u2014 Assisted Living',
                     'https://dph.illinois.gov/topics-services/health-care-regulation/assisted-living.html'),
     # 2026-11-06, the independent-living guide's Evanston section. Each page
@@ -25985,6 +25990,47 @@ GUIDES = [
             ]),
         ],
     },
+    # Line D review 6 (ledger COMMUNITY-NAME; owner, 19 Dec 2026: "Prepare the
+    # widened Line D community comparison pages for my review before
+    # publication."). ESCG worker ACQ-1416, cse_014eaiSdUMUTKoYwk78kDmwj.
+    # IDPH Facility Lookup read 19 Dec 2026. No rating, review or adjective.
+    {
+        "slug": "norwood-court-evanston-state-record",
+        "reviewed": "2026-12-19",
+        "bridge": ("A license record tells you a community may operate and when the "
+                   "state last surveyed it. It cannot tell you whether its care fits "
+                   "your parent."),
+        "title": "Trulee Evanston: The State's License Record",
+        "h1": "What does the state's license record show for the assisted living at 1815 Norwood Court, Evanston?",
+        "desc": "IDPH's license record for Trulee Evanston, read 19 Dec 2026: a probationary license after a change of licensee, units, dementia program, surveys.",
+        "intent": "1815 norwood court evanston assisted living license / complaints / inspection",
+        "answer": ("<strong>Trulee Evanston is an Assisted Living/Shared Housing Establishment licensed by the Illinois Department of Public Health.</strong> This page gives what IDPH&rsquo;s licensing lookup showed for it on 19 December 2026, field by field, and the dates of the annual licensure surveys on its record. It does not rank, rate or recommend it, and the lookup itself is always the current record."),
+        "sources": srcs("idph_llcs_lookup_1219", "idph_al_div", "ilga_alsha_40", "ilcs_al_110", "iac_al_1020", "ilcs_alz_15"),
+        "body": [
+            ("The license record, field by field", [
+                "<p>Read from IDPH&rsquo;s Facility Lookup, facility type Assisted Living/Shared Housing Establishment, on 19 December 2026. The record also names an administrator; a person&rsquo;s name is not copied here.</p>",
+                "<ul class=\"res__list\"><li><strong>Name on the record:</strong> Trulee Evanston</li><li><strong>Address:</strong> 1815 Norwood Court, Evanston, IL 60201</li><li><strong>Facility type:</strong> Assisted Living/Shared Housing Establishment</li><li><strong>Facility status:</strong> Active</li><li><strong>Licensee:</strong> Evanston Opco 1 LLC</li><li><strong>License status:</strong> Probationary</li><li><strong>Current license:</strong> November 1, 2026 to February 28, 2027</li><li><strong>Units:</strong> 0 permanent; 127 floating; 33 Alzheimer&rsquo;s; 0 independent</li><li><strong>Alzheimer&rsquo;s Special Care Program:</strong> Yes</li></ul>",
+                "<p><strong>What &ldquo;Probationary&rdquo; means here.</strong> Illinois&rsquo;s Assisted Living and Shared Housing Act says the Department issues a probationary license when an applicant has not been licensed under the Act before, or the establishment is not yet in operation, and it meets the licensure requirements; &ldquo;A probationary license shall be valid for 120 days unless sooner suspended or revoked.&rdquo; In the last 30 days the Department reviews the establishment and, if it meets the requirements, issues a license; one renewal of up to 120 days is possible where it has made substantial progress. The lookup lists this establishment twice under the same name and address: the record above, and an earlier record with the licensee Trulee Evanston and the facility status &ldquo;Inactive - CHOW&rdquo;, as can happen after a change of ownership. Both records list the same surveys.</p>",
+            ]),
+            ("Annual licensure surveys on the record", [
+                "<p>The record&rsquo;s Surveys tab lists each survey by its exit date and type. These are the surveys whose type includes &ldquo;Annual Licensure Only&rdquo;, newest first:</p>",
+                "<ul class=\"res__list\"><li>February 4, 2026</li><li>April 2, 2025</li><li>May 2, 2024</li><li>April 20, 2023</li></ul>",
+                "<p>All four were made before the current licensee&rsquo;s license began on November 1, 2026, so none of them surveyed the establishment under its current licensee.</p>",
+            ]),
+            ("Where IDPH publishes findings, and what it shows here", [
+                "<p>The same tab lists other surveys too, such as investigations of incidents the establishment reported and of complaints, and for some surveys it offers a document to view, labelled &ldquo;View 2567&rdquo;. This page does not list, count or summarize them: they need context a page like this cannot give. Open the record yourself, choose the Surveys tab, and read each report in full.</p>",
+                "<p>The law calls for an unannounced state visit to each assisted living establishment every year. Illinois rules also require the establishment to make its most recent survey results, and any statement of correction still in effect, available for review. The rule is written for residents, so a community may not have to show a family before move-in; ask anyway, and ask how each finding was corrected. <a href=\"/guides/check-illinois-inspection-records/\">How to check an Illinois care community&rsquo;s inspection record</a> explains the steps.</p>",
+            ]),
+            ("What the record cannot tell you", [
+                "<p>The record does not show prices, whether an apartment is free, how many staff are on duty at night, how care is planned, or what residents and families think. Memory care is not a separate license: the record says only whether there is an approved Alzheimer&rsquo;s Special Care Program and how many units it lists.</p>",
+                "<p>The author of this guide works at Westminster Place, another Evanston community, and receives no referral fees from Westminster Place. This page does not rank, rate or recommend Trulee Evanston or any other community; it gives the state&rsquo;s record, as <a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the state&rsquo;s list of licensed assisted living in Evanston</a> does for all four Evanston establishments.</p>",
+            ]),
+            ("Questions to ask on a visit", [
+                "<ul class=\"res__list\"><li>What is each part of this campus licensed as, and under which name is it on the state&rsquo;s lookup?</li><li>May we see your most recent state survey results and any statement of correction still in effect?</li><li>For memory care: may we see the written disclosure of your dementia program, including staffing, activities and costs?</li><li>What would make a resident have to move out, and how much notice is given?</li><li>What does the contract say my parent will pay, and what changes the price?</li></ul>",
+                "<p>Take the <a href=\"/#tour\">twelve questions to ask on a tour</a> as well; they cover what no state record does.</p>",
+            ]),
+        ],
+    },
     {
         "slug": "elderly-parent-depressed-wont-get-help-illinois",
         "bridge": ("Getting your parent to a doctor is one question; whether "
@@ -27861,7 +27907,9 @@ RELATED = {
     # complaint guide here (the complaint guide keeps four other inbound links).
     "check-illinois-inspection-records": [
         "parent-nursing-home-assisted-living-closing-illinois",
-        "illinois-assisted-living-involuntary-move-out",
+        # 19 Dec 2026 (ESCG worker ACQ-1416): the community page replaces the
+        # involuntary move-out guide (keeps 9 inbound).
+        "norwood-court-evanston-state-record",
         # 2026-12-03 (ESCG worker, ACQ-393): the move-in steps guide replaces
         # the memory care guide here (memory care keeps 5 inbound).
         # 5 Dec 2026 (ESCG worker ACQ-444): the state's list of licensed
@@ -28295,10 +28343,16 @@ RELATED = {
     # here (it keeps six other inbound links).
     # 13 Dec 2026 (ESCG worker ACQ-939): the LGBTQ parent guide replaces
     # illinois-memory-care-assisted-living here (it keeps six other inbound links).
+    "norwood-court-evanston-state-record": [
+        "licensed-assisted-living-evanston-idph-list",
+        "check-illinois-inspection-records",
+        "illinois-memory-care-assisted-living"],
     "licensed-assisted-living-evanston-idph-list": [
         "check-illinois-inspection-records",
         "lgbtq-parent-assisted-living-illinois",
-        "assisted-living-medication-help-illinois"],
+        # 19 Dec 2026 (ESCG worker ACQ-1416, Line D review 6): the community
+        # page replaces the medication guide (keeps 2 inbound).
+        "norwood-court-evanston-state-record"],
     # 6 Dec 2026 (ESCG worker ACQ-484): named from the money-runs-out guide
     # (replacing the Supportive Living guide, which keeps 4 inbound) and the
     # life insurance guide (replacing Medicaid long-term care, which keeps 7).
@@ -29476,6 +29530,10 @@ CARDS = {
         "Medicare's own rules say no to grab bars and stair lifts. What a Medicare Advantage "
         "plan may cover, what the VA's HISA grant pays, and where to ask in "
         "Illinois."),
+    "norwood-court-evanston-state-record": (
+        "Checking a community",
+        "The state's record for the assisted living at 1815 Norwood Court",
+        "IDPH's license record field by field, what a probationary license means, and the annual licensure surveys on record."),
     "licensed-assisted-living-evanston-idph-list": (
         "Checking a community",
         "Which assisted living is licensed in Evanston?",
