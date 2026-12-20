@@ -581,32 +581,6 @@
    "found_utc": "2026-12-20T00:37Z"
   },
   {
-   "id": "ACQ-1437",
-   "task": "AFFORDABLE SENIOR BUILDINGS IN EVANSTON (experiment, live-page improvement). In a clone of main, add to the live guide independent-living-evanston, in its 'If market-rate independent living is out of reach' item, the income-restricted senior buildings with an Evanston address from HUD's Multifamily Assisted record and the Housing Authority of Cook County's own pages (register: ops/research/evanston-community-register-2026-12.md: Ebenezer Primm Towers 1001 Emerson St, Section 8 elderly; Jacob Blake Manor 1615 Emerson St, Section 202; Evanston Senior Redevelopment 1900 Sherman Ave / 2300 Noyes Ct, 62+ and disability preference; Ann Rainey Apartments 1011 Howard St, 62+), each re-read the day of the build, with who qualifies and how each takes applications as its own page or HUD says, alphabetical, no ranking, no prices other than the stated rent rule. Review PR from claude/<name> against main under ANNEX build (Improve, live page), quotecheck, five checks, independent reader. If the build session judges that naming buildings belongs to the owner's open line-D/hub question (ACQ-1435), stop and record that as needs-owner instead.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:affordable-senior-buildings-evanston",
-   "priority": 2,
-   "evidence": "Lab look 20 Dec 2026 (local-seo lens): first page for 'senior apartments evanston il' and 'low income senior housing evanston' is listing sites and directories; the City's resource guide found is dated 2017 and lists two buildings; HACC has only per-building pages; evanstonseniorcareguide.com absent. Register of 20 Dec: 4 subsidized senior buildings; live guide independent-living-evanston names none by name (one HACC building described).",
-   "expected_tour_acquisition_value": "families of low-income parents searching for senior apartments reach a current, complete local list; a page the Evanston Public Library housing directory (epl.org community-organizations-directory, housing) could reasonably link; trust for the guide's other pages",
-   "impact": 3,
-   "confidence": 2,
-   "effort": 2,
-   "executor": "worker (review pull request against main; never merged by the worker)",
-   "done_when": "review PR open with the four buildings sourced and dated, checks passing, reader verified; or a needs-owner verdict recorded",
-   "experiment": {
-    "hypothesis": "A current, sourced list of Evanston's subsidized senior buildings answers a weak first page and draws search visitors and a local link.",
-    "test": "Add the list to the live independent-living-evanston guide by review PR.",
-    "metric": "Search Console impressions and clicks for queries containing 'senior apartments' or 'senior housing' with 'evanston', and visits to the guide.",
-    "read_when": "6 weeks after the merge",
-    "stop_rule": "Under 20 impressions for those queries 8 weeks after the merge: no further work on this angle."
-   },
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-20T00:48Z"
-  },
-  {
    "id": "ACQ-1438",
    "task": "RECONCILE TWO OF OUR OWN READS (life care permit list). Draft #438 (life-plan-communities-evanston, corrected 19 Dec 23:23Z) says IDPH's Life Care Facilities page links a list of permit holders 'modified October 2021' that includes The Mather, Three Crowns Park and Westminster Place. The register of 20 Dec (ops/research/evanston-community-register-2026-12.md) says that page publishes no permit-holder list and that the only roster found is IDPH's update of July 2012. Both cannot be right. Open IDPH's Life Care Facilities Program page today; record whether it links a list, that document's address and the date the document itself carries. Then correct whichever is wrong: the register's two files, or #438 (one commit, one reader's verification, one line in ops/reviews/owner/life-plan-communities-evanston.md). #438 stays a draft and excluded.",
    "workstream": "search",
@@ -37648,6 +37622,50 @@
    },
    "lesson": "IDPH life care permits have no public current list; a hub page cannot cite it.",
    "done_utc": "2026-12-20T00:46Z"
+  },
+  {
+   "id": "ACQ-1437",
+   "task": "AFFORDABLE SENIOR BUILDINGS IN EVANSTON (experiment, live-page improvement). In a clone of main, add to the live guide independent-living-evanston, in its 'If market-rate independent living is out of reach' item, the income-restricted senior buildings with an Evanston address from HUD's Multifamily Assisted record and the Housing Authority of Cook County's own pages (register: ops/research/evanston-community-register-2026-12.md: Ebenezer Primm Towers 1001 Emerson St, Section 8 elderly; Jacob Blake Manor 1615 Emerson St, Section 202; Evanston Senior Redevelopment 1900 Sherman Ave / 2300 Noyes Ct, 62+ and disability preference; Ann Rainey Apartments 1011 Howard St, 62+), each re-read the day of the build, with who qualifies and how each takes applications as its own page or HUD says, alphabetical, no ranking, no prices other than the stated rent rule. Review PR from claude/<name> against main under ANNEX build (Improve, live page), quotecheck, five checks, independent reader. If the build session judges that naming buildings belongs to the owner's open line-D/hub question (ACQ-1435), stop and record that as needs-owner instead.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:affordable-senior-buildings-evanston",
+   "priority": 2,
+   "evidence": "Lab look 20 Dec 2026 (local-seo lens): first page for 'senior apartments evanston il' and 'low income senior housing evanston' is listing sites and directories; the City's resource guide found is dated 2017 and lists two buildings; HACC has only per-building pages; evanstonseniorcareguide.com absent. Register of 20 Dec: 4 subsidized senior buildings; live guide independent-living-evanston names none by name (one HACC building described).",
+   "expected_tour_acquisition_value": "families of low-income parents searching for senior apartments reach a current, complete local list; a page the Evanston Public Library housing directory (epl.org community-organizations-directory, housing) could reasonably link; trust for the guide's other pages",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (review pull request against main; never merged by the worker)",
+   "done_when": "review PR open with the four buildings sourced and dated, checks passing, reader verified; or a needs-owner verdict recorded",
+   "experiment": {
+    "hypothesis": "A current, sourced list of Evanston's subsidized senior buildings answers a weak first page and draws search visitors and a local link.",
+    "test": "Add the list to the live independent-living-evanston guide by review PR.",
+    "metric": "Search Console impressions and clicks for queries containing 'senior apartments' or 'senior housing' with 'evanston', and visits to the guide.",
+    "read_when": "6 weeks after the merge",
+    "stop_rule": "Under 20 impressions for those queries 8 weeks after the merge: no further work on this angle."
+   },
+   "score": 3.0,
+   "status": "dropped",
+   "found_utc": "2026-12-20T00:48Z",
+   "result": "Not built: the evidence did not hold up on citable sources (read 20 Dec 2026). Only two of the four buildings have a page on an allowed host, and the register's facts for them differ from those pages. Ann Rainey Apartments (thehacc.org): 62 or older, 30% of income, no available units; the guide already describes it unnamed. Evanston Senior Redevelopment (two HACC pages, Perlman and Walchirk): no street address, no 62+ rule and no disability preference stated; the pages say HACC's Affordable Communities house persons 18 and older, so presenting them as senior buildings is not supported by the source. Ebenezer Primm Towers and Jacob Blake Manor: no page on thehacc.org, hud.gov or cityofevanston.org; only a row in the City's 2025 Housing Gap Analysis table (name and unit count). A list of four sourced buildings cannot be written honestly from these, and a two-name list adds little to the item the guide already has. Register lines for these buildings need correcting (addresses and 62+ for Evanston Senior Redevelopment are not on HACC's pages).",
+   "verdicts": [
+    "DROP: evidence did not hold up on allowed hosts"
+   ],
+   "sources": [
+    "https://www.thehacc.org/property/ann-rainey-apartments/",
+    "https://thehacc.org/property/evanston-senior-redevelopment-jane-r-perlman-apartments-evanston/",
+    "https://thehacc.org/property/evanston-senior-redevelopment-victor-walchirk-apartments-evanston/",
+    "https://www.thehacc.org",
+    "cityofevanston.org Housing Gap Analysis Final Report (Sept 2025)"
+   ],
+   "lesson": "A register line built from search snippets is not a source: re-read each fact on an allowed host before queueing a build on it.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "ACQ-1437"
+   },
+   "done_utc": "2026-12-20T00:52Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -37658,7 +37676,7 @@
   "picked": "ACQ-1433 done, ACQ-1434 done, ACQ-1436 done, ACQ-1437 ready (added)",
   "why": "Worked: Evanston community register (16 communities, table against #439) and #432 phone layout reader-verified; experiment ACQ-1437 queued; stopped: context-full; resume: next session builds ACQ-1437"
  },
- "last_verified_action": "ACQ-1433 done 2026-12-20T00:46Z: Register written: ops/research/evanston-community-register-2026-12.md and .json. 16 distinct communities with an Evanston address: 8 CMS nursing homes (read 20…",
+ "last_verified_action": "ACQ-1437 dropped 2026-12-20T00:52Z: Not built: the evidence did not hold up on citable sources (read 20 Dec 2026). Only two of the four buildings have a page on an allowed host, and the register'…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38718,9 +38736,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScoNvhEKbj5Guhy8E1",
-   "utc": "2026-12-20T00:49Z",
+   "utc": "2026-12-20T00:52Z",
    "since_utc": "2026-12-20T00:49Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "productive_min": 0,
+   "deliverables": [
+    "verdict:ACQ-1437"
+   ],
+   "time_s": {
+    "tasks": 202
+   },
+   "mark_utc": "2026-12-20T00:52:22Z"
   },
   "monitor": {
    "last_utc": "2026-12-19T20:43Z"
