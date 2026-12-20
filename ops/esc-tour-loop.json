@@ -593,6 +593,24 @@
    "not_before_utc": "2026-12-21T15:40Z",
    "waiting_for": "Package PR #442 to merge (open, unmerged at 14:27Z; the package record says #429 and #440 are cut again on main after this merge, since both conflict with it in check-guides.js and _dist/sourcing). Cut both IN A ROW on main once #442 is in main.",
    "note_recheck": "20 Dec 15:3xZ (cse_014eaiScz7qpJquHY251HH57): recheck: package PR #442 still open and unmerged (also #430, #431), so the condition is not met; postponed 24 h (1st postponement)."
+  },
+  {
+   "id": "ACQ-1457",
+   "task": "GATE 2 OF THE SENDER TRANSITION, CHECK IN THIS SESSION (owner, 20 Dec 2026 16:43Z: \"Verify that the worker and operator can monitor both inboxes before completing the transition.\"). (1) Look whether your tools include a SECOND set of Gmail tools whose description reads 'Account address:' followed by an address on the guide's own domain (tool names mcp__Gmail_<id>__...; a tool search for 'Gmail' lists every Gmail tool you have). (2) If yes: run ONE read-only search there (query newer_than:3d, view THREAD_VIEW_METADATA_ONLY) and record 'GATE 2 PASSED <utc>: the worker reads the domain mailbox (<N> threads in 3 days)'. If no: record 'GATE 2 NOT PASSED <utc>: the worker task has no tools for the domain mailbox; only the owner can turn that connector on for the task ESCG Queue Worker (API)'. (3) Record it twice: in this task's done note, and appended to the 'applied' text of owner_decisions 2026-12-20T16:43Z (keep what the supervising session wrote there). Do not write the domain address itself anywhere. (4) If GATE 2 passed, every monitor pass from now on also reads the domain mailbox as owner_decisions 2026-12-20T16:43Z (4)(b) and (c) say. Read only: never send, draft, label, archive, mark or delete anything there.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "check:domain-mailbox-gate2",
+   "priority": 1,
+   "status": "ready",
+   "evidence": "owner_decisions 2026-12-20T16:43Z (its worker part was not run: the supervising session marked the entry applied at 16:58Z, before session cse_014eaiScFsrV77U9r56qqBoC); ops/operator/sender-transition.md, 'The gates'",
+   "expected_tour_acquisition_value": "none directly; it is his condition for moving outreach to the domain address and putting hello@ on the pages",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (one tool search and one read-only search; no page, no pull request)",
+   "done_when": "the result is in the done note and in the decision's 'applied' text",
+   "found_utc": "2026-12-20T17:24Z"
   }
  ],
  "completed": [
