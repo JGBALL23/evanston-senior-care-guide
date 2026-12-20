@@ -560,19 +560,20 @@
    "found_utc": "2026-12-20T00:37Z"
   },
   {
-   "id": "ACQ-1442",
-   "task": "Review parent-refuses-help-at-home-self-neglect-illinois under the review rules",
+   "id": "ACQ-1443",
+   "task": "Correct parent-refuses-help-at-home-self-neglect-illinois on drafts per ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md: the 4 required corrections (C1 to C3 scope: separate closure rule 4 from rule 5a; C4 the definition quotation ends at 'his or her own health'), the 2 small improvements and the 3 recommended additions, in ONE commit under ANNEX build Improve; then the independent reader checks the changed sentences. Not before 13:15Z (the 6 AM routine's drafts window).",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:parent-refuses-help-at-home-self-neglect-illinois",
+   "key": "correct:parent-refuses-help-at-home-self-neglect-illinois",
    "priority": 1,
-   "evidence": "drafts commit ed19372 (6 AM routine, 20 Dec 2026 12:14Z): new page, no packet",
-   "expected_tour_acquisition_value": "quality gate before publication",
+   "not_before_utc": "2026-12-20T13:15Z",
+   "evidence": "review packet of 20 Dec 2026 (ACQ-1442), verdict publish-ready after corrections",
+   "expected_tour_acquisition_value": "brings a new drafts page to publish-ready for the next publish batch",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md with its counts and verdict",
+   "done_when": "corrections committed on drafts, packet line 'Corrections applied', verify task added and run",
    "status": "ready",
-   "found_utc": "2026-12-20T12:42Z"
+   "found_utc": "2026-12-20T12:46Z"
   }
  ],
  "completed": [
@@ -37771,6 +37772,28 @@
    },
    "done_utc": "2026-12-20T12:32Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1442",
+   "task": "Review parent-refuses-help-at-home-self-neglect-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-refuses-help-at-home-self-neglect-illinois",
+   "priority": 1,
+   "evidence": "drafts commit ed19372 (6 AM routine, 20 Dec 2026 12:14Z): new page, no packet",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-20T12:42Z",
+   "result": "Independent reader (fresh agent, this session) reviewed parent-refuses-help-at-home-self-neglect-illinois at drafts ed19372. Quotations checked: 9 (8 found; 1 NOT FOUND because a PDF page footer splits the definition). Claims scope-checked: 23. Scope defects: 3: the guide merges the policy's closure rule 4 (never consents: one more face-to-face attempt, closed within the 30-day assessment) with rule 5a (withdrawn consent in a high- or medium-risk case: written contact information). Corrections required: 4, plus 2 small improvements and 3 recommended additions. Figures, the hotline, 711, the 1 Jun 2020 date and links all hold. Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md"
+   },
+   "done_utc": "2026-12-20T12:46Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -37781,7 +37804,7 @@
   "picked": "ACQ-1439 ready (added)",
   "why": "Worked: night monitor (site ok, 0 tour requests, 0 new replies; #384 dirty again -> ACQ-1439 queued); stopped: no-worthwhile-work; resume: 12:00Z window opens"
  },
- "last_verified_action": "ACQ-1441 done 2026-12-20T12:32Z: Independent reader (fresh agent, this session) checked every sentence commit 1c660a30 changed in northbrook-who-to-call (5 scope corrections and 4 recommended …",
+ "last_verified_action": "ACQ-1442 done 2026-12-20T12:46Z: Independent reader (fresh agent, this session) reviewed parent-refuses-help-at-home-self-neglect-illinois at drafts ed19372. Quotations checked: 9 (8 found; 1 …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38841,26 +38864,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSew7ZzrT2xtDGvSWV5",
-   "utc": "2026-12-20T12:43Z",
+   "utc": "2026-12-20T12:46Z",
    "since_utc": "2026-12-20T12:11Z",
    "stock_ready_start": 106,
-   "productive_min": 8,
+   "productive_min": 12,
    "deliverables": [
     "pr:#384 @ 7adfc17",
     "guide:PR #440 @ ac79da7b",
     "review_packet:ops/reviews/northbrook-who-to-call.md",
-    "verification:ops/reviews/northbrook-who-to-call.md; PR #440 @ 1c660a30"
+    "verification:ops/reviews/northbrook-who-to-call.md; PR #440 @ 1c660a30",
+    "review_packet:ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md"
    ],
    "time_s": {
-    "tasks": 1142,
+    "tasks": 1939,
     "planning": 111,
     "lab: nothing found": 70
    },
-   "mark_utc": "2026-12-20T12:33:03Z",
-   "current": {
-    "what": "ACQ-1442",
-    "since_utc": "2026-12-20T12:42Z"
-   }
+   "mark_utc": "2026-12-20T12:46:20Z"
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
