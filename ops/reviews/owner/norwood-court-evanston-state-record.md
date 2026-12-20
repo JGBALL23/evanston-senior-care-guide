@@ -18,4 +18,4 @@ State record (IDPH, 19 Dec 2026): Active; licensee Evanston Opco 1 LLC; license 
 - yes without the license-status line
 - no
 
-- 20 Dec 2026, 15:55Z (supervising session, in the owner's browser): the record's fields, the license dates (1 November 2026 to 28 February 2027, Probationary), the second record's status ('Inactive - CHOW') and the annual surveys of 4 February 2026, 2 April 2025 and 2 May 2024 read against IDPH's Facility Lookup: all match. Two items not read by me yet: the earlier record's licensee name and the survey of 20 April 2023.
+- 20 Dec 2026, between 15:38Z and 15:50Z (supervising session, in the owner's browser): the record's fields, the license dates (1 November 2026 to 28 February 2027, Probationary), the second record's status ('Inactive - CHOW') and the annual surveys of 4 February 2026, 2 April 2025 and 2 May 2024 read against IDPH's Facility Lookup: all match. Two items not read by me yet: the earlier record's licensee name and the survey of 20 April 2023.
