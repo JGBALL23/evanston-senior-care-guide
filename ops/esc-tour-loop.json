@@ -554,6 +554,40 @@
    "status": "blocked",
    "found_utc": "2026-12-20T13:46Z",
    "blocked": "Cause found: #427 prints the IDPH hotline in the form's own format inside a word-for-word quotation (\"800-252-4343\") while the sheet prints \"1-800-252-4343\"; tools/test_who_to_call_pdf.py (PHONE = (?:1-)?\\d{3}-\\d{3}-\\d{4}) compares the strings as written, so the same number reads as missing. The quotation cannot change, so the only fix is to the test (compare digits without a leading 1). That is a gate change: for the supervising session to decide, then a one-line test edit and the suites. #427 left out of the 20 Dec package."
+  },
+  {
+   "id": "ACQ-1450",
+   "priority": 1,
+   "status": "waiting_on_data",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "recut-pr:429",
+   "task": "Cut pull request #429 again from main so that its verified work can ship (RE-CUT ON MAIN: python3 ops/loopctl.py unshipped prints the method); several are stuck at once: IN A ROW (the method's last part), one branch and one review pull request for all of them",
+   "evidence": "controller/package/out of the cut of 2026-12-20T14:01Z: conflicts with the package in check-guides.js and _dist/sourcing (a gate file, so no union); cut again on main after th…",
+   "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of waiting unmerged; nothing new is researched or written",
+   "executor": "worker (research and preparation only)",
+   "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
+   "found_utc": "2026-12-20T14:27Z",
+   "not_before_utc": "2026-12-20T15:30Z",
+   "waiting_for": "Package PR #442 to merge (open, unmerged at 14:27Z; the package record says #429 and #440 are cut again on main after this merge, since both conflict with it in check-guides.js and _dist/sourcing). Cut both IN A ROW on main once #442 is in main."
+  },
+  {
+   "id": "ACQ-1451",
+   "priority": 1,
+   "status": "waiting_on_data",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "recut-pr:440",
+   "task": "Cut pull request #440 again from main so that its verified work can ship (RE-CUT ON MAIN: python3 ops/loopctl.py unshipped prints the method); several are stuck at once: IN A ROW (the method's last part), one branch and one review pull request for all of them",
+   "evidence": "controller/package/out of the cut of 2026-12-20T14:01Z: conflicts with the package in check-guides.js and _dist/sourcing (a gate file, so no union); cut again on main after th…",
+   "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of waiting unmerged; nothing new is researched or written",
+   "executor": "worker (research and preparation only)",
+   "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
+   "found_utc": "2026-12-20T14:27Z",
+   "not_before_utc": "2026-12-20T15:30Z",
+   "waiting_for": "Package PR #442 to merge (open, unmerged at 14:27Z; the package record says #429 and #440 are cut again on main after this merge, since both conflict with it in check-guides.js and _dist/sourcing). Cut both IN A ROW on main once #442 is in main."
   }
  ],
  "completed": [
@@ -39029,9 +39063,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSezQ2Ek6oVrB2diCkn",
-   "utc": "2026-12-20T14:27Z",
+   "utc": "2026-12-20T14:28Z",
    "since_utc": "2026-12-20T14:27Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "time_s": {
+    "tasks": 46,
+    "planning": 49
+   },
+   "mark_utc": "2026-12-20T14:28:35Z",
+   "current": {
+    "what": "plan:search",
+    "since_utc": "2026-12-20T14:28Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
@@ -49029,9 +49072,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-20T12:33Z",
-    "last_plan_result": "20 Dec 12:4xZ: DEMAND.md Open holds 2 worker topics of 18 Dec (lease before a care move; winter alone at home). The routine built a different topic today. No new Search Console query or public-question evidence since the 18 Dec entries. The winter topic is buildable under the 30-hour exception, but…",
-    "last_plan_run": "cse_014eaiSew7ZzrT2xtDGvSWV5"
+    "last_planned_utc": "2026-12-20T14:28Z",
+    "last_plan_result": "20 Dec 14:3xZ: DEMAND.md ## Open on drafts (44eef40) now holds 2 topics (lease before a move, winter alone; parent-refuses built 12:14Z), so one slot is free. Candidates from the Search Console query list in this run's launch data (read of 16 Dec; the 19 Dec read is newer and already used): every f…",
+    "last_plan_run": "cse_014eaiSezQ2Ek6oVrB2diCkn"
    },
    {
     "id": "search",
@@ -49054,9 +49097,9 @@
     ],
     "owner_open": 22,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-20T13:29Z",
-    "last_plan_result": "20 Dec 13:4xZ: no Search Console read newer than 19 Dec 15:31Z, already placed in ops/research/decision-search-map.md; its top gaps 1-3 wait on owner line D/Westminster Place presentation, 4 and 8 are in the package (#407, #429), 6 measure, 7 is ACQ-1399 (b) waiting on host pages; 9 (CCRC, 6 impres…",
-    "last_plan_run": "cse_014eaiSc2qmxS2FF3V693fL4"
+    "last_planned_utc": "2026-12-20T14:28Z",
+    "last_plan_result": "20 Dec 14:3xZ: no Search Console read newer than 19 Dec 15:31Z (the launch data carries the older 16 Dec read). Local-intent gaps in it (dementia care evanston il pos 90, alzheimer's care evanston il 86, memory care evanston il 73, assisted living evanston il 64) are the Evanston hub and line D pag…",
+    "last_plan_run": "cse_014eaiSezQ2Ek6oVrB2diCkn"
    },
    {
     "id": "technical",
@@ -49516,6 +49559,8 @@
    }
   ],
   "log": [
+   "2026-12-20T14:28Z search +0: 20 Dec 14:3xZ: no Search Console read newer than 19 Dec 15:31Z (the launch data carries the older 16 Dec read). Local-intent gaps in it (dementia care evanston…",
+   "2026-12-20T14:28Z demand +0: 20 Dec 14:3xZ: DEMAND.md ## Open on drafts (44eef40) now holds 2 topics (lease before a move, winter alone; parent-refuses built 12:14Z), so one slot is free. …",
    "2026-12-20T14:03Z partnerships +0: 20 Dec 14:0xZ: Gmail 24h: 0 new organization replies (the evidence this lane ranks on); ACT map items unchanged since the 12:26Z plan; R14 still WATCH until #3…",
    "2026-12-20T14:03Z distribution +0: 20 Dec 14:0xZ: rechecked since the 13:29Z plan: Gmail 24h holds no organization reply and no tour request (one Search Console milestone mail, 30 clicks, alread…",
    "2026-12-20T13:29Z search +0: 20 Dec 13:4xZ: no Search Console read newer than 19 Dec 15:31Z, already placed in ops/research/decision-search-map.md; its top gaps 1-3 wait on owner line D/We…",
@@ -49553,9 +49598,7 @@
    "2026-12-19T16:24Z technical +0: 19 Dec 16:5xZ: no new evidence since the 14:58Z full crawl (sitemap 123 all 200, 190 internal links 200); the one technical item found this session, #423 left …",
    "2026-12-19T16:24Z publish +0: 19 Dec 16:5xZ: every ops/reviews packet with a publish-ready verdict checked against main's _dist: all live, or in an open review PR (#384 #397 #398 #404 #417 …",
    "2026-12-19T16:23Z build +0: 19 Dec 16:5xZ: today's three new-guide pull requests (#420 Glenview, #421 Rogers Park-West Ridge, #422 Lincolnwood) already fill the three-a-day page limit; th…",
-   "2026-12-19T16:22Z conversion +0: 19 Dec 16:3xZ: outcomes 28d: 6 tour-form views, 5 assessment starts, 2 checklist opens, 0 inquiries; the owner's rule of 16 Dec holds form and assessment chang…",
-   "2026-12-19T16:22Z demand +0: 19 Dec 16:3xZ: DEMAND.md ## Open on drafts holds three topics (parent refuses help, lease before a move, winter alone), the limit; the qualifying placement-adv…",
-   "2026-12-19T16:18Z partnerships +0: Read state.json organisation answers P-em-* through 19 Dec. The one new answer (an organisation asking to be listed, 19 Dec) is already task ACQ-1393, worked t…"
+   "2026-12-19T16:22Z conversion +0: 19 Dec 16:3xZ: outcomes 28d: 6 tour-form views, 5 assessment starts, 2 checklist opens, 0 inquiries; the owner's rule of 16 Dec holds form and assessment chang…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
