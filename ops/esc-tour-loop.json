@@ -37635,10 +37635,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-20T00:14Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
-  "picked": "none",
-  "why": "Worked: search-demand lab look (Netlify referrers) empty, partnerships and distribution planned +0; stopped: no-worthwhile-work; resume: 01:00Z sweeps"
+  "utc": "2026-12-20T00:48Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Make API trigger; GSC payload of 16 Dec)",
+  "picked": "ACQ-1433 done, ACQ-1434 done, ACQ-1436 done, ACQ-1437 ready (added)",
+  "why": "Worked: Evanston community register (16 communities, table against #439) and #432 phone layout reader-verified; experiment ACQ-1437 queued; stopped: context-full; resume: next session builds ACQ-1437"
  },
  "last_verified_action": "ACQ-1433 done 2026-12-20T00:46Z: Register written: ops/research/evanston-community-register-2026-12.md and .json. 16 distinct communities with an Evanston address: 8 CMS nursing homes (read 20…",
  "last_stop": {
@@ -38699,27 +38699,125 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSf9tmJk8nQexXjtXhy",
-   "utc": "2026-12-20T00:48Z",
-   "since_utc": "2026-12-20T00:41Z",
-   "stock_ready_start": 106,
-   "deliverables": [
-    "pr:#432 c60e0ba",
-    "verification:ops/reviews/assisted-living-evanston.md",
-    "research_report:ops/research/evanston-community-register-2026-12.md"
-   ],
-   "time_s": {
-    "tasks": 304,
-    "planning": 61,
-    "lab: nothing found": 94
-   },
-   "mark_utc": "2026-12-20T00:48:39Z",
-   "productive_min": 4
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-19T20:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSf9tmJk8nQexXjtXhy",
+    "start_utc": "2026-12-20T00:41Z",
+    "end_utc": "2026-12-20T00:48Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (Make API trigger; GSC payload of 16 Dec)",
+    "time_by_kind": {
+     "tasks": 5,
+     "planning": 1,
+     "lab: nothing found": 2,
+     "close": 0
+    },
+    "helper": {
+     "calls": 33,
+     "chars": 79255,
+     "status_calls": 2,
+     "status_chars": 46996,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 6
+    },
+    "refused_by": {
+     "plan-done (annex not read)": 2,
+     "start (annex not read)": 1,
+     "ledger-set: True": 1,
+     "project-discover: True": 1,
+     "close: CONTEXT FULL AFTER 7 MINUTES Say in": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "review"
+     ],
+     "annex_chars": 16416
+    },
+    "outcome": "Worked: Evanston community register (16 communities, table against #439) and #432 phone layout reader-verified; experiment ACQ-1437 queued; stopped: context-full; resume: next session builds ACQ-1437",
+    "done": 3,
+    "changed": 6,
+    "tasks": "ACQ-1433 done, ACQ-1434 done, ACQ-1436 done, ACQ-1437 ready (added)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-20T02:33Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 4.5,
+    "budget_used_hours_7d": 17.8,
+    "productive_min": 4,
+    "deliverables": [
+     "pr:#432 c60e0ba",
+     "verification:ops/reviews/assisted-living-evanston.md",
+     "research_report:ops/research/evanston-community-register-2026-12.md"
+    ],
+    "stop_reason": "context-full",
+    "class": "continuing",
+    "stop": null,
+    "considered": "filled by: the 34,000-character Control-row procedure, the first status (45 KB, printed in parts), annexes keep, build, review and fallback, the 4,500-character reader brief built twice, four sub-agent reports (two register researches, the reader, the lab look) and both 7,000-character register research files read whole, plus #432's table HTML. Ready: ACQ-1433, ACQ-1434 (done), reader ACQ-1436 (done). Event waits ACQ-848, ACQ-1009, ACQ-1435 unchanged. Plan: search +0 and build +0 (top local gaps wait on owner line D; Medicare cluster already titled). Sweeps draft-review +0, publish-ready +0 (only draft page is in batch #384). Lab local-seo: one look, experiment ACQ-1437 added. Not taken: ot…",
+    "resume_when": "Now: ACQ-1437 is ready for a fresh session; then the asset-gaps sweep at 2026-12-20T02:33Z",
+    "sweep_due_left": [],
+    "sessions_24h": 32,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "local-seo",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "model"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 3,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "ready tasks: ACQ-1437",
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens model",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSaeXaJvektAkpsCjDF",
     "start_utc": "2026-12-20T00:11Z",
@@ -47926,130 +48024,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScXLHQECSs7PFWYwZi",
-    "start_utc": "2026-12-17T00:19Z",
-    "end_utc": "2026-12-17T00:53Z",
-    "launch": "completion of cse_014eaiSe6uezrPrKCA8uK2bv",
-    "time_by_kind": {
-     "discovery: nothing found": 3,
-     "discovery": 1,
-     "tasks": 30,
-     "close": 0
-    },
-    "helper": {
-     "calls": 99,
-     "chars": 112344,
-     "status_calls": 4,
-     "status_chars": 58072,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "fallback",
-      "keep",
-      "review"
-     ],
-     "annex_chars": 32734
-    },
-    "outcome": "Worked: two new decision-stage guides built as review PRs #376 (heart failure) and #377 (wheelchair), each independently reviewed, corrected and verified; stopped: context-full; resume: next session continues backlog discovery",
-    "done": 16,
-    "changed": 18,
-    "tasks": "ACQ-1241 done, ACQ-1242 done, ACQ-1243 done, ACQ-1244 done (reopened), ACQ-1245 done, ACQ-1246 done, ACQ-1247 done, ACQ-1248 done, ACQ-1249 done, ACQ-1250 done, ACQ-1251 done, ACQ-1252 done, ACQ-1253 done, ACQ-1254 done, ACQ-1255 done, ACQ-1256 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-17T01:43Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 7.4,
-    "budget_used_hours_7d": 28.0,
-    "productive_min": 42,
-    "deliverables": [
-     "guide:PR #376",
-     "review_packet:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
-     "correction:d361245",
-     "verification:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
-     "correction:165ab3a",
-     "verification:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
-     "correction:645f9e7",
-     "verification:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
-     "correction:5263443",
-     "verification:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
-     "guide:PR #377",
-     "review_packet:ops/reviews/wheelchair-assisted-living-illinois.md",
-     "correction:be8b74f",
-     "verification:ops/reviews/wheelchair-assisted-living-illinois.md",
-     "correction:ec43811",
-     "verification:ops/reviews/wheelchair-assisted-living-illinois.md"
-    ],
-    "stop_reason": "context-full",
-    "considered": "Fallback avenues: needs-medical-alert-device-coverage-illinois (0, already on live falls and CCP guides), search-heart-failure-assisted-living-illinois (+1, built PR #376), channels-skokie-immigrant-community-senior-orgs (0, no sharing route; Interagency Network costs money), search-wheelchair-assisted-living-illinois (+1, built PR #377). Frontier not due; package not due (14:00Z); monitor not due (last 21:01Z); sweeps and planning cooling (next 01:43Z SC3, 02:00Z draft-review/publish-ready). ACQ-1009 waiting on Joseph. Filled by: two guide builds with nine reader rounds (review, corrections, five verification checks) and their source reads.",
-    "resume_when": "Now: backlog discovery is still due (fallback.due true); next scheduled items SC3 at 01:43Z and sweep angles at 02:00Z; package cut 14:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 25,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 4,
-     "avenue_classes": [
-      "channels",
-      "needs",
-      "search"
-     ],
-     "tasks_added": 2,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 187,
-     "ready_end": 187,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-20T00:14Z",
-   "eligible_now": 4,
+   "written_utc": "2026-12-20T00:48Z",
+   "eligible_now": 5,
    "next_due": [
-    {
-     "utc": "2026-12-20T01:00Z",
-     "what": "sweep angle draft-review"
-    },
-    {
-     "utc": "2026-12-20T01:00Z",
-     "what": "sweep angle publish-ready"
-    },
     {
      "utc": "2026-12-20T02:33Z",
      "what": "sweep angle asset-gaps"
@@ -48065,6 +48045,14 @@
     {
      "utc": "2026-12-20T09:28Z",
      "what": "sweep angle operator-next"
+    },
+    {
+     "utc": "2026-12-20T12:00Z",
+     "what": "ACQ-1324"
+    },
+    {
+     "utc": "2026-12-20T12:00Z",
+     "what": "operating window opens"
     }
    ]
   },
@@ -48389,10 +48377,10 @@
     ],
     "owner_open": 31,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-19T19:18Z",
-    "last_plan_result": "19 Dec 19:3xZ: 31 build PRs already wait unshipped (re-cut row #426 open; #429-#431 opened today); no new Search Console read, reply or merge since the 16:23Z pass; 'a new guide is not the default' (lab rule) and three guides were built in the last 24 h. Candidates from the same evidence would repe…",
+    "last_planned_utc": "2026-12-20T00:49Z",
+    "last_plan_result": "Affordable senior buildings page: no Search Console query for it; taken instead as experiment ACQ-1437 on the live independent-living guide. No other build candidate with new evidence.",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSbVg3MvLomZb4mzXeN"
+    "last_plan_run": ""
    },
    {
     "id": "publish",
@@ -48466,9 +48454,9 @@
     ],
     "owner_open": 22,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-19T20:13Z",
-    "last_plan_result": "19 Dec ~20:30Z: read page one for 'memory care Evanston IL' today (national directories + City Dementia Friendly page) against decision-search-map gaps 1-10: the top three gaps (memory care 80, options 61, nursing homes 48 impressions) need owner line D / the Westminster Place presentation answer; …",
-    "last_plan_run": "cse_014eaiSbiirrrCsCEjqJaige"
+    "last_planned_utc": "2026-12-20T00:49Z",
+    "last_plan_result": "Decision-search-map top ten gaps: 1,2,3,5 wait on owner line D (#418/#432/#434), 4 and 8 in the package awaiting measurement, 6,7,9 small; the Medicare cluster page already carries the matching title and description on main. Nothing passes the gate without new evidence.",
+    "last_plan_run": ""
    },
    {
     "id": "technical",
@@ -48937,6 +48925,8 @@
    }
   ],
   "log": [
+   "2026-12-20T00:49Z build +0: Affordable senior buildings page: no Search Console query for it; taken instead as experiment ACQ-1437 on the live independent-living guide. No other build can…",
+   "2026-12-20T00:49Z search +0: Decision-search-map top ten gaps: 1,2,3,5 wait on owner line D (#418/#432/#434), 4 and 8 in the package awaiting measurement, 6,7,9 small; the Medicare cluster…",
    "2026-12-20T00:13Z distribution +0: Distribution items, scouts and channel_yield re-read; FB-LINK-POSTS is exhausted-market, ACQ-848 (after-holiday slots) waits on the supervising session's PJ03 …",
    "2026-12-20T00:13Z partnerships +0: Map items in referral_partnerships with ACT and channel_yield re-read; no new reply, map item or verdict since the 20:13Z pass (no Gmail read: monitor not due)…",
    "2026-12-19T21:43Z conversion +0: 19 Dec 21:5xZ: outcomes 28d = 6 tour-form views, 5 assessment starts, 0 inquiries; owner's word of 16 Dec holds form and assessment changes until 25 genuine to…",
@@ -48974,9 +48964,7 @@
    "2026-12-19T00:54Z search +0: Looked at the Search Console read in this session's payload (read 16 Dec, 16 Nov-13 Dec; same read SC3/ACQ-1258 already worked): the largest gap, does-medicare…",
    "2026-12-18T21:43Z distribution +1: Read ledger FB-LINK-POSTS (exhausted-market; reopen when a town page gives a local landing), venues in state.json (12 Dec rule reads), ACQ-848/1073 waits. Pass…",
    "2026-12-18T21:14Z search +1: 18 Dec 21:2xZ: Search Console read unchanged (16 Dec); compounding report (ACQ-1356) shows older pages ~133 impr/page vs ~47; untested OTHER-LANGUAGES added as…",
-   "2026-12-18T21:14Z partnerships +1: 18 Dec 21:2xZ: ledger read; untested EMPLOYER-ELDERCARE-PAGES has no task; added as experiment ACQ-1357 (screen ten staff caregiving pages). Other partnership …",
-   "2026-12-18T20:45Z search +0: 18 Dec 20:5xZ: Search Console read is still that of 16 Dec 19:11Z; the memory-care cluster now carries PR #418 (re-cut of #378, this session); ACQ-1072 recheck…",
-   "2026-12-18T20:45Z distribution +0: 18 Dec 20:5xZ: first by 28-day outcomes (Facebook 34). since_last.py: no ops-file change since the 20:35Z end; Gmail after:2026/12/18 -in:sent: nothing new aft…"
+   "2026-12-18T21:14Z partnerships +1: 18 Dec 21:2xZ: ledger read; untested EMPLOYER-ELDERCARE-PAGES has no task; added as experiment ACQ-1357 (screen ten staff caregiving pages). Other partnership …"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -75128,5 +75116,5 @@
   },
   "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
  },
- "next_discovery": "Next: daily package cut 20 Dec 14:00Z, ACQ-1399 (b) from 15:00Z once the supervising session has read the host pages, Search Console read 23 Dec for the near-page-one pages and the local map. Waiting on Joseph: line D (#418, #432-#438), ACQ-848, ACQ-1009. Note for the supervising session: outcomes compares weeks across the 16 Dec counting break (visits since then), so 53 vs 14 is not growth."
+ "next_discovery": "ACQ-1437 (affordable senior buildings on the live independent-living guide, experiment) is ready for the next session; sweep asset-gaps at 02:33Z. Waiting on Joseph: the hub ACQ-1435 (four answers) and the line D pages #418, #432 to #438."
 }
