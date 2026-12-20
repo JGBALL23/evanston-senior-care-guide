@@ -558,21 +558,6 @@
    "executor": "worker (draft review pull request, excluded from the package); the owner answers after seeing the page",
    "done_when": "draft pull request open and excluded, ops/reviews/owner note written",
    "found_utc": "2026-12-20T00:37Z"
-  },
-  {
-   "id": "ACQ-1441",
-   "task": "Verify the corrections to northbrook-who-to-call",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:northbrook-who-to-call:1c660a30",
-   "priority": 1,
-   "evidence": "PR #440 commit 1c660a30 (5 corrections and 4 recommended additions per ops/reviews/northbrook-who-to-call.md)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-20T12:29Z"
   }
  ],
  "completed": [
@@ -37749,6 +37734,28 @@
     "ref": "ops/reviews/northbrook-who-to-call.md"
    },
    "done_utc": "2026-12-20T12:29Z"
+  },
+  {
+   "id": "ACQ-1441",
+   "task": "Verify the corrections to northbrook-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:northbrook-who-to-call:1c660a30",
+   "priority": 1,
+   "evidence": "PR #440 commit 1c660a30 (5 corrections and 4 recommended additions per ops/reviews/northbrook-who-to-call.md)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-20T12:29Z",
+   "result": "Independent reader (fresh agent, this session) checked every sentence commit 1c660a30 changed in northbrook-who-to-call (5 scope corrections and 4 recommended additions). Quotecheck 22/22 found, 0 unreadable; the six sources behind the changed sentences re-fetched at 200. All hold with the same scope. Packet: 'Reader check 2026-12-20' ... 'Corrections verified'. PR #440 is publish-ready for the next package cut.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/northbrook-who-to-call.md; PR #440 @ 1c660a30"
+   },
+   "done_utc": "2026-12-20T12:32Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -37759,7 +37766,7 @@
   "picked": "ACQ-1439 ready (added)",
   "why": "Worked: night monitor (site ok, 0 tour requests, 0 new replies; #384 dirty again -> ACQ-1439 queued); stopped: no-worthwhile-work; resume: 12:00Z window opens"
  },
- "last_verified_action": "ACQ-1440 done 2026-12-20T12:29Z: Independent reader (agent with a fresh context, in this session) reviewed northbrook-who-to-call at ac79da7b. Quotations 22/22 found; all 14 sources fetched 20…",
+ "last_verified_action": "ACQ-1441 done 2026-12-20T12:32Z: Independent reader (fresh agent, this session) checked every sentence commit 1c660a30 changed in northbrook-who-to-call (5 scope corrections and 4 recommended …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38819,25 +38826,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSew7ZzrT2xtDGvSWV5",
-   "utc": "2026-12-20T12:30Z",
+   "utc": "2026-12-20T12:32Z",
    "since_utc": "2026-12-20T12:11Z",
    "stock_ready_start": 106,
-   "productive_min": 6,
+   "productive_min": 8,
    "deliverables": [
     "pr:#384 @ 7adfc17",
     "guide:PR #440 @ ac79da7b",
-    "review_packet:ops/reviews/northbrook-who-to-call.md"
+    "review_packet:ops/reviews/northbrook-who-to-call.md",
+    "verification:ops/reviews/northbrook-who-to-call.md; PR #440 @ 1c660a30"
    ],
    "time_s": {
-    "tasks": 972,
+    "tasks": 1142,
     "planning": 59,
     "lab: nothing found": 70
    },
-   "mark_utc": "2026-12-20T12:29:21Z",
-   "current": {
-    "what": "ACQ-1441",
-    "since_utc": "2026-12-20T12:30Z"
-   }
+   "mark_utc": "2026-12-20T12:32:11Z"
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
