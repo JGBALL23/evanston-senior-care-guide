@@ -38754,11 +38754,11 @@
    "utc": "2026-12-20T03:13Z",
    "since_utc": "2026-12-20T03:12Z",
    "stock_ready_start": 106,
-   "productive_min": 1,
+   "productive_min": 2,
    "time_s": {
-    "lab: nothing found": 63
+    "lab: nothing found": 108
    },
-   "mark_utc": "2026-12-20T03:13:03Z"
+   "mark_utc": "2026-12-20T03:13:48Z"
   },
   "monitor": {
    "last_utc": "2026-12-19T20:43Z"
@@ -69845,10 +69845,10 @@
      "marker": null
     },
     "assets": {
-     "last_utc": "2026-12-19T16:43Z",
-     "run": "cse_014eaiSd4VH1GDiP6GN26ShU",
+     "last_utc": "2026-12-20T03:13Z",
+     "run": "cse_014eaiScFkuMiqCbFDQUhZim",
      "project": null,
-     "result": "Lens assets, 19 Dec 2026 (second question: pages inside Google's top 10 with no clicks). Evidence: Make Search Console read of 16 Dec (16 Nov-13 Dec, ops/research/gsc-2026-12-16-make.md) and main's build-guides.py history. Four pages sit at average position 5.9-8.7 with 0 clicks: unsafe-driving (49 impressions, pos 5.9), bed-hold (27, 6.6), incontinence supplies (26, 8.7), how-long-to-move (13, 6.1). Bed-hold: title and description already changed by PR #386 (merged after the read's period), so measure it first. How-long-to-move: changed 13 Dec (move-in sheet) and in the re-cut work; measure …",
+     "result": "Lens assets (offered after conversion), 20 Dec 2026. Sources opened this session: ops/research/gsc-2026-12-19-chrome.md (Search Console pages and queries, 28 days to 17 Dec 2026); the live titles and descriptions of three guides, fetched 20 Dec 2026; open pull requests #418, #426-#438 (states read 20 Dec 2026). Question 1, pages inside the top 10 with no click because of title or description: twelve guides at positions 4.5 to 8.9 with 10 to 49 impressions and 0 clicks. The largest: parent-unsafe-driving (49 impressions, 5.9), nursing-home bed-hold (27, 6.6), incontinence supplies (26, 8.7). T…",
      "marker": null
     },
     "benchmarks": {
@@ -69951,6 +69951,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-20T03:13Z",
+     "run": "cse_014eaiScFkuMiqCbFDQUhZim",
+     "lens": "assets",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens assets (offered after conversion), 20 Dec 2026. Sources opened this session: ops/research/gsc-2026-12-19-chrome.md (Search Console pages and queries, 28 days to 17 Dec 2026); the live titles and descriptions of three guides, fetched 20 Dec 2026; open pull requests #418, #426-#438 (states read 20 Dec 2026). Question 1, pages inside the top 10 with no click because of title or description: twelve guides at positions 4.5 to 8.9 with 10 to 49 impressions and 0 clicks. The largest: parent-unsafe-driving (49 impressions, 5.9), nursing-home bed-hold (27, 6.6), incontinence supplies (26, 8.7). Their live titles and descriptions already answer the question in the searcher's words (driving review since July 2026; who pays to hold the bed; does Medicare or Medicaid pay for supplies). 0 clicks from 49 impressions at position 6 is within chance at a typical 3-5% rate (expected about 2), so no title is shown at fault; a rewrite would be a change without evidence. None of these readers is at a senior-living decision. Candidate failed: low-value, needs-evidence (the reads of 23 and 30 Dec will double the sample). Question 2, an existing asset in a new format or route: the decision pages (four licensed establishments, memory care, nursing homes, cost, Life Plan) are pending as #432-#438 for the owner's line D; a bundle or handout built from them would package unmerged pages. The tour checklist PDF and who-to-call sheets are already the operator's handouts (stock 106 ready). Candidate failed: waits on the owner's line D (owner-approval). No project. Nothing built."
+    },
     {
      "utc": "2026-12-20T03:13Z",
      "run": "cse_014eaiScFkuMiqCbFDQUhZim",
@@ -70696,21 +70708,6 @@
      "beyond_cadence": false,
      "minutes": 2,
      "result": "Lens seekers, 17 Dec 2026 (fifth seekers look since 14 Dec; angle not used before: what ranks for ten family queries this week and dated caregiver events 17 Dec-15 Jan on hosts' own pages). SOURCES READ TODAY (one sub-agent pass, web search summaries plus host pages): results for ten queries (assisted living / memory care Evanston, holiday respite North Shore, \"my mother can't live alone\" Illinois, discharge Evanston, holiday talk about assisted living, Illinois Senior HelpLine, caregiver group Evanston January 2027, Skokie senior services, Wilmette senior resources): directories (aplaceformom, caring, seniorly, seniorliving.org), home-care franchises, ilaging.illinois.gov, cityofevanston.org; the guide on none. cje.net event page (Care Collective social hour for dementia care partners, Evanston Public Library, 26 Jan 2027); ilaging.illinois.gov SHIP and HelpLine pages; Evanston library calendar (403); berkadia.com (Trulee Evanston sale, Sep 2026; page timed out). Inside: ops/cloud.json scoreboard daily 13-17 Dec (1-21 genuine visitors a day, 2 tour-form views on 16 Dec, 0 requests). CANDIDATES WEIGHED: (a) City Dementia Friendly Evanston resources page ranks for 'memory care evanston': already worked (PJ06, 28 Nov; follow-up em-1128c) - not repeated. (b) CJE Care Collective, 26 Jan: outside the seven-day reach, and CJE's domain answered our 15 Dec email with a marketing message; nothing to ship now. (c) Holiday-visit families: already served by the holiday page and five sets of follow-ups (this session added the sixth, 10 for 22 Dec). (d) Trulee Evanston sale: September, not a decision trigger this week; ownership change alone names no family need. (e) No December local news on closures, winter warnings or discharge changes; no dated Medicare/SHIP events in the window. Verdict: empty sprint, said plainly. Nothing found that reaches deciding families within seven days and is not already being worked; the holiday follow-ups built in this session's stock batch are this week's move for that moment. After five seekers looks since 14 Dec with two empty, a proposal for a longer cadence on this lens is due if the next one is also empty."
-    },
-    {
-     "utc": "2026-12-17T13:51Z",
-     "run": "cse_014eaiSbEBdSLwMaLHKhbv9o",
-     "lens": "conversion",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:378",
-      "task:ACQ-1281",
-      "step:PJ06"
-     ],
-     "beyond_cadence": false,
-     "minutes": 0,
-     "result": "Lens conversion, 17 Dec 2026. Source that could double: Evanston memory-care and dementia searches (Search Console read of 16 Dec: eight queries naming Evanston, 80 impressions, positions 60-90, 0 clicks). PR #378 points them at the licensed list (title and description; today's commit 729a1c4 adds the first-screen answer naming the three Alzheimer's Special Care Programs, reader-verified publish-ready). Sources opened today: the live licensed list (evanstonseniorcareguide.com/guides/licensed-assisted-living-evanston-idph-list/, 200), walked on an iPhone 13 profile with beacons blocked (no visit counted); IDPH Facility Lookup (re-read by headless browser); research-index results for 'memory care evanston il' and 'dementia care evanston il' (directories, the City's Dementia Friendly pages at 3 and 7, nothing answers from the state record). Walk: 1,117 words, 11.4 screens. The header carries 'Tour questions' and '6 questions' on screen one; in the body the first named step is 'Which care fits? 6 questions' at 4.7 screens, /assisted-living-evanston/ at 9.6, the assessment at 10.1. A visitor who has just read a list of licensed places usually means to visit one, but the body never names the twelve tour questions. CLEAR FAULT (a next step with no name in the body): fixed now as commit f4daf35 on PR #378, one sentence in 'How to read each record yourself': 'Before you visit any of them, the twelve questions to ask on a tour (/#tour) cover what the state's record does not.' Suites 837/837, 8979/0, Simple First 381/381; reader check ACQ-1281 (agent, this session). No change to the tour form, consent, privacy or Westminster Place wording. The ask itself is not judged: 2 genuine tour-form views to date against the review threshold of 25 (owner rule of 16 Dec). No new project: the fix lives inside PJ06's open step. To measure: tour-path steps (checklist opens, /#tour arrivals) from this page after #378 is live, read at the weekly attribution read."
     }
    ],
    "lenses": [
@@ -70861,7 +70858,7 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 9,
+    "empty_streak": 10,
     "empty_minutes": 1,
     "last_utc": "2026-12-20T03:13Z",
     "reset_utc": "2026-12-12T02:52Z",
