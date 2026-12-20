@@ -38751,9 +38751,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdCaSgTsAZQVjDoCfF",
-   "utc": "2026-12-20T02:11Z",
+   "utc": "2026-12-20T02:13Z",
    "since_utc": "2026-12-20T02:11Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "productive_min": 0,
+   "time_s": {
+    "lab: nothing found": 139,
+    "planning": 5
+   },
+   "mark_utc": "2026-12-20T02:13:24Z"
   },
   "monitor": {
    "last_utc": "2026-12-19T20:43Z"
@@ -49126,9 +49132,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-19T14:33Z",
-    "next_check_utc": "2026-12-20T02:33Z",
-    "last_result": "19 Dec 14:3xZ: Search Console read unchanged (16 Dec, to 13 Dec; also in this session's launch payload). Re-checked the payload's query clusters with 8+ impressions against main 25d2e8b and drafts: Benefit Access (application, license plate, eligibility notice) -> illinois-benefit-access-program; h…",
+    "last_checked_utc": "2026-12-20T02:13Z",
+    "next_check_utc": "2026-12-20T14:13Z",
+    "last_result": "20 Dec 02:3xZ: no Search Console read newer than the 19 Dec Chrome read (already swept 14:33Z and by the 00:49Z build plan). New tonight: Netlify totals 19 Dec 06:00Z-20 Dec 02:20Z (Google 25 browser page requests); every landed page is an existing guide on main (camera-in-assisted-living-room, par…",
     "last_added": 0
    },
    {
@@ -49330,6 +49336,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-20T02:13Z asset-gaps +0: 20 Dec 02:3xZ: no Search Console read newer than the 19 Dec Chrome read (already swept 14:33Z and by the 00:49Z build plan). New tonight: Netlify totals 19 Dec…",
    "2026-12-20T00:47Z publish-ready +0: The only qualifying drafts page (licensed-assisted-living-near-evanston-idph-list) is already in open publish batch #384, held for the owner (line D). No other…",
    "2026-12-20T00:47Z draft-review +0: drafts vs main slugs: one page not on main (licensed-assisted-living-near-evanston-idph-list); it has a packet with corrections verified. Nothing to review.",
    "2026-12-19T23:22Z channel-yield +0: Read cloud.json metrics.per_tag (27 tags) for 12-19 Dec: no tag produced a tour-form view, tour request or inquiry; the best gave 1-2 genuine visits (sheet-wtc…",
@@ -49388,8 +49395,7 @@
    "2026-12-15T23:49Z channel-yield +0: Read 15 Dec (23:5xZ): cloud.json scoreboard.daily 8-15 Dec and metrics.per_tag; ops/research/attribution_read.py; state.json posting_cap and posts; growth.json…",
    "2026-12-15T21:28Z operator-next +0: 15 Dec 21:5xZ: the Tue 15 block shipped (state.json: post fb-wnk-1213, 34 emails, stopped at the second bounce). NEXT.md section 2 now holds one ordered WED 16…",
    "2026-12-15T15:48Z operator-next +0: 15 Dec 15:50Z: NEXT.md section 2 already holds the ordered TUE 15 DEC list of 50 (written 14 Dec ~20:00Z) and the WED 16 DEC follow-ups em-1216z01-z06 at the t…",
-   "2026-12-15T15:18Z live-accuracy +0: 15 Dec 15:22Z: quotecheck --all already run on main c2e299d at 01:2xZ today; its three NOT FOUND guides were audited the same hour (ACQ-1077 to ACQ-1079, done)…",
-   "2026-12-15T15:18Z demand-questions +0: 15 Dec 15:20Z: no public-question or Search Console evidence newer than the 14 Dec autocomplete read whose candidates were already gated; DEMAND.md Open unchan…"
+   "2026-12-15T15:18Z live-accuracy +0: 15 Dec 15:22Z: quotecheck --all already run on main c2e299d at 01:2xZ today; its three NOT FOUND guides were audited the same hour (ACQ-1077 to ACQ-1079, done)…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -69818,10 +69824,10 @@
      "marker": null
     },
     "experiments": {
-     "last_utc": "2026-12-19T21:44Z",
-     "run": "cse_014eaiSe5eFQGcTxygzKUSGE",
+     "last_utc": "2026-12-20T02:13Z",
+     "run": "cse_014eaiSdCaSgTsAZQVjDoCfF",
      "project": null,
-     "result": "Lens experiments, own question: has any number moved since the last reads? Yes, one: Google-referred browser page requests on 19 Dec (06:00Z to 21:44Z, Netlify topk referrers, text/html, browser class, totals only) = 21, against scoreboard search visitors of 0, 1, 3, 2, 1, 0 on 13-18 Dec. Only 2 of them landed on the home page (2 landed?s=google beacons, both went on to viewed-tour-questions); the rest landed on guides, which fire no beacon (the monitor's 19 Dec note names /assisted-living-evanston/ 8 and va-caregiver 7 browser requests). Netlify keeps 24 hours here, so the day before cannot …",
+     "result": "Lab look, 20 Dec 2026 02:2xZ (ESCG worker cse_014eaiSdCaSgTsAZQVjDoCfF), lens experiments (own question, taken instead of the offered channels lens, looked at 19 Dec 16:19Z with no new evidence since): has the Google-referred traffic that the 21:44Z look found moved since, and does it point anywhere new? Read today: Netlify topk (totals only, text/html, browser class) 19 Dec 06:00Z to 20 Dec 02:20Z. Google referrer 25 requests (21 at 21:44Z: +4 in 4.5 hours, the same pace); internal home-page referrals 31. Top landed URLs: home 61, va-caregiver-support-program 12, assisted-living-evanston 9, …",
      "marker": null
     },
     "local-seo": {
@@ -69875,6 +69881,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-20T02:13Z",
+     "run": "cse_014eaiSdCaSgTsAZQVjDoCfF",
+     "lens": "experiments",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lab look, 20 Dec 2026 02:2xZ (ESCG worker cse_014eaiSdCaSgTsAZQVjDoCfF), lens experiments (own question, taken instead of the offered channels lens, looked at 19 Dec 16:19Z with no new evidence since): has the Google-referred traffic that the 21:44Z look found moved since, and does it point anywhere new? Read today: Netlify topk (totals only, text/html, browser class) 19 Dec 06:00Z to 20 Dec 02:20Z. Google referrer 25 requests (21 at 21:44Z: +4 in 4.5 hours, the same pace); internal home-page referrals 31. Top landed URLs: home 61, va-caregiver-support-program 12, assisted-living-evanston 9, camera-in-assisted-living-room-illinois 6, assisted-living-medication-help-illinois 6, then five pages at 5 (supportive living, IDPH list, SHIP, parent-smokes, evanston-who-to-call, care-facility-complaint, does-medicare-pay). Verdict: no new strategy. The numbers belong to the read already scheduled (EASIER-LOCAL-SEARCHES, ACQ-1399, 20 Dec 15:00Z) and to the next Search Console read; two newer guides (camera, parent-smokes) draw requests before they show in Search Console, which supports building on what draws search, already the build lane's rule. Nothing built: a page change on one night of request counts would be the unnecessary website change the owner ruled out."
+    },
     {
      "utc": "2026-12-20T01:44Z",
      "run": "cse_014eaiSdu4mcjrtXoSZ3wzxP",
@@ -70625,17 +70643,6 @@
      "beyond_cadence": false,
      "minutes": 1,
      "result": "Lens search-demand, 16 Dec 2026, on Make's Search Console read of 16 Dec (16 Nov-13 Dec: 5,405 impressions, 22 clicks, position 33.0; weekly impressions 1242, 1219, 1346, 1598). SOURCES READ TODAY: the read itself (queries and pages in the routine payload, row now on scoreboard.search_console); main's build-guides.py titles of 8 pages; results page 'memory care Evanston IL' (aplaceformom.com twice, seniorly.com, caring.com, alzheimers.net, cityofevanston.org Dementia Friendly Evanston Resources, memorycarefind.com, seniorhousingnet.com: directories that disagree on counts 8/48/86 and still list a closed community; the City's page is the one official result); results page 'bed hold policy for nursing homes Illinois' (hfs.illinois.gov provider notices, ilga.gov 89 IAC 140, illinoislegalaid.org, dph.illinois.gov). CANDIDATES WEIGHED: (1) Evanston memory care: 8 queries, 80 impressions, positions 60-90, 0 clicks, the first time they appear; PJ06 was waiting on exactly this read: MOVED (step recorded; dedicated page is the first build of 17 Dec; four new guides already opened today, #358-361, over the cap of three). (2) Medicare and assisted living/nursing home cluster (does-medicare-pay-for-senior-care 1,631 impressions, 37.9, 0 clicks): the title already names both; elements changed in PR #198 (5 Dec) and #236 pending: inside the 28-day rule, nothing to plan. (3) VA caregiver page 593 impressions, 51.0: ACQ-492 waits on the 28 Dec window. (4) Nursing-home-Medicare queries (~200 impressions): answered by the same Medicare page's title; a second page would split it: dropped. (5) Bed-hold page 27 impressions, 6.6, 0 clicks; title lacks 'bed hold' ('bed hold policy for nursing homes' 3 impressions, position 3.0): real but about one click a month and today's fix allowance is used (#350, #351, #363-367): not queued. (6) FIDE SNP 283 at 20.6 is PJ01's; preadmission and estate recovery are PJ30's; ombudsman and CMS-10106 queries are already answered by titles of live pages. Verdict: one existing project moved (PJ06); no new strategy; nothing else passes."
-    },
-    {
-     "utc": "2026-12-16T18:45Z",
-     "run": "cse_014eaiSeXfvedtbjHLuddUMh",
-     "lens": "channels",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": false,
-     "minutes": 3,
-     "result": "Empty sprint, said plainly (lens channels, 16 Dec 2026). Question as set on 14 Dec: which page families near Evanston already read does not yet name the guide, and what would its keeper need? SOURCES READ TODAY (one sub-agent, web search and pages; then my own re-read of the two new hosts): results pages for \"help for elderly parent Evanston IL\" and \"senior care resources North Shore Illinois\" (top 10: epl.org, Visiting Angels, TheKey, caring.com, patch.com, Assisting Hands, Amada, care.com, an Arbor Co. Highland Park guide; no faith, township, hospital or university page ranks); hr.northwestern.edu senior-adult-care pages; ascensionliving.org/resources; christchurchwinnetka caring ministry; juf.org senior-services guide and its submit-a-guide-entry page (both read by me today); 49thward.org/seniors; northshore.org caregiver-burnout article (2023); better.net (2011, stale). Blocked: nsci.org, bjbe.shulcloud.com, newtriertownship.com, chicagonorthshoremoms.com. Not found: Niles, New Trier, Northfield, Maine township senior pages; Wilmette, Winnetka park districts. CANDIDATES WEIGHED: (1) JUF guide, free \"Submit a Guide Entry\" form: rejected, its rule lists only services that \"directly pertain to, support, or enhance Jewish life in the Metropolitan Chicago area\"; the guide is general, so a submission would misstate it (pool-add no fit). (2) Ascension Living resources page: a senior-living operator's own page, no suggestion route (pool-add). (3) Northwestern HR, 49th ward, Christ Church Winnetka, Endeavor/northshore.org: pool-check shows each already in the stock (shipped, hold, hold, ready em-1216s02); nothing new to build. (4) Second half of the question, an untried way to reach families choosing now with a free first test this week: the ranking pages are commercial (agencies, referral sites, patch.com); patch needs an account and was closed on 14 Dec; no other untried form found. Verdict: nothing built; the look found no page whose keeper lacks something we can give that is not already in the stock. Cadence is already 72 hours (lengthened earlier); next channels sprint should begin from placement_watch reads on 24 and 26 Dec rather than a new venue search."
     }
    ],
    "lenses": [
@@ -70786,9 +70793,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 6,
+    "empty_streak": 7,
     "empty_minutes": 0,
-    "last_utc": "2026-12-20T01:44Z",
+    "last_utc": "2026-12-20T02:13Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
