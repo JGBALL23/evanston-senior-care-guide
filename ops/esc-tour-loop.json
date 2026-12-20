@@ -38826,7 +38826,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSew7ZzrT2xtDGvSWV5",
-   "utc": "2026-12-20T12:32Z",
+   "utc": "2026-12-20T12:33Z",
    "since_utc": "2026-12-20T12:11Z",
    "stock_ready_start": 106,
    "productive_min": 8,
@@ -38838,13 +38838,13 @@
    ],
    "time_s": {
     "tasks": 1142,
-    "planning": 82,
+    "planning": 111,
     "lab: nothing found": 70
    },
-   "mark_utc": "2026-12-20T12:32:34Z",
+   "mark_utc": "2026-12-20T12:33:03Z",
    "current": {
-    "what": "plan:build",
-    "since_utc": "2026-12-20T12:32Z"
+    "what": "plan:conversion",
+    "since_utc": "2026-12-20T12:33Z"
    }
   },
   "monitor": {
@@ -48712,11 +48712,11 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-20T01:43Z",
-    "last_plan_result": "20 Dec 02:00Z: guide dirs drafts (79) vs main (120): 1 drafts-only page, licensed-assisted-living-near-evanston-idph-list, already in open Publish batch #384; no other publish-ready packet off main. Nothing to batch.",
+    "last_planned_utc": "2026-12-20T12:33Z",
+    "last_plan_result": "20 Dec 12:4xZ: drafts head ed19372, a new 6 AM routine page today (self-neglect); it has no review packet yet, so it does not qualify, and the draft-review angle takes it first. The only other drafts-only page is already in #384 (refreshed clean this session). Nothing qualifies for a batch.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request",
-    "last_plan_run": "cse_014eaiSdu4mcjrtXoSZ3wzxP"
+    "last_plan_run": "cse_014eaiSew7ZzrT2xtDGvSWV5"
    },
    {
     "id": "demand",
@@ -48731,9 +48731,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-19T21:43Z",
-    "last_plan_result": "19 Dec 21:5xZ: re-read the Search Console read of 16 Dec (payload; already recorded) for queries without an answering page: the only uncovered-looking local-intent one, 'illinois assisted living ombudsman' (19 impr, pos 45.9), is served by the ombudsman guide built in ACQ-1215; the large remainder …",
-    "last_plan_run": "cse_014eaiSe5eFQGcTxygzKUSGE"
+    "last_planned_utc": "2026-12-20T12:33Z",
+    "last_plan_result": "20 Dec 12:4xZ: DEMAND.md Open holds 2 worker topics of 18 Dec (lease before a care move; winter alone at home). The routine built a different topic today. No new Search Console query or public-question evidence since the 18 Dec entries. The winter topic is buildable under the 30-hour exception, but…",
+    "last_plan_run": "cse_014eaiSew7ZzrT2xtDGvSWV5"
    },
    {
     "id": "search",
@@ -48776,9 +48776,9 @@
     ],
     "owner_open": 6,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-19T21:12Z",
-    "last_plan_result": "19 Dec 21:2xZ: evidence = the full live crawl of all 124 sitemap URLs at 19:18Z today (all 200, one h1, self-canonical) and no deploy since; the one structural defect known (shared hand-edited lists making build PRs collide, 15 left out of #424) is already ACQ-1390 (dupe by key). Nothing new passed…",
-    "last_plan_run": "cse_014eaiSdL6tATui7s6AMhz5r"
+    "last_planned_utc": "2026-12-20T12:33Z",
+    "last_plan_result": "20 Dec 12:4xZ: the monitor's 08:58Z site checks were 4/4 200. This session ran the repository suites on main plus PR #440 (test.js 837/837, check-guides 9744/0); check-citations failures are bot blocks (403/000) on pages quotecheck reads. Unshipped: none due. #384 refreshed clean (ACQ-1439). No def…",
+    "last_plan_run": "cse_014eaiSew7ZzrT2xtDGvSWV5"
    },
    {
     "id": "conversion",
@@ -48792,9 +48792,9 @@
     "open_prs": [],
     "owner_open": 3,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-19T21:43Z",
-    "last_plan_result": "19 Dec 21:5xZ: outcomes 28d = 6 tour-form views, 5 assessment starts, 0 inquiries; owner's word of 16 Dec holds form and assessment changes until 25 genuine tour-form views (ACQ-515); payment-tool first read ACQ-1005 is dated 20 Dec 20:31Z; 3 conversion items already in the package. No candidate wi…",
-    "last_plan_run": "cse_014eaiSe5eFQGcTxygzKUSGE",
+    "last_planned_utc": "2026-12-20T12:33Z",
+    "last_plan_result": "20 Dec 12:4xZ: tour-form views are far below the owner's first review point (25 genuine views; 6 in 28 days). Owner rule of 16 Dec: no redesign from conversion numbers. No defect or inaccuracy was reported in the supervisor's 09:57Z daily check. Nothing to add.",
+    "last_plan_run": "cse_014eaiSew7ZzrT2xtDGvSWV5",
     "evidence_before_1218": "Genuine visitors measured at each step (cloud.json metrics and scoreboard). A conversion change waits for 30 genuine visitors at that step; tracking fixes are the exception."
    },
    {
@@ -49218,6 +49218,10 @@
    }
   ],
   "log": [
+   "2026-12-20T12:33Z conversion +0: 20 Dec 12:4xZ: tour-form views are far below the owner's first review point (25 genuine views; 6 in 28 days). Owner rule of 16 Dec: no redesign from conversion…",
+   "2026-12-20T12:33Z technical +0: 20 Dec 12:4xZ: the monitor's 08:58Z site checks were 4/4 200. This session ran the repository suites on main plus PR #440 (test.js 837/837, check-guides 9744/0…",
+   "2026-12-20T12:33Z demand +0: 20 Dec 12:4xZ: DEMAND.md Open holds 2 worker topics of 18 Dec (lease before a care move; winter alone at home). The routine built a different topic today. No n…",
+   "2026-12-20T12:33Z publish +0: 20 Dec 12:4xZ: drafts head ed19372, a new 6 AM routine page today (self-neglect); it has no review packet yet, so it does not qualify, and the draft-review ang…",
    "2026-12-20T12:32Z build +0: 20 Dec 12:3xZ: Northbrook built this session (PR #440, verified). Ledger TOWN-PAGES: 7 town pages built, 4 still unmerged (#417, #420, #421, #422), and the fir…",
    "2026-12-20T12:32Z search +0: 20 Dec 12:3xZ: no Search Console read newer than 19 Dec 15:31Z; the routine payload repeats the 16 Dec read (16 Nov to 13 Dec). Decision-search-map gaps 1, 2, …",
    "2026-12-20T12:26Z distribution +0: 20 Dec 12:3xZ: evidence unchanged since the 02:42Z pass: facebook 34 of 112 qualified visits in 28d; ledger FB-LINK-POSTS exhausted-market; ACQ-848 waits on th…",
@@ -49253,11 +49257,7 @@
    "2026-12-19T16:18Z search +0: Looked at the routine-fire payload's Search Console read (read 16 Dec 19:11Z, 16 Nov-13 Dec): it is the same read ACQ-1258 already put through the gate on 17 D…",
    "2026-12-19T15:38Z search +1: 19 Dec 15:4xZ: new Search Console read (ops/research/gsc-2026-12-19-chrome.md, 20 Nov-17 Dec, 30 clicks/5,720 impressions). Near-page-one queries checked again…",
    "2026-12-19T14:58Z technical +0: 19 Dec 15:1xZ crawl of the live site: sitemap 123 URLs all 200, no redirects; 190 internal links all 200; robots.txt consistent with sitemap. 519 outbound link…",
-   "2026-12-19T14:33Z distribution +0: 19 Dec 14:4xZ: no scoreboard row newer than the 08:43Z monitor; FB-LINK-POSTS still exhausted-market in the ledger with its reopen condition (new town page in …",
-   "2026-12-19T14:33Z partnerships +0: 19 Dec 14:4xZ: ranked first by outcomes 28d (42 org replies). New evidence since the 13:28Z pass: inbox read (counts only) shows 4 threads today, none from an …",
-   "2026-12-19T13:28Z build +0: 19 Dec 13:3xZ: DEMAND.md Open holds 3 topics (refusing help, lease, winter alone), all the daily routine's; town pages built this morning (#420-#423), Northbro…",
-   "2026-12-19T13:28Z partnerships +0: 19 Dec 13:3xZ: map has 7 ACT items, all dated 1-17 Dec and already handled (handoffs prepared, owner lines or stock); the 18 Dec answers (law office, Skokie li…",
-   "2026-12-19T13:01Z search +0: 19 Dec 13:0xZ: newest Search Console read still 16 Dec (period to 13 Dec), already planned from at 01:27Z; 6 search tasks live and 15 unshipped PRs; next reads…"
+   "2026-12-19T14:33Z distribution +0: 19 Dec 14:4xZ: no scoreboard row newer than the 08:43Z monitor; FB-LINK-POSTS still exhausted-market in the ledger with its reopen condition (new town page in …"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
