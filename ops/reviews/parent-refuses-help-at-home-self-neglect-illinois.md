@@ -68,3 +68,4 @@ Source: closure item 5a (quoted under C1).
 Quotations checked: 9. Claims scope-checked: 23. Scope defects: 3. Corrections required: 4.
 Verdict: publish-ready after corrections. Three scope defects come from merging closure rule 4 (never consents) with rule 5a (withdraws consent from a high- or medium-risk case, written contact information). Q2 is NOT FOUND because of a PDF page footer. Every figure, phone number and link checks out.
 Reader: agent in cse_014eaiSew7ZzrT2xtDGvSWV5
+Corrections applied: drafts 218bcfd, 2026-12-20, cse_014eaiSew7ZzrT2xtDGvSWV5
