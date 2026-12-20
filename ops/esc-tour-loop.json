@@ -611,21 +611,6 @@
    "done_when": "The package of 21 Dec contains #444, or its 'out' list says why not.",
    "status": "ready",
    "found_utc": "2026-12-20T22:20Z"
-  },
-  {
-   "id": "ACQ-1470",
-   "task": "Verify the corrections to parent-home-alone-winter-heat-illinois",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:parent-home-alone-winter-heat-illinois:4303290",
-   "priority": 1,
-   "evidence": "drafts commit 4303290 (ACQ-1469)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-20T22:26Z"
   }
  ],
  "completed": [
@@ -38451,6 +38436,28 @@
    },
    "done_utc": "2026-12-20T22:26Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1470",
+   "task": "Verify the corrections to parent-home-alone-winter-heat-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-home-alone-winter-heat-illinois:4303290",
+   "priority": 1,
+   "evidence": "drafts commit 4303290 (ACQ-1469)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-20T22:26Z",
+   "result": "Independent reader agent checked the ten sentences drafts 4303290 changed in parent-home-alone-winter-heat-illinois against DCEO How To Apply, DCEO FAQs (Q3, Q4, Q7, Q11) and the ICC release of 9 Dec 2025: all same scope; quotecheck 12/12; no new links. Two minor omissions noted, not reopened. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/parent-home-alone-winter-heat-illinois.md"
+   },
+   "done_utc": "2026-12-20T22:28Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -38461,7 +38468,7 @@
   "picked": "ACQ-1459 done, ACQ-1005 done, ACQ-1460 done, ACQ-1461 done, ACQ-1462 done, ACQ-1463 done, ACQ-1464 done; PJ03 step recorded",
   "why": "Worked: gate 2 passed (domain mailbox readable), payment tool read (too little data), monitor (0 tour requests), 5 held PRs refreshed clean, PJ03 post read; stopped: time; resume: SC4 22:28Z"
  },
- "last_verified_action": "ACQ-1469 done 2026-12-20T22:26Z: Applied all 4 required corrections and 7 of 9 recommended additions in one drafts commit 4303290 (its message names ACQ-1468 by mistake; this is ACQ-1469). Not…",
+ "last_verified_action": "ACQ-1470 done 2026-12-20T22:28Z: Independent reader agent checked the ten sentences drafts 4303290 changed in parent-home-alone-winter-heat-illinois against DCEO How To Apply, DCEO FAQs (Q3, Q…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -39538,21 +39545,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScWzwPgLSVrW3XHNwe",
-   "utc": "2026-12-20T22:26Z",
+   "utc": "2026-12-20T22:28Z",
    "since_utc": "2026-12-20T22:12Z",
    "stock_ready_start": 106,
    "time_s": {
     "planning": 68,
-    "tasks": 564,
+    "tasks": 693,
     "lab: nothing found": 211
    },
-   "mark_utc": "2026-12-20T22:26:03Z",
-   "productive_min": 2,
+   "mark_utc": "2026-12-20T22:28:12Z",
+   "productive_min": 4,
    "deliverables": [
     "verdict:opportunity_map/discovery/scouts[id=SC4]",
     "guide:drafts f46134f",
     "review_packet:ops/reviews/parent-home-alone-winter-heat-illinois.md",
-    "correction:drafts 4303290"
+    "correction:drafts 4303290",
+    "verification:ops/reviews/parent-home-alone-winter-heat-illinois.md"
    ]
   },
   "monitor": {
