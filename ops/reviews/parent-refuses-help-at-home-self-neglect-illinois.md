@@ -99,3 +99,13 @@ Commit 0f1e780 on drafts, read in /tmp/reader-parent-refuses-help-at-home-self-n
 Corrections verified
 Corrections verified: 2026-12-20, agent in cse_014eaiSew7ZzrT2xtDGvSWV5
 Reader: agent in cse_014eaiSew7ZzrT2xtDGvSWV5
+
+## Reader check 2026-12-20 (commit 44eef40)
+
+Commit 44eef40 on drafts, read in /tmp/reader-parent-refuses-help-at-home-self-neglect-illinois (nothing changed). The commit changes the meta description, og:description and JSON-LD description, which read identically (128 characters), and one word in "Who Adult Protective Services covers" ("programme" to "program"). build-guides.py matches the built index.html. quotecheck.py: 8 quotations, 8 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 2 cited pages, 0 unreadable. I fetched ilaging.illinois.gov/protectionadvocacy/abuse.html again today.
+
+- Description: "Illinois defines self-neglect in its Adult Protective Services policy, which also says what happens when an adult declines help." Source, IDoA APS Reports of Self-Neglect Policy (effective 06/01/2020). "Self-Neglect Definition": "A condition that is the result of an eligible adult's inability ..." "Procedure for APS Client Receiving Waiver Services" 1 (repeated in "Procedure for APS Clients NOT Receiving Waiver Services" 1a/2a): "Upon the initial face to face visit, if the APS client declines APS involvement, the APSCW shall make at least one more face to face attempt ..." Case Closure 4: "APS clients who do not consent to the APS Assessment will have their case closed ..." Same scope. The policy is the Illinois Department on Aging's APS policy, and in it "declines help" means declining APS involvement. The description is a summary with no quotation, figure or rule, and the body states the eligible-adult scope.
+- "The Department on Aging's own page on this program states that APS "investigates reports of abuse, neglect, exploitation, and self-neglect of adults age 60 or older, and adults age 18-59 with disabilities living in the community."" Source, ilaging.illinois.gov, heading "Adult Protective Services": "The Adult Protective Services Program (APS) investigates reports of abuse, neglect, exploitation, and self-neglect of adults age 60 or older, and adults age 18-59 with disabilities living in the community." Same scope. The quotation is FOUND and "program" matches the source's own word. The rest of the paragraph is unchanged and checks out against the same page today: "statewide, 24-hour Adult Protective Services Hotline: 1-866-800-1409" and "dial Illinois Relay at 711". The link /guides/illinois-elder-abuse-reporting/ exists on main, and its h1 there reads exactly "What to do about suspected elder abuse or neglect at home in Illinois".
+
+Corrections verified
+Reader: agent in cse_014eaiSc2qmxS2FF3V693fL4
