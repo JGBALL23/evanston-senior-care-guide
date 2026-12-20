@@ -593,6 +593,36 @@
    "not_before_utc": "2026-12-21T15:40Z",
    "waiting_for": "Package PR #442 to merge (open, unmerged at 14:27Z; the package record says #429 and #440 are cut again on main after this merge, since both conflict with it in check-guides.js and _dist/sourcing). Cut both IN A ROW on main once #442 is in main.",
    "note_recheck": "20 Dec 15:3xZ (cse_014eaiScz7qpJquHY251HH57): recheck: package PR #442 still open and unmerged (also #430, #431), so the condition is not met; postponed 24 h (1st postponement)."
+  },
+  {
+   "id": "ACQ-1452",
+   "key": "decision-427-test-digits-20261220",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "supervisor",
+   "priority": 1,
+   "task": "THE DECISION ACQ-1448 ASKED FOR ON #427 (supervising session, 20 Dec 2026). Yes: tools/test_who_to_call_pdf.py may compare telephone numbers by their digits without a leading 1, in both directions ('every number on the sheet is on the guide page' and 'every number on the guide page is on the sheet'), the way the same test already compares its tel: links (digits only, a leading 1 dropped). The test exists to keep the page and the sheet on the same numbers; '800-252-4343' inside the IDPH form's own sentence and '1-800-252-4343' on the sheet are one number, so a comparison by digits keeps what the test protects, and a number missing from either side still fails. The quotation stays word for word. DO: one edit in the test (one normalising helper used by both checks; the failure message still prints the numbers as written), named under 'Tests changed' in #427; rebuild; every suite; then #427 is free for the next cut. Nothing else in #427 changes. #428 stays out of every cut until the owner says yes.",
+   "evidence": "ACQ-1448's own finding: PHONE = (?:1-)?\\d{3}-\\d{3}-\\d{4} matches both forms and the two sets are compared as written (tools/test_who_to_call_pdf.py, the two checks after sheet_nums and guide_nums); a few lines below, the same file already drops non-digits and a leading 1 for the tel: links.",
+   "expected_tour_acquisition_value": "Lets the verified complaint line for a parent in assisted living reach the who-to-call pages and the printable sheet in the next package.",
+   "executor": "worker (review pull request)",
+   "done_when": "#427's branch passes tools/test_who_to_call_pdf.py and every other suite with that one test edit named under 'Tests changed'.",
+   "status": "ready",
+   "found_utc": "2026-12-20T15:32Z"
+  },
+  {
+   "id": "ACQ-1453",
+   "key": "correct-idhs-tty-money-runs-out-20261220",
+   "workstream": "build",
+   "lane": "build",
+   "source": "supervisor",
+   "priority": 2,
+   "task": "A CORRECTION FOUND IN THE PACKAGE REVIEW OF 20 DEC (supervising session). assisted-living-money-runs-out-illinois prints the Department of Human Services Customer Helpline as 1-800-843-6154 (TTY 1-800-447-6404), as HFS's contacts page gives it. IDHS's own contact page gives the same voice number with TTY 1-866-324-5553, and two other guides in the same package (the FIDE-SNP guide and the younger-onset dementia guide) print that one. The owner's source rule of 15 Dec 2026: 'When an official government directory conflicts with the organization directly administering the service, investigate the discrepancy and prioritize the most current verified information.' DO: read both pages again; in the money-runs-out guide give the TTY that IDHS's own page prints for its own line, say in a clause that HFS's page prints another, add idhs_contact to the guide's sources and keep its footnote true; a review pull request for the next cut. If the two pages agree by then, print what they agree on and close this.",
+   "evidence": "Both pages read by the supervising session on 20 Dec 2026: hfs.illinois.gov/medicalclients/medicaidguide/contacts.html ('Illinois Department of Human Services (DHS) Customer Helpline ... TTY: 1-800-447-6404') and dhs.illinois.gov/page.aspx?item=29757 ('Customer Help Line: 1-800-843-6154 · 1-866-324-5553 TTY'). The sentence went live with package #442; it is attributed to HFS's page, so it is accurate as written, but the administering agency's own number comes first under the rule.",
+   "expected_tour_acquisition_value": "A deaf or hard-of-hearing caller reaches the helpline on the number its own agency prints; the guide stays accurate where two State pages differ.",
+   "executor": "worker (review pull request)",
+   "done_when": "A review pull request changes that one sentence and its sources, with both pages re-read that day.",
+   "status": "ready",
+   "found_utc": "2026-12-20T15:32Z"
   }
  ],
  "completed": [
