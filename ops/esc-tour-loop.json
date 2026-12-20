@@ -38751,9 +38751,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScFkuMiqCbFDQUhZim",
-   "utc": "2026-12-20T03:12Z",
+   "utc": "2026-12-20T03:13Z",
    "since_utc": "2026-12-20T03:12Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "productive_min": 1,
+   "time_s": {
+    "lab: nothing found": 63
+   },
+   "mark_utc": "2026-12-20T03:13:03Z"
   },
   "monitor": {
    "last_utc": "2026-12-19T20:43Z"
@@ -69868,10 +69873,10 @@
      "marker": null
     },
     "conversion": {
-     "last_utc": "2026-12-19T16:22Z",
-     "run": "cse_014eaiSbAmVTEHoTwGd3NgvX",
+     "last_utc": "2026-12-20T03:13Z",
+     "run": "cse_014eaiScFkuMiqCbFDQUhZim",
      "project": null,
-     "result": "19 Dec 16:4xZ, lens conversion. Walked the live path on an iPhone-13 and a 1366x800 screen (beacons blocked, so not counted) from the commonest landings in the scoreboard notes: /guides/va-caregiver-support-program/ (top Facebook landing), /guides/does-medicare-pay-for-senior-care/, /guides/evanston-who-to-call/, and the home page. Path works on both: every guide carries the bridge after its first section to the 6-question assessment (/#assessment), the header shows '6 questions' on the phone, and the home page puts 'Ask about a tour' at y=585 (phone) and again after the checklist; who-to-cal…",
+     "result": "Lens conversion (offered), 20 Dec 2026. Question: which number moves if one source doubles, and what do that source's visitors need at the ask. Sources opened this session: ops/cloud.json scoreboard daily rows 16-19 Dec 2026; outcomes --days 28 (22 Nov-19 Dec: 112 qualified visitors, facebook 34, search 13, referral 11, other 54; 6 tour-form views, 0 inquiries); the routine payload's Search Console pages list (period 16 Nov-13 Dec); ledger TOUR-ASK (18 Dec); the live site, 20 Dec 2026, at 390x844 and 1366x800 (Playwright, nothing filled in). Source chosen: search, the only source rising (19 D…",
      "marker": null
     },
     "competitors": {
@@ -69946,6 +69951,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-20T03:13Z",
+     "run": "cse_014eaiScFkuMiqCbFDQUhZim",
+     "lens": "conversion",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "quick": true,
+     "result": "Lens conversion (offered), 20 Dec 2026. Question: which number moves if one source doubles, and what do that source's visitors need at the ask. Sources opened this session: ops/cloud.json scoreboard daily rows 16-19 Dec 2026; outcomes --days 28 (22 Nov-19 Dec: 112 qualified visitors, facebook 34, search 13, referral 11, other 54; 6 tour-form views, 0 inquiries); the routine payload's Search Console pages list (period 16 Nov-13 Dec); ledger TOUR-ASK (18 Dec); the live site, 20 Dec 2026, at 390x844 and 1366x800 (Playwright, nothing filled in). Source chosen: search, the only source rising (19 Dec: 18 google page requests, more than any earlier day). Its top landings by impressions/clicks: /guides/does-medicare-pay-for-senior-care/ (1631 impressions), /guides/va-caregiver-support-program/ (593), /guides/illinois-benefit-access-program/ (438 impressions, 5 clicks, the top clicker), /assisted-living-evanston/ (167). Walk to the tour form on a phone: Medicare guide: first in-body tour link (\"Ask about a tour here\") at about 19,100 px of a 26,265 px page (about 73% down); laptop 11,561 of 16,225. VA caregiver guide and Benefit Access guide: no in-body link to the tour form on either screen; only the nav item \"Tour questions\" (inside the closed menu on a phone). /assisted-living-evanston/: tour link at 1,085 px on a phone, inside the second screen. All four pages returned 200; no broken step found. If search doubles: qualified visitors rise, but mostly on pages whose readers (VA caregiver pay, transit and plate discounts, national Medicare questions) are not at a senior-living decision, so tour-form views barely move; only /assisted-living-evanston/ carries search visitors who are, and its ask is already near the top. Candidates: (1) add a tour ask to the VA and Benefit Access guides: failed: it changes where Westminster Place is presented (owner's ground), and these readers are not choosing a community; a softer next step there is the TOUR-ASK ledger's open question (what else a family could ask for), a model question for Joseph, not a fix. (2) move the Medicare guide's ask higher: failed: the owner's rule of 16 Dec holds the ask until 25 genuine tour-form views (now 6), and the page's next-step block was already read (PJ01, 17 Dec). (3) a defect to repair now: none found. Views enough to judge the ask: 25 genuine tour-form views (owner's first review point); at the 28-day rate of 6 that is about four months unless local-intent search grows. No project. Nothing built."
+    },
     {
      "utc": "2026-12-20T02:43Z",
      "run": "cse_014eaiScwb3mq5KxkHAwpujr",
@@ -70694,19 +70711,6 @@
      "beyond_cadence": false,
      "minutes": 0,
      "result": "Lens conversion, 17 Dec 2026. Source that could double: Evanston memory-care and dementia searches (Search Console read of 16 Dec: eight queries naming Evanston, 80 impressions, positions 60-90, 0 clicks). PR #378 points them at the licensed list (title and description; today's commit 729a1c4 adds the first-screen answer naming the three Alzheimer's Special Care Programs, reader-verified publish-ready). Sources opened today: the live licensed list (evanstonseniorcareguide.com/guides/licensed-assisted-living-evanston-idph-list/, 200), walked on an iPhone 13 profile with beacons blocked (no visit counted); IDPH Facility Lookup (re-read by headless browser); research-index results for 'memory care evanston il' and 'dementia care evanston il' (directories, the City's Dementia Friendly pages at 3 and 7, nothing answers from the state record). Walk: 1,117 words, 11.4 screens. The header carries 'Tour questions' and '6 questions' on screen one; in the body the first named step is 'Which care fits? 6 questions' at 4.7 screens, /assisted-living-evanston/ at 9.6, the assessment at 10.1. A visitor who has just read a list of licensed places usually means to visit one, but the body never names the twelve tour questions. CLEAR FAULT (a next step with no name in the body): fixed now as commit f4daf35 on PR #378, one sentence in 'How to read each record yourself': 'Before you visit any of them, the twelve questions to ask on a tour (/#tour) cover what the state's record does not.' Suites 837/837, 8979/0, Simple First 381/381; reader check ACQ-1281 (agent, this session). No change to the tour form, consent, privacy or Westminster Place wording. The ask itself is not judged: 2 genuine tour-form views to date against the review threshold of 25 (owner rule of 16 Dec). No new project: the fix lives inside PJ06's open step. To measure: tour-path steps (checklist opens, /#tour arrivals) from this page after #378 is live, read at the weekly attribution read."
-    },
-    {
-     "utc": "2026-12-16T19:46Z",
-     "run": "cse_014eaiSfFQuzFQiMASjyrWEE",
-     "lens": "operations",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/improve/proposals/2026-12-16-status-chars-measured-at-the-reader.md"
-     ],
-     "beyond_cadence": false,
-     "minutes": 0,
-     "result": "Lens operations, 16 Dec 2026. RECORDS READ: python3 ops/loopctl.py efficiency (15 Dec 19:28Z-16 Dec 19:28Z: 19 sessions, 6.13 h, median 13 min, 13 under 30 min, stops 15 no-worthwhile-work and 4 context-full; 86 tasks; 60 status calls, 918,169 status characters = 52% of 1,751,993 helper characters); planner/improve changes under test; controller/sessions of the last 24 h (start, end, stop, considered); ops/tools/status_digest.py; loopctl.py side_count(). JUDGED FIRST: yesterday's operations change was the status digest and its method line (15 Dec 19:45Z). Today's numbers cannot judge it: side_count() adds every status output to status_chars, also when the digest writes it to a file, so 15,302 characters a call is the helper's output, not what sessions read. KEEP the digest (this session read 1,100-character digests after one full first status); CORRECT the measure. Other changes under test are not due (package-one-cut reads 18 Dec, look-when-queue-empty 19 Dec): today's package was cut once and done, no recut refused. LARGEST WASTE OF THE DAY: unmeasured context; second, short sessions (13 of 19 under 30 minutes) are mostly night watch and empty looks the 16 Dec rests already address. BUILT: status_digest.py now runs the helper with ESCG_STATUS_TO_FILE=1 (no effect until the helper reads it); proposal ops/improve/proposals/2026-12-16-status-chars-measured-at-the-reader.md for the supervising session (counter split read/written, number: status characters read per call under 3,000 within a week, deliverables per session hour not lower; test; undo). Nothing loosened. Verdict: one measurement fix proposed, the digest kept."
     }
    ],
    "lenses": [
@@ -70857,9 +70861,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 8,
-    "empty_minutes": 0,
-    "last_utc": "2026-12-20T02:43Z",
+    "empty_streak": 9,
+    "empty_minutes": 1,
+    "last_utc": "2026-12-20T03:13Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
