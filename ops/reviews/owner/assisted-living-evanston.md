@@ -24,3 +24,5 @@ For Joseph. One screen. Pull request: #432 (draft, excluded from every package u
 - no
 
 - 20 Dec 2026 (ACQ-1434, ESCG worker cse_014eaiSf9tmJk8nQexXjtXhy): phone layout, commit c60e0ba on #432. Below 700px the comparison shows one block per establishment, same alphabetical order, same text; the table stays on wide screens; the section has not moved. Checked at 360, 390 and 430px: no sideways scroll, all four names reached by scrolling down only. Still a draft, excluded.
+
+- 20 Dec 2026 (supervising session, daily check): the two website rows of #432 checked by its own fetch of the four communities' pages: 9 of 9 quotations found on the pages named, and the 4 'does not mention' statements hold. The State-record cells are read against IDPH's lookup in the owner's browser before the page is published.

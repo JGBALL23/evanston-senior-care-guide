@@ -22,3 +22,5 @@ For Joseph. One screen. Pull request: #433 (draft, excluded from every package u
 - yes without the Westminster Place paragraph
 - yes, and take #418 without its retitle
 - no
+
+- 20 Dec 2026 (supervising session, daily check): a fact for the Westminster Place paragraph. Its own page (presbyterianliving.org/our-locations/westminster-place/, read 20 Dec 2026) places memory care in "our specialized Foster Pavilion in the McGaw Care Center community". One more choice for you: yes, with that sentence and its source in place of 'ask any community which license covers it'. Nothing in the draft is changed until you say so.
