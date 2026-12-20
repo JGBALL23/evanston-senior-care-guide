@@ -39063,18 +39063,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSezQ2Ek6oVrB2diCkn",
-   "utc": "2026-12-20T14:28Z",
+   "utc": "2026-12-20T14:30Z",
    "since_utc": "2026-12-20T14:27Z",
    "stock_ready_start": 106,
    "time_s": {
     "tasks": 46,
-    "planning": 49
+    "planning": 144
    },
-   "mark_utc": "2026-12-20T14:28:35Z",
-   "current": {
-    "what": "plan:search",
-    "since_utc": "2026-12-20T14:28Z"
-   }
+   "mark_utc": "2026-12-20T14:30:10Z",
+   "productive_min": 0
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
@@ -49673,9 +49670,9 @@
     "evidence": "The demand lane's evidence: public Q&A sites, forums, community boards and news comment sections (type, venue kind and date only); Search Console queries when available.",
     "output": "Topics committed to DEMAND.md's Open list on drafts, at most three open at once (step 7). Deliverable type demand_topic.",
     "why": "Each topic becomes a guide draft at 6 AM the next morning.",
-    "last_checked_utc": "2026-12-19T14:57Z",
-    "next_check_utc": "2026-12-20T14:57Z",
-    "last_result": "19 Dec 15:0xZ: drafts DEMAND.md ## Open still holds the same 3 topics (help-refusal, Evanston lease before a move, staying home alone in winter) = the lane's three-open limit; the drafts routine has not moved any to Done since 18 Dec; ACQ-1257 already waits for the next free slot. No new topic can …",
+    "last_checked_utc": "2026-12-20T14:30Z",
+    "next_check_utc": "2026-12-21T14:30Z",
+    "last_result": "20 Dec 14:4xZ: DEMAND.md Open on drafts holds 2 of 3 (one slot free). A sub-agent ran 8 searches in family wording; it saw no public forum questions, only official and legal-aid pages (a search-result gap, which DEMAND.md does not accept as evidence). Its 3 candidates were checked against main's _d…",
     "last_added": 0,
     "topic_rule": "In force from 7 Dec 2026 (ACQ-703, Search Console week 28 Nov-4 Dec against 21-27 Nov: Illinois-named guides +36%, VA guides +63%, national Medicare-topic guides -62%): take new guide topics where the answer is Illinois's, the VA's or Evanston's to give (a State program, form, right, deadline or office); national Medicare-only questions wait. Ends when the 9 Dec or 16 Dec Make read shows the Medicare-topic family recovering (impressions a week back above the Illinois-named family's) or the Illinois and VA families no longer rising; the next search-console sweep records which."
    },
@@ -49817,6 +49814,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-20T14:30Z demand-questions +0: 20 Dec 14:4xZ: DEMAND.md Open on drafts holds 2 of 3 (one slot free). A sub-agent ran 8 searches in family wording; it saw no public forum questions, only offi…",
    "2026-12-20T14:07Z live-accuracy +0: 20 Dec 14:1xZ: main 544adc8 changed 23 guides since the 19 Dec check (25d2e8b); quotecheck on those 23: 19 all FOUND (incl. #425's witness sentence on the adva…",
    "2026-12-20T14:02Z asset-gaps +0: 20 Dec 14:1xZ: evidence unchanged since the 02:3xZ sweep: newest Search Console read is still 19 Dec (ops/research/gsc-2026-12-19-chrome.md, already swept); 08…",
    "2026-12-20T13:38Z site-health +0: Clean, 20 Dec 13:4xZ: live sitemap 124 URLs all HTTP 200 with a phone agent, the same as main 544adc8's sitemap.xml (only the new #441 page, not yet merged, is…",
@@ -49875,8 +49873,7 @@
    "2026-12-16T15:15Z live-accuracy +1: 16 Dec 15:2xZ: main still 270e32a, but quotecheck --all re-run because sources move: 1 new NOT FOUND, va-nursing-home-and-respite-care (VA.gov CLC page reworde…",
    "2026-12-16T15:11Z search-console +0: 16 Dec 15:1xZ: no Search Console read newer than Make's of 9 Dec 19:41Z (9 Nov-6 Dec), already used; state.json search_console last checked 18 Nov. Make's week…",
    "2026-12-16T14:00Z publish-ready +0: 16 Dec 14:05Z: no drafts-only page exists (see draft-review), so none qualifies for packaging from drafts; every verified review PR is in package #357 or named…",
-   "2026-12-16T14:00Z draft-review +0: 16 Dec 14:05Z: compared slugs in drafts' build-guides.py (head 9cf784f) with main's: no guide is on drafts and not on main (the worker builds new guides as rev…",
-   "2026-12-16T03:22Z asset-gaps +0: 16 Dec 03:2xZ: no evidence newer than the 15 Dec passes: drafts unchanged since 15:50Z, Search Console still the 9 Dec read, open build PRs (#335, #339, #342, …"
+   "2026-12-16T14:00Z draft-review +0: 16 Dec 14:05Z: compared slugs in drafts' build-guides.py (head 9cf784f) with main's: no guide is on drafts and not on main (the worker builds new guides as rev…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
