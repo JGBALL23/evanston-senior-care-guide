@@ -558,21 +558,6 @@
    "executor": "worker (draft review pull request, excluded from the package); the owner answers after seeing the page",
    "done_when": "draft pull request open and excluded, ops/reviews/owner note written",
    "found_utc": "2026-12-20T00:37Z"
-  },
-  {
-   "id": "ACQ-1445",
-   "task": "Verify the corrections to parent-refuses-help-at-home-self-neglect-illinois",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:parent-refuses-help-at-home-self-neglect-illinois:0f1e780",
-   "priority": 1,
-   "evidence": "drafts commit 0f1e780 (fix of the two sentences reopened by ACQ-1444)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-20T13:19Z"
   }
  ],
  "completed": [
@@ -37838,6 +37823,28 @@
    },
    "done_utc": "2026-12-20T13:19Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1445",
+   "task": "Verify the corrections to parent-refuses-help-at-home-self-neglect-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-refuses-help-at-home-self-neglect-illinois:0f1e780",
+   "priority": 1,
+   "evidence": "drafts commit 0f1e780 (fix of the two sentences reopened by ACQ-1444)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-20T13:19Z",
+   "result": "Independent reader checked drafts 0f1e780: the referral sentence and the case-plan sentence are now limited to their source headings (items 1b, 1c and 2b for parents not receiving waiver services; items 2 and 3, the care coordinator, for those who are). Quotecheck 8/8; policy PDF re-read (effective 06/01/2020, 7 pages). Corrections verified, so the page qualifies for the next publish batch (packet: publish-ready after corrections, corrections verified).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md; drafts 0f1e780"
+   },
+   "done_utc": "2026-12-20T13:20Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -37848,7 +37855,7 @@
   "picked": "ACQ-1439 ready (added)",
   "why": "Worked: night monitor (site ok, 0 tour requests, 0 new replies; #384 dirty again -> ACQ-1439 queued); stopped: no-worthwhile-work; resume: 12:00Z window opens"
  },
- "last_verified_action": "ACQ-1444 done 2026-12-20T13:19Z: Independent reader checked the 10 sentences that drafts 218bcfd changed. 8 hold; 2 are reopened: the two sentences added from recommended additions A1 (referra…",
+ "last_verified_action": "ACQ-1445 done 2026-12-20T13:20Z: Independent reader checked drafts 0f1e780: the referral sentence and the case-plan sentence are now limited to their source headings (items 1b, 1c and 2b for p…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38908,10 +38915,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSew7ZzrT2xtDGvSWV5",
-   "utc": "2026-12-20T13:19Z",
+   "utc": "2026-12-20T13:20Z",
    "since_utc": "2026-12-20T12:11Z",
    "stock_ready_start": 106,
-   "productive_min": 15,
+   "productive_min": 17,
    "deliverables": [
     "pr:#384 @ 7adfc17",
     "guide:PR #440 @ ac79da7b",
@@ -38919,18 +38926,15 @@
     "verification:ops/reviews/northbrook-who-to-call.md; PR #440 @ 1c660a30",
     "review_packet:ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md",
     "correction:drafts 218bcfd",
-    "verification:ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md (Reopened)"
+    "verification:ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md (Reopened)",
+    "verification:ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md; drafts 0f1e780"
    ],
    "time_s": {
-    "tasks": 3899,
+    "tasks": 3997,
     "planning": 111,
     "lab: nothing found": 70
    },
-   "mark_utc": "2026-12-20T13:19:00Z",
-   "current": {
-    "what": "ACQ-1445",
-    "since_utc": "2026-12-20T13:19Z"
-   }
+   "mark_utc": "2026-12-20T13:20:38Z"
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
