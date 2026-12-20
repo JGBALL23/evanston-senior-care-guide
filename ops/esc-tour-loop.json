@@ -593,6 +593,25 @@
    "not_before_utc": "2026-12-21T15:40Z",
    "waiting_for": "Package PR #442 to merge (open, unmerged at 14:27Z; the package record says #429 and #440 are cut again on main after this merge, since both conflict with it in check-guides.js and _dist/sourcing). Cut both IN A ROW on main once #442 is in main.",
    "note_recheck": "20 Dec 15:3xZ (cse_014eaiScz7qpJquHY251HH57): recheck: package PR #442 still open and unmerged (also #430, #431), so the condition is not met; postponed 24 h (1st postponement)."
+  },
+  {
+   "id": "ACQ-1455",
+   "task": "PUBLIC CONTACT ADDRESS, OWNER REVIEW (prepared, not started). The owner set up mail on the guide's own domain on 20 Dec 2026 and said: \"Do not change public contact information or send test emails without my approval.\" On his yes, and with the address he names (a role address on the domain is recommended to him over a personal one), build ONE pull request that changes the contact line 'Questions or a correction? Write to ...' from the Gmail address to that address: the two lines in build-guides.py and the one in check-guides.js that carry the mailto, rebuilt (131 pages on main d8b03b6: 129 guides, the guides index, the sourcing page). Nothing else in the pull request. The privacy notice's contact (the older address of the same Gmail account, with its 30-day promise) is a separate decision of his and is not touched by this task. Until his yes: write the domain address nowhere in this repository, on no page and in no listing.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "ownerreview:public-contact-address",
+   "priority": 3,
+   "status": "waiting_on_owner",
+   "waiting_for": "His yes to changing the public contact, and which address the pages should show (asked in the audit's conversation on 20 Dec). Recorded in owner_decisions when he answers.",
+   "evidence": "owner_decisions 2026-12-20T15:53Z; ops/operator/sender-transition.md; main d8b03b6: git grep of the Gmail address gives build-guides.py (2 lines), check-guides.js (1 line) and 131 built pages; privacy.html names the older address",
+   "expected_tour_acquisition_value": "small and indirect: a contact on the guide's own domain reads as an established publication to a family or a partner checking who is behind a page",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (one draft pull request for the package once he has said yes; no page changes before that)",
+   "done_when": "after his yes: the pull request is open with every test passing and the address he named; before his yes this task stays as it is",
+   "found_utc": "2026-12-20T16:26Z"
   }
  ],
  "completed": [
@@ -74789,6 +74808,22 @@
    "means": "A reading by the session that heard him, not a rule of its own. (1) SCOPE: every senior community with an Evanston address that a public record or its own site verifies, of every kind, not only the four licensed establishments: task register:evanston-communities builds that register (research and data, no page). (2) PULL REQUEST #439 was prepared by another assistant under his account (branch codex/evanston-community-visits-review, a new page /evanston-visits/ and one link on /assisted-living-evanston/). It is held like the line D drafts: in controller/package/excluded, and nobody merges, closes, edits or rebuilds it without his word. (3) MEASUREMENT is designed, not built (ops/research/measurement-community-interest-design-2026-12-19.md): no new counted step, tag or stored field goes live without his yes; his words of 16 Dec stand. (4) UNCHANGED: the Westminster Place tour request, every disclosure text, the privacy notice, the held pages. No community is contacted. (5) A chatbot stays deferred, and so does the line of work he deferred on 19 Dec (private table).",
    "recorded_by": "Claude, the owner's audit session of 18 and 19 Dec",
    "applied": "20 Dec 2026, ESCG worker cse_014eaiSf9tmJk8nQexXjtXhy: register built (ACQ-1433, ops/research/evanston-community-register-2026-12.md and .json, with the table against #439); #432 phone layout (ACQ-1434, c60e0ba, reader-verified). The hub (ACQ-1435) waits for his four answers. #439 not touched."
+  },
+  {
+   "utc": "2026-12-20T15:53Z",
+   "source": "the owner, in the audit's conversation (Sun 20 Dec 2026, 09:53 Chicago)",
+   "for": "supervisor and worker",
+   "words": [
+    "I have officially set up Google Workspace for ESCG. New primary business email: [an address on the guide's own domain; it is kept in the private table and not written here]. Existing email: evanstonseniorcareguide@gmail.com. SPF, DKIM and DMARC have passed testing. Automatic forwarding from the existing Gmail to the new business inbox is enabled, with original copies retained.",
+    "I want to transition future outreach to our professional domain email while preserving all existing conversations, relationships and automations.",
+    "Audit every affected integration, including Gmail, Airtable, Make, scheduled tasks, website contact information and outreach procedures.",
+    "Prepare and implement the transition within existing authorizations. Identify anything requiring my manual authentication or approval.",
+    "Ensure no missed replies, duplicate outreach, broken automations or unnecessary changes to existing workflows. Maintain our existing outreach safeguards and gradually establish the new domain's sending reputation.",
+    "Do not delete or disconnect the original Gmail account. Do not change public contact information or send test emails without my approval.",
+    "Verify everything and report any remaining limitations."
+   ],
+   "means": "A reading by the session that heard him, not a rule of its own. The whole of it, with what was found, is in ops/operator/sender-transition.md. (1) TWO ADDRESSES, ONE RULE EACH: a thread that exists stays with the Gmail address and the Gmail account, exactly as today; a NEW first contact (email, or a form where a reply address is typed) moves to the domain address in steps, and what a step does not cover leaves from the Gmail address, so the day's list keeps its size and order. One email per organisation, ever, counts both addresses together. (2) NOTHING STARTS before two things only he can do: the domain mailbox signed in in the Chrome profile the operator works in (on 20 Dec 16:30Z it was not), and the name shown beside the domain address set or confirmed by him (his own test of 15:39Z shows 'Evanston Senior Care Guide Gonzales'). Until then every send is from the Gmail account as today. (3) THE STEPS are a reading of his word 'gradually', a schedule with an end and not a cap on the day's work: at most 10 a day until 50 are sent from the domain address, 20 a day until 150, 35 a day until 300, then every first contact; a step is passed only with not more than 3 in 100 returned as unknown or blocked and no warning from Gmail. (4) REPLIES: the connector and the worker's watch see the Gmail account only. The operator reads the domain mailbox in Chrome at every run and records each send, reply, automatic reply and bounce there with \"sender\": \"domain\". A copy that the Gmail account forwarded into the domain mailbox is handled in the Gmail account and never answered from the domain mailbox. (5) DUPLICATES: before a round from the domain address the usual check AND the same search in the domain mailbox's own Sent. (6) THE TOOL: ops/operator/mkbatch_send.py takes ESCG_FROM; unset, it prints byte for byte what it printed before. (7) FOR THE WORKER: nothing changes. Items are prepared as before; the connector, monitor step c and the duplicate check stay on the Gmail account, which is not deleted, disconnected or re-pointed; a send from the domain address will not be in the connector's Sent, so for those the registry and the state hashes are your check and the operator's Sent search is the second layer. (8) HELD FOR HIS YES: the public contact (the mailto line on 131 pages, the privacy notice's contact, the address in listing applications) and any test email. Nobody writes the domain address on a page, in a listing or in this repository before he says so. (9) UNCHANGED: Make, Airtable, the scheduled tasks, the tour form and its notices, the privacy notice, the Gmail account's forwarding and filter. No setting in either mailbox is changed by any session.",
+   "recorded_by": "Claude, the owner's audit session of 18 to 20 Dec"
   }
  ],
  "strategy": {
