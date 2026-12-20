@@ -37949,10 +37949,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-20T13:28Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (payload carried the 16 Dec Search Console read, already recorded)",
-  "picked": "ACQ-1439 done; ACQ-1324 done (PR #440); ACQ-1440 done; ACQ-1441 done; ACQ-1442 done; ACQ-1443 done; ACQ-1444 done (reopened 2); ACQ-1445 done; ACQ-1257 dropped (covered by #429)",
-  "why": "Worked: Northbrook who-to-call PR #440 built and verified, #384 refreshed clean, the 20 Dec drafts page reviewed, corrected and verified; stopped: context-full; resume: package cut 14:00Z"
+  "utc": "2026-12-20T14:01Z",
+  "event": "Make controller: completion of cse_014eaiSew7ZzrT2xtDGvSWV5",
+  "picked": "ACQ-1446 done, ACQ-1447 done, ACQ-1448 blocked, ACQ-1449 done",
+  "why": "Worked: self-neglect guide to PR #441 after main's gate fix on drafts (reader-verified); daily package #442 cut (9 new guides, 8 corrections); stopped: context-full; resume: next session takes the sweeps due 14:13Z"
  },
  "last_verified_action": "ACQ-1449 done 2026-12-20T14:01Z: Package PR #442 (claude/package-20261220, head db433fb1, cut from main 544adc8 at 14:01Z) holds #426 (14 re-cut PRs), #430, #431 and #441: 9 new guides and 8 l…",
  "last_stop": {
@@ -39028,27 +39028,128 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSc2qmxS2FF3V693fL4",
-   "utc": "2026-12-20T14:01Z",
-   "since_utc": "2026-12-20T13:28Z",
-   "stock_ready_start": 106,
-   "time_s": {
-    "planning": 152,
-    "tasks": 1341,
-    "lab: nothing found": 493
-   },
-   "mark_utc": "2026-12-20T14:01:06Z",
-   "productive_min": 10,
-   "deliverables": [
-    "verification:ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md",
-    "publish_pr:PR #441",
-    "pr:PR #442"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSc2qmxS2FF3V693fL4",
+    "start_utc": "2026-12-20T13:28Z",
+    "end_utc": "2026-12-20T14:01Z",
+    "launch": "completion of cse_014eaiSew7ZzrT2xtDGvSWV5",
+    "time_by_kind": {
+     "planning": 3,
+     "tasks": 22,
+     "lab: nothing found": 8,
+     "close": 0
+    },
+    "helper": {
+     "calls": 68,
+     "chars": 154692,
+     "status_calls": 3,
+     "status_chars": 48611,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 3
+    },
+    "refused_by": {
+     "start (annex not read)": 2,
+     "close: CONTEXT FULL AFTER 33 MINUTES Say in": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "monitor",
+      "package",
+      "review"
+     ],
+     "annex_chars": 45726
+    },
+    "outcome": "Worked: self-neglect guide to PR #441 after main's gate fix on drafts (reader-verified); daily package #442 cut (9 new guides, 8 corrections); stopped: context-full; resume: next session takes the sweeps due 14:13Z",
+    "done": 4,
+    "changed": 9,
+    "tasks": "ACQ-1446 done, ACQ-1447 done, ACQ-1448 blocked, ACQ-1449 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-20T14:34Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 1.8,
+    "budget_used_hours_7d": 15.9,
+    "productive_min": 10,
+    "deliverables": [
+     "verification:ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md",
+     "publish_pr:PR #441",
+     "pr:PR #442"
+    ],
+    "stop_reason": "context-full",
+    "class": "continuing",
+    "stop": null,
+    "considered": "filled by: the Control row's procedure (34,000 characters), the first status printed field by field (about 10,000), the package and review annexes in full plus parts of keep, build and monitor, the reader brief (4,200 characters, word for word), the open-PR list, three rounds of package merges with per-commit suite bisection, and porting build-guides.py entries. Checked: plan distribution +0 (no new scoreboard evidence; posts wait on ACQ-848); plan search +0 (no Search Console read newer than 19 Dec; the map's gaps wait on line D or are in the package); sweeps draft-review +0, publish-ready +1 (ACQ-1446), site-health clean; lab markets: a repository-only look found nothing new, since every …",
+    "resume_when": "now: sweeps asset-gaps 14:13Z, live-accuracy 14:34Z, demand-questions 14:57Z, ACQ-1399 15:00Z, plan pass for the unplanned lanes",
+    "sweep_due_left": [
+     "asset-gaps"
+    ],
+    "sessions_24h": 31,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "markets",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "retrospective"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 13,
+     "empty_minutes": 7,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "unshipped work: 2 verified pull requests cannot merge until they are cut again from main (#429, #440)",
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens retrospective",
+     "planning: build, publish, demand, technical",
+     "sweep angles: asset-gaps",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSew7ZzrT2xtDGvSWV5",
     "start_utc": "2026-12-20T12:11Z",
@@ -48468,110 +48569,12 @@
     },
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbGJ8eULG2VvEW6fJb",
-    "start_utc": "2026-12-17T15:08Z",
-    "end_utc": "2026-12-17T15:11Z",
-    "launch": "completion of cse_014eaiSc3kqcpzyJZTPZQe2u",
-    "time_by_kind": {
-     "tasks": 2,
-     "planning": 0,
-     "projects": 0,
-     "close": 0
-    },
-    "helper": {
-     "calls": 27,
-     "chars": 67473,
-     "status_calls": 4,
-     "status_chars": 30140,
-     "status_file_calls": 3,
-     "status_file_chars": 22234,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep"
-     ],
-     "annex_chars": 17500
-    },
-    "outcome": "Worked: DEMAND topic added on drafts (parent refuses help at home, 6adb23b) and PJ22 send-day gate checked (104-0666 live); stopped: no-worthwhile-work; resume: project step 15:30Z",
-    "done": 1,
-    "changed": 3,
-    "tasks": "ACQ-1206 done; PJ22 step recorded (waiting); plan demand +0",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-12-17T15:30Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.0,
-    "budget_used_hours_7d": 28.1,
-    "productive_min": 2,
-    "deliverables": [
-     "demand_topic:drafts 6adb23b",
-     "project:PJ22 distribution"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "demand: planned +0 (Open back at 3 of 3; four gated topics wait for the 18 Dec drafts run); build cooling until 18 Dec 02:19Z; publish until 18 Dec 02:34Z; search and distribution until 19 Dec 15:04Z; technical until 17 Dec 17:53Z; conversion until 18 Dec 15:49Z; partnerships until 20 Dec 13:25Z; sweep: none due (operator-next 19:26Z, search-console 19:33Z); fallback resting until 18:08Z after an empty look; frontier not due; stock 187 ready vs 150 target; package cut done today; monitor last 08:58Z; ACQ-1009 waits on Joseph's lettered decision (no answer recorded)",
-    "resume_when": "next project step at 15:30Z, ACQ-848 at 16:00Z, lens seekers at 17:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 27,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 187,
-     "ready_end": 187,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-20T13:28Z",
+   "written_utc": "2026-12-20T14:01Z",
    "eligible_now": 6,
    "next_due": [
-    {
-     "utc": "2026-12-20T14:00Z",
-     "what": "daily package cut"
-    },
-    {
-     "utc": "2026-12-20T14:13Z",
-     "what": "sweep angle asset-gaps"
-    },
     {
      "utc": "2026-12-20T14:34Z",
      "what": "sweep angle live-accuracy"
@@ -48587,6 +48590,14 @@
     {
      "utc": "2026-12-20T15:30Z",
      "what": "project step"
+    },
+    {
+     "utc": "2026-12-20T15:40Z",
+     "what": "ACQ-1390"
+    },
+    {
+     "utc": "2026-12-20T15:40Z",
+     "what": "ACQ-1402"
     }
    ]
   },
@@ -48735,7 +48746,7 @@
     "merged_utc": "2026-12-19T15:20Z"
    }
   },
-  "next_discovery": "Operating window opens 12:00Z: ACQ-1439 (refresh #384, dirty after #424 merged) and ACQ-1324 come due, then the 14:00Z package cut. Waiting on Joseph: ACQ-848, ACQ-1009, ACQ-1435 and package lines A, C, D, E (Elderwerks listing #428).",
+  "next_discovery": "Due next: sweeps live-accuracy 14:34Z and demand-questions 14:57Z, ACQ-1399 15:00Z, and a plan pass for build, demand, technical, conversion and partnerships. Package #442 waits for the supervising session merge (~15:10Z); after it, #429 and #440 need cutting again on main. ACQ-1448 (#427) needs the supervising session to decide a test change. Waiting on Joseph: ACQ-848, ACQ-1009, ACQ-1435 (line D answers).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
