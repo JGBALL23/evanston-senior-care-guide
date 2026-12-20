@@ -38068,6 +38068,31 @@
     "ref": "#443 905a3d5"
    },
    "done_utc": "2026-12-20T16:08Z"
+  },
+  {
+   "id": "ACQ-1456",
+   "task": "Scout SC5 'Recheck' (due 20 Dec 16:33Z): has the reopen condition of any watch, waiting, owner or drop item come true? Test only the condition in each item's note.",
+   "workstream": "search",
+   "lane": "search",
+   "scout": "SC5",
+   "source": "scout",
+   "key": "scout:SC5:20261220",
+   "evidence": "opportunity_map/discovery/scouts SC5 (next_due 2026-12-20T16:33Z); item notes; ops/state.json; owner_decisions; completed tasks",
+   "expected_tour_acquisition_value": "Reopens stalled routes to families as soon as their condition holds, so no prepared channel waits longer than needed.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "Every watch, waiting and owner item with a testable condition checked; items whose condition came true changed with the reason in the note; scout fields and discovery log updated.",
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-20T16:44Z",
+   "result": "Checked every watch, waiting and owner item with a testable condition against state.json (by domain hash), owner_decisions and completed tasks, plus two live URLs. Three conditions came true: I02a -> done (the marked tour-form test of 16 Dec 22:53Z proved storage and notification delivery); S6 -> done (ACQ-012 measured the 16 Dec read; no title change called for); D-estate-sales -> act (a move-manager reply on 14 Dec; the class is already in operator stock, so no new proposal). Unchanged after check: S2 (next read about 23 Dec), R1, R8, R12, D-weak-ties (kill 8 Jan), D-griefshare (403), F191a (unreachable). No item reopened to open, so no new task.",
+   "verdicts": "I02a done; S6 done; D-estate-sales act; 7 unchanged",
+   "sources": "ops/state.json, owner_decisions 2026-12-16T22:50Z, ACQ-012, griefshare.org/findagroup (403, 20 Dec), mindhaven.org (unreachable, 20 Dec)",
+   "deliverable": {
+    "type": "map_item",
+    "ref": "opportunity_map items I02a, S6, D-estate-sales; scout SC5"
+   },
+   "done_utc": "2026-12-20T16:44Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -38078,7 +38103,7 @@
   "picked": "ACQ-1452 done, ACQ-1453 done, ACQ-1454 done",
   "why": "Worked: #427 test decision applied (e297278), IDHS TTY correction PR #443 reader-verified, lab tool fix; stopped: no-worthwhile-work; resume: 19:03Z sweep, 20:58Z monitor, 22:10Z PJ03 read"
  },
- "last_verified_action": "ACQ-1453 done 2026-12-20T16:08Z: Both pages re-read 20 Dec: HFS contacts prints DHS Customer Helpline TTY 1-800-447-6404; IDHS Contact IDHS prints 1-866-324-5553 TTY (same voice line 1-800-843…",
+ "last_verified_action": "ACQ-1456 done 2026-12-20T16:44Z: Checked every watch, waiting and owner item with a testable condition against state.json (by domain hash), owner_decisions and completed tasks, plus two live U…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38282,8 +38307,8 @@
     "lane": "local_seo",
     "class": "weekly Search Console read",
     "status": "waiting",
-    "note": "next 25 Nov (ACQ-005, ACQ-012, ACQ-017) | 29 Nov 2026 (SC5, ACQ-261): Make read Search Console on 25 Nov (period 26 Oct-22 Nov, 1,242 impressions, 2 clicks); next weekly read expected about 2 Dec. | 3 Dec 2026 (SC5, ACQ-448): Make read Search Console on 2 Dec 20:11Z (period 2-29 Nov: 2,461 impressions, 8 clicks, average position 32.3; recorded in cloud.json); next weekly read expected about 9 Dec. | 6 Dec 2026 (SC5, ACQ-682): the 6 Dec Make start repeats the 2 Dec 20:11Z read (already in cloud.json); no newer read; next weekly read expected about 9 Dec. | 2026-12-13 (SC5, ACQ-997): condition met: Make read Search Console 9 Dec 19:41Z (period 9 Nov-6 Dec: 3,807 impressions, 13 clicks), recorded in cloud.json and used by PJ30; next weekly read expected about 16 Dec (PJ06 waits on it). Stays waiting for the next read.",
-    "checked_utc": "2026-12-13T16:33Z"
+    "note": "next 25 Nov (ACQ-005, ACQ-012, ACQ-017) | 29 Nov 2026 (SC5, ACQ-261): Make read Search Console on 25 Nov (period 26 Oct-22 Nov, 1,242 impressions, 2 clicks); next weekly read expected about 2 Dec. | 3 Dec 2026 (SC5, ACQ-448): Make read Search Console on 2 Dec 20:11Z (period 2-29 Nov: 2,461 impressions, 8 clicks, average position 32.3; recorded in cloud.json); next weekly read expected about 9 Dec. | 6 Dec 2026 (SC5, ACQ-682): the 6 Dec Make start repeats the 2 Dec 20:11Z read (already in cloud.json); no newer read; next weekly read expected about 9 Dec. | 2026-12-13 (SC5, ACQ-997): condition met: Make read Search Console 9 Dec 19:41Z (period 9 Nov-6 Dec: 3,807 impressions, 13 clicks), recorded in cloud.json and used by PJ30; next weekly read expected about 16 Dec (PJ06 waits on it). Stays waiting for the next read. | 2026-12-20 (SC5, ACQ-1456): newer reads arrived (Make 16 Dec, Chrome 19 Dec 15:31Z, both on file and planned from). Still waiting for the next weekly read (about 23 Dec).",
+    "checked_utc": "2026-12-20T17:10Z"
    },
    {
     "id": "S3",
@@ -38315,9 +38340,9 @@
     "id": "S6",
     "lane": "local_seo",
     "class": "titles and snippets",
-    "status": "waiting",
-    "note": "35 of 36 titles exceed 65 characters (main 4dc2468, 22 Nov); act only on Search Console evidence (ACQ-005); PR #81 awaits merge | 29 Nov 2026 (SC5, ACQ-261): PR #81 merged 28 Nov 21:16Z and live; its effect is measured by ACQ-012 (Search Console after the change). Act on titles only on that Search Console evidence.",
-    "checked_utc": "2026-11-29T16:50Z"
+    "status": "done",
+    "note": "35 of 36 titles exceed 65 characters (main 4dc2468, 22 Nov); act only on Search Console evidence (ACQ-005); PR #81 awaits merge | 29 Nov 2026 (SC5, ACQ-261): PR #81 merged 28 Nov 21:16Z and live; its effect is measured by ACQ-012 (Search Console after the change). Act on titles only on that Search Console evidence. | 2026-12-20 (SC5, ACQ-1456): condition met: ACQ-012 measured the 16 Dec Search Console read (no local query at position 20 or better; no-change recorded). Titles act only on such evidence, and none calls for a title change now. Status done; local ranking work continues under LOCAL-INTENT.",
+    "checked_utc": "2026-12-20T17:10Z"
    },
    {
     "id": "S7",
@@ -38348,8 +38373,8 @@
     "lane": "referral_partnerships",
     "class": "municipal and township senior services",
     "status": "waiting",
-    "note": "Gmail Sent 17-22 Nov: 11 organizational emails in all, 6 of them to municipal senior services or a municipal library (E-1118-01/07/08/09/10, E-1120-01); 0 replies, 2 auto-replies across all sends. Closed to new emails of this kind; at most one follow-up per organization after 7+ days if useful (P-OUT-FOLLOWUP, not before 25 Nov); phone-only offices are on Joseph's call list (incl. B-SKOKIE-HS) | ACQ-025 (22 Nov): in the Evanston senior-services and Family Service of Glencoe follow-ups, name the specific dementia-resources page as the placement asked for (cityofevanston.org ...dementia_friendly_evanston_resources.php; villageofglencoe.org Dementia Friendly Glencoe). | 28 Nov 2026 (PJ06): the City's Dementia Friendly Evanston page is ACT for its one follow-up: new verified asset = memory care section (PR #97); draft em-1128c in the E-1118-01 thread, held until #97 is live. | 29 Nov 2026 (SC5, ACQ-261): go condition of draft em-1128c met: /assisted-living-evanston/ live shows the section If your parent may need memory care in Evanston (PR #97 merged 29 Nov 09:44Z, deploy 29 Nov 12:30Z); waiting on the operator to ship from 30 Nov 15:00Z. | 3 Dec 2026 (SC5, ACQ-448): em-1128c shipped by the operator 3 Dec 02:26Z (ops/state.json E-em-1128c); sent copy inspected clean (inspect-log F136). Now waiting on a reply or visitors tagged em-1128c; reopen on a reply. | 2026-12-13 (SC5, ACQ-997): no reply tagged em-1128c in state.json. Still waiting.",
-    "checked_utc": "2026-12-13T16:33Z"
+    "note": "Gmail Sent 17-22 Nov: 11 organizational emails in all, 6 of them to municipal senior services or a municipal library (E-1118-01/07/08/09/10, E-1120-01); 0 replies, 2 auto-replies across all sends. Closed to new emails of this kind; at most one follow-up per organization after 7+ days if useful (P-OUT-FOLLOWUP, not before 25 Nov); phone-only offices are on Joseph's call list (incl. B-SKOKIE-HS) | ACQ-025 (22 Nov): in the Evanston senior-services and Family Service of Glencoe follow-ups, name the specific dementia-resources page as the placement asked for (cityofevanston.org ...dementia_friendly_evanston_resources.php; villageofglencoe.org Dementia Friendly Glencoe). | 28 Nov 2026 (PJ06): the City's Dementia Friendly Evanston page is ACT for its one follow-up: new verified asset = memory care section (PR #97); draft em-1128c in the E-1118-01 thread, held until #97 is live. | 29 Nov 2026 (SC5, ACQ-261): go condition of draft em-1128c met: /assisted-living-evanston/ live shows the section If your parent may need memory care in Evanston (PR #97 merged 29 Nov 09:44Z, deploy 29 Nov 12:30Z); waiting on the operator to ship from 30 Nov 15:00Z. | 3 Dec 2026 (SC5, ACQ-448): em-1128c shipped by the operator 3 Dec 02:26Z (ops/state.json E-em-1128c); sent copy inspected clean (inspect-log F136). Now waiting on a reply or visitors tagged em-1128c; reopen on a reply. | 2026-12-13 (SC5, ACQ-997): no reply tagged em-1128c in state.json. Still waiting. | 2026-12-20 (SC5, ACQ-1456): no reply tagged em-1128c in state.json (the same office answered other threads on 7-9 Dec, already handled). Still waiting.",
+    "checked_utc": "2026-12-20T17:10Z"
    },
    {
     "id": "R2",
@@ -38405,8 +38430,8 @@
     "lane": "referral_partnerships",
     "class": "aging-in-place membership groups and senior housing counseling nonprofits serving Evanston and the North Shore",
     "status": "waiting",
-    "note": "ACQ-027 (22 Nov): North Shore Village Network is the only village and = E-1118-05 (0 replies; follow-up after 25 Nov). ACT: Open Communities (open-communities.org/resources, Older Adult Housing Resources list already links Elderwerks, Senior Helpers, CJE); one disclosed proposal handed off, not sent. HOME (Chicago) and other HUD counselors DROP. Reopen only on a reply.",
-    "checked_utc": "2026-11-22T17:44Z"
+    "note": "ACQ-027 (22 Nov): North Shore Village Network is the only village and = E-1118-05 (0 replies; follow-up after 25 Nov). ACT: Open Communities (open-communities.org/resources, Older Adult Housing Resources list already links Elderwerks, Senior Helpers, CJE); one disclosed proposal handed off, not sent. HOME (Chicago) and other HUD counselors DROP. Reopen only on a reply. | 2026-12-20 (SC5, ACQ-1456): no reply from the village network (state.json by domain hash). Still waiting.",
+    "checked_utc": "2026-12-20T17:10Z"
    },
    {
     "id": "R9",
@@ -38516,8 +38541,8 @@
     "lane": "referral_partnerships",
     "class": "free aging-in-place village resource pages on Evanston's south border (Edgewater Village Chicago; The Village Chicago)",
     "status": "waiting",
-    "note": "28 Nov 2026 (project discovery, lens intermediaries, PJ07): evchicago.org /housing read today lists CHA senior housing, Jane Addams Senior Caucus and building lists for Edgewater, Rogers Park and Uptown, nothing on assisted living or paying; its other resource pages link outside informational sites (soa.org Solo-Agers, AgeRight, BenefitsCheckUp, WebMD, AARP); published general address. Gmail Sent: none; domain hash 4411ded0c91f1cf3 not in state/growth. ACT: one disclosed proposal offering /guides/illinois-supportive-living-program/ and /guides/levels-of-senior-care-explained/ for the Housing page (text in planner/projects PJ07 plan), Gmail draft at the first session on 29 Nov Chicago (28 Nov holds the two-draft cap). The Village Chicago: no resources page (/resources/ 404): WATCH, reopen on an EVC reply or listing. | 29 Nov 2026: handoff prepared: Gmail draft em-1129a for Edgewater Village Chicago (growth.json ready, not before 30 Nov 15:00Z); waiting on the operator to ship, then 21-day measure (PJ07). R8 now holds three proposals without a response (NSVN 18 Nov, Open Communities 25 Nov, Edgewater draft 29 Nov): no further R8 proposal before a response.",
-    "checked_utc": "2026-11-29T06:22Z",
+    "note": "28 Nov 2026 (project discovery, lens intermediaries, PJ07): evchicago.org /housing read today lists CHA senior housing, Jane Addams Senior Caucus and building lists for Edgewater, Rogers Park and Uptown, nothing on assisted living or paying; its other resource pages link outside informational sites (soa.org Solo-Agers, AgeRight, BenefitsCheckUp, WebMD, AARP); published general address. Gmail Sent: none; domain hash 4411ded0c91f1cf3 not in state/growth. ACT: one disclosed proposal offering /guides/illinois-supportive-living-program/ and /guides/levels-of-senior-care-explained/ for the Housing page (text in planner/projects PJ07 plan), Gmail draft at the first session on 29 Nov Chicago (28 Nov holds the two-draft cap). The Village Chicago: no resources page (/resources/ 404): WATCH, reopen on an EVC reply or listing. | 29 Nov 2026: handoff prepared: Gmail draft em-1129a for Edgewater Village Chicago (growth.json ready, not before 30 Nov 15:00Z); waiting on the operator to ship, then 21-day measure (PJ07). R8 now holds three proposals without a response (NSVN 18 Nov, Open Communities 25 Nov, Edgewater draft 29 Nov): no further R8 proposal before a response. | 2026-12-20 (SC5, ACQ-1456): no reply to em-1129a (sent 7 Dec). Still waiting.",
+    "checked_utc": "2026-12-20T17:10Z",
     "source": "project discovery intermediaries, PJ07"
    },
    {
@@ -38548,9 +38573,9 @@
     "id": "I02a",
     "lane": "conversion",
     "class": "proof that a real tour request reaches Joseph: one marked live test of the form since the code changes of #79, #84, #86",
-    "status": "owner",
-    "note": "2026-12-01T16:41Z (frontier I02): walked on an iPhone-13 screen with /api blocked. Guide -> form 1 tap (lands on the section heading, name field one scroll below); /assisted-living-evanston/ -> 1 tap; assessment result -> 1 tap (also an inline Request a tour button). Consent label identical to CONSENT_STATEMENT on main; privacy line matches the path. Empty submit shows 'Add a first name. Add a last name. Add a phone number or an email address. Tick the box ...'; names without contact shows 'Add a phone number or an email address.' Endpoint POST with empty body: HTTP 400 {\"ok\":false,\"error\":\"Send a JSON body.\"} (collection enabled, function answering). Last notification in the inbox: 5 Nov 2026, filed under Updates. Nothing found that would stop a request; only a marked live test proves delivery after the post-5-Nov changes. For the next package cut: one line asking for that test (Joseph's own submission marked TEST, or the supervising session's), and for the operator: a Gmail filter so notifications from the tour sender skip the Updates tab. Becomes due under the rota on 5 Dec (30 days).",
-    "checked_utc": "2026-12-01T16:41Z"
+    "status": "done",
+    "note": "2026-12-01T16:41Z (frontier I02): walked on an iPhone-13 screen with /api blocked. Guide -> form 1 tap (lands on the section heading, name field one scroll below); /assisted-living-evanston/ -> 1 tap; assessment result -> 1 tap (also an inline Request a tour button). Consent label identical to CONSENT_STATEMENT on main; privacy line matches the path. Empty submit shows 'Add a first name. Add a last name. Add a phone number or an email address. Tick the box ...'; names without contact shows 'Add a phone number or an email address.' Endpoint POST with empty body: HTTP 400 {\"ok\":false,\"error\":\"Send a JSON body.\"} (collection enabled, function answering). Last notification in the inbox: 5 Nov 2026, filed under Updates. Nothing found that would stop a request; only a marked live test proves delivery after the post-5-Nov changes. For the next package cut: one line asking for that test (Joseph's own submission marked TEST, or the supervising session's), and for the operator: a Gmail filter so notifications from the tour sender skip the Updates tab. Becomes due under the rota on 5 Dec (30 days). | 2026-12-20 (SC5, ACQ-1456): condition met: the marked end-to-end test the note asked for ran on 16 Dec 22:53Z on the owner's yes (owner_decisions 2026-12-16T22:50Z): stored true, notification sent and received (Inbox, category Updates), kept out of every count. Delivery proven; the Updates-tab filter is the supervising session's, not this item's. Status done.",
+    "checked_utc": "2026-12-20T17:10Z"
    },
    {
     "id": "L02a",
@@ -38637,8 +38662,8 @@
     "lane": "partnerships",
     "class": "Mindhaven memory center (nonprofit, with Endeavor Health), expected to open in Evanston in late 2027",
     "status": "watch",
-    "note": "2026-12-03T05:26Z (frontier F178/F191): Endeavor Health's Alzheimer's and memory disorders page (read 3 Dec 2026): 'Endeavor Health is joining forces with Mindhaven, a nonprofit organization' and 'Mindhaven is expected to open in Evanston in late 2027'. mindhaven.org does not answer from this session (curl connection failed for www and bare domain); no Mindhaven site found by search. Reopen on 1 Jun 2027, or earlier when Mindhaven publishes a site or Evanston programs: then read it as a family would and give one verdict (a resource-sharing route for the memory care pages, or a talk venue).",
-    "checked_utc": "2026-12-03T05:26Z"
+    "note": "2026-12-03T05:26Z (frontier F178/F191): Endeavor Health's Alzheimer's and memory disorders page (read 3 Dec 2026): 'Endeavor Health is joining forces with Mindhaven, a nonprofit organization' and 'Mindhaven is expected to open in Evanston in late 2027'. mindhaven.org does not answer from this session (curl connection failed for www and bare domain); no Mindhaven site found by search. Reopen on 1 Jun 2027, or earlier when Mindhaven publishes a site or Evanston programs: then read it as a family would and give one verdict (a resource-sharing route for the memory care pages, or a talk venue). | 2026-12-20 (SC5, ACQ-1456): mindhaven.org still unreachable (connection failed). Reopen date 1 Jun 2027 stands.",
+    "checked_utc": "2026-12-20T17:10Z"
    },
    {
     "id": "F300a",
@@ -38661,8 +38686,8 @@
     "lane": "partnerships",
     "class": "building and community-association managers (condominium, co-op and HOA boards and managers: weak ties who notice an older owner's decline first)",
     "status": "act",
-    "note": "2026-12-03T17:58Z (frontier F356, Granovetter weak ties; CooperatorNews Sept 2024 advises managers to know local social service programs): one prepared email to the CAI Illinois chapter's general address (ops/proposals/cai-illinois-building-managers.md, growth.json ready, em-1208c). Individual firms and buildings: forms or no published general address found. Kill 8 Jan 2027 if no reply and no tagged visitor.",
-    "checked_utc": "2026-12-03T17:58Z"
+    "note": "2026-12-03T17:58Z (frontier F356, Granovetter weak ties; CooperatorNews Sept 2024 advises managers to know local social service programs): one prepared email to the CAI Illinois chapter's general address (ops/proposals/cai-illinois-building-managers.md, growth.json ready, em-1208c). Individual firms and buildings: forms or no published general address found. Kill 8 Jan 2027 if no reply and no tagged visitor. | 2026-12-20 (SC5, ACQ-1456): no reply to em-1208c (sent 8 Dec). Kill date 8 Jan 2027 stands.",
+    "checked_utc": "2026-12-20T17:10Z"
    },
    {
     "id": "D-gerontology",
@@ -38676,9 +38701,9 @@
     "id": "D-estate-sales",
     "lane": "partnerships",
     "class": "estate sale and downsizing liquidation firms serving Evanston and the North Shore (meet adult children while a parent moves to senior living)",
-    "status": "watch",
-    "note": "2026-12-04T01:50Z (frontier F588): bluemoonestatesales.com Chicago North Shore page (Evanston in its service area) and its Senior Pro Partners page, read 4 Dec 2026: the firm seeks referral partnerships with senior community professionals and says it 'can refer families to you when they need help with next steps'. Route is a contact form and phone only, no published general address (form = not ours). Caring Transitions Chicago NWS (estatesales.org listing, Evanston in service area) is a move manager: that class is at its 3-proposal limit (em-1204d, em-1210j, em-1210i) until a reply. Reopen: a reply from the move-manager class, or an Evanston estate sale firm with a published general email.",
-    "checked_utc": "2026-12-04T01:50Z"
+    "status": "act",
+    "note": "2026-12-04T01:50Z (frontier F588): bluemoonestatesales.com Chicago North Shore page (Evanston in its service area) and its Senior Pro Partners page, read 4 Dec 2026: the firm seeks referral partnerships with senior community professionals and says it 'can refer families to you when they need help with next steps'. Route is a contact form and phone only, no published general address (form = not ours). Caring Transitions Chicago NWS (estatesales.org listing, Evanston in service area) is a move manager: that class is at its 3-proposal limit (em-1204d, em-1210j, em-1210i) until a reply. Reopen: a reply from the move-manager class, or an Evanston estate sale firm with a published general email. | 2026-12-20 (SC5, ACQ-1456): condition met: a reply from the move-manager class came on 14 Dec (state.json P-em-1211f05: the consultant will share the planner with families; thank-you sent, A-em-1211f05). The class is already in the operator stock (senior move / estate agent, 3 ready). Status act: no new proposal from this item.",
+    "checked_utc": "2026-12-20T17:10Z"
    },
    {
     "id": "D-medicare-home-health",
@@ -38710,8 +38735,8 @@
     "lane": "partnerships",
     "class": "GriefShare group hosts near Evanston (congregations)",
     "status": "watch",
-    "note": "2026-12-04 (frontier F894): griefshare.org pages answer 403; no host page read. Reopens when readable or when a care-ministry congregation in growth.json publishes a series. ops/strategy/F894-griefshare-hosts.md | 2026-12-13 (SC5, ACQ-997): griefshare.org and /findagroup still answer 403 (curl). Still WATCH.",
-    "checked_utc": "2026-12-13T16:33Z"
+    "note": "2026-12-04 (frontier F894): griefshare.org pages answer 403; no host page read. Reopens when readable or when a care-ministry congregation in growth.json publishes a series. ops/strategy/F894-griefshare-hosts.md | 2026-12-13 (SC5, ACQ-997): griefshare.org and /findagroup still answer 403 (curl). Still WATCH. | 2026-12-20 (SC5, ACQ-1456): griefshare.org/findagroup still answers 403 (curl). Still WATCH.",
+    "checked_utc": "2026-12-20T17:10Z"
    },
    {
     "id": "D-stephen-ministry",
@@ -38916,9 +38941,9 @@
      "question": "Has the reopen condition of any watch, waiting, owner or drop item come true?",
      "evidence": "Test only the condition written in each item's note (a date passed, a page now exists, a rule changed, a reply came, Joseph decided, a pull request merged). Do not redo the research; reopen the item and let its own task do that.",
      "interval_days": 7,
-     "last_run_utc": "2026-12-13T16:33Z",
-     "next_due_utc": "2026-12-20T16:33Z",
-     "last_result": "13 Dec: 0 reopened to open; D-stephen-ministry and D-medicare-home-health -> act (dates arrived, classes already worked through the operator; read replies); S2 9 Dec read noted (next about 16 Dec); S3 still no local memory-care query; D-griefshare 403; R1 no reply. Date-bound items unchanged (C1/C2 10 Jan, D11 15 Feb, F191a 1 Jun 2027); owner-word items untouched."
+     "last_run_utc": "2026-12-20T17:10Z",
+     "next_due_utc": "2026-12-27T17:10Z",
+     "last_result": "20 Dec: 3 conditions met: I02a done (marked tour-form test 16 Dec proved delivery), S6 done (ACQ-012 measured; no title change called for), D-estate-sales act (move-manager reply 14 Dec; class already in operator stock). Unchanged: S2 (next read ~23 Dec), R1, R8, R12, D-weak-ties (kill 8 Jan), D-griefshare 403, F191a unreachable; date-bound C1/C2 10 Jan, D11 15 Feb. Owner-word items untouched."
     },
     {
      "id": "SC6",
@@ -39083,7 +39108,8 @@
     "2026-12-13T16:33Z SC5 (ACQ-997): 0 reopened; 2 items -> act (worked classes); notes on S2, S3, R1, D-griefshare-hosts.",
     "2026-12-13T22:05Z SC7 Closure watch added (idea bank 9): first read none near Evanston; method ops/research/closure-watch-2026-12-13.md; next 27 Dec.",
     "2026-12-15T15:56Z SC6 run: 3 candidates, 0 passed (variation of T2; likely paid; EPL directory page gone). Interval stays 7.5 (first empty run after one that added R14).",
-    "2026-12-17T01:43Z SC3 (ACQ-1258): 6 candidates, 0 new, 1 reopened (S3: memory-care queries naming Evanston, 80 impressions in the 16 Dec read); interval 14->7"
+    "2026-12-17T01:43Z SC3 (ACQ-1258): 6 candidates, 0 new, 1 reopened (S3: memory-care queries naming Evanston, 80 impressions in the 16 Dec read); interval 14->7",
+    "2026-12-20 SC5 (ACQ-1456): 3 changed (I02a done, S6 done, D-estate-sales act); 0 reopened to open; 7 unchanged after check."
    ]
   }
  },
@@ -39153,17 +39179,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeySiWd1VA6hdjC1ZT",
-   "utc": "2026-12-20T16:43Z",
+   "utc": "2026-12-20T16:44Z",
    "since_utc": "2026-12-20T16:41Z",
    "stock_ready_start": 106,
-   "current": {
-    "what": "plan:search",
-    "since_utc": "2026-12-20T16:43Z"
-   },
    "time_s": {
-    "planning": 153
+    "planning": 153,
+    "tasks": 67
    },
-   "mark_utc": "2026-12-20T16:43:33Z"
+   "mark_utc": "2026-12-20T16:44:40Z",
+   "productive_min": 1,
+   "deliverables": [
+    "map_item:opportunity_map items I02a, S6, D-estate-sales; scout SC5"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
