@@ -613,26 +613,6 @@
    "executor": "worker (one documentation pull request in a package)",
    "done_when": "the checklist says which address carries which duty, after both are live",
    "found_utc": "2026-12-20T17:47Z"
-  },
-  {
-   "id": "ACQ-1459",
-   "task": "GATE 2 RECHECK UNTIL IT PASSES (owner, 20 Dec 2026 12:29 Chicago: \"Recheck both using fresh sessions and identify exactly what I need to change\"). The cause is known: a scheduled task keeps the set of connectors saved when it was created or last edited, and the task ESCG Queue Worker (API) was saved before the domain account's Gmail was connected (about 16:50Z); a task created at 18:33Z received both Gmail connectors automatically. The owner adds the second Gmail connector in that task's Edit dialog (Connectors tab). In THIS session: (1) tool search for Gmail; is there a second set of Gmail tools whose description gives an 'Account address' on the guide's own domain? (2) If yes: ONE read-only search there (newer_than:3d, THREAD_VIEW_IDS_ONLY); finish this task with result 'GATE 2 PASSED <utc>: the worker reads the domain mailbox' and append the same sentence to the 'applied' text of owner_decisions 2026-12-20T16:43Z (keep what is there). From then on monitor step c also reads the domain mailbox as owner_decisions 2026-12-20T16:43Z (4)(b) and (c) say. (3) If no: do not finish it; set not_before_utc three hours ahead, keep status waiting_on_data, and record nothing else (no board line: the board already says what only he can do). After 2026-12-27 set status waiting_on_owner instead. Read only in the domain mailbox; never write the domain address anywhere.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "check:domain-mailbox-gate2-recheck",
-   "priority": 1,
-   "status": "waiting_on_data",
-   "not_before_utc": "2026-12-20T19:35Z",
-   "waiting_for": "the owner adding the domain account's Gmail connector to the task ESCG Queue Worker (API); 20 Dec 19:2xZ check (cse_014eaiSdFKtmurPEJwu6iarw): tool search shows one Gmail tool set only (the Gmail account), so gate 2 is not passed",
-   "evidence": "ACQ-1457 (17:42Z: one Gmail tool set only); list_triggers 18:20Z: saved mcp_connections without the domain Gmail connector; a task created at 18:33Z got both Gmail connectors and read both mailboxes at 18:49Z; 19:3xZ: the owner had the audit add Gmail joseph@... to the task ESCG Queue Worker (API) in its Edit dialog (Connectors), saved; the task page now lists both Gmail connectors, instructions, API trigger and token unchanged",
-   "expected_tour_acquisition_value": "none directly; his condition for completing the email transition",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (one tool search per due check; one read-only search once the tools appear)",
-   "done_when": "GATE 2 PASSED recorded in the result and in the decision's applied text",
-   "found_utc": "2026-12-20T18:52Z"
   }
  ],
  "completed": [
@@ -38169,6 +38149,33 @@
    "lesson": "Gate 2 needs the owner to enable the domain mailbox's Gmail connector for this task; re-check only after he says he has.",
    "done_utc": "2026-12-20T17:42Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1459",
+   "task": "GATE 2 RECHECK UNTIL IT PASSES (owner, 20 Dec 2026 12:29 Chicago: \"Recheck both using fresh sessions and identify exactly what I need to change\"). The cause is known: a scheduled task keeps the set of connectors saved when it was created or last edited, and the task ESCG Queue Worker (API) was saved before the domain account's Gmail was connected (about 16:50Z); a task created at 18:33Z received both Gmail connectors automatically. The owner adds the second Gmail connector in that task's Edit dialog (Connectors tab). In THIS session: (1) tool search for Gmail; is there a second set of Gmail tools whose description gives an 'Account address' on the guide's own domain? (2) If yes: ONE read-only search there (newer_than:3d, THREAD_VIEW_IDS_ONLY); finish this task with result 'GATE 2 PASSED <utc>: the worker reads the domain mailbox' and append the same sentence to the 'applied' text of owner_decisions 2026-12-20T16:43Z (keep what is there). From then on monitor step c also reads the domain mailbox as owner_decisions 2026-12-20T16:43Z (4)(b) and (c) say. (3) If no: do not finish it; set not_before_utc three hours ahead, keep status waiting_on_data, and record nothing else (no board line: the board already says what only he can do). After 2026-12-27 set status waiting_on_owner instead. Read only in the domain mailbox; never write the domain address anywhere.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "check:domain-mailbox-gate2-recheck",
+   "priority": 1,
+   "status": "done",
+   "not_before_utc": "2026-12-20T19:35Z",
+   "waiting_for": "the owner adding the domain account's Gmail connector to the task ESCG Queue Worker (API); 20 Dec 19:2xZ check (cse_014eaiSdFKtmurPEJwu6iarw): tool search shows one Gmail tool set only (the Gmail account), so gate 2 is not passed",
+   "evidence": "ACQ-1457 (17:42Z: one Gmail tool set only); list_triggers 18:20Z: saved mcp_connections without the domain Gmail connector; a task created at 18:33Z got both Gmail connectors and read both mailboxes at 18:49Z; 19:3xZ: the owner had the audit add Gmail joseph@... to the task ESCG Queue Worker (API) in its Edit dialog (Connectors), saved; the task page now lists both Gmail connectors, instructions, API trigger and token unchanged",
+   "expected_tour_acquisition_value": "none directly; his condition for completing the email transition",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (one tool search per due check; one read-only search once the tools appear)",
+   "done_when": "GATE 2 PASSED recorded in the result and in the decision's applied text",
+   "found_utc": "2026-12-20T18:52Z",
+   "result": "GATE 2 PASSED 2026-12-20T19:42Z: the worker reads the domain mailbox. Tool search in this session shows two Gmail tool sets; the second set's description gives an account address on the guide's own domain. One read-only search there (newer_than:3d, THREAD_VIEW_IDS_ONLY) returned 9 thread ids; nothing else read, nothing written. Appended to the applied text of owner_decisions 2026-12-20T16:43Z.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "owner_decisions 2026-12-20T16:43Z"
+   },
+   "done_utc": "2026-12-20T19:42Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -38179,7 +38186,7 @@
   "picked": "ACQ-1459 waiting_on_data (not passed, next 22:30Z)",
   "why": "Worked: technical lane planned (+0, #442 deploy verified 133/133), partners lab look empty (new town pages' pool already contacted), gate 2 still not passed; stopped: no-worthwhile-work; resume: ACQ-1005 at 20:31Z"
  },
- "last_verified_action": "ACQ-1457 done 2026-12-20T17:42Z: GATE 2 NOT PASSED 2026-12-20T17:42Z: the worker task has no tools for the domain mailbox; only the owner can turn that connector on for the task ESCG Queue Wor…",
+ "last_verified_action": "ACQ-1459 done 2026-12-20T19:42Z: GATE 2 PASSED 2026-12-20T19:42Z: the worker reads the domain mailbox. Tool search in this session shows two Gmail tool sets; the second set's description gives…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -39256,9 +39263,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSavsLASkaHQjPhUFp7",
-   "utc": "2026-12-20T19:41Z",
+   "utc": "2026-12-20T19:42Z",
    "since_utc": "2026-12-20T19:41Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "productive_min": 0,
+   "deliverables": [
+    "verification:owner_decisions 2026-12-20T16:43Z"
+   ],
+   "time_s": {
+    "tasks": 78
+   },
+   "mark_utc": "2026-12-20T19:42:18Z"
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
@@ -75043,7 +75058,7 @@
    ],
    "means": "A reading by the session that heard him, not a rule of its own. ops/operator/sender-transition.md is updated to match. (1) PUBLIC CONTACT = hello@evanstonseniorcareguide.com: the footer line on every guide, the sourcing page's error line and the privacy notice's removal address (he named 'the public contact address'; the removal address is one; if he says otherwise that part is dropped). Task ACQ-1455 is now READY: build the draft pull request now; it stays in controller/package/excluded until the supervising session records BOTH (a) alias delivery verified: a message written to hello@ found in the domain mailbox, and (b) the monitoring gate in (4). Then it goes into the next package. (2) OUTREACH from the domain outreach address under the name 'Joseph Gonzales', in the steps of sender-transition.md, only after the monitoring gate, the domain account signed in in the operator's Chrome profile, and the name 'Joseph Gonzales' read on the settings page or on a sent copy. (3) PRESERVED, unchanged: every Gmail thread stays in the Gmail account and is answered from it; the Gmail account's forwarding; the tour notifications (the mail service's test sender to the Gmail account's older address; PLAN_VISIT_NOTIFY_TO unchanged); the tour-path test and its address. (4) MONITORING GATE (his words: 'Verify that the worker and operator can monitor both inboxes before completing the transition'). Since about 16:50Z the account has a SECOND set of Gmail tools for the domain account (tools named mcp__Gmail_<id>__..., whose description reads 'Account address: <an address on the guide's own domain>'); read-only searches through them worked in the audit's conversation. A chat or a scheduled task has those tools only if the connector is turned on for it; each verifies for itself. FOR THE WORKER, at your next session: (a) record in the session's note whether your tools include the domain account's Gmail tools. If yes, run ONE read-only search there (newer_than:3d, metadata only) and record 'domain mailbox: readable, N threads'. If no, record 'domain mailbox: not readable' and add ONE line to owner_review_needed: 'ADD THE NEW MAILBOX TO THE WORKER: in the scheduled task ESCG Queue Worker (API), turn on the second Gmail connector (the domain account). Until then the worker cannot see replies to the new address or mail to hello@.' (b) From then on monitor step c also reads the domain mailbox: an organisation reply is a message in a thread that also holds a message sent from the domain address (hash it into outreach_watch.replies_alerted as today); mail written to any address on the guide's own domain (To or Cc) by anyone else is ALERTED the same way as a tour request; a message whose To and Cc hold no address on the guide's domain is a forwarded copy of Gmail-account mail and is handled there, never counted twice; a bounce to the domain address counts against the sending steps. (c) Your duplicate check (outreach step c) also searches the domain mailbox's in:sent. (d) Read only: never send, draft, label, archive, mark or delete anything in the domain mailbox. FOR THE SUPERVISOR: (a) check your own chat's tools for the domain account's Gmail tools, run one read-only search, and record 'applied' with the result; (b) at each run check whether the domain account is signed in in your Chrome profile (the authuser link opens a mailbox whose title carries the domain address); (c) once it is, set the domain address's sender name to 'Joseph Gonzales' (his instruction; Settings, Accounts, Send mail as, edit info), the one setting changed there, and read it back; (d) read the domain mailbox through the connector each run; Chrome only to send; (e) record each gate as it passes, on the board line for this transition. (5) ALIAS: verifying it needs one message written to hello@. A test email needs his approval (his rule of 15:53Z); the audit asked him for it. No session sends a test email before his yes.",
    "recorded_by": "Claude, the owner's audit session of 18 to 20 Dec",
-   "applied": "20 Dec 2026, 16:58Z, by the supervising session. GATE 1 (the operator reads the domain mailbox with its own tools): NOT PASSED. This conversation's tools hold one Gmail connector, for the Gmail account; the domain account's Gmail tools are not among them (a tool search and a refresh of the connected servers, 16:57Z). Only the owner can turn that connector on for this conversation. GATE 2 is the worker's to record. GATE 3 (signed in in the operator's Chrome profile): NOT PASSED at 16:58Z: the link naming the domain account fell back to another account; the tab was closed at once and nothing was read. GATE 4 (the name 'Joseph Gonzales'): waits for gate 3; it is the one setting the operator would change in that mailbox, and it asks him for a yes to that change in its own conversation first (he can also set it himself). GATE 5 (alias): no test email was sent; a message he writes to hello@ himself from any other address verifies it without one. Each gate is read again at every run and recorded on the board line. Until gates 1 to 4 have passed every send leaves from the Gmail account as today. GATE 2 NOT PASSED 2026-12-20T17:42Z: the worker task has no tools for the domain mailbox; only the owner can turn that connector on for the task ESCG Queue Worker (API). (Session cse_014eaiSc34B9u23gA28KjrnW: a tool search for Gmail listed one Gmail tool set only, for the Gmail account, not the domain; no read was made.) GATE 1 PASSED 2026-12-20T19:27Z: after the connector for the domain account was switched on for the supervising conversation (a message typed there at 19:26Z says the audit's chat did so at the owner's request of 13:22 Chicago), that conversation's tools hold a second set of Gmail tools whose description names the domain account. One read-only search in each account (newer_than:2d, one thread, IDs only) returned a thread in each. Nothing was sent, drafted, labelled or changed in either mailbox. (Supervising session.)"
+   "applied": "20 Dec 2026, 16:58Z, by the supervising session. GATE 1 (the operator reads the domain mailbox with its own tools): NOT PASSED. This conversation's tools hold one Gmail connector, for the Gmail account; the domain account's Gmail tools are not among them (a tool search and a refresh of the connected servers, 16:57Z). Only the owner can turn that connector on for this conversation. GATE 2 is the worker's to record. GATE 3 (signed in in the operator's Chrome profile): NOT PASSED at 16:58Z: the link naming the domain account fell back to another account; the tab was closed at once and nothing was read. GATE 4 (the name 'Joseph Gonzales'): waits for gate 3; it is the one setting the operator would change in that mailbox, and it asks him for a yes to that change in its own conversation first (he can also set it himself). GATE 5 (alias): no test email was sent; a message he writes to hello@ himself from any other address verifies it without one. Each gate is read again at every run and recorded on the board line. Until gates 1 to 4 have passed every send leaves from the Gmail account as today. GATE 2 NOT PASSED 2026-12-20T17:42Z: the worker task has no tools for the domain mailbox; only the owner can turn that connector on for the task ESCG Queue Worker (API). (Session cse_014eaiSc34B9u23gA28KjrnW: a tool search for Gmail listed one Gmail tool set only, for the Gmail account, not the domain; no read was made.) GATE 1 PASSED 2026-12-20T19:27Z: after the connector for the domain account was switched on for the supervising conversation (a message typed there at 19:26Z says the audit's chat did so at the owner's request of 13:22 Chicago), that conversation's tools hold a second set of Gmail tools whose description names the domain account. One read-only search in each account (newer_than:2d, one thread, IDs only) returned a thread in each. Nothing was sent, drafted, labelled or changed in either mailbox. (Supervising session.) GATE 2 PASSED 2026-12-20T19:42Z: the worker reads the domain mailbox (session cse_014eaiSavsLASkaHQjPhUFp7; domain mailbox: readable, 9 threads newer_than:3d, ids only)."
   },
   {
    "utc": "2026-12-20T17:32Z",
