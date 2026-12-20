@@ -38458,6 +38458,28 @@
    },
    "done_utc": "2026-12-20T22:28Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1471",
+   "task": "Publish package: parent-home-alone-winter-heat-illinois (publish-ready after corrections, corrections verified) as one review pull request against main",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "publish:parent-home-alone-winter-heat-illinois",
+   "priority": 1,
+   "evidence": "ops/reviews/parent-home-alone-winter-heat-illinois.md: verdict publish-ready after corrections; Corrections verified 2026-12-20",
+   "expected_tour_acquisition_value": "a timely winter guide live for families whose parent lives alone, leading to the assessment",
+   "executor": "worker (research and preparation only)",
+   "done_when": "publish batch PR open against main with checks and packet lines; controller/package/batch set",
+   "status": "done",
+   "found_utc": "2026-12-20T22:36Z",
+   "result": "Publish batch PR #446 (branch claude/publish-batch-20261220-1, cut from main d8b03b6, commit 573f871) ports parent-home-alone-winter-heat-illinois from drafts 4303290. Title shortened to main's 70-character limit; US spelling outside quotations; related links from the falls and Benefit Access guides. Checks: build 134 URLs, test.js 837/837, check-guides 10435/0, guide's 5 citations 200 (100 dead on other guides' hosts unreachable here), mobile-nav skipped, quotecheck 12/12. Not built from #384 (held for owner line D). Enters the next daily package cut.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #446"
+   },
+   "done_utc": "2026-12-20T22:36Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -38468,7 +38490,7 @@
   "picked": "ACQ-1459 done, ACQ-1005 done, ACQ-1460 done, ACQ-1461 done, ACQ-1462 done, ACQ-1463 done, ACQ-1464 done; PJ03 step recorded",
   "why": "Worked: gate 2 passed (domain mailbox readable), payment tool read (too little data), monitor (0 tour requests), 5 held PRs refreshed clean, PJ03 post read; stopped: time; resume: SC4 22:28Z"
  },
- "last_verified_action": "ACQ-1470 done 2026-12-20T22:28Z: Independent reader agent checked the ten sentences drafts 4303290 changed in parent-home-alone-winter-heat-illinois against DCEO How To Apply, DCEO FAQs (Q3, Q…",
+ "last_verified_action": "ACQ-1471 done 2026-12-20T22:36Z: Publish batch PR #446 (branch claude/publish-batch-20261220-1, cut from main d8b03b6, commit 573f871) ports parent-home-alone-winter-heat-illinois from drafts …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -39545,22 +39567,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScWzwPgLSVrW3XHNwe",
-   "utc": "2026-12-20T22:28Z",
+   "utc": "2026-12-20T22:36Z",
    "since_utc": "2026-12-20T22:12Z",
    "stock_ready_start": 106,
    "time_s": {
     "planning": 68,
-    "tasks": 693,
+    "tasks": 1186,
     "lab: nothing found": 211
    },
-   "mark_utc": "2026-12-20T22:28:12Z",
+   "mark_utc": "2026-12-20T22:36:25Z",
    "productive_min": 4,
    "deliverables": [
     "verdict:opportunity_map/discovery/scouts[id=SC4]",
     "guide:drafts f46134f",
     "review_packet:ops/reviews/parent-home-alone-winter-heat-illinois.md",
     "correction:drafts 4303290",
-    "verification:ops/reviews/parent-home-alone-winter-heat-illinois.md"
+    "verification:ops/reviews/parent-home-alone-winter-heat-illinois.md",
+    "publish_pr:PR #446"
    ]
   },
   "monitor": {
@@ -49499,7 +49522,7 @@
     431,
     441
    ],
-   "batch": null,
+   "batch": 446,
    "accuracy": null,
    "out": [
     {
@@ -49760,8 +49783,10 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     446
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-20T12:33Z",
     "last_plan_result": "20 Dec 12:4xZ: drafts head ed19372, a new 6 AM routine page today (self-neglect); it has no review packet yet, so it does not qualify, and the draft-review angle takes it first. The only other drafts-only page is already in #384 (refreshed clean this session). Nothing qualifies for a batch.",
