@@ -37686,10 +37686,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-20T00:48Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Make API trigger; GSC payload of 16 Dec)",
-  "picked": "ACQ-1433 done, ACQ-1434 done, ACQ-1436 done, ACQ-1437 ready (added)",
-  "why": "Worked: Evanston community register (16 communities, table against #439) and #432 phone layout reader-verified; experiment ACQ-1437 queued; stopped: context-full; resume: next session builds ACQ-1437"
+  "utc": "2026-12-20T00:56Z",
+  "event": "Make controller: completion of cse_014eaiSf9tmJk8nQexXjtXhy",
+  "picked": "ACQ-1437 dropped, ACQ-1438 done",
+  "why": "Worked: ACQ-1437 dropped on sources, ACQ-1438 register corrected; stopped: no-worthwhile-work; resume: sweep 02:33Z, package 14:00Z or owner answer on line D"
  },
  "last_verified_action": "ACQ-1438 done 2026-12-20T00:53Z: Read 20 Dec 2026: IDPH's Life Care Facilities Program page links a PDF labelled 'Permit Holder Application (External Use)' whose own title is 'Life Care Facili…",
  "last_stop": {
@@ -38750,26 +38750,149 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScoNvhEKbj5Guhy8E1",
-   "utc": "2026-12-20T00:55Z",
-   "since_utc": "2026-12-20T00:49Z",
-   "stock_ready_start": 106,
-   "productive_min": 3,
-   "deliverables": [
-    "verdict:ACQ-1437",
-    "correction:ops/research/evanston-community-register-2026-12.md"
-   ],
-   "time_s": {
-    "tasks": 270,
-    "planning": 27,
-    "lab: nothing found": 58
-   },
-   "mark_utc": "2026-12-20T00:54:55Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-19T20:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScoNvhEKbj5Guhy8E1",
+    "start_utc": "2026-12-20T00:49Z",
+    "end_utc": "2026-12-20T00:56Z",
+    "launch": "completion of cse_014eaiSf9tmJk8nQexXjtXhy",
+    "time_by_kind": {
+     "tasks": 4,
+     "planning": 0,
+     "lab: nothing found": 1,
+     "stock: nothing found": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 64,
+     "chars": 165177,
+     "status_calls": 2,
+     "status_chars": 47306,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 4
+    },
+    "refused_by": {
+     "start (annex not read)": 2,
+     "close: OPERATOR STOCK is short by 44 the": 1,
+     "close: THE STOP STANDARD owner 18 Dec 2026": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 29702
+    },
+    "outcome": "Worked: ACQ-1437 dropped on sources, ACQ-1438 register corrected; stopped: no-worthwhile-work; resume: sweep 02:33Z, package 14:00Z or owner answer on line D",
+    "done": 2,
+    "changed": 4,
+    "tasks": "ACQ-1437 dropped, ACQ-1438 done",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-20T02:33Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 4.6,
+    "budget_used_hours_7d": 17.3,
+    "productive_min": 3,
+    "deliverables": [
+     "verdict:ACQ-1437",
+     "correction:ops/research/evanston-community-register-2026-12.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "By the numbers (outcomes --days 28): 112 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries; Search Console 19 Dec: 302 local impressions, 0 clicks, of which 161 (memory care, dementia, nursing homes, assisted living options) wait on the owner's line D / hub answer (ACQ-1435, asked 19 Dec). The ledger: 13 approaches running with reads on 23, 24, 26 and 30 Dec; 5 need the owner; FB link posts and verify-our-line are exhausted markets; first-offer emails a failed hypothesis. Tonight: ACQ-1437 (affordable senior buildings) dropped because two of four buildings have no citable page; ACQ-1438 corrected the register against IDPH's permit-holder list; search lane planned +0; o…",
+     "open": {
+      "operator stock": {
+       "basis": "low-value",
+       "why": "Short only for 23 Dec; 21 and 22 Dec are full. The best-answered frame (verify-our-line) has no new organisation on the two new town pages (pool-check: all written to). Every other class gave nothing 13 to 18 Dec, and f…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "One look made tonight (six candidates weighed, verdict recorded). Lens partners was found saturated on 14 Dec (ops/improve/proposals/2026-12-14-lab-partners-saturated.md) and its replies are being read on 24 and 26 Dec …"
+      },
+      "planning": {
+       "basis": "owner-approval",
+       "why": "search planned +0 tonight. build: 3 unshipped PRs (#427, #429, #431) and drafts wait in the package; a new guide adds to a full outlet (supervising session 13 Dec: 90 live guides, about two search visits a week). publis…"
+      },
+      "backlog discovery": {
+       "basis": "needs-evidence",
+       "why": "The fallback avenues (search gaps, outside links, index presence) were examined 1 to 19 Dec; their next evidence is the Search Console reads of 23 and 30 Dec and the independent-index re-read of 27 Dec (ACQ-1013). Untes…"
+      }
+     }
+    },
+    "considered": "search lane planned +0 (gaps owner-blocked or in package); lab: own records question, empty (model lens waits on owner); stock: verify-our-line pool for the two town pages used up, other classes gave nothing 13-18 Dec; frontier not due; no sweep due before 02:33Z",
+    "resume_when": "sweep asset-gaps 02:33Z, package cut 14:00Z, or owner answer on ACQ-1435",
+    "sweep_due_left": [],
+    "sessions_24h": 33,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-20T00:56Z",
+      "run": "cse_014eaiScoNvhEKbj5Guhy8E1",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "model",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "partners"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 4,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens partners",
+     "planning: build, publish, demand, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSf9tmJk8nQexXjtXhy",
     "start_utc": "2026-12-20T00:41Z",
@@ -47985,114 +48108,11 @@
     },
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeSe4HLZvYpwEcrkWQ",
-    "start_utc": "2026-12-17T00:53Z",
-    "end_utc": "2026-12-17T00:57Z",
-    "launch": "completion of cse_014eaiScXLHQECSs7PFWYwZi",
-    "time_by_kind": {
-     "tasks": 5,
-     "discovery": 0,
-     "discovery: nothing found": 0,
-     "close": 0
-    },
-    "helper": {
-     "calls": 43,
-     "chars": 108546,
-     "status_calls": 2,
-     "status_chars": 38455,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "fallback",
-      "keep"
-     ],
-     "annex_chars": 12572
-    },
-    "outcome": "Worked: backlog look on 3 avenues added 1 demand topic (ACQ-1257, held until DEMAND Open has room); stopped: no-worthwhile-work; resume: SC3 at 01:43Z and sweeps from 02:00Z",
-    "done": 0,
-    "changed": 2,
-    "tasks": "ACQ-1257 waiting_on_data",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-17T01:43Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 7.4,
-    "budget_used_hours_7d": 27.9,
-    "productive_min": 5,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready tasks: none. Event wait ACQ-1009: waits on the package cut of 17 Dec (14:00Z). owner_decisions: none for the worker. Frontier: not due. Sweeps, plan: none due (draft-review and publish-ready 02:00Z, planner 03:09Z). Fallback: search (7 North Shore decision queries; +1), needs (Medicare, IDoA and AgeOptions official pages; 0), channels (Parkinson's and dementia listings, townships, park districts; 0). Package not due until 14:00Z.",
-    "resume_when": "SC3 scout at 2026-12-17T01:43Z; sweep angles draft-review and publish-ready at 02:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 26,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 3,
-     "avenue_classes": [
-      "channels",
-      "needs",
-      "search"
-     ],
-     "tasks_added": 1,
-     "concluded": {
-      "utc": "2026-12-17T00:57Z",
-      "run": "cse_014eaiSeSe4HLZvYpwEcrkWQ",
-      "explorations": 3,
-      "avenue_classes": [
-       "channels",
-       "needs",
-       "search"
-      ],
-      "tasks_added": 1,
-      "skipped": null,
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 187,
-     "ready_end": 187,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-20T00:48Z",
-   "eligible_now": 5,
+   "written_utc": "2026-12-20T00:56Z",
+   "eligible_now": 4,
    "next_due": [
     {
      "utc": "2026-12-20T02:33Z",
@@ -70731,14 +70751,6 @@
    "since_utc": "2026-12-11T23:06Z",
    "log": [
     {
-     "utc": "2026-12-12T08:02Z",
-     "run": "cse_014eaiSaoeFCJMdE2tuhrFBc",
-     "class": "neighbourhood association",
-     "added": 8,
-     "ready": 181,
-     "note": "8 question emails (no link) to neighbourhood associations (Highland Park's Ravinia and seven North Side groups): 5 for 15 Dec, 1 for 16 Dec, 2 gmail.com for 22 and 23 Dec. None qualified in twelve suburbs read."
-    },
-    {
      "utc": "2026-12-12T08:08Z",
      "run": "cse_014eaiSaoeFCJMdE2tuhrFBc",
      "class": "neighbourhood association",
@@ -71409,6 +71421,15 @@
      "empty": true,
      "ready": 106,
      "note": "18 Dec 19:0x-19:1xZ: a research agent searched about 20 queries and the stroke.org and aphasia.org directories; own pages read: Advocate Health stroke group (phone only), Ascension Illinois stroke survivor group (phone only, no location), DePaul speech clinic (Lincoln Park, outside the area), Aphas…"
+    },
+    {
+     "utc": "2026-12-20T00:55Z",
+     "run": "cse_014eaiScoNvhEKbj5Guhy8E1",
+     "class": "verify-our-line",
+     "added": 0,
+     "empty": true,
+     "ready": 106,
+     "note": "20 Dec: the two new town pages (skokie-who-to-call, morton-grove-who-to-call) name services of skokie.org, mortongroveil.org, nilestownshipgov.com, nssc.org and the State's Department on Aging; pool-check: every one already written to (one organisation, one email). Pool for these pages used up; the…"
     }
    ],
    "rest_max_hours": 3,
@@ -72988,9 +73009,9 @@
     },
     "verify-our-line": {
      "class": "verify-our-line",
-     "used_up_utc": "2026-12-18T16:13Z",
-     "tries": 3,
-     "note": "18 Dec 16:1xZ: extracted every outside domain linked from eight live pages (skokie, morton-grove and evanston who-to-call, senior-transportation-evanston, evanston-respite-care, adult-day-care-evanston; glenview/lincolnwood who-to-call not…"
+     "used_up_utc": "2026-12-20T00:55Z",
+     "tries": 4,
+     "note": "20 Dec: the two new town pages (skokie-who-to-call, morton-grove-who-to-call) name services of skokie.org, mortongroveil.org, nilestownshipgov.com, nssc.org and the State's Department on Aging; pool-check: every one already written to (one…"
     },
     "north-side-older-adult-programme": {
      "class": "north-side older-adult programme",
@@ -75181,5 +75202,5 @@
   },
   "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
  },
- "next_discovery": "ACQ-1437 (affordable senior buildings on the live independent-living guide, experiment) is ready for the next session; sweep asset-gaps at 02:33Z. Waiting on Joseph: the hub ACQ-1435 (four answers) and the line D pages #418, #432 to #438."
+ "next_discovery": "Next: sweep asset-gaps at 02:33Z; package cut 14:00Z; Search Console read 23 Dec drives GEOGRAPHY, TOWN-PAGES, LOCAL-INTENT. Waiting on Joseph: the hub ACQ-1435 (four answers) and line D pages #418, #432 to #438 (161 of 302 local impressions); MODEL question 1 in the private table."
 }
