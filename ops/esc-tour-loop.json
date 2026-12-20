@@ -560,19 +560,19 @@
    "found_utc": "2026-12-20T00:37Z"
   },
   {
-   "id": "ACQ-1444",
+   "id": "ACQ-1445",
    "task": "Verify the corrections to parent-refuses-help-at-home-self-neglect-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:parent-refuses-help-at-home-self-neglect-illinois:218bcfd",
+   "key": "verify:parent-refuses-help-at-home-self-neglect-illinois:0f1e780",
    "priority": 1,
-   "evidence": "drafts commit 218bcfd (ACQ-1443)",
+   "evidence": "drafts commit 0f1e780 (fix of the two sentences reopened by ACQ-1444)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-20T13:17Z"
+   "found_utc": "2026-12-20T13:19Z"
   }
  ],
  "completed": [
@@ -37816,6 +37816,28 @@
    },
    "done_utc": "2026-12-20T13:17Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1444",
+   "task": "Verify the corrections to parent-refuses-help-at-home-self-neglect-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-refuses-help-at-home-self-neglect-illinois:218bcfd",
+   "priority": 1,
+   "evidence": "drafts commit 218bcfd (ACQ-1443)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-20T13:17Z",
+   "result": "Independent reader checked the 10 sentences that drafts 218bcfd changed. 8 hold; 2 are reopened: the two sentences added from recommended additions A1 (referrals) and A2 (case plan) leave out their source heading 'Procedure for APS Clients NOT Receiving Waiver Services'. Quotecheck 8/8. Corrected sentences are in the packet; a fix and a new check follow (ACQ-1445/1446).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md (Reopened)"
+   },
+   "done_utc": "2026-12-20T13:19Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -37826,7 +37848,7 @@
   "picked": "ACQ-1439 ready (added)",
   "why": "Worked: night monitor (site ok, 0 tour requests, 0 new replies; #384 dirty again -> ACQ-1439 queued); stopped: no-worthwhile-work; resume: 12:00Z window opens"
  },
- "last_verified_action": "ACQ-1443 done 2026-12-20T13:17Z: Applied the packet's 4 required corrections, 2 improvements and 3 recommended additions to parent-refuses-help-at-home-self-neglect-illinois in one drafts comm…",
+ "last_verified_action": "ACQ-1444 done 2026-12-20T13:19Z: Independent reader checked the 10 sentences that drafts 218bcfd changed. 8 hold; 2 are reopened: the two sentences added from recommended additions A1 (referra…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38886,27 +38908,28 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSew7ZzrT2xtDGvSWV5",
-   "utc": "2026-12-20T13:17Z",
+   "utc": "2026-12-20T13:19Z",
    "since_utc": "2026-12-20T12:11Z",
    "stock_ready_start": 106,
-   "productive_min": 13,
+   "productive_min": 15,
    "deliverables": [
     "pr:#384 @ 7adfc17",
     "guide:PR #440 @ ac79da7b",
     "review_packet:ops/reviews/northbrook-who-to-call.md",
     "verification:ops/reviews/northbrook-who-to-call.md; PR #440 @ 1c660a30",
     "review_packet:ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md",
-    "correction:drafts 218bcfd"
+    "correction:drafts 218bcfd",
+    "verification:ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md (Reopened)"
    ],
    "time_s": {
-    "tasks": 3786,
+    "tasks": 3899,
     "planning": 111,
     "lab: nothing found": 70
    },
-   "mark_utc": "2026-12-20T13:17:07Z",
+   "mark_utc": "2026-12-20T13:19:00Z",
    "current": {
-    "what": "ACQ-1444",
-    "since_utc": "2026-12-20T13:17Z"
+    "what": "ACQ-1445",
+    "since_utc": "2026-12-20T13:19Z"
    }
   },
   "monitor": {
