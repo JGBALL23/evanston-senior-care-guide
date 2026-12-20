@@ -551,8 +551,9 @@
    "effort": 2,
    "executor": "worker (research and preparation only)",
    "done_when": "#427's branch passes tools/test_who_to_call_pdf.py and every other suite, and a reader has verified the changed sheet line.",
-   "status": "ready",
-   "found_utc": "2026-12-20T13:46Z"
+   "status": "blocked",
+   "found_utc": "2026-12-20T13:46Z",
+   "blocked": "Cause found: #427 prints the IDPH hotline in the form's own format inside a word-for-word quotation (\"800-252-4343\") while the sheet prints \"1-800-252-4343\"; tools/test_who_to_call_pdf.py (PHONE = (?:1-)?\\d{3}-\\d{3}-\\d{4}) compares the strings as written, so the same number reads as missing. The quotation cannot change, so the only fix is to the test (compare digits without a leading 1). That is a gate change: for the supervising session to decide, then a one-line test edit and the suites. #427 left out of the 20 Dec package."
   }
  ],
  "completed": [
@@ -39006,20 +39007,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2qmxS2FF3V693fL4",
-   "utc": "2026-12-20T13:46Z",
+   "utc": "2026-12-20T13:47Z",
    "since_utc": "2026-12-20T13:28Z",
    "stock_ready_start": 106,
    "time_s": {
     "planning": 152,
-    "tasks": 470,
+    "tasks": 504,
     "lab: nothing found": 493
    },
-   "mark_utc": "2026-12-20T13:46:35Z",
+   "mark_utc": "2026-12-20T13:47:09Z",
    "productive_min": 9,
    "deliverables": [
     "verification:ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md",
     "publish_pr:PR #441"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-1448",
+    "since_utc": "2026-12-20T13:46Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
