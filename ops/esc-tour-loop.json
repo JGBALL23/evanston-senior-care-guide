@@ -430,27 +430,6 @@
    "note_1219": "19 Dec 13:0xZ: drafts b54920f, DEMAND.md ## Open still lists three topics (refuses-help 17 Dec, lease 18 Dec, winter 18 Dec); the 19 Dec 12:00Z drafts routine had not committed yet. No room: no entry written. Recheck after the 20 Dec routine run, outside 10:45-13:15Z."
   },
   {
-   "id": "ACQ-1324",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with every service line from its own page read that day, check-guides, test.js and quotecheck passing, reviewed by an independent reader with corrections verified",
-   "expected_tour_acquisition_value": "A local first-call page for a town next to Evanston that has none, on the 'who to call / senior services' route families search, leading to the six questions and the tour path; each service it names gives its keeper a line of ours to verify (the verify frame answered 19 of 41, strategy/diagnosis 17 Dec).",
-   "task": "Build 'Who to call in Northbrook when an older parent needs help' as a review PR against main on the pattern of skokie-who-to-call and wilmette-who-to-call: the Village of Northbrook's own senior services pages, Northfield Township's own pages (rides, assistance), North Shore Senior Center's own programs (its Northfield-township services), the Northbrook library's homebound service only if its own page offers it, plus the state lines. Each service from its own page read on the build day; a new government host joins PRIMARY_HOSTS under the owner's rule of 15 Dec 2026 and is named under Tests changed. Count the day's new guides first (cap three a day).",
-   "key": "build:town-page-northbrook",
-   "not_before_utc": "2026-12-20T12:00Z",
-   "evidence": "strategy/diagnosis 17 Dec 2026 play (a); verify frame 19 of 41 answered (diagnosis 17 Dec). Northbrook (North Shore, Northfield Township, served by NSSC's Escorted Transportation per nssc.org/programs/support-and-resources read 18 Dec 2026) is in the operator's area list; no northbrook slug on main (read 18 Dec 2026).",
-   "score": 3.0,
-   "status": "waiting_on_data",
-   "priority": 2,
-   "found_utc": "2026-12-18T12:23Z",
-   "note": "18 Dec lab look: results for 'Northbrook IL senior services who to call aging parent' are all home-care sellers and directories: no public office ranks, the largest gap of the next towns."
-  },
-  {
    "id": "ACQ-1390",
    "task": "Make two pull requests that each add a guide or a source mergeable one after the other without a second cut by hand. Today each such pull request edits the same lines by hand: the sentence on the sourcing page that names the publishers; lists of related guides and srcs(...) lists on shared pages; pinned lists of slugs and counts in check-guides.js. Find every such place (the pull requests #394 to #423 show them) and choose per place, with the reason: (a) the build or the test derives it from each guide's or source's own entry (a field or flag on that entry), or (b) it stays by hand. No sentence, figure, title or source of any page changes. No check is weakened: where a pinned list is a guard, the guard stays (for example the entry carries the flag and the test compares page and flag); every changed test is named under Tests changed. If the better answer is a change of procedure rather than of the build (for example the day's list-touching pull requests built in a row on one branch, as the publish batch already does), write that as a proposal for the supervising session in ops/improve/proposals/ instead. ORDER: finding the places can start at once; the pull request itself is cut from main only after the package that carries the re-cut row of 19 Dec has merged, or it collides with that row.",
    "workstream": "technical",
@@ -579,6 +558,21 @@
    "executor": "worker (draft review pull request, excluded from the package); the owner answers after seeing the page",
    "done_when": "draft pull request open and excluded, ops/reviews/owner note written",
    "found_utc": "2026-12-20T00:37Z"
+  },
+  {
+   "id": "ACQ-1440",
+   "task": "Review northbrook-who-to-call under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:northbrook-who-to-call",
+   "priority": 1,
+   "evidence": "PR #440, branch claude/northbrook-who-to-call, commit ac79da7b (20 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/northbrook-who-to-call.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-20T12:24Z"
   }
  ],
  "completed": [
@@ -37706,6 +37700,34 @@
    },
    "done_utc": "2026-12-20T12:16Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-1324",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with every service line from its own page read that day, check-guides, test.js and quotecheck passing, reviewed by an independent reader with corrections verified",
+   "expected_tour_acquisition_value": "A local first-call page for a town next to Evanston that has none, on the 'who to call / senior services' route families search, leading to the six questions and the tour path; each service it names gives its keeper a line of ours to verify (the verify frame answered 19 of 41, strategy/diagnosis 17 Dec).",
+   "task": "Build 'Who to call in Northbrook when an older parent needs help' as a review PR against main on the pattern of skokie-who-to-call and wilmette-who-to-call: the Village of Northbrook's own senior services pages, Northfield Township's own pages (rides, assistance), North Shore Senior Center's own programs (its Northfield-township services), the Northbrook library's homebound service only if its own page offers it, plus the state lines. Each service from its own page read on the build day; a new government host joins PRIMARY_HOSTS under the owner's rule of 15 Dec 2026 and is named under Tests changed. Count the day's new guides first (cap three a day).",
+   "key": "build:town-page-northbrook",
+   "not_before_utc": "2026-12-20T12:00Z",
+   "evidence": "strategy/diagnosis 17 Dec 2026 play (a); verify frame 19 of 41 answered (diagnosis 17 Dec). Northbrook (North Shore, Northfield Township, served by NSSC's Escorted Transportation per nssc.org/programs/support-and-resources read 18 Dec 2026) is in the operator's area list; no northbrook slug on main (read 18 Dec 2026).",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-18T12:23Z",
+   "note": "20 Dec 12:2xZ: not_before reached; build day.",
+   "result": "Built northbrook-who-to-call as review PR #440 against main (branch claude/northbrook-who-to-call, commit ac79da7b), on the Skokie/Morton Grove pattern. Every service is from its own office's page, read 20 Dec 2026: Village of Northbrook (Senior Services directory, Subsidized Taxicab Program, taxi FAQ), Northfield Township (government, financial assistance and Dial-A-Ride, food pantry), NSSC (ETS, respite, APS) and Northbrook Public Library (Home Delivery). The state lines are reused from main. Left out: the FAQ's '15 tickets' (the program page says 16), any Wheeling Township share (no government page states one), staff names and any community. Three hosts joined PRIMARY_HOSTS, listed under Tests changed. Checks: test.js 837/837; check-guides 9744/0; mobile-nav skipped; quotecheck 22/22 found, 14 pages read; check-citations 12 refused to the script's user agent (pages read by quotecheck and a browser fetch). Day's new guides: 1 of 3. Independent reader: ACQ-1440, running in this session.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #440 @ ac79da7b"
+   },
+   "lesson": "A who-to-call page for a Northfield Township town shares nft_* source keys and hosts with Glenview's #420, so whichever merges second needs a re-cut.",
+   "done_utc": "2026-12-20T12:25Z"
   }
  ],
  "blocked": [],
@@ -37716,7 +37738,7 @@
   "picked": "ACQ-1439 ready (added)",
   "why": "Worked: night monitor (site ok, 0 tour requests, 0 new replies; #384 dirty again -> ACQ-1439 queued); stopped: no-worthwhile-work; resume: 12:00Z window opens"
  },
- "last_verified_action": "ACQ-1439 done 2026-12-20T12:16Z: PR #384 refreshed: merged origin/main into claude/publish-batch-20261217-1 (commit 7adfc17). Only conflict was the built _dist/guides/index.html, resolved by r…",
+ "last_verified_action": "ACQ-1324 done 2026-12-20T12:25Z: Built northbrook-who-to-call as review PR #440 against main (branch claude/northbrook-who-to-call, commit ac79da7b), on the Skokie/Morton Grove pattern. Every …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38776,17 +38798,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSew7ZzrT2xtDGvSWV5",
-   "utc": "2026-12-20T12:16Z",
+   "utc": "2026-12-20T12:25Z",
    "since_utc": "2026-12-20T12:11Z",
    "stock_ready_start": 106,
    "productive_min": 5,
    "deliverables": [
-    "pr:#384 @ 7adfc17"
+    "pr:#384 @ 7adfc17",
+    "guide:PR #440 @ ac79da7b"
    ],
    "time_s": {
-    "tasks": 348
+    "tasks": 867
    },
-   "mark_utc": "2026-12-20T12:16:48Z"
+   "mark_utc": "2026-12-20T12:25:27Z",
+   "current": {
+    "what": "ACQ-1440",
+    "since_utc": "2026-12-20T12:25Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
@@ -48630,9 +48657,10 @@
     "open_prs": [
      427,
      429,
-     431
+     431,
+     440
     ],
-    "owner_open": 31,
+    "owner_open": 32,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-20T00:49Z",
     "last_plan_result": "Affordable senior buildings page: no Search Console query for it; taken instead as experiment ACQ-1437 on the live independent-living guide. No other build candidate with new evidence.",
