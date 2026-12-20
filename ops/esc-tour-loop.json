@@ -38485,10 +38485,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-20T22:11Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-1459 done, ACQ-1005 done, ACQ-1460 done, ACQ-1461 done, ACQ-1462 done, ACQ-1463 done, ACQ-1464 done; PJ03 step recorded",
-  "why": "Worked: gate 2 passed (domain mailbox readable), payment tool read (too little data), monitor (0 tour requests), 5 held PRs refreshed clean, PJ03 post read; stopped: time; resume: SC4 22:28Z"
+  "utc": "2026-12-20T22:37Z",
+  "event": "Make controller: completion of cse_014eaiSavsLASkaHQjPhUFp7",
+  "picked": "ACQ-1465 done, ACQ-1466 done, ACQ-1467 done, ACQ-1469 done, ACQ-1470 done, ACQ-1471 done; ACQ-1468 (supervisor's hello@ line) left ready",
+  "why": "Worked: winter-at-home guide built, reviewed, corrected, verified and put in publish PR #446; SC4 scout and channels lab look empty; stopped: context-full; resume: next session for operator stock (23 Dec short 44), ACQ-1468 and the lease topic"
  },
  "last_verified_action": "ACQ-1471 done 2026-12-20T22:36Z: Publish batch PR #446 (branch claude/publish-batch-20261220-1, cut from main d8b03b6, commit 573f871) ports parent-home-alone-winter-heat-illinois from drafts …",
  "last_stop": {
@@ -39566,30 +39566,126 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScWzwPgLSVrW3XHNwe",
-   "utc": "2026-12-20T22:36Z",
-   "since_utc": "2026-12-20T22:12Z",
-   "stock_ready_start": 106,
-   "time_s": {
-    "planning": 68,
-    "tasks": 1186,
-    "lab: nothing found": 211
-   },
-   "mark_utc": "2026-12-20T22:36:25Z",
-   "productive_min": 4,
-   "deliverables": [
-    "verdict:opportunity_map/discovery/scouts[id=SC4]",
-    "guide:drafts f46134f",
-    "review_packet:ops/reviews/parent-home-alone-winter-heat-illinois.md",
-    "correction:drafts 4303290",
-    "verification:ops/reviews/parent-home-alone-winter-heat-illinois.md",
-    "publish_pr:PR #446"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-20T21:00Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScWzwPgLSVrW3XHNwe",
+    "start_utc": "2026-12-20T22:12Z",
+    "end_utc": "2026-12-20T22:37Z",
+    "launch": "completion of cse_014eaiSavsLASkaHQjPhUFp7",
+    "time_by_kind": {
+     "planning": 1,
+     "tasks": 20,
+     "lab: nothing found": 4,
+     "close": 1
+    },
+    "helper": {
+     "calls": 59,
+     "chars": 113627,
+     "status_calls": 3,
+     "status_chars": 49825,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 2
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 44 the": 1,
+     "close: CONTEXT FULL AFTER 24 MINUTES Say in": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 26019
+    },
+    "outcome": "Worked: winter-at-home guide built, reviewed, corrected, verified and put in publish PR #446; SC4 scout and channels lab look empty; stopped: context-full; resume: next session for operator stock (23 Dec short 44), ACQ-1468 and the lease topic",
+    "done": 6,
+    "changed": 9,
+    "tasks": "ACQ-1465 done, ACQ-1466 done, ACQ-1467 done, ACQ-1469 done, ACQ-1470 done, ACQ-1471 done; ACQ-1468 (supervisor's hello@ line) left ready",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-21T01:30Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 5.7,
+    "budget_used_hours_7d": 18.0,
+    "productive_min": 4,
+    "deliverables": [
+     "verdict:opportunity_map/discovery/scouts[id=SC4]",
+     "guide:drafts f46134f",
+     "review_packet:ops/reviews/parent-home-alone-winter-heat-illinois.md",
+     "correction:drafts 4303290",
+     "verification:ops/reviews/parent-home-alone-winter-heat-illinois.md",
+     "publish_pr:PR #446"
+    ],
+    "stop_reason": "context-full",
+    "class": "continuing",
+    "stop": null,
+    "considered": "filled by: the 34,000-character procedure, the full owner_decisions dump (64 entries printed raw), ROUTINE.md (20,000 characters), the keep, build and review annexes, five official source pages read raw, about 400 lines of build-guides.py on drafts and main read to place a guide, the 200-line guide written twice (drafts and main port), two reader-agent reports and the full stock how text. Work: plan demand +0 and search +0 (20 Dec GSC queries all covered or held for line D); SC4 calendar scout 3 candidates 0 passed; winter topic built, reviewed, corrected, verified, packaged (PR #446); lab channels: library pages 404, City list unchanged, no project. Not done here: operator stock for 23 Dec…",
+    "resume_when": "now: the next session takes ACQ-1468, the operator stock for 23 Dec and the renter's-lease topic; then the 21 Dec 14:00Z package cut (PR #446) and the Search Console read of 23 Dec",
+    "sweep_due_left": [],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "channels",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "conversion"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 8,
+     "empty_minutes": 2,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "ready tasks: ACQ-1468",
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens conversion",
+     "planning: build, publish, technical, conversion",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSavsLASkaHQjPhUFp7",
     "start_utc": "2026-12-20T19:41Z",
@@ -49274,121 +49370,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdXL4rPPnGvzMiJEtK",
-    "start_utc": "2026-12-17T22:26Z",
-    "end_utc": "2026-12-17T22:31Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (Search Console payload, read 16 Dec 19:11Z)",
-    "time_by_kind": {
-     "planning": 3,
-     "lab": 2,
-     "stock: nothing found": 1,
-     "close": 0
-    },
-    "helper": {
-     "calls": 28,
-     "chars": 90824,
-     "status_calls": 1,
-     "status_chars": 39838,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 2
-    },
-    "refused_by": {
-     "close: OPERATOR STOCK is short by 7 the": 2
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "fallback",
-      "keep",
-      "outreach"
-     ],
-     "annex_chars": 15665
-    },
-    "outcome": "Worked: lab look queued ACQ-1307 (Glenview who-to-call page from official pages); stopped: no-worthwhile-work; resume: 18 Dec 12:00Z builds ACQ-1303/1307",
-    "done": 0,
-    "changed": 4,
-    "tasks": "ACQ-1307 added (waiting_on_data to 2026-12-18T12:00Z)",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-17T23:49Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 4.8,
-    "budget_used_hours_7d": 24.7,
-    "productive_min": 2,
-    "deliverables": [
-     "lab:competitors built task:ACQ-1307"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "plan distribution +0 and search +0 (evidence unchanged since 21:42Z: metrics 20:43Z, same 16 Dec Search Console read); build, partnerships, technical planned +0 at 21:18-21:58Z with nothing new since; lab: competitors lens left (four empty looks 14 Dec), own question next-town page gave ACQ-1307; stock 146/150 (short 7 for 22 Dec): resource-page screened today, all six Glenview keepers already written to, eight other classes gave nothing earlier today and the rest are recorded used up; ACQ-848 and ACQ-1009 wait on the supervising session/package; today's three-page cap used",
-    "resume_when": "2026-12-18T12:00Z window: ACQ-1303 Wilmette and ACQ-1307 Glenview builds; 14:00Z package cut; sweeps channel-yield 23:49Z and draft-review 01:25Z",
-    "sweep_due_left": [],
-    "sessions_24h": 28,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-17T22:31Z",
-      "run": "cse_014eaiSdXL4rPPnGvzMiJEtK",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "competitors",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "objectives"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 146,
-     "ready_end": 146,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "task:ACQ-1307"
-     ]
-    },
-    "next_work": [
-     "operator stock: short by 7 (first day to fill: 2026-12-22)",
-     "project discovery: lens objectives",
-     "planning: build, publish, demand, technical",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-20T22:11Z",
+   "written_utc": "2026-12-20T22:37Z",
    "eligible_now": 5,
    "next_due": [
     {
@@ -76572,5 +76557,5 @@
   },
   "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
  },
- "next_discovery": "ACQ-1005 comes due 20:31Z and the monitor 20:58Z; operator stock for 23 Dec (short by 44) and lens partners are open for the next session with new evidence. Waiting on Joseph: held PRs #418 #432-438 #307 #444 #445 #428, ACQ-848, ACQ-1009, ACQ-1435. Note for the supervising session: the Control row carries a flag that the procedure text length (33727) differs from the verified core (28860)."
+ "next_discovery": "Next: ACQ-1468 (supervisor's hello@ line into the next package), operator stock for 23 Dec (short 44), the renter's-lease topic as a review PR against main, lens conversion; package cut 21 Dec 14:00Z carries publish PR #446 (winter-at-home guide). Waiting on Joseph: line D community pages (#418, #432-438, #384)."
 }
