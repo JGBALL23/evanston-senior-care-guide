@@ -416,7 +416,39 @@
    "note": "exclude 15:02-15:07Z (scanner); tour click drops ref until #79 ships, so count un-tagged ?tour=form views near tagged landings; +24h result reactivates the acquisition loop"
   }
  },
- "experiments": {},
+ "experiments": {
+  "pay-plan-live": {
+   "started_utc": "2026-12-13T20:31Z",
+   "number": "pay-nav-started and pay-nav-completed beacons, browser-class genuine visitors only; onward assessment start or tour-form view by the same visitors",
+   "read_utc": "2026-12-20T20:3xZ",
+   "read_by": "worker cse_014eaiSavsLASkaHQjPhUFp7 (ACQ-1005)",
+   "kept": [
+    {
+     "window_utc": "2026-12-14T01:17Z/2026-12-15T01:17Z",
+     "started": 1,
+     "completed": 1,
+     "note": "all traffic classes, walks not separated"
+    },
+    {
+     "window_utc": "2026-12-19T10:00Z/2026-12-20T09:55Z",
+     "started": 0,
+     "completed": 0,
+     "note": "browser class, supervising session's daily check"
+    },
+    {
+     "window_utc": "2026-12-19T20:31Z/2026-12-20T20:31Z",
+     "started": 0,
+     "completed": 0,
+     "note": "read by this worker from the host's request logs: the 2 starts and 2 completions in the window each came in a one-second sweep that requested every beacon file in turn (19 Dec 22:03:17Z and 20 Dec 16:37:37Z, the inquiry and plan-visit beacons in the same second): automated checks, not visitors"
+    }
+   ],
+   "not_kept": "15 Dec 01:17Z to 19 Dec 10:00Z (the host keeps 24 hours; unknown, not 0)",
+   "verdict": "too little data: under ten genuine starts in what was kept; nothing in the tool changed",
+   "one_entrance": "The Benefit Access Program guide (/guides/illinois-benefit-access-program/): the guide with the most search clicks (5 of 438 impressions, Search Console 16 Nov-13 Dec) and a page about paying for benefits, yet its body carries no in-text line to the payment tool (only the site-wide nav link); the Medicare guide, which already has the line, has 1,631 impressions and 0 clicks, so a line there reaches no one yet.",
+   "next_read_utc": "2027-01-03T20:31Z",
+   "stop_rule": "none: read again with the daily counts kept from 20 Dec"
+  }
+ },
  "search": {
   "date_chicago": "2026-11-19",
   "window_utc": "2026-11-18T06:24Z/2026-11-19T06:24Z",

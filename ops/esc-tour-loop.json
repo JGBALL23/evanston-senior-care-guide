@@ -265,23 +265,6 @@
    "found_utc": "2026-12-13T06:06Z"
   },
   {
-   "id": "ACQ-1005",
-   "task": "PAYMENT TOOL, FIRST READ. It is live since 13 Dec 2026 20:31Z (the owner merged pull request 283 himself at 20:07Z). On or after 20 Dec 20:31Z read seven days of its two counters (pay-nav-started, pay-nav-completed) for genuine visitors only (not the owner's own look, not our walks, which ran on a local copy and sent nothing): starts, completions, the completion rate beside the old tool's last 14 days, where the starts came from (the home band, the eight guides with the payment line, a tag), and any onward step by the same visitors (assessment start, tour-form view). Record it as an experiment in cloud.json with the next read at +14 days. Fewer than ten starts: say 'too little data', change nothing in the tool, and name the one entrance that would bring more families to it. A fault a visitor would meet (an error, a dead number, a figure that has moved): a priority-1 task the same day.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "supervisor",
-   "priority": 2,
-   "key": "conversion:pay-plan-live-read",
-   "not_before_utc": "2026-12-20T20:31Z",
-   "evidence": "The owner's goal for the tool (12 Dec 2026): a visitor who arrives thinking 'I can't afford senior care' leaves knowing the options and the first call. Until it is read, that is a hope.",
-   "expected_tour_acquisition_value": "Shows whether families use the tool and go on; a tool that is used is the site's strongest reason to be recommended. Read by: starts, completions and onward steps.",
-   "executor": "worker (read only)",
-   "done_when": "the read stands in cloud.json with its numbers and the next read date, and one line in NEXT.md section 5 tells the supervising session.",
-   "status": "waiting_on_data",
-   "found_utc": "2026-12-13T22:08Z",
-   "note": "13 Dec 22:15Z (cse_014eaiSdBsnP9nh62VzUhFqH): listed ready but its own read date is 20 Dec 20:31Z (seven days of counters); nothing to read yet. Note for the reader: pay-nav beacons carry no ?s= tag until ACQ-1007 is live; attribute starts by Referer. | 20 Dec 09:58Z (supervising session, whose task this is): the premise was wrong. Netlify's totals reach back 24 hours only, so seven days cannot be read after the fact. Kept: ops/research/data/beacons-2026-12-15.json (14 Dec 01:17Z to 15 Dec 01:17Z, all traffic classes: started 1, completed 1) and cloud.json metrics/payment_tool (20 Dec, browser class: started 0, completed 0; one entry a day from now on). Write what is kept, call every other day 'not kept' and never 0, say 'too little data', and name the one entrance that would bring more families to the tool."
-  },
-  {
    "id": "ACQ-1009",
    "task": "DECISION for the 14 Dec package (one lettered line, tracking): tag the two tour-form-view marks with the arrival channel. In main d6aa5a0 app.js wirePlanForm() fires /t/plan-visit-form-view.txt and /t/direct-inquiry-form-view.txt with no ?s=, while assessment-started, assessment-completed, plan-visit-submitted and plan-visit-saved carry ?s=<channel>; so tour-form views (the goal's number 2) cannot be read by source. The change is two lines (append \"?s=\" + SOURCE to both calls) plus a check in tools/test_tour_reach.mjs (built and passing 49/49 on 13 Dec); it needs test.js lines 2727-2732 re-pinned from the literal beacon(FUNNEL.planView) / beacon(FUNNEL.directFormView) to the tagged calls, which are tracking assertions on the tour form, so it is Joseph's yes, not a worker PR. Line: 'X. Tag tour-form views by source (two beacons, two test lines re-pinned): yes lets us read which post or email brings families to the form; 1 minute.' On yes: review PR against main from claude/tour-form-view-tag with 'Tests changed' listing both assertions.",
    "workstream": "technical",
@@ -38176,6 +38159,30 @@
    },
    "done_utc": "2026-12-20T19:42Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1005",
+   "task": "PAYMENT TOOL, FIRST READ. It is live since 13 Dec 2026 20:31Z (the owner merged pull request 283 himself at 20:07Z). On or after 20 Dec 20:31Z read seven days of its two counters (pay-nav-started, pay-nav-completed) for genuine visitors only (not the owner's own look, not our walks, which ran on a local copy and sent nothing): starts, completions, the completion rate beside the old tool's last 14 days, where the starts came from (the home band, the eight guides with the payment line, a tag), and any onward step by the same visitors (assessment start, tour-form view). Record it as an experiment in cloud.json with the next read at +14 days. Fewer than ten starts: say 'too little data', change nothing in the tool, and name the one entrance that would bring more families to it. A fault a visitor would meet (an error, a dead number, a figure that has moved): a priority-1 task the same day.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "supervisor",
+   "priority": 2,
+   "key": "conversion:pay-plan-live-read",
+   "not_before_utc": "2026-12-20T20:31Z",
+   "evidence": "The owner's goal for the tool (12 Dec 2026): a visitor who arrives thinking 'I can't afford senior care' leaves knowing the options and the first call. Until it is read, that is a hope.",
+   "expected_tour_acquisition_value": "Shows whether families use the tool and go on; a tool that is used is the site's strongest reason to be recommended. Read by: starts, completions and onward steps.",
+   "executor": "worker (read only)",
+   "done_when": "the read stands in cloud.json with its numbers and the next read date, and one line in NEXT.md section 5 tells the supervising session.",
+   "status": "done",
+   "found_utc": "2026-12-13T22:08Z",
+   "note": "13 Dec 22:15Z (cse_014eaiSdBsnP9nh62VzUhFqH): listed ready but its own read date is 20 Dec 20:31Z (seven days of counters); nothing to read yet. Note for the reader: pay-nav beacons carry no ?s= tag until ACQ-1007 is live; attribute starts by Referer. | 20 Dec 09:58Z (supervising session, whose task this is): the premise was wrong. Netlify's totals reach back 24 hours only, so seven days cannot be read after the fact. Kept: ops/research/data/beacons-2026-12-15.json (14 Dec 01:17Z to 15 Dec 01:17Z, all traffic classes: started 1, completed 1) and cloud.json metrics/payment_tool (20 Dec, browser class: started 0, completed 0; one entry a day from now on). Write what is kept, call every other day 'not kept' and never 0, say 'too little data', and name the one entrance that would bring more families to the tool.",
+   "result": "Too little data. Kept: 14-15 Dec all classes 1 start, 1 completion; 19 Dec 10:00Z-20 Dec 09:55Z browser class 0/0; host logs 19 Dec 20:31Z-20 Dec 20:31Z: 2 starts and 2 completions, each in a one-second sweep that requested every beacon file (22:03:17Z and 16:37:37Z, inquiry and plan-visit beacons in the same second), so automated, 0 genuine. 15-19 Dec not kept (unknown, not 0). Completion rate and onward steps cannot be read. Nothing changed in the tool. One entrance: an in-text payment line on the Benefit Access Program guide (most search clicks of any guide, 5 of 438; no in-body line today). Recorded in cloud.json experiments/pay-plan-live (next read 3 Jan 2027) and NEXT.md section 5.",
+   "deliverable": {
+    "type": "data",
+    "ref": "ops/cloud.json experiments/pay-plan-live"
+   },
+   "lesson": "Beacon counts in the host's 24-hour logs include whole-site sweeps that request every /t/ file in one second; a reader must check timestamps before counting any beacon as a visitor.",
+   "done_utc": "2026-12-20T20:32Z"
   }
  ],
  "blocked": [],
@@ -38186,7 +38193,7 @@
   "picked": "ACQ-1459 waiting_on_data (not passed, next 22:30Z)",
   "why": "Worked: technical lane planned (+0, #442 deploy verified 133/133), partners lab look empty (new town pages' pool already contacted), gate 2 still not passed; stopped: no-worthwhile-work; resume: ACQ-1005 at 20:31Z"
  },
- "last_verified_action": "ACQ-1459 done 2026-12-20T19:42Z: GATE 2 PASSED 2026-12-20T19:42Z: the worker reads the domain mailbox. Tool search in this session shows two Gmail tool sets; the second set's description gives…",
+ "last_verified_action": "ACQ-1005 done 2026-12-20T20:32Z: Too little data. Kept: 14-15 Dec all classes 1 start, 1 completion; 19 Dec 10:00Z-20 Dec 09:55Z browser class 0/0; host logs 19 Dec 20:31Z-20 Dec 20:31Z: 2 sta…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -39263,18 +39270,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSavsLASkaHQjPhUFp7",
-   "utc": "2026-12-20T19:43Z",
+   "utc": "2026-12-20T20:32Z",
    "since_utc": "2026-12-20T19:41Z",
    "stock_ready_start": 106,
    "productive_min": 0,
    "deliverables": [
-    "verification:owner_decisions 2026-12-20T16:43Z"
+    "verification:owner_decisions 2026-12-20T16:43Z",
+    "data:ops/cloud.json experiments/pay-plan-live"
    ],
    "time_s": {
-    "tasks": 78,
+    "tasks": 3021,
     "planning": 63
    },
-   "mark_utc": "2026-12-20T19:43:21Z",
+   "mark_utc": "2026-12-20T20:32:24Z",
    "current": {
     "what": "plan:distribution",
     "since_utc": "2026-12-20T19:43Z"
