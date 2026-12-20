@@ -38308,10 +38308,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-20T19:15Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read of 16 Dec in payload)",
-  "picked": "ACQ-1459 waiting_on_data (not passed, next 22:30Z)",
-  "why": "Worked: technical lane planned (+0, #442 deploy verified 133/133), partners lab look empty (new town pages' pool already contacted), gate 2 still not passed; stopped: no-worthwhile-work; resume: ACQ-1005 at 20:31Z"
+  "utc": "2026-12-20T22:11Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-1459 done, ACQ-1005 done, ACQ-1460 done, ACQ-1461 done, ACQ-1462 done, ACQ-1463 done, ACQ-1464 done; PJ03 step recorded",
+  "why": "Worked: gate 2 passed (domain mailbox readable), payment tool read (too little data), monitor (0 tour requests), 5 held PRs refreshed clean, PJ03 post read; stopped: time; resume: SC4 22:28Z"
  },
  "last_verified_action": "ACQ-1464 done 2026-12-20T21:06Z: #438 refreshed 20 Dec: origin/main merged into its branch (no force). The only conflict was build-guides.py, where both sides only added whole GUIDES entries a…",
  "last_stop": {
@@ -39389,34 +39389,129 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSavsLASkaHQjPhUFp7",
-   "utc": "2026-12-20T22:10Z",
-   "since_utc": "2026-12-20T19:41Z",
-   "stock_ready_start": 106,
-   "productive_min": 2,
-   "deliverables": [
-    "verification:owner_decisions 2026-12-20T16:43Z",
-    "data:ops/cloud.json experiments/pay-plan-live",
-    "pr:PR #433",
-    "pr:PR #435",
-    "pr:PR #436",
-    "pr:PR #437",
-    "pr:PR #438",
-    "project:PJ03 execute"
-   ],
-   "time_s": {
-    "tasks": 3428,
-    "planning": 63,
-    "monitor": 1658,
-    "lab: nothing found": 48,
-    "projects": 3797
-   },
-   "mark_utc": "2026-12-20T22:10:54Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-20T21:00Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSavsLASkaHQjPhUFp7",
+    "start_utc": "2026-12-20T19:41Z",
+    "end_utc": "2026-12-20T22:11Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "tasks": 57,
+     "planning": 1,
+     "monitor": 28,
+     "lab: nothing found": 1,
+     "projects": 63,
+     "close": 0
+    },
+    "helper": {
+     "calls": 64,
+     "chars": 128074,
+     "status_calls": 5,
+     "status_chars": 52223,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 6
+    },
+    "refused_by": {
+     "start (annex not read)": 6
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "keep",
+      "monitor"
+     ],
+     "annex_chars": 24655
+    },
+    "outcome": "Worked: gate 2 passed (domain mailbox readable), payment tool read (too little data), monitor (0 tour requests), 5 held PRs refreshed clean, PJ03 post read; stopped: time; resume: SC4 22:28Z",
+    "done": 8,
+    "changed": 5,
+    "tasks": "ACQ-1459 done, ACQ-1005 done, ACQ-1460 done, ACQ-1461 done, ACQ-1462 done, ACQ-1463 done, ACQ-1464 done; PJ03 step recorded",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-21T01:30Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 5.3,
+    "budget_used_hours_7d": 17.9,
+    "productive_min": 2,
+    "deliverables": [
+     "verification:owner_decisions 2026-12-20T16:43Z",
+     "data:ops/cloud.json experiments/pay-plan-live",
+     "pr:PR #433",
+     "pr:PR #435",
+     "pr:PR #436",
+     "pr:PR #437",
+     "pr:PR #438",
+     "project:PJ03 execute"
+    ],
+    "stop_reason": "time",
+    "class": "continuing",
+    "stop": null,
+    "considered": "plan: partnerships +0 (ACT items worked, R14 waits on PR #384, stock classes used up), distribution +0 (FB-LINK-POSTS exhausted, winter posts banked, ACQ-848 with supervisor); search lane looked at, newest Search Console read already placed, no new evidence (payload carries the 16 Dec read, older than the 19 Dec row); lab lens experiments: no project, every moved number has a read in 48 h; monitor done; build, publish, demand, technical, conversion lanes not planned: out of session time; event waits ACQ-848, ACQ-1009, ACQ-1435 unchanged (no new owner answer)",
+    "resume_when": "2026-12-20T22:28Z (SC4), then 21 Dec 01:30Z sweeps",
+    "sweep_due_left": [],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "experiments",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "channels"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 7,
+     "empty_minutes": 2,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "scouts: SC4",
+     "project discovery: lens channels",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdFKtmurPEJwu6iarw",
     "start_utc": "2026-12-20T19:11Z",
@@ -49096,153 +49191,35 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSccnCrW2ZjCUDnndFF",
-    "start_utc": "2026-12-17T21:41Z",
-    "end_utc": "2026-12-17T21:59Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (Make; GSC read 2026-12-16T19:11Z)",
-    "time_by_kind": {
-     "planning": 2,
-     "tasks": 15,
-     "lab": 0,
-     "close": 0
-    },
-    "helper": {
-     "calls": 47,
-     "chars": 174078,
-     "status_calls": 4,
-     "status_chars": 116491,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 2
-    },
-    "refused_by": {
-     "project-discover: An empty sprint is the record of": 1,
-     "close: OPERATOR STOCK is short by 7 the": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "fallback",
-      "keep",
-      "outreach",
-      "review"
-     ],
-     "annex_chars": 35827
-    },
-    "outcome": "Worked: HFS 2027 map read; PR #388 adds MDSP plans and the 31 Dec 2026 choose-by deadline for CountyCare/Blue Cross members to the FIDE SNP guide (2 reader rounds, verified); stopped: no-worthwhile-work; resume: next Make check or 23:49Z sweep",
-    "done": 3,
-    "changed": 6,
-    "tasks": "ACQ-1304 done (PR #388), ACQ-1305 done (reopened, fixed), ACQ-1306 done (corrections verified)",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-17T23:49Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 4.7,
-    "budget_used_hours_7d": 24.8,
-    "productive_min": 7,
-    "deliverables": [
-     "verification:ops/reviews/live/illinois-fide-snp-explained.md",
-     "verification:ops/reviews/live/illinois-fide-snp-explained.md",
-     "pr:#388",
-     "lab:search-demand built pr:388, task:ACQ-1304"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "plan distribution +0 (posts wait on supervising session ACQ-848), search +0 (same 16 Dec read; query rows cut at n), partnerships +0, build +0 (this session's finding built as #388); lab look search-demand on the FIDE cluster (built #388); competitors lens skipped: four empty sprints 12-14 Dec; publish/demand/technical/conversion not planned: no new evidence since today's passes, conversion steps below 30 visitors; stock short by 7 for 22 Dec not filled (see fallback-skipped)",
-    "resume_when": "sweep channel-yield at 23:49Z; PJ13 Bing read and ACQ-1237 at 01:00Z; package cut 18 Dec 14:00Z puts #388 to Joseph (deadline 31 Dec)",
-    "sweep_due_left": [],
-    "sessions_24h": 27,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-17T21:59Z",
-      "run": "cse_014eaiSccnCrW2ZjCUDnndFF",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "search-demand",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "competitors"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 146,
-     "ready_end": 146,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "pr:388",
-      "task:ACQ-1304"
-     ]
-    },
-    "next_work": [
-     "operator stock: short by 7 (first day to fill: 2026-12-22)",
-     "project discovery: lens competitors",
-     "planning: publish, demand, technical, conversion",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-20T19:15Z",
-   "eligible_now": 4,
+   "written_utc": "2026-12-20T22:11Z",
+   "eligible_now": 5,
    "next_due": [
-    {
-     "utc": "2026-12-20T20:31Z",
-     "what": "ACQ-1005"
-    },
-    {
-     "utc": "2026-12-20T20:58Z",
-     "what": "monitor"
-    },
-    {
-     "utc": "2026-12-20T22:10Z",
-     "what": "project step"
-    },
-    {
-     "utc": "2026-12-20T22:28Z",
-     "what": "SC4"
-    },
-    {
-     "utc": "2026-12-20T22:30Z",
-     "what": "ACQ-1459"
-    },
     {
      "utc": "2026-12-21T01:30Z",
      "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-21T01:30Z",
+     "what": "sweep angle publish-ready"
+    },
+    {
+     "utc": "2026-12-21T02:02Z",
+     "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-21T02:07Z",
+     "what": "sweep angle live-accuracy"
+    },
+    {
+     "utc": "2026-12-21T04:00Z",
+     "what": "night watch: monitoring pass"
+    },
+    {
+     "utc": "2026-12-21T08:26Z",
+     "what": "sweep angle operator-next"
     }
    ]
   },
@@ -49394,7 +49371,7 @@
    },
    "merged_utc": "2026-12-20T15:30Z"
   },
-  "next_discovery": "Next: ACQ-1005 payment tool first read 20:31Z, monitor 20:58Z, project step 22:10Z, ACQ-1459 gate 2 recheck 22:30Z. Waiting on Joseph: the domain Gmail connector on this task (gate 2), ACQ-848, ACQ-1009, ACQ-1435, the held PRs #428 and #432-#438.",
+  "next_discovery": "Next: SC4 22:28Z; sweeps draft-review and publish-ready 21 Dec 01:30Z; X15 holiday follow-up read 21 Dec 13:00Z before the sending block; package cut 21 Dec 14:00Z; re-cuts ACQ-1450/1451 and ACQ-1390/1402/1458 from 21 Dec 15:40Z; fb-lf-1215 +48 h read 22 Dec 15:37Z. Gate 2 passed 20 Dec 19:42Z (the worker reads the domain mailbox). Waiting on Joseph: ACQ-848 (via supervisor), ACQ-1009, ACQ-1435, held PRs #428 and #432-#438 (433 and 435-438 refreshed onto main 20 Dec, clean).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
