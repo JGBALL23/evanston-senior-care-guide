@@ -221,3 +221,14 @@ The owner, 20 Dec 09:53 Chicago (owner_decisions 2026-12-20T15:53Z): "I want to 
 - A fact for every duplicate check: the read-only connector sees the Gmail account's Sent only. Mail sent from the domain address is found in the state record and in the domain mailbox's own Sent, which only the operator can search, in Chrome.
 
 UNDO: build batches without ESCG_FROM (the default is the Gmail address), or restore ops/operator/mkbatch_send.py from the commit before this one; delete ops/operator/sender-transition.md; finish the task with --status dropped.
+
+## 20 December 2026 (16:43Z): hello@ as the public contact, outreach as Joseph Gonzales, and a gate before either goes live
+
+The owner, 20 Dec 10:43 Chicago (owner_decisions 2026-12-20T16:43Z): "Use hello@evanstonseniorcareguide.com as the public contact address once alias delivery is verified." New outreach goes from the domain address "under the sender name Joseph Gonzales". "Preserve existing Gmail conversations, forwarding, and tour-notification functionality." "Verify that the worker and operator can monitor both inboxes before completing the transition."
+
+- Task ACQ-1455 is ready: a draft pull request that changes the footer line, the sourcing page's error line and the privacy notice's removal address to hello@. It is held in controller/package/excluded until the supervising session records the alias as verified and both the worker and the operator as able to read both mailboxes.
+- Outreach from the domain address waits for the same reading gates, the account's sign-in in the operator's Chrome profile and the sender name "Joseph Gonzales" (ops/operator/sender-transition.md, "The gates").
+- A second Gmail connector for the domain account exists since about 16:50Z. Each chat and each scheduled task verifies with its own tools; the worker records the result in its session note.
+- No rule, wait, cap or quota is added: the gates are his condition ("before completing the transition"), and the sending steps are the reading of "gradually" recorded at 15:53Z.
+
+UNDO: finish ACQ-1455 with --status dropped and close its pull request unmerged; the gates fall away with the transition.
