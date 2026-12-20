@@ -200,3 +200,12 @@ What changed (no rule, wait, cap or quota among it):
 A reading, not a rule: his words of 12:12 Chicago the same day were "Implement authorized improvements and prepare everything else for execution." A page that waits only for his yes can be prepared the same way, as a draft he can look at, instead of standing as a sentence on his board. Nothing requires it.
 
 UNDO: in ops/loopctl.py remove the blocks marked "19 Dec 2026" in main (search_console_file_ahead), outcomes (partial, search_console_latest), plan_view (wip_shown, who_merges), strategy_brief (priority_now), compute (evidence) and update (note_); finish the five line D tasks with --status dropped; the scoreboard row stays, it is a fact.
+
+## 20 December 2026 (00:25Z): every verified Evanston community, a second assistant's draft, and counting that is designed but not built
+
+The owner, 19 Dec 18:25 Chicago (owner_decisions 2026-12-20T00:25Z): "I want ESCG to expand into a comprehensive, independent senior living guide covering all verified Evanston communities while preserving our existing Westminster Place tour request." "Develop a privacy-conscious measurement strategy for community interest and outbound tour clicks. Distinguish clicks, inquiries, tours and confirmed move-ins." "Do not initiate partnerships, change existing disclosures, publish held pages or make financial commitments without my approval." A chatbot stays deferred.
+
+- Pull request #439 (branch codex/evanston-community-visits-review, prepared by another assistant under his account) is held like the line D drafts: its number is in controller/package/excluded. Nobody merges, closes, edits or rebuilds it without his word.
+- Task register:evanston-communities builds one verified register of every senior community in Evanston (research and data; no page). Task linereview:al-evanston-phone-layout mends how #432's table reads on a phone, layout only. Task linereview:evanston-hub is prepared and waits for his answers.
+- ops/research/measurement-community-interest-design-2026-12-19.md is a design. No counted step, tag or stored field is added without his yes; the privacy notice is not touched.
+- No rule, wait, cap or quota is added. UNDO: finish the three tasks with --status dropped; the exclusion of #439 ends with his word on it.

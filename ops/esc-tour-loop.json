@@ -560,6 +560,61 @@
    "waiting_for": "PR #431 (the 1 January 2027 page) and PR #430 (2027 home equity limits) live through the daily package of 20 Dec, which the supervising session merges at about 15:10Z. Not a wait for the owner.",
    "note": "19 Dec (cse_014eaiSePdF7ueLrr3eM1J2G): (a) audited every page quoting figures that change on 1 Jan: Medicare, Extra Help, MSP, CSRA/CSMNA, SLP and VA figures were already brought up to date by earlier sessions; the one gap, the 2027 federal home equity limit on the house-selling guide, is PR #430 (reader-verified). (b) built as PR #431 (reviewed, 8 corrections plus 5 additions applied, verified).",
    "not_before_utc": "2026-12-20T15:40Z"
+  },
+  {
+   "id": "ACQ-1433",
+   "task": "COMMUNITY REGISTER, EVANSTON (owner, 19 Dec 18:25 Chicago: \"a comprehensive, independent senior living guide covering all verified Evanston communities\"). Build ONE register that every later page can be made from, so that no name or address is kept by hand in three places. Research and data only: no page, no pull request, no contact with any community. Write ops/research/evanston-community-register-2026-12.md and, beside it, the same rows as ops/research/evanston-community-register.json. WHO IS IN IT: every senior community with an Evanston address, by kind, each kind from its own record, read the day of the build: licensed assisted living (IDPH Facility Lookup; four on 19 Dec); nursing homes (CMS provider file; eight on 19 Dec; and IDPH's long-term care lookup for any licensed home that is not Medicare-certified); life care permit holders (IDPH's list, with its date); Supportive Living (HFS's list; if none in Evanston, say so with the source); independent living and age-restricted rentals (each operator's own site, since no state record exists); affordable senior apartment buildings (HUD's multifamily and Section 202 records, the Housing Authority of Cook County, the City of Evanston's own list). FOR EACH ROW: the name on the record and the name it uses for itself; the address exactly as each record gives it (two records can differ: keep both); each kind of housing or care with the source that shows it; licensee or operator; whether the operator is Presbyterian Homes, the owner's employer (true for Westminster Place and, by its own site, Ten Twenty Grove); the operator's own contact or tour page, opened and read today, with the kind of living that page is for; the phone number on its own site. THEN ONE TABLE: the twelve entries of pull request #439 (page /evanston-visits/ on branch codex/evanston-community-visits-review) against the register: same, or differs (field, both values, both sources). Open each of its eleven outside links and record what the page is. Already seen by the audit session on 19 Dec and to be confirmed: Alpine Care of Evanston stands at '500 Asbury Avenue' in #439 and '500 Asbury Street' on CMS's record; #439's Westminster Place card gives 3131 Simpson Street (the Highlands' address on IDPH's record) for a campus whose nursing home CMS lists at 3200 Grant Street; its Three Crowns Park link goes to an address named life-plan-schedule-tour whatever kind of care the reader chose; it shows no memory care for Westminster Place, whose own site lists memory care; Ten Twenty Grove is shown without any word that the author's employer operates it; it calls its twelve 'selected' without saying by what rule, and the register will show which Evanston communities it leaves out. Pull request #439 itself is not edited, closed, merged or rebuilt.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "register:evanston-communities",
+   "priority": 1,
+   "evidence": "owner_decisions 2026-12-20T00:25Z; the four establishments and eight nursing homes already read for #432 and #434 (ops/research/idph-evanston-al-2026-12.md and the CMS read of 19 Dec); pull request #439 lists twelve by hand with no source or date",
+   "expected_tour_acquisition_value": "the one verified list behind every Evanston page: the hub, the comparisons by kind of care and a record page for each community; it is what makes the coverage complete and keeps the pages from disagreeing with each other",
+   "impact": 4,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research file and data file on this branch; no page, no pull request, no contact with any community)",
+   "done_when": "both files on the branch with a source and read date on every fact; the table against #439's twelve entries and eleven links; a count of communities by kind; ledger LOCAL-INTENT updated with one line",
+   "status": "ready",
+   "found_utc": "2026-12-20T00:37Z"
+  },
+  {
+   "id": "ACQ-1434",
+   "task": "LINE D REVIEW 1 ON A PHONE (#432, draft). The comparison table on /assisted-living-evanston/ has min-width 640px inside a 343px container at a 390px screen: a reader sees the label column and ONE establishment and must scroll sideways for the other three, and the one that is fully visible is the first in the alphabet, Highlands at Westminster Place, the owner's employer. The section also begins 3,234px down the page. CHANGE, layout only: below about 700px show the same rows as one block per establishment, in the same alphabetical order, each block with the same fields in the same order and the asterisk note under the last block; keep the table for wide screens. Every word, figure, link, source and date stays as verified; nothing is added or removed; the section's place on the page does NOT move (where it stands relative to the tour button is the owner's). Check at 360, 390 and 430px that no part of the page scrolls sideways and that all four names are reachable by scrolling down only. One reader confirms the text is unchanged. Update ops/reviews/owner/assisted-living-evanston.md with one line. The pull request stays a draft and excluded.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "linereview:al-evanston-phone-layout",
+   "priority": 1,
+   "evidence": "rendered by the audit session on 20 Dec 00:40Z at 390x844 from #432's head b6976aa: table 640px wide in a 343px scroll container, 1,390px tall, top at 3,681px; section heading at 3,234px; pull request #439's cards show the same four without sideways scrolling",
+   "expected_tour_acquisition_value": "the page families reach for 'assisted living evanston' is read mostly on phones; a comparison that shows one of four, and that one the author's employer, fails the reader and the page's own claim of even treatment",
+   "impact": 4,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (a commit on #432's own branch; draft, excluded)",
+   "done_when": "#432's head carries the phone layout; no sideways scroll at 360, 390, 430px; a reader confirmed the text unchanged; owner note updated",
+   "status": "ready",
+   "found_utc": "2026-12-20T00:37Z"
+  },
+  {
+   "id": "ACQ-1435",
+   "task": "EVANSTON HUB, OWNER REVIEW (prepared, not started): one page of every community in the register, as cards by kind of housing or care, each card with its name, address, the record facts for its kind (license status and program, or CMS's ratings and last inspection, or 'no state record for independent living'), the day they were read, a link to its record page where one exists, and its own contact or tour page. Built in build-guides.py from the register on the site's own stylesheet, navigation and footer, with the owner's disclosure texts word for word; a DRAFT pull request, excluded, with its one-screen note. The design to keep is pull request #439's: cards that need no sideways scrolling, filters that appear only when scripts run, one next step per community. Pull request #439 itself is not touched.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "linereview:evanston-hub",
+   "priority": 2,
+   "status": "waiting_on_owner",
+   "waiting_for": "His answers, asked in the audit's conversation on 19 Dec (18:25 Chicago message): (1) whether the hub is built this way from the register, or #439 is taken as it is; (2) what is said where a page names Ten Twenty Grove, which his employer also operates (a disclosure text is his alone to set); (3) whether the page is indexed; (4) whether clicks to a community's own site are counted (the measurement design). Needs the register (key register:evanston-communities) first.",
+   "evidence": "pull request #439 (draft of 20 Dec 00:17Z); drafts #432 to #438; ops/research/measurement-community-interest-design-2026-12-19.md",
+   "expected_tour_acquisition_value": "the one page for 'senior living in Evanston' as a whole, which the site lacks, and the place every local page sends a reader for the next step",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (draft review pull request, excluded from the package); the owner answers after seeing the page",
+   "done_when": "draft pull request open and excluded, ops/reviews/owner note written",
+   "found_utc": "2026-12-20T00:37Z"
   }
  ],
  "completed": [
@@ -47972,7 +48027,8 @@
     435,
     436,
     437,
-    438
+    438,
+    439
    ],
    "superseded": [
     90,
@@ -73830,6 +73886,21 @@
    "means": "A reading by the session that heard him, not a rule of its own. (1) LINE D: he asked for the pages to be PREPARED for his review. Building them is released; publishing is not. Each is a draft pull request, excluded from the package, until he says yes to that page by name: tasks ACQ-1398 and the four keyed linereview:*. #418 and #384 are built already and go to him as they are. (2) THE NEWEST READ: the Search Console read of 19 Dec (20 Nov to 17 Dec: 30 clicks, 5,720 impressions, position 32.5) has been in ops/research/gsc-2026-12-19-chrome.md since 15:39Z and is on the scoreboard since this entry; plans made after 15:39Z from the read of 16 Dec used an old read. (3) A BUILT PULL REQUEST DOES NOT WAIT FOR HIM: packages are merged every day by the supervising session at the day block; 'waiting on the owner's merge' was written in six stop statements today and is not so. Only a lettered line on his board waits for him. (4) Nothing here sets a number of sessions, pages or minutes.",
    "recorded_by": "Claude, the owner's audit session of 18 and 19 Dec",
    "applied": "19 Dec 2026 23:00Z, ESCG worker cse_014eaiSdUMUTKoYwk78kDmwj: Line D reviews 1 and 2 prepared as DRAFT PRs #432 and #433, both in controller/package/excluded until his yes per page; owner notes in ops/reviews/owner/. Reviews 3 to 6 remain queued (ACQ-1413 to ACQ-1416). Nothing published."
+  },
+  {
+   "utc": "2026-12-20T00:25Z",
+   "source": "the owner, in the audit's conversation (Sat 19 Dec 2026, 18:25 Chicago)",
+   "for": "worker and supervisor",
+   "words": [
+    "I want ESCG to expand into a comprehensive, independent senior living guide covering all verified Evanston communities while preserving our existing Westminster Place tour request.",
+    "Review GitHub PR #439 prepared by ChatGPT alongside your existing community comparison drafts. Evaluate the implementation, accuracy, duplication, mobile experience and acquisition potential.",
+    "Prioritize attracting families, establishing trust and generating measurable inquiries [the rest of this sentence and the one before it, on the commercial order of things, are kept in the private table].",
+    "Develop a privacy-conscious measurement strategy for community interest and outbound tour clicks. Distinguish clicks, inquiries, tours and confirmed move-ins.",
+    "Keep the chatbot [and one other line of work, named in the private table] deferred. Do not initiate partnerships, change existing disclosures, publish held pages or make financial commitments without my approval.",
+    "Independently challenge this strategy if the evidence suggests a stronger alternative."
+   ],
+   "means": "A reading by the session that heard him, not a rule of its own. (1) SCOPE: every senior community with an Evanston address that a public record or its own site verifies, of every kind, not only the four licensed establishments: task register:evanston-communities builds that register (research and data, no page). (2) PULL REQUEST #439 was prepared by another assistant under his account (branch codex/evanston-community-visits-review, a new page /evanston-visits/ and one link on /assisted-living-evanston/). It is held like the line D drafts: in controller/package/excluded, and nobody merges, closes, edits or rebuilds it without his word. (3) MEASUREMENT is designed, not built (ops/research/measurement-community-interest-design-2026-12-19.md): no new counted step, tag or stored field goes live without his yes; his words of 16 Dec stand. (4) UNCHANGED: the Westminster Place tour request, every disclosure text, the privacy notice, the held pages. No community is contacted. (5) A chatbot stays deferred, and so does the line of work he deferred on 19 Dec (private table).",
+   "recorded_by": "Claude, the owner's audit session of 18 and 19 Dec"
   }
  ],
  "strategy": {
