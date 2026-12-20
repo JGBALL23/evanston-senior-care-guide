@@ -596,6 +596,21 @@
    "executor": "worker (one documentation pull request in a package)",
    "done_when": "the checklist says which address carries which duty, after both are live",
    "found_utc": "2026-12-20T17:47Z"
+  },
+  {
+   "id": "ACQ-1467",
+   "task": "Review parent-home-alone-winter-heat-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-home-alone-winter-heat-illinois",
+   "priority": 1,
+   "evidence": "drafts commit f46134f (ACQ-1466)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-home-alone-winter-heat-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-20T22:20Z"
   }
  ],
  "completed": [
@@ -38345,6 +38360,39 @@
    },
    "done_utc": "2026-12-20T22:13Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1466",
+   "task": "Build guide parent-home-alone-winter-heat-illinois from the DEMAND.md Open topic added by the ESCG worker on 2026-12-18 (open more than 30 hours; build exception (1))",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:parent-home-alone-winter-heat-illinois",
+   "evidence": "DEMAND.md Open line of 2026-12-18 (search autocomplete, search engine, 2026-12-18: heating assistance for seniors, cold weather safety for older adults, when aging parents can't live alone); not covered by parent-living-alone-lonely-illinois.",
+   "expected_tour_acquisition_value": "A timely winter guide for families worried about a parent living alone; its bridge and CTA lead to the assessment, the first step toward a tour.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide on drafts with the five checks and the quotation checker passing; DEMAND.md line moved to Done; review task queued",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-20T22:19Z",
+   "result": "Built parent-home-alone-winter-heat-illinois on drafts (f46134f). Sources, all read 2026-12-20 on allowed hosts: IDPH Cold Weather Health and Safety; DCEO LIHEAP overview, How To Apply and FAQs; ICC winter rule news release of 9 Dec 2025 (illinois.gov PDF; no 2026 release found in two searches). Covers indoor-cold hypothermia risk and warning signs, LIHEAP dates (1 Oct 2026 for 60+; to 13 Aug 2027), 300% FPG 30-day limits for 1 and 2 people, how to apply and homebound route, one benefit per program year, the winter shut-off rule and DPA terms, Reconnection Assistance timing; links to four live guides and the assessment. Refused: Evanston warming centres and 311, NIA and CEDA pages (hosts not allowed). Checks: build ok, test.js 669/669, check-guides 5006/0, citations 240 resolve, mobile-nav SKIPPED (websockets); quotecheck 12/12 FOUND. DEMAND.md line moved to Done.",
+   "sources": [
+    "https://dph.illinois.gov/topics-services/prevention-wellness/cold-weather-health-and-safety.html",
+    "https://dceo.illinois.gov/communityservices/utilitybillassistance/howtoapply.html",
+    "https://dceo.illinois.gov/communityservices/utilitybillassistance/faqs.html",
+    "https://dceo.illinois.gov/communityservices/utilitybillassistance.html",
+    "https://www.illinois.gov/content/dam/soi/en/web/illinois/iisnewsattachments/31990-120925-12.09.25-winter-weather.pdf.pdf"
+   ],
+   "deliverable": {
+    "type": "guide",
+    "ref": "drafts f46134f"
+   },
+   "done_utc": "2026-12-20T22:20Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -38355,7 +38403,7 @@
   "picked": "ACQ-1459 done, ACQ-1005 done, ACQ-1460 done, ACQ-1461 done, ACQ-1462 done, ACQ-1463 done, ACQ-1464 done; PJ03 step recorded",
   "why": "Worked: gate 2 passed (domain mailbox readable), payment tool read (too little data), monitor (0 tour requests), 5 held PRs refreshed clean, PJ03 post read; stopped: time; resume: SC4 22:28Z"
  },
- "last_verified_action": "ACQ-1465 done 2026-12-20T22:13Z: Calendar scout for 21 Dec 2026-18 Feb 2027 from a web search and the City's Aging Well Series page. Found: CJE SeniorLife's Care Collective caregiver hour at E…",
+ "last_verified_action": "ACQ-1466 done 2026-12-20T22:20Z: Built parent-home-alone-winter-heat-illinois on drafts (f46134f). Sources, all read 2026-12-20 on allowed hosts: IDPH Cold Weather Health and Safety; DCEO LIHE…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -39433,17 +39481,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScWzwPgLSVrW3XHNwe",
-   "utc": "2026-12-20T22:13Z",
+   "utc": "2026-12-20T22:20Z",
    "since_utc": "2026-12-20T22:12Z",
    "stock_ready_start": 106,
    "time_s": {
     "planning": 68,
-    "tasks": 47
+    "tasks": 419
    },
-   "mark_utc": "2026-12-20T22:13:55Z",
+   "mark_utc": "2026-12-20T22:20:07Z",
    "productive_min": 1,
    "deliverables": [
-    "verdict:opportunity_map/discovery/scouts[id=SC4]"
+    "verdict:opportunity_map/discovery/scouts[id=SC4]",
+    "guide:drafts f46134f"
    ]
   },
   "monitor": {
@@ -49626,7 +49675,7 @@
      440,
      443
     ],
-    "owner_open": 33,
+    "owner_open": 2,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-20T17:18Z",
     "last_plan_result": "20 Dec 17:4xZ: no new public question or Search Console read since the 16:1xZ pass; build PRs #427 #429 #440 #443 wait on the next cut; DEMAND.md Open has topics for the 6 AM routine. Nothing passes the gate on the same evidence.",
