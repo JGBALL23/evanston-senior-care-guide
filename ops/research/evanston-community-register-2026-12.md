@@ -5,7 +5,7 @@ ACQ-1433, ESCG worker session cse_014eaiSf9tmJk8nQexXjtXhy. Research and data on
 ## Sources read
 - Nursing homes: CMS Provider Information, dataset 4pq5-n9py (processing date 2026-11-01), read 20 Dec 2026 through its API: 8 Evanston, IL rows.
 - Licensed assisted living: IDPH Facility Lookup, read 19 Dec 2026 for #432 (ops/research/idph-evanston-al-2026-12.md): 4 establishments. Not re-read on 20 Dec.
-- Life care: IDPH's Life Care Facilities Program page (read 20 Dec) publishes no permit-holder list (it says about 90 hold permits statewide). The only roster found is IDPH's July 2012 update: stale; current permit status of every Evanston entry is unverified.
+- Life care: IDPH's Life Care Facilities Program page (read 20 Dec; it says about 90 hold permits statewide) links a permit-holder list, labelled 'Permit Holder Application (External Use)': https://dph.illinois.gov/content/dam/soi/en/web/idph/files/publications/external-use-permit-holder-information-21419.pdf. The document prints no date; its file properties say modified 8 Oct 2021, and its newest permit is dated 5 Sep 2018. Evanston entries: Three Crowns Park, Mather Place of Wilmette (1603 Orrington), Westminster Place and Two Arbor Lane (3200 Grant), The Mather, The Merion (1611 Chicago). Current permit status is confirmed only by IDPH's Life Care Program. Corrected 20 Dec (ACQ-1438): this line said no list is published and named only the July 2012 update.
 - Supportive Living: HFS Cook County operational list (read 20 Dec): no Evanston facility.
 - Independent living and 55+ rentals: each operator's own site, read 20 Dec (no state record exists).
 - Affordable senior apartments: HUD Multifamily Assisted layer (records updated 2026-10-06), the Housing Authority of Cook County's property page, read 20 Dec. The City of Evanston publishes no building list (311 article 953 refers seniors to its ombudsman).
@@ -17,8 +17,8 @@ ACQ-1433, ESCG worker session cse_014eaiSf9tmJk8nQexXjtXhy. Research and data on
 - Independent living or 55+ (own sites): 7. The Mather, The Merion, Ten Twenty Grove, Three Crowns Park, Trulee Evanston, Westminster Place, Avidor Evanston.
 - Affordable senior apartments (HUD, HACC): 4. Ebenezer Primm Towers (1001 Emerson), Jacob Blake Manor (1615 Emerson, Section 202), Evanston Senior Redevelopment (1900 Sherman; also 2300 Noyes Ct; 62+ and disability preference, not senior-only), Ann Rainey Apartments (1011 Howard, 62+).
 - Supportive Living: 0.
-- Distinct communities: 16 (12 market-rate or care communities + 4 affordable buildings). Unverified, not counted: King Home (1555 Oak Ave, 2012 life care roster only) and a senior building at 1015 Howard (search snippets only).
-- Operated by Presbyterian Homes, the owner's employer: Westminster Place (IDPH licensee of its assisted living) and Ten Twenty Grove (listed among Presbyterian Living's locations on the same site; the 2012 roster names The Presbyterian Homes as its permit holder).
+- Distinct communities: 16 (12 market-rate or care communities + 4 affordable buildings). Unverified, not counted: King Home (1555 Oak Ave, July 2012 life care roster only; not on IDPH's current permit-holder list) and a senior building at 1015 Howard (search snippets only).
+- Operated by Presbyterian Homes, the owner's employer: Westminster Place (IDPH licensee of its assisted living) and Ten Twenty Grove (listed among Presbyterian Living's locations on the same site; the July 2012 roster named The Presbyterian Homes as its permit holder; it is not on IDPH's current permit-holder list).
 
 ## Pull request #439 (/evanston-visits/) against the register
 | # | #439 entry | Register | Result |

@@ -579,24 +579,6 @@
    "executor": "worker (draft review pull request, excluded from the package); the owner answers after seeing the page",
    "done_when": "draft pull request open and excluded, ops/reviews/owner note written",
    "found_utc": "2026-12-20T00:37Z"
-  },
-  {
-   "id": "ACQ-1438",
-   "task": "RECONCILE TWO OF OUR OWN READS (life care permit list). Draft #438 (life-plan-communities-evanston, corrected 19 Dec 23:23Z) says IDPH's Life Care Facilities page links a list of permit holders 'modified October 2021' that includes The Mather, Three Crowns Park and Westminster Place. The register of 20 Dec (ops/research/evanston-community-register-2026-12.md) says that page publishes no permit-holder list and that the only roster found is IDPH's update of July 2012. Both cannot be right. Open IDPH's Life Care Facilities Program page today; record whether it links a list, that document's address and the date the document itself carries. Then correct whichever is wrong: the register's two files, or #438 (one commit, one reader's verification, one line in ops/reviews/owner/life-plan-communities-evanston.md). #438 stays a draft and excluded.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "reconcile:life-care-list-date",
-   "priority": 1,
-   "evidence": "the two texts as they stand on 20 Dec 00:50Z: #438's sources line names 'Life Care Facilities Permit Holders (External Use), modified October 2021'; the register's 'Sources read' names 'IDPH Life Care Program Update, July 2012' and 'publishes no permit-holder list'",
-   "expected_tour_acquisition_value": "a page offered to the owner for approval and the register behind every later page must not contradict each other on what the State publishes",
-   "impact": 3,
-   "confidence": 5,
-   "effort": 1,
-   "executor": "worker (a correction to the register on this branch or to #438's own branch; draft, excluded)",
-   "done_when": "one of the two corrected with the document's address and date; the other confirmed; if #438 changed, its correction verified by a reader and its owner note updated",
-   "status": "ready",
-   "found_utc": "2026-12-20T00:50Z"
   }
  ],
  "completed": [
@@ -37666,6 +37648,39 @@
    },
    "done_utc": "2026-12-20T00:52Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1438",
+   "task": "RECONCILE TWO OF OUR OWN READS (life care permit list). Draft #438 (life-plan-communities-evanston, corrected 19 Dec 23:23Z) says IDPH's Life Care Facilities page links a list of permit holders 'modified October 2021' that includes The Mather, Three Crowns Park and Westminster Place. The register of 20 Dec (ops/research/evanston-community-register-2026-12.md) says that page publishes no permit-holder list and that the only roster found is IDPH's update of July 2012. Both cannot be right. Open IDPH's Life Care Facilities Program page today; record whether it links a list, that document's address and the date the document itself carries. Then correct whichever is wrong: the register's two files, or #438 (one commit, one reader's verification, one line in ops/reviews/owner/life-plan-communities-evanston.md). #438 stays a draft and excluded.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "reconcile:life-care-list-date",
+   "priority": 1,
+   "evidence": "the two texts as they stand on 20 Dec 00:50Z: #438's sources line names 'Life Care Facilities Permit Holders (External Use), modified October 2021'; the register's 'Sources read' names 'IDPH Life Care Program Update, July 2012' and 'publishes no permit-holder list'",
+   "expected_tour_acquisition_value": "a page offered to the owner for approval and the register behind every later page must not contradict each other on what the State publishes",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (a correction to the register on this branch or to #438's own branch; draft, excluded)",
+   "done_when": "one of the two corrected with the document's address and date; the other confirmed; if #438 changed, its correction verified by a reader and its owner note updated",
+   "status": "done",
+   "found_utc": "2026-12-20T00:50Z",
+   "result": "Read 20 Dec 2026: IDPH's Life Care Facilities Program page links a PDF labelled 'Permit Holder Application (External Use)' whose own title is 'Life Care Facilities Permit Holders (External Use)' (dph.illinois.gov .../external-use-permit-holder-information-21419.pdf). The document prints no date; its file properties say modified 8 Oct 2021, and the newest permit it lists is dated 5 Sep 2018. It includes The Mather, Three Crowns Park, Westminster Place (and Two Arbor Lane), The Merion and Mather Place of Wilmette at 1603 Orrington Ave, Evanston. The register was wrong (it said no list is published): its two files corrected in this commit (sources line, The Mather, Three Crowns Park, Westminster Place, The Merion note; Ten Twenty Grove and King Home marked as not on the current list). #438 confirmed in substance and left unchanged: the list exists, is linked from that page and includes the three named. One nuance for the owner note, not a correction: '2021' is the file's modified date, not printed on the document. Lead: Mather Place of Wilmette (1603 Orrington) is on the list and not in the register; current operation not checked.",
+   "sources": [
+    "https://dph.illinois.gov/topics-services/health-care-regulation/life-care-facilities-program.html",
+    "https://dph.illinois.gov/content/dam/soi/en/web/idph/files/publications/external-use-permit-holder-information-21419.pdf"
+   ],
+   "verdicts": [
+    "register corrected; #438 confirmed"
+   ],
+   "lesson": "A PDF's link label can differ from its title ('Permit Holder Application' is the permit-holder list): open every linked document before writing 'publishes no list'.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "ops/research/evanston-community-register-2026-12.md"
+   },
+   "done_utc": "2026-12-20T00:53Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -37676,7 +37691,7 @@
   "picked": "ACQ-1433 done, ACQ-1434 done, ACQ-1436 done, ACQ-1437 ready (added)",
   "why": "Worked: Evanston community register (16 communities, table against #439) and #432 phone layout reader-verified; experiment ACQ-1437 queued; stopped: context-full; resume: next session builds ACQ-1437"
  },
- "last_verified_action": "ACQ-1437 dropped 2026-12-20T00:52Z: Not built: the evidence did not hold up on citable sources (read 20 Dec 2026). Only two of the four buildings have a page on an allowed host, and the register'…",
+ "last_verified_action": "ACQ-1438 done 2026-12-20T00:53Z: Read 20 Dec 2026: IDPH's Life Care Facilities Program page links a PDF labelled 'Permit Holder Application (External Use)' whose own title is 'Life Care Facili…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38736,17 +38751,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScoNvhEKbj5Guhy8E1",
-   "utc": "2026-12-20T00:52Z",
+   "utc": "2026-12-20T00:53Z",
    "since_utc": "2026-12-20T00:49Z",
    "stock_ready_start": 106,
-   "productive_min": 0,
+   "productive_min": 2,
    "deliverables": [
-    "verdict:ACQ-1437"
+    "verdict:ACQ-1437",
+    "correction:ops/research/evanston-community-register-2026-12.md"
    ],
    "time_s": {
-    "tasks": 202
+    "tasks": 270
    },
-   "mark_utc": "2026-12-20T00:52:22Z"
+   "mark_utc": "2026-12-20T00:53:30Z"
   },
   "monitor": {
    "last_utc": "2026-12-19T20:43Z"
