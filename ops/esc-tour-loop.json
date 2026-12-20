@@ -39063,15 +39063,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSezQ2Ek6oVrB2diCkn",
-   "utc": "2026-12-20T14:30Z",
+   "utc": "2026-12-20T14:31Z",
    "since_utc": "2026-12-20T14:27Z",
    "stock_ready_start": 106,
    "time_s": {
     "tasks": 46,
-    "planning": 144
+    "planning": 144,
+    "lab: nothing found": 42
    },
-   "mark_utc": "2026-12-20T14:30:10Z",
-   "productive_min": 0
+   "mark_utc": "2026-12-20T14:30:52Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
@@ -70316,10 +70317,10 @@
      "marker": "2026-12-19T15:31Z"
     },
     "retrospective": {
-     "last_utc": "2026-12-19T19:17Z",
-     "run": "cse_014eaiSbVg3MvLomZb4mzXeN",
+     "last_utc": "2026-12-20T14:30Z",
+     "run": "cse_014eaiSezQ2Ek6oVrB2diCkn",
      "project": null,
-     "result": "LAB LOOK, lens retrospective (records lens), 19 Dec 2026 19:2xZ, session cse_014eaiSbVg3MvLomZb4mzXeN. Sources read today: loopctl report; loopctl efficiency; loopctl outcomes --days 28; loopctl ledger (27 entries); planner/projects (33: 3 active, 16 waiting, 11 parked, 2 failed); ops/experiments.md headings; open pull requests on GitHub (gh api pulls, 19:20Z); STATUS stock/fallback/plan. Shape of what worked: things that put the guide where families already look. Two third-party pages list it (State representative, 2-1-1); search impressions rose every week (1242, 1219, 1346, 1598) and click…",
+     "result": "Lens retrospective, 20 Dec 2026 14:3xZ, worker cse_014eaiSezQ2Ek6oVrB2diCkn. Records read this session: ops/research/retrospective-2026-12-17.md (the last full ranking); loopctl.py outcomes --days 28 (112 qualified visitors: other 54, facebook 34, search 13, referral 11; 6 tour-form views, 5 assessment starts, 0 inquiries); loopctl.py report (24 h: 32 sessions closed, 21 of them searched-nothing; 60 deliverables, 22 of them verifications); planner/projects (33, 20 live); the ledger (29 entries); the Search Console query and page list in this run's launch data (the 16 Dec read, older than the …",
      "marker": null
     },
     "seekers": {
@@ -70359,6 +70360,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-20T14:30Z",
+     "run": "cse_014eaiSezQ2Ek6oVrB2diCkn",
+     "lens": "retrospective",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens retrospective, 20 Dec 2026 14:3xZ, worker cse_014eaiSezQ2Ek6oVrB2diCkn. Records read this session: ops/research/retrospective-2026-12-17.md (the last full ranking); loopctl.py outcomes --days 28 (112 qualified visitors: other 54, facebook 34, search 13, referral 11; 6 tour-form views, 5 assessment starts, 0 inquiries); loopctl.py report (24 h: 32 sessions closed, 21 of them searched-nothing; 60 deliverables, 22 of them verifications); planner/projects (33, 20 live); the ledger (29 entries); the Search Console query and page list in this run's launch data (the 16 Dec read, older than the 19 Dec read already used). Candidates weighed: (1) re-rank the live projects: the 17 Dec ranking still holds, because no read that would move it has arrived (PJ15's X15 read is 21 Dec 13:00Z, PJ30/PJ06 wait for the 23 Dec Search Console read, PJ23/PJ14 for 24-28 Dec); 20 live, so nothing is parked. (2) The record's newest shape: 21 of 32 sessions in 24 hours found nothing, while every live strategy waits on a dated read or on the owner; more sessions before those dates add cost (Make operations, usage) and no families. This is a recommendation for the supervising session, already argued in ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md; no rule is changed here. (3) The two zero-click giants (does-medicare-pay-for-senior-care 1,631 impressions at 38; va-caregiver-support-program 593 at 51): their title change is being measured from 28 Dec (ACQ-492); nothing new to queue. Verdict: empty sprint. Nothing built; the next things worth doing are event-dated: package #442 merge (~15:10Z) releases ACQ-1450/1451 (re-cut #429 and #440), ACQ-1390 and ACQ-1402."
+    },
     {
      "utc": "2026-12-20T13:46Z",
      "run": "cse_014eaiSc2qmxS2FF3V693fL4",
@@ -71099,21 +71112,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Own question (taken instead of the offered competitors lens, which was looked at four times on 12-14 Dec): is the 16 Dec Make Search Console read complete enough to plan the search and demand lanes from? Read this session: the routine-fire payload of this session (read 2026-12-16T19:11Z, period 2026-11-16..2026-12-13), ops/research/gsc-2026-12-16-make.md, ops/research/gsc-2026-12-05.md, cloud.json scoreboard.search_console_queries/pages. Finding: the 170 query rows run in alphabetical order after the one clicked query and stop at \"nursing home abuse hotline illinois\"; no query begins o-z, while the 88 page rows are complete. Pages whose searchers type o-z words have impressions but no query rows (va-caregiver-support-program 593; illinois-nursing-home-preadmission-screening 227 at position 10.7). Queries with 5+ impressions cover 1,896 of 5,405 impressions. Likely cause: API rowLimit reached in clicks-then-query order before Make's 3-impression filter. Built: proposal ops/improve/proposals/2026-12-17-gsc-query-rows-cut-at-n.md for the supervising session (the Make module is not the worker's to change): rowLimit 25000 or sort by impressions in Make; test by one run comparing the last query's first letter and row count; undo by restoring the old rowLimit. Candidates not taken: a project on the preadmission-screening page (position 10.7) - its queries are unseen, so a title change now would be a guess; better after a complete read. No project: the next step is a Make change outside the worker's limits."
-    },
-    {
-     "utc": "2026-12-17T20:15Z",
-     "run": "cse_014eaiScf2dgJYu4HCzUs43K",
-     "lens": "operations",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/research/gsc-2026-12-16-make.md",
-      "packet:ops/improve/proposals/2026-12-17-ready-with-future-date.md",
-      "task:ACQ-1303"
-     ],
-     "beyond_cadence": false,
-     "minutes": 0,
-     "result": "Lens operations, 17 Dec 20:1xZ. Yesterday's change (helper v5.0, no clocks) judged on efficiency 24h: 27 sessions, median 6 min, 22 no-worthwhile-work; its own read is 19 Dec, kept. Costliest habit found: a READY task with a future not_before_utc counts as work now (ACQ-1303), so sessions start and find nothing workable. Fixed the instance (ACQ-1303 to waiting_on_data until 18 Dec 12:00Z) and wrote ops/improve/proposals/2026-12-17-ready-with-future-date.md for the helper fix (with the stock-shortfall evidence; no rule proposed). Built ops/tools/gsc_payload_to_md.py (carries out the 17 Dec proposal to keep Make search rows) and used it: ops/research/gsc-2026-12-16-make.md (totals 5405/22/33.0 match the helper's record)."
     }
    ],
    "lenses": [
@@ -71264,9 +71262,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 13,
+    "empty_streak": 14,
     "empty_minutes": 7,
-    "last_utc": "2026-12-20T13:46Z",
+    "last_utc": "2026-12-20T14:30Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
