@@ -38174,10 +38174,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-20T18:43Z",
-  "event": "Make controller: Make API fire: timer start (recovery, waiting work, wake time or pickup) with a 16 Dec Search Console read",
-  "picked": "none",
-  "why": "Worked: search-console sweep (no new read) and one empty lab look; stopped: no-worthwhile-work; resume: ACQ-1005 at 20:31Z or new evidence"
+  "utc": "2026-12-20T19:15Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read of 16 Dec in payload)",
+  "picked": "ACQ-1459 waiting_on_data (not passed, next 22:30Z)",
+  "why": "Worked: technical lane planned (+0, #442 deploy verified 133/133), partners lab look empty (new town pages' pool already contacted), gate 2 still not passed; stopped: no-worthwhile-work; resume: ACQ-1005 at 20:31Z"
  },
  "last_verified_action": "ACQ-1457 done 2026-12-20T17:42Z: GATE 2 NOT PASSED 2026-12-20T17:42Z: the worker task has no tools for the domain mailbox; only the owner can turn that connector on for the task ESCG Queue Wor…",
  "last_stop": {
@@ -39255,25 +39255,141 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdFKtmurPEJwu6iarw",
-   "utc": "2026-12-20T19:15Z",
-   "since_utc": "2026-12-20T19:11Z",
-   "stock_ready_start": 106,
-   "current": {
-    "what": "ACQ-1459",
-    "since_utc": "2026-12-20T19:15Z"
-   },
-   "time_s": {
-    "planning": 149,
-    "tasks": 93,
-    "lab: nothing found": 1
-   },
-   "mark_utc": "2026-12-20T19:15:03Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdFKtmurPEJwu6iarw",
+    "start_utc": "2026-12-20T19:11Z",
+    "end_utc": "2026-12-20T19:15Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read of 16 Dec in payload)",
+    "time_by_kind": {
+     "planning": 2,
+     "tasks": 2,
+     "lab: nothing found": 0,
+     "close": 1
+    },
+    "helper": {
+     "calls": 25,
+     "chars": 103807,
+     "status_calls": 1,
+     "status_chars": 45873,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 2
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 44 the": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 9540
+    },
+    "outcome": "Worked: technical lane planned (+0, #442 deploy verified 133/133), partners lab look empty (new town pages' pool already contacted), gate 2 still not passed; stopped: no-worthwhile-work; resume: ACQ-1005 at 20:31Z",
+    "done": 0,
+    "changed": 3,
+    "tasks": "ACQ-1459 waiting_on_data (not passed, next 22:30Z)",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-20T20:31Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 2.8,
+    "budget_used_hours_7d": 15.5,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "class": "searched-nothing",
+    "stop": {
+     "reconsidered": "By the numbers: 112 qualified visitors in 28 days (34 Facebook, 13 search, 11 referral), 6 tour-form views, 0 inquiries; Search Console 30 clicks in 28 days at average position 32.5. What holds the business back is search reach and placements, not missing pages or emails. Weighed this session: the #442 deploy (9 new pages live, 133/133 URLs 200, linked, canonical: nothing to fix); the reopen of EMAIL-VERIFY-LINE by four new town pages (pool-check: every organisation they name already written to, including the City's DFSS); placements (2 of 16 watched pages, unchanged); gate 2 of the sender transition (needs his connector change). Ledger untested entries GEOGRAPHY, EASIER-LOCAL-SEARCHES and …",
+     "open": {
+      "operator stock": {
+       "basis": "low-value",
+       "why": "Every class is on used_up with a dated empty search (13-20 Dec); today's only reopen (four new town pages) was pool-checked here and all their organisations are already written to. Ledger EMAIL-OFFER: about one visit pe…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "Lens partners looked at this session and recorded empty; six empty looks today; the next real evidence is dated: Search Console read 23 Dec, ANSWER-TO-PLACEMENT reads 24 and 26 Dec, DIRECTORIES 28 Dec."
+      },
+      "planning": {
+       "basis": "low-value",
+       "why": "All eight lanes were planned today: technical by this session (+0, deploy verified), the others between 12:33Z and 18:16Z, with no evidence newer than those passes beyond what this session checked."
+      },
+      "backlog discovery": {
+       "basis": "low-value",
+       "why": "Covered by this session's lab look (project discovery replaces the fallback avenues while a lens is offered); the frontier is not due, with 991 questions explored."
+      }
+     }
+    },
+    "considered": "technical planned +0; build/search/demand/publish/conversion/distribution/partnerships planned 12:33-18:16Z today on the same evidence, skipped; lab lens partners empty; stock: verify-our-line pool for the 4 new town pages already contacted; placement_watch 2 of 16 (unchanged); owner decisions 17:32Z applied (worker part = ACQ-1458), 18:29Z is the supervisor's",
+    "resume_when": "ACQ-1005 at 20:31Z; monitor 20:58Z; project step 22:10Z; ACQ-1459 22:30Z",
+    "sweep_due_left": [],
+    "sessions_24h": 32,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-20T19:15Z",
+      "run": "cse_014eaiSdFKtmurPEJwu6iarw",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "partners",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "experiments"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 6,
+     "empty_minutes": 2,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens experiments",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSavWk4xBpW42k45Knr",
     "start_utc": "2026-12-20T18:41Z",
@@ -48943,122 +49059,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "session_014eaiScvqeDVmRdy42pcHCp",
-    "start_utc": "2026-12-17T21:11Z",
-    "end_utc": "2026-12-17T21:20Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (GSC read 2026-12-16T19:11Z, same as recorded)",
-    "time_by_kind": {
-     "planning": 8,
-     "discovery: nothing found": 1,
-     "close": 1
-    },
-    "helper": {
-     "calls": 29,
-     "chars": 112694,
-     "status_calls": 3,
-     "status_chars": 58004,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 2
-    },
-    "refused_by": {
-     "close: OPERATOR STOCK is short by 7 the": 2
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "fallback",
-      "keep",
-      "outreach"
-     ],
-     "annex_chars": 15347
-    },
-    "outcome": "Worked: site checks on main clean (citation FAILs false; Legal Aid Chicago 502 outage), no new query need or reply; stock 7 short left; stopped: no-worthwhile-work; resume: angle 23:49Z, ACQ-1237 01:00Z",
-    "done": 0,
-    "changed": 4,
-    "tasks": "none ready",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-17T23:49Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 4.4,
-    "budget_used_hours_7d": 24.6,
-    "productive_min": 1,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "plan technical +0 (suites, 27 pages, 127 internal and 79 outbound links, 6 citation FAILs rechecked in Chromium); explore needs +0 (16 Dec query rows: every cluster has a page, PR or dated task); explore channels +0 (2 replies in 24h, both handled); explore quality +0; stock: 26 classes recorded used up 13-17 Dec, congregation the only one not, but 0 of 10 shipped answered (hold of 13 Dec, PJ12 read 22 Dec), so more of the same would be padding; lab lens competitors not taken (read 4 times 12-14 Dec, no new evidence); search/partnerships/distribution/build planned 19:00-20:49Z on the same evidence; ACQ-848 and ACQ-1009 wait on the supervising session",
-    "resume_when": "sweep angle channel-yield at 23:49Z, ACQ-1237 at 01:00Z, a new Search Console read, an organization reply, or a merge of an open review PR",
-    "sweep_due_left": [],
-    "sessions_24h": 26,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 3,
-     "avenue_classes": [
-      "channels",
-      "needs",
-      "quality"
-     ],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-17T21:20Z",
-      "run": "session_014eaiScvqeDVmRdy42pcHCp",
-      "explorations": 3,
-      "avenue_classes": [
-       "channels",
-       "needs",
-       "quality"
-      ],
-      "tasks_added": 0,
-      "skipped": "stock 7 short on 22 Dec cannot honestly be filled now: every class but congregation recorded used up 13-17 Dec; congregation answered 0 of 10 and waits on the PJ12 read of 22 Dec for a changed messag…",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "competitors"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 146,
-     "ready_end": 146,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "operator stock: short by 7 (first day to fill: 2026-12-22)",
-     "project discovery: lens competitors",
-     "planning: build, publish, demand, search",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-20T18:43Z",
+   "written_utc": "2026-12-20T19:15Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -49078,12 +49082,12 @@
      "what": "SC4"
     },
     {
-     "utc": "2026-12-21T01:30Z",
-     "what": "sweep angle draft-review"
+     "utc": "2026-12-20T22:30Z",
+     "what": "ACQ-1459"
     },
     {
      "utc": "2026-12-21T01:30Z",
-     "what": "sweep angle publish-ready"
+     "what": "sweep angle draft-review"
     }
    ]
   },
@@ -49235,7 +49239,7 @@
    },
    "merged_utc": "2026-12-20T15:30Z"
   },
-  "next_discovery": "Next: package PR #442 merges about 15:10Z, then ACQ-1450/1451 re-cut #429 and #440 IN A ROW on main (15:30Z) and ACQ-1390/1402 open (15:40Z). Waiting on Joseph: ACQ-1435 Evanston hub answers, ACQ-1009 tour-form tag, ACQ-848 Facebook yield, held PRs #432-#438.",
+  "next_discovery": "Next: ACQ-1005 payment tool first read 20:31Z, monitor 20:58Z, project step 22:10Z, ACQ-1459 gate 2 recheck 22:30Z. Waiting on Joseph: the domain Gmail connector on this task (gate 2), ACQ-848, ACQ-1009, ACQ-1435, the held PRs #428 and #432-#438.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
