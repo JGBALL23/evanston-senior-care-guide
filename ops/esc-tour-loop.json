@@ -37922,6 +37922,28 @@
    },
    "lesson": "Run main's check-guides.js on a drafts page before calling it publish-ready: the drafts gate does not enforce the 160-character description or US spelling.",
    "done_utc": "2026-12-20T13:37Z"
+  },
+  {
+   "id": "ACQ-1449",
+   "task": "Cut the daily package",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "package:20261220",
+   "priority": 1,
+   "evidence": "daily package rule",
+   "expected_tour_acquisition_value": "one approval a day puts finished work in front of families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
+   "status": "done",
+   "found_utc": "2026-12-20T14:00Z",
+   "result": "Package PR #442 (claude/package-20261220, head db433fb1, cut from main 544adc8 at 14:01Z) holds #426 (14 re-cut PRs), #430, #431 and #441: 9 new guides and 8 live-guide corrections. #431 and #441 were merged with a sources-list union in build-guides.py (pure additions, empty merge base); their pages are unchanged apart from a related-guide card. OUT: #427 (test_who_to_call_pdf compares the number as written: 800- in the quotation, 1-800- on the sheet; ACQ-1448), #429 and #440 (conflict in check-guides.js). Checks: build leaves git status clean, test.js 837/837, check-guides 10359/10359, and 24/24 other suites pass. controller/package and owner_review_needed line 1 rewritten.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #442"
+   },
+   "done_utc": "2026-12-20T14:01Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -37932,7 +37954,7 @@
   "picked": "ACQ-1439 done; ACQ-1324 done (PR #440); ACQ-1440 done; ACQ-1441 done; ACQ-1442 done; ACQ-1443 done; ACQ-1444 done (reopened 2); ACQ-1445 done; ACQ-1257 dropped (covered by #429)",
   "why": "Worked: Northbrook who-to-call PR #440 built and verified, #384 refreshed clean, the 20 Dec drafts page reviewed, corrected and verified; stopped: context-full; resume: package cut 14:00Z"
  },
- "last_verified_action": "ACQ-1446 done 2026-12-20T13:37Z: Page ported from drafts to review PR #441 against main (branch claude/publish-parent-refuses-help-20261220, cut from main 544adc8). It was cut from main rather…",
+ "last_verified_action": "ACQ-1449 done 2026-12-20T14:01Z: Package PR #442 (claude/package-20261220, head db433fb1, cut from main 544adc8 at 14:01Z) holds #426 (14 re-cut PRs), #430, #431 and #441: 9 new guides and 8 l…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -37967,7 +37989,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE: nothing to merge. The package of 19 Dec (#424: one new guide, the 2027 Supportive Living dementia ages, the advance directive witness rule and 11 corrections) was merged by the supervising session at 15:20Z and is live since 15:31Z; #425 added one paragraph to the advance directive guide at 15:32Z. Fifteen review pull requests left out for collisions go into the next cut.",
+  "PACKAGE 20 Dec (one merge, 5 minutes): merge #442. It holds 9 new guides (drinking, depression, wheelchair users in assisted living, who to call in Wilmette, Glenview, Rogers Park-West Ridge and Lincolnwood, what changes on 1 January 2027, and when refusing help at home becomes self-neglect) and 8 corrections to live guides (2027 home equity limits, VA stipend, SHIP appeals, LTC insurance denials and others). None of it changes the tour form, the consent text, tracking or how Westminster Place appears. Fourteen of them have waited since 15 to 19 Dec. Left out: #427 (a test reads the IDPH number in two formats; the supervising session decides the test change), and #429 and #440 (they collide with the package in check-guides.js and will be cut again after the merge). After the merge nothing else is needed: the 'ESCG publish after merge' task publishes it and notifies you.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "C. Tag by arrival channel (a) the two tour-form views and (b) the payment tool's start and finish: the tour-form beacons and the payment tool beacons get the same ?s=<channel> the other tour-path beacons already carry, so each can be read by the post or email that brought the family (the goal's number 2). Yes = the code of C (ACQ-1009: two app.js beacon calls, two test.js tracking lines re-pinned; built and passing 13 Dec) and of #307 (paying-nav.js; left out of today's package because the privacy notice would otherwise be untrue), plus ONE changed sentence in the privacy notice's list ('How visits are counted'), which would then read word for word: “The same one-word note of how you arrived is also attached when you start the questions, open the tour questions, click the tour checklist link, finish the questions, open the tour-inquiry form, submit the form, start or finish the payment navigator, or click through to Westminster Place.” Nothing else in the notice changes; no new data, no cookie, no field or consent change. 1 minute. Tried: every other tour-path step is already tagged; stopped by: what the privacy notice says is yours. Checked 15 Dec (ACQ-1076): with C, every tour-path step carries the note; nothing else needs a change to the notice.",
   "D. THE COMMUNITY PAGES, PREPARED FOR YOUR REVIEW (your words of 19 Dec: 'Prepare the widened Line D community comparison pages for my review before publication.'). All are drafts, none is published, and each stays out of every package until you say yes to it by name: #432 the four licensed Evanston establishments side by side on /assisted-living-evanston/; #433 memory care in Evanston; #434 the eight Evanston nursing homes with Medicare's record; #435 and #436 a record page by community name (Highlands at Westminster Place; Trulee Evanston); #437 what each community publishes about price; #438 life plan communities in Evanston; and the two older ones, #418 and #384. #439 (prepared by another assistant under your account) is held the same way: nobody merges, closes or edits it without your word. Each draft has a one-screen note with your choices in ops/reviews/owner/. The page of all communities (ACQ-1435) waits for your answers: its design (#439's cards built from the verified register, or #439 as it is); what a page says where it names Ten Twenty Grove; whether clicks to each community's own site are counted (one new line in the privacy notice); the referrer header; approval once per template instead of once per page; a community's name in a page's address and heading. One fact for #433 and #435: Westminster Place's own page (read 20 Dec) places its memory care in the Foster Pavilion of the McGaw Care Center; with your word the pages can say that instead of 'ask which license covers it'. Recommendation: yes page by page, the license-status row left out of the first set. About 20 minutes for the set. The audit's question that goes with it: do record and comparison pages count against your daily limit on new pages once you have approved their template? Recommendation: no; each still passes the daily review before it publishes, every State-record cell matched by the supervising session's own read. Stopped by: what your site says about your employer and its neighbours is yours.",
@@ -39007,24 +39029,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2qmxS2FF3V693fL4",
-   "utc": "2026-12-20T13:47Z",
+   "utc": "2026-12-20T14:01Z",
    "since_utc": "2026-12-20T13:28Z",
    "stock_ready_start": 106,
    "time_s": {
     "planning": 152,
-    "tasks": 504,
+    "tasks": 1341,
     "lab: nothing found": 493
    },
-   "mark_utc": "2026-12-20T13:47:09Z",
-   "productive_min": 9,
+   "mark_utc": "2026-12-20T14:01:06Z",
+   "productive_min": 10,
    "deliverables": [
     "verification:ops/reviews/parent-refuses-help-at-home-self-neglect-illinois.md",
-    "publish_pr:PR #441"
-   ],
-   "current": {
-    "what": "ACQ-1448",
-    "since_utc": "2026-12-20T13:46Z"
-   }
+    "publish_pr:PR #441",
+    "pr:PR #442"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
@@ -48573,30 +48592,6 @@
   },
   "procedure": "v5 (14 Dec 2026): the text of v4.4.1 in a core (the Airtable field, 28,860 characters) and annexes (ops/procedure, printed per step with `annex NAME`); helper 4.12.1. Before it: v4.3.3 with the daily package and the independent reader (25 Nov 2026 15:29Z: a reviewer agent inside the session checks what the session wrote, so a check no l",
   "package": {
-   "pr": 424,
-   "branch": "claude/package-20261219",
-   "head": "05cfdd28",
-   "cut_utc": "2026-12-19T14:01Z",
-   "contains": [
-    393,
-    396,
-    399,
-    401,
-    402,
-    403,
-    407,
-    408,
-    409,
-    410,
-    411,
-    412,
-    413,
-    415,
-    419
-   ],
-   "batch": null,
-   "accuracy": null,
-   "out": [],
    "excluded": [
     307,
     384,
@@ -48651,10 +48646,6 @@
    ],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": [],
-   "previous": {
-    "pr": 392,
-    "merged_utc": "2026-12-18T15:17Z"
-   },
    "supervisor_note": "2026-12-19T15:20Z merged by the supervising session at the cut's own head 05cfdd28 (main c4a2f891, tree b91562c5 = the tree my suites, browser gate, quotation and number checks ran on); live 15:31Z. Then #425 (15:32Z, main 544adc84): one paragraph of the advance directive guide, by the supervising session (755 ILCS 45/4-5.1(a) beside the form's 'need not be witnessed'). The fifteen left out for collisions are free to be cut again on main 544adc84. PACKAGES ARE MERGED BY THE SUPERVISING SESSION AT THE DAY BLOCK (15:10Z), every day, under the owner's standing yes; a built pull request waits for the next cut, not for the owner.",
    "excluded_why_1218": "#418 is the re-cut of #378 and carries the same change: what the Evanston list page says from the State's licensing record. It waits, like #384, for the owner's answer to line D; #307 waits for line C.",
    "closed_as_superseded_1218": {
@@ -48678,8 +48669,71 @@
     },
     "note": "each old pull request got a comment naming its replacement; branches are kept"
    },
-   "merged_utc": "2026-12-19T15:20Z",
-   "excluded_why_1219": "#428 (the Elderwerks listing on six who-to-call pages) waits for the owner's yes. The supervising session offered the listing in its email of 19 Dec before he had decided; his rule for conversations with organisations leaves a listing to him (disclosure policy, section 10: nothing is promised unless already decided by the owner). #428 is one commit on top of #427: CUT THE PACKAGE FROM #427 (the re-cut row with #423); #428 stays open on top of it and goes into the next package after his yes. Recorded 2026-12-19T22:10Z."
+   "excluded_why_1219": "#428 (the Elderwerks listing on six who-to-call pages) waits for the owner's yes. The supervising session offered the listing in its email of 19 Dec before he had decided; his rule for conversations with organisations leaves a listing to him (disclosure policy, section 10: nothing is promised unless already decided by the owner). #428 is one commit on top of #427: CUT THE PACKAGE FROM #427 (the re-cut row with #423); #428 stays open on top of it and goes into the next package after his yes. Recorded 2026-12-19T22:10Z.",
+   "pr": 442,
+   "branch": "claude/package-20261220",
+   "head": "db433fb1",
+   "cut_utc": "2026-12-20T14:01Z",
+   "contains": [
+    426,
+    394,
+    395,
+    397,
+    398,
+    400,
+    404,
+    405,
+    406,
+    414,
+    416,
+    417,
+    420,
+    421,
+    422,
+    430,
+    431,
+    441
+   ],
+   "batch": null,
+   "accuracy": null,
+   "out": [
+    {
+     "n": 427,
+     "why": "with it merged, tools/test_who_to_call_pdf.py fails: the page quotes the IDPH form as 800-252-4343 while the sheet prints 1-800-252-4343, and the test compares the strings as written; fixing it needs a test change (ACQ-1448, supervising session)"
+    },
+    {
+     "n": 429,
+     "why": "conflicts with the package in check-guides.js and _dist/sourcing (a gate file, so no union); cut again on main after this merge"
+    },
+    {
+     "n": 440,
+     "why": "conflicts with the package in check-guides.js and _dist/sourcing (a gate file, so no union); cut again on main after this merge"
+    }
+   ],
+   "previous": {
+    "pr": 424,
+    "branch": "claude/package-20261219",
+    "head": "05cfdd28",
+    "cut_utc": "2026-12-19T14:01Z",
+    "contains": [
+     393,
+     396,
+     399,
+     401,
+     402,
+     403,
+     407,
+     408,
+     409,
+     410,
+     411,
+     412,
+     413,
+     415,
+     419
+    ],
+    "merged_utc": "2026-12-19T15:20Z"
+   }
   },
   "next_discovery": "Operating window opens 12:00Z: ACQ-1439 (refresh #384, dirty after #424 merged) and ACQ-1324 come due, then the 14:00Z package cut. Waiting on Joseph: ACQ-848, ACQ-1009, ACQ-1435 and package lines A, C, D, E (Elderwerks listing #428).",
   "addenda": [
@@ -48900,7 +48954,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     441
+     442
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
