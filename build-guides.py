@@ -254,6 +254,10 @@ SRC = {
                             'https://ilaging.illinois.gov/protectionadvocacy/aps-definitions.html'),
     "idoa_aps_abuse": ('Illinois Department on Aging — Abuse, Neglect and Exploitation',
                        'https://ilaging.illinois.gov/protectionadvocacy/abuse.html'),
+    "idoa_aps_self_neglect_policy": ('Illinois Department on Aging — Adult Protective Services '
+                       'Self-Neglect and Provider Collaboration Policy (PDF, effective 1 June 2020)',
+                       'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/'
+                       'IDoA%20-%20APS%20Reports%20of%20Self-Neglect%20Policy%206.1.20.pdf'),
     "idoa_engage": ('Illinois Department on Aging — Engage2Change (what happens after a report)',
                     'https://ilaging.illinois.gov/engage.html'),
     "idoa_resident_rights_brochure": ('Illinois Department on Aging — "Residents’ Rights '
@@ -13377,6 +13381,154 @@ GUIDES = [
             ]),
         ],
     },
+
+    {
+        "slug": "parent-refuses-help-at-home-self-neglect-illinois",
+        "bridge": ("Whether the law calls your parent's refusal self-neglect is "
+                   "a separate question from whether staying at home is still "
+                   "the safest choice for them."),
+        "reviewed": "2026-12-20",
+        "title": "When Refusing Help at Home Becomes Self-Neglect in Illinois",
+        "h1": ("My parent needs help at home but refuses it. When does that "
+               "become self-neglect in Illinois?"),
+        "desc": ("Illinois defines self-neglect in its own Adult Protective "
+                 "Services policy, and that policy also says what happens when "
+                 "an adult declines help &mdash; read off the department's own "
+                 "document, not a guess."),
+        "intent": "safety / legal",
+        "answer": ("<strong>Illinois does not treat a parent's refusal of help "
+                   "as self-neglect on its own.</strong> The Illinois "
+                   "Department on Aging's own Adult Protective Services (APS) "
+                   "policy defines self-neglect as &ldquo;a condition that is "
+                   "the result of an eligible adult&rsquo;s inability, due to "
+                   "physical or mental impairments or a diminished capacity, to "
+                   "perform essential self-care tasks that substantially "
+                   "threaten his or her own health&rdquo; &mdash; inability, "
+                   "not a choice the family disagrees with. The same policy "
+                   "says that if an adult declines APS involvement, a "
+                   "caseworker tries again at least once, then the case can "
+                   "close at the end of a 30-day assessment period, with "
+                   "written information about available services left "
+                   "behind."),
+        "sources": srcs("idoa_aps_self_neglect_policy", "idoa_aps_abuse"),
+        "body": [
+            ("What Illinois actually calls self-neglect", [
+                "<p>The Illinois Department on Aging&rsquo;s own Adult "
+                "Protective Services policy on self-neglect gives this "
+                "definition, attributing it to the Adult Protective Services "
+                "Act: self-neglect is &ldquo;a condition that is the result of "
+                "an eligible adult&rsquo;s inability, due to physical or "
+                "mental impairments or a diminished capacity, to perform "
+                "essential self-care tasks that substantially threaten his or "
+                "her own health, including: providing essential food, "
+                "clothing, shelter, and health care; and obtaining goods and "
+                "services necessary to maintain physical health, mental "
+                "health, emotional well-being, and general safety.&rdquo; The "
+                "policy cites this as coming from the Adult Protective "
+                "Services Act (320 ILCS 20/2).</p>",
+                "<p>Read that definition closely and one word carries the "
+                "weight: <strong>inability</strong>. The state&rsquo;s own "
+                "wording ties self-neglect to a physical or mental impairment "
+                "or a diminished capacity that leaves someone unable to manage "
+                "basic self-care &mdash; it is not written to cover a parent "
+                "who understands the offer of help and simply does not want "
+                "it. A family frustrated that a parent is saying no to a home "
+                "aide, a medical alert device or help with meals is not, by "
+                "that wording alone, describing self-neglect.</p>",
+                "<p>The policy itself states its purpose plainly: &ldquo;The "
+                "purpose of this policy is to safeguard the health, safety and "
+                "welfare of Adult Protective Services (APS) clients who have a "
+                "report of Self-Neglect.&rdquo; It is the Department&rsquo;s "
+                "own internal operating policy for handling a self-neglect "
+                "report, effective 1 June 2020, not a consumer brochure "
+                "&mdash; but it is the clearest official language on this "
+                "point this guide could find.</p>",
+            ]),
+            ("Who Adult Protective Services covers, and how to reach it", [
+                "<p>The Department on Aging&rsquo;s own page on this programme "
+                "states that APS &ldquo;investigates reports of abuse, "
+                "neglect, exploitation, and self-neglect of adults age 60 or "
+                "older, and adults age 18-59 with disabilities living in the "
+                "community.&rdquo; The statewide, 24-hour hotline is "
+                "<strong>1-866-800-1409</strong>; deaf and speech-impaired "
+                "callers can reach it through <strong>711</strong> for "
+                "Illinois Relay. For what the state&rsquo;s own pages say "
+                "happens after a report and how that differs from a complaint "
+                "about a nursing home or assisted living community, see "
+                '<a href="/guides/illinois-elder-abuse-reporting/">What to do '
+                "about suspected elder abuse or neglect at home in "
+                "Illinois</a> &mdash; this guide does not repeat that general "
+                "process here.</p>",
+            ]),
+            ("What happens if your parent says no", [
+                "<p>This is the question families usually actually have: will "
+                "calling APS mean someone forces help on a parent who refuses "
+                "it? The self-neglect policy answers this directly for the "
+                "report-of-self-neglect procedure it governs. On the first "
+                "visit: &ldquo;Upon the initial face to face visit, if the APS "
+                "client declines APS involvement, the APSCW&rdquo; &mdash; the "
+                "caseworker &mdash; &ldquo;shall make at least one more face "
+                "to face attempt to engage the client prior to closing the "
+                "case at the end of the 30-day Assessment period. If there "
+                "would be risk or harm to the APSCW to make another face to "
+                "face attempt, that attempt can be waived with supportive "
+                "documentation.&rdquo;</p>",
+                "<p>The same policy states that &ldquo;APS clients who do not "
+                "consent to the APS Assessment will have their case closed if "
+                "the client refused services at the initial face to face and "
+                "with at least one additional face to face attempt within the "
+                "30-day Assessment period.&rdquo; Strikingly, this holds even "
+                "when the caseworker has already assessed the situation as "
+                "serious: the policy says &ldquo;Cases shall not be closed "
+                "with an overall risk of high or medium unless&rdquo; one of a "
+                "short list of things is true, and the first of them is that "
+                "&ldquo;the client withdraws his or her informed consent for "
+                "services.&rdquo; When that happens, the policy says the "
+                "caseworker must make sure the client has been given written "
+                "contact information for the agency and for services the "
+                "client may qualify for, before the case is closed.</p>",
+                "<p>In other words, the policy this guide read does not "
+                "describe a path to override a competent adult&rsquo;s "
+                "decision to decline help, even where the Department&rsquo;s "
+                "own caseworker has rated the situation high risk. It "
+                "describes persistence &mdash; a second attempt, a 30-day "
+                "window, written information left behind &mdash; not force. "
+                "The policy does not itself say how a caseworker determines "
+                "whether an adult has the capacity to make that decision in "
+                "the first place; that is a separate legal question, covered "
+                'in <a href="/guides/illinois-parent-refuses-to-move-'
+                'guardianship/">My parent isn&rsquo;t safe at home but refuses '
+                "to move. What can we do in Illinois?</a>, which this guide "
+                "will not repeat here.</p>",
+            ]),
+            ("What this guide will not tell you", [
+                "<p>Nothing on the pages this guide read sets out how to "
+                "approach a reluctant parent, how to introduce a trial run of "
+                "help without it feeling like a power struggle, or how to "
+                "judge whether a parent with dementia lacks insight into their "
+                "own needs. No Illinois or federal page in the sources this "
+                "site is built from addresses those questions, so this guide "
+                "will not invent an answer for them. What it can tell you, "
+                "and has, is the legal line Illinois itself draws around the "
+                "word self-neglect, and what its own policy says happens when "
+                "an adult says no.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>If the real underlying question is whether your parent "
+                "would be safer and better supported with more help at home "
+                "or in a different setting altogether, "
+                '<a href="/guides/home-care-or-assisted-living-illinois/">Home '
+                "care or assisted living in Illinois: which costs less, and "
+                "which fits?</a> compares the two directly. And if what "
+                "prompted this is a specific worry &mdash; a fall, missed "
+                "medication, an unsafe stove &mdash; rather than a general "
+                "sense that something is off, working through the "
+                '<a href="/">free six-question assessment</a> on the home page '
+                "is a private way to see where your parent&rsquo;s situation "
+                "actually sits.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -13824,6 +13976,12 @@ CARDS = {
         "A statewide Adult Protective Services hotline covers abuse, "
         "neglect, exploitation and self-neglect of an older adult living "
         "at home — a different line from the one for a care facility."),
+    "parent-refuses-help-at-home-self-neglect-illinois": (
+        "Staying at home",
+        "When refusing help at home becomes self-neglect",
+        "Illinois ties self-neglect to inability, not a choice the family "
+        "disagrees with — and its own policy says what happens if a parent "
+        "declines help."),
     "illinois-nursing-home-resident-rights": (
         "Checking a community",
         "What rights does your parent have in a care facility?",
