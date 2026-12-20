@@ -1,0 +1,520 @@
+{
+ "read": "2026-12-20",
+ "built_by": "ESCG worker ACQ-1433",
+ "scope": "senior communities with an Evanston address, every kind, from public records and each operator's own site",
+ "sources_checked": {
+  "nursing_homes": "CMS Provider Data Catalog, Provider Information (dataset 4pq5-n9py, processing date 2026-11-01), https://data.cms.gov/provider-data/dataset/4pq5-n9py (8 Evanston IL rows)",
+  "assisted_living": "IDPH Facility Lookup, Assisted Living/Shared Housing Establishment, https://llcs.dph.illinois.gov/s/facility-lookup (4 establishments; read 19 Dec 2026 for #432, not re-read 20 Dec)",
+  "life_care": "IDPH Life Care Facilities Program page (no permit list published; about 90 permit holders statewide); only roster: IDPH Life Care Program Update, July 2012, http://www.idph.state.il.us/pdf/Life_Care_Update.pdf (stale; no current list is published)",
+  "supportive_living": "HFS Cook County Supportive Living list, https://hfs.illinois.gov/medicalprograms/slf/cook.html: no Evanston facility (read 20 Dec 2026)",
+  "affordable": "HUD Multifamily Properties - Assisted (ArcGIS FeatureServer, records updated 2026-10-06); HACC property pages; City of Evanston 311 article 953 (no building list)",
+  "ltc_not_medicare": "not checked this session (data.illinois.gov IDPH datasets are the next place)"
+ },
+ "communities": [
+  {
+   "name_on_record": "ALDEN ESTATES OF EVANSTON",
+   "name_it_uses": "Alden Estates of Evanston",
+   "addresses": [
+    {
+     "value": "2520 GROSS POINT ROAD, EVANSTON IL 60201",
+     "source": "CMS Provider Data Catalog, Provider Information (dataset 4pq5-n9py, processing date 2026-11-01), https://data.cms.gov/provider-data/dataset/4pq5-n9py",
+     "read": "2026-12-20"
+    }
+   ],
+   "kinds": [
+    {
+     "kind": "nursing home (Medicare/Medicaid certified)",
+     "source": "CMS Provider Data Catalog, Provider Information (dataset 4pq5-n9py, processing date 2026-11-01), https://data.cms.gov/provider-data/dataset/4pq5-n9py",
+     "read": "2026-12-20",
+     "detail": "CCN 145907; 99 certified beds; For profit - Corporation (legal name ALDEN ESTATES OF EVANSTON, INC.); overall rating 5"
+    }
+   ],
+   "operator": "For profit - Corporation (legal name ALDEN ESTATES OF EVANSTON, INC.)",
+   "presbyterian_homes": false,
+   "contact_page": {
+    "url": "https://www.aldenestatesofevanston.com/contact/experience-the-difference-and-schedule-a-tour-today/",
+    "is_for": "tour request, rehabilitation and nursing",
+    "read": "2026-12-20"
+   },
+   "phone_own_site": "847-328-6000"
+  },
+  {
+   "name_on_record": "ALIYA OF EVANSTON",
+   "name_it_uses": "ALIYA of Evanston",
+   "addresses": [
+    {
+     "value": "1300 OAK AVENUE, EVANSTON IL 60201",
+     "source": "CMS Provider Data Catalog, Provider Information (dataset 4pq5-n9py, processing date 2026-11-01), https://data.cms.gov/provider-data/dataset/4pq5-n9py",
+     "read": "2026-12-20"
+    }
+   ],
+   "kinds": [
+    {
+     "kind": "nursing home (Medicare/Medicaid certified)",
+     "source": "CMS Provider Data Catalog, Provider Information (dataset 4pq5-n9py, processing date 2026-11-01), https://data.cms.gov/provider-data/dataset/4pq5-n9py",
+     "read": "2026-12-20",
+     "detail": "CCN 146058; 57 certified beds; For profit - LLC (ALIYA OF EVANSTON LLC); overall rating 4"
+    }
+   ],
+   "operator": "For profit - LLC (ALIYA OF EVANSTON LLC)",
+   "presbyterian_homes": false,
+   "contact_page": {
+    "url": "https://www.aliyaevanston.com/contact/",
+    "is_for": "admissions and tours; its site also names 'behavioral services (including memory care)'",
+    "read": "2026-12-20"
+   },
+   "phone_own_site": "(847) 869-1300"
+  },
+  {
+   "name_on_record": "Alpine Care of Evanston",
+   "name_it_uses": "Alpine Care of Evanston",
+   "addresses": [
+    {
+     "value": "500 ASBURY STREET, EVANSTON IL 60202",
+     "source": "CMS Provider Data Catalog, Provider Information (dataset 4pq5-n9py, processing date 2026-11-01), https://data.cms.gov/provider-data/dataset/4pq5-n9py",
+     "read": "2026-12-20"
+    }
+   ],
+   "kinds": [
+    {
+     "kind": "nursing home (Medicare/Medicaid certified)",
+     "source": "CMS Provider Data Catalog, Provider Information (dataset 4pq5-n9py, processing date 2026-11-01), https://data.cms.gov/provider-data/dataset/4pq5-n9py",
+     "read": "2026-12-20",
+     "detail": "CCN 145011; 124 certified beds; For profit - LLC (EVANSTON SKILLED NURSING FACILITY LLC); overall rating 3"
+    }
+   ],
+   "operator": "For profit - LLC (EVANSTON SKILLED NURSING FACILITY LLC)",
+   "presbyterian_homes": false,
+   "contact_page": {
+    "url": "https://alpine-evanston.com/contact-us/",
+    "is_for": "tour form, nursing",
+    "read": "2026-12-20"
+   },
+   "phone_own_site": "(847) 316-3320",
+   "address_note": "Its own contact page gives 500 Asbury Ave, 60202; CMS gives 500 ASBURY STREET. Both kept."
+  },
+  {
+   "name_on_record": null,
+   "name_it_uses": "Avidor Evanston",
+   "addresses": [
+    {
+     "value": "1727 Oak Avenue, Evanston",
+     "source": "its own site",
+     "read": "2026-12-20"
+    }
+   ],
+   "kinds": [
+    {
+     "kind": "55 and over apartment rentals, no care",
+     "source": "its own site (https://avidorliving.com/evanston/)",
+     "read": "2026-12-20"
+    }
+   ],
+   "operator": "Greystar (branding on its site)",
+   "presbyterian_homes": false,
+   "contact_page": {
+    "url": "https://avidorliving.com/evanston/",
+    "is_for": "home page and leasing, 55+ apartments",
+    "read": "2026-12-20"
+   },
+   "phone_own_site": "847-802-8700",
+   "state_record": "none: Illinois keeps no record of independent living"
+  },
+  {
+   "name_on_record": "DOBSON PLAZA",
+   "name_it_uses": "Dobson Plaza Rehabilitation and Healthcare",
+   "addresses": [
+    {
+     "value": "120 DODGE AVENUE, EVANSTON IL 60202",
+     "source": "CMS Provider Data Catalog, Provider Information (dataset 4pq5-n9py, processing date 2026-11-01), https://data.cms.gov/provider-data/dataset/4pq5-n9py",
+     "read": "2026-12-20"
+    }
+   ],
+   "kinds": [
+    {
+     "kind": "nursing home (Medicare/Medicaid certified)",
+     "source": "CMS Provider Data Catalog, Provider Information (dataset 4pq5-n9py, processing date 2026-11-01), https://data.cms.gov/provider-data/dataset/4pq5-n9py",
+     "read": "2026-12-20",
+     "detail": "CCN 145122; 97 certified beds; For profit - LLC (DOBSON PLAZA NURSING & REHAB CENTER, L.L.C.); overall rating 5"
+    }
+   ],
+   "operator": "For profit - LLC (DOBSON PLAZA NURSING & REHAB CENTER, L.L.C.)",
+   "presbyterian_homes": false,
+   "contact_page": {
+    "url": "https://dobsonplaza.com/contact/",
+    "is_for": "contact and admissions: subacute rehab, long-term care, respite",
+    "read": "2026-12-20"
+   },
+   "phone_own_site": "847-869-7744"
+  },
+  {
+   "name_on_record": "MATHER EVANSTON, THE",
+   "name_it_uses": "The Mather",
+   "addresses": [
+    {
+     "value": "425 DAVIS STREET, EVANSTON IL 60201",
+     "source": "CMS Provider Data Catalog, Provider Information (dataset 4pq5-n9py, processing date 2026-11-01), https://data.cms.gov/provider-data/dataset/4pq5-n9py",
+     "read": "2026-12-20"
+    },
+    {
+     "value": "425 Davis St, Evanston, IL 60201",
+     "source": "IDPH Facility Lookup, Assisted Living/Shared Housing Establishment, https://llcs.dph.illinois.gov/s/facility-lookup",
+     "read": "2026-12-19"
+    }
+   ],
+   "kinds": [
+    {
+     "kind": "nursing home (Medicare/Medicaid certified)",
+     "source": "CMS Provider Data Catalog, Provider Information (dataset 4pq5-n9py, processing date 2026-11-01), https://data.cms.gov/provider-data/dataset/4pq5-n9py",
+     "read": "2026-12-20",
+     "detail": "CCN 146145; 37 certified beds; Non profit - Corporation (THE MATHER EVANSTON); Medicare only; overall rating 5"
+    },
+    {
+     "kind": "licensed assisted living, Alzheimer's Special Care Program Yes (10 permanent, 12 Alzheimer's units)",
+     "source": "IDPH Facility Lookup, Assisted Living/Shared Housing Establishment, https://llcs.dph.illinois.gov/s/facility-lookup",
+     "read": "2026-12-19"
+    },
+    {
+     "kind": "independent living (life plan community, 62 and better)",
+     "source": "its own site, https://www.thematherevanston.com/",
+     "read": "2026-12-20"
+    },
+    {
+     "kind": "life care permit (2012 roster only, current status unverified)",
+     "source": "IDPH Life Care Program Update, July 2012, http://www.idph.state.il.us/pdf/Life_Care_Update.pdf (stale; no current list is published)",
+     "read": "2026-12-20"
+    }
+   ],
+   "operator": "Mather",
+   "presbyterian_homes": false,
+   "contact_page": {
+    "url": "https://www.thematherevanston.com/contact-us/",
+    "is_for": "information request for a 'Life Plan Community for those 62 and better'",
+    "read": "2026-12-20"
+   },
+   "phone_own_site": "(847) 492.5000"
+  },
+  {
+   "name_on_record": null,
+   "name_it_uses": "The Merion",
+   "addresses": [
+    {
+     "value": "1611 Chicago Avenue, Evanston",
+     "source": "its own site",
+     "read": "2026-12-20"
+    }
+   ],
+   "kinds": [
+    {
+     "kind": "independent senior living",
+     "source": "its own site (https://www.merionevanston.com/contact-us/)",
+     "read": "2026-12-20"
+    }
+   ],
+   "operator": "Horizon Realty Group (logos on its site)",
+   "presbyterian_homes": false,
+   "contact_page": {
+    "url": "https://www.merionevanston.com/contact-us/",
+    "is_for": "inquiry and tour form, independent living",
+    "read": "2026-12-20"
+   },
+   "phone_own_site": "847-787-7168; leasing 877-343-0506",
+   "state_record": "none: Illinois keeps no record of independent living",
+   "note": "The 2012 life care roster lists 'North Shore Hotel' at 1611 Chicago Avenue (stale)."
+  },
+  {
+   "name_on_record": "PEARL OF EVANSTON,THE",
+   "name_it_uses": "The Pearl of Evanston",
+   "addresses": [
+    {
+     "value": "820 FOSTER STREET, EVANSTON IL 60201",
+     "source": "CMS Provider Data Catalog, Provider Information (dataset 4pq5-n9py, processing date 2026-11-01), https://data.cms.gov/provider-data/dataset/4pq5-n9py",
+     "read": "2026-12-20"
+    }
+   ],
+   "kinds": [
+    {
+     "kind": "nursing home (Medicare/Medicaid certified)",
+     "source": "CMS Provider Data Catalog, Provider Information (dataset 4pq5-n9py, processing date 2026-11-01), https://data.cms.gov/provider-data/dataset/4pq5-n9py",
+     "read": "2026-12-20",
+     "detail": "CCN 145803; 158 certified beds; For profit - LLC (PEARL OF EVANSTON, LLC); overall rating 5"
+    }
+   ],
+   "operator": "For profit - LLC (PEARL OF EVANSTON, LLC)",
+   "presbyterian_homes": false,
+   "contact_page": {
+    "url": "https://pearlevanston.com/contact/",
+    "is_for": "contact: short- and long-term care",
+    "read": "2026-12-20"
+   },
+   "phone_own_site": "(847) 492-7700"
+  },
+  {
+   "name_on_record": null,
+   "name_it_uses": "Ten Twenty Grove",
+   "addresses": [
+    {
+     "value": "1020 Grove Street, Evanston, IL 60201",
+     "source": "its own site",
+     "read": "2026-12-20"
+    }
+   ],
+   "kinds": [
+    {
+     "kind": "independent living, 'A 62+ Adult Community'",
+     "source": "its own site (https://www.presbyterianliving.org/our-locations/ten-twenty-grove/contact-us/)",
+     "read": "2026-12-20"
+    }
+   ],
+   "operator": "listed among Presbyterian Living's locations on presbyterianliving.org (the site that also carries Westminster Place); the 2012 life care roster names The Presbyterian Homes as permit holder",
+   "presbyterian_homes": true,
+   "contact_page": {
+    "url": "https://www.presbyterianliving.org/our-locations/ten-twenty-grove/contact-us/",
+    "is_for": "general inquiry form",
+    "read": "2026-12-20"
+   },
+   "phone_own_site": "(847) 570-3422",
+   "state_record": "none: Illinois keeps no record of independent living"
+  },
+  {
+   "name_on_record": "THREE CROWNS PARK",
+   "name_it_uses": "Three Crowns Park",
+   "addresses": [
+    {
+     "value": "2323 MCDANIEL AVE, EVANSTON IL 60201",
+     "source": "CMS Provider Data Catalog, Provider Information (dataset 4pq5-n9py, processing date 2026-11-01), https://data.cms.gov/provider-data/dataset/4pq5-n9py",
+     "read": "2026-12-20"
+    },
+    {
+     "value": "2323 McDaniel, Evanston, IL 60201",
+     "source": "IDPH Facility Lookup, Assisted Living/Shared Housing Establishment, https://llcs.dph.illinois.gov/s/facility-lookup",
+     "read": "2026-12-19"
+    }
+   ],
+   "kinds": [
+    {
+     "kind": "nursing home (Medicare/Medicaid certified)",
+     "source": "CMS Provider Data Catalog, Provider Information (dataset 4pq5-n9py, processing date 2026-11-01), https://data.cms.gov/provider-data/dataset/4pq5-n9py",
+     "read": "2026-12-20",
+     "detail": "CCN 146199; 34 certified beds; Non profit - Corporation; Medicare only; overall rating 2"
+    },
+    {
+     "kind": "licensed assisted living, Alzheimer's Special Care Program Yes (18 Alzheimer's units)",
+     "source": "IDPH Facility Lookup, Assisted Living/Shared Housing Establishment, https://llcs.dph.illinois.gov/s/facility-lookup",
+     "read": "2026-12-19"
+    },
+    {
+     "kind": "residential (independent) living",
+     "source": "its own site, https://www.threecrownspark.org/",
+     "read": "2026-12-20"
+    },
+    {
+     "kind": "life care permit (2012 roster only, current status unverified)",
+     "source": "IDPH Life Care Program Update, July 2012, http://www.idph.state.il.us/pdf/Life_Care_Update.pdf (stale; no current list is published)",
+     "read": "2026-12-20"
+    }
+   ],
+   "operator": "Covenant Living (its site's copyright line)",
+   "presbyterian_homes": false,
+   "contact_page": {
+    "url": "https://www.threecrownspark.org/contact-us/life-plan-schedule-tour/",
+    "is_for": "general visit request listing all care levels (residential living, assisted living with memory support, skilled nursing), despite the path name",
+    "read": "2026-12-20"
+   },
+   "phone_own_site": "847-328-8700"
+  },
+  {
+   "name_on_record": "Trulee Evanston",
+   "name_it_uses": "Trulee Evanston",
+   "addresses": [
+    {
+     "value": "1815 Norwood Court, Evanston, IL 60201",
+     "source": "IDPH Facility Lookup, Assisted Living/Shared Housing Establishment, https://llcs.dph.illinois.gov/s/facility-lookup",
+     "read": "2026-12-19"
+    },
+    {
+     "value": "1815 Norwood Ct",
+     "source": "its own site, https://truleeevanston.com/",
+     "read": "2026-12-20"
+    }
+   ],
+   "kinds": [
+    {
+     "kind": "licensed assisted living, license Probationary (expires 2027-02-28), Alzheimer's Special Care Program Yes (33 units)",
+     "source": "IDPH Facility Lookup, Assisted Living/Shared Housing Establishment, https://llcs.dph.illinois.gov/s/facility-lookup",
+     "read": "2026-12-19"
+    },
+    {
+     "kind": "independent living, assisted living, memory care",
+     "source": "its own site",
+     "read": "2026-12-20"
+    }
+   ],
+   "operator": "Evanston Opco 1 LLC (IDPH licensee); Solera Senior Living named in its contact-form text",
+   "presbyterian_homes": false,
+   "contact_page": {
+    "url": "https://truleeevanston.com/contact/",
+    "is_for": "inquiry form, all its kinds of living",
+    "read": "2026-12-20"
+   },
+   "phone_own_site": "(847) 960-5555"
+  },
+  {
+   "name_on_record": "WESTMINSTER PLACE",
+   "name_it_uses": "Westminster Place",
+   "addresses": [
+    {
+     "value": "3200 GRANT STREET, EVANSTON IL 60201",
+     "source": "CMS Provider Data Catalog, Provider Information (dataset 4pq5-n9py, processing date 2026-11-01), https://data.cms.gov/provider-data/dataset/4pq5-n9py",
+     "read": "2026-12-20"
+    },
+    {
+     "value": "3131 Simpson Street, Evanston, IL 60201 (record name: Highlands at Westminster Place)",
+     "source": "IDPH Facility Lookup, Assisted Living/Shared Housing Establishment, https://llcs.dph.illinois.gov/s/facility-lookup",
+     "read": "2026-12-19"
+    },
+    {
+     "value": "3200 Grant Street, Evanston, IL 60201",
+     "source": "its own site, https://www.presbyterianliving.org/our-locations/westminster-place/",
+     "read": "2026-12-20"
+    }
+   ],
+   "kinds": [
+    {
+     "kind": "nursing home (Medicare/Medicaid certified)",
+     "source": "CMS Provider Data Catalog, Provider Information (dataset 4pq5-n9py, processing date 2026-11-01), https://data.cms.gov/provider-data/dataset/4pq5-n9py",
+     "read": "2026-12-20",
+     "detail": "CCN 145026; 105 certified beds; Non profit - Other; overall rating 5"
+    },
+    {
+     "kind": "licensed assisted living (Highlands at Westminster Place; licensee Presbyterian Homes; 85 permanent units; Alzheimer's Special Care Program No)",
+     "source": "IDPH Facility Lookup, Assisted Living/Shared Housing Establishment, https://llcs.dph.illinois.gov/s/facility-lookup",
+     "read": "2026-12-19"
+    },
+    {
+     "kind": "independent living, assisted living, memory care, skilled nursing, rehabilitation, respite",
+     "source": "its own site",
+     "read": "2026-12-20"
+    },
+    {
+     "kind": "life care permit (2012 roster only, current status unverified; also Two Arbor Lane at the same address)",
+     "source": "IDPH Life Care Program Update, July 2012, http://www.idph.state.il.us/pdf/Life_Care_Update.pdf (stale; no current list is published)",
+     "read": "2026-12-20"
+    }
+   ],
+   "operator": "Presbyterian Homes (IDPH licensee); site brand Presbyterian Living",
+   "presbyterian_homes": true,
+   "contact_page": {
+    "url": "https://www.presbyterianliving.org/our-locations/westminster-place/contact-us/",
+    "is_for": "general tour and inquiry form for all kinds of living",
+    "read": "2026-12-20"
+   },
+   "phone_own_site": "847-492-2800 (concierge); its site also lists 847-570-3310 independent living, 847-866-1615 assisted living and memory care, 847-492-7780 skilled nursing admissions"
+  },
+  {
+   "name_on_record": "EBENEZER PRIMM TOWERS",
+   "name_it_uses": null,
+   "addresses": [
+    {
+     "value": "1001 EMERSON ST, 60201",
+     "source": "HUD Multifamily Properties - Assisted (ArcGIS FeatureServer, records updated 2026-10-06)",
+     "read": "2026-12-20"
+    }
+   ],
+   "kinds": [
+    {
+     "kind": "affordable senior apartments: HUD 'Wholly Elderly', Section 8, 101 of 107 units assisted",
+     "source": "HUD Multifamily Properties - Assisted (ArcGIS FeatureServer, records updated 2026-10-06)",
+     "read": "2026-12-20"
+    }
+   ],
+   "operator": null,
+   "presbyterian_homes": false,
+   "contact_page": null,
+   "phone_own_site": null,
+   "note": "own site not opened this session",
+   "phone_record": "847-864-0052"
+  },
+  {
+   "name_on_record": "JACOB BLAKE MANOR",
+   "name_it_uses": null,
+   "addresses": [
+    {
+     "value": "1615 Emerson Street, 60201",
+     "source": "HUD Multifamily Properties - Assisted (ArcGIS FeatureServer, records updated 2026-10-06)",
+     "read": "2026-12-20"
+    }
+   ],
+   "kinds": [
+    {
+     "kind": "affordable senior apartments: HUD Section 202 PRAC, wholly elderly congregate, 75 of 76 units",
+     "source": "HUD Multifamily Properties - Assisted (ArcGIS FeatureServer, records updated 2026-10-06)",
+     "read": "2026-12-20"
+    }
+   ],
+   "operator": null,
+   "presbyterian_homes": false,
+   "contact_page": null,
+   "phone_own_site": null,
+   "note": "own site not opened this session",
+   "phone_record": "847-570-4850"
+  },
+  {
+   "name_on_record": "EVANSTON SENIOR REDEVELOPMENT",
+   "name_it_uses": null,
+   "addresses": [
+    {
+     "value": "1900 Sherman Ave, 60201 (HACC notice of 2021 also names 2300 Noyes Ct)",
+     "source": "HUD Multifamily Properties - Assisted (ArcGIS FeatureServer, records updated 2026-10-06); HACC wait-list notice 2021",
+     "read": "2026-12-20"
+    }
+   ],
+   "kinds": [
+    {
+     "kind": "affordable housing, HUD 'Partially elderly handicapped', RAD conversion of public housing, 199 of 201 units; preference for age 62+ and persons with disabilities (not senior-only)",
+     "source": "HUD Multifamily Properties - Assisted (ArcGIS FeatureServer, records updated 2026-10-06); HACC wait-list notice 2021",
+     "read": "2026-12-20"
+    }
+   ],
+   "operator": null,
+   "presbyterian_homes": false,
+   "contact_page": null,
+   "phone_own_site": null,
+   "note": "own site not opened this session"
+  },
+  {
+   "name_on_record": "Ann Rainey Apartments",
+   "name_it_uses": null,
+   "addresses": [
+    {
+     "value": "1011 Howard Street, Evanston, Illinois 60202",
+     "source": "Housing Authority of Cook County, https://thehacc.org/property/ann-rainey-apartments/",
+     "read": "2026-12-20"
+    }
+   ],
+   "kinds": [
+    {
+     "kind": "affordable senior housing, age 62+, project-based vouchers; page showed 'No Available Units'",
+     "source": "Housing Authority of Cook County, https://thehacc.org/property/ann-rainey-apartments/",
+     "read": "2026-12-20"
+    }
+   ],
+   "operator": null,
+   "presbyterian_homes": false,
+   "contact_page": null,
+   "phone_own_site": null,
+   "note": "own site not opened this session"
+  }
+ ],
+ "unverified": [
+  {
+   "name": "King Home",
+   "address": "1555 Oak Avenue",
+   "why": "only on the 2012 life care roster (permit holder The Presbyterian Homes); current operation not checked"
+  },
+  {
+   "name": "senior building at 1015 Howard",
+   "why": "seen only in search snippets; not opened"
+  }
+ ]
+}

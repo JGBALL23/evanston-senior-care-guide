@@ -22,3 +22,5 @@ For Joseph. One screen. Pull request: #432 (draft, excluded from every package u
 - yes without the license-status row (all four lose it, so Trulee's "Probationary" is not shown)
 - yes without the two website rows (state record only)
 - no
+
+- 20 Dec 2026 (ACQ-1434, ESCG worker cse_014eaiSf9tmJk8nQexXjtXhy): phone layout, commit c60e0ba on #432. Below 700px the comparison shows one block per establishment, same alphabetical order, same text; the table stays on wide screens; the section has not moved. Checked at 360, 390 and 430px: no sideways scroll, all four names reached by scrolling down only. Still a draft, excluded.

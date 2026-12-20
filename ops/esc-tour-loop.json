@@ -562,42 +562,6 @@
    "not_before_utc": "2026-12-20T15:40Z"
   },
   {
-   "id": "ACQ-1433",
-   "task": "COMMUNITY REGISTER, EVANSTON (owner, 19 Dec 18:25 Chicago: \"a comprehensive, independent senior living guide covering all verified Evanston communities\"). Build ONE register that every later page can be made from, so that no name or address is kept by hand in three places. Research and data only: no page, no pull request, no contact with any community. Write ops/research/evanston-community-register-2026-12.md and, beside it, the same rows as ops/research/evanston-community-register.json. WHO IS IN IT: every senior community with an Evanston address, by kind, each kind from its own record, read the day of the build: licensed assisted living (IDPH Facility Lookup; four on 19 Dec); nursing homes (CMS provider file; eight on 19 Dec; and IDPH's long-term care lookup for any licensed home that is not Medicare-certified); life care permit holders (IDPH's list, with its date); Supportive Living (HFS's list; if none in Evanston, say so with the source); independent living and age-restricted rentals (each operator's own site, since no state record exists); affordable senior apartment buildings (HUD's multifamily and Section 202 records, the Housing Authority of Cook County, the City of Evanston's own list). FOR EACH ROW: the name on the record and the name it uses for itself; the address exactly as each record gives it (two records can differ: keep both); each kind of housing or care with the source that shows it; licensee or operator; whether the operator is Presbyterian Homes, the owner's employer (true for Westminster Place and, by its own site, Ten Twenty Grove); the operator's own contact or tour page, opened and read today, with the kind of living that page is for; the phone number on its own site. THEN ONE TABLE: the twelve entries of pull request #439 (page /evanston-visits/ on branch codex/evanston-community-visits-review) against the register: same, or differs (field, both values, both sources). Open each of its eleven outside links and record what the page is. Already seen by the audit session on 19 Dec and to be confirmed: Alpine Care of Evanston stands at '500 Asbury Avenue' in #439 and '500 Asbury Street' on CMS's record; #439's Westminster Place card gives 3131 Simpson Street (the Highlands' address on IDPH's record) for a campus whose nursing home CMS lists at 3200 Grant Street; its Three Crowns Park link goes to an address named life-plan-schedule-tour whatever kind of care the reader chose; it shows no memory care for Westminster Place, whose own site lists memory care; Ten Twenty Grove is shown without any word that the author's employer operates it; it calls its twelve 'selected' without saying by what rule, and the register will show which Evanston communities it leaves out. Pull request #439 itself is not edited, closed, merged or rebuilt.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "register:evanston-communities",
-   "priority": 1,
-   "evidence": "owner_decisions 2026-12-20T00:25Z; the four establishments and eight nursing homes already read for #432 and #434 (ops/research/idph-evanston-al-2026-12.md and the CMS read of 19 Dec); pull request #439 lists twelve by hand with no source or date",
-   "expected_tour_acquisition_value": "the one verified list behind every Evanston page: the hub, the comparisons by kind of care and a record page for each community; it is what makes the coverage complete and keeps the pages from disagreeing with each other",
-   "impact": 4,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research file and data file on this branch; no page, no pull request, no contact with any community)",
-   "done_when": "both files on the branch with a source and read date on every fact; the table against #439's twelve entries and eleven links; a count of communities by kind; ledger LOCAL-INTENT updated with one line",
-   "status": "ready",
-   "found_utc": "2026-12-20T00:37Z"
-  },
-  {
-   "id": "ACQ-1434",
-   "task": "LINE D REVIEW 1 ON A PHONE (#432, draft). The comparison table on /assisted-living-evanston/ has min-width 640px inside a 343px container at a 390px screen: a reader sees the label column and ONE establishment and must scroll sideways for the other three, and the one that is fully visible is the first in the alphabet, Highlands at Westminster Place, the owner's employer. The section also begins 3,234px down the page. CHANGE, layout only: below about 700px show the same rows as one block per establishment, in the same alphabetical order, each block with the same fields in the same order and the asterisk note under the last block; keep the table for wide screens. Every word, figure, link, source and date stays as verified; nothing is added or removed; the section's place on the page does NOT move (where it stands relative to the tour button is the owner's). Check at 360, 390 and 430px that no part of the page scrolls sideways and that all four names are reachable by scrolling down only. One reader confirms the text is unchanged. Update ops/reviews/owner/assisted-living-evanston.md with one line. The pull request stays a draft and excluded.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "linereview:al-evanston-phone-layout",
-   "priority": 1,
-   "evidence": "rendered by the audit session on 20 Dec 00:40Z at 390x844 from #432's head b6976aa: table 640px wide in a 343px scroll container, 1,390px tall, top at 3,681px; section heading at 3,234px; pull request #439's cards show the same four without sideways scrolling",
-   "expected_tour_acquisition_value": "the page families reach for 'assisted living evanston' is read mostly on phones; a comparison that shows one of four, and that one the author's employer, fails the reader and the page's own claim of even treatment",
-   "impact": 4,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (a commit on #432's own branch; draft, excluded)",
-   "done_when": "#432's head carries the phone layout; no sideways scroll at 360, 390, 430px; a reader confirmed the text unchanged; owner note updated",
-   "status": "ready",
-   "found_utc": "2026-12-20T00:37Z"
-  },
-  {
    "id": "ACQ-1435",
    "task": "EVANSTON HUB, OWNER REVIEW (prepared, not started): one page of every community in the register, as cards by kind of housing or care, each card with its name, address, the record facts for its kind (license status and program, or CMS's ratings and last inspection, or 'no state record for independent living'), the day they were read, a link to its record page where one exists, and its own contact or tour page. Built in build-guides.py from the register on the site's own stylesheet, navigation and footer, with the owner's disclosure texts word for word; a DRAFT pull request, excluded, with its one-screen note. The design to keep is pull request #439's: cards that need no sideways scrolling, filters that appear only when scripts run, one next step per community. Pull request #439 itself is not touched.",
    "workstream": "search",
@@ -37566,6 +37530,80 @@
     "ref": "ops/reviews/highlands-evanston-state-record.md"
    },
    "done_utc": "2026-12-19T23:40Z"
+  },
+  {
+   "id": "ACQ-1434",
+   "task": "LINE D REVIEW 1 ON A PHONE (#432, draft). The comparison table on /assisted-living-evanston/ has min-width 640px inside a 343px container at a 390px screen: a reader sees the label column and ONE establishment and must scroll sideways for the other three, and the one that is fully visible is the first in the alphabet, Highlands at Westminster Place, the owner's employer. The section also begins 3,234px down the page. CHANGE, layout only: below about 700px show the same rows as one block per establishment, in the same alphabetical order, each block with the same fields in the same order and the asterisk note under the last block; keep the table for wide screens. Every word, figure, link, source and date stays as verified; nothing is added or removed; the section's place on the page does NOT move (where it stands relative to the tour button is the owner's). Check at 360, 390 and 430px that no part of the page scrolls sideways and that all four names are reachable by scrolling down only. One reader confirms the text is unchanged. Update ops/reviews/owner/assisted-living-evanston.md with one line. The pull request stays a draft and excluded.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "linereview:al-evanston-phone-layout",
+   "priority": 1,
+   "evidence": "rendered by the audit session on 20 Dec 00:40Z at 390x844 from #432's head b6976aa: table 640px wide in a 343px scroll container, 1,390px tall, top at 3,681px; section heading at 3,234px; pull request #439's cards show the same four without sideways scrolling",
+   "expected_tour_acquisition_value": "the page families reach for 'assisted living evanston' is read mostly on phones; a comparison that shows one of four, and that one the author's employer, fails the reader and the page's own claim of even treatment",
+   "impact": 4,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (a commit on #432's own branch; draft, excluded)",
+   "done_when": "#432's head carries the phone layout; no sideways scroll at 360, 390, 430px; a reader confirmed the text unchanged; owner note updated",
+   "status": "done",
+   "found_utc": "2026-12-20T00:37Z",
+   "result": "Phone layout on #432 (commit c60e0ba on claude/line-d-assisted-living-evanston-options): below 700px the four-establishment comparison shows as one block per establishment, same alphabetical order, same nine fields, asterisk note under the last block; table kept on wide screens; section not moved. Chromium at 360/390/430px: scrollWidth equals viewport, all four names reached by scrolling down only; 1280px shows the table. test.js 837/837, check-guides.js 9667 passed 0 failed; check-mobile-nav.py crashes in this environment before and after the change (TypeError in its CDP step), so it is not a result. Independent reader (ACQ-1436) confirmed 36 of 36 cells identical. Owner note updated. PR stays draft and excluded.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#432 c60e0ba"
+   },
+   "done_utc": "2026-12-20T00:46Z"
+  },
+  {
+   "id": "ACQ-1436",
+   "task": "Verify the layout commit c60e0ba on #432 (/assisted-living-evanston/): the phone blocks carry exactly the table's text",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify:assisted-living-evanston:c60e0ba",
+   "priority": 1,
+   "evidence": "commit c60e0ba on claude/line-d-assisted-living-evanston-options (ACQ-1434)",
+   "expected_tour_acquisition_value": "quality gate before the owner sees the page",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (independent reader agent in this session)",
+   "done_when": "reader check lines in ops/reviews/assisted-living-evanston.md ending Corrections verified or Reopened",
+   "status": "done",
+   "found_utc": "2026-12-20T00:43Z",
+   "result": "Independent reader agent checked c60e0ba: the 36 block entries equal the table cells character for character, links identical; quotecheck on the built page: 13 quotations all FOUND, 16 cited pages readable; scope unchanged. 'Corrections verified' appended to ops/reviews/assisted-living-evanston.md with Reader line.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/assisted-living-evanston.md"
+   },
+   "done_utc": "2026-12-20T00:46Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-1433",
+   "task": "COMMUNITY REGISTER, EVANSTON (owner, 19 Dec 18:25 Chicago: \"a comprehensive, independent senior living guide covering all verified Evanston communities\"). Build ONE register that every later page can be made from, so that no name or address is kept by hand in three places. Research and data only: no page, no pull request, no contact with any community. Write ops/research/evanston-community-register-2026-12.md and, beside it, the same rows as ops/research/evanston-community-register.json. WHO IS IN IT: every senior community with an Evanston address, by kind, each kind from its own record, read the day of the build: licensed assisted living (IDPH Facility Lookup; four on 19 Dec); nursing homes (CMS provider file; eight on 19 Dec; and IDPH's long-term care lookup for any licensed home that is not Medicare-certified); life care permit holders (IDPH's list, with its date); Supportive Living (HFS's list; if none in Evanston, say so with the source); independent living and age-restricted rentals (each operator's own site, since no state record exists); affordable senior apartment buildings (HUD's multifamily and Section 202 records, the Housing Authority of Cook County, the City of Evanston's own list). FOR EACH ROW: the name on the record and the name it uses for itself; the address exactly as each record gives it (two records can differ: keep both); each kind of housing or care with the source that shows it; licensee or operator; whether the operator is Presbyterian Homes, the owner's employer (true for Westminster Place and, by its own site, Ten Twenty Grove); the operator's own contact or tour page, opened and read today, with the kind of living that page is for; the phone number on its own site. THEN ONE TABLE: the twelve entries of pull request #439 (page /evanston-visits/ on branch codex/evanston-community-visits-review) against the register: same, or differs (field, both values, both sources). Open each of its eleven outside links and record what the page is. Already seen by the audit session on 19 Dec and to be confirmed: Alpine Care of Evanston stands at '500 Asbury Avenue' in #439 and '500 Asbury Street' on CMS's record; #439's Westminster Place card gives 3131 Simpson Street (the Highlands' address on IDPH's record) for a campus whose nursing home CMS lists at 3200 Grant Street; its Three Crowns Park link goes to an address named life-plan-schedule-tour whatever kind of care the reader chose; it shows no memory care for Westminster Place, whose own site lists memory care; Ten Twenty Grove is shown without any word that the author's employer operates it; it calls its twelve 'selected' without saying by what rule, and the register will show which Evanston communities it leaves out. Pull request #439 itself is not edited, closed, merged or rebuilt.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "register:evanston-communities",
+   "priority": 1,
+   "evidence": "owner_decisions 2026-12-20T00:25Z; the four establishments and eight nursing homes already read for #432 and #434 (ops/research/idph-evanston-al-2026-12.md and the CMS read of 19 Dec); pull request #439 lists twelve by hand with no source or date",
+   "expected_tour_acquisition_value": "the one verified list behind every Evanston page: the hub, the comparisons by kind of care and a record page for each community; it is what makes the coverage complete and keeps the pages from disagreeing with each other",
+   "impact": 4,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research file and data file on this branch; no page, no pull request, no contact with any community)",
+   "done_when": "both files on the branch with a source and read date on every fact; the table against #439's twelve entries and eleven links; a count of communities by kind; ledger LOCAL-INTENT updated with one line",
+   "status": "done",
+   "found_utc": "2026-12-20T00:37Z",
+   "result": "Register written: ops/research/evanston-community-register-2026-12.md and .json. 16 distinct communities with an Evanston address: 8 CMS nursing homes (read 20 Dec), 4 IDPH assisted living (19 Dec read, not re-read), 7 independent/55+ on own sites, 4 affordable senior buildings (HUD, HACC), 0 Supportive Living (HFS). Life care: IDPH publishes no current permit list; only a 2012 roster (stale). Presbyterian Homes: Westminster Place and Ten Twenty Grove. Against #439: 8 same, Alpine address differs (CMS Street vs Avenue), Westminster Place address (3200 Grant on CMS and own site vs 3131 Simpson, the Highlands AL record) and missing memory care, Ten Twenty Grove without the employer disclosure; Three Crowns link is a general visit form for all care levels (concern not confirmed); #439 leaves out the 4 affordable buildings. All 11 outside links opened. Not checked: non-Medicare licensed LTC.",
+   "deliverable": {
+    "type": "research_report",
+    "ref": "ops/research/evanston-community-register-2026-12.md"
+   },
+   "lesson": "IDPH life care permits have no public current list; a hub page cannot cite it.",
+   "done_utc": "2026-12-20T00:46Z"
   }
  ],
  "blocked": [],
@@ -37576,7 +37614,7 @@
   "picked": "none",
   "why": "Worked: search-demand lab look (Netlify referrers) empty, partnerships and distribution planned +0; stopped: no-worthwhile-work; resume: 01:00Z sweeps"
  },
- "last_verified_action": "ACQ-1430 done 2026-12-19T23:40Z: Independent agent checked 0246fa2 (PR #435): both changed sentences match the IDPH record (headless Chrome). Corrections verified.",
+ "last_verified_action": "ACQ-1433 done 2026-12-20T00:46Z: Register written: ops/research/evanston-community-register-2026-12.md and .json. 16 distinct communities with an Evanston address: 8 CMS nursing homes (read 20…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38636,9 +38674,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf9tmJk8nQexXjtXhy",
-   "utc": "2026-12-20T00:41Z",
+   "utc": "2026-12-20T00:46Z",
    "since_utc": "2026-12-20T00:41Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "deliverables": [
+    "pr:#432 c60e0ba",
+    "verification:ops/reviews/assisted-living-evanston.md",
+    "research_report:ops/research/evanston-community-register-2026-12.md"
+   ],
+   "time_s": {
+    "tasks": 304
+   },
+   "mark_utc": "2026-12-20T00:46:04Z",
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-19T20:43Z"
@@ -73902,7 +73950,8 @@
     "Independently challenge this strategy if the evidence suggests a stronger alternative."
    ],
    "means": "A reading by the session that heard him, not a rule of its own. (1) SCOPE: every senior community with an Evanston address that a public record or its own site verifies, of every kind, not only the four licensed establishments: task register:evanston-communities builds that register (research and data, no page). (2) PULL REQUEST #439 was prepared by another assistant under his account (branch codex/evanston-community-visits-review, a new page /evanston-visits/ and one link on /assisted-living-evanston/). It is held like the line D drafts: in controller/package/excluded, and nobody merges, closes, edits or rebuilds it without his word. (3) MEASUREMENT is designed, not built (ops/research/measurement-community-interest-design-2026-12-19.md): no new counted step, tag or stored field goes live without his yes; his words of 16 Dec stand. (4) UNCHANGED: the Westminster Place tour request, every disclosure text, the privacy notice, the held pages. No community is contacted. (5) A chatbot stays deferred, and so does the line of work he deferred on 19 Dec (private table).",
-   "recorded_by": "Claude, the owner's audit session of 18 and 19 Dec"
+   "recorded_by": "Claude, the owner's audit session of 18 and 19 Dec",
+   "applied": "20 Dec 2026, ESCG worker cse_014eaiSf9tmJk8nQexXjtXhy: register built (ACQ-1433, ops/research/evanston-community-register-2026-12.md and .json, with the table against #439); #432 phone layout (ACQ-1434, c60e0ba, reader-verified). The hub (ACQ-1435) waits for his four answers. #439 not touched."
   }
  ],
  "strategy": {
