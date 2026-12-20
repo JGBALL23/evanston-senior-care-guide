@@ -39256,9 +39256,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdFKtmurPEJwu6iarw",
-   "utc": "2026-12-20T19:11Z",
+   "utc": "2026-12-20T19:13Z",
    "since_utc": "2026-12-20T19:11Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "current": {
+    "what": "plan:technical",
+    "since_utc": "2026-12-20T19:13Z"
+   },
+   "time_s": {
+    "planning": 149
+   },
+   "mark_utc": "2026-12-20T19:13:29Z"
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
@@ -49514,9 +49522,9 @@
     ],
     "owner_open": 7,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-20T16:10Z",
-    "last_plan_result": "20 Dec 16:1xZ: new evidence since 12:33Z is the #442 merge (main d8b03b6, 15:30Z). Live sitemap 124 URLs, all 200; main has 133: the 9 new pages 404 live because the publish-after-merge task deploys at :31 (live.json last 19 Dec 16:31Z), not a defect. Nothing for the lane until the deploy is live; …",
-    "last_plan_run": "cse_014eaiSdE2FbEqeQPVn2kYZy"
+    "last_planned_utc": "2026-12-20T19:13Z",
+    "last_plan_result": "20 Dec 19:2xZ: new evidence since 16:10Z is the deploy of #442 (main d8b03b6). Live sitemap 133 URLs = main's 133; all 133 return 200; the 9 new pages each have a title, a canonical, a link from /guides/ and 3 inbound links. No defect, nothing passes the gate.",
+    "last_plan_run": "cse_014eaiSdFKtmurPEJwu6iarw"
    },
    {
     "id": "conversion",
@@ -49956,6 +49964,7 @@
    }
   ],
   "log": [
+   "2026-12-20T19:13Z technical +0: 20 Dec 19:2xZ: new evidence since 16:10Z is the deploy of #442 (main d8b03b6). Live sitemap 133 URLs = main's 133; all 133 return 200; the 9 new pages each hav…",
    "2026-12-20T18:16Z distribution +0: Ranked second (34 visitors). FB-LINK-POSTS is exhausted-market; the 27-29 Dec slots are ACQ-848, waiting on the supervising session's yes; DIRECTORIES reads 28…",
    "2026-12-20T18:16Z partnerships +0: Ranked first (11 visitors + 43 org replies). ACT items D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry are from 3-4 Dec and already wor…",
    "2026-12-20T17:42Z partnerships +0: 20 Dec 17:5xZ: Gmail last 24h (metadata only): 0 organization replies, 0 tour requests; 4 threads = 2 Workspace notices, 1 owner test message, 1 Search Console…",
@@ -49994,8 +50003,7 @@
    "2026-12-19T21:12Z technical +0: 19 Dec 21:2xZ: evidence = the full live crawl of all 124 sitemap URLs at 19:18Z today (all 200, one h1, self-canonical) and no deploy since; the one structural…",
    "2026-12-19T20:13Z partnerships +0: 19 Dec ~20:30Z: checked IDPH home services page today (200; no P.A. 104-0666 flyer or licence check yet), so ACQ-1401 keeps its 5 Jan date; ANSWER-TO-PLACEMENT…",
    "2026-12-19T20:13Z search +0: 19 Dec ~20:30Z: read page one for 'memory care Evanston IL' today (national directories + City Dementia Friendly page) against decision-search-map gaps 1-10: t…",
-   "2026-12-19T19:18Z build +0: 19 Dec 19:3xZ: 31 build PRs already wait unshipped (re-cut row #426 open; #429-#431 opened today); no new Search Console read, reply or merge since the 16:23Z …",
-   "2026-12-19T19:18Z search +0: 19 Dec 19:3xZ: crawled all 124 sitemap URLs live: all 200, one h1 each, self-canonical, unique titles, descriptions present except /privacy.html (privacy notic…"
+   "2026-12-19T19:18Z build +0: 19 Dec 19:3xZ: 31 build PRs already wait unshipped (re-cut row #426 open; #429-#431 opened today); no new Search Console read, reply or merge since the 16:23Z …"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -75033,7 +75041,8 @@
     "Keep existing outreach and tour notifications operational throughout the transition."
    ],
    "means": "A reading by the session that heard him, not a rule of its own. (1) GATE 5 PASSED, 17:35:47Z: one plain test message, no links, from the guide's Gmail account (its own window, /u/5/, From the Gmail address, one recipient, guard passed) to hello@evanstonseniorcareguide.com; it arrived in the domain mailbox the same second, addressed to hello@ (read through the domain account's Gmail tools). Exactly one copy in the Gmail account's Sent; no draft left. It is the owner-approved alias test, not outreach: no action in state.json. (2) PULL REQUEST #445 (branch claude/privacy-contact-hello, head 84d71ba), built by the owner's audit session because the worker's rules do not let it edit the privacy notice: the removal address under 'Asking to be removed' and in the note at the top becomes hello@; 'Last updated: 20 December 2026'; a dated change-log entry; test.js moves the date pin with a dated comment and pins the new address. All 24 suites the publish check runs pass on it, and on a scratch merge with #444 (no conflicts). It is in controller/package/excluded. It leaves excluded together with #444, in the same package, when gates 1, 2 and 5 have passed (5 has). (3) SENDER NAME 'Joseph Gonzales' (gate 4): NOT YET VERIFIED. No message has been sent from the domain address since his test of 15:39Z, which shows 'Evanston Senior Care Guide Gonzales', and the setting cannot be read: the domain account is still not signed in in the operator's Chrome profile (17:34Z). It is verified the moment it is: Settings, Accounts, 'Send mail as' shows the name, and the first sent copy is read back as the procedure says. Nothing is sent from the domain address before it. (4) THROUGHOUT THE TRANSITION: the existing outreach rounds keep leaving from the Gmail account as today, and the tour notification (its function, its environment variables, the address it is sent to) is not touched by anyone. (5) AFTER #444 AND #445 ARE BOTH LIVE: LAUNCH-CHECKLIST.md 'Standing obligations' should say that hello@ carries the notice's 30-day promise and that the Gmail account's older address still receives the tour notifications (task ACQ-1458).",
-   "recorded_by": "Claude, the owner's audit session of 18 to 20 Dec"
+   "recorded_by": "Claude, the owner's audit session of 18 to 20 Dec",
+   "applied": "20 Dec 2026 19:2xZ, worker cse_014eaiSdFKtmurPEJwu6iarw: the worker's part is (5), queued as ACQ-1458 (waiting for #444 and #445 to be live). Gates 1-5, the privacy PR #445 and the sender-name check are the supervising session's; nothing else applied here."
   },
   {
    "utc": "2026-12-20T18:29Z",
