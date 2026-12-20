@@ -609,8 +609,10 @@
    "expected_tour_acquisition_value": "The guide's public contact moves to its own domain, as the owner decided on 20 Dec; no tour effect is claimed for it.",
    "executor": "worker (package cut)",
    "done_when": "The package of 21 Dec contains #444, or its 'out' list says why not.",
-   "status": "ready",
-   "found_utc": "2026-12-20T22:20Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-20T22:20Z",
+   "not_before_utc": "2026-12-21T14:00Z",
+   "waiting_for": "The package cut of 21 Dec (window 14:00-15:00Z); the task's own DO says it is done at the next package cut, and today's package (package:20261220) is already done. Checked by cse_014eaiSbqiJYauYD3nnaCNt2 at 22:40Z on 20 Dec."
   }
  ],
  "completed": [
@@ -39567,9 +39569,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbqiJYauYD3nnaCNt2",
-   "utc": "2026-12-20T22:37Z",
+   "utc": "2026-12-20T22:38Z",
    "since_utc": "2026-12-20T22:37Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "time_s": {
+    "tasks": 56
+   },
+   "mark_utc": "2026-12-20T22:37:56Z"
   },
   "monitor": {
    "last_utc": "2026-12-20T21:00Z"
