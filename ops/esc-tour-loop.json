@@ -39031,7 +39031,12 @@
    "holder": "cse_014eaiSfGi3cycmDhDbFj63B",
    "utc": "2026-12-20T14:02Z",
    "since_utc": "2026-12-20T14:02Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "productive_min": 1,
+   "time_s": {
+    "planning": 49
+   },
+   "mark_utc": "2026-12-20T14:02:49Z"
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
@@ -49531,9 +49536,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-20T02:13Z",
-    "next_check_utc": "2026-12-20T14:13Z",
-    "last_result": "20 Dec 02:3xZ: no Search Console read newer than the 19 Dec Chrome read (already swept 14:33Z and by the 00:49Z build plan). New tonight: Netlify totals 19 Dec 06:00Z-20 Dec 02:20Z (Google 25 browser page requests); every landed page is an existing guide on main (camera-in-assisted-living-room, par…",
+    "last_checked_utc": "2026-12-20T14:02Z",
+    "next_check_utc": "2026-12-21T02:02Z",
+    "last_result": "20 Dec 14:1xZ: evidence unchanged since the 02:3xZ sweep: newest Search Console read is still 19 Dec (ops/research/gsc-2026-12-19-chrome.md, already swept); 08:58Z night monitor recorded only Google landings on existing main guides; cloud.json demand_candidates empty. No candidate with new evidence…",
     "last_added": 0
    },
    {
@@ -49735,6 +49740,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-20T14:02Z asset-gaps +0: 20 Dec 14:1xZ: evidence unchanged since the 02:3xZ sweep: newest Search Console read is still 19 Dec (ops/research/gsc-2026-12-19-chrome.md, already swept); 08…",
    "2026-12-20T13:38Z site-health +0: Clean, 20 Dec 13:4xZ: live sitemap 124 URLs all HTTP 200 with a phone agent, the same as main 544adc8's sitemap.xml (only the new #441 page, not yet merged, is…",
    "2026-12-20T13:30Z publish-ready +1: parent-refuses-help-at-home-self-neglect-illinois qualifies (publish-ready after corrections, Corrections verified 20 Dec) and is in no open PR; licensed-assis…",
    "2026-12-20T13:30Z draft-review +0: drafts 0f1e780 vs main: two guide pages not on main; licensed-assisted-living-near-evanston-idph-list (packet, corrections verified, in #384) and parent-refuse…",
@@ -49793,8 +49799,7 @@
    "2026-12-16T14:00Z publish-ready +0: 16 Dec 14:05Z: no drafts-only page exists (see draft-review), so none qualifies for packaging from drafts; every verified review PR is in package #357 or named…",
    "2026-12-16T14:00Z draft-review +0: 16 Dec 14:05Z: compared slugs in drafts' build-guides.py (head 9cf784f) with main's: no guide is on drafts and not on main (the worker builds new guides as rev…",
    "2026-12-16T03:22Z asset-gaps +0: 16 Dec 03:2xZ: no evidence newer than the 15 Dec passes: drafts unchanged since 15:50Z, Search Console still the 9 Dec read, open build PRs (#335, #339, #342, …",
-   "2026-12-16T03:16Z live-accuracy +1: 16 Dec 03:1xZ: main moved to 270e32a after the 15 Dec check, so quotecheck --all re-run: 1 new NOT FOUND, illinois-pace-program (Habitat Health locations page …",
-   "2026-12-16T02:27Z publish-ready +0: 16 Dec: no page on drafts is missing from main (78 drafts slugs all on main; younger-onset published via #340). Nothing qualifies for a publish batch."
+   "2026-12-16T03:16Z live-accuracy +1: 16 Dec 03:1xZ: main moved to 270e32a after the 15 Dec check, so quotecheck --all re-run: 1 new NOT FOUND, illinois-pace-program (Habitat Health locations page …"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
