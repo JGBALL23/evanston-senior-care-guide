@@ -39236,9 +39236,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdaiTtN4jMBj3UChRB",
-   "utc": "2026-12-20T18:11Z",
+   "utc": "2026-12-20T18:16Z",
    "since_utc": "2026-12-20T18:11Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "productive_min": 2,
+   "time_s": {
+    "lab: nothing found": 318,
+    "planning": 7
+   },
+   "mark_utc": "2026-12-20T18:16:25Z",
+   "current": {
+    "what": "plan:distribution",
+    "since_utc": "2026-12-20T18:16Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
@@ -49502,9 +49512,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-20T16:43Z",
-    "last_plan_result": "Read status open_items (none), ledger FB-LINK-POSTS (exhausted-market, reopen on a new town landing or a hook beating the old at +48h: neither present today), ACQ-848 (after-holiday slots, waiting on owner) and ACQ-1073/1402 (dated 27 Dec / 1 Jan). No new distribution evidence since the 15:27Z pass…",
-    "last_plan_run": "cse_014eaiSeySiWd1VA6hdjC1ZT"
+    "last_planned_utc": "2026-12-20T18:16Z",
+    "last_plan_result": "Ranked second (34 visitors). FB-LINK-POSTS is exhausted-market; the 27-29 Dec slots are ACQ-848, waiting on the supervising session's yes; DIRECTORIES reads 28 Dec; NEWSLETTERS parked to January closing dates. Nothing new passed the gate.",
+    "last_plan_run": "cse_014eaiSdaiTtN4jMBj3UChRB"
    },
    {
     "id": "partnerships",
@@ -49520,9 +49530,9 @@
     ],
     "owner_open": 3,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-20T17:42Z",
-    "last_plan_result": "20 Dec 17:5xZ: Gmail last 24h (metadata only): 0 organization replies, 0 tour requests; 4 threads = 2 Workspace notices, 1 owner test message, 1 Search Console mail. No ACT map item or new evidence since the 15:27Z pass; held PR #428 still waits on the owner.",
-    "last_plan_run": "cse_014eaiSc34B9u23gA28KjrnW"
+    "last_planned_utc": "2026-12-20T18:16Z",
+    "last_plan_result": "Ranked first (11 visitors + 43 org replies). ACT items D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry are from 3-4 Dec and already worked (growth.json items); stock for 21-22 Dec is full and every class gave nothing on its last search; ANSWER-TO-PLACEMENT reads 24 and 26 De…",
+    "last_plan_run": "cse_014eaiSdaiTtN4jMBj3UChRB"
    }
   ],
   "outcomes": [
@@ -49911,6 +49921,8 @@
    }
   ],
   "log": [
+   "2026-12-20T18:16Z distribution +0: Ranked second (34 visitors). FB-LINK-POSTS is exhausted-market; the 27-29 Dec slots are ACQ-848, waiting on the supervising session's yes; DIRECTORIES reads 28…",
+   "2026-12-20T18:16Z partnerships +0: Ranked first (11 visitors + 43 org replies). ACT items D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry are from 3-4 Dec and already wor…",
    "2026-12-20T17:42Z partnerships +0: 20 Dec 17:5xZ: Gmail last 24h (metadata only): 0 organization replies, 0 tour requests; 4 threads = 2 Workspace notices, 1 owner test message, 1 Search Console…",
    "2026-12-20T17:18Z build +0: 20 Dec 17:4xZ: no new public question or Search Console read since the 16:1xZ pass; build PRs #427 #429 #440 #443 wait on the next cut; DEMAND.md Open has topi…",
    "2026-12-20T17:18Z search +0: 20 Dec 17:4xZ: no Search Console read newer than 19 Dec 15:31Z (planned from at 14:28Z and 16:43Z); today's results pages for medicare senior living, fide snp …",
@@ -49948,9 +49960,7 @@
    "2026-12-19T20:13Z partnerships +0: 19 Dec ~20:30Z: checked IDPH home services page today (200; no P.A. 104-0666 flyer or licence check yet), so ACQ-1401 keeps its 5 Jan date; ANSWER-TO-PLACEMENT…",
    "2026-12-19T20:13Z search +0: 19 Dec ~20:30Z: read page one for 'memory care Evanston IL' today (national directories + City Dementia Friendly page) against decision-search-map gaps 1-10: t…",
    "2026-12-19T19:18Z build +0: 19 Dec 19:3xZ: 31 build PRs already wait unshipped (re-cut row #426 open; #429-#431 opened today); no new Search Console read, reply or merge since the 16:23Z …",
-   "2026-12-19T19:18Z search +0: 19 Dec 19:3xZ: crawled all 124 sitemap URLs live: all 200, one h1 each, self-canonical, unique titles, descriptions present except /privacy.html (privacy notic…",
-   "2026-12-19T18:13Z partnerships +0: Looked at ledger ANSWER-TO-PLACEMENT (running; reads 24 Dec PJ14, 26 Dec PJ31), PR #428 listing for the organisation that asked (open, in package path), EMAIL-…",
-   "2026-12-19T18:13Z distribution +0: Looked at outcomes --days 28 (distribution 34 visits, all Facebook), ledger FB-LINK-POSTS (exhausted-market: 29 visits in first 12 days, 5 in next 14), PJ03/PJ…"
+   "2026-12-19T19:18Z search +0: 19 Dec 19:3xZ: crawled all 124 sitemap URLs live: all 200, one h1 each, self-canonical, unique titles, descriptions present except /privacy.html (privacy notic…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -70712,14 +70722,26 @@
      "marker": null
     },
     "model": {
-     "last_utc": "2026-12-20T00:54Z",
-     "run": "cse_014eaiScoNvhEKbj5Guhy8E1",
+     "last_utc": "2026-12-20T18:16Z",
+     "run": "cse_014eaiSdaiTtN4jMBj3UChRB",
      "project": null,
-     "result": "Lab look, 20 Dec 2026 (session cse_014eaiScoNvhEKbj5Guhy8E1). Lens offered: model. Left for a question of my own, because the ledger entry MODEL says nothing further is for a worker until the owner answers question 1 in the private table (supervising session, 19 Dec). My question: what holds the business back today that a worker can move tonight without the owner? Records and commands read today: ops/research/decision-search-map.md (19 Dec read: 302 local impressions, 0 clicks); outcomes --days 28 (112 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries; Facebook 34, searc…",
+     "result": "Lab look, lens model (20 Dec 2026, worker cse_014eaiSdaiTtN4jMBj3UChRB). Owner direction of 19 Dec: acquisition first; earning research only when no acquisition work stands. Checked first: queue (27, none ready; every open item waits on a dated read 21-30 Dec, on 1 Jan 2027 or on the owner), ledger (29 entries: 13 running with read dates 21 Dec to 13 Feb, 5 needs-owner), stock (21 and 22 Dec full; every class gave nothing on its last search 13-20 Dec), and the Search Console rows in this run's payload (read of 16 Dec, older than the 19 Dec read on file; its near-page-one pages and local queri…",
      "marker": null
     }
    },
    "log": [
+    {
+     "utc": "2026-12-20T18:16Z",
+     "run": "cse_014eaiSdaiTtN4jMBj3UChRB",
+     "lens": "model",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 2,
+     "quick": true,
+     "result": "Lab look, lens model (20 Dec 2026, worker cse_014eaiSdaiTtN4jMBj3UChRB). Owner direction of 19 Dec: acquisition first; earning research only when no acquisition work stands. Checked first: queue (27, none ready; every open item waits on a dated read 21-30 Dec, on 1 Jan 2027 or on the owner), ledger (29 entries: 13 running with read dates 21 Dec to 13 Feb, 5 needs-owner), stock (21 and 22 Dec full; every class gave nothing on its last search 13-20 Dec), and the Search Console rows in this run's payload (read of 16 Dec, older than the 19 Dec read on file; its near-page-one pages and local queries were all worked already: ACQ-987, 1023, 1269, 1309, 1392). Sources read today (outside pages, through a sub-agent): flsenate.gov (Fla. Stat. 429.195), app.leg.wa.gov (RCW 18.330), azleg.gov (A.R.S. 36-446.14), oregonlegislature.gov (ORS 443), ilga.gov bill status for HB4612 (search snippets only: the host refused direct reads). Candidates weighed: (1) close the open compliance question in the private table with a comparison of states that regulate paid referral agencies: done, recorded in the private table only; (2) a new memory-care-and-Medicaid guide for 'memory care facilities that accept medicaid in illinois' (9 impressions in 28 days, statewide; SEARCH-STATEWIDE is a failed hypothesis for local families and pay-for-memory-care-illinois and illinois-supportive-living-program already answer it): not worth a page; (3) a holiday-visit page: exists (noticed-changes-in-parent-holiday-visit); (4) new outreach classes (podiatry, dental, driver rehabilitation): part of the practices class that gave nothing on 14 Dec, and EMAIL-OFFER is a failed hypothesis. Verdict: one private-table update for the attorney question; nothing to build on the site or for the operator today."
+    },
     {
      "utc": "2026-12-20T17:43Z",
      "run": "cse_014eaiSc34B9u23gA28KjrnW",
@@ -71453,20 +71475,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lab look, calendar lens, own question (the first hard cold: can a parent stay home alone), 18 Dec 2026 13:01-13:17Z. Sources read today: cedaorg.net/bills (LIHEAP 2026-27 priority from 1 Oct for age 60+, call centre); dceo.illinois.gov LIHEAP pages and state-plan results; cityofevanston.org and its govdelivery bulletins, Patch, Daily Northwestern, Evanstonian (warming notices: latest Jan-Feb 2026, none for Dec 2026 yet); law.cornell.edu / ilga.gov 83 Ill. Adm. Code 280.135 (1 Dec-31 Mar); duckduckgo.com autocomplete (heating assistance for seniors; dangers of cold weather for seniors; when aging parents can't live alone); icc.illinois.gov (500) and nia.nih.gov (405) unreadable. Candidates: (1) operator post on a City warming notice: already banked as P-WINTER with a weather trigger; nothing new. (2) the winter page itself: the step that reaches families soonest; queued to the drafts routine via DEMAND.md (b54920f, task ACQ-1236). (3) a snow-help organisations channel: already in growth.json (em-1215n13, TeenLink). Verdict: no new strategy; the look moved ACQ-1236 to a DEMAND entry with accepted evidence; nothing else worth building now."
-    },
-    {
-     "utc": "2026-12-18T01:19Z",
-     "run": "cse_014eaiScAxgJM2DEpqHjaG4Q",
-     "lens": "seekers",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1311",
-      "task:ACQ-1310"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens seekers, 18 Dec 2026 (cse_014eaiScAxgJM2DEpqHjaG4Q). Searches run today the way a family near Evanston would ('Evanston senior living holiday events December 2026 families caregivers workshop'; 'mom fell needs assisted living Evanston where to start'). Results: directories (caring.com, aplaceformom, seniorliving.org, seniorly, care.com) dominate the decision search; no family guide shows. Local venues found: the CJE Care Collective dementia-caregiver social hour at Evanston Public Library (next 26 Jan 2027, then 23 Mar 2027); a monthly dementia caregiver group listed at a senior community; EPL's community-organizations directory. Checked against our records: cje.net and epl.org domain hashes are already in ops/state.json (contacted), and the EPL directory was handled in pj23-directory-map (11 Dec) and growth.json. The NWS active alerts for Cook/Lake show no winter event today, so the banked winter posts wait. Candidates weighed: (1) a January caregiver-group mention via CJE (rejected: one email per organisation, already written to); (2) a directory listing push (rejected: done 11 Dec, measure first); (3) a new page for 'fell, now what' (rejected: parent-keeps-falling-at-home-illinois and hospital-discharge pages exist; the stroke guide built this session covers the rehab-to-placement step). Nothing new built in the lab; this session's built work is the stroke guide (ACQ-1311, branch claude/guide-stroke-assisted-living-illinois) and the transportation research (ACQ-1310)."
     }
    ],
    "lenses": [
@@ -71617,9 +71625,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 3,
-    "empty_minutes": 0,
-    "last_utc": "2026-12-20T17:43Z",
+    "empty_streak": 4,
+    "empty_minutes": 2,
+    "last_utc": "2026-12-20T18:16Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
