@@ -579,24 +579,6 @@
    "executor": "worker (draft review pull request, excluded from the package); the owner answers after seeing the page",
    "done_when": "draft pull request open and excluded, ops/reviews/owner note written",
    "found_utc": "2026-12-20T00:37Z"
-  },
-  {
-   "id": "ACQ-1439",
-   "task": "Refresh PR #384 again (GitHub mergeable_state dirty, read 20 Dec 08:5xZ, after package #424 was merged on 19 Dec): in a clone, check out its branch, git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by running python build-guides.py, an append-only collision in build-guides.py by the SOURCES-LIST UNION of ANNEX monitor d; then the checks and a push without force; any other source conflict goes under OUT in the next package. #384 stays out of packages until Joseph answers its line; this only keeps it mergeable.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "priority": 1,
-   "key": "refresh-pr:384",
-   "evidence": "gh api pulls/384 20 Dec 08:5xZ: open, mergeable_state dirty (it was refreshed clean on 19 Dec by ACQ-1364; #424 merged since).",
-   "expected_tour_acquisition_value": "Keeps a built page mergeable so Joseph can ship it with one click once he answers.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "PR #384 shows mergeable_state clean after a non-force push with the checks passing, or the colliding source change is named for OUT in the next package.",
-   "status": "ready",
-   "found_utc": "2026-12-20T08:58Z"
   }
  ],
  "completed": [
@@ -37699,6 +37681,31 @@
    },
    "done_utc": "2026-12-20T00:53Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1439",
+   "task": "Refresh PR #384 again (GitHub mergeable_state dirty, read 20 Dec 08:5xZ, after package #424 was merged on 19 Dec): in a clone, check out its branch, git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by running python build-guides.py, an append-only collision in build-guides.py by the SOURCES-LIST UNION of ANNEX monitor d; then the checks and a push without force; any other source conflict goes under OUT in the next package. #384 stays out of packages until Joseph answers its line; this only keeps it mergeable.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "key": "refresh-pr:384",
+   "evidence": "gh api pulls/384 20 Dec 08:5xZ: open, mergeable_state dirty (it was refreshed clean on 19 Dec by ACQ-1364; #424 merged since).",
+   "expected_tour_acquisition_value": "Keeps a built page mergeable so Joseph can ship it with one click once he answers.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "PR #384 shows mergeable_state clean after a non-force push with the checks passing, or the colliding source change is named for OUT in the next package.",
+   "status": "done",
+   "found_utc": "2026-12-20T08:58Z",
+   "result": "PR #384 refreshed: merged origin/main into claude/publish-batch-20261217-1 (commit 7adfc17). Only conflict was the built _dist/guides/index.html, resolved by rerunning build-guides.py (125 URLs). Checks: test.js 837/837 passed; check-guides.js 9743 passed, 0 failed; check-mobile-nav.py skipped (websockets not installed); check-citations.sh 6 dead = 5x 403 bot blocks + 1 connection failure on hosts already cited on main (truleeevanston.com x2, nssc.org, legalaidchicago.org, medicaid.gov, mortongroveil.org), not introduced by this merge. Non-force push; GitHub reads mergeable_state clean 20 Dec. #384 stays out of packages until Joseph answers its line.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#384 @ 7adfc17"
+   },
+   "done_utc": "2026-12-20T12:16Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -37709,7 +37716,7 @@
   "picked": "ACQ-1439 ready (added)",
   "why": "Worked: night monitor (site ok, 0 tour requests, 0 new replies; #384 dirty again -> ACQ-1439 queued); stopped: no-worthwhile-work; resume: 12:00Z window opens"
  },
- "last_verified_action": "ACQ-1438 done 2026-12-20T00:53Z: Read 20 Dec 2026: IDPH's Life Care Facilities Program page links a PDF labelled 'Permit Holder Application (External Use)' whose own title is 'Life Care Facili…",
+ "last_verified_action": "ACQ-1439 done 2026-12-20T12:16Z: PR #384 refreshed: merged origin/main into claude/publish-batch-20261217-1 (commit 7adfc17). Only conflict was the built _dist/guides/index.html, resolved by r…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38769,9 +38776,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSew7ZzrT2xtDGvSWV5",
-   "utc": "2026-12-20T12:11Z",
+   "utc": "2026-12-20T12:16Z",
    "since_utc": "2026-12-20T12:11Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "productive_min": 5,
+   "deliverables": [
+    "pr:#384 @ 7adfc17"
+   ],
+   "time_s": {
+    "tasks": 348
+   },
+   "mark_utc": "2026-12-20T12:16:48Z"
   },
   "monitor": {
    "last_utc": "2026-12-20T08:58Z"
