@@ -579,6 +579,24 @@
    "executor": "worker (draft review pull request, excluded from the package); the owner answers after seeing the page",
    "done_when": "draft pull request open and excluded, ops/reviews/owner note written",
    "found_utc": "2026-12-20T00:37Z"
+  },
+  {
+   "id": "ACQ-1439",
+   "task": "Refresh PR #384 again (GitHub mergeable_state dirty, read 20 Dec 08:5xZ, after package #424 was merged on 19 Dec): in a clone, check out its branch, git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by running python build-guides.py, an append-only collision in build-guides.py by the SOURCES-LIST UNION of ANNEX monitor d; then the checks and a push without force; any other source conflict goes under OUT in the next package. #384 stays out of packages until Joseph answers its line; this only keeps it mergeable.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "key": "refresh-pr:384",
+   "evidence": "gh api pulls/384 20 Dec 08:5xZ: open, mergeable_state dirty (it was refreshed clean on 19 Dec by ACQ-1364; #424 merged since).",
+   "expected_tour_acquisition_value": "Keeps a built page mergeable so Joseph can ship it with one click once he answers.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "PR #384 shows mergeable_state clean after a non-force push with the checks passing, or the colliding source change is named for OUT in the next package.",
+   "status": "ready",
+   "found_utc": "2026-12-20T08:58Z"
   }
  ],
  "completed": [
@@ -38751,12 +38769,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc9xQVFP5J7mzskR6u",
-   "utc": "2026-12-20T08:57Z",
+   "utc": "2026-12-20T08:58Z",
    "since_utc": "2026-12-20T08:57Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "time_s": {
+    "monitor": 74
+   },
+   "mark_utc": "2026-12-20T08:58:14Z"
   },
   "monitor": {
-   "last_utc": "2026-12-20T03:43Z"
+   "last_utc": "2026-12-20T08:58Z"
   },
   "sessions": [
    {
@@ -48652,14 +48674,6 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     397,
-     398,
-     404,
-     416,
-     417,
-     420,
-     421,
-     422,
      427,
      429,
      431
@@ -48717,11 +48731,6 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     400,
-     405,
-     406,
-     394,
-     414,
      418,
      432,
      433,
@@ -48748,8 +48757,6 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      307,
-     395,
-     423,
      426,
      430
     ],
