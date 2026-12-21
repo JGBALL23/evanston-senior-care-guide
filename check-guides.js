@@ -470,9 +470,15 @@ check("Evanston section: the example sits right after the starting-price paragra
    IDPH's lookup, so the state's list page names Trulee Evanston as one row
    of four. Still exactly these two guides, and never the guides index or
    the home page. */
-check("only the cost guide and the state's licensed list name Trulee Evanston",
+/* 19 Dec 2026 (ESCG worker ACQ-1398, Line D review 2, draft review pull
+   request): the Evanston memory care page names Trulee Evanston as one of
+   the three establishments whose IDPH record shows an Alzheimer's Special
+   Care Program. Still an exact list, now of three guides; the guides index
+   and the home page still may not name it. The owner's merge is the
+   approval; to drop it, restore the two-guide list. */
+check("only the cost guide, the state's licensed list and the Evanston memory care page name Trulee Evanston",
   SLUGS.filter((s) => /trulee/i.test(page[s])).sort().join(",") ===
-    "assisted-living-cost-illinois,licensed-assisted-living-evanston-idph-list" &&
+    "assisted-living-cost-illinois,licensed-assisted-living-evanston-idph-list,memory-care-evanston" &&
   !/trulee/i.test(indexPage) && !/trulee/i.test(read(path.join(DIST, "index.html"))));
 check("Evanston section: says no Evanston median is published",
   evLc.indexOf("no survey we know of publishes an assisted living median for evanston") !== -1);
