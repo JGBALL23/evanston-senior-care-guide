@@ -2175,13 +2175,13 @@
     ],
     "domain_live_check": {
       "passed": true,
-      "at_utc": "2026-12-21T04:45Z",
+      "at_utc": "2026-12-21T05:05Z",
       "from_sha256_16": "a9324ba44ae615b1",
       "account_index": 8,
       "name": "Joseph Gonzales: Settings, Accounts lists ONE 'Send mail as' identity, the domain address under that name (gate 4 read back; nothing changed)",
       "signature_new": "his signature 'ESCG · Care guide' is chosen for new emails (read only, unchanged)",
       "signature_reply": "his signature 'ESCG · Replies' is chosen for replies, inserted before quoted text without the '--' line (read only, unchanged)",
-      "new_email": "compose link on /mail/u/8/ (dry run, never sent): Gmail puts no signature into a window opened by the link: SIGNATURE CHECK OK (no signature present), GUARD OK; with his signature then inserted by hand (the real Gmail markup: one block, one image, three tables, under the P.S.): SIGNATURE CHECK OK (signature removed), GUARD OK, the body exactly the prepared text with the P.S. last. Found and fixed: the window's hidden from field is EMPTY in a one-identity account, so the guard's sender check now accepts empty for the domain address only. Draft discarded with the Discard button (a scripted click does not close Gmail's full-window compose); none left.",
+      "new_email": "compose link on /mail/u/8/ (dry run, never sent): Gmail puts no signature into a window opened by the link: SIGNATURE CHECK OK (no signature present), GUARD OK; with his signature then inserted by hand (the real Gmail markup: one block, one image, three tables, under the P.S.): SIGNATURE CHECK OK (signature removed), GUARD OK, the body exactly the prepared text with the P.S. last. Found and fixed: the window's hidden from field is EMPTY in a one-identity account, so the guard's sender check now accepts empty for the domain address only. Draft discarded with the Discard button (a scripted click does not close Gmail's full-window compose); none left. Then (05:0xZ) the send step a domain batch now uses was checked in the same window, dry: FOCUS OK (the cursor in the message box, the body unchanged), and the window's Send button reads 'Send (Ctrl-Enter)'; no key was pressed; discarded, none left.",
       "reply": "reply box on his own test thread of 20 Dec 15:39Z (dry run, never sent): his reply signature was in the box; pretype: REPLY BOX READY (signature removed); one test line typed; Gmail puts an empty line back under typed text, so presend now removes it: NO SIGNATURE IN THE REPLY (1 empty line removed), the box holds exactly the typed line; trimmed content opened: no signature outside the quoted mail. Discarded; none left.",
       "sent": "nothing: the domain mailbox's Sent holds only his own test of 20 Dec 15:39Z, and the Gmail account received nothing new from the domain address",
       "by": "the owner's audit session, at his request of 20 Dec 22:20 Chicago ('I'm signed in now. Run the live verification immediately ... Send nothing during testing.')"

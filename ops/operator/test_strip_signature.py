@@ -179,9 +179,9 @@ if os.environ.get('SIG_FILE'):
 kinds = []
 for a in acts:
     t = a['input'].get('text', '')
-    kinds.append('SIG' if 'SIGNATURE CHECK OK' in t else 'GUARD' if 'GUARD OK' in t else 'SEND' if a['input'].get('action') == 'left_click' else a['name'])
-order_ok = all(kinds[i - 2:i] == ['SIG', 'GUARD'] for i, k in enumerate(kinds) if k == 'SEND') and kinds.count('SEND') == 3
-print(('PASS' if order_ok else 'FAIL') + ' batch order: every Send click comes right after the removal step and the guard (' + ' '.join(kinds[:7]) + ' ...)')
+    kinds.append('SIG' if 'SIGNATURE CHECK OK' in t else 'GUARD' if 'GUARD OK' in t else 'FOCUS' if 'FOCUS OK' in t else 'SEND' if a['input'].get('action') in ('left_click', 'key') else a['name'])
+order_ok = all(kinds[i - 3:i] == ['SIG', 'GUARD', 'FOCUS'] for i, k in enumerate(kinds) if k == 'SEND') and kinds.count('SEND') == 3 and not any(a['input'].get('action') == 'left_click' for a in acts)
+print(('PASS' if order_ok else 'FAIL') + ' batch order: every send (ctrl+Return, no screen coordinates) comes right after the removal step, the guard and the focus step (' + ' '.join(kinds[:8]) + ' ...)')
 fails += 0 if order_ok else 1
 print('OVERALL: ' + ('ALL PASS' if not fails else '%d FAILED' % fails))
 sys.exit(1 if fails else 0)

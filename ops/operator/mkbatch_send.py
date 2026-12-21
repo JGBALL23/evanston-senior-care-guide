@@ -57,6 +57,11 @@ DISCARD=("(() => { const d = Array.from(document.querySelectorAll('[role=\"butto
          "if (d.length !== 1) return 'DRY RUN, NOTHING SENT. Discard button not found (' + d.length + '): discard the draft by hand, or delete it through the domain account tools';\n"
          "for (const t of ['mousedown', 'mouseup', 'click']) d[0].dispatchEvent(new MouseEvent(t, {bubbles: true, cancelable: true, view: window}));\n"
          "return 'DRY RUN, NOTHING SENT. Draft discarded'; })()")
+FOCUS=("(() => { const bs = Array.from(document.querySelectorAll('div[aria-label=\"Message Body\"]'));\n"
+       "if (bs.length !== 1) throw new Error('FOCUS: ' + bs.length + ' message boxes; send blocked'); const b = bs[0]; b.focus();\n"
+       "const r = document.createRange(); r.selectNodeContents(b); r.collapse(false); const s = window.getSelection(); s.removeAllRanges(); s.addRange(r);\n"
+       "if (!(document.activeElement === b || b.contains(document.activeElement))) throw new Error('FOCUS: the message box did not take the cursor; send blocked');\n"
+       "return 'FOCUS OK: cursor in the message box'; })()")
 CLOSED=("(() => 'DRY RUN, NOTHING SENT. Now check the domain account\\'s drafts (list_drafts): delete a draft \"' + "
         "document.querySelector('input[name=\"subjectbox\"]')?.value + '\" if it is still listed (Gmail\\'s full-window compose stays on screen after a discard)')()")
 items={it['tag']:it for it in json.load(open(os.environ.get('ITEMS','/tmp/r1/round1.json')))}
@@ -88,12 +93,19 @@ for i,tag in enumerate(tags):
     if FROM!=GMAIL:
         acts.append({"name":"javascript_tool","input":{"action":"javascript_exec","tabId":TAB,"text":sigstep(it)}})
     acts.append({"name":"javascript_tool","input":{"action":"javascript_exec","tabId":TAB,"text":guard(it, nolink=(it.get('version')=='D'))}})
+    if FROM!=GMAIL:
+        # the domain account's compose window is sent with Gmail's own key (ctrl+Return, as the operator's send kit does),
+        # not with screen coordinates measured in the Gmail account's window; the step puts the cursor in the message box
+        acts.append({"name":"javascript_tool","input":{"action":"javascript_exec","tabId":TAB,"text":FOCUS}})
     if DRY:
         acts.append({"name":"javascript_tool","input":{"action":"javascript_exec","tabId":TAB,"text":DISCARD}})
         acts.append({"name":"computer","input":{"action":"wait","duration":3,"tabId":TAB}})
         acts.append({"name":"javascript_tool","input":{"action":"javascript_exec","tabId":TAB,"text":CLOSED}})
         continue
-    acts.append({"name":"computer","input":{"action":"left_click","coordinate":[560,374],"tabId":TAB,"action_summary":"Sends the email "+tag+" to "+it['to']+("" if FROM==GMAIL else " from "+FROM)}})
+    if FROM==GMAIL:
+        acts.append({"name":"computer","input":{"action":"left_click","coordinate":[560,374],"tabId":TAB,"action_summary":"Sends the email "+tag+" to "+it['to']+("" if FROM==GMAIL else " from "+FROM)}})
+    else:
+        acts.append({"name":"computer","input":{"action":"key","text":"ctrl+Return","tabId":TAB,"action_summary":"Sends the email "+tag+" to "+it['to']+" from "+FROM}})
     acts.append({"name":"computer","input":{"action":"wait","duration":7,"tabId":TAB}})
     acts.append({"name":"javascript_tool","input":{"action":"javascript_exec","tabId":TAB,"text":SENT}})
 bd=os.path.join(os.path.dirname(os.environ.get('ITEMS','/tmp/r1/round1.json')),'batches'); os.makedirs(bd,exist_ok=True)
