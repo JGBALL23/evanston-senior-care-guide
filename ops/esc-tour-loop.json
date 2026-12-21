@@ -560,23 +560,6 @@
    "executor": "worker (one documentation pull request in a package)",
    "done_when": "the checklist says which address carries which duty, after both are live",
    "found_utc": "2026-12-20T17:47Z"
-  },
-  {
-   "id": "ACQ-1468",
-   "key": "package-444-hello-20261220",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "supervisor",
-   "priority": 1,
-   "task": "THE HELLO@ CONTACT LINE GOES INTO THE NEXT PACKAGE (supervising session, 20 Dec 2026). Gates 1, 2 and 5 of ops/operator/sender-transition.md are recorded as passed (the operator reads the domain mailbox, 19:27Z; the worker reads it, 19:42Z; a message to hello@ arrived, 17:35:47Z), so #444 is out of controller/package/excluded (owner_decisions 2026-12-20T16:43Z: 'Use hello@evanstonseniorcareguide.com as the public contact address once alias delivery is verified.'). DO at the next package cut: carry #444 like any ready review pull request (refresh on main, rebuild, every suite; the word HELD in its title no longer applies), and name it in line 1 of owner_review_needed in one plain sentence (the contact address in every page footer and on the sourcing page becomes hello@). DO NOT carry #445: it changes the privacy notice, it stays on the excluded list only so that no cut holds it, and the supervising session merges it as its own pull request right after the package (the owner's words of 17:32Z: 'a separate held pull request'). ACQ-1458 follows once both are live.",
-   "evidence": "ops/state.json due.sender_transition (the gates as read at 22:06Z on 20 Dec); owner_decisions 2026-12-20T16:43Z and 2026-12-20T17:32Z with their 'means' and 'applied'; controller/package/released_1220.",
-   "expected_tour_acquisition_value": "The guide's public contact moves to its own domain, as the owner decided on 20 Dec; no tour effect is claimed for it.",
-   "executor": "worker (package cut)",
-   "done_when": "The package of 21 Dec contains #444, or its 'out' list says why not.",
-   "status": "waiting_on_data",
-   "found_utc": "2026-12-20T22:20Z",
-   "not_before_utc": "2026-12-21T14:00Z",
-   "waiting_for": "The package cut of 21 Dec (window 14:00-15:00Z); the task's own DO says it is done at the next package cut, and today's package (package:20261220) is already done. Checked by cse_014eaiSbqiJYauYD3nnaCNt2 at 22:40Z on 20 Dec."
   }
  ],
  "completed": [
@@ -38668,6 +38651,52 @@
    "sources": "ops/reviews/recut-row-20261221.md",
    "done_utc": "2026-12-21T12:48Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1479",
+   "task": "Cut the daily package",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "package:20261221",
+   "priority": 1,
+   "evidence": "daily package rule",
+   "expected_tour_acquisition_value": "one approval a day puts finished work in front of families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
+   "status": "done",
+   "found_utc": "2026-12-21T14:00Z",
+   "result": "Package PR #449 (branch claude/package-20261221, head 8d409fe6, cut from main d8b03b67 at 14:06Z) holds #446 (winter heat guide, batch), #443 (IDHS TTY correction), #444 (hello@ public contact; #445 left to the supervising session as ACQ-1468 says), #447 (renter's lease guide) and #448 (re-cut row of #429 and #440). Merges: build-guides.py sources-list union where #447 and #448 met #446 (pure additions), built files rebuilt. Checks: build clean, sitemap 137 URLs, test.js 837/837, check-guides 10664/0, paying_nav 1046494/0, 10 .mjs and 10 .py suites pass, direct_inquiry_consistency 29/29. OUT: #427 (ACQ-1448). controller/package, publish open_prs and owner_review_needed line 1 rewritten.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #449"
+   },
+   "done_utc": "2026-12-21T14:00Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-1468",
+   "key": "package-444-hello-20261220",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "supervisor",
+   "priority": 1,
+   "task": "THE HELLO@ CONTACT LINE GOES INTO THE NEXT PACKAGE (supervising session, 20 Dec 2026). Gates 1, 2 and 5 of ops/operator/sender-transition.md are recorded as passed (the operator reads the domain mailbox, 19:27Z; the worker reads it, 19:42Z; a message to hello@ arrived, 17:35:47Z), so #444 is out of controller/package/excluded (owner_decisions 2026-12-20T16:43Z: 'Use hello@evanstonseniorcareguide.com as the public contact address once alias delivery is verified.'). DO at the next package cut: carry #444 like any ready review pull request (refresh on main, rebuild, every suite; the word HELD in its title no longer applies), and name it in line 1 of owner_review_needed in one plain sentence (the contact address in every page footer and on the sourcing page becomes hello@). DO NOT carry #445: it changes the privacy notice, it stays on the excluded list only so that no cut holds it, and the supervising session merges it as its own pull request right after the package (the owner's words of 17:32Z: 'a separate held pull request'). ACQ-1458 follows once both are live.",
+   "evidence": "ops/state.json due.sender_transition (the gates as read at 22:06Z on 20 Dec); owner_decisions 2026-12-20T16:43Z and 2026-12-20T17:32Z with their 'means' and 'applied'; controller/package/released_1220.",
+   "expected_tour_acquisition_value": "The guide's public contact moves to its own domain, as the owner decided on 20 Dec; no tour effect is claimed for it.",
+   "executor": "worker (package cut)",
+   "done_when": "The package of 21 Dec contains #444, or its 'out' list says why not.",
+   "status": "done",
+   "found_utc": "2026-12-20T22:20Z",
+   "not_before_utc": "2026-12-21T14:00Z",
+   "waiting_for": "The package cut of 21 Dec (window 14:00-15:00Z); the task's own DO says it is done at the next package cut, and today's package (package:20261220) is already done. Checked by cse_014eaiSbqiJYauYD3nnaCNt2 at 22:40Z on 20 Dec.",
+   "result": "#444 is in package #449 (refreshed on main d8b03b67 with the other four, every suite passing) and named in line 1 of owner_review_needed; #445 stays on the excluded list for the supervising session's separate merge.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #449"
+   },
+   "done_utc": "2026-12-21T14:00Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -38678,7 +38707,7 @@
   "picked": "none from queue; sweep operator-next +0; plan search +0; lab assumptions built packet",
   "why": "Worked: X15 gate read (1 reply in ~41) and 27 holiday follow-ups rewritten to variant B for today's block; stopped: no-worthwhile-work until 13:00Z work; resume: 13:00Z project step"
  },
- "last_verified_action": "ACQ-1451 done 2026-12-21T12:48Z: Re-cut row on main d8b03b67: branch claude/recut-row-20261221, review PR #448 (one commit per old PR: 6070b455 for #429, f848f19f for #440). Only list entries …",
+ "last_verified_action": "ACQ-1468 done 2026-12-21T14:00Z: #444 is in package #449 (refreshed on main d8b03b67 with the other four, every suite passing) and named in line 1 of owner_review_needed; #445 stays on the exc…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -38713,7 +38742,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE: nothing to merge. The package of 20 Dec (#442: nine new guides and eight corrections) was merged by the supervising session at 15:30Z and is live since 16:31Z. Left out and not yours to do: #427 (a test decision, given to the worker), #429 and #440 (next cut).",
+  "PACKAGE 21 Dec (one merge, 5 minutes): merge #449. It holds four new guides (winter heat help at home, #446; a parent's Evanston lease and a move into care, #447; who pays a free senior living adviser and the Northbrook who-to-call page, #448, the re-cut of #429 and #440, which waited since 19 and 20 Dec), one live correction (an IDHS TTY number, #443) and the hello@ contact address in every page footer and on the sourcing page (#444, your decision of 20 Dec; the privacy notice's address, #445, is merged separately by the supervising session). Every suite passes. After the merge nothing else is needed: the publish task puts it live and notifies you. Left out: #427 (a test decision, ACQ-1448).",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "C. Tag by arrival channel (a) the two tour-form views and (b) the payment tool's start and finish: the tour-form beacons and the payment tool beacons get the same ?s=<channel> the other tour-path beacons already carry, so each can be read by the post or email that brought the family (the goal's number 2). Yes = the code of C (ACQ-1009: two app.js beacon calls, two test.js tracking lines re-pinned; built and passing 13 Dec) and of #307 (paying-nav.js; left out of today's package because the privacy notice would otherwise be untrue), plus ONE changed sentence in the privacy notice's list ('How visits are counted'), which would then read word for word: “The same one-word note of how you arrived is also attached when you start the questions, open the tour questions, click the tour checklist link, finish the questions, open the tour-inquiry form, submit the form, start or finish the payment navigator, or click through to Westminster Place.” Nothing else in the notice changes; no new data, no cookie, no field or consent change. 1 minute. Tried: every other tour-path step is already tagged; stopped by: what the privacy notice says is yours. Checked 15 Dec (ACQ-1076): with C, every tour-path step carries the note; nothing else needs a change to the notice.",
   "D. THE COMMUNITY PAGES, PREPARED FOR YOUR REVIEW (your words of 19 Dec: 'Prepare the widened Line D community comparison pages for my review before publication.'). All are drafts, none is published, and each stays out of every package until you say yes to it by name: #432 the four licensed Evanston establishments side by side on /assisted-living-evanston/; #433 memory care in Evanston; #434 the eight Evanston nursing homes with Medicare's record; #435 and #436 a record page by community name (Highlands at Westminster Place; Trulee Evanston); #437 what each community publishes about price; #438 life plan communities in Evanston; and the two older ones, #418 and #384. #439 (prepared by another assistant under your account) is held the same way: nobody merges, closes or edits it without your word. Each draft has a one-screen note with your choices in ops/reviews/owner/. The page of all communities (ACQ-1435) waits for your answers: its design (#439's cards built from the verified register, or #439 as it is); what a page says where it names Ten Twenty Grove; whether clicks to each community's own site are counted (one new line in the privacy notice); the referrer header; approval once per template instead of once per page; a community's name in a page's address and heading. One fact for #433 and #435: Westminster Place's own page (read 20 Dec) places its memory care in the Foster Pavilion of the McGaw Care Center; with your word the pages can say that instead of 'ask which license covers it'. CHECKED 20 Dec by the supervising session: every record cell of #432, #433, #435, #436, #418 and #384 against the State's lookup, #434's eight nursing homes against CMS's own data, and every quotation and dollar figure of #432, #437 and #438 against the communities' own pages: all match, nothing to correct. Recommendation: yes page by page, the license-status row left out of the first set. About 20 minutes for the set. The audit's question that goes with it: do record and comparison pages count against your daily limit on new pages once you have approved their template? Recommendation: no; each still passes the daily review before it publishes, every State-record cell matched by the supervising session's own read. Stopped by: what your site says about your employer and its neighbours is yours.",
@@ -39755,20 +39784,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScGdVRgf1eRJBqVwy2",
-   "utc": "2026-12-21T13:44Z",
+   "utc": "2026-12-21T14:00Z",
    "since_utc": "2026-12-21T12:41Z",
    "stock_ready_start": 106,
    "time_s": {
     "planning": 2769,
-    "tasks": 341,
+    "tasks": 1307,
     "projects": 707
    },
-   "mark_utc": "2026-12-21T13:44:37Z",
-   "productive_min": 6,
+   "mark_utc": "2026-12-21T14:00:43Z",
+   "productive_min": 8,
    "deliverables": [
     "pr:PR #448",
     "pr:PR #448",
-    "project:PJ15 measure"
+    "project:PJ15 measure",
+    "publish_pr:PR #449",
+    "publish_pr:PR #449"
    ]
   },
   "monitor": {
@@ -49863,63 +49894,52 @@
     "note": "each old pull request got a comment naming its replacement; branches are kept"
    },
    "excluded_why_1219": "#428 (the Elderwerks listing on six who-to-call pages) waits for the owner's yes. The supervising session offered the listing in its email of 19 Dec before he had decided; his rule for conversations with organisations leaves a listing to him (disclosure policy, section 10: nothing is promised unless already decided by the owner). #428 is one commit on top of #427: CUT THE PACKAGE FROM #427 (the re-cut row with #423); #428 stays open on top of it and goes into the next package after his yes. Recorded 2026-12-19T22:10Z.",
-   "pr": 442,
-   "branch": "claude/package-20261220",
-   "head": "db433fb1",
-   "cut_utc": "2026-12-20T14:01Z",
+   "pr": 449,
+   "branch": "claude/package-20261221",
+   "head": "8d409fe6",
+   "cut_utc": "2026-12-21T14:06Z",
    "contains": [
-    426,
-    394,
-    395,
-    397,
-    398,
-    400,
-    404,
-    405,
-    406,
-    414,
-    416,
-    417,
-    420,
-    421,
-    422,
-    430,
-    431,
-    441
+    446,
+    443,
+    444,
+    447,
+    448
    ],
    "batch": 446,
    "accuracy": null,
    "out": [
     {
      "n": 427,
-     "why": "with it merged, tools/test_who_to_call_pdf.py fails: the page quotes the IDPH form as 800-252-4343 while the sheet prints 1-800-252-4343, and the test compares the strings as written; fixing it needs a test change (ACQ-1448, supervising session)"
+     "why": "with it merged, tools/test_who_to_call_pdf.py fails on how the IDPH form number is written (ACQ-1448, blocked on a test decision)"
     }
    ],
    "previous": {
-    "pr": 424,
-    "branch": "claude/package-20261219",
-    "head": "05cfdd28",
-    "cut_utc": "2026-12-19T14:01Z",
+    "pr": 442,
+    "branch": "claude/package-20261220",
+    "head": "db433fb1",
+    "cut_utc": "2026-12-20T14:01Z",
     "contains": [
-     393,
-     396,
-     399,
-     401,
-     402,
-     403,
-     407,
-     408,
-     409,
-     410,
-     411,
-     412,
-     413,
-     415,
-     419
+     426,
+     394,
+     395,
+     397,
+     398,
+     400,
+     404,
+     405,
+     406,
+     414,
+     416,
+     417,
+     420,
+     421,
+     422,
+     430,
+     431,
+     441
     ],
-    "merged_utc": "2026-12-19T15:20Z"
+    "merged_utc": "2026-12-20T15:30Z"
    },
-   "merged_utc": "2026-12-20T15:30Z",
    "released_1220": "#444 (hello@ as the public contact in every page footer and on the sourcing page) left the excluded list at 2026-12-20T22:20Z: gates 1 (19:27Z), 2 (19:42Z) and 5 (17:35:47Z) of ops/operator/sender-transition.md are recorded as passed (owner_decisions 2026-12-20T16:43Z). It goes into the next cut (queue task with the key package-444-hello-20261220). #445 (the privacy notice's removal address; the audit's branch claude/privacy-contact-hello) is released by the same gates (owner_decisions 2026-12-20T17:32Z) but STAYS ON THE EXCLUDED LIST so that no cut carries it: the supervising session merges it as its own pull request right after the package of 21 Dec, in the same publish. #445's head is 963d312c since 2026-12-20T22:24Z: one commit of the supervising session, in which the dated note in the page's source says 'the earlier Gmail address' instead of spelling it; the visible notice is unchanged, staged/privacy.html and _dist/privacy.html are byte-identical and node test.js passes 838 of 838. A 'hold 445' of the owner, or #445 closed by him, before the day block of 21 Dec stops the merge."
   },
   "next_discovery": "Window opens 12:00Z: project step 13:00Z, sweeps draft-review/publish-ready 13:12Z, package cut 14:00Z, recuts of #429/#440. Waiting on Joseph or the supervisor: ACQ-848, ACQ-1009, ACQ-1435.",
@@ -50143,7 +50163,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     446
+     449
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
