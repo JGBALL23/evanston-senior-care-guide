@@ -39569,9 +39569,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSegGMGUi6KyzmY28ta",
-   "utc": "2026-12-21T01:11Z",
+   "utc": "2026-12-21T01:12Z",
    "since_utc": "2026-12-21T01:11Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "time_s": {
+    "planning": 112
+   },
+   "mark_utc": "2026-12-21T01:12:52Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-20T21:00Z"
@@ -50430,10 +50435,10 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-20T13:30Z",
-    "next_check_utc": "2026-12-21T01:30Z",
-    "last_result": "parent-refuses-help-at-home-self-neglect-illinois qualifies (publish-ready after corrections, Corrections verified 20 Dec) and is in no open PR; licensed-assisted-living-near-evanston-idph-list stays in #384 held for line D. One publish-batch task added.",
-    "last_added": 1
+    "last_checked_utc": "2026-12-21T01:12Z",
+    "next_check_utc": "2026-12-21T13:12Z",
+    "last_result": "Qualifying pages: parent-home-alone-winter-heat-illinois is in open PR #446 (clean, ported from drafts 4303290 = drafts head, unchanged since); idph-list stays in #384 held for line D; self-neglect guide already on main via #442. No batch needed.",
+    "last_added": 0
    },
    {
     "id": "draft-review",
@@ -50445,9 +50450,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-20T13:30Z",
-    "next_check_utc": "2026-12-21T01:30Z",
-    "last_result": "drafts 0f1e780 vs main: two guide pages not on main; licensed-assisted-living-near-evanston-idph-list (packet, corrections verified, in #384) and parent-refuses-help-at-home-self-neglect-illinois (packet of 20 Dec, corrections verified by ACQ-1444/1445). Nothing without a packet.",
+    "last_checked_utc": "2026-12-21T01:12Z",
+    "next_check_utc": "2026-12-21T13:12Z",
+    "last_result": "drafts 4303290 vs main d8b03b6 (slugs in build-guides.py): two guides not on main. parent-home-alone-winter-heat-illinois has packet (ACQ-1467), corrections verified (ACQ-1470); licensed-assisted-living-near-evanston-idph-list has packet, in #384. Nothing without a packet.",
     "last_added": 0
    },
    {
@@ -50619,6 +50624,9 @@
    }
   ],
   "sweep_log": [
+   "2026-12-21T01:12Z publish-ready +0: Qualifying pages: parent-home-alone-winter-heat-illinois is in open PR #446 (clean, ported from drafts 4303290 = drafts head, unchanged since); idph-list stays…",
+   "2026-12-21T01:12Z draft-review +0: drafts 4303290 vs main d8b03b6 (slugs in build-guides.py): two guides not on main. parent-home-alone-winter-heat-illinois has packet (ACQ-1467), corrections ve…",
+   "2026-12-21T01:12Z draft-review +0: x",
    "2026-12-20T18:42Z search-console +0: 20 Dec 18:4xZ: newest Search Console read is still 19 Dec (supervising session, 20 Nov-17 Dec), already placed on the decision-search map by ACQ-1403. The read…",
    "2026-12-20T14:30Z demand-questions +0: 20 Dec 14:4xZ: DEMAND.md Open on drafts holds 2 of 3 (one slot free). A sub-agent ran 8 searches in family wording; it saw no public forum questions, only offi…",
    "2026-12-20T14:07Z live-accuracy +0: 20 Dec 14:1xZ: main 544adc8 changed 23 guides since the 19 Dec check (25d2e8b); quotecheck on those 23: 19 all FOUND (incl. #425's witness sentence on the adva…",
@@ -50675,10 +50683,7 @@
    "2026-12-16T19:33Z search-console +0: 16 Dec: new Make read (read 19:11Z, period 16 Nov-13 Dec: 5405 impressions, 22 clicks, position 33.0) used the same session by lens search-demand (cse_014eaiSf…",
    "2026-12-16T17:24Z operator-next +0: Thu 17 Dec email list rewritten in ops/operator/NEXT.md by purpose (section 5 rule): own-line 5, offices and keepers 15, follow-ups 20 (every thread checked in…",
    "2026-12-16T15:16Z asset-gaps +0: 16 Dec 15:2xZ: five guides were built today (#352, #358, #359, #360, #361); under the CAPACITY addendum a further page idea of the day goes to DEMAND.md, whose…",
-   "2026-12-16T15:16Z demand-questions +0: 16 Dec 15:2xZ: DEMAND.md ## Open on drafts already holds three worker topics (neighbouring-town license list 14 Dec; transportation after driving 16 Dec; after…",
-   "2026-12-16T15:15Z live-accuracy +1: 16 Dec 15:2xZ: main still 270e32a, but quotecheck --all re-run because sources move: 1 new NOT FOUND, va-nursing-home-and-respite-care (VA.gov CLC page reworde…",
-   "2026-12-16T15:11Z search-console +0: 16 Dec 15:1xZ: no Search Console read newer than Make's of 9 Dec 19:41Z (9 Nov-6 Dec), already used; state.json search_console last checked 18 Nov. Make's week…",
-   "2026-12-16T14:00Z publish-ready +0: 16 Dec 14:05Z: no drafts-only page exists (see draft-review), so none qualifies for packaging from drafts; every verified review PR is in package #357 or named…"
+   "2026-12-16T15:16Z demand-questions +0: 16 Dec 15:2xZ: DEMAND.md ## Open on drafts already holds three worker topics (neighbouring-town license list 14 Dec; transportation after driving 16 Dec; after…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
