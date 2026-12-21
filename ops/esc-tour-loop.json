@@ -39712,22 +39712,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSegGMGUi6KyzmY28ta",
-   "utc": "2026-12-21T01:44Z",
+   "utc": "2026-12-21T01:45Z",
    "since_utc": "2026-12-21T01:11Z",
    "stock_ready_start": 106,
    "time_s": {
     "planning": 276,
-    "tasks": 1758
+    "tasks": 1758,
+    "lab": 40
    },
-   "mark_utc": "2026-12-21T01:44:54Z",
-   "productive_min": 21,
+   "mark_utc": "2026-12-21T01:45:34Z",
+   "productive_min": 22,
    "deliverables": [
     "guide:PR #447 (0c5ca88); drafts fe57760",
     "review_packet:ops/reviews/parent-lease-moving-into-care-evanston.md",
     "correction:a732a86 (PR #447)",
     "verification:ops/reviews/parent-lease-moving-into-care-evanston.md",
     "correction:e5e70dc (PR #447)",
-    "verification:ops/reviews/parent-lease-moving-into-care-evanston.md"
+    "verification:ops/reviews/parent-lease-moving-into-care-evanston.md",
+    "lab:markets built pr:447"
    ]
   },
   "monitor": {
@@ -71270,10 +71272,10 @@
      "marker": null
     },
     "markets": {
-     "last_utc": "2026-12-20T13:46Z",
-     "run": "cse_014eaiSc2qmxS2FF3V693fL4",
+     "last_utc": "2026-12-21T01:45Z",
+     "run": "cse_014eaiSegGMGUi6KyzmY28ta",
      "project": null,
-     "result": "Lens markets, 20 Dec 2026 (cse_014eaiSc2qmxS2FF3V693fL4). This look covered the repository only, through its research index and the ledger. It looked for a group of families the guide does not serve yet. Each candidate group already has a live guide, a ledger entry or a research file: veterans (F254, F261, pj-veterans), adult children far away (FAMILIES-FAR-AWAY, running), couples with different care needs (live guide), LGBTQ parents (live guide), people who are deaf or have low vision (F438, F630, the interpreter guide), hospice (two live guides), other languages (OTHER-LANGUAGES, needs the …",
+     "result": "Lab sprint, lens markets (\"Families nobody near here serves well\"), 21 Dec 2026, cse_014eaiSegGMGUi6KyzmY28ta. Group: Evanston renters' families at the moment of a move into assisted living or a nursing home (lease still running). Evidence: DEMAND.md topic of 18 Dec (public questions, forum and legal Q&A; search results with no local page); search read today for 'break lease moving to assisted living Illinois Evanston tenant': only Illinois Legal Aid's general 'Ending a lease' pages and national landlord-software pages (turbotenant.com, caretaker.com); none addresses a care move or Evanston's…",
      "marker": null
     },
     "experiments": {
@@ -71334,6 +71336,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-21T01:45Z",
+     "run": "cse_014eaiSegGMGUi6KyzmY28ta",
+     "lens": "markets",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:447"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lab sprint, lens markets (\"Families nobody near here serves well\"), 21 Dec 2026, cse_014eaiSegGMGUi6KyzmY28ta. Group: Evanston renters' families at the moment of a move into assisted living or a nursing home (lease still running). Evidence: DEMAND.md topic of 18 Dec (public questions, forum and legal Q&A; search results with no local page); search read today for 'break lease moving to assisted living Illinois Evanston tenant': only Illinois Legal Aid's general 'Ending a lease' pages and national landlord-software pages (turbotenant.com, caretaker.com); none addresses a care move or Evanston's ordinance for it. Sources read today: ftp.ilga.gov (735 ILCS 5/9-213.1; HB5292 text and bill status), cityofevanston.org (RLTO page and FAQ; Landlord & Tenant Resources), search results page above, nilestownshipgov.com and mainetown.com (while checking live guides). Candidates weighed: (1) the Evanston lease guide: built, reviewed, corrected and verified this session as review PR #447; reaches families at the decision stage, read via Search Console impressions for lease queries after publication (read when: 28 days after it is live; stop rule: no impressions for lease/rent queries in 28 days live). (2) A North Shore (Cook County RTLO) version for Skokie/Wilmette renters: not now, a near-variant before the Evanston page shows any demand. (3) Retrying the RLTO's own text (doccenter.cityofevanston.org, Municode both refused this environment) to replace the guide's 'could not confirm': worth one try by a session whose network reaches those hosts. Verdict: one strategy moved a real step (an asset that ships with the next package); nothing else today with value above its cost."
+    },
     {
      "utc": "2026-12-21T00:43Z",
      "run": "cse_014eaiSe27BHd1TRNKcGFUWh",
@@ -72057,18 +72073,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens competitors, 18 Dec 2026 (session cse_014eaiSc3VDuZm2hkmsvxsy6). New question for this lens, not one asked on 14 Dec: which elements do the pages that hold page one for 'assisted living evanston il', 'memory care evanston il' and 'assisted living cost evanston il' give a family at the point of choosing, and which of them does /assisted-living-evanston/ (position 71) lack that a neutral guide could give? Read today, through a sub-agent: aplaceformom.com Evanston assisted living and memory care pages; carescout.com Evanston assisted living page (Seniorly now redirects there); seniorliving.org Evanston page; caring.com (403, search results only); cityofevanston.org Levy Center dementia-friendly resources (in the memory care results); the live /assisted-living-evanston/ page. Findings: page one is almost all directories. Their Evanston figures conflict: cost $3,930 to $6,704 a month, and community counts of 36, 52 and 544. None gives a state source for its cost or a list of Illinois-licensed facilities. Only one gives a licensing-and-inspection heading (a PDF download). Their edge is volume: lists of communities, 1,500+ reviews, a map, and FAQ blocks. Candidates weighed: (a) community lists, reviews or a compare map: out, because the guide does not present or rank communities. (b) A sourced cost with its limits stated and an IDPH count: already live (the CareScout Illinois median and the four IDPH-licensed establishments); ACQ-1346 has just corrected the cost line. (c) A local FAQ block in the directories' question form: a second change to a page with three recent changes still being read (ACQ-1023 title, 1025 and 1346 cost); it would blur the title reading under LOCAL-INTENT (23 and 30 Dec), and the directories' FAQs are thin, so the evidence is weak. (d) Direct links from the page to the live inspection-records and complaint guides: real but small. It is noted for the LOCAL-INTENT read rather than built now. (e) A minor date inconsistency on the page (reviewed 21 Nov, cost read 8 Dec): it will be resolved when the pending cost change lands. Verdict: nothing to build today. The directories win page one by listing volume the guide does not offer by rule. What a neutral guide can honestly offer (a sourced cost, an IDPH count, the Supportive Living explainer) is already live. The useful evidence for the 23 and 30 Dec reads: directory figures disagree by up to 70 percent, so a sourced and dated answer is the guide's differentiator, and (c) and (d) are the next steps if local positions do not move."
-    },
-    {
-     "utc": "2026-12-18T19:29Z",
-     "run": "cse_014eaiSeAuGAUKQbvW1LWcGu",
-     "lens": "search-demand",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 1,
-     "quick": true,
-     "result": "Lab look, lens search-demand, 18 Dec 2026 (cse_014eaiSeAuGAUKQbvW1LWcGu). SOURCES READ: ops/cloud.json scoreboard search_console_queries and search_console_pages (Make read of 16 Dec, period 16 Nov-13 Dec, still the newest); ops/research/gsc-2026-12-16-make.md; ops/research/retrospective-2026-12-17.md; planner/projects (PJ01-PJ33); loopctl research medicare-pay; ledger; live page illinois-fide-snp-explained (title and description, reviewed 17 Dec); web results pages read today for \"advance directive form illinois\" (IDPH, IDoA, illinois.gov, GAC 2025 guide, SRAlab, NM, Rocket Lawyer lead) and \"fide snp illinois 2027 plans\" (all chess-federation results: the acronym is ambiguous to search engines). CANDIDATES WEIGHED: (1) Medicare and assisted-living cluster (does-medicare-pay-for-senior-care 1,631 impr at 37.9, 0 clicks): held by PJ01 (parked to 9 Jan) and the 28-day rule on the elements changed in #198/#236; not a new gap. (2) Evanston memory/dementia/cost queries at 64-90: held by PJ06 (next step 23 Dec). (3) Pages at 8-20 without clicks: PJ30 (23 Dec). (4) advance-directive/POA (199 impr at 49; 'advance directive form illinois' 32 at 50): the results page is state agencies' own form pages; our page already names both agencies' free forms and #294 added the 2027 registry; a reachable gain is not visible against official form hosts: rejected. (5) FIDE SNP (283 impr at 20.6; fide-snp/fide dsnp/illinois dsnp about 80 impr at 33-41): title and description already the query's words, reviewed 17 Dec; the bare acronym draws chess results, so the reachable traffic is the 'illinois dsnp' and 'fide snp' phrasing it already answers: measure first. (6) elder-abuse-reporting (142 at 35.4) and care-facility-complaint (114 at 22.6, 1 click): both worked this month (#379 incident-report paragraph 17 Dec): measure. Verdict: empty sprint. Every cluster with impressions in this read has a live project or an element changed inside the last 28 days; the lens needs the next weekly Make read (period ending 20 Dec) to show anything new."
     }
    ],
    "lenses": [
@@ -72219,9 +72223,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 13,
-    "empty_minutes": 3,
-    "last_utc": "2026-12-21T00:43Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-21T01:45Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
