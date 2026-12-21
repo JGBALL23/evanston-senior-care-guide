@@ -27543,11 +27543,14 @@ GUIDES = [
                 "outside code library; this guide could open neither when it "
                 "tried on 21 December 2026, so it does not say what the "
                 "ordinance itself provides on those points.</p>",
-                "<p>If your parent has no written lease, the City&rsquo;s "
-                "frequently asked questions say that &ldquo;If a landlord "
-                "accepts rent without a written lease, the lease is assumed "
-                "to be valid with the terms initially agreed upon, up to a "
-                "maximum of one year.&rdquo;</p>",
+                "<p>If your parent has no written lease and the unit is "
+                "covered by Evanston&rsquo;s ordinance, the City&rsquo;s "
+                "frequently asked questions on the ordinance say that "
+                "&ldquo;If a landlord accepts rent without a written lease, "
+                "the lease is assumed to be valid with the terms initially "
+                "agreed upon, up to a maximum of one year.&rdquo;; the page "
+                "does not say what applies to a unit the ordinance does not "
+                "cover.</p>",
                 "<p>The City says it has contracted the Metropolitan Tenants "
                 "Organization (MTO) and the Lawyers Committee for Better "
                 "Housing (LCBH) for residents and landlords who need help with "
