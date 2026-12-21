@@ -3858,6 +3858,10 @@ def main():
             if vp_:
                 fail("the volume object is incomplete: " + "; ".join(vp_))
             merged_["volume"]["updated_utc"] = fmt(now)
+            c_ = controller(d)                                  # a play's step that was marked with start play:ID is productive time
+            if ((c_.get("lock") or {}).get("current") or {}).get("what") == "play:" + str(merged_.get("id")):
+                end_current(c_, "play:" + str(merged_.get("id")), now)
+                save(target, d)
         money_ = re.search(r"\b(referral fee|commission rate|per lead|per move-in|pricing|price point|revenue share|"
                            r"sponsor(?:ship)? fee|monetis|monetiz)", json.dumps(merged_).lower())
         if money_ and not merged_.get("public_safe"):
