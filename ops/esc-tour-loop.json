@@ -39118,10 +39118,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-21T21:31Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (payload: gsc read of 16 Dec)",
-  "picked": "none (lab look discover:open-field empty; plan distribution +0, search +0)",
-  "why": "Worked: lab look on other first asks (evidence for TOUR-ASK), 2 lanes planned +0; stopped: no-worthwhile-work; resume: new read (23 Dec SC, ACQ-1494 +48h) or owner decision"
+  "utc": "2026-12-21T21:59Z",
+  "event": "Make controller: Make timer: recovery, waiting work, wake time or pickup (gsc read of 16 Dec, already on file)",
+  "picked": "none",
+  "why": "Worked: demand and publish planned +0, assumptions lab look kept; stopped: no-worthwhile-work; resume: 22 Dec 14:00Z package cut or 23 Dec reads"
  },
  "last_verified_action": "ACQ-1491 done 2026-12-21T21:01Z: #436 not refreshed: SOURCE CONFLICT in build-guides.py, left unresolved by rule. Main (re-cut row #448, ACQ-1400, merged 21 Dec 15:16Z) replaced the related-gu…",
  "last_stop": {
@@ -40198,24 +40198,140 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSejoC5dW5k7YhrWcFY",
-   "utc": "2026-12-21T21:58Z",
-   "since_utc": "2026-12-21T21:56Z",
-   "stock_ready_start": 102,
-   "current": {
-    "what": "plan:publish",
-    "since_utc": "2026-12-21T21:58Z"
-   },
-   "time_s": {
-    "planning": 154,
-    "lab: nothing found": 1
-   },
-   "mark_utc": "2026-12-21T21:58:35Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSejoC5dW5k7YhrWcFY",
+    "start_utc": "2026-12-21T21:56Z",
+    "end_utc": "2026-12-21T21:59Z",
+    "launch": "Make timer: recovery, waiting work, wake time or pickup (gsc read of 16 Dec, already on file)",
+    "time_by_kind": {
+     "planning": 3,
+     "lab: nothing found": 0,
+     "close": 1
+    },
+    "helper": {
+     "calls": 19,
+     "chars": 96638,
+     "status_calls": 1,
+     "status_chars": 45406,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 2
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 67 the": 1,
+     "close: THE STOP STANDARD owner 18 Dec 2026": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep"
+     ],
+     "annex_chars": 5857
+    },
+    "outcome": "Worked: demand and publish planned +0, assumptions lab look kept; stopped: no-worthwhile-work; resume: 22 Dec 14:00Z package cut or 23 Dec reads",
+    "done": 0,
+    "changed": 2,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-21T23:22Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 2.7,
+    "budget_used_hours_7d": 14.8,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "class": "searched-nothing",
+    "stop": {
+     "reconsidered": "Reconsidered this session: the plan lanes demand and publish (both +0 with evidence), the assumptions lens with a live check of the four click-earning guides (kept, nothing changes), the ledger (30 entries: 14 running with read dates 23, 24, 26, 28, 30 Dec; 6 needs-owner), and the queue (24 open, none ready).",
+     "open": {
+      "operator stock": {
+       "basis": "low-value",
+       "why": "102 texts ready; 22 Dec is full (50) and 23 Dec has 33; every referral class in STATUS.stock.used_up gave nothing between 13 and 18 Dec and I have no new list, route or page that would make one give something now, so ne…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "one real lab look this session (assumptions, kept); the next lens offered is local-seo, whose question is ledger LOCAL-INTENT (running) and EASIER-LOCAL-SEARCHES (ACQ-1399), both waiting on the Search Console reads of 2…"
+      },
+      "planning": {
+       "basis": "external-event",
+       "why": "demand and publish planned here (+0); build, technical, conversion, search, distribution and partnerships were each planned earlier today with +0 or +1, and their open tasks wait on merges (#384/#435/#436 re-cut with li…"
+      },
+      "backlog discovery": {
+       "basis": "needs-evidence",
+       "why": "the fallback's avenues were run by today's earlier sessions (sessions ending fb68e6a, f74175d, 0e214b4, 4f1c463, c39d3f1, b9e3452, all +0); nothing new has arrived since (no new Search Console read, no reply, no merge) …"
+      }
+     }
+    },
+    "considered": "plan demand +0, plan publish +0 (#384 holds the one drafts-only page), lens assumptions empty (kept), stock not refilled (all classes used up 13-18 Dec, 22 Dec full), backlog discovery run by earlier sessions today with no new evidence since, lanes waiting on reads and merges, needs-owner D E A C F",
+    "resume_when": "2026-12-22T14:00Z package cut; 2026-12-23 hol-wil-1221 read and Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 31,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-21T21:59Z",
+      "run": "cse_014eaiSejoC5dW5k7YhrWcFY",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "assumptions",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "local-seo"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 102,
+     "ready_end": 102,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 9,
+     "empty_minutes": 3,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 67 (first day to fill: 2026-12-23)",
+     "project discovery: lens local-seo",
+     "planning: build, search, technical, conversion",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSev745yVHUQD6g9ZXt",
     "start_utc": "2026-12-21T21:26Z",
@@ -50173,140 +50289,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdsP58kRHKS8BQwg5E",
-    "start_utc": "2026-12-19T02:26Z",
-    "end_utc": "2026-12-19T02:33Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc payload 16 Dec read)",
-    "time_by_kind": {
-     "planning": 3,
-     "lab: nothing found": 1,
-     "tasks": 2,
-     "close": 1
-    },
-    "helper": {
-     "calls": 30,
-     "chars": 163417,
-     "status_calls": 3,
-     "status_chars": 94089,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 2
-    },
-    "refused_by": {
-     "close: OPERATOR STOCK is short by 44 the": 2
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep"
-     ],
-     "annex_chars": 18590
-    },
-    "outcome": "Worked: live-accuracy check of new main clean (352/352), PUMS read names Polish/Urdu/Spanish as top limited-English 65+ languages; stopped: no-worthwhile-work; resume: 12:00Z window",
-    "done": 1,
-    "changed": 4,
-    "tasks": "ACQ-1363 done",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-19T04:00Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 5.3,
-    "budget_used_hours_7d": 21.5,
-    "productive_min": 2,
-    "deliverables": [
-     "research_report:ops/research/other-languages-pums-2026-12-19.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "class": "productive-then-exhausted",
-    "stop": {
-     "reconsidered": "Reconsidered (19 Dec 02:3xZ, run cse_014eaiSdsP58kRHKS8BQwg5E): what holds the business back is too few local visitors reaching the tour form (112 qualified visits in 28 days, 0 inquiries). This session ran the live-accuracy sweep on the new main (352/352 quotations found), the asset-gaps sweep (every 8+ impression query maps to a live guide or a PR), the calendar lab lens (registry not yet open; other dated moments banked), and the ledger's one open inexpensive step (OTHER-LANGUAGES: PUMS read done, now a decision for the owner). Window closes 04:00Z; next opens 12:00Z.",
-     "open": {
-      "operator stock": {
-       "basis": "low-value",
-       "why": "106 items ready cover 21 and 22 Dec in full; every class in the stock is recorded as used up between 13 and 18 Dec (gave nothing), and the ledger records EMAIL-OFFER as failed-hypothesis (about one visit per 50-100 send…"
-      },
-      "project discovery": {
-       "basis": "low-value",
-       "why": "one real lab look tonight (calendar lens, empty sprint, sources read today); the remaining lens (open-field) was swept by earlier sessions on 18 Dec, and the strongest new lead the ledger held (OTHER-LANGUAGES) was adva…"
-      },
-      "planning": {
-       "basis": "needs-evidence",
-       "why": "build, search and distribution were planned with +0 between 00:54Z and 02:01Z on the same evidence (Search Console read of 16 Dec, unchanged scoreboard); partnerships/conversion/technical have no new reply, read or defe…"
-      },
-      "backlog discovery": {
-       "basis": "low-value",
-       "why": "the fallback avenues were explored 40 times recently (fallback.recent_count 40); nothing has changed in the evidence since; the next new evidence is the 23 Dec Search Console read and the 21/24/26 Dec ledger reads."
-      }
-     }
-    },
-    "considered": "sweeps live-accuracy (+0, 352/352 FOUND on 11 changed guides) and asset-gaps (+0); lab calendar (empty sprint: AD registry not open); ledger OTHER-LANGUAGES step 2 done (ACQ-1363) -> needs-owner; plan lanes skipped: build/search/distribution planned +0 tonight on the same evidence; stock: all classes used up; Control row field says procedure length 33727 vs verified core 28860 - tell the supervising session",
-    "resume_when": "12:00Z window opens; Search Console read of 23 Dec; owner's answer on a Polish page",
-    "sweep_due_left": [],
-    "sessions_24h": 24,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-19T02:33Z",
-      "run": "cse_014eaiSdsP58kRHKS8BQwg5E",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "calendar",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "open-field"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 106,
-     "ready_end": 106,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 5,
-     "empty_minutes": 2,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "operator stock: short by 44 (first day to fill: 2026-12-23)",
-     "project discovery: lens open-field",
-     "planning: build, publish, demand, search",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-21T21:31Z",
+   "written_utc": "2026-12-21T21:59Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -50467,7 +50453,7 @@
    "released_1221": "#445 (the privacy notice's removal address) was merged by the supervising session as its own pull request at 2026-12-21T15:21Z, right after package #449 (15:16Z); both are live since 15:34Z. It leaves the excluded list. No 'hold 445' was on record (owner_decisions read at 15:11Z and 15:20Z).",
    "merged_utc": "2026-12-21T15:16Z"
   },
-  "next_discovery": "Monitor due 20:57Z; package cut 22 Dec 14:00Z; PJ03/PJ12 reads 22 Dec 15:00Z decide the next stock frame (23 Dec short by 17); Search Console read about 23 Dec. Waiting on Joseph: ACQ-848 post slots, ACQ-1009 tracking decision, ACQ-1435 Evanston hub, owner line D, held PRs.",
+  "next_discovery": "Next: the 22 Dec 14:00Z package cut; hol-wil-1221 +48h read on 23 Dec (ACQ-1494); Search Console reads of 23 and 30 Dec for LOCAL-INTENT and TOWN-PAGES; PRs #384/#435/#436 re-cut with line D. Waiting on Joseph: package lines D, E (Elderwerks #428), A, C, F; ACQ-1009; ACQ-1435.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
