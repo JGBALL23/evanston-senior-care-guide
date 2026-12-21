@@ -1146,6 +1146,20 @@ SRC = {
                     'https://www.vniles.com/460/Elderly-Abuse'),
     "nmdl_home": ('Niles-Maine District Library \u2014 Homebound Delivery',
                   'https://www.nileslibrary.org/home-delivery/'),
+    # Park Ridge who-to-call (ESCG worker, 21 Dec 2026): the City of Park
+    # Ridge's, the Park Ridge Park District's and Maine Township's own pages
+    # for their own services, read that day (owner's rule of 15 Dec 2026 on
+    # official sites).
+    "pr_social": ('City of Park Ridge Police \u2014 Social Services',
+                  'https://www.parkridge.us/your_government/city_departments/social_services.php'),
+    "prpd_star": ('Park Ridge Park District \u2014 S.T.A.R. Membership, Centennial Activity Center',
+                  'https://www.prparks.org/Facilities/Centennial-Activity-Center/STAR-Membership'),
+    "prpd_cac": ('Park Ridge Park District \u2014 Centennial Activity Center visiting information',
+                 'https://www.prparks.org/Facilities/Centennial-Activity-Center/Visiting-Information'),
+    "maine_transport": ('Maine Township \u2014 Transportation',
+                        'https://www.mainetown.com/community/transportation.php'),
+    "maine_pantry": ('Maine Township \u2014 Food Pantry',
+                     'https://www.mainetown.com/departments/food_pantry/index.php'),
     "idoa_ombudsman_regions": ('Illinois Department on Aging — Regional Long-Term Care Ombudsman Program contact list',
                                'https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html'),
     # Who to call in Evanston, 2026-11-29.
@@ -28423,6 +28437,190 @@ GUIDES = [
         ],
         "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
+    {
+        "slug": "park-ridge-who-to-call",
+        "bridge": ("Park Ridge&rsquo;s offices can arrange a ride, a benefits "
+                   "check or a social worker&rsquo;s call; how much care your "
+                   "parent now needs day to day is a question they leave open."),
+        "reviewed": "2026-12-21",
+        "title": "Who to Call in Park Ridge When a Parent Needs Help",
+        "h1": "Who to call in Park Ridge when an older parent needs help",
+        "desc": ("Public offices for Park Ridge families with an older parent: "
+                 "the police social worker, the Park District&rsquo;s S.T.A.R. "
+                 "center, Maine Township and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For a parent who lives in Park Ridge, two local "
+                   "offices are a sensible first call: the Park Ridge Police "
+                   "Department&rsquo;s social worker, 847-384-2137, whose "
+                   "referrals include older adult needs and who the City says "
+                   "is free to every resident, and Maine Township, 1700 Ballard "
+                   "Road, 847-297-2510, whose boundaries include parts of Park "
+                   "Ridge.</strong> The Park Ridge Park District&rsquo;s S.T.A.R. "
+                   "program for people 55 and older is based at the Centennial "
+                   "Activity Center, 100 S. Western Avenue, 847-692-3597. The "
+                   "Illinois Department on Aging&rsquo;s Senior HelpLine, "
+                   "1-800-252-8966, Monday to Friday 8:30 a.m. to 5:00 p.m., "
+                   "links people 60 and older and their caregivers to local "
+                   "services. For suspected abuse, neglect or exploitation of an "
+                   "older person living in the community, the statewide, 24-hour "
+                   "Adult Protective Services Hotline is 1-866-800-1409; for a "
+                   "parent in a nursing home, the state&rsquo;s line is the "
+                   "Illinois Department of Public Health&rsquo;s Nursing Home "
+                   "Complaint Hotline, 1-800-252-4343."),
+        "sources": srcs("pr_social", "prpd_star", "prpd_cac", "maine_map",
+                        "maine_ga", "maine_transport", "maine_pantry",
+                        "nssc_caregiver", "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>The police social worker.</strong> The City of "
+                "Park Ridge&rsquo;s Social Services page, part of the Police "
+                "Department&rsquo;s site, says the department&rsquo;s social "
+                "worker takes referrals from police officers, firefighters and "
+                "other City departments about residents who may need more help, "
+                "and lists older adult needs among the issues. The services it "
+                "names include comprehensive referral, to &ldquo;Provide "
+                "assistance, advocacy and resource referral for our residents "
+                "when further assistance cannot be extended from within the "
+                "Police department&rdquo;, crisis intervention, and help for "
+                "residents in a crisis with &ldquo;limited financial assistance "
+                "provided by the Police Church Funds&rdquo;. Residents can call "
+                'the social worker on <a href="tel:+18473842137">847-384-2137</a>; '
+                "the page says &ldquo;Consultation and assistance is available "
+                "to all residents at no cost.&rdquo;</p>",
+                "<p><strong>Maine Township.</strong> The township gives its "
+                "boundaries as Mt. Prospect Avenue on the west, Central Road on "
+                "the north, Harlem Avenue on the east and Devon Avenue on the "
+                "south, and says they include parts of Park Ridge; its map page "
+                "shows the area. Its office is at 1700 Ballard Road, Park "
+                'Ridge, <a href="tel:+18472972510">847-297-2510</a>. The '
+                "township says it has a Senior Disabled Advocate who &ldquo;acts "
+                "as a clearing house for programs sponsored not only by the "
+                "township, but also by the state, county, and local "
+                "government&rdquo;, and that &ldquo;Any Maine Township resident "
+                "who finds himself or herself in a difficult financial, medical "
+                "or personal situation should visit our offices and speak to one "
+                "of our trained staff&rdquo;.</p>",
+                "<p><strong>The Park District&rsquo;s S.T.A.R. program.</strong> "
+                "The Park Ridge Park District says S.T.A.R. (Seniors Together at "
+                "Recreation) &ldquo;welcomes everyone age 55 and older&rdquo;, "
+                "at the Centennial Activity Center, 100 S. Western Avenue, "
+                '<a href="tel:+18476923597">847-692-3597</a>. Besides clubs, '
+                "classes and trips, its membership page says &ldquo;You can "
+                "even see a social worker&rdquo;, and lists among its additional "
+                "services an &ldquo;Older Adult Benefits Specialist by "
+                "appointment&rdquo; and a &ldquo;Benefits Access Program&rdquo;. "
+                "Among the benefits it lists for members is a free lending "
+                "library and medical lending closet, in limited quantities. The "
+                "Park District gives the center&rsquo;s hours as Monday to "
+                "Thursday 8:30 a.m. to 5:00 p.m. and Friday 8:30 a.m. to "
+                "4:30 p.m.</p>",
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>For an older person living in the community, the Illinois "
+                "Department on Aging&rsquo;s Adult Protective Services Hotline "
+                'is <a href="tel:+18668001409">1-866-800-1409</a>, and the '
+                "Department says APS covers &ldquo;adults age 60 or older, and "
+                "adults age 18-59 with disabilities living in the "
+                "community&rdquo;. For a parent who lives in a nursing "
+                "facility, the Department&rsquo;s Report Abuse page says to call "
+                "the Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and "
+                "Family Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report. The Park Ridge police social worker, above, also "
+                "offers advocacy for victims of violent crime.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in suburban Cook County, the Department&rsquo;s list of "
+                "regional Long-Term Care Ombudsman programs gives Legal Aid "
+                'Chicago, <a href="tel:+18884018200">(888) 401-8200</a>, for '
+                "&ldquo;Suburban Cook County (Except the City of Evanston)&rdquo;.</p>",
+            ]),
+            ("Your parent needs help to keep living at home", [
+                "<p><strong>Rides.</strong> Maine Township says: &ldquo;Maine "
+                "Township provides transportation to residents using our "
+                "7-passenger lift van.&rdquo; Residents who cannot drive to "
+                "appointments, township programs or local stores call the "
+                'township office, <a href="tel:+18472972510">847-297-2510</a>, '
+                "to book a ride, and &ldquo;Rides are scheduled on a first-come, "
+                "first-served basis.&rdquo; The township adds that the driver "
+                "may not go into homes or buildings to help passengers to or "
+                "from the van.</p>",
+                "<p><strong>Meals.</strong> This guide found no meals program "
+                "on the City&rsquo;s or the township&rsquo;s own pages; the "
+                "Senior HelpLine, above, can point you to one, and "
+                '<a href="/guides/illinois-home-delivered-meals/">home-delivered '
+                "meals in Illinois</a> explains how the state&rsquo;s program "
+                "works.</p>",
+                "<p><strong>A break for the family caregiver.</strong> North "
+                "Shore Senior Center offers respite for a family caregiver "
+                "looking after an older adult. Its conditions: the person cared "
+                "for is 60 or older or has a diagnosis of dementia or another "
+                "degenerative condition, lives with the family caregiver or "
+                "gets significant care from a family member, and must "
+                "&ldquo;reside in Evanston, or the "
+                "townships of Maine, New Trier, Niles, or Northfield&rdquo; and "
+                "must be open to one of the center&rsquo;s care coordinators, "
+                "with a comprehensive care coordination assessment in the past "
+                "12 months; and there is some sign of caregiver stress. The "
+                "center says respite can be in-home help, adult "
+                "day service for people living with memory loss, or a brief "
+                "stay in a nursing facility. Its Caregiver Support line is "
+                '<a href="tel:+18477846041">847-784-6041</a>, or '
+                "caregiversupport@nssc.org.</p>",
+            ]),
+            ("Money and food", [
+                "<p><strong>The Maine Township Food Pantry.</strong> The "
+                "township says the pantry &ldquo;is open to residents of Maine "
+                "Township between the hours of 10-1 on Tuesday, 2:30-4:30 on "
+                "Wednesday, and 10-1 on Friday.&rdquo; Its page points to the "
+                "Maine Township Foundation&rsquo;s website, which runs the "
+                "pantry day to day, for how to get help from it.</p>",
+                "<p><strong>Health insurance, benefits and heating bills.</strong> "
+                "Maine Township says &ldquo;A trained Senior Health Insurance "
+                "Program (SHIP) representative can answer questions on health "
+                "insurance benefits and coverage, particularly Medicare, "
+                "Medicare Supplements, and Long Term Care Insurance.&rdquo; Its "
+                "staff also help residents fill in Public Aid forms for cash "
+                "assistance, SNAP and Medicaid. Its Energy Assistance Program "
+                "(LIHEAP) &ldquo;can help low-income persons with a one-time "
+                "credit toward their winter utility bills&rdquo;, and the "
+                "township says households with at least one member aged 60 or "
+                "older are among those who can apply first. Its General "
+                'Assistance line is <a href="tel:+18472972510">847-297-2510</a>, '
+                "extension 236.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices nearby, see "
+                '<a href="/guides/niles-who-to-call/">who to call in '
+                'Niles</a>, <a href="/guides/glenview-who-to-call/">who to '
+                'call in Glenview</a> and <a href="/guides/morton-grove-who-to-call/">who '
+                "to call in Morton Grove</a>. Numbers, hours and rules are as "
+                "printed on each office&rsquo;s own page on 21 December 2026; "
+                "offices can change them, so the sources below link to each "
+                "page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
 ]
 
 
@@ -28770,9 +28968,17 @@ def local_al_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # Park Ridge who-to-call (ESCG worker, 21 Dec 2026).
+    "park-ridge-who-to-call": [
+        "niles-who-to-call",
+        "illinois-home-delivered-meals",
+        "illinois-elder-abuse-reporting"],
     # Niles who-to-call (ESCG worker, 21 Dec 2026).
+    # 21 Dec 2026 (ESCG worker): Park Ridge, Niles' neighbour in Maine
+    # Township, replaces the Skokie page here (the build's RELATED check
+    # confirms that guide keeps its inbound links).
     "niles-who-to-call": [
-        "skokie-who-to-call",
+        "park-ridge-who-to-call",
         "illinois-home-delivered-meals",
         "illinois-elder-abuse-reporting"],
     # Northbrook who-to-call (ESCG worker ACQ-1324, 20 Dec 2026).
@@ -28819,9 +29025,12 @@ RELATED = {
         "lincolnwood-who-to-call",
         "morton-grove-who-to-call"],
     # Glenview who-to-call (ESCG worker ACQ-1307, 19 Dec 2026).
+    # 21 Dec 2026 (ESCG worker): Park Ridge, which shares Maine Township with
+    # part of Glenview, replaces the Skokie page here (the build's RELATED
+    # check confirms that guide keeps its inbound links).
     "glenview-who-to-call": [
         "morton-grove-who-to-call",
-        "skokie-who-to-call",
+        "park-ridge-who-to-call",
         "illinois-elder-abuse-reporting"],
     # 19 Dec 2026 (ESCG worker ACQ-1307): the Glenview page, next door,
     # replaces illinois-elder-abuse-reporting here (the build's RELATED check
@@ -30066,6 +30275,11 @@ def category_count(cat):
 
 
 CARDS = {
+    "park-ridge-who-to-call": (
+        "Getting oriented",
+        "Who to call in Park Ridge when a parent needs help",
+        "The police social worker, the Park District's S.T.A.R. center, "
+        "Maine Township's van, pantry and SHIP help, and abuse reporting."),
     "niles-who-to-call": (
         "Getting oriented",
         "Who to call in Niles when a parent needs help",
@@ -30984,7 +31198,7 @@ SOURCING_BODY = [
         "Administration for Community Living for federal caregiver-program "
         "rules, the Illinois statutes, the City of Evanston, the Village of"
         " Skokie, the Village of Morton Grove, the Village of Wilmette, the"
-        " Village of Glenview, the Village of Lincolnwood, the Village of Northbrook, the Village of Niles, Niles Township, "
+        " Village of Glenview, the Village of Lincolnwood, the Village of Northbrook, the Village of Niles, the City of Park Ridge, the Park Ridge Park District, Niles Township, "
         "Northfield Township, Maine Township, the Glenview Public Library, "
         "the Northbrook Public Library, the Niles-Maine District Library and the Housing Authority of Cook County, the City of Chicago for "
         "its own senior services, North Shore Senior Center for its own "
