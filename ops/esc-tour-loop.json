@@ -615,23 +615,19 @@
    "waiting_for": "The package cut of 21 Dec (window 14:00-15:00Z); the task's own DO says it is done at the next package cut, and today's package (package:20261220) is already done. Checked by cse_014eaiSbqiJYauYD3nnaCNt2 at 22:40Z on 20 Dec."
   },
   {
-   "id": "ACQ-1472",
-   "task": "Build the guide for the DEMAND.md Open topic added by the ESCG worker on 2026-12-18 (open more than 30 hours, routine did not write it; ANNEX build exception (1)): a renting parent in Evanston who must move to assisted living or a nursing home before the lease ends. What Illinois law (735 ILCS 5/9-213.1, landlord's duty to mitigate) and the Evanston Residential Landlord and Tenant Ordinance as in force allow; ending by agreement; what happens if the tenant dies; practical steps and what to ask. General guide, names no community. Its statute and ordinance hosts are outside drafts' citation gate, so it goes as a review pull request against main from claude/<short-name> (precedent ACQ-929, PR #286), DEMAND.md line moved to Done on drafts.",
+   "id": "ACQ-1473",
+   "task": "Review parent-lease-moving-into-care-evanston under the review rules",
    "workstream": "build",
    "lane": "build",
-   "source": "plan",
-   "key": "build:parent-renter-lease-moving-into-care",
-   "evidence": "DEMAND.md Open on drafts (ACQ-1237, ae34396, 18 Dec 2026): public questions on a family-caregiver forum and a legal Q&A site and search results with no local or official page, read 17 Dec 2026; topic still open at drafts 4303290 on 21 Dec 2026; no guide on main (129 slugs) or drafts mentions a lease.",
-   "expected_tour_acquisition_value": "Answers a blocking question families hit at the exact moment of a move into assisted living (the lease), for Evanston renters, where no local page answers it: qualified visitors at decision stage, with the guide's bridge to the tour form.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
+   "source": "followup",
+   "key": "review:parent-lease-moving-into-care-evanston",
+   "priority": 1,
+   "evidence": "build commit 0c5ca88 on claude/guide-renter-lease-moving-into-care, PR #447",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "Review pull request against main with the guide built by build-guides.py, ROUTINE.md checks passing, quotation checker FOUND for every quotation, every legal claim cited to the statute or ordinance text read this session; independent reader packet at ops/reviews/<slug>.md with counts and verdict; DEMAND.md line moved to Done.",
-   "score": 3.0,
+   "done_when": "packet at ops/reviews/parent-lease-moving-into-care-evanston.md with its counts and verdict",
    "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-21T01:13Z"
+   "found_utc": "2026-12-21T01:29Z"
   }
  ],
  "completed": [
@@ -38501,6 +38497,39 @@
    },
    "done_utc": "2026-12-20T22:36Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1472",
+   "task": "Build the guide for the DEMAND.md Open topic added by the ESCG worker on 2026-12-18 (open more than 30 hours, routine did not write it; ANNEX build exception (1)): a renting parent in Evanston who must move to assisted living or a nursing home before the lease ends. What Illinois law (735 ILCS 5/9-213.1, landlord's duty to mitigate) and the Evanston Residential Landlord and Tenant Ordinance as in force allow; ending by agreement; what happens if the tenant dies; practical steps and what to ask. General guide, names no community. Its statute and ordinance hosts are outside drafts' citation gate, so it goes as a review pull request against main from claude/<short-name> (precedent ACQ-929, PR #286), DEMAND.md line moved to Done on drafts.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:parent-renter-lease-moving-into-care",
+   "evidence": "DEMAND.md Open on drafts (ACQ-1237, ae34396, 18 Dec 2026): public questions on a family-caregiver forum and a legal Q&A site and search results with no local or official page, read 17 Dec 2026; topic still open at drafts 4303290 on 21 Dec 2026; no guide on main (129 slugs) or drafts mentions a lease.",
+   "expected_tour_acquisition_value": "Answers a blocking question families hit at the exact moment of a move into assisted living (the lease), for Evanston renters, where no local page answers it: qualified visitors at decision stage, with the guide's bridge to the tour form.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Review pull request against main with the guide built by build-guides.py, ROUTINE.md checks passing, quotation checker FOUND for every quotation, every legal claim cited to the statute or ordinance text read this session; independent reader packet at ops/reviews/<slug>.md with counts and verdict; DEMAND.md line moved to Done.",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-21T01:13Z",
+   "result": "Built parent-lease-moving-into-care-evanston as review PR #447 against main (branch claude/guide-renter-lease-moving-into-care, 0c5ca88, from main d8b03b6). Sources read 21 Dec on ILGA's ftp mirror (www.ilga.gov 403) and cityofevanston.org: 735 ILCS 5/9-213.1 duty to mitigate; HB5292 (104th GA) shown as a stalled bill (re-referred to Rules 27 Mar 2026), not a right; City RLTO page (21-day deposit return; City-contracted tenant help). Refused: RLTO text on early termination/death (doccenter.cityofevanston.org refused connections), any in-force Illinois death-of-tenant rule, amounts owed. RELATED of two live guides changed to meet the inbound-link gate. Checks: build 134 URLs; test.js 837/837; check-guides 10435/0; citations: new guide's 5 resolve, 14 dead on other guides' hosts (sandbox); mobile-nav SKIPPED; quotecheck 5/5. DEMAND.md line moved to Done on drafts fe57760. Review ACQ-1473 by independent reader agent.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #447 (0c5ca88); drafts fe57760"
+   },
+   "sources": [
+    "https://ftp.ilga.gov/ILCS/Ch%200735/Act%200005/073500050K9-213.1.html",
+    "https://ftp.ilga.gov/legislation/104/BillStatus/HTML/10400HB5292.html",
+    "https://ftp.ilga.gov/legislation/104/HB/10400HB5292.htm",
+    "https://www.cityofevanston.org/departments/community_development/housing_grants/landlord_tenant_resources/rlto_ordinance.php",
+    "https://www.cityofevanston.org/departments/community_development/housing_grants/landlord_tenant_resources/index.php"
+   ],
+   "lesson": "doccenter.cityofevanston.org refuses this environment; the RLTO's own text needs another route (a session whose network reaches it) before the guide can state Evanston's early-termination rules.",
+   "done_utc": "2026-12-21T01:32Z"
   }
  ],
  "blocked": [],
@@ -38511,7 +38540,7 @@
   "picked": "none worked; no ready tasks",
   "why": "Worked: planned publish and build (+0), one lab look (empty); stopped: no-worthwhile-work; resume: 14:00Z package cut and PJ33 step"
  },
- "last_verified_action": "ACQ-1471 done 2026-12-20T22:36Z: Publish batch PR #446 (branch claude/publish-batch-20261220-1, cut from main d8b03b6, commit 573f871) ports parent-home-alone-winter-heat-illinois from drafts …",
+ "last_verified_action": "ACQ-1472 done 2026-12-21T01:32Z: Built parent-lease-moving-into-care-evanston as review PR #447 against main (branch claude/guide-renter-lease-moving-into-care, 0c5ca88, from main d8b03b6). So…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -39588,18 +39617,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSegGMGUi6KyzmY28ta",
-   "utc": "2026-12-21T01:16Z",
+   "utc": "2026-12-21T01:32Z",
    "since_utc": "2026-12-21T01:11Z",
    "stock_ready_start": 106,
    "time_s": {
-    "planning": 160
+    "planning": 160,
+    "tasks": 1112
    },
-   "mark_utc": "2026-12-21T01:13:40Z",
+   "mark_utc": "2026-12-21T01:32:12Z",
    "productive_min": 1,
    "current": {
-    "what": "plan:technical",
-    "since_utc": "2026-12-21T01:13Z"
-   }
+    "what": "ACQ-1473",
+    "since_utc": "2026-12-21T01:29Z"
+   },
+   "deliverables": [
+    "guide:PR #447 (0c5ca88); drafts fe57760"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-20T21:00Z"
@@ -49842,9 +49875,10 @@
      427,
      429,
      440,
-     443
+     443,
+     447
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-21T01:13Z",
     "last_plan_result": "DEMAND.md Open at drafts 4303290 holds one worker topic (renter's lease when moving into care, added 18 Dec, >30h, routine cannot build it: statute/ordinance hosts outside drafts' gate). No build task existed (ACQ-1237 only added the topic). Added ACQ-1472 as a review PR against main (precedent ACQ…",
