@@ -40266,9 +40266,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSar66GEM5MAjuuNX5J",
-   "utc": "2026-12-21T23:20Z",
+   "utc": "2026-12-21T23:25Z",
    "since_utc": "2026-12-21T23:20Z",
-   "stock_ready_start": 102
+   "stock_ready_start": 102,
+   "productive_min": 2,
+   "time_s": {
+    "lab": 340,
+    "planning": 7
+   },
+   "mark_utc": "2026-12-21T23:25:47Z",
+   "current": {
+    "what": "plan:search",
+    "since_utc": "2026-12-21T23:25Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
@@ -50733,10 +50743,10 @@
     ],
     "owner_open": 2,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-21T20:28Z",
-    "last_plan_result": "Checked every query group with 9+ impressions in the routine payload's Search Console read (16 Nov-13 Dec) against main's sitemap (137 URLs, main da6ff65): each has a live page (illinois-long-term-care-ombudsman, nursing-home-responsible-party, pay-for-memory-care-illinois, benefit-access, fide-snp…",
+    "last_planned_utc": "2026-12-21T23:25Z",
+    "last_plan_result": "21 Dec 23:4xZ: no Search Console read newer than 19/20 Dec, DEMAND.md and the 23:13Z pass unchanged; the build in hand is the TOWN-PAGES play step (Park Ridge, recorded on the ledger, not a planned task), and the day's third new page is that one, so no other build candidate passes the gate.",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSfBMq8bCWKiLMHqJKP"
+    "last_plan_run": "cse_014eaiSar66GEM5MAjuuNX5J"
    },
    {
     "id": "publish",
@@ -50796,9 +50806,9 @@
     ],
     "owner_open": 23,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-21T21:31Z",
-    "last_plan_result": "21 Dec 21:3xZ: no Search Console read newer than 19/20 Dec; the fire payload is the 16 Dec Make read worked at 16:32Z, 17:38Z and 18:58Z today. Local-search experiment ACQ-1399 waits for its read dates. Nothing new to gate.",
-    "last_plan_run": "cse_014eaiSev745yVHUQD6g9ZXt"
+    "last_planned_utc": "2026-12-21T23:25Z",
+    "last_plan_result": "21 Dec 23:4xZ: newest Search Console read 19 Dec 15:31Z, already placed in decision-search-map.md by the 21:31Z pass; 8 search PRs held for owner line D; no new query, defect or competitor finding since, so nothing passes the gate (next evidence: the read of 23 Dec).",
+    "last_plan_run": "cse_014eaiSar66GEM5MAjuuNX5J"
    },
    {
     "id": "technical",
@@ -51294,6 +51304,8 @@
    }
   ],
   "log": [
+   "2026-12-21T23:25Z search +0: 21 Dec 23:4xZ: newest Search Console read 19 Dec 15:31Z, already placed in decision-search-map.md by the 21:31Z pass; 8 search PRs held for owner line D; no ne…",
+   "2026-12-21T23:25Z build +0: 21 Dec 23:4xZ: no Search Console read newer than 19/20 Dec, DEMAND.md and the 23:13Z pass unchanged; the build in hand is the TOWN-PAGES play step (Park Ridge,…",
    "2026-12-21T23:13Z distribution +0: Second by outcomes (27 FB visitors in 28 days). Sweep channel-yield this session: hol-wil-1221 best (4 arrivals day one, +48h read 23 Dec); posting cap and the…",
    "2026-12-21T23:13Z partnerships +0: Ranked first by 28-day outcomes (47 org replies). Map ACT items D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry are all already worked …",
    "2026-12-21T22:31Z partnerships +0: 21 Dec 22:35Z: 33 answering organisations checked against growth.json ready: 18 of 22 open answerers hold a prepared step (nfa-0101..0119 from 29 Dec, PJ14/PJ3…",
@@ -51331,9 +51343,7 @@
    "2026-12-21T12:13Z search +0: 21 Dec: no Search Console read newer than 19/20 Dec (both already placed in decision-search-map.md). Crawled the one 'gap' row with no open work, /guides/nursi…",
    "2026-12-21T02:12Z conversion +0: Tour form and assessment held by owner word of 16 Dec (ACQ-515, reads 28 Dec); tour-form source tagging waits on owner (ACQ-1009); 28-day read shows 6 tour-for…",
    "2026-12-21T02:12Z demand +0: Checked the 16 Dec Search Console query list (payload of this launch, period 16 Nov-13 Dec) against _dist/guides on main and DEMAND.md on drafts: every query c…",
-   "2026-12-21T01:13Z technical +0: No new evidence since the 19:2xZ crawl of 20 Dec: main still d8b03b6 (no merge or deploy since #442), so the 133-URL sitemap check stands; nothing passes the g…",
-   "2026-12-21T01:13Z build +1: DEMAND.md Open at drafts 4303290 holds one worker topic (renter's lease when moving into care, added 18 Dec, >30h, routine cannot build it: statute/ordinance h…",
-   "2026-12-21T00:43Z build +0: 21 Dec 00:5xZ: no Search Console read newer than 19 Dec 15:31Z (payload repeats the 16 Dec read, on file). The 22:13Z demand candidates (smoking, cameras, pare…"
+   "2026-12-21T01:13Z technical +0: No new evidence since the 19:2xZ crawl of 20 Dec: main still d8b03b6 (no merge or deploy since #442), so the 133-URL sitemap check stands; nothing passes the g…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -75961,9 +75971,33 @@
      "where": null,
      "reopen_when": null,
      "minutes": 1
+    },
+    "objections-friction": {
+     "utc": "2026-12-21T23:25Z",
+     "run": "cse_014eaiSar66GEM5MAjuuNX5J",
+     "area": "objections-friction",
+     "opened": [
+      "Missouri Independent (republished by Yahoo News), 'Missouri bill would require senior-care referral companies to disclose financial ties', 10 Apr 2025, read 21…",
+      "KY3 / Aging Untold, 'Choosing assisted living: what families need to know', 10 Jun 2026, read 21 Dec 2026",
+      "evanstonseniorcareguide.com home page as served live on 21 Dec 2026 (assessment privacy wording)",
+      "Web search of 21 Dec 2026 for family-survey and state-law sources (ASHA 2018 study PDF unreadable here; McKnight's surveys paywalled 402; ilga.gov and legiscan…"
+     ],
+     "found": "FACT (Missouri Independent, 10 Apr 2025): the friction families report with commercial senior-care referral sites is loss of control over their contact details: a legislator described a grieving widow getting a flood of facility calls and appointments set up without her consent after a sibling entered her details; a referral-agency owner said his own search brought '40 calls in a day'; families had trouble opting out once their information was shared; the bill would require disclosure of financial ties to facilities and the consumer's sign-off before sharing. FACT (KY3, Jun 2026): consumer advice centres on what a tour hides (staff, food, level-of-care fees, reassessment), not on finding communities. FACT (live site, 21 Dec): the six-question assessment already says 'No name, no email and no phone number' and that answers stay in the browser, so the guide's anonymous first step directly answers the strongest documented objection. HYPOTHESIS: a family at a decision who has been burned by, or fears, the referral-site call flood is the guide's best-fitting visitor, and 'nobody will call you unless you ask' is a stronger hook for posts and outreach than topic hooks. UNKNOWN: whether local families share this fear (no local evidence read), and Illinois's own rule (HB4612 refused this environment). Applying it to the tour ask or form wording is a conversion change held by the owner's rule of 16 Dec (review at 25 genuine tour-form views), and post texts wait on the owner's yes for …",
+     "outcome": "nothing",
+     "ledger": [],
+     "where": null,
+     "reopen_when": "The 25-genuine-tour-form-view review (owner rule of 16 Dec): bring this objection evidence to it; or the owner's yes to new post texts (ACQ-848), when 'no one calls you unless you ask' becomes one tellable-apart hook test; or Illinois HB4612's text becomes readable here (a home-services referral ru…",
+     "minutes": 2
     }
    },
    "log": [
+    {
+     "utc": "2026-12-21T23:25Z",
+     "run": "cse_014eaiSar66GEM5MAjuuNX5J",
+     "area": "objections-friction",
+     "outcome": "nothing",
+     "ledger": []
+    },
     {
      "utc": "2026-12-21T23:11Z",
      "run": "cse_014eaiSc9RADPHUfVsnu6i2D",
