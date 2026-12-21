@@ -404,15 +404,15 @@
    "effort": 3,
    "executor": "worker (review pull request); the supervising session merges with the package",
    "done_when": "python3 build-guides.py writes every file of _dist byte for byte as before the change (the proof that no page changed); every suite passes; the review pull request lists each shared place with what now writes it, and each place left by hand with the reason; a rehearsal in a scratch clone shows two new-guide pull requests cut from the same main merging one after the other without a conflict in a source file. Or: the proposal file, with the same rehearsal as its evidence.",
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-19T14:18Z",
-   "waiting_for": "The re-cut row (#426) merged on main with the daily package of 20 Dec, which the supervising session merges at about 15:10Z. Not a wait for the owner.",
+   "waiting_for": "",
    "progress": "19 Dec 2026 (cse_014eaiSeSEkD5wJ7H6rYioQw): part 1 done: ops/improve/proposals/2026-12-19-shared-lists-collisions.md lists 8 shared places from #394-#422 with (a)/(b) per place and reasons; part 2 (build PR plus two-branch rehearsal) waits for #424.",
    "deliverable": {
     "type": "audit",
     "ref": "ops/improve/proposals/2026-12-19-shared-lists-collisions.md"
    },
-   "note": "19 Dec 21:3xZ (cse_014eaiSdL6tATui7s6AMhz5r): survey part done ahead of the cut: ops/research/shared-places-survey-2026-12-19.md lists 11 shared places on main with the PRs that touch each and a verdict per place (6 derivable from the entry: guide-only SRC defs, own RELATED key, CARDS, publishers' sentence, NAMED, footnote-exception slug list; 5 by hand with reasons). Recommended order: stack the day's list-touching PRs on one branch now (procedure proposal), then the three small build/test changes (RELATED, CARDS, footnote list) checked by diff -r _dist. PR still cut only after #426 merges.",
+   "note": "21 Dec 15:3xZ recheck: #426 merged 20 Dec 15:30Z; cut from main now possible.",
    "not_before_utc": "2026-12-21T15:40Z",
    "note_recheck": "20 Dec 15:3xZ (cse_014eaiScz7qpJquHY251HH57): recheck: package PR #442 still open and unmerged (also #430, #431), so the condition is not met; postponed 24 h (1st postponement)."
   },
@@ -496,10 +496,10 @@
     "read_when": "31 Jan 2027 and 28 Feb 2027.",
     "stop_rule": "CONTINUE monthly if 10 or more say yes or 3 or more name a use. STOP the note if fewer than 4 say yes by 28 Feb; the January page stays as the yearly update."
    },
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-19T18:32Z",
-   "waiting_for": "PR #431 (the 1 January 2027 page) and PR #430 (2027 home equity limits) live through the daily package of 20 Dec, which the supervising session merges at about 15:10Z. Not a wait for the owner.",
-   "note": "19 Dec (cse_014eaiSePdF7ueLrr3eM1J2G): (a) audited every page quoting figures that change on 1 Jan: Medicare, Extra Help, MSP, CSRA/CSMNA, SLP and VA figures were already brought up to date by earlier sessions; the one gap, the 2027 federal home equity limit on the house-selling guide, is PR #430 (reader-verified). (b) built as PR #431 (reviewed, 8 corrections plus 5 additions applied, verified).",
+   "waiting_for": "",
+   "note": "21 Dec 15:3xZ recheck: #430 and #431 merged 20 Dec 15:30Z; /guides/new-year-changes-older-parents-illinois/ answers 200 live.",
    "not_before_utc": "2026-12-21T15:40Z",
    "note_recheck": "20 Dec 15:3xZ (cse_014eaiScz7qpJquHY251HH57): recheck: package PR #442 still open and unmerged (also #430, #431), so the condition is not met; postponed 24 h (1st postponement)."
   },
@@ -550,7 +550,7 @@
    "key": "docs:checklist-contact-after-444-445",
    "priority": 4,
    "status": "waiting_on_data",
-   "not_before_utc": "2026-12-21T15:40Z",
+   "not_before_utc": "2026-12-22T15:40Z",
    "waiting_for": "#444 and #445 merged and live (ops/live.json)",
    "evidence": "PR #444 adds a hello@ line next to the line that ties the 30-day promise to the older address; PR #445 moves the promise to hello@ and leaves the checklist alone so the two cannot conflict",
    "expected_tour_acquisition_value": "none; keeps the operating document true",
@@ -559,7 +559,8 @@
    "effort": 1,
    "executor": "worker (one documentation pull request in a package)",
    "done_when": "the checklist says which address carries which duty, after both are live",
-   "found_utc": "2026-12-20T17:47Z"
+   "found_utc": "2026-12-20T17:47Z",
+   "note": "21 Dec 15:3xZ recheck (1st postponement): #444 and #445 merged 21 Dec 15:16Z/15:21Z but not live yet (ops/live.json main d8b03b6 of 20 Dec; live privacy page still shows the older address)."
   }
  ],
  "completed": [
@@ -39822,7 +39823,11 @@
    "holder": "cse_014eaiSdkDx5Ha7xjL7bPrH4",
    "utc": "2026-12-21T15:27Z",
    "since_utc": "2026-12-21T15:27Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "time_s": {
+    "tasks": 49
+   },
+   "mark_utc": "2026-12-21T15:27:49Z"
   },
   "monitor": {
    "last_utc": "2026-12-21T08:57Z"
