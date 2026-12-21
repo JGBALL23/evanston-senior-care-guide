@@ -39184,10 +39184,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-21T22:34Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Search Console payload read 16 Dec)",
-  "picked": "none (plays EMAIL-VERIFY-LINE, ANSWER-TO-PLACEMENT, FB-LINK-POSTS; investigate high-intent-searches; explore channels, search, needs)",
-  "why": "Worked the 3 worker plays (verify-line pool 0; answerers covered; FB groups wait on owner), planned 2 lanes +0, investigated high-intent searches (line D card); stopped: no-worthwhile-work; resume: 23 Dec reads"
+  "utc": "2026-12-21T23:19Z",
+  "event": "Make controller: Make API fire: timer start (recovery, waiting work, wake time or pickup), GSC read 16 Dec attached",
+  "picked": "ACQ-1495 done, ACQ-1496 done, ACQ-1497 done",
+  "why": "Worked: Niles who-to-call page as review PR #453, reviewed and corrections verified by independent readers; stopped: context-full; resume: next session"
  },
  "last_verified_action": "ACQ-1497 done 2026-12-21T23:19Z: Third independent reader checked 4bed7c4: the meals sentence now names the pick-up lunch and the Niles Cafe and matches vniles.com/1408 in scope; the Niles Tow…",
  "last_stop": {
@@ -40265,28 +40265,120 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSc9RADPHUfVsnu6i2D",
-   "utc": "2026-12-21T23:19Z",
-   "since_utc": "2026-12-21T22:56Z",
-   "stock_ready_start": 102,
-   "productive_min": 9,
-   "deliverables": [
-    "research:investigate-multiply-results (play)",
-    "review_packet:ops/reviews/niles-who-to-call.md",
-    "verification:ops/reviews/niles-who-to-call.md",
-    "verification:ops/reviews/niles-who-to-call.md"
-   ],
-   "time_s": {
-    "lab": 953,
-    "planning": 72,
-    "tasks": 388
-   },
-   "mark_utc": "2026-12-21T23:19:33Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSc9RADPHUfVsnu6i2D",
+    "start_utc": "2026-12-21T22:56Z",
+    "end_utc": "2026-12-21T23:19Z",
+    "launch": "Make API fire: timer start (recovery, waiting work, wake time or pickup), GSC read 16 Dec attached",
+    "time_by_kind": {
+     "lab": 16,
+     "planning": 1,
+     "tasks": 6,
+     "close": 0
+    },
+    "helper": {
+     "calls": 55,
+     "chars": 129892,
+     "status_calls": 1,
+     "status_chars": 54688,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 1
+    },
+    "refused_by": {
+     "close: CONTEXT FULL AFTER 23 MINUTES Say in": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 29702
+    },
+    "outcome": "Worked: Niles who-to-call page as review PR #453, reviewed and corrections verified by independent readers; stopped: context-full; resume: next session",
+    "done": 3,
+    "changed": 9,
+    "tasks": "ACQ-1495 done, ACQ-1496 done, ACQ-1497 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-22T01:10Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 3.2,
+    "budget_used_hours_7d": 15.1,
+    "productive_min": 9,
+    "deliverables": [
+     "research:investigate-multiply-results (play)",
+     "review_packet:ops/reviews/niles-who-to-call.md",
+     "verification:ops/reviews/niles-who-to-call.md",
+     "verification:ops/reviews/niles-who-to-call.md"
+    ],
+    "stop_reason": "context-full",
+    "class": "continuing",
+    "stop": null,
+    "considered": "filled by: the full Control procedure and three annexes (keep, build, review, outreach), the 53 KB first status, the Northbrook build diff (~400 lines) used as template, raw text of 15 official pages, two long quotecheck outputs, the 6 KB review brief sent three times and three reader reports. play TOWN-PAGES: Niles built (PR #453); Winnetka and Glencoe not built: New Trier Township and Glencoe sites refused this environment (403/000), not retried. play EMAIL-VERIFY-LINE: Niles adds 0 new organisations (all 4 domains known); new-domain list recorded. investigate multiply-results: play (ceiling is answer-to-listing share; reads 24/26 Dec). sweep channel-yield +0 (hol-wil-1221 best; post cap …",
+    "resume_when": "Now: open investigation areas (11), the two optional Niles additions, the next town page with readable new-domain offices; reads of 23-26 Dec",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "local-seo"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 102,
+     "ready_end": 102,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 9,
+     "empty_minutes": 3,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: TOWN-PAGES, next step: Winnetka once New Trier Township's own page can be read (it refused this environment on 21 Dec: a later session, or the owner's browser, reads it); meanwhile the next to…",
+     "investigation: 11 areas of the owner's list of 21 Dec 2026 have had no look yet (unexplored-channels, underused-channels, partnerships, competitor-advantages, new-distribution, objections-friction, industry-growth, limiting-assumptions, alternative-approaches, independent-revenue, experiments-while-waiting)",
+     "operator stock: short by 67 (first day to fill: 2026-12-23)",
+     "project discovery: lens local-seo",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbVQupSyD6sctZbqvw",
     "start_utc": "2026-12-21T22:27Z",
@@ -50274,138 +50366,12 @@
     },
     "next_work": [],
     "discovery_room": false
-   },
-   {
-    "run": "cse_014eaiSaqJU4mCyfGG7hk5Y7",
-    "start_utc": "2026-12-19T03:26Z",
-    "end_utc": "2026-12-19T03:27Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16T19:11Z)",
-    "time_by_kind": {
-     "close": 2
-    },
-    "helper": {
-     "calls": 9,
-     "chars": 86368,
-     "status_calls": 1,
-     "status_chars": 43367,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 2
-    },
-    "refused_by": {
-     "close: OPERATOR STOCK is short by 44 the": 2
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "keep"
-     ],
-     "annex_chars": 5857
-    },
-    "outcome": "Worked: reviewed queue, ledger, experiments, planner and stock in the window's last 33 min; nothing fit before 04:00Z. stopped: no-worthwhile-work; resume: window opens 12:00Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-19T04:00Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 5.3,
-    "budget_used_hours_7d": 20.9,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "class": "searched-nothing",
-    "stop": {
-     "reconsidered": "By the numbers (28 days to 18 Dec): 112 qualified visitors (34 Facebook, 13 search, 11 referral), 6 tour-form views, 0 inquiries; Search Console 22 clicks on 5,405 impressions at average position 33 (read 16 Dec, the same read in this session's payload, so nothing new). What holds the business back is search position and converting visitors to tour requests, not the volume of prepared work. Weighed: the four town who-to-call builds (ACQ-1307/1308/1323/1324, dated for the window opening at 12:00Z), planning again (all eight lanes planned in the last 14 hours), the experiments lens (no read date has come: X10 24 Dec, X03 31 Dec, X06 4 Jan), the ledger (10 running, 5 needs-owner, GEOGRAPHY unt…",
-     "open": {
-      "operator stock": {
-       "basis": "resource-limit",
-       "why": "A batch of 10-15 needs fresh reads of each organisation's own page, MX checks, the outreach annex and the disclosure and similarity checks: it does not fit the ~30 minutes before the window closed at 04:00Z. 23 Dec (Wed…"
-      },
-      "project discovery": {
-       "basis": "needs-evidence",
-       "why": "I looked at the experiments lens myself: no test's read date has come (X10 24 Dec, X03 31 Dec, X06 4 Jan) and no number has moved since the 16 Dec Search Console read; deciding keep/change/stop now would rest on no new …"
-      },
-      "planning": {
-       "basis": "low-value",
-       "why": "All eight lanes were planned within the last 14 hours (build 02:01Z, search and distribution 01:27Z) on the same evidence, mostly +0; there is no new read, reply or event since, so a re-plan would repeat them."
-      },
-      "backlog discovery": {
-       "basis": "resource-limit",
-       "why": "Three avenue classes with real page reads do not fit the ~30 minutes left before the window closed at 04:00Z; the next window (12:00Z) has room for it alongside the queued builds."
-      }
-     }
-    },
-    "considered": "queue: none ready (builds ACQ-1307/1308/1323/1324 dated 12:00Z); planner: all 8 lanes planned in last 14h, no new evidence; lab lens experiments: no read date due (next X10 24 Dec); ledger read; stock short 44 for 23 Dec, classes used up 13-18 Dec, a batch does not fit before window close; payload GSC read is the 16 Dec read already recorded; monitor not due; package due 14:00Z; ACQ-848 and ACQ-1009 wait on Joseph",
-    "resume_when": "operating window opens 2026-12-19T12:00Z (stock for 23 Dec, ACQ-1307 builds); night-watch monitor at 04:00Z; or a new Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 24,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-19T03:27Z",
-      "run": "cse_014eaiSaqJU4mCyfGG7hk5Y7",
-      "explorations": 0,
-      "avenue_classes": [],
-      "tasks_added": 0,
-      "skipped": "about 30 minutes left before the operating window closed at 04:00Z; three avenue classes with real page reads do not fit; the next window opens 12:00Z",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "experiments"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 106,
-     "ready_end": 106,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 6,
-     "empty_minutes": 3,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "operator stock: short by 44 (first day to fill: 2026-12-23)",
-     "project discovery: lens experiments",
-     "planning: build, publish, demand, search",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-21T22:34Z",
+   "written_utc": "2026-12-21T23:19Z",
    "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-21T23:22Z",
-     "what": "sweep angle channel-yield"
-    },
     {
      "utc": "2026-12-22T01:10Z",
      "what": "sweep angle draft-review"
@@ -50425,6 +50391,10 @@
     {
      "utc": "2026-12-22T04:00Z",
      "what": "night watch: monitoring pass"
+    },
+    {
+     "utc": "2026-12-22T08:13Z",
+     "what": "sweep angle operator-next"
     }
    ]
   },
@@ -50560,7 +50530,7 @@
    "released_1221": "#445 (the privacy notice's removal address) was merged by the supervising session as its own pull request at 2026-12-21T15:21Z, right after package #449 (15:16Z); both are live since 15:34Z. It leaves the excluded list. No 'hold 445' was on record (owner_decisions read at 15:11Z and 15:20Z).",
    "merged_utc": "2026-12-21T15:16Z"
   },
-  "next_discovery": "Next: the 22 Dec 14:00Z package cut; hol-wil-1221 +48h read on 23 Dec (ACQ-1494); Search Console reads of 23 and 30 Dec for LOCAL-INTENT and TOWN-PAGES; PRs #384/#435/#436 re-cut with line D. Waiting on Joseph: package lines D, E (Elderwerks #428), A, C, F; ACQ-1009; ACQ-1435.",
+  "next_discovery": "Next: open investigation areas (11 of his list); the two optional Niles additions (Maine Township Emergency Assistance, assisted-living pointer) as one Improve round on PR #453; the next town page whose offices are new and readable (Kenilworth, Highwood, Des Plaines; Winnetka/Glencoe sites refuse this environment); 22 Dec 14:00Z package cut (PR #453 verified). Waiting on Joseph: package lines D, E (#428), A, C, F; ACQ-1009; ACQ-1435.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
