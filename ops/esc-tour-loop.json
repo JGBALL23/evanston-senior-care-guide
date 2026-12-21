@@ -39755,16 +39755,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScGdVRgf1eRJBqVwy2",
-   "utc": "2026-12-21T13:10Z",
+   "utc": "2026-12-21T13:44Z",
    "since_utc": "2026-12-21T12:41Z",
    "stock_ready_start": 106,
    "time_s": {
-    "planning": 727,
+    "planning": 2769,
     "tasks": 341,
     "projects": 707
    },
-   "mark_utc": "2026-12-21T13:10:35Z",
-   "productive_min": 4,
+   "mark_utc": "2026-12-21T13:44:37Z",
+   "productive_min": 6,
    "deliverables": [
     "pr:PR #448",
     "pr:PR #448",
@@ -50724,9 +50724,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-21T01:44Z",
-    "next_check_utc": "2026-12-21T13:44Z",
-    "last_result": "Evidence unchanged since 20 Dec 14:1xZ: newest Search Console read still 19 Dec (already swept); the fire payload carries the 16 Dec read (already swept). DEMAND.md's only open topic (renter's lease) was built this session as PR #447 (ACQ-1472). No new candidate with new evidence.",
+    "last_checked_utc": "2026-12-21T13:44Z",
+    "next_check_utc": "2026-12-22T01:44Z",
+    "last_result": "Evidence unchanged: newest Search Console read 19 Dec (swept), the fire payload carries the 16 Dec read (swept); DEMAND.md on drafts fe57760 has no open topic (renter's lease built as #447, in today's package). No new candidate with new evidence.",
     "last_added": 0
    },
    {
@@ -50769,9 +50769,9 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-21T01:44Z",
-    "next_check_utc": "2026-12-21T13:44Z",
-    "last_result": "main d8b03b6 vs 544adc8: 36 guides changed (#442 package). quotecheck on all 36: 27 all FOUND. 9 with NOT FOUND, every one explained by fetching, none by a source change: nilestownshipgov.com now serves a bot-challenge page ('Making sure you're not a bot', 7 KB) that quotecheck counts as READABLE, …",
+    "last_checked_utc": "2026-12-21T13:44Z",
+    "next_check_utc": "2026-12-22T01:44Z",
+    "last_result": "main still d8b03b67 (13:40Z): no guide changed on main since the 20 Dec sweep checked all 36 guides #442 changed; the new pages in today's package were each read by an independent reader before (packets for #446, #447, #429, #440; #443 verified ACQ-1454). Nothing to audit anew.",
     "last_added": 0
    },
    {
@@ -50928,6 +50928,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-21T13:44Z live-accuracy +0: main still d8b03b67 (13:40Z): no guide changed on main since the 20 Dec sweep checked all 36 guides #442 changed; the new pages in today's package were each re…",
+   "2026-12-21T13:44Z asset-gaps +0: Evidence unchanged: newest Search Console read 19 Dec (swept), the fire payload carries the 16 Dec read (swept); DEMAND.md on drafts fe57760 has no open topic …",
    "2026-12-21T13:10Z publish-ready +0: parent-home-alone-winter-heat-illinois is in open batch #446 (ported from drafts 4303290; drafts has changed since only in DEMAND.md, fe57760), going into toda…",
    "2026-12-21T13:10Z draft-review +0: drafts fe57760 (no 6 AM routine commit today) vs main plus today's package branch: only licensed-assisted-living-near-evanston-idph-list is not on main; it has…",
    "2026-12-21T12:13Z operator-next +0: 21 Dec 12:3xZ: re-read state/growth/NEXT changes since 20 Dec 12:26Z (sender transition commits, fb-lf-1215 shipped). Plan unchanged: hol-wil-1221 ready, link …",
@@ -50985,9 +50987,7 @@
    "2026-12-17T13:25Z publish-ready +0: 17 Dec 13:3xZ: drafts head 07f3938 unchanged; no drafts-only page, so nothing qualifies for a publish batch. Worker guides go as review PRs against main.",
    "2026-12-17T13:25Z draft-review +0: 17 Dec 13:3xZ: drafts head 07f3938 (unchanged); guide slugs on drafts compared with main's build-guides.py: no draft-only guide, so nothing to review.",
    "2026-12-17T12:42Z site-health +0: Clean, 17 Dec 2026: live sitemap 115 URLs, all HTTP 200 with a phone agent, identical to main 4643afd's sitemap.xml; styles/app/nav/assessment JS, /?tour=form,…",
-   "2026-12-17T02:53Z asset-gaps +0: 17 Dec: re-read Make's Search Console read of 16 Dec (the only one since 9 Dec, already worked by the 16 Dec search-demand lens): every query cluster with 10+ …",
-   "2026-12-17T02:50Z live-accuracy +1: 17 Dec: main now 4643afd (#362 merged); quotecheck --all: 5 guides flagged. Real: moving-parent-to-illinois-from-another-state and younger-onset-dementia-care-…",
-   "2026-12-17T01:54Z publish-ready +0: 17 Dec: no drafts-only page exists (draft-review, drafts head 07f3938), so none qualifies for a publish batch; worker guides go as review PRs against main, whi…"
+   "2026-12-17T02:53Z asset-gaps +0: 17 Dec: re-read Make's Search Console read of 16 Dec (the only one since 9 Dec, already worked by the 16 Dec search-demand lens): every query cluster with 10+ …"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
