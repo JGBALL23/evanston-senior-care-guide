@@ -121,6 +121,13 @@ const PRIMARY_HOSTS = [
   // official site for its own services, contacts and eligibility. Named under
   // Tests changed in the review pull request.
   "mortongroveil.org",    // Village of Morton Grove programs
+  // Added 2026-12-20 by the ESCG worker (ACQ-1324) under the same owner's
+  // rule of 15 Dec 2026: each government body's own official site for its
+  // own services, contacts and eligibility. Named under Tests changed in the
+  // review pull request.
+  "northbrook.il.us",     // Village of Northbrook programs
+  "northfieldtownship.com", // Northfield Township programs
+  "northbrook.info",      // Northbrook Public Library's own services
   // villageofwinnetka.org added 2026-12-16 by the ESCG worker (ACQ-1191) under
   // the owner's source rule of 15 Dec 2026: a public body's official site cited
   // for its own services (the Fire Department's medication drop-box and sharps
@@ -173,6 +180,12 @@ const PRIMARY_HOSTS = [
   // official site for its own services and contacts. Named under Tests
   // changed in the review pull request.
   "lincolnwoodil.org",    // Village of Lincolnwood programs
+  // oig.hhs.gov added 2026-12-19 by the ESCG worker (ACQ-1400) under the
+  // owner's source rule of 15 Dec 2026: the HHS Office of Inspector General's
+  // own advisory opinion, cited for what it says about the arrangement it
+  // reviewed. A federal government host, the same class as cms.gov. Named
+  // under 'Tests changed' in its review pull request.
+  "oig.hhs.gov",          // HHS OIG advisory opinions, their own text only
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
@@ -2413,6 +2426,9 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "glenviewpl.org": "Glenview Public Library",
     "chicago.gov": "City of Chicago",
     "lincolnwoodil.org": "Village of Lincolnwood",
+    "northbrook.il.us": "Village of Northbrook",
+    "northfieldtownship.com": "Northfield Township",
+    "northbrook.info": "Northbrook Public Library",
     "irs.gov": "Internal Revenue Service",
     "consumerfinance.gov": "Consumer Financial Protection Bureau",
     "hud.gov": "U.S. Department of Housing and Urban Development",
@@ -2426,6 +2442,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     // 17 Dec 2026 (ESCG worker ACQ-1212): chicago.gov joined PRIMARY_HOSTS.
     "chicago.gov": "City of Chicago",
     "acl.gov": "Administration for Community Living",
+    "oig.hhs.gov": "HHS Office of Inspector General",
   };
   const unnamed = PRIMARY_HOSTS.filter((d) => !NAMED[d] || mt.indexOf(NAMED[d]) === -1);
   check("methodology page names every kind of source the gate lets through", unnamed.length === 0, unnamed.join(" "));
