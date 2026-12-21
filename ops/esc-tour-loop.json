@@ -39228,10 +39228,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-21T23:19Z",
-  "event": "Make controller: Make API fire: timer start (recovery, waiting work, wake time or pickup), GSC read 16 Dec attached",
-  "picked": "ACQ-1495 done, ACQ-1496 done, ACQ-1497 done",
-  "why": "Worked: Niles who-to-call page as review PR #453, reviewed and corrections verified by independent readers; stopped: context-full; resume: next session"
+  "utc": "2026-12-21T23:39Z",
+  "event": "Make controller: completion of cse_014eaiSc9RADPHUfVsnu6i2D",
+  "picked": "ACQ-1498 done, ACQ-1499 done",
+  "why": "Worked: Park Ridge who-to-call built, reviewed, corrected and verified as PR #454 (carries Niles #453); one investigation area recorded; stopped: no-worthwhile-work; resume: 22 Dec next town page"
  },
  "last_verified_action": "ACQ-1499 done 2026-12-21T23:38Z: Second independent reader checked fb458203: all five first-round points hold (R1 township residents only, R2 paid membership and unknown access for non-members…",
  "last_stop": {
@@ -40309,26 +40309,159 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSar66GEM5MAjuuNX5J",
-   "utc": "2026-12-21T23:39Z",
-   "since_utc": "2026-12-21T23:20Z",
-   "stock_ready_start": 102,
-   "productive_min": 10,
-   "time_s": {
-    "lab": 340,
-    "planning": 7,
-    "tasks": 788
-   },
-   "mark_utc": "2026-12-21T23:38:55Z",
-   "deliverables": [
-    "review_packet:ops/reviews/park-ridge-who-to-call.md",
-    "verification:ops/reviews/park-ridge-who-to-call.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSar66GEM5MAjuuNX5J",
+    "start_utc": "2026-12-21T23:20Z",
+    "end_utc": "2026-12-21T23:39Z",
+    "launch": "completion of cse_014eaiSc9RADPHUfVsnu6i2D",
+    "time_by_kind": {
+     "lab": 6,
+     "planning": 0,
+     "tasks": 13,
+     "close": 1
+    },
+    "helper": {
+     "calls": 45,
+     "chars": 226543,
+     "status_calls": 3,
+     "status_chars": 116955,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 2
+    },
+    "refused_by": {
+     "investigate: ": 1,
+     "close: OPERATOR STOCK is short by 67 the": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 26019
+    },
+    "outcome": "Worked: Park Ridge who-to-call built, reviewed, corrected and verified as PR #454 (carries Niles #453); one investigation area recorded; stopped: no-worthwhile-work; resume: 22 Dec next town page",
+    "done": 2,
+    "changed": 6,
+    "tasks": "ACQ-1498 done, ACQ-1499 done",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-22T01:10Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 3.5,
+    "budget_used_hours_7d": 15.4,
+    "productive_min": 10,
+    "deliverables": [
+     "review_packet:ops/reviews/park-ridge-who-to-call.md",
+     "verification:ops/reviews/park-ridge-who-to-call.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "The constraint is demand: 101 qualified visitors in 28 days, 6 tour-form views, 0 inquiries; local decision searches sit at positions 55-90; the plays that reach a family at the moment of choosing (community-name and comparison pages #432-#438, local press, Nextdoor, the arrival tag on the tour form, the way of earning) all wait on Joseph. This session executed the one play the worker holds (TOWN-PAGES: Park Ridge built, independently reviewed, corrected and verified as PR #454, which also carries Niles #453) and took one real look at his list (objections-friction: the documented family objection is the call flood from referral sites, which the guide's anonymous assessment already answers; …",
+     "open": {
+      "play": {
+       "basis": "resource-limit",
+       "why": "TOWN-PAGES is the only play the worker can execute, and the owner's limit of three new guides a Chicago day is used for 21 Dec (#452, #453, #454). The next town (Des Plaines, then Highland Park or Glencoe) is due from 2…"
+      },
+      "investigation": {
+       "basis": "low-value",
+       "why": "One area (objections-friction) looked at properly this session with sources read today; a second skimmed look in the same session would repeat the previous sessions' reads of 21 Dec (high-intent-searches, multiply-resul…"
+      },
+      "operator stock": {
+       "basis": "low-value",
+       "why": "22 Dec is fully stocked (50) and 24 Dec is a holiday. The pools near Evanston are recorded used up for almost every class, EMAIL-OFFER failed its hypothesis and EMAIL-VERIFY-LINE needs a live line: the new Park Ridge an…"
+      },
+      "project discovery": {
+       "basis": "needs-evidence",
+       "why": "The lenses that bear on the constraint need the Search Console read of 23 Dec (local-seo lens) or the owner's answers on lines C and D; nothing new has arrived since the 21 Dec passes, so a look today would restate them."
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "Build and search planned this session (+0: no Search Console read after 19/20 Dec, DEMAND unchanged); every other lane was planned on 21 Dec with +0 and no new evidence has arrived since. The next evidence is the 23 Dec…"
+      },
+      "backlog discovery": {
+       "basis": "needs-evidence",
+       "why": "The backlog avenues (search gaps, channels, quality, frontier) were swept on 21 Dec by earlier sessions with nothing new; the open items wait on the owner (ACQ-848, ACQ-1009, ACQ-1435) or on dated reads (24, 26, 28 Dec)."
+      }
+     },
+     "constraint": {
+      "ten_times": "Town Facebook posts brought the most visitors per attempt (34 of 57 in 26 days); ten times as many need new groups and new post texts, which wait on Joseph (five groups not joined; his yes on posts after 18 Dec, ACQ-848). Town pages are capped by his three-a-day limit; the decision-stage plays wait on his lines C and …",
+      "next_best": "A batch of verify-our-line emails to the Park Ridge and Niles offices named on the new pages: not taken because the lines are not live until #453/#454 merge, and a verify email about an unpublished page asks the office to check something it cannot see.",
+      "worthwhile_when": "#453/#454 merged (verify-line emails become possible); the Chicago day turns (22 Dec 06:00Z: next town page); the Search Console read of 23 Dec; Joseph's answers on lines C/D or ACQ-848; any organisation reply or tour request."
+     }
+    },
+    "considered": "Play TOWN-PAGES: Park Ridge built (PR #454); day cap of three new guides reached. Investigation objections-friction: nothing, reopen at the 25-view review. Plan build +0, search +0 (no new Search Console read). Event waits ACQ-848, ACQ-1009, ACQ-1435: waiting on Joseph, unchanged. Stock: 22 Dec full, cold pools used up, verify-line targets need #453/#454 live. Lab local-seo and project discovery: need the 23 Dec read.",
+    "resume_when": "22 Dec 06:00Z Chicago day turns (next town page: Des Plaines); merge of #453/#454; Search Console read of 23 Dec; owner answers on lines C/D or ACQ-848",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-21T23:39Z",
+      "run": "cse_014eaiSar66GEM5MAjuuNX5J",
+      "explorations": 0,
+      "avenue_classes": [],
+      "tasks_added": 0,
+      "skipped": "Backlog avenues swept on 21 Dec with nothing new; their open items wait on Joseph or on reads dated 23-28 Dec",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "local-seo"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 102,
+     "ready_end": 102,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 9,
+     "empty_minutes": 3,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: TOWN-PAGES, next step: From 22 Dec (Chicago): Des Plaines (Maine Township, already answered; the township's pages read for Park Ridge on 21 Dec carry over), then Highland Park or Glencoe; Winn…",
+     "investigation: 10 areas of the owner's list of 21 Dec 2026 have had no look yet (unexplored-channels, underused-channels, partnerships, competitor-advantages, new-distribution, industry-growth, limiting-assumptions, alternative-approaches, independent-revenue, experiments-while-waiting)",
+     "operator stock: short by 67 (first day to fill: 2026-12-23)",
+     "project discovery: lens local-seo",
+     "planning: publish, demand, technical, conversion",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSc9RADPHUfVsnu6i2D",
     "start_utc": "2026-12-21T22:56Z",
@@ -50335,98 +50468,10 @@
     },
     "next_work": [],
     "discovery_room": false
-   },
-   {
-    "run": "cse_014eaiSbpEFvufhcKwEhhn4Z",
-    "start_utc": "2026-12-19T03:56Z",
-    "end_utc": "2026-12-19T04:00Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "time_by_kind": {
-     "monitor": 2,
-     "close": 2
-    },
-    "helper": {
-     "calls": 13,
-     "chars": 43246,
-     "status_calls": 2,
-     "status_chars": 31841,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 1
-    },
-    "refused_by": {
-     "close: TIME IS NOT UP this session has": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "monitor"
-     ],
-     "annex_chars": 9811
-    },
-    "outcome": "Worked night watch: site 4/4 OK, 0 tour requests, no new org replies, #384 dirty queued as ACQ-1364; stopped: time (operating window closed 04:00Z); resume: window opens 12:00Z",
-    "done": 0,
-    "changed": 2,
-    "tasks": "ACQ-1364 ready (added)",
-    "next": "no",
-    "wake_minutes": 268,
-    "next_due_utc": "2026-12-19T08:58Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.4,
-    "budget_used_hours_7d": 20.4,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "time",
-    "class": "monitor-only",
-    "stop": null,
-    "considered": "Monitor a-h done (site, Netlify totals, Gmail tour/org, PRs: #392 merged, #384 dirty, 28 others clean; GSC read 16 Dec already recorded; outcomes not due before 05:00 Chicago). Nothing else eligible: operating window closed 04:00Z (only night watch runs).",
-    "resume_when": "night watch monitor 08:58Z; operating window opens 2026-12-19T12:00Z (ACQ-1307, ACQ-1308, ACQ-1323, ACQ-1364)",
-    "sweep_due_left": [],
-    "sessions_24h": 24,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": "the usage reserve is in its last quarter (kept for monitoring, the daily package and ready tasks)"
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 106,
-     "ready_end": 106,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 6,
-     "empty_minutes": 3,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [],
-    "discovery_room": false
    }
   ],
   "next": {
-   "written_utc": "2026-12-21T23:19Z",
+   "written_utc": "2026-12-21T23:39Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -51679,7 +51724,7 @@
    "exhausted_base_hours": 3,
    "exhausted_max_hours": 6,
    "exhausted_until_utc": "",
-   "empty_streak": 5,
+   "empty_streak": 6,
    "log": [
     {
      "utc": "2026-12-21T22:33Z",
@@ -53235,16 +53280,12 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key explored before is accepted and marked as a repeat (say what is new with --new-evidence). Explore records are checks of what exists: they do not open the way to a close for no-worthwhile-work. That close needs one real lab look by this session (project_discovery.how, recorded with project-discover), or --fallback-skipped with the reason, and the stop statement the helper asks for (THE STOP STANDARD, helper 5.1, owner 18 Dec 2026). No rest follows a conclusion (17 Dec 2026, helper v5.0, on the owner's words of that day).",
    "last_conclusion": {
-    "utc": "2026-12-21T22:34Z",
-    "run": "cse_014eaiSbVQupSyD6sctZbqvw",
-    "explorations": 3,
-    "avenue_classes": [
-     "channels",
-     "needs",
-     "search"
-    ],
+    "utc": "2026-12-21T23:39Z",
+    "run": "cse_014eaiSar66GEM5MAjuuNX5J",
+    "explorations": 0,
+    "avenue_classes": [],
     "tasks_added": 0,
-    "skipped": null,
+    "skipped": "Backlog avenues swept on 21 Dec with nothing new; their open items wait on Joseph or on reads dated 23-28 Dec",
     "rest_hours": 0
    },
    "exhausted_base_hours_was": 12,
@@ -75974,7 +76015,7 @@
    "in_force_for_worker_utc": "2026-12-18T21:17Z",
    "lens_back_utc": "2026-12-18T21:40Z"
   },
-  "next_discovery": "Next due: sweep channel-yield 23:22Z, draft-review/publish-ready 01:10Z, night watch 04:00Z; reads of hol-wil-1221 at +48h (ACQ-1494) and the Search Console reads of 23 Dec. Waiting on Joseph: ACQ-848 (after-holiday post slots), ACQ-1009 (tour-form-view tag), ACQ-1435 (Evanston hub).",
+  "next_discovery": "From 22 Dec 06:00Z (Chicago day): next TOWN-PAGES step, Des Plaines (Maine Township pages read 21 Dec), then Highland Park or Glencoe; after #453/#454 merge, verify-our-line emails to the Niles and Park Ridge offices. Waiting on Joseph: lines C and D, ACQ-848 posts, ACQ-1435 hub answers; Search Console read of 23 Dec for planning and the local-seo lens.",
   "investigation": {
    "since_utc": "2026-12-21T21:11Z",
    "about": "The owner, 21 Dec 2026: 'I am particularly concerned about repeated sessions concluding that no worthwhile work exists while the business has yet to generate consistent customer inquiries. Before reaching that conclusion, genuinely investigate' thirteen areas (the helper holds his list: INVESTIGATION_AREAS). 'If no worthwhile authorized action genuinely exists after meaningful investigation, stopping is acceptable. Record the evidence, remaining constraints, and what would make additional work worthwhile.' 'Do not manufacture busywork simply to appear productive.' An area is open until one real look is recorded for it since his message (investigate AREA --from FILE). After that nothing asks for another: a session reopens an area when something has changed for it, and says what. No count, minutes, wait or quota belongs to this block. UNDO: remove planner/investigation.",
