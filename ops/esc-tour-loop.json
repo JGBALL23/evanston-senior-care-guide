@@ -615,19 +615,19 @@
    "waiting_for": "The package cut of 21 Dec (window 14:00-15:00Z); the task's own DO says it is done at the next package cut, and today's package (package:20261220) is already done. Checked by cse_014eaiSbqiJYauYD3nnaCNt2 at 22:40Z on 20 Dec."
   },
   {
-   "id": "ACQ-1475",
+   "id": "ACQ-1477",
    "task": "Verify the corrections to parent-lease-moving-into-care-evanston",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:parent-lease-moving-into-care-evanston:a732a86",
+   "key": "verify:parent-lease-moving-into-care-evanston:e5e70dc",
    "priority": 1,
-   "evidence": "commit a732a86 on claude/guide-renter-lease-moving-into-care (PR #447)",
+   "evidence": "commit e5e70dc on claude/guide-renter-lease-moving-into-care (PR #447)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-21T01:39Z"
+   "found_utc": "2026-12-21T01:41Z"
   }
  ],
  "completed": [
@@ -38574,6 +38574,50 @@
    },
    "done_utc": "2026-12-21T01:39Z",
    "minutes": 7
+  },
+  {
+   "id": "ACQ-1475",
+   "task": "Verify the corrections to parent-lease-moving-into-care-evanston",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-lease-moving-into-care-evanston:a732a86",
+   "priority": 1,
+   "evidence": "commit a732a86 on claude/guide-renter-lease-moving-into-care (PR #447)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-21T01:39Z",
+   "result": "Independent reader agent checked the 8 sentences a732a86 changed: quotecheck 7/7 FOUND, 5 pages read. Seven hold (HB5292 scope, City FAQ re-renting sentence, desc and card, code library note, rent-assistance contacts). Reopened: the no-written-lease sentence quotes an RLTO-only FAQ answer without limiting it to a unit the Evanston ordinance covers; corrected sentence given in the packet.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/parent-lease-moving-into-care-evanston.md"
+   },
+   "done_utc": "2026-12-21T01:41Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-1476",
+   "task": "Re-correct parent-lease-moving-into-care-evanston per the reader check of a732a86 (no-written-lease sentence scoped to ordinance-covered units)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "recorrect:parent-lease-moving-into-care-evanston:a732a86",
+   "priority": 1,
+   "evidence": "Reader check 2026-12-21 in ops/reviews/parent-lease-moving-into-care-evanston.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "sentence replaced with the reader's corrected sentence; checks pass; verify task added",
+   "status": "done",
+   "found_utc": "2026-12-21T01:41Z",
+   "result": "Replaced the no-written-lease sentence with the reader's corrected sentence (scoped to a unit Evanston's ordinance covers; says what the page does not cover) in e5e70dc on PR #447. build ok, test.js 837/837, check-guides 10435/0, quotecheck 7/7 FOUND, 5 pages read. Verify task added.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "e5e70dc (PR #447)"
+   },
+   "done_utc": "2026-12-21T01:41Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -38584,7 +38628,7 @@
   "picked": "none worked; no ready tasks",
   "why": "Worked: planned publish and build (+0), one lab look (empty); stopped: no-worthwhile-work; resume: 14:00Z package cut and PJ33 step"
  },
- "last_verified_action": "ACQ-1474 done 2026-12-21T01:39Z: Applied all 3 required corrections (HB5292 scope in the short answer; City FAQ re-renting sentence scoped to a tenant ending the lease over repairs; desc and c…",
+ "last_verified_action": "ACQ-1476 done 2026-12-21T01:41Z: Replaced the no-written-lease sentence with the reader's corrected sentence (scoped to a unit Evanston's ordinance covers; says what the page does not cover) i…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -39661,20 +39705,26 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSegGMGUi6KyzmY28ta",
-   "utc": "2026-12-21T01:39Z",
+   "utc": "2026-12-21T01:41Z",
    "since_utc": "2026-12-21T01:11Z",
    "stock_ready_start": 106,
    "time_s": {
     "planning": 160,
-    "tasks": 1537
+    "tasks": 1698
    },
-   "mark_utc": "2026-12-21T01:39:17Z",
-   "productive_min": 12,
+   "mark_utc": "2026-12-21T01:41:58Z",
+   "productive_min": 16,
    "deliverables": [
     "guide:PR #447 (0c5ca88); drafts fe57760",
     "review_packet:ops/reviews/parent-lease-moving-into-care-evanston.md",
-    "correction:a732a86 (PR #447)"
-   ]
+    "correction:a732a86 (PR #447)",
+    "verification:ops/reviews/parent-lease-moving-into-care-evanston.md",
+    "correction:e5e70dc (PR #447)"
+   ],
+   "current": {
+    "what": "ACQ-1477",
+    "since_utc": "2026-12-21T01:41Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-20T21:00Z"
