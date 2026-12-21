@@ -542,25 +542,6 @@
    "found_utc": "2026-12-21T17:38Z",
    "not_before_utc": "2026-12-23T15:30Z",
    "note": "Waits for PR #452 (same section) to merge or close."
-  },
-  {
-   "id": "ACQ-1486",
-   "task": "REPLY HELP (ANSWER TO PLACEMENT): the State insurance regulator's information desk answered the verify-our-line email em-1218v01 (sent 18 Dec) on 21 Dec 17:27Z, forwarded through its external-review unit and signed by its life-complaints staff, asking for a PDF copy of the guide 'for review so the Department understands what you are providing'. Prepare for the operator: (1) a PDF of the one live page the email named (long-term-care-insurance-assisted-living-illinois), printed from the live site today; (2) a short plain-text reply that says what the guide is (a free website, the one page attached, the address of the whole site), repeats the two questions only if useful, and carries the default line; no commitments, no claims beyond the records. Enter both as one reply_draft item in growth.json ready, with a note that a regulator's complaints unit is asking, so the supervising session decides whether Joseph sees it before it goes.",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "plan",
-   "key": "partnerships:idoi-reply-pdf-1221",
-   "evidence": "Gmail (domain account), thread of em-1218v01: our email of 18 Dec 15:22Z; the Department's answer of 21 Dec 17:27Z (read 21 Dec 18:5xZ by this session); no reply_draft for it in growth.json; no task in the queue mentions it.",
-   "expected_tour_acquisition_value": "A state agency reviewing the guide can lead to a correction confirmed by the regulator or a listing; a slow or no answer risks the thread being read as unexplained. Moves organisation replies and ANSWER-TO-PLACEMENT.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "PDF of the live page and the reply text are in ops/proposals, disclosure_check passes, and one reply_draft item with status ready is in growth.json ready.",
-   "score": 9.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-21T18:29Z"
   }
  ],
  "completed": [
@@ -38915,6 +38896,34 @@
     "ref": "#452"
    },
    "done_utc": "2026-12-21T17:37Z"
+  },
+  {
+   "id": "ACQ-1486",
+   "task": "REPLY HELP (ANSWER TO PLACEMENT): the State insurance regulator's information desk answered the verify-our-line email em-1218v01 (sent 18 Dec) on 21 Dec 17:27Z, forwarded through its external-review unit and signed by its life-complaints staff, asking for a PDF copy of the guide 'for review so the Department understands what you are providing'. Prepare for the operator: (1) a PDF of the one live page the email named (long-term-care-insurance-assisted-living-illinois), printed from the live site today; (2) a short plain-text reply that says what the guide is (a free website, the one page attached, the address of the whole site), repeats the two questions only if useful, and carries the default line; no commitments, no claims beyond the records. Enter both as one reply_draft item in growth.json ready, with a note that a regulator's complaints unit is asking, so the supervising session decides whether Joseph sees it before it goes.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partnerships:idoi-reply-pdf-1221",
+   "evidence": "Gmail (domain account), thread of em-1218v01: our email of 18 Dec 15:22Z; the Department's answer of 21 Dec 17:27Z (read 21 Dec 18:5xZ by this session); no reply_draft for it in growth.json; no task in the queue mentions it.",
+   "expected_tour_acquisition_value": "A state agency reviewing the guide can lead to a correction confirmed by the regulator or a listing; a slow or no answer risks the thread being read as unexplained. Moves organisation replies and ANSWER-TO-PLACEMENT.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "PDF of the live page and the reply text are in ops/proposals, disclosure_check passes, and one reply_draft item with status ready is in growth.json ready.",
+   "score": 9.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-21T18:29Z",
+   "result": "The State insurance regulator's information desk answered em-1218v01 on 21 Dec 17:27Z (via its external-review unit, signed by life-complaints staff) asking for a PDF of the guide. Printed the live page the email named to PDF from the live site (9 pages, ends with the default line; contains no recommend/buy/purchase) and wrote a short reply for the operator: what the site is, the one page attached, offer of any other page, that the page sells, quotes and recommends no policy, a correction offered; default line; disclosure_check PASS. One reply_draft item, status ready, in growth.json with a note that the supervising session decides whether Joseph sees it first.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/reply-idoi-pdf-2026-12-21.md"
+   },
+   "sources": "Gmail thread of em-1218v01 (read 21 Dec); live page long-term-care-insurance-assisted-living-illinois (printed 21 Dec)",
+   "lesson": "A verify-our-line email to a regulator's general desk can be routed to a complaints unit; the answer asks what the guide is rather than confirming the wording.",
+   "done_utc": "2026-12-21T18:30Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -38925,7 +38934,7 @@
   "picked": "none",
   "why": "Worked: site crawl clean, publish/technical plan +0, assets lab empty; stopped: no-worthwhile-work; resume: next Search Console read (~23 Dec) or a merge or reply"
  },
- "last_verified_action": "ACQ-1483 done 2026-12-21T17:37Z: Review PR #452 against main (branch claude/medicare-al-cost-20261221, commit eb79533): the 'who pays instead' section of does-medicare-pay-for-senior-care now …",
+ "last_verified_action": "ACQ-1486 done 2026-12-21T18:30Z: The State insurance regulator's information desk answered em-1218v01 on 21 Dec 17:27Z (via its external-review unit, signed by life-complaints staff) asking fo…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -40001,19 +40010,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSegwnXkaazQuzdkg4d",
-   "utc": "2026-12-21T18:29Z",
+   "utc": "2026-12-21T18:30Z",
    "since_utc": "2026-12-21T18:26Z",
    "stock_ready_start": 102,
-   "productive_min": 1,
+   "productive_min": 2,
    "time_s": {
     "planning": 140,
-    "lab: nothing found": 78
+    "lab: nothing found": 78,
+    "tasks": 41
    },
-   "mark_utc": "2026-12-21T18:29:38Z",
-   "current": {
-    "what": "plan:partnerships",
-    "since_utc": "2026-12-21T18:29Z"
-   }
+   "mark_utc": "2026-12-21T18:30:19Z",
+   "deliverables": [
+    "email_draft:ops/proposals/reply-idoi-pdf-2026-12-21.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-21T08:57Z"
