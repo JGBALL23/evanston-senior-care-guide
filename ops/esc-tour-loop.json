@@ -564,19 +564,19 @@
    "found_utc": "2026-12-21T21:03Z"
   },
   {
-   "id": "ACQ-1495",
-   "task": "Review niles-who-to-call under the review rules",
+   "id": "ACQ-1496",
+   "task": "Verify the corrections to niles-who-to-call",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:niles-who-to-call",
+   "key": "verify:niles-who-to-call:9d8b4ea",
    "priority": 1,
-   "evidence": "Build commit eb2dfcc on claude/niles-who-to-call, review PR #453 (play TOWN-PAGES, 21 Dec 2026)",
+   "evidence": "Correction commit 9d8b4ea on claude/niles-who-to-call (PR #453), per ops/reviews/niles-who-to-call.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/niles-who-to-call.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-21T23:09Z"
+   "found_utc": "2026-12-21T23:15Z"
   }
  ],
  "completed": [
@@ -39128,6 +39128,28 @@
     "ref": "PR #436"
    },
    "done_utc": "2026-12-21T21:01Z"
+  },
+  {
+   "id": "ACQ-1495",
+   "task": "Review niles-who-to-call under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:niles-who-to-call",
+   "priority": 1,
+   "evidence": "Build commit eb2dfcc on claude/niles-who-to-call, review PR #453 (play TOWN-PAGES, 21 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/niles-who-to-call.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-21T23:09Z",
+   "result": "Independent reader (agent in this session) reviewed niles-who-to-call at eb2dfcc: 27 quotations, 49 claims scope-checked, 0 scope defects, 5 corrections required, all because nilestownshipgov.com served the reader a bot wall. Verdict: publish-ready after corrections. Corrections applied as 9d8b4ea on claude/niles-who-to-call (PR #453): the Niles Township claims were removed and a link to the live Skokie page added; three recommended additions were applied. Quotation checker after the corrections: 23 of 23 found, 0 unreadable. The corrections are checked by verify task key verify:niles-who-to-call:9d8b4ea.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/niles-who-to-call.md"
+   },
+   "lesson": "quotecheck counts an Anubis bot-check page (HTTP 200) as read; a 'Making sure you're not a bot' title should count as unreadable.",
+   "done_utc": "2026-12-21T23:15Z"
   }
  ],
  "blocked": [],
@@ -39138,7 +39160,7 @@
   "picked": "none (plays EMAIL-VERIFY-LINE, ANSWER-TO-PLACEMENT, FB-LINK-POSTS; investigate high-intent-searches; explore channels, search, needs)",
   "why": "Worked the 3 worker plays (verify-line pool 0; answerers covered; FB groups wait on owner), planned 2 lanes +0, investigated high-intent searches (line D card); stopped: no-worthwhile-work; resume: 23 Dec reads"
  },
- "last_verified_action": "ACQ-1491 done 2026-12-21T21:01Z: #436 not refreshed: SOURCE CONFLICT in build-guides.py, left unresolved by rule. Main (re-cut row #448, ACQ-1400, merged 21 Dec 15:16Z) replaced the related-gu…",
+ "last_verified_action": "ACQ-1495 done 2026-12-21T23:15Z: Independent reader (agent in this session) reviewed niles-who-to-call at eb2dfcc: 27 quotations, 49 claims scope-checked, 0 scope defects, 5 corrections requir…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -40215,18 +40237,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc9RADPHUfVsnu6i2D",
-   "utc": "2026-12-21T23:13Z",
+   "utc": "2026-12-21T23:15Z",
    "since_utc": "2026-12-21T22:56Z",
    "stock_ready_start": 102,
    "productive_min": 3,
    "deliverables": [
-    "research:investigate-multiply-results (play)"
+    "research:investigate-multiply-results (play)",
+    "review_packet:ops/reviews/niles-who-to-call.md"
    ],
    "time_s": {
     "lab": 953,
-    "planning": 72
+    "planning": 72,
+    "tasks": 116
    },
-   "mark_utc": "2026-12-21T23:13:05Z"
+   "mark_utc": "2026-12-21T23:15:01Z",
+   "current": {
+    "what": "ACQ-1496",
+    "since_utc": "2026-12-21T23:15Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
