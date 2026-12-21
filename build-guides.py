@@ -938,6 +938,10 @@ SRC = {
                            'https://www.dhs.state.il.us/page.aspx?item=172735'),
     "idoa_self_neglect_dep": ('Illinois Department on Aging \u2014 Self-Neglect (#Engage2Change brochure)',
                               'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/engage/documents/engage2change-self-neglect-brochure.pdf'),
+    # 19 Dec 2026 (ESCG worker ACQ-1400): the federal OIG's own advisory
+    # opinion, cited for what it says about the arrangement it reviewed.
+    "oig_ao_14_01": ('HHS Office of Inspector General — Advisory Opinion No. 14-01 (issued 13 January 2014)',
+                     'https://www.oig.hhs.gov/documents/advisory-opinions/678/AO-14-01.pdf'),
     "idoa_helpline": ('Illinois Department on Aging — Senior HelpLine',
                       'https://ilaging.illinois.gov/resources/helpline-main.html'),
     "idoa_aaa_list": ('Illinois Department on Aging — Area Agencies on Aging list',
@@ -27413,6 +27417,138 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "senior-living-adviser-who-pays-illinois",
+        "reviewed": "2026-12-19",
+        "bridge": ("Knowing who is paying the person helping you choose is a "
+                   "different question from knowing what kind of care your "
+                   "parent needs."),
+        "title": "A Free Senior Living Adviser: Who Pays Them? (Illinois)",
+        "h1": ("A senior living placement service is free to the family: who "
+               "pays it, and where else can you get help choosing?"),
+        "desc": ("How one placement agency was paid, in the federal "
+                 "government&rsquo;s words, the questions to ask any helper, and "
+                 "the free public lines in Illinois and Evanston."),
+        "intent": "senior care advisor / placement service free who pays / who helps choose assisted living",
+        "answer": ("<strong>When a placement or referral service charges the "
+                   "family nothing, ask who does pay it.</strong> In one "
+                   "arrangement the federal Office of Inspector General (OIG) of "
+                   "the Department of Health and Human Services reviewed in 2014, "
+                   "the communities did: the placement agency &ldquo;receives a fee "
+                   "for every new resident at one of the Participating Communities "
+                   "who arrived there through the Placement Agency&rdquo;, and the "
+                   "fee &ldquo;is calculated based on a percentage of a new "
+                   "resident&rsquo;s charges for his or her initial month (or "
+                   "initial two months).&rdquo; That is one arrangement, not a rule "
+                   "for every service, so ask any helper how they are paid before "
+                   "you give them your phone number. There is also help that no "
+                   "community pays for: the Illinois Department on Aging&rsquo;s "
+                   "Senior HelpLine, 1-800-252-8966, and the Long-Term Care "
+                   "Ombudsman, whose services the Department says are free of "
+                   "charge and open to families considering a long-term care "
+                   "facility."),
+        "sources": srcs("oig_ao_14_01", "idoa_helpline", "idoa_ombudsman",
+                        "evanston_ombudsman"),
+        "body": [
+            ("How one placement agency was paid, in the OIG&rsquo;s words", [
+                "<p>OIG Advisory Opinion No. 14-01 was issued on January 13, "
+                "2014, to a provider of senior housing that asked whether its "
+                "contracts with a placement agency could lead to sanctions under "
+                "the federal anti-kickback statute. The OIG describes the agency "
+                "as &ldquo;an independent placement agency for senior housing "
+                "that provides information and advice about housing and care "
+                "options to seniors and their families and caregivers.&rdquo; "
+                "It contracted with two of the provider&rsquo;s communities to "
+                "&ldquo;promote their available housing&rdquo; and to &ldquo;place "
+                "new residents with them.&rdquo;</p>",
+                "<p>The communities paid the agency for each new resident it "
+                "brought, as a percentage of that resident&rsquo;s first month "
+                "or first two months of charges. The OIG wrote: &ldquo;Percentage "
+                "compensation arrangements are inherently problematic under the "
+                "anti-kickback statute, because they relate to the volume and "
+                "value of business generated between the parties.&rdquo; In this "
+                "case it decided not to impose sanctions, because several facts "
+                "together reduced the risk: among them, &ldquo;The fee calculation "
+                "does not include any charges billed to Federal health care "
+                "programs&rdquo;, and the contracts barred referring residents "
+                "&ldquo;known to rely, in whole or in part, on Medicaid, Medicare, "
+                "or other state or Federal funding sources&rdquo; for what they "
+                "owed the communities.</p>",
+                "<p>Two limits matter when you read this. The opinion says it "
+                "&ldquo;is issued only to&rdquo; the provider that asked for it "
+                "and &ldquo;has no application to, and cannot be relied upon by, "
+                "any other individual or entity.&rdquo; And it describes one "
+                "arrangement from 2014. It does not tell you how any service you "
+                "find today is paid, which is why the questions below come "
+                "first.</p>",
+            ]),
+            ("Questions to ask any helper before you give your details", [
+                "<ul>"
+                "<li>Who pays you if my family does not, and is it a share of "
+                "my parent&rsquo;s rent or charges?</li>"
+                "<li>Which communities near Evanston do you work with, and will "
+                "you tell us about places that do not pay you?</li>"
+                "<li>Will you pass my phone number or my parent&rsquo;s "
+                "details to communities, and to how many?</li>"
+                "<li>If my parent may need Medicaid now or later, can you still "
+                "help us?</li>"
+                "<li>If you charge my family rather than the communities, what "
+                "is the fee, and can I have it in writing before you start?</li>"
+                "</ul>",
+                "<p>A helper who answers these plainly is easier to weigh. "
+                "Whoever you use, the license and the inspection record of each "
+                "community are public: "
+                '<a href="/guides/check-illinois-inspection-records/">how to '
+                "check an Illinois care community&rsquo;s inspection record</a> "
+                "shows where to read them.</p>",
+            ]),
+            ("Help that no community pays for", [
+                "<p><strong>The Senior HelpLine.</strong> The Illinois "
+                "Department on Aging&rsquo;s Senior HelpLine, 1-800-252-8966, is "
+                "open Monday through Friday, 8:30 a.m. to 5:00 p.m. The "
+                "Department says its staff &ldquo;can help you locate services in "
+                "your community, evaluate your needs and answer your questions, "
+                "connect you with local care coordination services, and provide "
+                "helpful information, assistance, and literature.&rdquo; The "
+                "same page describes the HelpLine as linking &ldquo;individuals "
+                "aged 60 and older and their caregivers&rdquo; to local resources "
+                "and support services.</p>",
+                "<p><strong>The Long-Term Care Ombudsman.</strong> The "
+                "Department&rsquo;s ombudsman page says: &ldquo;The Services "
+                "Provided are Free of Charge&rdquo;, and lists among those the "
+                "program serves &ldquo;Individuals and families who are "
+                "considering long-term care facility placement as a long-term "
+                "care option&rdquo;. The City of Evanston&rsquo;s Long-Term "
+                "Care Ombudsman page lists, among the reasons to contact it, &ldquo;To seek information about long-term care "
+                "facilities&rdquo;, and gives its Ombudsman Hotline, "
+                "847-448-8696. For a nursing home outside Evanston, the same "
+                "page says to call that number and &ldquo;you will be referred "
+                "to the Ombudsman office in the correct jurisdiction.&rdquo;</p>",
+                "<p><strong>The state&rsquo;s own record.</strong> The Illinois "
+                "Department of Public Health licenses assisted living. "
+                '<a href="/guides/licensed-assisted-living-evanston-idph-list/">The '
+                "establishments IDPH lists in Evanston</a> are on this site with "
+                "the same facts from the state&rsquo;s record for each.</p>",
+                "<p>Evanston Senior Care Guide is an independent educational "
+                "resource and currently receives no referral fees or "
+                "commissions.</p>",
+            ]),
+            ("What this guide could not verify", [
+                "<p>In June 2024 the chair of the U.S. Senate Special Committee on "
+                "Aging wrote to a national senior living referral service about "
+                "how it is paid. The copy of that letter on the former "
+                "senator&rsquo;s website could not be opened on 19 December "
+                "2026, so this guide does not quote it. This guide also does not "
+                "describe Illinois law on paid referrals, and it could not "
+                "confirm how any particular service near Evanston is paid: ask "
+                "the service.</p>",
+                "<p>If you are still working out which kind of care to look "
+                "for, the free <a href=\"/\">six-question assessment</a> on this "
+                "site asks for no name, no email and no phone number, and your "
+                "answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -27859,9 +27995,11 @@ RELATED = {
         "parent-serious-mental-illness-care-illinois"],
     # 11 Dec 2026 (ESCG worker ACQ-851): the closing guide replaces the
     # complaint guide here (the complaint guide keeps four other inbound links).
+    # 19 Dec 2026 (ESCG worker ACQ-1400): the guide on who pays a placement
+    # adviser replaces the involuntary move-out guide here (it keeps 9 inbound).
     "check-illinois-inspection-records": [
         "parent-nursing-home-assisted-living-closing-illinois",
-        "illinois-assisted-living-involuntary-move-out",
+        "senior-living-adviser-who-pays-illinois",
         # 2026-12-03 (ESCG worker, ACQ-393): the move-in steps guide replaces
         # the memory care guide here (memory care keeps 5 inbound).
         # 5 Dec 2026 (ESCG worker ACQ-444): the state's list of licensed
@@ -27872,9 +28010,11 @@ RELATED = {
         "independent-living-evanston",
         # 2026-12-03 (ESCG worker, ACQ-393): the move-in steps guide replaces
         # the memory care guide here (memory care keeps 4 inbound).
-        "parkinsons-assisted-living-or-nursing-home-illinois",
         # 13 Dec 2026 (ESCG worker): the Parkinson's guide replaces the move-in
         # steps guide here (that guide keeps at least two inbound links).
+        # 19 Dec 2026 (ESCG worker ACQ-1400): the adviser guide replaces the
+        # Parkinson's guide here (it keeps 2 inbound).
+        "senior-living-adviser-who-pays-illinois",
         "illinois-life-plan-contracts"],
     "illinois-community-care-program": [
         "illinois-money-management-program",
@@ -28589,6 +28729,10 @@ RELATED = {
         "illinois-medicaid-long-term-care",
         "does-medicare-pay-for-senior-care",
         "illinois-supportive-living-program"],
+    "senior-living-adviser-who-pays-illinois": [
+        "check-illinois-inspection-records",
+        "licensed-assisted-living-evanston-idph-list",
+        "assisted-living-quote-checklist-illinois"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -29701,6 +29845,11 @@ CARDS = {
         "Illinois ties self-neglect to inability, not a choice the family "
         "disagrees with — and its own policy says what happens if a parent "
         "declines help."),
+    "senior-living-adviser-who-pays-illinois": (
+        "Checking a community",
+        "A free senior living adviser: who pays them?",
+        "How one placement agency was paid, in the federal OIG's words, "
+        "the questions to ask any helper and the free public lines."),
 }
 
 
@@ -29906,7 +30055,8 @@ SOURCING_BODY = [
         "its own senior services, North Shore Senior Center for its own "
         "programs and contacts, the Village of Winnetka for its own "
         "services, the U.S. Office of Personnel Management for its own "
-        "federal pay tables, plus the CareScout Cost of Care Survey for "
+        "federal pay tables, the "
+        "HHS Office of Inspector General for its own advisory opinions, plus the CareScout Cost of Care Survey for "
         "typical "
         "prices. A check in the site&rsquo;s build refuses any other website "
         "in a guide&rsquo;s list of sources, with two exceptions.</p>",
