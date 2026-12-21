@@ -542,6 +542,26 @@
    "found_utc": "2026-12-21T17:38Z",
    "not_before_utc": "2026-12-23T15:30Z",
    "note": "Waits for PR #452 (same section) to merge or close."
+  },
+  {
+   "id": "ACQ-1494",
+   "task": "Read the holiday post hol-wil-1221 (Wilmette, posted 21 Dec) at +48 hours from Netlify totals: distinct Facebook arrivals tagged hol-wil-1221, the pages they went on to, tour-form views and tour requests; compare with the three 13-17 Dec test posts (ACQ-848) and the PJ11/PJ15 hook reads; record the number in the FB-LINK-POSTS ledger entry and say whether the reopen condition (a hook read at +48 hours that beats the old ones) is met.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "distribution:read-hol-wil-1221-48h",
+   "priority": 2,
+   "evidence": "Netlify totals 21 Dec 09:05-20:57Z: 4 distinct facebook click ids with ?ref=hol-wil-1221 as referrer of follow-on requests (cse_014eaiSedatC6KRT2vWyMZXp monitor); ledger FB-LINK-POSTS reopen_when",
+   "expected_tour_acquisition_value": "decides with a measured number whether the holiday post form restores the Facebook channel that gave 34 of the first 57 qualified visits",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the +48h count is in cloud.json metrics per_tag and the ledger entry, with a verdict: reopens / does not",
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-23T21:00Z",
+   "score": 9.0,
+   "found_utc": "2026-12-21T21:03Z"
   }
  ],
  "completed": [
@@ -40179,14 +40199,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSedatC6KRT2vWyMZXp",
-   "utc": "2026-12-21T21:02Z",
+   "utc": "2026-12-21T21:03Z",
    "since_utc": "2026-12-21T20:56Z",
    "stock_ready_start": 102,
    "time_s": {
     "monitor": 176,
-    "tasks": 149
+    "tasks": 149,
+    "planning": 114
    },
-   "mark_utc": "2026-12-21T21:01:25Z",
+   "mark_utc": "2026-12-21T21:03:19Z",
    "deliverables": [
     "verification:PR #449, main da6ff655",
     "pr:PR #433",
@@ -40195,7 +40216,11 @@
     "pr:PR #384",
     "pr:PR #435",
     "pr:PR #436"
-   ]
+   ],
+   "current": {
+    "what": "plan:partnerships",
+    "since_utc": "2026-12-21T21:03Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
@@ -50757,9 +50782,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-21T19:28Z",
-    "last_plan_result": "21 Dec 19:4xZ: no new evidence since the 18:58Z pass: no new post read, reply or Search Console read (newest 19-20 Dec; the fire payload repeats the 16 Dec read). FB-LINK-POSTS exhausted-market; post slots 27-29 Dec are ACQ-848 waiting on the supervising session. Candidates: none.",
-    "last_plan_run": "cse_014eaiSaidd3eF7bUsMyEEzg"
+    "last_planned_utc": "2026-12-21T21:03Z",
+    "last_plan_result": "21 Dec 21:4xZ: new evidence since the 19:28Z pass is this session's Netlify read: holiday post hol-wil-1221 (Wilmette) brought 4 distinct Facebook click ids on day one (up to 4 genuine visitors), more than the three 13-17 Dec test posts together. Added ACQ-1494 (waiting_on_data to 23 Dec 21:00Z): t…",
+    "last_plan_run": "cse_014eaiSedatC6KRT2vWyMZXp"
    },
    {
     "id": "partnerships",
@@ -50775,9 +50800,9 @@
     ],
     "owner_open": 3,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-21T19:28Z",
-    "last_plan_result": "21 Dec 19:4xZ: new evidence since the 18:29Z pass is Gmail (metadata and snippets only): 2 organisation replies to today's 15:58-16:00Z sends, both declines (a neighbours' association: no further information to share; a lifelong-learning institute: no thanks), 2 bounces from the same batch, 0 tour …",
-    "last_plan_run": "cse_014eaiSaidd3eF7bUsMyEEzg"
+    "last_planned_utc": "2026-12-21T21:03Z",
+    "last_plan_result": "21 Dec 21:4xZ: new since 19:28Z: two org replies after the 19:4x pass: the insurance regulator's PDF request (reply_draft with the PDF already prepared at 18:35Z) and Elderwerks' own description and number 855-462-0100 (read on elderwerks.org: same number PR #428 prints, so #428 needs no change; re…",
+    "last_plan_run": "cse_014eaiSedatC6KRT2vWyMZXp"
    }
   ],
   "outcomes": [
@@ -51202,6 +51227,8 @@
    }
   ],
   "log": [
+   "2026-12-21T21:03Z partnerships +0: 21 Dec 21:4xZ: new since 19:28Z: two org replies after the 19:4x pass: the insurance regulator's PDF request (reply_draft with the PDF already prepared at 18:3…",
+   "2026-12-21T21:03Z distribution +1: 21 Dec 21:4xZ: new evidence since the 19:28Z pass is this session's Netlify read: holiday post hol-wil-1221 (Wilmette) brought 4 distinct Facebook click ids on…",
    "2026-12-21T20:28Z technical +0: Main unchanged since the clean crawl of session cse_014eaiSerocUiJQR9HBBrGMt (main da6ff65, last merge #445 at 15:21Z); technical PRs #450/#451 already in the …",
    "2026-12-21T20:28Z build +0: Checked every query group with 9+ impressions in the routine payload's Search Console read (16 Nov-13 Dec) against main's sitemap (137 URLs, main da6ff65): eac…",
    "2026-12-21T19:57Z conversion +0: 21 Dec 20:0xZ: 28-day read 6 tour-form views, 5 assessment starts, 0 inquiries; tour form and assessment held by owner word of 16 Dec until 25 genuine views (A…",
@@ -51239,9 +51266,7 @@
    "2026-12-20T22:41Z search +0: No Search Console read since this lane's pass at 22:13Z (newest reads 19 and 20 Dec, both before it). decision-search-map first ten gaps re-read: 1, 2, 3, 5 wa…",
    "2026-12-20T22:13Z search +0: Same 20 Dec Search Console read: 19 of 56 queries name Evanston plus a kind of care, all at positions 23-98. The pages that would answer them are the community…",
    "2026-12-20T22:13Z demand +0: Read Search Console 24h query list of 20 Dec (ops/research/gsc-2026-12-20-chrome.md) and DEMAND.md Open (2 of 3). Candidates: smoking in nursing homes (pos 24-…",
-   "2026-12-20T19:43Z distribution +0: Read the distribution ACT/watch items and the ledger: FB-LINK-POSTS exhausted-market (reopens on a new town landing or a hook read beating the old ones); X14 w…",
-   "2026-12-20T19:43Z partnerships +0: Read the 4 partnerships ACT map items, R14 and the ledger: D-medicare-home-health and the others already worked (emails shipped, replies being read); R14 (town…",
-   "2026-12-20T19:13Z technical +0: 20 Dec 19:2xZ: new evidence since 16:10Z is the deploy of #442 (main d8b03b6). Live sitemap 133 URLs = main's 133; all 133 return 200; the 9 new pages each hav…"
+   "2026-12-20T19:43Z distribution +0: Read the distribution ACT/watch items and the ledger: FB-LINK-POSTS exhausted-market (reopens on a new town landing or a hook read beating the old ones); X14 w…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
