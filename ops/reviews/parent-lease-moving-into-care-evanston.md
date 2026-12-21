@@ -65,3 +65,5 @@ Sources (as cited):
 Quotations checked: 5. Claims scope-checked: 18. Scope defects: 1. Corrections required: 3.
 Verdict: publish-ready after corrections (one scope defect in the short-answer description of HB5292, one incorrect "could not find" about re-renting in the City FAQ, and an overstated meta description and card; all five quotations are word-exact and no sources are unreadable).
 Reader: agent in cse_014eaiSegGMGUi6KyzmY28ta
+
+Corrections applied: claude/guide-renter-lease-moving-into-care a732a86, 2026-12-21, cse_014eaiSegGMGUi6KyzmY28ta (C1-C3 and R1-R3)

@@ -613,6 +613,21 @@
    "found_utc": "2026-12-20T22:20Z",
    "not_before_utc": "2026-12-21T14:00Z",
    "waiting_for": "The package cut of 21 Dec (window 14:00-15:00Z); the task's own DO says it is done at the next package cut, and today's package (package:20261220) is already done. Checked by cse_014eaiSbqiJYauYD3nnaCNt2 at 22:40Z on 20 Dec."
+  },
+  {
+   "id": "ACQ-1475",
+   "task": "Verify the corrections to parent-lease-moving-into-care-evanston",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-lease-moving-into-care-evanston:a732a86",
+   "priority": 1,
+   "evidence": "commit a732a86 on claude/guide-renter-lease-moving-into-care (PR #447)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-21T01:39Z"
   }
  ],
  "completed": [
@@ -38537,6 +38552,28 @@
    },
    "done_utc": "2026-12-21T01:32Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1474",
+   "task": "Correct parent-lease-moving-into-care-evanston per ops/reviews/parent-lease-moving-into-care-evanston.md: all 3 required corrections and recommended additions R1-R3 in one commit on claude/guide-renter-lease-moving-into-care (PR #447)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:parent-lease-moving-into-care-evanston:1",
+   "priority": 1,
+   "evidence": "review packet of 21 Dec 2026 (ACQ-1473)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit applying every correction and addition with the source sentence behind each; checks pass; verify task added",
+   "status": "done",
+   "found_utc": "2026-12-21T01:32Z",
+   "result": "Applied all 3 required corrections (HB5292 scope in the short answer; City FAQ re-renting sentence scoped to a tenant ending the lease over repairs; desc and card now 'duty to mitigate damages') and R1-R3 (no-written-lease rule quoted from the City FAQ; City-listed rent-assistance contacts with 'no eligibility rules' stated; code library named without a link, as its host is not allowed) in one commit a732a86 on PR #447. Checks: build 134 URLs; test.js 837/837; check-guides 10435/0; quotecheck 7/7 FOUND, 5 pages read; mobile-nav SKIPPED. Verify task added.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "a732a86 (PR #447)"
+   },
+   "done_utc": "2026-12-21T01:39Z",
+   "minutes": 7
   }
  ],
  "blocked": [],
@@ -38547,7 +38584,7 @@
   "picked": "none worked; no ready tasks",
   "why": "Worked: planned publish and build (+0), one lab look (empty); stopped: no-worthwhile-work; resume: 14:00Z package cut and PJ33 step"
  },
- "last_verified_action": "ACQ-1473 done 2026-12-21T01:32Z: Independent reader agent reviewed parent-lease-moving-into-care-evanston at 0c5ca88 (PR #447): quotecheck 5/5 FOUND, 5/5 cited pages readable; 18 claims scope-…",
+ "last_verified_action": "ACQ-1474 done 2026-12-21T01:39Z: Applied all 3 required corrections (HB5292 scope in the short answer; City FAQ re-renting sentence scoped to a tenant ending the lease over repairs; desc and c…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -39624,18 +39661,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSegGMGUi6KyzmY28ta",
-   "utc": "2026-12-21T01:32Z",
+   "utc": "2026-12-21T01:39Z",
    "since_utc": "2026-12-21T01:11Z",
    "stock_ready_start": 106,
    "time_s": {
     "planning": 160,
-    "tasks": 1133
+    "tasks": 1537
    },
-   "mark_utc": "2026-12-21T01:32:33Z",
-   "productive_min": 5,
+   "mark_utc": "2026-12-21T01:39:17Z",
+   "productive_min": 12,
    "deliverables": [
     "guide:PR #447 (0c5ca88); drafts fe57760",
-    "review_packet:ops/reviews/parent-lease-moving-into-care-evanston.md"
+    "review_packet:ops/reviews/parent-lease-moving-into-care-evanston.md",
+    "correction:a732a86 (PR #447)"
    ]
   },
   "monitor": {
