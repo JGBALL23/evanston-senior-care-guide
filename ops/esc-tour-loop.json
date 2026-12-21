@@ -39755,18 +39755,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScGdVRgf1eRJBqVwy2",
-   "utc": "2026-12-21T12:48Z",
+   "utc": "2026-12-21T13:00Z",
    "since_utc": "2026-12-21T12:41Z",
    "stock_ready_start": 106,
    "time_s": {
     "planning": 106,
-    "tasks": 341
+    "tasks": 341,
+    "projects": 707
    },
-   "mark_utc": "2026-12-21T12:48:27Z",
+   "mark_utc": "2026-12-21T13:00:14Z",
    "productive_min": 2,
    "deliverables": [
     "pr:PR #448",
-    "pr:PR #448"
+    "pr:PR #448",
+    "project:PJ15 measure"
    ]
   },
   "monitor": {
@@ -70534,7 +70536,7 @@
     "metric": "Genuine visitors with a hol- ref tag (posts, reader notes, follow-ups), assessment starts and completions, tour-form views and tour requests from them, 15 Dec 2026 to 20 Jan 2027. Baseline, all sources together, 26 Nov to 10 Dec: 38 genuine visitors, 4 assessment starts, 4 tour-form views, 0 requests.",
     "why": "Supervising session, 11 Dec 2026. Scoreboard 10 Dec: about 2 genuine visitors a day, 0 tour requests. Map item D13 (ACQ-033, 22 Nov): trade sources put the year's inquiry peak just after the holiday visits and local outlets carry such pieces each year; it has waited as 'ready for operator' as a single post hook. Link posts in town groups brought 30 genuine visitors with everyday hooks (22 Nov to 10 Dec). The window opens within days and comes once a year. The evidence to read first is in the plan; if it does not hold, close this.",
     "plan": "1 EVIDENCE today: what the allowed official hosts tell families to look for when they visit an older relative; what local outlets and communities near Evanston ran in December and January of the last two years; the D13 record. 2 BUILD: (a) if the allowed sources carry it, 'The holiday visit: what to notice, and who to call near Evanston', a short page with a one-page printable, every point sourced, ending in the six questions (tag hol-); if they do not, no page: the six questions are the landing; (b) one seasonal line above the six questions on the home page for 18 Dec to 20 Jan, inside the home page's word budget, taken out on 21 Jan. 3 HAND TO THE OPERATOR through ops/operator/NEXT.md: a post for each open group between 18 Dec and 4 Jan (one per group, different first lines: before the visit what to look for, after it what you noticed and the six questions); a reader note for the newsletters project; where an organisation has answered us, its one follow-up is unused and it fits, a follow-up that gives it the printable for the families it will see in January. 4 MEASURE each post at +48 h by tag, and the whole each week. 5 JANUARY: 'how to see a community before you fly home' with the tour checklist; decide from the numbers what continues.",
-    "next_step": "X15 read Mon 21 Dec 13:00Z: replies to the ~41 holiday follow-ups of 16-18 Dec; apply variant B if fewer than 3",
+    "next_step": "X15 re-check 13:00Z: 1 of ~41 stands; variant B ships today; next read hol-wil-1221 +48 h on 23 Dec",
     "kill_when": "By 5 Jan 2027 fewer than 20 genuine hol- visitors in all and no assessment start among them.",
     "id": "PJ15",
     "status": "waiting",
@@ -70613,10 +70615,16 @@
       "run": "cse_014eaiSdZW3JHJA7JyCMgZd2",
       "result": "Step of 18 Dec 2026 (experiments lens, cse_014eaiSdZW3JHJA7JyCMgZd2). Read the holiday follow-ups against the other follow-ups from ops/growth.json (shipped items by class and date) and ops/state.json actions (replies from a person by tag): holiday follow-ups 16-17 Dec 1 of 21 (an Evanston law firm, 17 Dec); one-question follow-ups about the recipient's own page or service 14-17 Dec 5 of 26; offer texts 6 of 105 (R1). Confounded by recipient type (all 5 answers from public offices). 20 more holiday follow-ups are in today's block and 27 are dated 21-22 Dec (16 Mon, 11 Tue). Registered X15 in ops/experiments.md with a pre-set rule read Mon 21 Dec 13:00Z: fewer than 3 replies in about 41 -> change one thing, the closing question, to one question about the recipient's own service. Built that next version now: ops/proposals/holiday-followups-variant-b-2026-12-18.md (27 closing lines, one per item), and a gate note at the top of NEXT.md section 2 so the Monday session applies it before the 15:10Z block.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-21T13:00Z",
+      "run": "cse_014eaiScGdVRgf1eRJBqVwy2",
+      "result": "X15 read at its named time, 21 Dec 2026 13:00Z (this session). The gate itself was applied at 12:1xZ by cse_014eaiSbzFW2FhiZ7gMmqvyp (1 reply from a person in about 41 holiday follow-ups of 16-18 Dec; variant B texts for the 27 follow-ups of 21-22 Dec in ops/proposals/holiday-followups-x15b-2026-12-21.md). Re-checked at 13:00Z in the guide's Gmail account (inbox, last 24 hours, excluding notification senders): no message from an organisation since the 12:1xZ read, so the total stays 1 of about 41 and variant B stands for today's 15:10Z block (NEXT.md section 2 already says so). Counts only, no names. Next reads: hol-wil-1221 at +48 h (23 Dec after 15:30Z), then the variant B follow-ups at +7 days (28-29 Dec) against the 1 of 41 of the stored text; kill rule of 5 Jan unchanged.",
+      "stage": "measure"
      }
     ],
-    "not_before_utc": "2026-12-21T13:00Z",
-    "updated_utc": "2026-12-18T15:02Z"
+    "not_before_utc": "2026-12-23T15:40Z",
+    "updated_utc": "2026-12-21T13:00Z"
    },
    {
     "name": "Reader notes in newsletters that older North Shore households already receive",
