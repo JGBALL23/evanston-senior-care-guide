@@ -562,21 +562,6 @@
    "not_before_utc": "2026-12-23T21:00Z",
    "score": 9.0,
    "found_utc": "2026-12-21T21:03Z"
-  },
-  {
-   "id": "ACQ-1498",
-   "task": "Review park-ridge-who-to-call under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:park-ridge-who-to-call",
-   "priority": 1,
-   "evidence": "Build commit 6854766e on claude/park-ridge-who-to-call (play TOWN-PAGES, 21 Dec 2026)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/park-ridge-who-to-call.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-21T23:31Z"
   }
  ],
  "completed": [
@@ -39194,6 +39179,50 @@
    },
    "done_utc": "2026-12-21T23:19Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1498",
+   "task": "Review park-ridge-who-to-call under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:park-ridge-who-to-call",
+   "priority": 1,
+   "evidence": "Build commit 6854766e on claude/park-ridge-who-to-call (play TOWN-PAGES, 21 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/park-ridge-who-to-call.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-21T23:31Z",
+   "result": "Independent reader (agent in this session) reviewed park-ridge-who-to-call at 6854766e: 17 quotations, 24 claims scope-checked, 4 scope defects, 5 corrections required; verdict publish-ready after corrections. Applied as fb458203 on claude/park-ridge-who-to-call: Maine Township services scoped to its residents with a pointer to the HelpLine for addresses outside it; township van rides limited to destinations inside the township (Transportation Guidelines PDF cited); S.T.A.R. social worker and benefits help named as a reason to join a paid membership; respite worded for the primary caregiver; booking notice added. R5 (Niles link) holds because the branch is cut from claude/niles-who-to-call. Quotation checker after corrections: 21 of 21 found. Checked by verify:park-ridge-who-to-call:fb458203.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/park-ridge-who-to-call.md"
+   },
+   "done_utc": "2026-12-21T23:37Z",
+   "minutes": 6
+  },
+  {
+   "id": "ACQ-1499",
+   "task": "Verify the corrections to park-ridge-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:park-ridge-who-to-call:fb458203",
+   "priority": 1,
+   "evidence": "Correction commit fb458203 on claude/park-ridge-who-to-call, per ops/reviews/park-ridge-who-to-call.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-21T23:37Z",
+   "result": "Second independent reader checked fb458203: all five first-round points hold (R1 township residents only, R2 paid membership and unknown access for non-members, R3 rides inside the township with the guidelines PDF cited, R4 primary caregiver, A1 booking notice in part); R5 is a merge condition met by the branch base (it contains #453). Quotation checker 21 of 21 found, 13 pages read. Corrections verified. Optional additions left open: one extra rider per ride, door-to-door at no cost, weekdays excluding holidays.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/park-ridge-who-to-call.md"
+   },
+   "done_utc": "2026-12-21T23:38Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -39204,7 +39233,7 @@
   "picked": "ACQ-1495 done, ACQ-1496 done, ACQ-1497 done",
   "why": "Worked: Niles who-to-call page as review PR #453, reviewed and corrections verified by independent readers; stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-1497 done 2026-12-21T23:19Z: Third independent reader checked 4bed7c4: the meals sentence now names the pick-up lunch and the Niles Cafe and matches vniles.com/1408 in scope; the Niles Tow…",
+ "last_verified_action": "ACQ-1499 done 2026-12-21T23:38Z: Second independent reader checked fb458203: all five first-round points hold (R1 township residents only, R2 paid membership and unknown access for non-members…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -40281,19 +40310,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSar66GEM5MAjuuNX5J",
-   "utc": "2026-12-21T23:33Z",
+   "utc": "2026-12-21T23:39Z",
    "since_utc": "2026-12-21T23:20Z",
    "stock_ready_start": 102,
-   "productive_min": 2,
+   "productive_min": 10,
    "time_s": {
     "lab": 340,
-    "planning": 7
+    "planning": 7,
+    "tasks": 788
    },
-   "mark_utc": "2026-12-21T23:25:47Z",
-   "current": {
-    "what": "ACQ-1498",
-    "since_utc": "2026-12-21T23:31Z"
-   }
+   "mark_utc": "2026-12-21T23:38:55Z",
+   "deliverables": [
+    "review_packet:ops/reviews/park-ridge-who-to-call.md",
+    "verification:ops/reviews/park-ridge-who-to-call.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
@@ -50754,9 +50784,10 @@
     "plan_cooldown_hours": 12,
     "open_prs": [
      427,
-     453
+     453,
+     454
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-21T23:25Z",
     "last_plan_result": "21 Dec 23:4xZ: no Search Console read newer than 19/20 Dec, DEMAND.md and the 23:13Z pass unchanged; the build in hand is the TOWN-PAGES play step (Park Ridge, recorded on the ledger, not a planned task), and the day's third new page is that one, so no other build candidate passes the gate.",
