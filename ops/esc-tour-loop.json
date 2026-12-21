@@ -39784,22 +39784,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScGdVRgf1eRJBqVwy2",
-   "utc": "2026-12-21T14:00Z",
+   "utc": "2026-12-21T14:01Z",
    "since_utc": "2026-12-21T12:41Z",
    "stock_ready_start": 106,
    "time_s": {
     "planning": 2769,
     "tasks": 1307,
-    "projects": 707
+    "projects": 724
    },
-   "mark_utc": "2026-12-21T14:00:43Z",
+   "mark_utc": "2026-12-21T14:01:00Z",
    "productive_min": 8,
    "deliverables": [
     "pr:PR #448",
     "pr:PR #448",
     "project:PJ15 measure",
     "publish_pr:PR #449",
-    "publish_pr:PR #449"
+    "publish_pr:PR #449",
+    "project:PJ33 investigate"
    ]
   },
   "monitor": {
@@ -71332,7 +71333,7 @@
     "metric": "sheet-dc tagged genuine visitors on the six discharge guides and fetches of /downloads/hospital-discharge-questions.pdf (tag_read.py and the monitor's pdf_opens read); tour-path steps whose arrival note is sheet-dc.",
     "why": "15 Dec 2026 (ACQ-1075): no professional association route passes the email safeguards (ACMA Illinois: presentations and exhibitor fees; NASW Illinois: paid ads $325/month; ALCA Midwest: sponsorship; CMSA Mid-America and SSWLHC: membership, sites 403; IHA and the State: no route); the hospitals' and the State's discharge material is national and misses Illinois screening, bed hold and pending Medicaid; seven of nine best-ranked never-sent guides are this moment (ops/research/ranked-but-never-sent-2026-12-14.md). Built: PR #327.",
     "plan": "1 (15 Dec) the sheet as review PR #327, verified by two independent readers. 2 after merge: the operator's next follow-ups in the classes that already had first emails and meet these families (Long-Term Care Ombudsman, SHIP sites, placement care managers, elder-law offices) offer the sheet for a family facing a discharge, tagged sheet-dc; texts written by the worker under ANNEX outreach. 3 +14 days after the first such send: read sheet-dc. 4 if read > 0: a link to the sheet from the six guides (one review PR).",
-    "next_step": "Next: the first reply from the Ombudsman, a SHIP site, a placement care manager or an elder-law office (monitor pass, Gmail hashes); then 14 days later, the sheet-dc read (tag_read.py and pdf_opens).",
+    "next_step": "No reply from the four discharge classes since 17 Dec; offer unused; next look 24 Dec with the PJ14/PJ24 reads",
     "kill_when": "No sheet-dc genuine visitor and no genuine fetch of the PDF 30 days after the first follow-up offering it ships: stop offering it and say so in the log.",
     "id": "PJ33",
     "status": "active",
@@ -71351,10 +71352,16 @@
       "run": "cse_014eaiSbEBdSLwMaLHKhbv9o",
       "result": "17 Dec 2026: /downloads/hospital-discharge-questions.pdf answers 206 on the live site, so PR #327's sheet is live. Package #383 adds #367, which brings the sheet's printed review date for the Medicaid-pending guide in line (fix ACQ-1285, verified). Its bed-hold twin #369 is fixed and verified (8f5fb47) and waits for the next package. The offer paragraph ops/proposals/pj33-discharge-sheet-offer.md is ready for the first reply from an office that meets families at a discharge.",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-21T14:01Z",
+      "run": "cse_014eaiScGdVRgf1eRJBqVwy2",
+      "result": "21 Dec 2026 14:0xZ step check. Read: the guide's Gmail account (inbox, last 24 hours: no message from any organisation) and ops/state.json actions of type reply since 17 Dec (counts and classes only): no reply from the Long-Term Care Ombudsman, a SHIP site, a placement care manager or an elder-law office since the sheet went live (17 Dec), so the offer paragraph ops/proposals/pj33-discharge-sheet-offer.md has not been used and no sheet-dc send exists; the 14-day read cannot start. The sheet still answers on the live site per the 17 Dec log. Next: the monitor's Gmail pass keeps watching; this project is looked at again with the reply reads of PJ14/PJ24 on 23-24 Dec. Kill rule unchanged (30 days after the first follow-up that offers it ships).",
+      "stage": "investigate"
      }
     ],
-    "not_before_utc": "2026-12-21T14:00Z",
-    "updated_utc": "2026-12-17T15:02Z"
+    "not_before_utc": "2026-12-24T15:00Z",
+    "updated_utc": "2026-12-21T14:01Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
