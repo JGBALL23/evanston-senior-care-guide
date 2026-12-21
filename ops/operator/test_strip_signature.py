@@ -70,6 +70,8 @@ def run_cases(sig, label):
     C.append(('new email: Gmail\'s "-- " prefix element', 'compose', lines(BODY) + '<br clear="all"><div><br></div><span class="gmail_signature_prefix">-- </span><br>' + S, [s1, g1], 'GUARD OK', BODY))
     C.append(('new email: plain "-- " line inside one wrapper', 'compose', '<div dir="ltr">' + lines(BODY) + '<br clear="all"><div><br></div>-- <br>' + S + '</div>', [s1, g1], 'GUARD OK', BODY))
     C.append(('new email: no signature at all', 'compose', lines(BODY), [s1, g1], 'GUARD OK', BODY))
+    C.append(('new email: the hidden sender field is empty (one identity, as seen live on 21 Dec)', 'compose', lines(BODY), [s1, g1], 'GUARD OK', BODY))
+    C.append(('BLOCK: the hidden sender field holds another address', 'compose', lines(BODY), [s1, g1], 'THROWS from', None))
     C.append(('new email: the signature twice', 'compose', lines(BODY) + '<div><br></div>' + S + '<br>' + S, [s1, g1], 'GUARD OK', BODY))
     C.append(('new email: body ends with a blank line of its own', 'compose', lines(BODY.replace('em-x1', 'em-x2') + '\n') + '<br clear="all"><div><br></div><br>' + S, [s2, g2], 'GUARD OK', BODY.replace('em-x1', 'em-x2') + '\n'))
     C.append(('new email: no-link version D', 'compose', lines(BODY_D) + '<br clear="all"><div><br></div><br>' + S, [s3, g3], 'GUARD OK', BODY_D))
@@ -81,7 +83,9 @@ def run_cases(sig, label):
     pre, post = reply['pretype'], reply['presend']
     C.append(('reply: signature and "-- " above quoted mail that has its own signature and images', 'reply',
               '<div><br></div><div><br clear="all"></div><div><br></div><span class="gmail_signature_prefix">-- </span><br>' + S + QUOTE,
-              [pre, 'TYPE', post], 'NO SIGNATURE IN THE REPLY', 'Thank you, here is the link.'))
+              [pre, 'TYPE', 'RESPACER', post], 'NO SIGNATURE IN THE REPLY', 'Thank you, here is the link.'))
+    C.append(('reply: as seen live on 21 Dec (cursor line, spacer, hint, signature, quote added by Gmail later)', 'reply',
+              '<div><br></div><div><br clear="all"></div><div>Press / for Help me write</div>' + S, [pre, 'UNHINT', 'TYPE', 'RESPACER', post], 'NO SIGNATURE IN THE REPLY', 'Thank you, here is the link.'))
     C.append(('reply: no signature', 'reply', '<div><br></div>' + QUOTE, [pre, 'TYPE', post], 'NO SIGNATURE IN THE REPLY', 'Thank you, here is the link.'))
     C.append(('reply: signature below the quoted mail', 'reply', '<div><br></div>' + QUOTE + '<br>' + S, [pre, 'TYPE', post], 'NO SIGNATURE IN THE REPLY', 'Thank you, here is the link.'))
     C.append(('BLOCK reply: unmarked signature outside the quote', 'reply', '<div><br></div>' + S.replace('gmail_signature', 'x_sig') + QUOTE, [pre], 'THROWS SIGNATURE NOT REMOVED', None))
@@ -97,6 +101,10 @@ def run_cases(sig, label):
                '<style>body{font:14px Arial}</style></head><body><span email="office@example.org">Office</span>'
                '<span email="desk@example.net" style="display:none"></span>'
                '<input name="subjectbox" value="Is our line about you right?">' + box + '</body></html>')
+        if 'sender field is empty' in name:
+            doc = doc.replace('<input name="subjectbox"', '<input type="hidden" name="from" value=""><input name="subjectbox"')
+        if 'another address' in name:
+            doc = doc.replace('<input name="subjectbox"', '<input type="hidden" name="from" value="evanstonseniorcareguide@gmail.com"><input name="subjectbox"')
         page_cases.append({'name': name, 'kind': kind, 'doc': doc, 'steps': steps, 'expect': expect, 'extra': extra, 'sig': S})
     # em-x3 is written to desk@example.net with its own subject: give that case its own recipient and subject
     for pc in page_cases:
@@ -117,12 +125,16 @@ async function one(c) {
   let last = '', threw = false;
   for (const s of c.steps) {
     if (s === 'REINSERT') { const b = d.querySelector('div[aria-label="Message Body"]'); const t = d.createElement('div'); t.innerHTML = c.sig; b.appendChild(t.firstChild); continue; }
+    if (s === 'RESPACER') { const b = d.querySelector('div[aria-label="Message Body"]'); const sp = d.createElement('div'); sp.innerHTML = '<br clear="all">'; const q = b.querySelector('.gmail_quote'); b.insertBefore(sp, q && q.parentNode === b ? q : null); continue; }
+    if (s === 'UNHINT') { const b = d.querySelector('div[aria-label="Message Body"]'); Array.from(b.children).filter(e => e.textContent === 'Press / for Help me write').forEach(e => e.remove()); continue; }
     if (s === 'TYPE') { const b = d.querySelector('div[aria-label="Message Body"]'); b.focus(); d.execCommand('insertText', false, c.extra); continue; }
     try { last = String(w.eval(s)); } catch (e) { last = 'THROWS ' + e.message; threw = true; break; }
   }
   const b = d.querySelector('div[aria-label="Message Body"]');
   const clone = b.cloneNode(true); clone.querySelectorAll('.gmail_quote, blockquote').forEach(e => e.remove());
-  out.push({name: c.name, kind: c.kind, expect: c.expect, extra: c.extra, last, threw,
+  const qs = Array.from(b.querySelectorAll('.gmail_quote, blockquote')); qs.forEach(q => q.style.display = 'none');
+  const replyText = b.innerText; qs.forEach(q => q.style.display = '');
+  out.push({name: c.name, kind: c.kind, expect: c.expect, extra: c.extra, last, threw, replyText,
             text: b.innerText, outsideQuote: clone.textContent,
             quoteKept: d.querySelectorAll('.gmail_quote img, .gmail_quote table, .gmail_quote .gmail_signature').length === quoteImgsBefore,
             ownSigLeft: Array.from(b.querySelectorAll('.gmail_signature, [data-smartmail], .gmail_signature_prefix, img, table')).filter(e => !e.closest('.gmail_quote, blockquote')).length});
@@ -150,6 +162,7 @@ async function one(c) {
             if r['text'].count('currently receives no referral fees or commissions.') != 1: ok = False; notes.append('default line not exactly once')
         if ok and not r['threw'] and r['kind'].startswith('reply'):
             if r['outsideQuote'].strip() != r['extra']: ok = False; notes.append('reply text outside the quote is ' + json.dumps(r['outsideQuote'][:80]))
+            if r['replyText'].rstrip('\n') != r['extra'] or r['replyText'].count('\n') > 1: ok = False; notes.append('typed reply carries blank lines: ' + json.dumps(r['replyText'][:80]))
             if not r['quoteKept']: ok = False; notes.append('the quoted mail was changed')
             if r['ownSigLeft']: ok = False; notes.append('signature parts left: %d' % r['ownSigLeft'])
         if r['threw'] and not r['quoteKept']: ok = False; notes.append('the quoted mail was changed')

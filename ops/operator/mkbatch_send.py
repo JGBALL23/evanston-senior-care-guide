@@ -24,11 +24,18 @@ if FROM!=GMAIL and not re.fullmatch(r'[a-z0-9][a-z0-9._+-]*@evanstonseniorcaregu
 # sender-transition.md). ESCG_DRY_RUN=1 builds the live check itself: the same steps with NO Send click, then the
 # draft is discarded. The Gmail address's batches are untouched by all of this (byte for byte as before).
 SIGCHECK=''; DRY=os.environ.get('ESCG_DRY_RUN','')=='1'
+FROMCHECK=("const from = q('input[name=\"from\"]').map(e => e.value); if (from.length && from[0] !== '"+FROM+"') throw new Error('from'); ")
 if DRY and FROM==GMAIL: raise SystemExit('ESCG_DRY_RUN is the live check of the domain mailbox; name the domain address in ESCG_FROM')
 if FROM!=GMAIL:
     import hashlib
     HERE=os.path.dirname(os.path.abspath(__file__))
     LIB=open(os.path.join(HERE,'strip-signature.js'),encoding='utf-8').read()
+    # The domain account has a single sender identity, so Gmail leaves the compose window's hidden from field EMPTY there
+    # (live check, 21 Dec 2026, 04:3xZ: no From selector, from=""). Empty is accepted only as the one and only from
+    # field; any value must be the domain address. The title check above still ties the window to the domain account,
+    # gate 6 records that Settings lists one "Send mail as" identity, and the first sent copy of each round is read back.
+    FROMCHECK=("const from = q('input[name=\"from\"]').map(e => e.value); "
+               "if (from.length > 1 || (from.length === 1 && from[0] !== '' && from[0] !== '"+FROM+"')) throw new Error('from'); ")
     SIGCHECK=("if (b.querySelector('[data-smartmail=\"gmail_signature\"], .gmail_signature, .gmail_signature_prefix, img, table')) "
               "throw new Error('signature present: send blocked'); ")
     if not DRY:
@@ -50,8 +57,8 @@ DISCARD=("(() => { const d = Array.from(document.querySelectorAll('[role=\"butto
          "if (d.length !== 1) return 'DRY RUN, NOTHING SENT. Discard button not found (' + d.length + '): discard the draft by hand, or delete it through the domain account tools';\n"
          "for (const t of ['mousedown', 'mouseup', 'click']) d[0].dispatchEvent(new MouseEvent(t, {bubbles: true, cancelable: true, view: window}));\n"
          "return 'DRY RUN, NOTHING SENT. Draft discarded'; })()")
-CLOSED=("(() => { const n = document.querySelectorAll('div[aria-label=\"Message Body\"]').length;\n"
-        "return n ? 'DRY RUN: a compose box is still open; discard it by hand' : 'DRY RUN: compose closed, nothing sent'; })()")
+CLOSED=("(() => 'DRY RUN, NOTHING SENT. Now check the domain account\\'s drafts (list_drafts): delete a draft \"' + "
+        "document.querySelector('input[name=\"subjectbox\"]')?.value + '\" if it is still listed (Gmail\\'s full-window compose stays on screen after a discard)')()")
 items={it['tag']:it for it in json.load(open(os.environ.get('ITEMS','/tmp/r1/round1.json')))}
 TAB=int(sys.argv[1]); tags=sys.argv[2].split(','); skip_nav_first = len(sys.argv)>3 and sys.argv[3]=='opened'
 def guard(it, nolink=False):
@@ -60,7 +67,7 @@ def guard(it, nolink=False):
                   else "if (!t.includes('ref=' + exp.tag)) throw new Error('ref tag missing');")
     return ("(() => { const exp = "+json.dumps(exp,ensure_ascii=False)+"; const q = s => Array.from(document.querySelectorAll(s)); "
             "if (!document.title.includes('"+FROM+"')) throw new Error('title'); "
-            "const from = q('input[name=\"from\"]').map(e => e.value); if (from.length && from[0] !== '"+FROM+"') throw new Error('from'); "
+            + FROMCHECK +
             "const rc = q('span[email]').map(e => (e.getAttribute('email')||'').toLowerCase()); if (rc.length !== 1 || rc[0] !== exp.to) throw new Error('recipient count ' + rc.length); "
             "const sb = document.querySelector('input[name=\"subjectbox\"]'); if (!sb || sb.value !== exp.subj) throw new Error('subject'); "
             "const b = document.querySelector('div[aria-label=\"Message Body\"]'); if (!b) throw new Error('no body'); const t = b.innerText; "

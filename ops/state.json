@@ -2172,7 +2172,20 @@
       "f88686c079a193ba",
       "abf215c218086e3a",
       "e47946ee6c244d5c"
-    ]
+    ],
+    "domain_live_check": {
+      "passed": true,
+      "at_utc": "2026-12-21T04:45Z",
+      "from_sha256_16": "a9324ba44ae615b1",
+      "account_index": 8,
+      "name": "Joseph Gonzales: Settings, Accounts lists ONE 'Send mail as' identity, the domain address under that name (gate 4 read back; nothing changed)",
+      "signature_new": "his signature 'ESCG · Care guide' is chosen for new emails (read only, unchanged)",
+      "signature_reply": "his signature 'ESCG · Replies' is chosen for replies, inserted before quoted text without the '--' line (read only, unchanged)",
+      "new_email": "compose link on /mail/u/8/ (dry run, never sent): Gmail puts no signature into a window opened by the link: SIGNATURE CHECK OK (no signature present), GUARD OK; with his signature then inserted by hand (the real Gmail markup: one block, one image, three tables, under the P.S.): SIGNATURE CHECK OK (signature removed), GUARD OK, the body exactly the prepared text with the P.S. last. Found and fixed: the window's hidden from field is EMPTY in a one-identity account, so the guard's sender check now accepts empty for the domain address only. Draft discarded with the Discard button (a scripted click does not close Gmail's full-window compose); none left.",
+      "reply": "reply box on his own test thread of 20 Dec 15:39Z (dry run, never sent): his reply signature was in the box; pretype: REPLY BOX READY (signature removed); one test line typed; Gmail puts an empty line back under typed text, so presend now removes it: NO SIGNATURE IN THE REPLY (1 empty line removed), the box holds exactly the typed line; trimmed content opened: no signature outside the quoted mail. Discarded; none left.",
+      "sent": "nothing: the domain mailbox's Sent holds only his own test of 20 Dec 15:39Z, and the Gmail account received nothing new from the domain address",
+      "by": "the owner's audit session, at his request of 20 Dec 22:20 Chicago ('I'm signed in now. Run the live verification immediately ... Send nothing during testing.')"
+    }
   },
   "operator": {
     "designated": "the supervising session (the Claude chat in which Joseph gives his instructions for the guide; session_014eaiSdNgf3hGPTmMb5NHzs). It sends the partner emails (since 3 Dec 2026) and does the Facebook posts, group scans and public replies (since 5 Dec 2026).",

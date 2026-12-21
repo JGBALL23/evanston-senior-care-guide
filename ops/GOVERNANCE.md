@@ -245,3 +245,13 @@ The owner, 20 Dec 14:54 Chicago (owner_decisions 2026-12-20T20:54Z), choosing op
 - No new wait, cap or quota: the live check is his condition, and the steps, the daily ceiling, the duplicate checks and the monitoring of both mailboxes are as they were.
 
 UNDO: as in sender-transition.md; owner_decisions 2026-12-20T20:54Z stays as the record of his words.
+
+## 21 December 2026 (04:20Z): live check passed, the gradual move to the domain address is active
+
+The owner, 20 Dec 22:20 Chicago (owner_decisions 2026-12-21T04:20Z): "I'm signed in now. Run the live verification immediately, including sender identity, signature removal, compose and reply checks. Send nothing during testing. If everything passes, activate the previously approved gradual outreach transition and confirm all systems are operational."
+
+- Sender identity: the domain account is signed in at /mail/u/8/ of the operator's Chrome profile; Settings lists one "Send mail as" identity, the domain address as Joseph Gonzales. Nothing was changed there.
+- His signatures (read only): one for new emails, one for replies (inserted before quoted text). Gmail adds no signature to a window opened by the compose link; it does add the reply signature to a reply box.
+- New email, dry run: the removal step and the guard passed; with his signature inserted by hand (Gmail's real markup) the removal step took it out and the guard found exactly the prepared text with the P.S. last. Reply, dry run: pretype removed his reply signature, one test line was typed, presend removed the empty line Gmail adds under it and found no signature; the box held exactly the typed line; nothing outside the quoted mail after opening the trimmed content. Every draft was discarded; the domain mailbox's Sent holds only his own test of 20 Dec 15:39Z.
+- Two things only a live window could show, fixed and tested offline before the record was written: Gmail leaves the hidden from field EMPTY in a one-identity account (the guard accepts empty for the domain address only), and Gmail puts an empty line back under typed text in a reply box when a reply signature is set (presend removes it, and now runs before the post-type guard). test_strip_signature.py: 48 of 48 cases (24 each with a stand-in and with his real signature) and the batch-order check; builder tests T1 to T11: the Gmail address's batches byte for byte as before.
+- Recorded: ops/state.json outreach.domain_live_check (passed). From the next send round the supervising session sends the domain step of sender-transition.md (step 1: at most 10 a day from the domain address until 50 have gone from it). Nothing else about sending changes.
