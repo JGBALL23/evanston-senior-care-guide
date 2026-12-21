@@ -14,7 +14,7 @@ Who the operator is: one Claude chat (the supervising session named in ops/state
 | Partner email send, round 1 (rounds 2 and 3 on heavy days) | 8:30 AM weekdays | send-pass.txt |
 | Facebook morning pass (test post when one is due, scan of 11 groups, checks) | 9:10 AM daily | facebook-operator.md |
 | Contact-form pass | 10:15 AM weekdays | form-pass.txt |
-| Reply check (answer a person the same day) | 3:00 PM daily | the scheduled task's own text |
+| Incoming mail watch (both mailboxes; an answer inside the standing permission goes out at that check, what needs the owner goes to him at that check; cold outreach and its stop are a separate matter) | every hour, 6 AM to 10 PM, daily | the scheduled task's own text; inbound_watch.py; send-pass.txt STOP RULES |
 | Facebook evening pass (scan, replies) | 7:30 PM daily | facebook-operator.md |
 
 Every pass writes the heartbeat at its end: ops/state.json last_run_utc. Make's scenario "ESCG Operator Watch" reads it every hour and emails the owner when it goes quiet in the daytime.
@@ -24,6 +24,7 @@ Every pass writes the heartbeat at its end: ops/state.json last_run_utc. Make's 
 - fb_scan.js: the collector for the Facebook group scan (paste into the page, then run twice).
 - similarity_guard.py: holds emails in a batch that read too much alike (no mail-merge).
 - send-pass.txt: the weekday email send (order, rounds, one email per organisation, stop rules, the Gmail send recipe).
+- inbound_watch.py, test_inbound_watch.py: what the incoming-mail watch reads from the state files (cold outreach stopped or open for each sending address, answers open or held, the worker's ready reply drafts, lines the owner has not been told yet) and its offline test. Read only.
 - form-pass.txt: contact-form messages (what is filled, when a form is skipped).
 - tour-path-test.txt: the marked end-to-end test of the tour request path (due when the last test is older than 30 days).
 - facebook-operator.md: the Facebook rules (what is never done), the pass, the groups, the post templates, the test plan.

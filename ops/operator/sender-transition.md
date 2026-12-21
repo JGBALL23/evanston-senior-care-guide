@@ -61,7 +61,7 @@ STATUS, 21 Dec 2026, 04:45Z: ALL SIX PASSED. 1: 20 Dec 19:27Z; 2: 19:42Z; 5: 17:
 - After that: every first contact. The existing ceiling of 50 a day and the 3 a day to one large domain stand as they are.
 - A step is passed only if, counted over everything sent from the domain address so far, not more than 3 in 100 came back as address unknown or blocked, and Gmail showed no warning or limit notice. Otherwise stay on the step and say so in the day's line.
 - Who goes first: the organisations most likely to answer (verify-our-line questions, offices), on a mail domain of their own. Recipients on shared mail domains are better left to the Gmail address during the first two steps.
-- The stop rules of send-pass.txt apply to each address on its own count.
+- The stop rules of send-pass.txt apply to each address on its own count. Since 21 Dec 2026 (the owner, 17:19 Chicago) the stop at the second bounce covers cold outreach only, first contacts and unsolicited follow-ups; answers to incoming mail go on, from the mailbox the thread lives in.
 
 ## Sending from the domain mailbox
 

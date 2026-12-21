@@ -41,7 +41,7 @@ Each is his, with the day he gave it. His words are in owner_decisions and in op
 - The payment tool: simple, private, no promise of eligibility or savings (12 Dec).
 - Facebook: truthful, free, group rules kept, no private messages, no new accounts (16 and 17 Nov); the operator's limits, his to change: one post a day, one per group in seven days, and seven posts in seven days since his yes of 1 Dec.
 - Pages: a daily limit on new pages and on rewrites of live pages (he agreed on 29 Nov to two and three; it stands at three new guides, three improvements of live pages and six small fixes a day).
-- Email: the safeguards he has said to keep (10 Dec: "Maintain all existing safety, accuracy, disclosure, and email reputation safeguards"; again on 11, 12, 13 and 15 Dec): each email written for one organisation, one email and one follow-up per organisation, a no closes it for good, up to 50 a weekday from the one mailbox, three a day to one large domain, a stop at the second bounce, addresses read on the organisation's own page that day.
+- Email: the safeguards he has said to keep (10 Dec: "Maintain all existing safety, accuracy, disclosure, and email reputation safeguards"; again on 11, 12, 13 and 15 Dec): each email written for one organisation, one email and one follow-up per organisation, a no closes it for good, up to 50 a weekday from the one mailbox, three a day to one large domain, a stop of cold outreach at the second bounce (since his word of 21 Dec 2026: first contacts and unsolicited follow-ups only; answers to incoming mail go on), addresses read on the organisation's own page that day.
 
 ## Safeguards that stay because the platforms, the law or accuracy need them
 
@@ -277,3 +277,31 @@ Tested before use: 58 checks in a sandbox copy of this branch (an empty queue; r
 UNDO: remove `strategy/constraint` and `planner/investigation` from the loop file and the helper behaves as 5.1 did; or revert the commit that carries this section and write core v5.3 back to the Control row (33,727 characters, check 4f069cead450; the text is in git history of the audit's notes and in Airtable's revision history).
 
 Proposals that are his to decide, none of them applied: approving the record-page template once; starting the next session at the next dated event after a close for lack of work (ops/improve/proposals/2026-12-21-short-sessions.md, the worker's own); the size of a paid local search test that could answer its question.
+
+## 21 December 2026 (23:19Z): cold outreach and incoming mail are two things, and what needs him reaches him at once
+
+His words, in the supervising session's chat (Mon 21 Dec 2026, 17:19 Chicago), verbatim in owner_decisions under 2026-12-21T23:19Z:
+
+- "Separate cold outreach from genuine inbound correspondence."
+- "The two-bounce stopping rule should apply to prospecting and unsolicited follow-ups only."
+- "Continue monitoring and responding promptly to legitimate incoming emails throughout the day, regardless of whether cold outreach has stopped."
+- "Preserve existing approval requirements for sensitive correspondence, including regulatory matters."
+- "Immediately escalate anything requiring my decision instead of waiting for the next scheduled session."
+- "Implement this permanently and verify it works."
+
+What led to it: on 21 Dec two first emails came back at 16:02Z and the operator stopped every send for the day under its send procedure ("stop for the day"). The answers to two people waited: a referral organisation's message of 14:48Z and the state insurance regulator's request of 17:27Z. He heard of the regulator's request at 22:24Z, five hours after it came.
+
+What changed (the supervising session, 21 Dec):
+
+1. ops/operator/send-pass.txt, STOP RULES: the stop at the second bounce covers cold outreach only (a first contact to an organisation that has not written to the guide, and the one unsolicited follow-up), counted for each sending address as before. An answer to incoming mail (a message a person wrote to the guide) is not cold outreach and goes on every day.
+2. The operator reads both mailboxes every hour from 6 AM to 10 PM Chicago, every day, in its own scheduled check ("ESCG incoming mail watch"), besides its blocks. An answer inside his standing permission of 10 Dec goes out at that check, from Gmail's own window; ops/operator/inbound_watch.py prints for it what is stopped and what is open.
+3. What needs his decision is put to him at the check that finds it, once, with the evidence, a recommendation and one question; it then stays on his list and in the morning message until he answers. The keys of what he has been told are in ops/state.json operator.escalations.
+4. Sensitive correspondence keeps its approval: the answer is prepared, put to him at once and sent only on his OK.
+
+What did not change: one email and one follow-up per organisation, a no closes for good, up to 50 a weekday, three a day to one large domain, addresses read that day, never a bounced address again; the stop of every send from a mailbox on a Gmail warning, "message not sent" or a sending-limit notice (he narrowed the two-bounce rule only; he is told at once and the hold is lifted on his word); answers only by the one operator from Gmail's own window; nothing promised in an answer (ops/operator/disclosure-policy.md, section 10); the worker never sends. No cap, wait, quota or cooldown was added. Nothing of the audit's was changed (helper 5.2, core v5.4, the annexes): the worker's steps already read both mailboxes and write a reply draft for the operator when a person writes.
+
+The operator's reading, his to correct: "sensitive correspondence" is read from his rules on record as an inquiry from a regulator or another public authority about the guide, a legal matter or a complaint, a text under his name in an outside publication, anything that would commit him (a call, a meeting, money in either direction, a partnership, a co-branded or paid arrangement) and anything that names Westminster Place. "Anything requiring my decision" is read without a limit: a new decision is told to him when it is found, whoever raised it; the daily package he set on 24 Nov keeps repeating the open ones.
+
+Tested before use: the 13 checks of ops/operator/test_inbound_watch.py (two failures stop cold outreach from that address and nothing else; one failure and yesterday's failures stop nothing; each address has its own count; a failed answer does not count; a mailbox hold holds answers from that mailbox only; a new line for the owner is listed once). Run on the state of 21 Dec: cold outreach from the Gmail address stopped for today after its two failures, the domain address open, answers open in both mailboxes.
+
+UNDO: restore the STOP RULES line and step (6) of ops/operator/send-pass.txt, the line of ops/operator/sender-transition.md and this file's email line from the commit before this section, and turn off the scheduled check "ESCG incoming mail watch"; nothing else was touched.

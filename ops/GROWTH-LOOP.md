@@ -144,7 +144,7 @@ Never stretch a weak finding, never split work to raise a count, never write to 
 
 The supervising session is the only way out of this repository: it alone sends, posts, submits, merges and announces. Its capacity, every day:
 
-- 15:10 UTC block. Weekdays: up to 50 emails (stop at the second bounce; three a day to one large domain), contact forms, one Facebook post. Weekends: one Facebook post. After a publish: the changed pages are announced through IndexNow and new pages get a Search Console request.
+- 15:10 UTC block. Weekdays: up to 50 emails (cold outreach stops at the second bounce, answers to incoming mail go on; three a day to one large domain), contact forms, one Facebook post. Weekends: one Facebook post. After a publish: the changed pages are announced through IndexNow and new pages get a Search Console request.
 - 22:00 UTC block: replies from people, answered the same day.
 - 09:40 UTC check: the daily package is reviewed and merged.
 - Facebook: at most one post a Chicago day, seven in seven days, one per group in seven days, between 9:00 and 19:00 Chicago, the group's rules read again on the day.
