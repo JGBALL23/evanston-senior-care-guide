@@ -65,7 +65,7 @@ Subject: A question from a guide for Chicago's North Side families
 ```
 Hello,
 
-Your site describes WANT as a block club built on community engagement, outdoor spaces and social activities. On a block like yours there are usually a few longtime neighbors, and their families, starting to wonder whether staying at home still works. What do they ask each other about senior living that nobody seems to answer clearly?
+Your site describes WANT as a block club built on community engagement, outdoor spaces and social activities. On a block like yours there may be a few longtime neighbors, and their families, starting to wonder whether staying at home still works. What do they ask each other about senior living that nobody seems to answer clearly?
 
 I write a free, independent guide for families around Evanston and the North Side who are weighing senior care, and I would rather write what your neighbors need than guess. A short reply would help a lot.
 

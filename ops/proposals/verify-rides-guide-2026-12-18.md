@@ -20,7 +20,7 @@ Subject: Medicaid rides for a parent in Evanston: is our line right?
 ```
 Hello,
 
-My free guide for families near Evanston has a new page, published today, for a parent who has stopped driving. On Medicaid rides it says:
+My free guide for families near Evanston has a new page, published on 18 December, for a parent who has stopped driving. On Medicaid rides it says:
 
 "A parent on Medicaid who is not in a managed care plan (HFS calls this fee-for-service) should visit www.netspap.com or call Transdev at 877-725-0569. HFS is plain about what that call does: “Transdev does not schedule transportation but can provide a list of providers to contact.”"
 
@@ -48,7 +48,7 @@ Subject: ADA Paratransit from Evanston: which reservation line?
 ```
 Hello,
 
-My free guide for families near Evanston has a new page, published today, for a parent who has stopped driving. It says ADA Paratransit must be booked the day before, costs $3.25 a ride, and runs within three-quarters of a mile of a bus route or CTA station, all quoted from NITA's page.
+My free guide for families near Evanston has a new page, published on 18 December, for a parent who has stopped driving. It says ADA Paratransit must be booked the day before, costs $3.25 a ride, and runs within three-quarters of a mile of a bus route or CTA station, all quoted from NITA's page.
 
 What the page does not give is the number to call. Your ADA Paratransit page says the reservation number depends on where the rider is travelling. For a parent who lives in Evanston, is the North Suburban Cook County reservation line the right one, and does it change for a trip that ends in Chicago? A line back would let me put the right number on the page.
 

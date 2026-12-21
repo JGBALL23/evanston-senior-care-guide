@@ -16,7 +16,7 @@ Subject: When a parent moves to assisted living: the tax question
 ```
 Hello,
 
-Your elder care page lists help with "lifestyle, Social Security, pensions, Medicare, and long-term insurance" for older clients. In Highland Park, the year a parent moves into assisted living or memory care is often the year a son or daughter first asks their accountant whether any of those monthly fees count as a medical expense. Is that the question you hear most from clients' families at that point, or is it a different one?
+Your elder care page lists help with "lifestyle, Social Security, pensions, Medicare, and long-term insurance" for older clients. In Highland Park, the year a parent moves into assisted living or memory care can be the year a son or daughter first asks their accountant whether any of those monthly fees count as a medical expense. Is that the question you hear most from clients' families at that point, or is it a different one?
 
 I keep a free, independent guide for North Shore families, including a page on when assisted living costs may be deductible. Knowing the real question would help me make it more useful. A one-line answer would be welcome.
 
@@ -94,7 +94,7 @@ Subject: After Social Security: planning for care
 ```
 Hello,
 
-Engage Wealth Group helps clients in Northfield decide "the ideal time to collect Social Security." Some years after that decision, many of the same households face another: how to pay if one of them needs assisted living, and whether an old long-term care policy will actually cover it. When that comes up in your planning meetings, what is the question clients most often cannot get a straight answer to?
+Engage Wealth Group helps clients in Northfield decide "the ideal time to collect Social Security." Some years after that decision, some of the same households may face another: how to pay if one of them needs assisted living, and whether an old long-term care policy will actually cover it. When that comes up in your planning meetings, what is the question clients most often cannot get a straight answer to?
 
 I keep a free, independent guide for families on the North Shore, including a page on long-term care insurance and assisted living in Illinois. Your answer would point me to what to write next. One sentence is enough.
 

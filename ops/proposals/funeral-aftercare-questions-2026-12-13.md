@@ -17,7 +17,7 @@ Hello,
 
 Your 365 Days of Healing emails promise families "we’re here to walk with you through the journey of grief," and your site lists Evanston, Skokie and Wilmette among the towns you serve.
 
-Many of the families who call you have spent the year before caring for a parent. Looking back, what do they tell you they wish they had known earlier about care in those last months?
+Many families who call a funeral home have spent the year before caring for a parent. Looking back, what do they tell you they wish they had known earlier about care in those last months?
 
 I write a free, independent guide for families in Evanston and on the North Shore weighing senior care, and your answer would decide what I write next. A line back would help.
 

@@ -15,7 +15,7 @@ Hello,
 
 Your page says your clients are "senior citizens and their families," and that keeping in touch with the family is part of the work.
 
-You sit at the kitchen table where the bills are, so you often see the first sign that a parent needs more help than they have. When that moment comes, what do the adult children ask you about paying for care?
+You sit at the kitchen table where the bills are, so you may see the first sign that a parent needs more help than they have. When that moment comes, what do the adult children ask you about paying for care?
 
 I write a free, independent guide for families in Evanston and on the North Shore weighing senior care, and an answer from someone who handles the paperwork would shape what I write next. A line back would help.
 

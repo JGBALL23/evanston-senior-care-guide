@@ -16,7 +16,7 @@ Subject: A question from the Evanston gym
 ```
 Hello,
 
-Your site describes "a non-contact boxing program built specifically for people with Parkinson’s," and one of your gyms is on Church Street in Evanston. Your coaches see the same boxers week after week, and often the spouse or grown child who drives them. When the time comes that home is getting hard, what do those families ask your coaches about the next step?
+Your site describes "a non-contact boxing program built specifically for people with Parkinson’s," and one of your gyms is on Church Street in Evanston. Your coaches see the same boxers week after week, and may see the spouse or grown child who drives them. When the time comes that home is getting hard, what do those families ask your coaches about the next step?
 
 I keep a free, independent guide for families near Evanston, including a page on whether a parent with Parkinson's is better served in assisted living or a nursing home. Your coaches' answer would tell me what it is missing. A line back is plenty.
 
@@ -68,7 +68,7 @@ Subject: Your clients and their parents
 ```
 Hello,
 
-Your Glenview practice trains women 50 and older, and your site explains why balance matters more with age. Many women at that age are also the ones looking after a mother or father, and the strain shows up at their sessions before anywhere else. When a client tells you she is caring for a parent, what does she most often say she cannot find help with?
+Your Glenview practice trains women 50 and older, and your site explains why balance matters more with age. Some women at that age are also looking after a mother or father, and the strain may show up at their sessions before anywhere else. When a client tells you she is caring for a parent, what does she most often say she cannot find help with?
 
 I keep a free, independent guide for families near Evanston and Glenview, including a page on Illinois' free support program for family caregivers. Your answer would tell me what those women need explained. A line back is plenty.
 

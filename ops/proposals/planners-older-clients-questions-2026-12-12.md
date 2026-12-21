@@ -40,7 +40,7 @@ Subject: One question about retired clients' families
 ```
 Hello,
 
-Your services page covers retirement planning and estate, gift and trust returns, which means you see families both while a parent is still managing and after. Somewhere in between, many of them have to decide how a parent's savings will pay for care. When your clients face that, which question about the cost of senior living comes up most?
+Your services page covers retirement planning and estate, gift and trust returns, which means you see families both while a parent is still managing and after. Somewhere in between, some of them may have to decide how a parent's savings will pay for care. When your clients face that, which question about the cost of senior living comes up most?
 
 I keep a free, independent guide for families in Lake Forest and around Evanston weighing senior care. Your answer would tell me which question to write up next.
 

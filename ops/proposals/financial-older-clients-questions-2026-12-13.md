@@ -15,7 +15,7 @@ Hello,
 
 Your elder care page offers families “Someone on your team, looking out for your parents or grandparents best interest.”
 
-When the parent you help with bills and returns starts to need more care, the cost question usually lands on your desk before anyone else’s. What do the sons and daughters ask you then that you would like a plain local answer for?
+When the parent you help with bills and returns starts to need more care, the cost question may land on your desk before anyone else’s. What do the sons and daughters ask you then that you would like a plain local answer for?
 
 I write a free, independent guide for families in Evanston and on the North Shore weighing senior care, and your answer would decide what I write next. A line back would help.
 
@@ -69,7 +69,7 @@ Hello,
 
 Your elder care page says, “We are dedicated to helping your elderly family members maintain their independence and financial freedom.”
 
-Independence is usually the first thing a Glenview family worries about when a parent needs more help. When that moment comes, what question do they bring to you that sits outside the numbers?
+Independence may be the first thing a Glenview family worries about when a parent needs more help. When that moment comes, what question do they bring to you that sits outside the numbers?
 
 I write a free, independent guide for families in Evanston and on the North Shore weighing senior care, and your answer would decide what I write next. A line back would help.
 
@@ -123,7 +123,7 @@ Hello,
 
 Your elder care page notes that “Ordinarily simple tasks such as balancing a checkbook and paying household bills become increasingly difficult for the elderly.”
 
-When that happens to a client near Lincoln Square, it is often the first sign the family notices. What do they ask you next: how to pay for help, whether to move, or where to start?
+When that happens to a client near Lincoln Square, it may be the first sign the family notices. What do they ask you next: how to pay for help, whether to move, or where to start?
 
 I write a free, independent guide for families in Evanston and on the North Shore weighing senior care, and your answer would decide what I write next. A line back would help.
 

@@ -88,7 +88,7 @@ Subject: A question about hospital beds at home
 ```
 Hello,
 
-Your hospital beds page says you manage the whole process, from sales consultation to ordering to in-home delivery and set-up. A delivery like that usually comes right after a hospital stay.
+Your hospital beds page says you manage the whole process, from sales consultation to ordering to in-home delivery and set-up. A delivery like that may come right after a hospital stay.
 
 When a family in Morton Grove or nearby sets up a bed at home for a parent, what do they most often ask about what to do next?
 
@@ -115,7 +115,7 @@ Subject: A question for your Evanston studio
 ```
 Hello,
 
-One of your project pages describes a bathroom designed for life-long accessibility, with a zero depth shower entry and grab bars for stability while aging in place, and you keep a design studio on Central Street in Evanston. Clients there are often planning for a parent as much as for themselves.
+One of your project pages describes a bathroom designed for life-long accessibility, with a zero depth shower entry and grab bars for stability while aging in place, and you keep a design studio on Central Street in Evanston. Some clients there may be planning for a parent as much as for themselves.
 
 When an accessibility project is for an older parent, what question does the family bring you that you would like to see answered plainly somewhere?
 

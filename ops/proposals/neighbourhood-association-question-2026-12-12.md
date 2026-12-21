@@ -15,7 +15,7 @@ Subject: A question for downtown Evanston residents
 ```
 Hello,
 
-Your home page describes DERA as residents who want downtown Evanston to thrive. Downtown's apartment and condominium buildings are home to many older Evanston residents, some of whom chose them to stay near the trains, shops and doctors rather than move away. When members talk about staying downtown as they age, or about a parent who lives nearby, what question comes up that nobody has answered well?
+Your home page describes DERA as residents who want downtown Evanston to thrive. Downtown's apartment and condominium buildings are home to older Evanston residents, some of whom may have chosen them to stay near the trains, shops and doctors rather than move away. When members talk about staying downtown as they age, or about a parent who lives nearby, what question comes up that nobody has answered well?
 
 I write a free, independent guide for Evanston families weighing senior care, and your answer would decide what I write next. A line back would help.
 
