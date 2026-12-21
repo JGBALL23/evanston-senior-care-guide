@@ -50618,13 +50618,13 @@
   "procedure_core": {
    "core": "5",
    "since_utc": "2026-12-14T01:00Z",
-   "by": "the owner's audit of 18 Dec 2026",
-   "core_chars": 33727,
-   "core_check": "4f069cead450",
-   "note": "the Airtable Control row carries core v5.3 since about 2026-12-18T20:03Z (written inline, read back and checked: every ROLE AND LIMITS sentence of v5.2 verbatim, every quotation his). v5.3 against v5.2: THE STOP STANDARD and WHAT THE BUSINESS IS FOR in his words of 18 Dec; AIRTABLE names the table 'Strategy (private)' as the worker's; two additions to ROLE AND LIMITS (confidential business information stays out of the repository; no agreements, payments or commitments); the helper's commands of 5.1; the history of versions moved to annex owner-words; the monthly review to annex keep (part f); annexes keep, fallback, outreach and owner-words each listed with two valid codes. The way back without Airtable: read_all true here makes every annex part of read_first.",
-   "core_check_before": "d7bca9faea19",
-   "core_chars_before": 31559,
-   "revised_utc": "2026-12-18T20:07Z"
+   "by": "the owner's audit of 21 Dec 2026",
+   "core_chars": 36544,
+   "core_check": "f390f218968b",
+   "note": "the Airtable Control row carries core v5.4 since 21 Dec 2026 (written inline, read back and checked against the check code). v5.4 against v5.3: one new section THE CONSTRAINT in his words of 21 Dec; THE STOP STANDARD names the look at one of his areas, the constraint part of the stop file and the experiment keys evidence and scale_rule; THE PLAN says the split is his guide and not a quota; HELPER lists constraint, constraint-set and investigate; ROLE AND LIMITS word for word as in v5.3; annexes untouched. The way back without Airtable: read_all true here makes every annex part of read_first.",
+   "core_check_before": "4f069cead450",
+   "core_chars_before": 33727,
+   "revised_utc": "2026-12-21T22:00Z"
   }
  },
  "planner": {
@@ -75834,7 +75834,13 @@
    "in_force_for_worker_utc": "2026-12-18T21:17Z",
    "lens_back_utc": "2026-12-18T21:40Z"
   },
-  "next_discovery": "Next due: sweep channel-yield 23:22Z, draft-review/publish-ready 01:10Z, night watch 04:00Z; reads of hol-wil-1221 at +48h (ACQ-1494) and the Search Console reads of 23 Dec. Waiting on Joseph: ACQ-848 (after-holiday post slots), ACQ-1009 (tour-form-view tag), ACQ-1435 (Evanston hub)."
+  "next_discovery": "Next due: sweep channel-yield 23:22Z, draft-review/publish-ready 01:10Z, night watch 04:00Z; reads of hol-wil-1221 at +48h (ACQ-1494) and the Search Console reads of 23 Dec. Waiting on Joseph: ACQ-848 (after-holiday post slots), ACQ-1009 (tour-form-view tag), ACQ-1435 (Evanston hub).",
+  "investigation": {
+   "since_utc": "2026-12-21T21:11Z",
+   "about": "The owner, 21 Dec 2026: 'I am particularly concerned about repeated sessions concluding that no worthwhile work exists while the business has yet to generate consistent customer inquiries. Before reaching that conclusion, genuinely investigate' thirteen areas (the helper holds his list: INVESTIGATION_AREAS). 'If no worthwhile authorized action genuinely exists after meaningful investigation, stopping is acceptable. Record the evidence, remaining constraints, and what would make additional work worthwhile.' 'Do not manufacture busywork simply to appear productive.' An area is open until one real look is recorded for it since his message (investigate AREA --from FILE). After that nothing asks for another: a session reopens an area when something has changed for it, and says what. No count, minutes, wait or quota belongs to this block. UNDO: remove planner/investigation.",
+   "coverage": {},
+   "log": []
+  }
  },
  "owner_decisions": [
   {
@@ -76348,11 +76354,44 @@
    ],
    "means": "A reading by the session that heard him, not a rule of its own. (1) DONE BY THE AUDIT, 04:2xZ to 04:45Z, nothing sent: gate 3 (the domain account is signed in at /mail/u/8/ in the operator's Chrome profile), gate 4 (Settings, Accounts: one 'Send mail as' identity, the domain address as Joseph Gonzales) and gate 6 (the live check, recorded in ops/state.json outreach.domain_live_check) PASSED. With gates 1, 2 and 5 of 20 Dec, all six have passed. (2) SUPERVISOR: the gradual transition is ACTIVE from your next send round, exactly as sender-transition.md says: step 1 = at most 10 of the day's first contacts from the domain address until 50 have gone from it (then 20 until 150, 35 until 300, then all; a step only with not more than 3 in 100 returned and no Gmail warning); the rest of the round from the Gmail address as before; one email per organisation counts both mailboxes; mark 'sender': 'domain' on those actions; read back the first sent copy of each round (Joseph Gonzales, links plain, no signature). Compose on /mail/u/8/ and check the title each run (the index can change; the guard refuses a window of another account). (3) What the live check changed (tested offline before use): the guard's sender check accepts the EMPTY hidden from field that Gmail leaves in a one-identity account (domain address only; the Gmail address's batches are byte for byte as before); in replies from the domain mailbox, presend runs right after typing and before the post-type guard, because Gmail puts an empty line back under typed text there; the dry run's draft is discarded with the Discard button and the draft list is the proof. His signatures were read, never changed: 'ESCG · Care guide' for new emails (Gmail adds none to a window opened by the compose link) and 'ESCG · Replies' for replies (removed by pretype, checked again by presend). (4) WORKER: nothing changes for you beyond owner_decisions 2026-12-20T20:54Z (3); you never send. Both mailboxes stay in your monitor. (5) Unchanged: the daily ceiling, the duplicate checks over both Sent folders, the hash record, reply monitoring of both mailboxes, the tour notices (Resend to the Gmail account), the hello@ pull requests as you set them (#444 in the next package, #445 after it).",
    "applied": "2026-12-21T09:47Z, supervising session: adopted. The gradual move starts with the weekday round of 21 Dec: step 1, at most 10 of the day's first emails from the domain address, the rest from the Gmail account, one email per organisation counted over both mailboxes, \"sender\": \"domain\" on those actions, the first sent copy read back. The round is built with ops/operator/mkbatch_send.py for BOTH addresses, after a dry run in the operator's own tab: the supervising session's workspace was replaced before 09:40Z on 21 Dec and the Gmail-account send scripts it kept locally are gone. If the dry run does not pass for an address, nothing is sent from that address today and the owner is told. due.sender_transition, the board and the owner's list say that all six gates have passed. #444 rides in the package of 21 Dec; #445 is merged right after it as its own pull request. SUPERVISING SESSION, 21 Dec day block: the dry runs passed for both addresses (15:33Z and 15:56Z; nothing sent, the draft discarded). THE FIRST 9 EMAILS LEFT FROM THE DOMAIN ADDRESS 15:34-15:54Z (step 1: first contacts with no link, each on a mail domain of the organisation's own); the first sent copy was read back (the name 'Joseph Gonzales', plain text, no signature); 0 returned, 1 automatic reply. 12 more left from the Gmail address (15:57-16:02Z), where two delivery-failure notices stopped the day's sending (the stop rule). #444 and #445 are live since 15:34Z."
+  },
+  {
+   "utc": "2026-12-21T21:11Z",
+   "source": "the owner, in the audit's conversation (Mon 21 Dec 2026, 15:11 Chicago), an attached text headed 'Final prompt for Claude'",
+   "for": "supervisor and worker",
+   "recorded_by": "Claude, the owner's audit session of 18 to 21 Dec",
+   "words": [
+    "I want you to fundamentally improve how you operate Evanston Senior Care Guide as a business. This is a permanent improvement to your operating methodology, applicable to both the supervising session and autonomous workers.",
+    "Our ultimate objective is to build a profitable, scalable senior care business that generates consistent qualified inquiries, tours, and revenue.",
+    "Every operational decision should consider its contribution toward that objective.",
+    "Volume Negates Luck: Take enough meaningful, measurable attempts that we substantially increase our probability of success. Continuously identify opportunities to increase effective volume while maintaining quality, reputation, and compliance.",
+    "Theory of Constraints: Identify the largest constraint preventing business growth, concentrate resources on overcoming it, measure the results, and repeat whenever the constraint changes.",
+    "Apply both principles throughout the business. High volume directed toward the wrong constraint is wasted effort.",
+    "Every autonomous session should understand: What is our current biggest business constraint? What evidence supports that conclusion? What action has the highest expected business impact? What can we execute immediately? How will we measure whether it worked? What would justify increasing its volume? What would invalidate our current strategy?",
+    "Allocate resources dynamically according to the current constraint. Do not introduce arbitrary percentage allocations, quotas, or rigid priorities.",
+    "I am particularly concerned about repeated sessions concluding that no worthwhile work exists while the business has yet to generate consistent customer inquiries.",
+    "If an experienced entrepreneur personally owned this business, depended on its profitability, and had access to our resources, what would they investigate or execute next?",
+    "If no worthwhile authorized action genuinely exists after meaningful investigation, stopping is acceptable. Record the evidence, remaining constraints, and what would make additional work worthwhile.",
+    "Do not manufacture busywork simply to appear productive.",
+    "Publishing articles, sending emails, producing code, conducting research and completing automation sessions are inputs.",
+    "Each experiment should have a hypothesis, supporting evidence, execution method, measurable outcome, appropriate evaluation period and next decision.",
+    "When something works, investigate how aggressively we can responsibly scale it.",
+    "Do not repeatedly pursue unsuccessful strategies without a meaningful change in the underlying hypothesis or execution.",
+    "You are authorized to challenge my business assumptions and your own previous conclusions.",
+    "This instruction does not authorize you to independently introduce new restrictions, cooldowns, mandatory rest periods, quotas, spending commitments, or permanent operating limitations.",
+    "Preserve existing owner-approved requirements, privacy protections, legal obligations, employer boundaries, sending safeguards and authorization requirements.",
+    "Do not interpret a recommendation, hypothesis, experimental evaluation period or temporary operational decision as a permanent owner-approved rule.",
+    "Any proposed change to my existing authority or restrictions must be presented separately for my approval.",
+    "Never silently change the business objective.",
+    "Do not wait for me to assign ordinary authorized work manually. Investigate, prioritize, execute, measure, learn and adapt continuously.",
+    "I want you to be relentless about achieving business outcomes, disciplined about evidence, resourceful when facing obstacles, and honest when a strategy is failing."
+   ],
+   "means": "A reading by the session that heard him, not a rule of its own. HIS OBJECTIVE is unchanged in kind and now carries amounts and a date: they are in the private table (row 'THE CONSTRAINT AND THE MONEY PATH (living)'), never in this repository. WHAT WAS BUILT on 21 Dec, tested before use (ops/GOVERNANCE.md has the section and the UNDO): (1) strategy/constraint: the business's biggest constraint with its evidence, measure, scale and invalidation tests and what waits for him; strategy v3. (2) ops/strategy/LEDGER.json: eight plays carry a volume object (attempt, now, result, the ceiling and who holds it, what ten times would take, the next step or what blocks it, when to scale and when to stop); the others get theirs when they are touched. (3) planner/investigation: his list of thirteen areas, each open until one real look is recorded for it. (4) helper 5.2: the first status opens with the constraint; new commands constraint, constraint-set, investigate; a close for lack of work takes one open area of his list first, and its stop file also answers ten_times, next_best and worthwhile_when; an experiment names its evidence and its scale_rule. Session starts and wake times are computed exactly as in 5.1. (5) Airtable Control: core v5.4, 36,544 characters, check f390f218968b (ROLE AND LIMITS unchanged word for word; the annexes untouched). PINS FOR YOUR REMINDERS, SUPERVISOR: helper 5.2; core v5.4, 36,544 characters, check f390f218968b; strategy v3. WORKER: start from STATUS.constraint; execute the next step of a play that is yours and write the new one; otherwise take the open area of his list that bears most on the constraint. SUPERVISOR: the method is yours too, in his words 'applicable to both the supervising session and autonomous workers'. (a) Before a block read `python3 ops/loopctl.py constraint` and give the block's slots to the plays that can end in a family's inquiry, by what one attempt has brought, not in rotation. (b) After a block write what the attempts brought into the play's volume (ledger-set: now, result), so the yield per attempt stays true. (c) When a ceiling binds (posts a day, groups, emails a day, the domain step, the Make operations number you set), put it on the board with the yield and a recommendation: his ceilings are his to change, and a number of yours is a proposal to him under WHO MAKES THE RULES. (d) Keep the top of the board to what a one-word answer settles; strategy/constraint/held lists what waits and since when, and when he answers a line, set answered_utc on it there and record his words here. (e) Enter the reads that decide plays (23, 24, 26 and 30 Dec) on the day they come. NOTHING here changes a limit, a safeguard, an approval or a sending rule; no cooldown, wait, cap or quota was added; time_split stays his guide of 17 Nov and is not a quota. FOR HIM, separately and only as proposals (the audit's report of 21 Dec lists them for his yes or no): approving the record-page template once; starting the next session at the next dated event after a close for lack of work, as the worker proposed on 21 Dec; the size of a paid test that could answer its question."
   }
  ],
  "strategy": {
   "enabled": true,
-  "version": 2,
+  "version": 3,
   "set_utc": "2026-11-27T01:18Z",
   "set_by": "supervising chat, at Joseph's request",
   "owner_words": "Joseph, 26 Nov 2026 19:00 Chicago: \"My goal is to build a reliable, autonomous AI workforce that continuously grows Evanston Senior Care Guide over the next 12 months.\" \"Proactively discover and execute high-value business opportunities.\" \"Continuously replenish your own backlog instead of waiting for instructions.\" \"Prioritize qualified traffic, customer acquisition, inquiries, tours, and revenue.\" \"Build upon previous work so improvements compound over time.\" \"Do not create meaningless work just to remain active. However, an empty queue, discovery cooldown, or pending approval should not prevent you from exploring genuinely new opportunities.\" \"Think about what 365 consecutive days of meaningful business improvements could accomplish.\" 27 Nov 2026: \"Prioritize customer acquisition, SEO, business development, conversion improvements and discovering new growth opportunities.\" \"I want us to grow Evanston Senior Care Guide simultaneously and independently.\"",
@@ -77493,7 +77532,151 @@
     ]
    }
   },
-  "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
+  "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself.",
+  "constraint": {
+   "owner_words": [
+    "I want you to fundamentally improve how you operate Evanston Senior Care Guide as a business. This is a permanent improvement to your operating methodology, applicable to both the supervising session and autonomous workers.",
+    "Our ultimate objective is to build a profitable, scalable senior care business that generates consistent qualified inquiries, tours, and revenue.",
+    "Every operational decision should consider its contribution toward that objective.",
+    "Volume Negates Luck: Take enough meaningful, measurable attempts that we substantially increase our probability of success. Continuously identify opportunities to increase effective volume while maintaining quality, reputation, and compliance.",
+    "Theory of Constraints: Identify the largest constraint preventing business growth, concentrate resources on overcoming it, measure the results, and repeat whenever the constraint changes.",
+    "Apply both principles throughout the business. High volume directed toward the wrong constraint is wasted effort.",
+    "Every autonomous session should understand: What is our current biggest business constraint? What evidence supports that conclusion? What action has the highest expected business impact? What can we execute immediately? How will we measure whether it worked? What would justify increasing its volume? What would invalidate our current strategy?",
+    "Allocate resources dynamically according to the current constraint. Do not introduce arbitrary percentage allocations, quotas, or rigid priorities.",
+    "I am particularly concerned about repeated sessions concluding that no worthwhile work exists while the business has yet to generate consistent customer inquiries.",
+    "If an experienced entrepreneur personally owned this business, depended on its profitability, and had access to our resources, what would they investigate or execute next?",
+    "If no worthwhile authorized action genuinely exists after meaningful investigation, stopping is acceptable. Record the evidence, remaining constraints, and what would make additional work worthwhile.",
+    "Do not manufacture busywork simply to appear productive.",
+    "Publishing articles, sending emails, producing code, conducting research and completing automation sessions are inputs.",
+    "Each experiment should have a hypothesis, supporting evidence, execution method, measurable outcome, appropriate evaluation period and next decision.",
+    "When something works, investigate how aggressively we can responsibly scale it.",
+    "Do not repeatedly pursue unsuccessful strategies without a meaningful change in the underlying hypothesis or execution.",
+    "You are authorized to challenge my business assumptions and your own previous conclusions.",
+    "This instruction does not authorize you to independently introduce new restrictions, cooldowns, mandatory rest periods, quotas, spending commitments, or permanent operating limitations.",
+    "Preserve existing owner-approved requirements, privacy protections, legal obligations, employer boundaries, sending safeguards and authorization requirements.",
+    "Do not interpret a recommendation, hypothesis, experimental evaluation period or temporary operational decision as a permanent owner-approved rule.",
+    "Any proposed change to my existing authority or restrictions must be presented separately for my approval.",
+    "Never silently change the business objective.",
+    "Do not wait for me to assign ordinary authorized work manually. Investigate, prioritize, execute, measure, learn and adapt continuously.",
+    "I want you to be relentless about achieving business outcomes, disciplined about evidence, resourceful when facing obstacles, and honest when a strategy is failing."
+   ],
+   "owner_words_note": "Said by Joseph on Mon 21 Dec 2026, 15:11 Chicago (21:11Z), to the audit's conversation. His financial objective (the amounts and the date) was stated in the same message; the figures are in the private table, row 'THE CONSTRAINT AND THE MONEY PATH', and are not repeated in this public file.",
+   "statement": "Too few families who are choosing care near Evanston reach the guide, and none has asked yet. About 100 qualified visitors came in four weeks, most of them neighbours from town Facebook groups and readers of statewide guides, not families at a decision. The plays that reach a family at the moment of choosing (local record and comparison pages, a listing that a referral organisation asked for, local press, a neighbourhood network, a smaller ask beside the tour, paid local search) each wait for a decision only the owner can make, and no way of earning is switched on. So the order is: his decisions and the way of earning first, then volume on the plays that can end in a family's inquiry. More pages, emails or sessions that cannot end there add potential, not progress.",
+   "kind": "demand",
+   "evidence": [
+    "FACT, 28 days to 21 Dec 2026 (ops/cloud.json through `loopctl outcomes`): 101 qualified visitors (Facebook 27, search 13, other sites 11, not attributed 50), 6 tour-form views, 5 assessment starts, 2 checklist opens, 0 inquiries.",
+    "FACT, Search Console read of 19 Dec (20 Nov to 17 Dec): 30 clicks, 5,720 impressions, average position 32.5. The local decision searches (a care type or a community with Evanston) sit at positions 55 to 90 with 0 clicks.",
+    "FACT, ops/state.json to 21 Dec: 472 emails sent in all. The 262 to referral sources in the 28-day count brought 47 organisation replies and 2 live placements; first emails bring about one visit per 50 to 100 sent.",
+    "FACT: town Facebook posts brought the most visitors per attempt (34 of the 57 qualified visits in the first 26 days) and none is recorded at the tour form. The channel of a tour-form view is not recorded until owner line C is answered.",
+    "FACT, controller/sessions: from 19 to 21 Dec, 70 of 80 worker sessions closed for lack of worthwhile work; most lasted six minutes or less and gave the same reasons each half hour.",
+    "FACT: nothing can be earned from an inquiry today (ledger MODEL, needs-owner).",
+    "UNKNOWN: whether the ask converts a family that is choosing. 101 visitors, most of them not choosing, are too few to tell: at one or two requests per 100 visitors, none in 101 happens by chance about one time in three to one in eight. The owner's rule of 16 Dec stands: reviews at 25, 50 and 100 genuine tour-form views.",
+    "HYPOTHESIS, untested: local record and comparison pages can enter the first results page for community-name and care-type searches within about 8 weeks of going live. The domain is new and national directories hold those results today."
+   ],
+   "before_volume": [
+    "THE WAY OF EARNING (ledger MODEL): none is switched on, so volume alone cannot reach the owner's financial objective. Which ways are open depends on his employer's rules, which only he can read. Recommendation and figures: the private table.",
+    "MEASUREMENT (owner line C): until the tour-form view carries its arrival channel, no play can be judged by what it brings to the form."
+   ],
+   "held": [
+    {
+     "what": "Line D: the community pages #432 to #438, #418, #384, the hub #439 and ACQ-1435 wait for his yes by name. Approving the template once would let the same pages follow for other communities without a new review each time (a proposal, his to decide).",
+     "holder": "owner",
+     "since": "2026-12-19",
+     "unlocks": [
+      "COMMUNITY-NAME",
+      "LOCAL-INTENT",
+      "LIFE-PLAN-AUDIENCE"
+     ]
+    },
+    {
+     "what": "Line E: a not-for-profit referral organisation asked to be listed (#428) and wrote again on 21 Dec. One word.",
+     "holder": "owner",
+     "since": "2026-12-19",
+     "unlocks": [
+      "ANSWER-TO-PLACEMENT",
+      "DIRECTORIES"
+     ]
+    },
+    {
+     "what": "Line F: a smaller ask beside the tour request (a question a family can send and have answered by email).",
+     "holder": "owner",
+     "since": "2026-12-19",
+     "unlocks": [
+      "TOUR-ASK"
+     ]
+    },
+    {
+     "what": "Line C: the arrival channel on tour-form views and the payment tool, with one sentence in the privacy notice.",
+     "holder": "owner",
+     "since": "2026-12-13",
+     "unlocks": [
+      "TOUR-ASK",
+      "PRINTABLES",
+      "FB-LINK-POSTS"
+     ]
+    },
+    {
+     "what": "Line A: which phone number the site shows for Westminster Place. One minute.",
+     "holder": "owner",
+     "since": "2026-12-04",
+     "unlocks": []
+    },
+    {
+     "what": "The essay for a local news outlet, ready since 22 Nov: his to submit under his name.",
+     "holder": "owner",
+     "since": "2026-11-22",
+     "unlocks": [
+      "LOCAL-PRESS"
+     ]
+    },
+    {
+     "what": "A page on the neighbourhood network: his account.",
+     "holder": "owner",
+     "since": "2026-11-08",
+     "unlocks": [
+      "NEXTDOOR"
+     ]
+    },
+    {
+     "what": "His employer's rules on outside work, and whether a referred move-in brings an employee anything: about 30 minutes, only he can do it. It decides which ways of earning are open.",
+     "holder": "owner",
+     "since": "2026-12-19",
+     "unlocks": [
+      "MODEL"
+     ]
+    },
+    {
+     "what": "The way of earning: his choice among the paths in the private table.",
+     "holder": "owner",
+     "since": "2026-12-18",
+     "unlocks": [
+      "MODEL"
+     ]
+    },
+    {
+     "what": "A paid local search test: his money and his word (he closed paid search on 5 Dec; the card with the size that could answer the question is in the private table).",
+     "holder": "owner",
+     "since": "2026-12-21",
+     "unlocks": [
+      "PAID-LOCAL-SEARCH"
+     ]
+    },
+    {
+     "what": "The Illinois Department of Insurance asked on 21 Dec for a PDF copy of the guide; the reply is drafted and waits for his OK.",
+     "holder": "owner",
+     "since": "2026-12-21",
+     "unlocks": [
+      "ANSWER-TO-PLACEMENT"
+     ]
+    }
+   ],
+   "measure": "THE NUMBER: genuine family inquiries (first milestone, his words of 19 Dec: one). LEADING NUMBERS, read at each weekly Search Console read and each `outcomes` read: visits from local decision searches and from pages where choosing families look, tour-form views, assessment starts, placements on pages deciding families read. INPUTS (pages, emails, posts, sessions, research) are counted only to work out what one attempt brings.",
+   "scale_when": "A play has brought a family to the tour form or the assessment, or a placement on a page that deciding families read. Then: how many more attempts of the same kind exist, what holds that number, and who holds it. Take it to its ceiling; a ceiling the owner holds goes to him with the yield and a recommendation.",
+   "invalidated_if": "Visits from local decision searches reach about 300 in four weeks and still no family asks (then the constraint is the ask or the offer: kind conversion). Or inquiries arrive and nothing can be earned from them (kind model). Or the owner changes the objective. Or the first ten record pages show no impressions for community-name searches eight weeks after going live (then search is not the way in and the plays are reordered).",
+   "set_utc": "2026-12-21T21:59Z",
+   "set_by": "the owner's audit session, 21 Dec 2026"
+  },
+  "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026."
  },
  "next_discovery": "Next: the 22 Dec 14:00Z package cut; hol-wil-1221 +48h read on 23 Dec 21:00Z (ACQ-1494); PRs #384/#435/#436 have a real source conflict with main (same related-card line on check-illinois-inspection-records) to settle when line D is re-cut. Waiting on Joseph: line D community pages, decision E (Elderwerks #428; reply_draft ready for the operator), A, C, F; the regulator PDF reply is ready for the operator."
 }

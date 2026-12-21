@@ -193,7 +193,23 @@ IDLE_WAKE_FLOOR = 120
 #     research, idle, deliverables, strategies, experiments, visits, inquiries, tour requests, placements, revenue).
 #   - PD_LENSES: two sentences that the list of 17 Dec named as removed were still in the built-in lenses; gone.
 # UNDO: git revert of the commit that carries this text; the state keeps every earlier text beside the new one.
-HELPER_VERSION = "5.1 (18 Dec 2026)"
+# v5.2 (21 Dec 2026), on the owner's words of that day (owner_decisions 2026-12-21T21:11Z: the constraint, volume,
+# his list of thirteen areas). Nothing here adds a wait, a cap, a quota or minutes; session starts and wake times are
+# computed exactly as in 5.1.
+#   - constraint / constraint-set --from FILE: strategy/constraint, the business's biggest constraint with evidence,
+#     measure, scale and invalidation tests and what the owner holds. The first status opens with it (compact);
+#     `constraint` prints every text. A change needs three dated facts and the evidence that moved it; history is kept.
+#   - ledger-set accepts "volume" on an entry (a play): attempt, now, result, ceiling {what, held_by}, ten_times,
+#     next_step + who or blocked_by, scale_when, stop_when, risks. STATUS lists the plays and what the worker can execute.
+#   - investigate [AREA] [--from FILE]: planner/investigation, his list. An area is open until one real look is
+#     recorded since his message; while any is open, a close for lack of work takes one first (exit 6). Afterwards
+#     nothing asks for another.
+#   - close --stop-file: while a constraint is set the file also carries constraint = {ten_times, next_best,
+#     worthwhile_when}; open work now includes kind "investigation" and kind "play".
+#   - an experiment also names its evidence and its scale_rule.
+# UNDO: remove strategy/constraint and planner/investigation from the loop file (the helper then behaves as 5.1), or
+# git revert of the commit that carries this text.
+HELPER_VERSION = "5.2 (21 Dec 2026)"
 # v4.12.4: STATUS CHARACTERS ARE COUNTED WHERE THEY ARE READ (worker's proposal of 16 Dec 2026, lens operations). The digest
 # script (ops/tools/status_digest.py) runs status with ESCG_STATUS_TO_FILE=1, keeps the full JSON in a file and prints about
 # 1,200 characters. Such a call now adds STATUS_DIGEST_CHARS to status_chars and to chars, and its full length to
@@ -275,7 +291,7 @@ STOP_BASES_MEAN = {"low-value": "further work on it offers insufficient expected
                    "resource-limit": "a real resource limit holds it (time left, context, a usage limit, a page or send limit of the owner's)",
                    "owner-approval": "it needs the owner (say where the recommendation for him stands)"}
 STOP_RECONSIDERED_MIN, STOP_WHY_MIN = 200, 40
-EXPERIMENT_KEYS = ("hypothesis", "test", "metric", "read_when", "stop_rule")
+EXPERIMENT_KEYS = ("hypothesis", "evidence", "test", "metric", "read_when", "stop_rule", "scale_rule")
 LEDGER_STATUSES = ("untested", "running", "working", "failed-execution", "failed-hypothesis", "exhausted-market",
                    "needs-owner", "parked")
 LEDGER_NEED = ("id", "approach", "status", "tried", "result", "why", "unknown", "reopen_when")
@@ -340,7 +356,7 @@ def load(path):
 # ---- v4.11: the session's own meter ---------------------------------------------------------------------------
 CTX = {"cmd": None, "now": None, "kind": None, "sid": "", "side": None, "loop": None, "full": False}
 NOTHING = ": nothing found"
-KIND_OF = {"monitor-done": "monitor", "stock-batch": "stock", "project-discover": "lab", "project-step": "projects",
+KIND_OF = {"monitor-done": "monitor", "stock-batch": "stock", "project-discover": "lab", "investigate": "lab", "project-step": "projects",
            "project-add": "projects", "update": "tasks", "finish": "tasks", "explore": "discovery",
            "plan-done": "planning", "sweep-done": "planning"}       # add and frontier-add queue work: the next record takes the time
 STOCK_CLASS_RECHECK_D = 14
@@ -1431,9 +1447,10 @@ def open_kinds(st):
     return kinds
 
 
-def stop_statement(path, kinds):
+def stop_statement(path, kinds, need_constraint=False):
     """v5.1 THE STOP STANDARD: read and check the stop file. Returns (record, problems). It checks that the
-    statement is there and complete; whether it is true is read afterwards in the record (report, stop_quality)."""
+    statement is there and complete; whether it is true is read afterwards in the record (report, stop_quality).
+    v5.2: while a constraint is set, it also carries constraint = {ten_times, next_best, worthwhile_when}."""
     if not path:
         return None, ["no --stop-file was given"]
     try:
@@ -1462,7 +1479,18 @@ def stop_statement(path, kinds):
         if len(why) < STOP_WHY_MIN:
             problems.append("open[%r].why: the reason for this kind of work today (at least %d characters)" % (k_, STOP_WHY_MIN))
         kept[k_] = {"basis": basis, "why": short(why, 220)}
-    return {"reconsidered": short(rec, 700), "open": kept}, problems
+    rec_ = {"reconsidered": short(rec, 700), "open": kept}
+    if need_constraint:
+        cn_ = sf.get("constraint") if isinstance(sf.get("constraint"), dict) else {}
+        for k_, min_ in STOP_CONSTRAINT_MIN:
+            if len(str(cn_.get(k_) or "").strip()) < min_:
+                problems.append("constraint.%s is missing or too short (at least %d characters): %s" % (k_, min_, {
+                    "ten_times": "which play has brought the most per attempt, what ten times as many attempts would "
+                                 "take, and who holds that ceiling today",
+                    "next_best": "the best authorized action you did not take, and why its expected value is too low today",
+                    "worthwhile_when": "the events you can observe that would make further work worthwhile"}[k_]))
+        rec_["constraint"] = {k_: short(str(cn_.get(k_) or ""), 320) for k_, _ in STOP_CONSTRAINT_MIN}
+    return rec_, problems
 
 
 def ledger_path():
@@ -1488,6 +1516,207 @@ def ledger_brief(led):
             "untested": [e.get("id") for e in es if e.get("status") == "untested"][:20],
             "needs_owner": [e.get("id") for e in es if e.get("status") == "needs-owner"][:20],
             "read": "python3 ops/loopctl.py ledger (one line each) | ledger ID (one in full) | ledger-set --from FILE"}
+
+
+# ---------------------------------------------------------------- v5.2 (21 Dec 2026): THE CONSTRAINT
+# Owner, 21 Dec 2026: "Identify the largest constraint preventing business growth, concentrate resources on
+# overcoming it, measure the results, and repeat whenever the constraint changes." "High volume directed toward the
+# wrong constraint is wasted effort." "Every autonomous session should understand: What is our current biggest
+# business constraint? What evidence supports that conclusion? What action has the highest expected business impact?
+# What can we execute immediately? How will we measure whether it worked? What would justify increasing its volume?
+# What would invalidate our current strategy?" This block SHOWS and RECORDS; it adds no wait, cap, quota or minutes.
+# UNDO: remove strategy/constraint and planner/investigation from the loop file: every function here then returns
+# nothing and the helper behaves as 5.1 did.
+CONSTRAINT_KINDS = ("demand", "conversion", "model", "supply", "decisions")
+CONSTRAINT_NEED = ("statement", "kind", "evidence", "measure", "scale_when", "invalidated_if")
+VOLUME_NEED = ("attempt", "now", "result", "ten_times", "scale_when", "stop_when")
+VOLUME_HELD_BY = ("owner", "operator", "worker", "market", "platform", "evidence")
+VOLUME_WHO = ("worker", "operator", "owner")
+PLAY_STATUSES = ("untested", "running", "working", "failed-execution", "needs-owner", "exhausted-market")
+STOP_CONSTRAINT_MIN = (("ten_times", 120), ("next_best", 80), ("worthwhile_when", 60))
+INVESTIGATION_AREAS = (          # his own list of 21 Dec 2026, his wording
+    ("unexplored-channels", "Unexplored customer acquisition channels"),
+    ("underused-channels", "Underutilized successful channels"),
+    ("partnerships", "Potential partnerships"),
+    ("competitor-advantages", "Competitor advantages"),
+    ("high-intent-searches", "High-intent customer searches"),
+    ("new-distribution", "New distribution opportunities"),
+    ("objections-friction", "Customer objections and friction"),
+    ("industry-growth", "Industry-specific growth opportunities"),
+    ("multiply-results", "Opportunities to multiply existing results by 2x, 5x, 10x or more"),
+    ("limiting-assumptions", "Assumptions that may be unnecessarily limiting growth"),
+    ("alternative-approaches", "Alternative approaches to previously unsuccessful strategies"),
+    ("independent-revenue", "Revenue opportunities independent of existing dependencies"),
+    ("experiments-while-waiting", "Valuable experiments that can be prepared while awaiting external results"),
+)
+INVESTIGATE_OUTCOMES = ("play", "decision", "nothing")
+INVESTIGATE_FOUND_MIN, INVESTIGATE_OPENED_MIN = 400, 3
+MONEY_WORDS = re.compile(r"\b(referral fee|commission rate|per lead|per move-in|pricing|price point|revenue share|"
+                         r"sponsor(?:ship)? fee|monetis|monetiz)")
+MONEY_AMOUNT = re.compile(r"\$\s?\d")          # the constraint only: his objective's figures and budgets stay private
+
+
+def volume_problems(v):
+    """A play's volume object (ledger entry). His words, 21 Dec: 'For every promising strategy determine: current
+    volume, current results, cost per attempt, expected marginal return, practical scaling potential, quality and
+    reputation risks, criteria for expanding, modifying or discontinuing it.'"""
+    if not isinstance(v, dict):
+        return ["volume must be an object"]
+    miss = [k for k in VOLUME_NEED if not str(v.get(k) or "").strip()]
+    p = ["volume is missing: " + ", ".join(miss) + " (attempt: what one attempt is and what it costs; now: how many "
+         "attempts a week today; result: what an attempt has brought, with dates and counts; ten_times: what it would "
+         "take to do ten times as many; scale_when: the result that justifies more; stop_when: the result that ends or "
+         "changes it; optional: risks)"] if miss else []
+    ce = v.get("ceiling") if isinstance(v.get("ceiling"), dict) else {}
+    if not str(ce.get("what") or "").strip() or ce.get("held_by") not in VOLUME_HELD_BY:
+        p.append("volume.ceiling needs what (what stops more attempts today) and held_by, one of: " + ", ".join(VOLUME_HELD_BY))
+    nx, bl = str(v.get("next_step") or "").strip(), str(v.get("blocked_by") or "").strip()
+    if not nx and not bl:
+        p.append("volume needs next_step (what can be executed now) with who (%s), or blocked_by (what holds the play "
+                 "and who can lift it)" % " | ".join(VOLUME_WHO))
+    if nx and v.get("who") not in VOLUME_WHO:
+        p.append("volume.who says who executes next_step: " + " | ".join(VOLUME_WHO))
+    return p
+
+
+def plays_view(led):
+    """The plays: ledger entries that carry a volume object. One short line each."""
+    rows = []
+    for e in led.get("entries") or []:
+        v = e.get("volume") if isinstance(e, dict) else None
+        if not isinstance(v, dict) or e.get("status") not in PLAY_STATUSES:
+            continue
+        ce = v.get("ceiling") if isinstance(v.get("ceiling"), dict) else {}
+        nx = str(v.get("next_step") or "").strip()
+        rows.append({"id": e.get("id"), "status": e.get("status"), "now": short(v.get("now") or "", 80),
+                     "result": short(v.get("result") or "", 110),
+                     "ceiling": "%s (held by: %s)" % (short(ce.get("what") or "", 90), ce.get("held_by")),
+                     "next_step": short(nx, 170) or None, "who": v.get("who") if nx else None,
+                     "blocked_by": short(v.get("blocked_by") or "", 120) or None})
+    return rows
+
+
+def worker_plays(led):
+    """Plays whose next step is the worker's to execute now and is not blocked."""
+    return [r for r in plays_view(led)
+            if r.get("who") == "worker" and r.get("next_step") and not r.get("blocked_by") and r.get("status") != "needs-owner"]
+
+
+def investigation_view(d, run=None):
+    """His list of 21 Dec 2026 ('Before reaching that conclusion, genuinely investigate: ...'). An area is open until
+    it has one real look recorded since his message; after that nothing asks for it again: a session reopens an area
+    when something has changed for it and says what."""
+    pl = d.get("planner") if isinstance(d.get("planner"), dict) else {}
+    iv = pl.get("investigation") if isinstance(pl.get("investigation"), dict) else None
+    if not iv or not iv.get("since_utc"):
+        return {"enabled": False, "open": [], "done": [], "this_session": 0}
+    since = str(iv.get("since_utc"))
+    cov = iv.get("coverage") if isinstance(iv.get("coverage"), dict) else {}
+    open_, done_ = [], []
+    for id_, ask_ in INVESTIGATION_AREAS:
+        c_ = cov.get(id_) if isinstance(cov.get(id_), dict) else None
+        if c_ and str(c_.get("utc") or "") >= since:
+            done_.append({"id": id_, "utc": c_.get("utc"), "outcome": c_.get("outcome"), "found": short(c_.get("found") or "", 150)})
+        else:
+            open_.append({"id": id_, "ask": ask_})
+    mine = [e for e in (iv.get("log") or []) if isinstance(e, dict) and run and e.get("run") == run]
+    return {"enabled": True, "since_utc": since, "open": open_, "done": done_, "this_session": len(mine),
+            "how": "start investigate:AREA before the look (the heartbeat), then python3 ops/loopctl.py investigate AREA --from FILE (JSON: opened = at least %d sources read today, "
+                   "each named; found = what they show for this business, at least %d characters, facts apart from "
+                   "guesses; outcome = play | decision | nothing; play: ledger = the ids you added or changed with "
+                   "ledger-set, each with a volume object; decision: where = the card written for the owner; nothing: "
+                   "reopen_when = what would make a new look worthwhile). One area, looked at properly, is worth more "
+                   "than three skimmed." % (INVESTIGATE_OPENED_MIN, INVESTIGATE_FOUND_MIN)}
+
+
+def no_work_streak(d):
+    """How many sessions in a row, newest first, closed for lack of work with nothing built."""
+    n = 0
+    for s_ in ((d.get("controller") or {}).get("sessions") or []):
+        if not isinstance(s_, dict) or not s_.get("end_utc"):
+            continue
+        if s_.get("stop_reason") in NO_WORK_REASONS and not s_.get("deliverables") and not int(s_.get("done") or 0):
+            n += 1
+        else:
+            break
+    return n
+
+
+def constraint_view(d, now, cloud_path, run=None, mode="status"):
+    """The constraint as every session sees it first. mode: status (compact, in the first status), brief (digest and
+    internal checks), detail (the `constraint` command: every text in full). None while strategy/constraint is not set."""
+    s_ = d.get("strategy") if isinstance(d.get("strategy"), dict) else {}
+    cn = s_.get("constraint") if isinstance(s_.get("constraint"), dict) else None
+    if not cn or not cn.get("statement"):
+        return None
+    nums = None
+    if cloud_path:
+        try:
+            with open(cloud_path, encoding="utf-8") as fh:
+                ov_ = outcomes_view(json.load(fh), now, 28)
+            w_ = ov_["window"]
+            nums = {"to": w_["to"], "qualified_visitors": w_["qualified_visitors"], "by_source": w_["by_source"],
+                    "tour_form_views": w_["tour_form_views"], "assessment_starts": w_["assessment_starts"],
+                    "inquiries": w_["inquiries"], "placements_live": ov_["referrals"]["placements_live"]}
+        except Exception:
+            pass
+    held = []
+    for h_ in cn.get("held") or []:
+        if not isinstance(h_, dict) or h_.get("answered_utc"):
+            continue
+        days = None
+        try:
+            days = (now.date() - dt.date.fromisoformat(str(h_.get("since"))[:10])).days
+        except ValueError:
+            pass
+        held.append({"what": h_.get("what") or "", "holder": h_.get("holder"), "since": h_.get("since"),
+                     "days": days, "unlocks": h_.get("unlocks") or []})
+    held.sort(key=lambda h_: -(h_.get("days") or 0))
+    led = ledger_load()
+    plays = plays_view(led)
+    mine = worker_plays(led)
+    iv = investigation_view(d, run)
+    streak = no_work_streak(d)
+    if mode == "brief":
+        return {"statement": short(cn.get("statement"), 260), "kind": cn.get("kind"), "numbers_28_days": nums,
+                "held_by_owner": len([h_ for h_ in held if h_.get("holder") == "owner"]),
+                "worker_can_execute_now": [{"id": r["id"], "next_step": r["next_step"]} for r in mine],
+                "investigation_open": [o_["id"] for o_ in iv["open"]],
+                "closed_in_a_row_without_work": streak, "full": "python3 ops/loopctl.py constraint"}
+    without = [e_.get("id") for e_ in led.get("entries") or []
+               if isinstance(e_, dict) and e_.get("status") in PLAY_STATUSES and not isinstance(e_.get("volume"), dict)]
+    owner_ = ("21 Dec 2026: 'Identify the largest constraint preventing business growth, concentrate resources on "
+              "overcoming it, measure the results, and repeat whenever the constraint changes.' 'High volume directed "
+              "toward the wrong constraint is wasted effort.'")
+    use_ = ("Rank against this (core: THE CONSTRAINT). A ceiling the owner holds goes to him with the evidence and a "
+            "recommendation, never raised here. When the numbers move the constraint: constraint-set --from FILE.")
+    if mode == "detail":
+        return {"owner": owner_, "statement": cn.get("statement"), "kind": cn.get("kind"),
+                "evidence": cn.get("evidence") or [], "numbers_28_days": nums, "before_volume": cn.get("before_volume"),
+                "held": held, "plays": plays, "plays_without_volume": without,
+                "worker_can_execute_now": [{"id": r["id"], "next_step": r["next_step"]} for r in mine],
+                "measure": cn.get("measure"), "scale_when": cn.get("scale_when"), "invalidated_if": cn.get("invalidated_if"),
+                "investigation": ({"open": iv["open"], "done": iv["done"], "how": iv.get("how")} if iv["enabled"] else None),
+                "closed_in_a_row_without_work": streak, "set": {"utc": cn.get("set_utc"), "by": cn.get("set_by")}, "use": use_}
+    return {
+        "owner": owner_, "statement": cn.get("statement"), "kind": cn.get("kind"),
+        "evidence": [short(x, 190) for x in (cn.get("evidence") or [])][:8],
+        "numbers_28_days": nums,
+        "before_volume": [short(x, 150) for x in (cn.get("before_volume") or [])],
+        "held": ["%s days, %s: %s%s" % (h_["days"], h_["holder"], short(h_["what"], 105),
+                                        (" [unlocks " + ", ".join(h_["unlocks"]) + "]") if h_["unlocks"] else "") for h_ in held],
+        "plays": [("%s (%s): " % (r["id"], r["status"]))
+                  + (("NEXT, %s: %s" % (r["who"], short(r["next_step"], 150))) if r["next_step"] and not r["blocked_by"]
+                     else ("BLOCKED: " + short(r["blocked_by"] or "", 110))) for r in plays],
+        "plays_without_volume": without,
+        "worker_can_execute_now": [r["id"] for r in mine],
+        "measure": short(cn.get("measure") or "", 330), "scale_when": short(cn.get("scale_when") or "", 260),
+        "invalidated_if": short(cn.get("invalidated_if") or "", 300),
+        "investigation": ({"open": ["%s: %s" % (o_["id"], o_["ask"]) for o_ in iv["open"]], "done": len(iv["done"]),
+                           "how": "investigate AREA prints how a look is recorded"} if iv["enabled"] else None),
+        "closed_in_a_row_without_work": streak,
+        "use": use_, "more": "`constraint` prints every text in full (each play's volume, ceiling, result)",
+    }
 
 
 def wake_checks(sessions, now, hours=24, running=None):
@@ -1693,6 +1922,12 @@ def eligible_work(st):
         w.append("backlog discovery")
     if st["monitor"]["due"]:
         w.append("monitoring pass")
+    cx_ = st.get("_constraint_open") if isinstance(st.get("_constraint_open"), dict) else {}
+    if cx_.get("investigation"):
+        w.insert(0, "investigation: %d areas of the owner's list of 21 Dec 2026 have had no look yet (%s)"
+                 % (len(cx_["investigation"]), ", ".join(cx_["investigation"][:13])))
+    for p_ in reversed(cx_.get("plays") or []):
+        w.insert(0, "play: %s, next step: %s" % (p_.get("id"), p_.get("next_step")))
     return w
 
 
@@ -2003,6 +2238,9 @@ def compute(d, now, monitor_hours, run=None, _probe=False, closing=None):
         "window": wst,
         "helper": HELPER_VERSION,
         "eligible": eligible,
+        "_constraint_open": ({"investigation": [o_["id"] for o_ in investigation_view(d, run)["open"]],
+                              "plays": [{"id": r_["id"], "next_step": r_["next_step"]} for r_ in worker_plays(ledger_load())]}
+                             if (not _probe and wst.get("open") and constraint_view(d, now, "", run, mode="brief")) else {}),
         "work_now": eligible > 0 or mon_due,
         "grace_minutes": int(g.total_seconds() // 60),
         "next_due_utc": fmt(next_due) if next_due else None,
@@ -2646,6 +2884,10 @@ def main():
             if isinstance(st.get("strategy"), dict):
                 st["strategy"]["brief"] = strategy_brief(d, now)
         st["ledger"] = ledger_brief(ledger_load())
+        cv_ = constraint_view(d, now, a.cloud, a.run or holder_ or None)
+        if cv_:
+            st = dict([("constraint", cv_)] + list(st.items()))
+        st.pop("_constraint_open", None)
         cs_ = (d.get("controller") or {}).get("sessions") or []
         lk_ = (d.get("controller") or {}).get("lock") or {}
         wc_ = wake_checks(cs_, now, running=(parse_ts(lk_.get("since_utc")) if lk_.get("holder") else None))
@@ -2671,7 +2913,11 @@ def main():
             except OSError:
                 path_ = None
             if path_:
-                out(status_digest(st, path_))
+                dg_ = status_digest(st, path_)
+                cb_ = constraint_view(d, now, a.cloud, a.run or holder_ or None, mode="brief")
+                if cb_:
+                    dg_ = dict([("constraint", cb_)] + list(dg_.items()))
+                out(dg_)
         out(st)
 
     if cmd == "method-add":
@@ -2968,9 +3214,13 @@ def main():
                     fail("experiment must be an object with: " + ", ".join(EXPERIMENT_KEYS))
                 miss_e = [k for k in EXPERIMENT_KEYS if not str(exp_.get(k) or "").strip()]
                 if miss_e:
-                    fail("an experiment also needs: " + ", ".join(miss_e) + " (hypothesis: what you expect and why; test: "
-                         "the smallest real test and what goes out; metric: the number it should move and its value today; "
-                         "read_when: the day or event at which it is read; stop_rule: what ends it)")
+                    fail("an experiment also needs: " + ", ".join(miss_e) + " (hypothesis: what you expect and why; "
+                         "evidence: what supports it, or 'none yet' and the reasoning; test: the smallest real test and "
+                         "what goes out; metric: the number it should move and its value today; read_when: the day or "
+                         "event at which it is read; stop_rule: what ends it or changes it; scale_rule: the result that "
+                         "would justify more of it, how much more, and what holds that volume today. Owner, 21 Dec "
+                         "2026: 'Each experiment should have a hypothesis, supporting evidence, execution method, "
+                         "measurable outcome, appropriate evaluation period and next decision.')")
                 if not patch.get("evidence"):
                     patch["evidence"] = "HYPOTHESIS, no history yet: " + short(str(exp_["hypothesis"]), 300)
             need = ("task", "workstream", "evidence", "expected_tour_acquisition_value", "executor", "done_when")
@@ -3566,7 +3816,11 @@ def main():
         out({"about": short(led_.get("about") or "", 700),
              "by_status": dict(Counter_(str(e.get("status")) for e in es_)),
              "entries": [{"id": e.get("id"), "approach": short(e.get("approach") or "", 80), "status": e.get("status"),
-                          "result": short(e.get("result") or "", 130), "reopen_when": short(e.get("reopen_when") or "", 130)}
+                          "result": short(e.get("result") or "", 130), "reopen_when": short(e.get("reopen_when") or "", 130),
+                          **({"next_step": short((e.get("volume") or {}).get("next_step") or "", 120) or None,
+                              "who": (e.get("volume") or {}).get("who"),
+                              "blocked_by": short((e.get("volume") or {}).get("blocked_by") or "", 100) or None}
+                             if isinstance(e.get("volume"), dict) else {})}
                          for e in es_],
              "statuses": {"untested": "an idea nobody has tried", "running": "a test is out, with its read date",
                           "working": "it has moved one of the numbers", "failed-execution": "the idea was not tested: the "
@@ -3577,7 +3831,9 @@ def main():
                           "parked": "set aside for a reason that names what would bring it back"},
              "how": "ledger ID prints one entry in full; ledger-set --from FILE adds or updates one (id, approach, status, "
                     "tried, result, why, unknown, reopen_when; optional hypothesis, unexplored, sources). Read it before a "
-                    "look and before a stop statement; write to it when a strategy starts, is read or stops."})
+                    "look and before a stop statement; write to it when a strategy starts, is read or stops. A PLAY also "
+                    "carries volume: {attempt, now, result, ceiling: {what, held_by}, ten_times, next_step + who, or "
+                    "blocked_by, scale_when, stop_when, risks}; after you execute a next step, write the new one."})
 
     if cmd == "ledger-set":
         if not a.src:
@@ -3597,6 +3853,11 @@ def main():
                  "justify taking it up again)")
         if merged_["status"] not in LEDGER_STATUSES:
             fail("status must be one of: " + ", ".join(LEDGER_STATUSES))
+        if "volume" in e_:
+            vp_ = volume_problems(e_.get("volume"))
+            if vp_:
+                fail("the volume object is incomplete: " + "; ".join(vp_))
+            merged_["volume"]["updated_utc"] = fmt(now)
         money_ = re.search(r"\b(referral fee|commission rate|per lead|per move-in|pricing|price point|revenue share|"
                            r"sponsor(?:ship)? fee|monetis|monetiz)", json.dumps(merged_).lower())
         if money_ and not merged_.get("public_safe"):
@@ -3619,6 +3880,124 @@ def main():
         with open(ledger_path(), "w", encoding="utf-8") as fh_:
             fh_.write(json.dumps(led_, indent=1, ensure_ascii=False) + "\n")
         out({"ok": True, "id": merged_["id"], "status": merged_["status"], "new": old_ is None, "entries": len(es_)})
+
+    if cmd == "constraint":
+        cv_ = constraint_view(d, now, a.cloud, a.run or holder_ or None, mode="detail")
+        if not cv_:
+            out({"constraint": None, "note": "strategy/constraint is not set"})
+        cn_ = (d.get("strategy") or {}).get("constraint") or {}
+        cv_["history"] = [{"utc": h_.get("until_utc"), "statement": short(h_.get("statement") or "", 160),
+                           "why_changed": short(h_.get("why_changed") or "", 200)} for h_ in (cn_.get("history") or [])][-6:]
+        cv_["set_how"] = ("constraint-set --from FILE: " + ", ".join(CONSTRAINT_NEED) + ", why_changed (the evidence that "
+                          "moved it); kind is one of " + " | ".join(CONSTRAINT_KINDS) + "; held and before_volume are kept "
+                          "unless the file gives them")
+        out(cv_)
+
+    if cmd == "constraint-set":
+        if not a.src:
+            fail("--from FILE is required: one JSON object with " + ", ".join(CONSTRAINT_NEED) + ", why_changed")
+        n_ = load(a.src)
+        if not isinstance(n_, dict):
+            fail("the file must hold one JSON object")
+        s2_ = d.setdefault("strategy", {})
+        old_ = s2_.get("constraint") if isinstance(s2_.get("constraint"), dict) else {}
+        new_ = {k_: v_ for k_, v_ in old_.items() if k_ != "history"}
+        new_.update({k_: v_ for k_, v_ in n_.items() if k_ not in ("history", "set_utc", "set_by")})
+        miss_ = [k_ for k_ in CONSTRAINT_NEED if not new_.get(k_)]
+        if miss_:
+            fail("the constraint is missing: " + ", ".join(miss_))
+        if new_["kind"] not in CONSTRAINT_KINDS:
+            fail("kind must be one of: " + ", ".join(CONSTRAINT_KINDS))
+        if len(str(new_["statement"])) < 120:
+            fail("statement: say in full sentences what holds the business back (at least 120 characters)")
+        if not isinstance(new_["evidence"], list) or len([x for x in new_["evidence"] if str(x).strip()]) < 3:
+            fail("evidence must be a list of at least three dated facts (numbers with their dates and where they were "
+                 "read); a guess is marked as a guess. Owner, 21 Dec 2026: 'Never manufacture certainty from "
+                 "insufficient data.'")
+        if old_.get("statement") and len(str(n_.get("why_changed") or "").strip()) < 120:
+            fail("why_changed: which evidence moved the constraint, with its numbers and dates (at least 120 "
+                 "characters). A constraint changes when the numbers change, not when a session tires of it.")
+        m_ = MONEY_WORDS.search(json.dumps(new_).lower()) or MONEY_AMOUNT.search(json.dumps(new_))
+        if m_:
+            fail("this reads like a money note (%s): the repository is public. Amounts, fees, prices and terms go in "
+                 "the private table (core: AIRTABLE); here name the model by its ledger id only." % m_.group(0))
+        if old_.get("statement"):
+            hist_ = list(old_.get("history") or [])
+            hist_.append({"until_utc": fmt(now), "statement": old_.get("statement"), "kind": old_.get("kind"),
+                          "set_utc": old_.get("set_utc"), "set_by": old_.get("set_by"),
+                          "why_changed": str(n_.get("why_changed"))})
+            new_["history"] = hist_[-12:]
+        new_["set_utc"], new_["set_by"] = fmt(now), (a.run or holder_ or "supervising session")
+        s2_["constraint"] = new_
+        save(target, d)
+        out({"ok": True, "constraint": short(new_["statement"], 200), "kind": new_["kind"],
+             "history": len(new_.get("history") or [])})
+
+    if cmd == "investigate":
+        pl_ = d.setdefault("planner", {})
+        iv_ = pl_.get("investigation") if isinstance(pl_.get("investigation"), dict) else None
+        if not iv_ or not iv_.get("since_utc"):
+            fail("planner/investigation is not set")
+        ids_ = [i_ for i_, _ in INVESTIGATION_AREAS]
+        if not args or norm_key(args[0]) not in [norm_key(i_) for i_ in ids_]:
+            out({"areas": [{"id": i_, "ask": q_} for i_, q_ in INVESTIGATION_AREAS], "view": investigation_view(d, a.run or holder_ or None)})
+        area_ = next(i_ for i_ in ids_ if norm_key(i_) == norm_key(args[0]))
+        if not a.src:
+            out({"area": area_, "ask": dict(INVESTIGATION_AREAS)[area_], "last": (iv_.get("coverage") or {}).get(area_),
+                 "how": investigation_view(d)["how"]})
+        if not holder_:
+            fail("no session holds the lock")
+        f_ = load(a.src)
+        if not isinstance(f_, dict):
+            fail("the file must hold one JSON object")
+        opened_ = [str(x).strip() for x in (f_.get("opened") or []) if str(x).strip()] if isinstance(f_.get("opened"), list) else []
+        found_ = str(f_.get("found") or "").strip()
+        outcome_ = str(f_.get("outcome") or "").strip().lower()
+        prob_ = []
+        if len(opened_) < INVESTIGATE_OPENED_MIN:
+            prob_.append("opened: name at least %d sources you read today for this area (a page, a file of this "
+                         "repository with what you took from it, a count you ran); %d given" % (INVESTIGATE_OPENED_MIN, len(opened_)))
+        if len(found_) < INVESTIGATE_FOUND_MIN:
+            prob_.append("found: what the sources show for this business, facts apart from guesses (at least %d "
+                         "characters; it has %d)" % (INVESTIGATE_FOUND_MIN, len(found_)))
+        if outcome_ not in INVESTIGATE_OUTCOMES:
+            prob_.append("outcome must be one of: " + " | ".join(INVESTIGATE_OUTCOMES))
+        led_ = ledger_load()
+        lids_ = [str(x) for x in (f_.get("ledger") or [])] if isinstance(f_.get("ledger"), list) else []
+        if outcome_ == "play":
+            ents_ = {norm_key(str(e.get("id"))): e for e in led_["entries"] if isinstance(e, dict)}
+            bad_ = [x for x in lids_ if not isinstance((ents_.get(norm_key(x)) or {}).get("volume"), dict)]
+            if not lids_ or bad_:
+                prob_.append("outcome play: ledger = the ids of the entries you added or changed with ledger-set, each "
+                             "with a volume object (%s)" % ("none given" if not lids_ else "without one: " + ", ".join(bad_)))
+        if outcome_ == "decision" and len(str(f_.get("where") or "").strip()) < 20:
+            prob_.append("outcome decision: where = the place the card for the owner was written (the private table's "
+                         "row, or the file), with what it asks of him in one line")
+        if outcome_ == "nothing" and len(str(f_.get("reopen_when") or "").strip()) < 60:
+            prob_.append("outcome nothing: reopen_when = what would make a new look at this area worthwhile (at least 60 characters)")
+        m_ = MONEY_WORDS.search((found_ + " " + json.dumps(f_.get("where") or "")).lower())
+        if m_:
+            prob_.append("this reads like a money note (%s): amounts, fees and terms go in the private table; say here "
+                         "only that the row exists" % m_.group(0))
+        if prob_:
+            out({"refused": True, "wrote": "nothing", "area": area_, "problems": prob_,
+                 "why": "Owner, 21 Dec 2026: 'Before reaching that conclusion, genuinely investigate', and 'Do not "
+                        "manufacture busywork simply to appear productive.' A look is recorded when it is real."}, 6)
+        rec_ = {"utc": fmt(now), "run": holder_, "area": area_, "opened": [short(x, 160) for x in opened_][:12],
+                "found": short(found_, 1500), "outcome": outcome_, "ledger": lids_[:8],
+                "where": short(str(f_.get("where") or ""), 240) or None,
+                "reopen_when": short(str(f_.get("reopen_when") or ""), 300) or None}
+        rec_["minutes"] = end_current(controller(d), "investigate:" + area_, now,
+                                      ("research:investigate-%s (%s)" % (area_, outcome_)) if outcome_ in ("play", "decision") else None)
+        iv_.setdefault("coverage", {})[area_] = rec_
+        log_ = iv_.setdefault("log", [])
+        log_.insert(0, {"utc": rec_["utc"], "run": holder_, "area": area_, "outcome": outcome_, "ledger": lids_[:8]})
+        del log_[60:]
+        save(target, d)
+        v2_ = investigation_view(d, holder_)
+        out({"ok": True, "area": area_, "outcome": outcome_, "open_left": [o_["id"] for o_ in v2_["open"]],
+             "note": ("every area of his list has had its look since %s: nothing asks for another; reopen one when "
+                      "something has changed for it" % v2_["since_utc"]) if not v2_["open"] else None})
 
     if cmd == "report":
         try:
@@ -3854,7 +4233,27 @@ def main():
                            "room, --fallback-skipped does not pass this). Never stop without a close."
                            % (a.stop_reason, max(1, LEARN_MIN_OPEN), st["frontier"].get("this_session")),
                  "next": st["frontier"]["next"]}, 6)
-        looked_ = st["project_discovery"]["this_session"] > 0        # v5.0.1: a real lab look, not explore records alone
+        iv_close = investigation_view(d, run)
+        looked_ = st["project_discovery"]["this_session"] > 0 or iv_close["this_session"] > 0   # v5.0.1: a real look; v5.2: an investigation counts
+        if (a.stop_reason in NO_WORK_REASONS and iv_close["enabled"] and iv_close["open"] and not iv_close["this_session"]
+                and (st.get("window") or {}).get("open") and not a.fallback_skipped.strip()):
+            out({"refused": True, "wrote": "nothing",
+                 "reason": "HIS LIST COMES BEFORE THAT CONCLUSION. The owner, 21 Dec 2026: 'I am particularly concerned "
+                           "about repeated sessions concluding that no worthwhile work exists while the business has yet "
+                           "to generate consistent customer inquiries. Before reaching that conclusion, genuinely "
+                           "investigate' the areas below. 'If an experienced entrepreneur personally owned this business, "
+                           "depended on its profitability, and had access to our resources, what would they investigate "
+                           "or execute next?' 'Do not manufacture busywork simply to appear productive.' %d of his 13 "
+                           "areas have had no look since his message, and this session has recorded none. Take ONE: the "
+                           "area that bears most on the constraint (python3 ops/loopctl.py constraint). Read real "
+                           "sources today, write what they show, and end in one of three outcomes: a play (a ledger "
+                           "entry with its volume object and a next step somebody can execute), a decision card for "
+                           "him, or nothing, with what would make a new look worthwhile. Record it with investigate "
+                           "AREA --from FILE. Once every area has had its look nothing asks for another. If time, a "
+                           "usage limit, a store error or a refused permission prevents the look, repeat close with "
+                           "--fallback-skipped \"<the reason>\", or use the stop reason that is true."
+                           % len(iv_close["open"]),
+                 "open_areas": iv_close["open"], "how": iv_close["how"]}, 6)
         if (a.stop_reason in NO_WORK_REASONS and st["project_discovery"]["due"] and not looked_
                 and not a.fallback_skipped.strip()):
             out({"refused": True, "wrote": "nothing",
@@ -3893,7 +4292,8 @@ def main():
         stop_rec = None
         kinds_open = open_kinds(st)
         if a.stop_reason in NO_WORK_REASONS and kinds_open:
-            stop_rec, problems_ = stop_statement(a.stop_file, kinds_open)
+            need_cn_ = bool(constraint_view(d, now, "", run, mode="brief"))
+            stop_rec, problems_ = stop_statement(a.stop_file, kinds_open, need_cn_)
             if problems_:
                 out({"refused": True, "wrote": "nothing",
                      "reason": "THE STOP STANDARD (owner, 18 Dec 2026): 'An empty queue, completed assignment, unsuccessful "
@@ -3920,8 +4320,14 @@ def main():
                      "untested_in_the_ledger": ["%s: %s" % (e_.get("id"), short(e_.get("approach") or "", 80))
                                                 for e_ in ledger_load()["entries"]
                                                 if isinstance(e_, dict) and e_.get("status") == "untested"],
+                     "the_constraint": ("Owner, 21 Dec 2026: 'If no worthwhile authorized action genuinely exists after "
+                                        "meaningful investigation, stopping is acceptable. Record the evidence, remaining "
+                                        "constraints, and what would make additional work worthwhile.' The stop file also "
+                                        "carries constraint = {ten_times, next_best, worthwhile_when}." if need_cn_ else None),
                      "stop_file_shape": {"reconsidered": "<text>",
-                                         "open": {k_: {"basis": " | ".join(STOP_BASES), "why": "<text>"} for k_ in kinds_open}}}, 6)
+                                         "open": {k_: {"basis": " | ".join(STOP_BASES), "why": "<text>"} for k_ in kinds_open},
+                                         **({"constraint": {"ten_times": "<text>", "next_best": "<text>",
+                                                            "worthwhile_when": "<text>"}} if need_cn_ else {})}}, 6)
         pd_done = st["project_discovery"]["this_session"] > 0
         if a.stop_reason in NO_WORK_REASONS and st["fallback"]["due"] and pd_done:
             # the session did the deeper form of discovery: three avenue classes are not asked of it as well,
