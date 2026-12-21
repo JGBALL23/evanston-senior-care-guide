@@ -39982,9 +39982,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSerocUiJQR9HBBrGMt",
-   "utc": "2026-12-21T17:56Z",
+   "utc": "2026-12-21T17:58Z",
    "since_utc": "2026-12-21T17:56Z",
-   "stock_ready_start": 102
+   "stock_ready_start": 102,
+   "time_s": {
+    "planning": 104,
+    "lab: nothing found": 36
+   },
+   "mark_utc": "2026-12-21T17:58:20Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-21T08:57Z"
@@ -50467,11 +50473,11 @@
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-21T00:43Z",
-    "last_plan_result": "21 Dec 00:5xZ: drafts head 4303290 (22:25Z); _dist/guides on drafts vs main: the only drafts-only page, parent-home-alone-winter-heat-illinois, has its review packet and is already in open Publish batch #446; self-neglect page is on main. Nothing else qualifies for a batch.",
+    "last_planned_utc": "2026-12-21T17:57Z",
+    "last_plan_result": "Packets marked publish-ready but not live, checked 21 Dec: every one is in an open PR already (line D #432-#438 held for owner, #384, #418) or is a sheet that isn't a guide page. Nothing to batch.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request",
-    "last_plan_run": "cse_014eaiSe27BHd1TRNKcGFUWh"
+    "last_plan_run": "cse_014eaiSerocUiJQR9HBBrGMt"
    },
    {
     "id": "demand",
@@ -50532,9 +50538,9 @@
     ],
     "owner_open": 8,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-21T01:13Z",
-    "last_plan_result": "No new evidence since the 19:2xZ crawl of 20 Dec: main still d8b03b6 (no merge or deploy since #442), so the 133-URL sitemap check stands; nothing passes the gate.",
-    "last_plan_run": "cse_014eaiSegGMGUi6KyzmY28ta"
+    "last_planned_utc": "2026-12-21T17:57Z",
+    "last_plan_result": "Crawl of live sitemap 21 Dec 18:0xZ: 137/137 pages 200; 150 internal href/src targets all 200. No defect, nothing to fix.",
+    "last_plan_run": "cse_014eaiSerocUiJQR9HBBrGMt"
    },
    {
     "id": "conversion",
@@ -50992,6 +50998,8 @@
    }
   ],
   "log": [
+   "2026-12-21T17:57Z publish +0: Packets marked publish-ready but not live, checked 21 Dec: every one is in an open PR already (line D #432-#438 held for owner, #384, #418) or is a sheet that …",
+   "2026-12-21T17:57Z technical +0: Crawl of live sitemap 21 Dec 18:0xZ: 137/137 pages 200; 150 internal href/src targets all 200. No defect, nothing to fix.",
    "2026-12-21T17:38Z build +0: 21 Dec: town-named and topic queries in the 16 Dec payload (memory care/alzheimer's Evanston, advance directive form, estate POA, FIDE-SNP, benefit access) all…",
    "2026-12-21T17:38Z search +2: 21 Dec: competitor-gaps read of top-3 pages for medicare/assisted-living and VA stipend queries plus phone walk of the Medicare guide: added ACQ-1483 (cost ans…",
    "2026-12-21T16:58Z build +0: 21 Dec: build evidence (decision-search map, Search Console read of 19 Dec, DEMAND.md Open empty) shows no unbuilt asset that is not already a guide or a draft…",
@@ -51029,9 +51037,7 @@
    "2026-12-20T16:43Z search +0: Newest Search Console read is 19 Dec (gsc-2026-12-19-chrome.md, already planned from at 14:28Z); the fire payload carries the older 16 Dec read. Checked the ne…",
    "2026-12-20T16:43Z distribution +0: Read status open_items (none), ledger FB-LINK-POSTS (exhausted-market, reopen on a new town landing or a hook beating the old at +48h: neither present today), …",
    "2026-12-20T16:10Z build +0: 20 Dec 16:1xZ: since 12:32Z the one new build item (IDHS TTY correction) is done as #443 with reader verification; #427 freed (ACQ-1452). No Search Console rea…",
-   "2026-12-20T16:10Z technical +0: 20 Dec 16:1xZ: new evidence since 12:33Z is the #442 merge (main d8b03b6, 15:30Z). Live sitemap 124 URLs, all 200; main has 133: the 9 new pages 404 live becau…",
-   "2026-12-20T15:27Z distribution +0: 20 Dec 15:3xZ: Gmail 24h: no reply or tour request; scoreboard outcomes 28d unchanged (facebook 34 visitors); ACQ-848 still waits on the supervising session's …",
-   "2026-12-20T15:27Z partnerships +0: 20 Dec 15:3xZ: Gmail last 24h rechecked: 0 organization replies, 0 tour requests (only a Workspace notice and the 19 Dec Search Console mail); ACT map items an…"
+   "2026-12-20T16:10Z technical +0: 20 Dec 16:1xZ: new evidence since 12:33Z is the #442 merge (main d8b03b6, 15:30Z). Live sitemap 124 URLs, all 200; main has 133: the 9 new pages 404 live becau…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -71712,10 +71718,10 @@
      "marker": null
     },
     "assets": {
-     "last_utc": "2026-12-20T23:13Z",
-     "run": "cse_014eaiSedRTLmoA3CFe1CdEx",
+     "last_utc": "2026-12-21T17:58Z",
+     "run": "cse_014eaiSerocUiJQR9HBBrGMt",
      "project": null,
-     "result": "Lab look, lens assets (records lens), 20 Dec 2026 23:25Z, cse_014eaiSedRTLmoA3CFe1CdEx. Read: this session's routine-fire payload (Make's Search Console read of 16 Dec, period 16 Nov-13 Dec; already on file as ops/research/gsc-2026-12-16-make.md, so no new evidence), ops/research/gsc-2026-12-19-chrome.md (newest read), ops/research/decision-search-map.md (first ten gaps), ops/research/pj01-medicare-page-read-2026-12-17.md, the ledger (29 entries) and planner/projects (22 not closed), loopctl research preadmission. Candidates weighed: 1. Top-10 pages with no clicks because of title/description…",
+     "result": "Lens assets, 21 Dec 2026. Evidence: Search Console page table 16 Nov-13 Dec (Make payload), live titles fetched today, task history. Pages inside the top 10 with no clicks: illinois-parent-unsafe-driving-family-report (49 impressions, position 5.9), illinois-nursing-home-bed-hold-hospitalization (27, 6.6; title already changed in PR #386), how-long-to-move-into-assisted-living-illinois (13, 6.1), incontinence-supplies-medicare-medicaid-illinois (26, 8.7). The live titles and descriptions already match the page and the likely query. At these impression counts, zero clicks is within chance (abo…",
      "marker": null
     },
     "benchmarks": {
@@ -71818,6 +71824,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-21T17:58Z",
+     "run": "cse_014eaiSerocUiJQR9HBBrGMt",
+     "lens": "assets",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "quick": true,
+     "result": "Lens assets, 21 Dec 2026. Evidence: Search Console page table 16 Nov-13 Dec (Make payload), live titles fetched today, task history. Pages inside the top 10 with no clicks: illinois-parent-unsafe-driving-family-report (49 impressions, position 5.9), illinois-nursing-home-bed-hold-hospitalization (27, 6.6; title already changed in PR #386), how-long-to-move-into-assisted-living-illinois (13, 6.1), incontinence-supplies-medicare-medicaid-illinois (26, 8.7). The live titles and descriptions already match the page and the likely query. At these impression counts, zero clicks is within chance (about 1 to 2 clicks expected), and none of these pages is a senior-living decision page. Changing a title here would be the cosmetic rewording the gate rules out. The top click page (benefit-access-program) already covers the licence-plate queries (PR #394). For new formats and routes, the bundles for advisers already exist (NOTE-FOR-ADVISERS, ACQ-1402, waiting for the 1 Jan figures). No project found."
+    },
     {
      "utc": "2026-12-21T17:38Z",
      "run": "cse_014eaiSdjmuozFw39yFCgq1S",
@@ -72547,18 +72565,6 @@
      "minutes": 0,
      "quick": true,
      "result": "19 Dec 15:2xZ, lens partners (offered). Question taken: which non-commercial pages rank for the highest-intent local searches in the 16 Dec Search Console read (memory care / dementia / alzheimer's care + Evanston, about 88 impressions in four weeks at positions 67 to 90, no click), and does any of them not list the guide yet. One web search (memory care Evanston IL resources families dementia support): page one holds the City of Evanston Dementia Friendly resources page (already approached: in operator stock as shipped), and otherwise national directories, two home-care franchises' location pages and one directory-style site; no library, township, hospital or nonprofit page that families read and that has not been approached. Ledger LOCAL-INTENT already records memory-care and nursing-home pages for Evanston as tried; its reopen condition is the next weekly Search Console read (23 Dec), not met. Empty look: no keeper to build for, nothing built."
-    },
-    {
-     "utc": "2026-12-19T14:35Z",
-     "run": "cse_014eaiSeSEkD5wJ7H6rYioQw",
-     "lens": "model",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "19 Dec 14:4xZ, lens model (chosen over the offered lens partners, which has an empty streak of 8 and no new replies today). Read the private strategy table (Strategy (private), 8 rows). The ledger entry MODEL named one worker step (read the two Illinois provisions on paid referrals at the official site); the supervising session did it this morning (row of 19 Dec: 740 ILCS 92/5 and 305 ILCS 5/8A-3 quoted, plain reading added). Every revenue line (A placement fee, B services, C sponsorship, D underwriting) now ends in the owner's questions: employer conflict policy, attorney consultation (a cost), whether line B is in scope. No step a worker can verify or build without those answers; nothing written to the table (no new fact). Empty sprint, said plainly. The board row already carries the questions; nothing to add."
     }
    ],
    "lenses": [
@@ -72709,9 +72715,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
-    "empty_minutes": 0,
-    "last_utc": "2026-12-21T17:38Z",
+    "empty_streak": 1,
+    "empty_minutes": 1,
+    "last_utc": "2026-12-21T17:58Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
