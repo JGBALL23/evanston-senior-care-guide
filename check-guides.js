@@ -196,6 +196,18 @@ const COMMUNITY_PRICE_PAGES = {
     "https://truleeevanston.com/floor-plans/",
     "https://truleeevanston.com/your-choice/",
   ],
+  /* 19 Dec 2026 (ESCG worker ACQ-1414, Line D review 4, draft review pull
+     request): the Evanston price page cites each community's own price
+     pages for its own advertised prices only. The owner's merge is the
+     approval; to drop it, remove this entry and the page. */
+  "assisted-living-cost-evanston": [
+    "https://thematherevanston.com/floor-plans/",
+    "https://www.thematherevanston.com/about-the-mather/life-plan-community/",
+    "https://www.threecrownspark.org/senior-living-community/life-plan-community-cost-evanston-il/",
+    "https://www.threecrownspark.org/best-assisted-living-community/memory-care-center-evanston-il/",
+    "https://truleeevanston.com/floor-plans/",
+    "https://truleeevanston.com/your-choice/",
+  ],
 };
 function isPrimarySource(href) {
   const m = /^https?:\/\/([^/"?#]+)/.exec(String(href).replace(/^href="/, ""));
@@ -470,9 +482,13 @@ check("Evanston section: the example sits right after the starting-price paragra
    IDPH's lookup, so the state's list page names Trulee Evanston as one row
    of four. Still exactly these two guides, and never the guides index or
    the home page. */
-check("only the cost guide and the state's licensed list name Trulee Evanston",
+/* 19 Dec 2026 (ESCG worker ACQ-1414, Line D review 4, draft review pull
+   request): the Evanston price page names Trulee Evanston as one of the four
+   licensed establishments. Still an exact list, now of three guides; the
+   guides index and the home page still may not name it. */
+check("only the cost guides and the state's licensed list name Trulee Evanston",
   SLUGS.filter((s) => /trulee/i.test(page[s])).sort().join(",") ===
-    "assisted-living-cost-illinois,licensed-assisted-living-evanston-idph-list" &&
+    "assisted-living-cost-evanston,assisted-living-cost-illinois,licensed-assisted-living-evanston-idph-list" &&
   !/trulee/i.test(indexPage) && !/trulee/i.test(read(path.join(DIST, "index.html"))));
 check("Evanston section: says no Evanston median is published",
   evLc.indexOf("no survey we know of publishes an assisted living median for evanston") !== -1);
@@ -2446,9 +2462,12 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
   };
   const unnamed = PRIMARY_HOSTS.filter((d) => !NAMED[d] || mt.indexOf(NAMED[d]) === -1);
   check("methodology page names every kind of source the gate lets through", unnamed.length === 0, unnamed.join(" "));
-  check("methodology page: the community-price exception is stated, and is still the cost guide's alone",
-    Object.keys(COMMUNITY_PRICE_PAGES).join(",") === "assisted-living-cost-illinois" &&
-    mt.indexOf("only in the cost guide: a community’s own website is used for that community’s own advertised prices") !== -1);
+  /* 19 Dec 2026 (ESCG worker ACQ-1414, Line D review 4, draft review pull
+     request): the Evanston price page is the second guide with the
+     exception; the methodology page says so. */
+  check("methodology page: the community-price exception is stated, and is still the two cost guides' alone",
+    Object.keys(COMMUNITY_PRICE_PAGES).join(",") === "assisted-living-cost-illinois,assisted-living-cost-evanston" &&
+    mt.indexOf("only in the two cost guides: a community’s own website is used for that community’s own advertised prices") !== -1);
   check("methodology page: the own-service exception is stated while the gate has one",
     Object.keys(OWN_SERVICE_SOURCES).length === 0 ||
     (mt.indexOf("an organization’s own website is used for that organization’s own service") !== -1 &&
