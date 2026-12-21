@@ -514,6 +514,25 @@
    "status": "blocked",
    "found_utc": "2026-12-20T13:46Z",
    "blocked": "Cause found: #427 prints the IDPH hotline in the form's own format inside a word-for-word quotation (\"800-252-4343\") while the sheet prints \"1-800-252-4343\"; tools/test_who_to_call_pdf.py (PHONE = (?:1-)?\\d{3}-\\d{3}-\\d{4}) compares the strings as written, so the same number reads as missing. The quotation cannot change, so the only fix is to the test (compare digits without a leading 1). That is a gate change: for the supervising session to decide, then a one-line test edit and the suites. #427 left out of the 20 Dec package."
+  },
+  {
+   "id": "ACQ-1483",
+   "task": "Live-page improvement (review PR against main) on does-medicare-pay-for-senior-care: add one short section answering 'what does assisted living cost if Medicare pays nothing' with the CareScout 2025 Illinois median ($6,219/month) and the Chicago-area figure already verified on the live guide assisted-living-cost-illinois, linking that guide; no other change to the page.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:medicare-page-al-cost-answer",
+   "evidence": "Competitor-gaps sweep 21 Dec 2026: the three top pages read today for 'how much does medicare pay for assisted living' / 'does medicare cover assisted living' (humana.com, ncoa.org, healthline.com) all state what assisted living costs; ours does not (only who pays). Search Console read of 19 Dec on file and the 16 Dec payload: page has 1,631 impressions, 0 clicks, average position 37.9; queries 'how much does medicare pay for assisted living' 106 impr pos 58.8, '... facility' 55 impr pos 67.4. Figure source: live guide assisted-living-cost-illinois (CareScout 2025 Cost of Care Survey).",
+   "expected_tour_acquisition_value": "Answers the cost half of the page's largest query group, which may lift relevance and clicks for families pricing assisted living, and routes them to the Illinois cost guide and the Evanston options pages.",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review PR against main adds one cost section to the guide, built with build-guides.py, passing test.js, check-guides.js and check-citations.sh, with every changed sentence verified by an independent reader against CareScout's own page; PR number recorded in planner/lanes[id=search]/open_prs.",
+   "score": 6.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-21T17:28Z"
   }
  ],
  "completed": [
@@ -39901,9 +39920,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdjmuozFw39yFCgq1S",
-   "utc": "2026-12-21T17:26Z",
+   "utc": "2026-12-21T17:28Z",
    "since_utc": "2026-12-21T17:26Z",
-   "stock_ready_start": 102
+   "stock_ready_start": 102,
+   "productive_min": 1,
+   "time_s": {
+    "planning": 172
+   },
+   "mark_utc": "2026-12-21T17:28:52Z"
   },
   "monitor": {
    "last_utc": "2026-12-21T08:57Z"
@@ -51076,10 +51100,10 @@
     "evidence": "The ranking pages themselves, read in full; our pages on main.",
     "output": "Specific missing answers as one PR task per page, or demand topics; never copying anyone's text.",
     "why": "Closing real answer gaps is what lets a page outrank directories.",
-    "last_checked_utc": "2026-12-14T17:13Z",
-    "next_check_utc": "2026-12-21T17:13Z",
-    "last_result": "14 Dec 2026: candidates from the routine payload's Search Console read (9 Nov-6 Dec): does-medicare-pay-for-senior-care 1479 impr, va-caregiver-support-program 548 (pay chart/calculator queries at 56-94), advance-directive 149. Ranking results for 'va caregiver pay chart' (web search today) answer …",
-    "last_added": 0
+    "last_checked_utc": "2026-12-21T17:28Z",
+    "next_check_utc": "2026-12-28T17:28Z",
+    "last_result": "21 Dec: read top 3 pages (Humana, NCOA, Healthline; AARP 403) for medicare+assisted-living queries and top 3 for VA caregiver pay chart. Gap passed: AL cost figure missing on the Medicare page (all 3 give one) -> ACQ-1483. Failed gate: Medigap/AL (1 of 3), stipend taxability (1 of 3 read), VA dolla…",
+    "last_added": 1
    },
    {
     "id": "freshness",
@@ -51159,6 +51183,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-21T17:28Z competitor-gaps +1: 21 Dec: read top 3 pages (Humana, NCOA, Healthline; AARP 403) for medicare+assisted-living queries and top 3 for VA caregiver pay chart. Gap passed: AL cost fi…",
    "2026-12-21T16:58Z freshness +0: 21 Dec 2026: extracted every sentence on main's 134 built guides that pairs a dollar figure with 2025-2027 (26 guides). Those that change on 1 Jan 2027 already…",
    "2026-12-21T14:03Z demand-questions +0: 21 Dec 14:1xZ: one public-question search in family wording (Illinois parent, assisted living, December 2026) returned directory and Q&A index pages, no dated …",
    "2026-12-21T13:44Z live-accuracy +0: main still d8b03b67 (13:40Z): no guide changed on main since the 20 Dec sweep checked all 36 guides #442 changed; the new pages in today's package were each re…",
@@ -51217,8 +51242,7 @@
    "2026-12-17T14:34Z asset-gaps +0: 17 Dec 14:3xZ: no new evidence since this angle's run earlier today. The latest Search Console read is still Make's of 16 Dec. Today's new-guide count (4) is a…",
    "2026-12-17T13:26Z search-presence +0: 17 Dec, sub-agent with the research web-search index (not Google), 4 searches: memory care evanston il, dementia care evanston il, licensed assisted living eva…",
    "2026-12-17T13:26Z operator-next +0: 17 Dec 13:3xZ (07:3x Chicago): ops/operator/NEXT.md already holds the Thu 17 Dec block (post plus email list by purpose, written earlier today), and the operat…",
-   "2026-12-17T13:25Z publish-ready +0: 17 Dec 13:3xZ: drafts head 07f3938 unchanged; no drafts-only page, so nothing qualifies for a publish batch. Worker guides go as review PRs against main.",
-   "2026-12-17T13:25Z draft-review +0: 17 Dec 13:3xZ: drafts head 07f3938 (unchanged); guide slugs on drafts compared with main's build-guides.py: no draft-only guide, so nothing to review."
+   "2026-12-17T13:25Z publish-ready +0: 17 Dec 13:3xZ: drafts head 07f3938 unchanged; no drafts-only page, so nothing qualifies for a publish batch. Worker guides go as review PRs against main."
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
