@@ -514,6 +514,34 @@
    "status": "blocked",
    "found_utc": "2026-12-20T13:46Z",
    "blocked": "Cause found: #427 prints the IDPH hotline in the form's own format inside a word-for-word quotation (\"800-252-4343\") while the sheet prints \"1-800-252-4343\"; tools/test_who_to_call_pdf.py (PHONE = (?:1-)?\\d{3}-\\d{3}-\\d{4}) compares the strings as written, so the same number reads as missing. The quotation cannot change, so the only fix is to the test (compare digits without a leading 1). That is a gate change: for the supervising session to decide, then a one-line test edit and the suites. #427 left out of the 20 Dec package."
+  },
+  {
+   "id": "ACQ-1485",
+   "task": "EXPERIMENT (review PR against main, after PR #452 merges or closes): on does-medicare-pay-for-senior-care move the five assisted-living sections (who pays instead, Part B, Medicare Advantage, memory care, Illinois; now at 28-31 phone screens of 39.6) up to follow the short answer, keeping their text word for word; the tour ask that follows 'who pays instead' moves with them.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "exp:medicare-page-al-sections-first",
+   "evidence": "Phone walk of the live page 21 Dec 2026 (ops/research via project-discover conversion); Search Console reads 16 and 19 Dec: page 1,631 impressions, position 37.9, 0 clicks, largest query group is assisted-living wording; the top three ranking pages answer assisted living first.",
+   "expected_tour_acquisition_value": "Searchers asking about assisted living reach their answer and the tour ask in about 5 screens instead of 28.",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Review PR opened with the sections moved word for word, all checks passing, reader verified that no sentence changed; read date set.",
+   "experiment": {
+    "hypothesis": "Placing the assisted-living answers first raises clicks for the assisted-living query group on this page.",
+    "test": "Reorder only, no text change, one PR.",
+    "metric": "Search Console clicks and average position for queries containing 'assisted living' on this page, 28 days before vs 28 days after merge.",
+    "read_when": "28 days after merge",
+    "stop_rule": "No gain in clicks or position at the read: restore the old order in one PR."
+   },
+   "score": 3.0,
+   "status": "waiting_on_data",
+   "priority": 2,
+   "found_utc": "2026-12-21T17:38Z",
+   "not_before_utc": "2026-12-23T15:30Z",
+   "note": "Waits for PR #452 (same section) to merge or close."
   }
  ],
  "completed": [
@@ -39954,18 +39982,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdjmuozFw39yFCgq1S",
-   "utc": "2026-12-21T17:37Z",
+   "utc": "2026-12-21T17:38Z",
    "since_utc": "2026-12-21T17:26Z",
    "stock_ready_start": 102,
-   "productive_min": 3,
+   "productive_min": 4,
    "time_s": {
-    "planning": 172,
-    "tasks": 515
+    "planning": 179,
+    "tasks": 524,
+    "lab": 59
    },
-   "mark_utc": "2026-12-21T17:37:27Z",
+   "mark_utc": "2026-12-21T17:38:42Z",
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-    "pr:#452"
+    "pr:#452",
+    "lab:conversion built pr:452"
    ]
   },
   "monitor": {
@@ -50420,10 +50450,10 @@
     ],
     "owner_open": 3,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-21T16:58Z",
-    "last_plan_result": "21 Dec: build evidence (decision-search map, Search Console read of 19 Dec, DEMAND.md Open empty) shows no unbuilt asset that is not already a guide or a draft held for owner line D (#418/#432-438) or waiting on a dated source (1 Jan 2027 tasks). Build lane has 4 unshipped PRs (#427 fix blocked ACQ…",
+    "last_planned_utc": "2026-12-21T17:38Z",
+    "last_plan_result": "21 Dec: town-named and topic queries in the 16 Dec payload (memory care/alzheimer's Evanston, advance directive form, estate POA, FIDE-SNP, benefit access) all have a live guide or an owner-review PR (#432-#438); no uncovered need with evidence.",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSee59djErFHPgTMW6m"
+    "last_plan_run": "cse_014eaiSdjmuozFw39yFCgq1S"
    },
    {
     "id": "publish",
@@ -50485,9 +50515,9 @@
     ],
     "owner_open": 23,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-21T16:32Z",
-    "last_plan_result": "Looked at the routine-fire GSC payload (read 16 Dec, period 16 Nov-13 Dec), already worked by ACQ-1258 (17 Dec) and superseded by the 19 Dec read; the queue's search tasks (ACQ-492, ACQ-1072, ACQ-1399 reads 22-28 Dec), 8 search PRs held for the owner (#418, #432-438) and PJ30's reads of 23/30 Dec. …",
-    "last_plan_run": "cse_014eaiSarqVEkjC9Gfk32HWw"
+    "last_planned_utc": "2026-12-21T17:38Z",
+    "last_plan_result": "21 Dec: competitor-gaps read of top-3 pages for medicare/assisted-living and VA stipend queries plus phone walk of the Medicare guide: added ACQ-1483 (cost answer, done as PR #452) and ACQ-1485 (experiment: AL sections first, waits for #452). VA stipend taxability and Medigap gaps failed 2-of-3.",
+    "last_plan_run": "cse_014eaiSdjmuozFw39yFCgq1S"
    },
    {
     "id": "technical",
@@ -50965,6 +50995,8 @@
    }
   ],
   "log": [
+   "2026-12-21T17:38Z build +0: 21 Dec: town-named and topic queries in the 16 Dec payload (memory care/alzheimer's Evanston, advance directive form, estate POA, FIDE-SNP, benefit access) all…",
+   "2026-12-21T17:38Z search +2: 21 Dec: competitor-gaps read of top-3 pages for medicare/assisted-living and VA stipend queries plus phone walk of the Medicare guide: added ACQ-1483 (cost ans…",
    "2026-12-21T16:58Z build +0: 21 Dec: build evidence (decision-search map, Search Console read of 19 Dec, DEMAND.md Open empty) shows no unbuilt asset that is not already a guide or a draft…",
    "2026-12-21T16:58Z demand +0: 21 Dec: checked the routine payload's Search Console queries (16 Nov-13 Dec, 170 queries) against the 134 guides on main: every Illinois query family (Medicare…",
    "2026-12-21T16:32Z distribution +0: Looked at NEXT.md post plan (slots filled to 12 Jan), ledger FB-LINK-POSTS exhausted-market and EMAIL-OFFER failed-hypothesis, stock status (34 classes screene…",
@@ -51002,9 +51034,7 @@
    "2026-12-20T16:10Z build +0: 20 Dec 16:1xZ: since 12:32Z the one new build item (IDHS TTY correction) is done as #443 with reader verification; #427 freed (ACQ-1452). No Search Console rea…",
    "2026-12-20T16:10Z technical +0: 20 Dec 16:1xZ: new evidence since 12:33Z is the #442 merge (main d8b03b6, 15:30Z). Live sitemap 124 URLs, all 200; main has 133: the 9 new pages 404 live becau…",
    "2026-12-20T15:27Z distribution +0: 20 Dec 15:3xZ: Gmail 24h: no reply or tour request; scoreboard outcomes 28d unchanged (facebook 34 visitors); ACQ-848 still waits on the supervising session's …",
-   "2026-12-20T15:27Z partnerships +0: 20 Dec 15:3xZ: Gmail last 24h rechecked: 0 organization replies, 0 tour requests (only a Workspace notice and the 19 Dec Search Console mail); ACT map items an…",
-   "2026-12-20T14:28Z search +0: 20 Dec 14:3xZ: no Search Console read newer than 19 Dec 15:31Z (the launch data carries the older 16 Dec read). Local-intent gaps in it (dementia care evanston…",
-   "2026-12-20T14:28Z demand +0: 20 Dec 14:3xZ: DEMAND.md ## Open on drafts (44eef40) now holds 2 topics (lease before a move, winter alone; parent-refuses built 12:14Z), so one slot is free. …"
+   "2026-12-20T15:27Z partnerships +0: 20 Dec 15:3xZ: Gmail last 24h rechecked: 0 organization replies, 0 tour requests (only a Workspace notice and the 19 Dec Search Console mail); ACT map items an…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -71713,10 +71743,10 @@
      "marker": null
     },
     "conversion": {
-     "last_utc": "2026-12-20T22:42Z",
-     "run": "cse_014eaiSbqiJYauYD3nnaCNt2",
+     "last_utc": "2026-12-21T17:38Z",
+     "run": "cse_014eaiSdjmuozFw39yFCgq1S",
      "project": null,
-     "result": "LENS conversion (the ask), 20 Dec 2026, cse_014eaiSbqiJYauYD3nnaCNt2. Sources read today: evanstonseniorcareguide.com /, /assisted-living-evanston/, /guides/nursing-homes-evanston/, /guides/ at 390x844 and 1366x900 (Playwright); thematherevanston.com home; truleeevanston.com home; whereyoulivematters.org listing for The Mather in Evanston; aplaceformom.com assisted-living/illinois/evanston (read by a sub-agent, summarised); threecrownspark.covliving.org returned 503 twice. Records: outcomes --days 28 (112 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries), Search Console…",
+     "result": "Lab look, lens conversion, 21 Dec 2026 (worker cse_014eaiSdjmuozFw39yFCgq1S). Source that could double: search (13 measured qualified visitors in 28 days; the Medicare guide alone has 1,631 impressions at average position 37.9, 0 clicks). Landing walked live today on an iPhone 13 profile (Playwright, 200, no console errors, no horizontal overflow): /guides/does-medicare-pay-for-senior-care/ is 4,608 words and 39.6 phone screens. Assessment links at 2.5 and 4.9 screens; tour checklist 28.8 and 'Ask about a tour here' at 29.0 screens. The five sections that answer the page's biggest query group…",
      "marker": null
     },
     "competitors": {
@@ -71791,6 +71821,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-21T17:38Z",
+     "run": "cse_014eaiSdjmuozFw39yFCgq1S",
+     "lens": "conversion",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:452"
+     ],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "quick": false,
+     "result": "Lab look, lens conversion, 21 Dec 2026 (worker cse_014eaiSdjmuozFw39yFCgq1S). Source that could double: search (13 measured qualified visitors in 28 days; the Medicare guide alone has 1,631 impressions at average position 37.9, 0 clicks). Landing walked live today on an iPhone 13 profile (Playwright, 200, no console errors, no horizontal overflow): /guides/does-medicare-pay-for-senior-care/ is 4,608 words and 39.6 phone screens. Assessment links at 2.5 and 4.9 screens; tour checklist 28.8 and 'Ask about a tour here' at 29.0 screens. The five sections that answer the page's biggest query group (who pays for assisted living, Part B, Medicare Advantage, memory care, Illinois; screens 28.1 to 31.4) sit after 25 screens of skilled-nursing detail. Outside look the same day: the three top-ranking pages for these queries (Humana, NCOA, Healthline) answer assisted living first and give a cost figure; the missing cost answer was built as review PR #452. Candidate recorded, not built: move the assisted-living questions up to follow the short answer (the tour ask moves with them), as an experiment read on Search Console clicks for the assisted-living query group 28 days after merge. Not built today because #452 changes the same section and is pending in the package (one change to an element at a time). Enough views to judge the ask here: about 30 genuine visits from search to this page; today 0 measured."
+    },
     {
      "utc": "2026-12-21T17:00Z",
      "run": "cse_014eaiSee59djErFHPgTMW6m",
@@ -72518,18 +72562,6 @@
      "minutes": 0,
      "quick": true,
      "result": "19 Dec 14:4xZ, lens model (chosen over the offered lens partners, which has an empty streak of 8 and no new replies today). Read the private strategy table (Strategy (private), 8 rows). The ledger entry MODEL named one worker step (read the two Illinois provisions on paid referrals at the official site); the supervising session did it this morning (row of 19 Dec: 740 ILCS 92/5 and 305 ILCS 5/8A-3 quoted, plain reading added). Every revenue line (A placement fee, B services, C sponsorship, D underwriting) now ends in the owner's questions: employer conflict policy, attorney consultation (a cost), whether line B is in scope. No step a worker can verify or build without those answers; nothing written to the table (no new fact). Empty sprint, said plainly. The board row already carries the questions; nothing to add."
-    },
-    {
-     "utc": "2026-12-19T13:29Z",
-     "run": "cse_014eaiScgA6oNAdRbuFeRDK2",
-     "lens": "assumptions",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lens assumptions, 19 Dec 2026 (worker cse_014eaiScgA6oNAdRbuFeRDK2). Assumption taken: 11 (a line on an office's resource page is worth what answer engines send), with assumption 2 and ledger ANSWER-ENGINES / PJ13, because its failure would redirect the directory and placement work. What would show it false: answer engines and Bing-based search citing none of the resource pages that list the guide, for local questions. Sources read today (by a research agent, 13:29Z, curl with a browser user agent): bing.com site:evanstonseniorcareguide.com; bing.com for five local questions (who to call Evanston, Evanston senior services, assisted living Evanston IL, Skokie senior services, Medicare assisted living Illinois); html.duckduckgo.com for the same. Found: DuckDuckGo answered with a challenge page (HTTP 202), no results. Bing answered 200 but its results do not match the queries (site: query returned a retailer's boot pages; three of five local questions returned dictionary and call-app sites). Only 'Evanston senior services' and the Skokie question looked like real results (cityofevanston.org 2nd; skokie.gov 2nd); the guide did not appear in any of them. Candidates weighed: (a) read the PJ13 panel early from this session: not possible, the route gives degraded results; (b) a different instrument (the supervising session's own browser, or Bing Webmaster Tools once signed in) for the 25 Dec read: this is already PJ13's plan and kill rule; nothing new to build. Verdict: empty sprint. Assumption 11 stays untested. Learned: a worker session cannot read Bing or DuckDuckGo results reliably through its proxy (19 Dec 2026: off-topic Bing results, DDG challenge), so the 25 Dec PJ13 read must use the supervising session's browser; noted for the package's FOR THE OPERATOR line."
     }
    ],
    "lenses": [
@@ -72682,7 +72714,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-21T17:00Z",
+    "last_utc": "2026-12-21T17:38Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
