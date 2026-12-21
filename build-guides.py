@@ -1158,6 +1158,8 @@ SRC = {
                  'https://www.prparks.org/Facilities/Centennial-Activity-Center/Visiting-Information'),
     "maine_transport": ('Maine Township \u2014 Transportation',
                         'https://www.mainetown.com/community/transportation.php'),
+    "maine_transport_rules": ('Maine Township \u2014 Transportation Guidelines (revised 11 May 2026)',
+                              'https://www.mainetown.com/Document%20Center/Departments/General%20Assistance/Transportation%20Guidelines.pdf'),
     "maine_pantry": ('Maine Township \u2014 Food Pantry',
                      'https://www.mainetown.com/departments/food_pantry/index.php'),
     "idoa_ombudsman_regions": ('Illinois Department on Aging — Regional Long-Term Care Ombudsman Program contact list',
@@ -28468,7 +28470,8 @@ GUIDES = [
                    "Illinois Department of Public Health&rsquo;s Nursing Home "
                    "Complaint Hotline, 1-800-252-4343."),
         "sources": srcs("pr_social", "prpd_star", "prpd_cac", "maine_map",
-                        "maine_ga", "maine_transport", "maine_pantry",
+                        "maine_ga", "maine_transport", "maine_transport_rules",
+                        "maine_pantry",
                         "nssc_caregiver", "idoa_helpline", "idoa_aps_program",
                         "idoa_abuse_reporting", "idoa_ombudsman_regions"),
         "body": [
@@ -28492,7 +28495,12 @@ GUIDES = [
                 "boundaries as Mt. Prospect Avenue on the west, Central Road on "
                 "the north, Harlem Avenue on the east and Devon Avenue on the "
                 "south, and says they include parts of Park Ridge; its map page "
-                "shows the area. Its office is at 1700 Ballard Road, Park "
+                "shows the area. The township&rsquo;s services on this page "
+                "are for Maine Township residents. Its pages do not say which "
+                "office serves a Park Ridge address outside those boundaries, "
+                "so check the map first; if the address is outside, the "
+                "Illinois Senior HelpLine, below, can point you to the right "
+                "office. Its office is at 1700 Ballard Road, Park "
                 'Ridge, <a href="tel:+18472972510">847-297-2510</a>. The '
                 "township says it has a Senior Disabled Advocate who &ldquo;acts "
                 "as a clearing house for programs sponsored not only by the "
@@ -28506,10 +28514,15 @@ GUIDES = [
                 "Recreation) &ldquo;welcomes everyone age 55 and older&rdquo;, "
                 "at the Centennial Activity Center, 100 S. Western Avenue, "
                 '<a href="tel:+18476923597">847-692-3597</a>. Besides clubs, '
-                "classes and trips, its membership page says &ldquo;You can "
-                "even see a social worker&rdquo;, and lists among its additional "
-                "services an &ldquo;Older Adult Benefits Specialist by "
+                "classes and trips, its membership page gives as one reason "
+                "to join: &ldquo;You can even see a social worker&rdquo;, and "
+                "lists among its additional services an &ldquo;Older Adult Benefits Specialist by "
                 "appointment&rdquo; and a &ldquo;Benefits Access Program&rdquo;. "
+                "S.T.A.R. is a paid yearly membership; the page says "
+                "&ldquo;Non-members may join us and pay a $3 drop-in fee to "
+                "participate in free member programs.&rdquo; It does not say "
+                "whether someone who has not joined can see the social worker "
+                "or the benefits specialist. "
                 "Among the benefits it lists for members is a free lending "
                 "library and medical lending closet, in limited quantities. The "
                 "Park District gives the center&rsquo;s hours as Monday to "
@@ -28552,11 +28565,20 @@ GUIDES = [
             ("Your parent needs help to keep living at home", [
                 "<p><strong>Rides.</strong> Maine Township says: &ldquo;Maine "
                 "Township provides transportation to residents using our "
-                "7-passenger lift van.&rdquo; Residents who cannot drive to "
-                "appointments, township programs or local stores call the "
-                'township office, <a href="tel:+18472972510">847-297-2510</a>, '
-                "to book a ride, and &ldquo;Rides are scheduled on a first-come, "
-                "first-served basis.&rdquo; The township adds that the driver "
+                "7-passenger lift van.&rdquo; Maine Township residents who "
+                "cannot drive to appointments, township programs or local "
+                "stores call the township office, "
+                '<a href="tel:+18472972510">847-297-2510</a>, to book a ride. '
+                "The township&rsquo;s Transportation Guidelines say: "
+                "&ldquo;Rides available to Maine Township residents with "
+                "destinations within Maine Township boundaries.&rdquo; So a "
+                "doctor outside the township needs another way there. "
+                "&ldquo;Rides are scheduled on a first-come, first-served "
+                "basis.&rdquo; The guidelines add that &ldquo;Reservations may "
+                "be requested no later than 48 hours and up to 14 days in "
+                "advance&rdquo;, through the Transportation Dept. on extension "
+                "251, and that &ldquo;Caregivers are welcome to ride "
+                "along.&rdquo; The township adds that the driver "
                 "may not go into homes or buildings to help passengers to or "
                 "from the van.</p>",
                 "<p><strong>Meals.</strong> This guide found no meals program "
@@ -28566,8 +28588,9 @@ GUIDES = [
                 "meals in Illinois</a> explains how the state&rsquo;s program "
                 "works.</p>",
                 "<p><strong>A break for the family caregiver.</strong> North "
-                "Shore Senior Center offers respite for a family caregiver "
-                "looking after an older adult. Its conditions: the person cared "
+                "Shore Senior Center says the primary caregiver of an older "
+                "adult who has physical or cognitive limitations may be "
+                "eligible for respite. Its conditions: the person cared "
                 "for is 60 or older or has a diagnosis of dementia or another "
                 "degenerative condition, lives with the family caregiver or "
                 "gets significant care from a family member, and must "
