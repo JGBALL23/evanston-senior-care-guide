@@ -39906,9 +39906,13 @@
    "stock_ready_start": 102,
    "productive_min": 1,
    "time_s": {
-    "planning": 125
+    "planning": 151
    },
-   "mark_utc": "2026-12-21T16:58:05Z"
+   "mark_utc": "2026-12-21T16:58:31Z",
+   "current": {
+    "what": "plan:build",
+    "since_utc": "2026-12-21T16:58Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-21T08:57Z"
@@ -50337,10 +50341,10 @@
     ],
     "owner_open": 3,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-21T01:13Z",
-    "last_plan_result": "DEMAND.md Open at drafts 4303290 holds one worker topic (renter's lease when moving into care, added 18 Dec, >30h, routine cannot build it: statute/ordinance hosts outside drafts' gate). No build task existed (ACQ-1237 only added the topic). Added ACQ-1472 as a review PR against main (precedent ACQ…",
+    "last_planned_utc": "2026-12-21T16:58Z",
+    "last_plan_result": "21 Dec: build evidence (decision-search map, Search Console read of 19 Dec, DEMAND.md Open empty) shows no unbuilt asset that is not already a guide or a draft held for owner line D (#418/#432-438) or waiting on a dated source (1 Jan 2027 tasks). Build lane has 4 unshipped PRs (#427 fix blocked ACQ…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSegGMGUi6KyzmY28ta"
+    "last_plan_run": "cse_014eaiSee59djErFHPgTMW6m"
    },
    {
     "id": "publish",
@@ -50376,9 +50380,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-21T02:12Z",
-    "last_plan_result": "Checked the 16 Dec Search Console query list (payload of this launch, period 16 Nov-13 Dec) against _dist/guides on main and DEMAND.md on drafts: every query cluster with 9+ impressions already has a live or pending page (Medicare/assisted living -> does-medicare-pay-for-senior-care, ACQ-492 reads …",
-    "last_plan_run": "cse_014eaiSe2VkLYRwkxcjvyiqv"
+    "last_planned_utc": "2026-12-21T16:58Z",
+    "last_plan_result": "21 Dec: checked the routine payload's Search Console queries (16 Nov-13 Dec, 170 queries) against the 134 guides on main: every Illinois query family (Medicare and assisted living/nursing home, BAP, FIDE-SNP, advance directive/POA, ombudsman incl. 'illinois assisted living ombudsman' -> illinois-lo…",
+    "last_plan_run": "cse_014eaiSee59djErFHPgTMW6m"
    },
    {
     "id": "search",
@@ -50881,6 +50885,8 @@
    }
   ],
   "log": [
+   "2026-12-21T16:58Z build +0: 21 Dec: build evidence (decision-search map, Search Console read of 19 Dec, DEMAND.md Open empty) shows no unbuilt asset that is not already a guide or a draft…",
+   "2026-12-21T16:58Z demand +0: 21 Dec: checked the routine payload's Search Console queries (16 Nov-13 Dec, 170 queries) against the 134 guides on main: every Illinois query family (Medicare…",
    "2026-12-21T16:32Z distribution +0: Looked at NEXT.md post plan (slots filled to 12 Jan), ledger FB-LINK-POSTS exhausted-market and EMAIL-OFFER failed-hypothesis, stock status (34 classes screene…",
    "2026-12-21T16:32Z search +0: Looked at the routine-fire GSC payload (read 16 Dec, period 16 Nov-13 Dec), already worked by ACQ-1258 (17 Dec) and superseded by the 19 Dec read; the queue's …",
    "2026-12-21T15:58Z search +0: 21 Dec 16:1xZ: newest Search Console reads are 19 and 20 Dec (chrome, on file); the routine payload carries the 16 Dec Make read already used (X04/X05 read 17 …",
@@ -50918,9 +50924,7 @@
    "2026-12-20T15:27Z distribution +0: 20 Dec 15:3xZ: Gmail 24h: no reply or tour request; scoreboard outcomes 28d unchanged (facebook 34 visitors); ACQ-848 still waits on the supervising session's …",
    "2026-12-20T15:27Z partnerships +0: 20 Dec 15:3xZ: Gmail last 24h rechecked: 0 organization replies, 0 tour requests (only a Workspace notice and the 19 Dec Search Console mail); ACT map items an…",
    "2026-12-20T14:28Z search +0: 20 Dec 14:3xZ: no Search Console read newer than 19 Dec 15:31Z (the launch data carries the older 16 Dec read). Local-intent gaps in it (dementia care evanston…",
-   "2026-12-20T14:28Z demand +0: 20 Dec 14:3xZ: DEMAND.md ## Open on drafts (44eef40) now holds 2 topics (lease before a move, winter alone; parent-refuses built 12:14Z), so one slot is free. …",
-   "2026-12-20T14:03Z partnerships +0: 20 Dec 14:0xZ: Gmail 24h: 0 new organization replies (the evidence this lane ranks on); ACT map items unchanged since the 12:26Z plan; R14 still WATCH until #3…",
-   "2026-12-20T14:03Z distribution +0: 20 Dec 14:0xZ: rechecked since the 13:29Z plan: Gmail 24h holds no organization reply and no tour request (one Search Console milestone mail, 30 clicks, alread…"
+   "2026-12-20T14:28Z demand +0: 20 Dec 14:3xZ: DEMAND.md ## Open on drafts (44eef40) now holds 2 topics (lease before a move, winter alone; parent-refuses built 12:14Z), so one slot is free. …"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
