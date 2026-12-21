@@ -39569,9 +39569,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe27BHd1TRNKcGFUWh",
-   "utc": "2026-12-21T00:42Z",
+   "utc": "2026-12-21T00:43Z",
    "since_utc": "2026-12-21T00:42Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "current": {
+    "what": "plan:build",
+    "since_utc": "2026-12-21T00:43Z"
+   },
+   "time_s": {
+    "planning": 93
+   },
+   "mark_utc": "2026-12-21T00:43:33Z"
   },
   "monitor": {
    "last_utc": "2026-12-20T21:00Z"
@@ -49821,10 +49829,10 @@
     ],
     "owner_open": 2,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-20T17:18Z",
-    "last_plan_result": "20 Dec 17:4xZ: no new public question or Search Console read since the 16:1xZ pass; build PRs #427 #429 #440 #443 wait on the next cut; DEMAND.md Open has topics for the 6 AM routine. Nothing passes the gate on the same evidence.",
+    "last_planned_utc": "2026-12-21T00:43Z",
+    "last_plan_result": "21 Dec 00:5xZ: no Search Console read newer than 19 Dec 15:31Z (payload repeats the 16 Dec read, on file). The 22:13Z demand candidates (smoking, cameras, parent wants to leave AL) already have guides on main; DEMAND.md Open holds one routine topic (lease). Build PRs #427 #429 #440 #443 and batch #…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiScFsrV77U9r56qqBoC"
+    "last_plan_run": "cse_014eaiSe27BHd1TRNKcGFUWh"
    },
    {
     "id": "publish",
@@ -49841,11 +49849,11 @@
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-20T12:33Z",
-    "last_plan_result": "20 Dec 12:4xZ: drafts head ed19372, a new 6 AM routine page today (self-neglect); it has no review packet yet, so it does not qualify, and the draft-review angle takes it first. The only other drafts-only page is already in #384 (refreshed clean this session). Nothing qualifies for a batch.",
+    "last_planned_utc": "2026-12-21T00:43Z",
+    "last_plan_result": "21 Dec 00:5xZ: drafts head 4303290 (22:25Z); _dist/guides on drafts vs main: the only drafts-only page, parent-home-alone-winter-heat-illinois, has its review packet and is already in open Publish batch #446; self-neglect page is on main. Nothing else qualifies for a batch.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request",
-    "last_plan_run": "cse_014eaiSew7ZzrT2xtDGvSWV5"
+    "last_plan_run": "cse_014eaiSe27BHd1TRNKcGFUWh"
    },
    {
     "id": "demand",
@@ -50364,6 +50372,8 @@
    }
   ],
   "log": [
+   "2026-12-21T00:43Z build +0: 21 Dec 00:5xZ: no Search Console read newer than 19 Dec 15:31Z (payload repeats the 16 Dec read, on file). The 22:13Z demand candidates (smoking, cameras, pare…",
+   "2026-12-21T00:43Z publish +0: 21 Dec 00:5xZ: drafts head 4303290 (22:25Z); _dist/guides on drafts vs main: the only drafts-only page, parent-home-alone-winter-heat-illinois, has its review …",
    "2026-12-20T23:13Z partnerships +0: Read the lane's evidence 20 Dec 23:22Z: map items (4 act, all with handoffs from Dec 3-17; R14 town senior pages handled via verify-our-line, pool exhausted 20…",
    "2026-12-20T23:13Z distribution +0: Read the lane's evidence 20 Dec 23:20Z: map items in distribution (2 act from 3-4 Dec already handed off, 6 watch, 2 owner), channel_yield, ledger FB-LINK-POST…",
    "2026-12-20T22:41Z conversion +0: Phone (390x844) and laptop walk of /, /assisted-living-evanston/, /guides/nursing-homes-evanston/, /guides/ on 20 Dec: no defect, no horizontal scroll; tour as…",
@@ -50401,9 +50411,7 @@
    "2026-12-20T02:42Z distribution +0: Evidence: outcomes 28d (facebook 34 of 112 qualified visits, ledger FB-LINK-POSTS exhausted-market, ACQ-848 waits on supervising session's PJ03 yield call), AC…",
    "2026-12-20T02:42Z search +0: No Search Console read newer than 19 Dec 15:31Z (the routine payload repeats the 16 Dec read, period 16 Nov-13 Dec). Decision-search map top gaps 1,2,3,5 wait …",
    "2026-12-20T01:43Z publish +0: 20 Dec 02:00Z: guide dirs drafts (79) vs main (120): 1 drafts-only page, licensed-assisted-living-near-evanston-idph-list, already in open Publish batch #384; …",
-   "2026-12-20T00:53Z search +0: Read the decision-search map (19 Dec read, 302 local impressions) and the search queue: gaps 1,2,3,5 (memory care, AL options, nursing homes, dementia; 222 imp…",
-   "2026-12-20T00:49Z build +0: Affordable senior buildings page: no Search Console query for it; taken instead as experiment ACQ-1437 on the live independent-living guide. No other build can…",
-   "2026-12-20T00:49Z search +0: Decision-search-map top ten gaps: 1,2,3,5 wait on owner line D (#418/#432/#434), 4 and 8 in the package awaiting measurement, 6,7,9 small; the Medicare cluster…"
+   "2026-12-20T00:53Z search +0: Read the decision-search map (19 Dec read, 302 local impressions) and the search queue: gaps 1,2,3,5 (memory care, AL options, nursing homes, dementia; 222 imp…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
