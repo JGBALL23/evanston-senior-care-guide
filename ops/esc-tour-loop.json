@@ -39712,9 +39712,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb1KDkeFzdGETxjrJc",
-   "utc": "2026-12-21T02:41Z",
+   "utc": "2026-12-21T02:44Z",
    "since_utc": "2026-12-21T02:41Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "productive_min": 2,
+   "time_s": {
+    "lab: nothing found": 178
+   },
+   "mark_utc": "2026-12-21T02:43:58Z"
   },
   "monitor": {
    "last_utc": "2026-12-20T21:00Z"
@@ -71335,10 +71340,10 @@
      "marker": "2026-12-19T15:31Z"
     },
     "retrospective": {
-     "last_utc": "2026-12-20T14:30Z",
-     "run": "cse_014eaiSezQ2Ek6oVrB2diCkn",
+     "last_utc": "2026-12-21T02:43Z",
+     "run": "cse_014eaiSb1KDkeFzdGETxjrJc",
      "project": null,
-     "result": "Lens retrospective, 20 Dec 2026 14:3xZ, worker cse_014eaiSezQ2Ek6oVrB2diCkn. Records read this session: ops/research/retrospective-2026-12-17.md (the last full ranking); loopctl.py outcomes --days 28 (112 qualified visitors: other 54, facebook 34, search 13, referral 11; 6 tour-form views, 5 assessment starts, 0 inquiries); loopctl.py report (24 h: 32 sessions closed, 21 of them searched-nothing; 60 deliverables, 22 of them verifications); planner/projects (33, 20 live); the ledger (29 entries); the Search Console query and page list in this run's launch data (the 16 Dec read, older than the …",
+     "result": "Lab look, lens retrospective (\"What the whole record says\"), 21 Dec 2026, ESCG worker cse_014eaiSb1KDkeFzdGETxjrJc. Records read this session (first read by a reader agent, key figures re-read by me): planner/projects (33; logs of PJ12, PJ13, PJ15, PJ18, PJ30 re-read), ops/strategy/LEDGER.json via loopctl ledger, ops/experiments.md (headings and lines 7-27), ops/state.json outreach replies by version, loopctl outcomes --days 28, loopctl metrics --days 28. WORKED (shape: a question about the recipient's own service, sent to a public office): EMAIL-VERIFY-LINE 19 of 41 answered and both live pl…",
      "marker": null
     },
     "seekers": {
@@ -71378,6 +71383,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-21T02:43Z",
+     "run": "cse_014eaiSb1KDkeFzdGETxjrJc",
+     "lens": "retrospective",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "quick": true,
+     "result": "Lab look, lens retrospective (\"What the whole record says\"), 21 Dec 2026, ESCG worker cse_014eaiSb1KDkeFzdGETxjrJc. Records read this session (first read by a reader agent, key figures re-read by me): planner/projects (33; logs of PJ12, PJ13, PJ15, PJ18, PJ30 re-read), ops/strategy/LEDGER.json via loopctl ledger, ops/experiments.md (headings and lines 7-27), ops/state.json outreach replies by version, loopctl outcomes --days 28, loopctl metrics --days 28. WORKED (shape: a question about the recipient's own service, sent to a public office): EMAIL-VERIFY-LINE 19 of 41 answered and both live placements (a State representative's seniors page, 2-1-1 Metro Chicago); PJ12 log 18 Dec: own-page follow-ups 5 of 26, all public offices, against 6 of 105 offer texts. Facebook town groups gave the only volume (FB-LINK-POSTS 34 of 57 qualified visits) but decayed: 29 in the first 12 days, 5 from 7 posts in the next 14. Search clicks per 28 days rose 2, 8, 13, 22 (ledger SEARCH-STATEWIDE). FAILED (shape: an offer, or a private business as recipient): EMAIL-OFFER 9 of 169; PJ12 X01 1 of 7; holiday follow-ups 1 of 21 (PJ15); PJ02 press 0; PJ13 Bing 0 pages shown 18 Dec; PJ19 failed. Funnel 28 days: 112 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries, 5 unreadable days. Candidates weighed: (1) park PJ13, PJ18, PJ15 now: rejected, each has a dated read (25, 27 Dec; PJ15 21 Dec 13:00Z) and parking before its read throws away the test; (2) a new project from this look: rejected, no new evidence, every lever named here already has a live project (PJ14, PJ30, PJ31, PJ05); (3) live projects are 20, not over twenty, so the lens's park rule does not apply. Ranking by tour requests to expect (all near 0-1 in 30 days): PJ30, PJ05, PJ03, PJ14, PJ31, PJ23, PJ06, PJ33; weakest for operator slots: PJ13, PJ18, PJ15, PJ32. Recommendations for the next month (recommendations, not rules): give operator slots first to questions about a public office's own service and to the dated reads (PJ14/PJ31 24 and 26 Dec, Search Console 23 and 30 Dec for PJ30); tag printable links so sheet use can be read; fewer, better-read projects. To the monthly review of January. Verdict: empty sprint, nothing built; the record's lesson is recorded here and in the ranking above for the January strategy review."
+    },
     {
      "utc": "2026-12-21T01:45Z",
      "run": "cse_014eaiSegGMGUi6KyzmY28ta",
@@ -72103,18 +72120,6 @@
      "minutes": 0,
      "quick": false,
      "result": "Lens operations, 18 Dec 20:3xZ. Yesterday's change judged: helper v5.0 (no clock of our own, 17 Dec) - kept, it is the owner's rule; today's numbers show its cost: 25 sessions in 24 h, median 9 min, 21 under 30 min, 23 closed no-worthwhile-work, ~174,000 characters read each; the six plan passes 19:08Z-19:57Z all added 0, each re-deriving that no input had moved. Costliest habit: re-planning lanes without first checking whether any input changed. Fixed inside limits: ops/tools/since_last.py (read-only; prints in ~400-1,000 chars what moved since the previous end commit: others' commits, owner decisions, queue changes, dates passed, monitor read, tour-form views/requests, inquiries, scoreboard, operator files); tested against the two previous end commits. Helper/status part and a possible Make start condition written as ops/improve/proposals/2026-12-18-since-last-digest.md for the supervising session (the start condition is a RULE PROPOSAL for Joseph, not applied)."
-    },
-    {
-     "utc": "2026-12-18T19:59Z",
-     "run": "cse_014eaiSc3VDuZm2hkmsvxsy6",
-     "lens": "competitors",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lens competitors, 18 Dec 2026 (session cse_014eaiSc3VDuZm2hkmsvxsy6). New question for this lens, not one asked on 14 Dec: which elements do the pages that hold page one for 'assisted living evanston il', 'memory care evanston il' and 'assisted living cost evanston il' give a family at the point of choosing, and which of them does /assisted-living-evanston/ (position 71) lack that a neutral guide could give? Read today, through a sub-agent: aplaceformom.com Evanston assisted living and memory care pages; carescout.com Evanston assisted living page (Seniorly now redirects there); seniorliving.org Evanston page; caring.com (403, search results only); cityofevanston.org Levy Center dementia-friendly resources (in the memory care results); the live /assisted-living-evanston/ page. Findings: page one is almost all directories. Their Evanston figures conflict: cost $3,930 to $6,704 a month, and community counts of 36, 52 and 544. None gives a state source for its cost or a list of Illinois-licensed facilities. Only one gives a licensing-and-inspection heading (a PDF download). Their edge is volume: lists of communities, 1,500+ reviews, a map, and FAQ blocks. Candidates weighed: (a) community lists, reviews or a compare map: out, because the guide does not present or rank communities. (b) A sourced cost with its limits stated and an IDPH count: already live (the CareScout Illinois median and the four IDPH-licensed establishments); ACQ-1346 has just corrected the cost line. (c) A local FAQ block in the directories' question form: a second change to a page with three recent changes still being read (ACQ-1023 title, 1025 and 1346 cost); it would blur the title reading under LOCAL-INTENT (23 and 30 Dec), and the directories' FAQs are thin, so the evidence is weak. (d) Direct links from the page to the live inspection-records and complaint guides: real but small. It is noted for the LOCAL-INTENT read rather than built now. (e) A minor date inconsistency on the page (reviewed 21 Nov, cost read 8 Dec): it will be resolved when the pending cost change lands. Verdict: nothing to build today. The directories win page one by listing volume the guide does not offer by rule. What a neutral guide can honestly offer (a sourced cost, an IDPH count, the Supportive Living explainer) is already live. The useful evidence for the 23 and 30 Dec reads: directory figures disagree by up to 70 percent, so a sourced and dated answer is the guide's differentiator, and (c) and (d) are the next steps if local positions do not move."
     }
    ],
    "lenses": [
@@ -72265,9 +72270,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
-    "empty_minutes": 0,
-    "last_utc": "2026-12-21T01:45Z",
+    "empty_streak": 1,
+    "empty_minutes": 1,
+    "last_utc": "2026-12-21T02:43Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
