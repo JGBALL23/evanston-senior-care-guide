@@ -39712,9 +39712,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe2VkLYRwkxcjvyiqv",
-   "utc": "2026-12-21T02:11Z",
+   "utc": "2026-12-21T02:12Z",
    "since_utc": "2026-12-21T02:11Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "current": {
+    "what": "plan:conversion",
+    "since_utc": "2026-12-21T02:12Z"
+   },
+   "time_s": {
+    "planning": 107
+   },
+   "mark_utc": "2026-12-21T02:12:47Z"
   },
   "monitor": {
    "last_utc": "2026-12-20T21:00Z"
@@ -50040,9 +50048,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-20T22:13Z",
-    "last_plan_result": "Read Search Console 24h query list of 20 Dec (ops/research/gsc-2026-12-20-chrome.md) and DEMAND.md Open (2 of 3). Candidates: smoking in nursing homes (pos 24-26), cameras in IL nursing homes (pos 29), parent wants to leave assisted living (pos 46), Medicare and assisted living, ombudsman, advance …",
-    "last_plan_run": "cse_014eaiScWzwPgLSVrW3XHNwe"
+    "last_planned_utc": "2026-12-21T02:12Z",
+    "last_plan_result": "Checked the 16 Dec Search Console query list (payload of this launch, period 16 Nov-13 Dec) against _dist/guides on main and DEMAND.md on drafts: every query cluster with 9+ impressions already has a live or pending page (Medicare/assisted living -> does-medicare-pay-for-senior-care, ACQ-492 reads …",
+    "last_plan_run": "cse_014eaiSe2VkLYRwkxcjvyiqv"
    },
    {
     "id": "search",
@@ -50100,9 +50108,9 @@
     "open_prs": [],
     "owner_open": 3,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-20T22:41Z",
-    "last_plan_result": "Phone (390x844) and laptop walk of /, /assisted-living-evanston/, /guides/nursing-homes-evanston/, /guides/ on 20 Dec: no defect, no horizontal scroll; tour ask on the first screen of / (585px) and second of the AL page. Candidate: ANSWER_NEXT line on the 5 guides that had 1 search click each in Se…",
-    "last_plan_run": "cse_014eaiSbqiJYauYD3nnaCNt2",
+    "last_planned_utc": "2026-12-21T02:12Z",
+    "last_plan_result": "Tour form and assessment held by owner word of 16 Dec (ACQ-515, reads 28 Dec); tour-form source tagging waits on owner (ACQ-1009); 28-day read shows 6 tour-form views, 5 assessment starts, 0 inquiries with 5 unreadable days: too few events to justify a new conversion change before the scheduled rea…",
+    "last_plan_run": "cse_014eaiSe2VkLYRwkxcjvyiqv",
     "evidence_before_1218": "Genuine visitors measured at each step (cloud.json metrics and scoreboard). A conversion change waits for 30 genuine visitors at that step; tracking fixes are the exception."
    },
    {
@@ -50544,6 +50552,8 @@
    }
   ],
   "log": [
+   "2026-12-21T02:12Z conversion +0: Tour form and assessment held by owner word of 16 Dec (ACQ-515, reads 28 Dec); tour-form source tagging waits on owner (ACQ-1009); 28-day read shows 6 tour-for…",
+   "2026-12-21T02:12Z demand +0: Checked the 16 Dec Search Console query list (payload of this launch, period 16 Nov-13 Dec) against _dist/guides on main and DEMAND.md on drafts: every query c…",
    "2026-12-21T01:13Z technical +0: No new evidence since the 19:2xZ crawl of 20 Dec: main still d8b03b6 (no merge or deploy since #442), so the 133-URL sitemap check stands; nothing passes the g…",
    "2026-12-21T01:13Z build +1: DEMAND.md Open at drafts 4303290 holds one worker topic (renter's lease when moving into care, added 18 Dec, >30h, routine cannot build it: statute/ordinance h…",
    "2026-12-21T00:43Z build +0: 21 Dec 00:5xZ: no Search Console read newer than 19 Dec 15:31Z (payload repeats the 16 Dec read, on file). The 22:13Z demand candidates (smoking, cameras, pare…",
@@ -50581,9 +50591,7 @@
    "2026-12-20T12:32Z build +0: 20 Dec 12:3xZ: Northbrook built this session (PR #440, verified). Ledger TOWN-PAGES: 7 town pages built, 4 still unmerged (#417, #420, #421, #422), and the fir…",
    "2026-12-20T12:32Z search +0: 20 Dec 12:3xZ: no Search Console read newer than 19 Dec 15:31Z; the routine payload repeats the 16 Dec read (16 Nov to 13 Dec). Decision-search-map gaps 1, 2, …",
    "2026-12-20T12:26Z distribution +0: 20 Dec 12:3xZ: evidence unchanged since the 02:42Z pass: facebook 34 of 112 qualified visits in 28d; ledger FB-LINK-POSTS exhausted-market; ACQ-848 waits on th…",
-   "2026-12-20T12:26Z partnerships +0: 20 Dec 12:3xZ: outcomes 28d (43 org replies, 11 referral visitors; 0 inquiries). Map ACT items D-weak-ties, D-medicare-home-health, D-stephen-ministry and R14 …",
-   "2026-12-20T02:42Z distribution +0: Evidence: outcomes 28d (facebook 34 of 112 qualified visits, ledger FB-LINK-POSTS exhausted-market, ACQ-848 waits on supervising session's PJ03 yield call), AC…",
-   "2026-12-20T02:42Z search +0: No Search Console read newer than 19 Dec 15:31Z (the routine payload repeats the 16 Dec read, period 16 Nov-13 Dec). Decision-search map top gaps 1,2,3,5 wait …"
+   "2026-12-20T12:26Z partnerships +0: 20 Dec 12:3xZ: outcomes 28d (43 org replies, 11 referral visitors; 0 inquiries). Map ACT items D-weak-ties, D-medicare-home-health, D-stephen-ministry and R14 …"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
