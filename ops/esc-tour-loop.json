@@ -38697,6 +38697,42 @@
    },
    "done_utc": "2026-12-21T14:00Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1480",
+   "task": "Check the organisation's reply of 21 Dec 14:48Z (thread hash 5bd95fc9284d, the Elderwerks listing thread) against PR #428 (844f78a): does its own description and phone number match what the six who-to-call pages say, and does anything in #428 need a correction before Joseph's decision E?",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partnerships:elderwerks-reply-1221-vs-428",
+   "priority": 1,
+   "evidence": "Gmail (domain account, read only) 21 Dec 2026 14:48Z: reply in the listing thread with the organisation's own description and phone line; PR #428 head 844f78a open, excluded until owner line E; elderwerks.org home and About read 21 Dec 15:0xZ.",
+   "expected_tour_acquisition_value": "An organisation that guides North Shore families on senior housing confirms the listing text; a confirmed line lets Joseph decide E on verified facts, and a live listing is a placement on six local pages.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Each fact of the #428 section compared with the reply and the organisation's own pages; verdict: matches, or a correction task on the #428 branch.",
+   "score": 12.0,
+   "status": "done",
+   "found_utc": "2026-12-21T14:58Z",
+   "result": "Matches; no correction. The organisation's reply of 21 Dec 14:48Z (thread hash 5bd95fc9284d) gives its own description (a 501(c)(3) that helps older adults and families with senior living, home care, support services and benefits; free information, referrals and guidance) and names 855-462-0100 as the number families should call. PR #428 (844f78a) says the same on all six who-to-call pages: free guidance on senior housing, care and benefits, 855-462-0100. Re-read elderwerks.org on 21 Dec: the number appears 9 times on the home page; both quotations in #428 ('will meet you onsite to tour the community with you'; 'because we are funded by Grants, donations, fundraising, and the communities in our network') are still on its pages word for word. The reply's word 'unbiased' is its own claim and is not added: #428 states how it is funded instead. It asked for nothing else and offered nothing. For the next package cut: line E can say the organisation confirmed the listing text and number on 21 Dec. No email is staged: the thread is the supervising session's.",
+   "verdicts": {
+    "PR #428 section": "matches organisation's reply and own site, 21 Dec 2026"
+   },
+   "sources": [
+    "Gmail domain account, thread hash 5bd95fc9284d, 21 Dec 2026 14:48Z",
+    "https://www.elderwerks.org/ (read 21 Dec 2026)",
+    "https://www.elderwerks.org/about/default.aspx (read 21 Dec 2026)",
+    "branch claude/elderwerks-listing-20261219 at 844f78a"
+   ],
+   "lesson": "A free-listing reply that sends the organisation's own description confirms the built line; compare, do not reword.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #428 (844f78a)"
+   },
+   "done_utc": "2026-12-21T14:58Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -38707,7 +38743,7 @@
   "picked": "none",
   "why": "Worked: planned partnerships and distribution (+0), one model lab look recorded privately; stopped: no-worthwhile-work; resume: owner answers on line D or new Search Console read"
  },
- "last_verified_action": "ACQ-1468 done 2026-12-21T14:00Z: #444 is in package #449 (refreshed on main d8b03b67 with the other four, every suite passing) and named in line 1 of owner_review_needed; #445 stays on the exc…",
+ "last_verified_action": "ACQ-1480 done 2026-12-21T14:58Z: Matches; no correction. The organisation's reply of 21 Dec 14:48Z (thread hash 5bd95fc9284d) gives its own description (a 501(c)(3) that helps older adults and…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -39784,9 +39820,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe2orKRDu5E5otZ9cU",
-   "utc": "2026-12-21T14:56Z",
+   "utc": "2026-12-21T14:58Z",
    "since_utc": "2026-12-21T14:56Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "time_s": {
+    "planning": 157,
+    "tasks": 15
+   },
+   "mark_utc": "2026-12-21T14:58:52Z",
+   "productive_min": 1,
+   "deliverables": [
+    "verification:PR #428 (844f78a)"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-21T08:57Z"
@@ -50307,9 +50352,9 @@
     ],
     "owner_open": 3,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-21T14:27Z",
-    "last_plan_result": "Read the 4 partnerships ACT map items (D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry: handoffs prepared 3-4 Dec), ledger EMAIL-OFFER failed-hypothesis (9/169) and EMAIL-VERIFY-LINE exhausted-market (19/41), stock 106 ready through 23 Dec with every class used up 13-18 Dec.…",
-    "last_plan_run": "cse_014eaiSbV4akrseyjB4zMjko"
+    "last_planned_utc": "2026-12-21T14:58Z",
+    "last_plan_result": "21 Dec 15:0xZ: new evidence after the 14:27Z pass: the Elderwerks listing thread got the organisation's own description and phone line at 14:48Z (Gmail, domain account). One task: compare it with #428 (ACQ-1480). Other ACT items (D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-minist…",
+    "last_plan_run": "cse_014eaiSe2orKRDu5E5otZ9cU"
    }
   ],
   "outcomes": [
@@ -50716,6 +50761,7 @@
    }
   ],
   "log": [
+   "2026-12-21T14:58Z partnerships +1: 21 Dec 15:0xZ: new evidence after the 14:27Z pass: the Elderwerks listing thread got the organisation's own description and phone line at 14:48Z (Gmail, domain…",
    "2026-12-21T14:27Z distribution +0: Read distribution map items (2 act, 6 watch), ACQ-848 waiting on the supervising session's PJ03 yield verdict, ledger FB-LINK-POSTS exhausted-market (5 visits …",
    "2026-12-21T14:27Z partnerships +0: Read the 4 partnerships ACT map items (D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry: handoffs prepared 3-4 Dec), ledger EMAIL-OFFER …",
    "2026-12-21T12:42Z partnerships +0: 21 Dec 12:5xZ: four ACT items (D-weak-ties kill 8 Jan, D-estate-sales, D-medicare-home-health, D-stephen-ministry) all say read replies, no new proposal; stock…",
@@ -50754,8 +50800,7 @@
    "2026-12-20T13:29Z search +0: 20 Dec 13:4xZ: no Search Console read newer than 19 Dec 15:31Z, already placed in ops/research/decision-search-map.md; its top gaps 1-3 wait on owner line D/We…",
    "2026-12-20T13:29Z distribution +0: 20 Dec 13:4xZ: newest scoreboard rows (19-20 Dec) show 0 facebook visitors and no read newer than the 08:58Z monitor; FB-LINK-POSTS exhausted-market with no ne…",
    "2026-12-20T12:33Z conversion +0: 20 Dec 12:4xZ: tour-form views are far below the owner's first review point (25 genuine views; 6 in 28 days). Owner rule of 16 Dec: no redesign from conversion…",
-   "2026-12-20T12:33Z technical +0: 20 Dec 12:4xZ: the monitor's 08:58Z site checks were 4/4 200. This session ran the repository suites on main plus PR #440 (test.js 837/837, check-guides 9744/0…",
-   "2026-12-20T12:33Z demand +0: 20 Dec 12:4xZ: DEMAND.md Open holds 2 worker topics of 18 Dec (lease before a care move; winter alone at home). The routine built a different topic today. No n…"
+   "2026-12-20T12:33Z technical +0: 20 Dec 12:4xZ: the monitor's 08:58Z site checks were 4/4 200. This session ran the repository suites on main plus PR #440 (test.js 837/837, check-guides 9744/0…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
