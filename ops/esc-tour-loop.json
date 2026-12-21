@@ -469,12 +469,13 @@
     "read_when": "31 Jan 2027 and 28 Feb 2027.",
     "stop_rule": "CONTINUE monthly if 10 or more say yes or 3 or more name a use. STOP the note if fewer than 4 say yes by 28 Feb; the January page stays as the yearly update."
    },
-   "status": "ready",
+   "status": "waiting_on_data",
    "found_utc": "2026-12-19T18:32Z",
-   "waiting_for": "",
+   "waiting_for": "The operator's sends of the 19 prepared offers (growth.json nfa-0101..0119, window 29 Dec 2026 to 8 Jan 2027); then the yes answers are read (Gmail, counts only) and recorded. Not a wait for the owner.",
    "note": "21 Dec 15:3xZ recheck: #430 and #431 merged 20 Dec 15:30Z; /guides/new-year-changes-older-parents-illinois/ answers 200 live.",
-   "not_before_utc": "2026-12-21T15:40Z",
-   "note_recheck": "20 Dec 15:3xZ (cse_014eaiScz7qpJquHY251HH57): recheck: package PR #442 still open and unmerged (also #430, #431), so the condition is not met; postponed 24 h (1st postponement)."
+   "not_before_utc": "2027-01-11T15:00Z",
+   "note_recheck": "20 Dec 15:3xZ (cse_014eaiScz7qpJquHY251HH57): recheck: package PR #442 still open and unmerged (also #430, #431), so the condition is not met; postponed 24 h (1st postponement).",
+   "progress": "21 Dec 2026 (cse_014eaiSdkDx5Ha7xjL7bPrH4): (a) the Medicare 2027 figures already print beside 2026 on main (ACQ-043; #430, #431 live 20 Dec); Illinois' own 2027 MSP and home-equity sheets were still 2026 on 19 Dec and the page says so: recheck when IDoA updates. (b) page live, 200. (c) 19 in-thread offers prepared: ops/proposals/note-for-advisers-offer-2026-12-21.md, disclosure_check 19 PASS, similarity_guard 19 ok. (d) February note only for yes answers."
   },
   {
    "id": "ACQ-1435",
@@ -39852,17 +39853,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdkDx5Ha7xjL7bPrH4",
-   "utc": "2026-12-21T15:30Z",
+   "utc": "2026-12-21T15:33Z",
    "since_utc": "2026-12-21T15:27Z",
    "stock_ready_start": 106,
    "time_s": {
-    "tasks": 186
+    "tasks": 379
    },
-   "mark_utc": "2026-12-21T15:30:06Z",
+   "mark_utc": "2026-12-21T15:33:19Z",
    "productive_min": 3,
    "deliverables": [
     "pr:450"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-1402",
+    "since_utc": "2026-12-21T15:30Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-21T08:57Z"
