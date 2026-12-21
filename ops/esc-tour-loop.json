@@ -613,21 +613,6 @@
    "found_utc": "2026-12-20T22:20Z",
    "not_before_utc": "2026-12-21T14:00Z",
    "waiting_for": "The package cut of 21 Dec (window 14:00-15:00Z); the task's own DO says it is done at the next package cut, and today's package (package:20261220) is already done. Checked by cse_014eaiSbqiJYauYD3nnaCNt2 at 22:40Z on 20 Dec."
-  },
-  {
-   "id": "ACQ-1477",
-   "task": "Verify the corrections to parent-lease-moving-into-care-evanston",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:parent-lease-moving-into-care-evanston:e5e70dc",
-   "priority": 1,
-   "evidence": "commit e5e70dc on claude/guide-renter-lease-moving-into-care (PR #447)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-21T01:41Z"
   }
  ],
  "completed": [
@@ -38618,6 +38603,28 @@
    },
    "done_utc": "2026-12-21T01:41Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1477",
+   "task": "Verify the corrections to parent-lease-moving-into-care-evanston",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-lease-moving-into-care-evanston:e5e70dc",
+   "priority": 1,
+   "evidence": "commit e5e70dc on claude/guide-renter-lease-moving-into-care (PR #447)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-21T01:41Z",
+   "result": "Independent reader agent checked e5e70dc (the one re-corrected sentence on PR #447): quotecheck 7/7 FOUND, 5 pages read; the no-written-lease sentence is now scoped to units the Evanston ordinance covers and says what the page does not cover. Corrections verified. Packet now: publish-ready after corrections, corrections verified; PR #447 ready for the package.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/parent-lease-moving-into-care-evanston.md"
+   },
+   "done_utc": "2026-12-21T01:42Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -38628,7 +38635,7 @@
   "picked": "none worked; no ready tasks",
   "why": "Worked: planned publish and build (+0), one lab look (empty); stopped: no-worthwhile-work; resume: 14:00Z package cut and PJ33 step"
  },
- "last_verified_action": "ACQ-1476 done 2026-12-21T01:41Z: Replaced the no-written-lease sentence with the reader's corrected sentence (scoped to a unit Evanston's ordinance covers; says what the page does not cover) i…",
+ "last_verified_action": "ACQ-1477 done 2026-12-21T01:42Z: Independent reader agent checked e5e70dc (the one re-corrected sentence on PR #447): quotecheck 7/7 FOUND, 5 pages read; the no-written-lease sentence is now s…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -39705,26 +39712,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSegGMGUi6KyzmY28ta",
-   "utc": "2026-12-21T01:41Z",
+   "utc": "2026-12-21T01:42Z",
    "since_utc": "2026-12-21T01:11Z",
    "stock_ready_start": 106,
    "time_s": {
     "planning": 160,
-    "tasks": 1698
+    "tasks": 1758
    },
-   "mark_utc": "2026-12-21T01:41:58Z",
-   "productive_min": 16,
+   "mark_utc": "2026-12-21T01:42:58Z",
+   "productive_min": 18,
    "deliverables": [
     "guide:PR #447 (0c5ca88); drafts fe57760",
     "review_packet:ops/reviews/parent-lease-moving-into-care-evanston.md",
     "correction:a732a86 (PR #447)",
     "verification:ops/reviews/parent-lease-moving-into-care-evanston.md",
-    "correction:e5e70dc (PR #447)"
-   ],
-   "current": {
-    "what": "ACQ-1477",
-    "since_utc": "2026-12-21T01:41Z"
-   }
+    "correction:e5e70dc (PR #447)",
+    "verification:ops/reviews/parent-lease-moving-into-care-evanston.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-20T21:00Z"

@@ -86,3 +86,13 @@ Reopened: the no-written-lease sentence quotes an RLTO-only FAQ answer without l
 Reader: agent in cse_014eaiSegGMGUi6KyzmY28ta
 
 Corrections applied: claude/guide-renter-lease-moving-into-care e5e70dc, 2026-12-21, cse_014eaiSegGMGUi6KyzmY28ta (reader check reopening)
+
+## Reader check 2026-12-21 (e5e70dc)
+
+Independent check of the one sentence commit e5e70dc (branch claude/guide-renter-lease-moving-into-care) changed, read in a fresh clone at /tmp/reader-parent-lease-moving-into-care-evanston (no file changed). quotecheck.py: 7 quotations, 7 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 5 cited pages, 0 unreadable. The commit changes this sentence only (build-guides.py and the rendered _dist page agree); no link was added or changed.
+
+- "If your parent has no written lease and the unit is covered by Evanston's ordinance, the City's frequently asked questions on the ordinance say that "If a landlord accepts rent without a written lease, the lease is assumed to be valid with the terms initially agreed upon, up to a maximum of one year."; the page does not say what applies to a unit the ordinance does not cover." / S4 City of Evanston RLTO page, "Frequently Asked Questions" > "Lease Agreements and Evanston Model Lease" (after "What information must be included in a rental agreement under the RLTO?") > "What happens if a landlord does not provide a written lease to a tenant?": "If a landlord accepts rent without a written lease, the lease is assumed to be valid with the terms initially agreed upon, up to a maximum of one year." Quotation FOUND, word-exact. Same scope: the guide now limits the rule in the same sentence to a unit the Evanston ordinance covers (Evanston, RLTO FAQ), and says plainly that the page is silent on exempt units, which is true (the FAQ answers only for the RLTO). Prior scope defect closed. Style note only, not a defect: the closing ".";" puts a semicolon after the quoted full stop.
+
+Quotations checked: 7. Claims scope-checked: 1. Scope defects: 0. Corrections required: 0.
+Corrections verified
+Reader: agent in cse_014eaiSegGMGUi6KyzmY28ta
