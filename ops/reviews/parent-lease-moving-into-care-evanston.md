@@ -5,7 +5,7 @@ Independent reader review, 21 December 2026. Page as it stands at commit 0c5ca88
 quotecheck.py output: 5 quotations, 5 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 5 cited pages, 0 unreadable. I also fetched all five cited pages myself on 21 December 2026 (ILGA pages through ftp.ilga.gov with the checker's CA bundle; both City of Evanston pages returned 200) and read them whole. The Municode copy of Evanston Title 5, Chapter 3, which the City's RLTO page links, returned a Cloudflare 403 and could not be read.
 
 Sources (as cited):
-- S1 735 ILCS 5/9-213.1 (ftp.ilga.gov). Heading: "Sec. 9-213. 1. Duty of landlord to mitigate damages."
+- S1 735 ILCS 5/9-213.1 (ftp.ilga.gov). Heading: "Sec. 9-213.1. Duty of landlord to mitigate damages."
 - S2 HB5292 Bill Status, 104th GA (ftp.ilga.gov)
 - S3 HB5292 as introduced (ftp.ilga.gov)
 - S4 City of Evanston, RLTO page (rlto_ordinance.php), "Frequently Asked Questions" with sub-headings
@@ -64,3 +64,4 @@ Sources (as cited):
 
 Quotations checked: 5. Claims scope-checked: 18. Scope defects: 1. Corrections required: 3.
 Verdict: publish-ready after corrections (one scope defect in the short-answer description of HB5292, one incorrect "could not find" about re-renting in the City FAQ, and an overstated meta description and card; all five quotations are word-exact and no sources are unreadable).
+Reader: agent in cse_014eaiSegGMGUi6KyzmY28ta

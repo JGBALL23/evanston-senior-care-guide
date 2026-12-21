@@ -613,21 +613,6 @@
    "found_utc": "2026-12-20T22:20Z",
    "not_before_utc": "2026-12-21T14:00Z",
    "waiting_for": "The package cut of 21 Dec (window 14:00-15:00Z); the task's own DO says it is done at the next package cut, and today's package (package:20261220) is already done. Checked by cse_014eaiSbqiJYauYD3nnaCNt2 at 22:40Z on 20 Dec."
-  },
-  {
-   "id": "ACQ-1473",
-   "task": "Review parent-lease-moving-into-care-evanston under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:parent-lease-moving-into-care-evanston",
-   "priority": 1,
-   "evidence": "build commit 0c5ca88 on claude/guide-renter-lease-moving-into-care, PR #447",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/parent-lease-moving-into-care-evanston.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-21T01:29Z"
   }
  ],
  "completed": [
@@ -38530,6 +38515,28 @@
    ],
    "lesson": "doccenter.cityofevanston.org refuses this environment; the RLTO's own text needs another route (a session whose network reaches it) before the guide can state Evanston's early-termination rules.",
    "done_utc": "2026-12-21T01:32Z"
+  },
+  {
+   "id": "ACQ-1473",
+   "task": "Review parent-lease-moving-into-care-evanston under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-lease-moving-into-care-evanston",
+   "priority": 1,
+   "evidence": "build commit 0c5ca88 on claude/guide-renter-lease-moving-into-care, PR #447",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-lease-moving-into-care-evanston.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-21T01:29Z",
+   "result": "Independent reader agent reviewed parent-lease-moving-into-care-evanston at 0c5ca88 (PR #447): quotecheck 5/5 FOUND, 5/5 cited pages readable; 18 claims scope-checked; 1 scope defect (short answer's HB5292 sentence omits the bill's scope: tenant found after signing to need long-term full-time care, leases signed on or after its effective date); wrong 'could not find' (City FAQ does address re-renting, for a tenant ending the lease over repairs); meta description and card overstate 9-213.1 as 're-renting'. Three recommended additions (no-written-lease rule, City rent-assistance contacts, Municode link retry). Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/parent-lease-moving-into-care-evanston.md"
+   },
+   "done_utc": "2026-12-21T01:32Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -38540,7 +38547,7 @@
   "picked": "none worked; no ready tasks",
   "why": "Worked: planned publish and build (+0), one lab look (empty); stopped: no-worthwhile-work; resume: 14:00Z package cut and PJ33 step"
  },
- "last_verified_action": "ACQ-1472 done 2026-12-21T01:32Z: Built parent-lease-moving-into-care-evanston as review PR #447 against main (branch claude/guide-renter-lease-moving-into-care, 0c5ca88, from main d8b03b6). So…",
+ "last_verified_action": "ACQ-1473 done 2026-12-21T01:32Z: Independent reader agent reviewed parent-lease-moving-into-care-evanston at 0c5ca88 (PR #447): quotecheck 5/5 FOUND, 5/5 cited pages readable; 18 claims scope-…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -39622,16 +39629,13 @@
    "stock_ready_start": 106,
    "time_s": {
     "planning": 160,
-    "tasks": 1112
+    "tasks": 1133
    },
-   "mark_utc": "2026-12-21T01:32:12Z",
-   "productive_min": 1,
-   "current": {
-    "what": "ACQ-1473",
-    "since_utc": "2026-12-21T01:29Z"
-   },
+   "mark_utc": "2026-12-21T01:32:33Z",
+   "productive_min": 5,
    "deliverables": [
-    "guide:PR #447 (0c5ca88); drafts fe57760"
+    "guide:PR #447 (0c5ca88); drafts fe57760",
+    "review_packet:ops/reviews/parent-lease-moving-into-care-evanston.md"
    ]
   },
   "monitor": {
