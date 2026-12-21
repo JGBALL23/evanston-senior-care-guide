@@ -613,6 +613,25 @@
    "found_utc": "2026-12-20T22:20Z",
    "not_before_utc": "2026-12-21T14:00Z",
    "waiting_for": "The package cut of 21 Dec (window 14:00-15:00Z); the task's own DO says it is done at the next package cut, and today's package (package:20261220) is already done. Checked by cse_014eaiSbqiJYauYD3nnaCNt2 at 22:40Z on 20 Dec."
+  },
+  {
+   "id": "ACQ-1472",
+   "task": "Build the guide for the DEMAND.md Open topic added by the ESCG worker on 2026-12-18 (open more than 30 hours, routine did not write it; ANNEX build exception (1)): a renting parent in Evanston who must move to assisted living or a nursing home before the lease ends. What Illinois law (735 ILCS 5/9-213.1, landlord's duty to mitigate) and the Evanston Residential Landlord and Tenant Ordinance as in force allow; ending by agreement; what happens if the tenant dies; practical steps and what to ask. General guide, names no community. Its statute and ordinance hosts are outside drafts' citation gate, so it goes as a review pull request against main from claude/<short-name> (precedent ACQ-929, PR #286), DEMAND.md line moved to Done on drafts.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:parent-renter-lease-moving-into-care",
+   "evidence": "DEMAND.md Open on drafts (ACQ-1237, ae34396, 18 Dec 2026): public questions on a family-caregiver forum and a legal Q&A site and search results with no local or official page, read 17 Dec 2026; topic still open at drafts 4303290 on 21 Dec 2026; no guide on main (129 slugs) or drafts mentions a lease.",
+   "expected_tour_acquisition_value": "Answers a blocking question families hit at the exact moment of a move into assisted living (the lease), for Evanston renters, where no local page answers it: qualified visitors at decision stage, with the guide's bridge to the tour form.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Review pull request against main with the guide built by build-guides.py, ROUTINE.md checks passing, quotation checker FOUND for every quotation, every legal claim cited to the statute or ordinance text read this session; independent reader packet at ops/reviews/<slug>.md with counts and verdict; DEMAND.md line moved to Done.",
+   "score": 3.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-21T01:13Z"
   }
  ],
  "completed": [
@@ -39569,14 +39588,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSegGMGUi6KyzmY28ta",
-   "utc": "2026-12-21T01:12Z",
+   "utc": "2026-12-21T01:13Z",
    "since_utc": "2026-12-21T01:11Z",
    "stock_ready_start": 106,
    "time_s": {
-    "planning": 112
+    "planning": 160
    },
-   "mark_utc": "2026-12-21T01:12:52Z",
-   "productive_min": 1
+   "mark_utc": "2026-12-21T01:13:40Z",
+   "productive_min": 1,
+   "current": {
+    "what": "plan:technical",
+    "since_utc": "2026-12-21T01:13Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-20T21:00Z"
@@ -49823,10 +49846,10 @@
     ],
     "owner_open": 2,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-21T00:43Z",
-    "last_plan_result": "21 Dec 00:5xZ: no Search Console read newer than 19 Dec 15:31Z (payload repeats the 16 Dec read, on file). The 22:13Z demand candidates (smoking, cameras, parent wants to leave AL) already have guides on main; DEMAND.md Open holds one routine topic (lease). Build PRs #427 #429 #440 #443 and batch #…",
+    "last_planned_utc": "2026-12-21T01:13Z",
+    "last_plan_result": "DEMAND.md Open at drafts 4303290 holds one worker topic (renter's lease when moving into care, added 18 Dec, >30h, routine cannot build it: statute/ordinance hosts outside drafts' gate). No build task existed (ACQ-1237 only added the topic). Added ACQ-1472 as a review PR against main (precedent ACQ…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSe27BHd1TRNKcGFUWh"
+    "last_plan_run": "cse_014eaiSegGMGUi6KyzmY28ta"
    },
    {
     "id": "publish",
@@ -49906,9 +49929,9 @@
     ],
     "owner_open": 7,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-20T19:13Z",
-    "last_plan_result": "20 Dec 19:2xZ: new evidence since 16:10Z is the deploy of #442 (main d8b03b6). Live sitemap 133 URLs = main's 133; all 133 return 200; the 9 new pages each have a title, a canonical, a link from /guides/ and 3 inbound links. No defect, nothing passes the gate.",
-    "last_plan_run": "cse_014eaiSdFKtmurPEJwu6iarw"
+    "last_planned_utc": "2026-12-21T01:13Z",
+    "last_plan_result": "No new evidence since the 19:2xZ crawl of 20 Dec: main still d8b03b6 (no merge or deploy since #442), so the 133-URL sitemap check stands; nothing passes the gate.",
+    "last_plan_run": "cse_014eaiSegGMGUi6KyzmY28ta"
    },
    {
     "id": "conversion",
@@ -50366,6 +50389,8 @@
    }
   ],
   "log": [
+   "2026-12-21T01:13Z technical +0: No new evidence since the 19:2xZ crawl of 20 Dec: main still d8b03b6 (no merge or deploy since #442), so the 133-URL sitemap check stands; nothing passes the g…",
+   "2026-12-21T01:13Z build +1: DEMAND.md Open at drafts 4303290 holds one worker topic (renter's lease when moving into care, added 18 Dec, >30h, routine cannot build it: statute/ordinance h…",
    "2026-12-21T00:43Z build +0: 21 Dec 00:5xZ: no Search Console read newer than 19 Dec 15:31Z (payload repeats the 16 Dec read, on file). The 22:13Z demand candidates (smoking, cameras, pare…",
    "2026-12-21T00:43Z publish +0: 21 Dec 00:5xZ: drafts head 4303290 (22:25Z); _dist/guides on drafts vs main: the only drafts-only page, parent-home-alone-winter-heat-illinois, has its review …",
    "2026-12-20T23:13Z partnerships +0: Read the lane's evidence 20 Dec 23:22Z: map items (4 act, all with handoffs from Dec 3-17; R14 town senior pages handled via verify-our-line, pool exhausted 20…",
@@ -50403,9 +50428,7 @@
    "2026-12-20T12:26Z distribution +0: 20 Dec 12:3xZ: evidence unchanged since the 02:42Z pass: facebook 34 of 112 qualified visits in 28d; ledger FB-LINK-POSTS exhausted-market; ACQ-848 waits on th…",
    "2026-12-20T12:26Z partnerships +0: 20 Dec 12:3xZ: outcomes 28d (43 org replies, 11 referral visitors; 0 inquiries). Map ACT items D-weak-ties, D-medicare-home-health, D-stephen-ministry and R14 …",
    "2026-12-20T02:42Z distribution +0: Evidence: outcomes 28d (facebook 34 of 112 qualified visits, ledger FB-LINK-POSTS exhausted-market, ACQ-848 waits on supervising session's PJ03 yield call), AC…",
-   "2026-12-20T02:42Z search +0: No Search Console read newer than 19 Dec 15:31Z (the routine payload repeats the 16 Dec read, period 16 Nov-13 Dec). Decision-search map top gaps 1,2,3,5 wait …",
-   "2026-12-20T01:43Z publish +0: 20 Dec 02:00Z: guide dirs drafts (79) vs main (120): 1 drafts-only page, licensed-assisted-living-near-evanston-idph-list, already in open Publish batch #384; …",
-   "2026-12-20T00:53Z search +0: Read the decision-search map (19 Dec read, 302 local impressions) and the search queue: gaps 1,2,3,5 (memory care, AL options, nursing homes, dementia; 222 imp…"
+   "2026-12-20T02:42Z search +0: No Search Console read newer than 19 Dec 15:31Z (the routine payload repeats the 16 Dec read, period 16 Nov-13 Dec). Decision-search map top gaps 1,2,3,5 wait …"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
