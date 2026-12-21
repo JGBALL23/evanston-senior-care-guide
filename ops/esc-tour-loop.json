@@ -39737,18 +39737,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbzFW2FhiZ7gMmqvyp",
-   "utc": "2026-12-21T12:14Z",
+   "utc": "2026-12-21T12:16Z",
    "since_utc": "2026-12-21T12:11Z",
    "stock_ready_start": 106,
-   "productive_min": 1,
+   "productive_min": 2,
    "time_s": {
-    "planning": 150
+    "planning": 150,
+    "lab": 154
    },
-   "mark_utc": "2026-12-21T12:13:30Z",
-   "current": {
-    "what": "plan:search",
-    "since_utc": "2026-12-21T12:13Z"
-   }
+   "mark_utc": "2026-12-21T12:16:04Z",
+   "deliverables": [
+    "lab:assumptions built packet:ops/proposals/holiday-followups-x15b-2026-12-21.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-21T08:57Z"
@@ -71426,10 +71426,10 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-20T16:46Z",
-     "run": "cse_014eaiSeySiWd1VA6hdjC1ZT",
+     "last_utc": "2026-12-21T12:16Z",
+     "run": "cse_014eaiSbzFW2FhiZ7gMmqvyp",
      "project": null,
-     "result": "Lab look, lens assumptions, 20 Dec 2026 (worker cse_014eaiSeySiWd1VA6hdjC1ZT). Assumption taken: 11 with LOCAL-INTENT, \"a line on a page that ranks for local choosing searches is worth more than our own rank\" (if false, the placement work on local pages would be the wrong lever). Look made today outside the repository: web search for six Evanston choosing queries (memory care, assisted living, assisted living cost, nursing home, senior living resources, dementia care; sub-agent read, pages opened). Result: evanstonseniorcareguide.com in none of the six. Page one is directories and operators i…",
+     "result": "LENS assumptions, 21 Dec 2026 (worker cse_014eaiSbzFW2FhiZ7gMmqvyp). Records lens: files and commands read today. ASSUMPTION TAKEN: 17 (with X15): \"A first email or follow-up that OFFERS our page to an organisation is a step toward a family.\" Its failure changes the most work today: 27 holiday follow-ups (16 on Mon 21 Dec, 11 on Tue 22 Dec) close with an offer of the page. WHAT WOULD SHOW IT FALSE: under 3 replies from a person in about 41 holiday follow-ups of 16-18 Dec (X15 stop rule), against 5 of 26 for one-question follow-ups about the recipient's own service. LOOKED (sources read today)…",
      "marker": null
     },
     "operations": {
@@ -71448,6 +71448,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-21T12:16Z",
+     "run": "cse_014eaiSbzFW2FhiZ7gMmqvyp",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/proposals/holiday-followups-x15b-2026-12-21.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "quick": false,
+     "result": "LENS assumptions, 21 Dec 2026 (worker cse_014eaiSbzFW2FhiZ7gMmqvyp). Records lens: files and commands read today. ASSUMPTION TAKEN: 17 (with X15): \"A first email or follow-up that OFFERS our page to an organisation is a step toward a family.\" Its failure changes the most work today: 27 holiday follow-ups (16 on Mon 21 Dec, 11 on Tue 22 Dec) close with an offer of the page. WHAT WOULD SHOW IT FALSE: under 3 replies from a person in about 41 holiday follow-ups of 16-18 Dec (X15 stop rule), against 5 of 26 for one-question follow-ups about the recipient's own service. LOOKED (sources read today): Gmail (guide account) in:sent 16-18 Dec 'holiday' (44 threads, thread message counts), Gmail inbox after 16 Dec from anyone else (19 threads, each sender checked against the follow-up threads); domain mailbox search (readable through this task's own connector: 9 threads since 16 Dec, ids only); ops/state.json actions (42 hol-fu actions, all completed) and outreach.replies_by_version; ops/experiments.md X15 and X01; ops/proposals/holiday-followups-variant-b-2026-12-18.md; ops/proposals/holiday-followups-2026-12-13/14/17.md; disclosure_check.py and similarity_guard.py runs. RESULT: 1 reply from a person in about 41 holiday follow-ups (the Evanston law firm, 17 Dec, already on record). Other replies in the window are to first emails or verify threads (a library, a township, a State representative's office, a village, a city aging office), not to the holiday follow-ups. CANDIDATES WEIGHED: (a) send the 27 as written: rejected by the stop rule; (b) withhold all 27: rejected, the holiday window closes 23 Dec and the one-question form has the better measured rate; (c) change only the closing line to one question about the recipient's own work (the 18 Dec variant B): chosen, one variable changed, so the 21-22 Dec replies read X15 cleanly. Verdict: CHANGE. The offer close is replaced by a question about the recipient's own service for all 27 items (ready texts in ops/proposals/holiday-followups-x15b-2026-12-21.md; 27 PASS disclosure, 0 held by the similarity guard). Read the replies to these 27 at 28 Dec: 3 or more from a person = the question close carries to January follow-ups; fewer = the holiday-page follow-up class is used up for this season. NEW ASSUMPTION NOTICED (added as 22): replies to sends from the domain address land in a mailbox the worker's usual Gmail read does not cover; the task's second Gmail connector reads it (checked today), so monitor and X-reads must search both mailboxes from 21 Dec."
+    },
     {
      "utc": "2026-12-21T03:51Z",
      "run": "cse_014eaiSeeB6cp7xyPEzSUgtu",
@@ -72167,21 +72181,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lab lens model, 18 Dec 2026 (worker cse_014eaiSeZY3PGqYdoQMgbdkF). The first worker pass on the private table (the access works: this RUN signed two rows). SOURCES READ TODAY: the private table's seven rows; ftc.gov Native Advertising guide for businesses; 16 CFR 255.5 and 16 CFR 465.6 (law.cornell.edu); 42 U.S.C. 1320a-7b(b) (law.cornell.edu); ops/state.json replies (counted by kind only); ops/research/pa-104-0666-home-services-referrals-2026-12-13.md. The official Illinois statute site could not be read from this session (two Illinois kickback provisions known from search snippets only, marked unverified in the private row). CANDIDATES WEIGHED: the ways of earning already mapped in the private table; each needs either the owner's employment answer or a lawyer's read before anything is built, and the labelling rules read today apply to every paid form. No new public asset is right before those answers: a funding page or term sheet drafted now would anticipate a decision that is his. Verdict: the private recommendation row now carries the federal labelling and anti-kickback rules in their own words, the unverified Illinois points, and a count of the local businesses among those who answered; the decision waits on the owner (needs-owner). Nothing was built in this repository, by design: the subject's figures and assessments stay in the private table."
-    },
-    {
-     "utc": "2026-12-18T21:18Z",
-     "run": "cse_014eaiSdMeQ3pJxGPh5sBwvH",
-     "lens": "markets",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1357",
-      "task:ACQ-1358"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": false,
-     "result": "Lens markets (own question: families who read another language at home, and staff of local employers). Looked outside the repository this session: ACS 2024 B16004 for Evanston and Skokie (re-read via Census Reporter), state and local translated material, Skokie library and district language pages, six employer and EAP eldercare pages. Candidates: (1) a translated who-to-call page for Skokie's older residents: about 6,066 aged 65+ speak another language, ~1,400 limited English, but spread over many languages with none shown to lead and a general village sheet already in 11 languages; not built: language unnamed, reader per language needed. Next step ACS PUMS by age. (2) Employer staff eldercare pages: only one public page lists outside resources (already emailed 1 Dec); others vendor-only: ledger failed-hypothesis; untested route is the assistance vendors themselves. (3) Compounding read (ACQ-1356): older pages carry ~3x the search impressions per page; supports improving ranked pages over new ones, already the search lane's practice. No new project started: nothing here would reach families within the read window by more than the ongoing projects."
     }
    ],
    "lenses": [
@@ -72332,9 +72331,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 3,
-    "empty_minutes": 1,
-    "last_utc": "2026-12-21T03:51Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-21T12:16Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
