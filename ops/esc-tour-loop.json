@@ -40010,9 +40010,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScHSNEHmGF1NyoyP8y",
-   "utc": "2026-12-21T19:56Z",
+   "utc": "2026-12-21T19:57Z",
    "since_utc": "2026-12-21T19:56Z",
-   "stock_ready_start": 102
+   "stock_ready_start": 102,
+   "current": {
+    "what": "plan:conversion",
+    "since_utc": "2026-12-21T19:57Z"
+   },
+   "time_s": {
+    "planning": 115
+   },
+   "mark_utc": "2026-12-21T19:57:55Z"
   },
   "monitor": {
    "last_utc": "2026-12-21T08:57Z"
@@ -50512,9 +50520,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-21T16:58Z",
-    "last_plan_result": "21 Dec: checked the routine payload's Search Console queries (16 Nov-13 Dec, 170 queries) against the 134 guides on main: every Illinois query family (Medicare and assisted living/nursing home, BAP, FIDE-SNP, advance directive/POA, ombudsman incl. 'illinois assisted living ombudsman' -> illinois-lo…",
-    "last_plan_run": "cse_014eaiSee59djErFHPgTMW6m"
+    "last_planned_utc": "2026-12-21T19:57Z",
+    "last_plan_result": "21 Dec 20:0xZ: fire payload repeats the 16 Dec Search Console read already checked at 16:58Z; checked uncovered-need candidates (dialysis, adult child with developmental disability, low vision) against payload queries and the 134 guides on main: no query evidence for any; LGBTQ, SLP dementia settin…",
+    "last_plan_run": "cse_014eaiScHSNEHmGF1NyoyP8y"
    },
    {
     "id": "search",
@@ -50574,9 +50582,9 @@
     "open_prs": [],
     "owner_open": 3,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-21T02:12Z",
-    "last_plan_result": "Tour form and assessment held by owner word of 16 Dec (ACQ-515, reads 28 Dec); tour-form source tagging waits on owner (ACQ-1009); 28-day read shows 6 tour-form views, 5 assessment starts, 0 inquiries with 5 unreadable days: too few events to justify a new conversion change before the scheduled rea…",
-    "last_plan_run": "cse_014eaiSe2VkLYRwkxcjvyiqv",
+    "last_planned_utc": "2026-12-21T19:57Z",
+    "last_plan_result": "21 Dec 20:0xZ: 28-day read 6 tour-form views, 5 assessment starts, 0 inquiries; tour form and assessment held by owner word of 16 Dec until 25 genuine views (ACQ-515); source tagging waits on owner (ACQ-1009). No defect found; no candidate.",
+    "last_plan_run": "cse_014eaiScHSNEHmGF1NyoyP8y",
     "evidence_before_1218": "Genuine visitors measured at each step (cloud.json metrics and scoreboard). A conversion change waits for 30 genuine visitors at that step; tracking fixes are the exception."
    },
    {
@@ -51018,6 +51026,8 @@
    }
   ],
   "log": [
+   "2026-12-21T19:57Z conversion +0: 21 Dec 20:0xZ: 28-day read 6 tour-form views, 5 assessment starts, 0 inquiries; tour form and assessment held by owner word of 16 Dec until 25 genuine views (A…",
+   "2026-12-21T19:57Z demand +0: 21 Dec 20:0xZ: fire payload repeats the 16 Dec Search Console read already checked at 16:58Z; checked uncovered-need candidates (dialysis, adult child with dev…",
    "2026-12-21T19:28Z distribution +0: 21 Dec 19:4xZ: no new evidence since the 18:58Z pass: no new post read, reply or Search Console read (newest 19-20 Dec; the fire payload repeats the 16 Dec rea…",
    "2026-12-21T19:28Z partnerships +0: 21 Dec 19:4xZ: new evidence since the 18:29Z pass is Gmail (metadata and snippets only): 2 organisation replies to today's 15:58-16:00Z sends, both declines (a…",
    "2026-12-21T18:58Z search +0: 21 Dec 19:0xZ: the fire payload's Search Console read is dated 16 Dec (older than the 19 Dec read on file). Checked its near-page-one pages: care-facility-comp…",
@@ -51055,9 +51065,7 @@
    "2026-12-20T19:43Z partnerships +0: Read the 4 partnerships ACT map items, R14 and the ledger: D-medicare-home-health and the others already worked (emails shipped, replies being read); R14 (town…",
    "2026-12-20T19:13Z technical +0: 20 Dec 19:2xZ: new evidence since 16:10Z is the deploy of #442 (main d8b03b6). Live sitemap 133 URLs = main's 133; all 133 return 200; the 9 new pages each hav…",
    "2026-12-20T18:16Z distribution +0: Ranked second (34 visitors). FB-LINK-POSTS is exhausted-market; the 27-29 Dec slots are ACQ-848, waiting on the supervising session's yes; DIRECTORIES reads 28…",
-   "2026-12-20T18:16Z partnerships +0: Ranked first (11 visitors + 43 org replies). ACT items D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry are from 3-4 Dec and already wor…",
-   "2026-12-20T17:42Z partnerships +0: 20 Dec 17:5xZ: Gmail last 24h (metadata only): 0 organization replies, 0 tour requests; 4 threads = 2 Workspace notices, 1 owner test message, 1 Search Console…",
-   "2026-12-20T17:18Z build +0: 20 Dec 17:4xZ: no new public question or Search Console read since the 16:1xZ pass; build PRs #427 #429 #440 #443 wait on the next cut; DEMAND.md Open has topi…"
+   "2026-12-20T18:16Z partnerships +0: Ranked first (11 visitors + 43 org replies). ACT items D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry are from 3-4 Dec and already wor…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
