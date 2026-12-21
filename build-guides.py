@@ -27434,8 +27434,8 @@ GUIDES = [
         "h1": ("My parent rents in Evanston and has to move into assisted "
                "living or a nursing home before the lease ends. Do we still "
                "owe the rent?"),
-        "desc": ("What Illinois law says about a landlord re-renting after a "
-                 "tenant leaves early, what Evanston's rental ordinance page "
+        "desc": ("What Illinois law says about a landlord's duty to mitigate "
+                 "damages when a tenant leaves early, what Evanston's rental ordinance page "
                  "covers, and who to ask."),
         "intent": "parent renting Evanston moving to assisted living or nursing home break lease rent owed",
         "answer": ("<strong>Moving into care does not, on its own, end a lease "
@@ -27445,11 +27445,13 @@ GUIDES = [
                    "&ldquo;shall take reasonable measures to mitigate the "
                    "damages recoverable against a defaulting lessee&rdquo; "
                    "(735 ILCS 5/9-213.1). A 2026 bill in the Illinois House "
-                   "would have let a tenant who needs long-term, full-time care, "
-                   "or that tenant&rsquo;s legal representative, end a lease on "
-                   "at least 30 days&rsquo; written notice, and would have let "
-                   "the landlord or the estate end it after a tenant&rsquo;s "
-                   "death; its last recorded action, on 27 March 2026, sent it "
+                   "would have let a tenant found, after signing the lease, to "
+                   "need long-term, full-time care, or that tenant&rsquo;s legal "
+                   "representative, end a lease on at least 30 days&rsquo; "
+                   "written notice, and would have let the landlord or the "
+                   "estate end it after a tenant&rsquo;s death, but only for "
+                   "leases signed on or after the bill took effect; its last "
+                   "recorded action, on 27 March 2026, sent it "
                    "back to the House Rules Committee. For a unit covered by "
                    "Evanston&rsquo;s Residential Landlord and Tenant Ordinance, "
                    "the City&rsquo;s own page says a security deposit must be "
@@ -27528,12 +27530,24 @@ GUIDES = [
                 "rights.</p>",
                 "<p>What this guide could not confirm: the City&rsquo;s "
                 "frequently asked questions do not address a tenant who moves "
-                "into care before the lease ends, a tenant&rsquo;s death, or "
-                "re-renting after a tenant leaves early. The full ordinance "
-                "text and the City&rsquo;s summary are kept in the City&rsquo;s "
-                "online document center, which this guide could not open when "
-                "it tried on 21 December 2026, so it does not say what the "
+                "into care before the lease ends or a tenant&rsquo;s death. "
+                "They mention re-renting only for a tenant who ends the lease "
+                "because the landlord did not make repairs within 10 days of "
+                "written notice, saying that tenant &ldquo;may still be "
+                "responsible for rent unless the landlord successfully "
+                "re-rents the unit&rdquo;; the page does not say whether the "
+                "same applies to a tenant who leaves for any other reason. "
+                "The full ordinance text and the City&rsquo;s summary are kept "
+                "in the City&rsquo;s online document center, and the City&rsquo;s "
+                "page also links the chapter of the City Code itself on an "
+                "outside code library; this guide could open neither when it "
+                "tried on 21 December 2026, so it does not say what the "
                 "ordinance itself provides on those points.</p>",
+                "<p>If your parent has no written lease, the City&rsquo;s "
+                "frequently asked questions say that &ldquo;If a landlord "
+                "accepts rent without a written lease, the lease is assumed "
+                "to be valid with the terms initially agreed upon, up to a "
+                "maximum of one year.&rdquo;</p>",
                 "<p>The City says it has contracted the Metropolitan Tenants "
                 "Organization (MTO) and the Lawyers Committee for Better "
                 "Housing (LCBH) for residents and landlords who need help with "
@@ -27579,6 +27593,14 @@ GUIDES = [
                 "the apartment when it is emptied, and give the landlord an "
                 "address for the security deposit.</li>"
                 "</ul>",
+                "<p>If paying the rent still owed is the problem, the "
+                "City&rsquo;s Landlord &amp; Tenant Resources page says rent "
+                "assistance may be available and lists the Suburban Cook "
+                "County Entry Point at (877) 426-6515 and the Connections for "
+                "the Homeless Prevention voicemail at 847-475-7070 ext. 134 "
+                "for City of Evanston, Cook County and State of Illinois rent "
+                "assistance programs; the page does not give the eligibility "
+                "rules, so ask them.</p>",
                 "<p>If someone else is signing for your parent, check they "
                 "have the authority to do so. For timing the move itself, "
                 '<a href="/guides/how-long-to-move-into-assisted-living-illinois/">'
@@ -29901,7 +29923,7 @@ CARDS = {
     "parent-lease-moving-into-care-evanston": (
         "Legal and planning",
         "A parent's Evanston lease and a move into care",
-        "What Illinois law says about a landlord re-renting, a stalled 2026 "
+        "What Illinois law says about a landlord's duty to mitigate damages, a stalled 2026 "
         "bill, and Evanston's deposit rules for a renter moving into care."),
 }
 
