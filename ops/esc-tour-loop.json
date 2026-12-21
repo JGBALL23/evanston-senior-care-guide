@@ -39784,17 +39784,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbV4akrseyjB4zMjko",
-   "utc": "2026-12-21T14:27Z",
+   "utc": "2026-12-21T14:29Z",
    "since_utc": "2026-12-21T14:26Z",
    "stock_ready_start": 106,
-   "current": {
-    "what": "plan:distribution",
-    "since_utc": "2026-12-21T14:27Z"
-   },
    "time_s": {
-    "planning": 95
+    "planning": 95,
+    "lab: nothing found": 96
    },
-   "mark_utc": "2026-12-21T14:27:35Z"
+   "mark_utc": "2026-12-21T14:29:11Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-21T08:57Z"
@@ -71528,14 +71526,26 @@
      "marker": null
     },
     "model": {
-     "last_utc": "2026-12-20T18:16Z",
-     "run": "cse_014eaiSdaiTtN4jMBj3UChRB",
+     "last_utc": "2026-12-21T14:29Z",
+     "run": "cse_014eaiSbV4akrseyjB4zMjko",
      "project": null,
-     "result": "Lab look, lens model (20 Dec 2026, worker cse_014eaiSdaiTtN4jMBj3UChRB). Owner direction of 19 Dec: acquisition first; earning research only when no acquisition work stands. Checked first: queue (27, none ready; every open item waits on a dated read 21-30 Dec, on 1 Jan 2027 or on the owner), ledger (29 entries: 13 running with read dates 21 Dec to 13 Feb, 5 needs-owner), stock (21 and 22 Dec full; every class gave nothing on its last search 13-20 Dec), and the Search Console rows in this run's payload (read of 16 Dec, older than the 19 Dec read on file; its near-page-one pages and local queri…",
+     "result": "Lens model, 21 Dec 2026: the ledger entry MODEL left \"products and services for families\" unexplored. One outside look (web, sub-agent) at ways families pay directly for senior-living help (care managers by the hour, move managers, fee-only advice, paid courses) and at Illinois licensing that could touch it. No demand survey found; no Evanston fee-only advisor with public prices found. Recorded in the private table (row \"Family-paid ways of earning: first look\"); nothing built, because the owner's direction of 19 Dec puts acquisition first and the guide has no inquiries yet. Candidate moves: …",
      "marker": null
     }
    },
    "log": [
+    {
+     "utc": "2026-12-21T14:29Z",
+     "run": "cse_014eaiSbV4akrseyjB4zMjko",
+     "lens": "model",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "quick": true,
+     "result": "Lens model, 21 Dec 2026: the ledger entry MODEL left \"products and services for families\" unexplored. One outside look (web, sub-agent) at ways families pay directly for senior-living help (care managers by the hour, move managers, fee-only advice, paid courses) and at Illinois licensing that could touch it. No demand survey found; no Evanston fee-only advisor with public prices found. Recorded in the private table (row \"Family-paid ways of earning: first look\"); nothing built, because the owner's direction of 19 Dec puts acquisition first and the guide has no inquiries yet. Candidate moves: (1) a family-paid line, reopened after first inquiries: owner-approval and needs-evidence. No test built."
+    },
     {
      "utc": "2026-12-21T14:02Z",
      "run": "cse_014eaiScGdVRgf1eRJBqVwy2",
@@ -72257,18 +72267,6 @@
      "minutes": 1,
      "quick": true,
      "result": "Lens local-seo, 19 Dec 2026 (worker cse_014eaiSdGHBZqMUz6aveKkPA). Question: which local decision query has a first page this site can enter. SOURCES READ TODAY: first results pages for \"memory care Evanston IL\" and \"dementia care Evanston IL\" (web search tool; hosts seen: aplaceformom.com, seniorly.com, caring.com, alzheimers.net, visitingangels.com, cityofevanston.org (Dementia Friendly Evanston resources and initiative pages), assistedlivingmagazine.com, seniorhousingnet.com, memorycarefind.com, care.com, thekey.com, homeinstead.com); the Search Console read in this run's payload (16 Dec, period 16 Nov-13 Dec); ops/research/page-one-local-searches-2026-12-03.md; ops/strategy/F763-sterling-sky-local-seo.md; ledger LOCAL-INTENT; open PRs (#418, #407); DEMAND.md on drafts; pool-check cityofevanston.org. CANDIDATES WEIGHED: (1) Evanston memory/dementia/Alzheimer's cluster: about 90 impressions in 28 days at positions 60-90 (memory care evanston il 15 at 73.1, memory care facilities 10 at 77.2, dementia care 11 at 90.2, alzheimer's care 10 at 85.6). Page one unchanged since 3 Dec: lead-gen directories and home-care franchises, plus the City's Dementia Friendly Evanston pages as the only non-directory result. Our moves already exist: memory care section on /assisted-living-evanston/ (ACQ-219/220), licensed-list retitle to name memory care (PR #418, re-cut of #378, waiting on the owner's merge). A third change before #418 is read would muddy its reading; not built. (2) A link from the City's Dementia Friendly resources page (page one for both queries): already in the operator stock as shipped (pool-check). Nothing new to send. (3) /assisted-living-evanston/ cost queries (assisted living cost evanston il 28 at 73.6): PR #407 pending. Not built. Verdict: empty sprint. The local first page has not moved since 3 Dec and every lever this look found is already built and waits on a merge (#418, #407) or a reply (City page). The next real read is the Search Console read of 23 Dec and the merge of #418."
-    },
-    {
-     "utc": "2026-12-19T00:57Z",
-     "run": "cse_014eaiSbVdJnvMW64ogwy5Pf",
-     "lens": "retrospective",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lens retrospective (records lens), 19 Dec 2026 ~01:00Z. Read today: python3 ops/loopctl.py outcomes --days 28 (112 qualified visitors 21 Nov-18 Dec: facebook 34, search 13, referral 11, other 54; tour-form views 6, checklist opens 2, assessment starts 5, inquiries 0; 262 referral emails, 42 org replies, 2 placements live); python3 ops/loopctl.py ledger (23 entries); planner lanes (owner_wip build 25, search 15); GitHub pulls API (open claude/* PRs by creation date: 26 opened 18 Dec, mostly re-cuts; merged 12 on 16 Dec, 17 on 17 Dec, 6 on 18 Dec); the Search Console read in this session's payload (16 Dec read: clicks per 28 days 2, 8, 13, 22; 5,405 impressions, mostly national Medicare questions). Shape of what worked: things that put the guide where a family already is (town Facebook groups early, 2-1-1 and a State representative's page, an office adapting the Evanston sheet) produced the measured visits; things that worked through volume (first-contact emails, statewide explainers) produced replies and impressions, not visits from local families. Candidates weighed: (1) a hypothesis that merge throughput is the constraint: rejected by the numbers, the owner merged 35 PRs in 16-18 Dec, so shipping is moving; (2) more search PRs from the 16 Dec read: every large gap is already in a pending PR or under a dated read (ACQ-492, #410); no new read until Make sends one; (3) FAMILIES-FAR-AWAY (untested): needs a channel that reaches adult children elsewhere; the ones in reach (Facebook groups, email) are recorded exhausted or failed, and a paid or new-account channel needs the owner; (4) the tour ask (TOUR-ASK): 6 form views in 28 days, the owner's rule of 16 Dec holds changes until 25 views; (5) MODEL: needs-owner, recommendation already complete in the private table. Verdict: empty sprint, said plainly. The next month should read before it builds: PJ14 (24 Dec), PJ31 (26 Dec), PEOPLE-WHOSE-WORK-MOVES (27 Dec), ACQ-492 (28 Dec) and the next Search Console read decide where the operator's slots go; no new strategy today has expected value above those reads."
     }
    ],
    "lenses": [
@@ -72419,9 +72417,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
-    "empty_minutes": 1,
-    "last_utc": "2026-12-21T14:02Z",
+    "empty_streak": 2,
+    "empty_minutes": 2,
+    "last_utc": "2026-12-21T14:29Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
