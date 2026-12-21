@@ -564,19 +564,19 @@
    "found_utc": "2026-12-21T21:03Z"
   },
   {
-   "id": "ACQ-1496",
+   "id": "ACQ-1497",
    "task": "Verify the corrections to niles-who-to-call",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:niles-who-to-call:9d8b4ea",
+   "key": "verify:niles-who-to-call:4bed7c4",
    "priority": 1,
-   "evidence": "Correction commit 9d8b4ea on claude/niles-who-to-call (PR #453), per ops/reviews/niles-who-to-call.md",
+   "evidence": "Correction commit 4bed7c4 on claude/niles-who-to-call (PR #453), per ops/reviews/niles-who-to-call.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-21T23:15Z"
+   "found_utc": "2026-12-21T23:17Z"
   }
  ],
  "completed": [
@@ -39150,6 +39150,28 @@
    },
    "lesson": "quotecheck counts an Anubis bot-check page (HTTP 200) as read; a 'Making sure you're not a bot' title should count as unreadable.",
    "done_utc": "2026-12-21T23:15Z"
+  },
+  {
+   "id": "ACQ-1496",
+   "task": "Verify the corrections to niles-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:niles-who-to-call:9d8b4ea",
+   "priority": 1,
+   "evidence": "Correction commit 9d8b4ea on claude/niles-who-to-call (PR #453), per ops/reviews/niles-who-to-call.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-21T23:15Z",
+   "result": "Second independent reader checked the sentences changed in 9d8b4ea. Removing the Niles Township claims settled all five first-round corrections; the respite, LIHEAP and card changes hold. It reopened two points: a SCOPE DEFECT in the meals sentence ('one of the above programs, not both' covers the pick-up lunch and the Niles Cafe, not Meals on Wheels), and an uncited Niles Township half of 'split between two townships'. Both were fixed in 4bed7c4 (the reader's corrected sentence; the Niles Township FAQ cited again). Checked by verify:niles-who-to-call:4bed7c4.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/niles-who-to-call.md"
+   },
+   "done_utc": "2026-12-21T23:17Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -39160,7 +39182,7 @@
   "picked": "none (plays EMAIL-VERIFY-LINE, ANSWER-TO-PLACEMENT, FB-LINK-POSTS; investigate high-intent-searches; explore channels, search, needs)",
   "why": "Worked the 3 worker plays (verify-line pool 0; answerers covered; FB groups wait on owner), planned 2 lanes +0, investigated high-intent searches (line D card); stopped: no-worthwhile-work; resume: 23 Dec reads"
  },
- "last_verified_action": "ACQ-1495 done 2026-12-21T23:15Z: Independent reader (agent in this session) reviewed niles-who-to-call at eb2dfcc: 27 quotations, 49 claims scope-checked, 0 scope defects, 5 corrections requir…",
+ "last_verified_action": "ACQ-1496 done 2026-12-21T23:17Z: Second independent reader checked the sentences changed in 9d8b4ea. Removing the Niles Township claims settled all five first-round corrections; the respite, L…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -40237,23 +40259,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc9RADPHUfVsnu6i2D",
-   "utc": "2026-12-21T23:15Z",
+   "utc": "2026-12-21T23:17Z",
    "since_utc": "2026-12-21T22:56Z",
    "stock_ready_start": 102,
-   "productive_min": 3,
+   "productive_min": 6,
    "deliverables": [
     "research:investigate-multiply-results (play)",
-    "review_packet:ops/reviews/niles-who-to-call.md"
+    "review_packet:ops/reviews/niles-who-to-call.md",
+    "verification:ops/reviews/niles-who-to-call.md"
    ],
    "time_s": {
     "lab": 953,
     "planning": 72,
-    "tasks": 116
+    "tasks": 273
    },
-   "mark_utc": "2026-12-21T23:15:01Z",
+   "mark_utc": "2026-12-21T23:17:38Z",
    "current": {
-    "what": "ACQ-1496",
-    "since_utc": "2026-12-21T23:15Z"
+    "what": "ACQ-1497",
+    "since_utc": "2026-12-21T23:17Z"
    }
   },
   "monitor": {
