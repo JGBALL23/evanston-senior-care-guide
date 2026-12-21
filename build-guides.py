@@ -1124,6 +1124,28 @@ SRC = {
                  'https://www.nssc.org/programs/adult-protective-services/'),
     "nbpl_home": ('Northbrook Public Library \u2014 Home Delivery Service',
                   'https://www.northbrook.info/home-delivery-service/'),
+    # Niles who-to-call (ESCG worker, 21 Dec 2026): the Village of Niles' own
+    # pages for its own services, Niles Township's and Maine Township's own
+    # pages, and the Niles-Maine District Library's own delivery page, read
+    # that day (owner's rule of 15 Dec 2026 on official sites).
+    "niles_senior_center": ('Village of Niles \u2014 Niles Senior Center',
+                            'https://www.vniles.com/194/Senior-Center'),
+    "niles_senior_services": ('Village of Niles \u2014 Senior Services',
+                              'https://www.vniles.com/197/Senior-Services'),
+    "niles_social": ('Village of Niles \u2014 Social Services',
+                     'https://www.vniles.com/608/Social-Services'),
+    "niles_family": ('Village of Niles \u2014 Niles Family Services',
+                     'https://www.vniles.com/259/Family-Services'),
+    "niles_pantry": ('Village of Niles \u2014 Niles Family Services Food Pantry',
+                     'https://www.vniles.com/1239/Food-Pantry'),
+    "niles_meals": ('Village of Niles \u2014 Meals on Wheels',
+                    'https://www.vniles.com/1408/Meals-on-Wheels'),
+    "niles_bus": ('Village of Niles \u2014 Free Bus',
+                  'https://www.vniles.com/154/Free-Bus'),
+    "niles_abuse": ('Village of Niles Police \u2014 Elderly Abuse',
+                    'https://www.vniles.com/460/Elderly-Abuse'),
+    "nmdl_home": ('Niles-Maine District Library \u2014 Homebound Delivery',
+                  'https://www.nileslibrary.org/home-delivery/'),
     "idoa_ombudsman_regions": ('Illinois Department on Aging — Regional Long-Term Care Ombudsman Program contact list',
                                'https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html'),
     # Who to call in Evanston, 2026-11-29.
@@ -28201,6 +28223,211 @@ GUIDES = [
         ],
         "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
+    {
+        "slug": "niles-who-to-call",
+        "bridge": ("A Niles social worker can line up meals, rides and help at "
+                   "home; the question of what level of care your parent needs "
+                   "now is a separate one."),
+        "reviewed": "2026-12-21",
+        "title": "Who to Call in Niles When a Parent Needs Help",
+        "h1": "Who to call in Niles when an older parent needs help",
+        "desc": ("Public offices for Niles families with an older parent: "
+                 "Niles Family Services, the Senior Center, the townships, "
+                 "the Free Bus and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For a parent who lives in the Village of Niles, the "
+                   "first call is usually the Village&rsquo;s own social services "
+                   "department, Niles Family Services, 847-588-8460, at 999 Civic "
+                   "Center Drive, which the Village says is staffed by "
+                   "professional, licensed social workers.</strong> The Niles "
+                   "Senior Center, in the same building, is on 847-588-8420, "
+                   "Monday to Friday 8:30 a.m. to 5:00 p.m. Niles is split "
+                   "between two townships: Niles Township serves the part east "
+                   "of Harlem Avenue and north of Devon Avenue, and Maine "
+                   "Township&rsquo;s eastern boundary is Harlem Avenue. The "
+                   "Illinois Department on Aging&rsquo;s Senior HelpLine, "
+                   "1-800-252-8966, Monday to Friday 8:30 a.m. to 5:00 p.m., "
+                   "links people 60 and older and their caregivers to local "
+                   "services. For suspected abuse, neglect or exploitation of an "
+                   "older person living in the community, the statewide, 24-hour "
+                   "Adult Protective Services Hotline is 1-866-800-1409; for a "
+                   "parent in a nursing home, the state&rsquo;s line is the "
+                   "Illinois Department of Public Health&rsquo;s Nursing Home "
+                   "Complaint Hotline, 1-800-252-4343."),
+        "sources": srcs("niles_family", "niles_social", "niles_senior_center",
+                        "niles_senior_services", "niles_meals", "niles_bus",
+                        "niles_pantry", "niles_abuse", "nmdl_home",
+                        "niles_twp_faq", "niles_twp_social",
+                        "niles_twp_programs", "niles_twp_pantry", "maine_ga",
+                        "maine_map", "nssc_caregiver", "idoa_helpline",
+                        "idoa_aps_program", "idoa_abuse_reporting",
+                        "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>Niles Family Services.</strong> The Village says "
+                "&ldquo;Niles Family Services is the social services department "
+                "of the Village of Niles.&rdquo; Its social services page, under "
+                "the Senior Center, lists what the social workers can help "
+                "with, including to &ldquo;Obtain in-home support "
+                "services&rdquo;, to &ldquo;Talk with you or your family about "
+                "longrange planning and making those hard decisions&rdquo;, and "
+                "&ldquo;By providing support and information while considering "
+                "nursing home placement&rdquo;. It says to call for an "
+                'appointment: <a href="tel:+18475888460">847-588-8460</a>. The '
+                "office is at 999 Civic Center Drive; the Village gives its "
+                "hours as Monday, Wednesday and Friday 8:30 a.m. to 5:00 p.m., "
+                "Tuesday and Thursday 8:30 a.m. to 8:00 p.m., and Saturday "
+                "8:30 a.m. to 2:00 p.m.</p>",
+                "<p><strong>The Niles Senior Center.</strong> The center&rsquo;s "
+                "Senior Services page lists &ldquo;Benefit Access, Lending "
+                "Closet, Medicare Part D, Property Tax Freeze, SHIP, Wills "
+                "Program&rdquo;, and says applications for RTA reduced fare and "
+                "disabled parking placards are at the front desk. It is at 999 "
+                'Civic Center Drive, <a href="tel:+18475888420">847-588-8420</a>, '
+                "Monday to Friday 8:30 a.m. to 5:00 p.m.</p>",
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+                "<p><strong>Which township.</strong> Asked which communities it "
+                "covers, Niles Township answers that it serves &ldquo;Niles "
+                "(East of Harlem and North of Devon)&rdquo;, among others; its "
+                "Social Services Office is on "
+                '<a href="tel:+18476739300">847-673-9300</a>. Maine Township '
+                "gives its boundaries as Mt. Prospect Avenue on the west, "
+                "Central Road on the north, Harlem Avenue on the east and Devon "
+                "Avenue on the south, and says they include parts of Niles; its "
+                'office is on <a href="tel:+18472972510">847-297-2510</a>. If '
+                "you are not sure which township your parent&rsquo;s address is "
+                "in, ask Niles Family Services.</p>",
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>The Niles Police Department&rsquo;s own page says: &ldquo;To "
+                "report suspected abuse, exploitation or neglect of an older "
+                "person, call the statewide, 24-hour Elder Abuse Hotline at "
+                "1-866-800-1409 or 1-888-206-1327 (TTY).&rdquo; It adds: "
+                "&ldquo;it is not your role to verify that abuse is occurring, "
+                "only to alert others of your suspicions.&rdquo; The Department "
+                "on Aging calls the same number, "
+                '<a href="tel:+18668001409">1-866-800-1409</a>, the Adult '
+                "Protective Services Hotline, and says APS covers &ldquo;adults "
+                "age 60 or older, and adults age 18-59 with disabilities living "
+                "in the community&rdquo;. For a parent who lives in a nursing "
+                "facility, the Department&rsquo;s Report Abuse page says to call "
+                "the Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and "
+                "Family Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in suburban Cook County, the Department&rsquo;s list of "
+                "regional Long-Term Care Ombudsman programs gives Legal Aid "
+                'Chicago, <a href="tel:+18884018200">(888) 401-8200</a>, for '
+                "&ldquo;Suburban Cook County (Except the City of Evanston)&rdquo;.</p>",
+            ]),
+            ("Your parent needs help to keep living at home", [
+                "<p><strong>Meals brought to the door.</strong> The Village&rsquo;s "
+                "Meals on Wheels page says Meals on Wheels Northeastern Illinois "
+                "delivers meals &ldquo;to those who are unable to prepare their "
+                "own food at home&rdquo;, that meals are prepared Monday through "
+                "Saturday, holidays included, and that &ldquo;Meal fees are set "
+                "on a sliding scale based on monthly income.&rdquo; To register, "
+                '<a href="tel:+18473322678">847-332-2678</a>. The same page '
+                "describes a weekday lunch at the Senior Center&rsquo;s Niles "
+                "Cafe with a suggested donation of $2 a meal, and says: "
+                "&ldquo;You will not be denied a meal due to inability to "
+                "pay.&rdquo;</p>",
+                "<p><strong>The Niles Free Bus.</strong> The Village says the "
+                "Free Bus is &ldquo;a courtesy bus system operation within the "
+                "Village of Niles at no charge to riders&rdquo;, running "
+                "&ldquo;continually from 9:30 a.m. to 4:40 p.m. Monday through "
+                "Sunday&rdquo;, and that &ldquo;The buses stop at all major "
+                "shopping centers, public facilities, and within a short "
+                "distance of every residence.&rdquo; It does not run on the "
+                "major holidays the page lists. For schedules, "
+                '<a href="tel:+18475887960">847-588-7960</a>.</p>',
+                "<p><strong>Library books at home.</strong> The Niles-Maine "
+                "District Library says Homebound Delivery &ldquo;is available "
+                "for Niles-Maine cardholders who are unable to come to the "
+                "Library because of a short or long term disability or health "
+                "problem.&rdquo; Outreach staff visit on a four-week delivery "
+                "schedule; to start, fill in the application on the "
+                "library&rsquo;s Homebound Delivery page.</p>",
+                "<p><strong>A break for the family caregiver.</strong> North "
+                "Shore Senior Center offers respite for a family caregiver "
+                "looking after an older adult; among its conditions, the "
+                "person cared for must &ldquo;reside in Evanston, or the "
+                "townships of Maine, New Trier, Niles, or Northfield&rdquo; and "
+                "must be open to one of the center&rsquo;s care coordinators, "
+                "with a comprehensive care coordination assessment in the past "
+                "12 months. The center says respite can be in-home help, adult "
+                "day service for people living with memory loss, or a brief "
+                "stay in a nursing facility. Its Caregiver Support line is "
+                '<a href="tel:+18477846041">847-784-6041</a>, or '
+                "caregiversupport@nssc.org.</p>",
+            ]),
+            ("Money and food", [
+                "<p><strong>The Village food pantry.</strong> The Village says "
+                "the Niles Family Services food pantry &ldquo;is open for Village "
+                "of Niles residents following a brief financial "
+                "assessment.&rdquo; Pick-ups are by appointment, Monday to "
+                'Friday; call <a href="tel:+18475888460">847-588-8460</a>.</p>',
+                "<p><strong>Niles Township.</strong> For a parent in the part of "
+                "Niles inside Niles Township, the township says its Emergency "
+                "Assistance is for &ldquo;a life-threatening circumstance&rdquo;, "
+                "that &ldquo;you must have a 5 day eviction notice from a "
+                "landlord or a disconnection notice from a utility "
+                "company&rdquo;, and that it &ldquo;is available once in a "
+                "12-month period per household.&rdquo; Its General Assistance "
+                "requires applicants to be 18 or older and actively seeking "
+                "employment or social security benefits, so a parent already "
+                "receiving Social Security is unlikely to fit it. The Niles "
+                "Township Food Pantry, 8341 Lockwood Avenue, Skokie, "
+                '<a href="tel:+18479830073">847-983-0073</a>, says it is '
+                "&ldquo;operated for the benefit of Township residents who are "
+                "in need&rdquo;; the township&rsquo;s office is on "
+                '<a href="tel:+18476739300">847-673-9300</a>.</p>',
+                "<p><strong>Maine Township.</strong> For a parent in the part of "
+                "Niles inside Maine Township, the township says its Senior "
+                "Disabled Advocate &ldquo;acts as a clearing house for programs "
+                "sponsored not only by the township, but also by the state, "
+                "county, and local government.&rdquo; It also says &ldquo;A "
+                "trained Senior Health Insurance Program (SHIP) representative "
+                "can answer questions on health insurance benefits and coverage, "
+                "particularly Medicare, Medicare Supplements, and Long Term Care "
+                "Insurance.&rdquo; Its Energy Assistance Program (LIHEAP) "
+                "&ldquo;can help low-income persons with a one-time credit "
+                "toward their winter utility bills&rdquo;. Its General "
+                'Assistance line is <a href="tel:+18472972510">847-297-2510</a>, '
+                "extension 236.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices nearby, see "
+                '<a href="/guides/skokie-who-to-call/">who to call in '
+                'Skokie</a>, <a href="/guides/morton-grove-who-to-call/">who to '
+                'call in Morton Grove</a> and <a href="/guides/glenview-who-to-call/">who '
+                "to call in Glenview</a>. Numbers, hours and rules are as "
+                "printed on each office&rsquo;s own page on 21 December 2026; "
+                "offices can change them, so the sources below link to each "
+                "page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
 ]
 
 
@@ -28548,6 +28775,11 @@ def local_al_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # Niles who-to-call (ESCG worker, 21 Dec 2026).
+    "niles-who-to-call": [
+        "skokie-who-to-call",
+        "illinois-home-delivered-meals",
+        "illinois-elder-abuse-reporting"],
     # Northbrook who-to-call (ESCG worker ACQ-1324, 20 Dec 2026).
     "northbrook-who-to-call": [
         "senior-transportation-evanston",
@@ -28584,8 +28816,11 @@ RELATED = {
     # 19 Dec 2026 (ESCG worker ACQ-1323): Lincolnwood, Skokie's neighbour in
     # Niles Township, replaces the Benefit Access card here (the build's
     # RELATED check confirms that guide keeps its inbound links).
+    # 21 Dec 2026 (ESCG worker): Niles, Skokie's neighbour across the
+    # township line, replaces the Evanston page here (the build's RELATED
+    # check confirms that guide keeps its inbound links).
     "skokie-who-to-call": [
-        "evanston-who-to-call",
+        "niles-who-to-call",
         "lincolnwood-who-to-call",
         "morton-grove-who-to-call"],
     # Glenview who-to-call (ESCG worker ACQ-1307, 19 Dec 2026).
@@ -28596,9 +28831,12 @@ RELATED = {
     # 19 Dec 2026 (ESCG worker ACQ-1307): the Glenview page, next door,
     # replaces illinois-elder-abuse-reporting here (the build's RELATED check
     # confirms that guide keeps its inbound links).
+    # 21 Dec 2026 (ESCG worker): Niles, next door and split between the same
+    # two townships, replaces the Evanston page here (the build's RELATED
+    # check confirms that guide keeps its inbound links).
     "morton-grove-who-to-call": [
         "skokie-who-to-call",
-        "evanston-who-to-call",
+        "niles-who-to-call",
         "glenview-who-to-call"],
     # Rogers Park and West Ridge who-to-call (ESCG worker ACQ-1308, 19 Dec 2026).
     "rogers-park-west-ridge-who-to-call": [
@@ -29833,6 +30071,11 @@ def category_count(cat):
 
 
 CARDS = {
+    "niles-who-to-call": (
+        "Getting oriented",
+        "Who to call in Niles when a parent needs help",
+        "Niles Family Services, the Senior Center, Niles and Maine townships, "
+        "the Free Bus and abuse reporting."),
     "northbrook-who-to-call": (
         "Getting oriented",
         "Who to call in Northbrook when a parent needs help",
@@ -30746,9 +30989,9 @@ SOURCING_BODY = [
         "Administration for Community Living for federal caregiver-program "
         "rules, the Illinois statutes, the City of Evanston, the Village of"
         " Skokie, the Village of Morton Grove, the Village of Wilmette, the"
-        " Village of Glenview, the Village of Lincolnwood, the Village of Northbrook, Niles Township, "
+        " Village of Glenview, the Village of Lincolnwood, the Village of Northbrook, the Village of Niles, Niles Township, "
         "Northfield Township, Maine Township, the Glenview Public Library, "
-        "the Northbrook Public Library and the Housing Authority of Cook County, the City of Chicago for "
+        "the Northbrook Public Library, the Niles-Maine District Library and the Housing Authority of Cook County, the City of Chicago for "
         "its own senior services, North Shore Senior Center for its own "
         "programs and contacts, the Village of Winnetka for its own "
         "services, the U.S. Office of Personnel Management for its own "

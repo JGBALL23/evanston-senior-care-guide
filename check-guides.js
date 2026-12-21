@@ -128,6 +128,12 @@ const PRIMARY_HOSTS = [
   "northbrook.il.us",     // Village of Northbrook programs
   "northfieldtownship.com", // Northfield Township programs
   "northbrook.info",      // Northbrook Public Library's own services
+  // Added 2026-12-21 by the ESCG worker under the same owner's rule of
+  // 15 Dec 2026: each public body's own official site for its own services,
+  // contacts and eligibility. Named under Tests changed in the review pull
+  // request.
+  "vniles.com",           // Village of Niles programs
+  "nileslibrary.org",     // Niles-Maine District Library's own services
   // villageofwinnetka.org added 2026-12-16 by the ESCG worker (ACQ-1191) under
   // the owner's source rule of 15 Dec 2026: a public body's official site cited
   // for its own services (the Fire Department's medication drop-box and sharps
@@ -2429,6 +2435,8 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "northbrook.il.us": "Village of Northbrook",
     "northfieldtownship.com": "Northfield Township",
     "northbrook.info": "Northbrook Public Library",
+    "vniles.com": "Village of Niles",
+    "nileslibrary.org": "Niles-Maine District Library",
     "irs.gov": "Internal Revenue Service",
     "consumerfinance.gov": "Consumer Financial Protection Bureau",
     "hud.gov": "U.S. Department of Housing and Urban Development",
