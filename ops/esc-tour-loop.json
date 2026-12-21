@@ -613,6 +613,24 @@
    "found_utc": "2026-12-20T22:20Z",
    "not_before_utc": "2026-12-21T14:00Z",
    "waiting_for": "The package cut of 21 Dec (window 14:00-15:00Z); the task's own DO says it is done at the next package cut, and today's package (package:20261220) is already done. Checked by cse_014eaiSbqiJYauYD3nnaCNt2 at 22:40Z on 20 Dec."
+  },
+  {
+   "id": "ACQ-1478",
+   "task": "Refresh PR #384 again (GitHub mergeable_state dirty, read 21 Dec 03:5xZ, after package #442 was merged on 20 Dec): in a clone, check out its branch, git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by running python build-guides.py, an append-only collision in build-guides.py by the SOURCES-LIST UNION of ANNEX monitor d; then the checks and a push without force; any other source conflict goes under OUT in the next package. #384 stays out of packages until Joseph answers its line; this only keeps it mergeable.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "key": "refresh-pr:384",
+   "evidence": "gh api pulls/384 21 Dec 03:5xZ: open, mergeable_state dirty (refreshed clean on 20 Dec by ACQ-1439; #442 merged since).",
+   "expected_tour_acquisition_value": "Keeps a built page mergeable so Joseph can ship it with one click once he answers.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "PR #384 shows mergeable_state clean after a non-force push with the checks passing, or the colliding source change is named for OUT in the next package.",
+   "status": "ready",
+   "found_utc": "2026-12-21T03:43Z"
   }
  ],
  "completed": [
@@ -39712,12 +39730,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeeB6cp7xyPEzSUgtu",
-   "utc": "2026-12-21T03:41Z",
+   "utc": "2026-12-21T03:43Z",
    "since_utc": "2026-12-21T03:41Z",
-   "stock_ready_start": 106
+   "stock_ready_start": 106,
+   "current": {
+    "what": "monitor",
+    "since_utc": "2026-12-21T03:42Z"
+   },
+   "time_s": {
+    "monitor": 133
+   },
+   "mark_utc": "2026-12-21T03:43:13Z"
   },
   "monitor": {
-   "last_utc": "2026-12-20T21:00Z"
+   "last_utc": "2026-12-21T03:43Z"
   },
   "sessions": [
    {
