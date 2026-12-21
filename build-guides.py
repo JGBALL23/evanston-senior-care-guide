@@ -28242,9 +28242,8 @@ GUIDES = [
                    "professional, licensed social workers.</strong> The Niles "
                    "Senior Center, in the same building, is on 847-588-8420, "
                    "Monday to Friday 8:30 a.m. to 5:00 p.m. Niles is split "
-                   "between two townships: Niles Township serves the part east "
-                   "of Harlem Avenue and north of Devon Avenue, and Maine "
-                   "Township&rsquo;s eastern boundary is Harlem Avenue. The "
+                   "between two townships: Maine Township, whose eastern "
+                   "boundary is Harlem Avenue, and Niles Township. The "
                    "Illinois Department on Aging&rsquo;s Senior HelpLine, "
                    "1-800-252-8966, Monday to Friday 8:30 a.m. to 5:00 p.m., "
                    "links people 60 and older and their caregivers to local "
@@ -28256,9 +28255,7 @@ GUIDES = [
                    "Complaint Hotline, 1-800-252-4343."),
         "sources": srcs("niles_family", "niles_social", "niles_senior_center",
                         "niles_senior_services", "niles_meals", "niles_bus",
-                        "niles_pantry", "niles_abuse", "nmdl_home",
-                        "niles_twp_faq", "niles_twp_social",
-                        "niles_twp_programs", "niles_twp_pantry", "maine_ga",
+                        "niles_pantry", "niles_abuse", "nmdl_home", "maine_ga",
                         "maine_map", "nssc_caregiver", "idoa_helpline",
                         "idoa_aps_program", "idoa_abuse_reporting",
                         "idoa_ombudsman_regions"),
@@ -28291,17 +28288,15 @@ GUIDES = [
                 "describes it as &ldquo;linking individuals aged 60 and older and "
                 "their caregivers to local resources and support services in "
                 "their communities.&rdquo;</p>",
-                "<p><strong>Which township.</strong> Asked which communities it "
-                "covers, Niles Township answers that it serves &ldquo;Niles "
-                "(East of Harlem and North of Devon)&rdquo;, among others; its "
-                "Social Services Office is on "
-                '<a href="tel:+18476739300">847-673-9300</a>. Maine Township '
+                "<p><strong>Which township.</strong> Maine Township "
                 "gives its boundaries as Mt. Prospect Avenue on the west, "
                 "Central Road on the north, Harlem Avenue on the east and Devon "
                 "Avenue on the south, and says they include parts of Niles; its "
                 'office is on <a href="tel:+18472972510">847-297-2510</a>. If '
                 "you are not sure which township your parent&rsquo;s address is "
-                "in, ask Niles Family Services.</p>",
+                "in, ask Niles Family Services. Niles Township&rsquo;s offices "
+                'are listed on <a href="/guides/skokie-who-to-call/">who to '
+                "call in Skokie</a>.</p>",
             ]),
             ("Your parent may be unsafe, abused, neglected or exploited", [
                 "<p>If someone is in danger right now, call 911 first.</p>",
@@ -28345,7 +28340,9 @@ GUIDES = [
                 "describes a weekday lunch at the Senior Center&rsquo;s Niles "
                 "Cafe with a suggested donation of $2 a meal, and says: "
                 "&ldquo;You will not be denied a meal due to inability to "
-                "pay.&rdquo;</p>",
+                "pay.&rdquo; It also describes a weekly pick-up lunch at the "
+                "Senior Center, and says &ldquo;Participants can only "
+                "participate in one of the above programs, not both.&rdquo;</p>",
                 "<p><strong>The Niles Free Bus.</strong> The Village says the "
                 "Free Bus is &ldquo;a courtesy bus system operation within the "
                 "Village of Niles at no charge to riders&rdquo;, running "
@@ -28364,12 +28361,16 @@ GUIDES = [
                 "library&rsquo;s Homebound Delivery page.</p>",
                 "<p><strong>A break for the family caregiver.</strong> North "
                 "Shore Senior Center offers respite for a family caregiver "
-                "looking after an older adult; among its conditions, the "
-                "person cared for must &ldquo;reside in Evanston, or the "
+                "looking after an older adult. Its conditions: the person cared "
+                "for is 60 or older or has a diagnosis of dementia or another "
+                "degenerative condition, lives with the family caregiver or "
+                "gets significant care from a family member, and must "
+                "&ldquo;reside in Evanston, or the "
                 "townships of Maine, New Trier, Niles, or Northfield&rdquo; and "
                 "must be open to one of the center&rsquo;s care coordinators, "
                 "with a comprehensive care coordination assessment in the past "
-                "12 months. The center says respite can be in-home help, adult "
+                "12 months; and there is some sign of caregiver stress. The "
+                "center says respite can be in-home help, adult "
                 "day service for people living with memory loss, or a brief "
                 "stay in a nursing facility. Its Caregiver Support line is "
                 '<a href="tel:+18477846041">847-784-6041</a>, or '
@@ -28381,21 +28382,6 @@ GUIDES = [
                 "of Niles residents following a brief financial "
                 "assessment.&rdquo; Pick-ups are by appointment, Monday to "
                 'Friday; call <a href="tel:+18475888460">847-588-8460</a>.</p>',
-                "<p><strong>Niles Township.</strong> For a parent in the part of "
-                "Niles inside Niles Township, the township says its Emergency "
-                "Assistance is for &ldquo;a life-threatening circumstance&rdquo;, "
-                "that &ldquo;you must have a 5 day eviction notice from a "
-                "landlord or a disconnection notice from a utility "
-                "company&rdquo;, and that it &ldquo;is available once in a "
-                "12-month period per household.&rdquo; Its General Assistance "
-                "requires applicants to be 18 or older and actively seeking "
-                "employment or social security benefits, so a parent already "
-                "receiving Social Security is unlikely to fit it. The Niles "
-                "Township Food Pantry, 8341 Lockwood Avenue, Skokie, "
-                '<a href="tel:+18479830073">847-983-0073</a>, says it is '
-                "&ldquo;operated for the benefit of Township residents who are "
-                "in need&rdquo;; the township&rsquo;s office is on "
-                '<a href="tel:+18476739300">847-673-9300</a>.</p>',
                 "<p><strong>Maine Township.</strong> For a parent in the part of "
                 "Niles inside Maine Township, the township says its Senior "
                 "Disabled Advocate &ldquo;acts as a clearing house for programs "
@@ -28406,9 +28392,11 @@ GUIDES = [
                 "particularly Medicare, Medicare Supplements, and Long Term Care "
                 "Insurance.&rdquo; Its Energy Assistance Program (LIHEAP) "
                 "&ldquo;can help low-income persons with a one-time credit "
-                "toward their winter utility bills&rdquo;. Its General "
-                'Assistance line is <a href="tel:+18472972510">847-297-2510</a>, '
-                "extension 236.</p>",
+                "toward their winter utility bills&rdquo;, and the township says "
+                "households with at least one member aged 60 or older are "
+                "among those who can apply first. Its General Assistance line "
+                'is <a href="tel:+18472972510">847-297-2510</a>, extension '
+                "236.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>These offices answer the first questions. The slower one, "
@@ -30074,7 +30062,7 @@ CARDS = {
     "niles-who-to-call": (
         "Getting oriented",
         "Who to call in Niles when a parent needs help",
-        "Niles Family Services, the Senior Center, Niles and Maine townships, "
+        "Niles Family Services, the Senior Center, Maine Township, "
         "the Free Bus and abuse reporting."),
     "northbrook-who-to-call": (
         "Getting oriented",
