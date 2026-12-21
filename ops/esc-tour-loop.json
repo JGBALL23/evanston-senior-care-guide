@@ -542,6 +542,25 @@
    "found_utc": "2026-12-21T17:38Z",
    "not_before_utc": "2026-12-23T15:30Z",
    "note": "Waits for PR #452 (same section) to merge or close."
+  },
+  {
+   "id": "ACQ-1486",
+   "task": "REPLY HELP (ANSWER TO PLACEMENT): the State insurance regulator's information desk answered the verify-our-line email em-1218v01 (sent 18 Dec) on 21 Dec 17:27Z, forwarded through its external-review unit and signed by its life-complaints staff, asking for a PDF copy of the guide 'for review so the Department understands what you are providing'. Prepare for the operator: (1) a PDF of the one live page the email named (long-term-care-insurance-assisted-living-illinois), printed from the live site today; (2) a short plain-text reply that says what the guide is (a free website, the one page attached, the address of the whole site), repeats the two questions only if useful, and carries the default line; no commitments, no claims beyond the records. Enter both as one reply_draft item in growth.json ready, with a note that a regulator's complaints unit is asking, so the supervising session decides whether Joseph sees it before it goes.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partnerships:idoi-reply-pdf-1221",
+   "evidence": "Gmail (domain account), thread of em-1218v01: our email of 18 Dec 15:22Z; the Department's answer of 21 Dec 17:27Z (read 21 Dec 18:5xZ by this session); no reply_draft for it in growth.json; no task in the queue mentions it.",
+   "expected_tour_acquisition_value": "A state agency reviewing the guide can lead to a correction confirmed by the regulator or a listing; a slow or no answer risks the thread being read as unexplained. Moves organisation replies and ANSWER-TO-PLACEMENT.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "PDF of the live page and the reply text are in ops/proposals, disclosure_check passes, and one reply_draft item with status ready is in growth.json ready.",
+   "score": 9.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-21T18:29Z"
   }
  ],
  "completed": [
@@ -39982,15 +40001,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSegwnXkaazQuzdkg4d",
-   "utc": "2026-12-21T18:28Z",
+   "utc": "2026-12-21T18:29Z",
    "since_utc": "2026-12-21T18:26Z",
    "stock_ready_start": 102,
    "productive_min": 1,
    "time_s": {
-    "planning": 73,
+    "planning": 140,
     "lab: nothing found": 78
    },
-   "mark_utc": "2026-12-21T18:28:31Z"
+   "mark_utc": "2026-12-21T18:29:38Z",
+   "current": {
+    "what": "plan:partnerships",
+    "since_utc": "2026-12-21T18:29Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-21T08:57Z"
@@ -50588,9 +50611,9 @@
     ],
     "owner_open": 3,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-21T14:58Z",
-    "last_plan_result": "21 Dec 15:0xZ: new evidence after the 14:27Z pass: the Elderwerks listing thread got the organisation's own description and phone line at 14:48Z (Gmail, domain account). One task: compare it with #428 (ACQ-1480). Other ACT items (D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-minist…",
-    "last_plan_run": "cse_014eaiSe2orKRDu5E5otZ9cU"
+    "last_planned_utc": "2026-12-21T18:29Z",
+    "last_plan_result": "21 Dec 18:5xZ: Gmail since the 14:58Z pass: the State insurance regulator's desk answered em-1218v01 asking for a PDF of the guide (task ACQ-1486); one study-group programme declined (a no, nothing to prepare); two first emails of 16:01-16:02Z bounced (the monitor records them). Other ACT items unc…",
+    "last_plan_run": "cse_014eaiSegwnXkaazQuzdkg4d"
    }
   ],
   "outcomes": [
@@ -50997,6 +51020,7 @@
    }
   ],
   "log": [
+   "2026-12-21T18:29Z partnerships +1: 21 Dec 18:5xZ: Gmail since the 14:58Z pass: the State insurance regulator's desk answered em-1218v01 asking for a PDF of the guide (task ACQ-1486); one study-g…",
    "2026-12-21T17:57Z publish +0: Packets marked publish-ready but not live, checked 21 Dec: every one is in an open PR already (line D #432-#438 held for owner, #384, #418) or is a sheet that …",
    "2026-12-21T17:57Z technical +0: Crawl of live sitemap 21 Dec 18:0xZ: 137/137 pages 200; 150 internal href/src targets all 200. No defect, nothing to fix.",
    "2026-12-21T17:38Z build +0: 21 Dec: town-named and topic queries in the 16 Dec payload (memory care/alzheimer's Evanston, advance directive form, estate POA, FIDE-SNP, benefit access) all…",
@@ -51035,8 +51059,7 @@
    "2026-12-20T17:18Z search +0: 20 Dec 17:4xZ: no Search Console read newer than 19 Dec 15:31Z (planned from at 14:28Z and 16:43Z); today's results pages for medicare senior living, fide snp …",
    "2026-12-20T16:43Z search +0: Newest Search Console read is 19 Dec (gsc-2026-12-19-chrome.md, already planned from at 14:28Z); the fire payload carries the older 16 Dec read. Checked the ne…",
    "2026-12-20T16:43Z distribution +0: Read status open_items (none), ledger FB-LINK-POSTS (exhausted-market, reopen on a new town landing or a hook beating the old at +48h: neither present today), …",
-   "2026-12-20T16:10Z build +0: 20 Dec 16:1xZ: since 12:32Z the one new build item (IDHS TTY correction) is done as #443 with reader verification; #427 freed (ACQ-1452). No Search Console rea…",
-   "2026-12-20T16:10Z technical +0: 20 Dec 16:1xZ: new evidence since 12:33Z is the #442 merge (main d8b03b6, 15:30Z). Live sitemap 124 URLs, all 200; main has 133: the 9 new pages 404 live becau…"
+   "2026-12-20T16:10Z build +0: 20 Dec 16:1xZ: since 12:32Z the one new build item (IDHS TTY correction) is done as #443 with reader verification; #427 freed (ACQ-1452). No Search Console rea…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
