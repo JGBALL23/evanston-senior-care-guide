@@ -3835,7 +3835,9 @@ def main():
                     "tried, result, why, unknown, reopen_when; optional hypothesis, unexplored, sources). Read it before a "
                     "look and before a stop statement; write to it when a strategy starts, is read or stops. A PLAY also "
                     "carries volume: {attempt, now, result, ceiling: {what, held_by}, ten_times, next_step + who, or "
-                    "blocked_by, scale_when, stop_when, risks}; after you execute a next step, write the new one."})
+                    "blocked_by, scale_when, stop_when, risks}; after you execute a next step, write the new one. Send only the "
+                    "volume keys you change (the others stay; an empty string clears one): the worker and the supervising "
+                    "session both write here."})
 
     if cmd == "ledger-set":
         if not a.src:
@@ -3856,10 +3858,22 @@ def main():
         if merged_["status"] not in LEDGER_STATUSES:
             fail("status must be one of: " + ", ".join(LEDGER_STATUSES))
         if "volume" in e_:
-            vp_ = volume_problems(e_.get("volume"))
+            ov_ = old_.get("volume") if (old_ and isinstance(old_.get("volume"), dict)) else None
+            if isinstance(e_.get("volume"), dict) and ov_ is not None:
+                # 21 Dec 2026, 22:39Z: two writers (the worker and the supervising session) wrote the same play within
+                # minutes and the later whole object wiped the earlier one's additions. The keys given now replace the
+                # keys held; every other key stays. An empty string clears a key.
+                mv_ = dict(ov_)
+                mv_.update(e_["volume"])
+                merged_["volume"] = mv_
+            vp_ = volume_problems(merged_.get("volume"))
             if vp_:
                 fail("the volume object is incomplete: " + "; ".join(vp_))
+            keys_ = sorted(k_ for k_ in e_["volume"] if k_ not in ("updated_utc", "changes") and (ov_ or {}).get(k_) != e_["volume"][k_])
             merged_["volume"]["updated_utc"] = fmt(now)
+            ch_ = [c_ for c_ in (merged_["volume"].get("changes") or []) if isinstance(c_, dict)]
+            ch_.append({"utc": fmt(now), "by": a.run or holder_ or "supervising session", "keys": keys_})
+            merged_["volume"]["changes"] = ch_[-8:]
             c_ = controller(d)                                  # a play's step that was marked with start play:ID is productive time
             if ((c_.get("lock") or {}).get("current") or {}).get("what") == "play:" + str(merged_.get("id")):
                 end_current(c_, "play:" + str(merged_.get("id")), now)
