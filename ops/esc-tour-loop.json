@@ -542,42 +542,6 @@
    "blocked": "Cause found: #427 prints the IDPH hotline in the form's own format inside a word-for-word quotation (\"800-252-4343\") while the sheet prints \"1-800-252-4343\"; tools/test_who_to_call_pdf.py (PHONE = (?:1-)?\\d{3}-\\d{3}-\\d{4}) compares the strings as written, so the same number reads as missing. The quotation cannot change, so the only fix is to the test (compare digits without a leading 1). That is a gate change: for the supervising session to decide, then a one-line test edit and the suites. #427 left out of the 20 Dec package."
   },
   {
-   "id": "ACQ-1450",
-   "priority": 1,
-   "status": "waiting_on_data",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "recut-pr:429",
-   "task": "Cut pull request #429 again from main so that its verified work can ship (RE-CUT ON MAIN: python3 ops/loopctl.py unshipped prints the method); several are stuck at once: IN A ROW (the method's last part), one branch and one review pull request for all of them",
-   "evidence": "controller/package/out of the cut of 2026-12-20T14:01Z: conflicts with the package in check-guides.js and _dist/sourcing (a gate file, so no union); cut again on main after th…",
-   "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of waiting unmerged; nothing new is researched or written",
-   "executor": "worker (research and preparation only)",
-   "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
-   "found_utc": "2026-12-20T14:27Z",
-   "not_before_utc": "2026-12-21T15:40Z",
-   "waiting_for": "Package PR #442 to merge (open, unmerged at 14:27Z; the package record says #429 and #440 are cut again on main after this merge, since both conflict with it in check-guides.js and _dist/sourcing). Cut both IN A ROW on main once #442 is in main.",
-   "note_recheck": "20 Dec 15:3xZ (cse_014eaiScz7qpJquHY251HH57): recheck: package PR #442 still open and unmerged (also #430, #431), so the condition is not met; postponed 24 h (1st postponement)."
-  },
-  {
-   "id": "ACQ-1451",
-   "priority": 1,
-   "status": "waiting_on_data",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "recut-pr:440",
-   "task": "Cut pull request #440 again from main so that its verified work can ship (RE-CUT ON MAIN: python3 ops/loopctl.py unshipped prints the method); several are stuck at once: IN A ROW (the method's last part), one branch and one review pull request for all of them",
-   "evidence": "controller/package/out of the cut of 2026-12-20T14:01Z: conflicts with the package in check-guides.js and _dist/sourcing (a gate file, so no union); cut again on main after th…",
-   "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of waiting unmerged; nothing new is researched or written",
-   "executor": "worker (research and preparation only)",
-   "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
-   "found_utc": "2026-12-20T14:27Z",
-   "not_before_utc": "2026-12-21T15:40Z",
-   "waiting_for": "Package PR #442 to merge (open, unmerged at 14:27Z; the package record says #429 and #440 are cut again on main after this merge, since both conflict with it in check-guides.js and _dist/sourcing). Cut both IN A ROW on main once #442 is in main.",
-   "note_recheck": "20 Dec 15:3xZ (cse_014eaiScz7qpJquHY251HH57): recheck: package PR #442 still open and unmerged (also #430, #431), so the condition is not met; postponed 24 h (1st postponement)."
-  },
-  {
    "id": "ACQ-1458",
    "task": "LAUNCH CHECKLIST AFTER THE CONTACT CHANGE (owner_decisions 2026-12-20T17:32Z (5)). Once pull requests #444 and #445 are BOTH merged and live, make one small pull request that changes only LAUNCH-CHECKLIST.md, section 'Standing obligations': the hello@ address carries the published notice's promise of a deletion or disclosure answer within 30 days; the Gmail account's older address still receives the tour notifications and must stay monitored for them. Nothing else. If either pull request is closed unmerged, drop this task.",
    "workstream": "technical",
@@ -38650,6 +38614,60 @@
    },
    "lesson": "Each package merge makes #384 dirty in _dist/guides/index.html only; a rebuild clears it.",
    "done_utc": "2026-12-21T03:49Z"
+  },
+  {
+   "id": "ACQ-1450",
+   "priority": 1,
+   "status": "done",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "recut-pr:429",
+   "task": "Cut pull request #429 again from main so that its verified work can ship (RE-CUT ON MAIN: python3 ops/loopctl.py unshipped prints the method); several are stuck at once: IN A ROW (the method's last part), one branch and one review pull request for all of them",
+   "evidence": "controller/package/out of the cut of 2026-12-20T14:01Z: conflicts with the package in check-guides.js and _dist/sourcing (a gate file, so no union); cut again on main after th…",
+   "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of waiting unmerged; nothing new is researched or written",
+   "executor": "worker (research and preparation only)",
+   "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
+   "found_utc": "2026-12-20T14:27Z",
+   "not_before_utc": "2026-12-21T15:40Z",
+   "waiting_for": "Package PR #442 to merge (open, unmerged at 14:27Z; the package record says #429 and #440 are cut again on main after this merge, since both conflict with it in check-guides.js and _dist/sourcing). Cut both IN A ROW on main once #442 is in main.",
+   "note_recheck": "20 Dec 15:3xZ (cse_014eaiScz7qpJquHY251HH57): recheck: package PR #442 still open and unmerged (also #430, #431), so the condition is not met; postponed 24 h (1st postponement).",
+   "note": "21 Dec 12:5xZ: its event is met: #442 merged 20 Dec 15:30Z (main d8b03b67); the 15:40Z date was a placeholder.",
+   "result": "Re-cut row on main d8b03b67: branch claude/recut-row-20261221, review PR #448 (one commit per old PR: 6070b455 for #429, f848f19f for #440). Only list entries took a union (related map, CARDS, PRIMARY_HOSTS/NAMED, the /sourcing/ publishers sentence); no sentence, figure, title or source changed. Checks: build clean (135 URLs), test.js 837/837, check-guides 10512/0, paying_nav 1046494/0, every tools test passes, direct_inquiry_consistency 29/29. Independent reader agent: both built pages byte-identical to the old heads; sourcing sentence adds only the expected publishers ('Re-cut verified: identical text'). #429 and #440 added to controller/package/superseded and removed from out; #448 in build open_prs.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #448"
+   },
+   "sources": "ops/reviews/recut-row-20261221.md",
+   "done_utc": "2026-12-21T12:48Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1451",
+   "priority": 1,
+   "status": "done",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "recut-pr:440",
+   "task": "Cut pull request #440 again from main so that its verified work can ship (RE-CUT ON MAIN: python3 ops/loopctl.py unshipped prints the method); several are stuck at once: IN A ROW (the method's last part), one branch and one review pull request for all of them",
+   "evidence": "controller/package/out of the cut of 2026-12-20T14:01Z: conflicts with the package in check-guides.js and _dist/sourcing (a gate file, so no union); cut again on main after th…",
+   "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of waiting unmerged; nothing new is researched or written",
+   "executor": "worker (research and preparation only)",
+   "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
+   "found_utc": "2026-12-20T14:27Z",
+   "not_before_utc": "2026-12-21T15:40Z",
+   "waiting_for": "Package PR #442 to merge (open, unmerged at 14:27Z; the package record says #429 and #440 are cut again on main after this merge, since both conflict with it in check-guides.js and _dist/sourcing). Cut both IN A ROW on main once #442 is in main.",
+   "note_recheck": "20 Dec 15:3xZ (cse_014eaiScz7qpJquHY251HH57): recheck: package PR #442 still open and unmerged (also #430, #431), so the condition is not met; postponed 24 h (1st postponement).",
+   "note": "21 Dec 12:5xZ: its event is met: #442 merged 20 Dec 15:30Z (main d8b03b67); the 15:40Z date was a placeholder.",
+   "result": "Re-cut row on main d8b03b67: branch claude/recut-row-20261221, review PR #448 (one commit per old PR: 6070b455 for #429, f848f19f for #440). Only list entries took a union (related map, CARDS, PRIMARY_HOSTS/NAMED, the /sourcing/ publishers sentence); no sentence, figure, title or source changed. Checks: build clean (135 URLs), test.js 837/837, check-guides 10512/0, paying_nav 1046494/0, every tools test passes, direct_inquiry_consistency 29/29. Independent reader agent: both built pages byte-identical to the old heads; sourcing sentence adds only the expected publishers ('Re-cut verified: identical text'). #429 and #440 added to controller/package/superseded and removed from out; #448 in build open_prs.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #448"
+   },
+   "sources": "ops/reviews/recut-row-20261221.md",
+   "done_utc": "2026-12-21T12:48Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -38660,7 +38678,7 @@
   "picked": "none from queue; sweep operator-next +0; plan search +0; lab assumptions built packet",
   "why": "Worked: X15 gate read (1 reply in ~41) and 27 holiday follow-ups rewritten to variant B for today's block; stopped: no-worthwhile-work until 13:00Z work; resume: 13:00Z project step"
  },
- "last_verified_action": "ACQ-1478 done 2026-12-21T03:49Z: PR #384 refreshed: merged origin/main (after package #442) into claude/publish-batch-20261217-1, commit 5d5bfdbd, no force. Only conflict was the built _dist/g…",
+ "last_verified_action": "ACQ-1451 done 2026-12-21T12:48Z: Re-cut row on main d8b03b67: branch claude/recut-row-20261221, review PR #448 (one commit per old PR: 6070b455 for #429, f848f19f for #440). Only list entries …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -39737,17 +39755,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScGdVRgf1eRJBqVwy2",
-   "utc": "2026-12-21T12:42Z",
+   "utc": "2026-12-21T12:48Z",
    "since_utc": "2026-12-21T12:41Z",
    "stock_ready_start": 106,
-   "current": {
-    "what": "plan:partnerships",
-    "since_utc": "2026-12-21T12:42Z"
-   },
    "time_s": {
-    "planning": 106
+    "planning": 106,
+    "tasks": 341
    },
-   "mark_utc": "2026-12-21T12:42:46Z"
+   "mark_utc": "2026-12-21T12:48:27Z",
+   "productive_min": 2,
+   "deliverables": [
+    "pr:PR #448",
+    "pr:PR #448"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-21T08:57Z"
@@ -49811,7 +49831,9 @@
     420,
     421,
     422,
-    423
+    423,
+    429,
+    440
    ],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": [],
@@ -49869,14 +49891,6 @@
     {
      "n": 427,
      "why": "with it merged, tools/test_who_to_call_pdf.py fails: the page quotes the IDPH form as 800-252-4343 while the sheet prints 1-800-252-4343, and the test compares the strings as written; fixing it needs a test change (ACQ-1448, supervising session)"
-    },
-    {
-     "n": 429,
-     "why": "conflicts with the package in check-guides.js and _dist/sourcing (a gate file, so no union); cut again on main after this merge"
-    },
-    {
-     "n": 440,
-     "why": "conflicts with the package in check-guides.js and _dist/sourcing (a gate file, so no union); cut again on main after this merge"
     }
    ],
    "previous": {
@@ -50106,7 +50120,8 @@
      429,
      440,
      443,
-     447
+     447,
+     448
     ],
     "owner_open": 3,
     "cooldown_until_utc": "",
