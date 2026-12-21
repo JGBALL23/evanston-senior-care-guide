@@ -39712,15 +39712,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSegGMGUi6KyzmY28ta",
-   "utc": "2026-12-21T01:42Z",
+   "utc": "2026-12-21T01:44Z",
    "since_utc": "2026-12-21T01:11Z",
    "stock_ready_start": 106,
    "time_s": {
-    "planning": 160,
+    "planning": 276,
     "tasks": 1758
    },
-   "mark_utc": "2026-12-21T01:42:58Z",
-   "productive_min": 18,
+   "mark_utc": "2026-12-21T01:44:54Z",
+   "productive_min": 21,
    "deliverables": [
     "guide:PR #447 (0c5ca88); drafts fe57760",
     "review_packet:ops/reviews/parent-lease-moving-into-care-evanston.md",
@@ -50573,9 +50573,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-20T14:02Z",
-    "next_check_utc": "2026-12-21T02:02Z",
-    "last_result": "20 Dec 14:1xZ: evidence unchanged since the 02:3xZ sweep: newest Search Console read is still 19 Dec (ops/research/gsc-2026-12-19-chrome.md, already swept); 08:58Z night monitor recorded only Google landings on existing main guides; cloud.json demand_candidates empty. No candidate with new evidence…",
+    "last_checked_utc": "2026-12-21T01:44Z",
+    "next_check_utc": "2026-12-21T13:44Z",
+    "last_result": "Evidence unchanged since 20 Dec 14:1xZ: newest Search Console read still 19 Dec (already swept); the fire payload carries the 16 Dec read (already swept). DEMAND.md's only open topic (renter's lease) was built this session as PR #447 (ACQ-1472). No new candidate with new evidence.",
     "last_added": 0
    },
    {
@@ -50618,9 +50618,9 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-20T14:07Z",
-    "next_check_utc": "2026-12-21T02:07Z",
-    "last_result": "20 Dec 14:1xZ: main 544adc8 changed 23 guides since the 19 Dec check (25d2e8b); quotecheck on those 23: 19 all FOUND (incl. #425's witness sentence on the advance-directive guide). NOT FOUND rows are all unreadable sources, not source changes: legalaidchicago.org (HTTP 000; 4 rows, advance-directiv…",
+    "last_checked_utc": "2026-12-21T01:44Z",
+    "next_check_utc": "2026-12-21T13:44Z",
+    "last_result": "main d8b03b6 vs 544adc8: 36 guides changed (#442 package). quotecheck on all 36: 27 all FOUND. 9 with NOT FOUND, every one explained by fetching, none by a source change: nilestownshipgov.com now serves a bot-challenge page ('Making sure you're not a bot', 7 KB) that quotecheck counts as READABLE, …",
     "last_added": 0
    },
    {
@@ -50777,6 +50777,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-21T01:44Z asset-gaps +0: Evidence unchanged since 20 Dec 14:1xZ: newest Search Console read still 19 Dec (already swept); the fire payload carries the 16 Dec read (already swept). DEMA…",
+   "2026-12-21T01:44Z live-accuracy +0: main d8b03b6 vs 544adc8: 36 guides changed (#442 package). quotecheck on all 36: 27 all FOUND. 9 with NOT FOUND, every one explained by fetching, none by a sou…",
    "2026-12-21T01:12Z publish-ready +0: Qualifying pages: parent-home-alone-winter-heat-illinois is in open PR #446 (clean, ported from drafts 4303290 = drafts head, unchanged since); idph-list stays…",
    "2026-12-21T01:12Z draft-review +0: drafts 4303290 vs main d8b03b6 (slugs in build-guides.py): two guides not on main. parent-home-alone-winter-heat-illinois has packet (ACQ-1467), corrections ve…",
    "2026-12-21T01:12Z draft-review +0: x",
@@ -50834,9 +50836,7 @@
    "2026-12-17T01:54Z publish-ready +0: 17 Dec: no drafts-only page exists (draft-review, drafts head 07f3938), so none qualifies for a publish batch; worker guides go as review PRs against main, whi…",
    "2026-12-17T01:54Z draft-review +0: 17 Dec: compared slugs in drafts' build-guides.py (head 07f3938) with main's: no guide is on drafts and not on main; nothing to review.",
    "2026-12-16T19:33Z search-console +0: 16 Dec: new Make read (read 19:11Z, period 16 Nov-13 Dec: 5405 impressions, 22 clicks, position 33.0) used the same session by lens search-demand (cse_014eaiSf…",
-   "2026-12-16T17:24Z operator-next +0: Thu 17 Dec email list rewritten in ops/operator/NEXT.md by purpose (section 5 rule): own-line 5, offices and keepers 15, follow-ups 20 (every thread checked in…",
-   "2026-12-16T15:16Z asset-gaps +0: 16 Dec 15:2xZ: five guides were built today (#352, #358, #359, #360, #361); under the CAPACITY addendum a further page idea of the day goes to DEMAND.md, whose…",
-   "2026-12-16T15:16Z demand-questions +0: 16 Dec 15:2xZ: DEMAND.md ## Open on drafts already holds three worker topics (neighbouring-town license list 14 Dec; transportation after driving 16 Dec; after…"
+   "2026-12-16T17:24Z operator-next +0: Thu 17 Dec email list rewritten in ops/operator/NEXT.md by purpose (section 5 rule): own-line 5, offices and keepers 15, follow-ups 20 (every thread checked in…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
