@@ -1440,8 +1440,17 @@ check("the notice says the email also carries the interest",
    The date check below replaces "the notice carries the 15 November 2026 review
    date": the notice changed, so by its own promise the date moved. Each new claim
    is pinned to the code it describes. */
-check("the notice carries the 16 December 2026 review date",
-  priv.indexOf("Last updated: 16 December 2026") !== -1);
+/* 2026-12-20: the owner chose hello@evanstonseniorcareguide.com as the guide's public
+   contact (his words of 20 Dec 2026: "Use hello@evanstonseniorcareguide.com as the
+   public contact address once alias delivery is verified."; a test message to it
+   arrived the same day). The removal address in "Asking to be removed" changed, so
+   by the notice's own promise the date moved: this check replaces "the notice
+   carries the 16 December 2026 review date". Nothing collected, counted or stored
+   changed. The second check pins the new address to the removal section. */
+check("the notice carries the 20 December 2026 review date",
+  priv.indexOf("Last updated: 20 December 2026") !== -1);
+check("the removal section names the guide's own public address",
+  /Asking to be removed[\s\S]{0,400}hello@evanstonseniorcareguide\.com/.test(priv));
 {
   const fsT = require("fs");
   const flatT = priv.replace(/<!--[\s\S]*?-->/g, " ").replace(/\s+/g, " ");
