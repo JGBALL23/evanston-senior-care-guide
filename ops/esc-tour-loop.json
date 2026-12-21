@@ -39118,10 +39118,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-21T20:29Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc payload read 2026-12-16)",
-  "picked": "none",
-  "why": "Worked: plans build +0, technical +0, retrospective lab look empty; stopped: no-worthwhile-work; resume: monitor 20:57Z, reads 22-23 Dec"
+  "utc": "2026-12-21T21:04Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-1487 done, ACQ-1488 done (conflict), ACQ-1489 done, ACQ-1490 done (conflict), ACQ-1491 done (conflict), ACQ-1492 done, ACQ-1493 done, ACQ-1494 waiting_on_data",
+  "why": "Worked: monitor (0 tour requests; package #449 merged and live), after-merge check, 3 PRs refreshed, 3 conflicts named, Elderwerks reply prepared; stopped: no-worthwhile-work; resume: 23 Dec 21:00Z read or new evidence"
  },
  "last_verified_action": "ACQ-1491 done 2026-12-21T21:01Z: #436 not refreshed: SOURCE CONFLICT in build-guides.py, left unresolved by rule. Main (re-cut row #448, ACQ-1400, merged 21 Dec 15:16Z) replaced the related-gu…",
  "last_stop": {
@@ -40198,34 +40198,153 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSedatC6KRT2vWyMZXp",
-   "utc": "2026-12-21T21:03Z",
-   "since_utc": "2026-12-21T20:56Z",
-   "stock_ready_start": 102,
-   "time_s": {
-    "monitor": 176,
-    "tasks": 149,
-    "planning": 114
-   },
-   "mark_utc": "2026-12-21T21:03:19Z",
-   "deliverables": [
-    "verification:PR #449, main da6ff655",
-    "pr:PR #433",
-    "pr:PR #437",
-    "pr:PR #438",
-    "pr:PR #384",
-    "pr:PR #435",
-    "pr:PR #436"
-   ],
-   "current": {
-    "what": "plan:partnerships",
-    "since_utc": "2026-12-21T21:03Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSedatC6KRT2vWyMZXp",
+    "start_utc": "2026-12-21T20:56Z",
+    "end_utc": "2026-12-21T21:04Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "monitor": 3,
+     "tasks": 2,
+     "planning": 2,
+     "lab: nothing found": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 56,
+     "chars": 140311,
+     "status_calls": 2,
+     "status_chars": 46950,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 9
+    },
+    "refused_by": {
+     "start (annex not read)": 7,
+     "close: OPERATOR STOCK is short by 67 the": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "keep",
+      "monitor",
+      "outreach"
+     ],
+     "annex_chars": 28338
+    },
+    "outcome": "Worked: monitor (0 tour requests; package #449 merged and live), after-merge check, 3 PRs refreshed, 3 conflicts named, Elderwerks reply prepared; stopped: no-worthwhile-work; resume: 23 Dec 21:00Z read or new evidence",
+    "done": 7,
+    "changed": 4,
+    "tasks": "ACQ-1487 done, ACQ-1488 done (conflict), ACQ-1489 done, ACQ-1490 done (conflict), ACQ-1491 done (conflict), ACQ-1492 done, ACQ-1493 done, ACQ-1494 waiting_on_data",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-21T23:22Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 2.6,
+    "budget_used_hours_7d": 14.7,
+    "productive_min": 1,
+    "deliverables": [
+     "verification:PR #449, main da6ff655",
+     "pr:PR #433",
+     "pr:PR #437",
+     "pr:PR #438",
+     "pr:PR #384",
+     "pr:PR #435",
+     "pr:PR #436"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "(cse_014eaiSedatC6KRT2vWyMZXp, 21 Dec 2026): the business's binding constraint is still qualified local visitors reaching a tour request (0 genuine tour requests; 28-day read 6 tour-form views). This session's new evidence: package #449 merged and live; 4 org replies (regulator PDF request, already answered by a prepared reply; Elderwerks listing copy, reply prepared, listing waits on decision E); the Wilmette holiday post hol-wil-1221 brought up to 4 Facebook visitors on day one (queued its +48h read, ACQ-1494, ledger updated). Lab look of my own (calendar lens, dated moments in the next 75 days): 2027 Medicare figures are already on the live pages (Part B deductible $292, Part A $1,776), …",
+     "open": {
+      "operator stock": {
+       "basis": "low-value",
+       "why": "34 referral classes are recorded used up (gave nothing 13-21 Dec); first-offer emails are a failed hypothesis (about 1 answer in 20, 1 visit per 50-100 sends); 22 Dec already has 50 and 23 Dec 33, and further sends woul…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "Did one real lab look (calendar lens, recorded with project-discover): every dated moment in the next 75 days already has a live page, a banked post or a dated waiting task; the lab's empty streak was already 6."
+      },
+      "planning": {
+       "basis": "low-value",
+       "why": "Distribution (+1) and partnerships (+0) planned this session on the new evidence; the other six lanes were planned 1-3 hours earlier with 0 survivors and no new evidence has reached them since (the payload's Search Cons…"
+      },
+      "backlog discovery": {
+       "basis": "needs-evidence",
+       "why": "The next real inputs are dated: the hol-wil-1221 +48h read on 23 Dec 21:00Z (ACQ-1494), the next Make read of Search Console, and Joseph's answers on line D and decision E; the dirty PRs 384/435/436 need the owner's lin…"
+      }
+     }
+    },
+    "considered": "monitor a-h done; keep: event waits unchanged (ACQ-848, ACQ-1009, ACQ-1435 still on owner/supervisor); plan: distribution +1 (hol-wil-1221 48h read), partnerships +0 (both new replies covered); build/publish/demand/search/technical/conversion planned 1-3h earlier with 0, no new evidence; lab calendar lens: empty (recorded); stock: low-value over the holidays; dirty PRs 384/435/436 wait on owner (line D)",
+    "resume_when": "23 Dec 21:00Z (hol-wil-1221 +48h read), the 22 Dec 14:00Z package cut, a new Search Console read, an owner answer on line D/E, or a new reply or tour request",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-21T21:04Z",
+      "run": "cse_014eaiSedatC6KRT2vWyMZXp",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "calendar",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "open-field"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 102,
+     "ready_end": 102,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 7,
+     "empty_minutes": 1,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 67 (first day to fill: 2026-12-23)",
+     "project discovery: lens open-field",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSfBMq8bCWKiLMHqJKP",
     "start_utc": "2026-12-21T20:26Z",
@@ -50176,136 +50295,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdGHBZqMUz6aveKkPA",
-    "start_utc": "2026-12-19T01:27Z",
-    "end_utc": "2026-12-19T01:28Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "time_by_kind": {
-     "planning": 1,
-     "lab: nothing found": 1,
-     "close": 1
-    },
-    "helper": {
-     "calls": 22,
-     "chars": 82599,
-     "status_calls": 1,
-     "status_chars": 43654,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 1
-    },
-    "refused_by": {
-     "close: OPERATOR STOCK is short by 44 the": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "keep"
-     ],
-     "annex_chars": 5857
-    },
-    "outcome": "Worked: plans on distribution and search (+0, no new evidence) and a local-seo lab look (page one unchanged; levers wait on PRs #418/#407); stopped: no-worthwhile-work; resume: dated builds 12:00Z",
-    "done": 0,
-    "changed": 3,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-19T02:38Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 5.1,
-    "budget_used_hours_7d": 21.6,
-    "productive_min": 1,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "class": "searched-nothing",
-    "stop": {
-     "reconsidered": "What holds the business back today: 0 inquiries and 6 tour-form views in 28 days from 112 qualified visits (facebook 34, search 13, referral 11); local-intent pages sit at positions 60-90 (16 Dec read) behind lead-gen directories; 40 built pull requests (build 25, search 15) wait on the owner's merge. Weighed this session: planning on distribution and search (no evidence newer than passes made hours earlier), a local-seo look at the Evanston memory and dementia first page (unchanged since 3 Dec; levers already built in PRs #418 and #407; the City's Dementia Friendly page, the one non-directory result, already approached), the ledger's untested GEOGRAPHY and FAMILIES-FAR-AWAY (both feed the …",
-     "open": {
-      "operator stock": {
-       "basis": "needs-evidence",
-       "why": "21 and 22 Dec are full at 50 each; only 23 Dec is short. Every class in the stock was screened between 13 and 18 Dec and gave nothing (STATUS.stock.used_up); screening again needs a new list, route or page that fits, an…"
-      },
-      "project discovery": {
-       "basis": "low-value",
-       "why": "Done once this session (local-seo, recorded empty with sources). The next lens offered (seekers) reads the same records as the 00:57Z retrospective and the 18 Dec markets and model lenses; with about two hours left in t…"
-      },
-      "planning": {
-       "basis": "needs-evidence",
-       "why": "Distribution and search planned +0 this session; the other lanes were planned 12:24Z-21:43Z on 18 Dec from the same evidence (same 16 Dec Search Console read, no new reply or read). Next new evidence: Search Console rea…"
-      },
-      "backlog discovery": {
-       "basis": "needs-evidence",
-       "why": "Covered by the project-discovery look this session; frontier has 991 questions explored and none open, and the fallback avenues would draw on the same Search Console read and pools already worked on 18 Dec."
-      }
-     }
-    },
-    "considered": "plan distribution +0 (no new venue/reply since 21:43Z); plan search +0 (same 16 Dec GSC read as 00:54Z pass); lab local-seo empty (memory/dementia Evanston page one unchanged since 3 Dec; City Dementia Friendly page already in stock as shipped; #418/#407 pending); stock not screened: classes used up 13-18 Dec, 21-22 Dec full; 23 owner_decisions entries (1-17 Dec) without applied text, mostly supervisor-scope, left for the supervising session; Control row flag: procedure length 33727 vs verified core 28860 - tell the supervising session",
-    "resume_when": "2026-12-19T12:00Z dated builds ACQ-1307/1308/1323; Search Console read 23 Dec; owner merge of #418/#407",
-    "sweep_due_left": [],
-    "sessions_24h": 23,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-19T01:28Z",
-      "run": "cse_014eaiSdGHBZqMUz6aveKkPA",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "local-seo",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "seekers"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 106,
-     "ready_end": 106,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 3,
-     "empty_minutes": 1,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "operator stock: short by 44 (first day to fill: 2026-12-23)",
-     "project discovery: lens seekers",
-     "planning: build, publish, demand, technical",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-21T20:29Z",
+   "written_utc": "2026-12-21T21:04Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -71940,10 +71933,10 @@
      "marker": null
     },
     "calendar": {
-     "last_utc": "2026-12-21T03:13Z",
-     "run": "cse_014eaiSbUrBhbEsJyo8UL89G",
+     "last_utc": "2026-12-21T21:04Z",
+     "run": "cse_014eaiSedatC6KRT2vWyMZXp",
      "project": null,
-     "result": "Lens calendar (dated moments in the next 75 days), read 21 Dec 2026. Sources read today: cookcountyassessoril.gov/senior-citizen-exemption and /senior-freeze-exemption; ilaging.illinois.gov/benefitsaccess.html; medicare.gov/basics/costs/medicare-costs and /health-drug-plans/part-d/basics/costs; irs.gov/publications/p502; strategy/calendar; queue. Candidates weighed: 1. 2027 Medicare figures (Part B premium and deductible, Part D out-of-pocket cap and deductible) are now posted on medicare.gov. Already covered by ACQ-1402 (a), which brings every page with 1 Jan figures up to date; its read tim…",
+     "result": "Calendar lens, 21 Dec 2026 (cse_014eaiSedatC6KRT2vWyMZXp). Read: strategy/calendar (12 moments); main da6ff65 _dist/guides (134 guides, grep for 2027 and the Medicare figures); the queue and the last 400 completed tasks for dated keys. Findings: the 1 Jan figures are already on live pages (Part B deductible $283 -> $292, Part A $1,736 -> $1,776, in rehab-hospital-or-nursing-home-rehab-medicare, medicare DME and others); new-year-changes-older-parents-illinois is live and was verified three times (ACQ-1409/1410/1411); Medicare Advantage open enrollment (1 Jan-31 Mar) has a banked post P-JAN-MA…",
      "marker": null
     },
     "assets": {
@@ -72053,6 +72046,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-21T21:04Z",
+     "run": "cse_014eaiSedatC6KRT2vWyMZXp",
+     "lens": "calendar",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Calendar lens, 21 Dec 2026 (cse_014eaiSedatC6KRT2vWyMZXp). Read: strategy/calendar (12 moments); main da6ff65 _dist/guides (134 guides, grep for 2027 and the Medicare figures); the queue and the last 400 completed tasks for dated keys. Findings: the 1 Jan figures are already on live pages (Part B deductible $283 -> $292, Part A $1,736 -> $1,776, in rehab-hospital-or-nursing-home-rehab-medicare, medicare DME and others); new-year-changes-older-parents-illinois is live and was verified three times (ACQ-1409/1410/1411); Medicare Advantage open enrollment (1 Jan-31 Mar) has a banked post P-JAN-MAOEP landing on does-medicare-pay-for-senior-care; tax season waits on IRS 2026-return editions (ACQ-887, 5 Jan); MSP 2027 limits (ACQ-1018, 20 Jan), home-equity limit (ACQ-1050, 4 Jan), reminder date rollover (ACQ-394, 4 Jan) already wait for their data; holiday-visit pages (noticed-changes-in-parent-holiday-visit, tour-assisted-living-holiday-week-evanston) are live and the hol-* post series is running (hol-wil-1221 landed today: ACQ-1494 reads it at +48h); winter-weather posts and the winter-heat guide (merged today) cover December-March. No dated moment in the next 75 days lacks an asset or a plan; no project found."
+    },
     {
      "utc": "2026-12-21T20:28Z",
      "run": "cse_014eaiSfBMq8bCWKiLMHqJKP",
@@ -72778,18 +72783,6 @@
      "minutes": 2,
      "quick": true,
      "result": "Lens competitors, 19 Dec 2026. Question: what changed since 4 Dec (F632) in who meets North Shore families at the point of choosing, and how they reach and earn. Read today (sub-agent, web): three placement-advisor franchises cover the North Shore (one new office in 2026), all 'no cost to families', none states who pays; their route is professionals (a referral-partners pitch to discharge planners) and chamber membership; the Palatine not-for-profit is grant-funded; no Illinois placement-agency law found (not conclusive). Candidates: (a) family page on how free placement services are paid and what to ask: owner decision (touches how the guide earns), recorded in the private table, not built; (b) discharge-planner route: already ledger DISCHARGE, reads 24 and 26 Dec; (c) chamber listings: need the owner (fee, his name). Nothing built. Note: ops/research/lab-competitors-placement-advisors-2026-12-19.md."
-    },
-    {
-     "utc": "2026-12-19T17:13Z",
-     "run": "cse_014eaiSdSdnh2f6vbxP6drrN",
-     "lens": "search-demand",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 1,
-     "quick": true,
-     "result": "Lab look 19 Dec 2026, lens search-demand (cse_014eaiSdSdnh2f6vbxP6drrN). Read first: ledger (LOCAL-INTENT, SEARCH-STATEWIDE, GEOGRAPHY), research on preadmission, estate-recovery, unsafe-driving, bed-hold, incontinence and does-medicare-pay-for-senior-care (all handled today or inside the 28-day rule), and the routine-fire payload, which carries the 16 Dec read (16 Nov-13 Dec) that earlier passes already put through the gate. New look outside the repository: today's results page for the Illinois variant 'does medicare pay for assisted living in illinois' (38 impressions, our position 73). Page one: national directories (caring.com x3, seniorhousingnet, miradorliving), Nolo, Illinois Legal Aid Online (two pages), AARP, an AgingCare forum. No state agency page and no independent local guide. Our existing pages (does-medicare-pay-for-senior-care, illinois-supportive-living-program, assisted-living-cost-illinois) already answer it, including the Supportive Living Program and SHIP. The gap is authority (links), the same 'why' as LOCAL-INTENT; a new or rewritten page would be content the site already has. Verdict: no project, nothing built. What would change it: the 18:55Z read showing this cluster moving, or a placement on a page that ranks for it."
     }
    ],
    "lenses": [
@@ -72940,9 +72933,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 6,
+    "empty_streak": 7,
     "empty_minutes": 1,
-    "last_utc": "2026-12-21T20:28Z",
+    "last_utc": "2026-12-21T21:04Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -77508,5 +77501,5 @@
   },
   "principle_public_before_1218": "This repository is public: no personal information, and nothing about money or business plans beyond the site itself."
  },
- "next_discovery": null
+ "next_discovery": "Next: the 22 Dec 14:00Z package cut; hol-wil-1221 +48h read on 23 Dec 21:00Z (ACQ-1494); PRs #384/#435/#436 have a real source conflict with main (same related-card line on check-illinois-inspection-records) to settle when line D is re-cut. Waiting on Joseph: line D community pages, decision E (Elderwerks #428; reply_draft ready for the operator), A, C, F; the regulator PDF reply is ready for the operator."
 }
