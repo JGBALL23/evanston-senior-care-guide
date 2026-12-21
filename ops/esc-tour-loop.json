@@ -38630,10 +38630,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-21T00:44Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (payload carries the 16 Dec Search Console read, already on file)",
-  "picked": "none worked; no ready tasks",
-  "why": "Worked: planned publish and build (+0), one lab look (empty); stopped: no-worthwhile-work; resume: 14:00Z package cut and PJ33 step"
+  "utc": "2026-12-21T01:46Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
+  "picked": "ACQ-1472 done, ACQ-1473 done, ACQ-1474 done, ACQ-1475 done (reopened), ACQ-1476 done, ACQ-1477 done",
+  "why": "Worked: renter-lease guide built as PR #447, reviewed and corrections verified; 4 sweeps +0; stopped: no-worthwhile-work; resume: 04:00Z night watch, 14:00Z package"
  },
  "last_verified_action": "ACQ-1477 done 2026-12-21T01:42Z: Independent reader agent checked e5e70dc (the one re-corrected sentence on PR #447): quotecheck 7/7 FOUND, 5 pages read; the no-written-lease sentence is now s…",
  "last_stop": {
@@ -39711,31 +39711,155 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSegGMGUi6KyzmY28ta",
-   "utc": "2026-12-21T01:45Z",
-   "since_utc": "2026-12-21T01:11Z",
-   "stock_ready_start": 106,
-   "time_s": {
-    "planning": 276,
-    "tasks": 1758,
-    "lab": 40
-   },
-   "mark_utc": "2026-12-21T01:45:34Z",
-   "productive_min": 22,
-   "deliverables": [
-    "guide:PR #447 (0c5ca88); drafts fe57760",
-    "review_packet:ops/reviews/parent-lease-moving-into-care-evanston.md",
-    "correction:a732a86 (PR #447)",
-    "verification:ops/reviews/parent-lease-moving-into-care-evanston.md",
-    "correction:e5e70dc (PR #447)",
-    "verification:ops/reviews/parent-lease-moving-into-care-evanston.md",
-    "lab:markets built pr:447"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-20T21:00Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSegGMGUi6KyzmY28ta",
+    "start_utc": "2026-12-21T01:11Z",
+    "end_utc": "2026-12-21T01:46Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
+    "time_by_kind": {
+     "planning": 5,
+     "tasks": 29,
+     "lab": 1,
+     "close": 1
+    },
+    "helper": {
+     "calls": 81,
+     "chars": 167367,
+     "status_calls": 2,
+     "status_chars": 47756,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 7
+    },
+    "refused_by": {
+     "start (annex not read)": 3,
+     "close: OPERATOR STOCK is short by 44 the": 3,
+     "close: THE STOP STANDARD owner 18 Dec 2026": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 35006
+    },
+    "outcome": "Worked: renter-lease guide built as PR #447, reviewed and corrections verified; 4 sweeps +0; stopped: no-worthwhile-work; resume: 04:00Z night watch, 14:00Z package",
+    "done": 6,
+    "changed": 9,
+    "tasks": "ACQ-1472 done, ACQ-1473 done, ACQ-1474 done, ACQ-1475 done (reopened), ACQ-1476 done, ACQ-1477 done",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-21T04:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 6.5,
+    "budget_used_hours_7d": 17.3,
+    "productive_min": 22,
+    "deliverables": [
+     "guide:PR #447 (0c5ca88); drafts fe57760",
+     "review_packet:ops/reviews/parent-lease-moving-into-care-evanston.md",
+     "correction:a732a86 (PR #447)",
+     "verification:ops/reviews/parent-lease-moving-into-care-evanston.md",
+     "correction:e5e70dc (PR #447)",
+     "verification:ops/reviews/parent-lease-moving-into-care-evanston.md",
+     "lab:markets built pr:447"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "The constraint today is conversion and local search position (112 qualified visits, 6 tour-form views, 0 inquiries in 28 days; local queries such as 'assisted living evanston il' and 'memory care evanston il' at positions 55-77). The strongest levers there are Line D (#432-#438) and ACQ-1009, both waiting on Joseph. This session built and verified the one evidence-backed new asset that was open (renter's lease guide, PR #447, recorded as a markets lab sprint). The ledger's untested approaches are already in motion: EASIER-LOCAL-SEARCHES is task ACQ-1399 (waiting for pages a normal browser must read, recheck 21 Dec 15:00Z), HOME-CARE-STATE-LIST is ACQ-1401 (waiting for IDPH's flyer, 5 Jan), …",
+     "open": {
+      "operator stock": {
+       "basis": "low-value",
+       "why": "Short 44 for 23 Dec, but every referral class is recorded used up (gave nothing 13-20 Dec), measured yield is about one visitor per 50-100 first-contact sends, and 23 Dec is the eve of the holiday break; re-screening th…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "A markets sprint was recorded this session (built pr:447). The next lens, retrospective, ran twice on 19 Dec on the same data and nothing material has changed since; a third pass would repeat research."
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "Publish, demand, search and conversion were each planned within the last 3 hours (+0) on the same evidence: newest Search Console read 19 Dec, main unchanged at d8b03b6, DEMAND.md Open now empty because its topic was bu…"
+      },
+      "backlog discovery": {
+       "basis": "needs-evidence",
+       "why": "Avenue (i) needs was worked (lease guide); (iv) quality was worked (live-accuracy over 36 changed guides: no source change, only false NOT FOUNDs from a bot-challenge page and hosts that refuse this sandbox); (ii) searc…"
+      }
+     }
+    },
+    "considered": "sweeps draft-review +0, publish-ready +0 (winter guide in #446, idph list in #384), live-accuracy +0 (36 changed guides; NOT FOUNDs from bot-challenge/unreadable hosts), asset-gaps +0 (GSC 19 Dec already swept); plan build +1 (ACQ-1472), technical +0 (main unchanged); lab markets built pr:447; other lanes planned within 3h on same evidence; stock short 44 but all classes used up; event waits ACQ-848, 1009, 1435 on Joseph",
+    "resume_when": "night watch 2026-12-21T04:00Z; package cut 14:00Z; new Search Console read 23 Dec; Joseph's answers on line D, ACQ-1009, ACQ-1435",
+    "sweep_due_left": [],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-21T01:46Z",
+      "run": "cse_014eaiSegGMGUi6KyzmY28ta",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "markets",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "retrospective"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 106,
+     "ready_end": 106,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "pr:447"
+     ]
+    },
+    "next_work": [
+     "operator stock: short by 44 (first day to fill: 2026-12-23)",
+     "project discovery: lens retrospective",
+     "planning: publish, demand, search, conversion",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSe27BHd1TRNKcGFUWh",
     "start_utc": "2026-12-21T00:42Z",
@@ -49491,131 +49615,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdKtjaq8JfaJoN9rkv",
-    "start_utc": "2026-12-18T02:26Z",
-    "end_utc": "2026-12-18T02:42Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16T19:11Z)",
-    "time_by_kind": {
-     "planning": 11,
-     "close": 5
-    },
-    "helper": {
-     "calls": 40,
-     "chars": 96628,
-     "status_calls": 3,
-     "status_chars": 58956,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 4
-    },
-    "refused_by": {
-     "project-discover: An empty sprint is the record of": 4
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "fallback",
-      "keep",
-      "outreach"
-     ],
-     "annex_chars": 15665
-    },
-    "outcome": "Worked: planned distribution and partnerships (+0, outlets full), swept asset-gaps and live-accuracy (+0; quotecheck --all on main bded404 clean), calendar lab look found the Wilmette PL caregiver-finances program 20 Jan (recorded on the calendar); stopped: no-worthwhile-work; resume: new Search Console read, owner answers on ACQ-848/1009, or 12:00Z window",
-    "done": 0,
-    "changed": 6,
-    "tasks": "none (no ready tasks; ACQ-848, ACQ-1009 waiting_on_owner)",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-18T04:00Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 6.5,
-    "budget_used_hours_7d": 24.1,
-    "productive_min": 3,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "plan distribution +0 (36 post texts booked into Jan, ACQ-848 waits on PJ03 verdict, no NWS alert); plan partnerships +0 (ACT items have handoffs, stock 146/150, every referral class used up 13-18 Dec); sweep asset-gaps +0 (same GSC read of 16 Dec, every query cluster has a live guide); sweep live-accuracy +0 (main moved; quotecheck --all clean; legalaidchicago quotations confirmed by fetch); IRS Pub 502 still 2025 (ACQ-887 waits to 21 Dec); lab calendar: library calendars of Wilmette, Northbrook, Highland Park, Evanston, Glenview, Lake Forest read for 4 Jan-28 Feb; one family-caregiver program found (recorded), Medicare seminars rejected; stock short 7 for 22 Dec but all classes used up; se…",
-    "resume_when": "a new Search Console read from Make, an answer on ACQ-848 or ACQ-1009, the 12:00Z window open (ACQ-1303, ACQ-1307, sweeps seasonal and page-ladder), or the 04:00Z night watch",
-    "sweep_due_left": [],
-    "sessions_24h": 26,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-18T02:42Z",
-      "run": "cse_014eaiSdKtjaq8JfaJoN9rkv",
-      "explorations": 0,
-      "avenue_classes": [],
-      "tasks_added": 0,
-      "skipped": "the calendar lab look was done (two sub-agent passes plus six library calendars read by the worker) but project-discover refused it at 2 minutes of measured time against a 10-minute floor; the sessio…",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "calendar"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 146,
-     "ready_end": 146,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "operator stock: short by 7 (first day to fill: 2026-12-22)",
-     "project discovery: lens calendar",
-     "planning: build, publish, demand, search",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-21T00:44Z",
+   "written_utc": "2026-12-21T01:46Z",
    "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-21T01:30Z",
-     "what": "sweep angle draft-review"
-    },
-    {
-     "utc": "2026-12-21T01:30Z",
-     "what": "sweep angle publish-ready"
-    },
-    {
-     "utc": "2026-12-21T02:02Z",
-     "what": "sweep angle asset-gaps"
-    },
-    {
-     "utc": "2026-12-21T02:07Z",
-     "what": "sweep angle live-accuracy"
-    },
     {
      "utc": "2026-12-21T04:00Z",
      "what": "night watch: monitoring pass"
@@ -49623,6 +49628,22 @@
     {
      "utc": "2026-12-21T08:26Z",
      "what": "sweep angle operator-next"
+    },
+    {
+     "utc": "2026-12-21T09:00Z",
+     "what": "monitor"
+    },
+    {
+     "utc": "2026-12-21T12:00Z",
+     "what": "operating window opens"
+    },
+    {
+     "utc": "2026-12-21T13:00Z",
+     "what": "project step"
+    },
+    {
+     "utc": "2026-12-21T13:12Z",
+     "what": "sweep angle draft-review"
     }
    ]
   },
@@ -49774,7 +49795,7 @@
    "merged_utc": "2026-12-20T15:30Z",
    "released_1220": "#444 (hello@ as the public contact in every page footer and on the sourcing page) left the excluded list at 2026-12-20T22:20Z: gates 1 (19:27Z), 2 (19:42Z) and 5 (17:35:47Z) of ops/operator/sender-transition.md are recorded as passed (owner_decisions 2026-12-20T16:43Z). It goes into the next cut (queue task with the key package-444-hello-20261220). #445 (the privacy notice's removal address; the audit's branch claude/privacy-contact-hello) is released by the same gates (owner_decisions 2026-12-20T17:32Z) but STAYS ON THE EXCLUDED LIST so that no cut carries it: the supervising session merges it as its own pull request right after the package of 21 Dec, in the same publish. #445's head is 963d312c since 2026-12-20T22:24Z: one commit of the supervising session, in which the dated note in the page's source says 'the earlier Gmail address' instead of spelling it; the visible notice is unchanged, staged/privacy.html and _dist/privacy.html are byte-identical and node test.js passes 838 of 838. A 'hold 445' of the owner, or #445 closed by him, before the day block of 21 Dec stops the merge."
   },
-  "next_discovery": "Next: sweeps draft-review and publish-ready 21 Dec 01:30Z; X15 holiday follow-up read 13:00Z; package cut 14:00Z and PJ33 step from 14:00Z; re-cuts ACQ-1450/1451 and ACQ-1390/1402/1458 from 15:40Z; Search Console reads 23 and 30 Dec. Waiting on Joseph: ACQ-848 (via supervisor), ACQ-1009, ACQ-1435, held PRs #428, #418 and #432-#438.",
+  "next_discovery": "Next: night watch 04:00Z; package cut 14:00Z (PR #447, renter lease guide, verified, joins it); rechecks from 15:00Z (ACQ-887, 1390, 1399, 1402, 1450, 1451, 1458); Search Console read 23 Dec. Waiting on Joseph: line D (#418, #432-#438), ACQ-848, 1009, 1435. For the supervising session: quotecheck counts the Niles Township bot-challenge page as readable (false NOT FOUND rows), and the Control row warning field reads 33727 vs 28860 (v5.3 is 33727 per its own record).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
