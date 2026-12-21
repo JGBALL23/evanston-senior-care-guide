@@ -535,24 +535,6 @@
    "done_when": "the checklist says which address carries which duty, after both are live",
    "found_utc": "2026-12-20T17:47Z",
    "note": "21 Dec 15:3xZ recheck (1st postponement): #444 and #445 merged 21 Dec 15:16Z/15:21Z but not live yet (ops/live.json main d8b03b6 of 20 Dec; live privacy page still shows the older address)."
-  },
-  {
-   "id": "ACQ-1481",
-   "task": "Derive the publishers' sentence on /sourcing/ and check-guides.js NAMED from one host record each (places 1 and 2 of ops/improve/proposals/2026-12-19-shared-lists-collisions.md), so a pull request that adds a source host edits only its own record. Byte-for-byte _dist proof, PRIMARY_HOSTS stays by hand, every changed test under Tests changed; the same two-branch rehearsal as PR #450.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "tool:build-shared-lists-publishers",
-   "priority": 3,
-   "evidence": "PR #450 (21 Dec 2026) derived place 7 and proved the method (rehearsal: conflict on main, clean with the change). The publishers' sentence collided in #400, #405, #406, #417, #420, #421, #422 (package #424, 19 Dec).",
-   "expected_tour_acquisition_value": "new-source guides reach families the day they are verified instead of after a second cut",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (review pull request); the supervising session merges with the package",
-   "done_when": "review PR against main: _dist byte for byte unchanged, all suites pass, rehearsal of two new-host branches merging clean recorded in the body",
-   "status": "ready",
-   "found_utc": "2026-12-21T15:30Z"
   }
  ],
  "completed": [
@@ -38766,6 +38748,39 @@
    "lesson": "A figures_except flag already existed on every guide that needed it, so the test could read the generator the same way it reads SLUGS; the derived set equalled the typed one before any change.",
    "done_utc": "2026-12-21T15:30Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1481",
+   "task": "Derive the publishers' sentence on /sourcing/ and check-guides.js NAMED from one host record each (places 1 and 2 of ops/improve/proposals/2026-12-19-shared-lists-collisions.md), so a pull request that adds a source host edits only its own record. Byte-for-byte _dist proof, PRIMARY_HOSTS stays by hand, every changed test under Tests changed; the same two-branch rehearsal as PR #450.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "tool:build-shared-lists-publishers",
+   "priority": 3,
+   "evidence": "PR #450 (21 Dec 2026) derived place 7 and proved the method (rehearsal: conflict on main, clean with the change). The publishers' sentence collided in #400, #405, #406, #417, #420, #421, #422 (package #424, 19 Dec).",
+   "expected_tour_acquisition_value": "new-source guides reach families the day they are verified instead of after a second cut",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (review pull request); the supervising session merges with the package",
+   "done_when": "review PR against main: _dist byte for byte unchanged, all suites pass, rehearsal of two new-host branches merging clean recorded in the body",
+   "status": "dropped",
+   "found_utc": "2026-12-21T15:30Z",
+   "result": "Dropped on evidence, 21 Dec 2026. Read main da6ff65: a new-host pull request edits three shared places: the publishers' sentence (SOURCING_BODY in build-guides.py), the NAMED map and PRIMARY_HOSTS (check-guides.js lines 52+, one host per line, new hosts appended at the end with a dated comment). PRIMARY_HOSTS stays by hand by choice (the source gate is the owner-visible decision, proposal place 3), so two new-host branches would still both append there and conflict even with the sentence and NAMED derived: the done_when (two new-host branches merging clean) cannot be met without reordering the gate list. New-host PRs are also rarer than new-guide PRs. The stacking proposal (ops/improve/proposals/stack-list-touching-prs-2026-12-19.md) already covers them at no code cost. Reopen if the owner or supervising session asks for PRIMARY_HOSTS to be kept in sorted order.",
+   "verdicts": [
+    "DROP: derived sentence+NAMED alone gives no clean merge; PRIMARY_HOSTS stays by hand"
+   ],
+   "sources": [
+    "check-guides.js lines 52-120 and 2408-2447 at da6ff65",
+    "build-guides.py SOURCING_BODY at 30718"
+   ],
+   "lesson": "Check every shared place a kind of pull request touches before deriving some of them: one kept-by-hand line is enough to keep the conflict.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "ACQ-1481"
+   },
+   "done_utc": "2026-12-21T15:34Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -38776,7 +38791,7 @@
   "picked": "ACQ-1480 done",
   "why": "Worked: the Elderwerks reply of 21 Dec confirms PR #428's listing text and number (ACQ-1480); stopped: no-worthwhile-work; resume: 15:40Z rechecks, a new Search Console read, a reply or Joseph's answer on line E"
  },
- "last_verified_action": "ACQ-1390 done 2026-12-21T15:30Z: Part 2, place 7 of the 19 Dec survey: review PR #450 (branch claude/derive-footnote-exceptions, 6e73b81, cut from main da6ff65 after #426 merged). check-guides…",
+ "last_verified_action": "ACQ-1481 dropped 2026-12-21T15:34Z: Dropped on evidence, 21 Dec 2026. Read main da6ff65: a new-host pull request edits three shared places: the publishers' sentence (SOURCING_BODY in build-guides…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -39857,14 +39872,15 @@
    "since_utc": "2026-12-21T15:27Z",
    "stock_ready_start": 106,
    "time_s": {
-    "tasks": 379,
+    "tasks": 416,
     "lab": 54
    },
-   "mark_utc": "2026-12-21T15:34:13Z",
-   "productive_min": 4,
+   "mark_utc": "2026-12-21T15:34:50Z",
+   "productive_min": 5,
    "deliverables": [
     "pr:450",
-    "lab:partners built task:ACQ-1402"
+    "lab:partners built task:ACQ-1402",
+    "verdict:ACQ-1481"
    ]
   },
   "monitor": {
