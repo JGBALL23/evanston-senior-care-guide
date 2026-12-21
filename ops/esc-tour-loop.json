@@ -542,6 +542,132 @@
    "found_utc": "2026-12-21T17:38Z",
    "not_before_utc": "2026-12-23T15:30Z",
    "note": "Waits for PR #452 (same section) to merge or close."
+  },
+  {
+   "id": "ACQ-1487",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "found_utc": "2026-12-21T21:05Z",
+   "key": "after-merge:449",
+   "task": "Sort out what package #449 contained (merged 21 Dec 15:16Z with #443 #444 #446 #447 #448; #445 merged 15:21Z; live.json shows main da6ff655 published 15:34Z): confirm each contained PR is closed/merged, nothing left open from the package, the publish lane's open_prs is clean, and spot-check that one page the package added or changed is live and matches main's _dist.",
+   "evidence": "gh api pulls/449 merged_at 2026-12-21T15:16:49Z; ops/live.json main da6ff655 published 2026-12-21T15:34Z",
+   "expected_tour_acquisition_value": "confirms the shipped pages are live, so the next cut starts from a clean state",
+   "done_when": "every PR in controller/package/contains is merged or listed as superseded, and one changed page is confirmed live",
+   "status": "ready"
+  },
+  {
+   "id": "ACQ-1488",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "found_utc": "2026-12-21T21:05Z",
+   "key": "refresh-pr:384",
+   "task": "Refresh pull request #384 (mergeable_state dirty at the 21 Dec 20:57Z monitor, after package #449 and #445 merged 21 Dec 15:16-15:21Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the sources-list union rule applies to build-guides.py where both sides only add whole entries; any other source conflict is not resolved: it goes under OUT in the next package naming the two colliding changes. The PR stays held for the owner as before.",
+   "evidence": "gh api pulls/384 mergeable_state dirty, 2026-12-21T20:57Z monitor (cse_014eaiSedatC6KRT2vWyMZXp)",
+   "expected_tour_acquisition_value": "keeps a page the owner is deciding on mergeable, so his yes ships it the same day",
+   "done_when": "GitHub shows #384 mergeable (clean or unstable) with every suite passing, or its source conflict named under OUT in the next package",
+   "status": "ready"
+  },
+  {
+   "id": "ACQ-1489",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "found_utc": "2026-12-21T21:05Z",
+   "key": "refresh-pr:433",
+   "task": "Refresh pull request #433 (mergeable_state dirty at the 21 Dec 20:57Z monitor, after package #449 and #445 merged 21 Dec 15:16-15:21Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the sources-list union rule applies to build-guides.py where both sides only add whole entries; any other source conflict is not resolved: it goes under OUT in the next package naming the two colliding changes. The PR stays held for the owner as before.",
+   "evidence": "gh api pulls/433 mergeable_state dirty, 2026-12-21T20:57Z monitor (cse_014eaiSedatC6KRT2vWyMZXp)",
+   "expected_tour_acquisition_value": "keeps a page the owner is deciding on mergeable, so his yes ships it the same day",
+   "done_when": "GitHub shows #433 mergeable (clean or unstable) with every suite passing, or its source conflict named under OUT in the next package",
+   "status": "ready"
+  },
+  {
+   "id": "ACQ-1490",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "found_utc": "2026-12-21T21:05Z",
+   "key": "refresh-pr:435",
+   "task": "Refresh pull request #435 (mergeable_state dirty at the 21 Dec 20:57Z monitor, after package #449 and #445 merged 21 Dec 15:16-15:21Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the sources-list union rule applies to build-guides.py where both sides only add whole entries; any other source conflict is not resolved: it goes under OUT in the next package naming the two colliding changes. The PR stays held for the owner as before.",
+   "evidence": "gh api pulls/435 mergeable_state dirty, 2026-12-21T20:57Z monitor (cse_014eaiSedatC6KRT2vWyMZXp)",
+   "expected_tour_acquisition_value": "keeps a page the owner is deciding on mergeable, so his yes ships it the same day",
+   "done_when": "GitHub shows #435 mergeable (clean or unstable) with every suite passing, or its source conflict named under OUT in the next package",
+   "status": "ready"
+  },
+  {
+   "id": "ACQ-1491",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "found_utc": "2026-12-21T21:05Z",
+   "key": "refresh-pr:436",
+   "task": "Refresh pull request #436 (mergeable_state dirty at the 21 Dec 20:57Z monitor, after package #449 and #445 merged 21 Dec 15:16-15:21Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the sources-list union rule applies to build-guides.py where both sides only add whole entries; any other source conflict is not resolved: it goes under OUT in the next package naming the two colliding changes. The PR stays held for the owner as before.",
+   "evidence": "gh api pulls/436 mergeable_state dirty, 2026-12-21T20:57Z monitor (cse_014eaiSedatC6KRT2vWyMZXp)",
+   "expected_tour_acquisition_value": "keeps a page the owner is deciding on mergeable, so his yes ships it the same day",
+   "done_when": "GitHub shows #436 mergeable (clean or unstable) with every suite passing, or its source conflict named under OUT in the next package",
+   "status": "ready"
+  },
+  {
+   "id": "ACQ-1492",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "found_utc": "2026-12-21T21:05Z",
+   "key": "refresh-pr:437",
+   "task": "Refresh pull request #437 (mergeable_state dirty at the 21 Dec 20:57Z monitor, after package #449 and #445 merged 21 Dec 15:16-15:21Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the sources-list union rule applies to build-guides.py where both sides only add whole entries; any other source conflict is not resolved: it goes under OUT in the next package naming the two colliding changes. The PR stays held for the owner as before.",
+   "evidence": "gh api pulls/437 mergeable_state dirty, 2026-12-21T20:57Z monitor (cse_014eaiSedatC6KRT2vWyMZXp)",
+   "expected_tour_acquisition_value": "keeps a page the owner is deciding on mergeable, so his yes ships it the same day",
+   "done_when": "GitHub shows #437 mergeable (clean or unstable) with every suite passing, or its source conflict named under OUT in the next package",
+   "status": "ready"
+  },
+  {
+   "id": "ACQ-1493",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "found_utc": "2026-12-21T21:05Z",
+   "key": "refresh-pr:438",
+   "task": "Refresh pull request #438 (mergeable_state dirty at the 21 Dec 20:57Z monitor, after package #449 and #445 merged 21 Dec 15:16-15:21Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the sources-list union rule applies to build-guides.py where both sides only add whole entries; any other source conflict is not resolved: it goes under OUT in the next package naming the two colliding changes. The PR stays held for the owner as before.",
+   "evidence": "gh api pulls/438 mergeable_state dirty, 2026-12-21T20:57Z monitor (cse_014eaiSedatC6KRT2vWyMZXp)",
+   "expected_tour_acquisition_value": "keeps a page the owner is deciding on mergeable, so his yes ships it the same day",
+   "done_when": "GitHub shows #438 mergeable (clean or unstable) with every suite passing, or its source conflict named under OUT in the next package",
+   "status": "ready"
   }
  ],
  "completed": [
@@ -40010,12 +40136,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSedatC6KRT2vWyMZXp",
-   "utc": "2026-12-21T20:56Z",
+   "utc": "2026-12-21T20:59Z",
    "since_utc": "2026-12-21T20:56Z",
-   "stock_ready_start": 102
+   "stock_ready_start": 102,
+   "time_s": {
+    "monitor": 176
+   },
+   "mark_utc": "2026-12-21T20:58:56Z"
   },
   "monitor": {
-   "last_utc": "2026-12-21T08:57Z"
+   "last_utc": "2026-12-21T20:58Z"
   },
   "sessions": [
    {
@@ -50255,7 +50385,8 @@
     "merged_utc": "2026-12-20T15:30Z"
    },
    "released_1220": "#444 (hello@ as the public contact in every page footer and on the sourcing page) left the excluded list at 2026-12-20T22:20Z: gates 1 (19:27Z), 2 (19:42Z) and 5 (17:35:47Z) of ops/operator/sender-transition.md are recorded as passed (owner_decisions 2026-12-20T16:43Z). It goes into the next cut (queue task with the key package-444-hello-20261220). #445 (the privacy notice's removal address; the audit's branch claude/privacy-contact-hello) is released by the same gates (owner_decisions 2026-12-20T17:32Z) but STAYS ON THE EXCLUDED LIST so that no cut carries it: the supervising session merges it as its own pull request right after the package of 21 Dec, in the same publish. #445's head is 963d312c since 2026-12-20T22:24Z: one commit of the supervising session, in which the dated note in the page's source says 'the earlier Gmail address' instead of spelling it; the visible notice is unchanged, staged/privacy.html and _dist/privacy.html are byte-identical and node test.js passes 838 of 838. A 'hold 445' of the owner, or #445 closed by him, before the day block of 21 Dec stops the merge.",
-   "released_1221": "#445 (the privacy notice's removal address) was merged by the supervising session as its own pull request at 2026-12-21T15:21Z, right after package #449 (15:16Z); both are live since 15:34Z. It leaves the excluded list. No 'hold 445' was on record (owner_decisions read at 15:11Z and 15:20Z)."
+   "released_1221": "#445 (the privacy notice's removal address) was merged by the supervising session as its own pull request at 2026-12-21T15:21Z, right after package #449 (15:16Z); both are live since 15:34Z. It leaves the excluded list. No 'hold 445' was on record (owner_decisions read at 15:11Z and 15:20Z).",
+   "merged_utc": "2026-12-21T15:16Z"
   },
   "next_discovery": "Monitor due 20:57Z; package cut 22 Dec 14:00Z; PJ03/PJ12 reads 22 Dec 15:00Z decide the next stock frame (23 Dec short by 17); Search Console read about 23 Dec. Waiting on Joseph: ACQ-848 post slots, ACQ-1009 tracking decision, ACQ-1435 Evanston hub, owner line D, held PRs.",
   "addenda": [
@@ -50453,14 +50584,9 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     427,
-     429,
-     440,
-     443,
-     447,
-     448
+     427
     ],
-    "owner_open": 3,
+    "owner_open": 1,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-21T20:28Z",
     "last_plan_result": "Checked every query group with 9+ impressions in the routine payload's Search Console read (16 Nov-13 Dec) against main's sitemap (137 URLs, main da6ff65): each has a live page (illinois-long-term-care-ombudsman, nursing-home-responsible-party, pay-for-memory-care-illinois, benefit-access, fide-snp…",
@@ -50477,10 +50603,8 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     449
-    ],
-    "owner_open": 1,
+    "open_prs": [],
+    "owner_open": 0,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-21T17:57Z",
     "last_plan_result": "Packets marked publish-ready but not live, checked 21 Dec: every one is in an open PR already (line D #432-#438 held for owner, #384, #418) or is a sheet that isn't a guide page. Nothing to batch.",
@@ -50604,6 +50728,24 @@
    }
   ],
   "outcomes": [
+   {
+    "to": "2026-12-21",
+    "days": 7,
+    "days_with_rows": 7,
+    "qualified_visitors": 50,
+    "by_source": {
+     "facebook": 3,
+     "referral": 6,
+     "search": 6,
+     "other": 35
+    },
+    "inquiries": 0,
+    "tour_form_views": 2,
+    "org_replies_total": 47,
+    "placements_live_total": 2,
+    "tours_confirmed": "unverified",
+    "recorded_utc": "2026-12-21T20:58Z"
+   },
    {
     "to": "2026-12-20",
     "days": 7,
