@@ -40215,13 +40215,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc9RADPHUfVsnu6i2D",
-   "utc": "2026-12-21T23:10Z",
+   "utc": "2026-12-21T23:11Z",
    "since_utc": "2026-12-21T22:56Z",
    "stock_ready_start": 102,
-   "current": {
-    "what": "ACQ-1495",
-    "since_utc": "2026-12-21T23:09Z"
-   }
+   "productive_min": 2,
+   "deliverables": [
+    "research:investigate-multiply-results (play)"
+   ],
+   "time_s": {
+    "lab": 953
+   },
+   "mark_utc": "2026-12-21T23:11:53Z"
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
@@ -75908,9 +75912,40 @@
      "where": "ops/research/high-intent-local-searches-2026-12-21.md, section 'Card for the owner' (numbers for his existing line D; recommendation: #433 and #437 first)",
      "reopen_when": null,
      "minutes": 1
+    },
+    "multiply-results": {
+     "utc": "2026-12-21T23:11Z",
+     "run": "cse_014eaiSc9RADPHUfVsnu6i2D",
+     "area": "multiply-results",
+     "opened": [
+      "ops/state.json, read 21 Dec 2026 23:30Z: 472 emails completed, 47 replies, 39 email replies, 19 Facebook posts, 11 forms",
+      "Search Console read carried by the Make fire payload of 21 Dec 2026 (read 16 Dec, period 16 Nov to 13 Dec): pages and queries with impressions, clicks and posi…",
+      "ops/strategy/LEDGER.json entries ANSWER-TO-PLACEMENT, EMAIL-VERIFY-LINE and TOWN-PAGES, read 21 Dec 2026",
+      "ops/research/who_to_call_pool.py run on main plus the Niles page (PR #453), 21 Dec 2026 23:20Z, and a hash check of 17 candidate town-office domains against op…",
+      "The Village of Niles, Niles Township, Maine Township and Niles-Maine District Library pages read by curl on 21 Dec 2026"
+     ],
+     "found": "FACT: the results that still send families are the two live placements (a State representative's seniors page and the 2-1-1 Metro Chicago directory) and town Facebook posts; 'other sites' brought 11 qualified visits in 28 days. FACT: placements came from answers to check-your-line emails (19 of 41 answered), and the 2 placements over 47 replies are about 4 in 100 replies. FACT: the pool of organisations not yet written to on live who-to-call pages is 0, and the Niles page adds 0 (all four of its organisation domains are already in the record). FACT (hash check today): of 17 candidate town-office domains, the new ones are villageofglencoe.org, glencoepubliclibrary.org, kenilworthil.gov, highwoodil.gov, desplaines.org and (if it is the library's domain) parkridgelibrary.org or prpl.org; Highland Park, Deerfield, Moraine Township, New Trier Township and Park Ridge's city are already known. INFERENCE: ten times the placements cannot come from new organisations in the area: about six domains remain, which at 4 to 5 answers in 10 is about 3 answers and, at 4 in 100, well under one placement. The 2x to 10x lever is the share of answers that become a listing (33 answering organisations, 18 of the 22 open ones with a prepared step); the reads of 24 Dec (PJ14) and 26 Dec (PJ31) are the first measure of that. UNKNOWN: whether a printable or a ready-made resources-page line lifts that share; the reads will say. The Search Console read shows the statewide Medicare page at 1,631 impressio…",
+     "outcome": "play",
+     "ledger": [
+      "EMAIL-VERIFY-LINE",
+      "TOWN-PAGES"
+     ],
+     "where": null,
+     "reopen_when": null,
+     "minutes": 1
     }
    },
    "log": [
+    {
+     "utc": "2026-12-21T23:11Z",
+     "run": "cse_014eaiSc9RADPHUfVsnu6i2D",
+     "area": "multiply-results",
+     "outcome": "play",
+     "ledger": [
+      "EMAIL-VERIFY-LINE",
+      "TOWN-PAGES"
+     ]
+    },
     {
      "utc": "2026-12-21T22:32Z",
      "run": "cse_014eaiSbVQupSyD6sctZbqvw",
