@@ -1,0 +1,78 @@
+#!/usr/bin/env python3
+"""Stock check for ready first contacts (ACQ-1482, 21 Dec 2026).
+
+Usage (from the loop clone):  python3 ops/tools/stock_check.py [--until YYYY-MM-DD] [--quotes]
+
+(1) Compares every ready email_draft/form_message's send_to, as an address in lower case,
+    with every shipped item's send_to and with ops/state.json outreach.closed_addresses_sha256
+    (first 16 hex of sha256 of the address). A domain hash is never enough on a shared domain.
+(2) Flags items on a shared mail domain without address_sha256, and items whose domain_sha256
+    is not the hash of send_to's mail domain (the case that let em-1217s01 through).
+(3) With --quotes: fetches the URLs named in the item's section of its proposal file and looks
+    for each quotation of the text's body there (curly quotes, entities and spaces normalised).
+Prints JSON; changes nothing. Public file: prints tags, hashes and verdicts only, no addresses.
+"""
+import json, re, sys, hashlib, html, unicodedata, subprocess, os
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+SHARED = {'gmail.com', 'yahoo.com', 'outlook.com', 'hotmail.com', 'aol.com', 'icloud.com', 'comcast.net',
+          'att.net', 'sbcglobal.net', 'northwestern.edu', 'nm.org', 'illinois.gov', 'uchicago.edu', 'luc.edu'}
+h16 = lambda s: hashlib.sha256(s.encode()).hexdigest()[:16]
+
+def norm(s):
+    s = unicodedata.normalize('NFKC', html.unescape(s))
+    for a, b in [('\u2019', "'"), ('\u2018', "'"), ('\u201c', '"'), ('\u201d', '"'), ('\u2013', '-'), ('\u2014', '-'), ('\xa0', ' ')]:
+        s = s.replace(a, b)
+    return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', s)).lower()
+
+_cache = {}
+def page(u):
+    if u not in _cache:
+        p = subprocess.run(['curl', '-sL', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120', u], capture_output=True)
+        _cache[u] = norm(p.stdout.decode('utf-8', 'ignore'))
+    return _cache[u]
+
+def section(item):
+    try: t = open(os.path.join(ROOT, item['file'])).read()
+    except Exception: return ''
+    m = re.search(r'^##[^\n]*' + re.escape(item['tag']) + r'\b.*?(?=^## |\Z)', t, re.S | re.M)
+    return m.group(0) if m else ''
+
+def main():
+    until = sys.argv[sys.argv.index('--until') + 1] if '--until' in sys.argv else '9999'
+    quotes = '--quotes' in sys.argv
+    g = json.load(open(os.path.join(ROOT, 'ops/growth.json')))
+    st = json.load(open(os.path.join(ROOT, 'ops/state.json')))
+    closed = set((st.get('outreach', {}).get('closed_addresses_sha256') or {}).get('list', []))
+    shipped = {}
+    for i in g['ready']:
+        a = (i.get('send_to') or '').strip().lower()
+        if '@' in a and i.get('status') == 'shipped': shipped.setdefault(a, []).append(i.get('tag'))
+    out = []
+    for i in g['ready']:
+        if i.get('type') not in ('email_draft', 'form_message') or i.get('status') != 'ready': continue
+        if (i.get('not_before_utc') or '')[:10] > until: continue
+        a = (i.get('send_to') or '').strip().lower(); r = {'tag': i['tag'], 'problems': []}
+        if '@' in a:
+            d = a.split('@', 1)[1]
+            if a in shipped: r['problems'].append('same mailbox as shipped ' + ','.join(shipped[a]))
+            if h16(a) in closed: r['problems'].append('address closed for good')
+            if d in SHARED and not i.get('address_sha256'): r['problems'].append('shared domain without address_sha256')
+            if i.get('domain_sha256') and i['domain_sha256'] != h16(d) and d not in SHARED:
+                r['problems'].append('domain_sha256 is not the mail domain hash')
+        else:
+            r['note'] = 'address read on the page at send time'
+        if quotes:
+            sec = section(i); body = (re.findall(r'```\n(.*?)```', sec, re.S) or [''])[0]
+            # the organisation's pages, and the guide's own page (a text may quote the guide)
+            urls = [u.rstrip('.:').split('?ref=')[0] for u in re.findall(r'https?://[^\s)\]>,;]+', sec)
+                    if 'staterep' not in u]
+            for q in re.findall(r'[\u201c"]([^\u201d"]{12,})[\u201d"]', body):
+                nq = norm(q).strip(' .,"')
+                if not any(nq in page(u) for u in urls): r['problems'].append('quotation not found: ' + q[:60])
+        out.append(r)
+    bad = [r for r in out if r['problems']]
+    print(json.dumps({'checked': len(out), 'with_problems': len(bad), 'items': bad}, indent=1, ensure_ascii=False))
+    sys.exit(1 if bad else 0)
+
+if __name__ == '__main__':
+    main()
