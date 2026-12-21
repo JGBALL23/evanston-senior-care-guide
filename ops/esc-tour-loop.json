@@ -39901,9 +39901,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSee59djErFHPgTMW6m",
-   "utc": "2026-12-21T16:56Z",
+   "utc": "2026-12-21T16:58Z",
    "since_utc": "2026-12-21T16:56Z",
-   "stock_ready_start": 102
+   "stock_ready_start": 102,
+   "productive_min": 1,
+   "time_s": {
+    "planning": 125
+   },
+   "mark_utc": "2026-12-21T16:58:05Z"
   },
   "monitor": {
    "last_utc": "2026-12-21T08:57Z"
@@ -51066,10 +51071,10 @@
     "evidence": "The official source each guide cites (HFS, SSA, CMS, IDoA, IDPH and the like), fetched now. python3 ops/quotecheck.py on a clone of main shows quotations whose source wording changed.",
     "output": "A correction PR citing the official source for each changed figure, or the verdict 'current' per guide checked. Deliverable type pr or verdict.",
     "why": "A wrong figure on a published guide misleads families and costs trust.",
-    "last_checked_utc": "2026-12-14T17:13Z",
-    "next_check_utc": "2026-12-21T17:13Z",
-    "last_result": "14 Dec 2026: grepped main _dist guides for 2026 dollar figures without a 2027 counterpart and checked them against CMS CMCS bulletin 24 Nov 2026 (cib11242026.pdf, fetched). Medicare Part A/B amounts already carry 2027 figures. MSP asset limits (federal 2027 QMB/SLMB/QI resource standard $10,320/$15…",
-    "last_added": 1
+    "last_checked_utc": "2026-12-21T16:58Z",
+    "next_check_utc": "2026-12-28T16:58Z",
+    "last_result": "21 Dec 2026: extracted every sentence on main's 134 built guides that pairs a dollar figure with 2025-2027 (26 guides). Those that change on 1 Jan 2027 already print the 2027 figure (Medicare SNF $222, CSRA $152,016, MMMNA $4,218, SLP $909/$652, VA net worth $169,593 for Dec 2026-Nov 2027) or have …",
+    "last_added": 0
    },
    {
     "id": "site-health",
@@ -51134,6 +51139,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-21T16:58Z freshness +0: 21 Dec 2026: extracted every sentence on main's 134 built guides that pairs a dollar figure with 2025-2027 (26 guides). Those that change on 1 Jan 2027 already…",
    "2026-12-21T14:03Z demand-questions +0: 21 Dec 14:1xZ: one public-question search in family wording (Illinois parent, assisted living, December 2026) returned directory and Q&A index pages, no dated …",
    "2026-12-21T13:44Z live-accuracy +0: main still d8b03b67 (13:40Z): no guide changed on main since the 20 Dec sweep checked all 36 guides #442 changed; the new pages in today's package were each re…",
    "2026-12-21T13:44Z asset-gaps +0: Evidence unchanged: newest Search Console read 19 Dec (swept), the fire payload carries the 16 Dec read (swept); DEMAND.md on drafts fe57760 has no open topic …",
@@ -51192,8 +51198,7 @@
    "2026-12-17T13:26Z search-presence +0: 17 Dec, sub-agent with the research web-search index (not Google), 4 searches: memory care evanston il, dementia care evanston il, licensed assisted living eva…",
    "2026-12-17T13:26Z operator-next +0: 17 Dec 13:3xZ (07:3x Chicago): ops/operator/NEXT.md already holds the Thu 17 Dec block (post plus email list by purpose, written earlier today), and the operat…",
    "2026-12-17T13:25Z publish-ready +0: 17 Dec 13:3xZ: drafts head 07f3938 unchanged; no drafts-only page, so nothing qualifies for a publish batch. Worker guides go as review PRs against main.",
-   "2026-12-17T13:25Z draft-review +0: 17 Dec 13:3xZ: drafts head 07f3938 (unchanged); guide slugs on drafts compared with main's build-guides.py: no draft-only guide, so nothing to review.",
-   "2026-12-17T12:42Z site-health +0: Clean, 17 Dec 2026: live sitemap 115 URLs, all HTTP 200 with a phone agent, identical to main 4643afd's sitemap.xml; styles/app/nav/assessment JS, /?tour=form,…"
+   "2026-12-17T13:25Z draft-review +0: 17 Dec 13:3xZ: drafts head 07f3938 (unchanged); guide slugs on drafts compared with main's build-guides.py: no draft-only guide, so nothing to review."
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
