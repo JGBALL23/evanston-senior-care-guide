@@ -15090,7 +15090,9 @@ GUIDES = [
     {
         "slug": "assisted-living-money-runs-out-illinois",
         # 15 Dec 2026 (ESCG worker ACQ-1132, directory audit, after reader check A).
-        "figures_except": "the HFS and IDHS contact lines, read on 15 December 2026",
+        # 20 Dec 2026 (ESCG worker ACQ-1453, package review): the IDHS helpline TTY is now the one IDHS's own page gives, read 20 Dec.
+        "figures_except": ("the HFS and IDHS contact lines, read on 15 December 2026, and the TTY "
+                           "number IDHS&rsquo;s own page gives for its Customer Help Line, read on 20 December 2026"),
         "bridge": ("Knowing what happens when the money runs out is a different "
                    "question from knowing which level of care your parent needs "
                    "now."),
@@ -15121,7 +15123,8 @@ GUIDES = [
         "sources": srcs("medicare_ltc_cov", "hfs_slp", "hfs_slf", "hfs_ltc_clients",
                         "idoa_state_federal_book", "idph_al_itr_form", "hfs_slp_complaint",
                         "idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman", "hfs_slp_locate",
-                        "hfs_slp_cook", "hfs_3191", "hfs_slp_resident_complaint", "hfs_contacts"),
+                        "hfs_slp_cook", "hfs_3191", "hfs_slp_resident_complaint", "hfs_contacts",
+                        "idhs_contact"),
         "body": [
             ("Medicare and most health insurance will not step in", [
                 "<p>Families often hope that when savings run low, Medicare will "
@@ -15201,8 +15204,10 @@ GUIDES = [
                 "Benefits Hotline as <strong>1-800-226-0768</strong> (TTY "
                 "1-877-204-1012); for questions about, or help with, a Medicaid "
                 "application, the same page gives the Department of Human "
-                "Services Customer Helpline, <strong>1-800-843-6154</strong> (TTY "
-                "1-800-447-6404); and the fact "
+                "Services Customer Helpline, <strong>1-800-843-6154</strong>. For "
+                "that line&rsquo;s TTY, IDHS&rsquo;s own contact page gives "
+                "1-866-324-5553; HFS&rsquo;s page prints another, 1-800-447-6404. "
+                "The fact "
                 "sheet gives HFS&rsquo;s Bureau of Long-Term Care as "
                 "<strong>217-782-0545 or 844-528-8444</strong> (toll free).</p>",
             ]),
