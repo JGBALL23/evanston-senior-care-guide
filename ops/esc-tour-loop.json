@@ -514,25 +514,6 @@
    "status": "blocked",
    "found_utc": "2026-12-20T13:46Z",
    "blocked": "Cause found: #427 prints the IDPH hotline in the form's own format inside a word-for-word quotation (\"800-252-4343\") while the sheet prints \"1-800-252-4343\"; tools/test_who_to_call_pdf.py (PHONE = (?:1-)?\\d{3}-\\d{3}-\\d{4}) compares the strings as written, so the same number reads as missing. The quotation cannot change, so the only fix is to the test (compare digits without a leading 1). That is a gate change: for the supervising session to decide, then a one-line test edit and the suites. #427 left out of the 20 Dec package."
-  },
-  {
-   "id": "ACQ-1483",
-   "task": "Live-page improvement (review PR against main) on does-medicare-pay-for-senior-care: add one short section answering 'what does assisted living cost if Medicare pays nothing' with the CareScout 2025 Illinois median ($6,219/month) and the Chicago-area figure already verified on the live guide assisted-living-cost-illinois, linking that guide; no other change to the page.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:medicare-page-al-cost-answer",
-   "evidence": "Competitor-gaps sweep 21 Dec 2026: the three top pages read today for 'how much does medicare pay for assisted living' / 'does medicare cover assisted living' (humana.com, ncoa.org, healthline.com) all state what assisted living costs; ours does not (only who pays). Search Console read of 19 Dec on file and the 16 Dec payload: page has 1,631 impressions, 0 clicks, average position 37.9; queries 'how much does medicare pay for assisted living' 106 impr pos 58.8, '... facility' 55 impr pos 67.4. Figure source: live guide assisted-living-cost-illinois (CareScout 2025 Cost of Care Survey).",
-   "expected_tour_acquisition_value": "Answers the cost half of the page's largest query group, which may lift relevance and clicks for families pricing assisted living, and routes them to the Illinois cost guide and the Evanston options pages.",
-   "impact": 3,
-   "confidence": 2,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "A review PR against main adds one cost section to the guide, built with build-guides.py, passing test.js, check-guides.js and check-citations.sh, with every changed sentence verified by an independent reader against CareScout's own page; PR number recorded in planner/lanes[id=search]/open_prs.",
-   "score": 6.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-21T17:28Z"
   }
  ],
  "completed": [
@@ -38834,6 +38815,59 @@
    "lesson": "domain_sha256 on shared mail domains held the hash of the organisation's website domain in 8 ready items, so only a full-address comparison catches doubles there.",
    "done_utc": "2026-12-21T16:29Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1484",
+   "task": "Verify the addition to does-medicare-pay-for-senior-care (assisted living cost sentence, branch claude/medicare-al-cost-20261221)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:does-medicare-pay-for-senior-care:eb79533",
+   "priority": 1,
+   "evidence": "commit eb79533 on claude/medicare-al-cost-20261221 (ACQ-1483)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-21T17:35Z",
+   "result": "Independent reader (agent in this session) checked the 3 changed sentences of eb79533 against the CareScout 2025 PDF (Illinois row $74,628 / $6,219, private one-bedroom, 12 months) and Medicare.gov long-term care page; same scope, no defects, no additions. Packet line 'Reader check 2026-12-21 ... Corrections verified' in ops/reviews/live/does-medicare-pay-for-senior-care.md.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/does-medicare-pay-for-senior-care.md"
+   },
+   "done_utc": "2026-12-21T17:37Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1483",
+   "task": "Live-page improvement (review PR against main) on does-medicare-pay-for-senior-care: add one short section answering 'what does assisted living cost if Medicare pays nothing' with the CareScout 2025 Illinois median ($6,219/month) and the Chicago-area figure already verified on the live guide assisted-living-cost-illinois, linking that guide; no other change to the page.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:medicare-page-al-cost-answer",
+   "evidence": "Competitor-gaps sweep 21 Dec 2026: the three top pages read today for 'how much does medicare pay for assisted living' / 'does medicare cover assisted living' (humana.com, ncoa.org, healthline.com) all state what assisted living costs; ours does not (only who pays). Search Console read of 19 Dec on file and the 16 Dec payload: page has 1,631 impressions, 0 clicks, average position 37.9; queries 'how much does medicare pay for assisted living' 106 impr pos 58.8, '... facility' 55 impr pos 67.4. Figure source: live guide assisted-living-cost-illinois (CareScout 2025 Cost of Care Survey).",
+   "expected_tour_acquisition_value": "Answers the cost half of the page's largest query group, which may lift relevance and clicks for families pricing assisted living, and routes them to the Illinois cost guide and the Evanston options pages.",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review PR against main adds one cost section to the guide, built with build-guides.py, passing test.js, check-guides.js and check-citations.sh, with every changed sentence verified by an independent reader against CareScout's own page; PR number recorded in planner/lanes[id=search]/open_prs.",
+   "score": 6.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-21T17:28Z",
+   "result": "Review PR #452 against main (branch claude/medicare-al-cost-20261221, commit eb79533): the 'who pays instead' section of does-medicare-pay-for-senior-care now states the CareScout 2025 Illinois assisted living median ($6,219/month, $74,628/year, private one-bedroom), says it is statewide not Evanston, and links the cost guide; CareScout PDF added to sources. All checks pass except 15 dead citations on other pages (bot-blocking hosts, same on main). Quotecheck 32/32. Independent reader verified (ACQ-1484). Measure: clicks and position for 'how much does medicare pay for assisted living' 28 days after merge.",
+   "sources": [
+    "humana.com/medicare/does-medicare-pay-for-assisted-living",
+    "ncoa.org/article/does-medicare-pay-for-assisted-living",
+    "healthline.com/health/medicare/does-medicare-pay-for-assisted-living/",
+    "assets.carescout.com/x/5c90319b6a/298701.pdf"
+   ],
+   "deliverable": {
+    "type": "pr",
+    "ref": "#452"
+   },
+   "done_utc": "2026-12-21T17:37Z"
   }
  ],
  "blocked": [],
@@ -38844,7 +38878,7 @@
   "picked": "none queued; sweep freshness +0; plan demand +0; plan build +0; discover channels; ledger PAID-LOCAL-SEARCH",
   "why": "Worked: freshness sweep current, demand/build planned +0, lab look added paid-local-search recommendation for owner; stopped: no-worthwhile-work; resume: search-console sweep 18:42Z"
  },
- "last_verified_action": "ACQ-1482 done 2026-12-21T16:29Z: All 53 ready first contacts dated up to 23 Dec checked. (1) Address comparison with every shipped send_to and closed_addresses_sha256: one double found, em-122…",
+ "last_verified_action": "ACQ-1483 done 2026-12-21T17:37Z: Review PR #452 against main (branch claude/medicare-al-cost-20261221, commit eb79533): the 'who pays instead' section of does-medicare-pay-for-senior-care now …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -39920,14 +39954,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdjmuozFw39yFCgq1S",
-   "utc": "2026-12-21T17:28Z",
+   "utc": "2026-12-21T17:37Z",
    "since_utc": "2026-12-21T17:26Z",
    "stock_ready_start": 102,
-   "productive_min": 1,
+   "productive_min": 3,
    "time_s": {
-    "planning": 172
+    "planning": 172,
+    "tasks": 515
    },
-   "mark_utc": "2026-12-21T17:28:52Z"
+   "mark_utc": "2026-12-21T17:37:27Z",
+   "deliverables": [
+    "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
+    "pr:#452"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-21T08:57Z"
@@ -50441,9 +50480,10 @@
      435,
      436,
      437,
-     438
+     438,
+     452
     ],
-    "owner_open": 22,
+    "owner_open": 23,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-21T16:32Z",
     "last_plan_result": "Looked at the routine-fire GSC payload (read 16 Dec, period 16 Nov-13 Dec), already worked by ACQ-1258 (17 Dec) and superseded by the 19 Dec read; the queue's search tasks (ACQ-492, ACQ-1072, ACQ-1399 reads 22-28 Dec), 8 search PRs held for the owner (#418, #432-438) and PJ30's reads of 23/30 Dec. …",

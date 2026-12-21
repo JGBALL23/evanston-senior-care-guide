@@ -542,3 +542,14 @@ Quotecheck rerun on the branch: 30 quotations, 30 found, 0 NEAR MATCH, 0 NOT FOU
 Corrections verified
 
 Reader: agent in cse_014eaiSfFZqEGBSkmHRVzCYN
+
+## Reader check 2026-12-21
+
+Independent reader, branch claude/medicare-al-cost-20261221 at eb79533, read in /tmp/reader-does-medicare-pay-for-senior-care. quotecheck: 32 quotations, 32 found, 0 NEAR MATCH, 0 NOT FOUND; 25 cited pages, 0 unreadable; 1 short term NEAR MATCH ("$0 coinsurance" vs Medicare & You "0% coinsurance", unchanged sentence, the guide's own term, not attributed; not touched by this commit). The commit changes one paragraph under "Does Medicare pay for assisted living in Illinois?" and adds CareScout 2025 Cost of Care Survey (https://assets.carescout.com/x/5c90319b6a/298701.pdf, 200, PDF fetched and read today) as a source; build-guides.py and the built page agree. No quotation added.
+
+- "What that private payment runs to: the CareScout 2025 Cost of Care Survey puts the Illinois median for assisted living in a private one-bedroom at $6,219 a month ($74,628 a year, based on 12 months of care)." Source: CareScout, Cost of Care Survey 2025, Ranked Median Costs by State, table "Assisted Living Community*": "26 Illinois $74,628 $6,219 $204"; footnotes "1 Based on 12 months of care private, one bedroom", "2 As reported, monthly rate, private, one bedroom"; "Cost of Care Survey, July through November 2025". Same scope (Illinois statewide, assisted living, private one-bedroom, 2025 survey, private pay); figures match.
+- "That is a statewide median, not an Evanston price, and Medicare pays none of it." Source: same CareScout row (state level only); Medicare.gov Long-term care (https://www.medicare.gov/coverage/long-term-care), "Costs": "You pay all costs for non-covered services, including most long-term care." and "Facility": non-medical long-term care "in an assisted living facility". Same scope (federal Medicare rule, no state exception; the assisted living bill, with medical care treated separately earlier in the guide).
+- "For the Chicago-area figure, what a quote should include and the costs that come after move-in, see What assisted living actually costs in Evanston and Illinois." Link /guides/assisted-living-cost-illinois/ exists on main; that page gives the Chicago, Naperville and Elgin area figure ($7,350 a month, CareScout cost tool, 2025), quote guidance and after-move-in costs, as the sentence promises. Same scope.
+
+Corrections verified
+Reader: agent in cse_014eaiSdjmuozFw39yFCgq1S
