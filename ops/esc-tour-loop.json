@@ -40200,18 +40200,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbVQupSyD6sctZbqvw",
-   "utc": "2026-12-21T22:31Z",
+   "utc": "2026-12-21T22:32Z",
    "since_utc": "2026-12-21T22:27Z",
    "stock_ready_start": 102,
-   "productive_min": 2,
-   "current": {
-    "what": "plan:partnerships",
-    "since_utc": "2026-12-21T22:31Z"
-   },
+   "productive_min": 3,
    "time_s": {
-    "planning": 251
+    "planning": 251,
+    "lab": 72
    },
-   "mark_utc": "2026-12-21T22:31:11Z"
+   "mark_utc": "2026-12-21T22:32:23Z",
+   "deliverables": [
+    "research:investigate-high-intent-searches (decision)"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
@@ -75850,8 +75850,35 @@
   "investigation": {
    "since_utc": "2026-12-21T21:11Z",
    "about": "The owner, 21 Dec 2026: 'I am particularly concerned about repeated sessions concluding that no worthwhile work exists while the business has yet to generate consistent customer inquiries. Before reaching that conclusion, genuinely investigate' thirteen areas (the helper holds his list: INVESTIGATION_AREAS). 'If no worthwhile authorized action genuinely exists after meaningful investigation, stopping is acceptable. Record the evidence, remaining constraints, and what would make additional work worthwhile.' 'Do not manufacture busywork simply to appear productive.' An area is open until one real look is recorded for it since his message (investigate AREA --from FILE). After that nothing asks for another: a session reopens an area when something has changed for it, and says what. No count, minutes, wait or quota belongs to this block. UNDO: remove planner/investigation.",
-   "coverage": {},
-   "log": []
+   "coverage": {
+    "high-intent-searches": {
+     "utc": "2026-12-21T22:32Z",
+     "run": "cse_014eaiSbVQupSyD6sctZbqvw",
+     "area": "high-intent-searches",
+     "opened": [
+      "Search Console rows in this run's start payload (read 16 Dec, period 16 Nov to 13 Dec 2026)",
+      "https://evanstonseniorcareguide.com/assisted-living-evanston/ (curl, title and headings)",
+      "web search 'memory care evanston il' (21 Dec)",
+      "web search 'assisted living cost evanston il' (21 Dec)",
+      "GitHub pull requests #418, #432-#439, #452 (state and titles, gh api)"
+     ],
+     "found": "FACT: 16 queries naming a care type with Evanston drew 151 impressions in four weeks at an impression-weighted position of 71.8 and no click; 80 of them are memory, dementia or Alzheimer's care at positions 68-90, 28 are 'assisted living cost evanston il' at 73.6. At those positions the count is a floor. All land on /assisted-living-evanston/, a general page; no live page answers memory care in Evanston or its cost. Page one is held by lead-generation directories that disagree with each other on counts (3 to 86) and prices ($3,930 to $5,917 a month), plus one City resource page; none is built from the state's and CMS's records. The pages for exactly these searches are built and verified (#433 memory care, #437 published prices, #432 side by side, #434 nursing homes) and wait on the owner's line D since 19 Dec. HYPOTHESIS: these are the searches of families choosing now, the one place the guide has an answer the first page lacks; every week line D waits is a week the pages cannot age. Publishing is necessary, not sufficient: directories hold strong links.",
+     "outcome": "decision",
+     "ledger": [],
+     "where": "ops/research/high-intent-local-searches-2026-12-21.md, section 'Card for the owner' (numbers for his existing line D; recommendation: #433 and #437 first)",
+     "reopen_when": null,
+     "minutes": 1
+    }
+   },
+   "log": [
+    {
+     "utc": "2026-12-21T22:32Z",
+     "run": "cse_014eaiSbVQupSyD6sctZbqvw",
+     "area": "high-intent-searches",
+     "outcome": "decision",
+     "ledger": []
+    }
+   ]
   }
  },
  "owner_decisions": [
