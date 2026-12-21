@@ -1689,7 +1689,9 @@ def constraint_view(d, now, cloud_path, run=None, mode="status"):
               "overcoming it, measure the results, and repeat whenever the constraint changes.' 'High volume directed "
               "toward the wrong constraint is wasted effort.'")
     use_ = ("Rank against this (core: THE CONSTRAINT). A ceiling the owner holds goes to him with the evidence and a "
-            "recommendation, never raised here. When the numbers move the constraint: constraint-set --from FILE.")
+            "recommendation, never raised here. A play's blocked_by, scale_when and stop_when are the judgment of whoever "
+            "wrote them, never a rule or a hold: rewrite them when the facts or your judgment differ (only what the "
+            "owner holds is his). When the numbers move the constraint: constraint-set --from FILE.")
     if mode == "detail":
         return {"owner": owner_, "statement": cn.get("statement"), "kind": cn.get("kind"),
                 "evidence": cn.get("evidence") or [], "numbers_28_days": nums, "before_volume": cn.get("before_volume"),
