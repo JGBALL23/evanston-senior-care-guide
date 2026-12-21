@@ -39742,9 +39742,13 @@
    "stock_ready_start": 106,
    "productive_min": 1,
    "time_s": {
-    "planning": 127
+    "planning": 150
    },
-   "mark_utc": "2026-12-21T12:13:07Z"
+   "mark_utc": "2026-12-21T12:13:30Z",
+   "current": {
+    "what": "plan:search",
+    "since_utc": "2026-12-21T12:13Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-21T08:57Z"
@@ -50150,9 +50154,9 @@
     ],
     "owner_open": 22,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-20T22:41Z",
-    "last_plan_result": "No Search Console read since this lane's pass at 22:13Z (newest reads 19 and 20 Dec, both before it). decision-search-map first ten gaps re-read: 1, 2, 3, 5 wait on owner line D / Westminster Place presentation; 4 and 8 are in the package (#407, #429) and are measured after merge; 6 and 9 small; 10…",
-    "last_plan_run": "cse_014eaiSbqiJYauYD3nnaCNt2"
+    "last_planned_utc": "2026-12-21T12:13Z",
+    "last_plan_result": "21 Dec: no Search Console read newer than 19/20 Dec (both already placed in decision-search-map.md). Crawled the one 'gap' row with no open work, /guides/nursing-homes-evanston/: 200, title/h1/description name nursing homes in Evanston, canonical self, in sitemap, linked from /, /guides/ and the wh…",
+    "last_plan_run": "cse_014eaiSbzFW2FhiZ7gMmqvyp"
    },
    {
     "id": "technical",
@@ -50629,6 +50633,7 @@
    }
   ],
   "log": [
+   "2026-12-21T12:13Z search +0: 21 Dec: no Search Console read newer than 19/20 Dec (both already placed in decision-search-map.md). Crawled the one 'gap' row with no open work, /guides/nursi…",
    "2026-12-21T02:12Z conversion +0: Tour form and assessment held by owner word of 16 Dec (ACQ-515, reads 28 Dec); tour-form source tagging waits on owner (ACQ-1009); 28-day read shows 6 tour-for…",
    "2026-12-21T02:12Z demand +0: Checked the 16 Dec Search Console query list (payload of this launch, period 16 Nov-13 Dec) against _dist/guides on main and DEMAND.md on drafts: every query c…",
    "2026-12-21T01:13Z technical +0: No new evidence since the 19:2xZ crawl of 20 Dec: main still d8b03b6 (no merge or deploy since #442), so the 133-URL sitemap check stands; nothing passes the g…",
@@ -50667,8 +50672,7 @@
    "2026-12-20T12:33Z publish +0: 20 Dec 12:4xZ: drafts head ed19372, a new 6 AM routine page today (self-neglect); it has no review packet yet, so it does not qualify, and the draft-review ang…",
    "2026-12-20T12:32Z build +0: 20 Dec 12:3xZ: Northbrook built this session (PR #440, verified). Ledger TOWN-PAGES: 7 town pages built, 4 still unmerged (#417, #420, #421, #422), and the fir…",
    "2026-12-20T12:32Z search +0: 20 Dec 12:3xZ: no Search Console read newer than 19 Dec 15:31Z; the routine payload repeats the 16 Dec read (16 Nov to 13 Dec). Decision-search-map gaps 1, 2, …",
-   "2026-12-20T12:26Z distribution +0: 20 Dec 12:3xZ: evidence unchanged since the 02:42Z pass: facebook 34 of 112 qualified visits in 28d; ledger FB-LINK-POSTS exhausted-market; ACQ-848 waits on th…",
-   "2026-12-20T12:26Z partnerships +0: 20 Dec 12:3xZ: outcomes 28d (43 org replies, 11 referral visitors; 0 inquiries). Map ACT items D-weak-ties, D-medicare-home-health, D-stephen-ministry and R14 …"
+   "2026-12-20T12:26Z distribution +0: 20 Dec 12:3xZ: evidence unchanged since the 02:42Z pass: facebook 34 of 112 qualified visits in 28d; ledger FB-LINK-POSTS exhausted-market; ACQ-848 waits on th…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
