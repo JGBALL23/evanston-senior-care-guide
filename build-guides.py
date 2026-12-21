@@ -27739,7 +27739,7 @@ FOOT = """  </div>
       Nothing is passed to them unless you tick the
       permission box on the tour form.</p>
     <p class="foot__fine">Questions or a correction? Write to
-      <a class="foot__link" href="mailto:evanstonseniorcareguide@gmail.com">evanstonseniorcareguide@gmail.com</a>
+      <a class="foot__link" href="mailto:hello@evanstonseniorcareguide.com">hello@evanstonseniorcareguide.com</a>
       &middot; <a class="foot__link" href="/#about">Who made this guide</a>
       &middot; <a class="foot__link" href="/sourcing/">How these guides are
       researched, written and checked</a></p>
@@ -30187,7 +30187,7 @@ SOURCING_BODY = [
         "its source, the sentence is corrected and the guide&rsquo;s review "
         "date changes.</p>",
         "<p>To report an error, write to "
-        "<a href=\"mailto:evanstonseniorcareguide@gmail.com\">evanstonseniorcareguide@gmail.com</a>.</p>",
+        "<a href=\"mailto:hello@evanstonseniorcareguide.com\">hello@evanstonseniorcareguide.com</a>.</p>",
     ]),
     ("What the guides do not do", [
         "<p>The guides do not rank or recommend senior living communities. "

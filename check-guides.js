@@ -2386,7 +2386,9 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
   });
   check("methodology page: says what a review date means and where to report an error",
     mt.indexOf("“Last reviewed” is the date a guide was last checked against its sources in the way this page describes.") !== -1 &&
-    method.indexOf('To report an error, write to <a href="mailto:evanstonseniorcareguide@gmail.com">') !== -1);
+    /* 2026-12-20: the public contact moved to the guide's own domain (owner decision of
+       20 Dec 2026, 16:43Z); this pins the new address in the same place, unchanged otherwise. */
+    method.indexOf('To report an error, write to <a href="mailto:hello@evanstonseniorcareguide.com">') !== -1);
 
   /* 5. The page keeps up with the source gate. A host added to
         PRIMARY_HOSTS needs a name here and on the page, in the same change. */
