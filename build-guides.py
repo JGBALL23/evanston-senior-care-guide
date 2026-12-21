@@ -28255,7 +28255,8 @@ GUIDES = [
                    "Complaint Hotline, 1-800-252-4343."),
         "sources": srcs("niles_family", "niles_social", "niles_senior_center",
                         "niles_senior_services", "niles_meals", "niles_bus",
-                        "niles_pantry", "niles_abuse", "nmdl_home", "maine_ga",
+                        "niles_pantry", "niles_abuse", "nmdl_home", "niles_twp_faq",
+                        "maine_ga",
                         "maine_map", "nssc_caregiver", "idoa_helpline",
                         "idoa_aps_program", "idoa_abuse_reporting",
                         "idoa_ombudsman_regions"),
@@ -28288,8 +28289,10 @@ GUIDES = [
                 "describes it as &ldquo;linking individuals aged 60 and older and "
                 "their caregivers to local resources and support services in "
                 "their communities.&rdquo;</p>",
-                "<p><strong>Which township.</strong> Maine Township "
-                "gives its boundaries as Mt. Prospect Avenue on the west, "
+                "<p><strong>Which township.</strong> Asked which communities it "
+                "covers, Niles Township answers that it serves &ldquo;Niles "
+                "(East of Harlem and North of Devon)&rdquo;, among others. "
+                "Maine Township gives its boundaries as Mt. Prospect Avenue on the west, "
                 "Central Road on the north, Harlem Avenue on the east and Devon "
                 "Avenue on the south, and says they include parts of Niles; its "
                 'office is on <a href="tel:+18472972510">847-297-2510</a>. If '
@@ -28341,8 +28344,12 @@ GUIDES = [
                 "Cafe with a suggested donation of $2 a meal, and says: "
                 "&ldquo;You will not be denied a meal due to inability to "
                 "pay.&rdquo; It also describes a weekly pick-up lunch at the "
-                "Senior Center, and says &ldquo;Participants can only "
-                "participate in one of the above programs, not both.&rdquo;</p>",
+                "Senior Center (five meals a pick-up; RSVP by 9 a.m. "
+                "Thursdays on 847-588-8420), and says of that lunch and the "
+                "Niles Cafe: &ldquo;Participants can only participate in one "
+                "of the above programs, not both.&rdquo; The page does not say "
+                "whether that limit applies to Meals on Wheels home "
+                "delivery.</p>",
                 "<p><strong>The Niles Free Bus.</strong> The Village says the "
                 "Free Bus is &ldquo;a courtesy bus system operation within the "
                 "Village of Niles at no charge to riders&rdquo;, running "
