@@ -544,24 +544,6 @@
    "note": "Waits for PR #452 (same section) to merge or close."
   },
   {
-   "id": "ACQ-1487",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "priority": 1,
-   "executor": "worker (research and preparation only)",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "found_utc": "2026-12-21T21:05Z",
-   "key": "after-merge:449",
-   "task": "Sort out what package #449 contained (merged 21 Dec 15:16Z with #443 #444 #446 #447 #448; #445 merged 15:21Z; live.json shows main da6ff655 published 15:34Z): confirm each contained PR is closed/merged, nothing left open from the package, the publish lane's open_prs is clean, and spot-check that one page the package added or changed is live and matches main's _dist.",
-   "evidence": "gh api pulls/449 merged_at 2026-12-21T15:16:49Z; ops/live.json main da6ff655 published 2026-12-21T15:34Z",
-   "expected_tour_acquisition_value": "confirms the shipped pages are live, so the next cut starts from a clean state",
-   "done_when": "every PR in controller/package/contains is merged or listed as superseded, and one changed page is confirmed live",
-   "status": "ready"
-  },
-  {
    "id": "ACQ-1488",
    "workstream": "technical",
    "lane": "technical",
@@ -39050,6 +39032,31 @@
    "lesson": "A verify-our-line email to a regulator's general desk can be routed to a complaints unit; the answer asks what the guide is rather than confirming the wording.",
    "done_utc": "2026-12-21T18:30Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1487",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "found_utc": "2026-12-21T21:05Z",
+   "key": "after-merge:449",
+   "task": "Sort out what package #449 contained (merged 21 Dec 15:16Z with #443 #444 #446 #447 #448; #445 merged 15:21Z; live.json shows main da6ff655 published 15:34Z): confirm each contained PR is closed/merged, nothing left open from the package, the publish lane's open_prs is clean, and spot-check that one page the package added or changed is live and matches main's _dist.",
+   "evidence": "gh api pulls/449 merged_at 2026-12-21T15:16:49Z; ops/live.json main da6ff655 published 2026-12-21T15:34Z",
+   "expected_tour_acquisition_value": "confirms the shipped pages are live, so the next cut starts from a clean state",
+   "done_when": "every PR in controller/package/contains is merged or listed as superseded, and one changed page is confirmed live",
+   "status": "done",
+   "result": "Package #449 sorted out: #449 merged 21 Dec 15:16Z with its contents #443 #444 #446 #447 #448 (all merged=true per gh api); #445 merged 15:21Z separately. main head da6ff655 = ops/live.json main, published 15:34Z. Nothing from the package is left open; publish lane open_prs now empty; build lane keeps only #427. Spot check: the two new guides (parent-home-alone-winter-heat-illinois, parent-lease-moving-into-care-evanston) are live; the lease guide's live HTML differs from main's _dist only by Netlify's pretty-URL rewrite of the footer privacy link (/privacy.html -> /privacy), so the merged content is what is live.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #449, main da6ff655"
+   },
+   "lesson": "Live-vs-_dist byte comparisons differ by Netlify's pretty-URL link rewriting; compare after normalising .html links.",
+   "done_utc": "2026-12-21T20:59Z"
   }
  ],
  "blocked": [],
@@ -39060,7 +39067,7 @@
   "picked": "none",
   "why": "Worked: plans build +0, technical +0, retrospective lab look empty; stopped: no-worthwhile-work; resume: monitor 20:57Z, reads 22-23 Dec"
  },
- "last_verified_action": "ACQ-1486 done 2026-12-21T18:30Z: The State insurance regulator's information desk answered em-1218v01 on 21 Dec 17:27Z (via its external-review unit, signed by life-complaints staff) asking fo…",
+ "last_verified_action": "ACQ-1487 done 2026-12-21T20:59Z: Package #449 sorted out: #449 merged 21 Dec 15:16Z with its contents #443 #444 #446 #447 #448 (all merged=true per gh api); #445 merged 15:21Z separately. main…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -40140,9 +40147,13 @@
    "since_utc": "2026-12-21T20:56Z",
    "stock_ready_start": 102,
    "time_s": {
-    "monitor": 176
+    "monitor": 176,
+    "tasks": 35
    },
-   "mark_utc": "2026-12-21T20:58:56Z"
+   "mark_utc": "2026-12-21T20:59:31Z",
+   "deliverables": [
+    "verification:PR #449, main da6ff655"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
