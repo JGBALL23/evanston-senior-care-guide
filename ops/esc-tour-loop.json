@@ -39982,9 +39982,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSegwnXkaazQuzdkg4d",
-   "utc": "2026-12-21T18:26Z",
+   "utc": "2026-12-21T18:28Z",
    "since_utc": "2026-12-21T18:26Z",
-   "stock_ready_start": 102
+   "stock_ready_start": 102,
+   "productive_min": 1,
+   "time_s": {
+    "planning": 73,
+    "lab: nothing found": 78
+   },
+   "mark_utc": "2026-12-21T18:28:31Z"
   },
   "monitor": {
    "last_utc": "2026-12-21T08:57Z"
@@ -51136,9 +51142,9 @@
     "evidence": "The operator's Search Console record in state.json and scoreboard.search_console.",
     "output": "Demand topics for queries with no page; a title or description fix task for a low click-through page (search lane capacity permitting). No new read is a one-line result.",
     "why": "Real queries are the strongest demand evidence the site can get.",
-    "last_checked_utc": "2026-12-20T18:42Z",
-    "next_check_utc": "2026-12-21T18:42Z",
-    "last_result": "20 Dec 18:4xZ: newest Search Console read is still 19 Dec (supervising session, 20 Nov-17 Dec), already placed on the decision-search map by ACQ-1403. The read in this session's launch payload is dated 16 Dec (period 16 Nov-13 Dec), older. No new read: nothing to add.",
+    "last_checked_utc": "2026-12-21T18:27Z",
+    "next_check_utc": "2026-12-22T18:27Z",
+    "last_result": "21 Dec 18:3xZ: newest Search Console read is still 19 Dec (period 20 Nov-17 Dec), already used (ACQ-1403). The launch payload's read is dated 16 Dec (period 16 Nov-13 Dec), older. No new read: nothing to add.",
     "last_added": 0
    },
    {
@@ -51249,6 +51255,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-21T18:27Z search-console +0: 21 Dec 18:3xZ: newest Search Console read is still 19 Dec (period 20 Nov-17 Dec), already used (ACQ-1403). The launch payload's read is dated 16 Dec (period 16…",
    "2026-12-21T17:28Z competitor-gaps +1: 21 Dec: read top 3 pages (Humana, NCOA, Healthline; AARP 403) for medicare+assisted-living queries and top 3 for VA caregiver pay chart. Gap passed: AL cost fi…",
    "2026-12-21T16:58Z freshness +0: 21 Dec 2026: extracted every sentence on main's 134 built guides that pairs a dollar figure with 2025-2027 (26 guides). Those that change on 1 Jan 2027 already…",
    "2026-12-21T14:03Z demand-questions +0: 21 Dec 14:1xZ: one public-question search in family wording (Illinois parent, assisted living, December 2026) returned directory and Q&A index pages, no dated …",
@@ -51307,8 +51314,7 @@
    "2026-12-17T14:34Z live-accuracy +0: 17 Dec 14:3xZ: main is unchanged (4643afd) since this angle's quotecheck --all earlier today, whose findings are queued (ACQ-1263). This session also checked t…",
    "2026-12-17T14:34Z asset-gaps +0: 17 Dec 14:3xZ: no new evidence since this angle's run earlier today. The latest Search Console read is still Make's of 16 Dec. Today's new-guide count (4) is a…",
    "2026-12-17T13:26Z search-presence +0: 17 Dec, sub-agent with the research web-search index (not Google), 4 searches: memory care evanston il, dementia care evanston il, licensed assisted living eva…",
-   "2026-12-17T13:26Z operator-next +0: 17 Dec 13:3xZ (07:3x Chicago): ops/operator/NEXT.md already holds the Thu 17 Dec block (post plus email list by purpose, written earlier today), and the operat…",
-   "2026-12-17T13:25Z publish-ready +0: 17 Dec 13:3xZ: drafts head 07f3938 unchanged; no drafts-only page, so nothing qualifies for a publish batch. Worker guides go as review PRs against main."
+   "2026-12-17T13:26Z operator-next +0: 17 Dec 13:3xZ (07:3x Chicago): ops/operator/NEXT.md already holds the Thu 17 Dec block (post plus email list by purpose, written earlier today), and the operat…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -71683,10 +71689,10 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-20T23:42Z",
-     "run": "cse_014eaiSecNhio3L82xZvihXU",
+     "last_utc": "2026-12-21T18:28Z",
+     "run": "cse_014eaiSegwnXkaazQuzdkg4d",
      "project": null,
-     "result": "Lab look, 20 Dec 2026 (cse_014eaiSecNhio3L82xZvihXU), records lens search-demand with a question of my own: is there any search gap a local choosing family shows that needs neither the owner nor a dated event, and that no queued task already holds? Read this session: ops/research/gsc-2026-12-19-chrome.md (newest read; the fire payload carries the older 16 Dec read, so no new evidence arrived), ops/research/decision-search-map.md (first ten gaps), ledger entries GEOGRAPHY, EASIER-LOCAL-SEARCHES, HOME-CARE-STATE-LIST, MODEL, the 27 queued tasks and their dates, open PRs 418 and 432-438 and 446 …",
+     "result": "Lab look, 21 Dec 2026 (cse_014eaiSegwnXkaazQuzdkg4d). Lens offered: search-demand. Question taken: does the newest Search Console read show a cluster that no live project covers, and has the town-page play (TOWN-PAGES, GEOGRAPHY) produced its first search signal? Read today. Records: ops/research/gsc-2026-12-20-chrome.md (newest read on file; owner's browser, 24-hour view of 19-20 Dec); the launch payload's Make read (dated 16 Dec, period 16 Nov-13 Dec, older than the 19 Dec read already used by ACQ-1403); ops/research/lab-town-search-gap-2026-12-18.md; ledger entries TOWN-PAGES, GEOGRAPHY, L…",
      "marker": "2026-12-19T15:31Z"
     },
     "local-intent": {
@@ -71817,6 +71823,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-21T18:28Z",
+     "run": "cse_014eaiSegwnXkaazQuzdkg4d",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lab look, 21 Dec 2026 (cse_014eaiSegwnXkaazQuzdkg4d). Lens offered: search-demand. Question taken: does the newest Search Console read show a cluster that no live project covers, and has the town-page play (TOWN-PAGES, GEOGRAPHY) produced its first search signal? Read today. Records: ops/research/gsc-2026-12-20-chrome.md (newest read on file; owner's browser, 24-hour view of 19-20 Dec); the launch payload's Make read (dated 16 Dec, period 16 Nov-13 Dec, older than the 19 Dec read already used by ACQ-1403); ops/research/lab-town-search-gap-2026-12-18.md; ledger entries TOWN-PAGES, GEOGRAPHY, LOCAL-INTENT, SEARCH-STATEWIDE, EASIER-LOCAL-SEARCHES; the queue (ACQ-1399, ACQ-1485, ACQ-1072, ACQ-1435). Outside: the live site by curl (eight town pages: evanston, skokie, morton-grove, wilmette, glenview, lincolnwood, northbrook, rogers-park-west-ridge who-to-call, all 200); web search results pages for 'skokie senior services' and 'wilmette senior services help for elderly parent' (hosts shown: bbb.org, caring.com, care.com, visitingangels.com, thekey.com, patch.com, cityofevanston.org, mortongroveil.org, juf.org, sencarta.com, amadaseniorcare.com, homehelpershomecare.com). Candidates weighed: 1. Town pages beyond Evanston: the 20 Dec read has the first non-Evanston town queries ('skokie senior services' position 11.0, 'help at home skokie' 27.0; one impression each). The play's test is out; all eight pages are live. Building more town pages now would add to a play that has not yet been read. Recorded as evidence in ledger TOWN-PAGES and GEOGRAPHY (GEOGRAPHY untested -> running). Next read: 23 Dec. 2. Evanston care-type searches (19 of 56 queries in the 24-hour view, all at positions 23-98): covered by the community pages waiting on the owner's board line 1 (ACQ-1435, PRs #435/#436) and by experiment ACQ-1399. Nothing a worker may add without his answer. 3. National Medicare / assisted living cluster (the payload's largest: 'does medicare cover assisted living' 148 impressions at 33.7; the page at 37.9 with 1,631 impressions): covered by PJ01, PJ30 and ACQ-1485 (waiting on PR #452). A second change before that reading would spoil it. 4. Benefit Access Program and license-plate queries (best clicked page, 438 impressions, 5 clicks, position 18): covered by lab-calendar-bap-2026-12-18 and PJ30. No cluster with real impressions is left uncovered by a live project or a pending owner decision. Verdict: empty sprint, said plainly. The one new fact (first Skokie search impressions) is recorded in the ledger; everything else waits on the 23 Dec read, on merges in the daily cut, or on the owner."
+    },
     {
      "utc": "2026-12-21T17:58Z",
      "run": "cse_014eaiSerocUiJQR9HBBrGMt",
@@ -72546,18 +72564,6 @@
      "minutes": 0,
      "quick": false,
      "result": "Lens channels, question 1 (a page families read that does not name the guide, and what its keeper needs). Read today: the free senior-housing advisory that asked to be listed (19 Dec). Its own Directory of Partners and Support Services and its printed Senior Resource Directory (350+ pages, 10,000 copies, distributed twice a year; next edition printing January 2027) are pages that families and discharge planners read when they choose. As its Sponsorship page reads, though, a line there comes with advertising or with network membership. That makes it spending, or a paid or reciprocal arrangement, so it is the owner's decision; the recommendation (not to buy, not to ask for anything in return) is in the private table row. What its keeper needed from us, a free and neutral listing, was built: PR #428. Question 2 (a way of reaching families not yet tried): none new with a first test this week. The town pages for Wilmette, Glenview, Lincolnwood and Rogers Park in #426 each name about fifteen local services, so they reopen EMAIL-VERIFY-LINE for those towns once #426 is live (ledger reopen_when). That waits on the merge."
-    },
-    {
-     "utc": "2026-12-19T14:59Z",
-     "run": "cse_014eaiSeY5EwnRaEpbtxneZS",
-     "lens": "partners",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "19 Dec 15:2xZ, lens partners (offered). Question taken: which non-commercial pages rank for the highest-intent local searches in the 16 Dec Search Console read (memory care / dementia / alzheimer's care + Evanston, about 88 impressions in four weeks at positions 67 to 90, no click), and does any of them not list the guide yet. One web search (memory care Evanston IL resources families dementia support): page one holds the City of Evanston Dementia Friendly resources page (already approached: in operator stock as shipped), and otherwise national directories, two home-care franchises' location pages and one directory-style site; no library, township, hospital or nonprofit page that families read and that has not been approached. Ledger LOCAL-INTENT already records memory-care and nursing-home pages for Evanston as tried; its reopen condition is the next weekly Search Console read (23 Dec), not met. Empty look: no keeper to build for, nothing built."
     }
    ],
    "lenses": [
@@ -72708,9 +72714,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
+    "empty_streak": 2,
     "empty_minutes": 1,
-    "last_utc": "2026-12-21T17:58Z",
+    "last_utc": "2026-12-21T18:28Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },

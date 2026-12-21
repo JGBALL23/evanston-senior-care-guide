@@ -87,16 +87,17 @@
    "approach": "One who-to-call page for each town",
    "status": "running",
    "hypothesis": "A page for a town's own searches is also a true reason to write to the fifteen or so services it names and a local landing for that town's group.",
-   "tried": "Evanston and Skokie live; Morton Grove live 18 Dec; Wilmette in review; Glenview, Rogers Park and West Ridge, Lincolnwood and Northbrook queued for 19 and 20 Dec under the owner's daily page limit.",
-   "result": "A State representative's office adapted the Evanston sheet and names the guide. Search results for the town pages are not read yet (first read 23 Dec, ACQ-1072).",
+   "tried": "Evanston, Skokie (17 Dec), Morton Grove (18 Dec), Wilmette, Glenview, Lincolnwood, Northbrook and Rogers Park/West Ridge: all eight town pages answer 200 on the live site on 21 Dec 2026 (checked by curl).",
+   "result": "A State representative's office adapted the Evanston sheet and names the guide. First search signal: the owner's-browser Search Console read of 20 Dec (24-hour view, ops/research/gsc-2026-12-20-chrome.md) shows 'skokie senior services' at position 11.0 and 'help at home skokie' at 27.0, one impression each, no click, three days after the Skokie page went live. Too small to judge. 21 Dec web search (one index, not Google): 'skokie senior services' and 'wilmette senior services help for elderly parent' still show sellers, directories and the BBB; the guide does not appear there.",
    "why": "Running.",
    "unknown": "Whether town pages reach the first results page for '[town] senior services', and whether those searchers are families at a decision.",
    "reopen_when": "The Search Console reads of 23 and 30 Dec.",
    "unexplored": "Towns beyond the North Shore (entry GEOGRAPHY).",
    "sources": "strategy/programs P2; queue ACQ-1307, ACQ-1308, ACQ-1323, ACQ-1324",
    "first_utc": "2026-12-18T00:00Z",
-   "updated_utc": "2026-12-18T18:10Z",
-   "updated_by": "audit of 18 Dec 2026 (seeded from the records named under sources)"
+   "updated_utc": "2026-12-21T18:28Z",
+   "updated_by": "cse_014eaiSegwnXkaazQuzdkg4d",
+   "running_since_utc": "2026-12-21T18:28Z"
   },
   {
    "id": "SEARCH-STATEWIDE",
@@ -286,18 +287,26 @@
   {
    "id": "GEOGRAPHY",
    "approach": "Ground beyond Evanston and the North Shore",
-   "status": "untested",
+   "status": "running",
    "hypothesis": "The same plays work in the next towns, and a larger area lifts every ceiling.",
-   "tried": "18 Dec 2026 (cse_014eaiSbpPBjMbej5UWtqsEa): read the Search Console query table of 16 Dec (16 Nov to 13 Dec). Of the 107 queries with 5 or more impressions, 15 name Evanston and 0 name any other town.",
-   "result": "No search signal yet for any town beyond Evanston. The first town pages outside Evanston (Skokie, Morton Grove) went live on 17 and 18 Dec.",
-   "why": "Not tried. The narrow area is also why the pool of organisations for emails ran out in three weeks.",
-   "unknown": "Whether the town pages draw search or referral visits; reads due 23 and 30 Dec.",
-   "reopen_when": "The Search Console reads of 23 and 30 Dec show a query or page view for Skokie or Morton Grove; or the owner names a market.",
+   "tried": "18 Dec 2026: of the 107 queries with 5+ impressions in the 16 Dec read, 15 named Evanston and 0 another town. 21 Dec 2026: the 20 Dec read (24-hour view) has the first non-Evanston town queries ('skokie senior services' position 11, 'help at home skokie' 27; 1 impression each). Seven town pages beyond Evanston are live (entry TOWN-PAGES).",
+   "result": "First signal for a town beyond Evanston: one impression at position 11 for Skokie, 20 Dec. Not yet a visit.",
+   "why": "Running through TOWN-PAGES: the test is now out.",
+   "unknown": "Whether the town pages draw clicks and tour-path steps; whether impressions grow over the 23 and 30 Dec reads.",
+   "reopen_when": "The Search Console reads of 23 and 30 Dec: impressions and clicks on the eight town pages; towns beyond the North Shore only after those reads show clicks, or the owner names a market.",
    "unexplored": "A sister guide under another name; statewide pages that already rank as the entry.",
    "sources": "planner/stock/how (THE AREA AND THE FIT); owner_decisions 2026-12-18",
    "first_utc": "2026-12-18T00:00Z",
-   "updated_utc": "2026-12-18T20:47Z",
-   "updated_by": "cse_014eaiSbpPBjMbej5UWtqsEa"
+   "updated_utc": "2026-12-21T18:28Z",
+   "updated_by": "cse_014eaiSegwnXkaazQuzdkg4d",
+   "running_since_utc": "2026-12-21T18:28Z",
+   "history": [
+    {
+     "utc": "2026-12-21T18:28Z",
+     "from": "untested",
+     "to": "running"
+    }
+   ]
   },
   {
    "id": "PRINTABLES",
