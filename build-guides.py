@@ -953,6 +953,10 @@ SRC = {
                            'https://www.dhs.state.il.us/page.aspx?item=172735'),
     "idoa_self_neglect_dep": ('Illinois Department on Aging \u2014 Self-Neglect (#Engage2Change brochure)',
                               'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/engage/documents/engage2change-self-neglect-brochure.pdf'),
+    # 19 Dec 2026 (ESCG worker ACQ-1400): the federal OIG's own advisory
+    # opinion, cited for what it says about the arrangement it reviewed.
+    "oig_ao_14_01": ('HHS Office of Inspector General — Advisory Opinion No. 14-01 (issued 13 January 2014)',
+                     'https://www.oig.hhs.gov/documents/advisory-opinions/678/AO-14-01.pdf'),
     "idoa_helpline": ('Illinois Department on Aging — Senior HelpLine',
                       'https://ilaging.illinois.gov/resources/helpline-main.html'),
     "idoa_aaa_list": ('Illinois Department on Aging — Area Agencies on Aging list',
@@ -1114,6 +1118,27 @@ SRC = {
                   'https://www.lincolnwoodil.org/270/Social-Services'),
     "lw_rescue": ('Village of Lincolnwood \u2014 Rescue Rangers',
                   'https://www.lincolnwoodil.org/433/Rescue-Rangers'),
+    # Northbrook who-to-call (ESCG worker ACQ-1324, 20 Dec 2026): each office's
+    # own page for its own services, contacts and eligibility, read that day
+    # (owner's rule of 15 Dec 2026 on official sites).
+    "nb_senior": ('Village of Northbrook \u2014 Senior Services',
+                  'https://www.northbrook.il.us/210/Senior-Services'),
+    "nb_taxi": ('Village of Northbrook \u2014 Subsidized Taxi Program',
+                'https://www.northbrook.il.us/827/Subsidized-Taxi-Program'),
+    "nb_taxi_faq": ('Village of Northbrook \u2014 Senior Services questions and answers',
+                    'https://www.northbrook.il.us/m/faq?cat=16'),
+    "nft_financial": ('Northfield Township \u2014 Financial Assistance and Dial-A-Ride',
+                      'https://northfieldtownship.com/financial-assistance/'),
+    "nft_about": ('Northfield Township \u2014 What is Township Government?',
+                  'https://northfieldtownship.com/what-is-township-government/'),
+    "nft_pantry": ('Northfield Township \u2014 Food Pantry',
+                   'https://northfieldtownship.com/food-pantry/'),
+    "nssc_support": ('North Shore Senior Center \u2014 Support and Resources',
+                     'https://www.nssc.org/programs/support-and-resources/'),
+    "nssc_aps": ('North Shore Senior Center \u2014 Adult Protective Services',
+                 'https://www.nssc.org/programs/adult-protective-services/'),
+    "nbpl_home": ('Northbrook Public Library \u2014 Home Delivery Service',
+                  'https://www.northbrook.info/home-delivery-service/'),
     "idoa_ombudsman_regions": ('Illinois Department on Aging — Regional Long-Term Care Ombudsman Program contact list',
                                'https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html'),
     # Who to call in Evanston, 2026-11-29.
@@ -1766,6 +1791,28 @@ SRC = {
                        'Self-Neglect and Provider Collaboration Policy (PDF, effective 1 June 2020)',
                        'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/'
                        'IDoA%20-%20APS%20Reports%20of%20Self-Neglect%20Policy%206.1.20.pdf'),
+    # Winter at home for an older parent, read 2026-12-20 (ESCG worker).
+    "dceo_liheap": ('Illinois Department of Commerce and Economic Opportunity \u2014 Utility Bill Assistance (LIHEAP)',
+                    'https://dceo.illinois.gov/communityservices/utilitybillassistance.html'),
+    "dceo_liheap_apply": ('Illinois Department of Commerce and Economic Opportunity \u2014 LIHEAP: How To Apply',
+                          'https://dceo.illinois.gov/communityservices/utilitybillassistance/howtoapply.html'),
+    "dceo_liheap_faqs": ('Illinois Department of Commerce and Economic Opportunity \u2014 LIHEAP: Frequently Asked Questions',
+                         'https://dceo.illinois.gov/communityservices/utilitybillassistance/faqs.html'),
+    "icc_winter_rule_2025": ('Illinois Commerce Commission \u2014 Illinois winter disconnection rule in effect through March (news release, 9 December 2025)',
+                             'https://www.illinois.gov/content/dam/soi/en/web/illinois/iisnewsattachments/31990-120925-12.09.25-winter-weather.pdf.pdf'),
+    "idph_cold_weather": ('Illinois Department of Public Health \u2014 Cold Weather Health and Safety',
+                          'https://dph.illinois.gov/topics-services/prevention-wellness/cold-weather-health-and-safety.html'),
+    # 21 Dec 2026 (ESCG worker ACQ-1472): the renter's lease guide.
+    "ilga_735_9_213_1": ('Illinois Compiled Statutes \u2014 735 ILCS 5/9-213.1, Duty of landlord to mitigate damages',
+                         'https://ftp.ilga.gov/ILCS/Ch%200735/Act%200005/073500050K9-213.1.html'),
+    "ilga_hb5292_status": ('Illinois General Assembly \u2014 Bill Status of HB5292, 104th General Assembly (Tenant-Termination of Lease)',
+                           'https://ftp.ilga.gov/legislation/104/BillStatus/HTML/10400HB5292.html'),
+    "ilga_hb5292_text": ('Illinois General Assembly \u2014 HB5292 as introduced, 104th General Assembly',
+                         'https://ftp.ilga.gov/legislation/104/HB/10400HB5292.htm'),
+    "evanston_rlto": ('City of Evanston \u2014 Residential Landlord and Tenant Ordinance (RLTO): key documents and frequently asked questions',
+                      'https://www.cityofevanston.org/departments/community_development/housing_grants/landlord_tenant_resources/rlto_ordinance.php'),
+    "evanston_lt_resources": ('City of Evanston \u2014 Landlord & Tenant Resources',
+                              'https://www.cityofevanston.org/departments/community_development/housing_grants/landlord_tenant_resources/index.php'),
 }
 
 
@@ -15094,7 +15141,9 @@ GUIDES = [
     {
         "slug": "assisted-living-money-runs-out-illinois",
         # 15 Dec 2026 (ESCG worker ACQ-1132, directory audit, after reader check A).
-        "figures_except": "the HFS and IDHS contact lines, read on 15 December 2026",
+        # 20 Dec 2026 (ESCG worker ACQ-1453, package review): the IDHS helpline TTY is now the one IDHS's own page gives, read 20 Dec.
+        "figures_except": ("the HFS and IDHS contact lines, read on 15 December 2026, and the TTY "
+                           "number IDHS&rsquo;s own page gives for its Customer Help Line, read on 20 December 2026"),
         "bridge": ("Knowing what happens when the money runs out is a different "
                    "question from knowing which level of care your parent needs "
                    "now."),
@@ -15125,7 +15174,8 @@ GUIDES = [
         "sources": srcs("medicare_ltc_cov", "hfs_slp", "hfs_slf", "hfs_ltc_clients",
                         "idoa_state_federal_book", "idph_al_itr_form", "hfs_slp_complaint",
                         "idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman", "hfs_slp_locate",
-                        "hfs_slp_cook", "hfs_3191", "hfs_slp_resident_complaint", "hfs_contacts"),
+                        "hfs_slp_cook", "hfs_3191", "hfs_slp_resident_complaint", "hfs_contacts",
+                        "idhs_contact"),
         "body": [
             ("Medicare and most health insurance will not step in", [
                 "<p>Families often hope that when savings run low, Medicare will "
@@ -15205,8 +15255,10 @@ GUIDES = [
                 "Benefits Hotline as <strong>1-800-226-0768</strong> (TTY "
                 "1-877-204-1012); for questions about, or help with, a Medicaid "
                 "application, the same page gives the Department of Human "
-                "Services Customer Helpline, <strong>1-800-843-6154</strong> (TTY "
-                "1-800-447-6404); and the fact "
+                "Services Customer Helpline, <strong>1-800-843-6154</strong>. For "
+                "that line&rsquo;s TTY, IDHS&rsquo;s own contact page gives "
+                "1-866-324-5553; HFS&rsquo;s page prints another, 1-800-447-6404. "
+                "The fact "
                 "sheet gives HFS&rsquo;s Bureau of Long-Term Care as "
                 "<strong>217-782-0545 or 844-528-8444</strong> (toll free).</p>",
             ]),
@@ -27463,7 +27515,744 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "parent-home-alone-winter-heat-illinois",
+        "bridge": ("Whether your parent can keep the heat on is a separate "
+                   "question from whether living alone is still the right "
+                   "amount of care for them."),
+        "reviewed": "2026-12-20",
+        "title": "Is My Parent Safe Home Alone This Winter? Heat Help in Illinois",
+        "h1": ("Can my parent safely stay home alone this winter in Illinois, "
+               "and what help is there with heat?"),
+        "desc": ("Illinois's cold-weather warning signs for older adults, LIHEAP "
+                 "help with heating bills, and the winter rule that limits "
+                 "utility shut-offs."),
+        "intent": "staying at home / costs",
+        "answer": ("<strong>A cold house is a health risk for an older "
+                   "parent, not only a comfort problem.</strong> The Illinois Department of Public Health "
+                   "(IDPH) warns that &ldquo;Even mildly cool indoor "
+                   "temperatures of 60 degrees to 65 degrees F for an extended "
+                   "period of time can trigger hypothermia&rdquo;, and that "
+                   "older adults are particularly at risk. If the worry is the "
+                   "bill, Illinois&rsquo;s Low Income Home Energy Assistance "
+                   "Program (LIHEAP) began taking applications from adults aged "
+                   "60 and older on 1 October 2026, and the Illinois Commerce "
+                   "Commission describes a winter rule, in effect from 1 "
+                   "December to 31 March, that limits utilities from "
+                   "disconnecting eligible customers whose primary source of "
+                   "home heating is gas or electricity."),
+        "sources": srcs("idph_cold_weather", "dceo_liheap", "dceo_liheap_apply",
+                        "dceo_liheap_faqs", "icc_winter_rule_2025"),
+        "body": [
+            ("Why the cold is a bigger risk for an older parent", [
+                "<p>IDPH&rsquo;s cold-weather page names hypothermia and "
+                "frostbite as the most common cold-related health problems, "
+                "and explains why an older parent is more exposed: &ldquo;Older "
+                "adults often make less body heat because of a slower "
+                "metabolism and less physical activity.&rdquo; It also warns "
+                "that low body temperature affects the brain, so a person may "
+                "not realize it is happening. The risk is not only outdoors: "
+                "&ldquo;Even mildly cool indoor temperatures of 60 degrees to "
+                "65 degrees F for an extended period of time can trigger "
+                "hypothermia.&rdquo; A parent who turns the thermostat down "
+                "to save money may be taking exactly that risk.</p>",
+                "<p>IDPH&rsquo;s advice is direct: &ldquo;If you are 65 years "
+                "of age or older, check the temperature in your home often "
+                "during severely cold weather.&rdquo; It also asks people to "
+                "check on older friends and neighbors often to make sure "
+                "their homes are adequately heated. The warning signs it lists "
+                "for adults are shivering, exhaustion, confusion, fumbling "
+                "hands, memory loss, slurred speech and drowsiness. If you "
+                "notice them, IDPH says to take the person&rsquo;s "
+                "temperature, and that below 95&deg;F the situation is an "
+                "emergency that needs medical attention immediately.</p>",
+                "<p>Two more points on the same page matter for a parent who "
+                "lives alone. Snow shoveling: IDPH notes that &ldquo;Cold "
+                "weather itself, without any physical exertion, puts an extra "
+                "strain on your heart&rdquo;, and advises anyone with heart "
+                "trouble or a chronic health condition to talk to their health "
+                "care provider before shoveling. Makeshift heating: its "
+                "reminders include &ldquo;Do not use a gas oven to heat your "
+                "home.&rdquo; and never using a generator indoors, even with "
+                "doors or windows open, because of carbon monoxide.</p>",
+            ]),
+            ("Help with the heating bill: LIHEAP", [
+                "<p>The Illinois Department of Commerce and Economic "
+                "Opportunity (DCEO) runs LIHEAP, which it says &ldquo;helps "
+                "eligible low-income households pay for home energy services "
+                "(primarily heating during winter months).&rdquo; Its How to "
+                "Apply page states: &ldquo;The LIHEAP application period is "
+                "October 1, 2026, to August 13, 2027, or until funding is "
+                "exhausted.&rdquo; Older adults aged 60 and over were in the "
+                "group that could apply from 1 October 2026, as were "
+                "households already disconnected, with a disconnect date "
+                "within 7 days, or with less than 25% left in their propane "
+                "tank; other income-eligible households could start on 1 "
+                "November 2026.</p>",
+                "<p><strong>Income.</strong> For customers of Ameren Illinois, "
+                "ComEd, Nicor Gas, North Shore Gas and Peoples Gas, DCEO "
+                "measures the household&rsquo;s combined gross income for the "
+                "30 days before the application against 300% of the Federal "
+                "Poverty Guidelines. Its table for the 2027 program year gives "
+                "$3,990 for 30 days ($47,880 a year) for a household of one, "
+                "and $5,410 for 30 days ($64,920 a year) for a household of "
+                "two. DCEO adds that the state reserves the right to adjust "
+                "these levels based on federal funding, so treat them as the "
+                "published limits, not a promise of a benefit. For "
+                "households that buy their heat from other, federally funded "
+                "utilities or energy vendors, DCEO states a different test: "
+                "income at or below 60% of the State Median Income. A parent whose "
+                "heat is included in the rent is not shut out: &ldquo;If you "
+                "rent, and your heat is included in the rent, you may be "
+                "eligible for a LIHEAP benefit.&rdquo;</p>",
+                "<p><strong>How to apply.</strong> DCEO directs applicants to "
+                "submit an online Request for Services form at "
+                "helpillinoisfamilies.com, after which the local agency for "
+                "the county contacts them by email or phone to confirm "
+                "eligibility and work out the benefit. Applicants can also go "
+                "to their local agency directly, and the Help Illinois "
+                "Families call center on <strong>1-833-711-0374</strong> "
+                "gives live help with the form. DCEO says that anyone who has "
+                "not heard from the county agency after 3 weeks should "
+                "contact it directly, and that a household with a disconnect "
+                "notice, or already disconnected from heat-related gas or "
+                "electric, should call the county agency directly. If your "
+                "parent cannot get to "
+                "an application site, DCEO&rsquo;s FAQ says a phone "
+                "application, a home visit or a mail-in application may be "
+                "used, and lists when local agency staff make a home "
+                "visit.</p>",
+                "<p><strong>What to have ready.</strong> DCEO lists proof of "
+                "the last 30 days&rsquo; income for each household member "
+                "(for example a Social Security, VA or DHS benefit), a recent "
+                "heating or electric bill if the household pays it directly, "
+                "Social Security cards or ITINs where people have them, and a "
+                "rental agreement if the heat is included in the rent. Its FAQ "
+                "says that once an application is complete and the "
+                "household&rsquo;s service is still connected, the local "
+                "agency will notify the applicant of approval or denial "
+                "within 30 days (a household already disconnected should use "
+                "Reconnection Assistance, described below), that payments are "
+                "made by the local agency within 45 days after approval, and "
+                "that &ldquo;LIHEAP provides a one-time benefit per "
+                "Program Year to eligible customers.&rdquo; The same answer "
+                "adds that a household that has not had Reconnection "
+                "Assistance that program year and then receives a disconnect "
+                "notice, or is disconnected, can apply to the local agency "
+                "for it. Income-eligible "
+                "LIHEAP customers of the five utilities named above also receive a monthly "
+                "discount on their natural gas bill through the "
+                "state&rsquo;s Low Income Discounts, according to the same "
+                "How to Apply page; DCEO&rsquo;s FAQ says that from 1 "
+                "January 2026 these discounts are also available to ComEd "
+                "electric customers, and the How to Apply page says "
+                "households that do not qualify for LIHEAP may still be "
+                "eligible for them through their gas company or ComEd.</p>",
+            ]),
+            ("Can the heat be shut off in winter?", [
+                "<p>The most recent reminder this guide found from the "
+                "Illinois Commerce Commission (ICC), dated 9 December 2025, "
+                "describes the state&rsquo;s winter weather rule as in effect "
+                "from 1 December to 31 March. It says the rule "
+                "&ldquo;limits utilities from disconnecting eligible "
+                "customers who use electric or gas as their primary source of "
+                "home heating.&rdquo; LIHEAP and Percentage of Income Payment "
+                "Plan (PIPP) participants, electric space-heating customers, "
+                "and military personnel and veterans &ldquo;cannot be "
+                "disconnected if they fall behind on their utility "
+                "bills&rdquo;; the rule does not cover disconnections for "
+                "theft, tampering or safety.</p>",
+                "<p>For other residential customers whose primary source of "
+                "heat the previous winter was gas or electricity, the ICC "
+                "says the utility cannot "
+                "disconnect for non-payment unless it has offered a Deferred "
+                "Payment Agreement with a down payment of no more than 10 "
+                "percent, given contact details for aid agencies, the customer "
+                "has refused the agreement, and the notice rules have been "
+                "met. The ICC also says the rule protects residential "
+                "customers from disconnection when temperatures are forecast "
+                "at or below 32&deg;F, and on days before holidays and "
+                "weekends when the forecast is expected to drop to freezing. "
+                "The ICC tells customers with past-due balances to contact "
+                "their utility to enroll in a Deferred Payment Agreement. "
+                "If service has already been cut off, the ICC tells customers "
+                "to contact the utility about reconnection for less than the "
+                "full amount owed, and its Consumer Services Division is on "
+                "<strong>1-800-524-0795</strong>.</p>",
+                "<p>LIHEAP itself has an emergency route. DCEO&rsquo;s FAQ "
+                "describes Reconnection Assistance, subject to funding, for a "
+                "household that is disconnected, or has a disconnection "
+                "notice within the next seven days, from an energy source "
+                "needed for heating, or whose delivered-fuel supplier has "
+                "refused to deliver when the tank is at 25% or below, and "
+                "says crisis assistance "
+                "is provided within 48 hours of a complete application, or "
+                "within 18 hours if the temperature is below 32&deg;F at that "
+                "time.</p>",
+            ]),
+            ("When winter worries mean it is time for more help", [
+                "<p>None of the official pages above tells a family when a "
+                "parent should stop living alone, and this guide will not "
+                "invent a rule. But a winter that brings confusion, a cold "
+                "house the parent did not notice, a fall on ice or a stove "
+                "used for heat is information worth acting on. If loneliness "
+                "and isolation are part of the picture, "
+                '<a href="/guides/parent-living-alone-lonely-illinois/">My '
+                "parent lives alone and is lonely: what help is there?</a> "
+                "covers the state&rsquo;s own programs; if falls are the "
+                "worry, see "
+                '<a href="/guides/parent-keeps-falling-at-home-illinois/">My '
+                "parent keeps falling at home</a>. For help in the home paid "
+                "for by the state, see "
+                '<a href="/guides/illinois-community-care-program/">the '
+                "Illinois Community Care Program</a>, and to weigh help at "
+                "home against a move, "
+                '<a href="/guides/home-care-or-assisted-living-illinois/">Home '
+                "care or assisted living for a parent in Illinois</a>. The "
+                '<a href="/">free six-question assessment</a> on the home page '
+                "is a private way to see which level of care your "
+                "parent&rsquo;s situation points to.</p>",
+            ]),
+            ("What this guide will not tell you", [
+                "<p>This guide does not list warming centers, local emergency "
+                "numbers or which utility serves a particular street, because "
+                "the official pages it is allowed to cite do not give them for "
+                "Evanston. For those, use the City of Evanston&rsquo;s own "
+                "notices and the name on your parent&rsquo;s bill. It also "
+                "does not say how much a LIHEAP benefit will be: DCEO says the "
+                "local agency determines the amount once eligibility is "
+                "confirmed.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "parent-lease-moving-into-care-evanston",
+        "bridge": ("Working out what is still owed on the lease is a separate "
+                   "question from working out what level of care your parent "
+                   "actually needs."),
+        "reviewed": "2026-12-21",
+        "title": "A Parent's Evanston Lease and a Move Into Care: What Is Owed",
+        "h1": ("My parent rents in Evanston and has to move into assisted "
+               "living or a nursing home before the lease ends. Do we still "
+               "owe the rent?"),
+        "desc": ("What Illinois law says about a landlord's duty to mitigate "
+                 "damages when a tenant leaves early, what Evanston's rental ordinance page "
+                 "covers, and who to ask."),
+        "intent": "parent renting Evanston moving to assisted living or nursing home break lease rent owed",
+        "answer": ("<strong>Moving into care does not, on its own, end a lease "
+                   "under any Illinois statute this guide could find, so start "
+                   "by asking the landlord in writing to agree an end date.</strong> "
+                   "What Illinois law does say, statewide, is that a landlord "
+                   "&ldquo;shall take reasonable measures to mitigate the "
+                   "damages recoverable against a defaulting lessee&rdquo; "
+                   "(735 ILCS 5/9-213.1). A 2026 bill in the Illinois House "
+                   "would have let a tenant found, after signing the lease, to "
+                   "need long-term, full-time care, or that tenant&rsquo;s legal "
+                   "representative, end a lease on at least 30 days&rsquo; "
+                   "written notice, and would have let the landlord or the "
+                   "estate end it after a tenant&rsquo;s death, but only for "
+                   "leases signed on or after the bill took effect; its last "
+                   "recorded action, on 27 March 2026, sent it "
+                   "back to the House Rules Committee. For a unit covered by "
+                   "Evanston&rsquo;s Residential Landlord and Tenant Ordinance, "
+                   "the City&rsquo;s own page says a security deposit must be "
+                   "returned within 21 days after move-out. This page explains "
+                   "published rules; it is not legal advice."),
+        "sources": srcs("ilga_735_9_213_1", "ilga_hb5292_status", "ilga_hb5292_text",
+                        "evanston_rlto", "evanston_lt_resources"),
+        "body": [
+            ("Does the rent stop when your parent moves out?", [
+                "<p>Not automatically. A lease is a contract for a set term, "
+                "and this guide could not find an Illinois statute in force "
+                "that ends a residential lease, or lets a tenant end one early, "
+                "because the tenant is moving into assisted living or a "
+                "nursing home; it searched twice. The bill described below "
+                "was written to create such a right, and it has not "
+                "passed.</p>",
+                "<p>What Illinois law does say, in one sentence that applies "
+                "across the state, is that after 1 January 1984 &ldquo;a "
+                "landlord or his or her agent shall take reasonable measures "
+                "to mitigate the damages recoverable against a defaulting "
+                "lessee.&rdquo; That is section 9-213.1 of the Code of Civil "
+                "Procedure, headed &ldquo;Duty of landlord to mitigate "
+                "damages.&rdquo; In plain terms, if a tenant stops paying "
+                "before the lease ends, what the landlord can recover from "
+                "the tenant is subject to that duty. The section itself does "
+                "not say which measures count as reasonable, how quickly a "
+                "landlord must act, or how much a tenant who leaves early may "
+                "still owe; those depend on the facts and, if it comes to it, "
+                "on a court.</p>",
+            ]),
+            ("A bill that would have changed this, and where it stands", [
+                "<p>On 10 February 2026 a bill, HB5292, was introduced in the "
+                "Illinois House to add a new section to the Landlord and "
+                "Tenant Act. Its synopsis, as introduced, says it would let a "
+                "tenant, or the legal representative of a tenant, who has been "
+                "determined after the lease was entered into to need "
+                "long-term, full-time care end a residential "
+                "lease without penalty or liability on at least 30 days&rsquo; "
+                "written notice, with an explanation of the reason and the "
+                "expected length of the tenant&rsquo;s departure. It would "
+                "also let the landlord or the representative of the "
+                "tenant&rsquo;s estate end the lease after the tenant&rsquo;s "
+                "death (or the death of all tenants) on at least 30 days&rsquo; "
+                "written notice to the other party, and it would apply only to "
+                "leases signed on or after it took effect.</p>",
+                "<p>The General Assembly&rsquo;s bill status for HB5292, read "
+                "for this guide on 21 December 2026, gives its last action as "
+                "27 March 2026, when it was re-referred to the House Rules "
+                "Committee under House Rule 19(a). A bill in committee is a "
+                "proposal, not law. If you see it described elsewhere as a "
+                "right your parent already has, check the bill status "
+                "first.</p>",
+            ]),
+            ("What Evanston&rsquo;s ordinance covers, and what the City&rsquo;s page says", [
+                "<p>Evanston has its own Residential Landlord and Tenant "
+                "Ordinance (RLTO), Title 5, Chapter 3 of the City Code. The "
+                "City says the City Council approved amendments on 22 July "
+                "2024 and that the amended ordinance became effective on "
+                "1 January 2025. It applies only in Evanston, and only to "
+                "units it covers. The City&rsquo;s page says &ldquo;All "
+                "rentals in the City of Evanston are covered except for "
+                "residences at&rdquo; educational facilities, religious "
+                "facilities and licensed shared housing facilities, medical or "
+                "geriatric facilities, short-term hotel and motel stays, co-ops "
+                "occupied by the shareholder, and lease-to-own units, and that "
+                "a landlord must disclose in writing that a unit is exempt "
+                "before accepting any money from a prospective tenant.</p>",
+                "<p>On security deposits, the City&rsquo;s page says a "
+                "deposit cannot exceed one and a half months&rsquo; rent, must "
+                "be held in a separate account, and &ldquo;must be returned "
+                "within 21 days after move-out, with an itemized list of "
+                "deductions if applicable.&rdquo; It adds that if a landlord "
+                "fails to return a deposit, a tenant can sue for damages of up "
+                "to twice the amount withheld, plus attorney fees. The same "
+                "page says a lease cannot include a waiver of a tenant&rsquo;s "
+                "rights.</p>",
+                "<p>What this guide could not confirm: the City&rsquo;s "
+                "frequently asked questions do not address a tenant who moves "
+                "into care before the lease ends or a tenant&rsquo;s death. "
+                "They mention re-renting only for a tenant who ends the lease "
+                "because the landlord did not make repairs within 10 days of "
+                "written notice, saying that tenant &ldquo;may still be "
+                "responsible for rent unless the landlord successfully "
+                "re-rents the unit&rdquo;; the page does not say whether the "
+                "same applies to a tenant who leaves for any other reason. "
+                "The full ordinance text and the City&rsquo;s summary are kept "
+                "in the City&rsquo;s online document center, and the City&rsquo;s "
+                "page also links the chapter of the City Code itself on an "
+                "outside code library; this guide could open neither when it "
+                "tried on 21 December 2026, so it does not say what the "
+                "ordinance itself provides on those points.</p>",
+                "<p>If your parent has no written lease and the unit is "
+                "covered by Evanston&rsquo;s ordinance, the City&rsquo;s "
+                "frequently asked questions on the ordinance say that "
+                "&ldquo;If a landlord accepts rent without a written lease, "
+                "the lease is assumed to be valid with the terms initially "
+                "agreed upon, up to a maximum of one year.&rdquo;; the page "
+                "does not say what applies to a unit the ordinance does not "
+                "cover.</p>",
+                "<p>The City says it has contracted the Metropolitan Tenants "
+                "Organization (MTO) and the Lawyers Committee for Better "
+                "Housing (LCBH) for residents and landlords who need help with "
+                "landlord-tenant issues. The City lists the MTO hotline through "
+                "311 or directly at <strong>773-292-4988</strong>, Monday to "
+                "Friday, 1 to 5pm, and says callers should leave a message and "
+                "MTO will get back to them within 2 business days; you can also "
+                "text &lsquo;Evanston&rsquo; to <strong>205-736-0293</strong>. "
+                "That is the place to ask what the ordinance says about your "
+                "parent&rsquo;s lease.</p>",
+            ]),
+            ("If your parent dies before the lease ends", [
+                "<p>This guide could not find an Illinois statute in force "
+                "that says what happens to a residential lease when the tenant "
+                "dies, and it did not find the answer on the City of "
+                "Evanston&rsquo;s page. The 2026 bill above would have let the "
+                "landlord or the estate&rsquo;s representative end the lease "
+                "on 30 days&rsquo; written notice, but, as of the bill status "
+                "read on 21 December 2026, it had not passed. Whoever is "
+                "handling your parent&rsquo;s estate should ask a lawyer, or "
+                "the City-contracted landlord-tenant services above, before "
+                "agreeing to pay rent for the rest of the term or before "
+                "clearing the apartment.</p>",
+            ]),
+            ("Practical steps that do not depend on the answer", [
+                "<p>None of these is a legal rule; they are the steps that "
+                "keep the options open whichever way the law falls.</p>",
+                "<ul>"
+                "<li><strong>Read the lease first.</strong> Look for any "
+                "clause about ending the lease early, subletting or assigning "
+                "it, and how notice must be given.</li>"
+                "<li><strong>Talk to the landlord early</strong>, as soon as a "
+                "move date is likely, rather than after your parent has "
+                "left.</li>"
+                "<li><strong>Ask in writing for an agreement to end the "
+                "lease</strong> on a set date, signed by the landlord and by "
+                "your parent or the person with authority to act for them, "
+                "and keep a copy.</li>"
+                "<li><strong>Offer to help find a replacement tenant</strong>, "
+                "and keep a record of what you offered and when.</li>"
+                "<li><strong>Give notice of the move in writing</strong>, keep "
+                "copies of every letter, email and rent payment, photograph "
+                "the apartment when it is emptied, and give the landlord an "
+                "address for the security deposit.</li>"
+                "</ul>",
+                "<p>If paying the rent still owed is the problem, the "
+                "City&rsquo;s Landlord &amp; Tenant Resources page says rent "
+                "assistance may be available and lists the Suburban Cook "
+                "County Entry Point at (877) 426-6515 and the Connections for "
+                "the Homeless Prevention voicemail at 847-475-7070 ext. 134 "
+                "for City of Evanston, Cook County and State of Illinois rent "
+                "assistance programs; the page does not give the eligibility "
+                "rules, so ask them.</p>",
+                "<p>If someone else is signing for your parent, check they "
+                "have the authority to do so. For timing the move itself, "
+                '<a href="/guides/how-long-to-move-into-assisted-living-illinois/">'
+                "how long it takes to move a parent into assisted living in "
+                "Illinois</a> sets out the steps, and "
+                '<a href="/guides/parent-belongings-moving-assisted-living-evanston/">'
+                "what to do with the furniture and belongings that will not "
+                "fit</a> covers clearing the apartment in Evanston.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>This page explains the published rules this guide could "
+                "read; it is not legal advice, and a lease, an estate or a "
+                "dispute with a landlord may turn on facts no general page can "
+                "see. If the lease question has come up because your parent "
+                "needs more help than living alone allows, the "
+                '<a href="/">free six-question assessment</a> on the home '
+                "page is a private way to think through which level of care "
+                "fits.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "senior-living-adviser-who-pays-illinois",
+        "reviewed": "2026-12-19",
+        "bridge": ("Knowing who is paying the person helping you choose is a "
+                   "different question from knowing what kind of care your "
+                   "parent needs."),
+        "title": "A Free Senior Living Adviser: Who Pays Them? (Illinois)",
+        "h1": ("A senior living placement service is free to the family: who "
+               "pays it, and where else can you get help choosing?"),
+        "desc": ("How one placement agency was paid, in the federal "
+                 "government&rsquo;s words, the questions to ask any helper, and "
+                 "the free public lines in Illinois and Evanston."),
+        "intent": "senior care advisor / placement service free who pays / who helps choose assisted living",
+        "answer": ("<strong>When a placement or referral service charges the "
+                   "family nothing, ask who does pay it.</strong> In one "
+                   "arrangement the federal Office of Inspector General (OIG) of "
+                   "the Department of Health and Human Services reviewed in 2014, "
+                   "the communities did: the placement agency &ldquo;receives a fee "
+                   "for every new resident at one of the Participating Communities "
+                   "who arrived there through the Placement Agency&rdquo;, and the "
+                   "fee &ldquo;is calculated based on a percentage of a new "
+                   "resident&rsquo;s charges for his or her initial month (or "
+                   "initial two months).&rdquo; That is one arrangement, not a rule "
+                   "for every service, so ask any helper how they are paid before "
+                   "you give them your phone number. There is also help that no "
+                   "community pays for: the Illinois Department on Aging&rsquo;s "
+                   "Senior HelpLine, 1-800-252-8966, and the Long-Term Care "
+                   "Ombudsman, whose services the Department says are free of "
+                   "charge and open to families considering a long-term care "
+                   "facility."),
+        "sources": srcs("oig_ao_14_01", "idoa_helpline", "idoa_ombudsman",
+                        "evanston_ombudsman"),
+        "body": [
+            ("How one placement agency was paid, in the OIG&rsquo;s words", [
+                "<p>OIG Advisory Opinion No. 14-01 was issued on January 13, "
+                "2014, to a provider of senior housing that asked whether its "
+                "contracts with a placement agency could lead to sanctions under "
+                "the federal anti-kickback statute. The OIG describes the agency "
+                "as &ldquo;an independent placement agency for senior housing "
+                "that provides information and advice about housing and care "
+                "options to seniors and their families and caregivers.&rdquo; "
+                "It contracted with two of the provider&rsquo;s communities to "
+                "&ldquo;promote their available housing&rdquo; and to &ldquo;place "
+                "new residents with them.&rdquo;</p>",
+                "<p>The communities paid the agency for each new resident it "
+                "brought, as a percentage of that resident&rsquo;s first month "
+                "or first two months of charges. The OIG wrote: &ldquo;Percentage "
+                "compensation arrangements are inherently problematic under the "
+                "anti-kickback statute, because they relate to the volume and "
+                "value of business generated between the parties.&rdquo; In this "
+                "case it decided not to impose sanctions, because several facts "
+                "together reduced the risk: among them, &ldquo;The fee calculation "
+                "does not include any charges billed to Federal health care "
+                "programs&rdquo;, and the contracts barred referring residents "
+                "&ldquo;known to rely, in whole or in part, on Medicaid, Medicare, "
+                "or other state or Federal funding sources&rdquo; for what they "
+                "owed the communities.</p>",
+                "<p>Two limits matter when you read this. The opinion says it "
+                "&ldquo;is issued only to&rdquo; the provider that asked for it "
+                "and &ldquo;has no application to, and cannot be relied upon by, "
+                "any other individual or entity.&rdquo; And it describes one "
+                "arrangement from 2014. It does not tell you how any service you "
+                "find today is paid, which is why the questions below come "
+                "first.</p>",
+            ]),
+            ("Questions to ask any helper before you give your details", [
+                "<ul>"
+                "<li>Who pays you if my family does not, and is it a share of "
+                "my parent&rsquo;s rent or charges?</li>"
+                "<li>Which communities near Evanston do you work with, and will "
+                "you tell us about places that do not pay you?</li>"
+                "<li>Will you pass my phone number or my parent&rsquo;s "
+                "details to communities, and to how many?</li>"
+                "<li>If my parent may need Medicaid now or later, can you still "
+                "help us?</li>"
+                "<li>If you charge my family rather than the communities, what "
+                "is the fee, and can I have it in writing before you start?</li>"
+                "</ul>",
+                "<p>A helper who answers these plainly is easier to weigh. "
+                "Whoever you use, the license and the inspection record of each "
+                "community are public: "
+                '<a href="/guides/check-illinois-inspection-records/">how to '
+                "check an Illinois care community&rsquo;s inspection record</a> "
+                "shows where to read them.</p>",
+            ]),
+            ("Help that no community pays for", [
+                "<p><strong>The Senior HelpLine.</strong> The Illinois "
+                "Department on Aging&rsquo;s Senior HelpLine, 1-800-252-8966, is "
+                "open Monday through Friday, 8:30 a.m. to 5:00 p.m. The "
+                "Department says its staff &ldquo;can help you locate services in "
+                "your community, evaluate your needs and answer your questions, "
+                "connect you with local care coordination services, and provide "
+                "helpful information, assistance, and literature.&rdquo; The "
+                "same page describes the HelpLine as linking &ldquo;individuals "
+                "aged 60 and older and their caregivers&rdquo; to local resources "
+                "and support services.</p>",
+                "<p><strong>The Long-Term Care Ombudsman.</strong> The "
+                "Department&rsquo;s ombudsman page says: &ldquo;The Services "
+                "Provided are Free of Charge&rdquo;, and lists among those the "
+                "program serves &ldquo;Individuals and families who are "
+                "considering long-term care facility placement as a long-term "
+                "care option&rdquo;. The City of Evanston&rsquo;s Long-Term "
+                "Care Ombudsman page lists, among the reasons to contact it, &ldquo;To seek information about long-term care "
+                "facilities&rdquo;, and gives its Ombudsman Hotline, "
+                "847-448-8696. For a nursing home outside Evanston, the same "
+                "page says to call that number and &ldquo;you will be referred "
+                "to the Ombudsman office in the correct jurisdiction.&rdquo;</p>",
+                "<p><strong>The state&rsquo;s own record.</strong> The Illinois "
+                "Department of Public Health licenses assisted living. "
+                '<a href="/guides/licensed-assisted-living-evanston-idph-list/">The '
+                "establishments IDPH lists in Evanston</a> are on this site with "
+                "the same facts from the state&rsquo;s record for each.</p>",
+                "<p>Evanston Senior Care Guide is an independent educational "
+                "resource and currently receives no referral fees or "
+                "commissions.</p>",
+            ]),
+            ("What this guide could not verify", [
+                "<p>In June 2024 the chair of the U.S. Senate Special Committee on "
+                "Aging wrote to a national senior living referral service about "
+                "how it is paid. The copy of that letter on the former "
+                "senator&rsquo;s website could not be opened on 19 December "
+                "2026, so this guide does not quote it. This guide also does not "
+                "describe Illinois law on paid referrals, and it could not "
+                "confirm how any particular service near Evanston is paid: ask "
+                "the service.</p>",
+                "<p>If you are still working out which kind of care to look "
+                "for, the free <a href=\"/\">six-question assessment</a> on this "
+                "site asks for no name, no email and no phone number, and your "
+                "answers never leave your device.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "northbrook-who-to-call",
+        "bridge": ("A Northbrook office can arrange a ride or bring library books "
+                   "to the door; it cannot tell you how much daily help your "
+                   "parent now needs."),
+        "reviewed": "2026-12-20",
+        "title": "Who to Call in Northbrook When a Parent Needs Help",
+        "h1": "Who to call in Northbrook when an older parent needs help",
+        "desc": ("Public offices for Northbrook families with an older parent: "
+                 "Northfield Township, the Village taxi subsidy, the Senior "
+                 "HelpLine and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>Northbrook has no single senior office to call first: "
+                   "the Village keeps a directory of services, and Northfield "
+                   "Township, 847-724-8300, which represents most of Northbrook, "
+                   "handles financial assistance, discount taxi coupons and a food "
+                   "pantry.</strong> The township&rsquo;s page does not say which "
+                   "township serves the rest of Northbrook; the Senior HelpLine "
+                   "says it can help you locate services in your community. "
+                   "The Illinois Department on Aging&rsquo;s Senior "
+                   "HelpLine, 1-800-252-8966, Monday to Friday 8:30 a.m. to 5:00 "
+                   "p.m., links people 60 and older and their caregivers to local "
+                   "services. The Village&rsquo;s own Subsidized Taxicab Program is "
+                   "for residents of the incorporated Village who are 55 or older "
+                   "or disabled; to register, 847-664-4038. For suspected abuse, "
+                   "neglect or exploitation of an older person living in the "
+                   "community, the statewide, 24-hour Adult Protective Services "
+                   "Hotline is 1-866-800-1409; for a parent in a nursing home, the "
+                   "state&rsquo;s line is the Illinois Department of Public "
+                   "Health&rsquo;s Nursing Home Complaint Hotline, 1-800-252-4343."),
+        "sources": srcs("nb_senior", "nb_taxi", "nb_taxi_faq", "nft_about",
+                        "nft_financial", "nft_pantry", "nssc_support",
+                        "nssc_caregiver", "nssc_aps", "nbpl_home",
+                        "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>Northfield Township.</strong> The township describes "
+                "itself as &ldquo;Representing most of Northbrook, Glenview and "
+                "part of Northfield&rdquo;. Its office is at 2550 Waukegan Road, "
+                'Glenview, <a href="tel:+18477248300">847-724-8300</a>.</p>',
+                "<p><strong>The Village of Northbrook.</strong> The Village&rsquo;s "
+                "Senior Services page holds a Senior Services Directory, "
+                "&ldquo;resources to help connect caregivers, seniors and their "
+                "families to information which may help fill your needs&rdquo;; it "
+                "adds that the listings are not all-inclusive and that &ldquo;the "
+                "Village does not recommend any one service.&rdquo; Village Hall is "
+                "at 1225 Cedar Lane, "
+                '<a href="tel:+18472725050">847-272-5050</a>.</p>',
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>The Department on Aging says: &ldquo;To report suspected "
+                "abuse, neglect, exploitation of and self-neglect of an older "
+                "person, call the statewide, 24-hour Adult Protective Services "
+                'Hotline&rdquo;: <a href="tel:+18668001409">1-866-800-1409</a>. '
+                "On the same page it says APS covers &ldquo;adults age 60 or older, "
+                "and adults age 18-59 with disabilities living in the "
+                "community&rdquo;. North Shore Senior Center says it provides "
+                "Adult Protective Services to residents of several townships, "
+                "Northfield among them; for more information about those "
+                "services it gives "
+                '<a href="tel:+18477846000">847-784-6000</a> or aps@nssc.org. '
+                "For a parent who "
+                "lives in a nursing facility, the Department&rsquo;s Report Abuse "
+                "page says to call the Illinois Department of Public "
+                "Health&rsquo;s Nursing Home Complaint Hotline, "
+                '<a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and Family "
+                "Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. The Report Abuse '
+                "page names no line for a parent in an assisted living "
+                'facility; <a href="/guides/illinois-care-facility-complaint/">how '
+                "to report a problem at an Illinois care facility</a> covers "
+                "that case. "
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in suburban Cook County, the Department&rsquo;s list of "
+                "regional Long-Term Care Ombudsman programs gives Legal Aid "
+                'Chicago, <a href="tel:+18884018200">(888) 401-8200</a>, for '
+                "&ldquo;Suburban Cook County (Except the City of Evanston)&rdquo;.</p>",
+            ]),
+            ("Your parent needs help to keep living at home", [
+                "<p><strong>The Village taxi subsidy.</strong> The Village says "
+                "its Subsidized Taxicab Program offers &ldquo;residents of "
+                "incorporated Village of Northbrook who are 55 years or older or "
+                "disabled an affordable transportation option.&rdquo; At the start "
+                "of each month &ldquo;16 ride subsidies are automatically "
+                "loaded&rdquo; to the rider&rsquo;s swipe card, &ldquo;Each ride "
+                "subsidy has a value of $5&rdquo;, and unused subsidies do not "
+                "carry over. The Village&rsquo;s questions page says the program "
+                "is open &ldquo;regardless of individual income&rdquo; and that "
+                "&ldquo;unincorporated Northbrook residents are not "
+                "eligible&rdquo;; to register, apply in person at the Village Hall "
+                'cashier&rsquo;s desk or call <a href="tel:+18476644038">847-664-4038</a> '
+                "for an application by mail, with proof of residency; the "
+                "program page also links the application form.</p>",
+                "<p><strong>Township taxi coupons.</strong> Northfield "
+                "Township&rsquo;s Dial-A-Ride gives discount taxi coupons to "
+                "&ldquo;income-eligible residents with permanent disabilities (age "
+                "18 and over) and income-eligible senior citizens (age 65 and "
+                "over)&rdquo; of the township, for &ldquo;access to vital services, "
+                "such as medical, nutritional services and access to "
+                "employment&rdquo;. The township says &ldquo;Travel is not "
+                "restricted to within the Northfield Township boundaries.&rdquo; "
+                'Ask on <a href="tel:+18477248300">847-724-8300</a>.</p>',
+                "<p><strong>A volunteer driver to the doctor.</strong> North Shore "
+                "Senior Center&rsquo;s Escorted Transportation Service gives "
+                "&ldquo;independent older adults age 60+ and individuals with "
+                "disabilities age 18&ndash;59&rdquo; occasional rides to medical and "
+                "dental appointments, Monday to Friday, for appointments between "
+                "9 a.m. and 3:30 p.m., with no fee. The center says &ldquo;ETS is "
+                "open to residents of Northfield and New Trier townships&rdquo;, "
+                "that drivers cannot take wheelchairs, and that &ldquo;At least 7 "
+                "days advance notice is required.&rdquo; It is meant for the "
+                "occasional appointment, not several a week, and the ride&rsquo;s "
+                "destination must lie within the center&rsquo;s boundaries: Half "
+                "Day Road in Highland Park to the north, Howard Street in "
+                "Evanston to the south, Lake Michigan to the east, and "
+                "Interstate 294 or, further south, Milwaukee Avenue to the "
+                "west. Registration is required: "
+                '<a href="tel:+18472426257">847-242-6257</a>; once registered, '
+                'the ride request line is <a href="tel:+18477846053">847-784-6053</a>.</p>',
+                "<p><strong>Library books at home.</strong> The Northbrook Public "
+                "Library offers &ldquo;free delivery and pickup of library "
+                "materials for Northbrook residents of any age who are "
+                "temporarily or permanently homebound due to age, illness, "
+                "disability, or mobility issues.&rdquo; A valid Northbrook Public "
+                "Library card in good standing is required; to start, "
+                '<a href="tel:+18472722830">847-272-2830</a>.</p>',
+                "<p><strong>A break for the family caregiver.</strong> North "
+                "Shore Senior Center offers respite for a caregiver looking "
+                "after an older adult. Its conditions: the person cared for is "
+                "60 or older or has a diagnosis of dementia or another "
+                "degenerative condition, lives with the family caregiver or "
+                "gets significant care from a family member, must &ldquo;reside "
+                "in Evanston, or the townships of Maine, New Trier, Niles, or "
+                "Northfield&rdquo;, and must be open to one of the center&rsquo;s "
+                "care coordinators and have had a comprehensive care "
+                "coordination assessment in the past 12 months; and there is "
+                "some sign of caregiver stress. The center says respite can be "
+                "in-home help, adult day service for people living with memory "
+                "loss, or a brief stay in a nursing facility. Its Caregiver "
+                "Support line is "
+                '<a href="tel:+18477846041">847-784-6041</a>, or '
+                "caregiversupport@nssc.org.</p>",
+            ]),
+            ("Money and food", [
+                "<p><strong>Northfield Township.</strong> For general and "
+                "emergency financial assistance, the township says to call "
+                '<a href="tel:+18477248300">847-724-8300</a>, extension 213 or '
+                "217, to ask for help or see if you qualify. Its energy cost "
+                "relief is &ldquo;a one-time benefit paid directly to the utility "
+                "companies&rdquo; for low-income households; residents apply by "
+                "appointment, in person at the township office or by phone, on "
+                "847-724-8300. Its food pantry is for township residents facing "
+                "food insecurity, who apply with an intake form, a copy of an "
+                "unexpired, government-issued photo ID &ldquo;which includes an "
+                "address within the Township&rdquo; for every adult 18 or older "
+                "who lives permanently in the household, and an official dated "
+                "document proving residence, such as a current lease or utility "
+                "bill; questions to 847-724-8300, extension "
+                "105.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices nearby, see "
+                '<a href="/guides/skokie-who-to-call/">who to call in '
+                'Skokie</a>, <a href="/guides/morton-grove-who-to-call/">who to '
+                'call in Morton Grove</a> and <a href="/guides/evanston-who-to-call/">who '
+                "to call in Evanston</a>. Numbers, hours and rules are as "
+                "printed on each office&rsquo;s own page on 20 December 2026; "
+                "offices can change them, so the sources below link to each "
+                "page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
 ]
+
 
 
 
@@ -27563,7 +28352,7 @@ FOOT = """  </div>
       Nothing is passed to them unless you tick the
       permission box on the tour form.</p>
     <p class="foot__fine">Questions or a correction? Write to
-      <a class="foot__link" href="mailto:evanstonseniorcareguide@gmail.com">evanstonseniorcareguide@gmail.com</a>
+      <a class="foot__link" href="mailto:hello@evanstonseniorcareguide.com">hello@evanstonseniorcareguide.com</a>
       &middot; <a class="foot__link" href="/#about">Who made this guide</a>
       &middot; <a class="foot__link" href="/sourcing/">How these guides are
       researched, written and checked</a></p>
@@ -27809,6 +28598,11 @@ def local_al_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # Northbrook who-to-call (ESCG worker ACQ-1324, 20 Dec 2026).
+    "northbrook-who-to-call": [
+        "senior-transportation-evanston",
+        "skokie-who-to-call",
+        "illinois-elder-abuse-reporting"],
     # Talking to a parent, ported 2026-12-13 (ESCG worker ACQ-922): named from
     # the holiday-visit and parent-refuses-to-move guides.
     # 14 Dec 2026 (ESCG worker ACQ-928): the parent-wants-to-leave guide
@@ -27909,9 +28703,11 @@ RELATED = {
         "parent-serious-mental-illness-care-illinois"],
     # 11 Dec 2026 (ESCG worker ACQ-851): the closing guide replaces the
     # complaint guide here (the complaint guide keeps four other inbound links).
+    # 19 Dec 2026 (ESCG worker ACQ-1400): the guide on who pays a placement
+    # adviser replaces the involuntary move-out guide here (it keeps 9 inbound).
     "check-illinois-inspection-records": [
         "parent-nursing-home-assisted-living-closing-illinois",
-        "illinois-assisted-living-involuntary-move-out",
+        "senior-living-adviser-who-pays-illinois",
         # 2026-12-03 (ESCG worker, ACQ-393): the move-in steps guide replaces
         # the memory care guide here (memory care keeps 5 inbound).
         # 5 Dec 2026 (ESCG worker ACQ-444): the state's list of licensed
@@ -27922,9 +28718,11 @@ RELATED = {
         "independent-living-evanston",
         # 2026-12-03 (ESCG worker, ACQ-393): the move-in steps guide replaces
         # the memory care guide here (memory care keeps 4 inbound).
-        "parkinsons-assisted-living-or-nursing-home-illinois",
         # 13 Dec 2026 (ESCG worker): the Parkinson's guide replaces the move-in
         # steps guide here (that guide keeps at least two inbound links).
+        # 19 Dec 2026 (ESCG worker ACQ-1400): the adviser guide replaces the
+        # Parkinson's guide here (it keeps 2 inbound).
+        "senior-living-adviser-who-pays-illinois",
         "illinois-life-plan-contracts"],
     "illinois-community-care-program": [
         "illinois-money-management-program",
@@ -28049,7 +28847,7 @@ RELATED = {
     "illinois-benefit-access-program": [
         "illinois-medicare-savings-program",
         "medicare-extra-help-prescription-drug-costs",
-        "illinois-home-delivered-meals"],
+        "parent-home-alone-winter-heat-illinois"],
     "medicare-durable-medical-equipment-coverage": [
         "parent-losing-sight-medicare-va-illinois",
         "parent-hearing-loss-hearing-aids-illinois",
@@ -28165,7 +28963,7 @@ RELATED = {
     "parent-keeps-falling-at-home-illinois": [
         "home-modifications-stair-lift-ramp-illinois",
         "parent-losing-sight-medicare-va-illinois",
-        "rehab-hospital-or-nursing-home-rehab-medicare"],
+        "parent-home-alone-winter-heat-illinois"],
     "illinois-nursing-home-bed-hold-hospitalization": [
         "illinois-nursing-home-resident-rights",
         "hospital-discharge-not-safe-to-go-home",
@@ -28255,15 +29053,20 @@ RELATED = {
     # Program guide, which keeps 6).
     # 18 Dec 2026 (ESCG worker ACQ-1310): the senior-transportation guide
     # replaces the home-care-or-assisted-living guide here (it keeps six inbound).
+    # 20 Dec 2026 (ESCG worker ACQ-1324): the Northbrook page (rides for a
+    # parent who stops driving) replaces the guardianship guide here (the
+    # build's RELATED check confirms that guide keeps its inbound links).
     "illinois-parent-unsafe-driving-family-report": [
-        "illinois-parent-refuses-to-move-guardianship",
+        "northbrook-who-to-call",
         "dementia-evaluation-parent-illinois",
         "senior-transportation-evanston"],
     # 12 Dec 2026 (ESCG worker ACQ-865): the pets guide replaces the quote
     # checklist here (the checklist keeps three other inbound links).
+    # 21 Dec 2026 (ESCG worker ACQ-1472): the renter's lease guide replaces
+    # who-qualifies-for-assisted-living-illinois here (it keeps three inbound).
     "how-long-to-move-into-assisted-living-illinois": [
         "pets-assisted-living-illinois",
-        "who-qualifies-for-assisted-living-illinois",
+        "parent-lease-moving-into-care-evanston",
         "parent-belongings-moving-assisted-living-evanston"],
     "incontinence-supplies-medicare-medicaid-illinois": [
         "medicare-durable-medical-equipment-coverage",
@@ -28299,9 +29102,17 @@ RELATED = {
     # keeps 4).
     # 12 Dec 2026 (ESCG worker ACQ-865): the pets guide replaces the quote
     # checklist here (the checklist keeps four other inbound links).
+    # 21 Dec 2026 (ESCG worker ACQ-1472): the renter's lease guide replaces
+    # evanston-who-to-call here (it keeps seven inbound).
     "parent-belongings-moving-assisted-living-evanston": [
         "how-long-to-move-into-assisted-living-illinois",
         "pets-assisted-living-illinois",
+        "parent-lease-moving-into-care-evanston"],
+    # Renter's lease guide, 21 Dec 2026 (ESCG worker ACQ-1472): named from the
+    # move-timing guide and the belongings guide.
+    "parent-lease-moving-into-care-evanston": [
+        "how-long-to-move-into-assisted-living-illinois",
+        "parent-belongings-moving-assisted-living-evanston",
         "evanston-who-to-call"],
     # 4 Dec 2026 (ESCG worker ACQ-601): the lonely-parent guide, named from
     # the home-delivered meals guide (replacing the caregiver support
@@ -28607,10 +29418,14 @@ RELATED = {
         "illinois-nursing-home-preadmission-screening"],
     # Senior-transportation guide, 18 Dec 2026 (ESCG worker ACQ-1310): named
     # from the unsafe-driving guide and the lonely-parent guide.
+    # 20 Dec 2026 (ESCG worker ACQ-1324): the Northbrook page, with its taxi
+    # subsidy, township coupons and volunteer drivers, replaces the
+    # home-care-or-assisted-living guide here (the build's RELATED check
+    # confirms that guide keeps its inbound links).
     "senior-transportation-evanston": [
         "illinois-parent-unsafe-driving-family-report",
         "illinois-benefit-access-program",
-        "home-care-or-assisted-living-illinois"],
+        "northbrook-who-to-call"],
     # Stroke guide, 18 Dec 2026 (ESCG worker ACQ-1311): named from the rehab
     # guide (replacing does-medicare-pay-for-senior-care, which keeps four
     # inbound) and the heart failure guide (replacing the medication-help
@@ -28647,6 +29462,17 @@ RELATED = {
         "illinois-medicaid-long-term-care",
         "does-medicare-pay-for-senior-care",
         "illinois-supportive-living-program"],
+    # 20 Dec 2026 (ESCG worker): the winter-at-home guide, named from the
+    # falls guide (replacing the rehab guide, which keeps three inbound) and
+    # the Benefit Access guide (replacing home-delivered meals, which keeps two).
+    "parent-home-alone-winter-heat-illinois": [
+        "parent-living-alone-lonely-illinois",
+        "illinois-benefit-access-program",
+        "parent-keeps-falling-at-home-illinois"],
+    "senior-living-adviser-who-pays-illinois": [
+        "check-illinois-inspection-records",
+        "licensed-assisted-living-evanston-idph-list",
+        "assisted-living-quote-checklist-illinois"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -29065,6 +29891,11 @@ def category_count(cat):
 
 
 CARDS = {
+    "northbrook-who-to-call": (
+        "Getting oriented",
+        "Who to call in Northbrook when a parent needs help",
+        "Northfield Township, the Village taxi subsidy, North Shore Senior "
+        "Center, the state Senior HelpLine and abuse reporting."),
     "assisted-living-doctors-illinois": (
         "Checking a community",
         "Do Illinois assisted living communities have doctors?",
@@ -29764,6 +30595,21 @@ CARDS = {
         "Illinois ties self-neglect to inability, not a choice the family "
         "disagrees with — and its own policy says what happens if a parent "
         "declines help."),
+    "parent-home-alone-winter-heat-illinois": (
+        "Staying at home",
+        "Is my parent safe home alone this winter?",
+        "Cold-weather warning signs IDPH lists for older adults, LIHEAP help "
+        "with heating bills, and Illinois's winter limit on shut-offs."),
+    "parent-lease-moving-into-care-evanston": (
+        "Legal and planning",
+        "A parent's Evanston lease and a move into care",
+        "What Illinois law says about a landlord's duty to mitigate damages, a stalled 2026 "
+        "bill, and Evanston's deposit rules for a renter moving into care."),
+    "senior-living-adviser-who-pays-illinois": (
+        "Checking a community",
+        "A free senior living adviser: who pays them?",
+        "How one placement agency was paid, in the federal OIG's words, "
+        "the questions to ask any helper and the free public lines."),
 }
 
 
@@ -29963,13 +30809,14 @@ SOURCING_BODY = [
         "Administration for Community Living for federal caregiver-program "
         "rules, the Illinois statutes, the City of Evanston, the Village of"
         " Skokie, the Village of Morton Grove, the Village of Wilmette, the"
-        " Village of Glenview, the Village of Lincolnwood, Niles Township, "
-        "Northfield Township, Maine Township, the Glenview Public Library "
-        "and the Housing Authority of Cook County, the City of Chicago for "
+        " Village of Glenview, the Village of Lincolnwood, the Village of Northbrook, Niles Township, "
+        "Northfield Township, Maine Township, the Glenview Public Library, "
+        "the Northbrook Public Library and the Housing Authority of Cook County, the City of Chicago for "
         "its own senior services, North Shore Senior Center for its own "
         "programs and contacts, the Village of Winnetka for its own "
         "services, the U.S. Office of Personnel Management for its own "
-        "federal pay tables, plus the CareScout Cost of Care Survey for "
+        "federal pay tables, the "
+        "HHS Office of Inspector General for its own advisory opinions, plus the CareScout Cost of Care Survey for "
         "typical "
         "prices. A check in the site&rsquo;s build refuses any other website "
         "in a guide&rsquo;s list of sources, with two exceptions.</p>",
@@ -30012,7 +30859,7 @@ SOURCING_BODY = [
         "its source, the sentence is corrected and the guide&rsquo;s review "
         "date changes.</p>",
         "<p>To report an error, write to "
-        "<a href=\"mailto:evanstonseniorcareguide@gmail.com\">evanstonseniorcareguide@gmail.com</a>.</p>",
+        "<a href=\"mailto:hello@evanstonseniorcareguide.com\">hello@evanstonseniorcareguide.com</a>.</p>",
     ]),
     ("What the guides do not do", [
         "<p>The guides do not rank or recommend senior living communities. "
