@@ -201,28 +201,6 @@
    "note": "waits for its date; if #260 is closed unmerged, drop"
   },
   {
-   "id": "ACQ-848",
-   "task": "Fill the three unplanned after-holiday post slots (Sun 27 Dec Lake Forest, Mon 28 Dec Wilmette, Tue 29 Dec Winnetka; NEXT.md of 11 Dec plans no post between 26 Dec and 2 Jan although each group's 7-day gap reopens then). Write one link-post text per slot for the families who have just seen a parent over the holidays, each with its own tag (hol-lf-1227, hol-wil-1228, hol-wnk-1229), each landing chosen by the 48-hour reads of hol-lf-1213 (15 Dec) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) in cloud.json metrics.per_tag: keep the hook that brought tagged visitors, change one thing where it brought none (PJ15 step 4). Facts only from official pages read that day, quotations word for word; the disclosure line each group's rule asks for (ops/operator/disclosure-policy.md, disclosure_check.py passes); the group's rules and gap re-read from state.json venues. Add each to growth.json ready (post_text, for operator, status ready, not_before_utc after the gap) and a row to NEXT.md section 1. Two of the three slots must not repeat the same change to the same audience in the same week (GROWTH-LOOP: tests tellable apart).",
-   "workstream": "distribution",
-   "lane": "distribution",
-   "source": "plan",
-   "key": "distribution:after-holiday-slots-1227-1229",
-   "priority": 2,
-   "not_before_utc": "2026-12-17T16:00Z",
-   "evidence": "Read 11 Dec 2026: ops/operator/NEXT.md section 1 (rewritten 11 Dec 01:30Z) plans posts to 26 Dec and none for 27-31 Dec; ops/state.json venues and growth.json ready: last planned posts Lake Forest 20 Dec (fb-lf-1215), Wilmette 21 Dec (hol-wil-1221), Winnetka 22 Dec (hol-wnk-1222), so each reopens 27, 28 and 29 Dec; GROWTH-LOOP.md (11 Dec): link posts in town groups are the only thing that has brought genuine visitors in number (30 of 57, 22 Nov-10 Dec); idea bank 1 (THE HOLIDAY VISIT: grown children home 20 Dec to early January, some can tour only then). The after-Christmas week is when a visiting son or daughter is still in town and can tour; no text covers it. Held until 17 Dec so the hook follows the 48-hour reads of the first hol- and Medicare posts instead of guessing.",
-   "expected_tour_acquisition_value": "genuine visitors by ref tag from three North Shore groups in the week a visiting family can still tour; moves genuine visitors who could tour and, through the six questions and tour link on the landing, tour-form views. Today: 0 tour requests, 4 tour-form views in 15 days.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "three post texts in growth.json ready (tags hol-lf-1227, hol-wil-1228, hol-wnk-1229) each with checks naming the sources read that day and a passing disclosure_check, three rows in NEXT.md section 1, and a one-line note in PJ15 of which hook each slot tests and why",
-   "score": 4.5,
-   "status": "ready",
-   "found_utc": "2026-12-11T06:23Z",
-   "note": "17 Dec 15:45Z: recheck reached; data read (PJ03 log); parked for the decision instead of writing three texts for a channel the check put in question. DECIDED by the supervising session, 2026-12-22T15:41Z (the owner's audit of 22 Dec: this waited on the supervising session, not on the owner): YES, fill the three slots. Evidence: link posts are one of the two plays that bring visitors at all (ledger FB-LINK-POSTS: the Wilmette post of 21 Dec brought 4 tagged visitors on its first day; 7 page loads came from Facebook in the 24 hours to 22 Dec 10:00Z), each costs one slot of his limits and the slots are otherwise empty. One change per slot so the three can be told apart. For the Lake Forest slot the new page who-to-call in Lake Forest (package #460, merged 22 Dec) is a candidate landing. Not for Glenview - Northbrook Neighbors: that group asks participation questions before a first post (22 Dec).",
-   "waiting_for": "Supervising session: PJ03 yield check of 17 Dec found the three test posts (hol-lf-1213, fb-wil-1208, fb-wnk-1213) below 3 genuine visitors together (about 2 visitors, 0 onward steps; 0 requests of any kind 16-17 Dec), so per NEXT.md posts after 18 Dec, these 27-29 Dec slots included, need its yes before texts are written."
-  },
-  {
    "id": "ACQ-887",
    "task": "Tax season 2027: when the IRS posts Publications 502 and 501 'For use in preparing 2026 Returns', update the live guide assisted-living-tax-deduction-parent from 2025 to 2026 returns (every year word, the dependency gross-income figure and any other dated figure, read on the new editions) as a small review PR against main from claude/<name>, re-pinning in the same commit any check-guides.js/test.js assertion that pins the 2025 text (dated comment, listed under 'Tests changed'); keep the library date ('listed'); independent reader verifies before the package; then one post text for the operator for late January pointing families to the updated page.",
    "workstream": "search",
@@ -39765,6 +39743,36 @@
    "lesson": "A re-cut that changes the read date must re-check which pages' reviewed date is earlier than the new read date: two more footnote exceptions were needed.",
    "done_utc": "2026-12-22T16:02Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-848",
+   "task": "Fill the three unplanned after-holiday post slots (Sun 27 Dec Lake Forest, Mon 28 Dec Wilmette, Tue 29 Dec Winnetka; NEXT.md of 11 Dec plans no post between 26 Dec and 2 Jan although each group's 7-day gap reopens then). Write one link-post text per slot for the families who have just seen a parent over the holidays, each with its own tag (hol-lf-1227, hol-wil-1228, hol-wnk-1229), each landing chosen by the 48-hour reads of hol-lf-1213 (15 Dec) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) in cloud.json metrics.per_tag: keep the hook that brought tagged visitors, change one thing where it brought none (PJ15 step 4). Facts only from official pages read that day, quotations word for word; the disclosure line each group's rule asks for (ops/operator/disclosure-policy.md, disclosure_check.py passes); the group's rules and gap re-read from state.json venues. Add each to growth.json ready (post_text, for operator, status ready, not_before_utc after the gap) and a row to NEXT.md section 1. Two of the three slots must not repeat the same change to the same audience in the same week (GROWTH-LOOP: tests tellable apart).",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "distribution:after-holiday-slots-1227-1229",
+   "priority": 2,
+   "not_before_utc": "2026-12-17T16:00Z",
+   "evidence": "Read 11 Dec 2026: ops/operator/NEXT.md section 1 (rewritten 11 Dec 01:30Z) plans posts to 26 Dec and none for 27-31 Dec; ops/state.json venues and growth.json ready: last planned posts Lake Forest 20 Dec (fb-lf-1215), Wilmette 21 Dec (hol-wil-1221), Winnetka 22 Dec (hol-wnk-1222), so each reopens 27, 28 and 29 Dec; GROWTH-LOOP.md (11 Dec): link posts in town groups are the only thing that has brought genuine visitors in number (30 of 57, 22 Nov-10 Dec); idea bank 1 (THE HOLIDAY VISIT: grown children home 20 Dec to early January, some can tour only then). The after-Christmas week is when a visiting son or daughter is still in town and can tour; no text covers it. Held until 17 Dec so the hook follows the 48-hour reads of the first hol- and Medicare posts instead of guessing.",
+   "expected_tour_acquisition_value": "genuine visitors by ref tag from three North Shore groups in the week a visiting family can still tour; moves genuine visitors who could tour and, through the six questions and tour link on the landing, tour-form views. Today: 0 tour requests, 4 tour-form views in 15 days.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "three post texts in growth.json ready (tags hol-lf-1227, hol-wil-1228, hol-wnk-1229) each with checks naming the sources read that day and a passing disclosure_check, three rows in NEXT.md section 1, and a one-line note in PJ15 of which hook each slot tests and why",
+   "score": 4.5,
+   "status": "done",
+   "found_utc": "2026-12-11T06:23Z",
+   "note": "17 Dec 15:45Z: recheck reached; data read (PJ03 log); parked for the decision instead of writing three texts for a channel the check put in question. DECIDED by the supervising session, 2026-12-22T15:41Z (the owner's audit of 22 Dec: this waited on the supervising session, not on the owner): YES, fill the three slots. Evidence: link posts are one of the two plays that bring visitors at all (ledger FB-LINK-POSTS: the Wilmette post of 21 Dec brought 4 tagged visitors on its first day; 7 page loads came from Facebook in the 24 hours to 22 Dec 10:00Z), each costs one slot of his limits and the slots are otherwise empty. One change per slot so the three can be told apart. For the Lake Forest slot the new page who-to-call in Lake Forest (package #460, merged 22 Dec) is a candidate landing. Not for Glenview - Northbrook Neighbors: that group asks participation questions before a first post (22 Dec).",
+   "waiting_for": "Supervising session: PJ03 yield check of 17 Dec found the three test posts (hol-lf-1213, fb-wil-1208, fb-wnk-1213) below 3 genuine visitors together (about 2 visitors, 0 onward steps; 0 requests of any kind 16-17 Dec), so per NEXT.md posts after 18 Dec, these 27-29 Dec slots included, need its yes before texts are written.",
+   "result": "Verdict: all three after-holiday slots are already filled with ready, checked texts; no new texts written (they would duplicate). Sun 27 Dec Lake Forest: fb-lf-1227 (pets: can the dog or cat come; landing /guides/pets-assisted-living-illinois/). Mon 28 Dec Wilmette: fb-wil-1228 (who is awake at night; /guides/assisted-living-staffing-night-illinois/). Tue 29 Dec Winnetka: hol-wnk-1222 (after the visit: three steps; moved there 22 Dec). All three are rows 39-41 of ops/operator/NEXT.md section 1, each with its own tag and a different hook, so the three can be told apart. Read 22 Dec 2026: all three landings answer 200; the night-staff quotation of 77 Ill. Adm. Code 295.3000(l) is on the live page word for word; the pets and night-staff landings name no community (0 mentions), so the Facebook default line with #affiliated (case C) stands. Their tag names differ from this task's (fb- not hol-), kept as written. Operator re-reads each group's rule on the day.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "growth.json ready fb-lf-1227, fb-wil-1228, hol-wnk-1222; NEXT.md rows 39-41"
+   },
+   "lesson": "Check growth.json ready for the venue and date before writing post texts: a parked post task can be overtaken by later sessions.",
+   "done_utc": "2026-12-22T16:03Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -39775,7 +39783,7 @@
   "picked": "ACQ-1520 done; PJ12 step (waiting, 24 Dec); PJ03 step (waiting, 23 Dec)",
   "why": "Worked: PJ12 and PJ03 reads, 1 verify email for 28 Dec from the #460 town pages, channels lab look; stopped: no-worthwhile-work; resume: 23 Dec 12:00Z page limit, #460 merge or 24 Dec reads"
  },
- "last_verified_action": "ACQ-1521 done 2026-12-22T16:02Z: Review PR #461 against current main (cec82649), branch claude/elderwerks-listing-recut-20261222, carries ONLY the listing of #428 (commit 844f78a): section 'He…",
+ "last_verified_action": "ACQ-848 done 2026-12-22T16:03Z: Verdict: all three after-holiday slots are already filled with ready, checked texts; no new texts written (they would duplicate). Sun 27 Dec Lake Forest: fb-lf…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -40850,17 +40858,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfBVGQLrBbYDcqy2XX",
-   "utc": "2026-12-22T16:02Z",
+   "utc": "2026-12-22T16:03Z",
    "since_utc": "2026-12-22T15:56Z",
    "stock_ready_start": 136,
-   "productive_min": 5,
+   "productive_min": 6,
    "deliverables": [
-    "pr:#461"
+    "pr:#461",
+    "verification:growth.json ready fb-lf-1227, fb-wil-1228, hol-wnk-1222; NEXT.md rows 39-41"
    ],
    "time_s": {
-    "tasks": 383
+    "tasks": 444
    },
-   "mark_utc": "2026-12-22T16:02:23Z"
+   "mark_utc": "2026-12-22T16:03:24Z"
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
