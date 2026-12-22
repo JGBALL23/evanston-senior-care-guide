@@ -585,22 +585,22 @@
    "waiting_for": "PR #455 merged and /guides/memory-care-evanston/ live (200)"
   },
   {
-   "id": "ACQ-1513",
-   "task": "Review highland-park-who-to-call under the review rules",
+   "id": "ACQ-1514",
+   "task": "Verify the corrections to highland-park-who-to-call (commit a2448599 on claude/highland-park-who-to-call)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:highland-park-who-to-call",
+   "key": "verify:highland-park-who-to-call:a2448599",
    "priority": 1,
-   "evidence": "build commit d942754 on claude/highland-park-who-to-call (play TOWN-PAGES, cse_014eaiSbV74MPG5gqFbhNpmJ)",
+   "evidence": "packet ops/reviews/highland-park-who-to-call.md; corrections commit a2448599",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/highland-park-who-to-call.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "impact": 3,
    "confidence": 4,
    "effort": 1,
    "status": "ready",
-   "found_utc": "2026-12-22T12:34Z"
+   "found_utc": "2026-12-22T12:38Z"
   }
  ],
  "completed": [
@@ -39536,6 +39536,31 @@
    },
    "lesson": "A City Human Services office that compiles its own resource directory is a per-town placement target; the Des Plaines one (updated Jan 2026) lists agencies only.",
    "done_utc": "2026-12-22T12:31Z"
+  },
+  {
+   "id": "ACQ-1513",
+   "task": "Review highland-park-who-to-call under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:highland-park-who-to-call",
+   "priority": 1,
+   "evidence": "build commit d942754 on claude/highland-park-who-to-call (play TOWN-PAGES, cse_014eaiSbV74MPG5gqFbhNpmJ)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/highland-park-who-to-call.md with its counts and verdict",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-22T12:34Z",
+   "result": "Independent reader reviewed highland-park-who-to-call at d942754: 16/16 quotations found, 45 claims scope-checked, 2 scope defects, 3 corrections; verdict publish-ready after corrections. Applied in a2448599 with five of six recommended additions (A2 left out: the City page and the operating township disagree; the township's own page followed). Checks pass; quotecheck 25/25.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/highland-park-who-to-call.md"
+   },
+   "done_utc": "2026-12-22T12:38Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -39546,7 +39571,7 @@
   "picked": "none",
   "why": "Worked: night-watch monitor (site ok, 0 tour requests, no new replies, no merges); stopped: outside operating window; resume: window opens 2026-12-22T12:00Z"
  },
- "last_verified_action": "ACQ-1510 done 2026-12-22T12:31Z: Built /guides/des-plaines-who-to-call/ on claude/des-plaines-who-to-call (cut from #454, which contains #453) and opened review PR #456 against main. Every ser…",
+ "last_verified_action": "ACQ-1513 done 2026-12-22T12:38Z: Independent reader reviewed highland-park-who-to-call at d942754: 16/16 quotations found, 45 claims scope-checked, 2 scope defects, 3 corrections; verdict publ…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -40623,26 +40648,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbV74MPG5gqFbhNpmJ",
-   "utc": "2026-12-22T12:34Z",
+   "utc": "2026-12-22T12:38Z",
    "since_utc": "2026-12-22T12:11Z",
    "stock_ready_start": 138,
-   "productive_min": 8,
+   "productive_min": 12,
    "time_s": {
     "planning": 202,
     "lab": 615,
-    "tasks": 393
+    "tasks": 829
    },
-   "mark_utc": "2026-12-22T12:31:10Z",
+   "mark_utc": "2026-12-22T12:38:26Z",
    "deliverables": [
     "research:investigate-unexplored-channels (play)",
     "review_packet:ops/reviews/des-plaines-who-to-call.md",
     "verification:ops/reviews/des-plaines-who-to-call.md",
-    "guide:PR #456 (claude/des-plaines-who-to-call 360c279)"
-   ],
-   "current": {
-    "what": "play:TOWN-PAGES",
-    "since_utc": "2026-12-22T12:31Z"
-   }
+    "guide:PR #456 (claude/des-plaines-who-to-call 360c279)",
+    "review_packet:ops/reviews/highland-park-who-to-call.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
