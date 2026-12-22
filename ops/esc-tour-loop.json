@@ -40248,6 +40248,36 @@
    "lesson": "Before re-cutting, check the old branch head: a later task may already have cleared the blocker the out-list still names (ACQ-1452 had fixed #427's test).",
    "done_utc": "2026-12-22T21:15Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1540",
+   "task": "SCOUT SC1 (Peer listings), due 22 Dec 21:28Z: which local pages list resources like this guide (senior-care advisers, placement services, caregiver guides, checklists) but not this one? Search Evanston, North Shore and north-side Chicago pages listing two or more comparable resources; read each for who keeps it and how additions are made; gate each candidate; update the scout and the discovery log.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "scout": "SC1",
+   "source": "scout",
+   "key": "scout:SC1:20261222",
+   "priority": 2,
+   "evidence": "opportunity_map/discovery/scouts SC1 next_due_utc 2026-12-22T21:28Z; last run ACQ-031 (22 Nov)",
+   "expected_tour_acquisition_value": "a public listing on a local resource page families read is the outreach result that still sends families (2 live placements)",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "every candidate page found has a gate verdict; scout SC1 updated (last_run_utc, next_due_utc, last_result, interval_days by cadence) and one line in discovery/log",
+   "status": "done",
+   "found_utc": "2026-12-22T21:17Z",
+   "result": "SC1 Peer listings, 22 Dec: 3 web searches (Evanston, Skokie/Wilmette/Glenview, Rogers Park/Edgewater/West Ridge). Candidates and verdicts: City of Evanston Senior Resources and Dementia Friendly Evanston pages (domain already written to, shipped): not new. EPL community-organizations directory: on record, directory 404 since 1 Dec: not new. Edgewater Village Chicago resources page (evchicago.org): map item R12 already: not new. JUF senior-services guide: screened 16 Dec, no fit. chicagonorthshoremoms.com 'Help for Our Aging Parents': new, 403 to automated reads: walled (walled-sites.md, pool-add). Remaining results are commercial paid directories (A Place for Mom, Caring.com, Care.com, SeniorAdvisor): fail gate 4 (paid/commercial). 0 added, 0 reopened; second empty run, interval 30 -> 60 days.",
+   "verdicts": {
+    "chicagonorthshoremoms.com": "WATCH: walled; operator may read in the owner's browser",
+    "commercial directories": "DROP: paid listings"
+   },
+   "deliverable": {
+    "type": "verdict",
+    "ref": "opportunity_map/discovery/scouts SC1"
+   },
+   "done_utc": "2026-12-22T21:18Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -40258,7 +40288,7 @@
   "picked": "ACQ-1536 done, ACQ-1534 done, ACQ-1535 done, ACQ-1537 done, ACQ-1538 blocked",
   "why": "Worked: monitor (package #460 live, 2 org replies), after-merge, reply for housing office, 2 senior-building emails; stopped: no-worthwhile-work; resume: replies, 23 Dec cut"
  },
- "last_verified_action": "ACQ-1539 done 2026-12-22T21:15Z: Re-cut of #427 on main cec8264: review PR #466, branch claude/row-423-20261219-r2 (bfb0634). ACQ-1521 had not re-cut #427 (#461 carries only the listing), so s…",
+ "last_verified_action": "ACQ-1540 done 2026-12-22T21:18Z: SC1 Peer listings, 22 Dec: 3 web searches (Evanston, Skokie/Wilmette/Glenview, Rogers Park/Edgewater/West Ridge). Candidates and verdicts: City of Evanston Sen…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -41053,10 +41083,10 @@
      "name": "Peer listings",
      "question": "Which local pages list resources like this guide (senior-care advisers, placement services, caregiver guides, checklists) but not this one?",
      "evidence": "Names of comparable resources already seen on local lists in completed tasks (e.g. those on Open Communities' Older Adult Housing Resources list, ACQ-027); search for other Evanston, North Shore and north-side Chicago pages listing two or more of them; read each page for who keeps it and how additions are made.",
-     "interval_days": 30,
-     "last_run_utc": "2026-11-22T21:28Z",
-     "next_due_utc": "2026-12-22T21:28Z",
-     "last_result": "ACQ-031: 0 added, 0 reopened (JUF guide WATCH: outside its Jewish-life listing rule; 46th Ward, 49th Ward, Better magazine DROP)"
+     "interval_days": 60,
+     "last_run_utc": "2026-12-22T21:18Z",
+     "next_due_utc": "2027-02-20T21:18Z",
+     "last_result": "ACQ-1540 (22 Dec): 0 added, 0 reopened. 3 searches; Evanston city senior/dementia resource pages (cityofevanston.org, already shipped to), EPL directory (on record, directory 404 since 1 Dec), Edgewater Village Chicago resources (= map item R12), JUF guide (screened 16 Dec), chicagonorthshoremoms.com aging-parents post (new; 403 walled), rest commercial directories (paid listings, DROP)."
     },
     {
      "id": "SC2",
@@ -41263,7 +41293,8 @@
     "2026-12-15T15:56Z SC6 run: 3 candidates, 0 passed (variation of T2; likely paid; EPL directory page gone). Interval stays 7.5 (first empty run after one that added R14).",
     "2026-12-17T01:43Z SC3 (ACQ-1258): 6 candidates, 0 new, 1 reopened (S3: memory-care queries naming Evanston, 80 impressions in the 16 Dec read); interval 14->7",
     "2026-12-20 SC5 (ACQ-1456): 3 changed (I02a done, S6 done, D-estate-sales act); 0 reopened to open; 7 unchanged after check.",
-    "2026-12-20T22:13Z SC4 (ACQ-1465): 3 candidates, 0 passed (dropped library-group class; variation of used-up financial/tax class; Expo 7 May 2027 outside window, L22a watch). Interval 14->28."
+    "2026-12-20T22:13Z SC4 (ACQ-1465): 3 candidates, 0 passed (dropped library-group class; variation of used-up financial/tax class; Expo 7 May 2027 outside window, L22a watch). Interval 14->28.",
+    "2026-12-22T21:18Z SC1 ACQ-1540: 0 added, 0 reopened; second empty run in a row, interval 30 -> 60 days"
    ]
   }
  },
@@ -41333,18 +41364,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbAhHERQEgnNNv6tur",
-   "utc": "2026-12-22T21:16Z",
+   "utc": "2026-12-22T21:18Z",
    "since_utc": "2026-12-22T21:11Z",
    "stock_ready_start": 91,
-   "productive_min": 4,
+   "productive_min": 6,
    "deliverables": [
-    "publish_pr:PR #466"
+    "publish_pr:PR #466",
+    "verdict:opportunity_map/discovery/scouts SC1"
    ],
    "time_s": {
-    "tasks": 284,
-    "planning": 57
+    "tasks": 356,
+    "planning": 57,
+    "lab: nothing found": 40
    },
-   "mark_utc": "2026-12-22T21:16:41Z"
+   "mark_utc": "2026-12-22T21:18:33Z"
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
@@ -73670,10 +73703,10 @@
      "marker": null
     },
     "open-field": {
-     "last_utc": "2026-12-21T21:30Z",
-     "run": "cse_014eaiSev745yVHUQD6g9ZXt",
+     "last_utc": "2026-12-22T21:17Z",
+     "run": "cse_014eaiSbAhHERQEgnNNv6tur",
      "project": null,
-     "result": "Lab look 21 Dec 2026 21:3xZ, lens open-field (cse_014eaiSev745yVHUQD6g9ZXt). Question taken from ledger TOUR-ASK 'unexplored': what else a family could ask for besides a tour. Read today: eldercare.acl.gov, ageoptions.org/contact (both re-read by this session), ilaging.illinois.gov i-a, nssc.org counselling, acl.gov toolkit, aplaceformom.com (home and its 2025 survey), carescout.com. Finding: every service offers 'talk to a person' first (call/text/chat/email), commercial ones add quiz/cost tool; none asks for a tour first. Candidates: (a) a question ask: changes what the site collects, so no…",
+     "result": "Lab look, lens open-field, 22 Dec 21:2xZ. Read today: the fire payload's Search Console rows (16 Nov-13 Dec): /guides/does-medicare-pay-for-senior-care/ 1,631 impressions, 0 clicks, position 37.9, with 'does medicare cover/pay for assisted living' queries the bulk; /assisted-living-evanston/ 167 impressions at 71.1 with local decision queries (memory care/dementia/assisted living evanston il) at 56-90. Checked against the files: the Medicare page's no-click gap was worked as F864, F887 and F899 (4 Dec: copy, messy-middle and pre-suasion transfers; no clear fault found) and PJ01/PJ11 are parke…",
      "marker": null
     },
     "assumptions": {
@@ -73699,6 +73732,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-22T21:17Z",
+     "run": "cse_014eaiSbAhHERQEgnNNv6tur",
+     "lens": "open-field",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lab look, lens open-field, 22 Dec 21:2xZ. Read today: the fire payload's Search Console rows (16 Nov-13 Dec): /guides/does-medicare-pay-for-senior-care/ 1,631 impressions, 0 clicks, position 37.9, with 'does medicare cover/pay for assisted living' queries the bulk; /assisted-living-evanston/ 167 impressions at 71.1 with local decision queries (memory care/dementia/assisted living evanston il) at 56-90. Checked against the files: the Medicare page's no-click gap was worked as F864, F887 and F899 (4 Dec: copy, messy-middle and pre-suasion transfers; no clear fault found) and PJ01/PJ11 are parked; the local decision searches are answered only by the community and record pages held on owner line D (#432-#438, #418, #384, hub #439). The open-house / tour-day transfer (estate agents, schools) was already explored 14 Dec (holiday-first-visit-practices, competitor-post-click-steps: listing community events presents particular communities, dropped). Also re-tested TOWN-PAGES sources: New Trier Township and Village of Glencoe still 403 here. No idea outside the repository that this session can test without an owner decision. Nothing built. Reopens on: the Search Console read of 23 Dec (fresh positions for the Medicare page and the local queries), or the owner's answer on line D or MODEL."
+    },
     {
      "utc": "2026-12-22T20:49Z",
      "run": "cse_014eaiSbdqfcnxitTR3vQ16g",
@@ -74437,18 +74482,6 @@
      "minutes": 1,
      "quick": true,
      "result": "Lens conversion (offered), 20 Dec 2026. Question: which number moves if one source doubles, and what do that source's visitors need at the ask. Sources opened this session: ops/cloud.json scoreboard daily rows 16-19 Dec 2026; outcomes --days 28 (22 Nov-19 Dec: 112 qualified visitors, facebook 34, search 13, referral 11, other 54; 6 tour-form views, 0 inquiries); the routine payload's Search Console pages list (period 16 Nov-13 Dec); ledger TOUR-ASK (18 Dec); the live site, 20 Dec 2026, at 390x844 and 1366x800 (Playwright, nothing filled in). Source chosen: search, the only source rising (19 Dec: 18 google page requests, more than any earlier day). Its top landings by impressions/clicks: /guides/does-medicare-pay-for-senior-care/ (1631 impressions), /guides/va-caregiver-support-program/ (593), /guides/illinois-benefit-access-program/ (438 impressions, 5 clicks, the top clicker), /assisted-living-evanston/ (167). Walk to the tour form on a phone: Medicare guide: first in-body tour link (\"Ask about a tour here\") at about 19,100 px of a 26,265 px page (about 73% down); laptop 11,561 of 16,225. VA caregiver guide and Benefit Access guide: no in-body link to the tour form on either screen; only the nav item \"Tour questions\" (inside the closed menu on a phone). /assisted-living-evanston/: tour link at 1,085 px on a phone, inside the second screen. All four pages returned 200; no broken step found. If search doubles: qualified visitors rise, but mostly on pages whose readers (VA caregiver pay, transit and plate discounts, national Medicare questions) are not at a senior-living decision, so tour-form views barely move; only /assisted-living-evanston/ carries search visitors who are, and its ask is already near the top. Candidates: (1) add a tour ask to the VA and Benefit Access guides: failed: it changes where Westminster Place is presented (owner's ground), and these readers are not choosing a community; a softer next step there is the TOUR-ASK ledger's open question (what else a family could ask for), a model question for Joseph, not a fix. (2) move the Medicare guide's ask higher: failed: the owner's rule of 16 Dec holds the ask until 25 genuine tour-form views (now 6), and the page's next-step block was already read (PJ01, 17 Dec). (3) a defect to repair now: none found. Views enough to judge the ask: 25 genuine tour-form views (owner's first review point); at the 28-day rate of 6 that is about four months unless local-intent search grows. No project. Nothing built."
-    },
-    {
-     "utc": "2026-12-20T02:43Z",
-     "run": "cse_014eaiScwb3mq5KxkHAwpujr",
-     "lens": "channels",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lens channels, 20 Dec 2026 02:5xZ, own look by reconsidering the constraint rather than re-reading sources. Read: outcomes 28d (112 qualified visits, 6 tour-form views, 0 inquiries), the ledger (29 entries), the queue (25 tasks: 0 ready; 18 dated waiting_on_data, 3 waiting_on_owner, 2 blocked), the decision-search map of 19 Dec and the routine payload (the 16 Dec Search Console read, older than the 19 Dec read on file). Finding: the binding constraint is not a missing channel. Local choosing searches (302 impressions, 0 clicks) sit at positions 53-90; 141 of them wait on one owner decision (line D / Westminster Place presentation, ACQ-1435, #418) and the rest on outside links or on the package merge of 20 Dec (~15:10Z: #407, #429, #430, #431). Candidate channels re-weighed against the ledger: answer engines (running, re-read 27 Dec), Patch/RoundTable (LOCAL-PRESS needs owner), Nextdoor (needs owner), podcasts (dropped with reason), libraries and hospitals (0 ACT, no lists that take outside sites). None has new evidence since the last look 2h ago, and the operator stock classes were all used up 13-18 Dec with no new town page. Nothing built: building now would be activity, not reach. Next real evidence: package merge 20 Dec, Search Console reads 23 and 30 Dec, PJ14/PJ31 reads 24 and 26 Dec."
     }
    ],
    "lenses": [
@@ -74599,9 +74632,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
+    "empty_streak": 2,
     "empty_minutes": 0,
-    "last_utc": "2026-12-22T20:49Z",
+    "last_utc": "2026-12-22T21:17Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -76756,6 +76789,11 @@
     "52a5daa253e070d8": {
      "v": "no fit",
      "c": "caregiver group",
+     "utc": "2026-12-22"
+    },
+    "e4178d08200c7b3a": {
+     "v": "walled",
+     "c": "resource-page",
      "utc": "2026-12-22"
     }
    },

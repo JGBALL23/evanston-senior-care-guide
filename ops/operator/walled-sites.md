@@ -76,3 +76,4 @@ Seen 13 Dec 2026 by cse_014eaiScieAmBKzULZvaANP1 (funeral homes with grief suppo
 | Chicago Aphasia Network (support group at Gill Park; coffee chat at 1107 W Berwyn) | Lakeview / Edgewater | stroke and aphasia support | https://chicagoaphasianetwork.org/ | 18 Dec 2026, cse_014eaiSbvgwZexrjwWT5kFU3 (did not load) |
 | Just ASK (virtual aphasia and care-partner groups) | online | stroke and aphasia support | https://justaskaphasia.org/ | 18 Dec 2026, cse_014eaiSbvgwZexrjwWT5kFU3 (did not load) |
 | City of Des Plaines, Police Department Human Services (social worker and police counselor; named on the Des Plaines who-to-call page in #458) | Des Plaines | verify-our-line | https://www.desplainesil.gov/Departments/Police-Department/Human-Services | 22 Dec 2026, cse_014eaiSdrLJpFidyULufmuAQ (403) |
+- Chicago North Shore Moms (North Shore), resource-page class, https://chicagonorthshoremoms.com/?p=22565 ('Help for Our Aging Parents'); 403 to automated reads, 22 Dec 2026
