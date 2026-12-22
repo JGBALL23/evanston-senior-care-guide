@@ -603,24 +603,6 @@
    "score": 3.0,
    "status": "ready",
    "found_utc": "2026-12-22T03:12Z"
-  },
-  {
-   "id": "ACQ-1512",
-   "task": "Verify the corrections to des-plaines-who-to-call (commit 360c279 on claude/des-plaines-who-to-call)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:des-plaines-who-to-call:360c279",
-   "priority": 1,
-   "evidence": "packet ops/reviews/des-plaines-who-to-call.md; corrections commit 360c279",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-22T12:28Z"
   }
  ],
  "completed": [
@@ -39504,6 +39486,31 @@
    },
    "done_utc": "2026-12-22T12:28Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1512",
+   "task": "Verify the corrections to des-plaines-who-to-call (commit 360c279 on claude/des-plaines-who-to-call)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:des-plaines-who-to-call:360c279",
+   "priority": 1,
+   "evidence": "packet ops/reviews/des-plaines-who-to-call.md; corrections commit 360c279",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-22T12:28Z",
+   "result": "Second independent reader (fresh agent) checked every sentence commit 360c279 changed on claude/des-plaines-who-to-call: 21/21 quotations FOUND, the City page fetched by the reader, no scope defect; 'Corrections verified' added to ops/reviews/des-plaines-who-to-call.md. R4 (Niles/Park Ridge links) holds only if the branch merges with #454/#453, which it contains.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/des-plaines-who-to-call.md"
+   },
+   "done_utc": "2026-12-22T12:30Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -39514,7 +39521,7 @@
   "picked": "none",
   "why": "Worked: night-watch monitor (site ok, 0 tour requests, no new replies, no merges); stopped: outside operating window; resume: window opens 2026-12-22T12:00Z"
  },
- "last_verified_action": "ACQ-1511 done 2026-12-22T12:28Z: Independent reader (fresh agent) reviewed des-plaines-who-to-call at c1a21c2: 17 quotations FOUND, 39 claims scope-checked, 2 scope defects, 4 corrections requ…",
+ "last_verified_action": "ACQ-1512 done 2026-12-22T12:30Z: Second independent reader (fresh agent) checked every sentence commit 360c279 changed on claude/des-plaines-who-to-call: 21/21 quotations FOUND, the City page …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -40591,19 +40598,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbV74MPG5gqFbhNpmJ",
-   "utc": "2026-12-22T12:28Z",
+   "utc": "2026-12-22T12:30Z",
    "since_utc": "2026-12-22T12:11Z",
    "stock_ready_start": 138,
-   "productive_min": 5,
+   "productive_min": 8,
    "time_s": {
     "planning": 202,
     "lab": 615,
-    "tasks": 245
+    "tasks": 363
    },
-   "mark_utc": "2026-12-22T12:28:42Z",
+   "mark_utc": "2026-12-22T12:30:40Z",
    "deliverables": [
     "research:investigate-unexplored-channels (play)",
-    "review_packet:ops/reviews/des-plaines-who-to-call.md"
+    "review_packet:ops/reviews/des-plaines-who-to-call.md",
+    "verification:ops/reviews/des-plaines-who-to-call.md"
    ]
   },
   "monitor": {
