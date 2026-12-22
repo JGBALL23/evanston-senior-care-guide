@@ -41410,7 +41410,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbhQjGNVo46TjXkqGk",
-   "utc": "2026-12-22T23:25Z",
+   "utc": "2026-12-22T23:27Z",
    "since_utc": "2026-12-22T23:11Z",
    "stock_ready_start": 91,
    "deliverables": [
@@ -41419,7 +41419,8 @@
    "time_s": {
     "tasks": 875
    },
-   "mark_utc": "2026-12-22T23:25:35Z"
+   "mark_utc": "2026-12-22T23:25:35Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
@@ -52195,7 +52196,7 @@
    "out": [
     {
      "n": 461,
-     "why": "22 Dec evening cut: tools/test_who_to_call_pdf.py fails on #461's own branch: 'every number on the guide page is on the sheet' (['855-462-0100']); the Elderwerks number is on the six who-to-call pages but not on the printable sheet. Task fix-pr:461 queued."
+     "why": "22 Dec evening cut: test_who_to_call_pdf.py fails on its own branch (855-462-0100 is on the pages but not on the printable sheet). The sheet is full at one page and lists public offices only, so the fix is a design or test choice (ACQ-1542, blocked, options a to c). #461 and #466 also re-pin the same Skokie footnote assertion: re-cut #461 on main after #467 merges."
     }
    ],
    "previous": {
