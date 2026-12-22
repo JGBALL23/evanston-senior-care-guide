@@ -726,8 +726,26 @@ check("IL guide: the sources footnote says the listing-website figures did not c
    18 Dec 2026, not on its 25 Nov review date, so its footnote names that exception.
    Still exact: these 12 guides and no other. */
 /* Merged 2026-12-19 (ESCG worker ACQ-1391, re-cut row, #414): union of both sides. Still exact: these 18 guides and no other. */
-check("only the guides listed here carry a footnote exception",
-  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,assisted-living-money-runs-out-illinois,home-care-or-assisted-living-illinois,illinois-benefit-access-program,illinois-fide-snp-explained,illinois-home-delivered-meals,illinois-medicaid-long-term-care,illinois-medicare-savings-program,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,long-term-care-insurance-assisted-living-illinois,medicare-durable-medical-equipment-coverage,medicare-fast-appeal-hospital-rehab-discharge,parent-belongings-moving-assisted-living-evanston,selling-parents-house-illinois-medicaid,skokie-who-to-call");
+/* 21 Dec 2026 (ESCG worker ACQ-1390): the list is no longer typed here. Every
+   pull request that gave a guide a footnote exception had to retype this one line,
+   so two such pull requests always collided on it (#394, #400, #414 in package #424).
+   The list now comes from build-guides.py: the guides whose entry carries
+   "figures_except". The guard stays exact both ways: a page that prints an
+   exception without the field fails, and a guide with the field whose page does
+   not print it fails. On 21 Dec 2026 the derived list was the same 18 guides as
+   the typed one. The per-guide checks below, which pin each footnote's words,
+   are unchanged. */
+const FIGURES_EXCEPT = (() => {
+  const re = /^\s*"slug":\s*"([a-z0-9-]+)"/gm;
+  const at = [];
+  let m;
+  while ((m = re.exec(GEN))) at.push([m[1], m.index]);
+  return at.filter(([, i], k) => /^\s*"figures_except":/m.test(GEN.slice(i, k + 1 < at.length ? at[k + 1][1] : GEN.length)))
+    .map(([slug]) => slug).sort();
+})();
+check("the guides whose entry carries figures_except, and no other, carry a footnote exception",
+  FIGURES_EXCEPT.length > 0 &&
+  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === FIGURES_EXCEPT.join(","));
 check("Skokie who-to-call: the sources footnote dates North Shore Senior Center's figures to 18 December 2026",
   /Every figure on this page was read from the source listed above on 15 December 2026, except North Shore Senior Center&rsquo;s, read on 18 December 2026\./.test(flat(page["skokie-who-to-call"])));
 check("Benefit Access guide: the sources footnote dates the license plate fee figures to 18 December 2026",
