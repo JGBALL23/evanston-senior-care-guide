@@ -62,11 +62,12 @@ this section stays closed.
 
 ## Standing obligations
 
-- `norvenph@gmail.com` must stay monitored. The published notice promises a
-  deletion or disclosure answer within 30 days.
-- `hello@evanstonseniorcareguide.com` must stay monitored too: it is the
-  public contact in every page footer and on /sourcing/ (error reports).
-  The older Gmail address still receives the tour notifications.
+- `hello@evanstonseniorcareguide.com` must stay monitored. Since 21 Dec 2026
+  the published privacy notice names it for deletion and disclosure requests
+  and promises an answer within 30 days; it is also the public contact in
+  every page footer and on /sourcing/ (error reports).
+- `norvenph@gmail.com` must stay monitored too: it still receives the tour
+  notifications.
 - **Notification emails carry personal data and the 180-day purge cannot
   reach them.** Clear them from the mailbox after each referral call. This
   is deliberate and disclosed in the notice — see below.
