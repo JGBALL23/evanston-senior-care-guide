@@ -577,6 +577,21 @@
    "done_when": "a reviewed pull request for the page is open and named for the package of 22 Dec, or a verdict says why it cannot be built without held material",
    "status": "ready",
    "found_utc": "2026-12-22T00:19Z"
+  },
+  {
+   "id": "ACQ-1505",
+   "task": "Review memory-care-evanston under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:memory-care-evanston",
+   "priority": 1,
+   "evidence": "drafts e496fa9 (ACQ-1501 build)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/memory-care-evanston.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-22T00:36Z"
   }
  ],
  "completed": [
@@ -39327,6 +39342,27 @@
    },
    "done_utc": "2026-12-22T00:34Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1506",
+   "task": "Review memory-care-evanston under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:memory-care-evanston",
+   "priority": 1,
+   "evidence": "drafts e496fa9 (ACQ-1501 build)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/memory-care-evanston.md with its counts and verdict",
+   "status": "dropped",
+   "found_utc": "2026-12-22T00:36Z",
+   "result": "Duplicate of ACQ-1505 (added twice by a piped command); dropped.",
+   "deliverable": {
+    "type": "none",
+    "ref": "ACQ-1505"
+   },
+   "done_utc": "2026-12-22T00:36Z"
   }
  ],
  "blocked": [],
@@ -39337,7 +39373,7 @@
   "picked": "none (play:TOWN-PAGES step, investigate:experiments-while-waiting)",
   "why": "Worked: Des Plaines town-page source pack prepared for the 22 Dec slot (TOWN-PAGES), area experiments-while-waiting looked at; stopped: no-worthwhile-work; resume: 22 Dec 12:00Z window, new guide slot"
  },
- "last_verified_action": "ACQ-1504 done 2026-12-22T00:34Z: 33 of 33 released to ready (not before 23 Dec 14:30Z; timing note for the operator: congregations may do better from 28 Dec). Checks 22 Dec: no address in any …",
+ "last_verified_action": "ACQ-1506 dropped 2026-12-22T00:36Z: Duplicate of ACQ-1505 (added twice by a piped command); dropped.",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -40414,7 +40450,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdcfnUgVaqhobAmiY4",
-   "utc": "2026-12-22T00:34Z",
+   "utc": "2026-12-22T00:36Z",
    "since_utc": "2026-12-22T00:26Z",
    "stock_ready_start": 102,
    "productive_min": 4,
@@ -40422,12 +40458,17 @@
     "post_text:ops/growth.json ready P-TUE-GVNB-1222",
     "email_draft:ops/growth.json em-1222g01, fm-1222f01, P-WGV-GLENVIEW",
     "research_report:ops/research/staff-mailbox-reopen-2026-12-22.md",
-    "email_draft:ops/growth.json: 33 items released (released.by ACQ-1504)"
+    "email_draft:ops/growth.json: 33 items released (released.by ACQ-1504)",
+    "none:ACQ-1505"
    ],
    "time_s": {
-    "tasks": 506
+    "tasks": 634
    },
-   "mark_utc": "2026-12-22T00:34:26Z"
+   "mark_utc": "2026-12-22T00:36:34Z",
+   "current": {
+    "what": "ACQ-1505",
+    "since_utc": "2026-12-22T00:36Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
