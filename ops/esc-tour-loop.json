@@ -41036,9 +41036,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe1EqooGFG2rUiXPep",
-   "utc": "2026-12-22T19:26Z",
+   "utc": "2026-12-22T19:30Z",
    "since_utc": "2026-12-22T19:26Z",
-   "stock_ready_start": 89
+   "stock_ready_start": 89,
+   "productive_min": 1,
+   "deliverables": [
+    "lab:markets built packet:ops/research/lab-markets-dialysis-2026-12-22.md"
+   ],
+   "time_s": {
+    "lab": 272
+   },
+   "mark_utc": "2026-12-22T19:30:32Z"
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
@@ -73243,10 +73251,10 @@
      "marker": null
     },
     "markets": {
-     "last_utc": "2026-12-21T19:58Z",
-     "run": "cse_014eaiScHSNEHmGF1NyoyP8y",
+     "last_utc": "2026-12-22T19:30Z",
+     "run": "cse_014eaiSe1EqooGFG2rUiXPep",
      "project": null,
-     "result": "Lens markets (families nobody near here serves well), records look, 21 Dec 2026. Read today: the routine-fire payload (Search Console 16 Nov-13 Dec, 170 queries, 93 pages); main's _dist/guides (134 guides) by name and full-text grep; ops/esc-tour-loop.json (frontier and completed tasks) by grep; the ledger. Candidates weighed: 1. Low-income families needing memory care (Medicaid / SLP dementia settings): covered by illinois-supportive-living-program, pay-for-memory-care-illinois, assisted-living-evanston (20 SLP dementia settings line). Not new. 2. LGBTQ parents choosing assisted living: lgbt…",
+     "result": "Lens markets, 22 Dec 2026 (cse_014eaiSe1EqooGFG2rUiXPep). Question: the 21 Dec look left \"parent on dialysis choosing assisted living\" as needs-evidence; does an outside look find a real, unanswered need? Read today via a research agent: medicare.gov dialysis-services-supplies and ambulance-services pages (Part B covers outpatient dialysis; ambulance to the nearest facility only when other transport endangers health; prior authorization for 3+ round trips in 10 days); 210 ILCS 9/75 (FindLaw copy; ilga.gov 403): residency bar for 5+ skilled nursing visits a week for 3+ weeks, dialysis not name…",
      "marker": null
     },
     "experiments": {
@@ -73307,6 +73315,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-22T19:30Z",
+     "run": "cse_014eaiSe1EqooGFG2rUiXPep",
+     "lens": "markets",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/research/lab-markets-dialysis-2026-12-22.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lens markets, 22 Dec 2026 (cse_014eaiSe1EqooGFG2rUiXPep). Question: the 21 Dec look left \"parent on dialysis choosing assisted living\" as needs-evidence; does an outside look find a real, unanswered need? Read today via a research agent: medicare.gov dialysis-services-supplies and ambulance-services pages (Part B covers outpatient dialysis; ambulance to the nearest facility only when other transport endangers health; prior authorization for 3+ round trips in 10 days); 210 ILCS 9/75 (FindLaw copy; ilga.gov 403): residency bar for 5+ skilled nursing visits a week for 3+ weeks, dialysis not named; 77 IAC 295 text not reachable (unknown); Fresenius Evanston center page (in-center hemodialysis, Central St); NorthShore nephrology page (centers in Evanston, Skokie, Glenview, Deerfield, Lake Bluff); national caregiver forum threads on dialysis decisions; search results for the family question show other states' and providers' nursing-home pages, no Illinois or North Shore page. Site: no guide mentions dialysis as a care-setting question (grep of build-guides.py on main and drafts; no open PR). FACT: gap exists; HYPOTHESIS: families near Evanston search it (no Search Console query yet, volume UNKNOWN). Built: DEMAND.md topic on drafts 476bda8 (Open was empty), for the 6 AM routine or a worker build after 30 hours. Not built here: the key Illinois rule text (ilga.gov) could not be fetched from this environment. Read: Search Console impressions for dialysis queries 28 days after the page is live; stop if none."
+    },
     {
      "utc": "2026-12-22T18:58Z",
      "run": "cse_014eaiSbuyHFrjaKA62QLVNC",
@@ -74040,18 +74062,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lab look, 20 Dec 2026 (ESCG worker cse_014eaiSdu4mcjrtXoSZ3wzxP), lens partners (offered), narrowed to two questions whose evidence can have changed since the last look: (a) are there now organisations eligible for the one holiday follow-up (idea 16) that the 17 Dec screen could not yet see, and (b) has any watched page started to list the guide. Read today: 16 outside pages through ops/research/placement_watch.py (211 Metro Chicago API record, a State representative's seniors page, Lincolnwood village and library, Kenilworth, Wards 40, 48 and 49, Maine Township, a second State representative's page, Mesulam support groups, Progress Center for Independent Living, Wilmette Mallinckrodt, Cornerstone Northbrook, the City of Evanston dementia-friendly and senior-resources pages); records: ops/state.json actions (456 first emails, replies, bounces, closed_for_good), ops/growth.json ready (followup_draft items by day), the ledger (29 entries), loopctl research for reddit, youtube, google business, podcast, quora and skokie. Candidates weighed: (1) Holiday follow-up re-screen: 40 first emails of 12 to 15 Dec have no reply, bounce or follow-up; by class 10 home care (an agency that sells care: excluded by idea 16), 4 funeral homes, 3 pharmacies, 3 neighbourhood associations, 2 elected offices, 2 move managers, 2 retiree clubs, 2 alumni, and single others; none is in the classes idea 16 allows (congregations, libraries, senior centres, park districts, township and village senior services, newsletters, caregiver groups, benefits desks, care managers, elder law). 27 follow-ups are already ready for 21 and 22 Dec. Not a batch. (2) Placements: 2 of 16 watched pages name and link the guide (the State representative's page and 211), the same two as before; the other 14 are read through ANSWER-TO-PLACEMENT on 24 and 26 Dec. (3) Channels not yet in the ledger (forums, video, business profile, audio, Q&A sites): each already has a dated frontier file (F906, F373, F408, F284, F911); nothing has changed that would reopen one tonight. Verdict: empty sprint. Nothing new to build tonight; the reads of 21, 23, 24 and 26 Dec and the owner's answers (lines D, MODEL, COMMUNITY-NAME) are what move the numbers next."
-    },
-    {
-     "utc": "2026-12-20T01:14Z",
-     "run": "cse_014eaiSafXbpRqLbbL5FNJzu",
-     "lens": "seekers",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lab look, 20 Dec 2026 (cse_014eaiSafXbpRqLbbL5FNJzu), lens seekers (own question, taken instead of the offered partners lens, which was looked at empty on 16 Dec and whose stock classes are all used up 13-18 Dec). Question: which free public events for families of older adults or family caregivers fall between 21 Dec 2026 and 31 Jan 2027 in Evanston, the North Shore towns or Rogers Park/Edgewater, where the organiser keeps a public resources list the guide could join? Read today (sub-agent, organisers' own pages): one event in the window and area: CJE SeniorLife's caregiver social hour at Evanston Public Library on 26 Jan 2027 (cje.net/?p=19877; juf.org event page), with a caregiver resources section on the CJE page. Nothing in the window on the Levy Center, Wilmette, Skokie, Glenview or Northbrook library calendars, Alzheimer's Association Illinois local education or North Shore Senior Center pages (2025-26 or undated items only). Judgement: CJE is already written to (pool-check: shipped em-1215s01) and its family pages were read on 3 Dec (F122); a second email to it is outside the one-email rule except the one follow-up, and the event is five weeks out. No candidate move with value beyond what is queued. Empty, said plainly; nothing built."
     }
    ],
    "lenses": [
@@ -74202,9 +74212,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 2,
+    "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-22T18:58Z",
+    "last_utc": "2026-12-22T19:30Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
