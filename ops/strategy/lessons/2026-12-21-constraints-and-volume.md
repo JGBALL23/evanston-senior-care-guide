@@ -22,6 +22,7 @@ What can you immediately improve? What can you execute today? What have we previ
 
 | Date | Principle | What | Class | Result |
 |---|---|---|---|---|
+| 22 Dec | 4, 5 | Checked where hospital discharge staff look: Endeavor's North Shore hospitals use their own findhelp site (833 patients in 2025). findhelp.org itself lists only direct services, so the released findhelp form will likely be declined; the customer route (Endeavor adds it) was prepared as one form for the operator (fm-1222e01) | prepared | the answer, recorded under DIRECTORIES |
 | 22 Dec | 5, 6, 8 | Tuesday ad for Glenview - Northbrook Neighbors (66.1K members, joined since 18 Nov, never posted to): rules read word for word, text written, queued for the operator's Tuesday window | prepared | read at +48 hours by its tag |
 | 22 Dec | 9 | Every item waiting for the owner checked against the rule of his that holds it; three were not his (the Tuesday ad, the admin email for the seven-town group, a findhelp request) | implemented | three attempts opened |
 | 22 Dec | 4 | A memory-care page for Evanston with nothing of line D in it, for the largest measured group of local decision searches | prepared | read at the weekly Search Console reads |
