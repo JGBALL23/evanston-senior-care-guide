@@ -1150,6 +1150,17 @@ SRC = {
     # Ridge's, the Park Ridge Park District's and Maine Township's own pages
     # for their own services, read that day (owner's rule of 15 Dec 2026 on
     # official sites).
+    # Lake Forest who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
+    "lf_dickinson": ('City of Lake Forest \u2014 Dickinson Hall Senior Center',
+                     'https://www.cityoflakeforest.com/departments/dickinson_hall/index.php'),
+    "lf_dickinson_resources": ('City of Lake Forest \u2014 Dickinson Hall Senior Resources',
+                               'https://www.cityoflakeforest.com/departments/dickinson_hall/senior_resources.php'),
+    "lf_dickinson_membership": ('City of Lake Forest \u2014 Dickinson Hall Membership',
+                                'https://www.cityoflakeforest.com/departments/dickinson_hall/membership.php'),
+    "shields_about": ('Shields Township \u2014 About Shields Township',
+                      'https://www.shieldstownship.com/'),
+    "shields_assistance": ('Shields Township \u2014 Assistance Programs',
+                           'https://www.shieldstownship.com/services/assistance_programs.php'),
     # Highland Park who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
     "hp_senior_center": ('City of Highland Park \u2014 Senior Center',
                          'https://www.cityhpil.com/resident/senior_center/index.php'),
@@ -29085,6 +29096,174 @@ GUIDES = [
         ],
         "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
+    {
+        "slug": "lake-forest-who-to-call",
+        "bridge": ("Lake Forest&rsquo;s offices can book a ride, lend a "
+                   "wheelchair or help with a Medicare form; whether your "
+                   "parent still manages safely day to day is a question they "
+                   "leave to the family."),
+        "reviewed": "2026-12-22",
+        "title": "Who to Call in Lake Forest When a Parent Needs Help",
+        "h1": "Who to call in Lake Forest when an older parent needs help",
+        "desc": ("Public offices for Lake Forest families with an older "
+                 "parent: the City&rsquo;s Dickinson Hall senior center, the "
+                 "townships and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For a parent who lives in Lake Forest, the "
+                   "City&rsquo;s Dickinson Hall Senior Center, 100 E. Old Mill "
+                   "Road, 847-234-2209, is a sensible first call: its Senior "
+                   "Advocate, 847-810-4678, offers information, referrals and "
+                   "help with forms and with programs such as Medicare, Social "
+                   "Security and Benefit Access.</strong> The Illinois "
+                   "Department on Aging&rsquo;s Senior HelpLine, 1-800-252-8966, "
+                   "Monday to Friday 8:30 a.m. to 5:00 p.m., links people 60 and "
+                   "older and their caregivers to local services. For suspected "
+                   "abuse, neglect or exploitation of an older person living in "
+                   "the community, the statewide, 24-hour Adult Protective "
+                   "Services Hotline is 1-866-800-1409; for a parent in a nursing "
+                   "home, the state&rsquo;s line is the Illinois Department of "
+                   "Public Health&rsquo;s Nursing Home Complaint Hotline, "
+                   "1-800-252-4343."),
+        "sources": srcs("lf_dickinson", "lf_dickinson_resources",
+                        "lf_dickinson_membership", "shields_about",
+                        "shields_assistance", "moraine_about",
+                        "moraine_transport", "wdt_senior", "wdt_pantry", "wdt_transport",
+                        "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>Dickinson Hall Senior Center.</strong> The City of "
+                "Lake Forest&rsquo;s senior center is at 100 E. Old Mill Road, "
+                '<a href="tel:+18472342209">847-234-2209</a>, open Monday to '
+                "Friday 8:30 a.m. to 4 p.m. Its Senior Resources page says: "
+                "&ldquo;Dickinson Hall is here to simplify your journey. We "
+                "provide access to a wide range of resources for older adults "
+                "and caregivers.&rdquo; Its Senior Advocate offers support, "
+                "information, referrals and assistance, including help locating "
+                "housing, home help, healthcare and transportation, completing "
+                "forms and applications, and navigating programs such as "
+                "Medicare, Social Security and Benefit Access. The City says the "
+                "Senior Advocate &ldquo;is a Certified Senior Health Insurance "
+                "Program Counselor&rdquo;; call "
+                '<a href="tel:+18478104678">847-810-4678</a> for an '
+                "appointment.</p>",
+                "<p><strong>Membership.</strong> Dickinson Hall says "
+                "&ldquo;Individuals aged 50 and older are encouraged to become "
+                "members&rdquo;. The resident fee is $35 a person or $55 a family "
+                "for those within the Lake Forest High School District 115 area, "
+                "and $45 or $75 for others; its membership year runs from May 1 "
+                "to April 30.</p>",
+                "<p><strong>Your township.</strong> Lake Forest is split between "
+                "townships. Shields Township says its area &ldquo;includes a "
+                "portion of Lake Forest, a portion of North Chicago and Lake "
+                "bluff&rdquo;. Moraine Township says it includes &ldquo;parts of "
+                "southeast Lake Forest&rdquo;, and West Deerfield Township says "
+                "its pantry serves residents of the township, including "
+                "&ldquo;portions of Lake Forest&rdquo;. Each township&rsquo;s "
+                "services are for its own residents; if you are not sure which "
+                "township your parent&rsquo;s address is in, the Senior "
+                "HelpLine, below, can point you to the right office.</p>",
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>For an older person living in the community, the Illinois "
+                "Department on Aging&rsquo;s Adult Protective Services Hotline "
+                'is <a href="tel:+18668001409">1-866-800-1409</a>, and the '
+                "Department says APS covers &ldquo;adults age 60 or older, and "
+                "adults age 18-59 with disabilities living in the "
+                "community&rdquo;. For a parent who lives in a nursing "
+                "facility, the Department&rsquo;s Report Abuse page says to call "
+                "the Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and "
+                "Family Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in Lake County, the Department&rsquo;s list of regional "
+                "Long-Term Care Ombudsman programs gives Legal Aid Chicago, "
+                '<a href="tel:+18884018200">(888) 401-8200</a>, for Lake '
+                "County.</p>",
+            ]),
+            ("Your parent needs help to keep living at home", [
+                "<p><strong>Rides.</strong> The City says &ldquo;Dickinson "
+                "Hall&rsquo;s Transportation Program offers a car service for "
+                "eligible residents&rsquo; transportation needs.&rdquo; Drivers "
+                "are available Monday to Friday, 9 a.m. to 3 p.m., for local "
+                "appointments, errands and visits to Dickinson Hall, first come, "
+                "first served. &ldquo;Rides cost $3 each way, or $2 each way for "
+                "those enrolled in the Benefits Access Program.&rdquo; Book on "
+                "847-234-2209. The same page describes Ride Lake County as "
+                "&ldquo;a borderless countywide paratransit service that provides "
+                "seniors age 60+ and people with disabilities transportation to "
+                "any area of Lake County&rdquo;, and a taxi coupon of $3 off a "
+                "ride for seniors 65 and older within Lake Forest High School "
+                "District 115; ask the Senior Advocate, 847-810-4678, about "
+                "both. Moraine Township&rsquo;s door-to-door van serves "
+                "Moraine Township&rsquo;s disabled residents and seniors who no "
+                "longer drive (847-432-3000), and West Deerfield Township&rsquo;s "
+                "Going Places service takes its registered residents with "
+                "mobility challenges to medical appointments (847-945-0614, "
+                "extension 310).</p>",
+                "<p><strong>Equipment.</strong> Dickinson Hall says: &ldquo;If you "
+                "live in Lake Forest or Lake Bluff or are a member of Dickinson "
+                "Hall and need durable medical equipment, you may borrow "
+                "equipment for short-term use.&rdquo; It lists canes, walkers, "
+                "wheelchairs, commodes and shower chairs among what is usually "
+                "available. The lending closet is open Monday to Friday, 8:30 "
+                "a.m. to 3:30 p.m.</p>",
+                "<p><strong>Meals.</strong> The Senior HelpLine, above, can point "
+                "you to a meals program near your parent, and "
+                '<a href="/guides/illinois-home-delivered-meals/">home-delivered '
+                "meals in Illinois</a> explains how the state&rsquo;s program "
+                "works.</p>",
+            ]),
+            ("Money and food", [
+                "<p><strong>Shields Township residents.</strong> Shields "
+                "Township says its General Assistance is handled with Waukegan "
+                "Township under an intergovernmental agreement: call Waukegan "
+                'Township on <a href="tel:+18472444900">847-244-4900</a>. It '
+                "says Emergency Assistance can help residents in financial "
+                "hardship pay for shelter, food, utilities, medical services or "
+                "transportation, and that &ldquo;An individual may receive "
+                "Emergency Assistance once in a 12-month period.&rdquo; For "
+                "help with heating bills (LIHEAP), it gives "
+                '<a href="tel:+18472494330">847-249-4330</a> for an '
+                "appointment.</p>",
+                "<p><strong>West Deerfield Township residents.</strong> The "
+                "West Deerfield Food Pantry serves residents of the township, "
+                "including its portions of Lake Forest. The township asks older "
+                "residents who need help to call "
+                '<a href="tel:+18479450614">847-945-0614</a>.</p>',
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices nearby, see "
+                '<a href="/guides/highland-park-who-to-call/">who to call in '
+                'Highland Park</a> and <a href="/guides/northbrook-who-to-call/">who '
+                "to call in Northbrook</a>. Numbers, hours and rules are as "
+                "printed on each office&rsquo;s own page on 22 December 2026; "
+                "offices can change them, so the sources below link to each "
+                "page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
 ]
 
 
@@ -29432,10 +29611,15 @@ def local_al_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # Lake Forest who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
+    "lake-forest-who-to-call": [
+        "highland-park-who-to-call",
+        "northbrook-who-to-call",
+        "illinois-elder-abuse-reporting"],
     # Highland Park who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
     "highland-park-who-to-call": [
         "northbrook-who-to-call",
-        "glenview-who-to-call",
+        "lake-forest-who-to-call",
         "illinois-elder-abuse-reporting"],
     # Des Plaines who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
     "des-plaines-who-to-call": [
@@ -29467,7 +29651,7 @@ RELATED = {
     # RELATED check confirms that guide keeps its inbound links).
     "northbrook-who-to-call": [
         "highland-park-who-to-call",
-        "skokie-who-to-call",
+        "lake-forest-who-to-call",
         "illinois-elder-abuse-reporting"],
     # Talking to a parent, ported 2026-12-13 (ESCG worker ACQ-922): named from
     # the holiday-visit and parent-refuses-to-move guides.
@@ -30761,6 +30945,11 @@ def category_count(cat):
 
 
 CARDS = {
+    "lake-forest-who-to-call": (
+        "Getting oriented",
+        "Who to call in Lake Forest when a parent needs help",
+        "Dickinson Hall's Senior Advocate, rides and lending closet, the "
+        "townships and abuse reporting."),
     "highland-park-who-to-call": (
         "Getting oriented",
         "Who to call in Highland Park when a parent needs help",
@@ -31694,7 +31883,7 @@ SOURCING_BODY = [
         "Administration for Community Living for federal caregiver-program "
         "rules, the Illinois statutes, the City of Evanston, the Village of"
         " Skokie, the Village of Morton Grove, the Village of Wilmette, the"
-        " Village of Glenview, the Village of Lincolnwood, the Village of Northbrook, the Village of Niles, the City of Park Ridge, the Park Ridge Park District, the City of Des Plaines, the Des Plaines Public Library, the City of Highland Park, Moraine Township, West Deerfield Township, the Highland Park Public Library, Niles Township, "
+        " Village of Glenview, the Village of Lincolnwood, the Village of Northbrook, the Village of Niles, the City of Park Ridge, the Park Ridge Park District, the City of Des Plaines, the Des Plaines Public Library, the City of Highland Park, Moraine Township, West Deerfield Township, the Highland Park Public Library, the City of Lake Forest, Shields Township, Niles Township, "
         "Northfield Township, Maine Township, the Glenview Public Library, "
         "the Northbrook Public Library, the Niles-Maine District Library and the Housing Authority of Cook County, the City of Chicago for "
         "its own senior services, North Shore Senior Center for its own "

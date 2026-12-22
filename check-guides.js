@@ -148,6 +148,8 @@ const PRIMARY_HOSTS = [
   "morainetownship.org",  // Moraine Township programs
   "westdeerfieldtownship.org", // West Deerfield Township programs
   "hplibrary.org",        // Highland Park Public Library's own pages
+  "cityoflakeforest.com", // City of Lake Forest (Dickinson Hall)
+  "shieldstownship.com",  // Shields Township programs
   // villageofwinnetka.org added 2026-12-16 by the ESCG worker (ACQ-1191) under
   // the owner's source rule of 15 Dec 2026: a public body's official site cited
   // for its own services (the Fire Department's medication drop-box and sharps
@@ -2459,6 +2461,8 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "morainetownship.org": "Moraine Township",
     "westdeerfieldtownship.org": "West Deerfield Township",
     "hplibrary.org": "Highland Park Public Library",
+    "cityoflakeforest.com": "City of Lake Forest",
+    "shieldstownship.com": "Shields Township",
     "irs.gov": "Internal Revenue Service",
     "consumerfinance.gov": "Consumer Financial Protection Bureau",
     "hud.gov": "U.S. Department of Housing and Urban Development",
