@@ -543,6 +543,22 @@
    "not_before_utc": "2026-12-23T21:00Z",
    "score": 9.0,
    "found_utc": "2026-12-21T21:03Z"
+  },
+  {
+   "id": "ACQ-1538",
+   "priority": 1,
+   "status": "blocked",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "recut-pr:427",
+   "task": "Cut pull request #427 again from main so that its verified work can ship (RE-CUT ON MAIN: python3 ops/loopctl.py unshipped prints the method)",
+   "evidence": "controller/package/out of the cut of 2026-12-22T14:02Z: with it merged, tools/test_who_to_call_pdf.py fails on how the IDPH form number is written (ACQ-1448, blocked on a test…",
+   "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of waiting unmerged; nothing new is researched or written",
+   "executor": "worker (research and preparation only)",
+   "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
+   "found_utc": "2026-12-22T20:52Z",
+   "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
   }
  ],
  "completed": [
@@ -41296,11 +41312,11 @@
    "stock_ready_start": 89,
    "time_s": {
     "monitor": 165,
-    "tasks": 233,
+    "tasks": 275,
     "planning": 105,
     "lab: nothing found": 159
    },
-   "mark_utc": "2026-12-22T20:52:02Z",
+   "mark_utc": "2026-12-22T20:52:44Z",
    "deliverables": [
     "verification:PR #460",
     "verdict:PR #427",
