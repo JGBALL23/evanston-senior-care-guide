@@ -541,25 +541,6 @@
    "not_before_utc": "2026-12-23T21:00Z",
    "score": 9.0,
    "found_utc": "2026-12-21T21:03Z"
-  },
-  {
-   "id": "ACQ-1526",
-   "task": "Live-page improvement (review PR against main, lane search): link the new local page /guides/memory-care-evanston/ (live since 22 Dec 16:32Z) from the live guides that a family weighing memory care near Evanston reads: pay-for-memory-care-illinois, dementia-evaluation-parent-illinois, parent-with-dementia-wandering-missing-illinois and evanston-who-to-call. One sentence per page, in the section where the reader is deciding on memory care, naming the page by its title; no new claim, no community named, assisted-living-evanston (Westminster Place presentation) untouched.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:links-to-memory-care-evanston",
-   "evidence": "Live read 22 Dec 2026 ~18:10Z: sitemap.xml lists /guides/memory-care-evanston/ (200); only /guides/ and illinois-memory-care-assisted-living link to it; 0 links from pay-for-memory-care-illinois (48 impressions, pos 47.6, GSC 16 Nov-13 Dec), dementia-evaluation-parent-illinois (10 impr, 1 click), parent-with-dementia-wandering-missing-illinois (15 impr, 1 click), evanston-who-to-call (16 impr). Local memory-care queries in the same read: memory care evanston il 15, memory care communities evanston il 11, memory care facilities evanston il 10, memory care facility 8, community 7, dementia care evanston il 11, alzheimer's care evanston il 10 (72 impressions, 0 clicks). decision-search-map gaps 1 and 5.",
-   "expected_tour_acquisition_value": "Gives the only local memory-care page internal links from topical pages already shown in search, so it is crawled and ranked sooner for the 72 monthly local memory-care impressions; readers of the statewide dementia guides who live near Evanston reach a local decision page one step from the tour path.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "Review PR open against main from claude/links-memory-care-evanston with the four links, build and the five checks passing, the changed sentences verified by an independent reader, PR number in planner/lanes[id=search]/open_prs.",
-   "score": 9.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-22T17:58Z"
   }
  ],
  "completed": [
@@ -39908,6 +39889,68 @@
     "ref": "462"
    },
    "done_utc": "2026-12-22T17:08Z"
+  },
+  {
+   "id": "ACQ-1527",
+   "task": "Verify the sentence commit 131db73 on claude/links-memory-care-evanston (PR #463) added to pay-for-memory-care-illinois, dementia-evaluation-parent-illinois, parent-with-dementia-wandering-missing-illinois and evanston-who-to-call",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:links-memory-care-evanston:131db73",
+   "priority": 1,
+   "evidence": "PR #463, commit 131db73",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/links-memory-care-evanston.md",
+   "status": "done",
+   "found_utc": "2026-12-22T18:07Z",
+   "result": "Independent reader (agent, fresh context) checked the one sentence commit 131db73 added to four live guides: link to /guides/memory-care-evanston/ is live on main; the link text and blurb match the page's library card word for word; each named topic (licensing, state's record, Care Compare, who pays, whom to call) matches a section of the page; quotecheck on the four guides 95/95 FOUND (none in changed text). Quotations checked: 0. Claims scope-checked: 7. Scope defects: 0. Corrections required: 0. Verdict: publish-ready.",
+   "verdicts": [
+    "publish-ready"
+   ],
+   "sources": [
+    "ops/reviews/live/links-memory-care-evanston.md",
+    "PR #463"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/links-memory-care-evanston.md"
+   },
+   "done_utc": "2026-12-22T18:09Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-1526",
+   "task": "Live-page improvement (review PR against main, lane search): link the new local page /guides/memory-care-evanston/ (live since 22 Dec 16:32Z) from the live guides that a family weighing memory care near Evanston reads: pay-for-memory-care-illinois, dementia-evaluation-parent-illinois, parent-with-dementia-wandering-missing-illinois and evanston-who-to-call. One sentence per page, in the section where the reader is deciding on memory care, naming the page by its title; no new claim, no community named, assisted-living-evanston (Westminster Place presentation) untouched.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:links-to-memory-care-evanston",
+   "evidence": "Live read 22 Dec 2026 ~18:10Z: sitemap.xml lists /guides/memory-care-evanston/ (200); only /guides/ and illinois-memory-care-assisted-living link to it; 0 links from pay-for-memory-care-illinois (48 impressions, pos 47.6, GSC 16 Nov-13 Dec), dementia-evaluation-parent-illinois (10 impr, 1 click), parent-with-dementia-wandering-missing-illinois (15 impr, 1 click), evanston-who-to-call (16 impr). Local memory-care queries in the same read: memory care evanston il 15, memory care communities evanston il 11, memory care facilities evanston il 10, memory care facility 8, community 7, dementia care evanston il 11, alzheimer's care evanston il 10 (72 impressions, 0 clicks). decision-search-map gaps 1 and 5.",
+   "expected_tour_acquisition_value": "Gives the only local memory-care page internal links from topical pages already shown in search, so it is crawled and ranked sooner for the 72 monthly local memory-care impressions; readers of the statewide dementia guides who live near Evanston reach a local decision page one step from the tour path.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Review PR open against main from claude/links-memory-care-evanston with the four links, build and the five checks passing, the changed sentences verified by an independent reader, PR number in planner/lanes[id=search]/open_prs.",
+   "score": 9.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-22T17:58Z",
+   "result": "Review PR #463 (claude/links-memory-care-evanston, commit 131db73, from main) adds one quiet sentence linking /guides/memory-care-evanston/ (live 22 Dec) from pay-for-memory-care-illinois, dementia-evaluation-parent-illinois, parent-with-dementia-wandering-missing-illinois and evanston-who-to-call, placed after the Related guides block (that block must hold exactly three guide links). Repeats the page's card title and blurb; no community named; assisted-living-evanston, form, consent, privacy, tracking untouched; no test changed; only 4 built pages change. Checks: build 143 URLs, test.js 838/838, check-guides 11125/0, check-citations 106 dead all pre-existing (ILGA hosts unreachable here), mobile-nav SKIP. Reader verified (ACQ-1527): publish-ready. Measure: Search Console clicks and impressions for the local memory-care queries (72 impressions, 0 clicks in the 16 Nov-13 Dec read) and the page's position, from the first read 28 days after merge.",
+   "sources": [
+    "live sitemap.xml and pages read 22 Dec 2026",
+    "Search Console 16 Nov-13 Dec (Make payload)"
+   ],
+   "lesson": "A new local page goes live with only the library index and one guide linking to it; the link line belongs in the same PR family as the page's launch.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #463"
+   },
+   "done_utc": "2026-12-22T18:09Z"
   }
  ],
  "blocked": [],
@@ -39918,7 +39961,7 @@
   "picked": "play:TOWN-PAGES step done; discover:assets recorded",
   "why": "Worked: Deerfield source pack for the 23 Dec town-page slot and a lab look on what it reaches; stopped: no-worthwhile-work; resume: 23 Dec 12:00Z guide slot or the 23 Dec Search Console read"
  },
- "last_verified_action": "ACQ-1525 done 2026-12-22T17:08Z: Independent reader checked f080cff: all three diagram-note sentences same scope as Medicare.gov SNF Costs (Original Medicare days 1-20 and deductible; no secon…",
+ "last_verified_action": "ACQ-1526 done 2026-12-22T18:09Z: Review PR #463 (claude/links-memory-care-evanston, commit 131db73, from main) adds one quiet sentence linking /guides/memory-care-evanston/ (live 22 Dec) from …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -40993,13 +41036,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc6bVmYUCi96RU38Z4",
-   "utc": "2026-12-22T17:58Z",
+   "utc": "2026-12-22T18:09Z",
    "since_utc": "2026-12-22T17:57Z",
    "stock_ready_start": 135,
    "time_s": {
-    "planning": 85
+    "planning": 85,
+    "tasks": 678
    },
-   "mark_utc": "2026-12-22T17:58:25Z"
+   "mark_utc": "2026-12-22T18:09:43Z",
+   "productive_min": 3,
+   "deliverables": [
+    "verification:ops/reviews/live/links-memory-care-evanston.md",
+    "pr:PR #463"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
@@ -51883,9 +51932,10 @@
      436,
      437,
      438,
-     452
+     452,
+     463
     ],
-    "owner_open": 23,
+    "owner_open": 24,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-22T17:58Z",
     "last_plan_result": "Read live sitemap and internal links to the page that went live today (memory-care-evanston): only /guides/ and one statewide guide link to it; 4 topical live pages with impressions do not. Added the link PR (ACQ-1526). Other map gaps wait on line D or on measurement after merges (#407, #429).",
