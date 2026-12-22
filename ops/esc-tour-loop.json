@@ -40705,19 +40705,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeVDarDwgGDU12NpTm",
-   "utc": "2026-12-22T13:18Z",
+   "utc": "2026-12-22T13:20Z",
    "since_utc": "2026-12-22T13:11Z",
    "stock_ready_start": 138,
-   "productive_min": 5,
+   "productive_min": 6,
    "time_s": {
-    "lab": 369,
-    "planning": 89
+    "lab": 499,
+    "planning": 100
    },
-   "mark_utc": "2026-12-22T13:18:38Z",
+   "mark_utc": "2026-12-22T13:20:59Z",
    "current": {
-    "what": "investigate:alternative-approaches",
-    "since_utc": "2026-12-22T13:17Z"
-   }
+    "what": "angle:live-accuracy",
+    "since_utc": "2026-12-22T13:19Z"
+   },
+   "deliverables": [
+    "research:investigate-alternative-approaches (play)"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
@@ -51993,9 +51996,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-22T01:28Z",
-    "next_check_utc": "2026-12-22T13:28Z",
-    "last_result": "No new evidence since 13:44Z: the fire payload carries the 16 Dec Search Console read (swept); DEMAND.md Open on drafts 2822b19 empty. Local decision queries in that read are each answered by a page live, on drafts or in an open PR: memory/dementia/alzheimer's care evanston (memory-care-evanston, P…",
+    "last_checked_utc": "2026-12-22T13:18Z",
+    "next_check_utc": "2026-12-23T01:18Z",
+    "last_result": "22 Dec 13:3xZ: local decision queries in the Search Console read on file (16 Dec payload and 19 Dec read): 'assisted living cost evanston il' (assisted-living-cost-illinois and /assisted-living-evanston/ exist), 'memory care/dementia/alzheimer's care evanston il' (memory-care-evanston in today's pa…",
     "last_added": 0
    },
    {
@@ -52197,6 +52200,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-22T13:18Z asset-gaps +0: 22 Dec 13:3xZ: local decision queries in the Search Console read on file (16 Dec payload and 19 Dec read): 'assisted living cost evanston il' (assisted-living-…",
    "2026-12-22T13:18Z publish-ready +0: 22 Dec 13:2xZ: drafts pages with publish-ready packets not on main: memory-care-evanston (in today's package as #455) and licensed-assisted-living-near-evansto…",
    "2026-12-22T13:18Z draft-review +0: 22 Dec 13:2xZ: drafts holds two guides not on main: memory-care-evanston (packet ops/reviews/memory-care-evanston-local.md; in today's package via #455) and li…",
    "2026-12-22T12:14Z operator-next +0: 22 Dec 12:1xZ: re-read growth/state changes since 21 Dec 12:3xZ. Two posts were ready for Tuesday's one slot; P-TUE-GVNB-1222 (Glenview-Northbrook, 66K, never …",
@@ -52255,8 +52259,7 @@
    "2026-12-18T12:22Z page-ladder +0: Fourth ladder pass on Make's 16 Dec read (16 Nov-13 Dec, 88 pages); rungs rewritten in strategy/ladder/pages (17 moved: up to clicks dementia-evaluation, care-…",
    "2026-12-18T02:37Z live-accuracy +0: 18 Dec 02:3xZ: main moved since the last check (17 Dec package, merge bded404: four new guides live, about 30 changed). quotecheck --all on bded404: every live…",
    "2026-12-18T02:30Z asset-gaps +0: 18 Dec 02:4xZ: evidence unchanged since 17 Dec 14:34Z for this question: the Search Console read is still Make's of 16 Dec (payload of this run, period 16 Nov-…",
-   "2026-12-18T00:57Z publish-ready +0: 18 Dec 2026: only qualifying page (licensed-assisted-living-near-evanston-idph-list) is already in open Publish batch #384 (claude/publish-batch-20261217-1, he…",
-   "2026-12-18T00:57Z draft-review +0: 18 Dec 2026: drafts vs main slugs: 1 drafts-only page (licensed-assisted-living-near-evanston-idph-list); it has a packet with counts line, verdict publish-rea…"
+   "2026-12-18T00:57Z publish-ready +0: 18 Dec 2026: only qualifying page (licensed-assisted-living-near-evanston-idph-list) is already in open Publish batch #384 (claude/publish-batch-20261217-1, he…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -76799,9 +76802,39 @@
      "where": null,
      "reopen_when": "The statewide product pages reach about 1,000 visits a month together; or the owner chooses the services path (licensing then joins it); or a nonprofit partner proposes a joint project that a grant could fund.",
      "minutes": 5
+    },
+    "alternative-approaches": {
+     "utc": "2026-12-22T13:20Z",
+     "run": "cse_014eaiSeVDarDwgGDU12NpTm",
+     "area": "alternative-approaches",
+     "opened": [
+      "HUD Multifamily Assisted Properties data layer (services.arcgis.com, HUD's FeatureServer query for Evanston IL): Ebenezer Primm Towers and Jacob Blake Manor ty…",
+      "https://thehacc.org/property/ann-rainey-apartments/ ('applicants MUST be 62 years of age or older')",
+      "https://thehacc.org/property/evanston-senior-redevelopment-victor-walchirk-apartments-evanston/ and the Jane R. Perlman page ('Independent Senior Living', numb…",
+      "https://www.hud.gov/topics/rental_assistance (contact the management to apply)",
+      "cityofevanston.org Housing Gap Analysis final report PDF (names the five senior buildings)",
+      "this repository: python3 ops/loopctl.py ledger (failed-hypothesis, failed-execution and parked entries read to choose the strategy)"
+     ],
+     "found": "QUESTION: which earlier strategy failed for a reason that a different execution could remove? FACT (ledger): EMAIL-OFFER and SEARCH-STATEWIDE failed on their hypotheses, EMPLOYER-ELDERCARE-PAGES and FB-FAMILY-QUESTIONS on their markets; changing the execution would not change those. AFFORDABLE-SENIOR-HOUSING was parked on 20 Dec for execution only: no citable page gave the Evanston subsidized senior buildings' age rule. FACT (read today): HUD's own multifamily property data types Ebenezer Primm Towers and Jacob Blake Manor as elderly housing with their management numbers; HACC's own pages state Ann Rainey's 62-and-over rule and describe Walchirk and Perlman as independent senior living with the number to call; hud.gov says to apply through the management. So the execution block is mostly removed: four of five buildings have a designation from an official source, one an exact age. UNKNOWN: whether the HUD data's host passes the site's source gate; search volume. HYPOTHESIS: a sourced short list on the independent-living guide wins Evanston senior-apartment searches where only listing sites compete. Recorded as a play (AFFORDABLE-SENIOR-HOUSING, untested, next step the worker's).",
+     "outcome": "play",
+     "ledger": [
+      "AFFORDABLE-SENIOR-HOUSING"
+     ],
+     "where": null,
+     "reopen_when": null,
+     "minutes": null
     }
    },
    "log": [
+    {
+     "utc": "2026-12-22T13:20Z",
+     "run": "cse_014eaiSeVDarDwgGDU12NpTm",
+     "area": "alternative-approaches",
+     "outcome": "play",
+     "ledger": [
+      "AFFORDABLE-SENIOR-HOUSING"
+     ]
+    },
     {
      "utc": "2026-12-22T13:17Z",
      "run": "cse_014eaiSeVDarDwgGDU12NpTm",

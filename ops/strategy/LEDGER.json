@@ -858,23 +858,62 @@
   {
    "id": "AFFORDABLE-SENIOR-HOUSING",
    "approach": "A current list of Evanston's subsidized senior buildings on the live independent-living guide",
-   "status": "parked",
+   "status": "untested",
    "hypothesis": "Families of low-income parents search for senior apartments in Evanston and find only listing sites and a 2017 city guide.",
-   "tried": "20 Dec 2026: lab look (6 local queries, page one read) and the community register (HUD, HACC). 20 Dec 2026 (ACQ-1437, session cse_014eaiScoNvhEKbj5Guhy8E1): sources re-read before the build: only Ann Rainey (already in the guide, unnamed) and two HACC Evanston Senior Redevelopment pages exist on allowed hosts, and those two state no senior age rule; Primm Towers and Jacob Blake Manor have no page on thehacc.org, hud.gov or cityofevanston.org.",
-   "result": "Not built: execution blocked by sources, not by the hypothesis. The search gap itself stands untested.",
-   "why": "No current combined list exists from the City or HACC.",
-   "unknown": "Monthly search volume; whether the owner counts naming buildings as part of the hub question.",
-   "reopen_when": "A citable official page (HUD, HACC, City, or the building's own page under the 15 Dec source rule) states each building's age rule and how to apply; or the owner's hub decision (ACQ-1435) brings a sourced register.",
-   "updated_utc": "2026-12-20T00:52Z",
-   "updated_by": "cse_014eaiScoNvhEKbj5Guhy8E1",
+   "tried": "20 Dec 2026: lab look and the community register; build stopped for lack of a citable page with each building's age rule (ACQ-1437). 22 Dec 2026 (cse_014eaiSeVDarDwgGDU12NpTm, investigation 'alternative-approaches'): a different source route. HUD's own Multifamily Assisted Properties data (HUD's ArcGIS layer) lists Ebenezer Primm Towers and Jacob Blake Manor as elderly housing ('Wholly Elderly'), with management phone numbers; HACC's own page for Ann Rainey says applicants must be 62 or older; HACC's Walchirk and Perlman pages say 'Independent Senior Living' with the number to call; hud.gov's rental assistance page says to contact the management to apply. The City's housing gap report (consultant PDF on cityofevanston.org) names the same five buildings as senior buildings.",
+   "result": "Sources now cover all five buildings' senior designation and whom to call; minimum age stated only for Ann Rainey (62). Not built yet.",
+   "why": "The earlier stop was execution (sources), not the hypothesis; HUD's own data names the buildings' elderly designation.",
+   "unknown": "Whether the HUD layer's host (services.arcgis.com) is accepted by check-guides.js (it is not on its host list today; hud.gov and thehacc.org are) or whether the same record is on a hud.gov page (HUD's Multifamily Assistance and Section 8 Contracts database); monthly search volume for low-income senior apartments in Evanston.",
+   "reopen_when": "Taken up again 22 Dec 2026 on a new source route (HUD's own property data). Read the Search Console reads after it is live.",
+   "updated_utc": "2026-12-22T13:20Z",
+   "updated_by": "cse_014eaiSeVDarDwgGDU12NpTm",
    "first_utc": "2026-12-20T00:48Z",
    "history": [
     {
      "utc": "2026-12-20T00:52Z",
      "from": "untested",
      "to": "parked"
+    },
+    {
+     "utc": "2026-12-22T13:20Z",
+     "from": "parked",
+     "to": "untested"
     }
-   ]
+   ],
+   "volume": {
+    "attempt": "One sourced section on the live independent-living-evanston guide naming Evanston's five subsidized senior buildings, each with its source's own words on who may live there and whom to call; about 2 hours of worker build plus an independent reader.",
+    "now": "0 built",
+    "result": "None yet.",
+    "ceiling": {
+     "what": "One section; Evanston has five such buildings. Ten times would mean the same for the eight North Shore town pages' towns.",
+     "held_by": "worker"
+    },
+    "ten_times": "The same short list on each town who-to-call page (Skokie, Wilmette, Niles, Park Ridge, Des Plaines, Glenview, Northbrook, Highland Park, Lake Forest) from HUD's data and each housing authority's own page.",
+    "next_step": "Worker, under ANNEX build: first find the same HUD record on a hud.gov page (the Multifamily Assistance and Section 8 Contracts database) so the source passes check-guides.js; then a live-page improvement review PR against main on independent-living-evanston (never a site-wide file; if only the ArcGIS host has it, the host question goes to the supervising session instead of a gate edit).",
+    "who": "worker",
+    "scale_when": "Search Console shows impressions or a click for Evanston senior-apartment searches on the page within 4 weeks of going live.",
+    "stop_when": "No impression for those searches 8 weeks after it is live.",
+    "risks": "Families on low incomes are less likely to tour a private-pay community, so this serves objective 1 (qualified visitors) and the guide's local authority more than tour requests.",
+    "updated_utc": "2026-12-22T13:20Z",
+    "changes": [
+     {
+      "utc": "2026-12-22T13:20Z",
+      "by": "cse_014eaiSeVDarDwgGDU12NpTm",
+      "keys": [
+       "attempt",
+       "ceiling",
+       "next_step",
+       "now",
+       "result",
+       "risks",
+       "scale_when",
+       "stop_when",
+       "ten_times",
+       "who"
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "PAID-LOCAL-SEARCH",
