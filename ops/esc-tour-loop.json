@@ -40548,9 +40548,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbV74MPG5gqFbhNpmJ",
-   "utc": "2026-12-22T12:11Z",
+   "utc": "2026-12-22T12:14Z",
    "since_utc": "2026-12-22T12:11Z",
-   "stock_ready_start": 138
+   "stock_ready_start": 138,
+   "productive_min": 0,
+   "time_s": {
+    "planning": 180
+   },
+   "mark_utc": "2026-12-22T12:14:00Z"
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
@@ -51982,13 +51987,14 @@
     "evidence": "ops/growth.json ready items (emails, forms, posts, reader notes); ops/state.json (posting cap, each group's last post and rules, closed organisations, replies); the projects whose next step waits for a send or a post; the operator's capacity in ops/GROWTH-LOOP.md.",
     "output": "ops/operator/NEXT.md rewritten for the next block in the format ops/GROWTH-LOOP.md gives: the post for today and each of the next six days; up to 50 emails in sending order, questions and verify emails before offers, tests of new strategies first, at least four strategies represented when the pool allows; forms; other actions; decisions for the supervising session. Stale items withdrawn with the reason. Each waiting project's not_before_utc set to the block that ships its step.",
     "why": "The operator is the only way out of this repository and has one sending block a day. On 10 Dec 2026 three projects waited for posts that had been ready since 4 to 7 Dec and the operator did not know (owner, 10 Dec 2026: \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle\").",
-    "last_checked_utc": "2026-12-21T12:13Z",
-    "next_check_utc": "2026-12-22T08:13Z",
+    "last_checked_utc": "2026-12-22T12:14Z",
+    "next_check_utc": "2026-12-23T08:14Z",
     "last_added": 0,
-    "last_result": "21 Dec 12:3xZ: re-read state/growth/NEXT changes since 20 Dec 12:26Z (sender transition commits, fb-lf-1215 shipped). Plan unchanged: hol-wil-1221 ready, link 200, Wilmette gap ends 15:25Z; hol-wnk-1222 Tue after 15:26Z. Holiday follow-ups wait for the X15 gate after 13:00Z. No new candidate: nothi…"
+    "last_result": "22 Dec 12:1xZ: re-read growth/state changes since 21 Dec 12:3xZ. Two posts were ready for Tuesday's one slot; P-TUE-GVNB-1222 (Glenview-Northbrook, 66K, never posted to, Tuesday-only ad) takes it, hol-wnk-1222 moves to 29 Dec, fb-wnk-1229 to 6 Jan, hol-wnk-0106 withdrawn (same series). Landings 200…"
    }
   ],
   "sweep_log": [
+   "2026-12-22T12:14Z operator-next +0: 22 Dec 12:1xZ: re-read growth/state changes since 21 Dec 12:3xZ. Two posts were ready for Tuesday's one slot; P-TUE-GVNB-1222 (Glenview-Northbrook, 66K, never …",
    "2026-12-22T01:28Z asset-gaps +0: No new evidence since 13:44Z: the fire payload carries the 16 Dec Search Console read (swept); DEMAND.md Open on drafts 2822b19 empty. Local decision queries i…",
    "2026-12-22T01:28Z live-accuracy +0: main moved d8b03b67 -> da6ff655 (package 21 Dec #449 and #445 merged 15:16-15:21Z). 134 files changed; 129 guides only the footer mail address. Content changed…",
    "2026-12-22T00:57Z publish-ready +0: memory-care-evanston is in open batch #455, cut 00:53Z from drafts 2822b19 (current drafts head; no change since); idph-list stays in #384 for line D. No batch…",
@@ -52047,8 +52053,7 @@
    "2026-12-18T00:57Z publish-ready +0: 18 Dec 2026: only qualifying page (licensed-assisted-living-near-evanston-idph-list) is already in open Publish batch #384 (claude/publish-batch-20261217-1, he…",
    "2026-12-18T00:57Z draft-review +0: 18 Dec 2026: drafts vs main slugs: 1 drafts-only page (licensed-assisted-living-near-evanston-idph-list); it has a packet with counts line, verdict publish-rea…",
    "2026-12-17T23:27Z channel-yield +0: Read 17 Dec 23:4xZ: cloud.json scoreboard 11-17 Dec (12 Dec unread) and attribution_read.py; state.json posting_cap and actions; growth.json ready; NEXT.md s1.…",
-   "2026-12-17T19:03Z search-console +0: 17 Dec 19:1xZ: no Search Console read newer than Make's of 16 Dec 19:11Z (period 16 Nov-13 Dec), which lens search-demand used on 16 Dec and lens assets reused…",
-   "2026-12-17T18:59Z operator-next +0: 17 Dec 19:3xZ: Thu 17 Dec block shipped in full (51 in growth.json, supervising session's RESULT). NEXT.md section 2 now opens with the Fri 18 Dec list in send…"
+   "2026-12-17T19:03Z search-console +0: 17 Dec 19:1xZ: no Search Console read newer than Make's of 16 Dec 19:11Z (period 16 Nov-13 Dec), which lens search-demand used on 16 Dec and lens assets reused…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
