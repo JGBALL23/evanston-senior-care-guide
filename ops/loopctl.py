@@ -1695,7 +1695,7 @@ def constraint_view(d, now, cloud_path, run=None, mode="status"):
     if mode == "detail":
         return {"owner": owner_, "statement": cn.get("statement"), "kind": cn.get("kind"),
                 "evidence": cn.get("evidence") or [], "numbers_28_days": nums, "before_volume": cn.get("before_volume"),
-                "held": held, "plays": plays, "plays_without_volume": without,
+                "held": held, "what_is_his": cn.get("what_is_his"), "plays": plays, "plays_without_volume": without,
                 "worker_can_execute_now": [{"id": r["id"], "next_step": r["next_step"]} for r in mine],
                 "measure": cn.get("measure"), "scale_when": cn.get("scale_when"), "invalidated_if": cn.get("invalidated_if"),
                 "investigation": ({"open": iv["open"], "done": iv["done"], "how": iv.get("how")} if iv["enabled"] else None),
@@ -1707,6 +1707,7 @@ def constraint_view(d, now, cloud_path, run=None, mode="status"):
         "before_volume": [short(x, 150) for x in (cn.get("before_volume") or [])],
         "held": ["%s days, %s: %s%s" % (h_["days"], h_["holder"], short(h_["what"], 105),
                                         (" [unlocks " + ", ".join(h_["unlocks"]) + "]") if h_["unlocks"] else "") for h_ in held],
+        "what_is_his": short(cn.get("what_is_his") or "", 760) or None,      # 22 Dec 2026: his own list of what is reserved to him
         "plays": [("%s (%s): " % (r["id"], r["status"]))
                   + (("NEXT, %s: %s" % (r["who"], short(r["next_step"], 150))) if r["next_step"] and not r["blocked_by"]
                      else ("BLOCKED: " + short(r["blocked_by"] or "", 110))) for r in plays],
