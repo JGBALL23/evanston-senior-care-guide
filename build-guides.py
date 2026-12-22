@@ -29569,10 +29569,9 @@ GUIDES = [
     },
     {
         "slug": "deerfield-who-to-call",
-        "bridge": ("Deerfield&rsquo;s offices can arrange a ride, a daily "
-                   "check-in call or help with a form; whether your parent "
-                   "still manages safely day to day is a question they leave "
-                   "to the family."),
+        "bridge": ("Deerfield&rsquo;s offices can arrange a ride or a daily "
+                   "check-in call; deciding whether your parent still manages "
+                   "safely day to day is usually up to the family."),
         "reviewed": "2026-12-22",
         "title": "Who to Call in Deerfield When a Parent Needs Help",
         "h1": "Who to call in Deerfield when an older parent needs help",
@@ -29580,11 +29579,14 @@ GUIDES = [
                  "West Deerfield Township, the Village&rsquo;s taxi coupons, "
                  "rides to appointments and abuse reporting."),
         "intent": "local / first call",
-        "answer": ("<strong>For a parent who lives in Deerfield, West Deerfield "
-                   "Township&rsquo;s office, 601 Deerfield Road, 847-945-0614, "
-                   "Monday to Friday 8:30 a.m. to 4:30 p.m., is a sensible first "
-                   "call: it runs a daily check-in call for homebound seniors, "
-                   "rides to medical appointments and a food pantry.</strong> The "
+        "answer": ("<strong>For a parent whose Deerfield address is in West "
+                   "Deerfield Township, the township office, 601 Deerfield Road, "
+                   "847-945-0614, Monday to Friday 8:30 a.m. to 4:30 p.m., is a "
+                   "sensible first call: for its residents it runs a daily "
+                   "check-in call for homebound seniors, rides to medical "
+                   "appointments and a food pantry.</strong> Moraine Township says "
+                   "it includes &ldquo;parts of southeast Lake Forest and east "
+                   "Deerfield&rdquo;; its office is 847-432-3240. The "
                    "Village of Deerfield&rsquo;s taxi coupons are for residents 65 "
                    "and older or with documented disabilities (847-945-5000). The "
                    "Illinois Department on Aging&rsquo;s Senior HelpLine, "
@@ -29618,12 +29620,16 @@ GUIDES = [
                 "&ldquo;Deerfield, Bannockburn, and portions of Lake Forest, "
                 "Highland Park, and Riverwoods.&rdquo; Moraine Township says it "
                 "includes &ldquo;parts of southeast Lake Forest and east "
-                "Deerfield&rdquo;. Each township&rsquo;s services are for its own "
-                "residents; if you are not sure which township your "
+                "Deerfield&rdquo;; its office is at 800 Central Avenue, Highland "
+                'Park, <a href="tel:+18474323240">847-432-3240</a>, Monday to '
+                "Friday 8:30 a.m. to 4:30 p.m., and its transportation line is "
+                '<a href="tel:+18474323000">847-432-3000</a>. Each township&rsquo;s '
+                "services are for its own residents; if you are not sure which township your "
                 "parent&rsquo;s address is in, call West Deerfield Township or "
                 "the Senior HelpLine, below.</p>",
                 "<p><strong>Illinois Senior HelpLine</strong>, "
-                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS). The '
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The "
                 "Department on Aging describes it as &ldquo;linking individuals "
                 "aged 60 and older and their caregivers to local resources and "
                 "support services in their communities.&rdquo;</p>",
@@ -29647,7 +29653,11 @@ GUIDES = [
                 '<a href="tel:+18445288444">1-844-528-8444</a>. '
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
-                "report.</p>",
+                "report. The Department says: &ldquo;Anonymous reports are "
+                "accepted.&rdquo; That page names no line for an assisted living "
+                "that is not a Supportive Living Program setting; the guide to "
+                "reporting a problem at a care facility, above, covers that "
+                "case.</p>",
                 "<p>For a parent in a nursing home or other long-term care "
                 "facility in Lake County, the Department&rsquo;s list of regional "
                 "Long-Term Care Ombudsman programs gives Legal Aid Chicago, "
@@ -29673,7 +29683,12 @@ GUIDES = [
                 "medical appointments can be booked up to 30 days ahead, up to 2 "
                 "round trips a week. The earliest pickup is 9 a.m. and the "
                 "appointment must be finished by 3:30 p.m.; a caregiver may ride "
-                "along, but drivers do not enter homes. Book on "
+                "along, but drivers do not enter homes and wait only five "
+                "minutes. Non-medical trips can be booked three days ahead if the "
+                "schedule allows. The Village&rsquo;s page adds: &ldquo;Riders must "
+                "be stable and able to travel in a seated position.&rdquo; Trips "
+                "go to area hospitals, and other places must be within five miles "
+                "of the township. Book on "
                 '<a href="tel:+18479450614">847-945-0614</a>, extension 310. '
                 "The Village of Deerfield&rsquo;s Senior Transit page says of "
                 "Going Places: &ldquo;One way trips are $4 and round trip rides "
