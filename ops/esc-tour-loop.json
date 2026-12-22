@@ -541,6 +541,24 @@
    "not_before_utc": "2026-12-23T21:00Z",
    "score": 9.0,
    "found_utc": "2026-12-21T21:03Z"
+  },
+  {
+   "id": "ACQ-1522",
+   "task": "LIVE ACCURACY, one guide: on does-medicare-pay-for-senior-care three items did not match the supervising session's own fetch of the page's cited sources on 22 Dec 2026 (all 25 sources were read): the quotation \"$0 coinsurance\" and the dollar figures $17,360 and $17,760. None is part of package #460 (they were on the page before). Read the cited pages again: if a quotation is no longer there word for word, correct it or turn it into a paraphrase; if a figure is this site's own arithmetic (80 days at the daily coinsurance), say on the page that it is computed and from which published figures. One review pull request against main if anything changes; nothing if all three hold.",
+   "workstream": "search",
+   "lane": "accuracy",
+   "source": "supervisor",
+   "key": "medicare-guide-unmatched-20261222",
+   "evidence": "tools/qcheck.py on origin/pr460, 22 Dec 15:24Z: does-medicare-pay-for-senior-care: 37 quotations, 1 telephone number, 10 dollar figures, 4 not matched (the quotation counted once more as money), 25 of 25 sources read.",
+   "expected_tour_acquisition_value": "a guide that reaches families from search stays word for word true to its sources",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (accuracy read)",
+   "done_when": "each of the three items is matched on its cited page, corrected, or marked as computed; recorded in the task result",
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-22T16:49Z"
   }
  ],
  "completed": [
