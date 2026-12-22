@@ -172,6 +172,11 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # Memory care in Evanston landing page, read 2026-12-22.
+    "medicare_nh_choosing_page": ('Medicare.gov \u2014 How do I choose a nursing home?',
+                                  'https://www.medicare.gov/providers-services/original-medicare/nursing-homes/choosing'),
+    "medicare_nh_checklist": ('Medicare.gov \u2014 Questions to Ask When You Visit a Nursing Home (CMS-12130, November 2022, PDF)',
+                              'https://www.medicare.gov/publications/12130nursing-home-checklist508.pdf'),
     "hfs_ltc_rule_changes": ('Illinois HFS \u2014 Long Term Care: Changes Made to Administrative Rules',
                              'https://hfs.illinois.gov/medicalproviders/ltss/ltc/changes.html'),
     "hfs_ltss_ltc": ('Illinois HFS \u2014 Long Term Services and Supports',
@@ -1124,6 +1129,87 @@ SRC = {
                  'https://www.nssc.org/programs/adult-protective-services/'),
     "nbpl_home": ('Northbrook Public Library \u2014 Home Delivery Service',
                   'https://www.northbrook.info/home-delivery-service/'),
+    # Niles who-to-call (ESCG worker, 21 Dec 2026): the Village of Niles' own
+    # pages for its own services, Niles Township's and Maine Township's own
+    # pages, and the Niles-Maine District Library's own delivery page, read
+    # that day (owner's rule of 15 Dec 2026 on official sites).
+    "niles_senior_center": ('Village of Niles \u2014 Niles Senior Center',
+                            'https://www.vniles.com/194/Senior-Center'),
+    "niles_senior_services": ('Village of Niles \u2014 Senior Services',
+                              'https://www.vniles.com/197/Senior-Services'),
+    "niles_social": ('Village of Niles \u2014 Social Services',
+                     'https://www.vniles.com/608/Social-Services'),
+    "niles_family": ('Village of Niles \u2014 Niles Family Services',
+                     'https://www.vniles.com/259/Family-Services'),
+    "niles_pantry": ('Village of Niles \u2014 Niles Family Services Food Pantry',
+                     'https://www.vniles.com/1239/Food-Pantry'),
+    "niles_meals": ('Village of Niles \u2014 Meals on Wheels',
+                    'https://www.vniles.com/1408/Meals-on-Wheels'),
+    "niles_bus": ('Village of Niles \u2014 Free Bus',
+                  'https://www.vniles.com/154/Free-Bus'),
+    "niles_abuse": ('Village of Niles Police \u2014 Elderly Abuse',
+                    'https://www.vniles.com/460/Elderly-Abuse'),
+    "nmdl_home": ('Niles-Maine District Library \u2014 Homebound Delivery',
+                  'https://www.nileslibrary.org/home-delivery/'),
+    # Park Ridge who-to-call (ESCG worker, 21 Dec 2026): the City of Park
+    # Ridge's, the Park Ridge Park District's and Maine Township's own pages
+    # for their own services, read that day (owner's rule of 15 Dec 2026 on
+    # official sites).
+    # Lake Forest who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
+    "lf_dickinson": ('City of Lake Forest \u2014 Dickinson Hall Senior Center',
+                     'https://www.cityoflakeforest.com/departments/dickinson_hall/index.php'),
+    "lf_dickinson_resources": ('City of Lake Forest \u2014 Dickinson Hall Senior Resources',
+                               'https://www.cityoflakeforest.com/departments/dickinson_hall/senior_resources.php'),
+    "lf_dickinson_membership": ('City of Lake Forest \u2014 Dickinson Hall Membership',
+                                'https://www.cityoflakeforest.com/departments/dickinson_hall/membership.php'),
+    "shields_about": ('Shields Township \u2014 About Shields Township',
+                      'https://www.shieldstownship.com/'),
+    "shields_assistance": ('Shields Township \u2014 Assistance Programs',
+                           'https://www.shieldstownship.com/services/assistance_programs.php'),
+    # Highland Park who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
+    "hp_senior_center": ('City of Highland Park \u2014 Senior Center',
+                         'https://www.cityhpil.com/resident/senior_center/index.php'),
+    "hp_sc_programs": ('City of Highland Park \u2014 Senior Center Programs and Services',
+                       'https://www.cityhpil.com/resident/senior_center/programs_and_services.php'),
+    "hp_sc_transport": ('City of Highland Park \u2014 Transportation Opportunities',
+                        'https://www.cityhpil.com/resident/senior_center/transportation_opportunities.php'),
+    "hp_sc_loan_closet": ('City of Highland Park \u2014 Medical Equipment Loan Closet',
+                          'https://www.cityhpil.com/resident/senior_center/medical_equipment_loan_closet.php'),
+    "moraine_about": ('Moraine Township \u2014 About Us (geographic boundaries)',
+                      'https://www.morainetownship.org/about-us-1'),
+    "moraine_transport": ('Moraine Township \u2014 Door-to-Door Transportation',
+                          'https://www.morainetownship.org/doortodoor-transportation'),
+    "moraine_ga": ('Moraine Township \u2014 General & Emergency Assistance',
+                   'https://www.morainetownship.org/general-emergency-assistance'),
+    "moraine_pantry": ('Moraine Township \u2014 Food Pantry',
+                       'https://www.morainetownship.org/food-pantry'),
+    "wdt_senior": ('West Deerfield Township \u2014 Senior Services',
+                   'https://westdeerfieldtownship.org/senior-services/'),
+    "wdt_transport": ('West Deerfield Township \u2014 Transportation Program',
+                      'https://westdeerfieldtownship.org/transportation-program/'),
+    "wdt_pantry": ('West Deerfield Township \u2014 Food Pantry',
+                   'https://westdeerfieldtownship.org/food-pantry/'),
+    "hppl_social": ('Highland Park Public Library \u2014 Social Services',
+                    'https://www.hplibrary.org/social-services-info-16259'),
+    # Des Plaines who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
+    "dp_human_services": ('City of Des Plaines Police Department \u2014 Human Services',
+                          'https://www.desplainesil.gov/Departments/Police-Department/Human-Services'),
+    "maine_mainestreamers": ('Maine Township \u2014 MaineStreamers',
+                             'https://www.mainetown.com/departments/mainestreamers/index.php'),
+    "dppl_social": ('Des Plaines Public Library \u2014 Social Services',
+                    'https://www.dppl.org/social-services'),
+    "pr_social": ('City of Park Ridge Police \u2014 Social Services',
+                  'https://www.parkridge.us/your_government/city_departments/social_services.php'),
+    "prpd_star": ('Park Ridge Park District \u2014 S.T.A.R. Membership, Centennial Activity Center',
+                  'https://www.prparks.org/Facilities/Centennial-Activity-Center/STAR-Membership'),
+    "prpd_cac": ('Park Ridge Park District \u2014 Centennial Activity Center visiting information',
+                 'https://www.prparks.org/Facilities/Centennial-Activity-Center/Visiting-Information'),
+    "maine_transport": ('Maine Township \u2014 Transportation',
+                        'https://www.mainetown.com/community/transportation.php'),
+    "maine_transport_rules": ('Maine Township \u2014 Transportation Guidelines (revised 11 May 2026)',
+                              'https://www.mainetown.com/Document%20Center/Departments/General%20Assistance/Transportation%20Guidelines.pdf'),
+    "maine_pantry": ('Maine Township \u2014 Food Pantry',
+                     'https://www.mainetown.com/departments/food_pantry/index.php'),
     "idoa_ombudsman_regions": ('Illinois Department on Aging — Regional Long-Term Care Ombudsman Program contact list',
                                'https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html'),
     # Who to call in Evanston, 2026-11-29.
@@ -2203,7 +2289,7 @@ GUIDES = [
         "sources": srcs("mcosts", "msnf", "jimmo", "mltc", "mstatus", "mstatusfast",
                         "mjoin", "msep", "mpartb", "mparta", "mpartd", "medigap_how", "mhha",
                         "mhospice", "mcaregiver_training", "m_and_you_2027", "cms_guide_faq", "medicare_cog", "mcompare_ma", "mpace", "hfs_slf",
-                        "cms_bp7_hh", "hfs_pace_zip", "hfs_ltc_clients"),
+                        "cms_bp7_hh", "hfs_pace_zip", "hfs_ltc_clients", "carescout"),
         "body": [
             ("Skilled care or custodial care: the line that decides whether Medicare pays", [
                 "<p>Medicare divides care into <em>skilled</em> and <em>custodial</em>, "
@@ -2515,7 +2601,13 @@ GUIDES = [
                 "if one was bought years ago. Or Illinois Medicaid, through the "
                 '<a href="/guides/illinois-supportive-living-program/">Supportive Living '
                 "Program</a>, which does pay for care in approved settings.</p>",
-                "<p>For what private payment actually costs in this state, see "
+                "<p>What that private payment runs to: the CareScout 2025 Cost of Care "
+                "Survey puts the Illinois median for assisted living in a private "
+                "one-bedroom at <strong>" + F["al_median"] + " a month</strong> "
+                "(" + F["al_annual"] + " a year, based on 12 months of care). That is a "
+                "statewide median, not an Evanston price, and Medicare pays none of it. "
+                "For the Chicago-area figure, what a quote should include and the costs "
+                "that come after move-in, see "
                 '<a href="/guides/assisted-living-cost-illinois/">What assisted living '
                 "actually costs in Evanston and Illinois</a>.</p>",
             ]),
@@ -9496,9 +9588,8 @@ GUIDES = [
                 "attorney before filing is sensible; the Commission says an Office "
                 "of State Guardian attorney or a legal assistance agency can be "
                 "consulted by a family filing without one. In Cook County, the "
-                "Center for Disability and Elder Law, a nonprofit, says it "
-                "&ldquo;helps self-represented petitioners in adult guardianship "
-                "cases&rdquo; and lists an Adult Guardianship Help Desk; its own "
+                "Center for Disability and Elder Law, a nonprofit, lists an Adult "
+                "Guardianship Help Desk; its own "
                 "site gives its office as 11 East Adams, Suite 800, Chicago, and "
                 "asks that requests for legal help be made by phone, at "
                 "312-376-1880. Its help desk, where CDEL says its representatives "
@@ -28201,6 +28292,1270 @@ GUIDES = [
         ],
         "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
+    {
+        "slug": "memory-care-evanston",
+        "reviewed": "2026-12-22",
+        "bridge": ("Knowing how memory care is licensed and checked in Evanston "
+                   "does not settle whether your parent needs it yet, or whether "
+                   "assisted living or more help at home would still do."),
+        "title": "Memory Care in Evanston, IL: How to Check, Compare and Pay",
+        "h1": "Memory care in Evanston, IL: how to check, compare and pay",
+        "desc": ("How Illinois licenses memory care, how to check an Evanston "
+                 "setting in the state's lookup and Medicare Care Compare, who "
+                 "pays, and whom to call."),
+        "intent": "memory care evanston il / dementia care evanston / alzheimer's care evanston",
+        "answer": ("<strong>Check the state&rsquo;s record first, then visit with "
+                   "questions the record cannot answer.</strong> Memory care in an "
+                   "Illinois assisted living establishment is licensed and surveyed "
+                   "by the Illinois Department of Public Health (IDPH), not by "
+                   "Medicare: IDPH&rsquo;s Alzheimer&rsquo;s plan calls it &ldquo;a "
+                   "state licensure program with no federal oversight&rdquo;, and "
+                   "says the residents in both assisted living and memory care areas "
+                   "&ldquo;are private pay through an establishment contract&rdquo;. "
+                   "This site&rsquo;s "
+                   '<a href="/guides/licensed-assisted-living-evanston-idph-list/">list '
+                   "of the licensed assisted living establishments with an Evanston "
+                   "address</a>, read from the state&rsquo;s lookup, shows what each "
+                   "record says. For a nursing home, Medicare&rsquo;s Care Compare "
+                   "is the place to compare health inspections, staffing and quality "
+                   "measures. For a first call about dementia support, the Illinois "
+                   "Department on Aging&rsquo;s Senior HelpLine is 1-800-252-8966."),
+        "sources": srcs("idph_alz_plan", "idph_al_div", "medicare_nh_choosing_page",
+                        "medicare_nh_checklist", "medicare_ltc_cov", "idoa_helpline",
+                        "idoa_alz_dementia", "idoa_aaa_list", "cms_guide", "cms_guide_faq", "idoa_aps_reporting"),
+        "body": [
+            ("What memory care means under Illinois rules", [
+                "<p>IDPH&rsquo;s Alzheimer&rsquo;s plan for 2026 to 2029 describes "
+                "dementia care in three kinds of Illinois setting: memory care areas "
+                "in licensed assisted living establishments, Supportive Living "
+                "Program dementia care settings, and Special Care Units in skilled "
+                "nursing and intermediate care facilities. Each is checked in a "
+                "different place, and the sections below say where.</p>",
+                "<p>Assisted living and shared housing establishments are licensed "
+                "under the Assisted Living and Shared Housing Act, which IDPH lists "
+                "among its laws and rules. IDPH&rsquo;s Division of Assisted Living "
+                "is &ldquo;responsible for all state licensure and survey processes "
+                "for Assisted Living and Shared Housing establishments.&rdquo; "
+                "The plan says the division conducts annual and complaint surveys, incident report "
+                "investigations and follow-up surveys, and that &ldquo;There are "
+                "basic dementia provisions in the regulations for ALFs&rdquo;. The "
+                "more detailed Special Care Unit regulations it names apply to "
+                "skilled nursing and intermediate care facilities.</p>",
+                "<p>Two rules are worth knowing before any visit. Staff serving "
+                "people with dementia in an assisted living facility that provides "
+                "Alzheimer&rsquo;s or dementia services must take &ldquo;six hours "
+                "of initial dementia training and three hours of annual dementia "
+                "training thereafter&rdquo;, and Alzheimer&rsquo;s services "
+                "supervisors in assisted living facilities must take &ldquo;12 "
+                "hours of annual dementia training&rdquo;. And Illinois has an "
+                "Alzheimer&rsquo;s Disease and Related Dementias Special Care "
+                "Disclosure Act that &ldquo;requires licensed residential care "
+                "settings that provide specialized care to individuals with dementia "
+                "to disclose information about their program to the state agency "
+                "responsible for licensing of that setting&rdquo;.</p>",
+                "<p>That is the short version. "
+                '<a href="/guides/illinois-memory-care-assisted-living/">What '
+                "Illinois requires of memory care in assisted living</a> covers the "
+                "statewide rules in more depth.</p>",
+            ]),
+            ("Checking an Evanston assisted living establishment in the state&rsquo;s record", [
+                "<p>IDPH says it began licensing assisted living establishments in "
+                "July 2002 and that &ldquo;All establishments are required to submit "
+                "an annual renewal application with the applicable licensure "
+                "fee.&rdquo; Its Assisted Living page links to its list of licensed "
+                "Assisted Living and Shared Housing establishments, which is "
+                "IDPH&rsquo;s "
+                '<a href="https://llcs.dph.illinois.gov/s/facility-lookup">Facility '
+                "Lookup</a>.</p>",
+                "<p>To save a step, this site keeps "
+                '<a href="/guides/licensed-assisted-living-evanston-idph-list/">the '
+                "list of licensed assisted living establishments with an Evanston "
+                "address</a>, as read from the state&rsquo;s lookup, with the same "
+                "fields for each, including whether the record shows an "
+                "Alzheimer&rsquo;s Special Care Program. It does not rank or "
+                "recommend any of them. The lookup itself is always the current "
+                "record, so open it before you rely on a date or a field, and read "
+                "the survey reports on the record. "
+                '<a href="/guides/check-illinois-inspection-records/">How to check '
+                "an Illinois care community&rsquo;s inspection record</a> explains "
+                "how to read them.</p>",
+                "<p>Because of the disclosure law above, it is reasonable to ask any "
+                "setting that offers dementia care for the information about its "
+                "program that it disclosed to the state, and to compare it with "
+                "what you are told on a tour.</p>",
+                "<p>A Supportive Living Program dementia care setting is a different "
+                "thing: IDPH&rsquo;s plan says the Department of Healthcare and "
+                "Family Services oversees the Supportive Living Program, &ldquo;an "
+                "approved HCBS waiver for assisted living services&rdquo;, and that "
+                "its dementia care setting program was developed for "
+                "&ldquo;an affordable assisted living model for residents with "
+                "dementia.&rdquo; "
+                '<a href="/guides/illinois-supportive-living-program/">Illinois '
+                "Supportive Living Program, explained</a> covers how it works.</p>",
+            ]),
+            ("Checking a nursing home: Medicare Care Compare", [
+                "<p>For a nursing home, Medicare.gov&rsquo;s steps for choosing one "
+                "say to compare the quality of the homes you are considering on "
+                "three criteria: health inspection results, nursing home staffing "
+                "and quality measures. Search "
+                '<a href="https://www.medicare.gov/care-compare/?providerType=NursingHome">Care '
+                "Compare for nursing homes</a> by location. Medicare&rsquo;s "
+                "nursing home checklist asks: &ldquo;What is the nursing home&rsquo;s "
+                "rating (overall star, health inspections, staffing, quality "
+                "measures) at Medicare.gov/care-compare?&rdquo; and whether the "
+                "nursing home has corrected all citations on its last state "
+                "inspection report.</p>",
+                "<p>Care Compare is for nursing homes. It is not where an assisted "
+                "living establishment&rsquo;s record is kept; for that, use "
+                "IDPH&rsquo;s lookup above.</p>",
+            ]),
+            ("Questions to ask on a visit", [
+                "<p>Medicare.gov says to visit the nursing homes you are considering "
+                "before you make a final decision, and that if you cannot visit "
+                "yourself, you may want to ask a family member or friend to visit "
+                "for you. The same habit works for any memory care setting. These "
+                "questions follow from the Illinois rules above:</p>",
+                "<ul class=\"res__list\">"
+                "<li>Is the memory care area part of an IDPH assisted living "
+                "license, and under what name is the establishment listed in the "
+                "lookup?</li>"
+                "<li>May we see the information about your dementia program that you "
+                "disclosed to the state?</li>"
+                "<li>How many hours of dementia training have the staff who would "
+                "care for my parent completed, and when was their last annual "
+                "training?</li>"
+                "<li>Who is your Alzheimer&rsquo;s services supervisor?</li>"
+                "<li>What does the establishment contract say my parent will pay, "
+                "and what changes the price?</li>"
+                "</ul>",
+                "<p>Medicare&rsquo;s nursing home checklist has a section on caring "
+                "for residents with dementia. It is written for nursing homes, and "
+                "several of its questions are worth asking anywhere:</p>",
+                "<ul class=\"res__list\">"
+                "<li>&ldquo;Have staff received additional training on dementia "
+                "care?&rdquo;</li>"
+                "<li>&ldquo;What are the staff-to-resident ratios for dementia "
+                "care?&rdquo;</li>"
+                "<li>&ldquo;Will I have easy access to a safe outdoor area, including "
+                "if I&rsquo;m in a locked unit?&rdquo;</li>"
+                "<li>&ldquo;Does the nursing home offer activities at night when "
+                "residents may be awake?&rdquo;</li>"
+                "<li>Whether there are specific policies and procedures for the "
+                "care of residents with dementia, and whether they use "
+                "non-medication approaches as a first attempt to respond to "
+                "behavioral symptoms.</li>"
+                "</ul>",
+                "<p>For a fuller list of what to ask about price and contract terms, "
+                "see "
+                '<a href="/guides/assisted-living-quote-checklist-illinois/">the '
+                "assisted living quote checklist</a>.</p>",
+            ]),
+            ("What it costs, and who pays", [
+                "<p>Medicare.gov is plain: &ldquo;Medicare doesn&rsquo;t pay for "
+                "long-term care&rdquo;, and you pay all costs for non-covered "
+                "services, including most long-term care. In a licensed Illinois "
+                "assisted living establishment, IDPH&rsquo;s plan says residents of "
+                "memory care areas, like those in assisted living, are private pay "
+                "through an establishment contract. Prices are not on the "
+                "state&rsquo;s record, so ask each setting for its prices in "
+                "writing.</p>",
+                "<p>The same plan describes skilled nursing facilities as "
+                "&ldquo;Medicare, Medicaid, and private pay.&rdquo;, but for "
+                "long-term care Medicare.gov says Medicare doesn&rsquo;t pay, "
+                "&ldquo;including care in a nursing home or in the community&rdquo;, "
+                "and that you may be eligible for long-term care through Medicaid if "
+                "you meet your state&rsquo;s eligibility requirements. So for "
+                "long-term memory care in a nursing home, the public payer "
+                "Medicare.gov names is Medicaid, for a resident who qualifies; it "
+                "does not address VA benefits for a veteran, which "
+                '<a href="/guides/pay-for-memory-care-illinois/">how families pay '
+                "for memory care in Illinois</a> covers. The Supportive Living "
+                "Program is a Medicaid HCBS waiver, so it is the other setting where "
+                "public money can come in; IDPH&rsquo;s plan adds that &ldquo;The "
+                "resident is responsible for paying the cost of room and board to "
+                "the SLP provider.&rdquo; It also says "
+                "&ldquo;There are currently "
+                "20 SLP dementia care settings with approximately 520 "
+                "apartments.&rdquo; and that &ldquo;the availability of even costly "
+                "assisted living facilities (ALFs) with dementia care does not meet "
+                "the demand.&rdquo; "
+                '<a href="/guides/pay-for-memory-care-illinois/">How families pay '
+                "for memory care in Illinois</a> goes through Medicare, Medicaid, VA "
+                "benefits and insurance, and "
+                '<a href="/guides/assisted-living-cost-illinois/">what assisted '
+                "living costs in Illinois</a> gives the statewide figures.</p>",
+            ]),
+            ("Who to call for dementia support and a care consultation", [
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 for Illinois '
+                "Relay), Monday to Friday, 8:30 a.m. to 5:00 p.m. The Department on "
+                "Aging describes it as a vital connection point, linking people aged "
+                "60 and older and their caregivers to local resources and support "
+                "services in their communities.</p>",
+                "<p><strong>The Area Agency on Aging.</strong> The Department on "
+                "Aging says Area Agencies on Aging can assess a caregiver&rsquo;s "
+                "needs with a tool called TCARE and refer caregivers to programs such "
+                "as support groups, counseling services and gap filling services. "
+                "For respite, which it describes as short-term relief for caregivers "
+                "for an afternoon or several days, at home or in a facility-based "
+                "setting, it points to your local Area Agency on Aging or the "
+                "Illinois Respite Coalition&rsquo;s search tool. For suburban Cook County, "
+                "which includes Evanston, the Department&rsquo;s list names "
+                "AgeOptions, Inc., at "
+                '<a href="tel:+18006999043">1-800-699-9043</a> (for the suburban '
+                "Cook County area only) or "
+                '<a href="tel:+17083830258">708-383-0258</a>.</p>',
+                "<p><strong>A diagnosis first.</strong> The Department on Aging "
+                "advises always seeking the counsel of a healthcare provider, because "
+                "&ldquo;some conditions presenting as dementia are "
+                "reversible&rdquo;. "
+                '<a href="/guides/dementia-evaluation-parent-illinois/">Getting a '
+                "parent evaluated for dementia near Evanston</a> explains the "
+                "steps.</p>",
+                "<p><strong>Medicare&rsquo;s GUIDE model, for a parent still living "
+                "at home.</strong> CMS describes GUIDE as a voluntary, nationwide "
+                "model that began on July 1, 2024 and will run for 8 years, for "
+                "people with dementia enrolled in Medicare Parts A and B (not a "
+                "Medicare Advantage plan or PACE) who have not elected hospice. Its "
+                "participants are Medicare Part B enrolled providers and suppliers "
+                "who run dementia care programs. CMS says that &ldquo;As of July 2026, "
+                "patients living in a memory care unit are not eligible for "
+                "GUIDE.&rdquo; So GUIDE ends when a parent moves into a memory care "
+                "unit. A parent in assisted living or another residential care "
+                "community can get most GUIDE services only if the community has an "
+                "approved partnership with a GUIDE participant (required since July "
+                "1, 2026), and even then is not eligible for GUIDE respite services, "
+                "though CMS says the caregiver is still eligible for GUIDE caregiver "
+                "education and support. For a parent at home, the services include "
+                "care navigation, 24/7 access to a support line, caregiver training "
+                "and education, and respite services up to $2,500 annually for "
+                "qualifying caregivers. "
+                '<a href="/guides/medicare-guide-model-dementia-care/">The GUIDE '
+                "guide</a> explains it in more detail.</p>",
+                "<p><strong>If you suspect abuse or neglect</strong> of a parent 60 "
+                "or older living in the community, the statewide, 24-hour Adult "
+                "Protective Services Hotline is "
+                '<a href="tel:+18668001409">1-866-800-1409</a>. For other public '
+                "lines, see "
+                '<a href="/guides/illinois-who-to-call/">who to call in Illinois '
+                "when an older parent needs help</a>. For a problem with a parent "
+                "who already lives in an assisted living establishment, IDPH&rsquo;s "
+                "Assisted Living page links its complaint form, in PDF and "
+                "online. For a parent in a nursing facility, the Department on "
+                "Aging gives the Illinois Department of Public Health&rsquo;s Nursing "
+                'Home Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                "for a parent in a Supportive Living Program setting, the Department "
+                "of Healthcare and Family Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>.</p>',
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>Memory care is one level of care among several. "
+                '<a href="/guides/levels-of-senior-care-explained/">Assisted living, '
+                "memory care, skilled nursing and rehabilitation</a> sets out the "
+                "differences, and if you are still working out which level your "
+                'parent needs, the free <a href="/">six-question assessment</a> on '
+                "this site walks through that question and shows its reasoning. It "
+                "asks for no name, no email and no phone number, and your answers "
+                "never leave your device.</p>",
+                "<p>This page names no memory care setting and recommends none. It "
+                "does not give a local memory care price, because no source this "
+                "site cites publishes one for Evanston; "
+                '<a href="/guides/assisted-living-cost-illinois/">what assisted '
+                "living costs in Illinois</a> gives the Chicago-area and Evanston "
+                "assisted living figures this site has found.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "niles-who-to-call",
+        "bridge": ("A Niles social worker can line up meals, rides and help at "
+                   "home; the question of what level of care your parent needs "
+                   "now is a separate one."),
+        "reviewed": "2026-12-21",
+        "title": "Who to Call in Niles When a Parent Needs Help",
+        "h1": "Who to call in Niles when an older parent needs help",
+        "desc": ("Public offices for Niles families with an older parent: "
+                 "Niles Family Services, the Senior Center, the townships, "
+                 "the Free Bus and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For a parent who lives in the Village of Niles, the "
+                   "first call is usually the Village&rsquo;s own social services "
+                   "department, Niles Family Services, 847-588-8460, at 999 Civic "
+                   "Center Drive, which the Village says is staffed by "
+                   "professional, licensed social workers.</strong> The Niles "
+                   "Senior Center, in the same building, is on 847-588-8420, "
+                   "Monday to Friday 8:30 a.m. to 5:00 p.m. Niles is split "
+                   "between two townships: Maine Township, whose eastern "
+                   "boundary is Harlem Avenue, and Niles Township. The "
+                   "Illinois Department on Aging&rsquo;s Senior HelpLine, "
+                   "1-800-252-8966, Monday to Friday 8:30 a.m. to 5:00 p.m., "
+                   "links people 60 and older and their caregivers to local "
+                   "services. For suspected abuse, neglect or exploitation of an "
+                   "older person living in the community, the statewide, 24-hour "
+                   "Adult Protective Services Hotline is 1-866-800-1409; for a "
+                   "parent in a nursing home, the state&rsquo;s line is the "
+                   "Illinois Department of Public Health&rsquo;s Nursing Home "
+                   "Complaint Hotline, 1-800-252-4343."),
+        "sources": srcs("niles_family", "niles_social", "niles_senior_center",
+                        "niles_senior_services", "niles_meals", "niles_bus",
+                        "niles_pantry", "niles_abuse", "nmdl_home", "niles_twp_faq",
+                        "maine_ga",
+                        "maine_map", "nssc_caregiver", "idoa_helpline",
+                        "idoa_aps_program", "idoa_abuse_reporting",
+                        "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>Niles Family Services.</strong> The Village says "
+                "&ldquo;Niles Family Services is the social services department "
+                "of the Village of Niles.&rdquo; Its social services page, under "
+                "the Senior Center, lists what the social workers can help "
+                "with, including to &ldquo;Obtain in-home support "
+                "services&rdquo;, to &ldquo;Talk with you or your family about "
+                "longrange planning and making those hard decisions&rdquo;, and "
+                "&ldquo;By providing support and information while considering "
+                "nursing home placement&rdquo;. It says to call for an "
+                'appointment: <a href="tel:+18475888460">847-588-8460</a>. The '
+                "office is at 999 Civic Center Drive; the Village gives its "
+                "hours as Monday, Wednesday and Friday 8:30 a.m. to 5:00 p.m., "
+                "Tuesday and Thursday 8:30 a.m. to 8:00 p.m., and Saturday "
+                "8:30 a.m. to 2:00 p.m.</p>",
+                "<p><strong>The Niles Senior Center.</strong> The center&rsquo;s "
+                "Senior Services page lists &ldquo;Benefit Access, Lending "
+                "Closet, Medicare Part D, Property Tax Freeze, SHIP, Wills "
+                "Program&rdquo;, and says applications for RTA reduced fare and "
+                "disabled parking placards are at the front desk. It is at 999 "
+                'Civic Center Drive, <a href="tel:+18475888420">847-588-8420</a>, '
+                "Monday to Friday 8:30 a.m. to 5:00 p.m.</p>",
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+                "<p><strong>Which township.</strong> Asked which communities it "
+                "covers, Niles Township answers that it serves &ldquo;Niles "
+                "(East of Harlem and North of Devon)&rdquo;, among others. "
+                "Maine Township gives its boundaries as Mt. Prospect Avenue on the west, "
+                "Central Road on the north, Harlem Avenue on the east and Devon "
+                "Avenue on the south, and says they include parts of Niles; its "
+                'office is on <a href="tel:+18472972510">847-297-2510</a>. If '
+                "you are not sure which township your parent&rsquo;s address is "
+                "in, ask Niles Family Services. Niles Township&rsquo;s offices "
+                'are listed on <a href="/guides/skokie-who-to-call/">who to '
+                "call in Skokie</a>.</p>",
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>The Niles Police Department&rsquo;s own page says: &ldquo;To "
+                "report suspected abuse, exploitation or neglect of an older "
+                "person, call the statewide, 24-hour Elder Abuse Hotline at "
+                "1-866-800-1409 or 1-888-206-1327 (TTY).&rdquo; It adds: "
+                "&ldquo;it is not your role to verify that abuse is occurring, "
+                "only to alert others of your suspicions.&rdquo; The Department "
+                "on Aging calls the same number, "
+                '<a href="tel:+18668001409">1-866-800-1409</a>, the Adult '
+                "Protective Services Hotline, and says APS covers &ldquo;adults "
+                "age 60 or older, and adults age 18-59 with disabilities living "
+                "in the community&rdquo;. For a parent who lives in a nursing "
+                "facility, the Department&rsquo;s Report Abuse page says to call "
+                "the Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and "
+                "Family Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in suburban Cook County, the Department&rsquo;s list of "
+                "regional Long-Term Care Ombudsman programs gives Legal Aid "
+                'Chicago, <a href="tel:+18884018200">(888) 401-8200</a>, for '
+                "&ldquo;Suburban Cook County (Except the City of Evanston)&rdquo;.</p>",
+            ]),
+            ("Your parent needs help to keep living at home", [
+                "<p><strong>Meals brought to the door.</strong> The Village&rsquo;s "
+                "Meals on Wheels page says Meals on Wheels Northeastern Illinois "
+                "delivers meals &ldquo;to those who are unable to prepare their "
+                "own food at home&rdquo;, that meals are prepared Monday through "
+                "Saturday, holidays included, and that &ldquo;Meal fees are set "
+                "on a sliding scale based on monthly income.&rdquo; To register, "
+                '<a href="tel:+18473322678">847-332-2678</a>. The same page '
+                "describes a weekday lunch at the Senior Center&rsquo;s Niles "
+                "Cafe with a suggested donation of $2 a meal, and says: "
+                "&ldquo;You will not be denied a meal due to inability to "
+                "pay.&rdquo; It also describes a weekly pick-up lunch at the "
+                "Senior Center (five meals a pick-up; RSVP by 9 a.m. "
+                "Thursdays on 847-588-8420), and says of that lunch and the "
+                "Niles Cafe: &ldquo;Participants can only participate in one "
+                "of the above programs, not both.&rdquo; The page does not say "
+                "whether that limit applies to Meals on Wheels home "
+                "delivery.</p>",
+                "<p><strong>The Niles Free Bus.</strong> The Village says the "
+                "Free Bus is &ldquo;a courtesy bus system operation within the "
+                "Village of Niles at no charge to riders&rdquo;, running "
+                "&ldquo;continually from 9:30 a.m. to 4:40 p.m. Monday through "
+                "Sunday&rdquo;, and that &ldquo;The buses stop at all major "
+                "shopping centers, public facilities, and within a short "
+                "distance of every residence.&rdquo; It does not run on the "
+                "major holidays the page lists. For schedules, "
+                '<a href="tel:+18475887960">847-588-7960</a>.</p>',
+                "<p><strong>Library books at home.</strong> The Niles-Maine "
+                "District Library says Homebound Delivery &ldquo;is available "
+                "for Niles-Maine cardholders who are unable to come to the "
+                "Library because of a short or long term disability or health "
+                "problem.&rdquo; Outreach staff visit on a four-week delivery "
+                "schedule; to start, fill in the application on the "
+                "library&rsquo;s Homebound Delivery page.</p>",
+                "<p><strong>A break for the family caregiver.</strong> North "
+                "Shore Senior Center offers respite for a family caregiver "
+                "looking after an older adult. Its conditions: the person cared "
+                "for is 60 or older or has a diagnosis of dementia or another "
+                "degenerative condition, lives with the family caregiver or "
+                "gets significant care from a family member, and must "
+                "&ldquo;reside in Evanston, or the "
+                "townships of Maine, New Trier, Niles, or Northfield&rdquo; and "
+                "must be open to one of the center&rsquo;s care coordinators, "
+                "with a comprehensive care coordination assessment in the past "
+                "12 months; and there is some sign of caregiver stress. The "
+                "center says respite can be in-home help, adult "
+                "day service for people living with memory loss, or a brief "
+                "stay in a nursing facility. Its Caregiver Support line is "
+                '<a href="tel:+18477846041">847-784-6041</a>, or '
+                "caregiversupport@nssc.org.</p>",
+            ]),
+            ("Money and food", [
+                "<p><strong>The Village food pantry.</strong> The Village says "
+                "the Niles Family Services food pantry &ldquo;is open for Village "
+                "of Niles residents following a brief financial "
+                "assessment.&rdquo; Pick-ups are by appointment, Monday to "
+                'Friday; call <a href="tel:+18475888460">847-588-8460</a>.</p>',
+                "<p><strong>Maine Township.</strong> For a parent in the part of "
+                "Niles inside Maine Township, the township says its Senior "
+                "Disabled Advocate &ldquo;acts as a clearing house for programs "
+                "sponsored not only by the township, but also by the state, "
+                "county, and local government.&rdquo; It also says &ldquo;A "
+                "trained Senior Health Insurance Program (SHIP) representative "
+                "can answer questions on health insurance benefits and coverage, "
+                "particularly Medicare, Medicare Supplements, and Long Term Care "
+                "Insurance.&rdquo; Its Energy Assistance Program (LIHEAP) "
+                "&ldquo;can help low-income persons with a one-time credit "
+                "toward their winter utility bills&rdquo;, and the township says "
+                "households with at least one member aged 60 or older are "
+                "among those who can apply first. Its General Assistance line "
+                'is <a href="tel:+18472972510">847-297-2510</a>, extension '
+                "236.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices nearby, see "
+                '<a href="/guides/skokie-who-to-call/">who to call in '
+                'Skokie</a>, <a href="/guides/morton-grove-who-to-call/">who to '
+                'call in Morton Grove</a> and <a href="/guides/glenview-who-to-call/">who '
+                "to call in Glenview</a>. Numbers, hours and rules are as "
+                "printed on each office&rsquo;s own page on 21 December 2026; "
+                "offices can change them, so the sources below link to each "
+                "page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
+    {
+        "slug": "park-ridge-who-to-call",
+        "bridge": ("Park Ridge&rsquo;s offices can arrange a ride, a benefits "
+                   "check or a social worker&rsquo;s call; how much care your "
+                   "parent now needs day to day is a question they leave open."),
+        "reviewed": "2026-12-21",
+        "title": "Who to Call in Park Ridge When a Parent Needs Help",
+        "h1": "Who to call in Park Ridge when an older parent needs help",
+        "desc": ("Public offices for Park Ridge families with an older parent: "
+                 "the police social worker, the Park District&rsquo;s S.T.A.R. "
+                 "center, Maine Township and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For a parent who lives in Park Ridge, two local "
+                   "offices are a sensible first call: the Park Ridge Police "
+                   "Department&rsquo;s social worker, 847-384-2137, whose "
+                   "referrals include older adult needs and who the City says "
+                   "is free to every resident, and Maine Township, 1700 Ballard "
+                   "Road, 847-297-2510, whose boundaries include parts of Park "
+                   "Ridge.</strong> The Park Ridge Park District&rsquo;s S.T.A.R. "
+                   "program for people 55 and older is based at the Centennial "
+                   "Activity Center, 100 S. Western Avenue, 847-692-3597. The "
+                   "Illinois Department on Aging&rsquo;s Senior HelpLine, "
+                   "1-800-252-8966, Monday to Friday 8:30 a.m. to 5:00 p.m., "
+                   "links people 60 and older and their caregivers to local "
+                   "services. For suspected abuse, neglect or exploitation of an "
+                   "older person living in the community, the statewide, 24-hour "
+                   "Adult Protective Services Hotline is 1-866-800-1409; for a "
+                   "parent in a nursing home, the state&rsquo;s line is the "
+                   "Illinois Department of Public Health&rsquo;s Nursing Home "
+                   "Complaint Hotline, 1-800-252-4343."),
+        "sources": srcs("pr_social", "prpd_star", "prpd_cac", "maine_map",
+                        "maine_ga", "maine_transport", "maine_transport_rules",
+                        "maine_pantry",
+                        "nssc_caregiver", "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>The police social worker.</strong> The City of "
+                "Park Ridge&rsquo;s Social Services page, part of the Police "
+                "Department&rsquo;s site, says the department&rsquo;s social "
+                "worker takes referrals from police officers, firefighters and "
+                "other City departments about residents who may need more help, "
+                "and lists older adult needs among the issues. The services it "
+                "names include comprehensive referral, to &ldquo;Provide "
+                "assistance, advocacy and resource referral for our residents "
+                "when further assistance cannot be extended from within the "
+                "Police department&rdquo;, crisis intervention, and help for "
+                "residents in a crisis with &ldquo;limited financial assistance "
+                "provided by the Police Church Funds&rdquo;. Residents can call "
+                'the social worker on <a href="tel:+18473842137">847-384-2137</a>; '
+                "the page says &ldquo;Consultation and assistance is available "
+                "to all residents at no cost.&rdquo;</p>",
+                "<p><strong>Maine Township.</strong> The township gives its "
+                "boundaries as Mt. Prospect Avenue on the west, Central Road on "
+                "the north, Harlem Avenue on the east and Devon Avenue on the "
+                "south, and says they include parts of Park Ridge; its map page "
+                "shows the area. The township&rsquo;s services on this page "
+                "are for Maine Township residents. Its pages do not say which "
+                "office serves a Park Ridge address outside those boundaries, "
+                "so check the map first; if the address is outside, the "
+                "Illinois Senior HelpLine, below, can point you to the right "
+                "office. Its office is at 1700 Ballard Road, Park "
+                'Ridge, <a href="tel:+18472972510">847-297-2510</a>. The '
+                "township says it has a Senior Disabled Advocate who &ldquo;acts "
+                "as a clearing house for programs sponsored not only by the "
+                "township, but also by the state, county, and local "
+                "government&rdquo;, and that &ldquo;Any Maine Township resident "
+                "who finds himself or herself in a difficult financial, medical "
+                "or personal situation should visit our offices and speak to one "
+                "of our trained staff&rdquo;.</p>",
+                "<p><strong>The Park District&rsquo;s S.T.A.R. program.</strong> "
+                "The Park Ridge Park District says S.T.A.R. (Seniors Together at "
+                "Recreation) &ldquo;welcomes everyone age 55 and older&rdquo;, "
+                "at the Centennial Activity Center, 100 S. Western Avenue, "
+                '<a href="tel:+18476923597">847-692-3597</a>. Besides clubs, '
+                "classes and trips, its membership page gives as one reason "
+                "to join: &ldquo;You can even see a social worker&rdquo;, and "
+                "lists among its additional services an &ldquo;Older Adult Benefits Specialist by "
+                "appointment&rdquo; and a &ldquo;Benefits Access Program&rdquo;. "
+                "S.T.A.R. is a paid yearly membership; the page says "
+                "&ldquo;Non-members may join us and pay a $3 drop-in fee to "
+                "participate in free member programs.&rdquo; It does not say "
+                "whether someone who has not joined can see the social worker "
+                "or the benefits specialist. "
+                "Among the benefits it lists for members is a free lending "
+                "library and medical lending closet, in limited quantities. The "
+                "Park District gives the center&rsquo;s hours as Monday to "
+                "Thursday 8:30 a.m. to 5:00 p.m. and Friday 8:30 a.m. to "
+                "4:30 p.m.</p>",
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>For an older person living in the community, the Illinois "
+                "Department on Aging&rsquo;s Adult Protective Services Hotline "
+                'is <a href="tel:+18668001409">1-866-800-1409</a>, and the '
+                "Department says APS covers &ldquo;adults age 60 or older, and "
+                "adults age 18-59 with disabilities living in the "
+                "community&rdquo;. For a parent who lives in a nursing "
+                "facility, the Department&rsquo;s Report Abuse page says to call "
+                "the Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and "
+                "Family Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report. The Park Ridge police social worker, above, also "
+                "offers advocacy for victims of violent crime.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in suburban Cook County, the Department&rsquo;s list of "
+                "regional Long-Term Care Ombudsman programs gives Legal Aid "
+                'Chicago, <a href="tel:+18884018200">(888) 401-8200</a>, for '
+                "&ldquo;Suburban Cook County (Except the City of Evanston)&rdquo;.</p>",
+            ]),
+            ("Your parent needs help to keep living at home", [
+                "<p><strong>Rides.</strong> Maine Township says: &ldquo;Maine "
+                "Township provides transportation to residents using our "
+                "7-passenger lift van.&rdquo; Maine Township residents who "
+                "cannot drive to appointments, township programs or local "
+                "stores call the township office, "
+                '<a href="tel:+18472972510">847-297-2510</a>, to book a ride. '
+                "The township&rsquo;s Transportation Guidelines say: "
+                "&ldquo;Rides available to Maine Township residents with "
+                "destinations within Maine Township boundaries.&rdquo; So a "
+                "doctor outside the township needs another way there. "
+                "&ldquo;Rides are scheduled on a first-come, first-served "
+                "basis.&rdquo; The guidelines add that &ldquo;Reservations may "
+                "be requested no later than 48 hours and up to 14 days in "
+                "advance&rdquo;, through the Transportation Dept. on extension "
+                "251, and that &ldquo;Caregivers are welcome to ride "
+                "along.&rdquo; The township adds that the driver "
+                "may not go into homes or buildings to help passengers to or "
+                "from the van.</p>",
+                "<p><strong>Meals.</strong> This guide found no meals program "
+                "on the City&rsquo;s or the township&rsquo;s own pages; the "
+                "Senior HelpLine, above, can point you to one, and "
+                '<a href="/guides/illinois-home-delivered-meals/">home-delivered '
+                "meals in Illinois</a> explains how the state&rsquo;s program "
+                "works.</p>",
+                "<p><strong>A break for the family caregiver.</strong> North "
+                "Shore Senior Center says the primary caregiver of an older "
+                "adult who has physical or cognitive limitations may be "
+                "eligible for respite. Its conditions: the person cared "
+                "for is 60 or older or has a diagnosis of dementia or another "
+                "degenerative condition, lives with the family caregiver or "
+                "gets significant care from a family member, and must "
+                "&ldquo;reside in Evanston, or the "
+                "townships of Maine, New Trier, Niles, or Northfield&rdquo; and "
+                "must be open to one of the center&rsquo;s care coordinators, "
+                "with a comprehensive care coordination assessment in the past "
+                "12 months; and there is some sign of caregiver stress. The "
+                "center says respite can be in-home help, adult "
+                "day service for people living with memory loss, or a brief "
+                "stay in a nursing facility. Its Caregiver Support line is "
+                '<a href="tel:+18477846041">847-784-6041</a>, or '
+                "caregiversupport@nssc.org.</p>",
+            ]),
+            ("Money and food", [
+                "<p><strong>The Maine Township Food Pantry.</strong> The "
+                "township says the pantry &ldquo;is open to residents of Maine "
+                "Township between the hours of 10-1 on Tuesday, 2:30-4:30 on "
+                "Wednesday, and 10-1 on Friday.&rdquo; Its page points to the "
+                "Maine Township Foundation&rsquo;s website, which runs the "
+                "pantry day to day, for how to get help from it.</p>",
+                "<p><strong>Health insurance, benefits and heating bills.</strong> "
+                "Maine Township says &ldquo;A trained Senior Health Insurance "
+                "Program (SHIP) representative can answer questions on health "
+                "insurance benefits and coverage, particularly Medicare, "
+                "Medicare Supplements, and Long Term Care Insurance.&rdquo; Its "
+                "staff also help residents fill in Public Aid forms for cash "
+                "assistance, SNAP and Medicaid. Its Energy Assistance Program "
+                "(LIHEAP) &ldquo;can help low-income persons with a one-time "
+                "credit toward their winter utility bills&rdquo;, and the "
+                "township says households with at least one member aged 60 or "
+                "older are among those who can apply first. Its General "
+                'Assistance line is <a href="tel:+18472972510">847-297-2510</a>, '
+                "extension 236.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices nearby, see "
+                '<a href="/guides/niles-who-to-call/">who to call in '
+                'Niles</a>, <a href="/guides/glenview-who-to-call/">who to '
+                'call in Glenview</a> and <a href="/guides/morton-grove-who-to-call/">who '
+                "to call in Morton Grove</a>. Numbers, hours and rules are as "
+                "printed on each office&rsquo;s own page on 21 December 2026; "
+                "offices can change them, so the sources below link to each "
+                "page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
+    {
+        "slug": "des-plaines-who-to-call",
+        "bridge": ("Des Plaines&rsquo; offices can arrange a ride, a benefits "
+                   "check or a social worker&rsquo;s assessment; whether your "
+                   "parent can still manage day to day at home is a question "
+                   "they leave to the family."),
+        "reviewed": "2026-12-22",
+        "title": "Who to Call in Des Plaines When a Parent Needs Help",
+        "h1": "Who to call in Des Plaines when an older parent needs help",
+        "desc": ("Public offices for Des Plaines families with an older parent: "
+                 "the City&rsquo;s Human Services social worker, Maine Township "
+                 "and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For a parent who lives in Des Plaines, two local "
+                   "offices are a sensible first call: the Des Plaines Police "
+                   "Department&rsquo;s Human Services, 847-391-5480, staffed by "
+                   "a social worker and a police counselor for residents of "
+                   "incorporated Des Plaines, and Maine Township, 1700 Ballard "
+                   "Road, Park Ridge, 847-297-2510, whose boundaries include "
+                   "parts of Des Plaines.</strong> The "
+                   "Illinois Department on Aging&rsquo;s Senior HelpLine, "
+                   "1-800-252-8966, Monday to Friday 8:30 a.m. to 5:00 p.m., "
+                   "links people 60 and older and their caregivers to local "
+                   "services. For suspected abuse, neglect or exploitation of an "
+                   "older person living in the community, the statewide, 24-hour "
+                   "Adult Protective Services Hotline is 1-866-800-1409; for a "
+                   "parent in a nursing home, the state&rsquo;s line is the "
+                   "Illinois Department of Public Health&rsquo;s Nursing Home "
+                   "Complaint Hotline, 1-800-252-4343."),
+        "sources": srcs("dp_human_services", "maine_map", "maine_ga",
+                        "maine_mainestreamers", "maine_transport",
+                        "maine_transport_rules", "maine_pantry", "dppl_social",
+                        "nssc_caregiver", "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>The City&rsquo;s Human Services.</strong> The City "
+                "of Des Plaines&rsquo; Human Services is part of the Police "
+                "Department and is staffed by a social worker and a police "
+                "counselor. The City says it serves residents of incorporated "
+                "Des Plaines of every age. Its staff offer assessments, crisis "
+                "intervention, short-term counseling, case management and "
+                "referrals, and the City lists senior services among the "
+                "resources it connects residents to, with transportation, "
+                "housing, legal advice and food pantries. If Human Services "
+                "does not offer a service itself, the City says it will connect "
+                "the resident to someone who does. Its staff also speak Polish "
+                "and Russian. The office is at 1420 Miner Street; call "
+                '<a href="tel:+18473915480">847-391-5480</a>. The City&rsquo;s '
+                "page does not give office hours.</p>",
+                "<p><strong>Maine Township.</strong> The township gives its "
+                "boundaries as Mt. Prospect Avenue on the west, Central Road on "
+                "the north, Harlem Avenue on the east and Devon Avenue on the "
+                "south, and says they include parts of Des Plaines; its map "
+                "page shows the area. The township&rsquo;s services on this page "
+                "are for Maine Township residents. Its pages do not say which "
+                "office serves a Des Plaines address outside those boundaries, "
+                "so check the map first; if the address is outside, the "
+                "Illinois Senior HelpLine, below, can point you to the right "
+                "office. Its office is at 1700 Ballard Road, Park "
+                'Ridge, <a href="tel:+18472972510">847-297-2510</a>. The '
+                "township says it has a Senior Disabled Advocate who &ldquo;acts "
+                "as a clearing house for programs sponsored not only by the "
+                "township, but also by the state, county, and local "
+                "government&rdquo;, and that &ldquo;Any Maine Township resident "
+                "who finds himself or herself in a difficult financial, medical "
+                "or personal situation should visit our offices and speak to one "
+                "of our trained staff&rdquo;.</p>",
+                "<p><strong>MaineStreamers.</strong> The township&rsquo;s social "
+                "group for older residents serves &ldquo;residents 55 years of "
+                "age and older&rdquo; with educational programs and "
+                "recreational activities. The township says: &ldquo;Membership "
+                "is free and open to all Maine Township residents.&rdquo; "
+                "Members pay for the activities they choose to join. The "
+                "MaineStreamers page gives its director&rsquo;s line as "
+                '<a href="tel:+12242574834">224-257-4834</a>.</p>',
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>For an older person living in the community, the Illinois "
+                "Department on Aging&rsquo;s Adult Protective Services Hotline "
+                'is <a href="tel:+18668001409">1-866-800-1409</a>, and the '
+                "Department says APS covers &ldquo;adults age 60 or older, and "
+                "adults age 18-59 with disabilities living in the "
+                "community&rdquo;. For a parent who lives in a nursing "
+                "facility, the Department&rsquo;s Report Abuse page says to call "
+                "the Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and "
+                "Family Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report. The City of Des Plaines&rsquo; Human Services, "
+                "above, also lists domestic violence and crime victim advocacy "
+                "among its services.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in suburban Cook County, the Department&rsquo;s list of "
+                "regional Long-Term Care Ombudsman programs gives Legal Aid "
+                'Chicago, <a href="tel:+18884018200">(888) 401-8200</a>, for '
+                "&ldquo;Suburban Cook County (Except the City of Evanston)&rdquo;.</p>",
+            ]),
+            ("Your parent needs help to keep living at home", [
+                "<p><strong>Rides.</strong> Maine Township says: &ldquo;Maine "
+                "Township provides transportation to residents using our "
+                "7-passenger lift van.&rdquo; Maine Township residents who "
+                "cannot drive to appointments, township programs or local "
+                "stores call the township office, "
+                '<a href="tel:+18472972510">847-297-2510</a>, to book a ride. '
+                "The township&rsquo;s Transportation Guidelines say: "
+                "&ldquo;Rides available to Maine Township residents with "
+                "destinations within Maine Township boundaries.&rdquo; So a "
+                "doctor outside the township needs another way there. "
+                "&ldquo;Rides are scheduled on a first-come, first-served "
+                "basis.&rdquo; The guidelines add that &ldquo;Reservations may "
+                "be requested no later than 48 hours and up to 14 days in "
+                "advance&rdquo;, through the Transportation Dept. on extension "
+                "251, that the service is &ldquo;Available Monday through Friday, "
+                "during business hours, excluding holidays&rdquo; and that "
+                "&ldquo;Service is door-to-door at no cost&rdquo;. They also say "
+                "&ldquo;Riders must be able to walk or wheel themselves to and "
+                "from the vehicle with minor assistance.&rdquo; and "
+                "&ldquo;Caregivers are welcome to ride along. Only 1 additional "
+                "rider OR caregiver is allowed per ride.&rdquo; The township adds that the driver "
+                "may not go into homes or buildings to help passengers to or "
+                "from the van.</p>",
+                "<p><strong>Meals.</strong> The Senior HelpLine, above, can point you to a "
+                "meals program near your parent, and "
+                '<a href="/guides/illinois-home-delivered-meals/">home-delivered '
+                "meals in Illinois</a> explains how the state&rsquo;s program "
+                "works.</p>",
+                "<p><strong>A break for the family caregiver.</strong> North "
+                "Shore Senior Center says the primary caregiver of an older "
+                "adult who has physical or cognitive limitations may be "
+                "eligible for respite. Its conditions: the person cared "
+                "for is 60 or older or has a diagnosis of dementia or another "
+                "degenerative condition, lives with the family caregiver or "
+                "gets significant care from a family member, and must "
+                "&ldquo;reside in Evanston, or the "
+                "townships of Maine, New Trier, Niles, or Northfield&rdquo; and "
+                "must be open to one of the center&rsquo;s care coordinators, "
+                "with a comprehensive care coordination assessment in the past "
+                "12 months; and there is some sign of caregiver stress. The "
+                "center says respite can be in-home help, adult "
+                "day service for people living with memory loss, or a brief "
+                "stay in a nursing facility. Its Caregiver Support line is "
+                '<a href="tel:+18477846041">847-784-6041</a>, or '
+                "caregiversupport@nssc.org. For a Des Plaines family that means "
+                "the part of Des Plaines inside Maine Township.</p>",
+            ]),            ("Money and food", [
+                "<p><strong>The Maine Township Food Pantry.</strong> The "
+                "township says the pantry &ldquo;is open to residents of Maine "
+                "Township between the hours of 10-1 on Tuesday, 2:30-4:30 on "
+                "Wednesday, and 10-1 on Friday.&rdquo; Its page points to the "
+                "Maine Township Foundation&rsquo;s website, which runs the "
+                "pantry day to day, for how to get help from it.</p>",
+                "<p><strong>Health insurance, benefits and heating bills.</strong> "
+                "Maine Township says &ldquo;A trained Senior Health Insurance "
+                "Program (SHIP) representative can answer questions on health "
+                "insurance benefits and coverage, particularly Medicare, "
+                "Medicare Supplements, and Long Term Care Insurance.&rdquo; Its "
+                "staff also help residents fill in Public Aid forms for cash "
+                "assistance, SNAP and Medicaid. Its Energy Assistance Program "
+                "(LIHEAP) &ldquo;can help low-income persons with a one-time "
+                "credit toward their winter utility bills&rdquo;, and the "
+                "township says households with at least one member aged 60 or "
+                "older were among those who could apply first, "
+                "and that &ldquo;Starting November 1, all other Cook County "
+                "households can apply with the rest of the households from "
+                "priority group 1.&rdquo; The township says its health insurance "
+                "help is free. Its General "
+                'Assistance line is <a href="tel:+18472972510">847-297-2510</a>, '
+                "extension 236.</p>",
+                "<p><strong>A list kept by the library.</strong> The Des Plaines "
+                "Public Library, 1501 Ellinwood Street, keeps a Social Services "
+                "page of local and regional resources. Among them is the "
+                "City&rsquo;s Community Resource Guide, which the library "
+                "describes as &ldquo;Information provided by the City of Des "
+                "Plaines (updated 2026).&rdquo;</p>",
+            ]),
+
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices nearby, see "
+                '<a href="/guides/park-ridge-who-to-call/">who to call in '
+                'Park Ridge</a>, <a href="/guides/niles-who-to-call/">who to '
+                'call in Niles</a> and <a href="/guides/glenview-who-to-call/">who '
+                "to call in Glenview</a>. Numbers, hours and rules are as "
+                "printed on each office&rsquo;s own page on 22 December 2026; "
+                "offices can change them, so the sources below link to each "
+                "page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
+    {
+        "slug": "highland-park-who-to-call",
+        "bridge": ("Highland Park&rsquo;s offices can find a ride, lend a "
+                   "walker or answer a Medicare question; how much help your "
+                   "parent needs each day is a judgment they leave to you."),
+        "reviewed": "2026-12-22",
+        "title": "Who to Call in Highland Park When a Parent Needs Help",
+        "h1": "Who to call in Highland Park when an older parent needs help",
+        "desc": ("Public offices for Highland Park families with an older "
+                 "parent: the City&rsquo;s Senior Center, two townships, the "
+                 "library and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For a parent who lives in Highland Park, the "
+                   "City&rsquo;s own Senior Center, 1201 Park Avenue West, "
+                   "847-432-4110, is a sensible first call: the City says its "
+                   "information and referral, counseling, telephone reassurance "
+                   "and medical equipment loan closet are open to the entire "
+                   "community at no fee.</strong> Most of Highland Park lies in "
+                   "Moraine Township, 847-432-3240; part of it lies in West "
+                   "Deerfield Township, 847-945-0614. The Illinois Department on "
+                   "Aging&rsquo;s Senior HelpLine, 1-800-252-8966, Monday to "
+                   "Friday 8:30 a.m. to 5:00 p.m., links people 60 and older and "
+                   "their caregivers to local services. For suspected abuse, "
+                   "neglect or exploitation of an older person living in the "
+                   "community, the statewide, 24-hour Adult Protective Services "
+                   "Hotline is 1-866-800-1409; for a parent in a nursing home, "
+                   "the state&rsquo;s line is the Illinois Department of Public "
+                   "Health&rsquo;s Nursing Home Complaint Hotline, "
+                   "1-800-252-4343."),
+        "sources": srcs("hp_senior_center", "hp_sc_programs", "hp_sc_transport",
+                        "hp_sc_loan_closet", "moraine_about", "moraine_transport",
+                        "moraine_ga", "moraine_pantry", "wdt_senior",
+                        "wdt_transport", "wdt_pantry", "hppl_social",
+                        "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>The Highland Park Senior Center.</strong> The City "
+                "says the Senior Center &ldquo;is a Division of the City of "
+                "Highland Park created in 1976 to meet the needs of the "
+                "community&rsquo;s senior population.&rdquo; It is at 1201 Park "
+                "Avenue West (east entrance), "
+                '<a href="tel:+18474324110">847-432-4110</a>, open Monday to '
+                "Thursday 9 a.m. to 4 p.m. and Friday 9 a.m. to 1 p.m. The City "
+                "says &ldquo;All programs are available to individuals age 50 and "
+                "older&rdquo;; the City says &ldquo;A nominal membership fee is "
+                "required for participation in many of the free programs&rdquo; "
+                "($35 for a resident, $60 for a resident couple). Its Programs and Services "
+                "page says &ldquo;social services including information and "
+                "referral, counseling, a medical equipment loan closet, and a "
+                "telephone reassurance program are open to the entire community "
+                "on a no-fee basis.&rdquo; The same page lists transportation, "
+                "housing and caregiver referrals, and a Senior Health Insurance "
+                "Program (SHIP) that helps with Medicare Part D enrollment and "
+                "with health insurance forms and claims.</p>",
+                "<p><strong>Your township.</strong> Moraine Township says it "
+                "&ldquo;includes most of Highland Park, all of Highwood, and "
+                "parts of southeast Lake Forest and east Deerfield&rdquo;; its "
+                "map shows the boundary. West Deerfield Township says its food "
+                "pantry serves residents of the township, which it lists as "
+                "&ldquo;Deerfield, Bannockburn, and portions of Lake Forest, "
+                "Highland Park, and Riverwoods.&rdquo; Each township&rsquo;s "
+                "services are for its own residents, so check the Moraine map "
+                "first. Moraine Township&rsquo;s office is on "
+                '<a href="tel:+18474323240">847-432-3240</a>. West Deerfield '
+                "Township says: &ldquo;Seniors, you are not alone.&rdquo; It asks "
+                "older residents who think they need help to call "
+                '<a href="tel:+18479450614">847-945-0614</a> or come in to the '
+                "township office, and says it makes a friendly call each "
+                "business day to any homebound senior who wants someone to "
+                "check on them.</p>",
+                "<p><strong>The library&rsquo;s Social Services "
+                "Coordinator.</strong> The Highland Park Public Library, 494 "
+                "Laurel Avenue, says its bilingual Social Services Coordinator "
+                "gives referrals and can help with &ldquo;understanding and "
+                "completing forms, applying for benefits&rdquo; and more, in "
+                "&ldquo;free, confidential one-on-one appointments&rdquo;. Drop-in "
+                "hours are Tuesdays and Thursdays, 10 a.m. to 1 p.m., and "
+                "appointments Monday to Friday, 9 a.m. to 5 p.m. The library "
+                "says: &ldquo;We also provide short-term case management to connect "
+                "patrons to longer-term support.&rdquo; "
+                'Call the library on <a href="tel:+18474320216">847-432-0216</a>, '
+                "extension 147.</p>",
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>For an older person living in the community, the Illinois "
+                "Department on Aging&rsquo;s Adult Protective Services Hotline "
+                'is <a href="tel:+18668001409">1-866-800-1409</a>, and the '
+                "Department says APS covers &ldquo;adults age 60 or older, and "
+                "adults age 18-59 with disabilities living in the "
+                "community&rdquo;. For a parent who lives in a nursing "
+                "facility, the Department&rsquo;s Report Abuse page says to call "
+                "the Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and "
+                "Family Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in Lake County, the Department&rsquo;s list of regional "
+                "Long-Term Care Ombudsman programs gives Legal Aid Chicago, "
+                '<a href="tel:+18884018200">(888) 401-8200</a>, for Lake '
+                "County.</p>",
+            ]),
+            ("Your parent needs help to keep living at home", [
+                "<p><strong>Rides in town.</strong> The City says the Highland "
+                "Park Connector &ldquo;provides free bus transportation for "
+                "seniors and people with disabilities, on a fixed route, within "
+                "Highland Park.&rdquo; It runs on Mondays, Wednesdays and Fridays "
+                "from 9:00 a.m. to 3:30 p.m., stops at the Senior Center, the "
+                "library, Highland Park Hospital and shops, and is wheelchair "
+                "accessible. The City says &ldquo;Seniors accompanied by aides for "
+                "mobility assistance are also welcome on the Connector.&rdquo;</p>",
+                "<p><strong>Rides beyond town.</strong> Moraine Township runs a "
+                "door-to-door van for its disabled residents and seniors who no "
+                "longer drive. The township says &ldquo;Rides are scheduled "
+                "weekdays 8:30 a.m. to 4:00 p.m. for transportation up to "
+                "15-miles from Township borders (Evanston, the VA, "
+                "Libertyville).&rdquo; and &ldquo;Fares are $4 each way and $2 each "
+                "way for income-qualified residents.&rdquo; Medical trips come "
+                "first, and &ldquo;Caregivers are required to accompany wheelchair "
+                "riders (caregivers ride free).&rdquo; Call "
+                '<a href="tel:+18474323000">847-432-3000</a> to book. West '
+                "Deerfield Township&rsquo;s Going Places service takes its "
+                "registered residents with mobility challenges to medical "
+                "appointments, up to 2 round trips a week, booked up to 30 days "
+                "ahead on 847-945-0614, extension 310; the township says "
+                "&ldquo;Your caregiver may ride with you.&rdquo; Riders get to and "
+                "from the van on their own or with their caregiver, "
+                "&ldquo;Drivers are not allowed to enter homes to assist "
+                "riders&rdquo;, pick-ups start at 9 a.m. and the appointment must "
+                "end by 3:30 p.m.</p>",
+                "<p><strong>Equipment.</strong> The Senior Center&rsquo;s medical "
+                "equipment loan closet says &ldquo;Senior Center members &amp; "
+                "Highland Park residents may borrow medical equipment "
+                "(wheelchairs, walkers, bath benches, crutches, etc.).&rdquo; and "
+                "that items are lent free of charge. It is open Mondays 2 to 3 "
+                "p.m. and Thursdays 4 to 5 p.m.; a sign-out form and a waiver "
+                "are signed first by the person who will use the equipment.</p>",
+                "<p><strong>Meals.</strong> The Senior HelpLine, above, can point "
+                "you to a meals program near your parent, and "
+                '<a href="/guides/illinois-home-delivered-meals/">home-delivered '
+                "meals in Illinois</a> explains how the state&rsquo;s program "
+                "works.</p>",
+            ]),
+            ("Money and food", [
+                "<p><strong>Food pantries.</strong> Moraine Township says "
+                "&ldquo;All income-qualified Moraine Township residents are "
+                "eligible to visit the Food Pantry&rdquo;, open Monday 2 to 4 "
+                "p.m., Tuesday 10 a.m. to noon and Wednesday 1:30 to 3:30 p.m.; "
+                "questions go to the township on 847-432-3240. West Deerfield "
+                "Township&rsquo;s pantry serves the residents of its township, "
+                "including its part of Highland Park.</p>",
+                "<p><strong>Emergency and General Assistance.</strong> Moraine "
+                "Township says its Emergency Assistance program helps Moraine "
+                "Township residents, and that residents &ldquo;experiencing a "
+                "hardship due to a current emergency such as loss of income, "
+                "reduction in hours, medical illness, among others are "
+                "encouraged to apply.&rdquo; Its General Assistance gives Moraine "
+                "Township residents &ldquo;assistance up to $1800 towards monthly "
+                "basic living expenses such as rent, utilities, &amp; food&rdquo;, "
+                "but the township says: &ldquo;You may be eligible for General "
+                "Assistance if you are unemployed and actively seeking "
+                "employment, or are currently awaiting a decision on a social "
+                "security disability claim.&rdquo; Call 847-432-3240.</p>",
+                "<p><strong>Snow and grass.</strong> The City&rsquo;s Senior "
+                "Center lists a Volunteer Snow Shoveling and Grass Cutting "
+                "Program for low income seniors and low income disabled "
+                "residents, and says: &ldquo;Income qualifications are: $33,562 "
+                "for a one (1) person household or $44,533 for a two (2) person "
+                "household.&rdquo;</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices nearby, see "
+                '<a href="/guides/northbrook-who-to-call/">who to call in '
+                'Northbrook</a> and <a href="/guides/glenview-who-to-call/">who '
+                "to call in Glenview</a>. Numbers, hours and rules are as "
+                "printed on each office&rsquo;s own page on 22 December 2026; "
+                "offices can change them, so the sources below link to each "
+                "page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
+    {
+        "slug": "lake-forest-who-to-call",
+        "bridge": ("Lake Forest&rsquo;s offices can book a ride, lend a "
+                   "wheelchair or help with a Medicare form; whether your "
+                   "parent still manages safely day to day is a question they "
+                   "leave to the family."),
+        "reviewed": "2026-12-22",
+        "title": "Who to Call in Lake Forest When a Parent Needs Help",
+        "h1": "Who to call in Lake Forest when an older parent needs help",
+        "desc": ("Public offices for Lake Forest families with an older "
+                 "parent: the City&rsquo;s Dickinson Hall senior center, the "
+                 "townships and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For a parent who lives in Lake Forest, the "
+                   "City&rsquo;s Dickinson Hall Senior Center, 100 E. Old Mill "
+                   "Road, 847-234-2209, is a sensible first call: its Senior "
+                   "Advocate, 847-810-4678, offers information, referrals and "
+                   "help with forms and with programs such as Medicare, Social "
+                   "Security and Benefit Access.</strong> The Illinois "
+                   "Department on Aging&rsquo;s Senior HelpLine, 1-800-252-8966, "
+                   "Monday to Friday 8:30 a.m. to 5:00 p.m., links people 60 and "
+                   "older and their caregivers to local services. For suspected "
+                   "abuse, neglect or exploitation of an older person living in "
+                   "the community, the statewide, 24-hour Adult Protective "
+                   "Services Hotline is 1-866-800-1409; for a parent in a nursing "
+                   "home, the state&rsquo;s line is the Illinois Department of "
+                   "Public Health&rsquo;s Nursing Home Complaint Hotline, "
+                   "1-800-252-4343."),
+        "sources": srcs("lf_dickinson", "lf_dickinson_resources",
+                        "lf_dickinson_membership", "shields_about",
+                        "shields_assistance", "moraine_about",
+                        "moraine_transport", "wdt_senior", "wdt_pantry", "wdt_transport",
+                        "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>Dickinson Hall Senior Center.</strong> The City of "
+                "Lake Forest&rsquo;s senior center is at 100 E. Old Mill Road, "
+                '<a href="tel:+18472342209">847-234-2209</a>, open Monday to '
+                "Friday 8:30 a.m. to 4 p.m. Its Senior Resources page says: "
+                "&ldquo;Dickinson Hall is here to simplify your journey. We "
+                "provide access to a wide range of resources for older adults "
+                "and caregivers.&rdquo; Its Senior Advocate offers support, "
+                "information, referrals and assistance, including help locating "
+                "housing, home help, healthcare and transportation, completing "
+                "forms and applications, and navigating programs such as "
+                "Medicare, Social Security and Benefit Access. The City says the "
+                "Senior Advocate &ldquo;is a Certified Senior Health Insurance "
+                "Program Counselor&rdquo;; call "
+                '<a href="tel:+18478104678">847-810-4678</a> for an '
+                "appointment.</p>",
+                "<p><strong>Membership.</strong> Dickinson Hall says "
+                "&ldquo;Individuals aged 50 and older are encouraged to become "
+                "members&rdquo;. The resident fee is $35 a person or $55 a family "
+                "for those within the Lake Forest High School District 115 area, "
+                "and $45 or $75 for others; its membership year runs from May 1 "
+                "to April 30.</p>",
+                "<p><strong>Your township.</strong> Lake Forest is split between "
+                "townships. Shields Township says its area &ldquo;includes a "
+                "portion of Lake Forest, a portion of North Chicago and Lake "
+                "bluff&rdquo;. Moraine Township says it includes &ldquo;parts of "
+                "southeast Lake Forest&rdquo;, and West Deerfield Township says "
+                "its pantry serves residents of the township, including "
+                "&ldquo;portions of Lake Forest&rdquo;. Each township&rsquo;s "
+                "services are for its own residents; if you are not sure which "
+                "township your parent&rsquo;s address is in, the Senior "
+                "HelpLine, below, can point you to the right office.</p>",
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>For an older person living in the community, the Illinois "
+                "Department on Aging&rsquo;s Adult Protective Services Hotline "
+                'is <a href="tel:+18668001409">1-866-800-1409</a>, and the '
+                "Department says APS covers &ldquo;adults age 60 or older, and "
+                "adults age 18-59 with disabilities living in the "
+                "community&rdquo;. For a parent who lives in a nursing "
+                "facility, the Department&rsquo;s Report Abuse page says to call "
+                "the Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and "
+                "Family Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in Lake County, the Department&rsquo;s list of regional "
+                "Long-Term Care Ombudsman programs gives Legal Aid Chicago, "
+                '<a href="tel:+18884018200">(888) 401-8200</a>, for Lake '
+                "County.</p>",
+            ]),
+            ("Your parent needs help to keep living at home", [
+                "<p><strong>Rides.</strong> The City says &ldquo;Dickinson "
+                "Hall&rsquo;s Transportation Program offers a car service for "
+                "eligible residents&rsquo; transportation needs.&rdquo; Drivers "
+                "are available Monday to Friday, 9 a.m. to 3 p.m., for local "
+                "appointments, errands and visits to Dickinson Hall, first come, "
+                "first served. &ldquo;Rides cost $3 each way, or $2 each way for "
+                "those enrolled in the Benefits Access Program.&rdquo; Book on "
+                "847-234-2209. The same page describes Ride Lake County as "
+                "&ldquo;a borderless countywide paratransit service that provides "
+                "seniors age 60+ and people with disabilities transportation to "
+                "any area of Lake County&rdquo;, and a $3-off taxi coupon for "
+                "seniors 65 and older, good only for rides within the Lake "
+                "Forest High School District 115 area; the City says &ldquo;You "
+                "may request 16 coupons in a 30-day period.&rdquo; Ask the Senior "
+                "Advocate, 847-810-4678, about both and to register. Moraine Township&rsquo;s door-to-door van serves "
+                "Moraine Township&rsquo;s disabled residents and seniors who no "
+                "longer drive, weekdays 8:30 a.m. to 4:00 p.m., up to 15 miles "
+                "from the township&rsquo;s borders, for $4 each way or $2 for "
+                "income-qualified residents (847-432-3000), and West Deerfield Township&rsquo;s "
+                "Going Places service takes its registered residents with "
+                "mobility challenges to medical appointments, up to 2 round trips "
+                "a week, booked up to 30 days ahead (847-945-0614, extension "
+                "310).</p>",
+                "<p><strong>Equipment.</strong> Dickinson Hall says: &ldquo;If you "
+                "live in Lake Forest or Lake Bluff or are a member of Dickinson "
+                "Hall and need durable medical equipment, you may borrow "
+                "equipment for short-term use.&rdquo; It lists canes, walkers, "
+                "wheelchairs, commodes and shower chairs among what is usually "
+                "available. The lending closet is open Monday to Friday, 8:30 "
+                "a.m. to 3:30 p.m.</p>",
+                "<p><strong>Meals.</strong> The Senior HelpLine, above, can point "
+                "you to a meals program near your parent, and "
+                '<a href="/guides/illinois-home-delivered-meals/">home-delivered '
+                "meals in Illinois</a> explains how the state&rsquo;s program "
+                "works.</p>",
+            ]),
+            ("Money and food", [
+                "<p><strong>Shields Township residents.</strong> Shields "
+                "Township says its General Assistance, monthly help for "
+                "low-income residents with basic living expenses, is handled "
+                "with Waukegan "
+                "Township under an intergovernmental agreement: call Waukegan "
+                'Township on <a href="tel:+18472444900">847-244-4900</a>. It '
+                "says Emergency Assistance can help residents in financial "
+                "hardship pay for shelter, food, utilities, medical services or "
+                "transportation, and that &ldquo;An individual may receive "
+                "Emergency Assistance once in a 12-month period.&rdquo; For "
+                "help with heating bills (LIHEAP), it gives "
+                '<a href="tel:+18472494330">847-249-4330</a> for an '
+                "appointment.</p>",
+                "<p><strong>West Deerfield Township residents.</strong> The "
+                "West Deerfield Food Pantry serves residents of the township, "
+                "including its portions of Lake Forest. The township asks older "
+                "residents who need help to call "
+                '<a href="tel:+18479450614">847-945-0614</a>, and says it makes a '
+                "friendly call each business day to any homebound senior who "
+                "wants someone to check on them.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices nearby, see "
+                '<a href="/guides/highland-park-who-to-call/">who to call in '
+                'Highland Park</a> and <a href="/guides/northbrook-who-to-call/">who '
+                "to call in Northbrook</a>. Numbers, hours and rules are as "
+                "printed on each office&rsquo;s own page on 22 December 2026; "
+                "offices can change them, so the sources below link to each "
+                "page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
 ]
 
 
@@ -28548,10 +29903,54 @@ def local_al_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # Memory care in Evanston (ESCG worker ACQ-1501, 22 Dec 2026): named from the
+    # statewide memory-care guide (in place of the wandering guide) and from the
+    # Evanston licensed list (in place of the medication guide).
+    "memory-care-evanston": [
+        "illinois-memory-care-assisted-living",
+        "pay-for-memory-care-illinois",
+        "dementia-evaluation-parent-illinois"],
+    # Lake Forest who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
+    "lake-forest-who-to-call": [
+        "highland-park-who-to-call",
+        "northbrook-who-to-call",
+        "illinois-elder-abuse-reporting"],
+    # Highland Park who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
+    "highland-park-who-to-call": [
+        "northbrook-who-to-call",
+        "lake-forest-who-to-call",
+        "illinois-elder-abuse-reporting"],
+    # Des Plaines who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
+    "des-plaines-who-to-call": [
+        "park-ridge-who-to-call",
+        "niles-who-to-call",
+        "illinois-elder-abuse-reporting"],
+    # Park Ridge who-to-call (ESCG worker, 21 Dec 2026).
+    # 22 Dec 2026 (ESCG worker): Des Plaines, Park Ridge's neighbour in Maine
+    # Township, replaces the meals guide here (the build's RELATED check
+    # confirms that guide keeps its inbound links).
+    "park-ridge-who-to-call": [
+        "niles-who-to-call",
+        "des-plaines-who-to-call",
+        "illinois-elder-abuse-reporting"],
+    # Niles who-to-call (ESCG worker, 21 Dec 2026).
+    # 21 Dec 2026 (ESCG worker): Park Ridge, Niles' neighbour in Maine
+    # Township, replaces the Skokie page here (the build's RELATED check
+    # confirms that guide keeps its inbound links).
+    # 22 Dec 2026 (ESCG worker): Des Plaines, Niles' neighbour in Maine
+    # Township, replaces the meals guide here (the build's RELATED check
+    # confirms that guide keeps its inbound links).
+    "niles-who-to-call": [
+        "park-ridge-who-to-call",
+        "des-plaines-who-to-call",
+        "illinois-elder-abuse-reporting"],
     # Northbrook who-to-call (ESCG worker ACQ-1324, 20 Dec 2026).
+    # 22 Dec 2026 (ESCG worker): Highland Park, Northbrook's neighbour to the
+    # east, replaces the Evanston transportation guide here (the build's
+    # RELATED check confirms that guide keeps its inbound links).
     "northbrook-who-to-call": [
-        "senior-transportation-evanston",
-        "skokie-who-to-call",
+        "highland-park-who-to-call",
+        "lake-forest-who-to-call",
         "illinois-elder-abuse-reporting"],
     # Talking to a parent, ported 2026-12-13 (ESCG worker ACQ-922): named from
     # the holiday-visit and parent-refuses-to-move guides.
@@ -28584,21 +29983,30 @@ RELATED = {
     # 19 Dec 2026 (ESCG worker ACQ-1323): Lincolnwood, Skokie's neighbour in
     # Niles Township, replaces the Benefit Access card here (the build's
     # RELATED check confirms that guide keeps its inbound links).
+    # 21 Dec 2026 (ESCG worker): Niles, Skokie's neighbour across the
+    # township line, replaces the Evanston page here (the build's RELATED
+    # check confirms that guide keeps its inbound links).
     "skokie-who-to-call": [
-        "evanston-who-to-call",
+        "niles-who-to-call",
         "lincolnwood-who-to-call",
         "morton-grove-who-to-call"],
     # Glenview who-to-call (ESCG worker ACQ-1307, 19 Dec 2026).
+    # 21 Dec 2026 (ESCG worker): Park Ridge, which shares Maine Township with
+    # part of Glenview, replaces the Skokie page here (the build's RELATED
+    # check confirms that guide keeps its inbound links).
     "glenview-who-to-call": [
         "morton-grove-who-to-call",
-        "skokie-who-to-call",
+        "park-ridge-who-to-call",
         "illinois-elder-abuse-reporting"],
     # 19 Dec 2026 (ESCG worker ACQ-1307): the Glenview page, next door,
     # replaces illinois-elder-abuse-reporting here (the build's RELATED check
     # confirms that guide keeps its inbound links).
+    # 21 Dec 2026 (ESCG worker): Niles, next door and split between the same
+    # two townships, replaces the Evanston page here (the build's RELATED
+    # check confirms that guide keeps its inbound links).
     "morton-grove-who-to-call": [
         "skokie-who-to-call",
-        "evanston-who-to-call",
+        "niles-who-to-call",
         "glenview-who-to-call"],
     # Rogers Park and West Ridge who-to-call (ESCG worker ACQ-1308, 19 Dec 2026).
     "rogers-park-west-ridge-who-to-call": [
@@ -28615,9 +30023,12 @@ RELATED = {
         "parent-hoarding-unsafe-home-illinois",
         "wilmette-who-to-call",
         "rogers-park-west-ridge-who-to-call"],
+    # 22 Dec 2026 (ESCG worker): Highland Park, a North Shore town on the
+    # lake, replaces the Skokie page here (the build's RELATED check confirms
+    # that guide keeps its inbound links).
     "wilmette-who-to-call": [
         "evanston-who-to-call",
-        "skokie-who-to-call",
+        "highland-park-who-to-call",
         "illinois-elder-abuse-reporting"],
     "nursing-homes-evanston": [
         "does-medicare-pay-for-senior-care",
@@ -28869,7 +30280,7 @@ RELATED = {
         "life-insurance-pay-for-assisted-living-illinois"],
     "illinois-memory-care-assisted-living": [
         "pay-for-memory-care-illinois",
-        "parent-with-dementia-wandering-missing-illinois",
+        "memory-care-evanston",
         "couple-different-care-needs-assisted-living-illinois"],
     "hospital-discharge-not-safe-to-go-home": [
         "parent-keeps-falling-at-home-illinois",
@@ -29109,7 +30520,7 @@ RELATED = {
     "licensed-assisted-living-evanston-idph-list": [
         "check-illinois-inspection-records",
         "lgbtq-parent-assisted-living-illinois",
-        "assisted-living-medication-help-illinois"],
+        "memory-care-evanston"],
     # 6 Dec 2026 (ESCG worker ACQ-484): named from the money-runs-out guide
     # (replacing the Supportive Living guide, which keeps 4 inbound) and the
     # life insurance guide (replacing Medicaid long-term care, which keeps 7).
@@ -29833,6 +31244,36 @@ def category_count(cat):
 
 
 CARDS = {
+    "memory-care-evanston": (
+        "Checking a community",
+        "Memory care in Evanston, IL: check, compare and pay",
+        "How Illinois licenses memory care, where to check an Evanston setting "
+        "in the state's record and Care Compare, who pays, and whom to call."),
+    "lake-forest-who-to-call": (
+        "Getting oriented",
+        "Who to call in Lake Forest when a parent needs help",
+        "Dickinson Hall's Senior Advocate, rides and lending closet, the "
+        "townships and abuse reporting."),
+    "highland-park-who-to-call": (
+        "Getting oriented",
+        "Who to call in Highland Park when a parent needs help",
+        "The City's Senior Center, the Connector bus, Moraine and West "
+        "Deerfield townships, the library and abuse reporting."),
+    "des-plaines-who-to-call": (
+        "Getting oriented",
+        "Who to call in Des Plaines when a parent needs help",
+        "The City's Human Services social worker, Maine Township's van, "
+        "pantry and SHIP help, MaineStreamers and abuse reporting."),
+    "park-ridge-who-to-call": (
+        "Getting oriented",
+        "Who to call in Park Ridge when a parent needs help",
+        "The police social worker, the Park District's S.T.A.R. center, "
+        "Maine Township's van, pantry and SHIP help, and abuse reporting."),
+    "niles-who-to-call": (
+        "Getting oriented",
+        "Who to call in Niles when a parent needs help",
+        "Niles Family Services, the Senior Center, Maine Township, "
+        "the Free Bus and abuse reporting."),
     "northbrook-who-to-call": (
         "Getting oriented",
         "Who to call in Northbrook when a parent needs help",
@@ -30746,9 +32187,9 @@ SOURCING_BODY = [
         "Administration for Community Living for federal caregiver-program "
         "rules, the Illinois statutes, the City of Evanston, the Village of"
         " Skokie, the Village of Morton Grove, the Village of Wilmette, the"
-        " Village of Glenview, the Village of Lincolnwood, the Village of Northbrook, Niles Township, "
+        " Village of Glenview, the Village of Lincolnwood, the Village of Northbrook, the Village of Niles, the City of Park Ridge, the Park Ridge Park District, the City of Des Plaines, the Des Plaines Public Library, the City of Highland Park, Moraine Township, West Deerfield Township, the Highland Park Public Library, the City of Lake Forest, Shields Township, Niles Township, "
         "Northfield Township, Maine Township, the Glenview Public Library, "
-        "the Northbrook Public Library and the Housing Authority of Cook County, the City of Chicago for "
+        "the Northbrook Public Library, the Niles-Maine District Library and the Housing Authority of Cook County, the City of Chicago for "
         "its own senior services, North Shore Senior Center for its own "
         "programs and contacts, the Village of Winnetka for its own "
         "services, the U.S. Office of Personnel Management for its own "

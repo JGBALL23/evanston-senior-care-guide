@@ -128,6 +128,28 @@ const PRIMARY_HOSTS = [
   "northbrook.il.us",     // Village of Northbrook programs
   "northfieldtownship.com", // Northfield Township programs
   "northbrook.info",      // Northbrook Public Library's own services
+  // Added 2026-12-21 by the ESCG worker under the same owner's rule of
+  // 15 Dec 2026: each public body's own official site for its own services,
+  // contacts and eligibility. Named under Tests changed in the review pull
+  // request.
+  "vniles.com",           // Village of Niles programs
+  "nileslibrary.org",     // Niles-Maine District Library's own services
+  // Added 2026-12-21 by the ESCG worker under the owner's rule of 15 Dec 2026:
+  // each public body's own official site for its own services, contacts and
+  // eligibility. Named under Tests changed in the review pull request.
+  "parkridge.us",         // City of Park Ridge (Police social worker)
+  "prparks.org",          // Park Ridge Park District programs
+  // Added 2026-12-22 by the ESCG worker under the owner's rule of 15 Dec 2026:
+  // each public body's own official site for its own services, contacts and
+  // eligibility. Named under Tests changed in the review pull request.
+  "desplainesil.gov",     // City of Des Plaines (Police Human Services)
+  "dppl.org",             // Des Plaines Public Library's own pages
+  "cityhpil.com",         // City of Highland Park (Senior Center)
+  "morainetownship.org",  // Moraine Township programs
+  "westdeerfieldtownship.org", // West Deerfield Township programs
+  "hplibrary.org",        // Highland Park Public Library's own pages
+  "cityoflakeforest.com", // City of Lake Forest (Dickinson Hall)
+  "shieldstownship.com",  // Shields Township programs
   // villageofwinnetka.org added 2026-12-16 by the ESCG worker (ACQ-1191) under
   // the owner's source rule of 15 Dec 2026: a public body's official site cited
   // for its own services (the Fire Department's medication drop-box and sharps
@@ -704,8 +726,26 @@ check("IL guide: the sources footnote says the listing-website figures did not c
    18 Dec 2026, not on its 25 Nov review date, so its footnote names that exception.
    Still exact: these 12 guides and no other. */
 /* Merged 2026-12-19 (ESCG worker ACQ-1391, re-cut row, #414): union of both sides. Still exact: these 18 guides and no other. */
-check("only the guides listed here carry a footnote exception",
-  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,assisted-living-money-runs-out-illinois,home-care-or-assisted-living-illinois,illinois-benefit-access-program,illinois-fide-snp-explained,illinois-home-delivered-meals,illinois-medicaid-long-term-care,illinois-medicare-savings-program,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,long-term-care-insurance-assisted-living-illinois,medicare-durable-medical-equipment-coverage,medicare-fast-appeal-hospital-rehab-discharge,parent-belongings-moving-assisted-living-evanston,selling-parents-house-illinois-medicaid,skokie-who-to-call");
+/* 21 Dec 2026 (ESCG worker ACQ-1390): the list is no longer typed here. Every
+   pull request that gave a guide a footnote exception had to retype this one line,
+   so two such pull requests always collided on it (#394, #400, #414 in package #424).
+   The list now comes from build-guides.py: the guides whose entry carries
+   "figures_except". The guard stays exact both ways: a page that prints an
+   exception without the field fails, and a guide with the field whose page does
+   not print it fails. On 21 Dec 2026 the derived list was the same 18 guides as
+   the typed one. The per-guide checks below, which pin each footnote's words,
+   are unchanged. */
+const FIGURES_EXCEPT = (() => {
+  const re = /^\s*"slug":\s*"([a-z0-9-]+)"/gm;
+  const at = [];
+  let m;
+  while ((m = re.exec(GEN))) at.push([m[1], m.index]);
+  return at.filter(([, i], k) => /^\s*"figures_except":/m.test(GEN.slice(i, k + 1 < at.length ? at[k + 1][1] : GEN.length)))
+    .map(([slug]) => slug).sort();
+})();
+check("the guides whose entry carries figures_except, and no other, carry a footnote exception",
+  FIGURES_EXCEPT.length > 0 &&
+  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === FIGURES_EXCEPT.join(","));
 check("Skokie who-to-call: the sources footnote dates North Shore Senior Center's figures to 18 December 2026",
   /Every figure on this page was read from the source listed above on 15 December 2026, except North Shore Senior Center&rsquo;s, read on 18 December 2026\./.test(flat(page["skokie-who-to-call"])));
 check("Benefit Access guide: the sources footnote dates the license plate fee figures to 18 December 2026",
@@ -2429,6 +2469,18 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "northbrook.il.us": "Village of Northbrook",
     "northfieldtownship.com": "Northfield Township",
     "northbrook.info": "Northbrook Public Library",
+    "vniles.com": "Village of Niles",
+    "nileslibrary.org": "Niles-Maine District Library",
+    "parkridge.us": "City of Park Ridge",
+    "prparks.org": "Park Ridge Park District",
+    "desplainesil.gov": "City of Des Plaines",
+    "dppl.org": "Des Plaines Public Library",
+    "cityhpil.com": "City of Highland Park",
+    "morainetownship.org": "Moraine Township",
+    "westdeerfieldtownship.org": "West Deerfield Township",
+    "hplibrary.org": "Highland Park Public Library",
+    "cityoflakeforest.com": "City of Lake Forest",
+    "shieldstownship.com": "Shields Township",
     "irs.gov": "Internal Revenue Service",
     "consumerfinance.gov": "Consumer Financial Protection Bureau",
     "hud.gov": "U.S. Department of Housing and Urban Development",
