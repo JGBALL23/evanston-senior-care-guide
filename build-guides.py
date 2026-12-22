@@ -29207,15 +29207,19 @@ GUIDES = [
                 "847-234-2209. The same page describes Ride Lake County as "
                 "&ldquo;a borderless countywide paratransit service that provides "
                 "seniors age 60+ and people with disabilities transportation to "
-                "any area of Lake County&rdquo;, and a taxi coupon of $3 off a "
-                "ride for seniors 65 and older within Lake Forest High School "
-                "District 115; ask the Senior Advocate, 847-810-4678, about "
-                "both. Moraine Township&rsquo;s door-to-door van serves "
+                "any area of Lake County&rdquo;, and a $3-off taxi coupon for "
+                "seniors 65 and older, good only for rides within the Lake "
+                "Forest High School District 115 area; the City says &ldquo;You "
+                "may request 16 coupons in a 30-day period.&rdquo; Ask the Senior "
+                "Advocate, 847-810-4678, about both and to register. Moraine Township&rsquo;s door-to-door van serves "
                 "Moraine Township&rsquo;s disabled residents and seniors who no "
-                "longer drive (847-432-3000), and West Deerfield Township&rsquo;s "
+                "longer drive, weekdays 8:30 a.m. to 4:00 p.m., up to 15 miles "
+                "from the township&rsquo;s borders, for $4 each way or $2 for "
+                "income-qualified residents (847-432-3000), and West Deerfield Township&rsquo;s "
                 "Going Places service takes its registered residents with "
-                "mobility challenges to medical appointments (847-945-0614, "
-                "extension 310).</p>",
+                "mobility challenges to medical appointments, up to 2 round trips "
+                "a week, booked up to 30 days ahead (847-945-0614, extension "
+                "310).</p>",
                 "<p><strong>Equipment.</strong> Dickinson Hall says: &ldquo;If you "
                 "live in Lake Forest or Lake Bluff or are a member of Dickinson "
                 "Hall and need durable medical equipment, you may borrow "
@@ -29231,7 +29235,9 @@ GUIDES = [
             ]),
             ("Money and food", [
                 "<p><strong>Shields Township residents.</strong> Shields "
-                "Township says its General Assistance is handled with Waukegan "
+                "Township says its General Assistance, monthly help for "
+                "low-income residents with basic living expenses, is handled "
+                "with Waukegan "
                 "Township under an intergovernmental agreement: call Waukegan "
                 'Township on <a href="tel:+18472444900">847-244-4900</a>. It '
                 "says Emergency Assistance can help residents in financial "
@@ -29245,7 +29251,9 @@ GUIDES = [
                 "West Deerfield Food Pantry serves residents of the township, "
                 "including its portions of Lake Forest. The township asks older "
                 "residents who need help to call "
-                '<a href="tel:+18479450614">847-945-0614</a>.</p>',
+                '<a href="tel:+18479450614">847-945-0614</a>, and says it makes a '
+                "friendly call each business day to any homebound senior who "
+                "wants someone to check on them.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>These offices answer the first questions. The slower one, "
