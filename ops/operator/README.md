@@ -14,7 +14,7 @@ Who the operator is: one Claude chat (the supervising session named in ops/state
 | Partner email send, round 1 (rounds 2 and 3 on heavy days) | 8:30 AM weekdays | send-pass.txt |
 | Facebook morning pass (test post when one is due, scan of 11 groups, checks) | 9:10 AM daily | facebook-operator.md |
 | Contact-form pass | 10:15 AM weekdays | form-pass.txt |
-| Incoming mail watch (both mailboxes; an answer inside the standing permission goes out at that check, what needs the owner goes to him at that check; cold outreach and its stop are a separate matter) | every hour, 6 AM to 10 PM, daily | the scheduled task's own text; inbound_watch.py; send-pass.txt STOP RULES |
+| Incoming mail watch (both mailboxes; an answer inside the standing permission goes out at that check, what needs the owner goes to him at that check; cold outreach and its stop are a separate matter) | at each of the four daily checks; every hour from 6 AM to 10 PM once the owner has approved that schedule | the scheduled task's own text; inbound_watch.py; send-pass.txt STOP RULES |
 | Facebook evening pass (scan, replies) | 7:30 PM daily | facebook-operator.md |
 
 Every pass writes the heartbeat at its end: ops/state.json last_run_utc. Make's scenario "ESCG Operator Watch" reads it every hour and emails the owner when it goes quiet in the daytime.
