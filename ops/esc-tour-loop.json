@@ -76203,6 +76203,15 @@
      "read_utc": "2026-12-19T09:47Z",
      "next_read_on": "2026-12-24",
      "corrected_utc": "2026-12-19T15:44Z"
+    },
+    {
+     "utc": "2026-12-22T09:52Z",
+     "run": "supervisor",
+     "by": "supervisor",
+     "key": "question-no-link-read",
+     "change": "none: the read that fell due on 22 Dec for first emails that ask one question and link nothing",
+     "baseline": "emails that offer a page: about 1 in 20 answered; emails that ask an organisation to check its own entry: 20 answers in 42 (both to 16 Dec)",
+     "verdict": "read 22 Dec 2026: 97 first emails of this kind went out from 14 to 21 Dec (ops/state.json actions whose kind says one question and no link). 5 were answered by a person, about 1 in 20; 5 were not delivered; 2 got an automatic reply. Of the 5 answers 3 were a no, 1 said it had nothing to add, and 1 was a referral organisation asking to be listed (that listing waits for the owner's yes). Nobody answered the question itself. So the question is answered at the rate of the offer (about 1 in 20, ledger EMAIL-OFFER) and far below the request to check an own entry (20 answers in 42); its one useful answer was a listing request. Evidence for ranking a day's emails, never a prohibition"
     }
    ],
    "days": [
