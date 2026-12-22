@@ -22,13 +22,15 @@ MEDICARE = """<figure class="dia" aria-labelledby="diaMedH">
     <span class="mbar__v">You pay everything</span>
   </div>
 </div>
-<p class="dia__sum">80 days &times; $217 = <strong>$17,360</strong> in coinsurance (80 &times; $222 = $17,760 in 2027)</p>
+<p class="dia__sum">80 days &times; $217 = <strong>$17,360</strong> in coinsurance (80 &times; $222 = $17,760 in 2027): this guide&rsquo;s arithmetic from Medicare.gov&rsquo;s daily rates</p>
 <ul class="dia__notes">
-  <li><strong>&ldquo;$0 coinsurance&rdquo; is not &ldquo;free&rdquo;.</strong> Days
-    1&ndash;20 carry no daily coinsurance on a covered stay, but the Part A
+  <li><strong>A $0 coinsurance band does not mean a free stay.</strong> Under
+    Original Medicare, days 1&ndash;20 carry no daily coinsurance on a covered stay, but the Part A
     deductible of <strong>$1,736</strong> may still apply for the benefit period
-    ($1,776 in 2027).
-    You do not pay it twice if the hospital stay already did.</li>
+    ($1,776 in 2027). You do not pay it twice: that deductible is not charged again
+    if you already paid it for a hospital stay in the same benefit period.
+    In a Medicare Advantage plan, Medicare.gov says, you may be charged
+    copayments during the first 20 days, so check with the plan.</li>
   <li>This applies only to a <strong>qualifying skilled</strong> stay. <strong>Usually</strong>
     that means a hospital stay of <strong>3 days in a row as an inpatient</strong>,
     counting from admission and not counting the discharge day, plus daily

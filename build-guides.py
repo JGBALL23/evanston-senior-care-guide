@@ -2473,9 +2473,10 @@ GUIDES = [
                 "during the hospital stay in the same benefit period, it is not charged "
                 "again for the skilled nursing stay.</p>",
                 "<p>Run the arithmetic before you rely on the 100 days. A full run of "
-                "days 21 to 100 is <strong>" + F["snf_total_80"] + " out of pocket</strong> in "
-                "2026 (80 &times; " + F["snf_coins_2027"] + " = " + F["snf_total_80_2027"] + " in 2027), "
-                "and coverage stops entirely at day 101.</p>",
+                "days 21 to 100 costs 80 &times; " + F["snf_coins"] + " = <strong>" + F["snf_total_80"] + " in daily "
+                "coinsurance</strong> in 2026 (80 &times; " + F["snf_coins_2027"] + " = " + F["snf_total_80_2027"] + " in 2027). "
+                "That is this guide&rsquo;s arithmetic from Medicare.gov&rsquo;s daily rates above, before any "
+                "Part A deductible still owed, and coverage stops entirely at day 101.</p>",
                 "<p>If your parent has a Medicare Advantage plan rather than Original "
                 "Medicare, the rules differ — some plans charge copayments during the "
                 "first 20 days. Ask the plan directly, in writing.</p>",
