@@ -13809,7 +13809,7 @@ GUIDES = [
                    "Department on Aging&rsquo;s Senior HelpLine is 1-800-252-8966."),
         "sources": srcs("idph_alz_plan", "idph_al_div", "medicare_nh_choosing_page",
                         "medicare_nh_checklist", "medicare_ltc_cov", "idoa_helpline",
-                        "idoa_alz_dementia", "idoa_aaa_list", "cms_guide", "cms_guide_faq"),
+                        "idoa_alz_dementia", "idoa_aaa_list", "cms_guide", "cms_guide_faq", "idoa_aps_reporting"),
         "body": [
             ("What memory care means under Illinois rules", [
                 "<p>IDPH&rsquo;s Alzheimer&rsquo;s plan for 2026 to 2029 describes "
@@ -13952,8 +13952,11 @@ GUIDES = [
                 "&ldquo;including care in a nursing home or in the community&rdquo;, "
                 "and that you may be eligible for long-term care through Medicaid if "
                 "you meet your state&rsquo;s eligibility requirements. So for "
-                "long-term memory care in a nursing home, the public payer is "
-                "Medicaid, for a resident who qualifies. The Supportive Living "
+                "long-term memory care in a nursing home, the public payer "
+                "Medicare.gov names is Medicaid, for a resident who qualifies; it "
+                "does not address VA benefits for a veteran, which "
+                '<a href="/guides/pay-for-memory-care-illinois/">how families pay '
+                "for memory care in Illinois</a> covers. The Supportive Living "
                 "Program is a Medicaid HCBS waiver, so it is the other setting where "
                 "public money can come in; IDPH&rsquo;s plan adds that &ldquo;The "
                 "resident is responsible for paying the cost of room and board to "
@@ -14005,9 +14008,11 @@ GUIDES = [
                 "who run dementia care programs. CMS says that &ldquo;As of July 2026, "
                 "patients living in a memory care unit are not eligible for "
                 "GUIDE.&rdquo; So GUIDE ends when a parent moves into a memory care "
-                "unit. Residents of assisted living and other residential care "
-                "communities are not eligible for GUIDE respite services, though CMS "
-                "says their caregivers are still eligible for GUIDE caregiver "
+                "unit. A parent in assisted living or another residential care "
+                "community can get most GUIDE services only if the community has an "
+                "approved partnership with a GUIDE participant (required since July "
+                "1, 2026), and even then is not eligible for GUIDE respite services, "
+                "though CMS says the caregiver is still eligible for GUIDE caregiver "
                 "education and support. For a parent at home, the services include "
                 "care navigation, 24/7 access to a support line, caregiver training "
                 "and education, and respite services up to $2,500 annually for "
@@ -14023,7 +14028,12 @@ GUIDES = [
                 "when an older parent needs help</a>. For a problem with a parent "
                 "who already lives in an assisted living establishment, IDPH&rsquo;s "
                 "Assisted Living page links its complaint form, in PDF and "
-                "online.</p>",
+                "online. For a parent in a nursing facility, the Department on "
+                "Aging gives the Illinois Department of Public Health&rsquo;s Nursing "
+                'Home Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                "for a parent in a Supportive Living Program setting, the Department "
+                "of Healthcare and Family Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>.</p>',
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>Memory care is one level of care among several. "
