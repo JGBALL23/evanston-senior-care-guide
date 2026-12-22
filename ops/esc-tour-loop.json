@@ -543,6 +543,60 @@
    "not_before_utc": "2026-12-23T21:00Z",
    "score": 9.0,
    "found_utc": "2026-12-21T21:03Z"
+  },
+  {
+   "id": "ACQ-1534",
+   "task": "Refresh PR #427: it now conflicts with main after package #460 merged (mergeable_state dirty, 22 Dec 20:44Z). In a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by running python build-guides.py, then the checks, then a push without force; a sources-list union in build-guides.py as ANNEX monitor d allows; any conflict in a sentence, figure, title or test goes under OUT in the next package.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:427",
+   "priority": 1,
+   "evidence": "gh api pulls/427 mergeable_state dirty at 2026-12-22T20:44Z after #460 merged 15:30Z",
+   "expected_tour_acquisition_value": "keeps a prepared page mergeable so the owner's yes publishes it without rework",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "PR #427 shows mergeable_state clean after a merge of origin/main pushed without force, or the source conflict is named for OUT in the next package",
+   "status": "ready",
+   "found_utc": "2026-12-22T20:43Z"
+  },
+  {
+   "id": "ACQ-1535",
+   "task": "Refresh PR #428: it now conflicts with main after package #460 merged (mergeable_state dirty, 22 Dec 20:44Z). In a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by running python build-guides.py, then the checks, then a push without force; a sources-list union in build-guides.py as ANNEX monitor d allows; any conflict in a sentence, figure, title or test goes under OUT in the next package.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:428",
+   "priority": 1,
+   "evidence": "gh api pulls/428 mergeable_state dirty at 2026-12-22T20:44Z after #460 merged 15:30Z",
+   "expected_tour_acquisition_value": "keeps a prepared page mergeable so the owner's yes publishes it without rework",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "PR #428 shows mergeable_state clean after a merge of origin/main pushed without force, or the source conflict is named for OUT in the next package",
+   "status": "ready",
+   "found_utc": "2026-12-22T20:43Z"
+  },
+  {
+   "id": "ACQ-1536",
+   "task": "After-merge of package #460 (merged 22 Dec 15:30Z, live 16:32Z per ops/live.json): confirm each PR it contained (450-459) shows merged on GitHub, remove them from the lanes' open_prs, clear controller/package batch (455) and accuracy (459), and curl one page the package added to confirm it is live.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "after-merge:460",
+   "priority": 1,
+   "evidence": "gh api pulls/460 merged_at 2026-12-22T15:30:29Z; ops/live.json main cec8264 published 16:32Z",
+   "expected_tour_acquisition_value": "keeps the work list true so no merged page is re-packaged",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "contained PRs confirmed merged and recorded; batch and accuracy cleared; one added page confirmed live",
+   "status": "ready",
+   "found_utc": "2026-12-22T20:43Z"
   }
  ],
  "completed": [
@@ -41174,12 +41228,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbdqfcnxitTR3vQ16g",
-   "utc": "2026-12-22T20:41Z",
+   "utc": "2026-12-22T20:43Z",
    "since_utc": "2026-12-22T20:41Z",
-   "stock_ready_start": 89
+   "stock_ready_start": 89,
+   "time_s": {
+    "monitor": 165
+   },
+   "mark_utc": "2026-12-22T20:43:45Z"
   },
   "monitor": {
-   "last_utc": "2026-12-22T08:57Z"
+   "last_utc": "2026-12-22T20:43Z"
   },
   "sessions": [
    {
@@ -51884,7 +51942,7 @@
    },
    "released_1220": "#444 (hello@ as the public contact in every page footer and on the sourcing page) left the excluded list at 2026-12-20T22:20Z: gates 1 (19:27Z), 2 (19:42Z) and 5 (17:35:47Z) of ops/operator/sender-transition.md are recorded as passed (owner_decisions 2026-12-20T16:43Z). It goes into the next cut (queue task with the key package-444-hello-20261220). #445 (the privacy notice's removal address; the audit's branch claude/privacy-contact-hello) is released by the same gates (owner_decisions 2026-12-20T17:32Z) but STAYS ON THE EXCLUDED LIST so that no cut carries it: the supervising session merges it as its own pull request right after the package of 21 Dec, in the same publish. #445's head is 963d312c since 2026-12-20T22:24Z: one commit of the supervising session, in which the dated note in the page's source says 'the earlier Gmail address' instead of spelling it; the visible notice is unchanged, staged/privacy.html and _dist/privacy.html are byte-identical and node test.js passes 838 of 838. A 'hold 445' of the owner, or #445 closed by him, before the day block of 21 Dec stops the merge.",
    "released_1221": "#445 (the privacy notice's removal address) was merged by the supervising session as its own pull request at 2026-12-21T15:21Z, right after package #449 (15:16Z); both are live since 15:34Z. It leaves the excluded list. No 'hold 445' was on record (owner_decisions read at 15:11Z and 15:20Z).",
-   "merged_utc": "2026-12-21T15:16Z"
+   "merged_utc": "2026-12-22T15:30Z"
   },
   "next_discovery": "Next due: lens operations discovery 16:32Z; ACQ-1509 and the verify email em-1228v01 when package #460 merges; next town page from 23 Dec 12:00Z (with its verify emails); reads on 24 Dec (PJ12 X02, PJ14, tue-gvnb-1222). Waiting on Joseph: lines A, C, D, F, G and the way of earning.",
   "addenda": [
@@ -52085,11 +52143,6 @@
     "plan_cooldown_hours": 12,
     "open_prs": [
      427,
-     453,
-     454,
-     456,
-     457,
-     458,
      465
     ],
     "owner_open": 7,
@@ -52109,9 +52162,7 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     460
-    ],
+    "open_prs": [],
     "owner_open": 1,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-22T01:00Z",
@@ -52155,7 +52206,6 @@
      436,
      437,
      438,
-     452,
      463,
      464
     ],
@@ -52176,9 +52226,6 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      307,
-     450,
-     451,
-     459,
      462
     ],
     "owner_open": 10,
@@ -52241,6 +52288,24 @@
    }
   ],
   "outcomes": [
+   {
+    "to": "2026-12-22",
+    "days": 7,
+    "days_with_rows": 7,
+    "qualified_visitors": 41,
+    "by_source": {
+     "facebook": 0,
+     "referral": 4,
+     "search": 3,
+     "other": 34
+    },
+    "inquiries": 0,
+    "tour_form_views": 2,
+    "org_replies_total": 49,
+    "placements_live_total": 2,
+    "tours_confirmed": "unverified",
+    "recorded_utc": "2026-12-22T20:43Z"
+   },
    {
     "to": "2026-12-21",
     "days": 7,

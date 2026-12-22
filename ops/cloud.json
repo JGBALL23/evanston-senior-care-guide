@@ -24,8 +24,8 @@
   ]
  },
  "metrics": {
-  "last_utc": "2026-12-22T08:58Z",
-  "window_utc": "2026-12-22T03:46Z/2026-12-22T08:57Z",
+  "last_utc": "2026-12-22T20:45Z",
+  "window_utc": "2026-12-22T08:58Z/2026-12-22T20:42Z",
   "note": "incremental since previous window; Netlify totals only (get-topk): referrers (a site's NAME only is kept, never the address of the page), urls_with_query (browser and text/plain), user_agent_categories; no request logs or request detail for visits, no client-address or country list (rule VISITORS' PRIVACY, as revised 16 Dec 2026)",
   "per_tag": {
    "fb-wil-1118": {
@@ -366,8 +366,8 @@
  "site": {
   "fail_count": 0,
   "down_since_utc": null,
-  "last_check_utc": "2026-12-22T08:58Z",
-  "last_check_method": "curl (cse_014eaiScRxKtagWVneCWFoBm): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF 200 (35526 bytes)"
+  "last_check_utc": "2026-12-22T20:45Z",
+  "last_check_method": "curl (cse_014eaiSbdqfcnxitTR3vQ16g): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF 200 (35526 bytes)"
  },
  "recovery": {
   "last_attempt_utc": "2026-11-18T01:39Z",
@@ -495,7 +495,6 @@
  },
  "demand_candidates": [],
  "log": [
-  "2026-12-16T22:54Z supervising session: MARKED TEST 22:53Z on the owner's word (tag test-do-not-count): the form saved and the notification arrived one second later. Not a visit, not a tour-form view, not a tour request: excluded (inquiries.excluded_tests, metrics.tour_path_read). Tour requests stay 0.",
   "2026-12-16T22:45Z supervising session: the 20:58Z alert INVESTIGATED on the owner's word (owner_decisions 2026-12-16T22:37Z): not a submission; the three files were fetched by the operator's live check (247 harness requests from 16:30Z); no request reached /api/plan-visit in 24 hours until two control requests of ours at 22:41Z (GET, 405) and 22:43Z (empty POST, 400), which are not submissions. A submission is a POST answered 200 there (metrics.tour_path_read).",
   "2026-12-16T22:05Z supervising session: CORRECTION of the 20:58Z monitor: no tour request. Its three submission beacons were the operator's live check (ESCG-harness, category other); the function plan-visit was not called in 24 hours. The day so far, browser class: 15 landed, 2 tour-form views, 1 assessment start. Beacon reads carry the browser filter from now (metrics.tour_path_read).",
   "2026-12-16T21:05Z worker monitor (cse_014eaiSfFcZNyfKjh2mYQXmG, totals only): site 200 x4; 14 visits (landed beacons) since 15:25Z; 1 checklist, 2 assessment starts, 3 tour-form views, 1 inquiry-submitted beacon with NO Gmail notification (ALERT: possible tour request, notification missing); 4 org replies; Search Console 16 Dec read: queries and pages stored; PRs 358-361 dirty (refresh tasks), merged numbers cleared from lanes",
@@ -554,7 +553,8 @@
   "2026-12-21T09:05Z worker monitor: site ok (4 checks 200); traffic 21:43-03:00 Chicago: 394 requests, 0 POST, ?ref=g-medicare 1, ?ref=g-family 1, beacons not separated; 0 tour requests (both mailboxes); 0 new org replies; merges: none (18 PRs open, unchanged); dirty: 429, 440 (recut tasks waiting); GSC payload read 16 Dec older than newest row (skipped)",
   "2026-12-21T21:05Z worker monitor: site ok (4 checks 200); traffic 03:05-14:57 Chicago: 2127 requests, 2 POST (scanner), hol-wil-1221 landed (up to 4 facebook visitors), google 18; 0 tour requests (both mailboxes); 4 org replies (regulator asks for PDF of guide; Elderwerks sends listing copy; 2 declines), 1 auto, 2 bounces; merges: package #449 with #443 #444 #446 #447 #448 and #445 merged 21 Dec 15:16-15:21Z, live 15:34Z (live.json); dirty: 384 433 435 436 437 438; GSC payload read 16 Dec older than newest row (skipped)",
   "2026-12-22T03:46Z worker monitor (night watch, cse_014eaiSbVpyGf5Z9WxhEDY7Y): site 4/4 ok; 644 requests since 20:57Z, 0 tour-form POST; tour requests 0; org replies: none new since 21:05Z (4 of 21 Dec already recorded), 2 bounces of 21 Dec 16:01-16:02Z recorded; PRs: 444/445/199 merged (package 449 already handled), 384/435/436 still dirty = the known build-guides.py source conflict (ACQ-1488/1490/1491, OUT in next package), no new refresh task; GSC payload read 2026-12-16T19:11Z already recorded (newest row 2026-12-19T15:31Z).",
-  "2026-12-22T08:58Z worker monitor (night watch, cse_014eaiScRxKtagWVneCWFoBm): site 4/4 ok; 380 requests since 03:46Z, 0 POST; tour requests 0 (both mailboxes); org replies: none new; PRs: no merges or closes (19 checked), 384/435/436 still dirty (known source conflict, already OUT); GSC payload read 2026-12-16T19:11Z already recorded (skipped)."
+  "2026-12-22T08:58Z worker monitor (night watch, cse_014eaiScRxKtagWVneCWFoBm): site 4/4 ok; 380 requests since 03:46Z, 0 POST; tour requests 0 (both mailboxes); org replies: none new; PRs: no merges or closes (19 checked), 384/435/436 still dirty (known source conflict, already OUT); GSC payload read 2026-12-16T19:11Z already recorded (skipped).",
+  "2026-12-22T20:45Z worker monitor (cse_014eaiSbdqfcnxitTR3vQ16g): site 4/4 ok; 1613 requests since 08:58Z, 0 tour-form POST; tour requests 0 (both mailboxes); org replies 2 new (funeral home, public housing senior services: invites resources) + 2 auto + 1 bounce; merges: package #460 with #450-#459 merged 22 Dec 15:30Z, live 16:32Z (live.json); dirty: 427 428 433 435 436 437 438 (427/428 new: refresh tasks); GSC payload read 2026-12-16T19:11Z already recorded (skipped)."
  ],
  "facebook_interruptions_past": [
   {
@@ -903,9 +903,23 @@
     "class": "senior-placement nonprofit (Elderwerks, #428)",
     "kind": "reply from a person, 14:48Z: sends its own description (listing copy); relates to decision E / PR #428",
     "priority": "relationship"
+   },
+   {
+    "sha256": "90232100b571f3f767c4546c4f64b77b2567779fc438f11c48f0f7a63a86c738",
+    "utc": "2026-12-22",
+    "class": "funeral home",
+    "kind": "reply from a person, 18:22Z: has Medicaid experience, will write back with an answer",
+    "priority": "relationship"
+   },
+   {
+    "sha256": "9291069787d19aa075ba8b79922e7557b4cf930dd8b860b8adf708b053ec42c9",
+    "utc": "2026-12-22",
+    "class": "public housing senior services (North Side)",
+    "kind": "reply from a person, 14:46Z: invites resources to be sent to that address to share with residents",
+    "priority": "relationship"
    }
   ],
-  "last_utc": "2026-12-22T03:46Z",
+  "last_utc": "2026-12-22T20:45Z",
   "note": "16 Dec 21:05Z worker: 5 messages from a person since the 09:13Z read (4 organisations; one thread new); counted as 4 replies (township thanks folded into its thread).",
   "inbox_check_utc": "2026-12-19T03:58Z",
   "inbox_check": "I01-I07 inspection 2026-12-01T16:45Z: all 13 outreach threads sent since 17 Nov read across every tab, spam and trash. Replies 0; bounces 0; spam empty; automatic replies 1 (Northwestern HR Benefits Well-being, 18 Nov, Personal tab, separate thread: answers within 2-3 business days and routes general wellbeing and caregiving questions to its AskHR desk). | 2026-12-03T16:43Z: in:inbox newer_than:3d: 0 tour inquiries; 2 automatic replies, separate threads, not counted as replies: HR Benefits Well-being auto-reply again (3 Dec), and Meals on Wheels Northeastern Illinois out-of-office saying the addressed staff member is no longer with the organization (3 Dec) = that outreach did not reach a reader; a different published address is needed before any follow-up. Hashes in auto_replies. | 2026-12-03T16:56Z F350: 23 sent threads since 17 Nov read by recipient kind: 19 general or role addresses, 3 named-staff addresses (all sent 18-25 Nov from the second identity, already in the ACQ-379 corrected-first-email set, no bounce or auto-reply from them), 1 role address that forwards to a departed staff member (MOW NEI, re-route em-1207m prepared). 2 self-tests to the guide's own address.",
@@ -1520,17 +1534,32 @@
     "tour_form_views": null,
     "tour_requests": 0,
     "note": "03:05-14:57 Chicago (cse_014eaiSedatC6KRT2vWyMZXp, Netlify totals): 2127 requests, 2 POST (both xmlrpc.php scanner probes, 404; 0 /api/plan-visit); external referrer google 18 requests, mail.google 9, m.facebook 5, facebook 2; hol-wil-1221 holiday post landed: 4 distinct facebook click ids (up to 4 genuine visitors), each followed by page requests; browser html: home 9, va-caregiver 6, ?pay=guide 2, ?ref=g-bap 1, ?ref=g-night 1, ?ref=fm-1208-19 2; 0 tour requests (both mailboxes). Genuine visitors and tour-path beacons not separated: null. | 14:57-21:44 Chicago (cse_014eaiSbVpyGf5Z9WxhEDY7Y, Netlify totals): 644 requests (browser 189, crawler 158, ai-agent 148, tooling 71, page-preview 68, other 10); 1 POST = scheduled function retention-daily, 0 /api/plan-visit; external referrer google 24 requests, no facebook referrer; tour requests 0 (Gmail). | 21:46 21 Dec-02:57 22 Dec Chicago (night watch cse_014eaiScRxKtagWVneCWFoBm, Netlify totals): 380 requests, all GET, 0 POST (0 tour-form submissions); external referrer google 21; top html page /guides/new-year-changes-older-parents-illinois/ 45 requests (not separated from bots); 0 tour requests in either mailbox. Genuine visitors not separated: null."
+   },
+   {
+    "date_chicago": "2026-12-22",
+    "genuine_visitors": null,
+    "by_source": {
+     "facebook": null,
+     "referral": null,
+     "search": null,
+     "other": null
+    },
+    "checklist_opens": null,
+    "assessment_starts": null,
+    "tour_form_views": null,
+    "tour_requests": 0,
+    "note": "02:58-14:42 Chicago (cse_014eaiSbdqfcnxitTR3vQ16g, Netlify totals): 1613 requests (other 343, crawler 324, browser 320, page-preview 235, ai-agent 206, tooling 185); 3 POST = 2 xmlrpc.php scanner probes (404) + 1 http root, 0 /api/plan-visit; external referrer google 11, mail.google 10; email ref tags landing: em-1222nm01, em-1222h01, em-1222h02, em-1208p21; ?ref=tue-gvnb-1222 2 browser html loads; browser html: home 16, va-caregiver 5, sourcing 4; package #460 live 16:32Z; 0 tour requests (both mailboxes). Genuine visitors and tour-path beacons not separated: null."
    }
   ],
   "totals": {
    "referral_emails_sent": 262,
-   "org_replies": 47,
+   "org_replies": 49,
    "placements_live": 2,
    "tours_confirmed": "unverified",
    "note_email_results": "Not a measurement of the channel (ESCG worker ACQ-379, 1 Dec 2026, ops/research/outreach-email-audit-2026-12-01.md): all 13 outreach emails sent 18-25 Nov showed a google.com/url redirect address as their visible link text, 9 of them came from a second Gmail identity with an unrelated display name, and the essay had an empty phone line. 0 replies and 0 visitors from emails that looked like spam say nothing about whether this channel works.",
-   "org_auto_replies": 13,
-   "bounces": 6,
-   "org_replies_note": "7 Dec 2026: 3 replies from a person recorded by the supervising session in state.json (replies_by_version: verify 2 of 10, own text 1 of 72) plus the 4th Ward office's 23:11Z reply recorded here; automatic replies not counted | 8 Dec 01:44Z worker: the three supervising-session replies (waste agency, state agency, state representative office) are now hashed in replies_alerted; the representative office wrote twice in one thread (counted once). Automatic replies 7 Dec: 3 (vacation notice, departed-staff notice at the meal provider again, a contact-form acknowledgement). | 8 Dec 21:59Z worker: home care agency reply to em-1201c (21:31Z, will share the guide) hashed; 9 total. | 2026-12-08 23:28Z worker: city 311 desk acknowledged the em-1207ve verify question (ticket routed to Health and Human Services, 3 business days) plus its automatic receipt: 2 automatic replies, not counted as replies; org_replies stays 9. | 2026-12-09 18:50Z worker: 5 replies from a person since the 15:30Z round, unrecorded until now: state representative office thanks (em-1209g01), park district yes to listing (em-1209w07), state SLP team confirms numbers (em-1207vj), state Home Care Ombudsman program confirms line (em-1207vi), 211 directory coordinator built a preliminary record (ls-1205a); 4 automatic replies; 1 bounce (domain not found). org_replies 14. | 2026-12-09T19:13Z worker: public library reply to em-1209w01 (18:31Z) declines listing, service limited to its own village's residents; not listed (the sentence was only to go on the page after a yes). org_replies 15. | 2026-12-09T22:13Z worker: 2 replies from a person not yet recorded: township supervisor declines listing its van (em-1209w02, 20:54Z; service limited to its own residents; the operator already answered at 22:11Z, clean); city 311 closed the em-1207ve verify ticket at 20:21Z with 'The information on the website is correct.' (General Assistance line on the who-to-call guide stands, still live). org_replies 17. | 2026-12-15T20:55Z worker: 3 replies from a person in sent threads (senior centre says the guide's caregiver-resource-center line is inaccurate and offers copy; retired men's club declines; 211 coordinator confirms the record); 2 bounces. org_replies 33. | 2026-12-16T21:05Z worker: 4 replies from a person (village confirms a line, state representative office explains priorities, township general assistance new thread plus thanks, city area agency on aging clarifies SHIP counselor scope). org_replies 37. | 2026-12-17T20:43Z worker: 2 replies from a person (library declines with the opt-out word; law firm thanks and has bookmarked the page). org_replies 40. | 2026-12-18T20:31Z worker: library reply of 18 Dec 15:00Z hashed (the 01:00Z elder-law reply was counted earlier). org_replies 42. | 2026-12-21T21:05Z worker: 4 replies from a person (insurance regulator asks for a PDF copy of the guide; Elderwerks sends its listing description; neighbourhood association and lifelong-learning institute decline); 1 automatic reply (employer HR holiday closure); 2 bounces (one blocked, one address not found). org_replies 47.",
+   "org_auto_replies": 15,
+   "bounces": 7,
+   "org_replies_note": "7 Dec 2026: 3 replies from a person recorded by the supervising session in state.json (replies_by_version: verify 2 of 10, own text 1 of 72) plus the 4th Ward office's 23:11Z reply recorded here; automatic replies not counted | 8 Dec 01:44Z worker: the three supervising-session replies (waste agency, state agency, state representative office) are now hashed in replies_alerted; the representative office wrote twice in one thread (counted once). Automatic replies 7 Dec: 3 (vacation notice, departed-staff notice at the meal provider again, a contact-form acknowledgement). | 8 Dec 21:59Z worker: home care agency reply to em-1201c (21:31Z, will share the guide) hashed; 9 total. | 2026-12-08 23:28Z worker: city 311 desk acknowledged the em-1207ve verify question (ticket routed to Health and Human Services, 3 business days) plus its automatic receipt: 2 automatic replies, not counted as replies; org_replies stays 9. | 2026-12-09 18:50Z worker: 5 replies from a person since the 15:30Z round, unrecorded until now: state representative office thanks (em-1209g01), park district yes to listing (em-1209w07), state SLP team confirms numbers (em-1207vj), state Home Care Ombudsman program confirms line (em-1207vi), 211 directory coordinator built a preliminary record (ls-1205a); 4 automatic replies; 1 bounce (domain not found). org_replies 14. | 2026-12-09T19:13Z worker: public library reply to em-1209w01 (18:31Z) declines listing, service limited to its own village's residents; not listed (the sentence was only to go on the page after a yes). org_replies 15. | 2026-12-09T22:13Z worker: 2 replies from a person not yet recorded: township supervisor declines listing its van (em-1209w02, 20:54Z; service limited to its own residents; the operator already answered at 22:11Z, clean); city 311 closed the em-1207ve verify ticket at 20:21Z with 'The information on the website is correct.' (General Assistance line on the who-to-call guide stands, still live). org_replies 17. | 2026-12-15T20:55Z worker: 3 replies from a person in sent threads (senior centre says the guide's caregiver-resource-center line is inaccurate and offers copy; retired men's club declines; 211 coordinator confirms the record); 2 bounces. org_replies 33. | 2026-12-16T21:05Z worker: 4 replies from a person (village confirms a line, state representative office explains priorities, township general assistance new thread plus thanks, city area agency on aging clarifies SHIP counselor scope). org_replies 37. | 2026-12-17T20:43Z worker: 2 replies from a person (library declines with the opt-out word; law firm thanks and has bookmarked the page). org_replies 40. | 2026-12-18T20:31Z worker: library reply of 18 Dec 15:00Z hashed (the 01:00Z elder-law reply was counted earlier). org_replies 42. | 2026-12-21T21:05Z worker: 4 replies from a person (insurance regulator asks for a PDF copy of the guide; Elderwerks sends its listing description; neighbourhood association and lifelong-learning institute decline); 1 automatic reply (employer HR holiday closure); 2 bounces (one blocked, one address not found). org_replies 47. | 2026-12-22T20:45Z worker: 2 replies from a person (funeral home will answer the Medicaid pre-planning question; public housing senior services invites resources to share with residents); 2 automatic replies (holiday out-of-office); 1 bounce (address not found). org_replies 49.",
    "placements_live_note": "14 Dec 2026: 2, both read that day (State representative office page by curl: credit and link; 2-1-1 Metro Chicago record 98001918 by its public API: tagged link present). Was 0 from the 27 Nov check."
   },
   "search_console": [
