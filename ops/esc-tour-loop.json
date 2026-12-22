@@ -570,10 +570,11 @@
    "priority": 1,
    "evidence": "22 Dec 2026 evening package cut (#467): test_who_to_call_pdf.py exit 1 on origin/claude/elderwerks-listing-recut-20261222 alone; main and the other five branches pass.",
    "expected_tour_acquisition_value": "The listing the organisation asked for goes live in the next package instead of waiting again.",
-   "executor": "worker",
+   "executor": "supervising session (choose a, b or c); then the worker re-cuts #461 on main after #467 merges",
    "done_when": "#461's branch passes every suite on current main and its fix has been read by the independent reader.",
-   "status": "ready",
-   "found_utc": "2026-12-22T23:23Z"
+   "status": "blocked",
+   "found_utc": "2026-12-22T23:23Z",
+   "blocked_reason": "22 Dec 2026, 23:3xZ (cse_014eaiSbhQjGNVo46TjXkqGk): the Evanston printable sheet is full. With the Elderwerks row added (heading, one row, one source), its content measures about 1,085 to 1,101 px against 975 px of printable height; main's sheet measures 976. The PDF then runs to 2 pages, which fails both test_who_to_call_pdf ('exactly one page') and check-guides.js ('a real one-page US Letter PDF'). The sheet's lead also says 'Public offices that handle each situation', and Elderwerks is not a public office. Each way to fit it is a design or test choice, not a correction: (a) a second page (re-pins two one-page assertions); (b) smaller type across a sheet printed for older readers; (c) leave the sheet as the list of public offices and pin the page/sheet number comparison to skip the guide's 'Help choosing senior housing' section, with a dated comment, which narrows a check and so is not the worker's to do. Recommendation: (c), named under 'Tests changed' so his merge approves it. Second, separate finding: #461 and #466 both re-pin the same Skokie footnote assertion in check-guides.js (North Shore Senior Center plus Elderwerks, versus North Shore Senior Center plus IDPH). Once #467 merges, #461 must be cut again on main with the Skokie footnote naming all three exceptions. Nothing was pushed to #461's branch."
   }
  ],
  "completed": [
@@ -41409,16 +41410,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbhQjGNVo46TjXkqGk",
-   "utc": "2026-12-22T23:23Z",
+   "utc": "2026-12-22T23:25Z",
    "since_utc": "2026-12-22T23:11Z",
    "stock_ready_start": 91,
    "deliverables": [
     "publish_pr:PR #467"
    ],
    "time_s": {
-    "tasks": 754
+    "tasks": 875
    },
-   "mark_utc": "2026-12-22T23:23:34Z"
+   "mark_utc": "2026-12-22T23:25:35Z"
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
