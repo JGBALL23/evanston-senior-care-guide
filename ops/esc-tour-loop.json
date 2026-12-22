@@ -583,24 +583,6 @@
    "priority": 2,
    "found_utc": "2026-12-22T00:54Z",
    "waiting_for": "PR #455 merged and /guides/memory-care-evanston/ live (200)"
-  },
-  {
-   "id": "ACQ-1516",
-   "task": "Verify the corrections to lake-forest-who-to-call (commit 196b5624 on claude/lake-forest-who-to-call)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:lake-forest-who-to-call:196b5624",
-   "priority": 1,
-   "evidence": "packet ops/reviews/lake-forest-who-to-call.md; corrections commit 196b5624",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-22T12:45Z"
   }
  ],
  "completed": [
@@ -39611,6 +39593,31 @@
    },
    "done_utc": "2026-12-22T12:45Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1516",
+   "task": "Verify the corrections to lake-forest-who-to-call (commit 196b5624 on claude/lake-forest-who-to-call)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:lake-forest-who-to-call:196b5624",
+   "priority": 1,
+   "evidence": "packet ops/reviews/lake-forest-who-to-call.md; corrections commit 196b5624",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-22T12:45Z",
+   "result": "Second independent reader checked every sentence commit 196b5624 changed in lake-forest-who-to-call: 14/14 quotations found, all pages readable, taxi-coupon scope defect closed, additions match sources; 'Corrections verified'. Further additions (Moraine wheelchair caregiver rule, Going Places rider rules and non-medical trips, Dickinson Hall scholarships, assisted-living line) left for a later round.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/lake-forest-who-to-call.md"
+   },
+   "done_utc": "2026-12-22T12:47Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -39621,7 +39628,7 @@
   "picked": "none",
   "why": "Worked: night-watch monitor (site ok, 0 tour requests, no new replies, no merges); stopped: outside operating window; resume: window opens 2026-12-22T12:00Z"
  },
- "last_verified_action": "ACQ-1515 done 2026-12-22T12:45Z: Independent reader reviewed lake-forest-who-to-call at 032e764: 13/13 quotations found, 28 claims scope-checked, 1 scope defect (taxi coupon), 1 correction; ve…",
+ "last_verified_action": "ACQ-1516 done 2026-12-22T12:47Z: Second independent reader checked every sentence commit 196b5624 changed in lake-forest-who-to-call: 14/14 quotations found, all pages readable, taxi-coupon sc…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -40698,16 +40705,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbV74MPG5gqFbhNpmJ",
-   "utc": "2026-12-22T12:45Z",
+   "utc": "2026-12-22T12:47Z",
    "since_utc": "2026-12-22T12:11Z",
    "stock_ready_start": 138,
-   "productive_min": 18,
+   "productive_min": 21,
    "time_s": {
     "planning": 202,
     "lab": 615,
-    "tasks": 1261
+    "tasks": 1382
    },
-   "mark_utc": "2026-12-22T12:45:38Z",
+   "mark_utc": "2026-12-22T12:47:39Z",
    "deliverables": [
     "research:investigate-unexplored-channels (play)",
     "review_packet:ops/reviews/des-plaines-who-to-call.md",
@@ -40715,7 +40722,8 @@
     "guide:PR #456 (claude/des-plaines-who-to-call 360c279)",
     "review_packet:ops/reviews/highland-park-who-to-call.md",
     "verification:ops/reviews/highland-park-who-to-call.md",
-    "review_packet:ops/reviews/lake-forest-who-to-call.md"
+    "review_packet:ops/reviews/lake-forest-who-to-call.md",
+    "verification:ops/reviews/lake-forest-who-to-call.md"
    ]
   },
   "monitor": {
@@ -51332,9 +51340,10 @@
      453,
      454,
      456,
-     457
+     457,
+     458
     ],
-    "owner_open": 5,
+    "owner_open": 6,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-22T03:12Z",
     "last_plan_result": "Ledger TOWN-PAGES next step: Des Plaines from the 21 Dec source pack; owner's three-guides-a-day limit used for 21 Dec Chicago, so queued ACQ-1510 with not_before 22 Dec 13:15Z (after the 06:00 Chicago slot and the drafts window). No other build candidate: Winnetka source refused (403); home-care s…",
