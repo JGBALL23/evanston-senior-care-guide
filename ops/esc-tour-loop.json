@@ -583,6 +583,24 @@
    "priority": 2,
    "found_utc": "2026-12-22T00:54Z",
    "waiting_for": "PR #455 merged and /guides/memory-care-evanston/ live (200)"
+  },
+  {
+   "id": "ACQ-1513",
+   "task": "Review highland-park-who-to-call under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:highland-park-who-to-call",
+   "priority": 1,
+   "evidence": "build commit d942754 on claude/highland-park-who-to-call (play TOWN-PAGES, cse_014eaiSbV74MPG5gqFbhNpmJ)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/highland-park-who-to-call.md with its counts and verdict",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "ready",
+   "found_utc": "2026-12-22T12:34Z"
   }
  ],
  "completed": [
@@ -40605,7 +40623,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbV74MPG5gqFbhNpmJ",
-   "utc": "2026-12-22T12:31Z",
+   "utc": "2026-12-22T12:34Z",
    "since_utc": "2026-12-22T12:11Z",
    "stock_ready_start": 138,
    "productive_min": 8,
@@ -40620,7 +40638,11 @@
     "review_packet:ops/reviews/des-plaines-who-to-call.md",
     "verification:ops/reviews/des-plaines-who-to-call.md",
     "guide:PR #456 (claude/des-plaines-who-to-call 360c279)"
-   ]
+   ],
+   "current": {
+    "what": "play:TOWN-PAGES",
+    "since_utc": "2026-12-22T12:31Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
