@@ -40528,9 +40528,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeHhYcwQ23RrVshVJk",
-   "utc": "2026-12-22T01:26Z",
+   "utc": "2026-12-22T01:32Z",
    "since_utc": "2026-12-22T01:26Z",
-   "stock_ready_start": 136
+   "stock_ready_start": 136,
+   "productive_min": 1,
+   "time_s": {
+    "planning": 183
+   },
+   "mark_utc": "2026-12-22T01:29:03Z",
+   "current": {
+    "what": "investigate:new-distribution",
+    "since_utc": "2026-12-22T01:32Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
@@ -51220,9 +51229,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-22T00:54Z",
-    "last_plan_result": "Looked at: payload GSC (16 Nov-13 Dec), ledger plays, open queue. Passed: a launch post for the memory-care page once #455 merges (waits on the merge). Not added: more first-email stock for 24 Dec (Christmas Eve; EMAIL-VERIFY-LINE pool 0; 33 drafts released today cover 23 Dec); hospital pages wait …",
-    "last_plan_run": "cse_014eaiSdcfnUgVaqhobAmiY4"
+    "last_planned_utc": "2026-12-22T01:29Z",
+    "last_plan_result": "Post slots stocked: 35 post_text items ready in growth.json covering every open group slot to early January (Tuesday ad Glenview-Northbrook 22 Dec, Winnetka 29 Dec, North Shore 26 Dec, Lake Forest 27 Dec/3 Jan, Wilmette 28 Dec/4 Jan, Rogers Park 30 Dec, unassigned January slots); ACQ-1509 waits for…",
+    "last_plan_run": "cse_014eaiSeHhYcwQ23RrVshVJk"
    },
    {
     "id": "partnerships",
@@ -51238,9 +51247,9 @@
     ],
     "owner_open": 3,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-21T23:13Z",
-    "last_plan_result": "Ranked first by 28-day outcomes (47 org replies). Map ACT items D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry are all already worked and waiting on replies (kill/read dates set); who-to-call pool 0 (Niles page adds 0, all four domains known); stock classes nearly all marke…",
-    "last_plan_run": "cse_014eaiSc9RADPHUfVsnu6i2D"
+    "last_planned_utc": "2026-12-22T01:29Z",
+    "last_plan_result": "Map ACT items D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry and R14 date from 3-17 Dec and are prepared (stock); 86 email drafts and 48 follow-ups ready in growth.json; every stock class is marked used-up (gave nothing) since 13-18 Dec; line E (#428 listing) waits on the o…",
+    "last_plan_run": "cse_014eaiSeHhYcwQ23RrVshVJk"
    }
   ],
   "outcomes": [
@@ -51665,6 +51674,8 @@
    }
   ],
   "log": [
+   "2026-12-22T01:29Z partnerships +0: Map ACT items D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry and R14 date from 3-17 Dec and are prepared (stock); 86 email drafts and …",
+   "2026-12-22T01:29Z distribution +0: Post slots stocked: 35 post_text items ready in growth.json covering every open group slot to early January (Tuesday ad Glenview-Northbrook 22 Dec, Winnetka 29…",
    "2026-12-22T01:00Z demand +0: 22 Dec 01:0xZ: newest Search Console read still 19 Dec (already placed in decision-search-map.md); drafts has no draft without a packet; the next build is the …",
    "2026-12-22T01:00Z publish +0: 22 Dec 01:0xZ: publish-ready sweep of this session: memory-care-evanston is in #455 cut from current drafts 2822b19; idph-list in #384 (line D). Nothing else o…",
    "2026-12-22T00:57Z conversion +0: 22 Dec 01:0xZ: 28-day read unchanged (6 tour-form views, 5 assessment starts, 0 inquiries, last monitor 20:58Z); form and assessment held by the owner's word o…",
@@ -51702,9 +51713,7 @@
    "2026-12-21T16:32Z search +0: Looked at the routine-fire GSC payload (read 16 Dec, period 16 Nov-13 Dec), already worked by ACQ-1258 (17 Dec) and superseded by the 19 Dec read; the queue's …",
    "2026-12-21T15:58Z search +0: 21 Dec 16:1xZ: newest Search Console reads are 19 and 20 Dec (chrome, on file); the routine payload carries the 16 Dec Make read already used (X04/X05 read 17 …",
    "2026-12-21T15:58Z distribution +0: 21 Dec 16:1xZ: read outcomes --days 28 (distribution 27 genuine visitors, best lane), queue (ACQ-848 after-holiday post slots waits on the supervising session'…",
-   "2026-12-21T14:58Z partnerships +1: 21 Dec 15:0xZ: new evidence after the 14:27Z pass: the Elderwerks listing thread got the organisation's own description and phone line at 14:48Z (Gmail, domain…",
-   "2026-12-21T14:27Z distribution +0: Read distribution map items (2 act, 6 watch), ACQ-848 waiting on the supervising session's PJ03 yield verdict, ledger FB-LINK-POSTS exhausted-market (5 visits …",
-   "2026-12-21T14:27Z partnerships +0: Read the 4 partnerships ACT map items (D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry: handoffs prepared 3-4 Dec), ledger EMAIL-OFFER …"
+   "2026-12-21T14:58Z partnerships +1: 21 Dec 15:0xZ: new evidence after the 14:27Z pass: the Elderwerks listing thread got the organisation's own description and phone line at 14:48Z (Gmail, domain…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -51719,9 +51728,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-21T13:44Z",
-    "next_check_utc": "2026-12-22T01:44Z",
-    "last_result": "Evidence unchanged: newest Search Console read 19 Dec (swept), the fire payload carries the 16 Dec read (swept); DEMAND.md on drafts fe57760 has no open topic (renter's lease built as #447, in today's package). No new candidate with new evidence.",
+    "last_checked_utc": "2026-12-22T01:28Z",
+    "next_check_utc": "2026-12-22T13:28Z",
+    "last_result": "No new evidence since 13:44Z: the fire payload carries the 16 Dec Search Console read (swept); DEMAND.md Open on drafts 2822b19 empty. Local decision queries in that read are each answered by a page live, on drafts or in an open PR: memory/dementia/alzheimer's care evanston (memory-care-evanston, P…",
     "last_added": 0
    },
    {
@@ -51764,9 +51773,9 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-21T13:44Z",
-    "next_check_utc": "2026-12-22T01:44Z",
-    "last_result": "main still d8b03b67 (13:40Z): no guide changed on main since the 20 Dec sweep checked all 36 guides #442 changed; the new pages in today's package were each read by an independent reader before (packets for #446, #447, #429, #440; #443 verified ACQ-1454). Nothing to audit anew.",
+    "last_checked_utc": "2026-12-22T01:28Z",
+    "next_check_utc": "2026-12-22T13:28Z",
+    "last_result": "main moved d8b03b67 -> da6ff655 (package 21 Dec #449 and #445 merged 15:16-15:21Z). 134 files changed; 129 guides only the footer mail address. Content changed in 5 live guides: quotecheck on main today: northbrook-who-to-call 22/22, parent-home-alone-winter-heat-illinois 12/12, parent-lease-moving…",
     "last_added": 0
    },
    {
@@ -51923,6 +51932,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-22T01:28Z asset-gaps +0: No new evidence since 13:44Z: the fire payload carries the 16 Dec Search Console read (swept); DEMAND.md Open on drafts 2822b19 empty. Local decision queries i…",
+   "2026-12-22T01:28Z live-accuracy +0: main moved d8b03b67 -> da6ff655 (package 21 Dec #449 and #445 merged 15:16-15:21Z). 134 files changed; 129 guides only the footer mail address. Content changed…",
    "2026-12-22T00:57Z publish-ready +0: memory-care-evanston is in open batch #455, cut 00:53Z from drafts 2822b19 (current drafts head; no change since); idph-list stays in #384 for line D. No batch…",
    "2026-12-22T00:57Z draft-review +0: drafts 2822b19 vs main: only new guide is memory-care-evanston (packet ops/reviews/memory-care-evanston-local.md, corrections ACQ-1501/1507); idph-list in #384…",
    "2026-12-21T23:12Z channel-yield +0: Read cloud.json metrics.per_tag (29 tags) and outcomes for 15-21 Dec: 50 qualified visitors, 2 tour-form views, 0 inquiries. Best tag: hol-wil-1221 (holiday gr…",
@@ -51980,9 +51991,7 @@
    "2026-12-18T00:57Z draft-review +0: 18 Dec 2026: drafts vs main slugs: 1 drafts-only page (licensed-assisted-living-near-evanston-idph-list); it has a packet with counts line, verdict publish-rea…",
    "2026-12-17T23:27Z channel-yield +0: Read 17 Dec 23:4xZ: cloud.json scoreboard 11-17 Dec (12 Dec unread) and attribution_read.py; state.json posting_cap and actions; growth.json ready; NEXT.md s1.…",
    "2026-12-17T19:03Z search-console +0: 17 Dec 19:1xZ: no Search Console read newer than Make's of 16 Dec 19:11Z (period 16 Nov-13 Dec), which lens search-demand used on 16 Dec and lens assets reused…",
-   "2026-12-17T18:59Z operator-next +0: 17 Dec 19:3xZ: Thu 17 Dec block shipped in full (51 in growth.json, supervising session's RESULT). NEXT.md section 2 now opens with the Fri 18 Dec list in send…",
-   "2026-12-17T15:06Z demand-questions +0: 17 Dec: DEMAND.md Open has 2 worker topics (room for 1). Read Search Console queries of 16 Dec (40 rows): all map to existing guides or pending PRs (Medicare/A…",
-   "2026-12-17T14:34Z live-accuracy +0: 17 Dec 14:3xZ: main is unchanged (4643afd) since this angle's quotecheck --all earlier today, whose findings are queued (ACQ-1263). This session also checked t…"
+   "2026-12-17T18:59Z operator-next +0: 17 Dec 19:3xZ: Thu 17 Dec block shipped in full (51 in growth.json, supervising session's RESULT). NEXT.md section 2 now opens with the Fri 18 Dec list in send…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
