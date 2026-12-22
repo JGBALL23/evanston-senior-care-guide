@@ -40974,19 +40974,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdi7DEt7W751bcMDEh",
-   "utc": "2026-12-22T17:08Z",
+   "utc": "2026-12-22T17:09Z",
    "since_utc": "2026-12-22T16:56Z",
    "stock_ready_start": 135,
    "deliverables": [
     "correction:claude/accuracy-20261222 5565066",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-    "pr:462"
+    "pr:462",
+    "lab:operations built packet:ops/tools/site-commit-guard.sh"
    ],
    "time_s": {
-    "tasks": 747
+    "tasks": 747,
+    "lab": 75
    },
-   "mark_utc": "2026-12-22T17:08:27Z",
+   "mark_utc": "2026-12-22T17:09:42Z",
    "productive_min": 5
   },
   "monitor": {
@@ -73156,10 +73158,10 @@
      "marker": null
     },
     "operations": {
-     "last_utc": "2026-12-21T16:32Z",
-     "run": "cse_014eaiSarqVEkjC9Gfk32HWw",
+     "last_utc": "2026-12-22T17:09Z",
+     "run": "cse_014eaiSdi7DEt7W751bcMDEh",
      "project": null,
-     "result": "Lens operations, 21 Dec 2026. Sources opened this session: python3 ops/loopctl.py efficiency (20-21 Dec), ops/growth.json ready items, ops/state.json outreach.closed_addresses_sha256, ops/operator/addrcheck.py, planner/stock/how. Yesterday's change: no planner/improve change was under test for this lens in the efficiency output; nothing to keep or undo. Costliest habit found: the duplicate check of stock items relied on domain_sha256, which on shared mail domains held the hash of the organisation's website domain in 8 ready items, so a second email to one club's mailbox reached the operator's…",
+     "result": "Lens operations, 22 Dec. Yesterday's numbers (efficiency, 24 h): 28 sessions, median 5 minutes, 26 closed no-worthwhile-work. The 21 Dec change under test is the supervisor's, not mine to judge; I give no verdict on it. Rework this session: (1) check-citations.sh ran in the background while I committed, so its temporary .ilga-bundle.pem went into the PR commit and the independent reader had to flag it. (2) Two of three reader rounds reopened a sentence next to the one I had changed (payer scope within the same diagram item). What I built: ops/tools/site-commit-guard.sh, which refuses a commit…",
      "marker": null
     },
     "model": {
@@ -73171,6 +73173,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-22T17:09Z",
+     "run": "cse_014eaiSdi7DEt7W751bcMDEh",
+     "lens": "operations",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/tools/site-commit-guard.sh"
+     ],
+     "beyond_cadence": false,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lens operations, 22 Dec. Yesterday's numbers (efficiency, 24 h): 28 sessions, median 5 minutes, 26 closed no-worthwhile-work. The 21 Dec change under test is the supervisor's, not mine to judge; I give no verdict on it. Rework this session: (1) check-citations.sh ran in the background while I committed, so its temporary .ilga-bundle.pem went into the PR commit and the independent reader had to flag it. (2) Two of three reader rounds reopened a sentence next to the one I had changed (payer scope within the same diagram item). What I built: ops/tools/site-commit-guard.sh, which refuses a commit while check-citations.sh runs or a path outside the files a guide change may touch is present (tested: ok on a clean tree, exit 1 with the stray file). I also added a method line on rewriting the whole list item that holds a payer rule. Number it should move: reader rounds per accuracy correction (3 this session) and stray files in PRs (1)."
+    },
     {
      "utc": "2026-12-22T16:04Z",
      "run": "cse_014eaiSfBVGQLrBbYDcqy2XX",
@@ -73898,20 +73914,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lab look 19 Dec 2026 (late evening), lens seekers (question of my own on who arrives; the old lens visitors is retired), cse_014eaiSdfhbCxpnsjFD6WHRx. Question of my own: did anything change in who arrives that opens new work? READ THIS SESSION: outcomes --days 7 (13-19 Dec: 53 qualified, of which other 36, search 7, referral 6, facebook 4; 2 tour-form views, 1 assessment start, 0 inquiries; previous week 14); scoreboard daily rows 11-19 Dec and scoreboard/note; Search Console pages table of the 19 Dec read (20 Nov-17 Dec; 5,720 impressions, 30 clicks); project_discovery state (all 17 other lenses looked at today between 14:35Z and 22:13Z, none found a project); ledger (28 entries); decision-search map of 19 Dec; ACQ-1399 waiting reason. FINDINGS: (1) The 14 -> 53 jump is mostly the method break of 16 Dec (rows count VISITS from Netlify totals since then, scoreboard/note says the series breaks there): 36 of 53 are direct with no referrer, and the 19 Dec pass shows 327 no-referrer browser requests. outcomes prints the two weeks side by side without that caveat, so a reader can take it for growth. Not a project; named for the supervising session (helper output) and to be read as an estimate in any report. (2) Search: the near-page-one pages without clicks (unsafe-driving 5.9, bed-hold 6.6, come-and-go 7.7) were already worked 16-18 Dec and wait on the 23/30 Dec reads. (3) Local demand (302 impressions) is 141 blocked on owner line D, 48 on the same question, the rest measured or waiting on host pages a cloud session cannot read. VERDICT: no project; nothing here can be built without new evidence (23 Dec Search Console read) or an owner answer (line D)."
-    },
-    {
-     "utc": "2026-12-19T22:13Z",
-     "run": "cse_014eaiSaVqvvNaxMTe13oqU1",
-     "lens": "assumptions",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": false,
-     "result": "Lens assumptions. Took the assumption behind the open RULE PROPOSAL of 19 Dec (short sessions are caused by the stock start reason), because its failure decides whether the owner's board acts on it. Would show it false: an off-schedule start whose previous close listed other eligible work than stock and plan. Looked: controller/sessions, 80 records 16-19 Dec, and the eligible computation in ops/loopctl.py. Result: false at 35 of 35 off-schedule starts (lab and backlog discovery eligible too). Decision: change: the proposal as written has no effect; recommendation on the board is no; assumption 21 added to GROWTH-LOOP. No new project: the remaining question (lab empty-streak rest) is a governing rule for the owner."
     }
    ],
    "lenses": [
@@ -74062,9 +74064,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
+    "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-22T16:04Z",
+    "last_utc": "2026-12-22T17:09Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -76499,16 +76501,6 @@
    },
    "methods": [
     {
-     "utc": "2026-12-12T19:42Z",
-     "run": "supervisor",
-     "text": "An independent reader gets only the page and its sources and returns numbered findings (sentence, source, defect); it does not rewrite. One verify pass per round, as rule RECORDS says."
-    },
-    {
-     "utc": "2026-12-12T19:42Z",
-     "run": "supervisor",
-     "text": "First reads by sub-agents run on the smaller model where your Agent tool lets you choose one; judging, writing and the re-read of every fact you use stay with you."
-    },
-    {
      "utc": "2026-12-13T05:09Z",
      "run": "cse_014eaiSbqLyhRzJdp1xNgPcd",
      "text": "When a lab sprint is due, skip reading fallback.recent and the lens evidence it will not use; read fields with python -c, and run a second status only when work changed (second status was 11,039 vs 26,439 characters on 13 Dec)."
@@ -76562,6 +76554,11 @@
      "utc": "2026-12-19T19:05Z",
      "run": "cse_014eaiSePdF7ueLrr3eM1J2G",
      "text": "DECISION-SEARCH MAP: at every new Search Console read, re-place every query naming a town in ops/research/decision-search-map.md (care type, impressions, position, answering page, what it lacks, open work) and re-rank the first ten gaps; a search or build lane pass with no other new evidence works the top gap that needs no owner decision."
+    },
+    {
+     "utc": "2026-12-22T17:09Z",
+     "run": "cse_014eaiSdi7DEt7W751bcMDEh",
+     "text": "Before git add -A in a site clone run bash ops/tools/site-commit-guard.sh <clone> (stray .ilga-bundle.pem reached PR 462 on 22 Dec). In an accuracy fix rewrite the whole item holding a payer rule: 2 of 3 reader rounds reopened a neighbour."
     }
    ],
    "log": [
@@ -79269,5 +79266,5 @@
   },
   "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026."
  },
- "next_discovery": "From 23 Dec 06:00 Chicago: TOWN-PAGES (Deerfield and the next towns) with verify-our-line emails from their new organisations; 23 Dec Search Console read; 24 Dec +48 h post reads. PR #461 (Elderwerks listing re-cut) goes into the 23 Dec package; #428 stays excluded. The memory-care post P-MC-EV-LAUNCH waits for the first open Evanston-area slot. Waiting on Joseph: lines A, C, D, F, MODEL, paid local search, the five larger Facebook groups."
+ "next_discovery": "From 23 Dec 06:00 Chicago: TOWN-PAGES (Deerfield and the next towns) with verify-our-line emails from their new organisations, which fill the 28 Dec stock; next Search Console read. PR #462 (Medicare guide accuracy, verified) waits for the next daily cut; the owner lines (D, C, F, MODEL, NEXTDOOR, LOCAL-PRESS, paid search) still hold the decision-stage plays."
 }
