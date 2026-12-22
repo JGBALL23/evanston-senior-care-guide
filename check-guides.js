@@ -310,6 +310,18 @@ const OWN_SERVICE_SOURCES = {
   // request; drop this entry and the commit that adds the paragraph to leave
   // it out.
   "parent-belongings-moving-assisted-living-evanston": ["swalco.org/"],
+  // Caregiver support groups near Evanston (ESCG worker ACQ-1399, 22 Dec 2026),
+  // under the owner's rule of 15 Dec 2026 (an organisation's own site for its
+  // own services): the Alzheimer's Association's Helpline page and its own
+  // Community Resource Finder listing of the group it runs at the Evanston
+  // Public Library; the library's own event listing of its memory cafe; the
+  // Mesulam Institute's own support-groups page. Schedules, places, fees and
+  // contacts only, never a medical statement. Named under 'Tests changed' in
+  // its review pull request; drop this entry and the guide to leave it out.
+  "caregiver-support-groups-evanston": ["alz.org/help-support/",
+    "communityresourcefinder.org/ResourceView/Index",
+    "evanstonlibrary.bibliocommons.com/v2/events",
+    "brain.northwestern.edu/care-and-support/"],
 };
 function isOwnServiceSource(slug, href) {
   const m = /^https?:\/\/([^/"?#]+)(\/[^"?#]*)?/.exec(String(href).replace(/^href="/, ""));
