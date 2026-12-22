@@ -40532,11 +40532,15 @@
    "since_utc": "2026-12-22T00:56Z",
    "stock_ready_start": 136,
    "time_s": {
-    "planning": 88,
+    "planning": 111,
     "lab": 147
    },
-   "mark_utc": "2026-12-22T00:59:55Z",
-   "productive_min": 2
+   "mark_utc": "2026-12-22T01:00:18Z",
+   "productive_min": 2,
+   "current": {
+    "what": "plan:demand",
+    "since_utc": "2026-12-22T01:00Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
@@ -51126,11 +51130,11 @@
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-21T21:58Z",
-    "last_plan_result": "21 Dec 22:10Z: drafts vs main slugs: one drafts-only page, licensed-assisted-living-near-evanston-idph-list (packet verdict publish-ready), already in open Publish batch PR #384 whose source conflict with main is named for the line-D re-cut; nothing new to batch.",
+    "last_planned_utc": "2026-12-22T01:00Z",
+    "last_plan_result": "22 Dec 01:0xZ: publish-ready sweep of this session: memory-care-evanston is in #455 cut from current drafts 2822b19; idph-list in #384 (line D). Nothing else on drafts qualifies.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request",
-    "last_plan_run": "cse_014eaiSejoC5dW5k7YhrWcFY"
+    "last_plan_run": "cse_014eaiScBWBJ6uvWwUKZvcSE"
    },
    {
     "id": "demand",
@@ -51145,9 +51149,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-21T21:58Z",
-    "last_plan_result": "21 Dec 22:10Z: DEMAND.md Open empty on drafts; Search Console rows of the Make read (period 16 Nov-13 Dec, on file as gsc-2026-12-16-make.md) checked against drafts' 81 slugs: ombudsman, responsible party, Medicaid memory care, penalty period, bed hold, stair lift, incontinence and dental queries a…",
-    "last_plan_run": "cse_014eaiSejoC5dW5k7YhrWcFY"
+    "last_planned_utc": "2026-12-22T01:00Z",
+    "last_plan_result": "22 Dec 01:0xZ: newest Search Console read still 19 Dec (already placed in decision-search-map.md); drafts has no draft without a packet; the next build is the TOWN-PAGES Des Plaines step at the 06:00 Chicago guide slot. No new demand evidence.",
+    "last_plan_run": "cse_014eaiScBWBJ6uvWwUKZvcSE"
    },
    {
     "id": "search",
@@ -51669,6 +51673,8 @@
    }
   ],
   "log": [
+   "2026-12-22T01:00Z demand +0: 22 Dec 01:0xZ: newest Search Console read still 19 Dec (already placed in decision-search-map.md); drafts has no draft without a packet; the next build is the …",
+   "2026-12-22T01:00Z publish +0: 22 Dec 01:0xZ: publish-ready sweep of this session: memory-care-evanston is in #455 cut from current drafts 2822b19; idph-list in #384 (line D). Nothing else o…",
    "2026-12-22T00:57Z conversion +0: 22 Dec 01:0xZ: 28-day read unchanged (6 tour-form views, 5 assessment starts, 0 inquiries, last monitor 20:58Z); form and assessment held by the owner's word o…",
    "2026-12-22T00:57Z technical +0: 22 Dec 01:0xZ: main still da6ff65 (last merge #445, 21 Dec 15:21Z), same tree as the last clean crawl; #450/#451 in pipeline; no new defect evidence. Clean res…",
    "2026-12-22T00:54Z search +0: Looked at the payload's page and query rows. Medicare page (1631 impressions) already has PR #452 and experiment ACQ-1485; local decision pages wait on line D …",
@@ -51706,9 +51712,7 @@
    "2026-12-21T15:58Z distribution +0: 21 Dec 16:1xZ: read outcomes --days 28 (distribution 27 genuine visitors, best lane), queue (ACQ-848 after-holiday post slots waits on the supervising session'…",
    "2026-12-21T14:58Z partnerships +1: 21 Dec 15:0xZ: new evidence after the 14:27Z pass: the Elderwerks listing thread got the organisation's own description and phone line at 14:48Z (Gmail, domain…",
    "2026-12-21T14:27Z distribution +0: Read distribution map items (2 act, 6 watch), ACQ-848 waiting on the supervising session's PJ03 yield verdict, ledger FB-LINK-POSTS exhausted-market (5 visits …",
-   "2026-12-21T14:27Z partnerships +0: Read the 4 partnerships ACT map items (D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry: handoffs prepared 3-4 Dec), ledger EMAIL-OFFER …",
-   "2026-12-21T12:42Z partnerships +0: 21 Dec 12:5xZ: four ACT items (D-weak-ties kill 8 Jan, D-estate-sales, D-medicare-home-health, D-stephen-ministry) all say read replies, no new proposal; stock…",
-   "2026-12-21T12:42Z distribution +0: 21 Dec 12:5xZ: map has no open distribution item (D1 active, D13 ready for operator, W1/L1 act all already handed off); NEXT.md section 1 has a post planned fo…"
+   "2026-12-21T14:27Z partnerships +0: Read the 4 partnerships ACT map items (D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry: handoffs prepared 3-4 Dec), ledger EMAIL-OFFER …"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
