@@ -41273,24 +41273,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbdqfcnxitTR3vQ16g",
-   "utc": "2026-12-22T20:46Z",
+   "utc": "2026-12-22T20:49Z",
    "since_utc": "2026-12-22T20:41Z",
    "stock_ready_start": 89,
    "time_s": {
     "monitor": 165,
     "tasks": 59,
-    "planning": 105
+    "planning": 105,
+    "lab: nothing found": 159
    },
-   "mark_utc": "2026-12-22T20:46:29Z",
+   "mark_utc": "2026-12-22T20:49:08Z",
    "deliverables": [
     "verification:PR #460",
     "verdict:PR #427",
     "verdict:PR #428"
    ],
-   "current": {
-    "what": "plan:distribution",
-    "since_utc": "2026-12-22T20:46Z"
-   }
+   "productive_min": 0
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
@@ -73508,10 +73506,10 @@
      "marker": null
     },
     "calendar": {
-     "last_utc": "2026-12-21T21:04Z",
-     "run": "cse_014eaiSedatC6KRT2vWyMZXp",
+     "last_utc": "2026-12-22T20:49Z",
+     "run": "cse_014eaiSbdqfcnxitTR3vQ16g",
      "project": null,
-     "result": "Calendar lens, 21 Dec 2026 (cse_014eaiSedatC6KRT2vWyMZXp). Read: strategy/calendar (12 moments); main da6ff65 _dist/guides (134 guides, grep for 2027 and the Medicare figures); the queue and the last 400 completed tasks for dated keys. Findings: the 1 Jan figures are already on live pages (Part B deductible $283 -> $292, Part A $1,736 -> $1,776, in rehab-hospital-or-nursing-home-rehab-medicare, medicare DME and others); new-year-changes-older-parents-illinois is live and was verified three times (ACQ-1409/1410/1411); Medicare Advantage open enrollment (1 Jan-31 Mar) has a banked post P-JAN-MA…",
+     "result": "Calendar lens, 22 Dec 2026 (cse_014eaiSbdqfcnxitTR3vQ16g). Read today: strategy/calendar (12 moments), main's _dist for the 1 January figures (new-year-changes-older-parents-illinois, illinois-medicare-savings-program and medicare-extra-help already state the Part B premium change; live since earlier packages), the queue (ACQ-456 registry 4 Jan, ACQ-887 tax season 5 Jan, ACQ-1018 MSP 2027 limits 20 Jan, ACQ-1050 home-equity 2027 4 Jan, ACQ-927 PA 104-0509 2 Jan, ACQ-394 reminder rollover 4 Jan). Tried the two official sources that set the remaining dates: ilsos.gov (advance-directive registry…",
      "marker": null
     },
     "assets": {
@@ -73621,6 +73619,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-22T20:49Z",
+     "run": "cse_014eaiSbdqfcnxitTR3vQ16g",
+     "lens": "calendar",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Calendar lens, 22 Dec 2026 (cse_014eaiSbdqfcnxitTR3vQ16g). Read today: strategy/calendar (12 moments), main's _dist for the 1 January figures (new-year-changes-older-parents-illinois, illinois-medicare-savings-program and medicare-extra-help already state the Part B premium change; live since earlier packages), the queue (ACQ-456 registry 4 Jan, ACQ-887 tax season 5 Jan, ACQ-1018 MSP 2027 limits 20 Jan, ACQ-1050 home-equity 2027 4 Jan, ACQ-927 PA 104-0509 2 Jan, ACQ-394 reminder rollover 4 Jan). Tried the two official sources that set the remaining dates: ilsos.gov (advance-directive registry) refused the connection (curl 000, as on 13 Dec) and cookcountyassessoril.gov/exemptions returned 403. Result: every dated moment in the next 75 days already has an asset or a dated task; the two unread dates cannot be read from this environment. No project. Reopens: ilsos.gov reachable, or the Assessor's 2027 senior-exemption dates published in a reachable source, or a new dated rule found in a Search Console query."
+    },
     {
      "utc": "2026-12-22T20:19Z",
      "run": "cse_014eaiScMnZ2KEmk83YatmhA",
@@ -74359,18 +74369,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens channels, 20 Dec 2026 02:5xZ, own look by reconsidering the constraint rather than re-reading sources. Read: outcomes 28d (112 qualified visits, 6 tour-form views, 0 inquiries), the ledger (29 entries), the queue (25 tasks: 0 ready; 18 dated waiting_on_data, 3 waiting_on_owner, 2 blocked), the decision-search map of 19 Dec and the routine payload (the 16 Dec Search Console read, older than the 19 Dec read on file). Finding: the binding constraint is not a missing channel. Local choosing searches (302 impressions, 0 clicks) sit at positions 53-90; 141 of them wait on one owner decision (line D / Westminster Place presentation, ACQ-1435, #418) and the rest on outside links or on the package merge of 20 Dec (~15:10Z: #407, #429, #430, #431). Candidate channels re-weighed against the ledger: answer engines (running, re-read 27 Dec), Patch/RoundTable (LOCAL-PRESS needs owner), Nextdoor (needs owner), podcasts (dropped with reason), libraries and hospitals (0 ACT, no lists that take outside sites). None has new evidence since the last look 2h ago, and the operator stock classes were all used up 13-18 Dec with no new town page. Nothing built: building now would be activity, not reach. Next real evidence: package merge 20 Dec, Search Console reads 23 and 30 Dec, PJ14/PJ31 reads 24 and 26 Dec."
-    },
-    {
-     "utc": "2026-12-20T02:13Z",
-     "run": "cse_014eaiSdCaSgTsAZQVjDoCfF",
-     "lens": "experiments",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lab look, 20 Dec 2026 02:2xZ (ESCG worker cse_014eaiSdCaSgTsAZQVjDoCfF), lens experiments (own question, taken instead of the offered channels lens, looked at 19 Dec 16:19Z with no new evidence since): has the Google-referred traffic that the 21:44Z look found moved since, and does it point anywhere new? Read today: Netlify topk (totals only, text/html, browser class) 19 Dec 06:00Z to 20 Dec 02:20Z. Google referrer 25 requests (21 at 21:44Z: +4 in 4.5 hours, the same pace); internal home-page referrals 31. Top landed URLs: home 61, va-caregiver-support-program 12, assisted-living-evanston 9, camera-in-assisted-living-room-illinois 6, assisted-living-medication-help-illinois 6, then five pages at 5 (supportive living, IDPH list, SHIP, parent-smokes, evanston-who-to-call, care-facility-complaint, does-medicare-pay). Verdict: no new strategy. The numbers belong to the read already scheduled (EASIER-LOCAL-SEARCHES, ACQ-1399, 20 Dec 15:00Z) and to the next Search Console read; two newer guides (camera, parent-smokes) draw requests before they show in Search Console, which supports building on what draws search, already the build lane's rule. Nothing built: a page change on one night of request counts would be the unnecessary website change the owner ruled out."
     }
    ],
    "lenses": [
@@ -74521,9 +74519,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
+    "empty_streak": 1,
     "empty_minutes": 0,
-    "last_utc": "2026-12-22T20:19Z",
+    "last_utc": "2026-12-22T20:49Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
