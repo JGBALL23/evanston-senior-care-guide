@@ -40222,6 +40222,32 @@
     "ref": "ops/proposals/senior-building-resource-share-2026-12-22.md"
    },
    "done_utc": "2026-12-22T20:52Z"
+  },
+  {
+   "id": "ACQ-1539",
+   "priority": 1,
+   "status": "done",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "recut-pr:427",
+   "task": "Cut pull request #427 again from main so that its verified work can ship (RE-CUT ON MAIN: python3 ops/loopctl.py unshipped prints the method)",
+   "evidence": "controller/package/out of the cut of 2026-12-22T14:02Z: with it merged, tools/test_who_to_call_pdf.py fails on how the IDPH form number is written (ACQ-1448, blocked on a test…",
+   "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of waiting unmerged; nothing new is researched or written",
+   "executor": "worker (research and preparation only)",
+   "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
+   "found_utc": "2026-12-22T21:12Z",
+   "result": "Re-cut of #427 on main cec8264: review PR #466, branch claude/row-423-20261219-r2 (bfb0634). ACQ-1521 had not re-cut #427 (#461 carries only the listing), so step 5 superseded did not apply. #427's test blocker (ACQ-1448) was already resolved on its branch by ACQ-1452 (e297278, digits compare), carried here under Tests changed. Only conflict: check-guides.js, where main derives the footnote-exception list from figures_except; #427's typed list dropped, its Skokie re-pin kept. Suites: check-guides 11125/0, test.js 838/838, all 10 tools tests pass; mobile-nav not run (no websockets). Independent reader agent: all three pages identical in every sentence, figure, title and source; only main's footer email and Niles related card differ. 427 -> superseded, out of package/out; 466 in build open_prs. #461 also edits these pages: rebuild whichever merges second.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #466"
+   },
+   "sources": [
+    "ops/reviews/recut-427-r2.md"
+   ],
+   "lesson": "Before re-cutting, check the old branch head: a later task may already have cleared the blocker the out-list still names (ACQ-1452 had fixed #427's test).",
+   "done_utc": "2026-12-22T21:15Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -40232,7 +40258,7 @@
   "picked": "ACQ-1536 done, ACQ-1534 done, ACQ-1535 done, ACQ-1537 done, ACQ-1538 blocked",
   "why": "Worked: monitor (package #460 live, 2 org replies), after-merge, reply for housing office, 2 senior-building emails; stopped: no-worthwhile-work; resume: replies, 23 Dec cut"
  },
- "last_verified_action": "ACQ-1537 done 2026-12-22T20:52Z: Screened 13 subsidized senior buildings in Evanston, Skokie, Wilmette, Morton Grove, Niles and Rogers Park/West Ridge (HUD multifamily data, HACC and CHA pages…",
+ "last_verified_action": "ACQ-1539 done 2026-12-22T21:15Z: Re-cut of #427 on main cec8264: review PR #466, branch claude/row-423-20261219-r2 (bfb0634). ACQ-1521 had not re-cut #427 (#461 carries only the listing), so s…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -41307,9 +41333,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbAhHERQEgnNNv6tur",
-   "utc": "2026-12-22T21:11Z",
+   "utc": "2026-12-22T21:15Z",
    "since_utc": "2026-12-22T21:11Z",
-   "stock_ready_start": 91
+   "stock_ready_start": 91,
+   "productive_min": 4,
+   "deliverables": [
+    "publish_pr:PR #466"
+   ],
+   "time_s": {
+    "tasks": 284
+   },
+   "mark_utc": "2026-12-22T21:15:44Z"
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
@@ -51975,7 +52009,8 @@
     422,
     423,
     429,
-    440
+    440,
+    427
    ],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": [],
@@ -52022,10 +52057,6 @@
    "batch": null,
    "accuracy": null,
    "out": [
-    {
-     "n": 427,
-     "why": "with it merged, tools/test_who_to_call_pdf.py fails on how the IDPH form number is written (ACQ-1448, blocked on a test decision) | 22 Dec: after #460 merged, git merge origin/main conflicts in check-guides.js (a test): main's #450 derives the footnote-exception list from figures_except, this branch retypes the old 20-guide list and re-pins the Skokie footnote with the IDPH hotline date. Source/test conflict: not resolved by the worker; needs a re-cut from main (figures_except on the three who-to-call entries) or the owner's word on the test."
-    },
     {
      "n": 428,
      "why": "22 Dec: after #460 merged, git merge origin/main conflicts in check-guides.js (a test): main's #450 derives the footnote-exception list from figures_except, this branch retypes the old 20-guide list and re-pins the Skokie footnote with the IDPH hotline date. Source/test conflict: not resolved by the worker; needs a re-cut from main (figures_except on the three who-to-call entries) or the owner's word on the test. #428 carries #427's commits, so the same conflict."
@@ -52248,9 +52279,10 @@
     "plan_cooldown_hours": 12,
     "open_prs": [
      427,
-     465
+     465,
+     466
     ],
-    "owner_open": 7,
+    "owner_open": 8,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-22T03:12Z",
     "last_plan_result": "Ledger TOWN-PAGES next step: Des Plaines from the 21 Dec source pack; owner's three-guides-a-day limit used for 21 Dec Chicago, so queued ACQ-1510 with not_before 22 Dec 13:15Z (after the 06:00 Chicago slot and the drafts window). No other build candidate: Winnetka source refused (403); home-care s…",

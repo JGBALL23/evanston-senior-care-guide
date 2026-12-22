@@ -1,0 +1,9 @@
+# Reader check 2026-12-22
+
+- evanston-who-to-call: every sentence, figure, title (title, meta, JSON-LD) and all 23 sources are identical. The only difference comes from main moving on: the footer contact email changed from evanstonseniorcareguide@gmail.com to hello@evanstonseniorcareguide.com in build-guides.py on main, as `git diff 51302fda origin/main -- build-guides.py` shows.
+- skokie-who-to-call: every sentence, figure, title, footnote and all 21 sources are identical. Two differences come from main moving on: (1) a related-guide card now points to "Who to call in Niles" where it pointed to "Who to call in Evanston", because main's RELATED entry for skokie-who-to-call (21 Dec) changed evanston-who-to-call to niles-who-to-call; (2) the footer contact email changed on main, as above.
+- morton-grove-who-to-call: every sentence, figure, title and all 12 sources are identical. Two differences come from main moving on: (1) a related-guide card now points to "Who to call in Niles" where it pointed to "Who to call in Evanston", because main's RELATED entry for morton-grove-who-to-call (21 Dec) changed evanston-who-to-call to niles-who-to-call; (2) the footer contact email changed on main, as above.
+- Branch diffs: each branch's diff against its own merge base (old 51302fda, new cec82649) changes exactly the same lines in build-guides.py and tools/test_who_to_call_pdf.py. In check-guides.js the new branch carries only the re-pinned Skokie footnote check, with the same regex as the old one. It drops the old branch's typed 20-guide list because main now builds that list from figures_except.
+- Suites (new clone, bfb0634a): `node check-guides.js` ended "11125 passed, 0 failed   (11125 checks)"; `node test.js` ended "838/838 passed"; `python3 tools/test_who_to_call_pdf.py` ended "PASS test_who_to_call_pdf: 0 failure(s)".
+Re-cut verified
+Reader: agent in cse_014eaiSbAhHERQEgnNNv6tur
