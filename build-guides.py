@@ -28724,8 +28724,9 @@ GUIDES = [
                 "age and older&rdquo; with educational programs and "
                 "recreational activities. The township says: &ldquo;Membership "
                 "is free and open to all Maine Township residents.&rdquo; "
-                "Members pay for the activities they choose to join. Its number "
-                'is the township&rsquo;s, <a href="tel:+18472972510">847-297-2510</a>.</p>',
+                "Members pay for the activities they choose to join. The "
+                "MaineStreamers page gives its director&rsquo;s line as "
+                '<a href="tel:+12242574834">224-257-4834</a>.</p>',
                 "<p><strong>Illinois Senior HelpLine</strong>, "
                 '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
                 "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
@@ -28776,8 +28777,13 @@ GUIDES = [
                 "basis.&rdquo; The guidelines add that &ldquo;Reservations may "
                 "be requested no later than 48 hours and up to 14 days in "
                 "advance&rdquo;, through the Transportation Dept. on extension "
-                "251, and that &ldquo;Caregivers are welcome to ride "
-                "along.&rdquo; The township adds that the driver "
+                "251, that the service is &ldquo;Available Monday through Friday, "
+                "during business hours, excluding holidays&rdquo; and that "
+                "&ldquo;Service is door-to-door at no cost&rdquo;. They also say "
+                "&ldquo;Riders must be able to walk or wheel themselves to and "
+                "from the vehicle with minor assistance.&rdquo; and "
+                "&ldquo;Caregivers are welcome to ride along. Only 1 additional "
+                "rider OR caregiver is allowed per ride.&rdquo; The township adds that the driver "
                 "may not go into homes or buildings to help passengers to or "
                 "from the van.</p>",
                 "<p><strong>Meals.</strong> The Senior HelpLine, above, can point you to a "
@@ -28801,7 +28807,8 @@ GUIDES = [
                 "day service for people living with memory loss, or a brief "
                 "stay in a nursing facility. Its Caregiver Support line is "
                 '<a href="tel:+18477846041">847-784-6041</a>, or '
-                "caregiversupport@nssc.org.</p>",
+                "caregiversupport@nssc.org. For a Des Plaines family that means "
+                "the part of Des Plaines inside Maine Township.</p>",
             ]),            ("Money and food", [
                 "<p><strong>The Maine Township Food Pantry.</strong> The "
                 "township says the pantry &ldquo;is open to residents of Maine "
@@ -28819,7 +28826,11 @@ GUIDES = [
                 "(LIHEAP) &ldquo;can help low-income persons with a one-time "
                 "credit toward their winter utility bills&rdquo;, and the "
                 "township says households with at least one member aged 60 or "
-                "older are among those who can apply first. Its General "
+                "older were among those who could apply first, "
+                "and that &ldquo;Starting November 1, all other Cook County "
+                "households can apply with the rest of the households from "
+                "priority group 1.&rdquo; The township says its health insurance "
+                "help is free. Its General "
                 'Assistance line is <a href="tel:+18472972510">847-297-2510</a>, '
                 "extension 236.</p>",
                 "<p><strong>A list kept by the library.</strong> The Des Plaines "
