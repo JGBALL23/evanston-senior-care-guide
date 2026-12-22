@@ -1228,6 +1228,16 @@ SRC = {
     # Alzheimer's Association 24/7 Helpline (help-support page only; ACQ-396), read 2026-12-06.
     "alz_helpline": ("Alzheimer's Association — 24/7 Helpline",
                      'https://www.alz.org/help-support/resources/helpline'),
+    # Caregiver support groups near Evanston (ESCG worker ACQ-1399, 22 Dec 2026):
+    # the Alzheimer's Association's own finder listing of its library group, the
+    # library's own event listing for its memory cafe, and the Department on
+    # Aging's caregiver page, all read that day.
+    "alz_finder_epl_group": ("Alzheimer's Association Community Resource Finder — Caregiver Support Group at Evanston Public Library",
+                             'https://www.communityresourcefinder.org/ResourceView/Index?id=3931986'),
+    "epl_memory_cafe": ('Evanston Public Library — Events: Virtual Memory Cafe',
+                        'https://evanstonlibrary.bibliocommons.com/v2/events?q=memory%20caf%C3%A9'),
+    "idoa_support_caregivers": ('Illinois Department on Aging — Support for Caregivers',
+                                'https://ilaging.illinois.gov/programs/caregiver.html'),
     # Reverse mortgages and a move into care (ACQ-484), all read 2026-12-06.
     "cfpb_rm_resp": ('CFPB — What are my responsibilities as a reverse mortgage loan borrower?',
                      'https://www.consumerfinance.gov/ask-cfpb/what-are-my-responsibilities-as-a-reverse-mortgage-loan-borrower-en-235/'),
@@ -29557,6 +29567,153 @@ GUIDES = [
         ],
         "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
+    {
+        "slug": "caregiver-support-groups-evanston",
+        "bridge": ("A support group helps the person doing the caring; it does "
+                   "not tell you whether your parent still needs only what "
+                   "you can give at home."),
+        "reviewed": "2026-12-22",
+        "title": "Caregiver Support Groups and Memory Caf&eacute;s Near Evanston, IL",
+        "h1": "Caregiver support groups and memory caf&eacute;s in and near Evanston",
+        "desc": ("Caregiver support in Evanston: the Alzheimer&rsquo;s "
+                 "Association&rsquo;s monthly group at the Main Library, two "
+                 "memory caf&eacute;s and the 24/7 Helpline."),
+        "intent": "local / caregiver support",
+        "answer": ("<strong>In Evanston, a caregiver support group run by the "
+                   "Alzheimer&rsquo;s Association meets at the Main Library, 1703 "
+                   "Orrington Ave, on the third Tuesday of every month from 6:30 "
+                   "p.m.; it is free, and registration is preferred but not "
+                   "required.</strong> The Evanston Public Library&rsquo;s Virtual "
+                   "Memory Caf&eacute; meets online on Thursdays from 2:00 to 3:00 "
+                   "p.m., for people with memory changes and their care partners "
+                   "together, and the City of Evanston lists an in-person memory "
+                   "caf&eacute;, OAsis, at the Robert Crown Community Center on "
+                   "the third Saturday of each month. For help at any hour, the "
+                   "Alzheimer&rsquo;s Association&rsquo;s free Helpline is "
+                   "800-272-3900, day or night."),
+        "sources": srcs("alz_finder_epl_group", "epl_memory_cafe", "evanston_dementia",
+                        "alz_helpline", "mesulam_groups", "idoa_caregiver",
+                        "idoa_support_caregivers"),
+        "body": [
+            ("The monthly caregiver group at the Main Library", [
+                "<p>The Alzheimer&rsquo;s Association&rsquo;s own Community "
+                "Resource Finder lists a &ldquo;Caregiver Support Group at "
+                "Evanston Public Library&rdquo;, at the Main Library, 1703 "
+                "Orrington Ave. It says: &ldquo;This caregiver support group meets "
+                "on the 3rd Tuesday of every month.&rdquo; The listing gives the "
+                "time as 6:30 to 7:30 p.m., the place as in person, the audience "
+                "as caregivers and the language as English. It says the group is "
+                "free, with donations accepted, and that registration is "
+                "preferred but not required; its contact is the Association&rsquo;s "
+                '24/7 Helpline, <a href="tel:+18002723900">800-272-3900</a>.</p>',
+                "<p>The Association describes what its groups are for: "
+                "&ldquo;Support groups create a safe, confidential, supportive "
+                "environment or community and a chance for participants to "
+                "develop informal mutual support and social relationships.&rdquo; "
+                "It adds that they &ldquo;also educate and inform participants "
+                "about dementia and help participants develop methods and skills "
+                "to solve problems.&rdquo;</p>",
+                "<p>Before a first visit, call the Helpline to confirm the date, "
+                "the room and whether the group is meeting in person: the listing "
+                "is the Association&rsquo;s, not the library&rsquo;s, and the only "
+                "date it showed on 22 December 2026 was Tuesday, 20 April 2027. "
+                "The City&rsquo;s page, below, says caregiver support groups are "
+                "held virtually until further notice. The Association&rsquo;s "
+                "Helpline page says its staff &ldquo;can also help you register "
+                "for free in-person and virtual Caregiver Support Groups and "
+                "Education Programs.&rdquo;</p>",
+            ]),
+            ("Memory caf&eacute;s: for your parent and you together", [
+                "<p>A memory caf&eacute; is not a support group for the carer "
+                "alone; the person with memory loss comes too. The Evanston Public "
+                "Library&rsquo;s Virtual Memory Caf&eacute; is an online event on "
+                "Thursdays from 2:00 to 3:00 p.m. The library&rsquo;s listing "
+                "says: &ldquo;Join us for an online community of those "
+                "experiencing memory changes and their care partners.&rdquo; It "
+                "says each week has a different theme, such as a sing-along, "
+                "armchair travel, brain games or museum visits. For help joining, "
+                'it gives <a href="tel:+18474488620">847-448-8620</a> and '
+                "evanstonmemorycafe@cityofevanston.org. The library&rsquo;s "
+                "calendar shows the meeting of 24 December 2026 as cancelled and "
+                "lists Thursday dates into 2027.</p>",
+                "<p>The City of Evanston&rsquo;s Dementia Friendly Evanston "
+                "Resources page lists the same caf&eacute; (&ldquo;Weekly on "
+                "Thursdays from 2-3pm&rdquo;, &ldquo;No registration is "
+                "required&rdquo;) and a second one in person: OAsis, an "
+                "&ldquo;In-person Memory Caf&eacute; that also includes other "
+                "Older Adults&rdquo;, which meets &ldquo;Monthly on 3rd Saturday "
+                "from 1 pm &ndash; 2 pm&rdquo; at the Robert Crown Community "
+                "Center, Rooms B and C. To register, the City&rsquo;s page gives "
+                '<a href="tel:+18474488630">847-448-8630</a>. The same page also '
+                "lists the Good Memories Sing Along Caf&eacute;.</p>",
+            ]),
+            ("Other groups the City lists", [
+                "<p>Under &ldquo;Caregiver &amp; Family Support Groups and "
+                "Information&rdquo;, the City&rsquo;s page says: &ldquo;Caregiver "
+                "support groups: All held virtually until further notice&rdquo;, "
+                "and lists North Shore Senior Center&rsquo;s House of Welcome "
+                "Virtual Dementia Family Support Group. It gives no day or time "
+                "for it; ask the center. The same page lists ALZConnected as a "
+                "&ldquo;message board and online support&rdquo;, for a carer "
+                "who cannot get to a meeting.</p>",
+                "<p>Support groups held at senior living communities are left "
+                "out of this page. To look for other groups, the "
+                "Association&rsquo;s Community Resource Finder is linked from its "
+                "Helpline page, or call the Helpline.</p>",
+            ]),
+            ("For a rarer or younger-onset dementia", [
+                "<p>Northwestern&rsquo;s Mesulam Institute for Cognitive "
+                "Neurology and Alzheimer&rsquo;s Disease, in Chicago, lists three "
+                "monthly support groups for family members and care "
+                "partners: one for primary progressive aphasia (PPA), one for "
+                "frontotemporal dementia (FTD) and one for younger-onset dementia, "
+                "which it describes as under age 65. Each meets on one Monday a "
+                "month from 4:30 to 6 p.m. Central time; the page gives which "
+                "Monday for each and whom to contact &ldquo;for a brief telephone "
+                "screening&rdquo; before a first visit. It says: &ldquo;There is "
+                "no fee to participate.&rdquo; The page does not say whether the "
+                "groups meet online or in person; ask during the screening "
+                "call.</p>",
+            ]),
+            ("When you cannot get to a group", [
+                "<p>The Alzheimer&rsquo;s Association says its 24/7 Helpline "
+                "&ldquo;is a free service offering support for people living with "
+                "dementia, caregivers, families and the public.&rdquo; It says you "
+                "can &ldquo;Connect with a live person who can provide information, "
+                "local resources, crisis assistance and emotional support&rdquo;, "
+                "that it is available around the clock, 365 days a year, at "
+                '<a href="tel:+18002723900">800-272-3900</a>, and that '
+                "&ldquo;All conversations are confidential.&rdquo; The same page "
+                "adds that its Helpline Care Consultants are mandated reporters: "
+                "&ldquo;If abuse or neglect is reported to them, they are required "
+                "by law to report it to state authorities.&rdquo; It says live chat "
+                "on the page is typically available Monday to Saturday, 7 a.m. to "
+                "7 p.m. Central time.</p>",
+                "<p>The Illinois Department on Aging says its Family Caregiver "
+                "Support Program exists, among other things, &ldquo;To lead family "
+                "caregivers to individual counseling, support groups or caregiver "
+                "training&rdquo;. To find a group, it says: &ldquo;To locate "
+                "support groups for caregivers who are caring for older people, "
+                "inquire at your local Caregiver Resource Center.&rdquo; Its Senior HelpLine is "
+                '<a href="tel:+18002528966">1-800-252-8966</a>. '
+                '<a href="/guides/illinois-family-caregiver-support-program/">The '
+                "guide to the Illinois Family Caregiver Support Program</a> "
+                "explains what it offers, and "
+                '<a href="/guides/evanston-respite-care/">respite care in '
+                "Evanston</a> covers how a carer gets a break.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>A group can tell you how other families managed. What level "
+                "of care your parent needs now is a separate question, and the "
+                'free <a href="/">six-question assessment</a> on this site walks '
+                "through it. It asks for no name, no email and no phone number, "
+                "and your answers never leave your device.</p>",
+                "<p>Days, times and places are as each host&rsquo;s own page "
+                "printed them on 22 December 2026. Hosts can change them, so the "
+                "sources below link to each page.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -29937,6 +30094,14 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # Caregiver support groups near Evanston (ESCG worker ACQ-1399, 22 Dec 2026):
+    # named from the caregiver-program guide (in place of the respite guide, still
+    # named by three) and from the dementia-evaluation guide (in place of the
+    # memory-care rules guide, still named by seven).
+    "caregiver-support-groups-evanston": [
+        "evanston-respite-care",
+        "illinois-family-caregiver-support-program",
+        "dementia-evaluation-parent-illinois"],
     # Memory care in Evanston (ESCG worker ACQ-1501, 22 Dec 2026): named from the
     # statewide memory-care guide (in place of the wandering guide) and from the
     # Evanston licensed list (in place of the medication guide).
@@ -30165,7 +30330,7 @@ RELATED = {
     # 13 Dec 2026 (ESCG worker): the move-in-or-assisted-living guide replaces
     # medicare-guide-model-dementia-care here.
     "illinois-family-caregiver-support-program": [
-        "evanston-respite-care",
+        "caregiver-support-groups-evanston",
         "parent-move-in-with-you-or-assisted-living-illinois",
         "illinois-hire-family-member-caregiver"],
     "illinois-senior-health-insurance-program": [
@@ -30370,7 +30535,7 @@ RELATED = {
     # 13 Dec 2026 (ESCG worker ACQ-993): the dementia evenings guide replaces
     # noticed-changes-in-parent-holiday-visit here (it keeps three other inbound links).
     "dementia-evaluation-parent-illinois": [
-        "illinois-memory-care-assisted-living",
+        "caregiver-support-groups-evanston",
         "dementia-behavior-assisted-living-illinois",
         "dementia-evenings-getting-harder-illinois"],
     "life-insurance-pay-for-assisted-living-illinois": [
@@ -31278,6 +31443,11 @@ def category_count(cat):
 
 
 CARDS = {
+    "caregiver-support-groups-evanston": (
+        "Staying at home",
+        "Caregiver support groups and memory cafés near Evanston",
+        "The Alzheimer's Association's monthly group at the Main Library, two memory cafés, "
+        "groups for rarer dementias and the 24/7 Helpline."),
     "memory-care-evanston": (
         "Checking a community",
         "Memory care in Evanston, IL: check, compare and pay",
