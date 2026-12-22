@@ -98,8 +98,8 @@
    "unexplored": "From answer to placement (entry ANSWER-TO-PLACEMENT).",
    "sources": "ops/GROWTH-LOOP.md assumptions 7 and 9; planner/projects PJ12; ops/research/placement_watch.py",
    "first_utc": "2026-12-18T00:00Z",
-   "updated_utc": "2026-12-21T23:11Z",
-   "updated_by": "cse_014eaiSc9RADPHUfVsnu6i2D",
+   "updated_utc": "2026-12-22T00:22Z",
+   "updated_by": "the owner's audit session, 22 Dec 2026",
    "volume": {
     "attempt": "One first email asking an organisation to check one line about its own service on a live page (one operator slot; the worker drafts it).",
     "now": "None this week: pool 0. 21 Dec 23:20Z: the Niles page (PR #453) names 4 outside organisation domains (vniles.com, nileslibrary.org, nilestownshipgov.com, mainetown.com); ops/research/who_to_call_pool.py finds all four already in the record, so it adds 0.",
@@ -108,12 +108,12 @@
      "what": "Organisations named on a live or drafted page and not yet written to. Each page links 1 to 8, mostly shared between towns, so new organisations come only from a page for a new town or a guide naming a new local service.",
      "held_by": "evidence"
     },
-    "ten_times": "Not reachable from existing pages (pool 0 on 21 Dec). Each new town page might add 3 to 6 organisations not yet written to; ten times the 41 sent would need about 70 new town pages, beyond the area. Realistic volume is one small batch per new town page.",
-    "blocked_by": "A new town page or guide that names organisations not yet in the record. Hash check of 21 Dec (17 domains): new are the Village of Glencoe and Glencoe Public Library, Kenilworth, Highwood, Des Plaines (city) and possibly the Park Ridge library; Highland Park, Deerfield, Moraine, New Trier Township and Park Ridge's city are already written to. Niles added none (21 Dec). The ceiling is near: about six new domains in reach, so the multiplier is the share of answers that become a listing (ANSWER-TO-PLACEMENT reads of 24 and 26 Dec).",
+    "ten_times": "Not reachable from the pages' named organisations (pool 0 on 21 Dec). The organisations screened out for having no role mailbox are the untouched pool: hospitals and rehabilitation centres, skilled nursing social services, parishes with a care ministry. Their number is unknown until they are screened again.",
+    "blocked_by": "",
     "scale_when": "At least 1 in 10 answers becomes a public listing or link.",
     "stop_when": "The next 20 answers bring no listing or link.",
     "risks": "An organisation asked twice; a line about its service that is wrong on our page when it reads it.",
-    "updated_utc": "2026-12-21T23:11Z",
+    "updated_utc": "2026-12-22T00:22Z",
     "changes": [
      {
       "utc": "2026-12-21T23:10Z",
@@ -129,8 +129,20 @@
       "keys": [
        "blocked_by"
       ]
+     },
+     {
+      "utc": "2026-12-22T00:22Z",
+      "by": "the owner's audit session, 22 Dec 2026",
+      "keys": [
+       "blocked_by",
+       "next_step",
+       "ten_times",
+       "who"
+      ]
      }
-    ]
+    ],
+    "next_step": "Screen again the organisations dropped only for showing a staff member's work mailbox instead of a role mailbox (hospital and rehabilitation social work first; queue key stock:staff-mailbox-organisations-reopened-1222), and draft their first emails with no personal detail in the repository.",
+    "who": "worker"
    }
   },
   {
