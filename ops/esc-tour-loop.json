@@ -39956,10 +39956,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-22T18:58Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (payload: Search Console read of 16 Dec)",
+  "utc": "2026-12-22T19:31Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (payload GSC read of 16 Dec, older than the 19 Dec read)",
   "picked": "none",
-  "why": "Worked: planned demand and partnerships (+0 each, no new evidence), one lab look (Benefit Access page current); stopped: no-worthwhile-work; resume: Deerfield town-page build 23 Dec 12:00Z"
+  "why": "Worked: markets lab look found an unanswered dialysis question, queued as a DEMAND topic on drafts; stopped: no-worthwhile-work; resume: 23 Dec 12:00Z"
  },
  "last_verified_action": "ACQ-1526 done 2026-12-22T18:09Z: Review PR #463 (claude/links-memory-care-evanston, commit 131db73, from main) adds one quiet sentence linking /guides/memory-care-evanston/ (live 22 Dec) from …",
  "last_stop": {
@@ -41035,23 +41035,157 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSe1EqooGFG2rUiXPep",
-   "utc": "2026-12-22T19:30Z",
-   "since_utc": "2026-12-22T19:26Z",
-   "stock_ready_start": 89,
-   "productive_min": 1,
-   "deliverables": [
-    "lab:markets built packet:ops/research/lab-markets-dialysis-2026-12-22.md"
-   ],
-   "time_s": {
-    "lab": 272
-   },
-   "mark_utc": "2026-12-22T19:30:32Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSe1EqooGFG2rUiXPep",
+    "start_utc": "2026-12-22T19:26Z",
+    "end_utc": "2026-12-22T19:31Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (payload GSC read of 16 Dec, older than the 19 Dec read)",
+    "time_by_kind": {
+     "lab": 5,
+     "close": 1
+    },
+    "helper": {
+     "calls": 11,
+     "chars": 91092,
+     "status_calls": 1,
+     "status_chars": 54977,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 2
+    },
+    "refused_by": {
+     "project-discover: True": 1,
+     "close: OPERATOR STOCK is short by 80 the": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep"
+     ],
+     "annex_chars": 18590
+    },
+    "outcome": "Worked: markets lab look found an unanswered dialysis question, queued as a DEMAND topic on drafts; stopped: no-worthwhile-work; resume: 23 Dec 12:00Z",
+    "done": 0,
+    "changed": 2,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-22T20:57Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 3.1,
+    "budget_used_hours_7d": 16.4,
+    "productive_min": 1,
+    "deliverables": [
+     "lab:markets built packet:ops/research/lab-markets-dialysis-2026-12-22.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "What holds the business back (STATUS.constraint, 28 days to 22 Dec): 98 qualified visitors, 12 from search, 6 tour-form views, 0 inquiries; Search Console 19 Dec 30 clicks at average position 32.5; local decision pages wait on owner line D. The routine-fire payload carries the Search Console read of 16 Dec, older than the 19 Dec read already worked. Weighed: planning every lane again (all eight planned today with no newer evidence), the lab (done: markets look found the dialysis gap and queued it on drafts), a build of that topic myself (the topic now belongs to the 6 AM routine for 30 hours, and the Illinois rule text on ilga.gov could not be fetched from here), more operator stock, a retr…",
+     "open": {
+      "play": {
+       "basis": "external-event",
+       "why": "The worker plays are dated: TOWN-PAGES Deerfield from 23 Dec 12:00Z, EMAIL-VERIFY-LINE with that page, HOME-CARE-STATE-LIST on or after 1 Jan, WHO-HELPS-CHOOSE at the first Search Console read after 4 Jan. None can be e…"
+      },
+      "operator stock": {
+       "basis": "low-value",
+       "why": "23 Dec is full (50); 24 Dec is Christmas Eve and has 19. Every class in used_up gave nothing between 13 and 22 Dec and I have no new list, route or page that would change that; first emails bring about one visitor per 5…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "Done this session: markets lens with outside sources, built the DEMAND topic 476bda8. The next offered lens, retrospective, was looked at four times on 20-21 Dec on unchanged records; a fifth look would be redundant res…"
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "All eight lanes were planned today (latest demand 18:57Z, search and distribution 17:58Z) and came back +0 for lack of new evidence; the only new evidence since is the dialysis topic, already queued. The next Search Con…"
+      },
+      "backlog discovery": {
+       "basis": "low-value",
+       "why": "Covered by the lab look this session (the helper counts project discovery in its place); the 13 investigation areas are all done and no open map item or sweep angle is due before 01:18Z on 23 Dec."
+      }
+     },
+     "constraint": {
+      "ten_times": "Town Facebook posts brought the most visitors per attempt (34 of the first 57 qualified visits) but the six groups are stocked to 5 Jan and the pool is exhausted; ten times the reach to deciding families needs local decision pages live (owner line D) and the arrival channel on the tour form (line C): both held by Jose…",
+      "next_best": "Building the dialysis guide myself now: real gap, but the topic belongs to the 6 AM routine until 30 hours pass, the statute source is unreachable here, and search volume for it is unknown, so its expected value today is below waiting a day.",
+      "worthwhile_when": "23 Dec 12:00Z Deerfield town-page slot; the 23 Dec Search Console read; an owner answer on lines A, C, D, F or the way of earning; a reply or placement recorded by the operator; the dialysis topic still open after 30 hours."
+     }
+    },
+    "considered": "lab markets: dialysis families, DEMAND topic drafts 476bda8 (research packet ops/research/lab-markets-dialysis-2026-12-22.md); plan: all eight lanes planned today +0, no newer evidence; sweep: none due before 01:18Z; stock: 24 Dec short, classes used up 13-22 Dec, no new route; plays dated 23 Dec, 1 Jan, 4 Jan; event waits ACQ-1009 and ACQ-1435 waiting on Joseph; owner decisions all applied; monitor not due (20:57Z); package done today",
+    "resume_when": "2026-12-23T12:00Z Deerfield town page, the 23 Dec Search Console read, or an owner answer on lines A, C, D, F",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-22T19:31Z",
+      "run": "cse_014eaiSe1EqooGFG2rUiXPep",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "markets",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "retrospective"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 89,
+     "ready_end": 89,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "packet:ops/research/lab-markets-dialysis-2026-12-22.md"
+     ]
+    },
+    "next_work": [
+     "play: EMAIL-VERIFY-LINE, next step: worker: with each new town page built under TOWN-PAGES (from 23 Dec: Deerfield and the next towns), run pool-check on its outside domains the same day and draft a verify…",
+     "play: TOWN-PAGES, next step: From 23 Dec 06:00 Chicago: build Deerfield from the source pack ops/research/town-deerfield-sources-2026-12-22.md (prepared 22 Dec; re-read each fact on the office's pag…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "operator stock: short by 80 (first day to fill: 2026-12-24)",
+     "project discovery: lens retrospective",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbuyHFrjaKA62QLVNC",
     "start_utc": "2026-12-22T18:56Z",
@@ -51421,142 +51555,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSaVqvvNaxMTe13oqU1",
-    "start_utc": "2026-12-19T22:11Z",
-    "end_utc": "2026-12-19T22:13Z",
-    "launch": "API timer start (recovery, waiting work, wake time or pickup); payload carried the 16 Dec Search Console read already on record",
-    "time_by_kind": {
-     "tasks": 2,
-     "lab": 0,
-     "close": 0
-    },
-    "helper": {
-     "calls": 14,
-     "chars": 73968,
-     "status_calls": 1,
-     "status_chars": 44593,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 1
-    },
-    "refused_by": {
-     "close: OPERATOR STOCK is short by 44 the": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "fallback",
-      "keep"
-     ],
-     "annex_chars": 14844
-    },
-    "outcome": "Worked: ACQ-1412 replay shows the stock/plan start-rule proposal would suppress 0 of 35 off-schedule starts; lab assumption 21 recorded; stopped: no-worthwhile-work; resume: 23:27Z sweep",
-    "done": 1,
-    "changed": 3,
-    "tasks": "ACQ-1412 done",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-19T23:27Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 3.3,
-    "budget_used_hours_7d": 17.9,
-    "productive_min": 1,
-    "deliverables": [
-     "research_report:ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md",
-     "lab:assumptions built packet:ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "class": "productive-then-exhausted",
-    "stop": {
-     "reconsidered": "What holds the business back by the numbers: 0 tour requests from the form to date, Search Console 16 Nov-13 Dec about 5,900 impressions and 31 clicks, the biggest page (does Medicare pay for senior care, 1,631 impressions) at position 38 with 0 clicks; Google referrals up to 21 on 19 Dec. Weighed: more stock, replanning, another lab lens, a Medicare-page rewrite (already pending as a review change, no newer read). The one ready task (ACQ-1412) is done and this session's lab look tested the assumption behind the open rule proposal (assumption 21). The launch payload carries the 16 Dec read already on record; no merge of #424, #426, #430, #431 and no owner answer since 21:44Z.",
-     "open": {
-      "operator stock": {
-       "basis": "low-value",
-       "why": "Every class is in used_up (each gave nothing on its last screen, 13-18 Dec) and 106 items fill 21 and 22 Dec; assumption 17 shows first emails rarely become placements, so a batch from used-up pools would be padding."
-      },
-      "project discovery": {
-       "basis": "low-value",
-       "why": "One real lab look done this session (assumptions lens, built the replay packet); six empty sprints today and no new evidence since the last, so another lens now would repeat them."
-      },
-      "planning": {
-       "basis": "needs-evidence",
-       "why": "Every lane was planned +0 between 16:22Z and 21:44Z today; no lane's named evidence (Search Console read, reply, merge, owner answer) is newer than that pass."
-      },
-      "backlog discovery": {
-       "basis": "needs-evidence",
-       "why": "The needs, search, quality and channels avenues were explored in today's sessions with no new input since 21:44Z; a repeat would be redundant research."
-      }
-     }
-    },
-    "considered": "ready: ACQ-1412 done; lab: assumptions lens, built packet (replay); plan: all lanes planned +0 earlier today with no newer evidence; stock: every class used up, 106 ready; backlog discovery: no new input since 21:44Z; sweeps next at 23:27Z; waiting on Joseph: ACQ-848, 1009, 1390, 1398, 1402",
-    "resume_when": "sweep angle channel-yield at 2026-12-19T23:27Z, a new Search Console read, a merge of #424/#430/#431 or an owner answer",
-    "sweep_due_left": [],
-    "sessions_24h": 28,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-19T22:13Z",
-      "run": "cse_014eaiSaVqvvNaxMTe13oqU1",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "assumptions",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "model"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 106,
-     "ready_end": 106,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "packet:ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md"
-     ]
-    },
-    "next_work": [
-     "operator stock: short by 44 (first day to fill: 2026-12-23)",
-     "project discovery: lens model",
-     "planning: build, publish, demand, search",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-22T18:58Z",
+   "written_utc": "2026-12-22T19:31Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -79439,5 +79441,5 @@
   },
   "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026."
  },
- "next_discovery": "Next: TOWN-PAGES Deerfield build from 23 Dec 12:00Z, then EMAIL-VERIFY-LINE pool-check for its domains; daily package cut 23 Dec 14:00Z. Waiting on Joseph: lines C, D, F, the way of earning, the press essay, the neighbourhood-network page and the paid local search card."
+ "next_discovery": "Next: TOWN-PAGES Deerfield build from 23 Dec 12:00Z with its EMAIL-VERIFY-LINE pool-check; the dialysis DEMAND topic (drafts 476bda8) for the 6 AM routine, buildable by a worker after 30 hours; package cut 23 Dec 14:00Z. Waiting on Joseph: lines A, C, D, F, P, the way of earning, the press essay, the neighbourhood-network page and the paid local search card."
 }
