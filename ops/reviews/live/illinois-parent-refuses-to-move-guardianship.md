@@ -111,3 +111,14 @@ Commit ff419d0 (claude/guardianship-self-help-desk), reader 6. One sentence chan
 Corrections verified
 
 Reader: agent in cse_014eaiSbobJQoU7xuu2vzXEZ
+
+## Accuracy audit 22 Dec 2026 (ESCG worker ACQ-1517, cse_014eaiSeVDarDwgGDU12NpTm)
+
+quotecheck --all on main da6ff65: 24/26 FOUND, 2 NOT FOUND, 3 unreadable pages (cdelaw.org HTTP 429). Re-read by hand:
+
+| Guide's claim | Guide's scope | Source today | Result |
+|---|---|---|---|
+| CDEL says it "helps self-represented petitioners in adult guardianship cases" | Cook County families filing for guardianship | https://www.cdelaw.org/adult-guardianship-help-desk, read 22 Dec 2026: the phrase is not on the page; it says "CDEL representatives assist the public in completing the necessary paperwork for filing petitions for adult guardianship of the person" and "The petitioners will represent themselves throughout the guardianship process" | REQUIRED CORRECTION: remove the quotation; the sentence's existing paraphrase already states the current wording |
+| "regardless of household income and dependent on available resources" (CDEL qualifying page) | as written | https://www.cdelaw.org/qualifying-for-community-programs, read in a browser 22 Dec 2026: FOUND | same |
+
+Correction applied: claude/accuracy-20261222 f0732e9 (review pull request against main).

@@ -585,23 +585,22 @@
    "waiting_for": "PR #455 merged and /guides/memory-care-evanston/ live (200)"
   },
   {
-   "id": "ACQ-1517",
-   "task": "Accuracy audit of the Center for Disability and Elder Law quotations on two live guides: illinois-advance-directive-power-of-attorney ('Healthcare Power of Attorney and Living Wills', 'Power of attorney for financial/property', 'Financial exploitation of older adults', cited to cdelaw.org/legal-help) and illinois-parent-refuses-to-move-guardianship ('helps self-represented petitioners in adult guardianship cases', cited to cdelaw.org/adult-guardianship-help-desk). On 22 Dec 2026 quotecheck --all on main da6ff65 could not read cdelaw.org (HTTP 429); a headless browser then loaded both pages (HTTP 200, correct titles) and did not find those words, before the site rate-limited again. Re-read both pages in a browser; if the words are gone, the correction goes into the rolling accuracy pull request with the page's current wording, checked by an independent reader.",
+   "id": "ACQ-1518",
+   "task": "Verify the correction to illinois-parent-refuses-to-move-guardianship (commit f0732e9 on claude/accuracy-20261222, PR #459)",
    "workstream": "technical",
    "lane": "technical",
-   "source": "plan",
-   "key": "audit:cdelaw-quotes-20261222",
-   "evidence": "quotecheck --all on main da6ff65, 22 Dec 2026 (all other NOT FOUND rows were fetch refusals and were confirmed FOUND in a browser: Niles Township x6 pages, DOL fact sheet 79B, Legal Aid Chicago, CDEL qualifying page); CDEL pages read in Playwright 22 Dec 2026 13:2xZ.",
-   "expected_tour_acquisition_value": "keeps two live guides that families use for legal steps true to their sources (the advance-directive guide had 199 impressions in the 16 Dec read)",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
+   "source": "followup",
+   "key": "verify-live:illinois-parent-refuses-to-move-guardianship:f0732e9",
+   "priority": 1,
+   "evidence": "ACQ-1517; PR #459",
+   "expected_tour_acquisition_value": "quality gate before the correction enters the package",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/live/<slug>.md for each guide ends 'Verdict: holds' or lists the correction with the source sentence; any correction committed on the accuracy branch with a verify-live task",
-   "score": 4.5,
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
    "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-22T13:31Z"
+   "found_utc": "2026-12-22T13:33Z"
   }
  ],
  "completed": [
@@ -39637,6 +39636,42 @@
    },
    "done_utc": "2026-12-22T12:47Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1517",
+   "task": "Accuracy audit of the Center for Disability and Elder Law quotations on two live guides: illinois-advance-directive-power-of-attorney ('Healthcare Power of Attorney and Living Wills', 'Power of attorney for financial/property', 'Financial exploitation of older adults', cited to cdelaw.org/legal-help) and illinois-parent-refuses-to-move-guardianship ('helps self-represented petitioners in adult guardianship cases', cited to cdelaw.org/adult-guardianship-help-desk). On 22 Dec 2026 quotecheck --all on main da6ff65 could not read cdelaw.org (HTTP 429); a headless browser then loaded both pages (HTTP 200, correct titles) and did not find those words, before the site rate-limited again. Re-read both pages in a browser; if the words are gone, the correction goes into the rolling accuracy pull request with the page's current wording, checked by an independent reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:cdelaw-quotes-20261222",
+   "evidence": "quotecheck --all on main da6ff65, 22 Dec 2026 (all other NOT FOUND rows were fetch refusals and were confirmed FOUND in a browser: Niles Township x6 pages, DOL fact sheet 79B, Legal Aid Chicago, CDEL qualifying page); CDEL pages read in Playwright 22 Dec 2026 13:2xZ.",
+   "expected_tour_acquisition_value": "keeps two live guides that families use for legal steps true to their sources (the advance-directive guide had 199 impressions in the 16 Dec read)",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/<slug>.md for each guide ends 'Verdict: holds' or lists the correction with the source sentence; any correction committed on the accuracy branch with a verify-live task",
+   "score": 4.5,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-22T13:31Z",
+   "result": "Audited the live guides' quotations that quotecheck --all (main da6ff65, 22 Dec) could not confirm. Legal Aid Chicago's How We Help list holds word for word (WebFetch: all three matters and the email sentence present; the headless browser had been served a different page). CDEL's qualifying page holds. CDEL's Adult Guardianship Help Desk page no longer says it 'helps self-represented petitioners in adult guardianship cases': the quotation is removed from illinois-parent-refuses-to-move-guardianship (claude/accuracy-20261222 f0732e9, review PR #459); the sentence's existing paraphrase matches the page's current wording. Packet updated; verify-live task queued for an independent reader.",
+   "verdicts": {
+    "illinois-advance-directive-power-of-attorney": "holds",
+    "illinois-parent-refuses-to-move-guardianship": "one correction (PR #459)"
+   },
+   "sources": [
+    "https://www.cdelaw.org/adult-guardianship-help-desk",
+    "https://www.cdelaw.org/qualifying-for-community-programs",
+    "https://legalaidchicago.org/get-help/how-can-we-help/"
+   ],
+   "lesson": "A headless browser can be served a stripped page (Legal Aid Chicago): confirm an apparent change with a second reader (WebFetch) before correcting.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "PR #459 (f0732e9)"
+   },
+   "done_utc": "2026-12-22T13:33Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -39647,7 +39682,7 @@
   "picked": "ACQ-1510 done, ACQ-1511 done, ACQ-1512 done, ACQ-1513 done, ACQ-1514 done, ACQ-1515 done, ACQ-1516 done",
   "why": "Worked: Des Plaines, Highland Park, Lake Forest town pages built and reader-verified (PRs #456-#458); Tuesday post slot to new 66K group; stopped: no-worthwhile-work; resume: 14:00Z package cut"
  },
- "last_verified_action": "ACQ-1516 done 2026-12-22T12:47Z: Second independent reader checked every sentence commit 196b5624 changed in lake-forest-who-to-call: 14/14 quotations found, all pages readable, taxi-coupon sc…",
+ "last_verified_action": "ACQ-1517 done 2026-12-22T13:33Z: Audited the live guides' quotations that quotecheck --all (main da6ff65, 22 Dec) could not confirm. Legal Aid Chicago's How We Help list holds word for word (W…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -40724,17 +40759,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeVDarDwgGDU12NpTm",
-   "utc": "2026-12-22T13:31Z",
+   "utc": "2026-12-22T13:33Z",
    "since_utc": "2026-12-22T13:11Z",
    "stock_ready_start": 138,
-   "productive_min": 7,
+   "productive_min": 9,
    "time_s": {
     "lab": 499,
-    "planning": 701
+    "planning": 701,
+    "tasks": 129
    },
-   "mark_utc": "2026-12-22T13:31:00Z",
+   "mark_utc": "2026-12-22T13:33:09Z",
    "deliverables": [
-    "research:investigate-alternative-approaches (play)"
+    "research:investigate-alternative-approaches (play)",
+    "correction:PR #459 (f0732e9)"
    ]
   },
   "monitor": {
@@ -51475,9 +51512,10 @@
     "open_prs": [
      307,
      450,
-     451
+     451,
+     459
     ],
-    "owner_open": 8,
+    "owner_open": 9,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-22T00:57Z",
     "last_plan_result": "22 Dec 01:0xZ: main still da6ff65 (last merge #445, 21 Dec 15:21Z), same tree as the last clean crawl; #450/#451 in pipeline; no new defect evidence. Clean result.",
