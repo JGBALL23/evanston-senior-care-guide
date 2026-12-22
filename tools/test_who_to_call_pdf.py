@@ -50,9 +50,24 @@ guide_text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", guide))
 
 sheet_nums = set(PHONE.findall(flat))
 guide_nums = set(PHONE.findall(guide_text))
+
+
+# 20 Dec 2026 (ACQ-1452, decision on #427 by the supervising session): numbers are compared by
+# their digits without a leading 1, the way the tel: check below already compares them, so that
+# "800-252-4343" quoted inside a source's own sentence and "1-800-252-4343" on the sheet count as
+# one number. A number missing from either side still fails; the message prints them as written.
+def same_number(n):
+    d = re.sub(r"\D", "", n)
+    return d[1:] if len(d) == 11 and d.startswith("1") else d
+
+
+sheet_by = {same_number(n) for n in sheet_nums}
+guide_by = {same_number(n) for n in guide_nums}
 check("the sheet prints phone numbers", len(sheet_nums) >= 7, sorted(sheet_nums))
-check("every number on the sheet is on the guide page", sheet_nums <= guide_nums, sorted(sheet_nums - guide_nums))
-check("every number on the guide page is on the sheet", guide_nums <= sheet_nums, sorted(guide_nums - sheet_nums))
+check("every number on the sheet is on the guide page", sheet_by <= guide_by,
+      sorted(n for n in sheet_nums if same_number(n) not in guide_by))
+check("every number on the guide page is on the sheet", guide_by <= sheet_by,
+      sorted(n for n in guide_nums if same_number(n) not in sheet_by))
 
 urls_out, _ = run("pdfinfo", "-url", PDF)
 urls = [l.split()[-1] for l in urls_out.splitlines()[1:] if l.strip()]
