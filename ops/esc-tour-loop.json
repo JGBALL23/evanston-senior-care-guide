@@ -39228,10 +39228,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-21T23:39Z",
-  "event": "Make controller: completion of cse_014eaiSc9RADPHUfVsnu6i2D",
-  "picked": "ACQ-1498 done, ACQ-1499 done",
-  "why": "Worked: Park Ridge who-to-call built, reviewed, corrected and verified as PR #454 (carries Niles #453); one investigation area recorded; stopped: no-worthwhile-work; resume: 22 Dec next town page"
+  "utc": "2026-12-22T00:00Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc payload of 16 Dec read)",
+  "picked": "none (play:TOWN-PAGES step, investigate:experiments-while-waiting)",
+  "why": "Worked: Des Plaines town-page source pack prepared for the 22 Dec slot (TOWN-PAGES), area experiments-while-waiting looked at; stopped: no-worthwhile-work; resume: 22 Dec 12:00Z window, new guide slot"
  },
  "last_verified_action": "ACQ-1499 done 2026-12-21T23:38Z: Second independent reader checked fb458203: all five first-round points hold (R1 township residents only, R2 paid membership and unknown access for non-members…",
  "last_stop": {
@@ -40309,23 +40309,151 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScUFVYejxDQLWcZoZa",
-   "utc": "2026-12-22T00:00Z",
-   "since_utc": "2026-12-21T23:57Z",
-   "stock_ready_start": 102,
-   "productive_min": 3,
-   "deliverables": [
-    "research:investigate-experiments-while-waiting (play)"
-   ],
-   "time_s": {
-    "lab": 188
-   },
-   "mark_utc": "2026-12-22T00:00:08Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScUFVYejxDQLWcZoZa",
+    "start_utc": "2026-12-21T23:57Z",
+    "end_utc": "2026-12-22T00:00Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc payload of 16 Dec read)",
+    "time_by_kind": {
+     "lab": 3,
+     "close": 1
+    },
+    "helper": {
+     "calls": 12,
+     "chars": 89169,
+     "status_calls": 1,
+     "status_chars": 54287,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 1
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 67 the": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [],
+     "annex_chars": 0
+    },
+    "outcome": "Worked: Des Plaines town-page source pack prepared for the 22 Dec slot (TOWN-PAGES), area experiments-while-waiting looked at; stopped: no-worthwhile-work; resume: 22 Dec 12:00Z window, new guide slot",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none (play:TOWN-PAGES step, investigate:experiments-while-waiting)",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-22T01:10Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 3.6,
+    "budget_used_hours_7d": 15.4,
+    "productive_min": 3,
+    "deliverables": [
+     "research:investigate-experiments-while-waiting (play)"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "What holds the business back today (STATUS.constraint, unchanged since 21 Dec): 101 qualified visitors in 28 days, 6 tour-form views, 0 inquiries; local decision searches sit at positions 55-90 (the 16 Dec read in this launch payload is older than the 19 Dec read already recorded, so no new evidence). The plays that reach a family at a decision (community pages #432-#438/#439, listing #428, press essay, neighbourhood network, smaller ask, paid local search, way of earning) each wait on Joseph. The one play the worker holds, TOWN-PAGES, is at the owner's three-new-guides-a-day ceiling for 21 Dec Chicago; I prepared its next step (Des Plaines source pack, six official pages read) so the first…",
+     "open": {
+      "play": {
+       "basis": "resource-limit",
+       "why": "TOWN-PAGES next step (Des Plaines build) is held by the owner's three-new-guides-a-day ceiling until 22 Dec 06:00 Chicago; its sources are prepared tonight. Every other play is needs-owner or waits on the 24/26 Dec read…"
+      },
+      "investigation": {
+       "basis": "low-value",
+       "why": "One area (experiments-while-waiting) was looked at properly this session and ended in a play step. The nine left are better taken by a session with a full window than squeezed in now; the previous session took two more …"
+      },
+      "operator stock": {
+       "basis": "low-value",
+       "why": "23 Dec has 33 ready and 22 Dec is full. Nearly every class is listed used up within the last 10 days; EMAIL-OFFER is a failed hypothesis and EMAIL-VERIFY-LINE waits for new town lines going live (#453/#454 unmerged). Pa…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "The lab's suggested lens (local-seo) is the high-intent-searches look recorded at 22:32Z today with outcome decision; its plays (community and record pages) wait on owner line D. No new Search Console read since then; t…"
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "The build and search lanes were planned +0 at 23:3xZ, partnerships and distribution earlier today, all on the evidence unchanged since; new evidence comes with the 23 Dec Search Console read and the 24/26 Dec placement …"
+      },
+      "backlog discovery": {
+       "basis": "needs-evidence",
+       "why": "The same evidence was swept by today's sessions (channel-yield, operator-next, asset-gaps); with no new read, a fresh sweep would repeat their answers."
+      }
+     },
+     "constraint": {
+      "ten_times": "Ten times the reach of families at a decision needs Joseph's yes on line D (community pages and hub), line E (#428 listing) and the essay; the worker side is about 14 more town pages at three a day.",
+      "next_best": "Des Plaines town page in the first 22 Dec slot from the prepared pack, then Highland Park or Glencoe.",
+      "worthwhile_when": "22 Dec 06:00 Chicago (new guide slot); 14:00Z package cut; 23 Dec Search Console read; a merge of #453/#454 (verify-our-line notes); any owner answer on lines A-F."
+     }
+    },
+    "considered": "play TOWN-PAGES (Des Plaines pack, build held by the owner's 3-a-day limit until 22 Dec Chicago); investigation experiments-while-waiting (play); stock skipped (classes used up, 22 Dec full, 23 Dec 33); plan skipped (build/search planned +0 at 23:3xZ, others earlier, evidence unchanged); lab local-seo covered by today's high-intent-searches look; waiting on Joseph: lines A, C, D, E, F, essay, MODEL, ACQ-1009, ACQ-1435",
+    "resume_when": "22 Dec 12:00Z window opens (new guide slot: Des Plaines build); 14:00Z package cut; 23 Dec Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-22T00:00Z",
+      "run": "cse_014eaiScUFVYejxDQLWcZoZa",
+      "explorations": 0,
+      "avenue_classes": [],
+      "tasks_added": 0,
+      "skipped": "same evidence swept by today's sessions; no new read until 23 Dec",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "local-seo"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 102,
+     "ready_end": 102,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 9,
+     "empty_minutes": 3,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: TOWN-PAGES, next step: From 22 Dec 06:00 Chicago (a new guide slot): build Des Plaines from the source pack ops/research/town-des-plaines-sources-2026-12-21.md (5 offices confirmed on their ow…",
+     "investigation: 9 areas of the owner's list of 21 Dec 2026 have had no look yet (unexplored-channels, underused-channels, partnerships, competitor-advantages, new-distribution, industry-growth, limiting-assumptions, alternative-approaches, independent-revenue)",
+     "operator stock: short by 67 (first day to fill: 2026-12-23)",
+     "project discovery: lens local-seo",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSar66GEM5MAjuuNX5J",
     "start_utc": "2026-12-21T23:20Z",
@@ -50392,96 +50520,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbswFVSLoSwBCqGFGv",
-    "start_utc": "2026-12-19T08:41Z",
-    "end_utc": "2026-12-19T08:43Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "time_by_kind": {
-     "monitor": 2,
-     "close": 0
-    },
-    "helper": {
-     "calls": 7,
-     "chars": 40635,
-     "status_calls": 1,
-     "status_chars": 30232,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "monitor"
-     ],
-     "annex_chars": 9811
-    },
-    "outcome": "Night watch: monitoring only",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 197,
-    "next_due_utc": "2026-12-19T12:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.4,
-    "budget_used_hours_7d": 20.4,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "class": "monitor-only",
-    "stop": null,
-    "considered": "Outside the 6 AM-10 PM Chicago window (02:4x Chicago): only the monitoring pass is eligible. Monitor done: site 4/4 200, tiny night traffic, 0 POST, 0 tour requests, 0 new org replies, Search Console read of 16 Dec already recorded, PRs unchanged (#384 dirty with ACQ-1364 queued). Ready tasks, sweeps, planning, frontier and package not eligible until the window opens; waiting on Joseph: ACQ-848, ACQ-1009.",
-    "resume_when": "Window opens 2026-12-19T12:00Z (ACQ-1307, ACQ-1308, ACQ-1323 due; package cut 14:00Z)",
-    "sweep_due_left": [],
-    "sessions_24h": 25,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": "the usage reserve is in its last quarter (kept for monitoring, the daily package and ready tasks)"
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 106,
-     "ready_end": 106,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 6,
-     "empty_minutes": 3,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [],
-    "discovery_room": false
    }
   ],
   "next": {
-   "written_utc": "2026-12-21T23:39Z",
+   "written_utc": "2026-12-22T00:00Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -50642,7 +50684,7 @@
    "released_1221": "#445 (the privacy notice's removal address) was merged by the supervising session as its own pull request at 2026-12-21T15:21Z, right after package #449 (15:16Z); both are live since 15:34Z. It leaves the excluded list. No 'hold 445' was on record (owner_decisions read at 15:11Z and 15:20Z).",
    "merged_utc": "2026-12-21T15:16Z"
   },
-  "next_discovery": "Next: open investigation areas (11 of his list); the two optional Niles additions (Maine Township Emergency Assistance, assisted-living pointer) as one Improve round on PR #453; the next town page whose offices are new and readable (Kenilworth, Highwood, Des Plaines; Winnetka/Glencoe sites refuse this environment); 22 Dec 14:00Z package cut (PR #453 verified). Waiting on Joseph: package lines D, E (#428), A, C, F; ACQ-1009; ACQ-1435.",
+  "next_discovery": "Next: Des Plaines town page in the first 22 Dec slot (06:00 Chicago) from ops/research/town-des-plaines-sources-2026-12-21.md, then Highland Park or Glencoe; 22 Dec 14:00Z package cut. Waiting on Joseph: package lines D, E (#428), A, C, F; ACQ-1009; ACQ-1435; the way of earning.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -51734,7 +51776,7 @@
    "exhausted_base_hours": 3,
    "exhausted_max_hours": 6,
    "exhausted_until_utc": "",
-   "empty_streak": 6,
+   "empty_streak": 7,
    "log": [
     {
      "utc": "2026-12-21T22:33Z",
@@ -53290,12 +53332,12 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key explored before is accepted and marked as a repeat (say what is new with --new-evidence). Explore records are checks of what exists: they do not open the way to a close for no-worthwhile-work. That close needs one real lab look by this session (project_discovery.how, recorded with project-discover), or --fallback-skipped with the reason, and the stop statement the helper asks for (THE STOP STANDARD, helper 5.1, owner 18 Dec 2026). No rest follows a conclusion (17 Dec 2026, helper v5.0, on the owner's words of that day).",
    "last_conclusion": {
-    "utc": "2026-12-21T23:39Z",
-    "run": "cse_014eaiSar66GEM5MAjuuNX5J",
+    "utc": "2026-12-22T00:00Z",
+    "run": "cse_014eaiScUFVYejxDQLWcZoZa",
     "explorations": 0,
     "avenue_classes": [],
     "tasks_added": 0,
-    "skipped": "Backlog avenues swept on 21 Dec with nothing new; their open items wait on Joseph or on reads dated 23-28 Dec",
+    "skipped": "same evidence swept by today's sessions; no new read until 23 Dec",
     "rest_hours": 0
    },
    "exhausted_base_hours_was": 12,
