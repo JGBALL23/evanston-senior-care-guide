@@ -1150,6 +1150,31 @@ SRC = {
     # Ridge's, the Park Ridge Park District's and Maine Township's own pages
     # for their own services, read that day (owner's rule of 15 Dec 2026 on
     # official sites).
+    # Highland Park who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
+    "hp_senior_center": ('City of Highland Park \u2014 Senior Center',
+                         'https://www.cityhpil.com/resident/senior_center/index.php'),
+    "hp_sc_programs": ('City of Highland Park \u2014 Senior Center Programs and Services',
+                       'https://www.cityhpil.com/resident/senior_center/programs_and_services.php'),
+    "hp_sc_transport": ('City of Highland Park \u2014 Transportation Opportunities',
+                        'https://www.cityhpil.com/resident/senior_center/transportation_opportunities.php'),
+    "hp_sc_loan_closet": ('City of Highland Park \u2014 Medical Equipment Loan Closet',
+                          'https://www.cityhpil.com/resident/senior_center/medical_equipment_loan_closet.php'),
+    "moraine_about": ('Moraine Township \u2014 About Us (geographic boundaries)',
+                      'https://www.morainetownship.org/about-us-1'),
+    "moraine_transport": ('Moraine Township \u2014 Door-to-Door Transportation',
+                          'https://www.morainetownship.org/doortodoor-transportation'),
+    "moraine_ga": ('Moraine Township \u2014 General & Emergency Assistance',
+                   'https://www.morainetownship.org/general-emergency-assistance'),
+    "moraine_pantry": ('Moraine Township \u2014 Food Pantry',
+                       'https://www.morainetownship.org/food-pantry'),
+    "wdt_senior": ('West Deerfield Township \u2014 Senior Services',
+                   'https://westdeerfieldtownship.org/senior-services/'),
+    "wdt_transport": ('West Deerfield Township \u2014 Transportation Program',
+                      'https://westdeerfieldtownship.org/transportation-program/'),
+    "wdt_pantry": ('West Deerfield Township \u2014 Food Pantry',
+                   'https://westdeerfieldtownship.org/food-pantry/'),
+    "hppl_social": ('Highland Park Public Library \u2014 Social Services',
+                    'https://www.hplibrary.org/social-services-info-16259'),
     # Des Plaines who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
     "dp_human_services": ('City of Des Plaines Police Department \u2014 Human Services',
                           'https://www.desplainesil.gov/Departments/Police-Department/Human-Services'),
@@ -28859,6 +28884,185 @@ GUIDES = [
         ],
         "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
+    {
+        "slug": "highland-park-who-to-call",
+        "bridge": ("Highland Park&rsquo;s offices can find a ride, lend a "
+                   "walker or answer a Medicare question; how much help your "
+                   "parent needs each day is a judgment they leave to you."),
+        "reviewed": "2026-12-22",
+        "title": "Who to Call in Highland Park When a Parent Needs Help",
+        "h1": "Who to call in Highland Park when an older parent needs help",
+        "desc": ("Public offices for Highland Park families with an older "
+                 "parent: the City&rsquo;s Senior Center, two townships, the "
+                 "library and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For a parent who lives in Highland Park, the "
+                   "City&rsquo;s own Senior Center, 1201 Park Avenue West, "
+                   "847-432-4110, is a sensible first call: the City says its "
+                   "information and referral, counseling, telephone reassurance "
+                   "and medical equipment loan closet are open to the entire "
+                   "community at no fee.</strong> Most of Highland Park lies in "
+                   "Moraine Township, 847-432-3240; part of it lies in West "
+                   "Deerfield Township, 847-945-0614. The Illinois Department on "
+                   "Aging&rsquo;s Senior HelpLine, 1-800-252-8966, Monday to "
+                   "Friday 8:30 a.m. to 5:00 p.m., links people 60 and older and "
+                   "their caregivers to local services. For suspected abuse, "
+                   "neglect or exploitation of an older person living in the "
+                   "community, the statewide, 24-hour Adult Protective Services "
+                   "Hotline is 1-866-800-1409; for a parent in a nursing home, "
+                   "the state&rsquo;s line is the Illinois Department of Public "
+                   "Health&rsquo;s Nursing Home Complaint Hotline, "
+                   "1-800-252-4343."),
+        "sources": srcs("hp_senior_center", "hp_sc_programs", "hp_sc_transport",
+                        "hp_sc_loan_closet", "moraine_about", "moraine_transport",
+                        "moraine_ga", "moraine_pantry", "wdt_senior",
+                        "wdt_transport", "wdt_pantry", "hppl_social",
+                        "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>The Highland Park Senior Center.</strong> The City "
+                "says the Senior Center &ldquo;is a Division of the City of "
+                "Highland Park created in 1976 to meet the needs of the "
+                "community&rsquo;s senior population.&rdquo; It is at 1201 Park "
+                "Avenue West (east entrance), "
+                '<a href="tel:+18474324110">847-432-4110</a>, open Monday to '
+                "Thursday 9 a.m. to 4 p.m. and Friday 9 a.m. to 1 p.m. The City "
+                "says &ldquo;All programs are available to individuals age 50 and "
+                "older&rdquo;; many programs need a yearly membership ($35 for a "
+                "resident, $60 for a resident couple). Its Programs and Services "
+                "page says &ldquo;social services including information and "
+                "referral, counseling, a medical equipment loan closet, and a "
+                "telephone reassurance program are open to the entire community "
+                "on a no-fee basis.&rdquo; The same page lists transportation, "
+                "housing and caregiver referrals, and a Senior Health Insurance "
+                "Program (SHIP) that helps with Medicare Part D enrollment and "
+                "with health insurance forms and claims.</p>",
+                "<p><strong>Your township.</strong> Moraine Township says it "
+                "&ldquo;includes most of Highland Park, all of Highwood, and "
+                "parts of southeast Lake Forest and east Deerfield&rdquo;; its "
+                "map shows the boundary. West Deerfield Township says its food "
+                "pantry serves residents of the township, which it lists as "
+                "&ldquo;Deerfield, Bannockburn, and portions of Lake Forest, "
+                "Highland Park, and Riverwoods.&rdquo; Each township&rsquo;s "
+                "services are for its own residents, so check the Moraine map "
+                "first. Moraine Township&rsquo;s office is on "
+                '<a href="tel:+18474323240">847-432-3240</a>. West Deerfield '
+                "Township says: &ldquo;Seniors, you are not alone.&rdquo; It asks "
+                "older residents who think they need help to call "
+                '<a href="tel:+18479450614">847-945-0614</a> or come in to the '
+                "township office, and says it makes a friendly call each "
+                "business day to any homebound senior who wants someone to "
+                "check on them.</p>",
+                "<p><strong>The library&rsquo;s Social Services "
+                "Coordinator.</strong> The Highland Park Public Library, 494 "
+                "Laurel Avenue, says its bilingual Social Services Coordinator "
+                "gives referrals and can help with &ldquo;understanding and "
+                "completing forms, applying for benefits&rdquo; and more, in "
+                "&ldquo;free, confidential one-on-one appointments&rdquo;. Drop-in "
+                "hours are Tuesdays and Thursdays, 10 a.m. to 1 p.m.; "
+                'call the library on <a href="tel:+18474320216">847-432-0216</a>, '
+                "extension 147.</p>",
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>For an older person living in the community, the Illinois "
+                "Department on Aging&rsquo;s Adult Protective Services Hotline "
+                'is <a href="tel:+18668001409">1-866-800-1409</a>, and the '
+                "Department says APS covers &ldquo;adults age 60 or older, and "
+                "adults age 18-59 with disabilities living in the "
+                "community&rdquo;. For a parent who lives in a nursing "
+                "facility, the Department&rsquo;s Report Abuse page says to call "
+                "the Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and "
+                "Family Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in Lake County, the Department&rsquo;s list of regional "
+                "Long-Term Care Ombudsman programs gives Legal Aid Chicago, "
+                '<a href="tel:+18884018200">(888) 401-8200</a>, for Lake '
+                "County.</p>",
+            ]),
+            ("Your parent needs help to keep living at home", [
+                "<p><strong>Rides in town.</strong> The City says the Highland "
+                "Park Connector &ldquo;provides free bus transportation for "
+                "seniors and people with disabilities, on a fixed route, within "
+                "Highland Park.&rdquo; It runs on Mondays, Wednesdays and Fridays "
+                "from 9:00 a.m. to 3:30 p.m., stops at the Senior Center, the "
+                "library, Highland Park Hospital and shops, and is wheelchair "
+                "accessible.</p>",
+                "<p><strong>Rides beyond town.</strong> Moraine Township runs a "
+                "door-to-door van for its disabled residents and seniors who no "
+                "longer drive. The township says &ldquo;Rides are scheduled "
+                "weekdays 8:30 a.m. to 4:00 p.m. for transportation up to "
+                "15-miles from Township borders (Evanston, the VA, "
+                "Libertyville).&rdquo; and &ldquo;Fares are $4 each way and $2 each "
+                "way for income-qualified residents.&rdquo; Medical trips come "
+                "first. Call "
+                '<a href="tel:+18474323000">847-432-3000</a> to book. West '
+                "Deerfield Township&rsquo;s Going Places service takes its "
+                "registered residents with mobility challenges to medical "
+                "appointments, up to 2 round trips a week, booked up to 30 days "
+                "ahead on 847-945-0614, extension 310; the township says "
+                "&ldquo;Your caregiver may ride with you.&rdquo;</p>",
+                "<p><strong>Equipment.</strong> The Senior Center&rsquo;s medical "
+                "equipment loan closet says &ldquo;Senior Center members &amp; "
+                "Highland Park residents may borrow medical equipment "
+                "(wheelchairs, walkers, bath benches, crutches, etc.).&rdquo; and "
+                "that items are lent free of charge. It is open Mondays 2 to 3 "
+                "p.m. and Thursdays 4 to 5 p.m.; a sign-out form and a waiver "
+                "are signed first by the person who will use the equipment.</p>",
+                "<p><strong>Meals.</strong> The Senior HelpLine, above, can point "
+                "you to a meals program near your parent, and "
+                '<a href="/guides/illinois-home-delivered-meals/">home-delivered '
+                "meals in Illinois</a> explains how the state&rsquo;s program "
+                "works.</p>",
+            ]),
+            ("Money and food", [
+                "<p><strong>Food pantries.</strong> Moraine Township says "
+                "township residents may use its food pantry, open Monday 2 to 4 "
+                "p.m., Tuesday 10 a.m. to noon and Wednesday 1:30 to 3:30 p.m.; "
+                "questions go to the township on 847-432-3240. West Deerfield "
+                "Township&rsquo;s pantry serves the residents of its township, "
+                "including its part of Highland Park.</p>",
+                "<p><strong>Emergency and General Assistance.</strong> Moraine "
+                "Township says its Emergency Assistance program helps Moraine "
+                "Township residents, and that residents &ldquo;experiencing a "
+                "hardship due to a current emergency such as loss of income, "
+                "reduction in hours, medical illness, among others are "
+                "encouraged to apply.&rdquo; General Assistance applicants must "
+                "meet state-mandated qualifications; call 847-432-3240.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices nearby, see "
+                '<a href="/guides/northbrook-who-to-call/">who to call in '
+                'Northbrook</a> and <a href="/guides/glenview-who-to-call/">who '
+                "to call in Glenview</a>. Numbers, hours and rules are as "
+                "printed on each office&rsquo;s own page on 22 December 2026; "
+                "offices can change them, so the sources below link to each "
+                "page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
 ]
 
 
@@ -29206,6 +29410,11 @@ def local_al_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # Highland Park who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
+    "highland-park-who-to-call": [
+        "northbrook-who-to-call",
+        "glenview-who-to-call",
+        "illinois-elder-abuse-reporting"],
     # Des Plaines who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
     "des-plaines-who-to-call": [
         "park-ridge-who-to-call",
@@ -29231,8 +29440,11 @@ RELATED = {
         "des-plaines-who-to-call",
         "illinois-elder-abuse-reporting"],
     # Northbrook who-to-call (ESCG worker ACQ-1324, 20 Dec 2026).
+    # 22 Dec 2026 (ESCG worker): Highland Park, Northbrook's neighbour to the
+    # east, replaces the Evanston transportation guide here (the build's
+    # RELATED check confirms that guide keeps its inbound links).
     "northbrook-who-to-call": [
-        "senior-transportation-evanston",
+        "highland-park-who-to-call",
         "skokie-who-to-call",
         "illinois-elder-abuse-reporting"],
     # Talking to a parent, ported 2026-12-13 (ESCG worker ACQ-922): named from
@@ -29306,9 +29518,12 @@ RELATED = {
         "parent-hoarding-unsafe-home-illinois",
         "wilmette-who-to-call",
         "rogers-park-west-ridge-who-to-call"],
+    # 22 Dec 2026 (ESCG worker): Highland Park, a North Shore town on the
+    # lake, replaces the Skokie page here (the build's RELATED check confirms
+    # that guide keeps its inbound links).
     "wilmette-who-to-call": [
         "evanston-who-to-call",
-        "skokie-who-to-call",
+        "highland-park-who-to-call",
         "illinois-elder-abuse-reporting"],
     "nursing-homes-evanston": [
         "does-medicare-pay-for-senior-care",
@@ -30524,6 +30739,11 @@ def category_count(cat):
 
 
 CARDS = {
+    "highland-park-who-to-call": (
+        "Getting oriented",
+        "Who to call in Highland Park when a parent needs help",
+        "The City's Senior Center, the Connector bus, Moraine and West "
+        "Deerfield townships, the library and abuse reporting."),
     "des-plaines-who-to-call": (
         "Getting oriented",
         "Who to call in Des Plaines when a parent needs help",
@@ -31452,7 +31672,7 @@ SOURCING_BODY = [
         "Administration for Community Living for federal caregiver-program "
         "rules, the Illinois statutes, the City of Evanston, the Village of"
         " Skokie, the Village of Morton Grove, the Village of Wilmette, the"
-        " Village of Glenview, the Village of Lincolnwood, the Village of Northbrook, the Village of Niles, the City of Park Ridge, the Park Ridge Park District, the City of Des Plaines, the Des Plaines Public Library, Niles Township, "
+        " Village of Glenview, the Village of Lincolnwood, the Village of Northbrook, the Village of Niles, the City of Park Ridge, the Park Ridge Park District, the City of Des Plaines, the Des Plaines Public Library, the City of Highland Park, Moraine Township, West Deerfield Township, the Highland Park Public Library, Niles Township, "
         "Northfield Township, Maine Township, the Glenview Public Library, "
         "the Northbrook Public Library, the Niles-Maine District Library and the Housing Authority of Cook County, the City of Chicago for "
         "its own senior services, North Shore Senior Center for its own "
