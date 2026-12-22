@@ -2289,7 +2289,7 @@ GUIDES = [
         "sources": srcs("mcosts", "msnf", "jimmo", "mltc", "mstatus", "mstatusfast",
                         "mjoin", "msep", "mpartb", "mparta", "mpartd", "medigap_how", "mhha",
                         "mhospice", "mcaregiver_training", "m_and_you_2027", "cms_guide_faq", "medicare_cog", "mcompare_ma", "mpace", "hfs_slf",
-                        "cms_bp7_hh", "hfs_pace_zip", "hfs_ltc_clients"),
+                        "cms_bp7_hh", "hfs_pace_zip", "hfs_ltc_clients", "carescout"),
         "body": [
             ("Skilled care or custodial care: the line that decides whether Medicare pays", [
                 "<p>Medicare divides care into <em>skilled</em> and <em>custodial</em>, "
@@ -2601,7 +2601,13 @@ GUIDES = [
                 "if one was bought years ago. Or Illinois Medicaid, through the "
                 '<a href="/guides/illinois-supportive-living-program/">Supportive Living '
                 "Program</a>, which does pay for care in approved settings.</p>",
-                "<p>For what private payment actually costs in this state, see "
+                "<p>What that private payment runs to: the CareScout 2025 Cost of Care "
+                "Survey puts the Illinois median for assisted living in a private "
+                "one-bedroom at <strong>" + F["al_median"] + " a month</strong> "
+                "(" + F["al_annual"] + " a year, based on 12 months of care). That is a "
+                "statewide median, not an Evanston price, and Medicare pays none of it. "
+                "For the Chicago-area figure, what a quote should include and the costs "
+                "that come after move-in, see "
                 '<a href="/guides/assisted-living-cost-illinois/">What assisted living '
                 "actually costs in Evanston and Illinois</a>.</p>",
             ]),
