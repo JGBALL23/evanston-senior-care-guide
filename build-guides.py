@@ -13809,7 +13809,7 @@ GUIDES = [
                    "Department on Aging&rsquo;s Senior HelpLine is 1-800-252-8966."),
         "sources": srcs("idph_alz_plan", "idph_al_div", "medicare_nh_choosing_page",
                         "medicare_nh_checklist", "medicare_ltc_cov", "idoa_helpline",
-                        "idoa_alz_dementia", "idoa_aaa_list", "cms_guide"),
+                        "idoa_alz_dementia", "idoa_aaa_list", "cms_guide", "cms_guide_faq"),
         "body": [
             ("What memory care means under Illinois rules", [
                 "<p>IDPH&rsquo;s Alzheimer&rsquo;s plan for 2026 to 2029 describes "
@@ -13947,9 +13947,17 @@ GUIDES = [
                 "state&rsquo;s record, so ask each setting for its prices in "
                 "writing.</p>",
                 "<p>The same plan describes skilled nursing facilities as "
-                "&ldquo;Medicare, Medicaid, and private pay.&rdquo; and the "
-                "Supportive Living Program as a Medicaid HCBS waiver, so those are "
-                "the settings where public money can come in. It also says "
+                "&ldquo;Medicare, Medicaid, and private pay.&rdquo;, but for "
+                "long-term care Medicare.gov says Medicare doesn&rsquo;t pay, "
+                "&ldquo;including care in a nursing home or in the community&rdquo;, "
+                "and that you may be eligible for long-term care through Medicaid if "
+                "you meet your state&rsquo;s eligibility requirements. So for "
+                "long-term memory care in a nursing home, the public payer is "
+                "Medicaid, for a resident who qualifies. The Supportive Living "
+                "Program is a Medicaid HCBS waiver, so it is the other setting where "
+                "public money can come in; IDPH&rsquo;s plan adds that &ldquo;The "
+                "resident is responsible for paying the cost of room and board to "
+                "the SLP provider.&rdquo; It also says "
                 "&ldquo;There are currently "
                 "20 SLP dementia care settings with approximately 520 "
                 "apartments.&rdquo; and that &ldquo;the availability of even costly "
@@ -13974,7 +13982,8 @@ GUIDES = [
                 "as support groups, counseling services and gap filling services. "
                 "For respite, which it describes as short-term relief for caregivers "
                 "for an afternoon or several days, at home or in a facility-based "
-                "setting, it also points to your local Area Agency on Aging. For suburban Cook County, "
+                "setting, it points to your local Area Agency on Aging or the "
+                "Illinois Respite Coalition&rsquo;s search tool. For suburban Cook County, "
                 "which includes Evanston, the Department&rsquo;s list names "
                 "AgeOptions, Inc., at "
                 '<a href="tel:+18006999043">1-800-699-9043</a> (for the suburban '
@@ -13987,22 +13996,34 @@ GUIDES = [
                 '<a href="/guides/dementia-evaluation-parent-illinois/">Getting a '
                 "parent evaluated for dementia near Evanston</a> explains the "
                 "steps.</p>",
-                "<p><strong>Medicare&rsquo;s GUIDE model.</strong> CMS describes "
-                "GUIDE as a voluntary, nationwide model that began on July 1, 2024 "
-                "and will run for 8 years. Its participants are Medicare Part B "
-                "enrolled providers and suppliers who run dementia care programs, "
-                "and the services include care navigation, 24/7 access to a support "
-                "line, caregiver training and education, and respite services up to "
-                "$2,500 annually. "
+                "<p><strong>Medicare&rsquo;s GUIDE model, for a parent still living "
+                "at home.</strong> CMS describes GUIDE as a voluntary, nationwide "
+                "model that began on July 1, 2024 and will run for 8 years, for "
+                "people with dementia enrolled in Medicare Parts A and B (not a "
+                "Medicare Advantage plan or PACE) who have not elected hospice. Its "
+                "participants are Medicare Part B enrolled providers and suppliers "
+                "who run dementia care programs. CMS says that &ldquo;As of July 2026, "
+                "patients living in a memory care unit are not eligible for "
+                "GUIDE.&rdquo; So GUIDE ends when a parent moves into a memory care "
+                "unit. Residents of assisted living and other residential care "
+                "communities are not eligible for GUIDE respite services, though CMS "
+                "says their caregivers are still eligible for GUIDE caregiver "
+                "education and support. For a parent at home, the services include "
+                "care navigation, 24/7 access to a support line, caregiver training "
+                "and education, and respite services up to $2,500 annually for "
+                "qualifying caregivers. "
                 '<a href="/guides/medicare-guide-model-dementia-care/">The GUIDE '
                 "guide</a> explains it in more detail.</p>",
                 "<p><strong>If you suspect abuse or neglect</strong> of a parent 60 "
                 "or older living in the community, the statewide, 24-hour Adult "
                 "Protective Services Hotline is "
                 '<a href="tel:+18668001409">1-866-800-1409</a>. For other public '
-                "lines, including complaints about a care facility, see "
+                "lines, see "
                 '<a href="/guides/illinois-who-to-call/">who to call in Illinois '
-                "when an older parent needs help</a>.</p>",
+                "when an older parent needs help</a>. For a problem with a parent "
+                "who already lives in an assisted living establishment, IDPH&rsquo;s "
+                "Assisted Living page links its complaint form, in PDF and "
+                "online.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>Memory care is one level of care among several. "
@@ -14014,8 +14035,11 @@ GUIDES = [
                 "asks for no name, no email and no phone number, and your answers "
                 "never leave your device.</p>",
                 "<p>This page names no memory care setting and recommends none. It "
-                "does not give a local price, because no source this site cites "
-                "publishes one for Evanston.</p>",
+                "does not give a local memory care price, because no source this "
+                "site cites publishes one for Evanston; "
+                '<a href="/guides/assisted-living-cost-illinois/">what assisted '
+                "living costs in Illinois</a> gives the Chicago-area and Evanston "
+                "assisted living figures this site has found.</p>",
             ]),
         ],
     },
