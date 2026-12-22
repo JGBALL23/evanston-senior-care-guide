@@ -39894,10 +39894,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-22T16:37Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (fire payload: Search Console read of 16 Dec)",
-  "picked": "ACQ-1521 done (PR #461), ACQ-848 done (verified, slots already filled), ACQ-1509 done (post_text P-MC-EV-LAUNCH)",
-  "why": "Worked: Elderwerks listing re-cut as PR #461 for the 23 Dec package; memory-care launch post ready; holiday slots verified; stopped: no-worthwhile-work; resume: 23 Dec town pages"
+  "utc": "2026-12-22T17:09Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
+  "picked": "ACQ-1522 done, ACQ-1523 done (reopened), ACQ-1524 done (reopened), ACQ-1525 done (verified, PR #462)",
+  "why": "Worked: Medicare guide accuracy items fixed, reader-verified, PR #462; lab: commit guard; stopped: no-worthwhile-work; resume: 23 Dec 12:00Z town pages"
  },
  "last_verified_action": "ACQ-1525 done 2026-12-22T17:08Z: Independent reader checked f080cff: all three diagram-note sentences same scope as Medicare.gov SNF Costs (Original Medicare days 1-20 and deductible; no secon…",
  "last_stop": {
@@ -40973,28 +40973,163 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdi7DEt7W751bcMDEh",
-   "utc": "2026-12-22T17:09Z",
-   "since_utc": "2026-12-22T16:56Z",
-   "stock_ready_start": 135,
-   "deliverables": [
-    "correction:claude/accuracy-20261222 5565066",
-    "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-    "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-    "pr:462",
-    "lab:operations built packet:ops/tools/site-commit-guard.sh"
-   ],
-   "time_s": {
-    "tasks": 747,
-    "lab": 75
-   },
-   "mark_utc": "2026-12-22T17:09:42Z",
-   "productive_min": 5
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdi7DEt7W751bcMDEh",
+    "start_utc": "2026-12-22T16:56Z",
+    "end_utc": "2026-12-22T17:09Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
+    "time_by_kind": {
+     "tasks": 12,
+     "lab": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 36,
+     "chars": 136921,
+     "status_calls": 2,
+     "status_chars": 58508,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 3
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 34 the": 1,
+     "close: LOOK BEFORE YOU SAY THERE IS NOTHING": 1,
+     "method-add: True": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 26019
+    },
+    "outcome": "Worked: Medicare guide accuracy items fixed, reader-verified, PR #462; lab: commit guard; stopped: no-worthwhile-work; resume: 23 Dec 12:00Z town pages",
+    "done": 4,
+    "changed": 4,
+    "tasks": "ACQ-1522 done, ACQ-1523 done (reopened), ACQ-1524 done (reopened), ACQ-1525 done (verified, PR #462)",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-22T18:27Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 2.6,
+    "budget_used_hours_7d": 16.2,
+    "productive_min": 5,
+    "deliverables": [
+     "correction:claude/accuracy-20261222 5565066",
+     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
+     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
+     "pr:462",
+     "lab:operations built packet:ops/tools/site-commit-guard.sh"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "The constraint is demand at the decision stage: 98 qualified visitors in 28 days, 6 tour-form views, 0 inquiries. Search Console is unchanged since the 19 Dec read (30 clicks, 5,720 impressions, average position 32.5), and the fire payload carries the older 16 Dec read. The plays that reach a family who is choosing (community and record pages under line D, the smaller ask under line F, the arrival channel under line C, the way of earning, NEXTDOOR, LOCAL-PRESS, paid local search) all wait on the owner. This session cleared the one ready task: the Medicare guide accuracy items are fixed and verified by three independent readings, PR #462. I looked again at every lane. All eight were planned …",
+     "open": {
+      "play": {
+       "basis": "external-event",
+       "why": "TOWN-PAGES has used 22 Dec's three Chicago-day new-guide slots (the owner's page limit). The next town page and its verify-our-line emails open at 23 Dec 06:00 Chicago. HOME-CARE-STATE-LIST waits for the 1 Jan IDPH re-r…"
+      },
+      "operator stock": {
+       "basis": "low-value",
+       "why": "The stock is full for 23 and 24 Dec (50 each). 28 Dec is short by 34, and the most-answered frame (verify-our-line) comes from tomorrow's town pages. Screening another used-up class today would bring about 1 visitor per…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "The open projects and the lab lenses were run earlier today (the lens of operations discovery at 16:32Z). A further lens on the same evidence, with no new read, repeats work. What would change it is new data: a Search C…"
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "Every plannable lane was planned in the last 16 hours. Search and demand were planned within 2 hours on the same Search Console read and gave +0. A new pass needs a new read or a merge of the held pages; without one it …"
+      },
+      "backlog discovery": {
+       "basis": "low-value",
+       "why": "The 991 frontier questions have been explored, and the frontier is not due. Backlog avenues on unchanged evidence would produce busywork, not anything that can end in a family's inquiry."
+      }
+     },
+     "constraint": {
+      "ten_times": "Town Facebook posts brought the most per attempt (34 of 57 early qualified visits); the play is marked exhausted-market and the operator posts one a day. Ten times as many attempts would need more groups and accounts: the owner holds that ceiling (his account; NEXTDOOR waits 44 days).",
+      "next_best": "Write 34 more stock emails for 28 Dec from a used-up class. Its yield, about 1 visitor per 50-100 sends, is below the verify-our-line emails that tomorrow's town pages bring, so it would crowd them out.",
+      "worthwhile_when": "23 Dec 06:00 Chicago (the town-page slots open); a new Search Console read; the owner answering line C, D or F or MODEL; package #460 or PR #462 merged; an organisation's reply or a tour request in the mailbox."
+     }
+    },
+    "considered": "ready: ACQ-1522 worked (PR #462). plan.due: all 8 lanes planned within 16 h on the same evidence; search +0 at 16:05Z on this payload's read; not replanned. lab: operations lens, built ops/tools/site-commit-guard.sh + method. sweep none; frontier not due; unshipped none. plays: TOWN-PAGES 23 Dec 06:00 Chicago (day's slots used), HOME-CARE-STATE-LIST 1 Jan. stock: 23/24 Dec full, 28 Dec short 34, left for town-page verify emails. Owner-held: lines C, D, F, MODEL, NEXTDOOR, LOCAL-PRESS, paid search.",
+    "resume_when": "23 Dec 12:00Z town-page slot opens; or a new Search Console read, a merge of #460/#462, an owner answer, or a reply",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-22T17:09Z",
+      "run": "cse_014eaiSdi7DEt7W751bcMDEh",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "operations",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "assets"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 135,
+     "ready_end": 135,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "packet:ops/tools/site-commit-guard.sh"
+     ]
+    },
+    "next_work": [
+     "play: EMAIL-VERIFY-LINE, next step: worker: with each new town page built under TOWN-PAGES (from 23 Dec: Deerfield and the next towns), run pool-check on its outside domains the same day and draft a verify…",
+     "play: TOWN-PAGES, next step: 22 Dec Chicago's three new-guide slots are used (Des Plaines, Highland Park, Lake Forest). From 23 Dec 06:00 Chicago: Deerfield (West Deerfield and Moraine pages already…",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "operator stock: short by 34 (first day to fill: 2026-12-28)",
+     "project discovery: lens assets",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSfBVGQLrBbYDcqy2XX",
     "start_utc": "2026-12-22T15:56Z",
@@ -51285,137 +51420,10 @@
      "monitoring pass"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdJAYRtxnNGx6mSwYp",
-    "start_utc": "2026-12-19T19:41Z",
-    "end_utc": "2026-12-19T19:44Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (payload: GSC read of 16 Dec, already recorded)",
-    "time_by_kind": {
-     "lab: nothing found": 3,
-     "close": 0
-    },
-    "helper": {
-     "calls": 20,
-     "chars": 105186,
-     "status_calls": 1,
-     "status_chars": 44606,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 4
-    },
-    "refused_by": {
-     "start (annex not read)": 1,
-     "close: OPERATOR STOCK is short by 44 the": 2,
-     "close: LOOK BEFORE YOU SAY THERE IS NOTHING": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "keep"
-     ],
-     "annex_chars": 5857
-    },
-    "outcome": "Worked: rechecked event waits; lab look on the IDPH home-care flyer for ACQ-1401 (still unpublished); stopped: no-worthwhile-work; resume: 20:43Z monitor, #426 merge or 23 Dec Search Console read",
-    "done": 0,
-    "changed": 1,
-    "tasks": "ACQ-1401 waiting_on_data (rechecked)",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-19T20:43Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 3.0,
-    "budget_used_hours_7d": 18.3,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "class": "searched-nothing",
-    "stop": {
-     "reconsidered": "started 20 minutes after the previous session closed with no-worthwhile-work; checked whether anything changed since: #424 merged 15:20Z (already known), #426/#430/#431 still open, no new Search Console read (latest 16 Dec, the payload repeats it), no owner decision without an applied record for the worker, monitor not due until 20:43Z, package done today. Read the ledger (27 entries) and its three untested entries: GEOGRAPHY waits on the 23/30 Dec reads; EASIER-LOCAL-SEARCHES (ACQ-1399) waits on host pages only a normal browser can read, not before 20 Dec 15:00Z; HOME-CARE-STATE-LIST (ACQ-1401) waits on IDPH. My own lab look: rechecked the ACQ-1401 blocker on official sources (IDPH home he…",
-     "open": {
-      "operator stock": {
-       "basis": "low-value",
-       "why": "106 items ready, 21 and 22 Dec full at 50; STATUS.stock.used_up lists every class as giving nothing between 13 and 18 Dec and nothing has changed for any of them today (no new list, route or page); screening a used-up c…"
-      },
-      "project discovery": {
-       "basis": "low-value",
-       "why": "Lenses markets, competitors, objectives and a retrospective were taken in the last two hours with no new evidence since; local-seo's decision-search map was rebuilt at 19:0xZ from the same 16 Dec read, and Bing/DDG were…"
-      },
-      "planning": {
-       "basis": "needs-evidence",
-       "why": "Every lane was planned 16:22Z-19:18Z today at +0; no lane's evidence (Search Console read, reply, merge, owner answer) is newer than its last pass."
-      },
-      "backlog discovery": {
-       "basis": "needs-evidence",
-       "why": "The 25 queued tasks wait on data (reads of 20-30 Dec, IDPH flyer, browser reads) or on Joseph (#426, #430, #431 merges; package lines); none can move without that event."
-      }
-     }
-    },
-    "considered": "event waits ACQ-848/1009/1390/1398/1402 unchanged (#426/#430/#431 open); ledger untested entries read; lab: ACQ-1401 IDPH flyer recheck, not published (empty sprint); plan: all lanes planned today +0, no newer evidence; other lenses taken in last 2h, skipped as redundant; stock: every class used up 13-18 Dec, 106 ready",
-    "resume_when": "monitor 20:43Z; merge of #426 or #430/#431; Search Console read of 23 Dec; IDPH flyer",
-    "sweep_due_left": [],
-    "sessions_24h": 28,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-19T19:44Z",
-      "run": "cse_014eaiSdJAYRtxnNGx6mSwYp",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "local-seo",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "seekers"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 106,
-     "ready_end": 106,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 2,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "operator stock: short by 44 (first day to fill: 2026-12-23)",
-     "project discovery: lens seekers",
-     "planning: build, publish, demand, search",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-22T16:37Z",
+   "written_utc": "2026-12-22T17:09Z",
    "eligible_now": 4,
    "next_due": [
     {
