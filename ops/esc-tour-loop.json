@@ -40820,22 +40820,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdrLJpFidyULufmuAQ",
-   "utc": "2026-12-22T15:31Z",
+   "utc": "2026-12-22T15:32Z",
    "since_utc": "2026-12-22T15:26Z",
    "stock_ready_start": 138,
-   "productive_min": 5,
+   "productive_min": 6,
    "deliverables": [
     "project:PJ12 investigate",
     "stock:verify-our-line +1 (ready 139 of 150)",
     "email_draft:ops/proposals/verify-west-deerfield-2026-12-22.md",
-    "project:PJ03 execute"
+    "project:PJ03 execute",
+    "lab:channels built task:ACQ-1520"
    ],
    "time_s": {
     "projects": 160,
     "stock": 158,
-    "tasks": 37
+    "tasks": 37,
+    "lab": 48
    },
-   "mark_utc": "2026-12-22T15:31:55Z",
+   "mark_utc": "2026-12-22T15:32:43Z",
    "stock_ready_last": 139
   },
   "monitor": {
@@ -72869,10 +72871,10 @@
      "marker": null
     },
     "channels": {
-     "last_utc": "2026-12-21T17:00Z",
-     "run": "cse_014eaiSee59djErFHPgTMW6m",
+     "last_utc": "2026-12-22T15:32Z",
+     "run": "cse_014eaiSdrLJpFidyULufmuAQ",
      "project": null,
-     "result": "Lens channels, 21 Dec 2026. Read: ledger (29 approaches), routine payload Search Console queries (16 Nov-13 Dec), decision-search map, outcomes --days 28 (101 qualified visitors, 6 tour-form views, 0 inquiries). Part 1 (a family-read page not naming the guide): every such class is exhausted-market in the ledger (EMAIL-VERIFY-LINE, 41 written) or waits on line D for the local page it would point to. Part 2 (a way of reaching choosing families never tried in any form): paid search on local care-type searches (assisted living / memory care / dementia care + Evanston), where organic pages sit at …",
+     "result": "LAB LOOK, lens channels, 22 Dec 2026, session cse_014eaiSdrLJpFidyULufmuAQ. Question taken: which way of reaching families who are choosing now has a first test that can go out this week, given that the 14:58Z look (lens partners) found every ranking family-resource page already asked or watched. Sources read today: the five town pages in package #460 (branch claude/package-20261222 build) and their 15 outside domains (pool-check); westdeerfieldtownship.org senior-services, home and contact pages; shieldstownship.com contact, assistance and social-services pages; desplainesil.gov (403); Netli…",
      "marker": null
     },
     "partners": {
@@ -72961,6 +72963,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-22T15:32Z",
+     "run": "cse_014eaiSdrLJpFidyULufmuAQ",
+     "lens": "channels",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1520"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "LAB LOOK, lens channels, 22 Dec 2026, session cse_014eaiSdrLJpFidyULufmuAQ. Question taken: which way of reaching families who are choosing now has a first test that can go out this week, given that the 14:58Z look (lens partners) found every ranking family-resource page already asked or watched. Sources read today: the five town pages in package #460 (branch claude/package-20261222 build) and their 15 outside domains (pool-check); westdeerfieldtownship.org senior-services, home and contact pages; shieldstownship.com contact, assistance and social-services pages; desplainesil.gov (403); Netlify observability for the last 24 hours kept (browser class, urls_with_query top 100; tag counts for fb-lf-1215); Gmail (guide mailbox) for replies to em-1218v01-v03; ops/state.json FB group register for Park Ridge, Des Plaines, Niles, Highland Park, Deerfield. Findings: (1) FACT: the Tuesday local ad in Glenview - Northbrook Neighbors (tue-gvnb-1222, posted today, 66.1K members, never posted to before) shows about 5 browser page requests on three tagged landings within hours (Northbrook and Glenview who-to-call pages, the holiday-visit guide), against 0 browser landings for fb-lf-1215 on its second day. HYPOTHESIS: large groups with a designated ad day and a town page as landing are the remaining volume of FB-LINK-POSTS; the group register shows no other eligible large group in the area (Niles and Park Ridge groups outside his area or sale/private; Highland Park and Deerfield groups ban promotion), so ten times needs new groups or other designated-ad-day venues, which the register says do not exist today. (2) The new town pages' named organisations give one verify email (em-1228v01, built), the rest already written to or with no route. (3) Untried channels weighed against the ledger: business profile, video, audio, Q&A and forums all have dated frontier verdicts with nothing changed; EASIER-LOCAL-SEARCHES is queued as an experiment and its pages wait on the daily page limit (three used today). Verdict: one item built (em-1228v01), one fact recorded for the operator's play (FB-LINK-POSTS); no new channel with a first test this week that does not need the owner. What would reopen: the +48 h read of tue-gvnb-1222 on 24 Dec (if it brings an assessment start or a tour-form view, the designated-ad-day format becomes the play to scale, and the question becomes which groups farther out in the ground GEOGRAPHY covers allow it)."
+    },
     {
      "utc": "2026-12-22T14:58Z",
      "run": "cse_014eaiSd7ZZxswWU354vDExx",
@@ -73688,18 +73704,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens experiments, own question: has any number moved since the last reads? Yes, one: Google-referred browser page requests on 19 Dec (06:00Z to 21:44Z, Netlify topk referrers, text/html, browser class, totals only) = 21, against scoreboard search visitors of 0, 1, 3, 2, 1, 0 on 13-18 Dec. Only 2 of them landed on the home page (2 landed?s=google beacons, both went on to viewed-tour-questions); the rest landed on guides, which fire no beacon (the monitor's 19 Dec note names /assisted-living-evanston/ 8 and va-caregiver 7 browser requests). Netlify keeps 24 hours here, so the day before cannot be re-read for comparison, and referrer cannot be split by landing page. Decision: keep (no change); nothing to build on one day. The question goes to the Search Console read of 23 Dec: which pages and queries rose (LOCAL-INTENT and SEARCH-STATEWIDE entries), and whether it holds on 20-22 Dec in the monitor's daily rows. Empty sprint, said plainly."
-    },
-    {
-     "utc": "2026-12-19T21:20Z",
-     "run": "cse_014eaiSdL6tATui7s6AMhz5r",
-     "lens": "open-field",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 5,
-     "quick": true,
-     "result": "Lab look (lens open-field), 19 Dec 2026, ESCG worker cse_014eaiSdL6tATui7s6AMhz5r: are new senior living communities opening near Evanston, so that a guide on checking a community that is not open yet could meet families early? Sources read today: evanstonnow.com (Pioneer Place redevelopment, 16 Nov 2026; re-read by this session: \"Three Crowns Park broke ground Monday\", \"convert 80 now-vacant studio apartments into 21 one- and two-bedroom units\", \"construction is expected to take around 18 months\"); cityofevanston.org weekly City Manager memos of 20 Feb 2026 (1629 Chicago Ave: conversion of a building's independent living units to assisted living, application pending staff review; no later outcome found) and 10 Jul 2026 (Pioneer building, assisted living to independent living); northbrook.il.us board summary of 11 Aug 2026 (preliminary review of an affordable senior living facility at 333 Skokie Blvd, concept only); therecordnorthshore.org 16 Dec 2026 (Wilmette convent site sold to a home developer, senior housing not pursued); dph.illinois.gov assisted living page and the Life Care permit form (permit required for life care contracts; life-safety surveys prior to licensure). ilga.gov refused automated reading (403), so the statute text was not quoted. Candidates weighed: 1. A guide \"checking a community that is not open yet\" (licence, deposit, entrance-fee permit). No new community is opening in the area in 2026-27, so no family near Evanston faces this decision now. Dropped: low value today. 2. Watching the two Evanston conversions (assisted living capacity added at 1629 Chicago Ave; removed in the Pioneer building). Writing about them names communities' facts beyond the one Evanston list, which is the owner's open line D (ACQ-1398). Not built; noted for that decision. 3. Northbrook 333 Skokie Blvd affordable senior living: concept stage, unverified detail. Watch: a formal application on the Village's agenda. Verdict: empty sprint. No test built; nothing in the area makes a pre-opening guide worth a page today. Reopen when a new licensed community in the area files for opening or a 2027 opening is announced."
     }
    ],
    "lenses": [
@@ -73850,9 +73854,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
+    "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-22T14:58Z",
+    "last_utc": "2026-12-22T15:32Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
