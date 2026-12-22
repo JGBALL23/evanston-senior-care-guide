@@ -541,6 +541,25 @@
    "not_before_utc": "2026-12-23T21:00Z",
    "score": 9.0,
    "found_utc": "2026-12-21T21:03Z"
+  },
+  {
+   "id": "ACQ-1526",
+   "task": "Live-page improvement (review PR against main, lane search): link the new local page /guides/memory-care-evanston/ (live since 22 Dec 16:32Z) from the live guides that a family weighing memory care near Evanston reads: pay-for-memory-care-illinois, dementia-evaluation-parent-illinois, parent-with-dementia-wandering-missing-illinois and evanston-who-to-call. One sentence per page, in the section where the reader is deciding on memory care, naming the page by its title; no new claim, no community named, assisted-living-evanston (Westminster Place presentation) untouched.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:links-to-memory-care-evanston",
+   "evidence": "Live read 22 Dec 2026 ~18:10Z: sitemap.xml lists /guides/memory-care-evanston/ (200); only /guides/ and illinois-memory-care-assisted-living link to it; 0 links from pay-for-memory-care-illinois (48 impressions, pos 47.6, GSC 16 Nov-13 Dec), dementia-evaluation-parent-illinois (10 impr, 1 click), parent-with-dementia-wandering-missing-illinois (15 impr, 1 click), evanston-who-to-call (16 impr). Local memory-care queries in the same read: memory care evanston il 15, memory care communities evanston il 11, memory care facilities evanston il 10, memory care facility 8, community 7, dementia care evanston il 11, alzheimer's care evanston il 10 (72 impressions, 0 clicks). decision-search-map gaps 1 and 5.",
+   "expected_tour_acquisition_value": "Gives the only local memory-care page internal links from topical pages already shown in search, so it is crawled and ranked sooner for the 72 monthly local memory-care impressions; readers of the statewide dementia guides who live near Evanston reach a local decision page one step from the tour path.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Review PR open against main from claude/links-memory-care-evanston with the four links, build and the five checks passing, the changed sentences verified by an independent reader, PR number in planner/lanes[id=search]/open_prs.",
+   "score": 9.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-22T17:58Z"
   }
  ],
  "completed": [
@@ -40974,9 +40993,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc6bVmYUCi96RU38Z4",
-   "utc": "2026-12-22T17:57Z",
+   "utc": "2026-12-22T17:58Z",
    "since_utc": "2026-12-22T17:57Z",
-   "stock_ready_start": 135
+   "stock_ready_start": 135,
+   "time_s": {
+    "planning": 85
+   },
+   "mark_utc": "2026-12-22T17:58:25Z"
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
@@ -51864,9 +51887,9 @@
     ],
     "owner_open": 23,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-22T16:05Z",
-    "last_plan_result": "22 Dec 16:0xZ: the fire payload carries the Search Console read of 16 Dec (period 16 Nov-13 Dec), older than the 19 Dec read on file (5,720 impressions, 30 clicks); no new query evidence since the 13:33Z pass. New since: #455 memory-care-evanston and #460 town pages merged, not live yet; their sear…",
-    "last_plan_run": "cse_014eaiSfBVGQLrBbYDcqy2XX"
+    "last_planned_utc": "2026-12-22T17:58Z",
+    "last_plan_result": "Read live sitemap and internal links to the page that went live today (memory-care-evanston): only /guides/ and one statewide guide link to it; 4 topical live pages with impressions do not. Added the link PR (ACQ-1526). Other map gaps wait on line D or on measurement after merges (#407, #429).",
+    "last_plan_run": "cse_014eaiSc6bVmYUCi96RU38Z4"
    },
    {
     "id": "technical",
@@ -51919,9 +51942,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-22T16:04Z",
-    "last_plan_result": "22 Dec 16:1xZ: new evidence since 13:33Z is #460 (Des Plaines, Highland Park, Lake Forest who-to-call) and #455 (memory care) merged 15:30Z but not live yet (404 at 16:08Z; publish runs at :27). Post slots: Lake Forest 27 Dec and 3 Jan, Wilmette 28 Dec and 4 Jan, Winnetka 29 Dec and 6 Jan all hold …",
-    "last_plan_run": "cse_014eaiSfBVGQLrBbYDcqy2XX"
+    "last_planned_utc": "2026-12-22T17:58Z",
+    "last_plan_result": "Looked again after the 16:04Z pass: the only new local asset (memory-care-evanston) already has its post (ACQ-1509); stock at 135 of 150 with 34 class pools used up; the seven-town group admin asked at 15:36Z, no answer yet. No candidate with new evidence.",
+    "last_plan_run": "cse_014eaiSc6bVmYUCi96RU38Z4"
    },
    {
     "id": "partnerships",
@@ -52365,6 +52388,8 @@
    }
   ],
   "log": [
+   "2026-12-22T17:58Z distribution +0: Looked again after the 16:04Z pass: the only new local asset (memory-care-evanston) already has its post (ACQ-1509); stock at 135 of 150 with 34 class pools us…",
+   "2026-12-22T17:58Z search +1: Read live sitemap and internal links to the page that went live today (memory-care-evanston): only /guides/ and one statewide guide link to it; 4 topical live …",
    "2026-12-22T16:05Z search +0: 22 Dec 16:0xZ: the fire payload carries the Search Console read of 16 Dec (period 16 Nov-13 Dec), older than the 19 Dec read on file (5,720 impressions, 30 cli…",
    "2026-12-22T16:04Z distribution +0: 22 Dec 16:1xZ: new evidence since 13:33Z is #460 (Des Plaines, Highland Park, Lake Forest who-to-call) and #455 (memory care) merged 15:30Z but not live yet (4…",
    "2026-12-22T14:57Z demand +0: 22 Dec 15:0xZ: same evidence as the demand-questions sweep this session: no uncovered family question with public evidence; 82 slugs on drafts checked; Open li…",
@@ -52402,9 +52427,7 @@
    "2026-12-21T19:57Z conversion +0: 21 Dec 20:0xZ: 28-day read 6 tour-form views, 5 assessment starts, 0 inquiries; tour form and assessment held by owner word of 16 Dec until 25 genuine views (A…",
    "2026-12-21T19:57Z demand +0: 21 Dec 20:0xZ: fire payload repeats the 16 Dec Search Console read already checked at 16:58Z; checked uncovered-need candidates (dialysis, adult child with dev…",
    "2026-12-21T19:28Z distribution +0: 21 Dec 19:4xZ: no new evidence since the 18:58Z pass: no new post read, reply or Search Console read (newest 19-20 Dec; the fire payload repeats the 16 Dec rea…",
-   "2026-12-21T19:28Z partnerships +0: 21 Dec 19:4xZ: new evidence since the 18:29Z pass is Gmail (metadata and snippets only): 2 organisation replies to today's 15:58-16:00Z sends, both declines (a…",
-   "2026-12-21T18:58Z search +0: 21 Dec 19:0xZ: the fire payload's Search Console read is dated 16 Dec (older than the 19 Dec read on file). Checked its near-page-one pages: care-facility-comp…",
-   "2026-12-21T18:58Z distribution +0: 21 Dec 19:0xZ: no open distribution map items; ledger FB-LINK-POSTS exhausted-market, the three after-holiday post slots wait on the owner (ACQ-848); hospital …"
+   "2026-12-21T19:28Z partnerships +0: 21 Dec 19:4xZ: new evidence since the 18:29Z pass is Gmail (metadata and snippets only): 2 organisation replies to today's 15:58-16:00Z sends, both declines (a…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
