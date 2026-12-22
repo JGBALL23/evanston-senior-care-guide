@@ -583,24 +583,6 @@
    "priority": 2,
    "found_utc": "2026-12-22T00:54Z",
    "waiting_for": "PR #455 merged and /guides/memory-care-evanston/ live (200)"
-  },
-  {
-   "id": "ACQ-1518",
-   "task": "Verify the correction to illinois-parent-refuses-to-move-guardianship (commit f0732e9 on claude/accuracy-20261222, PR #459)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-parent-refuses-to-move-guardianship:f0732e9",
-   "priority": 1,
-   "evidence": "ACQ-1517; PR #459",
-   "expected_tour_acquisition_value": "quality gate before the correction enters the package",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-22T13:33Z"
   }
  ],
  "completed": [
@@ -39672,6 +39654,30 @@
    },
    "done_utc": "2026-12-22T13:33Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1518",
+   "task": "Verify the correction to illinois-parent-refuses-to-move-guardianship (commit f0732e9 on claude/accuracy-20261222, PR #459)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-parent-refuses-to-move-guardianship:f0732e9",
+   "priority": 1,
+   "evidence": "ACQ-1517; PR #459",
+   "expected_tour_acquisition_value": "quality gate before the correction enters the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-22T13:33Z",
+   "result": "Independent reader (agent, fresh context) checked the one sentence f0732e9 changed in illinois-parent-refuses-to-move-guardianship: quotecheck 25/25 FOUND; the removed quotation is not on CDEL's help-desk page today; office, nonprofit status and 'must call' line confirmed on cdelaw.org pages read 22 Dec; scope same; links identical to main; check-guides 10664/0. 'Corrections verified' in the packet. Note left by the reader (not a defect): an unchanged sentence gives the phone hours as Monday to Friday from the contact page, while the help-desk page says to call daily 9 to noon.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #459 f0732e9"
+   },
+   "done_utc": "2026-12-22T13:35Z"
   }
  ],
  "blocked": [],
@@ -39682,7 +39688,7 @@
   "picked": "ACQ-1510 done, ACQ-1511 done, ACQ-1512 done, ACQ-1513 done, ACQ-1514 done, ACQ-1515 done, ACQ-1516 done",
   "why": "Worked: Des Plaines, Highland Park, Lake Forest town pages built and reader-verified (PRs #456-#458); Tuesday post slot to new 66K group; stopped: no-worthwhile-work; resume: 14:00Z package cut"
  },
- "last_verified_action": "ACQ-1517 done 2026-12-22T13:33Z: Audited the live guides' quotations that quotecheck --all (main da6ff65, 22 Dec) could not confirm. Legal Aid Chicago's How We Help list holds word for word (W…",
+ "last_verified_action": "ACQ-1518 done 2026-12-22T13:35Z: Independent reader (agent, fresh context) checked the one sentence f0732e9 changed in illinois-parent-refuses-to-move-guardianship: quotecheck 25/25 FOUND; the…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -40759,19 +40765,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeVDarDwgGDU12NpTm",
-   "utc": "2026-12-22T13:33Z",
+   "utc": "2026-12-22T13:35Z",
    "since_utc": "2026-12-22T13:11Z",
    "stock_ready_start": 138,
    "productive_min": 9,
    "time_s": {
     "lab": 499,
     "planning": 738,
-    "tasks": 129
+    "tasks": 224
    },
-   "mark_utc": "2026-12-22T13:33:46Z",
+   "mark_utc": "2026-12-22T13:35:21Z",
    "deliverables": [
     "research:investigate-alternative-approaches (play)",
-    "correction:PR #459 (f0732e9)"
+    "correction:PR #459 (f0732e9)",
+    "verification:PR #459 f0732e9"
    ],
    "current": {
     "what": "plan:search",
