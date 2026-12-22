@@ -542,6 +542,21 @@
    "not_before_utc": "2026-12-23T21:00Z",
    "score": 9.0,
    "found_utc": "2026-12-21T21:03Z"
+  },
+  {
+   "id": "ACQ-1528",
+   "task": "Review caregiver-support-groups-evanston under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:caregiver-support-groups-evanston",
+   "priority": 1,
+   "evidence": "build commit edeee5c on branch claude/caregiver-groups-evanston (ACQ-1399 part b)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/caregiver-support-groups-evanston.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-22T20:05Z"
   }
  ],
  "completed": [
@@ -41037,9 +41052,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScMnZ2KEmk83YatmhA",
-   "utc": "2026-12-22T19:56Z",
+   "utc": "2026-12-22T20:06Z",
    "since_utc": "2026-12-22T19:56Z",
-   "stock_ready_start": 89
+   "stock_ready_start": 89,
+   "current": {
+    "what": "plan:distribution",
+    "since_utc": "2026-12-22T20:06Z"
+   },
+   "time_s": {
+    "planning": 632
+   },
+   "mark_utc": "2026-12-22T20:06:32Z"
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
@@ -51987,9 +52010,9 @@
     ],
     "owner_open": 24,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-22T17:58Z",
-    "last_plan_result": "Read live sitemap and internal links to the page that went live today (memory-care-evanston): only /guides/ and one statewide guide link to it; 4 topical live pages with impressions do not. Added the link PR (ACQ-1526). Other map gaps wait on line D or on measurement after merges (#407, #429).",
-    "last_plan_run": "cse_014eaiSc6bVmYUCi96RU38Z4"
+    "last_planned_utc": "2026-12-22T20:06Z",
+    "last_plan_result": "22 Dec 20:2xZ: fire payload again carries the 16 Dec Search Console read (period 16 Nov-13 Dec), older than the 19 Dec read on file; no new query since the 17:58Z pass. The one local gap it names that needed no owner decision ('caregiver support evanston', pos 21-22, no click) was built this sessio…",
+    "last_plan_run": "cse_014eaiScMnZ2KEmk83YatmhA"
    },
    {
     "id": "technical",
@@ -52042,9 +52065,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-22T17:58Z",
-    "last_plan_result": "Looked again after the 16:04Z pass: the only new local asset (memory-care-evanston) already has its post (ACQ-1509); stock at 135 of 150 with 34 class pools used up; the seven-town group admin asked at 15:36Z, no answer yet. No candidate with new evidence.",
-    "last_plan_run": "cse_014eaiSc6bVmYUCi96RU38Z4"
+    "last_planned_utc": "2026-12-22T20:06Z",
+    "last_plan_result": "22 Dec 20:2xZ: the only new local asset since 17:58Z is the caregiver-groups page, on a review branch, not live: a post for it waits until it is on main (a post linking a 404 fails). Stock and class pools unchanged since the 17:58Z pass; nothing new passes the gate.",
+    "last_plan_run": "cse_014eaiScMnZ2KEmk83YatmhA"
    },
    {
     "id": "partnerships",
@@ -52488,6 +52511,8 @@
    }
   ],
   "log": [
+   "2026-12-22T20:06Z distribution +0: 22 Dec 20:2xZ: the only new local asset since 17:58Z is the caregiver-groups page, on a review branch, not live: a post for it waits until it is on main (a pos…",
+   "2026-12-22T20:06Z search +0: 22 Dec 20:2xZ: fire payload again carries the 16 Dec Search Console read (period 16 Nov-13 Dec), older than the 19 Dec read on file; no new query since the 17:…",
    "2026-12-22T18:57Z partnerships +0: 22 Dec 19:1xZ: opportunity_map has no open item; the 8 ACT items (weak ties, estate sales, home health, Stephen ministry and others) date from 3-4 Dec with the…",
    "2026-12-22T18:57Z demand +0: 22 Dec 19:1xZ: fire payload again carries the 16 Dec Search Console read (period 16 Nov-13 Dec), already checked against drafts at 21 Dec 16:58Z, 19:57Z and 21…",
    "2026-12-22T17:58Z distribution +0: Looked again after the 16:04Z pass: the only new local asset (memory-care-evanston) already has its post (ACQ-1509); stock at 135 of 150 with 34 class pools us…",
@@ -52525,9 +52550,7 @@
    "2026-12-21T21:03Z partnerships +0: 21 Dec 21:4xZ: new since 19:28Z: two org replies after the 19:4x pass: the insurance regulator's PDF request (reply_draft with the PDF already prepared at 18:3…",
    "2026-12-21T21:03Z distribution +1: 21 Dec 21:4xZ: new evidence since the 19:28Z pass is this session's Netlify read: holiday post hol-wil-1221 (Wilmette) brought 4 distinct Facebook click ids on…",
    "2026-12-21T20:28Z technical +0: Main unchanged since the clean crawl of session cse_014eaiSerocUiJQR9HBBrGMt (main da6ff65, last merge #445 at 15:21Z); technical PRs #450/#451 already in the …",
-   "2026-12-21T20:28Z build +0: Checked every query group with 9+ impressions in the routine payload's Search Console read (16 Nov-13 Dec) against main's sitemap (137 URLs, main da6ff65): eac…",
-   "2026-12-21T19:57Z conversion +0: 21 Dec 20:0xZ: 28-day read 6 tour-form views, 5 assessment starts, 0 inquiries; tour form and assessment held by owner word of 16 Dec until 25 genuine views (A…",
-   "2026-12-21T19:57Z demand +0: 21 Dec 20:0xZ: fire payload repeats the 16 Dec Search Console read already checked at 16:58Z; checked uncovered-need candidates (dialysis, adult child with dev…"
+   "2026-12-21T20:28Z build +0: Checked every query group with 9+ impressions in the routine payload's Search Console read (16 Nov-13 Dec) against main's sitemap (137 URLs, main da6ff65): eac…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
