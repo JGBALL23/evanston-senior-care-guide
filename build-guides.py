@@ -28929,8 +28929,9 @@ GUIDES = [
                 '<a href="tel:+18474324110">847-432-4110</a>, open Monday to '
                 "Thursday 9 a.m. to 4 p.m. and Friday 9 a.m. to 1 p.m. The City "
                 "says &ldquo;All programs are available to individuals age 50 and "
-                "older&rdquo;; many programs need a yearly membership ($35 for a "
-                "resident, $60 for a resident couple). Its Programs and Services "
+                "older&rdquo;; the City says &ldquo;A nominal membership fee is "
+                "required for participation in many of the free programs&rdquo; "
+                "($35 for a resident, $60 for a resident couple). Its Programs and Services "
                 "page says &ldquo;social services including information and "
                 "referral, counseling, a medical equipment loan closet, and a "
                 "telephone reassurance program are open to the entire community "
@@ -28960,8 +28961,11 @@ GUIDES = [
                 "gives referrals and can help with &ldquo;understanding and "
                 "completing forms, applying for benefits&rdquo; and more, in "
                 "&ldquo;free, confidential one-on-one appointments&rdquo;. Drop-in "
-                "hours are Tuesdays and Thursdays, 10 a.m. to 1 p.m.; "
-                'call the library on <a href="tel:+18474320216">847-432-0216</a>, '
+                "hours are Tuesdays and Thursdays, 10 a.m. to 1 p.m., and "
+                "appointments Monday to Friday, 9 a.m. to 5 p.m. The library "
+                "says: &ldquo;We also provide short-term case management to connect "
+                "patrons to longer-term support.&rdquo; "
+                'Call the library on <a href="tel:+18474320216">847-432-0216</a>, '
                 "extension 147.</p>",
                 "<p><strong>Illinois Senior HelpLine</strong>, "
                 '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
@@ -29003,7 +29007,8 @@ GUIDES = [
                 "Highland Park.&rdquo; It runs on Mondays, Wednesdays and Fridays "
                 "from 9:00 a.m. to 3:30 p.m., stops at the Senior Center, the "
                 "library, Highland Park Hospital and shops, and is wheelchair "
-                "accessible.</p>",
+                "accessible. The City says &ldquo;Seniors accompanied by aides for "
+                "mobility assistance are also welcome on the Connector.&rdquo;</p>",
                 "<p><strong>Rides beyond town.</strong> Moraine Township runs a "
                 "door-to-door van for its disabled residents and seniors who no "
                 "longer drive. The township says &ldquo;Rides are scheduled "
@@ -29011,13 +29016,18 @@ GUIDES = [
                 "15-miles from Township borders (Evanston, the VA, "
                 "Libertyville).&rdquo; and &ldquo;Fares are $4 each way and $2 each "
                 "way for income-qualified residents.&rdquo; Medical trips come "
-                "first. Call "
+                "first, and &ldquo;Caregivers are required to accompany wheelchair "
+                "riders (caregivers ride free).&rdquo; Call "
                 '<a href="tel:+18474323000">847-432-3000</a> to book. West '
                 "Deerfield Township&rsquo;s Going Places service takes its "
                 "registered residents with mobility challenges to medical "
                 "appointments, up to 2 round trips a week, booked up to 30 days "
                 "ahead on 847-945-0614, extension 310; the township says "
-                "&ldquo;Your caregiver may ride with you.&rdquo;</p>",
+                "&ldquo;Your caregiver may ride with you.&rdquo; Riders get to and "
+                "from the van on their own or with their caregiver, "
+                "&ldquo;Drivers are not allowed to enter homes to assist "
+                "riders&rdquo;, pick-ups start at 9 a.m. and the appointment must "
+                "end by 3:30 p.m.</p>",
                 "<p><strong>Equipment.</strong> The Senior Center&rsquo;s medical "
                 "equipment loan closet says &ldquo;Senior Center members &amp; "
                 "Highland Park residents may borrow medical equipment "
@@ -29033,7 +29043,8 @@ GUIDES = [
             ]),
             ("Money and food", [
                 "<p><strong>Food pantries.</strong> Moraine Township says "
-                "township residents may use its food pantry, open Monday 2 to 4 "
+                "&ldquo;All income-qualified Moraine Township residents are "
+                "eligible to visit the Food Pantry&rdquo;, open Monday 2 to 4 "
                 "p.m., Tuesday 10 a.m. to noon and Wednesday 1:30 to 3:30 p.m.; "
                 "questions go to the township on 847-432-3240. West Deerfield "
                 "Township&rsquo;s pantry serves the residents of its township, "
@@ -29043,8 +29054,19 @@ GUIDES = [
                 "Township residents, and that residents &ldquo;experiencing a "
                 "hardship due to a current emergency such as loss of income, "
                 "reduction in hours, medical illness, among others are "
-                "encouraged to apply.&rdquo; General Assistance applicants must "
-                "meet state-mandated qualifications; call 847-432-3240.</p>",
+                "encouraged to apply.&rdquo; Its General Assistance gives Moraine "
+                "Township residents &ldquo;assistance up to $1800 towards monthly "
+                "basic living expenses such as rent, utilities, &amp; food&rdquo;, "
+                "but the township says: &ldquo;You may be eligible for General "
+                "Assistance if you are unemployed and actively seeking "
+                "employment, or are currently awaiting a decision on a social "
+                "security disability claim.&rdquo; Call 847-432-3240.</p>",
+                "<p><strong>Snow and grass.</strong> The City&rsquo;s Senior "
+                "Center lists a Volunteer Snow Shoveling and Grass Cutting "
+                "Program for low income seniors and low income disabled "
+                "residents, and says: &ldquo;Income qualifications are: $33,562 "
+                "for a one (1) person household or $44,533 for a two (2) person "
+                "household.&rdquo;</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>These offices answer the first questions. The slower one, "
