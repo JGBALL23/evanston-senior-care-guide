@@ -577,21 +577,6 @@
    "done_when": "a reviewed pull request for the page is open and named for the package of 22 Dec, or a verdict says why it cannot be built without held material",
    "status": "ready",
    "found_utc": "2026-12-22T00:19Z"
-  },
-  {
-   "id": "ACQ-1504",
-   "task": "Release the 33 email drafts in growth.json that are on hold under 'step 8 closes a class at eight' (29 to congregations, 2 to home health agencies, 2 others; prepared 4 to 13 Dec). That class-closing rule was removed on 17 and 18 Dec as a restriction the owner had not authorized (ops/GOVERNANCE.md, corrections of 18 Dec), and the hold text itself says the eight earlier sends were defective and are no verdict on the class. For each draft: check the organisation's domain hash against state.json and growth.json again (nothing sent to it since), read its page again (the address is still published there, the line about it is still true), bring any dated sentence up to date, and set it to ready; drop it with the reason if a check fails. Say in the result how many are ready. Timing is the operator's judgment, not a rule: clergy read little in Christmas week, so most may serve better from 28 Dec.",
-   "workstream": "distribution",
-   "lane": "distribution",
-   "source": "audit",
-   "key": "stock:release-33-drafts-held-under-removed-rule-1222",
-   "priority": 1,
-   "evidence": "growth.json, 22 Dec 00:35Z: 33 items with status hold and hold_reason naming the eight-sends class rule (F601, 4 Dec: 'The supervising session decides whether the defective sends count; ready on its word'). The rule is gone since 18 Dec and nobody gave the word. A congregation's care ministry stands beside families when a parent declines; the clean test of this class (29 emails) has never been run. the owner's audit session, on his words of 21 Dec 2026, 18:08 Chicago (owner_decisions 2026-12-22T00:08Z)",
-   "expected_tour_acquisition_value": "33 prepared first contacts put back into the stock; measured by answers per 10 sent against the 4 in 10 of the check-your-line emails",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each of the 33 is ready after its checks or dropped with a reason, and the count is in the result",
-   "status": "ready",
-   "found_utc": "2026-12-22T00:30Z"
   }
  ],
  "completed": [
@@ -39320,6 +39305,28 @@
     "ref": "ops/research/staff-mailbox-reopen-2026-12-22.md"
    },
    "done_utc": "2026-12-22T00:31Z"
+  },
+  {
+   "id": "ACQ-1504",
+   "task": "Release the 33 email drafts in growth.json that are on hold under 'step 8 closes a class at eight' (29 to congregations, 2 to home health agencies, 2 others; prepared 4 to 13 Dec). That class-closing rule was removed on 17 and 18 Dec as a restriction the owner had not authorized (ops/GOVERNANCE.md, corrections of 18 Dec), and the hold text itself says the eight earlier sends were defective and are no verdict on the class. For each draft: check the organisation's domain hash against state.json and growth.json again (nothing sent to it since), read its page again (the address is still published there, the line about it is still true), bring any dated sentence up to date, and set it to ready; drop it with the reason if a check fails. Say in the result how many are ready. Timing is the operator's judgment, not a rule: clergy read little in Christmas week, so most may serve better from 28 Dec.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "audit",
+   "key": "stock:release-33-drafts-held-under-removed-rule-1222",
+   "priority": 1,
+   "evidence": "growth.json, 22 Dec 00:35Z: 33 items with status hold and hold_reason naming the eight-sends class rule (F601, 4 Dec: 'The supervising session decides whether the defective sends count; ready on its word'). The rule is gone since 18 Dec and nobody gave the word. A congregation's care ministry stands beside families when a parent declines; the clean test of this class (29 emails) has never been run. the owner's audit session, on his words of 21 Dec 2026, 18:08 Chicago (owner_decisions 2026-12-22T00:08Z)",
+   "expected_tour_acquisition_value": "33 prepared first contacts put back into the stock; measured by answers per 10 sent against the 4 in 10 of the check-your-line emails",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each of the 33 is ready after its checks or dropped with a reason, and the count is in the result",
+   "status": "done",
+   "found_utc": "2026-12-22T00:30Z",
+   "result": "33 of 33 released to ready (not before 23 Dec 14:30Z; timing note for the operator: congregations may do better from 28 Dec). Checks 22 Dec: no address in any shipped item, no address or domain hash in state.json or shipped growth items. Address re-read on the organisation's own page by curl: found on 20; 2 are follow-ups in their 18 Nov threads; 11 pages are script-built or blocked to automated reads (address not confirmed; the operator reads it that day as the standing safeguard says and skips if absent), one of them a named ministry contact to skip if it is a personal consumer address. One dated sentence brought up to date: em-1208p14 (Chanukah lighting 'this week' removed; subject general). 0 dropped.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/growth.json: 33 items released (released.by ACQ-1504)"
+   },
+   "done_utc": "2026-12-22T00:34Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -39330,7 +39337,7 @@
   "picked": "none (play:TOWN-PAGES step, investigate:experiments-while-waiting)",
   "why": "Worked: Des Plaines town-page source pack prepared for the 22 Dec slot (TOWN-PAGES), area experiments-while-waiting looked at; stopped: no-worthwhile-work; resume: 22 Dec 12:00Z window, new guide slot"
  },
- "last_verified_action": "ACQ-1503 done 2026-12-22T00:31Z: Hospital and rehabilitation class screened again under the staff-mailbox reading, plus skilled nursing social services and the three parishes named in walled-s…",
+ "last_verified_action": "ACQ-1504 done 2026-12-22T00:34Z: 33 of 33 released to ready (not before 23 Dec 14:30Z; timing note for the operator: congregations may do better from 28 Dec). Checks 22 Dec: no address in any …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -40407,19 +40414,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdcfnUgVaqhobAmiY4",
-   "utc": "2026-12-22T00:31Z",
+   "utc": "2026-12-22T00:34Z",
    "since_utc": "2026-12-22T00:26Z",
    "stock_ready_start": 102,
-   "productive_min": 2,
+   "productive_min": 4,
    "deliverables": [
     "post_text:ops/growth.json ready P-TUE-GVNB-1222",
     "email_draft:ops/growth.json em-1222g01, fm-1222f01, P-WGV-GLENVIEW",
-    "research_report:ops/research/staff-mailbox-reopen-2026-12-22.md"
+    "research_report:ops/research/staff-mailbox-reopen-2026-12-22.md",
+    "email_draft:ops/growth.json: 33 items released (released.by ACQ-1504)"
    ],
    "time_s": {
-    "tasks": 350
+    "tasks": 506
    },
-   "mark_utc": "2026-12-22T00:31:50Z"
+   "mark_utc": "2026-12-22T00:34:26Z"
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"

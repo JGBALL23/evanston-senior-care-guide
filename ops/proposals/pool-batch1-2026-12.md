@@ -307,13 +307,13 @@ P.S. If you would rather I not write again, reply no.
 ## 14. Beth Emet The Free Synagogue (variant B)
 
 - Send to: office@bethemet.org (general address on https://bethemet.org/about/clergy-and-staff/contact-us/, read 6 Dec 2026)
-- Tag: em-1208p14; not before 2026-12-10T14:30Z (moved 9 Dec 2026 after the rewrite)
+- Tag: em-1208p14; not before 2026-12-23T14:30Z (22 Dec 2026, ACQ-1504, cse_014eaiSdcfnUgVaqhobAmiY4: the dated sentence about the Chanukah lighting, past since 12 Dec, removed and the subject made general; nothing else changed)
 
-Subject: After the Chanukah visits
+Subject: After the holiday visits
 
 Hello,
 
-Beth Emet calls itself a community rooted in care, and this week brings the Chanukah lighting with Beit Sefer and the JCC. Holiday visits are often when grown children first notice a parent struggling. Our page is for the week after, on what an Evanston family can do next:
+Beth Emet calls itself a community rooted in care. Holiday visits are often when grown children first notice a parent struggling. Our page is for the week after, on what an Evanston family can do next:
 
 https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=em-1208p14
 
