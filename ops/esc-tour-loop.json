@@ -543,22 +543,22 @@
    "found_utc": "2026-12-21T21:03Z"
   },
   {
-   "id": "ACQ-1522",
-   "task": "LIVE ACCURACY, one guide: on does-medicare-pay-for-senior-care three items did not match the supervising session's own fetch of the page's cited sources on 22 Dec 2026 (all 25 sources were read): the quotation \"$0 coinsurance\" and the dollar figures $17,360 and $17,760. None is part of package #460 (they were on the page before). Read the cited pages again: if a quotation is no longer there word for word, correct it or turn it into a paraphrase; if a figure is this site's own arithmetic (80 days at the daily coinsurance), say on the page that it is computed and from which published figures. One review pull request against main if anything changes; nothing if all three hold.",
+   "id": "ACQ-1524",
+   "task": "Verify the corrections to does-medicare-pay-for-senior-care at claude/accuracy-20261222 commit e8283ba (the sentences that commit changed) under the review rules",
    "workstream": "search",
-   "lane": "accuracy",
-   "source": "supervisor",
-   "key": "medicare-guide-unmatched-20261222",
-   "evidence": "tools/qcheck.py on origin/pr460, 22 Dec 15:24Z: does-medicare-pay-for-senior-care: 37 quotations, 1 telephone number, 10 dollar figures, 4 not matched (the quotation counted once more as money), 25 of 25 sources read.",
-   "expected_tour_acquisition_value": "a guide that reaches families from search stays word for word true to its sources",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:does-medicare-pay-for-senior-care:e8283ba",
+   "priority": 1,
+   "evidence": "claude/accuracy-20261222 commit e8283ba (ACQ-1523 reopen)",
+   "expected_tour_acquisition_value": "quality gate before a live correction reaches Joseph",
    "impact": 2,
    "confidence": 3,
    "effort": 1,
-   "executor": "worker (accuracy read)",
-   "done_when": "each of the three items is matched on its cited page, corrected, or marked as computed; recorded in the task result",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-22T16:49Z"
+   "found_utc": "2026-12-22T17:04Z"
   }
  ],
  "completed": [
@@ -39801,6 +39801,63 @@
    ],
    "done_utc": "2026-12-22T16:35Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1522",
+   "task": "LIVE ACCURACY, one guide: on does-medicare-pay-for-senior-care three items did not match the supervising session's own fetch of the page's cited sources on 22 Dec 2026 (all 25 sources were read): the quotation \"$0 coinsurance\" and the dollar figures $17,360 and $17,760. None is part of package #460 (they were on the page before). Read the cited pages again: if a quotation is no longer there word for word, correct it or turn it into a paraphrase; if a figure is this site's own arithmetic (80 days at the daily coinsurance), say on the page that it is computed and from which published figures. One review pull request against main if anything changes; nothing if all three hold.",
+   "workstream": "search",
+   "lane": "accuracy",
+   "source": "supervisor",
+   "key": "medicare-guide-unmatched-20261222",
+   "evidence": "tools/qcheck.py on origin/pr460, 22 Dec 15:24Z: does-medicare-pay-for-senior-care: 37 quotations, 1 telephone number, 10 dollar figures, 4 not matched (the quotation counted once more as money), 25 of 25 sources read.",
+   "expected_tour_acquisition_value": "a guide that reaches families from search stays word for word true to its sources",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (accuracy read)",
+   "done_when": "each of the three items is matched on its cited page, corrected, or marked as computed; recorded in the task result",
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-22T16:49Z",
+   "result": "All three items read against the live page and Medicare.gov today. $17,360 and $17,760 are this site's own arithmetic (80 x $217, 80 x $222; Medicare.gov SNF page still gives $217/$222 a day for days 21-100): both are now marked on the page as computed from Medicare.gov's daily rates and as coinsurance before any Part A deductible. \"$0 coinsurance\" was the guide's own diagram label inside quotation marks, not words from a cited page (closest source text: 'You pay $0 each day'): the quotation marks are removed. Review PR branch claude/accuracy-20261222 commit 5565066; independent reader then reopened the diagram note for scope (Medicare Advantage copayment omitted), corrected in e8283ba. test.js 838/838, check-guides.js 11125/11125, quotecheck 32/32 found, 25 of 25 sources read.",
+   "verdicts": {
+    "$0 coinsurance": "corrected (quotation marks removed)",
+    "$17,360": "computed, marked as such",
+    "$17,760": "computed, marked as such"
+   },
+   "sources": [
+    "https://www.medicare.gov/coverage/skilled-nursing-facility-snf-care"
+   ],
+   "deliverable": {
+    "type": "correction",
+    "ref": "claude/accuracy-20261222 5565066"
+   },
+   "done_utc": "2026-12-22T17:04Z"
+  },
+  {
+   "id": "ACQ-1523",
+   "task": "Verify the corrections to does-medicare-pay-for-senior-care at claude/accuracy-20261222 commit 5565066 (the sentences that commit changed) under the review rules",
+   "workstream": "search",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:does-medicare-pay-for-senior-care:5565066",
+   "priority": 1,
+   "evidence": "claude/accuracy-20261222 commit 5565066 (ACQ-1522)",
+   "expected_tour_acquisition_value": "quality gate before a live correction reaches Joseph",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-22T17:01Z",
+   "result": "Independent reader (agent in this session) checked the three sentences commit 5565066 changed: two same scope; the diagram note gave the Original Medicare days 1-20 rule to every reader while Medicare.gov's same Costs paragraph says a Medicare Advantage plan may charge copayments in the first 20 days: Reopened. Also flagged a stray citation-check certificate bundle in the commit. Both corrected in e8283ba; a fresh reader check of e8283ba follows (verify-live key for e8283ba).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/does-medicare-pay-for-senior-care.md"
+   },
+   "done_utc": "2026-12-22T17:04Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -39811,7 +39868,7 @@
   "picked": "ACQ-1521 done (PR #461), ACQ-848 done (verified, slots already filled), ACQ-1509 done (post_text P-MC-EV-LAUNCH)",
   "why": "Worked: Elderwerks listing re-cut as PR #461 for the 23 Dec package; memory-care launch post ready; holiday slots verified; stopped: no-worthwhile-work; resume: 23 Dec town pages"
  },
- "last_verified_action": "ACQ-1509 done 2026-12-22T16:35Z: PR #455 merged 15:30Z; /guides/memory-care-evanston/ answers 200 from 16:32Z (publish run). Wrote ONE post_text (growth.json ready, action P-MC-EV-LAUNCH, tag …",
+ "last_verified_action": "ACQ-1523 done 2026-12-22T17:04Z: Independent reader (agent in this session) checked the three sentences commit 5565066 changed: two same scope; the diagram note gave the Original Medicare days…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -40886,9 +40943,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdi7DEt7W751bcMDEh",
-   "utc": "2026-12-22T16:56Z",
+   "utc": "2026-12-22T17:04Z",
    "since_utc": "2026-12-22T16:56Z",
-   "stock_ready_start": 135
+   "stock_ready_start": 135,
+   "deliverables": [
+    "correction:claude/accuracy-20261222 5565066",
+    "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
+   ],
+   "time_s": {
+    "tasks": 534
+   },
+   "mark_utc": "2026-12-22T17:04:54Z",
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
