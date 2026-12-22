@@ -545,19 +545,19 @@
    "found_utc": "2026-12-21T21:03Z"
   },
   {
-   "id": "ACQ-1532",
+   "id": "ACQ-1533",
    "task": "Verify the corrections to deerfield-who-to-call",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:deerfield-who-to-call:7e93fc0",
+   "key": "verify:deerfield-who-to-call:10e2b78",
    "priority": 1,
-   "evidence": "correction commit 8339183 on claude/caregiver-groups-evanston",
+   "evidence": "correction commit 10e2b78 on claude/town-deerfield",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-22T20:13Z"
+   "found_utc": "2026-12-22T20:16Z"
   }
  ],
  "completed": [
@@ -40060,6 +40060,28 @@
     "ref": "ops/reviews/deerfield-who-to-call.md"
    },
    "done_utc": "2026-12-22T20:13Z"
+  },
+  {
+   "id": "ACQ-1532",
+   "task": "Verify the corrections to deerfield-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:deerfield-who-to-call:7e93fc0",
+   "priority": 1,
+   "evidence": "correction commit 7e93fc0 on claude/town-deerfield",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-22T20:13Z",
+   "result": "Reader check (agent in cse_014eaiScMnZ2KEmk83YatmhA) of 7e93fc0: 15/15 quotations found; the scoping of township services, Moraine contact, HelpLine hours, Going Places limits and bridge hold; reopened one sentence (anonymous reports applied beyond APS) and one ambiguous 'That page'. Both fixed in 10e2b78 (checks pass, quotecheck 15/15); a second check is queued.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/deerfield-who-to-call.md"
+   },
+   "done_utc": "2026-12-22T20:16Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -40070,7 +40092,7 @@
   "picked": "none",
   "why": "Worked: markets lab look found an unanswered dialysis question, queued as a DEMAND topic on drafts; stopped: no-worthwhile-work; resume: 23 Dec 12:00Z"
  },
- "last_verified_action": "ACQ-1529 done 2026-12-22T20:13Z: Independent reader (agent in cse_014eaiScMnZ2KEmk83YatmhA) reviewed deerfield-who-to-call at 3b5c7d8: 15 quotations, 21 claims scope-checked, 1 scope defect (s…",
+ "last_verified_action": "ACQ-1532 done 2026-12-22T20:16Z: Reader check (agent in cse_014eaiScMnZ2KEmk83YatmhA) of 7e93fc0: 15/15 quotations found; the scoping of township services, Moraine contact, HelpLine hours, Goi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -41145,24 +41167,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScMnZ2KEmk83YatmhA",
-   "utc": "2026-12-22T20:13Z",
+   "utc": "2026-12-22T20:16Z",
    "since_utc": "2026-12-22T19:56Z",
    "stock_ready_start": 89,
    "time_s": {
     "planning": 632,
-    "tasks": 435
+    "tasks": 576
    },
-   "mark_utc": "2026-12-22T20:13:47Z",
+   "mark_utc": "2026-12-22T20:16:08Z",
    "deliverables": [
     "review_packet:ops/reviews/caregiver-support-groups-evanston.md",
     "verification:brain.northwestern.edu/care-and-support/index.html",
     "publish_pr:PR #464",
-    "review_packet:ops/reviews/deerfield-who-to-call.md"
+    "review_packet:ops/reviews/deerfield-who-to-call.md",
+    "verification:ops/reviews/deerfield-who-to-call.md"
    ],
-   "productive_min": 1,
+   "productive_min": 4,
    "current": {
-    "what": "ACQ-1532",
-    "since_utc": "2026-12-22T20:13Z"
+    "what": "ACQ-1533",
+    "since_utc": "2026-12-22T20:16Z"
    }
   },
   "monitor": {
