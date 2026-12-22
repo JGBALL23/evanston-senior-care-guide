@@ -583,6 +583,26 @@
    "priority": 2,
    "found_utc": "2026-12-22T00:54Z",
    "waiting_for": "PR #455 merged and /guides/memory-care-evanston/ live (200)"
+  },
+  {
+   "id": "ACQ-1510",
+   "task": "Build 'Who to call in Des Plaines when an older parent needs help' on the shape of park-ridge-who-to-call (PR #454), from the source pack ops/research/town-des-plaines-sources-2026-12-21.md. Re-read every fact on the office's own page that day (Des Plaines Police Human Services; Maine Township's MaineStreamers, assistance and transportation pages; Pace paratransit; the library). Leave out what is still unconfirmed (Henrich House waitlist, park district, library homebound delivery, the GENCenter, AgeOptions) unless its own page now confirms it, and tell readers to confirm their township (Maine, Elk Grove or Leyden) unless a township or county page settles it. Name only public and nonprofit services; link to the guide's existing pages, never to communities. Start only inside a new day's guide slot (owner's limit of three new guides a day; 21 Dec Chicago used all three) and outside 10:45-13:15 UTC.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:town-page-des-plaines",
+   "evidence": "Ledger TOWN-PAGES, next step written 21-22 Dec: Des Plaines is the next town; source pack ops/research/town-des-plaines-sources-2026-12-21.md (5 offices confirmed on their own pages 21 Dec). Search Console read of 16 Dec (fire payload): local Evanston decision searches at positions 55-90 show local intent is unserved; first Skokie town-page signals (positions 11 and 27, read of 20 Dec).",
+   "expected_tour_acquisition_value": "A local landing for a town next to Park Ridge and Niles that has none: '[town] senior services' searchers and a true reason to write to the services it names (EMAIL-VERIFY-LINE), both paths toward the guide's tour and assessment pages.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the page is built on drafts (or a review PR per ANNEX build) with every service line from its own page re-read that day, check-guides and citations pass, an independent reader has verified it, and the TOWN-PAGES ledger entry's next step is rewritten",
+   "not_before_utc": "2026-12-22T13:15Z",
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-22T03:12Z"
   }
  ],
  "completed": [
@@ -40530,7 +40550,15 @@
    "holder": "cse_014eaiSdr2DMeNyYujC92gS2",
    "utc": "2026-12-22T03:12Z",
    "since_utc": "2026-12-22T03:12Z",
-   "stock_ready_start": 138
+   "stock_ready_start": 138,
+   "current": {
+    "what": "plan:build",
+    "since_utc": "2026-12-22T03:12Z"
+   },
+   "time_s": {
+    "planning": 56
+   },
+   "mark_utc": "2026-12-22T03:12:56Z"
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
@@ -51150,10 +51178,10 @@
     ],
     "owner_open": 3,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-21T23:25Z",
-    "last_plan_result": "21 Dec 23:4xZ: no Search Console read newer than 19/20 Dec, DEMAND.md and the 23:13Z pass unchanged; the build in hand is the TOWN-PAGES play step (Park Ridge, recorded on the ledger, not a planned task), and the day's third new page is that one, so no other build candidate passes the gate.",
+    "last_planned_utc": "2026-12-22T03:12Z",
+    "last_plan_result": "Ledger TOWN-PAGES next step: Des Plaines from the 21 Dec source pack; owner's three-guides-a-day limit used for 21 Dec Chicago, so queued ACQ-1510 with not_before 22 Dec 13:15Z (after the 06:00 Chicago slot and the drafts window). No other build candidate: Winnetka source refused (403); home-care s…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSar66GEM5MAjuuNX5J"
+    "last_plan_run": "cse_014eaiSdr2DMeNyYujC92gS2"
    },
    {
     "id": "publish",
@@ -51713,6 +51741,7 @@
    }
   ],
   "log": [
+   "2026-12-22T03:12Z build +1: Ledger TOWN-PAGES next step: Des Plaines from the 21 Dec source pack; owner's three-guides-a-day limit used for 21 Dec Chicago, so queued ACQ-1510 with not_bef…",
    "2026-12-22T02:44Z search +0: 22 Dec 02:4xZ: main still da6ff65; newest Search Console read 19 Dec (the fire payload repeats the older 16 Dec read: does-medicare-pay-for-senior-care 1,631 i…",
    "2026-12-22T02:44Z distribution +0: 22 Dec 02:4xZ: ranked first by 28-day lane_visitors (27). growth.json holds 35 post_text ready (plus 20 banked) covering open group slots into January; the aft…",
    "2026-12-22T02:12Z search +0: 22 Dec 02:2xZ: main still da6ff65 (same tree as the last clean crawl); newest Search Console read 19 Dec (the fire payload carries the older 16 Dec read, nothi…",
@@ -51751,8 +51780,7 @@
    "2026-12-21T17:38Z build +0: 21 Dec: town-named and topic queries in the 16 Dec payload (memory care/alzheimer's Evanston, advance directive form, estate POA, FIDE-SNP, benefit access) all…",
    "2026-12-21T17:38Z search +2: 21 Dec: competitor-gaps read of top-3 pages for medicare/assisted-living and VA stipend queries plus phone walk of the Medicare guide: added ACQ-1483 (cost ans…",
    "2026-12-21T16:58Z build +0: 21 Dec: build evidence (decision-search map, Search Console read of 19 Dec, DEMAND.md Open empty) shows no unbuilt asset that is not already a guide or a draft…",
-   "2026-12-21T16:58Z demand +0: 21 Dec: checked the routine payload's Search Console queries (16 Nov-13 Dec, 170 queries) against the 134 guides on main: every Illinois query family (Medicare…",
-   "2026-12-21T16:32Z distribution +0: Looked at NEXT.md post plan (slots filled to 12 Jan), ledger FB-LINK-POSTS exhausted-market and EMAIL-OFFER failed-hypothesis, stock status (34 classes screene…"
+   "2026-12-21T16:58Z demand +0: 21 Dec: checked the routine payload's Search Console queries (16 Nov-13 Dec, 170 queries) against the 134 guides on main: every Illinois query family (Medicare…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
