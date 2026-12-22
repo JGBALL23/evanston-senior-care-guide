@@ -24,3 +24,15 @@ The only schedule lines verified today come from the City's page, which is a lis
 ## Part (a): /guides/evanston-respite-care/
 
 Read today on main (last reviewed 15 Dec 2026, after North Shore Senior Center's correction of 15 Dec). It already answers the searcher: who offers respite locally (NSSC's own page, the State's resource centers), how it is paid for (Community Care Program, hospice, VA), how to arrange it, emergency respite under the Respite Program Act. A rebuild four days after a sourced correction has no new evidence behind it beyond the 16 Dec position read, which predates nothing on the page. Verdict: measure first; the next Search Console read after 15 Dec + indexing decides whether the page needs more.
+
+## Added 22 Dec 2026 (session cse_014eaiSbG4joHG1iC5n5GRka): the library's calendar is readable at a new address
+
+The library's events calendar now lives at evanstonlibrary.bibliocommons.com (linked as "Events" from epl.org, read 22 Dec 2026). The old evanston.libnet.info address is no longer needed. Read today:
+
+- Evanston Public Library, "Virtual Memory Cafe" (evanstonlibrary.bibliocommons.com/v2/events?q=memory café): weekly on Thursdays, 2:00pm to 3:00pm, online; 24 Dec 2026 canceled; dates listed through 25 Mar 2027. Matches the City's page.
+- Evanston Public Library, "Alzheimer's Assoc. Dementia Caregivers Support Group" (bibliocommons event 695409b4f2fd5a97c34e5cf3): Main Library, Falcon Room (303), 1703 Orrington Ave, 6:30pm to 7:45pm, "Facilitated by the Alzheimers Association"; the listing read is the 15 Sep 2026 date (past). The library's contact on it is a City staff line: use the library's general number on any page, never a staff name.
+- Alzheimer's Association, Community Resource Finder listing 3931986 ("Caregiver Support Group at Evanston Public Library", chapter logo, the Association's own finder): "meets on the 3rd Tuesday of every month", 6:30 to 7:30 PM, in person at the Main Library, free, registration preferred but not required; Helpline (800) 272-3900. Note: the finder says 7:30 and the library's event says 7:45; a page should give the day and start time and send readers to the Helpline for the end time.
+- The library's calendar search found no OAsis or "dementia" listings today; OAsis stays as the City's page gives it (cross-check only).
+- The Association's finder also lists support groups hosted at two senior-living buildings in Evanston, one of them Westminster Place. A page that lists Westminster Place's group touches how Westminster Place is presented (core ROLE AND LIMITS): build the page without both senior-living-hosted lines unless the owner decides otherwise; name the finder as the place to look for others.
+
+Still not read: North Shore Senior Center's caregiver page (blocked to this session; not retried by another route). The page can now be built on hosts' own listings for the library and Association lines, with NSSC's House of Welcome group as the City's page gives it and marked as such, or left out.

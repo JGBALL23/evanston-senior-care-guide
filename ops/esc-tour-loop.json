@@ -413,10 +413,11 @@
    },
    "status": "waiting_on_data",
    "found_utc": "2026-12-19T18:32Z",
-   "not_before_utc": "2026-12-22T15:00Z",
-   "waiting_for": "(b) needs the host pages read in a normal browser: North Shore Senior Center's caregiver page (blocks this session; the browser read was refused by the permission check, not retried) and the Evanston Public Library's two event listings (redirect away from this session). The supervising session can read them and add them to ops/research/caregiver-support-evanston-2026-12-19.md; then the page is built. (a) verdict measure-first: the respite page was corrected 15 Dec and already covers what the searcher needs; read its position at the next Search Console read.",
+   "not_before_utc": "2026-12-23T12:30Z",
+   "waiting_for": "(b) is no longer blocked by data: the library's calendar is readable at evanstonlibrary.bibliocommons.com and the Alzheimer's Association's own finder gives the library group's schedule (research file, section of 22 Dec). Built on 23 Dec (Chicago) because the three new-guide slots of 22 Dec are used (Des Plaines, Highland Park, Lake Forest). Build under ANNEX build as a review PR against main; leave out the two senior-living-hosted groups (Westminster Place presentation rule). (a) unchanged: measure first.",
    "note": "21 Dec 14:0xZ: ops/research/caregiver-support-evanston-2026-12-19.md unchanged since 19 Dec (the supervising session has not added the browser reads of the North Shore Senior Center and library pages); (b) still waits on them.",
-   "note_1220": "20 Dec 14:58Z (cse_014eaiSbY3AmWM27YM65A4SH): recheck reached; the data is still missing. nssc.org caregiver page answers this session 403 (Cloudflare block page); evanston.libnet.info events redirects to google.com. The research file has no supervising-session reads added since 19 Dec. Postponed 24 h (first postponement)."
+   "note_1220": "20 Dec 14:58Z (cse_014eaiSbY3AmWM27YM65A4SH): recheck reached; the data is still missing. nssc.org caregiver page answers this session 403 (Cloudflare block page); evanston.libnet.info events redirects to google.com. The research file has no supervising-session reads added since 19 Dec. Postponed 24 h (first postponement).",
+   "note_1222": "22 Dec 14:4xZ (cse_014eaiSbG4joHG1iC5n5GRka): new evidence found, not a postponement for missing data; next session builds (b)."
   },
   {
    "id": "ACQ-1401",
@@ -40811,9 +40812,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbG4joHG1iC5n5GRka",
-   "utc": "2026-12-22T14:26Z",
+   "utc": "2026-12-22T14:28Z",
    "since_utc": "2026-12-22T14:26Z",
-   "stock_ready_start": 138
+   "stock_ready_start": 138,
+   "current": {
+    "what": "ACQ-1399",
+    "since_utc": "2026-12-22T14:28Z"
+   },
+   "time_s": {
+    "tasks": 165
+   },
+   "mark_utc": "2026-12-22T14:28:45Z"
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
