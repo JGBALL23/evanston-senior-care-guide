@@ -579,24 +579,6 @@
    "done_when": "PR #428 shows mergeable_state clean after a merge of origin/main pushed without force, or the source conflict is named for OUT in the next package",
    "status": "ready",
    "found_utc": "2026-12-22T20:43Z"
-  },
-  {
-   "id": "ACQ-1536",
-   "task": "After-merge of package #460 (merged 22 Dec 15:30Z, live 16:32Z per ops/live.json): confirm each PR it contained (450-459) shows merged on GitHub, remove them from the lanes' open_prs, clear controller/package batch (455) and accuracy (459), and curl one page the package added to confirm it is live.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "after-merge:460",
-   "priority": 1,
-   "evidence": "gh api pulls/460 merged_at 2026-12-22T15:30:29Z; ops/live.json main cec8264 published 16:32Z",
-   "expected_tour_acquisition_value": "keeps the work list true so no merged page is re-packaged",
-   "impact": 2,
-   "confidence": 5,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "contained PRs confirmed merged and recorded; batch and accuracy cleared; one added page confirmed live",
-   "status": "ready",
-   "found_utc": "2026-12-22T20:43Z"
   }
  ],
  "completed": [
@@ -40143,6 +40125,30 @@
    },
    "done_utc": "2026-12-22T20:17Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1536",
+   "task": "After-merge of package #460 (merged 22 Dec 15:30Z, live 16:32Z per ops/live.json): confirm each PR it contained (450-459) shows merged on GitHub, remove them from the lanes' open_prs, clear controller/package batch (455) and accuracy (459), and curl one page the package added to confirm it is live.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "after-merge:460",
+   "priority": 1,
+   "evidence": "gh api pulls/460 merged_at 2026-12-22T15:30:29Z; ops/live.json main cec8264 published 16:32Z",
+   "expected_tour_acquisition_value": "keeps the work list true so no merged page is re-packaged",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "contained PRs confirmed merged and recorded; batch and accuracy cleared; one added page confirmed live",
+   "status": "done",
+   "found_utc": "2026-12-22T20:43Z",
+   "result": "Package #460 merged 22 Dec 15:30Z; all ten contained PRs (450-459) show merged_at 15:30:31-32Z on GitHub, so none is superseded or left open. Removed 450-460 from the lanes' open_prs (monitor), cleared controller/package batch (455) and accuracy (459). Live check: /guides/memory-care-evanston/ (added by #455) returns 200 with its new title; ops/live.json shows main cec8264 published 16:32Z.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #460"
+   },
+   "done_utc": "2026-12-22T20:44Z"
   }
  ],
  "blocked": [],
@@ -40153,7 +40159,7 @@
   "picked": "ACQ-1528 done, ACQ-1530 done, ACQ-1529 done, ACQ-1532 done, ACQ-1533 done, ACQ-1531 dropped, ACQ-1399 waiting_on_data (PR #464)",
   "why": "Worked: built and reviewed two pages (caregiver support groups, PR #464; Deerfield, PR #465), planned 2 lanes, one lab look; stopped: no-worthwhile-work; resume: #464/#465 live or new Search Console read"
  },
- "last_verified_action": "ACQ-1533 done 2026-12-22T20:17Z: Further independent reader (agent in cse_014eaiScMnZ2KEmk83YatmhA) checked 10e2b78: both changed sentences hold in wording and scope, 15/15 quotations found; '…",
+ "last_verified_action": "ACQ-1536 done 2026-12-22T20:44Z: Package #460 merged 22 Dec 15:30Z; all ten contained PRs (450-459) show merged_at 15:30:31-32Z on GitHub, so none is superseded or left open. Removed 450-460 f…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -41228,13 +41234,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbdqfcnxitTR3vQ16g",
-   "utc": "2026-12-22T20:43Z",
+   "utc": "2026-12-22T20:44Z",
    "since_utc": "2026-12-22T20:41Z",
    "stock_ready_start": 89,
    "time_s": {
-    "monitor": 165
+    "monitor": 165,
+    "tasks": 24
    },
-   "mark_utc": "2026-12-22T20:43:45Z"
+   "mark_utc": "2026-12-22T20:44:09Z",
+   "deliverables": [
+    "verification:PR #460"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
@@ -51918,8 +51928,8 @@
     452,
     459
    ],
-   "batch": 455,
-   "accuracy": 459,
+   "batch": null,
+   "accuracy": null,
    "out": [
     {
      "n": 427,
