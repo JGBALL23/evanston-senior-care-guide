@@ -41036,15 +41036,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc6bVmYUCi96RU38Z4",
-   "utc": "2026-12-22T18:09Z",
+   "utc": "2026-12-22T18:10Z",
    "since_utc": "2026-12-22T17:57Z",
    "stock_ready_start": 135,
    "time_s": {
-    "planning": 85,
+    "planning": 103,
     "tasks": 678
    },
-   "mark_utc": "2026-12-22T18:09:43Z",
-   "productive_min": 3,
+   "mark_utc": "2026-12-22T18:10:01Z",
+   "productive_min": 4,
    "deliverables": [
     "verification:ops/reviews/live/links-memory-care-evanston.md",
     "pr:PR #463"
@@ -52583,9 +52583,9 @@
     "evidence": "The operator's Search Console record in state.json and scoreboard.search_console.",
     "output": "Demand topics for queries with no page; a title or description fix task for a low click-through page (search lane capacity permitting). No new read is a one-line result.",
     "why": "Real queries are the strongest demand evidence the site can get.",
-    "last_checked_utc": "2026-12-21T18:27Z",
-    "next_check_utc": "2026-12-22T18:27Z",
-    "last_result": "21 Dec 18:3xZ: newest Search Console read is still 19 Dec (period 20 Nov-17 Dec), already used (ACQ-1403). The launch payload's read is dated 16 Dec (period 16 Nov-13 Dec), older. No new read: nothing to add.",
+    "last_checked_utc": "2026-12-22T18:10Z",
+    "next_check_utc": "2026-12-23T18:10Z",
+    "last_result": "22 Dec 18:1xZ: newest reads are 19 Dec (20 Nov-17 Dec) and the 20 Dec totals note (12-18 Dec), both already used; the launch payload's read is 16 Dec (16 Nov-13 Dec), older. No new read: nothing to add. (Its local memory-care query cluster was used for PR #463 today.)",
     "last_added": 0
    },
    {
@@ -52696,6 +52696,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-22T18:10Z search-console +0: 22 Dec 18:1xZ: newest reads are 19 Dec (20 Nov-17 Dec) and the 20 Dec totals note (12-18 Dec), both already used; the launch payload's read is 16 Dec (16 Nov-1…",
    "2026-12-22T14:57Z demand-questions +0: 22 Dec 15:0xZ: three public-question searches in family wording (Illinois parent assisted living Dec 2026; spouse at home and nursing-home Medicaid; Q&A forum …",
    "2026-12-22T13:31Z live-accuracy +1: 22 Dec 13:3xZ: quotecheck --all on main da6ff65 (main moved since 19 Dec): 35 rows not FOUND across 17 guides. Checked in a headless browser: Niles Township (6…",
    "2026-12-22T13:18Z asset-gaps +0: 22 Dec 13:3xZ: local decision queries in the Search Console read on file (16 Dec payload and 19 Dec read): 'assisted living cost evanston il' (assisted-living-…",
@@ -52754,8 +52755,7 @@
    "2026-12-18T12:58Z publish-ready +0: 18 Dec 13:15Z: only qualifying page licensed-assisted-living-near-evanston-idph-list is in open Publish batch PR #384 (head 449b00f, open, unmerged); its draft…",
    "2026-12-18T12:58Z draft-review +0: 18 Dec 13:10Z: drafts (ae34396) vs main (bded404) slugs in build-guides.py: 1 drafts-only page, licensed-assisted-living-near-evanston-idph-list; its packet en…",
    "2026-12-18T12:23Z seasonal +0: Checked strategy/calendar/moments for 18 Dec-1 Feb: holiday visits (live guide; PJ15/PJ21 posts), MA OEP 1 Jan and Endeavor-Aetna (banked posts P-JAN-MAOEP, P-…",
-   "2026-12-18T12:22Z page-ladder +0: Fourth ladder pass on Make's 16 Dec read (16 Nov-13 Dec, 88 pages); rungs rewritten in strategy/ladder/pages (17 moved: up to clicks dementia-evaluation, care-…",
-   "2026-12-18T02:37Z live-accuracy +0: 18 Dec 02:3xZ: main moved since the last check (17 Dec package, merge bded404: four new guides live, about 30 changed). quotecheck --all on bded404: every live…"
+   "2026-12-18T12:22Z page-ladder +0: Fourth ladder pass on Make's 16 Dec read (16 Nov-13 Dec, 88 pages); rungs rewritten in strategy/ladder/pages (17 moved: up to clicks dementia-evaluation, care-…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
