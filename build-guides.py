@@ -29885,6 +29885,39 @@ def local_al_line(g):
 
 
 # --------------------------------------------------------------------------
+# LOCAL MEMORY CARE LINE — 22 Dec 2026 (ESCG worker ACQ-1526, lane search).
+#
+# /guides/memory-care-evanston/ went live on 22 Dec 2026 (PR #455) for the
+# local searches "memory care evanston il", "dementia care evanston il" and
+# "alzheimer's care evanston il" (72 impressions, 0 clicks, Search Console
+# 16 Nov-13 Dec). On its first day only the library index and the statewide
+# memory-care guide linked to it. Same quiet sentence as the local assisted
+# living line, on the guides a family reads while weighing memory care for a
+# parent with dementia; it repeats the page's own library-card title and
+# blurb, so it adds no new factual claim, and it is a link, never a button.
+# It sits just after the "Related guides" block, not inside it, because that
+# block holds exactly three guide links (check-guides.js).
+# --------------------------------------------------------------------------
+LOCAL_MC_GUIDES = [
+    "pay-for-memory-care-illinois",
+    "dementia-evaluation-parent-illinois",
+    "parent-with-dementia-wandering-missing-illinois",
+    "evanston-who-to-call",
+]
+LOCAL_MC_HREF = "/guides/memory-care-evanston/"
+
+
+def local_mc_line(g):
+    if g["slug"] not in LOCAL_MC_GUIDES:
+        return ""
+    return ('\n<p class="related__local">Weighing memory care in Evanston? '
+            '<a href="%s">Memory care in Evanston, IL: check, compare and '
+            'pay</a> shows how Illinois licenses memory care, where to check '
+            'an Evanston setting in the state\'s record and Care Compare, who '
+            'pays, and whom to call.</p>' % LOCAL_MC_HREF)
+
+
+# --------------------------------------------------------------------------
 # RELATED GUIDES — chosen by topic, not by position.
 #
 # Until 2026-10-31 related() took the first three guides in file order, so
@@ -30874,7 +30907,7 @@ def related(g):
         for s in RELATED[g["slug"]])
     return ('<section class="res__block related">\n'
             '<h2 class="res__h">Related guides</h2>\n'
-            '<ul class="res__list related__list">%s</ul>\n%s%s</section>' % (items, local_al_line(g), pay_nav_line(g)))
+            '<ul class="res__list related__list">%s</ul>\n%s%s</section>%s' % (items, local_al_line(g), pay_nav_line(g), local_mc_line(g)))
 
 
 def sources_block(g):
