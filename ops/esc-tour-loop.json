@@ -562,6 +562,27 @@
    "not_before_utc": "2026-12-23T21:00Z",
    "score": 9.0,
    "found_utc": "2026-12-21T21:03Z"
+  },
+  {
+   "id": "ACQ-1509",
+   "task": "When PR #455 (memory-care-evanston) is merged and the page answers 200 live: prepare ONE post_text item for an Evanston community group on the operator's posting plan (operator's choice of venue and day, rules re-read that day): families in Evanston looking at memory care, what to check first (how Illinois licenses it, the state's lookup, the questions to ask, who pays), link last with a new fb tag, Facebook default disclosure line (the page names no community; check its tour line and disclosure case on the live page that day). Facts only from the live page as read that day. Also add one line to the stock note so first emails to dementia support groups and memory cafes may name this page.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "distribution:memory-care-evanston-launch-post",
+   "evidence": "Search Console (28 days to 21 Dec 2026): memory, dementia and Alzheimer's care searches naming Evanston are about 80 of 151 local decision impressions, positions 68-90, no click (investigation high-intent-searches, 21 Dec). Facebook link posts bring the most visitors per attempt of any play (FB-LINK-POSTS volume record, 21 Dec). PR #455 opened 22 Dec.",
+   "expected_tour_acquisition_value": "puts the one page built for the largest local decision search group in front of Evanston families directly, instead of waiting for it to climb from position 70; measured by tagged visitors at +48 h, assessment starts and tour-form views",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a ready post_text item in growth.json with the checked text and tag, or a verdict why not",
+   "not_before_utc": "2026-12-22T16:00Z",
+   "score": 9.0,
+   "status": "waiting_on_data",
+   "priority": 2,
+   "found_utc": "2026-12-22T00:54Z",
+   "waiting_for": "PR #455 merged and /guides/memory-care-evanston/ live (200)"
   }
  ],
  "completed": [
@@ -40507,7 +40528,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdcfnUgVaqhobAmiY4",
-   "utc": "2026-12-22T00:53Z",
+   "utc": "2026-12-22T00:54Z",
    "since_utc": "2026-12-22T00:26Z",
    "stock_ready_start": 102,
    "productive_min": 19,
@@ -40523,9 +40544,10 @@
     "publish_pr:PR #455"
    ],
    "time_s": {
-    "tasks": 1643
+    "tasks": 1705,
+    "planning": 0
    },
-   "mark_utc": "2026-12-22T00:53:23Z"
+   "mark_utc": "2026-12-22T00:54:25Z"
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
@@ -51166,9 +51188,9 @@
     ],
     "owner_open": 23,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-21T23:25Z",
-    "last_plan_result": "21 Dec 23:4xZ: newest Search Console read 19 Dec 15:31Z, already placed in decision-search-map.md by the 21:31Z pass; 8 search PRs held for owner line D; no new query, defect or competitor finding since, so nothing passes the gate (next evidence: the read of 23 Dec).",
-    "last_plan_run": "cse_014eaiSar66GEM5MAjuuNX5J"
+    "last_planned_utc": "2026-12-22T00:54Z",
+    "last_plan_result": "Looked at the payload's page and query rows. Medicare page (1631 impressions) already has PR #452 and experiment ACQ-1485; local decision pages wait on line D (#432-#438); VA caregiver page waits on ACQ-810. Statewide informational titles (FIDE-SNP 283 imp pos 20.6, advance directive 199 pos 49) we…",
+    "last_plan_run": "cse_014eaiSdcfnUgVaqhobAmiY4"
    },
    {
     "id": "technical",
@@ -51219,9 +51241,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-21T23:13Z",
-    "last_plan_result": "Second by outcomes (27 FB visitors in 28 days). Sweep channel-yield this session: hol-wil-1221 best (4 arrivals day one, +48h read 23 Dec); posting cap and the five new groups are owner-held (FB-LINK-POSTS); 67 post texts on file. Nothing to add that would not double up.",
-    "last_plan_run": "cse_014eaiSc9RADPHUfVsnu6i2D"
+    "last_planned_utc": "2026-12-22T00:54Z",
+    "last_plan_result": "Looked at: payload GSC (16 Nov-13 Dec), ledger plays, open queue. Passed: a launch post for the memory-care page once #455 merges (waits on the merge). Not added: more first-email stock for 24 Dec (Christmas Eve; EMAIL-VERIFY-LINE pool 0; 33 drafts released today cover 23 Dec); hospital pages wait …",
+    "last_plan_run": "cse_014eaiSdcfnUgVaqhobAmiY4"
    },
    {
     "id": "partnerships",
@@ -51664,6 +51686,8 @@
    }
   ],
   "log": [
+   "2026-12-22T00:54Z search +0: Looked at the payload's page and query rows. Medicare page (1631 impressions) already has PR #452 and experiment ACQ-1485; local decision pages wait on line D …",
+   "2026-12-22T00:54Z distribution +1: Looked at: payload GSC (16 Nov-13 Dec), ledger plays, open queue. Passed: a launch post for the memory-care page once #455 merges (waits on the merge). Not add…",
    "2026-12-21T23:25Z search +0: 21 Dec 23:4xZ: newest Search Console read 19 Dec 15:31Z, already placed in decision-search-map.md by the 21:31Z pass; 8 search PRs held for owner line D; no ne…",
    "2026-12-21T23:25Z build +0: 21 Dec 23:4xZ: no Search Console read newer than 19/20 Dec, DEMAND.md and the 23:13Z pass unchanged; the build in hand is the TOWN-PAGES play step (Park Ridge,…",
    "2026-12-21T23:13Z distribution +0: Second by outcomes (27 FB visitors in 28 days). Sweep channel-yield this session: hol-wil-1221 best (4 arrivals day one, +48h read 23 Dec); posting cap and the…",
@@ -51701,9 +51725,7 @@
    "2026-12-21T12:42Z partnerships +0: 21 Dec 12:5xZ: four ACT items (D-weak-ties kill 8 Jan, D-estate-sales, D-medicare-home-health, D-stephen-ministry) all say read replies, no new proposal; stock…",
    "2026-12-21T12:42Z distribution +0: 21 Dec 12:5xZ: map has no open distribution item (D1 active, D13 ready for operator, W1/L1 act all already handed off); NEXT.md section 1 has a post planned fo…",
    "2026-12-21T12:13Z search +0: 21 Dec: no Search Console read newer than 19/20 Dec (both already placed in decision-search-map.md). Crawled the one 'gap' row with no open work, /guides/nursi…",
-   "2026-12-21T02:12Z conversion +0: Tour form and assessment held by owner word of 16 Dec (ACQ-515, reads 28 Dec); tour-form source tagging waits on owner (ACQ-1009); 28-day read shows 6 tour-for…",
-   "2026-12-21T02:12Z demand +0: Checked the 16 Dec Search Console query list (payload of this launch, period 16 Nov-13 Dec) against _dist/guides on main and DEMAND.md on drafts: every query c…",
-   "2026-12-21T01:13Z technical +0: No new evidence since the 19:2xZ crawl of 20 Dec: main still d8b03b6 (no merge or deploy since #442), so the 133-URL sitemap check stands; nothing passes the g…"
+   "2026-12-21T02:12Z conversion +0: Tour form and assessment held by owner word of 16 Dec (ACQ-515, reads 28 Dec); tour-form source tagging waits on owner (ACQ-1009); 28-day read shows 6 tour-for…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
