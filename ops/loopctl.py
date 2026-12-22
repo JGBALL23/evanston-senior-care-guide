@@ -125,7 +125,8 @@ WORKSTREAM_LANE = {"build": "build", "assets": "build", "content": "build", "pub
 # rest_until_utc, always_on, per_day) are no longer read as gates: no setting brings one back.
 # KEPT: the operating window (his); the usage reserve (not applied inside it) and Make's limits: numbers of the
 # supervising session, listed with their dates in ops/GOVERNANCE.md, his to change; the evidence gate for
-# tasks; readers, annexes and the daily package; the page limits he agreed to on 29 Nov 2026. And one thing at the
+# tasks; readers, annexes and the daily package. (Until 22 Dec 2026 this line named "the page limits he agreed to":
+# they were the supervising session's, never the owner's, and he removed them that day.) And one thing at the
 # close: a session that says nothing is worth doing has looked first: one real lab look (v5.0.1: quick explore
 # records alone do not count; the first v5.0 session made seven +0 records in six minutes and was about to close).
 # AFTER SUCH A CLOSE the next start is NEXT_CHECK_MIN minutes after the report: a number of the supervising session
