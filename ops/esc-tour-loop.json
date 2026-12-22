@@ -544,19 +544,34 @@
    "found_utc": "2026-12-21T21:03Z"
   },
   {
-   "id": "ACQ-1528",
-   "task": "Review caregiver-support-groups-evanston under the review rules",
+   "id": "ACQ-1529",
+   "task": "Review deerfield-who-to-call under the review rules",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:caregiver-support-groups-evanston",
+   "key": "review:deerfield-who-to-call",
    "priority": 1,
-   "evidence": "build commit edeee5c on branch claude/caregiver-groups-evanston (ACQ-1399 part b)",
+   "evidence": "build commit 3b5c7d8 on branch claude/town-deerfield (play TOWN-PAGES)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/caregiver-support-groups-evanston.md with its counts and verdict",
+   "done_when": "packet at ops/reviews/deerfield-who-to-call.md with its counts and verdict",
    "status": "ready",
-   "found_utc": "2026-12-22T20:05Z"
+   "found_utc": "2026-12-22T20:09Z"
+  },
+  {
+   "id": "ACQ-1530",
+   "task": "Verify the corrections to caregiver-support-groups-evanston",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:caregiver-support-groups-evanston:8339183",
+   "priority": 1,
+   "evidence": "correction commit 8339183 on claude/caregiver-groups-evanston",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-22T20:10Z"
   }
  ],
  "completed": [
@@ -39967,6 +39982,27 @@
     "ref": "PR #463"
    },
    "done_utc": "2026-12-22T18:09Z"
+  },
+  {
+   "id": "ACQ-1528",
+   "task": "Review caregiver-support-groups-evanston under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:caregiver-support-groups-evanston",
+   "priority": 1,
+   "evidence": "build commit edeee5c on branch claude/caregiver-groups-evanston (ACQ-1399 part b)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/caregiver-support-groups-evanston.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-22T20:05Z",
+   "result": "Independent reader (agent in cse_014eaiScMnZ2KEmk83YatmhA) reviewed caregiver-support-groups-evanston at edeee5c: 18/18 quotations found, 39 claims scope-checked, 2 scope defects, 3 corrections required, 4 recommended additions; verdict publish-ready after corrections. All seven applied in one commit 8339183 on claude/caregiver-groups-evanston (checks pass, quotecheck 21/21); verification queued as its own task.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/caregiver-support-groups-evanston.md"
+   },
+   "done_utc": "2026-12-22T20:10Z"
   }
  ],
  "blocked": [],
@@ -39977,7 +40013,7 @@
   "picked": "none",
   "why": "Worked: markets lab look found an unanswered dialysis question, queued as a DEMAND topic on drafts; stopped: no-worthwhile-work; resume: 23 Dec 12:00Z"
  },
- "last_verified_action": "ACQ-1526 done 2026-12-22T18:09Z: Review PR #463 (claude/links-memory-care-evanston, commit 131db73, from main) adds one quiet sentence linking /guides/memory-care-evanston/ (live 22 Dec) from …",
+ "last_verified_action": "ACQ-1528 done 2026-12-22T20:10Z: Independent reader (agent in cse_014eaiScMnZ2KEmk83YatmhA) reviewed caregiver-support-groups-evanston at edeee5c: 18/18 quotations found, 39 claims scope-check…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -41052,17 +41088,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScMnZ2KEmk83YatmhA",
-   "utc": "2026-12-22T20:06Z",
+   "utc": "2026-12-22T20:10Z",
    "since_utc": "2026-12-22T19:56Z",
    "stock_ready_start": 89,
    "current": {
-    "what": "plan:distribution",
-    "since_utc": "2026-12-22T20:06Z"
+    "what": "ACQ-1530",
+    "since_utc": "2026-12-22T20:10Z"
    },
    "time_s": {
-    "planning": 632
+    "planning": 632,
+    "tasks": 224
    },
-   "mark_utc": "2026-12-22T20:06:32Z"
+   "mark_utc": "2026-12-22T20:10:16Z",
+   "deliverables": [
+    "review_packet:ops/reviews/caregiver-support-groups-evanston.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
@@ -52011,7 +52051,7 @@
     "owner_open": 24,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-22T20:06Z",
-    "last_plan_result": "22 Dec 20:2xZ: fire payload again carries the 16 Dec Search Console read (period 16 Nov-13 Dec), older than the 19 Dec read on file; no new query since the 17:58Z pass. The one local gap it names that needed no owner decision ('caregiver support evanston', pos 21-22, no click) was built this sessio…",
+    "last_plan_result": "22 Dec 20:06Z: fire payload again carries the 16 Dec Search Console read (period 16 Nov-13 Dec), older than the 19 Dec read on file; no new query since the 17:58Z pass. The one local gap it names that needed no owner decision ('caregiver support evanston', pos 21-22, no click) was built this sessio…",
     "last_plan_run": "cse_014eaiScMnZ2KEmk83YatmhA"
    },
    {
@@ -52066,7 +52106,7 @@
     "owner_open": 0,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-22T20:06Z",
-    "last_plan_result": "22 Dec 20:2xZ: the only new local asset since 17:58Z is the caregiver-groups page, on a review branch, not live: a post for it waits until it is on main (a post linking a 404 fails). Stock and class pools unchanged since the 17:58Z pass; nothing new passes the gate.",
+    "last_plan_result": "22 Dec 20:06Z: the only new local asset since 17:58Z is the caregiver-groups page, on a review branch, not live: a post for it waits until it is on main (a post linking a 404 fails). Stock and class pools unchanged since the 17:58Z pass; nothing new passes the gate.",
     "last_plan_run": "cse_014eaiScMnZ2KEmk83YatmhA"
    },
    {
@@ -52511,8 +52551,8 @@
    }
   ],
   "log": [
-   "2026-12-22T20:06Z distribution +0: 22 Dec 20:2xZ: the only new local asset since 17:58Z is the caregiver-groups page, on a review branch, not live: a post for it waits until it is on main (a pos…",
-   "2026-12-22T20:06Z search +0: 22 Dec 20:2xZ: fire payload again carries the 16 Dec Search Console read (period 16 Nov-13 Dec), older than the 19 Dec read on file; no new query since the 17:…",
+   "2026-12-22T20:06Z distribution +0: 22 Dec 20:06Z: the only new local asset since 17:58Z is the caregiver-groups page, on a review branch, not live: a post for it waits until it is on main (a pos…",
+   "2026-12-22T20:06Z search +0: 22 Dec 20:06Z: fire payload again carries the 16 Dec Search Console read (period 16 Nov-13 Dec), older than the 19 Dec read on file; no new query since the 17:…",
    "2026-12-22T18:57Z partnerships +0: 22 Dec 19:1xZ: opportunity_map has no open item; the 8 ACT items (weak ties, estate sales, home health, Stephen ministry and others) date from 3-4 Dec with the…",
    "2026-12-22T18:57Z demand +0: 22 Dec 19:1xZ: fire payload again carries the 16 Dec Search Console read (period 16 Nov-13 Dec), already checked against drafts at 21 Dec 16:58Z, 19:57Z and 21…",
    "2026-12-22T17:58Z distribution +0: Looked again after the 16:04Z pass: the only new local asset (memory-care-evanston) already has its post (ACQ-1509); stock at 135 of 150 with 34 class pools us…",
