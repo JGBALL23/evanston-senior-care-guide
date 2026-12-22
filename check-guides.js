@@ -150,6 +150,7 @@ const PRIMARY_HOSTS = [
   "hplibrary.org",        // Highland Park Public Library's own pages
   "cityoflakeforest.com", // City of Lake Forest (Dickinson Hall)
   "shieldstownship.com",  // Shields Township programs
+  "deerfield.il.us",      // Village of Deerfield (Senior Transit)
   // villageofwinnetka.org added 2026-12-16 by the ESCG worker (ACQ-1191) under
   // the owner's source rule of 15 Dec 2026: a public body's official site cited
   // for its own services (the Fire Department's medication drop-box and sharps
@@ -2493,6 +2494,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "hplibrary.org": "Highland Park Public Library",
     "cityoflakeforest.com": "City of Lake Forest",
     "shieldstownship.com": "Shields Township",
+    "deerfield.il.us": "Village of Deerfield",
     "irs.gov": "Internal Revenue Service",
     "consumerfinance.gov": "Consumer Financial Protection Bureau",
     "hud.gov": "U.S. Department of Housing and Urban Development",

@@ -1155,6 +1155,17 @@ SRC = {
     # Ridge's, the Park Ridge Park District's and Maine Township's own pages
     # for their own services, read that day (owner's rule of 15 Dec 2026 on
     # official sites).
+    # Deerfield who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026): West
+    # Deerfield Township's and the Village of Deerfield's own pages for their
+    # own services, read that day.
+    "wdt_home": ('West Deerfield Township \u2014 home page (office, hours)',
+                 'https://westdeerfieldtownship.org/'),
+    "wdt_ga": ('West Deerfield Township \u2014 Financial Assistance',
+               'https://westdeerfieldtownship.org/financial-assistance/'),
+    "wdt_dementia": ('West Deerfield Township \u2014 Dementia Program',
+                     'https://westdeerfieldtownship.org/dementia-program/'),
+    "deerfield_transit": ('Village of Deerfield \u2014 Senior Transit',
+                          'https://www.deerfield.il.us/381/Senior-Transit'),
     # Lake Forest who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
     "lf_dickinson": ('City of Lake Forest \u2014 Dickinson Hall Senior Center',
                      'https://www.cityoflakeforest.com/departments/dickinson_hall/index.php'),
@@ -29714,6 +29725,186 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "deerfield-who-to-call",
+        "bridge": ("Deerfield&rsquo;s offices can arrange a ride or a daily "
+                   "check-in call; deciding whether your parent still manages "
+                   "safely day to day is usually up to the family."),
+        "reviewed": "2026-12-22",
+        "title": "Who to Call in Deerfield When a Parent Needs Help",
+        "h1": "Who to call in Deerfield when an older parent needs help",
+        "desc": ("Public offices for Deerfield families with an older parent: "
+                 "West Deerfield Township, the Village&rsquo;s taxi coupons, "
+                 "rides to appointments and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For a parent whose Deerfield address is in West "
+                   "Deerfield Township, the township office, 601 Deerfield Road, "
+                   "847-945-0614, Monday to Friday 8:30 a.m. to 4:30 p.m., is a "
+                   "sensible first call: for its residents it runs a daily "
+                   "check-in call for homebound seniors, rides to medical "
+                   "appointments and a food pantry.</strong> Moraine Township says "
+                   "it includes &ldquo;parts of southeast Lake Forest and east "
+                   "Deerfield&rdquo;; its office is 847-432-3240. The "
+                   "Village of Deerfield&rsquo;s taxi coupons are for residents 65 "
+                   "and older or with documented disabilities (847-945-5000). The "
+                   "Illinois Department on Aging&rsquo;s Senior HelpLine, "
+                   "1-800-252-8966, links people 60 and older and their caregivers "
+                   "to local services. For suspected abuse, neglect or "
+                   "exploitation of an older person living in the community, the "
+                   "statewide, 24-hour Adult Protective Services Hotline is "
+                   "1-866-800-1409; for a parent in a nursing home, the "
+                   "state&rsquo;s line is the Illinois Department of Public "
+                   "Health&rsquo;s Nursing Home Complaint Hotline, "
+                   "1-800-252-4343."),
+        "sources": srcs("wdt_home", "wdt_senior", "wdt_transport", "wdt_pantry",
+                        "wdt_ga", "wdt_dementia", "deerfield_transit",
+                        "moraine_about", "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>West Deerfield Township.</strong> The township office "
+                "is at 601 Deerfield Road, "
+                '<a href="tel:+18479450614">847-945-0614</a>, open Monday to '
+                "Friday 8:30 a.m. to 4:30 p.m. Its Senior Services page says: "
+                "&ldquo;Seniors, you are not alone.&rdquo; It asks anyone who "
+                "thinks they need help to call or come in, and says that for a "
+                "health issue, including mental health, the office will help "
+                "&ldquo;navigate through the local, state and federal programs "
+                "that are resources for a broad range of support.&rdquo; It also "
+                "has a certified applications counselor for choices under the "
+                "Affordable Care Act.</p>",
+                "<p><strong>Your township.</strong> West Deerfield Township says "
+                "its food pantry serves residents of the township: "
+                "&ldquo;Deerfield, Bannockburn, and portions of Lake Forest, "
+                "Highland Park, and Riverwoods.&rdquo; Moraine Township says it "
+                "includes &ldquo;parts of southeast Lake Forest and east "
+                "Deerfield&rdquo;; its office is at 800 Central Avenue, Highland "
+                'Park, <a href="tel:+18474323240">847-432-3240</a>, Monday to '
+                "Friday 8:30 a.m. to 4:30 p.m., and its transportation line is "
+                '<a href="tel:+18474323000">847-432-3000</a>. Each township&rsquo;s '
+                "services are for its own residents; if you are not sure which township your "
+                "parent&rsquo;s address is in, call West Deerfield Township or "
+                "the Senior HelpLine, below.</p>",
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The "
+                "Department on Aging describes it as &ldquo;linking individuals "
+                "aged 60 and older and their caregivers to local resources and "
+                "support services in their communities.&rdquo;</p>",
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>For an older person living in the community, the Illinois "
+                "Department on Aging&rsquo;s Adult Protective Services Hotline "
+                'is <a href="tel:+18668001409">1-866-800-1409</a>, and the '
+                "Department says APS covers &ldquo;adults age 60 or older, and "
+                "adults age 18-59 with disabilities living in the "
+                "community&rdquo;. For a parent who lives in a nursing "
+                "facility, the Department&rsquo;s Report Abuse page says to call "
+                "the Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and "
+                "Family Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report. For reports to the Adult Protective Services Hotline "
+                "about a parent living in the community, the Department says: "
+                "&ldquo;Anonymous reports are accepted.&rdquo; The Department&rsquo;s "
+                "Report Abuse page names no line for an assisted living "
+                "that is not a Supportive Living Program setting; the guide to "
+                "reporting a problem at a care facility, above, covers that "
+                "case.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in Lake County, the Department&rsquo;s list of regional "
+                "Long-Term Care Ombudsman programs gives Legal Aid Chicago, "
+                '<a href="tel:+18884018200">(888) 401-8200</a>, for Lake '
+                "County.</p>",
+            ]),
+            ("Your parent needs help to keep living at home", [
+                "<p><strong>A daily check-in call.</strong> West Deerfield "
+                "Township says: &ldquo;Each business day, the township makes "
+                "friendly calls to any homebound senior who wants someone to "
+                "&lsquo;check&rsquo; on them.&rdquo; Call the office to set it "
+                "up.</p>",
+                "<p><strong>Books at home.</strong> The township says "
+                "&ldquo;Several libraries in West Deerfield Township offer home "
+                "delivery services to patrons who are home bound or experiencing "
+                "mobility challenges.&rdquo; Its page links to the Deerfield, "
+                "Highland Park and Lake Forest libraries.</p>",
+                "<p><strong>Rides to medical appointments.</strong> Going Places "
+                "is West Deerfield Township&rsquo;s &ldquo;appointment-based "
+                "transportation service for residents of West Deerfield "
+                "Township&rdquo;, for residents whose mobility challenges get in "
+                "the way of their healthcare. A rider registers first; then "
+                "medical appointments can be booked up to 30 days ahead, up to 2 "
+                "round trips a week. The earliest pickup is 9 a.m. and the "
+                "appointment must be finished by 3:30 p.m.; a caregiver may ride "
+                "along, but drivers do not enter homes and wait only five "
+                "minutes. Non-medical trips can be booked three days ahead if the "
+                "schedule allows. The Village&rsquo;s page adds: &ldquo;Riders must "
+                "be stable and able to travel in a seated position.&rdquo; Trips "
+                "go to area hospitals, and other places must be within five miles "
+                "of the township. Book on "
+                '<a href="tel:+18479450614">847-945-0614</a>, extension 310. '
+                "The Village of Deerfield&rsquo;s Senior Transit page says of "
+                "Going Places: &ldquo;One way trips are $4 and round trip rides "
+                "are $6.&rdquo;</p>",
+                "<p><strong>Taxi coupons.</strong> The Village says its Taxi "
+                "Subsidy Program &ldquo;is open to Deerfield residents aged 65 and "
+                "older and/or to those with documented disabilities.&rdquo; "
+                "Registered riders get up to 50 one-way coupons a month, and each "
+                "coupon takes $5 off the metered fare; trips to and from the "
+                "airport are no longer covered. To register, call the Village on "
+                '<a href="tel:+18479455000">847-945-5000</a>.</p>',
+                "<p><strong>Memory loss.</strong> West Deerfield Township says "
+                "that since 2021 it has sponsored a &ldquo;Dementia "
+                "Friendly&rdquo; Initiative to support people in the community "
+                "living with dementia and their caregivers. "
+                '<a href="/guides/dementia-evaluation-parent-illinois/">Getting '
+                "a parent evaluated for dementia</a> covers the first medical "
+                "steps.</p>",
+                "<p><strong>Meals.</strong> The Senior HelpLine, above, can point "
+                "you to a meals program near your parent, and "
+                '<a href="/guides/illinois-home-delivered-meals/">home-delivered '
+                "meals in Illinois</a> explains how the state&rsquo;s program "
+                "works.</p>",
+            ]),
+            ("Money and food", [
+                "<p><strong>Food pantry.</strong> West Deerfield Township says its "
+                "pantry offers &ldquo;a choice-based experience&rdquo; and gives "
+                "out non-perishables, household cleaning products and personal "
+                "care items, with gift cards when they are available. Call "
+                '<a href="tel:+18479450614">847-945-0614</a>.</p>',
+                "<p><strong>Financial help.</strong> The township says "
+                "&ldquo;Administering General Assistance is a key part of your "
+                "Township&rsquo;s duties mandated by law.&rdquo; It says the "
+                "General Assistance Program &ldquo;is intended to help residents "
+                "who are actively seeking work&rdquo;, and that its staff explore "
+                "other township, county, state and federal programs a resident "
+                "may be eligible for, such as SNAP and help with heating bills "
+                "(LIHEAP). In a crisis, call or come in.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices nearby, see "
+                '<a href="/guides/highland-park-who-to-call/">who to call in '
+                'Highland Park</a> and <a href="/guides/lake-forest-who-to-call/">who '
+                "to call in Lake Forest</a>. Numbers, hours and rules are as "
+                "printed on each office&rsquo;s own page on 22 December 2026; "
+                "offices can change them, so the sources below link to each "
+                "page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
 ]
 
 
@@ -30102,6 +30293,13 @@ RELATED = {
         "evanston-respite-care",
         "illinois-family-caregiver-support-program",
         "dementia-evaluation-parent-illinois"],
+    # Deerfield who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026): named
+    # from the Highland Park and Lake Forest pages (each in place of the
+    # Northbrook page, still named by others).
+    "deerfield-who-to-call": [
+        "highland-park-who-to-call",
+        "lake-forest-who-to-call",
+        "illinois-elder-abuse-reporting"],
     # Memory care in Evanston (ESCG worker ACQ-1501, 22 Dec 2026): named from the
     # statewide memory-care guide (in place of the wandering guide) and from the
     # Evanston licensed list (in place of the medication guide).
@@ -30112,11 +30310,11 @@ RELATED = {
     # Lake Forest who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
     "lake-forest-who-to-call": [
         "highland-park-who-to-call",
-        "northbrook-who-to-call",
+        "deerfield-who-to-call",
         "illinois-elder-abuse-reporting"],
     # Highland Park who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
     "highland-park-who-to-call": [
-        "northbrook-who-to-call",
+        "deerfield-who-to-call",
         "lake-forest-who-to-call",
         "illinois-elder-abuse-reporting"],
     # Des Plaines who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
@@ -31448,6 +31646,11 @@ CARDS = {
         "Caregiver support groups and memory cafés near Evanston",
         "The Alzheimer's Association's monthly group at the Main Library, two memory cafés, "
         "groups for rarer dementias and the 24/7 Helpline."),
+    "deerfield-who-to-call": (
+        "Getting oriented",
+        "Who to call in Deerfield when a parent needs help",
+        "West Deerfield Township's check-in calls, rides and pantry, the "
+        "Village's taxi coupons and abuse reporting."),
     "memory-care-evanston": (
         "Checking a community",
         "Memory care in Evanston, IL: check, compare and pay",
@@ -32391,7 +32594,7 @@ SOURCING_BODY = [
         "Administration for Community Living for federal caregiver-program "
         "rules, the Illinois statutes, the City of Evanston, the Village of"
         " Skokie, the Village of Morton Grove, the Village of Wilmette, the"
-        " Village of Glenview, the Village of Lincolnwood, the Village of Northbrook, the Village of Niles, the City of Park Ridge, the Park Ridge Park District, the City of Des Plaines, the Des Plaines Public Library, the City of Highland Park, Moraine Township, West Deerfield Township, the Highland Park Public Library, the City of Lake Forest, Shields Township, Niles Township, "
+        " Village of Glenview, the Village of Lincolnwood, the Village of Northbrook, the Village of Niles, the City of Park Ridge, the Park Ridge Park District, the City of Des Plaines, the Des Plaines Public Library, the City of Highland Park, Moraine Township, West Deerfield Township, the Highland Park Public Library, the City of Lake Forest, Shields Township, the Village of Deerfield, Niles Township, "
         "Northfield Township, Maine Township, the Glenview Public Library, "
         "the Northbrook Public Library, the Niles-Maine District Library and the Housing Authority of Cook County, the City of Chicago for "
         "its own senior services, North Shore Senior Center for its own "
