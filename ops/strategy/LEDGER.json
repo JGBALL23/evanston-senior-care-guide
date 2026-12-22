@@ -98,8 +98,8 @@
    "unexplored": "From answer to placement (entry ANSWER-TO-PLACEMENT).",
    "sources": "ops/GROWTH-LOOP.md assumptions 7 and 9; planner/projects PJ12; ops/research/placement_watch.py",
    "first_utc": "2026-12-18T00:00Z",
-   "updated_utc": "2026-12-22T00:34Z",
-   "updated_by": "cse_014eaiSdcfnUgVaqhobAmiY4",
+   "updated_utc": "2026-12-22T12:24Z",
+   "updated_by": "cse_014eaiSbV74MPG5gqFbhNpmJ",
    "volume": {
     "attempt": "One first email asking an organisation to check one line about its own service on a live page (one operator slot; the worker drafts it).",
     "now": "22 Dec (ACQ-1503): the staff-mailbox reading reopened 0 of 9 discharge-side organisations (hospitals and rehab: telephone only; SNF: no mailbox, Alden walled; three parishes: volunteers' personal addresses, never written to). Pool on live pages stays 0. Separately, 33 drafts held under the removed class-closing rule were released (ACQ-1504), mostly congregation care-question emails, not this frame.",
@@ -113,7 +113,7 @@
     "scale_when": "At least 1 in 10 answers becomes a public listing or link.",
     "stop_when": "The next 20 answers bring no listing or link.",
     "risks": "An organisation asked twice; a line about its service that is wrong on our page when it reads it.",
-    "updated_utc": "2026-12-22T00:34Z",
+    "updated_utc": "2026-12-22T12:24Z",
     "changes": [
      {
       "utc": "2026-12-21T23:10Z",
@@ -147,9 +147,16 @@
        "next_step",
        "now"
       ]
+     },
+     {
+      "utc": "2026-12-22T12:24Z",
+      "by": "cse_014eaiSbV74MPG5gqFbhNpmJ",
+      "keys": [
+       "next_step"
+      ]
      }
     ],
-    "next_step": "Wait for a new line on a live page naming an organisation not yet written to (the Niles page, PR #453, adds 0; Des Plaines town page, TOWN-PAGES, may add some): run ops/research/who_to_call_pool.py on each new town page when it merges. Who: worker.",
+    "next_step": "When the Des Plaines page (branch claude/des-plaines-who-to-call) merges: two new organisations not yet written to, the City of Des Plaines Police Human Services (which compiles the City's Community Resource Directory, updated Jan 2026) and the Des Plaines Public Library (its Social Services page lists 2-1-1, findhelp and AgeOptions beside agencies). Run ops/research/who_to_call_pool.py on the live page and draft one verify-our-line email each for the operator. Who: worker.",
     "who": "worker"
    }
   },
@@ -198,25 +205,25 @@
    "unexplored": "Towns beyond the North Shore (entry GEOGRAPHY).",
    "sources": "strategy/programs P2; queue ACQ-1307, ACQ-1308, ACQ-1323, ACQ-1324",
    "first_utc": "2026-12-18T00:00Z",
-   "updated_utc": "2026-12-22T00:00Z",
-   "updated_by": "cse_014eaiScUFVYejxDQLWcZoZa",
+   "updated_utc": "2026-12-22T12:24Z",
+   "updated_by": "cse_014eaiSbV74MPG5gqFbhNpmJ",
    "running_since_utc": "2026-12-21T18:28Z",
    "volume": {
     "attempt": "One who-to-call page for one town.",
-    "now": "9 live (Evanston, Skokie, Wilmette, Glenview, Northbrook, Morton Grove, Lincolnwood, Rogers Park and West Ridge, and the statewide page); Niles (#453) and Park Ridge (#454, contains #453) in review, both reader-verified on 21 Dec.",
+    "now": "9 live (Evanston, Skokie, Wilmette, Glenview, Northbrook, Morton Grove, Lincolnwood, Rogers Park and West Ridge, and the statewide page); Niles (#453) and Park Ridge (#454, contains #453) in review, reader-verified 21 Dec; Des Plaines built 22 Dec (ACQ-1510, branch claude/des-plaines-who-to-call, contains #454 and #453), independent review in this session.",
     "result": "One State representative's office adapted the Evanston sheet and names the guide. First search signals for Skokie at positions 11 and 27 (20 Dec). No visit yet from the towns beyond Evanston. Each new town page adds organisations not yet written to (EMAIL-VERIFY-LINE) and a landing for a town group (FB-LINK-POSTS).",
     "ceiling": {
      "what": "The owner's limit of three new guides a day (21 Dec Chicago: Medicare cost #452, Niles #453, Park Ridge #454 used all three), and the towns within reach (about 14 more on the North Shore and the north side).",
      "held_by": "owner"
     },
     "ten_times": "About 14 more towns are within reach; at three new guides a day that is about a week of slots. Whether all are worth it is what the reads of 23 and 30 Dec will say; ones a joined group or an answering office can use need no read.",
-    "next_step": "From 22 Dec 06:00 Chicago (a new guide slot): build Des Plaines from the source pack ops/research/town-des-plaines-sources-2026-12-21.md (5 offices confirmed on their own pages 21 Dec; Park District, library homebound and township boundaries to re-read at build time), shape as #454; then Highland Park or Glencoe; Winnetka once New Trier Township's page can be read. After #454 merges: verify-our-line notes for Park Ridge offices (EMAIL-VERIFY-LINE).",
+    "next_step": "Des Plaines: finish the independent review and its corrections (ACQ-1510), then a review PR against main. Next towns in later guide slots: Highland Park or Glencoe; Winnetka once New Trier Township's page can be read. After #454 and the Des Plaines PR merge: verify-our-line notes for the Park Ridge and Des Plaines offices (EMAIL-VERIFY-LINE).",
     "who": "worker",
     "blocked_by": "",
     "scale_when": "A town page brings a listing from an office named on it, a post landing on it brings visitors, or the town pages beyond Evanston show clicks at the 30 Dec read.",
     "stop_when": "No click, no listing and no post visitor from any town page beyond Evanston by the read nearest 13 Jan 2027.",
     "risks": "Pages nobody finds are upkeep without return; town PRs pile up behind the owner's merge (#453, #454 chained).",
-    "updated_utc": "2026-12-22T00:00Z",
+    "updated_utc": "2026-12-22T12:24Z",
     "changes": [
      {
       "utc": "2026-12-21T23:10Z",
@@ -243,6 +250,14 @@
       "by": "cse_014eaiScUFVYejxDQLWcZoZa",
       "keys": [
        "next_step"
+      ]
+     },
+     {
+      "utc": "2026-12-22T12:24Z",
+      "by": "cse_014eaiSbV74MPG5gqFbhNpmJ",
+      "keys": [
+       "next_step",
+       "now"
       ]
      }
     ]
