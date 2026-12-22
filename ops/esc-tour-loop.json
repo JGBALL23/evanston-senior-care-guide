@@ -577,6 +577,21 @@
    "done_when": "a reviewed pull request for the page is open and named for the package of 22 Dec, or a verdict says why it cannot be built without held material",
    "status": "ready",
    "found_utc": "2026-12-22T00:19Z"
+  },
+  {
+   "id": "ACQ-1508",
+   "task": "Verify the corrections to memory-care-evanston",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:memory-care-evanston:2822b19",
+   "priority": 1,
+   "evidence": "drafts 2822b19",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-22T00:51Z"
   }
  ],
  "completed": [
@@ -39370,6 +39385,28 @@
    },
    "done_utc": "2026-12-22T00:41Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-1507",
+   "task": "Verify the corrections to memory-care-evanston",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:memory-care-evanston:a02c9c6",
+   "priority": 1,
+   "evidence": "drafts a02c9c6",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-22T00:43Z",
+   "result": "Reader check (agent, fresh context) of drafts a02c9c6: 23 quotations FOUND; 13 changed claims checked; Reopened with 2 scope defects (Medicaid-as-payer sentence silent on VA; GUIDE caregiver support for assisted living residents missing the partnership condition) and one recommended addition (facility complaint hotlines). All three applied in drafts 2822b19; second check started.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/memory-care-evanston-local.md"
+   },
+   "done_utc": "2026-12-22T00:51Z",
+   "minutes": 8
   }
  ],
  "blocked": [],
@@ -39380,7 +39417,7 @@
   "picked": "none (play:TOWN-PAGES step, investigate:experiments-while-waiting)",
   "why": "Worked: Des Plaines town-page source pack prepared for the 22 Dec slot (TOWN-PAGES), area experiments-while-waiting looked at; stopped: no-worthwhile-work; resume: 22 Dec 12:00Z window, new guide slot"
  },
- "last_verified_action": "ACQ-1505 done 2026-12-22T00:41Z: Independent reader (agent, fresh context) reviewed memory-care-evanston at drafts e496fa9: 20 quotations FOUND, 48 claims scope-checked, 2 scope defects, 3 cor…",
+ "last_verified_action": "ACQ-1507 done 2026-12-22T00:51Z: Reader check (agent, fresh context) of drafts a02c9c6: 23 quotations FOUND; 13 changed claims checked; Reopened with 2 scope defects (Medicaid-as-payer sentenc…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -40457,22 +40494,27 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdcfnUgVaqhobAmiY4",
-   "utc": "2026-12-22T00:41Z",
+   "utc": "2026-12-22T00:51Z",
    "since_utc": "2026-12-22T00:26Z",
    "stock_ready_start": 102,
-   "productive_min": 9,
+   "productive_min": 17,
    "deliverables": [
     "post_text:ops/growth.json ready P-TUE-GVNB-1222",
     "email_draft:ops/growth.json em-1222g01, fm-1222f01, P-WGV-GLENVIEW",
     "research_report:ops/research/staff-mailbox-reopen-2026-12-22.md",
     "email_draft:ops/growth.json: 33 items released (released.by ACQ-1504)",
     "none:ACQ-1505",
-    "review_packet:ops/reviews/memory-care-evanston-local.md"
+    "review_packet:ops/reviews/memory-care-evanston-local.md",
+    "verification:ops/reviews/memory-care-evanston-local.md"
    ],
    "time_s": {
-    "tasks": 904
+    "tasks": 1520
    },
-   "mark_utc": "2026-12-22T00:41:04Z"
+   "mark_utc": "2026-12-22T00:51:20Z",
+   "current": {
+    "what": "ACQ-1508",
+    "since_utc": "2026-12-22T00:51Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
