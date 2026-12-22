@@ -543,42 +543,6 @@
    "not_before_utc": "2026-12-23T21:00Z",
    "score": 9.0,
    "found_utc": "2026-12-21T21:03Z"
-  },
-  {
-   "id": "ACQ-1534",
-   "task": "Refresh PR #427: it now conflicts with main after package #460 merged (mergeable_state dirty, 22 Dec 20:44Z). In a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by running python build-guides.py, then the checks, then a push without force; a sources-list union in build-guides.py as ANNEX monitor d allows; any conflict in a sentence, figure, title or test goes under OUT in the next package.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "refresh-pr:427",
-   "priority": 1,
-   "evidence": "gh api pulls/427 mergeable_state dirty at 2026-12-22T20:44Z after #460 merged 15:30Z",
-   "expected_tour_acquisition_value": "keeps a prepared page mergeable so the owner's yes publishes it without rework",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "PR #427 shows mergeable_state clean after a merge of origin/main pushed without force, or the source conflict is named for OUT in the next package",
-   "status": "ready",
-   "found_utc": "2026-12-22T20:43Z"
-  },
-  {
-   "id": "ACQ-1535",
-   "task": "Refresh PR #428: it now conflicts with main after package #460 merged (mergeable_state dirty, 22 Dec 20:44Z). In a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by running python build-guides.py, then the checks, then a push without force; a sources-list union in build-guides.py as ANNEX monitor d allows; any conflict in a sentence, figure, title or test goes under OUT in the next package.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "refresh-pr:428",
-   "priority": 1,
-   "evidence": "gh api pulls/428 mergeable_state dirty at 2026-12-22T20:44Z after #460 merged 15:30Z",
-   "expected_tour_acquisition_value": "keeps a prepared page mergeable so the owner's yes publishes it without rework",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "PR #428 shows mergeable_state clean after a merge of origin/main pushed without force, or the source conflict is named for OUT in the next package",
-   "status": "ready",
-   "found_utc": "2026-12-22T20:43Z"
   }
  ],
  "completed": [
@@ -40149,6 +40113,62 @@
     "ref": "PR #460"
    },
    "done_utc": "2026-12-22T20:44Z"
+  },
+  {
+   "id": "ACQ-1534",
+   "task": "Refresh PR #427: it now conflicts with main after package #460 merged (mergeable_state dirty, 22 Dec 20:44Z). In a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by running python build-guides.py, then the checks, then a push without force; a sources-list union in build-guides.py as ANNEX monitor d allows; any conflict in a sentence, figure, title or test goes under OUT in the next package.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:427",
+   "priority": 1,
+   "evidence": "gh api pulls/427 mergeable_state dirty at 2026-12-22T20:44Z after #460 merged 15:30Z",
+   "expected_tour_acquisition_value": "keeps a prepared page mergeable so the owner's yes publishes it without rework",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "PR #427 shows mergeable_state clean after a merge of origin/main pushed without force, or the source conflict is named for OUT in the next package",
+   "status": "done",
+   "found_utc": "2026-12-22T20:43Z",
+   "result": "PR #427: git merge origin/main (cec8264, after #460) conflicts only in check-guides.js, a test file: main's #450 replaced the typed footnote-exception list with one derived from build-guides.py figures_except; the branch retypes a 20-guide list and re-pins the Skokie footnote. A conflict in a source/test file is not the worker's to resolve (ANNEX monitor d): merge aborted, nothing pushed, the collision named in controller/package/out for the next package. Resolution path: re-cut from main giving the affected who-to-call entries figures_except.",
+   "verdicts": {
+    "pr": 427,
+    "state": "dirty, source conflict, OUT"
+   },
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR #427"
+   },
+   "done_utc": "2026-12-22T20:44Z"
+  },
+  {
+   "id": "ACQ-1535",
+   "task": "Refresh PR #428: it now conflicts with main after package #460 merged (mergeable_state dirty, 22 Dec 20:44Z). In a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by running python build-guides.py, then the checks, then a push without force; a sources-list union in build-guides.py as ANNEX monitor d allows; any conflict in a sentence, figure, title or test goes under OUT in the next package.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:428",
+   "priority": 1,
+   "evidence": "gh api pulls/428 mergeable_state dirty at 2026-12-22T20:44Z after #460 merged 15:30Z",
+   "expected_tour_acquisition_value": "keeps a prepared page mergeable so the owner's yes publishes it without rework",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "PR #428 shows mergeable_state clean after a merge of origin/main pushed without force, or the source conflict is named for OUT in the next package",
+   "status": "done",
+   "found_utc": "2026-12-22T20:43Z",
+   "result": "PR #428: git merge origin/main (cec8264, after #460) conflicts only in check-guides.js, a test file: main's #450 replaced the typed footnote-exception list with one derived from build-guides.py figures_except; the branch retypes a 20-guide list and re-pins the Skokie footnote. A conflict in a source/test file is not the worker's to resolve (ANNEX monitor d): merge aborted, nothing pushed, the collision named in controller/package/out for the next package. Resolution path: re-cut from main giving the affected who-to-call entries figures_except. #428's branch carries #427's commits, hence the same conflict.",
+   "verdicts": {
+    "pr": 428,
+    "state": "dirty, source conflict, OUT"
+   },
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR #428"
+   },
+   "done_utc": "2026-12-22T20:44Z"
   }
  ],
  "blocked": [],
@@ -40159,7 +40179,7 @@
   "picked": "ACQ-1528 done, ACQ-1530 done, ACQ-1529 done, ACQ-1532 done, ACQ-1533 done, ACQ-1531 dropped, ACQ-1399 waiting_on_data (PR #464)",
   "why": "Worked: built and reviewed two pages (caregiver support groups, PR #464; Deerfield, PR #465), planned 2 lanes, one lab look; stopped: no-worthwhile-work; resume: #464/#465 live or new Search Console read"
  },
- "last_verified_action": "ACQ-1536 done 2026-12-22T20:44Z: Package #460 merged 22 Dec 15:30Z; all ten contained PRs (450-459) show merged_at 15:30:31-32Z on GitHub, so none is superseded or left open. Removed 450-460 f…",
+ "last_verified_action": "ACQ-1535 done 2026-12-22T20:44Z: PR #428: git merge origin/main (cec8264, after #460) conflicts only in check-guides.js, a test file: main's #450 replaced the typed footnote-exception list wit…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -41239,11 +41259,13 @@
    "stock_ready_start": 89,
    "time_s": {
     "monitor": 165,
-    "tasks": 24
+    "tasks": 59
    },
-   "mark_utc": "2026-12-22T20:44:09Z",
+   "mark_utc": "2026-12-22T20:44:44Z",
    "deliverables": [
-    "verification:PR #460"
+    "verification:PR #460",
+    "verdict:PR #427",
+    "verdict:PR #428"
    ]
   },
   "monitor": {
@@ -51933,7 +51955,11 @@
    "out": [
     {
      "n": 427,
-     "why": "with it merged, tools/test_who_to_call_pdf.py fails on how the IDPH form number is written (ACQ-1448, blocked on a test decision)"
+     "why": "with it merged, tools/test_who_to_call_pdf.py fails on how the IDPH form number is written (ACQ-1448, blocked on a test decision) | 22 Dec: after #460 merged, git merge origin/main conflicts in check-guides.js (a test): main's #450 derives the footnote-exception list from figures_except, this branch retypes the old 20-guide list and re-pins the Skokie footnote with the IDPH hotline date. Source/test conflict: not resolved by the worker; needs a re-cut from main (figures_except on the three who-to-call entries) or the owner's word on the test."
+    },
+    {
+     "n": 428,
+     "why": "22 Dec: after #460 merged, git merge origin/main conflicts in check-guides.js (a test): main's #450 derives the footnote-exception list from figures_except, this branch retypes the old 20-guide list and re-pins the Skokie footnote with the IDPH hotline date. Source/test conflict: not resolved by the worker; needs a re-cut from main (figures_except on the three who-to-call entries) or the owner's word on the test. #428 carries #427's commits, so the same conflict."
     }
    ],
    "previous": {
