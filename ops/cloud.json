@@ -24,8 +24,8 @@
   ]
  },
  "metrics": {
-  "last_utc": "2026-12-21T20:57Z",
-  "window_utc": "2026-12-21T09:05Z/2026-12-21T20:57Z",
+  "last_utc": "2026-12-22T03:46Z",
+  "window_utc": "2026-12-21T20:57Z/2026-12-22T03:44Z",
   "note": "incremental since previous window; Netlify totals only (get-topk): referrers (a site's NAME only is kept, never the address of the page), urls_with_query (browser and text/plain), user_agent_categories; no request logs or request detail for visits, no client-address or country list (rule VISITORS' PRIVACY, as revised 16 Dec 2026)",
   "per_tag": {
    "fb-wil-1118": {
@@ -358,8 +358,8 @@
  "site": {
   "fail_count": 0,
   "down_since_utc": null,
-  "last_check_utc": "2026-12-21T20:57Z",
-  "last_check_method": "curl (cse_014eaiSedatC6KRT2vWyMZXp): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF 200 (35526 bytes)"
+  "last_check_utc": "2026-12-22T03:46Z",
+  "last_check_method": "curl (cse_014eaiSbVpyGf5Z9WxhEDY7Y): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF 200 (35526 bytes)"
  },
  "recovery": {
   "last_attempt_utc": "2026-11-18T01:39Z",
@@ -487,7 +487,6 @@
  },
  "demand_candidates": [],
  "log": [
-  "2026-12-18T03:42Z worker monitor (night watch cse_014eaiSdnaqE3EZX9wrMJJAp): site 4/4 200; since 20:43Z browser HTML page views about 110 in Netlify totals (home 34, ?tour=form 3, /assisted-living-evanston/ 4, ?ref=em-1129a 3; external referrer google 5), per-tag rows not re-split this pass; 0 tour requests (no POST to /api/plan-visit; the one notification in 3 days is the marked test of 16 Dec, excluded); 1 new organization reply by hash (elder law thread), org_replies 41; Search Console read 16 Dec 19:11Z already recorded; PRs not re-checked (window closing).",
   "2026-12-17T03:43Z worker monitor (night watch cse_014eaiSf9EaVoCnD75ZfsoXC): site 4/4 200; 5 genuine visits since 20:58Z (direct); 0 tour requests (the one notification is the marked test, excluded); 2 new organization messages recorded by hash (1 reply in an outreach thread, org_replies 38; 1 new thread from a library), both already answered by the operator; PRs: no new merges, dirty #358-360 already under package OUT; Search Console read 16 Dec 19:11Z already recorded.",
   "2026-12-16T22:54Z supervising session: MARKED TEST 22:53Z on the owner's word (tag test-do-not-count): the form saved and the notification arrived one second later. Not a visit, not a tour-form view, not a tour request: excluded (inquiries.excluded_tests, metrics.tour_path_read). Tour requests stay 0.",
   "2026-12-16T22:45Z supervising session: the 20:58Z alert INVESTIGATED on the owner's word (owner_decisions 2026-12-16T22:37Z): not a submission; the three files were fetched by the operator's live check (247 harness requests from 16:30Z); no request reached /api/plan-visit in 24 hours until two control requests of ours at 22:41Z (GET, 405) and 22:43Z (empty POST, 400), which are not submissions. A submission is a POST answered 200 there (metrics.tour_path_read).",
@@ -546,7 +545,8 @@
   "2026-12-20T21:05Z worker monitor: site ok (4 checks 200); traffic 02:58-14:58 Chicago: fb-lf-1215 3 tagged landings, beacon sweeps excluded; 0 tour requests (Gmail account and, first time, the domain mailbox: 8 threads, all service notices or the guide's own Gmail account, one of them a message to hello@ at 17:35Z that reached the domain mailbox); 0 new org replies; package #442 merged earlier, 19 closed PRs removed from lanes, 7 open PRs dirty (429, 440 already queued; 433, 435-438 refresh tasks ACQ-1460-1464)",
   "2026-12-21T03:43Z worker monitor: site ok (4 checks 200); traffic 14:58-21:43 Chicago: google 7 referrals, 2 ?tour=form page loads, beacons not separated; 0 tour requests (both mailboxes); 0 new org replies; merges: none (20 PRs open); dirty: 384 (refresh task ACQ-1478), 429, 440 (recut tasks ACQ-1450/1451 waiting); GSC payload read 16 Dec older than newest row (skipped)",
   "2026-12-21T09:05Z worker monitor: site ok (4 checks 200); traffic 21:43-03:00 Chicago: 394 requests, 0 POST, ?ref=g-medicare 1, ?ref=g-family 1, beacons not separated; 0 tour requests (both mailboxes); 0 new org replies; merges: none (18 PRs open, unchanged); dirty: 429, 440 (recut tasks waiting); GSC payload read 16 Dec older than newest row (skipped)",
-  "2026-12-21T21:05Z worker monitor: site ok (4 checks 200); traffic 03:05-14:57 Chicago: 2127 requests, 2 POST (scanner), hol-wil-1221 landed (up to 4 facebook visitors), google 18; 0 tour requests (both mailboxes); 4 org replies (regulator asks for PDF of guide; Elderwerks sends listing copy; 2 declines), 1 auto, 2 bounces; merges: package #449 with #443 #444 #446 #447 #448 and #445 merged 21 Dec 15:16-15:21Z, live 15:34Z (live.json); dirty: 384 433 435 436 437 438; GSC payload read 16 Dec older than newest row (skipped)"
+  "2026-12-21T21:05Z worker monitor: site ok (4 checks 200); traffic 03:05-14:57 Chicago: 2127 requests, 2 POST (scanner), hol-wil-1221 landed (up to 4 facebook visitors), google 18; 0 tour requests (both mailboxes); 4 org replies (regulator asks for PDF of guide; Elderwerks sends listing copy; 2 declines), 1 auto, 2 bounces; merges: package #449 with #443 #444 #446 #447 #448 and #445 merged 21 Dec 15:16-15:21Z, live 15:34Z (live.json); dirty: 384 433 435 436 437 438; GSC payload read 16 Dec older than newest row (skipped)",
+  "2026-12-22T03:46Z worker monitor (night watch, cse_014eaiSbVpyGf5Z9WxhEDY7Y): site 4/4 ok; 644 requests since 20:57Z, 0 tour-form POST; tour requests 0; org replies: none new since 21:05Z (4 of 21 Dec already recorded), 2 bounces of 21 Dec 16:01-16:02Z recorded; PRs: 444/445/199 merged (package 449 already handled), 384/435/436 still dirty = the known build-guides.py source conflict (ACQ-1488/1490/1491, OUT in next package), no new refresh task; GSC payload read 2026-12-16T19:11Z already recorded (newest row 2026-12-19T15:31Z)."
  ],
  "facebook_interruptions_past": [
   {
@@ -897,7 +897,7 @@
     "priority": "relationship"
    }
   ],
-  "last_utc": "2026-12-21T21:05Z",
+  "last_utc": "2026-12-22T03:46Z",
   "note": "16 Dec 21:05Z worker: 5 messages from a person since the 09:13Z read (4 organisations; one thread new); counted as 4 replies (township thanks folded into its thread).",
   "inbox_check_utc": "2026-12-19T03:58Z",
   "inbox_check": "I01-I07 inspection 2026-12-01T16:45Z: all 13 outreach threads sent since 17 Nov read across every tab, spam and trash. Replies 0; bounces 0; spam empty; automatic replies 1 (Northwestern HR Benefits Well-being, 18 Nov, Personal tab, separate thread: answers within 2-3 business days and routes general wellbeing and caregiving questions to its AskHR desk). | 2026-12-03T16:43Z: in:inbox newer_than:3d: 0 tour inquiries; 2 automatic replies, separate threads, not counted as replies: HR Benefits Well-being auto-reply again (3 Dec), and Meals on Wheels Northeastern Illinois out-of-office saying the addressed staff member is no longer with the organization (3 Dec) = that outreach did not reach a reader; a different published address is needed before any follow-up. Hashes in auto_replies. | 2026-12-03T16:56Z F350: 23 sent threads since 17 Nov read by recipient kind: 19 general or role addresses, 3 named-staff addresses (all sent 18-25 Nov from the second identity, already in the ACQ-379 corrected-first-email set, no bounce or auto-reply from them), 1 role address that forwards to a departed staff member (MOW NEI, re-route em-1207m prepared). 2 self-tests to the guide's own address.",
@@ -1036,6 +1036,16 @@
     "sha256": "20759953d953632598c1ef1e0aea10f86dd2462e14144d64bef6fcf413a8ef2c",
     "utc": "2026-12-15",
     "kind": "bounce: Google group address does not exist or does not accept mail (15 Dec email)"
+   },
+   {
+    "sha256": "28cd20065d9958afa2490cf573f597af54540f77be8f6151b5bb2f0793b2728d",
+    "utc": "2026-12-21",
+    "kind": "bounce: 21 Dec 16:01Z outreach email, address rejected (senior foundation webmail address); not a reply"
+   },
+   {
+    "sha256": "8ece4189a4c95660a11c1cae367ce18882892167bcdc49df166bfb177de1b2a4",
+    "utc": "2026-12-21",
+    "kind": "bounce: 21 Dec 16:02Z outreach email, address rejected (building management address); not a reply"
    }
   ]
  },
@@ -1494,14 +1504,14 @@
     "by_source": {
      "facebook": 4,
      "referral": null,
-     "search": 18,
+     "search": 42,
      "other": null
     },
     "checklist_opens": null,
     "assessment_starts": null,
     "tour_form_views": null,
     "tour_requests": 0,
-    "note": "03:05-14:57 Chicago (cse_014eaiSedatC6KRT2vWyMZXp, Netlify totals): 2127 requests, 2 POST (both xmlrpc.php scanner probes, 404; 0 /api/plan-visit); external referrer google 18 requests, mail.google 9, m.facebook 5, facebook 2; hol-wil-1221 holiday post landed: 4 distinct facebook click ids (up to 4 genuine visitors), each followed by page requests; browser html: home 9, va-caregiver 6, ?pay=guide 2, ?ref=g-bap 1, ?ref=g-night 1, ?ref=fm-1208-19 2; 0 tour requests (both mailboxes). Genuine visitors and tour-path beacons not separated: null."
+    "note": "03:05-14:57 Chicago (cse_014eaiSedatC6KRT2vWyMZXp, Netlify totals): 2127 requests, 2 POST (both xmlrpc.php scanner probes, 404; 0 /api/plan-visit); external referrer google 18 requests, mail.google 9, m.facebook 5, facebook 2; hol-wil-1221 holiday post landed: 4 distinct facebook click ids (up to 4 genuine visitors), each followed by page requests; browser html: home 9, va-caregiver 6, ?pay=guide 2, ?ref=g-bap 1, ?ref=g-night 1, ?ref=fm-1208-19 2; 0 tour requests (both mailboxes). Genuine visitors and tour-path beacons not separated: null. | 14:57-21:44 Chicago (cse_014eaiSbVpyGf5Z9WxhEDY7Y, Netlify totals): 644 requests (browser 189, crawler 158, ai-agent 148, tooling 71, page-preview 68, other 10); 1 POST = scheduled function retention-daily, 0 /api/plan-visit; external referrer google 24 requests, no facebook referrer; tour requests 0 (Gmail)."
    }
   ],
   "totals": {
