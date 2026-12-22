@@ -583,6 +583,25 @@
    "priority": 2,
    "found_utc": "2026-12-22T00:54Z",
    "waiting_for": "PR #455 merged and /guides/memory-care-evanston/ live (200)"
+  },
+  {
+   "id": "ACQ-1517",
+   "task": "Accuracy audit of the Center for Disability and Elder Law quotations on two live guides: illinois-advance-directive-power-of-attorney ('Healthcare Power of Attorney and Living Wills', 'Power of attorney for financial/property', 'Financial exploitation of older adults', cited to cdelaw.org/legal-help) and illinois-parent-refuses-to-move-guardianship ('helps self-represented petitioners in adult guardianship cases', cited to cdelaw.org/adult-guardianship-help-desk). On 22 Dec 2026 quotecheck --all on main da6ff65 could not read cdelaw.org (HTTP 429); a headless browser then loaded both pages (HTTP 200, correct titles) and did not find those words, before the site rate-limited again. Re-read both pages in a browser; if the words are gone, the correction goes into the rolling accuracy pull request with the page's current wording, checked by an independent reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:cdelaw-quotes-20261222",
+   "evidence": "quotecheck --all on main da6ff65, 22 Dec 2026 (all other NOT FOUND rows were fetch refusals and were confirmed FOUND in a browser: Niles Township x6 pages, DOL fact sheet 79B, Legal Aid Chicago, CDEL qualifying page); CDEL pages read in Playwright 22 Dec 2026 13:2xZ.",
+   "expected_tour_acquisition_value": "keeps two live guides that families use for legal steps true to their sources (the advance-directive guide had 199 impressions in the 16 Dec read)",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/<slug>.md for each guide ends 'Verdict: holds' or lists the correction with the source sentence; any correction committed on the accuracy branch with a verify-live task",
+   "score": 4.5,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-22T13:31Z"
   }
  ],
  "completed": [
@@ -40705,15 +40724,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeVDarDwgGDU12NpTm",
-   "utc": "2026-12-22T13:21Z",
+   "utc": "2026-12-22T13:31Z",
    "since_utc": "2026-12-22T13:11Z",
    "stock_ready_start": 138,
    "productive_min": 7,
    "time_s": {
     "lab": 499,
-    "planning": 100
+    "planning": 701
    },
-   "mark_utc": "2026-12-22T13:20:59Z",
+   "mark_utc": "2026-12-22T13:31:00Z",
    "deliverables": [
     "research:investigate-alternative-approaches (play)"
    ]
@@ -52037,10 +52056,10 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-22T01:28Z",
-    "next_check_utc": "2026-12-22T13:28Z",
-    "last_result": "main moved d8b03b67 -> da6ff655 (package 21 Dec #449 and #445 merged 15:16-15:21Z). 134 files changed; 129 guides only the footer mail address. Content changed in 5 live guides: quotecheck on main today: northbrook-who-to-call 22/22, parent-home-alone-winter-heat-illinois 12/12, parent-lease-moving…",
-    "last_added": 0
+    "last_checked_utc": "2026-12-22T13:31Z",
+    "next_check_utc": "2026-12-23T01:31Z",
+    "last_result": "22 Dec 13:3xZ: quotecheck --all on main da6ff65 (main moved since 19 Dec): 35 rows not FOUND across 17 guides. Checked in a headless browser: Niles Township (6 guides; Cloudflare challenge to scripts), DOL fact sheet 79B, Legal Aid Chicago, CDEL qualifying page: all words FOUND. medicaid.gov CIB (4…",
+    "last_added": 1
    },
    {
     "id": "demand-questions",
@@ -52196,6 +52215,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-22T13:31Z live-accuracy +1: 22 Dec 13:3xZ: quotecheck --all on main da6ff65 (main moved since 19 Dec): 35 rows not FOUND across 17 guides. Checked in a headless browser: Niles Township (6…",
    "2026-12-22T13:18Z asset-gaps +0: 22 Dec 13:3xZ: local decision queries in the Search Console read on file (16 Dec payload and 19 Dec read): 'assisted living cost evanston il' (assisted-living-…",
    "2026-12-22T13:18Z publish-ready +0: 22 Dec 13:2xZ: drafts pages with publish-ready packets not on main: memory-care-evanston (in today's package as #455) and licensed-assisted-living-near-evansto…",
    "2026-12-22T13:18Z draft-review +0: 22 Dec 13:2xZ: drafts holds two guides not on main: memory-care-evanston (packet ops/reviews/memory-care-evanston-local.md; in today's package via #455) and li…",
@@ -52254,8 +52274,7 @@
    "2026-12-18T12:23Z seasonal +0: Checked strategy/calendar/moments for 18 Dec-1 Feb: holiday visits (live guide; PJ15/PJ21 posts), MA OEP 1 Jan and Endeavor-Aetna (banked posts P-JAN-MAOEP, P-…",
    "2026-12-18T12:22Z page-ladder +0: Fourth ladder pass on Make's 16 Dec read (16 Nov-13 Dec, 88 pages); rungs rewritten in strategy/ladder/pages (17 moved: up to clicks dementia-evaluation, care-…",
    "2026-12-18T02:37Z live-accuracy +0: 18 Dec 02:3xZ: main moved since the last check (17 Dec package, merge bded404: four new guides live, about 30 changed). quotecheck --all on bded404: every live…",
-   "2026-12-18T02:30Z asset-gaps +0: 18 Dec 02:4xZ: evidence unchanged since 17 Dec 14:34Z for this question: the Search Console read is still Make's of 16 Dec (payload of this run, period 16 Nov-…",
-   "2026-12-18T00:57Z publish-ready +0: 18 Dec 2026: only qualifying page (licensed-assisted-living-near-evanston-idph-list) is already in open Publish batch #384 (claude/publish-batch-20261217-1, he…"
+   "2026-12-18T02:30Z asset-gaps +0: 18 Dec 02:4xZ: evidence unchanged since 17 Dec 14:34Z for this question: the Search Console read is still Make's of 16 Dec (payload of this run, period 16 Nov-…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
