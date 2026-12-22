@@ -41174,21 +41174,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScMnZ2KEmk83YatmhA",
-   "utc": "2026-12-22T20:17Z",
+   "utc": "2026-12-22T20:19Z",
    "since_utc": "2026-12-22T19:56Z",
    "stock_ready_start": 89,
    "time_s": {
     "planning": 632,
-    "tasks": 669
+    "tasks": 669,
+    "lab": 90
    },
-   "mark_utc": "2026-12-22T20:17:41Z",
+   "mark_utc": "2026-12-22T20:19:11Z",
    "deliverables": [
     "review_packet:ops/reviews/caregiver-support-groups-evanston.md",
     "verification:brain.northwestern.edu/care-and-support/index.html",
     "publish_pr:PR #464",
     "review_packet:ops/reviews/deerfield-who-to-call.md",
     "verification:ops/reviews/deerfield-who-to-call.md",
-    "publish_pr:PR #465"
+    "publish_pr:PR #465",
+    "lab:retrospective built pr:464, pr:465"
    ],
    "productive_min": 6
   },
@@ -73432,10 +73434,10 @@
      "marker": "2026-12-19T15:31Z"
     },
     "retrospective": {
-     "last_utc": "2026-12-21T20:28Z",
-     "run": "cse_014eaiSfBMq8bCWKiLMHqJKP",
+     "last_utc": "2026-12-22T20:19Z",
+     "run": "cse_014eaiScMnZ2KEmk83YatmhA",
      "project": null,
-     "result": "LAB LOOK, lens retrospective (records lens), 21 Dec 2026 ~20:40Z, session cse_014eaiSfBMq8bCWKiLMHqJKP. Own question: has any evidence changed since the four empty sessions of 17:38-20:20Z today that would justify a new move before the reads of 22-28 Dec? Read this session: loopctl status; ledger (all 30 entries, DISCHARGE, EASIER-LOCAL-SEARCHES, HOME-CARE-STATE-LIST in full); planner/projects PJ01-PJ33 next steps and dates; outcomes --days 28 (101 qualified visitors, 6 tour-form views, 0 inquiries, 43 org replies, 2 placements); ops/research/decision-search-map.md; the routine payload's Sear…",
+     "result": "Lab look 22 Dec (retrospective lens, with a look outside today). Record: the outreach classes in planner/stock are all marked used up (34 classes, last on 22 Dec); 98 qualified visitors in 28 days, 0 inquiries; the two live placements came from verify-our-line answers; town pages and local guides are the assets that open new verify lines. Outside today (web search, one index): 'respite care Evanston IL' is held by Care.com, a senior-housing directory and home-care franchises; 'memory care Evanston IL' by A Place for Mom, Seniorly, Caring.com and similar directories. The library's community or…",
      "marker": null
     },
     "seekers": {
@@ -73475,6 +73477,21 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-22T20:19Z",
+     "run": "cse_014eaiScMnZ2KEmk83YatmhA",
+     "lens": "retrospective",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:464",
+      "pr:465"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lab look 22 Dec (retrospective lens, with a look outside today). Record: the outreach classes in planner/stock are all marked used up (34 classes, last on 22 Dec); 98 qualified visitors in 28 days, 0 inquiries; the two live placements came from verify-our-line answers; town pages and local guides are the assets that open new verify lines. Outside today (web search, one index): 'respite care Evanston IL' is held by Care.com, a senior-housing directory and home-care franchises; 'memory care Evanston IL' by A Place for Mom, Seniorly, Caring.com and similar directories. The library's community organisations directory, which still shows in results, answers 404 (curl), as lab-partners-2026-12-22 already found. Glencoe Village and New Trier Township still answer 403, so the next town pages stay blocked; Winnetka's village site answers 200 but its township does not. Candidate moves: none new. The two that fit the record were executed this session: the caregiver support groups page (less-contested local search, hosts to verify once live; PR #464) and the Deerfield town page (PR #465). What would reopen: #464/#465 live (verify lines to their hosts), a Search Console read after 23 Dec, or New Trier/Glencoe pages readable."
+    },
     {
      "utc": "2026-12-22T19:30Z",
      "run": "cse_014eaiSe1EqooGFG2rUiXPep",
@@ -74210,18 +74227,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lab look, 20 Dec 2026 02:2xZ (ESCG worker cse_014eaiSdCaSgTsAZQVjDoCfF), lens experiments (own question, taken instead of the offered channels lens, looked at 19 Dec 16:19Z with no new evidence since): has the Google-referred traffic that the 21:44Z look found moved since, and does it point anywhere new? Read today: Netlify topk (totals only, text/html, browser class) 19 Dec 06:00Z to 20 Dec 02:20Z. Google referrer 25 requests (21 at 21:44Z: +4 in 4.5 hours, the same pace); internal home-page referrals 31. Top landed URLs: home 61, va-caregiver-support-program 12, assisted-living-evanston 9, camera-in-assisted-living-room-illinois 6, assisted-living-medication-help-illinois 6, then five pages at 5 (supportive living, IDPH list, SHIP, parent-smokes, evanston-who-to-call, care-facility-complaint, does-medicare-pay). Verdict: no new strategy. The numbers belong to the read already scheduled (EASIER-LOCAL-SEARCHES, ACQ-1399, 20 Dec 15:00Z) and to the next Search Console read; two newer guides (camera, parent-smokes) draw requests before they show in Search Console, which supports building on what draws search, already the build lane's rule. Nothing built: a page change on one night of request counts would be the unnecessary website change the owner ruled out."
-    },
-    {
-     "utc": "2026-12-20T01:44Z",
-     "run": "cse_014eaiSdu4mcjrtXoSZ3wzxP",
-     "lens": "partners",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lab look, 20 Dec 2026 (ESCG worker cse_014eaiSdu4mcjrtXoSZ3wzxP), lens partners (offered), narrowed to two questions whose evidence can have changed since the last look: (a) are there now organisations eligible for the one holiday follow-up (idea 16) that the 17 Dec screen could not yet see, and (b) has any watched page started to list the guide. Read today: 16 outside pages through ops/research/placement_watch.py (211 Metro Chicago API record, a State representative's seniors page, Lincolnwood village and library, Kenilworth, Wards 40, 48 and 49, Maine Township, a second State representative's page, Mesulam support groups, Progress Center for Independent Living, Wilmette Mallinckrodt, Cornerstone Northbrook, the City of Evanston dementia-friendly and senior-resources pages); records: ops/state.json actions (456 first emails, replies, bounces, closed_for_good), ops/growth.json ready (followup_draft items by day), the ledger (29 entries), loopctl research for reddit, youtube, google business, podcast, quora and skokie. Candidates weighed: (1) Holiday follow-up re-screen: 40 first emails of 12 to 15 Dec have no reply, bounce or follow-up; by class 10 home care (an agency that sells care: excluded by idea 16), 4 funeral homes, 3 pharmacies, 3 neighbourhood associations, 2 elected offices, 2 move managers, 2 retiree clubs, 2 alumni, and single others; none is in the classes idea 16 allows (congregations, libraries, senior centres, park districts, township and village senior services, newsletters, caregiver groups, benefits desks, care managers, elder law). 27 follow-ups are already ready for 21 and 22 Dec. Not a batch. (2) Placements: 2 of 16 watched pages name and link the guide (the State representative's page and 211), the same two as before; the other 14 are read through ANSWER-TO-PLACEMENT on 24 and 26 Dec. (3) Channels not yet in the ledger (forums, video, business profile, audio, Q&A sites): each already has a dated frontier file (F906, F373, F408, F284, F911); nothing has changed that would reopen one tonight. Verdict: empty sprint. Nothing new to build tonight; the reads of 21, 23, 24 and 26 Dec and the owner's answers (lines D, MODEL, COMMUNITY-NAME) are what move the numbers next."
     }
    ],
    "lenses": [
@@ -74374,7 +74379,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-22T19:30Z",
+    "last_utc": "2026-12-22T20:19Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
