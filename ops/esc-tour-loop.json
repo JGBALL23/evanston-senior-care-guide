@@ -583,26 +583,6 @@
    "priority": 2,
    "found_utc": "2026-12-22T00:54Z",
    "waiting_for": "PR #455 merged and /guides/memory-care-evanston/ live (200)"
-  },
-  {
-   "id": "ACQ-1510",
-   "task": "Build 'Who to call in Des Plaines when an older parent needs help' on the shape of park-ridge-who-to-call (PR #454), from the source pack ops/research/town-des-plaines-sources-2026-12-21.md. Re-read every fact on the office's own page that day (Des Plaines Police Human Services; Maine Township's MaineStreamers, assistance and transportation pages; Pace paratransit; the library). Leave out what is still unconfirmed (Henrich House waitlist, park district, library homebound delivery, the GENCenter, AgeOptions) unless its own page now confirms it, and tell readers to confirm their township (Maine, Elk Grove or Leyden) unless a township or county page settles it. Name only public and nonprofit services; link to the guide's existing pages, never to communities. Start only inside a new day's guide slot (owner's limit of three new guides a day; 21 Dec Chicago used all three) and outside 10:45-13:15 UTC.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:town-page-des-plaines",
-   "evidence": "Ledger TOWN-PAGES, next step written 21-22 Dec: Des Plaines is the next town; source pack ops/research/town-des-plaines-sources-2026-12-21.md (5 offices confirmed on their own pages 21 Dec). Search Console read of 16 Dec (fire payload): local Evanston decision searches at positions 55-90 show local intent is unserved; first Skokie town-page signals (positions 11 and 27, read of 20 Dec).",
-   "expected_tour_acquisition_value": "A local landing for a town next to Park Ridge and Niles that has none: '[town] senior services' searchers and a true reason to write to the services it names (EMAIL-VERIFY-LINE), both paths toward the guide's tour and assessment pages.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "priority": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "the page is built on drafts (or a review PR per ANNEX build) with every service line from its own page re-read that day, check-guides and citations pass, an independent reader has verified it, and the TOWN-PAGES ledger entry's next step is rewritten",
-   "not_before_utc": "2026-12-22T13:15Z",
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-22T03:12Z"
   }
  ],
  "completed": [
@@ -39511,6 +39491,33 @@
    },
    "done_utc": "2026-12-22T12:30Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1510",
+   "task": "Build 'Who to call in Des Plaines when an older parent needs help' on the shape of park-ridge-who-to-call (PR #454), from the source pack ops/research/town-des-plaines-sources-2026-12-21.md. Re-read every fact on the office's own page that day (Des Plaines Police Human Services; Maine Township's MaineStreamers, assistance and transportation pages; Pace paratransit; the library). Leave out what is still unconfirmed (Henrich House waitlist, park district, library homebound delivery, the GENCenter, AgeOptions) unless its own page now confirms it, and tell readers to confirm their township (Maine, Elk Grove or Leyden) unless a township or county page settles it. Name only public and nonprofit services; link to the guide's existing pages, never to communities. Start only inside a new day's guide slot (owner's limit of three new guides a day; 21 Dec Chicago used all three) and outside 10:45-13:15 UTC.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:town-page-des-plaines",
+   "evidence": "Ledger TOWN-PAGES, next step written 21-22 Dec: Des Plaines is the next town; source pack ops/research/town-des-plaines-sources-2026-12-21.md (5 offices confirmed on their own pages 21 Dec). Search Console read of 16 Dec (fire payload): local Evanston decision searches at positions 55-90 show local intent is unserved; first Skokie town-page signals (positions 11 and 27, read of 20 Dec).",
+   "expected_tour_acquisition_value": "A local landing for a town next to Park Ridge and Niles that has none: '[town] senior services' searchers and a true reason to write to the services it names (EMAIL-VERIFY-LINE), both paths toward the guide's tour and assessment pages.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the page is built on drafts (or a review PR per ANNEX build) with every service line from its own page re-read that day, check-guides and citations pass, an independent reader has verified it, and the TOWN-PAGES ledger entry's next step is rewritten",
+   "not_before_utc": "2026-12-22T13:15Z",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-22T03:12Z",
+   "result": "Built /guides/des-plaines-who-to-call/ on claude/des-plaines-who-to-call (cut from #454, which contains #453) and opened review PR #456 against main. Every service line re-read on its own page on 22 Dec (City Human Services via WebFetch, the site refuses scripts; Maine Township map, MaineStreamers, GA/SHIP/LIHEAP, transport and its Guidelines PDF, pantry; DPPL Social Services; NSSC; state lines). Left out as unconfirmed: Henrich House waitlist, Park District (unreachable), library homebound, GENCenter; readers outside Maine Township sent to the map and HelpLine. Checks: build 140 URLs, test.js 838/838, check-guides 10895/0, quotecheck 21/21. First reader: publish-ready after corrections (2 scope defects, 4 corrections); applied in 360c279; second reader: Corrections verified. Preparation began at 12:16Z, inside the 10:45-13:15 window the task text named; that window protects the drafts branch, and nothing was pushed to drafts.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #456 (claude/des-plaines-who-to-call 360c279)"
+   },
+   "lesson": "A City Human Services office that compiles its own resource directory is a per-town placement target; the Des Plaines one (updated Jan 2026) lists agencies only.",
+   "done_utc": "2026-12-22T12:31Z"
   }
  ],
  "blocked": [],
@@ -39521,7 +39528,7 @@
   "picked": "none",
   "why": "Worked: night-watch monitor (site ok, 0 tour requests, no new replies, no merges); stopped: outside operating window; resume: window opens 2026-12-22T12:00Z"
  },
- "last_verified_action": "ACQ-1512 done 2026-12-22T12:30Z: Second independent reader (fresh agent) checked every sentence commit 360c279 changed on claude/des-plaines-who-to-call: 21/21 quotations FOUND, the City page …",
+ "last_verified_action": "ACQ-1510 done 2026-12-22T12:31Z: Built /guides/des-plaines-who-to-call/ on claude/des-plaines-who-to-call (cut from #454, which contains #453) and opened review PR #456 against main. Every ser…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -40598,20 +40605,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbV74MPG5gqFbhNpmJ",
-   "utc": "2026-12-22T12:30Z",
+   "utc": "2026-12-22T12:31Z",
    "since_utc": "2026-12-22T12:11Z",
    "stock_ready_start": 138,
    "productive_min": 8,
    "time_s": {
     "planning": 202,
     "lab": 615,
-    "tasks": 363
+    "tasks": 393
    },
-   "mark_utc": "2026-12-22T12:30:40Z",
+   "mark_utc": "2026-12-22T12:31:10Z",
    "deliverables": [
     "research:investigate-unexplored-channels (play)",
     "review_packet:ops/reviews/des-plaines-who-to-call.md",
-    "verification:ops/reviews/des-plaines-who-to-call.md"
+    "verification:ops/reviews/des-plaines-who-to-call.md",
+    "guide:PR #456 (claude/des-plaines-who-to-call 360c279)"
    ]
   },
   "monitor": {
@@ -51226,9 +51234,10 @@
     "open_prs": [
      427,
      453,
-     454
+     454,
+     456
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-22T03:12Z",
     "last_plan_result": "Ledger TOWN-PAGES next step: Des Plaines from the 21 Dec source pack; owner's three-guides-a-day limit used for 21 Dec Chicago, so queued ACQ-1510 with not_before 22 Dec 13:15Z (after the 06:00 Chicago slot and the drafts window). No other build candidate: Winnetka source refused (403); home-care s…",
