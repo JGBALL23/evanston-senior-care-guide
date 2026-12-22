@@ -98,11 +98,11 @@
    "unexplored": "From answer to placement (entry ANSWER-TO-PLACEMENT).",
    "sources": "ops/GROWTH-LOOP.md assumptions 7 and 9; planner/projects PJ12; ops/research/placement_watch.py",
    "first_utc": "2026-12-18T00:00Z",
-   "updated_utc": "2026-12-22T00:22Z",
-   "updated_by": "the owner's audit session, 22 Dec 2026",
+   "updated_utc": "2026-12-22T00:34Z",
+   "updated_by": "cse_014eaiSdcfnUgVaqhobAmiY4",
    "volume": {
     "attempt": "One first email asking an organisation to check one line about its own service on a live page (one operator slot; the worker drafts it).",
-    "now": "None this week: pool 0. 21 Dec 23:20Z: the Niles page (PR #453) names 4 outside organisation domains (vniles.com, nileslibrary.org, nilestownshipgov.com, mainetown.com); ops/research/who_to_call_pool.py finds all four already in the record, so it adds 0.",
+    "now": "22 Dec (ACQ-1503): the staff-mailbox reading reopened 0 of 9 discharge-side organisations (hospitals and rehab: telephone only; SNF: no mailbox, Alden walled; three parishes: volunteers' personal addresses, never written to). Pool on live pages stays 0. Separately, 33 drafts held under the removed class-closing rule were released (ACQ-1504), mostly congregation care-question emails, not this frame.",
     "result": "19 of 41 answered (about 4 in 10); 2 public pages list the guide; about 10 visits from other sites in all.",
     "ceiling": {
      "what": "Organisations named on a live or drafted page and not yet written to. Each page links 1 to 8, mostly shared between towns, so new organisations come only from a page for a new town or a guide naming a new local service.",
@@ -113,7 +113,7 @@
     "scale_when": "At least 1 in 10 answers becomes a public listing or link.",
     "stop_when": "The next 20 answers bring no listing or link.",
     "risks": "An organisation asked twice; a line about its service that is wrong on our page when it reads it.",
-    "updated_utc": "2026-12-22T00:22Z",
+    "updated_utc": "2026-12-22T00:34Z",
     "changes": [
      {
       "utc": "2026-12-21T23:10Z",
@@ -139,9 +139,17 @@
        "ten_times",
        "who"
       ]
+     },
+     {
+      "utc": "2026-12-22T00:34Z",
+      "by": "cse_014eaiSdcfnUgVaqhobAmiY4",
+      "keys": [
+       "next_step",
+       "now"
+      ]
      }
     ],
-    "next_step": "Screen again the organisations dropped only for showing a staff member's work mailbox instead of a role mailbox (hospital and rehabilitation social work first; queue key stock:staff-mailbox-organisations-reopened-1222), and draft their first emails with no personal detail in the repository.",
+    "next_step": "Wait for a new line on a live page naming an organisation not yet written to (the Niles page, PR #453, adds 0; Des Plaines town page, TOWN-PAGES, may add some): run ops/research/who_to_call_pool.py on each new town page when it merges. Who: worker.",
     "who": "worker"
    }
   },
