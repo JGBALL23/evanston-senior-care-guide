@@ -40528,10 +40528,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdcfnUgVaqhobAmiY4",
-   "utc": "2026-12-22T00:54Z",
+   "utc": "2026-12-22T00:55Z",
    "since_utc": "2026-12-22T00:26Z",
    "stock_ready_start": 102,
-   "productive_min": 19,
+   "productive_min": 20,
    "deliverables": [
     "post_text:ops/growth.json ready P-TUE-GVNB-1222",
     "email_draft:ops/growth.json em-1222g01, fm-1222f01, P-WGV-GLENVIEW",
@@ -40541,13 +40541,15 @@
     "review_packet:ops/reviews/memory-care-evanston-local.md",
     "verification:ops/reviews/memory-care-evanston-local.md",
     "verification:ops/reviews/memory-care-evanston-local.md",
-    "publish_pr:PR #455"
+    "publish_pr:PR #455",
+    "research:investigate-competitor-advantages (decision)"
    ],
    "time_s": {
     "tasks": 1705,
-    "planning": 0
+    "planning": 0,
+    "lab": 56
    },
-   "mark_utc": "2026-12-22T00:54:25Z"
+   "mark_utc": "2026-12-22T00:55:21Z"
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
@@ -76387,9 +76389,33 @@
      "where": null,
      "reopen_when": null,
      "minutes": 0
+    },
+    "competitor-advantages": {
+     "utc": "2026-12-22T00:55Z",
+     "run": "cse_014eaiSdcfnUgVaqhobAmiY4",
+     "area": "competitor-advantages",
+     "opened": [
+      "Web search 'memory care Evanston IL', 22 Dec 2026 (result list: A Place for Mom x2, Seniorly, Caring.com, alzheimers.net, Visiting Angels, the City of Evanston…",
+      "https://www.aplaceformom.com/memory-care/illinois/evanston (read 22 Dec 2026)",
+      "https://www.seniorly.com/memory-care/illinois/evanston (22 Dec 2026: 308 redirect to carescout.com/memory-care/illinois/evanston)",
+      "https://cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_services/dementia_friendly_evanston_resources.php (read 22 Dec 2026)"
+     ],
+     "found": "FACT: the searches the constraint names ('memory care evanston il' and kin) are held by paid-referral directories. A Place for Mom's Evanston memory care page lists 51 'communities' (25 a page), an average of $8,084 a month, 1,753 reviews and a proprietary score, a free advisor phone line and intake quizzes, and says 'A Place for Mom is paid by our participating communities, therefore our service is offered at no charge to families.' It links a generic guide to licensure and inspection reports but shows no community's licence status or survey. FACT: Seniorly's Evanston page now redirects (308) to carescout.com: Seniorly is now CareScout, the cost-survey brand this site cites for Illinois medians; worth knowing before the site leans on CareScout as a neutral source. FACT: the search snippets disagree on counts (Seniorly 31, Caring.com 86, MemoryCareFind 8), i.e. the directories count home care and neighbouring towns as Evanston memory care; only 3 Evanston establishments show an Alzheimer's Special Care Program on IDPH's record (the live licensed list). FACT: the City's Dementia Friendly Evanston page lists cafes, support groups, adult day and organisations, but says nothing about choosing memory care or checking a licence. HYPOTHESIS: the one advantage no competitor has is the state's own record, per community, from a source paid by none of them; the directories win on breadth, reviews, prices and a phone. The page that uses that advantage directly is the line D memory care …",
+     "outcome": "decision",
+     "ledger": [],
+     "where": "owner_review_needed line D (PRs #432-#438, ACQ-1435): this look adds one argument for his decision: the only advantage over the paid directories on these searches is the state's per-community record, which #433 shows and #455 cannot. Recom…",
+     "reopen_when": null,
+     "minutes": 1
     }
    },
    "log": [
+    {
+     "utc": "2026-12-22T00:55Z",
+     "run": "cse_014eaiSdcfnUgVaqhobAmiY4",
+     "area": "competitor-advantages",
+     "outcome": "decision",
+     "ledger": []
+    },
     {
      "utc": "2026-12-22T00:00Z",
      "run": "cse_014eaiScUFVYejxDQLWcZoZa",
