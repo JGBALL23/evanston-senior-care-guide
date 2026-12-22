@@ -543,25 +543,6 @@
    "not_before_utc": "2026-12-23T21:00Z",
    "score": 9.0,
    "found_utc": "2026-12-21T21:03Z"
-  },
-  {
-   "id": "ACQ-1537",
-   "task": "Resource-share to senior-building service coordinators near Evanston: using HUD's public multifamily data (Section 202 and other elderly-designated assisted properties) and the Housing Authority of Cook County's own pages, list the subsidized senior apartment buildings in Evanston, Skokie, Wilmette, Lincolnwood, Morton Grove, Niles and Rogers Park/West Ridge; for each, find whether its owner or management company publishes a general address for resident services; drop those already contacted (growth.json, state.json domain hashes, Gmail in:sent); for each that remains, write one short resource-share email in the frame that drew the 22 Dec yes (the guide's local who-to-call page plus the Community Care, Supportive Living and Benefit Access pages, each with a tag), dated for STATUS.stock.fill_first, as operator stock with an ops/proposals file. Verdict DROP with reasons for any building without a general address.",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "plan",
-   "key": "partnerships:senior-building-coordinators-resource-share",
-   "priority": 2,
-   "evidence": "Gmail 22 Dec 2026 14:46Z: a public housing senior-services office answered the 17 Dec question email (em-1217a03) by inviting resources 'to be shared with the Resident Services Coordination staff' (cloud.json outreach_watch, hash 9291069787d1); the class 'senior apartments and resident services' was marked used up on 13 Dec with nothing back, so this is new evidence for the class with a different frame (resource share, not question).",
-   "expected_tour_acquisition_value": "service coordinators in 62-and-over buildings meet residents and families exactly when living alone stops working; a page they pass on is a placement where deciding families look (constraint plays ANSWER-TO-PLACEMENT, EMAIL-VERIFY-LINE)",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "every building in the seven areas has a verdict (ACT with a prepared stock email, or DROP with the reason), and the class's stock items are in growth.json with an ops/proposals file",
-   "score": 4.5,
-   "status": "ready",
-   "found_utc": "2026-12-22T20:46Z"
   }
  ],
  "completed": [
@@ -40188,6 +40169,43 @@
     "ref": "PR #428"
    },
    "done_utc": "2026-12-22T20:44Z"
+  },
+  {
+   "id": "ACQ-1537",
+   "task": "Resource-share to senior-building service coordinators near Evanston: using HUD's public multifamily data (Section 202 and other elderly-designated assisted properties) and the Housing Authority of Cook County's own pages, list the subsidized senior apartment buildings in Evanston, Skokie, Wilmette, Lincolnwood, Morton Grove, Niles and Rogers Park/West Ridge; for each, find whether its owner or management company publishes a general address for resident services; drop those already contacted (growth.json, state.json domain hashes, Gmail in:sent); for each that remains, write one short resource-share email in the frame that drew the 22 Dec yes (the guide's local who-to-call page plus the Community Care, Supportive Living and Benefit Access pages, each with a tag), dated for STATUS.stock.fill_first, as operator stock with an ops/proposals file. Verdict DROP with reasons for any building without a general address.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partnerships:senior-building-coordinators-resource-share",
+   "priority": 2,
+   "evidence": "Gmail 22 Dec 2026 14:46Z: a public housing senior-services office answered the 17 Dec question email (em-1217a03) by inviting resources 'to be shared with the Resident Services Coordination staff' (cloud.json outreach_watch, hash 9291069787d1); the class 'senior apartments and resident services' was marked used up on 13 Dec with nothing back, so this is new evidence for the class with a different frame (resource share, not question).",
+   "expected_tour_acquisition_value": "service coordinators in 62-and-over buildings meet residents and families exactly when living alone stops working; a page they pass on is a placement where deciding families look (constraint plays ANSWER-TO-PLACEMENT, EMAIL-VERIFY-LINE)",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "every building in the seven areas has a verdict (ACT with a prepared stock email, or DROP with the reason), and the class's stock items are in growth.json with an ops/proposals file",
+   "score": 4.5,
+   "status": "done",
+   "found_utc": "2026-12-22T20:46Z",
+   "result": "Screened 13 subsidized senior buildings in Evanston, Skokie, Wilmette, Morton Grove, Niles and Rogers Park/West Ridge (HUD multifamily data, HACC and CHA pages). ACT 2: Farwell-Jarvis (Evergreen, address decoded from its page by curl) and James Sneider Apts (HHDC property-manager mailbox, read with the fetch tool): two individual resource-share emails, operator stock for 24 Dec 14:30Z, disclosure and similarity checks pass, none contacted before. DROP 11: HACC prints only a waitlist mailbox; Universal Management only a named staff address; Fairstead a form; RA Management's link to Related unconfirmed; Anixter's building not seniors-only; one manager unknown. Read: replies tagged em-1224sb01/02 and the em-1222cha reply.",
+   "verdicts": {
+    "ACT": 2,
+    "DROP": 11
+   },
+   "sources": [
+    "https://www.evergreenreg.com/communities/farwell-jarvis/",
+    "https://hispanichousingdevelopment.com/james-sneider-apartments",
+    "thehacc.org property pages",
+    "umsblgs.com/contact-us/",
+    "relatedaffordable.com/contact"
+   ],
+   "lesson": "The senior-building class is small near Evanston: most managers publish no address for resources (waitlist boxes, named staff, forms).",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/senior-building-resource-share-2026-12-22.md"
+   },
+   "done_utc": "2026-12-22T20:52Z"
   }
  ],
  "blocked": [],
@@ -40198,7 +40216,7 @@
   "picked": "ACQ-1528 done, ACQ-1530 done, ACQ-1529 done, ACQ-1532 done, ACQ-1533 done, ACQ-1531 dropped, ACQ-1399 waiting_on_data (PR #464)",
   "why": "Worked: built and reviewed two pages (caregiver support groups, PR #464; Deerfield, PR #465), planned 2 lanes, one lab look; stopped: no-worthwhile-work; resume: #464/#465 live or new Search Console read"
  },
- "last_verified_action": "ACQ-1535 done 2026-12-22T20:44Z: PR #428: git merge origin/main (cec8264, after #460) conflicts only in check-guides.js, a test file: main's #450 replaced the typed footnote-exception list wit…",
+ "last_verified_action": "ACQ-1537 done 2026-12-22T20:52Z: Screened 13 subsidized senior buildings in Evanston, Skokie, Wilmette, Morton Grove, Niles and Rogers Park/West Ridge (HUD multifamily data, HACC and CHA pages…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -41273,20 +41291,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbdqfcnxitTR3vQ16g",
-   "utc": "2026-12-22T20:49Z",
+   "utc": "2026-12-22T20:52Z",
    "since_utc": "2026-12-22T20:41Z",
    "stock_ready_start": 89,
    "time_s": {
     "monitor": 165,
-    "tasks": 59,
+    "tasks": 233,
     "planning": 105,
     "lab: nothing found": 159
    },
-   "mark_utc": "2026-12-22T20:49:08Z",
+   "mark_utc": "2026-12-22T20:52:02Z",
    "deliverables": [
     "verification:PR #460",
     "verdict:PR #427",
-    "verdict:PR #428"
+    "verdict:PR #428",
+    "email_draft:ops/proposals/senior-building-resource-share-2026-12-22.md"
    ],
    "productive_min": 0
   },
