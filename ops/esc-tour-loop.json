@@ -41036,10 +41036,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdaV4oWkStHu5LSyBS",
-   "utc": "2026-12-22T18:28Z",
+   "utc": "2026-12-22T18:30Z",
    "since_utc": "2026-12-22T18:26Z",
    "stock_ready_start": 135,
-   "productive_min": 0
+   "productive_min": 1,
+   "time_s": {
+    "lab: nothing found": 234
+   },
+   "mark_utc": "2026-12-22T18:29:54Z"
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
@@ -73213,10 +73217,10 @@
      "marker": null
     },
     "competitors": {
-     "last_utc": "2026-12-21T18:59Z",
-     "run": "cse_014eaiSccd2fJjKDeXgBhLfZ",
+     "last_utc": "2026-12-22T18:29Z",
+     "run": "cse_014eaiSdaV4oWkStHu5LSyBS",
      "project": null,
-     "result": "Lab look, 21 Dec 2026 (cse_014eaiSccd2fJjKDeXgBhLfZ), lens competitors, narrowed to two local-intent searches from the fire payload's Search Console read of 16 Dec ('dementia care evanston il', 11 impressions, position 90; 'assisted living cost evanston il', 28 impressions, position 74). Read today (web search results pages, 21 Dec 2026): visitingangels.com, care.com, cityofevanston.org (Dementia Friendly Evanston Resources and its parent page), aplaceformom.com, alzheimers.net, thekey.com, caring.com, seniorly.com, seniorliving.org, miradorliving.com, seniorsite.org. What wins: national dire…",
+     "result": "Lab look, 22 Dec 2026 (cse_014eaiSdaV4oWkStHu5LSyBS), lens competitors, narrowed to one question: what meets a family who searches for a dementia adviser or memory care in Evanston today, and what does the guide lack on that path? Read first: lab-competitors-placement-advisors-2026-12-19.md, competitor-post-click-steps-2026-12-14.md, lab-family-questions-2026-12-20.md, ledger WHO-HELPS-CHOOSE. Read today outside the repository: 1. Web search \"dementia senior care advisor Evanston IL\" (results page): caring.com (Evanston memory care list, free \"Family Advisor\"), alzheimers.net (local \"Senior L…",
      "marker": null
     },
     "markets": {
@@ -73284,6 +73288,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-22T18:29Z",
+     "run": "cse_014eaiSdaV4oWkStHu5LSyBS",
+     "lens": "competitors",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lab look, 22 Dec 2026 (cse_014eaiSdaV4oWkStHu5LSyBS), lens competitors, narrowed to one question: what meets a family who searches for a dementia adviser or memory care in Evanston today, and what does the guide lack on that path? Read first: lab-competitors-placement-advisors-2026-12-19.md, competitor-post-click-steps-2026-12-14.md, lab-family-questions-2026-12-20.md, ledger WHO-HELPS-CHOOSE. Read today outside the repository: 1. Web search \"dementia senior care advisor Evanston IL\" (results page): caring.com (Evanston memory care list, free \"Family Advisor\"), alzheimers.net (local \"Senior Living Advisors\"), seniorly.com (now redirects 308 to carescout.com; a named local advisor), care.com, visitingangels.com, thekey.com, cityofevanston.org (Dementia Friendly Evanston resources, already in ops/research/placement_watch.json), epl.org directory. The guide does not appear. 2. Web search \"memory care Evanston IL how to choose tour\": aplaceformom.com, caring.com, carescout/seniorly, seniorhousingnet.com (\"Talk to a local advisor for free\"), arborcompany.com (two North Shore posts), an unofficial pages.dev cost site. The guide does not appear. 3. arborcompany.com, \"How to Evaluate Senior Care Options for a Parent on the North Shore\" (dated 26 Aug 2026), opened: steps = a two-to-three-week log of needs before any tour, compare care levels, family consensus, talk with the parent, evaluate communities, one small next step. Paths to a visit: \"Schedule a Tour\" in header, sidebar, footer and closing banner; phone; downloadable guides; cost calculator; living-options quiz; blog email signup. 4. seniorly.com Evanston memory care page: 308 redirect to carescout.com (not followed; the brand change is the finding). Candidates weighed: (a) A printable two-to-three-week needs log a family keeps before touring. FACT: no guide title and no /downloads file of the guide is such a log (guides index and sitemap read today). HYPOTHESIS: it would be used by families at the point of deciding; UNKNOWN: any search or reply evidence for it (the 16 Dec Search Console read names no such query). Not built: one community's blog is not demand evidence; it goes nowhere until a query, a reply or an operator ask names it. (b) Answering the local adviser search: WHO-HELPS-CHOOSE is live since 21 Dec (ledger corrected this session); read at the first Search Console read after 4 Jan. (c) Cost calculator, quiz, tour checklist, downloadable guides: all live here already (14 Dec file). Verdict: empty sprint, nothing built. What would reopen (a): a Search Console query, an organisation's reply or a family question naming a log or \"is it time\" before a tour."
+    },
     {
      "utc": "2026-12-22T18:10Z",
      "run": "cse_014eaiSc6bVmYUCi96RU38Z4",
@@ -74017,18 +74033,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lab look, 20 Dec 2026 (session cse_014eaiScoNvhEKbj5Guhy8E1). Lens offered: model. Left for a question of my own, because the ledger entry MODEL says nothing further is for a worker until the owner answers question 1 in the private table (supervising session, 19 Dec). My question: what holds the business back today that a worker can move tonight without the owner? Records and commands read today: ops/research/decision-search-map.md (19 Dec read: 302 local impressions, 0 clicks); outcomes --days 28 (112 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries; Facebook 34, search 13); ledger (29 entries; 13 running with reads on 23, 24, 26, 30 Dec; 5 needs-owner); plan (search lane 8 PRs held for the owner, build 3 unshipped); research for outside links, page one, results page, backlink, AI Overview, ChatGPT, Perplexity, Bing, reddit, Evanston RoundTable, newsletter, library program, hospital discharge (each already examined between 1 and 19 Dec); ACQ-1437 sources (thehacc.org Ann Rainey and two Evanston Senior Redevelopment pages, cityofevanston.org Housing Gap Analysis) and ACQ-1438 sources (IDPH Life Care Facilities Program page and its permit-holder PDF), read today. Candidates weighed: 1. Affordable senior buildings list on the live independent-living guide: dropped today; two of four buildings have no citable page and the HACC pages state no senior age rule. 2. Local life care paragraph for 'ccrc evanston il' (6 impressions): draft #438 already does it and is held for the owner; its source reconciled today. Nothing to add. 3. Nursing homes / memory care / dementia (161 impressions): need the owner's line D answer (ACQ-1435), asked 19 Dec. 4. More operator emails (stock short by 44 for 23 Dec): every class gave nothing on 13 to 18 Dec; EMAIL-OFFER failed-hypothesis (about one visit per 50 to 100 sends). Low expected value tonight. 5. Index presence (Brave/Bing, AI answers): examined 10 to 13 Dec; re-read set for 27 Dec (ACQ-1013). 6. Lead: IDPH's permit-holder list names 'Mather Place of Wilmette' at 1603 Orrington Ave, Evanston, not in the register. Value only inside the hub, which waits on the owner. Verdict: no new strategy tonight. What moves the business next is the owner's answer on line D / the hub (161 of 302 local impressions), the merges in the 20 Dec package, and the reads of 23 to 30 Dec. Empty sprint, said plainly."
-    },
-    {
-     "utc": "2026-12-20T00:48Z",
-     "run": "cse_014eaiSf9tmJk8nQexXjtXhy",
-     "lens": "local-seo",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": false,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lab look, lens local-seo, 20 Dec 2026 (ESCG worker cse_014eaiSf9tmJk8nQexXjtXhy). Read page one today for six local queries (senior apartments, low income senior housing, independent living, memory care, nursing homes, senior living, each with Evanston): all weak or mixed (national directories, listing sites); evanstonseniorcareguide.com in none. Candidates: (1) NEW: a current sourced list of Evanston's four subsidized senior buildings (HUD, HACC; City guide found is from 2017) on the live independent-living guide: queued as experiment ACQ-1437, ledger AFFORDABLE-SENIOR-HOUSING. (2) memory care / nursing homes / assisted living pages: built, held for the owner (line D, #418, #432, #434). (3) outside links: the Evanston Public Library housing directory (epl.org community-organizations-directory, housing) appears for four of the six queries and the Levy Senior Center's dementia-friendly resources page for memory care: the keepers to ask once a local page is live; an operator item, not written this session."
     }
    ],
    "lenses": [
@@ -74179,9 +74183,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
+    "empty_streak": 1,
     "empty_minutes": 0,
-    "last_utc": "2026-12-22T18:10Z",
+    "last_utc": "2026-12-22T18:29Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },

@@ -1,0 +1,13 @@
+Lab look, 22 Dec 2026 (cse_014eaiSdaV4oWkStHu5LSyBS), lens competitors, narrowed to one question: what meets a family who searches for a dementia adviser or memory care in Evanston today, and what does the guide lack on that path? Read first: lab-competitors-placement-advisors-2026-12-19.md, competitor-post-click-steps-2026-12-14.md, lab-family-questions-2026-12-20.md, ledger WHO-HELPS-CHOOSE.
+
+Read today outside the repository:
+1. Web search "dementia senior care advisor Evanston IL" (results page): caring.com (Evanston memory care list, free "Family Advisor"), alzheimers.net (local "Senior Living Advisors"), seniorly.com (now redirects 308 to carescout.com; a named local advisor), care.com, visitingangels.com, thekey.com, cityofevanston.org (Dementia Friendly Evanston resources, already in ops/research/placement_watch.json), epl.org directory. The guide does not appear.
+2. Web search "memory care Evanston IL how to choose tour": aplaceformom.com, caring.com, carescout/seniorly, seniorhousingnet.com ("Talk to a local advisor for free"), arborcompany.com (two North Shore posts), an unofficial pages.dev cost site. The guide does not appear.
+3. arborcompany.com, "How to Evaluate Senior Care Options for a Parent on the North Shore" (dated 26 Aug 2026), opened: steps = a two-to-three-week log of needs before any tour, compare care levels, family consensus, talk with the parent, evaluate communities, one small next step. Paths to a visit: "Schedule a Tour" in header, sidebar, footer and closing banner; phone; downloadable guides; cost calculator; living-options quiz; blog email signup.
+4. seniorly.com Evanston memory care page: 308 redirect to carescout.com (not followed; the brand change is the finding).
+
+Candidates weighed:
+(a) A printable two-to-three-week needs log a family keeps before touring. FACT: no guide title and no /downloads file of the guide is such a log (guides index and sitemap read today). HYPOTHESIS: it would be used by families at the point of deciding; UNKNOWN: any search or reply evidence for it (the 16 Dec Search Console read names no such query). Not built: one community's blog is not demand evidence; it goes nowhere until a query, a reply or an operator ask names it.
+(b) Answering the local adviser search: WHO-HELPS-CHOOSE is live since 21 Dec (ledger corrected this session); read at the first Search Console read after 4 Jan.
+(c) Cost calculator, quiz, tour checklist, downloadable guides: all live here already (14 Dec file).
+Verdict: empty sprint, nothing built. What would reopen (a): a Search Console query, an organisation's reply or a family question naming a log or "is it time" before a tour.
