@@ -65,3 +65,5 @@ Checker: `quotecheck.py` reports 13 quotations, 13 FOUND, 0 NEAR MATCH, 0 NOT FO
 
 Quotations checked: 15. Claims scope-checked: 21. Scope defects: 1. Corrections required: 1.
 Verdict: publish-ready after corrections (one scope defect: the Short answer offers West Deerfield Township's resident-only services to every Deerfield parent; all quotations are exact, figures current, links valid).
+Reader: agent in cse_014eaiScMnZ2KEmk83YatmhA
+Corrections applied: claude/town-deerfield 7e93fc0, 2026-12-22, cse_014eaiScMnZ2KEmk83YatmhA (C2; additions 1, 3, 4, 5, 6, 7; addition 2 left out: the taxi handout is not a cited page; 8 left out: unconfirmed)
