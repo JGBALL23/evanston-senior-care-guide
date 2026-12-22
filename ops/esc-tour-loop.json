@@ -39446,10 +39446,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-22T00:00Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc payload of 16 Dec read)",
-  "picked": "none (play:TOWN-PAGES step, investigate:experiments-while-waiting)",
-  "why": "Worked: Des Plaines town-page source pack prepared for the 22 Dec slot (TOWN-PAGES), area experiments-while-waiting looked at; stopped: no-worthwhile-work; resume: 22 Dec 12:00Z window, new guide slot"
+  "utc": "2026-12-22T00:55Z",
+  "event": "Make controller: API fire: timer start (recovery, waiting work, wake time or pickup) with GSC read of 16 Dec",
+  "picked": "ACQ-1500 done, ACQ-1502 done, ACQ-1503 done, ACQ-1504 done, ACQ-1501 done (PR #455), ACQ-1505 done, ACQ-1506 dropped (duplicate), ACQ-1507 done (reopened, corrected), ACQ-1508 done (verified), ACQ-1509 waiting_on_data",
+  "why": "Worked: Tuesday ad, admin email, findhelp listing and Glenview post ready; 33 held drafts released; memory-care-evanston built, reviewed, corrected, verified and opened as publish PR #455; staff-mailbox reopen found 0 of 9; competitor look recorded. stopped: context-full; resume: now (sweeps and planning open)"
  },
  "last_verified_action": "ACQ-1501 done 2026-12-22T00:53Z: Built memory-care-evanston on drafts (e496fa9), names no community and nothing of line D; independent review (publish-ready after corrections), corrections in …",
  "last_stop": {
@@ -40527,34 +40527,134 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdcfnUgVaqhobAmiY4",
-   "utc": "2026-12-22T00:55Z",
-   "since_utc": "2026-12-22T00:26Z",
-   "stock_ready_start": 102,
-   "productive_min": 20,
-   "deliverables": [
-    "post_text:ops/growth.json ready P-TUE-GVNB-1222",
-    "email_draft:ops/growth.json em-1222g01, fm-1222f01, P-WGV-GLENVIEW",
-    "research_report:ops/research/staff-mailbox-reopen-2026-12-22.md",
-    "email_draft:ops/growth.json: 33 items released (released.by ACQ-1504)",
-    "none:ACQ-1505",
-    "review_packet:ops/reviews/memory-care-evanston-local.md",
-    "verification:ops/reviews/memory-care-evanston-local.md",
-    "verification:ops/reviews/memory-care-evanston-local.md",
-    "publish_pr:PR #455",
-    "research:investigate-competitor-advantages (decision)"
-   ],
-   "time_s": {
-    "tasks": 1705,
-    "planning": 0,
-    "lab": 56
-   },
-   "mark_utc": "2026-12-22T00:55:21Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdcfnUgVaqhobAmiY4",
+    "start_utc": "2026-12-22T00:26Z",
+    "end_utc": "2026-12-22T00:55Z",
+    "launch": "API fire: timer start (recovery, waiting work, wake time or pickup) with GSC read of 16 Dec",
+    "time_by_kind": {
+     "tasks": 28,
+     "planning": 0,
+     "lab": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 89,
+     "chars": 174097,
+     "status_calls": 6,
+     "status_chars": 71619,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 5
+    },
+    "refused_by": {
+     "add: same key as ACQ 1418 completed done": 2,
+     "close: HIS LIST COMES BEFORE THAT CONCLUSION The": 1,
+     "close: THE STOP STANDARD owner 18 Dec 2026": 1,
+     "close: CONTEXT FULL AFTER 29 MINUTES Say in": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 29702
+    },
+    "outcome": "Worked: Tuesday ad, admin email, findhelp listing and Glenview post ready; 33 held drafts released; memory-care-evanston built, reviewed, corrected, verified and opened as publish PR #455; staff-mailbox reopen found 0 of 9; competitor look recorded. stopped: context-full; resume: now (sweeps and planning open)",
+    "done": 8,
+    "changed": 9,
+    "tasks": "ACQ-1500 done, ACQ-1502 done, ACQ-1503 done, ACQ-1504 done, ACQ-1501 done (PR #455), ACQ-1505 done, ACQ-1506 dropped (duplicate), ACQ-1507 done (reopened, corrected), ACQ-1508 done (verified), ACQ-1509 waiting_on_data",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-22T01:44Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 4.0,
+    "budget_used_hours_7d": 15.8,
+    "productive_min": 20,
+    "deliverables": [
+     "post_text:ops/growth.json ready P-TUE-GVNB-1222",
+     "email_draft:ops/growth.json em-1222g01, fm-1222f01, P-WGV-GLENVIEW",
+     "research_report:ops/research/staff-mailbox-reopen-2026-12-22.md",
+     "email_draft:ops/growth.json: 33 items released (released.by ACQ-1504)",
+     "none:ACQ-1505",
+     "review_packet:ops/reviews/memory-care-evanston-local.md",
+     "verification:ops/reviews/memory-care-evanston-local.md",
+     "verification:ops/reviews/memory-care-evanston-local.md",
+     "publish_pr:PR #455",
+     "research:investigate-competitor-advantages (decision)"
+    ],
+    "stop_reason": "context-full",
+    "class": "continuing",
+    "stop": null,
+    "considered": "filled by: the full procedure text and two long STATUS outputs (54 KB), five annexes printed in full, three sub-agent reports (build, review packet, two reader checks), the 46-item held-draft scan with page fetches, raw HTML of seven live and organisation pages, a build-guides.py port with its diffs and check outputs. Ready tasks: all five worked. Plan: distribution +1 (launch post after #455), search +0 (Medicare page has #452 and ACQ-1485; local pages wait on line D; statewide titles not decision-stage). Investigation: competitor-advantages (decision: strengthens line D). Not reached: sweeps draft-review and publish-ready, planning build/publish/demand/technical, stock for 24 Dec (short 3…",
+    "resume_when": "now: the next session takes the sweeps, planning and stock; Des Plaines build from 2026-12-22T12:00Z",
+    "sweep_due_left": [
+     "draft-review",
+     "publish-ready"
+    ],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "local-seo"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 102,
+     "ready_end": 136,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 9,
+     "empty_minutes": 3,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: EMAIL-VERIFY-LINE, next step: Wait for a new line on a live page naming an organisation not yet written to (the Niles page, PR #453, adds 0; Des Plaines town page, TOWN-PAGES, may add some): run ops/…",
+     "play: TOWN-PAGES, next step: From 22 Dec 06:00 Chicago (a new guide slot): build Des Plaines from the source pack ops/research/town-des-plaines-sources-2026-12-21.md (5 offices confirmed on their ow…",
+     "investigation: 8 areas of the owner's list of 21 Dec 2026 have had no look yet (unexplored-channels, underused-channels, partnerships, new-distribution, industry-growth, limiting-assumptions, alternative-approaches, independent-revenue)",
+     "operator stock: short by 33 (first day to fill: 2026-12-24)",
+     "project discovery: lens local-seo",
+     "planning: build, publish, demand, technical",
+     "sweep angles: draft-review, publish-ready",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScUFVYejxDQLWcZoZa",
     "start_utc": "2026-12-21T23:57Z",
@@ -50632,147 +50732,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSc3BrfGhbM3BfgiVHF",
-    "start_utc": "2026-12-19T12:11Z",
-    "end_utc": "2026-12-19T12:59Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (with GSC read of 16 Dec)",
-    "time_by_kind": {
-     "tasks": 48,
-     "close": 0
-    },
-    "helper": {
-     "calls": 136,
-     "chars": 168663,
-     "status_calls": 4,
-     "status_chars": 47857,
-     "status_file_calls": 3,
-     "status_file_chars": 33102,
-     "refused": 1
-    },
-    "refused_by": {
-     "start (annex not read)": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "review"
-     ],
-     "annex_chars": 26019
-    },
-    "outcome": "Worked: 3 new town who-to-call pages built and reader-verified (PRs #420 Glenview, #421 Rogers Park/West Ridge, #422 Lincolnwood), live-page fix #423 verified, #384 made mergeable; stopped: context-full; resume: 13:30Z items and 14:00Z package cut",
-    "done": 25,
-    "changed": 6,
-    "tasks": "ACQ-1364 done; ACQ-1307 done (#420); ACQ-1308 done (#421); ACQ-1323 done (#422); ACQ-1375 done (#423); reviews/verifies ACQ-1365..1374, 1376..1388 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-19T13:30Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 0.8,
-    "budget_used_hours_7d": 21.1,
-    "productive_min": 38,
-    "deliverables": [
-     "pr:PR #384 commit 6707a31",
-     "review_packet:ops/reviews/glenview-who-to-call.md",
-     "verification:ops/reviews/glenview-who-to-call.md",
-     "review_packet:ops/reviews/rogers-park-west-ridge-who-to-call.md",
-     "verification:ops/reviews/glenview-who-to-call.md",
-     "guide:PR #420",
-     "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md",
-     "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md",
-     "review_packet:ops/reviews/lincolnwood-who-to-call.md",
-     "verification:ops/reviews/lincolnwood-who-to-call.md",
-     "verification:ops/reviews/glenview-who-to-call.md",
-     "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md",
-     "verification:ops/reviews/lincolnwood-who-to-call.md",
-     "verification:ops/reviews/glenview-who-to-call.md",
-     "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md",
-     "verification:ops/reviews/live/who-to-call-assisted-living-line.md",
-     "verification:ops/reviews/glenview-who-to-call.md",
-     "verification:ops/reviews/lincolnwood-who-to-call.md",
-     "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md",
-     "verification:ops/reviews/live/who-to-call-assisted-living-line.md",
-     "verification:ops/reviews/glenview-who-to-call.md",
-     "verification:ops/reviews/lincolnwood-who-to-call.md",
-     "verification:ops/reviews/rogers-park-west-ridge-who-to-call.md",
-     "verification:ops/reviews/live/who-to-call-assisted-living-line.md",
-     "guide:ops/reviews/rogers-park-west-ridge-who-to-call.md"
-    ],
-    "stop_reason": "context-full",
-    "class": "continuing",
-    "stop": null,
-    "considered": "Ready tasks all worked. Keep: event waits ACQ-848, ACQ-1009 still wait on the supervising session (no applied owner_decisions for worker); rechecks ACQ-1307/1308/1323 set ready and built. Lab lens experiments: no read date reached today (X10 24 Dec, X08 28 Dec, X03 31 Dec). Stock due (106 of 150) not worked: every class listed used_up within the last week. Filled by: 26 independent-reader agent rounds (reviews and re-checks of four PRs across six pages) and their reports.",
-    "resume_when": "2026-12-19T13:30Z (ACQ-1257, sweep operator-next) and the 14:00Z daily package cut",
-    "sweep_due_left": [
-     "draft-review",
-     "publish-ready"
-    ],
-    "sessions_24h": 24,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "experiments"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 106,
-     "ready_end": 106,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 6,
-     "empty_minutes": 3,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "operator stock: short by 44 (first day to fill: 2026-12-23)",
-     "project discovery: lens experiments",
-     "planning: build, publish, demand, search",
-     "sweep angles: draft-review, publish-ready",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-22T00:00Z",
-   "eligible_now": 4,
+   "written_utc": "2026-12-22T00:55Z",
+   "eligible_now": 6,
    "next_due": [
-    {
-     "utc": "2026-12-22T01:10Z",
-     "what": "sweep angle draft-review"
-    },
-    {
-     "utc": "2026-12-22T01:10Z",
-     "what": "sweep angle publish-ready"
-    },
     {
      "utc": "2026-12-22T01:44Z",
      "what": "sweep angle asset-gaps"
@@ -50788,6 +50753,14 @@
     {
      "utc": "2026-12-22T08:13Z",
      "what": "sweep angle operator-next"
+    },
+    {
+     "utc": "2026-12-22T08:58Z",
+     "what": "monitor"
+    },
+    {
+     "utc": "2026-12-22T12:00Z",
+     "what": "operating window opens"
     }
    ]
   },
@@ -78324,5 +78297,5 @@
   },
   "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026."
  },
- "next_discovery": "Next due: the hol-wil-1221 read (23 Dec 16:07Z), Search Console reads of 23 and 30 Dec (town pages), PJ14 read 24 Dec, PJ31 read 26 Dec, nfa- follow-ups from 29 Dec. Waits on Joseph: line D (#433 memory care and #437 prices first: 151 local decision impressions at ~72), line C, more Facebook groups (Everything Niles; the 65K group's Tuesday ad), lines E and G."
+ "next_discovery": "Next: sweep angles draft-review and publish-ready, planning for build/publish/demand/technical, the Des Plaines town page from 06:00 Chicago (TOWN-PAGES), operator stock for 24 Dec (short 33), lab lens local-seo, 8 open investigation areas. Waits on Joseph: line D (#432-#438; competitor look of 22 Dec adds the argument), ACQ-1009, ACQ-1435, ACQ-848. PR #455 (memory care in Evanston, no line D material) is in the next package; ACQ-1509 posts it once live."
 }
