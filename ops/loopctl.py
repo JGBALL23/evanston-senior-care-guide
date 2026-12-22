@@ -248,11 +248,13 @@ STATUS_DIGEST_CHARS = 1200
 BUDGET_MARGIN_MIN, BUDGET_RESUME_MIN = 45, 90
 # v4.9.2: THE STOCK BY SENDING DAY. At 04:35Z on 12 Dec 133 items were ready, but dated so that Monday had 49,
 # Tuesday 14, Wednesday 19, Thursday 17 and Friday 13: a total near its target and four sending days of five
-# two thirds empty. The operator sends up to per_weekday on each weekday at about 15:10 UTC, and an item goes
+# two thirds empty. The operator sends what is ready and due on each weekday from about 15:10 UTC, and an item goes
 # out on or after its not_before day. So the stock is counted the way it will be sent: each of the next
 # planner/stock/days_ahead sending days takes up to per_weekday of the items dated on or before it, what is
 # left over rolls to the next day, and the stock is short while any of those days is not full. status shows
 # by_day and fill_first, the nearest day that is short: new items are dated for it.
+# 22 Dec 2026 (the owner: "Replace the arbitrary 50-email ceiling with evidence-based scaling."): per_weekday is a
+# planning figure the operator sets from the sending evidence (ops/operator/volume_evidence.py); it limits no send.
 STOCK_DAYS_AHEAD, STOCK_PER_DAY, STOCK_SEND_MIN = 3, 50, 15 * 60 + 10
 # v4.9.1, AFTER THE FIRST LIVE HOURS (11 Dec 23:27Z to 12 Dec 02:40Z: four sessions back to back, 35 emails
 # written for the operator, two strategies opened, four pull requests). What the worker did with the rests:
@@ -593,7 +595,9 @@ def strategy_brief(d, now):
                                  # 19 Dec 2026: what he named as the priority now, in his words, before the six objectives
                                  **({"priority_now": oo_.get("priority_now")} if oo_.get("priority_now") else {}),
                                  "against_the_plan": short(oo_.get("against_the_plan") or "", 420)} if oo_ else None),
-            "north_star": s_.get("north_star"), "time_split": s_.get("time_split"),
+            # 22 Dec 2026: no time_split here. The owner retired the 80/15/5 allocation entirely ("Dynamically
+            # allocate effort according to the highest-impact business constraint."); the constraint ranks work.
+            "north_star": s_.get("north_star"),
             "quarter": ({"id": q.get("id"), "theme": q.get("theme"),
                          "objectives": ["%s %s" % (o.get("id"), short(o.get("text") or "", 110))
                                         for o in (q.get("objectives") or []) if isinstance(o, dict)]} if q else None),
@@ -1034,8 +1038,9 @@ def frontier_view(d, now, run=None, room=True):
 
 
 def stock_view(d, now, room=True):
-    """OPERATOR STOCK (v4.9). The operator, the supervising session, sends up to planner/stock/per_weekday
-    prepared emails each weekday and nothing else reaches people. While fewer than planner/stock/target_ready
+    """OPERATOR STOCK (v4.9). The operator, the supervising session, sends the prepared emails that are ready and
+    due each weekday and nothing else reaches people (planner/stock/per_weekday is the planning figure for a day,
+    set from the sending evidence since 22 Dec 2026; it limits no send). While fewer than planner/stock/target_ready
     items are ready in ops/growth.json, preparing the next batch is eligible work: it starts sessions and keeps
     the chain going while the usage reserve has room. The worker may rest it with a reason when a batch cannot
     be written honestly (planner/stock/rest_until_utc and rest_reason, at most STOCK_REST_MAX_H hours ahead):
@@ -4189,7 +4194,7 @@ def main():
         if (a.stop_reason in NO_WORK_REASONS and st["stock"]["due"] and not tried_ and not grew_
                 and not a.fallback_skipped.strip() and not pre_stop_ok_):
             out({"refused": True, "wrote": "nothing", "open_work": open_kinds(st),
-                 "reason": "OPERATOR STOCK is short by %s: the operator sends up to %s each weekday and nothing else "
+                 "reason": "OPERATOR STOCK is short by %s: the operator sends what is ready and due each weekday (planned: %s a day) and nothing else "
                            "reaches people. Ready by sending day: %s; date new items for %s first (planner/stock). "
                            "Before closing with %s, either write the next batch as stock.how says and commit it, or say why not: "
                            "whether one more class is worth screening is your judgment (the ledger says which pools are "

@@ -12,7 +12,7 @@ So, from that day (helper v5.0; the list of rules is ops/GOVERNANCE.md):
 - Nothing forces activity either. A session goes on while something is worth doing and says so plainly when nothing is, after a real look; Make then looks again at its next 15-minute check.
 - The worker and the supervising session decide strategy and execution by evidence. Neither adds a cooldown, a wait, a cap or a ban on a strategy. A rule one of them thinks is needed is a line for the owner (owner_review_needed, beginning RULE PROPOSAL, with the evidence), and the work goes on meanwhile.
 - A lesson is written as evidence (what was tried, the number, the date), never as a prohibition for later sessions.
-- What stays is the owner's: the window, the daily package, the single operator, no spending, the disclosures, visitors' privacy, the tour-form rule, the source rule, his Facebook rules (truthful, free, group rules kept, no spam, no private messages), the email safeguards he said to keep (the numbers among them are the supervising session's and wait for his decision: ops/GOVERNANCE.md, 22 December 2026), every check and reader, and the real limits of the platforms.
+- What stays is the owner's: the window, the daily package, the single operator, no spending, the disclosures, visitors' privacy, the tour-form rule, the source rule, his Facebook rules (truthful, free, group rules kept, no spam, no private messages), the email safeguards he said to keep (sender reputation, bounce protection, recipient relevance, opt-outs; since 22 Dec 2026 volume follows the evidence with no fixed number, and one relevant follow-up is his number: ops/GOVERNANCE.md, 22 December 2026, 21:34Z), every check and reader, and the real limits of the platforms.
 
 ## The owner's words
 
