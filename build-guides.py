@@ -11925,6 +11925,7 @@ GUIDES = [
         "slug": "evanston-who-to-call",
         "bridge": ("Knowing whom to call is not the same as knowing what kind "
                    "of help your parent needs."),
+        "figures_except": "the Illinois Department of Public Health&rsquo;s complaint hotline hours, read on 19 December 2026",
         "reviewed": "2026-12-15",
         "listed": "2026-11-29",
         "title": "Who to Call in Evanston When a Parent Needs Help",
@@ -11950,7 +11951,7 @@ GUIDES = [
                    "and the others below are on a "
                    "<a href=\"/downloads/evanston-who-to-call.pdf\">one-page "
                    "printable sheet</a>."),
-        "sources": srcs("progresscil_home", "progresscil_services", "progresscil_faq",
+        "sources": srcs("idph_ccr", "idph_ccr_form", "progresscil_home", "progresscil_services", "progresscil_faq",
                         "evanston_senior_services", "evanston_senior_resources",
                         "levy_center", "idoa_helpline", "idoa_ccp",
                         "idoa_aps_program", "idoa_abuse_reporting",
@@ -12005,6 +12006,18 @@ GUIDES = [
                 "and for someone in a Supportive Living Program setting to the "
                 "Department of Healthcare and Family Services&rsquo; SLP Complaint "
                 'Hotline, <a href="tel:+18445288444">1-844-528-8444</a>. '
+                "For a parent in a licensed assisted living facility, the Illinois "
+                "Department of Public Health&rsquo;s complaint form lists &ldquo;nursing "
+                "homes, skilled nursing homes, licensed facilities for individuals "
+                "with intellectual disability, and assisted living facilities&rdquo; "
+                "among the places complaints on that form may concern. The form gives the Illinois Department of "
+                "Public Health&rsquo;s Central Complaint Registry hotline, 800-252-4343, as &ldquo;Available 24 hours a day - 7 days per week&rdquo; and "
+                "says: &ldquo;If a resident&rsquo;s immediate health and/or safety "
+                "are at risk please call 800-252-4343 to speak with an IDPH "
+                "representative.&rdquo; IDPH&rsquo;s complaints page, read 19 "
+                "December 2026, "
+                "lists weekday hours for the same number, Monday to Friday 8:30 "
+                "a.m. to 4:30 p.m. "
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
                 "report.</p>",
@@ -12201,7 +12214,9 @@ GUIDES = [
                 "through. It asks for no name, no email and no phone number, and "
                 "your answers never leave your device.</p>",
                 "<p>Numbers and hours are as printed on each office&rsquo;s own "
-                "page on 3, 5 or 8 December 2026; offices can change them, so the "
+                "page on 3, 5 or 8 December 2026, and the Illinois Department of "
+                "Public Health&rsquo;s complaint hotline hours on 19 December 2026; "
+                "offices can change them, so the "
                 "sources below link to each page.</p>"
             ]),
         ],
@@ -24295,7 +24310,12 @@ GUIDES = [
                    "what kind of help your parent needs now."),
         "reviewed": "2026-12-15",
         # 18 Dec 2026 (ACQ-1328, per ops/reviews/live/skokie-who-to-call.md).
-        "figures_except": "North Shore Senior Center&rsquo;s, read on 18 December 2026",
+        # 19 Dec 2026 (ACQ-1375 via ACQ-1394): both exceptions joined with
+        # "and", as the Supportive Living guide's footnote joins two; each date
+        # stays as read.
+        "figures_except": ("North Shore Senior Center&rsquo;s, read on 18 December 2026, "
+                           "and the Illinois Department of Public Health&rsquo;s "
+                           "complaint hotline hours, read on 19 December 2026"),
         "title": "Who to Call in Skokie When a Parent Needs Help",
         "h1": "Who to call in Skokie when an older parent needs help",
         "desc": ("Public offices that help Skokie families with an older "
@@ -24321,7 +24341,7 @@ GUIDES = [
                    "home, the state&rsquo;s line is the Illinois Department of "
                    "Public Health&rsquo;s Nursing Home Complaint Hotline, "
                    "1-800-252-4343."),
-        "sources": srcs("skokie_human_services", "skokie_senior_disability",
+        "sources": srcs("idph_ccr", "idph_ccr_form", "skokie_human_services", "skokie_senior_disability",
                         "skokie_reassurance", "skokie_ship",
                         "skokie_benefit_access", "skokie_transportation",
                         "skokie_social_services", "skokie_disability",
@@ -24362,7 +24382,20 @@ GUIDES = [
                 'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
                 '<a href="/guides/illinois-care-facility-complaint/">how to '
                 "report a problem at an Illinois care facility</a> covers that "
-                "line. For deaf and speech-impaired callers the APS page gives "
+                "line. "
+                "For a parent in a licensed assisted living facility, the Illinois "
+                "Department of Public Health&rsquo;s complaint form lists &ldquo;nursing "
+                "homes, skilled nursing homes, licensed facilities for individuals "
+                "with intellectual disability, and assisted living facilities&rdquo; "
+                "among the places complaints on that form may concern. The form gives the Illinois Department of "
+                "Public Health&rsquo;s Central Complaint Registry hotline, 800-252-4343, as &ldquo;Available 24 hours a day - 7 days per week&rdquo; and "
+                "says: &ldquo;If a resident&rsquo;s immediate health and/or safety "
+                "are at risk please call 800-252-4343 to speak with an IDPH "
+                "representative.&rdquo; IDPH&rsquo;s complaints page, read 19 "
+                "December 2026, "
+                "lists weekday hours for the same number, Monday to Friday 8:30 "
+                "a.m. to 4:30 p.m. "
+                "For deaf and speech-impaired callers the APS page gives "
                 "Illinois Relay at 711. "
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
@@ -24476,7 +24509,9 @@ GUIDES = [
                 '<a href="/guides/evanston-who-to-call/">who to call in '
                 "Evanston</a>. Numbers and hours are as printed on each "
                 "office&rsquo;s own page on 15 December 2026 (North Shore Senior "
-                "Center&rsquo;s caregiver line on 18 December 2026); offices can change "
+                "Center&rsquo;s caregiver line on 18 December 2026, and the Illinois "
+                "Department of Public Health&rsquo;s complaint hotline hours on 19 "
+                "December 2026); offices can change "
                 "them, so the sources below link to each page.</p>",
             ]),
         ],
@@ -24497,6 +24532,7 @@ GUIDES = [
         "slug": "morton-grove-who-to-call",
         "bridge": ("Knowing which office answers the phone is one thing; knowing "
                    "how much help your parent now needs each day is another."),
+        "figures_except": "the Illinois Department of Public Health&rsquo;s complaint hotline hours, read on 19 December 2026",
         "reviewed": "2026-12-17",
         "title": "Who to Call in Morton Grove When a Parent Needs Help",
         "h1": "Who to call in Morton Grove when an older parent needs help",
@@ -24527,7 +24563,8 @@ GUIDES = [
                         "niles_twp_faq", "niles_twp_social", "niles_twp_legal",
                         "niles_twp_pantry", "nssc_caregiver",
                         "idoa_helpline", "idoa_aps_program",
-                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+                        "idoa_abuse_reporting", "idph_ccr", "idph_ccr_form",
+                        "idoa_ombudsman_regions"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>Village of Morton Grove Family and Senior "
@@ -24569,6 +24606,18 @@ GUIDES = [
                 "same page gives the Illinois Department of Healthcare and Family "
                 "Services&rsquo; SLP Complaint Hotline, "
                 '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                "For a parent in a licensed assisted living facility, the Illinois "
+                "Department of Public Health&rsquo;s complaint form lists &ldquo;nursing "
+                "homes, skilled nursing homes, licensed facilities for individuals "
+                "with intellectual disability, and assisted living facilities&rdquo; "
+                "among the places complaints on that form may concern. The form gives the Illinois Department of "
+                "Public Health&rsquo;s Central Complaint Registry hotline, 800-252-4343, as &ldquo;Available 24 hours a day - 7 days per week&rdquo; and "
+                "says: &ldquo;If a resident&rsquo;s immediate health and/or safety "
+                "are at risk please call 800-252-4343 to speak with an IDPH "
+                "representative.&rdquo; IDPH&rsquo;s complaints page, read 19 "
+                "December 2026, "
+                "lists weekday hours for the same number, Monday to Friday 8:30 "
+                "a.m. to 4:30 p.m. "
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
                 "report.</p>",
@@ -24653,7 +24702,9 @@ GUIDES = [
                 '<a href="/guides/skokie-who-to-call/">who to call in '
                 'Skokie</a> and <a href="/guides/evanston-who-to-call/">who to '
                 "call in Evanston</a>. Numbers and hours are as printed on each "
-                "office&rsquo;s own page on 17 December 2026; offices can change "
+                "office&rsquo;s own page on 17 December 2026, and the Illinois "
+                "Department of Public Health&rsquo;s complaint hotline hours on 19 "
+                "December 2026; offices can change "
                 "them, so the sources below link to each page.</p>",
             ]),
         ],
