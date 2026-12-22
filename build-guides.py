@@ -29653,8 +29653,10 @@ GUIDES = [
                 '<a href="tel:+18445288444">1-844-528-8444</a>. '
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
-                "report. The Department says: &ldquo;Anonymous reports are "
-                "accepted.&rdquo; That page names no line for an assisted living "
+                "report. For reports to the Adult Protective Services Hotline "
+                "about a parent living in the community, the Department says: "
+                "&ldquo;Anonymous reports are accepted.&rdquo; The Department&rsquo;s "
+                "Report Abuse page names no line for an assisted living "
                 "that is not a Supportive Living Program setting; the guide to "
                 "reporting a problem at a care facility, above, covers that "
                 "case.</p>",
