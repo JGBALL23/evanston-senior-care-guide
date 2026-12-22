@@ -40528,9 +40528,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdBaARqyYEjgUMYrtr",
-   "utc": "2026-12-22T02:42Z",
+   "utc": "2026-12-22T02:45Z",
    "since_utc": "2026-12-22T02:42Z",
-   "stock_ready_start": 138
+   "stock_ready_start": 138,
+   "productive_min": 1,
+   "time_s": {
+    "lab": 165,
+    "planning": 13
+   },
+   "mark_utc": "2026-12-22T02:44:58Z",
+   "current": {
+    "what": "plan:search",
+    "since_utc": "2026-12-22T02:44Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
@@ -51189,9 +51199,9 @@
     ],
     "owner_open": 23,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-22T02:12Z",
-    "last_plan_result": "22 Dec 02:2xZ: main still da6ff65 (same tree as the last clean crawl); newest Search Console read 19 Dec (the fire payload carries the older 16 Dec read, nothing new); #452 open, #418/#432-438 held for line D; no new defect or query evidence since the 00:54Z pass, so any change would be a second ch…",
-    "last_plan_run": "cse_014eaiSdyomkk4eLDpC7goAX"
+    "last_planned_utc": "2026-12-22T02:44Z",
+    "last_plan_result": "22 Dec 03:1xZ: main still da6ff65; newest Search Console read 19 Dec (the fire payload repeats the older 16 Dec read: does-medicare-pay-for-senior-care 1,631 impressions at 37.9 and local care-type queries at 56-90, already worked under LOCAL-INTENT/line D, held by the owner). 8 search tasks live; …",
+    "last_plan_run": "cse_014eaiSdBaARqyYEjgUMYrtr"
    },
    {
     "id": "technical",
@@ -51242,9 +51252,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-22T02:12Z",
-    "last_plan_result": "22 Dec 02:2xZ: ranked first by 28-day lane_visitors (27). growth.json already holds post_text items for every open group slot to early January (35 ready, incl. the Tuesday ad Glenview-Northbrook 22 Dec); no new channel_yield read since the 01:29Z pass (monitor last 20:58Z); no candidate passes the …",
-    "last_plan_run": "cse_014eaiSdyomkk4eLDpC7goAX"
+    "last_planned_utc": "2026-12-22T02:44Z",
+    "last_plan_result": "22 Dec 03:1xZ: ranked first by 28-day lane_visitors (27). growth.json holds 35 post_text ready (plus 20 banked) covering open group slots into January; the after-holiday slots ACQ-848 still wait on the supervising session's yes; no new per-tag read since the 02:12Z pass. No candidate passes the gat…",
+    "last_plan_run": "cse_014eaiSdBaARqyYEjgUMYrtr"
    },
    {
     "id": "partnerships",
@@ -51687,6 +51697,8 @@
    }
   ],
   "log": [
+   "2026-12-22T02:44Z search +0: 22 Dec 03:1xZ: main still da6ff65; newest Search Console read 19 Dec (the fire payload repeats the older 16 Dec read: does-medicare-pay-for-senior-care 1,631 i…",
+   "2026-12-22T02:44Z distribution +0: 22 Dec 03:1xZ: ranked first by 28-day lane_visitors (27). growth.json holds 35 post_text ready (plus 20 banked) covering open group slots into January; the aft…",
    "2026-12-22T02:12Z search +0: 22 Dec 02:2xZ: main still da6ff65 (same tree as the last clean crawl); newest Search Console read 19 Dec (the fire payload carries the older 16 Dec read, nothi…",
    "2026-12-22T02:12Z distribution +0: 22 Dec 02:2xZ: ranked first by 28-day lane_visitors (27). growth.json already holds post_text items for every open group slot to early January (35 ready, incl.…",
    "2026-12-22T01:29Z partnerships +0: Map ACT items D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry and R14 date from 3-17 Dec and are prepared (stock); 86 email drafts and …",
@@ -51724,9 +51736,7 @@
    "2026-12-21T17:38Z search +2: 21 Dec: competitor-gaps read of top-3 pages for medicare/assisted-living and VA stipend queries plus phone walk of the Medicare guide: added ACQ-1483 (cost ans…",
    "2026-12-21T16:58Z build +0: 21 Dec: build evidence (decision-search map, Search Console read of 19 Dec, DEMAND.md Open empty) shows no unbuilt asset that is not already a guide or a draft…",
    "2026-12-21T16:58Z demand +0: 21 Dec: checked the routine payload's Search Console queries (16 Nov-13 Dec, 170 queries) against the 134 guides on main: every Illinois query family (Medicare…",
-   "2026-12-21T16:32Z distribution +0: Looked at NEXT.md post plan (slots filled to 12 Jan), ledger FB-LINK-POSTS exhausted-market and EMAIL-OFFER failed-hypothesis, stock status (34 classes screene…",
-   "2026-12-21T16:32Z search +0: Looked at the routine-fire GSC payload (read 16 Dec, period 16 Nov-13 Dec), already worked by ACQ-1258 (17 Dec) and superseded by the 19 Dec read; the queue's …",
-   "2026-12-21T15:58Z search +0: 21 Dec 16:1xZ: newest Search Console reads are 19 and 20 Dec (chrome, on file); the routine payload carries the 16 Dec Make read already used (X04/X05 read 17 …"
+   "2026-12-21T16:32Z distribution +0: Looked at NEXT.md post plan (slots filled to 12 Jan), ledger FB-LINK-POSTS exhausted-market and EMAIL-OFFER failed-hypothesis, stock status (34 classes screene…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -76464,9 +76474,34 @@
      "where": null,
      "reopen_when": "HFS publishes the Supportive Living age-44 dementia amendment as approved (an official page, not a search excerpt); or a Search Console read shows impressions on a 2027 law query (cameras, pre-admission evaluation, MLTSS plan change) that no live page answers; or the General Assembly's spring 2027 …",
      "minutes": 0
+    },
+    "underused-channels": {
+     "utc": "2026-12-22T02:44Z",
+     "run": "cse_014eaiSdBaARqyYEjgUMYrtr",
+     "area": "underused-channels",
+     "opened": [
+      "staterepkevinolickal.com/seniors-older-adults/ (curl 22 Dec 2026 ~03:10Z, HTTP 200): still credits 'Additional contacts adapted from the Evanston Senior Care G…",
+      "evanstonseniorcareguide.com/sitemap.xml (curl 22 Dec 2026): 9 who-to-call pages live (Evanston, Illinois, Skokie, Morton Grove, Wilmette, Glenview, Rogers Park…",
+      "Search Console data carried by this session's fire payload (period 16 Nov to 13 Dec, read 16 Dec): /guides/evanston-who-to-call/ 16 impressions, position 19.1,…",
+      "villageofwinnetka.org (HTTP 200) and newtriertownship.com (HTTP 403, as on 21 Dec) read 22 Dec 2026",
+      "ops/research/who-to-call-pool-2026-12-21.md and town-des-plaines-sources-2026-12-21.md (repository)"
+     ],
+     "found": "QUESTION: which channel that already works is used below its ceiling, and what would ten times as many attempts take? FACT: the best yield per attempt is still the verify-a-line email (about 4 in 10 answered, 19 of 41) and its two public placements; the State representative's placement is live today. FACT: that pool is 0 on the nine live town pages (21 Dec count: 19 of 20 linked organisations already written to), so the email play only grows when a page names a new office. FACT: the town-page play is capped by the owner's limit of three new guides a Chicago day (29 Nov); the next slot opens 22 Dec 06:00 Chicago and is already stocked (Des Plaines pack; Niles #453 and Park Ridge #454 wait as review PRs). FACT: of the town pages, only Evanston's has any search history (16 impressions, position 19, no click, to 13 Dec); the seven pages live since 17-21 Dec have no read yet. HYPOTHESIS: more town pages would add search landings near the 'who do I call' moment, but their search yield is unknown until the reads of 23 and 30 Dec, and their email pool turned out to be 1 to 8 organisations a page, nearly all already written to. So ten times the volume is neither possible inside the owner's limit nor justified by a measured yield yet. Preparing further source packs (Winnetka: village site readable, township site refuses this environment) before those reads would be stock ahead of evidence. UNKNOWN: whether the town pages bring any search visit; whether the 2-1-1 listing still sends vi…",
+     "outcome": "nothing",
+     "ledger": [],
+     "where": null,
+     "reopen_when": "The Search Console reads of 23 and 30 Dec show the town pages of 17-21 Dec earning impressions or clicks (then prepare source packs for Winnetka via the village's own pages, Highland Park, Glencoe and Deerfield so every daily slot is used, and put the yield beside the three-a-day limit as a recomme…",
+     "minutes": 1
     }
    },
    "log": [
+    {
+     "utc": "2026-12-22T02:44Z",
+     "run": "cse_014eaiSdBaARqyYEjgUMYrtr",
+     "area": "underused-channels",
+     "outcome": "nothing",
+     "ledger": []
+    },
     {
      "utc": "2026-12-22T02:15Z",
      "run": "cse_014eaiSdyomkk4eLDpC7goAX",
