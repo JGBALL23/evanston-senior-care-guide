@@ -559,6 +559,21 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
+  },
+  {
+   "id": "ACQ-1541",
+   "task": "CUT A PACKAGE NOW (22 Dec, evening). Six verified review pull requests stand on current main cec8264 and no package is open (#460 was merged at 15:30Z): #461 (the Elderwerks listing on who-to-call pages, the re-cut of #428), #462 (accuracy corrections of 22 Dec on the Medicare guide), #463 (links to the local memory care page), #464 (new page: caregiver support groups and memory cafes), #465 (new page: who to call in Deerfield) and #466 (the IDPH complaint line on who-to-call pages, the re-cut of #427). Cut one package pull request from them on current main as ANNEX package and ANNEX build say (word for word, rebuilt, every suite passing), set controller/package, and leave out with the reason any that does not rebuild cleanly. None of the held pull requests in controller/package/excluded goes in. There is no daily page number (the owner removed it on 22 Dec 2026), and one package a day was only the supervising session's scheduling: it merges this package tonight by its merge rule, so that the pages are live at tonight's publish and the verify emails for Deerfield's offices (ledger EMAIL-VERIFY-LINE) can be dated for 23 Dec.",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "supervisor",
+   "key": "cut-package-2026-12-22-evening",
+   "priority": 1,
+   "evidence": "22 Dec 2026, 22:56Z: GitHub shows #461 to #466 open and mergeable on base cec8264; controller/package holds #460, merged at 15:30Z; the session that closed at 22:44Z gave 'resume: #465 live after 23 Dec cut'.",
+   "expected_tour_acquisition_value": "Two new local pages and four corrections are live about eighteen hours earlier, and Deerfield's verify emails can leave on 23 Dec, before the holidays, instead of 28 Dec.",
+   "executor": "worker (cuts the package); the supervising session merges",
+   "done_when": "A package pull request against main holds the verified ones of #461 to #466, every suite passes on its tree, and controller/package names it.",
+   "status": "ready",
+   "found_utc": "2026-12-22T22:57Z"
   }
  ],
  "completed": [
