@@ -1150,6 +1150,13 @@ SRC = {
     # Ridge's, the Park Ridge Park District's and Maine Township's own pages
     # for their own services, read that day (owner's rule of 15 Dec 2026 on
     # official sites).
+    # Des Plaines who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
+    "dp_human_services": ('City of Des Plaines Police Department \u2014 Human Services',
+                          'https://www.desplainesil.gov/Departments/Police-Department/Human-Services'),
+    "maine_mainestreamers": ('Maine Township \u2014 MaineStreamers',
+                             'https://www.mainetown.com/departments/mainestreamers/index.php'),
+    "dppl_social": ('Des Plaines Public Library \u2014 Social Services',
+                    'https://www.dppl.org/social-services'),
     "pr_social": ('City of Park Ridge Police \u2014 Social Services',
                   'https://www.parkridge.us/your_government/city_departments/social_services.php'),
     "prpd_star": ('Park Ridge Park District \u2014 S.T.A.R. Membership, Centennial Activity Center',
@@ -28644,6 +28651,203 @@ GUIDES = [
         ],
         "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
+    {
+        "slug": "des-plaines-who-to-call",
+        "bridge": ("Des Plaines&rsquo; offices can arrange a ride, a benefits "
+                   "check or a social worker&rsquo;s assessment; whether your "
+                   "parent can still manage day to day at home is a question "
+                   "they leave to the family."),
+        "reviewed": "2026-12-22",
+        "title": "Who to Call in Des Plaines When a Parent Needs Help",
+        "h1": "Who to call in Des Plaines when an older parent needs help",
+        "desc": ("Public offices for Des Plaines families with an older parent: "
+                 "the City&rsquo;s Human Services social worker, Maine Township "
+                 "and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For a parent who lives in Des Plaines, two local "
+                   "offices are a sensible first call: the Des Plaines Police "
+                   "Department&rsquo;s Human Services, 847-391-5480, staffed by "
+                   "a social worker and a police counselor for residents of "
+                   "incorporated Des Plaines, and Maine Township, 1700 Ballard "
+                   "Road, Park Ridge, 847-297-2510, whose boundaries include "
+                   "parts of Des Plaines.</strong> The "
+                   "Illinois Department on Aging&rsquo;s Senior HelpLine, "
+                   "1-800-252-8966, Monday to Friday 8:30 a.m. to 5:00 p.m., "
+                   "links people 60 and older and their caregivers to local "
+                   "services. For suspected abuse, neglect or exploitation of an "
+                   "older person living in the community, the statewide, 24-hour "
+                   "Adult Protective Services Hotline is 1-866-800-1409; for a "
+                   "parent in a nursing home, the state&rsquo;s line is the "
+                   "Illinois Department of Public Health&rsquo;s Nursing Home "
+                   "Complaint Hotline, 1-800-252-4343."),
+        "sources": srcs("dp_human_services", "maine_map", "maine_ga",
+                        "maine_mainestreamers", "maine_transport",
+                        "maine_transport_rules", "maine_pantry", "dppl_social",
+                        "nssc_caregiver", "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>The City&rsquo;s Human Services.</strong> The City "
+                "of Des Plaines&rsquo; Human Services is part of the Police "
+                "Department and is staffed by a social worker and a police "
+                "counselor. The City says it serves residents of incorporated "
+                "Des Plaines of every age. Its staff offer assessments, crisis "
+                "intervention, short-term counseling, case management and "
+                "referrals, and the City lists senior services among the "
+                "resources it connects residents to, with transportation, "
+                "housing, legal advice and food pantries. If Human Services "
+                "does not offer a service itself, the City says it will connect "
+                "the resident to someone who does. Its staff also speak Polish "
+                "and Russian. The office is at 1420 Miner Street; call "
+                '<a href="tel:+18473915480">847-391-5480</a>. The City&rsquo;s '
+                "page does not give office hours.</p>",
+                "<p><strong>Maine Township.</strong> The township gives its "
+                "boundaries as Mt. Prospect Avenue on the west, Central Road on "
+                "the north, Harlem Avenue on the east and Devon Avenue on the "
+                "south, and says they include parts of Des Plaines; its map "
+                "page shows the area. The township&rsquo;s services on this page "
+                "are for Maine Township residents. Its pages do not say which "
+                "office serves a Des Plaines address outside those boundaries, "
+                "so check the map first; if the address is outside, the "
+                "Illinois Senior HelpLine, below, can point you to the right "
+                "office. Its office is at 1700 Ballard Road, Park "
+                'Ridge, <a href="tel:+18472972510">847-297-2510</a>. The '
+                "township says it has a Senior Disabled Advocate who &ldquo;acts "
+                "as a clearing house for programs sponsored not only by the "
+                "township, but also by the state, county, and local "
+                "government&rdquo;, and that &ldquo;Any Maine Township resident "
+                "who finds himself or herself in a difficult financial, medical "
+                "or personal situation should visit our offices and speak to one "
+                "of our trained staff&rdquo;.</p>",
+                "<p><strong>MaineStreamers.</strong> The township&rsquo;s social "
+                "group for older residents serves &ldquo;residents 55 years of "
+                "age and older&rdquo; with educational programs and "
+                "recreational activities. The township says: &ldquo;Membership "
+                "is free and open to all Maine Township residents.&rdquo; "
+                "Members pay for the activities they choose to join. Its number "
+                'is the township&rsquo;s, <a href="tel:+18472972510">847-297-2510</a>.</p>',
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>For an older person living in the community, the Illinois "
+                "Department on Aging&rsquo;s Adult Protective Services Hotline "
+                'is <a href="tel:+18668001409">1-866-800-1409</a>, and the '
+                "Department says APS covers &ldquo;adults age 60 or older, and "
+                "adults age 18-59 with disabilities living in the "
+                "community&rdquo;. For a parent who lives in a nursing "
+                "facility, the Department&rsquo;s Report Abuse page says to call "
+                "the Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and "
+                "Family Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report. The City of Des Plaines&rsquo; Human Services, "
+                "above, also lists domestic violence and crime victim advocacy "
+                "among its services.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in suburban Cook County, the Department&rsquo;s list of "
+                "regional Long-Term Care Ombudsman programs gives Legal Aid "
+                'Chicago, <a href="tel:+18884018200">(888) 401-8200</a>, for '
+                "&ldquo;Suburban Cook County (Except the City of Evanston)&rdquo;.</p>",
+            ]),
+            ("Your parent needs help to keep living at home", [
+                "<p><strong>Rides.</strong> Maine Township says: &ldquo;Maine "
+                "Township provides transportation to residents using our "
+                "7-passenger lift van.&rdquo; Maine Township residents who "
+                "cannot drive to appointments, township programs or local "
+                "stores call the township office, "
+                '<a href="tel:+18472972510">847-297-2510</a>, to book a ride. '
+                "The township&rsquo;s Transportation Guidelines say: "
+                "&ldquo;Rides available to Maine Township residents with "
+                "destinations within Maine Township boundaries.&rdquo; So a "
+                "doctor outside the township needs another way there. "
+                "&ldquo;Rides are scheduled on a first-come, first-served "
+                "basis.&rdquo; The guidelines add that &ldquo;Reservations may "
+                "be requested no later than 48 hours and up to 14 days in "
+                "advance&rdquo;, through the Transportation Dept. on extension "
+                "251, and that &ldquo;Caregivers are welcome to ride "
+                "along.&rdquo; The township adds that the driver "
+                "may not go into homes or buildings to help passengers to or "
+                "from the van.</p>",
+                "<p><strong>Meals.</strong> The Senior HelpLine, above, can point you to a "
+                "meals program near your parent, and "
+                '<a href="/guides/illinois-home-delivered-meals/">home-delivered '
+                "meals in Illinois</a> explains how the state&rsquo;s program "
+                "works.</p>",
+                "<p><strong>A break for the family caregiver.</strong> North "
+                "Shore Senior Center says the primary caregiver of an older "
+                "adult who has physical or cognitive limitations may be "
+                "eligible for respite. Its conditions: the person cared "
+                "for is 60 or older or has a diagnosis of dementia or another "
+                "degenerative condition, lives with the family caregiver or "
+                "gets significant care from a family member, and must "
+                "&ldquo;reside in Evanston, or the "
+                "townships of Maine, New Trier, Niles, or Northfield&rdquo; and "
+                "must be open to one of the center&rsquo;s care coordinators, "
+                "with a comprehensive care coordination assessment in the past "
+                "12 months; and there is some sign of caregiver stress. The "
+                "center says respite can be in-home help, adult "
+                "day service for people living with memory loss, or a brief "
+                "stay in a nursing facility. Its Caregiver Support line is "
+                '<a href="tel:+18477846041">847-784-6041</a>, or '
+                "caregiversupport@nssc.org.</p>",
+            ]),            ("Money and food", [
+                "<p><strong>The Maine Township Food Pantry.</strong> The "
+                "township says the pantry &ldquo;is open to residents of Maine "
+                "Township between the hours of 10-1 on Tuesday, 2:30-4:30 on "
+                "Wednesday, and 10-1 on Friday.&rdquo; Its page points to the "
+                "Maine Township Foundation&rsquo;s website, which runs the "
+                "pantry day to day, for how to get help from it.</p>",
+                "<p><strong>Health insurance, benefits and heating bills.</strong> "
+                "Maine Township says &ldquo;A trained Senior Health Insurance "
+                "Program (SHIP) representative can answer questions on health "
+                "insurance benefits and coverage, particularly Medicare, "
+                "Medicare Supplements, and Long Term Care Insurance.&rdquo; Its "
+                "staff also help residents fill in Public Aid forms for cash "
+                "assistance, SNAP and Medicaid. Its Energy Assistance Program "
+                "(LIHEAP) &ldquo;can help low-income persons with a one-time "
+                "credit toward their winter utility bills&rdquo;, and the "
+                "township says households with at least one member aged 60 or "
+                "older are among those who can apply first. Its General "
+                'Assistance line is <a href="tel:+18472972510">847-297-2510</a>, '
+                "extension 236.</p>",
+                "<p><strong>A list kept by the library.</strong> The Des Plaines "
+                "Public Library, 1501 Ellinwood Street, keeps a Social Services "
+                "page of local and regional resources. Among them is the "
+                "City&rsquo;s Community Resource Guide, which the library "
+                "describes as &ldquo;Information provided by the City of Des "
+                "Plaines (updated 2026).&rdquo;</p>",
+            ]),
+
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices nearby, see "
+                '<a href="/guides/park-ridge-who-to-call/">who to call in '
+                'Park Ridge</a>, <a href="/guides/niles-who-to-call/">who to '
+                'call in Niles</a> and <a href="/guides/glenview-who-to-call/">who '
+                "to call in Glenview</a>. Numbers, hours and rules are as "
+                "printed on each office&rsquo;s own page on 22 December 2026; "
+                "offices can change them, so the sources below link to each "
+                "page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
 ]
 
 
@@ -28991,18 +29195,29 @@ def local_al_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # Des Plaines who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
+    "des-plaines-who-to-call": [
+        "park-ridge-who-to-call",
+        "niles-who-to-call",
+        "illinois-elder-abuse-reporting"],
     # Park Ridge who-to-call (ESCG worker, 21 Dec 2026).
+    # 22 Dec 2026 (ESCG worker): Des Plaines, Park Ridge's neighbour in Maine
+    # Township, replaces the meals guide here (the build's RELATED check
+    # confirms that guide keeps its inbound links).
     "park-ridge-who-to-call": [
         "niles-who-to-call",
-        "illinois-home-delivered-meals",
+        "des-plaines-who-to-call",
         "illinois-elder-abuse-reporting"],
     # Niles who-to-call (ESCG worker, 21 Dec 2026).
     # 21 Dec 2026 (ESCG worker): Park Ridge, Niles' neighbour in Maine
     # Township, replaces the Skokie page here (the build's RELATED check
     # confirms that guide keeps its inbound links).
+    # 22 Dec 2026 (ESCG worker): Des Plaines, Niles' neighbour in Maine
+    # Township, replaces the meals guide here (the build's RELATED check
+    # confirms that guide keeps its inbound links).
     "niles-who-to-call": [
         "park-ridge-who-to-call",
-        "illinois-home-delivered-meals",
+        "des-plaines-who-to-call",
         "illinois-elder-abuse-reporting"],
     # Northbrook who-to-call (ESCG worker ACQ-1324, 20 Dec 2026).
     "northbrook-who-to-call": [
@@ -30298,6 +30513,11 @@ def category_count(cat):
 
 
 CARDS = {
+    "des-plaines-who-to-call": (
+        "Getting oriented",
+        "Who to call in Des Plaines when a parent needs help",
+        "The City's Human Services social worker, Maine Township's van, "
+        "pantry and SHIP help, MaineStreamers and abuse reporting."),
     "park-ridge-who-to-call": (
         "Getting oriented",
         "Who to call in Park Ridge when a parent needs help",
@@ -31221,7 +31441,7 @@ SOURCING_BODY = [
         "Administration for Community Living for federal caregiver-program "
         "rules, the Illinois statutes, the City of Evanston, the Village of"
         " Skokie, the Village of Morton Grove, the Village of Wilmette, the"
-        " Village of Glenview, the Village of Lincolnwood, the Village of Northbrook, the Village of Niles, the City of Park Ridge, the Park Ridge Park District, Niles Township, "
+        " Village of Glenview, the Village of Lincolnwood, the Village of Northbrook, the Village of Niles, the City of Park Ridge, the Park Ridge Park District, the City of Des Plaines, the Des Plaines Public Library, Niles Township, "
         "Northfield Township, Maine Township, the Glenview Public Library, "
         "the Northbrook Public Library, the Niles-Maine District Library and the Housing Authority of Cook County, the City of Chicago for "
         "its own senior services, North Shore Senior Center for its own "
