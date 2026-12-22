@@ -39678,6 +39678,31 @@
     "ref": "PR #459 f0732e9"
    },
    "done_utc": "2026-12-22T13:35Z"
+  },
+  {
+   "id": "ACQ-1519",
+   "task": "Cut the daily package",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "package:20261222",
+   "priority": 1,
+   "evidence": "daily package rule",
+   "expected_tour_acquisition_value": "one approval a day puts finished work in front of families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
+   "impact": 4,
+   "confidence": 5,
+   "effort": 2,
+   "status": "done",
+   "found_utc": "2026-12-22T14:01Z",
+   "result": "Package PR #460 (claude/package-20261222, head c94eff1c, cut from main da6ff65): #455 (memory-care-evanston), #458 with #453 #454 #456 #457 (five town who-to-call pages), #450, #451, #452, #459 (accuracy correction verified by an independent reader). Merge of #458 onto #455 conflicted only in the guide list, RELATED, CARDS and sitemaps (additions both sides): resolved as a sources-list union and rebuilt; rebuild leaves git status empty. All 23 suites pass (test.js 838/838, check-guides 11125/0, test_paying_nav 0 failed, direct_inquiry 29/29, 19 tools suites 0 failures). OUT: #427 (ACQ-1448). owner_review_needed rewritten to 8 lines (package line first; A, C, D, E, F, G kept; ONLY YOU and FOR THE OPERATOR combined and the operator's dated history trimmed).",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #460"
+   },
+   "done_utc": "2026-12-22T14:01Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -39688,7 +39713,7 @@
   "picked": "ACQ-1510 done, ACQ-1511 done, ACQ-1512 done, ACQ-1513 done, ACQ-1514 done, ACQ-1515 done, ACQ-1516 done",
   "why": "Worked: Des Plaines, Highland Park, Lake Forest town pages built and reader-verified (PRs #456-#458); Tuesday post slot to new 66K group; stopped: no-worthwhile-work; resume: 14:00Z package cut"
  },
- "last_verified_action": "ACQ-1518 done 2026-12-22T13:35Z: Independent reader (agent, fresh context) checked the one sentence f0732e9 changed in illinois-parent-refuses-to-move-guardianship: quotecheck 25/25 FOUND; the…",
+ "last_verified_action": "ACQ-1519 done 2026-12-22T14:01Z: Package PR #460 (claude/package-20261222, head c94eff1c, cut from main da6ff65): #455 (memory-care-evanston), #458 with #453 #454 #456 #457 (five town who-to-c…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -39723,14 +39748,14 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
+  "PACKAGE 22 Dec (one merge, 10 minutes): merge #460. It holds six new guides (memory care in Evanston: how to check, compare and pay; who to call in Niles, Park Ridge, Des Plaines, Highland Park and Lake Forest), one addition to the Medicare guide (what assisted living costs in Illinois), one accuracy correction (the guardianship guide no longer quotes words a legal aid page removed), a test change and a checklist note; no change to the tour form, the privacy notice, tracking or how Westminster Place appears. It brings a local page for the memory care searches families make and five more North Shore towns' help lines. After the merge nothing else is needed: the publish task deploys it and notifies you. #427 stays out (a test decision, ACQ-1448).",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "C. Tag by arrival channel (a) the two tour-form views and (b) the payment tool's start and finish: the tour-form beacons and the payment tool beacons get the same ?s=<channel> the other tour-path beacons already carry, so each can be read by the post or email that brought the family (the goal's number 2). Yes = the code of C (ACQ-1009: two app.js beacon calls, two test.js tracking lines re-pinned; built and passing 13 Dec) and of #307 (paying-nav.js; left out of today's package because the privacy notice would otherwise be untrue), plus ONE changed sentence in the privacy notice's list ('How visits are counted'), which would then read word for word: “The same one-word note of how you arrived is also attached when you start the questions, open the tour questions, click the tour checklist link, finish the questions, open the tour-inquiry form, submit the form, start or finish the payment navigator, or click through to Westminster Place.” Nothing else in the notice changes; no new data, no cookie, no field or consent change. 1 minute. Tried: every other tour-path step is already tagged; stopped by: what the privacy notice says is yours. Checked 15 Dec (ACQ-1076): with C, every tour-path step carries the note; nothing else needs a change to the notice.",
   "D. THE COMMUNITY PAGES, PREPARED FOR YOUR REVIEW (your words of 19 Dec: 'Prepare the widened Line D community comparison pages for my review before publication.'). All are drafts, none is published, and each stays out of every package until you say yes to it by name: #432 the four licensed Evanston establishments side by side on /assisted-living-evanston/; #433 memory care in Evanston; #434 the eight Evanston nursing homes with Medicare's record; #435 and #436 a record page by community name (Highlands at Westminster Place; Trulee Evanston); #437 what each community publishes about price; #438 life plan communities in Evanston; and the two older ones, #418 and #384. #439 (prepared by another assistant under your account) is held the same way: nobody merges, closes or edits it without your word. Each draft has a one-screen note with your choices in ops/reviews/owner/. The page of all communities (ACQ-1435) waits for your answers: its design (#439's cards built from the verified register, or #439 as it is); what a page says where it names Ten Twenty Grove; whether clicks to each community's own site are counted (one new line in the privacy notice); the referrer header; approval once per template instead of once per page; a community's name in a page's address and heading. One fact for #433 and #435: Westminster Place's own page (read 20 Dec) places its memory care in the Foster Pavilion of the McGaw Care Center; with your word the pages can say that instead of 'ask which license covers it'. CHECKED 20 Dec by the supervising session: every record cell of #432, #433, #435, #436, #418 and #384 against the State's lookup, #434's eight nursing homes against CMS's own data, and every quotation and dollar figure of #432, #437 and #438 against the communities' own pages: all match, nothing to correct. Recommendation: yes page by page, the license-status row left out of the first set. About 20 minutes for the set. The audit's question that goes with it: do record and comparison pages count against your daily limit on new pages once you have approved their template? Recommendation: no; each still passes the daily review before it publishes, every State-record cell matched by the supervising session's own read. Stopped by: what your site says about your employer and its neighbours is yours.",
   "E. THE ELDERWERKS LISTING (#428) waits for your yes. A not-for-profit that gives families free guidance on senior housing asked on 19 Dec to be listed, if the listing is free and the guide takes no referral fees. The listing is built: one short section, 'Help choosing senior housing', on six North Shore who-to-call pages, with its phone number and how it says it is funded. The answer sent to it the same day offered the listing before you had decided, so the pull request stays out of packages until you say yes. Nothing was asked or offered in return. Recommendation: yes. One word. NEWS, 21 Dec: it wrote again with its own description and the number families should call, 855-462-0100, which is the number in the draft. Its wording calls its help 'unbiased'; the draft keeps the guide's own plain wording and says how the organisation is funded. It has not been answered yet. Your yes publishes the section; your no gets it a polite answer. NEWS, 21 Dec, 5:34 PM Chicago: the operator thanked it for its description and the number and wrote that it will come back to it; nothing about the listing was promised. Your yes or no is still what decides.",
   "F. A SECOND, SMALLER REQUEST (put to you by the audit on 19 Dec): may the site offer, beside the tour request, a question a family can send and have answered by email, and may it be answered without you? It would take an email address and a question, and the operator would read both in the guide's mailbox in order to answer, which it does not do today; the consent words and one privacy sentence would be yours to approve first. Recommendation: yes, with answers written only from the guide's published, sourced pages, each naming the office to call, never promising eligibility, coverage or savings, and every question and answer shown to you the next morning for the first month. Two minutes.",
   "G. THE STATE INSURANCE REGULATOR ASKED FOR A PDF COPY OF THE GUIDE (21 Dec). In the thread of the email of 18 Dec that asked the Illinois Department of Insurance to check one line of the long-term care insurance guide, its life-complaints staff answered on 21 Dec at 11:27 Chicago: please send a PDF copy of the guide for review, so the Department understands what is provided. No complaint is mentioned. Ready: a 9-page PDF of that one page (it holds the live page's text; the page names no insurance company and sells, quotes and recommends nothing) and a short note: the guide is a free website, what the page is for, that anything inaccurate or out of date will be corrected, and the default disclosure line. Recommendation: yes, and it can go the hour you say so (since your word of 21 Dec, 17:19 Chicago, the day's stop of cold outreach no longer holds an answer; a regulator's inquiry keeps its approval): a regulator that asks should get a short, factual answer quickly, and it commits you to nothing beyond correcting an error. The exact text is in your chat (21 Dec, 4:24 PM). One word.",
-  "FOR THE OPERATOR (nothing for you to do). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). DONE 6 Dec by the supervising session: Search Console indexing requested for the Evanston list page, the stair-lift guide and /assisted-living-evanston/ (the day's quota then ran out; the reverse mortgage guide and the retitled guides follow from 7 Dec); sitemap resubmitted (83 pages read); 2-1-1 Metro Chicago listing application submitted (ls-1205a; they review it); ACQ-444 built and live (#199). LISTINGS: New Trier Township's Resource Directory read in a browser on 6 Dec: it lists the Township's funded nonprofit agency partners and has no add-a-listing form: not applicable. DRAFTS GATE (ACQ-525): not synced, decided 6 Dec: the daily drafts routine stays as the owner left it; guides that cite statutes, City pages or an organisation's own page are built as review pull requests against main, where the gate has those hosts. TOUR PATH: the owner asked for the marked end-to-end test in the supervising chat on 8 Dec (Chicago). It ran on 9 Dec 02:04 to 02:06Z from his own Chrome with the arrival tag test-do-not-count: one submission named TEST-DO-NOT-CONTACT E2E-TEST (reference e8a32a23), stored and verified by the server, notification delivered at 02:06:15Z. It is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. The next marked test runs only on the owner's word.",
-  "AUDIT OF 18 DEC, WHAT ONLY YOU CAN DO. Done by you on 18 Dec: the new text of the task 'ESCG Queue Worker (API)' is saved (21:17Z), and the supervising session has your note (15:24 Chicago). Still yours, each with its evidence and a recommendation on the board in the private table: your answers on lines A, C and D, the Evanston Now essay (the draft is in your Claude chat; submit through their contact form), the Nextdoor page and the engaged-visit count; and the questions in the private table's row 'Revenue models: assessment and recommendation'. MAIL ON THE GUIDE'S OWN DOMAIN: you signed in on 20 Dec (22:20 Chicago) and every check has passed; nothing was sent in testing. Nothing is left for you there. The first 9 emails from the new address left on 21 Dec (at most 10 a day at first; none came back); the rest leave from the Gmail address as before. hello@ is the contact address on every page and in the privacy notice since 21 Dec, 9:34 AM Chicago (#444 and #445 are live)."
+  "ONLY YOU: Done by you on 18 Dec: the new text of the task 'ESCG Queue Worker (API)' is saved (21:17Z), and the supervising session has your note (15:24 Chicago). Still yours, each with its evidence and a recommendation on the board in the private table: your answers on lines A, C and D, the Evanston Now essay (the draft is in your Claude chat; submit through their contact form), the Nextdoor page and the engaged-visit count; and the questions in the private table's row 'Revenue models: assessment and recommendation'. MAIL ON THE GUIDE'S OWN DOMAIN: you signed in on 20 Dec (22:20 Chicago) and every check has passed; nothing was sent in testing. Nothing is left for you there. The first 9 emails from the new address left on 21 Dec (at most 10 a day at first; none came back); the rest leave from the Gmail address as before. hello@ is the contact address on every page and in the privacy notice since 21 Dec, 9:34 AM Chicago (#444 and #445 are live). || FOR THE OPERATOR (nothing for you to do). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). TOUR PATH: the owner asked for the marked end-to-end test in the supervising chat on 8 Dec (Chicago). It ran on 9 Dec 02:04 to 02:06Z from his own Chrome with the arrival tag test-do-not-count: one submission named TEST-DO-NOT-CONTACT E2E-TEST (reference e8a32a23), stored and verified by the server, notification delivered at 02:06:15Z. It is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. The next marked test runs only on the owner's word."
  ],
  "hourly_backlog_policy": {
   "enabled": true,
@@ -40765,25 +40790,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeVDarDwgGDU12NpTm",
-   "utc": "2026-12-22T13:35Z",
+   "utc": "2026-12-22T14:01Z",
    "since_utc": "2026-12-22T13:11Z",
    "stock_ready_start": 138,
-   "productive_min": 9,
+   "productive_min": 10,
    "time_s": {
     "lab": 499,
     "planning": 738,
-    "tasks": 224
+    "tasks": 1796
    },
-   "mark_utc": "2026-12-22T13:35:21Z",
+   "mark_utc": "2026-12-22T14:01:33Z",
    "deliverables": [
     "research:investigate-alternative-approaches (play)",
     "correction:PR #459 (f0732e9)",
-    "verification:PR #459 f0732e9"
-   ],
-   "current": {
-    "what": "plan:search",
-    "since_utc": "2026-12-22T13:33Z"
-   }
+    "verification:PR #459 f0732e9",
+    "publish_pr:PR #460"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
@@ -51187,19 +51209,24 @@
     "note": "each old pull request got a comment naming its replacement; branches are kept"
    },
    "excluded_why_1219": "#428 (the Elderwerks listing on six who-to-call pages) waits for the owner's yes. The supervising session offered the listing in its email of 19 Dec before he had decided; his rule for conversations with organisations leaves a listing to him (disclosure policy, section 10: nothing is promised unless already decided by the owner). #428 is one commit on top of #427: CUT THE PACKAGE FROM #427 (the re-cut row with #423); #428 stays open on top of it and goes into the next package after his yes. Recorded 2026-12-19T22:10Z.",
-   "pr": 449,
-   "branch": "claude/package-20261221",
-   "head": "8d409fe6",
-   "cut_utc": "2026-12-21T14:06Z",
+   "pr": 460,
+   "branch": "claude/package-20261222",
+   "head": "c94eff1c",
+   "cut_utc": "2026-12-22T14:02Z",
    "contains": [
-    446,
-    443,
-    444,
-    447,
-    448
+    455,
+    458,
+    453,
+    454,
+    456,
+    457,
+    450,
+    451,
+    452,
+    459
    ],
    "batch": 455,
-   "accuracy": null,
+   "accuracy": 459,
    "out": [
     {
      "n": 427,
@@ -51207,31 +51234,18 @@
     }
    ],
    "previous": {
-    "pr": 442,
-    "branch": "claude/package-20261220",
-    "head": "db433fb1",
-    "cut_utc": "2026-12-20T14:01Z",
+    "pr": 449,
+    "branch": "claude/package-20261221",
+    "head": "8d409fe6",
+    "cut_utc": "2026-12-21T14:06Z",
     "contains": [
-     426,
-     394,
-     395,
-     397,
-     398,
-     400,
-     404,
-     405,
-     406,
-     414,
-     416,
-     417,
-     420,
-     421,
-     422,
-     430,
-     431,
-     441
+     446,
+     443,
+     444,
+     447,
+     448
     ],
-    "merged_utc": "2026-12-20T15:30Z"
+    "merged_utc": "2026-12-21T15:16Z"
    },
    "released_1220": "#444 (hello@ as the public contact in every page footer and on the sourcing page) left the excluded list at 2026-12-20T22:20Z: gates 1 (19:27Z), 2 (19:42Z) and 5 (17:35:47Z) of ops/operator/sender-transition.md are recorded as passed (owner_decisions 2026-12-20T16:43Z). It goes into the next cut (queue task with the key package-444-hello-20261220). #445 (the privacy notice's removal address; the audit's branch claude/privacy-contact-hello) is released by the same gates (owner_decisions 2026-12-20T17:32Z) but STAYS ON THE EXCLUDED LIST so that no cut carries it: the supervising session merges it as its own pull request right after the package of 21 Dec, in the same publish. #445's head is 963d312c since 2026-12-20T22:24Z: one commit of the supervising session, in which the dated note in the page's source says 'the earlier Gmail address' instead of spelling it; the visible notice is unchanged, staged/privacy.html and _dist/privacy.html are byte-identical and node test.js passes 838 of 838. A 'hold 445' of the owner, or #445 closed by him, before the day block of 21 Dec stops the merge.",
    "released_1221": "#445 (the privacy notice's removal address) was merged by the supervising session as its own pull request at 2026-12-21T15:21Z, right after package #449 (15:16Z); both are live since 15:34Z. It leaves the excluded list. No 'hold 445' was on record (owner_decisions read at 15:11Z and 15:20Z).",
@@ -51458,7 +51472,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     455
+     460
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
