@@ -582,3 +582,18 @@ Reopened: in the diagram note, "You do not pay it twice if the hospital stay alr
 
 Reader: agent in cse_014eaiSdi7DEt7W751bcMDEh
 Corrections applied: claude/accuracy-20261222 f080cff, 2026-12-22, cse_014eaiSdi7DEt7W751bcMDEh
+
+## Reader check 2026-12-22
+
+Independent reader, branch claude/accuracy-20261222 at f080cff, read in /tmp/reader-does-medicare-pay-for-senior-care. quotecheck: 32 quotations, 32 found, 0 NEAR MATCH, 0 NOT FOUND; 4 short terms (0 not found); 25 cited pages, 0 unreadable. Source read today: Medicare.gov Skilled nursing facility care (https://www.medicare.gov/coverage/skilled-nursing-facility-snf-care, 200, redirects to /coverage/skilled-nursing-facility-care). The commit changes one diagram item (diagrams.py and _dist/guides/does-medicare-pay-for-senior-care/index.html agree; the diagram appears only on this page); no quotation and no link added or changed.
+
+- "Under Original Medicare, days 1–20 carry no daily coinsurance on a covered stay, but the Part A deductible of $1,736 may still apply for the benefit period ($1,776 in 2027)." / SNF care, Costs: "Days 1–20: You pay $0 each day after you pay the $1,736 deductible ($1,776 in 2027)." / Same scope (Original Medicare, covered SNF stay, 2026 with 2027 in brackets); figures match the page today. Wording unchanged except the period that ends it.
+- "You do not pay it twice: that deductible is not charged again if you already paid it for a hospital stay in the same benefit period." / SNF care, Costs: "You don't have to pay the Part A deductible for skilled nursing facility care if you already paid it for care you got in a hospital during the same benefit period." / Same scope: "that deductible" is the Part A deductible of the Original Medicare sentence before it, the condition (already paid for hospital care in the same benefit period) is now stated, and it no longer follows the Medicare Advantage clause, so it cannot be read as a rule about plan copayments. No quotation marks; paraphrase faithful.
+- "In a Medicare Advantage plan, Medicare.gov says, you may be charged copayments during the first 20 days, so check with the plan." / SNF care, Costs: "If you're in a Medicare Advantage Plan, you may be charged copayments during the first 20 days. Check with your plan for more information." / Same scope (Medicare Advantage members, days 1-20); "check with the plan" is limited to plan members in the same sentence.
+
+Quotations checked: 0 in the changed sentences (32/32 found page-wide). Claims scope-checked: 3. Scope defects: 0. Corrections required: 0.
+Reader: independent reader agent, 2026-12-22
+Corrections verified
+
+Reader: agent in cse_014eaiSdi7DEt7W751bcMDEh
+Corrections verified: 2026-12-22, agent in cse_014eaiSdi7DEt7W751bcMDEh (commits 5565066, e8283ba, f080cff)

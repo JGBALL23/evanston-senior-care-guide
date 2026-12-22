@@ -541,24 +541,6 @@
    "not_before_utc": "2026-12-23T21:00Z",
    "score": 9.0,
    "found_utc": "2026-12-21T21:03Z"
-  },
-  {
-   "id": "ACQ-1525",
-   "task": "Verify the corrections to does-medicare-pay-for-senior-care at claude/accuracy-20261222 commit f080cff (the sentences that commit changed) under the review rules",
-   "workstream": "search",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:does-medicare-pay-for-senior-care:f080cff",
-   "priority": 1,
-   "evidence": "claude/accuracy-20261222 commit f080cff (ACQ-1524 reopen)",
-   "expected_tour_acquisition_value": "quality gate before a live correction reaches Joseph",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (independent reader agent)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-22T17:06Z"
   }
  ],
  "completed": [
@@ -39883,6 +39865,30 @@
    },
    "done_utc": "2026-12-22T17:06Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1525",
+   "task": "Verify the corrections to does-medicare-pay-for-senior-care at claude/accuracy-20261222 commit f080cff (the sentences that commit changed) under the review rules",
+   "workstream": "search",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:does-medicare-pay-for-senior-care:f080cff",
+   "priority": 1,
+   "evidence": "claude/accuracy-20261222 commit f080cff (ACQ-1524 reopen)",
+   "expected_tour_acquisition_value": "quality gate before a live correction reaches Joseph",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-22T17:06Z",
+   "result": "Independent reader checked f080cff: all three diagram-note sentences same scope as Medicare.gov SNF Costs (Original Medicare days 1-20 and deductible; no second deductible in the same benefit period; Medicare Advantage copayments, check with the plan). Corrections verified. quotecheck 32/32, 25/25 sources. Review PR #462 against main opened from claude/accuracy-20261222 (commits 5565066, e8283ba, f080cff), tests unchanged.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "462"
+   },
+   "done_utc": "2026-12-22T17:08Z"
   }
  ],
  "blocked": [],
@@ -39893,7 +39899,7 @@
   "picked": "ACQ-1521 done (PR #461), ACQ-848 done (verified, slots already filled), ACQ-1509 done (post_text P-MC-EV-LAUNCH)",
   "why": "Worked: Elderwerks listing re-cut as PR #461 for the 23 Dec package; memory-care launch post ready; holiday slots verified; stopped: no-worthwhile-work; resume: 23 Dec town pages"
  },
- "last_verified_action": "ACQ-1524 done 2026-12-22T17:06Z: Independent reader checked e8283ba: the rewritten Original Medicare / Medicare Advantage sentence holds (same scope as Medicare.gov SNF Costs); the following '…",
+ "last_verified_action": "ACQ-1525 done 2026-12-22T17:08Z: Independent reader checked f080cff: all three diagram-note sentences same scope as Medicare.gov SNF Costs (Original Medicare days 1-20 and deductible; no secon…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -40968,18 +40974,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdi7DEt7W751bcMDEh",
-   "utc": "2026-12-22T17:06Z",
+   "utc": "2026-12-22T17:08Z",
    "since_utc": "2026-12-22T16:56Z",
    "stock_ready_start": 135,
    "deliverables": [
     "correction:claude/accuracy-20261222 5565066",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-    "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
+    "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
+    "pr:462"
    ],
    "time_s": {
-    "tasks": 646
+    "tasks": 747
    },
-   "mark_utc": "2026-12-22T17:06:46Z",
+   "mark_utc": "2026-12-22T17:08:27Z",
    "productive_min": 5
   },
   "monitor": {
@@ -51846,9 +51853,10 @@
      307,
      450,
      451,
-     459
+     459,
+     462
     ],
-    "owner_open": 9,
+    "owner_open": 10,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-22T00:57Z",
     "last_plan_result": "22 Dec 01:0xZ: main still da6ff65 (last merge #445, 21 Dec 15:21Z), same tree as the last clean crawl; #450/#451 in pipeline; no new defect evidence. Clean result.",
