@@ -9,7 +9,7 @@ anyone's post, or anything personal. This repository is public.
 When a draft is written for a topic, move it to **Done** with the date.
 
 ## Open
-(none yet: the ESCG worker adds topics here with evidence)
+- My parent is on kidney dialysis (or about to start it): can they live in an Illinois assisted living or memory care community near Evanston, or does it have to be a nursing home, and how do they get to dialysis three times a week and what does Medicare pay for (treatments, rides)? Evidence: question families asked in public, national family-caregiver forum, 2026-12-22; search-presence gap, search engine results, 2026-12-22 (results for the family's question show other states' and providers' nursing-home pages, no Illinois or North Shore page answers it). Not covered by: heart-failure-assisted-living-or-nursing-home-illinois. Added by the ESCG worker 2026-12-22.
 
 ## Done
 - Is there memory care in Evanston, and how do we check a place and pay for it? Evidence: Search Console queries for this site ('memory care evanston il', 'dementia care evanston il', 'alzheimer's care evanston il' and variants: about 80 impressions in 28 days at positions 68 to 90, no click), read 2026-12-21. Built by the ESCG worker 2026-12-22 as memory-care-evanston (cse_014eaiSdcfnUgVaqhobAmiY4).
