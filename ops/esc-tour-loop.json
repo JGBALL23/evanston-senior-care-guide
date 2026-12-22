@@ -41364,9 +41364,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSavYVP7b6hd6NecMZc",
-   "utc": "2026-12-22T22:12Z",
+   "utc": "2026-12-22T22:15Z",
    "since_utc": "2026-12-22T22:12Z",
-   "stock_ready_start": 91
+   "stock_ready_start": 91,
+   "current": {
+    "what": "plan:build",
+    "since_utc": "2026-12-22T22:15Z"
+   },
+   "time_s": {
+    "planning": 218
+   },
+   "mark_utc": "2026-12-22T22:15:38Z"
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
@@ -52353,10 +52361,10 @@
     ],
     "owner_open": 8,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-22T03:12Z",
-    "last_plan_result": "Ledger TOWN-PAGES next step: Des Plaines from the 21 Dec source pack; owner's three-guides-a-day limit used for 21 Dec Chicago, so queued ACQ-1510 with not_before 22 Dec 13:15Z (after the 06:00 Chicago slot and the drafts window). No other build candidate: Winnetka source refused (403); home-care s…",
+    "last_planned_utc": "2026-12-22T22:15Z",
+    "last_plan_result": "22 Dec 22:5xZ: candidates read: next town page (TOWN-PAGES) - Glencoe/Winnetka/Kenilworth sources still walled (newtriertownship.com, villageofglencoe.org 403 per 21:2xZ); Edgewater is the one remaining readable candidate, but 13 suburb pages beyond Evanston are live with no visit yet and the first…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSdr2DMeNyYujC92gS2"
+    "last_plan_run": "cse_014eaiSavYVP7b6hd6NecMZc"
    },
    {
     "id": "publish",
@@ -52436,9 +52444,9 @@
     ],
     "owner_open": 10,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-22T00:57Z",
-    "last_plan_result": "22 Dec 01:0xZ: main still da6ff65 (last merge #445, 21 Dec 15:21Z), same tree as the last clean crawl; #450/#451 in pipeline; no new defect evidence. Clean result.",
-    "last_plan_run": "cse_014eaiScBWBJ6uvWwUKZvcSE"
+    "last_planned_utc": "2026-12-22T22:15Z",
+    "last_plan_result": "22 Dec 22:4xZ: crawl of the live site: 143 sitemap URLs all 200, 19 further internal links/assets all 200; on a clone of main check-guides.js 11125/11125, test.js 838/838, check-mobile-nav exit 0. Outbound links of the five town pages merged today (#460): 46 links, only non-200s are font preconnect…",
+    "last_plan_run": "cse_014eaiSavYVP7b6hd6NecMZc"
    },
    {
     "id": "conversion",
@@ -52933,6 +52941,8 @@
    }
   ],
   "log": [
+   "2026-12-22T22:15Z build +0: 22 Dec 22:5xZ: candidates read: next town page (TOWN-PAGES) - Glencoe/Winnetka/Kenilworth sources still walled (newtriertownship.com, villageofglencoe.org 403 …",
+   "2026-12-22T22:15Z technical +0: 22 Dec 22:4xZ: crawl of the live site: 143 sitemap URLs all 200, 19 further internal links/assets all 200; on a clone of main check-guides.js 11125/11125, test…",
    "2026-12-22T21:42Z search +0: 22 Dec 21:5xZ: fire payload again carries the 16 Dec Search Console read (16 Nov-13 Dec), older than the 19 Dec read on file; no new query or page data; #463/#…",
    "2026-12-22T21:42Z distribution +0: 22 Dec 21:5xZ: checked for new evidence since the 21:16Z pass: Gmail inbox newest inbound 18:22Z (already counted), no tour request; main unchanged since the 1…",
    "2026-12-22T21:16Z partnerships +0: 22 Dec 21:2xZ: since the 20:46Z pass no new organisation reply (newest inbound 18:22Z, holds a prepared step); one bounce at 18:20Z already in the record; #466…",
@@ -52970,9 +52980,7 @@
    "2026-12-21T23:13Z distribution +0: Second by outcomes (27 FB visitors in 28 days). Sweep channel-yield this session: hol-wil-1221 best (4 arrivals day one, +48h read 23 Dec); posting cap and the…",
    "2026-12-21T23:13Z partnerships +0: Ranked first by 28-day outcomes (47 org replies). Map ACT items D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry are all already worked …",
    "2026-12-21T22:31Z partnerships +0: 21 Dec 22:35Z: 33 answering organisations checked against growth.json ready: 18 of 22 open answerers hold a prepared step (nfa-0101..0119 from 29 Dec, PJ14/PJ3…",
-   "2026-12-21T22:31Z distribution +0: 21 Dec 22:35Z: groups within reach (state.json venues, 12 Dec browser scan, 3 web searches today): every postable group of size is posted to or waits on one ow…",
-   "2026-12-21T21:58Z publish +0: 21 Dec 22:10Z: drafts vs main slugs: one drafts-only page, licensed-assisted-living-near-evanston-idph-list (packet verdict publish-ready), already in open Pub…",
-   "2026-12-21T21:58Z demand +0: 21 Dec 22:10Z: DEMAND.md Open empty on drafts; Search Console rows of the Make read (period 16 Nov-13 Dec, on file as gsc-2026-12-16-make.md) checked against d…"
+   "2026-12-21T22:31Z distribution +0: 21 Dec 22:35Z: groups within reach (state.json venues, 12 Dec browser scan, 3 web searches today): every postable group of size is posted to or waits on one ow…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
