@@ -19285,7 +19285,7 @@
    "type": "post_text",
    "action_id": "P-TUE-GVNB-1222",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "venue": "Glenview - Northbrook Neighbors (group:148056482809454)",
    "form": "local ad (Tuesday slot)",
    "not_before_utc": "2026-12-22T13:00Z",
@@ -19304,12 +19304,14 @@
    "skip_if": "Only if: the rules read that day no longer let a home-based business give its city in place of an address and phone (rule 1 on 22 Dec 00:15Z: \"Ads should include full contact information (address, phone, etc). For home based businesses, include city.\"; rule 5: the body shows the business is local, which \"might include city, phone, address\"); or a post of his is pending there; or he already placed a local ad there this Tuesday. The guide is home-based with no premises: its city and its email are its contact information, and the admins decide. (Clarified by the owner's audit session, 22 Dec 00:32Z: the first wording could be read as a reason not to submit at all.)",
    "source": "task ACQ-1500, ESCG worker cse_014eaiSdcfnUgVaqhobAmiY4, 2026-12-22",
    "text": "TUESDAY LOCAL AD (a free resource, nothing for sale)\n\nWorried about a parent after a holiday visit? Free \"who to call\" pages for Glenview and Northbrook.\n\nEach page lists the offices to call first and how to reach them: where to start, what to do if a parent may be unsafe, who helps a parent keep living at home, and where to ask about money questions. A third page covers next steps if you noticed changes in a parent over the holidays.\n\nWho we are: Evanston Senior Care Guide, Evanston, IL. A free guide for North Shore families, with pages for Glenview and Northbrook. No sign-up and nothing to buy. Email: hello@evanstonseniorcareguide.com\n\nI run Evanston Senior Care Guide, an independent educational resource; it currently receives no referral fees or commissions.\n\nGlenview: https://evanstonseniorcareguide.com/guides/glenview-who-to-call/?ref=tue-gvnb-1222\nNorthbrook: https://evanstonseniorcareguide.com/guides/northbrook-who-to-call/?ref=tue-gvnb-1222\nNoticed changes over the holidays? https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=tue-gvnb-1222",
-   "created_utc": "2026-12-22T00:27Z"
+   "created_utc": "2026-12-22T00:27Z",
+   "shipped_utc": "2026-12-22T15:21Z",
+   "shipped_note": "submitted as written; PENDING with the admins; the group then showed a participation review with questions, not answered (owner's rule); see ops/state.json posts"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/admin-email-seven-towns-group-2026-12-22.md",
    "created_utc": "2026-12-22T00:3xZ",
    "source": "task ACQ-1502, ESCG worker cse_014eaiSdcfnUgVaqhobAmiY4, 2026-12-22",
@@ -19326,12 +19328,14 @@
    "subject": "Asking before I post: free \"who to call\" pages for older parents",
    "page": "/guides/glenview-who-to-call/",
    "note": "Four who-to-call pages live (curl 22 Dec, 200). disclosure_check --kind email PASS. Address not written here.",
-   "chars": 969
+   "chars": 969,
+   "shipped_utc": "2026-12-22T15:36Z",
+   "shipped_note": "sent as written from the Gmail address to the address rule 3 of the group prints (read that hour; not written down)"
   },
   {
    "type": "form_listing",
    "for": "operator",
-   "status": "ready",
+   "status": "hold",
    "file": "ops/proposals/findhelp-suggest-program-2026-12-22.md",
    "created_utc": "2026-12-22T00:3xZ",
    "source": "task ACQ-1502, ESCG worker cse_014eaiSdcfnUgVaqhobAmiY4, 2026-12-22",
@@ -19345,7 +19349,8 @@
    "credibility": false,
    "note": "A listing, not a message: the default line stands in the description. Skip on any account, terms, phone/address requirement or nonprofit certification.",
    "text": "Provider Name: Evanston Senior Care Guide\nProgram Name: Who to call: older adults and their families in Evanston and the North Shore (free information)\nState Program Serves: Illinois\nPhone: (leave empty: the guide has no phone line)\nWebsite: https://evanstonseniorcareguide.com/guides/?ref=fm-1222f01\n\nDescription (if a later step asks for one):\nA free website for families of older adults in Evanston and nearby North Shore towns. Town \"who to call\" pages list the village, township and state offices to call first (with each office's own page linked), what to do if an older adult may be unsafe, and where to ask about money and benefits. It also has a printable checklist for visiting senior living and a page that compares ways to pay for care. Information and navigation only: no services are provided, nothing is sold and no sign-up is needed. Not a nonprofit. Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.\nWho it serves: adult children and other family caregivers of older adults; older adults.\nCost: free.\nContact: hello@evanstonseniorcareguide.com\n",
-   "worker_note": "22 Dec 2026 01:50Z (cse_014eaiSeHhYcwQ23RrVshVJk): findhelp's program-criteria page, read today, lists only 'A needs-based social care program' and 'A direct service, providing services directly to the person in need'; this text says 'no services are provided', so a decline is the expected answer. Still one free attempt as released; record the answer under DIRECTORIES. The route that can work is item fm-1222e01 (Endeavor's own findhelp site)."
+   "worker_note": "22 Dec 2026 01:50Z (cse_014eaiSeHhYcwQ23RrVshVJk): findhelp's program-criteria page, read today, lists only 'A needs-based social care program' and 'A direct service, providing services directly to the person in need'; this text says 'no services are provided', so a decline is the expected answer. Still one free attempt as released; record the answer under DIRECTORIES. The route that can work is item fm-1222e01 (Endeavor's own findhelp site).",
+   "hold_reason": "22 Dec, read in the operator's browser: the Suggest a Program form carries a CAPTCHA; the operator never completes one (the owner's hands only; the audit's PLATFORM line of 22 Dec). Not attempted."
   },
   {
    "type": "post_text",
@@ -19366,7 +19371,7 @@
   {
    "type": "form_message",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/endeavor-chna-findhelp-2026-12-22.md",
    "created_utc": "2026-12-22T01:50Z",
    "source": "investigate new-distribution, ESCG worker cse_014eaiSeHhYcwQ23RrVshVJk, 2026-12-22",
@@ -19379,12 +19384,14 @@
    "weekend_ok": false,
    "credibility": false,
    "note": "One attempt: ask Endeavor to add the guide to its own findhelp site (findhelp.org's criteria exclude information-only resources; 'Customer Sites may add programs outside of this criteria'). Skip on any account, terms or login. northshore.org got a first email 21 Dec (different team): the operator decides the day. Ledger DIRECTORIES. disclosure_check --kind form PASS.",
-   "text_file_block": "the fenced block in the file"
+   "text_file_block": "the fenced block in the file",
+   "shipped_utc": "2026-12-22T15:39Z",
+   "shipped_note": "submitted once; Name: the owner's name (the form rule); the feedback field takes one line, so the text went as one paragraph; the sentence about Findhelp's criteria, the name of its Findhelp site and the P.S. were left out (the first two not matched by the operator's own read: findhelp.org refuses the shell and its suggest page does not print the criteria); the page answered 'Thank you!'"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/nm-community-affairs-findhelp-2026-12-22.md",
    "created_utc": "2026-12-22T02:0xZ",
    "source": "investigate new-distribution, ESCG worker cse_014eaiSeHhYcwQ23RrVshVJk (ledger DIRECTORIES)",
@@ -19405,7 +19412,9 @@
    "large_domain": "nm.org (one earlier first email 17 Dec, em-1216s01, Parkinson's care-partner group, other address)",
    "address_sha256": "bbb43b85d79fc8b0",
    "note": "Address printed on NM's CHNA page (curl 22 Dec 2026); disclosure_check PASS; similarity_guard ok with fm-1222e01. Operator: run the usual Gmail in:sent check for the address before sending.",
-   "chars": 1172
+   "chars": 1172,
+   "shipped_utc": "2026-12-22T15:34Z",
+   "shipped_note": "sent as written from the Gmail address; the two statements about the report matched by the operator's own fetch"
   },
   {
    "type": "email_draft",
