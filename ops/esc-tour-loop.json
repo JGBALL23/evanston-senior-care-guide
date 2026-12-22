@@ -39730,10 +39730,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-22T14:03Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (fire payload: Search Console read of 16 Dec)",
-  "picked": "ACQ-1517 done, ACQ-1518 done, ACQ-1519 done, ACQ-1520 waiting_on_data",
-  "why": "Worked: package #460 cut (6 guides, 1 accuracy fix #459 verified); last two investigation areas looked at; stopped: no-worthwhile-work; resume: #460 merged and live (ACQ-1520 at 16:30Z)"
+  "utc": "2026-12-22T14:30Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (GSC read of 16 Dec, older than the 19 Dec read on file)",
+  "picked": "ACQ-1399 waiting_on_data (new evidence; build 23 Dec)",
+  "why": "Worked: ACQ-1399 caregiver-support page unblocked (library and Alzheimer's Association schedules read), seekers lab look; stopped: no-worthwhile-work; resume: #460 live about 16:30Z for ACQ-1520"
  },
  "last_verified_action": "ACQ-1519 done 2026-12-22T14:01Z: Package PR #460 (claude/package-20261222, head c94eff1c, cut from main da6ff65): #455 (memory-care-evanston), #458 with #453 #454 #456 #457 (five town who-to-c…",
  "last_stop": {
@@ -40811,24 +40811,162 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbG4joHG1iC5n5GRka",
-   "utc": "2026-12-22T14:30Z",
-   "since_utc": "2026-12-22T14:26Z",
-   "stock_ready_start": 138,
-   "time_s": {
-    "tasks": 165,
-    "lab": 70
-   },
-   "mark_utc": "2026-12-22T14:29:55Z",
-   "productive_min": 1,
-   "deliverables": [
-    "lab:seekers built task:ACQ-1399"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbG4joHG1iC5n5GRka",
+    "start_utc": "2026-12-22T14:26Z",
+    "end_utc": "2026-12-22T14:30Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (GSC read of 16 Dec, older than the 19 Dec read on file)",
+    "time_by_kind": {
+     "tasks": 3,
+     "lab": 1,
+     "close": 1
+    },
+    "helper": {
+     "calls": 21,
+     "chars": 108020,
+     "status_calls": 1,
+     "status_chars": 54634,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 1
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 31 the": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep"
+     ],
+     "annex_chars": 5857
+    },
+    "outcome": "Worked: ACQ-1399 caregiver-support page unblocked (library and Alzheimer's Association schedules read), seekers lab look; stopped: no-worthwhile-work; resume: #460 live about 16:30Z for ACQ-1520",
+    "done": 0,
+    "changed": 2,
+    "tasks": "ACQ-1399 waiting_on_data (new evidence; build 23 Dec)",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-22T15:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 1.6,
+    "budget_used_hours_7d": 15.9,
+    "productive_min": 1,
+    "deliverables": [
+     "lab:seekers built task:ACQ-1399"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "What holds the business back (constraint, 22 Dec): too few families at a decision reach the guide; 98 qualified visitors in 28 days, 6 tour-form views, 0 inquiries. The plays that reach deciding families wait on the owner (lines A, C, D, E, F, the way of earning, paid local search). Worker-executable plays: EMAIL-VERIFY-LINE needs the five town pages of package #460 live (merge about 15:10Z, publish about 16:27Z); TOWN-PAGES next slot 23 Dec 06:00 Chicago (three new-guide slots of 22 Dec used); HOME-CARE-STATE-LIST waits for IDPH after 1 Jan. This session moved EASIER-LOCAL-SEARCHES: found the library calendar's new address and the Alzheimer's Association finder, so the caregiver-support pa…",
+     "open": {
+      "play": {
+       "basis": "external-event",
+       "why": "EMAIL-VERIFY-LINE's next step (ACQ-1520) needs the five town pages of #460 to answer 200 live; merge by the supervising session about 15:10Z, publish about 16:27Z. TOWN-PAGES has no new-guide slot left on 22 Dec Chicago…"
+      },
+      "operator stock": {
+       "basis": "external-event",
+       "why": "The 31 short items for 24 Dec are best filled by ACQ-1520's verify-our-line emails to the organisations the five new town pages name (about 4 in 10 answer, the frame behind both live placements) against about one visito…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "The seekers lens was looked at properly today and moved ACQ-1399; the next lens (partners) was looked at in the last days and its evidence has not changed; a second look now would repeat records rather than find familie…"
+      },
+      "planning": {
+       "basis": "low-value",
+       "why": "Every lane was planned within the last 14 hours (search and distribution at 13:33Z); its tasks wait on merges and slots, not on missing tasks. New candidates without new evidence would be padding the queue."
+      },
+      "sweep angles": {
+       "basis": "low-value",
+       "why": "demand-questions feeds new guide topics; the day's three new-guide slots are used and DEMAND.md holds open topics for the drafts routine. More topics add potential, not progress, under the constraint."
+      },
+      "backlog discovery": {
+       "basis": "external-event",
+       "why": "Covered by the lab look of this session; the work it found (ACQ-1399 b, ACQ-1520, ACQ-1509) is queued and dated to the merge and to 23 Dec, when the next session takes it."
+      }
+     },
+     "constraint": {
+      "ten_times": "Per attempt, verify-our-line emails bring the most (about 4 in 10 answer; both live placements). Ten times as many needs ten times as many organisations with a line on a live page: town pages and record pages. New town pages are held by the three-guides-a-day limit the owner agreed; record pages (line D) are held by t…",
+      "next_best": "Writing first emails for congregations or civic clubs dated 24 Dec: about one visitor per 50-100 sends and Christmas Eve readership; worse than the verify-line emails available two hours later for the same day.",
+      "worthwhile_when": "#460 merged and the five town pages answering 200 (about 16:30Z); #455 live (ACQ-1509 post); 23 Dec 06:00 Chicago new-guide slots (ACQ-1399 b, Deerfield page); an owner answer on lines A, C, D, E, F; the Search Console read of 23 Dec."
+     }
+    },
+    "considered": "ACQ-1399 recheck: new sources found, re-dated to 23 Dec for the new-guide slot; lens seekers: looked, moved ACQ-1399; ACQ-1520 and ACQ-1509: wait for #460 and #455 live; plan: all lanes planned within 14 h; sweep demand-questions: skipped, guide slots used; stock: filled by ACQ-1520 after the merge; owner lines A, C, D, E, F, MODEL, PAID-LOCAL-SEARCH waiting on Joseph",
+    "resume_when": "#460 merged and the five town pages live (about 16:30Z) for ACQ-1520",
+    "sweep_due_left": [
+     "demand-questions"
+    ],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-22T14:30Z",
+      "run": "cse_014eaiSbG4joHG1iC5n5GRka",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "seekers",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "partners"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 138,
+     "ready_end": 138,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-1399"
+     ]
+    },
+    "next_work": [
+     "play: EMAIL-VERIFY-LINE, next step: When #458 merges (it publishes Niles, Park Ridge, Des Plaines, Highland Park and Lake Forest): new organisations not yet written to include the City of Des Plaines Polic…",
+     "play: TOWN-PAGES, next step: 22 Dec Chicago's three new-guide slots are used (Des Plaines, Highland Park, Lake Forest). From 23 Dec 06:00 Chicago: Deerfield (West Deerfield and Moraine pages already…",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "operator stock: short by 31 (first day to fill: 2026-12-24)",
+     "project discovery: lens partners",
+     "planning: build, publish, demand, search",
+     "sweep angles: demand-questions",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeVDarDwgGDU12NpTm",
     "start_utc": "2026-12-22T13:11Z",
@@ -51025,142 +51163,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdXErLDMmfRRrHcWJK",
-    "start_utc": "2026-12-19T17:41Z",
-    "end_utc": "2026-12-19T17:45Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (payload: Search Console read of 16 Dec, already recorded)",
-    "time_by_kind": {
-     "lab: nothing found": 4,
-     "planning": 0,
-     "close": 1
-    },
-    "helper": {
-     "calls": 22,
-     "chars": 67126,
-     "status_calls": 0,
-     "status_chars": 0,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 2
-    },
-    "refused_by": {
-     "close: OPERATOR STOCK is short by 44 the": 2
-    },
-    "procedure": {
-     "core": "4",
-     "annexes": [
-      "keep"
-     ],
-     "annex_chars": 5857
-    },
-    "outcome": "Worked: lab look on competitors (placement advisors), owner decision recorded privately, two lanes planned +0; stopped: no-worthwhile-work; resume: 18:55Z sweep or #426 merge",
-    "done": 0,
-    "changed": 4,
-    "tasks": "none worked; ACQ-848, ACQ-1009, ACQ-1390 still waiting (#426 open)",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-19T18:55Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 2.3,
-    "budget_used_hours_7d": 18.3,
-    "productive_min": 2,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "class": "searched-nothing",
-    "stop": {
-     "reconsidered": "the business's binding constraint is unchanged since this morning: about 3 qualified visits a day, 0 tour requests, and almost no outside links to the local-intent pages (ledger LOCAL-INTENT). Every approach in the ledger was read: the running ones (ANSWER-TO-PLACEMENT, TOWN-PAGES, DISCHARGE, DIRECTORIES, ANSWER-ENGINES, TOUR-ASK, PRINTABLES, PEOPLE-WHOSE-WORK-MOVES, FAMILIES-FAR-AWAY) all have dated reads (23, 24, 26, 30 Dec) or wait for the re-cut row #426 to merge; the needs-owner ones (MODEL, COMMUNITY-NAME, LOCAL-PRESS, NEXTDOOR, OTHER-LANGUAGES) wait for Joseph; GEOGRAPHY waits for the 23 and 30 Dec Search Console reads. This session did a real outside look (lens competitors: placemen…",
-     "open": {
-      "operator stock": {
-       "basis": "low-value",
-       "why": "21 and 22 Dec are full (50 each); 23 Dec has 6. Every class in STATUS.stock.used_up gave nothing between 13 and 18 Dec, the email approach is recorded failed-hypothesis (EMAIL-OFFER, about one visit per 50-100 sends) an…"
-      },
-      "project discovery": {
-       "basis": "owner-approval",
-       "why": "The lab look of this session (competitors) found one candidate that needs Joseph (a family page on how free placement services are paid; it touches how the guide may earn) and two already running or needing his fee and …"
-      },
-      "planning": {
-       "basis": "needs-evidence",
-       "why": "All eight lanes were planned at 16:22-16:24Z today; this session planned partnerships and distribution again (+0 each). The evidence the lanes name (Search Console read of 16 Dec, scoreboard, map items) has not changed …"
-      },
-      "backlog discovery": {
-       "basis": "needs-evidence",
-       "why": "The fallback avenues and 991 frontier questions are explored; the frontier is not due and holds no open question; new evidence (a read, a reply, a merge of #426) is what reopens them."
-      }
-     }
-    },
-    "considered": "event waits: #424 merged but the re-cut row #426 is open, so ACQ-1390 stays waiting; ACQ-848 and ACQ-1009 wait on the supervising session and the package. Plan: partnerships +0, distribution +0 (same evidence as the 16:24 pass). Lab lens competitors: outside look done, one owner decision (private table row of 19 Dec). Stock: not screened (all classes used up 13-18 Dec, no reopen condition). Frontier not due. Package done today.",
-    "resume_when": "the sweep angle search-console at 18:55Z, a merge of #426, a new Search Console read, or the owner's answer on the private-table decisions",
-    "sweep_due_left": [],
-    "sessions_24h": 28,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-19T17:45Z",
-      "run": "cse_014eaiSdXErLDMmfRRrHcWJK",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "competitors",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "objectives"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 106,
-     "ready_end": 106,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 3,
-     "empty_minutes": 3,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "operator stock: short by 44 (first day to fill: 2026-12-23)",
-     "project discovery: lens objectives",
-     "planning: build, publish, demand, search",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-22T14:03Z",
+   "written_utc": "2026-12-22T14:30Z",
    "eligible_now": 5,
    "next_due": [
-    {
-     "utc": "2026-12-22T15:00Z",
-     "what": "ACQ-1399"
-    },
     {
      "utc": "2026-12-22T15:00Z",
      "what": "project step"
@@ -51180,6 +51188,10 @@
     {
      "utc": "2026-12-22T18:27Z",
      "what": "sweep angle search-console"
+    },
+    {
+     "utc": "2026-12-22T20:57Z",
+     "what": "monitor"
     }
    ]
   },
@@ -78946,5 +78958,5 @@
   },
   "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026."
  },
- "next_discovery": "Next: the 14:00Z package cut (PRs #453-#458 chained, all reader-verified: merging #458 publishes five town pages); 23 Dec Search Console read; Deerfield town page from 23 Dec 06:00 Chicago; verify-line emails to ~8 new offices once #458 is live. Waiting on Joseph: lines C, D, E, F, MODEL, the five larger Facebook groups."
+ "next_discovery": "Next: when #460 is live (about 16:30Z) ACQ-1520 writes verify-our-line emails for the five new town pages, dated for 24 Dec first; when #455 is live ACQ-1509 the memory-care post; 23 Dec from 12:30Z ACQ-1399 (b) builds the caregiver-support page from the library and Alzheimer's Association listings. Waiting on Joseph: lines A, C, D, E, F, the way of earning, paid local search."
 }
