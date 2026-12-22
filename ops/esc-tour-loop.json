@@ -40823,18 +40823,19 @@
    "utc": "2026-12-22T15:31Z",
    "since_utc": "2026-12-22T15:26Z",
    "stock_ready_start": 138,
-   "productive_min": 4,
+   "productive_min": 5,
    "deliverables": [
     "project:PJ12 investigate",
     "stock:verify-our-line +1 (ready 139 of 150)",
-    "email_draft:ops/proposals/verify-west-deerfield-2026-12-22.md"
+    "email_draft:ops/proposals/verify-west-deerfield-2026-12-22.md",
+    "project:PJ03 execute"
    ],
    "time_s": {
-    "projects": 118,
+    "projects": 160,
     "stock": 158,
     "tasks": 37
    },
-   "mark_utc": "2026-12-22T15:31:13Z",
+   "mark_utc": "2026-12-22T15:31:55Z",
    "stock_ready_last": 139
   },
   "monitor": {
@@ -71101,7 +71102,7 @@
     "metric": "Genuine visitors per post by ref tag, checklist opens and tour-form views from them; posts removed or declined.",
     "why": "Scoreboard 23-26 Nov 2026: Facebook brought 16 of 25 genuine visitors; no other channel has produced a measured visitor. Frontier F05 left it on watch for operator supply.",
     "plan": "1 Investigate: which group posts brought visitors (ref tags), what each group's rules allow, which questions families ask there. 2 Strategy: a four-week calendar per town of genuinely useful posts answering real questions, each pointing to one sourced guide, within group rules. 3 Build: the post texts as prepared items for the outreach operator. 4 Execute only through the operator; measure each post; drop what does not work.",
-    "next_step": "fb-lf-1215 +48 h read at 2026-12-22T15:37Z (tagged visits, onward steps); then the supervising session's decision on posts after 18 Dec (ACQ-848), which should first check whether hol-nsh-1218b was ever approved in the group",
+    "next_step": "hol-wil-1221 +48 h read at 23 Dec 16:07Z and tue-gvnb-1222 +48 h read at 24 Dec (tagged landings, onward steps; Netlify site e25a95a5-7a87-4d1c-bae7-8c35d496dded); the decision on posts after 18 Dec stays with the supervising session (ACQ-848)",
     "kill_when": "Four weeks of calendar with fewer than 10 genuine visitors in total, or group rules that forbid it.",
     "stage": "execute",
     "status": "waiting",
@@ -71227,10 +71228,16 @@
       "run": "cse_014eaiSavsLASkaHQjPhUFp7",
       "result": "hol-nsh-1218b +48 h read, 20 Dec 2026 22:1xZ (worker cse_014eaiSavsLASkaHQjPhUFp7). The post was submitted 18 Dec 15:55Z in the North Shore group and waited for admin approval (state.json); its first comment with the link also waited. Host totals (Netlify get-topk, browser class, urls_with_query, 19 Dec 22:10Z-20 Dec 22:10Z, the 24 hours the host keeps): no request carrying hol-nsh-1218b among the top 100 addresses (the list reaches down to count 2, so a single request would not show); no landed beacon with that tag. The first 24 hours (18-19 Dec) were not kept by this session: unknown, not 0. Reading: 0 to 1 tagged visits in the last 24 hours, no onward step seen; whether the post or its link comment was ever approved is not in the records. Compare: fb-lf-1215 (posted live 20 Dec 15:37Z) 3 tagged landings in about 5 hours. The decision on posts after 18 Dec stays with the supervising session (ACQ-848).",
       "stage": "execute"
+     },
+     {
+      "utc": "2026-12-22T15:31Z",
+      "run": "cse_014eaiSdrLJpFidyULufmuAQ",
+      "result": "fb-lf-1215 +48 h read, 22 Dec 2026 15:3xZ (cse_014eaiSdrLJpFidyULufmuAQ). Netlify observability (site e25a95a5-..., the only window the host keeps: 21 Dec 15:31Z to 22 Dec 15:31Z): requests to the home page with ?ref=fb-lf-1215 or to the landed beacon tagged fb-lf-1215: 1 in all, a link preview, 0 browser. The first 24 hours are no longer kept; the 20 Dec read (cse_014eaiSavsLASkaHQjPhUFp7) saw 3 landed beacons in the first ~5 hours. FACT: about 3 tagged landings in 48 hours, all on day one; onward steps (assessment, tour form) by this tag not seen in what is kept. Beside it, the same window shows today's Glenview - Northbrook ad (tue-gvnb-1222, FB-LINK-POSTS next step) bringing about 5 browser page requests on three pages (northbrook and glenview who-to-call, holiday-visit guide), several with fbclid: read it at +48 h. Note for later reads: the Netlify site ID is e25a95a5-7a87-4d1c-bae7-8c35d496dded (the domain as siteId returns empty lists, which is what the 20 Dec 16:12Z step met).",
+      "stage": "execute"
      }
     ],
-    "not_before_utc": "2026-12-22T15:37Z",
-    "updated_utc": "2026-12-20T22:10Z"
+    "not_before_utc": "2026-12-23T16:07Z",
+    "updated_utc": "2026-12-22T15:31Z"
    },
    {
     "id": "PJ04",
