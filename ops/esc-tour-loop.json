@@ -543,6 +543,25 @@
    "not_before_utc": "2026-12-23T21:00Z",
    "score": 9.0,
    "found_utc": "2026-12-21T21:03Z"
+  },
+  {
+   "id": "ACQ-1537",
+   "task": "Resource-share to senior-building service coordinators near Evanston: using HUD's public multifamily data (Section 202 and other elderly-designated assisted properties) and the Housing Authority of Cook County's own pages, list the subsidized senior apartment buildings in Evanston, Skokie, Wilmette, Lincolnwood, Morton Grove, Niles and Rogers Park/West Ridge; for each, find whether its owner or management company publishes a general address for resident services; drop those already contacted (growth.json, state.json domain hashes, Gmail in:sent); for each that remains, write one short resource-share email in the frame that drew the 22 Dec yes (the guide's local who-to-call page plus the Community Care, Supportive Living and Benefit Access pages, each with a tag), dated for STATUS.stock.fill_first, as operator stock with an ops/proposals file. Verdict DROP with reasons for any building without a general address.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partnerships:senior-building-coordinators-resource-share",
+   "priority": 2,
+   "evidence": "Gmail 22 Dec 2026 14:46Z: a public housing senior-services office answered the 17 Dec question email (em-1217a03) by inviting resources 'to be shared with the Resident Services Coordination staff' (cloud.json outreach_watch, hash 9291069787d1); the class 'senior apartments and resident services' was marked used up on 13 Dec with nothing back, so this is new evidence for the class with a different frame (resource share, not question).",
+   "expected_tour_acquisition_value": "service coordinators in 62-and-over buildings meet residents and families exactly when living alone stops working; a page they pass on is a placement where deciding families look (constraint plays ANSWER-TO-PLACEMENT, EMAIL-VERIFY-LINE)",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "every building in the seven areas has a verdict (ACT with a prepared stock email, or DROP with the reason), and the class's stock items are in growth.json with an ops/proposals file",
+   "score": 4.5,
+   "status": "ready",
+   "found_utc": "2026-12-22T20:46Z"
   }
  ],
  "completed": [
@@ -41254,19 +41273,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbdqfcnxitTR3vQ16g",
-   "utc": "2026-12-22T20:45Z",
+   "utc": "2026-12-22T20:46Z",
    "since_utc": "2026-12-22T20:41Z",
    "stock_ready_start": 89,
    "time_s": {
     "monitor": 165,
-    "tasks": 59
+    "tasks": 59,
+    "planning": 105
    },
-   "mark_utc": "2026-12-22T20:44:44Z",
+   "mark_utc": "2026-12-22T20:46:29Z",
    "deliverables": [
     "verification:PR #460",
     "verdict:PR #427",
     "verdict:PR #428"
-   ]
+   ],
+   "current": {
+    "what": "plan:distribution",
+    "since_utc": "2026-12-22T20:46Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
@@ -52299,9 +52323,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-22T20:06Z",
-    "last_plan_result": "22 Dec 20:06Z: the only new local asset since 17:58Z is the caregiver-groups page, on a review branch, not live: a post for it waits until it is on main (a post linking a 404 fails). Stock and class pools unchanged since the 17:58Z pass; nothing new passes the gate.",
-    "last_plan_run": "cse_014eaiScMnZ2KEmk83YatmhA"
+    "last_planned_utc": "2026-12-22T20:46Z",
+    "last_plan_result": "Distribution: town-group posts stocked day by day to 5 Jan by the operator (ledger FB-LINK-POSTS), the holiday-post +48h read is queued for 23 Dec 21:00Z (ACQ-1494), and no new post outlet or measured result since 16:35Z. No candidate passed: a further post text now would add to a full outlet.",
+    "last_plan_run": "cse_014eaiSbdqfcnxitTR3vQ16g"
    },
    {
     "id": "partnerships",
@@ -52318,9 +52342,9 @@
     ],
     "owner_open": 4,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-22T18:57Z",
-    "last_plan_result": "22 Dec 19:1xZ: opportunity_map has no open item; the 8 ACT items (weak ties, estate sales, home health, Stephen ministry and others) date from 3-4 Dec with their handoffs already prepared; no new reply, placement or map evidence since the 01:29Z pass; nothing passes gate (1)",
-    "last_plan_run": "cse_014eaiSbuyHFrjaKA62QLVNC"
+    "last_planned_utc": "2026-12-22T20:46Z",
+    "last_plan_result": "Looked at the four ACT map items (all worked or waiting their read), the stock used_up list and today's replies: the public housing senior-services yes of 22 Dec is new evidence for the senior-building class with a resource-share frame; 1 task (ACQ-1537). Nothing else passed: other ACT classes have…",
+    "last_plan_run": "cse_014eaiSbdqfcnxitTR3vQ16g"
    }
   ],
   "outcomes": [
@@ -52763,6 +52787,8 @@
    }
   ],
   "log": [
+   "2026-12-22T20:46Z distribution +0: Distribution: town-group posts stocked day by day to 5 Jan by the operator (ledger FB-LINK-POSTS), the holiday-post +48h read is queued for 23 Dec 21:00Z (ACQ-…",
+   "2026-12-22T20:46Z partnerships +1: Looked at the four ACT map items (all worked or waiting their read), the stock used_up list and today's replies: the public housing senior-services yes of 22 D…",
    "2026-12-22T20:06Z distribution +0: 22 Dec 20:06Z: the only new local asset since 17:58Z is the caregiver-groups page, on a review branch, not live: a post for it waits until it is on main (a pos…",
    "2026-12-22T20:06Z search +0: 22 Dec 20:06Z: fire payload again carries the 16 Dec Search Console read (period 16 Nov-13 Dec), older than the 19 Dec read on file; no new query since the 17:…",
    "2026-12-22T18:57Z partnerships +0: 22 Dec 19:1xZ: opportunity_map has no open item; the 8 ACT items (weak ties, estate sales, home health, Stephen ministry and others) date from 3-4 Dec with the…",
@@ -52800,9 +52826,7 @@
    "2026-12-21T21:31Z search +0: 21 Dec 21:3xZ: no Search Console read newer than 19/20 Dec; the fire payload is the 16 Dec Make read worked at 16:32Z, 17:38Z and 18:58Z today. Local-search ex…",
    "2026-12-21T21:31Z distribution +0: 21 Dec 21:3xZ: no new evidence since the 21:03Z pass: Gmail newest inbound 18:46Z (already counted), no tour request; post hol-wil-1221 read is due at +48h (AC…",
    "2026-12-21T21:03Z partnerships +0: 21 Dec 21:4xZ: new since 19:28Z: two org replies after the 19:4x pass: the insurance regulator's PDF request (reply_draft with the PDF already prepared at 18:3…",
-   "2026-12-21T21:03Z distribution +1: 21 Dec 21:4xZ: new evidence since the 19:28Z pass is this session's Netlify read: holiday post hol-wil-1221 (Wilmette) brought 4 distinct Facebook click ids on…",
-   "2026-12-21T20:28Z technical +0: Main unchanged since the clean crawl of session cse_014eaiSerocUiJQR9HBBrGMt (main da6ff65, last merge #445 at 15:21Z); technical PRs #450/#451 already in the …",
-   "2026-12-21T20:28Z build +0: Checked every query group with 9+ impressions in the routine payload's Search Console read (16 Nov-13 Dec) against main's sitemap (137 URLs, main da6ff65): eac…"
+   "2026-12-21T21:03Z distribution +1: 21 Dec 21:4xZ: new evidence since the 19:28Z pass is this session's Netlify read: holiday post hol-wil-1221 (Wilmette) brought 4 distinct Facebook click ids on…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
