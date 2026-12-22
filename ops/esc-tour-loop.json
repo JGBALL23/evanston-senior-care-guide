@@ -41364,17 +41364,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbmN6uisos1WvSgfhf",
-   "utc": "2026-12-22T22:42Z",
+   "utc": "2026-12-22T22:44Z",
    "since_utc": "2026-12-22T22:41Z",
    "stock_ready_start": 91,
-   "current": {
-    "what": "plan:conversion",
-    "since_utc": "2026-12-22T22:42Z"
-   },
    "time_s": {
-    "planning": 105
+    "planning": 105,
+    "lab: nothing found": 74
    },
-   "mark_utc": "2026-12-22T22:42:45Z"
+   "mark_utc": "2026-12-22T22:43:59Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
@@ -73722,10 +73720,10 @@
      "marker": null
     },
     "experiments": {
-     "last_utc": "2026-12-22T02:47Z",
-     "run": "cse_014eaiSdBaARqyYEjgUMYrtr",
+     "last_utc": "2026-12-22T22:43Z",
+     "run": "cse_014eaiSbmN6uisos1WvSgfhf",
      "project": null,
-     "result": "{\"lens\":\"experiments\",\"question\":\"Has the condition ACQ-1401 (HOME-CARE-STATE-LIST) waits for arrived: IDPH's flyer under P.A. 104-0666, or a current official list of licensed home services agencies?\",\"read\":[\"IDPH Home Services Agencies page (22 Dec)\",\"IDPH Home Services FAQ (22 Dec)\",\"data.illinois.gov 9miz-pbzm metadata and rows (22 Dec)\"],\"result\":\"No flyer published. The IDPH-linked directory was refreshed 16 Nov 2026 (not Oct 2024 as noted 19 Dec): 1,244 rows, 291 with a lapsed expiry date; 159 agencies in Evanston and 15 nearby towns, 129 unexpired. The list is usable only with a verif…",
+     "result": "Lens experiments, 22 Dec 2026 22:5xZ. Sources read this session: ops/experiments.md (rows X02-X15, read dates), ops/state.json (actions E-em-1215k01..04, outreach.replies_by_version, orgs_contacted, bounces), Gmail search of the four organisations' domains since 14 Dec (4 threads, sent message only), live page /guides/parent-limited-english-interpreter-illinois/ (200) and main's git log (published 12 Dec, a975329), python3 ops/loopctl.py outcomes --days 28. Candidates weighed: (1) X12 read due 22 Dec: read, 0 of 4 replies at +7 days, kept to its 5 Jan / 9 Jan reads (recorded in the row). (2) …",
      "marker": null
     },
     "local-seo": {
@@ -73779,6 +73777,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-22T22:43Z",
+     "run": "cse_014eaiSbmN6uisos1WvSgfhf",
+     "lens": "experiments",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens experiments, 22 Dec 2026 22:5xZ. Sources read this session: ops/experiments.md (rows X02-X15, read dates), ops/state.json (actions E-em-1215k01..04, outreach.replies_by_version, orgs_contacted, bounces), Gmail search of the four organisations' domains since 14 Dec (4 threads, sent message only), live page /guides/parent-limited-english-interpreter-illinois/ (200) and main's git log (published 12 Dec, a975329), python3 ops/loopctl.py outcomes --days 28. Candidates weighed: (1) X12 read due 22 Dec: read, 0 of 4 replies at +7 days, kept to its 5 Jan / 9 Jan reads (recorded in the row). (2) X10 office follow-ups read 24 Dec and X02/em-1217 first-contact question frame read 24 Dec: not due, nothing to read early. (3) X03 g-* assessment starts read 31 Dec, X06 4 Jan: not due. (4) Next version of a winning test: no test is winning; the only frame with answers (one question about a public office's own page) has its pool used up per STATUS.stock.used_up (township, library, resource-page all screened 17-18 Dec). Verdict: an empty sprint. One read made (X12), no next version to build because nothing measured is winning; the next reads are 24 Dec (X10, X02/em-1217) and 31 Dec (X03)."
+    },
     {
      "utc": "2026-12-22T22:17Z",
      "run": "cse_014eaiSavYVP7b6hd6NecMZc",
@@ -74517,18 +74527,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens objectives, 20 Dec 12:5xZ (cse_014eaiSew7ZzrT2xtDGvSWV5). Objective with no measured movement in 14 days: genuine family inquiries. Baseline (outcomes 28d): 0 inquiries, 6 tour-form views, 112 qualified visitors. Visitor reach is the binding constraint (about 13 a week). Ledger read first. 13 approaches are running with read dates from 21 Dec to 13 Feb (DISCHARGE 21 Dec, the TOWN-PAGES and LOCAL-INTENT Search Console reads on 23 and 30 Dec, PJ14 and PJ08 on 24 Dec, PJ31 on 26 Dec, PEOPLE-WHOSE-WORK-MOVES on 27 Dec, DIRECTORIES on 28 Dec). 5 wait on the owner (COMMUNITY-NAME, LOCAL-PRESS, NEXTDOOR, MODEL, OTHER-LANGUAGES). Outside look today: a web search for 'respite care for elderly parent Evanston IL'. Page one shows home-care franchises (Visiting Angels Northbrook, Homewatch, Right at Home, BrightStar), Care.com, a senior-housing directory and two Evanston Public Library directory categories (home care, adult day services). The guide's evanston-respite-care page is not on page one. The EPL directory as a keeper is already on file (pj23-directory-map, lab-town-search-gap-2026-12-18, epl-program-proposal), and Google Business Profile was considered in F408. So the look adds no new candidate. Candidate moves: (1) extend town pages to Northfield Township towns. Done as PR #440 under ACQ-1324, not a new move. (2) The EPL directory listing ask. Already an operator item and keyed for when a local page is live. (3) Nothing else new that needs neither the owner nor an outlet that is full: stock classes are all used up as of 20 Dec, and line D waits on the owner's yes per page. Cheapest test that would move inquiries: none buildable now that is not already built and waiting on a merge or a dated read. No project started; nothing manufactured."
-    },
-    {
-     "utc": "2026-12-20T03:46Z",
-     "run": "cse_014eaiSeEofeAQnugrWW6KHj",
-     "lens": "competitors",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 2,
-     "quick": true,
-     "result": "Lab look, 20 Dec 2026 (cse_014eaiSeEofeAQnugrWW6KHj), a question of my own instead of the competitors lens (examined five times on 14 and 19 Dec, all empty): what do families near Evanston ask in public places about choosing senior living that no guide answers? Sub-agent, web search only. Reddit could not be read: the search tool refuses reddit.com. Three keyword searches returned only directory and provider pages, with no questions asked by families. The guides index (120 guides) covers costs, Medicaid acceptance, memory care, respite, moving from out of state, independent living, nursing homes, licensed lists, the move timeline and levels of care. One possible gap that no thread shows yet: waitlists and availability (no guide title or summary says it; guide bodies were not read). Verdict: empty sprint, nothing built. What would reopen it: a source of family questions that can be read (a Search Console query naming a waitlist, or the operator reading Reddit in the owner's browser)."
     }
    ],
    "lenses": [
@@ -74679,9 +74677,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 4,
+    "empty_streak": 5,
     "empty_minutes": 2,
-    "last_utc": "2026-12-22T22:17Z",
+    "last_utc": "2026-12-22T22:43Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
