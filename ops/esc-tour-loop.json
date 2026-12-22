@@ -562,36 +562,6 @@
    "not_before_utc": "2026-12-23T21:00Z",
    "score": 9.0,
    "found_utc": "2026-12-21T21:03Z"
-  },
-  {
-   "id": "ACQ-1501",
-   "task": "Build a local page for the searches 'memory care evanston il', 'dementia care evanston', 'alzheimer's care evanston' that holds NOTHING of what waits on line D: no community is named or described from the State's or Medicare's record or from its own website. It may link to the live list of the four licensed assisted living establishments (approved by the owner on 5 Dec) and to the State's own lookup. Content from official and primary sources only (ROUTINE.md standards, ANNEX build, independent review): what memory care means under Illinois licensing and the Alzheimer's disclosure a family can ask for, what it costs and how families pay (link the live pay-for-memory-care guide), what to ask and check on a visit, how to check a place in the State's lookup, and who to call in Evanston for dementia support and a care consultation. Use the address that pull request #433 uses for its page, so that #433, if the owner approves it, becomes an update of this page and not a second page. Review pull request for the package of 22 Dec.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "audit",
-   "key": "build:memory-care-evanston-local-page-no-line-d",
-   "priority": 1,
-   "evidence": "Investigation high-intent-searches (21 Dec): 80 of the 151 local decision impressions in four weeks are memory, dementia or Alzheimer's care with Evanston, at positions 68 to 90 with no click; they land on a general page; no live page answers memory care in Evanston. The page built for it (#433) waits on line D. A page without the held material is ordinary guide publishing (his standing approval of 17 Nov) with demand shown. the owner's audit session, on his words of 21 Dec 2026, 18:08 Chicago (owner_decisions 2026-12-22T00:08Z)",
-   "expected_tour_acquisition_value": "a landing for the largest measured group of local decision searches; read at each weekly Search Console read (impressions and position for these queries; clicks; assessment starts from the page)",
-   "executor": "worker (research and preparation only)",
-   "done_when": "a reviewed pull request for the page is open and named for the package of 22 Dec, or a verdict says why it cannot be built without held material",
-   "status": "ready",
-   "found_utc": "2026-12-22T00:19Z"
-  },
-  {
-   "id": "ACQ-1508",
-   "task": "Verify the corrections to memory-care-evanston",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:memory-care-evanston:2822b19",
-   "priority": 1,
-   "evidence": "drafts 2822b19",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-22T00:51Z"
   }
  ],
  "completed": [
@@ -39407,6 +39377,49 @@
    },
    "done_utc": "2026-12-22T00:51Z",
    "minutes": 8
+  },
+  {
+   "id": "ACQ-1508",
+   "task": "Verify the corrections to memory-care-evanston",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:memory-care-evanston:2822b19",
+   "priority": 1,
+   "evidence": "drafts 2822b19",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-22T00:51Z",
+   "result": "Second reader check (agent, fresh context) of drafts 2822b19: 23 quotations FOUND, 4 changed claims same scope, 0 defects. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/memory-care-evanston-local.md"
+   },
+   "done_utc": "2026-12-22T00:53Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1501",
+   "task": "Build a local page for the searches 'memory care evanston il', 'dementia care evanston', 'alzheimer's care evanston' that holds NOTHING of what waits on line D: no community is named or described from the State's or Medicare's record or from its own website. It may link to the live list of the four licensed assisted living establishments (approved by the owner on 5 Dec) and to the State's own lookup. Content from official and primary sources only (ROUTINE.md standards, ANNEX build, independent review): what memory care means under Illinois licensing and the Alzheimer's disclosure a family can ask for, what it costs and how families pay (link the live pay-for-memory-care guide), what to ask and check on a visit, how to check a place in the State's lookup, and who to call in Evanston for dementia support and a care consultation. Use the address that pull request #433 uses for its page, so that #433, if the owner approves it, becomes an update of this page and not a second page. Review pull request for the package of 22 Dec.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "audit",
+   "key": "build:memory-care-evanston-local-page-no-line-d",
+   "priority": 1,
+   "evidence": "Investigation high-intent-searches (21 Dec): 80 of the 151 local decision impressions in four weeks are memory, dementia or Alzheimer's care with Evanston, at positions 68 to 90 with no click; they land on a general page; no live page answers memory care in Evanston. The page built for it (#433) waits on line D. A page without the held material is ordinary guide publishing (his standing approval of 17 Nov) with demand shown. the owner's audit session, on his words of 21 Dec 2026, 18:08 Chicago (owner_decisions 2026-12-22T00:08Z)",
+   "expected_tour_acquisition_value": "a landing for the largest measured group of local decision searches; read at each weekly Search Console read (impressions and position for these queries; clicks; assessment starts from the page)",
+   "executor": "worker (research and preparation only)",
+   "done_when": "a reviewed pull request for the page is open and named for the package of 22 Dec, or a verdict says why it cannot be built without held material",
+   "status": "done",
+   "found_utc": "2026-12-22T00:19Z",
+   "result": "Built memory-care-evanston on drafts (e496fa9), names no community and nothing of line D; independent review (publish-ready after corrections), corrections in a02c9c6 and 2822b19, verified by a second reader. Ported to main as review PR #455 (Publish batch: 1 guide), same address as #433 so that #433 would become an update. Checks on the PR branch: test.js 838/838, check-guides 10740/0, quotecheck 23/23. Named for the package of 22 Dec.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #455"
+   },
+   "done_utc": "2026-12-22T00:53Z"
   }
  ],
  "blocked": [],
@@ -39417,7 +39430,7 @@
   "picked": "none (play:TOWN-PAGES step, investigate:experiments-while-waiting)",
   "why": "Worked: Des Plaines town-page source pack prepared for the 22 Dec slot (TOWN-PAGES), area experiments-while-waiting looked at; stopped: no-worthwhile-work; resume: 22 Dec 12:00Z window, new guide slot"
  },
- "last_verified_action": "ACQ-1507 done 2026-12-22T00:51Z: Reader check (agent, fresh context) of drafts a02c9c6: 23 quotations FOUND; 13 changed claims checked; Reopened with 2 scope defects (Medicaid-as-payer sentenc…",
+ "last_verified_action": "ACQ-1501 done 2026-12-22T00:53Z: Built memory-care-evanston on drafts (e496fa9), names no community and nothing of line D; independent review (publish-ready after corrections), corrections in …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -40494,10 +40507,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdcfnUgVaqhobAmiY4",
-   "utc": "2026-12-22T00:51Z",
+   "utc": "2026-12-22T00:53Z",
    "since_utc": "2026-12-22T00:26Z",
    "stock_ready_start": 102,
-   "productive_min": 17,
+   "productive_min": 19,
    "deliverables": [
     "post_text:ops/growth.json ready P-TUE-GVNB-1222",
     "email_draft:ops/growth.json em-1222g01, fm-1222f01, P-WGV-GLENVIEW",
@@ -40505,16 +40518,14 @@
     "email_draft:ops/growth.json: 33 items released (released.by ACQ-1504)",
     "none:ACQ-1505",
     "review_packet:ops/reviews/memory-care-evanston-local.md",
-    "verification:ops/reviews/memory-care-evanston-local.md"
+    "verification:ops/reviews/memory-care-evanston-local.md",
+    "verification:ops/reviews/memory-care-evanston-local.md",
+    "publish_pr:PR #455"
    ],
    "time_s": {
-    "tasks": 1520
+    "tasks": 1643
    },
-   "mark_utc": "2026-12-22T00:51:20Z",
-   "current": {
-    "what": "ACQ-1508",
-    "since_utc": "2026-12-22T00:51Z"
-   }
+   "mark_utc": "2026-12-22T00:53:23Z"
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
@@ -50849,7 +50860,7 @@
     447,
     448
    ],
-   "batch": 446,
+   "batch": 455,
    "accuracy": null,
    "out": [
     {
@@ -51105,8 +51116,10 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     455
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-21T21:58Z",
     "last_plan_result": "21 Dec 22:10Z: drafts vs main slugs: one drafts-only page, licensed-assisted-living-near-evanston-idph-list (packet verdict publish-ready), already in open Publish batch PR #384 whose source conflict with main is named for the line-D re-cut; nothing new to batch.",
