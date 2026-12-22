@@ -40094,10 +40094,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-22T19:31Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (payload GSC read of 16 Dec, older than the 19 Dec read)",
-  "picked": "none",
-  "why": "Worked: markets lab look found an unanswered dialysis question, queued as a DEMAND topic on drafts; stopped: no-worthwhile-work; resume: 23 Dec 12:00Z"
+  "utc": "2026-12-22T20:19Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (GSC payload read 2026-12-16)",
+  "picked": "ACQ-1528 done, ACQ-1530 done, ACQ-1529 done, ACQ-1532 done, ACQ-1533 done, ACQ-1531 dropped, ACQ-1399 waiting_on_data (PR #464)",
+  "why": "Worked: built and reviewed two pages (caregiver support groups, PR #464; Deerfield, PR #465), planned 2 lanes, one lab look; stopped: no-worthwhile-work; resume: #464/#465 live or new Search Console read"
  },
  "last_verified_action": "ACQ-1533 done 2026-12-22T20:17Z: Further independent reader (agent in cse_014eaiScMnZ2KEmk83YatmhA) checked 10e2b78: both changed sentences hold in wording and scope, 15/15 quotations found; '…",
  "last_stop": {
@@ -41173,31 +41173,167 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScMnZ2KEmk83YatmhA",
-   "utc": "2026-12-22T20:19Z",
-   "since_utc": "2026-12-22T19:56Z",
-   "stock_ready_start": 89,
-   "time_s": {
-    "planning": 632,
-    "tasks": 669,
-    "lab": 90
-   },
-   "mark_utc": "2026-12-22T20:19:11Z",
-   "deliverables": [
-    "review_packet:ops/reviews/caregiver-support-groups-evanston.md",
-    "verification:brain.northwestern.edu/care-and-support/index.html",
-    "publish_pr:PR #464",
-    "review_packet:ops/reviews/deerfield-who-to-call.md",
-    "verification:ops/reviews/deerfield-who-to-call.md",
-    "publish_pr:PR #465",
-    "lab:retrospective built pr:464, pr:465"
-   ],
-   "productive_min": 6
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScMnZ2KEmk83YatmhA",
+    "start_utc": "2026-12-22T19:56Z",
+    "end_utc": "2026-12-22T20:19Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (GSC payload read 2026-12-16)",
+    "time_by_kind": {
+     "planning": 11,
+     "tasks": 11,
+     "lab": 2,
+     "close": 1
+    },
+    "helper": {
+     "calls": 69,
+     "chars": 224621,
+     "status_calls": 3,
+     "status_chars": 119170,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 1
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 80 the": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 29702
+    },
+    "outcome": "Worked: built and reviewed two pages (caregiver support groups, PR #464; Deerfield, PR #465), planned 2 lanes, one lab look; stopped: no-worthwhile-work; resume: #464/#465 live or new Search Console read",
+    "done": 6,
+    "changed": 5,
+    "tasks": "ACQ-1528 done, ACQ-1530 done, ACQ-1529 done, ACQ-1532 done, ACQ-1533 done, ACQ-1531 dropped, ACQ-1399 waiting_on_data (PR #464)",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-22T20:57Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 3.5,
+    "budget_used_hours_7d": 16.7,
+    "productive_min": 6,
+    "deliverables": [
+     "review_packet:ops/reviews/caregiver-support-groups-evanston.md",
+     "verification:brain.northwestern.edu/care-and-support/index.html",
+     "publish_pr:PR #464",
+     "review_packet:ops/reviews/deerfield-who-to-call.md",
+     "verification:ops/reviews/deerfield-who-to-call.md",
+     "publish_pr:PR #465",
+     "lab:retrospective built pr:464, pr:465"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "What holds the business back (STATUS.constraint, 28 days to 22 Dec): 98 qualified visitors, 6 tour-form views, 0 inquiries; the plays that reach a family at the moment of choosing wait for the owner (community pages line D, the smaller ask F, measurement C, the way of earning, local press, the neighbourhood network, paid search). Weighed this session: the less-contested local searches (built the caregiver support groups page, reviewed twice, PR #464), the next town page (Deerfield, reviewed, one reopened sentence fixed and verified, PR #465), the live Mesulam quotation (holds), Glencoe and Winnetka (New Trier Township and Glencoe still 403), the library directory (404, known), more operator…",
+     "open": {
+      "play": {
+       "basis": "external-event",
+       "why": "Every play the worker can execute now waits on an event: TOWN-PAGES and EMAIL-VERIFY-LINE on #464/#465 going live (verify lines are dated the weekday after), WHO-HELPS-CHOOSE on the first Search Console read after 4 Jan…"
+      },
+      "operator stock": {
+       "basis": "low-value",
+       "why": "STATUS.stock lists all 34 classes as having given nothing (latest 22 Dec), 23 Dec is full at 50, and the stock rule says a class with no reply needs a changed message, route or page first. The changed pages are #464 and…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "One retrospective lab look done this session with an outside search of today's results pages; it found no candidate move that is not already built or waiting on the owner. A second look now would read the same record an…"
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "Search and distribution planned this session (+0, no evidence newer than the 19 Dec Search Console read); build, publish, demand, technical, conversion and partnerships were planned earlier today with +0 and nothing has…"
+      },
+      "backlog discovery": {
+       "basis": "low-value",
+       "why": "Covered by the project-discovery look this session; the investigation list of thirteen areas is complete (0 open), and the backlog fallback would reread the same map items, all dated 3-4 Dec with verdicts recorded."
+      }
+     },
+     "constraint": {
+      "ten_times": "Verify-our-line answers gave the only two live placements and the most per attempt; ten times as many needs ten times as many lines of ours that name an organisation, i.e. town and local pages (#464, #465 and the next towns) going live. The ceiling is the daily merge by the supervising session and, for the decision-st…",
+      "next_best": "Drafting the verify-our-line emails for the hosts of #464 and #465 now; not taken because the stock rule dates them for the weekday after the line is live, and a line that is not live cannot be verified by its host.",
+      "worthwhile_when": "#464 or #465 merged and live; a Search Console read dated after 22 Dec; an owner answer on lines A, C, D or F or the way of earning; New Trier Township or Glencoe pages readable; a reply from an organisation in Gmail."
+     }
+    },
+    "considered": "ACQ-1399 b built (PR #464), a and c wait; play TOWN-PAGES Deerfield built (PR #465); plan search +0 and distribution +0 (16 Dec payload older than 19 Dec read on file); ACQ-1531 live Mesulam quote holds; lab retrospective look (results pages for respite and memory care Evanston, library directory 404); operator stock not filled: all 34 classes used up; Glencoe and New Trier Township 403, not retried; event waits ACQ-1009 and ACQ-1435 wait on Joseph",
+    "resume_when": "PR #464 or #465 merged and live, a Search Console read after 22 Dec, an owner answer, or the monitor due 20:57Z",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-22T20:19Z",
+      "run": "cse_014eaiScMnZ2KEmk83YatmhA",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "retrospective",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "calendar"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 89,
+     "ready_end": 89,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "pr:464",
+      "pr:465"
+     ]
+    },
+    "next_work": [
+     "play: EMAIL-VERIFY-LINE, next step: worker: with each new town page built under TOWN-PAGES (from 23 Dec: Deerfield and the next towns), run pool-check on its outside domains the same day and draft a verify…",
+     "play: TOWN-PAGES, next step: supervising session: #465 (Deerfield) goes into the next daily cut. Worker: once #465 is live, run pool-check on deerfield.il.us and morainetownship.org and draft verify…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "operator stock: short by 80 (first day to fill: 2026-12-24)",
+     "project discovery: lens calendar",
+     "planning: build, publish, demand, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSe1EqooGFG2rUiXPep",
     "start_utc": "2026-12-22T19:26Z",
@@ -51592,129 +51728,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdUMUTKoYwk78kDmwj",
-    "start_utc": "2026-12-19T22:41Z",
-    "end_utc": "2026-12-19T23:40Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (payload with GSC read of 16 Dec)",
-    "time_by_kind": {
-     "tasks": 59,
-     "planning": 0,
-     "close": 0
-    },
-    "helper": {
-     "calls": 135,
-     "chars": 122288,
-     "status_calls": 2,
-     "status_chars": 47969,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "review"
-     ],
-     "annex_chars": 26019
-    },
-    "outcome": "Worked: Line D reviews 1-6 built as 7 draft PRs (#432-#438), each independently reviewed and its corrections verified; all excluded until the owner's yes; stopped: context-full; resume: next session for stock and lab",
-    "done": 21,
-    "changed": 30,
-    "tasks": "ACQ-1398 done, ACQ-1413 done, ACQ-1414 done, ACQ-1415 done, ACQ-1416 done, ACQ-1417..1432 reviews and verifications done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-20T01:00Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 4.3,
-    "budget_used_hours_7d": 18.5,
-    "productive_min": 18,
-    "deliverables": [
-     "pr:#432, #433",
-     "pr:#434",
-     "pr:#435, #436",
-     "review_packet:ops/reviews/memory-care-evanston.md",
-     "review_packet:ops/reviews/nursing-homes-evanston-line-d.md",
-     "pr:#437",
-     "verification:ops/reviews/nursing-homes-evanston-line-d.md",
-     "pr:#438",
-     "verification:ops/reviews/memory-care-evanston.md",
-     "review_packet:ops/reviews/norwood-court-evanston-state-record.md",
-     "review_packet:ops/reviews/assisted-living-cost-evanston.md",
-     "verification:ops/reviews/memory-care-evanston.md",
-     "verification:ops/reviews/assisted-living-cost-evanston.md",
-     "review_packet:ops/reviews/life-plan-communities-evanston.md",
-     "review_packet:ops/reviews/highlands-evanston-state-record.md",
-     "verification:ops/reviews/life-plan-communities-evanston.md",
-     "verification:ops/reviews/norwood-court-evanston-state-record.md",
-     "review_packet:ops/reviews/assisted-living-evanston.md",
-     "verification:ops/reviews/assisted-living-evanston.md",
-     "verification:ops/reviews/assisted-living-evanston.md",
-     "verification:ops/reviews/highlands-evanston-state-record.md"
-    ],
-    "stop_reason": "context-full",
-    "class": "continuing",
-    "stop": null,
-    "considered": "Line D tasks ACQ-1398, 1413-1416: built. Reviews and verifications ACQ-1417-1432: done by fresh agents. Sweep channel-yield: +0 (no tag gave a tour-path step in 7 days). Event waits ACQ-848, ACQ-1009: waiting on Joseph. Stock (44 short) and lab (search-demand): not reached, context. Package: not due (next 2026-12-20T14:00Z).",
-    "resume_when": "Now: a fresh session for operator stock and the lab; sweeps draft-review/publish-ready at 2026-12-20T01:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "search-demand",
-      "local-seo"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 106,
-     "ready_end": 106,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "operator stock: short by 44 (first day to fill: 2026-12-23)",
-     "project discovery: lens search-demand, local-seo",
-     "planning: build, publish, demand, search",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-22T19:31Z",
+   "written_utc": "2026-12-22T20:19Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -79649,5 +79666,5 @@
   },
   "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026."
  },
- "next_discovery": "Next: TOWN-PAGES Deerfield build from 23 Dec 12:00Z with its EMAIL-VERIFY-LINE pool-check; the dialysis DEMAND topic (drafts 476bda8) for the 6 AM routine, buildable by a worker after 30 hours; package cut 23 Dec 14:00Z. Waiting on Joseph: lines A, C, D, F, P, the way of earning, the press essay, the neighbourhood-network page and the paid local search card."
+ "next_discovery": "Next: PRs #464 (caregiver support groups page) and #465 (Deerfield) go into the 23 Dec package cut; once live, verify-our-line emails for their hosts (ACQ-1399 c, TOWN-PAGES). Waiting on Joseph: lines A, C, D, F, the way of earning, the 50-a-day number and the one-email rule."
 }
