@@ -16,10 +16,17 @@ FIELDS
 - Name: Evanston Senior Care Guide
 - Email: the guide's own address (hello@)
 - Hospital: NorthShore: Evanston, Glenbrook, Highland Park and Skokie Hospitals
-- Feedback (118 words):
+- Feedback (form message; disclosure_check --kind form PASS; similarity_guard ok with em-1222nm01):
 
+```
 Your 2025-2027 plan names adults aging in place as a need and reports the Findhelp program supporting 833 patients in 2025. A suggestion for that program: families of older patients often leave the hospital needing to know who to call in their own town. Evanston Senior Care Guide is a free website with "who to call" pages for Evanston, Skokie, Wilmette, Glenview, Northbrook and nearby towns (village, township and state offices, each linked to its own page), plus plain guides to Medicare, Medicaid and paying for care. Findhelp's criteria page says customer sites may add programs outside its standard criteria; if your team finds it useful, it could be added to endeavorhealth.findhelp.com: https://evanstonseniorcareguide.com/guides/?ref=fm-1222e01
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
 
 NOTE FOR THE OPERATOR: northshore.org (a NorthShore caregiver support group, a different team) received a first email on 21 Dec 2026 (em-1216s02). This form goes to the system's community-health team. Before submitting, check that the town list above matches the who-to-call pages live on main that day (Northbrook went live 21 Dec; Niles and Park Ridge are PRs #453 and #454, not live: they are not named).
