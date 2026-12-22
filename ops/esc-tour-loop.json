@@ -40812,9 +40812,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdrLJpFidyULufmuAQ",
-   "utc": "2026-12-22T15:26Z",
+   "utc": "2026-12-22T15:28Z",
    "since_utc": "2026-12-22T15:26Z",
-   "stock_ready_start": 138
+   "stock_ready_start": 138,
+   "productive_min": 1,
+   "deliverables": [
+    "project:PJ12 investigate"
+   ],
+   "time_s": {
+    "projects": 118
+   },
+   "mark_utc": "2026-12-22T15:27:58Z"
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
@@ -71852,7 +71860,7 @@
     "metric": "Replies from a person per email sent, by frame (ops/state.json outreach.replies_by_version); outside pages that name or link the guide; visits from the em- ref tags of these texts.",
     "why": "ops/state.json outreach.replies_by_version, counted 10 Dec 2026: verify-our-line 11 of 35; verify frame for a new listing 3 of 6; own texts offering a page or printable 6 of 105; template versions A-D 1 of 64 (a no). Handed over 10 Dec in ops/GROWTH-LOOP.md (retrospective and partners).",
     "plan": "1 (10 Dec, done): the 7 follow-ups due 11 Dec (em-1211f01-f07, first contacts of 4 Dec) rewritten as one question quoting one live line each; guard and disclosure check pass. 2 Read on 18 Dec (4 business days after the 11 Dec send): replies from a person to f01-f07 against the offer texts of the same round. 3 If at least 2 of 7 answer: write every follow-up due from 14 Dec in this frame and draft the next 10 first contacts to organisations not named in the guides as a question too; read again after 10 more. 4 If 0 or 1 of 7: stop the frame for organisations our pages do not name, keep it for verify emails.",
-    "next_step": "em-1218v01-v03 replies on 22 Dec; X02 read on 24 Dec with the one-question first contacts of 17 Dec",
+    "next_step": "X02 read on 24 Dec 2026 (one-question first contacts of 17 Dec): replies from a person per email against kill_when (fewer than 3 in the first 17)",
     "kill_when": "0 or 1 reply from a person in the first 7, or fewer than 3 in the first 17 question emails to organisations our pages do not name.",
     "lane": "partnerships",
     "id": "PJ12",
@@ -71884,11 +71892,17 @@
       "run": "cse_014eaiSdZW3JHJA7JyCMgZd2",
       "result": "Read of X01 on its date, 18 Dec 2026 (cse_014eaiSdZW3JHJA7JyCMgZd2): em-1211f01-f07 (sent 11 Dec 15:45-15:49Z) drew 1 reply from a person in 7 (em-1211f05, 14 Dec: a downsizing consultant will share the planner; the question itself unanswered); 0 placements seen. The pre-set stop rule '0 or 1 reply in the first 7' is met: X01 STOPPED as written and moved to Finished in ops/experiments.md. Beside it, follow-ups asking one question about the recipient's OWN page or service (em-1214q, em-1215q, em-1216q, em-1216z, 17 Dec follow-ups) drew 5 of 26, all from public offices. Lesson recorded: a question about our line is still an offer to a private business; the frame that is answered is a question only that office can answer about its own work. The project's own measure (em-1218v01-v03 replies on 22 Dec) stands.",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-22T15:27Z",
+      "run": "cse_014eaiSdrLJpFidyULufmuAQ",
+      "result": "Read of em-1218v01-v03 on its date, 22 Dec 2026 (guide mailbox, Gmail search from 18 Dec, read only): v01 (state insurance regulator) 1 reply from the organisation on 21 Dec, but not an answer to the question: a request for a PDF copy of the guide (owner line G, regulatory, his). v02 (statewide housing locator) 0 replies. v03 (state aging department's Senior HelpLine mailbox) 0 replies. So 0 of 3 answered the one question about the organisation's own line within 2 business days, against 15 of 35 for verify-our-line overall; the sample is too small to change the frame's estimate (FACT: 0/3; HYPOTHESIS: statewide general mailboxes answer less than local offices, as with the 18 Dec lesson that local public offices answer). The project's own measure now rests on X02 (one-question first contacts of 17 Dec), read 24 Dec.",
+      "stage": "investigate"
      }
     ],
     "lens": "partners",
-    "not_before_utc": "2026-12-22T15:00Z",
-    "updated_utc": "2026-12-18T15:02Z"
+    "not_before_utc": "2026-12-24T15:00Z",
+    "updated_utc": "2026-12-22T15:27Z"
    },
    {
     "name": "Get the guide into Bing's index (and so DuckDuckGo, Yahoo and Copilot)",
