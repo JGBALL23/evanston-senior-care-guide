@@ -39788,10 +39788,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-22T15:33Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read of 16 Dec in payload)",
-  "picked": "ACQ-1520 done; PJ12 step (waiting, 24 Dec); PJ03 step (waiting, 23 Dec)",
-  "why": "Worked: PJ12 and PJ03 reads, 1 verify email for 28 Dec from the #460 town pages, channels lab look; stopped: no-worthwhile-work; resume: 23 Dec 12:00Z page limit, #460 merge or 24 Dec reads"
+  "utc": "2026-12-22T16:37Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (fire payload: Search Console read of 16 Dec)",
+  "picked": "ACQ-1521 done (PR #461), ACQ-848 done (verified, slots already filled), ACQ-1509 done (post_text P-MC-EV-LAUNCH)",
+  "why": "Worked: Elderwerks listing re-cut as PR #461 for the 23 Dec package; memory-care launch post ready; holiday slots verified; stopped: no-worthwhile-work; resume: 23 Dec town pages"
  },
  "last_verified_action": "ACQ-1509 done 2026-12-22T16:35Z: PR #455 merged 15:30Z; /guides/memory-care-evanston/ answers 200 from 16:32Z (publish run). Wrote ONE post_text (growth.json ready, action P-MC-EV-LAUNCH, tag …",
  "last_stop": {
@@ -40867,27 +40867,164 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSfBVGQLrBbYDcqy2XX",
-   "utc": "2026-12-22T16:35Z",
-   "since_utc": "2026-12-22T15:56Z",
-   "stock_ready_start": 136,
-   "productive_min": 8,
-   "deliverables": [
-    "pr:#461",
-    "verification:growth.json ready fb-lf-1227, fb-wil-1228, hol-wnk-1222; NEXT.md rows 39-41",
-    "post_text:growth.json ready P-MC-EV-LAUNCH"
-   ],
-   "time_s": {
-    "tasks": 2271,
-    "planning": 72,
-    "lab: nothing found": 32
-   },
-   "mark_utc": "2026-12-22T16:35:35Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSfBVGQLrBbYDcqy2XX",
+    "start_utc": "2026-12-22T15:56Z",
+    "end_utc": "2026-12-22T16:37Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (fire payload: Search Console read of 16 Dec)",
+    "time_by_kind": {
+     "tasks": 38,
+     "planning": 1,
+     "lab: nothing found": 1,
+     "discovery: nothing found": 1,
+     "stock: nothing found": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 52,
+     "chars": 269878,
+     "status_calls": 4,
+     "status_chars": 180006,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 3
+    },
+    "refused_by": {
+     "start (annex not read)": 2,
+     "close: OPERATOR STOCK is short by 33 the": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 31260
+    },
+    "outcome": "Worked: Elderwerks listing re-cut as PR #461 for the 23 Dec package; memory-care launch post ready; holiday slots verified; stopped: no-worthwhile-work; resume: 23 Dec town pages",
+    "done": 3,
+    "changed": 7,
+    "tasks": "ACQ-1521 done (PR #461), ACQ-848 done (verified, slots already filled), ACQ-1509 done (post_text P-MC-EV-LAUNCH)",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-22T18:27Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 2.4,
+    "budget_used_hours_7d": 16.0,
+    "productive_min": 8,
+    "deliverables": [
+     "pr:#461",
+     "verification:growth.json ready fb-lf-1227, fb-wil-1228, hol-wnk-1222; NEXT.md rows 39-41",
+     "post_text:growth.json ready P-MC-EV-LAUNCH"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "The constraint by the numbers (28 days to 22 Dec): 98 qualified visitors, 6 tour-form views, 0 inquiries, 2 live placements; the plays that can reach a family at a decision wait on the owner (lines A, C, D, F, MODEL, PAID-LOCAL-SEARCH, NEXTDOOR, LOCAL-PRESS, the five larger Facebook groups). This session did what moves it now: the Elderwerks listing re-cut as review PR #461 for the 23 Dec package (the listing an organisation asked for), the memory-care launch post for the largest local decision search group (ready for the operator), and verified the after-holiday post slots. Weighed: FB-LINK-POSTS reopen (three town pages live today; no eligible group without a post: Highland Park groups' o…",
+     "open": {
+      "play": {
+       "basis": "external-event",
+       "why": "The three plays the worker can execute are dated: EMAIL-VERIFY-LINE and TOWN-PAGES from 23 Dec 06:00 Chicago (the day's three new-guide slots for 22 Dec are used), HOME-CARE-STATE-LIST on or after 1 Jan 2027."
+      },
+      "operator stock": {
+       "basis": "low-value",
+       "why": "23 and 24 Dec are full (50 each); 28 Dec has 17. Every class is marked used up; the one with a new reason today (caregiver group, new memory-care page) was re-screened and gave 0 routes. The answered frame (verify-our-l…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "The conversion lens was looked at this session on a phone viewport across five landings: no fault to fix; the ask cannot be judged before 25 tour-form views."
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "Distribution and search were planned this session with 0 added (no new venue; no Search Console read newer than 19 Dec). The other lanes were planned today without new evidence since; the next evidence is the 23 Dec Sea…"
+      },
+      "backlog discovery": {
+       "basis": "needs-evidence",
+       "why": "Channels avenue explored this session on the fired FB-LINK-POSTS reopen condition (0 pass); all thirteen of the owner's investigation areas have had their look; frontier not due."
+      }
+     },
+     "constraint": {
+      "ten_times": "Ten times the reach needs the five larger Facebook groups, paid local search or the community-name pages, each held by the owner.",
+      "next_best": "Town pages from 23 Dec with their verify-our-line emails; the memory-care post at the first open Evanston slot.",
+      "worthwhile_when": "23 Dec 06:00 Chicago (new town page slots), the 23 Dec Search Console read, the 24 Dec post reads, or an owner answer on lines A, C, D or F."
+     }
+    },
+    "considered": "plan distribution +0 (new pages not live until 16:32Z, all slots to 10 Jan filled); plan search +0 (no Search Console read newer than 19 Dec); lab conversion: phone walk of five landings, no fault; channels:new-town-landings-1222 0 of 4; stock caregiver group re-screened on the new memory-care page, 0 routes; event waits ACQ-1009 and ACQ-1435 wait on the owner; side finding: Niles Township's site now serves a bot-check page, so automated quotation checks of the Skokie, Lincolnwood, Morton Grove and Glenview who-to-call pages report its quotations NOT FOUND (unreadable, not changed): verify those in a browser",
+    "resume_when": "23 Dec 06:00 Chicago (TOWN-PAGES and verify-our-line from the new pages), the 23 Dec Search Console read, the 24 Dec +48 h post reads, or an owner answer",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 1,
+     "avenue_classes": [
+      "channels"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-22T16:37Z",
+      "run": "cse_014eaiSfBVGQLrBbYDcqy2XX",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "conversion",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "operations"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 136,
+     "ready_end": 136,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 1,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: EMAIL-VERIFY-LINE, next step: worker: with each new town page built under TOWN-PAGES (from 23 Dec: Deerfield and the next towns), run pool-check on its outside domains the same day and draft a verify…",
+     "play: TOWN-PAGES, next step: 22 Dec Chicago's three new-guide slots are used (Des Plaines, Highland Park, Lake Forest). From 23 Dec 06:00 Chicago: Deerfield (West Deerfield and Moraine pages already…",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "operator stock: short by 33 (first day to fill: 2026-12-28)",
+     "project discovery: lens operations",
+     "planning: build, publish, demand, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdrLJpFidyULufmuAQ",
     "start_utc": "2026-12-22T15:26Z",
@@ -51154,147 +51291,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbVg3MvLomZb4mzXeN",
-    "start_utc": "2026-12-19T19:16Z",
-    "end_utc": "2026-12-19T19:19Z",
-    "launch": "completion of cse_014eaiSePdF7ueLrr3eM1J2G",
-    "time_by_kind": {
-     "lab: nothing found": 2,
-     "planning": 1,
-     "discovery: nothing found": 0,
-     "close": 1
-    },
-    "helper": {
-     "calls": 46,
-     "chars": 242786,
-     "status_calls": 3,
-     "status_chars": 95817,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 2
-    },
-    "refused_by": {
-     "close: OPERATOR STOCK is short by 44 the": 2
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "fallback",
-      "keep",
-      "package"
-     ],
-     "annex_chars": 24740
-    },
-    "outcome": "Worked: retrospective lab look, rule proposal on stock-driven starts, search/build planned +0, live link check clean; stopped: no-worthwhile-work; resume: 23 Dec Search Console read or #426 merge",
-    "done": 0,
-    "changed": 4,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-19T20:43Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 2.9,
-    "budget_used_hours_7d": 18.4,
-    "productive_min": 2,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "class": "searched-nothing",
-    "stop": {
-     "reconsidered": "By the numbers: 112 qualified visits, 6 tour-form views and 0 inquiries in 28 days (verified scoreboard rows); search is the only channel still growing (weekly impressions 1242 to 1598, clicks 2 to 9); Facebook link posts and offer emails are spent (ledger). What holds the business back today is unread evidence and unshipped work: every running strategy has its read between 21 and 30 Dec, 31 built pull requests plus re-cut row #426 wait for the supervising session's daily merge, and five strategies (community names line D, press, Nextdoor, the revenue model, other languages) wait on Joseph. Weighed this session: a new acquisition experiment (no: seven were opened in 24 h and compete for the…",
-     "open": {
-      "operator stock": {
-       "basis": "resource-limit",
-       "why": "All 34 classes are in used_up (each gave nothing 13-18 Dec) and 106 items cover 21 and 22 Dec; no new list, route or fitting page has appeared since, so screening again would be the padding the owner ruled out. Reopens …"
-      },
-      "project discovery": {
-       "basis": "low-value",
-       "why": "One real lab look done this session (retrospective, recorded with project-discover); seven strategies opened in the last 24 h all await reads of 21-30 Dec, and a further lens without new evidence would repeat them. Reop…"
-      },
-      "planning": {
-       "basis": "needs-evidence",
-       "why": "Search and build planned this session +0; distribution and partnerships at 18:13Z +0; the other lanes 16:22-16:24Z +0; no new Search Console read, reply or merge since. Reopens on any of those events."
-      },
-      "backlog discovery": {
-       "basis": "needs-evidence",
-       "why": "quality:internal-links-live-1219 checked all 124 live pages and their links, clean; the other avenues were explored 17-18 Dec with no new evidence since. Reopens on a new read, reply or merge."
-      }
-     }
-    },
-    "considered": "event waits ACQ-848/1009/1390/1398/1402 rechecked (#424 merged, #426/#430/#431/#418 open: none released); plan search +0, build +0; lab retrospective (empty sprint, proposal written); explore quality:internal-links-live-1219 +0; stock: all classes used up; distribution/partnerships planned 18:13Z +0, skipped",
-    "resume_when": "the Search Console read of about 23 Dec; the merge of re-cut row #426 (then ACQ-1390 part 2); merges of #430/#431 (then ACQ-1402 c); replies read 21-28 Dec; Joseph's answer to line D",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 1,
-     "avenue_classes": [
-      "quality"
-     ],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-19T19:19Z",
-      "run": "cse_014eaiSbVg3MvLomZb4mzXeN",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "retrospective",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "local-seo"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 106,
-     "ready_end": 106,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 1,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "operator stock: short by 44 (first day to fill: 2026-12-23)",
-     "project discovery: lens local-seo",
-     "planning: publish, demand, technical, conversion",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-22T15:33Z",
-   "eligible_now": 5,
+   "written_utc": "2026-12-22T16:37Z",
+   "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-22T16:32Z",
-     "what": "project discovery: lens operations"
-    },
     {
      "utc": "2026-12-22T18:27Z",
      "what": "sweep angle search-console"
@@ -51314,6 +51316,10 @@
     {
      "utc": "2026-12-23T01:18Z",
      "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-23T01:18Z",
+     "what": "sweep angle publish-ready"
     }
    ]
   },
@@ -52542,6 +52548,16 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-22T16:36Z",
+     "run": "cse_014eaiSfBVGQLrBbYDcqy2XX",
+     "key": "channels-new-town-landings-1222",
+     "avenue": "channels",
+     "lane": null,
+     "candidates": 4,
+     "added": 0,
+     "result": "22 Dec 16:4xZ: FB-LINK-POSTS reopen condition fired (Des Plaines, Highland Park, Lake Forest who-to-call pages live from the 16:27Z publish, 200 at 16:35Z). Read state.json venues and growth.json ready: Highland Park neighborhood community page not eligible (NEXT.md); HP and Highwood Now and Next bans own-business pos…"
+    },
     {
      "utc": "2026-12-22T14:02Z",
      "run": "cse_014eaiSeVDarDwgGDU12NpTm",
@@ -54077,17 +54093,6 @@
      "added": 0,
      "result": "4 Dec 2026: read hearingloss.org chapter finder, halab.northwestern.edu hearing-loss-support, hlaa-cns.org home, Additional Resources, Local Support, Past Programs. Chapter lists only hearing organizations and runs hearing programs; it meets at North Shore Senior Center, already on growth.json. Drop; reopen if a heari…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T19:33Z",
-     "run": "cse_014eaiScTLRi5nHMUKXiURaY",
-     "key": "frontier-f899",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "4 Dec 2026: influenceatwork.com Pre-Suasion page read (influence in the moment before; T.I.M.E.). Top page does-medicare-pay-for-senior-care (1239 impressions, 0 clicks, Make read 2 Dec) already puts the no-sign-up checklist right before the disclosed tour line; no clear fault, and the 30-visitor rule applies. Watch u…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -73965,14 +73970,6 @@
    "since_utc": "2026-12-11T23:06Z",
    "log": [
     {
-     "utc": "2026-12-12T08:34Z",
-     "run": "cse_014eaiSaoeFCJMdE2tuhrFBc",
-     "class": "employer benefits desk",
-     "added": 4,
-     "ready": 191,
-     "note": "Entered now (the earlier record of this batch ran before the items were written): 4 question emails, no link, no credibility line, for 16 Dec."
-    },
-    {
      "utc": "2026-12-12T08:43Z",
      "run": "cse_014eaiSdJuhaVAdzihL3DQNr",
      "class": "congregation",
@@ -74645,6 +74642,15 @@
      "added": 1,
      "ready": 139,
      "note": "1 verify-our-line email for 28 Dec (em-1228v01, West Deerfield Township, /guides/highland-park-who-to-call/, send only when the page is live). Pool from the 5 town pages of #458: 15 outside domains, 12 already written to or screened, 3 new: 1 written, Shields Township no route (form with phone), De…"
+    },
+    {
+     "utc": "2026-12-22T16:36Z",
+     "run": "cse_014eaiSfBVGQLrBbYDcqy2XX",
+     "class": "caregiver group",
+     "added": 0,
+     "empty": true,
+     "ready": 136,
+     "note": "22 Dec 16:5xZ, re-screened because /guides/memory-care-evanston/ went live today and fits dementia caregiver groups and memory cafes. Two web searches (memory cafes and dementia caregiver groups in Evanston and the North Shore). Found: City of Evanston Memory Cafe and dementia-friendly page (cityof…"
     }
    ],
    "rest_max_hours": 3,
@@ -76084,6 +76090,16 @@
      "v": "walled",
      "c": "verify-our-line",
      "utc": "2026-12-22"
+    },
+    "880d8f10652aa6d5": {
+     "v": "no route",
+     "c": "caregiver group",
+     "utc": "2026-12-22"
+    },
+    "52a5daa253e070d8": {
+     "v": "no fit",
+     "c": "caregiver group",
+     "utc": "2026-12-22"
     }
    },
    "classes": {
@@ -76161,10 +76177,9 @@
     },
     "caregiver-group": {
      "class": "caregiver group",
-     "used_up_utc": "2026-12-13T19:57Z",
-     "tries": 1,
-     "note": "13 Dec: sub-agent searched caregiver/dementia/Parkinson's groups in Evanston, North Shore and North Side towns; 4 found on own sites (CJE care partners group, CJE Care Collective, Advocate Lutheran General dementia care partner group, City…",
-     "fit_page": "22 Dec 2026 (ACQ-1509): /guides/memory-care-evanston/ is live (from 16:32Z). A first email to a dementia support group, a care-partner group or a memory cafe in Evanston or the North Shore may name it as the page that fits: how Illinois licenses memory care, the state lookup, questions for a visit, who pays. The class still needs a changed message or route before more of the same (used up 13 Dec)."
+     "used_up_utc": "2026-12-22T16:36Z",
+     "tries": 2,
+     "note": "22 Dec 16:5xZ, re-screened because /guides/memory-care-evanston/ went live today and fits dementia caregiver groups and memory cafes. Two web searches (memory cafes and dementia caregiver groups in Evanston and the North Shore). Found: Cit…"
     },
     "veterans-organisation": {
      "class": "veterans organisation",
@@ -79134,5 +79149,5 @@
   },
   "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026."
  },
- "next_discovery": "Next: when #460 is live (about 16:30Z) ACQ-1520 writes verify-our-line emails for the five new town pages, dated for 24 Dec first; when #455 is live ACQ-1509 the memory-care post; 23 Dec from 12:30Z ACQ-1399 (b) builds the caregiver-support page from the library and Alzheimer's Association listings. Waiting on Joseph: lines A, C, D, E, F, the way of earning, paid local search."
+ "next_discovery": "From 23 Dec 06:00 Chicago: TOWN-PAGES (Deerfield and the next towns) with verify-our-line emails from their new organisations; 23 Dec Search Console read; 24 Dec +48 h post reads. PR #461 (Elderwerks listing re-cut) goes into the 23 Dec package; #428 stays excluded. The memory-care post P-MC-EV-LAUNCH waits for the first open Evanston-area slot. Waiting on Joseph: lines A, C, D, F, MODEL, paid local search, the five larger Facebook groups."
 }
