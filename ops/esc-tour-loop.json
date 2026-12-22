@@ -40003,6 +40003,35 @@
     "ref": "ops/reviews/caregiver-support-groups-evanston.md"
    },
    "done_utc": "2026-12-22T20:10Z"
+  },
+  {
+   "id": "ACQ-1531",
+   "task": "Accuracy fix on live guide dementia-evaluation-parent-illinois: its quotation of Northwestern's Mesulam Institute (\"monthly virtual support groups for family members and care partners of people living with dementia.\") no longer matches the source, which on 22 Dec 2026 reads \"We offer monthly support groups for family members and care partners of people living with dementia.\" and does not say the groups are online. Rewrite the whole item from the page as it reads, in the rolling accuracy pull request, and have it verified.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "audit:dementia-evaluation-parent-illinois:mesulam-virtual",
+   "priority": 2,
+   "evidence": "Independent reader for ACQ-1528 (ops/reviews/caregiver-support-groups-evanston.md, C1); brain.northwestern.edu/care-and-support/support-groups.html read by curl 22 Dec 2026: 'virtual' and 'zoom' absent from the page text",
+   "expected_tour_acquisition_value": "a live quotation that no longer matches its source is fixed before a family relies on it",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "correction commit in the accuracy PR against main, verified by an independent reader",
+   "status": "dropped",
+   "found_utc": "2026-12-22T20:10Z",
+   "result": "No defect. The live guide's quotation \"monthly virtual support groups for family members and care partners of people living with dementia.\" is cited to two Mesulam pages; it stands word for word on brain.northwestern.edu/care-and-support/index.html under 'Support Groups' (curl and quotecheck, 22 Dec 2026: 49/49 quotations found on dementia-evaluation-parent-illinois). Only the support-groups subpage omits 'virtual', which is why the new caregiver page, citing that subpage alone, dropped the word. Nothing to correct on main.",
+   "verdicts": [
+    "DROP: quotation holds on the institute's index page"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "brain.northwestern.edu/care-and-support/index.html"
+   },
+   "lesson": "Before reporting a live quotation as stale, run quotecheck on the live guide: it reads every cited page, not only the one the reviewer of another page saw.",
+   "done_utc": "2026-12-22T20:11Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -40013,7 +40042,7 @@
   "picked": "none",
   "why": "Worked: markets lab look found an unanswered dialysis question, queued as a DEMAND topic on drafts; stopped: no-worthwhile-work; resume: 23 Dec 12:00Z"
  },
- "last_verified_action": "ACQ-1528 done 2026-12-22T20:10Z: Independent reader (agent in cse_014eaiScMnZ2KEmk83YatmhA) reviewed caregiver-support-groups-evanston at edeee5c: 18/18 quotations found, 39 claims scope-check…",
+ "last_verified_action": "ACQ-1531 dropped 2026-12-22T20:11Z: No defect. The live guide's quotation \"monthly virtual support groups for family members and care partners of people living with dementia.\" is cited to two Mes…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -41088,21 +41117,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScMnZ2KEmk83YatmhA",
-   "utc": "2026-12-22T20:10Z",
+   "utc": "2026-12-22T20:11Z",
    "since_utc": "2026-12-22T19:56Z",
    "stock_ready_start": 89,
-   "current": {
-    "what": "ACQ-1530",
-    "since_utc": "2026-12-22T20:10Z"
-   },
    "time_s": {
     "planning": 632,
-    "tasks": 224
+    "tasks": 285
    },
-   "mark_utc": "2026-12-22T20:10:16Z",
+   "mark_utc": "2026-12-22T20:11:17Z",
    "deliverables": [
-    "review_packet:ops/reviews/caregiver-support-groups-evanston.md"
-   ]
+    "review_packet:ops/reviews/caregiver-support-groups-evanston.md",
+    "verification:brain.northwestern.edu/care-and-support/index.html"
+   ],
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
