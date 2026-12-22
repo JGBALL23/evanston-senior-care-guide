@@ -584,24 +584,6 @@
    "priority": 2,
    "found_utc": "2026-12-22T00:54Z",
    "waiting_for": "PR #455 merged and /guides/memory-care-evanston/ live (200)"
-  },
-  {
-   "id": "ACQ-1521",
-   "task": "RE-CUT THE ELDERWERKS LISTING FOR THE NEXT PACKAGE. Released by the owner's words of 22 Dec 2026 (owner_decisions 2026-12-22T14:58Z; the audit's reading (4): 'put #428 into the next package inside the page limits and tell the organisation when it is live'). Pull request #428 cannot be merged as it stands: its branch starts at the head of #427 (out of packages, ACQ-1448) and at a main of 19 Dec, so merging it would bring #427 and #426 with it. Build a NEW review pull request against current main that carries ONLY the listing: the one short section 'Help choosing senior housing' on the six who-to-call pages #428 names (its commit 844f78a is the model), rebuilt with build-guides.py, every suite green. Read the organisation's own pages again that day: the phone number from its contact page, its own words on how it is funded quoted word for word, nothing about Westminster Place, no ranking or recommendation, the guide's own plain wording kept (its word 'unbiased' is not adopted). It counts as ONE improvement of live pages in the day's limits. Put it into the package of 23 Dec and say in the package text that it is the listing the organisation asked for on 19 Dec on condition that the guide takes no referral fees. Leave 428 in controller/package/excluded (that branch must never be merged) and name the new pull request in the package record; #428 is closed as superseded, with a comment, when the re-cut is merged. KEEP ON RECORD in the item and the package text: a way of earning with referral fees reopens this listing (the audit's reading). The supervising session merges it with the package and tells the organisation in its thread when it is live.",
-   "workstream": "distribution",
-   "lane": "partnerships",
-   "source": "supervisor",
-   "key": "elderwerks-listing-recut-20261222",
-   "evidence": "owner_decisions 2026-12-22T14:58Z (line E released); GitHub: #428 base 544adc84 (19 Dec), 35 files, its body says 'Merging this pull request merges #427 and #426 as well'; the organisation wrote twice (19 and 21 Dec) and was thanked on 21 Dec; it is the first organisation in the placement field to ask for a listing.",
-   "expected_tour_acquisition_value": "a free listing an organisation asked for, on six pages families read, and a reason for that organisation to point families back to the guide",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (review build, before the cut of 23 Dec)",
-   "done_when": "a review pull request against current main with only the listing section on the six pages, suites green, named in the package of 23 Dec",
-   "status": "ready",
-   "priority": 1,
-   "found_utc": "2026-12-22T15:43Z"
   }
  ],
  "completed": [
@@ -39751,6 +39733,38 @@
    "lesson": "Reading a pull request's build for its outside domains lets the verify email be drafted before the merge; the operator's live-check guards the send.",
    "done_utc": "2026-12-22T15:31Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1521",
+   "task": "RE-CUT THE ELDERWERKS LISTING FOR THE NEXT PACKAGE. Released by the owner's words of 22 Dec 2026 (owner_decisions 2026-12-22T14:58Z; the audit's reading (4): 'put #428 into the next package inside the page limits and tell the organisation when it is live'). Pull request #428 cannot be merged as it stands: its branch starts at the head of #427 (out of packages, ACQ-1448) and at a main of 19 Dec, so merging it would bring #427 and #426 with it. Build a NEW review pull request against current main that carries ONLY the listing: the one short section 'Help choosing senior housing' on the six who-to-call pages #428 names (its commit 844f78a is the model), rebuilt with build-guides.py, every suite green. Read the organisation's own pages again that day: the phone number from its contact page, its own words on how it is funded quoted word for word, nothing about Westminster Place, no ranking or recommendation, the guide's own plain wording kept (its word 'unbiased' is not adopted). It counts as ONE improvement of live pages in the day's limits. Put it into the package of 23 Dec and say in the package text that it is the listing the organisation asked for on 19 Dec on condition that the guide takes no referral fees. Leave 428 in controller/package/excluded (that branch must never be merged) and name the new pull request in the package record; #428 is closed as superseded, with a comment, when the re-cut is merged. KEEP ON RECORD in the item and the package text: a way of earning with referral fees reopens this listing (the audit's reading). The supervising session merges it with the package and tells the organisation in its thread when it is live.",
+   "workstream": "distribution",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "elderwerks-listing-recut-20261222",
+   "evidence": "owner_decisions 2026-12-22T14:58Z (line E released); GitHub: #428 base 544adc84 (19 Dec), 35 files, its body says 'Merging this pull request merges #427 and #426 as well'; the organisation wrote twice (19 and 21 Dec) and was thanked on 21 Dec; it is the first organisation in the placement field to ask for a listing.",
+   "expected_tour_acquisition_value": "a free listing an organisation asked for, on six pages families read, and a reason for that organisation to point families back to the guide",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (review build, before the cut of 23 Dec)",
+   "done_when": "a review pull request against current main with only the listing section on the six pages, suites green, named in the package of 23 Dec",
+   "status": "done",
+   "priority": 1,
+   "found_utc": "2026-12-22T15:43Z",
+   "result": "Review PR #461 against current main (cec82649), branch claude/elderwerks-listing-recut-20261222, carries ONLY the listing of #428 (commit 844f78a): section 'Help choosing senior housing' on the six who-to-call pages (Evanston, Skokie, Morton Grove, Wilmette, Glenview, Lincolnwood), four Elderwerks SRC entries, footnote exceptions. Conflicts with main (no #426/#427 IDPH line) resolved by taking main's side. Organisation's own pages read again 22 Dec 2026: phone, not-for-profit, service, funding words verbatim all unchanged; read date moved to 22 Dec, so Glenview and Lincolnwood (reviewed 19 Dec) gained the same exception. Suites: check-guides 11129/0, test.js 838/838, simple_first 381/381, mobile-nav skipped (no websockets). Both Elderwerks quotations FOUND on all six pages. For the 23 Dec package: this is the listing the organisation asked for on 19 Dec on condition that the guide takes no referral fees; #428 stays excluded and is closed as superseded after #461 merges; a way of earning with referral fees reopens this listing. Side finding: Niles/Maine Township quotations already live on Skokie (8), Lincolnwood (4), Morton Grove (3), Glenview (1) NOT FOUND today.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#461"
+   },
+   "sources": [
+    "https://www.elderwerks.org/about/default.aspx",
+    "https://www.elderwerks.org/default.aspx",
+    "https://www.elderwerks.org/list.aspx",
+    "https://www.elderwerks.org/contact.aspx"
+   ],
+   "lesson": "A re-cut that changes the read date must re-check which pages' reviewed date is earlier than the new read date: two more footnote exceptions were needed.",
+   "done_utc": "2026-12-22T16:02Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -39761,7 +39775,7 @@
   "picked": "ACQ-1520 done; PJ12 step (waiting, 24 Dec); PJ03 step (waiting, 23 Dec)",
   "why": "Worked: PJ12 and PJ03 reads, 1 verify email for 28 Dec from the #460 town pages, channels lab look; stopped: no-worthwhile-work; resume: 23 Dec 12:00Z page limit, #460 merge or 24 Dec reads"
  },
- "last_verified_action": "ACQ-1520 done 2026-12-22T15:31Z: Done ahead of the merge from the #460 build (branch claude/package-20261222, read 22 Dec): the five town pages cite 15 outside domains. pool-check: 12 already …",
+ "last_verified_action": "ACQ-1521 done 2026-12-22T16:02Z: Review PR #461 against current main (cec82649), branch claude/elderwerks-listing-recut-20261222, carries ONLY the listing of #428 (commit 844f78a): section 'He…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -40836,9 +40850,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfBVGQLrBbYDcqy2XX",
-   "utc": "2026-12-22T15:56Z",
+   "utc": "2026-12-22T16:02Z",
    "since_utc": "2026-12-22T15:56Z",
-   "stock_ready_start": 136
+   "stock_ready_start": 136,
+   "productive_min": 5,
+   "deliverables": [
+    "pr:#461"
+   ],
+   "time_s": {
+    "tasks": 383
+   },
+   "mark_utc": "2026-12-22T16:02:23Z"
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
@@ -51735,9 +51757,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     428
+     428,
+     461
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-22T01:29Z",
     "last_plan_result": "Map ACT items D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry and R14 date from 3-17 Dec and are prepared (stock); 86 email drafts and 48 follow-ups ready in growth.json; every stock class is marked used-up (gave nothing) since 13-18 Dec; line E (#428 listing) waits on the o…",
