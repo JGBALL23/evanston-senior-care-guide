@@ -172,6 +172,11 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # Memory care in Evanston landing page, read 2026-12-22.
+    "medicare_nh_choosing_page": ('Medicare.gov \u2014 How do I choose a nursing home?',
+                                  'https://www.medicare.gov/providers-services/original-medicare/nursing-homes/choosing'),
+    "medicare_nh_checklist": ('Medicare.gov \u2014 Questions to Ask When You Visit a Nursing Home (CMS-12130, November 2022, PDF)',
+                              'https://www.medicare.gov/publications/12130nursing-home-checklist508.pdf'),
     "hfs_ltc_rule_changes": ('Illinois HFS \u2014 Long Term Care: Changes Made to Administrative Rules',
                              'https://hfs.illinois.gov/medicalproviders/ltss/ltc/changes.html'),
     "hfs_ltss_ltc": ('Illinois HFS \u2014 Long Term Services and Supports',
@@ -28201,6 +28206,280 @@ GUIDES = [
         ],
         "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
+    {
+        "slug": "memory-care-evanston",
+        "reviewed": "2026-12-22",
+        "bridge": ("Knowing how memory care is licensed and checked in Evanston "
+                   "does not settle whether your parent needs it yet, or whether "
+                   "assisted living or more help at home would still do."),
+        "title": "Memory Care in Evanston, IL: How to Check, Compare and Pay",
+        "h1": "Memory care in Evanston, IL: how to check, compare and pay",
+        "desc": ("How Illinois licenses memory care, how to check an Evanston "
+                 "setting in the state's lookup and Medicare Care Compare, who "
+                 "pays, and whom to call."),
+        "intent": "memory care evanston il / dementia care evanston / alzheimer's care evanston",
+        "answer": ("<strong>Check the state&rsquo;s record first, then visit with "
+                   "questions the record cannot answer.</strong> Memory care in an "
+                   "Illinois assisted living establishment is licensed and surveyed "
+                   "by the Illinois Department of Public Health (IDPH), not by "
+                   "Medicare: IDPH&rsquo;s Alzheimer&rsquo;s plan calls it &ldquo;a "
+                   "state licensure program with no federal oversight&rdquo;, and "
+                   "says the residents in both assisted living and memory care areas "
+                   "&ldquo;are private pay through an establishment contract&rdquo;. "
+                   "This site&rsquo;s "
+                   '<a href="/guides/licensed-assisted-living-evanston-idph-list/">list '
+                   "of the licensed assisted living establishments with an Evanston "
+                   "address</a>, read from the state&rsquo;s lookup, shows what each "
+                   "record says. For a nursing home, Medicare&rsquo;s Care Compare "
+                   "is the place to compare health inspections, staffing and quality "
+                   "measures. For a first call about dementia support, the Illinois "
+                   "Department on Aging&rsquo;s Senior HelpLine is 1-800-252-8966."),
+        "sources": srcs("idph_alz_plan", "idph_al_div", "medicare_nh_choosing_page",
+                        "medicare_nh_checklist", "medicare_ltc_cov", "idoa_helpline",
+                        "idoa_alz_dementia", "idoa_aaa_list", "cms_guide", "cms_guide_faq", "idoa_aps_reporting"),
+        "body": [
+            ("What memory care means under Illinois rules", [
+                "<p>IDPH&rsquo;s Alzheimer&rsquo;s plan for 2026 to 2029 describes "
+                "dementia care in three kinds of Illinois setting: memory care areas "
+                "in licensed assisted living establishments, Supportive Living "
+                "Program dementia care settings, and Special Care Units in skilled "
+                "nursing and intermediate care facilities. Each is checked in a "
+                "different place, and the sections below say where.</p>",
+                "<p>Assisted living and shared housing establishments are licensed "
+                "under the Assisted Living and Shared Housing Act, which IDPH lists "
+                "among its laws and rules. IDPH&rsquo;s Division of Assisted Living "
+                "is &ldquo;responsible for all state licensure and survey processes "
+                "for Assisted Living and Shared Housing establishments.&rdquo; "
+                "The plan says the division conducts annual and complaint surveys, incident report "
+                "investigations and follow-up surveys, and that &ldquo;There are "
+                "basic dementia provisions in the regulations for ALFs&rdquo;. The "
+                "more detailed Special Care Unit regulations it names apply to "
+                "skilled nursing and intermediate care facilities.</p>",
+                "<p>Two rules are worth knowing before any visit. Staff serving "
+                "people with dementia in an assisted living facility that provides "
+                "Alzheimer&rsquo;s or dementia services must take &ldquo;six hours "
+                "of initial dementia training and three hours of annual dementia "
+                "training thereafter&rdquo;, and Alzheimer&rsquo;s services "
+                "supervisors in assisted living facilities must take &ldquo;12 "
+                "hours of annual dementia training&rdquo;. And Illinois has an "
+                "Alzheimer&rsquo;s Disease and Related Dementias Special Care "
+                "Disclosure Act that &ldquo;requires licensed residential care "
+                "settings that provide specialized care to individuals with dementia "
+                "to disclose information about their program to the state agency "
+                "responsible for licensing of that setting&rdquo;.</p>",
+                "<p>That is the short version. "
+                '<a href="/guides/illinois-memory-care-assisted-living/">What '
+                "Illinois requires of memory care in assisted living</a> covers the "
+                "statewide rules in more depth.</p>",
+            ]),
+            ("Checking an Evanston assisted living establishment in the state&rsquo;s record", [
+                "<p>IDPH says it began licensing assisted living establishments in "
+                "July 2002 and that &ldquo;All establishments are required to submit "
+                "an annual renewal application with the applicable licensure "
+                "fee.&rdquo; Its Assisted Living page links to its list of licensed "
+                "Assisted Living and Shared Housing establishments, which is "
+                "IDPH&rsquo;s "
+                '<a href="https://llcs.dph.illinois.gov/s/facility-lookup">Facility '
+                "Lookup</a>.</p>",
+                "<p>To save a step, this site keeps "
+                '<a href="/guides/licensed-assisted-living-evanston-idph-list/">the '
+                "list of licensed assisted living establishments with an Evanston "
+                "address</a>, as read from the state&rsquo;s lookup, with the same "
+                "fields for each, including whether the record shows an "
+                "Alzheimer&rsquo;s Special Care Program. It does not rank or "
+                "recommend any of them. The lookup itself is always the current "
+                "record, so open it before you rely on a date or a field, and read "
+                "the survey reports on the record. "
+                '<a href="/guides/check-illinois-inspection-records/">How to check '
+                "an Illinois care community&rsquo;s inspection record</a> explains "
+                "how to read them.</p>",
+                "<p>Because of the disclosure law above, it is reasonable to ask any "
+                "setting that offers dementia care for the information about its "
+                "program that it disclosed to the state, and to compare it with "
+                "what you are told on a tour.</p>",
+                "<p>A Supportive Living Program dementia care setting is a different "
+                "thing: IDPH&rsquo;s plan says the Department of Healthcare and "
+                "Family Services oversees the Supportive Living Program, &ldquo;an "
+                "approved HCBS waiver for assisted living services&rdquo;, and that "
+                "its dementia care setting program was developed for "
+                "&ldquo;an affordable assisted living model for residents with "
+                "dementia.&rdquo; "
+                '<a href="/guides/illinois-supportive-living-program/">Illinois '
+                "Supportive Living Program, explained</a> covers how it works.</p>",
+            ]),
+            ("Checking a nursing home: Medicare Care Compare", [
+                "<p>For a nursing home, Medicare.gov&rsquo;s steps for choosing one "
+                "say to compare the quality of the homes you are considering on "
+                "three criteria: health inspection results, nursing home staffing "
+                "and quality measures. Search "
+                '<a href="https://www.medicare.gov/care-compare/?providerType=NursingHome">Care '
+                "Compare for nursing homes</a> by location. Medicare&rsquo;s "
+                "nursing home checklist asks: &ldquo;What is the nursing home&rsquo;s "
+                "rating (overall star, health inspections, staffing, quality "
+                "measures) at Medicare.gov/care-compare?&rdquo; and whether the "
+                "nursing home has corrected all citations on its last state "
+                "inspection report.</p>",
+                "<p>Care Compare is for nursing homes. It is not where an assisted "
+                "living establishment&rsquo;s record is kept; for that, use "
+                "IDPH&rsquo;s lookup above.</p>",
+            ]),
+            ("Questions to ask on a visit", [
+                "<p>Medicare.gov says to visit the nursing homes you are considering "
+                "before you make a final decision, and that if you cannot visit "
+                "yourself, you may want to ask a family member or friend to visit "
+                "for you. The same habit works for any memory care setting. These "
+                "questions follow from the Illinois rules above:</p>",
+                "<ul class=\"res__list\">"
+                "<li>Is the memory care area part of an IDPH assisted living "
+                "license, and under what name is the establishment listed in the "
+                "lookup?</li>"
+                "<li>May we see the information about your dementia program that you "
+                "disclosed to the state?</li>"
+                "<li>How many hours of dementia training have the staff who would "
+                "care for my parent completed, and when was their last annual "
+                "training?</li>"
+                "<li>Who is your Alzheimer&rsquo;s services supervisor?</li>"
+                "<li>What does the establishment contract say my parent will pay, "
+                "and what changes the price?</li>"
+                "</ul>",
+                "<p>Medicare&rsquo;s nursing home checklist has a section on caring "
+                "for residents with dementia. It is written for nursing homes, and "
+                "several of its questions are worth asking anywhere:</p>",
+                "<ul class=\"res__list\">"
+                "<li>&ldquo;Have staff received additional training on dementia "
+                "care?&rdquo;</li>"
+                "<li>&ldquo;What are the staff-to-resident ratios for dementia "
+                "care?&rdquo;</li>"
+                "<li>&ldquo;Will I have easy access to a safe outdoor area, including "
+                "if I&rsquo;m in a locked unit?&rdquo;</li>"
+                "<li>&ldquo;Does the nursing home offer activities at night when "
+                "residents may be awake?&rdquo;</li>"
+                "<li>Whether there are specific policies and procedures for the "
+                "care of residents with dementia, and whether they use "
+                "non-medication approaches as a first attempt to respond to "
+                "behavioral symptoms.</li>"
+                "</ul>",
+                "<p>For a fuller list of what to ask about price and contract terms, "
+                "see "
+                '<a href="/guides/assisted-living-quote-checklist-illinois/">the '
+                "assisted living quote checklist</a>.</p>",
+            ]),
+            ("What it costs, and who pays", [
+                "<p>Medicare.gov is plain: &ldquo;Medicare doesn&rsquo;t pay for "
+                "long-term care&rdquo;, and you pay all costs for non-covered "
+                "services, including most long-term care. In a licensed Illinois "
+                "assisted living establishment, IDPH&rsquo;s plan says residents of "
+                "memory care areas, like those in assisted living, are private pay "
+                "through an establishment contract. Prices are not on the "
+                "state&rsquo;s record, so ask each setting for its prices in "
+                "writing.</p>",
+                "<p>The same plan describes skilled nursing facilities as "
+                "&ldquo;Medicare, Medicaid, and private pay.&rdquo;, but for "
+                "long-term care Medicare.gov says Medicare doesn&rsquo;t pay, "
+                "&ldquo;including care in a nursing home or in the community&rdquo;, "
+                "and that you may be eligible for long-term care through Medicaid if "
+                "you meet your state&rsquo;s eligibility requirements. So for "
+                "long-term memory care in a nursing home, the public payer "
+                "Medicare.gov names is Medicaid, for a resident who qualifies; it "
+                "does not address VA benefits for a veteran, which "
+                '<a href="/guides/pay-for-memory-care-illinois/">how families pay '
+                "for memory care in Illinois</a> covers. The Supportive Living "
+                "Program is a Medicaid HCBS waiver, so it is the other setting where "
+                "public money can come in; IDPH&rsquo;s plan adds that &ldquo;The "
+                "resident is responsible for paying the cost of room and board to "
+                "the SLP provider.&rdquo; It also says "
+                "&ldquo;There are currently "
+                "20 SLP dementia care settings with approximately 520 "
+                "apartments.&rdquo; and that &ldquo;the availability of even costly "
+                "assisted living facilities (ALFs) with dementia care does not meet "
+                "the demand.&rdquo; "
+                '<a href="/guides/pay-for-memory-care-illinois/">How families pay '
+                "for memory care in Illinois</a> goes through Medicare, Medicaid, VA "
+                "benefits and insurance, and "
+                '<a href="/guides/assisted-living-cost-illinois/">what assisted '
+                "living costs in Illinois</a> gives the statewide figures.</p>",
+            ]),
+            ("Who to call for dementia support and a care consultation", [
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 for Illinois '
+                "Relay), Monday to Friday, 8:30 a.m. to 5:00 p.m. The Department on "
+                "Aging describes it as a vital connection point, linking people aged "
+                "60 and older and their caregivers to local resources and support "
+                "services in their communities.</p>",
+                "<p><strong>The Area Agency on Aging.</strong> The Department on "
+                "Aging says Area Agencies on Aging can assess a caregiver&rsquo;s "
+                "needs with a tool called TCARE and refer caregivers to programs such "
+                "as support groups, counseling services and gap filling services. "
+                "For respite, which it describes as short-term relief for caregivers "
+                "for an afternoon or several days, at home or in a facility-based "
+                "setting, it points to your local Area Agency on Aging or the "
+                "Illinois Respite Coalition&rsquo;s search tool. For suburban Cook County, "
+                "which includes Evanston, the Department&rsquo;s list names "
+                "AgeOptions, Inc., at "
+                '<a href="tel:+18006999043">1-800-699-9043</a> (for the suburban '
+                "Cook County area only) or "
+                '<a href="tel:+17083830258">708-383-0258</a>.</p>',
+                "<p><strong>A diagnosis first.</strong> The Department on Aging "
+                "advises always seeking the counsel of a healthcare provider, because "
+                "&ldquo;some conditions presenting as dementia are "
+                "reversible&rdquo;. "
+                '<a href="/guides/dementia-evaluation-parent-illinois/">Getting a '
+                "parent evaluated for dementia near Evanston</a> explains the "
+                "steps.</p>",
+                "<p><strong>Medicare&rsquo;s GUIDE model, for a parent still living "
+                "at home.</strong> CMS describes GUIDE as a voluntary, nationwide "
+                "model that began on July 1, 2024 and will run for 8 years, for "
+                "people with dementia enrolled in Medicare Parts A and B (not a "
+                "Medicare Advantage plan or PACE) who have not elected hospice. Its "
+                "participants are Medicare Part B enrolled providers and suppliers "
+                "who run dementia care programs. CMS says that &ldquo;As of July 2026, "
+                "patients living in a memory care unit are not eligible for "
+                "GUIDE.&rdquo; So GUIDE ends when a parent moves into a memory care "
+                "unit. A parent in assisted living or another residential care "
+                "community can get most GUIDE services only if the community has an "
+                "approved partnership with a GUIDE participant (required since July "
+                "1, 2026), and even then is not eligible for GUIDE respite services, "
+                "though CMS says the caregiver is still eligible for GUIDE caregiver "
+                "education and support. For a parent at home, the services include "
+                "care navigation, 24/7 access to a support line, caregiver training "
+                "and education, and respite services up to $2,500 annually for "
+                "qualifying caregivers. "
+                '<a href="/guides/medicare-guide-model-dementia-care/">The GUIDE '
+                "guide</a> explains it in more detail.</p>",
+                "<p><strong>If you suspect abuse or neglect</strong> of a parent 60 "
+                "or older living in the community, the statewide, 24-hour Adult "
+                "Protective Services Hotline is "
+                '<a href="tel:+18668001409">1-866-800-1409</a>. For other public '
+                "lines, see "
+                '<a href="/guides/illinois-who-to-call/">who to call in Illinois '
+                "when an older parent needs help</a>. For a problem with a parent "
+                "who already lives in an assisted living establishment, IDPH&rsquo;s "
+                "Assisted Living page links its complaint form, in PDF and "
+                "online. For a parent in a nursing facility, the Department on "
+                "Aging gives the Illinois Department of Public Health&rsquo;s Nursing "
+                'Home Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                "for a parent in a Supportive Living Program setting, the Department "
+                "of Healthcare and Family Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>.</p>',
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>Memory care is one level of care among several. "
+                '<a href="/guides/levels-of-senior-care-explained/">Assisted living, '
+                "memory care, skilled nursing and rehabilitation</a> sets out the "
+                "differences, and if you are still working out which level your "
+                'parent needs, the free <a href="/">six-question assessment</a> on '
+                "this site walks through that question and shows its reasoning. It "
+                "asks for no name, no email and no phone number, and your answers "
+                "never leave your device.</p>",
+                "<p>This page names no memory care setting and recommends none. It "
+                "does not give a local memory care price, because no source this "
+                "site cites publishes one for Evanston; "
+                '<a href="/guides/assisted-living-cost-illinois/">what assisted '
+                "living costs in Illinois</a> gives the Chicago-area and Evanston "
+                "assisted living figures this site has found.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -28548,6 +28827,13 @@ def local_al_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # Memory care in Evanston (ESCG worker ACQ-1501, 22 Dec 2026): named from the
+    # statewide memory-care guide (in place of the wandering guide) and from the
+    # Evanston licensed list (in place of the medication guide).
+    "memory-care-evanston": [
+        "illinois-memory-care-assisted-living",
+        "pay-for-memory-care-illinois",
+        "dementia-evaluation-parent-illinois"],
     # Northbrook who-to-call (ESCG worker ACQ-1324, 20 Dec 2026).
     "northbrook-who-to-call": [
         "senior-transportation-evanston",
@@ -28869,7 +29155,7 @@ RELATED = {
         "life-insurance-pay-for-assisted-living-illinois"],
     "illinois-memory-care-assisted-living": [
         "pay-for-memory-care-illinois",
-        "parent-with-dementia-wandering-missing-illinois",
+        "memory-care-evanston",
         "couple-different-care-needs-assisted-living-illinois"],
     "hospital-discharge-not-safe-to-go-home": [
         "parent-keeps-falling-at-home-illinois",
@@ -29109,7 +29395,7 @@ RELATED = {
     "licensed-assisted-living-evanston-idph-list": [
         "check-illinois-inspection-records",
         "lgbtq-parent-assisted-living-illinois",
-        "assisted-living-medication-help-illinois"],
+        "memory-care-evanston"],
     # 6 Dec 2026 (ESCG worker ACQ-484): named from the money-runs-out guide
     # (replacing the Supportive Living guide, which keeps 4 inbound) and the
     # life insurance guide (replacing Medicaid long-term care, which keeps 7).
@@ -29833,6 +30119,11 @@ def category_count(cat):
 
 
 CARDS = {
+    "memory-care-evanston": (
+        "Checking a community",
+        "Memory care in Evanston, IL: check, compare and pay",
+        "How Illinois licenses memory care, where to check an Evanston setting "
+        "in the state's record and Care Compare, who pays, and whom to call."),
     "northbrook-who-to-call": (
         "Getting oriented",
         "Who to call in Northbrook when a parent needs help",
