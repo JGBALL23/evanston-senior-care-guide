@@ -39446,10 +39446,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-22T02:18Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
-  "picked": "none (no ready tasks)",
-  "why": "Worked: planned distribution and search +0; industry-growth look and local-seo lab look found nothing new; stopped: no-worthwhile-work; resume: 12:00Z guide slot (Des Plaines town page)"
+  "utc": "2026-12-22T02:48Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (payload carried the 16 Dec Search Console read)",
+  "picked": "ACQ-1401 waiting_on_data (re-dated 1 Jan 2027 with new evidence); ACQ-848, ACQ-1009, ACQ-1435 left waiting on owner",
+  "why": "Worked: lab look found the State home-care directory refreshed 16 Nov (129 unexpired agencies near Evanston; IDPH flyer not out), underused-channels investigated, 2 lanes planned +0; stopped: no-worthwhile-work; resume: 22 Dec 12:00Z Des Plaines slot"
  },
  "last_verified_action": "ACQ-1501 done 2026-12-22T00:53Z: Built memory-care-evanston on drafts (e496fa9), names no community and nothing of line D; independent review (publish-ready after corrections), corrections in …",
  "last_stop": {
@@ -40527,25 +40527,165 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdBaARqyYEjgUMYrtr",
-   "utc": "2026-12-22T02:47Z",
-   "since_utc": "2026-12-22T02:42Z",
-   "stock_ready_start": 138,
-   "productive_min": 2,
-   "time_s": {
-    "lab": 326,
-    "planning": 13,
-    "tasks": 10
-   },
-   "mark_utc": "2026-12-22T02:47:49Z",
-   "deliverables": [
-    "lab:experiments built packet:ops/research/home-care-directory-freshness-2026-12-22.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdBaARqyYEjgUMYrtr",
+    "start_utc": "2026-12-22T02:42Z",
+    "end_utc": "2026-12-22T02:48Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (payload carried the 16 Dec Search Console read)",
+    "time_by_kind": {
+     "lab": 5,
+     "planning": 0,
+     "tasks": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 36,
+     "chars": 208448,
+     "status_calls": 3,
+     "status_chars": 117477,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 5
+    },
+    "refused_by": {
+     "ledger: True": 1,
+     "close: OPERATOR STOCK is short by 31 the": 2,
+     "close: backlog discovery is due and this session": 1,
+     "ledger-set: True": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "keep"
+     ],
+     "annex_chars": 14844
+    },
+    "outcome": "Worked: lab look found the State home-care directory refreshed 16 Nov (129 unexpired agencies near Evanston; IDPH flyer not out), underused-channels investigated, 2 lanes planned +0; stopped: no-worthwhile-work; resume: 22 Dec 12:00Z Des Plaines slot",
+    "done": 0,
+    "changed": 5,
+    "tasks": "ACQ-1401 waiting_on_data (re-dated 1 Jan 2027 with new evidence); ACQ-848, ACQ-1009, ACQ-1435 left waiting on owner",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-22T04:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 4.6,
+    "budget_used_hours_7d": 14.8,
+    "productive_min": 2,
+    "deliverables": [
+     "lab:experiments built packet:ops/research/home-care-directory-freshness-2026-12-22.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "The constraint (too few families at a decision reach the guide; 0 inquiries in 28 days) and its plays. Investigated underused-channels today with sources read (State representative's page still lists the guide; 9 town pages live; town pages have no search read yet; verify-a-line pool 0). Planned distribution and search: no new evidence since the 02:12Z pass (main da6ff65, newest Search Console read 19 Dec, 35 posts ready). Event waits ACQ-848, ACQ-1009, ACQ-1435: no owner answer recorded. The owner decision of 22 Dec 00:08Z is for the supervising session's actions (Tuesday ad, one admin email, findhelp form); its worker item ACQ-1500 is done. Lab look (lens experiments) on the untested HOME…",
+     "open": {
+      "play": {
+       "basis": "external-event",
+       "why": "TOWN-PAGES (the only play the worker can execute) has its next step, the Des Plaines build, at the owner's new guide slot of 22 Dec 06:00 Chicago (12:00Z), source pack ready; EMAIL-VERIFY-LINE waits for a live page nami…"
+      },
+      "investigation": {
+       "basis": "needs-evidence",
+       "why": "underused-channels investigated this session (outcome nothing; reopens with the 23/30 Dec Search Console reads). The other open areas were checked against the records: about 35 channel classes searched in the work files…"
+      },
+      "operator stock": {
+       "basis": "low-value",
+       "why": "138 ready cover 22 and 23 Dec in full and 19 for 24 Dec; every class on the stock list is recorded as giving nothing between 13 and 21 Dec, and the measured yield is about one visitor per 50 to 100 sends (ledger EMAIL-O…"
+      },
+      "project discovery": {
+       "basis": "owner-approval",
+       "why": "One lab look done this session (experiments: HOME-CARE-STATE-LIST, report ops/research/home-care-directory-freshness-2026-12-22.md). The remaining due lens is 'model': the private table holds the assessed ways of earnin…"
+      },
+      "planning": {
+       "basis": "low-value",
+       "why": "distribution and search planned this session with 0 added (no evidence newer than the 02:12Z pass: main da6ff65, Search Console 19 Dec, 35 posts ready); the other six lanes were planned between 00:57Z and 02:12Z with no…"
+      },
+      "backlog discovery": {
+       "basis": "low-value",
+       "why": "the fallback ran three avenues (search, quality, channels) at 01:42Z with 0 added; main, the search data and the replies have not changed since"
+      }
+     },
+     "constraint": {
+      "ten_times": "Ten times the best-yielding play (pages that name new local offices, then verify-a-line emails) needs more town pages than the owner's three-a-day limit allows and a measured search yield first; that ceiling is his, to be put to him with the 23/30 Dec reads.",
+      "next_best": "Build Des Plaines in the 12:00Z slot (held until then by the owner's three-a-day limit); filling 31 stock emails for 24 Dec to used-up classes was the best authorized action not taken: about one visitor per 50-100 sends.",
+      "worthwhile_when": "22 Dec 12:00Z (new guide slot and the operating window), a Search Console read dated after 19 Dec, an owner answer on lines C to F or the way of earning, or a new reply from an organisation."
+     }
+    },
+    "considered": "event waits ACQ-848/1009/1435: no answer; owner decision 22 Dec 00:08Z: supervisor's part, worker item ACQ-1500 done; plan distribution +0 and search +0 (no new evidence since 02:12Z); investigate underused-channels: nothing; lab experiments: HOME-CARE-STATE-LIST evidence updated; stock: all classes used up, 22-23 Dec full; fallback: ran 01:42Z +0, nothing changed; lab model: waits on owner; TOWN-PAGES: slot opens 12:00Z",
+    "resume_when": "22 Dec 12:00Z (window and guide slot), the 04:00Z night watch monitor, a newer Search Console read, or an owner answer",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-22T02:48Z",
+      "run": "cse_014eaiSdBaARqyYEjgUMYrtr",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "experiments",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "model"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 138,
+     "ready_end": 138,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "packet:ops/research/home-care-directory-freshness-2026-12-22.md"
+     ]
+    },
+    "next_work": [
+     "play: EMAIL-VERIFY-LINE, next step: Wait for a new line on a live page naming an organisation not yet written to (the Niles page, PR #453, adds 0; Des Plaines town page, TOWN-PAGES, may add some): run ops/…",
+     "play: TOWN-PAGES, next step: From 22 Dec 06:00 Chicago (a new guide slot): build Des Plaines from the source pack ops/research/town-des-plaines-sources-2026-12-21.md (5 offices confirmed on their ow…",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "investigation: 4 areas of the owner's list of 21 Dec 2026 have had no look yet (unexplored-channels, limiting-assumptions, alternative-approaches, independent-revenue)",
+     "operator stock: short by 31 (first day to fill: 2026-12-24)",
+     "project discovery: lens model",
+     "planning: build, publish, demand, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdyomkk4eLDpC7goAX",
     "start_utc": "2026-12-22T02:11Z",
@@ -50642,136 +50782,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeY5EwnRaEpbtxneZS",
-    "start_utc": "2026-12-19T14:56Z",
-    "end_utc": "2026-12-19T15:00Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
-    "time_by_kind": {
-     "planning": 3,
-     "lab: nothing found": 1,
-     "close": 1
-    },
-    "helper": {
-     "calls": 22,
-     "chars": 138473,
-     "status_calls": 2,
-     "status_chars": 93920,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 1
-    },
-    "refused_by": {
-     "close: OPERATOR STOCK is short by 44 the": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "keep"
-     ],
-     "annex_chars": 5857
-    },
-    "outcome": "Worked: demand sweep +0, technical plan +0 (clean live crawl), lab partners empty; stopped: no-worthwhile-work; resume: sweep search-console 18:55Z or a new Search Console read",
-    "done": 0,
-    "changed": 3,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-19T18:55Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 1.7,
-    "budget_used_hours_7d": 21.1,
-    "productive_min": 1,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "class": "searched-nothing",
-    "stop": {
-     "reconsidered": "What holds the business back by the numbers: 112 qualified visitors and 0 inquiries in 28 days, 6 tour-form views; Search Console 5405 impressions and 22 clicks (16 Dec read), local care-type searches at positions 67 to 90. Since the 14:35Z session nothing new has arrived (payload is the same 16 Dec read, no scoreboard row after 08:43Z). Weighed this session: demand topics (DEMAND.md three open slots full), a technical crawl of the live site (clean: 123 pages, 190 internal links all 200; ilga.gov TLS chain and bot-block 403s are not defects), and a lab look at who ranks for Evanston memory-care searches (only the City Dementia Friendly page is non-commercial, already approached). Ledger LOC…",
-     "open": {
-      "operator stock": {
-       "basis": "needs-evidence",
-       "why": "21 and 22 Dec are full (50 each); 23 Dec is short 44, but every class pool was screened 13 to 18 Dec and gave nothing; a new batch would repeat the same pools. It reopens with a new town page, an organisation reply, or …"
-      },
-      "project discovery": {
-       "basis": "low-value",
-       "why": "Lab look this session (lens partners) was empty; lens channels and the other lenses were examined in the last hours on the same evidence; the next real input is the search-console sweep at 18:55Z and the 23 Dec read."
-      },
-      "planning": {
-       "basis": "low-value",
-       "why": "build, search, distribution and partnerships were planned 13:01Z to 14:33Z today on the same evidence with +0 or their tasks taken; technical planned now (clean); conversion waits for 25 tour-form views (external-event)…"
-      },
-      "backlog discovery": {
-       "basis": "low-value",
-       "why": "Covered by project discovery this session and by the frontier (991 questions explored, none open); no new evidence since the previous session's fallback 20 minutes before this one."
-      }
-     }
-    },
-    "considered": "sweep demand-questions +0 (3 open slots full); plan technical +0 (crawl clean; ilga.gov TLS chain and bot-block 403s not defects); lab partners empty; lanes build/search/distribution/partnerships planned earlier today on same evidence; conversion and publish wait on events; stock 23 Dec short 44, all class pools used up 13-18 Dec; Control row length warning is stale (store records 33727 as the checked core)",
-    "resume_when": "sweep search-console at 18:55Z, a new Search Console read, an operator reply, or a DEMAND slot freeing",
-    "sweep_due_left": [],
-    "sessions_24h": 26,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-19T15:00Z",
-      "run": "cse_014eaiSeY5EwnRaEpbtxneZS",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "partners",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "channels"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 106,
-     "ready_end": 106,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 10,
-     "empty_minutes": 3,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "operator stock: short by 44 (first day to fill: 2026-12-23)",
-     "project discovery: lens channels",
-     "planning: build, publish, demand, search",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-22T02:18Z",
+   "written_utc": "2026-12-22T02:48Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -78442,5 +78456,5 @@
   },
   "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026."
  },
- "next_discovery": "Next: 12:00Z 22 Dec guide slot (TOWN-PAGES Des Plaines), 14:00Z package cut, 15:00Z ACQ-1399 read, Search Console read of 23 Dec. Waiting on Joseph: lines C, D, E, F, the way of earning, the essay and Nextdoor."
+ "next_discovery": "Next: 04:00Z night watch; 12:00Z 22 Dec guide slot (TOWN-PAGES Des Plaines); 14:00Z package cut; Search Console read of 23 Dec; 1 Jan 2027 re-check IDPH for the P.A. 104-0666 flyer (ACQ-1401; State directory refreshed 16 Nov, 129 unexpired agencies near Evanston). Waiting on Joseph: lines C, D, E, F, the way of earning, the essay and the neighbourhood network."
 }
