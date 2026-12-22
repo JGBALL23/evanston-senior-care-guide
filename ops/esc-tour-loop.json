@@ -41041,13 +41041,15 @@
    "stock_ready_start": 135,
    "time_s": {
     "planning": 103,
-    "tasks": 678
+    "tasks": 678,
+    "lab": 30
    },
-   "mark_utc": "2026-12-22T18:10:01Z",
+   "mark_utc": "2026-12-22T18:10:31Z",
    "productive_min": 4,
    "deliverables": [
     "verification:ops/reviews/live/links-memory-care-evanston.md",
-    "pr:PR #463"
+    "pr:PR #463",
+    "lab:search-demand built pr:463"
    ]
   },
   "monitor": {
@@ -73138,10 +73140,10 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-21T18:28Z",
-     "run": "cse_014eaiSegwnXkaazQuzdkg4d",
+     "last_utc": "2026-12-22T18:10Z",
+     "run": "cse_014eaiSc6bVmYUCi96RU38Z4",
      "project": null,
-     "result": "Lab look, 21 Dec 2026 (cse_014eaiSegwnXkaazQuzdkg4d). Lens offered: search-demand. Question taken: does the newest Search Console read show a cluster that no live project covers, and has the town-page play (TOWN-PAGES, GEOGRAPHY) produced its first search signal? Read today. Records: ops/research/gsc-2026-12-20-chrome.md (newest read on file; owner's browser, 24-hour view of 19-20 Dec); the launch payload's Make read (dated 16 Dec, period 16 Nov-13 Dec, older than the 19 Dec read already used by ACQ-1403); ops/research/lab-town-search-gap-2026-12-18.md; ledger entries TOWN-PAGES, GEOGRAPHY, L…",
+     "result": "Lens search-demand, 22 Dec 2026. Sources read today: evanstonseniorcareguide.com/sitemap.xml; ten live pages (assisted-living-evanston, /guides/, pay-for-memory-care-illinois, illinois-memory-care-assisted-living, dementia-evaluation-parent-illinois, evanston-who-to-call, nursing-homes-evanston, evanston-respite-care, medicare-guide-model-dementia-care, parent-with-dementia-wandering-missing-illinois); the five town who-to-call pages merged today; main's build-guides.py RELATED and LOCAL_AL_GUIDES; the Search Console payload of this launch (16 Nov-13 Dec) and the 19/20 Dec reads on file; ops/…",
      "marker": "2026-12-19T15:31Z"
     },
     "local-intent": {
@@ -73272,6 +73274,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-22T18:10Z",
+     "run": "cse_014eaiSc6bVmYUCi96RU38Z4",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:463"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lens search-demand, 22 Dec 2026. Sources read today: evanstonseniorcareguide.com/sitemap.xml; ten live pages (assisted-living-evanston, /guides/, pay-for-memory-care-illinois, illinois-memory-care-assisted-living, dementia-evaluation-parent-illinois, evanston-who-to-call, nursing-homes-evanston, evanston-respite-care, medicare-guide-model-dementia-care, parent-with-dementia-wandering-missing-illinois); the five town who-to-call pages merged today; main's build-guides.py RELATED and LOCAL_AL_GUIDES; the Search Console payload of this launch (16 Nov-13 Dec) and the 19/20 Dec reads on file; ops/research/decision-search-map.md; the open pull requests. Candidates weighed: (1) the local memory-care cluster (72 impressions, 0 clicks; map gaps 1 and 5): its page went live today with only two inbound links -> built PR #463 (four topical guides link it), reader verified. (2) the five new town pages: 2 to 4 inbound links each, meet the site's two-inbound rule -> nothing to do. (3) nursing-homes-evanston (48 local impressions): list of homes is owner line D (#434) -> held. (4) assisted-living-evanston (61): Westminster Place presentation -> owner. (5) statewide near-page-one pages (preadmission screening 10.7, estate recovery 8.2): titles and descriptions changed in ACQ-987/990/1392 and under measurement; no new read since -> wait for the 23 Dec read. Verdict: one gap built (PR #463); the rest wait on owner line D or on the next Search Console read."
+    },
     {
      "utc": "2026-12-22T17:30Z",
      "run": "cse_014eaiSdJVPgXfdGDDUnZ8t1",
@@ -74003,18 +74019,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lab look, lens local-seo, 20 Dec 2026 (ESCG worker cse_014eaiSf9tmJk8nQexXjtXhy). Read page one today for six local queries (senior apartments, low income senior housing, independent living, memory care, nursing homes, senior living, each with Evanston): all weak or mixed (national directories, listing sites); evanstonseniorcareguide.com in none. Candidates: (1) NEW: a current sourced list of Evanston's four subsidized senior buildings (HUD, HACC; City guide found is from 2017) on the live independent-living guide: queued as experiment ACQ-1437, ledger AFFORDABLE-SENIOR-HOUSING. (2) memory care / nursing homes / assisted living pages: built, held for the owner (line D, #418, #432, #434). (3) outside links: the Evanston Public Library housing directory (epl.org community-organizations-directory, housing) appears for four of the six queries and the Levy Senior Center's dementia-friendly resources page for memory care: the keepers to ask once a local page is live; an operator item, not written this session."
-    },
-    {
-     "utc": "2026-12-20T00:13Z",
-     "run": "cse_014eaiSaeXaJvektAkpsCjDF",
-     "lens": "search-demand",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": false,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lab look 20 Dec 2026 00:2xZ, lens search-demand (cse_014eaiSaeXaJvektAkpsCjDF). Read first: ledger (LOCAL-INTENT, SEARCH-STATEWIDE, EASIER-LOCAL-SEARCHES), the 19 Dec search-demand look (same payload: the 16 Dec Make read, 16 Nov-13 Dec), projects PJ01, PJ06, PJ30 (they cover the Medicare page, the Evanston local-intent pages and the guides at positions 8-15), research gsc-2026-12-19-chrome. The routine-fire payload carries no newer read than the 19 Dec Chrome read already on file. New evidence read today: Netlify referrers for the last 24 hours (to 00:13Z 20 Dec): google.com 25 requests (requests, not visitors; the 21:44Z session saw 21 for 19 Dec), the site's own pages as most other referrers, test-worker and g-camera tags. Candidates weighed: (1) Illinois Medicare-assisted-living variant: page one read on 19 Dec, gap is authority, no new page warranted; (2) benefit-access-program and preadmission at 10-18: inside PJ30, read due 23 Dec; (3) Evanston memory care/assisted living at 63-90: PJ06, read due 23 Dec; (4) the Google referral rise: cannot be split by landing page from referrer totals; the 23 Dec Search Console read answers it. Verdict: empty sprint; nothing built. Every cluster with impressions is covered by a live project whose read falls on 23 Dec."
     }
    ],
    "lenses": [
@@ -74167,7 +74171,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-22T17:30Z",
+    "last_utc": "2026-12-22T18:10Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
