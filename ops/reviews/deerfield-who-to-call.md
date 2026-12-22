@@ -88,3 +88,14 @@ Quotations checked: 15. Claims scope-checked: 11. Scope defects: 1. Corrections 
 Reopened: "The Department says: "Anonymous reports are accepted."" is applied to the nursing-home and SLP lines as well; the source says it only of Adult Protective Services reports about people living in the community. Replace with "For reports to the Adult Protective Services Hotline about a parent living in the community, the Department says: "Anonymous reports are accepted."", and change "That page names no line" to "The Department's Report Abuse page names no line".
 Reader: agent in cse_014eaiScMnZ2KEmk83YatmhA
 Corrections applied: claude/town-deerfield 10e2b78, 2026-12-22, cse_014eaiScMnZ2KEmk83YatmhA (reopened sentence and the 'That page' wording)
+
+## Reader check 2026-12-22 (commit 10e2b78)
+
+Commit 10e2b78 on claude/town-deerfield (clone: /tmp/reader-deerfield-who-to-call-check2). quotecheck.py: 15 quotations, 15 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 12 cited pages, 0 unreadable. I fetched the IDoA Report Abuse page (ilaging.illinois.gov/protectionadvocacy/abuse-reporting.html, 200) and the IDoA APS page (200) myself today. The commit changes one paragraph in build-guides.py and the same paragraph in _dist; they match. Internal links /guides/illinois-care-facility-complaint/ and /guides/illinois-elder-abuse-reporting/ exist on origin/main, and the care-facility guide on main covers assisted living ("Ombudsman or IDPH").
+
+- "For reports to the Adult Protective Services Hotline about a parent living in the community, the Department says: "Anonymous reports are accepted."" Source, IDoA Report Abuse page, heading "Report Abuse": "Report suspected abuse, neglect, exploitation, and self-neglect of adults age 60 or older and people with disabilities age 18-59 living in your community. The Adult Protective Services Act provides that people ... are immune ... Anonymous reports are accepted.", followed under "How to Report Abuse" by the "statewide, 24-hour Adult Protective Services Hotline: 1-866-800-1409". Quotation exact. Same scope: limited to APS reports about a person living in the community; no longer reads as applying to the IDPH nursing-home or HFS SLP lines.
+- "The Department's Report Abuse page names no line for an assisted living that is not a Supportive Living Program setting; the guide to reporting a problem at a care facility, above, covers that case." Source, same page, "How to Report Abuse": lines only for the APS Hotline, "For residents who live in nursing facilities" (1-800-252-4343) and "For residents who live in Supportive Living Program (SLP) settings" (1-844-528-8444). Same scope; "The Department's Report Abuse page" now names the page unambiguously, and the site's care-facility guide linked earlier in the paragraph covers assisted living.
+
+Corrections verified
+Reader: agent in cse_014eaiScMnZ2KEmk83YatmhA
+Corrections verified: 2026-12-22, agent in cse_014eaiScMnZ2KEmk83YatmhA

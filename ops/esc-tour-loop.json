@@ -543,21 +543,6 @@
    "not_before_utc": "2026-12-23T21:00Z",
    "score": 9.0,
    "found_utc": "2026-12-21T21:03Z"
-  },
-  {
-   "id": "ACQ-1533",
-   "task": "Verify the corrections to deerfield-who-to-call",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:deerfield-who-to-call:10e2b78",
-   "priority": 1,
-   "evidence": "correction commit 10e2b78 on claude/town-deerfield",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-22T20:16Z"
   }
  ],
  "completed": [
@@ -40082,6 +40067,28 @@
    },
    "done_utc": "2026-12-22T20:16Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1533",
+   "task": "Verify the corrections to deerfield-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:deerfield-who-to-call:10e2b78",
+   "priority": 1,
+   "evidence": "correction commit 10e2b78 on claude/town-deerfield",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-22T20:16Z",
+   "result": "Further independent reader (agent in cse_014eaiScMnZ2KEmk83YatmhA) checked 10e2b78: both changed sentences hold in wording and scope, 15/15 quotations found; 'Corrections verified' in the packet. Review PR #465 opened against main from claude/town-deerfield.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #465"
+   },
+   "done_utc": "2026-12-22T20:17Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -40092,7 +40099,7 @@
   "picked": "none",
   "why": "Worked: markets lab look found an unanswered dialysis question, queued as a DEMAND topic on drafts; stopped: no-worthwhile-work; resume: 23 Dec 12:00Z"
  },
- "last_verified_action": "ACQ-1532 done 2026-12-22T20:16Z: Reader check (agent in cse_014eaiScMnZ2KEmk83YatmhA) of 7e93fc0: 15/15 quotations found; the scoping of township services, Moraine contact, HelpLine hours, Goi…",
+ "last_verified_action": "ACQ-1533 done 2026-12-22T20:17Z: Further independent reader (agent in cse_014eaiScMnZ2KEmk83YatmhA) checked 10e2b78: both changed sentences hold in wording and scope, 15/15 quotations found; '…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -41167,26 +41174,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScMnZ2KEmk83YatmhA",
-   "utc": "2026-12-22T20:16Z",
+   "utc": "2026-12-22T20:17Z",
    "since_utc": "2026-12-22T19:56Z",
    "stock_ready_start": 89,
    "time_s": {
     "planning": 632,
-    "tasks": 576
+    "tasks": 669
    },
-   "mark_utc": "2026-12-22T20:16:08Z",
+   "mark_utc": "2026-12-22T20:17:41Z",
    "deliverables": [
     "review_packet:ops/reviews/caregiver-support-groups-evanston.md",
     "verification:brain.northwestern.edu/care-and-support/index.html",
     "publish_pr:PR #464",
     "review_packet:ops/reviews/deerfield-who-to-call.md",
-    "verification:ops/reviews/deerfield-who-to-call.md"
+    "verification:ops/reviews/deerfield-who-to-call.md",
+    "publish_pr:PR #465"
    ],
-   "productive_min": 4,
-   "current": {
-    "what": "ACQ-1533",
-    "since_utc": "2026-12-22T20:16Z"
-   }
+   "productive_min": 6
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
@@ -52064,9 +52068,10 @@
      454,
      456,
      457,
-     458
+     458,
+     465
     ],
-    "owner_open": 6,
+    "owner_open": 7,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-22T03:12Z",
     "last_plan_result": "Ledger TOWN-PAGES next step: Des Plaines from the 21 Dec source pack; owner's three-guides-a-day limit used for 21 Dec Chicago, so queued ACQ-1510 with not_before 22 Dec 13:15Z (after the 06:00 Chicago slot and the drafts window). No other build candidate: Winnetka source refused (403); home-care s…",
