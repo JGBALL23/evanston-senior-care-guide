@@ -792,14 +792,14 @@
    "status": "running",
    "public_safe": true,
    "hypothesis": "Families and answer engines look for this account; no local page gives it; it is linked and quoted by people who advise families.",
-   "tried": "19 Dec 2026: page built as review PR #429 (OIG AO 14-01, five questions, free public lines); reviewed publish-ready by an independent automated reader.",
-   "result": "Waiting on merge with the package; then the Search Console reads.",
+   "tried": "19 Dec 2026: page built as review PR #429 (OIG AO 14-01, five questions, free public lines); reviewed publish-ready by an independent automated reader. #429 was closed as superseded on 21 Dec: the page was re-cut on main as #448 (merged 21 Dec 15:16Z) and is live at /guides/senior-living-adviser-who-pays-illinois/ (HTTP 200, read 22 Dec 2026).",
+   "result": "Live since 21 Dec 2026; no read yet. Baseline (Search Console, 16 Nov-13 Dec, read of 16 Dec carried in the 22 Dec fire payload): the local query 'dementia senior care advisor evanston il' had 8 impressions at average position 59.6 before the page existed. Internal links, read 22 Dec: levels-of-senior-care-explained links to it; assisted-living-evanston, illinois-memory-care-assisted-living, pay-for-memory-care-illinois and dementia-evaluation-parent-illinois do not.",
    "why": "Not tried before: every lens look treated the placement services only as competitors.",
-   "unknown": "Whether a page of this kind is linked, and by whom.",
+   "unknown": "Whether a page of this kind is linked, and by whom; whether it takes the local adviser query.",
    "reopen_when": "Read at the Search Console reads nearest 16 Jan and 13 Feb 2027.",
    "sources": "ops/research/growth-evidence-2026-12-19.md, sections 3 and 4",
-   "updated_utc": "2026-12-19T18:58Z",
-   "updated_by": "cse_014eaiSePdF7ueLrr3eM1J2G",
+   "updated_utc": "2026-12-22T18:28Z",
+   "updated_by": "cse_014eaiSdaV4oWkStHu5LSyBS",
    "first_utc": "2026-12-19T18:32Z",
    "running_since_utc": "2026-12-19T18:58Z",
    "history": [
@@ -808,7 +808,39 @@
      "from": "untested",
      "to": "running"
     }
-   ]
+   ],
+   "volume": {
+    "attempt": "one sourced page on who helps a family choose and who pays them; costs one build and one review",
+    "now": "one page live since 21 Dec 2026; no further attempts a week planned",
+    "next_step": "At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but sits below position 30, propose one link to it from the dementia and memory care pages (review PR against main), not before.",
+    "who": "worker",
+    "result": "Live since 21 Dec 2026; no visits or queries measured yet (no Search Console read covers it).",
+    "ten_times": "Ten such pages would mean other 'who helps' accounts (care managers, elder law, discharge planners); not justified before this one is read.",
+    "scale_when": "The page shows for adviser or 'who pays' queries near Evanston within the top 30, or a family reaches the tour form or assessment from it.",
+    "stop_when": "By the 13 Feb 2027 read: no impressions for adviser queries and no visits: record failed-hypothesis.",
+    "ceiling": {
+     "what": "evidence: no Search Console read covers the page yet",
+     "held_by": "evidence"
+    },
+    "updated_utc": "2026-12-22T18:28Z",
+    "changes": [
+     {
+      "utc": "2026-12-22T18:28Z",
+      "by": "cse_014eaiSdaV4oWkStHu5LSyBS",
+      "keys": [
+       "attempt",
+       "ceiling",
+       "next_step",
+       "now",
+       "result",
+       "scale_when",
+       "stop_when",
+       "ten_times",
+       "who"
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "HOME-CARE-STATE-LIST",
