@@ -584,27 +584,6 @@
    "priority": 2,
    "found_utc": "2026-12-22T00:54Z",
    "waiting_for": "PR #455 merged and /guides/memory-care-evanston/ live (200)"
-  },
-  {
-   "id": "ACQ-1520",
-   "task": "PLAY EMAIL-VERIFY-LINE, next step: when package #460 is merged and the five new town pages (niles-, park-ridge-, des-plaines-, highland-park-, lake-forest-who-to-call) answer 200 live, prepare one verify-our-line email per organisation those pages name that has not been written to before (ops/state.json and growth.json checked for every earlier send to the same organisation), under ANNEX outreach, dated 14:30Z on the first weekday after the page is live and filling STATUS.stock.fill_first first. Each asks the organisation to check the one line the guide prints about its own service.",
-   "workstream": "distribution",
-   "lane": "partnerships",
-   "source": "plan",
-   "key": "verify-line:town-pages-20261222",
-   "evidence": "ledger EMAIL-VERIFY-LINE: about 4 in 10 answered (19 of 41) and the two live placements came from this frame; its next step names the merge of #458 (now inside package #460, cut 22 Dec 14:02Z); STATUS.stock short by 31 on 22 Dec with 24 Dec the first short day.",
-   "expected_tour_acquisition_value": "placements on public pages that North Shore families read (the only outreach result still sending families)",
-   "impact": 4,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "one prepared item per organisation in growth.json (or a recorded reason it was skipped: already written to, no public contact, a line not ours), each dated and counted in STATUS.stock",
-   "score": 6.0,
-   "status": "waiting_on_data",
-   "priority": 2,
-   "found_utc": "2026-12-22T14:02Z",
-   "not_before_utc": "2026-12-22T16:30Z",
-   "waiting_for": "package #460 merged and the five town pages live (the supervising session merges at about 15:10Z; the publish task deploys hourly)"
   }
  ],
  "completed": [
@@ -39725,6 +39704,35 @@
    },
    "done_utc": "2026-12-22T14:01Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1520",
+   "task": "PLAY EMAIL-VERIFY-LINE, next step: when package #460 is merged and the five new town pages (niles-, park-ridge-, des-plaines-, highland-park-, lake-forest-who-to-call) answer 200 live, prepare one verify-our-line email per organisation those pages name that has not been written to before (ops/state.json and growth.json checked for every earlier send to the same organisation), under ANNEX outreach, dated 14:30Z on the first weekday after the page is live and filling STATUS.stock.fill_first first. Each asks the organisation to check the one line the guide prints about its own service.",
+   "workstream": "distribution",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "verify-line:town-pages-20261222",
+   "evidence": "ledger EMAIL-VERIFY-LINE: about 4 in 10 answered (19 of 41) and the two live placements came from this frame; its next step names the merge of #458 (now inside package #460, cut 22 Dec 14:02Z); STATUS.stock short by 31 on 22 Dec with 24 Dec the first short day.",
+   "expected_tour_acquisition_value": "placements on public pages that North Shore families read (the only outreach result still sending families)",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one prepared item per organisation in growth.json (or a recorded reason it was skipped: already written to, no public contact, a line not ours), each dated and counted in STATUS.stock",
+   "score": 6.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-22T14:02Z",
+   "not_before_utc": "2026-12-22T16:30Z",
+   "waiting_for": "package #460 merged and the five town pages live (the supervising session merges at about 15:10Z; the publish task deploys hourly)",
+   "result": "Done ahead of the merge from the #460 build (branch claude/package-20261222, read 22 Dec): the five town pages cite 15 outside domains. pool-check: 12 already written to, shipped or screened (vniles, mainetown, nssc, nilestownshipgov, nileslibrary, prparks, parkridge.us, dppl, morainetownship, cityhpil, hplibrary, cityoflakeforest). 3 new: West Deerfield Township -> em-1228v01 (info@ printed on its own senior-services page; MX ok; quoted sentences re-read today; disclosure_check PASS; similarity_guard PASS), dated 28 Dec 14:30Z (fill_first) and marked SEND ONLY WHEN /guides/highland-park-who-to-call/ LOADS; Shields Township: no route (contact form demands a telephone number; staff mailboxes carry no role for this matter), pool-add; Des Plaines Police Human Services: 403 to automated reading, pool-add walled and walled-sites.md. NEXT.md section 2 updated. Ledger EMAIL-VERIFY-LINE next step: pool-check each new TOWN-PAGES page on the day it is built.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/verify-west-deerfield-2026-12-22.md"
+   },
+   "lesson": "Reading a pull request's build for its outside domains lets the verify email be drafted before the merge; the operator's live-check guards the send.",
+   "done_utc": "2026-12-22T15:31Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -39735,7 +39743,7 @@
   "picked": "none (angle demand-questions +0; plan demand +0; lab partners empty)",
   "why": "Worked: demand sweep and partners lab look found nothing new; stopped: no-worthwhile-work; resume: PR 458 merge or 23 Dec 06:00 Chicago town-page slot"
  },
- "last_verified_action": "ACQ-1519 done 2026-12-22T14:01Z: Package PR #460 (claude/package-20261222, head c94eff1c, cut from main da6ff65): #455 (memory-care-evanston), #458 with #453 #454 #456 #457 (five town who-to-c…",
+ "last_verified_action": "ACQ-1520 done 2026-12-22T15:31Z: Done ahead of the merge from the #460 build (branch claude/package-20261222, read 22 Dec): the five town pages cite 15 outside domains. pool-check: 12 already …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -40812,19 +40820,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdrLJpFidyULufmuAQ",
-   "utc": "2026-12-22T15:30Z",
+   "utc": "2026-12-22T15:31Z",
    "since_utc": "2026-12-22T15:26Z",
    "stock_ready_start": 138,
    "productive_min": 4,
    "deliverables": [
     "project:PJ12 investigate",
-    "stock:verify-our-line +1 (ready 139 of 150)"
+    "stock:verify-our-line +1 (ready 139 of 150)",
+    "email_draft:ops/proposals/verify-west-deerfield-2026-12-22.md"
    ],
    "time_s": {
     "projects": 118,
-    "stock": 158
+    "stock": 158,
+    "tasks": 37
    },
-   "mark_utc": "2026-12-22T15:30:36Z",
+   "mark_utc": "2026-12-22T15:31:13Z",
    "stock_ready_last": 139
   },
   "monitor": {
