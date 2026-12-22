@@ -568,3 +568,17 @@ Reopened: the diagram item "A $0 coinsurance band does not mean a free stay. Day
 
 Reader: agent in cse_014eaiSdi7DEt7W751bcMDEh
 Corrections applied: claude/accuracy-20261222 e8283ba, 2026-12-22, cse_014eaiSdi7DEt7W751bcMDEh
+
+## Reader check 2026-12-22
+
+Commit checked: e8283ba on claude/accuracy-20261222 (one changed sentence, same text in _dist/guides/does-medicare-pay-for-senior-care/index.html and diagrams.py; .ilga-bundle.pem removed from the repo). quotecheck: 32 quotations, 32 found, 0 NEAR MATCH, 0 NOT FOUND, 25 cited pages, 0 unreadable. I fetched https://www.medicare.gov/coverage/skilled-nursing-facility-snf-care myself today as well. The changed sentence has no link, so there is nothing to check against main.
+
+- Sentence: "A $0 coinsurance band does not mean a free stay. Under Original Medicare, days 1–20 carry no daily coinsurance on a covered stay, but the Part A deductible of $1,736 may still apply for the benefit period ($1,776 in 2027); in a Medicare Advantage plan, Medicare.gov says, you may be charged copayments during the first 20 days, so check with the plan." Source, Medicare.gov SNF care, heading "Costs": "Days 1–20: You pay $0 each day after you pay the $1,736 deductible ($1,776 in 2027). ... If you're in a Medicare Advantage Plan, you may be charged copayments during the first 20 days. Check with your plan for more information." Result: same scope. The $0/day and deductible rule is now limited to Original Medicare, the Medicare Advantage copayment is limited to plan members, and the figures $1,736 and $1,776 match the page today.
+- Next sentence (not edited, but the edit changed what it refers to): "You do not pay it twice if the hospital stay already did." Source, same "Costs" heading: "You don't have to pay the Part A deductible for skilled nursing facility care if you already paid it for care you got in a hospital during the same benefit period." Result: still wrong. Because of the edit, this sentence now comes straight after the Medicare Advantage clause, so "it" reads as the plan's copayments. A parent in a plan could take it to mean they will not pay day 1–20 copayments if they paid at the hospital, and the source does not say that. The sentence also leaves out "during the same benefit period". Corrected item: "A $0 coinsurance band does not mean a free stay. Under Original Medicare, days 1–20 carry no daily coinsurance on a covered stay, but the Part A deductible of $1,736 may still apply for the benefit period ($1,776 in 2027); you do not pay that deductible again if you already paid it for a hospital stay in the same benefit period. In a Medicare Advantage plan, Medicare.gov says, you may be charged copayments during the first 20 days, so check with the plan." (Apply in both _dist and diagrams.py.)
+
+Quotations checked: 0 in the changed sentence (32/32 found page-wide). Claims scope-checked: 3. Scope defects: 1. Corrections required: 1.
+Reader: independent reader agent, 2026-12-22
+Reopened: in the diagram note, "You do not pay it twice if the hospital stay already did" now comes right after the Medicare Advantage copayment clause, so it reads as a rule about plan copayments. Medicare.gov's rule covers only the Part A deductible already paid for a hospital stay in the same benefit period. Move it before the Medicare Advantage clause, worded as in the corrected item above.
+
+Reader: agent in cse_014eaiSdi7DEt7W751bcMDEh
+Corrections applied: claude/accuracy-20261222 f080cff, 2026-12-22, cse_014eaiSdi7DEt7W751bcMDEh

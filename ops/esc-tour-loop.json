@@ -543,14 +543,14 @@
    "found_utc": "2026-12-21T21:03Z"
   },
   {
-   "id": "ACQ-1524",
-   "task": "Verify the corrections to does-medicare-pay-for-senior-care at claude/accuracy-20261222 commit e8283ba (the sentences that commit changed) under the review rules",
+   "id": "ACQ-1525",
+   "task": "Verify the corrections to does-medicare-pay-for-senior-care at claude/accuracy-20261222 commit f080cff (the sentences that commit changed) under the review rules",
    "workstream": "search",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:does-medicare-pay-for-senior-care:e8283ba",
+   "key": "verify-live:does-medicare-pay-for-senior-care:f080cff",
    "priority": 1,
-   "evidence": "claude/accuracy-20261222 commit e8283ba (ACQ-1523 reopen)",
+   "evidence": "claude/accuracy-20261222 commit f080cff (ACQ-1524 reopen)",
    "expected_tour_acquisition_value": "quality gate before a live correction reaches Joseph",
    "impact": 2,
    "confidence": 3,
@@ -558,7 +558,7 @@
    "executor": "worker (independent reader agent)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-22T17:04Z"
+   "found_utc": "2026-12-22T17:06Z"
   }
  ],
  "completed": [
@@ -39858,6 +39858,31 @@
    },
    "done_utc": "2026-12-22T17:04Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1524",
+   "task": "Verify the corrections to does-medicare-pay-for-senior-care at claude/accuracy-20261222 commit e8283ba (the sentences that commit changed) under the review rules",
+   "workstream": "search",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:does-medicare-pay-for-senior-care:e8283ba",
+   "priority": 1,
+   "evidence": "claude/accuracy-20261222 commit e8283ba (ACQ-1523 reopen)",
+   "expected_tour_acquisition_value": "quality gate before a live correction reaches Joseph",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-22T17:04Z",
+   "result": "Independent reader checked e8283ba: the rewritten Original Medicare / Medicare Advantage sentence holds (same scope as Medicare.gov SNF Costs); the following 'You do not pay it twice' sentence now read as if about plan copayments and omitted 'same benefit period': Reopened. Corrected in f080cff (deductible sentence before the MA clause, names the deductible and the same benefit period). A fresh reader check of f080cff follows.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/does-medicare-pay-for-senior-care.md"
+   },
+   "done_utc": "2026-12-22T17:06Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -39868,7 +39893,7 @@
   "picked": "ACQ-1521 done (PR #461), ACQ-848 done (verified, slots already filled), ACQ-1509 done (post_text P-MC-EV-LAUNCH)",
   "why": "Worked: Elderwerks listing re-cut as PR #461 for the 23 Dec package; memory-care launch post ready; holiday slots verified; stopped: no-worthwhile-work; resume: 23 Dec town pages"
  },
- "last_verified_action": "ACQ-1523 done 2026-12-22T17:04Z: Independent reader (agent in this session) checked the three sentences commit 5565066 changed: two same scope; the diagram note gave the Original Medicare days…",
+ "last_verified_action": "ACQ-1524 done 2026-12-22T17:06Z: Independent reader checked e8283ba: the rewritten Original Medicare / Medicare Advantage sentence holds (same scope as Medicare.gov SNF Costs); the following '…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -40943,18 +40968,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdi7DEt7W751bcMDEh",
-   "utc": "2026-12-22T17:04Z",
+   "utc": "2026-12-22T17:06Z",
    "since_utc": "2026-12-22T16:56Z",
    "stock_ready_start": 135,
    "deliverables": [
     "correction:claude/accuracy-20261222 5565066",
+    "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
    ],
    "time_s": {
-    "tasks": 534
+    "tasks": 646
    },
-   "mark_utc": "2026-12-22T17:04:54Z",
-   "productive_min": 3
+   "mark_utc": "2026-12-22T17:06:46Z",
+   "productive_min": 5
   },
   "monitor": {
    "last_utc": "2026-12-22T08:57Z"
