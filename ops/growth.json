@@ -19441,6 +19441,31 @@
    "requires_live": "https://evanstonseniorcareguide.com/guides/highland-park-who-to-call/",
    "note": "SEND ONLY WHEN THE PAGE IS LIVE (404 on 22 Dec; in #458/#460): open the link first, else hold to the weekday after it loads. Address printed on the Township's senior-services, home and contact pages (curl 22 Dec 2026); quoted Township sentences re-read there today; our sentence copied from the #460 build. pool-check new; orgs entry 'hold' of 4 Dec predates any page naming the Township. Operator: Gmail in:sent to the address first. disclosure_check PASS; similarity_guard PASS.",
    "chars": 963
+  },
+  {
+   "type": "post_text",
+   "action_id": "P-MC-EV-LAUNCH",
+   "for": "operator",
+   "status": "ready",
+   "venue": "operator's choice: the first open Evanston or adjacent-town group on the posting plan (22 Dec: Evanston/Skokie neighbors still has the 2 Dec post pending with its admins, one at a time; Everything Evanston only after that, Mondays and Fridays; a North Shore group's slot if the operator prefers). Read the group's rules again on the day.",
+   "not_before_utc": "2026-12-22T17:00Z",
+   "not_after_utc": "2027-01-31T23:00Z",
+   "tag": "fb-<group>-<MMDD>-mc",
+   "tag_rule": "replace <group> with the group's short code and <MMDD> with the posting date; lowercase letters, digits and hyphens only, at most 24 characters",
+   "form": "A: text with the link last",
+   "hook": "memory care in Evanston: check the state's record, four questions for the visit",
+   "landing": "/guides/memory-care-evanston/",
+   "lane": "distribution",
+   "source": "ACQ-1509 (ESCG worker cse_014eaiSfBVGQLrBbYDcqy2XX, 22 Dec 2026)",
+   "claims_checked": "22 Dec 2026 16:3xZ, live page /guides/memory-care-evanston/ (200 from 16:32Z, reviewed 22 Dec 2026): found word for word 'a state licensure program with no federal oversight', 'Medicare doesn’t pay for long-term care', 'licensed and surveyed by the Illinois Department of Public Health (IDPH), not by Medicare', 'six hours of initial dementia training and three hours of annual dementia training thereafter', 'are private pay through an establishment contract', the Special Care Disclosure Act sentence and the visit question on the lookup name. Every statement in the text is the page's own, with its scope (training: staff serving residents with dementia).",
+   "checks": "disclosure_check.py --kind fb, 22 Dec 2026: PASS. Case C: the page names no community (0 mentions of Westminster Place) and links no tour request (only the nav's /#tour tour questions), so the Facebook default line alone; add #affiliated only if the chosen group's rule asks for a tie to be named.",
+   "disclosure_case": "C: general: landing guide names no community and links no tour request (read by curl 2026-12-22)",
+   "disclosure_case_utc": "2026-12-22",
+   "measure": "genuine visitors with this ref at +48 h and +7 days, and assessment starts, tour-form views and tour requests among them (cloud.json metrics.per_tag)",
+   "evidence": "Search Console (28 days to 21 Dec 2026): memory, dementia and Alzheimer's care searches naming Evanston are about 80 of 151 local decision impressions, positions 68-90, no click; this page was built for them and went live 22 Dec.",
+   "created_utc": "2026-12-22T16:40Z",
+   "text": "Evanston families looking at memory care for a parent: check the state's record before you tour. In Illinois, memory care in an assisted living establishment is licensed and surveyed by the Illinois Department of Public Health, not by Medicare; the state's own Alzheimer's plan calls it \"a state licensure program with no federal oversight\". Four questions worth asking on a visit:\n\n1. Under what name is the establishment listed in IDPH's lookup?\n2. May we see the information about your dementia program that you disclosed to the state? An Illinois law requires settings that offer specialized dementia care to disclose it.\n3. How many hours of dementia training have the staff who would care for my parent completed? For staff serving residents with dementia, Illinois requires six hours at the start and three hours every year after.\n4. What does the contract say we will pay? Medicare.gov says \"Medicare doesn’t pay for long-term care\", and the state's plan says memory care residents in assisted living pay privately, through the establishment's contract.\n\nThe free page I wrote gives each rule with its source; it names no community and asks for nothing.\n\nI run Evanston Senior Care Guide, an independent educational resource; it currently receives no referral fees or commissions.\n\nhttps://evanstonseniorcareguide.com/guides/memory-care-evanston/?ref=fb-<group>-<MMDD>-mc",
+   "chars": 1379
   }
  ]
 }
