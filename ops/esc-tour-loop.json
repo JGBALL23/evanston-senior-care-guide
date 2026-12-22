@@ -442,8 +442,8 @@
    },
    "status": "waiting_on_data",
    "found_utc": "2026-12-19T18:32Z",
-   "not_before_utc": "2027-01-05T15:00Z",
-   "waiting_for": "IDPH's one-page flyer under P.A. 104-0666 (it must say how to verify that an agency is licensed) or any current official list of licensed home services, home nursing and home health agencies. Read 19 Dec 2026: IDPH's LLCS Facility Lookup offers only three facility types (Assisted Living/Shared Housing Establishment, Specialized Mental Health Rehabilitation Facility, Long Term Care Facility), no home care agencies; IDPH's home services page and FAQ link forms and applications, no directory or lookup; the State open-data home services directory is described as of October 2024, too old to publish as the current record. (a) on its own is already on main: private-caregiver-in-assisted-living-illinois, section 'If you ask the community to recommend an agency', quotes the Act's referral rule, its definition of referral and the flyer duty; a separate page now would be a near-duplicate (ANNEX build, Build (1)). On the flyer's publication: (a) becomes a short page built around the flyer's own verification method, (b) the list from whatever official record the flyer names, (c) the emails.",
+   "not_before_utc": "2027-01-01T15:00Z",
+   "waiting_for": "IDPH's one-page flyer under P.A. 104-0666 (its verification method decides the page). Read 22 Dec 2026 (ops/research/home-care-directory-freshness-2026-12-22.md): no flyer on IDPH's home services page or FAQ; the IDPH-linked directory (data.illinois.gov 9miz-pbzm) was refreshed 16 Nov 2026, 1,244 rows, 291 with a lapsed expiry date; 159 agencies in Evanston and 15 nearby towns, 129 unexpired. The list half is usable only with a verify-with-IDPH caveat. Re-check the IDPH page on or after 1 Jan 2027.",
    "note": "19 Dec (cse_014eaiSePdF7ueLrr3eM1J2G): checked the three official routes; nothing built.",
    "progress": "19 Dec 2026 ~19:55Z (cse_014eaiSdJAYRtxnNGx6mSwYp): rechecked. IDPH home-health, home-services and placement pages show no flyer and no license-verification text; data.illinois.gov home health (snippet: as of April 2024) and home services (October 2024) directories carry no 2026 date; ilga.gov answered 403, so the Act text was not re-read. Blocker unchanged."
   },
@@ -40528,19 +40528,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdBaARqyYEjgUMYrtr",
-   "utc": "2026-12-22T02:45Z",
+   "utc": "2026-12-22T02:47Z",
    "since_utc": "2026-12-22T02:42Z",
    "stock_ready_start": 138,
-   "productive_min": 1,
+   "productive_min": 2,
    "time_s": {
-    "lab": 165,
-    "planning": 13
+    "lab": 326,
+    "planning": 13,
+    "tasks": 10
    },
-   "mark_utc": "2026-12-22T02:44:58Z",
-   "current": {
-    "what": "plan:search",
-    "since_utc": "2026-12-22T02:44Z"
-   }
+   "mark_utc": "2026-12-22T02:47:49Z",
+   "deliverables": [
+    "lab:experiments built packet:ops/research/home-care-directory-freshness-2026-12-22.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-21T20:58Z"
@@ -72468,10 +72468,10 @@
      "marker": null
     },
     "experiments": {
-     "last_utc": "2026-12-21T15:58Z",
-     "run": "cse_014eaiSbw6WEdkrLyS4zcNmt",
+     "last_utc": "2026-12-22T02:47Z",
+     "run": "cse_014eaiSdBaARqyYEjgUMYrtr",
      "project": null,
-     "result": "Lens experiments, 21 Dec 2026 16:2xZ (cse_014eaiSbw6WEdkrLyS4zcNmt). Read ops/experiments.md (X02-X15), cloud.json metrics.per_tag (fb-lf-1215: 3 landed beacons, unchanged since the 20 Dec read; ls-1205a 1 genuine visitor, unchanged), the queue and the three untested ledger entries. No read date has come since the lens look of 20 Dec 21:07Z: fb-lf-1215 +48 h read 22 Dec 15:37Z; X12 replies 22 Dec; X10 24 Dec; X08 kill clock 28 Dec; X11 owner rescore 28 Dec; X03 31 Dec; X06 4 Jan. Untested ledger entries are each held by a dated task: EASIER-LOCAL-SEARCHES = ACQ-1399 (ready 22 Dec 15:00Z), HOM…",
+     "result": "{\"lens\":\"experiments\",\"question\":\"Has the condition ACQ-1401 (HOME-CARE-STATE-LIST) waits for arrived: IDPH's flyer under P.A. 104-0666, or a current official list of licensed home services agencies?\",\"read\":[\"IDPH Home Services Agencies page (22 Dec)\",\"IDPH Home Services FAQ (22 Dec)\",\"data.illinois.gov 9miz-pbzm metadata and rows (22 Dec)\"],\"result\":\"No flyer published. The IDPH-linked directory was refreshed 16 Nov 2026 (not Oct 2024 as noted 19 Dec): 1,244 rows, 291 with a lapsed expiry date; 159 agencies in Evanston and 15 nearby towns, 129 unexpired. The list is usable only with a verif…",
      "marker": null
     },
     "local-seo": {
@@ -72525,6 +72525,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-22T02:47Z",
+     "run": "cse_014eaiSdBaARqyYEjgUMYrtr",
+     "lens": "experiments",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/research/home-care-directory-freshness-2026-12-22.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "{\"lens\":\"experiments\",\"question\":\"Has the condition ACQ-1401 (HOME-CARE-STATE-LIST) waits for arrived: IDPH's flyer under P.A. 104-0666, or a current official list of licensed home services agencies?\",\"read\":[\"IDPH Home Services Agencies page (22 Dec)\",\"IDPH Home Services FAQ (22 Dec)\",\"data.illinois.gov 9miz-pbzm metadata and rows (22 Dec)\"],\"result\":\"No flyer published. The IDPH-linked directory was refreshed 16 Nov 2026 (not Oct 2024 as noted 19 Dec): 1,244 rows, 291 with a lapsed expiry date; 159 agencies in Evanston and 15 nearby towns, 129 unexpired. The list is usable only with a verify-with-IDPH caveat; the experiment still waits for the flyer. Report: ops/research/home-care-directory-freshness-2026-12-22.md\",\"project\":\"none\"}"
+    },
     {
      "utc": "2026-12-22T02:17Z",
      "run": "cse_014eaiSdyomkk4eLDpC7goAX",
@@ -73248,18 +73262,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Empty sprint, said plainly. I left the offered lens (local-seo: its decision-search map was rebuilt from the same 16 Dec read at 19:0xZ today and Bing/DDG were read today, so a second pass would repeat it) for a question of my own: can the untested ledger entry HOME-CARE-STATE-LIST (ACQ-1401) move before 1 Jan 2027, when P.A. 104-0666's licensed-only home-care referral rule starts? Read 19 Dec 2026 by a sub-agent: IDPH pages for home health, home services and home services/nursing placement (no flyer, no license-verification text); data.illinois.gov IDPH Home Health Agency Directory (search snippet: as of April 2024) and Home Services Agency Directory (dated October 2024 at the 19 Dec check); ilga.gov answered 403, so the Act's flyer wording was not re-read. Result: the blocker holds; nothing can be built that would be the current record. Reopen: IDPH publishes the flyer or a directory with a late-2026 date."
-    },
-    {
-     "utc": "2026-12-19T19:17Z",
-     "run": "cse_014eaiSbVg3MvLomZb4mzXeN",
-     "lens": "retrospective",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "LAB LOOK, lens retrospective (records lens), 19 Dec 2026 19:2xZ, session cse_014eaiSbVg3MvLomZb4mzXeN. Sources read today: loopctl report; loopctl efficiency; loopctl outcomes --days 28; loopctl ledger (27 entries); planner/projects (33: 3 active, 16 waiting, 11 parked, 2 failed); ops/experiments.md headings; open pull requests on GitHub (gh api pulls, 19:20Z); STATUS stock/fallback/plan. Shape of what worked: things that put the guide where families already look. Two third-party pages list it (State representative, 2-1-1); search impressions rose every week (1242, 1219, 1346, 1598) and clicks 2, 6, 5, 9; Facebook groups gave 29 visits in the first 12 days while the posts were new. Shape of what failed: cold offers (EMAIL-OFFER about 1 in 20 answered, one visit per 50-100 sends), press (PJ02), out-of-state families (PJ19). 112 qualified visits, 6 tour-form views, 0 inquiries in 28 days (verified counts from scoreboard rows). Candidates weighed: (1) a new acquisition idea now: no; 7 strategies were opened in the last 24 h and every running one has a read between 21 and 30 Dec, so a new one would compete for the same unread evidence. (2) More operator stock: no; 34 of 34 classes are in used_up and 106 items are ready (two full sending days). (3) Ship what is built: the real constraint. 31 build pull requests and the re-cut row #426 wait for the daily package; #430/#431 should merge before 1 Jan. That is the supervising session's merge, not worker work. (4) The loop itself: 28 sessions in 24 h, median 5 minutes, 22 closed no-worthwhile-work, 18 empty sprints, 36 close refusals for 'stock short by 44' with every class used up, about 175,000 characters of procedure and helper read per session. That spends the owner's usage on startup rather than on work. Ranking of live projects by tour requests to expect: PJ30 (seven guides at positions 8-15) and PJ06 (local-intent pages) first, because search is the only channel still growing; then PJ23/PJ31 (placements: the only outreach results that keep sending families); PJ17 (January rate letters, 5 Jan step); the rest are reads of small email batches. What the next month should do differently: fewer, longer sessions that start on new evidence (a Search Console read, a reply, a merge); spend owner attention on the package and the five needs-owner decisions (COMMUNITY-NAME line D, LOCAL-PRESS, NEXTDOOR, MODEL, OTHER-LANGUAGES), which gate the highest-value local-intent work. Verdict: empty sprint, nothing built; the look was real and its finding is a recommendation to the owner (a RULE PROPOSAL on what counts as eligible work), not a rule."
     }
    ],
    "lenses": [
@@ -73410,9 +73412,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 10,
-    "empty_minutes": 3,
-    "last_utc": "2026-12-22T02:17Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-22T02:47Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
