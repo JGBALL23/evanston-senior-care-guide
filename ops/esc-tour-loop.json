@@ -41178,6 +41178,31 @@
    "lesson": "A reorder can break an 'above'/'below' reference; check them and move the referenced section with the block rather than editing text.",
    "done_utc": "2026-12-23T15:41Z",
    "note_addition": "23 Dec (cse_014eaiSePUokr7LhxCtA9EbF): recommended addition applied in 9e256b0 on PR #474 (VA Aid and Attendance paragraph, va_aa source); reader agent verified: Corrections verified."
+  },
+  {
+   "id": "ACQ-1572",
+   "task": "Verify the Care Collective addition to caregiver-support-groups-evanston (commit acaf410, branch claude/care-collective-evanston)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:caregiver-support-groups-evanston:acaf410",
+   "priority": 1,
+   "evidence": "commit acaf410; CJE flyer read 23 Dec 2026; lab look local-seo 23 Dec ('memory cafe evanston il' results page)",
+   "expected_tour_acquisition_value": "quality gate before the addition reaches the package",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (independent reader agent)",
+   "done_when": "Reader check lines in ops/reviews/live/caregiver-support-groups-evanston.md ending 'Corrections verified' or 'Reopened'",
+   "status": "done",
+   "found_utc": "2026-12-23T15:49Z",
+   "result": "Two reader agents: acaf410 (CJE Care Collective section) reopened once (fine-print date note did not cover the phone number); fixed in 444f2a9 with the unsourced word 'nonprofit' replaced by the flyer's own description and the www.cje.net pointer added; second reader: Corrections verified. 23/23 quotations found, 8/8 cited pages readable. PR #475 opened.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/caregiver-support-groups-evanston.md; PR #475"
+   },
+   "done_utc": "2026-12-23T15:56Z",
+   "minutes": 7
   }
  ],
  "blocked": [],
@@ -41188,7 +41213,7 @@
   "picked": "none",
   "why": "Worked: sweeps +0, TOWN-PAGES step, PJ24/PJ26 reply reads (0 of 9), scout SC6 (0 passed), lab assumption 20 (placements 2 of 16); stopped: no-worthwhile-work; resume: 15:30Z Search Console read or package merge"
  },
- "last_verified_action": "ACQ-1485 done 2026-12-23T15:41Z: Review PR #474 against main (branch claude/medicare-al-sections-first): on does-medicare-pay-for-senior-care the six assisted-living sections (who pays instead…",
+ "last_verified_action": "ACQ-1572 done 2026-12-23T15:56Z: Two reader agents: acaf410 (CJE Care Collective section) reopened once (fine-print date note did not cover the phone number); fixed in 444f2a9 with the unsourc…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42264,21 +42289,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSePUokr7LhxCtA9EbF",
-   "utc": "2026-12-23T15:46Z",
+   "utc": "2026-12-23T15:56Z",
    "since_utc": "2026-12-23T15:27Z",
    "stock_ready_start": 94,
    "time_s": {
-    "tasks": 831,
+    "tasks": 1417,
     "planning": 70,
-    "projects": 259
+    "projects": 259,
+    "lab": 0
    },
-   "mark_utc": "2026-12-23T15:46:20Z",
-   "productive_min": 4,
+   "mark_utc": "2026-12-23T15:56:06Z",
+   "productive_min": 11,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md; commits 9f8b004, d3a4f24 (PR #474)",
     "pr:#474",
     "project:PJ15 measure",
-    "project:PJ30 search"
+    "project:PJ30 search",
+    "verification:ops/reviews/live/caregiver-support-groups-evanston.md; PR #475",
+    "lab:local-seo built pr:475, task:ACQ-1572"
    ]
   },
   "monitor": {
@@ -53561,9 +53589,10 @@
      437,
      438,
      472,
-     474
+     474,
+     475
     ],
-    "owner_open": 25,
+    "owner_open": 26,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-23T15:38Z",
     "last_plan_result": "23 Dec 15:4xZ: crawled all 146 sitemap URLs live: every page 200 at its own canonical with one h1; only findings are titles over 70 characters (the site-wide '| Evanston Senior Care Guide' suffix, cosmetic, gate 4) and 3 descriptions of 167-172 characters (cosmetic). Search Console evidence is the …",
@@ -74902,10 +74931,10 @@
      "marker": null
     },
     "local-seo": {
-     "last_utc": "2026-12-22T22:17Z",
-     "run": "cse_014eaiSavYVP7b6hd6NecMZc",
+     "last_utc": "2026-12-23T15:56Z",
+     "run": "cse_014eaiSePUokr7LhxCtA9EbF",
      "project": null,
-     "result": "LOOK (22 Dec 2026, own question under lens local-seo / play HOME-CARE-STATE-LIST): can the licensed-home-care page be built now, ahead of 1 Jan 2027, when families asking an assisted living \"whom do you recommend?\" start meeting the licensed-only rule (P.A. 104-0666)? Sources read today by a research agent: IDPH Home Health page (dph.illinois.gov .../health-care-facilities/home-health.html), Home Services and Home Nursing pages, Assisted Living page, IDPH news releases and site search: no flyer, no notice, no memo on the Act (newest files dated 2024). Web: only the Act itself (my.ilga.gov 104…",
+     "result": "Lab look, lens local-seo, 23 Dec 2026 (web search, today's results pages; not Google's own SERP). (1) 'dementia care evanston il' (Search Console 19 Dec read: 11 impressions, pos 90): first page held by home-care franchises (Visiting Angels, Home Instead, TheKey), national directories (A Place for Mom twice, Caring.com, Seniorly, alzheimers.net, Care.com) and the City's two Dementia Friendly pages; strong, not enterable by a page change. (2) 'assisted living cost evanston il' (28 impressions, pos 73.6): seniorliving.org (5 results), Caring.com (4), Seniorly, A Place for Mom; strong. (3) 'memo…",
      "marker": "2026-12-19T15:31Z"
     },
     "retrospective": {
@@ -74952,6 +74981,21 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-23T15:56Z",
+     "run": "cse_014eaiSePUokr7LhxCtA9EbF",
+     "lens": "local-seo",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:475",
+      "task:ACQ-1572"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lab look, lens local-seo, 23 Dec 2026 (web search, today's results pages; not Google's own SERP). (1) 'dementia care evanston il' (Search Console 19 Dec read: 11 impressions, pos 90): first page held by home-care franchises (Visiting Angels, Home Instead, TheKey), national directories (A Place for Mom twice, Caring.com, Seniorly, alzheimers.net, Care.com) and the City's two Dementia Friendly pages; strong, not enterable by a page change. (2) 'assisted living cost evanston il' (28 impressions, pos 73.6): seniorliving.org (5 results), Caring.com (4), Seniorly, A Place for Mom; strong. (3) 'memory cafe evanston il': weak first page (Evanston Public Library pages and events, the City's resources page, dfamerica.org's café directory, juf.org/CJE events); no national directory. Our live page caregiver-support-groups-evanston answers it but lacked CJE SeniorLife's Care Collective at the Main Library, which the results page lists. Built: review PR #475 adding that section from CJE's own flyer (read 23 Dec), reader-verified (ACQ-1572). Outside link worth most: the library's and the City's dementia pages (both already sources; their keepers were written before: City Senior Services on hold under the one-follow-up rule; the library has only a form; CJE's email route answers with an unmonitored-mailbox auto-reply, em-1215s01)."
+    },
     {
      "utc": "2026-12-23T15:01Z",
      "run": "cse_014eaiScGamsfcJBS2QYDq67",
@@ -75694,18 +75738,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lab look, lens assets (records lens), 20 Dec 2026 23:25Z, cse_014eaiSedRTLmoA3CFe1CdEx. Read: this session's routine-fire payload (Make's Search Console read of 16 Dec, period 16 Nov-13 Dec; already on file as ops/research/gsc-2026-12-16-make.md, so no new evidence), ops/research/gsc-2026-12-19-chrome.md (newest read), ops/research/decision-search-map.md (first ten gaps), ops/research/pj01-medicare-page-read-2026-12-17.md, the ledger (29 entries) and planner/projects (22 not closed), loopctl research preadmission. Candidates weighed: 1. Top-10 pages with no clicks because of title/description: on the 16 Dec read only illinois-medicaid-estate-recovery (pos 8.2, 154 impr, 2 clicks) and illinois-nursing-home-preadmission-screening (10.7, 227, 1) are in or near the top ten with real impressions. Both are inside PJ30, whose next read is 23 Dec; a second change now would spoil that reading. Not taken. 2. A bundle of guides for one decision (the Medicare-and-assisted-living cluster, 1,631 impressions at 37.9 on the 16 Dec read): PJ01 holds it, and ledger SEARCH-STATEWIDE says this traffic is national, not local families; it reopens at the 23 and 30 Dec reads. Not taken. 3. A one-page handout for intermediaries: PJ08 (read 24 Dec) and PJ33 (discharge-questions sheet, next step 21 Dec 14:00Z) already carry it. Not taken. Verdict: empty sprint. Every asset route this lens names is already a live project waiting on a dated read (21, 23, 24 Dec). Nothing built."
-    },
-    {
-     "utc": "2026-12-20T22:42Z",
-     "run": "cse_014eaiSbqiJYauYD3nnaCNt2",
-     "lens": "conversion",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "LENS conversion (the ask), 20 Dec 2026, cse_014eaiSbqiJYauYD3nnaCNt2. Sources read today: evanstonseniorcareguide.com /, /assisted-living-evanston/, /guides/nursing-homes-evanston/, /guides/ at 390x844 and 1366x900 (Playwright); thematherevanston.com home; truleeevanston.com home; whereyoulivematters.org listing for The Mather in Evanston; aplaceformom.com assisted-living/illinois/evanston (read by a sub-agent, summarised); threecrownspark.covliving.org returned 503 twice. Records: outcomes --days 28 (112 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries), Search Console reads 19 and 20 Dec, ANSWER_NEXT on main (52 of 129 guides). Path: no defect, no horizontal scroll; tour ask on the first phone screen of / (585px) and the second of the AL page; the nursing-homes guide has its next-step line under the short answer. Candidates weighed: (1) ANSWER_NEXT line on the 5 guides that had one search click each and lack it: low value, 5 clicks a month together and no measured effect yet of the existing lines. (2) A timeline-first quiz like the directory's (\"How quickly do you need to find care?\"): the site's 6-question assessment already asks without contact details; changing the ask is the owner's review at 25/50/100 tour-form views. (3) A gated cost or brochure download (both operator sites trade a guide for contact details): would collect data, which the site does not do; owner's territory, and contrary to the guide's no-collection position. (4) Pricing-request button (ASHA listing): Westminster Place prices are excluded by rule. Views needed: about 25 tour-form views for the owner's first review; at 6 in 28 days that is roughly 4 months. The limit is visitors (30 search clicks in 28 days), not the ask. Verdict: empty sprint; the ask shows no fault, and nothing worth building today moves a number."
     }
    ],
    "lenses": [
@@ -75856,9 +75888,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 5,
-    "empty_minutes": 1,
-    "last_utc": "2026-12-23T15:01Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-23T15:56Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
