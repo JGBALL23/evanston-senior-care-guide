@@ -41359,10 +41359,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-23T18:29Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (payload GSC read of 16 Dec)",
+  "utc": "2026-12-23T19:02Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
   "picked": "none",
-  "why": "Worked: partners lab look (North Shore pages) empty, search and build planned +0; stopped: no-worthwhile-work; resume: 23 Dec Search Console read or 24 Dec PJ14 read"
+  "why": "Worked: channels lab look (local decision-search results: all non-commercial keepers already on record), no new task; stopped: no-worthwhile-work; resume: Search Console read after 19 Dec or an owner answer"
  },
  "last_verified_action": "ACQ-1579 done 2026-12-23T16:58Z: An independent reader (a fresh agent) checked the six sentences commit 9641c2c added: companions pay the same fare, an attendant rides free only with NITA cert…",
  "last_stop": {
@@ -42440,15 +42440,153 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeD9DFGcamxiLDtUPw",
-   "utc": "2026-12-23T18:57Z",
-   "since_utc": "2026-12-23T18:57Z",
-   "stock_ready_start": 33
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-23T08:28Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeD9DFGcamxiLDtUPw",
+    "start_utc": "2026-12-23T18:57Z",
+    "end_utc": "2026-12-23T19:02Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
+    "time_by_kind": {
+     "lab: nothing found": 6,
+     "close": 0
+    },
+    "helper": {
+     "calls": 17,
+     "chars": 121383,
+     "status_calls": 1,
+     "status_chars": 57805,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 1
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 352 the": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "keep"
+     ],
+     "annex_chars": 15174
+    },
+    "outcome": "Worked: channels lab look (local decision-search results: all non-commercial keepers already on record), no new task; stopped: no-worthwhile-work; resume: Search Console read after 19 Dec or an owner answer",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-23T20:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 2.5,
+    "budget_used_hours_7d": 14.9,
+    "productive_min": 5,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "class": "searched-nothing",
+    "stop": {
+     "reconsidered": "By the numbers (constraint, 28 days to 23 Dec): 93 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries, 2 live placements. What holds the business back is reach at the decision moment plus owner-held lines (D community pages, C channel tag, F smaller ask, MODEL, PAID-LOCAL-SEARCH, LOCAL-PRESS, NEXTDOOR, the CAPTCHA forms). Today's lab look found that the first page of Google results for local decision searches is owned by paid directories, and that every non-commercial keeper is already on record. Weighed: the untested EASIER-LOCAL-SEARCHES (needs a Search Console read newer than 19 Dec; the fire payload carries the older 16 Dec read) and HOME-CARE-STATE-LIST (on or afte…",
+     "open": {
+      "play": {
+       "basis": "external-event",
+       "why": "Every worker-executable play waits on a dated event: a Search Console read after 23 Dec (TOWN-PAGES, EASIER-LOCAL-SEARCHES), 1 Jan (HOME-CARE-STATE-LIST), 4 Jan (WHO-HELPS-CHOOSE), a new live page naming an organisation…"
+      },
+      "operator stock": {
+       "basis": "low-value",
+       "why": "33 ready through 29 Dec over the Christmas days; the classes in stock.used_up gave nothing on their last screens, and today's look showed that the non-commercial keepers on decision-search pages are all written to or sc…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "One real look on the channels lens this session (9 domains, 2 new, both rejected: walled and posting-only). The partners, seekers and model lenses were each looked at in the last 90 minutes and found empty."
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "All eight lanes have been planned +0 since 02:17Z today on the same evidence (build and search at 18:28Z, distribution and partnerships at 17:28Z). No Search Console read or reply has arrived since."
+      },
+      "backlog discovery": {
+       "basis": "needs-evidence",
+       "why": "Frontier not due (0 open); the channels avenue was looked at today (the lab look above); the needs and search avenues need the next Search Console read."
+      }
+     },
+     "constraint": {
+      "ten_times": "Ten times the reach at the decision moment means ranking on local decision searches or buying them: the community-name pages (line D) and paid local search are both held by the owner.",
+      "next_best": "Read the 23 Dec Search Console data when it lands and choose the next town page from it (TOWN-PAGES / EASIER-LOCAL-SEARCHES).",
+      "worthwhile_when": "A Search Console read newer than 19 Dec is on file, an owner answer on lines C, D, F, MODEL or paid search is recorded, a reply arrives, or a new page naming an unwritten organisation goes live."
+     }
+    },
+    "considered": "plays: all worker-executable plays wait on events (SC read after 19 Dec, 1 Jan, 4 Jan, new live page); plan: all 8 lanes planned +0 since 02:17Z today on unchanged evidence, skipped; lab channels: 9 domains, 2 new rejected (walled, posting-only), empty; stock: used-up classes, Christmas days, low value; event waits ACQ-1009/ACQ-1435 still on owner; frontier not due. Note for the supervising session: the Control row's check field still reads 'PROCEDURE LENGTH IS 37034, VERIFIED CORE HAS 36807'. controller/procedure_core records v5.5 at 37034 (before: 36807), and the fallback annex hash c850f31273c2 matches, so the field looks stale and the procedure looks untampered.",
+    "resume_when": "a Search Console read newer than 19 Dec on file, an owner answer recorded, a reply, or the 24 Dec 14:00Z package cut",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-23T19:02Z",
+      "run": "cse_014eaiSeD9DFGcamxiLDtUPw",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "channels",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "conversion"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 33,
+     "ready_end": 33,
+     "target": 384,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 4,
+     "empty_minutes": 4,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: EMAIL-VERIFY-LINE, next step: operator: send fu-1228n01, fu-1228s01 and em-1228v01 from 28 Dec. Worker: when the next town page or a guide naming a new local service goes live, pool-check its outside…",
+     "play: TOWN-PAGES, next step: Worker: the Search Console reads of 23 and 30 Dec decide the next town. Northfield village (northfieldil.org 200) and Northfield Township (200 with a browser user-agent …",
+     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read dated after 23 Dec 2026 (none on file at 15:4xZ; the fire payload still carries the 16 Dec read): positions for 'respite care evanston i…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "operator stock: short by 352 (first day to fill: 2026-12-24)",
+     "project discovery: lens conversion",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSaxvMqMeWNDUPStHum",
     "start_utc": "2026-12-23T18:27Z",
@@ -53313,123 +53451,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScWzwPgLSVrW3XHNwe",
-    "start_utc": "2026-12-20T22:12Z",
-    "end_utc": "2026-12-20T22:37Z",
-    "launch": "completion of cse_014eaiSavsLASkaHQjPhUFp7",
-    "time_by_kind": {
-     "planning": 1,
-     "tasks": 20,
-     "lab: nothing found": 4,
-     "close": 1
-    },
-    "helper": {
-     "calls": 59,
-     "chars": 113627,
-     "status_calls": 3,
-     "status_chars": 49825,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 2
-    },
-    "refused_by": {
-     "close: OPERATOR STOCK is short by 44 the": 1,
-     "close: CONTEXT FULL AFTER 24 MINUTES Say in": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "review"
-     ],
-     "annex_chars": 26019
-    },
-    "outcome": "Worked: winter-at-home guide built, reviewed, corrected, verified and put in publish PR #446; SC4 scout and channels lab look empty; stopped: context-full; resume: next session for operator stock (23 Dec short 44), ACQ-1468 and the lease topic",
-    "done": 6,
-    "changed": 9,
-    "tasks": "ACQ-1465 done, ACQ-1466 done, ACQ-1467 done, ACQ-1469 done, ACQ-1470 done, ACQ-1471 done; ACQ-1468 (supervisor's hello@ line) left ready",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-21T01:30Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 5.7,
-    "budget_used_hours_7d": 18.0,
-    "productive_min": 4,
-    "deliverables": [
-     "verdict:opportunity_map/discovery/scouts[id=SC4]",
-     "guide:drafts f46134f",
-     "review_packet:ops/reviews/parent-home-alone-winter-heat-illinois.md",
-     "correction:drafts 4303290",
-     "verification:ops/reviews/parent-home-alone-winter-heat-illinois.md",
-     "publish_pr:PR #446"
-    ],
-    "stop_reason": "context-full",
-    "class": "continuing",
-    "stop": null,
-    "considered": "filled by: the 34,000-character procedure, the full owner_decisions dump (64 entries printed raw), ROUTINE.md (20,000 characters), the keep, build and review annexes, five official source pages read raw, about 400 lines of build-guides.py on drafts and main read to place a guide, the 200-line guide written twice (drafts and main port), two reader-agent reports and the full stock how text. Work: plan demand +0 and search +0 (20 Dec GSC queries all covered or held for line D); SC4 calendar scout 3 candidates 0 passed; winter topic built, reviewed, corrected, verified, packaged (PR #446); lab channels: library pages 404, City list unchanged, no project. Not done here: operator stock for 23 Dec…",
-    "resume_when": "now: the next session takes ACQ-1468, the operator stock for 23 Dec and the renter's-lease topic; then the 21 Dec 14:00Z package cut (PR #446) and the Search Console read of 23 Dec",
-    "sweep_due_left": [],
-    "sessions_24h": 27,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "channels",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "conversion"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 106,
-     "ready_end": 106,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 8,
-     "empty_minutes": 2,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "ready tasks: ACQ-1468",
-     "operator stock: short by 44 (first day to fill: 2026-12-23)",
-     "project discovery: lens conversion",
-     "planning: build, publish, technical, conversion",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-23T18:29Z",
+   "written_utc": "2026-12-23T19:02Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -75169,10 +75194,10 @@
      "marker": null
     },
     "channels": {
-     "last_utc": "2026-12-23T01:19Z",
-     "run": "cse_014eaiSciTkjo8HcNsc3RXAZ",
+     "last_utc": "2026-12-23T19:02Z",
+     "run": "cse_014eaiSeD9DFGcamxiLDtUPw",
      "project": null,
-     "result": "LAB LOOK, lens channels, 23 Dec 2026 (cse_014eaiSciTkjo8HcNsc3RXAZ). Question of my own inside the lens: when a family looks for help with an older parent in Winnetka (and the New Trier towns), what do they find, and which keeper's page could carry us? Sources read today: web search \"Winnetka IL senior services help for elderly parent\" (results: private home-care agencies, caring.com, care.com, a Patch photo caption on North Shore Senior Center; no public office page); web search on New Trier Township senior services (third-party listings: Dial-A-Ride ride discount, escorted medical rides, To…",
+     "result": "Lab look, 23 Dec 2026 (cse_014eaiSeD9DFGcamxiLDtUPw), lens channels, own question: which non-commercial pages do families see in Google results for local decision searches ('memory care Evanston IL', 'assisted living Evanston IL', 'senior living options Evanston', 'Evanston senior resources assisted living help choosing', 'North Shore Illinois senior care resources list'), and does any carry a resource list whose keeper is not yet in our records? Read today by a reader agent: first-page results are almost all lead-selling directories and communities' own sites; no discussion thread surfaced. …",
      "marker": null
     },
     "partners": {
@@ -75261,6 +75286,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-23T19:02Z",
+     "run": "cse_014eaiSeD9DFGcamxiLDtUPw",
+     "lens": "channels",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 4,
+     "quick": true,
+     "result": "Lab look, 23 Dec 2026 (cse_014eaiSeD9DFGcamxiLDtUPw), lens channels, own question: which non-commercial pages do families see in Google results for local decision searches ('memory care Evanston IL', 'assisted living Evanston IL', 'senior living options Evanston', 'Evanston senior resources assisted living help choosing', 'North Shore Illinois senior care resources list'), and does any carry a resource list whose keeper is not yet in our records? Read today by a reader agent: first-page results are almost all lead-selling directories and communities' own sites; no discussion thread surfaced. Non-commercial pages: cityofevanston.org (Dementia-Friendly Evanston resources; Levy Center senior resources), ageoptions.org (resource database, 'Request to be added'), sralab.org LIFE Center list, alz.org/illinois, a Patch contributor article, epl.org directory (404 now), lakeforestlibrary.org list (404), cookcountysheriff.org assisted-living database (403), chicago.gov DFSS (403). None names the guide. Pool-check: 7 already shipped, screened or on record (AgeOptions is the DIRECTORIES play, held at the platform CAPTCHA line); 2 new, both rejected (cookcountysheriff.org walled; patch.com is a posting channel, no email route, owner/operator). Result: no new keeper, no project. FACT: the local decision results are owned by paid directories; the guide's /assisted-living-evanston/ sits near position 71 (16 Dec read). What would reopen: the 23 Dec or 30 Dec Search Console read showing local pages inside the top 20, or the owner's line on the CAPTCHA forms or paid local search."
+    },
     {
      "utc": "2026-12-23T18:28Z",
      "run": "cse_014eaiSaxvMqMeWNDUPStHum",
@@ -76006,18 +76043,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens calendar (dated moments in the next 75 days), read 21 Dec 2026. Sources read today: cookcountyassessoril.gov/senior-citizen-exemption and /senior-freeze-exemption; ilaging.illinois.gov/benefitsaccess.html; medicare.gov/basics/costs/medicare-costs and /health-drug-plans/part-d/basics/costs; irs.gov/publications/p502; strategy/calendar; queue. Candidates weighed: 1. 2027 Medicare figures (Part B premium and deductible, Part D out-of-pocket cap and deductible) are now posted on medicare.gov. Already covered by ACQ-1402 (a), which brings every page with 1 Jan figures up to date; its read time is 21 Dec 15:40Z. The finding goes into that task's evidence, not into a new task. 2. Cook County senior exemption and senior freeze: both pages still say \"Apply for current tax year: 2025\"; no tax-year-2026 filing dates have been announced. Watch; calendar moment county-senior-exemptions stays dated \"spring\". 3. Benefit Access Program: no 1 Jan 2027 change shown on the official page (1-person limit $33,562). Nothing to do; it is our top page for clicks, and the guide is not touched without new evidence. 4. IRS Publication 502 is still the 2025 edition. ACQ-887 waits for it. Verdict: empty sprint. Every dated moment in the window has a queued task or a watch; nothing new was built."
-    },
-    {
-     "utc": "2026-12-21T02:43Z",
-     "run": "cse_014eaiSb1KDkeFzdGETxjrJc",
-     "lens": "retrospective",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 1,
-     "quick": true,
-     "result": "Lab look, lens retrospective (\"What the whole record says\"), 21 Dec 2026, ESCG worker cse_014eaiSb1KDkeFzdGETxjrJc. Records read this session (first read by a reader agent, key figures re-read by me): planner/projects (33; logs of PJ12, PJ13, PJ15, PJ18, PJ30 re-read), ops/strategy/LEDGER.json via loopctl ledger, ops/experiments.md (headings and lines 7-27), ops/state.json outreach replies by version, loopctl outcomes --days 28, loopctl metrics --days 28. WORKED (shape: a question about the recipient's own service, sent to a public office): EMAIL-VERIFY-LINE 19 of 41 answered and both live placements (a State representative's seniors page, 2-1-1 Metro Chicago); PJ12 log 18 Dec: own-page follow-ups 5 of 26, all public offices, against 6 of 105 offer texts. Facebook town groups gave the only volume (FB-LINK-POSTS 34 of 57 qualified visits) but decayed: 29 in the first 12 days, 5 from 7 posts in the next 14. Search clicks per 28 days rose 2, 8, 13, 22 (ledger SEARCH-STATEWIDE). FAILED (shape: an offer, or a private business as recipient): EMAIL-OFFER 9 of 169; PJ12 X01 1 of 7; holiday follow-ups 1 of 21 (PJ15); PJ02 press 0; PJ13 Bing 0 pages shown 18 Dec; PJ19 failed. Funnel 28 days: 112 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries, 5 unreadable days. Candidates weighed: (1) park PJ13, PJ18, PJ15 now: rejected, each has a dated read (25, 27 Dec; PJ15 21 Dec 13:00Z) and parking before its read throws away the test; (2) a new project from this look: rejected, no new evidence, every lever named here already has a live project (PJ14, PJ30, PJ31, PJ05); (3) live projects are 20, not over twenty, so the lens's park rule does not apply. Ranking by tour requests to expect (all near 0-1 in 30 days): PJ30, PJ05, PJ03, PJ14, PJ31, PJ23, PJ06, PJ33; weakest for operator slots: PJ13, PJ18, PJ15, PJ32. Recommendations for the next month (recommendations, not rules): give operator slots first to questions about a public office's own service and to the dated reads (PJ14/PJ31 24 and 26 Dec, Search Console 23 and 30 Dec for PJ30); tag printable links so sheet use can be read; fewer, better-read projects. To the monthly review of January. Verdict: empty sprint, nothing built; the record's lesson is recorded here and in the ranking above for the January strategy review."
     }
    ],
    "lenses": [
@@ -76168,9 +76193,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 3,
-    "empty_minutes": 0,
-    "last_utc": "2026-12-23T18:28Z",
+    "empty_streak": 4,
+    "empty_minutes": 4,
+    "last_utc": "2026-12-23T19:02Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -78340,6 +78365,16 @@
     "33310faa95128524": {
      "v": "walled: no connection from this environment",
      "c": "library",
+     "utc": "2026-12-23"
+    },
+    "126329265729842a": {
+     "v": "walled",
+     "c": "resource directory",
+     "utc": "2026-12-23"
+    },
+    "46bc88bd62773db2": {
+     "v": "no route",
+     "c": "local news",
      "utc": "2026-12-23"
     }
    },
@@ -81489,5 +81524,5 @@
   "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026.",
   "revised_note_1222": "The time split (about 80, 15 and 5 per cent; written on 26 Nov 2026 as an owner rule of 17 Nov, a sentence found in no record of his words) was retired entirely by the owner on 22 Dec 2026, 15:34 Chicago: \"Retire the 80/15/5 allocation entirely. Dynamically allocate effort according to the highest-impact business constraint.\" The plan holds no share of time, percentage or fixed order of kinds of work; strategy/constraint says what holds the business back and work is ranked against it. Set by the supervising session on his word."
  },
- "next_discovery": "Next: ACQ-1072 and a project step at 20:00Z, monitor 20:28Z; the first Search Console read after 23 Dec reopens TOWN-PAGES and EASIER-LOCAL-SEARCHES. Waiting on Joseph: lines A, C, D, F, the essay, the way of earning."
+ "next_discovery": "Next: the 24 Dec 14:00Z package cut and the first Search Console read newer than 19 Dec (decides the next town page and EASIER-LOCAL-SEARCHES). Waiting on Joseph: lines C, D, F, MODEL, paid local search, the CAPTCHA forms, the press essay, the Nextdoor page."
 }
