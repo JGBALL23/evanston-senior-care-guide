@@ -42441,9 +42441,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaxvMqMeWNDUPStHum",
-   "utc": "2026-12-23T18:27Z",
+   "utc": "2026-12-23T18:28Z",
    "since_utc": "2026-12-23T18:27Z",
-   "stock_ready_start": 33
+   "stock_ready_start": 33,
+   "productive_min": 0,
+   "time_s": {
+    "lab: nothing found": 88,
+    "planning": 7
+   },
+   "mark_utc": "2026-12-23T18:28:35Z",
+   "current": {
+    "what": "plan:build",
+    "since_utc": "2026-12-23T18:28Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-23T08:28Z"
@@ -53764,10 +53774,10 @@
     ],
     "owner_open": 8,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-23T13:13Z",
-    "last_plan_result": "23 Dec 13:2xZ: build PRs #468 and #471 (Winnetka) wait for today's 14:00Z cut; ledger TOWN-PAGES next town (Northfield) is judged against the 23 Dec Search Console read due 15:30Z, two hours away, so building a 16th town page before 15 have any measured result would be volume on an unmeasured play;…",
+    "last_planned_utc": "2026-12-23T18:28Z",
+    "last_plan_result": "23 Dec 18:4xZ: Winnetka page live 15:16Z (#471); next town waits on the 23 Dec Search Console read, not on file; #476 unshipped awaits the cut. Nothing new to plan.",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiScLnH8yrxSeRQJKyvc"
+    "last_plan_run": "cse_014eaiSaxvMqMeWNDUPStHum"
    },
    {
     "id": "publish",
@@ -53831,9 +53841,9 @@
     ],
     "owner_open": 26,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-23T15:38Z",
-    "last_plan_result": "23 Dec 15:4xZ: crawled all 146 sitemap URLs live: every page 200 at its own canonical with one h1; only findings are titles over 70 characters (the site-wide '| Evanston Senior Care Guide' suffix, cosmetic, gate 4) and 3 descriptions of 167-172 characters (cosmetic). Search Console evidence is the …",
-    "last_plan_run": "cse_014eaiSePUokr7LhxCtA9EbF"
+    "last_planned_utc": "2026-12-23T18:28Z",
+    "last_plan_result": "23 Dec 18:4xZ: no Search Console read newer than 19 Dec on file; the fire payload carries the 16 Dec read (older). Medicare/assisted-living queries already in PR #474 (open). Nothing new to plan.",
+    "last_plan_run": "cse_014eaiSaxvMqMeWNDUPStHum"
    },
    {
     "id": "technical",
@@ -54348,6 +54358,8 @@
    }
   ],
   "log": [
+   "2026-12-23T18:28Z build +0: 23 Dec 18:4xZ: Winnetka page live 15:16Z (#471); next town waits on the 23 Dec Search Console read, not on file; #476 unshipped awaits the cut. Nothing new to …",
+   "2026-12-23T18:28Z search +0: 23 Dec 18:4xZ: no Search Console read newer than 19 Dec on file; the fire payload carries the 16 Dec read (older). Medicare/assisted-living queries already in …",
    "2026-12-23T17:28Z partnerships +0: 23 Dec 17:3xZ: second by outcome. Gmail read-only since 12:15Z: 4 organisation messages (2 auto-acknowledgements, 1 canned transit redirect that does not answe…",
    "2026-12-23T17:28Z distribution +0: 23 Dec 17:3xZ: first by 28-day lane_visitors (23). Since the 12:15Z pass no new evidence: no new post result on the scoreboard (monitor not due until 20:28Z), …",
    "2026-12-23T15:38Z search +0: 23 Dec 15:4xZ: crawled all 146 sitemap URLs live: every page 200 at its own canonical with one h1; only findings are titles over 70 characters (the site-wide '…",
@@ -54385,9 +54397,7 @@
    "2026-12-22T16:05Z search +0: 22 Dec 16:0xZ: the fire payload carries the Search Console read of 16 Dec (period 16 Nov-13 Dec), older than the 19 Dec read on file (5,720 impressions, 30 cli…",
    "2026-12-22T16:04Z distribution +0: 22 Dec 16:1xZ: new evidence since 13:33Z is #460 (Des Plaines, Highland Park, Lake Forest who-to-call) and #455 (memory care) merged 15:30Z but not live yet (4…",
    "2026-12-22T14:57Z demand +0: 22 Dec 15:0xZ: same evidence as the demand-questions sweep this session: no uncovered family question with public evidence; 82 slugs on drafts checked; Open li…",
-   "2026-12-22T13:33Z search +0: 22 Dec 13:3xZ: second by outcomes (12 visitors). The fire payload's Search Console read is dated 16 Dec, older than the 19 Dec read on file; no new query evide…",
-   "2026-12-22T13:33Z distribution +0: 22 Dec 13:3xZ: ranked first by outcomes --days 28 (26 of 98 qualified visitors). Evidence since the 12:14Z pass: none new (no post read due before ACQ-1494 on …",
-   "2026-12-22T12:14Z search +0: 22 Dec: fire-payload Search Console rows (16 Dec read, period to 13 Dec; superseded by the 19 Dec read) checked page by page: the pages with impressions (does-…"
+   "2026-12-22T13:33Z search +0: 22 Dec 13:3xZ: second by outcomes (12 visitors). The fire payload's Search Console read is dated 16 Dec, older than the 19 Dec read on file; no new query evide…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -75151,10 +75161,10 @@
      "marker": null
     },
     "partners": {
-     "last_utc": "2026-12-23T00:48Z",
-     "run": "cse_014eaiSdkfVJFMBTxKNSWNkd",
+     "last_utc": "2026-12-23T18:28Z",
+     "run": "cse_014eaiSaxvMqMeWNDUPStHum",
      "project": null,
-     "result": "LAB LOOK, lens partners, 23 Dec 2026 (session cse_014eaiSdkfVJFMBTxKNSWNkd). Sources read today: placement_watch.py over its 16 watched pages (all HTTP 200; placements seen 2, unchanged: the State representative's seniors page and 2-1-1); elderwerks.org about, home, list and contact pages; communityresourcefinder.org listing 3931986; the City of Evanston's Dementia Friendly Evanston Resources page; brain.northwestern.edu support-groups page; nilestownshipgov.com (bot check, walled); Gmail sent (counts only) for cityofevanston.org and the Mesulam Center's general address. Candidates weighed: (…",
+     "result": "Lab look, 23 Dec 2026 (cse_014eaiSaxvMqMeWNDUPStHum), lens partners, own question: beyond Evanston, which non-commercial pages that North Shore families read for Wilmette, Skokie and North Shore senior-care questions do not list the guide, and what would their keepers need. Sources read today: web results for \"Wilmette Skokie senior services resources assisted living memory care families\" and \"North Shore Illinois caregiver resource guide seniors housing options list\" (seniorliving.org, caring.com, aplaceformom.com, seniorly.com, miradorliving.com, amadaseniorcare.com, arborcompany.com, aarp.…",
      "marker": null
     },
     "conversion": {
@@ -75236,6 +75246,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-23T18:28Z",
+     "run": "cse_014eaiSaxvMqMeWNDUPStHum",
+     "lens": "partners",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lab look, 23 Dec 2026 (cse_014eaiSaxvMqMeWNDUPStHum), lens partners, own question: beyond Evanston, which non-commercial pages that North Shore families read for Wilmette, Skokie and North Shore senior-care questions do not list the guide, and what would their keepers need. Sources read today: web results for \"Wilmette Skokie senior services resources assisted living memory care families\" and \"North Shore Illinois caregiver resource guide seniors housing options list\" (seniorliving.org, caring.com, aplaceformom.com, seniorly.com, miradorliving.com, amadaseniorcare.com, arborcompany.com, aarp.org/states/illinois/caregiver-resources, better.net, juf.org/guide-category/senior-services). Records read: ops/growth.json, ops/research/pool-2026-12.csv, ops/proposals/aarp-illinois-who-to-call.md, ops/strategy/F810-juf-seniors-calendar.md, ledger EMAIL-VERIFY-LINE, lab-partners-2026-12-22.md. Candidates weighed: (1) Commercial directories and referral agencies (A Place for Mom, Caring, Seniorly, Mirador, Amada, Arbor): competitors or operators with paid placement; no keeper who lists an independent guide; out. (2) AARP Illinois caregiver resources: already worked (proposal aarp-illinois-who-to-call, F637). (3) JUF Guide, Senior Services category: already in growth.json (guide entry and seniors calendar items). (4) Better (better.net) caregiving article: already in the December pool batch. (5) Winnetka town page, live 15:16Z today: its outside domains (winnetka.org, nssc.org) already screened or shipped per the ledger; the Village reply em-1224w07 is stocked. Verdict: empty sprint. Every non-commercial North Shore page that surfaced is already asked, stocked or screened; the search results for the suburbs are dominated by commercial directories. What would reopen: a new non-commercial page in the top results for a North Shore care-type search, a placement read (24 Dec PJ14) showing a keeper added the guide, or a new town page naming an organisation not yet written to."
+    },
     {
      "utc": "2026-12-23T17:59Z",
      "run": "cse_014eaiScFexeix6d6ur7iVRQ",
@@ -75981,20 +76003,6 @@
      "minutes": 1,
      "quick": true,
      "result": "Lab look, lens retrospective (\"What the whole record says\"), 21 Dec 2026, ESCG worker cse_014eaiSb1KDkeFzdGETxjrJc. Records read this session (first read by a reader agent, key figures re-read by me): planner/projects (33; logs of PJ12, PJ13, PJ15, PJ18, PJ30 re-read), ops/strategy/LEDGER.json via loopctl ledger, ops/experiments.md (headings and lines 7-27), ops/state.json outreach replies by version, loopctl outcomes --days 28, loopctl metrics --days 28. WORKED (shape: a question about the recipient's own service, sent to a public office): EMAIL-VERIFY-LINE 19 of 41 answered and both live placements (a State representative's seniors page, 2-1-1 Metro Chicago); PJ12 log 18 Dec: own-page follow-ups 5 of 26, all public offices, against 6 of 105 offer texts. Facebook town groups gave the only volume (FB-LINK-POSTS 34 of 57 qualified visits) but decayed: 29 in the first 12 days, 5 from 7 posts in the next 14. Search clicks per 28 days rose 2, 8, 13, 22 (ledger SEARCH-STATEWIDE). FAILED (shape: an offer, or a private business as recipient): EMAIL-OFFER 9 of 169; PJ12 X01 1 of 7; holiday follow-ups 1 of 21 (PJ15); PJ02 press 0; PJ13 Bing 0 pages shown 18 Dec; PJ19 failed. Funnel 28 days: 112 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries, 5 unreadable days. Candidates weighed: (1) park PJ13, PJ18, PJ15 now: rejected, each has a dated read (25, 27 Dec; PJ15 21 Dec 13:00Z) and parking before its read throws away the test; (2) a new project from this look: rejected, no new evidence, every lever named here already has a live project (PJ14, PJ30, PJ31, PJ05); (3) live projects are 20, not over twenty, so the lens's park rule does not apply. Ranking by tour requests to expect (all near 0-1 in 30 days): PJ30, PJ05, PJ03, PJ14, PJ31, PJ23, PJ06, PJ33; weakest for operator slots: PJ13, PJ18, PJ15, PJ32. Recommendations for the next month (recommendations, not rules): give operator slots first to questions about a public office's own service and to the dated reads (PJ14/PJ31 24 and 26 Dec, Search Console 23 and 30 Dec for PJ30); tag printable links so sheet use can be read; fewer, better-read projects. To the monthly review of January. Verdict: empty sprint, nothing built; the record's lesson is recorded here and in the ranking above for the January strategy review."
-    },
-    {
-     "utc": "2026-12-21T01:45Z",
-     "run": "cse_014eaiSegGMGUi6KyzmY28ta",
-     "lens": "markets",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:447"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": false,
-     "result": "Lab sprint, lens markets (\"Families nobody near here serves well\"), 21 Dec 2026, cse_014eaiSegGMGUi6KyzmY28ta. Group: Evanston renters' families at the moment of a move into assisted living or a nursing home (lease still running). Evidence: DEMAND.md topic of 18 Dec (public questions, forum and legal Q&A; search results with no local page); search read today for 'break lease moving to assisted living Illinois Evanston tenant': only Illinois Legal Aid's general 'Ending a lease' pages and national landlord-software pages (turbotenant.com, caretaker.com); none addresses a care move or Evanston's ordinance for it. Sources read today: ftp.ilga.gov (735 ILCS 5/9-213.1; HB5292 text and bill status), cityofevanston.org (RLTO page and FAQ; Landlord & Tenant Resources), search results page above, nilestownshipgov.com and mainetown.com (while checking live guides). Candidates weighed: (1) the Evanston lease guide: built, reviewed, corrected and verified this session as review PR #447; reaches families at the decision stage, read via Search Console impressions for lease queries after publication (read when: 28 days after it is live; stop rule: no impressions for lease/rent queries in 28 days live). (2) A North Shore (Cook County RTLO) version for Skokie/Wilmette renters: not now, a near-variant before the Evanston page shows any demand. (3) Retrying the RLTO's own text (doccenter.cityofevanston.org, Municode both refused this environment) to replace the guide's 'could not confirm': worth one try by a session whose network reaches those hosts. Verdict: one strategy moved a real step (an asset that ships with the next package); nothing else today with value above its cost."
     }
    ],
    "lenses": [
@@ -76145,9 +76153,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 2,
+    "empty_streak": 3,
     "empty_minutes": 0,
-    "last_utc": "2026-12-23T17:59Z",
+    "last_utc": "2026-12-23T18:28Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
