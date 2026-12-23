@@ -559,6 +559,21 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
+  },
+  {
+   "id": "ACQ-1548",
+   "task": "Verify the corrections to illinois-medicaid-estate-recovery (commit 71aa409 on claude/accuracy-20261223, ACQ-1547)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-estate-recovery:71aa409",
+   "priority": 1,
+   "evidence": "commit 71aa409 (ACQ-1547)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent in this session)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-23T00:52Z"
   }
  ],
  "completed": [
@@ -40428,6 +40443,31 @@
    },
    "done_utc": "2026-12-23T00:51Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1547",
+   "task": "Accuracy audit of the live guide illinois-medicaid-estate-recovery (154 impressions, 2 clicks, position 8.2 in the 16 Dec payload; last audited 13 Dec)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:illinois-medicaid-estate-recovery:20261223",
+   "priority": 2,
+   "evidence": "Search Console read in the 22 Dec fire payload (16 Nov-13 Dec): /guides/illinois-medicaid-estate-recovery/ 154 impressions, 2 clicks, position 8.2; ops/reviews/live/illinois-medicaid-estate-recovery.md last 2026-12-13.",
+   "expected_tour_acquisition_value": "The guide families find most readily stays correct; a wrong estate-recovery rule would cost trust where the site is most visible.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet ops/reviews/live/illinois-medicaid-estate-recovery.md updated with 'Verdict: holds' or each correction with its source sentence",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-23T00:51Z",
+   "result": "Accuracy audit of illinois-medicaid-estate-recovery on main d35d50f: quotecheck 14/14 FOUND; four HFS estate-recovery pages re-read 23 Dec. One scope defect: undue hardship was listed among the protections that apply without anyone having to ask, but HFS says the state will not grant a hardship request unless the heirs ask for it with proof (60-day deadline). Corrected in commit 71aa409 on claude/accuracy-20261223 (rolling accuracy branch; PR opened after the reader check, ACQ-1548). All suites pass. Recommended addition: lien appeals also by email and fax.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/illinois-medicaid-estate-recovery.md"
+   },
+   "done_utc": "2026-12-23T00:52Z"
   }
  ],
  "blocked": [],
@@ -40438,7 +40478,7 @@
   "picked": "none",
   "why": "Worked: seekers lab look (news 19-23 Dec, empty); stopped: no-worthwhile-work; resume: 23 Dec 12:00Z window, #465-#467 live, new Search Console read"
  },
- "last_verified_action": "ACQ-1546 done 2026-12-23T00:51Z: Accuracy audit of illinois-nursing-home-preadmission-screening on main d35d50f: quotecheck 10/10 FOUND, 4 cited pages read; the 2025 HFS notice (turnaround 24h…",
+ "last_verified_action": "ACQ-1547 done 2026-12-23T00:52Z: Accuracy audit of illinois-medicaid-estate-recovery on main d35d50f: quotecheck 14/14 FOUND; four HFS estate-recovery pages re-read 23 Dec. One scope defect: u…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -41513,7 +41553,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdkfVJFMBTxKNSWNkd",
-   "utc": "2026-12-23T00:51Z",
+   "utc": "2026-12-23T00:53Z",
    "since_utc": "2026-12-23T00:27Z",
    "stock_ready_start": 93,
    "productive_min": 4,
@@ -41522,14 +41562,19 @@
     "pr:#468",
     "verification:ops/reviews/live/who-to-call-elderwerks-20261223.md",
     "pr:#469",
-    "audit:ops/reviews/live/illinois-nursing-home-preadmission-screening.md"
+    "audit:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
+    "audit:ops/reviews/live/illinois-medicaid-estate-recovery.md"
    ],
    "time_s": {
-    "tasks": 1220,
+    "tasks": 1326,
     "planning": 133,
     "lab: nothing found": 89
    },
-   "mark_utc": "2026-12-23T00:51:02Z"
+   "mark_utc": "2026-12-23T00:52:48Z",
+   "current": {
+    "what": "ACQ-1548",
+    "since_utc": "2026-12-23T00:52Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"

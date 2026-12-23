@@ -152,3 +152,26 @@ Independent reader. I cloned claude/near-page-one-estate-recovery at 9042d67 int
 
 Corrections verified
 Reader: agent in cse_014eaiSawBS65DqZZsAqBxon
+
+## Accuracy audit 2026-12-23 (ESCG worker ACQ-1547, session cse_014eaiSdkfVJFMBTxKNSWNkd; main d35d50f)
+
+Why now: 154 impressions, 2 clicks, position 8.2 in the Search Console read carried by the 22 Dec fire payload (16 Nov-13 Dec). Quotation checker: 14 quotations, 14 FOUND; 6 cited pages, 0 unreadable. HFS pages re-read today with curl: Guide to the Medicaid Estate Recovery Program, FAQs, Liens and Estate Recovery, Hardship Waiver.
+
+| Guide's claim | Guide's scope | Source's scope (heading) | Result |
+|---|---|---|---|
+| Recovery from the estate of an AABD recipient after death | AABD recipients | Guide: "For those who received assistance through the Aid to the Aged, Blind or Disabled (AABD) program" | same |
+| No recovery against the first $25,000, deaths on or after 1 July 2022; $40,000 example leaves $15,000 | estates, deaths from 1 Jul 2022 | Guide, same paragraph | same |
+| No recovery while a spouse, a child under 21, or a blind or disabled child survives; estate $25,000 or less; sale costs more than the property | automatic | Guide, "Are there times when the state will not ask for money back?" | same |
+| Undue hardship listed among the cases that apply "without anyone having to ask" | automatic | Guide, "How does the state define undue hardship?": "The state will not grant a hardship request unless the person's heirs ask for it and provide the requested proof of the hardship." | SCOPE DEFECT: hardship must be requested, with proof, within 60 days |
+| Funeral, legal costs and mortgage paid before the claim | estate debts | Guide, last paragraph | same |
+| "HFS does not allow payment plans." | claims | FAQs | same |
+| Hardship application in six languages | heirs | FAQs | same |
+| Lien after 120 consecutive days in a medical institution for AABD medical-only residents of a LTC facility | living resident | Liens and Estate Recovery | same |
+| Public Act 102-1037, effective 2 June 2022, restricts new liens; earlier liens pursued | liens | Liens and Estate Recovery, NOTE | same |
+| Appeal by phone 1-800-435-0774, Monday to Friday 8:30 a.m. to 4:45 p.m. | lien appeal | Liens and Estate Recovery | same |
+
+Required correction (1): remove "Recovery would cause the heirs undue hardship" from the automatic list and say after it that hardship is not automatic, quoting the Guide's sentence above, with the 60-day deadline explained below. Applied: claude/accuracy-20261223, commit 71aa409, 23 Dec 2026.
+Recommended addition (not a defect): the liens page also offers appeal by email (DHS.BAH@illinois.gov) and fax (312-793-3387); scope: lien appeals.
+
+Quotations checked: 14. Claims scope-checked: 10. Scope defects: 1. Corrections required: 1.
+Verdict: corrections listed above (1), applied in 71aa409; awaiting the reader check
