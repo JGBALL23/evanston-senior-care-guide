@@ -42667,17 +42667,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbRbyFhpt4PNGoLpH1",
-   "utc": "2026-12-23T23:13Z",
+   "utc": "2026-12-23T23:14Z",
    "since_utc": "2026-12-23T23:12Z",
    "stock_ready_start": 33,
-   "current": {
-    "what": "plan:conversion",
-    "since_utc": "2026-12-23T23:13Z"
-   },
    "time_s": {
-    "planning": 107
+    "planning": 107,
+    "lab: nothing found": 44
    },
-   "mark_utc": "2026-12-23T23:13:47Z"
+   "mark_utc": "2026-12-23T23:14:31Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-23T20:15Z"
@@ -75511,10 +75509,10 @@
    "about": "PROJECT DISCOVERY since 2026-11-28T16:30Z, on Joseph's words of 28 Nov 2026: \"When all frontier questions are exhausted and existing projects are waiting, there is no guaranteed independent project-discovery assignment. Implement a bounded, evidence-based discovery assignment that remains eligible independently of existing project and lane cooldowns, within our usage reserve.\" The helper holds the lenses (PD_LENSES in ops/loopctl.py: objectives, intermediaries, search-demand, local-intent, visitors, calendar, assets, benchmarks) and the method (status prints both under project_discovery when the assignment is due). Eligible when a lens is due, no project step is due, no frontier question is open and the usage reserve has room; it looks at no lane, cooldown or owner limit. Bounds: one lens per cadence (7, 14 or 28 days: how often that evidence changes; the search lens also as soon as a newer Search Console read is recorded), one assignment per session, and a failed project reopens one lens for its replacement. state and log are written by project-discover only. SINCE 2026-11-30 the lenses are listed in planner/project_discovery/lenses: the eight of the helper, word for word, plus a ninth, 'channels' (ways of reaching families that are not a Facebook group post, a referral email or a guide page), on Joseph's words of 29 Nov 2026: \"there are still ways and you have the power to look up any strategy\". A list here replaces the helper's own list, so a new helper release that changes its lenses must be copied into this list.",
    "state": {
     "objectives": {
-     "last_utc": "2026-12-23T04:04Z",
-     "run": "cse_014eaiScZBAKQt2VJP64QuXT",
+     "last_utc": "2026-12-23T23:14Z",
+     "run": "cse_014eaiSbRbyFhpt4PNGoLpH1",
      "project": null,
-     "result": "Lab look, 23 Dec 2026 (cse_014eaiScZBAKQt2VJP64QuXT). Lens offered: objectives; taken instead with a question of my own, because new evidence arrived this session: a funeral home's emailed answer (00:49Z, to em-1217u02) named the Illinois cap on an irrevocable prepaid funeral contract and the state funeral and burial payment. Question: does the live guide illinois-medicaid-prepaid-funeral give a family spending down for nursing-home Medicaid today's figures? Read: the live page (it said today's cap is not on its sources; it quotes the 2012 $5874), IDHS PM 07-02-08-c and MR #26.04 ($8,434 from…",
+     "result": "LENS objectives (records lens), 23 Dec 2026, worker cse_014eaiSbRbyFhpt4PNGoLpH1. Sources read this session: the routine payload's Search Console read of 23 Dec (period 23 Nov to 20 Dec, daily rows, queries, pages); `loopctl outcomes --days 28` (ops/cloud.json scoreboard); STATUS.constraint (plays, held lines, numbers); STATUS.strategy.brief; main's git log for /assisted-living-evanston/; main's sitemap (146 URLs, fetched today); drafts DEMAND.md; the inbox metadata since 23 Dec (counts only). Measured movement, fact: Search Console halves of the period: 23 Nov-6 Dec 2,565 impressions, 11 cli…",
      "marker": null
     },
     "intermediaries": {
@@ -75659,6 +75657,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-23T23:14Z",
+     "run": "cse_014eaiSbRbyFhpt4PNGoLpH1",
+     "lens": "objectives",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "LENS objectives (records lens), 23 Dec 2026, worker cse_014eaiSbRbyFhpt4PNGoLpH1. Sources read this session: the routine payload's Search Console read of 23 Dec (period 23 Nov to 20 Dec, daily rows, queries, pages); `loopctl outcomes --days 28` (ops/cloud.json scoreboard); STATUS.constraint (plays, held lines, numbers); STATUS.strategy.brief; main's git log for /assisted-living-evanston/; main's sitemap (146 URLs, fetched today); drafts DEMAND.md; the inbox metadata since 23 Dec (counts only). Measured movement, fact: Search Console halves of the period: 23 Nov-6 Dec 2,565 impressions, 11 clicks, weighted position 32.5; 7-20 Dec 3,042 impressions, 25 clicks, position 31.3 (impressions +19%, clicks more than doubled; small numbers, so a hypothesis of growth, not a trend). Scoreboard 28 days: 93 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries. Objective 'reach' moved; objective 'genuine family inquiry' did not. Candidates weighed: (1) another change to /assisted-living-evanston/ (313 impressions, pos 72.7): changed 15 and 18 Dec; measure the first change before another; no. (2) an assisted-living responsible-party topic: weighed earlier as a national query, IL side unverified (DEMAND.md); no new evidence; no. (3) the local record and comparison pages that would reach families at the moment of choosing: built and held for owner line D; not mine to raise. (4) the tour-form arrival channel (line C) that would let any play be judged at the form: owner's. (5) a new outside look at local results pages: done at 18:57Z today with nothing new; repeating it is redundant research. Verdict: empty sprint. The quarter's inquiry objective has had no movement in 14 days, and the cheapest tests that could move it (lines C, D, F) are held for the owner; reach is moving on its own and is read again at the first Search Console read whose period ends after 27 Dec."
+    },
     {
      "utc": "2026-12-23T22:44Z",
      "run": "cse_014eaiSaqKTNbxfoCk36VUU9",
@@ -76402,20 +76412,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens experiments, 21 Dec 2026 16:2xZ (cse_014eaiSbw6WEdkrLyS4zcNmt). Read ops/experiments.md (X02-X15), cloud.json metrics.per_tag (fb-lf-1215: 3 landed beacons, unchanged since the 20 Dec read; ls-1205a 1 genuine visitor, unchanged), the queue and the three untested ledger entries. No read date has come since the lens look of 20 Dec 21:07Z: fb-lf-1215 +48 h read 22 Dec 15:37Z; X12 replies 22 Dec; X10 24 Dec; X08 kill clock 28 Dec; X11 owner rescore 28 Dec; X03 31 Dec; X06 4 Jan. Untested ledger entries are each held by a dated task: EASIER-LOCAL-SEARCHES = ACQ-1399 (ready 22 Dec 15:00Z), HOME-CARE-STATE-LIST = ACQ-1401 (5 Jan), GEOGRAPHY reopens on the Search Console reads of 23 and 30 Dec. No number moved; no next version is due before those reads. Decision: no new experiment from this evidence; building one now would only repeat tests whose reads are one to three days away."
-    },
-    {
-     "utc": "2026-12-21T15:34Z",
-     "run": "cse_014eaiSdkDx5Ha7xjL7bPrH4",
-     "lens": "partners",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1402"
-     ],
-     "beyond_cadence": true,
-     "minutes": 1,
-     "quick": false,
-     "result": "Lens partners, 21 Dec 2026 15:4xZ. Evidence read today: placement_watch.py over 16 watched pages (2 placements, Olickal and 2-1-1, both known; ward-48 answered 429; the other 13 do not name or link the guide, unchanged), ops/state.json replies (43 reply actions, 31 domains, 7-19 Dec) and growth.json. The question's second half, the one next step for every organisation that has answered, was built in this session as ACQ-1402 (c): 19 in-thread offers of the 1 January 2027 page with one question each (nfa-0101..0119, 29 Dec-8 Jan), which also reach five watched pages' keepers (ward-49, Maine Township, Rep. Gabel's office, Mallinckrodt, Cornerstone). Elderwerks' listing is PR #428 awaiting Joseph (ACQ-1480 checked today's reply). No further project: a second ask to the same keepers in the same fortnight would blur the experiment's read (31 Jan 2027); the next read of these pages is after the offers are answered."
     }
    ],
    "lenses": [
@@ -76566,9 +76562,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 5,
+    "empty_streak": 6,
     "empty_minutes": 0,
-    "last_utc": "2026-12-23T22:44Z",
+    "last_utc": "2026-12-23T23:14Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
