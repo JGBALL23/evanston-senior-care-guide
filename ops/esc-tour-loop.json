@@ -40659,10 +40659,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-23T00:58Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc payload read 2026-12-16)",
-  "picked": "ACQ-1543 done, ACQ-1544 done, ACQ-1542 done, ACQ-1545 done, ACQ-1546 done, ACQ-1547 done, ACQ-1548 done, ACQ-1549 done, ACQ-1550 done, ACQ-1551 done, ACQ-1552 done, ACQ-1553 done",
-  "why": "Worked: review PRs #468 (caregiver short answer), #469 (Elderwerks re-cut) and #470 (estate-recovery accuracy fix), 7 live audits, all reader-verified; stopped: context-full; resume: next session continues"
+  "utc": "2026-12-23T01:19Z",
+  "event": "Make controller: completion of cse_014eaiSdkfVJFMBTxKNSWNkd",
+  "picked": "ACQ-1554 done, ACQ-1555 done",
+  "why": "Worked: Winnetka who-to-call page built, reviewed and verified (PR #471), its verify email stocked, New Trier read requested; stopped: no-worthwhile-work; resume: 14:00Z package cut and 15:30Z tasks"
  },
  "last_verified_action": "ACQ-1555 done 2026-12-23T01:16Z: Second independent reader (fresh agent) checked the six sentences commit ceb2b08 changed in winnetka-who-to-call: all six same scope as their sources, 32/32 qu…",
  "last_stop": {
@@ -41738,27 +41738,164 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSciTkjo8HcNsc3RXAZ",
-   "utc": "2026-12-23T01:19Z",
-   "since_utc": "2026-12-23T00:59Z",
-   "stock_ready_start": 93,
-   "productive_min": 11,
-   "deliverables": [
-    "review_packet:ops/reviews/winnetka-who-to-call.md",
-    "verification:ops/reviews/winnetka-who-to-call.md; PR #471",
-    "lab:channels built pr:471, packet:ops/proposals/walled-read-new-trier-2026-12-23.md"
-   ],
-   "time_s": {
-    "tasks": 1048,
-    "planning": 48,
-    "lab": 112
-   },
-   "mark_utc": "2026-12-23T01:19:08Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSciTkjo8HcNsc3RXAZ",
+    "start_utc": "2026-12-23T00:59Z",
+    "end_utc": "2026-12-23T01:19Z",
+    "launch": "completion of cse_014eaiSdkfVJFMBTxKNSWNkd",
+    "time_by_kind": {
+     "tasks": 17,
+     "planning": 1,
+     "lab": 2,
+     "close": 1
+    },
+    "helper": {
+     "calls": 44,
+     "chars": 217596,
+     "status_calls": 3,
+     "status_chars": 63702,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 4
+    },
+    "refused_by": {
+     "close: LOOK BEFORE YOU SAY THERE IS NOTHING": 1,
+     "close: THE STOP STANDARD owner 18 Dec 2026": 3
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 29702
+    },
+    "outcome": "Worked: Winnetka who-to-call page built, reviewed and verified (PR #471), its verify email stocked, New Trier read requested; stopped: no-worthwhile-work; resume: 14:00Z package cut and 15:30Z tasks",
+    "done": 2,
+    "changed": 7,
+    "tasks": "ACQ-1554 done, ACQ-1555 done",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-23T03:56Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 5.2,
+    "budget_used_hours_7d": 16.9,
+    "productive_min": 11,
+    "deliverables": [
+     "review_packet:ops/reviews/winnetka-who-to-call.md",
+     "verification:ops/reviews/winnetka-who-to-call.md; PR #471",
+     "lab:channels built pr:471, packet:ops/proposals/walled-read-new-trier-2026-12-23.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "The constraint by the numbers (28 days to 22 Dec): 98 qualified visitors, 6 tour-form views, 0 inquiries; the plays that reach a family at the moment of choosing wait on the owner (line D community pages, local press essay, Nextdoor, the way of earning). Of the plays the worker can execute, this session took the largest open one: TOWN-PAGES, the Winnetka page built, reviewed, corrected and verified (PR #471), its verify-our-line reply stocked (em-1224w07), and a walled-read request that opens the New Trier Township services for Wilmette, Winnetka, and later Glencoe and Kenilworth. Weighed and not taken: a Northfield page (near-duplicate of the Northbrook page's township and senior-center se…",
+     "open": {
+      "play": {
+       "basis": "external-event",
+       "why": "EMAIL-VERIFY-LINE: external-event: the pool-check follows #471 going live (next package cut 14:00Z, merge about 15:10Z on 23 Dec); the operator's sends wait for 28 Dec. TOWN-PAGES: external-event and needs-evidence: #47…"
+      },
+      "operator stock": {
+       "basis": "low-value",
+       "why": "24 Dec is Christmas Eve, when offices and congregations answer least; the classes left in the pool are marked used up (gave nothing on 13 to 22 Dec), so more first emails of the same kind for that day would add sends wi…"
+      },
+      "project discovery": {
+       "basis": "owner-approval",
+       "why": "the tour form and assessment are held by the owner's word of 16 Dec (reviews at 25, 50 and 100 genuine tour-form views; 6 so far), and the channel of a tour-form view waits on his line C; the lab look of this session (l…"
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "build was taken this session (the Winnetka page); publish has nothing new publish-ready beyond #471; demand and technical have no Search Console read newer than 19 Dec and no new defect evidence; the next tasks (ACQ-139…"
+      },
+      "backlog discovery": {
+       "basis": "low-value",
+       "why": "investigation areas are all looked at (open list empty), the lab look of this session was done, and the frontier is not due."
+      }
+     },
+     "constraint": {
+      "ten_times": "Ten times the reach needs the owner's decisions: the nine line D community pages (#432 to #438, #418, #384) for the local decision searches, the local press essay and the Nextdoor page; the recommendation for each stands in owner_review_needed and the private table.",
+      "next_best": "The supervising session's walled read of New Trier Township (5 minutes), then the Township added to the Wilmette and Winnetka pages, and Glencoe and Kenilworth pages if the Village of Glencoe can be read.",
+      "worthwhile_when": "#471 is live (pool-check, IndexNow); the New Trier read lands; the 23 or 30 Dec Search Console read shows town-page queries; ACQ-1399 and ACQ-1485 at 15:30Z; the package cut at 14:00Z."
+     }
+    },
+    "considered": "TOWN-PAGES: Winnetka built (PR #471); Northfield weighed (near-duplicate until reads); Glencoe/Kenilworth walled. Plan: distribution +0 (slots stocked to early Jan), search +0 (no read newer than 19 Dec). Lab lens channels: search results for Winnetka hold no public office page; walled-read request for New Trier Township. Stock for 24 Dec not filled (Christmas Eve, classes used up). Skipped: conversion (owner's hold of 16 Dec, line C); line D pages (owner).",
+    "resume_when": "Package cut 2026-12-23T14:00Z with PR #471; ACQ-1399 and ACQ-1485 at 15:30Z; ACQ-1072 at 20:00Z; the supervising session's New Trier read",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-23T01:19Z",
+      "run": "cse_014eaiSciTkjo8HcNsc3RXAZ",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "channels",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "conversion"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 93,
+     "ready_end": 94,
+     "target": 207,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "pr:471",
+      "packet:ops/proposals/walled-read-new-trier-2026-12-23.md"
+     ]
+    },
+    "next_work": [
+     "play: EMAIL-VERIFY-LINE, next step: operator: send fu-1228n01, fu-1228s01 and em-1228v01 from 28 Dec. Worker: when the next town page or a guide naming a new local service goes live, pool-check its outside…",
+     "play: TOWN-PAGES, next step: Worker: after #471 is live, pool-check its outside domains (villageofwinnetka.org already in the em-1209w06 thread; nssc.org written to before). Glencoe and Kenilworth w…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "operator stock: short by 132 (first day to fill: 2026-12-24)",
+     "project discovery: lens conversion",
+     "planning: build, publish, demand, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdkfVJFMBTxKNSWNkd",
     "start_utc": "2026-12-23T00:27Z",
@@ -52298,139 +52435,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScFkuMiqCbFDQUhZim",
-    "start_utc": "2026-12-20T03:12Z",
-    "end_utc": "2026-12-20T03:14Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
-    "time_by_kind": {
-     "lab: nothing found": 2,
-     "close": 0
-    },
-    "helper": {
-     "calls": 18,
-     "chars": 86490,
-     "status_calls": 3,
-     "status_chars": 48171,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 1
-    },
-    "refused_by": {
-     "close: OPERATOR STOCK is short by 44 the": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "keep"
-     ],
-     "annex_chars": 5857
-    },
-    "outcome": "Worked: two lab looks (conversion, assets), both empty with reasons; stopped: no-worthwhile-work; resume: 12:00Z window or 23 Dec Search Console read",
-    "done": 0,
-    "changed": 2,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-20T04:00Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 4.8,
-    "budget_used_hours_7d": 16.9,
-    "productive_min": 2,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "class": "searched-nothing",
-    "stop": {
-     "reconsidered": "What holds the business back by the numbers: 112 qualified visitors in 28 days (search 13 and rising, Facebook 34 and exhausted), 6 tour-form views, 0 inquiries; Search Console 30 clicks on about 5,720 impressions with the Evanston choosing queries on pages 6 to 9; the seven decision pages that answer those queries wait in #432-#438 for the owner's line D. Weighed this session: the conversion lens (walked the four top search landings on phone and laptop: two have no in-body ask, the Medicare ask sits 73% down; both changes are held by the owner's 16 Dec rule or touch how Westminster Place is presented), the assets lens (twelve top-10 guides without clicks: titles already match the queries, …",
-     "open": {
-      "operator stock": {
-       "basis": "low-value",
-       "why": "21 and 22 Dec are fully stocked (50 each); only 23 Dec is short, and sessions on 20 to 22 Dec can fill it. Most classes are recorded used up; one batch needs about 40 minutes of research, more than remains before the 04…"
-      },
-      "project discovery": {
-       "basis": "needs-evidence",
-       "why": "Two lenses looked this session (conversion, assets), both empty with reasons recorded; the remaining competitors lens was read on 14 Dec (competitor-post-click-steps). The next useful input is the Search Console read of…"
-      },
-      "planning": {
-       "basis": "needs-evidence",
-       "why": "All eight lanes were planned between 19 Dec 21:12Z and 20 Dec 02:42Z with +0 results; no Search Console read, reply or merge has arrived since, so planning again now would repeat the same evidence."
-      },
-      "backlog discovery": {
-       "basis": "needs-evidence",
-       "why": "The fallback avenues draw on the same evidence as the lanes planned in the last hours; no new read, reply or merge has arrived. The window for eligible work closes at 04:00Z and reopens at 12:00Z."
-      }
-     }
-    },
-    "considered": "lab conversion: walked 4 top search landings phone+laptop, empty (owner 16 Dec rule / WP presentation); lab assets: 12 top-10 zero-click guides, titles match queries, sample within chance, empty; plan: all 8 lanes planned 19 Dec 21:12Z-20 Dec 02:42Z +0, no new evidence; stock: 21-22 Dec full, 23 Dec short 44, fill in day window; event waits ACQ-848, ACQ-1009, ACQ-1435 on owner/supervisor; monitor not due (next 04:00Z night watch)",
-    "resume_when": "Day window 2026-12-20T12:00Z (stock for 23 Dec), night watch 04:00Z, Search Console read of 23 Dec, owner line D on #432-#438",
-    "sweep_due_left": [],
-    "sessions_24h": 33,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-20T03:14Z",
-      "run": "cse_014eaiScFkuMiqCbFDQUhZim",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "assets",
-       "project": null
-      },
-      {
-       "lens": "conversion",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "competitors"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 106,
-     "ready_end": 106,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 10,
-     "empty_minutes": 1,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "operator stock: short by 44 (first day to fill: 2026-12-23)",
-     "project discovery: lens competitors",
-     "planning: build, publish, demand, search",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-23T00:58Z",
+   "written_utc": "2026-12-23T01:19Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -78065,7 +78073,7 @@
    "in_force_for_worker_utc": "2026-12-18T21:17Z",
    "lens_back_utc": "2026-12-18T21:40Z"
   },
-  "next_discovery": "Next: sweep angles from 01:18Z 23 Dec; the 23 Dec Search Console read; 14:00Z package cut with #465 Deerfield, #466 (#427 re-cut) and #461 Elderwerks (rebuild whichever of #461/#466 merges second). Waiting on Joseph: lines A, C, D, F, MODEL and the email volume rules.",
+  "next_discovery": "Next: the 14:00Z package cut takes PR #471 (Winnetka who-to-call); once live, IndexNow, em-1224w07 and the TOWN-PAGES pool-check. ACQ-1399/ACQ-1485 at 15:30Z. Waiting on Joseph: line D community pages and line C tracking; the supervising session has a New Trier Township walled read requested.",
   "investigation": {
    "since_utc": "2026-12-21T21:11Z",
    "about": "The owner, 21 Dec 2026: 'I am particularly concerned about repeated sessions concluding that no worthwhile work exists while the business has yet to generate consistent customer inquiries. Before reaching that conclusion, genuinely investigate' thirteen areas (the helper holds his list: INVESTIGATION_AREAS). 'If no worthwhile authorized action genuinely exists after meaningful investigation, stopping is acceptable. Record the evidence, remaining constraints, and what would make additional work worthwhile.' 'Do not manufacture busywork simply to appear productive.' An area is open until one real look is recorded for it since his message (investigate AREA --from FILE). After that nothing asks for another: a session reopens an area when something has changed for it, and says what. No count, minutes, wait or quota belongs to this block. UNDO: remove planner/investigation.",
