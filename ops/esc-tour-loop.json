@@ -41487,7 +41487,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdkfVJFMBTxKNSWNkd",
-   "utc": "2026-12-23T00:46Z",
+   "utc": "2026-12-23T00:47Z",
    "since_utc": "2026-12-23T00:27Z",
    "stock_ready_start": 93,
    "productive_min": 0,
@@ -41499,12 +41499,12 @@
    ],
    "time_s": {
     "tasks": 1141,
-    "planning": 49
+    "planning": 88
    },
-   "mark_utc": "2026-12-23T00:46:50Z",
+   "mark_utc": "2026-12-23T00:47:29Z",
    "current": {
-    "what": "plan:distribution",
-    "since_utc": "2026-12-23T00:45Z"
+    "what": "plan:build",
+    "since_utc": "2026-12-23T00:47Z"
    }
   },
   "monitor": {
@@ -52547,10 +52547,10 @@
     ],
     "owner_open": 9,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-22T22:15Z",
-    "last_plan_result": "22 Dec 22:14Z: candidates read: next town page (TOWN-PAGES) - Glencoe/Winnetka/Kenilworth sources still walled (newtriertownship.com, villageofglencoe.org 403 per 21:2xZ); Edgewater is the one remaining readable candidate, but 13 suburb pages beyond Evanston are live with no visit yet and the first…",
+    "last_planned_utc": "2026-12-23T00:47Z",
+    "last_plan_result": "Payload queries (16 Nov-13 Dec) with 5+ impressions checked against main's 141 slugs and drafts: each has an answering page (Medicare and assisted living, FIDE-SNP, Benefit Access, POA, advance directive, LTC ombudsman, bed hold, responsible party, VA caregiver, home-delivered meals, dentures, inco…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSavYVP7b6hd6NecMZc"
+    "last_plan_run": "cse_014eaiSdkfVJFMBTxKNSWNkd"
    },
    {
     "id": "publish",
@@ -52613,9 +52613,9 @@
     ],
     "owner_open": 25,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-22T21:42Z",
-    "last_plan_result": "22 Dec 21:5xZ: fire payload again carries the 16 Dec Search Console read (16 Nov-13 Dec), older than the 19 Dec read on file; no new query or page data; #463/#464 unshipped wait for the daily cut; held community PRs wait on owner line D. No candidate passes gate (1).",
-    "last_plan_run": "cse_014eaiSd6r9gtaUKcFSuKjAm"
+    "last_planned_utc": "2026-12-23T00:47Z",
+    "last_plan_result": "Ranked third (12 search visitors). No Search Console read newer than 19 Dec (the fire payload's read is of 16 Dec, older). Decision-search map's ten gaps re-read: 1, 2, 3, 5 wait on owner line D / the Westminster Place question; 4 and 8 merged, measure at the next read; 7 (caregiver support) now an…",
+    "last_plan_run": "cse_014eaiSdkfVJFMBTxKNSWNkd"
    },
    {
     "id": "technical",
@@ -53129,6 +53129,8 @@
    }
   ],
   "log": [
+   "2026-12-23T00:47Z build +0: Payload queries (16 Nov-13 Dec) with 5+ impressions checked against main's 141 slugs and drafts: each has an answering page (Medicare and assisted living, FIDE…",
+   "2026-12-23T00:47Z search +0: Ranked third (12 search visitors). No Search Console read newer than 19 Dec (the fire payload's read is of 16 Dec, older). Decision-search map's ten gaps re-re…",
    "2026-12-23T00:45Z distribution +0: Ranked second (26 Facebook visitors in 28 days). Map: L1 posting runs through the operator at its cap (NEXT.md holds dated posts to 28 Dec); W1 and the neighbo…",
    "2026-12-23T00:45Z partnerships +0: Ranked first by outcomes --days 28 (11 referral visitors, 49 org replies, 2 live placements). Read the four ACT items: D-weak-ties (em-1208c sent 8 Dec, no rep…",
    "2026-12-22T23:28Z demand +0: 22 Dec 23:28Z: Search Console read of 16 Dec (unchanged since the demand plan at 18:57Z) checked against main's slugs and DEMAND.md: queries with 10+ impressio…",
@@ -53166,9 +53168,7 @@
    "2026-12-22T01:00Z publish +0: 22 Dec 01:0xZ: publish-ready sweep of this session: memory-care-evanston is in #455 cut from current drafts 2822b19; idph-list in #384 (line D). Nothing else o…",
    "2026-12-22T00:57Z conversion +0: 22 Dec 01:0xZ: 28-day read unchanged (6 tour-form views, 5 assessment starts, 0 inquiries, last monitor 20:58Z); form and assessment held by the owner's word o…",
    "2026-12-22T00:57Z technical +0: 22 Dec 01:0xZ: main still da6ff65 (last merge #445, 21 Dec 15:21Z), same tree as the last clean crawl; #450/#451 in pipeline; no new defect evidence. Clean res…",
-   "2026-12-22T00:54Z search +0: Looked at the payload's page and query rows. Medicare page (1631 impressions) already has PR #452 and experiment ACQ-1485; local decision pages wait on line D …",
-   "2026-12-22T00:54Z distribution +1: Looked at: payload GSC (16 Nov-13 Dec), ledger plays, open queue. Passed: a launch post for the memory-care page once #455 merges (waits on the merge). Not add…",
-   "2026-12-21T23:25Z search +0: 21 Dec 23:4xZ: newest Search Console read 19 Dec 15:31Z, already placed in decision-search-map.md by the 21:31Z pass; 8 search PRs held for owner line D; no ne…"
+   "2026-12-22T00:54Z search +0: Looked at the payload's page and query rows. Medicare page (1631 impressions) already has PR #452 and experiment ACQ-1485; local decision pages wait on line D …"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
