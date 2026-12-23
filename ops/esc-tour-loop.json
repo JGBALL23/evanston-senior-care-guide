@@ -40329,10 +40329,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-22T23:29Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-1541 done (package #467); ACQ-1542 blocked (#461 sheet does not fit one page; options for the supervising session)",
-  "why": "Worked: package #467 cut (#462-#466; #461 out, sheet test), 2 verify-line follow-ups stocked; stopped: no-worthwhile-work; resume: #467 live or 12:00Z"
+  "utc": "2026-12-23T00:01Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (payload gsc read of 16 Dec, already recorded)",
+  "picked": "none",
+  "why": "Worked: seekers lab look (news 19-23 Dec, empty); stopped: no-worthwhile-work; resume: 23 Dec 12:00Z window, #465-#467 live, new Search Console read"
  },
  "last_verified_action": "ACQ-1541 done 2026-12-22T23:23Z: Package #467 cut on main cec82649 (head a0dcb205), holding #462, #463, #464, #465 and #466. #465 collided with #464 in build-guides.py only by adding entries a…",
  "last_stop": {
@@ -41409,15 +41409,151 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSaVDUQPTmRs7EQt3GK",
-   "utc": "2026-12-22T23:57Z",
-   "since_utc": "2026-12-22T23:57Z",
-   "stock_ready_start": 93
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSaVDUQPTmRs7EQt3GK",
+    "start_utc": "2026-12-22T23:57Z",
+    "end_utc": "2026-12-23T00:01Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (payload gsc read of 16 Dec, already recorded)",
+    "time_by_kind": {
+     "lab: nothing found": 4,
+     "close": 1
+    },
+    "helper": {
+     "calls": 14,
+     "chars": 105310,
+     "status_calls": 1,
+     "status_chars": 56691,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 2
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 133 the": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep"
+     ],
+     "annex_chars": 5857
+    },
+    "outcome": "Worked: seekers lab look (news 19-23 Dec, empty); stopped: no-worthwhile-work; resume: 23 Dec 12:00Z window, #465-#467 live, new Search Console read",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-23T01:18Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 4.4,
+    "budget_used_hours_7d": 16.2,
+    "productive_min": 4,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "class": "searched-nothing",
+    "stop": {
+     "reconsidered": "The constraint (families at a decision do not reach the guide; every play that reaches them at the moment of choosing waits on Joseph: lines A, C, D, F, MODEL, LOCAL-PRESS, NEXTDOOR, PAID-LOCAL-SEARCH). Every lab lens was examined on 22 Dec; the seekers lens was looked at again now for news dated 19-23 Dec (empty). All eight plannable lanes were planned +0 between 21:16Z and 23:28Z on the same evidence; nothing new since (no new Search Console read, main unchanged, package #467 cut, no new mail recorded).",
+     "open": {
+      "play": {
+       "basis": "external-event",
+       "why": "Worker plays: TOWN-PAGES and EMAIL-VERIFY-LINE start when #465/#467 are live (package merge 23 Dec); HOME-CARE-STATE-LIST on 1 Jan; WHO-HELPS-CHOOSE after 4 Jan; PJ33 read 24 Dec. The other plays are on Joseph's board."
+      },
+      "operator stock": {
+       "basis": "low-value",
+       "why": "23 Dec is full (69 ready). 24 Dec is Christmas Eve, a poor day for a first email to an office. The used_up list shows 31+ classes that gave nothing between 13 and 22 Dec, and no new list, route or page fits since. Scree…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "All 17 lab lenses were examined on 22 Dec. The seekers lens was looked at again this session for news dated 19-23 Dec and was empty. Partners (14:58Z) has no new evidence since."
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "All eight lanes were planned +0 between 21:16Z and 23:28Z. The evidence they name (a new Search Console read, the merge of #465-#467) arrives on 23 Dec."
+      },
+      "backlog discovery": {
+       "basis": "needs-evidence",
+       "why": "The fallback avenues draw on the same unchanged evidence: main and mail have not changed since the last sessions' looks this evening."
+      }
+     },
+     "constraint": {
+      "ten_times": "Town Facebook posts and the verify-our-line emails have brought the most per attempt. Ten times as much needs the local decision pages (line D), the arrival channel on tour-form views (line C) and his posting account; Joseph holds all three.",
+      "next_best": "Screening one more stock class for 24 Dec. Its expected value is too low today: 31+ classes have given nothing since 13 Dec, 24 Dec is Christmas Eve, and the verify-line items wait on #465/#467 going live.",
+      "worthwhile_when": "The 23 Dec 12:00Z window with the package merge and a new Search Console read, a reply from an organisation, or an answer from Joseph."
+     }
+    },
+    "considered": "lab seekers: empty (news 19-23 Dec; HB 4612 already known); plans of all 8 lanes skipped: each planned +0 since 21:16Z on unchanged evidence; plays TOWN-PAGES/EMAIL-VERIFY-LINE wait on #465/#467 live; WHO-HELPS-CHOOSE after 4 Jan; HOME-CARE-STATE-LIST 1 Jan; PJ33 read 24 Dec; stock skipped: 23 Dec full, 24 Dec Christmas Eve, classes used up; event waits ACQ-1009, ACQ-1435 on Joseph; Control row shows a procedure length warning (37034 vs verified 36807) for the supervising session",
+    "resume_when": "23 Dec 12:00Z window: package merge of #465-#467 and the next Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-23T00:01Z",
+      "run": "cse_014eaiSaVDUQPTmRs7EQt3GK",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "seekers",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "partners"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 93,
+     "ready_end": 93,
+     "target": 207,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 7,
+     "empty_minutes": 5,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: EMAIL-VERIFY-LINE, next step: operator: send fu-1228n01 and fu-1228s01 from 28 Dec. Worker: when #467 is live (Deerfield, caregiver groups), run pool-check on the outside domains of those two pages t…",
+     "play: TOWN-PAGES, next step: supervising session: #465 (Deerfield) goes into the next daily cut. Worker: once #465 is live, run pool-check on deerfield.il.us and morainetownship.org and draft verify…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "operator stock: short by 133 (first day to fill: 2026-12-24)",
+     "project discovery: lens partners",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbhQjGNVo46TjXkqGk",
     "start_utc": "2026-12-22T23:11Z",
@@ -51952,136 +52088,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdCaSgTsAZQVjDoCfF",
-    "start_utc": "2026-12-20T02:11Z",
-    "end_utc": "2026-12-20T02:14Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
-    "time_by_kind": {
-     "lab: nothing found": 2,
-     "planning": 0,
-     "close": 1
-    },
-    "helper": {
-     "calls": 15,
-     "chars": 82723,
-     "status_calls": 1,
-     "status_chars": 45714,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 2
-    },
-    "refused_by": {
-     "close: OPERATOR STOCK is short by 44 the": 2
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "keep"
-     ],
-     "annex_chars": 5857
-    },
-    "outcome": "Worked: experiments lab look (Google 25 requests in 20 h, no new direction) and asset-gaps sweep +0; stopped: no-worthwhile-work; resume: 12:00Z window, ACQ-1324 then 15:00Z reads",
-    "done": 0,
-    "changed": 2,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-20T04:00Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 4.8,
-    "budget_used_hours_7d": 17.1,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "class": "searched-nothing",
-    "stop": {
-     "reconsidered": "What holds the business back today, by the numbers: 0 genuine inquiries in 28 days against 112 qualified visits and 6 tour-form views; search is the only channel moving (Google-referred browser page requests 25 between 19 Dec 06:00Z and 20 Dec 02:20Z, the same pace as the 21:44Z look). Weighed tonight, by this session and the four before it since 00:00Z: every lab lens (search-demand, local-seo, model, seekers, partners, and experiments here), planning of search, build and publish, the asset-gaps sweep, the stock classes and the ledger's untested entries (EASIER-LOCAL-SEARCHES and HOME-CARE-STATE-LIST are queued with dated reads; GEOGRAPHY has no new evidence). No read, reply or event has a…",
-     "open": {
-      "operator stock": {
-       "basis": "needs-evidence",
-       "why": "21 and 22 Dec hold 50 each; only 23 Dec (the day before Christmas Eve) is short. Every class in the pool is recorded as used up between 13 and 20 Dec; screening one again needs a reason it would give now (a new list, ro…"
-      },
-      "project discovery": {
-       "basis": "low-value",
-       "why": "This session took one real look (lens experiments, Netlify totals, recorded empty); the offered channels lens was looked at 19 Dec 16:19Z and nothing it reads has changed since. Every other lens was looked at within the…"
-      },
-      "planning": {
-       "basis": "needs-evidence",
-       "why": "All eight lanes were planned between 19 Dec 21:12Z and 20 Dec 01:43Z with +0 on the same evidence; no newer Search Console read, reply, merge or outcome exists, so another pass would repeat the same gate results."
-      },
-      "backlog discovery": {
-       "basis": "low-value",
-       "why": "Its avenues (needs, search, channels, quality, frontier) are the same lanes and lenses worked tonight; the frontier is not due and has no open question."
-      }
-     }
-    },
-    "considered": "lab experiments: empty (Netlify totals); sweep asset-gaps: +0; plan lanes: all planned 21:12Z-01:43Z on unchanged evidence, skipped; stock: every class used up; lab channels: unchanged since 19 Dec 16:19Z; waits ACQ-1435/1009/848 on Joseph; ACQ-1324 12:00Z, ACQ-1257 13:30Z, ACQ-1399 15:00Z",
-    "resume_when": "20 Dec 12:00Z window opens with ACQ-1324; 15:00Z EASIER-LOCAL-SEARCHES read; a new Search Console read; a reply; Joseph's answers",
-    "sweep_due_left": [],
-    "sessions_24h": 33,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-20T02:14Z",
-      "run": "cse_014eaiSdCaSgTsAZQVjDoCfF",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "experiments",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "channels"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 106,
-     "ready_end": 106,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 7,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "operator stock: short by 44 (first day to fill: 2026-12-23)",
-     "project discovery: lens channels",
-     "planning: build, publish, demand, search",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-22T23:29Z",
+   "written_utc": "2026-12-23T00:01Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -52234,7 +52244,7 @@
    "released_1220": "#444 (hello@ as the public contact in every page footer and on the sourcing page) left the excluded list at 2026-12-20T22:20Z: gates 1 (19:27Z), 2 (19:42Z) and 5 (17:35:47Z) of ops/operator/sender-transition.md are recorded as passed (owner_decisions 2026-12-20T16:43Z). It goes into the next cut (queue task with the key package-444-hello-20261220). #445 (the privacy notice's removal address; the audit's branch claude/privacy-contact-hello) is released by the same gates (owner_decisions 2026-12-20T17:32Z) but STAYS ON THE EXCLUDED LIST so that no cut carries it: the supervising session merges it as its own pull request right after the package of 21 Dec, in the same publish. #445's head is 963d312c since 2026-12-20T22:24Z: one commit of the supervising session, in which the dated note in the page's source says 'the earlier Gmail address' instead of spelling it; the visible notice is unchanged, staged/privacy.html and _dist/privacy.html are byte-identical and node test.js passes 838 of 838. A 'hold 445' of the owner, or #445 closed by him, before the day block of 21 Dec stops the merge.",
    "released_1221": "#445 (the privacy notice's removal address) was merged by the supervising session as its own pull request at 2026-12-21T15:21Z, right after package #449 (15:16Z); both are live since 15:34Z. It leaves the excluded list. No 'hold 445' was on record (owner_decisions read at 15:11Z and 15:20Z)."
   },
-  "next_discovery": "Next due: lens operations discovery 16:32Z; ACQ-1509 and the verify email em-1228v01 when package #460 merges; next town page from 23 Dec 12:00Z (with its verify emails); reads on 24 Dec (PJ12 X02, PJ14, tue-gvnb-1222). Waiting on Joseph: lines A, C, D, F, G and the way of earning.",
+  "next_discovery": "Next: the 23 Dec 12:00Z window (package merge of #465-#467 opens TOWN-PAGES and EMAIL-VERIFY-LINE steps, new Search Console read), PJ33/PJ14 reads 24 Dec. Waiting on Joseph: lines A, C, D, F, the way of earning, the paid test.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -73818,10 +73828,10 @@
      "marker": null
     },
     "seekers": {
-     "last_utc": "2026-12-22T14:29Z",
-     "run": "cse_014eaiSbG4joHG1iC5n5GRka",
+     "last_utc": "2026-12-23T00:00Z",
+     "run": "cse_014eaiSaVDUQPTmRs7EQt3GK",
      "project": null,
-     "result": "LAB LOOK, lens seekers, 22 Dec 2026, session cse_014eaiSbG4joHG1iC5n5GRka. Sources read today (outside the repository): web results for \"noticed mom declining over Christmas visit what to do Evanston\" (national TV syndication of 7 Dec, care.com, a home-care franchise blog, and two Patch Evanston pieces by a senior rental building in Evanston); web results for Evanston caregiver and older-adult events Dec 2026 to Jan 2027; epl.org (the library's events link now points to evanstonlibrary.bibliocommons.com); evanstonlibrary.bibliocommons.com searches for memory cafe, caregiver, dementia, OAsis a…",
+     "result": "LAB LOOK, lens seekers, 23 Dec 2026 (session cse_014eaiSaVDUQPTmRs7EQt3GK). This look checked only what changed after the look of 22 Dec 14:29Z and was not repeated from it. Sources read today, outside the repository: evanstonroundtable.com (City FY2027 fee changes, 21 Dec; senior center holiday hours, 15 Dec; Endeavor Health tax-exemption story, 16 Dec); Patch Evanston, Skokie and Wilmette lists (no senior-care item dated 19-23 Dec); the NWS point forecast for Evanston (under half an inch of snow possible 23-24 Dec; no watch or warning seen); opb.org/NPR, 20 Dec (national Christmas-week stor…",
      "marker": null
     },
     "open-field": {
@@ -73854,6 +73864,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-23T00:00Z",
+     "run": "cse_014eaiSaVDUQPTmRs7EQt3GK",
+     "lens": "seekers",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 3,
+     "quick": true,
+     "result": "LAB LOOK, lens seekers, 23 Dec 2026 (session cse_014eaiSaVDUQPTmRs7EQt3GK). This look checked only what changed after the look of 22 Dec 14:29Z and was not repeated from it. Sources read today, outside the repository: evanstonroundtable.com (City FY2027 fee changes, 21 Dec; senior center holiday hours, 15 Dec; Endeavor Health tax-exemption story, 16 Dec); Patch Evanston, Skokie and Wilmette lists (no senior-care item dated 19-23 Dec); the NWS point forecast for Evanston (under half an inch of snow possible 23-24 Dec; no watch or warning seen); opb.org/NPR, 20 Dec (national Christmas-week storms); hfs.illinois.gov Supportive Living page (\"Proposed Waiver Amendment effective January 1 2027\"); the Department on Aging and HFS notice pages (they did not load: unknown); reddit searches (fetch blocked; no thread found: unknown, not confirmed empty). Candidates weighed: (1) City fee changes from 1 Jan: none is specific to seniors, so this is not a decision moment for a family; dropped. (2) Ice and falls this week: a fact, but the forecast is mild, and the falls guide and the holiday follow-ups already in stock cover it; nothing new to build. (3) HB 4612 (assisted-living referrals, effective 1 Jan 2027): already in ops/research (growth-evidence-2026-12-19, pa-104-0666); nothing new. (4) SLP waiver amendment: still a proposal; WATCH until approved. Verdict: an empty sprint, said plainly. No family group deciding within seven days that the guide could reach at no cost was found beyond what running plays already cover (holiday follow-up stock, town pages, discharge sheet PJ33 read 24 Dec)."
+    },
     {
      "utc": "2026-12-22T23:28Z",
      "run": "cse_014eaiSbhQjGNVo46TjXkqGk",
@@ -74592,18 +74614,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens retrospective, 20 Dec 2026 14:3xZ, worker cse_014eaiSezQ2Ek6oVrB2diCkn. Records read this session: ops/research/retrospective-2026-12-17.md (the last full ranking); loopctl.py outcomes --days 28 (112 qualified visitors: other 54, facebook 34, search 13, referral 11; 6 tour-form views, 5 assessment starts, 0 inquiries); loopctl.py report (24 h: 32 sessions closed, 21 of them searched-nothing; 60 deliverables, 22 of them verifications); planner/projects (33, 20 live); the ledger (29 entries); the Search Console query and page list in this run's launch data (the 16 Dec read, older than the 19 Dec read already used). Candidates weighed: (1) re-rank the live projects: the 17 Dec ranking still holds, because no read that would move it has arrived (PJ15's X15 read is 21 Dec 13:00Z, PJ30/PJ06 wait for the 23 Dec Search Console read, PJ23/PJ14 for 24-28 Dec); 20 live, so nothing is parked. (2) The record's newest shape: 21 of 32 sessions in 24 hours found nothing, while every live strategy waits on a dated read or on the owner; more sessions before those dates add cost (Make operations, usage) and no families. This is a recommendation for the supervising session, already argued in ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md; no rule is changed here. (3) The two zero-click giants (does-medicare-pay-for-senior-care 1,631 impressions at 38; va-caregiver-support-program 593 at 51): their title change is being measured from 28 Dec (ACQ-492); nothing new to queue. Verdict: empty sprint. Nothing built; the next things worth doing are event-dated: package #442 merge (~15:10Z) releases ACQ-1450/1451 (re-cut #429 and #440), ACQ-1390 and ACQ-1402."
-    },
-    {
-     "utc": "2026-12-20T13:46Z",
-     "run": "cse_014eaiSc2qmxS2FF3V693fL4",
-     "lens": "markets",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 4,
-     "quick": true,
-     "result": "Lens markets, 20 Dec 2026 (cse_014eaiSc2qmxS2FF3V693fL4). This look covered the repository only, through its research index and the ledger. It looked for a group of families the guide does not serve yet. Each candidate group already has a live guide, a ledger entry or a research file: veterans (F254, F261, pj-veterans), adult children far away (FAMILIES-FAR-AWAY, running), couples with different care needs (live guide), LGBTQ parents (live guide), people who are deaf or have low vision (F438, F630, the interpreter guide), hospice (two live guides), other languages (OTHER-LANGUAGES, needs the owner; Korean in F703), affordable housing (parked, waiting for a citable list), pets (live guide), Medicaid pending (S04). No new group with evidence turned up, so no project was started. The evidence points elsewhere: what limits growth is reach, not a missing group. Local pages sit on pages 6 to 9 of the search results, 141 of 302 local impressions wait on owner line D (decision-search map of 19 Dec), and the running experiments are read on 23 and 30 Dec. Not done: a look outside the repository at public family questions."
     }
    ],
    "lenses": [
@@ -74754,9 +74764,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 6,
-    "empty_minutes": 2,
-    "last_utc": "2026-12-22T23:28Z",
+    "empty_streak": 7,
+    "empty_minutes": 5,
+    "last_utc": "2026-12-23T00:00Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
