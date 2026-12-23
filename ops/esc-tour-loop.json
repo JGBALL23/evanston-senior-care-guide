@@ -42178,9 +42178,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaz9mkpktxfEA64RLN",
-   "utc": "2026-12-23T12:12Z",
+   "utc": "2026-12-23T12:15Z",
    "since_utc": "2026-12-23T12:12Z",
-   "stock_ready_start": 94
+   "stock_ready_start": 94,
+   "productive_min": 3,
+   "time_s": {
+    "planning": 181
+   },
+   "mark_utc": "2026-12-23T12:15:01Z"
   },
   "monitor": {
    "last_utc": "2026-12-23T08:28Z"
@@ -54117,13 +54122,14 @@
     "evidence": "ops/growth.json ready items (emails, forms, posts, reader notes); ops/state.json (posting cap, each group's last post and rules, closed organisations, replies); the projects whose next step waits for a send or a post; the operator's capacity in ops/GROWTH-LOOP.md.",
     "output": "ops/operator/NEXT.md rewritten for the next block in the format ops/GROWTH-LOOP.md gives: the post for today and each of the next six days; up to 50 emails in sending order, questions and verify emails before offers, tests of new strategies first, at least four strategies represented when the pool allows; forms; other actions; decisions for the supervising session. Stale items withdrawn with the reason. Each waiting project's not_before_utc set to the block that ships its step.",
     "why": "The operator is the only way out of this repository and has one sending block a day. On 10 Dec 2026 three projects waited for posts that had been ready since 4 to 7 Dec and the operator did not know (owner, 10 Dec 2026: \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle\").",
-    "last_checked_utc": "2026-12-22T12:14Z",
-    "next_check_utc": "2026-12-23T08:14Z",
+    "last_checked_utc": "2026-12-23T12:15Z",
+    "next_check_utc": "2026-12-24T08:15Z",
     "last_added": 0,
-    "last_result": "22 Dec 12:1xZ: re-read growth/state changes since 21 Dec 12:3xZ. Two posts were ready for Tuesday's one slot; P-TUE-GVNB-1222 (Glenview-Northbrook, 66K, never posted to, Tuesday-only ad) takes it, hol-wnk-1222 moves to 29 Dec, fb-wnk-1229 to 6 Jan, hol-wnk-0106 withdrawn (same series). Landings 200…"
+    "last_result": "23 Dec 12:1xZ: re-read growth/state since 22 Dec 12:1xZ. Today's slot hol-rp-1223 holds (landing 200, venue open since 14 Dec, template A). tue-gvnb-1222 declined, never resubmitted. Email order for 23 Dec written: verify em-1223v01/v02 first, then the 27 holiday follow-ups whose last day is today …"
    }
   ],
   "sweep_log": [
+   "2026-12-23T12:15Z operator-next +0: 23 Dec 12:1xZ: re-read growth/state since 22 Dec 12:1xZ. Today's slot hol-rp-1223 holds (landing 200, venue open since 14 Dec, template A). tue-gvnb-1222 decli…",
    "2026-12-23T00:57Z live-accuracy +8: 23 Dec 00:5xZ: seven live guides with demand audited, the stalest or never audited first: illinois-nursing-home-preadmission-screening, medicare-home-health-ca…",
    "2026-12-23T00:49Z publish-ready +0: 23 Dec: the only drafts page with a publish-ready packet not on main is licensed-assisted-living-near-evanston-idph-list (PR #384, held for the owner's line D)…",
    "2026-12-23T00:49Z draft-review +0: 23 Dec: drafts holds one guide not on main, licensed-assisted-living-near-evanston-idph-list, with a packet on file (held for owner line D); memory-care-evanst…",
@@ -54182,8 +54188,7 @@
    "2026-12-18T17:32Z operator-next +0: 18 Dec 17:4xZ: Friday's block result is in (state.json 15:57Z: all 47 sent, one address refused and closed), so NEXT.md section 2 now holds MON 21 DEC in sendi…",
    "2026-12-18T14:59Z operator-next +0: 18 Dec 15:3xZ: growth.json shows the Fri 18 Dec block in progress (51 ready, 1 shipped at the 15:10Z sending block); NEXT.md section 2 already holds Friday's l…",
    "2026-12-18T14:59Z demand-questions +0: 18 Dec 15:2xZ: drafts DEMAND.md ## Open holds 3 topics (help-refusal, Evanston lease before a move, staying home alone in winter) = the three-open limit of the…",
-   "2026-12-18T14:38Z live-accuracy +0: 18 Dec 14:4xZ: main still at bded404 (merge of #385, 17 Dec), the commit quotecheck --all was run on at 02:37Z; no guide changed since, so no new NOT FOUND can…",
-   "2026-12-18T14:38Z asset-gaps +0: 18 Dec 14:4xZ: evidence unchanged since 02:30Z (same Search Console read of 16 Dec in this payload; every query cluster with 8+ impressions maps to a live guid…"
+   "2026-12-18T14:38Z live-accuracy +0: 18 Dec 14:4xZ: main still at bded404 (merge of #385, 17 Dec), the commit quotecheck --all was run on at 02:37Z; no guide changed since, so no new NOT FOUND can…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
