@@ -41529,6 +41529,39 @@
    "lesson": "A faith-community visitor of a nursing center reports that few residents' children reach him; the visiting contact is a reach channel to residents, not to deciding families.",
    "done_utc": "2026-12-23T20:19Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1586",
+   "title": "Link the Evanston caregiver-groups page from the Evanston respite and adult day guides (review PR)",
+   "task": "In a clone of main, add caregiver-support-groups-evanston to the RELATED lists of evanston-respite-care and adult-day-care-evanston (a fourth card each; nothing removed, no sentence changed), build, run every suite, and open one review pull request against main from claude/<short-name> with the evidence in its body.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:link-caregiver-groups-evanston",
+   "evidence": "Make Search Console read 23 Dec 18:56Z: 'caregiver support evanston' 10 impressions at 22.9, the closest local query in the read; /guides/evanston-respite-care/ 37 impressions at 21.9, /guides/adult-day-care-evanston/ 18 at 29.9. Results page read 23 Dec (web search): VA, care.com, BBB, the City's dementia page, home-care agencies, no single local answer. main 9a1335e0: only caregiver-support-groups-evanston's own two neighbours (illinois-family-caregiver-support-program, dementia-evaluation-parent-illinois) link to it (live since 23 Dec 00:31Z).",
+   "expected_tour_acquisition_value": "local caregivers who land on the respite or adult day page (the two Evanston caregiver pages with impressions) reach the Evanston groups page, and the groups page gains internal links for the 'caregiver support evanston' query",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open against main; build and every suite pass; diff limited to the two RELATED lists and the rebuilt related cards of those two pages (plus sitemap lastmod if the build moves it); PR number in planner/lanes[id=search]/open_prs",
+   "score": 6.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-23T20:22Z",
+   "result": "Review PR #478 (claude/link-caregiver-groups-evanston, against main 9a1335e0): the Evanston caregiver groups page (live 23 Dec, two inbound related links) is now a related card on /guides/evanston-respite-care/ (replacing the Wilmette who-to-call card) and /guides/adult-day-care-evanston/ (replacing the home-care-or-assisted-living card). The build's RELATED check passes, so both replaced guides keep at least two inbound links. No sentence, figure, source, title or test changed; the diff is build-guides.py plus the two built pages, and no sitemap or index file moved. test.js 838/838; check-guides.js 11360/0; mobile-nav skipped (no websockets here); citations not run (none changed). Evidence: the 23 Dec read has 'caregiver support evanston' at 10 impressions, position 22.9; respite page 37 at 21.9, adult day page 18 at 29.9; today's results page has no single local answer. No independent reader is needed because no sentence changed.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#478"
+   },
+   "sources": [
+    "Make Search Console read 2026-12-23T18:56Z",
+    "web search 'caregiver support evanston' 23 Dec",
+    "main 9a1335e0 build-guides.py RELATED"
+   ],
+   "lesson": "RELATED lists must hold exactly three guides; a new link replaces one whose inbound count stays at two or more.",
+   "done_utc": "2026-12-23T20:23Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -41539,7 +41572,7 @@
   "picked": "ACQ-1580 done, ACQ-1581 done, ACQ-1582 done, ACQ-1583 done",
   "why": "Worked: 23 Dec Search Console read applied to 4 plays and PJ30; PR #477 links must-move guides to Evanston record pages; stopped: no-worthwhile-work; resume: monitor 20:28Z, 30 Dec read"
  },
- "last_verified_action": "ACQ-1585 done 2026-12-23T20:19Z: Reply text written for the operator: ops/proposals/reply-faith-outreach-2026-12-23.md and a growth.json reply_draft (tag em-1223fo1, not before 24 Dec 14:30Z, …",
+ "last_verified_action": "ACQ-1586 done 2026-12-23T20:23Z: Review PR #478 (claude/link-caregiver-groups-evanston, against main 9a1335e0): the Evanston caregiver groups page (live 23 Dec, two inbound related links) is n…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42616,24 +42649,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdLkp95c4j5H4dvifW",
-   "utc": "2026-12-23T20:21Z",
+   "utc": "2026-12-23T20:23Z",
    "since_utc": "2026-12-23T20:12Z",
    "stock_ready_start": 33,
    "time_s": {
     "monitor": 218,
-    "tasks": 102,
+    "tasks": 249,
     "planning": 160,
     "projects": 75,
     "lab: nothing found": 12
    },
-   "mark_utc": "2026-12-23T20:21:27Z",
+   "mark_utc": "2026-12-23T20:23:54Z",
    "deliverables": [
     "verification:PR 473 / main 9a1335e0",
     "verdict:cloud.json scoreboard.search_console_queries read 2026-12-23T18:56Z",
     "email_draft:ops/proposals/reply-faith-outreach-2026-12-23.md",
-    "project:PJ30 search"
+    "project:PJ30 search",
+    "pr:#478"
    ],
-   "productive_min": 2
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-23T20:15Z"
@@ -54100,9 +54134,10 @@
      437,
      438,
      474,
-     475
+     475,
+     478
     ],
-    "owner_open": 10,
+    "owner_open": 11,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-23T20:20Z",
     "last_plan_result": "23 Dec 20:2xZ, new Make read 18:56Z (23 Nov-20 Dec, page rows): high-impression pages with few clicks checked against their live titles and descriptions: does-medicare-pay-for-senior-care 969 at 45.7 (reorder already in PR 474), va-caregiver 510 at 51.0, BAP 518 at 18.7 (5 clicks), fide-snp 302 at …",
