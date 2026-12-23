@@ -24,8 +24,8 @@
   ]
  },
  "metrics": {
-  "last_utc": "2026-12-23T08:30Z",
-  "window_utc": "2026-12-23T03:42Z/2026-12-23T08:30Z",
+  "last_utc": "2026-12-23T20:14Z",
+  "window_utc": "2026-12-23T08:30Z/2026-12-23T20:14Z",
   "note": "incremental since previous window; Netlify totals only (get-topk): referrers (a site's NAME only is kept, never the address of the page), urls_with_query (browser and text/plain), user_agent_categories; no request logs or request detail for visits, no client-address or country list (rule VISITORS' PRIVACY, as revised 16 Dec 2026)",
   "per_tag": {
    "fb-wil-1118": {
@@ -279,12 +279,12 @@
     "note": "21 Dec: up to 4 facebook arrivals (4 distinct click ids as referrer of follow-on requests), beacons not separated; 23 Dec +48 h read: 0 tagged requests in hours 24-48 (Netlify, 22 Dec 16:28Z-23 Dec 16:27Z), so total stays up to 4, all day one"
    }
   },
-  "checklist_opens": "0",
-  "assessment_starts": "0",
-  "assessment_completions": "0",
-  "tour_form_views": "0",
+  "checklist_opens": null,
+  "assessment_starts": null,
+  "assessment_completions": null,
+  "tour_form_views": null,
   "tour_requests": "0",
-  "genuine_detail": "20 Dec 02:58 to 14:58 Chicago (cse_014eaiSavsLASkaHQjPhUFp7, Netlify topk, browser class, text/html): facebook (m.facebook.com) 11 page requests after the fb-lf-1215 post (15:37Z), landed beacons tagged fb-lf-1215: 3; google 10 requests (7 errors), bing and duckduckgo referrers all 404 (scanner pattern); home 13 browser requests; every /t/ beacon also appeared in two one-second sweeps (19 Dec 22:03Z, 20 Dec 16:37Z) that request every beacon file: automated, not counted; 0 tour requests (Gmail account and domain mailbox). Genuine visitors not separated: null.",
+  "genuine_detail": "02:30-14:2x Chicago 23 Dec (cse_014eaiSdLkp95c4j5H4dvifW, Netlify totals): 1997 requests, all GET, 0 POST (0 /api/plan-visit); browser 184, crawler 313, ai-agent 229, tooling 240, page-preview 71, other 959; external referrers mail.google 10; hol-rp-1223 Facebook post landed (4 requests with one facebook click id: up to 1 genuine visitor); em-1222d01 email link: 13 requests with that referrer and landed + viewed-tour-questions beacons (1 visitor reading tour questions); browser beacons text/plain: landed 2, viewed-tour-questions 2, viewed-costs 2; 0 tour requests. Genuine visitors not separated: null.",
   "tour_path_read": "TOUR-PATH READ (worker, 27 Nov 2026, frontier F03): the site records each tour-path step as a GET of a beacon file /t/<event>.txt?s=<arrival tag> (app.js, assessment.js, paying-nav.js on main). Read them with the Netlify observability tool: get-topk, query_name urls_with_query, one URL filter per event (filters on the same field are ORed), e.g. https://evanstonseniorcareguide.com/t/checklist-click.txt, /t/assessment-started.txt, /t/assessment-completed.txt, /t/direct-inquiry-form-view.txt, /t/plan-visit-form-view.txt, /t/inquiry-submitted.txt, /t/landed.txt, /t/viewed-tour-questions.txt. The key's ?s= value is the arrival channel. An event absent from the result had 0 requests in the window: record 0, not null. Map: checklist_opens = checklist-click beacons (plus browser fetches of the PDF from an outside link such as fbclid, named in the note); assessment_starts = assessment-started; tour_form_views = direct-inquiry-form-view + plan-visit-form-view; tour_requests = inquiry-submitted (Gmail stays the check). Netlify keeps 24 hours, so a window older than that stays null. CHANGED 9 Dec 2026 (pull request 244, live from the 03:27Z publish): plan-visit-form-view is now requested only when the form's first field is on screen (or a field is used), no longer when a result renders; direct-inquiry-form-view follows the same rule and is a SUBSET of it (arrivals by a tour link). So tour_form_views = plan-visit-form-view ALONE from that publish on; never add direct-inquiry-form-view to it. Counts before the change are finished assessments plus direct arrivals, not forms seen, and are not comparable. westminster-card-view likewise means the card on screen. result-no_need.txt is now requested for the no-need result (it never was before). The owner's marked test of 9 Dec 02:04-02:06Z (tag test-do-not-count, one inquiry-submitted) is not a visitor and not a tour request. CHANGED 16 Dec 2026 (supervising session, after a false tour-request alert): EVERY beacon read carries the filter UserAgentCategory = browser. The same files are requested by our own checks (the operator's live check and the publish check after every publish: user agent ESCG-harness or ESCG-publish-check, category other), by link previews and by crawlers. On 16 Dec the live check's one request of each file was read as 1 plan-visit-submitted, 1 plan-visit-saved and 1 inquiry-submitted. A count without that filter is never recorded. WHAT A FORM SUBMISSION IS (owner's instruction of 16 Dec 22:37Z, investigated the same hour): a POST to https://evanstonseniorcareguide.com/api/plan-visit answered 200. Read it with get-counts and that URL filter, query_name methods and query_name status_codes, over the same window. Confirmed by a control: our harness's GET (answered 405) at 22:41Z and its empty POST (answered 400) at 22:43Z on 16 Dec appeared in those counts within 90 seconds; before them the counts for that address were empty for 24 hours. Neither is a submission, and function_names alone is not the test (any request counts there). A 200 there with no 'Tour Inquiry' email in Gmail = ALERT 'a tour request was saved and its notification is missing': the record is in the store, which only the owner opens; get-counts with LogText 'plan-visit: notification rejected' or 'plan-visit: notification threw' says why. The /t/ steps alone never raise an alert. All of these are totals: no single request is opened. The owner-approved marked test of 16 Dec 22:52-22:54Z (tag test-do-not-count; ONE POST answered 200 at 22:53Z; one notification, listed in inquiries.excluded_tests) is not a visit, not a tour-form view and not a tour request: leave out everything tagged test-do-not-count, and subtract its three untagged browser-class steps from the window that holds them: 1 direct-inquiry-form-view, 1 plan-visit-form-view, 1 inquiry-submitted. The 200 POST of that minute is the test, not a lead.",
   "guide_landing_read": "GUIDE LANDINGS (worker, frontier I03, 2026-12-01T16:52Z): guide pages fire no beacon (nav.js on main; the privacy notice lists landing on the home page only, so no beacon is added). 12 of 13 waiting post texts link to a guide. Count a tagged guide landing from Netlify's request log instead: get-topk query_name user_agents with a URL filter on the tagged guide address (or urls_with_query on the guide path), then keep only browser user agents and drop every Meta crawler and preview agent ('facebookexternalhit', 'Facebot', 'meta-webindexer', 'HatchFeed ... link preview', 'meta-externalagent'), bots, curl/python/ESCG-publish-check and the worker's own phone walks (Playwright 'iPhone OS 15_0 ... Version/26.6 Mobile/15E148 Safari/604.1'). A Facebook in-app browser carries 'FBAN' or 'FBAV' or '[FB_IAB' in its agent: count those first. Record the guide landings per tag in per_tag.genuine_visitors (visits, from 16 Dec 2026) with the note 'from the topk totals (guide landing)'. Tested 2026-12-01T16:52Z on /guides/does-medicare-pay-for-senior-care/: the 24-hour top agents separate cleanly (curl 5, worker iPhone walk 5, meta-webindexer 8, HatchFeed preview 1, ExaSearchBot 2, publish check 2, one desktop Chrome). TOOL (lab, 14 Dec 2026; totals only from 16 Dec 2026, rule VISITORS' PRIVACY): python3 -I ops/research/tag_read.py --tag TAG FILE... applies these rules to the saved output of get-topk user_agents (URL filter on the tagged address) and prints visits per class with agents only as hashes; it refuses request-detail input. Never fetch get-request-detail or get-request-logs to count visits. Record per_tag.genuine_visitors as VISITS (the field keeps its name).",
   "pdf_tag_read": "5 Dec 2026 (worker), revised 16 Dec 2026 (rule VISITORS' PRIVACY, totals only): tagged PDF opens (?ref=... on /downloads/*.pdf) fire no beacon; read them with get-topk urls_with_query (page 2 holds the count-1 rows) and get-topk user_agents with the same URL filter. No get-request-detail. curl user agents are our own link checks.",
@@ -374,8 +374,8 @@
  "site": {
   "fail_count": 0,
   "down_since_utc": null,
-  "last_check_utc": "2026-12-23T08:30Z",
-  "last_check_method": "curl (cse_014eaiScnJST8aktmcu4twR8): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF 200 (35526 bytes)"
+  "last_check_utc": "2026-12-23T20:14Z",
+  "last_check_method": "curl (cse_014eaiSdLkp95c4j5H4dvifW): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF 200 (application/pdf)"
  },
  "recovery": {
   "last_attempt_utc": "2026-11-18T01:39Z",
@@ -503,7 +503,6 @@
  },
  "demand_candidates": [],
  "log": [
-  "2026-12-16T21:05Z worker monitor (cse_014eaiSfFcZNyfKjh2mYQXmG, totals only): site 200 x4; 14 visits (landed beacons) since 15:25Z; 1 checklist, 2 assessment starts, 3 tour-form views, 1 inquiry-submitted beacon with NO Gmail notification (ALERT: possible tour request, notification missing); 4 org replies; Search Console 16 Dec read: queries and pages stored; PRs 358-361 dirty (refresh tasks), merged numbers cleared from lanes",
   "2026-12-16T15:25Z worker monitor (ACQ-1181, totals only, rule VISITORS' PRIVACY): site 200 x3; 2 visits (landed, direct) since 09:15Z; 0 tour-path steps; tour requests 0 (Gmail none); replies not re-read (last pass 09:13Z); merges not re-read.",
   "2026-12-16T09:15Z worker monitor (cse_014eaiSbpwftNiJuVKJo2Lt8, night watch): site 200 x4; 0 genuine visitors since 03:58Z (1 Google-referred load without beacon not counted), 0 tour-path beacons; tour requests 0 (Gmail none); 0 new org replies; Search Console read 2026-12-09 already recorded; PRs 307, 335, 339, 341-347 open and clean; 302 and 319-340 (except 335, 339) merged, cleared from lanes",
   "2026-12-16T03:58Z worker monitor (cse_014eaiSeiV4K9UkwagK15xjX, night watch): site 200 x4; about 3 genuine visitors since 20:55Z (search 2, direct 1), 0 genuine tour-form views (3 form-view beacons from Chrome/157 and /159 clients not counted); tour requests 0 (Gmail none); 0 new org replies; Search Console read 2026-12-09 already recorded; PRs 307, 335, 339, 341-347 open and clean, none merged",
@@ -562,7 +561,8 @@
   "2026-12-22T08:58Z worker monitor (night watch, cse_014eaiScRxKtagWVneCWFoBm): site 4/4 ok; 380 requests since 03:46Z, 0 POST; tour requests 0 (both mailboxes); org replies: none new; PRs: no merges or closes (19 checked), 384/435/436 still dirty (known source conflict, already OUT); GSC payload read 2026-12-16T19:11Z already recorded (skipped).",
   "2026-12-22T20:45Z worker monitor (cse_014eaiSbdqfcnxitTR3vQ16g): site 4/4 ok; 1613 requests since 08:58Z, 0 tour-form POST; tour requests 0 (both mailboxes); org replies 2 new (funeral home, public housing senior services: invites resources) + 2 auto + 1 bounce; merges: package #460 with #450-#459 merged 22 Dec 15:30Z, live 16:32Z (live.json); dirty: 427 428 433 435 436 437 438 (427/428 new: refresh tasks); GSC payload read 2026-12-16T19:11Z already recorded (skipped).",
   "2026-12-23T03:44Z worker monitor (night watch): site 4/4 200; Netlify 1967 requests, browser 125, google referrer 6, genuine not separated; tour requests 0 (both mailboxes); replies 1 (same thread, counted once); merges: package #467 merged 00:17Z (462-466 merged) -> after-merge:467 queued; 8 open PRs dirty -> refresh-pr tasks queued; GSC payload read 16 Dec older than 19 Dec row, skipped",
-  "2026-12-23T08:30Z worker monitor (night watch cse_014eaiScnJST8aktmcu4twR8): site 4/4 200; Netlify 407 requests, browser 38, 0 POST, google referrer 1; tour requests 0; new org replies 0 (2 holiday auto-replies of 22 Dec not counted); merges: none since #467; 8 dirty PRs unchanged (refresh tasks done 03:46Z, source conflicts to OUT); GSC payload read 16 Dec older than 19 Dec row, skipped"
+  "2026-12-23T08:30Z worker monitor (night watch cse_014eaiScnJST8aktmcu4twR8): site 4/4 200; Netlify 407 requests, browser 38, 0 POST, google referrer 1; tour requests 0; new org replies 0 (2 holiday auto-replies of 22 Dec not counted); merges: none since #467; 8 dirty PRs unchanged (refresh tasks done 03:46Z, source conflicts to OUT); GSC payload read 16 Dec older than 19 Dec row, skipped",
+  "2026-12-23T20:14Z worker monitor (cse_014eaiSdLkp95c4j5H4dvifW): site 4/4 200; Netlify 1997 requests since 08:30Z, browser 184, 0 POST; tour requests 0; org replies 5 new from a person + 3 automatic; GSC Make read 2026-12-23T18:56Z recorded (2026-11-23..2026-12-20: 5607 impressions, 36 clicks, position 31.8); merges: see step d"
  ],
  "facebook_interruptions_past": [
   {
@@ -932,6 +932,54 @@
     "class": "funeral home",
     "kind": "reply from a person, 00:49Z: the promised answer to the Medicaid pre-planning question, in the same thread (counted once with the 22 Dec reply)",
     "priority": "relationship"
+   },
+   {
+    "sha256": "60c7676e0eb0b07d8d325a9f1bcc6d84670ad28781a25bec5132d10f6731ec7f",
+    "utc": "2026-12-23",
+    "class": "faith community outreach lead",
+    "kind": "reply from a person (answers the question about residents' families)"
+   },
+   {
+    "sha256": "1295e20c0fa354ba0c62c851c70662ef8e51faf30b3ca70428b676d8cd21e130",
+    "utc": "2026-12-23",
+    "class": "faith community office",
+    "kind": "reply from a person (will discuss after the holidays)"
+   },
+   {
+    "sha256": "afe13f6e8f4469edb691f085a01c3389b6816b19bdc4e5377618c0f431e4b3d4",
+    "utc": "2026-12-23",
+    "class": "public library",
+    "kind": "reply from a person (will say when its resources page is ready)"
+   },
+   {
+    "sha256": "259b3e08bbe8446f4d4467fb3a16e674134460543e665510d79164086eee7def",
+    "utc": "2026-12-23",
+    "class": "transit agency",
+    "kind": "reply from staff (redirects to the regional transit authority information line)"
+   },
+   {
+    "sha256": "a13fb21ccf47ffaf150e1be5f22a7771317014d9d84586dddad0c9e30207531e",
+    "utc": "2026-12-23",
+    "class": "downtown residents association",
+    "kind": "reply from a person (operator already answered 16:31Z)"
+   },
+   {
+    "sha256": "5a8203500e6007190c7e16a7610252eedc5c803abcd2930763649d3acd36d6e3",
+    "utc": "2026-12-23",
+    "class": "faith community office",
+    "kind": "automatic acknowledgement, not counted"
+   },
+   {
+    "sha256": "8becf956e9409397ce43e57fbebe1f4a15f11556bf5d7d676b5fcb34a539c5b0",
+    "utc": "2026-12-23",
+    "class": "transit agency",
+    "kind": "automatic reply, not counted"
+   },
+   {
+    "sha256": "04e0c40cad85ac9aebe32e26523cdb470a15ce7e0b7a181c25dcbe0d97c9f9f5",
+    "utc": "2026-12-23",
+    "class": "state agency transportation desk",
+    "kind": "automatic reply, not counted"
    }
   ],
   "last_utc": "2026-12-23T08:30Z",
@@ -1578,18 +1626,18 @@
     "assessment_starts": null,
     "tour_form_views": null,
     "tour_requests": 0,
-    "note": "21:42 22 Dec-02:30 23 Dec Chicago (night watch cse_014eaiScnJST8aktmcu4twR8, Netlify totals): 407 requests (crawler 211, ai-agent 121, browser 38, tooling 19, page-preview 12, other 6), all GET, 0 POST (0 tour-form submissions); external referrer google 1, no facebook referrer; browser html: home 7, ?ref=g-pas 1, single loads of 9 guides; 0 tour requests (both mailboxes). Genuine visitors not separated: null."
+    "note": "21:42 22 Dec-02:30 23 Dec Chicago (night watch cse_014eaiScnJST8aktmcu4twR8, Netlify totals): 407 requests (crawler 211, ai-agent 121, browser 38, tooling 19, page-preview 12, other 6), all GET, 0 POST (0 tour-form submissions); external referrer google 1, no facebook referrer; browser html: home 7, ?ref=g-pas 1, single loads of 9 guides; 0 tour requests (both mailboxes). Genuine visitors not separated: null. | 02:30-14:2x Chicago 23 Dec (cse_014eaiSdLkp95c4j5H4dvifW, Netlify totals): 1997 requests, all GET, 0 POST (0 /api/plan-visit); browser 184, crawler 313, ai-agent 229, tooling 240, page-preview 71, other 959; external referrers mail.google 10; hol-rp-1223 Facebook post landed (4 requests with one facebook click id: up to 1 genuine visitor); em-1222d01 email link: 13 requests with that referrer and landed + viewed-tour-questions beacons (1 visitor reading tour questions); browser beacons text/plain: landed 2, viewed-tour-questions 2, viewed-costs 2; 0 tour requests. Genuine visitors not separated: null."
    }
   ],
   "totals": {
    "referral_emails_sent": 262,
-   "org_replies": 49,
+   "org_replies": 54,
    "placements_live": 2,
    "tours_confirmed": "unverified",
    "note_email_results": "Not a measurement of the channel (ESCG worker ACQ-379, 1 Dec 2026, ops/research/outreach-email-audit-2026-12-01.md): all 13 outreach emails sent 18-25 Nov showed a google.com/url redirect address as their visible link text, 9 of them came from a second Gmail identity with an unrelated display name, and the essay had an empty phone line. 0 replies and 0 visitors from emails that looked like spam say nothing about whether this channel works.",
-   "org_auto_replies": 15,
+   "org_auto_replies": 18,
    "bounces": 7,
-   "org_replies_note": "7 Dec 2026: 3 replies from a person recorded by the supervising session in state.json (replies_by_version: verify 2 of 10, own text 1 of 72) plus the 4th Ward office's 23:11Z reply recorded here; automatic replies not counted | 8 Dec 01:44Z worker: the three supervising-session replies (waste agency, state agency, state representative office) are now hashed in replies_alerted; the representative office wrote twice in one thread (counted once). Automatic replies 7 Dec: 3 (vacation notice, departed-staff notice at the meal provider again, a contact-form acknowledgement). | 8 Dec 21:59Z worker: home care agency reply to em-1201c (21:31Z, will share the guide) hashed; 9 total. | 2026-12-08 23:28Z worker: city 311 desk acknowledged the em-1207ve verify question (ticket routed to Health and Human Services, 3 business days) plus its automatic receipt: 2 automatic replies, not counted as replies; org_replies stays 9. | 2026-12-09 18:50Z worker: 5 replies from a person since the 15:30Z round, unrecorded until now: state representative office thanks (em-1209g01), park district yes to listing (em-1209w07), state SLP team confirms numbers (em-1207vj), state Home Care Ombudsman program confirms line (em-1207vi), 211 directory coordinator built a preliminary record (ls-1205a); 4 automatic replies; 1 bounce (domain not found). org_replies 14. | 2026-12-09T19:13Z worker: public library reply to em-1209w01 (18:31Z) declines listing, service limited to its own village's residents; not listed (the sentence was only to go on the page after a yes). org_replies 15. | 2026-12-09T22:13Z worker: 2 replies from a person not yet recorded: township supervisor declines listing its van (em-1209w02, 20:54Z; service limited to its own residents; the operator already answered at 22:11Z, clean); city 311 closed the em-1207ve verify ticket at 20:21Z with 'The information on the website is correct.' (General Assistance line on the who-to-call guide stands, still live). org_replies 17. | 2026-12-15T20:55Z worker: 3 replies from a person in sent threads (senior centre says the guide's caregiver-resource-center line is inaccurate and offers copy; retired men's club declines; 211 coordinator confirms the record); 2 bounces. org_replies 33. | 2026-12-16T21:05Z worker: 4 replies from a person (village confirms a line, state representative office explains priorities, township general assistance new thread plus thanks, city area agency on aging clarifies SHIP counselor scope). org_replies 37. | 2026-12-17T20:43Z worker: 2 replies from a person (library declines with the opt-out word; law firm thanks and has bookmarked the page). org_replies 40. | 2026-12-18T20:31Z worker: library reply of 18 Dec 15:00Z hashed (the 01:00Z elder-law reply was counted earlier). org_replies 42. | 2026-12-21T21:05Z worker: 4 replies from a person (insurance regulator asks for a PDF copy of the guide; Elderwerks sends its listing description; neighbourhood association and lifelong-learning institute decline); 1 automatic reply (employer HR holiday closure); 2 bounces (one blocked, one address not found). org_replies 47. | 2026-12-22T20:45Z worker: 2 replies from a person (funeral home will answer the Medicaid pre-planning question; public housing senior services invites resources to share with residents); 2 automatic replies (holiday out-of-office); 1 bounce (address not found). org_replies 49. | 2026-12-23T03:44Z worker: 1 message from a person in a sent thread (funeral home sends its promised Medicaid pre-planning answer, same thread as 22 Dec, counted once); 0 automatic replies; 0 bounces. org_replies 49.",
+   "org_replies_note": "7 Dec 2026: 3 replies from a person recorded by the supervising session in state.json (replies_by_version: verify 2 of 10, own text 1 of 72) plus the 4th Ward office's 23:11Z reply recorded here; automatic replies not counted | 8 Dec 01:44Z worker: the three supervising-session replies (waste agency, state agency, state representative office) are now hashed in replies_alerted; the representative office wrote twice in one thread (counted once). Automatic replies 7 Dec: 3 (vacation notice, departed-staff notice at the meal provider again, a contact-form acknowledgement). | 8 Dec 21:59Z worker: home care agency reply to em-1201c (21:31Z, will share the guide) hashed; 9 total. | 2026-12-08 23:28Z worker: city 311 desk acknowledged the em-1207ve verify question (ticket routed to Health and Human Services, 3 business days) plus its automatic receipt: 2 automatic replies, not counted as replies; org_replies stays 9. | 2026-12-09 18:50Z worker: 5 replies from a person since the 15:30Z round, unrecorded until now: state representative office thanks (em-1209g01), park district yes to listing (em-1209w07), state SLP team confirms numbers (em-1207vj), state Home Care Ombudsman program confirms line (em-1207vi), 211 directory coordinator built a preliminary record (ls-1205a); 4 automatic replies; 1 bounce (domain not found). org_replies 14. | 2026-12-09T19:13Z worker: public library reply to em-1209w01 (18:31Z) declines listing, service limited to its own village's residents; not listed (the sentence was only to go on the page after a yes). org_replies 15. | 2026-12-09T22:13Z worker: 2 replies from a person not yet recorded: township supervisor declines listing its van (em-1209w02, 20:54Z; service limited to its own residents; the operator already answered at 22:11Z, clean); city 311 closed the em-1207ve verify ticket at 20:21Z with 'The information on the website is correct.' (General Assistance line on the who-to-call guide stands, still live). org_replies 17. | 2026-12-15T20:55Z worker: 3 replies from a person in sent threads (senior centre says the guide's caregiver-resource-center line is inaccurate and offers copy; retired men's club declines; 211 coordinator confirms the record); 2 bounces. org_replies 33. | 2026-12-16T21:05Z worker: 4 replies from a person (village confirms a line, state representative office explains priorities, township general assistance new thread plus thanks, city area agency on aging clarifies SHIP counselor scope). org_replies 37. | 2026-12-17T20:43Z worker: 2 replies from a person (library declines with the opt-out word; law firm thanks and has bookmarked the page). org_replies 40. | 2026-12-18T20:31Z worker: library reply of 18 Dec 15:00Z hashed (the 01:00Z elder-law reply was counted earlier). org_replies 42. | 2026-12-21T21:05Z worker: 4 replies from a person (insurance regulator asks for a PDF copy of the guide; Elderwerks sends its listing description; neighbourhood association and lifelong-learning institute decline); 1 automatic reply (employer HR holiday closure); 2 bounces (one blocked, one address not found). org_replies 47. | 2026-12-22T20:45Z worker: 2 replies from a person (funeral home will answer the Medicaid pre-planning question; public housing senior services invites resources to share with residents); 2 automatic replies (holiday out-of-office); 1 bounce (address not found). org_replies 49. | 2026-12-23T03:44Z worker: 1 message from a person in a sent thread (funeral home sends its promised Medicaid pre-planning answer, same thread as 22 Dec, counted once); 0 automatic replies; 0 bounces. org_replies 49. | 2026-12-23T20:14Z worker: 5 replies from a person in sent threads (faith community outreach lead answers; faith office defers to January; library will say when its page is ready; transit agency redirects to the regional authority; downtown residents association, already answered by the operator); 3 automatic replies. org_replies 54.",
    "placements_live_note": "14 Dec 2026: 2, both read that day (State representative office page by curl: credit and link; 2-1-1 Metro Chicago record 98001918 by its public API: tagged link present). Was 0 from the 27 Nov check."
   },
   "search_console": [
@@ -1644,180 +1692,132 @@
     "impressions": 38,
     "clicks": 0,
     "average_position": 47.4
+   },
+   {
+    "read_utc": "2026-12-23T18:56Z",
+    "period": "2026-11-23..2026-12-20",
+    "impressions": 5607,
+    "clicks": 36,
+    "average_position": 31.8,
+    "source": "make"
    }
   ],
   "search_console_queries": {
-   "read_utc": "2026-12-19T15:31Z",
-   "period": "2026-11-20..2026-12-17",
-   "note": "every query with 5 or more impressions or a click (150); the read of 16 Dec is in ops/research/gsc-2026-12-16-make.md",
+   "read_utc": "2026-12-23T18:56Z",
    "queries": [
     {
-     "query": "idph complaint lookup",
-     "impressions": 10,
-     "clicks": 1,
-     "position": 21.0
-    },
-    {
      "query": "medicare assisted living",
-     "impressions": 128,
+     "impressions": 100,
      "clicks": 0,
-     "position": 44.8
-    },
-    {
-     "query": "does medicare cover assisted living",
-     "impressions": 106,
-     "clicks": 0,
-     "position": 29.7
+     "position": 54.7
     },
     {
      "query": "how much does medicare pay for assisted living",
-     "impressions": 97,
+     "impressions": 70,
      "clicks": 0,
-     "position": 57.5
+     "position": 67.6
     },
     {
-     "query": "does medicare cover assisted living costs",
-     "impressions": 73,
+     "query": "does medicare cover assisted living",
+     "impressions": 61,
      "clicks": 0,
-     "position": 28.5
-    },
-    {
-     "query": "does medicare pay for assisted living",
-     "impressions": 60,
-     "clicks": 0,
-     "position": 27.0
-    },
-    {
-     "query": "how to pay for assisted living with medicare",
-     "impressions": 54,
-     "clicks": 0,
-     "position": 53.6
-    },
-    {
-     "query": "how much does medicare pay for assisted living facility",
-     "impressions": 50,
-     "clicks": 0,
-     "position": 67.5
-    },
-    {
-     "query": "medicare senior living",
-     "impressions": 45,
-     "clicks": 0,
-     "position": 17.9
+     "position": 29.4
     },
     {
      "query": "assisted living cost evanston il",
-     "impressions": 42,
+     "impressions": 47,
      "clicks": 0,
-     "position": 73.4
+     "position": 72.9
+    },
+    {
+     "query": "how much does medicare pay for assisted living facility",
+     "impressions": 43,
+     "clicks": 0,
+     "position": 69.8
     },
     {
      "query": "does medicare pay for assisted living in illinois",
-     "impressions": 41,
-     "clicks": 0,
-     "position": 71.6
-    },
-    {
-     "query": "does medicare cover assisted living facilities",
      "impressions": 40,
      "clicks": 0,
-     "position": 15.4
+     "position": 74.4
     },
     {
-     "query": "nursing home costs medicare",
-     "impressions": 39,
+     "query": "does medicare cover assisted living costs",
+     "impressions": 38,
      "clicks": 0,
-     "position": 26.1
+     "position": 34.2
     },
     {
-     "query": "assisted living with medicare",
-     "impressions": 35,
+     "query": "does medicare pay for assisted living",
+     "impressions": 37,
      "clicks": 0,
-     "position": 40.8
-    },
-    {
-     "query": "medicare and assisted living costs",
-     "impressions": 34,
-     "clicks": 0,
-     "position": 18.5
-    },
-    {
-     "query": "medicare pay for assisted living",
-     "impressions": 34,
-     "clicks": 0,
-     "position": 35.4
-    },
-    {
-     "query": "va comprehensive assistance for family caregivers",
-     "impressions": 34,
-     "clicks": 0,
-     "position": 43.5
+     "position": 27.5
     },
     {
      "query": "advance directive form illinois",
-     "impressions": 34,
+     "impressions": 36,
      "clicks": 0,
-     "position": 48.1
+     "position": 46.2
     },
     {
-     "query": "assisted living medicare",
-     "impressions": 33,
+     "query": "how to pay for assisted living with medicare",
+     "impressions": 34,
      "clicks": 0,
-     "position": 40.6
+     "position": 67.1
+    },
+    {
+     "query": "medicare senior living",
+     "impressions": 34,
+     "clicks": 0,
+     "position": 19.8
     },
     {
      "query": "fide-snp",
-     "impressions": 30,
+     "impressions": 29,
      "clicks": 0,
-     "position": 38.7
+     "position": 38.4
     },
     {
-     "query": "does medicare pay for nursing home care",
-     "impressions": 26,
+     "query": "assisted living with medicare",
+     "impressions": 27,
      "clicks": 0,
-     "position": 30.5
+     "position": 46.0
+    },
+    {
+     "query": "does medicare cover assisted living facilities",
+     "impressions": 27,
+     "clicks": 0,
+     "position": 15.6
+    },
+    {
+     "query": "nursing home costs medicare",
+     "impressions": 27,
+     "clicks": 0,
+     "position": 25.6
     },
     {
      "query": "fide dsnp",
-     "impressions": 25,
-     "clicks": 0,
-     "position": 41.6
-    },
-    {
-     "query": "does medicare pay for nursing home care for the elderly",
      "impressions": 24,
      "clicks": 0,
-     "position": 28.8
+     "position": 42.8
     },
     {
-     "query": "va caregiver program",
+     "query": "illinois advance directive",
      "impressions": 24,
      "clicks": 0,
-     "position": 70.7
-    },
-    {
-     "query": "va home caregiver",
-     "impressions": 23,
-     "clicks": 0,
-     "position": 34.5
-    },
-    {
-     "query": "responsible party assisted living",
-     "impressions": 23,
-     "clicks": 0,
-     "position": 35.8
+     "position": 88.6
     },
     {
      "query": "memory care evanston il",
-     "impressions": 23,
+     "impressions": 24,
      "clicks": 0,
-     "position": 77.6
+     "position": 78.1
     },
     {
-     "query": "does medicare assist with assisted living",
-     "impressions": 22,
+     "query": "assisted living medicare",
+     "impressions": 23,
      "clicks": 0,
-     "position": 16.5
+     "position": 44.1
     },
     {
      "query": "does medicare pay for nursing home",
@@ -1832,112 +1832,106 @@
      "position": 60.0
     },
     {
-     "query": "illinois advance directive",
-     "impressions": 22,
-     "clicks": 0,
-     "position": 92.0
-    },
-    {
-     "query": "will medicare pay for assisted living",
+     "query": "dementia care evanston il",
      "impressions": 20,
      "clicks": 0,
-     "position": 33.6
+     "position": 90.7
     },
     {
-     "query": "assisted living on medicare",
-     "impressions": 20,
-     "clicks": 0,
-     "position": 51.7
-    },
-    {
-     "query": "va home caregiver program",
-     "impressions": 20,
-     "clicks": 0,
-     "position": 76.8
-    },
-    {
-     "query": "va family caregiver",
+     "query": "alzheimer's care evanston il",
      "impressions": 19,
      "clicks": 0,
-     "position": 56.4
+     "position": 89.7
     },
     {
      "query": "illinois assisted living ombudsman",
-     "impressions": 18,
+     "impressions": 19,
      "clicks": 0,
      "position": 47.4
     },
     {
-     "query": "dementia care evanston il",
-     "impressions": 17,
-     "clicks": 0,
-     "position": 90.6
-    },
-    {
-     "query": "does medicare cover any assisted living costs",
-     "impressions": 16,
-     "clicks": 0,
-     "position": 21.6
-    },
-    {
-     "query": "medical power of attorney illinois",
-     "impressions": 16,
-     "clicks": 0,
-     "position": 25.2
-    },
-    {
-     "query": "paying for assisted living with medicare",
-     "impressions": 16,
+     "query": "assisted living facilities evanston il",
+     "impressions": 18,
      "clicks": 0,
      "position": 68.9
     },
     {
-     "query": "alzheimer's care evanston il",
-     "impressions": 16,
-     "clicks": 0,
-     "position": 88.1
-    },
-    {
-     "query": "what is a uai screening",
-     "impressions": 15,
-     "clicks": 0,
-     "position": 10.1
-    },
-    {
-     "query": "does medicare cover assisted living facility",
-     "impressions": 15,
-     "clicks": 0,
-     "position": 20.1
-    },
-    {
      "query": "memory care communities evanston il",
-     "impressions": 15,
+     "impressions": 18,
      "clicks": 0,
-     "position": 69.0
-    },
-    {
-     "query": "memory care facilities evanston il",
-     "impressions": 15,
-     "clicks": 0,
-     "position": 80.1
-    },
-    {
-     "query": "assisted living covered by medicare",
-     "impressions": 14,
-     "clicks": 0,
-     "position": 25.8
+     "position": 68.2
     },
     {
      "query": "assisted living evanston il",
-     "impressions": 14,
+     "impressions": 17,
      "clicks": 0,
-     "position": 64.7
+     "position": 65.4
+    },
+    {
+     "query": "memory care facilities evanston il",
+     "impressions": 17,
+     "clicks": 0,
+     "position": 81.1
     },
     {
      "query": "memory care facility evanston il",
+     "impressions": 17,
+     "clicks": 0,
+     "position": 80.4
+    },
+    {
+     "query": "home care agency reporting",
+     "impressions": 16,
+     "clicks": 0,
+     "position": 79.4
+    },
+    {
+     "query": "memory care community evanston il",
+     "impressions": 16,
+     "clicks": 0,
+     "position": 75.8
+    },
+    {
+     "query": "nursing home evanston il",
+     "impressions": 16,
+     "clicks": 0,
+     "position": 80.3
+    },
+    {
+     "query": "nursing homes evanston il",
+     "impressions": 15,
+     "clicks": 0,
+     "position": 85.3
+    },
+    {
+     "query": "assisted living facility evanston il",
      "impressions": 14,
      "clicks": 0,
-     "position": 77.8
+     "position": 62.4
+    },
+    {
+     "query": "does medicare assist with assisted living",
+     "impressions": 14,
+     "clicks": 0,
+     "position": 16.4
+    },
+    {
+     "query": "illinois nursing home abuse",
+     "impressions": 14,
+     "clicks": 0,
+     "position": 88.0
+    },
+    {
+     "query": "idph complaint lookup",
+     "impressions": 13,
+     "clicks": 1,
+     "position": 20.6
+    },
+    {
+     "query": "assisted living community evanston il",
+     "impressions": 13,
+     "clicks": 0,
+     "position": 71.3
     },
     {
      "query": "assisted living responsible party",
@@ -1946,713 +1940,63 @@
      "position": 31.5
     },
     {
-     "query": "fide snp",
+     "query": "medical power of attorney illinois",
      "impressions": 13,
      "clicks": 0,
-     "position": 39.5
-    },
-    {
-     "query": "assisted living facilities evanston il",
-     "impressions": 13,
-     "clicks": 0,
-     "position": 69.8
-    },
-    {
-     "query": "memory care community evanston il",
-     "impressions": 13,
-     "clicks": 0,
-     "position": 74.8
-    },
-    {
-     "query": "nursing home evanston il",
-     "impressions": 13,
-     "clicks": 0,
-     "position": 78.8
-    },
-    {
-     "query": "benefit access program license plate discount",
-     "impressions": 12,
-     "clicks": 0,
-     "position": 14.9
-    },
-    {
-     "query": "benefits access",
-     "impressions": 12,
-     "clicks": 0,
-     "position": 28.0
-    },
-    {
-     "query": "va home based primary care",
-     "impressions": 12,
-     "clicks": 0,
-     "position": 29.8
-    },
-    {
-     "query": "illinois dsnp",
-     "impressions": 12,
-     "clicks": 0,
-     "position": 32.9
-    },
-    {
-     "query": "nursing homes evanston il",
-     "impressions": 12,
-     "clicks": 0,
-     "position": 85.7
-    },
-    {
-     "query": "medicare fide",
-     "impressions": 11,
-     "clicks": 0,
-     "position": 23.2
-    },
-    {
-     "query": "does medicare part b pay for assisted living",
-     "impressions": 11,
-     "clicks": 0,
-     "position": 27.4
-    },
-    {
-     "query": "assisted living facility evanston il",
-     "impressions": 11,
-     "clicks": 0,
-     "position": 62.1
-    },
-    {
-     "query": "how much does medicare pay for long-term nursing home care",
-     "impressions": 11,
-     "clicks": 0,
-     "position": 67.0
-    },
-    {
-     "query": "how much does medicare cover for assisted living",
-     "impressions": 10,
-     "clicks": 0,
-     "position": 20.7
-    },
-    {
-     "query": "does medicare pay for nursing home stay",
-     "impressions": 10,
-     "clicks": 0,
-     "position": 24.0
-    },
-    {
-     "query": "veteran caregiver",
-     "impressions": 10,
-     "clicks": 0,
-     "position": 39.4
-    },
-    {
-     "query": "veteran caregiver support",
-     "impressions": 10,
-     "clicks": 0,
-     "position": 40.3
-    },
-    {
-     "query": "veteran caregiver program",
-     "impressions": 10,
-     "clicks": 0,
-     "position": 52.5
-    },
-    {
-     "query": "pcafc eligibility",
-     "impressions": 10,
-     "clicks": 0,
-     "position": 62.3
-    },
-    {
-     "query": "assisted living community evanston il",
-     "impressions": 10,
-     "clicks": 0,
-     "position": 71.9
-    },
-    {
-     "query": "home care agency reporting",
-     "impressions": 10,
-     "clicks": 0,
-     "position": 81.0
-    },
-    {
-     "query": "aging benefits access application",
-     "impressions": 9,
-     "clicks": 0,
-     "position": 20.6
-    },
-    {
-     "query": "what does medicare cover for assisted living",
-     "impressions": 9,
-     "clicks": 0,
-     "position": 24.7
-    },
-    {
-     "query": "memory care facilities that accept medicaid in illinois",
-     "impressions": 9,
-     "clicks": 0,
-     "position": 40.3
-    },
-    {
-     "query": "va caregiver support",
-     "impressions": 9,
-     "clicks": 0,
-     "position": 60.6
-    },
-    {
-     "query": "medicare and assisted living",
-     "impressions": 9,
-     "clicks": 0,
-     "position": 65.1
-    },
-    {
-     "query": "skilled nursing evanston il",
-     "impressions": 9,
-     "clicks": 0,
-     "position": 77.9
-    },
-    {
-     "query": "skilled nursing facility evanston il",
-     "impressions": 9,
-     "clicks": 0,
-     "position": 83.9
-    },
-    {
-     "query": "preadmission screening",
-     "impressions": 8,
-     "clicks": 0,
-     "position": 14.5
-    },
-    {
-     "query": "how much does medicare pay for nursing home stay",
-     "impressions": 8,
-     "clicks": 0,
-     "position": 14.8
-    },
-    {
-     "query": "benefit access",
-     "impressions": 8,
-     "clicks": 0,
-     "position": 21.1
-    },
-    {
-     "query": "caregiver support evanston",
-     "impressions": 8,
-     "clicks": 0,
-     "position": 22.1
-    },
-    {
-     "query": "illinois medical power of attorney",
-     "impressions": 8,
-     "clicks": 0,
-     "position": 25.8
-    },
-    {
-     "query": "home based primary care",
-     "impressions": 8,
-     "clicks": 0,
-     "position": 26.0
-    },
-    {
-     "query": "circuit breaker illinois online application",
-     "impressions": 8,
-     "clicks": 0,
-     "position": 30.5
-    },
-    {
-     "query": "senior respite care evanston il",
-     "impressions": 8,
-     "clicks": 0,
-     "position": 34.4
-    },
-    {
-     "query": "dept of aging license plate discount",
-     "impressions": 8,
-     "clicks": 0,
-     "position": 39.5
-    },
-    {
-     "query": "caregiver for veterans",
-     "impressions": 8,
-     "clicks": 0,
-     "position": 51.6
-    },
-    {
-     "query": "home delivered meals program eligibility",
-     "impressions": 8,
-     "clicks": 0,
-     "position": 54.1
-    },
-    {
-     "query": "dementia senior care advisor evanston il",
-     "impressions": 8,
-     "clicks": 0,
-     "position": 59.6
-    },
-    {
-     "query": "medicare payment for nursing home",
-     "impressions": 8,
-     "clicks": 0,
-     "position": 61.6
-    },
-    {
-     "query": "do assisted living facilities accept medicare",
-     "impressions": 8,
-     "clicks": 0,
-     "position": 72.9
-    },
-    {
-     "query": "illinois nursing home abuse",
-     "impressions": 8,
-     "clicks": 0,
-     "position": 90.8
-    },
-    {
-     "query": "benefit access program",
-     "impressions": 7,
-     "clicks": 0,
-     "position": 9.4
-    },
-    {
-     "query": "form cms-10106",
-     "impressions": 7,
-     "clicks": 0,
-     "position": 13.1
-    },
-    {
-     "query": "how much does medicare pay for nursing home care",
-     "impressions": 7,
-     "clicks": 0,
-     "position": 15.1
-    },
-    {
-     "query": "will medicare pay for nursing home",
-     "impressions": 7,
-     "clicks": 0,
-     "position": 15.1
-    },
-    {
-     "query": "does medicaid cover dentures in illinois",
-     "impressions": 7,
-     "clicks": 0,
-     "position": 31.3
-    },
-    {
-     "query": "does medicare cover nursing home care",
-     "impressions": 7,
-     "clicks": 0,
-     "position": 31.9
-    },
-    {
-     "query": "does medicare cover nursing home costs",
-     "impressions": 7,
-     "clicks": 0,
-     "position": 32.7
-    },
-    {
-     "query": "does medicare pay for assisted living in florida",
-     "impressions": 7,
-     "clicks": 0,
-     "position": 37.7
-    },
-    {
-     "query": "does medicare cover home health aide",
-     "impressions": 7,
-     "clicks": 0,
-     "position": 50.1
-    },
-    {
-     "query": "medicare for assisted living",
-     "impressions": 7,
-     "clicks": 0,
-     "position": 50.4
-    },
-    {
-     "query": "disabled veteran caregiver",
-     "impressions": 7,
-     "clicks": 0,
-     "position": 51.0
-    },
-    {
-     "query": "does medicare pay for home health aides",
-     "impressions": 7,
-     "clicks": 0,
-     "position": 57.1
-    },
-    {
-     "query": "evanston illinois assisted living",
-     "impressions": 7,
-     "clicks": 0,
-     "position": 64.7
-    },
-    {
-     "query": "does medicare cover assisted living cost",
-     "impressions": 7,
-     "clicks": 0,
-     "position": 68.9
-    },
-    {
-     "query": "illinois department of aging application",
-     "impressions": 6,
-     "clicks": 0,
-     "position": 13.7
-    },
-    {
-     "query": "does medicare pay nursing home",
-     "impressions": 6,
-     "clicks": 0,
-     "position": 15.3
-    },
-    {
-     "query": "does medicare pay for nursing homes",
-     "impressions": 6,
-     "clicks": 0,
-     "position": 17.8
-    },
-    {
-     "query": "respite care evanston il",
-     "impressions": 6,
-     "clicks": 0,
-     "position": 18.7
-    },
-    {
-     "query": "does medicare pay for assisted living for seniors",
-     "impressions": 6,
-     "clicks": 0,
-     "position": 26.3
-    },
-    {
-     "query": "illinois power of attorney for health care",
-     "impressions": 6,
-     "clicks": 0,
-     "position": 37.3
-    },
-    {
-     "query": "benefit access program eligibility notice",
-     "impressions": 6,
-     "clicks": 0,
-     "position": 41.8
-    },
-    {
-     "query": "does medicaid cover dental in illinois",
-     "impressions": 6,
-     "clicks": 0,
-     "position": 46.2
-    },
-    {
-     "query": "parent wants to leave assisted living",
-     "impressions": 6,
-     "clicks": 0,
-     "position": 48.3
-    },
-    {
-     "query": "va caregiver pay chart 2022",
-     "impressions": 6,
-     "clicks": 0,
-     "position": 48.5
-    },
-    {
-     "query": "assisted living for medicare patients",
-     "impressions": 6,
-     "clicks": 0,
-     "position": 51.8
-    },
-    {
-     "query": "assisted living communities evanston il",
-     "impressions": 6,
-     "clicks": 0,
-     "position": 53.2
-    },
-    {
-     "query": "va caregiver support program",
-     "impressions": 6,
-     "clicks": 0,
-     "position": 59.5
-    },
-    {
-     "query": "medicare and nursing home costs",
-     "impressions": 6,
-     "clicks": 0,
-     "position": 60.5
-    },
-    {
-     "query": "assisted living cost calculator",
-     "impressions": 6,
-     "clicks": 0,
-     "position": 61.5
-    },
-    {
-     "query": "how are nursing homes paid by medicare",
-     "impressions": 6,
-     "clicks": 0,
-     "position": 65.5
-    },
-    {
-     "query": "medicare assisted living benefits",
-     "impressions": 6,
-     "clicks": 0,
-     "position": 69.0
-    },
-    {
-     "query": "ccrc evanston il",
-     "impressions": 6,
-     "clicks": 0,
-     "position": 72.2
-    },
-    {
-     "query": "does medicare cover nursing home cost",
-     "impressions": 6,
-     "clicks": 0,
-     "position": 73.5
-    },
-    {
-     "query": "va caregiver pay chart",
-     "impressions": 6,
-     "clicks": 0,
-     "position": 80.7
-    },
-    {
-     "query": "illinois department on aging benefit access application",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 10.6
-    },
-    {
-     "query": "how much does medicare pay for a nursing home stay",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 16.4
-    },
-    {
-     "query": "senior living reporting",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 17.0
-    },
-    {
-     "query": "obra screening",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 21.4
-    },
-    {
-     "query": "medicare requirements for assisted living",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 24.4
-    },
-    {
-     "query": "does medicare pay assisted living",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 35.0
-    },
-    {
-     "query": "cms-10106",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 36.4
-    },
-    {
-     "query": "nursing homes medicare pays",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 42.4
-    },
-    {
-     "query": "elderly abuse hotline illinois",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 44.0
-    },
-    {
-     "query": "how much does medicare pay for nursing home",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 57.6
-    },
-    {
-     "query": "assisted living paid by medicare",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 68.2
-    },
-    {
-     "query": "illinois adult protective services",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 71.0
-    },
-    {
-     "query": "senior living cost calculator",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 71.4
-    },
-    {
-     "query": "skilled nursing cost il",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 74.0
-    },
-    {
-     "query": "does medicare pay for independent living",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 74.4
-    },
-    {
-     "query": "elder neglect",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 75.2
-    },
-    {
-     "query": "medicaid penalty period",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 75.6
-    },
-    {
-     "query": "long term care evanston il",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 76.4
-    },
-    {
-     "query": "medicare home health aide",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 76.4
-    },
-    {
-     "query": "eps reporting",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 76.8
-    },
-    {
-     "query": "illinois advance directives",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 80.0
-    },
-    {
-     "query": "does medicare or medicaid pay for assisted living",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 81.6
-    },
-    {
-     "query": "advance directive illinois",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 82.0
-    },
-    {
-     "query": "va caregiver pay",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 86.0
+     "position": 25.6
     }
    ]
   },
   "search_console_pages": {
-   "read_utc": "2026-12-19T15:31Z",
-   "period": "2026-11-20..2026-12-17",
-   "note": "all 107 pages with impressions",
+   "read_utc": "2026-12-23T18:56Z",
    "pages": [
     {
-     "page": "/guides/illinois-benefit-access-program/",
-     "impressions": 489,
-     "clicks": 5,
-     "position": 18.6
+     "page": "/",
+     "impressions": 102,
+     "clicks": 6,
+     "position": 52.3
     },
     {
-     "page": "/",
-     "impressions": 94,
+     "page": "/guides/illinois-benefit-access-program/",
+     "impressions": 518,
      "clicks": 5,
-     "position": 55.0
+     "position": 18.7
     },
     {
      "page": "/guides/illinois-nursing-home-preadmission-screening/",
-     "impressions": 254,
-     "clicks": 2,
-     "position": 10.8
+     "impressions": 250,
+     "clicks": 3,
+     "position": 11.5
     },
     {
      "page": "/guides/",
-     "impressions": 24,
+     "impressions": 32,
      "clicks": 2,
-     "position": 37.8
+     "position": 37.4
     },
     {
-     "page": "/guides/illinois-care-facility-complaint/",
-     "impressions": 183,
-     "clicks": 1,
-     "position": 25.2
+     "page": "/guides/parent-nursing-home-assisted-living-closing-illinois/",
+     "impressions": 29,
+     "clicks": 2,
+     "position": 4.1
     },
     {
-     "page": "/guides/illinois-medicaid-estate-recovery/",
-     "impressions": 130,
+     "page": "/guides/assisted-living-medication-help-illinois/",
+     "impressions": 51,
      "clicks": 1,
-     "position": 8.5
-    },
-    {
-     "page": "/guides/illinois-supportive-living-program/",
-     "impressions": 45,
-     "clicks": 1,
-     "position": 8.8
+     "position": 6.5
     },
     {
      "page": "/guides/assisted-living-money-runs-out-illinois/",
      "impressions": 40,
      "clicks": 1,
-     "position": 26.8
+     "position": 26.9
     },
     {
-     "page": "/guides/assisted-living-medication-help-illinois/",
-     "impressions": 31,
+     "page": "/guides/assisted-living-move-in-specials-illinois/",
+     "impressions": 12,
      "clicks": 1,
-     "position": 6.2
-    },
-    {
-     "page": "/guides/selling-parents-house-illinois-medicaid/",
-     "impressions": 31,
-     "clicks": 1,
-     "position": 7.5
-    },
-    {
-     "page": "/guides/parent-nursing-home-assisted-living-closing-illinois/",
-     "impressions": 18,
-     "clicks": 1,
-     "position": 3.8
-    },
-    {
-     "page": "/guides/evanston-who-to-call/",
-     "impressions": 17,
-     "clicks": 1,
-     "position": 18.1
-    },
-    {
-     "page": "/guides/parent-with-dementia-wandering-missing-illinois/",
-     "impressions": 15,
-     "clicks": 1,
-     "position": 5.6
-    },
-    {
-     "page": "/guides/parent-wants-to-leave-assisted-living-illinois/",
-     "impressions": 13,
-     "clicks": 1,
-     "position": 25.9
-    },
-    {
-     "page": "/guides/illinois-assisted-living-rate-increase/",
-     "impressions": 10,
-     "clicks": 1,
-     "position": 4.5
-    },
-    {
-     "page": "/guides/medicare-guide-model-dementia-care/",
-     "impressions": 10,
-     "clicks": 1,
-     "position": 33.7
+     "position": 7.1
     },
     {
      "page": "/guides/dementia-evaluation-parent-illinois/",
@@ -2661,376 +2005,100 @@
      "position": 35.6
     },
     {
+     "page": "/guides/evanston-who-to-call/",
+     "impressions": 17,
+     "clicks": 1,
+     "position": 18.1
+    },
+    {
+     "page": "/guides/illinois-assisted-living-rate-increase/",
+     "impressions": 10,
+     "clicks": 1,
+     "position": 4.5
+    },
+    {
+     "page": "/guides/illinois-care-facility-complaint/",
+     "impressions": 244,
+     "clicks": 1,
+     "position": 28.0
+    },
+    {
+     "page": "/guides/illinois-medicaid-estate-recovery/",
+     "impressions": 120,
+     "clicks": 1,
+     "position": 8.6
+    },
+    {
+     "page": "/guides/illinois-medicaid-prepaid-funeral/",
+     "impressions": 11,
+     "clicks": 1,
+     "position": 5.9
+    },
+    {
      "page": "/guides/illinois-money-management-program/",
      "impressions": 8,
      "clicks": 1,
      "position": 16.8
     },
     {
-     "page": "/guides/assisted-living-move-in-specials-illinois/",
-     "impressions": 7,
+     "page": "/guides/illinois-supportive-living-program/",
+     "impressions": 44,
      "clicks": 1,
-     "position": 7.1
+     "position": 9.0
     },
     {
-     "page": "/guides/parkinsons-assisted-living-or-nursing-home-illinois/",
-     "impressions": 3,
+     "page": "/guides/medicare-guide-model-dementia-care/",
+     "impressions": 10,
      "clicks": 1,
-     "position": 6.0
-    },
-    {
-     "page": "/guides/does-medicare-pay-for-senior-care/",
-     "impressions": 1472,
-     "clicks": 0,
-     "position": 38.4
-    },
-    {
-     "page": "/guides/va-caregiver-support-program/",
-     "impressions": 575,
-     "clicks": 0,
-     "position": 51.1
-    },
-    {
-     "page": "/guides/illinois-fide-snp-explained/",
-     "impressions": 305,
-     "clicks": 0,
-     "position": 20.2
-    },
-    {
-     "page": "/assisted-living-evanston/",
-     "impressions": 253,
-     "clicks": 0,
-     "position": 72.6
-    },
-    {
-     "page": "/guides/illinois-advance-directive-power-of-attorney/",
-     "impressions": 200,
-     "clicks": 0,
-     "position": 49.1
-    },
-    {
-     "page": "/guides/illinois-elder-abuse-reporting/",
-     "impressions": 142,
-     "clicks": 0,
-     "position": 35.3
-    },
-    {
-     "page": "/guides/va-home-based-primary-care-and-aide/",
-     "impressions": 75,
-     "clicks": 0,
-     "position": 28.7
-    },
-    {
-     "page": "/guides/illinois-medicaid-long-term-care/",
-     "impressions": 73,
-     "clicks": 0,
-     "position": 26.0
-    },
-    {
-     "page": "/guides/illinois-medicaid-look-back-period/",
-     "impressions": 70,
-     "clicks": 0,
-     "position": 18.0
-    },
-    {
-     "page": "/guides/illinois-home-care-ombudsman-program/",
-     "impressions": 69,
-     "clicks": 0,
-     "position": 26.8
-    },
-    {
-     "page": "/guides/medicare-home-health-care/",
-     "impressions": 67,
-     "clicks": 0,
-     "position": 46.1
-    },
-    {
-     "page": "/guides/illinois-nursing-home-responsible-party/",
-     "impressions": 56,
-     "clicks": 0,
-     "position": 30.7
-    },
-    {
-     "page": "/guides/illinois-parent-unsafe-driving-family-report/",
-     "impressions": 49,
-     "clicks": 0,
-     "position": 5.9
-    },
-    {
-     "page": "/guides/pay-for-memory-care-illinois/",
-     "impressions": 48,
-     "clicks": 0,
-     "position": 47.6
-    },
-    {
-     "page": "/guides/illinois-medicaid-redetermination-renewal/",
-     "impressions": 39,
-     "clicks": 0,
-     "position": 10.4
-    },
-    {
-     "page": "/guides/call-medicare-for-parent-authorization/",
-     "impressions": 38,
-     "clicks": 0,
-     "position": 19.5
-    },
-    {
-     "page": "/guides/elderly-parent-scammed-illinois/",
-     "impressions": 37,
-     "clicks": 0,
-     "position": 14.2
-    },
-    {
-     "page": "/guides/evanston-respite-care/",
-     "impressions": 37,
-     "clicks": 0,
-     "position": 21.9
-    },
-    {
-     "page": "/guides/illinois-medicare-savings-program/",
-     "impressions": 35,
-     "clicks": 0,
-     "position": 36.9
-    },
-    {
-     "page": "/guides/rehab-hospital-or-nursing-home-rehab-medicare/",
-     "impressions": 33,
-     "clicks": 0,
-     "position": 42.5
-    },
-    {
-     "page": "/guides/parent-dental-dentures-medicare-medicaid-illinois/",
-     "impressions": 32,
-     "clicks": 0,
-     "position": 34.4
-    },
-    {
-     "page": "/guides/illinois-medicaid-pending-nursing-home/",
-     "impressions": 31,
-     "clicks": 0,
-     "position": 15.2
-    },
-    {
-     "page": "/guides/senior-care-cost-calculator/",
-     "impressions": 30,
-     "clicks": 0,
-     "position": 45.0
-    },
-    {
-     "page": "/guides/illinois-power-of-attorney-for-property/",
-     "impressions": 30,
-     "clicks": 0,
-     "position": 52.2
-    },
-    {
-     "page": "/guides/licensed-assisted-living-evanston-idph-list/",
-     "impressions": 28,
-     "clicks": 0,
-     "position": 51.2
-    },
-    {
-     "page": "/guides/illinois-nursing-home-bed-hold-hospitalization/",
-     "impressions": 27,
-     "clicks": 0,
-     "position": 6.6
-    },
-    {
-     "page": "/guides/incontinence-supplies-medicare-medicaid-illinois/",
-     "impressions": 26,
-     "clicks": 0,
-     "position": 8.7
-    },
-    {
-     "page": "/guides/moving-parent-to-illinois-from-another-state/",
-     "impressions": 26,
-     "clicks": 0,
-     "position": 13.4
-    },
-    {
-     "page": "/guides/illinois-home-caregiver-background-check/",
-     "impressions": 23,
-     "clicks": 0,
-     "position": 27.5
-    },
-    {
-     "page": "/guides/illinois-who-to-call/",
-     "impressions": 21,
-     "clicks": 0,
-     "position": 18.6
-    },
-    {
-     "page": "/guides/assisted-living-come-and-go-illinois/",
-     "impressions": 20,
-     "clicks": 0,
-     "position": 7.7
-    },
-    {
-     "page": "/guides/illinois-assisted-living-involuntary-move-out/",
-     "impressions": 19,
-     "clicks": 0,
-     "position": 11.3
-    },
-    {
-     "page": "/guides/parent-hearing-loss-hearing-aids-illinois/",
-     "impressions": 18,
-     "clicks": 0,
-     "position": 11.5
-    },
-    {
-     "page": "/guides/va-nursing-home-and-respite-care/",
-     "impressions": 15,
-     "clicks": 0,
-     "position": 28.3
-    },
-    {
-     "page": "/guides/what-illinois-assisted-living-must-provide/",
-     "impressions": 14,
-     "clicks": 0,
-     "position": 8.1
-    },
-    {
-     "page": "/guides/illinois-home-delivered-meals/",
-     "impressions": 14,
-     "clicks": 0,
-     "position": 34.4
-    },
-    {
-     "page": "/guides/medicare-durable-medical-equipment-coverage/",
-     "impressions": 14,
-     "clicks": 0,
-     "position": 37.6
-    },
-    {
-     "page": "/guides/parent-keeps-falling-at-home-illinois/",
-     "impressions": 13,
-     "clicks": 0,
-     "position": 4.6
-    },
-    {
-     "page": "/guides/how-long-to-move-into-assisted-living-illinois/",
-     "impressions": 13,
-     "clicks": 0,
-     "position": 6.1
-    },
-    {
-     "page": "/guides/couple-different-care-needs-assisted-living-illinois/",
-     "impressions": 13,
-     "clicks": 0,
-     "position": 13.5
-    },
-    {
-     "page": "/guides/private-caregiver-in-assisted-living-illinois/",
-     "impressions": 13,
-     "clicks": 0,
-     "position": 30.9
-    },
-    {
-     "page": "/guides/home-modifications-stair-lift-ramp-illinois/",
-     "impressions": 12,
-     "clicks": 0,
-     "position": 28.3
+     "position": 33.7
     },
     {
      "page": "/guides/parent-smokes-assisted-living-nursing-home-illinois/",
-     "impressions": 11,
-     "clicks": 0,
-     "position": 4.5
+     "impressions": 44,
+     "clicks": 1,
+     "position": 7.3
     },
     {
-     "page": "/guides/assisted-living-staffing-night-illinois/",
-     "impressions": 11,
-     "clicks": 0,
-     "position": 7.4
+     "page": "/guides/parent-wants-to-leave-assisted-living-illinois/",
+     "impressions": 20,
+     "clicks": 1,
+     "position": 23.6
     },
     {
-     "page": "/guides/younger-onset-dementia-care-illinois/",
-     "impressions": 11,
-     "clicks": 0,
-     "position": 8.4
+     "page": "/guides/parent-with-dementia-wandering-missing-illinois/",
+     "impressions": 15,
+     "clicks": 1,
+     "position": 5.6
     },
     {
-     "page": "/guides/check-illinois-inspection-records/",
-     "impressions": 11,
-     "clicks": 0,
-     "position": 11.2
-    },
-    {
-     "page": "/guides/illinois-parent-refuses-to-move-guardianship/",
-     "impressions": 11,
-     "clicks": 0,
-     "position": 16.7
-    },
-    {
-     "page": "/guides/hospice-in-assisted-living-illinois/",
-     "impressions": 10,
-     "clicks": 0,
-     "position": 4.6
-    },
-    {
-     "page": "/guides/pets-assisted-living-illinois/",
-     "impressions": 10,
-     "clicks": 0,
-     "position": 5.9
-    },
-    {
-     "page": "/guides/parent-living-alone-lonely-illinois/",
-     "impressions": 10,
-     "clicks": 0,
-     "position": 8.9
-    },
-    {
-     "page": "/guides/hospital-discharge-not-safe-to-go-home/",
-     "impressions": 10,
-     "clicks": 0,
-     "position": 26.4
-    },
-    {
-     "page": "/guides/illinois-memory-care-assisted-living/",
-     "impressions": 10,
-     "clicks": 0,
-     "position": 34.6
-    },
-    {
-     "page": "/guides/lgbtq-parent-assisted-living-illinois/",
-     "impressions": 9,
-     "clicks": 0,
-     "position": 20.3
-    },
-    {
-     "page": "/guides/long-term-care-insurance-assisted-living-illinois/",
-     "impressions": 9,
-     "clicks": 0,
-     "position": 41.8
-    },
-    {
-     "page": "/guides/assisted-living-cost-illinois/",
-     "impressions": 9,
-     "clicks": 0,
-     "position": 62.6
-    },
-    {
-     "page": "/guides/camera-in-assisted-living-room-illinois/",
-     "impressions": 8,
-     "clicks": 0,
-     "position": 8.4
-    },
-    {
-     "page": "/guides/medicare-fast-appeal-hospital-rehab-discharge/",
-     "impressions": 7,
-     "clicks": 0,
-     "position": 5.9
-    },
-    {
-     "page": "/guides/illinois-nursing-home-resident-rights/",
-     "impressions": 7,
-     "clicks": 0,
-     "position": 14.6
-    },
-    {
-     "page": "/guides/illinois-medicaid-prepaid-funeral/",
-     "impressions": 6,
-     "clicks": 0,
+     "page": "/guides/parkinsons-assisted-living-or-nursing-home-illinois/",
+     "impressions": 5,
+     "clicks": 1,
      "position": 6.2
+    },
+    {
+     "page": "/guides/selling-parents-house-illinois-medicaid/",
+     "impressions": 33,
+     "clicks": 1,
+     "position": 7.5
+    },
+    {
+     "page": "/guides/senior-transportation-evanston/",
+     "impressions": 10,
+     "clicks": 1,
+     "position": 8.7
+    },
+    {
+     "page": "/assisted-living-evanston/",
+     "impressions": 313,
+     "clicks": 0,
+     "position": 72.7
+    },
+    {
+     "page": "/guides/adult-day-care-evanston/",
+     "impressions": 18,
+     "clicks": 0,
+     "position": 29.9
     },
     {
      "page": "/guides/adult-day-care-medicare-illinois-va/",
@@ -3039,148 +2107,28 @@
      "position": 24.8
     },
     {
+     "page": "/guides/assisted-living-come-and-go-illinois/",
+     "impressions": 31,
+     "clicks": 0,
+     "position": 7.1
+    },
+    {
+     "page": "/guides/assisted-living-cost-illinois/",
+     "impressions": 11,
+     "clicks": 0,
+     "position": 62.7
+    },
+    {
      "page": "/guides/assisted-living-doctors-illinois/",
-     "impressions": 5,
+     "impressions": 14,
      "clicks": 0,
      "position": 6.4
     },
     {
-     "page": "/guides/illinois-family-caregiver-support-program/",
-     "impressions": 5,
+     "page": "/guides/assisted-living-staffing-night-illinois/",
+     "impressions": 30,
      "clicks": 0,
-     "position": 10.4
-    },
-    {
-     "page": "/guides/who-qualifies-for-assisted-living-illinois/",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 26.8
-    },
-    {
-     "page": "/guides/home-care-or-assisted-living-illinois/",
-     "impressions": 5,
-     "clicks": 0,
-     "position": 70.4
-    },
-    {
-     "page": "/guides/parent-belongings-moving-assisted-living-evanston/",
-     "impressions": 4,
-     "clicks": 0,
-     "position": 4.5
-    },
-    {
-     "page": "/guides/dementia-behavior-assisted-living-illinois/",
-     "impressions": 4,
-     "clicks": 0,
-     "position": 5.2
-    },
-    {
-     "page": "/guides/illinois-pace-program/",
-     "impressions": 4,
-     "clicks": 0,
-     "position": 10.5
-    },
-    {
-     "page": "/guides/parent-move-in-with-you-or-assisted-living-illinois/",
-     "impressions": 4,
-     "clicks": 0,
-     "position": 21.0
-    },
-    {
-     "page": "/guides/adult-day-care-evanston/",
-     "impressions": 4,
-     "clicks": 0,
-     "position": 35.8
-    },
-    {
-     "page": "/guides/senior-living-no-family-nearby-illinois/",
-     "impressions": 3,
-     "clicks": 0,
-     "position": 4.3
-    },
-    {
-     "page": "/guides/illinois-community-care-program/",
-     "impressions": 3,
-     "clicks": 0,
-     "position": 8.7
-    },
-    {
-     "page": "/guides/reverse-mortgage-parent-assisted-living-nursing-home/",
-     "impressions": 3,
-     "clicks": 0,
-     "position": 29.7
-    },
-    {
-     "page": "/guides/illinois-hire-family-member-caregiver/",
-     "impressions": 3,
-     "clicks": 0,
-     "position": 59.7
-    },
-    {
-     "page": "/sourcing/",
-     "impressions": 2,
-     "clicks": 0,
-     "position": 1.0
-    },
-    {
-     "page": "/guides/illinois-life-plan-contracts/",
-     "impressions": 2,
-     "clicks": 0,
-     "position": 3.5
-    },
-    {
-     "page": "/guides/family-meeting-parent-care-siblings-illinois/",
-     "impressions": 2,
-     "clicks": 0,
-     "position": 5.0
-    },
-    {
-     "page": "/guides/life-insurance-pay-for-assisted-living-illinois/",
-     "impressions": 2,
-     "clicks": 0,
-     "position": 48.0
-    },
-    {
-     "page": "/guides/parent-limited-english-interpreter-illinois/",
-     "impressions": 2,
-     "clicks": 0,
-     "position": 49.0
-    },
-    {
-     "page": "/guides/medicare-hospice-benefit-explained/",
-     "impressions": 1,
-     "clicks": 0,
-     "position": 1.0
-    },
-    {
-     "page": "/privacy.html",
-     "impressions": 1,
-     "clicks": 0,
-     "position": 3.0
-    },
-    {
-     "page": "/guides/independent-living-evanston/",
-     "impressions": 1,
-     "clicks": 0,
-     "position": 5.0
-    },
-    {
-     "page": "/guides/heart-failure-assisted-living-or-nursing-home-illinois/",
-     "impressions": 1,
-     "clicks": 0,
-     "position": 8.0
-    },
-    {
-     "page": "/guides/illinois-senior-health-insurance-program/",
-     "impressions": 1,
-     "clicks": 0,
-     "position": 8.0
-    },
-    {
-     "page": "/guides/nursing-homes-evanston/",
-     "impressions": 1,
-     "clicks": 0,
-     "position": 18.0
+     "position": 7.1
     },
     {
      "page": "/guides/assisted-living-tax-deduction-parent/",
@@ -3189,16 +2137,538 @@
      "position": 38.0
     },
     {
+     "page": "/guides/call-medicare-for-parent-authorization/",
+     "impressions": 38,
+     "clicks": 0,
+     "position": 19.5
+    },
+    {
+     "page": "/guides/camera-in-assisted-living-room-illinois/",
+     "impressions": 28,
+     "clicks": 0,
+     "position": 8.8
+    },
+    {
+     "page": "/guides/check-illinois-inspection-records/",
+     "impressions": 11,
+     "clicks": 0,
+     "position": 11.2
+    },
+    {
+     "page": "/guides/couple-different-care-needs-assisted-living-illinois/",
+     "impressions": 13,
+     "clicks": 0,
+     "position": 13.5
+    },
+    {
+     "page": "/guides/dementia-behavior-assisted-living-illinois/",
+     "impressions": 13,
+     "clicks": 0,
+     "position": 5.2
+    },
+    {
+     "page": "/guides/dementia-evenings-getting-harder-illinois/",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 8.0
+    },
+    {
+     "page": "/guides/does-medicare-pay-for-senior-care/",
+     "impressions": 969,
+     "clicks": 0,
+     "position": 45.7
+    },
+    {
+     "page": "/guides/elderly-parent-refuses-to-bathe-illinois/",
+     "impressions": 6,
+     "clicks": 0,
+     "position": 4.2
+    },
+    {
+     "page": "/guides/elderly-parent-scammed-illinois/",
+     "impressions": 41,
+     "clicks": 0,
+     "position": 13.7
+    },
+    {
+     "page": "/guides/evanston-respite-care/",
+     "impressions": 37,
+     "clicks": 0,
+     "position": 21.9
+    },
+    {
+     "page": "/guides/family-meeting-parent-care-siblings-illinois/",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 5.0
+    },
+    {
+     "page": "/guides/heart-failure-assisted-living-or-nursing-home-illinois/",
+     "impressions": 5,
+     "clicks": 0,
+     "position": 6.0
+    },
+    {
+     "page": "/guides/home-care-or-assisted-living-illinois/",
+     "impressions": 5,
+     "clicks": 0,
+     "position": 70.4
+    },
+    {
+     "page": "/guides/home-modifications-stair-lift-ramp-illinois/",
+     "impressions": 12,
+     "clicks": 0,
+     "position": 28.3
+    },
+    {
+     "page": "/guides/hospice-in-assisted-living-illinois/",
+     "impressions": 23,
+     "clicks": 0,
+     "position": 9.3
+    },
+    {
+     "page": "/guides/hospital-discharge-not-safe-to-go-home/",
+     "impressions": 10,
+     "clicks": 0,
+     "position": 26.4
+    },
+    {
+     "page": "/guides/how-long-to-move-into-assisted-living-illinois/",
+     "impressions": 13,
+     "clicks": 0,
+     "position": 6.1
+    },
+    {
+     "page": "/guides/illinois-advance-directive-power-of-attorney/",
+     "impressions": 207,
+     "clicks": 0,
+     "position": 46.6
+    },
+    {
+     "page": "/guides/illinois-assisted-living-involuntary-move-out/",
+     "impressions": 19,
+     "clicks": 0,
+     "position": 11.3
+    },
+    {
+     "page": "/guides/illinois-community-care-program/",
+     "impressions": 3,
+     "clicks": 0,
+     "position": 8.7
+    },
+    {
+     "page": "/guides/illinois-elder-abuse-reporting/",
+     "impressions": 132,
+     "clicks": 0,
+     "position": 34.8
+    },
+    {
+     "page": "/guides/illinois-family-caregiver-support-program/",
+     "impressions": 5,
+     "clicks": 0,
+     "position": 10.4
+    },
+    {
+     "page": "/guides/illinois-fide-snp-explained/",
+     "impressions": 302,
+     "clicks": 0,
+     "position": 19.8
+    },
+    {
+     "page": "/guides/illinois-hire-family-member-caregiver/",
+     "impressions": 3,
+     "clicks": 0,
+     "position": 59.7
+    },
+    {
+     "page": "/guides/illinois-home-care-ombudsman-program/",
+     "impressions": 70,
+     "clicks": 0,
+     "position": 26.4
+    },
+    {
+     "page": "/guides/illinois-home-caregiver-background-check/",
+     "impressions": 20,
+     "clicks": 0,
+     "position": 17.0
+    },
+    {
+     "page": "/guides/illinois-home-delivered-meals/",
+     "impressions": 10,
+     "clicks": 0,
+     "position": 37.6
+    },
+    {
+     "page": "/guides/illinois-life-plan-contracts/",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 3.5
+    },
+    {
+     "page": "/guides/illinois-long-term-care-ombudsman/",
+     "impressions": 18,
+     "clicks": 0,
+     "position": 10.3
+    },
+    {
+     "page": "/guides/illinois-medicaid-long-term-care/",
+     "impressions": 87,
+     "clicks": 0,
+     "position": 29.0
+    },
+    {
+     "page": "/guides/illinois-medicaid-look-back-period/",
+     "impressions": 77,
+     "clicks": 0,
+     "position": 18.9
+    },
+    {
+     "page": "/guides/illinois-medicaid-pending-nursing-home/",
+     "impressions": 34,
+     "clicks": 0,
+     "position": 14.3
+    },
+    {
+     "page": "/guides/illinois-medicaid-redetermination-renewal/",
+     "impressions": 39,
+     "clicks": 0,
+     "position": 10.4
+    },
+    {
+     "page": "/guides/illinois-medicare-savings-program/",
+     "impressions": 23,
+     "clicks": 0,
+     "position": 29.8
+    },
+    {
+     "page": "/guides/illinois-memory-care-assisted-living/",
+     "impressions": 10,
+     "clicks": 0,
+     "position": 34.6
+    },
+    {
+     "page": "/guides/illinois-nursing-home-bed-hold-hospitalization/",
+     "impressions": 28,
+     "clicks": 0,
+     "position": 6.5
+    },
+    {
+     "page": "/guides/illinois-nursing-home-resident-rights/",
+     "impressions": 7,
+     "clicks": 0,
+     "position": 14.6
+    },
+    {
+     "page": "/guides/illinois-nursing-home-responsible-party/",
+     "impressions": 56,
+     "clicks": 0,
+     "position": 30.7
+    },
+    {
+     "page": "/guides/illinois-pace-program/",
+     "impressions": 3,
+     "clicks": 0,
+     "position": 7.7
+    },
+    {
+     "page": "/guides/illinois-parent-refuses-to-move-guardianship/",
+     "impressions": 20,
+     "clicks": 0,
+     "position": 12.3
+    },
+    {
+     "page": "/guides/illinois-parent-unsafe-driving-family-report/",
+     "impressions": 50,
+     "clicks": 0,
+     "position": 5.9
+    },
+    {
+     "page": "/guides/illinois-power-of-attorney-for-property/",
+     "impressions": 30,
+     "clicks": 0,
+     "position": 52.2
+    },
+    {
+     "page": "/guides/illinois-senior-health-insurance-program/",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 8.0
+    },
+    {
+     "page": "/guides/illinois-who-to-call/",
+     "impressions": 21,
+     "clicks": 0,
+     "position": 18.6
+    },
+    {
+     "page": "/guides/incontinence-supplies-medicare-medicaid-illinois/",
+     "impressions": 26,
+     "clicks": 0,
+     "position": 8.7
+    },
+    {
+     "page": "/guides/independent-living-evanston/",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 5.0
+    },
+    {
+     "page": "/guides/lgbtq-parent-assisted-living-illinois/",
+     "impressions": 10,
+     "clicks": 0,
+     "position": 19.3
+    },
+    {
+     "page": "/guides/licensed-assisted-living-evanston-idph-list/",
+     "impressions": 31,
+     "clicks": 0,
+     "position": 48.9
+    },
+    {
+     "page": "/guides/life-insurance-pay-for-assisted-living-illinois/",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 48.0
+    },
+    {
+     "page": "/guides/long-term-care-insurance-assisted-living-illinois/",
+     "impressions": 9,
+     "clicks": 0,
+     "position": 41.8
+    },
+    {
+     "page": "/guides/medicare-durable-medical-equipment-coverage/",
+     "impressions": 3,
+     "clicks": 0,
+     "position": 34.7
+    },
+    {
+     "page": "/guides/medicare-fast-appeal-hospital-rehab-discharge/",
+     "impressions": 8,
+     "clicks": 0,
+     "position": 6.5
+    },
+    {
+     "page": "/guides/medicare-home-health-care/",
+     "impressions": 34,
+     "clicks": 0,
+     "position": 48.4
+    },
+    {
+     "page": "/guides/medicare-hospice-benefit-explained/",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 1.0
+    },
+    {
+     "page": "/guides/morton-grove-who-to-call/",
+     "impressions": 15,
+     "clicks": 0,
+     "position": 13.1
+    },
+    {
+     "page": "/guides/moving-parent-to-illinois-from-another-state/",
+     "impressions": 26,
+     "clicks": 0,
+     "position": 13.4
+    },
+    {
+     "page": "/guides/new-year-changes-older-parents-illinois/",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 9.0
+    },
+    {
+     "page": "/guides/nursing-homes-evanston/",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 18.0
+    },
+    {
+     "page": "/guides/parent-belongings-moving-assisted-living-evanston/",
+     "impressions": 4,
+     "clicks": 0,
+     "position": 4.5
+    },
+    {
+     "page": "/guides/parent-dental-dentures-medicare-medicaid-illinois/",
+     "impressions": 32,
+     "clicks": 0,
+     "position": 34.4
+    },
+    {
+     "page": "/guides/parent-hearing-loss-hearing-aids-illinois/",
+     "impressions": 27,
+     "clicks": 0,
+     "position": 10.8
+    },
+    {
+     "page": "/guides/parent-hoarding-unsafe-home-illinois/",
+     "impressions": 4,
+     "clicks": 0,
+     "position": 4.0
+    },
+    {
+     "page": "/guides/parent-keeps-falling-at-home-illinois/",
+     "impressions": 17,
+     "clicks": 0,
+     "position": 5.2
+    },
+    {
+     "page": "/guides/parent-limited-english-interpreter-illinois/",
+     "impressions": 6,
+     "clicks": 0,
+     "position": 22.5
+    },
+    {
+     "page": "/guides/parent-living-alone-lonely-illinois/",
+     "impressions": 10,
+     "clicks": 0,
+     "position": 8.9
+    },
+    {
+     "page": "/guides/parent-losing-sight-medicare-va-illinois/",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 9.0
+    },
+    {
+     "page": "/guides/parent-move-in-with-you-or-assisted-living-illinois/",
+     "impressions": 9,
+     "clicks": 0,
+     "position": 13.4
+    },
+    {
+     "page": "/guides/parent-serious-mental-illness-care-illinois/",
+     "impressions": 11,
+     "clicks": 0,
+     "position": 7.9
+    },
+    {
+     "page": "/guides/pay-for-memory-care-illinois/",
+     "impressions": 48,
+     "clicks": 0,
+     "position": 47.6
+    },
+    {
+     "page": "/guides/pets-assisted-living-illinois/",
+     "impressions": 14,
+     "clicks": 0,
+     "position": 6.1
+    },
+    {
+     "page": "/guides/private-caregiver-in-assisted-living-illinois/",
+     "impressions": 19,
+     "clicks": 0,
+     "position": 41.9
+    },
+    {
+     "page": "/guides/rehab-hospital-or-nursing-home-rehab-medicare/",
+     "impressions": 33,
+     "clicks": 0,
+     "position": 42.5
+    },
+    {
+     "page": "/guides/religious-practice-assisted-living-illinois/",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 5.0
+    },
+    {
+     "page": "/guides/reverse-mortgage-parent-assisted-living-nursing-home/",
+     "impressions": 3,
+     "clicks": 0,
+     "position": 29.7
+    },
+    {
+     "page": "/guides/rogers-park-west-ridge-who-to-call/",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 10.0
+    },
+    {
+     "page": "/guides/senior-care-cost-calculator/",
+     "impressions": 31,
+     "clicks": 0,
+     "position": 43.8
+    },
+    {
+     "page": "/guides/senior-living-no-family-nearby-illinois/",
+     "impressions": 7,
+     "clicks": 0,
+     "position": 4.0
+    },
+    {
+     "page": "/guides/skokie-who-to-call/",
+     "impressions": 10,
+     "clicks": 0,
+     "position": 11.5
+    },
+    {
+     "page": "/guides/stroke-assisted-living-or-nursing-home-illinois/",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 1.0
+    },
+    {
+     "page": "/guides/tour-assisted-living-holiday-week-evanston/",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 23.0
+    },
+    {
      "page": "/guides/va-aid-and-attendance-benefit/",
      "impressions": 1,
      "clicks": 0,
      "position": 60.0
     },
     {
-     "page": "/guides/medicare-extra-help-prescription-drug-costs/",
+     "page": "/guides/va-caregiver-support-program/",
+     "impressions": 510,
+     "clicks": 0,
+     "position": 51.0
+    },
+    {
+     "page": "/guides/va-home-based-primary-care-and-aide/",
+     "impressions": 77,
+     "clicks": 0,
+     "position": 28.1
+    },
+    {
+     "page": "/guides/va-nursing-home-and-respite-care/",
+     "impressions": 4,
+     "clicks": 0,
+     "position": 6.8
+    },
+    {
+     "page": "/guides/what-illinois-assisted-living-must-provide/",
+     "impressions": 27,
+     "clicks": 0,
+     "position": 7.6
+    },
+    {
+     "page": "/guides/who-qualifies-for-assisted-living-illinois/",
+     "impressions": 20,
+     "clicks": 0,
+     "position": 15.4
+    },
+    {
+     "page": "/guides/younger-onset-dementia-care-illinois/",
+     "impressions": 27,
+     "clicks": 0,
+     "position": 11.4
+    },
+    {
+     "page": "/privacy.html",
      "impressions": 1,
      "clicks": 0,
-     "position": 62.0
+     "position": 3.0
+    },
+    {
+     "page": "/sourcing/",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 1.0
     }
    ]
   },

@@ -534,6 +534,25 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
+  },
+  {
+   "id": "ACQ-1584",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "key": "after-merge:473",
+   "title": "Package #473 merged: confirm contents live and recorded",
+   "task": "Package #473 merged 2026-12-23T15:16Z by the supervising session (gh api pulls/473 merged_at 15:16:40Z). Contains 470, 468, 469, 471, 472: all five show closed+merged at 15:16:42Z. Confirm each, record them, clear controller/package batch/accuracy where they name one of them, confirm one page the package added or changed is live by comparing the site URL with main's _dist, and check ops/live.json for a held commit.",
+   "evidence": "gh api pulls/468-473 merged true; ops/live.json main 9a1335e0 published 15:32Z; monitor cse_014eaiSdLkp95c4j5H4dvifW",
+   "expected_tour_acquisition_value": "confirms the owner's merged pages are live for families",
+   "done_when": "contained PRs confirmed merged and recorded; batch and accuracy cleared; one added page confirmed live",
+   "status": "ready",
+   "found_utc": "2026-12-23T20:15Z"
   }
  ],
  "completed": [
@@ -42535,12 +42554,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdLkp95c4j5H4dvifW",
-   "utc": "2026-12-23T20:12Z",
+   "utc": "2026-12-23T20:15Z",
    "since_utc": "2026-12-23T20:12Z",
-   "stock_ready_start": 33
+   "stock_ready_start": 33,
+   "time_s": {
+    "monitor": 218
+   },
+   "mark_utc": "2026-12-23T20:15:38Z"
   },
   "monitor": {
-   "last_utc": "2026-12-23T08:28Z"
+   "last_utc": "2026-12-23T20:15Z"
   },
   "sessions": [
    {
@@ -53940,8 +53963,6 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     468,
-     471,
      476
     ],
     "owner_open": 8,
@@ -53961,9 +53982,7 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     473
-    ],
+    "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-22T22:42Z",
@@ -54007,11 +54026,10 @@
      436,
      437,
      438,
-     472,
      474,
      475
     ],
-    "owner_open": 26,
+    "owner_open": 10,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-23T19:30Z",
     "last_plan_result": "23 Dec 19:4xZ, with the Make read of 23 Dec (to 20 Dec) on file: local decision queries (assisted living, memory care, nursing home + Evanston) all at 65-91 with no click: their fix is owner line D (#432-#439, pending, not re-planned) and links, not on-page. Pages at 5.9-8.8 with 0 clicks (come-and…",
@@ -54027,11 +54045,9 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     307,
-     469,
-     470
+     307
     ],
-    "owner_open": 12,
+    "owner_open": 1,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-23T02:17Z",
     "last_plan_result": "23 Dec 02:3xZ: new evidence was main's 00:17Z package merge (#463-#466). Crawl of the live site: 145 sitemap URLs all 200 and identical to main's sitemap.xml; 215 internal links/assets all 200; 636 outbound links, 130 non-2xx: all are ilga.gov via the proxy's TLS (000), bot blocks (403: nssc.org, n…",
@@ -54049,7 +54065,7 @@
     "open_prs": [
      477
     ],
-    "owner_open": 4,
+    "owner_open": 1,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-22T22:42Z",
     "last_plan_result": "22 Dec 22:5xZ: outcomes 28d unchanged since 00:57Z pass (98 qualified, 6 tour-form views, 5 assessment starts, 0 inquiries; monitor 20:43Z); form and assessment held by owner's 16 Dec word until 25 genuine views; source tag waits on line C (ACQ-1009); #307 held for owner. No defect, no candidate.",
@@ -54066,7 +54082,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [],
-    "owner_open": 0,
+    "owner_open": 33,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-23T17:28Z",
     "last_plan_result": "23 Dec 17:3xZ: first by 28-day lane_visitors (23). Since the 12:15Z pass no new evidence: no new post result on the scoreboard (monitor not due until 20:28Z), post stock in growth.json unchanged and ready through 12 Jan in the joined groups; no candidate with fresh evidence, so none to gate.",
@@ -54081,11 +54097,8 @@
     "outcome": "organization replies, placements live, referral visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [
-     428,
-     461
-    ],
-    "owner_open": 4,
+    "open_prs": [],
+    "owner_open": 7,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-23T17:28Z",
     "last_plan_result": "23 Dec 17:3xZ: second by outcome. Gmail read-only since 12:15Z: 4 organisation messages (2 auto-acknowledgements, 1 canned transit redirect that does not answer the paratransit-line question PR #476 carries, 1 library reply deferring to when its page is ready); none creates an ACT target or a new c…",
@@ -54093,6 +54106,24 @@
    }
   ],
   "outcomes": [
+   {
+    "to": "2026-12-23",
+    "days": 7,
+    "days_with_rows": 7,
+    "qualified_visitors": 20,
+    "by_source": {
+     "facebook": 0,
+     "referral": 1,
+     "search": 1,
+     "other": 18
+    },
+    "inquiries": 0,
+    "tour_form_views": 0,
+    "org_replies_total": 54,
+    "placements_live_total": 2,
+    "tours_confirmed": "unverified",
+    "recorded_utc": "2026-12-23T20:15Z"
+   },
    {
     "to": "2026-12-22",
     "days": 7,
