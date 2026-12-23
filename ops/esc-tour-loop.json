@@ -559,44 +559,6 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
-  },
-  {
-   "id": "ACQ-1542",
-   "task": "RE-CUT #461 (the Elderwerks listing on six who-to-call pages) ON MAIN d35d50f, WITH DECISION (c) OF THE SUPERVISING SESSION (package #467 was merged on 23 Dec at 00:17Z, so main now holds #466's IDPH passage and its same_number comparison). (1) THE PRINTABLE SHEET IS NOT CHANGED: it stays one page and stays the list of public offices; no second page, no smaller type. (2) THE PAGE'S OWN SENTENCES ABOUT THE SHEET STAY TRUE: on the Evanston page the short answer's 'These numbers and the others below are on a one-page printable sheet' and the print box's 'A one-page PDF of the offices and numbers above' are scoped to the public offices (for example 'These numbers and the public offices' numbers below', 'A one-page PDF of the public offices and numbers above'), so that neither says the sheet carries a number it does not; the same on any other page that carries both the listing and a sheet. (3) tools/test_who_to_call_pdf.py: in the direction 'every number on the guide page is on the sheet', a number the guide prints only inside its 'Help choosing senior housing' section is left out, with a dated comment that names this task; the other direction and the comparison by digits stay as they are; and one check is ADDED: the page's sentences about the sheet say 'public offices'. (4) THE SKOKIE SOURCES FOOTNOTE names all three exceptions, each date as read (North Shore Senior Center's, 18 December 2026; the Illinois Department of Public Health's complaint hotline hours, 19 December 2026; Elderwerks, on the day it is read again), and check-guides.js is re-pinned once for it. (5) Elderwerks' own pages are read again on the day of the re-cut; its two quotations and its number must match that day, and the section's 'Read on its own site on' date is that day. (6) Both check changes are named under 'Tests changed' in the review pull request and in the package, and the changed sentences are read by the independent reader before the cut. Nothing is pushed to #461's or #428's branch: the new branch starts at main. The supervising session closes #461 with a comment once the new pull request is merged; #428 is never merged.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "fix-pr:461",
-   "priority": 1,
-   "evidence": "22 Dec 2026 evening package cut (#467): test_who_to_call_pdf.py exit 1 on origin/claude/elderwerks-listing-recut-20261222 alone; main and the other five branches pass.",
-   "expected_tour_acquisition_value": "The listing the organisation asked for goes live in the package of 23 Dec, and it is told in its thread that day; it is the first organisation in the placement field to engage.",
-   "executor": "worker (review pull request on main; the supervising session merges the package)",
-   "done_when": "A review pull request on current main carries the listing on the six pages with conditions (1) to (6), every suite passes on its tree (every tools/test_*.py included), and the changed sentences have been read by the independent reader.",
-   "status": "ready",
-   "found_utc": "2026-12-22T23:23Z",
-   "blocked_reason": "DECIDED 2026-12-23T00:20Z by the supervising session: option (c), with the conditions in the task text. Earlier, 22 Dec 2026, 23:24Z (the worker's finding): the Evanston printable sheet is full (content about 1,085 to 1,101 px against 975 px of printable height with the Elderwerks row; main's sheet measures 976), so the PDF runs to 2 pages and fails test_who_to_call_pdf ('exactly one page') and check-guides.js ('a real one-page US Letter PDF'); the sheet's lead says 'Public offices that handle each situation'. #461 and #466 both re-pinned the same Skokie footnote assertion.",
-   "decision": {
-    "utc": "2026-12-23T00:20Z",
-    "by": "supervising session",
-    "choice": "c",
-    "why": "The sheet is a one-page list of public offices printed for older readers; a second page or smaller type would make it worse, and Elderwerks is not a public office. The organisation asked to be listed on the guide, which the six pages do. Narrowing the number comparison is acceptable only together with (2) and the added check, so that the page never promises on its sheet a number the sheet does not hold. It is a check change and is named under 'Tests changed'.",
-    "not_chosen": "(a) a second page; (b) smaller type across the sheet"
-   }
-  },
-  {
-   "id": "ACQ-1545",
-   "task": "Verify the corrections to the six who-to-call pages (commit 8acf2f0 on claude/elderwerks-listing-recut-20261223, ACQ-1542)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:who-to-call-elderwerks:8acf2f0",
-   "priority": 1,
-   "evidence": "commit 8acf2f0 (ACQ-1542)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent in this session)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-23T00:41Z"
   }
  ],
  "completed": [
@@ -40389,6 +40351,57 @@
    },
    "lesson": "A short answer is what a search result shows: a confirm-first caveat in the body must also be in the short answer.",
    "done_utc": "2026-12-23T00:44Z"
+  },
+  {
+   "id": "ACQ-1545",
+   "task": "Verify the corrections to the six who-to-call pages (commit 8acf2f0 on claude/elderwerks-listing-recut-20261223, ACQ-1542)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:who-to-call-elderwerks:8acf2f0",
+   "priority": 1,
+   "evidence": "commit 8acf2f0 (ACQ-1542)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent in this session)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-23T00:41Z",
+   "result": "Reader agent (fresh context) checked the sentences commit 8acf2f0 changed on the six who-to-call pages: both Elderwerks quotations FOUND on each, the four Elderwerks pages fetched 23 Dec, footnote dates right, the Evanston sheet sentences no longer promise the Elderwerks number. Counts: 12 quotations, 75 claims, 0 scope defects, 0 corrections. Verdict: publish-ready. Two recommended additions (touring with family; Elderwerks' privacy line). Packet ops/reviews/live/who-to-call-elderwerks-20261223.md; Reader: agent in this RUN.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/who-to-call-elderwerks-20261223.md"
+   },
+   "done_utc": "2026-12-23T00:46Z"
+  },
+  {
+   "id": "ACQ-1542",
+   "task": "RE-CUT #461 (the Elderwerks listing on six who-to-call pages) ON MAIN d35d50f, WITH DECISION (c) OF THE SUPERVISING SESSION (package #467 was merged on 23 Dec at 00:17Z, so main now holds #466's IDPH passage and its same_number comparison). (1) THE PRINTABLE SHEET IS NOT CHANGED: it stays one page and stays the list of public offices; no second page, no smaller type. (2) THE PAGE'S OWN SENTENCES ABOUT THE SHEET STAY TRUE: on the Evanston page the short answer's 'These numbers and the others below are on a one-page printable sheet' and the print box's 'A one-page PDF of the offices and numbers above' are scoped to the public offices (for example 'These numbers and the public offices' numbers below', 'A one-page PDF of the public offices and numbers above'), so that neither says the sheet carries a number it does not; the same on any other page that carries both the listing and a sheet. (3) tools/test_who_to_call_pdf.py: in the direction 'every number on the guide page is on the sheet', a number the guide prints only inside its 'Help choosing senior housing' section is left out, with a dated comment that names this task; the other direction and the comparison by digits stay as they are; and one check is ADDED: the page's sentences about the sheet say 'public offices'. (4) THE SKOKIE SOURCES FOOTNOTE names all three exceptions, each date as read (North Shore Senior Center's, 18 December 2026; the Illinois Department of Public Health's complaint hotline hours, 19 December 2026; Elderwerks, on the day it is read again), and check-guides.js is re-pinned once for it. (5) Elderwerks' own pages are read again on the day of the re-cut; its two quotations and its number must match that day, and the section's 'Read on its own site on' date is that day. (6) Both check changes are named under 'Tests changed' in the review pull request and in the package, and the changed sentences are read by the independent reader before the cut. Nothing is pushed to #461's or #428's branch: the new branch starts at main. The supervising session closes #461 with a comment once the new pull request is merged; #428 is never merged.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "fix-pr:461",
+   "priority": 1,
+   "evidence": "22 Dec 2026 evening package cut (#467): test_who_to_call_pdf.py exit 1 on origin/claude/elderwerks-listing-recut-20261222 alone; main and the other five branches pass.",
+   "expected_tour_acquisition_value": "The listing the organisation asked for goes live in the package of 23 Dec, and it is told in its thread that day; it is the first organisation in the placement field to engage.",
+   "executor": "worker (review pull request on main; the supervising session merges the package)",
+   "done_when": "A review pull request on current main carries the listing on the six pages with conditions (1) to (6), every suite passes on its tree (every tools/test_*.py included), and the changed sentences have been read by the independent reader.",
+   "status": "done",
+   "found_utc": "2026-12-22T23:23Z",
+   "blocked_reason": "DECIDED 2026-12-23T00:20Z by the supervising session: option (c), with the conditions in the task text. Earlier, 22 Dec 2026, 23:24Z (the worker's finding): the Evanston printable sheet is full (content about 1,085 to 1,101 px against 975 px of printable height with the Elderwerks row; main's sheet measures 976), so the PDF runs to 2 pages and fails test_who_to_call_pdf ('exactly one page') and check-guides.js ('a real one-page US Letter PDF'); the sheet's lead says 'Public offices that handle each situation'. #461 and #466 both re-pinned the same Skokie footnote assertion.",
+   "decision": {
+    "utc": "2026-12-23T00:20Z",
+    "by": "supervising session",
+    "choice": "c",
+    "why": "The sheet is a one-page list of public offices printed for older readers; a second page or smaller type would make it worse, and Elderwerks is not a public office. The organisation asked to be listed on the guide, which the six pages do. Narrowing the number comparison is acceptable only together with (2) and the added check, so that the page never promises on its sheet a number the sheet does not hold. It is a check change and is named under 'Tests changed'.",
+    "not_chosen": "(a) a second page; (b) smaller type across the sheet"
+   },
+   "result": "Review PR #469 against main (branch claude/elderwerks-listing-recut-20261223 from main d35d50f, commit 8acf2f0): the Elderwerks listing on six who-to-call pages with conditions (1)-(6): sheet unchanged (one page); Evanston sheet sentences say 'public offices'; test_who_to_call_pdf narrowed for numbers only in 'Help choosing senior housing' plus one added 'public offices' check; Skokie footnote names three exceptions and check-guides.js re-pinned once; Elderwerks pages read again 22 Dec (Chicago), number and both quotations match. Both test changes under 'Tests changed'. test.js 838/838, check-guides.js 11283/0, simple_first 381/381, all 10 tools/test_*.py pass. Reader: publish-ready (ACQ-1545). Found: Niles Township pages answer a bot check, so 16 older quotations on four pages could not be re-read; listed in ops/operator/walled-sites.md.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#469"
+   },
+   "lesson": "When a printable sheet is a fixed-scope list, scope the page's sentences about it rather than widen the sheet.",
+   "done_utc": "2026-12-23T00:46Z"
   }
  ],
  "blocked": [],
@@ -40399,7 +40412,7 @@
   "picked": "none",
   "why": "Worked: seekers lab look (news 19-23 Dec, empty); stopped: no-worthwhile-work; resume: 23 Dec 12:00Z window, #465-#467 live, new Search Console read"
  },
- "last_verified_action": "ACQ-1543 done 2026-12-23T00:44Z: Review PR #468 against main (branch claude/caregiver-groups-confirm-first-20261223, commit 4f107ad): the short answer now says the Association lists the third-…",
+ "last_verified_action": "ACQ-1542 done 2026-12-23T00:46Z: Review PR #469 against main (branch claude/elderwerks-listing-recut-20261223 from main d35d50f, commit 8acf2f0): the Elderwerks listing on six who-to-call page…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -41474,19 +41487,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdkfVJFMBTxKNSWNkd",
-   "utc": "2026-12-23T00:45Z",
+   "utc": "2026-12-23T00:46Z",
    "since_utc": "2026-12-23T00:27Z",
    "stock_ready_start": 93,
    "productive_min": 0,
    "deliverables": [
     "verification:ops/reviews/live/caregiver-support-groups-evanston.md",
-    "pr:#468"
+    "pr:#468",
+    "verification:ops/reviews/live/who-to-call-elderwerks-20261223.md",
+    "pr:#469"
    ],
    "time_s": {
-    "tasks": 1072,
+    "tasks": 1141,
     "planning": 49
    },
-   "mark_utc": "2026-12-23T00:45:41Z",
+   "mark_utc": "2026-12-23T00:46:50Z",
    "current": {
     "what": "plan:distribution",
     "since_utc": "2026-12-23T00:45Z"
@@ -52612,9 +52627,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     307
+     307,
+     469
     ],
-    "owner_open": 10,
+    "owner_open": 11,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-22T22:15Z",
     "last_plan_result": "22 Dec 22:13Z: crawl of the live site: 143 sitemap URLs all 200, 19 further internal links/assets all 200; on a clone of main check-guides.js 11125/11125, test.js 838/838, check-mobile-nav exit 0. Outbound links of the five town pages merged today (#460): 46 links, only non-200s are font preconnect…",

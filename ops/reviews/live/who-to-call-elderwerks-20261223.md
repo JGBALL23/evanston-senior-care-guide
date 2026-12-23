@@ -48,3 +48,4 @@ None.
 
 Quotations checked: 12 (2 distinct quotations on each of 6 pages). Claims scope-checked: 75 (rows Q1-Q2 and C1-C9 on each of 6 pages, 6 footnotes, E1, E2, L). Scope defects: 0. Corrections required: 0.
 Verdict: publish-ready
+Reader: agent in cse_014eaiSdkfVJFMBTxKNSWNkd
