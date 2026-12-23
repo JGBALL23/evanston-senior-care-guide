@@ -40402,6 +40402,32 @@
    },
    "lesson": "When a printable sheet is a fixed-scope list, scope the page's sentences about it rather than widen the sheet.",
    "done_utc": "2026-12-23T00:46Z"
+  },
+  {
+   "id": "ACQ-1546",
+   "task": "Accuracy audit of the live guide illinois-nursing-home-preadmission-screening (227 impressions, position 10.7 in the 16 Dec payload; last audited 4 Dec)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:illinois-nursing-home-preadmission-screening:20261223",
+   "priority": 2,
+   "evidence": "Search Console read in the 22 Dec fire payload (16 Nov-13 Dec): /guides/illinois-nursing-home-preadmission-screening/ 227 impressions, 1 click, position 10.7, the best-placed guide with demand; ops/reviews/live/illinois-nursing-home-preadmission-screening.md last verified 2026-12-04.",
+   "expected_tour_acquisition_value": "The guide families find most readily stays correct; a wrong screening rule would cost trust where the site is most visible.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet ops/reviews/live/illinois-nursing-home-preadmission-screening.md updated with 'Verdict: holds' or each correction with its source sentence",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-23T00:50Z",
+   "result": "Accuracy audit of illinois-nursing-home-preadmission-screening on main d35d50f: quotecheck 10/10 FOUND, 4 cited pages read; the 2025 HFS notice (turnaround 24h/24h, Level I under 2 hours, Level II delay under 72 hours, DON 29, Level I no exceptions, DON exceptions out of state and emergencies) and HFS 3191 (Medicaid precondition, right to remain while able to pay, 1 July 1996 residents, hospital social service) re-read 23 Dec: every claim same scope. Verdict: holds. No correction, no PR.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/illinois-nursing-home-preadmission-screening.md"
+   },
+   "done_utc": "2026-12-23T00:51Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -40412,7 +40438,7 @@
   "picked": "none",
   "why": "Worked: seekers lab look (news 19-23 Dec, empty); stopped: no-worthwhile-work; resume: 23 Dec 12:00Z window, #465-#467 live, new Search Console read"
  },
- "last_verified_action": "ACQ-1542 done 2026-12-23T00:46Z: Review PR #469 against main (branch claude/elderwerks-listing-recut-20261223 from main d35d50f, commit 8acf2f0): the Elderwerks listing on six who-to-call page…",
+ "last_verified_action": "ACQ-1546 done 2026-12-23T00:51Z: Accuracy audit of illinois-nursing-home-preadmission-screening on main d35d50f: quotecheck 10/10 FOUND, 4 cited pages read; the 2025 HFS notice (turnaround 24h…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -41487,22 +41513,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdkfVJFMBTxKNSWNkd",
-   "utc": "2026-12-23T00:49Z",
+   "utc": "2026-12-23T00:51Z",
    "since_utc": "2026-12-23T00:27Z",
    "stock_ready_start": 93,
-   "productive_min": 3,
+   "productive_min": 4,
    "deliverables": [
     "verification:ops/reviews/live/caregiver-support-groups-evanston.md",
     "pr:#468",
     "verification:ops/reviews/live/who-to-call-elderwerks-20261223.md",
-    "pr:#469"
+    "pr:#469",
+    "audit:ops/reviews/live/illinois-nursing-home-preadmission-screening.md"
    ],
    "time_s": {
-    "tasks": 1141,
+    "tasks": 1220,
     "planning": 133,
     "lab: nothing found": 89
    },
-   "mark_utc": "2026-12-23T00:49:43Z"
+   "mark_utc": "2026-12-23T00:51:02Z"
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"

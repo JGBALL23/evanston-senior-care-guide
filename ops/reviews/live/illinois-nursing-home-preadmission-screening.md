@@ -119,3 +119,25 @@ Corrections verified
 
 Reader: agent in cse_014eaiScTZ5XXpMqkfkYmgyp
 Corrections verified: 2026-12-04, independent reader agent (cse_014eaiScTZ5XXpMqkfkYmgyp), commit 6c53eca; PR #173.
+
+## Accuracy audit 2026-12-23 (ESCG worker ACQ-1546, session cse_014eaiSdkfVJFMBTxKNSWNkd; main d35d50f)
+
+Why now: 227 impressions at position 10.7 in the Search Console read carried by the 22 Dec fire payload (16 Nov-13 Dec), the best-placed guide with demand; last audited 4 Dec. Quotation checker: 10 quotations, 10 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 4 cited pages, 0 unreadable. Sources re-read today with curl: HFS provider notice of 14 Feb 2025 (prn250214b), HFS brochure HFS 3191.
+
+| Guide's claim | Guide's scope | Source's scope (heading) | Result |
+|---|---|---|---|
+| Hospitals request a DON in APRO at least 24 hours before discharge; CCUs complete the DON/Screen within 24 hours | in-state applicants to a Medicaid-certified NF | 2025 notice, "Nursing Facility (NF) Applicant", "Applies to all in-state applicants seeking entry into a Medicaid certified NF", Turnaround Time | same |
+| Level I result typically under two hours; when a Level II is needed the admission waits, typically under 72 hours | same | same, Turnaround Time: "If the screen identifies a Level II PASRR assessment is needed, NF admission must be delayed until the Level II outcome is received, typically < 72 hrs." | same |
+| DON score of 29 or greater needed | same | same: "A DON score of 29 or greater is needed." | same |
+| No exceptions to the Level I PASRR; DON exceptions limited to admissions from out of state and certain emergencies | applicants to a Medicaid-certified NF | 2025 notice, PASRR and DON paragraphs (Title 89 IL Adm Code 140.642(c)) | same |
+| Out-of-state parent still needs the Level I screen | out-of-state applicant to an Illinois Medicaid-certified NF | 2017 notice (all applicants to Medicaid-certified NFs; all persons 18+ seeking admission), not the 2025 in-state table | same (sourced to the 2017 notice) |
+| Cooperation with scheduling and documents speeds the turnaround | everyone screened | 2025 notice, "Preadmission Screening and Evaluations Required by Setting" | same |
+| Screening must show need or the state will not pay | someone applying for Medicaid on admission | HFS 3191 | same |
+| Right to enter or remain while able to pay, even if the state finds community living safe | private pay or Medicaid-eligible | HFS 3191: "you have the right to enter or remain in the nursing home as long as you are able to pay for your care or you are eligible for medical assistance" | same |
+| Current residents who entered on or after 1 July 1996: HFS does a special needs screening | resident applying for medical benefits | HFS 3191: "entered the facility on or after July 1, 1996" | same |
+| In hospital: ask the nurse for the social service department, who arranges the screening | parent in hospital | HFS 3191, "If you are now in a hospital" | same |
+
+Required corrections: none. Links: unchanged since the 4 Dec audit; every internal link resolves on main (build passes check-guides.js).
+
+Quotations checked: 10. Claims scope-checked: 10. Scope defects: 0. Corrections required: 0.
+Verdict: holds
