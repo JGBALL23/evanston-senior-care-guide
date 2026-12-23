@@ -172,6 +172,14 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    "win_police": ('Village of Winnetka \u2014 Police Department',
+                   'https://www.villageofwinnetka.org/198/Police'),
+    "win_faq": ('Village of Winnetka \u2014 Frequently Asked Questions (Police and Fire)',
+                'https://www.villageofwinnetka.org/FAQ.aspx'),
+    "win_walkin": ('Village of Winnetka \u2014 Fire Department Walk-In Services',
+                   'https://www.villageofwinnetka.org/422/Walk-In-Services'),
+    "win_meds": ('Village of Winnetka \u2014 Expired/Unused Medications',
+                 'https://www.villageofwinnetka.org/424/ExpiredUnused-Medications'),
     # Memory care in Evanston landing page, read 2026-12-22.
     "medicare_nh_choosing_page": ('Medicare.gov \u2014 How do I choose a nursing home?',
                                   'https://www.medicare.gov/providers-services/original-medicare/nursing-homes/choosing'),
@@ -777,6 +785,30 @@ SRC = {
                         'https://hfs.illinois.gov/medicalclients/managedcare.html'),
     "hfs_fed_changes_retro": ('Illinois HFS — How will Federal changes impact Medicaid? (FAQ: When will H.R.1 changes begin impacting Medicaid members?)',
                               'https://hfs.illinois.gov/info/fedresctr/faqshowwillfedchimpactmedicaid.html'),
+    # 23 Dec 2026 (ESCG worker, cse_014eaiScZBAKQt2VJP64QuXT): IDHS manual pages
+    # for the 2026 prepaid burial cap and the state funeral and burial benefit.
+    "idhs_pm_prepaid_burial": ('IDHS \u2014 PM 07-02-08-c: Irrevocable Prepaid Burial Contract',
+                               'https://www.dhs.state.il.us/page.aspx?item=14914'),
+    "idhs_mr_2604_burial_limit": ('IDHS \u2014 MR #26.04 2026 Irrevocable Prepaid Burial Limit Increase',
+                                  'https://www.dhs.state.il.us/page.aspx?item=174667'),
+    "idhs_pm_burial_life_ins": ('IDHS \u2014 PM 07-02-08-d: Prepaid Burial Contract Funded by Life Insurance',
+                                'https://www.dhs.state.il.us/page.aspx?item=14917'),
+    "idhs_pm_burial_existing_policy": ('IDHS \u2014 PM 07-02-08-f: Existing Life Insurance Irrevocably Assigned to a Funeral Home to Fund an Irrevocable Prepaid Burial Contract',
+                                       'https://www.dhs.state.il.us/page.aspx?item=155220'),
+    "idhs_pm_funeral_time": ('IDHS \u2014 PM 22-06-08: Time Limits for Submitting Claims',
+                             'https://www.dhs.state.il.us/page.aspx?item=18671'),
+    "idhs_pm_funeral_questions": ('IDHS \u2014 PM 22-06-09: Payment Questions',
+                                  'https://www.dhs.state.il.us/page.aspx?item=18673'),
+    "idhs_pm_funeral_claims": ('IDHS \u2014 PM 22-06-07: Payment of Claims',
+                               'https://www.dhs.state.il.us/page.aspx?item=18669'),
+    "idhs_pm_funeral_overview": ('IDHS \u2014 PM 22-06-00: Funerals and Burials',
+                                 'https://www.dhs.state.il.us/page.aspx?item=18645'),
+    "idhs_pm_funeral_who": ('IDHS \u2014 PM 22-06-01: Who Qualifies (Funerals and Burials)',
+                            'https://www.dhs.state.il.us/page.aspx?item=18647'),
+    "idhs_pm_funeral_rates": ('IDHS \u2014 PM 22-06-02: Rates (Funerals and Burials)',
+                              'https://www.dhs.state.il.us/page.aspx?item=18649'),
+    "idhs_pm_funeral_other": ('IDHS \u2014 PM 22-06-06: Payment Sources Other Than the Department',
+                              'https://www.dhs.state.il.us/page.aspx?item=18667'),
     "hfs_fed_changes_medicare": ('Illinois HFS — How will Federal changes impact Medicaid? (FAQ: Does this new law affect Medicare?)',
                                  'https://hfs.illinois.gov/info/fedresctr/faqshowwillfedchimpactmedicaid.html'),
     "hfs_mmai_end": ('Illinois HFS — Medicare Medicaid Alignment Initiative (MMAI) End Date',
@@ -1294,6 +1326,18 @@ SRC = {
     # contacts and respite eligibility only (owner's yes of 15 Dec 2026).
     "nssc_caregiver": ('North Shore Senior Center \u2014 Caregiver Support',
                        'https://www.nssc.org/programs/caregiver-support/'),
+    # 19 Dec 2026 (ESCG worker ACQ-1393; re-cut on main 22 Dec 2026, ACQ-1521): Elderwerks Educational Services'
+    # own pages, cited for its own service, funding statement, network and
+    # contact only (owner's source rule of 15 Dec 2026). It asked to be
+    # listed on 19 Dec 2026; nothing was asked or offered in return.
+    "elderwerks_about": ('Elderwerks Educational Services \u2014 About Us',
+                         'https://www.elderwerks.org/about/default.aspx'),
+    "elderwerks_home": ('Elderwerks Educational Services \u2014 Home',
+                        'https://www.elderwerks.org/default.aspx'),
+    "elderwerks_network": ('Elderwerks Educational Services \u2014 Promote Your Community',
+                           'https://www.elderwerks.org/list.aspx'),
+    "elderwerks_contact": ('Elderwerks Educational Services \u2014 Contact Us',
+                           'https://www.elderwerks.org/contact.aspx'),
     # Who to call in Evanston, additions of 2026-12-03 (ESCG worker, ACQ-418).
     "evanston_emergency_assistance": ('City of Evanston — Emergency Assistance',
                                       'https://www.cityofevanston.org/departments/health_human_services/human_services/emergency_assistance.php'),
@@ -1964,6 +2008,10 @@ TOUR_CHECKLIST = (
 # or an office that wants the numbers on paper. Built by
 # tools/who_to_call_sheet.mjs; tools/test_who_to_call_pdf.py checks that
 # every number on it is one this guide prints. No email, no sign-up.
+# 22 Dec 2026 (ESCG worker ACQ-1542, decision (c) of the supervising session on
+# #461): the sheet stays one page and a list of public offices; the sentences
+# that describe it say "public offices", because the guide's "Help choosing
+# senior housing" section (a not-for-profit, not a public office) is not on it.
 WHO_TO_CALL_SHEET = (
     '<p class="dl-cta"><a class="dl-link" '
     'href="/downloads/evanston-who-to-call.pdf" '
@@ -1972,8 +2020,8 @@ WHO_TO_CALL_SHEET = (
     'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
     'stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/>'
     '<path d="M5 20h14"/></svg>Print these numbers on one page</a>'
-    '<span class="dl-cta__note">A one-page PDF of the offices and numbers '
-    'above, with their sources. No email or sign-up.</span></p>')
+    '<span class="dl-cta__note">A one-page PDF of the public offices and '
+    'numbers above, with their sources. No email or sign-up.</span></p>')
 
 # The one-page printable of the holiday-visit guide (project PJ15, step 3,
 # 12 Dec 2026): the same quiet download link as the who-to-call sheet, for a
@@ -3881,8 +3929,17 @@ GUIDES = [
                 "<li>The estate is worth <strong>$25,000 or less</strong></li>"
                 "<li>Selling the property would <strong>cost more than it is "
                 "worth</strong></li>"
-                "<li>Recovery would cause the heirs <strong>undue hardship</strong></li>"
                 "</ul>",
+                # 23 Dec 2026 (ESCG worker ACQ-1547, accuracy audit): undue hardship was in
+                # the list above, under "without anyone having to ask"; HFS's guide says the
+                # state "will not grant a hardship request unless the person's heirs ask for
+                # it and provide the requested proof", so it moves here, with its deadline.
+                "<p>HFS names one more case, <strong>undue hardship</strong> for the "
+                "heirs, but that one is not automatic: its guide says the state "
+                "&ldquo;will not grant a hardship request unless the person&rsquo;s "
+                "heirs ask for it and provide the requested proof of the "
+                "hardship&rdquo;, and the request has a 60-day deadline, explained "
+                "below.</p>",
                 "<p>On top of that list, a separate rule protects part of "
                 "<em>every</em> estate, regardless of who survives. For deaths on or "
                 "after <strong>1 July 2022</strong>, HFS will not collect against the "
@@ -11947,7 +12004,9 @@ GUIDES = [
         "slug": "evanston-who-to-call",
         "bridge": ("Knowing whom to call is not the same as knowing what kind "
                    "of help your parent needs."),
-        "figures_except": "the Illinois Department of Public Health&rsquo;s complaint hotline hours, read on 19 December 2026",
+        # 22 Dec 2026 (ACQ-1542, re-cut of #461 on main d35d50f): Elderwerks' line, read that day, joined with "and".
+        "figures_except": ("the Illinois Department of Public Health&rsquo;s complaint hotline hours, read on 19 December 2026, "
+                           "and Elderwerks Educational Services&rsquo;, read on 22 December 2026"),
         "reviewed": "2026-12-15",
         "listed": "2026-11-29",
         "title": "Who to Call in Evanston When a Parent Needs Help",
@@ -11970,7 +12029,7 @@ GUIDES = [
                    "Health&rsquo;s Nursing Home Complaint Hotline is "
                    "1-800-252-4343, and the City&rsquo;s long-term care ombudsman "
                    "for an Evanston nursing home is 847-448-8696. These numbers "
-                   "and the others below are on a "
+                   "and the public offices&rsquo; numbers below are on a "
                    "<a href=\"/downloads/evanston-who-to-call.pdf\">one-page "
                    "printable sheet</a>."),
         "sources": srcs("idph_ccr", "idph_ccr_form", "progresscil_home", "progresscil_services", "progresscil_faq",
@@ -11983,7 +12042,9 @@ GUIDES = [
                         "evanston_premise_alert",
                         "evanston_senior_social_services",
                         "evanston_snow_shoveling",
-                        "evanston_housing_rehab", "idoa_language", "nssc_caregiver"),
+                        "evanston_housing_rehab", "idoa_language", "nssc_caregiver",
+                        "elderwerks_about", "elderwerks_home", "elderwerks_network",
+                        "elderwerks_contact"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>City of Evanston Senior Services.</strong> The "
@@ -12228,6 +12289,20 @@ GUIDES = [
                 '<a href="/guides/illinois-memory-care-assisted-living/">what '
                 "Illinois requires of memory care in assisted living</a> explains "
                 "the state rules.</p>"
+            ]),
+            ("Help choosing senior housing", [
+                "<p><strong>Elderwerks Educational Services</strong>, a "
+                "not-for-profit in Palatine, gives older adults and their "
+                "families free guidance on senior housing, care and benefits: "
+                '<a href="tel:+18554620100">855-462-0100</a>. Its advisors use '
+                "a parent&rsquo;s care needs, budget and preferred location to "
+                "suggest senior living communities or help at home, and its site "
+                "says an advisor &ldquo;will meet you onsite to tour the "
+                "community with you&rdquo;. It says its help is free to families "
+                "&ldquo;because we are funded by Grants, donations, fundraising, "
+                "and the communities in our network&rdquo;; communities join "
+                "that network to be added to its senior housing referral "
+                "database. Read on its own site on 22 December 2026.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>These offices answer the first questions. The slower one, "
@@ -20186,7 +20261,7 @@ GUIDES = [
         "bridge": ("Settling the funeral money is one part of a Medicaid "
                    "application; the larger question is what kind of care your "
                    "parent needs now and where it is best given."),
-        "reviewed": "2026-12-15",
+        "reviewed": "2026-12-23",
         "listed": "2026-12-12",
         "title": "Prepaying a Parent's Funeral Before Illinois Medicaid",
         "h1": "Can we prepay a parent&rsquo;s funeral before Illinois Medicaid pays for long-term care?",
@@ -20203,14 +20278,25 @@ GUIDES = [
                    "insurance policy; either kind must name the State as the "
                    "remainder beneficiary, up to the amount of medical assistance "
                    "paid, and list the goods and services and their price. "
-                   "HFS&rsquo;s page gives the 2012 rule, not today&rsquo;s, so ask "
-                   "the caseworker at the local Department of Human Services office "
-                   "handling the application for the cap and the life-insurance "
-                   "conditions in use now. If the contract is bought during the three months "
+                   "The Illinois Department of Human Services (IDHS), which takes "
+                   "the application, puts the cap on an irrevocable prepaid burial "
+                   "contract at $8,434 for Aid to the Aged, Blind or Disabled (AABD) "
+                   "decisions from 1 January 2026, adjusts it each year, and applies "
+                   "the same cap to a contract funded by assigning an existing life "
+                   "insurance policy to a funeral home; a contract funded by a policy "
+                   "bought with the contract is not counted once the insurance company "
+                   "acknowledges the irrevocable assignment, up to the benefit set aside "
+                   "for the funeral goods and services the contract lists, and any "
+                   "amount not specified in the contract is treated as a transfer for "
+                   "less than fair market value. "
+                   "If the contract is bought during the three months "
                    "before the application (two for an application made from 1 January "
                    "2027), HFS counts it as exempt only from the month it was bought."),
         "sources": srcs("hfs_ltc_rule_changes", "hfs_ltss_ltc", "hfs_3195_form", "hfs_estate_guide",
-                        "hfs_fed_changes_retro"),
+                        "hfs_fed_changes_retro", "idhs_pm_prepaid_burial", "idhs_mr_2604_burial_limit",
+                        "idhs_pm_burial_life_ins", "idhs_pm_burial_existing_policy",
+                        "idhs_pm_funeral_time", "idhs_pm_funeral_questions", "idhs_pm_funeral_claims",
+                        "idhs_pm_funeral_overview", "idhs_pm_funeral_who", "idhs_pm_funeral_rates", "idhs_pm_funeral_other"),
         "body": [
             ("What HFS says about prepaid funeral and burial contracts", [
                 "<p>HFS keeps a page listing the changes it made to its rules "
@@ -20239,16 +20325,38 @@ GUIDES = [
                 "$10,000 that covered contracts funded with cash or with life "
                 "insurance alike.</p>",
                 "<p>Treat the $5874 cap and the life-insurance sentence as the "
-                "2012 rule, not as today&rsquo;s figures: the amount and conditions "
-                "in use now are not on the pages this guide cites, so it does "
-                "not state them. The page also describes irrevocable contracts "
+                "2012 rule, not as today&rsquo;s figures. The cap has risen since: "
+                "the IDHS policy manual, which caseworkers apply, now says "
+                "&ldquo;Exempt $8,434 of an irrevocable prepaid burial "
+                "contract.&rdquo; and &ldquo;This exemption amount is adjusted "
+                "annually for any increase in the Consumer Price Index for All "
+                "Urban Consumers(CPI-U).&rdquo; An IDHS release of 2026 says: "
+                "&ldquo;The exemption is increased from $8,212 to $8,434 effective "
+                "01/01/2026.&rdquo; The same manual page adds: &ldquo;In addition to "
+                "the $8,434 prepaid burial limit for an irrevocable contract, also "
+                "exempt all amounts designated for burial space, regardless of "
+                "value&rdquo;. The page also describes irrevocable contracts "
                 "only and says nothing about a contract that can still be "
                 "cancelled. HFS&rsquo;s long-term care page says: &ldquo;Applicants "
                 "apply through the local DHS Family Community Resource Center "
                 "(FCRC).&rdquo; Before your parent signs, ask the caseworker there "
-                "what cap applies this year, what conditions apply to a life "
-                "insurance policy assigned to a funeral home, and how a contract "
-                "that can be cancelled would be counted.</p>",
+                "how a contract that can still be cancelled would be counted.</p>",
+                "<p>IDHS&rsquo;s manual also covers contracts funded with life "
+                "insurance. For a policy bought with the contract it says: "
+                "&ldquo;Disregard a prepaid burial contract funded by a life "
+                "insurance policy when ownership of the insurance policy has been "
+                "irrevocably assigned.&rdquo; and &ldquo;If the irrevocable assignment "
+                "is not acknowledged by the life insurance company, treat the policy "
+                "as the customer&rsquo;s policy.&rdquo; For a policy your parent "
+                "already owns, it says that &ldquo;an individual can irrevocably "
+                "assign an existing life insurance policy to a funeral home/funeral "
+                "director to fund an irrevocable prepaid burial contract.&rdquo; and "
+                "applies the same cap: &ldquo;Exempt $8,434 of an irrevocable prepaid "
+                "burial contract.&rdquo; For any contract it adds: &ldquo;Treat any "
+                "amount not specified in the contract as a transfer for less than "
+                "fair market value.&rdquo; and, for what is left above the cap and the "
+                "burial space: &ldquo;Apply any remaining amount to the customer&rsquo;s "
+                "resource limit.&rdquo;</p>",
             ]),
             ("Why the month you buy it matters", [
                 "<p>HFS also decides eligibility for the three months before the "
@@ -20295,6 +20403,66 @@ GUIDES = [
                 "Using life insurance to pay for assisted living</a> covers the "
                 "other things a family can do with a policy.</p>",
             ]),
+            ("If there is no prepaid funeral: the state&rsquo;s funeral and burial payment", [
+                "<p>IDHS also pays toward a funeral when the person who died had "
+                "almost nothing to pay with. Its manual says: &ldquo;The Department "
+                "pays funeral and burial expenses when a client&rsquo;s resources and "
+                "all other sources of payment are less than the standard payment "
+                "rate.&rdquo; The people it covers include those who receive "
+                "&ldquo;AABD Medical&rdquo;, Medicaid for people who are aged, blind or "
+                "disabled, and it adds: &ldquo;This "
+                "includes any period of zero grant status and unmet spenddown "
+                "status.&rdquo; It also says: &ldquo;Funeral and burial is not a "
+                "covered service under the ACA Adult group.&rdquo;</p>",
+                "<p>The amounts are small. The manual&rsquo;s table of rates lists "
+                "$1,370 for a funeral and $686 for a burial for a death from 1 April "
+                "2020, and says: &ldquo;The rate includes fees for cremation.&rdquo; "
+                "Other money is subtracted first, with one exception: the manual names, among others, "
+                "&ldquo;proceeds of life insurance on the deceased, payable to or "
+                "received by the person who agreed to pay&rdquo; and &ldquo;any equity "
+                "of the deceased in real or personal property, such as a car&rdquo;, "
+                "and says that when the money from other sources &ldquo;equals or "
+                "exceeds the Department&rsquo;s maximum amount, the Department does "
+                "not pay&rdquo;; it does not subtract a payment made after the death "
+                "by a relative or other party who is not legally responsible for the "
+                "deceased when it goes to the casket, urn or vault, or up to $2,000 "
+                "to services or goods the state&rsquo;s payment does not require. A "
+                "small life insurance policy paid to the person arranging the "
+                "funeral, or your parent&rsquo;s equity in an old car, can therefore "
+                "mean no state payment at all; a prepaid funeral plan is subtracted "
+                "too, except a prepaid casket, vault, or grave opening and closing, "
+                "so the state payment is no substitute for settling a prepaid "
+                "contract while your parent can still sign it.</p>",
+                "<p>The same page says: &ldquo;A legally responsible relative is "
+                "expected to pay funeral and burial expenses unless financially "
+                "unable to do so.&rdquo; and &ldquo;Funds in a nursing home account "
+                "belonging to the deceased are not available for funeral and burial "
+                "claims.&rdquo; It adds: &ldquo;The central Funeral &amp; Burial Unit "
+                "determines if a legally responsible relative is able to pay funeral "
+                "and burial expenses.&rdquo; The page does not say who counts as a "
+                "legally responsible relative.</p>",
+                "<p>If your parent died without ever applying, the manual also covers "
+                "&ldquo;A deceased person who would have qualified for Assist, Moms "
+                "and Babies, or AABD Medical when they were alive if they had "
+                "applied.&rdquo; and says: &ldquo;Application has to be made within 3 "
+                "months after the calendar month of death.&rdquo; IDHS checks that an initial "
+                "claim came within 30 calendar days after the death; one sent after 30 "
+                "but up to 180 days &ldquo;should include a written statement by the "
+                "claimant explaining the cause for the delay&rdquo;, except when the "
+                "claimant was unable to pay within 30 days but provides proof of "
+                "payment within 180 days after the death, and a claim returned to be "
+                "completed or corrected has to be sent back within 90 calendar days. "
+                "The manual says: "
+                "&ldquo;Deny an initial claim not submitted within 180 days regardless "
+                "of the reason for the delay.&rdquo; For questions about a claim: "
+                "&ldquo;The Funeral and Burial Unit is responsible for processing "
+                "claims and responding to questions from the claimant.&rdquo; Unlike the "
+                "Medicaid application, the claim does not go through the local office: "
+                "&ldquo;Family Community Resource Centers no longer review funeral and "
+                "burial Vendor and Reimbursement claims. All claims are processed in the "
+                "Local Office of Transactions &amp; Support Services (LOTSS) by the "
+                "Funeral and Burial Unit.&rdquo;</p>",
+            ]),
             ("After your parent dies: the funeral is paid before the state", [
                 "<p>Illinois can claim money back from the estate of a person "
                 "Medicaid paid for. HFS&rsquo;s guide to estate recovery says: "
@@ -20316,10 +20484,15 @@ GUIDES = [
                 "does not cap, and which part is for the funeral itself?</li>"
                 "<li>In which month will the money be paid, and does the "
                 "Medicaid application ask for coverage of months before that?</li>"
-                "<li>What cap applies this year to a contract funded with cash, "
-                "and what conditions apply to one funded by assigning a life "
-                "insurance policy? Ask the caseworker at the local DHS Family "
-                "Community Resource Center.</li>"
+                "<li>Is $8,434, the 2026 cap, still the cap in the year the "
+                "application is decided (IDHS applied the 2026 figure to application "
+                "decisions and redeterminations from 1 January 2026), and if a life "
+                "insurance policy funds the contract, is it an existing policy "
+                "assigned to the funeral home, which IDHS caps at the same amount, or "
+                "one bought with the contract and irrevocably assigned, which IDHS "
+                "does not count once the insurer acknowledges the assignment, up to "
+                "the benefit for the goods and services the contract lists? Ask the caseworker at the local DHS Family "
+                "Community Resource Center to confirm both.</li>"
                 "</ul>",
                 "<p>Money given away rather than spent on something the rules "
                 "exempt is treated differently; <a href=\"/guides/illinois-medicaid-look-back-period/\">"
@@ -24334,10 +24507,12 @@ GUIDES = [
         # 18 Dec 2026 (ACQ-1328, per ops/reviews/live/skokie-who-to-call.md).
         # 19 Dec 2026 (ACQ-1375 via ACQ-1394): both exceptions joined with
         # "and", as the Supportive Living guide's footnote joins two; each date
-        # stays as read.
+        # stays as read. 22 Dec 2026 (ACQ-1542, re-cut of #461 on main d35d50f):
+        # Elderwerks' line, read that day, is the third.
         "figures_except": ("North Shore Senior Center&rsquo;s, read on 18 December 2026, "
-                           "and the Illinois Department of Public Health&rsquo;s "
-                           "complaint hotline hours, read on 19 December 2026"),
+                           "the Illinois Department of Public Health&rsquo;s "
+                           "complaint hotline hours, read on 19 December 2026, "
+                           "and Elderwerks Educational Services&rsquo;, read on 22 December 2026"),
         "title": "Who to Call in Skokie When a Parent Needs Help",
         "h1": "Who to call in Skokie when an older parent needs help",
         "desc": ("Public offices that help Skokie families with an older "
@@ -24371,7 +24546,9 @@ GUIDES = [
                         "niles_twp_faq", "niles_twp_legal", "niles_twp_pantry",
                         "idoa_helpline", "idoa_aps_program",
                         "idoa_abuse_reporting", "idoa_benefit_access",
-                        "idoa_ombudsman_regions", "nssc_caregiver"),
+                        "idoa_ombudsman_regions", "nssc_caregiver",
+                        "elderwerks_about", "elderwerks_home", "elderwerks_network",
+                        "elderwerks_contact"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>Village of Skokie Human Services.</strong> The "
@@ -24521,6 +24698,20 @@ GUIDES = [
                 "Office, 5255 Lincoln Avenue, Skokie; to book one, call "
                 '<a href="tel:+17735081000">773-508-1000</a>.</p>',
             ]),
+            ("Help choosing senior housing", [
+                "<p><strong>Elderwerks Educational Services</strong>, a "
+                "not-for-profit in Palatine, gives older adults and their "
+                "families free guidance on senior housing, care and benefits: "
+                '<a href="tel:+18554620100">855-462-0100</a>. Its advisors use '
+                "a parent&rsquo;s care needs, budget and preferred location to "
+                "suggest senior living communities or help at home, and its site "
+                "says an advisor &ldquo;will meet you onsite to tour the "
+                "community with you&rdquo;. It says its help is free to families "
+                "&ldquo;because we are funded by Grants, donations, fundraising, "
+                "and the communities in our network&rdquo;; communities join "
+                "that network to be added to its senior housing referral "
+                "database. Read on its own site on 22 December 2026.</p>",
+            ]),
             ("Where this fits with the rest of this site", [
                 "<p>These offices answer the first questions. The slower one, "
                 "what level of care your parent needs now, is what the free "
@@ -24554,7 +24745,9 @@ GUIDES = [
         "slug": "morton-grove-who-to-call",
         "bridge": ("Knowing which office answers the phone is one thing; knowing "
                    "how much help your parent now needs each day is another."),
-        "figures_except": "the Illinois Department of Public Health&rsquo;s complaint hotline hours, read on 19 December 2026",
+        # 22 Dec 2026 (ACQ-1542, re-cut of #461 on main d35d50f): Elderwerks' line, read that day, joined with "and".
+        "figures_except": ("the Illinois Department of Public Health&rsquo;s complaint hotline hours, read on 19 December 2026, "
+                           "and Elderwerks Educational Services&rsquo;, read on 22 December 2026"),
         "reviewed": "2026-12-17",
         "title": "Who to Call in Morton Grove When a Parent Needs Help",
         "h1": "Who to call in Morton Grove when an older parent needs help",
@@ -24586,7 +24779,9 @@ GUIDES = [
                         "niles_twp_pantry", "nssc_caregiver",
                         "idoa_helpline", "idoa_aps_program",
                         "idoa_abuse_reporting", "idph_ccr", "idph_ccr_form",
-                        "idoa_ombudsman_regions"),
+                        "idoa_ombudsman_regions",
+                        "elderwerks_about", "elderwerks_home", "elderwerks_network",
+                        "elderwerks_contact"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>Village of Morton Grove Family and Senior "
@@ -24714,6 +24909,20 @@ GUIDES = [
                 "Government Office, 5255 Lincoln Avenue, Skokie; to book one, "
                 'call <a href="tel:+17735081000">773-508-1000</a>.</p>',
             ]),
+            ("Help choosing senior housing", [
+                "<p><strong>Elderwerks Educational Services</strong>, a "
+                "not-for-profit in Palatine, gives older adults and their "
+                "families free guidance on senior housing, care and benefits: "
+                '<a href="tel:+18554620100">855-462-0100</a>. Its advisors use '
+                "a parent&rsquo;s care needs, budget and preferred location to "
+                "suggest senior living communities or help at home, and its site "
+                "says an advisor &ldquo;will meet you onsite to tour the "
+                "community with you&rdquo;. It says its help is free to families "
+                "&ldquo;because we are funded by Grants, donations, fundraising, "
+                "and the communities in our network&rdquo;; communities join "
+                "that network to be added to its senior housing referral "
+                "database. Read on its own site on 22 December 2026.</p>",
+            ]),
             ("Where this fits with the rest of this site", [
                 "<p>These offices answer the first questions. The slower one, "
                 "what level of care your parent needs now, is what the free "
@@ -24745,6 +24954,8 @@ GUIDES = [
         "slug": "wilmette-who-to-call",
         "bridge": ("These Wilmette and North Shore numbers tell you whom to call; "
                    "they cannot tell you how much daily help your parent needs now."),
+        # 22 Dec 2026 (ACQ-1521, re-cut of ACQ-1393): Elderwerks' line, read that day.
+        "figures_except": "Elderwerks Educational Services&rsquo;, read on 22 December 2026",
         "reviewed": "2026-12-18",
         "title": "Who to Call in Wilmette When a Parent Needs Help",
         "h1": "Who to call in Wilmette when an older parent needs help",
@@ -24775,7 +24986,9 @@ GUIDES = [
                         "nssc_how", "wil_senior_callin", "wil_social",
                         "wil_library_delivery",
                         "idoa_helpline", "idoa_aps_program",
-                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+                        "idoa_abuse_reporting", "idoa_ombudsman_regions",
+                        "elderwerks_about", "elderwerks_home", "elderwerks_network",
+                        "elderwerks_contact"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>North Shore Senior Center case management.</strong> "
@@ -24916,6 +25129,20 @@ GUIDES = [
                 "center in the past 12 months. Its Caregiver Support line is "
                 '<a href="tel:+18477846041">847-784-6041</a>, or '
                 "caregiversupport@nssc.org.</p>",
+            ]),
+            ("Help choosing senior housing", [
+                "<p><strong>Elderwerks Educational Services</strong>, a "
+                "not-for-profit in Palatine, gives older adults and their "
+                "families free guidance on senior housing, care and benefits: "
+                '<a href="tel:+18554620100">855-462-0100</a>. Its advisors use '
+                "a parent&rsquo;s care needs, budget and preferred location to "
+                "suggest senior living communities or help at home, and its site "
+                "says an advisor &ldquo;will meet you onsite to tour the "
+                "community with you&rdquo;. It says its help is free to families "
+                "&ldquo;because we are funded by Grants, donations, fundraising, "
+                "and the communities in our network&rdquo;; communities join "
+                "that network to be added to its senior housing referral "
+                "database. Read on its own site on 22 December 2026.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>These offices answer the first questions. The slower one, "
@@ -26717,6 +26944,8 @@ GUIDES = [
         "slug": "glenview-who-to-call",
         "bridge": ("A Glenview office can lend a walker or arrange a taxi coupon; "
                    "it cannot tell you how much daily help your parent now needs."),
+        # 22 Dec 2026 (ACQ-1521, re-cut of ACQ-1393): Elderwerks' line, read that day.
+        "figures_except": "Elderwerks Educational Services&rsquo;, read on 22 December 2026",
         "reviewed": "2026-12-19",
         "title": "Who to Call in Glenview When a Parent Needs Help",
         "h1": "Who to call in Glenview when an older parent needs help",
@@ -26755,7 +26984,9 @@ GUIDES = [
                         "nft_pantry", "maine_map", "maine_ga", "niles_twp_faq",
                         "niles_twp_social", "glpl_access",
                         "nssc_caregiver", "idoa_helpline", "idoa_aps_program",
-                        "idoa_abuse_reporting", "idph_ccr", "idph_ccr_form", "idoa_ombudsman_regions"),
+                        "idoa_abuse_reporting", "idph_ccr", "idph_ccr_form", "idoa_ombudsman_regions",
+                        "elderwerks_about", "elderwerks_home", "elderwerks_network",
+                        "elderwerks_contact"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>Village of Glenview Senior Services.</strong> The "
@@ -26917,6 +27148,20 @@ GUIDES = [
                 "Cook County households can apply with the rest of the households "
                 "from priority group 1.&rdquo; Its General Assistance line is "
                 '<a href="tel:+18472972510">847-297-2510</a>, extension 236.</p>',
+            ]),
+            ("Help choosing senior housing", [
+                "<p><strong>Elderwerks Educational Services</strong>, a "
+                "not-for-profit in Palatine, gives older adults and their "
+                "families free guidance on senior housing, care and benefits: "
+                '<a href="tel:+18554620100">855-462-0100</a>. Its advisors use '
+                "a parent&rsquo;s care needs, budget and preferred location to "
+                "suggest senior living communities or help at home, and its site "
+                "says an advisor &ldquo;will meet you onsite to tour the "
+                "community with you&rdquo;. It says its help is free to families "
+                "&ldquo;because we are funded by Grants, donations, fundraising, "
+                "and the communities in our network&rdquo;; communities join "
+                "that network to be added to its senior housing referral "
+                "database. Read on its own site on 22 December 2026.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>These offices answer the first questions. The slower one, "
@@ -27113,6 +27358,8 @@ GUIDES = [
         "slug": "lincolnwood-who-to-call",
         "bridge": ("The Village social worker can link your parent to services; "
                    "how much care your parent needs each day is a separate question."),
+        # 22 Dec 2026 (ACQ-1521, re-cut of ACQ-1393): Elderwerks' line, read that day.
+        "figures_except": "Elderwerks Educational Services&rsquo;, read on 22 December 2026",
         "reviewed": "2026-12-19",
         "title": "Who to Call in Lincolnwood When a Parent Needs Help",
         "h1": "Who to call in Lincolnwood when an older parent needs help",
@@ -27146,7 +27393,9 @@ GUIDES = [
                         "niles_twp_legal", "niles_twp_pantry", "nssc_caregiver",
                         "idoa_helpline", "idoa_aps_program",
                         "idoa_abuse_reporting", "idph_ccr", "idph_ccr_form",
-                        "idoa_ombudsman_regions"),
+                        "idoa_ombudsman_regions",
+                        "elderwerks_about", "elderwerks_home", "elderwerks_network",
+                        "elderwerks_contact"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>The Village of Lincolnwood&rsquo;s social "
@@ -27255,6 +27504,20 @@ GUIDES = [
                 "required, on Wednesdays from 1 to 5 p.m. at the Niles Township "
                 "Government Office, 5255 Lincoln Avenue, Skokie; to book one, "
                 'call <a href="tel:+17735081000">773-508-1000</a>.</p>',
+            ]),
+            ("Help choosing senior housing", [
+                "<p><strong>Elderwerks Educational Services</strong>, a "
+                "not-for-profit in Palatine, gives older adults and their "
+                "families free guidance on senior housing, care and benefits: "
+                '<a href="tel:+18554620100">855-462-0100</a>. Its advisors use '
+                "a parent&rsquo;s care needs, budget and preferred location to "
+                "suggest senior living communities or help at home, and its site "
+                "says an advisor &ldquo;will meet you onsite to tour the "
+                "community with you&rdquo;. It says its help is free to families "
+                "&ldquo;because we are funded by Grants, donations, fundraising, "
+                "and the communities in our network&rdquo;; communities join "
+                "that network to be added to its senior housing referral "
+                "database. Read on its own site on 22 December 2026.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>These offices answer the first questions. The slower one, "
@@ -29638,21 +29901,25 @@ GUIDES = [
         "title": "Caregiver Support Groups and Memory Caf&eacute;s Near Evanston, IL",
         "h1": "Caregiver support groups and memory caf&eacute;s in and near Evanston",
         "desc": ("Caregiver support in Evanston: the Alzheimer&rsquo;s "
-                 "Association&rsquo;s monthly group at the Main Library, two "
-                 "memory caf&eacute;s and the 24/7 Helpline."),
+                 "Association&rsquo;s monthly group at the Main Library "
+                 "(call first), two memory caf&eacute;s and the 24/7 Helpline."),
         "intent": "local / caregiver support",
-        "answer": ("<strong>In Evanston, a caregiver support group run by the "
-                   "Alzheimer&rsquo;s Association meets at the Main Library, 1703 "
-                   "Orrington Ave, on the third Tuesday of every month from 6:30 "
-                   "p.m.; it is free, and registration is preferred but not "
-                   "required.</strong> The Evanston Public Library&rsquo;s Virtual "
+        "answer": ("<strong>In Evanston, the Alzheimer&rsquo;s Association lists "
+                   "a caregiver support group at the Main Library, 1703 Orrington "
+                   "Ave, on the third Tuesday of every month from 6:30 p.m.; it is "
+                   "free, and registration is preferred but not required. Confirm "
+                   "the date, and whether it meets in person, on the "
+                   "Association&rsquo;s free Helpline, 800-272-3900, before a "
+                   "first visit: on 22 December 2026 the listing showed only one "
+                   "date, Tuesday, 20 April 2027, and the City says caregiver "
+                   "support groups are held virtually until further "
+                   "notice.</strong> The Evanston Public Library&rsquo;s Virtual "
                    "Memory Caf&eacute; meets online on Thursdays from 2:00 to 3:00 "
                    "p.m., for people with memory changes and their care partners "
                    "together, and the City of Evanston lists an in-person memory "
                    "caf&eacute;, OAsis, at the Robert Crown Community Center on "
-                   "the third Saturday of each month. For help at any hour, the "
-                   "Alzheimer&rsquo;s Association&rsquo;s free Helpline is "
-                   "800-272-3900, day or night."),
+                   "the third Saturday of each month. The Helpline answers at any "
+                   "hour, day or night."),
         "sources": srcs("alz_finder_epl_group", "epl_memory_cafe", "evanston_dementia",
                         "alz_helpline", "mesulam_groups", "idoa_caregiver",
                         "idoa_support_caregivers"),
@@ -29952,6 +30219,204 @@ GUIDES = [
                 "printed on each office&rsquo;s own page on 22 December 2026; "
                 "offices can change them, so the sources below link to each "
                 "page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
+    # Who to call in Winnetka, 22 Dec 2026 (ESCG worker play TOWN-PAGES,
+    # cse_014eaiSciTkjo8HcNsc3RXAZ), on the pattern of the Wilmette page.
+    # Sources read that day: the Village of Winnetka's Police page, its FAQ,
+    # the Fire Department's Walk-In Services, Expired/Unused Medications and
+    # Sharps Disposal pages, North Shore Senior Center's Support and
+    # Resources, Caregiver Support, Memory Care Programs and Adult Day
+    # Program pages and the Department on Aging pages the Wilmette page uses.
+    # The Village has no senior services page; New Trier Township's own site
+    # refused automated reading that day, so the township is not described.
+    # Offices and role numbers only; no person is named.
+    {
+        "slug": "winnetka-who-to-call",
+        "bridge": ("A list of Winnetka offices can point you to the right desk; "
+                   "it cannot say how much help your parent needs each day."),
+        "reviewed": "2026-12-22",
+        "title": "Who to Call in Winnetka When a Parent Needs Help",
+        "h1": "Who to call in Winnetka when an older parent needs help",
+        "desc": ("Public offices for Winnetka families with an older parent: "
+                 "the police social worker, the special-needs registry, North "
+                 "Shore Senior Center and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For most first questions about an older parent in "
+                   "Winnetka, start with North Shore Senior Center, "
+                   "847-784-6000, or the state&rsquo;s Senior HelpLine, "
+                   "1-800-252-8966.</strong> The center, at 161 Northfield Road "
+                   "in Northfield, has case managers for eligible people, after "
+                   "an assessment; that line is 847-784-6040. Inside the "
+                   "Village, the Winnetka Police Department&rsquo;s social "
+                   "worker gives &ldquo;resource and referral information&rdquo; "
+                   "to residents of all ages without charge, on 847-716-3440. "
+                   "For suspected abuse, neglect or exploitation of an older "
+                   "person living in the community, the statewide, 24-hour "
+                   "Adult Protective Services Hotline is 1-866-800-1409; for a "
+                   "parent in a nursing home, the state&rsquo;s line is the "
+                   "Illinois Department of Public Health&rsquo;s Nursing Home "
+                   "Complaint Hotline, 1-800-252-4343."),
+        "sources": srcs("nssc_support", "nssc_caregiver", "nssc_memory",
+                        "nssc_how", "win_police", "win_faq", "win_walkin",
+                        "win_meds", "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>North Shore Senior Center case management.</strong> "
+                "The center says: &ldquo;Our case managers can assist eligible "
+                "individuals with various facets of community support.&rdquo; "
+                "It lists applying for benefits, help in the home, "
+                "home-delivered meals and access to medical care among the "
+                "usual needs, and says the program &ldquo;requires an "
+                "assessment to determine an individual&rsquo;s needs before a "
+                "plan of care can be implemented.&rdquo; Call "
+                '<a href="tel:+18477846040">847-784-6040</a>. The center&rsquo;s '
+                'main line is <a href="tel:+18477846000">847-784-6000</a>, at '
+                "161 Northfield Road, Northfield. On the same page it says its "
+                "trained volunteers give free benefits counseling, including "
+                "the Senior Health Insurance Program (SHIP) for Medicare "
+                "questions.</p>",
+                "<p><strong>State-funded help at home.</strong> The center also "
+                "lists the state&rsquo;s Community Care Program, which it says "
+                "&ldquo;provides eligible older adults with comprehensive care "
+                "coordination&rdquo;, with help in the home. Among the "
+                "conditions its page lists are &ldquo;60 years old or "
+                "older&rdquo;, &ldquo;A resident of Illinois&rdquo; and "
+                "&ldquo;non-exempt assets of $17,500 or less&rdquo;, and an "
+                "assessed need for long-term care. The center adds that "
+                "&ldquo;CCP also may provide for adult day services&rdquo;; "
+                "call 847-784-6040.</p>",
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+                "<p><strong>The police social worker.</strong> The Village of "
+                "Winnetka says: &ldquo;The Winnetka Police Department employs a "
+                "social worker to provide short-term counseling services to "
+                "individuals, groups and families, as well as crisis "
+                "intervention, resource and referral information and community "
+                "education to Winnetka residents of all ages.&rdquo; It adds "
+                "&ldquo;Services are provided without charge.&rdquo; Call "
+                '<a href="tel:+18477163440">847-716-3440</a>. The Police '
+                "Department is at 410 Green Bay Road; its non-emergency number "
+                'is <a href="tel:+18475016034">847-501-6034</a>.</p>',
+            ]),
+            ("A parent with memory loss, or who lives alone", [
+                "<p><strong>The special-needs registry.</strong> The Village "
+                "says: &ldquo;Family members who may walk away or otherwise "
+                "become missing and are unable to provide identifying "
+                "information (e.g. persons with Alzheimer&rsquo;s, Autism, "
+                "Down&rsquo;s syndrome, stroke victims), can register with the "
+                "Winnetka Police Department to help assist their safe return "
+                "home.&rdquo; For more information it gives Records, "
+                '<a href="tel:+18475016034">847-501-6034</a>.</p>',
+                "<p><strong>Smoke detectors and life support at home.</strong> "
+                "The Village says the Winnetka Fire Department &ldquo;will assist "
+                "special-needs citizens with the installation of smoke "
+                "detectors&rdquo;; call "
+                '<a href="tel:+18475016029">847-501-6029</a>. The Village says '
+                "its Water and Electric Department &ldquo;will give priority to "
+                "restoring service to homes where life support equipment is in "
+                "use&rdquo;, and asks households to tell that department, "
+                '<a href="tel:+18477163558">847-716-3558</a>.</p>',
+                "<p><strong>Walk-in help at the fire station.</strong> The Fire "
+                "Department offers &ldquo;walk-in services at the fire station, "
+                "Monday through Friday from 8:30 AM to 5 PM&rdquo;, at 428 Green "
+                "Bay Road, among them a blood pressure check and the disposal "
+                "of expired or unused medication and of sharps. It says "
+                "&ldquo;There is no charge for any of these services.&rdquo; The "
+                "medication box &ldquo;cannot accept liquid or loose "
+                "medications.&rdquo; For liquid medication, the Village says "
+                "to &ldquo;check with your prescribing pharmacy&rdquo; for a "
+                "place that accepts it.</p>",
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>The Department on Aging says: &ldquo;To report suspected "
+                "abuse, neglect, exploitation of and self-neglect of an older "
+                "person, call the statewide, 24-hour Adult Protective Services "
+                'Hotline&rdquo;: <a href="tel:+18668001409">1-866-800-1409</a>. '
+                "On the same page it says APS covers &ldquo;adults age 60 or older, "
+                "and adults age 18-59 with disabilities living in the "
+                "community&rdquo;. For a parent who lives in a nursing facility, "
+                "the Department&rsquo;s Report Abuse page says to call the "
+                "Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and Family "
+                "Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. That page '
+                "names no separate line for a parent in assisted living; the "
+                "care-facility guide above covers where to report a problem "
+                "there. "
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in suburban Cook County, the Department&rsquo;s list of "
+                "regional Long-Term Care Ombudsman programs gives Legal Aid "
+                'Chicago, <a href="tel:+18884018200">(888) 401-8200</a>, for '
+                "&ldquo;Suburban Cook County (Except the City of Evanston)&rdquo;.</p>",
+            ]),
+            ("Rides, memory loss and a break for the caregiver", [
+                "<p><strong>Rides to the doctor or dentist.</strong> North Shore "
+                "Senior Center runs an Escorted Transportation Service. It says "
+                "&ldquo;There are no fees for this service&rdquo; and &ldquo;ETS "
+                "is open to residents of Northfield and New Trier "
+                "townships&rdquo;; Winnetka is in New Trier Township. The service "
+                "is for &ldquo;appointments scheduled between 9 a.m. and 3:30 "
+                "p.m.&rdquo;, Monday through Friday, and &ldquo;At least 7 days "
+                "advance notice is required.&rdquo; The center says "
+                "&ldquo;Lake Forest Hospital, Lutheran General Hospital, and "
+                "Northwestern Memorial Hospital&rdquo; are outside its service "
+                "area. Register on "
+                '<a href="tel:+18472426257">847-242-6257</a>; registered riders '
+                'request rides on <a href="tel:+18477846053">847-784-6053</a>. '
+                "The center says &ldquo;ETS drivers cannot accommodate "
+                "wheelchairs&rdquo; and that the service &ldquo;is intended for "
+                "the occasional appointment&rdquo;.</p>",
+                "<p><strong>Memory loss.</strong> The center&rsquo;s Memory "
+                "Caf&eacute; is &ldquo;a friendly, and supportive space for people "
+                "with memory loss and their care partners&rdquo;, and "
+                "&ldquo;meets on the second Monday of every month&rdquo;; to "
+                "register, the center gives caregiversupport@nssc.org or "
+                '<a href="tel:+18477846041">847-784-6041</a>. Its adult day '
+                "program for people with memory loss takes enrollment forms at "
+                "1779 Winnetka Road in Northfield; call "
+                '<a href="tel:+18472426250">847-242-6250</a>. Its page lists a '
+                "morning or afternoon at $100 a day and a full day at $150, and "
+                "says &ldquo;To secure a spot, a 1-month payment in advance is "
+                "required.&rdquo;</p>",
+                "<p><strong>A break for the family caregiver.</strong> The "
+                "center describes respite as in-home assistance, adult day "
+                "service for people living with memory loss, or a brief stay "
+                "in a nursing facility. Among its "
+                "conditions, the person cared for must &ldquo;reside in Evanston, or the townships of Maine, "
+                "New Trier, Niles, or Northfield&rdquo; and have had a "
+                "comprehensive care coordination assessment with the center in "
+                "the past 12 months. Its Caregiver Support line is "
+                '<a href="tel:+18477846041">847-784-6041</a>, or '
+                "caregiversupport@nssc.org.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices next door, see "
+                '<a href="/guides/wilmette-who-to-call/">who to call in '
+                'Wilmette</a> and <a href="/guides/glenview-who-to-call/">who to '
+                "call in Glenview</a>. Numbers and hours are as printed on each "
+                "office&rsquo;s own page on 22 December 2026; offices can change "
+                "them, so the sources below link to each page.</p>",
             ]),
         ],
         "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
@@ -30336,6 +30801,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # Winnetka who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
+    "winnetka-who-to-call": [
+        "wilmette-who-to-call",
+        "glenview-who-to-call",
+        "illinois-elder-abuse-reporting"],
     # Caregiver support groups near Evanston (ESCG worker ACQ-1399, 22 Dec 2026):
     # named from the caregiver-program guide (in place of the respite guide, still
     # named by three) and from the dementia-evaluation guide (in place of the
@@ -30445,7 +30915,7 @@ RELATED = {
     "glenview-who-to-call": [
         "morton-grove-who-to-call",
         "park-ridge-who-to-call",
-        "illinois-elder-abuse-reporting"],
+        "winnetka-who-to-call"],
     # 19 Dec 2026 (ESCG worker ACQ-1307): the Glenview page, next door,
     # replaces illinois-elder-abuse-reporting here (the build's RELATED check
     # confirms that guide keeps its inbound links).
@@ -30476,7 +30946,7 @@ RELATED = {
     # that guide keeps its inbound links).
     "wilmette-who-to-call": [
         "evanston-who-to-call",
-        "highland-park-who-to-call",
+        "winnetka-who-to-call",
         "illinois-elder-abuse-reporting"],
     "nursing-homes-evanston": [
         "does-medicare-pay-for-senior-care",
@@ -31747,6 +32217,11 @@ CARDS = {
         "Respite care in Evanston",
         "Where an Evanston family caregiver can get a break: the local "
         "Caregiver Resource Center, adult day, hospice and VA respite."),
+    "winnetka-who-to-call": (
+        "Getting oriented",
+        "Who to call in Winnetka when a parent needs help",
+        "The police social worker and special-needs registry, North Shore "
+        "Senior Center, the state Senior HelpLine and abuse reporting."),
     "wilmette-who-to-call": (
         "Getting oriented",
         "Who to call in Wilmette when a parent needs help",
