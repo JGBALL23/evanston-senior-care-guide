@@ -584,36 +584,6 @@
    }
   },
   {
-   "id": "ACQ-1543",
-   "task": "A CORRECTION FOUND IN THE PACKAGE REVIEW OF 22 DEC, EVENING (supervising session). caregiver-support-groups-evanston was merged with package #467 (23 Dec, 00:17Z). Its short answer states as settled that the Alzheimer's Association's group 'meets at the Main Library, 1703 Orrington Ave, on the third Tuesday of every month from 6:30 p.m.', while the page's own first section tells the reader to call the Helpline before a first visit, because the Association's finder showed one date only (Tuesday, 20 April 2027) and the City's page says caregiver support groups are held virtually until further notice. A reader who takes only the short answer, which is also what a search result shows, could go to the library on a third Tuesday and find no meeting. Bring the short answer in line with the first section: say that the Association's listing gives the third Tuesday at 6:30 p.m., and that the date is to be confirmed on the Helpline, 800-272-3900, before a first visit; it stays one short answer. Read the finder listing and the City's page again that day; if the listing then shows a nearer date, say what it shows. The description ('monthly group at the Main Library') is kept or adjusted to match.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "supervisor",
-   "key": "correct-caregiver-groups-short-answer-confirm-first-20261223",
-   "priority": 1,
-   "evidence": "The supervising session's own fetch of 23 Dec 2026, 00:11Z: communityresourcefinder.org/ResourceView/Index?id=3931986 prints 'This caregiver support group meets on the 3rd Tuesday of every month.' and one date, 'Tuesday, April 20, 2027', 6:30 PM - 7:30 PM, In Person; the City of Evanston's Dementia Friendly Evanston Resources page prints 'Caregiver support groups: All held virtually until further notice'. The page's first section carries the advice; its short answer does not.",
-   "expected_tour_acquisition_value": "A family that acts on the short answer alone is not sent to a meeting that may not be held; the local pages keep the trust the guide depends on.",
-   "executor": "worker (review pull request)",
-   "done_when": "A review pull request changes the short answer (and the description if needed) so that it carries the confirm-first advice, with both pages read again that day and the change read by the independent reader.",
-   "status": "ready",
-   "found_utc": "2026-12-23T00:21Z"
-  },
-  {
-   "id": "ACQ-1544",
-   "task": "Verify the corrections to caregiver-support-groups-evanston (commit 4f107ad on claude/caregiver-groups-confirm-first-20261223, ACQ-1543)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:caregiver-support-groups-evanston:4f107ad",
-   "priority": 1,
-   "evidence": "commit 4f107ad (ACQ-1543)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent in this session)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-23T00:41Z"
-  },
-  {
    "id": "ACQ-1545",
    "task": "Verify the corrections to the six who-to-call pages (commit 8acf2f0 on claude/elderwerks-listing-recut-20261223, ACQ-1542)",
    "workstream": "technical",
@@ -40376,6 +40346,49 @@
    ],
    "lesson": "Run every tools/test_*.py on each candidate head before merging: a re-cut that passes check-guides.js can still fail the printable-sheet test.",
    "done_utc": "2026-12-22T23:23Z"
+  },
+  {
+   "id": "ACQ-1544",
+   "task": "Verify the corrections to caregiver-support-groups-evanston (commit 4f107ad on claude/caregiver-groups-confirm-first-20261223, ACQ-1543)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:caregiver-support-groups-evanston:4f107ad",
+   "priority": 1,
+   "evidence": "commit 4f107ad (ACQ-1543)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent in this session)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-23T00:41Z",
+   "result": "Reader agent (fresh context) checked the sentences commit 4f107ad changed on caregiver-support-groups-evanston: quotecheck 21/21 FOUND, the listing, the City page and the Helpline page fetched again 23 Dec; each changed sentence same scope as its source. Packet ops/reviews/live/caregiver-support-groups-evanston.md ends 'Corrections verified'; Reader: agent in cse_014eaiSdkfVJFMBTxKNSWNkd.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/caregiver-support-groups-evanston.md"
+   },
+   "done_utc": "2026-12-23T00:44Z"
+  },
+  {
+   "id": "ACQ-1543",
+   "task": "A CORRECTION FOUND IN THE PACKAGE REVIEW OF 22 DEC, EVENING (supervising session). caregiver-support-groups-evanston was merged with package #467 (23 Dec, 00:17Z). Its short answer states as settled that the Alzheimer's Association's group 'meets at the Main Library, 1703 Orrington Ave, on the third Tuesday of every month from 6:30 p.m.', while the page's own first section tells the reader to call the Helpline before a first visit, because the Association's finder showed one date only (Tuesday, 20 April 2027) and the City's page says caregiver support groups are held virtually until further notice. A reader who takes only the short answer, which is also what a search result shows, could go to the library on a third Tuesday and find no meeting. Bring the short answer in line with the first section: say that the Association's listing gives the third Tuesday at 6:30 p.m., and that the date is to be confirmed on the Helpline, 800-272-3900, before a first visit; it stays one short answer. Read the finder listing and the City's page again that day; if the listing then shows a nearer date, say what it shows. The description ('monthly group at the Main Library') is kept or adjusted to match.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "supervisor",
+   "key": "correct-caregiver-groups-short-answer-confirm-first-20261223",
+   "priority": 1,
+   "evidence": "The supervising session's own fetch of 23 Dec 2026, 00:11Z: communityresourcefinder.org/ResourceView/Index?id=3931986 prints 'This caregiver support group meets on the 3rd Tuesday of every month.' and one date, 'Tuesday, April 20, 2027', 6:30 PM - 7:30 PM, In Person; the City of Evanston's Dementia Friendly Evanston Resources page prints 'Caregiver support groups: All held virtually until further notice'. The page's first section carries the advice; its short answer does not.",
+   "expected_tour_acquisition_value": "A family that acts on the short answer alone is not sent to a meeting that may not be held; the local pages keep the trust the guide depends on.",
+   "executor": "worker (review pull request)",
+   "done_when": "A review pull request changes the short answer (and the description if needed) so that it carries the confirm-first advice, with both pages read again that day and the change read by the independent reader.",
+   "status": "done",
+   "found_utc": "2026-12-23T00:21Z",
+   "result": "Review PR #468 against main (branch claude/caregiver-groups-confirm-first-20261223, commit 4f107ad): the short answer now says the Association lists the third-Tuesday 6:30 p.m. group and to confirm date and format on the Helpline 800-272-3900 before a first visit, because on 22 Dec the listing showed only Tuesday 20 April 2027 and the City says caregiver groups are virtual until further notice; description adds '(call first)'. Both sources read again 22 Dec (Chicago): unchanged. test.js 838/838, check-guides.js 11279/0, tools/test_*.py all pass, quotecheck 21/21. Independent reader: Corrections verified (ACQ-1544). No test changed.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#468"
+   },
+   "lesson": "A short answer is what a search result shows: a confirm-first caveat in the body must also be in the short answer.",
+   "done_utc": "2026-12-23T00:44Z"
   }
  ],
  "blocked": [],
@@ -40386,7 +40399,7 @@
   "picked": "none",
   "why": "Worked: seekers lab look (news 19-23 Dec, empty); stopped: no-worthwhile-work; resume: 23 Dec 12:00Z window, #465-#467 live, new Search Console read"
  },
- "last_verified_action": "ACQ-1541 done 2026-12-22T23:23Z: Package #467 cut on main cec82649 (head a0dcb205), holding #462, #463, #464, #465 and #466. #465 collided with #464 in build-guides.py only by adding entries a…",
+ "last_verified_action": "ACQ-1543 done 2026-12-23T00:44Z: Review PR #468 against main (branch claude/caregiver-groups-confirm-first-20261223, commit 4f107ad): the short answer now says the Association lists the third-…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -41461,13 +41474,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdkfVJFMBTxKNSWNkd",
-   "utc": "2026-12-23T00:42Z",
+   "utc": "2026-12-23T00:44Z",
    "since_utc": "2026-12-23T00:27Z",
    "stock_ready_start": 93,
-   "current": {
-    "what": "ACQ-1544",
-    "since_utc": "2026-12-23T00:42Z"
-   }
+   "productive_min": 0,
+   "deliverables": [
+    "verification:ops/reviews/live/caregiver-support-groups-evanston.md",
+    "pr:#468"
+   ],
+   "time_s": {
+    "tasks": 1072
+   },
+   "mark_utc": "2026-12-23T00:44:52Z"
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
@@ -52504,9 +52522,10 @@
     "open_prs": [
      427,
      465,
-     466
+     466,
+     468
     ],
-    "owner_open": 8,
+    "owner_open": 9,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-22T22:15Z",
     "last_plan_result": "22 Dec 22:14Z: candidates read: next town page (TOWN-PAGES) - Glencoe/Winnetka/Kenilworth sources still walled (newtriertownship.com, villageofglencoe.org 403 per 21:2xZ); Edgewater is the one remaining readable candidate, but 13 suburb pages beyond Evanston are live with no visit yet and the first…",
@@ -76986,6 +77005,16 @@
      "v": "walled",
      "c": "resource-page",
      "utc": "2026-12-22"
+    },
+    "30975d45ac61f904": {
+     "v": "no route: general address already written (Gmail …",
+     "c": "caregiver group",
+     "utc": "2026-12-23"
+    },
+    "33310faa95128524": {
+     "v": "walled: no connection from this environment",
+     "c": "library",
+     "utc": "2026-12-23"
     }
    },
    "classes": {
