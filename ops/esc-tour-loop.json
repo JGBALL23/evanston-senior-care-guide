@@ -42667,9 +42667,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc39dQwFXawj6dXa3F",
-   "utc": "2026-12-23T21:12Z",
+   "utc": "2026-12-23T21:13Z",
    "since_utc": "2026-12-23T21:12Z",
-   "stock_ready_start": 33
+   "stock_ready_start": 33,
+   "current": {
+    "what": "plan:publish",
+    "since_utc": "2026-12-23T21:13Z"
+   },
+   "time_s": {
+    "planning": 79
+   },
+   "mark_utc": "2026-12-23T21:13:19Z"
   },
   "monitor": {
    "last_utc": "2026-12-23T20:15Z"
@@ -54124,11 +54132,11 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-22T22:42Z",
-    "last_plan_result": "22 Dec 22:5xZ: drafts tip 476bda8 (DEMAND.md only since 01:00Z); _dist/guides on drafts vs main differ only by licensed-assisted-living-near-evanston-idph-list, which is #384 held for owner line D; memory-care-evanston live (200) after #455 closed 15:30Z. No unpackaged publish-ready page.",
+    "last_planned_utc": "2026-12-23T21:13Z",
+    "last_plan_result": "Checked every ops/reviews packet that says publish-ready against main's _dist/guides (fetched 23 Dec): 13 not on main; they are the owner-held line D community and record pages (assisted-living, memory care, nursing homes, life plan, Highlands, Norwood Court, near-Evanston IDPH list), root pages al…",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request",
-    "last_plan_run": "cse_014eaiSbmN6uisos1WvSgfhf"
+    "last_plan_run": "cse_014eaiSc39dQwFXawj6dXa3F"
    },
    {
     "id": "demand",
@@ -54189,9 +54197,9 @@
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-23T02:17Z",
-    "last_plan_result": "23 Dec 02:3xZ: new evidence was main's 00:17Z package merge (#463-#466). Crawl of the live site: 145 sitemap URLs all 200 and identical to main's sitemap.xml; 215 internal links/assets all 200; 636 outbound links, 130 non-2xx: all are ilga.gov via the proxy's TLS (000), bot blocks (403: nssc.org, n…",
-    "last_plan_run": "cse_014eaiSeZtsTyfbRpgZoHDBs"
+    "last_planned_utc": "2026-12-23T21:13Z",
+    "last_plan_result": "Crawl of the live site 23 Dec 21:2xZ: sitemap 200 with 146 URLs, all 146 return 200; 19 further internal link targets (assets, PDFs) all 200; robots.txt allows all but /t/ and names the sitemap. No defect on a page visitors reach, so no PR: clean crawl is a complete result.",
+    "last_plan_run": "cse_014eaiSc39dQwFXawj6dXa3F"
    },
    {
     "id": "conversion",
@@ -54703,6 +54711,8 @@
    }
   ],
   "log": [
+   "2026-12-23T21:13Z publish +0: Checked every ops/reviews packet that says publish-ready against main's _dist/guides (fetched 23 Dec): 13 not on main; they are the owner-held line D community…",
+   "2026-12-23T21:13Z technical +0: Crawl of the live site 23 Dec 21:2xZ: sitemap 200 with 146 URLs, all 146 return 200; 19 further internal link targets (assets, PDFs) all 200; robots.txt allows…",
    "2026-12-23T20:20Z demand +0: 23 Dec 20:2xZ: every query of 3+ impressions in the 23 Dec read checked against guide slugs on main and drafts and DEMAND.md: memory care accepting Medicaid (p…",
    "2026-12-23T20:20Z search +0: 23 Dec 20:2xZ, new Make read 18:56Z (23 Nov-20 Dec, page rows): high-impression pages with few clicks checked against their live titles and descriptions: does-…",
    "2026-12-23T20:18Z distribution +0: 23 Dec 20:3xZ: the only new local asset since the last pass is the Winnetka who-to-call page (live 15:32Z), which already has its operator handoffs (email_draf…",
@@ -54740,9 +54750,7 @@
    "2026-12-22T20:46Z distribution +0: Distribution: town-group posts stocked day by day to 5 Jan by the operator (ledger FB-LINK-POSTS), the holiday-post +48h read is queued for 23 Dec 21:00Z (ACQ-…",
    "2026-12-22T20:46Z partnerships +1: Looked at the four ACT map items (all worked or waiting their read), the stock used_up list and today's replies: the public housing senior-services yes of 22 D…",
    "2026-12-22T20:06Z distribution +0: 22 Dec 20:06Z: the only new local asset since 17:58Z is the caregiver-groups page, on a review branch, not live: a post for it waits until it is on main (a pos…",
-   "2026-12-22T20:06Z search +0: 22 Dec 20:06Z: fire payload again carries the 16 Dec Search Console read (period 16 Nov-13 Dec), older than the 19 Dec read on file; no new query since the 17:…",
-   "2026-12-22T18:57Z partnerships +0: 22 Dec 19:1xZ: opportunity_map has no open item; the 8 ACT items (weak ties, estate sales, home health, Stephen ministry and others) date from 3-4 Dec with the…",
-   "2026-12-22T18:57Z demand +0: 22 Dec 19:1xZ: fire payload again carries the 16 Dec Search Console read (period 16 Nov-13 Dec), already checked against drafts at 21 Dec 16:58Z, 19:57Z and 21…"
+   "2026-12-22T20:06Z search +0: 22 Dec 20:06Z: fire payload again carries the 16 Dec Search Console read (period 16 Nov-13 Dec), older than the 19 Dec read on file; no new query since the 17:…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
