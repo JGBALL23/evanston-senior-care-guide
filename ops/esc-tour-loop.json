@@ -40609,10 +40609,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-23T00:01Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (payload gsc read of 16 Dec, already recorded)",
-  "picked": "none",
-  "why": "Worked: seekers lab look (news 19-23 Dec, empty); stopped: no-worthwhile-work; resume: 23 Dec 12:00Z window, #465-#467 live, new Search Console read"
+  "utc": "2026-12-23T00:58Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc payload read 2026-12-16)",
+  "picked": "ACQ-1543 done, ACQ-1544 done, ACQ-1542 done, ACQ-1545 done, ACQ-1546 done, ACQ-1547 done, ACQ-1548 done, ACQ-1549 done, ACQ-1550 done, ACQ-1551 done, ACQ-1552 done, ACQ-1553 done",
+  "why": "Worked: review PRs #468 (caregiver short answer), #469 (Elderwerks re-cut) and #470 (estate-recovery accuracy fix), 7 live audits, all reader-verified; stopped: context-full; resume: next session continues"
  },
  "last_verified_action": "ACQ-1553 done 2026-12-23T00:57Z: First live accuracy audit of elderly-parent-scammed-illinois on main d35d50f: quotecheck 15/15 FOUND; Department on Aging fraud, APS and abuse-reporting pages …",
  "last_stop": {
@@ -41688,36 +41688,135 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdkfVJFMBTxKNSWNkd",
-   "utc": "2026-12-23T00:57Z",
-   "since_utc": "2026-12-23T00:27Z",
-   "stock_ready_start": 93,
-   "productive_min": 10,
-   "deliverables": [
-    "verification:ops/reviews/live/caregiver-support-groups-evanston.md",
-    "pr:#468",
-    "verification:ops/reviews/live/who-to-call-elderwerks-20261223.md",
-    "pr:#469",
-    "audit:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
-    "audit:ops/reviews/live/illinois-medicaid-estate-recovery.md",
-    "audit:ops/reviews/live/medicare-home-health-care.md",
-    "verification:#470",
-    "audit:ops/reviews/live/illinois-medicaid-look-back-period.md",
-    "audit:ops/reviews/live/parent-dental-dentures-medicare-medicaid-illinois.md",
-    "audit:ops/reviews/live/illinois-medicaid-redetermination-renewal.md",
-    "audit:ops/reviews/live/elderly-parent-scammed-illinois.md"
-   ],
-   "time_s": {
-    "tasks": 1630,
-    "planning": 134,
-    "lab: nothing found": 89
-   },
-   "mark_utc": "2026-12-23T00:57:53Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdkfVJFMBTxKNSWNkd",
+    "start_utc": "2026-12-23T00:27Z",
+    "end_utc": "2026-12-23T00:58Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc payload read 2026-12-16)",
+    "time_by_kind": {
+     "tasks": 27,
+     "planning": 2,
+     "lab: nothing found": 1,
+     "close": 1
+    },
+    "helper": {
+     "calls": 119,
+     "chars": 289558,
+     "status_calls": 6,
+     "status_chars": 192958,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 1
+    },
+    "refused_by": {
+     "close: CONTEXT FULL AFTER 31 MINUTES Say in": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 29702
+    },
+    "outcome": "Worked: review PRs #468 (caregiver short answer), #469 (Elderwerks re-cut) and #470 (estate-recovery accuracy fix), 7 live audits, all reader-verified; stopped: context-full; resume: next session continues",
+    "done": 12,
+    "changed": 9,
+    "tasks": "ACQ-1543 done, ACQ-1544 done, ACQ-1542 done, ACQ-1545 done, ACQ-1546 done, ACQ-1547 done, ACQ-1548 done, ACQ-1549 done, ACQ-1550 done, ACQ-1551 done, ACQ-1552 done, ACQ-1553 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-23T03:56Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 4.9,
+    "budget_used_hours_7d": 16.6,
+    "productive_min": 10,
+    "deliverables": [
+     "verification:ops/reviews/live/caregiver-support-groups-evanston.md",
+     "pr:#468",
+     "verification:ops/reviews/live/who-to-call-elderwerks-20261223.md",
+     "pr:#469",
+     "audit:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
+     "audit:ops/reviews/live/illinois-medicaid-estate-recovery.md",
+     "audit:ops/reviews/live/medicare-home-health-care.md",
+     "verification:#470",
+     "audit:ops/reviews/live/illinois-medicaid-look-back-period.md",
+     "audit:ops/reviews/live/parent-dental-dentures-medicare-medicaid-illinois.md",
+     "audit:ops/reviews/live/illinois-medicaid-redetermination-renewal.md",
+     "audit:ops/reviews/live/elderly-parent-scammed-illinois.md"
+    ],
+    "stop_reason": "context-full",
+    "class": "continuing",
+    "stop": null,
+    "considered": "filled by: the 37,000-character procedure and a 56 KB first status, the full annexes build, review, keep and outreach, the 348-line diff of #461, seven guides' full texts and their HFS/Medicare source pages read raw, three reader briefs of about 5,800 characters each pasted in full, Gmail sent listings of 15 threads, and the 16-page placement watch. Ready tasks ACQ-1542/1543 worked to PRs #469/#468 with readers. Plays: EMAIL-VERIFY-LINE and TOWN-PAGES (pool-check of #467's outside domains: no new route). Plan: partnerships +0, distribution +0, search +0, build +0 (no Search Console read newer than 19 Dec). Sweeps: asset-gaps, draft-review, publish-ready +0; live-accuracy 7 audits, 1 correct…",
+    "resume_when": "At once: the next session continues with the remaining due plan lanes, the next live audit and the stock; the 14:00Z package cut carries #468-#470.",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "partners",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "channels"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 93,
+     "ready_end": 93,
+     "target": 207,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 8,
+     "empty_minutes": 6,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: EMAIL-VERIFY-LINE, next step: operator: send fu-1228n01, fu-1228s01 and em-1228v01 from 28 Dec. Worker: when the next town page or a guide naming a new local service goes live, pool-check its outside…",
+     "play: TOWN-PAGES, next step: Worker: #465 (Deerfield) is live since 23 Dec 00:17Z; its outside domains were pool-checked that night (no new route: deerfield.il.us screened, morainetownship.org in st…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "operator stock: short by 133 (first day to fill: 2026-12-24)",
+     "project discovery: lens channels",
+     "planning: publish, demand, technical, conversion",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSaVDUQPTmRs7EQt3GK",
     "start_utc": "2026-12-22T23:57Z",
@@ -52264,154 +52363,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScwb3mq5KxkHAwpujr",
-    "start_utc": "2026-12-20T02:41Z",
-    "end_utc": "2026-12-20T02:43Z",
-    "launch": "timer start (payload: gsc read of 16 Dec)",
-    "time_by_kind": {
-     "planning": 2,
-     "lab: nothing found": 0,
-     "close": 1
-    },
-    "helper": {
-     "calls": 21,
-     "chars": 106997,
-     "status_calls": 1,
-     "status_chars": 45472,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 3
-    },
-    "refused_by": {
-     "close: OPERATOR STOCK is short by 44 the": 3
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "keep"
-     ],
-     "annex_chars": 5857
-    },
-    "outcome": "Worked: planned search and distribution +0, channels lab look empty; stopped: no-worthwhile-work; resume: package merge 20 Dec ~15:10Z or the window at 12:00Z",
-    "done": 0,
-    "changed": 3,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-20T04:00Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 4.8,
-    "budget_used_hours_7d": 16.9,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "class": "searched-nothing",
-    "stop": {
-     "reconsidered": "the business constraint, not just the queue. 112 qualified visits and 0 inquiries in 28 days; local choosing searches (302 impressions) sit at positions 53-90, 141 of them behind one owner decision (line D / Westminster Place presentation: ACQ-1435, #418); the rest need outside links or the package merge of 20 Dec (~15:10Z: #407, #429, #430, #431). Queue: 25 tasks, 0 ready, each dated or owner-held. The last five sessions (00:49Z-02:14Z) looked at search, build, publish, partners, seekers, model, experiments and asset-gaps and found nothing new; no new evidence has arrived since (the routine payload repeats the 16 Dec Search Console read, older than the 19 Dec read on file).",
-     "open": {
-      "operator stock": {
-       "basis": "needs-evidence",
-       "why": "21 and 22 Dec are full (50 each); 23 Dec has 6. Every class with a pool was recorded used up 13-18 Dec, EMAIL-OFFER is a failed hypothesis and EMAIL-VERIFY-LINE an exhausted market; the thing that reopens a class is a n…"
-      },
-      "project discovery": {
-       "basis": "low-value",
-       "why": "Lens channels looked at this session (recorded); the remaining due lens, conversion, is held by the owner's word of 16 Dec (assessment and tour form untouched until 25 genuine tour-form views, ACQ-515) and tracking wait…"
-      },
-      "planning": {
-       "basis": "low-value",
-       "why": "Search and distribution planned this session at +0 (no new evidence); build, publish, demand, technical, conversion and partnerships were each planned by sessions in the last 6 hours at +0, and nothing has changed since."
-      },
-      "backlog discovery": {
-       "basis": "external-event",
-       "why": "991 frontier questions explored; ledger entries with live reads are dated (PJ14 24 Dec, PJ31 26 Dec, Search Console 23 and 30 Dec, ACQ-1013 27 Dec). A new look before those is redundant research."
-      }
-     }
-    },
-    "considered": "plan:search +0 (no newer GSC read; top local gaps wait on owner line D/ACQ-1435 or package #407 #429); plan:distribution +0 (FB exhausted, ACQ-848 owner, stock classes used up 13-18 Dec); lab lens channels empty (recorded); lens conversion skipped: owner hold ACQ-515, line C ACQ-1009; stock 23 Dec short 44: needs-evidence; Airtable Control row carries a flag 'PROCEDURE LENGTH IS 33727, VERIFIED CORE HAS 28860: TELL THE SUPERVISING SESSION' for the supervising session",
-    "resume_when": "window reopens 2026-12-20T12:00Z; daily package merge ~15:10Z 20 Dec; Search Console read 23 Dec",
-    "sweep_due_left": [],
-    "sessions_24h": 33,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-20T02:43Z",
-      "run": "cse_014eaiScwb3mq5KxkHAwpujr",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "channels",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "conversion"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 106,
-     "ready_end": 106,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 8,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "operator stock: short by 44 (first day to fill: 2026-12-23)",
-     "project discovery: lens conversion",
-     "planning: build, publish, demand, technical",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-23T00:01Z",
+   "written_utc": "2026-12-23T00:58Z",
    "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-23T01:18Z",
-     "what": "sweep angle asset-gaps"
-    },
-    {
-     "utc": "2026-12-23T01:18Z",
-     "what": "sweep angle draft-review"
-    },
-    {
-     "utc": "2026-12-23T01:18Z",
-     "what": "sweep angle publish-ready"
-    },
-    {
-     "utc": "2026-12-23T01:31Z",
-     "what": "sweep angle live-accuracy"
-    },
     {
      "utc": "2026-12-23T03:56Z",
      "what": "SC6"
@@ -52419,6 +52376,22 @@
     {
      "utc": "2026-12-23T04:00Z",
      "what": "night watch: monitoring pass"
+    },
+    {
+     "utc": "2026-12-23T08:14Z",
+     "what": "sweep angle operator-next"
+    },
+    {
+     "utc": "2026-12-23T08:43Z",
+     "what": "monitor"
+    },
+    {
+     "utc": "2026-12-23T12:00Z",
+     "what": "operating window opens"
+    },
+    {
+     "utc": "2026-12-23T12:00Z",
+     "what": "project step"
     }
    ]
   },
@@ -80392,5 +80365,5 @@
   "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026.",
   "revised_note_1222": "The time split (about 80, 15 and 5 per cent; written on 26 Nov 2026 as an owner rule of 17 Nov, a sentence found in no record of his words) was retired entirely by the owner on 22 Dec 2026, 15:34 Chicago: \"Retire the 80/15/5 allocation entirely. Dynamically allocate effort according to the highest-impact business constraint.\" The plan holds no share of time, percentage or fixed order of kinds of work; strategy/constraint says what holds the business back and work is ranked against it. Set by the supervising session on his word."
  },
- "next_discovery": "Next: #467 merged and live (supervising session tonight); then pool-check and verify emails for the Deerfield and caregiver-group pages, and the seekers lens at 12:00Z on 23 Dec. ACQ-1542 (#461 sheet fit, options a to c) waits on the supervising session; lines A, C, D and F and the way of earning wait on Joseph."
+ "next_discovery": "Next: the 14:00Z package cut takes #468 (caregiver short answer), #469 (Elderwerks re-cut, decision (c)) and #470 (estate-recovery accuracy); the next live audit is incontinence-supplies-medicare-medicaid-illinois; plan lanes publish, demand, technical and conversion are due. Waiting on Joseph: line D, the way of earning (MODEL), line C, line F and the other owner lines in STATUS.constraint.held."
 }
