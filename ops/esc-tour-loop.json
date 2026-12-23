@@ -597,6 +597,36 @@
    "done_when": "A review pull request changes the short answer (and the description if needed) so that it carries the confirm-first advice, with both pages read again that day and the change read by the independent reader.",
    "status": "ready",
    "found_utc": "2026-12-23T00:21Z"
+  },
+  {
+   "id": "ACQ-1544",
+   "task": "Verify the corrections to caregiver-support-groups-evanston (commit 4f107ad on claude/caregiver-groups-confirm-first-20261223, ACQ-1543)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:caregiver-support-groups-evanston:4f107ad",
+   "priority": 1,
+   "evidence": "commit 4f107ad (ACQ-1543)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent in this session)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-23T00:41Z"
+  },
+  {
+   "id": "ACQ-1545",
+   "task": "Verify the corrections to the six who-to-call pages (commit 8acf2f0 on claude/elderwerks-listing-recut-20261223, ACQ-1542)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:who-to-call-elderwerks:8acf2f0",
+   "priority": 1,
+   "evidence": "commit 8acf2f0 (ACQ-1542)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent in this session)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-23T00:41Z"
   }
  ],
  "completed": [
@@ -41431,9 +41461,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdkfVJFMBTxKNSWNkd",
-   "utc": "2026-12-23T00:27Z",
+   "utc": "2026-12-23T00:42Z",
    "since_utc": "2026-12-23T00:27Z",
-   "stock_ready_start": 93
+   "stock_ready_start": 93,
+   "current": {
+    "what": "ACQ-1544",
+    "since_utc": "2026-12-23T00:42Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
