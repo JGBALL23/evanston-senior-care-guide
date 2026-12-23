@@ -40659,10 +40659,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-23T01:45Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (payload carried the 16 Dec Search Console read, already recorded)",
-  "picked": "none",
-  "why": "Worked: conversion lab walk (3 top landings to tour form, phone and laptop: no fault); plays wait on #471 live, a new Search Console read or owner line D; stopped: no-worthwhile-work; resume: 14:00Z cut, #471 live"
+  "utc": "2026-12-23T02:19Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (payload carried the 16 Dec Search Console read)",
+  "picked": "none (no ready task; plan:technical +0, plan:demand +0, discover:assets empty)",
+  "why": "Worked: re-crawled the live site after the 00:17Z merge (clean), demand and technical planned +0, lab look on page-1 titles (too small to read); stopped: no-worthwhile-work; resume: 14:00Z package cut and the 23 Dec Search Console read"
  },
  "last_verified_action": "ACQ-1555 done 2026-12-23T01:16Z: Second independent reader (fresh agent) checked the six sentences commit ceb2b08 changed in winnetka-who-to-call: all six same scope as their sources, 32/32 qu…",
  "last_stop": {
@@ -41738,21 +41738,153 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeZtsTyfbRpgZoHDBs",
-   "utc": "2026-12-23T02:19Z",
-   "since_utc": "2026-12-23T02:12Z",
-   "stock_ready_start": 94,
-   "time_s": {
-    "planning": 360,
-    "lab: nothing found": 80
-   },
-   "mark_utc": "2026-12-23T02:19:20Z",
-   "productive_min": 1
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeZtsTyfbRpgZoHDBs",
+    "start_utc": "2026-12-23T02:12Z",
+    "end_utc": "2026-12-23T02:19Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (payload carried the 16 Dec Search Console read)",
+    "time_by_kind": {
+     "planning": 6,
+     "lab: nothing found": 1,
+     "close": 1
+    },
+    "helper": {
+     "calls": 25,
+     "chars": 130854,
+     "status_calls": 1,
+     "status_chars": 56417,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 1
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 132 the": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "keep"
+     ],
+     "annex_chars": 15174
+    },
+    "outcome": "Worked: re-crawled the live site after the 00:17Z merge (clean), demand and technical planned +0, lab look on page-1 titles (too small to read); stopped: no-worthwhile-work; resume: 14:00Z package cut and the 23 Dec Search Console read",
+    "done": 0,
+    "changed": 2,
+    "tasks": "none (no ready task; plan:technical +0, plan:demand +0, discover:assets empty)",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-23T03:56Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 5.4,
+    "budget_used_hours_7d": 17.0,
+    "productive_min": 1,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "class": "searched-nothing",
+    "stop": {
+     "reconsidered": "By the numbers (28 days to 22 Dec): 98 qualified visitors, 6 tour-form views, 0 inquiries; search 12 visitors, newest Search Console read 19 Dec. The constraint is that families choosing care near Evanston do not reach the guide, and the plays that reach them at the moment of choosing (community and comparison pages, local press, the neighbourhood network, the smaller ask, paid local search, the way of earning) wait on the owner's lines D, F, C and MODEL. This session: re-crawled the live site after the 00:17Z package merge (clean), checked 1 Jan 2027 family questions for the demand lane (covered), took the assets lens of the lab (page-1 zero-click titles: about 250 impressions in 28 days, …",
+     "open": {
+      "play": {
+       "basis": "needs-evidence",
+       "why": "The four worker plays wait on evidence that arrives later: TOWN-PAGES and EMAIL-VERIFY-LINE on #471 going live (next cut 14:00Z) and today's Search Console read; WHO-HELPS-CHOOSE on the read after 4 Jan; HOME-CARE-STATE…"
+      },
+      "operator stock": {
+       "basis": "low-value",
+       "why": "69 items are ready for 23 Dec, the operator's planned day; every class in STATUS.stock.used_up was screened and gave nothing between 13 and 22 Dec, and no class has a new list, route or page since; emails bring about on…"
+      },
+      "project discovery": {
+       "basis": "needs-evidence",
+       "why": "One real lab look this session (assets, recorded empty with reasons): its candidates are unreadable until the 23 Dec and 28 Dec Search Console reads; the remaining lens (search-demand) works from the same 19 Dec read, w…"
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "technical and demand planned this session (+0, clean crawl after the 00:17Z merge; 1 Jan questions already covered); build, search, distribution and partnerships were planned +0 between 00:45Z and 01:17Z on the same evi…"
+      },
+      "backlog discovery": {
+       "basis": "needs-evidence",
+       "why": "Its four avenues (needs, search, channels, quality) were answered by this session's demand look, the 19 Dec read, the used-up stock classes and the clean crawl; the next new evidence is the 23 Dec Search Console read (a…"
+      }
+     },
+     "constraint": {
+      "ten_times": "Ten times the reach of choosing families needs the owner's lines D (community pages #432-#438, hub #439), F (the smaller ask) and C (arrival channel), and his choice of a way of earning: all are his, waiting 4 to 10 days, and go to him in the 14:00Z package.",
+      "next_best": "At today's Search Console read: town-page impressions and clicks decide whether more towns are built (Northfield next), and ACQ-1399 (easier local searches) becomes ready.",
+      "worthwhile_when": "The 23 Dec Search Console read is on file, #471 is live after the 14:00Z cut, or the owner answers a lettered line; the operating window reopens at 12:00Z."
+     }
+    },
+    "considered": "plan technical: crawl after #463-#466 merged, 145 sitemap + 215 internal URLs 200, suites pass, no defect; plan demand: 1 Jan 2027 questions (camera right, new-year changes) already live; lab assets: 14 page-1 zero-click pages, ~250 impressions, not built; town page 16 weighed, waits on today's read; plays TOWN-PAGES, EMAIL-VERIFY-LINE wait on #471 live; WHO-HELPS-CHOOSE after 4 Jan; HOME-CARE-STATE-LIST from 1 Jan; stock classes all used up, 69 ready for today; build/search/distribution/partnerships planned +0 at 00:45-01:17Z, not repeated; owner lines C, D, F, MODEL wait for Joseph",
+    "resume_when": "2026-12-23T12:00Z window opens; 14:00Z package cut; the 23 Dec Search Console read (~15:30Z)",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-23T02:19Z",
+      "run": "cse_014eaiSeZtsTyfbRpgZoHDBs",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "assets",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "search-demand"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 94,
+     "ready_end": 94,
+     "target": 207,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 2,
+     "empty_minutes": 1,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: EMAIL-VERIFY-LINE, next step: operator: send fu-1228n01, fu-1228s01 and em-1228v01 from 28 Dec. Worker: when the next town page or a guide naming a new local service goes live, pool-check its outside…",
+     "play: TOWN-PAGES, next step: Worker: after #471 is live, pool-check its outside domains (villageofwinnetka.org already in the em-1209w06 thread; nssc.org written to before). Glencoe and Kenilworth w…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "operator stock: short by 132 (first day to fill: 2026-12-24)",
+     "project discovery: lens search-demand",
+     "planning: build, publish, search, conversion",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdSuuHFQ27DKXK6fsJ",
     "start_utc": "2026-12-23T01:42Z",
@@ -52364,96 +52496,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSc9xQVFP5J7mzskR6u",
-    "start_utc": "2026-12-20T08:57Z",
-    "end_utc": "2026-12-20T08:58Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "time_by_kind": {
-     "monitor": 1,
-     "close": 0
-    },
-    "helper": {
-     "calls": 11,
-     "chars": 46808,
-     "status_calls": 1,
-     "status_chars": 31454,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "monitor"
-     ],
-     "annex_chars": 9811
-    },
-    "outcome": "Worked: night monitor (site ok, 0 tour requests, 0 new replies; #384 dirty again -> ACQ-1439 queued); stopped: no-worthwhile-work; resume: 12:00Z window opens",
-    "done": 0,
-    "changed": 1,
-    "tasks": "ACQ-1439 ready (added)",
-    "next": "no",
-    "wake_minutes": 182,
-    "next_due_utc": "2026-12-20T12:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.9,
-    "budget_used_hours_7d": 16.3,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "class": "monitor-only",
-    "stop": null,
-    "considered": "Night watch: window closed until 12:00Z, only the monitoring pass is eligible. Monitor a-f done; g not yet due (before 05:00 Chicago). No ready tasks this session; sweep, plan, frontier, fallback, lab and stock not eligible at night.",
-    "resume_when": "Operating window opens 2026-12-20T12:00Z (ACQ-1439, ACQ-1324, package cut 14:00Z), or the next night watch",
-    "sweep_due_left": [],
-    "sessions_24h": 32,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": "the usage reserve is in its last quarter (kept for monitoring, the daily package and ready tasks)"
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 106,
-     "ready_end": 106,
-     "target": 150,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 11,
-     "empty_minutes": 3,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [],
-    "discovery_room": false
    }
   ],
   "next": {
-   "written_utc": "2026-12-23T01:45Z",
+   "written_utc": "2026-12-23T02:19Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -78086,7 +78132,7 @@
    "in_force_for_worker_utc": "2026-12-18T21:17Z",
    "lens_back_utc": "2026-12-18T21:40Z"
   },
-  "next_discovery": "Next: the 14:00Z package cut takes PR #471 (Winnetka who-to-call); once live, IndexNow, em-1224w07 and the TOWN-PAGES pool-check. ACQ-1399/ACQ-1485 at 15:30Z. Waiting on Joseph: line D community pages and line C tracking; the supervising session has a New Trier Township walled read requested.",
+  "next_discovery": "Next: the 14:00Z package cut (23 Dec) and #471 going live (Winnetka: pool-check, em-1224w07); today's Search Console read about 15:30Z decides more town pages (Northfield next) and makes ACQ-1399 ready. Waiting on Joseph: lines C, D, F and the way of earning (MODEL).",
   "investigation": {
    "since_utc": "2026-12-21T21:11Z",
    "about": "The owner, 21 Dec 2026: 'I am particularly concerned about repeated sessions concluding that no worthwhile work exists while the business has yet to generate consistent customer inquiries. Before reaching that conclusion, genuinely investigate' thirteen areas (the helper holds his list: INVESTIGATION_AREAS). 'If no worthwhile authorized action genuinely exists after meaningful investigation, stopping is acceptable. Record the evidence, remaining constraints, and what would make additional work worthwhile.' 'Do not manufacture busywork simply to appear productive.' An area is open until one real look is recorded for it since his message (investigate AREA --from FILE). After that nothing asks for another: a session reopens an area when something has changed for it, and says what. No count, minutes, wait or quota belongs to this block. UNDO: remove planner/investigation.",
