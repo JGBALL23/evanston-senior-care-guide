@@ -561,24 +561,6 @@
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
   },
   {
-   "id": "ACQ-1556",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "priority": 1,
-   "executor": "worker (research and preparation only)",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "key": "after-merge:467",
-   "task": "Package #467 merged 2026-12-23T00:17Z (gh api pulls/467 merged_at). Sort out what it contained (contains: 462, 463, 464, 465, 466; all five show closed+merged on GitHub): confirm each merged, record them, clear controller/package/accuracy (462), remove them from the lanes' open_prs, and confirm one page the package added or changed is live by comparing the site URL with main's _dist; check ops/live.json for a held commit.",
-   "evidence": "gh api pulls/467 merged true, merged_at 2026-12-23T00:17:36Z; 462-466 closed merged; 2026-12-23T03:4xZ monitor (cse_014eaiScZBAKQt2VJP64QuXT)",
-   "expected_tour_acquisition_value": "confirms the owner's merged pages are live for families",
-   "done_when": "contained PRs confirmed merged and recorded; batch and accuracy cleared; one added page confirmed live",
-   "status": "ready",
-   "found_utc": "2026-12-23T03:43Z"
-  },
-  {
    "id": "ACQ-1557",
    "workstream": "technical",
    "lane": "technical",
@@ -40816,6 +40798,35 @@
    ],
    "done_utc": "2026-12-23T01:16Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1556",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "key": "after-merge:467",
+   "task": "Package #467 merged 2026-12-23T00:17Z (gh api pulls/467 merged_at). Sort out what it contained (contains: 462, 463, 464, 465, 466; all five show closed+merged on GitHub): confirm each merged, record them, clear controller/package/accuracy (462), remove them from the lanes' open_prs, and confirm one page the package added or changed is live by comparing the site URL with main's _dist; check ops/live.json for a held commit.",
+   "evidence": "gh api pulls/467 merged true, merged_at 2026-12-23T00:17:36Z; 462-466 closed merged; 2026-12-23T03:4xZ monitor (cse_014eaiScZBAKQt2VJP64QuXT)",
+   "expected_tour_acquisition_value": "confirms the owner's merged pages are live for families",
+   "done_when": "contained PRs confirmed merged and recorded; batch and accuracy cleared; one added page confirmed live",
+   "status": "done",
+   "found_utc": "2026-12-23T03:43Z",
+   "result": "Package #467 merged 2026-12-23T00:17:36Z; GitHub shows all five contained PRs (462 accuracy corrections, 463 memory-care links, 464 caregiver support groups page, 465 Deerfield who-to-call page, 466 IDPH complaint line on who-to-call pages) closed and merged. ops/live.json: main d35d50f0 (the #467 merge commit, equal to origin/main) published 00:31Z by the publish-after-merge task, no held commit. Live check by curl 03:4xZ: /guides/caregiver-support-groups-evanston/ and /guides/deerfield-who-to-call/ return 200 and their titles equal main's _dist. controller/package/accuracy (462) cleared; batch already null; 427, 463-467 removed from the lanes' open_prs at this session's monitor.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR 467 / main d35d50f0"
+   },
+   "sources": [
+    "gh api pulls/462-467",
+    "ops/live.json",
+    "curl of two live pages"
+   ],
+   "done_utc": "2026-12-23T03:45Z"
   }
  ],
  "blocked": [],
@@ -40826,7 +40837,7 @@
   "picked": "none",
   "why": "Worked: plans distribution and partnerships +0, one lab look (empty); stopped: no-worthwhile-work; resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1555 done 2026-12-23T01:16Z: Second independent reader (fresh agent) checked the six sentences commit ceb2b08 changed in winnetka-who-to-call: all six same scope as their sources, 32/32 qu…",
+ "last_verified_action": "ACQ-1556 done 2026-12-23T03:45Z: Package #467 merged 2026-12-23T00:17:36Z; GitHub shows all five contained PRs (462 accuracy corrections, 463 memory-care links, 464 caregiver support groups pa…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -41901,7 +41912,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScZBAKQt2VJP64QuXT",
-   "utc": "2026-12-23T03:44Z",
+   "utc": "2026-12-23T03:45Z",
    "since_utc": "2026-12-23T03:42Z",
    "stock_ready_start": 94,
    "current": {
@@ -41909,9 +41920,13 @@
     "since_utc": "2026-12-23T03:42Z"
    },
    "time_s": {
-    "monitor": 146
+    "monitor": 146,
+    "tasks": 37
    },
-   "mark_utc": "2026-12-23T03:44:26Z"
+   "mark_utc": "2026-12-23T03:45:03Z",
+   "deliverables": [
+    "verification:PR 467 / main d35d50f0"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-23T03:44Z"
@@ -52840,7 +52855,7 @@
     466
    ],
    "batch": null,
-   "accuracy": 462,
+   "accuracy": null,
    "out": [
     {
      "n": 461,
