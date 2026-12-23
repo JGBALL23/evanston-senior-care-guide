@@ -559,6 +559,24 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
+  },
+  {
+   "id": "ACQ-1566",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "key": "verify:illinois-medicaid-prepaid-funeral:607f430a",
+   "task": "Verify the sentences commit 607f430a on branch claude/prepaid-funeral-2026-cap (PR #472) changed in the page illinois-medicaid-prepaid-funeral, by an independent reader.",
+   "evidence": "PR #472 opened 23 Dec by cse_014eaiScZBAKQt2VJP64QuXT",
+   "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-23T04:02Z"
   }
  ],
  "completed": [
@@ -40963,6 +40981,40 @@
     "git merge origin/main in /tmp/site (aborted)"
    ],
    "done_utc": "2026-12-23T03:46Z"
+  },
+  {
+   "id": "ACQ-1565",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "key": "improve:illinois-medicaid-prepaid-funeral:2026-cap",
+   "task": "Improve the live guide illinois-medicaid-prepaid-funeral: it says today's cash cap for an irrevocable prepaid funeral contract is not on its sources; IDHS's policy manual (PM 07-02-08-c) and release MR #26.04 state $8,434 from 1 Jan 2026. Add that, and a short section on the IDHS funeral and burial payment (PM 22-06: who qualifies, $1,370/$686, what is subtracted first), as a review PR against main.",
+   "evidence": "A funeral home's answer of 23 Dec 00:49Z to em-1217u02 named the $8,434 figure and the state death benefit; checked on dhs.state.il.us 23 Dec (items 14914, 174667, 18645, 18647, 18649, 18667). The guide has impressions in Search Console (selling-parents-house and Medicaid pages rank; 'medicaid penalty period', 'medicaid pending').",
+   "expected_tour_acquisition_value": "a family spending down for nursing-home Medicaid gets today's figure instead of 'ask the caseworker'",
+   "done_when": "review PR open against main with every suite passing and quotecheck 23/23; verify task added",
+   "status": "done",
+   "found_utc": "2026-12-23T04:01Z",
+   "result": "Review PR #472 (branch claude/prepaid-funeral-2026-cap, commit 607f430a) against main for the live guide illinois-medicaid-prepaid-funeral: the 2026 cash cap for an irrevocable prepaid burial contract ($8,434 from 1 Jan 2026, IDHS PM 07-02-08-c and MR #26.04, CPI-U adjusted) replaces 'not on the pages this guide cites'; new section on the IDHS funeral and burial payment (PM 22-06: AABD Medical incl. unmet spenddown, not ACA Adult; $1,370 funeral / $686 burial from 1 Apr 2020; life insurance and equity such as a car subtracted first). All suites pass; quotecheck 23/23 FOUND; six new IDHS citations 200. Evidence route: a funeral home's emailed answer named both points; each read on dhs.state.il.us 23 Dec. Verification by an independent reader queued (verify task).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR 472"
+   },
+   "sources": [
+    "https://www.dhs.state.il.us/page.aspx?item=14914",
+    "https://www.dhs.state.il.us/page.aspx?item=174667",
+    "https://www.dhs.state.il.us/page.aspx?item=18645",
+    "https://www.dhs.state.il.us/page.aspx?item=18647",
+    "https://www.dhs.state.il.us/page.aspx?item=18649",
+    "https://www.dhs.state.il.us/page.aspx?item=18667"
+   ],
+   "lesson": "An organisation's emailed answer can be the evidence for a stale figure on a live page; the figure is still read on the official source before it ships.",
+   "done_utc": "2026-12-23T04:02Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -40973,7 +41025,7 @@
   "picked": "none",
   "why": "Worked: plans distribution and partnerships +0, one lab look (empty); stopped: no-worthwhile-work; resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1564 done 2026-12-23T03:46Z: #461 is dirty after package #467 (PRs 462-466) merged 23 Dec 00:17Z. Merged origin/main (d35d50f0) into its branch in a clone, with diff3: the conflict is in a…",
+ "last_verified_action": "ACQ-1565 done 2026-12-23T04:02Z: Review PR #472 (branch claude/prepaid-funeral-2026-cap, commit 607f430a) against main for the live guide illinois-medicaid-prepaid-funeral: the 2026 cash cap f…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42048,18 +42100,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScZBAKQt2VJP64QuXT",
-   "utc": "2026-12-23T03:48Z",
+   "utc": "2026-12-23T04:02Z",
    "since_utc": "2026-12-23T03:42Z",
    "stock_ready_start": 94,
-   "current": {
-    "what": "stock:reply-help",
-    "since_utc": "2026-12-23T03:47Z"
-   },
    "time_s": {
     "monitor": 146,
-    "tasks": 112
+    "tasks": 1064
    },
-   "mark_utc": "2026-12-23T03:46:18Z",
+   "mark_utc": "2026-12-23T04:02:10Z",
    "deliverables": [
     "verification:PR 467 / main d35d50f0",
     "verdict:PR 384",
@@ -42069,8 +42117,10 @@
     "verdict:PR 436",
     "verdict:PR 437",
     "verdict:PR 438",
-    "verdict:PR 461"
-   ]
+    "verdict:PR 461",
+    "pr:PR 472"
+   ],
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-23T03:44Z"
@@ -53292,9 +53342,10 @@
      435,
      436,
      437,
-     438
+     438,
+     472
     ],
-    "owner_open": 23,
+    "owner_open": 24,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-23T01:17Z",
     "last_plan_result": "23 Dec 01:2xZ: newest Search Console read still 19 Dec (evidence.search_console_newest); ACQ-1399 and ACQ-1485 wait to 15:30Z today, ACQ-1072 to 20:00Z; local decision pages wait on line D (#432-#438). No new query or page evidence, so no candidate passes gate (1).",
