@@ -42227,16 +42227,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSePUokr7LhxCtA9EbF",
-   "utc": "2026-12-23T15:37Z",
+   "utc": "2026-12-23T15:38Z",
    "since_utc": "2026-12-23T15:27Z",
    "stock_ready_start": 94,
    "time_s": {
-    "tasks": 620
+    "tasks": 620,
+    "planning": 70
    },
-   "mark_utc": "2026-12-23T15:37:20Z",
+   "mark_utc": "2026-12-23T15:38:30Z",
    "current": {
-    "what": "ACQ-1399",
-    "since_utc": "2026-12-23T15:37Z"
+    "what": "plan:search",
+    "since_utc": "2026-12-23T15:38Z"
    }
   },
   "monitor": {
@@ -53522,9 +53523,9 @@
     ],
     "owner_open": 24,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-23T13:13Z",
-    "last_plan_result": "23 Dec 13:2xZ: fire payload again carries the 16 Dec Search Console read (period to 13 Dec), superseded by the 19 Dec read on file; main is d35d50f (package of 22 Dec evening merged 00:17Z); open search PR #472 and held #418/#432-#438 already cover the pages with impressions and the local decision …",
-    "last_plan_run": "cse_014eaiScLnH8yrxSeRQJKyvc"
+    "last_planned_utc": "2026-12-23T15:38Z",
+    "last_plan_result": "23 Dec 15:4xZ: crawled all 146 sitemap URLs live: every page 200 at its own canonical with one h1; only findings are titles over 70 characters (the site-wide '| Evanston Senior Care Guide' suffix, cosmetic, gate 4) and 3 descriptions of 167-172 characters (cosmetic). Search Console evidence is the …",
+    "last_plan_run": "cse_014eaiSePUokr7LhxCtA9EbF"
    },
    {
     "id": "technical",
@@ -54039,6 +54040,7 @@
    }
   ],
   "log": [
+   "2026-12-23T15:38Z search +0: 23 Dec 15:4xZ: crawled all 146 sitemap URLs live: every page 200 at its own canonical with one h1; only findings are titles over 70 characters (the site-wide '…",
    "2026-12-23T13:13Z build +0: 23 Dec 13:2xZ: build PRs #468 and #471 (Winnetka) wait for today's 14:00Z cut; ledger TOWN-PAGES next town (Northfield) is judged against the 23 Dec Search Con…",
    "2026-12-23T13:13Z search +0: 23 Dec 13:2xZ: fire payload again carries the 16 Dec Search Console read (period to 13 Dec), superseded by the 19 Dec read on file; main is d35d50f (package of…",
    "2026-12-23T12:15Z partnerships +0: 23 Dec 12:2xZ: second by lane_visitors (11, tied with search; partnerships comes first by outcome incl. replies). Map items with verdict ACT read: D-weak-ties …",
@@ -54077,8 +54079,7 @@
    "2026-12-22T13:33Z distribution +0: 22 Dec 13:3xZ: ranked first by outcomes --days 28 (26 of 98 qualified visitors). Evidence since the 12:14Z pass: none new (no post read due before ACQ-1494 on …",
    "2026-12-22T12:14Z search +0: 22 Dec: fire-payload Search Console rows (16 Dec read, period to 13 Dec; superseded by the 19 Dec read) checked page by page: the pages with impressions (does-…",
    "2026-12-22T12:14Z distribution +0: 22 Dec: channel_yield and ledger FB-LINK-POSTS read; the one new venue (Glenview-Northbrook, 66K) already has its Tuesday ad ready and placed in today's slot b…",
-   "2026-12-22T03:12Z build +1: Ledger TOWN-PAGES next step: Des Plaines from the 21 Dec source pack; owner's three-guides-a-day limit used for 21 Dec Chicago, so queued ACQ-1510 with not_bef…",
-   "2026-12-22T02:44Z search +0: 22 Dec 02:4xZ: main still da6ff65; newest Search Console read 19 Dec (the fire payload repeats the older 16 Dec read: does-medicare-pay-for-senior-care 1,631 i…"
+   "2026-12-22T03:12Z build +1: Ledger TOWN-PAGES next step: Des Plaines from the 21 Dec source pack; owner's three-guides-a-day limit used for 21 Dec Chicago, so queued ACQ-1510 with not_bef…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
