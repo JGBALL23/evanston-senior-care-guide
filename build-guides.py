@@ -25794,6 +25794,20 @@ GUIDES = [
                 "trips as they wish.&rdquo; The same page adds: &ldquo;ADA certified "
                 "riders can continue to ride free on CTA, Metra, and Pace fixed "
                 "routes.&rdquo;</p>",
+                "<p>If you ride along: Pace&rsquo;s customer guide says &ldquo;A "
+                "customer also may ride with one companion, such as a friend or family "
+                "member.&rdquo; and &ldquo;Each companion is required to pay the same "
+                "cash fare as the ADA Paratransit eligible customer.&rdquo; A personal "
+                "care attendant rides free only if NITA has certified your parent to "
+                "travel with one: &ldquo;One PCA can ride with an ADA-eligible customer "
+                "if the customer has been certified by NITA to ride with a PCA. The PCA "
+                "is not charged a fare.&rdquo; &ldquo;Customers traveling with a PCA "
+                "and/or companion must reserve space for them when calling to schedule "
+                "their own ride.&rdquo; Two more rules from the same guide: "
+                "&ldquo;Customers must cancel their trip at least 2 hours before the "
+                "scheduled pick-up time to avoid the trip being classified as a "
+                "late-canceled trip.&rdquo; and &ldquo;An exact fare is required; "
+                "drivers cannot make change.&rdquo;</p>",
                 "<p>Age alone does not qualify a parent: NITA certifies riders by "
                 "their ability to use the regular buses and trains. To apply, call "
                 "NITA&rsquo;s ADA Paratransit Certification program at 312-663-HELP "
@@ -25879,7 +25893,9 @@ GUIDES = [
                 "household with income above $35,000. The City lists Pace paratransit ticket purchases among "
                 "the uses. &ldquo;For security reasons, transportation debit cards "
                 "must be picked up in-person by the cardholder; debit cards will not "
-                "be mailed.&rdquo;</p>",
+                "be mailed.&rdquo; There is no fee for the card, but &ldquo;program "
+                "users will need to load at least $5 of their own money on the card at "
+                "the time they pick it up in order to activate the card.&rdquo;</p>",
                 "<p>The page gives these income bands only for a one-person "
                 "household, so for a couple ask the City&rsquo;s Senior Services on "
                 "847-866-2919 or aging@cityofevanston.org. "
@@ -25916,7 +25932,10 @@ GUIDES = [
                 "approved.&rdquo; Once found eligible, complete NITA&rsquo;s Ride "
                 "Free application. <a href=\"/guides/illinois-benefit-access-program/\">"
                 "The Benefit Access guide</a> covers the application; the Senior "
-                "HelpLine is 1-800-252-8966.</p>",
+                "HelpLine is 1-800-252-8966. For the permit itself, NITA says: "
+                "&ldquo;Approximately two months before your permit&rsquo;s expiration "
+                "date, you will receive a renewal notice in the mail with a renewal "
+                "application on the back side of the notice.&rdquo;</p>",
             ]),
             ("When Medicare pays for a ride", [
                 "<p>Medicare.gov&rsquo;s ambulance page gives the rules for Original "
