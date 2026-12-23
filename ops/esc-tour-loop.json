@@ -42224,9 +42224,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdN8BNLRsmLrv2tWyD",
-   "utc": "2026-12-23T14:27Z",
+   "utc": "2026-12-23T14:28Z",
    "since_utc": "2026-12-23T14:27Z",
-   "stock_ready_start": 94
+   "stock_ready_start": 94,
+   "productive_min": 1,
+   "time_s": {
+    "planning": 104
+   },
+   "mark_utc": "2026-12-23T14:28:44Z"
   },
   "monitor": {
    "last_utc": "2026-12-23T08:28Z"
@@ -54097,9 +54102,9 @@
     "evidence": "The demand lane's evidence: public Q&A sites, forums, community boards and news comment sections (type, venue kind and date only); Search Console queries when available.",
     "output": "Topics committed to DEMAND.md's Open list on drafts, at most three open at once (step 7). Deliverable type demand_topic.",
     "why": "Each topic becomes a guide draft at 6 AM the next morning.",
-    "last_checked_utc": "2026-12-22T14:57Z",
-    "next_check_utc": "2026-12-23T14:57Z",
-    "last_result": "22 Dec 15:0xZ: three public-question searches in family wording (Illinois parent assisted living Dec 2026; spouse at home and nursing-home Medicaid; Q&A forum Illinois 2026) returned directory pages and official/legal-aid explainers, no dated family question without an answer; the at-home spouse qu…",
+    "last_checked_utc": "2026-12-23T14:28Z",
+    "next_check_utc": "2026-12-24T14:28Z",
+    "last_result": "23 Dec 14:3xZ: two public-question searches in family wording (Illinois parent assisted living Dec 2026 forum; Parkinson's assisted living or nursing home) returned support-group listings and older national forum threads; the one decision question found (Parkinson's: assisted living or nursing home…",
     "last_added": 0,
     "topic_rule": "In force from 7 Dec 2026 (ACQ-703, Search Console week 28 Nov-4 Dec against 21-27 Nov: Illinois-named guides +36%, VA guides +63%, national Medicare-topic guides -62%): take new guide topics where the answer is Illinois's, the VA's or Evanston's to give (a State program, form, right, deadline or office); national Medicare-only questions wait. Ends when the 9 Dec or 16 Dec Make read shows the Medicare-topic family recovering (impressions a week back above the Illinois-named family's) or the Illinois and VA families no longer rising; the next search-console sweep records which."
    },
@@ -54241,6 +54246,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-23T14:28Z demand-questions +0: 23 Dec 14:3xZ: two public-question searches in family wording (Illinois parent assisted living Dec 2026 forum; Parkinson's assisted living or nursing home) ret…",
    "2026-12-23T13:25Z site-health +0: 23 Dec 13:3xZ: live sitemap 145 URLs all 200 with title and canonical; every internal link resolves (sourcing/ and the January .ics load, outside the sitemap b…",
    "2026-12-23T13:16Z search-presence +0: 23 Dec 13:3xZ: last web-index check 20 Dec (0 of 20); no page affecting the tracked searches changed on main since then except memory-care-evanston and town pa…",
    "2026-12-23T13:16Z asset-gaps +0: 23 Dec 13:3xZ: newest Search Console read is still 19 Dec (already swept); fire payload repeats the 16 Dec read; drafts adds no new evidence (476bda8 DEMAND en…",
@@ -54299,8 +54305,7 @@
    "2026-12-19T02:28Z asset-gaps +0: 19 Dec 02:5xZ: same Search Console read (16 Dec). Checked the one cluster near a gap: 'assisted living responsible party' (13 impr, pos 31.5) is already answer…",
    "2026-12-19T02:28Z live-accuracy +0: 19 Dec 02:4xZ: main moved bded404 -> 25d2e8b (18 Dec package #386-#390 via #392). quotecheck on the 11 guides it changed: 352 quotations, 352 FOUND, 0 NEAR, 0 …",
    "2026-12-19T00:56Z publish-ready +0: 19 Dec 00:58Z: only qualifying page licensed-assisted-living-near-evanston-idph-list is in open Publish batch PR #384 (head 449b00f, open); drafts text unchang…",
-   "2026-12-19T00:56Z draft-review +0: 19 Dec 00:58Z: drafts (b54920f) vs main (25d2e8b) slugs: 1 drafts-only page, licensed-assisted-living-near-evanston-idph-list, packet ends 'Corrections verifie…",
-   "2026-12-18T18:55Z search-console +0: 18 Dec 18:5xZ: the session's launch payload carries Make's Search Console read of 16 Dec 19:11Z (period 16 Nov-13 Dec), the same read already in scoreboard.sea…"
+   "2026-12-19T00:56Z draft-review +0: 19 Dec 00:58Z: drafts (b54920f) vs main (25d2e8b) slugs: 1 drafts-only page, licensed-assisted-living-near-evanston-idph-list, packet ends 'Corrections verifie…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
