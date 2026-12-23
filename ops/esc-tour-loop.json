@@ -551,19 +551,19 @@
    "found_utc": "2026-12-23T16:35Z"
   },
   {
-   "id": "ACQ-1576",
-   "task": "Verify the sentences commit 792d5ea on branch claude/transport-ada-booking-line changed in senior-transportation-evanston (Pace ADA paratransit booking lines)",
+   "id": "ACQ-1577",
+   "task": "Verify the sentences commit da5dd1a on branch claude/transport-ada-booking-line changed in senior-transportation-evanston (the reader's recommended additions)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify-live:senior-transportation-evanston:792d5ea",
+   "key": "verify-live:senior-transportation-evanston:da5dd1a",
    "priority": 1,
-   "evidence": "ACQ-1574 commit 792d5ea, 23 Dec 2026",
+   "evidence": "ACQ-1574 commit da5dd1a, 23 Dec 2026",
    "expected_tour_acquisition_value": "No sentence ships before a second reader verified it; the page ranks at position 8.5 and a family needs the number to call.",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-23T16:44Z"
+   "found_utc": "2026-12-23T16:48Z"
   }
  ],
  "completed": [
@@ -41277,6 +41277,27 @@
    },
    "done_utc": "2026-12-23T16:47Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1576",
+   "task": "Verify the sentences commit 792d5ea on branch claude/transport-ada-booking-line changed in senior-transportation-evanston (Pace ADA paratransit booking lines)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:senior-transportation-evanston:792d5ea",
+   "priority": 1,
+   "evidence": "ACQ-1574 commit 792d5ea, 23 Dec 2026",
+   "expected_tour_acquisition_value": "No sentence ships before a second reader verified it; the page ranks at position 8.5 and a family needs the number to call.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-23T16:44Z",
+   "result": "An independent reader (a fresh agent in this session) checked the sentences commit 792d5ea changed on branch claude/transport-ada-booking-line. quotecheck: all 39 quotations on the page FOUND. The 3 new Pace quotations match pages 7 and 14 of the PDF word for word. The figures (800-554-7599 North Cook County, 866-926-9631 Chicago, suburban booking hours), the scope (hours stated for suburban service only) and the transfer points hold. The PDF link answers 200. Counts for the changed sentences: Quotations checked: 3. Claims scope-checked: 9. Scope defects: 0. Corrections required: 0. Corrections verified. The reader recommended three additions: Pace's 24/7 line 800-606-1282 option 4 for a family unsure of its area, because the guide lists areas, not towns; the Chicago carrier's daily booking hours for a return trip that starts in Chicago; and that only a one-way fare is charged for a connecting trip. These are applied as Improve and verified separately. A whole-page packet (rereview) is still needed before packaging.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/senior-transportation-evanston.md"
+   },
+   "done_utc": "2026-12-23T16:48Z"
   }
  ],
  "blocked": [],
@@ -41287,7 +41308,7 @@
   "picked": "ACQ-1485 done (PR #474); ACQ-1571 done; ACQ-1572 done (PR #475); ACQ-1399 waiting_on_data (to 30 Dec)",
   "why": "Worked: review PRs #474 (Medicare page: assisted-living answers first, verified fix and VA addition) and #475 (CJE caregiver group added); stopped: no-worthwhile-work; resume: 23 Dec Search Console read"
  },
- "last_verified_action": "ACQ-1575 done 2026-12-23T16:47Z: New first contact em-0104a01, not before Mon 4 Jan 2027, for the mailbox the City's Dickinson Hall page prints beside 'Senior Advocate' (read 23 Dec, curl). Th…",
+ "last_verified_action": "ACQ-1576 done 2026-12-23T16:48Z: An independent reader (a fresh agent in this session) checked the sentences commit 792d5ea changed on branch claude/transport-ada-booking-line. quotecheck: all…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42364,7 +42385,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeMXyKcw5MgptZZpz9",
-   "utc": "2026-12-23T16:47Z",
+   "utc": "2026-12-23T16:48Z",
    "since_utc": "2026-12-23T16:27Z",
    "stock_ready_start": 94,
    "productive_min": 5,
@@ -42374,17 +42395,22 @@
     "stock:verify-our-line follow-up +3 (ready 97 of 207)",
     "lab:operations built packet:ops/tools/followup_pool.py",
     "pr:ops/operator/disclosure_check.py, ops/operator/test_disclosure_check.py, ops/operator/send-pass.txt, ops/operator/RE…",
-    "email_draft:ops/proposals/lake-forest-senior-advocate-2026-12-23.md (em-0104a01)"
+    "email_draft:ops/proposals/lake-forest-senior-advocate-2026-12-23.md (em-0104a01)",
+    "verification:ops/reviews/live/senior-transportation-evanston.md"
    ],
    "time_s": {
     "projects": 85,
     "lab: nothing found": 71,
     "stock": 167,
     "lab": 163,
-    "tasks": 771
+    "tasks": 784
    },
-   "mark_utc": "2026-12-23T16:47:57Z",
-   "stock_ready_last": 97
+   "mark_utc": "2026-12-23T16:48:10Z",
+   "stock_ready_last": 97,
+   "current": {
+    "what": "ACQ-1577",
+    "since_utc": "2026-12-23T16:48Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-23T08:28Z"

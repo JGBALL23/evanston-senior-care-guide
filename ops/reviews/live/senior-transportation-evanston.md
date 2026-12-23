@@ -25,3 +25,4 @@ Recommended additions (not defects and no bar to publishing; apply as Improve an
 3. Cost of a transfer trip. Add: "Please note only a one-way fare is required when connecting to another service area." Source, under "Paratransit Transfer Locations" (p. 14). Scope: ADA riders moving between service areas, which covers Evanston to Chicago through Howard or Old Orchard.
 
 Corrections verified
+Reader: agent in cse_014eaiSeMXyKcw5MgptZZpz9
