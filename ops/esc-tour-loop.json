@@ -499,35 +499,6 @@
    "blocked": "Cause found: #427 prints the IDPH hotline in the form's own format inside a word-for-word quotation (\"800-252-4343\") while the sheet prints \"1-800-252-4343\"; tools/test_who_to_call_pdf.py (PHONE = (?:1-)?\\d{3}-\\d{3}-\\d{4}) compares the strings as written, so the same number reads as missing. The quotation cannot change, so the only fix is to the test (compare digits without a leading 1). That is a gate change: for the supervising session to decide, then a one-line test edit and the suites. #427 left out of the 20 Dec package."
   },
   {
-   "id": "ACQ-1485",
-   "task": "EXPERIMENT (review PR against main, after PR #452 merges or closes): on does-medicare-pay-for-senior-care move the five assisted-living sections (who pays instead, Part B, Medicare Advantage, memory care, Illinois; now at 28-31 phone screens of 39.6) up to follow the short answer, keeping their text word for word; the tour ask that follows 'who pays instead' moves with them.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "exp:medicare-page-al-sections-first",
-   "evidence": "Phone walk of the live page 21 Dec 2026 (ops/research via project-discover conversion); Search Console reads 16 and 19 Dec: page 1,631 impressions, position 37.9, 0 clicks, largest query group is assisted-living wording; the top three ranking pages answer assisted living first.",
-   "expected_tour_acquisition_value": "Searchers asking about assisted living reach their answer and the tour ask in about 5 screens instead of 28.",
-   "impact": 3,
-   "confidence": 2,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "Review PR opened with the sections moved word for word, all checks passing, reader verified that no sentence changed; read date set.",
-   "experiment": {
-    "hypothesis": "Placing the assisted-living answers first raises clicks for the assisted-living query group on this page.",
-    "test": "Reorder only, no text change, one PR.",
-    "metric": "Search Console clicks and average position for queries containing 'assisted living' on this page, 28 days before vs 28 days after merge.",
-    "read_when": "28 days after merge",
-    "stop_rule": "No gain in clicks or position at the read: restore the old order in one PR."
-   },
-   "score": 3.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-21T17:38Z",
-   "not_before_utc": "2026-12-23T15:30Z",
-   "note": "Waits for PR #452 (same section) to merge or close.",
-   "note_1223": "23 Dec 15:3xZ (cse_014eaiSePUokr7LhxCtA9EbF): recheck: PR #452 merged 22 Dec 15:30Z; condition met."
-  },
-  {
    "id": "ACQ-1494",
    "task": "Read the holiday post hol-wil-1221 (Wilmette, posted 21 Dec) at +48 hours from Netlify totals: distinct Facebook arrivals tagged hol-wil-1221, the pages they went on to, tour-form views and tour requests; compare with the three 13-17 Dec test posts (ACQ-848) and the PJ11/PJ15 hook reads; record the number in the FB-LINK-POSTS ledger entry and say whether the reopen condition (a hook read at +48 hours that beats the old ones) is met.",
    "workstream": "distribution",
@@ -41141,6 +41112,70 @@
     "ref": "PR #473 OUT line"
    },
    "done_utc": "2026-12-23T14:02Z"
+  },
+  {
+   "id": "ACQ-1571",
+   "task": "Verify the reorder of does-medicare-pay-for-senior-care (commit 9f8b004, PR #474): no sentence changed, every quotation still in scope, every above/below reference still true",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:does-medicare-pay-for-senior-care:9f8b004",
+   "priority": 1,
+   "evidence": "commit 9f8b004 on claude/medicare-al-sections-first (PR #474)",
+   "expected_tour_acquisition_value": "quality gate before the reorder reaches the package",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (independent reader agent)",
+   "done_when": "Reader check lines in ops/reviews/live/does-medicare-pay-for-senior-care.md ending 'Corrections verified' or 'Reopened'",
+   "status": "done",
+   "found_utc": "2026-12-23T15:38Z",
+   "result": "Reader agent checked 9f8b004 (reorder of does-medicare-pay-for-senior-care): every line moved unchanged, 32/32 quotations FOUND, 25/25 cited pages readable, no scope defects in the moved sections, all order-dependent references hold. Reopened one pre-existing attribution fault ('The same page says' pointed to the Compare page). Fixed in d3a4f24 (names Medicare.gov's home health services page); second reader agent verified it: Corrections verified. Recommended addition noted by the first reader (not a defect): 'Three realistic sources' does not name VA pension with Aid and Attendance for a veteran parent; left for a later improve task with its source.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/does-medicare-pay-for-senior-care.md; commits 9f8b004, d3a4f24 (PR #474)"
+   },
+   "sources": [
+    "https://www.medicare.gov/coverage/home-health-services (read 23 Dec 2026)"
+   ],
+   "done_utc": "2026-12-23T15:41Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-1485",
+   "task": "EXPERIMENT (review PR against main, after PR #452 merges or closes): on does-medicare-pay-for-senior-care move the five assisted-living sections (who pays instead, Part B, Medicare Advantage, memory care, Illinois; now at 28-31 phone screens of 39.6) up to follow the short answer, keeping their text word for word; the tour ask that follows 'who pays instead' moves with them.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "exp:medicare-page-al-sections-first",
+   "evidence": "Phone walk of the live page 21 Dec 2026 (ops/research via project-discover conversion); Search Console reads 16 and 19 Dec: page 1,631 impressions, position 37.9, 0 clicks, largest query group is assisted-living wording; the top three ranking pages answer assisted living first.",
+   "expected_tour_acquisition_value": "Searchers asking about assisted living reach their answer and the tour ask in about 5 screens instead of 28.",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Review PR opened with the sections moved word for word, all checks passing, reader verified that no sentence changed; read date set.",
+   "experiment": {
+    "hypothesis": "Placing the assisted-living answers first raises clicks for the assisted-living query group on this page.",
+    "test": "Reorder only, no text change, one PR.",
+    "metric": "Search Console clicks and average position for queries containing 'assisted living' on this page, 28 days before vs 28 days after merge.",
+    "read_when": "28 days after merge",
+    "stop_rule": "No gain in clicks or position at the read: restore the old order in one PR."
+   },
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-21T17:38Z",
+   "not_before_utc": "2026-12-23T15:30Z",
+   "note": "Waits for PR #452 (same section) to merge or close.",
+   "note_1223": "23 Dec 15:3xZ (cse_014eaiSePUokr7LhxCtA9EbF): recheck: PR #452 merged 22 Dec 15:30Z; condition met.",
+   "result": "Review PR #474 against main (branch claude/medicare-al-sections-first): on does-medicare-pay-for-senior-care the six assisted-living sections (who pays instead with its tour ask, what Medicare still pays for in assisted living, Part B, Medicare Advantage, memory care, Illinois) now follow the short answer. Six, not five: 'services listed above' in Part B points to the 'what Medicare still pays for' section, so it moved too and stays true. Reorder only (sorted-line and sorted-character identity checked); one reader-found attribution correction in d3a4f24. Checks: build 146 URLs; test.js 838/838; check-guides 11360/0; citations: 14 dead site-wide, none on this page (27 cited URLs 200 by curl); mobile-nav skipped (no websockets). Reader verified (ACQ-1571). Read date: 28 days after merge, Search Console clicks and position for 'assisted living' queries on this page.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#474"
+   },
+   "lesson": "A reorder can break an 'above'/'below' reference; check them and move the referenced section with the block rather than editing text.",
+   "done_utc": "2026-12-23T15:41Z"
   }
  ],
  "blocked": [],
@@ -41151,7 +41186,7 @@
   "picked": "none",
   "why": "Worked: sweeps +0, TOWN-PAGES step, PJ24/PJ26 reply reads (0 of 9), scout SC6 (0 passed), lab assumption 20 (placements 2 of 16); stopped: no-worthwhile-work; resume: 15:30Z Search Console read or package merge"
  },
- "last_verified_action": "ACQ-1570 dropped 2026-12-23T14:02Z: Not re-cut: #461 carries the Elderwerks listing that #469 already carries, cut on main d35d50f with decision (c) of ACQ-1542 (reader: publish-ready, ACQ-1545) …",
+ "last_verified_action": "ACQ-1485 done 2026-12-23T15:41Z: Review PR #474 against main (branch claude/medicare-al-sections-first): on does-medicare-pay-for-senior-care the six assisted-living sections (who pays instead…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42227,18 +42262,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSePUokr7LhxCtA9EbF",
-   "utc": "2026-12-23T15:38Z",
+   "utc": "2026-12-23T15:41Z",
    "since_utc": "2026-12-23T15:27Z",
    "stock_ready_start": 94,
    "time_s": {
-    "tasks": 620,
+    "tasks": 811,
     "planning": 70
    },
-   "mark_utc": "2026-12-23T15:38:30Z",
-   "current": {
-    "what": "plan:search",
-    "since_utc": "2026-12-23T15:38Z"
-   }
+   "mark_utc": "2026-12-23T15:41:41Z",
+   "productive_min": 4,
+   "deliverables": [
+    "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md; commits 9f8b004, d3a4f24 (PR #474)",
+    "pr:#474"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-23T08:28Z"
@@ -53519,9 +53555,10 @@
      436,
      437,
      438,
-     472
+     472,
+     474
     ],
-    "owner_open": 24,
+    "owner_open": 25,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-23T15:38Z",
     "last_plan_result": "23 Dec 15:4xZ: crawled all 146 sitemap URLs live: every page 200 at its own canonical with one h1; only findings are titles over 70 characters (the site-wide '| Evanston Senior Care Guide' suffix, cosmetic, gate 4) and 3 descriptions of 167-172 characters (cosmetic). Search Console evidence is the …",
