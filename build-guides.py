@@ -172,6 +172,14 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    "win_police": ('Village of Winnetka \u2014 Police Department',
+                   'https://www.villageofwinnetka.org/198/Police'),
+    "win_faq": ('Village of Winnetka \u2014 Frequently Asked Questions (Police and Fire)',
+                'https://www.villageofwinnetka.org/FAQ.aspx'),
+    "win_walkin": ('Village of Winnetka \u2014 Fire Department Walk-In Services',
+                   'https://www.villageofwinnetka.org/422/Walk-In-Services'),
+    "win_meds": ('Village of Winnetka \u2014 Expired/Unused Medications',
+                 'https://www.villageofwinnetka.org/424/ExpiredUnused-Medications'),
     # Memory care in Evanston landing page, read 2026-12-22.
     "medicare_nh_choosing_page": ('Medicare.gov \u2014 How do I choose a nursing home?',
                                   'https://www.medicare.gov/providers-services/original-medicare/nursing-homes/choosing'),
@@ -29956,6 +29964,193 @@ GUIDES = [
         ],
         "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
+    # Who to call in Winnetka, 22 Dec 2026 (ESCG worker play TOWN-PAGES,
+    # cse_014eaiSciTkjo8HcNsc3RXAZ), on the pattern of the Wilmette page.
+    # Sources read that day: the Village of Winnetka's Police page, its FAQ,
+    # the Fire Department's Walk-In Services, Expired/Unused Medications and
+    # Sharps Disposal pages, North Shore Senior Center's Support and
+    # Resources, Caregiver Support, Memory Care Programs and Adult Day
+    # Program pages and the Department on Aging pages the Wilmette page uses.
+    # The Village has no senior services page; New Trier Township's own site
+    # refused automated reading that day, so the township is not described.
+    # Offices and role numbers only; no person is named.
+    {
+        "slug": "winnetka-who-to-call",
+        "bridge": ("A list of Winnetka offices can point you to the right desk; "
+                   "it cannot say how much help your parent needs each day."),
+        "reviewed": "2026-12-22",
+        "title": "Who to Call in Winnetka When a Parent Needs Help",
+        "h1": "Who to call in Winnetka when an older parent needs help",
+        "desc": ("Public offices for Winnetka families with an older parent: "
+                 "the police social worker, the special-needs registry, North "
+                 "Shore Senior Center and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For most first questions about an older parent in "
+                   "Winnetka, start with North Shore Senior Center, "
+                   "847-784-6000, or the state&rsquo;s Senior HelpLine, "
+                   "1-800-252-8966.</strong> The center, at 161 Northfield Road "
+                   "in Northfield, has case managers for eligible people, after "
+                   "an assessment; that line is 847-784-6040. Inside the "
+                   "Village, the Winnetka Police Department&rsquo;s social "
+                   "worker gives &ldquo;resource and referral information&rdquo; "
+                   "to residents of all ages without charge, on 847-716-3440. "
+                   "For suspected abuse, neglect or exploitation of an older "
+                   "person living in the community, the statewide, 24-hour "
+                   "Adult Protective Services Hotline is 1-866-800-1409; for a "
+                   "parent in a nursing home, the state&rsquo;s line is the "
+                   "Illinois Department of Public Health&rsquo;s Nursing Home "
+                   "Complaint Hotline, 1-800-252-4343."),
+        "sources": srcs("nssc_support", "nssc_caregiver", "nssc_memory",
+                        "nssc_how", "win_police", "win_faq", "win_walkin",
+                        "win_meds", "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>North Shore Senior Center case management.</strong> "
+                "The center says: &ldquo;Our case managers can assist eligible "
+                "individuals with various facets of community support.&rdquo; "
+                "It lists applying for benefits, help in the home, "
+                "home-delivered meals and access to medical care among the "
+                "usual needs, and says the program &ldquo;requires an "
+                "assessment to determine an individual&rsquo;s needs before a "
+                "plan of care can be implemented.&rdquo; Call "
+                '<a href="tel:+18477846040">847-784-6040</a>. The center&rsquo;s '
+                'main line is <a href="tel:+18477846000">847-784-6000</a>, at '
+                "161 Northfield Road, Northfield. On the same page it says its "
+                "trained volunteers give free benefits counseling, including "
+                "the Senior Health Insurance Program (SHIP) for Medicare "
+                "questions.</p>",
+                "<p><strong>State-funded help at home.</strong> The center also "
+                "lists the state&rsquo;s Community Care Program, which it says "
+                "&ldquo;provides eligible older adults with comprehensive care "
+                "coordination&rdquo;, with help in the home. Among the "
+                "conditions its page lists are &ldquo;60 years old or "
+                "older&rdquo;, &ldquo;A resident of Illinois&rdquo; and "
+                "&ldquo;non-exempt assets of $17,500 or less&rdquo;, and an "
+                "assessed need for long-term care; call 847-784-6040.</p>",
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+                "<p><strong>The police social worker.</strong> The Village of "
+                "Winnetka says: &ldquo;The Winnetka Police Department employs a "
+                "social worker to provide short-term counseling services to "
+                "individuals, groups and families, as well as crisis "
+                "intervention, resource and referral information and community "
+                "education to Winnetka residents of all ages.&rdquo; It adds "
+                "&ldquo;Services are provided without charge.&rdquo; Call "
+                '<a href="tel:+18477163440">847-716-3440</a>. The Police '
+                "Department is at 410 Green Bay Road; its non-emergency number "
+                'is <a href="tel:+18475016034">847-501-6034</a>.</p>',
+            ]),
+            ("A parent with memory loss, or who lives alone", [
+                "<p><strong>The special-needs registry.</strong> The Village "
+                "says: &ldquo;Family members who may walk away or otherwise "
+                "become missing and are unable to provide identifying "
+                "information (e.g. persons with Alzheimer&rsquo;s, Autism, "
+                "Down&rsquo;s syndrome, stroke victims), can register with the "
+                "Winnetka Police Department to help assist their safe return "
+                "home.&rdquo; For more information it gives Records, "
+                '<a href="tel:+18475016034">847-501-6034</a>.</p>',
+                "<p><strong>Smoke detectors and life support at home.</strong> "
+                "The Village says the Winnetka Fire Department &ldquo;will assist "
+                "special-needs citizens with the installation of smoke "
+                "detectors&rdquo;; call "
+                '<a href="tel:+18475016029">847-501-6029</a>. It also says it '
+                "&ldquo;will give priority to restoring service to homes where "
+                "life support equipment is in use&rdquo;, and asks households "
+                "to tell the Water and Electric Department, "
+                '<a href="tel:+18477163558">847-716-3558</a>.</p>',
+                "<p><strong>Walk-in help at the fire station.</strong> The Fire "
+                "Department offers &ldquo;walk-in services at the fire station, "
+                "Monday through Friday from 8:30 AM to 5 PM&rdquo;, at 428 Green "
+                "Bay Road, among them a blood pressure check and the disposal "
+                "of expired or unused medication and of sharps. It says "
+                "&ldquo;There is no charge for any of these services.&rdquo; The "
+                "medication box &ldquo;cannot accept liquid or loose "
+                "medications.&rdquo;</p>",
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>The Department on Aging says: &ldquo;To report suspected "
+                "abuse, neglect, exploitation of and self-neglect of an older "
+                "person, call the statewide, 24-hour Adult Protective Services "
+                'Hotline&rdquo;: <a href="tel:+18668001409">1-866-800-1409</a>. '
+                "On the same page it says APS covers &ldquo;adults age 60 or older, "
+                "and adults age 18-59 with disabilities living in the "
+                "community&rdquo;. For a parent who lives in a nursing facility, "
+                "the Department&rsquo;s Report Abuse page says to call the "
+                "Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and Family "
+                "Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in suburban Cook County, the Department&rsquo;s list of "
+                "regional Long-Term Care Ombudsman programs gives Legal Aid "
+                'Chicago, <a href="tel:+18884018200">(888) 401-8200</a>, for '
+                "&ldquo;Suburban Cook County (Except the City of Evanston)&rdquo;.</p>",
+            ]),
+            ("Rides, memory loss and a break for the caregiver", [
+                "<p><strong>Rides to the doctor or dentist.</strong> North Shore "
+                "Senior Center runs an Escorted Transportation Service. It says "
+                "&ldquo;There are no fees for this service&rdquo; and &ldquo;ETS "
+                "is open to residents of Northfield and New Trier "
+                "townships&rdquo;; Winnetka is in New Trier Township. The service "
+                "is for &ldquo;appointments scheduled between 9 a.m. and 3:30 "
+                "p.m.&rdquo;, Monday through Friday, and &ldquo;At least 7 days "
+                "advance notice is required.&rdquo; The center says "
+                "&ldquo;Lake Forest Hospital, Lutheran General Hospital, and "
+                "Northwestern Memorial Hospital&rdquo; are outside its service "
+                "area. Register on "
+                '<a href="tel:+18472426257">847-242-6257</a>; registered riders '
+                'request rides on <a href="tel:+18477846053">847-784-6053</a>.</p>',
+                "<p><strong>Memory loss.</strong> The center&rsquo;s Memory "
+                "Caf&eacute; is &ldquo;a friendly, and supportive space for people "
+                "with memory loss and their care partners&rdquo;, and "
+                "&ldquo;meets on the second Monday of every month&rdquo;; to "
+                "register, the center gives caregiversupport@nssc.org or "
+                '<a href="tel:+18477846041">847-784-6041</a>. Its adult day '
+                "program for people with memory loss takes enrollment forms at "
+                "1779 Winnetka Road in Northfield; call "
+                '<a href="tel:+18472426250">847-242-6250</a>. Its page lists a '
+                "morning or afternoon at $100 a day and a full day at $150, and "
+                "says &ldquo;To secure a spot, a 1-month payment in advance is "
+                "required.&rdquo;</p>",
+                "<p><strong>A break for the family caregiver.</strong> The "
+                "center describes respite as help in the home, adult day "
+                "service or a brief stay in a nursing facility. Among its "
+                "conditions, the person cared for must &ldquo;reside in Evanston, or the townships of Maine, "
+                "New Trier, Niles, or Northfield&rdquo; and have had a "
+                "comprehensive care coordination assessment with the center in "
+                "the past 12 months. Its Caregiver Support line is "
+                '<a href="tel:+18477846041">847-784-6041</a>, or '
+                "caregiversupport@nssc.org.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices next door, see "
+                '<a href="/guides/wilmette-who-to-call/">who to call in '
+                'Wilmette</a> and <a href="/guides/glenview-who-to-call/">who to '
+                "call in Glenview</a>. Numbers and hours are as printed on each "
+                "office&rsquo;s own page on 22 December 2026; offices can change "
+                "them, so the sources below link to each page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
 ]
 
 
@@ -30336,6 +30531,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # Winnetka who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
+    "winnetka-who-to-call": [
+        "wilmette-who-to-call",
+        "glenview-who-to-call",
+        "illinois-elder-abuse-reporting"],
     # Caregiver support groups near Evanston (ESCG worker ACQ-1399, 22 Dec 2026):
     # named from the caregiver-program guide (in place of the respite guide, still
     # named by three) and from the dementia-evaluation guide (in place of the
@@ -30445,7 +30645,7 @@ RELATED = {
     "glenview-who-to-call": [
         "morton-grove-who-to-call",
         "park-ridge-who-to-call",
-        "illinois-elder-abuse-reporting"],
+        "winnetka-who-to-call"],
     # 19 Dec 2026 (ESCG worker ACQ-1307): the Glenview page, next door,
     # replaces illinois-elder-abuse-reporting here (the build's RELATED check
     # confirms that guide keeps its inbound links).
@@ -30476,7 +30676,7 @@ RELATED = {
     # that guide keeps its inbound links).
     "wilmette-who-to-call": [
         "evanston-who-to-call",
-        "highland-park-who-to-call",
+        "winnetka-who-to-call",
         "illinois-elder-abuse-reporting"],
     "nursing-homes-evanston": [
         "does-medicare-pay-for-senior-care",
@@ -31747,6 +31947,11 @@ CARDS = {
         "Respite care in Evanston",
         "Where an Evanston family caregiver can get a break: the local "
         "Caregiver Resource Center, adult day, hospice and VA respite."),
+    "winnetka-who-to-call": (
+        "Getting oriented",
+        "Who to call in Winnetka when a parent needs help",
+        "The police social worker and special-needs registry, North Shore "
+        "Senior Center, the state Senior HelpLine and abuse reporting."),
     "wilmette-who-to-call": (
         "Getting oriented",
         "Who to call in Wilmette when a parent needs help",
