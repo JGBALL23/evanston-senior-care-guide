@@ -41739,17 +41739,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeZtsTyfbRpgZoHDBs",
-   "utc": "2026-12-23T02:18Z",
+   "utc": "2026-12-23T02:19Z",
    "since_utc": "2026-12-23T02:12Z",
    "stock_ready_start": 94,
-   "current": {
-    "what": "plan:demand",
-    "since_utc": "2026-12-23T02:17Z"
-   },
    "time_s": {
-    "planning": 360
+    "planning": 360,
+    "lab: nothing found": 80
    },
-   "mark_utc": "2026-12-23T02:18:00Z"
+   "mark_utc": "2026-12-23T02:19:20Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
@@ -74128,10 +74126,10 @@
      "marker": null
     },
     "assets": {
-     "last_utc": "2026-12-22T17:30Z",
-     "run": "cse_014eaiSdJVPgXfdGDDUnZ8t1",
+     "last_utc": "2026-12-23T02:19Z",
+     "run": "cse_014eaiSeZtsTyfbRpgZoHDBs",
      "project": null,
-     "result": "Lab look, own question under lens \"assets\" (22 Dec 2026): what will the next town page (Deerfield, built from the source pack ops/research/town-deerfield-sources-2026-12-22.md) actually reach? FACT: its three outside domains are already written to, stocked or screened (pool-check today: deerfield.il.us screened 13 Dec no route; westdeerfieldtownship.org stocked em-1228v01; ageguide.org shipped em-1215s02), so it opens no verify-our-line send. FACT: the Highland Park/Deerfield/Northbrook groups ban promotion (ops/research/fb-groups-not-joined-2026-12-21.md line 18), so it gets no group landing…",
+     "result": "{\"result\": \"Lens assets, 23 Dec 02:2xZ. Read: Search Console read of 19 Dec (ops/research/gsc-2026-12-19-chrome.md, all 107 pages) filtered to pages at average position 10.5 or better with 10+ impressions; main's live sitemap (145 URLs, all 200 at 02:2xZ). Candidates: (1) title/description rewrite on page-1 pages with no click: 14 such pages (unsafe-driving 49 imp at 5.9, redetermination 39 at 10.4, bed-hold 27 at 6.6, incontinence 26 at 8.7, come-and-go 20 at 7.7, nine more with 10-14). Together about 250 impressions in 28 days: at typical page-1 rates that is 5-10 clicks a month, mostly fam…",
      "marker": null
     },
     "benchmarks": {
@@ -74234,6 +74232,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-23T02:19Z",
+     "run": "cse_014eaiSeZtsTyfbRpgZoHDBs",
+     "lens": "assets",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "quick": true,
+     "result": "{\"result\": \"Lens assets, 23 Dec 02:2xZ. Read: Search Console read of 19 Dec (ops/research/gsc-2026-12-19-chrome.md, all 107 pages) filtered to pages at average position 10.5 or better with 10+ impressions; main's live sitemap (145 URLs, all 200 at 02:2xZ). Candidates: (1) title/description rewrite on page-1 pages with no click: 14 such pages (unsafe-driving 49 imp at 5.9, redetermination 39 at 10.4, bed-hold 27 at 6.6, incontinence 26 at 8.7, come-and-go 20 at 7.7, nine more with 10-14). Together about 250 impressions in 28 days: at typical page-1 rates that is 5-10 clicks a month, mostly families with a benefits or rules question, not choosing a community; a 28-day read of each could not tell a change from noise; and the earlier title tests (ACQ-492 and the six search titles of 366d682) are read from 28 Dec, so the method is measured first. Not built. (2) A bundle of guides for one decision handed out by an intermediary: that is play PRINTABLES, held on owner line C (arrival channel on the form). Not built. (3) Next town page (Northfield, Highwood, Lake Bluff: towns of about 5,000 to 6,000; Glencoe and Kenilworth sources still 403): 15 town pages are live and the first read that can show whether they are found is today's Search Console read; a 16th small town before that read is volume on an untested play. Not built. Reopen: the 23 Dec Search Console read (town-page impressions; page-1 pages' clicks) and the 28 Dec read of the title tests.\"}"
+    },
     {
      "utc": "2026-12-23T01:45Z",
      "run": "cse_014eaiSdSuuHFQ27DKXK6fsJ",
@@ -74973,20 +74983,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lab look, lens assumptions, 20 Dec 2026 (worker cse_014eaiSeySiWd1VA6hdjC1ZT). Assumption taken: 11 with LOCAL-INTENT, \"a line on a page that ranks for local choosing searches is worth more than our own rank\" (if false, the placement work on local pages would be the wrong lever). Look made today outside the repository: web search for six Evanston choosing queries (memory care, assisted living, assisted living cost, nursing home, senior living resources, dementia care; sub-agent read, pages opened). Result: evanstonseniorcareguide.com in none of the six. Page one is directories and operators in every case; \"assisted living evanston il\", \"assisted living cost evanston\" and \"nursing home evanston il\" show no non-directory page at all. The only non-directory results are three City of Evanston Senior Services pages (Dementia Friendly Evanston resources, Dementia Friendly Evanston, Senior Resources) and the Evanston Public Library housing directory (404 today). Same shape as the page-one read of 3 Dec (page-one-local-searches-2026-12-03.md), 17 days on. Decision: KEEP the assumption. The City's dementia resources page is still the one placement target that ranks for the memory-care and dementia searches; it is already written to and watched (placement_watch city-dementia-friendly, city-senior-resources; growth.json). No new target, so nothing built: an empty sprint. What would change it: a page one that shows a hospital, township or news resource page, or a placement on a City page (placement_watch). New candidate moves: none beyond what is queued."
-    },
-    {
-     "utc": "2026-12-20T16:11Z",
-     "run": "cse_014eaiSdE2FbEqeQPVn2kYZy",
-     "lens": "operations",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/tools/since_last.py"
-     ],
-     "beyond_cadence": true,
-     "minutes": 1,
-     "quick": false,
-     "result": "Lens operations, 20 Dec 16:2xZ. Judged yesterday's change first: ops/tools/since_last.py (18 Dec) KEEP - run this session it showed at once the supervisor's #427 decision and the package correction, the two tasks this session finished. Efficiency 19 Dec 16:10Z to 20 Dec 16:10Z: 32 sessions, median 3 min, 28 under 30 min, 26 no-worthwhile-work, 27 empty lab sprints; status read via digest. The biggest cost (sessions that start, re-derive that nothing moved, and close) already has two proposals waiting with the supervising session (2026-12-18-since-last-digest, 2026-12-19-stock-due-when-every-class-used-up); a third would repeat them, so none written. The cost this session met: about six reads to establish that 9 pages of package #442 (merged 15:30Z) answering 404 live meant the publish-after-merge task had not run yet (live.json main 544adc8, 19 Dec 16:31Z), not a defect. Built: since_last.py now prints deploy {main_head, live_main, main_ahead_of_live} from one read-only ls-remote. Tested 20 Dec: d8b03b6 ahead of 544adc8, true. Number it should move: reads spent on a pending deploy (about 6 to 1); undo: remove the deploy block."
     }
    ],
    "lenses": [
@@ -75137,9 +75133,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
-    "empty_minutes": 0,
-    "last_utc": "2026-12-23T01:45Z",
+    "empty_streak": 2,
+    "empty_minutes": 1,
+    "last_utc": "2026-12-23T02:19Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
