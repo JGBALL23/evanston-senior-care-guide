@@ -534,24 +534,6 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
-  },
-  {
-   "id": "ACQ-1582",
-   "task": "RECOMMENDED ADDITION from ops/reviews/live/local-record-links.md: on live guide illinois-assisted-living-involuntary-move-out, one sourced sentence naming Illinois' Supportive Living Program as the Medicaid route for a parent moved out for nonpayment or on Medicaid, linking /guides/illinois-supportive-living-program/. Read the claim on an official source the same day (HFS SLP pages). Add it to open PR #477 as one commit, then have one independent reader verify it.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "followup",
-   "key": "addition:local-record-links:slp-move-out",
-   "priority": 2,
-   "evidence": "Reader packet ops/reviews/live/local-record-links.md, 23 Dec 2026 (Recommended additions)",
-   "expected_tour_acquisition_value": "a family facing a move-out for money learns the Medicaid-paid assisted living route before choosing a nursing home",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "commit on claude/local-record-links with the sentence sourced the same day, checks pass, reader verification recorded in the packet",
-   "status": "ready",
-   "found_utc": "2026-12-23T19:43Z"
   }
  ],
  "completed": [
@@ -41420,6 +41402,52 @@
    },
    "done_utc": "2026-12-23T19:43Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1582",
+   "task": "RECOMMENDED ADDITION from ops/reviews/live/local-record-links.md: on live guide illinois-assisted-living-involuntary-move-out, one sourced sentence naming Illinois' Supportive Living Program as the Medicaid route for a parent moved out for nonpayment or on Medicaid, linking /guides/illinois-supportive-living-program/. Read the claim on an official source the same day (HFS SLP pages). Add it to open PR #477 as one commit, then have one independent reader verify it.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "addition:local-record-links:slp-move-out",
+   "priority": 2,
+   "evidence": "Reader packet ops/reviews/live/local-record-links.md, 23 Dec 2026 (Recommended additions)",
+   "expected_tour_acquisition_value": "a family facing a move-out for money learns the Medicaid-paid assisted living route before choosing a nursing home",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "commit on claude/local-record-links with the sentence sourced the same day, checks pass, reader verification recorded in the packet",
+   "status": "done",
+   "found_utc": "2026-12-23T19:43Z",
+   "result": "Applied on PR #477 (claude/local-record-links). a0d87d4 added an SLP paragraph to illinois-assisted-living-involuntary-move-out, from HFS slf.html read 23 Dec. The reader reopened it for scope: it did not say SLP pays only in a certified site. 6d32a7c corrects it: ask HFS's Bureau of Long-Term Care (217-782-0545 / 844-528-8444, from the resident fact sheet read 23 Dec); the program pays only in an HFS-certified site exempt from the Assisted Living and Shared Housing Act, so it means a move. Checks: build, test.js 838/838, check-guides 11360/11360, quotecheck 13/13.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "6d32a7c"
+   },
+   "done_utc": "2026-12-23T19:48Z"
+  },
+  {
+   "id": "ACQ-1583",
+   "task": "Verify the sentence commit on claude/local-record-links added to illinois-assisted-living-involuntary-move-out (ACQ-1582)",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "verify-live:illinois-assisted-living-involuntary-move-out:slp",
+   "priority": 1,
+   "evidence": "ACQ-1582 commit on claude/local-record-links",
+   "expected_tour_acquisition_value": "quality gate before the PR enters the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the changed sentence re-read against HFS's SLP page; packet line 'Corrections verified' or 'Reopened'",
+   "status": "done",
+   "found_utc": "2026-12-23T19:44Z",
+   "result": "Independent reader agents: a0d87d4 Reopened (setting scope defect: SLP means a move to a certified site; corrected sentence and HFS number given). 6d32a7c Corrections verified: 13/13 quotations found, phone numbers and the exemption read on HFS's resident fact sheet 23 Dec, link on main. Further recommended addition (SLP age and income) left to the linked SLP guide. Packet ops/reviews/live/local-record-links.md.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/local-record-links.md"
+   },
+   "done_utc": "2026-12-23T19:48Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -41430,7 +41458,7 @@
   "picked": "none",
   "why": "Worked: channels lab look (local decision-search results: all non-commercial keepers already on record), no new task; stopped: no-worthwhile-work; resume: Search Console read after 19 Dec or an owner answer"
  },
- "last_verified_action": "ACQ-1581 done 2026-12-23T19:43Z: Independent reader agent (fresh context, this session) checked df2332a on claude/local-record-links: quotecheck on all five pages found 98 of 98 quotations, no…",
+ "last_verified_action": "ACQ-1583 done 2026-12-23T19:48Z: Independent reader agents: a0d87d4 Reopened (setting scope defect: SLP means a move to a certified site; corrected sentence and HFS number given). 6d32a7c Corr…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42507,21 +42535,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdJTQyP4ML2mpQqJKf",
-   "utc": "2026-12-23T19:43Z",
+   "utc": "2026-12-23T19:48Z",
    "since_utc": "2026-12-23T19:27Z",
    "stock_ready_start": 33,
-   "productive_min": 7,
+   "productive_min": 12,
    "deliverables": [
     "project:PJ30 search",
     "pr:#477",
+    "verification:ops/reviews/live/local-record-links.md",
+    "correction:6d32a7c",
     "verification:ops/reviews/live/local-record-links.md"
    ],
    "time_s": {
     "projects": 177,
     "planning": 53,
-    "tasks": 771
+    "tasks": 1073
    },
-   "mark_utc": "2026-12-23T19:43:41Z"
+   "mark_utc": "2026-12-23T19:48:43Z"
   },
   "monitor": {
    "last_utc": "2026-12-23T08:28Z"
