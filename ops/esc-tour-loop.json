@@ -42100,14 +42100,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScZBAKQt2VJP64QuXT",
-   "utc": "2026-12-23T04:02Z",
+   "utc": "2026-12-23T04:04Z",
    "since_utc": "2026-12-23T03:42Z",
    "stock_ready_start": 94,
    "time_s": {
     "monitor": 146,
-    "tasks": 1064
+    "tasks": 1064,
+    "lab": 154
    },
-   "mark_utc": "2026-12-23T04:02:10Z",
+   "mark_utc": "2026-12-23T04:04:44Z",
    "deliverables": [
     "verification:PR 467 / main d35d50f0",
     "verdict:PR 384",
@@ -42118,9 +42119,14 @@
     "verdict:PR 437",
     "verdict:PR 438",
     "verdict:PR 461",
-    "pr:PR 472"
+    "pr:PR 472",
+    "lab:objectives built pr:472, task:ACQ-1566"
    ],
-   "productive_min": 1
+   "productive_min": 1,
+   "current": {
+    "what": "ACQ-1566",
+    "since_utc": "2026-12-23T04:02Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-23T03:44Z"
@@ -74550,10 +74556,10 @@
    "about": "PROJECT DISCOVERY since 2026-11-28T16:30Z, on Joseph's words of 28 Nov 2026: \"When all frontier questions are exhausted and existing projects are waiting, there is no guaranteed independent project-discovery assignment. Implement a bounded, evidence-based discovery assignment that remains eligible independently of existing project and lane cooldowns, within our usage reserve.\" The helper holds the lenses (PD_LENSES in ops/loopctl.py: objectives, intermediaries, search-demand, local-intent, visitors, calendar, assets, benchmarks) and the method (status prints both under project_discovery when the assignment is due). Eligible when a lens is due, no project step is due, no frontier question is open and the usage reserve has room; it looks at no lane, cooldown or owner limit. Bounds: one lens per cadence (7, 14 or 28 days: how often that evidence changes; the search lens also as soon as a newer Search Console read is recorded), one assignment per session, and a failed project reopens one lens for its replacement. state and log are written by project-discover only. SINCE 2026-11-30 the lenses are listed in planner/project_discovery/lenses: the eight of the helper, word for word, plus a ninth, 'channels' (ways of reaching families that are not a Facebook group post, a referral email or a guide page), on Joseph's words of 29 Nov 2026: \"there are still ways and you have the power to look up any strategy\". A list here replaces the helper's own list, so a new helper release that changes its lenses must be copied into this list.",
    "state": {
     "objectives": {
-     "last_utc": "2026-12-22T18:58Z",
-     "run": "cse_014eaiSbuyHFrjaKA62QLVNC",
+     "last_utc": "2026-12-23T04:04Z",
+     "run": "cse_014eaiScZBAKQt2VJP64QuXT",
      "project": null,
-     "result": "Lens objectives, 22 Dec 2026. Question taken: the quarter's search objective has had no measured movement in 14 days (12 search visitors in 28 days; Search Console 19 Dec: 30 clicks, 5,720 impressions, pos 32.5). The one page that earns search clicks is illinois-benefit-access-program (5 of the payload's period clicks, 438 impressions, pos 18.1), so the cheapest move would be keeping that page right if the program changed. Looked outside today: a web search for 2026 changes to the program, the Department on Aging's Benefit Access pages and application portal in the results (re-apply with 2025…",
+     "result": "Lab look, 23 Dec 2026 (cse_014eaiScZBAKQt2VJP64QuXT). Lens offered: objectives; taken instead with a question of my own, because new evidence arrived this session: a funeral home's emailed answer (00:49Z, to em-1217u02) named the Illinois cap on an irrevocable prepaid funeral contract and the state funeral and burial payment. Question: does the live guide illinois-medicaid-prepaid-funeral give a family spending down for nursing-home Medicaid today's figures? Read: the live page (it said today's cap is not on its sources; it quotes the 2012 $5874), IDHS PM 07-02-08-c and MR #26.04 ($8,434 from…",
      "marker": null
     },
     "intermediaries": {
@@ -74698,6 +74704,21 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-23T04:04Z",
+     "run": "cse_014eaiScZBAKQt2VJP64QuXT",
+     "lens": "objectives",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:472",
+      "task:ACQ-1566"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lab look, 23 Dec 2026 (cse_014eaiScZBAKQt2VJP64QuXT). Lens offered: objectives; taken instead with a question of my own, because new evidence arrived this session: a funeral home's emailed answer (00:49Z, to em-1217u02) named the Illinois cap on an irrevocable prepaid funeral contract and the state funeral and burial payment. Question: does the live guide illinois-medicaid-prepaid-funeral give a family spending down for nursing-home Medicaid today's figures? Read: the live page (it said today's cap is not on its sources; it quotes the 2012 $5874), IDHS PM 07-02-08-c and MR #26.04 ($8,434 from 1 Jan 2026, CPI-U adjusted), PM 22-06-00/01/02/06 (funeral and burial payment, $1,370/$686, offsets), HFS rule-changes page (still $5874). FACT: a stale figure on a live page families reach for a decision about Medicaid spend-down. Built: review PR #472 (all suites pass, quotecheck 23/23), independent reader verification ACQ-1566 started. HYPOTHESIS: practitioners answering the guide's questions are a source of accurate, local-practice corrections; measure: how many replies from a person produce a verified page correction (1 of 1 today). UNKNOWN: whether this page brings an inquiry; it can only end in one via the tour link, so it is potential, not progress."
+    },
     {
      "utc": "2026-12-23T03:15Z",
      "run": "cse_014eaiSennGsWntDLeoy3gWp",
@@ -75437,18 +75458,6 @@
      "minutes": 2,
      "quick": true,
      "result": "Lab look, lens model (20 Dec 2026, worker cse_014eaiSdaiTtN4jMBj3UChRB). Owner direction of 19 Dec: acquisition first; earning research only when no acquisition work stands. Checked first: queue (27, none ready; every open item waits on a dated read 21-30 Dec, on 1 Jan 2027 or on the owner), ledger (29 entries: 13 running with read dates 21 Dec to 13 Feb, 5 needs-owner), stock (21 and 22 Dec full; every class gave nothing on its last search 13-20 Dec), and the Search Console rows in this run's payload (read of 16 Dec, older than the 19 Dec read on file; its near-page-one pages and local queries were all worked already: ACQ-987, 1023, 1269, 1309, 1392). Sources read today (outside pages, through a sub-agent): flsenate.gov (Fla. Stat. 429.195), app.leg.wa.gov (RCW 18.330), azleg.gov (A.R.S. 36-446.14), oregonlegislature.gov (ORS 443), ilga.gov bill status for HB4612 (search snippets only: the host refused direct reads). Candidates weighed: (1) close the open compliance question in the private table with a comparison of states that regulate paid referral agencies: done, recorded in the private table only; (2) a new memory-care-and-Medicaid guide for 'memory care facilities that accept medicaid in illinois' (9 impressions in 28 days, statewide; SEARCH-STATEWIDE is a failed hypothesis for local families and pay-for-memory-care-illinois and illinois-supportive-living-program already answer it): not worth a page; (3) a holiday-visit page: exists (noticed-changes-in-parent-holiday-visit); (4) new outreach classes (podiatry, dental, driver rehabilitation): part of the practices class that gave nothing on 14 Dec, and EMAIL-OFFER is a failed hypothesis. Verdict: one private-table update for the attorney question; nothing to build on the site or for the operator today."
-    },
-    {
-     "utc": "2026-12-20T17:43Z",
-     "run": "cse_014eaiSc34B9u23gA28KjrnW",
-     "lens": "local-seo",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lens local-seo, 20 Dec 2026 17:5xZ (cse_014eaiSc34B9u23gA28KjrnW). Query taken: \"nursing homes Evanston IL\" (decision-search map gap 3: 48 impressions on five nursing-home queries, position 77-86; /guides/nursing-homes-evanston/ has 1 impression). Today's first results page (web search, 20 Dec): caring.com (city page, local page and three facility pages), aplaceformom.com, care.com, superpages, BBB category page, ProPublica Nursing Home Inspect (Alden Estates of Evanston), seniorresource.com, elderguide.com, nursinghomedatabase.com, nursinghomedata.org, assistedlivingmagazine.com. Every result lists the homes by name with ratings or inspection data; none is a local guide-only page. Finding: a page without the homes listed cannot compete there; listing them is the owner's Line D question (PR #434 prepared and reviewed 19 Dec). The independent lever is outside links, which go through the operator, and the link classes in the stock are used up (13-18 Dec). No project: the evidence holds no step that needs neither the owner nor a send."
     }
    ],
    "lenses": [
@@ -75599,9 +75608,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 4,
-    "empty_minutes": 1,
-    "last_utc": "2026-12-23T03:15Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-23T04:04Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
