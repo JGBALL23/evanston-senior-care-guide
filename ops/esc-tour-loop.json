@@ -551,19 +551,19 @@
    "found_utc": "2026-12-23T16:35Z"
   },
   {
-   "id": "ACQ-1575",
-   "task": "em-1130v (the corrected note for Lake Forest's senior center) WAS NOT SENT ON 23 DEC AND NEEDS A NEW TEXT. Its only recipient was the staff mailbox the email of 18 Nov went to. Read on 23 Dec in the owner's browser: the City's staff directory no longer lists that person, and the senior center's page prints seven other addresses, with a Senior Advocate listed in the directory under the senior center. The stored text says the note of 18 November 'reached you', which is not true for a new reader. Write it again as a first contact for the mailbox the City's own page prints for the senior center's Senior Advocate (read that day; a named work mailbox is read at send time and never written into this repository): what the home-care-or-assisted-living comparison gives the families the advocate helps, one question, the default line, the credibility line under the rule for first contacts, the opt-out line. The old item stays on hold with this reason; the new one gets its own tag and a date from 4 Jan 2027.",
-   "workstream": "operator-stock",
-   "lane": "distribution",
-   "source": "supervisor",
-   "key": "rewrite-em-1130v-lake-forest-senior-advocate-20261223",
-   "priority": 2,
-   "evidence": "Preflight of 23 Dec: the address of 18 Nov is not on https://cityoflakeforest.com/community/dickinson_hall/ nor in the City's staff directory (103 addresses read); the page says the center helps older adults 'maintain their independence and remain in their own homes' and names a Senior Advocate. The email of 18 Nov had no reply and no delivery failure in its thread.",
-   "expected_tour_acquisition_value": "A municipal senior center is where North Shore families ask first; one accurate email to the person who answers them is worth more than a correction sent to a mailbox nobody reads.",
-   "executor": "worker (operator stock)",
-   "done_when": "A new ready first-contact item for the senior center's published mailbox is in ops/growth.json with its checks, and em-1130v stays on hold with a pointer to it.",
+   "id": "ACQ-1576",
+   "task": "Verify the sentences commit 792d5ea on branch claude/transport-ada-booking-line changed in senior-transportation-evanston (Pace ADA paratransit booking lines)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:senior-transportation-evanston:792d5ea",
+   "priority": 1,
+   "evidence": "ACQ-1574 commit 792d5ea, 23 Dec 2026",
+   "expected_tour_acquisition_value": "No sentence ships before a second reader verified it; the page ranks at position 8.5 and a family needs the number to call.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-23T16:35Z"
+   "found_utc": "2026-12-23T16:44Z"
   }
  ],
  "completed": [
@@ -41255,6 +41255,28 @@
    },
    "lesson": "A check that fails every text of a kind hides the real failures; give each kind of text its own rule set.",
    "done_utc": "2026-12-23T16:36Z"
+  },
+  {
+   "id": "ACQ-1575",
+   "task": "em-1130v (the corrected note for Lake Forest's senior center) WAS NOT SENT ON 23 DEC AND NEEDS A NEW TEXT. Its only recipient was the staff mailbox the email of 18 Nov went to. Read on 23 Dec in the owner's browser: the City's staff directory no longer lists that person, and the senior center's page prints seven other addresses, with a Senior Advocate listed in the directory under the senior center. The stored text says the note of 18 November 'reached you', which is not true for a new reader. Write it again as a first contact for the mailbox the City's own page prints for the senior center's Senior Advocate (read that day; a named work mailbox is read at send time and never written into this repository): what the home-care-or-assisted-living comparison gives the families the advocate helps, one question, the default line, the credibility line under the rule for first contacts, the opt-out line. The old item stays on hold with this reason; the new one gets its own tag and a date from 4 Jan 2027.",
+   "workstream": "operator-stock",
+   "lane": "distribution",
+   "source": "supervisor",
+   "key": "rewrite-em-1130v-lake-forest-senior-advocate-20261223",
+   "priority": 2,
+   "evidence": "Preflight of 23 Dec: the address of 18 Nov is not on https://cityoflakeforest.com/community/dickinson_hall/ nor in the City's staff directory (103 addresses read); the page says the center helps older adults 'maintain their independence and remain in their own homes' and names a Senior Advocate. The email of 18 Nov had no reply and no delivery failure in its thread.",
+   "expected_tour_acquisition_value": "A municipal senior center is where North Shore families ask first; one accurate email to the person who answers them is worth more than a correction sent to a mailbox nobody reads.",
+   "executor": "worker (operator stock)",
+   "done_when": "A new ready first-contact item for the senior center's published mailbox is in ops/growth.json with its checks, and em-1130v stays on hold with a pointer to it.",
+   "status": "done",
+   "found_utc": "2026-12-23T16:35Z",
+   "result": "New first contact em-0104a01, not before Mon 4 Jan 2027, for the mailbox the City's Dickinson Hall page prints beside 'Senior Advocate' (read 23 Dec, curl). The item carries send_to_page and the words beside the address, and the address hash 0f0a98c39280b9b2; no name or address is in the repository. Text: the page's own sentence on helping older adults 'maintain their independence and remain in their own homes' (FOUND), what the home-care-or-assisted-living comparison gives (Illinois medians $36 an hour and $6,219 a month as the live guide states them, what Original Medicare does not pay at home, Community Care Program and Supportive Living), one question, the default line, the credibility line (policy 9.2), the P.S. opt-out last. disclosure_check PASS with credibility true; similarity_guard ok; the address hash matches no shipped item and no closed address. em-1130v stays on hold with a pointer to em-0104a01.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/lake-forest-senior-advocate-2026-12-23.md (em-0104a01)"
+   },
+   "done_utc": "2026-12-23T16:47Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -41265,7 +41287,7 @@
   "picked": "ACQ-1485 done (PR #474); ACQ-1571 done; ACQ-1572 done (PR #475); ACQ-1399 waiting_on_data (to 30 Dec)",
   "why": "Worked: review PRs #474 (Medicare page: assisted-living answers first, verified fix and VA addition) and #475 (CJE caregiver group added); stopped: no-worthwhile-work; resume: 23 Dec Search Console read"
  },
- "last_verified_action": "ACQ-1573 done 2026-12-23T16:36Z: disclosure_check.py now has kind 'reply'. It applies every email rule (default line once, before the signature; employment sentence when Westminster Place is n…",
+ "last_verified_action": "ACQ-1575 done 2026-12-23T16:47Z: New first contact em-0104a01, not before Mon 4 Jan 2027, for the mailbox the City's Dickinson Hall page prints beside 'Senior Advocate' (read 23 Dec, curl). Th…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42342,25 +42364,26 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeMXyKcw5MgptZZpz9",
-   "utc": "2026-12-23T16:36Z",
+   "utc": "2026-12-23T16:47Z",
    "since_utc": "2026-12-23T16:27Z",
    "stock_ready_start": 94,
-   "productive_min": 3,
+   "productive_min": 5,
    "deliverables": [
     "project:PJ03 execute",
     "project:PJ06 search",
     "stock:verify-our-line follow-up +3 (ready 97 of 207)",
     "lab:operations built packet:ops/tools/followup_pool.py",
-    "pr:ops/operator/disclosure_check.py, ops/operator/test_disclosure_check.py, ops/operator/send-pass.txt, ops/operator/RE…"
+    "pr:ops/operator/disclosure_check.py, ops/operator/test_disclosure_check.py, ops/operator/send-pass.txt, ops/operator/RE…",
+    "email_draft:ops/proposals/lake-forest-senior-advocate-2026-12-23.md (em-0104a01)"
    ],
    "time_s": {
     "projects": 85,
     "lab: nothing found": 71,
     "stock": 167,
     "lab": 163,
-    "tasks": 104
+    "tasks": 771
    },
-   "mark_utc": "2026-12-23T16:36:50Z",
+   "mark_utc": "2026-12-23T16:47:57Z",
    "stock_ready_last": 97
   },
   "monitor": {
