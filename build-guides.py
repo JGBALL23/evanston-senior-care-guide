@@ -1279,6 +1279,10 @@ SRC = {
                              'https://www.communityresourcefinder.org/ResourceView/Index?id=3931986'),
     "epl_memory_cafe": ('Evanston Public Library — Events: Virtual Memory Cafe',
                         'https://evanstonlibrary.bibliocommons.com/v2/events?q=memory%20caf%C3%A9'),
+    # CJE SeniorLife's own flyer for The Care Collective at the Main Library
+    # (ESCG worker, 23 Dec 2026, read that day): its own program only.
+    "cje_care_collective": ('CJE SeniorLife — The Care Collective: A Social Hour for Family Caregivers (flyer)',
+                            'https://cje.net/wp-content/uploads/2026/06/1622_ADS_CareCollective-072826.pdf'),
     "idoa_support_caregivers": ('Illinois Department on Aging — Support for Caregivers',
                                 'https://ilaging.illinois.gov/programs/caregiver.html'),
     # Reverse mortgages and a move into care (ACQ-484), all read 2026-12-06.
@@ -29898,6 +29902,8 @@ GUIDES = [
                    "not tell you whether your parent still needs only what "
                    "you can give at home."),
         "reviewed": "2026-12-22",
+        "figures_except": ("the dates and times of CJE&rsquo;s Care Collective, read "
+                           "from CJE&rsquo;s flyer on 23 December 2026"),
         "title": "Caregiver Support Groups and Memory Caf&eacute;s Near Evanston, IL",
         "h1": "Caregiver support groups and memory caf&eacute;s in and near Evanston",
         "desc": ("Caregiver support in Evanston: the Alzheimer&rsquo;s "
@@ -29921,7 +29927,7 @@ GUIDES = [
                    "the third Saturday of each month. The Helpline answers at any "
                    "hour, day or night."),
         "sources": srcs("alz_finder_epl_group", "epl_memory_cafe", "evanston_dementia",
-                        "alz_helpline", "mesulam_groups", "idoa_caregiver",
+                        "alz_helpline", "cje_care_collective", "mesulam_groups", "idoa_caregiver",
                         "idoa_support_caregivers"),
         "body": [
             ("The monthly caregiver group at the Main Library", [
@@ -29952,7 +29958,19 @@ GUIDES = [
                 "for free in-person and virtual Caregiver Support Groups and "
                 "Education Programs.&rdquo;</p>",
             ]),
-            ("Memory caf&eacute;s: for your parent and you together", [
+                        ("A second group at the Main Library: CJE&rsquo;s Care Collective", [
+                "<p>CJE SeniorLife, a nonprofit that works with older adults, "
+                "runs another group at the Main Library, 1703 Orrington Ave. Its "
+                "flyer calls The Care Collective &ldquo;a bi-monthly social and "
+                "support hour created especially for care partners of people "
+                "living with dementia&rdquo;, &ldquo;peer-facilitated&rdquo;, from "
+                "10:30 a.m. to noon. The next dates it lists are 26 January, 23 "
+                "March and 25 May 2027. It says: &ldquo;Registration encouraged, "
+                "but drop-ins are always welcome!&rdquo; The flyer gives CJE&rsquo;s "
+                "Evanston line, 773.508.1000, and does not say whether there is a "
+                "fee. Check the date with CJE or the library before going.</p>",
+            ]),
+("Memory caf&eacute;s: for your parent and you together", [
                 "<p>A memory caf&eacute; is not a support group for the carer "
                 "alone; the person with memory loss comes too. The Evanston Public "
                 "Library&rsquo;s Virtual Memory Caf&eacute; is an online event on "
@@ -30038,7 +30056,7 @@ GUIDES = [
                 "through it. It asks for no name, no email and no phone number, "
                 "and your answers never leave your device.</p>",
                 "<p>Days, times and places are as each host&rsquo;s own page "
-                "printed them on 22 December 2026. Hosts can change them, so the "
+                "printed them on 22 December 2026 (CJE&rsquo;s flyer on 23 December). Hosts can change them, so the "
                 "sources below link to each page.</p>",
             ]),
         ],
