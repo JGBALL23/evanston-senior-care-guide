@@ -561,19 +561,23 @@
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
   },
   {
-   "id": "ACQ-1548",
-   "task": "Verify the corrections to illinois-medicaid-estate-recovery (commit 71aa409 on claude/accuracy-20261223, ACQ-1547)",
+   "id": "ACQ-1550",
+   "task": "Accuracy audit of the live guide illinois-medicaid-look-back-period (59 impressions, position 20.8 in the 16 Dec payload; last audited 5 Dec)",
    "workstream": "technical",
    "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-medicaid-estate-recovery:71aa409",
-   "priority": 1,
-   "evidence": "commit 71aa409 (ACQ-1547)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent in this session)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
+   "source": "plan",
+   "key": "audit:illinois-medicaid-look-back-period:20261223",
+   "priority": 2,
+   "evidence": "Search Console read in the 22 Dec fire payload: /guides/illinois-medicaid-look-back-period/ 59 impressions, position 20.8; ops/reviews/live/illinois-medicaid-look-back-period.md last 2026-12-05.",
+   "expected_tour_acquisition_value": "A Medicaid transfer rule families act on before a nursing-home or memory-care move stays correct.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet ops/reviews/live/illinois-medicaid-look-back-period.md updated with 'Verdict: holds' or each correction with its source sentence",
+   "score": 6.0,
    "status": "ready",
-   "found_utc": "2026-12-23T00:52Z"
+   "found_utc": "2026-12-23T00:54Z"
   }
  ],
  "completed": [
@@ -40494,6 +40498,27 @@
    },
    "done_utc": "2026-12-23T00:53Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1548",
+   "task": "Verify the corrections to illinois-medicaid-estate-recovery (commit 71aa409 on claude/accuracy-20261223, ACQ-1547)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-estate-recovery:71aa409",
+   "priority": 1,
+   "evidence": "commit 71aa409 (ACQ-1547)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent in this session)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-23T00:52Z",
+   "result": "Reader agent (fresh context) checked commit 71aa409 on illinois-medicaid-estate-recovery: quotecheck 15/15 FOUND; the HFS Guide lists five automatic cases and puts hardship apart, granted only on the heirs request with proof; the new sentence quotes it exactly and its 60-day deadline matches the Application for Hardship Waiver. Corrections verified. PR #470 opened (rolling accuracy branch claude/accuracy-20261223).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "#470"
+   },
+   "done_utc": "2026-12-23T00:54Z"
   }
  ],
  "blocked": [],
@@ -40504,7 +40529,7 @@
   "picked": "none",
   "why": "Worked: seekers lab look (news 19-23 Dec, empty); stopped: no-worthwhile-work; resume: 23 Dec 12:00Z window, #465-#467 live, new Search Console read"
  },
- "last_verified_action": "ACQ-1549 done 2026-12-23T00:53Z: Accuracy audit of medicare-home-health-care on main d35d50f: quotecheck 18/18 FOUND, 5 cited pages read; Medicare.gov home health and costs pages re-read 23 De…",
+ "last_verified_action": "ACQ-1548 done 2026-12-23T00:54Z: Reader agent (fresh context) checked commit 71aa409 on illinois-medicaid-estate-recovery: quotecheck 15/15 FOUND; the HFS Guide lists five automatic cases and …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -41590,14 +41615,19 @@
     "pr:#469",
     "audit:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
     "audit:ops/reviews/live/illinois-medicaid-estate-recovery.md",
-    "audit:ops/reviews/live/medicare-home-health-care.md"
+    "audit:ops/reviews/live/medicare-home-health-care.md",
+    "verification:#470"
    ],
    "time_s": {
-    "tasks": 1395,
+    "tasks": 1433,
     "planning": 133,
     "lab: nothing found": 89
    },
-   "mark_utc": "2026-12-23T00:53:57Z"
+   "mark_utc": "2026-12-23T00:54:35Z",
+   "current": {
+    "what": "ACQ-1550",
+    "since_utc": "2026-12-23T00:54Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
@@ -52720,9 +52750,10 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      307,
-     469
+     469,
+     470
     ],
-    "owner_open": 11,
+    "owner_open": 12,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-22T22:15Z",
     "last_plan_result": "22 Dec 22:13Z: crawl of the live site: 143 sitemap URLs all 200, 19 further internal links/assets all 200; on a clone of main check-guides.js 11125/11125, test.js 838/838, check-mobile-nav exit 0. Outbound links of the five town pages merged today (#460): 46 links, only non-200s are font preconnect…",

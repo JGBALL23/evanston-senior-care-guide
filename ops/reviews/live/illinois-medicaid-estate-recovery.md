@@ -175,3 +175,15 @@ Recommended addition (not a defect): the liens page also offers appeal by email 
 
 Quotations checked: 14. Claims scope-checked: 10. Scope defects: 1. Corrections required: 1.
 Verdict: corrections listed above (1), applied in 71aa409; awaiting the reader check
+
+## Reader check 2026-12-23
+
+Commit 71aa409 on claude/accuracy-20261223 (clone /tmp/reader-illinois-medicaid-estate-recovery). quotecheck: 15 quotations, 15 found, 0 NEAR MATCH, 0 NOT FOUND, 6 cited pages, 0 unreadable. The only quotation in the changed text is #5, FOUND. I also fetched the HFS Guide page myself on 23 Dec 2026. The changed sentences contain no links.
+
+- Removed list item "Recovery would cause the heirs undue hardship", which sat under "The protections that apply automatically" ("without anyone having to ask"). Source, HFS Guide to the Medicaid Estate Recovery Program, under "Are there times when the state will not ask for money back?": the five list items (spouse, child under 21, blind or disabled child, estate $25,000.00 or less, cost of selling more than the property is worth), then, outside that list, "Also, the state will not ask for money when this would cause an undue hardship for the heirs." Under "How does the state define undue hardship?": "The state will not grant a hardship request unless the person's heirs ask for it and provide the requested proof of the hardship." The remaining five items match the source list one for one. Removing hardship makes the list's scope ("without anyone having to ask") match the source. Same scope.
+- New sentence: "HFS names one more case, undue hardship for the heirs, but that one is not automatic: its guide says the state "will not grant a hardship request unless the person's heirs ask for it and provide the requested proof of the hardship", and the request has a 60-day deadline, explained below." Source: the same Guide sentence, under "How does the state define undue hardship?". The words match exactly; the source's " ." is left outside the quotation marks. For the deadline, the Application for Hardship Waiver (PDF) says "no more than 60 calendar days from the date on the Notice of Right to Request Waiver or Estate Recovery accompanying this application". The section the sentence points to, "The hardship waiver, and its 60-day deadline", is further down the same page and gives the full rule. Scope: the guide says heirs of the estate of an Illinois AABD Medicaid recipient, after death; the source says the same. Same scope.
+- Rest of the page: no other sentence still calls hardship automatic. The Short answer and the waiver section say heirs "can ask".
+
+Corrections verified
+Reader: agent in cse_014eaiSdkfVJFMBTxKNSWNkd
+Corrections verified: 2026-12-23, agent in cse_014eaiSdkfVJFMBTxKNSWNkd (commit 71aa409)
