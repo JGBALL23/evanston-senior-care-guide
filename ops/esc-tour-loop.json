@@ -42616,19 +42616,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdLkp95c4j5H4dvifW",
-   "utc": "2026-12-23T20:20Z",
+   "utc": "2026-12-23T20:21Z",
    "since_utc": "2026-12-23T20:12Z",
    "stock_ready_start": 33,
    "time_s": {
     "monitor": 218,
     "tasks": 102,
-    "planning": 160
+    "planning": 160,
+    "projects": 75,
+    "lab: nothing found": 12
    },
-   "mark_utc": "2026-12-23T20:20:00Z",
+   "mark_utc": "2026-12-23T20:21:27Z",
    "deliverables": [
     "verification:PR 473 / main 9a1335e0",
     "verdict:cloud.json scoreboard.search_console_queries read 2026-12-23T18:56Z",
-    "email_draft:ops/proposals/reply-faith-outreach-2026-12-23.md"
+    "email_draft:ops/proposals/reply-faith-outreach-2026-12-23.md",
+    "project:PJ30 search"
    ],
    "productive_min": 2
   },
@@ -75282,10 +75285,16 @@
       "run": "cse_014eaiSdJTQyP4ML2mpQqJKf",
       "result": "The step waits on a Search Console read newer than 23 Dec 18:56Z; Make reads weekly, so the next is due about 30 Dec. Interim numbers are recorded in the step before this one. Nothing else in the step can be done before that read: page 5's title is allowed from 24 Dec, but changing it now would confound that read.",
       "stage": "search"
+     },
+     {
+      "utc": "2026-12-23T20:21Z",
+      "run": "cse_014eaiSdLkp95c4j5H4dvifW",
+      "result": "Interim reading, not the scheduled measure (Make read 23 Dec 18:56Z, period 23 Nov-20 Dec, overlaps the baseline period 9 Nov-6 Dec by two weeks). Impressions, position, clicks against the 9 Dec baseline: estate-recovery 122/8.0/1 -> 120/8.6/1; medicaid-long-term-care 22/8.0/0 -> 87/29.0/0; supportive-living 35/9.5/1 -> 44/9.0/1; care-facility-complaint 49/11.4/0 -> 244/28.0/1; preadmission-screening 184/11.7/1 -> 250/11.5/3; involuntary-move-out 12/15.0/0 -> 19/11.3/0; benefit-access 290/15.2/4 -> 518/18.7/5. Clicks 7 -> 11. No page entered the top five; two pages show wider reach at a deeper average (long-term care, complaint: more impressions for deeper queries, not a fall for the original ones; no per-page query split in the read). FACT: the numbers above. HYPOTHESIS: the impression growth is the site's age and links, not the title changes. Kill rule unchanged: 4 Jan read.",
+      "stage": "search"
      }
     ],
-    "not_before_utc": "2026-12-30T18:00Z",
-    "updated_utc": "2026-12-23T19:49Z"
+    "not_before_utc": "2026-12-30T19:00Z",
+    "updated_utc": "2026-12-23T20:21Z"
    },
    {
     "name": "Every answer becomes a place where families see us: one next step to warm answerers",
@@ -75399,11 +75408,11 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-23T02:44Z",
-     "run": "cse_014eaiSd5XnfKHXBCMeuFjK4",
+     "last_utc": "2026-12-23T20:21Z",
+     "run": "cse_014eaiSdLkp95c4j5H4dvifW",
      "project": null,
-     "result": "Lab look, 23 Dec 2026 02:5xZ-03:1xZ UTC (cse_014eaiSd5XnfKHXBCMeuFjK4). Lens offered: search-demand; taken instead with a question of my own, because that lens had four looks on 20-22 Dec against the 19 Dec read and this launch's payload carries only Make's older read of 16 Dec (no new evidence). Question: this week (24-27 Dec) is the year's peak moment for families who notice a parent's decline on a holiday visit; does the live site meet that family where it lands and lead it to the tour form? Read today: the live sitemap (145 URLs) and all 145 live pages by curl; the live home page; researc…",
-     "marker": "2026-12-19T15:31Z"
+     "result": "Lab look, 23 Dec 2026 (cse_014eaiSdLkp95c4j5H4dvifW), lens search-demand, on the Make Search Console read of 23 Dec 18:56Z (23 Nov-20 Dec: 5,607 impressions, 36 clicks, position 31.8; 19 Dec read: 5,720, 30, 32.5). Question: which cluster or page that no live project covers has real impressions and a reachable gain? (1) Pages ranking 8-40 or top 10 without clicks: estate recovery, Medicaid long-term care, Supportive Living, complaint, preadmission screening, move-out and BAP are the PJ30 set (interim numbers logged on PJ30: no page in the top five; clicks 7 -> 11). Covered. (2) Evanston decis…",
+     "marker": "2026-12-23T18:56Z"
     },
     "local-intent": {
      "last_utc": "2026-11-28T18:07Z",
@@ -75533,6 +75542,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-23T20:21Z",
+     "run": "cse_014eaiSdLkp95c4j5H4dvifW",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": false,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lab look, 23 Dec 2026 (cse_014eaiSdLkp95c4j5H4dvifW), lens search-demand, on the Make Search Console read of 23 Dec 18:56Z (23 Nov-20 Dec: 5,607 impressions, 36 clicks, position 31.8; 19 Dec read: 5,720, 30, 32.5). Question: which cluster or page that no live project covers has real impressions and a reachable gain? (1) Pages ranking 8-40 or top 10 without clicks: estate recovery, Medicaid long-term care, Supportive Living, complaint, preadmission screening, move-out and BAP are the PJ30 set (interim numbers logged on PJ30: no page in the top five; clicks 7 -> 11). Covered. (2) Evanston decision clusters: assisted living / memory care / nursing homes / dementia / CCRC + Evanston, about 350 impressions at positions 53-91; /assisted-living-evanston/ 313 at 72.7. Today's first results page for 'assisted living cost evanston il' (web search 23 Dec) is referral directories only (seniorliving.org, Caring.com, Seniorly, A Place for Mom). The pages that answer this (cost, memory care, nursing homes, Life Plan record pages, PRs 432-438) are held for the owner's line D; LOCAL-INTENT and PJ06 cover the cluster. Covered, owner-held. (3) National Medicare-and-assisted-living cluster (about 700 impressions, positions 15-80): SEARCH-STATEWIDE failed-hypothesis (readers cannot tour); PR 474 reorders the page. Not reopened: no new evidence of local readers. (4) IDPH complaint lookup cluster (idph complaint lookup 13 at 20.6 with the read's only non-home, non-guide-index click in it, form 4, hotline 6, how to report a nursing home 4): today's results page is IDPH's own pages (nursing home database, the Central Complaint Registry form) and Illinois Legal Aid Online. Our complaint page already names IDPH in its title and is in PJ30. A family looking up complaints about a facility is near a decision, but the per-facility answer is the record pages held for line D. Verdict: no new project; every cluster with a reachable gain is covered by PJ30, PJ06/LOCAL-INTENT or the owner's line D. What would reopen it: the 30 Dec read (PJ30 measure), a yes on line D, or an Evanston query that reaches positions under 30."
+    },
     {
      "utc": "2026-12-23T19:48Z",
      "run": "cse_014eaiSdJTQyP4ML2mpQqJKf",
@@ -76280,18 +76301,6 @@
      "minutes": 1,
      "quick": false,
      "result": "LENS assumptions, 21 Dec 2026 (worker cse_014eaiSbzFW2FhiZ7gMmqvyp). Records lens: files and commands read today. ASSUMPTION TAKEN: 17 (with X15): \"A first email or follow-up that OFFERS our page to an organisation is a step toward a family.\" Its failure changes the most work today: 27 holiday follow-ups (16 on Mon 21 Dec, 11 on Tue 22 Dec) close with an offer of the page. WHAT WOULD SHOW IT FALSE: under 3 replies from a person in about 41 holiday follow-ups of 16-18 Dec (X15 stop rule), against 5 of 26 for one-question follow-ups about the recipient's own service. LOOKED (sources read today): Gmail (guide account) in:sent 16-18 Dec 'holiday' (44 threads, thread message counts), Gmail inbox after 16 Dec from anyone else (19 threads, each sender checked against the follow-up threads); domain mailbox search (readable through this task's own connector: 9 threads since 16 Dec, ids only); ops/state.json actions (42 hol-fu actions, all completed) and outreach.replies_by_version; ops/experiments.md X15 and X01; ops/proposals/holiday-followups-variant-b-2026-12-18.md; ops/proposals/holiday-followups-2026-12-13/14/17.md; disclosure_check.py and similarity_guard.py runs. RESULT: 1 reply from a person in about 41 holiday follow-ups (the Evanston law firm, 17 Dec, already on record). Other replies in the window are to first emails or verify threads (a library, a township, a State representative's office, a village, a city aging office), not to the holiday follow-ups. CANDIDATES WEIGHED: (a) send the 27 as written: rejected by the stop rule; (b) withhold all 27: rejected, the holiday window closes 23 Dec and the one-question form has the better measured rate; (c) change only the closing line to one question about the recipient's own work (the 18 Dec variant B): chosen, one variable changed, so the 21-22 Dec replies read X15 cleanly. Verdict: CHANGE. The offer close is replaced by a question about the recipient's own service for all 27 items (ready texts in ops/proposals/holiday-followups-x15b-2026-12-21.md; 27 PASS disclosure, 0 held by the similarity guard). Read the replies to these 27 at 28 Dec: 3 or more from a person = the question close carries to January follow-ups; fewer = the holiday-page follow-up class is used up for this season. NEW ASSUMPTION NOTICED (added as 22): replies to sends from the domain address land in a mailbox the worker's usual Gmail read does not cover; the task's second Gmail connector reads it (checked today), so monitor and X-reads must search both mailboxes from 21 Dec."
-    },
-    {
-     "utc": "2026-12-21T03:51Z",
-     "run": "cse_014eaiSeeB6cp7xyPEzSUgtu",
-     "lens": "open-field",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lab look, open-field lens, 21 Dec 2026 03:5xZ (cse_014eaiSeeB6cp7xyPEzSUgtu), night, last minutes of the operating window. Question: what does a grown child do in the week before first contacting a community, and is there a moment near now the guide is not yet ready for? Read today (outside): web search on surveys of adult children choosing assisted living (ashaliving.org ASHA qualitative study of 25 adult children: most lived within 45 minutes of the parent, shopped about three communities, seldom used physicians as a resource; floridarealtors.org on the Talker Research/LevLane survey of Dec 2025: half had discussed future living arrangements; ASHA 2026 Consumer Sentiment Report, excerpt only); web search on post-holiday inquiry surges (seniorhousingnews.com 2013/2014: activity peaks about 3-4 January; partners.caring.com and buffalohealthyliving.com: a December-to-January rise of about 41%; talkfurther.com winter-surge posts; Bonaventure Senior Living release of Jan 2026); web search for Evanston senior living open houses in January 2027 (none indexed). Records read: ledger, research holiday/january/open house/reddit/business profile, ops/research/lab-calendar-winter-2026-12-18.md, ops/operator/NEXT.md January rows, live /guides/ index. Candidates weighed: 1. Ride the post-holiday surge (peak 3-4 Jan): already planned. NEXT.md carries hol-lf-0103, hol-wil-0104, hol-wnk-0106 and banked January texts (MAOEP, Aetna/Endeavor, camera law); the live guides noticed-changes-in-parent-holiday-visit and tour-assisted-living-holiday-week-evanston exist. Nothing new to build. 2. A neutral calendar of free open houses at communities near Evanston: none indexed for January; it would name and in effect promote communities (COMMUNITY-NAME needs-owner; never rank or recommend). Not for the worker. 3. Evidence for FAMILIES-FAR-AWAY: the ASHA interviews found most deciding children live within 45 minutes; small, 2015 sample, so a note, not a reason to change the running entry. Verdict: empty sprint; the look confirms the January plan already in NEXT.md and adds no new strategy."
     }
    ],
    "lenses": [
@@ -76442,9 +76451,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
+    "empty_streak": 1,
     "empty_minutes": 0,
-    "last_utc": "2026-12-23T19:48Z",
+    "last_utc": "2026-12-23T20:21Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
