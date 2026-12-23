@@ -42535,23 +42535,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdJTQyP4ML2mpQqJKf",
-   "utc": "2026-12-23T19:48Z",
+   "utc": "2026-12-23T19:49Z",
    "since_utc": "2026-12-23T19:27Z",
    "stock_ready_start": 33,
-   "productive_min": 12,
+   "productive_min": 13,
    "deliverables": [
     "project:PJ30 search",
     "pr:#477",
     "verification:ops/reviews/live/local-record-links.md",
     "correction:6d32a7c",
-    "verification:ops/reviews/live/local-record-links.md"
+    "verification:ops/reviews/live/local-record-links.md",
+    "lab:conversion built pr:477"
    ],
    "time_s": {
     "projects": 177,
     "planning": 53,
-    "tasks": 1073
+    "tasks": 1073,
+    "lab": 15
    },
-   "mark_utc": "2026-12-23T19:48:43Z"
+   "mark_utc": "2026-12-23T19:48:58Z"
   },
   "monitor": {
    "last_utc": "2026-12-23T08:28Z"
@@ -75326,10 +75328,10 @@
      "marker": null
     },
     "conversion": {
-     "last_utc": "2026-12-23T01:45Z",
-     "run": "cse_014eaiSdSuuHFQ27DKXK6fsJ",
+     "last_utc": "2026-12-23T19:48Z",
+     "run": "cse_014eaiSdJTQyP4ML2mpQqJKf",
      "project": null,
-     "result": "Lens conversion, 23 Dec 01:45Z UTC. Walked the three commonest landings in the 16 Dec Search Console read (/guides/does-medicare-pay-for-senior-care/, /guides/va-caregiver-support-program/, /guides/illinois-benefit-access-program/) on a phone (iPhone 13 profile) and a 1366px laptop, each to the assessment and to /?tour=form#plan-visit. FACT: all 200, no horizontal overflow, no script errors; the assessment opens at the top of the home page; the tour form shows with 6 visible fields and its no-details-needed explanation. FACT: on the Medicare guide the only tour link sits near the end (about 7…",
+     "result": "LENS conversion, 23 Dec 2026. Walked the five commonest landings live with Playwright at 390 and 1280 px: home, benefit-access, assisted-living-evanston, skokie-who-to-call, preadmission-screening. Measured with the Make Search Console read of 23 Dec. Found: no layout overflow and no console errors. The home page and /assisted-living-evanston/ carry the tour ask early: 'Ask about a tour' at 585 px on the phone home page; 'Ask about a Westminster Place tour' at 1085 px. Statewide guides offer only the assessment. The decision-stage guides whose readers must choose a new place earn 5 of the 36 …",
      "marker": null
     },
     "competitors": {
@@ -75404,6 +75406,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-23T19:48Z",
+     "run": "cse_014eaiSdJTQyP4ML2mpQqJKf",
+     "lens": "conversion",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:477"
+     ],
+     "beyond_cadence": false,
+     "minutes": 0,
+     "quick": false,
+     "result": "LENS conversion, 23 Dec 2026. Walked the five commonest landings live with Playwright at 390 and 1280 px: home, benefit-access, assisted-living-evanston, skokie-who-to-call, preadmission-screening. Measured with the Make Search Console read of 23 Dec. Found: no layout overflow and no console errors. The home page and /assisted-living-evanston/ carry the tour ask early: 'Ask about a tour' at 585 px on the phone home page; 'Ask about a Westminster Place tour' at 1085 px. Statewide guides offer only the assessment. The decision-stage guides whose readers must choose a new place earn 5 of the 36 search clicks, and none linked to the site's Evanston record pages. Built what was found: PR #477, five link sentences plus a sourced Supportive Living paragraph on the move-out guide, read by independent readers (one reopen, then verified). Not changed: the form, consent, assessment and the ask itself (owner rule of 16 Dec: no conversion redesign before 25 genuine tour-form views; 2 on record). Enough views to judge the ask: 25 genuine tour-form views, the owner's first review mark."
+    },
     {
      "utc": "2026-12-23T19:02Z",
      "run": "cse_014eaiSeD9DFGcamxiLDtUPw",
@@ -76149,18 +76165,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lab look, open-field lens, 21 Dec 2026 03:5xZ (cse_014eaiSeeB6cp7xyPEzSUgtu), night, last minutes of the operating window. Question: what does a grown child do in the week before first contacting a community, and is there a moment near now the guide is not yet ready for? Read today (outside): web search on surveys of adult children choosing assisted living (ashaliving.org ASHA qualitative study of 25 adult children: most lived within 45 minutes of the parent, shopped about three communities, seldom used physicians as a resource; floridarealtors.org on the Talker Research/LevLane survey of Dec 2025: half had discussed future living arrangements; ASHA 2026 Consumer Sentiment Report, excerpt only); web search on post-holiday inquiry surges (seniorhousingnews.com 2013/2014: activity peaks about 3-4 January; partners.caring.com and buffalohealthyliving.com: a December-to-January rise of about 41%; talkfurther.com winter-surge posts; Bonaventure Senior Living release of Jan 2026); web search for Evanston senior living open houses in January 2027 (none indexed). Records read: ledger, research holiday/january/open house/reddit/business profile, ops/research/lab-calendar-winter-2026-12-18.md, ops/operator/NEXT.md January rows, live /guides/ index. Candidates weighed: 1. Ride the post-holiday surge (peak 3-4 Jan): already planned. NEXT.md carries hol-lf-0103, hol-wil-0104, hol-wnk-0106 and banked January texts (MAOEP, Aetna/Endeavor, camera law); the live guides noticed-changes-in-parent-holiday-visit and tour-assisted-living-holiday-week-evanston exist. Nothing new to build. 2. A neutral calendar of free open houses at communities near Evanston: none indexed for January; it would name and in effect promote communities (COMMUNITY-NAME needs-owner; never rank or recommend). Not for the worker. 3. Evidence for FAMILIES-FAR-AWAY: the ASHA interviews found most deciding children live within 45 minutes; small, 2015 sample, so a note, not a reason to change the running entry. Verdict: empty sprint; the look confirms the January plan already in NEXT.md and adds no new strategy."
-    },
-    {
-     "utc": "2026-12-21T03:13Z",
-     "run": "cse_014eaiSbUrBhbEsJyo8UL89G",
-     "lens": "calendar",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lens calendar (dated moments in the next 75 days), read 21 Dec 2026. Sources read today: cookcountyassessoril.gov/senior-citizen-exemption and /senior-freeze-exemption; ilaging.illinois.gov/benefitsaccess.html; medicare.gov/basics/costs/medicare-costs and /health-drug-plans/part-d/basics/costs; irs.gov/publications/p502; strategy/calendar; queue. Candidates weighed: 1. 2027 Medicare figures (Part B premium and deductible, Part D out-of-pocket cap and deductible) are now posted on medicare.gov. Already covered by ACQ-1402 (a), which brings every page with 1 Jan figures up to date; its read time is 21 Dec 15:40Z. The finding goes into that task's evidence, not into a new task. 2. Cook County senior exemption and senior freeze: both pages still say \"Apply for current tax year: 2025\"; no tax-year-2026 filing dates have been announced. Watch; calendar moment county-senior-exemptions stays dated \"spring\". 3. Benefit Access Program: no 1 Jan 2027 change shown on the official page (1-person limit $33,562). Nothing to do; it is our top page for clicks, and the guide is not touched without new evidence. 4. IRS Publication 502 is still the 2025 edition. ACQ-887 waits for it. Verdict: empty sprint. Every dated moment in the window has a queued task or a watch; nothing new was built."
     }
    ],
    "lenses": [
@@ -76311,9 +76315,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 4,
-    "empty_minutes": 4,
-    "last_utc": "2026-12-23T19:02Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-23T19:48Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
