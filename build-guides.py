@@ -30027,7 +30027,9 @@ GUIDES = [
                 "conditions its page lists are &ldquo;60 years old or "
                 "older&rdquo;, &ldquo;A resident of Illinois&rdquo; and "
                 "&ldquo;non-exempt assets of $17,500 or less&rdquo;, and an "
-                "assessed need for long-term care; call 847-784-6040.</p>",
+                "assessed need for long-term care. The center adds that "
+                "&ldquo;CCP also may provide for adult day services&rdquo;; "
+                "call 847-784-6040.</p>",
                 "<p><strong>Illinois Senior HelpLine</strong>, "
                 '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
                 "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
@@ -30058,10 +30060,10 @@ GUIDES = [
                 "The Village says the Winnetka Fire Department &ldquo;will assist "
                 "special-needs citizens with the installation of smoke "
                 "detectors&rdquo;; call "
-                '<a href="tel:+18475016029">847-501-6029</a>. It also says it '
-                "&ldquo;will give priority to restoring service to homes where "
-                "life support equipment is in use&rdquo;, and asks households "
-                "to tell the Water and Electric Department, "
+                '<a href="tel:+18475016029">847-501-6029</a>. The Village says '
+                "its Water and Electric Department &ldquo;will give priority to "
+                "restoring service to homes where life support equipment is in "
+                "use&rdquo;, and asks households to tell that department, "
                 '<a href="tel:+18477163558">847-716-3558</a>.</p>',
                 "<p><strong>Walk-in help at the fire station.</strong> The Fire "
                 "Department offers &ldquo;walk-in services at the fire station, "
@@ -30070,7 +30072,9 @@ GUIDES = [
                 "of expired or unused medication and of sharps. It says "
                 "&ldquo;There is no charge for any of these services.&rdquo; The "
                 "medication box &ldquo;cannot accept liquid or loose "
-                "medications.&rdquo;</p>",
+                "medications.&rdquo; For liquid medication, the Village says "
+                "to &ldquo;check with your prescribing pharmacy&rdquo; for a "
+                "place that accepts it.</p>",
             ]),
             ("Your parent may be unsafe, abused, neglected or exploited", [
                 "<p>If someone is in danger right now, call 911 first.</p>",
@@ -30089,7 +30093,10 @@ GUIDES = [
                 "line. For a parent in a Supportive Living Program setting, the "
                 "same page gives the Illinois Department of Healthcare and Family "
                 "Services&rsquo; SLP Complaint Hotline, "
-                '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="tel:+18445288444">1-844-528-8444</a>. That page '
+                "names no separate line for a parent in assisted living; the "
+                "care-facility guide above covers where to report a problem "
+                "there. "
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
                 "report.</p>",
@@ -30112,7 +30119,10 @@ GUIDES = [
                 "Northwestern Memorial Hospital&rdquo; are outside its service "
                 "area. Register on "
                 '<a href="tel:+18472426257">847-242-6257</a>; registered riders '
-                'request rides on <a href="tel:+18477846053">847-784-6053</a>.</p>',
+                'request rides on <a href="tel:+18477846053">847-784-6053</a>. '
+                "The center says &ldquo;ETS drivers cannot accommodate "
+                "wheelchairs&rdquo; and that the service &ldquo;is intended for "
+                "the occasional appointment&rdquo;.</p>",
                 "<p><strong>Memory loss.</strong> The center&rsquo;s Memory "
                 "Caf&eacute; is &ldquo;a friendly, and supportive space for people "
                 "with memory loss and their care partners&rdquo;, and "
@@ -30126,8 +30136,9 @@ GUIDES = [
                 "says &ldquo;To secure a spot, a 1-month payment in advance is "
                 "required.&rdquo;</p>",
                 "<p><strong>A break for the family caregiver.</strong> The "
-                "center describes respite as help in the home, adult day "
-                "service or a brief stay in a nursing facility. Among its "
+                "center describes respite as in-home assistance, adult day "
+                "service for people living with memory loss, or a brief stay "
+                "in a nursing facility. Among its "
                 "conditions, the person cared for must &ldquo;reside in Evanston, or the townships of Maine, "
                 "New Trier, Niles, or Northfield&rdquo; and have had a "
                 "comprehensive care coordination assessment with the center in "
