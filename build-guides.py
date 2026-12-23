@@ -791,6 +791,8 @@ SRC = {
                              'https://www.dhs.state.il.us/page.aspx?item=18671'),
     "idhs_pm_funeral_questions": ('IDHS \u2014 PM 22-06-09: Payment Questions',
                                   'https://www.dhs.state.il.us/page.aspx?item=18673'),
+    "idhs_pm_funeral_claims": ('IDHS \u2014 PM 22-06-07: Payment of Claims',
+                               'https://www.dhs.state.il.us/page.aspx?item=18669'),
     "idhs_pm_funeral_overview": ('IDHS \u2014 PM 22-06-00: Funerals and Burials',
                                  'https://www.dhs.state.il.us/page.aspx?item=18645'),
     "idhs_pm_funeral_who": ('IDHS \u2014 PM 22-06-01: Who Qualifies (Funerals and Burials)',
@@ -20231,14 +20233,18 @@ GUIDES = [
                    "decisions from 1 January 2026, adjusts it each year, and applies "
                    "the same cap to a contract funded by assigning an existing life "
                    "insurance policy to a funeral home; a contract funded by a policy "
-                   "bought with the contract and irrevocably assigned is not counted. "
+                   "bought with the contract is not counted once the insurance company "
+                   "acknowledges the irrevocable assignment, up to the benefit set aside "
+                   "for the funeral goods and services the contract lists, and any "
+                   "amount not specified in the contract is treated as a transfer for "
+                   "less than fair market value. "
                    "If the contract is bought during the three months "
                    "before the application (two for an application made from 1 January "
                    "2027), HFS counts it as exempt only from the month it was bought."),
         "sources": srcs("hfs_ltc_rule_changes", "hfs_ltss_ltc", "hfs_3195_form", "hfs_estate_guide",
                         "hfs_fed_changes_retro", "idhs_pm_prepaid_burial", "idhs_mr_2604_burial_limit",
                         "idhs_pm_burial_life_ins", "idhs_pm_burial_existing_policy",
-                        "idhs_pm_funeral_time", "idhs_pm_funeral_questions",
+                        "idhs_pm_funeral_time", "idhs_pm_funeral_questions", "idhs_pm_funeral_claims",
                         "idhs_pm_funeral_overview", "idhs_pm_funeral_who", "idhs_pm_funeral_rates", "idhs_pm_funeral_other"),
         "body": [
             ("What HFS says about prepaid funeral and burial contracts", [
@@ -20297,7 +20303,9 @@ GUIDES = [
                 "applies the same cap: &ldquo;Exempt $8,434 of an irrevocable prepaid "
                 "burial contract.&rdquo; For any contract it adds: &ldquo;Treat any "
                 "amount not specified in the contract as a transfer for less than "
-                "fair market value.&rdquo;</p>",
+                "fair market value.&rdquo; and, for what is left above the cap and the "
+                "burial space: &ldquo;Apply any remaining amount to the customer&rsquo;s "
+                "resource limit.&rdquo;</p>",
             ]),
             ("Why the month you buy it matters", [
                 "<p>HFS also decides eligibility for the three months before the "
@@ -20378,18 +20386,31 @@ GUIDES = [
                 "expected to pay funeral and burial expenses unless financially "
                 "unable to do so.&rdquo; and &ldquo;Funds in a nursing home account "
                 "belonging to the deceased are not available for funeral and burial "
-                "claims.&rdquo;</p>",
+                "claims.&rdquo; It adds: &ldquo;The central Funeral &amp; Burial Unit "
+                "determines if a legally responsible relative is able to pay funeral "
+                "and burial expenses.&rdquo; The page does not say who counts as a "
+                "legally responsible relative.</p>",
                 "<p>If your parent died without ever applying, the manual also covers "
                 "&ldquo;A deceased person who would have qualified for Assist, Moms "
                 "and Babies, or AABD Medical when they were alive if they had "
                 "applied.&rdquo; and says: &ldquo;Application has to be made within 3 "
-                "months after the calendar month of death.&rdquo; IDHS checks that a claim "
-                "came within 30 calendar days after the death (a later one, up to 180 "
-                "days, needs a written reason for the delay), and the manual says: "
+                "months after the calendar month of death.&rdquo; IDHS checks that an initial "
+                "claim came within 30 calendar days after the death; one sent after 30 "
+                "but up to 180 days &ldquo;should include a written statement by the "
+                "claimant explaining the cause for the delay&rdquo;, except when the "
+                "claimant was unable to pay within 30 days but provides proof of "
+                "payment within 180 days after the death, and a claim returned to be "
+                "completed or corrected has to be sent back within 90 calendar days. "
+                "The manual says: "
                 "&ldquo;Deny an initial claim not submitted within 180 days regardless "
                 "of the reason for the delay.&rdquo; For questions about a claim: "
                 "&ldquo;The Funeral and Burial Unit is responsible for processing "
-                "claims and responding to questions from the claimant.&rdquo;</p>",
+                "claims and responding to questions from the claimant.&rdquo; Unlike the "
+                "Medicaid application, the claim does not go through the local office: "
+                "&ldquo;Family Community Resource Centers no longer review funeral and "
+                "burial Vendor and Reimbursement claims. All claims are processed in the "
+                "Local Office of Transactions &amp; Support Services (LOTSS) by the "
+                "Funeral and Burial Unit.&rdquo;</p>",
             ]),
             ("After your parent dies: the funeral is paid before the state", [
                 "<p>Illinois can claim money back from the estate of a person "
@@ -20418,7 +20439,8 @@ GUIDES = [
                 "insurance policy funds the contract, is it an existing policy "
                 "assigned to the funeral home, which IDHS caps at the same amount, or "
                 "one bought with the contract and irrevocably assigned, which IDHS "
-                "does not count? Ask the caseworker at the local DHS Family "
+                "does not count once the insurer acknowledges the assignment, up to "
+                "the benefit for the goods and services the contract lists? Ask the caseworker at the local DHS Family "
                 "Community Resource Center to confirm both.</li>"
                 "</ul>",
                 "<p>Money given away rather than spent on something the rules "
