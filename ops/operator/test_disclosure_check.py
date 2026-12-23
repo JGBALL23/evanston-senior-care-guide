@@ -125,5 +125,20 @@ expect('guard: two emails are exactly as alike with the line as without it', r0 
 expect('guard: the same body twice is still caught with the line', S.core(withc) == S.core(D.add_credibility(plain)[0]))
 expect('guard: a sentence of the body that only resembles the line stays in',
        "cited by the office" in S.core(plain.replace("A page.", "A page that was cited by the office of a local library.")))
+# replies (kind 'reply', ACQ-1573, 23 Dec 2026): every email rule except the P.S. opt-out and the credibility line
+def reply(link, closing):
+    return "Hello,\n\nThank you for writing back.\n\n" + link + "\n\n" + closing + "\n\nJoseph Gonzales\nEvanston Senior Care Guide"
+rg = reply("https://evanstonseniorcareguide.com/guides/", D.DEFAULT)
+expect('reply: a general reply passes without a P.S.', D.check(rg, 'reply') == [])
+expect('reply: the same text as an email still asks for the opt-out', 'opt-out line is not last' in D.check(rg, 'email'))
+rh = reply("https://evanstonseniorcareguide.com/", D.DEFAULT)
+expect('reply: the home page link needs the employment sentence (the 23 Dec case)',
+       any('employment sentence required' in p for p in D.check(rh, 'reply')))
+expect('reply: with the tour-clause sentence it passes', D.check(reply("https://evanstonseniorcareguide.com/", D.DEFAULT + "\n\n" + D.EMPLOY_TOUR), 'reply') == [])
+expect('reply: a P.S. opt-out is flagged', any('no P.S.' in p for p in D.check(rg + "\n\n" + PS, 'reply')))
+expect('reply: the credibility line is flagged', any('first-contact emails only' in p for p in D.check(rg + "\n" + D.CRED + "\n" + D.CRED_URL, 'reply')))
+expect('reply: the signature rule still holds', any('signature' in p for p in D.check(rg[:-len("\nEvanston Senior Care Guide")], 'reply')))
+fx, _ = D.fix(rg[:-len("\nEvanston Senior Care Guide")], 'reply')
+expect('reply: fix adds the guide name under the signature', D.check(fx, 'reply') == [])
 print('FAILS:', fails)
 sys.exit(1 if fails else 0)

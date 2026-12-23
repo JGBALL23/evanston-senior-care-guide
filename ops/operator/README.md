@@ -38,3 +38,5 @@ Every pass writes the heartbeat at its end: ops/state.json last_run_utc. Make's 
 - mkbatch_send.py: builds a send batch for Gmail's own window with the throwing guard (see the recipes at the end of send-pass.txt).
 - strip-signature.js, mkreply_pretype.py, test_strip_signature.py: the signature removal for the domain mailbox, its reply steps and its offline test (sender-transition.md).
 - addrcheck.py: checks that each email's address is still on the organisation's own page (curl with a browser user agent).
+
+Replies (ACQ-1573, 23 Dec 2026): every reply draft is checked with `python3 ops/operator/disclosure_check.py check --kind reply FILE` before it goes into ops/growth.json, and the result is written into the item. Kind `reply` is every email rule without the P.S. opt-out and the credibility line. A reply links general pages (/guides/ or the guide that fits). A tour path such as the home page needs the employment sentence (send-pass.txt, REPLY TEXTS).

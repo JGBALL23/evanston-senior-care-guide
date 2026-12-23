@@ -536,21 +536,6 @@
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
   },
   {
-   "id": "ACQ-1573",
-   "task": "A DEFECT IN THE CHECK OF REPLY DRAFTS, FOUND ON 23 DEC. The reply draft em-1223ifc (prepared 23 Dec, sent by the supervising session at 09:49Z) linked the guide's home page and carried the default line alone. Under the disclosure policy, section 2, item 2, the home page is a tour path, so the employment sentence belonged next to that link; ops/operator/disclosure_check.py says so when the text is checked as an email ('employment sentence required and missing (links a tour path ...)'). The finding was not seen because the check, run as an email, fails EVERY reply for 'opt-out line is not last', while section 10 of the same policy says replies carry no P.S. Repair: (1) give disclosure_check.py a kind 'reply' that applies every email rule except the opt-out line and the credibility line (a reply has neither), with tests beside the existing ones; (2) check every reply draft with that kind before it is entered in ops/growth.json and write the result into the item; (3) in a reply that needs to show 'the guide', link the guide list (/guides/) or the guide that fits, which are general pages: a reply that links the home page needs the employment sentence, and a text that names Westminster Place is the owner's to approve before it is sent (ops/operator/send-pass.txt, STOP RULES, e). No rule changes: this makes the existing check usable for replies. The supervising session has put the one-sentence correction for the sent reply to the owner.",
-   "workstream": "controller",
-   "lane": "build",
-   "source": "supervisor",
-   "key": "disclosure-check-reply-kind-20261223",
-   "priority": 1,
-   "evidence": "23 Dec 2026, supervising session: disclosure_check.check(<a reply with the home page link and the default line>, 'email') returns ['employment sentence required and missing (links a tour path: https://evanstonseniorcareguide.com/)', 'opt-out line is not last']; the same reply with the guide list link returns only ['opt-out line is not last']. The sent reply of 09:49Z linked the home page without the sentence.",
-   "expected_tour_acquisition_value": "The owner's disclosure rule protects his standing with the organisations the guide depends on; a reply that breaks it can cost a relationship that months of outreach built.",
-   "executor": "worker (operator kit on the state branch)",
-   "done_when": "disclosure_check.py has the kind 'reply' with tests passing; the reply-draft procedure names it; ops/operator/README.md or send-pass.txt says that replies are checked with it and that a reply links general pages.",
-   "status": "ready",
-   "found_utc": "2026-12-23T16:35Z"
-  },
-  {
    "id": "ACQ-1574",
    "task": "THE TRANSPORT PAGE'S OPEN POINT: WHICH RESERVATION LINE AN EVANSTON RIDER CALLS FOR ADA PARATRANSIT. The verify email em-1223v02 (23 Dec) asked the transit agency's passenger services desk; its answer the same hour is a standard one (travel information is now given by the regional transit authority's line; its own customer relations line takes further questions) and does not name the reservation line. /guides/senior-transportation-evanston/ therefore still says how ADA Paratransit is booked and what it costs but gives no number to call. Read the agency's own ADA Paratransit page and the regional transit authority's page that day: if either prints the reservation number for trips that start in Evanston (north suburban Cook County), and whether it changes for a trip that ends in Chicago, add it to the page with that source, in the page's existing form. If neither page prints it plainly, add nothing and say so in the task's result. Nothing is taken from the email itself, and nobody is telephoned.",
    "workstream": "build",
@@ -41248,6 +41233,28 @@
    },
    "done_utc": "2026-12-23T15:56Z",
    "minutes": 7
+  },
+  {
+   "id": "ACQ-1573",
+   "task": "A DEFECT IN THE CHECK OF REPLY DRAFTS, FOUND ON 23 DEC. The reply draft em-1223ifc (prepared 23 Dec, sent by the supervising session at 09:49Z) linked the guide's home page and carried the default line alone. Under the disclosure policy, section 2, item 2, the home page is a tour path, so the employment sentence belonged next to that link; ops/operator/disclosure_check.py says so when the text is checked as an email ('employment sentence required and missing (links a tour path ...)'). The finding was not seen because the check, run as an email, fails EVERY reply for 'opt-out line is not last', while section 10 of the same policy says replies carry no P.S. Repair: (1) give disclosure_check.py a kind 'reply' that applies every email rule except the opt-out line and the credibility line (a reply has neither), with tests beside the existing ones; (2) check every reply draft with that kind before it is entered in ops/growth.json and write the result into the item; (3) in a reply that needs to show 'the guide', link the guide list (/guides/) or the guide that fits, which are general pages: a reply that links the home page needs the employment sentence, and a text that names Westminster Place is the owner's to approve before it is sent (ops/operator/send-pass.txt, STOP RULES, e). No rule changes: this makes the existing check usable for replies. The supervising session has put the one-sentence correction for the sent reply to the owner.",
+   "workstream": "controller",
+   "lane": "build",
+   "source": "supervisor",
+   "key": "disclosure-check-reply-kind-20261223",
+   "priority": 1,
+   "evidence": "23 Dec 2026, supervising session: disclosure_check.check(<a reply with the home page link and the default line>, 'email') returns ['employment sentence required and missing (links a tour path: https://evanstonseniorcareguide.com/)', 'opt-out line is not last']; the same reply with the guide list link returns only ['opt-out line is not last']. The sent reply of 09:49Z linked the home page without the sentence.",
+   "expected_tour_acquisition_value": "The owner's disclosure rule protects his standing with the organisations the guide depends on; a reply that breaks it can cost a relationship that months of outreach built.",
+   "executor": "worker (operator kit on the state branch)",
+   "done_when": "disclosure_check.py has the kind 'reply' with tests passing; the reply-draft procedure names it; ops/operator/README.md or send-pass.txt says that replies are checked with it and that a reply links general pages.",
+   "status": "done",
+   "found_utc": "2026-12-23T16:35Z",
+   "result": "disclosure_check.py now has kind 'reply'. It applies every email rule (default line once, before the signature; employment sentence when Westminster Place is named or a tour path is linked; signature with the guide's name; no implying wording), and it requires that there is NO P.S. opt-out line and no credibility line or office name (policy section 10). fix() handles the signature for replies too. 8 new tests in ops/operator/test_disclosure_check.py, the 23 Dec case among them: a reply linking the home page with the default line alone now fails with 'employment sentence required', and passes with the tour-clause sentence. All operator test files pass. One of my new tests was wrong at first (its string replace also cut the default line); I corrected the test, not the code. send-pass.txt REPLY TEXTS and ops/operator/README.md now say: check every reply with --kind reply before the reply_draft item is entered, write the result into the item, link general pages (/guides/ or the guide that fits), a tour path needs the employment sentence, and naming Westminster Place needs the owner's approval. No reply_draft is ready now, so nothing was re-checked. The procedure's own reply-draft step (ANNEX outreach, item a) is the supervising session's text: I did not edit it, and it should name --kind reply.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "ops/operator/disclosure_check.py, ops/operator/test_disclosure_check.py, ops/operator/send-pass.txt, ops/operator/README.md on ops/operator-state"
+   },
+   "lesson": "A check that fails every text of a kind hides the real failures; give each kind of text its own rule set.",
+   "done_utc": "2026-12-23T16:36Z"
   }
  ],
  "blocked": [],
@@ -41258,7 +41265,7 @@
   "picked": "ACQ-1485 done (PR #474); ACQ-1571 done; ACQ-1572 done (PR #475); ACQ-1399 waiting_on_data (to 30 Dec)",
   "why": "Worked: review PRs #474 (Medicare page: assisted-living answers first, verified fix and VA addition) and #475 (CJE caregiver group added); stopped: no-worthwhile-work; resume: 23 Dec Search Console read"
  },
- "last_verified_action": "ACQ-1572 done 2026-12-23T15:56Z: Two reader agents: acaf410 (CJE Care Collective section) reopened once (fine-print date note did not cover the phone number); fixed in 444f2a9 with the unsourc…",
+ "last_verified_action": "ACQ-1573 done 2026-12-23T16:36Z: disclosure_check.py now has kind 'reply'. It applies every email rule (default line once, before the signature; employment sentence when Westminster Place is n…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42335,7 +42342,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeMXyKcw5MgptZZpz9",
-   "utc": "2026-12-23T16:35Z",
+   "utc": "2026-12-23T16:36Z",
    "since_utc": "2026-12-23T16:27Z",
    "stock_ready_start": 94,
    "productive_min": 3,
@@ -42343,15 +42350,17 @@
     "project:PJ03 execute",
     "project:PJ06 search",
     "stock:verify-our-line follow-up +3 (ready 97 of 207)",
-    "lab:operations built packet:ops/tools/followup_pool.py"
+    "lab:operations built packet:ops/tools/followup_pool.py",
+    "pr:ops/operator/disclosure_check.py, ops/operator/test_disclosure_check.py, ops/operator/send-pass.txt, ops/operator/RE…"
    ],
    "time_s": {
     "projects": 85,
     "lab: nothing found": 71,
     "stock": 167,
-    "lab": 163
+    "lab": 163,
+    "tasks": 104
    },
-   "mark_utc": "2026-12-23T16:35:06Z",
+   "mark_utc": "2026-12-23T16:36:50Z",
    "stock_ready_last": 97
   },
   "monitor": {
