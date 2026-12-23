@@ -29902,7 +29902,7 @@ GUIDES = [
                    "not tell you whether your parent still needs only what "
                    "you can give at home."),
         "reviewed": "2026-12-22",
-        "figures_except": ("the dates and times of CJE&rsquo;s Care Collective, read "
+        "figures_except": ("the dates, times and phone number of CJE&rsquo;s Care Collective, read "
                            "from CJE&rsquo;s flyer on 23 December 2026"),
         "title": "Caregiver Support Groups and Memory Caf&eacute;s Near Evanston, IL",
         "h1": "Caregiver support groups and memory caf&eacute;s in and near Evanston",
@@ -29959,14 +29959,15 @@ GUIDES = [
                 "Education Programs.&rdquo;</p>",
             ]),
                         ("A second group at the Main Library: CJE&rsquo;s Care Collective", [
-                "<p>CJE SeniorLife, a nonprofit that works with older adults, "
-                "runs another group at the Main Library, 1703 Orrington Ave. Its "
+                "<p>CJE SeniorLife, which works with older adults and their "
+                "families, runs another group at the Main Library, 1703 Orrington Ave. Its "
                 "flyer calls The Care Collective &ldquo;a bi-monthly social and "
                 "support hour created especially for care partners of people "
                 "living with dementia&rdquo;, &ldquo;peer-facilitated&rdquo;, from "
                 "10:30 a.m. to noon. The next dates it lists are 26 January, 23 "
                 "March and 25 May 2027. It says: &ldquo;Registration encouraged, "
-                "but drop-ins are always welcome!&rdquo; The flyer gives CJE&rsquo;s "
+                "but drop-ins are always welcome!&rdquo; For more, the flyer points "
+                "to www.cje.net, and it gives CJE&rsquo;s "
                 "Evanston line, 773.508.1000, and does not say whether there is a "
                 "fee. Check the date with CJE or the library before going.</p>",
             ]),
