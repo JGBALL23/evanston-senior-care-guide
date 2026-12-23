@@ -42667,9 +42667,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdMBcNk7dS5mGDmvq8",
-   "utc": "2026-12-23T23:42Z",
+   "utc": "2026-12-23T23:45Z",
    "since_utc": "2026-12-23T23:42Z",
-   "stock_ready_start": 33
+   "stock_ready_start": 33,
+   "productive_min": 1,
+   "time_s": {
+    "lab: nothing found": 196
+   },
+   "mark_utc": "2026-12-23T23:45:16Z"
   },
   "monitor": {
    "last_utc": "2026-12-23T20:15Z"
@@ -75604,10 +75609,10 @@
      "marker": null
     },
     "markets": {
-     "last_utc": "2026-12-23T12:17Z",
-     "run": "cse_014eaiSaz9mkpktxfEA64RLN",
+     "last_utc": "2026-12-23T23:45Z",
+     "run": "cse_014eaiSdMBcNk7dS5mGDmvq8",
      "project": null,
-     "result": "Lab look, 23 Dec 2026 (cse_014eaiSaz9mkpktxfEA64RLN), lens markets: which families near Evanston have a need no local page answers. Evidence: the 28-day query and page rows in this launch's payload (the 16 Dec read, period 16 Nov to 13 Dec) and the live build on main d35d50f0 (142 guides). Groups tested. (1) Memory and dementia care in Evanston: about 51 impressions at positions 67 to 90. Already covered by LOCAL-INTENT; its pages (#432 to #437) wait on owner line D, so nothing new here. (2) Veterans' families: the VA caregiver family of queries, and /guides/va-caregiver-support-program/ with…",
+     "result": "Lab look, lens markets, 23 Dec 2026 (cse_014eaiSdMBcNk7dS5mGDmvq8). Family: parents in their 70s and 80s near Evanston who still care at home for an adult son or daughter with a developmental disability, and who cannot settle their own move to senior living until the child has a plan. Read today: web results for the family question (University of Illinois news bureau study: fewer than half of such parents have a long-term plan and over 39 percent named getting information as the main obstacle; Daily Herald 2020 feature; ICI Minnesota futures-planning article; Lurie Children's future-planning …",
      "marker": null
     },
     "experiments": {
@@ -75668,6 +75673,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-23T23:45Z",
+     "run": "cse_014eaiSdMBcNk7dS5mGDmvq8",
+     "lens": "markets",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "quick": true,
+     "result": "Lab look, lens markets, 23 Dec 2026 (cse_014eaiSdMBcNk7dS5mGDmvq8). Family: parents in their 70s and 80s near Evanston who still care at home for an adult son or daughter with a developmental disability, and who cannot settle their own move to senior living until the child has a plan. Read today: web results for the family question (University of Illinois news bureau study: fewer than half of such parents have a long-term plan and over 39 percent named getting information as the main obstacle; Daily Herald 2020 feature; ICI Minnesota futures-planning article; Lurie Children's future-planning sheet; Justia and FindLaw copies of 320 ILCS 65, which lets the Department on Aging serve caregivers 60+ of adult children with developmental disabilities subject to appropriation); IDHS PUNS FAQ (HTTP 503 today, unknown); Center for Independent Futures home page (Evanston; life skills, housing, families; no ISC or PUNS role stated); DHS and CPS lists naming ISC agencies for north Cook (dated, unverified). Site: main's live guide illinois-family-caregiver-support-program already has a full section for this family (ACL's 55+ parent clause, North Shore Senior Center's respite age rule, PUNS through the ISC agency with 1-888-DD-PLANS, and the senior-living tie); 5 impressions in the Make read to 20 Dec. Pool-check: five disability-service domains near Evanston never written to. Candidates weighed: (1) a dedicated guide for this family: FACT the need is real and no local page serves the senior-living side of it; but it would largely repeat the live section and no Search Console query or public question from a family near here shows demand yet (Build needs that evidence): not built. (2) an email to the five disability organisations offering the live section: that is the offer frame (EMAIL-OFFER, failed-hypothesis, about 1 in 20 answered) to organisations whose clients are the adult children, not the senior-living decision: not prepared. (3) naming the local ISC agency in the live section, to open a verify-our-line email: the agency for Evanston could not be verified today (DHS page 503; lists dated): not done. Verdict: no project. HYPOTHESIS, untested: this family is a small, under-served group close to a senior-living decision. Reopens when a Search Console query about an aging parent and an adult child with a disability appears, a family near Evanston asks it in public, or the IDHS locator names the ISC agency for 60201 so the live section can name it and a verify-our-line email can follow."
+    },
     {
      "utc": "2026-12-23T23:14Z",
      "run": "cse_014eaiSbRbyFhpt4PNGoLpH1",
@@ -76411,18 +76428,6 @@
      "minutes": 0,
      "quick": false,
      "result": "Lens operations, 21 Dec 2026. Sources opened this session: python3 ops/loopctl.py efficiency (20-21 Dec), ops/growth.json ready items, ops/state.json outreach.closed_addresses_sha256, ops/operator/addrcheck.py, planner/stock/how. Yesterday's change: no planner/improve change was under test for this lens in the efficiency output; nothing to keep or undo. Costliest habit found: the duplicate check of stock items relied on domain_sha256, which on shared mail domains held the hash of the organisation's website domain in 8 ready items, so a second email to one club's mailbox reached the operator's list (caught by hand in Sent, 21 Dec) and every quotation re-read was done by hand. Built: ops/tools/stock_check.py (address comparison with shipped send_to and closed address hashes, shared-domain flag, optional quotation re-read; prints tags and verdicts only). Tested: on 52 ready items to 23 Dec, 0 problems after ACQ-1482; with em-1223p01 set back to ready it reports 'same mailbox as shipped em-1216s01'. planner/stock/how names the tool and which hash an item carries. Second finding (fix lies in the helper/controller): 25 sessions in 24 hours, median 4 minutes, 23 ended no-worthwhile-work; proposal ops/improve/proposals/2026-12-21-short-sessions.md."
-    },
-    {
-     "utc": "2026-12-21T15:58Z",
-     "run": "cse_014eaiSbw6WEdkrLyS4zcNmt",
-     "lens": "experiments",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lens experiments, 21 Dec 2026 16:2xZ (cse_014eaiSbw6WEdkrLyS4zcNmt). Read ops/experiments.md (X02-X15), cloud.json metrics.per_tag (fb-lf-1215: 3 landed beacons, unchanged since the 20 Dec read; ls-1205a 1 genuine visitor, unchanged), the queue and the three untested ledger entries. No read date has come since the lens look of 20 Dec 21:07Z: fb-lf-1215 +48 h read 22 Dec 15:37Z; X12 replies 22 Dec; X10 24 Dec; X08 kill clock 28 Dec; X11 owner rescore 28 Dec; X03 31 Dec; X06 4 Jan. Untested ledger entries are each held by a dated task: EASIER-LOCAL-SEARCHES = ACQ-1399 (ready 22 Dec 15:00Z), HOME-CARE-STATE-LIST = ACQ-1401 (5 Jan), GEOGRAPHY reopens on the Search Console reads of 23 and 30 Dec. No number moved; no next version is due before those reads. Decision: no new experiment from this evidence; building one now would only repeat tests whose reads are one to three days away."
     }
    ],
    "lenses": [
@@ -76573,9 +76578,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 6,
-    "empty_minutes": 0,
-    "last_utc": "2026-12-23T23:14Z",
+    "empty_streak": 7,
+    "empty_minutes": 1,
+    "last_utc": "2026-12-23T23:45Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
