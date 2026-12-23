@@ -559,150 +559,6 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
-  },
-  {
-   "id": "ACQ-1557",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "priority": 1,
-   "executor": "worker (research and preparation only)",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "key": "refresh-pr:384",
-   "task": "Refresh pull request #384 (mergeable_state dirty at the 23 Dec 03:4xZ monitor, after package #467 merged 23 Dec 00:17Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the sources-list union rule applies to build-guides.py where both sides only add whole entries; any other source conflict is not resolved: it goes under OUT in the next package naming the two colliding changes. The PR stays held for the owner as before.",
-   "evidence": "gh api pulls/384 mergeable_state dirty, 2026-12-23T03:4xZ monitor (cse_014eaiScZBAKQt2VJP64QuXT)",
-   "expected_tour_acquisition_value": "keeps a page the owner is deciding on mergeable, so his yes ships it the same day",
-   "done_when": "GitHub shows #384 mergeable (clean or unstable) with every suite passing, or the colliding source change named for OUT in the next package",
-   "status": "ready",
-   "found_utc": "2026-12-23T03:43Z"
-  },
-  {
-   "id": "ACQ-1558",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "priority": 1,
-   "executor": "worker (research and preparation only)",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "key": "refresh-pr:428",
-   "task": "Refresh pull request #428 (mergeable_state dirty at the 23 Dec 03:4xZ monitor, after package #467 merged 23 Dec 00:17Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the sources-list union rule applies to build-guides.py where both sides only add whole entries; any other source conflict is not resolved: it goes under OUT in the next package naming the two colliding changes. The PR stays held for the owner as before.",
-   "evidence": "gh api pulls/428 mergeable_state dirty, 2026-12-23T03:4xZ monitor (cse_014eaiScZBAKQt2VJP64QuXT)",
-   "expected_tour_acquisition_value": "keeps a page the owner is deciding on mergeable, so his yes ships it the same day",
-   "done_when": "GitHub shows #428 mergeable (clean or unstable) with every suite passing, or the colliding source change named for OUT in the next package",
-   "status": "ready",
-   "found_utc": "2026-12-23T03:44Z"
-  },
-  {
-   "id": "ACQ-1559",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "priority": 1,
-   "executor": "worker (research and preparation only)",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "key": "refresh-pr:433",
-   "task": "Refresh pull request #433 (mergeable_state dirty at the 23 Dec 03:4xZ monitor, after package #467 merged 23 Dec 00:17Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the sources-list union rule applies to build-guides.py where both sides only add whole entries; any other source conflict is not resolved: it goes under OUT in the next package naming the two colliding changes. The PR stays held for the owner as before.",
-   "evidence": "gh api pulls/433 mergeable_state dirty, 2026-12-23T03:4xZ monitor (cse_014eaiScZBAKQt2VJP64QuXT)",
-   "expected_tour_acquisition_value": "keeps a page the owner is deciding on mergeable, so his yes ships it the same day",
-   "done_when": "GitHub shows #433 mergeable (clean or unstable) with every suite passing, or the colliding source change named for OUT in the next package",
-   "status": "ready",
-   "found_utc": "2026-12-23T03:44Z"
-  },
-  {
-   "id": "ACQ-1560",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "priority": 1,
-   "executor": "worker (research and preparation only)",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "key": "refresh-pr:435",
-   "task": "Refresh pull request #435 (mergeable_state dirty at the 23 Dec 03:4xZ monitor, after package #467 merged 23 Dec 00:17Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the sources-list union rule applies to build-guides.py where both sides only add whole entries; any other source conflict is not resolved: it goes under OUT in the next package naming the two colliding changes. The PR stays held for the owner as before.",
-   "evidence": "gh api pulls/435 mergeable_state dirty, 2026-12-23T03:4xZ monitor (cse_014eaiScZBAKQt2VJP64QuXT)",
-   "expected_tour_acquisition_value": "keeps a page the owner is deciding on mergeable, so his yes ships it the same day",
-   "done_when": "GitHub shows #435 mergeable (clean or unstable) with every suite passing, or the colliding source change named for OUT in the next package",
-   "status": "ready",
-   "found_utc": "2026-12-23T03:44Z"
-  },
-  {
-   "id": "ACQ-1561",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "priority": 1,
-   "executor": "worker (research and preparation only)",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "key": "refresh-pr:436",
-   "task": "Refresh pull request #436 (mergeable_state dirty at the 23 Dec 03:4xZ monitor, after package #467 merged 23 Dec 00:17Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the sources-list union rule applies to build-guides.py where both sides only add whole entries; any other source conflict is not resolved: it goes under OUT in the next package naming the two colliding changes. The PR stays held for the owner as before.",
-   "evidence": "gh api pulls/436 mergeable_state dirty, 2026-12-23T03:4xZ monitor (cse_014eaiScZBAKQt2VJP64QuXT)",
-   "expected_tour_acquisition_value": "keeps a page the owner is deciding on mergeable, so his yes ships it the same day",
-   "done_when": "GitHub shows #436 mergeable (clean or unstable) with every suite passing, or the colliding source change named for OUT in the next package",
-   "status": "ready",
-   "found_utc": "2026-12-23T03:44Z"
-  },
-  {
-   "id": "ACQ-1562",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "priority": 1,
-   "executor": "worker (research and preparation only)",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "key": "refresh-pr:437",
-   "task": "Refresh pull request #437 (mergeable_state dirty at the 23 Dec 03:4xZ monitor, after package #467 merged 23 Dec 00:17Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the sources-list union rule applies to build-guides.py where both sides only add whole entries; any other source conflict is not resolved: it goes under OUT in the next package naming the two colliding changes. The PR stays held for the owner as before.",
-   "evidence": "gh api pulls/437 mergeable_state dirty, 2026-12-23T03:4xZ monitor (cse_014eaiScZBAKQt2VJP64QuXT)",
-   "expected_tour_acquisition_value": "keeps a page the owner is deciding on mergeable, so his yes ships it the same day",
-   "done_when": "GitHub shows #437 mergeable (clean or unstable) with every suite passing, or the colliding source change named for OUT in the next package",
-   "status": "ready",
-   "found_utc": "2026-12-23T03:44Z"
-  },
-  {
-   "id": "ACQ-1563",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "priority": 1,
-   "executor": "worker (research and preparation only)",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "key": "refresh-pr:438",
-   "task": "Refresh pull request #438 (mergeable_state dirty at the 23 Dec 03:4xZ monitor, after package #467 merged 23 Dec 00:17Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the sources-list union rule applies to build-guides.py where both sides only add whole entries; any other source conflict is not resolved: it goes under OUT in the next package naming the two colliding changes. The PR stays held for the owner as before.",
-   "evidence": "gh api pulls/438 mergeable_state dirty, 2026-12-23T03:4xZ monitor (cse_014eaiScZBAKQt2VJP64QuXT)",
-   "expected_tour_acquisition_value": "keeps a page the owner is deciding on mergeable, so his yes ships it the same day",
-   "done_when": "GitHub shows #438 mergeable (clean or unstable) with every suite passing, or the colliding source change named for OUT in the next package",
-   "status": "ready",
-   "found_utc": "2026-12-23T03:44Z"
-  },
-  {
-   "id": "ACQ-1564",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "priority": 1,
-   "executor": "worker (research and preparation only)",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "key": "refresh-pr:461",
-   "task": "Refresh pull request #461 (mergeable_state dirty at the 23 Dec 03:4xZ monitor, after package #467 merged 23 Dec 00:17Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the sources-list union rule applies to build-guides.py where both sides only add whole entries; any other source conflict is not resolved: it goes under OUT in the next package naming the two colliding changes. The PR stays held for the owner as before.",
-   "evidence": "gh api pulls/461 mergeable_state dirty, 2026-12-23T03:4xZ monitor (cse_014eaiScZBAKQt2VJP64QuXT)",
-   "expected_tour_acquisition_value": "keeps a page the owner is deciding on mergeable, so his yes ships it the same day",
-   "done_when": "GitHub shows #461 mergeable (clean or unstable) with every suite passing, or the colliding source change named for OUT in the next package",
-   "status": "ready",
-   "found_utc": "2026-12-23T03:44Z"
   }
  ],
  "completed": [
@@ -40827,6 +40683,286 @@
     "curl of two live pages"
    ],
    "done_utc": "2026-12-23T03:45Z"
+  },
+  {
+   "id": "ACQ-1557",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "key": "refresh-pr:384",
+   "task": "Refresh pull request #384 (mergeable_state dirty at the 23 Dec 03:4xZ monitor, after package #467 merged 23 Dec 00:17Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the sources-list union rule applies to build-guides.py where both sides only add whole entries; any other source conflict is not resolved: it goes under OUT in the next package naming the two colliding changes. The PR stays held for the owner as before.",
+   "evidence": "gh api pulls/384 mergeable_state dirty, 2026-12-23T03:4xZ monitor (cse_014eaiScZBAKQt2VJP64QuXT)",
+   "expected_tour_acquisition_value": "keeps a page the owner is deciding on mergeable, so his yes ships it the same day",
+   "done_when": "GitHub shows #384 mergeable (clean or unstable) with every suite passing, or the colliding source change named for OUT in the next package",
+   "status": "done",
+   "found_utc": "2026-12-23T03:43Z",
+   "result": "#384 is dirty after package #467 (PRs 462-466) merged 23 Dec 00:17Z. Merged origin/main (d35d50f0) into its branch in a clone, with diff3: the conflict is in a source file. build-guides.py: 3 hunks (one where both sides add 2 lines at the same place; two where each side rewrote the same base line: a RELATED list ending and an entry); _dist/guides index, licensed-assisted-living list and inspection-records pages are built-file conflicts only. None of these hunks is a pure SOURCES-LIST UNION (both sides only adding whole entries with no base line changed by either side), and a test-file conflict is never the worker's to resolve, so the merge was aborted and nothing was pushed. Verdict: OUT in the next package, colliding with package #467's changes; the PR stays held for the owner as it was. When the owner decides it, it is cut again from main (unshipped-queue route).",
+   "verdicts": [
+    {
+     "target": "PR #384",
+     "verdict": "OUT",
+     "why": "source conflict with package #467"
+    }
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR 384"
+   },
+   "sources": [
+    "gh api pulls/384",
+    "git merge origin/main in /tmp/site (aborted)"
+   ],
+   "done_utc": "2026-12-23T03:46Z"
+  },
+  {
+   "id": "ACQ-1558",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "key": "refresh-pr:428",
+   "task": "Refresh pull request #428 (mergeable_state dirty at the 23 Dec 03:4xZ monitor, after package #467 merged 23 Dec 00:17Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the sources-list union rule applies to build-guides.py where both sides only add whole entries; any other source conflict is not resolved: it goes under OUT in the next package naming the two colliding changes. The PR stays held for the owner as before.",
+   "evidence": "gh api pulls/428 mergeable_state dirty, 2026-12-23T03:4xZ monitor (cse_014eaiScZBAKQt2VJP64QuXT)",
+   "expected_tour_acquisition_value": "keeps a page the owner is deciding on mergeable, so his yes ships it the same day",
+   "done_when": "GitHub shows #428 mergeable (clean or unstable) with every suite passing, or the colliding source change named for OUT in the next package",
+   "status": "done",
+   "found_utc": "2026-12-23T03:44Z",
+   "result": "#428 is dirty after package #467 (PRs 462-466) merged 23 Dec 00:17Z. Merged origin/main (d35d50f0) into its branch in a clone, with diff3: the conflict is in a source file. build-guides.py: 4 hunks, two where both sides changed the same base line; check-guides.js (a test file): one hunk, base 4 lines, branch 20, main 28. None of these hunks is a pure SOURCES-LIST UNION (both sides only adding whole entries with no base line changed by either side), and a test-file conflict is never the worker's to resolve, so the merge was aborted and nothing was pushed. Verdict: OUT in the next package, colliding with package #467's changes; the PR stays held for the owner as it was. When the owner decides it, it is cut again from main (unshipped-queue route).",
+   "verdicts": [
+    {
+     "target": "PR #428",
+     "verdict": "OUT",
+     "why": "source conflict with package #467"
+    }
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR 428"
+   },
+   "sources": [
+    "gh api pulls/428",
+    "git merge origin/main in /tmp/site (aborted)"
+   ],
+   "done_utc": "2026-12-23T03:46Z"
+  },
+  {
+   "id": "ACQ-1559",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "key": "refresh-pr:433",
+   "task": "Refresh pull request #433 (mergeable_state dirty at the 23 Dec 03:4xZ monitor, after package #467 merged 23 Dec 00:17Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the sources-list union rule applies to build-guides.py where both sides only add whole entries; any other source conflict is not resolved: it goes under OUT in the next package naming the two colliding changes. The PR stays held for the owner as before.",
+   "evidence": "gh api pulls/433 mergeable_state dirty, 2026-12-23T03:4xZ monitor (cse_014eaiScZBAKQt2VJP64QuXT)",
+   "expected_tour_acquisition_value": "keeps a page the owner is deciding on mergeable, so his yes ships it the same day",
+   "done_when": "GitHub shows #433 mergeable (clean or unstable) with every suite passing, or the colliding source change named for OUT in the next package",
+   "status": "done",
+   "found_utc": "2026-12-23T03:44Z",
+   "result": "#433 is dirty after package #467 (PRs 462-466) merged 23 Dec 00:17Z. Merged origin/main (d35d50f0) into its branch in a clone, with diff3: the conflict is in a source file. build-guides.py: 2 hunks where each side replaced the same base line (RELATED list endings; main's side links memory-care-evanston from the package). None of these hunks is a pure SOURCES-LIST UNION (both sides only adding whole entries with no base line changed by either side), and a test-file conflict is never the worker's to resolve, so the merge was aborted and nothing was pushed. Verdict: OUT in the next package, colliding with package #467's changes; the PR stays held for the owner as it was. When the owner decides it, it is cut again from main (unshipped-queue route).",
+   "verdicts": [
+    {
+     "target": "PR #433",
+     "verdict": "OUT",
+     "why": "source conflict with package #467"
+    }
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR 433"
+   },
+   "sources": [
+    "gh api pulls/433",
+    "git merge origin/main in /tmp/site (aborted)"
+   ],
+   "done_utc": "2026-12-23T03:46Z"
+  },
+  {
+   "id": "ACQ-1560",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "key": "refresh-pr:435",
+   "task": "Refresh pull request #435 (mergeable_state dirty at the 23 Dec 03:4xZ monitor, after package #467 merged 23 Dec 00:17Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the sources-list union rule applies to build-guides.py where both sides only add whole entries; any other source conflict is not resolved: it goes under OUT in the next package naming the two colliding changes. The PR stays held for the owner as before.",
+   "evidence": "gh api pulls/435 mergeable_state dirty, 2026-12-23T03:4xZ monitor (cse_014eaiScZBAKQt2VJP64QuXT)",
+   "expected_tour_acquisition_value": "keeps a page the owner is deciding on mergeable, so his yes ships it the same day",
+   "done_when": "GitHub shows #435 mergeable (clean or unstable) with every suite passing, or the colliding source change named for OUT in the next package",
+   "status": "done",
+   "found_utc": "2026-12-23T03:44Z",
+   "result": "#435 is dirty after package #467 (PRs 462-466) merged 23 Dec 00:17Z. Merged origin/main (d35d50f0) into its branch in a clone, with diff3: the conflict is in a source file. build-guides.py: 2 hunks where each side replaced the same base line (RELATED list endings). None of these hunks is a pure SOURCES-LIST UNION (both sides only adding whole entries with no base line changed by either side), and a test-file conflict is never the worker's to resolve, so the merge was aborted and nothing was pushed. Verdict: OUT in the next package, colliding with package #467's changes; the PR stays held for the owner as it was. When the owner decides it, it is cut again from main (unshipped-queue route).",
+   "verdicts": [
+    {
+     "target": "PR #435",
+     "verdict": "OUT",
+     "why": "source conflict with package #467"
+    }
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR 435"
+   },
+   "sources": [
+    "gh api pulls/435",
+    "git merge origin/main in /tmp/site (aborted)"
+   ],
+   "done_utc": "2026-12-23T03:46Z"
+  },
+  {
+   "id": "ACQ-1561",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "key": "refresh-pr:436",
+   "task": "Refresh pull request #436 (mergeable_state dirty at the 23 Dec 03:4xZ monitor, after package #467 merged 23 Dec 00:17Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the sources-list union rule applies to build-guides.py where both sides only add whole entries; any other source conflict is not resolved: it goes under OUT in the next package naming the two colliding changes. The PR stays held for the owner as before.",
+   "evidence": "gh api pulls/436 mergeable_state dirty, 2026-12-23T03:4xZ monitor (cse_014eaiScZBAKQt2VJP64QuXT)",
+   "expected_tour_acquisition_value": "keeps a page the owner is deciding on mergeable, so his yes ships it the same day",
+   "done_when": "GitHub shows #436 mergeable (clean or unstable) with every suite passing, or the colliding source change named for OUT in the next package",
+   "status": "done",
+   "found_utc": "2026-12-23T03:44Z",
+   "result": "#436 is dirty after package #467 (PRs 462-466) merged 23 Dec 00:17Z. Merged origin/main (d35d50f0) into its branch in a clone, with diff3: the conflict is in a source file. build-guides.py: 2 hunks where each side replaced the same base line (RELATED list endings). None of these hunks is a pure SOURCES-LIST UNION (both sides only adding whole entries with no base line changed by either side), and a test-file conflict is never the worker's to resolve, so the merge was aborted and nothing was pushed. Verdict: OUT in the next package, colliding with package #467's changes; the PR stays held for the owner as it was. When the owner decides it, it is cut again from main (unshipped-queue route).",
+   "verdicts": [
+    {
+     "target": "PR #436",
+     "verdict": "OUT",
+     "why": "source conflict with package #467"
+    }
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR 436"
+   },
+   "sources": [
+    "gh api pulls/436",
+    "git merge origin/main in /tmp/site (aborted)"
+   ],
+   "done_utc": "2026-12-23T03:46Z"
+  },
+  {
+   "id": "ACQ-1562",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "key": "refresh-pr:437",
+   "task": "Refresh pull request #437 (mergeable_state dirty at the 23 Dec 03:4xZ monitor, after package #467 merged 23 Dec 00:17Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the sources-list union rule applies to build-guides.py where both sides only add whole entries; any other source conflict is not resolved: it goes under OUT in the next package naming the two colliding changes. The PR stays held for the owner as before.",
+   "evidence": "gh api pulls/437 mergeable_state dirty, 2026-12-23T03:4xZ monitor (cse_014eaiScZBAKQt2VJP64QuXT)",
+   "expected_tour_acquisition_value": "keeps a page the owner is deciding on mergeable, so his yes ships it the same day",
+   "done_when": "GitHub shows #437 mergeable (clean or unstable) with every suite passing, or the colliding source change named for OUT in the next package",
+   "status": "done",
+   "found_utc": "2026-12-23T03:44Z",
+   "result": "#437 is dirty after package #467 (PRs 462-466) merged 23 Dec 00:17Z. Merged origin/main (d35d50f0) into its branch in a clone, with diff3: the conflict is in a source file. build-guides.py: 1 hunk, RELATED['licensed-assisted-living-evanston-idph-list'] last card: branch assisted-living-cost-evanston, main memory-care-evanston (from package #467). None of these hunks is a pure SOURCES-LIST UNION (both sides only adding whole entries with no base line changed by either side), and a test-file conflict is never the worker's to resolve, so the merge was aborted and nothing was pushed. Verdict: OUT in the next package, colliding with package #467's changes; the PR stays held for the owner as it was. When the owner decides it, it is cut again from main (unshipped-queue route).",
+   "verdicts": [
+    {
+     "target": "PR #437",
+     "verdict": "OUT",
+     "why": "source conflict with package #467"
+    }
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR 437"
+   },
+   "sources": [
+    "gh api pulls/437",
+    "git merge origin/main in /tmp/site (aborted)"
+   ],
+   "done_utc": "2026-12-23T03:46Z"
+  },
+  {
+   "id": "ACQ-1563",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "key": "refresh-pr:438",
+   "task": "Refresh pull request #438 (mergeable_state dirty at the 23 Dec 03:4xZ monitor, after package #467 merged 23 Dec 00:17Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the sources-list union rule applies to build-guides.py where both sides only add whole entries; any other source conflict is not resolved: it goes under OUT in the next package naming the two colliding changes. The PR stays held for the owner as before.",
+   "evidence": "gh api pulls/438 mergeable_state dirty, 2026-12-23T03:4xZ monitor (cse_014eaiScZBAKQt2VJP64QuXT)",
+   "expected_tour_acquisition_value": "keeps a page the owner is deciding on mergeable, so his yes ships it the same day",
+   "done_when": "GitHub shows #438 mergeable (clean or unstable) with every suite passing, or the colliding source change named for OUT in the next package",
+   "status": "done",
+   "found_utc": "2026-12-23T03:44Z",
+   "result": "#438 is dirty after package #467 (PRs 462-466) merged 23 Dec 00:17Z. Merged origin/main (d35d50f0) into its branch in a clone, with diff3: the conflict is in a source file. check-guides.js (a test file): one hunk where both sides add assertions at the same place (branch 8 lines, main 12); only _dist/guides/index.html otherwise. None of these hunks is a pure SOURCES-LIST UNION (both sides only adding whole entries with no base line changed by either side), and a test-file conflict is never the worker's to resolve, so the merge was aborted and nothing was pushed. Verdict: OUT in the next package, colliding with package #467's changes; the PR stays held for the owner as it was. When the owner decides it, it is cut again from main (unshipped-queue route).",
+   "verdicts": [
+    {
+     "target": "PR #438",
+     "verdict": "OUT",
+     "why": "source conflict with package #467"
+    }
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR 438"
+   },
+   "sources": [
+    "gh api pulls/438",
+    "git merge origin/main in /tmp/site (aborted)"
+   ],
+   "done_utc": "2026-12-23T03:46Z"
+  },
+  {
+   "id": "ACQ-1564",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "key": "refresh-pr:461",
+   "task": "Refresh pull request #461 (mergeable_state dirty at the 23 Dec 03:4xZ monitor, after package #467 merged 23 Dec 00:17Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the sources-list union rule applies to build-guides.py where both sides only add whole entries; any other source conflict is not resolved: it goes under OUT in the next package naming the two colliding changes. The PR stays held for the owner as before.",
+   "evidence": "gh api pulls/461 mergeable_state dirty, 2026-12-23T03:4xZ monitor (cse_014eaiScZBAKQt2VJP64QuXT)",
+   "expected_tour_acquisition_value": "keeps a page the owner is deciding on mergeable, so his yes ships it the same day",
+   "done_when": "GitHub shows #461 mergeable (clean or unstable) with every suite passing, or the colliding source change named for OUT in the next package",
+   "status": "done",
+   "found_utc": "2026-12-23T03:44Z",
+   "result": "#461 is dirty after package #467 (PRs 462-466) merged 23 Dec 00:17Z. Merged origin/main (d35d50f0) into its branch in a clone, with diff3: the conflict is in a source file. build-guides.py: 4 hunks, two where both sides changed the same base line; check-guides.js (a test file): one hunk, base 2, branch 5, main 8. None of these hunks is a pure SOURCES-LIST UNION (both sides only adding whole entries with no base line changed by either side), and a test-file conflict is never the worker's to resolve, so the merge was aborted and nothing was pushed. Verdict: OUT in the next package, colliding with package #467's changes; the PR stays held for the owner as it was. When the owner decides it, it is cut again from main (unshipped-queue route).",
+   "verdicts": [
+    {
+     "target": "PR #461",
+     "verdict": "OUT",
+     "why": "source conflict with package #467"
+    }
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR 461"
+   },
+   "sources": [
+    "gh api pulls/461",
+    "git merge origin/main in /tmp/site (aborted)"
+   ],
+   "done_utc": "2026-12-23T03:46Z"
   }
  ],
  "blocked": [],
@@ -40837,7 +40973,7 @@
   "picked": "none",
   "why": "Worked: plans distribution and partnerships +0, one lab look (empty); stopped: no-worthwhile-work; resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1556 done 2026-12-23T03:45Z: Package #467 merged 2026-12-23T00:17:36Z; GitHub shows all five contained PRs (462 accuracy corrections, 463 memory-care links, 464 caregiver support groups pa…",
+ "last_verified_action": "ACQ-1564 done 2026-12-23T03:46Z: #461 is dirty after package #467 (PRs 462-466) merged 23 Dec 00:17Z. Merged origin/main (d35d50f0) into its branch in a clone, with diff3: the conflict is in a…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -41912,7 +42048,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScZBAKQt2VJP64QuXT",
-   "utc": "2026-12-23T03:45Z",
+   "utc": "2026-12-23T03:46Z",
    "since_utc": "2026-12-23T03:42Z",
    "stock_ready_start": 94,
    "current": {
@@ -41921,11 +42057,19 @@
    },
    "time_s": {
     "monitor": 146,
-    "tasks": 37
+    "tasks": 112
    },
-   "mark_utc": "2026-12-23T03:45:03Z",
+   "mark_utc": "2026-12-23T03:46:18Z",
    "deliverables": [
-    "verification:PR 467 / main d35d50f0"
+    "verification:PR 467 / main d35d50f0",
+    "verdict:PR 384",
+    "verdict:PR 428",
+    "verdict:PR 433",
+    "verdict:PR 435",
+    "verdict:PR 436",
+    "verdict:PR 437",
+    "verdict:PR 438",
+    "verdict:PR 461"
    ]
   },
   "monitor": {
