@@ -8764,7 +8764,8 @@ GUIDES = [
                    "assisted living&rdquo;, lists four reasons a facility can make "
                    "a resident leave &mdash; see below."),
         "sources": srcs("idph_al_itr_form", "idoa_ltc_rights_page", "idoa_resident_rights_brochure", "idph_al_div", "idoa_ombudsman", "idoa_ombudsman_contact", "evanston_ombudsman",
-                        "ilcs_al_75_cur", "ilcs_al_80_cur", "ilcs_al_95_cur", "pa_104_0191"),
+                        "ilcs_al_75_cur", "ilcs_al_80_cur", "ilcs_al_95_cur", "pa_104_0191",
+                        "hfs_slp"),
         "body": [
             ("What IDPH's own form requires before a move-out", [
                 "<p>When a family searches for whether an Illinois assisted "
@@ -8828,6 +8829,16 @@ GUIDES = [
                 "Long-Term Care Ombudsman Program to ask whether that reason "
                 "matches a recognized ground for termination before deciding "
                 "whether to appeal.</p>",
+                "<p>If the reason is that the bill can no longer be paid "
+                "privately, ask about Illinois&rsquo; Supportive Living Program. "
+                "HFS&rsquo;s page says the State &ldquo;developed the Supportive "
+                "Living Program (SLP) as an alternative to nursing home care for "
+                "low-income older persons and persons with physical disabilities "
+                "under Medicaid&rdquo;, and that &ldquo;The resident is responsible "
+                "for paying the cost of room and board at the facility.&rdquo; "
+                "<a href=\"/guides/illinois-supportive-living-program/\">The "
+                "Illinois Supportive Living Program, explained</a> sets out how the "
+                "money works and what to ask before applying.</p>",
             ]),
             ("What the Act itself says, as amended on 1 January 2026", [
                 "<p>The Assisted Living and Shared Housing Act sets out the rules "
