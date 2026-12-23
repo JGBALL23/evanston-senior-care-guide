@@ -3881,8 +3881,17 @@ GUIDES = [
                 "<li>The estate is worth <strong>$25,000 or less</strong></li>"
                 "<li>Selling the property would <strong>cost more than it is "
                 "worth</strong></li>"
-                "<li>Recovery would cause the heirs <strong>undue hardship</strong></li>"
                 "</ul>",
+                # 23 Dec 2026 (ESCG worker ACQ-1547, accuracy audit): undue hardship was in
+                # the list above, under "without anyone having to ask"; HFS's guide says the
+                # state "will not grant a hardship request unless the person's heirs ask for
+                # it and provide the requested proof", so it moves here, with its deadline.
+                "<p>HFS names one more case, <strong>undue hardship</strong> for the "
+                "heirs, but that one is not automatic: its guide says the state "
+                "&ldquo;will not grant a hardship request unless the person&rsquo;s "
+                "heirs ask for it and provide the requested proof of the "
+                "hardship&rdquo;, and the request has a 60-day deadline, explained "
+                "below.</p>",
                 "<p>On top of that list, a separate rule protects part of "
                 "<em>every</em> estate, regardless of who survives. For deaths on or "
                 "after <strong>1 July 2022</strong>, HFS will not collect against the "
