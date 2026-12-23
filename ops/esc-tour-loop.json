@@ -42224,9 +42224,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScGamsfcJBS2QYDq67",
-   "utc": "2026-12-23T14:57Z",
+   "utc": "2026-12-23T14:59Z",
    "since_utc": "2026-12-23T14:57Z",
-   "stock_ready_start": 94
+   "stock_ready_start": 94,
+   "productive_min": 1,
+   "time_s": {
+    "planning": 86
+   },
+   "mark_utc": "2026-12-23T14:58:26Z"
   },
   "monitor": {
    "last_utc": "2026-12-23T08:28Z"
@@ -54075,9 +54080,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-23T00:49Z",
-    "next_check_utc": "2026-12-23T12:49Z",
-    "last_result": "23 Dec: the only drafts page with a publish-ready packet not on main is licensed-assisted-living-near-evanston-idph-list (PR #384, held for the owner's line D). Nothing else qualifies.",
+    "last_checked_utc": "2026-12-23T14:58Z",
+    "next_check_utc": "2026-12-24T02:58Z",
+    "last_result": "Only qualifying drafts page, licensed-assisted-living-near-evanston-idph-list, is in open batch #384 (head 5d5bfdb, held for owner line D, conflicts with main). #384's copy is AHEAD of drafts (adds the probationary-licence status and 210 ILCS 9/40 text verified by reader); drafts has not changed si…",
     "last_added": 0
    },
    {
@@ -54090,9 +54095,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-23T00:49Z",
-    "next_check_utc": "2026-12-23T12:49Z",
-    "last_result": "23 Dec: drafts holds one guide not on main, licensed-assisted-living-near-evanston-idph-list, with a packet on file (held for owner line D); memory-care-evanston is now on main. Nothing to queue.",
+    "last_checked_utc": "2026-12-23T14:58Z",
+    "next_check_utc": "2026-12-24T02:58Z",
+    "last_result": "drafts has 1 page not on main (licensed-assisted-living-near-evanston-idph-list); its packet exists with counts, verdict and 'Corrections verified' (agent reader). No page lacks a packet.",
     "last_added": 0
    },
    {
@@ -54264,6 +54269,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-23T14:58Z publish-ready +0: Only qualifying drafts page, licensed-assisted-living-near-evanston-idph-list, is in open batch #384 (head 5d5bfdb, held for owner line D, conflicts with main)…",
+   "2026-12-23T14:58Z draft-review +0: drafts has 1 page not on main (licensed-assisted-living-near-evanston-idph-list); its packet exists with counts, verdict and 'Corrections verified' (agent read…",
    "2026-12-23T14:28Z demand-questions +0: 23 Dec 14:3xZ: two public-question searches in family wording (Illinois parent assisted living Dec 2026 forum; Parkinson's assisted living or nursing home) ret…",
    "2026-12-23T13:25Z site-health +0: 23 Dec 13:3xZ: live sitemap 145 URLs all 200 with title and canonical; every internal link resolves (sourcing/ and the January .ics load, outside the sitemap b…",
    "2026-12-23T13:16Z search-presence +0: 23 Dec 13:3xZ: last web-index check 20 Dec (0 of 20); no page affecting the tracked searches changed on main since then except memory-care-evanston and town pa…",
@@ -54321,9 +54328,7 @@
    "2026-12-19T13:00Z publish-ready +0: 19 Dec 13:2xZ: only qualifying page licensed-assisted-living-near-evanston-idph-list is in open Publish batch PR #384 (head 6707a31, open, unmerged); drafts te…",
    "2026-12-19T13:00Z draft-review +0: 19 Dec 13:1xZ: drafts b54920f vs main 25d2e8b: one drafts-only slug, licensed-assisted-living-near-evanston-idph-list, packet ends Corrections verified; no dra…",
    "2026-12-19T02:28Z asset-gaps +0: 19 Dec 02:5xZ: same Search Console read (16 Dec). Checked the one cluster near a gap: 'assisted living responsible party' (13 impr, pos 31.5) is already answer…",
-   "2026-12-19T02:28Z live-accuracy +0: 19 Dec 02:4xZ: main moved bded404 -> 25d2e8b (18 Dec package #386-#390 via #392). quotecheck on the 11 guides it changed: 352 quotations, 352 FOUND, 0 NEAR, 0 …",
-   "2026-12-19T00:56Z publish-ready +0: 19 Dec 00:58Z: only qualifying page licensed-assisted-living-near-evanston-idph-list is in open Publish batch PR #384 (head 449b00f, open); drafts text unchang…",
-   "2026-12-19T00:56Z draft-review +0: 19 Dec 00:58Z: drafts (b54920f) vs main (25d2e8b) slugs: 1 drafts-only page, licensed-assisted-living-near-evanston-idph-list, packet ends 'Corrections verifie…"
+   "2026-12-19T02:28Z live-accuracy +0: 19 Dec 02:4xZ: main moved bded404 -> 25d2e8b (18 Dec package #386-#390 via #392). quotecheck on the 11 guides it changed: 352 quotations, 352 FOUND, 0 NEAR, 0 …"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
