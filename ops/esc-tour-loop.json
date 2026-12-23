@@ -41093,6 +41093,27 @@
    },
    "done_utc": "2026-12-23T04:21Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1569",
+   "task": "Cut the daily package",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "package:20261223",
+   "priority": 1,
+   "evidence": "daily package rule",
+   "expected_tour_acquisition_value": "one approval a day puts finished work in front of families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
+   "status": "done",
+   "found_utc": "2026-12-23T14:01Z",
+   "result": "Package of 23 Dec cut as PR #473 (branch claude/package-20261223, head 308b091b, on main d35d50f): #470, #468, #469, #471, #472 merged --no-ff without conflicts. build-guides.py leaves git status empty; test.js 838/838, check-guides.js 11360/0, test_paying_nav 1046494/0, direct_inquiry_consistency 29/29, test_pay_plan 706670/0, all 10 tools/test_*.py and 10 tools/test_*.mjs pass. No file touching Westminster Place, tour form, consent, privacy or tracking. OUT: #461 (conflicts, superseded by #469). controller/package, publish open_prs and owner_review_needed line 1 rewritten.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #473"
+   },
+   "done_utc": "2026-12-23T14:01Z"
   }
  ],
  "blocked": [],
@@ -41103,7 +41124,7 @@
   "picked": "none (sweep live-accuracy +0; lab retrospective empty)",
   "why": "Worked: live-accuracy check of 141 live guides (no defect) and a retrospective lab look; stopped: no-worthwhile-work; resume: 14:00Z package cut or 15:30Z Search Console read"
  },
- "last_verified_action": "ACQ-1568 done 2026-12-23T04:21Z: Third independent reader agent checked e19cbb25 (PR #472): quotecheck 37/37 FOUND, 16 cited pages read; 0 scope defects; all earlier recommended additions pres…",
+ "last_verified_action": "ACQ-1569 done 2026-12-23T14:01Z: Package of 23 Dec cut as PR #473 (branch claude/package-20261223, head 308b091b, on main d35d50f): #470, #468, #469, #471, #472 merged --no-ff without conflict…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -41138,6 +41159,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
+  "PACKAGE 23 Dec (one merge, 3 minutes): merge #473. It holds the new Winnetka who-to-call page (#471), the Elderwerks listing on six who-to-call pages (#469, the re-cut with decision (c)), and three corrections to live guides: estate recovery hardship (#470), caregiver groups 'confirm the date first' (#468) and the 2026 prepaid funeral cap (#472). No change to Westminster Place, the tour form, consent, privacy or tracking. It brings a sixteenth town page and keeps three live answers right. After the merge nothing else is needed: the publish task deploys it. #461 is out (superseded by #469).",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "C. Tag by arrival channel (a) the two tour-form views and (b) the payment tool's start and finish: the tour-form beacons and the payment tool beacons get the same ?s=<channel> the other tour-path beacons already carry, so each can be read by the post or email that brought the family (the goal's number 2). Yes = the code of C (ACQ-1009: two app.js beacon calls, two test.js tracking lines re-pinned; built and passing 13 Dec) and of #307 (paying-nav.js; left out of today's package because the privacy notice would otherwise be untrue), plus ONE changed sentence in the privacy notice's list ('How visits are counted'), which would then read word for word: “The same one-word note of how you arrived is also attached when you start the questions, open the tour questions, click the tour checklist link, finish the questions, open the tour-inquiry form, submit the form, start or finish the payment navigator, or click through to Westminster Place.” Nothing else in the notice changes; no new data, no cookie, no field or consent change. 1 minute. Tried: every other tour-path step is already tagged; stopped by: what the privacy notice says is yours. Checked 15 Dec (ACQ-1076): with C, every tour-path step carries the note; nothing else needs a change to the notice.",
   "D. THE COMMUNITY PAGES, PREPARED FOR YOUR REVIEW (your words of 19 Dec: 'Prepare the widened Line D community comparison pages for my review before publication.'). All are drafts, none is published, and each stays out of every package until you say yes to it by name: #432 the four licensed Evanston establishments side by side on /assisted-living-evanston/; #433 memory care in Evanston; #434 the eight Evanston nursing homes with Medicare's record; #435 and #436 a record page by community name (Highlands at Westminster Place; Trulee Evanston); #437 what each community publishes about price; #438 life plan communities in Evanston; and the two older ones, #418 and #384. #439 (prepared by another assistant under your account) is held the same way: nobody merges, closes or edits it without your word. Each draft has a one-screen note with your choices in ops/reviews/owner/. The page of all communities (ACQ-1435) waits for your answers: its design (#439's cards built from the verified register, or #439 as it is); what a page says where it names Ten Twenty Grove; whether clicks to each community's own site are counted (one new line in the privacy notice); the referrer header; approval once per template instead of once per page; a community's name in a page's address and heading. One fact for #433 and #435: Westminster Place's own page (read 20 Dec) places its memory care in the Foster Pavilion of the McGaw Care Center; with your word the pages can say that instead of 'ask which license covers it'. CHECKED 20 Dec by the supervising session: every record cell of #432, #433, #435, #436, #418 and #384 against the State's lookup, #434's eight nursing homes against CMS's own data, and every quotation and dollar figure of #432, #437 and #438 against the communities' own pages: all match, nothing to correct. Recommendation: yes page by page, the license-status row left out of the first set. About 20 minutes for the set. The audit's question that goes with it: do record and comparison pages count against your daily limit on new pages once you have approved their template? Recommendation: no; each still passes the daily review before it publishes, every State-record cell matched by the supervising session's own read. Stopped by: what your site says about your employer and its neighbours is yours.",
@@ -42178,14 +42200,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScLnH8yrxSeRQJKyvc",
-   "utc": "2026-12-23T13:35Z",
+   "utc": "2026-12-23T14:01Z",
    "since_utc": "2026-12-23T13:12Z",
    "stock_ready_start": 94,
    "time_s": {
-    "planning": 830
+    "planning": 830,
+    "tasks": 2149
    },
-   "mark_utc": "2026-12-23T13:25:50Z",
-   "productive_min": 1
+   "mark_utc": "2026-12-23T14:01:39Z",
+   "productive_min": 1,
+   "deliverables": [
+    "publish_pr:PR #473"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-23T08:28Z"
@@ -53098,23 +53124,23 @@
     "note": "each old pull request got a comment naming its replacement; branches are kept"
    },
    "excluded_why_1219": "#428 (the Elderwerks listing on six who-to-call pages) waits for the owner's yes. The supervising session offered the listing in its email of 19 Dec before he had decided; his rule for conversations with organisations leaves a listing to him (disclosure policy, section 10: nothing is promised unless already decided by the owner). #428 is one commit on top of #427: CUT THE PACKAGE FROM #427 (the re-cut row with #423); #428 stays open on top of it and goes into the next package after his yes. Recorded 2026-12-19T22:10Z.",
-   "pr": 467,
-   "branch": "claude/package-20261222-2",
-   "head": "a0dcb205",
-   "cut_utc": "2026-12-22T23:23Z",
+   "pr": 473,
+   "branch": "claude/package-20261223",
+   "head": "308b091b",
+   "cut_utc": "2026-12-23T14:01Z",
    "contains": [
-    462,
-    463,
-    464,
-    465,
-    466
+    470,
+    468,
+    469,
+    471,
+    472
    ],
    "batch": null,
-   "accuracy": null,
+   "accuracy": 470,
    "out": [
     {
      "n": 461,
-     "why": "22 Dec evening cut: test_who_to_call_pdf.py fails on its own branch (855-462-0100 is on the pages but not on the printable sheet). The sheet is full at one page and lists public offices only, so the fix is a design or test choice (ACQ-1542, blocked, options a to c). #461 and #466 also re-pin the same Skokie footnote assertion: re-cut #461 on main after #467 merges."
+     "why": "conflicts with main after #467 in build-guides.py and check-guides.js (not a sources-list union, ACQ-1564); superseded by #469, the same listing cut on main d35d50f"
     }
    ],
    "previous": {
@@ -53138,7 +53164,6 @@
    },
    "released_1220": "#444 (hello@ as the public contact in every page footer and on the sourcing page) left the excluded list at 2026-12-20T22:20Z: gates 1 (19:27Z), 2 (19:42Z) and 5 (17:35:47Z) of ops/operator/sender-transition.md are recorded as passed (owner_decisions 2026-12-20T16:43Z). It goes into the next cut (queue task with the key package-444-hello-20261220). #445 (the privacy notice's removal address; the audit's branch claude/privacy-contact-hello) is released by the same gates (owner_decisions 2026-12-20T17:32Z) but STAYS ON THE EXCLUDED LIST so that no cut carries it: the supervising session merges it as its own pull request right after the package of 21 Dec, in the same publish. #445's head is 963d312c since 2026-12-20T22:24Z: one commit of the supervising session, in which the dated note in the page's source says 'the earlier Gmail address' instead of spelling it; the visible notice is unchanged, staged/privacy.html and _dist/privacy.html are byte-identical and node test.js passes 838 of 838. A 'hold 445' of the owner, or #445 closed by him, before the day block of 21 Dec stops the merge.",
    "released_1221": "#445 (the privacy notice's removal address) was merged by the supervising session as its own pull request at 2026-12-21T15:21Z, right after package #449 (15:16Z); both are live since 15:34Z. It leaves the excluded list. No 'hold 445' was on record (owner_decisions read at 15:11Z and 15:20Z).",
-   "merged_utc": "2026-12-23T00:17Z",
    "supervisor_note_1222": "2026-12-22T15:30Z merged by the supervising session at the cut's own head c94eff1c (main cec82649, tree 8232867b = the tree my suites, browser gate, quotation and number checks ran on); live with the 16:27Z publish. The ten pull requests it carried show as merged. PACKAGES ARE MERGED BY THE SUPERVISING SESSION AT THE DAY BLOCK (15:10Z), every day, under the owner's standing yes; a built pull request waits for the next cut, not for the owner. Nothing of line D (#432 to #439, #418, #384) goes into a cut before his yes; #307 (line C) the same. LINE E IS RELEASED (owner's words of 22 Dec 14:58Z) but #428 itself is never merged (it carries #427): the re-cut named in task elderwerks-listing-recut-20261222 goes into the package of 23 Dec."
   },
   "next_discovery": "Night watch 08:28Z clean. Next: window opens 12:00Z (project step; sweeps asset-gaps, draft-review, publish-ready), package cut 14:00-15:00Z with the 8 dirty PRs under OUT. Waiting on Joseph: ACQ-1009 (tour-form view tag) and ACQ-1435 (hub answers).",
@@ -53360,7 +53385,9 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
+    "open_prs": [
+     473
+    ],
     "owner_open": 0,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-22T22:42Z",
