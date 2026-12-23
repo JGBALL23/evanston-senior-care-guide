@@ -272,3 +272,21 @@ Quotations checked: 0 (no quotation changed; 18 on page, all FOUND). Claims scop
 Reader: independent reader agent, 3 Dec 2026 (clone of 160a0a3)
 Corrections verified
 Reader: agent in cse_014eaiSduWK9vACKtGJNxG5o
+
+## Accuracy audit 2026-12-23 (ESCG worker ACQ-1549, session cse_014eaiSdkfVJFMBTxKNSWNkd; main d35d50f)
+
+Why now: 78 impressions at position 47.9 in the Search Console read carried by the 22 Dec fire payload; last audited 1 Dec. Quotation checker: 18 quotations, 18 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 5 cited pages, 0 unreadable. Medicare.gov "Home health services" and "Medicare costs" re-read today with curl.
+
+| Guide's claim | Guide's scope | Source's scope (heading) | Result |
+|---|---|---|---|
+| $0 for covered home health services | Original Medicare; plans told to check | Home health services, Costs: "You pay nothing for covered home health services." / Medicare costs, Home health care "$0" | same |
+| DME 20% after the Part B deductible, $283 for 2026 ($292 for 2027) | Original Medicare | Medicare costs, Part B: "Deductible Yearly $283 ($292 in 2027)"; Home health services, Costs | same |
+| ABN before services Medicare won't cover | home health agency | Home health services, Costs | same |
+| Unlimited visits; up to 8 hours a day combined and 28 a week; short-term under 8 a day, up to 35 a week | qualifying beneficiaries | Home health services, How often | same |
+| Aide only alongside skilled care; not covered: 24-hour care, meals, homemaker, custodial care alone | home health benefit | Home health services, Coverage details (checker FOUND) | same |
+| Fast appeal: notice at least 2 days before; appeal by noon the day before; missed deadline rules for plans and Original Medicare | Original Medicare and Medicare health plans, each said | Fast appeals and Appeals in Original Medicare pages (checker FOUND with headings) | same |
+
+Required corrections: none.
+
+Quotations checked: 18. Claims scope-checked: 6. Scope defects: 0. Corrections required: 0.
+Verdict: holds

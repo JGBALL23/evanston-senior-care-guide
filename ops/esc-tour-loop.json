@@ -40468,6 +40468,32 @@
     "ref": "ops/reviews/live/illinois-medicaid-estate-recovery.md"
    },
    "done_utc": "2026-12-23T00:52Z"
+  },
+  {
+   "id": "ACQ-1549",
+   "task": "Accuracy audit of the live guide medicare-home-health-care (78 impressions, position 47.9 in the 16 Dec payload; last audited 1 Dec)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:medicare-home-health-care:20261223",
+   "priority": 2,
+   "evidence": "Search Console read in the 22 Dec fire payload (16 Nov-13 Dec): /guides/medicare-home-health-care/ 78 impressions, position 47.9; ops/reviews/live/medicare-home-health-care.md last 2026-12-01.",
+   "expected_tour_acquisition_value": "A Medicare coverage rule families act on stays correct; a wrong one costs trust and money.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet ops/reviews/live/medicare-home-health-care.md updated with 'Verdict: holds' or each correction with its source sentence",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-23T00:53Z",
+   "result": "Accuracy audit of medicare-home-health-care on main d35d50f: quotecheck 18/18 FOUND, 5 cited pages read; Medicare.gov home health and costs pages re-read 23 Dec: $0, 20% DME after the $283 (2026) / $292 (2027) Part B deductible, ABN, unlimited visits and the 8/28/35-hour limits all same scope. Verdict: holds.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/medicare-home-health-care.md"
+   },
+   "done_utc": "2026-12-23T00:53Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -40478,7 +40504,7 @@
   "picked": "none",
   "why": "Worked: seekers lab look (news 19-23 Dec, empty); stopped: no-worthwhile-work; resume: 23 Dec 12:00Z window, #465-#467 live, new Search Console read"
  },
- "last_verified_action": "ACQ-1547 done 2026-12-23T00:52Z: Accuracy audit of illinois-medicaid-estate-recovery on main d35d50f: quotecheck 14/14 FOUND; four HFS estate-recovery pages re-read 23 Dec. One scope defect: u…",
+ "last_verified_action": "ACQ-1549 done 2026-12-23T00:53Z: Accuracy audit of medicare-home-health-care on main d35d50f: quotecheck 18/18 FOUND, 5 cited pages read; Medicare.gov home health and costs pages re-read 23 De…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -41553,28 +41579,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdkfVJFMBTxKNSWNkd",
-   "utc": "2026-12-23T00:53Z",
+   "utc": "2026-12-23T00:54Z",
    "since_utc": "2026-12-23T00:27Z",
    "stock_ready_start": 93,
-   "productive_min": 4,
+   "productive_min": 5,
    "deliverables": [
     "verification:ops/reviews/live/caregiver-support-groups-evanston.md",
     "pr:#468",
     "verification:ops/reviews/live/who-to-call-elderwerks-20261223.md",
     "pr:#469",
     "audit:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
-    "audit:ops/reviews/live/illinois-medicaid-estate-recovery.md"
+    "audit:ops/reviews/live/illinois-medicaid-estate-recovery.md",
+    "audit:ops/reviews/live/medicare-home-health-care.md"
    ],
    "time_s": {
-    "tasks": 1326,
+    "tasks": 1395,
     "planning": 133,
     "lab: nothing found": 89
    },
-   "mark_utc": "2026-12-23T00:52:48Z",
-   "current": {
-    "what": "ACQ-1548",
-    "since_utc": "2026-12-23T00:52Z"
-   }
+   "mark_utc": "2026-12-23T00:53:57Z"
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
