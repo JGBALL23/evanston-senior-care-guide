@@ -513,6 +513,26 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
+  },
+  {
+   "id": "ACQ-1585",
+   "title": "Reply text: faith-community outreach lead answered the families question (23 Dec)",
+   "task": "A faith community's outreach lead, who visits a North Side rehab and nursing center every week, answered the 23 Dec question in its sent thread (19:06Z): few residents' children reach him; what matters most is children advocating with staff when something is amiss and visiting. Prepare one short reply text for the operator under ops/proposals (thanks; the two live guides that serve exactly that advocacy: how to report a problem at an Illinois care facility and the long-term care ombudsman; no ask, no commitment, the disclosure as ops/operator/disclosure-policy.md gives it) and a growth.json reply_draft item, thread identified by hash only.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partnerships:reply-faith-outreach-1223",
+   "evidence": "Gmail sent thread, reply from a person 2026-12-23T19:06Z (hash in cloud.json outreach_watch.replies_alerted); live pages /guides/illinois-care-facility-complaint/ (244 impressions, Search Console read 23 Dec) and /guides/illinois-long-term-care-ombudsman/",
+   "expected_tour_acquisition_value": "keeps a weekly in-facility contact who meets residents and visiting families; gives him two pages he can hand to the families he does meet (referral reach, not a placement)",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "reply text file committed under ops/proposals, disclosure check passed, growth.json reply_draft item ready for the operator; no names or message text in the repository",
+   "score": 6.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-23T20:18Z"
   }
  ],
  "completed": [
@@ -42583,14 +42603,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdLkp95c4j5H4dvifW",
-   "utc": "2026-12-23T20:16Z",
+   "utc": "2026-12-23T20:18Z",
    "since_utc": "2026-12-23T20:12Z",
    "stock_ready_start": 33,
    "time_s": {
     "monitor": 218,
-    "tasks": 56
+    "tasks": 56,
+    "planning": 134
    },
-   "mark_utc": "2026-12-23T20:16:34Z",
+   "mark_utc": "2026-12-23T20:18:48Z",
    "deliverables": [
     "verification:PR 473 / main 9a1335e0",
     "verdict:cloud.json scoreboard.search_console_queries read 2026-12-23T18:56Z"
@@ -54119,9 +54140,9 @@
     "open_prs": [],
     "owner_open": 33,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-23T17:28Z",
-    "last_plan_result": "23 Dec 17:3xZ: first by 28-day lane_visitors (23). Since the 12:15Z pass no new evidence: no new post result on the scoreboard (monitor not due until 20:28Z), post stock in growth.json unchanged and ready through 12 Jan in the joined groups; no candidate with fresh evidence, so none to gate.",
-    "last_plan_run": "cse_014eaiSerZjfScPZ5a6Tf2r8"
+    "last_planned_utc": "2026-12-23T20:18Z",
+    "last_plan_result": "23 Dec 20:3xZ: the only new local asset since the last pass is the Winnetka who-to-call page (live 15:32Z), which already has its operator handoffs (email_draft ready 01:20Z, walled_read ready); 33 post_text items ready wait on the operator, so another post adds nothing until those are used. hol-rp…",
+    "last_plan_run": "cse_014eaiSdLkp95c4j5H4dvifW"
    },
    {
     "id": "partnerships",
@@ -54135,9 +54156,9 @@
     "open_prs": [],
     "owner_open": 7,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-23T17:28Z",
-    "last_plan_result": "23 Dec 17:3xZ: second by outcome. Gmail read-only since 12:15Z: 4 organisation messages (2 auto-acknowledgements, 1 canned transit redirect that does not answer the paratransit-line question PR #476 carries, 1 library reply deferring to when its page is ready); none creates an ACT target or a new c…",
-    "last_plan_run": "cse_014eaiSerZjfScPZ5a6Tf2r8"
+    "last_planned_utc": "2026-12-23T20:18Z",
+    "last_plan_result": "23 Dec 20:3xZ: read today's 5 person replies (monitor). One needs a reply: faith-community outreach lead answered the families question (advocacy with staff, visits) -> reply text task. Faith office defers to January (no reply needed); library will say when its page is ready (no reply needed); tran…",
+    "last_plan_run": "cse_014eaiSdLkp95c4j5H4dvifW"
    }
   ],
   "outcomes": [
@@ -54598,6 +54619,8 @@
    }
   ],
   "log": [
+   "2026-12-23T20:18Z distribution +0: 23 Dec 20:3xZ: the only new local asset since the last pass is the Winnetka who-to-call page (live 15:32Z), which already has its operator handoffs (email_draf…",
+   "2026-12-23T20:18Z partnerships +1: 23 Dec 20:3xZ: read today's 5 person replies (monitor). One needs a reply: faith-community outreach lead answered the families question (advocacy with staff, v…",
    "2026-12-23T19:30Z build +0: 23 Dec 19:4xZ: the read the 18:28Z plan waited for is on file. 16 town pages are on main (incl. Highland Park, Lake Forest, Des Plaines, Park Ridge, Niles, Dee…",
    "2026-12-23T19:30Z search +0: 23 Dec 19:4xZ, with the Make read of 23 Dec (to 20 Dec) on file: local decision queries (assisted living, memory care, nursing home + Evanston) all at 65-91 wi…",
    "2026-12-23T18:28Z build +0: 23 Dec 18:4xZ: Winnetka page live 15:16Z (#471); next town waits on the 23 Dec Search Console read, not on file; #476 unshipped awaits the cut. Nothing new to …",
@@ -54635,9 +54658,7 @@
    "2026-12-22T18:57Z partnerships +0: 22 Dec 19:1xZ: opportunity_map has no open item; the 8 ACT items (weak ties, estate sales, home health, Stephen ministry and others) date from 3-4 Dec with the…",
    "2026-12-22T18:57Z demand +0: 22 Dec 19:1xZ: fire payload again carries the 16 Dec Search Console read (period 16 Nov-13 Dec), already checked against drafts at 21 Dec 16:58Z, 19:57Z and 21…",
    "2026-12-22T17:58Z distribution +0: Looked again after the 16:04Z pass: the only new local asset (memory-care-evanston) already has its post (ACQ-1509); stock at 135 of 150 with 34 class pools us…",
-   "2026-12-22T17:58Z search +1: Read live sitemap and internal links to the page that went live today (memory-care-evanston): only /guides/ and one statewide guide link to it; 4 topical live …",
-   "2026-12-22T16:05Z search +0: 22 Dec 16:0xZ: the fire payload carries the Search Console read of 16 Dec (period 16 Nov-13 Dec), older than the 19 Dec read on file (5,720 impressions, 30 cli…",
-   "2026-12-22T16:04Z distribution +0: 22 Dec 16:1xZ: new evidence since 13:33Z is #460 (Des Plaines, Highland Park, Lake Forest who-to-call) and #455 (memory care) merged 15:30Z but not live yet (4…"
+   "2026-12-22T17:58Z search +1: Read live sitemap and internal links to the page that went live today (memory-care-evanston): only /guides/ and one statewide guide link to it; 4 topical live …"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
