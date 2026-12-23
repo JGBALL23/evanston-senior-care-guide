@@ -50,6 +50,17 @@ guide_text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", guide))
 
 sheet_nums = set(PHONE.findall(flat))
 guide_nums = set(PHONE.findall(guide_text))
+# 22 Dec 2026 (ESCG worker ACQ-1542, decision (c) of the supervising session on #461): the sheet is
+# a one-page list of public offices. A number the guide prints only inside its "Help choosing
+# senior housing" section (Elderwerks Educational Services, a not-for-profit, not a public office)
+# is left out of the direction "every number on the guide page is on the sheet". The other
+# direction and the comparison by digits are unchanged; the check added below holds the page's
+# sentences about the sheet to "public offices", so the page never promises a number it does not hold.
+_housing = re.search(r'<h2[^>]*>\s*Help choosing senior housing\s*</h2>(.*?)(?=<h2[^>]*>|$)', guide, re.S)
+housing_nums = set(PHONE.findall(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", _housing.group(1))))) if _housing else set()
+outside_text = guide_text.replace(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", _housing.group(1))), " ") if _housing else guide_text
+only_housing = {n for n in housing_nums if n not in set(PHONE.findall(outside_text))}
+guide_nums_for_sheet = guide_nums - only_housing
 
 
 # 20 Dec 2026 (ACQ-1452, decision on #427 by the supervising session): numbers are compared by
@@ -63,11 +74,20 @@ def same_number(n):
 
 sheet_by = {same_number(n) for n in sheet_nums}
 guide_by = {same_number(n) for n in guide_nums}
+guide_by_for_sheet = {same_number(n) for n in guide_nums_for_sheet}
 check("the sheet prints phone numbers", len(sheet_nums) >= 7, sorted(sheet_nums))
 check("every number on the sheet is on the guide page", sheet_by <= guide_by,
       sorted(n for n in sheet_nums if same_number(n) not in guide_by))
-check("every number on the guide page is on the sheet", guide_by <= sheet_by,
-      sorted(n for n in guide_nums if same_number(n) not in sheet_by))
+check("every number on the guide page is on the sheet (outside 'Help choosing senior housing')",
+      guide_by_for_sheet <= sheet_by,
+      sorted(n for n in guide_nums_for_sheet if same_number(n) not in sheet_by))
+# 22 Dec 2026 (ACQ-1542, added with the narrowing above): the page's sentences about the sheet say
+# "public offices": the short answer's sentence that points to the sheet, and the print box's note.
+_ans = re.search(r"These numbers and the public offices&rsquo; numbers below are on a\s*<a href=\"/downloads/evanston-who-to-call\.pdf\">", guide)
+_note = re.search(r'class="dl-cta__note">A one-page PDF of the public offices and numbers above', guide)
+check("the page's sentences about the sheet say 'public offices'",
+      _ans is not None and _note is not None
+      and "These numbers and the others below" not in guide and "A one-page PDF of the offices and numbers" not in guide)
 
 urls_out, _ = run("pdfinfo", "-url", PDF)
 urls = [l.split()[-1] for l in urls_out.splitlines()[1:] if l.strip()]

@@ -1294,6 +1294,18 @@ SRC = {
     # contacts and respite eligibility only (owner's yes of 15 Dec 2026).
     "nssc_caregiver": ('North Shore Senior Center \u2014 Caregiver Support',
                        'https://www.nssc.org/programs/caregiver-support/'),
+    # 19 Dec 2026 (ESCG worker ACQ-1393; re-cut on main 22 Dec 2026, ACQ-1521): Elderwerks Educational Services'
+    # own pages, cited for its own service, funding statement, network and
+    # contact only (owner's source rule of 15 Dec 2026). It asked to be
+    # listed on 19 Dec 2026; nothing was asked or offered in return.
+    "elderwerks_about": ('Elderwerks Educational Services \u2014 About Us',
+                         'https://www.elderwerks.org/about/default.aspx'),
+    "elderwerks_home": ('Elderwerks Educational Services \u2014 Home',
+                        'https://www.elderwerks.org/default.aspx'),
+    "elderwerks_network": ('Elderwerks Educational Services \u2014 Promote Your Community',
+                           'https://www.elderwerks.org/list.aspx'),
+    "elderwerks_contact": ('Elderwerks Educational Services \u2014 Contact Us',
+                           'https://www.elderwerks.org/contact.aspx'),
     # Who to call in Evanston, additions of 2026-12-03 (ESCG worker, ACQ-418).
     "evanston_emergency_assistance": ('City of Evanston — Emergency Assistance',
                                       'https://www.cityofevanston.org/departments/health_human_services/human_services/emergency_assistance.php'),
@@ -1964,6 +1976,10 @@ TOUR_CHECKLIST = (
 # or an office that wants the numbers on paper. Built by
 # tools/who_to_call_sheet.mjs; tools/test_who_to_call_pdf.py checks that
 # every number on it is one this guide prints. No email, no sign-up.
+# 22 Dec 2026 (ESCG worker ACQ-1542, decision (c) of the supervising session on
+# #461): the sheet stays one page and a list of public offices; the sentences
+# that describe it say "public offices", because the guide's "Help choosing
+# senior housing" section (a not-for-profit, not a public office) is not on it.
 WHO_TO_CALL_SHEET = (
     '<p class="dl-cta"><a class="dl-link" '
     'href="/downloads/evanston-who-to-call.pdf" '
@@ -1972,8 +1988,8 @@ WHO_TO_CALL_SHEET = (
     'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
     'stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/>'
     '<path d="M5 20h14"/></svg>Print these numbers on one page</a>'
-    '<span class="dl-cta__note">A one-page PDF of the offices and numbers '
-    'above, with their sources. No email or sign-up.</span></p>')
+    '<span class="dl-cta__note">A one-page PDF of the public offices and '
+    'numbers above, with their sources. No email or sign-up.</span></p>')
 
 # The one-page printable of the holiday-visit guide (project PJ15, step 3,
 # 12 Dec 2026): the same quiet download link as the who-to-call sheet, for a
@@ -11956,7 +11972,9 @@ GUIDES = [
         "slug": "evanston-who-to-call",
         "bridge": ("Knowing whom to call is not the same as knowing what kind "
                    "of help your parent needs."),
-        "figures_except": "the Illinois Department of Public Health&rsquo;s complaint hotline hours, read on 19 December 2026",
+        # 22 Dec 2026 (ACQ-1542, re-cut of #461 on main d35d50f): Elderwerks' line, read that day, joined with "and".
+        "figures_except": ("the Illinois Department of Public Health&rsquo;s complaint hotline hours, read on 19 December 2026, "
+                           "and Elderwerks Educational Services&rsquo;, read on 22 December 2026"),
         "reviewed": "2026-12-15",
         "listed": "2026-11-29",
         "title": "Who to Call in Evanston When a Parent Needs Help",
@@ -11979,7 +11997,7 @@ GUIDES = [
                    "Health&rsquo;s Nursing Home Complaint Hotline is "
                    "1-800-252-4343, and the City&rsquo;s long-term care ombudsman "
                    "for an Evanston nursing home is 847-448-8696. These numbers "
-                   "and the others below are on a "
+                   "and the public offices&rsquo; numbers below are on a "
                    "<a href=\"/downloads/evanston-who-to-call.pdf\">one-page "
                    "printable sheet</a>."),
         "sources": srcs("idph_ccr", "idph_ccr_form", "progresscil_home", "progresscil_services", "progresscil_faq",
@@ -11992,7 +12010,9 @@ GUIDES = [
                         "evanston_premise_alert",
                         "evanston_senior_social_services",
                         "evanston_snow_shoveling",
-                        "evanston_housing_rehab", "idoa_language", "nssc_caregiver"),
+                        "evanston_housing_rehab", "idoa_language", "nssc_caregiver",
+                        "elderwerks_about", "elderwerks_home", "elderwerks_network",
+                        "elderwerks_contact"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>City of Evanston Senior Services.</strong> The "
@@ -12237,6 +12257,20 @@ GUIDES = [
                 '<a href="/guides/illinois-memory-care-assisted-living/">what '
                 "Illinois requires of memory care in assisted living</a> explains "
                 "the state rules.</p>"
+            ]),
+            ("Help choosing senior housing", [
+                "<p><strong>Elderwerks Educational Services</strong>, a "
+                "not-for-profit in Palatine, gives older adults and their "
+                "families free guidance on senior housing, care and benefits: "
+                '<a href="tel:+18554620100">855-462-0100</a>. Its advisors use '
+                "a parent&rsquo;s care needs, budget and preferred location to "
+                "suggest senior living communities or help at home, and its site "
+                "says an advisor &ldquo;will meet you onsite to tour the "
+                "community with you&rdquo;. It says its help is free to families "
+                "&ldquo;because we are funded by Grants, donations, fundraising, "
+                "and the communities in our network&rdquo;; communities join "
+                "that network to be added to its senior housing referral "
+                "database. Read on its own site on 22 December 2026.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>These offices answer the first questions. The slower one, "
@@ -24343,10 +24377,12 @@ GUIDES = [
         # 18 Dec 2026 (ACQ-1328, per ops/reviews/live/skokie-who-to-call.md).
         # 19 Dec 2026 (ACQ-1375 via ACQ-1394): both exceptions joined with
         # "and", as the Supportive Living guide's footnote joins two; each date
-        # stays as read.
+        # stays as read. 22 Dec 2026 (ACQ-1542, re-cut of #461 on main d35d50f):
+        # Elderwerks' line, read that day, is the third.
         "figures_except": ("North Shore Senior Center&rsquo;s, read on 18 December 2026, "
-                           "and the Illinois Department of Public Health&rsquo;s "
-                           "complaint hotline hours, read on 19 December 2026"),
+                           "the Illinois Department of Public Health&rsquo;s "
+                           "complaint hotline hours, read on 19 December 2026, "
+                           "and Elderwerks Educational Services&rsquo;, read on 22 December 2026"),
         "title": "Who to Call in Skokie When a Parent Needs Help",
         "h1": "Who to call in Skokie when an older parent needs help",
         "desc": ("Public offices that help Skokie families with an older "
@@ -24380,7 +24416,9 @@ GUIDES = [
                         "niles_twp_faq", "niles_twp_legal", "niles_twp_pantry",
                         "idoa_helpline", "idoa_aps_program",
                         "idoa_abuse_reporting", "idoa_benefit_access",
-                        "idoa_ombudsman_regions", "nssc_caregiver"),
+                        "idoa_ombudsman_regions", "nssc_caregiver",
+                        "elderwerks_about", "elderwerks_home", "elderwerks_network",
+                        "elderwerks_contact"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>Village of Skokie Human Services.</strong> The "
@@ -24530,6 +24568,20 @@ GUIDES = [
                 "Office, 5255 Lincoln Avenue, Skokie; to book one, call "
                 '<a href="tel:+17735081000">773-508-1000</a>.</p>',
             ]),
+            ("Help choosing senior housing", [
+                "<p><strong>Elderwerks Educational Services</strong>, a "
+                "not-for-profit in Palatine, gives older adults and their "
+                "families free guidance on senior housing, care and benefits: "
+                '<a href="tel:+18554620100">855-462-0100</a>. Its advisors use '
+                "a parent&rsquo;s care needs, budget and preferred location to "
+                "suggest senior living communities or help at home, and its site "
+                "says an advisor &ldquo;will meet you onsite to tour the "
+                "community with you&rdquo;. It says its help is free to families "
+                "&ldquo;because we are funded by Grants, donations, fundraising, "
+                "and the communities in our network&rdquo;; communities join "
+                "that network to be added to its senior housing referral "
+                "database. Read on its own site on 22 December 2026.</p>",
+            ]),
             ("Where this fits with the rest of this site", [
                 "<p>These offices answer the first questions. The slower one, "
                 "what level of care your parent needs now, is what the free "
@@ -24563,7 +24615,9 @@ GUIDES = [
         "slug": "morton-grove-who-to-call",
         "bridge": ("Knowing which office answers the phone is one thing; knowing "
                    "how much help your parent now needs each day is another."),
-        "figures_except": "the Illinois Department of Public Health&rsquo;s complaint hotline hours, read on 19 December 2026",
+        # 22 Dec 2026 (ACQ-1542, re-cut of #461 on main d35d50f): Elderwerks' line, read that day, joined with "and".
+        "figures_except": ("the Illinois Department of Public Health&rsquo;s complaint hotline hours, read on 19 December 2026, "
+                           "and Elderwerks Educational Services&rsquo;, read on 22 December 2026"),
         "reviewed": "2026-12-17",
         "title": "Who to Call in Morton Grove When a Parent Needs Help",
         "h1": "Who to call in Morton Grove when an older parent needs help",
@@ -24595,7 +24649,9 @@ GUIDES = [
                         "niles_twp_pantry", "nssc_caregiver",
                         "idoa_helpline", "idoa_aps_program",
                         "idoa_abuse_reporting", "idph_ccr", "idph_ccr_form",
-                        "idoa_ombudsman_regions"),
+                        "idoa_ombudsman_regions",
+                        "elderwerks_about", "elderwerks_home", "elderwerks_network",
+                        "elderwerks_contact"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>Village of Morton Grove Family and Senior "
@@ -24723,6 +24779,20 @@ GUIDES = [
                 "Government Office, 5255 Lincoln Avenue, Skokie; to book one, "
                 'call <a href="tel:+17735081000">773-508-1000</a>.</p>',
             ]),
+            ("Help choosing senior housing", [
+                "<p><strong>Elderwerks Educational Services</strong>, a "
+                "not-for-profit in Palatine, gives older adults and their "
+                "families free guidance on senior housing, care and benefits: "
+                '<a href="tel:+18554620100">855-462-0100</a>. Its advisors use '
+                "a parent&rsquo;s care needs, budget and preferred location to "
+                "suggest senior living communities or help at home, and its site "
+                "says an advisor &ldquo;will meet you onsite to tour the "
+                "community with you&rdquo;. It says its help is free to families "
+                "&ldquo;because we are funded by Grants, donations, fundraising, "
+                "and the communities in our network&rdquo;; communities join "
+                "that network to be added to its senior housing referral "
+                "database. Read on its own site on 22 December 2026.</p>",
+            ]),
             ("Where this fits with the rest of this site", [
                 "<p>These offices answer the first questions. The slower one, "
                 "what level of care your parent needs now, is what the free "
@@ -24754,6 +24824,8 @@ GUIDES = [
         "slug": "wilmette-who-to-call",
         "bridge": ("These Wilmette and North Shore numbers tell you whom to call; "
                    "they cannot tell you how much daily help your parent needs now."),
+        # 22 Dec 2026 (ACQ-1521, re-cut of ACQ-1393): Elderwerks' line, read that day.
+        "figures_except": "Elderwerks Educational Services&rsquo;, read on 22 December 2026",
         "reviewed": "2026-12-18",
         "title": "Who to Call in Wilmette When a Parent Needs Help",
         "h1": "Who to call in Wilmette when an older parent needs help",
@@ -24784,7 +24856,9 @@ GUIDES = [
                         "nssc_how", "wil_senior_callin", "wil_social",
                         "wil_library_delivery",
                         "idoa_helpline", "idoa_aps_program",
-                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+                        "idoa_abuse_reporting", "idoa_ombudsman_regions",
+                        "elderwerks_about", "elderwerks_home", "elderwerks_network",
+                        "elderwerks_contact"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>North Shore Senior Center case management.</strong> "
@@ -24925,6 +24999,20 @@ GUIDES = [
                 "center in the past 12 months. Its Caregiver Support line is "
                 '<a href="tel:+18477846041">847-784-6041</a>, or '
                 "caregiversupport@nssc.org.</p>",
+            ]),
+            ("Help choosing senior housing", [
+                "<p><strong>Elderwerks Educational Services</strong>, a "
+                "not-for-profit in Palatine, gives older adults and their "
+                "families free guidance on senior housing, care and benefits: "
+                '<a href="tel:+18554620100">855-462-0100</a>. Its advisors use '
+                "a parent&rsquo;s care needs, budget and preferred location to "
+                "suggest senior living communities or help at home, and its site "
+                "says an advisor &ldquo;will meet you onsite to tour the "
+                "community with you&rdquo;. It says its help is free to families "
+                "&ldquo;because we are funded by Grants, donations, fundraising, "
+                "and the communities in our network&rdquo;; communities join "
+                "that network to be added to its senior housing referral "
+                "database. Read on its own site on 22 December 2026.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>These offices answer the first questions. The slower one, "
@@ -26726,6 +26814,8 @@ GUIDES = [
         "slug": "glenview-who-to-call",
         "bridge": ("A Glenview office can lend a walker or arrange a taxi coupon; "
                    "it cannot tell you how much daily help your parent now needs."),
+        # 22 Dec 2026 (ACQ-1521, re-cut of ACQ-1393): Elderwerks' line, read that day.
+        "figures_except": "Elderwerks Educational Services&rsquo;, read on 22 December 2026",
         "reviewed": "2026-12-19",
         "title": "Who to Call in Glenview When a Parent Needs Help",
         "h1": "Who to call in Glenview when an older parent needs help",
@@ -26764,7 +26854,9 @@ GUIDES = [
                         "nft_pantry", "maine_map", "maine_ga", "niles_twp_faq",
                         "niles_twp_social", "glpl_access",
                         "nssc_caregiver", "idoa_helpline", "idoa_aps_program",
-                        "idoa_abuse_reporting", "idph_ccr", "idph_ccr_form", "idoa_ombudsman_regions"),
+                        "idoa_abuse_reporting", "idph_ccr", "idph_ccr_form", "idoa_ombudsman_regions",
+                        "elderwerks_about", "elderwerks_home", "elderwerks_network",
+                        "elderwerks_contact"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>Village of Glenview Senior Services.</strong> The "
@@ -26926,6 +27018,20 @@ GUIDES = [
                 "Cook County households can apply with the rest of the households "
                 "from priority group 1.&rdquo; Its General Assistance line is "
                 '<a href="tel:+18472972510">847-297-2510</a>, extension 236.</p>',
+            ]),
+            ("Help choosing senior housing", [
+                "<p><strong>Elderwerks Educational Services</strong>, a "
+                "not-for-profit in Palatine, gives older adults and their "
+                "families free guidance on senior housing, care and benefits: "
+                '<a href="tel:+18554620100">855-462-0100</a>. Its advisors use '
+                "a parent&rsquo;s care needs, budget and preferred location to "
+                "suggest senior living communities or help at home, and its site "
+                "says an advisor &ldquo;will meet you onsite to tour the "
+                "community with you&rdquo;. It says its help is free to families "
+                "&ldquo;because we are funded by Grants, donations, fundraising, "
+                "and the communities in our network&rdquo;; communities join "
+                "that network to be added to its senior housing referral "
+                "database. Read on its own site on 22 December 2026.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>These offices answer the first questions. The slower one, "
@@ -27122,6 +27228,8 @@ GUIDES = [
         "slug": "lincolnwood-who-to-call",
         "bridge": ("The Village social worker can link your parent to services; "
                    "how much care your parent needs each day is a separate question."),
+        # 22 Dec 2026 (ACQ-1521, re-cut of ACQ-1393): Elderwerks' line, read that day.
+        "figures_except": "Elderwerks Educational Services&rsquo;, read on 22 December 2026",
         "reviewed": "2026-12-19",
         "title": "Who to Call in Lincolnwood When a Parent Needs Help",
         "h1": "Who to call in Lincolnwood when an older parent needs help",
@@ -27155,7 +27263,9 @@ GUIDES = [
                         "niles_twp_legal", "niles_twp_pantry", "nssc_caregiver",
                         "idoa_helpline", "idoa_aps_program",
                         "idoa_abuse_reporting", "idph_ccr", "idph_ccr_form",
-                        "idoa_ombudsman_regions"),
+                        "idoa_ombudsman_regions",
+                        "elderwerks_about", "elderwerks_home", "elderwerks_network",
+                        "elderwerks_contact"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>The Village of Lincolnwood&rsquo;s social "
@@ -27264,6 +27374,20 @@ GUIDES = [
                 "required, on Wednesdays from 1 to 5 p.m. at the Niles Township "
                 "Government Office, 5255 Lincoln Avenue, Skokie; to book one, "
                 'call <a href="tel:+17735081000">773-508-1000</a>.</p>',
+            ]),
+            ("Help choosing senior housing", [
+                "<p><strong>Elderwerks Educational Services</strong>, a "
+                "not-for-profit in Palatine, gives older adults and their "
+                "families free guidance on senior housing, care and benefits: "
+                '<a href="tel:+18554620100">855-462-0100</a>. Its advisors use '
+                "a parent&rsquo;s care needs, budget and preferred location to "
+                "suggest senior living communities or help at home, and its site "
+                "says an advisor &ldquo;will meet you onsite to tour the "
+                "community with you&rdquo;. It says its help is free to families "
+                "&ldquo;because we are funded by Grants, donations, fundraising, "
+                "and the communities in our network&rdquo;; communities join "
+                "that network to be added to its senior housing referral "
+                "database. Read on its own site on 22 December 2026.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>These offices answer the first questions. The slower one, "
