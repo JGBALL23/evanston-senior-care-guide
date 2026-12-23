@@ -1155,6 +1155,17 @@ SRC = {
     # Ridge's, the Park Ridge Park District's and Maine Township's own pages
     # for their own services, read that day (owner's rule of 15 Dec 2026 on
     # official sites).
+    # Deerfield who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026): West
+    # Deerfield Township's and the Village of Deerfield's own pages for their
+    # own services, read that day.
+    "wdt_home": ('West Deerfield Township \u2014 home page (office, hours)',
+                 'https://westdeerfieldtownship.org/'),
+    "wdt_ga": ('West Deerfield Township \u2014 Financial Assistance',
+               'https://westdeerfieldtownship.org/financial-assistance/'),
+    "wdt_dementia": ('West Deerfield Township \u2014 Dementia Program',
+                     'https://westdeerfieldtownship.org/dementia-program/'),
+    "deerfield_transit": ('Village of Deerfield \u2014 Senior Transit',
+                          'https://www.deerfield.il.us/381/Senior-Transit'),
     # Lake Forest who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
     "lf_dickinson": ('City of Lake Forest \u2014 Dickinson Hall Senior Center',
                      'https://www.cityoflakeforest.com/departments/dickinson_hall/index.php'),
@@ -1228,6 +1239,16 @@ SRC = {
     # Alzheimer's Association 24/7 Helpline (help-support page only; ACQ-396), read 2026-12-06.
     "alz_helpline": ("Alzheimer's Association — 24/7 Helpline",
                      'https://www.alz.org/help-support/resources/helpline'),
+    # Caregiver support groups near Evanston (ESCG worker ACQ-1399, 22 Dec 2026):
+    # the Alzheimer's Association's own finder listing of its library group, the
+    # library's own event listing for its memory cafe, and the Department on
+    # Aging's caregiver page, all read that day.
+    "alz_finder_epl_group": ("Alzheimer's Association Community Resource Finder — Caregiver Support Group at Evanston Public Library",
+                             'https://www.communityresourcefinder.org/ResourceView/Index?id=3931986'),
+    "epl_memory_cafe": ('Evanston Public Library — Events: Virtual Memory Cafe',
+                        'https://evanstonlibrary.bibliocommons.com/v2/events?q=memory%20caf%C3%A9'),
+    "idoa_support_caregivers": ('Illinois Department on Aging — Support for Caregivers',
+                                'https://ilaging.illinois.gov/programs/caregiver.html'),
     # Reverse mortgages and a move into care (ACQ-484), all read 2026-12-06.
     "cfpb_rm_resp": ('CFPB — What are my responsibilities as a reverse mortgage loan borrower?',
                      'https://www.consumerfinance.gov/ask-cfpb/what-are-my-responsibilities-as-a-reverse-mortgage-loan-borrower-en-235/'),
@@ -2473,9 +2494,10 @@ GUIDES = [
                 "during the hospital stay in the same benefit period, it is not charged "
                 "again for the skilled nursing stay.</p>",
                 "<p>Run the arithmetic before you rely on the 100 days. A full run of "
-                "days 21 to 100 is <strong>" + F["snf_total_80"] + " out of pocket</strong> in "
-                "2026 (80 &times; " + F["snf_coins_2027"] + " = " + F["snf_total_80_2027"] + " in 2027), "
-                "and coverage stops entirely at day 101.</p>",
+                "days 21 to 100 costs 80 &times; " + F["snf_coins"] + " = <strong>" + F["snf_total_80"] + " in daily "
+                "coinsurance</strong> in 2026 (80 &times; " + F["snf_coins_2027"] + " = " + F["snf_total_80_2027"] + " in 2027). "
+                "That is this guide&rsquo;s arithmetic from Medicare.gov&rsquo;s daily rates above, before any "
+                "Part A deductible still owed, and coverage stops entirely at day 101.</p>",
                 "<p>If your parent has a Medicare Advantage plan rather than Original "
                 "Medicare, the rules differ — some plans charge copayments during the "
                 "first 20 days. Ask the plan directly, in writing.</p>",
@@ -11925,6 +11947,7 @@ GUIDES = [
         "slug": "evanston-who-to-call",
         "bridge": ("Knowing whom to call is not the same as knowing what kind "
                    "of help your parent needs."),
+        "figures_except": "the Illinois Department of Public Health&rsquo;s complaint hotline hours, read on 19 December 2026",
         "reviewed": "2026-12-15",
         "listed": "2026-11-29",
         "title": "Who to Call in Evanston When a Parent Needs Help",
@@ -11950,7 +11973,7 @@ GUIDES = [
                    "and the others below are on a "
                    "<a href=\"/downloads/evanston-who-to-call.pdf\">one-page "
                    "printable sheet</a>."),
-        "sources": srcs("progresscil_home", "progresscil_services", "progresscil_faq",
+        "sources": srcs("idph_ccr", "idph_ccr_form", "progresscil_home", "progresscil_services", "progresscil_faq",
                         "evanston_senior_services", "evanston_senior_resources",
                         "levy_center", "idoa_helpline", "idoa_ccp",
                         "idoa_aps_program", "idoa_abuse_reporting",
@@ -12005,6 +12028,18 @@ GUIDES = [
                 "and for someone in a Supportive Living Program setting to the "
                 "Department of Healthcare and Family Services&rsquo; SLP Complaint "
                 'Hotline, <a href="tel:+18445288444">1-844-528-8444</a>. '
+                "For a parent in a licensed assisted living facility, the Illinois "
+                "Department of Public Health&rsquo;s complaint form lists &ldquo;nursing "
+                "homes, skilled nursing homes, licensed facilities for individuals "
+                "with intellectual disability, and assisted living facilities&rdquo; "
+                "among the places complaints on that form may concern. The form gives the Illinois Department of "
+                "Public Health&rsquo;s Central Complaint Registry hotline, 800-252-4343, as &ldquo;Available 24 hours a day - 7 days per week&rdquo; and "
+                "says: &ldquo;If a resident&rsquo;s immediate health and/or safety "
+                "are at risk please call 800-252-4343 to speak with an IDPH "
+                "representative.&rdquo; IDPH&rsquo;s complaints page, read 19 "
+                "December 2026, "
+                "lists weekday hours for the same number, Monday to Friday 8:30 "
+                "a.m. to 4:30 p.m. "
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
                 "report.</p>",
@@ -12201,7 +12236,9 @@ GUIDES = [
                 "through. It asks for no name, no email and no phone number, and "
                 "your answers never leave your device.</p>",
                 "<p>Numbers and hours are as printed on each office&rsquo;s own "
-                "page on 3, 5 or 8 December 2026; offices can change them, so the "
+                "page on 3, 5 or 8 December 2026, and the Illinois Department of "
+                "Public Health&rsquo;s complaint hotline hours on 19 December 2026; "
+                "offices can change them, so the "
                 "sources below link to each page.</p>"
             ]),
         ],
@@ -24295,7 +24332,12 @@ GUIDES = [
                    "what kind of help your parent needs now."),
         "reviewed": "2026-12-15",
         # 18 Dec 2026 (ACQ-1328, per ops/reviews/live/skokie-who-to-call.md).
-        "figures_except": "North Shore Senior Center&rsquo;s, read on 18 December 2026",
+        # 19 Dec 2026 (ACQ-1375 via ACQ-1394): both exceptions joined with
+        # "and", as the Supportive Living guide's footnote joins two; each date
+        # stays as read.
+        "figures_except": ("North Shore Senior Center&rsquo;s, read on 18 December 2026, "
+                           "and the Illinois Department of Public Health&rsquo;s "
+                           "complaint hotline hours, read on 19 December 2026"),
         "title": "Who to Call in Skokie When a Parent Needs Help",
         "h1": "Who to call in Skokie when an older parent needs help",
         "desc": ("Public offices that help Skokie families with an older "
@@ -24321,7 +24363,7 @@ GUIDES = [
                    "home, the state&rsquo;s line is the Illinois Department of "
                    "Public Health&rsquo;s Nursing Home Complaint Hotline, "
                    "1-800-252-4343."),
-        "sources": srcs("skokie_human_services", "skokie_senior_disability",
+        "sources": srcs("idph_ccr", "idph_ccr_form", "skokie_human_services", "skokie_senior_disability",
                         "skokie_reassurance", "skokie_ship",
                         "skokie_benefit_access", "skokie_transportation",
                         "skokie_social_services", "skokie_disability",
@@ -24362,7 +24404,20 @@ GUIDES = [
                 'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
                 '<a href="/guides/illinois-care-facility-complaint/">how to '
                 "report a problem at an Illinois care facility</a> covers that "
-                "line. For deaf and speech-impaired callers the APS page gives "
+                "line. "
+                "For a parent in a licensed assisted living facility, the Illinois "
+                "Department of Public Health&rsquo;s complaint form lists &ldquo;nursing "
+                "homes, skilled nursing homes, licensed facilities for individuals "
+                "with intellectual disability, and assisted living facilities&rdquo; "
+                "among the places complaints on that form may concern. The form gives the Illinois Department of "
+                "Public Health&rsquo;s Central Complaint Registry hotline, 800-252-4343, as &ldquo;Available 24 hours a day - 7 days per week&rdquo; and "
+                "says: &ldquo;If a resident&rsquo;s immediate health and/or safety "
+                "are at risk please call 800-252-4343 to speak with an IDPH "
+                "representative.&rdquo; IDPH&rsquo;s complaints page, read 19 "
+                "December 2026, "
+                "lists weekday hours for the same number, Monday to Friday 8:30 "
+                "a.m. to 4:30 p.m. "
+                "For deaf and speech-impaired callers the APS page gives "
                 "Illinois Relay at 711. "
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
@@ -24476,7 +24531,9 @@ GUIDES = [
                 '<a href="/guides/evanston-who-to-call/">who to call in '
                 "Evanston</a>. Numbers and hours are as printed on each "
                 "office&rsquo;s own page on 15 December 2026 (North Shore Senior "
-                "Center&rsquo;s caregiver line on 18 December 2026); offices can change "
+                "Center&rsquo;s caregiver line on 18 December 2026, and the Illinois "
+                "Department of Public Health&rsquo;s complaint hotline hours on 19 "
+                "December 2026); offices can change "
                 "them, so the sources below link to each page.</p>",
             ]),
         ],
@@ -24497,6 +24554,7 @@ GUIDES = [
         "slug": "morton-grove-who-to-call",
         "bridge": ("Knowing which office answers the phone is one thing; knowing "
                    "how much help your parent now needs each day is another."),
+        "figures_except": "the Illinois Department of Public Health&rsquo;s complaint hotline hours, read on 19 December 2026",
         "reviewed": "2026-12-17",
         "title": "Who to Call in Morton Grove When a Parent Needs Help",
         "h1": "Who to call in Morton Grove when an older parent needs help",
@@ -24527,7 +24585,8 @@ GUIDES = [
                         "niles_twp_faq", "niles_twp_social", "niles_twp_legal",
                         "niles_twp_pantry", "nssc_caregiver",
                         "idoa_helpline", "idoa_aps_program",
-                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+                        "idoa_abuse_reporting", "idph_ccr", "idph_ccr_form",
+                        "idoa_ombudsman_regions"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>Village of Morton Grove Family and Senior "
@@ -24569,6 +24628,18 @@ GUIDES = [
                 "same page gives the Illinois Department of Healthcare and Family "
                 "Services&rsquo; SLP Complaint Hotline, "
                 '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                "For a parent in a licensed assisted living facility, the Illinois "
+                "Department of Public Health&rsquo;s complaint form lists &ldquo;nursing "
+                "homes, skilled nursing homes, licensed facilities for individuals "
+                "with intellectual disability, and assisted living facilities&rdquo; "
+                "among the places complaints on that form may concern. The form gives the Illinois Department of "
+                "Public Health&rsquo;s Central Complaint Registry hotline, 800-252-4343, as &ldquo;Available 24 hours a day - 7 days per week&rdquo; and "
+                "says: &ldquo;If a resident&rsquo;s immediate health and/or safety "
+                "are at risk please call 800-252-4343 to speak with an IDPH "
+                "representative.&rdquo; IDPH&rsquo;s complaints page, read 19 "
+                "December 2026, "
+                "lists weekday hours for the same number, Monday to Friday 8:30 "
+                "a.m. to 4:30 p.m. "
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
                 "report.</p>",
@@ -24653,7 +24724,9 @@ GUIDES = [
                 '<a href="/guides/skokie-who-to-call/">who to call in '
                 'Skokie</a> and <a href="/guides/evanston-who-to-call/">who to '
                 "call in Evanston</a>. Numbers and hours are as printed on each "
-                "office&rsquo;s own page on 17 December 2026; offices can change "
+                "office&rsquo;s own page on 17 December 2026, and the Illinois "
+                "Department of Public Health&rsquo;s complaint hotline hours on 19 "
+                "December 2026; offices can change "
                 "them, so the sources below link to each page.</p>",
             ]),
         ],
@@ -29556,6 +29629,333 @@ GUIDES = [
         ],
         "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
+    {
+        "slug": "caregiver-support-groups-evanston",
+        "bridge": ("A support group helps the person doing the caring; it does "
+                   "not tell you whether your parent still needs only what "
+                   "you can give at home."),
+        "reviewed": "2026-12-22",
+        "title": "Caregiver Support Groups and Memory Caf&eacute;s Near Evanston, IL",
+        "h1": "Caregiver support groups and memory caf&eacute;s in and near Evanston",
+        "desc": ("Caregiver support in Evanston: the Alzheimer&rsquo;s "
+                 "Association&rsquo;s monthly group at the Main Library, two "
+                 "memory caf&eacute;s and the 24/7 Helpline."),
+        "intent": "local / caregiver support",
+        "answer": ("<strong>In Evanston, a caregiver support group run by the "
+                   "Alzheimer&rsquo;s Association meets at the Main Library, 1703 "
+                   "Orrington Ave, on the third Tuesday of every month from 6:30 "
+                   "p.m.; it is free, and registration is preferred but not "
+                   "required.</strong> The Evanston Public Library&rsquo;s Virtual "
+                   "Memory Caf&eacute; meets online on Thursdays from 2:00 to 3:00 "
+                   "p.m., for people with memory changes and their care partners "
+                   "together, and the City of Evanston lists an in-person memory "
+                   "caf&eacute;, OAsis, at the Robert Crown Community Center on "
+                   "the third Saturday of each month. For help at any hour, the "
+                   "Alzheimer&rsquo;s Association&rsquo;s free Helpline is "
+                   "800-272-3900, day or night."),
+        "sources": srcs("alz_finder_epl_group", "epl_memory_cafe", "evanston_dementia",
+                        "alz_helpline", "mesulam_groups", "idoa_caregiver",
+                        "idoa_support_caregivers"),
+        "body": [
+            ("The monthly caregiver group at the Main Library", [
+                "<p>The Alzheimer&rsquo;s Association&rsquo;s own Community "
+                "Resource Finder lists a &ldquo;Caregiver Support Group at "
+                "Evanston Public Library&rdquo;, at the Main Library, 1703 "
+                "Orrington Ave. It says: &ldquo;This caregiver support group meets "
+                "on the 3rd Tuesday of every month.&rdquo; The listing gives the "
+                "time as 6:30 to 7:30 p.m., the place as in person, the audience "
+                "as caregivers and the language as English. It says the group is "
+                "free, with donations accepted, and that registration is "
+                "preferred but not required; its contact is the Association&rsquo;s "
+                '24/7 Helpline, <a href="tel:+18002723900">800-272-3900</a>.</p>',
+                "<p>The Association describes what its groups are for: "
+                "&ldquo;Support groups create a safe, confidential, supportive "
+                "environment or community and a chance for participants to "
+                "develop informal mutual support and social relationships.&rdquo; "
+                "It adds that they &ldquo;also educate and inform participants "
+                "about dementia and help participants develop methods and skills "
+                "to solve problems.&rdquo;</p>",
+                "<p>Before a first visit, call the Helpline to confirm the date, "
+                "the room and whether the group is meeting in person: the listing "
+                "is the Association&rsquo;s, not the library&rsquo;s, and the only "
+                "date it showed on 22 December 2026 was Tuesday, 20 April 2027. "
+                "The City&rsquo;s page, below, says caregiver support groups are "
+                "held virtually until further notice. The Association&rsquo;s "
+                "Helpline page says its staff &ldquo;can also help you register "
+                "for free in-person and virtual Caregiver Support Groups and "
+                "Education Programs.&rdquo;</p>",
+            ]),
+            ("Memory caf&eacute;s: for your parent and you together", [
+                "<p>A memory caf&eacute; is not a support group for the carer "
+                "alone; the person with memory loss comes too. The Evanston Public "
+                "Library&rsquo;s Virtual Memory Caf&eacute; is an online event on "
+                "Thursdays from 2:00 to 3:00 p.m. The library&rsquo;s listing "
+                "says: &ldquo;Join us for an online community of those "
+                "experiencing memory changes and their care partners.&rdquo; It "
+                "says each week has a different theme, such as a sing-along, "
+                "armchair travel, brain games or museum visits. For help joining, "
+                'it gives <a href="tel:+18474488620">847-448-8620</a> and '
+                "evanstonmemorycafe@cityofevanston.org. The library&rsquo;s "
+                "calendar shows the meeting of 24 December 2026 as cancelled and "
+                "lists Thursday dates into 2027.</p>",
+                "<p>The City of Evanston&rsquo;s Dementia Friendly Evanston "
+                "Resources page lists the same caf&eacute; (&ldquo;Weekly on "
+                "Thursdays from 2-3pm&rdquo;, &ldquo;No registration is "
+                "required&rdquo;) and a second one in person: OAsis, an "
+                "&ldquo;In-person Memory Caf&eacute; that also includes other "
+                "Older Adults&rdquo;, which meets &ldquo;Monthly on 3rd Saturday "
+                "from 1 pm &ndash; 2 pm&rdquo; at the Robert Crown Community "
+                "Center, Rooms B and C. To register, the City&rsquo;s page gives "
+                '<a href="tel:+18474488630">847-448-8630</a>. The same page also '
+                "lists the Good Memories Sing Along Caf&eacute;.</p>",
+            ]),
+            ("Other groups the City lists", [
+                "<p>Under &ldquo;Caregiver &amp; Family Support Groups and "
+                "Information&rdquo;, the City&rsquo;s page says: &ldquo;Caregiver "
+                "support groups: All held virtually until further notice&rdquo;, "
+                "and lists North Shore Senior Center&rsquo;s House of Welcome "
+                "Virtual Dementia Family Support Group. It gives no day or time "
+                "for it; ask the center. The same page lists ALZConnected as a "
+                "&ldquo;message board and online support&rdquo;, for a carer "
+                "who cannot get to a meeting.</p>",
+                "<p>Support groups held at senior living communities are left "
+                "out of this page. To look for other groups, the "
+                "Association&rsquo;s Community Resource Finder is linked from its "
+                "Helpline page, or call the Helpline.</p>",
+            ]),
+            ("For a rarer or younger-onset dementia", [
+                "<p>Northwestern&rsquo;s Mesulam Institute for Cognitive "
+                "Neurology and Alzheimer&rsquo;s Disease, in Chicago, lists three "
+                "monthly support groups for family members and care "
+                "partners: one for primary progressive aphasia (PPA), one for "
+                "frontotemporal dementia (FTD) and one for younger-onset dementia, "
+                "which it describes as under age 65. Each meets on one Monday a "
+                "month from 4:30 to 6 p.m. Central time; the page gives which "
+                "Monday for each and whom to contact &ldquo;for a brief telephone "
+                "screening&rdquo; before a first visit. It says: &ldquo;There is "
+                "no fee to participate.&rdquo; The page does not say whether the "
+                "groups meet online or in person; ask during the screening "
+                "call.</p>",
+            ]),
+            ("When you cannot get to a group", [
+                "<p>The Alzheimer&rsquo;s Association says its 24/7 Helpline "
+                "&ldquo;is a free service offering support for people living with "
+                "dementia, caregivers, families and the public.&rdquo; It says you "
+                "can &ldquo;Connect with a live person who can provide information, "
+                "local resources, crisis assistance and emotional support&rdquo;, "
+                "that it is available around the clock, 365 days a year, at "
+                '<a href="tel:+18002723900">800-272-3900</a>, and that '
+                "&ldquo;All conversations are confidential.&rdquo; The same page "
+                "adds that its Helpline Care Consultants are mandated reporters: "
+                "&ldquo;If abuse or neglect is reported to them, they are required "
+                "by law to report it to state authorities.&rdquo; It says live chat "
+                "on the page is typically available Monday to Saturday, 7 a.m. to "
+                "7 p.m. Central time.</p>",
+                "<p>The Illinois Department on Aging says its Family Caregiver "
+                "Support Program exists, among other things, &ldquo;To lead family "
+                "caregivers to individual counseling, support groups or caregiver "
+                "training&rdquo;. To find a group, it says: &ldquo;To locate "
+                "support groups for caregivers who are caring for older people, "
+                "inquire at your local Caregiver Resource Center.&rdquo; Its Senior HelpLine is "
+                '<a href="tel:+18002528966">1-800-252-8966</a>. '
+                '<a href="/guides/illinois-family-caregiver-support-program/">The '
+                "guide to the Illinois Family Caregiver Support Program</a> "
+                "explains what it offers, and "
+                '<a href="/guides/evanston-respite-care/">respite care in '
+                "Evanston</a> covers how a carer gets a break.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>A group can tell you how other families managed. What level "
+                "of care your parent needs now is a separate question, and the "
+                'free <a href="/">six-question assessment</a> on this site walks '
+                "through it. It asks for no name, no email and no phone number, "
+                "and your answers never leave your device.</p>",
+                "<p>Days, times and places are as each host&rsquo;s own page "
+                "printed them on 22 December 2026. Hosts can change them, so the "
+                "sources below link to each page.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "deerfield-who-to-call",
+        "bridge": ("Deerfield&rsquo;s offices can arrange a ride or a daily "
+                   "check-in call; deciding whether your parent still manages "
+                   "safely day to day is usually up to the family."),
+        "reviewed": "2026-12-22",
+        "title": "Who to Call in Deerfield When a Parent Needs Help",
+        "h1": "Who to call in Deerfield when an older parent needs help",
+        "desc": ("Public offices for Deerfield families with an older parent: "
+                 "West Deerfield Township, the Village&rsquo;s taxi coupons, "
+                 "rides to appointments and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For a parent whose Deerfield address is in West "
+                   "Deerfield Township, the township office, 601 Deerfield Road, "
+                   "847-945-0614, Monday to Friday 8:30 a.m. to 4:30 p.m., is a "
+                   "sensible first call: for its residents it runs a daily "
+                   "check-in call for homebound seniors, rides to medical "
+                   "appointments and a food pantry.</strong> Moraine Township says "
+                   "it includes &ldquo;parts of southeast Lake Forest and east "
+                   "Deerfield&rdquo;; its office is 847-432-3240. The "
+                   "Village of Deerfield&rsquo;s taxi coupons are for residents 65 "
+                   "and older or with documented disabilities (847-945-5000). The "
+                   "Illinois Department on Aging&rsquo;s Senior HelpLine, "
+                   "1-800-252-8966, links people 60 and older and their caregivers "
+                   "to local services. For suspected abuse, neglect or "
+                   "exploitation of an older person living in the community, the "
+                   "statewide, 24-hour Adult Protective Services Hotline is "
+                   "1-866-800-1409; for a parent in a nursing home, the "
+                   "state&rsquo;s line is the Illinois Department of Public "
+                   "Health&rsquo;s Nursing Home Complaint Hotline, "
+                   "1-800-252-4343."),
+        "sources": srcs("wdt_home", "wdt_senior", "wdt_transport", "wdt_pantry",
+                        "wdt_ga", "wdt_dementia", "deerfield_transit",
+                        "moraine_about", "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>West Deerfield Township.</strong> The township office "
+                "is at 601 Deerfield Road, "
+                '<a href="tel:+18479450614">847-945-0614</a>, open Monday to '
+                "Friday 8:30 a.m. to 4:30 p.m. Its Senior Services page says: "
+                "&ldquo;Seniors, you are not alone.&rdquo; It asks anyone who "
+                "thinks they need help to call or come in, and says that for a "
+                "health issue, including mental health, the office will help "
+                "&ldquo;navigate through the local, state and federal programs "
+                "that are resources for a broad range of support.&rdquo; It also "
+                "has a certified applications counselor for choices under the "
+                "Affordable Care Act.</p>",
+                "<p><strong>Your township.</strong> West Deerfield Township says "
+                "its food pantry serves residents of the township: "
+                "&ldquo;Deerfield, Bannockburn, and portions of Lake Forest, "
+                "Highland Park, and Riverwoods.&rdquo; Moraine Township says it "
+                "includes &ldquo;parts of southeast Lake Forest and east "
+                "Deerfield&rdquo;; its office is at 800 Central Avenue, Highland "
+                'Park, <a href="tel:+18474323240">847-432-3240</a>, Monday to '
+                "Friday 8:30 a.m. to 4:30 p.m., and its transportation line is "
+                '<a href="tel:+18474323000">847-432-3000</a>. Each township&rsquo;s '
+                "services are for its own residents; if you are not sure which township your "
+                "parent&rsquo;s address is in, call West Deerfield Township or "
+                "the Senior HelpLine, below.</p>",
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The "
+                "Department on Aging describes it as &ldquo;linking individuals "
+                "aged 60 and older and their caregivers to local resources and "
+                "support services in their communities.&rdquo;</p>",
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>For an older person living in the community, the Illinois "
+                "Department on Aging&rsquo;s Adult Protective Services Hotline "
+                'is <a href="tel:+18668001409">1-866-800-1409</a>, and the '
+                "Department says APS covers &ldquo;adults age 60 or older, and "
+                "adults age 18-59 with disabilities living in the "
+                "community&rdquo;. For a parent who lives in a nursing "
+                "facility, the Department&rsquo;s Report Abuse page says to call "
+                "the Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and "
+                "Family Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report. For reports to the Adult Protective Services Hotline "
+                "about a parent living in the community, the Department says: "
+                "&ldquo;Anonymous reports are accepted.&rdquo; The Department&rsquo;s "
+                "Report Abuse page names no line for an assisted living "
+                "that is not a Supportive Living Program setting; the guide to "
+                "reporting a problem at a care facility, above, covers that "
+                "case.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in Lake County, the Department&rsquo;s list of regional "
+                "Long-Term Care Ombudsman programs gives Legal Aid Chicago, "
+                '<a href="tel:+18884018200">(888) 401-8200</a>, for Lake '
+                "County.</p>",
+            ]),
+            ("Your parent needs help to keep living at home", [
+                "<p><strong>A daily check-in call.</strong> West Deerfield "
+                "Township says: &ldquo;Each business day, the township makes "
+                "friendly calls to any homebound senior who wants someone to "
+                "&lsquo;check&rsquo; on them.&rdquo; Call the office to set it "
+                "up.</p>",
+                "<p><strong>Books at home.</strong> The township says "
+                "&ldquo;Several libraries in West Deerfield Township offer home "
+                "delivery services to patrons who are home bound or experiencing "
+                "mobility challenges.&rdquo; Its page links to the Deerfield, "
+                "Highland Park and Lake Forest libraries.</p>",
+                "<p><strong>Rides to medical appointments.</strong> Going Places "
+                "is West Deerfield Township&rsquo;s &ldquo;appointment-based "
+                "transportation service for residents of West Deerfield "
+                "Township&rdquo;, for residents whose mobility challenges get in "
+                "the way of their healthcare. A rider registers first; then "
+                "medical appointments can be booked up to 30 days ahead, up to 2 "
+                "round trips a week. The earliest pickup is 9 a.m. and the "
+                "appointment must be finished by 3:30 p.m.; a caregiver may ride "
+                "along, but drivers do not enter homes and wait only five "
+                "minutes. Non-medical trips can be booked three days ahead if the "
+                "schedule allows. The Village&rsquo;s page adds: &ldquo;Riders must "
+                "be stable and able to travel in a seated position.&rdquo; Trips "
+                "go to area hospitals, and other places must be within five miles "
+                "of the township. Book on "
+                '<a href="tel:+18479450614">847-945-0614</a>, extension 310. '
+                "The Village of Deerfield&rsquo;s Senior Transit page says of "
+                "Going Places: &ldquo;One way trips are $4 and round trip rides "
+                "are $6.&rdquo;</p>",
+                "<p><strong>Taxi coupons.</strong> The Village says its Taxi "
+                "Subsidy Program &ldquo;is open to Deerfield residents aged 65 and "
+                "older and/or to those with documented disabilities.&rdquo; "
+                "Registered riders get up to 50 one-way coupons a month, and each "
+                "coupon takes $5 off the metered fare; trips to and from the "
+                "airport are no longer covered. To register, call the Village on "
+                '<a href="tel:+18479455000">847-945-5000</a>.</p>',
+                "<p><strong>Memory loss.</strong> West Deerfield Township says "
+                "that since 2021 it has sponsored a &ldquo;Dementia "
+                "Friendly&rdquo; Initiative to support people in the community "
+                "living with dementia and their caregivers. "
+                '<a href="/guides/dementia-evaluation-parent-illinois/">Getting '
+                "a parent evaluated for dementia</a> covers the first medical "
+                "steps.</p>",
+                "<p><strong>Meals.</strong> The Senior HelpLine, above, can point "
+                "you to a meals program near your parent, and "
+                '<a href="/guides/illinois-home-delivered-meals/">home-delivered '
+                "meals in Illinois</a> explains how the state&rsquo;s program "
+                "works.</p>",
+            ]),
+            ("Money and food", [
+                "<p><strong>Food pantry.</strong> West Deerfield Township says its "
+                "pantry offers &ldquo;a choice-based experience&rdquo; and gives "
+                "out non-perishables, household cleaning products and personal "
+                "care items, with gift cards when they are available. Call "
+                '<a href="tel:+18479450614">847-945-0614</a>.</p>',
+                "<p><strong>Financial help.</strong> The township says "
+                "&ldquo;Administering General Assistance is a key part of your "
+                "Township&rsquo;s duties mandated by law.&rdquo; It says the "
+                "General Assistance Program &ldquo;is intended to help residents "
+                "who are actively seeking work&rdquo;, and that its staff explore "
+                "other township, county, state and federal programs a resident "
+                "may be eligible for, such as SNAP and help with heating bills "
+                "(LIHEAP). In a crisis, call or come in.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices nearby, see "
+                '<a href="/guides/highland-park-who-to-call/">who to call in '
+                'Highland Park</a> and <a href="/guides/lake-forest-who-to-call/">who '
+                "to call in Lake Forest</a>. Numbers, hours and rules are as "
+                "printed on each office&rsquo;s own page on 22 December 2026; "
+                "offices can change them, so the sources below link to each "
+                "page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
 ]
 
 
@@ -29884,6 +30284,39 @@ def local_al_line(g):
 
 
 # --------------------------------------------------------------------------
+# LOCAL MEMORY CARE LINE — 22 Dec 2026 (ESCG worker ACQ-1526, lane search).
+#
+# /guides/memory-care-evanston/ went live on 22 Dec 2026 (PR #455) for the
+# local searches "memory care evanston il", "dementia care evanston il" and
+# "alzheimer's care evanston il" (72 impressions, 0 clicks, Search Console
+# 16 Nov-13 Dec). On its first day only the library index and the statewide
+# memory-care guide linked to it. Same quiet sentence as the local assisted
+# living line, on the guides a family reads while weighing memory care for a
+# parent with dementia; it repeats the page's own library-card title and
+# blurb, so it adds no new factual claim, and it is a link, never a button.
+# It sits just after the "Related guides" block, not inside it, because that
+# block holds exactly three guide links (check-guides.js).
+# --------------------------------------------------------------------------
+LOCAL_MC_GUIDES = [
+    "pay-for-memory-care-illinois",
+    "dementia-evaluation-parent-illinois",
+    "parent-with-dementia-wandering-missing-illinois",
+    "evanston-who-to-call",
+]
+LOCAL_MC_HREF = "/guides/memory-care-evanston/"
+
+
+def local_mc_line(g):
+    if g["slug"] not in LOCAL_MC_GUIDES:
+        return ""
+    return ('\n<p class="related__local">Weighing memory care in Evanston? '
+            '<a href="%s">Memory care in Evanston, IL: check, compare and '
+            'pay</a> shows how Illinois licenses memory care, where to check '
+            'an Evanston setting in the state\'s record and Care Compare, who '
+            'pays, and whom to call.</p>' % LOCAL_MC_HREF)
+
+
+# --------------------------------------------------------------------------
 # RELATED GUIDES — chosen by topic, not by position.
 #
 # Until 2026-10-31 related() took the first three guides in file order, so
@@ -29903,6 +30336,21 @@ def local_al_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # Caregiver support groups near Evanston (ESCG worker ACQ-1399, 22 Dec 2026):
+    # named from the caregiver-program guide (in place of the respite guide, still
+    # named by three) and from the dementia-evaluation guide (in place of the
+    # memory-care rules guide, still named by seven).
+    "caregiver-support-groups-evanston": [
+        "evanston-respite-care",
+        "illinois-family-caregiver-support-program",
+        "dementia-evaluation-parent-illinois"],
+    # Deerfield who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026): named
+    # from the Highland Park and Lake Forest pages (each in place of the
+    # Northbrook page, still named by others).
+    "deerfield-who-to-call": [
+        "highland-park-who-to-call",
+        "lake-forest-who-to-call",
+        "illinois-elder-abuse-reporting"],
     # Memory care in Evanston (ESCG worker ACQ-1501, 22 Dec 2026): named from the
     # statewide memory-care guide (in place of the wandering guide) and from the
     # Evanston licensed list (in place of the medication guide).
@@ -29913,11 +30361,11 @@ RELATED = {
     # Lake Forest who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
     "lake-forest-who-to-call": [
         "highland-park-who-to-call",
-        "northbrook-who-to-call",
+        "deerfield-who-to-call",
         "illinois-elder-abuse-reporting"],
     # Highland Park who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
     "highland-park-who-to-call": [
-        "northbrook-who-to-call",
+        "deerfield-who-to-call",
         "lake-forest-who-to-call",
         "illinois-elder-abuse-reporting"],
     # Des Plaines who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
@@ -30131,7 +30579,7 @@ RELATED = {
     # 13 Dec 2026 (ESCG worker): the move-in-or-assisted-living guide replaces
     # medicare-guide-model-dementia-care here.
     "illinois-family-caregiver-support-program": [
-        "evanston-respite-care",
+        "caregiver-support-groups-evanston",
         "parent-move-in-with-you-or-assisted-living-illinois",
         "illinois-hire-family-member-caregiver"],
     "illinois-senior-health-insurance-program": [
@@ -30336,7 +30784,7 @@ RELATED = {
     # 13 Dec 2026 (ESCG worker ACQ-993): the dementia evenings guide replaces
     # noticed-changes-in-parent-holiday-visit here (it keeps three other inbound links).
     "dementia-evaluation-parent-illinois": [
-        "illinois-memory-care-assisted-living",
+        "caregiver-support-groups-evanston",
         "dementia-behavior-assisted-living-illinois",
         "dementia-evenings-getting-harder-illinois"],
     "life-insurance-pay-for-assisted-living-illinois": [
@@ -30873,7 +31321,7 @@ def related(g):
         for s in RELATED[g["slug"]])
     return ('<section class="res__block related">\n'
             '<h2 class="res__h">Related guides</h2>\n'
-            '<ul class="res__list related__list">%s</ul>\n%s%s</section>' % (items, local_al_line(g), pay_nav_line(g)))
+            '<ul class="res__list related__list">%s</ul>\n%s%s</section>%s' % (items, local_al_line(g), pay_nav_line(g), local_mc_line(g)))
 
 
 def sources_block(g):
@@ -31244,6 +31692,16 @@ def category_count(cat):
 
 
 CARDS = {
+    "caregiver-support-groups-evanston": (
+        "Staying at home",
+        "Caregiver support groups and memory cafés near Evanston",
+        "The Alzheimer's Association's monthly group at the Main Library, two memory cafés, "
+        "groups for rarer dementias and the 24/7 Helpline."),
+    "deerfield-who-to-call": (
+        "Getting oriented",
+        "Who to call in Deerfield when a parent needs help",
+        "West Deerfield Township's check-in calls, rides and pantry, the "
+        "Village's taxi coupons and abuse reporting."),
     "memory-care-evanston": (
         "Checking a community",
         "Memory care in Evanston, IL: check, compare and pay",
@@ -32187,7 +32645,7 @@ SOURCING_BODY = [
         "Administration for Community Living for federal caregiver-program "
         "rules, the Illinois statutes, the City of Evanston, the Village of"
         " Skokie, the Village of Morton Grove, the Village of Wilmette, the"
-        " Village of Glenview, the Village of Lincolnwood, the Village of Northbrook, the Village of Niles, the City of Park Ridge, the Park Ridge Park District, the City of Des Plaines, the Des Plaines Public Library, the City of Highland Park, Moraine Township, West Deerfield Township, the Highland Park Public Library, the City of Lake Forest, Shields Township, Niles Township, "
+        " Village of Glenview, the Village of Lincolnwood, the Village of Northbrook, the Village of Niles, the City of Park Ridge, the Park Ridge Park District, the City of Des Plaines, the Des Plaines Public Library, the City of Highland Park, Moraine Township, West Deerfield Township, the Highland Park Public Library, the City of Lake Forest, Shields Township, the Village of Deerfield, Niles Township, "
         "Northfield Township, Maine Township, the Glenview Public Library, "
         "the Northbrook Public Library, the Niles-Maine District Library and the Housing Authority of Cook County, the City of Chicago for "
         "its own senior services, North Shore Senior Center for its own "

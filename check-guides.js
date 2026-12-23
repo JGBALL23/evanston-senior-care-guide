@@ -150,6 +150,7 @@ const PRIMARY_HOSTS = [
   "hplibrary.org",        // Highland Park Public Library's own pages
   "cityoflakeforest.com", // City of Lake Forest (Dickinson Hall)
   "shieldstownship.com",  // Shields Township programs
+  "deerfield.il.us",      // Village of Deerfield (Senior Transit)
   // villageofwinnetka.org added 2026-12-16 by the ESCG worker (ACQ-1191) under
   // the owner's source rule of 15 Dec 2026: a public body's official site cited
   // for its own services (the Fire Department's medication drop-box and sharps
@@ -310,6 +311,18 @@ const OWN_SERVICE_SOURCES = {
   // request; drop this entry and the commit that adds the paragraph to leave
   // it out.
   "parent-belongings-moving-assisted-living-evanston": ["swalco.org/"],
+  // Caregiver support groups near Evanston (ESCG worker ACQ-1399, 22 Dec 2026),
+  // under the owner's rule of 15 Dec 2026 (an organisation's own site for its
+  // own services): the Alzheimer's Association's Helpline page and its own
+  // Community Resource Finder listing of the group it runs at the Evanston
+  // Public Library; the library's own event listing of its memory cafe; the
+  // Mesulam Institute's own support-groups page. Schedules, places, fees and
+  // contacts only, never a medical statement. Named under 'Tests changed' in
+  // its review pull request; drop this entry and the guide to leave it out.
+  "caregiver-support-groups-evanston": ["alz.org/help-support/",
+    "communityresourcefinder.org/ResourceView/Index",
+    "evanstonlibrary.bibliocommons.com/v2/events",
+    "brain.northwestern.edu/care-and-support/"],
 };
 function isOwnServiceSource(slug, href) {
   const m = /^https?:\/\/([^/"?#]+)(\/[^"?#]*)?/.exec(String(href).replace(/^href="/, ""));
@@ -746,8 +759,14 @@ const FIGURES_EXCEPT = (() => {
 check("the guides whose entry carries figures_except, and no other, carry a footnote exception",
   FIGURES_EXCEPT.length > 0 &&
   SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === FIGURES_EXCEPT.join(","));
-check("Skokie who-to-call: the sources footnote dates North Shore Senior Center's figures to 18 December 2026",
-  /Every figure on this page was read from the source listed above on 15 December 2026, except North Shore Senior Center&rsquo;s, read on 18 December 2026\./.test(flat(page["skokie-who-to-call"])));
+/* Re-pinned 2026-12-19 (ESCG worker ACQ-1394, decision on #423 asked in #426): the
+   Skokie footnote names both exceptions joined with "and"; both dates as read.
+   Re-cut on main 22 Dec 2026 (ESCG worker ACQ-1539, #427): the typed list of
+   guides with an exception is gone from main (ACQ-1390); the derived list now
+   takes evanston-who-to-call and morton-grove-who-to-call from their
+   figures_except entries. */
+check("Skokie who-to-call: the sources footnote dates North Shore Senior Center's figures to 18 December 2026 and IDPH's complaint hotline hours to 19 December 2026",
+  /Every figure on this page was read from the source listed above on 15 December 2026, except North Shore Senior Center&rsquo;s, read on 18 December 2026, and the Illinois Department of Public Health&rsquo;s complaint hotline hours, read on 19 December 2026\./.test(flat(page["skokie-who-to-call"])));
 check("Benefit Access guide: the sources footnote dates the license plate fee figures to 18 December 2026",
   /Every figure on this page was read from the source listed above on 25 November 2026, except the license plate fee figures \(\$10 and \$24\), read on 18 December 2026\./.test(flat(page["illinois-benefit-access-program"])));
 check("home care guide: the sources footnote dates the wage rules to 16 December 2026",
@@ -2481,6 +2500,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "hplibrary.org": "Highland Park Public Library",
     "cityoflakeforest.com": "City of Lake Forest",
     "shieldstownship.com": "Shields Township",
+    "deerfield.il.us": "Village of Deerfield",
     "irs.gov": "Internal Revenue Service",
     "consumerfinance.gov": "Consumer Financial Protection Bureau",
     "hud.gov": "U.S. Department of Housing and Urban Development",
