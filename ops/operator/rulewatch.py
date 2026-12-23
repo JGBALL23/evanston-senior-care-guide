@@ -168,7 +168,15 @@ def owner_words(tree, e):
 
 
 def quotes(text):
-    return [q for q in re.findall(r'"([^"\n]{25,600})"', text)]
+    """Double-quoted passages of 25 to 600 characters. The marks are paired in order within a line: before
+    23 Dec 2026 a short quotation made the text between two quotations look like a quotation itself."""
+    out = []
+    for line in text.split('\n'):
+        parts = line.split('"')
+        for i in range(1, len(parts) - 1, 2):
+            if 25 <= len(parts[i]) <= 600:
+                out.append(parts[i])
+    return out
 
 
 def not_his(gov, ow, audit_only):
