@@ -42224,15 +42224,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScGamsfcJBS2QYDq67",
-   "utc": "2026-12-23T15:01Z",
+   "utc": "2026-12-23T15:02Z",
    "since_utc": "2026-12-23T14:57Z",
    "stock_ready_start": 94,
-   "productive_min": 1,
+   "productive_min": 3,
    "time_s": {
     "planning": 86,
-    "lab: nothing found": 172
+    "lab: nothing found": 172,
+    "projects": 72
    },
-   "mark_utc": "2026-12-23T15:01:18Z"
+   "mark_utc": "2026-12-23T15:02:30Z",
+   "deliverables": [
+    "project:PJ24 investigate",
+    "project:PJ26 investigate"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-23T08:28Z"
@@ -74319,7 +74324,7 @@
     "metric": "Replies from a person per email; organisations that pass the guide on (a link, a line in a newsletter, a sheet at the desk); genuine visitors with em-1216v tags and their tour-path steps. Baseline 0.",
     "why": "Make's Search Console read of 9 Dec 2026 (period 9 Nov to 6 Dec): /guides/va-caregiver-support-program/ 548 impressions, position 52, no click; VA queries are the second-largest group after Medicare and assisted living, but nationwide. GROWTH-LOOP idea bank 13 (11 Dec). Research agent of this session, 11 Dec 2026: 18 veterans' organisations of the North Shore read on their own sites, 6 with a role address, 4 fit; most posts publish free mail or no site. The question frame is answered about four in ten times (state.json replies_by_version, verify-our-line 15 of 35).",
     "plan": "1 (11 Dec, done): four one-question emails for Wed 16 Dec. 2 Read replies at +7 days (23 Dec); build what an answer asks for (a one-page sheet for a post's desk on VA long-term care, from our VA guides). 3 If two or more answer: widen to the Cook County Veterans Assistance Commission's published route and the free-mail posts through the operator's contact forms. 4 Measure em-1216v tags at 28 days.",
-    "next_step": "Read replies to em-1216v01-v04 at +7 days (23 Dec); build what an answer asks for.",
+    "next_step": "Read again at the first session after 30 Dec (+13 days). Under the owner's one-follow-up rule of 22 Dec a follow-up is written only if it brings each organisation something new (a page or line of ours about veterans near Evanston that it would want); a bare reminder is not.",
     "kill_when": "No reply from a person to the four by 30 Dec 2026, and no tagged visitor by 31 Jan 2027.",
     "id": "PJ24",
     "status": "active",
@@ -74332,11 +74337,17 @@
       "run": "cse_014eaiSf38UeaiCNg2g8D8LB",
       "result": "Step 1, 11 Dec 2026: four one-question emails built and entered for Wed 16 Dec (em-1216v01-v04; ops/proposals/pj-veterans-questions-2026-12-11.md; growth.json; NEXT.md); disclosure_check and similarity_guard PASS; addresses re-read today, Gmail in:sent clear.",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-23T15:02Z",
+      "run": "cse_014eaiScGamsfcJBS2QYDq67",
+      "result": "23 Dec 15:1xZ: replies read at +6 days for em-1216v01-v04 (4 veterans organisations, sent 17 Dec 15:42-15:43Z): ops/state.json outreach (to 22 Dec 18:37Z) holds no reply action for any of the four domain hashes, and a read-only search of both mailboxes (inbox since 17 Dec) shows no message from any of the four domains. 0 of 4 answered; no bounce. Nothing to build: no answer asks for anything.",
+      "stage": "investigate"
      }
     ],
     "lens": "calendar",
-    "not_before_utc": "2026-12-23T15:00Z",
-    "updated_utc": "2026-12-11T23:46Z"
+    "not_before_utc": "2026-12-30T15:00Z",
+    "updated_utc": "2026-12-23T15:02Z"
    },
    {
     "name": "Families whose parent speaks little English: language help in senior care",
@@ -74387,9 +74398,9 @@
     "metric": "Replies from a person to em-1216s01, em-1216s02, em-1217g01, em-1217g02 and em-1217g03 (read 23-27 Dec); then genuine visitors and tour-path steps (assessment starts, tour-form views) on the tag of whatever page or sheet an answer asks for. Baseline 0.",
     "why": "12 Dec 2026: idea bank 7 in ops/GROWTH-LOOP.md, unbuilt. Group pages read today on the hosts' own sites: North Shore Senior Center (five caregiver groups and a 14 Dec memory cafe), Family Service of Glencoe (dementia caregiver group, 14 Jan 2027), St. Philip Lutheran Glenview, Edgewater Village memory cafe (15 Jan 2027), Unitarian Church of Evanston (weekly Zoom), Northwestern Medicine Parkinson's care partner group, Endeavor Health stroke group, plus phone-only groups at Endeavor Glenbrook, Advocate Memory Center, Mesulam, Wilmette and Highland Park libraries. Question emails to an organisation about its own service are answered about four in ten (PJ12); offers 6 of 105. Correction (same session, 12 Dec): idea 7 had already been started as a stock batch on 11 Dec without a project: em-1217g01 (Center of Concern) and em-1217g02 (Deerfield Public Library memory cafe), same question frame, Thu 17 Dec block (ops/proposals/caregiver-groups-questions-2026-12-11.md), and em-1217g03 (Lorenzo's House). PJ26 owns those as well; its new targets are the two hosts that were not yet written to.",
     "plan": "1 (11-12 Dec, done): question emails to every caregiver-group host near Evanston with a role address not yet written to: em-1217g01-g03 (11-12 Dec stock, Thu 17 Dec) and em-1216s01-s02 (this project, Wed 16 Dec). Two searches on 12 Dec (about 45 hosts read) found 13 hosts with a role address; 11 already in contact (5 of them have used their one follow-up: NSSC, Family Service of Glencoe, Unitarian Church of Evanston, Village of Niles; and Les Turner ALS, St. Philip Lutheran, Edgewater Village, City of Lake Forest have only a first contact). The pool is exhausted for first contacts. 2 Read replies 23 Dec. 3 Build what an answer names: a one-page printable or a section, with official sources, through both readers, offered in the open thread. 4 If a question is answered, write the group question as the one follow-up to hosts already in contact whose threads still allow one (St. Philip Lutheran Glenview, Les Turner ALS Foundation, Edgewater Village, City of Lake Forest Dickinson Hall), in their existing threads. 5 Read the sheet's tag 28 days after it ships.",
-    "next_step": "Replies from a person to em-1216s01-s02 and em-1217g01-g03, read 23-27 Dec 2026",
+    "next_step": "Finish the read window on 27 Dec (s02 at +6 days). The page these groups' members need, caregiver-support-groups-evanston, went live 22 Dec: if no one answers, it is the relevant thing a single follow-up can bring (a line that names the group to check), under the owner's rule of 22 Dec.",
     "kill_when": "No reply from a person to either email by 6 Jan 2027 and no host's follow-up answered: record the class as tried and closed to more of the same.",
-    "not_before_utc": "2026-12-23T15:00Z",
+    "not_before_utc": "2026-12-27T15:00Z",
     "id": "PJ26",
     "status": "waiting",
     "stage": "investigate",
@@ -74407,10 +74418,16 @@
       "run": "cse_014eaiSdJLDMRBCxRUCGcsES",
       "result": "Step 1 widened and corrected, 12 Dec 2026: a second research pass (Les Turner ALS Foundation, Center of Concern, Niles Senior Center, Lake Forest Dickinson Hall, Deerfield Public Library, CPL Edgewater, Christ Church Lake Forest; pages read today) found every host with a role address already written to. The 11 Dec stock batch had already put idea 7's question to Center of Concern and Deerfield Public Library (em-1217g01-g02, Thu 17 Dec) and Lorenzo's House (em-1217g03); those are now PJ26's, and PJ26's why corrects its earlier claim that no such item existed. Test width: 5 question emails (s01-s02 on 16 Dec, g01-g03 on 17 Dec). First-contact pool exhausted; widening is by the one follow-up to 4 hosts whose threads allow it, once a question is answered.",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-23T15:02Z",
+      "run": "cse_014eaiScGamsfcJBS2QYDq67",
+      "result": "23 Dec 15:1xZ: replies read for em-1216s01 (sent 17 Dec), em-1216s02 (sent 21 Dec) and em-1217g01-g03 (sent 17 Dec): no reply action for any of the five domain hashes in ops/state.json (to 22 Dec 18:37Z) and no message from any of the five domains in either mailbox's inbox since 17 Dec. 0 of 5 answered (s02 only 2 days old); no bounce.",
+      "stage": "investigate"
      }
     ],
     "lens": "objectives",
-    "updated_utc": "2026-12-12T09:41Z"
+    "updated_utc": "2026-12-23T15:02Z"
    },
    {
     "name": "Hospice teams: the family whose parent already lives in assisted living",
