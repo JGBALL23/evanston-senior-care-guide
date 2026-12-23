@@ -513,26 +513,6 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
-  },
-  {
-   "id": "ACQ-1585",
-   "title": "Reply text: faith-community outreach lead answered the families question (23 Dec)",
-   "task": "A faith community's outreach lead, who visits a North Side rehab and nursing center every week, answered the 23 Dec question in its sent thread (19:06Z): few residents' children reach him; what matters most is children advocating with staff when something is amiss and visiting. Prepare one short reply text for the operator under ops/proposals (thanks; the two live guides that serve exactly that advocacy: how to report a problem at an Illinois care facility and the long-term care ombudsman; no ask, no commitment, the disclosure as ops/operator/disclosure-policy.md gives it) and a growth.json reply_draft item, thread identified by hash only.",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "plan",
-   "key": "partnerships:reply-faith-outreach-1223",
-   "evidence": "Gmail sent thread, reply from a person 2026-12-23T19:06Z (hash in cloud.json outreach_watch.replies_alerted); live pages /guides/illinois-care-facility-complaint/ (244 impressions, Search Console read 23 Dec) and /guides/illinois-long-term-care-ombudsman/",
-   "expected_tour_acquisition_value": "keeps a weekly in-facility contact who meets residents and visiting families; gives him two pages he can hand to the families he does meet (referral reach, not a placement)",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "reply text file committed under ops/proposals, disclosure check passed, growth.json reply_draft item ready for the operator; no names or message text in the repository",
-   "score": 6.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-23T20:18Z"
   }
  ],
  "completed": [
@@ -41516,6 +41496,39 @@
    "lesson": "Page-level impressions for the Evanston who-to-call guide rose from 3 to 17 in two weeks without a title change; measure before rewording.",
    "done_utc": "2026-12-23T20:16Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1585",
+   "title": "Reply text: faith-community outreach lead answered the families question (23 Dec)",
+   "task": "A faith community's outreach lead, who visits a North Side rehab and nursing center every week, answered the 23 Dec question in its sent thread (19:06Z): few residents' children reach him; what matters most is children advocating with staff when something is amiss and visiting. Prepare one short reply text for the operator under ops/proposals (thanks; the two live guides that serve exactly that advocacy: how to report a problem at an Illinois care facility and the long-term care ombudsman; no ask, no commitment, the disclosure as ops/operator/disclosure-policy.md gives it) and a growth.json reply_draft item, thread identified by hash only.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partnerships:reply-faith-outreach-1223",
+   "evidence": "Gmail sent thread, reply from a person 2026-12-23T19:06Z (hash in cloud.json outreach_watch.replies_alerted); live pages /guides/illinois-care-facility-complaint/ (244 impressions, Search Console read 23 Dec) and /guides/illinois-long-term-care-ombudsman/",
+   "expected_tour_acquisition_value": "keeps a weekly in-facility contact who meets residents and visiting families; gives him two pages he can hand to the families he does meet (referral reach, not a placement)",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "reply text file committed under ops/proposals, disclosure check passed, growth.json reply_draft item ready for the operator; no names or message text in the repository",
+   "score": 6.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-23T20:18Z",
+   "result": "Reply text written for the operator: ops/proposals/reply-faith-outreach-2026-12-23.md and a growth.json reply_draft (tag em-1223fo1, not before 24 Dec 14:30Z, weekdays). It thanks the outreach lead for his answer (families who speak to staff and visit are the ones whose parents do better) and offers the two live pages that serve that moment: how to report a problem at an Illinois care facility and the long-term care ombudsman, both 200 and general pages. No ask, no commitment, default disclosure line; disclosure_check --kind reply PASS. The operator had not answered (only our first email and his answer in the thread). No names or message text in the repository beyond the subject line of our own email.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/reply-faith-outreach-2026-12-23.md"
+   },
+   "sources": [
+    "Gmail thread (read only)",
+    "curl of both linked pages 23 Dec",
+    "ops/operator/disclosure-policy.md"
+   ],
+   "lesson": "A faith-community visitor of a nursing center reports that few residents' children reach him; the visiting contact is a reach channel to residents, not to deciding families.",
+   "done_utc": "2026-12-23T20:19Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -41526,7 +41539,7 @@
   "picked": "ACQ-1580 done, ACQ-1581 done, ACQ-1582 done, ACQ-1583 done",
   "why": "Worked: 23 Dec Search Console read applied to 4 plays and PJ30; PR #477 links must-move guides to Evanston record pages; stopped: no-worthwhile-work; resume: monitor 20:28Z, 30 Dec read"
  },
- "last_verified_action": "ACQ-1072 done 2026-12-23T20:16Z: Checked the Make Search Console read of 23 Dec 18:56Z (period 23 Nov-20 Dec, ends after 13 Dec; queries with 3+ impressions, pages split separately). No query …",
+ "last_verified_action": "ACQ-1585 done 2026-12-23T20:19Z: Reply text written for the operator: ops/proposals/reply-faith-outreach-2026-12-23.md and a growth.json reply_draft (tag em-1223fo1, not before 24 Dec 14:30Z, …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42603,20 +42616,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdLkp95c4j5H4dvifW",
-   "utc": "2026-12-23T20:18Z",
+   "utc": "2026-12-23T20:19Z",
    "since_utc": "2026-12-23T20:12Z",
    "stock_ready_start": 33,
    "time_s": {
     "monitor": 218,
-    "tasks": 56,
+    "tasks": 102,
     "planning": 134
    },
-   "mark_utc": "2026-12-23T20:18:48Z",
+   "mark_utc": "2026-12-23T20:19:34Z",
    "deliverables": [
     "verification:PR 473 / main 9a1335e0",
-    "verdict:cloud.json scoreboard.search_console_queries read 2026-12-23T18:56Z"
+    "verdict:cloud.json scoreboard.search_console_queries read 2026-12-23T18:56Z",
+    "email_draft:ops/proposals/reply-faith-outreach-2026-12-23.md"
    ],
-   "productive_min": 1
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-23T20:15Z"
