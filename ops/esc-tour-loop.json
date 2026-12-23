@@ -389,7 +389,7 @@
     "read_when": "The Search Console reads nearest 16 Jan 2027 and 13 Feb 2027.",
     "stop_rule": "CONTINUE with the same two pages for Skokie, Wilmette and Glenview if either search reaches page one or a host links the page. STOP adding pages of this kind if by 13 Feb neither search has moved and no host links; the two pages stay."
    },
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-19T18:32Z",
    "not_before_utc": "2026-12-23T15:30Z",
    "waiting_for": "(b) built and reviewed: review PR #464 (new page caregiver-support-groups-evanston; packet publish-ready after corrections, corrections verified 22 Dec). Next: once #464 is merged and live, (c) prepare verify-our-line emails for the hosts' published general addresses (Evanston Public Library, the City's memory cafe address, the Alzheimer's Association Illinois Chapter), dated the weekday after it is live, after pool-check. (a) unchanged: measure first (Search Console reads near 16 Jan and 13 Feb 2027).",
@@ -397,7 +397,8 @@
    "note_1220": "20 Dec 14:58Z (cse_014eaiSbY3AmWM27YM65A4SH): recheck reached; the data is still missing. nssc.org caregiver page answers this session 403 (Cloudflare block page); evanston.libnet.info events redirects to google.com. The research file has no supervising-session reads added since 19 Dec. Postponed 24 h (first postponement).",
    "note_1222": "22 Dec 14:4xZ (cse_014eaiSbG4joHG1iC5n5GRka): new evidence found, not a postponement for missing data; next session builds (b).",
    "note_1222b": "22 Dec 19:32Z (supervising session): set ready. The only thing that dated (b) to 23 Dec was the daily page limit, which the owner removed today. (a) is unchanged: measure first.",
-   "note_1222c": "22 Dec cse_014eaiScMnZ2KEmk83YatmhA: built (b) on claude/caregiver-groups-evanston (edeee5c), reader review (ACQ-1528) found 2 scope defects and 1 wording fault, all fixed with 4 additions in 8339183, verified (ACQ-1530); PR #464 opened. The library's own calendar listed no upcoming date for the Association's group; the Association's finder shows 20 April 2027 only, so the page tells readers to confirm with the Helpline."
+   "note_1222c": "22 Dec cse_014eaiScMnZ2KEmk83YatmhA: built (b) on claude/caregiver-groups-evanston (edeee5c), reader review (ACQ-1528) found 2 scope defects and 1 wording fault, all fixed with 4 additions in 8339183, verified (ACQ-1530); PR #464 opened. The library's own calendar listed no upcoming date for the Association's group; the Association's finder shows 20 April 2027 only, so the page tells readers to confirm with the Helpline.",
+   "note_1223": "23 Dec 15:3xZ (cse_014eaiSePUokr7LhxCtA9EbF): recheck: PR #464 merged 23 Dec 00:17Z, /guides/caregiver-support-groups-evanston/ answers 200 live. Ready for (c): prepare verify-our-line texts for the operator, dated 24 Dec."
   },
   {
    "id": "ACQ-1401",
@@ -518,11 +519,12 @@
     "stop_rule": "No gain in clicks or position at the read: restore the old order in one PR."
    },
    "score": 3.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-21T17:38Z",
    "not_before_utc": "2026-12-23T15:30Z",
-   "note": "Waits for PR #452 (same section) to merge or close."
+   "note": "Waits for PR #452 (same section) to merge or close.",
+   "note_1223": "23 Dec 15:3xZ (cse_014eaiSePUokr7LhxCtA9EbF): recheck: PR #452 merged 22 Dec 15:30Z; condition met."
   },
   {
    "id": "ACQ-1494",
@@ -42226,7 +42228,11 @@
    "holder": "cse_014eaiSePUokr7LhxCtA9EbF",
    "utc": "2026-12-23T15:27Z",
    "since_utc": "2026-12-23T15:27Z",
-   "stock_ready_start": 94
+   "stock_ready_start": 94,
+   "time_s": {
+    "tasks": 37
+   },
+   "mark_utc": "2026-12-23T15:27:37Z"
   },
   "monitor": {
    "last_utc": "2026-12-23T08:28Z"
