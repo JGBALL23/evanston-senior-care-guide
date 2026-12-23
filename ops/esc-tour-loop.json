@@ -41114,6 +41114,30 @@
     "ref": "PR #473"
    },
    "done_utc": "2026-12-23T14:01Z"
+  },
+  {
+   "id": "ACQ-1570",
+   "priority": 1,
+   "status": "dropped",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "recut-pr:461",
+   "task": "Cut pull request #461 again from main so that its verified work can ship (RE-CUT ON MAIN: python3 ops/loopctl.py unshipped prints the method)",
+   "evidence": "controller/package/out of the cut of 2026-12-23T14:01Z: conflicts with main after #467 in build-guides.py and check-guides.js (not a sources-list union, ACQ-1564); superseded …",
+   "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of waiting unmerged; nothing new is researched or written",
+   "executor": "worker (research and preparation only)",
+   "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
+   "found_utc": "2026-12-23T14:02Z",
+   "result": "Not re-cut: #461 carries the Elderwerks listing that #469 already carries, cut on main d35d50f with decision (c) of ACQ-1542 (reader: publish-ready, ACQ-1545) and now inside package #473. A second re-cut of #461 would duplicate #469. #461 is named under OUT in #473 as superseded by #469; whether to close it and add it to controller/package/superseded is for the supervising session, which keeps that list.",
+   "verdicts": [
+    "DROP: superseded by #469"
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR #473 OUT line"
+   },
+   "done_utc": "2026-12-23T14:02Z"
   }
  ],
  "blocked": [],
@@ -41124,7 +41148,7 @@
   "picked": "none (sweep live-accuracy +0; lab retrospective empty)",
   "why": "Worked: live-accuracy check of 141 live guides (no defect) and a retrospective lab look; stopped: no-worthwhile-work; resume: 14:00Z package cut or 15:30Z Search Console read"
  },
- "last_verified_action": "ACQ-1569 done 2026-12-23T14:01Z: Package of 23 Dec cut as PR #473 (branch claude/package-20261223, head 308b091b, on main d35d50f): #470, #468, #469, #471, #472 merged --no-ff without conflict…",
+ "last_verified_action": "ACQ-1570 dropped 2026-12-23T14:02Z: Not re-cut: #461 carries the Elderwerks listing that #469 already carries, cut on main d35d50f with decision (c) of ACQ-1542 (reader: publish-ready, ACQ-1545) …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42200,17 +42224,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScLnH8yrxSeRQJKyvc",
-   "utc": "2026-12-23T14:01Z",
+   "utc": "2026-12-23T14:02Z",
    "since_utc": "2026-12-23T13:12Z",
    "stock_ready_start": 94,
    "time_s": {
     "planning": 830,
-    "tasks": 2149
+    "tasks": 2155,
+    "projects": 22
    },
-   "mark_utc": "2026-12-23T14:01:39Z",
+   "mark_utc": "2026-12-23T14:02:07Z",
    "productive_min": 1,
    "deliverables": [
-    "publish_pr:PR #473"
+    "publish_pr:PR #473",
+    "project:PJ06 search",
+    "verdict:PR #473 OUT line"
    ]
   },
   "monitor": {
@@ -73212,7 +73239,7 @@
     "metric": "Search Console (weekly Make read): impressions, clicks and position for queries naming Evanston plus memory care, dementia or the care type; genuine visitors landing on the page (landed beacons); tour-path steps from it; outside pages that list it (scoreboard placements_live).",
     "why": "Read 28 Nov 2026: (1) Make's Search Console read of 25 Nov (period 26 Oct-22 Nov): one Evanston query (assisted living cost evanston il, 5 impressions, position 78.2), and /assisted-living-evanston/ has no row in the pages list, so local intent, objective Q1-2 (300 local-intent impressions a week by February), has no project and no measured movement. (2) Google autocomplete 28 Nov for Evanston stems returns 'memory care evanston il', 'memory care facilities evanston', 'dementia care evanston' -> memory care, 'nursing home evanston il', 'skilled nursing facility evanston il', 'senior housing evanston il'. (3) The results for 'memory care Evanston IL' (28 Nov) are referral directories (A Place for Mom, Seniorly, Caring, seniors.fyi, memorycarefind, alzheimers.net) whose counts (3 to 148 communities) and prices disagree, plus one official page: the City of Evanston's Dementia Friendly Evanston Resources, which lists memory cafes, adult day services, support groups and outside long-term-care links (level of care, facility-visit checklist, comparing options, paying), so an official-source local explainer can rank and the city's page is a natural listing for one. (4) Coverage: main has /assisted-living-evanston/ and independent-living-evanston; drafts/batch #90 has illinois-memory-care-assisted-living (state rules, verified 26 Nov, no Evanston content); nothing local on memory care. cityofevanston.org and illinois.gov are allowed citation hosts. F06 (27 Nov) closed per-town copies for other towns; this is Evanston itself by care type, not a town clone.",
     "plan": "1 Build: one page on drafts, 'Memory care in Evanston' (how to check whether an Evanston community is licensed for dementia care with IDPH, what Illinois requires, the City's local dementia supports, paying), under ROUTINE.md, quotation checker, independent reader. 2 Publish: into the publish batch when its packet is verified; a review PR linking /assisted-living-evanston/ and the page to each other. 3 Listing: once live, one prepared, asset-led suggestion for the operator to the City's Dementia Friendly Evanston resources page (step 8c only after an ACT verdict on that target). 4 Measure: weekly Make reads for Evanston memory-care queries; 5 next care type (nursing homes and short-term rehab in Evanston) only if the first page gains impressions or a Search Console query names it.",
-    "next_step": "Next: on the next weekly Search Console read by Make (about 23 Dec), compare the Evanston memory-care and dementia queries and the licensed list's row against the before-numbers in #378. If a query names another Evanston care type with no first-screen answer, build that answer as a review PR.",
+    "next_step": "At the 23 Dec Search Console read (ACQ-1399): compare the Evanston memory-care and dementia queries and the licensed list's row against the before-numbers in #378; if a query names another Evanston care type with no first-screen answer, build that answer as a review PR.",
     "kill_when": "Eight weeks after the page is live with fewer than 20 impressions a week for Evanston memory-care or dementia queries and no outside listing: record why and stop adding Evanston care-type pages.",
     "stage": "search",
     "id": "PJ06",
@@ -73278,11 +73305,17 @@
       "run": "cse_014eaiSbEBdSLwMaLHKhbv9o",
       "result": "17 Dec 2026: ACQ-1269 done as commit 729a1c4 on open PR #378. The licensed list's first-screen answer now names the three Evanston records with an Alzheimer's Special Care Program (IDPH lookup re-read 17 Dec by headless browser, 653 rows paged) and links the memory-care and paying guides. #378 also carries the reader-verified title and description. Before: page 21 impressions, position 48.0; Evanston memory-care queries at positions 67-90, 0 clicks (16 Dec read). Stage 3 (the Dementia Friendly Evanston email) was shipped earlier and stage 5 (nursing-homes-evanston) exists. Reader check of 729a1c4: ACQ-1279.",
       "stage": "search"
+     },
+     {
+      "utc": "2026-12-23T14:02Z",
+      "run": "cse_014eaiScLnH8yrxSeRQJKyvc",
+      "result": "23 Dec 14:0xZ: the weekly Search Console read this step waits for has not arrived: the newest on file is still 19 Dec (period 20 Nov-17 Dec); the fire payload repeats the 16 Dec read. memory-care-evanston went live 22 Dec, so the first read that can show it is today's (ACQ-1399, about 15:30Z). Nothing to compare yet.",
+      "stage": "search"
      }
     ],
     "lens": "objectives",
-    "not_before_utc": "2026-12-23T14:00Z",
-    "updated_utc": "2026-12-17T13:25Z"
+    "not_before_utc": "2026-12-23T16:00Z",
+    "updated_utc": "2026-12-23T14:02Z"
    },
    {
     "priority": 3,
