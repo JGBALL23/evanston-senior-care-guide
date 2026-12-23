@@ -209,6 +209,12 @@ const PRIMARY_HOSTS = [
   // reviewed. A federal government host, the same class as cms.gov. Named
   // under 'Tests changed' in its review pull request.
   "oig.hhs.gov",          // HHS OIG advisory opinions, their own text only
+  // pacebus.com added 2026-12-23 by the ESCG worker (ACQ-1574) under the
+  // owner's source rule of 15 Dec 2026: Pace, the public transit agency that
+  // runs ADA paratransit, cited on its own site for its own booking lines and
+  // rules (its ADA Paratransit Customer Guide). Named under Tests changed in
+  // the review pull request.
+  "pacebus.com",          // Pace's own services, their own text only
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
@@ -2533,6 +2539,8 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "chicago.gov": "City of Chicago",
     "acl.gov": "Administration for Community Living",
     "oig.hhs.gov": "HHS Office of Inspector General",
+    // 23 Dec 2026 (ESCG worker ACQ-1574): pacebus.com joined PRIMARY_HOSTS.
+    "pacebus.com": "Pace Suburban Bus",
   };
   const unnamed = PRIMARY_HOSTS.filter((d) => !NAMED[d] || mt.indexOf(NAMED[d]) === -1);
   check("methodology page names every kind of source the gate lets through", unnamed.length === 0, unnamed.join(" "));

@@ -270,6 +270,12 @@ SRC = {
     "nita_accessible_transit": ('Northern Illinois Transit Authority \u2014 Accessible '
                                 'transit and ADA Paratransit certification',
                                 'https://nita.illinois.gov/riders/accessible-transit'),
+    # Added 23 Dec 2026 (ESCG worker ACQ-1574) for the senior-transportation
+    # guide: Pace's own ADA Paratransit Customer Guide (updated 27 Oct 2026),
+    # cited for Pace's own booking lines and rules, read that day.
+    "pace_ada_guide": ('Pace Suburban Bus \u2014 ADA Paratransit Services Customer '
+                       'Guide (updated October 27, 2026)',
+                       'https://www.pacebus.com/sites/default/files/2026-12/2026%20ADA%20Paratransit%20Customer%20Guide%20-%20Revised%2010-27-26%20-%20ENGLISH.pdf'),
     "hacc_evanston": ('Housing Authority of Cook County \u2014 senior apartments in '
                       'Evanston',
                       'https://thehacc.org/property/ann-rainey-apartments/'),
@@ -25725,7 +25731,8 @@ GUIDES = [
     },
     {
         "slug": "senior-transportation-evanston",
-        "reviewed": "2026-12-18",
+        "reviewed": "2026-12-23",
+        "listed": "2026-12-18",
         "title": "Rides for a Parent Who No Longer Drives in Evanston",
         "h1": "My parent in Evanston has stopped driving. How do they get to the doctor and the shops?",
         "desc": ("Pace ADA paratransit, Medicaid rides to appointments, Access Evanston "
@@ -25749,7 +25756,7 @@ GUIDES = [
                    "costs and may need prior approval)."),
         "sources": srcs("nita_accessible_transit", "nita_fares",
                         "idoa_benefit_access_ridefree", "idoa_benefit_access_faq",
-                        "evanston_access", "hfs_nemt", "mambulance", "mcompare_ma"),
+                        "evanston_access", "hfs_nemt", "mambulance", "mcompare_ma", "pace_ada_guide"),
         "body": [
             ("Pace ADA paratransit, and how a parent gets certified", [
                 "<p>NITA describes ADA paratransit as &ldquo;a shared ride, advanced "
@@ -25762,6 +25769,20 @@ GUIDES = [
                 "service runs on the same days and hours as the buses and trains in "
                 "the area, and only within three-quarters of a mile of a CTA or Pace "
                 "bus route or a CTA train station.</p>",
+                "<p>To book a ride, Pace&rsquo;s ADA Paratransit Customer Guide "
+                "(updated October 27, 2026) says riders &ldquo;should call the carrier "
+                "listed in the service area where their trip will begin&rdquo;, and "
+                "that they &ldquo;can, at the same time, schedule their return trip, "
+                "if needed.&rdquo; Its contact list gives 800-554-7599 for North Cook "
+                "County and 866-926-9631 for the City of Chicago. For suburban service, "
+                "reservations are taken from 6 a.m. to 6 p.m. on weekdays and from 8 "
+                "a.m. to 5 p.m. on weekends and holidays. A trip between the suburbs "
+                "and Chicago may mean changing vehicles: &ldquo;Riders are responsible "
+                "for arranging multiple trips if travel requires a transfer between "
+                "Suburban and City of Chicago areas or between Suburban areas.&rdquo; "
+                "The guide&rsquo;s transfer points between Chicago and North Cook "
+                "County include the CTA Red Line Howard Station and Old Orchard in "
+                "Skokie; tell both carriers about the transfer when you book.</p>",
                 "<p>The fare: &ldquo;Traditional ADA Paratransit service continues at "
                 "$3.25 per ride and eligible riders may take as many ADA Paratransit "
                 "trips as they wish.&rdquo; The same page adds: &ldquo;ADA certified "
@@ -33127,7 +33148,7 @@ SOURCING_BODY = [
         "programs and contacts, the Village of Winnetka for its own "
         "services, the U.S. Office of Personnel Management for its own "
         "federal pay tables, the "
-        "HHS Office of Inspector General for its own advisory opinions, plus the CareScout Cost of Care Survey for "
+        "HHS Office of Inspector General for its own advisory opinions, Pace Suburban Bus for its own ADA paratransit booking lines and rules, plus the CareScout Cost of Care Survey for "
         "typical "
         "prices. A check in the site&rsquo;s build refuses any other website "
         "in a guide&rsquo;s list of sources, with two exceptions.</p>",
