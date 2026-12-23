@@ -42667,9 +42667,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaqKTNbxfoCk36VUU9",
-   "utc": "2026-12-23T22:42Z",
+   "utc": "2026-12-23T22:44Z",
    "since_utc": "2026-12-23T22:42Z",
-   "stock_ready_start": 33
+   "stock_ready_start": 33,
+   "productive_min": 0,
+   "time_s": {
+    "planning": 86,
+    "lab: nothing found": 52
+   },
+   "mark_utc": "2026-12-23T22:44:18Z"
   },
   "monitor": {
    "last_utc": "2026-12-23T20:15Z"
@@ -54877,9 +54883,9 @@
     "evidence": "cloud.json metrics (per_tag) and scoreboard; state.json actions (the operator's posting plan and cap); opportunity_map channel_yield.",
     "output": "The final post text for the operator's next slot in that channel (step 8b), a similar venue added to the map with its own evidence, or the verdict that the channel is at its cap. Deliverable type post_text or map_item.",
     "why": "Local posts are the only channel with measured visitors so far.",
-    "last_checked_utc": "2026-12-21T23:12Z",
-    "next_check_utc": "2026-12-23T23:12Z",
-    "last_result": "Read cloud.json metrics.per_tag (29 tags) and outcomes for 15-21 Dec: 50 qualified visitors, 2 tour-form views, 0 inquiries. Best tag: hol-wil-1221 (holiday group post, 21 Dec) with up to 4 Facebook arrivals on day one, read at +48h on 23 Dec; all other tags 0-2, none at the tour form. Post channel…",
+    "last_checked_utc": "2026-12-23T22:43Z",
+    "next_check_utc": "2026-12-25T22:43Z",
+    "last_result": "23 Dec 22:5xZ: outcomes 17-23 Dec: 20 qualified visitors where separated (fb 0, referral 1, search 1), 0 tour-form views, 0 inquiries; 5 of 7 days not separated (19-23 Dec null; raw referrers fb 3 on 20 Dec, 4 click ids on 21 Dec from hol-wil-1221). Live /t/ beacons answer 200 (curl 22:5xZ), so the…",
     "last_added": 0
    },
    {
@@ -55005,6 +55011,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-23T22:43Z channel-yield +0: 23 Dec 22:5xZ: outcomes 17-23 Dec: 20 qualified visitors where separated (fb 0, referral 1, search 1), 0 tour-form views, 0 inquiries; 5 of 7 days not separate…",
    "2026-12-23T17:57Z search-console +0: Checked the fire payload's Search Console block: read=2026-12-16T19:11Z, period 16 Nov to 13 Dec, older than the newest read on file (2026-12-19T15:31Z, 20 Nov…",
    "2026-12-23T14:58Z publish-ready +0: Only qualifying drafts page, licensed-assisted-living-near-evanston-idph-list, is in open batch #384 (head 5d5bfdb, held for owner line D, conflicts with main)…",
    "2026-12-23T14:58Z draft-review +0: drafts has 1 page not on main (licensed-assisted-living-near-evanston-idph-list); its packet exists with counts, verdict and 'Corrections verified' (agent read…",
@@ -55063,8 +55070,7 @@
    "2026-12-19T14:33Z asset-gaps +0: 19 Dec 14:3xZ: Search Console read unchanged (16 Dec, to 13 Dec; also in this session's launch payload). Re-checked the payload's query clusters with 8+ impres…",
    "2026-12-19T13:28Z operator-next +0: 19 Dec 13:4xZ: read state.json and growth.json changes since 18 Dec 17:32Z. hol-nsh-1218b approved and live 18 Dec (comment 22:10Z), +48h read 20 Dec 22:10Z; f…",
    "2026-12-19T13:00Z publish-ready +0: 19 Dec 13:2xZ: only qualifying page licensed-assisted-living-near-evanston-idph-list is in open Publish batch PR #384 (head 6707a31, open, unmerged); drafts te…",
-   "2026-12-19T13:00Z draft-review +0: 19 Dec 13:1xZ: drafts b54920f vs main 25d2e8b: one drafts-only slug, licensed-assisted-living-near-evanston-idph-list, packet ends Corrections verified; no dra…",
-   "2026-12-19T02:28Z asset-gaps +0: 19 Dec 02:5xZ: same Search Console read (16 Dec). Checked the one cluster near a gap: 'assisted living responsible party' (13 impr, pos 31.5) is already answer…"
+   "2026-12-19T13:00Z draft-review +0: 19 Dec 13:1xZ: drafts b54920f vs main 25d2e8b: one drafts-only slug, licensed-assisted-living-near-evanston-idph-list, packet ends Corrections verified; no dra…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -75582,10 +75588,10 @@
      "marker": null
     },
     "competitors": {
-     "last_utc": "2026-12-23T03:15Z",
-     "run": "cse_014eaiSennGsWntDLeoy3gWp",
+     "last_utc": "2026-12-23T22:44Z",
+     "run": "cse_014eaiSaqKTNbxfoCk36VUU9",
      "project": null,
-     "result": "Lab look, 23 Dec 2026 (cse_014eaiSennGsWntDLeoy3gWp), lens competitors narrowed to the play EASIER-LOCAL-SEARCHES (untested, experiment ACQ-1399 waits for the 23 Dec Search Console read): who meets a family searching for respite or a caregiver group in Evanston today, and is the guide among them? Read first: lab-competitors-local-adviser-2026-12-22.md, ledger EASIER-LOCAL-SEARCHES, ACQ-1399. Read today (web search results pages, not Google; positions unknown): 1. \"respite care Evanston IL\": care.com (caregiver marketplace), seniorhousingnet.com (\"Talk to a local advisor for free\", four commun…",
+     "result": "Lab look, 23 Dec 2026 23:0xZ (cse_014eaiSaqKTNbxfoCk36VUU9), lens competitors, narrowed to one question not asked in the looks of 21-23 Dec: what meets a family searching for a nursing home in Evanston, and why is the guide absent? Read first: the Make Search Console read of 23 Dec (period 23 Nov-20 Dec): 'nursing home evanston il' 16 impressions, position 80.3; 'nursing homes evanston il' 15, 85.3; 'long term care evanston il' 9, 73.6; /guides/nursing-homes-evanston/ 1 impression, 18.0 (fact). ops/research/decision-search-map.md line 15 and item 3 (gap already mapped 13 Dec). Read today (web…",
      "marker": null
     },
     "markets": {
@@ -75653,6 +75659,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-23T22:44Z",
+     "run": "cse_014eaiSaqKTNbxfoCk36VUU9",
+     "lens": "competitors",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lab look, 23 Dec 2026 23:0xZ (cse_014eaiSaqKTNbxfoCk36VUU9), lens competitors, narrowed to one question not asked in the looks of 21-23 Dec: what meets a family searching for a nursing home in Evanston, and why is the guide absent? Read first: the Make Search Console read of 23 Dec (period 23 Nov-20 Dec): 'nursing home evanston il' 16 impressions, position 80.3; 'nursing homes evanston il' 15, 85.3; 'long term care evanston il' 9, 73.6; /guides/nursing-homes-evanston/ 1 impression, 18.0 (fact). ops/research/decision-search-map.md line 15 and item 3 (gap already mapped 13 Dec). Read today (web search results page, 23 Dec; positions unknown): caring.com (city list, per-home pages incl. the Grant Street campus), aplaceformom.com, care.com ('match with' path), superpages, BBB category, ProPublica Nursing Home Inspect (per-home record, ownership), seniorresource, elderguide ('Top 32'), nursinghomedatabase and nursinghomedata.org (8 Medicare-certified homes, about 711 beds, per-home ratings), assistedlivingmagazine. What wins (fact for this page of results): a page that names each home with public record facts (CMS ratings, inspections, ownership, beds) and a call or match path. What the guide lacks: exactly that list; its page gives guidance, not the homes. Can it be done here: a per-home record page from Care Compare is the same owner question as line D (whether the guide names facilities; Westminster Place presentation), so nothing is built; recorded on the existing line, not a new card. Verdict: no new practice; the constraint stays his line D. What would reopen it: his yes on line D, or the nursing-home queries moving above position 50 with no list."
+    },
     {
      "utc": "2026-12-23T22:14Z",
      "run": "cse_014eaiSf9xVjvHYPvsYjH6Cj",
@@ -76398,18 +76416,6 @@
      "minutes": 1,
      "quick": false,
      "result": "Lens partners, 21 Dec 2026 15:4xZ. Evidence read today: placement_watch.py over 16 watched pages (2 placements, Olickal and 2-1-1, both known; ward-48 answered 429; the other 13 do not name or link the guide, unchanged), ops/state.json replies (43 reply actions, 31 domains, 7-19 Dec) and growth.json. The question's second half, the one next step for every organisation that has answered, was built in this session as ACQ-1402 (c): 19 in-thread offers of the 1 January 2027 page with one question each (nfa-0101..0119, 29 Dec-8 Jan), which also reach five watched pages' keepers (ward-49, Maine Township, Rep. Gabel's office, Mallinckrodt, Cornerstone). Elderwerks' listing is PR #428 awaiting Joseph (ACQ-1480 checked today's reply). No further project: a second ask to the same keepers in the same fortnight would blur the experiment's read (31 Jan 2027); the next read of these pages is after the offers are answered."
-    },
-    {
-     "utc": "2026-12-21T14:59Z",
-     "run": "cse_014eaiSe2orKRDu5E5otZ9cU",
-     "lens": "seekers",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lens seekers, 21 Dec 2026 15:0xZ (cse_014eaiSe2orKRDu5E5otZ9cU). Question: which families within reach decide this week or next, and where could the guide be in front of them within seven days at no cost? Read today: web results for 'Evanston senior assisted living news December 2026' (page one: caring.com, seniorly, seniorliving.org, aplaceformom directories; REjournals/connectcre on the affordable senior housing groundbreaking; no December news), '\"Evanston\" OR \"North Shore\" senior living closing OR sale OR rate increase 2027' (ownership sales already known: 500 Asbury in March 2026, Trulee Evanston in September 2026, North Shore Place Northbrook in January 2026; no closure or rate notice found), 'reddit evanston assisted living mom dad recommendations 2026' (no public thread surfaced; directories only); Gmail domain account 24 h (one organisation reply, worked as ACQ-1480; no family message). Candidates: (1) families at a recently sold community facing January rate letters: the rate-increase guide is live at position 4.5 and the season is in strategy/calendar; nothing new to build. (2) holiday-visit families: 27 holiday follow-ups are already in stock (X15 variant B), posts after 18 Dec wait on the supervising session (ACQ-848). (3) a public thread to answer: none found, and posting is the operator's. Verdict: empty look; nothing that reaches families within seven days and is not already built or waiting on Joseph."
     }
    ],
    "lenses": [
@@ -76560,9 +76566,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 4,
+    "empty_streak": 5,
     "empty_minutes": 0,
-    "last_utc": "2026-12-23T22:14Z",
+    "last_utc": "2026-12-23T22:44Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
