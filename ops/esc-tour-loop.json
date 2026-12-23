@@ -41585,10 +41585,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-23T22:14Z",
+  "utc": "2026-12-23T22:45Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-23T18:56Z)",
   "picked": "none",
-  "why": "Worked: planned partnerships and distribution +0, lab assets look empty; stopped: no-worthwhile-work; resume: owner decisions or Search Console read after 27 Dec"
+  "why": "Worked: channel-yield sweep +0, lab look on nursing-home searches (owner line D); stopped: no-worthwhile-work; resume: GSC read after 27 Dec or an owner answer"
  },
  "last_verified_action": "ACQ-1494 done 2026-12-23T20:45Z: +48 h read of hol-wil-1221 (Wilmette holiday post, 21 Dec). It was first read at 15:46Z by cse_014eaiSePUokr7LhxCtA9EbF (PJ15 log) and confirmed here: Netlify …",
  "last_stop": {
@@ -42666,21 +42666,153 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSaqKTNbxfoCk36VUU9",
-   "utc": "2026-12-23T22:44Z",
-   "since_utc": "2026-12-23T22:42Z",
-   "stock_ready_start": 33,
-   "productive_min": 0,
-   "time_s": {
-    "planning": 86,
-    "lab: nothing found": 52
-   },
-   "mark_utc": "2026-12-23T22:44:18Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-23T20:15Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSaqKTNbxfoCk36VUU9",
+    "start_utc": "2026-12-23T22:42Z",
+    "end_utc": "2026-12-23T22:45Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-23T18:56Z)",
+    "time_by_kind": {
+     "planning": 1,
+     "lab: nothing found": 1,
+     "close": 1
+    },
+    "helper": {
+     "calls": 18,
+     "chars": 174139,
+     "status_calls": 4,
+     "status_chars": 127222,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 2
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 352 the": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep"
+     ],
+     "annex_chars": 5857
+    },
+    "outcome": "Worked: channel-yield sweep +0, lab look on nursing-home searches (owner line D); stopped: no-worthwhile-work; resume: GSC read after 27 Dec or an owner answer",
+    "done": 0,
+    "changed": 2,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-24T01:16Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 3.6,
+    "budget_used_hours_7d": 15.4,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "class": "searched-nothing",
+    "stop": {
+     "reconsidered": "What holds the business back today: 0 family inquiries; 20 separated qualified visitors in 7 days (fb 0, search 1, referral 1), 0 tour-form views; Search Console 23 Nov-20 Dec 36 clicks, 5,607 impressions, position 31.8, local decision queries at 65-90. Status at 22:42Z: no ready task, no recheck, monitor not due, all 13 investigation areas looked at, every lane planned +0 between 20:20Z and 22:13Z today on the same Search Console read that this fire payload carries (read 23 Dec 18:56Z, period to 20 Dec), so no new evidence for a planning pass. Did: sweep channel-yield (+0, posts stocked to 5 Jan; beacons checked live, 200); lab competitors on a question not asked before (nursing-home searc…",
+     "open": {
+      "play": {
+       "basis": "needs-evidence",
+       "why": "worker_can_execute_now: TOWN-PAGES, EASIER-LOCAL-SEARCHES and WHO-HELPS-CHOOSE each need a Search Console read whose period ends after 27 Dec or 4 Jan (today's ends 20 Dec); HOME-CARE-STATE-LIST waits for the IDPH re-re…"
+      },
+      "operator stock": {
+       "basis": "low-value",
+       "why": "Three sending days are held (24, 28, 29 Dec: 5, 8, 19). 34 classes are recorded used_up between 13 and 22 Dec, each giving nothing on its last batch, and no new list, route or page that fits is evidenced today (the one …"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "Lab look done this session (lens competitors, nursing-home searches): empty, the practice that wins is owner line D. The lab's empty streak is 5 today on the same read; the remaining lens (objectives) has no new input b…"
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "All eight lanes were planned +0 between 20:20Z and 22:13Z today on the same Search Console read this fire carries; no new read, reply or merge since, so a pass would repeat their work."
+      },
+      "backlog discovery": {
+       "basis": "needs-evidence",
+       "why": "The fallback avenues rest on the same evidence the lanes and lab used today; no new data source has arrived since 22:13Z (no Search Console read past 20 Dec, no new merge beyond the package of 23 Dec already checked)."
+      }
+     },
+     "constraint": {
+      "ten_times": "Ten times the reach of choosing families needs the local record and comparison pages live (line D) and a way of earning chosen; both are the owner's.",
+      "next_best": "Measure the town pages and the groups page at the first Search Console read whose period ends after 27 Dec.",
+      "worthwhile_when": "A Search Console read with a period ending after 27 Dec, an owner answer on line D, C, F or the way of earning, a reply from an organisation, or a new page going live that names an organisation not yet written to."
+     }
+    },
+    "considered": "plan: all lanes planned +0 today 20:20-22:13Z on this same read, skipped (needs new evidence); sweep channel-yield +0; lab competitors (nursing-home search) empty, blocked by line D; stock: 34 classes used_up, holiday week, not padded; EMAIL-VERIFY-LINE: Winnetka verify already stocked for 24 Dec; TOWN-PAGES/EASIER-LOCAL-SEARCHES/WHO-HELPS-CHOOSE wait for read after 27 Dec/4 Jan; HOME-CARE-STATE-LIST waits 1 Jan; owner lines C, D, F, MODEL, PAID-LOCAL-SEARCH waiting on Joseph",
+    "resume_when": "Search Console read with period ending after 27 Dec, or an owner answer, or an organisation reply",
+    "sweep_due_left": [],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-23T22:45Z",
+      "run": "cse_014eaiSaqKTNbxfoCk36VUU9",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "competitors",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "objectives"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 33,
+     "ready_end": 33,
+     "target": 384,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 5,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: EMAIL-VERIFY-LINE, next step: operator: send fu-1228n01, fu-1228s01 and em-1228v01 from 28 Dec. Worker: when the next town page or a guide naming a new local service goes live, pool-check its outside…",
+     "play: TOWN-PAGES, next step: Worker: the Search Console read of 30 Dec (or the first one whose period ends after 27 Dec) decides the next town: compare impressions and position of the eight pages li…",
+     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "operator stock: short by 352 (first day to fill: 2026-12-24)",
+     "project discovery: lens objectives",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSf9xVjvHYPvsYjH6Cj",
     "start_utc": "2026-12-23T22:12Z",
@@ -53653,158 +53785,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSegGMGUi6KyzmY28ta",
-    "start_utc": "2026-12-21T01:11Z",
-    "end_utc": "2026-12-21T01:46Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
-    "time_by_kind": {
-     "planning": 5,
-     "tasks": 29,
-     "lab": 1,
-     "close": 1
-    },
-    "helper": {
-     "calls": 81,
-     "chars": 167367,
-     "status_calls": 2,
-     "status_chars": 47756,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 7
-    },
-    "refused_by": {
-     "start (annex not read)": 3,
-     "close: OPERATOR STOCK is short by 44 the": 3,
-     "close: THE STOP STANDARD owner 18 Dec 2026": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "fallback",
-      "keep",
-      "review"
-     ],
-     "annex_chars": 35006
-    },
-    "outcome": "Worked: renter-lease guide built as PR #447, reviewed and corrections verified; 4 sweeps +0; stopped: no-worthwhile-work; resume: 04:00Z night watch, 14:00Z package",
-    "done": 6,
-    "changed": 9,
-    "tasks": "ACQ-1472 done, ACQ-1473 done, ACQ-1474 done, ACQ-1475 done (reopened), ACQ-1476 done, ACQ-1477 done",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-21T04:00Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 6.5,
-    "budget_used_hours_7d": 17.3,
-    "productive_min": 22,
-    "deliverables": [
-     "guide:PR #447 (0c5ca88); drafts fe57760",
-     "review_packet:ops/reviews/parent-lease-moving-into-care-evanston.md",
-     "correction:a732a86 (PR #447)",
-     "verification:ops/reviews/parent-lease-moving-into-care-evanston.md",
-     "correction:e5e70dc (PR #447)",
-     "verification:ops/reviews/parent-lease-moving-into-care-evanston.md",
-     "lab:markets built pr:447"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "class": "productive-then-exhausted",
-    "stop": {
-     "reconsidered": "The constraint today is conversion and local search position (112 qualified visits, 6 tour-form views, 0 inquiries in 28 days; local queries such as 'assisted living evanston il' and 'memory care evanston il' at positions 55-77). The strongest levers there are Line D (#432-#438) and ACQ-1009, both waiting on Joseph. This session built and verified the one evidence-backed new asset that was open (renter's lease guide, PR #447, recorded as a markets lab sprint). The ledger's untested approaches are already in motion: EASIER-LOCAL-SEARCHES is task ACQ-1399 (waiting for pages a normal browser must read, recheck 21 Dec 15:00Z), HOME-CARE-STATE-LIST is ACQ-1401 (waiting for IDPH's flyer, 5 Jan), …",
-     "open": {
-      "operator stock": {
-       "basis": "low-value",
-       "why": "Short 44 for 23 Dec, but every referral class is recorded used up (gave nothing 13-20 Dec), measured yield is about one visitor per 50-100 first-contact sends, and 23 Dec is the eve of the holiday break; re-screening th…"
-      },
-      "project discovery": {
-       "basis": "low-value",
-       "why": "A markets sprint was recorded this session (built pr:447). The next lens, retrospective, ran twice on 19 Dec on the same data and nothing material has changed since; a third pass would repeat research."
-      },
-      "planning": {
-       "basis": "needs-evidence",
-       "why": "Publish, demand, search and conversion were each planned within the last 3 hours (+0) on the same evidence: newest Search Console read 19 Dec, main unchanged at d8b03b6, DEMAND.md Open now empty because its topic was bu…"
-      },
-      "backlog discovery": {
-       "basis": "needs-evidence",
-       "why": "Avenue (i) needs was worked (lease guide); (iv) quality was worked (live-accuracy over 36 changed guides: no source change, only false NOT FOUNDs from a bot-challenge page and hosts that refuse this sandbox); (ii) searc…"
-      }
-     }
-    },
-    "considered": "sweeps draft-review +0, publish-ready +0 (winter guide in #446, idph list in #384), live-accuracy +0 (36 changed guides; NOT FOUNDs from bot-challenge/unreadable hosts), asset-gaps +0 (GSC 19 Dec already swept); plan build +1 (ACQ-1472), technical +0 (main unchanged); lab markets built pr:447; other lanes planned within 3h on same evidence; stock short 44 but all classes used up; event waits ACQ-848, 1009, 1435 on Joseph",
-    "resume_when": "night watch 2026-12-21T04:00Z; package cut 14:00Z; new Search Console read 23 Dec; Joseph's answers on line D, ACQ-1009, ACQ-1435",
-    "sweep_due_left": [],
-    "sessions_24h": 26,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-21T01:46Z",
-      "run": "cse_014eaiSegGMGUi6KyzmY28ta",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "markets",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "retrospective"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 106,
-     "ready_end": 106,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "pr:447"
-     ]
-    },
-    "next_work": [
-     "operator stock: short by 44 (first day to fill: 2026-12-23)",
-     "project discovery: lens retrospective",
-     "planning: publish, demand, search, conversion",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-23T22:14Z",
+   "written_utc": "2026-12-23T22:45Z",
    "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-23T23:12Z",
-     "what": "sweep angle channel-yield"
-    },
     {
      "utc": "2026-12-24T01:16Z",
      "what": "sweep angle asset-gaps"
@@ -53824,6 +53810,10 @@
     {
      "utc": "2026-12-24T04:00Z",
      "what": "night watch: monitoring pass"
+    },
+    {
+     "utc": "2026-12-24T08:15Z",
+     "what": "monitor"
     }
    ]
   },
@@ -53953,7 +53943,7 @@
    "supervisor_note_1222": "2026-12-22T15:30Z merged by the supervising session at the cut's own head c94eff1c (main cec82649, tree 8232867b = the tree my suites, browser gate, quotation and number checks ran on); live with the 16:27Z publish. The ten pull requests it carried show as merged. PACKAGES ARE MERGED BY THE SUPERVISING SESSION AT THE DAY BLOCK (15:10Z), every day, under the owner's standing yes; a built pull request waits for the next cut, not for the owner. Nothing of line D (#432 to #439, #418, #384) goes into a cut before his yes; #307 (line C) the same. LINE E IS RELEASED (owner's words of 22 Dec 14:58Z) but #428 itself is never merged (it carries #427): the re-cut named in task elderwerks-listing-recut-20261222 goes into the package of 23 Dec.",
    "merged_utc": "2026-12-23T15:16Z"
   },
-  "next_discovery": "Next due: sweep channel-yield 23:12Z, asset-gaps 01:16Z, scout SC3 01:43Z, the 24 Dec package cut 14:00Z and reads PJ14 (24 Dec); experiments read from the first Search Console read whose period ends after 27 Dec. Waits on Joseph: lines A, C, D (#418, #432-#439, ACQ-1435), F and the way of earning; ACQ-1009.",
+  "next_discovery": "Next due: sweep asset-gaps 01:16Z, scout SC3 01:43Z, the 24 Dec package cut 14:00Z and the PJ14 read (24 Dec); plays read from the first Search Console read whose period ends after 27 Dec. Waits on Joseph: lines A, C, D (#418, #432-#439, ACQ-1435), F, the way of earning and paid local search.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
