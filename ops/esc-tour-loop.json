@@ -42264,18 +42264,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSePUokr7LhxCtA9EbF",
-   "utc": "2026-12-23T15:45Z",
+   "utc": "2026-12-23T15:46Z",
    "since_utc": "2026-12-23T15:27Z",
    "stock_ready_start": 94,
    "time_s": {
     "tasks": 831,
-    "planning": 70
+    "planning": 70,
+    "projects": 259
    },
-   "mark_utc": "2026-12-23T15:42:01Z",
+   "mark_utc": "2026-12-23T15:46:20Z",
    "productive_min": 4,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md; commits 9f8b004, d3a4f24 (PR #474)",
-    "pr:#474"
+    "pr:#474",
+    "project:PJ15 measure",
+    "project:PJ30 search"
    ]
   },
   "monitor": {
@@ -73958,7 +73961,7 @@
     "metric": "Genuine visitors with a hol- ref tag (posts, reader notes, follow-ups), assessment starts and completions, tour-form views and tour requests from them, 15 Dec 2026 to 20 Jan 2027. Baseline, all sources together, 26 Nov to 10 Dec: 38 genuine visitors, 4 assessment starts, 4 tour-form views, 0 requests.",
     "why": "Supervising session, 11 Dec 2026. Scoreboard 10 Dec: about 2 genuine visitors a day, 0 tour requests. Map item D13 (ACQ-033, 22 Nov): trade sources put the year's inquiry peak just after the holiday visits and local outlets carry such pieces each year; it has waited as 'ready for operator' as a single post hook. Link posts in town groups brought 30 genuine visitors with everyday hooks (22 Nov to 10 Dec). The window opens within days and comes once a year. The evidence to read first is in the plan; if it does not hold, close this.",
     "plan": "1 EVIDENCE today: what the allowed official hosts tell families to look for when they visit an older relative; what local outlets and communities near Evanston ran in December and January of the last two years; the D13 record. 2 BUILD: (a) if the allowed sources carry it, 'The holiday visit: what to notice, and who to call near Evanston', a short page with a one-page printable, every point sourced, ending in the six questions (tag hol-); if they do not, no page: the six questions are the landing; (b) one seasonal line above the six questions on the home page for 18 Dec to 20 Jan, inside the home page's word budget, taken out on 21 Jan. 3 HAND TO THE OPERATOR through ops/operator/NEXT.md: a post for each open group between 18 Dec and 4 Jan (one per group, different first lines: before the visit what to look for, after it what you noticed and the six questions); a reader note for the newsletters project; where an organisation has answered us, its one follow-up is unused and it fits, a follow-up that gives it the printable for the families it will see in January. 4 MEASURE each post at +48 h by tag, and the whole each week. 5 JANUARY: 'how to see a community before you fly home' with the tour checklist; decide from the numbers what continues.",
-    "next_step": "X15 re-check 13:00Z: 1 of ~41 stands; variant B ships today; next read hol-wil-1221 +48 h on 23 Dec",
+    "next_step": "Next: variant B holiday follow-ups read at +7 days (28-29 Dec) against 1 of 41; hol-nsh-1226 and hol-rp-1230 at +48 h if posted; kill rule read on 5 Jan 2027.",
     "kill_when": "By 5 Jan 2027 fewer than 20 genuine hol- visitors in all and no assessment start among them.",
     "id": "PJ15",
     "status": "waiting",
@@ -74043,10 +74046,16 @@
       "run": "cse_014eaiScGdVRgf1eRJBqVwy2",
       "result": "X15 read at its named time, 21 Dec 2026 13:00Z (this session). The gate itself was applied at 12:1xZ by cse_014eaiSbzFW2FhiZ7gMmqvyp (1 reply from a person in about 41 holiday follow-ups of 16-18 Dec; variant B texts for the 27 follow-ups of 21-22 Dec in ops/proposals/holiday-followups-x15b-2026-12-21.md). Re-checked at 13:00Z in the guide's Gmail account (inbox, last 24 hours, excluding notification senders): no message from an organisation since the 12:1xZ read, so the total stays 1 of about 41 and variant B stands for today's 15:10Z block (NEXT.md section 2 already says so). Counts only, no names. Next reads: hol-wil-1221 at +48 h (23 Dec after 15:30Z), then the variant B follow-ups at +7 days (28-29 Dec) against the 1 of 41 of the stored text; kill rule of 5 Jan unchanged.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-23T15:46Z",
+      "run": "cse_014eaiSePUokr7LhxCtA9EbF",
+      "result": "Read hol-wil-1221 at +48 h (23 Dec 2026, 15:4xZ), from ops/cloud.json monitor rows (Netlify totals, not separated into genuine visitors): 21 Dec up to 4 facebook arrivals (4 distinct click ids, each followed by page requests); 22 Dec and the night to 23 Dec 02:30 Chicago: no facebook referrer at all. So the post brought up to 4 visitors, all on its first day, and 0 tour requests (both mailboxes); assessment starts and tour-form views for the tag cannot be read (beacons not separated). All hol- tags together so far: 6 (hol-lf-1213 1, hol-fu-stmarks-ev 1, hol-wil-1221 4), 0 assessment starts recorded, 0 requests. Against the kill rule (by 5 Jan fewer than 20 genuine hol- visitors and no assessment start): 6 of 20 with 13 days left; the rule decides on 5 Jan. Status: estimate (upper bound), incomplete.",
+      "stage": "measure"
      }
     ],
-    "not_before_utc": "2026-12-23T15:40Z",
-    "updated_utc": "2026-12-21T13:00Z"
+    "not_before_utc": "2026-12-28T15:30Z",
+    "updated_utc": "2026-12-23T15:46Z"
    },
    {
     "name": "Reader notes in newsletters that older North Shore households already receive",
@@ -74614,7 +74623,7 @@
     "metric": "Per page at each Search Console read (16, 23, 30 Dec, 4 Jan): position, impressions, clicks; assessment starts and tour-form views among search visitors. BASELINE (read of 9 Dec, 9 Nov-6 Dec; impressions, position, clicks): illinois-medicaid-estate-recovery 122, 8.0, 1; illinois-medicaid-long-term-care 22, 8.0, 0; illinois-supportive-living-program 35, 9.5, 1; illinois-care-facility-complaint 49, 11.4, 0; illinois-nursing-home-preadmission-screening 184, 11.7, 1; illinois-assisted-living-involuntary-move-out 12, 15.0, 0; illinois-benefit-access-program 290, 15.2, 4.",
     "why": "13 Dec 2026: supervising session task ACQ-987 from Make's Search Console read of 9 Dec; last 7 days 14 qualified visitors, 2 from search, 0 inquiries. A page moving from the foot of page one into the top five gets several times the clicks; a new guide starts at nothing.",
     "plan": "Up to three pages a day in the order above (supervising session, 14 Dec 2026: it was one a day, and on 14 Dec from 02:18 to 04:00Z three sessions found nothing they were allowed to build; the pages do not confound each other, since each has its own baseline and its own 28 days; these pull requests count among the day's six fixes of BUILD WHAT YOU FIND), each as its own review pull request for the day's package: results-page comparison for the main query; title and meta description in the query's words with the answer; first two sentences of the short answer answer the query; up to three true inbound links from the highest-impression guides (Medicare guide first); every touched fact re-read at its source; an independent reader checks every changed sentence. Not: new guides, unsourced claims, changed figures, structured-data tricks, tour form, privacy page.",
-    "next_step": "At the 23 Dec Search Console read (expected about 15:30Z): position, impressions and clicks of illinois-assisted-living-involuntary-move-out and illinois-nursing-home-preadmission-screening against the 9 Dec baseline. From 24 Dec, page 5's title element is allowed (28-day rule).",
+    "next_step": "At the first Search Console read dated after 23 Dec 19:00Z: position, impressions, clicks of illinois-assisted-living-involuntary-move-out and illinois-nursing-home-preadmission-screening against the 9 Dec baseline; from 24 Dec page 5's title element is allowed (28-day rule).",
     "kill_when": "At the 4 Jan read no shipped page has gained three positions or doubled its clicks: stop and write what the results pages rewarded instead.",
     "id": "PJ30",
     "status": "waiting",
@@ -74686,10 +74695,16 @@
       "run": "cse_014eaiSaz9mkpktxfEA64RLN",
       "result": "23 Dec 12:2xZ: the step needs the 23 Dec Search Console read, and that read is not here yet. Newest rows: cloud.json scoreboard.search_console 2026-12-16T19:11Z (the same read this launch's payload carries, period to 13 Dec), and ops/research/gsc-2026-12-19-chrome.md and gsc-2026-12-20-chrome.md. Nothing dated 23 Dec. No position of either page was measured this session. The 9 Dec baseline comparison waits for the read that ACQ-1399 expects at about 15:30Z today.",
       "stage": "search"
+     },
+     {
+      "utc": "2026-12-23T15:46Z",
+      "run": "cse_014eaiSePUokr7LhxCtA9EbF",
+      "result": "23 Dec 2026 15:4xZ: no Search Console read dated after 19 Dec is on file (ops/cloud.json scoreboard.search_console newest read_utc 2026-12-19T15:31Z; the routine-fire payload of this session carries the 16 Dec read again, period to 13 Dec). Make's weekly read came on Wednesdays at about 19:10Z (2 Dec 20:11Z, 9 Dec 19:41Z, 16 Dec 19:11Z), so today's is expected after 19:00Z, not 15:30Z. Nothing to measure yet; no change made.",
+      "stage": "search"
      }
     ],
-    "not_before_utc": "2026-12-23T15:30Z",
-    "updated_utc": "2026-12-23T12:16Z"
+    "not_before_utc": "2026-12-23T20:00Z",
+    "updated_utc": "2026-12-23T15:46Z"
    },
    {
     "name": "Every answer becomes a place where families see us: one next step to warm answerers",
