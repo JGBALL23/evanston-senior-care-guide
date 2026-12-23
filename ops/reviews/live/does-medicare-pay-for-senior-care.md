@@ -632,3 +632,20 @@ Independent reader, branch claude/medicare-al-sections-first at d3a4f24, read in
 Corrections verified
 
 Reader: agent in cse_014eaiSePUokr7LhxCtA9EbF (both checks above).
+
+## Reader check 2026-12-23 (9e256b0)
+
+Independent reader, branch claude/medicare-al-sections-first at 9e256b0, read in /tmp/reader-does-medicare-pay-for-senior-care-3. The commit adds one paragraph (four sentences) under "Who pays for assisted living instead of Medicare?" and the source va_aa to the Sources list, in build-guides.py and _dist alike. quotecheck: 34 quotations, 34 found, 0 NEAR MATCH, 0 NOT FOUND; 4 short terms (0 not found); 26 cited pages, 0 unreadable. https://www.va.gov/pension/aid-attendance-housebound/ answers 200 today (page "Last updated: May 8, 2026"), read in full by this reader.
+
+- "A parent who is a veteran, or a veteran's surviving spouse, and who already gets a VA pension may add to that income: VA.gov says "VA Aid and Attendance or Housebound benefits provide monthly payments added to the amount of a monthly VA pension for qualified Veterans and survivors."" / VA.gov, "Aid and Attendance benefits and Housebound allowance" (lead): same words, character for character; "VA Aid and Attendance eligibility": "You may be eligible for this benefit if you get a VA pension and you meet at least 1 of these requirements." / Same scope: payer VA (federal), person the veteran or survivor who gets a VA pension; the guide narrows "survivors" to the surviving spouse, which is the parent the guide addresses, and states the VA-pension condition in the same sentence. No setting, state or year limit in the source.
+- "One way to qualify is needing "another person to help you perform daily activities, like bathing, feeding, and dressing"." / VA.gov, "VA Aid and Attendance eligibility": "At least 1 of these must be true: You need another person to help you perform daily activities, like bathing, feeding, and dressing, or ..." / Same scope: one of four alternative requirements ("One way" is accurate), on top of the VA pension condition stated in the sentence before. The requirement belongs to Aid and Attendance, not Housebound (which needs a permanent disability keeping one at home); the guide's "One way to qualify" for the benefits named is true, as this way qualifies for Aid and Attendance. Not a defect.
+- "VA.gov's page does not say how the money must be spent." / whole page read today: eligibility, "How do I get this benefit?", forms 21-2680 and 21-0779, mail address, decision time; no statement on how payments must be used, and no mention of assisted living / Holds today.
+- "See the guide to VA Aid and Attendance." / link /guides/va-aid-and-attendance-benefit/ / Exists on origin/main (_dist/guides/va-aid-and-attendance-benefit/index.html, "Does the VA Pay for Senior Care? Aid and Attendance, Explained").
+- Sources list: "VA.gov — Aid and Attendance and Housebound benefits" -> https://www.va.gov/pension/aid-attendance-housebound/ / 200 today / Correct page for both quotations.
+- Advice (e): the paragraph tells a family with a veteran parent (or surviving-spouse parent) already on a VA pension that Aid and Attendance can add monthly money that can go toward the assisted living bill, and sends them to the site's VA guide for how to apply and for parents without a pension; it names no figure or deadline. Right for the reader addressed. No figure added, so the "read on 5 December 2026" footer is not made wrong by this commit.
+
+Quotations checked: 2 (both FOUND). Claims scope-checked: 4. Scope defects: 0. Corrections required: 0.
+Reader: independent reader agent, 2026-12-23
+Corrections verified
+
+Reader: agent in cse_014eaiSePUokr7LhxCtA9EbF (9e256b0).
