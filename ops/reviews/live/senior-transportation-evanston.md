@@ -44,3 +44,117 @@ This is not a whole-page packet. The page still needs the whole-page review (key
 
 Corrections verified
 Reader: agent in cse_014eaiSeMXyKcw5MgptZZpz9
+
+## Whole-page review 2026-12-23 (key rereview:senior-transportation-evanston)
+
+Reader: an independent reader who did not write this text. Page as it stands at commit da5dd1a, branch claude/transport-ada-booking-line, cloned to /tmp/reader-senior-transportation-evanston. The branch contains origin/main (9a1335e0). No file in the repository was changed.
+
+Checker: quotecheck.py printed "42 quotations, 42 found, 0 NEAR MATCH, 0 NOT FOUND; 0 short terms; 9 cited pages, 0 unreadable". Item 38 differs only in spacing: the source has "deductible ," and "amount ." because of tooltip markup. The characters are the same, so it counts as FOUND. I downloaded all 9 cited sources myself (every one returned HTTP 200, cityofevanston.org included when fetched with a browser user agent) and read the sections behind each claim. For the Pace PDF ("Updated October 27, 2026", 29 numbered pages) I read pp. 1, 7, 9-10, 12-14.
+
+### Table
+
+| # | Guide's claim | Guide's scope | Source's scope (heading) | Result |
+|---|---|---|---|---|
+| Q1 | NITA: ADA paratransit is "a shared ride, advanced reservation, origin-to-destination transportation service for individuals who, because of their disability, are unable to use CTA or Pace fixed route transit service ..." | Region-wide ADA paratransit | NITA, "ADA Paratransit": riders with a disability across the NITA region | same |
+| Q2 | "Pace operates ADA Paratransit service for the entire NITA region." | NITA region | NITA, "ADA Paratransit" | same |
+| Q3 | "ADA Paratransit users must make a reservation the day before a trip." | All ADA riders | NITA, "ADA Paratransit". Pace p. 7 agrees: "Reservations must be made one day in advance." | same |
+| Q4 | Riders "should call the carrier listed in the service area where their trip will begin" | Certified riders | Pace, "Scheduling a Trip" (p. 7): "eligible customers" | same |
+| Q5 | Riders "can, at the same time, schedule their return trip, if needed." | Certified riders | Pace, "Scheduling a Trip" | same |
+| Q6 | Option 4 is "ADA, Tap or Rap Information" | 800-606-1282 line | Pace, "Paratransit Contact List" (p. 1) | same |
+| Q7 | For City of Chicago service, "reservations are accepted from 6 a.m. to 6 p.m., daily, including weekends and holidays." | Chicago service, tied in the same sentence | Pace, "Scheduling a Trip": "For City of Chicago service" | same |
+| Q8 | "Riders are responsible for arranging multiple trips if travel requires a transfer between Suburban and City of Chicago areas or between Suburban areas." | Trips between areas | Pace, "Scheduling a Trip" | same |
+| Q9 | "Please note only a one-way fare is required when connecting to another service area." | Transfers between service areas | Pace, "Paratransit Transfer Locations" (p. 14) | same |
+| Q10 | "Traditional ADA Paratransit service continues at $3.25 per ride and eligible riders may take as many ADA Paratransit trips as they wish." | ADA paratransit riders | NITA, "RAP and TAP / policies remain in place". Pace "Fares" (p. 12) agrees: "The fare for each ADA Paratransit ride is $3.25." | same |
+| Q11 | "ADA certified riders can continue to ride free on CTA, Metra, and Pace fixed routes." | ADA certified riders | NITA, same section, the same group | same |
+| Q12 | "Transportation to and from this appointment will be provided at no charge if requested." | First-time applicant's in-person interview | NITA, "For new, first-time ADA Paratransit applicants" | same |
+| Q13 | "All ADA Paratransit certification decisions are made within 21 days of the completion of the interview and assessment." | All decisions | NITA, printed under the recertification heading but worded "All ... decisions" | same |
+| Q14 | "All requests for an appeal must be in writing and should be mailed to" | Applicants appealing a NITA decision | NITA, "Appeal Process" | same |
+| Q15 | "Most Medicaid customers are required to enroll in a Managed Care Organization (MCO)." | Illinois Medicaid | HFS, "How do I know whether I am a Managed Care Customer?" | same |
+| Q16 | "Managed Care customers should contact the phone number on the back of their membership card to schedule transportation." | Illinois Medicaid MCO members, rides to appointments | HFS, "Who do I contact to get to and from my appointments?" | same |
+| Q17 | "Transdev does not schedule transportation but can provide a list of providers to contact." | Fee-for-service Medicaid, named as such in the sentence before | HFS, same heading: "Fee-for-Service customers, enrolled in Medicaid but not enrolled in a Managed Care Organization" | same |
+| Q18 | "If you need any additional help, email the HFS Non-Emergency Transportation at HFS.Transportation@illinois.gov." | Medicaid NEMT | HFS, "For more information" | same |
+| Q19 | "The Access Evanston Program is available to individuals residing in zip codes 60201 and 60202." | Evanston residents | City, "What is the Access Evanston Program? / Residency Requirement" | same |
+| Q20 | "The City of Evanston offers a choice of two special low-cost transportation options to Evanston seniors over the age of 65, and residents with disabilities over the age of 18 and are enrolled in the Access Evanston program." | Enrolled seniors and disabled adults | City, "Subsidized Transportation" | same |
+| Q21 | "Enrollment must be renewed on an annual basis. Participants will not be notified when their benefits are set to expire." | Access Evanston participants | City, "What is the Access Evanston Program?" | same |
+| Q22 | "Each one-way coupon purchased from the City of Evanston costs $5 to the rider." | Coupon riders | City, "Subsidized Taxicab Coupons / What are the costs?" | same |
+| Q23 | "There is an additional $1 fee for each additional passenger, paid directly to cab driver." | Coupon taxi rides | City, same | same |
+| Q24 | "Call CJE at 773-508-1300 the day before your trip to schedule ride. Rides may be scheduled beginning at 10 a.m. with completion of service by 3 p.m. Monday through Friday." | Coupon holders who need an accessible ride | City, "What companies can I use? / Need an accessible ride?" (coupon section) | same |
+| Q25 | "City will match the amount up to $125 for a total not to exceed $250/month." | Debit card, income below $17,500, one-person household | City, "Transportation Debit Card / What are the costs?", Group One | same |
+| Q26 | "For security reasons, transportation debit cards must be picked up in-person by the cardholder; debit cards will not be mailed." | Debit card holders | City, "Lost/stolen cards" | same |
+| Q27 | "All individuals 65 years old and over who are ineligible for the NITA Ride Free Program are eligible to receive a reduced fare permit." | 65+ not eligible for Ride Free | NITA fares, "Reduced Fare Permits / Senior Reduced Fare" | same |
+| Q28 | "Reduced Fare Permits do not auto-renew." | Reduced fare permit holders | NITA fares, "Renewing Reduced Fare Permits" | same |
+| Q29 | "Eligibility in the Illinois Department on Aging's Benefit Access Program (BAP) is required in order to be found eligible for the NITA Ride Free program." | Ride Free applicants | NITA fares, "Ride Free Permits" | same |
+| Q30 | "You must include your spouse's income if married and living together on December 31 of last year." | Married parent applying for BAP | IDoA FAQ, income-limit heading, NOTE | same |
+| Q31 | "You may file again beginning 90 days before your eligibility expires." | BAP enrollees | IDoA FAQ, "Expiration" | same |
+| Q32 | "Every other year, submit a completed Benefit Access Application." | Ride Free transit benefit | IDoA ride-free page, "How do I apply?" | same |
+| Q33 | "The Ride Free Transit benefit will be available to the transit district the following day you are approved." | Ride Free | IDoA ride-free page, "When can I use my benefit?" | same |
+| Q34 | Part B "covers ground ambulance transportation when traveling in any other vehicle could endanger your health" | Original Medicare (Part B) | Medicare.gov ambulance, "Description": Part B. Part B is Original Medicare's medical insurance; the page names no other payer. | same |
+| Q35 | "In some cases, Medicare may pay for medically necessary, non-emergency ambulance transportation if you have a written order ..." | Original Medicare | Ambulance page, "Coverage details" (Part B page) | same |
+| Q36 | "Under this demonstration, your ambulance company may send a request for prior authorization to Medicare before your fourth round trip in a 30-day period." | Original Medicare, scheduled non-emergency ambulance trips that meet the triggers | Ambulance page, "Coverage details": "You may now be affected by a Medicare demonstration program if: ... 3 or more round trips in a 10-day period or at least once a week for 3 weeks or more ... any ambulance company nationwide" | same |
+| Q37 | "If your prior authorization request isn't approved and you continue getting these services, Medicare will deny the claim and the ambulance company may bill you for all charges." | Same | Same | same |
+| Q38 | "After you meet the Part B deductible, you pay 20% of the Medicare-approved amount." | "When Original Medicare pays" | Ambulance page, "Costs" (Part B) | same |
+| Q39 | "You can choose to buy Medigap ... Or, you can use coverage from a current or former employer or union, or Medicaid (if you have it)." | "with Original Medicare" | Compare page, "Cost", Original Medicare column (the Medicare Advantage cell that follows reads "You can't buy Medigap") | same |
+| Q40 | "Plans must cover all medically necessary services that Original Medicare covers." | Medicare Advantage | Compare page, "Coverage", Medicare Advantage column | same |
+| Q41 | "Plans may have different out-of-pocket costs for certain services." | Medicare Advantage | Compare page, "Cost", Medicare Advantage column | same |
+| Q42 | "You may need to get approval (prior authorization) from your plan before it covers certain services or supplies." | Medicare Advantage | Compare page, "Coverage", Medicare Advantage column | same |
+| C1 | Service runs the same days and hours as fixed routes, only within 3/4 mile of a CTA or Pace bus route or a CTA train station | All ADA paratransit | NITA "ADA Paratransit"; Pace "Service Area" (p. 14) | same |
+| C2 | 800-554-7599 North Cook County; 866-926-9631 City of Chicago; "it names areas, not towns" | Pace ADA riders | Pace "Paratransit Contact List" (p. 1). The PDF never mentions Evanston. | same (accurate) |
+| C3 | 800-606-1282 available 24/7 | Pace ADA riders | Pace p. 1: "Pace Assistance Available 24/7 - 800-606-1282" | same |
+| C4 | Suburban reservations 6 a.m.-6 p.m. weekdays, 8 a.m.-5 p.m. weekends and holidays | Suburban service | Pace p. 7: "For Suburban service" | same |
+| C5 | Chicago to North Cook transfer points "include" Howard and Old Orchard; tell both carriers | Transfers between Chicago and North Cook | Pace pp. 14-15 "Chicago to North Cook County" (the list also names Rosemont, Park Ridge Metra, Golf Mill and Lutheran General) and step 1 | same |
+| C6 | Age alone does not qualify; NITA certifies riders by their ability to use fixed routes | Applicants | NITA "Paratransit Certification": "functional ability to use fixed route services" | same |
+| C7 | Apply on 312-663-HELP (4357), 8:00 a.m.-5:00 p.m., Mon-Fri | Applicants | NITA: "between 8:00 a.m. and 5:00 p.m., Monday through Friday". Pace p. 7 says 8:30; the guide follows the agency that runs certification. | same |
+| C8 | Screening call, mailed flyer, call back for an in-person interview, photo ID, physical assessment of about 30 minutes | First-time applicants | NITA "For new, first-time ADA Paratransit applicants" | same |
+| C9 | No decision in 21 days: service is provided until a decision; decision comes by letter | Applicants | NITA | same |
+| C10 | Unconditional, conditional or temporary eligibility | Certified riders | NITA "Types of Eligibility" | same |
+| C11 | Appeal address 175 W. Jackson Blvd., Suite 1550, Chicago, IL 60604 | Appellants | NITA "Appeal Process" | same |
+| C12 | Recertification is a 30-minute phone interview through the same number | Renewing riders | NITA recertification heading | same |
+| C13 | Fee-for-service: www.netspap.com or Transdev 877-725-0569 | FFS Medicaid, not in an MCO | HFS | same |
+| C14 | Enrollment packet and card; 1-855-828-4995 with RIN or live agent if the MCO is unknown | MCO members | HFS | same |
+| C15 | "The HFS page does not list which trips are covered" | Medicaid | HFS page as it reads today: it lists none | same (could-not-find holds) |
+| C16 | Transportation program listed for 65 and over or under 65 with a disability, subject to income | Access Evanston | City "Age Requirement / Individuals 65 and Over or Under 65 with a Disability" | same |
+| C17 | Coupons valid anywhere in Evanston, no stops on the way | Coupon riders | City: "anywhere in the City of Evanston, with no in-between stops" | same |
+| C18 | Below $17,500 (one-person household): 25 coupons a month; $17,501-$35,000: 15 | Coupon riders | City Groups One and Two (1-person household) | same |
+| C19 | Coupons sold at Levy Senior Center, 300 Dodge Ave., by mail, by phone on 847-448-8250 | Coupon riders | City "How do I purchase coupons?" | same |
+| C20 | Lost or stolen coupons are not replaced | Coupon riders | City "Lost/stolen coupons" | same |
+| C21 | Curb Mobility's wheelchair-accessible fleets can be paid with the debit card | Debit card | City "Need an accessible ride?" (debit card section) | same |
+| C22 | The debit card covers trips outside Evanston or other ground transport; the rider loads money and the City matches | Debit card | City "Transportation Debit Card / Overview" | same |
+| C23 | $17,501-$35,000: $75 loaded, $150 a month | Debit card, one-person household | City Group Two | same |
+| C24 | "The page gives no subsidy group for a one-person household with income above $35,000." | Debit card | City page lists Groups One and Two only | same (could-not-find holds) |
+| C25 | The City lists Pace paratransit ticket purchases among the uses | Debit card | City "What transportation services can be used?": "PACE paratransit ticket purchases.**" | same |
+| C26 | Bands are given only for one-person households, so a couple should ask Senior Services, 847-866-2919 or aging@cityofevanston.org | Couples | City page: bands are "1-person household" only; the contact line is on the page | same |
+| C27 | Apply in person at any community center, Levy included, with proof of age, residency, income (tax return, or a Social Security award letter if no return is filed) and disability if under 65 | Applicants | City "Where To Apply" / "Documentation Needed to Apply" | same |
+| C28 | A valid Medicare card also qualifies for a reduced fare permit | Medicare card holders | NITA fares "Medicare card holders" | same |
+| C29 | Fare Programs Portal, or 312-913-3110 for a paper application | Reduced fare applicants | NITA fares, "Reduced Fare Permits" | same |
+| C30 | BAP ride-free income limits $33,562 / $44,533 / $55,500 for households of 1/2/3 | Ride-free transit benefit | IDoA ride-free page and FAQ ("must be less than") | same |
+| C31 | 65 or older by 31 Dec of the current year, or 16+ and totally disabled before 1 Jan; lives in Illinois | BAP applicants | IDoA FAQ "Do I qualify?" | same |
+| C32 | A spouse in a nursing home: each spouse files a separate application | Married couples | IDoA FAQ: "If one or both of you resided in a nursing home, you should each complete a separate Benefit Access Application." | same |
+| C33 | BAP eligibility lasts two years | BAP | IDoA FAQ "Expiration" | same |
+| C34 | Once eligible, complete NITA's Ride Free application; Senior HelpLine 1-800-252-8966 | Ride Free | NITA fares "How to apply for a Ride Free Permit"; IDoA header | same |
+| C35 | Ambulance page gives Original Medicare (Part B) rules: hospital, CAH, REH, SNF, nearest appropriate facility | Original Medicare | Ambulance page "Description" and "Costs" | same |
+| C36 | ESRD dialysis example | Original Medicare | Ambulance page "Coverage details" | same |
+| C37 | Demonstration triggers: 3+ round trips in 10 days, or weekly for 3+ weeks | Original Medicare | Ambulance page "Coverage details" | same |
+| C38 | Either the parent or the ambulance company may ask for prior authorization | Same | Same: "Either you or your ambulance company may request prior authorization" | same |
+| C39 | ABN under Original Medicare for a non-emergency trip Medicare may not pay for | Original Medicare | Ambulance page; the page's own ABN definition reads "In Original Medicare, a notice ..." | same |
+| C40 | For Medicare Advantage the ambulance page "does not say"; call the plan before booking | MA members | Ambulance page mentions no MA rule (checked in the raw HTML) | same (could-not-find holds) |
+| C41 | Short answer: five places to look, each with its scope named (NITA-certified; Medicaid MCO vs fee-for-service; enrolled Access Evanston residents; 65+ reduced fare and BAP ride free; Original Medicare with a written order, MA sets its own costs) | Summary | Matches the body and the sources above | same |
+| C42 | "Every figure on this page was read from the source listed above on 23 December 2026." / "Last reviewed 23 December 2026." | Whole page | I re-read every figure today, 23 Dec 2026, and all of them match | same |
+
+Links (rule d): all 9 external source links return HTTP 200 today. The internal links are /, /guides/, /sourcing/, /#assessment, /guides/illinois-benefit-access-program/, /guides/home-care-or-assisted-living-illinois/, /guides/independent-living-evanston/, /guides/parent-living-alone-lonely-illinois/, /guides/illinois-parent-unsafe-driving-family-report/ and /guides/northbrook-who-to-call/. Every one exists in origin/main's _dist, and the #assessment anchor is present on main's home page. The related-guide teaser text (Secretary of State review since July 2026, renewal at 79/81/87) belongs to other guides and was not checked here.
+
+Advice (rule e): each instruction names the right party for its reader. Certification goes to NITA on 312-663-HELP. Bookings go to the carrier where the trip begins, with the North Cook number and the Chicago number for a return trip. Medicaid rides go to the MCO card number, or to Transdev for fee-for-service, with the plain warning that Transdev does not book rides. Access Evanston coupons are bought through Levy, and couples are told to ask Senior Services. Ride Free goes through BAP first. Under Original Medicare a written order is needed and the 20% applies; under Medicare Advantage the family calls the plan. Costs ($3.25, $5 plus $1, the matches, 20%) and timing (day before, 21 days, annual Access Evanston renewal with no notice, 90-day BAP refiling) are right for the readers they address. The guide does not say in its own words that Evanston is served by the North Cook County carrier, and its sources do not say so either. It sends a reader who is unsure to the 24/7 line. This is not a defect.
+
+### Required corrections
+
+None. Every quotation is FOUND character for character. No figure, date or could-not-find sentence differs from its source today, and no claim is used outside its source's scope.
+
+### Recommended additions (not defects; apply as Improve, verify in a later session)
+
+1. A family member riding along on Pace ADA paratransit. The guide covers the $1 extra taxi passenger but not paratransit companions. Pace, "Personal Care Attendant (PCA) and Companion Policies" (pp. 10-11): "One PCA can ride with an ADA-eligible customer if the customer has been certified by NITA to ride with a PCA. The PCA is not charged a fare." / "A customer also may ride with one companion, such as a friend or family member." / "Customers traveling with a PCA and/or companion must reserve space for them when calling to schedule their own ride." / "Each companion is required to pay the same cash fare as the ADA Paratransit eligible customer." Scope: NITA-certified Pace ADA riders and the person riding with them.
+2. Cancelling a Pace trip. Pace, "Canceling or Changing a Trip Reservation" (p. 9): "Customers must cancel their trip at least 2 hours before the scheduled pick-up time to avoid the trip being classified as a late-canceled trip." Scope: all Pace ADA riders. The same pages also say: "An exact fare is required; drivers cannot make change." (p. 9, "Pick-up and Drop-off Procedures"; p. 12, "Fares").
+3. Activating the Access Evanston debit card. City, "Transportation Debit Card / What are the costs?": "Although there is no fee associated with the card, program users will need to load at least $5 of their own money on the card at the time they pick it up in order to activate the card." Scope: Access Evanston debit card enrollees.
+4. Renewing a NITA Ride Free permit (the guide covers BAP renewal but not the permit itself). NITA fares, "How to renew Ride Free Permits": "Approximately two months before your permit's expiration date, you will receive a renewal notice in the mail with a renewal application on the back side of the notice." Scope: NITA Ride Free permit holders.
+
+Quotations checked: 42. Claims scope-checked: 84. Scope defects: 0. Corrections required: 0.
+Verdict: publish-ready
+Reader: agent in cse_014eaiSeMXyKcw5MgptZZpz9
