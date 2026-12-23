@@ -559,21 +559,6 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
-  },
-  {
-   "id": "ACQ-1554",
-   "task": "Review winnetka-who-to-call under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:winnetka-who-to-call",
-   "priority": 1,
-   "evidence": "build commit 6ff39f8 on branch claude/town-winnetka (play TOWN-PAGES)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/winnetka-who-to-call.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-23T01:08Z"
   }
  ],
  "completed": [
@@ -40619,6 +40604,56 @@
    },
    "done_utc": "2026-12-23T00:57Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1554",
+   "task": "Review winnetka-who-to-call under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:winnetka-who-to-call",
+   "priority": 1,
+   "evidence": "build commit 6ff39f8 on branch claude/town-winnetka (play TOWN-PAGES)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/winnetka-who-to-call.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-23T01:08Z",
+   "result": "Independent reader (fresh agent) reviewed winnetka-who-to-call at 6ff39f8 on claude/town-winnetka: 28 quotations FOUND, 51 claims scope-checked, 1 scope defect (respite adult day is for people living with memory loss), 5 recommended additions (ETS wheelchair/occasional limits, CCP adult day, no assisted-living line on the abuse page, liquid medication to pharmacy, name the Water and Electric Department). Verdict: publish-ready after corrections. All applied in one commit ceb2b08; verify task queued.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/winnetka-who-to-call.md"
+   },
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "done_utc": "2026-12-23T01:13Z",
+   "minutes": 6
+  },
+  {
+   "id": "ACQ-1555",
+   "task": "Verify the corrections to winnetka-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:winnetka-who-to-call:ceb2b08",
+   "priority": 1,
+   "evidence": "commit ceb2b08 on branch claude/town-winnetka; packet ops/reviews/winnetka-who-to-call.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-23T01:13Z",
+   "result": "Second independent reader (fresh agent) checked the six sentences commit ceb2b08 changed in winnetka-who-to-call: all six same scope as their sources, 32/32 quotations FOUND, no new links. Corrections verified (packet line added). Review PR #471 opened against main from claude/town-winnetka for the next package cut.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/winnetka-who-to-call.md; PR #471"
+   },
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "done_utc": "2026-12-23T01:16Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -40629,7 +40664,7 @@
   "picked": "ACQ-1543 done, ACQ-1544 done, ACQ-1542 done, ACQ-1545 done, ACQ-1546 done, ACQ-1547 done, ACQ-1548 done, ACQ-1549 done, ACQ-1550 done, ACQ-1551 done, ACQ-1552 done, ACQ-1553 done",
   "why": "Worked: review PRs #468 (caregiver short answer), #469 (Elderwerks re-cut) and #470 (estate-recovery accuracy fix), 7 live audits, all reader-verified; stopped: context-full; resume: next session continues"
  },
- "last_verified_action": "ACQ-1553 done 2026-12-23T00:57Z: First live accuracy audit of elderly-parent-scammed-illinois on main d35d50f: quotecheck 15/15 FOUND; Department on Aging fraud, APS and abuse-reporting pages …",
+ "last_verified_action": "ACQ-1555 done 2026-12-23T01:16Z: Second independent reader (fresh agent) checked the six sentences commit ceb2b08 changed in winnetka-who-to-call: all six same scope as their sources, 32/32 qu…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -41704,13 +41739,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSciTkjo8HcNsc3RXAZ",
-   "utc": "2026-12-23T01:08Z",
+   "utc": "2026-12-23T01:16Z",
    "since_utc": "2026-12-23T00:59Z",
    "stock_ready_start": 93,
-   "current": {
-    "what": "ACQ-1554",
-    "since_utc": "2026-12-23T01:08Z"
-   }
+   "productive_min": 9,
+   "deliverables": [
+    "review_packet:ops/reviews/winnetka-who-to-call.md",
+    "verification:ops/reviews/winnetka-who-to-call.md; PR #471"
+   ],
+   "time_s": {
+    "tasks": 1048
+   },
+   "mark_utc": "2026-12-23T01:16:28Z"
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
@@ -52744,9 +52784,10 @@
      427,
      465,
      466,
-     468
+     468,
+     471
     ],
-    "owner_open": 9,
+    "owner_open": 10,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-23T00:47Z",
     "last_plan_result": "Payload queries (16 Nov-13 Dec) with 5+ impressions checked against main's 141 slugs and drafts: each has an answering page (Medicare and assisted living, FIDE-SNP, Benefit Access, POA, advance directive, LTC ombudsman, bed hold, responsible party, VA caregiver, home-delivered meals, dentures, inco…",
