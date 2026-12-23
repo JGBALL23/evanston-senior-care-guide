@@ -29647,21 +29647,25 @@ GUIDES = [
         "title": "Caregiver Support Groups and Memory Caf&eacute;s Near Evanston, IL",
         "h1": "Caregiver support groups and memory caf&eacute;s in and near Evanston",
         "desc": ("Caregiver support in Evanston: the Alzheimer&rsquo;s "
-                 "Association&rsquo;s monthly group at the Main Library, two "
-                 "memory caf&eacute;s and the 24/7 Helpline."),
+                 "Association&rsquo;s monthly group at the Main Library "
+                 "(call first), two memory caf&eacute;s and the 24/7 Helpline."),
         "intent": "local / caregiver support",
-        "answer": ("<strong>In Evanston, a caregiver support group run by the "
-                   "Alzheimer&rsquo;s Association meets at the Main Library, 1703 "
-                   "Orrington Ave, on the third Tuesday of every month from 6:30 "
-                   "p.m.; it is free, and registration is preferred but not "
-                   "required.</strong> The Evanston Public Library&rsquo;s Virtual "
+        "answer": ("<strong>In Evanston, the Alzheimer&rsquo;s Association lists "
+                   "a caregiver support group at the Main Library, 1703 Orrington "
+                   "Ave, on the third Tuesday of every month from 6:30 p.m.; it is "
+                   "free, and registration is preferred but not required. Confirm "
+                   "the date, and whether it meets in person, on the "
+                   "Association&rsquo;s free Helpline, 800-272-3900, before a "
+                   "first visit: on 22 December 2026 the listing showed only one "
+                   "date, Tuesday, 20 April 2027, and the City says caregiver "
+                   "support groups are held virtually until further "
+                   "notice.</strong> The Evanston Public Library&rsquo;s Virtual "
                    "Memory Caf&eacute; meets online on Thursdays from 2:00 to 3:00 "
                    "p.m., for people with memory changes and their care partners "
                    "together, and the City of Evanston lists an in-person memory "
                    "caf&eacute;, OAsis, at the Robert Crown Community Center on "
-                   "the third Saturday of each month. For help at any hour, the "
-                   "Alzheimer&rsquo;s Association&rsquo;s free Helpline is "
-                   "800-272-3900, day or night."),
+                   "the third Saturday of each month. The Helpline answers at any "
+                   "hour, day or night."),
         "sources": srcs("alz_finder_epl_group", "epl_memory_cafe", "evanston_dementia",
                         "alz_helpline", "mesulam_groups", "idoa_caregiver",
                         "idoa_support_caregivers"),
