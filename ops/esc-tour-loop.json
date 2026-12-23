@@ -534,6 +534,24 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
+  },
+  {
+   "id": "ACQ-1582",
+   "task": "RECOMMENDED ADDITION from ops/reviews/live/local-record-links.md: on live guide illinois-assisted-living-involuntary-move-out, one sourced sentence naming Illinois' Supportive Living Program as the Medicaid route for a parent moved out for nonpayment or on Medicaid, linking /guides/illinois-supportive-living-program/. Read the claim on an official source the same day (HFS SLP pages). Add it to open PR #477 as one commit, then have one independent reader verify it.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "addition:local-record-links:slp-move-out",
+   "priority": 2,
+   "evidence": "Reader packet ops/reviews/live/local-record-links.md, 23 Dec 2026 (Recommended additions)",
+   "expected_tour_acquisition_value": "a family facing a move-out for money learns the Medicaid-paid assisted living route before choosing a nursing home",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "commit on claude/local-record-links with the sentence sourced the same day, checks pass, reader verification recorded in the packet",
+   "status": "ready",
+   "found_utc": "2026-12-23T19:43Z"
   }
  ],
  "completed": [
@@ -41354,6 +41372,54 @@
    },
    "done_utc": "2026-12-23T16:58Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1580",
+   "task": "LOCAL RECORD LINKS ON THE MUST-MOVE GUIDES (live-page improvement, review PR against main). Six live guides whose reader must choose a new place (parent-nursing-home-assisted-living-closing-illinois, illinois-assisted-living-involuntary-move-out, parent-wants-to-leave-assisted-living-illinois, assisted-living-money-runs-out-illinois, illinois-assisted-living-rate-increase, assisted-living-move-in-specials-illinois) link to none of the site's own Evanston record pages (licensed-assisted-living-evanston-idph-list, nursing-homes-evanston, memory-care-evanston). Add one true sentence per guide, inside the section where the family starts comparing places, linking to the record page(s) that fit that guide's setting. No figure, rule, form, assessment, bridge or Westminster Place text changes.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "conversion:local-record-links-must-move-guides",
+   "evidence": "Make Search Console read of 23 Dec 2026 (ops/research/gsc-2026-12-23-make.md): these six pages hold 7 of the 36 clicks of 23 Nov to 20 Dec at positions 4.1 to 26.9 (closing 29 imp/2 clicks/4.1; rate-increase 10/1/4.5; move-in-specials 12/1/7.1; wants-to-leave 20/1/23.6; money-runs-out 40/1/26.9; involuntary-move-out 19/0/11.3); the local record pages sit at 48.9 (licensed list) and below. Lab walk of 23 Dec 19:3xZ (Playwright, 390 and 1280 px): the guides offer only the assessment; grep of main _dist: 0 links from these six to the three record pages.",
+   "expected_tour_acquisition_value": "the only search visitors who must pick a new place now get one step from the guide's Evanston record pages, which lead to the tour path; also internal links to local pages that rank at 49 to 80",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main from claude/local-record-links with one sentence per guide, test.js, check-guides.js, check-mobile-nav.py and the build pass; every changed sentence checked by an independent reader agent",
+   "score": 4.5,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-23T19:33Z",
+   "result": "Review PR #477 (claude/local-record-links, df2332a, from main 9a1335e) adds one sentence each to five live must-move guides (closing, involuntary move-out, wants to leave, money runs out, move-in specials). Each sentence links to the Evanston record pages: licensed AL list, memory care, nursing homes. rate-increase was left out because its reader is disputing a charge, not moving. These five hold 5 of 36 clicks in the 23 Dec read (23 Nov to 20 Dec) and had 0 links to the local record pages. Checks: build 146 URLs; test.js 838/838; check-guides 11360/11360; citations 15 dead (403 bot refusals, pre-existing, none added); mobile-nav SKIPPED. Independent reader (ACQ-1581): 0 defects, publish-ready. Measure: clicks from these five to the record pages cannot be seen per link; read the record pages' impressions and the visits to them at the Search Console read nearest 20 Jan 2027.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#477"
+   },
+   "lesson": "The decision-stage statewide guides that earn clicks lacked any path to the local pages; check internal links from pages that rank before building new ones.",
+   "done_utc": "2026-12-23T19:43Z"
+  },
+  {
+   "id": "ACQ-1581",
+   "task": "Verify the sentences commit df2332a on claude/local-record-links changed in five live guides (local record links, ACQ-1580)",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "verify-live:local-record-links:df2332a",
+   "priority": 1,
+   "evidence": "commit df2332a on branch claude/local-record-links (ACQ-1580)",
+   "expected_tour_acquisition_value": "quality gate before the review PR enters the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against the page it links to; packet ops/reviews/live/local-record-links.md ends 'Corrections verified' or 'Reopened: ...'",
+   "status": "done",
+   "found_utc": "2026-12-23T19:40Z",
+   "result": "Independent reader agent (fresh context, this session) checked df2332a on claude/local-record-links: quotecheck on all five pages found 98 of 98 quotations, none inside a changed sentence. 11 link claims were scope-checked against main: the three target pages exist, are in the sitemap and are indexable, and the link wording matches each page. 0 scope defects, 0 corrections. One recommended addition, not applied: the Supportive Living Program on illinois-assisted-living-involuntary-move-out, queued as its own task. Packet: ops/reviews/live/local-record-links.md. Verdict: publish-ready.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/local-record-links.md"
+   },
+   "done_utc": "2026-12-23T19:43Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -41364,7 +41430,7 @@
   "picked": "none",
   "why": "Worked: channels lab look (local decision-search results: all non-commercial keepers already on record), no new task; stopped: no-worthwhile-work; resume: Search Console read after 19 Dec or an owner answer"
  },
- "last_verified_action": "ACQ-1579 done 2026-12-23T16:58Z: An independent reader (a fresh agent) checked the six sentences commit 9641c2c added: companions pay the same fare, an attendant rides free only with NITA cert…",
+ "last_verified_action": "ACQ-1581 done 2026-12-23T19:43Z: Independent reader agent (fresh context, this session) checked df2332a on claude/local-record-links: quotecheck on all five pages found 98 of 98 quotations, no…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42441,22 +42507,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdJTQyP4ML2mpQqJKf",
-   "utc": "2026-12-23T19:30Z",
+   "utc": "2026-12-23T19:43Z",
    "since_utc": "2026-12-23T19:27Z",
    "stock_ready_start": 33,
-   "productive_min": 3,
+   "productive_min": 7,
    "deliverables": [
-    "project:PJ30 search"
+    "project:PJ30 search",
+    "pr:#477",
+    "verification:ops/reviews/live/local-record-links.md"
    ],
    "time_s": {
     "projects": 177,
-    "planning": 53
+    "planning": 53,
+    "tasks": 771
    },
-   "mark_utc": "2026-12-23T19:30:50Z",
-   "current": {
-    "what": "plan:build",
-    "since_utc": "2026-12-23T19:30Z"
-   }
+   "mark_utc": "2026-12-23T19:43:41Z"
   },
   "monitor": {
    "last_utc": "2026-12-23T08:28Z"
@@ -53929,8 +53994,10 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 3,
+    "open_prs": [
+     477
+    ],
+    "owner_open": 4,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-22T22:42Z",
     "last_plan_result": "22 Dec 22:5xZ: outcomes 28d unchanged since 00:57Z pass (98 qualified, 6 tour-form views, 5 assessment starts, 0 inquiries; monitor 20:43Z); form and assessment held by owner's 16 Dec word until 25 genuine views; source tag waits on line C (ACQ-1009); #307 held for owner. No defect, no candidate.",
