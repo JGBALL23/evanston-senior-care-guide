@@ -42667,9 +42667,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbRbyFhpt4PNGoLpH1",
-   "utc": "2026-12-23T23:12Z",
+   "utc": "2026-12-23T23:13Z",
    "since_utc": "2026-12-23T23:12Z",
-   "stock_ready_start": 33
+   "stock_ready_start": 33,
+   "current": {
+    "what": "plan:conversion",
+    "since_utc": "2026-12-23T23:13Z"
+   },
+   "time_s": {
+    "planning": 107
+   },
+   "mark_utc": "2026-12-23T23:13:47Z"
   },
   "monitor": {
    "last_utc": "2026-12-23T20:15Z"
@@ -54185,9 +54193,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-23T20:20Z",
-    "last_plan_result": "23 Dec 20:2xZ: every query of 3+ impressions in the 23 Dec read checked against guide slugs on main and drafts and DEMAND.md: memory care accepting Medicaid (pay-for-memory-care), Medicaid penalty period (look-back), dental, incontinence, stair lift, cameras, bed hold, VA caregiver, home-delivered …",
-    "last_plan_run": "cse_014eaiSdLkp95c4j5H4dvifW"
+    "last_planned_utc": "2026-12-23T23:13Z",
+    "last_plan_result": "23 Dec 23:2xZ: GSC read of 23 Dec (to 20 Dec) queries against main's sitemap (146 URLs) and drafts DEMAND.md (1 open: dialysis). Only uncovered family question: 'assisted living responsible party' (13 impr, pos 31.5) and 'care home terms and conditions' (6, pos 92); already weighed and declined ear…",
+    "last_plan_run": "cse_014eaiSbRbyFhpt4PNGoLpH1"
    },
    {
     "id": "search",
@@ -54249,9 +54257,9 @@
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-22T22:42Z",
-    "last_plan_result": "22 Dec 22:5xZ: outcomes 28d unchanged since 00:57Z pass (98 qualified, 6 tour-form views, 5 assessment starts, 0 inquiries; monitor 20:43Z); form and assessment held by owner's 16 Dec word until 25 genuine views; source tag waits on line C (ACQ-1009); #307 held for owner. No defect, no candidate.",
-    "last_plan_run": "cse_014eaiSbmN6uisos1WvSgfhf",
+    "last_planned_utc": "2026-12-23T23:13Z",
+    "last_plan_result": "23 Dec 23:2xZ: 28-day scoreboard 93 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries; no defect reported; owner's 16 Dec rule holds the form and assessment until 25 genuine form views; PR #477 (conversion) is already open; line C (arrival channel on form views) waits for him.…",
+    "last_plan_run": "cse_014eaiSbRbyFhpt4PNGoLpH1",
     "evidence_before_1218": "Genuine visitors measured at each step (cloud.json metrics and scoreboard). A conversion change waits for 30 genuine visitors at that step; tracking fixes are the exception."
    },
    {
@@ -54745,6 +54753,8 @@
    }
   ],
   "log": [
+   "2026-12-23T23:13Z conversion +0: 23 Dec 23:2xZ: 28-day scoreboard 93 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries; no defect reported; owner's 16 Dec rule holds the …",
+   "2026-12-23T23:13Z demand +0: 23 Dec 23:2xZ: GSC read of 23 Dec (to 20 Dec) queries against main's sitemap (146 URLs) and drafts DEMAND.md (1 open: dialysis). Only uncovered family question…",
    "2026-12-23T22:13Z distribution +0: 23 Dec 22:2xZ: no new distribution evidence since the 21:44Z pass: town-group posts stocked to 5 Jan (FB-LINK-POSTS exhausted-market), hol-rp-1223 pending admi…",
    "2026-12-23T22:13Z partnerships +0: 23 Dec 22:2xZ: inbox since the 21:44Z pass read (metadata and first lines only): three organisation answers to today's round, one a no (congregation, closed fo…",
    "2026-12-23T21:44Z build +0: Uncovered queries in the 23 Dec read are statewide (advance directive form, estate POA, FIDE-SNP, BAP) and each has a live guide already; SEARCH-STATEWIDE is a…",
@@ -54782,9 +54792,7 @@
    "2026-12-22T22:15Z build +0: 22 Dec 22:14Z: candidates read: next town page (TOWN-PAGES) - Glencoe/Winnetka/Kenilworth sources still walled (newtriertownship.com, villageofglencoe.org 403 …",
    "2026-12-22T22:15Z technical +0: 22 Dec 22:13Z: crawl of the live site: 143 sitemap URLs all 200, 19 further internal links/assets all 200; on a clone of main check-guides.js 11125/11125, test…",
    "2026-12-22T21:42Z search +0: 22 Dec 21:5xZ: fire payload again carries the 16 Dec Search Console read (16 Nov-13 Dec), older than the 19 Dec read on file; no new query or page data; #463/#…",
-   "2026-12-22T21:42Z distribution +0: 22 Dec 21:5xZ: checked for new evidence since the 21:16Z pass: Gmail inbox newest inbound 18:22Z (already counted), no tour request; main unchanged since the 1…",
-   "2026-12-22T21:16Z partnerships +0: 22 Dec 21:2xZ: since the 20:46Z pass no new organisation reply (newest inbound 18:22Z, holds a prepared step); one bounce at 18:20Z already in the record; #466…",
-   "2026-12-22T21:16Z distribution +0: 22 Dec 21:2xZ: new evidence since the 20:46Z pass checked: Gmail inbox newest inbound 18:22Z (already counted by the 20:43Z monitor), no tour request; no new S…"
+   "2026-12-22T21:42Z distribution +0: 22 Dec 21:5xZ: checked for new evidence since the 21:16Z pass: Gmail inbox newest inbound 18:22Z (already counted), no tour request; main unchanged since the 1…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
