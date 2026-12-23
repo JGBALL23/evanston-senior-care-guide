@@ -40526,6 +40526,32 @@
    },
    "done_utc": "2026-12-23T00:55Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1551",
+   "task": "Accuracy audit of the live guide parent-dental-dentures-medicare-medicaid-illinois (32 impressions, position 34.4 in the 16 Dec payload; no live audit on file)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:parent-dental-dentures-medicare-medicaid-illinois:20261223",
+   "priority": 2,
+   "evidence": "Search Console read in the 22 Dec fire payload: /guides/parent-dental-dentures-medicare-medicaid-illinois/ 32 impressions, position 34.4; queries 'does medicaid cover dentures in illinois' (7), 'does medicaid cover dental in illinois' (6); no packet under ops/reviews/live/.",
+   "expected_tour_acquisition_value": "A Medicaid and Medicare dental rule families act on stays correct.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet ops/reviews/live/parent-dental-dentures-medicare-medicaid-illinois.md with 'Verdict: holds' or each correction with its source sentence",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-23T00:55Z",
+   "result": "First live accuracy audit of parent-dental-dentures-medicare-medicaid-illinois on main d35d50f: quotecheck 9/9 FOUND, 7 cited pages read; Medicare.gov dental page (20% Part B, Part A deductible $1,736/2026 and $1,776/2027), HFS adult dental pages and the covered-services chart (adult exam and cleaning yearly, complete dentures with prior approval, partials and bridges children only) and DentaQuest 1-888-286-2447 re-read 23 Dec: same scope. Verdict: holds.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/parent-dental-dentures-medicare-medicaid-illinois.md"
+   },
+   "done_utc": "2026-12-23T00:55Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -40536,7 +40562,7 @@
   "picked": "none",
   "why": "Worked: seekers lab look (news 19-23 Dec, empty); stopped: no-worthwhile-work; resume: 23 Dec 12:00Z window, #465-#467 live, new Search Console read"
  },
- "last_verified_action": "ACQ-1550 done 2026-12-23T00:55Z: Accuracy audit of illinois-medicaid-look-back-period on main d35d50f: quotecheck 20/20 FOUND, 4 cited pages read; HFS 3191 (60 months since 1 Jan 2012, penalty…",
+ "last_verified_action": "ACQ-1551 done 2026-12-23T00:55Z: First live accuracy audit of parent-dental-dentures-medicare-medicaid-illinois on main d35d50f: quotecheck 9/9 FOUND, 7 cited pages read; Medicare.gov dental p…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -41614,7 +41640,7 @@
    "utc": "2026-12-23T00:55Z",
    "since_utc": "2026-12-23T00:27Z",
    "stock_ready_start": 93,
-   "productive_min": 6,
+   "productive_min": 7,
    "deliverables": [
     "verification:ops/reviews/live/caregiver-support-groups-evanston.md",
     "pr:#468",
@@ -41624,14 +41650,15 @@
     "audit:ops/reviews/live/illinois-medicaid-estate-recovery.md",
     "audit:ops/reviews/live/medicare-home-health-care.md",
     "verification:#470",
-    "audit:ops/reviews/live/illinois-medicaid-look-back-period.md"
+    "audit:ops/reviews/live/illinois-medicaid-look-back-period.md",
+    "audit:ops/reviews/live/parent-dental-dentures-medicare-medicaid-illinois.md"
    ],
    "time_s": {
-    "tasks": 1460,
+    "tasks": 1514,
     "planning": 133,
     "lab: nothing found": 89
    },
-   "mark_utc": "2026-12-23T00:55:02Z"
+   "mark_utc": "2026-12-23T00:55:56Z"
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
