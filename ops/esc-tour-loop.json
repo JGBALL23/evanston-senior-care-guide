@@ -389,16 +389,17 @@
     "read_when": "The Search Console reads nearest 16 Jan 2027 and 13 Feb 2027.",
     "stop_rule": "CONTINUE with the same two pages for Skokie, Wilmette and Glenview if either search reaches page one or a host links the page. STOP adding pages of this kind if by 13 Feb neither search has moved and no host links; the two pages stay."
    },
-   "status": "ready",
+   "status": "waiting_on_data",
    "found_utc": "2026-12-19T18:32Z",
-   "not_before_utc": "2026-12-23T15:30Z",
-   "waiting_for": "(b) built and reviewed: review PR #464 (new page caregiver-support-groups-evanston; packet publish-ready after corrections, corrections verified 22 Dec). Next: once #464 is merged and live, (c) prepare verify-our-line emails for the hosts' published general addresses (Evanston Public Library, the City's memory cafe address, the Alzheimer's Association Illinois Chapter), dated the weekday after it is live, after pool-check. (a) unchanged: measure first (Search Console reads near 16 Jan and 13 Feb 2027).",
+   "not_before_utc": "2027-01-16T15:00Z",
+   "waiting_for": "(a) and the page measure: the Search Console read nearest 16 Jan 2027 (positions for 'respite care evanston il', 'caregiver support evanston'; clicks to /guides/caregiver-support-groups-evanston/ and /guides/evanston-respite-care/).",
    "note": "21 Dec 14:0xZ: ops/research/caregiver-support-evanston-2026-12-19.md unchanged since 19 Dec (the supervising session has not added the browser reads of the North Shore Senior Center and library pages); (b) still waits on them.",
    "note_1220": "20 Dec 14:58Z (cse_014eaiSbY3AmWM27YM65A4SH): recheck reached; the data is still missing. nssc.org caregiver page answers this session 403 (Cloudflare block page); evanston.libnet.info events redirects to google.com. The research file has no supervising-session reads added since 19 Dec. Postponed 24 h (first postponement).",
    "note_1222": "22 Dec 14:4xZ (cse_014eaiSbG4joHG1iC5n5GRka): new evidence found, not a postponement for missing data; next session builds (b).",
    "note_1222b": "22 Dec 19:32Z (supervising session): set ready. The only thing that dated (b) to 23 Dec was the daily page limit, which the owner removed today. (a) is unchanged: measure first.",
    "note_1222c": "22 Dec cse_014eaiScMnZ2KEmk83YatmhA: built (b) on claude/caregiver-groups-evanston (edeee5c), reader review (ACQ-1528) found 2 scope defects and 1 wording fault, all fixed with 4 additions in 8339183, verified (ACQ-1530); PR #464 opened. The library's own calendar listed no upcoming date for the Association's group; the Association's finder shows 20 April 2027 only, so the page tells readers to confirm with the Helpline.",
-   "note_1223": "23 Dec 15:3xZ (cse_014eaiSePUokr7LhxCtA9EbF): recheck: PR #464 merged 23 Dec 00:17Z, /guides/caregiver-support-groups-evanston/ answers 200 live. Ready for (c): prepare verify-our-line texts for the operator, dated 24 Dec."
+   "note_1223": "23 Dec 15:3xZ (cse_014eaiSePUokr7LhxCtA9EbF): recheck: PR #464 merged 23 Dec 00:17Z, /guides/caregiver-support-groups-evanston/ answers 200 live. Ready for (c): prepare verify-our-line texts for the operator, dated 24 Dec.",
+   "note_1223c": "23 Dec 2026 (cse_014eaiSePUokr7LhxCtA9EbF): (c) verdicts, no email prepared. Evanston Public Library: epl.org/contact-us/ read today shows no published email, only a form (a form is the owner's hands; low value for one line, not put in the package). Alzheimer's Association: its route is the alz.org contact form (read 7 Dec per ops/proposals/verify-named-orgs-batch2-2026-12.md) and the Helpline phone; WATCH, reopen if a chapter email is published. City of Evanston memory café address (evanstonmemorycafe@cityofevanston.org, printed on the library listing): same Senior Services office already written 18 Nov and followed up 3 Dec without answer; em-1207vo is on hold under the one-follow-up rule, so a third unsolicited email is not prepared; reopen on any reply from that office. (b) live since 23 Dec 00:17Z (PR #464)."
   },
   {
    "id": "ACQ-1401",
@@ -42226,13 +42227,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSePUokr7LhxCtA9EbF",
-   "utc": "2026-12-23T15:27Z",
+   "utc": "2026-12-23T15:37Z",
    "since_utc": "2026-12-23T15:27Z",
    "stock_ready_start": 94,
    "time_s": {
-    "tasks": 37
+    "tasks": 620
    },
-   "mark_utc": "2026-12-23T15:27:37Z"
+   "mark_utc": "2026-12-23T15:37:20Z",
+   "current": {
+    "what": "ACQ-1399",
+    "since_utc": "2026-12-23T15:37Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-23T08:28Z"
