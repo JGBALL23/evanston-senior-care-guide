@@ -534,21 +534,6 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
-  },
-  {
-   "id": "ACQ-1579",
-   "task": "Verify the sentences commit 9641c2c on branch claude/transport-ada-booking-line changed in senior-transportation-evanston (the whole-page review's four additions)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify-live:senior-transportation-evanston:9641c2c",
-   "priority": 1,
-   "evidence": "ACQ-1574 commit 9641c2c, 23 Dec 2026",
-   "expected_tour_acquisition_value": "No sentence ships before a second reader verified it; the page ranks at position 8.5 and a family needs the number to call.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-23T16:56Z"
   }
  ],
  "completed": [
@@ -41347,6 +41332,28 @@
     "ref": "ops/reviews/live/senior-transportation-evanston.md"
    },
    "done_utc": "2026-12-23T16:56Z"
+  },
+  {
+   "id": "ACQ-1579",
+   "task": "Verify the sentences commit 9641c2c on branch claude/transport-ada-booking-line changed in senior-transportation-evanston (the whole-page review's four additions)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:senior-transportation-evanston:9641c2c",
+   "priority": 1,
+   "evidence": "ACQ-1574 commit 9641c2c, 23 Dec 2026",
+   "expected_tour_acquisition_value": "No sentence ships before a second reader verified it; the page ranks at position 8.5 and a family needs the number to call.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-23T16:56Z",
+   "result": "An independent reader (a fresh agent) checked the six sentences commit 9641c2c added: companions pay the same fare, an attendant rides free only with NITA certification, reserve space for both, cancel at least 2 hours ahead, exact fare, the debit card's $5 activation, and the Ride Free renewal notice. quotecheck: 49 of 50 FOUND, 1 NEAR MATCH. That one is 'late-canceled' split at a PDF line end, the exempt case, confirmed on p. 9. All six have the same scope as their sources. Corrections verified. Four further optional additions are noted in the packet for a later Improve pass; none is a defect.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/senior-transportation-evanston.md"
+   },
+   "done_utc": "2026-12-23T16:58Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -41357,7 +41364,7 @@
   "picked": "ACQ-1485 done (PR #474); ACQ-1571 done; ACQ-1572 done (PR #475); ACQ-1399 waiting_on_data (to 30 Dec)",
   "why": "Worked: review PRs #474 (Medicare page: assisted-living answers first, verified fix and VA addition) and #475 (CJE caregiver group added); stopped: no-worthwhile-work; resume: 23 Dec Search Console read"
  },
- "last_verified_action": "ACQ-1578 done 2026-12-23T16:56Z: Whole-page review of senior-transportation-evanston at da5dd1a by an independent reader (a fresh agent): 42 quotations FOUND, 9 sources read (all 200), 84 clai…",
+ "last_verified_action": "ACQ-1579 done 2026-12-23T16:58Z: An independent reader (a fresh agent) checked the six sentences commit 9641c2c added: companions pay the same fare, an attendant rides free only with NITA cert…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42434,10 +42441,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeMXyKcw5MgptZZpz9",
-   "utc": "2026-12-23T16:56Z",
+   "utc": "2026-12-23T16:58Z",
    "since_utc": "2026-12-23T16:27Z",
    "stock_ready_start": 94,
-   "productive_min": 9,
+   "productive_min": 12,
    "deliverables": [
     "project:PJ03 execute",
     "project:PJ06 search",
@@ -42449,21 +42456,18 @@
     "verification:ops/reviews/live/senior-transportation-evanston.md",
     "pr:476",
     "project:PJ06 search",
-    "review_packet:ops/reviews/live/senior-transportation-evanston.md"
+    "review_packet:ops/reviews/live/senior-transportation-evanston.md",
+    "verification:ops/reviews/live/senior-transportation-evanston.md"
    ],
    "time_s": {
     "projects": 139,
     "lab: nothing found": 71,
     "stock": 167,
     "lab": 163,
-    "tasks": 1216
+    "tasks": 1358
    },
-   "mark_utc": "2026-12-23T16:56:16Z",
-   "stock_ready_last": 97,
-   "current": {
-    "what": "ACQ-1579",
-    "since_utc": "2026-12-23T16:56Z"
-   }
+   "mark_utc": "2026-12-23T16:58:38Z",
+   "stock_ready_last": 97
   },
   "monitor": {
    "last_utc": "2026-12-23T08:28Z"
