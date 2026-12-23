@@ -40552,6 +40552,32 @@
    },
    "done_utc": "2026-12-23T00:55Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1552",
+   "task": "Accuracy audit of the live guide illinois-medicaid-redetermination-renewal (30 impressions, position 11.1 in the 16 Dec payload; no live audit on file)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:illinois-medicaid-redetermination-renewal:20261223",
+   "priority": 2,
+   "evidence": "Search Console read in the 22 Dec fire payload: /guides/illinois-medicaid-redetermination-renewal/ 30 impressions, position 11.1; no packet under ops/reviews/live/.",
+   "expected_tour_acquisition_value": "A Medicaid renewal deadline families act on stays correct; a wrong one can cost a parent coverage.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet ops/reviews/live/illinois-medicaid-redetermination-renewal.md with 'Verdict: holds' or each correction with its source sentence",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-23T00:56Z",
+   "result": "First live accuracy audit of illinois-medicaid-redetermination-renewal on main d35d50f: quotecheck 16/16 FOUND; the six HFS pages re-read 23 Dec (annual and six-month cycles, form timing and renewal button, return routes and numbers, provider routes, the 2023 90-day reinstatement said as unconfirmed, HR 1 six-month reviews scoped to ACA Adults, one MMC account per household from 30 Oct 2026): same scope. Verdict: holds.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/illinois-medicaid-redetermination-renewal.md"
+   },
+   "done_utc": "2026-12-23T00:57Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -40562,7 +40588,7 @@
   "picked": "none",
   "why": "Worked: seekers lab look (news 19-23 Dec, empty); stopped: no-worthwhile-work; resume: 23 Dec 12:00Z window, #465-#467 live, new Search Console read"
  },
- "last_verified_action": "ACQ-1551 done 2026-12-23T00:55Z: First live accuracy audit of parent-dental-dentures-medicare-medicaid-illinois on main d35d50f: quotecheck 9/9 FOUND, 7 cited pages read; Medicare.gov dental p…",
+ "last_verified_action": "ACQ-1552 done 2026-12-23T00:57Z: First live accuracy audit of illinois-medicaid-redetermination-renewal on main d35d50f: quotecheck 16/16 FOUND; the six HFS pages re-read 23 Dec (annual and si…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -41637,10 +41663,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdkfVJFMBTxKNSWNkd",
-   "utc": "2026-12-23T00:55Z",
+   "utc": "2026-12-23T00:57Z",
    "since_utc": "2026-12-23T00:27Z",
    "stock_ready_start": 93,
-   "productive_min": 7,
+   "productive_min": 8,
    "deliverables": [
     "verification:ops/reviews/live/caregiver-support-groups-evanston.md",
     "pr:#468",
@@ -41651,14 +41677,15 @@
     "audit:ops/reviews/live/medicare-home-health-care.md",
     "verification:#470",
     "audit:ops/reviews/live/illinois-medicaid-look-back-period.md",
-    "audit:ops/reviews/live/parent-dental-dentures-medicare-medicaid-illinois.md"
+    "audit:ops/reviews/live/parent-dental-dentures-medicare-medicaid-illinois.md",
+    "audit:ops/reviews/live/illinois-medicaid-redetermination-renewal.md"
    ],
    "time_s": {
-    "tasks": 1514,
+    "tasks": 1591,
     "planning": 133,
     "lab: nothing found": 89
    },
-   "mark_utc": "2026-12-23T00:55:56Z"
+   "mark_utc": "2026-12-23T00:57:13Z"
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
