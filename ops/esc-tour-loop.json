@@ -341,10 +341,10 @@
    "not_before_utc": "2026-12-23T20:00Z",
    "done_when": "The first Search Console read with a period ending on or after 13 Dec is checked for queries containing 'senior services', 'aging' or 'who to call' that show this page. If any: one review PR against main (claude/<short-name>) puts the searchers' words into the title and description, every fact unchanged, suites passing, before-numbers in the body, within the day's fix allowance. If none: verdict watch with the next read date.",
    "score": 6.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-14T21:28Z",
-   "note": "16 Dec 20:30Z: the Make read of 16 Dec (period 16 Nov-13 Dec) is stored only as totals on scoreboard.search_console; query and page rows stay dated 9 Dec (page showed 3 impressions at 23.3, no query split), and the 16 Dec search-demand lens named no 'senior services' query for this page. Today's fix allowance is also used (#350, #351, #363-367). Postponed to the next weekly read (first postponement)."
+   "note": "23 Dec 20:3xZ: the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec, ending after 13 Dec) is stored with query and page rows (scoreboard.search_console_queries/pages): the data this task waits for is there."
   },
   {
    "id": "ACQ-1073",
@@ -534,25 +534,6 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
-  },
-  {
-   "id": "ACQ-1584",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "priority": 1,
-   "executor": "worker (research and preparation only)",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "key": "after-merge:473",
-   "title": "Package #473 merged: confirm contents live and recorded",
-   "task": "Package #473 merged 2026-12-23T15:16Z by the supervising session (gh api pulls/473 merged_at 15:16:40Z). Contains 470, 468, 469, 471, 472: all five show closed+merged at 15:16:42Z. Confirm each, record them, clear controller/package batch/accuracy where they name one of them, confirm one page the package added or changed is live by comparing the site URL with main's _dist, and check ops/live.json for a held commit.",
-   "evidence": "gh api pulls/468-473 merged true; ops/live.json main 9a1335e0 published 15:32Z; monitor cse_014eaiSdLkp95c4j5H4dvifW",
-   "expected_tour_acquisition_value": "confirms the owner's merged pages are live for families",
-   "done_when": "contained PRs confirmed merged and recorded; batch and accuracy cleared; one added page confirmed live",
-   "status": "ready",
-   "found_utc": "2026-12-23T20:15Z"
   }
  ],
  "completed": [
@@ -41467,6 +41448,36 @@
    },
    "done_utc": "2026-12-23T19:48Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-1584",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "key": "after-merge:473",
+   "title": "Package #473 merged: confirm contents live and recorded",
+   "task": "Package #473 merged 2026-12-23T15:16Z by the supervising session (gh api pulls/473 merged_at 15:16:40Z). Contains 470, 468, 469, 471, 472: all five show closed+merged at 15:16:42Z. Confirm each, record them, clear controller/package batch/accuracy where they name one of them, confirm one page the package added or changed is live by comparing the site URL with main's _dist, and check ops/live.json for a held commit.",
+   "evidence": "gh api pulls/468-473 merged true; ops/live.json main 9a1335e0 published 15:32Z; monitor cse_014eaiSdLkp95c4j5H4dvifW",
+   "expected_tour_acquisition_value": "confirms the owner's merged pages are live for families",
+   "done_when": "contained PRs confirmed merged and recorded; batch and accuracy cleared; one added page confirmed live",
+   "status": "done",
+   "found_utc": "2026-12-23T20:15Z",
+   "result": "Package #473 merged 2026-12-23T15:16:40Z by the supervising session; GitHub shows all five contained PRs closed and merged at 15:16:42Z (468 caregiver-support-groups correction, 469 Elderwerks listing on who-to-call pages, 470 estate recovery accuracy, 471 Winnetka who-to-call page, 472 prepaid funeral 2026 cap). ops/live.json: main 9a1335e0 (= origin/main) published 15:32Z by the publish-after-merge task, no held commit. Live check by curl: /guides/winnetka-who-to-call/ title equals main's _dist; the prepaid-funeral page shows the $8,434 figure 4 times live and in _dist; the Evanston who-to-call page carries the Elderwerks line. controller/package/accuracy (470) cleared; batch already null; 468-473 removed from the lanes' open_prs at this session's monitor.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR 473 / main 9a1335e0"
+   },
+   "sources": [
+    "gh api pulls/468-473",
+    "ops/live.json",
+    "curl of three live pages vs main _dist"
+   ],
+   "done_utc": "2026-12-23T20:16Z"
   }
  ],
  "blocked": [],
@@ -41477,7 +41488,7 @@
   "picked": "ACQ-1580 done, ACQ-1581 done, ACQ-1582 done, ACQ-1583 done",
   "why": "Worked: 23 Dec Search Console read applied to 4 plays and PJ30; PR #477 links must-move guides to Evanston record pages; stopped: no-worthwhile-work; resume: monitor 20:28Z, 30 Dec read"
  },
- "last_verified_action": "ACQ-1583 done 2026-12-23T19:48Z: Independent reader agents: a0d87d4 Reopened (setting scope defect: SLP means a move to a certified site; corrected sentence and HFS number given). 6d32a7c Corr…",
+ "last_verified_action": "ACQ-1584 done 2026-12-23T20:16Z: Package #473 merged 2026-12-23T15:16:40Z by the supervising session; GitHub shows all five contained PRs closed and merged at 15:16:42Z (468 caregiver-support-…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42554,13 +42565,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdLkp95c4j5H4dvifW",
-   "utc": "2026-12-23T20:15Z",
+   "utc": "2026-12-23T20:16Z",
    "since_utc": "2026-12-23T20:12Z",
    "stock_ready_start": 33,
    "time_s": {
-    "monitor": 218
+    "monitor": 218,
+    "tasks": 40
    },
-   "mark_utc": "2026-12-23T20:15:38Z"
+   "mark_utc": "2026-12-23T20:16:18Z",
+   "deliverables": [
+    "verification:PR 473 / main 9a1335e0"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-23T20:15Z"
@@ -53733,7 +53748,7 @@
     472
    ],
    "batch": null,
-   "accuracy": 470,
+   "accuracy": null,
    "out": [
     {
      "n": 461,
