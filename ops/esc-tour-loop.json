@@ -42178,17 +42178,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScLnH8yrxSeRQJKyvc",
-   "utc": "2026-12-23T13:13Z",
+   "utc": "2026-12-23T13:35Z",
    "since_utc": "2026-12-23T13:12Z",
    "stock_ready_start": 94,
-   "current": {
-    "what": "plan:build",
-    "since_utc": "2026-12-23T13:13Z"
-   },
    "time_s": {
-    "planning": 76
+    "planning": 830
    },
-   "mark_utc": "2026-12-23T13:13:16Z"
+   "mark_utc": "2026-12-23T13:25:50Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-23T08:28Z"
@@ -53982,9 +53979,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-23T00:49Z",
-    "next_check_utc": "2026-12-23T12:49Z",
-    "last_result": "23 Dec 00:5xZ: no Search Console read newer than 19 Dec; the payload's 16 Dec queries with 5+ impressions each have an answering page on main (141 slugs), the gap is position. One fresh web search (trial stays, respite stays, waitlists, second-person fees in Illinois assisted living): no family que…",
+    "last_checked_utc": "2026-12-23T13:16Z",
+    "next_check_utc": "2026-12-24T01:16Z",
+    "last_result": "23 Dec 13:3xZ: newest Search Console read is still 19 Dec (already swept); fire payload repeats the 16 Dec read; drafts adds no new evidence (476bda8 DEMAND entry of 22 Dec is the routine's); next evidence is the 23 Dec read at 15:30Z (ACQ-1399).",
     "last_added": 0
    },
    {
@@ -54088,9 +54085,9 @@
     "evidence": "Live web search results for each tracked search, recorded with the date.",
     "output": "Updated search_presence; for a search where a fitting page exists but does not appear, one concrete on-page or internal-link task; for a search with no fitting page, a demand topic.",
     "why": "Search is how families at the decision stage find local help.",
-    "last_checked_utc": "2026-12-20T13:27Z",
-    "next_check_utc": "2026-12-23T13:27Z",
-    "last_result": "20 Dec 13:3xZ, research web-search index, 3 searches: respite care for elderly parent Evanston, memory care evanston il, Northbrook senior services who to call. The guide is on page one for none. Directories, franchises, the EPL directory and the City's dementia-friendly page own them. Fitting page…",
+    "last_checked_utc": "2026-12-23T13:16Z",
+    "next_check_utc": "2026-12-26T13:16Z",
+    "last_result": "23 Dec 13:3xZ: last web-index check 20 Dec (0 of 20); no page affecting the tracked searches changed on main since then except memory-care-evanston and town pages, whose Google positions come in the 23 Dec Search Console read (15:30Z), the better evidence; a web-index re-read three days on would re…",
     "last_added": 0
    },
    {
@@ -54133,9 +54130,9 @@
     "evidence": "A crawl of the live sitemap; check-guides.js, test.js and the checklist PDF test on a clone of main.",
     "output": "A review PR for a real defect on a page visitors reach, or a clean verdict.",
     "why": "Broken pages lose visitors and rankings.",
-    "last_checked_utc": "2026-12-20T13:38Z",
-    "next_check_utc": "2026-12-23T13:38Z",
-    "last_result": "Clean, 20 Dec 13:4xZ: live sitemap 124 URLs all HTTP 200 with a phone agent, the same as main 544adc8's sitemap.xml (only the new #441 page, not yet merged, is missing); styles/app/nav/assessment JS, /?tour=form and all 8 /downloads PDFs return 200. Suites on a branch cut from main 544adc8 today (f…",
+    "last_checked_utc": "2026-12-23T13:25Z",
+    "next_check_utc": "2026-12-26T13:25Z",
+    "last_result": "23 Dec 13:3xZ: live sitemap 145 URLs all 200 with title and canonical; every internal link resolves (sourcing/ and the January .ics load, outside the sitemap by design); main d35d50f: test.js 838/838, check-guides.js 11279/0, check-citations 15 dead = the known bot-walled hosts (403, e.g. desplaine…",
     "last_added": 0
    },
    {
@@ -54186,6 +54183,9 @@
    }
   ],
   "sweep_log": [
+   "2026-12-23T13:25Z site-health +0: 23 Dec 13:3xZ: live sitemap 145 URLs all 200 with title and canonical; every internal link resolves (sourcing/ and the January .ics load, outside the sitemap b…",
+   "2026-12-23T13:16Z search-presence +0: 23 Dec 13:3xZ: last web-index check 20 Dec (0 of 20); no page affecting the tracked searches changed on main since then except memory-care-evanston and town pa…",
+   "2026-12-23T13:16Z asset-gaps +0: 23 Dec 13:3xZ: newest Search Console read is still 19 Dec (already swept); fire payload repeats the 16 Dec read; drafts adds no new evidence (476bda8 DEMAND en…",
    "2026-12-23T12:48Z live-accuracy +0: 23 Dec: quotecheck --all on main d35d50f (141 guides). All non-FOUND results trace to pages the checker cannot read today, not to changed sources: nilestownshi…",
    "2026-12-23T12:15Z operator-next +0: 23 Dec 12:1xZ: re-read growth/state since 22 Dec 12:1xZ. Today's slot hol-rp-1223 holds (landing 200, venue open since 14 Dec, template A). tue-gvnb-1222 decli…",
    "2026-12-23T00:57Z live-accuracy +8: 23 Dec 00:5xZ: seven live guides with demand audited, the stalest or never audited first: illinois-nursing-home-preadmission-screening, medicare-home-health-ca…",
@@ -54242,10 +54242,7 @@
    "2026-12-19T02:28Z live-accuracy +0: 19 Dec 02:4xZ: main moved bded404 -> 25d2e8b (18 Dec package #386-#390 via #392). quotecheck on the 11 guides it changed: 352 quotations, 352 FOUND, 0 NEAR, 0 …",
    "2026-12-19T00:56Z publish-ready +0: 19 Dec 00:58Z: only qualifying page licensed-assisted-living-near-evanston-idph-list is in open Publish batch PR #384 (head 449b00f, open); drafts text unchang…",
    "2026-12-19T00:56Z draft-review +0: 19 Dec 00:58Z: drafts (b54920f) vs main (25d2e8b) slugs: 1 drafts-only page, licensed-assisted-living-near-evanston-idph-list, packet ends 'Corrections verifie…",
-   "2026-12-18T18:55Z search-console +0: 18 Dec 18:5xZ: the session's launch payload carries Make's Search Console read of 16 Dec 19:11Z (period 16 Nov-13 Dec), the same read already in scoreboard.sea…",
-   "2026-12-18T17:32Z operator-next +0: 18 Dec 17:4xZ: Friday's block result is in (state.json 15:57Z: all 47 sent, one address refused and closed), so NEXT.md section 2 now holds MON 21 DEC in sendi…",
-   "2026-12-18T14:59Z operator-next +0: 18 Dec 15:3xZ: growth.json shows the Fri 18 Dec block in progress (51 ready, 1 shipped at the 15:10Z sending block); NEXT.md section 2 already holds Friday's l…",
-   "2026-12-18T14:59Z demand-questions +0: 18 Dec 15:2xZ: drafts DEMAND.md ## Open holds 3 topics (help-refusal, Evanston lease before a move, staying home alone in winter) = the three-open limit of the…"
+   "2026-12-18T18:55Z search-console +0: 18 Dec 18:5xZ: the session's launch payload carries Make's Search Console read of 16 Dec 19:11Z (period 16 Nov-13 Dec), the same read already in scoreboard.sea…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
