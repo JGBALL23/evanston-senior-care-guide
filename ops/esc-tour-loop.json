@@ -559,25 +559,6 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
-  },
-  {
-   "id": "ACQ-1550",
-   "task": "Accuracy audit of the live guide illinois-medicaid-look-back-period (59 impressions, position 20.8 in the 16 Dec payload; last audited 5 Dec)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "plan",
-   "key": "audit:illinois-medicaid-look-back-period:20261223",
-   "priority": 2,
-   "evidence": "Search Console read in the 22 Dec fire payload: /guides/illinois-medicaid-look-back-period/ 59 impressions, position 20.8; ops/reviews/live/illinois-medicaid-look-back-period.md last 2026-12-05.",
-   "expected_tour_acquisition_value": "A Medicaid transfer rule families act on before a nursing-home or memory-care move stays correct.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet ops/reviews/live/illinois-medicaid-look-back-period.md updated with 'Verdict: holds' or each correction with its source sentence",
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-23T00:54Z"
   }
  ],
  "completed": [
@@ -40519,6 +40500,32 @@
     "ref": "#470"
    },
    "done_utc": "2026-12-23T00:54Z"
+  },
+  {
+   "id": "ACQ-1550",
+   "task": "Accuracy audit of the live guide illinois-medicaid-look-back-period (59 impressions, position 20.8 in the 16 Dec payload; last audited 5 Dec)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:illinois-medicaid-look-back-period:20261223",
+   "priority": 2,
+   "evidence": "Search Console read in the 22 Dec fire payload: /guides/illinois-medicaid-look-back-period/ 59 impressions, position 20.8; ops/reviews/live/illinois-medicaid-look-back-period.md last 2026-12-05.",
+   "expected_tour_acquisition_value": "A Medicaid transfer rule families act on before a nursing-home or memory-care move stays correct.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet ops/reviews/live/illinois-medicaid-look-back-period.md updated with 'Verdict: holds' or each correction with its source sentence",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-23T00:54Z",
+   "result": "Accuracy audit of illinois-medicaid-look-back-period on main d35d50f: quotecheck 20/20 FOUND, 4 cited pages read; HFS 3191 (60 months since 1 Jan 2012, penalty start, getting property back, hardship) and notice prn260122a (CSRA as the spousal-transfer ceiling, determined once) re-read 23 Dec: same scope. Verdict: holds.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/illinois-medicaid-look-back-period.md"
+   },
+   "done_utc": "2026-12-23T00:55Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -40529,7 +40536,7 @@
   "picked": "none",
   "why": "Worked: seekers lab look (news 19-23 Dec, empty); stopped: no-worthwhile-work; resume: 23 Dec 12:00Z window, #465-#467 live, new Search Console read"
  },
- "last_verified_action": "ACQ-1548 done 2026-12-23T00:54Z: Reader agent (fresh context) checked commit 71aa409 on illinois-medicaid-estate-recovery: quotecheck 15/15 FOUND; the HFS Guide lists five automatic cases and …",
+ "last_verified_action": "ACQ-1550 done 2026-12-23T00:55Z: Accuracy audit of illinois-medicaid-look-back-period on main d35d50f: quotecheck 20/20 FOUND, 4 cited pages read; HFS 3191 (60 months since 1 Jan 2012, penalty…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -41604,10 +41611,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdkfVJFMBTxKNSWNkd",
-   "utc": "2026-12-23T00:54Z",
+   "utc": "2026-12-23T00:55Z",
    "since_utc": "2026-12-23T00:27Z",
    "stock_ready_start": 93,
-   "productive_min": 5,
+   "productive_min": 6,
    "deliverables": [
     "verification:ops/reviews/live/caregiver-support-groups-evanston.md",
     "pr:#468",
@@ -41616,18 +41623,15 @@
     "audit:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
     "audit:ops/reviews/live/illinois-medicaid-estate-recovery.md",
     "audit:ops/reviews/live/medicare-home-health-care.md",
-    "verification:#470"
+    "verification:#470",
+    "audit:ops/reviews/live/illinois-medicaid-look-back-period.md"
    ],
    "time_s": {
-    "tasks": 1433,
+    "tasks": 1460,
     "planning": 133,
     "lab: nothing found": 89
    },
-   "mark_utc": "2026-12-23T00:54:35Z",
-   "current": {
-    "what": "ACQ-1550",
-    "since_utc": "2026-12-23T00:54Z"
-   }
+   "mark_utc": "2026-12-23T00:55:02Z"
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"

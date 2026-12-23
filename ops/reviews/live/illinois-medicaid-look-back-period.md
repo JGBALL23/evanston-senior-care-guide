@@ -145,3 +145,20 @@ Independent reader, commit 47bf00e on claude/search-titles-breadcrumbs-20261205,
 Corrections verified
 
 Reader: agent in cse_014eaiSfFZqEGBSkmHRVzCYN
+
+## Accuracy audit 2026-12-23 (ESCG worker ACQ-1550, session cse_014eaiSdkfVJFMBTxKNSWNkd; main d35d50f)
+
+Why now: 59 impressions at position 20.8 in the Search Console read carried by the 22 Dec fire payload; last audited 5 Dec. Quotation checker: 20 quotations, 20 FOUND; 4 cited pages, 0 unreadable. HFS 3191 and HFS provider notice prn260122a re-read today with curl.
+
+| Guide's claim | Guide's scope | Source's scope (heading) | Result |
+|---|---|---|---|
+| 60-month look-back for nursing home, SLF and DoA in-home waiver applicants; 36 months before 1 Jan 2012 | Illinois Medicaid long-term care applicants | HFS 3191: "went into effect January 1, 2012. Before 2012, the rules were based on 36 months" | same |
+| Penalty begins the month of application or of transfer, whichever is later | penalized transfers | HFS 3191 | same |
+| Penalty ends by getting the property back; hardship if without food, shelter, clothing or necessary medical care | penalized applicants | HFS 3191: "You may eliminate a penalty by getting back the property ... or you can apply for a hardship if it can be proven ..." | same |
+| Spousal transfer up to a limit that rises each year; the caseworker gives the amount; 2015 figure not repeated | nursing-home resident with a spouse | HFS 3191 ("The amount may increase each year"); prn260122a: CSRA "maximum amount of resources a resident may transfer to a community spouse"; "will increase every year" | same |
+| The CSRA determination happens once, at application or long-term care determination | couples | prn260122a: "The CSRA determination only occurs once." | same |
+
+Required corrections: none.
+
+Quotations checked: 20. Claims scope-checked: 5. Scope defects: 0. Corrections required: 0.
+Verdict: holds
