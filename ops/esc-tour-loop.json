@@ -561,7 +561,7 @@
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
   },
   {
-   "id": "ACQ-1567",
+   "id": "ACQ-1568",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
@@ -570,13 +570,13 @@
    "impact": 3,
    "confidence": 4,
    "effort": 1,
-   "key": "verify:illinois-medicaid-prepaid-funeral:e4f5d224",
-   "task": "Verify the sentences commit e4f5d224 on branch claude/prepaid-funeral-2026-cap (PR #472) changed in the page illinois-medicaid-prepaid-funeral (the corrections and additions of the reader check of 607f430a), by an independent reader.",
-   "evidence": "reader check 2026-12-23 reopened 607f430a; corrections applied in e4f5d224",
+   "key": "verify:illinois-medicaid-prepaid-funeral:e19cbb25",
+   "task": "Verify the sentences commit e19cbb25 on branch claude/prepaid-funeral-2026-cap (PR #472) changed in the page illinois-medicaid-prepaid-funeral (corrections of the reader check of e4f5d224), by an independent reader.",
+   "evidence": "reader check 2026-12-23 reopened 607f430a; corrections applied in e19cbb25",
    "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-23T04:11Z"
+   "found_utc": "2026-12-23T04:19Z"
   }
  ],
  "completed": [
@@ -41047,6 +41047,38 @@
    },
    "done_utc": "2026-12-23T04:09Z",
    "minutes": 8
+  },
+  {
+   "id": "ACQ-1567",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "key": "verify:illinois-medicaid-prepaid-funeral:e4f5d224",
+   "task": "Verify the sentences commit e4f5d224 on branch claude/prepaid-funeral-2026-cap (PR #472) changed in the page illinois-medicaid-prepaid-funeral (the corrections and additions of the reader check of 607f430a), by an independent reader.",
+   "evidence": "reader check 2026-12-23 reopened 607f430a; corrections applied in e4f5d224",
+   "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-23T04:11Z",
+   "result": "Second independent reader agent checked e4f5d224 (PR #472): 33/33 quotations FOUND; 3 scope defects (policy-bought-with-contract exemption missing the insurer acknowledgement and goods-and-services limit, twice; claim time limits missing the proof-of-payment exception and the initial-claim scope) and 3 recommended additions. Reopened; all applied in one commit, third check queued.",
+   "verdicts": [
+    {
+     "target": "PR #472 commit e4f5d224",
+     "verdict": "Reopened",
+     "why": "3 scope defects"
+    }
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-medicaid-prepaid-funeral.md"
+   },
+   "done_utc": "2026-12-23T04:19Z",
+   "minutes": 9
   }
  ],
  "blocked": [],
@@ -41057,7 +41089,7 @@
   "picked": "none",
   "why": "Worked: plans distribution and partnerships +0, one lab look (empty); stopped: no-worthwhile-work; resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1566 done 2026-12-23T04:09Z: Independent reader agent (fresh context, this session) checked the sentences commit 607f430a changed in illinois-medicaid-prepaid-funeral (PR #472): quotecheck…",
+ "last_verified_action": "ACQ-1567 done 2026-12-23T04:19Z: Second independent reader agent checked e4f5d224 (PR #472): 33/33 quotations FOUND; 3 scope defects (policy-bought-with-contract exemption missing the insurer …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42132,15 +42164,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScZBAKQt2VJP64QuXT",
-   "utc": "2026-12-23T04:11Z",
+   "utc": "2026-12-23T04:19Z",
    "since_utc": "2026-12-23T03:42Z",
    "stock_ready_start": 94,
    "time_s": {
     "monitor": 146,
-    "tasks": 1377,
+    "tasks": 1953,
     "lab": 154
    },
-   "mark_utc": "2026-12-23T04:09:57Z",
+   "mark_utc": "2026-12-23T04:19:33Z",
    "deliverables": [
     "verification:PR 467 / main d35d50f0",
     "verdict:PR 384",
@@ -42153,9 +42185,10 @@
     "verdict:PR 461",
     "pr:PR 472",
     "lab:objectives built pr:472, task:ACQ-1566",
+    "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md",
     "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md"
    ],
-   "productive_min": 9
+   "productive_min": 18
   },
   "monitor": {
    "last_utc": "2026-12-23T03:44Z"
