@@ -2358,7 +2358,7 @@ GUIDES = [
         "sources": srcs("mcosts", "msnf", "jimmo", "mltc", "mstatus", "mstatusfast",
                         "mjoin", "msep", "mpartb", "mparta", "mpartd", "medigap_how", "mhha",
                         "mhospice", "mcaregiver_training", "m_and_you_2027", "cms_guide_faq", "medicare_cog", "mcompare_ma", "mpace", "hfs_slf",
-                        "cms_bp7_hh", "hfs_pace_zip", "hfs_ltc_clients", "carescout"),
+                        "cms_bp7_hh", "hfs_pace_zip", "hfs_ltc_clients", "carescout", "va_aa"),
         "body": [
             ("Who pays for assisted living instead of Medicare?", [
                 "<p>Three realistic sources. Private funds, including savings, pension "
@@ -2366,6 +2366,16 @@ GUIDES = [
                 "if one was bought years ago. Or Illinois Medicaid, through the "
                 '<a href="/guides/illinois-supportive-living-program/">Supportive Living '
                 "Program</a>, which does pay for care in approved settings.</p>",
+                "<p>A parent who is a veteran, or a veteran&rsquo;s surviving spouse, "
+                "and who already gets a VA pension may add to that income: VA.gov says "
+                "&ldquo;VA Aid and Attendance or Housebound benefits provide monthly "
+                "payments added to the amount of a monthly VA pension for qualified "
+                "Veterans and survivors.&rdquo; One way to qualify is needing "
+                "&ldquo;another person to help you perform daily activities, like "
+                "bathing, feeding, and dressing&rdquo;. VA.gov&rsquo;s page does not "
+                "say how the money must be spent. See "
+                '<a href="/guides/va-aid-and-attendance-benefit/">the guide to VA Aid '
+                "and Attendance</a>.</p>",
                 "<p>What that private payment runs to: the CareScout 2025 Cost of Care "
                 "Survey puts the Illinois median for assisted living in a private "
                 "one-bedroom at <strong>" + F["al_median"] + " a month</strong> "
