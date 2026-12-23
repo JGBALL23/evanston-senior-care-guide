@@ -42178,9 +42178,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbVcKJQdM58yC1PEJN",
-   "utc": "2026-12-23T12:42Z",
+   "utc": "2026-12-23T12:48Z",
    "since_utc": "2026-12-23T12:42Z",
-   "stock_ready_start": 94
+   "stock_ready_start": 94,
+   "productive_min": 0,
+   "time_s": {
+    "planning": 380
+   },
+   "mark_utc": "2026-12-23T12:48:20Z"
   },
   "monitor": {
    "last_utc": "2026-12-23T08:28Z"
@@ -53991,10 +53996,10 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-23T00:57Z",
-    "next_check_utc": "2026-12-23T12:57Z",
-    "last_result": "23 Dec 00:5xZ: seven live guides with demand audited, the stalest or never audited first: illinois-nursing-home-preadmission-screening, medicare-home-health-care, illinois-medicaid-look-back-period, parent-dental-dentures-medicare-medicaid-illinois, illinois-medicaid-redetermination-renewal, elderl…",
-    "last_added": 8
+    "last_checked_utc": "2026-12-23T12:48Z",
+    "next_check_utc": "2026-12-24T12:48Z",
+    "last_result": "23 Dec: quotecheck --all on main d35d50f (141 guides). All non-FOUND results trace to pages the checker cannot read today, not to changed sources: nilestownshipgov.com serves a bot challenge page (396 chars), which explains the NOT FOUNDs on skokie, lincolnwood, morton-grove, niles and glenview who…",
+    "last_added": 0
    },
    {
     "id": "demand-questions",
@@ -54150,6 +54155,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-23T12:48Z live-accuracy +0: 23 Dec: quotecheck --all on main d35d50f (141 guides). All non-FOUND results trace to pages the checker cannot read today, not to changed sources: nilestownshi…",
    "2026-12-23T12:15Z operator-next +0: 23 Dec 12:1xZ: re-read growth/state since 22 Dec 12:1xZ. Today's slot hol-rp-1223 holds (landing 200, venue open since 14 Dec, template A). tue-gvnb-1222 decli…",
    "2026-12-23T00:57Z live-accuracy +8: 23 Dec 00:5xZ: seven live guides with demand audited, the stalest or never audited first: illinois-nursing-home-preadmission-screening, medicare-home-health-ca…",
    "2026-12-23T00:49Z publish-ready +0: 23 Dec: the only drafts page with a publish-ready packet not on main is licensed-assisted-living-near-evanston-idph-list (PR #384, held for the owner's line D)…",
@@ -54208,8 +54214,7 @@
    "2026-12-18T18:55Z search-console +0: 18 Dec 18:5xZ: the session's launch payload carries Make's Search Console read of 16 Dec 19:11Z (period 16 Nov-13 Dec), the same read already in scoreboard.sea…",
    "2026-12-18T17:32Z operator-next +0: 18 Dec 17:4xZ: Friday's block result is in (state.json 15:57Z: all 47 sent, one address refused and closed), so NEXT.md section 2 now holds MON 21 DEC in sendi…",
    "2026-12-18T14:59Z operator-next +0: 18 Dec 15:3xZ: growth.json shows the Fri 18 Dec block in progress (51 ready, 1 shipped at the 15:10Z sending block); NEXT.md section 2 already holds Friday's l…",
-   "2026-12-18T14:59Z demand-questions +0: 18 Dec 15:2xZ: drafts DEMAND.md ## Open holds 3 topics (help-refusal, Evanston lease before a move, staying home alone in winter) = the three-open limit of the…",
-   "2026-12-18T14:38Z live-accuracy +0: 18 Dec 14:4xZ: main still at bded404 (merge of #385, 17 Dec), the commit quotecheck --all was run on at 02:37Z; no guide changed since, so no new NOT FOUND can…"
+   "2026-12-18T14:59Z demand-questions +0: 18 Dec 15:2xZ: drafts DEMAND.md ## Open holds 3 topics (help-refusal, Evanston lease before a move, staying home alone in winter) = the three-open limit of the…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
