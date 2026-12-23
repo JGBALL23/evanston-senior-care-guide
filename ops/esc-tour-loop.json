@@ -559,6 +559,21 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
+  },
+  {
+   "id": "ACQ-1554",
+   "task": "Review winnetka-who-to-call under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:winnetka-who-to-call",
+   "priority": 1,
+   "evidence": "build commit 6ff39f8 on branch claude/town-winnetka (play TOWN-PAGES)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/winnetka-who-to-call.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-23T01:08Z"
   }
  ],
  "completed": [
@@ -41689,9 +41704,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSciTkjo8HcNsc3RXAZ",
-   "utc": "2026-12-23T00:59Z",
+   "utc": "2026-12-23T01:08Z",
    "since_utc": "2026-12-23T00:59Z",
-   "stock_ready_start": 93
+   "stock_ready_start": 93,
+   "current": {
+    "what": "ACQ-1554",
+    "since_utc": "2026-12-23T01:08Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
