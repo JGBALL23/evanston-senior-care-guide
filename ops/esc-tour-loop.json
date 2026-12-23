@@ -41098,10 +41098,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-23T03:15Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (payload GSC read of 16 Dec, older than file)",
-  "picked": "none",
-  "why": "Worked: plans distribution and partnerships +0, one lab look (empty); stopped: no-worthwhile-work; resume: window opens 12:00Z"
+  "utc": "2026-12-23T04:22Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-1556 done; ACQ-1557..1564 done (OUT verdicts); ACQ-1565 done (PR 472); ACQ-1566 done (reopened); ACQ-1567 done (reopened); ACQ-1568 done (verified)",
+  "why": "Worked: night watch ok, 0 tour requests; #467 merged and live; 8 PRs OUT; PR #472 prepaid-funeral 2026 cap verified; operator reply ready; stopped: time; resume: window 12:00Z"
  },
  "last_verified_action": "ACQ-1568 done 2026-12-23T04:21Z: Third independent reader agent checked e19cbb25 (PR #472): quotecheck 37/37 FOUND, 16 cited pages read; 0 scope defects; all earlier recommended additions pres…",
  "last_stop": {
@@ -42177,38 +42177,131 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScZBAKQt2VJP64QuXT",
-   "utc": "2026-12-23T04:21Z",
-   "since_utc": "2026-12-23T03:42Z",
-   "stock_ready_start": 94,
-   "time_s": {
-    "monitor": 146,
-    "tasks": 2097,
-    "lab": 154
-   },
-   "mark_utc": "2026-12-23T04:21:57Z",
-   "deliverables": [
-    "verification:PR 467 / main d35d50f0",
-    "verdict:PR 384",
-    "verdict:PR 428",
-    "verdict:PR 433",
-    "verdict:PR 435",
-    "verdict:PR 436",
-    "verdict:PR 437",
-    "verdict:PR 438",
-    "verdict:PR 461",
-    "pr:PR 472",
-    "lab:objectives built pr:472, task:ACQ-1566",
-    "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md",
-    "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md",
-    "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md"
-   ],
-   "productive_min": 21
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-23T03:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScZBAKQt2VJP64QuXT",
+    "start_utc": "2026-12-23T03:42Z",
+    "end_utc": "2026-12-23T04:22Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "monitor": 2,
+     "tasks": 35,
+     "lab": 3,
+     "close": 0
+    },
+    "helper": {
+     "calls": 79,
+     "chars": 117695,
+     "status_calls": 3,
+     "status_chars": 47617,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 11
+    },
+    "refused_by": {
+     "close: TIME IS NOT UP this session has": 2,
+     "start (annex not read)": 9
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "monitor",
+      "outreach",
+      "package",
+      "review"
+     ],
+     "annex_chars": 43552
+    },
+    "outcome": "Worked: night watch ok, 0 tour requests; #467 merged and live; 8 PRs OUT; PR #472 prepaid-funeral 2026 cap verified; operator reply ready; stopped: time; resume: window 12:00Z",
+    "done": 13,
+    "changed": 6,
+    "tasks": "ACQ-1556 done; ACQ-1557..1564 done (OUT verdicts); ACQ-1565 done (PR 472); ACQ-1566 done (reopened); ACQ-1567 done (reopened); ACQ-1568 done (verified)",
+    "next": "no",
+    "wake_minutes": 232,
+    "next_due_utc": "2026-12-23T08:14Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.8,
+    "budget_used_hours_7d": 15.9,
+    "productive_min": 21,
+    "deliverables": [
+     "verification:PR 467 / main d35d50f0",
+     "verdict:PR 384",
+     "verdict:PR 428",
+     "verdict:PR 433",
+     "verdict:PR 435",
+     "verdict:PR 436",
+     "verdict:PR 437",
+     "verdict:PR 438",
+     "verdict:PR 461",
+     "pr:PR 472",
+     "lab:objectives built pr:472, task:ACQ-1566",
+     "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md",
+     "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md",
+     "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md"
+    ],
+    "stop_reason": "time",
+    "class": "worked-to-time",
+    "stop": null,
+    "considered": "monitor a-h; after-merge:467; refresh-pr x8 (all source conflicts, OUT); reply help funeral home (em-1223ifc); lab objectives replaced by own question -> PR 472 with 3 reader rounds; plays EMAIL-VERIFY-LINE, TOWN-PAGES, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE, HOME-CARE-STATE-LIST wait on later events (28 Dec, #471 live, 23 Dec GSC read, 4 Jan, 1 Jan); stock not taken (window closed 04:00Z)",
+    "resume_when": "operating window opens 2026-12-23T12:00Z; package cut 14:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "objectives",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [],
+     "waiting_for": "the usage reserve is in its last quarter (kept for monitoring, the daily package and ready tasks)"
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 94,
+     "ready_end": 94,
+     "target": 207,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "pr:472",
+      "task:ACQ-1566"
+     ]
+    },
+    "next_work": [],
+    "discovery_room": false
+   },
    {
     "run": "cse_014eaiSennGsWntDLeoy3gWp",
     "start_utc": "2026-12-23T03:12Z",
@@ -52876,156 +52969,19 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSfGi3cycmDhDbFj63B",
-    "start_utc": "2026-12-20T14:02Z",
-    "end_utc": "2026-12-20T14:07Z",
-    "launch": "completion of cse_014eaiSc2qmxS2FF3V693fL4",
-    "time_by_kind": {
-     "planning": 5,
-     "close": 0
-    },
-    "helper": {
-     "calls": 34,
-     "chars": 107689,
-     "status_calls": 3,
-     "status_chars": 52201,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 2
-    },
-    "refused_by": {
-     "close: OPERATOR STOCK is short by 44 the": 1,
-     "close: THE STOP STANDARD owner 18 Dec 2026": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "keep"
-     ],
-     "annex_chars": 5857
-    },
-    "outcome": "Worked: swept asset-gaps and live-accuracy, planned distribution and partnerships (+0, no new evidence); stopped: no-worthwhile-work; resume: demand-questions 14:57Z, ACQ-1399 15:00Z, #442 merge ~15:10Z",
-    "done": 0,
-    "changed": 4,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-20T14:57Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 1.9,
-    "budget_used_hours_7d": 15.9,
-    "productive_min": 4,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "class": "searched-nothing",
-    "stop": {
-     "reconsidered": "What holds the business back today: reach at the moment of decision. 28 days: 112 qualified visits (34 Facebook, 13 search, 11 referral), 6 tour-form views, 0 inquiries; Search Console 30 clicks on 5,720 impressions (19 Dec read, newest). Weighed this session: the ledger (29 entries; GEOGRAPHY, EASIER-LOCAL-SEARCHES and HOME-CARE-STATE-LIST untested, each tied to a read date or a queued task), the queue (24, none ready), the private Strategy table (owner 19 Dec: acquisition first; earning research only when no acquisition work stands; revenue rows wait on his answers), Gmail 24h (0 organisation replies, 0 tour requests), the night monitor (08:58Z), the asset-gaps and live-accuracy angles (+…",
-     "open": {
-      "unshipped work": {
-       "basis": "external-event",
-       "why": "#429 and #440 conflict with package PR #442 in check-guides.js and _dist/sourcing, not with main; the procedure re-cuts them from main after #442 merges (supervising session, about 15:10Z). Cutting now would be against …"
-      },
-      "operator stock": {
-       "basis": "low-value",
-       "why": "21 and 22 Dec are full (50 each); 23 Dec has 6. Every class in status is listed used up (gave nothing 13-18 Dec) and the ledger reads EMAIL-OFFER failed-hypothesis and EMAIL-VERIFY-LINE exhausted-market (about one visit…"
-      },
-      "project discovery": {
-       "basis": "needs-evidence",
-       "why": "Records look done this session (ledger, private table, queue, Gmail, monitor). 20 projects are live, none due; the open experiments read on 21, 23, 24, 26, 28 and 30 Dec. A new strategy now would be built ahead of the r…"
-      },
-      "planning": {
-       "basis": "needs-evidence",
-       "why": "All eight lanes were planned between 12:26Z and 13:29Z today with +0; this session re-planned distribution and partnerships (+0) and swept asset-gaps (+0). No Search Console read newer than 19 Dec, no reply, no new moni…"
-      },
-      "backlog discovery": {
-       "basis": "external-event",
-       "why": "The avenues it would screen (search gaps, channels, partners) all key on the same evidence that has not changed since the 12:3xZ-13:4xZ plans; the merge at about 15:10Z and the 15:00Z ACQ-1399 date are the next events t…"
-      }
-     }
-    },
-    "considered": "asset-gaps sweep +0 (no new evidence); live-accuracy sweep +0 (23 changed guides checked; NOT FOUND rows only from walled sources: Niles Township Anubis challenge, Legal Aid Chicago); plan distribution +0, partnerships +0 (Gmail 24h: 0 replies, 0 tour requests); queue 0 ready: re-cut #429/#440 and ACQ-1390/1402 wait on #442 merge ~15:10Z, ACQ-1399 at 15:00Z; ACQ-1448/1435/1009/848 wait on owner or supervisor; private table read: earning research deferred by owner 19 Dec; stock classes used up 13-18 Dec",
-    "resume_when": "demand-questions 14:57Z; ACQ-1399 15:00Z; package #442 merged ~15:10Z, then re-cut #429/#440 and ACQ-1390/1402",
-    "sweep_due_left": [],
-    "sessions_24h": 32,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-20T14:07Z",
-      "run": "cse_014eaiSfGi3cycmDhDbFj63B",
-      "explorations": 0,
-      "avenue_classes": [],
-      "tasks_added": 0,
-      "skipped": "the avenues key on evidence unchanged since the 12:3x-13:4xZ plans; the next events (15:00Z, ~15:10Z merge) change it",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "retrospective"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 106,
-     "ready_end": 106,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 13,
-     "empty_minutes": 7,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "unshipped work: 2 verified pull requests cannot merge until they are cut again from main (#429, #440)",
-     "operator stock: short by 44 (first day to fill: 2026-12-23)",
-     "project discovery: lens retrospective",
-     "planning: build, publish, demand, search",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-23T03:15Z",
-   "eligible_now": 4,
+   "written_utc": "2026-12-23T04:22Z",
+   "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-23T03:56Z",
-     "what": "SC6"
-    },
-    {
-     "utc": "2026-12-23T04:00Z",
-     "what": "night watch: monitoring pass"
-    },
     {
      "utc": "2026-12-23T08:14Z",
      "what": "sweep angle operator-next"
     },
     {
-     "utc": "2026-12-23T08:43Z",
-     "what": "monitor"
+     "utc": "2026-12-23T08:44Z",
+     "what": "night watch: monitoring pass"
     },
     {
      "utc": "2026-12-23T12:00Z",
@@ -53034,6 +52990,14 @@
     {
      "utc": "2026-12-23T12:00Z",
      "what": "project step"
+    },
+    {
+     "utc": "2026-12-23T12:49Z",
+     "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-23T12:49Z",
+     "what": "sweep angle draft-review"
     }
    ]
   },
@@ -81006,5 +80970,5 @@
   "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026.",
   "revised_note_1222": "The time split (about 80, 15 and 5 per cent; written on 26 Nov 2026 as an owner rule of 17 Nov, a sentence found in no record of his words) was retired entirely by the owner on 22 Dec 2026, 15:34 Chicago: \"Retire the 80/15/5 allocation entirely. Dynamically allocate effort according to the highest-impact business constraint.\" The plan holds no share of time, percentage or fixed order of kinds of work; strategy/constraint says what holds the business back and work is ranked against it. Set by the supervising session on his word."
  },
- "next_discovery": "Night watch from 04:00Z, window reopens 12:00Z: operator stock for 24 and 28 Dec, the next TOWN-PAGES build after #471, the 14:00Z package and the 15:30Z Search Console read (ACQ-1399, EASIER-LOCAL-SEARCHES). Waiting on Joseph: the commercial and community-presentation decisions on his board."
+ "next_discovery": "Window opens 12:00Z; package cut 14:00Z should include verified PR #472 (prepaid-funeral 2026 cap) and list PRs 384, 428, 433, 435-438, 461 under OUT (source conflicts with package #467). Operator: reply_draft em-1223ifc ready from 14:30Z."
 }
