@@ -326,27 +326,6 @@
    "found_utc": "2026-12-14T17:13Z"
   },
   {
-   "id": "ACQ-1072",
-   "task": "Evanston who-to-call guide: does its title match the 'Evanston senior services' searches it shows for?",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:evanston-who-to-call-title",
-   "evidence": "Search Console pages read of 9 Dec 2026 (cloud.json): /guides/evanston-who-to-call/ 3 impressions, position 23.3, 0 clicks. Web search 14 Dec 2026 (worker sub-agent): 'Evanston senior services', '... phone number', 'Evanston aging services', 'who to call elderly parent Evanston' are led by cityofevanston.org pages titled 'Senior Services' and by epl.org 'Senior Services' directory results whose pages answer 404 since at least 11 Dec (re-read 14 Dec); the guide's title 'Who to Call in Evanston When a Parent Needs Help' carries none of the words 'senior services'. Title unchanged since the page was added 29 Nov.",
-   "expected_tour_acquisition_value": "Families near Evanston who start with the city's senior-services search land on the guide's one-page list of public offices, whose first screen offers the six questions and the tour checklist; a title in the searchers' words can lift clicks on a local-intent page (Q1-2, P2).",
-   "impact": 3,
-   "confidence": 2,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "not_before_utc": "2026-12-23T20:00Z",
-   "done_when": "The first Search Console read with a period ending on or after 13 Dec is checked for queries containing 'senior services', 'aging' or 'who to call' that show this page. If any: one review PR against main (claude/<short-name>) puts the searchers' words into the title and description, every fact unchanged, suites passing, before-numbers in the body, within the day's fix allowance. If none: verdict watch with the next read date.",
-   "score": 6.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-14T21:28Z",
-   "note": "23 Dec 20:3xZ: the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec, ending after 13 Dec) is stored with query and page rows (scoreboard.search_console_queries/pages): the data this task waits for is there."
-  },
-  {
    "id": "ACQ-1073",
    "task": "When the hospital and rehabilitation social work class reopens (27 Dec), write that day's items for it around the seven never-sent hospital-to-nursing-home guides that already rank on Google page one or two (Medicaid pending 5.4, Medicare fast appeal 5.9, preadmission screening 11.7 with 184 impressions, bed hold 10.7, involuntary move-out 15.0, Medicaid long-term care 8.0), one question each in the verify-our-line shape, addresses and facts read that day, under the outreach annex",
    "workstream": "distribution",
@@ -41478,6 +41457,45 @@
     "curl of three live pages vs main _dist"
    ],
    "done_utc": "2026-12-23T20:16Z"
+  },
+  {
+   "id": "ACQ-1072",
+   "task": "Evanston who-to-call guide: does its title match the 'Evanston senior services' searches it shows for?",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:evanston-who-to-call-title",
+   "evidence": "Search Console pages read of 9 Dec 2026 (cloud.json): /guides/evanston-who-to-call/ 3 impressions, position 23.3, 0 clicks. Web search 14 Dec 2026 (worker sub-agent): 'Evanston senior services', '... phone number', 'Evanston aging services', 'who to call elderly parent Evanston' are led by cityofevanston.org pages titled 'Senior Services' and by epl.org 'Senior Services' directory results whose pages answer 404 since at least 11 Dec (re-read 14 Dec); the guide's title 'Who to Call in Evanston When a Parent Needs Help' carries none of the words 'senior services'. Title unchanged since the page was added 29 Nov.",
+   "expected_tour_acquisition_value": "Families near Evanston who start with the city's senior-services search land on the guide's one-page list of public offices, whose first screen offers the six questions and the tour checklist; a title in the searchers' words can lift clicks on a local-intent page (Q1-2, P2).",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "not_before_utc": "2026-12-23T20:00Z",
+   "done_when": "The first Search Console read with a period ending on or after 13 Dec is checked for queries containing 'senior services', 'aging' or 'who to call' that show this page. If any: one review PR against main (claude/<short-name>) puts the searchers' words into the title and description, every fact unchanged, suites passing, before-numbers in the body, within the day's fix allowance. If none: verdict watch with the next read date.",
+   "score": 6.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-14T21:28Z",
+   "note": "23 Dec 20:3xZ: the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec, ending after 13 Dec) is stored with query and page rows (scoreboard.search_console_queries/pages): the data this task waits for is there.",
+   "result": "Checked the Make Search Console read of 23 Dec 18:56Z (period 23 Nov-20 Dec, ends after 13 Dec; queries with 3+ impressions, pages split separately). No query contains 'senior services' or 'who to call'; the 'aging' queries (aging benefits access application 9, illinois department of aging application 6, illinois aging benefits 3, dept of aging license plate discount 8 and similar) are Benefit Access Program searches that the BAP guide answers (518 impressions, 5 clicks), not this page. /guides/evanston-who-to-call/ itself: 17 impressions, 1 click, position 18.1 (9 Dec: 3 impressions at 23.3). The searchers' words this task looked for do not appear, so there is no evidence for a title change. Verdict WATCH: reopen when a weekly read shows a 'senior services', 'aging services' or 'who to call' query of 3+ impressions, or the page passes 50 impressions with no click gain (next Make read about 30 Dec).",
+   "verdicts": [
+    {
+     "target": "/guides/evanston-who-to-call/ title",
+     "verdict": "watch",
+     "reopen": "a 'senior services'/'aging services'/'who to call' query of 3+ impressions in a weekly read, or 50+ impressions with clicks flat"
+    }
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "cloud.json scoreboard.search_console_queries read 2026-12-23T18:56Z"
+   },
+   "sources": [
+    "routine-fire payload gsc read 2026-12-23T18:56Z (stored in ops/cloud.json)"
+   ],
+   "lesson": "Page-level impressions for the Evanston who-to-call guide rose from 3 to 17 in two weeks without a title change; measure before rewording.",
+   "done_utc": "2026-12-23T20:16Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -41488,7 +41506,7 @@
   "picked": "ACQ-1580 done, ACQ-1581 done, ACQ-1582 done, ACQ-1583 done",
   "why": "Worked: 23 Dec Search Console read applied to 4 plays and PJ30; PR #477 links must-move guides to Evanston record pages; stopped: no-worthwhile-work; resume: monitor 20:28Z, 30 Dec read"
  },
- "last_verified_action": "ACQ-1584 done 2026-12-23T20:16Z: Package #473 merged 2026-12-23T15:16:40Z by the supervising session; GitHub shows all five contained PRs closed and merged at 15:16:42Z (468 caregiver-support-…",
+ "last_verified_action": "ACQ-1072 done 2026-12-23T20:16Z: Checked the Make Search Console read of 23 Dec 18:56Z (period 23 Nov-20 Dec, ends after 13 Dec; queries with 3+ impressions, pages split separately). No query …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42570,12 +42588,14 @@
    "stock_ready_start": 33,
    "time_s": {
     "monitor": 218,
-    "tasks": 40
+    "tasks": 56
    },
-   "mark_utc": "2026-12-23T20:16:18Z",
+   "mark_utc": "2026-12-23T20:16:34Z",
    "deliverables": [
-    "verification:PR 473 / main 9a1335e0"
-   ]
+    "verification:PR 473 / main 9a1335e0",
+    "verdict:cloud.json scoreboard.search_console_queries read 2026-12-23T18:56Z"
+   ],
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-23T20:15Z"
