@@ -40578,6 +40578,32 @@
    },
    "done_utc": "2026-12-23T00:57Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1553",
+   "task": "Accuracy audit of the live guide elderly-parent-scammed-illinois (33 impressions, position 15.0 in the 16 Dec payload; no live audit on file)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:elderly-parent-scammed-illinois:20261223",
+   "priority": 2,
+   "evidence": "Search Console read in the 22 Dec fire payload: /guides/elderly-parent-scammed-illinois/ 33 impressions, position 15.0; no packet under ops/reviews/live/.",
+   "expected_tour_acquisition_value": "Whom to call after a parent is scammed stays correct; a wrong number costs a family time when it matters.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet ops/reviews/live/elderly-parent-scammed-illinois.md with 'Verdict: holds' or each correction with its source sentence",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-23T00:57Z",
+   "result": "First live accuracy audit of elderly-parent-scammed-illinois on main d35d50f: quotecheck 15/15 FOUND; Department on Aging fraud, APS and abuse-reporting pages and Medicare.gov fraud page re-read 23 Dec: every number (AG hotlines, 1-800-MEDICARE, I-MEDIC, APS, IDPH, SLP) and the stranger/known-person split hold. Verdict: holds.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/elderly-parent-scammed-illinois.md"
+   },
+   "done_utc": "2026-12-23T00:57Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -40588,7 +40614,7 @@
   "picked": "none",
   "why": "Worked: seekers lab look (news 19-23 Dec, empty); stopped: no-worthwhile-work; resume: 23 Dec 12:00Z window, #465-#467 live, new Search Console read"
  },
- "last_verified_action": "ACQ-1552 done 2026-12-23T00:57Z: First live accuracy audit of illinois-medicaid-redetermination-renewal on main d35d50f: quotecheck 16/16 FOUND; the six HFS pages re-read 23 Dec (annual and si…",
+ "last_verified_action": "ACQ-1553 done 2026-12-23T00:57Z: First live accuracy audit of elderly-parent-scammed-illinois on main d35d50f: quotecheck 15/15 FOUND; Department on Aging fraud, APS and abuse-reporting pages …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -41666,7 +41692,7 @@
    "utc": "2026-12-23T00:57Z",
    "since_utc": "2026-12-23T00:27Z",
    "stock_ready_start": 93,
-   "productive_min": 8,
+   "productive_min": 10,
    "deliverables": [
     "verification:ops/reviews/live/caregiver-support-groups-evanston.md",
     "pr:#468",
@@ -41678,14 +41704,15 @@
     "verification:#470",
     "audit:ops/reviews/live/illinois-medicaid-look-back-period.md",
     "audit:ops/reviews/live/parent-dental-dentures-medicare-medicaid-illinois.md",
-    "audit:ops/reviews/live/illinois-medicaid-redetermination-renewal.md"
+    "audit:ops/reviews/live/illinois-medicaid-redetermination-renewal.md",
+    "audit:ops/reviews/live/elderly-parent-scammed-illinois.md"
    ],
    "time_s": {
-    "tasks": 1591,
-    "planning": 133,
+    "tasks": 1630,
+    "planning": 134,
     "lab: nothing found": 89
    },
-   "mark_utc": "2026-12-23T00:57:13Z"
+   "mark_utc": "2026-12-23T00:57:53Z"
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
@@ -53409,10 +53436,10 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-22T13:31Z",
-    "next_check_utc": "2026-12-23T01:31Z",
-    "last_result": "22 Dec 13:3xZ: quotecheck --all on main da6ff65 (main moved since 19 Dec): 35 rows not FOUND across 17 guides. Checked in a headless browser: Niles Township (6 guides; Cloudflare challenge to scripts), DOL fact sheet 79B, Legal Aid Chicago, CDEL qualifying page: all words FOUND. medicaid.gov CIB (4…",
-    "last_added": 1
+    "last_checked_utc": "2026-12-23T00:57Z",
+    "next_check_utc": "2026-12-23T12:57Z",
+    "last_result": "23 Dec 00:5xZ: seven live guides with demand audited, the stalest or never audited first: illinois-nursing-home-preadmission-screening, medicare-home-health-care, illinois-medicaid-look-back-period, parent-dental-dentures-medicare-medicaid-illinois, illinois-medicaid-redetermination-renewal, elderl…",
+    "last_added": 8
    },
    {
     "id": "demand-questions",
@@ -53568,6 +53595,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-23T00:57Z live-accuracy +8: 23 Dec 00:5xZ: seven live guides with demand audited, the stalest or never audited first: illinois-nursing-home-preadmission-screening, medicare-home-health-ca…",
    "2026-12-23T00:49Z publish-ready +0: 23 Dec: the only drafts page with a publish-ready packet not on main is licensed-assisted-living-near-evanston-idph-list (PR #384, held for the owner's line D)…",
    "2026-12-23T00:49Z draft-review +0: 23 Dec: drafts holds one guide not on main, licensed-assisted-living-near-evanston-idph-list, with a packet on file (held for owner line D); memory-care-evanst…",
    "2026-12-23T00:49Z asset-gaps +0: 23 Dec 00:5xZ: no Search Console read newer than 19 Dec; the payload's 16 Dec queries with 5+ impressions each have an answering page on main (141 slugs), the …",
@@ -53626,8 +53654,7 @@
    "2026-12-18T14:59Z operator-next +0: 18 Dec 15:3xZ: growth.json shows the Fri 18 Dec block in progress (51 ready, 1 shipped at the 15:10Z sending block); NEXT.md section 2 already holds Friday's l…",
    "2026-12-18T14:59Z demand-questions +0: 18 Dec 15:2xZ: drafts DEMAND.md ## Open holds 3 topics (help-refusal, Evanston lease before a move, staying home alone in winter) = the three-open limit of the…",
    "2026-12-18T14:38Z live-accuracy +0: 18 Dec 14:4xZ: main still at bded404 (merge of #385, 17 Dec), the commit quotecheck --all was run on at 02:37Z; no guide changed since, so no new NOT FOUND can…",
-   "2026-12-18T14:38Z asset-gaps +0: 18 Dec 14:4xZ: evidence unchanged since 02:30Z (same Search Console read of 16 Dec in this payload; every query cluster with 8+ impressions maps to a live guid…",
-   "2026-12-18T12:58Z publish-ready +0: 18 Dec 13:15Z: only qualifying page licensed-assisted-living-near-evanston-idph-list is in open Publish batch PR #384 (head 449b00f, open, unmerged); its draft…"
+   "2026-12-18T14:38Z asset-gaps +0: 18 Dec 14:4xZ: evidence unchanged since 02:30Z (same Search Console read of 16 Dec in this payload; every query cluster with 8+ impressions maps to a live guid…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
