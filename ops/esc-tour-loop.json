@@ -42443,7 +42443,12 @@
    "holder": "cse_014eaiScFexeix6d6ur7iVRQ",
    "utc": "2026-12-23T17:57Z",
    "since_utc": "2026-12-23T17:57Z",
-   "stock_ready_start": 33
+   "stock_ready_start": 33,
+   "productive_min": 1,
+   "time_s": {
+    "planning": 55
+   },
+   "mark_utc": "2026-12-23T17:57:55Z"
   },
   "monitor": {
    "last_utc": "2026-12-23T08:28Z"
@@ -54481,9 +54486,9 @@
     "evidence": "The operator's Search Console record in state.json and scoreboard.search_console.",
     "output": "Demand topics for queries with no page; a title or description fix task for a low click-through page (search lane capacity permitting). No new read is a one-line result.",
     "why": "Real queries are the strongest demand evidence the site can get.",
-    "last_checked_utc": "2026-12-22T18:10Z",
-    "next_check_utc": "2026-12-23T18:10Z",
-    "last_result": "22 Dec 18:1xZ: newest reads are 19 Dec (20 Nov-17 Dec) and the 20 Dec totals note (12-18 Dec), both already used; the launch payload's read is 16 Dec (16 Nov-13 Dec), older. No new read: nothing to add. (Its local memory-care query cluster was used for PR #463 today.)",
+    "last_checked_utc": "2026-12-23T17:57Z",
+    "next_check_utc": "2026-12-24T17:57Z",
+    "last_result": "Checked the fire payload's Search Console block: read=2026-12-16T19:11Z, period 16 Nov to 13 Dec, older than the newest read on file (2026-12-19T15:31Z, 20 Nov to 17 Dec). No newer read exists, so no query or page could be re-placed on evidence not already used; nothing passed the gate, nothing was…",
     "last_added": 0
    },
    {
@@ -54594,6 +54599,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-23T17:57Z search-console +0: Checked the fire payload's Search Console block: read=2026-12-16T19:11Z, period 16 Nov to 13 Dec, older than the newest read on file (2026-12-19T15:31Z, 20 Nov…",
    "2026-12-23T14:58Z publish-ready +0: Only qualifying drafts page, licensed-assisted-living-near-evanston-idph-list, is in open batch #384 (head 5d5bfdb, held for owner line D, conflicts with main)…",
    "2026-12-23T14:58Z draft-review +0: drafts has 1 page not on main (licensed-assisted-living-near-evanston-idph-list); its packet exists with counts, verdict and 'Corrections verified' (agent read…",
    "2026-12-23T14:28Z demand-questions +0: 23 Dec 14:3xZ: two public-question searches in family wording (Illinois parent assisted living Dec 2026 forum; Parkinson's assisted living or nursing home) ret…",
@@ -54652,8 +54658,7 @@
    "2026-12-19T13:28Z operator-next +0: 19 Dec 13:4xZ: read state.json and growth.json changes since 18 Dec 17:32Z. hol-nsh-1218b approved and live 18 Dec (comment 22:10Z), +48h read 20 Dec 22:10Z; f…",
    "2026-12-19T13:00Z publish-ready +0: 19 Dec 13:2xZ: only qualifying page licensed-assisted-living-near-evanston-idph-list is in open Publish batch PR #384 (head 6707a31, open, unmerged); drafts te…",
    "2026-12-19T13:00Z draft-review +0: 19 Dec 13:1xZ: drafts b54920f vs main 25d2e8b: one drafts-only slug, licensed-assisted-living-near-evanston-idph-list, packet ends Corrections verified; no dra…",
-   "2026-12-19T02:28Z asset-gaps +0: 19 Dec 02:5xZ: same Search Console read (16 Dec). Checked the one cluster near a gap: 'assisted living responsible party' (13 impr, pos 31.5) is already answer…",
-   "2026-12-19T02:28Z live-accuracy +0: 19 Dec 02:4xZ: main moved bded404 -> 25d2e8b (18 Dec package #386-#390 via #392). quotecheck on the 11 guides it changed: 352 quotations, 352 FOUND, 0 NEAR, 0 …"
+   "2026-12-19T02:28Z asset-gaps +0: 19 Dec 02:5xZ: same Search Console read (16 Dec). Checked the one cluster near a gap: 'assisted living responsible party' (13 impr, pos 31.5) is already answer…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
