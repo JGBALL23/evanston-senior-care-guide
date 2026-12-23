@@ -42289,7 +42289,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeMXyKcw5MgptZZpz9",
-   "utc": "2026-12-23T16:28Z",
+   "utc": "2026-12-23T16:29Z",
    "since_utc": "2026-12-23T16:27Z",
    "stock_ready_start": 94,
    "productive_min": 1,
@@ -42297,9 +42297,10 @@
     "project:PJ03 execute"
    ],
    "time_s": {
-    "projects": 64
+    "projects": 64,
+    "lab: nothing found": 71
    },
-   "mark_utc": "2026-12-23T16:28:04Z"
+   "mark_utc": "2026-12-23T16:29:15Z"
   },
   "monitor": {
    "last_utc": "2026-12-23T08:28Z"
@@ -74950,10 +74951,10 @@
      "marker": null
     },
     "experiments": {
-     "last_utc": "2026-12-22T22:43Z",
-     "run": "cse_014eaiSbmN6uisos1WvSgfhf",
+     "last_utc": "2026-12-23T16:29Z",
+     "run": "cse_014eaiSeMXyKcw5MgptZZpz9",
      "project": null,
-     "result": "Lens experiments, 22 Dec 2026 22:5xZ. Sources read this session: ops/experiments.md (rows X02-X15, read dates), ops/state.json (actions E-em-1215k01..04, outreach.replies_by_version, orgs_contacted, bounces), Gmail search of the four organisations' domains since 14 Dec (4 threads, sent message only), live page /guides/parent-limited-english-interpreter-illinois/ (200) and main's git log (published 12 Dec, a975329), python3 ops/loopctl.py outcomes --days 28. Candidates weighed: (1) X12 read due 22 Dec: read, 0 of 4 replies at +7 days, kept to its 5 Jan / 9 Jan reads (recorded in the row). (2) …",
+     "result": "Lab look, lens experiments (\"Read, decide, next version\"), 23 Dec 2026 16:3x-16:4xZ, cse_014eaiSeMXyKcw5MgptZZpz9. Tests read: (1) PJ03 hol-wil-1221 at +48 h (see PJ03 log): 0 tagged requests in hours 24-48, total up to 4 visitors, all day one, no onward step. (2) X15 holiday follow-ups, the visit side, from today's sends: Netlify browser-class urls_with_query (22 Dec 16:28Z-23 Dec 16:27Z) puts five hol-fu-* addresses among the top site URLs (apda-il 8, oflaw 5, bgpd-ss 5, libtwp 1, warren-sc 1). Request logs: every one fell 15:48-15:56Z, minutes after the sending block, each tag in a burst o…",
      "marker": null
     },
     "local-seo": {
@@ -75007,6 +75008,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-23T16:29Z",
+     "run": "cse_014eaiSeMXyKcw5MgptZZpz9",
+     "lens": "experiments",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lab look, lens experiments (\"Read, decide, next version\"), 23 Dec 2026 16:3x-16:4xZ, cse_014eaiSeMXyKcw5MgptZZpz9. Tests read: (1) PJ03 hol-wil-1221 at +48 h (see PJ03 log): 0 tagged requests in hours 24-48, total up to 4 visitors, all day one, no onward step. (2) X15 holiday follow-ups, the visit side, from today's sends: Netlify browser-class urls_with_query (22 Dec 16:28Z-23 Dec 16:27Z) puts five hol-fu-* addresses among the top site URLs (apda-il 8, oflaw 5, bgpd-ss 5, libtwp 1, warren-sc 1). Request logs: every one fell 15:48-15:56Z, minutes after the sending block, each tag in a burst of 4-8 requests inside about one second, no referrer; request detail of two: 54.87.168.185 (AWS, Ashburn, Chrome 139 on Windows) and 209.222.82.233 (MSIE 8 on Windows 7). FACT: these are mail-security link scanners classed 'browser' by the host, not people; 0 genuine visits from today's holiday follow-ups so far. LESSON (a method, not a rule): a tagged email link counts as a visitor only when a request with that tag comes outside a sub-second burst at send time and is followed by page assets or a beacon; raw browser-class counts of em-/hol-fu- tags overstate. Decision: X15 keeps its stop rule as written (replies are its number); nothing built, because the next versions of both tests depend on replies (Gmail, operator) and the supervising session's ACQ-848 decision, not on anything the worker can ship today. Empty sprint, nothing built."
+    },
     {
      "utc": "2026-12-23T15:56Z",
      "run": "cse_014eaiSePUokr7LhxCtA9EbF",
@@ -75752,18 +75765,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lab look, 20 Dec 2026 (cse_014eaiSecNhio3L82xZvihXU), records lens search-demand with a question of my own: is there any search gap a local choosing family shows that needs neither the owner nor a dated event, and that no queued task already holds? Read this session: ops/research/gsc-2026-12-19-chrome.md (newest read; the fire payload carries the older 16 Dec read, so no new evidence arrived), ops/research/decision-search-map.md (first ten gaps), ledger entries GEOGRAPHY, EASIER-LOCAL-SEARCHES, HOME-CARE-STATE-LIST, MODEL, the 27 queued tasks and their dates, open PRs 418 and 432-438 and 446 (state and titles via gh api). Candidates weighed: (1) memory care / dementia / assisted-living options / nursing homes in Evanston, 189 of 302 local impressions: all wait on owner line D (#418, #432-#438) - owner-approval. (2) national Medicare-and-assisted-living queries (page /guides/does-medicare-pay-for-senior-care/, 1,472 impressions, position 38.4): ledger SEARCH-STATEWIDE says these searchers are not local families; no new evidence - low-value. (3) respite and caregiver support (EASIER-LOCAL-SEARCHES): ACQ-1399 dated 21 Dec 15:00Z - external-event/date. (4) home care state list (HOME-CARE-STATE-LIST): ACQ-1401 dated 5 Jan 2027 when the Act is in force - external-event. (5) town searches beyond Evanston (GEOGRAPHY): no query for any other town in the 19 Dec read; reopens with the 23 Dec read - needs-evidence. (6) ways of earning (MODEL): needs-owner, nothing for a worker until he answers. Verdict: empty sprint. Nothing passed that is not already queued, dated or waiting on the owner; building more now would add to stuck PRs (build lane has 4 unshipped) and is the busywork the owner ruled out."
-    },
-    {
-     "utc": "2026-12-20T23:13Z",
-     "run": "cse_014eaiSedRTLmoA3CFe1CdEx",
-     "lens": "assets",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lab look, lens assets (records lens), 20 Dec 2026 23:25Z, cse_014eaiSedRTLmoA3CFe1CdEx. Read: this session's routine-fire payload (Make's Search Console read of 16 Dec, period 16 Nov-13 Dec; already on file as ops/research/gsc-2026-12-16-make.md, so no new evidence), ops/research/gsc-2026-12-19-chrome.md (newest read), ops/research/decision-search-map.md (first ten gaps), ops/research/pj01-medicare-page-read-2026-12-17.md, the ledger (29 entries) and planner/projects (22 not closed), loopctl research preadmission. Candidates weighed: 1. Top-10 pages with no clicks because of title/description: on the 16 Dec read only illinois-medicaid-estate-recovery (pos 8.2, 154 impr, 2 clicks) and illinois-nursing-home-preadmission-screening (10.7, 227, 1) are in or near the top ten with real impressions. Both are inside PJ30, whose next read is 23 Dec; a second change now would spoil that reading. Not taken. 2. A bundle of guides for one decision (the Medicare-and-assisted-living cluster, 1,631 impressions at 37.9 on the 16 Dec read): PJ01 holds it, and ledger SEARCH-STATEWIDE says this traffic is national, not local families; it reopens at the 23 and 30 Dec reads. Not taken. 3. A one-page handout for intermediaries: PJ08 (read 24 Dec) and PJ33 (discharge-questions sheet, next step 21 Dec 14:00Z) already carry it. Not taken. Verdict: empty sprint. Every asset route this lens names is already a live project waiting on a dated read (21, 23, 24 Dec). Nothing built."
     }
    ],
    "lenses": [
@@ -75914,9 +75915,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
+    "empty_streak": 1,
     "empty_minutes": 0,
-    "last_utc": "2026-12-23T15:56Z",
+    "last_utc": "2026-12-23T16:29Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
