@@ -41739,19 +41739,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSciTkjo8HcNsc3RXAZ",
-   "utc": "2026-12-23T01:17Z",
+   "utc": "2026-12-23T01:19Z",
    "since_utc": "2026-12-23T00:59Z",
    "stock_ready_start": 93,
-   "productive_min": 9,
+   "productive_min": 11,
    "deliverables": [
     "review_packet:ops/reviews/winnetka-who-to-call.md",
-    "verification:ops/reviews/winnetka-who-to-call.md; PR #471"
+    "verification:ops/reviews/winnetka-who-to-call.md; PR #471",
+    "lab:channels built pr:471, packet:ops/proposals/walled-read-new-trier-2026-12-23.md"
    ],
    "time_s": {
     "tasks": 1048,
-    "planning": 48
+    "planning": 48,
+    "lab": 112
    },
-   "mark_utc": "2026-12-23T01:17:16Z"
+   "mark_utc": "2026-12-23T01:19:08Z"
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
@@ -74115,10 +74117,10 @@
      "marker": null
     },
     "channels": {
-     "last_utc": "2026-12-22T15:32Z",
-     "run": "cse_014eaiSdrLJpFidyULufmuAQ",
+     "last_utc": "2026-12-23T01:19Z",
+     "run": "cse_014eaiSciTkjo8HcNsc3RXAZ",
      "project": null,
-     "result": "LAB LOOK, lens channels, 22 Dec 2026, session cse_014eaiSdrLJpFidyULufmuAQ. Question taken: which way of reaching families who are choosing now has a first test that can go out this week, given that the 14:58Z look (lens partners) found every ranking family-resource page already asked or watched. Sources read today: the five town pages in package #460 (branch claude/package-20261222 build) and their 15 outside domains (pool-check); westdeerfieldtownship.org senior-services, home and contact pages; shieldstownship.com contact, assistance and social-services pages; desplainesil.gov (403); Netli…",
+     "result": "LAB LOOK, lens channels, 23 Dec 2026 (cse_014eaiSciTkjo8HcNsc3RXAZ). Question of my own inside the lens: when a family looks for help with an older parent in Winnetka (and the New Trier towns), what do they find, and which keeper's page could carry us? Sources read today: web search \"Winnetka IL senior services help for elderly parent\" (results: private home-care agencies, caring.com, care.com, a Patch photo caption on North Shore Senior Center; no public office page); web search on New Trier Township senior services (third-party listings: Dial-A-Ride ride discount, escorted medical rides, To…",
      "marker": null
     },
     "partners": {
@@ -74207,6 +74209,21 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-23T01:19Z",
+     "run": "cse_014eaiSciTkjo8HcNsc3RXAZ",
+     "lens": "channels",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:471",
+      "packet:ops/proposals/walled-read-new-trier-2026-12-23.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 2,
+     "quick": false,
+     "result": "LAB LOOK, lens channels, 23 Dec 2026 (cse_014eaiSciTkjo8HcNsc3RXAZ). Question of my own inside the lens: when a family looks for help with an older parent in Winnetka (and the New Trier towns), what do they find, and which keeper's page could carry us? Sources read today: web search \"Winnetka IL senior services help for elderly parent\" (results: private home-care agencies, caring.com, care.com, a Patch photo caption on North Shore Senior Center; no public office page); web search on New Trier Township senior services (third-party listings: Dial-A-Ride ride discount, escorted medical rides, Township-funded benefits help; the Township's own site 403 to curl, Chrome UA and WebFetch); the Village of Winnetka's Police, FAQ, Resources, Walk-In, Medications, Sharps, Vacation Watch, Knox Box and Transit pages (all 200; no senior page, no taxi subsidy). FACT: the local results page for this search holds no public who-to-call page, so the Winnetka page (#471) fills a real gap; HYPOTHESIS: it can rank for '[town] senior services' as Skokie began to (positions 11 and 27 on 20 Dec). Candidate moves: (1) BUILT: the Winnetka who-to-call page, reviewed and verified, PR #471; (2) BUILT: verify-our-line reply to the Village's communications office em-1224w07 (answered us 16 Dec), to go when the page is live; (3) BUILT: a walled read request for the supervising session (New Trier Township's Dial-A-Ride, escorted rides, assistance pages) that would let Wilmette and Winnetka name the Township and open Glencoe and Kenilworth; ops/proposals/walled-read-new-trier-2026-12-23.md, NEXT.md section 4, growth.json. (4) Not taken: a Northfield page (Northfield Township and North Shore Senior Center already on the Northbrook page: near-duplicate risk until the 23 and 30 Dec reads say town pages are found). Read date: the Search Console read nearest 30 Dec for 'winnetka senior services' and the town pages; stop rule: as TOWN-PAGES stop_when (no click, listing or post visitor from any town page beyond Evanston by the read nearest 13 Jan 2027)."
+    },
     {
      "utc": "2026-12-23T00:48Z",
      "run": "cse_014eaiSdkfVJFMBTxKNSWNkd",
@@ -74945,18 +74962,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens open-field, 20 Dec 2026 (cse_014eaiScz7qpJquHY251HH57). Transfer examined: how Illinois child care resource and referral agencies (CCR&R) became the neutral first stop for parents choosing a booked-visit service. Read today (search results and summaries): ccrs.illinois.edu (16 state-funded agencies, one per service area, zip-code search), dhs.state.il.us child care page (free referrals; subsidy application filed through the agency), childcareaware.org Illinois page, hr.uillinois.edu (employer benefits page pointing staff to CCR&R), then for the senior-care analog idph.illinois.gov \"How to Select a Nursing Home\" checklist, ahcancal.org and ncoa.org consumer checklists, chicago.gov assisted living information. Repository checked first: research index (open house, realtor, grief, Google Business Profile, reddit all on file; \"child care resource\" 0 files) and the ledger. Candidates weighed: (1) be found the way CCR&R is: through an employer benefits page and a state-funded neutral line. Already covered: the employer benefits desk class was sent and gave nothing (13 Dec), and the state-funded neutral starting point for seniors (the Area Agency on Aging / care coordination units) is what EMAIL-VERIFY-LINE and the who-to-call pages already ride on. (2) a visit checklist handed out where families already are (physicians' offices), as CCR&R consumer education is. Covered: a touring checklist exists (checklist_opens is measured) and the physician, audiology or therapy practice class gave nothing (14 Dec). (3) piggyback on a subsidy application the way CCR&R handles CCAP: the senior analog (Benefit Access, SLP, Medicaid long-term care) already has live guides, and the Benefit Access guide is the site's best-clicking page (Search Console, period to 13 Dec: 438 impressions, 5 clicks). Verdict: empty sprint. The transfer is real but every part of it maps onto an approach already in the ledger (EMAIL-VERIFY-LINE, EMAIL-OFFER, TOWN-PAGES, DIRECTORIES) with read dates of 21 to 30 Dec pending; nothing new to build that would move a number before those reads."
-    },
-    {
-     "utc": "2026-12-20T14:59Z",
-     "run": "cse_014eaiSbY3AmWM27YM65A4SH",
-     "lens": "calendar",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Calendar lens, 20 Dec 2026 15:00Z. Read: strategy/calendar (19 moments; each in the next 75 days has an asset, a banked post or a task: 2027 Medicare/MSP/SLP/spousal figures by keys technical:medicare-2027-figures etc., MA OEP post P-JAN-MAOEP, Endeavor/Aetna post P-JAN-AETNA, tax season ACQ-887, AD registry PR #294, Alzheimer's coverage 2027 branch, Lunar New Year note, CJE and Wilmette library events, federal office turnover). Then ops/research/decision-search-map.md (19 Dec): the three largest local gaps (memory care 80 impr., assisted-living options 61, nursing homes 48) all wait on the owner's line D / Westminster Place presentation. Checked live today: /guides/nursing-homes-evanston/ 200, title and canonical correct, in sitemap: no technical defect, so no fix PR. nssc.org caregiver page 403 (Cloudflare) and evanston.libnet.info redirect: ACQ-1399 (b) still cannot be built. Candidate considered and dropped: a second rewrite of the respite page (corrected 15 Dec, no new evidence). Result: no project; the constraint is owner decisions and the #442 merge."
     }
    ],
    "lenses": [
@@ -75107,9 +75112,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 8,
-    "empty_minutes": 6,
-    "last_utc": "2026-12-23T00:48Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-23T01:19Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
