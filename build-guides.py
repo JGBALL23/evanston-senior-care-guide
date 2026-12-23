@@ -8765,7 +8765,7 @@ GUIDES = [
                    "a resident leave &mdash; see below."),
         "sources": srcs("idph_al_itr_form", "idoa_ltc_rights_page", "idoa_resident_rights_brochure", "idph_al_div", "idoa_ombudsman", "idoa_ombudsman_contact", "evanston_ombudsman",
                         "ilcs_al_75_cur", "ilcs_al_80_cur", "ilcs_al_95_cur", "pa_104_0191",
-                        "hfs_slp"),
+                        "hfs_slp", "hfs_slp_resident"),
         "body": [
             ("What IDPH's own form requires before a move-out", [
                 "<p>When a family searches for whether an Illinois assisted "
@@ -8830,12 +8830,19 @@ GUIDES = [
                 "matches a recognized ground for termination before deciding "
                 "whether to appeal.</p>",
                 "<p>If the reason is that the bill can no longer be paid "
-                "privately, ask about Illinois&rsquo; Supportive Living Program. "
+                "privately, ask HFS&rsquo;s Bureau of Long-Term Care "
+                "(<strong>217-782-0545</strong>, or <strong>844-528-8444</strong> "
+                "toll free) about Illinois&rsquo; Supportive Living Program. "
                 "HFS&rsquo;s page says the State &ldquo;developed the Supportive "
                 "Living Program (SLP) as an alternative to nursing home care for "
                 "low-income older persons and persons with physical disabilities "
                 "under Medicaid&rdquo;, and that &ldquo;The resident is responsible "
                 "for paying the cost of room and board at the facility.&rdquo; "
+                "The program pays only in a site HFS has certified for it, and "
+                "HFS&rsquo;s resident fact sheet lists the &ldquo;Assisted Living "
+                "and Shared Housing Act&rdquo; among the laws certified providers "
+                "are exempt from, so for a parent in an assisted living "
+                "establishment it means a move, not a way to stay. "
                 "<a href=\"/guides/illinois-supportive-living-program/\">The "
                 "Illinois Supportive Living Program, explained</a> sets out how the "
                 "money works and what to ask before applying.</p>",
