@@ -479,26 +479,6 @@
    "blocked": "Cause found: #427 prints the IDPH hotline in the form's own format inside a word-for-word quotation (\"800-252-4343\") while the sheet prints \"1-800-252-4343\"; tools/test_who_to_call_pdf.py (PHONE = (?:1-)?\\d{3}-\\d{3}-\\d{4}) compares the strings as written, so the same number reads as missing. The quotation cannot change, so the only fix is to the test (compare digits without a leading 1). That is a gate change: for the supervising session to decide, then a one-line test edit and the suites. #427 left out of the 20 Dec package."
   },
   {
-   "id": "ACQ-1494",
-   "task": "Read the holiday post hol-wil-1221 (Wilmette, posted 21 Dec) at +48 hours from Netlify totals: distinct Facebook arrivals tagged hol-wil-1221, the pages they went on to, tour-form views and tour requests; compare with the three 13-17 Dec test posts (ACQ-848) and the PJ11/PJ15 hook reads; record the number in the FB-LINK-POSTS ledger entry and say whether the reopen condition (a hook read at +48 hours that beats the old ones) is met.",
-   "workstream": "distribution",
-   "lane": "distribution",
-   "source": "plan",
-   "key": "distribution:read-hol-wil-1221-48h",
-   "priority": 2,
-   "evidence": "Netlify totals 21 Dec 09:05-20:57Z: 4 distinct facebook click ids with ?ref=hol-wil-1221 as referrer of follow-on requests (cse_014eaiSedatC6KRT2vWyMZXp monitor); ledger FB-LINK-POSTS reopen_when",
-   "expected_tour_acquisition_value": "decides with a measured number whether the holiday post form restores the Facebook channel that gave 34 of the first 57 qualified visits",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "the +48h count is in cloud.json metrics per_tag and the ledger entry, with a verdict: reopens / does not",
-   "status": "waiting_on_data",
-   "not_before_utc": "2026-12-23T21:00Z",
-   "score": 9.0,
-   "found_utc": "2026-12-21T21:03Z"
-  },
-  {
    "id": "ACQ-1538",
    "priority": 1,
    "status": "blocked",
@@ -41562,6 +41542,44 @@
    "lesson": "RELATED lists must hold exactly three guides; a new link replaces one whose inbound count stays at two or more.",
    "done_utc": "2026-12-23T20:23Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1494",
+   "task": "Read the holiday post hol-wil-1221 (Wilmette, posted 21 Dec) at +48 hours from Netlify totals: distinct Facebook arrivals tagged hol-wil-1221, the pages they went on to, tour-form views and tour requests; compare with the three 13-17 Dec test posts (ACQ-848) and the PJ11/PJ15 hook reads; record the number in the FB-LINK-POSTS ledger entry and say whether the reopen condition (a hook read at +48 hours that beats the old ones) is met.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "distribution:read-hol-wil-1221-48h",
+   "priority": 2,
+   "evidence": "Netlify totals 21 Dec 09:05-20:57Z: 4 distinct facebook click ids with ?ref=hol-wil-1221 as referrer of follow-on requests (cse_014eaiSedatC6KRT2vWyMZXp monitor); ledger FB-LINK-POSTS reopen_when",
+   "expected_tour_acquisition_value": "decides with a measured number whether the holiday post form restores the Facebook channel that gave 34 of the first 57 qualified visits",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the +48h count is in cloud.json metrics per_tag and the ledger entry, with a verdict: reopens / does not",
+   "status": "done",
+   "not_before_utc": "2026-12-23T21:00Z",
+   "score": 9.0,
+   "found_utc": "2026-12-21T21:03Z",
+   "result": "+48 h read of hol-wil-1221 (Wilmette holiday post, 21 Dec). It was first read at 15:46Z by cse_014eaiSePUokr7LhxCtA9EbF (PJ15 log) and confirmed here: Netlify browser requests 22 Dec 21:00Z to 23 Dec 20:5xZ show no hol-wil-1221 URL, so the total stays up to 4 Facebook arrivals, all on day one. 0 tour requests in both mailboxes; tour-form views and assessment starts for the tag are not separable (estimate, upper bound). The count is in cloud.json metrics per_tag (hol-wil-1221). Compared with the earlier posts: about 1.5 a post in the first 26 days, then 5 from 7 posts (about 0.7 a post); fb-lf-1215 about 3 on day one. Verdict: DOES NOT REOPEN FB-LINK-POSTS. One visitor more than fb-lf-1215 is an upper bound from a single post, again only on day one, and the ceiling is the pool of groups, not the hook. Recorded in the ledger (volume.result and now). PJ15's kill rule decides on 5 Jan (6 of 20 hol- visitors so far).",
+   "verdicts": [
+    {
+     "target": "FB-LINK-POSTS reopen condition",
+     "verdict": "does not reopen"
+    }
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "ledger FB-LINK-POSTS; cloud.json metrics per_tag hol-wil-1221"
+   },
+   "sources": [
+    "Netlify observability urls_with_query, browser, 22 Dec 21:00Z-23 Dec 20:5xZ",
+    "ops/cloud.json per_tag",
+    "PJ15 log 2026-12-23T15:46Z"
+   ],
+   "done_utc": "2026-12-23T20:45Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -41572,7 +41590,7 @@
   "picked": "ACQ-1580 done, ACQ-1581 done, ACQ-1582 done, ACQ-1583 done",
   "why": "Worked: 23 Dec Search Console read applied to 4 plays and PJ30; PR #477 links must-move guides to Evanston record pages; stopped: no-worthwhile-work; resume: monitor 20:28Z, 30 Dec read"
  },
- "last_verified_action": "ACQ-1586 done 2026-12-23T20:23Z: Review PR #478 (claude/link-caregiver-groups-evanston, against main 9a1335e0): the Evanston caregiver groups page (live 23 Dec, two inbound related links) is n…",
+ "last_verified_action": "ACQ-1494 done 2026-12-23T20:45Z: +48 h read of hol-wil-1221 (Wilmette holiday post, 21 Dec). It was first read at 15:46Z by cse_014eaiSePUokr7LhxCtA9EbF (PJ15 log) and confirmed here: Netlify …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42649,29 +42667,26 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdLkp95c4j5H4dvifW",
-   "utc": "2026-12-23T20:44Z",
+   "utc": "2026-12-23T20:45Z",
    "since_utc": "2026-12-23T20:12Z",
    "stock_ready_start": 33,
    "time_s": {
     "monitor": 218,
-    "tasks": 249,
+    "tasks": 1537,
     "planning": 160,
     "projects": 75,
     "lab: nothing found": 12
    },
-   "mark_utc": "2026-12-23T20:23:54Z",
+   "mark_utc": "2026-12-23T20:45:22Z",
    "deliverables": [
     "verification:PR 473 / main 9a1335e0",
     "verdict:cloud.json scoreboard.search_console_queries read 2026-12-23T18:56Z",
     "email_draft:ops/proposals/reply-faith-outreach-2026-12-23.md",
     "project:PJ30 search",
-    "pr:#478"
+    "pr:#478",
+    "verdict:ledger FB-LINK-POSTS; cloud.json metrics per_tag hol-wil-1221"
    ],
-   "productive_min": 3,
-   "current": {
-    "what": "discover:local-seo",
-    "since_utc": "2026-12-23T20:24Z"
-   }
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-23T20:15Z"
