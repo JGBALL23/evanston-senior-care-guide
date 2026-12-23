@@ -41487,10 +41487,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdkfVJFMBTxKNSWNkd",
-   "utc": "2026-12-23T00:47Z",
+   "utc": "2026-12-23T00:49Z",
    "since_utc": "2026-12-23T00:27Z",
    "stock_ready_start": 93,
-   "productive_min": 0,
+   "productive_min": 2,
    "deliverables": [
     "verification:ops/reviews/live/caregiver-support-groups-evanston.md",
     "pr:#468",
@@ -41499,13 +41499,10 @@
    ],
    "time_s": {
     "tasks": 1141,
-    "planning": 88
+    "planning": 88,
+    "lab: nothing found": 89
    },
-   "mark_utc": "2026-12-23T00:47:29Z",
-   "current": {
-    "what": "plan:build",
-    "since_utc": "2026-12-23T00:47Z"
-   }
+   "mark_utc": "2026-12-23T00:48:58Z"
   },
   "monitor": {
    "last_utc": "2026-12-22T20:43Z"
@@ -73878,10 +73875,10 @@
      "marker": null
     },
     "partners": {
-     "last_utc": "2026-12-22T14:58Z",
-     "run": "cse_014eaiSd7ZZxswWU354vDExx",
+     "last_utc": "2026-12-23T00:48Z",
+     "run": "cse_014eaiSdkfVJFMBTxKNSWNkd",
      "project": null,
-     "result": "Lab look, 22 Dec 2026 (cse_014eaiSd7ZZxswWU354vDExx), lens partners: which pages that families read for Evanston senior-care questions do not list the guide, and what their keepers need. Sources read today: web results for \"memory care Evanston IL resources for families\" and \"Evanston senior services choosing assisted living\" (top non-commercial results: cityofevanston.org Senior Services, Levy Center Senior Resources and Dementia Friendly Evanston Resources pages; epl.org directory; brain.northwestern.edu); epl.org/community-organizations-directory/wpbdp_category/senior, /nursing-care/ and /…",
+     "result": "LAB LOOK, lens partners, 23 Dec 2026 (session cse_014eaiSdkfVJFMBTxKNSWNkd). Sources read today: placement_watch.py over its 16 watched pages (all HTTP 200; placements seen 2, unchanged: the State representative's seniors page and 2-1-1); elderwerks.org about, home, list and contact pages; communityresourcefinder.org listing 3931986; the City of Evanston's Dementia Friendly Evanston Resources page; brain.northwestern.edu support-groups page; nilestownshipgov.com (bot check, walled); Gmail sent (counts only) for cityofevanston.org and the Mesulam Center's general address. Candidates weighed: (…",
      "marker": null
     },
     "conversion": {
@@ -73963,6 +73960,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-23T00:48Z",
+     "run": "cse_014eaiSdkfVJFMBTxKNSWNkd",
+     "lens": "partners",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "quick": true,
+     "result": "LAB LOOK, lens partners, 23 Dec 2026 (session cse_014eaiSdkfVJFMBTxKNSWNkd). Sources read today: placement_watch.py over its 16 watched pages (all HTTP 200; placements seen 2, unchanged: the State representative's seniors page and 2-1-1); elderwerks.org about, home, list and contact pages; communityresourcefinder.org listing 3931986; the City of Evanston's Dementia Friendly Evanston Resources page; brain.northwestern.edu support-groups page; nilestownshipgov.com (bot check, walled); Gmail sent (counts only) for cityofevanston.org and the Mesulam Center's general address. Candidates weighed: (1) Elderwerks, the one organisation that asked to be listed: its next step is built tonight, review PR #469 on main (six pages, reader verdict publish-ready); the operator tells it in its thread once live. Nothing more to build. (2) City Dementia Friendly Evanston page (watched; families choosing memory care read it): its general aging address had a first email on 18 Nov and a follow-up on 3 Dec, no answer. A third ask exceeds the owner's one follow-up. Worth noting for the operator: the page says caregiver groups are all virtual while the Association lists an in-person group at the Main Library; that fact is on our caregiver page (#468) and could be mentioned if the City ever answers. (3) The City's memory cafe program address: the same organisation already asked twice; writing to a second City inbox about the same page reads as going around the silence. Not drafted. (4) Mesulam Institute support-groups page (watched): answered 8 Dec, follow-up sent 17 Dec; its next step waits on that reply. Nothing to add. (5) Niles Township pages (Skokie, Morton Grove, Lincolnwood families): CivicPlus bot check, so 16 older quotations on four live pages cannot be re-read here; listed in ops/operator/walled-sites.md for the supervising session's browser. Verdict: empty sprint. The partners pool reachable from this environment is worked; the next placement step is #469 going live and the reads of 24 and 26 Dec (PJ14, PJ31) and the nfa sends from 29 Dec."
+    },
     {
      "utc": "2026-12-23T00:00Z",
      "run": "cse_014eaiSaVDUQPTmRs7EQt3GK",
@@ -74701,18 +74710,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Calendar lens, 20 Dec 2026 15:00Z. Read: strategy/calendar (19 moments; each in the next 75 days has an asset, a banked post or a task: 2027 Medicare/MSP/SLP/spousal figures by keys technical:medicare-2027-figures etc., MA OEP post P-JAN-MAOEP, Endeavor/Aetna post P-JAN-AETNA, tax season ACQ-887, AD registry PR #294, Alzheimer's coverage 2027 branch, Lunar New Year note, CJE and Wilmette library events, federal office turnover). Then ops/research/decision-search-map.md (19 Dec): the three largest local gaps (memory care 80 impr., assisted-living options 61, nursing homes 48) all wait on the owner's line D / Westminster Place presentation. Checked live today: /guides/nursing-homes-evanston/ 200, title and canonical correct, in sitemap: no technical defect, so no fix PR. nssc.org caregiver page 403 (Cloudflare) and evanston.libnet.info redirect: ACQ-1399 (b) still cannot be built. Candidate considered and dropped: a second rewrite of the respite page (corrected 15 Dec, no new evidence). Result: no project; the constraint is owner decisions and the #442 merge."
-    },
-    {
-     "utc": "2026-12-20T14:30Z",
-     "run": "cse_014eaiSezQ2Ek6oVrB2diCkn",
-     "lens": "retrospective",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lens retrospective, 20 Dec 2026 14:3xZ, worker cse_014eaiSezQ2Ek6oVrB2diCkn. Records read this session: ops/research/retrospective-2026-12-17.md (the last full ranking); loopctl.py outcomes --days 28 (112 qualified visitors: other 54, facebook 34, search 13, referral 11; 6 tour-form views, 5 assessment starts, 0 inquiries); loopctl.py report (24 h: 32 sessions closed, 21 of them searched-nothing; 60 deliverables, 22 of them verifications); planner/projects (33, 20 live); the ledger (29 entries); the Search Console query and page list in this run's launch data (the 16 Dec read, older than the 19 Dec read already used). Candidates weighed: (1) re-rank the live projects: the 17 Dec ranking still holds, because no read that would move it has arrived (PJ15's X15 read is 21 Dec 13:00Z, PJ30/PJ06 wait for the 23 Dec Search Console read, PJ23/PJ14 for 24-28 Dec); 20 live, so nothing is parked. (2) The record's newest shape: 21 of 32 sessions in 24 hours found nothing, while every live strategy waits on a dated read or on the owner; more sessions before those dates add cost (Make operations, usage) and no families. This is a recommendation for the supervising session, already argued in ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md; no rule is changed here. (3) The two zero-click giants (does-medicare-pay-for-senior-care 1,631 impressions at 38; va-caregiver-support-program 593 at 51): their title change is being measured from 28 Dec (ACQ-492); nothing new to queue. Verdict: empty sprint. Nothing built; the next things worth doing are event-dated: package #442 merge (~15:10Z) releases ACQ-1450/1451 (re-cut #429 and #440), ACQ-1390 and ACQ-1402."
     }
    ],
    "lenses": [
@@ -74863,9 +74860,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 7,
-    "empty_minutes": 5,
-    "last_utc": "2026-12-23T00:00Z",
+    "empty_streak": 8,
+    "empty_minutes": 6,
+    "last_utc": "2026-12-23T00:48Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
