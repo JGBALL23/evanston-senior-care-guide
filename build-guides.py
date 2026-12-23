@@ -8912,6 +8912,12 @@ GUIDES = [
                 '<a href="/guides/evanston-who-to-call/">Who to call in '
                 "Evanston</a> lists the City&rsquo;s other offices for older "
                 "adults.</p>",
+                "<p>If your parent will need another place in Evanston, this site "
+                "has <a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared "
+                "housing establishments IDPH&rsquo;s lookup lists in Evanston</a>, "
+                "<a href=\"/guides/memory-care-evanston/\">how to check memory care in Evanston</a> "
+                "and <a href=\"/guides/nursing-homes-evanston/\">how to check a nursing home in "
+                "Evanston</a>.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>This page covers assisted living and shared housing "
@@ -15463,7 +15469,9 @@ GUIDES = [
                 "Medicaid pays for long-term care</a>, and the rules on gifts and "
                 "transfers in "
                 '<a href="/guides/illinois-medicaid-look-back-period/">the Illinois '
-                "Medicaid look-back period</a>.</p>",
+                "Medicaid look-back period</a>. If the nursing home is to be in "
+                "Evanston, <a href=\"/guides/nursing-homes-evanston/\">how to check a nursing home "
+                "in Evanston</a> is on this site.</p>",
                 "<p>If your parent has a spouse still living at home, HFS&rsquo;s "
                 "brochure HFS 3191 explains what the spouse may keep. It says: "
                 "&ldquo;When you go into a nursing home, your spouse may keep your "
@@ -19441,6 +19449,12 @@ GUIDES = [
                 "own records before you visit: <a href=\"/guides/check-illinois-inspection-records/\">"
                 "how to check Illinois inspection records</a> explains where they "
                 "are.</li>"
+                "<li>If the next place is to be in Evanston, this site has "
+                "<a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a>, "
+                "<a href=\"/guides/memory-care-evanston/\">how to check memory care in Evanston</a> "
+                "and <a href=\"/guides/nursing-homes-evanston/\">how to check a nursing home in "
+                "Evanston</a>.</li>"
                 "</ul>",
                 "<p>Visit before your parent decides. The ombudsman&rsquo;s manual "
                 "names choosing a new place and visiting it first among the rights "
@@ -22931,7 +22945,10 @@ GUIDES = [
                 "<p>Ask every community the same questions and keep the written "
                 "answers. The free tour checklist covers the rest of the visit: "
                 '<a href="/downloads/senior-living-tour-checklist.pdf">download the '
-                "tour checklist (PDF)</a>.</p>",
+                "tour checklist (PDF)</a>. If you are touring in Evanston, "
+                "<a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a> are on "
+                "this site.</p>",
             ]),
             ("Compare two offers on the full cost over 12 months", [
                 "<p>Two offers with different specials are easier to compare as a "
@@ -23320,6 +23337,12 @@ GUIDES = [
                 "before signing. If your parent has dementia and asks to leave, "
                 '<a href="/guides/parent-with-dementia-wandering-missing-illinois/">the '
                 "guide on wandering and going missing</a> covers the safety side.</p>",
+                "<p>If you are looking in Evanston, this site has "
+                "<a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a>, "
+                "<a href=\"/guides/memory-care-evanston/\">how to check memory care in Evanston</a> "
+                "and <a href=\"/guides/nursing-homes-evanston/\">how to check a nursing home in "
+                "Evanston</a>.</p>",
                 "<p>This page explains Illinois rules in plain words from the sources "
                 "listed below; it is not legal advice.</p>",
             ]),
