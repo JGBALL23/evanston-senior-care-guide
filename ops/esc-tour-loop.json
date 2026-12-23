@@ -41585,10 +41585,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-23T22:45Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-23T18:56Z)",
+  "utc": "2026-12-23T23:15Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-23)",
   "picked": "none",
-  "why": "Worked: channel-yield sweep +0, lab look on nursing-home searches (owner line D); stopped: no-worthwhile-work; resume: GSC read after 27 Dec or an owner answer"
+  "why": "Worked: demand and conversion planned +0, objectives lab look empty (search up, inquiries held by owner lines); stopped: no-worthwhile-work; resume: GSC read after 27 Dec or owner answer"
  },
  "last_verified_action": "ACQ-1494 done 2026-12-23T20:45Z: +48 h read of hol-wil-1221 (Wilmette holiday post, 21 Dec). It was first read at 15:46Z by cse_014eaiSePUokr7LhxCtA9EbF (PJ15 log) and confirmed here: Netlify …",
  "last_stop": {
@@ -42666,21 +42666,153 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbRbyFhpt4PNGoLpH1",
-   "utc": "2026-12-23T23:14Z",
-   "since_utc": "2026-12-23T23:12Z",
-   "stock_ready_start": 33,
-   "time_s": {
-    "planning": 107,
-    "lab: nothing found": 44
-   },
-   "mark_utc": "2026-12-23T23:14:31Z",
-   "productive_min": 1
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-23T20:15Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbRbyFhpt4PNGoLpH1",
+    "start_utc": "2026-12-23T23:12Z",
+    "end_utc": "2026-12-23T23:15Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-23)",
+    "time_by_kind": {
+     "planning": 2,
+     "lab: nothing found": 1,
+     "close": 1
+    },
+    "helper": {
+     "calls": 18,
+     "chars": 87526,
+     "status_calls": 1,
+     "status_chars": 57293,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 1
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 352 the": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep"
+     ],
+     "annex_chars": 5857
+    },
+    "outcome": "Worked: demand and conversion planned +0, objectives lab look empty (search up, inquiries held by owner lines); stopped: no-worthwhile-work; resume: GSC read after 27 Dec or owner answer",
+    "done": 0,
+    "changed": 3,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-24T01:16Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 3.6,
+    "budget_used_hours_7d": 14.8,
+    "productive_min": 1,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "class": "searched-nothing",
+    "stop": {
+     "reconsidered": "23 Dec 23:1xZ. What holds the business back: 0 family inquiries; 93 qualified visitors, 6 tour-form views, 5 assessment starts in 28 days. Search Console halves (23 Nov-6 Dec vs 7-20 Dec): impressions 2,565 to 3,042, clicks 11 to 25, position 32.5 to 31.3: reach is moving, inquiries are not. No ready task, no recheck, monitor not due, all 13 investigation areas done. Inbox since the 22:13Z pass: one organisation message at 22:14Z, already handled by the operator's evening block (commit 99503aa); no tour request. Planned demand and conversion (+0, reasons in plan-done). Lab look on the objectives lens (records): empty; the inquiry objective's cheapest tests are owner lines C, D and F.",
+     "open": {
+      "play": {
+       "basis": "needs-evidence",
+       "why": "TOWN-PAGES, EASIER-LOCAL-SEARCHES and WHO-HELPS-CHOOSE need a Search Console read whose period ends after 27 Dec or 4 Jan (today's ends 20 Dec); HOME-CARE-STATE-LIST waits for IDPH's flyer, re-read on or after 1 Jan 202…"
+      },
+      "operator stock": {
+       "basis": "low-value",
+       "why": "Sending days 24, 28 and 29 Dec hold 5, 8 and 19 items over the holiday week; 34 classes are recorded used_up between 13 and 22 Dec, and no new list, route or page that fits has appeared since the 22:42Z session said the…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "Lab look done this session (objectives lens): empty; the outside look at local results pages was done at 18:57Z today and repeating it is redundant research."
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "Demand and conversion planned this session (+0); the other six lanes were planned +0 between 21:13Z and 22:13Z on the same Search Console read; no new read, reply or merge since."
+      },
+      "backlog discovery": {
+       "basis": "needs-evidence",
+       "why": "The fallback avenues rest on the same evidence the lanes and lab used today; no new data source since 22:13Z."
+      }
+     },
+     "constraint": {
+      "ten_times": "Ten times the reach of choosing families needs the local record and comparison pages live (line D) and a way of earning chosen; both are the owner's.",
+      "next_best": "Measure the town pages and the groups page at the first Search Console read whose period ends after 27 Dec; the 24 Dec PJ14 read; the 24 Dec 14:00Z package cut.",
+      "worthwhile_when": "A Search Console read with a period ending after 27 Dec, an owner answer on line C, D, F or the way of earning, an organisation reply, a tour request, or a new page going live that names an organisation not yet written to."
+     }
+    },
+    "considered": "plan demand +0 (GSC queries vs 146-URL sitemap and DEMAND.md); plan conversion +0 (owner's 16 Dec hold, line C); lab objectives empty; inbox since 22:13Z: 1 org message already handled by operator, 0 tour requests; other six lanes planned +0 21:13-22:13Z, skipped; stock skipped (low-value, see stop statement); plays wait on reads after 27 Dec / 4 Jan or owner lines C, D, F. Note for the supervising session: the Control row carries a field saying the procedure length (37034) differs from the verified core (36807).",
+    "resume_when": "a Search Console read whose period ends after 27 Dec; an owner answer on line C, D, F or the way of earning; an organisation reply or tour request; the 24 Dec 14:00Z package cut",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-23T23:15Z",
+      "run": "cse_014eaiSbRbyFhpt4PNGoLpH1",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "objectives",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "markets"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 33,
+     "ready_end": 33,
+     "target": 384,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 6,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: EMAIL-VERIFY-LINE, next step: operator: send fu-1228n01, fu-1228s01 and em-1228v01 from 28 Dec. Worker: when the next town page or a guide naming a new local service goes live, pool-check its outside…",
+     "play: TOWN-PAGES, next step: Worker: the Search Console read of 30 Dec (or the first one whose period ends after 27 Dec) decides the next town: compare impressions and position of the eight pages li…",
+     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "operator stock: short by 352 (first day to fill: 2026-12-24)",
+     "project discovery: lens markets",
+     "planning: build, publish, search, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSaqKTNbxfoCk36VUU9",
     "start_utc": "2026-12-23T22:42Z",
@@ -53670,133 +53802,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSe2VkLYRwkxcjvyiqv",
-    "start_utc": "2026-12-21T02:11Z",
-    "end_utc": "2026-12-21T02:13Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16)",
-    "time_by_kind": {
-     "planning": 2,
-     "close": 1
-    },
-    "helper": {
-     "calls": 15,
-     "chars": 96574,
-     "status_calls": 1,
-     "status_chars": 45544,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 2
-    },
-    "refused_by": {
-     "close: OPERATOR STOCK is short by 44 the": 2
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "keep"
-     ],
-     "annex_chars": 5857
-    },
-    "outcome": "Worked: demand and conversion re-planned, nothing new passes the gate; stopped: no-worthwhile-work; resume: window 12:00Z, package cut 14:00Z, reads 23 Dec",
-    "done": 0,
-    "changed": 2,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-21T04:00Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 6.6,
-    "budget_used_hours_7d": 17.1,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "class": "searched-nothing",
-    "stop": {
-     "reconsidered": "What holds the business back by the numbers (28 days to 20 Dec): 112 qualified visitors (facebook 34, search 13, referral 11), 6 tour-form views, 5 assessment starts, 0 inquiries. Search Console read of 16 Dec (this launch's payload): one national Medicare page holds 1,631 of the impressions at position 38 with 0 clicks; local-intent pages sit at positions 60-90 (assisted-living-evanston 71, memory care evanston 73). I weighed: a new local page per uncovered query (every cluster with 9+ impressions is already served or pending, memory care Evanston in PR #433 held for him); more outreach (all 34 classes recorded used up 13-20 Dec; ledger EMAIL-OFFER failed-hypothesis, EMAIL-VERIFY-LINE exha…",
-     "open": {
-      "operator stock": {
-       "basis": "low-value",
-       "why": "106 ready cover the 21 and 22 Dec sending days; all 34 classes gave nothing within the last 8 days and no new list, route or page has appeared since; the window closes at 04:00Z, under the forty minutes one class needs,…"
-      },
-      "project discovery": {
-       "basis": "needs-evidence",
-       "why": "The suggested retrospective lens rests on results read on 23, 24 and 26 Dec (TOWN-PAGES, ANSWER-TO-PLACEMENT, SEARCH-STATEWIDE); my own look at the 16 Dec query read found no unserved local cluster, so a project now wou…"
-      },
-      "planning": {
-       "basis": "low-value",
-       "why": "This session planned its two lanes (demand and conversion, +0 each on the 16 Dec read); the other six lanes were planned in the last five hours on the same evidence and no new read has arrived since."
-      },
-      "backlog discovery": {
-       "basis": "needs-evidence",
-       "why": "The frontier has 0 open questions after 991 explored; the avenues (needs, search, channels, quality) draw on the same 16 Dec read and the used-up classes; the 23 Dec Search Console read is the next new evidence."
-      }
-     }
-    },
-    "considered": "lanes demand (+0) and conversion (+0) planned; other six planned in last 5h by earlier sessions; queue all waiting on dated reads or owner; stock classes all used up; ledger read; lab look at the 16 Dec query read",
-    "resume_when": "2026-12-21T12:00Z window opens; package cut 14:00Z; waiting tasks due 15:00-15:40Z",
-    "sweep_due_left": [],
-    "sessions_24h": 27,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-21T02:13Z",
-      "run": "cse_014eaiSe2VkLYRwkxcjvyiqv",
-      "explorations": 0,
-      "avenue_classes": [],
-      "tasks_added": 0,
-      "skipped": "frontier empty and every avenue draws on the 16 Dec read already worked by earlier sessions; next new evidence is the 23 Dec Search Console read",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "retrospective"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 106,
-     "ready_end": 106,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "operator stock: short by 44 (first day to fill: 2026-12-23)",
-     "project discovery: lens retrospective",
-     "planning: build, publish, search, technical",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-23T22:45Z",
+   "written_utc": "2026-12-23T23:15Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -81893,5 +81902,5 @@
   "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026.",
   "revised_note_1222": "The time split (about 80, 15 and 5 per cent; written on 26 Nov 2026 as an owner rule of 17 Nov, a sentence found in no record of his words) was retired entirely by the owner on 22 Dec 2026, 15:34 Chicago: \"Retire the 80/15/5 allocation entirely. Dynamically allocate effort according to the highest-impact business constraint.\" The plan holds no share of time, percentage or fixed order of kinds of work; strategy/constraint says what holds the business back and work is ranked against it. Set by the supervising session on his word."
  },
- "next_discovery": "Next: the daily package cut 24 Dec 14:00Z; a Search Console read whose period ends after 27 Dec (TOWN-PAGES, EASIER-LOCAL-SEARCHES); IDPH home care flyer from 1 Jan; organisation answers after the holidays. Waiting on Joseph: lines A, C, D, F, the way of earning, paid local search."
+ "next_discovery": "Next due: the 24 Dec 14:00Z package cut and the PJ14 read (24 Dec); plays read from the first Search Console read whose period ends after 27 Dec; IDPH home care flyer from 1 Jan. Waits on Joseph: lines A, C, D (#418, #432-#439, ACQ-1435), F, the way of earning and paid local search."
 }
