@@ -42335,21 +42335,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeMXyKcw5MgptZZpz9",
-   "utc": "2026-12-23T16:32Z",
+   "utc": "2026-12-23T16:35Z",
    "since_utc": "2026-12-23T16:27Z",
    "stock_ready_start": 94,
-   "productive_min": 2,
+   "productive_min": 3,
    "deliverables": [
     "project:PJ03 execute",
     "project:PJ06 search",
-    "stock:verify-our-line follow-up +3 (ready 97 of 207)"
+    "stock:verify-our-line follow-up +3 (ready 97 of 207)",
+    "lab:operations built packet:ops/tools/followup_pool.py"
    ],
    "time_s": {
     "projects": 85,
     "lab: nothing found": 71,
-    "stock": 167
+    "stock": 167,
+    "lab": 163
    },
-   "mark_utc": "2026-12-23T16:32:23Z",
+   "mark_utc": "2026-12-23T16:35:06Z",
    "stock_ready_last": 97
   },
   "monitor": {
@@ -75049,10 +75051,10 @@
      "marker": null
     },
     "operations": {
-     "last_utc": "2026-12-22T17:09Z",
-     "run": "cse_014eaiSdi7DEt7W751bcMDEh",
+     "last_utc": "2026-12-23T16:35Z",
+     "run": "cse_014eaiSeMXyKcw5MgptZZpz9",
      "project": null,
-     "result": "Lens operations, 22 Dec. Yesterday's numbers (efficiency, 24 h): 28 sessions, median 5 minutes, 26 closed no-worthwhile-work. The 21 Dec change under test is the supervisor's, not mine to judge; I give no verdict on it. Rework this session: (1) check-citations.sh ran in the background while I committed, so its temporary .ilga-bundle.pem went into the PR commit and the independent reader had to flag it. (2) Two of three reader rounds reopened a sentence next to the one I had changed (payer scope within the same diagram item). What I built: ops/tools/site-commit-guard.sh, which refuses a commit…",
+     "result": "Lab look, lens operations, 23 Dec 2026, cse_014eaiSeMXyKcw5MgptZZpz9. Yesterday's change judged: none is under test in planner/improve/log since 22 Dec, and the short-sessions problem (loopctl efficiency, last 24 h: 29 sessions, median 6 minutes, 26 under 30 minutes, 27 closed no-worthwhile-work, 5.55 runtime hours) already has its proposal, ops/improve/proposals/2026-12-21-short-sessions.md, so I wrote no second one. The habit that cost the most this session was finding who may get the one follow-up. growth.json items alone gave 84 candidates for 14-18 Dec, but one of the first I checked (No…",
      "marker": null
     },
     "model": {
@@ -75064,6 +75066,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-23T16:35Z",
+     "run": "cse_014eaiSeMXyKcw5MgptZZpz9",
+     "lens": "operations",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/tools/followup_pool.py"
+     ],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "quick": false,
+     "result": "Lab look, lens operations, 23 Dec 2026, cse_014eaiSeMXyKcw5MgptZZpz9. Yesterday's change judged: none is under test in planner/improve/log since 22 Dec, and the short-sessions problem (loopctl efficiency, last 24 h: 29 sessions, median 6 minutes, 26 under 30 minutes, 27 closed no-worthwhile-work, 5.55 runtime hours) already has its proposal, ops/improve/proposals/2026-12-21-short-sessions.md, so I wrote no second one. The habit that cost the most this session was finding who may get the one follow-up. growth.json items alone gave 84 candidates for 14-18 Dec, but one of the first I checked (Northfield Township, em-1210r28) had already had its follow-up on 14 Dec (em-1214n02). Only state.json actions and Gmail showed it, because growth.json has no follow_up_to for it. A session trusting growth.json would have sent a third email. FIX, built: ops/tools/followup_pool.py counts completed emails per domain hash in state.json actions and excludes answered, bounced and closed domains and tags already followed. With --pages it shows which live pages name the organisation, the verify-our-line follow-up the stock ranks first. Run 23 Dec: 167 organisations in the pool (5-45 days). 8 are named on a live page, 6 of them verify-our-line first emails, where a follow-up would repeat the question. It printed none of the three libraries batched today and not Northfield Township, so it is correct on the cases seen. Method line added. Second finding, recorded as a method: tagged email hits at send time are mail-security scanner bursts, not visitors (lab look, lens experiments, the same session)."
+    },
     {
      "utc": "2026-12-23T16:29Z",
      "run": "cse_014eaiSeMXyKcw5MgptZZpz9",
@@ -75809,18 +75825,6 @@
      "minutes": 1,
      "quick": true,
      "result": "Lab look, 21 Dec 2026 (cse_014eaiScNSVV4JPgLSh8h6zy), a question of my own under the offered competitors lens (examined 18, 19 and 20 Dec, all empty): do the assisted-living-specific queries in the Search Console read carried by this session's fire payload (Make read of 16 Dec, period 16 Nov-13 Dec, already on file; no newer read than 19 Dec) land on a page that names assisted living, and is the waitlist gap noted on 20 Dec real? Read this session: the fire payload's query and page rows; main's _dist/guides titles and bodies (clone of main, 21 Dec). Candidates: (a) 'illinois assisted living ombudsman' (19 impressions, position 45.9): /guides/illinois-long-term-care-ombudsman/ exists, title names Evanston and Cook, not assisted living; a title change on a live page for about 19 impressions a month is too small to move a number before the LOCAL-INTENT reads of 23 and 30 Dec: watch, not built. (b) 'assisted living responsible party' (13 impressions, 31.5): /guides/illinois-nursing-home-responsible-party/ (56 impressions, 30.7) answers it; assisted-living-quote-checklist also covers it; watch for the 23 Dec read. (c) Waitlists and availability (20 Dec note): 7 live guides already discuss waiting lists (grep of main, 21 Dec); no gap. Verdict: empty look, nothing built. Reopen: the Search Console read of 23 Dec shows (a) or (b) above 40 impressions or inside position 20."
-    },
-    {
-     "utc": "2026-12-20T23:42Z",
-     "run": "cse_014eaiSecNhio3L82xZvihXU",
-     "lens": "search-demand",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lab look, 20 Dec 2026 (cse_014eaiSecNhio3L82xZvihXU), records lens search-demand with a question of my own: is there any search gap a local choosing family shows that needs neither the owner nor a dated event, and that no queued task already holds? Read this session: ops/research/gsc-2026-12-19-chrome.md (newest read; the fire payload carries the older 16 Dec read, so no new evidence arrived), ops/research/decision-search-map.md (first ten gaps), ledger entries GEOGRAPHY, EASIER-LOCAL-SEARCHES, HOME-CARE-STATE-LIST, MODEL, the 27 queued tasks and their dates, open PRs 418 and 432-438 and 446 (state and titles via gh api). Candidates weighed: (1) memory care / dementia / assisted-living options / nursing homes in Evanston, 189 of 302 local impressions: all wait on owner line D (#418, #432-#438) - owner-approval. (2) national Medicare-and-assisted-living queries (page /guides/does-medicare-pay-for-senior-care/, 1,472 impressions, position 38.4): ledger SEARCH-STATEWIDE says these searchers are not local families; no new evidence - low-value. (3) respite and caregiver support (EASIER-LOCAL-SEARCHES): ACQ-1399 dated 21 Dec 15:00Z - external-event/date. (4) home care state list (HOME-CARE-STATE-LIST): ACQ-1401 dated 5 Jan 2027 when the Act is in force - external-event. (5) town searches beyond Evanston (GEOGRAPHY): no query for any other town in the 19 Dec read; reopens with the 23 Dec read - needs-evidence. (6) ways of earning (MODEL): needs-owner, nothing for a worker until he answers. Verdict: empty sprint. Nothing passed that is not already queued, dated or waiting on the owner; building more now would add to stuck PRs (build lane has 4 unshipped) and is the busywork the owner ruled out."
     }
    ],
    "lenses": [
@@ -75971,9 +75975,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
+    "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-23T16:29Z",
+    "last_utc": "2026-12-23T16:35Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -78429,11 +78433,6 @@
    },
    "methods": [
     {
-     "utc": "2026-12-13T05:09Z",
-     "run": "cse_014eaiSbqLyhRzJdp1xNgPcd",
-     "text": "When a lab sprint is due, skip reading fallback.recent and the lens evidence it will not use; read fields with python -c, and run a second status only when work changed (second status was 11,039 vs 26,439 characters on 13 Dec)."
-    },
-    {
      "utc": "2026-12-13T05:32Z",
      "run": "cse_014eaiSbqLyhRzJdp1xNgPcd",
      "text": "Before queueing a DEMAND topic or building on drafts, check its sources' hosts against drafts' check-guides.js (no ilga.gov there): statute-based guides go as review PRs against main (ACQ-525, 6 Dec; PR #284 on 13 Dec)."
@@ -78487,6 +78486,11 @@
      "utc": "2026-12-22T17:09Z",
      "run": "cse_014eaiSdi7DEt7W751bcMDEh",
      "text": "Before git add -A in a site clone run bash ops/tools/site-commit-guard.sh <clone> (stray .ilga-bundle.pem reached PR 462 on 22 Dec). In an accuracy fix rewrite the whole item holding a payer rule: 2 of 3 reader rounds reopened a neighbour."
+    },
+    {
+     "utc": "2026-12-23T16:35Z",
+     "run": "cse_014eaiSeMXyKcw5MgptZZpz9",
+     "text": "List one-follow-up candidates with ops/tools/followup_pool.py (counts sends per domain in state.json), not growth.json alone: em-1210r28 looked open there but had em-1214n02 (23 Dec), a third email averted."
     }
    ],
    "log": [
