@@ -536,34 +536,19 @@
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
   },
   {
-   "id": "ACQ-1574",
-   "task": "THE TRANSPORT PAGE'S OPEN POINT: WHICH RESERVATION LINE AN EVANSTON RIDER CALLS FOR ADA PARATRANSIT. The verify email em-1223v02 (23 Dec) asked the transit agency's passenger services desk; its answer the same hour is a standard one (travel information is now given by the regional transit authority's line; its own customer relations line takes further questions) and does not name the reservation line. /guides/senior-transportation-evanston/ therefore still says how ADA Paratransit is booked and what it costs but gives no number to call. Read the agency's own ADA Paratransit page and the regional transit authority's page that day: if either prints the reservation number for trips that start in Evanston (north suburban Cook County), and whether it changes for a trip that ends in Chicago, add it to the page with that source, in the page's existing form. If neither page prints it plainly, add nothing and say so in the task's result. Nothing is taken from the email itself, and nobody is telephoned.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "supervisor",
-   "key": "transport-page-ada-paratransit-reservation-line-20261223",
-   "priority": 2,
-   "evidence": "Search Console, read 23 Dec for 15 to 21 Dec: /guides/senior-transportation-evanston/ has 1 click from 17 impressions at position 8.5, and the one query that brought a click in the week is 'free rides for seniors to medical appointments'. The page ranks and is read; the number to call is the step a family needs next.",
-   "expected_tour_acquisition_value": "A local page that already draws search readers gives the next step itself; families that find the guide useful once are the ones who come back to the assessment and the tour form.",
-   "executor": "worker (review pull request)",
-   "done_when": "A review pull request adds the reservation line with its official source, read that day and checked by the independent reader, or the task's result says that neither official page prints it and nothing was added.",
-   "status": "ready",
-   "found_utc": "2026-12-23T16:35Z"
-  },
-  {
-   "id": "ACQ-1577",
-   "task": "Verify the sentences commit da5dd1a on branch claude/transport-ada-booking-line changed in senior-transportation-evanston (the reader's recommended additions)",
+   "id": "ACQ-1578",
+   "task": "Review the page senior-transportation-evanston as it stands at commit da5dd1a on branch claude/transport-ada-booking-line (whole-page packet before packaging PR #476)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify-live:senior-transportation-evanston:da5dd1a",
+   "key": "rereview:senior-transportation-evanston",
    "priority": 1,
-   "evidence": "ACQ-1574 commit da5dd1a, 23 Dec 2026",
-   "expected_tour_acquisition_value": "No sentence ships before a second reader verified it; the page ranks at position 8.5 and a family needs the number to call.",
+   "evidence": "Reader checks of 23 Dec 2026 on 792d5ea and da5dd1a: the page has no whole-page packet with the counts line",
+   "expected_tour_acquisition_value": "PR #476 can enter the daily package only with a whole-page packet; the page ranks at 8.5 for transport searches.",
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
+   "done_when": "packet with counts line and verdict in ops/reviews/live/senior-transportation-evanston.md",
    "status": "ready",
-   "found_utc": "2026-12-23T16:48Z"
+   "found_utc": "2026-12-23T16:50Z"
   }
  ],
  "completed": [
@@ -41298,6 +41283,49 @@
     "ref": "ops/reviews/live/senior-transportation-evanston.md"
    },
    "done_utc": "2026-12-23T16:48Z"
+  },
+  {
+   "id": "ACQ-1577",
+   "task": "Verify the sentences commit da5dd1a on branch claude/transport-ada-booking-line changed in senior-transportation-evanston (the reader's recommended additions)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:senior-transportation-evanston:da5dd1a",
+   "priority": 1,
+   "evidence": "ACQ-1574 commit da5dd1a, 23 Dec 2026",
+   "expected_tour_acquisition_value": "No sentence ships before a second reader verified it; the page ranks at position 8.5 and a family needs the number to call.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-23T16:48Z",
+   "result": "An independent reader (a second fresh agent) checked the sentences commit da5dd1a changed: Pace's 24/7 line with Option 4, the City of Chicago booking hours, and the one-way fare on connecting trips. quotecheck: 42 of 42 FOUND, 9 cited pages read. Counts: Quotations checked: 3. Claims scope-checked: 5. Scope defects: 0. Corrections required: 0. Corrections verified. The packet ops/reviews/live/senior-transportation-evanston.md carries both reader checks. A whole-page review is still needed before packaging.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/senior-transportation-evanston.md"
+   },
+   "done_utc": "2026-12-23T16:50Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-1574",
+   "task": "THE TRANSPORT PAGE'S OPEN POINT: WHICH RESERVATION LINE AN EVANSTON RIDER CALLS FOR ADA PARATRANSIT. The verify email em-1223v02 (23 Dec) asked the transit agency's passenger services desk; its answer the same hour is a standard one (travel information is now given by the regional transit authority's line; its own customer relations line takes further questions) and does not name the reservation line. /guides/senior-transportation-evanston/ therefore still says how ADA Paratransit is booked and what it costs but gives no number to call. Read the agency's own ADA Paratransit page and the regional transit authority's page that day: if either prints the reservation number for trips that start in Evanston (north suburban Cook County), and whether it changes for a trip that ends in Chicago, add it to the page with that source, in the page's existing form. If neither page prints it plainly, add nothing and say so in the task's result. Nothing is taken from the email itself, and nobody is telephoned.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "supervisor",
+   "key": "transport-page-ada-paratransit-reservation-line-20261223",
+   "priority": 2,
+   "evidence": "Search Console, read 23 Dec for 15 to 21 Dec: /guides/senior-transportation-evanston/ has 1 click from 17 impressions at position 8.5, and the one query that brought a click in the week is 'free rides for seniors to medical appointments'. The page ranks and is read; the number to call is the step a family needs next.",
+   "expected_tour_acquisition_value": "A local page that already draws search readers gives the next step itself; families that find the guide useful once are the ones who come back to the assessment and the tour form.",
+   "executor": "worker (review pull request)",
+   "done_when": "A review pull request adds the reservation line with its official source, read that day and checked by the independent reader, or the task's result says that neither official page prints it and nothing was added.",
+   "status": "done",
+   "found_utc": "2026-12-23T16:35Z",
+   "result": "Pace's own ADA Paratransit Services Customer Guide (updated 27 Oct 2026, read 23 Dec) prints the reservation lines. Riders call the carrier for the area where the trip begins and may book the return at the same time. North Cook County is 800-554-7599 and the City of Chicago is 866-926-9631; the list names areas, not towns, and the page says so. Also added: the 24/7 line 800-606-1282 (Option 4 ADA information), suburban and Chicago booking hours, the Howard and Old Orchard transfer points, and the one-way fare on connecting trips. Review PR #476 from claude/transport-ada-booking-line. pacebus.com joins PRIMARY_HOSTS and the sourcing page under the owner's 15 Dec source rule (Tests changed). All suites pass and quotecheck found 42 of 42. Two independent reader checks (792d5ea, da5dd1a): Corrections verified. Nothing was taken from the 23 Dec email.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "476"
+   },
+   "done_utc": "2026-12-23T16:50Z"
   }
  ],
  "blocked": [],
@@ -41308,7 +41336,7 @@
   "picked": "ACQ-1485 done (PR #474); ACQ-1571 done; ACQ-1572 done (PR #475); ACQ-1399 waiting_on_data (to 30 Dec)",
   "why": "Worked: review PRs #474 (Medicare page: assisted-living answers first, verified fix and VA addition) and #475 (CJE caregiver group added); stopped: no-worthwhile-work; resume: 23 Dec Search Console read"
  },
- "last_verified_action": "ACQ-1576 done 2026-12-23T16:48Z: An independent reader (a fresh agent in this session) checked the sentences commit 792d5ea changed on branch claude/transport-ada-booking-line. quotecheck: all…",
+ "last_verified_action": "ACQ-1574 done 2026-12-23T16:50Z: Pace's own ADA Paratransit Services Customer Guide (updated 27 Oct 2026, read 23 Dec) prints the reservation lines. Riders call the carrier for the area where …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42385,10 +42413,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeMXyKcw5MgptZZpz9",
-   "utc": "2026-12-23T16:48Z",
+   "utc": "2026-12-23T16:50Z",
    "since_utc": "2026-12-23T16:27Z",
    "stock_ready_start": 94,
-   "productive_min": 5,
+   "productive_min": 8,
    "deliverables": [
     "project:PJ03 execute",
     "project:PJ06 search",
@@ -42396,21 +42424,19 @@
     "lab:operations built packet:ops/tools/followup_pool.py",
     "pr:ops/operator/disclosure_check.py, ops/operator/test_disclosure_check.py, ops/operator/send-pass.txt, ops/operator/RE…",
     "email_draft:ops/proposals/lake-forest-senior-advocate-2026-12-23.md (em-0104a01)",
-    "verification:ops/reviews/live/senior-transportation-evanston.md"
+    "verification:ops/reviews/live/senior-transportation-evanston.md",
+    "verification:ops/reviews/live/senior-transportation-evanston.md",
+    "pr:476"
    ],
    "time_s": {
     "projects": 85,
     "lab: nothing found": 71,
     "stock": 167,
     "lab": 163,
-    "tasks": 784
+    "tasks": 945
    },
-   "mark_utc": "2026-12-23T16:48:10Z",
-   "stock_ready_last": 97,
-   "current": {
-    "what": "ACQ-1577",
-    "since_utc": "2026-12-23T16:48Z"
-   }
+   "mark_utc": "2026-12-23T16:50:51Z",
+   "stock_ready_last": 97
   },
   "monitor": {
    "last_utc": "2026-12-23T08:28Z"
@@ -53654,9 +53680,10 @@
     "plan_cooldown_hours": 12,
     "open_prs": [
      468,
-     471
+     471,
+     476
     ],
-    "owner_open": 7,
+    "owner_open": 8,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-23T13:13Z",
     "last_plan_result": "23 Dec 13:2xZ: build PRs #468 and #471 (Winnetka) wait for today's 14:00Z cut; ledger TOWN-PAGES next town (Northfield) is judged against the 23 Dec Search Console read due 15:30Z, two hours away, so building a 16th town page before 15 have any measured result would be volume on an unmeasured play;…",
