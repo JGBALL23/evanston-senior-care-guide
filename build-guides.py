@@ -785,6 +785,30 @@ SRC = {
                         'https://hfs.illinois.gov/medicalclients/managedcare.html'),
     "hfs_fed_changes_retro": ('Illinois HFS — How will Federal changes impact Medicaid? (FAQ: When will H.R.1 changes begin impacting Medicaid members?)',
                               'https://hfs.illinois.gov/info/fedresctr/faqshowwillfedchimpactmedicaid.html'),
+    # 23 Dec 2026 (ESCG worker, cse_014eaiScZBAKQt2VJP64QuXT): IDHS manual pages
+    # for the 2026 prepaid burial cap and the state funeral and burial benefit.
+    "idhs_pm_prepaid_burial": ('IDHS \u2014 PM 07-02-08-c: Irrevocable Prepaid Burial Contract',
+                               'https://www.dhs.state.il.us/page.aspx?item=14914'),
+    "idhs_mr_2604_burial_limit": ('IDHS \u2014 MR #26.04 2026 Irrevocable Prepaid Burial Limit Increase',
+                                  'https://www.dhs.state.il.us/page.aspx?item=174667'),
+    "idhs_pm_burial_life_ins": ('IDHS \u2014 PM 07-02-08-d: Prepaid Burial Contract Funded by Life Insurance',
+                                'https://www.dhs.state.il.us/page.aspx?item=14917'),
+    "idhs_pm_burial_existing_policy": ('IDHS \u2014 PM 07-02-08-f: Existing Life Insurance Irrevocably Assigned to a Funeral Home to Fund an Irrevocable Prepaid Burial Contract',
+                                       'https://www.dhs.state.il.us/page.aspx?item=155220'),
+    "idhs_pm_funeral_time": ('IDHS \u2014 PM 22-06-08: Time Limits for Submitting Claims',
+                             'https://www.dhs.state.il.us/page.aspx?item=18671'),
+    "idhs_pm_funeral_questions": ('IDHS \u2014 PM 22-06-09: Payment Questions',
+                                  'https://www.dhs.state.il.us/page.aspx?item=18673'),
+    "idhs_pm_funeral_claims": ('IDHS \u2014 PM 22-06-07: Payment of Claims',
+                               'https://www.dhs.state.il.us/page.aspx?item=18669'),
+    "idhs_pm_funeral_overview": ('IDHS \u2014 PM 22-06-00: Funerals and Burials',
+                                 'https://www.dhs.state.il.us/page.aspx?item=18645'),
+    "idhs_pm_funeral_who": ('IDHS \u2014 PM 22-06-01: Who Qualifies (Funerals and Burials)',
+                            'https://www.dhs.state.il.us/page.aspx?item=18647'),
+    "idhs_pm_funeral_rates": ('IDHS \u2014 PM 22-06-02: Rates (Funerals and Burials)',
+                              'https://www.dhs.state.il.us/page.aspx?item=18649'),
+    "idhs_pm_funeral_other": ('IDHS \u2014 PM 22-06-06: Payment Sources Other Than the Department',
+                              'https://www.dhs.state.il.us/page.aspx?item=18667'),
     "hfs_fed_changes_medicare": ('Illinois HFS — How will Federal changes impact Medicaid? (FAQ: Does this new law affect Medicare?)',
                                  'https://hfs.illinois.gov/info/fedresctr/faqshowwillfedchimpactmedicaid.html'),
     "hfs_mmai_end": ('Illinois HFS — Medicare Medicaid Alignment Initiative (MMAI) End Date',
@@ -20237,7 +20261,7 @@ GUIDES = [
         "bridge": ("Settling the funeral money is one part of a Medicaid "
                    "application; the larger question is what kind of care your "
                    "parent needs now and where it is best given."),
-        "reviewed": "2026-12-15",
+        "reviewed": "2026-12-23",
         "listed": "2026-12-12",
         "title": "Prepaying a Parent's Funeral Before Illinois Medicaid",
         "h1": "Can we prepay a parent&rsquo;s funeral before Illinois Medicaid pays for long-term care?",
@@ -20254,14 +20278,25 @@ GUIDES = [
                    "insurance policy; either kind must name the State as the "
                    "remainder beneficiary, up to the amount of medical assistance "
                    "paid, and list the goods and services and their price. "
-                   "HFS&rsquo;s page gives the 2012 rule, not today&rsquo;s, so ask "
-                   "the caseworker at the local Department of Human Services office "
-                   "handling the application for the cap and the life-insurance "
-                   "conditions in use now. If the contract is bought during the three months "
+                   "The Illinois Department of Human Services (IDHS), which takes "
+                   "the application, puts the cap on an irrevocable prepaid burial "
+                   "contract at $8,434 for Aid to the Aged, Blind or Disabled (AABD) "
+                   "decisions from 1 January 2026, adjusts it each year, and applies "
+                   "the same cap to a contract funded by assigning an existing life "
+                   "insurance policy to a funeral home; a contract funded by a policy "
+                   "bought with the contract is not counted once the insurance company "
+                   "acknowledges the irrevocable assignment, up to the benefit set aside "
+                   "for the funeral goods and services the contract lists, and any "
+                   "amount not specified in the contract is treated as a transfer for "
+                   "less than fair market value. "
+                   "If the contract is bought during the three months "
                    "before the application (two for an application made from 1 January "
                    "2027), HFS counts it as exempt only from the month it was bought."),
         "sources": srcs("hfs_ltc_rule_changes", "hfs_ltss_ltc", "hfs_3195_form", "hfs_estate_guide",
-                        "hfs_fed_changes_retro"),
+                        "hfs_fed_changes_retro", "idhs_pm_prepaid_burial", "idhs_mr_2604_burial_limit",
+                        "idhs_pm_burial_life_ins", "idhs_pm_burial_existing_policy",
+                        "idhs_pm_funeral_time", "idhs_pm_funeral_questions", "idhs_pm_funeral_claims",
+                        "idhs_pm_funeral_overview", "idhs_pm_funeral_who", "idhs_pm_funeral_rates", "idhs_pm_funeral_other"),
         "body": [
             ("What HFS says about prepaid funeral and burial contracts", [
                 "<p>HFS keeps a page listing the changes it made to its rules "
@@ -20290,16 +20325,38 @@ GUIDES = [
                 "$10,000 that covered contracts funded with cash or with life "
                 "insurance alike.</p>",
                 "<p>Treat the $5874 cap and the life-insurance sentence as the "
-                "2012 rule, not as today&rsquo;s figures: the amount and conditions "
-                "in use now are not on the pages this guide cites, so it does "
-                "not state them. The page also describes irrevocable contracts "
+                "2012 rule, not as today&rsquo;s figures. The cap has risen since: "
+                "the IDHS policy manual, which caseworkers apply, now says "
+                "&ldquo;Exempt $8,434 of an irrevocable prepaid burial "
+                "contract.&rdquo; and &ldquo;This exemption amount is adjusted "
+                "annually for any increase in the Consumer Price Index for All "
+                "Urban Consumers(CPI-U).&rdquo; An IDHS release of 2026 says: "
+                "&ldquo;The exemption is increased from $8,212 to $8,434 effective "
+                "01/01/2026.&rdquo; The same manual page adds: &ldquo;In addition to "
+                "the $8,434 prepaid burial limit for an irrevocable contract, also "
+                "exempt all amounts designated for burial space, regardless of "
+                "value&rdquo;. The page also describes irrevocable contracts "
                 "only and says nothing about a contract that can still be "
                 "cancelled. HFS&rsquo;s long-term care page says: &ldquo;Applicants "
                 "apply through the local DHS Family Community Resource Center "
                 "(FCRC).&rdquo; Before your parent signs, ask the caseworker there "
-                "what cap applies this year, what conditions apply to a life "
-                "insurance policy assigned to a funeral home, and how a contract "
-                "that can be cancelled would be counted.</p>",
+                "how a contract that can still be cancelled would be counted.</p>",
+                "<p>IDHS&rsquo;s manual also covers contracts funded with life "
+                "insurance. For a policy bought with the contract it says: "
+                "&ldquo;Disregard a prepaid burial contract funded by a life "
+                "insurance policy when ownership of the insurance policy has been "
+                "irrevocably assigned.&rdquo; and &ldquo;If the irrevocable assignment "
+                "is not acknowledged by the life insurance company, treat the policy "
+                "as the customer&rsquo;s policy.&rdquo; For a policy your parent "
+                "already owns, it says that &ldquo;an individual can irrevocably "
+                "assign an existing life insurance policy to a funeral home/funeral "
+                "director to fund an irrevocable prepaid burial contract.&rdquo; and "
+                "applies the same cap: &ldquo;Exempt $8,434 of an irrevocable prepaid "
+                "burial contract.&rdquo; For any contract it adds: &ldquo;Treat any "
+                "amount not specified in the contract as a transfer for less than "
+                "fair market value.&rdquo; and, for what is left above the cap and the "
+                "burial space: &ldquo;Apply any remaining amount to the customer&rsquo;s "
+                "resource limit.&rdquo;</p>",
             ]),
             ("Why the month you buy it matters", [
                 "<p>HFS also decides eligibility for the three months before the "
@@ -20346,6 +20403,66 @@ GUIDES = [
                 "Using life insurance to pay for assisted living</a> covers the "
                 "other things a family can do with a policy.</p>",
             ]),
+            ("If there is no prepaid funeral: the state&rsquo;s funeral and burial payment", [
+                "<p>IDHS also pays toward a funeral when the person who died had "
+                "almost nothing to pay with. Its manual says: &ldquo;The Department "
+                "pays funeral and burial expenses when a client&rsquo;s resources and "
+                "all other sources of payment are less than the standard payment "
+                "rate.&rdquo; The people it covers include those who receive "
+                "&ldquo;AABD Medical&rdquo;, Medicaid for people who are aged, blind or "
+                "disabled, and it adds: &ldquo;This "
+                "includes any period of zero grant status and unmet spenddown "
+                "status.&rdquo; It also says: &ldquo;Funeral and burial is not a "
+                "covered service under the ACA Adult group.&rdquo;</p>",
+                "<p>The amounts are small. The manual&rsquo;s table of rates lists "
+                "$1,370 for a funeral and $686 for a burial for a death from 1 April "
+                "2020, and says: &ldquo;The rate includes fees for cremation.&rdquo; "
+                "Other money is subtracted first, with one exception: the manual names, among others, "
+                "&ldquo;proceeds of life insurance on the deceased, payable to or "
+                "received by the person who agreed to pay&rdquo; and &ldquo;any equity "
+                "of the deceased in real or personal property, such as a car&rdquo;, "
+                "and says that when the money from other sources &ldquo;equals or "
+                "exceeds the Department&rsquo;s maximum amount, the Department does "
+                "not pay&rdquo;; it does not subtract a payment made after the death "
+                "by a relative or other party who is not legally responsible for the "
+                "deceased when it goes to the casket, urn or vault, or up to $2,000 "
+                "to services or goods the state&rsquo;s payment does not require. A "
+                "small life insurance policy paid to the person arranging the "
+                "funeral, or your parent&rsquo;s equity in an old car, can therefore "
+                "mean no state payment at all; a prepaid funeral plan is subtracted "
+                "too, except a prepaid casket, vault, or grave opening and closing, "
+                "so the state payment is no substitute for settling a prepaid "
+                "contract while your parent can still sign it.</p>",
+                "<p>The same page says: &ldquo;A legally responsible relative is "
+                "expected to pay funeral and burial expenses unless financially "
+                "unable to do so.&rdquo; and &ldquo;Funds in a nursing home account "
+                "belonging to the deceased are not available for funeral and burial "
+                "claims.&rdquo; It adds: &ldquo;The central Funeral &amp; Burial Unit "
+                "determines if a legally responsible relative is able to pay funeral "
+                "and burial expenses.&rdquo; The page does not say who counts as a "
+                "legally responsible relative.</p>",
+                "<p>If your parent died without ever applying, the manual also covers "
+                "&ldquo;A deceased person who would have qualified for Assist, Moms "
+                "and Babies, or AABD Medical when they were alive if they had "
+                "applied.&rdquo; and says: &ldquo;Application has to be made within 3 "
+                "months after the calendar month of death.&rdquo; IDHS checks that an initial "
+                "claim came within 30 calendar days after the death; one sent after 30 "
+                "but up to 180 days &ldquo;should include a written statement by the "
+                "claimant explaining the cause for the delay&rdquo;, except when the "
+                "claimant was unable to pay within 30 days but provides proof of "
+                "payment within 180 days after the death, and a claim returned to be "
+                "completed or corrected has to be sent back within 90 calendar days. "
+                "The manual says: "
+                "&ldquo;Deny an initial claim not submitted within 180 days regardless "
+                "of the reason for the delay.&rdquo; For questions about a claim: "
+                "&ldquo;The Funeral and Burial Unit is responsible for processing "
+                "claims and responding to questions from the claimant.&rdquo; Unlike the "
+                "Medicaid application, the claim does not go through the local office: "
+                "&ldquo;Family Community Resource Centers no longer review funeral and "
+                "burial Vendor and Reimbursement claims. All claims are processed in the "
+                "Local Office of Transactions &amp; Support Services (LOTSS) by the "
+                "Funeral and Burial Unit.&rdquo;</p>",
+            ]),
             ("After your parent dies: the funeral is paid before the state", [
                 "<p>Illinois can claim money back from the estate of a person "
                 "Medicaid paid for. HFS&rsquo;s guide to estate recovery says: "
@@ -20367,10 +20484,15 @@ GUIDES = [
                 "does not cap, and which part is for the funeral itself?</li>"
                 "<li>In which month will the money be paid, and does the "
                 "Medicaid application ask for coverage of months before that?</li>"
-                "<li>What cap applies this year to a contract funded with cash, "
-                "and what conditions apply to one funded by assigning a life "
-                "insurance policy? Ask the caseworker at the local DHS Family "
-                "Community Resource Center.</li>"
+                "<li>Is $8,434, the 2026 cap, still the cap in the year the "
+                "application is decided (IDHS applied the 2026 figure to application "
+                "decisions and redeterminations from 1 January 2026), and if a life "
+                "insurance policy funds the contract, is it an existing policy "
+                "assigned to the funeral home, which IDHS caps at the same amount, or "
+                "one bought with the contract and irrevocably assigned, which IDHS "
+                "does not count once the insurer acknowledges the assignment, up to "
+                "the benefit for the goods and services the contract lists? Ask the caseworker at the local DHS Family "
+                "Community Resource Center to confirm both.</li>"
                 "</ul>",
                 "<p>Money given away rather than spent on something the rules "
                 "exempt is treated differently; <a href=\"/guides/illinois-medicaid-look-back-period/\">"
