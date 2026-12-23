@@ -42178,14 +42178,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbVcKJQdM58yC1PEJN",
-   "utc": "2026-12-23T12:48Z",
+   "utc": "2026-12-23T12:49Z",
    "since_utc": "2026-12-23T12:42Z",
    "stock_ready_start": 94,
    "productive_min": 0,
    "time_s": {
-    "planning": 380
+    "planning": 380,
+    "lab: nothing found": 57
    },
-   "mark_utc": "2026-12-23T12:48:20Z"
+   "mark_utc": "2026-12-23T12:49:17Z"
   },
   "monitor": {
    "last_utc": "2026-12-23T08:28Z"
@@ -74694,10 +74695,10 @@
      "marker": "2026-12-19T15:31Z"
     },
     "retrospective": {
-     "last_utc": "2026-12-22T20:19Z",
-     "run": "cse_014eaiScMnZ2KEmk83YatmhA",
+     "last_utc": "2026-12-23T12:49Z",
+     "run": "cse_014eaiSbVcKJQdM58yC1PEJN",
      "project": null,
-     "result": "Lab look 22 Dec (retrospective lens, with a look outside today). Record: the outreach classes in planner/stock are all marked used up (34 classes, last on 22 Dec); 98 qualified visitors in 28 days, 0 inquiries; the two live placements came from verify-our-line answers; town pages and local guides are the assets that open new verify lines. Outside today (web search, one index): 'respite care Evanston IL' is held by Care.com, a senior-housing directory and home-care franchises; 'memory care Evanston IL' by A Place for Mom, Seniorly, Caring.com and similar directories. The library's community or…",
+     "result": "Retrospective lens, 23 Dec 2026 (sources opened this session: planner/projects with logs, ops/esc-tour-loop.json constraint evidence, the routine payload's Search Console read 16 Nov-13 Dec). FACT: 0 tour requests and 0 inquiries across all 20 live projects; 6 tour-form views in 28 days, none attributable to a project (line C unanswered). FACT, what worked shares one shape: a question about the recipient's own line or page (verify-our-line, 15 of 35 answered; one-question follow-ups 5 of 26) beats an offer (6 of 105) and a holiday follow-up (1 of about 41); the 2 live placements came from the…",
      "marker": null
     },
     "seekers": {
@@ -74737,6 +74738,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-23T12:49Z",
+     "run": "cse_014eaiSbVcKJQdM58yC1PEJN",
+     "lens": "retrospective",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Retrospective lens, 23 Dec 2026 (sources opened this session: planner/projects with logs, ops/esc-tour-loop.json constraint evidence, the routine payload's Search Console read 16 Nov-13 Dec). FACT: 0 tour requests and 0 inquiries across all 20 live projects; 6 tour-form views in 28 days, none attributable to a project (line C unanswered). FACT, what worked shares one shape: a question about the recipient's own line or page (verify-our-line, 15 of 35 answered; one-question follow-ups 5 of 26) beats an offer (6 of 105) and a holiday follow-up (1 of about 41); the 2 live placements came from the former. FACT, search: local decision queries sit far off page one in the payload read (assisted living evanston il pos 63.8, assisted living cost evanston il 73.6, memory care evanston il 73.1, memory care facilities evanston il 77.2, alzheimer's care evanston il 85.6, dementia care evanston il 90.2; /assisted-living-evanston/ 167 impressions pos 71.1, 0 clicks) while statewide Medicare pages hold the impressions (does-medicare-pay-for-senior-care 1,631, pos 37.9, 0 clicks). HYPOTHESIS: the projects most likely to yield a tour request are those that put local community and care-type pages in front of deciding families: PJ06 and the held community pages (owner line D), then PJ17 (rate letters arrive in January, families already paying for assisted living), then PJ30 and PJ15; least likely: PJ13 (Bing index), PJ29 (cameras), PJ22 (private aide). Next month should do differently: spend operator slots on verify-our-line questions and placements, not offers or reminder follow-ups; judge projects by tour-form views once line C is answered. No project parked: 20 live, not more than twenty. No new project: every candidate found leads back to line D or line C, which are the owner's."
+    },
     {
      "utc": "2026-12-23T12:17Z",
      "run": "cse_014eaiSaz9mkpktxfEA64RLN",
@@ -75479,18 +75492,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens partners, 20 Dec 19:1x-19:3xZ (cse_014eaiSdFKtmurPEJwu6iarw). New evidence since the last look: four town pages went live at 16:31Z (glenview-, lincolnwood-, wilmette-, rogers-park-west-ridge-who-to-call), which the ledger names as the reopen condition for EMAIL-VERIFY-LINE. Hosts the four pages name: northfieldtownship.com, mainetown.com, glenviewpl.org, glenview.il.us, lincolnwoodil.org, wilmette.gov, wilmettelibrary.info, nilestownshipgov.com, nssc.org, chicago.gov. pool-check: every one already written to, screened or closed; chicago.gov is the City's DFSS, already written at cityofchicago.org (em-1207vn), recorded with pool-add. So the reopen gives no new keeper. placement_watch.py over its 16 pages: 2 placements (the two known), no new one. ANSWER-TO-PLACEMENT reads are dated 24 and 26 Dec. Nothing to build that would ship and move a number."
-    },
-    {
-     "utc": "2026-12-20T18:42Z",
-     "run": "cse_014eaiSavWk4xBpW42k45Knr",
-     "lens": "seekers",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lens seekers, 20 Dec 18:4xZ. Read today: web results for Evanston senior-center holiday events (only 2017-2025 bulletins and the Levy events page surface; no 2026 calendar item a family would act on), \"moving mom to assisted living Evanston after holidays\" and a forum search for Evanston assisted living or memory care threads (results are aggregator directories only: A Place for Mom, Caring.com, Seniorly, seniorliving.org; no public family thread). Two leads checked and dropped: an Evanston assisted-living closure on Patch is from Jan 2017 (old, not a family deciding now); a newer community whose state licence shows pending on a directory is already covered by the guide's IDPH licensed list on main. No family group deciding within seven days that the guide could reach at no cost was found beyond what running entries (holiday follow-up stock, town pages, directories) already cover. Empty look."
     }
    ],
    "lenses": [
@@ -75641,9 +75642,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
+    "empty_streak": 2,
     "empty_minutes": 0,
-    "last_utc": "2026-12-23T12:17Z",
+    "last_utc": "2026-12-23T12:49Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
