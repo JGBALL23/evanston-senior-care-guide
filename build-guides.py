@@ -32730,6 +32730,66 @@ def share_card(g, head):
                   head)
 
 
+# --------------------------------------------------------------------------
+# CLOSING BY STAGE — 24 Dec 2026 (ESCG worker ACQ-1631; research
+# ops/research/conversion-path-2026-12-24.md on ops/operator-state). Every
+# guide ended in the same block, the six questions, whatever the reader's
+# stage. Two kinds of guide now get one more step just above it:
+# - DECISION: a family already comparing assisted living or memory care
+#   near Evanston. The step names the local page and says what is on it,
+#   nothing more; the page itself carries its own disclosure.
+# - CRISIS: a family in discharge week, with days to choose. The step names
+#   the two live pages that give places to check and telephones.
+# The assessment block below it is unchanged (check-guides.js holds it on
+# every guide). No community is named here; nothing new is counted. To undo:
+# revert the commit that adds this.
+# --------------------------------------------------------------------------
+CLOSING_STAGE = {
+    "tour-assisted-living-holiday-week-evanston": "decision",
+    "licensed-assisted-living-evanston-idph-list": "decision",
+    "how-long-to-move-into-assisted-living-illinois": "decision",
+    "assisted-living-quote-checklist-illinois": "decision",
+    "assisted-living-move-in-specials-illinois": "decision",
+    "who-qualifies-for-assisted-living-illinois": "decision",
+    "memory-care-evanston": "decision",
+    "illinois-memory-care-assisted-living": "decision",
+    "hospital-discharge-not-safe-to-go-home": "crisis",
+    "medicare-fast-appeal-hospital-rehab-discharge": "crisis",
+    "rehab-hospital-or-nursing-home-rehab-medicare": "crisis",
+}
+
+
+def closing_stage_block(g):
+    stage = CLOSING_STAGE.get(g["slug"])
+    if stage == "decision":
+        # 24 Dec 2026, per ops/reviews/live/closing-by-stage.md: the page
+        # links the licensed list (it does not hold it), and its one cost
+        # figure is the Illinois statewide median, not an Evanston price. The
+        # licensed-list guide itself is not sent back to the list.
+        first = ("" if g["slug"] == "licensed-assisted-living-evanston-idph-list"
+                 else "a link to the Evanston assisted living establishments in "
+                      "the state&rsquo;s licensing lookup, ")
+        return ('<section class="res__block">\n'
+                '<h2 class="res__h">Ready to compare places in Evanston?</h2>\n'
+                '<p>One page: %sthe Illinois statewide median cost with its '
+                'source (not an Evanston price), six questions for every tour '
+                'and a printable checklist. No sign-up.</p>\n' % first
+                + '<p><a href="%s">Compare assisted living in Evanston</a></p>\n'
+                '</section>\n' % LOCAL_AL_HREF)
+    if stage == "crisis":
+        return ('<section class="res__block">\n'
+                '<h2 class="res__h">If the discharge is days away</h2>\n'
+                '<p><a href="/guides/nursing-homes-evanston/">%s</a> shows how to '
+                'look up an Evanston nursing home or skilled nursing facility on '
+                'Medicare&rsquo;s Care Compare and in the state&rsquo;s records. '
+                '<a href="/guides/evanston-who-to-call/">%s</a> lists the public '
+                'offices and statewide lines, with hours for some of them; some '
+                'answer only on weekdays, so check the hours before you '
+                'call.</p>\n</section>\n'
+                % (CARDS["nursing-homes-evanston"][1], CARDS["evanston-who-to-call"][1]))
+    return ""
+
+
 def build_guide(g):
     canon = "%s/guides/%s/" % (SITE, g["slug"])
     parts = [share_card(g, HEAD.format(title=g["title"], desc=strip_tags(g["desc"]),
@@ -32813,6 +32873,11 @@ def build_guide(g):
             parts.append(bridge_block(g) + "\n")
     parts.append(sources_block(g) + "\n")
     parts.append(related(g) + "\n")
+    # Optional (24 Dec 2026, ESCG worker ACQ-1631): a closing step that fits
+    # where the reader is, just above the assessment block, which stays
+    # exactly as it is on every guide. A guide not in CLOSING_STAGE renders
+    # exactly as before.
+    parts.append(closing_stage_block(g))
     parts.append('<section class="res__block plan plan--primary">\n'
                  '<h2 class="res__h plan__h">Not sure which level of care applies?</h2>\n'
                  '<p class="plan__lead">Six questions, about two minutes. It asks for no '
