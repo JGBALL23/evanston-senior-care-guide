@@ -493,6 +493,40 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
+  },
+  {
+   "id": "ACQ-1609",
+   "task": "LIVE CORRECTION, APS HOURS. /guides/parent-hoarding-unsafe-home-illinois/ (live, reviewed 16 Dec 2026) says Metropolitan Family Services' Adult Protective Services line 312-986-4332 is 'listed for Monday to Friday, 8:30am to 5pm', from the Skokie Hoarding Task Force's 2024 guide. Metropolitan Family Services' own APS page, read 24 Dec 2026 (https://www.metrofamily.org/aps/), gives 'City of Evanston and Niles Township 312-986-4332 (M-F 9 am to 5 pm)' and 'City of Chicago 312-986-4332 (M-F 8:30 am to 5 pm)'. Correct the hours for Evanston and Niles Township from the provider's own page in a review pull request against main (branch claude/accuracy-20261224), cite the page, re-check the rest of the paragraph against it, and have the commit verified by an independent reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "correct-live:parent-hoarding-unsafe-home-illinois:aps-hours",
+   "evidence": "Live page on main dff9dff read 24 Dec 2026; https://www.metrofamily.org/aps/ read with curl 24 Dec 2026 (HTTP 200); found while counting EMAIL-VERIFY-LINE pool 2 (ops/tools/followup_pool.py, 24 Dec).",
+   "expected_tour_acquisition_value": "A family calling Adult Protective Services for an Evanston parent at 8:30 would find the line closed; a wrong number or hour on a live page costs trust. The corrected line is also the specific, relevant question for the one follow-up to the provider (em-1217a04).",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the corrected sentence and its source, the five checks and the quotation checker passing, and the commit verified by an independent reader",
+   "score": 10.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-24T17:16Z"
+  },
+  {
+   "id": "ACQ-1610",
+   "task": "Verify the correction to parent-hoarding-unsafe-home-illinois (commit 61df90a on claude/accuracy-20261224)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:parent-hoarding-unsafe-home-illinois:61df90a",
+   "priority": 1,
+   "evidence": "commit 61df90a on claude/accuracy-20261224 (ACQ-1609)",
+   "expected_tour_acquisition_value": "quality gate before the correction enters the daily package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-24T17:20Z"
   }
  ],
  "completed": [
@@ -43224,13 +43258,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaX5778zpeDRK667vo",
-   "utc": "2026-12-24T17:13Z",
+   "utc": "2026-12-24T17:22Z",
    "since_utc": "2026-12-24T17:12Z",
    "stock_ready_start": 36,
    "time_s": {
-    "planning": 69
+    "planning": 69,
+    "stock": 526
    },
-   "mark_utc": "2026-12-24T17:13:09Z"
+   "mark_utc": "2026-12-24T17:21:55Z",
+   "stock_ready_last": 37,
+   "productive_min": 1,
+   "deliverables": [
+    "stock:verify-our-line follow-up +1 (ready 37 of 207)"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
@@ -77415,14 +77455,6 @@
    "since_utc": "2026-12-11T23:06Z",
    "log": [
     {
-     "utc": "2026-12-12T10:16Z",
-     "run": "cse_014eaiSb26MC6TSwLuWUkwZq",
-     "class": "congregation",
-     "added": 7,
-     "ready": 208,
-     "note": "2 one-question emails to care ministries (Lake Forest, Deerfield) for Wed 16 Dec, no link; a research agent read about 40 North Shore congregations' sites today and only these two had a care ministry page with a role address not already contacted: the congregation pool near Evanston is close to use…"
-    },
-    {
      "utc": "2026-12-12T10:18Z",
      "run": "cse_014eaiSb26MC6TSwLuWUkwZq",
      "class": "holiday follow-up",
@@ -78096,6 +78128,14 @@
      "added": 4,
      "ready": 43,
      "note": "4 first contacts to congregations' care ministries in Des Plaines, Park Ridge and Glencoe (2 confirmed by curl, 2 read at send time), dated 24 Dec 14:30Z (fill_first), may roll to 28 Dec; question frame, no link; about 50 looked at, 45 rejected."
+    },
+    {
+     "utc": "2026-12-24T17:21Z",
+     "run": "cse_014eaiSaX5778zpeDRK667vo",
+     "class": "verify-our-line follow-up",
+     "added": 1,
+     "ready": 37,
+     "note": "1 follow-up for Mon 28 Dec (fu-1228c01, CJE SeniorLife, /guides/caregiver-support-groups-evanston/). Pool (2) counted: 165 single-email organisations unanswered; about 9 named on a live page; the others have nothing new to bring today (no padding)."
     }
    ],
    "rest_max_hours": 3,
