@@ -43224,17 +43224,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdvLALJnzDzPdjth9g",
-   "utc": "2026-12-24T16:44Z",
+   "utc": "2026-12-24T16:47Z",
    "since_utc": "2026-12-24T16:42Z",
    "stock_ready_start": 36,
    "time_s": {
     "planning": 138,
-    "tasks": 37
+    "tasks": 37,
+    "lab": 124
    },
-   "mark_utc": "2026-12-24T16:44:55Z",
-   "productive_min": 1,
+   "mark_utc": "2026-12-24T16:46:59Z",
+   "productive_min": 2,
    "deliverables": [
-    "demand_topic:drafts 98d78fa"
+    "demand_topic:drafts 98d78fa",
+    "lab:operations built packet:ops/tools/ilga.sh"
    ]
   },
   "monitor": {
@@ -76450,10 +76452,10 @@
      "marker": null
     },
     "operations": {
-     "last_utc": "2026-12-23T16:35Z",
-     "run": "cse_014eaiSeMXyKcw5MgptZZpz9",
+     "last_utc": "2026-12-24T16:46Z",
+     "run": "cse_014eaiSdvLALJnzDzPdjth9g",
      "project": null,
-     "result": "Lab look, lens operations, 23 Dec 2026, cse_014eaiSeMXyKcw5MgptZZpz9. Yesterday's change judged: none is under test in planner/improve/log since 22 Dec, and the short-sessions problem (loopctl efficiency, last 24 h: 29 sessions, median 6 minutes, 26 under 30 minutes, 27 closed no-worthwhile-work, 5.55 runtime hours) already has its proposal, ops/improve/proposals/2026-12-21-short-sessions.md, so I wrote no second one. The habit that cost the most this session was finding who may get the one follow-up. growth.json items alone gave 84 candidates for 14-18 Dec, but one of the first I checked (No…",
+     "result": "Lens operations, 24 Dec. Judging the last change: planner/improve/log's newest entry (22 Dec, question-no-link read) was a read, not a change to keep or undo; nothing of the last day to reverse. The cost found in this session: reading the Illinois statute for a demand topic took six failed calls (WebFetch 403 on www.ilga.gov, curl exit 60 without the Sectigo intermediate, JCAR pages answering Access Denied, guessed section names 404) before using what ops/research/ilga-reading-route-2026-12-01.md already says. The knowledge existed but no tool or method line carried it. Built ops/tools/ilga.s…",
      "marker": null
     },
     "model": {
@@ -76465,6 +76467,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-24T16:46Z",
+     "run": "cse_014eaiSdvLALJnzDzPdjth9g",
+     "lens": "operations",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/tools/ilga.sh"
+     ],
+     "beyond_cadence": false,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lens operations, 24 Dec. Judging the last change: planner/improve/log's newest entry (22 Dec, question-no-link read) was a read, not a change to keep or undo; nothing of the last day to reverse. The cost found in this session: reading the Illinois statute for a demand topic took six failed calls (WebFetch 403 on www.ilga.gov, curl exit 60 without the Sectigo intermediate, JCAR pages answering Access Denied, guessed section names 404) before using what ops/research/ilga-reading-route-2026-12-01.md already says. The knowledge existed but no tool or method line carried it. Built ops/tools/ilga.sh: one call reads a statute section (ilcs 210 9 90), lists or greps every section of an Administrative Code Part (part 077 295 'regex'), from ftp.ilga.gov only, full TLS, bundle written outside any clone. Tested today: 210 ILCS 9/90 text, 57 sections of Part 295 listed, 'designated representative' found in 295.200 and 295.2030. Method line added. Number it should move: calls per ILGA read from about 6 to 1. Also seen and not fixed (helper/procedure, supervisor's): efficiency shows 67 status calls at 33,622 chars each and 0 digest calls in 24 h while ops/tools/status_digest.py exists; step 3 names the plain status command."
+    },
     {
      "utc": "2026-12-24T16:21Z",
      "run": "cse_014eaiSaf26GXTnB7VsfGHoi",
@@ -77210,18 +77226,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lab look, lens local-seo, 22 Dec 2026 (cse_014eaiSdyomkk4eLDpC7goAX). Read today through a research sub-agent (web search results; DuckDuckGo blocked by a bot check, Bing returned off-topic results): first results for three local queries with impressions for this site. (1) 'caregiver support evanston': home-care franchises (thekey, Visiting Angels, Home Instead, Right at Home, a local agency), plus three nonprofit/government pages: Unitarian Church of Evanston's caregiver support group (no outside resource list), the City of Evanston's Dementia Friendly Evanston Resources page (a long list of outside links), North Shore Senior Center's caregiver page (no links list); findhelp.org. (2) 'dementia senior care advisor evanston il': care.com, home-care franchises, A Place for Mom, memorycarefacilities.net; no nonprofit page. (3) 'assisted living evanston il': ten commercial directories (Seniorly, seniorliving.org, CareScout, US News, Yelp, A Place for Mom, seniorguidance, familyassets, Mirador); no nonprofit page. The guide was not seen for any of them. FACT (repository): the only page-one list that links outside resources (City's Dementia Friendly page) was already written to in the E-1118 thread (growth.json, Nov 2026), is a source of illinois-memory-care-assisted-living, and underlies ACQ-1399 (caregiver support page, due 22 Dec 15:00Z). The advisor query is covered by WHO-HELPS-CHOOSE (PR #429); the assisted living query by COMPETITOR-ADVANTAGES (21-22 Dec) and line D. Result: nothing new to build or prepare; no task added. Would reopen: a reply from the City's list keepers, the Search Console read of 23 Dec, or ACQ-1399's read."
-    },
-    {
-     "utc": "2026-12-21T21:58Z",
-     "run": "cse_014eaiSejoC5dW5k7YhrWcFY",
-     "lens": "assumptions",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Assumptions lens, 21 Dec 2026 (cse_014eaiSejoC5dW5k7YhrWcFY). Assumption taken: the pages that already earn search clicks hand the reader on to the tour path (if false, every search gain is wasted and conversion work on guides would come first). What would show it false: a click-earning page with no route to the assessment, checklist or tour form. Looked today at the live pages of the four guides with clicks in the 16 Nov-13 Dec read (illinois-benefit-access-program 5 clicks, illinois-medicaid-estate-recovery 2, illinois-nursing-home-preadmission-screening 1, illinois-care-facility-complaint 1): each carries 6 to 10 links into the path (assessment with its g- tag, tour questions; estate-recovery and complaint also the checklist PDF and the tour form). Decision: KEEP. Nothing changes in the work; the open question stays audience fit (benefit-access readers are mostly not at a care decision), already in lab-calendar-bap-2026-12-18.md and F85. No project, no task."
     }
    ],
    "lenses": [
@@ -77372,9 +77376,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
+    "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-24T16:21Z",
+    "last_utc": "2026-12-24T16:46Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -79834,11 +79838,6 @@
    },
    "methods": [
     {
-     "utc": "2026-12-13T05:32Z",
-     "run": "cse_014eaiSbqLyhRzJdp1xNgPcd",
-     "text": "Before queueing a DEMAND topic or building on drafts, check its sources' hosts against drafts' check-guides.js (no ilga.gov there): statute-based guides go as review PRs against main (ACQ-525, 6 Dec; PR #284 on 13 Dec)."
-    },
-    {
      "utc": "2026-12-13T09:46Z",
      "run": "cse_014eaiSarXdSyiqArPLpNddC",
      "text": "Web searches and page reads go to a sub-agent; ask for at most 2,500 characters back: numbered findings, each with its URL and the exact words. Raw results in your own context end the session early (15 of 31 sessions ran under 30 minutes on 13 Dec)."
@@ -79892,6 +79891,11 @@
      "utc": "2026-12-23T16:35Z",
      "run": "cse_014eaiSeMXyKcw5MgptZZpz9",
      "text": "List one-follow-up candidates with ops/tools/followup_pool.py (counts sends per domain in state.json), not growth.json alone: em-1210r28 looked open there but had em-1214n02 (23 Dec), a third email averted."
+    },
+    {
+     "utc": "2026-12-24T16:46Z",
+     "run": "cse_014eaiSdvLALJnzDzPdjth9g",
+     "text": "Read Illinois statutes and rules with bash ops/tools/ilga.sh (ilcs CH ACT SEC | part TITLE PART [regex] | url U): one call, ftp.ilga.gov only, full TLS; it replaced six failed calls (WebFetch 403, curl exit 60, www Access Denied) on 24 Dec."
     }
    ],
    "log": [
