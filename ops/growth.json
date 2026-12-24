@@ -1738,7 +1738,7 @@
    "type": "post_text",
    "action_id": "P-EDG-1212",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "venue": "group:259937747842535 Edgewater Chicago Neighborhood News (PJ03, slot Sat 12 Dec; its first post is fb-edg-1205b on 5 Dec, Medicare observation rule; no rules list, re-read on the day)",
    "not_before_utc": "2026-12-12T15:00Z",
    "not_after_utc": "2027-01-03T23:00Z",
@@ -1756,7 +1756,10 @@
    "test": "F375 keyed test (Hopkins, Scientific Advertising ch. 15), set 3 Dec 2026: same hook (a holiday visit showed changes; the Medicare.gov memory-check signs; ask for a separate appointment), one difference: numbered steps vs one paragraph. Compare with fb-lf-1207b (Lake Forest, 7 Dec, numbered list): genuine visitors per tag at +48 h and at +7 days, read from cloud.json metrics.per_tag. Keep the wording unchanged until both are measured; groups differ in size, so also note each group's member count on the day. One pair decides nothing alone: record the result and repeat with the next pair before changing the template.",
    "chars": 1321,
    "disclosure_case": "C: general: landing guide names no community and links no tour request (0 mentions, read by curl 2026-12-15); Facebook default line only, employer not named",
-   "disclosure_case_utc": "2026-12-15"
+   "disclosure_case_utc": "2026-12-15",
+   "shipped_utc": "2026-12-24T15:26Z",
+   "shipped_by": "supervising session",
+   "shipped_note": "submitted word for word in the Edgewater group, pending the admins (state.json posts)"
   },
   {
    "type": "post_text",
@@ -19775,7 +19778,7 @@
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/senior-building-resource-share-2026-12-22.md",
    "created_utc": "2026-12-22T21:10Z",
    "source": "ACQ-1537 (resource-share frame after the 22 Dec public-housing yes)",
@@ -19791,12 +19794,15 @@
    "send_to_page": "https://www.evergreenreg.com/communities/farwell-jarvis/",
    "subject": "Free pages for Farwell-Jarvis residents",
    "domain_sha256": "c64f5c8380cbe749",
-   "note": "Body in the proposals file under its tag. Operator: Gmail in:sent to the address first. disclosure_check PASS; similarity_guard PASS."
+   "note": "Body in the proposals file under its tag. Operator: Gmail in:sent to the address first. disclosure_check PASS; similarity_guard PASS.",
+   "shipped_utc": "2026-12-24T15:20Z",
+   "shipped_by": "supervising session",
+   "shipped_note": "sent as written from the Gmail address, round of 24 Dec"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/senior-building-resource-share-2026-12-22.md",
    "created_utc": "2026-12-22T21:10Z",
    "source": "ACQ-1537 (resource-share frame after the 22 Dec public-housing yes)",
@@ -19812,7 +19818,10 @@
    "send_to_page": "https://hispanichousingdevelopment.com/james-sneider-apartments",
    "subject": "Two state programs for James Sneider residents",
    "domain_sha256": "703d989eb4c26c9d",
-   "note": "Body in the proposals file under its tag. Operator: Gmail in:sent to the address first. disclosure_check PASS; similarity_guard PASS."
+   "note": "Body in the proposals file under its tag. Operator: Gmail in:sent to the address first. disclosure_check PASS; similarity_guard PASS.",
+   "shipped_utc": "2026-12-24T15:20Z",
+   "shipped_by": "supervising session",
+   "shipped_note": "sent as written from the Gmail address, round of 24 Dec; NOT DELIVERED (address not found, 15:21Z): the address on the building's own page does not exist; route closed, never retried. Another published address of the building or its manager would be a new item"
   },
   {
    "type": "followup_draft",
@@ -19871,7 +19880,7 @@
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/verify-winnetka-town-page-2026-12-23.md",
    "created_utc": "2026-12-23T01:20Z",
    "source": "verify-our-line on the new Winnetka who-to-call page (claude/town-winnetka; play TOWN-PAGES, cse_014eaiSciTkjo8HcNsc3RXAZ)",
@@ -19892,7 +19901,10 @@
    "project": "PJ12",
    "requires_live": "https://evanstonseniorcareguide.com/guides/winnetka-who-to-call/",
    "note": "SEND ONLY WHEN THE PAGE IS LIVE (not yet on main on 23 Dec 01:20Z): open the link first, else hold to the weekday after it loads. Reply in the thread the Village answered on 16 Dec, not a new first email. Quoted Village sentence re-read on its FAQ 22 Dec Chicago. disclosure_check PASS; similarity_guard PASS (against em-1228v01).",
-   "chars": 1117
+   "chars": 1117,
+   "shipped_utc": "2026-12-24T15:21Z",
+   "shipped_by": "supervising session",
+   "shipped_note": "sent as written from the Gmail address as a reply in the thread, round of 24 Dec (the thread's own subject)"
   },
   {
    "type": "walled_read",
@@ -20063,14 +20075,15 @@
    "frame": "one question about what members' families ask, no link",
    "send_to_page": "https://www.holycrossparish.net/ministry-of-care",
    "subject": "A question for your Ministers of Care",
-   "not_before_utc": "2026-12-24T14:30Z",
+   "not_before_utc": "2026-12-28T14:30Z",
    "weekend_ok": false,
    "credibility": true,
    "credibility_rule": "yes: first contact to a congregation (policy section 9.2, item 4)",
    "domain_sha256": "381f063eee870491",
    "send_to": "HCPWeb@holycrossparish.net",
    "note": "Read on its own site 24 Dec 2026 (curl); record hashes clear; Gmail in:sent clear (Gmail account); MX present; disclosure_check and similarity_guard PASS.",
-   "chars": 915
+   "chars": 915,
+   "operator_note_1224": "24 Dec: not sent that day. A church office on Christmas Eve has no room for a question (the worker's file allows the move; a church office answered on 23 Dec that it would take such a question up after the holidays). First on the next sending day, Mon 28 Dec. The supervising session's judgment about the day, not a rule and not the owner's."
   },
   {
    "type": "email_draft",
@@ -20085,19 +20098,20 @@
    "frame": "one question about what members' families ask, no link",
    "send_to_page": "https://villagechurchnorthbrook.org/",
    "subject": "Your deacons' visits and families' questions",
-   "not_before_utc": "2026-12-24T14:30Z",
+   "not_before_utc": "2026-12-28T14:30Z",
    "weekend_ok": false,
    "credibility": true,
    "credibility_rule": "yes: first contact to a congregation (policy section 9.2, item 4)",
    "domain_sha256": "af0a78060481421e",
    "send_to": "info@villagechurchnorthbrook.org",
    "note": "Read on its own site 24 Dec 2026 (page fetch); record hashes clear; Gmail in:sent clear (Gmail account); MX present; disclosure_check and similarity_guard PASS.",
-   "chars": 894
+   "chars": 894,
+   "operator_note_1224": "24 Dec: not sent that day. A church office on Christmas Eve has no room for a question (the worker's file allows the move; a church office answered on 23 Dec that it would take such a question up after the holidays). First on the next sending day, Mon 28 Dec. The supervising session's judgment about the day, not a rule and not the owner's."
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/congregation-care-questions-2026-12-24.md",
    "tag": "em-1224cg03",
    "created_utc": "2026-12-24T12:4xZ",
@@ -20113,12 +20127,16 @@
    "credibility_rule": "yes: first contact to a congregation (policy section 9.2, item 4)",
    "domain_sha256": "61f04c5436015558",
    "note": "READ AT SEND TIME: the site refuses this environment (HTTP 406), so the address and the committee were not confirmed by this session. Send only if both are on the congregation's own page in the browser that day; otherwise hold. Record hashes clear; Gmail in:sent clear (Gmail account); MX present; disclosure_check and similarity_guard PASS.",
-   "chars": 853
+   "chars": 853,
+   "shipped_utc": "2026-12-24T15:34Z",
+   "shipped_by": "supervising session",
+   "shipped_note": "sent from the domain address, round of 24 Dec. Corrected before the send: the page's own name for the committee in text and subject. The address was read on its page in the owner's browser",
+   "sender": "domain"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/congregation-care-questions-2026-12-24.md",
    "tag": "em-1224cg04",
    "created_utc": "2026-12-24T12:4xZ",
@@ -20134,12 +20152,16 @@
    "credibility_rule": "yes: first contact to a congregation (policy section 9.2, item 4)",
    "domain_sha256": "6ae2f27d541e4d20",
    "note": "READ AT SEND TIME: the site refuses this environment (HTTP 406), so the address and the committee were not confirmed by this session. Send only if both are on the congregation's own page in the browser that day; otherwise hold. Record hashes clear; Gmail in:sent clear (Gmail account); MX present; disclosure_check and similarity_guard PASS.",
-   "chars": 872
+   "chars": 872,
+   "shipped_utc": "2026-12-24T15:34Z",
+   "shipped_by": "supervising session",
+   "shipped_note": "sent from the domain address, round of 24 Dec. Corrected before the send: the first sentence now says what its Bikur Cholim page says (members tell the committee of someone who needs a visit or other help); the page does not say where volunteers visit. The address was read on its contact page in the owner's browser",
+   "sender": "domain"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/congregation-care-questions-2026-12-24.md",
    "tag": "em-1224cg05",
    "created_utc": "2026-12-24T12:4xZ",
@@ -20155,7 +20177,11 @@
    "credibility_rule": "yes: first contact to a congregation (policy section 9.2, item 4)",
    "domain_sha256": "60456fca08ceed84",
    "note": "READ AT SEND TIME: the site refuses this environment (HTTP 406), so the address and the committee were not confirmed by this session. Send only if both are on the congregation's own page in the browser that day; otherwise hold. Record hashes clear; Gmail in:sent clear (Gmail account); MX present; disclosure_check and similarity_guard PASS.",
-   "chars": 816
+   "chars": 816,
+   "shipped_utc": "2026-12-24T15:34Z",
+   "shipped_by": "supervising session",
+   "shipped_note": "sent from the domain address, round of 24 Dec, to the office address in the page's footer. Softened before the send: 'must put its volunteers on many doorsteps' reads 'may put'; 'in Highland Park' left out",
+   "sender": "domain"
   },
   {
    "type": "followup_draft",
@@ -20194,7 +20220,7 @@
    "source": "Operator stock: congregation (cse_014eaiSdbgVnzRpvYkNLuMbq)",
    "class": "congregation",
    "frame": "one question about what members' families ask, no link",
-   "not_before_utc": "2026-12-24T14:30Z",
+   "not_before_utc": "2026-12-28T14:30Z",
    "weekend_ok": false,
    "credibility": true,
    "credibility_rule": "yes: first contact to a congregation (policy section 9.2, item 4)",
@@ -20204,7 +20230,8 @@
    "send_to_page": "https://www.saintzachary.org/contact-us",
    "subject": "A question for your Ministers of Care",
    "domain_sha256": "f35af830482947e0",
-   "note": "Address and quotation read with curl on its own site 24 Dec 2026. Record hashes clear; Gmail in:sent clear (connected Gmail account); MX present; disclosure_check and similarity_guard PASS."
+   "note": "Address and quotation read with curl on its own site 24 Dec 2026. Record hashes clear; Gmail in:sent clear (connected Gmail account); MX present; disclosure_check and similarity_guard PASS.",
+   "operator_note_1224": "24 Dec: not sent that day. A church office on Christmas Eve has no room for a question (the worker's file allows the move; a church office answered on 23 Dec that it would take such a question up after the holidays). First on the next sending day, Mon 28 Dec. The supervising session's judgment about the day, not a rule and not the owner's."
   },
   {
    "type": "email_draft",
@@ -20215,7 +20242,7 @@
    "source": "Operator stock: congregation (cse_014eaiSdbgVnzRpvYkNLuMbq)",
    "class": "congregation",
    "frame": "one question about what members' families ask, no link",
-   "not_before_utc": "2026-12-24T14:30Z",
+   "not_before_utc": "2026-12-28T14:30Z",
    "weekend_ok": false,
    "credibility": true,
    "credibility_rule": "yes: first contact to a congregation (policy section 9.2, item 4)",
@@ -20225,12 +20252,13 @@
    "send_to_page": "https://parkridgeumc.org/about/contact-us/",
    "subject": "Your homebound visits and families' questions",
    "domain_sha256": "b143e99224ca481a",
-   "note": "Address and quotation read with curl on its own site 24 Dec 2026. Record hashes clear; Gmail in:sent clear (connected Gmail account); MX present; disclosure_check and similarity_guard PASS."
+   "note": "Address and quotation read with curl on its own site 24 Dec 2026. Record hashes clear; Gmail in:sent clear (connected Gmail account); MX present; disclosure_check and similarity_guard PASS.",
+   "operator_note_1224": "24 Dec: not sent that day. A church office on Christmas Eve has no room for a question (the worker's file allows the move; a church office answered on 23 Dec that it would take such a question up after the holidays). First on the next sending day, Mon 28 Dec. The supervising session's judgment about the day, not a rule and not the owner's."
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/congregation-care-questions-2026-12-24b.md",
    "created_utc": "2026-12-24T16:0xZ",
    "source": "Operator stock: congregation (cse_014eaiSdbgVnzRpvYkNLuMbq)",
@@ -20246,12 +20274,16 @@
    "send_to_page": "https://www.nsci.org/contact",
    "subject": "A question for your check-in volunteers",
    "domain_sha256": "455de57ed623fa47",
-   "note": "READ AT SEND TIME: the site refuses this environment (HTTP 406); send only if the address and the ministry are on the congregation's own page in the browser that day; otherwise hold. Record hashes clear; Gmail in:sent clear (connected Gmail account); MX present; disclosure_check and similarity_guard PASS."
+   "note": "READ AT SEND TIME: the site refuses this environment (HTTP 406); send only if the address and the ministry are on the congregation's own page in the browser that day; otherwise hold. Record hashes clear; Gmail in:sent clear (connected Gmail account); MX present; disclosure_check and similarity_guard PASS.",
+   "shipped_utc": "2026-12-24T15:35Z",
+   "shipped_by": "supervising session",
+   "shipped_note": "sent as written from the domain address, round of 24 Dec; address and quotation read on its own pages in the owner's browser",
+   "sender": "domain"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/congregation-care-questions-2026-12-24b.md",
    "created_utc": "2026-12-24T16:0xZ",
    "source": "Operator stock: congregation (cse_014eaiSdbgVnzRpvYkNLuMbq)",
@@ -20267,7 +20299,11 @@
    "send_to_page": "https://www.amshalom.com/contact",
    "subject": "A question for your Chesed Committee",
    "domain_sha256": "f9193ba30e5a27a5",
-   "note": "Address found by curl on its contact page 24 Dec; quotation page 406. READ AT SEND TIME: the site refuses this environment (HTTP 406); send only if the address and the ministry are on the congregation's own page in the browser that day; otherwise hold. Record hashes clear; Gmail in:sent clear (connected Gmail account); MX present; disclosure_check and similarity_guard PASS."
+   "note": "Address found by curl on its contact page 24 Dec; quotation page 406. READ AT SEND TIME: the site refuses this environment (HTTP 406); send only if the address and the ministry are on the congregation's own page in the browser that day; otherwise hold. Record hashes clear; Gmail in:sent clear (connected Gmail account); MX present; disclosure_check and similarity_guard PASS.",
+   "shipped_utc": "2026-12-24T15:35Z",
+   "shipped_by": "supervising session",
+   "shipped_note": "sent from the domain address, round of 24 Dec; address and quotation read on its own pages in the owner's browser; the text names the page by its own title",
+   "sender": "domain"
   }
  ]
 }
