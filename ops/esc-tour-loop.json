@@ -493,25 +493,6 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
-  },
-  {
-   "id": "ACQ-1608",
-   "task": "Add the demand topic 'What must an Illinois assisted living contract include, and should I sign it as my parent's responsible party?' to DEMAND.md Open on drafts",
-   "workstream": "demand",
-   "lane": "demand",
-   "source": "plan",
-   "key": "demand:assisted-living-contract-responsible-party-illinois",
-   "evidence": "Search Console read 2026-12-23 (period 2026-11-23..2026-12-20, Make payload): 'assisted living responsible party' 13 impressions, position 31.5; 'care home terms and conditions' 6 impressions, position 92. DEMAND.md Done line of 2026-11-23: the responsible-party guide was drafted for nursing homes only because extension to assisted living could not be verified. Read 2026-12-24: 210 ILCS 9/90 (ftp.ilga.gov, P.A. 104-191, eff. 1-1-26) lists the 20 required contract elements, including item (12) the resident's designated representative, and Title 77 Part 295 sections on ftp.ilga.gov contain no guarantor or responsible-party rule (scan of 57 sections). No guide on drafts covers the assisted living contract.",
-   "expected_tour_acquisition_value": "Reaches families at the contract-signing step of an assisted living move (decision stage); more search impressions and clicks for a query the site already shows for at position 31.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "One Open entry in DEMAND.md on drafts with evidence types and dates, the existing guides it is not covered by, and the official sources found; committed and pushed outside 10:45-13:15 UTC.",
-   "score": 9.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-24T16:44Z"
   }
  ],
  "completed": [
@@ -42116,6 +42097,37 @@
     "ref": "PR #483"
    },
    "done_utc": "2026-12-24T16:21Z"
+  },
+  {
+   "id": "ACQ-1608",
+   "task": "Add the demand topic 'What must an Illinois assisted living contract include, and should I sign it as my parent's responsible party?' to DEMAND.md Open on drafts",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:assisted-living-contract-responsible-party-illinois",
+   "evidence": "Search Console read 2026-12-23 (period 2026-11-23..2026-12-20, Make payload): 'assisted living responsible party' 13 impressions, position 31.5; 'care home terms and conditions' 6 impressions, position 92. DEMAND.md Done line of 2026-11-23: the responsible-party guide was drafted for nursing homes only because extension to assisted living could not be verified. Read 2026-12-24: 210 ILCS 9/90 (ftp.ilga.gov, P.A. 104-191, eff. 1-1-26) lists the 20 required contract elements, including item (12) the resident's designated representative, and Title 77 Part 295 sections on ftp.ilga.gov contain no guarantor or responsible-party rule (scan of 57 sections). No guide on drafts covers the assisted living contract.",
+   "expected_tour_acquisition_value": "Reaches families at the contract-signing step of an assisted living move (decision stage); more search impressions and clicks for a query the site already shows for at position 31.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "One Open entry in DEMAND.md on drafts with evidence types and dates, the existing guides it is not covered by, and the official sources found; committed and pushed outside 10:45-13:15 UTC.",
+   "score": 9.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-24T16:44Z",
+   "result": "Added one Open topic to DEMAND.md on drafts (commit 98d78fa, pushed 24 Dec outside the routine window): what an Illinois assisted living contract must include and whether a family member should sign as responsible party. Evidence: Search Console 23 Dec read ('assisted living responsible party' 13 imp, pos 31.5; 'care home terms and conditions' 6 imp, pos 92) plus the forum question recorded 23 Nov. Sources read today: 210 ILCS 9/90 on ftp.ilga.gov (20 required elements, item 12 designated representative; P.A. 104-191 eff. 1-1-26); a scan of the 57 Part 295 sections on ftp.ilga.gov found no guarantor or responsible-party rule (FACT for the text scanned; whether another law limits guarantees in assisted living is UNKNOWN and is for the guide's writer to check). Queued for the 6 AM drafts routine rather than built here: a legal-contract guide needs the routine's full evidence pass and a reviewer; if the routine does not write it within 30 hours, Build (1) lets a worker build it.",
+   "deliverable": {
+    "type": "demand_topic",
+    "ref": "drafts 98d78fa"
+   },
+   "sources": [
+    "https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K90.html",
+    "https://ftp.ilga.gov/JCAR/AdminCode/077/"
+   ],
+   "lesson": "ftp.ilga.gov (public file repository) serves statutes and the Administrative Code to curl with the proxy bundle plus ops/certs; www.ilga.gov JCAR pages answer Access Denied to automated clients.",
+   "done_utc": "2026-12-24T16:44Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -42126,7 +42138,7 @@
   "picked": "ACQ-1597 done, ACQ-1598 done, ACQ-1599 done, ACQ-1600 done, ACQ-1601 done, ACQ-1602 done, ACQ-1603 done, ACQ-1604 done, ACQ-1605 done, ACQ-1606 done, ACQ-1607 done",
   "why": "Worked: PRs #482 (Medicaid rides prior-authorization step, 3 guides), #483 (Evanston rides section), #484 (complaint page pointer), all reader-verified; Township follow-up ready for 28 Dec; stopped: no-worthwhile-work; resume: 25 Dec cut or new Search Console read"
  },
- "last_verified_action": "ACQ-1600 done 2026-12-24T16:21Z: PR #483: the Evanston who-to-call page gets a section 'Your parent has stopped driving' (Pace ADA paratransit with NITA certification; Medicaid rides through t…",
+ "last_verified_action": "ACQ-1608 done 2026-12-24T16:44Z: Added one Open topic to DEMAND.md on drafts (commit 98d78fa, pushed 24 Dec outside the routine window): what an Illinois assisted living contract must include …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43215,14 +43227,15 @@
    "utc": "2026-12-24T16:44Z",
    "since_utc": "2026-12-24T16:42Z",
    "stock_ready_start": 36,
-   "current": {
-    "what": "plan:demand",
-    "since_utc": "2026-12-24T16:42Z"
-   },
    "time_s": {
-    "planning": 138
+    "planning": 138,
+    "tasks": 37
    },
-   "mark_utc": "2026-12-24T16:44:18Z"
+   "mark_utc": "2026-12-24T16:44:55Z",
+   "productive_min": 1,
+   "deliverables": [
+    "demand_topic:drafts 98d78fa"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
