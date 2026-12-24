@@ -42881,22 +42881,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScj9CBPhYxwBZkbBuf",
-   "utc": "2026-12-24T12:19Z",
+   "utc": "2026-12-24T12:41Z",
    "since_utc": "2026-12-24T12:12Z",
    "stock_ready_start": 33,
-   "productive_min": 4,
+   "productive_min": 27,
    "deliverables": [
-    "data:ops/operator/NEXT.md section 1; ops/growth.json ready"
+    "data:ops/operator/NEXT.md section 1; ops/growth.json ready",
+    "stock:congregation +5 (ready 38 of 384)"
    ],
    "time_s": {
     "tasks": 193,
-    "planning": 166
+    "planning": 166,
+    "stock": 1406
    },
-   "mark_utc": "2026-12-24T12:17:59Z",
-   "current": {
-    "what": "stock:congregation",
-    "since_utc": "2026-12-24T12:18Z"
-   }
+   "mark_utc": "2026-12-24T12:41:25Z",
+   "stock_ready_last": 38
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
@@ -76877,14 +76876,6 @@
    "since_utc": "2026-12-11T23:06Z",
    "log": [
     {
-     "utc": "2026-12-12T09:50Z",
-     "run": "cse_014eaiSaV1pTmuhgXENen5Kb",
-     "class": "holiday-follow-up",
-     "added": 3,
-     "ready": 197,
-     "note": "15 holiday follow-ups (idea 16, PJ15) to congregations and care ministries that got a first email 9-11 Dec and have not answered; dated 16 and 18 Dec; disclosure and similarity checks pass; send only once the printable is live."
-    },
-    {
      "utc": "2026-12-12T09:51Z",
      "run": "cse_014eaiSaV1pTmuhgXENen5Kb",
      "class": "holiday-follow-up-elder-law",
@@ -77558,6 +77549,14 @@
      "added": 3,
      "ready": 97,
      "note": "3 follow-ups for Mon 28 Dec (fu-1228L01, L03, L05). Each goes in the thread of an unanswered 17 Dec first email to a library delivery desk (Northbrook, Des Plaines, Wilmette). Each asks whether the line our live town who-to-call page prints about that library's own service is right. Screened out: W…"
+    },
+    {
+     "utc": "2026-12-24T12:41Z",
+     "run": "cse_014eaiScj9CBPhYxwBZkbBuf",
+     "class": "congregation",
+     "added": 5,
+     "ready": 38,
+     "note": "5 congregation first contacts (one question, no link) dated 24 Dec 14:30Z, may roll to 28 Dec: Deerfield, Northbrook, Wilmette, Skokie, Highland Park; 2 confirmed on their own pages, 3 read at send time (sites refuse this environment). 45 looked at, 40 rejected."
     }
    ],
    "rest_max_hours": 3,
@@ -79208,12 +79207,6 @@
      "used_up_utc": "2026-12-18T00:02Z",
      "tries": 1,
      "note": "18 Dec 00:0xZ: read SRA Lab Life Center lending-closet directory and a web search for North Shore loan closets (Highland Park, Northfield Twp, Vernon Twp, Bloom Twp listed); the near closets sit with village/township offices already writte…"
-    },
-    "congregation": {
-     "class": "congregation",
-     "used_up_utc": "2026-12-18T00:31Z",
-     "tries": 1,
-     "note": "18 Dec 01:0xZ: 17 Evanston/Wilmette congregation domains pool-checked: 7 already written to or in stock (First Pres Evanston, Lake Street, Beth Emet, Unitarian, St Mark's, JRC x2), 1 walled before (Kenilworth Union). Of 10 new: Second Bapt…"
     },
     "township": {
      "class": "township",
