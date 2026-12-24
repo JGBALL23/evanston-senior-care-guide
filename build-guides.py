@@ -7447,8 +7447,11 @@ GUIDES = [
         "listed": "2026-11-17",
         # 2026-12-18 (ACQ-1309): the plate fee figures ($10, $24) were read on
         # 18 December 2026, after the review date.
+        # 2026-12-24 (ACQ-1630): the in-person help offices in Skokie, Niles and
+        # Maine Township were read on their own pages on 24 December 2026.
         "figures_except": ("the license plate fee figures ($10 and $24), read on "
-                           "18 December 2026"),
+                           "18 December 2026, and the Skokie, Niles and Maine Township "
+                           "office details, read on 24 December 2026"),
         "title": "Illinois Benefit Access Program: License Plate Discount, Free Rides",
         "h1": "Illinois Benefit Access Program: free transit and a cheaper license plate",
         "desc": ("Illinois Benefit Access: a license plate sticker discount and free "
@@ -7475,7 +7478,8 @@ GUIDES = [
                    "eligibility can take up to eight weeks to determine."),
         "sources": srcs("idoa_benefit_access", "idoa_benefit_access_faq",
                         "idoa_benefit_access_ridefree", "evanston_senior_social_services",
-                        "ilcs_plate_fee_seniors", "idoa_plate_fee_2022"),
+                        "ilcs_plate_fee_seniors", "idoa_plate_fee_2022",
+                        "skokie_benefit_access", "niles_senior_services", "maine_ga"),
         "body": [
             ("What the program actually gives you", [
                 "<p>The Illinois Department on Aging describes Benefit "
@@ -7617,6 +7621,26 @@ GUIDES = [
                 "aging@cityofevanston.org. "
                 '<a href="/guides/evanston-who-to-call/">Who to call in '
                 "Evanston</a> lists other local offices for older adults.</p>",
+                "<p><strong>Near Evanston, help in person.</strong> The Village of "
+                "Skokie&rsquo;s Human Services Division &ldquo;provides "
+                "appointment-based assistance for Skokie residents applying for the "
+                "Benefit Access Program&rdquo;; call "
+                '<a href="tel:+18479338208">847-933-8208</a> for an appointment. '
+                "The Village of Niles&rsquo;s Senior Services page lists Benefit "
+                "Access among the Niles Senior Center&rsquo;s services, at 999 Civic "
+                "Center Drive, "
+                '<a href="tel:+18475888420">847-588-8420</a>, Monday to Friday '
+                "8:30 a.m. to 5 p.m. Maine Township, whose office is at 1700 Ballard "
+                "Road in Park Ridge, says of the program: &ldquo;No paper applications "
+                "are available. Please call us to schedule your appointment and obtain "
+                "a list of documents needed.&rdquo; Its main number is "
+                '<a href="tel:+18472972510">847-297-2510</a>. Skokie&rsquo;s help is '
+                "for Skokie residents; before going to Niles or Maine Township, ask "
+                "whether your parent&rsquo;s address is one they serve. The "
+                '<a href="/guides/skokie-who-to-call/">Skokie</a>, '
+                '<a href="/guides/niles-who-to-call/">Niles</a> and '
+                '<a href="/guides/park-ridge-who-to-call/">Park Ridge</a> pages list '
+                "the other local offices for older adults.</p>",
                 "<p>If the real question is whether your parent can still "
                 "get around safely enough for a free bus or train ride to "
                 'matter, the <a href="/">free six-question assessment</a> '

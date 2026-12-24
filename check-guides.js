@@ -805,8 +805,11 @@ check("the guides whose entry carries figures_except, and no other, carry a foot
    exception; the list is joined with commas and a final "and". */
 check("Skokie who-to-call: the sources footnote dates North Shore Senior Center's figures to 18 December 2026, IDPH's complaint hotline hours to 19 December 2026 and Elderwerks' line to 22 December 2026",
   /Every figure on this page was read from the source listed above on 15 December 2026, except North Shore Senior Center&rsquo;s, read on 18 December 2026, the Illinois Department of Public Health&rsquo;s complaint hotline hours, read on 19 December 2026, and Elderwerks Educational Services&rsquo;, read on 22 December 2026\./.test(flat(page["skokie-who-to-call"])));
-check("Benefit Access guide: the sources footnote dates the license plate fee figures to 18 December 2026",
-  /Every figure on this page was read from the source listed above on 25 November 2026, except the license plate fee figures \(\$10 and \$24\), read on 18 December 2026\./.test(flat(page["illinois-benefit-access-program"])));
+// 24 Dec 2026 (ESCG worker ACQ-1630): the footnote also dates the Skokie, Niles
+// and Maine Township office details added under "Where this fits", read on their
+// own pages on 24 December 2026. The plate fee date is pinned as before.
+check("Benefit Access guide: the sources footnote dates the license plate fee figures to 18 December 2026 and the Skokie, Niles and Maine Township office details to 24 December 2026",
+  /Every figure on this page was read from the source listed above on 25 November 2026, except the license plate fee figures \(\$10 and \$24\), read on 18 December 2026, and the Skokie, Niles and Maine Township office details, read on 24 December 2026\./.test(flat(page["illinois-benefit-access-program"])));
 check("home care guide: the sources footnote dates the wage rules to 16 December 2026",
   /Every figure on this page was read from the source listed above on 27 November 2026, except the federal and Illinois wage rules in the section on round-the-clock care at home, read from the Department of Labor pages on 16 December 2026\./.test(flat(page["home-care-or-assisted-living-illinois"])));
 check("fast-appeal guide: the sources footnote dates the City of Chicago SHIP help line to 17 December 2026",
