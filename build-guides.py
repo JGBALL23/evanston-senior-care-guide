@@ -270,6 +270,12 @@ SRC = {
     "nita_accessible_transit": ('Northern Illinois Transit Authority \u2014 Accessible '
                                 'transit and ADA Paratransit certification',
                                 'https://nita.illinois.gov/riders/accessible-transit'),
+    # Added 23 Dec 2026 (ESCG worker ACQ-1574) for the senior-transportation
+    # guide: Pace's own ADA Paratransit Customer Guide (updated 27 Oct 2026),
+    # cited for Pace's own booking lines and rules, read that day.
+    "pace_ada_guide": ('Pace Suburban Bus \u2014 ADA Paratransit Services Customer '
+                       'Guide (updated October 27, 2026)',
+                       'https://www.pacebus.com/sites/default/files/2026-12/2026%20ADA%20Paratransit%20Customer%20Guide%20-%20Revised%2010-27-26%20-%20ENGLISH.pdf'),
     "hacc_evanston": ('Housing Authority of Cook County \u2014 senior apartments in '
                       'Evanston',
                       'https://thehacc.org/property/ann-rainey-apartments/'),
@@ -1279,6 +1285,10 @@ SRC = {
                              'https://www.communityresourcefinder.org/ResourceView/Index?id=3931986'),
     "epl_memory_cafe": ('Evanston Public Library — Events: Virtual Memory Cafe',
                         'https://evanstonlibrary.bibliocommons.com/v2/events?q=memory%20caf%C3%A9'),
+    # CJE SeniorLife's own flyer for The Care Collective at the Main Library
+    # (ESCG worker, 23 Dec 2026, read that day): its own program only.
+    "cje_care_collective": ('CJE SeniorLife — The Care Collective: A Social Hour for Family Caregivers (flyer)',
+                            'https://cje.net/wp-content/uploads/2026/06/1622_ADS_CareCollective-072826.pdf'),
     "idoa_support_caregivers": ('Illinois Department on Aging — Support for Caregivers',
                                 'https://ilaging.illinois.gov/programs/caregiver.html'),
     # Reverse mortgages and a move into care (ACQ-484), all read 2026-12-06.
@@ -1949,6 +1959,14 @@ SRC = {
                       'https://www.cityofevanston.org/departments/community_development/housing_grants/landlord_tenant_resources/rlto_ordinance.php'),
     "evanston_lt_resources": ('City of Evanston \u2014 Landlord & Tenant Resources',
                               'https://www.cityofevanston.org/departments/community_development/housing_grants/landlord_tenant_resources/index.php'),
+    # Parent on dialysis and the choice of a care setting, read 2026-12-24
+    # (ESCG worker ACQ-1589).
+    "medicare_dialysis": ('Medicare.gov \u2014 Dialysis services & supplies',
+                          'https://www.medicare.gov/coverage/dialysis-services-supplies'),
+    "medicare_dfc_checklist": ('Medicare.gov \u2014 Checklist to help you choose a dialysis facility (PDF)',
+                               'https://www.medicare.gov/care-compare/en/assets/resources/dialysis-facility/DFC_checklist_11-26-19_508.pdf'),
+    "medicare_esrd_basics": ('Medicare.gov \u2014 End-Stage Renal Disease (ESRD)',
+                             'https://www.medicare.gov/basics/end-stage-renal-disease'),
 }
 
 
@@ -2358,30 +2376,33 @@ GUIDES = [
         "sources": srcs("mcosts", "msnf", "jimmo", "mltc", "mstatus", "mstatusfast",
                         "mjoin", "msep", "mpartb", "mparta", "mpartd", "medigap_how", "mhha",
                         "mhospice", "mcaregiver_training", "m_and_you_2027", "cms_guide_faq", "medicare_cog", "mcompare_ma", "mpace", "hfs_slf",
-                        "cms_bp7_hh", "hfs_pace_zip", "hfs_ltc_clients", "carescout"),
+                        "cms_bp7_hh", "hfs_pace_zip", "hfs_ltc_clients", "carescout", "va_aa"),
         "body": [
-            ("Skilled care or custodial care: the line that decides whether Medicare pays", [
-                "<p>Medicare divides care into <em>skilled</em> and <em>custodial</em>, "
-                "and that single distinction decides whether it pays anything at all.</p>",
-                "<p><strong>Skilled care</strong> is nursing or therapy that, in "
-                "Medicare's words, can only be safely and effectively performed by, "
-                "or under the supervision of, professionals or technical personnel — intravenous "
-                "medication, wound care, physical therapy after a fracture. "
-                "<strong>Custodial care</strong> is help with bathing, dressing, eating, "
-                "getting to the toilet, medication reminders and supervision.</p>",
-                "<p>Medicare pays for skilled care, short-term, under conditions listed "
-                "below. It pays <strong>nothing</strong> toward custodial care, however "
-                "much of it someone needs and however long they paid into the system. "
-                "Assisted living is custodial care. That is the whole reason Medicare "
-                "does not cover it.</p>",
-                "<p><strong>It is not the building that decides this — it is the stay.</strong> "
-                "The same nursing home room can be covered one month and not the next. "
-                "A qualifying short-term rehabilitation stay in a Medicare-certified "
-                "facility is covered. If that same resident stays on in that same bed "
-                "because they can no longer live alone, the stay has become long-term "
-                "custodial care and Medicare pays none of it. Families who were told "
-                "\"Medicare is covering mom’s nursing home\" are almost always "
-                "describing the first situation and planning for the second.</p>",
+            ("Who pays for assisted living instead of Medicare?", [
+                "<p>Three realistic sources. Private funds, including savings, pension "
+                "income and the proceeds of a house. A long-term care insurance policy, "
+                "if one was bought years ago. Or Illinois Medicaid, through the "
+                '<a href="/guides/illinois-supportive-living-program/">Supportive Living '
+                "Program</a>, which does pay for care in approved settings.</p>",
+                "<p>A parent who is a veteran, or a veteran&rsquo;s surviving spouse, "
+                "and who already gets a VA pension may add to that income: VA.gov says "
+                "&ldquo;VA Aid and Attendance or Housebound benefits provide monthly "
+                "payments added to the amount of a monthly VA pension for qualified "
+                "Veterans and survivors.&rdquo; One way to qualify is needing "
+                "&ldquo;another person to help you perform daily activities, like "
+                "bathing, feeding, and dressing&rdquo;. VA.gov&rsquo;s page does not "
+                "say how the money must be spent. See "
+                '<a href="/guides/va-aid-and-attendance-benefit/">the guide to VA Aid '
+                "and Attendance</a>.</p>",
+                "<p>What that private payment runs to: the CareScout 2025 Cost of Care "
+                "Survey puts the Illinois median for assisted living in a private "
+                "one-bedroom at <strong>" + F["al_median"] + " a month</strong> "
+                "(" + F["al_annual"] + " a year, based on 12 months of care). That is a "
+                "statewide median, not an Evanston price, and Medicare pays none of it. "
+                "For the Chicago-area figure, what a quote should include and the costs "
+                "that come after move-in, see "
+                '<a href="/guides/assisted-living-cost-illinois/">What assisted living '
+                "actually costs in Evanston and Illinois</a>.</p>",
             ]),
             ("What Medicare still pays for if your parent lives in assisted living", [
                 "<p>Medicare does not pay the assisted living bill. Medicare.gov&rsquo;s "
@@ -2411,7 +2432,8 @@ GUIDES = [
                 "Medicare.gov says most Medicare Advantage plans include Part D.</li>"
                 "<li><strong>Home health (Parts A and B).</strong> Part-time or "
                 "intermittent skilled nursing and therapy for someone who is "
-                "&ldquo;homebound&rdquo; in Medicare&rsquo;s sense. The same page says "
+                "&ldquo;homebound&rdquo; in Medicare&rsquo;s sense. Medicare.gov&rsquo;s home "
+                "health services page says "
                 "Medicare does not pay for &ldquo;Custodial or personal care that helps "
                 "you with daily living activities (like bathing, dressing, or using the "
                 "bathroom), when this is the only care you need&rdquo;. The conditions "
@@ -2475,6 +2497,95 @@ GUIDES = [
                 "health plan, Medicare.gov says on its Part B page that the plan "
                 "&ldquo;may have different rules. But your plan must give you at least "
                 "the same coverage as Original Medicare.&rdquo;</p>",
+            ]),
+            ("Does Medicare Part B pay for assisted living?", [
+                "<p>No. Part B is Medicare&rsquo;s medical insurance: it helps pay for the "
+                "doctor visits, therapy, equipment and other medically necessary services "
+                "listed above. Assisted living itself is long-term care, and "
+                "Medicare.gov&rsquo;s long-term care page says Medicare doesn&rsquo;t pay "
+                "for long-term care.</p>",
+            ]),
+            ("Does a Medicare Advantage plan pay for assisted living?", [
+                "<p>Medicare.gov says Medicare Advantage plans must cover all medically "
+                "necessary services that Original Medicare covers, and &ldquo;may also "
+                "offer extra benefits that Original Medicare doesn't cover &ndash; like "
+                "some vision, hearing and dental services.&rdquo; Its long-term care page "
+                "says Medicare and most health insurance don&rsquo;t pay for long-term "
+                "care services. Extra benefits differ from plan to plan, so ask your "
+                "parent&rsquo;s plan, in writing, whether it offers anything toward help "
+                "with daily activities and what it costs, before counting on it.</p>",
+            ]),
+            ("Does Medicare pay for memory care or assisted living for dementia?", [
+                "<p>Not for the care itself. Memory care is help with daily living and "
+                "supervision, which is long-term care, and the answer is the same as for "
+                "assisted living. What Part B does cover is a "
+                "separate visit to review a person&rsquo;s cognitive function: Medicare.gov "
+                "says it covers a visit with a health care provider to &ldquo;establish or "
+                "confirm a diagnosis like dementia or Alzheimer's disease, and develop a "
+                "care plan.&rdquo; Under Original Medicare, Medicare.gov gives the cost as "
+                "20% of the Medicare-approved amount, after the Part B deductible; a "
+                "Medicare Advantage plan may have different out-of-pocket costs.</p>",
+            ]),
+            ("Does Medicare pay for assisted living in Illinois?", [
+                "<p>No. Medicare.gov&rsquo;s long-term care page gives its answer with no "
+                "state exception, and points instead to Medicaid, &ldquo;if you meet "
+                "eligibility requirements in your state&rdquo;, or to private long-term "
+                "care insurance. In Illinois, these are the programs to look at:</p>",
+                "<ul class=\"res__list\">"
+                "<li><strong>Illinois Medicaid&rsquo;s Supportive Living Program</strong> "
+                "is for people 65 or older, or 22 to 64 with a physical disability, who "
+                "would otherwise need nursing facility care. HFS says every resident has a "
+                "monthly room and board charge. A resident covered by Medicaid also has a "
+                "patient liability (group care credit) toward the cost of care, worked out "
+                "from their income, and Medicaid pays the remainder; a Medicaid-eligible "
+                "resident keeps " + F["pna"] + " a month as a personal needs allowance. "
+                "For a resident who pays privately, HFS says certified providers can "
+                "charge a different rate. See "
+                '<a href="/guides/illinois-supportive-living-program/">Illinois Supportive '
+                "Living Program, explained</a></li>"
+                "<li><strong>PACE</strong>, which Medicare.gov describes as a Medicare "
+                "and/or Medicaid program, available in some states, that helps eligible "
+                "older adults who need nursing home-level care meet their health care "
+                "needs in the community. Your parent must live in the service area of a "
+                "PACE organization, and HFS&rsquo;s PACE zip code list, read on 28 "
+                "November 2026, includes none of Evanston&rsquo;s residential zip codes "
+                "(60201, 60202, 60203, 60208), so a parent living in Evanston cannot "
+                "join yet. See "
+                '<a href="/guides/illinois-pace-program/">What is PACE, and can a parent '
+                "in Evanston use it?</a></li>"
+                "<li><strong>Illinois Medicaid long-term care</strong>, for a parent who "
+                "needs nursing home care: "
+                '<a href="/guides/illinois-medicaid-long-term-care/">How Illinois Medicaid '
+                "pays for long-term care, and what spend-down means</a>; and, for what "
+                "the state can claim after a parent dies, "
+                '<a href="/guides/illinois-medicaid-estate-recovery/">Illinois Medicaid '
+                "estate recovery: what HFS can claim, and from whom</a></li>"
+                "<li><strong>VA care</strong>, for a parent who is a veteran: "
+                '<a href="/guides/va-nursing-home-and-respite-care/">Can the VA provide '
+                "nursing home care, or give a family caregiver a break?</a></li></ul>",
+            ]),
+            ("Skilled care or custodial care: the line that decides whether Medicare pays", [
+                "<p>Medicare divides care into <em>skilled</em> and <em>custodial</em>, "
+                "and that single distinction decides whether it pays anything at all.</p>",
+                "<p><strong>Skilled care</strong> is nursing or therapy that, in "
+                "Medicare's words, can only be safely and effectively performed by, "
+                "or under the supervision of, professionals or technical personnel — intravenous "
+                "medication, wound care, physical therapy after a fracture. "
+                "<strong>Custodial care</strong> is help with bathing, dressing, eating, "
+                "getting to the toilet, medication reminders and supervision.</p>",
+                "<p>Medicare pays for skilled care, short-term, under conditions listed "
+                "below. It pays <strong>nothing</strong> toward custodial care, however "
+                "much of it someone needs and however long they paid into the system. "
+                "Assisted living is custodial care. That is the whole reason Medicare "
+                "does not cover it.</p>",
+                "<p><strong>It is not the building that decides this — it is the stay.</strong> "
+                "The same nursing home room can be covered one month and not the next. "
+                "A qualifying short-term rehabilitation stay in a Medicare-certified "
+                "facility is covered. If that same resident stays on in that same bed "
+                "because they can no longer live alone, the stay has become long-term "
+                "custodial care and Medicare pays none of it. Families who were told "
+                "\"Medicare is covering mom’s nursing home\" are almost always "
+                "describing the first situation and planning for the second.</p>",
             ]),
             ("Six conditions for Medicare to cover a skilled nursing stay", [
                 "<p>Medicare requires every one of these for a skilled nursing stay to "
@@ -2664,88 +2775,6 @@ GUIDES = [
                 "state&rsquo;s counselors: see "
                 '<a href="/guides/illinois-senior-health-insurance-program/">Who '
                 "helps my parent choose a Medicare plan for free in Illinois?</a>.</p>",
-            ]),
-            ("Who pays for assisted living instead of Medicare?", [
-                "<p>Three realistic sources. Private funds, including savings, pension "
-                "income and the proceeds of a house. A long-term care insurance policy, "
-                "if one was bought years ago. Or Illinois Medicaid, through the "
-                '<a href="/guides/illinois-supportive-living-program/">Supportive Living '
-                "Program</a>, which does pay for care in approved settings.</p>",
-                "<p>What that private payment runs to: the CareScout 2025 Cost of Care "
-                "Survey puts the Illinois median for assisted living in a private "
-                "one-bedroom at <strong>" + F["al_median"] + " a month</strong> "
-                "(" + F["al_annual"] + " a year, based on 12 months of care). That is a "
-                "statewide median, not an Evanston price, and Medicare pays none of it. "
-                "For the Chicago-area figure, what a quote should include and the costs "
-                "that come after move-in, see "
-                '<a href="/guides/assisted-living-cost-illinois/">What assisted living '
-                "actually costs in Evanston and Illinois</a>.</p>",
-            ]),
-            ("Does Medicare Part B pay for assisted living?", [
-                "<p>No. Part B is Medicare&rsquo;s medical insurance: it helps pay for the "
-                "doctor visits, therapy, equipment and other medically necessary services "
-                "listed above. Assisted living itself is long-term care, and "
-                "Medicare.gov&rsquo;s long-term care page says Medicare doesn&rsquo;t pay "
-                "for long-term care.</p>",
-            ]),
-            ("Does a Medicare Advantage plan pay for assisted living?", [
-                "<p>Medicare.gov says Medicare Advantage plans must cover all medically "
-                "necessary services that Original Medicare covers, and &ldquo;may also "
-                "offer extra benefits that Original Medicare doesn't cover &ndash; like "
-                "some vision, hearing and dental services.&rdquo; Its long-term care page "
-                "says Medicare and most health insurance don&rsquo;t pay for long-term "
-                "care services. Extra benefits differ from plan to plan, so ask your "
-                "parent&rsquo;s plan, in writing, whether it offers anything toward help "
-                "with daily activities and what it costs, before counting on it.</p>",
-            ]),
-            ("Does Medicare pay for memory care or assisted living for dementia?", [
-                "<p>Not for the care itself. Memory care is help with daily living and "
-                "supervision, which is long-term care, and the answer is the same as for "
-                "assisted living. What Part B does cover is a "
-                "separate visit to review a person&rsquo;s cognitive function: Medicare.gov "
-                "says it covers a visit with a health care provider to &ldquo;establish or "
-                "confirm a diagnosis like dementia or Alzheimer's disease, and develop a "
-                "care plan.&rdquo; Under Original Medicare, Medicare.gov gives the cost as "
-                "20% of the Medicare-approved amount, after the Part B deductible; a "
-                "Medicare Advantage plan may have different out-of-pocket costs.</p>",
-            ]),
-            ("Does Medicare pay for assisted living in Illinois?", [
-                "<p>No. Medicare.gov&rsquo;s long-term care page gives its answer with no "
-                "state exception, and points instead to Medicaid, &ldquo;if you meet "
-                "eligibility requirements in your state&rdquo;, or to private long-term "
-                "care insurance. In Illinois, these are the programs to look at:</p>",
-                "<ul class=\"res__list\">"
-                "<li><strong>Illinois Medicaid&rsquo;s Supportive Living Program</strong> "
-                "is for people 65 or older, or 22 to 64 with a physical disability, who "
-                "would otherwise need nursing facility care. HFS says every resident has a "
-                "monthly room and board charge. A resident covered by Medicaid also has a "
-                "patient liability (group care credit) toward the cost of care, worked out "
-                "from their income, and Medicaid pays the remainder; a Medicaid-eligible "
-                "resident keeps " + F["pna"] + " a month as a personal needs allowance. "
-                "For a resident who pays privately, HFS says certified providers can "
-                "charge a different rate. See "
-                '<a href="/guides/illinois-supportive-living-program/">Illinois Supportive '
-                "Living Program, explained</a></li>"
-                "<li><strong>PACE</strong>, which Medicare.gov describes as a Medicare "
-                "and/or Medicaid program, available in some states, that helps eligible "
-                "older adults who need nursing home-level care meet their health care "
-                "needs in the community. Your parent must live in the service area of a "
-                "PACE organization, and HFS&rsquo;s PACE zip code list, read on 28 "
-                "November 2026, includes none of Evanston&rsquo;s residential zip codes "
-                "(60201, 60202, 60203, 60208), so a parent living in Evanston cannot "
-                "join yet. See "
-                '<a href="/guides/illinois-pace-program/">What is PACE, and can a parent '
-                "in Evanston use it?</a></li>"
-                "<li><strong>Illinois Medicaid long-term care</strong>, for a parent who "
-                "needs nursing home care: "
-                '<a href="/guides/illinois-medicaid-long-term-care/">How Illinois Medicaid '
-                "pays for long-term care, and what spend-down means</a>; and, for what "
-                "the state can claim after a parent dies, "
-                '<a href="/guides/illinois-medicaid-estate-recovery/">Illinois Medicaid '
-                "estate recovery: what HFS can claim, and from whom</a></li>"
-                "<li><strong>VA care</strong>, for a parent who is a veteran: "
-                '<a href="/guides/va-nursing-home-and-respite-care/">Can the VA provide '
-                "nursing home care, or give a family caregiver a break?</a></li></ul>",
             ]),
         ],
     },
@@ -8764,7 +8793,8 @@ GUIDES = [
                    "assisted living&rdquo;, lists four reasons a facility can make "
                    "a resident leave &mdash; see below."),
         "sources": srcs("idph_al_itr_form", "idoa_ltc_rights_page", "idoa_resident_rights_brochure", "idph_al_div", "idoa_ombudsman", "idoa_ombudsman_contact", "evanston_ombudsman",
-                        "ilcs_al_75_cur", "ilcs_al_80_cur", "ilcs_al_95_cur", "pa_104_0191"),
+                        "ilcs_al_75_cur", "ilcs_al_80_cur", "ilcs_al_95_cur", "pa_104_0191",
+                        "hfs_slp", "hfs_slp_resident"),
         "body": [
             ("What IDPH's own form requires before a move-out", [
                 "<p>When a family searches for whether an Illinois assisted "
@@ -8828,6 +8858,23 @@ GUIDES = [
                 "Long-Term Care Ombudsman Program to ask whether that reason "
                 "matches a recognized ground for termination before deciding "
                 "whether to appeal.</p>",
+                "<p>If the reason is that the bill can no longer be paid "
+                "privately, ask HFS&rsquo;s Bureau of Long-Term Care "
+                "(<strong>217-782-0545</strong>, or <strong>844-528-8444</strong> "
+                "toll free) about Illinois&rsquo; Supportive Living Program. "
+                "HFS&rsquo;s page says the State &ldquo;developed the Supportive "
+                "Living Program (SLP) as an alternative to nursing home care for "
+                "low-income older persons and persons with physical disabilities "
+                "under Medicaid&rdquo;, and that &ldquo;The resident is responsible "
+                "for paying the cost of room and board at the facility.&rdquo; "
+                "The program pays only in a site HFS has certified for it, and "
+                "HFS&rsquo;s resident fact sheet lists the &ldquo;Assisted Living "
+                "and Shared Housing Act&rdquo; among the laws certified providers "
+                "are exempt from, so for a parent in an assisted living "
+                "establishment it means a move, not a way to stay. "
+                "<a href=\"/guides/illinois-supportive-living-program/\">The "
+                "Illinois Supportive Living Program, explained</a> sets out how the "
+                "money works and what to ask before applying.</p>",
             ]),
             ("What the Act itself says, as amended on 1 January 2026", [
                 "<p>The Assisted Living and Shared Housing Act sets out the rules "
@@ -8912,6 +8959,12 @@ GUIDES = [
                 '<a href="/guides/evanston-who-to-call/">Who to call in '
                 "Evanston</a> lists the City&rsquo;s other offices for older "
                 "adults.</p>",
+                "<p>If your parent will need another place in Evanston, this site "
+                "has <a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared "
+                "housing establishments IDPH&rsquo;s lookup lists in Evanston</a>, "
+                "<a href=\"/guides/memory-care-evanston/\">how to check memory care in Evanston</a> "
+                "and <a href=\"/guides/nursing-homes-evanston/\">how to check a nursing home in "
+                "Evanston</a>.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>This page covers assisted living and shared housing "
@@ -15463,7 +15516,9 @@ GUIDES = [
                 "Medicaid pays for long-term care</a>, and the rules on gifts and "
                 "transfers in "
                 '<a href="/guides/illinois-medicaid-look-back-period/">the Illinois '
-                "Medicaid look-back period</a>.</p>",
+                "Medicaid look-back period</a>. If the nursing home is to be in "
+                "Evanston, <a href=\"/guides/nursing-homes-evanston/\">how to check a nursing home "
+                "in Evanston</a> is on this site.</p>",
                 "<p>If your parent has a spouse still living at home, HFS&rsquo;s "
                 "brochure HFS 3191 explains what the spouse may keep. It says: "
                 "&ldquo;When you go into a nursing home, your spouse may keep your "
@@ -19441,6 +19496,12 @@ GUIDES = [
                 "own records before you visit: <a href=\"/guides/check-illinois-inspection-records/\">"
                 "how to check Illinois inspection records</a> explains where they "
                 "are.</li>"
+                "<li>If the next place is to be in Evanston, this site has "
+                "<a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a>, "
+                "<a href=\"/guides/memory-care-evanston/\">how to check memory care in Evanston</a> "
+                "and <a href=\"/guides/nursing-homes-evanston/\">how to check a nursing home in "
+                "Evanston</a>.</li>"
                 "</ul>",
                 "<p>Visit before your parent decides. The ombudsman&rsquo;s manual "
                 "names choosing a new place and visiting it first among the rights "
@@ -22931,7 +22992,10 @@ GUIDES = [
                 "<p>Ask every community the same questions and keep the written "
                 "answers. The free tour checklist covers the rest of the visit: "
                 '<a href="/downloads/senior-living-tour-checklist.pdf">download the '
-                "tour checklist (PDF)</a>.</p>",
+                "tour checklist (PDF)</a>. If you are touring in Evanston, "
+                "<a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a> are on "
+                "this site.</p>",
             ]),
             ("Compare two offers on the full cost over 12 months", [
                 "<p>Two offers with different specials are easier to compare as a "
@@ -23320,6 +23384,12 @@ GUIDES = [
                 "before signing. If your parent has dementia and asks to leave, "
                 '<a href="/guides/parent-with-dementia-wandering-missing-illinois/">the '
                 "guide on wandering and going missing</a> covers the safety side.</p>",
+                "<p>If you are looking in Evanston, this site has "
+                "<a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a>, "
+                "<a href=\"/guides/memory-care-evanston/\">how to check memory care in Evanston</a> "
+                "and <a href=\"/guides/nursing-homes-evanston/\">how to check a nursing home in "
+                "Evanston</a>.</p>",
                 "<p>This page explains Illinois rules in plain words from the sources "
                 "listed below; it is not legal advice.</p>",
             ]),
@@ -25725,7 +25795,8 @@ GUIDES = [
     },
     {
         "slug": "senior-transportation-evanston",
-        "reviewed": "2026-12-18",
+        "reviewed": "2026-12-23",
+        "listed": "2026-12-18",
         "title": "Rides for a Parent Who No Longer Drives in Evanston",
         "h1": "My parent in Evanston has stopped driving. How do they get to the doctor and the shops?",
         "desc": ("Pace ADA paratransit, Medicaid rides to appointments, Access Evanston "
@@ -25749,7 +25820,7 @@ GUIDES = [
                    "costs and may need prior approval)."),
         "sources": srcs("nita_accessible_transit", "nita_fares",
                         "idoa_benefit_access_ridefree", "idoa_benefit_access_faq",
-                        "evanston_access", "hfs_nemt", "mambulance", "mcompare_ma"),
+                        "evanston_access", "hfs_nemt", "mambulance", "mcompare_ma", "pace_ada_guide"),
         "body": [
             ("Pace ADA paratransit, and how a parent gets certified", [
                 "<p>NITA describes ADA paratransit as &ldquo;a shared ride, advanced "
@@ -25762,11 +25833,45 @@ GUIDES = [
                 "service runs on the same days and hours as the buses and trains in "
                 "the area, and only within three-quarters of a mile of a CTA or Pace "
                 "bus route or a CTA train station.</p>",
+                "<p>To book a ride, Pace&rsquo;s ADA Paratransit Customer Guide "
+                "(updated October 27, 2026) says riders &ldquo;should call the carrier "
+                "listed in the service area where their trip will begin&rdquo;, and "
+                "that they &ldquo;can, at the same time, schedule their return trip, "
+                "if needed.&rdquo; Its contact list gives 800-554-7599 for North Cook "
+                "County and 866-926-9631 for the City of Chicago; it names areas, not "
+                "towns. Pace&rsquo;s assistance line, 800-606-1282, is available 24/7, "
+                "and its Option 4 is &ldquo;ADA, Tap or Rap Information&rdquo;. For "
+                "suburban service, reservations are taken from 6 a.m. to 6 p.m. on "
+                "weekdays and from 8 a.m. to 5 p.m. on weekends and holidays; for City "
+                "of Chicago service, &ldquo;reservations are accepted from 6 a.m. to 6 "
+                "p.m., daily, including weekends and holidays.&rdquo; A trip between the suburbs "
+                "and Chicago may mean changing vehicles: &ldquo;Riders are responsible "
+                "for arranging multiple trips if travel requires a transfer between "
+                "Suburban and City of Chicago areas or between Suburban areas.&rdquo; "
+                "The guide&rsquo;s transfer points between Chicago and North Cook "
+                "County include the CTA Red Line Howard Station and Old Orchard in "
+                "Skokie; tell both carriers about the transfer when you book. The guide "
+                "adds: &ldquo;Please note only a one-way fare is required when "
+                "connecting to another service area.&rdquo;</p>",
                 "<p>The fare: &ldquo;Traditional ADA Paratransit service continues at "
                 "$3.25 per ride and eligible riders may take as many ADA Paratransit "
                 "trips as they wish.&rdquo; The same page adds: &ldquo;ADA certified "
                 "riders can continue to ride free on CTA, Metra, and Pace fixed "
                 "routes.&rdquo;</p>",
+                "<p>If you ride along: Pace&rsquo;s customer guide says &ldquo;A "
+                "customer also may ride with one companion, such as a friend or family "
+                "member.&rdquo; and &ldquo;Each companion is required to pay the same "
+                "cash fare as the ADA Paratransit eligible customer.&rdquo; A personal "
+                "care attendant rides free only if NITA has certified your parent to "
+                "travel with one: &ldquo;One PCA can ride with an ADA-eligible customer "
+                "if the customer has been certified by NITA to ride with a PCA. The PCA "
+                "is not charged a fare.&rdquo; &ldquo;Customers traveling with a PCA "
+                "and/or companion must reserve space for them when calling to schedule "
+                "their own ride.&rdquo; Two more rules from the same guide: "
+                "&ldquo;Customers must cancel their trip at least 2 hours before the "
+                "scheduled pick-up time to avoid the trip being classified as a "
+                "late-canceled trip.&rdquo; and &ldquo;An exact fare is required; "
+                "drivers cannot make change.&rdquo;</p>",
                 "<p>Age alone does not qualify a parent: NITA certifies riders by "
                 "their ability to use the regular buses and trains. To apply, call "
                 "NITA&rsquo;s ADA Paratransit Certification program at 312-663-HELP "
@@ -25852,7 +25957,9 @@ GUIDES = [
                 "household with income above $35,000. The City lists Pace paratransit ticket purchases among "
                 "the uses. &ldquo;For security reasons, transportation debit cards "
                 "must be picked up in-person by the cardholder; debit cards will not "
-                "be mailed.&rdquo;</p>",
+                "be mailed.&rdquo; There is no fee for the card, but &ldquo;program "
+                "users will need to load at least $5 of their own money on the card at "
+                "the time they pick it up in order to activate the card.&rdquo;</p>",
                 "<p>The page gives these income bands only for a one-person "
                 "household, so for a couple ask the City&rsquo;s Senior Services on "
                 "847-866-2919 or aging@cityofevanston.org. "
@@ -25889,7 +25996,10 @@ GUIDES = [
                 "approved.&rdquo; Once found eligible, complete NITA&rsquo;s Ride "
                 "Free application. <a href=\"/guides/illinois-benefit-access-program/\">"
                 "The Benefit Access guide</a> covers the application; the Senior "
-                "HelpLine is 1-800-252-8966.</p>",
+                "HelpLine is 1-800-252-8966. For the permit itself, NITA says: "
+                "&ldquo;Approximately two months before your permit&rsquo;s expiration "
+                "date, you will receive a renewal notice in the mail with a renewal "
+                "application on the back side of the notice.&rdquo;</p>",
             ]),
             ("When Medicare pays for a ride", [
                 "<p>Medicare.gov&rsquo;s ambulance page gives the rules for Original "
@@ -29898,6 +30008,8 @@ GUIDES = [
                    "not tell you whether your parent still needs only what "
                    "you can give at home."),
         "reviewed": "2026-12-22",
+        "figures_except": ("the dates, times and phone number of CJE&rsquo;s Care Collective, read "
+                           "from CJE&rsquo;s flyer on 23 December 2026"),
         "title": "Caregiver Support Groups and Memory Caf&eacute;s Near Evanston, IL",
         "h1": "Caregiver support groups and memory caf&eacute;s in and near Evanston",
         "desc": ("Caregiver support in Evanston: the Alzheimer&rsquo;s "
@@ -29921,7 +30033,7 @@ GUIDES = [
                    "the third Saturday of each month. The Helpline answers at any "
                    "hour, day or night."),
         "sources": srcs("alz_finder_epl_group", "epl_memory_cafe", "evanston_dementia",
-                        "alz_helpline", "mesulam_groups", "idoa_caregiver",
+                        "alz_helpline", "cje_care_collective", "mesulam_groups", "idoa_caregiver",
                         "idoa_support_caregivers"),
         "body": [
             ("The monthly caregiver group at the Main Library", [
@@ -29952,7 +30064,20 @@ GUIDES = [
                 "for free in-person and virtual Caregiver Support Groups and "
                 "Education Programs.&rdquo;</p>",
             ]),
-            ("Memory caf&eacute;s: for your parent and you together", [
+                        ("A second group at the Main Library: CJE&rsquo;s Care Collective", [
+                "<p>CJE SeniorLife, which works with older adults and their "
+                "families, runs another group at the Main Library, 1703 Orrington Ave. Its "
+                "flyer calls The Care Collective &ldquo;a bi-monthly social and "
+                "support hour created especially for care partners of people "
+                "living with dementia&rdquo;, &ldquo;peer-facilitated&rdquo;, from "
+                "10:30 a.m. to noon. The next dates it lists are 26 January, 23 "
+                "March and 25 May 2027. It says: &ldquo;Registration encouraged, "
+                "but drop-ins are always welcome!&rdquo; For more, the flyer points "
+                "to www.cje.net, and it gives CJE&rsquo;s "
+                "Evanston line, 773.508.1000, and does not say whether there is a "
+                "fee. Check the date with CJE or the library before going.</p>",
+            ]),
+("Memory caf&eacute;s: for your parent and you together", [
                 "<p>A memory caf&eacute; is not a support group for the carer "
                 "alone; the person with memory loss comes too. The Evanston Public "
                 "Library&rsquo;s Virtual Memory Caf&eacute; is an online event on "
@@ -30038,7 +30163,7 @@ GUIDES = [
                 "through it. It asks for no name, no email and no phone number, "
                 "and your answers never leave your device.</p>",
                 "<p>Days, times and places are as each host&rsquo;s own page "
-                "printed them on 22 December 2026. Hosts can change them, so the "
+                "printed them on 22 December 2026 (CJE&rsquo;s flyer on 23 December). Hosts can change them, so the "
                 "sources below link to each page.</p>",
             ]),
         ],
@@ -30421,6 +30546,208 @@ GUIDES = [
         ],
         "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
+    {
+        "slug": "parent-on-dialysis-assisted-living-or-nursing-home-illinois",
+        "reviewed": "2026-12-24",
+        "bridge": ("Knowing how dialysis is paid for and reached does not tell you "
+                   "how much help your parent needs on the other four days of the "
+                   "week, which is what decides the setting."),
+        "title": "Parent on Dialysis: Assisted Living or Nursing Home? Rides and Costs",
+        "h1": "My parent is on dialysis: assisted living or a nursing home, getting to treatment, and what Medicare pays",
+        "desc": ("What Medicare covers for dialysis, when it pays for an ambulance "
+                 "to treatment, Illinois Medicaid rides, and what to ask a care "
+                 "setting near Evanston."),
+        "intent": "parent on dialysis assisted living or nursing home illinois / dialysis transportation medicare / assisted living dialysis evanston",
+        "answer": ("<strong>Medicare covers dialysis for a parent with kidney "
+                   "failure; the harder questions are the rides and the help "
+                   "between treatments.</strong> For a person with End-Stage Renal "
+                   "Disease, Medicare Part B helps cover outpatient dialysis in a "
+                   "Medicare-certified dialysis facility or at home, generally three "
+                   "hemodialysis treatments a week, and with Original Medicare, for "
+                   "dialysis in a dialysis facility, after the Part B deductible you "
+                   "pay 20% of the Medicare-approved amount; a Medicare Advantage Plan "
+                   "or a Medigap policy can change that. Medicare Part B covers an "
+                   "ambulance from home to and from the nearest dialysis facility "
+                   "only when travelling in any other vehicle could endanger your "
+                   "parent&rsquo;s health. Illinois Medicaid has "
+                   "its own route to non-emergency rides. Whether an assisted living "
+                   "or a nursing home is right turns on the care your parent needs, "
+                   "so ask each one how it handles dialysis days."),
+        "sources": srcs("medicare_dialysis", "mambulance", "hfs_nemt",
+                        "medicare_dfc_checklist", "mcompare", "idph_al_div",
+                        "medicare_esrd_basics"),
+        "body": [
+            ("What Medicare pays for dialysis", [
+                "<p>Medicare.gov describes End-Stage Renal Disease (ESRD) as "
+                "permanent kidney failure that requires dialysis or a kidney "
+                "transplant. With Original Medicare, it says you need both Part A "
+                "and Part B to get the full benefits available under Medicare for "
+                "people with ESRD.</p>",
+                "<ul class=\"res__list\">"
+                "<li><strong>Part A</strong> covers inpatient dialysis treatments "
+                "when your parent is in a hospital.</li>"
+                "<li><strong>Part B</strong> helps cover outpatient dialysis "
+                "treatments and doctors&rsquo; services in a Medicare-certified "
+                "dialysis facility or at home (Medicare.gov says this includes "
+                "dialysis treatments for acute kidney injury), home dialysis "
+                "training for your parent and the person helping, if your parent "
+                "is a candidate for home dialysis (a Medicare-certified home "
+                "dialysis training facility must provide it), home dialysis "
+                "equipment and "
+                "supplies, certain home support services from the dialysis "
+                "facility, and drugs for outpatient and home dialysis.</li>"
+                "</ul>",
+                "<p>How often: &ldquo;Generally 3 hemodialysis (or equivalent "
+                "peritoneal dialysis) treatments each week if you have "
+                "ESRD.&rdquo; What you pay for dialysis in a dialysis facility: "
+                "after the Part B deductible, 20% of the Medicare-approved amount, "
+                "and your parent keeps paying the monthly Part B premium (and Part "
+                "D, if they have it). A Medicare Advantage Plan or a Medigap policy "
+                "can change those costs, so read the plan materials. For dialysis "
+                "in a hospital, Part A pays after you pay the hospital inpatient "
+                "deductible. Medicare.gov says people with ESRD can choose either "
+                "Original Medicare or a Medicare Advantage Plan; its "
+                '<a href="https://www.medicare.gov/basics/end-stage-renal-disease">page '
+                "for people with ESRD</a> explains the choice. Medicare.gov "
+                "adds: &ldquo;Your dialysis facility must provide these items and "
+                "services, either directly or through an arrangement with another "
+                "provider.&rdquo;</p>",
+                "<p>Medicare does not cover paid dialysis aides to help with home "
+                "dialysis, lost pay during home dialysis training, a place to stay "
+                "during treatment, or blood for home dialysis unless it is part of "
+                "a doctor&rsquo;s service.</p>",
+            ]),
+            ("Getting to dialysis three times a week", [
+                "<p><strong>An ambulance, only in one case.</strong> Medicare.gov "
+                "says: &ldquo;Part B only covers ambulance services from your home "
+                "to and from the nearest dialysis facility when traveling in any "
+                "other vehicle could endanger your health.&rdquo; For a "
+                "non-emergency ride, its ambulance page says Medicare may pay in "
+                "some cases if you have a written order from your doctor or other "
+                "health care provider that says the ambulance transportation is "
+                "medically necessary, and it gives as its example that "
+                "&ldquo;someone with End-Stage Renal Disease (ESRD) may need a "
+                "medically necessary ambulance transport from their home to and "
+                "from a dialysis facility.&rdquo; With Original Medicare, after the "
+                "Part B deductible you pay 20% of the Medicare-approved amount; "
+                "Medicare&rsquo;s ambulance page does not give the cost in a "
+                "Medicare Advantage Plan, so check the plan&rsquo;s materials. For "
+                "a non-emergency ride, the ambulance company must give you an "
+                "Advance Beneficiary Notice of Noncoverage (ABN) when it believes "
+                "Medicare may not pay for that service.</p>",
+                "<p><strong>Prior authorization for regular rides.</strong> The same "
+                "page describes a Medicare demonstration for people who get "
+                "scheduled, non-emergency ambulance rides for 3 or more round trips "
+                "in a 10-day period, or at least once a week for 3 weeks or more. "
+                "The ambulance company may ask Medicare for prior authorization "
+                "before the fourth round trip in a 30-day period. If the request "
+                "is not approved and the rides continue, Medicare will deny the "
+                "claim and the ambulance company may bill your parent for all "
+                "charges. Either your parent or the ambulance company may request "
+                "prior authorization. Medicare&rsquo;s number is "
+                '<a href="tel:+18006334227">1-800-633-4227</a> (TTY 1-877-486-2048).</p>',
+                "<p><strong>A parent with Illinois Medicaid.</strong> The Department "
+                "of Healthcare and Family Services (HFS) says a parent in a Medicaid "
+                "managed care plan should call the number on the back of the "
+                "plan&rsquo;s membership card to schedule transportation, and that "
+                "each plan has its own requirements. A parent on Medicaid but not "
+                "in a managed care plan (fee-for-service) can visit "
+                "www.netspap.com or call Transdev at "
+                '<a href="tel:+18777250569">877-725-0569</a>; HFS notes that '
+                "&ldquo;Transdev does not schedule transportation but can provide a "
+                "list of providers to contact.&rdquo; If you do not know which "
+                "plan your parent is in, HFS gives an automated line, "
+                '<a href="tel:+18558284995">1-855-828-4995</a>, where you key in '
+                "the Medicaid Recipient Identification Number (RIN) or ask for a "
+                "live agent. For more help, HFS gives an email address, "
+                '<a href="mailto:HFS.Transportation@illinois.gov">HFS.Transportation@illinois.gov</a>.'
+                "</p>",
+                "<p><strong>Ask the dialysis facility.</strong> Medicare&rsquo;s "
+                "checklist for choosing a dialysis facility includes the question "
+                "&ldquo;Can you help me if I have transportation problems?&rdquo;, "
+                "along with whether the facility is conveniently located, how far "
+                "it is from the drop-off area to the front door, and whom to call "
+                "to find out if the facility has closed due to bad weather.</p>",
+            ]),
+            ("Assisted living, memory care or a nursing home?", [
+                "<p>Medicare&rsquo;s dialysis coverage is for the treatment. Whether "
+                "Medicare pays anything toward the place your parent lives is a "
+                "separate question, which "
+                '<a href="/guides/does-medicare-pay-for-senior-care/">does Medicare '
+                "pay for assisted living or nursing home care?</a> answers. The choice of setting rests on the "
+                "help your parent needs every day, not on the dialysis alone. "
+                '<a href="/guides/levels-of-senior-care-explained/">Assisted living, '
+                "memory care, skilled nursing and rehabilitation</a> sets out the "
+                "differences.</p>",
+                "<p>In Illinois, assisted living and shared housing establishments "
+                "are licensed and surveyed by the Illinois Department of Public "
+                "Health: &ldquo;The Division of Assisted Living is responsible for "
+                "all state licensure and survey processes for Assisted Living and "
+                "Shared Housing establishments.&rdquo; Its page links the list of "
+                "establishments and the law and rules they work under, and "
+                '<a href="/guides/check-illinois-inspection-records/">checking '
+                "Illinois inspection records</a> shows how to look a setting up. "
+                "No source this guide read says whether a given assisted living "
+                "will accept a resident on dialysis; that is a question for each "
+                "establishment, in writing.</p>",
+                "<p>Questions worth asking any assisted living, memory care setting "
+                "or nursing home, on a visit:</p>",
+                "<ul class=\"res__list\">"
+                "<li>Do you have residents on dialysis now, and which dialysis "
+                "facilities do they go to?</li>"
+                "<li>Who arranges the rides three times a week, who pays for them, "
+                "and does anyone go with a resident who needs help?</li>"
+                "<li>What happens on a dialysis day: meals around the schedule, "
+                "help when my parent comes back tired, and who watches the access "
+                "site?</li>"
+                "<li>How do you follow a kidney diet and fluid limits the "
+                "dialysis team sets?</li>"
+                "<li>Would home dialysis be possible here? Medicare&rsquo;s page "
+                "covers dialysis at home; ask the dialysis facility and Medicare "
+                "whether your parent&rsquo;s apartment or room would qualify.</li>"
+                "<li>What does the contract say about extra charges for this help, "
+                "and what would make you ask my parent to move?</li>"
+                "</ul>",
+                "<p>For price and contract questions more broadly, see "
+                '<a href="/guides/assisted-living-quote-checklist-illinois/">the '
+                "assisted living quote checklist</a>.</p>",
+            ]),
+            ("Choosing the dialysis facility", [
+                "<p>Medicare&rsquo;s checklist starts with your parent&rsquo;s "
+                "kidney doctor: what type of dialysis they recommend and why, "
+                "&ldquo;Which dialysis facilities do you refer people to?&rdquo;, "
+                "and what they can tell you about dialysis at home. It then says to "
+                "look at the information on dialysis facility quality on "
+                "Medicare.gov, where "
+                '<a href="https://www.medicare.gov/care-compare/">Care Compare</a> '
+                "covers dialysis facilities, and to visit the ones you are "
+                "considering. On the visit, it suggests asking how many nurses and "
+                "technicians work on each shift and how many patients they care "
+                "for at a time, what the hours are and whether they change during "
+                "the holidays, and whether the facility offers home dialysis "
+                "options.</p>",
+                "<p>When the dialysis facility and the place your parent will live "
+                "are chosen together, the distance and the ride between them are "
+                "part of the decision.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>If a hospital stay is what brought dialysis into the picture, "
+                '<a href="/guides/hospital-discharge-not-safe-to-go-home/">when the '
+                "hospital says your parent is ready but home is not safe</a> covers "
+                "the discharge. For public lines that can help, see "
+                '<a href="/guides/illinois-who-to-call/">who to call in Illinois when '
+                "an older parent needs help</a>. If you are still working out which "
+                'level of care your parent needs, the free <a href="/">six-question '
+                "assessment</a> on this site walks through that question and shows "
+                "its reasoning. It asks for no name, no email and no phone number, "
+                "and your answers never leave your device.</p>",
+                "<p>This page names no dialysis facility and no care setting, and "
+                "recommends none. It is general information, not medical advice: "
+                "your parent&rsquo;s kidney doctor and dialysis team decide the "
+                "treatment.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -30801,6 +31128,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # Parent on dialysis (ESCG worker ACQ-1589, 24 Dec 2026).
+    "parent-on-dialysis-assisted-living-or-nursing-home-illinois": [
+        "does-medicare-pay-for-senior-care",
+        "who-qualifies-for-assisted-living-illinois",
+        "senior-transportation-evanston"],
     # Winnetka who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
     "winnetka-who-to-call": [
         "wilmette-who-to-call",
@@ -30889,9 +31221,12 @@ RELATED = {
     # 15 Dec 2026 (ESCG worker ACQ-1060): the Evanston adult day guide
     # replaces illinois-family-caregiver-support-program here (the build's
     # RELATED check confirms it keeps at least two inbound links).
+    # 23 Dec 2026 (ESCG worker ACQ-1586): the Evanston caregiver groups page
+    # (live 23 Dec, two inbound related links) replaces wilmette-who-to-call
+    # here (the build's RELATED check confirms it keeps at least two inbound).
     "evanston-respite-care": [
         "adult-day-care-evanston",
-        "wilmette-who-to-call",
+        "caregiver-support-groups-evanston",
         "medicare-guide-model-dementia-care"],
     # Lincolnwood who-to-call (ESCG worker ACQ-1323, 19 Dec 2026).
     "lincolnwood-who-to-call": [
@@ -30972,9 +31307,11 @@ RELATED = {
     # guide (replacing medicare-guide-model-dementia-care, which keeps 4
     # inbound) and from the Extra Help guide (replacing
     # illinois-senior-health-insurance-program, which keeps 5).
+    # 24 Dec 2026 (ESCG worker ACQ-1589): names the dialysis guide in place of
+    # the equipment guide (which keeps 3 inbound).
     "does-medicare-pay-for-senior-care": [
         "parent-dental-dentures-medicare-medicaid-illinois",
-        "medicare-durable-medical-equipment-coverage",
+        "parent-on-dialysis-assisted-living-or-nursing-home-illinois",
         "medicare-fast-appeal-hospital-rehab-discharge"],
     "illinois-supportive-living-program": [
         "illinois-pace-program",
@@ -31631,10 +31968,13 @@ RELATED = {
         "illinois-care-facility-complaint"],
     # Adult day near Evanston, 15 Dec 2026 (ESCG worker ACQ-1060): named from
     # the statewide adult day guide and the Evanston respite guide.
+    # 23 Dec 2026 (ESCG worker ACQ-1586): the Evanston caregiver groups page
+    # replaces home-care-or-assisted-living-illinois here (the build's RELATED
+    # check confirms it keeps at least two inbound).
     "adult-day-care-evanston": [
         "adult-day-care-medicare-illinois-va",
         "evanston-respite-care",
-        "home-care-or-assisted-living-illinois"],
+        "caregiver-support-groups-evanston"],
     # Younger-onset dementia guide, ported 15 Dec 2026 (ESCG worker, publish
     # batch): named from the memory care payment guide (replacing the memory
     # care guide, which keeps seven inbound) and the GUIDE model guide
@@ -31701,10 +32041,12 @@ RELATED = {
     # guide (replacing does-medicare-pay-for-senior-care, which keeps four
     # inbound) and the heart failure guide (replacing the medication-help
     # guide, which keeps three).
+    # 24 Dec 2026 (ESCG worker ACQ-1589): names the dialysis guide in place of
+    # who-qualifies (which keeps 3 inbound).
     "stroke-assisted-living-or-nursing-home-illinois": [
         "rehab-hospital-or-nursing-home-rehab-medicare",
         "hospital-discharge-not-safe-to-go-home",
-        "who-qualifies-for-assisted-living-illinois"],
+        "parent-on-dialysis-assisted-living-or-nursing-home-illinois"],
     # 16 Dec 2026 (ESCG worker ACQ-1160): the hoarding guide, named from the
     # elder-abuse guide (replacing illinois-home-care-ombudsman-program, which
     # keeps 2 inbound) and from evanston-who-to-call (replacing
@@ -32162,6 +32504,11 @@ def category_count(cat):
 
 
 CARDS = {
+    "parent-on-dialysis-assisted-living-or-nursing-home-illinois": (
+        "Medicare",
+        "Parent on dialysis: assisted living or nursing home?",
+        "What Medicare pays for dialysis, when it pays for an ambulance to "
+        "treatment, Medicaid rides, and what to ask a care setting."),
     "caregiver-support-groups-evanston": (
         "Staying at home",
         "Caregiver support groups and memory cafés near Evanston",
@@ -33127,7 +33474,7 @@ SOURCING_BODY = [
         "programs and contacts, the Village of Winnetka for its own "
         "services, the U.S. Office of Personnel Management for its own "
         "federal pay tables, the "
-        "HHS Office of Inspector General for its own advisory opinions, plus the CareScout Cost of Care Survey for "
+        "HHS Office of Inspector General for its own advisory opinions, Pace Suburban Bus for its own ADA paratransit booking lines and rules, plus the CareScout Cost of Care Survey for "
         "typical "
         "prices. A check in the site&rsquo;s build refuses any other website "
         "in a guide&rsquo;s list of sources, with two exceptions.</p>",
