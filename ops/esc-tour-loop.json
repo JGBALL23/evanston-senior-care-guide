@@ -41845,10 +41845,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-24T14:35Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-23T18:56Z)",
-  "picked": "none (no ready task); projects PJ14 parked, PJ12 failed, PJ33 waiting",
-  "why": "Worked: sweeps +0, search plan +0, closure-watch lab look empty, PJ14 parked, PJ12 failed on stop rule, PJ33 waiting; stopped: no-worthwhile-work; resume: 16:00Z ACQ-1588 after #477"
+  "utc": "2026-12-24T15:36Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc payload, read 2026-12-23T18:56Z)",
+  "picked": "ACQ-1588 done, ACQ-1596 done",
+  "why": "Worked: 4 congregation emails stocked; PR #481 (local next step, 9 page-one guides); PJ03/PJ06/PJ22 steps; lab look; stopped: no-worthwhile-work; resume: 16:35Z lens"
  },
  "last_verified_action": "ACQ-1588 done 2026-12-24T15:32Z: Verified: no defects. Ten candidate guides at positions 5.2-11.4 in the 23 Dec Search Console read were checked; 9 had no link to the Evanston record pages (me…",
  "last_stop": {
@@ -42936,32 +42936,167 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdbgVnzRpvYkNLuMbq",
-   "utc": "2026-12-24T15:34Z",
-   "since_utc": "2026-12-24T14:57Z",
-   "stock_ready_start": 39,
-   "time_s": {
-    "planning": 90,
-    "stock": 1399,
-    "tasks": 636,
-    "projects": 139
-   },
-   "mark_utc": "2026-12-24T15:34:44Z",
-   "stock_ready_last": 43,
-   "productive_min": 5,
-   "deliverables": [
-    "stock:congregation +4 (ready 43 of 384)",
-    "verification:ops/reviews/live/local-next-step-page-one.md",
-    "pr:PR #481 (claude/local-next-step-page-one, 7b67a8d)",
-    "project:PJ03 execute",
-    "project:PJ06 search",
-    "project:PJ22 distribution"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdbgVnzRpvYkNLuMbq",
+    "start_utc": "2026-12-24T14:57Z",
+    "end_utc": "2026-12-24T15:36Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc payload, read 2026-12-23T18:56Z)",
+    "time_by_kind": {
+     "planning": 2,
+     "stock": 23,
+     "tasks": 11,
+     "projects": 2,
+     "lab: nothing found": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 48,
+     "chars": 127392,
+     "status_calls": 2,
+     "status_chars": 60622,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 3
+    },
+    "refused_by": {
+     "close: growth projects have a due next step": 1,
+     "close: LOOK BEFORE YOU SAY THERE IS NOTHING": 1,
+     "close: THE STOP STANDARD owner 18 Dec 2026": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 29702
+    },
+    "outcome": "Worked: 4 congregation emails stocked; PR #481 (local next step, 9 page-one guides); PJ03/PJ06/PJ22 steps; lab look; stopped: no-worthwhile-work; resume: 16:35Z lens",
+    "done": 2,
+    "changed": 7,
+    "tasks": "ACQ-1588 done, ACQ-1596 done",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-24T16:35Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 2.6,
+    "budget_used_hours_7d": 16.0,
+    "productive_min": 6,
+    "deliverables": [
+     "stock:congregation +4 (ready 43 of 384)",
+     "verification:ops/reviews/live/local-next-step-page-one.md",
+     "pr:PR #481 (claude/local-next-step-page-one, 7b67a8d)",
+     "project:PJ03 execute",
+     "project:PJ06 search",
+     "project:PJ22 distribution"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "By the numbers (28 days): 85 qualified visitors, 6 tour-form views, 0 inquiries. Search Console 23 Nov-20 Dec: 36 clicks, 5,607 impressions, position 31.8; the Evanston decision searches sit at positions 59-91. What holds the business back is unchanged: too few choosing families reach the guide, and the plays that reach them at the decision (community pages and hub, line D; the way of earning, MODEL; tracking line C; the smaller ask, line F; paid local search) wait on Joseph. Weighed this session: more first contacts (congregations: about 50 screened, 4 items), more page-one internal links (done, #477 and #481), the Evanston memory-care read (PJ06: more impressions, no better position; the …",
+     "open": {
+      "play": {
+       "basis": "needs-evidence",
+       "why": "TOWN-PAGES and EASIER-LOCAL-SEARCHES need a Search Console read whose period ends after 27 Dec (expected about 30 Dec); WHO-HELPS-CHOOSE needs the first read after 4 Jan; HOME-CARE-STATE-LIST needs IDPH's flyer, on or a…"
+      },
+      "operator stock": {
+       "basis": "low-value",
+       "why": "per_weekday is a planning figure, not a number to fill. 28 Dec holds 8+ and 29 Dec 19 items, more than the operator sent on most December days, and 4 more were added today. Of the classes near Evanston, 33 are used up; …"
+      },
+      "project discovery": {
+       "basis": "external-event",
+       "why": "The conversion lens was looked at this session (empty sprint, recorded). The search-demand lens rests on the same Search Console read of 23 Dec, already used at 02:12Z, 14:29Z and by PJ06 today; its next real evidence i…"
+      },
+      "planning": {
+       "basis": "low-value",
+       "why": "build, publish, demand and search were each planned today (01:44Z-14:29Z) on this same Search Console read with +0, and the 15:17Z package shipped their open PRs. Nothing new has arrived since: no new read, no reply, no…"
+      },
+      "backlog discovery": {
+       "basis": "low-value",
+       "why": "The frontier is not due (open 0, 991 explored) and the 13 investigation areas are done. The backlog avenues (search, channels, quality, needs) rest on the same evidence the planning passes used today. The highest-value …"
+      }
+     },
+     "constraint": {
+      "ten_times": "Ten times the family reach needs the owner's line D (community pages #432-#438, hub #439) and a way of earning (MODEL), both his; ten times the page-one decision guides linking local pages is done (#477, #481).",
+      "next_best": "The 16:35Z operations lens, then the Search Console read of 30 Dec for TOWN-PAGES, and the 25 Dec hol-rp-1223 read (PJ03).",
+      "worthwhile_when": "16:35Z lens due, a new organisation reply, the merge of #481, a Search Console read with a period after 27 Dec, or an owner answer on lines A, C, D, F or the way of earning."
+     }
+    },
+    "considered": "plan distribution +0 and partnerships +0 (no new evidence since 12:17Z); stock congregation +4 (about 50 looked at); ACQ-1588 -> PR #481 with reader ACQ-1596 publish-ready; PJ03 read (post declined, no landings), PJ06 compare (139 impr vs 80, positions unchanged; CCRC answer held by owner line D), PJ22 moved to 30 Dec; lab lens conversion (holiday-visit email landings walked at 390/1280 px, nothing at fault, empty sprint); search lane skipped: planned 14:29Z on the same read; operations lens skipped: cadence-only, due 16:35Z; owner lines A, C, D, F, MODEL wait on Joseph",
+    "resume_when": "2026-12-24T16:35Z operations lens; then 17:57Z search-console sweep",
+    "sweep_due_left": [],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-24T15:36Z",
+      "run": "cse_014eaiSdbgVnzRpvYkNLuMbq",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "conversion",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "search-demand"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 3,
+    "stock": {
+     "ready_start": 39,
+     "ready_end": 43,
+     "target": 384,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 2,
+     "empty_minutes": 3,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: TOWN-PAGES, next step: Worker: the Search Console read of 30 Dec (or the first one whose period ends after 27 Dec) decides the next town: compare impressions and position of the eight pages li…",
+     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "operator stock: short by 344 (first day to fill: 2026-12-28)",
+     "project discovery: lens search-demand",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdMANcYEwcJLcakuHB",
     "start_utc": "2026-12-24T14:27Z",
@@ -54037,156 +54172,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdjmuozFw39yFCgq1S",
-    "start_utc": "2026-12-21T17:26Z",
-    "end_utc": "2026-12-21T17:39Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc payload read 2026-12-16)",
-    "time_by_kind": {
-     "planning": 3,
-     "tasks": 9,
-     "lab": 1,
-     "close": 1
-    },
-    "helper": {
-     "calls": 34,
-     "chars": 112994,
-     "status_calls": 2,
-     "status_chars": 47674,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 2
-    },
-    "refused_by": {
-     "close: OPERATOR STOCK is short by 67 the": 1,
-     "close: THE STOP STANDARD owner 18 Dec 2026": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "review"
-     ],
-     "annex_chars": 26019
-    },
-    "outcome": "Worked: competitor-gaps sweep found the Medicare guide lacks an assisted living cost answer; built and reader-verified review PR #452; reorder experiment queued. stopped: no-worthwhile-work; resume: search-console sweep 18:42Z",
-    "done": 2,
-    "changed": 4,
-    "tasks": "ACQ-1483 done; ACQ-1484 done; ACQ-1485 waiting_on_data",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-21T18:42Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 2.2,
-    "budget_used_hours_7d": 15.3,
-    "productive_min": 4,
-    "deliverables": [
-     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-     "pr:#452",
-     "lab:conversion built pr:452"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "class": "productive-then-exhausted",
-    "stop": {
-     "reconsidered": "Reconsidered: the business constraint is still search visibility and conversion with 0 genuine inquiries; the one source that could double soon is search, and its largest page (Medicare guide, 1,631 impressions, 0 clicks) got today's work: the cost-answer gap (PR #452, verified) and a reorder experiment (ACQ-1485) queued behind it. Lab look of my own: conversion lens on that page, walked live on a phone today. Other kinds checked: search lane further Medicare-page changes wait for #452 (external-event); build/demand low-value (every evidenced query has a live guide or owner-review PR); distribution/partnerships and conversion wait on owner (ACQ-848; tour-path rule until 25 views); technical…",
-     "open": {
-      "operator stock": {
-       "basis": "low-value",
-       "why": "22 Dec has its 50 and 23 Dec 33; all listed classes gave nothing on their last screening (verify-our-line today), the one follow-up class ends 22 Dec, and 24 Dec onward is Christmas Eve and the holiday week, when first-…"
-      },
-      "project discovery": {
-       "basis": "low-value",
-       "why": "one sprint done this session (conversion lens, built PR #452 and queued ACQ-1485); the next lens (assets) suggests new assets, and the three-a-day guide limit and the open owner-review PRs (#432-#438, #439) make another…"
-      },
-      "planning": {
-       "basis": "needs-evidence",
-       "why": "search and build planned this session (+2, +0); demand, technical, conversion, distribution, partnerships and publish were planned by the sessions of 21 Dec 00:43Z-16:58Z on the same evidence, and no new read (Search Co…"
-      },
-      "backlog discovery": {
-       "basis": "needs-evidence",
-       "why": "the frontier is not due (open 0, 991 explored) and its next question needs new evidence (the 22 Dec package merges, the 1 Jan 2027 figures)."
-      }
-     }
-    },
-    "considered": "sweep competitor-gaps (+1); plan search (+2), build (+0); lab conversion (Medicare page walk, PR #452); stock skipped: classes used up, 2 days covered, holiday week; distribution/partnerships/conversion wait on owner; technical waits on 1 Jan figures",
-    "resume_when": "sweep angle search-console due 2026-12-21T18:42Z; PR #452 in the 22 Dec package",
-    "sweep_due_left": [],
-    "sessions_24h": 26,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-21T17:39Z",
-      "run": "cse_014eaiSdjmuozFw39yFCgq1S",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "conversion",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "assets"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 102,
-     "ready_end": 102,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "pr:452"
-     ]
-    },
-    "next_work": [
-     "operator stock: short by 67 (first day to fill: 2026-12-23)",
-     "project discovery: lens assets",
-     "planning: publish, demand, technical, conversion",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-24T14:35Z",
+   "written_utc": "2026-12-24T15:36Z",
    "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-24T15:30Z",
-     "what": "project step"
-    },
-    {
-     "utc": "2026-12-24T16:00Z",
-     "what": "ACQ-1588"
-    },
     {
      "utc": "2026-12-24T16:35Z",
      "what": "project discovery: lens operations"
@@ -54202,6 +54193,14 @@
     {
      "utc": "2026-12-25T00:43Z",
      "what": "sweep angle live-accuracy"
+    },
+    {
+     "utc": "2026-12-25T01:17Z",
+     "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-25T02:28Z",
+     "what": "sweep angle draft-review"
     }
    ]
   },
@@ -76046,10 +76045,10 @@
      "marker": null
     },
     "conversion": {
-     "last_utc": "2026-12-23T19:48Z",
-     "run": "cse_014eaiSdJTQyP4ML2mpQqJKf",
+     "last_utc": "2026-12-24T15:35Z",
+     "run": "cse_014eaiSdbgVnzRpvYkNLuMbq",
      "project": null,
-     "result": "LENS conversion, 23 Dec 2026. Walked the five commonest landings live with Playwright at 390 and 1280 px: home, benefit-access, assisted-living-evanston, skokie-who-to-call, preadmission-screening. Measured with the Make Search Console read of 23 Dec. Found: no layout overflow and no console errors. The home page and /assisted-living-evanston/ carry the tour ask early: 'Ask about a tour' at 585 px on the phone home page; 'Ask about a Westminster Place tour' at 1085 px. Statewide guides offer only the assessment. The decision-stage guides whose readers must choose a new place earn 5 of the 36 …",
+     "result": "LENS conversion, 24 Dec 15:4xZ. Source chosen: email. In Netlify's last 24 h (browser, URLs with query) the commonest tagged landings were the holiday follow-ups on /guides/noticed-changes-in-parent-holiday-visit/ (hol-fu-bgpd-ss 8, hol-fu-apda-il 8, hol-fu-oflaw 5 requests) and em-1214b (levels-of-care 6, home-care-or-assisted-living 6); ?tour=form had 2 browser requests. Walked the holiday-visit page with Playwright at 390 px and 1280 px today (live, 200): page 12,361 px tall on a phone; tour links only in the nav (/#tour) and at 9,173 px (74% down) via the holiday-week touring guide; the c…",
      "marker": null
     },
     "competitors": {
@@ -76124,6 +76123,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-24T15:35Z",
+     "run": "cse_014eaiSdbgVnzRpvYkNLuMbq",
+     "lens": "conversion",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": false,
+     "minutes": 0,
+     "quick": true,
+     "result": "LENS conversion, 24 Dec 15:4xZ. Source chosen: email. In Netlify's last 24 h (browser, URLs with query) the commonest tagged landings were the holiday follow-ups on /guides/noticed-changes-in-parent-holiday-visit/ (hol-fu-bgpd-ss 8, hol-fu-apda-il 8, hol-fu-oflaw 5 requests) and em-1214b (levels-of-care 6, home-care-or-assisted-living 6); ?tour=form had 2 browser requests. Walked the holiday-visit page with Playwright at 390 px and 1280 px today (live, 200): page 12,361 px tall on a phone; tour links only in the nav (/#tour) and at 9,173 px (74% down) via the holiday-week touring guide; the calendar reminder for January tours at 9,708 px; assessment in the nav and the footer card. FACT: the page's reader is at the noticing stage (doctor's memory check, senior helpline), and the follow-up emails went to organisations, so these landings are most likely staff checking the page, not families choosing. Nothing on the path is clearly at fault, so nothing was built. One small gap (HYPOTHESIS, low value now): the memory-check section does not link /guides/dementia-evaluation-parent-illinois/; the page is seasonal and its season ends this week, so a change cannot be read before it stops mattering. WHAT WOULD BE ENOUGH: the ask is judged at the owner's reviews of 25, 50 and 100 genuine tour-form views; at one or two requests per 100 visitors, about 150 family visitors from one source are needed before that source's ask can be judged. Doubling email landings moves visitors, not tour-form views, while the landings are organisations' staff."
+    },
     {
      "utc": "2026-12-24T14:32Z",
      "run": "cse_014eaiSdMANcYEwcJLcakuHB",
@@ -76865,18 +76876,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Calendar lens, 21 Dec 2026 (cse_014eaiSedatC6KRT2vWyMZXp). Read: strategy/calendar (12 moments); main da6ff65 _dist/guides (134 guides, grep for 2027 and the Medicare figures); the queue and the last 400 completed tasks for dated keys. Findings: the 1 Jan figures are already on live pages (Part B deductible $283 -> $292, Part A $1,736 -> $1,776, in rehab-hospital-or-nursing-home-rehab-medicare, medicare DME and others); new-year-changes-older-parents-illinois is live and was verified three times (ACQ-1409/1410/1411); Medicare Advantage open enrollment (1 Jan-31 Mar) has a banked post P-JAN-MAOEP landing on does-medicare-pay-for-senior-care; tax season waits on IRS 2026-return editions (ACQ-887, 5 Jan); MSP 2027 limits (ACQ-1018, 20 Jan), home-equity limit (ACQ-1050, 4 Jan), reminder date rollover (ACQ-394, 4 Jan) already wait for their data; holiday-visit pages (noticed-changes-in-parent-holiday-visit, tour-assisted-living-holiday-week-evanston) are live and the hol-* post series is running (hol-wil-1221 landed today: ACQ-1494 reads it at +48h); winter-weather posts and the winter-heat guide (merged today) cover December-March. No dated moment in the next 75 days lacks an asset or a plan; no project found."
-    },
-    {
-     "utc": "2026-12-21T20:28Z",
-     "run": "cse_014eaiSfBMq8bCWKiLMHqJKP",
-     "lens": "retrospective",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "LAB LOOK, lens retrospective (records lens), 21 Dec 2026 ~20:40Z, session cse_014eaiSfBMq8bCWKiLMHqJKP. Own question: has any evidence changed since the four empty sessions of 17:38-20:20Z today that would justify a new move before the reads of 22-28 Dec? Read this session: loopctl status; ledger (all 30 entries, DISCHARGE, EASIER-LOCAL-SEARCHES, HOME-CARE-STATE-LIST in full); planner/projects PJ01-PJ33 next steps and dates; outcomes --days 28 (101 qualified visitors, 6 tour-form views, 0 inquiries, 43 org replies, 2 placements); ops/research/decision-search-map.md; the routine payload's Search Console read (16 Nov-13 Dec) against main's sitemap (da6ff65, 137 URLs); git log of the loop branch. Candidates weighed: (1) an 'assisted living responsible party' section (13 impr., pos 31.5): national query, no local family reached; no. (2) lift /guides/illinois-benefit-access-program/ (5 clicks, pos 18): PJ30 already holds the pages-near-page-one test, read 23 Dec; a second change would spoil that read; no. (3) fill operator stock for 23 Dec (short 17): every class is marked as having given nothing; PJ12's one-question replies are read 22 Dec and decide which frame to write; writing now repeats a frame awaiting its read; no. (4) revenue models (objective 3): ledger MODEL is needs-owner with its recommendation prepared; nothing new to add without his answer; no. (5) local memory care / AL options / nursing homes (189 local impressions): owner line D; no. Verdict: empty sprint, said plainly. No evidence has changed since the last session; every live project has a read date between 22 Dec and 13 Jan; main is unchanged."
     }
    ],
    "lenses": [
@@ -77027,9 +77026,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
+    "empty_streak": 2,
     "empty_minutes": 3,
-    "last_utc": "2026-12-24T14:32Z",
+    "last_utc": "2026-12-24T15:35Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -77042,11 +77041,7 @@
    "spread_about": "16 Dec 2026, supervising session. When the lab went on cadence (15 Dec 00:08Z) every lens kept the stamp of the treadmill of Monday 14 Dec, so no lens could come due before 17 Dec 22:05Z, seven would have come due inside 85 minutes, and the next six on 21 Dec: on 15 Dec one lens ran (operations, one minute). The stamps are moved so that two to five real looks come due each day, the ones nearest to families and placements first (partners and channels on 16 Dec). The true time of each last look is kept in state/<lens>/looked_utc. local-seo and search-demand reopen by their marker at Make's Search Console read; calendar and operations keep their own clocks; assets is weekly (was fortnightly: the owner's 'distribution of our existing assets'). UNDO: state/<lens>/last_utc back from looked_utc.",
    "open_since_utc": "2026-12-17T17:46Z",
    "open_why": "Owner, 17 Dec 2026: no cooldown, waiting period or research limit that he did not authorize; no artificial productivity targets. Helper v5.0 keeps the lab open whatever this block says: cadence_hours only order the suggestions, and rest_hours, rest_after_empty_minutes and always_on are no longer read as gates.",
-   "how_before_1218": "STRATEGY LAB. The owner, 10 Dec 2026: \"Give the worker more freedom to research, brainstorm, discover overlooked opportunities, challenge existing assumptions, and develop innovative strategies.\" \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle.\" 11 Dec 2026: \"I want maximum productive utilization, not artificial activity or unnecessary busywork.\" The owner, 14 Dec 2026: \"Treat the 16-hour operating window as available capacity, not an activity quota. If meaningful work is temporarily unavailable, do not manufacture tasks merely to occupy time.\" The owner, 15 Dec 2026: \"Do not treat an exhausted queue or existing research cadence as evidence that no valuable opportunities exist.\" The owner, 17 Dec 2026: \"An empty task queue, completed assignment, or unsuccessful strategy does not mean there is no more productive work to do.\" \"I do not want artificial productivity targets, unnecessary website changes, meaningless commits, or busywork.\" THE LAB IS ALWAYS OPEN (17 Dec 2026): no cadence, rest or count limits it. STATUS names the lens examined longest ago, or one whose evidence has changed, as a suggestion; any lens, or a question of your own, may be taken at any time. Nothing forces a sprint either: you go on while something is worth doing. The lens says where to look, not what to find; leave it for a better idea and say so. A NEW GUIDE IS NOT THE DEFAULT (supervising session, 13 Dec 2026: eleven guides were built in one night while ninety live guides bring about two search visitors a week). At most THREE new guides a day (the page limit the owner agreed to on 29 Nov 2026): before a sprint builds one, count today's pull requests titled 'New guide' and today's drafts builds. The fourth idea that wants a page goes to DEMAND.md for the weekly build plan, and the sprint builds what can reach families within seven days or lifts a page that already gets visits: a post text, an email or packet for the operator, a partner's printable, a fix on a visited page, a test of the ask. ONE SPRINT = one real look and, where the look finds it, one strategy moved a real step. It is measured by what reaches families afterwards (placements, qualified visitors, tour-path steps), not by its minutes and not by a thing built. BUILD ONLY WHAT WOULD SHIP AND MOVE A NUMBER: a task, packet or page made so that the sprint has something to record is the busywork the owner ruled out, and so is anything that adds to an outlet already full for the week (STATUS.stock at its target, the day's guide, fix and live-page caps used, post slots booked). First run python3 ops/loopctl.py research WORD: what an earlier session found is read, not researched again. (1) python3 ops/loopctl.py start discover:<lens id>. From ops/GROWTH-LOOP.md read only the sections the sprint needs (grep -n '^## ' lists them, sed -n prints one): the goal, What has been learned, Idea bank, Freedom and where it ends. Never the whole file: it is 35,000 characters. (2) Go and look, today, outside this repository: results pages, the places where families near Evanston choose senior living, what the people around that decision publish, how other local businesses that live on booked visits win them. The records tell you only what not to repeat. (3) Write down the candidate moves the look found, the new ones first (three or more is usual; fewer is said plainly, never padded). For each: the family it reaches (who, where, about how many, why now); the steps from there to a tour request; what goes out first and who ships it (you by pull request, or the operator); the number it moves and its value today; the read date; the stop rule. (4) If one or two are worth the work and the operator's time by the tour requests to expect, BUILD the first test now, large enough to be read: the page or tool as a review pull request, or a packet the operator can ship in its next block without a question (texts written one by one and passed through ops/operator/disclosure_check.py, addresses and facts read today, tags, order), entered in ops/operator/NEXT.md and ops/growth.json. (5) Record it with what it built. A new strategy: project-discover <lens id> --from FILE --result-file RESULT.txt (the project file: name, goal, metric, why with dated evidence, plan, next_step, kill_when), then work its first step: start project:<id>, project-step. A sprint that moved an existing project: project-step that project first, then project-discover <lens id> --result-file RESULT.txt --built step:PJnn (add pr:N, packet:PATH or task:ID for what else it made, separated by commas). A sprint that built nothing is recorded without --built: an empty sprint, said plainly, never dressed up as a decision, and a good result when the look was real. Its result file shows the look: the sources read today (four or more outside pages or hosts, or for a records lens the files and commands read), the candidates weighed (each with its reason) and a line that starts Verdict. No minutes are counted. A step that parks or fails a project is a decision, not something built. After two empty sprints on one lens propose a better question for it (ops/improve/proposals/). A strategy that waits for a read date or for the operator gets its not_before_utc, and you start or move another. What you learn is recorded as evidence (what was tried, the number, the date), never as a prohibition for later sessions; a rule you think is needed goes to the owner as RULE PROPOSAL in owner_review_needed. Close with --stop-reason no-worthwhile-work only after a real look of this session found nothing worth doing now: Make then looks again at its next 15-minute check. What never moves: ROLE AND LIMITS, every safeguard in ops/GROWTH-LOOP.md, nothing paid, nothing that needs the owner's name, voice, accounts or time (that is one line for him with what it is worth, and you go on).",
-   "replace_failed": {
-    "utc": "2026-12-24T14:33Z",
-    "project": "PJ12"
-   }
+   "how_before_1218": "STRATEGY LAB. The owner, 10 Dec 2026: \"Give the worker more freedom to research, brainstorm, discover overlooked opportunities, challenge existing assumptions, and develop innovative strategies.\" \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle.\" 11 Dec 2026: \"I want maximum productive utilization, not artificial activity or unnecessary busywork.\" The owner, 14 Dec 2026: \"Treat the 16-hour operating window as available capacity, not an activity quota. If meaningful work is temporarily unavailable, do not manufacture tasks merely to occupy time.\" The owner, 15 Dec 2026: \"Do not treat an exhausted queue or existing research cadence as evidence that no valuable opportunities exist.\" The owner, 17 Dec 2026: \"An empty task queue, completed assignment, or unsuccessful strategy does not mean there is no more productive work to do.\" \"I do not want artificial productivity targets, unnecessary website changes, meaningless commits, or busywork.\" THE LAB IS ALWAYS OPEN (17 Dec 2026): no cadence, rest or count limits it. STATUS names the lens examined longest ago, or one whose evidence has changed, as a suggestion; any lens, or a question of your own, may be taken at any time. Nothing forces a sprint either: you go on while something is worth doing. The lens says where to look, not what to find; leave it for a better idea and say so. A NEW GUIDE IS NOT THE DEFAULT (supervising session, 13 Dec 2026: eleven guides were built in one night while ninety live guides bring about two search visitors a week). At most THREE new guides a day (the page limit the owner agreed to on 29 Nov 2026): before a sprint builds one, count today's pull requests titled 'New guide' and today's drafts builds. The fourth idea that wants a page goes to DEMAND.md for the weekly build plan, and the sprint builds what can reach families within seven days or lifts a page that already gets visits: a post text, an email or packet for the operator, a partner's printable, a fix on a visited page, a test of the ask. ONE SPRINT = one real look and, where the look finds it, one strategy moved a real step. It is measured by what reaches families afterwards (placements, qualified visitors, tour-path steps), not by its minutes and not by a thing built. BUILD ONLY WHAT WOULD SHIP AND MOVE A NUMBER: a task, packet or page made so that the sprint has something to record is the busywork the owner ruled out, and so is anything that adds to an outlet already full for the week (STATUS.stock at its target, the day's guide, fix and live-page caps used, post slots booked). First run python3 ops/loopctl.py research WORD: what an earlier session found is read, not researched again. (1) python3 ops/loopctl.py start discover:<lens id>. From ops/GROWTH-LOOP.md read only the sections the sprint needs (grep -n '^## ' lists them, sed -n prints one): the goal, What has been learned, Idea bank, Freedom and where it ends. Never the whole file: it is 35,000 characters. (2) Go and look, today, outside this repository: results pages, the places where families near Evanston choose senior living, what the people around that decision publish, how other local businesses that live on booked visits win them. The records tell you only what not to repeat. (3) Write down the candidate moves the look found, the new ones first (three or more is usual; fewer is said plainly, never padded). For each: the family it reaches (who, where, about how many, why now); the steps from there to a tour request; what goes out first and who ships it (you by pull request, or the operator); the number it moves and its value today; the read date; the stop rule. (4) If one or two are worth the work and the operator's time by the tour requests to expect, BUILD the first test now, large enough to be read: the page or tool as a review pull request, or a packet the operator can ship in its next block without a question (texts written one by one and passed through ops/operator/disclosure_check.py, addresses and facts read today, tags, order), entered in ops/operator/NEXT.md and ops/growth.json. (5) Record it with what it built. A new strategy: project-discover <lens id> --from FILE --result-file RESULT.txt (the project file: name, goal, metric, why with dated evidence, plan, next_step, kill_when), then work its first step: start project:<id>, project-step. A sprint that moved an existing project: project-step that project first, then project-discover <lens id> --result-file RESULT.txt --built step:PJnn (add pr:N, packet:PATH or task:ID for what else it made, separated by commas). A sprint that built nothing is recorded without --built: an empty sprint, said plainly, never dressed up as a decision, and a good result when the look was real. Its result file shows the look: the sources read today (four or more outside pages or hosts, or for a records lens the files and commands read), the candidates weighed (each with its reason) and a line that starts Verdict. No minutes are counted. A step that parks or fails a project is a decision, not something built. After two empty sprints on one lens propose a better question for it (ops/improve/proposals/). A strategy that waits for a read date or for the operator gets its not_before_utc, and you start or move another. What you learn is recorded as evidence (what was tried, the number, the date), never as a prohibition for later sessions; a rule you think is needed goes to the owner as RULE PROPOSAL in owner_review_needed. Close with --stop-reason no-worthwhile-work only after a real look of this session found nothing worth doing now: Make then looks again at its next 15-minute check. What never moves: ROLE AND LIMITS, every safeguard in ops/GROWTH-LOOP.md, nothing paid, nothing that needs the owner's name, voice, accounts or time (that is one line for him with what it is worth, and you go on)."
   },
   "learn_hours_per_day": 16,
   "idle_wake_floor_minutes": 0,
@@ -82365,5 +82360,5 @@
   "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026.",
   "revised_note_1222": "The time split (about 80, 15 and 5 per cent; written on 26 Nov 2026 as an owner rule of 17 Nov, a sentence found in no record of his words) was retired entirely by the owner on 22 Dec 2026, 15:34 Chicago: \"Retire the 80/15/5 allocation entirely. Dynamically allocate effort according to the highest-impact business constraint.\" The plan holds no share of time, percentage or fixed order of kinds of work; strategy/constraint says what holds the business back and work is ranked against it. Set by the supervising session on his word."
  },
- "next_discovery": "Next due: ACQ-1588 at 16:00Z once PR #477 merges (package #480), the PJ31 read on 26 Dec, the 28-29 Dec send blocks, PJ33 look on 31 Dec. Waiting on Joseph: lines A, C, D, F and G, and the way of earning."
+ "next_discovery": "Next due: the operations lens (16:35Z), the search-console sweep (17:57Z), the hol-rp-1223 read (PJ03, 25 Dec 16:30Z), PR #481 in the 25 Dec package. Waiting on Joseph: lines A, C, D, F and the way of earning (MODEL)."
 }
