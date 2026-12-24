@@ -42903,9 +42903,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdMANcYEwcJLcakuHB",
-   "utc": "2026-12-24T14:27Z",
+   "utc": "2026-12-24T14:28Z",
    "since_utc": "2026-12-24T14:27Z",
-   "stock_ready_start": 39
+   "stock_ready_start": 39,
+   "time_s": {
+    "planning": 65
+   },
+   "mark_utc": "2026-12-24T14:28:05Z",
+   "productive_min": 0
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
@@ -55183,9 +55188,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-24T02:42Z",
-    "next_check_utc": "2026-12-24T14:42Z",
-    "last_result": "Only qualifying drafts page (idph-list) is in open batch #384, held for owner line D (excluded); drafts text unchanged since last check (drafts HEAD 476bda8 touches DEMAND.md only). Nothing to package.",
+    "last_checked_utc": "2026-12-24T14:28Z",
+    "next_check_utc": "2026-12-25T02:28Z",
+    "last_result": "Qualifying pages: idph-list (open batch #384, held for owner line D) and parent-on-dialysis (open batch #479, ported from drafts 83be571 = current drafts HEAD; no change since port). Package #480 open. Nothing to package.",
     "last_added": 0
    },
    {
@@ -55198,9 +55203,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-24T02:42Z",
-    "next_check_utc": "2026-12-24T14:42Z",
-    "last_result": "drafts vs main slug diff today: 1 page not on main (licensed-assisted-living-near-evanston-idph-list), packet exists with counts, verdict and Corrections verified. No page lacks a packet.",
+    "last_checked_utc": "2026-12-24T14:28Z",
+    "next_check_utc": "2026-12-25T02:28Z",
+    "last_result": "drafts vs main _dist/guides slug diff on 24 Dec: 2 pages not on main (licensed-assisted-living-near-evanston-idph-list, parent-on-dialysis-assisted-living-or-nursing-home-illinois); both have packets in ops/reviews with verdict and Corrections verified. No page lacks a packet.",
     "last_added": 0
    },
    {
@@ -55372,6 +55377,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-24T14:28Z publish-ready +0: Qualifying pages: idph-list (open batch #384, held for owner line D) and parent-on-dialysis (open batch #479, ported from drafts 83be571 = current drafts HEAD;…",
+   "2026-12-24T14:28Z draft-review +0: drafts vs main _dist/guides slug diff on 24 Dec: 2 pages not on main (licensed-assisted-living-near-evanston-idph-list, parent-on-dialysis-assisted-living-or-n…",
    "2026-12-24T14:02Z demand-questions +0: 24 Dec 14:0xZ: two public-question searches in family wording. (1) A parent's Social Security check and spend-down in Illinois assisted living: results were be…",
    "2026-12-24T13:17Z asset-gaps +0: 24 Dec 13:1xZ: no evidence newer than the 01:2xZ pass. The fire payload carries the same Search Console read (23 Dec 18:56Z, period 23 Nov to 20 Dec). Rechecke…",
    "2026-12-24T12:43Z live-accuracy +0: 24 Dec 12:4xZ: quotecheck on main 9a1335e (#473 merged 23 Dec) for the 10 guides #473 changed. The 4 whose sources all load (caregiver-support-groups-evanston,…",
@@ -55429,9 +55436,7 @@
    "2026-12-20T13:27Z search-presence +0: 20 Dec 13:3xZ, research web-search index, 3 searches: respite care for elderly parent Evanston, memory care evanston il, Northbrook senior services who to call…",
    "2026-12-20T12:26Z operator-next +0: 20 Dec 12:4xZ: re-read state.json and growth.json changes since the 19 Dec 13:4xZ pass. Only commit fba1a33 (supervisor daily check, 09:57Z) touched them: log …",
    "2026-12-20T02:13Z asset-gaps +0: 20 Dec 02:3xZ: no Search Console read newer than the 19 Dec Chrome read (already swept 14:33Z and by the 00:49Z build plan). New tonight: Netlify totals 19 Dec…",
-   "2026-12-20T00:47Z publish-ready +0: The only qualifying drafts page (licensed-assisted-living-near-evanston-idph-list) is already in open publish batch #384, held for the owner (line D). No other…",
-   "2026-12-20T00:47Z draft-review +0: drafts vs main slugs: one page not on main (licensed-assisted-living-near-evanston-idph-list); it has a packet with corrections verified. Nothing to review.",
-   "2026-12-19T23:22Z channel-yield +0: Read cloud.json metrics.per_tag (27 tags) for 12-19 Dec: no tag produced a tour-form view, tour request or inquiry; the best gave 1-2 genuine visits (sheet-wtc…"
+   "2026-12-20T00:47Z publish-ready +0: The only qualifying drafts page (licensed-assisted-living-near-evanston-idph-list) is already in open publish batch #384, held for the owner (line D). No other…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
