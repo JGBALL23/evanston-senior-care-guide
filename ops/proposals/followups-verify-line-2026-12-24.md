@@ -60,3 +60,32 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
+
+## fu-1229w01: Winnetka-Northfield Public Library District, Home Delivery (thread of em-1216L02)
+
+- Send to: reply in the thread of em-1216L02 (sent 17 Dec 2026 to the address printed on https://www.wnpld.org/home-delivery; no answer recorded)
+- SEND ONLY WHEN the town-service-lines PR (ACQ-1617) is merged and /guides/winnetka-who-to-call/ shows the "Library books at home" paragraph live. Not before Tue 29 Dec 2026 14:30 UTC. If it is not live by 8 Jan, hold.
+- Page: /guides/winnetka-who-to-call/
+- Source (24 Dec 2026, curl, HTTP 200): https://www.wnpld.org/home-delivery : "Home delivery of library materials is available to all Winnetka-Northfield Public Library District cardholders in good standing, with priority given to individuals who are unable to visit the library for any reason." and "Items are delivered weekly depending on staff availability." (both FOUND by the quotation checker)
+- Prepared by the ESCG worker, session cse_014eaiScE4hrUeb8wF9prcnf (ACQ-1617). disclosure_check PASS; similarity_guard with fu-1228c01 and fu-1229m01: none held.
+
+Subject: Re: One question from a guide for Winnetka families
+
+```
+Hello,
+
+A short follow-up to my note of 17 December. My free guide's page for Winnetka families now names your library's home delivery, in the part for a parent who lives alone. It quotes your Home Delivery page: delivery "is available to all Winnetka-Northfield Public Library District cardholders in good standing, with priority given to individuals who are unable to visit the library for any reason", and "Items are delivered weekly depending on staff availability." It sends readers to the form on that page and to 847-386-5273 for questions:
+
+https://evanstonseniorcareguide.com/guides/winnetka-who-to-call/?ref=fu-1229w01
+
+Is that right, and may a son or daughter fill in the form for a parent who holds the card? A one-line answer is plenty, and I will correct the page to match.
+
+Thank you.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
