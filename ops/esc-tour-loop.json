@@ -43340,9 +43340,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeGaZxCquxt4qJJLTD",
-   "utc": "2026-12-24T18:27Z",
+   "utc": "2026-12-24T18:28Z",
    "since_utc": "2026-12-24T18:27Z",
-   "stock_ready_start": 38
+   "stock_ready_start": 38,
+   "current": {
+    "what": "plan:build",
+    "since_utc": "2026-12-24T18:27Z"
+   },
+   "time_s": {
+    "planning": 100
+   },
+   "mark_utc": "2026-12-24T18:28:40Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
@@ -55215,9 +55223,9 @@
     "open_prs": [],
     "owner_open": 33,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-24T17:13Z",
-    "last_plan_result": "24 Dec 17:2xZ: first by 28-day lane_visitors (17). Nothing new since the 14:58Z pass: no operator commit after 15:56Z, no new post read or map verdict; the posts are stocked to 5 Jan and the next reads are dated (ACQ-1073 27 Dec, ACQ-1402 11 Jan). No candidate with new evidence.",
-    "last_plan_run": "cse_014eaiSaX5778zpeDRK667vo"
+    "last_planned_utc": "2026-12-24T18:28Z",
+    "last_plan_result": "24 Dec 18:4xZ: first by 28-day lane_visitors (17). No new evidence since the 17:13Z pass: no operator commit with a send, reply or post read after 17:27Z (only stock items fu-1228c01, fu-1229m01); stocked posts run to 5 Jan; nothing new to gate.",
+    "last_plan_run": "cse_014eaiSeGaZxCquxt4qJJLTD"
    },
    {
     "id": "partnerships",
@@ -55231,9 +55239,9 @@
     "open_prs": [],
     "owner_open": 7,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-24T17:13Z",
-    "last_plan_result": "24 Dec 17:2xZ: second by lane_visitors (11). No new organisation reply recorded in ops/state.json since the 14:58Z pass (last operator commit 15:56Z); Township follow-up fu-1228t01 already ready for 28 Dec (ACQ-1598); ACQ-1401 waits for 1 Jan. No candidate with new evidence.",
-    "last_plan_run": "cse_014eaiSaX5778zpeDRK667vo"
+    "last_planned_utc": "2026-12-24T18:28Z",
+    "last_plan_result": "24 Dec 18:4xZ: second by lane_visitors (11). No organisation reply recorded in ops/state.json since the 14:58Z pass; congregation batch em-1224cg01-05 (12:45Z) awaits its sends and 7-day read; nothing new to gate.",
+    "last_plan_run": "cse_014eaiSeGaZxCquxt4qJJLTD"
    }
   ],
   "outcomes": [
@@ -55694,6 +55702,8 @@
    }
   ],
   "log": [
+   "2026-12-24T18:28Z partnerships +0: 24 Dec 18:4xZ: second by lane_visitors (11). No organisation reply recorded in ops/state.json since the 14:58Z pass; congregation batch em-1224cg01-05 (12:45Z)…",
+   "2026-12-24T18:28Z distribution +0: 24 Dec 18:4xZ: first by 28-day lane_visitors (17). No new evidence since the 17:13Z pass: no operator commit with a send, reply or post read after 17:27Z (only…",
    "2026-12-24T17:13Z partnerships +0: 24 Dec 17:2xZ: second by lane_visitors (11). No new organisation reply recorded in ops/state.json since the 14:58Z pass (last operator commit 15:56Z); Township…",
    "2026-12-24T17:13Z distribution +0: 24 Dec 17:2xZ: first by 28-day lane_visitors (17). Nothing new since the 14:58Z pass: no operator commit after 15:56Z, no new post read or map verdict; the pos…",
    "2026-12-24T16:44Z demand +1: 24 Dec 17:1xZ: new evidence this session: 210 ILCS 9/90 read on ftp.ilga.gov and Part 295 scanned (no guarantor rule; designated representative only) closes th…",
@@ -55731,9 +55741,7 @@
    "2026-12-23T19:30Z search +0: 23 Dec 19:4xZ, with the Make read of 23 Dec (to 20 Dec) on file: local decision queries (assisted living, memory care, nursing home + Evanston) all at 65-91 wi…",
    "2026-12-23T18:28Z build +0: 23 Dec 18:4xZ: Winnetka page live 15:16Z (#471); next town waits on the 23 Dec Search Console read, not on file; #476 unshipped awaits the cut. Nothing new to …",
    "2026-12-23T18:28Z search +0: 23 Dec 18:4xZ: no Search Console read newer than 19 Dec on file; the fire payload carries the 16 Dec read (older). Medicare/assisted-living queries already in …",
-   "2026-12-23T17:28Z partnerships +0: 23 Dec 17:3xZ: second by outcome. Gmail read-only since 12:15Z: 4 organisation messages (2 auto-acknowledgements, 1 canned transit redirect that does not answe…",
-   "2026-12-23T17:28Z distribution +0: 23 Dec 17:3xZ: first by 28-day lane_visitors (23). Since the 12:15Z pass no new evidence: no new post result on the scoreboard (monitor not due until 20:28Z), …",
-   "2026-12-23T15:38Z search +0: 23 Dec 15:4xZ: crawled all 146 sitemap URLs live: every page 200 at its own canonical with one h1; only findings are titles over 70 characters (the site-wide '…"
+   "2026-12-23T17:28Z partnerships +0: 23 Dec 17:3xZ: second by outcome. Gmail read-only since 12:15Z: 4 organisation messages (2 auto-acknowledgements, 1 canned transit redirect that does not answe…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
