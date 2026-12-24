@@ -20364,6 +20364,34 @@
    "follow_up_to": "em-1215s01",
    "chars": 998,
    "note": "First email got only an automatic receipt (15 Dec). Our line and the flyer re-read 24 Dec (FOUND); disclosure_check PASS."
+  },
+  {
+   "type": "followup_draft",
+   "for": "operator",
+   "source": "play EMAIL-VERIFY-LINE pool 2 (cse_014eaiSaX5778zpeDRK667vo)",
+   "class": "verify-our-line follow-up",
+   "status": "ready",
+   "route": "email",
+   "not_before_utc": "2026-12-29T14:30Z",
+   "not_after_utc": "2027-01-08T23:00Z",
+   "weekend_ok": false,
+   "file": "ops/proposals/followups-verify-line-2026-12-24.md",
+   "condition": "SEND ONLY WHEN PR #485 is merged and /guides/parent-hoarding-unsafe-home-illinois/ shows 'M-F 9 am to 5 pm' live; skip if the organisation has answered, declined, opted out or bounced by the send day.",
+   "created_utc": "2026-12-24T17:2xZ",
+   "credibility": false,
+   "credibility_rule": "follow-up (no credibility line)",
+   "follow_up": true,
+   "in_thread": true,
+   "frame": "one follow-up: the question about our own line",
+   "org": "Metropolitan Family Services, Senior Services (Adult Protective Services for Evanston and Niles Township)",
+   "tag": "fu-1229m01",
+   "subject": "Re: What your caregiver groups ask",
+   "domain_sha256": "8dc2e8b89633438a",
+   "page": "/guides/parent-hoarding-unsafe-home-illinois/",
+   "send_to": "reply in the thread of em-1217a04",
+   "follow_up_to": "em-1217a04",
+   "chars": 945,
+   "note": "Our corrected line (PR #485, verified) and its source re-read 24 Dec (FOUND); disclosure_check PASS; similarity_guard with the 28-29 Dec texts: none held."
   }
  ]
 }

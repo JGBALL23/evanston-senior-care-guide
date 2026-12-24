@@ -31,3 +31,32 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
+
+## fu-1229m01: Metropolitan Family Services (thread of em-1217a04)
+
+- Send to: reply in the thread of em-1217a04 (sent 17 Dec 2026 to the general address on its contact page; no answer recorded)
+- SEND ONLY WHEN PR #485 is merged and /guides/parent-hoarding-unsafe-home-illinois/ shows "M-F 9 am to 5 pm" live. Not before Tue 29 Dec 2026 14:30 UTC. If #485 is not live by 8 Jan, hold.
+- Page: /guides/parent-hoarding-unsafe-home-illinois/
+- Our sentence (branch claude/accuracy-20261224, 4e5c3c4, verified by an independent reader 24 Dec): "Metropolitan Family Services’ own APS page, read on 24 December 2026, says it takes reports for adults aged 60 or older, and adults aged 18 to 59 with a disability, living in “the City of Evanston and Niles Township”, and gives the hours of that line for them as “M-F 9 am to 5 pm”." The page also names its Skokie office at 847-425-7500 from the Skokie Hoarding Task Force's 2024 guide, a number its APS page does not print: the real question.
+- Source (24 Dec, curl, HTTP 200): https://www.metrofamily.org/aps/ : "City of Evanston and Niles Township 312-986-4332 (M-F 9 am to 5 pm)" (FOUND)
+
+Subject: Re: What your caregiver groups ask
+
+```
+Hello,
+
+A short follow-up to my note of 17 December. My free guide has a page for families whose parent's home has become unsafe from clutter near Evanston, and it sends them to your Adult Protective Services team. It now gives your line, 312-986-4332, with the hours your APS page lists for Evanston and Niles Township, Monday to Friday, 9 am to 5 pm:
+
+https://evanstonseniorcareguide.com/guides/parent-hoarding-unsafe-home-illinois/?ref=fu-1229m01
+
+The page also lists a Skokie office at 847-425-7500, taken from the Skokie Hoarding Task Force's 2024 guide. Is that number still right for families in Skokie, or should they use the APS line? A one-line answer is plenty, and I will correct the page to match.
+
+Thank you.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
