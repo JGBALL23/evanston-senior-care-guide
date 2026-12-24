@@ -570,34 +570,49 @@
    "found_utc": "2026-12-24T22:09Z"
   },
   {
-   "id": "ACQ-1639",
-   "task": "Verify the corrections to the closing steps (PR #491, commit 68ba195)",
+   "id": "ACQ-1641",
+   "task": "Rereview skokie-who-to-call: 8 Niles Township quotations could not be read on 24 Dec (nilestownshipgov.com serves a bot check to automated readers); read them in a browser or remove what cannot be verified",
    "workstream": "build",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:closing-by-stage:68ba195",
-   "priority": 1,
-   "evidence": "ops/reviews/live/closing-by-stage.md; corrections in 68ba195",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent started inside the session)",
-   "done_when": "each changed sentence re-read; packet line added",
+   "key": "rereview:skokie-who-to-call:niles-twp",
+   "priority": 2,
+   "evidence": "ops/reviews/live/titles-query-words.md (24 Dec 2026): quotecheck 17 of 25 FOUND, 8 NOT FOUND, all on nilestownshipgov.com pages that return a 'Checking your browser' page",
+   "expected_tour_acquisition_value": "accuracy of a live local page",
+   "executor": "operator or a session that can read the township's pages in a browser",
+   "done_when": "each of the 8 quotations FOUND on the township's own page, or corrected under Improve with a reader check",
    "status": "ready",
-   "found_utc": "2026-12-24T22:53Z"
+   "found_utc": "2026-12-24T23:00Z"
   },
   {
-   "id": "ACQ-1640",
-   "task": "Verify the title and description changes of commit a309600 (branch claude/titles-query-words-20261224) against each page's own text",
+   "id": "ACQ-1642",
+   "task": "Verify the closing-step correction of commit 9ce6b18 (PR #491)",
    "workstream": "build",
-   "lane": "search",
+   "lane": "technical",
    "source": "followup",
-   "key": "verify-live:titles-query-words:a309600",
+   "key": "verify-live:closing-by-stage:9ce6b18",
    "priority": 1,
-   "evidence": "ACQ-1632 build commit a309600",
+   "evidence": "ops/reviews/live/closing-by-stage.md, reopened line; correction 9ce6b18",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (independent reader agent started inside the session)",
-   "done_when": "each changed title and description re-read against its page; packet ops/reviews/live/titles-query-words.md with its last line",
+   "done_when": "the changed sentence re-read; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-24T22:53Z"
+   "found_utc": "2026-12-24T23:06Z"
+  },
+  {
+   "id": "ACQ-1643",
+   "task": "Verify the sibling-line sentences commit 0db278d (branch claude/sibling-line-shared-decisions-20261224, PR #493) adds to 61 guides",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:sibling-line:0db278d",
+   "priority": 1,
+   "evidence": "ACQ-1633 (2) build commit 0db278d",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent started inside the session)",
+   "done_when": "the added line read on its pages; packet ops/reviews/live/sibling-line.md with its last line",
+   "status": "ready",
+   "found_utc": "2026-12-24T23:06Z"
   }
  ],
  "completed": [
@@ -42851,6 +42866,54 @@
    },
    "done_utc": "2026-12-24T22:52Z",
    "minutes": 13
+  },
+  {
+   "id": "ACQ-1639",
+   "task": "Verify the corrections to the closing steps (PR #491, commit 68ba195)",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:closing-by-stage:68ba195",
+   "priority": 1,
+   "evidence": "ops/reviews/live/closing-by-stage.md; corrections in 68ba195",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent started inside the session)",
+   "done_when": "each changed sentence re-read; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-24T22:53Z",
+   "result": "Second reader checked 68ba195 on PR #491: three of four corrections hold (decision block now says the page links the licensed list and gives the statewide median; licensed-list guide not sent back to itself; crisis block names nursing homes and skilled nursing facilities). Reopened: the crisis block's 'with the hours each one gives' is not true for three offices on the who-to-call page; corrected sentence given. Applied next, with its own check.",
+   "verdicts": [
+    "Reopened"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/closing-by-stage.md"
+   },
+   "done_utc": "2026-12-24T23:00Z"
+  },
+  {
+   "id": "ACQ-1640",
+   "task": "Verify the title and description changes of commit a309600 (branch claude/titles-query-words-20261224) against each page's own text",
+   "workstream": "build",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:titles-query-words:a309600",
+   "priority": 1,
+   "evidence": "ACQ-1632 build commit a309600",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent started inside the session)",
+   "done_when": "each changed title and description re-read against its page; packet ops/reviews/live/titles-query-words.md with its last line",
+   "status": "done",
+   "found_utc": "2026-12-24T22:53Z",
+   "result": "Independent reader checked the 5 changed titles and descriptions of a309600 (PR #492): four hold against their pages' sources (Act sections 10 and 70, resident rights); the medication description drops 'licensed' (Section 70 covers licensed establishments; supportive living excluded): correction given, 158 chars. Verdict: publish-ready after corrections. Separate finding: 8 Niles Township quotations on skokie-who-to-call (body text already on main) could not be verified because nilestownshipgov.com serves a bot check: rereview queued.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/live/titles-query-words.md"
+   },
+   "done_utc": "2026-12-24T23:00Z"
   }
  ],
  "blocked": [],
@@ -42861,7 +42924,7 @@
   "picked": "none (play:EMAIL-VERIFY-LINE step; discover:markets empty)",
   "why": "Worked: verify-line pool (3) Evanston hospitals read, 0 genuine checks; lab markets, no uncovered group; stopped: no-worthwhile-work; resume: 25 Dec 00:43Z sweeps"
  },
- "last_verified_action": "ACQ-1638 done 2026-12-24T22:52Z: Independent reader checked the closing-step sentences of f13e68a (PR #491) on 11 guides: 191 quotations on those pages all FOUND, none in the new sections; 3 s…",
+ "last_verified_action": "ACQ-1640 done 2026-12-24T23:00Z: Independent reader checked the 5 changed titles and descriptions of a309600 (PR #492): four hold against their pages' sources (Act sections 10 and 70, resident…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43948,7 +44011,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf3scpLm3ecZUYqzhj",
-   "utc": "2026-12-24T22:54Z",
+   "utc": "2026-12-24T23:07Z",
    "since_utc": "2026-12-24T21:57Z",
    "stock_ready_start": 39,
    "productive_min": 29,
@@ -43960,15 +44023,17 @@
     "review_packet:ops/reviews/hospital-discharge-who-to-call-evanston.md",
     "verification:ops/reviews/hospital-discharge-who-to-call-evanston.md",
     "publish_pr:PR #490",
-    "review_packet:ops/reviews/live/closing-by-stage.md"
+    "review_packet:ops/reviews/live/closing-by-stage.md",
+    "verification:ops/reviews/live/closing-by-stage.md",
+    "review_packet:ops/reviews/live/titles-query-words.md"
    ],
    "time_s": {
-    "tasks": 3355
+    "tasks": 3803
    },
-   "mark_utc": "2026-12-24T22:52:55Z",
+   "mark_utc": "2026-12-24T23:00:23Z",
    "current": {
-    "what": "ACQ-1639",
-    "since_utc": "2026-12-24T22:53Z"
+    "what": "ACQ-1633",
+    "since_utc": "2026-12-24T22:54Z"
    }
   },
   "monitor": {
@@ -55754,9 +55819,10 @@
      489,
      490,
      491,
-     492
+     492,
+     493
     ],
-    "owner_open": 8,
+    "owner_open": 9,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T18:58Z",
     "last_plan_result": "Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry for licensed agencies: +1 build. Other non-local queries (advance directive, POA, Medicare and assisted living, look-back penalty, dental, …",
