@@ -254,6 +254,15 @@ function isPrimarySource(href) {
 const ELDERWERKS_OWN = ["elderwerks.org/about/default.aspx", "elderwerks.org/default.aspx",
   "elderwerks.org/list.aspx", "elderwerks.org/contact.aspx"];
 const OWN_SERVICE_SOURCES = {
+  // Hospitals near Evanston (Endeavor Health and Saint Francis Hospital,
+  // Evanston): each hospital's own offices, numbers, addresses and its own
+  // patient rights page, never a medical, quality or statistical statement.
+  // Added 24 Dec 2026 by the ESCG worker (ACQ-1629); named under 'Tests
+  // changed' in its review pull request; drop this entry and the guide to
+  // leave it out.
+  "hospital-discharge-who-to-call-evanston": [
+    "endeavorhealth.org/patients-visitors/", "endeavorhealth.org/policies/patient-rights-and-responsibilities",
+    "endeavorhealth.org/locations/", "saintfrancisevanston.org/"],
   // Skokie Hoarding Task Force (City of Evanston a member): its own 2024 guide,
   // published by CJE SeniorLife, for who the task force is, how to reach it and
   // the steps it advises, never a medical or legal statement. Proposed by the
