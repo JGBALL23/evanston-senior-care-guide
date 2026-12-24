@@ -3732,7 +3732,10 @@ GUIDES = [
                    "Central Complaint Registry</strong> is the state regulator that "
                    "investigates facilities &mdash; call <strong>800-252-4343</strong>, "
                    "Monday&ndash;Friday 8:30 a.m. to 4:30 p.m. You do not have to choose "
-                   "just one."),
+                   "just one. If you want to look up a facility&rsquo;s inspection record "
+                   "before choosing it, see "
+                   '<a href="/guides/check-illinois-inspection-records/">how to check an '
+                   "Illinois care community&rsquo;s inspection record</a>."),
         "sources": srcs("idoa_ombudsman", "idoa_ombudsman_contact", "evanston_ombudsman", "idph_ccr", "idph_ccr_form", "hfs_slf", "idoa_aps_program", "pa_104_0674", "hb4700_status", "pa_104_0778", "hb4868_status"),
         "body": [
             ("Two kinds of help, and when to use each", [
