@@ -510,19 +510,19 @@
    "found_utc": "2026-12-24T15:56Z"
   },
   {
-   "id": "ACQ-1598",
-   "task": "NEW TRIER TOWNSHIP, THE FACTS BY AN ALLOWED ROUTE. The read asked for in ops/proposals/walled-read-new-trier-2026-12-23.md was refused by the supervising session's permission layer on 24 Dec (ops/operator/walled-sites.md, last section) and is not retried. RECORDS CORRECTED the same day: the reply recorded on 22 Dec as P-em-1217t01 was another organisation's (now P-em-1217a03 and A-em-1217a03r1); the Township (em-1217t01, sent 17 Dec to its General Assistance office) has NOT answered and has had no follow-up. Its one follow-up (the owner, 22 Dec: 'Allow one relevant follow-up to organizations that haven't answered.') may ask what the read was for. Prepare it for the operator's round of Mon 28 Dec, in the thread of the first email, from the Gmail address: say plainly that the guide's Wilmette and Winnetka pages would like to tell an older resident's family what the Township offers them (rides or a taxi discount, escorted medical trips, emergency or General Assistance, services for older residents) and which number to call; that its website does not let the guide's page checker read it, so the guide would rather ask than guess; and ask for two or three lines or the brochure it hands out. No statement about the Township that is not on a page a session could read; the default line; no credibility line (local government); one link at most. Also look for the same facts on official pages that do not refuse readers (the villages' own pages, the county's, the Area Agency on Aging's): a fact found there may go onto the two town pages with that page as its source. Nothing about the Township goes onto a page from memory or from a page nobody could read.",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "supervisor",
-   "key": "new-trier-township-facts-20261224",
-   "priority": 3,
-   "evidence": "The mailbox, read 24 Dec: the thread of em-1217t01 holds our email of 17 Dec alone. ops/state.json: E-em-1217t01 is the only action left with the Township's domain after the correction. ops/operator/walled-sites.md, section '24 Dec 2026: one read refused'.",
-   "expected_tour_acquisition_value": "The Township's General Assistance and senior services staff meet Wilmette and Winnetka families at the moment they ask for help; a specific, honest question gives the office a reason to answer, and its answer is a fact two town pages can stand on.",
-   "executor": "worker (the follow-up item in ops/growth.json and its file; the operator sends)",
-   "done_when": "A follow-up item for em-1217t01 with status ready and not_before 2026-12-28T14:30Z stands in ops/growth.json with its file, or the result says why none is right; and any Township fact found on a readable official page is on the two town pages with its source in a pull request.",
+   "id": "ACQ-1599",
+   "task": "Verify the corrections to senior-transportation-evanston (and the same step on the dialysis and Supportive Living guides), commit 7882b71 on claude/medicaid-rides-prior-approval",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:senior-transportation-evanston:7882b71",
+   "priority": 1,
+   "evidence": "commit 7882b71 on claude/medicaid-rides-prior-approval (ACQ-1597)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-24T15:56Z"
+   "found_utc": "2026-12-24T16:04Z"
   }
  ],
  "completed": [
@@ -41870,6 +41870,38 @@
    ],
    "lesson": "After a link change merges, the same wording can be applied to the other page-one pages of its kind in one PR with one reader check.",
    "done_utc": "2026-12-24T15:32Z"
+  },
+  {
+   "id": "ACQ-1598",
+   "task": "NEW TRIER TOWNSHIP, THE FACTS BY AN ALLOWED ROUTE. The read asked for in ops/proposals/walled-read-new-trier-2026-12-23.md was refused by the supervising session's permission layer on 24 Dec (ops/operator/walled-sites.md, last section) and is not retried. RECORDS CORRECTED the same day: the reply recorded on 22 Dec as P-em-1217t01 was another organisation's (now P-em-1217a03 and A-em-1217a03r1); the Township (em-1217t01, sent 17 Dec to its General Assistance office) has NOT answered and has had no follow-up. Its one follow-up (the owner, 22 Dec: 'Allow one relevant follow-up to organizations that haven't answered.') may ask what the read was for. Prepare it for the operator's round of Mon 28 Dec, in the thread of the first email, from the Gmail address: say plainly that the guide's Wilmette and Winnetka pages would like to tell an older resident's family what the Township offers them (rides or a taxi discount, escorted medical trips, emergency or General Assistance, services for older residents) and which number to call; that its website does not let the guide's page checker read it, so the guide would rather ask than guess; and ask for two or three lines or the brochure it hands out. No statement about the Township that is not on a page a session could read; the default line; no credibility line (local government); one link at most. Also look for the same facts on official pages that do not refuse readers (the villages' own pages, the county's, the Area Agency on Aging's): a fact found there may go onto the two town pages with that page as its source. Nothing about the Township goes onto a page from memory or from a page nobody could read.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "new-trier-township-facts-20261224",
+   "priority": 3,
+   "evidence": "The mailbox, read 24 Dec: the thread of em-1217t01 holds our email of 17 Dec alone. ops/state.json: E-em-1217t01 is the only action left with the Township's domain after the correction. ops/operator/walled-sites.md, section '24 Dec 2026: one read refused'.",
+   "expected_tour_acquisition_value": "The Township's General Assistance and senior services staff meet Wilmette and Winnetka families at the moment they ask for help; a specific, honest question gives the office a reason to answer, and its answer is a fact two town pages can stand on.",
+   "executor": "worker (the follow-up item in ops/growth.json and its file; the operator sends)",
+   "done_when": "A follow-up item for em-1217t01 with status ready and not_before 2026-12-28T14:30Z stands in ops/growth.json with its file, or the result says why none is right; and any Township fact found on a readable official page is on the two town pages with its source in a pull request.",
+   "status": "done",
+   "found_utc": "2026-12-24T15:56Z",
+   "result": "Follow-up fu-1228t01 prepared for the operator in the thread of em-1217t01 (not before 28 Dec 14:30Z): says the guide's Wilmette page (live) and Winnetka page (pending) leave the Township out because its site refuses our page checker, asks whether the RTA 2026 guide's Dial-a-Ride listing is current and what a family should know (escorted rides, emergency/General Assistance, help for older residents, number to call first), asks for 2-3 lines or the brochure. Default line, no credibility line, one link (200). disclosure_check PASS; similarity_guard ok with the three 28 Dec library follow-ups. Allowed routes for Township facts, 24 Dec: the RTA Transportation Guide Northwest Cook 2026 lists the Dial-a-Ride (read, FOUND) but is a directory, so its facts stay off our pages until checked on the Township's own page; web searches found no Village of Wilmette or Winnetka, county or Area Agency page stating them (only third-party listings and old news). So no page change and no pull request.",
+   "verdicts": [
+    {
+     "target": "New Trier Township facts on town pages",
+     "verdict": "WATCH",
+     "reopen": "the Township's answer, or its own page read in an allowed way"
+    }
+   ],
+   "sources": [
+    "https://www.rtachicago.org/uploads/files/general/Riders/Digital-Library/Local-Travel-Guides/RTA-Transportation-Guide-Northwest-Cook-2026-A.pdf"
+   ],
+   "lesson": "A regional transit agency's travel guide is readable and names township ride programs, but it is a directory: use it to make a question specific, not as a source for the page.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/followup-new-trier-township-2026-12-28.md (growth.json fu-1228t01)"
+   },
+   "done_utc": "2026-12-24T16:06Z"
   }
  ],
  "blocked": [],
@@ -41880,7 +41912,7 @@
   "picked": "ACQ-1588 done, ACQ-1596 done",
   "why": "Worked: 4 congregation emails stocked; PR #481 (local next step, 9 page-one guides); PJ03/PJ06/PJ22 steps; lab look; stopped: no-worthwhile-work; resume: 16:35Z lens"
  },
- "last_verified_action": "ACQ-1588 done 2026-12-24T15:32Z: Verified: no defects. Ten candidate guides at positions 5.2-11.4 in the 23 Dec Search Console read were checked; 9 had no link to the Evanston record pages (me…",
+ "last_verified_action": "ACQ-1598 done 2026-12-24T16:06Z: Follow-up fu-1228t01 prepared for the operator in the thread of em-1217t01 (not before 28 Dec 14:30Z): says the guide's Wilmette page (live) and Winnetka page …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42966,9 +42998,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaf26GXTnB7VsfGHoi",
-   "utc": "2026-12-24T15:57Z",
+   "utc": "2026-12-24T16:06Z",
    "since_utc": "2026-12-24T15:57Z",
-   "stock_ready_start": 35
+   "stock_ready_start": 35,
+   "current": {
+    "what": "ACQ-1599",
+    "since_utc": "2026-12-24T16:04Z"
+   },
+   "deliverables": [
+    "email_draft:ops/proposals/followup-new-trier-township-2026-12-28.md (growth.json fu-1228t01)"
+   ],
+   "time_s": {
+    "tasks": 549
+   },
+   "mark_utc": "2026-12-24T16:06:09Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
