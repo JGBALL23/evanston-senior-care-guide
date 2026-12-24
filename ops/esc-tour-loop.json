@@ -493,21 +493,6 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
-  },
-  {
-   "id": "ACQ-1616",
-   "task": "Verify the corrections to report-illinois-home-care-agency",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:report-illinois-home-care-agency:348f131",
-   "priority": 1,
-   "evidence": "drafts 348f131",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-24T19:12Z"
   }
  ],
  "completed": [
@@ -42339,6 +42324,28 @@
    },
    "done_utc": "2026-12-24T19:12Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1616",
+   "task": "Verify the corrections to report-illinois-home-care-agency",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:report-illinois-home-care-agency:348f131",
+   "priority": 1,
+   "evidence": "drafts 348f131",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-24T19:12Z",
+   "result": "Independent reader (agent in this session) re-read every sentence changed by drafts 348f131 against its source (IDPH complaint page, 2021 complaint form, IDPH placement page, Medicare.gov complaints page): quotecheck 7/7 found, 9 cited pages read, every changed sentence same scope, links exist on main. Corrections verified. The page is publish-ready for the next package.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/report-illinois-home-care-agency.md"
+   },
+   "done_utc": "2026-12-24T19:14Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -42349,7 +42356,7 @@
   "picked": "none",
   "why": "Worked: planned distribution and partnerships +0, lab look empty, no new evidence since 17:59Z; stopped: no-worthwhile-work; resume: next Search Console read, a reply, or 20:43Z monitor"
  },
- "last_verified_action": "ACQ-1615 done 2026-12-24T19:12Z: Applied the review packet's one correction (complaint form link to IDPH's 2021 form) and its four recommended additions (placement agencies and their complaint…",
+ "last_verified_action": "ACQ-1616 done 2026-12-24T19:14Z: Independent reader (agent in this session) re-read every sentence changed by drafts 348f131 against its source (IDPH complaint page, 2021 complaint form, IDPH …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43435,20 +43442,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbj4wQcYyJGLYSyCUb",
-   "utc": "2026-12-24T19:12Z",
+   "utc": "2026-12-24T19:14Z",
    "since_utc": "2026-12-24T18:57Z",
    "stock_ready_start": 38,
    "time_s": {
     "planning": 123,
-    "tasks": 830
+    "tasks": 948
    },
-   "mark_utc": "2026-12-24T19:12:53Z",
+   "mark_utc": "2026-12-24T19:14:51Z",
    "deliverables": [
     "guide:drafts 20ce038",
     "review_packet:ops/reviews/report-illinois-home-care-agency.md",
-    "correction:drafts 348f131"
+    "correction:drafts 348f131",
+    "verification:ops/reviews/report-illinois-home-care-agency.md"
    ],
-   "productive_min": 7
+   "productive_min": 9
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
