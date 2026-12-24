@@ -43181,7 +43181,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaf26GXTnB7VsfGHoi",
-   "utc": "2026-12-24T16:19Z",
+   "utc": "2026-12-24T16:20Z",
    "since_utc": "2026-12-24T15:57Z",
    "stock_ready_start": 35,
    "deliverables": [
@@ -43193,14 +43193,16 @@
     "pr:PR #484",
     "verification:PR #482; ops/reviews/live/senior-transportation-evanston.md, parent-on-dialysis-assisted-living-or-nursing…",
     "verification:ops/reviews/live/evanston-who-to-call.md",
-    "pr:PR #482"
+    "pr:PR #482",
+    "lab:search-demand built pr:482, pr:483, pr:484"
    ],
    "time_s": {
     "tasks": 1095,
-    "planning": 258
+    "planning": 258,
+    "lab": 25
    },
-   "mark_utc": "2026-12-24T16:19:33Z",
-   "productive_min": 7
+   "mark_utc": "2026-12-24T16:19:58Z",
+   "productive_min": 8
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
@@ -76256,10 +76258,10 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-23T20:21Z",
-     "run": "cse_014eaiSdLkp95c4j5H4dvifW",
+     "last_utc": "2026-12-24T16:19Z",
+     "run": "cse_014eaiSaf26GXTnB7VsfGHoi",
      "project": null,
-     "result": "Lab look, 23 Dec 2026 (cse_014eaiSdLkp95c4j5H4dvifW), lens search-demand, on the Make Search Console read of 23 Dec 18:56Z (23 Nov-20 Dec: 5,607 impressions, 36 clicks, position 31.8; 19 Dec read: 5,720, 30, 32.5). Question: which cluster or page that no live project covers has real impressions and a reachable gain? (1) Pages ranking 8-40 or top 10 without clicks: estate recovery, Medicaid long-term care, Supportive Living, complaint, preadmission screening, move-out and BAP are the PJ30 set (interim numbers logged on PJ30: no page in the top five; clicks 7 -> 11). Covered. (2) Evanston decis…",
+     "result": "Lens search-demand, 24 Dec 2026, on Make's Search Console read of 23 Dec (23 Nov-20 Dec, ops/research/gsc-2026-12-23-make.md) and the built pages on main dff9dff. Looked at clusters no live project covers: (1) facility complaints and abuse (complaint page 244 impressions, position 28; elder abuse 132, 34.8): the decision-stage part is 'idph complaint lookup' (13, 20.6), a family checking a facility; the complaint page linked the record-checking guide only three quarters down. Built: PR #484, a first-screen pointer (reader-verified). (2) Rides when a parent stops driving: no Search Console que…",
      "marker": "2026-12-23T18:56Z"
     },
     "local-intent": {
@@ -76390,6 +76392,22 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-24T16:19Z",
+     "run": "cse_014eaiSaf26GXTnB7VsfGHoi",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:482",
+      "pr:483",
+      "pr:484"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lens search-demand, 24 Dec 2026, on Make's Search Console read of 23 Dec (23 Nov-20 Dec, ops/research/gsc-2026-12-23-make.md) and the built pages on main dff9dff. Looked at clusters no live project covers: (1) facility complaints and abuse (complaint page 244 impressions, position 28; elder abuse 132, 34.8): the decision-stage part is 'idph complaint lookup' (13, 20.6), a family checking a facility; the complaint page linked the record-checking guide only three quarters down. Built: PR #484, a first-screen pointer (reader-verified). (2) Rides when a parent stops driving: no Search Console query yet, but none of the 16 who-to-call pages links the live transportation guide and Evanston's page had no rides section; the State agency's verify answer of 24 Dec added the missing prior-approval step. Built: PR #482 (three guides) and PR #483 (Evanston section). Left: Medicare-and-assisted-living (969 impressions, position 45.7) and VA caregiver (510, 51.0) sit with PJ01 and earlier passes; nothing new to add from this read. Read again at the first Search Console read whose period ends after 27 Dec: clicks on the complaint page and impressions of the record guide; visits to the transportation guide from the Evanston page."
+    },
     {
      "utc": "2026-12-24T15:35Z",
      "run": "cse_014eaiSdbgVnzRpvYkNLuMbq",
@@ -77131,18 +77149,6 @@
      "minutes": 2,
      "quick": true,
      "result": "Lab look 21 Dec 2026 21:3xZ, lens open-field (cse_014eaiSev745yVHUQD6g9ZXt). Question taken from ledger TOUR-ASK 'unexplored': what else a family could ask for besides a tour. Read today: eldercare.acl.gov, ageoptions.org/contact (both re-read by this session), ilaging.illinois.gov i-a, nssc.org counselling, acl.gov toolkit, aplaceformom.com (home and its 2025 survey), carescout.com. Finding: every service offers 'talk to a person' first (call/text/chat/email), commercial ones add quiz/cost tool; none asks for a tour first. Candidates: (a) a question ask: changes what the site collects, so not mine to propose; (b) a pointer to the free public lines beside the tour ask: held by the owner's 16 Dec word until 25 genuine tour-form views; (c) cost tool: exists already. Verdict: empty sprint; evidence filed in ops/research/lab-other-asks-2026-12-21.md and ledger TOUR-ASK for the 25-view review."
-    },
-    {
-     "utc": "2026-12-21T21:04Z",
-     "run": "cse_014eaiSedatC6KRT2vWyMZXp",
-     "lens": "calendar",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Calendar lens, 21 Dec 2026 (cse_014eaiSedatC6KRT2vWyMZXp). Read: strategy/calendar (12 moments); main da6ff65 _dist/guides (134 guides, grep for 2027 and the Medicare figures); the queue and the last 400 completed tasks for dated keys. Findings: the 1 Jan figures are already on live pages (Part B deductible $283 -> $292, Part A $1,736 -> $1,776, in rehab-hospital-or-nursing-home-rehab-medicare, medicare DME and others); new-year-changes-older-parents-illinois is live and was verified three times (ACQ-1409/1410/1411); Medicare Advantage open enrollment (1 Jan-31 Mar) has a banked post P-JAN-MAOEP landing on does-medicare-pay-for-senior-care; tax season waits on IRS 2026-return editions (ACQ-887, 5 Jan); MSP 2027 limits (ACQ-1018, 20 Jan), home-equity limit (ACQ-1050, 4 Jan), reminder date rollover (ACQ-394, 4 Jan) already wait for their data; holiday-visit pages (noticed-changes-in-parent-holiday-visit, tour-assisted-living-holiday-week-evanston) are live and the hol-* post series is running (hol-wil-1221 landed today: ACQ-1494 reads it at +48h); winter-weather posts and the winter-heat guide (merged today) cover December-March. No dated moment in the next 75 days lacks an asset or a plan; no project found."
     }
    ],
    "lenses": [
@@ -77293,9 +77299,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 2,
-    "empty_minutes": 3,
-    "last_utc": "2026-12-24T15:35Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-24T16:19Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
