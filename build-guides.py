@@ -32380,22 +32380,30 @@ CLOSING_STAGE = {
 def closing_stage_block(g):
     stage = CLOSING_STAGE.get(g["slug"])
     if stage == "decision":
+        # 24 Dec 2026, per ops/reviews/live/closing-by-stage.md: the page
+        # links the licensed list (it does not hold it), and its one cost
+        # figure is the Illinois statewide median, not an Evanston price. The
+        # licensed-list guide itself is not sent back to the list.
+        first = ("" if g["slug"] == "licensed-assisted-living-evanston-idph-list"
+                 else "a link to the Evanston assisted living establishments in "
+                      "the state&rsquo;s licensing lookup, ")
         return ('<section class="res__block">\n'
                 '<h2 class="res__h">Ready to compare places in Evanston?</h2>\n'
-                '<p>One page: the Evanston assisted living communities in the '
-                'state&rsquo;s licensing lookup, costs with their sources, six '
-                'questions for every tour and a printable checklist. No '
-                'sign-up.</p>\n'
-                '<p><a href="%s">Compare assisted living in Evanston</a></p>\n'
+                '<p>One page: %sthe Illinois statewide median cost with its '
+                'source (not an Evanston price), six questions for every tour '
+                'and a printable checklist. No sign-up.</p>\n' % first
+                + '<p><a href="%s">Compare assisted living in Evanston</a></p>\n'
                 '</section>\n' % LOCAL_AL_HREF)
     if stage == "crisis":
         return ('<section class="res__block">\n'
                 '<h2 class="res__h">If the discharge is days away</h2>\n'
                 '<p><a href="/guides/nursing-homes-evanston/">%s</a> shows how to '
-                'check an Evanston nursing home or rehab unit on Medicare&rsquo;s '
-                'Care Compare. <a href="/guides/evanston-who-to-call/">%s</a> '
-                'lists the public offices and statewide lines that answer '
-                'now.</p>\n</section>\n'
+                'look up an Evanston nursing home or skilled nursing facility on '
+                'Medicare&rsquo;s Care Compare and in the state&rsquo;s records. '
+                '<a href="/guides/evanston-who-to-call/">%s</a> lists the public '
+                'offices and statewide lines with the hours each one gives; some '
+                'answer only on weekdays, so check the hours before you '
+                'call.</p>\n</section>\n'
                 % (CARDS["nursing-homes-evanston"][1], CARDS["evanston-who-to-call"][1]))
     return ""
 
