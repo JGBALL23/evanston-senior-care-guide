@@ -42944,17 +42944,18 @@
     "planning": 90,
     "stock": 1399,
     "tasks": 636,
-    "projects": 125
+    "projects": 139
    },
-   "mark_utc": "2026-12-24T15:34:30Z",
+   "mark_utc": "2026-12-24T15:34:44Z",
    "stock_ready_last": 43,
-   "productive_min": 4,
+   "productive_min": 5,
    "deliverables": [
     "stock:congregation +4 (ready 43 of 384)",
     "verification:ops/reviews/live/local-next-step-page-one.md",
     "pr:PR #481 (claude/local-next-step-page-one, 7b67a8d)",
     "project:PJ03 execute",
-    "project:PJ06 search"
+    "project:PJ06 search",
+    "project:PJ22 distribution"
    ]
   },
   "monitor": {
@@ -75438,7 +75439,7 @@
     "metric": "Genuine visitors on the guide by ref tag from agency hand-offs and posts; assessment starts and tour-form views among them; agencies that pass it on (counted, not named here).",
     "why": "11 Dec 2026, read this session: idea bank 15 (supervising session, from two home-care agencies that answered on 10 Dec). Results page for the family's question (11 Dec) shows national forum threads, one trade-association guidance PDF and agency blogs, with no Illinois answer. The Illinois code answers parts of it: 77 Ill. Adm. Code 295.4010(i) 'Nothing in this Part limits a resident's ability to direct his or her own care and negotiate the terms of his or her own care.'; 295.4010(a) 'The establishment shall respect and accept the resident's choices regarding the service plan.'; 295.2000(c)(4) a person is not accepted who 'requires the assistance of more than one paid caregiver at any given time with an activity of daily living' (ilga.gov, read 11 Dec 2026). A family keeping its aide is a family choosing a community now, and the agency is the one in the house when it starts to choose. Not known: what communities near here ask of an outside caregiver.",
     "plan": "1. DEMAND.md topic on drafts (done 11 Dec, 6861489) so the 6 AM drafts routine writes the guide; if it has not by 13 Dec 06:00 Chicago, the worker builds it after 30 hours (Build rule (1) exception). 2. Independent reader review, then the publish batch in a daily package. 3. When live: one follow-up in each of the two open agency threads, asking what their clients ask about keeping a caregiver after a move, with the page as something to hand a family (text files under ops/proposals, operator sends). 4. One post text for a town group once live. Measure by tag.",
-    "next_step": "Operator sends (or withdraws per the 11 Dec note); worker reads pc-fu-* tagged visitors and tour-path steps 7 days after the send.",
+    "next_step": "On 30 Dec from 16:00Z: read pc-fu-1210s17 and pc-fu-1210s24 tagged visitors and tour-path steps (monitor scoreboard rows and Netlify's last 24 h) and any reply in their threads.",
     "kill_when": "By 31 Jan 2027: the page live, handed to at least two agencies, and fewer than 5 genuine visitors from those hand-offs and posts with no tour-path step.",
     "id": "PJ22",
     "status": "waiting",
@@ -75481,11 +75482,17 @@
       "run": "cse_014eaiSbGJ8eULG2VvEW6fJb",
       "result": "17 Dec 2026: send-day gate checked. The live page /guides/private-caregiver-in-assisted-living-illinois/ answers 200 and contains '104-0666', so the two agency follow-ups (growth.json pc-fu-1210s17, pc-fu-1210s24) go with section 4 of ops/proposals/pj22-caregiver-followups-2026-12-13.md; gate_check written on both items. Sending stays with the operator, subject to the supervising session's 11 Dec thread note.",
       "stage": "distribution"
+     },
+     {
+      "utc": "2026-12-24T15:34Z",
+      "run": "cse_014eaiSdbgVnzRpvYkNLuMbq",
+      "result": "24 Dec 15:5xZ: the step's condition is a read 7 days after the send. pc-fu-1210s17 and pc-fu-1210s24 went out on 23 Dec (NEXT.md, RESULT of 23 Dec), so the read is due 30 Dec. Netlify's last 24 h (browser URLs with query, top 60) show no pc-fu-* landing yet. Nothing else to do before then.",
+      "stage": "distribution"
      }
     ],
     "lens": "open-field",
-    "not_before_utc": "2026-12-24T16:00Z",
-    "updated_utc": "2026-12-17T15:10Z"
+    "not_before_utc": "2026-12-30T16:00Z",
+    "updated_utc": "2026-12-24T15:34Z"
    },
    {
     "name": "Reputable resource directories: repeat the 2-1-1 listing",
