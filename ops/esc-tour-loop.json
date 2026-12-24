@@ -495,21 +495,6 @@
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
   },
   {
-   "id": "ACQ-1597",
-   "task": "MEDICAID RIDES, THE PRIOR-APPROVAL STEP. The State agency's transportation office answered the verify question em-1223v01 on 24 Dec (ops/state.json, P-em-1223v01): the Medicaid passage on /guides/senior-transportation-evanston/ is correct as written, and it named the step a family can miss: a member in fee-for-service Medicaid arranges the ride, and the trip needs prior approval through the agency's prior-approval vendor (the page already names the vendor and its number). An email is not a source the guide cites. Find the sentence on the agency's own Non-Emergency Transportation pages, or on the vendor's page the guide already cites, that says prior approval is needed and who asks for it (the member, the ride provider or the medical office), and add one or two plain sentences to the passage with that page as the source: what to do before booking, and what the page says happens to a trip that was not approved first, only as far as the official page says it. If no official page says it, change nothing and say so in the result. Then read the Medicaid rides lines in the other guides that describe this step (the dialysis guide published 24 Dec, the who-to-call pages) and bring them in line with the same sentence.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "supervisor",
-   "key": "medicaid-rides-prior-approval-20261224",
-   "priority": 2,
-   "evidence": "ops/state.json actions P-em-1223v01 and A-em-1223v01r1 (24 Dec 15:25Z and 15:48Z): a person at the office confirmed the passage and added the prior-approval step. The first email had asked exactly this: 'If families often miss a step here, a line back would let me add it.'",
-   "expected_tour_acquisition_value": "A family on Medicaid that books a ride without approval can lose the trip; the page that tells them the step first is the one a caseworker or a discharge planner can hand on. Accuracy confirmed by the agency itself is what the guide is trusted for.",
-   "executor": "worker (a pull request; the supervising session merges by the merge rule)",
-   "done_when": "The passage carries the prior-approval step with an official page as its source and the other guides say the same, in a pull request; or the result says that no official page states it and nothing was changed.",
-   "status": "ready",
-   "found_utc": "2026-12-24T15:56Z"
-  },
-  {
    "id": "ACQ-1600",
    "task": "EVANSTON WHO-TO-CALL: ADD RIDES. The Evanston who-to-call page (live, reviewed 2026-12-15) has ten sections and none on getting a parent to the doctor or the shops; no town page links the live guide /guides/senior-transportation-evanston/ (built HTML of all 16 who-to-call pages on main dff9dff, grep 24 Dec). Add one short section 'Your parent has stopped driving' naming the four routes the transportation guide covers (Pace ADA paratransit via NITA certification, Medicaid rides through the plan or Transdev, Access Evanston taxi coupons or debit card, reduced and free fares), each sentence sourced to a page the transportation guide already cites, and a link to that guide. One review PR against main, reader-verified.",
    "workstream": "build",
@@ -42074,6 +42059,32 @@
     "ref": "ops/reviews/live/evanston-who-to-call.md"
    },
    "done_utc": "2026-12-24T16:19Z"
+  },
+  {
+   "id": "ACQ-1597",
+   "task": "MEDICAID RIDES, THE PRIOR-APPROVAL STEP. The State agency's transportation office answered the verify question em-1223v01 on 24 Dec (ops/state.json, P-em-1223v01): the Medicaid passage on /guides/senior-transportation-evanston/ is correct as written, and it named the step a family can miss: a member in fee-for-service Medicaid arranges the ride, and the trip needs prior approval through the agency's prior-approval vendor (the page already names the vendor and its number). An email is not a source the guide cites. Find the sentence on the agency's own Non-Emergency Transportation pages, or on the vendor's page the guide already cites, that says prior approval is needed and who asks for it (the member, the ride provider or the medical office), and add one or two plain sentences to the passage with that page as the source: what to do before booking, and what the page says happens to a trip that was not approved first, only as far as the official page says it. If no official page says it, change nothing and say so in the result. Then read the Medicaid rides lines in the other guides that describe this step (the dialysis guide published 24 Dec, the who-to-call pages) and bring them in line with the same sentence.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "supervisor",
+   "key": "medicaid-rides-prior-approval-20261224",
+   "priority": 2,
+   "evidence": "ops/state.json actions P-em-1223v01 and A-em-1223v01r1 (24 Dec 15:25Z and 15:48Z): a person at the office confirmed the passage and added the prior-approval step. The first email had asked exactly this: 'If families often miss a step here, a line back would let me add it.'",
+   "expected_tour_acquisition_value": "A family on Medicaid that books a ride without approval can lose the trip; the page that tells them the step first is the one a caseworker or a discharge planner can hand on. Accuracy confirmed by the agency itself is what the guide is trusted for.",
+   "executor": "worker (a pull request; the supervising session merges by the merge rule)",
+   "done_when": "The passage carries the prior-approval step with an official page as its source and the other guides say the same, in a pull request; or the result says that no official page states it and nothing was changed.",
+   "status": "done",
+   "found_utc": "2026-12-24T15:56Z",
+   "result": "The prior-authorization step is on the transportation guide (new paragraph, answer box, reviewed 2026-12-24) and the dialysis guide, with one sentence and a link on the Supportive Living guide, in PR #482. Source: HFS Handbook for Providers of Transportation Services, March 2024, ch. 207 (official; HFS's family NEMT page does not mention it; the vendor's site refuses readers). Covers: PA required for fee-for-service NEMT; who may ask; 7 business days ahead; single-trip phone line, caller authorization and what is asked; standing approvals not by phone (fax or PassPORT); cancelling before the trip; changes by phone; post-authorization within 30 days and HFS's two late cases; approval does not guarantee payment; managed care members follow their plan. Who-to-call pages do not describe the step (none mentions Transdev). Checks: test.js 838/838, check-guides 11436/0, citations 15 dead all 403 from here and none on these pages, quotecheck all new quotations found. Three reader rounds; verified.",
+   "sources": [
+    "https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/transportationhandbook.pdf",
+    "https://hfs.illinois.gov/medicalclients/medicaltransportationnonemergency.html"
+   ],
+   "lesson": "The family-facing agency page can leave out a step that the agency's provider handbook states plainly; the handbook is an official source for the agency's own program. A rule paragraph gets reopened by readers on timing and channel words (by phone, before the day): check each verb against the handbook section before the first commit.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #482"
+   },
+   "done_utc": "2026-12-24T16:19Z"
   }
  ],
  "blocked": [],
@@ -42084,7 +42095,7 @@
   "picked": "ACQ-1588 done, ACQ-1596 done",
   "why": "Worked: 4 congregation emails stocked; PR #481 (local next step, 9 page-one guides); PJ03/PJ06/PJ22 steps; lab look; stopped: no-worthwhile-work; resume: 16:35Z lens"
  },
- "last_verified_action": "ACQ-1606 done 2026-12-24T16:19Z: Reader check of dbf002a: the Access Evanston sentence holds; reopened the NITA sentence (free rides are on CTA, Metra and Pace fixed-route services only; parat…",
+ "last_verified_action": "ACQ-1597 done 2026-12-24T16:19Z: The prior-authorization step is on the transportation guide (new paragraph, answer box, reviewed 2026-12-24) and the dialysis guide, with one sentence and a li…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43181,13 +43192,14 @@
     "verification:ops/reviews/live/illinois-care-facility-complaint.md",
     "pr:PR #484",
     "verification:PR #482; ops/reviews/live/senior-transportation-evanston.md, parent-on-dialysis-assisted-living-or-nursing…",
-    "verification:ops/reviews/live/evanston-who-to-call.md"
+    "verification:ops/reviews/live/evanston-who-to-call.md",
+    "pr:PR #482"
    ],
    "time_s": {
-    "tasks": 1062,
+    "tasks": 1095,
     "planning": 258
    },
-   "mark_utc": "2026-12-24T16:19:00Z",
+   "mark_utc": "2026-12-24T16:19:33Z",
    "productive_min": 7
   },
   "monitor": {
