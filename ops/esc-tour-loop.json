@@ -523,6 +523,25 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-24T16:04Z"
+  },
+  {
+   "id": "ACQ-1600",
+   "task": "EVANSTON WHO-TO-CALL: ADD RIDES. The Evanston who-to-call page (live, reviewed 2026-12-15) has ten sections and none on getting a parent to the doctor or the shops; no town page links the live guide /guides/senior-transportation-evanston/ (built HTML of all 16 who-to-call pages on main dff9dff, grep 24 Dec). Add one short section 'Your parent has stopped driving' naming the four routes the transportation guide covers (Pace ADA paratransit via NITA certification, Medicaid rides through the plan or Transdev, Access Evanston taxi coupons or debit card, reduced and free fares), each sentence sourced to a page the transportation guide already cites, and a link to that guide. One review PR against main, reader-verified.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:evanston-who-to-call-rides",
+   "evidence": "main dff9dff, 24 Dec 2026: grep of _dist/guides/*-who-to-call/index.html: 0 of 16 link senior-transportation-evanston; evanston-who-to-call contains no 'ride'. RTA Transportation Guide Northwest Cook 2026 (read 24 Dec) lists Evanston's subsidized taxi and debit card programs. State agency's verify reply of 24 Dec (em-1223v01) confirmed the transportation guide's Medicaid passage.",
+   "expected_tour_acquisition_value": "The Evanston who-to-call page is the local page families and referral offices are sent to; rides to appointments are a first practical question when a parent stops driving, and a missing answer there is a missing next step. Routes visitors into a live guide that ends at the tour path.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review PR against main adds the rides section with sources and the link, all checks and quotecheck pass, and an independent reader verified the changed sentences; or the result says why not.",
+   "score": 6.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-24T16:07Z"
   }
  ],
  "completed": [
@@ -42998,7 +43017,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaf26GXTnB7VsfGHoi",
-   "utc": "2026-12-24T16:06Z",
+   "utc": "2026-12-24T16:07Z",
    "since_utc": "2026-12-24T15:57Z",
    "stock_ready_start": 35,
    "current": {
@@ -43009,9 +43028,10 @@
     "email_draft:ops/proposals/followup-new-trier-township-2026-12-28.md (growth.json fu-1228t01)"
    ],
    "time_s": {
-    "tasks": 549
+    "tasks": 549,
+    "planning": 93
    },
-   "mark_utc": "2026-12-24T16:06:09Z"
+   "mark_utc": "2026-12-24T16:07:42Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
@@ -54650,10 +54670,10 @@
     ],
     "owner_open": 2,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-24T02:51Z",
-    "last_plan_result": "Search Console read of 23 Dec (23 Nov to 20 Dec, from the fire payload): every query with 10+ impressions maps to a live guide (Medicare and assisted living cluster -> does-medicare-pay-for-senior-care, already reordered in open PR #474; FIDE SNP, Benefit Access, VA caregiver, ombudsman, responsibl…",
+    "last_planned_utc": "2026-12-24T16:07Z",
+    "last_plan_result": "24 Dec 16:2xZ: new evidence this session: none of 16 who-to-call pages links the live transportation guide and Evanston's page has no rides section (grep of main dff9dff built HTML); RTA 2026 Northwest Cook travel guide read. Passed: ACQ-1600 (Evanston rides section, PR). Not added: rides lines on …",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSdYoruTpscy8aJWfyQ"
+    "last_plan_run": "cse_014eaiSaf26GXTnB7VsfGHoi"
    },
    {
     "id": "publish",
@@ -55250,6 +55270,7 @@
    }
   ],
   "log": [
+   "2026-12-24T16:07Z build +1: 24 Dec 16:2xZ: new evidence this session: none of 16 who-to-call pages links the live transportation guide and Evanston's page has no rides section (grep of ma…",
    "2026-12-24T14:58Z partnerships +0: 24 Dec 15:1xZ: second by lane_visitors (11). R1, R8, R12 wait on their reads; no new organisation reply or map verdict since 12:17Z (last recorded replies are …",
    "2026-12-24T14:58Z distribution +0: 24 Dec 15:1xZ: first by 28-day lane_visitors (17). Map items of the lane (W1, L1, D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry) unch…",
    "2026-12-24T14:29Z search +0: Search Console read of 23 Dec 18:56Z (23 Nov-20 Dec, also in this run's payload) already planned at 02:12Z and by SC3 ACQ-1587 (S11 -> ACQ-1588, due 16:00Z aft…",
@@ -55288,8 +55309,7 @@
    "2026-12-23T13:13Z build +0: 23 Dec 13:2xZ: build PRs #468 and #471 (Winnetka) wait for today's 14:00Z cut; ledger TOWN-PAGES next town (Northfield) is judged against the 23 Dec Search Con…",
    "2026-12-23T13:13Z search +0: 23 Dec 13:2xZ: fire payload again carries the 16 Dec Search Console read (period to 13 Dec), superseded by the 19 Dec read on file; main is d35d50f (package of…",
    "2026-12-23T12:15Z partnerships +0: 23 Dec 12:2xZ: second by lane_visitors (11, tied with search; partnerships comes first by outcome incl. replies). Map items with verdict ACT read: D-weak-ties …",
-   "2026-12-23T12:15Z distribution +0: 23 Dec 12:2xZ: ranked first by 28-day lane_visitors (23). Evidence read: growth.json post_text stock (ready through 12 Jan in the joined groups, the 23 Dec slo…",
-   "2026-12-23T03:13Z partnerships +0: 23 Dec 03:1xZ: second by lane_visitors (11). No ACT map item open (open_items empty); #461 unshipped and #428 held already carry the lane; Gmail read-only chec…"
+   "2026-12-23T12:15Z distribution +0: 23 Dec 12:2xZ: ranked first by 28-day lane_visitors (23). Evidence read: growth.json post_text stock (ready through 12 Jan in the joined groups, the 23 Dec slo…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
