@@ -42510,10 +42510,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-24T19:46Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Search Console read of 23 Dec, already on the scoreboard)",
-  "picked": "none",
-  "why": "Worked: technical and conversion planned +0 (clean live crawl, main checks pass); stopped: no-worthwhile-work; resume: owner line D/MODEL or the Search Console read ending after 27 Dec"
+  "utc": "2026-12-24T20:48Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-1619 done, ACQ-1620 done, ACQ-1621 done, ACQ-1617 done, ACQ-1622 done, ACQ-1623 done, ACQ-1618 done",
+  "why": "Worked: PRs #486 and #487 reader-verified, answerers table and keeper audit with 4 notes, 1 town check prepared; stopped: context-full; resume: now, next session"
  },
  "last_verified_action": "ACQ-1618 done 2026-12-24T20:47Z: (1) ops/operator/verify_funnel.py --by-organisation added (organisations only); ops/operator/answerers.md written: 37 open answerers (42 less those closed for …",
  "last_stop": {
@@ -43600,30 +43600,126 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScE4hrUeb8wF9prcnf",
-   "utc": "2026-12-24T20:47Z",
-   "since_utc": "2026-12-24T20:12Z",
-   "stock_ready_start": 38,
-   "deliverables": [
-    "verification:ops/reviews/live/illinois-medicaid-pending-nursing-home.md; ops/reviews/live/illinois-medicaid-prepaid-fun…",
-    "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md",
-    "pr:PR #486",
-    "verification:ops/reviews/live/winnetka-who-to-call.md",
-    "verification:ops/reviews/live/winnetka-who-to-call.md",
-    "pr:PR #487; ops/growth.json fu-1229w01",
-    "research_report:ops/operator/answerers.md; ops/research/keeper-accuracy-audit-2026-12-24.md"
-   ],
-   "time_s": {
-    "tasks": 2041,
-    "monitor": 101
-   },
-   "mark_utc": "2026-12-24T20:47:42Z",
-   "productive_min": 5
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScE4hrUeb8wF9prcnf",
+    "start_utc": "2026-12-24T20:12Z",
+    "end_utc": "2026-12-24T20:48Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "tasks": 34,
+     "monitor": 2,
+     "close": 1
+    },
+    "helper": {
+     "calls": 59,
+     "chars": 157990,
+     "status_calls": 3,
+     "status_chars": 65468,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 1
+    },
+    "refused_by": {
+     "close: CONTEXT FULL AFTER 36 MINUTES Say in": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "monitor",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 39513
+    },
+    "outcome": "Worked: PRs #486 and #487 reader-verified, answerers table and keeper audit with 4 notes, 1 town check prepared; stopped: context-full; resume: now, next session",
+    "done": 7,
+    "changed": 9,
+    "tasks": "ACQ-1619 done, ACQ-1620 done, ACQ-1621 done, ACQ-1617 done, ACQ-1622 done, ACQ-1623 done, ACQ-1618 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-25T00:43Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 4.6,
+    "budget_used_hours_7d": 17.3,
+    "productive_min": 5,
+    "deliverables": [
+     "verification:ops/reviews/live/illinois-medicaid-pending-nursing-home.md; ops/reviews/live/illinois-medicaid-prepaid-fun…",
+     "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md",
+     "pr:PR #486",
+     "verification:ops/reviews/live/winnetka-who-to-call.md",
+     "verification:ops/reviews/live/winnetka-who-to-call.md",
+     "pr:PR #487; ops/growth.json fu-1229w01",
+     "research_report:ops/operator/answerers.md; ops/research/keeper-accuracy-audit-2026-12-24.md"
+    ],
+    "stop_reason": "context-full",
+    "class": "continuing",
+    "stop": null,
+    "considered": "filled by: the 37,000-character procedure and four annexes (build, review, keep, monitor, about 36,000 characters), the full status output twice, seven sub-agent reports (four reader checks, a 37-organisation classification, a 141-item audit), Netlify top-k JSON of about 25,000 characters, verify_funnel.py read whole, build-guides.py excerpts. Ready tasks ACQ-1617/1618/1619 worked to done with independent readers (2 reopened, both corrected and verified). Monitor done (site ok, 0 POST, 0 tour requests, package #480 merged and live, lanes cleaned). Plays: EMAIL-VERIFY-LINE next step written (pages by need); TOWN-PAGES, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE, HOME-CARE-STATE-LIST wait on dat…",
+    "resume_when": "Now: a fresh session can plan, take the lab look and fill the 28 Dec stock; sweeps from 00:43Z 25 Dec",
+    "sweep_due_left": [],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "objectives"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 38,
+     "ready_end": 34,
+     "target": 207,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 3,
+     "empty_minutes": 1,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: EMAIL-VERIFY-LINE, next step: Worker: pool (2) and (3) by need, not by town: the Evanston-area pages by need where two or more local services exist and no page names them (lesson section 5.2), and th…",
+     "play: TOWN-PAGES, next step: Worker: the Search Console read of 30 Dec (or the first one whose period ends after 27 Dec) decides the next town: compare impressions and position of the eight pages li…",
+     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "operator stock: short by 178 (first day to fill: 2026-12-28)",
+     "project discovery: lens objectives",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbsUDYpfzjTLzLdyUt",
     "start_utc": "2026-12-24T19:42Z",
@@ -54870,142 +54966,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSev745yVHUQD6g9ZXt",
-    "start_utc": "2026-12-21T21:26Z",
-    "end_utc": "2026-12-21T21:31Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (payload: gsc read of 16 Dec)",
-    "time_by_kind": {
-     "lab: nothing found": 5,
-     "planning": 0,
-     "close": 0
-    },
-    "helper": {
-     "calls": 23,
-     "chars": 90111,
-     "status_calls": 1,
-     "status_chars": 45562,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 1
-    },
-    "refused_by": {
-     "close: OPERATOR STOCK is short by 67 the": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "keep"
-     ],
-     "annex_chars": 5857
-    },
-    "outcome": "Worked: lab look on other first asks (evidence for TOUR-ASK), 2 lanes planned +0; stopped: no-worthwhile-work; resume: new read (23 Dec SC, ACQ-1494 +48h) or owner decision",
-    "done": 0,
-    "changed": 3,
-    "tasks": "none (lab look discover:open-field empty; plan distribution +0, search +0)",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-21T23:22Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 2.6,
-    "budget_used_hours_7d": 14.8,
-    "productive_min": 3,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "class": "searched-nothing",
-    "stop": {
-     "reconsidered": "What holds the business back by the numbers: 101 qualified visitors in 28 days, 6 tour-form views, 0 inquiries; search sits at average position 32.5 (30 clicks on 5,720 impressions, 19 Dec read), Facebook link posts are an exhausted market, and first-offer emails are a failed hypothesis. Weighed today: the two untested ledger entries (both already queued as experiments ACQ-1399 and ACQ-1401 with read dates), the TOUR-ASK unexplored question (looked at it this session: every public and commercial service offers talk-to-a-person first; any change to the ask is held by the owner's 16 Dec word until 25 genuine form views or changes what the site collects), revenue (MODEL needs the owner), and e…",
-     "open": {
-      "operator stock": {
-       "basis": "low-value",
-       "why": "22 Dec is full (50) and 23 Dec holds 33. Every class in STATUS.stock is marked used up; verify-our-line gave nothing today; the ledger has EMAIL-OFFER as failed-hypothesis (about one visit per 50 to 100 sends) and EMAIL…"
-      },
-      "project discovery": {
-       "basis": "needs-evidence",
-       "why": "This session's lab look (open-field, TOUR-ASK question) was real: 7 outside hosts read, 2 re-read by me, 3 candidates weighed, verdict empty. The lens now offered (assumptions) was examined on 19 Dec; the running experi…"
-      },
-      "planning": {
-       "basis": "needs-evidence",
-       "why": "Distribution and search were planned this session with +0, and the other six lanes were each planned between 17:57Z and 21:03Z today with +0 or with tasks now waiting on data. Since then there has been no new Search Con…"
-      },
-      "backlog discovery": {
-       "basis": "needs-evidence",
-       "why": "991 frontier questions are explored, frontier.due is false, and no new evidence arrived since the last passes. The project discovery done this session covers the deeper form of discovery the helper accepts in place of t…"
-      }
-     }
-    },
-    "considered": "Lanes: distribution +0, search +0 (no new evidence since 21:03Z: Gmail newest inbound 18:46Z, no tour request; payload repeats the 16 Dec SC read); build, publish, demand, technical, conversion, partnerships planned earlier today with +0 and not re-planned for lack of new evidence. Lab: open-field via TOUR-ASK unexplored question, empty (ops/research/lab-other-asks-2026-12-21.md). Stock: not filled, all classes used up (stop file). Event waits ACQ-848, ACQ-1009, ACQ-1435: waiting on Joseph, unchanged. Monitor not due (20:58Z). Package done today; next cut 22 Dec 14:00Z.",
-    "resume_when": "sweep channel-yield at 23:22Z; or a new reply, tour request or Search Console read; the hol-wil-1221 read at +48h; an owner decision on ACQ-848/1009/1435",
-    "sweep_due_left": [],
-    "sessions_24h": 30,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-21T21:31Z",
-      "run": "cse_014eaiSev745yVHUQD6g9ZXt",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "open-field",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "assumptions"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 102,
-     "ready_end": 102,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 8,
-     "empty_minutes": 3,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "operator stock: short by 67 (first day to fill: 2026-12-23)",
-     "project discovery: lens assumptions",
-     "planning: build, publish, demand, technical",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-24T19:46Z",
+   "written_utc": "2026-12-24T20:48Z",
    "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-24T20:43Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-12-25T00:43Z",
      "what": "sweep angle live-accuracy"
@@ -55025,6 +54991,10 @@
     {
      "utc": "2026-12-25T04:00Z",
      "what": "night watch: monitoring pass"
+    },
+    {
+     "utc": "2026-12-25T08:16Z",
+     "what": "sweep angle operator-next"
     }
    ]
   },
@@ -83207,5 +83177,5 @@
   "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026.",
   "revised_note_1222": "The time split (about 80, 15 and 5 per cent; written on 26 Nov 2026 as an owner rule of 17 Nov, a sentence found in no record of his words) was retired entirely by the owner on 22 Dec 2026, 15:34 Chicago: \"Retire the 80/15/5 allocation entirely. Dynamically allocate effort according to the highest-impact business constraint.\" The plan holds no share of time, percentage or fixed order of kinds of work; strategy/constraint says what holds the business back and work is ranked against it. Set by the supervising session on his word."
  },
- "next_discovery": "Next due: monitor at 20:43Z; the 25 Dec package cut at 14:00Z (the new guide report-illinois-home-care-agency is review-verified on drafts and ready for it); the first Search Console read ending after 27 Dec for TOWN-PAGES and EASIER-LOCAL-SEARCHES; stock for 30 Dec on 28 Dec; HOME-CARE-STATE-LIST on 1 Jan. Waiting on Joseph: lines A, C, D (#432-#439, ACQ-1435), F, the way of earning (MODEL), the press essay, the neighbourhood network page."
+ "next_discovery": "Next: sweep live-accuracy 00:43Z, asset-gaps 01:17Z, draft-review and publish-ready 02:28Z 25 Dec; plan.due (all lanes plannable), lab lens objectives, operator stock short for 28 Dec. Ready for the package: PR #486 (short answers) and #487 (Winnetka library line, Tests changed: wnpld.org), both reader-verified. Waiting on Joseph: line C (ACQ-1009), line D / hub (ACQ-1435)."
 }
