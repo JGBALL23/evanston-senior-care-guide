@@ -680,6 +680,8 @@ SRC = {
     # (ESCG worker ACQ-1589).
     "medicare_dialysis": ('Medicare.gov \u2014 Dialysis services & supplies',
                           'https://www.medicare.gov/coverage/dialysis-services-supplies'),
+    "medicare_esrd_basics": ('Medicare.gov \u2014 End-Stage Renal Disease (ESRD)',
+                             'https://www.medicare.gov/basics/end-stage-renal-disease'),
     "hfs_nemt": ('Illinois HFS \u2014 Medical Transportation (Non-Emergency)',
                  'https://hfs.illinois.gov/medicalclients/medicaltransportationnonemergency.html'),
     "medicare_dfc_checklist": ('Medicare.gov \u2014 Checklist to help you choose a dialysis facility (PDF)',
@@ -14078,15 +14080,19 @@ GUIDES = [
                    "between treatments.</strong> For a person with End-Stage Renal "
                    "Disease, Medicare Part B helps cover outpatient dialysis in a "
                    "Medicare-certified dialysis facility or at home, generally three "
-                   "hemodialysis treatments a week, and after the Part B deductible "
-                   "you pay 20% of the Medicare-approved amount. Medicare pays for an "
-                   "ambulance to dialysis only when travelling in any other vehicle "
-                   "could endanger your parent&rsquo;s health. Illinois Medicaid has "
+                   "hemodialysis treatments a week, and with Original Medicare, for "
+                   "dialysis in a dialysis facility, after the Part B deductible you "
+                   "pay 20% of the Medicare-approved amount; a Medicare Advantage Plan "
+                   "or a Medigap policy can change that. Medicare Part B covers an "
+                   "ambulance from home to and from the nearest dialysis facility "
+                   "only when travelling in any other vehicle could endanger your "
+                   "parent&rsquo;s health. Illinois Medicaid has "
                    "its own route to non-emergency rides. Whether an assisted living "
                    "or a nursing home is right turns on the care your parent needs, "
                    "so ask each one how it handles dialysis days."),
         "sources": srcs("medicare_dialysis", "mambulance", "hfs_nemt",
-                        "medicare_dfc_checklist", "mcompare", "idph_al_div"),
+                        "medicare_dfc_checklist", "mcompare", "idph_al_div",
+                        "medicare_esrd_basics"),
         "body": [
             ("What Medicare pays for dialysis", [
                 "<p>Medicare.gov describes End-Stage Renal Disease (ESRD) as "
@@ -14099,8 +14105,12 @@ GUIDES = [
                 "when your parent is in a hospital.</li>"
                 "<li><strong>Part B</strong> helps cover outpatient dialysis "
                 "treatments and doctors&rsquo; services in a Medicare-certified "
-                "dialysis facility or at home, home dialysis training for your "
-                "parent and the person helping, home dialysis equipment and "
+                "dialysis facility or at home (Medicare.gov says this includes "
+                "dialysis treatments for acute kidney injury), home dialysis "
+                "training for your parent and the person helping, if your parent "
+                "is a candidate for home dialysis (a Medicare-certified home "
+                "dialysis training facility must provide it), home dialysis "
+                "equipment and "
                 "supplies, certain home support services from the dialysis "
                 "facility, and drugs for outpatient and home dialysis.</li>"
                 "</ul>",
@@ -14110,7 +14120,12 @@ GUIDES = [
                 "after the Part B deductible, 20% of the Medicare-approved amount, "
                 "and your parent keeps paying the monthly Part B premium (and Part "
                 "D, if they have it). A Medicare Advantage Plan or a Medigap policy "
-                "can change those costs, so read the plan materials. Medicare.gov "
+                "can change those costs, so read the plan materials. For dialysis "
+                "in a hospital, Part A pays after you pay the hospital inpatient "
+                "deductible. Medicare.gov says people with ESRD can choose either "
+                "Original Medicare or a Medicare Advantage Plan; its "
+                '<a href="https://www.medicare.gov/basics/end-stage-renal-disease">page '
+                "for people with ESRD</a> explains the choice. Medicare.gov "
                 "adds: &ldquo;Your dialysis facility must provide these items and "
                 "services, either directly or through an arrangement with another "
                 "provider.&rdquo;</p>",
@@ -14130,8 +14145,13 @@ GUIDES = [
                 "medically necessary, and it gives as its example that "
                 "&ldquo;someone with End-Stage Renal Disease (ESRD) may need a "
                 "medically necessary ambulance transport from their home to and "
-                "from a dialysis facility.&rdquo; After the Part B deductible you "
-                "pay 20% of the Medicare-approved amount.</p>",
+                "from a dialysis facility.&rdquo; With Original Medicare, after the "
+                "Part B deductible you pay 20% of the Medicare-approved amount; "
+                "Medicare&rsquo;s ambulance page does not give the cost in a "
+                "Medicare Advantage Plan, so check the plan&rsquo;s materials. For "
+                "a non-emergency ride, the ambulance company must give you an "
+                "Advance Beneficiary Notice of Noncoverage (ABN) when it believes "
+                "Medicare may not pay for that service.</p>",
                 "<p><strong>Prior authorization for regular rides.</strong> The same "
                 "page describes a Medicare demonstration for people who get "
                 "scheduled, non-emergency ambulance rides for 3 or more round trips "
@@ -14156,7 +14176,9 @@ GUIDES = [
                 "plan your parent is in, HFS gives an automated line, "
                 '<a href="tel:+18558284995">1-855-828-4995</a>, where you key in '
                 "the Medicaid Recipient Identification Number (RIN) or ask for a "
-                "live agent.</p>",
+                "live agent. For more help, HFS gives an email address, "
+                '<a href="mailto:HFS.Transportation@illinois.gov">HFS.Transportation@illinois.gov</a>.'
+                "</p>",
                 "<p><strong>Ask the dialysis facility.</strong> Medicare&rsquo;s "
                 "checklist for choosing a dialysis facility includes the question "
                 "&ldquo;Can you help me if I have transportation problems?&rdquo;, "
