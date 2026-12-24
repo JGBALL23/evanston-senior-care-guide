@@ -2120,9 +2120,19 @@ const LOCAL_AL = ["assisted-living-cost-illinois", "levels-of-senior-care-explai
   "does-medicare-pay-for-senior-care",
   "licensed-assisted-living-evanston-idph-list", "evanston-respite-care",
   "illinois-memory-care-assisted-living", "home-care-or-assisted-living-illinois"];
+/* 24 Dec 2026 (ESCG worker ACQ-1631): the decision-stage guides of
+   CLOSING_STAGE in build-guides.py close with one more plain link to the
+   local page, just above the unchanged assessment block. Each of them has
+   exactly one link more than before; every other guide is unchanged. */
+const LOCAL_AL_CLOSING = ["tour-assisted-living-holiday-week-evanston",
+  "licensed-assisted-living-evanston-idph-list", "how-long-to-move-into-assisted-living-illinois",
+  "assisted-living-quote-checklist-illinois", "assisted-living-move-in-specials-illinois",
+  "who-qualifies-for-assisted-living-illinois", "memory-care-evanston",
+  "illinois-memory-care-assisted-living"];
 SLUGS.forEach((s) => {
   const n = (page[s].match(/href="\/assisted-living-evanston\/"/g) || []).length;
-  check("local assisted living link: " + s, n === (LOCAL_AL.includes(s) ? 1 : 0), n + " links");
+  check("local assisted living link: " + s,
+    n === (LOCAL_AL.includes(s) ? 1 : 0) + (LOCAL_AL_CLOSING.includes(s) ? 1 : 0), n + " links");
 });
 check("guides index links every guide",
   SLUGS.every((s) => indexPage.indexOf("/guides/" + s + "/") !== -1));
