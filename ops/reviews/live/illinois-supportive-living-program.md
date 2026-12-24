@@ -234,3 +234,15 @@ Reader: independent agent (reader3), 2026-12-16
 Corrections verified
 Reader: agent in cse_014eaiSbwiTLukVBwsRgmG5H
 Corrections verified: 16 Dec 2026, agent in cse_014eaiSbwiTLukVBwsRgmG5H (4947e8c)
+
+## Reader check 2026-12-24
+
+Commit 7882b71 (branch claude/medicaid-rides-prior-approval) changed one sentence on this page and added one source (HFS Handbook for Providers of Transportation Services, March 2024, ch. 207). quotecheck: 18 quotations, 18 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 15 cited pages, 0 unreadable. The new sentence quotes nothing. I fetched the handbook PDF myself (HTTP 200) and read ch. 207 and sections 200 to 202.
+
+- Sentence: "HFS's handbook for transportation providers adds that a fee-for-service trip needs Transdev's prior authorization (PA) first, and that your parent, someone they name to speak for them, the ride company or the medical office can ask for it; our guide to rides for a parent who no longer drives sets out how far ahead to ask." Source, heading "207 Authorization for Non-Emergency Transportation": "PA is required for NEMT services to and from a source of medical care covered by the Department's Medical Programs." Heading "207.1 Prior Authorization for Non-Emergency Medical Transportation": "To request a PA, a customer or their designated representative, transportation provider, or medical provider should contact Transdev." Handbook introduction: "Charges for covered non-emergency services provided to customers enrolled in a HealthChoice Illinois managed care organization (MCO) must be billed to the MCO." Same scope: Illinois Medicaid fee-for-service (non-MCO) customers, non-emergency rides to medical care. The sentence sits right after the guide's fee-for-service and Transdev instructions, and managed care members are already sent to their plan. The four people who can ask match the source's list. The only trips the source exempts from PA are ground-ambulance hospital-to-hospital transfers to a higher level of care, which families do not book, so no qualifier is needed. The link /guides/senior-transportation-evanston/ resolves on main (live URL 200, file on origin/main). The "how far ahead" content (the quotation "Requests for PAs must be made at least seven (7) business days prior to the date the transportation service is needed.") is added to that guide in this same commit and is not on main yet, so the two pages must merge together. The new source is listed in Sources and its link is live. No figure is added, so the fine-print reading-date line needs no change.
+
+Quotations checked: 18. Claims scope-checked: 1. Scope defects: 0. Corrections required: 0.
+Reader: independent agent, 2026-12-24
+Corrections verified
+
+Reader: agent in cse_014eaiSaf26GXTnB7VsfGHoi

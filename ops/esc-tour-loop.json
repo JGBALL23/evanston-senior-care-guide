@@ -510,21 +510,6 @@
    "found_utc": "2026-12-24T15:56Z"
   },
   {
-   "id": "ACQ-1599",
-   "task": "Verify the corrections to senior-transportation-evanston (and the same step on the dialysis and Supportive Living guides), commit 7882b71 on claude/medicaid-rides-prior-approval",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify-live:senior-transportation-evanston:7882b71",
-   "priority": 1,
-   "evidence": "commit 7882b71 on claude/medicaid-rides-prior-approval (ACQ-1597)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-24T16:04Z"
-  },
-  {
    "id": "ACQ-1600",
    "task": "EVANSTON WHO-TO-CALL: ADD RIDES. The Evanston who-to-call page (live, reviewed 2026-12-15) has ten sections and none on getting a parent to the doctor or the shops; no town page links the live guide /guides/senior-transportation-evanston/ (built HTML of all 16 who-to-call pages on main dff9dff, grep 24 Dec). Add one short section 'Your parent has stopped driving' naming the four routes the transportation guide covers (Pace ADA paratransit via NITA certification, Medicaid rides through the plan or Transdev, Access Evanston taxi coupons or debit card, reduced and free fares), each sentence sourced to a page the transportation guide already cites, and a link to that guide. One review PR against main, reader-verified.",
    "workstream": "build",
@@ -542,6 +527,36 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-24T16:07Z"
+  },
+  {
+   "id": "ACQ-1601",
+   "task": "Verify the corrections to senior-transportation-evanston and parent-on-dialysis-assisted-living-or-nursing-home-illinois (commit 43cb5d7, PR #482)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:senior-transportation-evanston:43cb5d7",
+   "priority": 1,
+   "evidence": "commit 43cb5d7 on claude/medicaid-rides-prior-approval",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-24T16:09Z"
+  },
+  {
+   "id": "ACQ-1602",
+   "task": "Verify the rides section added to evanston-who-to-call (commit 5c44f61 on claude/evanston-who-to-call-rides)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:evanston-who-to-call:5c44f61",
+   "priority": 1,
+   "evidence": "commit 5c44f61 on claude/evanston-who-to-call-rides (ACQ-1600)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-24T16:09Z"
   }
  ],
  "completed": [
@@ -41921,6 +41936,27 @@
     "ref": "ops/proposals/followup-new-trier-township-2026-12-28.md (growth.json fu-1228t01)"
    },
    "done_utc": "2026-12-24T16:06Z"
+  },
+  {
+   "id": "ACQ-1599",
+   "task": "Verify the corrections to senior-transportation-evanston (and the same step on the dialysis and Supportive Living guides), commit 7882b71 on claude/medicaid-rides-prior-approval",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:senior-transportation-evanston:7882b71",
+   "priority": 1,
+   "evidence": "commit 7882b71 on claude/medicaid-rides-prior-approval (ACQ-1597)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-24T16:04Z",
+   "result": "Reader check of 7882b71 by three fresh agents: illinois-supportive-living-program Corrections verified (1 claim, 0 defects); senior-transportation-evanston Corrections verified (5 quotations, 13 claims, 0 defects) with 4 recommended additions; parent-on-dialysis Reopened: the phone line stood beside the standing approval, but handbook 207.2.2 says standing PA requests are not accepted by telephone (scope defect), plus 2 additions. All findings applied together in 43cb5d7 on the same branch (PR #482), the same paragraph on both pages; its check is a new task.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/ (three packets), PR #482"
+   },
+   "done_utc": "2026-12-24T16:09Z"
   }
  ],
  "blocked": [],
@@ -41931,7 +41967,7 @@
   "picked": "ACQ-1588 done, ACQ-1596 done",
   "why": "Worked: 4 congregation emails stocked; PR #481 (local next step, 9 page-one guides); PJ03/PJ06/PJ22 steps; lab look; stopped: no-worthwhile-work; resume: 16:35Z lens"
  },
- "last_verified_action": "ACQ-1598 done 2026-12-24T16:06Z: Follow-up fu-1228t01 prepared for the operator in the thread of em-1217t01 (not before 28 Dec 14:30Z): says the guide's Wilmette page (live) and Winnetka page …",
+ "last_verified_action": "ACQ-1599 done 2026-12-24T16:09Z: Reader check of 7882b71 by three fresh agents: illinois-supportive-living-program Corrections verified (1 claim, 0 defects); senior-transportation-evanston Cor…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43017,21 +43053,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaf26GXTnB7VsfGHoi",
-   "utc": "2026-12-24T16:07Z",
+   "utc": "2026-12-24T16:09Z",
    "since_utc": "2026-12-24T15:57Z",
    "stock_ready_start": 35,
    "current": {
-    "what": "ACQ-1599",
-    "since_utc": "2026-12-24T16:04Z"
+    "what": "ACQ-1600",
+    "since_utc": "2026-12-24T16:07Z"
    },
    "deliverables": [
-    "email_draft:ops/proposals/followup-new-trier-township-2026-12-28.md (growth.json fu-1228t01)"
+    "email_draft:ops/proposals/followup-new-trier-township-2026-12-28.md (growth.json fu-1228t01)",
+    "verification:ops/reviews/live/ (three packets), PR #482"
    ],
    "time_s": {
-    "tasks": 549,
+    "tasks": 671,
     "planning": 93
    },
-   "mark_utc": "2026-12-24T16:07:42Z"
+   "mark_utc": "2026-12-24T16:09:44Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
