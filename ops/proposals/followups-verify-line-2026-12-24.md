@@ -64,7 +64,7 @@ P.S. If you would rather I not write again, reply no.
 ## fu-1229w01: Winnetka-Northfield Public Library District, Home Delivery (thread of em-1216L02)
 
 - Send to: reply in the thread of em-1216L02 (sent 17 Dec 2026 to the address printed on https://www.wnpld.org/home-delivery; no answer recorded)
-- SEND ONLY WHEN the town-service-lines PR (ACQ-1617) is merged and /guides/winnetka-who-to-call/ shows the "Library books at home" paragraph live. Not before Tue 29 Dec 2026 14:30 UTC. If it is not live by 8 Jan, hold.
+- SEND ONLY WHEN PR #487 is merged and /guides/winnetka-who-to-call/ shows the "Library books at home" paragraph live. Not before Tue 29 Dec 2026 14:30 UTC. If it is not live by 8 Jan, hold.
 - Page: /guides/winnetka-who-to-call/
 - Source (24 Dec 2026, curl, HTTP 200): https://www.wnpld.org/home-delivery : "Home delivery of library materials is available to all Winnetka-Northfield Public Library District cardholders in good standing, with priority given to individuals who are unable to visit the library for any reason." and "Items are delivered weekly depending on staff availability." (both FOUND by the quotation checker)
 - Prepared by the ESCG worker, session cse_014eaiScE4hrUeb8wF9prcnf (ACQ-1617). disclosure_check PASS; similarity_guard with fu-1228c01 and fu-1229m01: none held.

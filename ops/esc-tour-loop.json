@@ -495,21 +495,6 @@
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
   },
   {
-   "id": "ACQ-1617",
-   "task": "LOCAL SERVICE LINES: THE SUPPLY FOR THE CHECK. The owner, 24 Dec 2026: 'Identify additional organizations whose information genuinely benefits our readers. Never manufacture a verification request or imply an endorsement.' Read ops/strategy/lessons/2026-12-24-verification-led-acquisition.md first (sections 3 and 5) and run python3 -I ops/operator/verify_funnel.py: a check of one line is answered 46 times in 100, an offer 4, an open question 6, and the check's supply is the organisations our live pages name. Grow that supply only by lines that help the page's reader. (1) For each live town page: the town's own services for an older resident or the family, one sentence each from the organisation's own page read that day (the library's home delivery, the senior centre's or park district's programmes and rides, the village or township social worker, well-being checks and lock boxes, meals, benefits and Medicare counselling, equipment loans, tax help from January to April), where a family in that town is helped by knowing it. Start with the offices among the 165 that had one email and never answered (ops/tools/followup_pool.py): their one follow-up can then be a check of their own line. (2) Evanston-area pages by need where two or more local services exist and no page of ours names them; a new page only where it passes the routine's usefulness test. (3) The helpers at the moment of choosing (hospital and rehabilitation social work, skilled nursing social services, care coordination units, parish nurses), named where the reader needs them. For every organisation newly named, on the day its line is live: one check email that passes the five tests of the lesson file, or, where it prints no role mailbox, a form message for the operator (test X18). The reader test comes first: no organisation is named in order to write to it, and a service for another town's residents is not listed on a page for this one. Senior living communities are not part of this.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "supervisor",
-   "key": "local-service-lines-20261224",
-   "priority": 1,
-   "evidence": "python3 -I ops/operator/verify_funnel.py, 24 Dec 2026: checks 18 of 39 answered, offers 7 of 183, open questions 8 of 129; 11 of 18 check answers improved a page. ops/research/who-to-call-pool-2026-12-21.md: the live town pages link 1 to 8 organisations each and all had been written to. Ledger EMAIL-VERIFY-LINE (24 Dec): 165 organisations had one email and never answered; 9 are named on a live page. Search Console links report, 24 Dec: 0 outside links.",
-   "expected_tour_acquisition_value": "Each line makes a town page more useful to the family reading it; each organisation named is a conversation that is answered about half the time, with the people a family in that town calls first; those are the pages and desks where a family choosing care can meet the guide, and the links Google does not yet count.",
-   "executor": "worker (pull requests under the routine; the supervising session merges and sends)",
-   "done_when": "A first package carries service lines on town pages, each reader-verified, and every organisation they newly name has its check or form item in ops/growth.json for the first sending day after the line is live; the ledger entry EMAIL-VERIFY-LINE says how many organisations the batch added and what holds the next one.",
-   "status": "ready",
-   "found_utc": "2026-12-24T20:07Z"
-  },
-  {
    "id": "ACQ-1618",
    "task": "THE ANSWERERS BY WHAT THEY KEEP, AND THE ACCURACY AUDIT. The owner, 24 Dec 2026: 'Review previous successful conversations for appropriate opportunities to advance the relationship within existing communication safeguards.' 'Test different approaches, measure the entire journey from first contact to qualified visitor and inquiry.' Read ops/strategy/lessons/2026-12-24-verification-led-acquisition.md (sections 4 and 6). (1) THE TABLE: extend ops/operator/verify_funnel.py with --by-organisation and write ops/operator/answerers.md from it (organisations only, never a person's name): for each organisation that answered and is not closed (42 on 24 Dec), the first email's kind and day, hours to the answer, what the answer did to a page and whether the organisation was told, what it keeps for the families it meets (a resource page with its address, a directory process, a newsletter, a desk, nothing), the prepared next step and its day, what placement_watch shows, visits on its tag. Add every keeper page to ops/research/placement_watch.json. Where the prepared step does not fit what the organisation keeps, write the one that does. Order the nfa items so that programme offices (State and City desks that keep no page for families) go last, after the first answers are read: a no from an office that checks our lines closes it for good. (2) THE ACCURACY AUDIT (test X17, ledger KEEPER-ACCURACY-NOTE): read each keeper page against the primary sources our pages already cite, the answerers' pages first, then offices with one unanswered email, then keepers never written to. List every number, hours, programme name or link on it that its primary source no longer supports, with both readings and the date (ops/research). For each page with a finding, ONE note for the operator: what their page says, what the source says today with its address, nothing asked; the town's sheet named as something they may adapt or link without asking; the default line. No note where nothing is wrong; none to an office that has had its one follow-up and never answered; a page that refuses readers is not read around (ops/operator/walled-sites.md).",
    "workstream": "partnerships",
@@ -523,21 +508,6 @@
    "done_when": "ops/operator/answerers.md holds every open answerer with what it keeps and its next step; the audit's findings stand in ops/research with both readings each; each finding has a ready note in ops/growth.json or a reason why not; ledger KEEPER-ACCURACY-NOTE carries pages read and pages with a finding.",
    "status": "ready",
    "found_utc": "2026-12-24T20:08Z"
-  },
-  {
-   "id": "ACQ-1623",
-   "task": "Verify the corrections to winnetka-who-to-call at commit d86afd8 on claude/town-service-lines-20261224 (footer read date; two additions)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:winnetka-who-to-call:d86afd8",
-   "priority": 1,
-   "evidence": "commit d86afd8b3ab8126b6d38196c2ff8c1b26df4b5ea",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent in this session)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-24T20:36Z"
   }
  ],
  "completed": [
@@ -42485,6 +42455,50 @@
     "ref": "ops/reviews/live/winnetka-who-to-call.md"
    },
    "done_utc": "2026-12-24T20:36Z"
+  },
+  {
+   "id": "ACQ-1623",
+   "task": "Verify the corrections to winnetka-who-to-call at commit d86afd8 on claude/town-service-lines-20261224 (footer read date; two additions)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:winnetka-who-to-call:d86afd8",
+   "priority": 1,
+   "evidence": "commit d86afd8b3ab8126b6d38196c2ff8c1b26df4b5ea",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent in this session)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-24T20:36Z",
+   "result": "Fresh reader re-checked d86afd8: footer now names the 24 Dec read of the library page; the card-number and staff-contact additions are in scope and word-perfect; quotecheck 35/35. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/winnetka-who-to-call.md"
+   },
+   "done_utc": "2026-12-24T20:38Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1617",
+   "task": "LOCAL SERVICE LINES: THE SUPPLY FOR THE CHECK. The owner, 24 Dec 2026: 'Identify additional organizations whose information genuinely benefits our readers. Never manufacture a verification request or imply an endorsement.' Read ops/strategy/lessons/2026-12-24-verification-led-acquisition.md first (sections 3 and 5) and run python3 -I ops/operator/verify_funnel.py: a check of one line is answered 46 times in 100, an offer 4, an open question 6, and the check's supply is the organisations our live pages name. Grow that supply only by lines that help the page's reader. (1) For each live town page: the town's own services for an older resident or the family, one sentence each from the organisation's own page read that day (the library's home delivery, the senior centre's or park district's programmes and rides, the village or township social worker, well-being checks and lock boxes, meals, benefits and Medicare counselling, equipment loans, tax help from January to April), where a family in that town is helped by knowing it. Start with the offices among the 165 that had one email and never answered (ops/tools/followup_pool.py): their one follow-up can then be a check of their own line. (2) Evanston-area pages by need where two or more local services exist and no page of ours names them; a new page only where it passes the routine's usefulness test. (3) The helpers at the moment of choosing (hospital and rehabilitation social work, skilled nursing social services, care coordination units, parish nurses), named where the reader needs them. For every organisation newly named, on the day its line is live: one check email that passes the five tests of the lesson file, or, where it prints no role mailbox, a form message for the operator (test X18). The reader test comes first: no organisation is named in order to write to it, and a service for another town's residents is not listed on a page for this one. Senior living communities are not part of this.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "supervisor",
+   "key": "local-service-lines-20261224",
+   "priority": 1,
+   "evidence": "python3 -I ops/operator/verify_funnel.py, 24 Dec 2026: checks 18 of 39 answered, offers 7 of 183, open questions 8 of 129; 11 of 18 check answers improved a page. ops/research/who-to-call-pool-2026-12-21.md: the live town pages link 1 to 8 organisations each and all had been written to. Ledger EMAIL-VERIFY-LINE (24 Dec): 165 organisations had one email and never answered; 9 are named on a live page. Search Console links report, 24 Dec: 0 outside links.",
+   "expected_tour_acquisition_value": "Each line makes a town page more useful to the family reading it; each organisation named is a conversation that is answered about half the time, with the people a family in that town calls first; those are the pages and desks where a family choosing care can meet the guide, and the links Google does not yet count.",
+   "executor": "worker (pull requests under the routine; the supervising session merges and sends)",
+   "done_when": "A first package carries service lines on town pages, each reader-verified, and every organisation they newly name has its check or form item in ops/growth.json for the first sending day after the line is live; the ledger entry EMAIL-VERIFY-LINE says how many organisations the batch added and what holds the next one.",
+   "status": "done",
+   "found_utc": "2026-12-24T20:07Z",
+   "result": "PR #487 (review only): one service line on the Winnetka town page, the Winnetka-Northfield Public Library District's home delivery, quoted from its own page read 24 Dec; wnpld.org added to the source gate under Tests changed; reader-verified (ACQ-1622 reopened the footer date, corrected d86afd8, verified ACQ-1623). Its check fu-1229w01 (one follow-up in the thread of em-1216L02, an office in the unanswered pool) is in ops/growth.json, held until #487 is live; disclosure_check PASS, similarity_guard clean. Finding: on the other 14 town pages the services on already-allowed hosts are already named; the remaining gaps sit behind bot walls (Glenview Park District East Wing, Deerfield library) or need new hosts. The batch added 1 organisation; the next supply is pages by need and the helpers at the moment of choosing (ledger EMAIL-VERIFY-LINE next_step).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #487; ops/growth.json fu-1229w01"
+   },
+   "lesson": "The town pages already name what allowed hosts offer; growing the check's supply now means adding a local-government host per line (named under Tests changed) or writing pages by need.",
+   "done_utc": "2026-12-24T20:38Z"
   }
  ],
  "blocked": [],
@@ -42495,7 +42509,7 @@
   "picked": "none",
   "why": "Worked: technical and conversion planned +0 (clean live crawl, main checks pass); stopped: no-worthwhile-work; resume: owner line D/MODEL or the Search Console read ending after 27 Dec"
  },
- "last_verified_action": "ACQ-1622 done 2026-12-24T20:36Z: Reader agent checked 5fdd428 (Winnetka library home delivery paragraph): both quotations FOUND and in scope, phone and sign-up match the library's page; reopen…",
+ "last_verified_action": "ACQ-1617 done 2026-12-24T20:38Z: PR #487 (review only): one service line on the Winnetka town page, the Winnetka-Northfield Public Library District's home delivery, quoted from its own page re…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43581,25 +43595,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScE4hrUeb8wF9prcnf",
-   "utc": "2026-12-24T20:37Z",
+   "utc": "2026-12-24T20:38Z",
    "since_utc": "2026-12-24T20:12Z",
    "stock_ready_start": 38,
    "deliverables": [
     "verification:ops/reviews/live/illinois-medicaid-pending-nursing-home.md; ops/reviews/live/illinois-medicaid-prepaid-fun…",
     "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md",
     "pr:PR #486",
-    "verification:ops/reviews/live/winnetka-who-to-call.md"
+    "verification:ops/reviews/live/winnetka-who-to-call.md",
+    "verification:ops/reviews/live/winnetka-who-to-call.md",
+    "pr:PR #487; ops/growth.json fu-1229w01"
    ],
    "time_s": {
-    "tasks": 1454,
+    "tasks": 1506,
     "monitor": 101
    },
-   "mark_utc": "2026-12-24T20:37:55Z",
-   "productive_min": 3,
-   "current": {
-    "what": "ACQ-1623",
-    "since_utc": "2026-12-24T20:36Z"
-   }
+   "mark_utc": "2026-12-24T20:38:47Z",
+   "productive_min": 5
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
@@ -55379,9 +55391,10 @@
     "open_prs": [
      482,
      483,
-     486
+     486,
+     487
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T18:58Z",
     "last_plan_result": "Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry for licensed agencies: +1 build. Other non-local queries (advance directive, POA, Medicare and assisted living, look-back penalty, dental, …",
