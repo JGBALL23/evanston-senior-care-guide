@@ -12086,7 +12086,7 @@ GUIDES = [
                    "<a href=\"/downloads/evanston-who-to-call.pdf\">one-page "
                    "printable sheet</a>."),
         "sources": srcs("idph_ccr", "idph_ccr_form", "progresscil_home", "progresscil_services", "progresscil_faq",
-                        "evanston_senior_services", "evanston_senior_resources",
+                        "evanston_senior_services", "evanston_senior_resources", "evanston_access", "nita_accessible_transit", "nita_fares", "hfs_nemt",
                         "levy_center", "idoa_helpline", "idoa_ccp",
                         "idoa_aps_program", "idoa_abuse_reporting",
                         "evanston_ombudsman", "evanston_dementia",
@@ -12250,6 +12250,23 @@ GUIDES = [
                 "the snow shoveling program as a way of circumventing City "
                 "requirements regarding snow removal on rental "
                 "properties.&rdquo;</p>"
+            ]),
+            # 24 Dec 2026 (ESCG worker ACQ-1600): rides, with the link to the live transportation guide; no figure added.
+            ("Your parent has stopped driving", [
+                "<p>Getting to the doctor and the shops has its own programs, each "
+                "with its own rules. Pace runs ADA paratransit for riders the "
+                "Northern Illinois Transit Authority (NITA) has certified. A parent "
+                "on Illinois Medicaid gets rides to medical appointments through "
+                "the managed care plan, or, if not in a plan, from the providers "
+                "on the list the State&rsquo;s vendor, Transdev, gives out. The "
+                "City&rsquo;s Access Evanston program includes a Subsidized "
+                "Transportation Program; the City&rsquo;s page says: &ldquo;The "
+                "Access Evanston Program is available to individuals residing in "
+                "zip codes 60201 and 60202.&rdquo; NITA also gives reduced and "
+                "free fares to some older riders. "
+                '<a href="/guides/senior-transportation-evanston/">Rides for a '
+                "parent who no longer drives in Evanston</a> sets out who "
+                "qualifies for each, what it costs and whom to call.</p>",
             ]),
             ("Help for you, the caregiver", [
                 "<p>The Illinois Department on Aging says there is a Caregiver "
