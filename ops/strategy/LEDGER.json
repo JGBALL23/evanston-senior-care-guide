@@ -135,14 +135,14 @@
    "unexplored": "From answer to placement (entry ANSWER-TO-PLACEMENT).",
    "sources": "ops/GROWTH-LOOP.md assumptions 7 and 9; planner/projects PJ12; ops/research/placement_watch.py",
    "first_utc": "2026-12-18T00:00Z",
-   "updated_utc": "2026-12-24T16:11Z",
-   "updated_by": "cse_014eaiSaf26GXTnB7VsfGHoi",
+   "updated_utc": "2026-12-24T17:27Z",
+   "updated_by": "cse_014eaiSaX5778zpeDRK667vo",
    "volume": {
     "attempt": "One first email asking an organisation to check one line about its own service on a live page (one operator slot; the worker drafts it).",
-    "now": "24 Dec, 16:1xZ (cse_014eaiSaf26GXTnB7VsfGHoi): the State agency's transportation office answered em-1223v01 the same day it was read: our line holds, and it named a missing step (prior authorization for fee-for-service rides). Applied from the agency's own handbook in PR #482 (three guides, reader-checked; one sentence reopened and fixed). An answer that improves a page is a yield of this play even without a listing. The New Trier Township follow-up fu-1228t01 (28 Dec) asks about its Dial-a-Ride, using the RTA 2026 travel guide (readable) as the specific line. Earlier: 24 Dec, 12:1xZ (cse_014eaiScj9CBPhYxwBZkbBuf): package #473 went live 23 Dec 15:31Z. Its one new page, /guides/winnetka-who-to-call/, answers 200 and links three outside domains. villageofwinnetka.org already has its verify reply em-1224w07, dated today; its condition (page live) is met. nssc.org was contacted earlier. ilaging.illinois.gov is a state agency, already in the record. The other #473 pages are corrections to pages that were already live and add no new organisation. Pool (1) from #473 is 0. Highland Park's page answers 200 today, so em-1228v01's condition is met. Earlier: 23 Dec 01:0xZ, pool (1) from #467 was also 0.",
+    "now": "24 Dec, 17:2xZ (cse_014eaiSaX5778zpeDRK667vo): POOL (2) COUNTED. ops/tools/followup_pool.py over main dff9dff (144 built guides): 165 organisations with one completed email, unanswered, 5-45 days old, no follow-up. Named on a live page: 8 by name, 1 more by mail domain; counting an automatic receipt as no answer adds CJE SeniorLife. Of these 9, 7 already had a verify-our-line first email and have nothing new to bring today; 2 follow-ups written: fu-1228c01 (CJE, Care Collective line, Mon 28 Dec) and fu-1229m01 (Metropolitan Family Services, sent only after PR #485 is live). Checking the second line found it wrong: the hoarding guide gave the Evanston APS line's hours as 8:30-5; the provider's own page says 9-5 for Evanston and Niles Township and limits reports to adults 60+ and adults 18-59 with a disability: corrected in PR #485 (reader-verified).",
     "result": "19 of 41 answered (about 4 in 10); 2 public pages list the guide; about 10 visits from other sites in all.",
     "ceiling": {
-     "what": "Organisations named on a live or drafted page. Two pools. (1) Those not yet written to: each page links 1 to 8, mostly shared between towns, so new ones come only from a page for a new town or a guide naming a new local service. (2) Since 22 Dec 2026, those that got a first email in another frame and have not answered, declined or opted out and have had no follow-up: the owner allowed one relevant follow-up (owner_decisions 2026-12-22T21:34Z), and the question about our own line that names them is the frame people have answered most (15 of 35). The size of pool (2) has not been counted yet.",
+     "what": "Pool (1): organisations named on a page not yet written to (new only from a new town page or a guide naming a new local service). Pool (2), counted 24 Dec 2026: about 9 of the 165 unanswered single-email organisations are named on a live page; it grows only when a new or changed live page names one of the other 156.",
      "held_by": "evidence"
     },
     "ten_times": "Not reachable from the pages' named organisations (pool 0 on 21 Dec). The organisations screened out for having no role mailbox are the untouched pool: hospitals and rehabilitation centres, skilled nursing social services, parishes with a care ministry. Their number is unknown until they are screened again.",
@@ -150,15 +150,8 @@
     "scale_when": "At least 1 in 10 answers becomes a public listing or link.",
     "stop_when": "The next 20 answers bring no listing or link.",
     "risks": "An organisation asked twice; a line about its service that is wrong on our page when it reads it.",
-    "updated_utc": "2026-12-24T16:11Z",
+    "updated_utc": "2026-12-24T17:27Z",
     "changes": [
-     {
-      "utc": "2026-12-22T12:40Z",
-      "by": "cse_014eaiSbV74MPG5gqFbhNpmJ",
-      "keys": [
-       "next_step"
-      ]
-     },
      {
       "utc": "2026-12-22T12:47Z",
       "by": "cse_014eaiSbV74MPG5gqFbhNpmJ",
@@ -213,10 +206,20 @@
       "keys": [
        "now"
       ]
+     },
+     {
+      "utc": "2026-12-24T17:27Z",
+      "by": "cse_014eaiSaX5778zpeDRK667vo",
+      "keys": [
+       "ceiling",
+       "next_step",
+       "now",
+       "who"
+      ]
      }
     ],
-    "next_step": "Operator: send em-1224w07 today and em-1228v01, fu-1228n01 and fu-1228s01 on 28 Dec. Worker: when the next town page or a guide naming a new local service goes live, pool-check its outside domains the same way.",
-    "who": "operator"
+    "next_step": "Worker: when a package makes a page live that names an organisation (pool 1 or pool 2), write its verify email or its one follow-up, dated for the weekday after; rerun ops/tools/followup_pool.py --pages over the built guides (count an automatic receipt as no answer).",
+    "who": "worker"
    }
   },
   {
