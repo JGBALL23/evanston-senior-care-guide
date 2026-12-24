@@ -525,19 +525,19 @@
    "found_utc": "2026-12-24T20:08Z"
   },
   {
-   "id": "ACQ-1622",
-   "task": "Verify the addition to winnetka-who-to-call at commit 5fdd428 on claude/town-service-lines-20261224 (library home delivery paragraph)",
+   "id": "ACQ-1623",
+   "task": "Verify the corrections to winnetka-who-to-call at commit d86afd8 on claude/town-service-lines-20261224 (footer read date; two additions)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:winnetka-who-to-call:5fdd428",
+   "key": "verify-live:winnetka-who-to-call:d86afd8",
    "priority": 1,
-   "evidence": "commit 5fdd42863a82cc62062cdff8bd2ceed0406cca56 (ACQ-1617)",
+   "evidence": "commit d86afd8b3ab8126b6d38196c2ff8c1b26df4b5ea",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (independent reader agent in this session)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-24T20:33Z"
+   "found_utc": "2026-12-24T20:36Z"
   }
  ],
  "completed": [
@@ -42461,6 +42461,30 @@
    },
    "lesson": "The citation script writes .ilga-bundle.pem at the repository root while it runs; commit only named files (never git add -A) in a site clone while a check is running.",
    "done_utc": "2026-12-24T20:27Z"
+  },
+  {
+   "id": "ACQ-1622",
+   "task": "Verify the addition to winnetka-who-to-call at commit 5fdd428 on claude/town-service-lines-20261224 (library home delivery paragraph)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:winnetka-who-to-call:5fdd428",
+   "priority": 1,
+   "evidence": "commit 5fdd42863a82cc62062cdff8bd2ceed0406cca56 (ACQ-1617)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent in this session)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-24T20:33Z",
+   "result": "Reader agent checked 5fdd428 (Winnetka library home delivery paragraph): both quotations FOUND and in scope, phone and sign-up match the library's page; reopened on one point: the footer said every figure was read 22 Dec while the new paragraph was read 24 Dec. Corrected with figures_except in d86afd8, plus the two recommended additions (card number, staff contact), sent to a fresh reader (ACQ-1623).",
+   "verdicts": {
+    "winnetka-who-to-call": "publish-ready after corrections"
+   },
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/winnetka-who-to-call.md"
+   },
+   "done_utc": "2026-12-24T20:36Z"
   }
  ],
  "blocked": [],
@@ -42471,7 +42495,7 @@
   "picked": "none",
   "why": "Worked: technical and conversion planned +0 (clean live crawl, main checks pass); stopped: no-worthwhile-work; resume: owner line D/MODEL or the Search Console read ending after 27 Dec"
  },
- "last_verified_action": "ACQ-1619 done 2026-12-24T20:27Z: PR #486 (claude/short-answer-paragraphs-20261224, review only): the short answer of illinois-medicaid-prepaid-funeral is now five short paragraphs (answer, 201…",
+ "last_verified_action": "ACQ-1622 done 2026-12-24T20:36Z: Reader agent checked 5fdd428 (Winnetka library home delivery paragraph): both quotations FOUND and in scope, phone and sign-up match the library's page; reopen…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43557,26 +43581,28 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScE4hrUeb8wF9prcnf",
-   "utc": "2026-12-24T20:34Z",
+   "utc": "2026-12-24T20:37Z",
    "since_utc": "2026-12-24T20:12Z",
    "stock_ready_start": 38,
    "deliverables": [
     "verification:ops/reviews/live/illinois-medicaid-pending-nursing-home.md; ops/reviews/live/illinois-medicaid-prepaid-fun…",
     "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md",
-    "pr:PR #486"
+    "pr:PR #486",
+    "verification:ops/reviews/live/winnetka-who-to-call.md"
    ],
    "time_s": {
-    "tasks": 956
+    "tasks": 1454,
+    "monitor": 101
    },
-   "mark_utc": "2026-12-24T20:27:56Z",
+   "mark_utc": "2026-12-24T20:37:55Z",
    "productive_min": 3,
    "current": {
-    "what": "ACQ-1622",
-    "since_utc": "2026-12-24T20:33Z"
+    "what": "ACQ-1623",
+    "since_utc": "2026-12-24T20:36Z"
    }
   },
   "monitor": {
-   "last_utc": "2026-12-24T08:43Z"
+   "last_utc": "2026-12-24T20:37Z"
   },
   "sessions": [
    {
@@ -55351,7 +55377,6 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     476,
      482,
      483,
      486
@@ -55373,10 +55398,8 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     480
-    ],
-    "owner_open": 1,
+    "open_prs": [],
+    "owner_open": 0,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T01:44Z",
     "last_plan_result": "ops/reviews and drafts read 24 Dec: the one drafts page not on main (licensed-assisted-living-near-evanston-idph-list) is already in batch #384 held for owner line D; no other publish-ready packet; nothing to batch",
@@ -55419,9 +55442,6 @@
      436,
      437,
      438,
-     474,
-     475,
-     478,
      484
     ],
     "owner_open": 12,
@@ -55459,7 +55479,6 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     477,
      481
     ],
     "owner_open": 2,

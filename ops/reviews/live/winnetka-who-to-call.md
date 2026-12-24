@@ -1,0 +1,44 @@
+# winnetka-who-to-call: reader check of commit 5fdd4286 (branch claude/town-service-lines-20261224)
+
+Read in /tmp/reader-winnetka-who-to-call on 24 Dec 2026. quotecheck: 34 quotations, 34 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 13 cited pages, 0 unreadable. I also fetched https://www.wnpld.org/home-delivery myself (HTTP 200, read 24 Dec 2026).
+
+## Reader check 2026-12-24
+
+| Guide's claim (changed text) | Guide's scope | Source's scope, with heading | Result |
+|---|---|---|---|
+| "Home delivery of library materials is available to all Winnetka-Northfield Public Library District cardholders in good standing, with priority given to individuals who are unable to visit the library for any reason." | District cardholders in good standing, priority to those who cannot visit | Same words, under "Home Delivery"; FAQ "Who is eligible?" says the same | same; FOUND |
+| "Items are delivered weekly depending on staff availability." | Everyone using the service | FAQ "How often are items delivered/picked up?" | same; FOUND |
+| "To sign up, fill in the form on the library's Home Delivery page" | Anyone signing up | "Home Delivery": "To get started, please complete the form below. After submission, library staff will contact you by phone or email with next steps." | same |
+| "for questions it gives 847-386-5273" (tel:+18473865273) | General questions | "Home Delivery": "For more information, please contact Community Engagement Librarian Pim at (847) 386-5273." | same; the number and the tel link match |
+| Sources list: "Winnetka-Northfield Public Library District — Home Delivery", https://www.wnpld.org/home-delivery | n/a | The page loads (200) and is the library district's own page about its own service | same |
+| Methodology page: "the Winnetka-Northfield Public Library District for its own home delivery" | Own service only | The guide cites it only for its own service | same |
+| Footer, not reworded but now applies to the new source: "Every figure on this page was read from the source listed above on 22 December 2026." | All sources, including the new one | The commit says the library page was read 24 Dec 2026 | WRONG DATE: the footer is built from the guide's "reviewed": "2026-12-22" field, and that field was not updated |
+
+### Required correction
+1. The footer date. The new paragraph was read from wnpld.org on 24 December 2026, but the footer says every figure was read on 22 December 2026. Fix: set the guide's "reviewed" date in build-guides.py to 2026-12-24 (and recheck the other 12 sources that day), or make the footer name both dates. Source behind it: the commit message, "quoting the Winnetka-Northfield Public Library District's Home Delivery page read 24 Dec 2026".
+
+### Recommended additions (Improve; not defects)
+- The form asks for a "Library Card Number", and the applicant agrees: "I give permission for WNPLD staff to use my library card to check out materials for me." This applies to everyone who signs up. The guide could say the parent needs a district library card first.
+- "After submission, library staff will contact you by phone or email with next steps." This applies to everyone who signs up.
+- "Please note that Library of Things items are not eligible for home delivery." This applies to all home delivery.
+- The page states no cost, and the guide states none. That is consistent.
+
+Quotations checked: 2. Claims scope-checked: 7. Scope defects: 0. Corrections required: 1.
+Verdict: publish-ready after corrections (the footer read date does not cover the new 24 Dec source).
+Reopened: the footer says every figure was read on 22 December 2026, but the new library home delivery paragraph was read 24 December 2026 (the guide's "reviewed" date was not updated). The changed sentences themselves are word-perfect and in scope.
+
+Reader: agent in cse_014eaiScE4hrUeb8wF9prcnf
+Corrections applied: claude/town-service-lines-20261224 d86afd8, 2026-12-24, cse_014eaiScE4hrUeb8wF9prcnf
+
+## Reader check 2026-12-24
+
+Check of commit d86afd8 (branch claude/town-service-lines-20261224), read in /tmp/reader-winnetka-who-to-call. quotecheck: 35 quotations, 35 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 13 cited pages, 0 unreadable. I fetched https://www.wnpld.org/home-delivery myself (HTTP 200, 24 Dec 2026). The changed sentences add no link; the page's tel:+18473865273 link and the wnpld.org source link are unchanged and match the source.
+
+- "To sign up, fill in the form on the library's Home Delivery page, which asks for the cardholder's library card number" -- source, under "Home Delivery": "To get started, please complete the form below." followed by the form fields "Name ... Library Card Number ..." and "By applying for this service: I give permission for WNPLD staff to use my library card to check out materials for me." Same scope (everyone who signs up; the card is the applicant's own, as the guide says).
+- "the library says: "After submission, library staff will contact you by phone or email with next steps."" -- source, under "Home Delivery": "After submission, library staff will contact you by phone or email with next steps." FOUND word for word; same scope (everyone who submits the form).
+- "For questions it gives 847-386-5273." (reworded lead-in only) -- source, under "Home Delivery": "For more information, please contact Community Engagement Librarian Pim at (847) 386-5273." Same scope; number and tel link match.
+- Footer: "Every figure on this page was read from the source listed above on 22 December 2026, except the Winnetka-Northfield Public Library District's home delivery details and number, read from its own page on 24 December 2026." -- the library paragraph was read from wnpld.org on 24 Dec 2026 (and I read it again today, unchanged); the other sources keep the 22 Dec date. Same scope; this closes the required correction from the earlier check. The footer in _dist matches the new "figures_except" field in build-guides.py.
+- Recommended additions from the earlier check: the card number and the staff contact are now in; "Library of Things items are not eligible for home delivery" (applies to all home delivery) remains optional and not added -- not a defect.
+
+Quotations checked: 1 new (35 on page). Claims scope-checked: 4. Scope defects: 0. Corrections required: 0.
+Corrections verified
