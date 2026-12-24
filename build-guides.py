@@ -12264,9 +12264,12 @@ GUIDES = [
                 "65 with a disability, who meet its income requirements; the "
                 "City&rsquo;s page also says: &ldquo;The Access Evanston Program is "
                 "available to individuals residing in zip codes 60201 and "
-                "60202.&rdquo; NITA gives free rides to riders enrolled in the "
-                "state&rsquo;s Benefit Access Program and reduced fares to other "
-                "riders 65 and over. "
+                "60202.&rdquo; NITA gives free rides on CTA, Metra and Pace "
+                "fixed-route services to riders enrolled in the state&rsquo;s "
+                "Benefit Access Program, and reduced fares on CTA, Metra and Pace "
+                "buses and trains to other riders 65 and over; riders certified for "
+                "ADA paratransit also ride free on those fixed routes, while a "
+                "paratransit trip itself has a fare. "
                 '<a href="/guides/senior-transportation-evanston/">Rides for a '
                 "parent who no longer drives in Evanston</a> sets out who "
                 "qualifies for each, what it costs and whom to call.</p>",
