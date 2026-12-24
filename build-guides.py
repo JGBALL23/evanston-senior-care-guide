@@ -12260,10 +12260,13 @@ GUIDES = [
                 "the managed care plan, or, if not in a plan, from the providers "
                 "on the list the State&rsquo;s vendor, Transdev, gives out. The "
                 "City&rsquo;s Access Evanston program includes a Subsidized "
-                "Transportation Program; the City&rsquo;s page says: &ldquo;The "
-                "Access Evanston Program is available to individuals residing in "
-                "zip codes 60201 and 60202.&rdquo; NITA also gives reduced and "
-                "free fares to some older riders. "
+                "Transportation Program, listed for residents 65 and over, or under "
+                "65 with a disability, who meet its income requirements; the "
+                "City&rsquo;s page also says: &ldquo;The Access Evanston Program is "
+                "available to individuals residing in zip codes 60201 and "
+                "60202.&rdquo; NITA gives free rides to riders enrolled in the "
+                "state&rsquo;s Benefit Access Program and reduced fares to other "
+                "riders 65 and over. "
                 '<a href="/guides/senior-transportation-evanston/">Rides for a '
                 "parent who no longer drives in Evanston</a> sets out who "
                 "qualifies for each, what it costs and whom to call.</p>",
