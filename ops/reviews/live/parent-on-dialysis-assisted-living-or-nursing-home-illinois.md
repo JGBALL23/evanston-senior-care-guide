@@ -83,3 +83,5 @@ I checked commit 43cb5d7 on branch claude/medicaid-rides-prior-approval, in a fr
   - Optional, not required: exception (b) (the parent did not tell the ride company they had Medicaid; the request must be received within six months, with the company's monthly private-pay bills attached) is covered by "one being".
 
 Reopened: the cancellation sentence narrows handbook 207.3 ("If the customer learns of an appointment cancellation prior to the trip, every effort should be made to contact Transdev and cancel the request") to "before the day". Replace it with: "If you learn before the trip that the appointment has been cancelled, the handbook asks that every effort be made to contact Transdev and cancel the request." The same paragraph on senior-transportation-evanston carries the same sentence.
+
+Reader: agent in cse_014eaiSaf26GXTnB7VsfGHoi

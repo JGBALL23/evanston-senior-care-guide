@@ -157,3 +157,15 @@ Reader: agent (independent reader, 17 Dec 2026)
 
 Corrections verified
 Reader: agent in cse_014eaiSdSHx3sWUe2zRDcw1N
+
+## Reader check 2026-12-24
+
+Commit 8f64d5c (branch claude/complaint-page-lookup-pointer), one sentence added to the end of the "Short answer" box; build-guides.py and _dist agree. Read in a fresh clone at /tmp/reader-illinois-care-facility-complaint; no repository file changed. quotecheck, whole output read: 9 quotations, 9 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 11 cited pages, 0 unreadable. The added sentence carries no quotation, figure, date or deadline.
+
+- "If you want to look up a facility's inspection record before choosing it, see how to check an Illinois care community's inspection record." Source: the linked guide on origin/main, _dist/guides/check-illinois-inspection-records/index.html (present on main), H1 "How to check an Illinois care community's inspection record" (the link text copies it); its Short answer: "For a nursing home, Medicare Care Compare publishes inspection, staffing and quality data. ... For assisted living, ask the community to show you its most recent state survey." Same scope: the pointer is an instruction to read that guide, which covers the two settings this page's Short answer addresses (nursing homes and assisted living, Illinois), and gives each its own method; the pointer names no payer, setting or figure of its own. Note, not a defect: for assisted living the linked guide's method is to ask the community rather than a public lookup, and it does not cover supportive living facilities; the linked guide says both plainly, so the pointer does not misdirect a reader.
+
+Quotations checked: 0 in the changed sentence (9 FOUND on the page). Claims scope-checked: 1. Scope defects: 0. Corrections required: 0.
+
+Reader: agent (independent reader, 24 Dec 2026)
+
+Corrections verified

@@ -529,36 +529,6 @@
    "found_utc": "2026-12-24T16:07Z"
   },
   {
-   "id": "ACQ-1601",
-   "task": "Verify the corrections to senior-transportation-evanston and parent-on-dialysis-assisted-living-or-nursing-home-illinois (commit 43cb5d7, PR #482)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify-live:senior-transportation-evanston:43cb5d7",
-   "priority": 1,
-   "evidence": "commit 43cb5d7 on claude/medicaid-rides-prior-approval",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-24T16:09Z"
-  },
-  {
-   "id": "ACQ-1602",
-   "task": "Verify the rides section added to evanston-who-to-call (commit 5c44f61 on claude/evanston-who-to-call-rides)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify-live:evanston-who-to-call:5c44f61",
-   "priority": 1,
-   "evidence": "commit 5c44f61 on claude/evanston-who-to-call-rides (ACQ-1600)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-24T16:09Z"
-  },
-  {
    "id": "ACQ-1603",
    "task": "COMPLAINT PAGE, THE LOOKUP SEARCHER. /guides/illinois-care-facility-complaint/ draws searches for looking up a facility's complaints ('idph complaint lookup', 13 impressions, position 20.6) besides filing one; its link to /guides/check-illinois-inspection-records/ (the guide for checking a facility's record before choosing) sits only in the last section, about three quarters down. Add one sentence at the end of the answer box pointing a reader who wants to look up a facility's record to that guide. No new claim, no figure. One review PR against main, reader-verified.",
    "workstream": "search",
@@ -591,6 +561,36 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-24T16:13Z"
+  },
+  {
+   "id": "ACQ-1605",
+   "task": "Verify the corrections to senior-transportation-evanston and parent-on-dialysis-assisted-living-or-nursing-home-illinois (commit 28ba6f2, PR #482)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:senior-transportation-evanston:28ba6f2",
+   "priority": 1,
+   "evidence": "commit 28ba6f2 on claude/medicaid-rides-prior-approval",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-24T16:14Z"
+  },
+  {
+   "id": "ACQ-1606",
+   "task": "Verify the additions to evanston-who-to-call (commit dbf002a on claude/evanston-who-to-call-rides, PR #483)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:evanston-who-to-call:dbf002a",
+   "priority": 1,
+   "evidence": "commit dbf002a on claude/evanston-who-to-call-rides",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-24T16:14Z"
   }
  ],
  "completed": [
@@ -41991,6 +41991,48 @@
     "ref": "ops/reviews/live/ (three packets), PR #482"
    },
    "done_utc": "2026-12-24T16:09Z"
+  },
+  {
+   "id": "ACQ-1601",
+   "task": "Verify the corrections to senior-transportation-evanston and parent-on-dialysis-assisted-living-or-nursing-home-illinois (commit 43cb5d7, PR #482)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:senior-transportation-evanston:43cb5d7",
+   "priority": 1,
+   "evidence": "commit 43cb5d7 on claude/medicaid-rides-prior-approval",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-24T16:09Z",
+   "result": "Reader check of 43cb5d7 by two fresh agents: both reopened one sentence (cancellation 'before the day' narrowed handbook 207.3 'prior to the trip'); everything else same scope (single-trip phone line, RIN and caller authorization, standing PA not by phone, fax, PassPORT, 7 business days, 30-day rule, pending-application exception). Correction and the recommended additions (207.2.1 list, 207.3 changes by phone, 207.4.2(b)) applied together in 28ba6f2 on PR #482; its check is a new task.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/senior-transportation-evanston.md, ops/reviews/live/parent-on-dialysis-assisted-living-or-nursing-home-illinois.md"
+   },
+   "done_utc": "2026-12-24T16:14Z"
+  },
+  {
+   "id": "ACQ-1602",
+   "task": "Verify the rides section added to evanston-who-to-call (commit 5c44f61 on claude/evanston-who-to-call-rides)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:evanston-who-to-call:5c44f61",
+   "priority": 1,
+   "evidence": "commit 5c44f61 on claude/evanston-who-to-call-rides (ACQ-1600)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-24T16:09Z",
+   "result": "Reader check of 5c44f61 (Evanston who-to-call rides section): Corrections verified; 1 quotation, 7 claims, 0 scope defects; the four sources answered 200 to the reader. Its two recommended additions (Access Evanston transportation is for 65+ or under 65 with a disability who meet income requirements; NITA free rides need Benefit Access enrollment, reduced fares for other riders 65+) applied in dbf002a on PR #483; their check is a new task.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/evanston-who-to-call.md"
+   },
+   "done_utc": "2026-12-24T16:14Z"
   }
  ],
  "blocked": [],
@@ -42001,7 +42043,7 @@
   "picked": "ACQ-1588 done, ACQ-1596 done",
   "why": "Worked: 4 congregation emails stocked; PR #481 (local next step, 9 page-one guides); PJ03/PJ06/PJ22 steps; lab look; stopped: no-worthwhile-work; resume: 16:35Z lens"
  },
- "last_verified_action": "ACQ-1599 done 2026-12-24T16:09Z: Reader check of 7882b71 by three fresh agents: illinois-supportive-living-program Corrections verified (1 claim, 0 defects); senior-transportation-evanston Cor…",
+ "last_verified_action": "ACQ-1602 done 2026-12-24T16:14Z: Reader check of 5c44f61 (Evanston who-to-call rides section): Corrections verified; 1 quotation, 7 claims, 0 scope defects; the four sources answered 200 to th…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43087,7 +43129,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaf26GXTnB7VsfGHoi",
-   "utc": "2026-12-24T16:13Z",
+   "utc": "2026-12-24T16:14Z",
    "since_utc": "2026-12-24T15:57Z",
    "stock_ready_start": 35,
    "current": {
@@ -43096,13 +43138,15 @@
    },
    "deliverables": [
     "email_draft:ops/proposals/followup-new-trier-township-2026-12-28.md (growth.json fu-1228t01)",
-    "verification:ops/reviews/live/ (three packets), PR #482"
+    "verification:ops/reviews/live/ (three packets), PR #482",
+    "verification:ops/reviews/live/senior-transportation-evanston.md, ops/reviews/live/parent-on-dialysis-assisted-living-or…",
+    "verification:ops/reviews/live/evanston-who-to-call.md"
    ],
    "time_s": {
-    "tasks": 671,
+    "tasks": 814,
     "planning": 258
    },
-   "mark_utc": "2026-12-24T16:12:29Z"
+   "mark_utc": "2026-12-24T16:14:52Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
