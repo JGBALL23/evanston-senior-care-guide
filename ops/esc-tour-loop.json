@@ -493,6 +493,25 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
+  },
+  {
+   "id": "ACQ-1624",
+   "task": "Publish package: port the verified guide report-illinois-home-care-agency (drafts 348f131) to a new publish batch cut from main, run the build, the five checks and the quotation checker, and open one review pull request for the next daily package.",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish:report-illinois-home-care-agency",
+   "evidence": "ops/reviews/report-illinois-home-care-agency.md (24 Dec 2026): 'Verdict: publish-ready after corrections', 'Corrections verified 2026-12-24'; the page is on drafts 348f131 and not on main dff9dff; open publish batch #384 is held for owner line D (precedent #479 cut from main, 24 Dec).",
+   "expected_tour_acquisition_value": "Search Console read of 23 Dec shows home care agency reporting queries (22 impressions) with no live page answering them; a live page brings search visitors with a family at a care decision and links them to the Evanston pages.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "One review pull request 'Publish batch: 1 guide' against main with the page ported word for word from drafts 348f131 (except limits of main), build and checks passing, quotecheck all found; controller/package/batch and the publish lane's open_prs set.",
+   "score": 6.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-24T20:50Z"
   }
  ],
  "completed": [
@@ -43601,9 +43620,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeT19A2rAvWQeUwmo2",
-   "utc": "2026-12-24T20:49Z",
+   "utc": "2026-12-24T20:50Z",
    "since_utc": "2026-12-24T20:49Z",
-   "stock_ready_start": 34
+   "stock_ready_start": 34,
+   "time_s": {
+    "planning": 97
+   },
+   "mark_utc": "2026-12-24T20:50:37Z",
+   "current": {
+    "what": "ACQ-1624",
+    "since_utc": "2026-12-24T20:50Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
@@ -55393,11 +55420,11 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-24T01:44Z",
-    "last_plan_result": "ops/reviews and drafts read 24 Dec: the one drafts page not on main (licensed-assisted-living-near-evanston-idph-list) is already in batch #384 held for owner line D; no other publish-ready packet; nothing to batch",
+    "last_planned_utc": "2026-12-24T20:50Z",
+    "last_plan_result": "24 Dec 21:0xZ: ops/reviews read against drafts and main: report-illinois-home-care-agency (drafts 348f131) carries publish-ready after corrections and Corrections verified, not on main dff9dff, not in an open batch; +1 publish task (new batch from main, #384 held for line D). No other qualifying pa…",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request",
-    "last_plan_run": "cse_014eaiSbSW3JqD7BKWTcB3fP"
+    "last_plan_run": "cse_014eaiSeT19A2rAvWQeUwmo2"
    },
    {
     "id": "demand",
@@ -55971,6 +55998,7 @@
    }
   ],
   "log": [
+   "2026-12-24T20:50Z publish +1: 24 Dec 21:0xZ: ops/reviews read against drafts and main: report-illinois-home-care-agency (drafts 348f131) carries publish-ready after corrections and Correcti…",
    "2026-12-24T19:44Z conversion +0: 24 Dec 19:5xZ: outcomes 28d: 85 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries; below the owner's 25-view review point, so no step is …",
    "2026-12-24T19:44Z technical +0: 24 Dec 19:5xZ: live sitemap 147 URLs all 200; 166 internal links/assets all 200 (sourcing/ outside the sitemap by design, as found 23 Dec); main dff9dff (packa…",
    "2026-12-24T19:06Z demand +0: Search Console read of 23 Dec (non-local queries with impressions) checked against guide slugs on drafts and main and DEMAND.md: home care agency reporting bui…",
@@ -56009,8 +56037,7 @@
    "2026-12-23T20:20Z demand +0: 23 Dec 20:2xZ: every query of 3+ impressions in the 23 Dec read checked against guide slugs on main and drafts and DEMAND.md: memory care accepting Medicaid (p…",
    "2026-12-23T20:20Z search +0: 23 Dec 20:2xZ, new Make read 18:56Z (23 Nov-20 Dec, page rows): high-impression pages with few clicks checked against their live titles and descriptions: does-…",
    "2026-12-23T20:18Z distribution +0: 23 Dec 20:3xZ: the only new local asset since the last pass is the Winnetka who-to-call page (live 15:32Z), which already has its operator handoffs (email_draf…",
-   "2026-12-23T20:18Z partnerships +1: 23 Dec 20:3xZ: read today's 5 person replies (monitor). One needs a reply: faith-community outreach lead answered the families question (advocacy with staff, v…",
-   "2026-12-23T19:30Z build +0: 23 Dec 19:4xZ: the read the 18:28Z plan waited for is on file. 16 town pages are on main (incl. Highland Park, Lake Forest, Des Plaines, Park Ridge, Niles, Dee…"
+   "2026-12-23T20:18Z partnerships +1: 23 Dec 20:3xZ: read today's 5 person replies (monitor). One needs a reply: faith-community outreach lead answered the families question (advocacy with staff, v…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
