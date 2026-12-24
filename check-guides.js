@@ -215,6 +215,11 @@ const PRIMARY_HOSTS = [
   // rules (its ADA Paratransit Customer Guide). Named under Tests changed in
   // the review pull request.
   "pacebus.com",          // Pace's own services, their own text only
+  // wnpld.org added 2026-12-24 by the ESCG worker (ACQ-1617) under the
+  // owner's source rule of 15 Dec 2026: the Winnetka-Northfield Public Library
+  // District, a unit of local government, cited on its own site for its own
+  // home delivery service. Named under Tests changed in the review pull request.
+  "wnpld.org",            // Winnetka-Northfield library, its own services only
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
@@ -2546,6 +2551,8 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "oig.hhs.gov": "HHS Office of Inspector General",
     // 23 Dec 2026 (ESCG worker ACQ-1574): pacebus.com joined PRIMARY_HOSTS.
     "pacebus.com": "Pace Suburban Bus",
+    // 24 Dec 2026 (ESCG worker ACQ-1617): wnpld.org joined PRIMARY_HOSTS.
+    "wnpld.org": "Winnetka-Northfield Public Library District",
   };
   const unnamed = PRIMARY_HOSTS.filter((d) => !NAMED[d] || mt.indexOf(NAMED[d]) === -1);
   check("methodology page names every kind of source the gate lets through", unnamed.length === 0, unnamed.join(" "));

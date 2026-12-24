@@ -180,6 +180,11 @@ SRC = {
                    'https://www.villageofwinnetka.org/422/Walk-In-Services'),
     "win_meds": ('Village of Winnetka \u2014 Expired/Unused Medications',
                  'https://www.villageofwinnetka.org/424/ExpiredUnused-Medications'),
+    # Added 24 Dec 2026 (ESCG worker ACQ-1617) for the Winnetka page: the
+    # Winnetka-Northfield Public Library District's own Home Delivery page,
+    # cited for its own service only, read that day.
+    "wnpld_delivery": ('Winnetka-Northfield Public Library District \u2014 Home Delivery',
+                       'https://www.wnpld.org/home-delivery'),
     # Memory care in Evanston landing page, read 2026-12-22.
     "medicare_nh_choosing_page": ('Medicare.gov \u2014 How do I choose a nursing home?',
                                   'https://www.medicare.gov/providers-services/original-medicare/nursing-homes/choosing'),
@@ -30386,7 +30391,7 @@ GUIDES = [
                    "Complaint Hotline, 1-800-252-4343."),
         "sources": srcs("nssc_support", "nssc_caregiver", "nssc_memory",
                         "nssc_how", "win_police", "win_faq", "win_walkin",
-                        "win_meds", "idoa_helpline", "idoa_aps_program",
+                        "win_meds", "wnpld_delivery", "idoa_helpline", "idoa_aps_program",
                         "idoa_abuse_reporting", "idoa_ombudsman_regions"),
         "body": [
             ("Not sure where to start", [
@@ -30459,6 +30464,16 @@ GUIDES = [
                 "medications.&rdquo; For liquid medication, the Village says "
                 "to &ldquo;check with your prescribing pharmacy&rdquo; for a "
                 "place that accepts it.</p>",
+                "<p><strong>Library books at home.</strong> The "
+                "Winnetka-Northfield Public Library District says: &ldquo;Home "
+                "delivery of library materials is available to all "
+                "Winnetka-Northfield Public Library District cardholders in good "
+                "standing, with priority given to individuals who are unable to "
+                "visit the library for any reason.&rdquo; It adds: &ldquo;Items "
+                "are delivered weekly depending on staff availability.&rdquo; "
+                "To sign up, fill in the form on the library&rsquo;s Home "
+                "Delivery page; for questions it gives "
+                '<a href="tel:+18473865273">847-386-5273</a>.</p>',
             ]),
             ("Your parent may be unsafe, abused, neglected or exploited", [
                 "<p>If someone is in danger right now, call 911 first.</p>",
@@ -33472,7 +33487,8 @@ SOURCING_BODY = [
         "the Northbrook Public Library, the Niles-Maine District Library and the Housing Authority of Cook County, the City of Chicago for "
         "its own senior services, North Shore Senior Center for its own "
         "programs and contacts, the Village of Winnetka for its own "
-        "services, the U.S. Office of Personnel Management for its own "
+        "services, the Winnetka-Northfield Public Library District for its own "
+        "home delivery, the U.S. Office of Personnel Management for its own "
         "federal pay tables, the "
         "HHS Office of Inspector General for its own advisory opinions, Pace Suburban Bus for its own ADA paratransit booking lines and rules, plus the CareScout Cost of Care Survey for "
         "typical "
