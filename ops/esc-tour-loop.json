@@ -517,19 +517,19 @@
    "waiting_for": "PR #477 merged or closed (open and clean at 24 Dec 01:3xZ; the daily cut is at 14:00Z and the merge about 15:10Z). Then ready: cut from the new main."
   },
   {
-   "id": "ACQ-1590",
-   "task": "Review parent-on-dialysis-assisted-living-or-nursing-home-illinois under the review rules",
+   "id": "ACQ-1591",
+   "task": "Correct parent-on-dialysis-assisted-living-or-nursing-home-illinois: apply the 4 required corrections and 5 recommended additions of its packet in one commit",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:parent-on-dialysis-assisted-living-or-nursing-home-illinois",
+   "key": "correct:parent-on-dialysis-assisted-living-or-nursing-home-illinois:1",
    "priority": 1,
-   "evidence": "drafts commit 8c6641b",
+   "evidence": "ops/reviews/parent-on-dialysis-assisted-living-or-nursing-home-illinois.md (reader agent, 2026-12-24)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/parent-on-dialysis-assisted-living-or-nursing-home-illinois.md with its counts and verdict",
+   "done_when": "one drafts commit with every correction and addition, checks passing, packet line added, verify task queued",
    "status": "ready",
-   "found_utc": "2026-12-24T02:47Z"
+   "found_utc": "2026-12-24T02:52Z"
   }
  ],
  "completed": [
@@ -41686,6 +41686,27 @@
    ],
    "done_utc": "2026-12-24T02:48Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1590",
+   "task": "Review parent-on-dialysis-assisted-living-or-nursing-home-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-on-dialysis-assisted-living-or-nursing-home-illinois",
+   "priority": 1,
+   "evidence": "drafts commit 8c6641b",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-on-dialysis-assisted-living-or-nursing-home-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-24T02:47Z",
+   "result": "Independent reader (agent, fresh context) reviewed the dialysis page at drafts 8c6641b: 8 quotations FOUND, 33 claims scope-checked, 4 scope defects (cost and ambulance lines of the short answer need Original Medicare, facility and home-to-nearest-facility scope; home dialysis training needs its candidate and certified-facility conditions; ambulance cost needs Original Medicare scope), 5 recommended additions. Verdict: publish-ready after corrections. Packet ops/reviews/parent-on-dialysis-assisted-living-or-nursing-home-illinois.md.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/parent-on-dialysis-assisted-living-or-nursing-home-illinois.md"
+   },
+   "done_utc": "2026-12-24T02:52Z"
   }
  ],
  "blocked": [],
@@ -41696,7 +41717,7 @@
   "picked": "none",
   "why": "Worked: planned search and demand (+0), model lens re-read against the private table, follow-up pool checked; stopped: no-worthwhile-work; resume: next Search Console read, an owner answer or a reply"
  },
- "last_verified_action": "ACQ-1589 done 2026-12-24T02:48Z: Built parent-on-dialysis-assisted-living-or-nursing-home-illinois on drafts (8c6641b) from the worker's DEMAND topic of 2026-12-22, open over 30 hours and not …",
+ "last_verified_action": "ACQ-1590 done 2026-12-24T02:52Z: Independent reader (agent, fresh context) reviewed the dialysis page at drafts 8c6641b: 8 quotations FOUND, 33 claims scope-checked, 4 scope defects (cost and …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42782,18 +42803,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdYoruTpscy8aJWfyQ",
-   "utc": "2026-12-24T02:48Z",
+   "utc": "2026-12-24T02:52Z",
    "since_utc": "2026-12-24T02:42Z",
    "stock_ready_start": 33,
    "productive_min": 6,
    "time_s": {
-    "planning": 37,
-    "tasks": 332
+    "planning": 222,
+    "tasks": 381
    },
-   "mark_utc": "2026-12-24T02:48:09Z",
+   "mark_utc": "2026-12-24T02:52:03Z",
    "deliverables": [
-    "guide:drafts 8c6641b"
-   ]
+    "guide:drafts 8c6641b",
+    "review_packet:ops/reviews/parent-on-dialysis-assisted-living-or-nursing-home-illinois.md"
+   ],
+   "current": {
+    "what": "plan:build",
+    "since_utc": "2026-12-24T02:51Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-23T20:15Z"
@@ -54393,10 +54419,10 @@
     ],
     "owner_open": 2,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-23T21:44Z",
-    "last_plan_result": "Uncovered queries in the 23 Dec read are statewide (advance directive form, estate POA, FIDE-SNP, BAP) and each has a live guide already; SEARCH-STATEWIDE is a failed hypothesis for reaching local families; no new asset passes the gate.",
+    "last_planned_utc": "2026-12-24T02:51Z",
+    "last_plan_result": "Search Console read of 23 Dec (23 Nov to 20 Dec, from the fire payload): every query with 10+ impressions maps to a live guide (Medicare and assisted living cluster -> does-medicare-pay-for-senior-care, already reordered in open PR #474; FIDE SNP, Benefit Access, VA caregiver, ombudsman, responsibl…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSbJ3JpttGCHUuy4xPj"
+    "last_plan_run": "cse_014eaiSdYoruTpscy8aJWfyQ"
    },
    {
     "id": "publish",
@@ -54990,6 +55016,7 @@
    }
   ],
   "log": [
+   "2026-12-24T02:51Z build +0: Search Console read of 23 Dec (23 Nov to 20 Dec, from the fire payload): every query with 10+ impressions maps to a live guide (Medicare and assisted living cl…",
    "2026-12-24T02:12Z demand +0: 24 Dec 02:2xZ: no demand evidence newer than the 23:13Z pass: the only Search Console read is 23 Dec 18:56Z (already weighed); top unanswered query clusters (M…",
    "2026-12-24T02:12Z search +0: 24 Dec 02:2xZ: the launch payload carries the Search Console read of 23 Dec 18:56Z (period 23 Nov-20 Dec), the same read the 01:16Z search pass weighed; no new…",
    "2026-12-24T01:44Z publish +0: ops/reviews and drafts read 24 Dec: the one drafts page not on main (licensed-assisted-living-near-evanston-idph-list) is already in batch #384 held for owner …",
@@ -55028,8 +55055,7 @@
    "2026-12-23T01:17Z search +0: 23 Dec 01:2xZ: newest Search Console read still 19 Dec (evidence.search_console_newest); ACQ-1399 and ACQ-1485 wait to 15:30Z today, ACQ-1072 to 20:00Z; local …",
    "2026-12-23T01:17Z distribution +0: 23 Dec 01:2xZ: ranked first by 28-day lane_visitors (26). growth.json holds post_text items for every open group slot to early January (fb-wnk-1229 in Winnetka…",
    "2026-12-23T00:47Z build +0: Payload queries (16 Nov-13 Dec) with 5+ impressions checked against main's 141 slugs and drafts: each has an answering page (Medicare and assisted living, FIDE…",
-   "2026-12-23T00:47Z search +0: Ranked third (12 search visitors). No Search Console read newer than 19 Dec (the fire payload's read is of 16 Dec, older). Decision-search map's ten gaps re-re…",
-   "2026-12-23T00:45Z distribution +0: Ranked second (26 Facebook visitors in 28 days). Map: L1 posting runs through the operator at its cap (NEXT.md holds dated posts to 28 Dec); W1 and the neighbo…"
+   "2026-12-23T00:47Z search +0: Ranked third (12 search visitors). No Search Console read newer than 19 Dec (the fire payload's read is of 16 Dec, older). Decision-search map's ten gaps re-re…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
