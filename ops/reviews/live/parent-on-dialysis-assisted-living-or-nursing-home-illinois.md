@@ -47,3 +47,39 @@ I downloaded the handbook PDF myself today (HTTP 200, dated March 11, 2024) and 
 Reopened: the sentence pairing the Transdev Participant Line with the standing approval is a SCOPE DEFECT. Handbook 207.2.2 says "Standing PA requests are not accepted by telephone" (fax 630-873-1450 or the provider's PassPORT, at least seven business days ahead, with medical documentation). Phone requests apply only to single trips (207.2.1). Apply the corrected sentence above, and also the two recommended additions: the parent's authorization for the caller (207.2.1), and the late post-authorization while the Medicaid application is pending (207.4.2(a)).
 
 Reader: agent in cse_014eaiSaf26GXTnB7VsfGHoi
+
+## Reader check 2026-12-24
+
+I checked commit 43cb5d7 on branch claude/medicaid-rides-prior-approval, in a fresh clone at /tmp/reader-parent-on-dialysis-assisted-living-or-nursing-home-illinois. The commit rewrites one paragraph ("Before booking a fee-for-service ride, get the trip approved.").
+
+- quotecheck.py: 15 of 15 quotations FOUND, 0 NEAR MATCH, 0 NOT FOUND, 8 cited pages, 0 unreadable. The two new quotations are among the 15. The one short term not found, "no longer improving", is in the "Related guides" blurb, which this commit did not change.
+- I downloaded the handbook PDF myself today (HTTP 200, footer "Date: March 11, 2024") and read 207.2 to 207.4.2 (pp. 23 to 26).
+- build-guides.py carries the same text as the built index.html.
+- The changed paragraph has no links. The new fax number 630-873-1450 is plain text.
+
+- "For a single trip, the handbook gives Transdev's Participant Line, 877-725-0569, Monday through Friday, 8 AM to 5 PM, excluding major holidays."
+  - Source (207.2): "Transdev's regular business hours are Monday through Friday, 8 AM to 5 PM, excluding major holidays. Transdev can be reached by calling ... the Participant Line at 877-725-0569."
+  - Source (207.2.1 Single Trip Requests): "Single trip requests can be submitted over the phone, by fax, or providers may also submit through PassPORT."
+  - Same scope. The sentence now limits the phone line to single trips, which closes the defect reopened in the previous check.
+- "If you call for your parent, Transdev asks for their Recipient Identification Number (RIN) and for 'The customer's authorization to speak with the person calling for them, if that is the situation.'"
+  - Source (207.2.1): "When submitting a single trip request, Transdev will ask: Recipient identification number (RIN). Customer name. The customer's authorization to speak with the person calling for them, if that is the situation. ..."
+  - Same scope. The list belongs to single-trip requests, and the sentence follows the single-trip sentence. The recommended addition from the previous check is applied.
+- "Repeat trips to the same place more than three times a month (dialysis, for example) can have a standing approval, but 'Standing PA requests are not accepted by telephone.'"
+  - Source (207.2.2 Standing Orders): "A standing order or a standing PA may be obtained when subsequent trips to the same medical source are required ... at the same location more than three times a month. Please note: Standing PA requests are not accepted by telephone."
+  - Same scope.
+- "The handbook says they may be faxed to 630-873-1450 or sent by the ride company through Transdev's PassPORT portal, with the medical documentation, at least seven business days before the treatments begin."
+  - Source (207.2.2): "Standing PA requests may be faxed to 630-873-1450 or transportation providers may also submit requests via PassPORT. Standing PA requests should be submitted to Transdev at least seven (7) business days in advance of the begin date of the medical services. All medical documentation justifying the level of transportation required by the customer must be submitted with the standing PA request..."
+  - Same scope, and the figures are correct.
+- "If an appointment is cancelled before the day, the handbook asks that Transdev be told so the request is cancelled."
+  - Source (207.3 Prior Authorization Changes): "If the customer learns of an appointment cancellation prior to the trip, every effort should be made to contact Transdev and cancel the request."
+  - SCOPE DEFECT (timing). The source applies whenever the cancellation is learned before the trip, including the same day. The guide narrows it to "before the day", so a family who learns that morning would read that no call is needed.
+  - Corrected sentence: "If you learn before the trip that the appointment has been cancelled, the handbook asks that every effort be made to contact Transdev and cancel the request."
+- "If a trip could not be approved beforehand, the handbook says 'post authorization must be requested', and a request sent to Transdev more than 30 calendar days after the trip is denied; HFS itself considers a later request, sent by the ride company, only in narrow cases, one being a Medicaid application still pending on the day of the trip (then within 90 calendar days of the approval notice)."
+  - Source (207.4): "In the event it is not possible to obtain PA for NEMT, post authorization must be requested..."
+  - Source (207.4.1): "Requests submitted to Transdev for transports beyond 30 calendar days of the date of service will be denied."
+  - Source (207.4.2): "The Department processes post authorization requests submitted beyond 30 calendar days from the date of service. Providers must submit the post authorization requests to the Department ... A letter from the provider must accompany the completed form to indicate which exception applies ..."
+  - Source (207.4.2 exception a): "...approval of the application had not been issued as of the date of service. In such a case, the post authorization request must be received by the Department no later than ninety (90) calendar days following the date of the Agency's Notice of Decision approving the application."
+  - Same scope, and the figures are correct. The recommended addition from the previous check is applied.
+  - Optional, not required: exception (b) (the parent did not tell the ride company they had Medicaid; the request must be received within six months, with the company's monthly private-pay bills attached) is covered by "one being".
+
+Reopened: the cancellation sentence narrows handbook 207.3 ("If the customer learns of an appointment cancellation prior to the trip, every effort should be made to contact Transdev and cancel the request") to "before the day". Replace it with: "If you learn before the trip that the appointment has been cancelled, the handbook asks that every effort be made to contact Transdev and cancel the request." The same paragraph on senior-transportation-evanston carries the same sentence.

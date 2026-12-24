@@ -557,6 +557,40 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-24T16:09Z"
+  },
+  {
+   "id": "ACQ-1603",
+   "task": "COMPLAINT PAGE, THE LOOKUP SEARCHER. /guides/illinois-care-facility-complaint/ draws searches for looking up a facility's complaints ('idph complaint lookup', 13 impressions, position 20.6) besides filing one; its link to /guides/check-illinois-inspection-records/ (the guide for checking a facility's record before choosing) sits only in the last section, about three quarters down. Add one sentence at the end of the answer box pointing a reader who wants to look up a facility's record to that guide. No new claim, no figure. One review PR against main, reader-verified.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:complaint-page-lookup-pointer",
+   "evidence": "Make's Search Console read of 23 Dec 2026 (period 23 Nov-20 Dec, ops/research/gsc-2026-12-23-make.md): the page 244 impressions, 1 click, position 28.0; query 'idph complaint lookup' 13 impressions, 1 click, 20.6; 'idph complaint form' 4, 'idph complaint hotline' 6. Built page on main dff9dff: the only link to check-illinois-inspection-records is at character 16,782 of 22,932.",
+   "expected_tour_acquisition_value": "A family looking up a facility's complaints is often choosing between facilities; the record guide is the one that serves that decision and leads on to the local record pages and the tour path.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review PR adds the pointer, checks pass, an independent reader verified it; or the result says why not.",
+   "score": 6.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-24T16:12Z"
+  },
+  {
+   "id": "ACQ-1604",
+   "task": "Verify the pointer added to illinois-care-facility-complaint (commit 8f64d5c on claude/complaint-page-lookup-pointer, PR #484)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-care-facility-complaint:8f64d5c",
+   "priority": 1,
+   "evidence": "commit 8f64d5c (ACQ-1603)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-24T16:13Z"
   }
  ],
  "completed": [
@@ -43053,12 +43087,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaf26GXTnB7VsfGHoi",
-   "utc": "2026-12-24T16:11Z",
+   "utc": "2026-12-24T16:13Z",
    "since_utc": "2026-12-24T15:57Z",
    "stock_ready_start": 35,
    "current": {
-    "what": "ACQ-1601",
-    "since_utc": "2026-12-24T16:10Z"
+    "what": "ACQ-1603",
+    "since_utc": "2026-12-24T16:12Z"
    },
    "deliverables": [
     "email_draft:ops/proposals/followup-new-trier-township-2026-12-28.md (growth.json fu-1228t01)",
@@ -43066,9 +43100,9 @@
    ],
    "time_s": {
     "tasks": 671,
-    "planning": 93
+    "planning": 258
    },
-   "mark_utc": "2026-12-24T16:09:44Z"
+   "mark_utc": "2026-12-24T16:12:29Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
@@ -54772,13 +54806,14 @@
      438,
      474,
      475,
-     478
+     478,
+     484
     ],
-    "owner_open": 11,
+    "owner_open": 12,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-24T14:29Z",
-    "last_plan_result": "Search Console read of 23 Dec 18:56Z (23 Nov-20 Dec, also in this run's payload) already planned at 02:12Z and by SC3 ACQ-1587 (S11 -> ACQ-1588, due 16:00Z after #477). Local decision queries (assisted living/memory care/nursing home + evanston) sit at positions 53-91; their pages wait on owner lin…",
-    "last_plan_run": "cse_014eaiSdMANcYEwcJLcakuHB"
+    "last_planned_utc": "2026-12-24T16:12Z",
+    "last_plan_result": "24 Dec 16:2xZ: the 23 Dec read again, page by query: 'idph complaint lookup' (13 imp, pos 20.6) lands on the complaint page, whose only link to the record-checking guide sits three quarters down; ACQ-1603 adds a first-screen pointer. Other clusters (Medicare and assisted living, VA caregiver, benef…",
+    "last_plan_run": "cse_014eaiSaf26GXTnB7VsfGHoi"
    },
    {
     "id": "technical",
@@ -55309,6 +55344,7 @@
    }
   ],
   "log": [
+   "2026-12-24T16:12Z search +1: 24 Dec 16:2xZ: the 23 Dec read again, page by query: 'idph complaint lookup' (13 imp, pos 20.6) lands on the complaint page, whose only link to the record-chec…",
    "2026-12-24T16:07Z build +1: 24 Dec 16:2xZ: new evidence this session: none of 16 who-to-call pages links the live transportation guide and Evanston's page has no rides section (grep of ma…",
    "2026-12-24T14:58Z partnerships +0: 24 Dec 15:1xZ: second by lane_visitors (11). R1, R8, R12 wait on their reads; no new organisation reply or map verdict since 12:17Z (last recorded replies are …",
    "2026-12-24T14:58Z distribution +0: 24 Dec 15:1xZ: first by 28-day lane_visitors (17). Map items of the lane (W1, L1, D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry) unch…",
@@ -55347,8 +55383,7 @@
    "2026-12-23T15:38Z search +0: 23 Dec 15:4xZ: crawled all 146 sitemap URLs live: every page 200 at its own canonical with one h1; only findings are titles over 70 characters (the site-wide '…",
    "2026-12-23T13:13Z build +0: 23 Dec 13:2xZ: build PRs #468 and #471 (Winnetka) wait for today's 14:00Z cut; ledger TOWN-PAGES next town (Northfield) is judged against the 23 Dec Search Con…",
    "2026-12-23T13:13Z search +0: 23 Dec 13:2xZ: fire payload again carries the 16 Dec Search Console read (period to 13 Dec), superseded by the 19 Dec read on file; main is d35d50f (package of…",
-   "2026-12-23T12:15Z partnerships +0: 23 Dec 12:2xZ: second by lane_visitors (11, tied with search; partnerships comes first by outcome incl. replies). Map items with verdict ACT read: D-weak-ties …",
-   "2026-12-23T12:15Z distribution +0: 23 Dec 12:2xZ: ranked first by 28-day lane_visitors (23). Evidence read: growth.json post_text stock (ready through 12 Jan in the joined groups, the 23 Dec slo…"
+   "2026-12-23T12:15Z partnerships +0: 23 Dec 12:2xZ: second by lane_visitors (11, tied with search; partnerships comes first by outcome incl. replies). Map items with verdict ACT read: D-weak-ties …"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
