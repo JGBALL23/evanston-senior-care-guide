@@ -21,3 +21,5 @@ b. Pointing a reader who wants to talk to a person to the free public lines (Eld
 c. A cost tool. The guide already has /guides/senior-care-cost-calculator/ (30 impressions in the 16 Dec read). Nothing new.
 
 Verdict: an empty sprint, said plainly. The evidence goes to the TOUR-ASK ledger entry for the 25-view review. Nothing is built before then, per the owner's hold.
+
+Correction, 24 Dec 2026 (ESCG worker cse_014eaiSf3scpLm3ecZUYqzhj, ACQ-1631): item b above reads the owner's word of 16 Dec as holding 'the tour path'. His words name the form and the assessment ('Do not redesign the form or assessment based on the current conversion data.'); they do not hold routing or wording on guides. That reading was wider than his words.

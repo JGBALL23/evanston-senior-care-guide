@@ -585,19 +585,34 @@
    "found_utc": "2026-12-24T22:09Z"
   },
   {
-   "id": "ACQ-1636",
-   "task": "Review hospital-discharge-who-to-call-evanston under the review rules (branch claude/hospital-discharge-who-to-call-20261224, commit b68da74)",
+   "id": "ACQ-1637",
+   "task": "Verify the corrections to hospital-discharge-who-to-call-evanston (commit 9a8d159)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:hospital-discharge-who-to-call-evanston",
+   "key": "verify:hospital-discharge-who-to-call-evanston:9a8d159",
    "priority": 1,
-   "evidence": "Build commit b68da74 on claude/hospital-discharge-who-to-call-20261224, ACQ-1629, cse_014eaiSf3scpLm3ecZUYqzhj",
+   "evidence": "ops/reviews/hospital-discharge-who-to-call-evanston.md; corrections in 9a8d159",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (independent reader agent started inside the session)",
-   "done_when": "packet at ops/reviews/hospital-discharge-who-to-call-evanston.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-24T22:29Z"
+   "found_utc": "2026-12-24T22:37Z"
+  },
+  {
+   "id": "ACQ-1638",
+   "task": "Verify the closing-step sentences commit f13e68a (branch claude/closing-by-stage-20261224) adds to 11 live guides",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:closing-by-stage:f13e68a",
+   "priority": 1,
+   "evidence": "ACQ-1631 build commit f13e68a",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent started inside the session)",
+   "done_when": "each changed sentence re-read against the page it describes; packet ops/reviews/live/closing-by-stage.md with its last line",
+   "status": "ready",
+   "found_utc": "2026-12-24T22:37Z"
   }
  ],
  "completed": [
@@ -42755,6 +42770,31 @@
    },
    "lesson": "named_orgs.py matches web domains; an organisation that mails from another domain (wilpark.org) shows as never asked.",
    "done_utc": "2026-12-24T22:17Z"
+  },
+  {
+   "id": "ACQ-1636",
+   "task": "Review hospital-discharge-who-to-call-evanston under the review rules (branch claude/hospital-discharge-who-to-call-20261224, commit b68da74)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:hospital-discharge-who-to-call-evanston",
+   "priority": 1,
+   "evidence": "Build commit b68da74 on claude/hospital-discharge-who-to-call-20261224, ACQ-1629, cse_014eaiSf3scpLm3ecZUYqzhj",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent started inside the session)",
+   "done_when": "packet at ops/reviews/hospital-discharge-who-to-call-evanston.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-24T22:29Z",
+   "result": "Independent reader (agent in this session) reviewed hospital-discharge-who-to-call-evanston at b68da74: 6 quotations all FOUND, 12 cited pages read today, every number matches the hospital's own page. 1 scope defect (the short answer limited the hospital fast appeal to Original Medicare; Medicare.gov's hospital rule covers Medicare health plans too) and 1 stray file (.ilga-bundle.pem). Counts: quotations 6, claims 27, scope defects 1, corrections 2. Verdict: publish-ready after corrections. Both applied in 9a8d159; five recommended additions recorded in the packet for a later round.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/hospital-discharge-who-to-call-evanston.md"
+   },
+   "done_utc": "2026-12-24T22:37Z",
+   "minutes": 9
   }
  ],
  "blocked": [],
@@ -42765,7 +42805,7 @@
   "picked": "none (play:EMAIL-VERIFY-LINE step; discover:markets empty)",
   "why": "Worked: verify-line pool (3) Evanston hospitals read, 0 genuine checks; lab markets, no uncovered group; stopped: no-worthwhile-work; resume: 25 Dec 00:43Z sweeps"
  },
- "last_verified_action": "ACQ-1628 done 2026-12-24T22:17Z: Eight never-asked organisations read on their own pages 24 Dec: every line of ours holds, so no correction PR. 2 checks prepared as form items for 28 Dec (fm-1…",
+ "last_verified_action": "ACQ-1636 done 2026-12-24T22:37Z: Independent reader (agent in this session) reviewed hospital-discharge-who-to-call-evanston at b68da74: 6 quotations all FOUND, 12 cited pages read today, ever…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43852,23 +43892,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf3scpLm3ecZUYqzhj",
-   "utc": "2026-12-24T22:29Z",
+   "utc": "2026-12-24T22:38Z",
    "since_utc": "2026-12-24T21:57Z",
    "stock_ready_start": 39,
-   "productive_min": 4,
+   "productive_min": 13,
    "deliverables": [
     "review_packet:ops/reviews/for-organizations.md",
     "verification:ops/reviews/for-organizations.md",
     "publish_pr:PR #489",
-    "email_draft:ops/proposals/verify-never-asked-2026-12-24.md"
+    "email_draft:ops/proposals/verify-never-asked-2026-12-24.md",
+    "review_packet:ops/reviews/hospital-discharge-who-to-call-evanston.md"
    ],
    "time_s": {
-    "tasks": 1240
+    "tasks": 2447
    },
-   "mark_utc": "2026-12-24T22:17:40Z",
+   "mark_utc": "2026-12-24T22:37:47Z",
    "current": {
-    "what": "ACQ-1636",
-    "since_utc": "2026-12-24T22:29Z"
+    "what": "ACQ-1637",
+    "since_utc": "2026-12-24T22:37Z"
    }
   },
   "monitor": {
@@ -75512,6 +75553,11 @@
       "run": "cse_014eaiScy4rFiQsBs3vebcUu",
       "result": "16 Dec: compared branch claude/answer-next-visited-1214b (f4164f6: dementia-evenings, evanston-respite-care, move-in-specials, lgbtq-parent) with main after #331. None of the four is in ANSWER_NEXT. Three went into review PR #353 together with ACQ-1057's three; evanston-respite-care is left out while #335 and #343 change that page. 1214b is superseded.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-24T23:00Z",
+      "run": "cse_014eaiSf3scpLm3ecZUYqzhj",
+      "result": "Correction (ACQ-1631): the owner's word of 16 Dec holds the tour form and the assessment, not routing or wording on guides; notes that read it as holding the tour path were wider than his words. Closing step by stage built on claude/closing-by-stage-20261224 (f13e68a): 8 decision guides link /assisted-living-evanston/, 3 discharge-week guides link nursing-homes-evanston and evanston-who-to-call; the assessment block is unchanged."
      }
     ],
     "not_before_utc": "2026-12-28T12:00Z",
