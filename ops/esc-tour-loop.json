@@ -495,23 +495,19 @@
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
   },
   {
-   "id": "ACQ-1613",
-   "task": "Build a guide: how to report or complain about an Illinois licensed home care agency (home health, home services, home nursing) to IDPH, and when the Home Care Ombudsman or Adult Protective Services is the right line instead",
+   "id": "ACQ-1614",
+   "task": "Review report-illinois-home-care-agency under the review rules",
    "workstream": "build",
    "lane": "build",
-   "source": "plan",
-   "key": "build:report-illinois-home-care-agency",
-   "evidence": "Search Console read of 23 Dec 2026 (period 2026-11-23..2026-12-20): 'home care agency reporting' 16 impressions, position 79.4; 'home care reporting' 6 impressions, position 86.0. Live pages checked 24 Dec: illinois-home-care-ombudsman-program, illinois-care-facility-complaint and illinois-elder-abuse-reporting do not name the IDPH Central Complaint Registry for licensed home care agencies. Official sources: IDPH complaints page and complaint form; 77 Ill. Adm. Code 245 (complaints to the Central Complaint Registry).",
-   "expected_tour_acquisition_value": "Reaches families whose parent's home care is failing, a common moment before a move to assisted living; the guide bridges to the assessment and the Evanston options page.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
+   "source": "followup",
+   "key": "review:report-illinois-home-care-agency",
+   "priority": 1,
+   "evidence": "drafts commit 20ce038 (ACQ-1613)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "guide on drafts passing ROUTINE.md Step 5's five checks and the quotation checker, DEMAND.md Done line, review task queued",
-   "score": 3.0,
+   "done_when": "packet at ops/reviews/report-illinois-home-care-agency.md with its counts and verdict",
    "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-24T18:58Z"
+   "found_utc": "2026-12-24T19:05Z"
   }
  ],
  "completed": [
@@ -42263,6 +42259,42 @@
    },
    "done_utc": "2026-12-24T17:31Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1613",
+   "task": "Build a guide: how to report or complain about an Illinois licensed home care agency (home health, home services, home nursing) to IDPH, and when the Home Care Ombudsman or Adult Protective Services is the right line instead",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:report-illinois-home-care-agency",
+   "evidence": "Search Console read of 23 Dec 2026 (period 2026-11-23..2026-12-20): 'home care agency reporting' 16 impressions, position 79.4; 'home care reporting' 6 impressions, position 86.0. Live pages checked 24 Dec: illinois-home-care-ombudsman-program, illinois-care-facility-complaint and illinois-elder-abuse-reporting do not name the IDPH Central Complaint Registry for licensed home care agencies. Official sources: IDPH complaints page and complaint form; 77 Ill. Adm. Code 245 (complaints to the Central Complaint Registry).",
+   "expected_tour_acquisition_value": "Reaches families whose parent's home care is failing, a common moment before a move to assisted living; the guide bridges to the assessment and the Evanston options page.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide on drafts passing ROUTINE.md Step 5's five checks and the quotation checker, DEMAND.md Done line, review task queued",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-24T18:58Z",
+   "result": "Built the guide report-illinois-home-care-agency on drafts (commit 20ce038): the IDPH Central Complaint Registry for licensed home health, home services and home nursing agencies (phone, online, mail, fax, email), what to have ready, anonymity and written response, status line, Medicare.gov's route for home health agencies and the BFCC-QIO, and when Adult Protective Services, the Home Care Ombudsman, the direct-hire guide or the facility complaint guide is the right line. Evidence: Search Console read of 23 Dec, 'home care agency reporting' 16 impressions pos 79.4 and 'home care reporting' 6 pos 86.0; no live guide named the registry for agencies. Checks: build ok (87 URLs), test.js 669/669, check-guides 5180 passed 0 failed, all 250 citations resolve, mobile-nav SKIPPED (websockets missing); quotecheck 7/7 found. Refused: the complaint form's hotline hours (24 hours, 7 days) conflict with the complaints page (Monday to Friday 8:30 to 4:30); the page's hours were used and the form's claim left out. Review task ACQ-1614 started with an independent reader agent in this session.",
+   "sources": [
+    "https://dph.illinois.gov/topics-services/health-care-regulation/complaints.html",
+    "https://dph.illinois.gov/content/dam/soi/en/web/idph/files/forms/healthcare-facility-complaint-form-061118.pdf",
+    "https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/home-services.html",
+    "https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/home-health.html",
+    "https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/home-services/faq.html",
+    "https://www.medicare.gov/providers-services/claims-appeals-complaints/complaints",
+    "https://ilaging.illinois.gov/programs/ltcombudsman/the-home-care-ombudsman-program.html",
+    "https://ilaging.illinois.gov/programs/adult-protective-services-aps-.html"
+   ],
+   "lesson": "Statewide how-to guides bring most of the site's visitors but are potential, not progress: this one is read by families whose home care is failing, a moment that can precede a move; measure its impressions and its bridge clicks after it is live.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "drafts 20ce038"
+   },
+   "done_utc": "2026-12-24T19:06Z"
   }
  ],
  "blocked": [],
@@ -42273,7 +42305,7 @@
   "picked": "none",
   "why": "Worked: planned distribution and partnerships +0, lab look empty, no new evidence since 17:59Z; stopped: no-worthwhile-work; resume: next Search Console read, a reply, or 20:43Z monitor"
  },
- "last_verified_action": "ACQ-1612 done 2026-12-24T17:31Z: ops/tools/phones_vs_sources.py over main dff9dff: 143 live guides, 649 cited sources, 464 distinct phone numbers; 449 printed on one of the guide's own sources…",
+ "last_verified_action": "ACQ-1613 done 2026-12-24T19:06Z: Built the guide report-illinois-home-care-agency on drafts (commit 20ce038): the IDPH Central Complaint Registry for licensed home health, home services and ho…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43359,13 +43391,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbj4wQcYyJGLYSyCUb",
-   "utc": "2026-12-24T18:58Z",
+   "utc": "2026-12-24T19:06Z",
    "since_utc": "2026-12-24T18:57Z",
    "stock_ready_start": 38,
    "time_s": {
-    "planning": 110
+    "planning": 110,
+    "tasks": 470
    },
-   "mark_utc": "2026-12-24T18:58:50Z"
+   "mark_utc": "2026-12-24T19:06:40Z",
+   "current": {
+    "what": "ACQ-1614",
+    "since_utc": "2026-12-24T19:06Z"
+   },
+   "deliverables": [
+    "guide:drafts 20ce038"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
@@ -55128,7 +55168,7 @@
      482,
      483
     ],
-    "owner_open": 4,
+    "owner_open": 2,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T18:58Z",
     "last_plan_result": "Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry for licensed agencies: +1 build. Other non-local queries (advance directive, POA, Medicare and assisted living, look-back penalty, dental, …",
