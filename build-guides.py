@@ -31221,9 +31221,12 @@ RELATED = {
     # 15 Dec 2026 (ESCG worker ACQ-1060): the Evanston adult day guide
     # replaces illinois-family-caregiver-support-program here (the build's
     # RELATED check confirms it keeps at least two inbound links).
+    # 23 Dec 2026 (ESCG worker ACQ-1586): the Evanston caregiver groups page
+    # (live 23 Dec, two inbound related links) replaces wilmette-who-to-call
+    # here (the build's RELATED check confirms it keeps at least two inbound).
     "evanston-respite-care": [
         "adult-day-care-evanston",
-        "wilmette-who-to-call",
+        "caregiver-support-groups-evanston",
         "medicare-guide-model-dementia-care"],
     # Lincolnwood who-to-call (ESCG worker ACQ-1323, 19 Dec 2026).
     "lincolnwood-who-to-call": [
@@ -31965,10 +31968,13 @@ RELATED = {
         "illinois-care-facility-complaint"],
     # Adult day near Evanston, 15 Dec 2026 (ESCG worker ACQ-1060): named from
     # the statewide adult day guide and the Evanston respite guide.
+    # 23 Dec 2026 (ESCG worker ACQ-1586): the Evanston caregiver groups page
+    # replaces home-care-or-assisted-living-illinois here (the build's RELATED
+    # check confirms it keeps at least two inbound).
     "adult-day-care-evanston": [
         "adult-day-care-medicare-illinois-va",
         "evanston-respite-care",
-        "home-care-or-assisted-living-illinois"],
+        "caregiver-support-groups-evanston"],
     # Younger-onset dementia guide, ported 15 Dec 2026 (ESCG worker, publish
     # batch): named from the memory care payment guide (replacing the memory
     # care guide, which keeps seven inbound) and the GUIDE model guide
