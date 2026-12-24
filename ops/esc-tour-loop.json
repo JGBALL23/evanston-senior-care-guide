@@ -495,21 +495,6 @@
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
   },
   {
-   "id": "ACQ-1626",
-   "task": "A PAGE THAT MAKES SHARING EFFORTLESS FOR ORGANISATIONS. The owner, 24 Dec 2026: 'Make sharing our resources as effortless as possible for organizations.' The site has no page for the people who pass a family on (a librarian, a hospital or senior-centre social worker, a parish nurse, an office that keeps a resource page, a home care or elder law office). Build one, at /for-organizations/, under the routine with its reader: (1) what the guide is, in sentences the site already uses, with the default line; (2) words ready to copy, each with a copy button: a one-line, a 30-word and a 60-word description (no claim the site does not already make), a suggested link text and the address, for a resource page, a newsletter and a handout; (3) every printable sheet that exists (/downloads/), what each is for, and that it may be printed, adapted or linked without asking and without credit; (4) which page to hand a family in which situation (start from ops/proposals/for-professionals-by-situation.md; guides and sheets, not the tour form); (5) how to tell us that a line about their service is wrong or out of date and what happens then (the organisation's own published page is the source; corrections usually go live within a day), and that we will check the numbers on their own resource page against the primary sources if they ask; (6) what does not happen: no link or listing is asked in return, nothing is charged, and the guide never says or implies that an organisation uses, approves or recommends it; (7) who made it, as the home page says it, with the employment sentence wherever a tour link would stand (ops/operator/disclosure-policy.md, section 2). No sign-up form, no new tracking, no logos, no names of organisations as users. Link it from the guides index and the sourcing page and add it to the sitemap; leave the home page, the footers, the tour form, the consent and privacy texts as they are. Disclosures say what is true today in the approved words ('currently receives no referral fees or commissions') and promise nothing beyond that. When it is live, the replies and notes prepared for organisations may end with its address in place of several links.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "supervisor",
-   "key": "for-organisations-page-20261224",
-   "priority": 1,
-   "evidence": "The live site (main 8158c6e8): _dist holds guides, downloads, sourcing and share-cards and no page for organisations. ops/operator/answerers.md (24 Dec): of 37 open answerers, 7 keep a resource page, 7 a newsletter, 9 a desk. Two public pages list the guide after 592 emails: sharing costs an organisation work today (choosing a page, writing a description, finding the sheet).",
-   "expected_tour_acquisition_value": "Every organisation that answered, and every one that will, gets one address where the words, the link and the sheet are ready: the step from 'we will share it' to a line on a page that families read gets shorter. It is also the page a hospital or senior-centre social worker can bookmark.",
-   "executor": "worker (a pull request under the routine; the supervising session reads it as built and merges)",
-   "done_when": "The page is in a reader-verified pull request for the next package, linked from the guides index and the sourcing page and in the sitemap; ops/operator/NEXT.md says that prepared replies may end with its address once it is live.",
-   "status": "ready",
-   "found_utc": "2026-12-24T21:39Z"
-  },
-  {
    "id": "ACQ-1627",
    "task": "SENIOR LIVING COMMUNITIES: CHECKS PREPARED FOR THE OWNER, AND THE ANSWERERS COUNTED BY OFFICE. (1) The owner's list of 24 Dec of whom to ask to check a line includes senior living communities. Our live pages already carry facts about Evanston's communities from public records (the licensed-list page, /assisted-living-evanston/, the memory care and nursing home pages). For each community named on a LIVE page, other than Westminster Place and its Highlands (never contacted: the owner, 8 Dec): the one or two facts only the community can confirm as current (the telephone number families should call, whether its memory care programme is as the State's list names it, a fact its own site words unclearly), the sentence as the page prints it with the page's address, the public general mailbox or contact form the community prints (never a person), and the text of one check. Every such text carries the employment sentence and the default line (disclosure-policy.md, section 2: the pages it links name Westminster Place; and the recipient is another community). NOTHING IS SENT and nothing is put in a round: the items go into ops/growth.json with status hold and holder owner, in one file ops/proposals/community-checks-2026-12-24.md, because a message to another community touches the owner's employer (his reserved decisions of 22 Dec); the supervising session puts the one decision to him in the daily update. No held draft page (line D) is used or linked. (2) ops/operator/verify_funnel.py --by-organisation groups by mail domain, so eight answers from different State offices stand under one name: group by the thread of the first email (its tag), keep the mail-domain count beside it, and write ops/operator/answerers.md again; replace the sentence that calls the lesson file's table a rule (it is a starting point for judgment; the five notes it held were restored on 24 Dec).",
    "workstream": "partnerships",
@@ -523,21 +508,6 @@
    "done_when": "ops/proposals/community-checks-2026-12-24.md holds one prepared check for each community named on a live page except the owner's employer, each item on hold for the owner in ops/growth.json; answerers.md is written again by thread with the mail-domain count beside it.",
    "status": "ready",
    "found_utc": "2026-12-24T21:39Z"
-  },
-  {
-   "id": "ACQ-1628",
-   "task": "THE EIGHT NAMED AND NEVER ASKED. The owner, 24 Dec 2026: 'Independently identify additional legitimate verification opportunities' and 'Every verification request must have genuine editorial value. Never manufacture reasons to contact organizations, misrepresent relationships or imply endorsement.' ops/research/named-organisations-2026-12-24.md counts every organisation the 147 live pages link to: 95 outside domains, 61 already written to, and 8 local organisations that a live page names and nobody has asked (the Alzheimer's Association's Illinois chapter, on three pages; the Village of Deerfield's senior transit; the City of Des Plaines' human services; the Park Ridge Park District; Shields Township; the Housing Authority of Cook County; the Village of Wilmette's senior services; the Wilmette Park District). For each: read the line on our page against the organisation's own page today; if it is wrong, correct it under the routine first; find the office's own published role mailbox (never a named person's address in the repository; MX looked up; both Sent folders and the records searched with the full address for shared domains); write the check in the shape that is answered (one line of ours about their own service, quoted, with the page's address; is it right; nothing offered, nothing asked in return; the default line; the credibility line only as the outreach annex allows) and enter it in ops/growth.json for Monday 28 Dec, checks first. Where there is no mailbox but a contact form that takes a name and an email address only, enter a form item (test X18). Where the route needs a telephone number or the site refuses automated readers, record that and leave it: nothing is sent around either. Then run the script again after every package that adds a page or a named service, and enter the new names the same day.",
-   "workstream": "partnerships",
-   "lane": "distribution",
-   "source": "supervisor",
-   "key": "verify-pool-never-asked-20261224",
-   "priority": 1,
-   "evidence": "python3 -I ops/research/named_orgs.py on main 8158c6e8, 24 Dec 2026: 147 pages, 95 outside domains, 61 written to, 1 prepared, 33 unmatched of which 16 are federal or reference sites, 7 matched by hand, 2 are senior living communities (one never contacted, one the owner's decision), 8 left. python3 -I ops/operator/verify_funnel.py, same day: checks answered 18 of 39 delivered, offers 7 of 183.",
-   "expected_tour_acquisition_value": "Eight conversations in the shape that is answered about half the time, each with an office a family in that town calls; each answer makes a live page right and opens the step the answerers file names (a resource page, a newsletter, a desk).",
-   "executor": "worker (research and preparation; the supervising session sends)",
-   "done_when": "Each of the eight has an item in ops/growth.json for 28 Dec (email or form) or a recorded reason why not; any line found wrong is in a pull request; the ledger entry EMAIL-VERIFY-LINE says how many checks the pool gave.",
-   "status": "ready",
-   "found_utc": "2026-12-24T21:54Z"
   },
   {
    "id": "ACQ-1629",
@@ -613,21 +583,6 @@
    "done_when": "(1) and (2) are in reader-verified pull requests with the checks for (1) dated; (3) stands in the ranked list of the pages-by-need task with its evidence.",
    "status": "ready",
    "found_utc": "2026-12-24T22:09Z"
-  },
-  {
-   "id": "ACQ-1635",
-   "task": "Verify the corrections to for-organizations (PR #489, commits fce589c and 02e3a81)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:for-organizations:02e3a81",
-   "priority": 1,
-   "evidence": "ops/reviews/for-organizations.md, corrections applied fce589c and 02e3a81 on claude/for-organizations-page-20261224",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent started inside the session)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-24T22:15Z"
   }
  ],
  "completed": [
@@ -42716,6 +42671,75 @@
    },
    "done_utc": "2026-12-24T22:15Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1635",
+   "task": "Verify the corrections to for-organizations (PR #489, commits fce589c and 02e3a81)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:for-organizations:02e3a81",
+   "priority": 1,
+   "evidence": "ops/reviews/for-organizations.md, corrections applied fce589c and 02e3a81 on claude/for-organizations-page-20261224",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent started inside the session)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-24T22:15Z",
+   "result": "Second independent reader (agent in this session) checked every sentence changed by fce589c and 02e3a81 on PR #489: all hold (the APS age wording re-read on the Department on Aging page today; three additions link pages on main with matching titles). Corrections verified. One further recommended addition noted (APS may respond when a facility resident is abused outside the facility or exploited by a family member), left for a later session as the rules say.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/for-organizations.md"
+   },
+   "done_utc": "2026-12-24T22:17Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-1626",
+   "task": "A PAGE THAT MAKES SHARING EFFORTLESS FOR ORGANISATIONS. The owner, 24 Dec 2026: 'Make sharing our resources as effortless as possible for organizations.' The site has no page for the people who pass a family on (a librarian, a hospital or senior-centre social worker, a parish nurse, an office that keeps a resource page, a home care or elder law office). Build one, at /for-organizations/, under the routine with its reader: (1) what the guide is, in sentences the site already uses, with the default line; (2) words ready to copy, each with a copy button: a one-line, a 30-word and a 60-word description (no claim the site does not already make), a suggested link text and the address, for a resource page, a newsletter and a handout; (3) every printable sheet that exists (/downloads/), what each is for, and that it may be printed, adapted or linked without asking and without credit; (4) which page to hand a family in which situation (start from ops/proposals/for-professionals-by-situation.md; guides and sheets, not the tour form); (5) how to tell us that a line about their service is wrong or out of date and what happens then (the organisation's own published page is the source; corrections usually go live within a day), and that we will check the numbers on their own resource page against the primary sources if they ask; (6) what does not happen: no link or listing is asked in return, nothing is charged, and the guide never says or implies that an organisation uses, approves or recommends it; (7) who made it, as the home page says it, with the employment sentence wherever a tour link would stand (ops/operator/disclosure-policy.md, section 2). No sign-up form, no new tracking, no logos, no names of organisations as users. Link it from the guides index and the sourcing page and add it to the sitemap; leave the home page, the footers, the tour form, the consent and privacy texts as they are. Disclosures say what is true today in the approved words ('currently receives no referral fees or commissions') and promise nothing beyond that. When it is live, the replies and notes prepared for organisations may end with its address in place of several links.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "supervisor",
+   "key": "for-organisations-page-20261224",
+   "priority": 1,
+   "evidence": "The live site (main 8158c6e8): _dist holds guides, downloads, sourcing and share-cards and no page for organisations. ops/operator/answerers.md (24 Dec): of 37 open answerers, 7 keep a resource page, 7 a newsletter, 9 a desk. Two public pages list the guide after 592 emails: sharing costs an organisation work today (choosing a page, writing a description, finding the sheet).",
+   "expected_tour_acquisition_value": "Every organisation that answered, and every one that will, gets one address where the words, the link and the sheet are ready: the step from 'we will share it' to a line on a page that families read gets shorter. It is also the page a hospital or senior-centre social worker can bookmark.",
+   "executor": "worker (a pull request under the routine; the supervising session reads it as built and merges)",
+   "done_when": "The page is in a reader-verified pull request for the next package, linked from the guides index and the sourcing page and in the sitemap; ops/operator/NEXT.md says that prepared replies may end with its address once it is live.",
+   "status": "done",
+   "found_utc": "2026-12-24T21:39Z",
+   "result": "Built /for-organizations/ (general page: what the guide is, four texts to copy with copy buttons, seven printable sheets with permission to print, hand out and link, 15 situations each with its guide, how corrections work, what we never ask, who makes it), linked from /guides/ and /sourcing/, in the sitemap. Review PR #489 (99b6d08, corrections fce589c and 02e3a81). Independent reader: publish-ready after corrections (17); all applied and verified by a second reader. Checks: check-guides 11442/0, test.js 838/838, simple-first 381/381; mobile-nav skipped (websockets missing). Tests changed: sitemap count +5. Left out, told in the PR: 'adapted' and 'usually within a day'. NEXT.md says replies may end with its address once live.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #489"
+   },
+   "lesson": "quotecheck.py only reads _dist/guides/SLUG/, so a page outside /guides/ needs a scratch copy for the checker.",
+   "done_utc": "2026-12-24T22:17Z"
+  },
+  {
+   "id": "ACQ-1628",
+   "task": "THE EIGHT NAMED AND NEVER ASKED. The owner, 24 Dec 2026: 'Independently identify additional legitimate verification opportunities' and 'Every verification request must have genuine editorial value. Never manufacture reasons to contact organizations, misrepresent relationships or imply endorsement.' ops/research/named-organisations-2026-12-24.md counts every organisation the 147 live pages link to: 95 outside domains, 61 already written to, and 8 local organisations that a live page names and nobody has asked (the Alzheimer's Association's Illinois chapter, on three pages; the Village of Deerfield's senior transit; the City of Des Plaines' human services; the Park Ridge Park District; Shields Township; the Housing Authority of Cook County; the Village of Wilmette's senior services; the Wilmette Park District). For each: read the line on our page against the organisation's own page today; if it is wrong, correct it under the routine first; find the office's own published role mailbox (never a named person's address in the repository; MX looked up; both Sent folders and the records searched with the full address for shared domains); write the check in the shape that is answered (one line of ours about their own service, quoted, with the page's address; is it right; nothing offered, nothing asked in return; the default line; the credibility line only as the outreach annex allows) and enter it in ops/growth.json for Monday 28 Dec, checks first. Where there is no mailbox but a contact form that takes a name and an email address only, enter a form item (test X18). Where the route needs a telephone number or the site refuses automated readers, record that and leave it: nothing is sent around either. Then run the script again after every package that adds a page or a named service, and enter the new names the same day.",
+   "workstream": "partnerships",
+   "lane": "distribution",
+   "source": "supervisor",
+   "key": "verify-pool-never-asked-20261224",
+   "priority": 1,
+   "evidence": "python3 -I ops/research/named_orgs.py on main 8158c6e8, 24 Dec 2026: 147 pages, 95 outside domains, 61 written to, 1 prepared, 33 unmatched of which 16 are federal or reference sites, 7 matched by hand, 2 are senior living communities (one never contacted, one the owner's decision), 8 left. python3 -I ops/operator/verify_funnel.py, same day: checks answered 18 of 39 delivered, offers 7 of 183.",
+   "expected_tour_acquisition_value": "Eight conversations in the shape that is answered about half the time, each with an office a family in that town calls; each answer makes a live page right and opens the step the answerers file names (a resource page, a newsletter, a desk).",
+   "executor": "worker (research and preparation; the supervising session sends)",
+   "done_when": "Each of the eight has an item in ops/growth.json for 28 Dec (email or form) or a recorded reason why not; any line found wrong is in a pull request; the ledger entry EMAIL-VERIFY-LINE says how many checks the pool gave.",
+   "status": "done",
+   "found_utc": "2026-12-24T21:54Z",
+   "result": "Eight never-asked organisations read on their own pages 24 Dec: every line of ours holds, so no correction PR. 2 checks prepared as form items for 28 Dec (fm-1228v01 Park Ridge Park District, form has a CAPTCHA; fm-1228v02 Housing Authority of Cook County), disclosure_check and similarity_guard PASS, Gmail both mailboxes and records clear. 6 with no check: Alzheimer's Association Illinois chapter and Village of Deerfield and Village of Wilmette (no role mailbox or general form), Des Plaines (walled), Shields Township (form demands a telephone number), Wilmette Park District (already asked 9 Dec and answered; mail domain wilpark.org). Ledger EMAIL-VERIFY-LINE: pool gave 2 checks of 8.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/verify-never-asked-2026-12-24.md"
+   },
+   "lesson": "named_orgs.py matches web domains; an organisation that mails from another domain (wilpark.org) shows as never asked.",
+   "done_utc": "2026-12-24T22:17Z"
   }
  ],
  "blocked": [],
@@ -42726,7 +42750,7 @@
   "picked": "none (play:EMAIL-VERIFY-LINE step; discover:markets empty)",
   "why": "Worked: verify-line pool (3) Evanston hospitals read, 0 genuine checks; lab markets, no uncovered group; stopped: no-worthwhile-work; resume: 25 Dec 00:43Z sweeps"
  },
- "last_verified_action": "ACQ-1634 done 2026-12-24T22:15Z: Independent reader (agent in this session) reviewed /for-organizations/ at 99b6d08 (PR #489): 12 quotations NOT FOUND (the guide's own family questions in quot…",
+ "last_verified_action": "ACQ-1628 done 2026-12-24T22:17Z: Eight never-asked organisations read on their own pages 24 Dec: every line of ours holds, so no correction PR. 2 checks prepared as form items for 28 Dec (fm-1…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43813,21 +43837,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf3scpLm3ecZUYqzhj",
-   "utc": "2026-12-24T22:15Z",
+   "utc": "2026-12-24T22:17Z",
    "since_utc": "2026-12-24T21:57Z",
    "stock_ready_start": 39,
-   "productive_min": 1,
+   "productive_min": 4,
    "deliverables": [
-    "review_packet:ops/reviews/for-organizations.md"
+    "review_packet:ops/reviews/for-organizations.md",
+    "verification:ops/reviews/for-organizations.md",
+    "publish_pr:PR #489",
+    "email_draft:ops/proposals/verify-never-asked-2026-12-24.md"
    ],
    "time_s": {
-    "tasks": 1138
+    "tasks": 1240
    },
-   "mark_utc": "2026-12-24T22:15:58Z",
-   "current": {
-    "what": "ACQ-1635",
-    "since_utc": "2026-12-24T22:15Z"
-   }
+   "mark_utc": "2026-12-24T22:17:40Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"

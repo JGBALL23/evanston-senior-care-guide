@@ -135,11 +135,11 @@
    "unexplored": "From answer to placement (entry ANSWER-TO-PLACEMENT).",
    "sources": "ops/strategy/lessons/2026-12-24-verification-led-acquisition.md; ops/operator/verify_funnel.py; ops/GROWTH-LOOP.md assumptions 7 and 9; planner/projects PJ12; ops/research/placement_watch.py",
    "first_utc": "2026-12-18T00:00Z",
-   "updated_utc": "2026-12-24T21:54Z",
-   "updated_by": "supervising session",
+   "updated_utc": "2026-12-24T22:17Z",
+   "updated_by": "cse_014eaiSf3scpLm3ecZUYqzhj",
    "volume": {
     "attempt": "One first email asking an organisation to check one line about its own service on a live page (one operator slot; the worker drafts it).",
-    "now": "24 Dec 2026 21:3xZ, worker cse_014eaiSdb6mpuDDZDZ14QRof, pool (3), the two Evanston hospitals: no live page names either. Their own pages, read today, carry reader-useful lines: Endeavor Health's patient rights page gives Evanston Hospital's Patient Experience line and the right to post-discharge instructions with names and contacts; Saint Francis Hospital (Prime Healthcare) gives its Case Management Department number, the right to be involved in the discharge plan and a grievance route with a written answer in seven business days. Neither can take a check now: Endeavor had one request by its form on 22 Dec under DIRECTORIES (read 5 Jan; no second request before it), and Saint Francis prints no role mailbox (growth.json orgs: DROP, no general address). Pool (2) reread against main: caregiver support, respite (emergency respite included), meals, care coordination and transport already name the Evanston services. Batch result: 0 checks.",
+    "now": "24 Dec 2026 22:4xZ, worker cse_014eaiSf3scpLm3ecZUYqzhj (ACQ-1628), the never-asked pool of 8: every line re-read on the organisation's own page holds; 2 checks prepared as form items for 28 Dec (fm-1228v01 Park Ridge Park District, CAPTCHA; fm-1228v02 Housing Authority of Cook County); 6 give no check: no role mailbox or form (Alzheimer's Association Illinois chapter, Village of Deerfield, Village of Wilmette), walled (Des Plaines), form demands a telephone number (Shields Township), already asked and answered on 9 Dec under its mail domain wilpark.org (Wilmette Park District). So the pool gave 2 checks of 8.",
     "result": "19 of 41 answered (about 4 in 10); 2 public pages list the guide; about 10 visits from other sites in all.",
     "ceiling": {
      "what": "The number of local services our pages name for their readers' sake. Pool (1): organisations newly named on a town page or a page by need. Pool (2): of the 165 unanswered single-email organisations, those whose own service a town page comes to name (9 on 24 Dec). Pool (3): the helpers at the moment of choosing that print no role mailbox, reached by their contact form.",
@@ -150,17 +150,8 @@
     "scale_when": "At least 1 in 10 answers becomes a public listing or link, or a check brings a correction on a page that ranks for a local decision search.",
     "stop_when": "The next 20 answers bring no listing or link and no page of theirs changes.",
     "risks": "An organisation asked twice; a line about its service that is wrong on our page when it reads it.",
-    "updated_utc": "2026-12-24T21:54Z",
+    "updated_utc": "2026-12-24T22:17Z",
     "changes": [
-     {
-      "utc": "2026-12-24T12:17Z",
-      "by": "cse_014eaiScj9CBPhYxwBZkbBuf",
-      "keys": [
-       "next_step",
-       "now",
-       "who"
-      ]
-     },
      {
       "utc": "2026-12-24T16:11Z",
       "by": "cse_014eaiSaf26GXTnB7VsfGHoi",
@@ -219,9 +210,17 @@
       "keys": [
        "next_step"
       ]
+     },
+     {
+      "utc": "2026-12-24T22:17Z",
+      "by": "cse_014eaiSf3scpLm3ecZUYqzhj",
+      "keys": [
+       "next_step",
+       "now"
+      ]
      }
     ],
-    "next_step": "Worker: the supply. Every line about a local service that helps a page's reader is a check with genuine editorial value (the owner, 24 Dec: 'Every verification request must have genuine editorial value. Never manufacture reasons to contact organizations, misrepresent relationships or imply endorsement.'). His list of that day: hospitals and rehabilitation centres, senior living communities, government agencies, townships and municipalities, libraries, religious organisations, senior centres, caregiver organisations, healthcare professionals, nonprofits, community organisations and whatever else serves the reader. COUNTED 24 Dec (ops/research/named-organisations-2026-12-24.md; python3 -I ops/research/named_orgs.py): the 147 live pages link to 95 outside domains, 61 already written to, 8 local organisations named and never asked (task verify-pool-never-asked-20261224, for Monday 28 Dec). The play is held by supply, so the next pages are the ones a family needs that name local services: who to call at each hospital when a discharge is coming (task hospital-who-to-call-page-20261224), then the pages by need ranked by evidence that families look (task verify-supply-pages-by-need-20261224). A page is built for its reader and never to have someone to write to. The day a package makes a line live, its check or form item is in ops/growth.json for the next sending day; the script is run again after every such package. Senior living communities: lines and texts are PREPARED; whether those emails go is the owner's (his employer; put to him in the daily update of 25 Dec); Westminster Place is never contacted. Operator: checks go first in every round; every answer is closed the same working day.",
+    "next_step": "Operator sends fm-1228v01 and fm-1228v02 from 28 Dec 14:30Z with the day's other checks; re-run ops/research/named_orgs.py after each package that adds a page or a named service and enter new names the same day (match mail domains as well as web domains).",
     "who": "worker"
    },
    "running_since_utc": "2026-12-24T20:07Z",

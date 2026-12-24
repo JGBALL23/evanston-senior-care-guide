@@ -1036,7 +1036,6 @@
   "set_by": "cse_014eaiScj9CBPhYxwBZkbBuf"
  },
  "log": [
-  "2026-12-04 worker: F675 employer staff-newsletter item banked (reply case); F676 desk-copy follow-up held for one package line",
   "2026-12-04 worker: F673 NSSC follow-up rewritten for the intake-team route (care coordination units class); F674 discovery question for new first contacts",
   "2026-12-04 worker: F696 Caring Transitions offices (Evanston & Skokie, Northern Illinois) recorded in orgs as hold: form and phone only",
   "2026-12-04 worker: F697 Deerfield: em-1211d prepared (Patty Turner Center Social Services via the Park District general inbox); West Deerfield Township in orgs as hold",
@@ -1075,7 +1074,8 @@
   "2026-12-24T12:1xZ cse_014eaiScj9CBPhYxwBZkbBuf: ACQ-1594: 14 stale post texts set to hold with reasons; 8 given dated rows (31 Dec to 25 Jan) in NEXT.md section 1; fb-edg-1212 left to the supervising session (24 Dec).",
   "2026-12-24T12:1xZ cse_014eaiScj9CBPhYxwBZkbBuf: sweep operator-next: order-f694 set to hold (superseded); np-1209a re-dated to 5 Jan; 24/28/29 Dec email blocks written into NEXT.md.",
   "2026-12-24T12:4xZ cse_014eaiScj9CBPhYxwBZkbBuf: stock congregation +5 (em-1224cg01 to cg05, dated 24 Dec 14:30Z, may roll to 28 Dec; three read at send time).",
-  "2026-12-24T12:5xZ cse_014eaiScj9CBPhYxwBZkbBuf: fu-0111g02 added (the one follow-up after the 23 Dec \"after the holidays\" reply; 11 Jan)."
+  "2026-12-24T12:5xZ cse_014eaiScj9CBPhYxwBZkbBuf: fu-0111g02 added (the one follow-up after the 23 Dec \"after the holidays\" reply; 11 Jan).",
+  "2026-12-24T22:40Z ACQ-1628 (cse_014eaiSf3scpLm3ecZUYqzhj): never-asked pool of 8 read: 2 form items for 28 Dec (fm-1228v01 Park Ridge Park District, fm-1228v02 HACC); 6 with no route, walled or already asked (see ops/proposals/verify-never-asked-2026-12-24.md)."
  ],
  "ready": [
   {
@@ -20534,6 +20534,56 @@
    "condition": "Before sending, re-read the keeper page: if it already matches the source, skip; skip if the organisation has declined or opted out.",
    "created_utc": "2026-12-24T20:45Z",
    "note": "Findings in ops/research/keeper-accuracy-audit-2026-12-24.md, primary sources fetched 24 Dec; disclosure_check reply PASS; similarity_guard none held."
+  },
+  {
+   "type": "form_message",
+   "status": "ready",
+   "source": "ACQ-1628 (verify-our-line, never-asked pool; cse_014eaiSf3scpLm3ecZUYqzhj)",
+   "class": "verify-our-line",
+   "version": "verify",
+   "frame": "verify one line of ours that names the organisation",
+   "route": "form",
+   "not_before_utc": "2026-12-28T14:30Z",
+   "weekend_ok": false,
+   "credibility": false,
+   "credibility_rule": "resource verification request",
+   "file": "ops/proposals/verify-never-asked-2026-12-24.md",
+   "created_utc": "2026-12-24T22:40Z",
+   "test": "X18",
+   "for": "operator",
+   "tag": "fm-1228v01",
+   "org": "Park Ridge Park District, Centennial Activity Center (S.T.A.R.)",
+   "form_url": "https://www.prparks.org/about-us/park-ridge/contact",
+   "page": "/guides/park-ridge-who-to-call/",
+   "domain_sha256": "3f1d00bc582d1735",
+   "fields_checked": true,
+   "note": "Fields read 24 Dec: name, email, message, and a CAPTCHA. If the CAPTCHA cannot be passed, the item waits with the owner's PLATFORM line; nothing is sent around it. Our line re-read against the District's S.T.A.R. membership page 24 Dec (holds). Gmail both mailboxes, state.json, growth.json: no earlier contact. disclosure_check PASS; similarity_guard PASS. Name and the guide's address only; no telephone number.",
+   "chars": 0
+  },
+  {
+   "type": "form_message",
+   "status": "ready",
+   "source": "ACQ-1628 (verify-our-line, never-asked pool; cse_014eaiSf3scpLm3ecZUYqzhj)",
+   "class": "verify-our-line",
+   "version": "verify",
+   "frame": "verify one line of ours that names the organisation",
+   "route": "form",
+   "not_before_utc": "2026-12-28T14:30Z",
+   "weekend_ok": false,
+   "credibility": false,
+   "credibility_rule": "resource verification request",
+   "file": "ops/proposals/verify-never-asked-2026-12-24.md",
+   "created_utc": "2026-12-24T22:40Z",
+   "test": "X18",
+   "for": "operator",
+   "tag": "fm-1228v02",
+   "org": "Housing Authority of Cook County (Ann Rainey Apartments, Evanston)",
+   "form_url": "https://thehacc.org/contact/",
+   "page": "/guides/independent-living-evanston/",
+   "domain_sha256": "ac0e966c22998503",
+   "fields_checked": true,
+   "note": "Fields read 24 Dec: first and last name, email, identity (choose Other), department (choose PBV Moves & Wait list), telephone optional (leave empty), message. Our line re-read against the property page 24 Dec (holds; 'No Available Units'). Gmail both mailboxes, state.json, growth.json: no earlier contact. disclosure_check PASS; similarity_guard PASS.",
+   "chars": 0
   }
  ]
 }
