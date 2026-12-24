@@ -26463,8 +26463,9 @@ GUIDES = [
                 "Services, with its APS line, 312-986-4332, and its Skokie "
                 "office at 847-425-7500. Metropolitan Family Services&rsquo; own "
                 "APS page, read on 24 December 2026, says it takes reports for "
-                "adults living in &ldquo;the City of Evanston and Niles "
-                "Township&rdquo; and gives the hours of that line for them as "
+                "adults aged 60 or older, and adults aged 18 to 59 with a "
+                "disability, living in &ldquo;the City of Evanston and Niles "
+                "Township&rdquo;, and gives the hours of that line for them as "
                 "&ldquo;M-F 9 am to 5 pm&rdquo;. Outside those hours the "
                 "state&rsquo;s 24-hour hotline below is the number.</p>",
                 "<p>Not sure it is serious enough? The task force guide says "
