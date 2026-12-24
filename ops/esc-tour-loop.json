@@ -42881,20 +42881,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScj9CBPhYxwBZkbBuf",
-   "utc": "2026-12-24T12:43Z",
+   "utc": "2026-12-24T12:45Z",
    "since_utc": "2026-12-24T12:12Z",
    "stock_ready_start": 33,
    "productive_min": 27,
    "deliverables": [
     "data:ops/operator/NEXT.md section 1; ops/growth.json ready",
-    "stock:congregation +5 (ready 38 of 384)"
+    "stock:congregation +5 (ready 38 of 384)",
+    "lab:partners built packet:ops/proposals/congregation-care-questions-2026-12-24.md"
    ],
    "time_s": {
     "tasks": 193,
     "planning": 298,
-    "stock": 1406
+    "stock": 1406,
+    "lab": 113
    },
-   "mark_utc": "2026-12-24T12:43:37Z",
+   "mark_utc": "2026-12-24T12:45:30Z",
    "stock_ready_last": 38
   },
   "monitor": {
@@ -75862,10 +75864,10 @@
      "marker": null
     },
     "partners": {
-     "last_utc": "2026-12-23T18:28Z",
-     "run": "cse_014eaiSaxvMqMeWNDUPStHum",
+     "last_utc": "2026-12-24T12:45Z",
+     "run": "cse_014eaiScj9CBPhYxwBZkbBuf",
      "project": null,
-     "result": "Lab look, 23 Dec 2026 (cse_014eaiSaxvMqMeWNDUPStHum), lens partners, own question: beyond Evanston, which non-commercial pages that North Shore families read for Wilmette, Skokie and North Shore senior-care questions do not list the guide, and what would their keepers need. Sources read today: web results for \"Wilmette Skokie senior services resources assisted living memory care families\" and \"North Shore Illinois caregiver resource guide seniors housing options list\" (seniorliving.org, caring.com, aplaceformom.com, seniorly.com, miradorliving.com, amadaseniorcare.com, arborcompany.com, aarp.…",
+     "result": "Lab look, 24 Dec 2026 (cse_014eaiScj9CBPhYxwBZkbBuf), lens partners. Own question: with congregations the only class that answered on 23 Dec (4 of about 15 first contacts the same day), which congregations around Evanston keep a care ministry that meets families at the decision and have never been written to? And for each answer of 23 Dec, what single next step puts the guide where that organisation's families will see it? Sources read today. A research agent of this session opened the own sites of about 45 congregations: Evanston, Skokie, Lincolnwood, Glenview, Northbrook, Highland Park, Dee…",
      "marker": null
     },
     "conversion": {
@@ -75947,6 +75949,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-24T12:45Z",
+     "run": "cse_014eaiScj9CBPhYxwBZkbBuf",
+     "lens": "partners",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/proposals/congregation-care-questions-2026-12-24.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lab look, 24 Dec 2026 (cse_014eaiScj9CBPhYxwBZkbBuf), lens partners. Own question: with congregations the only class that answered on 23 Dec (4 of about 15 first contacts the same day), which congregations around Evanston keep a care ministry that meets families at the decision and have never been written to? And for each answer of 23 Dec, what single next step puts the guide where that organisation's families will see it? Sources read today. A research agent of this session opened the own sites of about 45 congregations: Evanston, Skokie, Lincolnwood, Glenview, Northbrook, Highland Park, Deerfield, Wilmette, Niles and Rogers Park. This session re-read two of those sites itself, with curl (holycrossparish.net) and a page fetch (villagechurchnorthbrook.org). Three more (sukkatshalom.org, svaj.org, mymakom.org) refuse this environment with HTTP 406. Records read: ops/state.json actions from 23 Dec (14 messages), ledger ANSWER-TO-PLACEMENT and EMAIL-VERIFY-LINE, and growth.json congregation items (38 shipped). Found. Five congregations not yet in the record each run a care or homebound ministry and print a role address on their own site. About 40 were rejected: same name in another state, no care ministry, only personal addresses or forms, or a page that could not be read. Built: one stock batch, em-1224cg01 to cg05 (ops/proposals/congregation-care-questions-2026-12-24.md). It passed disclosure_check and similarity_guard (three texts were rewritten once to pass). It is entered in NEXT.md and growth.json. The three sites that refuse this environment are marked to be read in the browser at send time. Answers of 23 Dec and their next step. Every one has a step or is complete: - Library liaison: will write when the library's page for older adults is ready. That is a placement in waiting; check her thread at the PJ31 read on 26 Dec, then in January. - Residents' association officer: has the question on his list for later in January; answered with links on 23 Dec. - Church that takes the question to its pastoral team after the holidays: one follow-up in early January if nothing arrives. - Church that keeps the information, the rehab-visit leader and the placement organisation: complete. - Transit desk: handled by ACQ-1574 and ACQ-1576. - One no: closed for good. Read: replies to cg01 to cg05 within 7 days of sending. The class's yield to compare against is 4 of about 15 on 23 Dec. Stop rule: if none of the five answers within 14 days and the 23 Dec batch's late answers stay under 2, write congregations a different first message, not more of the same."
+    },
     {
      "utc": "2026-12-24T03:05Z",
      "run": "cse_014eaiSdYoruTpscy8aJWfyQ",
@@ -76686,18 +76702,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens markets (families nobody near here serves well), records look, 21 Dec 2026. Read today: the routine-fire payload (Search Console 16 Nov-13 Dec, 170 queries, 93 pages); main's _dist/guides (134 guides) by name and full-text grep; ops/esc-tour-loop.json (frontier and completed tasks) by grep; the ledger. Candidates weighed: 1. Low-income families needing memory care (Medicaid / SLP dementia settings): covered by illinois-supportive-living-program, pay-for-memory-care-illinois, assisted-living-evanston (20 SLP dementia settings line). Not new. 2. LGBTQ parents choosing assisted living: lgbtq-parent-assisted-living-illinois is live. Not new. 3. Parent needing dialysis in assisted living: no guide, but no query in the payload and no reply or post asking it. Needs evidence. 4. Ageing parents of an adult child with a developmental disability: no guide; no query evidence; outside senior-living core. Needs evidence. 5. Low vision: explored 3-4 Dec (frontier record). Not new. 6. Spanish-speaking and other-language families: ledger OTHER-LANGUAGES needs-owner. Verdict: empty sprint. No group found with evidence of an unmet need that a page or packet this week would answer; the largest gap remains LOCAL-INTENT ranking (assisted-living-evanston position 71), which waits for the 23 Dec Search Console read."
-    },
-    {
-     "utc": "2026-12-21T19:28Z",
-     "run": "cse_014eaiSaidd3eF7bUsMyEEzg",
-     "lens": "objectives",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lab look, 21 Dec 2026 (cse_014eaiSaidd3eF7bUsMyEEzg), lens objectives, with a question of my own: has today's sending batch (operator, 21 Dec from 15:10Z) produced any answer that opens a placement or a listing, the cheapest measured movement on Q1-4/Q1-5 and on the binding constraint (reach: about 13 qualified visitors a week, 0 inquiries in 28 days)? Read today: Gmail, last 24 hours, metadata and snippets only (8 threads): 0 tour requests; 2 organisation answers to today's sends, both declines (a neighbours' association with nothing further to share; a lifelong-learning institute: no thanks); 2 bounces from the same batch; the State insurance regulator's answer (already worked as ACQ-1486) and Elderwerks' answer (ACQ-1480, listing PR #428 awaiting the owner); the rest notices. Also read: outcomes --days 28 (101 qualified visitors, 6 tour-form views, 0 inquiries), the ledger (30 entries; next reads 23 Dec Search Console, 24 Dec PJ14, 26 Dec PJ31, 28 Dec DIRECTORIES), decision-search-map first ten gaps (1, 2, 3, 5 wait on owner line D; 4 and 8 on the package). Result: no reply opens a next step; a decline is a measured result for ANSWER-TO-PLACEMENT and EMAIL-OFFER, not a prompt for a second ask. No project: every independent lever on the local-intent gap is already built and waiting on the package or owner line D, and the next evidence is the Search Console read of 23 Dec."
     }
    ],
    "lenses": [
@@ -76850,7 +76854,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-24T03:05Z",
+    "last_utc": "2026-12-24T12:45Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
