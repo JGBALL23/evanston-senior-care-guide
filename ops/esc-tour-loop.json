@@ -42734,13 +42734,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdhk8bnJeSuNtLf9wN",
-   "utc": "2026-12-24T01:16Z",
+   "utc": "2026-12-24T01:17Z",
    "since_utc": "2026-12-24T01:12Z",
    "stock_ready_start": 33,
    "time_s": {
-    "tasks": 232
+    "tasks": 232,
+    "planning": 68
    },
-   "mark_utc": "2026-12-24T01:15:52Z",
+   "mark_utc": "2026-12-24T01:17:00Z",
    "productive_min": 1,
    "deliverables": [
     "map_item:S11"
@@ -54342,9 +54343,9 @@
     ],
     "owner_open": 11,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-23T21:44Z",
-    "last_plan_result": "Make GSC read of 23 Dec (to 20 Dec): every local decision query (assisted living cost, memory care, dementia care, nursing homes, CCRC with Evanston) has a page of ours already (assisted-living-evanston, memory-care-evanston live 22 Dec, nursing-homes-evanston, licensed list); better answers name c…",
-    "last_plan_run": "cse_014eaiSbJ3JpttGCHUuy4xPj"
+    "last_planned_utc": "2026-12-24T01:16Z",
+    "last_plan_result": "24 Dec 01:2xZ: the only new evidence since 21:44Z is this session's SC3 page comparison (23 Dec read vs 16 Dec); its one survivor went to the conversion lane as ACQ-1588 (S11, waits for #477). Local decision queries all have a page; the ranking gap is owner line D. Nothing else passes.",
+    "last_plan_run": "cse_014eaiSdhk8bnJeSuNtLf9wN"
    },
    {
     "id": "technical",
@@ -54411,9 +54412,9 @@
     "open_prs": [],
     "owner_open": 7,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-24T00:43Z",
-    "last_plan_result": "24 Dec 00:5xZ: inbox since the 22:13Z pass read (metadata and first lines only): one new organisation message, a congregation's acknowledgement at 22:14Z of the operator's 22:04Z reply ('will take a look'), no ask, no line offered; nothing for the gate. Next evidence: that thread's next answer, the…",
-    "last_plan_run": "cse_014eaiSd3yGujq8yL35GG8bj"
+    "last_planned_utc": "2026-12-24T01:16Z",
+    "last_plan_result": "24 Dec 01:2xZ: inbox (metadata only) since the 00:43Z pass: no new message (newest organisation message 22:14Z, already weighed; newest of all a Make notice 22:44Z). No ACT verdict without a prepared handoff; nothing for the gate.",
+    "last_plan_run": "cse_014eaiSdhk8bnJeSuNtLf9wN"
    }
   ],
   "outcomes": [
@@ -54874,6 +54875,8 @@
    }
   ],
   "log": [
+   "2026-12-24T01:16Z search +0: 24 Dec 01:2xZ: the only new evidence since 21:44Z is this session's SC3 page comparison (23 Dec read vs 16 Dec); its one survivor went to the conversion lane a…",
+   "2026-12-24T01:16Z partnerships +0: 24 Dec 01:2xZ: inbox (metadata only) since the 00:43Z pass: no new message (newest organisation message 22:14Z, already weighed; newest of all a Make notice 22…",
    "2026-12-24T00:43Z distribution +0: 24 Dec 00:5xZ: no new distribution evidence since the 22:13Z pass (no new reply, no new Search Console read; scoreboard 28 days: 23 Facebook visitors, 0 inquir…",
    "2026-12-24T00:43Z partnerships +0: 24 Dec 00:5xZ: inbox since the 22:13Z pass read (metadata and first lines only): one new organisation message, a congregation's acknowledgement at 22:14Z of th…",
    "2026-12-23T23:13Z conversion +0: 23 Dec 23:2xZ: 28-day scoreboard 93 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries; no defect reported; owner's 16 Dec rule holds the …",
@@ -54911,9 +54914,7 @@
    "2026-12-23T00:45Z partnerships +0: Ranked first by outcomes --days 28 (11 referral visitors, 49 org replies, 2 live placements). Read the four ACT items: D-weak-ties (em-1208c sent 8 Dec, no rep…",
    "2026-12-22T23:28Z demand +0: 22 Dec 23:28Z: Search Console read of 16 Dec (unchanged since the demand plan at 18:57Z) checked against main's slugs and DEMAND.md: queries with 10+ impressio…",
    "2026-12-22T22:42Z conversion +0: 22 Dec 22:5xZ: outcomes 28d unchanged since 00:57Z pass (98 qualified, 6 tour-form views, 5 assessment starts, 0 inquiries; monitor 20:43Z); form and assessmen…",
-   "2026-12-22T22:42Z publish +0: 22 Dec 22:5xZ: drafts tip 476bda8 (DEMAND.md only since 01:00Z); _dist/guides on drafts vs main differ only by licensed-assisted-living-near-evanston-idph-list…",
-   "2026-12-22T22:15Z build +0: 22 Dec 22:14Z: candidates read: next town page (TOWN-PAGES) - Glencoe/Winnetka/Kenilworth sources still walled (newtriertownship.com, villageofglencoe.org 403 …",
-   "2026-12-22T22:15Z technical +0: 22 Dec 22:13Z: crawl of the live site: 143 sitemap URLs all 200, 19 further internal links/assets all 200; on a clone of main check-guides.js 11125/11125, test…"
+   "2026-12-22T22:42Z publish +0: 22 Dec 22:5xZ: drafts tip 476bda8 (DEMAND.md only since 01:00Z); _dist/guides on drafts vs main differ only by licensed-assisted-living-near-evanston-idph-list…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -54928,9 +54929,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-23T13:16Z",
-    "next_check_utc": "2026-12-24T01:16Z",
-    "last_result": "23 Dec 13:3xZ: newest Search Console read is still 19 Dec (already swept); fire payload repeats the 16 Dec read; drafts adds no new evidence (476bda8 DEMAND entry of 22 Dec is the routine's); next evidence is the 23 Dec read at 15:30Z (ACQ-1399).",
+    "last_checked_utc": "2026-12-24T01:17Z",
+    "next_check_utc": "2026-12-24T13:17Z",
+    "last_result": "24 Dec 01:2xZ: new evidence is the 23 Dec read compared with 16 Dec (SC3 ACQ-1587): 35 new decision-stage guides at positions 3.5-11.5 within days, so decision-stage assets do rank. Uncovered queries rechecked: 'care home terms and conditions' (6, pos 92) and 'assisted living responsible party' (13…",
     "last_added": 0
    },
    {
@@ -55132,6 +55133,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-24T01:17Z asset-gaps +0: 24 Dec 01:2xZ: new evidence is the 23 Dec read compared with 16 Dec (SC3 ACQ-1587): 35 new decision-stage guides at positions 3.5-11.5 within days, so decision…",
    "2026-12-23T22:43Z channel-yield +0: 23 Dec 22:5xZ: outcomes 17-23 Dec: 20 qualified visitors where separated (fb 0, referral 1, search 1), 0 tour-form views, 0 inquiries; 5 of 7 days not separate…",
    "2026-12-23T17:57Z search-console +0: Checked the fire payload's Search Console block: read=2026-12-16T19:11Z, period 16 Nov to 13 Dec, older than the newest read on file (2026-12-19T15:31Z, 20 Nov…",
    "2026-12-23T14:58Z publish-ready +0: Only qualifying drafts page, licensed-assisted-living-near-evanston-idph-list, is in open batch #384 (head 5d5bfdb, held for owner line D, conflicts with main)…",
@@ -55190,8 +55192,7 @@
    "2026-12-19T14:34Z live-accuracy +0: 19 Dec 14:5xZ: quotecheck --all on main 25d2e8b (build reproduces main byte for byte): 121 guides, all quotations FOUND except 7 guides. None is a source chang…",
    "2026-12-19T14:33Z asset-gaps +0: 19 Dec 14:3xZ: Search Console read unchanged (16 Dec, to 13 Dec; also in this session's launch payload). Re-checked the payload's query clusters with 8+ impres…",
    "2026-12-19T13:28Z operator-next +0: 19 Dec 13:4xZ: read state.json and growth.json changes since 18 Dec 17:32Z. hol-nsh-1218b approved and live 18 Dec (comment 22:10Z), +48h read 20 Dec 22:10Z; f…",
-   "2026-12-19T13:00Z publish-ready +0: 19 Dec 13:2xZ: only qualifying page licensed-assisted-living-near-evanston-idph-list is in open Publish batch PR #384 (head 6707a31, open, unmerged); drafts te…",
-   "2026-12-19T13:00Z draft-review +0: 19 Dec 13:1xZ: drafts b54920f vs main 25d2e8b: one drafts-only slug, licensed-assisted-living-near-evanston-idph-list, packet ends Corrections verified; no dra…"
+   "2026-12-19T13:00Z publish-ready +0: 19 Dec 13:2xZ: only qualifying page licensed-assisted-living-near-evanston-idph-list is in open Publish batch PR #384 (head 6707a31, open, unmerged); drafts te…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
