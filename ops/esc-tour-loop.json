@@ -538,8 +538,10 @@
    "expected_tour_acquisition_value": "accuracy of a live local page",
    "executor": "operator or a session that can read the township's pages in a browser",
    "done_when": "each of the 8 quotations FOUND on the township's own page, or corrected under Improve with a reader check",
-   "status": "ready",
-   "found_utc": "2026-12-24T23:00Z"
+   "status": "blocked",
+   "found_utc": "2026-12-24T23:00Z",
+   "blocked_reason": "nilestownshipgov.com serves an Anubis 'Checking your browser' challenge to automated readers (found 24 Dec 2026). Session cse_014eaiSbcPcXfd4J8zpr9eVe did not try to get around the bot check (ROLE AND LIMITS: a refusal is not routed around). Needs a person's browser read (the operator) or an owner decision to replace the 8 quotations with the township's telephone line only. The body text is pre-existing on main.",
+   "progress": "24 Dec 2026 (cse_014eaiSbcPcXfd4J8zpr9eVe): blocked; no read attempted past the bot check."
   }
  ],
  "completed": [
@@ -44100,9 +44102,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbcPcXfd4J8zpr9eVe",
-   "utc": "2026-12-24T23:21Z",
+   "utc": "2026-12-24T23:22Z",
    "since_utc": "2026-12-24T23:21Z",
-   "stock_ready_start": 41
+   "stock_ready_start": 41,
+   "current": {
+    "what": "ACQ-1641",
+    "since_utc": "2026-12-24T23:22Z"
+   },
+   "time_s": {
+    "tasks": 110
+   },
+   "mark_utc": "2026-12-24T23:22:50Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
