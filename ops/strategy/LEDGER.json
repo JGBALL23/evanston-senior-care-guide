@@ -128,15 +128,15 @@
    "status": "running",
    "hypothesis": "A question about them, small enough to answer, starts a conversation with an office families call first.",
    "tried": "41 such emails by 17 Dec 2026. 20 Dec: the reopen condition fired twice; every organisation those pages name already written to, screened or closed. 22 Dec (cse_014eaiSdrLJpFidyULufmuAQ): the five town pages of #458/#460 (Niles, Park Ridge, Des Plaines, Highland Park, Lake Forest) cite 15 outside domains; 12 already written to or screened; 3 new: West Deerfield Township drafted (em-1228v01, 28 Dec, send only when the page is live), Shields Township no route (form demanding a telephone number), Des Plaines Human Services walled (403).",
-   "result": "Counted again 24 Dec 2026 (python3 -I ops/operator/verify_funnel.py): 18 of 39 delivered first checks answered by a person (46 in 100), 4 of 6 checks before a new listing, against 7 of 183 offers (4 in 100) and 8 of 129 open questions (6 in 100). 11 of the 18 answers added to a page or corrected it. Two public pages list the guide; 11 visits from other sites in 28 days; Search Console counts 0 outside links (read 24 Dec).",
+   "result": "Counted again 24 Dec 2026 (python3 -I ops/operator/verify_funnel.py): 18 of 39 delivered first checks answered by a person (46 in 100), 4 of 6 checks before a new listing, against 7 of 183 offers (4 in 100) and 8 of 129 open questions (6 in 100). 11 of the 18 answers added to a page or corrected it. FACT: two public pages list the guide; 11 visits from other sites in 28 days. Search Console's links report displayed no outside link on 24 Dec; that report is incomplete, so this is not a count of links (the owner, 24 Dec).",
    "why": "It works as a way to be answered and as a way to make a page right; by itself it has not yet brought a family. Running again on the owner's word of 24 Dec 2026: 'Identify additional organizations whose information genuinely benefits our readers. Never manufacture a verification request or imply an endorsement.' The supply is grown by lines that help a reader (ops/strategy/lessons/2026-12-24-verification-led-acquisition.md, sections 3 and 5), not waited for.",
    "unknown": "How many local services the town pages can name for their readers' sake (the first batch counts it). Whether a check by contact form is answered like one by email (test X18). How often an answer becomes a listing or a link when the next step fits what the organisation keeps (test X16).",
    "reopen_when": "Running. If it is set down again: a page that names a local service not yet written to.",
    "unexplored": "From answer to placement (entry ANSWER-TO-PLACEMENT).",
    "sources": "ops/strategy/lessons/2026-12-24-verification-led-acquisition.md; ops/operator/verify_funnel.py; ops/GROWTH-LOOP.md assumptions 7 and 9; planner/projects PJ12; ops/research/placement_watch.py",
    "first_utc": "2026-12-18T00:00Z",
-   "updated_utc": "2026-12-24T21:32Z",
-   "updated_by": "cse_014eaiSdb6mpuDDZDZ14QRof",
+   "updated_utc": "2026-12-24T21:38Z",
+   "updated_by": "supervising session",
    "volume": {
     "attempt": "One first email asking an organisation to check one line about its own service on a live page (one operator slot; the worker drafts it).",
     "now": "24 Dec 2026 21:3xZ, worker cse_014eaiSdb6mpuDDZDZ14QRof, pool (3), the two Evanston hospitals: no live page names either. Their own pages, read today, carry reader-useful lines: Endeavor Health's patient rights page gives Evanston Hospital's Patient Experience line and the right to post-discharge instructions with names and contacts; Saint Francis Hospital (Prime Healthcare) gives its Case Management Department number, the right to be involved in the discharge plan and a grievance route with a written answer in seven business days. Neither can take a check now: Endeavor had one request by its form on 22 Dec under DIRECTORIES (read 5 Jan; no second request before it), and Saint Francis prints no role mailbox (growth.json orgs: DROP, no general address). Pool (2) reread against main: caregiver support, respite (emergency respite included), meals, care coordination and transport already name the Evanston services. Batch result: 0 checks.",
@@ -150,16 +150,8 @@
     "scale_when": "At least 1 in 10 answers becomes a public listing or link, or a check brings a correction on a page that ranks for a local decision search.",
     "stop_when": "The next 20 answers bring no listing or link and no page of theirs changes.",
     "risks": "An organisation asked twice; a line about its service that is wrong on our page when it reads it.",
-    "updated_utc": "2026-12-24T21:32Z",
+    "updated_utc": "2026-12-24T21:38Z",
     "changes": [
-     {
-      "utc": "2026-12-22T23:27Z",
-      "by": "cse_014eaiSbhQjGNVo46TjXkqGk",
-      "keys": [
-       "next_step",
-       "now"
-      ]
-     },
      {
       "utc": "2026-12-23T00:44Z",
       "by": "cse_014eaiSdkfVJFMBTxKNSWNkd",
@@ -221,9 +213,16 @@
        "next_step",
        "now"
       ]
+     },
+     {
+      "utc": "2026-12-24T21:38Z",
+      "by": "supervising session",
+      "keys": [
+       "next_step"
+      ]
      }
     ],
-    "next_step": "Worker: at the DIRECTORIES read of 5 Jan 2027, if Endeavor answered, the discharge guide's local section (the hospitals' own lines above, endeavorhealth.org and saintfrancisevanston.org named under Tests changed under the owner's rule of 15 Dec 2026) as a review pull request, with the check going in Endeavor's existing thread; if it did not, the section on reader value alone and no check. Operator: fu-1229w01 when #487 is live.",
+    "next_step": "Worker: the supply. Every line about a local service that helps a page's reader is a check with genuine editorial value (the owner, 24 Dec: 'Every verification request must have genuine editorial value. Never manufacture reasons to contact organizations, misrepresent relationships or imply endorsement.'). His list of that day: hospitals and rehabilitation centres, senior living communities, government agencies, townships and municipalities, libraries, religious organisations, senior centres, caregiver organisations, healthcare professionals, nonprofits, community organisations and whatever else serves the reader. Candidates: the research file of 24 Dec once it is in ops/research (verification-opportunities). The day a package makes a line live, its check or form item is in ops/growth.json for the next sending day. Senior living communities: lines and texts are PREPARED; whether those emails go is the owner's (his employer; put to him in the daily update of 25 Dec); Westminster Place is never contacted. Operator: checks go first in every round; every answer is closed the same working day.",
     "who": "worker"
    },
    "running_since_utc": "2026-12-24T20:07Z",
@@ -243,12 +242,12 @@
    "tried": "First offer sent 17 Dec 2026 (tag em-1217r2); nine follow-up questions 14 to 16 Dec; four second questions 16 Dec. 19 Dec 2026: an organisation in the placement field (a free senior-housing advisory) asked to be listed after a question email; the listing it asked for was built from its own site the same day (PR #428, reader publish-ready).",
    "result": "2 live placements so far (unchanged by the placement read of 24 Dec 14:3xZ, 16 pages). PJ14 read 24 Dec: 3 of 9 offices answered the follow-up question, 0 of the nine pages name the guide, 0 tagged visits; PJ14 parked. 19 Dec: first organisation-requested listing ready for the owner (PR #428). The PJ31 read of 26 Dec is not in yet.",
    "why": "Running.",
-   "unknown": "Whether a placement follows a plain request at all, or only a process the keeper already runs. Counted 24 Dec 2026: 42 organisations have answered, 6 with a no; no organisation is waiting on an answer of ours; ten changes promised to organisations were read on the live site and all are there; 18 hold a prepared next step. Search Console's links report (24 Dec) counts 0 outside links to the site: a listing that Google can read as a link is still to come.",
+   "unknown": "Whether a placement follows a plain request at all, or only a process the keeper already runs. Counted 24 Dec 2026: 61 answers from 52 organisations (42 mail domains), 6 with a no; no organisation is waiting on an answer of ours; ten changes promised to organisations were read on the live site and all are there. FACT: two public pages are known to link to the guide. Search Console's links report displayed none on 24 Dec, and that report is incomplete: it is not a count. HYPOTHESIS, untested: that links from local public pages would move the guide's position for local decision searches.",
    "reopen_when": "The PJ31 read of 26 Dec; a placement seen by placement_watch.py; the operator's nfa sends from 29 Dec.",
-   "unexplored": "A next step chosen by what the organisation keeps for the families it meets (a resource page, a directory process, a newsletter, a desk, nothing): ops/strategy/lessons/2026-12-24-verification-led-acquisition.md, section 4; test X16. The accuracy note about the keeper's own page: entry KEEPER-ACCURACY-NOTE, test X17.",
+   "unexplored": "A next step that fits what the organisation keeps for the families it meets (ops/strategy/lessons/2026-12-24-verification-led-acquisition.md, section 4: a starting point for judgment, not a rule; the steps already prepared go as dated). The accuracy note about a keeper's own page: entry KEEPER-ACCURACY-NOTE, test X17. Making sharing effortless for organisations: a page for them with ready words, links and sheets (task for-organisations-page-20261224).",
    "sources": "planner/projects PJ14, PJ31; strategy/programs P5",
    "first_utc": "2026-12-18T00:00Z",
-   "updated_utc": "2026-12-24T20:07Z",
+   "updated_utc": "2026-12-24T21:38Z",
    "updated_by": "supervising session",
    "running_since_utc": "2026-12-19T16:19Z",
    "volume": {

@@ -73,11 +73,11 @@ def main():
         by_tag[e.get('tag')].append(e); by_dom[e.get('domain_sha256')].append(e)
     rows = collections.defaultdict(lambda: dict(sent=0, bounced=0, answered=0, hours=[], out=collections.Counter(), we_answered=0, tags=set(), visits=0, steps=0, tagged=0))
     answered_email = {}
-    unmatched = 0
+    unmatched = 0; unmatched_threads = set()
     for p in P:
         pt = t(p['utc']); cand = [e for e in by_tag.get(p.get('tag'), []) if e['_t'] and pt and e['_t'] <= pt]
         if not cand: cand = [e for e in by_dom.get(p.get('domain_sha256'), []) if e['_t'] and pt and e['_t'] <= pt]
-        if not cand: unmatched += 1; continue
+        if not cand: unmatched += 1; unmatched_threads.add(p.get('tag')); continue
         e = max(cand, key=lambda z: z['_t'])
         if e['id'] in answered_email: continue           # one answer counted per email
         answered_email[e['id']] = p
@@ -112,8 +112,12 @@ def main():
             for k in ('assessment_starts', 'tour_form_views', 'tour_requests'): tot[k] += int(r.get(k) or 0)
         improved = sum(v['outcomes'].get('correction', 0) + v['outcomes'].get('addition', 0) for k, v in out.items() if 'VERIFY' in k)
         check_answers = sum(v['answered'] for k, v in out.items() if 'VERIFY' in k)
-        orgs = len({p.get('domain_sha256') for p in P})
-        return dict(emails=len(E), answers_from_people=len(P), organisations_that_answered=orgs, check_answers=check_answers,
+        domains = len({p.get('domain_sha256') for p in P})
+        orgs = len(answered_email) + len(unmatched_threads)      # one first email went to one office: an answered email is an organisation that answered
+        fu_n = sum(1 for e in E if e['_ap'].startswith('FOLLOW-UP'))
+        return dict(emails=len(E), answers_from_people=len(P), organisations_that_answered=orgs, mail_domains_that_answered=domains, first_contacts=len(E) - fu_n, follow_ups=fu_n,
+                    our_answers_to_people=sum(1 for o in OURS if o.get('type') == 'email_reply'), automatic_replies=len(AUTO), delivery_failures=len(bounced),
+                    check_answers=check_answers,
                     check_answers_that_improved_a_page=improved, public_pages_that_list_us=(sb.get('outside_links') or {}).get('placements_live'),
                     days=days, qualified_visits=tot['qualified_visits'], visits_from_other_sites=tot['from_other_sites'],
                     assessment_starts=tot['assessment_starts'], tour_form_views=tot['tour_form_views'], inquiries=tot['tour_requests'])
@@ -132,7 +136,10 @@ def main():
     print()
     print('THE JOURNEY: %(emails)d emails -> %(answers_from_people)d answers from people (%(organisations_that_answered)d organisations) -> %(check_answers_that_improved_a_page)d of %(check_answers)d check answers improved a page -> %(public_pages_that_list_us)s public pages list us' % J)
     print('             last %(days)d days: %(qualified_visits)d qualified visits, %(visits_from_other_sites)d from other sites, %(assessment_starts)d assessment starts, %(tour_form_views)d tour-form views, %(inquiries)d inquiries' % J)
-    print('             (links Google counts: read in Search Console; which channel a tour-form view came from is not recorded)')
+    print('             (which channel a tour-form view came from is not recorded; Search Console\'s links report is incomplete and is not a count of links)')
+    print('COUNTS, each a different thing: %(emails)d emails = %(first_contacts)d first contacts (one per organisation written to) + %(follow_ups)d follow-ups; our %(our_answers_to_people)d answers to people are not in that number' % J)
+    print('             answers from people: %(answers_from_people)d messages from %(organisations_that_answered)d organisations (%(mail_domains_that_answered)d mail domains: one domain can hold several offices); %(automatic_replies)d automatic replies; %(delivery_failures)d delivery failures' % J)
+    print('             a placement is a public page read that day; a visit is a page load in the totals; a conversion is a tour request received')
 def _dh(url):
     import hashlib, urllib.parse
     if not url: return None
