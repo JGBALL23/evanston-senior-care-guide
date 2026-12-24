@@ -19807,6 +19807,9 @@ GUIDES = [
                 "recent state survey; the public inspection records it describes, "
                 "Medicare Care Compare and the state&rsquo;s quarterly reports of "
                 "nursing home violators, cover nursing homes only.</p>",
+                "<p>If you are touring in Evanston, <a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a> are on "
+                "this site.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>The <a href=\"/guides/assisted-living-quote-checklist-illinois/\">"
@@ -20316,6 +20319,9 @@ GUIDES = [
                 "</ul>",
                 "<p>Ask every community the same questions, so the answers can be "
                 "compared side by side. <a href=\"/downloads/senior-living-tour-checklist.pdf\">The printable tour checklist</a> gives each of up to three communities its own column.</p>",
+                "<p>If you are touring in Evanston, <a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a> are on "
+                "this site.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p><a href=\"/guides/levels-of-senior-care-explained/\">The levels of "
@@ -21392,6 +21398,9 @@ GUIDES = [
                 "</ul>",
                 "<p>Ask the same questions at every community you visit, so "
                 "the answers can be compared side by side.</p>",
+                "<p>If you are touring in Evanston, <a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a> are on "
+                "this site.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>The <a href=\"/guides/assisted-living-quote-checklist-illinois/\">"
@@ -21646,6 +21655,9 @@ GUIDES = [
                 "</ul>",
                 "<p>Ask the same questions at every community you visit, so the "
                 "answers can be compared side by side.</p>",
+                "<p>If you are touring in Evanston, <a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a> are on "
+                "this site.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>The <a href=\"/guides/assisted-living-quote-checklist-illinois/\">"
@@ -22184,6 +22196,10 @@ GUIDES = [
                 "href=\"/guides/illinois-memory-care-assisted-living/\">The memory "
                 "care guide</a> explains the training and disclosure Illinois "
                 "requires.</p>",
+                "<p>If you are looking in Evanston, this site has "
+                "<a href=\"/guides/memory-care-evanston/\">how to check memory care in Evanston</a> "
+                "and <a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a>.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p><a href=\"/guides/levels-of-senior-care-explained/\">The levels "
@@ -23240,6 +23256,9 @@ GUIDES = [
                 "complaint about an Illinois care facility</a> explains the state "
                 "routes. This page explains Illinois law in plain words from the "
                 "sources listed below; it is not legal advice.</p>",
+                "<p>If you are touring in Evanston, <a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a> are on "
+                "this site.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p><a href=\"/guides/what-illinois-assisted-living-must-provide/\">What "
@@ -23727,6 +23746,9 @@ GUIDES = [
                 "assessment</a> on this site walks through that question. It "
                 "asks for no name, no email and no phone number to see results, "
                 "and your answers never leave your device.</p>",
+                "<p>If you are touring in Evanston, <a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a> are on "
+                "this site.</p>",
             ]),
         ],
     },
@@ -23799,6 +23821,10 @@ GUIDES = [
                 "Illinois requires of memory care in an assisted living "
                 "community</a> covers the state&rsquo;s training and disclosure "
                 "rules to check at the same visit.</p>",
+                "<p>If you are looking in Evanston, this site has "
+                "<a href=\"/guides/memory-care-evanston/\">how to check memory care in Evanston</a> "
+                "and <a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a>.</p>",
             ]),
             ("Medicare: when it starts before 65, and what it will not pay for", [
                 "<p>Medicare.gov says that someone under 65 with a disability "
@@ -24429,6 +24455,12 @@ GUIDES = [
                 "Ombudsman Program is free. This page explains Illinois rules in "
                 "plain words from the sources listed below; it is not legal "
                 "advice.</p>",
+                "<p>If you are looking in Evanston, this site has "
+                "<a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a>, "
+                "<a href=\"/guides/memory-care-evanston/\">how to check memory care in Evanston</a> "
+                "and <a href=\"/guides/nursing-homes-evanston/\">how to check a nursing home in "
+                "Evanston</a>.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p><a href=\"/guides/what-illinois-assisted-living-must-provide/\">What "
