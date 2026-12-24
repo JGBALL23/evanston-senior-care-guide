@@ -43442,9 +43442,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbsUDYpfzjTLzLdyUt",
-   "utc": "2026-12-24T19:42Z",
+   "utc": "2026-12-24T19:44Z",
    "since_utc": "2026-12-24T19:42Z",
-   "stock_ready_start": 38
+   "stock_ready_start": 38,
+   "current": {
+    "what": "plan:conversion",
+    "since_utc": "2026-12-24T19:44Z"
+   },
+   "time_s": {
+    "planning": 154
+   },
+   "mark_utc": "2026-12-24T19:44:34Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
@@ -55318,9 +55326,9 @@
     ],
     "owner_open": 2,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-24T01:43Z",
-    "last_plan_result": "Crawl of live site 24 Dec 01:50Z: sitemap 146 URLs all 200 with no redirects, robots.txt consistent, 13 other internal links all 200, 654 outbound links: 529 OK, 2 'dead' are font preconnects (not links), 10 x 403 and 1 x 429 bot blocks, 112 ilga.gov links unreachable from this sandbox (proxy, know…",
-    "last_plan_run": "cse_014eaiSbSW3JqD7BKWTcB3fP"
+    "last_planned_utc": "2026-12-24T19:44Z",
+    "last_plan_result": "24 Dec 19:5xZ: live sitemap 147 URLs all 200; 166 internal links/assets all 200 (sourcing/ outside the sitemap by design, as found 23 Dec); main dff9dff (package #480 merged 15:17Z): test.js 838/838, check-guides.js 11436/0, check-mobile-nav pass. No defect on a page visitors reach: clean crawl is …",
+    "last_plan_run": "cse_014eaiSbsUDYpfzjTLzLdyUt"
    },
    {
     "id": "conversion",
@@ -55337,9 +55345,9 @@
     ],
     "owner_open": 2,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-23T23:13Z",
-    "last_plan_result": "23 Dec 23:2xZ: 28-day scoreboard 93 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries; no defect reported; owner's 16 Dec rule holds the form and assessment until 25 genuine form views; PR #477 (conversion) is already open; line C (arrival channel on form views) waits for him.…",
-    "last_plan_run": "cse_014eaiSbRbyFhpt4PNGoLpH1",
+    "last_planned_utc": "2026-12-24T19:44Z",
+    "last_plan_result": "24 Dec 19:5xZ: outcomes 28d: 85 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries; below the owner's 25-view review point, so no step is redesigned from these numbers; #477 and #481 already pending in the package; no tracking defect found in today's crawl or checks. Nothing pa…",
+    "last_plan_run": "cse_014eaiSbsUDYpfzjTLzLdyUt",
     "evidence_before_1218": "Genuine visitors measured at each step (cloud.json metrics and scoreboard). A conversion change waits for 30 genuine visitors at that step; tracking fixes are the exception."
    },
    {
@@ -55833,6 +55841,8 @@
    }
   ],
   "log": [
+   "2026-12-24T19:44Z conversion +0: 24 Dec 19:5xZ: outcomes 28d: 85 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries; below the owner's 25-view review point, so no step is …",
+   "2026-12-24T19:44Z technical +0: 24 Dec 19:5xZ: live sitemap 147 URLs all 200; 166 internal links/assets all 200 (sourcing/ outside the sitemap by design, as found 23 Dec); main dff9dff (packa…",
    "2026-12-24T19:06Z demand +0: Search Console read of 23 Dec (non-local queries with impressions) checked against guide slugs on drafts and main and DEMAND.md: home care agency reporting bui…",
    "2026-12-24T18:58Z build +1: Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry…",
    "2026-12-24T18:28Z partnerships +0: 24 Dec 18:4xZ: second by lane_visitors (11). No organisation reply recorded in ops/state.json since the 14:58Z pass; congregation batch em-1224cg01-05 (12:45Z)…",
@@ -55870,9 +55880,7 @@
    "2026-12-23T20:20Z search +0: 23 Dec 20:2xZ, new Make read 18:56Z (23 Nov-20 Dec, page rows): high-impression pages with few clicks checked against their live titles and descriptions: does-…",
    "2026-12-23T20:18Z distribution +0: 23 Dec 20:3xZ: the only new local asset since the last pass is the Winnetka who-to-call page (live 15:32Z), which already has its operator handoffs (email_draf…",
    "2026-12-23T20:18Z partnerships +1: 23 Dec 20:3xZ: read today's 5 person replies (monitor). One needs a reply: faith-community outreach lead answered the families question (advocacy with staff, v…",
-   "2026-12-23T19:30Z build +0: 23 Dec 19:4xZ: the read the 18:28Z plan waited for is on file. 16 town pages are on main (incl. Highland Park, Lake Forest, Des Plaines, Park Ridge, Niles, Dee…",
-   "2026-12-23T19:30Z search +0: 23 Dec 19:4xZ, with the Make read of 23 Dec (to 20 Dec) on file: local decision queries (assisted living, memory care, nursing home + Evanston) all at 65-91 wi…",
-   "2026-12-23T18:28Z build +0: 23 Dec 18:4xZ: Winnetka page live 15:16Z (#471); next town waits on the 23 Dec Search Console read, not on file; #476 unshipped awaits the cut. Nothing new to …"
+   "2026-12-23T19:30Z build +0: 23 Dec 19:4xZ: the read the 18:28Z plan waited for is on file. 16 town pages are on main (incl. Highland Park, Lake Forest, Des Plaines, Park Ridge, Niles, Dee…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
