@@ -42881,7 +42881,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScj9CBPhYxwBZkbBuf",
-   "utc": "2026-12-24T12:41Z",
+   "utc": "2026-12-24T12:43Z",
    "since_utc": "2026-12-24T12:12Z",
    "stock_ready_start": 33,
    "productive_min": 27,
@@ -42891,10 +42891,10 @@
    ],
    "time_s": {
     "tasks": 193,
-    "planning": 166,
+    "planning": 298,
     "stock": 1406
    },
-   "mark_utc": "2026-12-24T12:41:25Z",
+   "mark_utc": "2026-12-24T12:43:37Z",
    "stock_ready_last": 38
   },
   "monitor": {
@@ -55140,9 +55140,9 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-23T12:48Z",
-    "next_check_utc": "2026-12-24T12:48Z",
-    "last_result": "23 Dec: quotecheck --all on main d35d50f (141 guides). All non-FOUND results trace to pages the checker cannot read today, not to changed sources: nilestownshipgov.com serves a bot challenge page (396 chars), which explains the NOT FOUNDs on skokie, lincolnwood, morton-grove, niles and glenview who…",
+    "last_checked_utc": "2026-12-24T12:43Z",
+    "next_check_utc": "2026-12-25T00:43Z",
+    "last_result": "24 Dec 12:4xZ: quotecheck on main 9a1335e (#473 merged 23 Dec) for the 10 guides #473 changed. The 3 whose sources all load (caregiver-support-groups-evanston, evanston-, wilmette-, winnetka-who-to-call) are 104 of 104 FOUND; estate-recovery 15/15 and prepaid-funeral 37/37. Each of those two has 1 …",
     "last_added": 0
    },
    {
@@ -55299,6 +55299,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-24T12:43Z live-accuracy +0: 24 Dec 12:4xZ: quotecheck on main 9a1335e (#473 merged 23 Dec) for the 10 guides #473 changed. The 3 whose sources all load (caregiver-support-groups-evanston,…",
    "2026-12-24T12:16Z operator-next +0: Re-read growth.json, state.json and NEXT.md since the 23 Dec pass. The 24 Dec block is written: 3 emails in order, with em-1224w07's condition confirmed (Winne…",
    "2026-12-24T02:42Z publish-ready +0: Only qualifying drafts page (idph-list) is in open batch #384, held for owner line D (excluded); drafts text unchanged since last check (drafts HEAD 476bda8 to…",
    "2026-12-24T02:42Z draft-review +0: drafts vs main slug diff today: 1 page not on main (licensed-assisted-living-near-evanston-idph-list), packet exists with counts, verdict and Corrections verif…",
@@ -55357,8 +55358,7 @@
    "2026-12-20T00:47Z draft-review +0: drafts vs main slugs: one page not on main (licensed-assisted-living-near-evanston-idph-list); it has a packet with corrections verified. Nothing to review.",
    "2026-12-19T23:22Z channel-yield +0: Read cloud.json metrics.per_tag (27 tags) for 12-19 Dec: no tag produced a tour-form view, tour request or inquiry; the best gave 1-2 genuine visits (sheet-wtc…",
    "2026-12-19T19:03Z search-console +0: 19 Dec read (supervising session, gsc-2026-12-19-chrome.md, 20 Nov-17 Dec) is newer than the 16 Dec read. Local queries: all 24 placed on ops/research/decision…",
-   "2026-12-19T14:57Z demand-questions +0: 19 Dec 15:0xZ: drafts DEMAND.md ## Open still holds the same 3 topics (help-refusal, Evanston lease before a move, staying home alone in winter) = the lane's t…",
-   "2026-12-19T14:34Z live-accuracy +0: 19 Dec 14:5xZ: quotecheck --all on main 25d2e8b (build reproduces main byte for byte): 121 guides, all quotations FOUND except 7 guides. None is a source chang…"
+   "2026-12-19T14:57Z demand-questions +0: 19 Dec 15:0xZ: drafts DEMAND.md ## Open still holds the same 3 topics (help-refusal, Evanston lease before a move, staying home alone in winter) = the lane's t…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
