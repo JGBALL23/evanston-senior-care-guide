@@ -493,21 +493,6 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
-  },
-  {
-   "id": "ACQ-1618",
-   "task": "THE ANSWERERS BY WHAT THEY KEEP, AND THE ACCURACY AUDIT. The owner, 24 Dec 2026: 'Review previous successful conversations for appropriate opportunities to advance the relationship within existing communication safeguards.' 'Test different approaches, measure the entire journey from first contact to qualified visitor and inquiry.' Read ops/strategy/lessons/2026-12-24-verification-led-acquisition.md (sections 4 and 6). (1) THE TABLE: extend ops/operator/verify_funnel.py with --by-organisation and write ops/operator/answerers.md from it (organisations only, never a person's name): for each organisation that answered and is not closed (42 on 24 Dec), the first email's kind and day, hours to the answer, what the answer did to a page and whether the organisation was told, what it keeps for the families it meets (a resource page with its address, a directory process, a newsletter, a desk, nothing), the prepared next step and its day, what placement_watch shows, visits on its tag. Add every keeper page to ops/research/placement_watch.json. Where the prepared step does not fit what the organisation keeps, write the one that does. Order the nfa items so that programme offices (State and City desks that keep no page for families) go last, after the first answers are read: a no from an office that checks our lines closes it for good. (2) THE ACCURACY AUDIT (test X17, ledger KEEPER-ACCURACY-NOTE): read each keeper page against the primary sources our pages already cite, the answerers' pages first, then offices with one unanswered email, then keepers never written to. List every number, hours, programme name or link on it that its primary source no longer supports, with both readings and the date (ops/research). For each page with a finding, ONE note for the operator: what their page says, what the source says today with its address, nothing asked; the town's sheet named as something they may adapt or link without asking; the default line. No note where nothing is wrong; none to an office that has had its one follow-up and never answered; a page that refuses readers is not read around (ops/operator/walled-sites.md).",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "supervisor",
-   "key": "answerers-and-accuracy-audit-20261224",
-   "priority": 1,
-   "evidence": "Supervising session's review of 24 Dec 2026 (the lesson file, section 8): 42 organisations answered, none waits on us, ten promised changes are live, 18 hold a prepared step, two public pages list the guide, Search Console counts 0 outside links. ops/research/assumption-answer-is-placement-2026-12-18.md: both placements came from a keeper running a process of its own. PJ14 read 24 Dec: a second question to nine offices, three answers, no page names the guide.",
-   "expected_tour_acquisition_value": "A resource page that an office keeps for older residents is where a family in that town starts; a page put right by our note is the likeliest place for the town's sheet to be named and linked. One table shows, organisation by organisation, where the journey stops.",
-   "executor": "worker (the table, the audit and the notes in ops/growth.json; the supervising session sends)",
-   "done_when": "ops/operator/answerers.md holds every open answerer with what it keeps and its next step; the audit's findings stand in ops/research with both readings each; each finding has a ready note in ops/growth.json or a reason why not; ledger KEEPER-ACCURACY-NOTE carries pages read and pages with a finding.",
-   "status": "ready",
-   "found_utc": "2026-12-24T20:08Z"
   }
  ],
  "completed": [
@@ -42499,6 +42484,27 @@
    },
    "lesson": "The town pages already name what allowed hosts offer; growing the check's supply now means adding a local-government host per line (named under Tests changed) or writing pages by need.",
    "done_utc": "2026-12-24T20:38Z"
+  },
+  {
+   "id": "ACQ-1618",
+   "task": "THE ANSWERERS BY WHAT THEY KEEP, AND THE ACCURACY AUDIT. The owner, 24 Dec 2026: 'Review previous successful conversations for appropriate opportunities to advance the relationship within existing communication safeguards.' 'Test different approaches, measure the entire journey from first contact to qualified visitor and inquiry.' Read ops/strategy/lessons/2026-12-24-verification-led-acquisition.md (sections 4 and 6). (1) THE TABLE: extend ops/operator/verify_funnel.py with --by-organisation and write ops/operator/answerers.md from it (organisations only, never a person's name): for each organisation that answered and is not closed (42 on 24 Dec), the first email's kind and day, hours to the answer, what the answer did to a page and whether the organisation was told, what it keeps for the families it meets (a resource page with its address, a directory process, a newsletter, a desk, nothing), the prepared next step and its day, what placement_watch shows, visits on its tag. Add every keeper page to ops/research/placement_watch.json. Where the prepared step does not fit what the organisation keeps, write the one that does. Order the nfa items so that programme offices (State and City desks that keep no page for families) go last, after the first answers are read: a no from an office that checks our lines closes it for good. (2) THE ACCURACY AUDIT (test X17, ledger KEEPER-ACCURACY-NOTE): read each keeper page against the primary sources our pages already cite, the answerers' pages first, then offices with one unanswered email, then keepers never written to. List every number, hours, programme name or link on it that its primary source no longer supports, with both readings and the date (ops/research). For each page with a finding, ONE note for the operator: what their page says, what the source says today with its address, nothing asked; the town's sheet named as something they may adapt or link without asking; the default line. No note where nothing is wrong; none to an office that has had its one follow-up and never answered; a page that refuses readers is not read around (ops/operator/walled-sites.md).",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "answerers-and-accuracy-audit-20261224",
+   "priority": 1,
+   "evidence": "Supervising session's review of 24 Dec 2026 (the lesson file, section 8): 42 organisations answered, none waits on us, ten promised changes are live, 18 hold a prepared step, two public pages list the guide, Search Console counts 0 outside links. ops/research/assumption-answer-is-placement-2026-12-18.md: both placements came from a keeper running a process of its own. PJ14 read 24 Dec: a second question to nine offices, three answers, no page names the guide.",
+   "expected_tour_acquisition_value": "A resource page that an office keeps for older residents is where a family in that town starts; a page put right by our note is the likeliest place for the town's sheet to be named and linked. One table shows, organisation by organisation, where the journey stops.",
+   "executor": "worker (the table, the audit and the notes in ops/growth.json; the supervising session sends)",
+   "done_when": "ops/operator/answerers.md holds every open answerer with what it keeps and its next step; the audit's findings stand in ops/research with both readings each; each finding has a ready note in ops/growth.json or a reason why not; ledger KEEPER-ACCURACY-NOTE carries pages read and pages with a finding.",
+   "status": "done",
+   "found_utc": "2026-12-24T20:08Z",
+   "result": "(1) ops/operator/verify_funnel.py --by-organisation added (organisations only); ops/operator/answerers.md written: 37 open answerers (42 less those closed for good) with first email, hours to answer, outcome, what each keeps (read on its own site 24 Dec: resource page 7, directory 2, newsletter 7, desk 9, nothing 11, unreadable 1; ops/operator/answerers_keeps.json) and the prepared step. Steps that did not fit: 5 nfa offers to businesses that keep nothing for families set to hold; 2 nfa items to City/State programme desks moved to 5 Jan, after the first answers. 3 keeper pages added to placement_watch. (2) Audit: 7 resource pages, 141 items, 4 pages with a finding (ops/research/keeper-accuracy-audit-2026-12-24.md, both readings each); 4 notes ready in ops/growth.json from 28 Dec (disclosure_check PASS, similarity_guard clean); no note for the 3 without a finding. Ledger KEEPER-ACCURACY-NOTE updated. Caveat: the 'we wrote after' column is computed from the record by domain and may miss replies filed under another tag.",
+   "deliverable": {
+    "type": "research_report",
+    "ref": "ops/operator/answerers.md; ops/research/keeper-accuracy-audit-2026-12-24.md"
+   },
+   "done_utc": "2026-12-24T20:47Z"
   }
  ],
  "blocked": [],
@@ -42509,7 +42515,7 @@
   "picked": "none",
   "why": "Worked: technical and conversion planned +0 (clean live crawl, main checks pass); stopped: no-worthwhile-work; resume: owner line D/MODEL or the Search Console read ending after 27 Dec"
  },
- "last_verified_action": "ACQ-1617 done 2026-12-24T20:38Z: PR #487 (review only): one service line on the Winnetka town page, the Winnetka-Northfield Public Library District's home delivery, quoted from its own page re…",
+ "last_verified_action": "ACQ-1618 done 2026-12-24T20:47Z: (1) ops/operator/verify_funnel.py --by-organisation added (organisations only); ops/operator/answerers.md written: 37 open answerers (42 less those closed for …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43595,7 +43601,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScE4hrUeb8wF9prcnf",
-   "utc": "2026-12-24T20:38Z",
+   "utc": "2026-12-24T20:47Z",
    "since_utc": "2026-12-24T20:12Z",
    "stock_ready_start": 38,
    "deliverables": [
@@ -43604,13 +43610,14 @@
     "pr:PR #486",
     "verification:ops/reviews/live/winnetka-who-to-call.md",
     "verification:ops/reviews/live/winnetka-who-to-call.md",
-    "pr:PR #487; ops/growth.json fu-1229w01"
+    "pr:PR #487; ops/growth.json fu-1229w01",
+    "research_report:ops/operator/answerers.md; ops/research/keeper-accuracy-audit-2026-12-24.md"
    ],
    "time_s": {
-    "tasks": 1506,
+    "tasks": 2041,
     "monitor": 101
    },
-   "mark_utc": "2026-12-24T20:38:47Z",
+   "mark_utc": "2026-12-24T20:47:42Z",
    "productive_min": 5
   },
   "monitor": {
