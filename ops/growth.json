@@ -1035,7 +1035,6 @@
   ]
  },
  "log": [
-  "2026-12-04 worker cse_014eaiSeQaYVFtHWGjDtQ45u: F647 cold email benchmarks (Hunter 4.5%, Belkins 0.45%): 0 human replies from ~25 sends (9 of the first 13 faulty) is within normal range; judge PJ08 replies at 60 clean sends, not before.",
   "2026-12-04 worker (F341): em-1128b tip text gains one limitation sentence (HelpLine weekday hours, re-read on IDoA's page today).",
   "2026-12-04 worker: F671/F672 studies -> two PJ08 first-email versions (hand-over moments, advice ask) and a three-arm rotation rule for the operator",
   "2026-12-04 worker: F675 employer staff-newsletter item banked (reply case); F676 desk-copy follow-up held for one package line",
@@ -1074,7 +1073,8 @@
   "2026-12-22T21:10Z cse_014eaiSbdqfcnxitTR3vQ16g: 2 resource-share emails (em-1224sb01/02, senior buildings in Rogers Park) for 24 Dec; 11 other buildings DROP with reasons (ACQ-1537).",
   "2026-12-23T03:50Z worker: reply_draft ready for the operator (funeral home answered the 22 Dec Medicaid pre-planning question; reply gives the guide's link they asked for). Demand evidence: prepaid funeral / irrevocable funeral trust under Illinois Medicaid.",
   "2026-12-23T17:4xZ cse_014eaiSerZjfScPZ5a6Tf2r8: brief set for 23 Dec; reply check of 4 new organisation messages, no reply draft needed; no pending post.",
-  "2026-12-24T12:4xZ cse_014eaiScj9CBPhYxwBZkbBuf: ACQ-1594: 14 stale post texts set to hold with reasons; 8 given dated rows (31 Dec to 25 Jan) in NEXT.md section 1; fb-edg-1212 left to the supervising session (24 Dec)."
+  "2026-12-24T12:4xZ cse_014eaiScj9CBPhYxwBZkbBuf: ACQ-1594: 14 stale post texts set to hold with reasons; 8 given dated rows (31 Dec to 25 Jan) in NEXT.md section 1; fb-edg-1212 left to the supervising session (24 Dec).",
+  "2026-12-24T12:2xZ cse_014eaiScj9CBPhYxwBZkbBuf: sweep operator-next: order-f694 set to hold (superseded); np-1209a re-dated to 5 Jan; 24/28/29 Dec email blocks written into NEXT.md."
  ],
  "ready": [
   {
@@ -2659,9 +2659,11 @@
    "org": "The Daily Northwestern (City desk)",
    "status": "ready",
    "tag": "np-1209a",
-   "not_before_utc": "2026-12-09T14:00Z",
+   "not_before_utc": "2027-01-05T15:00Z",
    "file": "ops/proposals/np-1209a-daily-northwestern-city-desk.md",
-   "note": "Route: City desk role inbox, city at dailynorthwestern.com (contact page, 4 Dec 2026: tips, press releases, story ideas); email only, no account or form, no stated rules. Operator sends from the guide's address in Gmail's own window, after em-1128b has gone (third and last press-class tip before a response); check in:sent to:dailynorthwestern.com first; disclosure line included; if no reply by 18 Dec, no follow-up before the January quarter. Kill 15 Jan 2027 at under 3 visits and no mention. Gmail in:sent dailynorthwestern.com checked 4 Dec 2026 by the main session: nothing sent."
+   "note": "Route: City desk role inbox, city at dailynorthwestern.com (contact page, 4 Dec 2026: tips, press releases, story ideas); email only, no account or form, no stated rules. Operator sends from the guide's address in Gmail's own window, after em-1128b has gone (third and last press-class tip before a response); check in:sent to:dailynorthwestern.com first; disclosure line included; if no reply by 18 Dec, no follow-up before the January quarter. Kill 15 Jan 2027 at under 3 visits and no mention. Gmail in:sent dailynorthwestern.com checked 4 Dec 2026 by the main session: nothing sent.",
+   "not_before_utc_was": "2026-12-09T14:00Z",
+   "redated": "24 Dec 2026 (cse_014eaiScj9CBPhYxwBZkbBuf, sweep operator-next): never sent since 9 Dec and in no block. Its own file says the paper prints only in academic weeks; re-dated to the first week of January. Operator: confirm the winter quarter has started on the paper or university calendar, and re-read the contact page route, before sending."
   },
   {
    "type": "email_draft",
@@ -2760,12 +2762,14 @@
    "project": "PJ08",
    "source": "F694",
    "org": "PJ08 send queue (order only, no new organization)",
-   "status": "ready",
+   "status": "hold",
    "tag": "order-f694",
    "not_before_utc": "2026-12-10T14:00Z",
    "file": "ops/proposals/F694-80-20-send-order.md",
    "note": "Send the ready PJ08 drafts in this file's rank order within the existing daily limits; every item keeps its own duplicate check and gates. F592 follow-up arms, the veterans pair, em-1203p, press items and holds untouched. Metric: replies and em- visitors, Tier 1 vs Tier 3. Read 23 Dec 2026, kill 31 Dec 2026. | ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): ELECTED OFFICES FIRST: from 8 Dec 14:30Z the five elected-office emails (em-1207t, em-1207v, em-1210p06, em-1210p07, em-1208e, send_order 1-5) go before every item of this order; from 9 Dec 14:30Z the rest of the class (ops/proposals/elected-offices-2026-12.md section B) goes first the same way. Ranks below are unchanged. | ACQ-780 (worker cse_014eaiSckpPrpHbS9GCz8vrv, 8 Dec 2026): VERIFY BATCH 3 SECOND: from 10 Dec 14:30Z the five verify emails em-1210w01 to em-1210w05 (ops/proposals/verify-batch3-2026-12.md) go right after the elected offices and before verify batch 1 and the A, B, C and D batches. Ranks below are unchanged.",
-   "created_utc": "2026-12-04T07:11Z"
+   "created_utc": "2026-12-04T07:11Z",
+   "hold_reason": "superseded: an order for the PJ08 drafts of 4 Dec under limits that no longer stand (fixed daily caps removed 22 Dec); those drafts have shipped or been re-dated. Nothing to send.",
+   "hold_utc": "2026-12-24 (cse_014eaiScj9CBPhYxwBZkbBuf, sweep operator-next)"
   },
   {
    "type": "email_draft",
