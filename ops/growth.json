@@ -1036,7 +1036,6 @@
   "set_by": "cse_014eaiScj9CBPhYxwBZkbBuf"
  },
  "log": [
-  "2026-12-04 worker: F671/F672 studies -> two PJ08 first-email versions (hand-over moments, advice ask) and a three-arm rotation rule for the operator",
   "2026-12-04 worker: F675 employer staff-newsletter item banked (reply case); F676 desk-copy follow-up held for one package line",
   "2026-12-04 worker: F673 NSSC follow-up rewritten for the intake-team route (care coordination units class); F674 discovery question for new first contacts",
   "2026-12-04 worker: F696 Caring Transitions offices (Evanston & Skokie, Northern Illinois) recorded in orgs as hold: form and phone only",
@@ -1075,7 +1074,8 @@
   "2026-12-23T17:4xZ cse_014eaiSerZjfScPZ5a6Tf2r8: brief set for 23 Dec; reply check of 4 new organisation messages, no reply draft needed; no pending post.",
   "2026-12-24T12:1xZ cse_014eaiScj9CBPhYxwBZkbBuf: ACQ-1594: 14 stale post texts set to hold with reasons; 8 given dated rows (31 Dec to 25 Jan) in NEXT.md section 1; fb-edg-1212 left to the supervising session (24 Dec).",
   "2026-12-24T12:1xZ cse_014eaiScj9CBPhYxwBZkbBuf: sweep operator-next: order-f694 set to hold (superseded); np-1209a re-dated to 5 Jan; 24/28/29 Dec email blocks written into NEXT.md.",
-  "2026-12-24T12:4xZ cse_014eaiScj9CBPhYxwBZkbBuf: stock congregation +5 (em-1224cg01 to cg05, dated 24 Dec 14:30Z, may roll to 28 Dec; three read at send time)."
+  "2026-12-24T12:4xZ cse_014eaiScj9CBPhYxwBZkbBuf: stock congregation +5 (em-1224cg01 to cg05, dated 24 Dec 14:30Z, may roll to 28 Dec; three read at send time).",
+  "2026-12-24T12:5xZ cse_014eaiScj9CBPhYxwBZkbBuf: fu-0111g02 added (the one follow-up after the 23 Dec \"after the holidays\" reply; 11 Jan)."
  ],
  "ready": [
   {
@@ -20156,6 +20156,34 @@
    "domain_sha256": "60456fca08ceed84",
    "note": "READ AT SEND TIME: the site refuses this environment (HTTP 406), so the address and the committee were not confirmed by this session. Send only if both are on the congregation's own page in the browser that day; otherwise hold. Record hashes clear; Gmail in:sent clear (Gmail account); MX present; disclosure_check and similarity_guard PASS.",
    "chars": 816
+  },
+  {
+   "type": "followup_draft",
+   "for": "operator",
+   "source": "answer to placement: the one follow-up after a congregation's 'after the holidays' reply (cse_014eaiScj9CBPhYxwBZkbBuf)",
+   "class": "congregation follow-up",
+   "status": "ready",
+   "route": "email",
+   "not_before_utc": "2027-01-11T14:30Z",
+   "not_after_utc": "2027-01-22T23:00Z",
+   "weekend_ok": false,
+   "file": "ops/proposals/followup-pastoral-team-2027-01.md",
+   "condition": "Skip if the church has written again, declined or opted out by the send day.",
+   "created_utc": "2026-12-24T12:5xZ",
+   "credibility": false,
+   "credibility_rule": "reply in the organisation's thread (no credibility line, no P.S.)",
+   "follow_up": true,
+   "in_thread": true,
+   "frame": "one follow-up after their reply: a page for the families, no ask",
+   "org": "St. Luke's Lutheran Church, Care for Members, Park Ridge (thread)",
+   "tag": "fu-0111g02",
+   "subject": "Re: A question for St. Luke's home visitors",
+   "domain_sha256": "6b285a1d045f483d",
+   "page": "/guides/park-ridge-who-to-call/",
+   "send_to": "reply in the thread of em-1215g02 (their message of 23 Dec)",
+   "follow_up_to": "em-1215g02",
+   "chars": 715,
+   "note": "Page 200 on 24 Dec 2026; disclosure_check --kind reply PASS."
   }
  ]
 }
