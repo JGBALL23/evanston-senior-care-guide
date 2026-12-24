@@ -135,7 +135,7 @@
    "unexplored": "From answer to placement (entry ANSWER-TO-PLACEMENT).",
    "sources": "ops/strategy/lessons/2026-12-24-verification-led-acquisition.md; ops/operator/verify_funnel.py; ops/GROWTH-LOOP.md assumptions 7 and 9; planner/projects PJ12; ops/research/placement_watch.py",
    "first_utc": "2026-12-18T00:00Z",
-   "updated_utc": "2026-12-24T21:38Z",
+   "updated_utc": "2026-12-24T21:54Z",
    "updated_by": "supervising session",
    "volume": {
     "attempt": "One first email asking an organisation to check one line about its own service on a live page (one operator slot; the worker drafts it).",
@@ -150,16 +150,8 @@
     "scale_when": "At least 1 in 10 answers becomes a public listing or link, or a check brings a correction on a page that ranks for a local decision search.",
     "stop_when": "The next 20 answers bring no listing or link and no page of theirs changes.",
     "risks": "An organisation asked twice; a line about its service that is wrong on our page when it reads it.",
-    "updated_utc": "2026-12-24T21:38Z",
+    "updated_utc": "2026-12-24T21:54Z",
     "changes": [
-     {
-      "utc": "2026-12-23T00:44Z",
-      "by": "cse_014eaiSdkfVJFMBTxKNSWNkd",
-      "keys": [
-       "next_step",
-       "now"
-      ]
-     },
      {
       "utc": "2026-12-24T12:17Z",
       "by": "cse_014eaiScj9CBPhYxwBZkbBuf",
@@ -220,9 +212,16 @@
       "keys": [
        "next_step"
       ]
+     },
+     {
+      "utc": "2026-12-24T21:54Z",
+      "by": "supervising session",
+      "keys": [
+       "next_step"
+      ]
      }
     ],
-    "next_step": "Worker: the supply. Every line about a local service that helps a page's reader is a check with genuine editorial value (the owner, 24 Dec: 'Every verification request must have genuine editorial value. Never manufacture reasons to contact organizations, misrepresent relationships or imply endorsement.'). His list of that day: hospitals and rehabilitation centres, senior living communities, government agencies, townships and municipalities, libraries, religious organisations, senior centres, caregiver organisations, healthcare professionals, nonprofits, community organisations and whatever else serves the reader. Candidates: the research file of 24 Dec once it is in ops/research (verification-opportunities). The day a package makes a line live, its check or form item is in ops/growth.json for the next sending day. Senior living communities: lines and texts are PREPARED; whether those emails go is the owner's (his employer; put to him in the daily update of 25 Dec); Westminster Place is never contacted. Operator: checks go first in every round; every answer is closed the same working day.",
+    "next_step": "Worker: the supply. Every line about a local service that helps a page's reader is a check with genuine editorial value (the owner, 24 Dec: 'Every verification request must have genuine editorial value. Never manufacture reasons to contact organizations, misrepresent relationships or imply endorsement.'). His list of that day: hospitals and rehabilitation centres, senior living communities, government agencies, townships and municipalities, libraries, religious organisations, senior centres, caregiver organisations, healthcare professionals, nonprofits, community organisations and whatever else serves the reader. COUNTED 24 Dec (ops/research/named-organisations-2026-12-24.md; python3 -I ops/research/named_orgs.py): the 147 live pages link to 95 outside domains, 61 already written to, 8 local organisations named and never asked (task verify-pool-never-asked-20261224, for Monday 28 Dec). The play is held by supply, so the next pages are the ones a family needs that name local services: who to call at each hospital when a discharge is coming (task hospital-who-to-call-page-20261224), then the pages by need ranked by evidence that families look (task verify-supply-pages-by-need-20261224). A page is built for its reader and never to have someone to write to. The day a package makes a line live, its check or form item is in ops/growth.json for the next sending day; the script is run again after every such package. Senior living communities: lines and texts are PREPARED; whether those emails go is the owner's (his employer; put to him in the daily update of 25 Dec); Westminster Place is never contacted. Operator: checks go first in every round; every answer is closed the same working day.",
     "who": "worker"
    },
    "running_since_utc": "2026-12-24T20:07Z",
@@ -649,16 +648,17 @@
    "approach": "Families leaving a hospital or rehabilitation stay",
    "status": "running",
    "hypothesis": "A family told that a parent cannot go home decides within days.",
-   "tried": "Marked 'no public route' on 22 Nov; a look at professional channels on 15 Dec found them paid or in person; a questions sheet for the day of discharge is live and offered in follow-ups (project PJ33, first read 21 Dec).",
-   "result": "Not read yet.",
+   "tried": "Marked 'no public route' on 22 Nov; a look at professional channels on 15 Dec found them paid or in person; a questions sheet for the day of discharge is live and offered in follow-ups (project PJ33, first read 21 Dec). 24 Dec: a page of who to call at each hospital when a discharge is coming is in the queue (task hospital-who-to-call-page-20261224), with one check per hospital office it names once it is live: the first route that needs neither a visit nor money.",
+   "result": "Not read yet. 24 Dec 2026: no live page names a hospital near Evanston, so no check could go to one (worker, 21:32Z; ops/research/named-organisations-2026-12-24.md).",
    "why": "The people who prepare a discharge are reached in person or through paid services, which the worker cannot use; the sheet is the route that needs neither.",
-   "unknown": "Whether the sheet is fetched and passed on; whether a hospital's family-resources page would list it.",
-   "reopen_when": "The read of 21 Dec; a recommendation to the owner if an in-person or paid route looks worth it.",
+   "unknown": "Whether a hospital's care-management or patient-relations office answers a check about its own line as townships and libraries do (46 in 100); whether such an office keeps the page or the sheet; whether the sheet is fetched and passed on.",
+   "reopen_when": "Running: the page live and its checks sent; read 14 and 28 days after the sends. A recommendation to the owner if an in-person or paid route looks worth it.",
    "unexplored": "",
    "sources": "ops/research/hospital-discharge-channels-2026-12-15.md; planner/projects PJ33",
    "first_utc": "2026-12-18T00:00Z",
-   "updated_utc": "2026-12-18T18:10Z",
-   "updated_by": "audit of 18 Dec 2026 (seeded from the records named under sources)"
+   "updated_utc": "2026-12-24T21:54Z",
+   "updated_by": "supervising session",
+   "running_since_utc": "2026-12-24T21:54Z"
   },
   {
    "id": "NEWSLETTERS",
