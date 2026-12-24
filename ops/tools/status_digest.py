@@ -60,6 +60,8 @@ def main():
         "addenda_count": len(j.get("addenda") or []) if isinstance(j.get("addenda"), list) else j.get("addenda"),
         "next_due": (j.get("next_due") or [])[:4], "wake_minutes": j.get("wake_minutes"),
         "helper": j.get("helper"),
+        "lessons": ({"newest": (g("lessons", "newest") or [])[:3],
+                     "search": "python3 ops/loopctl.py lessons WORD (evidence for judgment, not rules)"} if j.get("lessons") else None),
         "full_status": "%s (%d characters); read a field with python3 -c" % (a.out, len(raw)),
     }
     print(json.dumps(d, indent=0, ensure_ascii=False))

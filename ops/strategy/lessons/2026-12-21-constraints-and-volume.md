@@ -22,6 +22,9 @@ What can you immediately improve? What can you execute today? What have we previ
 
 | Date | Principle | What | Class | Result |
 |---|---|---|---|---|
+| 24 Dec | 1, 2, 9 | The video read again in full by the supervising session (the owner sent its address a second time). The nine principles stand. Its first step is the owner's own decisions and time, before any volume: the plays that can end in a family's inquiry this month wait on decisions only he can make, and he is told so with what waiting costs | researched | in his update of 24 Dec |
+| 24 Dec | 5, 6 | Every email on record counted by what it did; the check of one line is answered eleven times as often as an offer; its supply is grown by lines that help a reader, and the counts are one command (ops/operator/verify_funnel.py) | implemented | ledger EMAIL-VERIFY-LINE running again |
+| 24 Dec | 7 | A practitioner's comment on a live page acted on in under two hours and answered the same afternoon | launched | read at her next message |
 | 22 Dec | 4, 5 | Checked where hospital discharge staff look: Endeavor's North Shore hospitals use their own findhelp site (833 patients in 2025). findhelp.org itself lists only direct services, so the released findhelp form will likely be declined; the customer route (Endeavor adds it) was prepared as one form for the operator (fm-1222e01) | prepared | the answer, recorded under DIRECTORIES |
 | 22 Dec | 5, 6, 8 | Tuesday ad for Glenview - Northbrook Neighbors (66.1K members, joined since 18 Nov, never posted to): rules read word for word, text written, queued for the operator's Tuesday window | prepared | read at +48 hours by its tag |
 | 22 Dec | 9 | Every item waiting for the owner checked against the rule of his that holds it; three were not his (the Tuesday ad, the admin email for the seven-town group, a findhelp request) | implemented | three attempts opened |

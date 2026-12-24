@@ -1524,6 +1524,31 @@ def ledger_brief(led):
             "read": "python3 ops/loopctl.py ledger (one line each) | ledger ID (one in full) | ledger-set --from FILE"}
 
 
+def lessons_path():
+    return os.path.join(os.path.dirname(ledger_path()), "lessons", "INDEX.md")
+
+
+def lessons_rows():
+    try:
+        with open(lessons_path(), encoding="utf-8") as fh:
+            return [ln.strip() for ln in fh if ln.startswith("| 20")]
+    except OSError:
+        return []
+
+
+def lessons_brief():
+    """The lessons index in a few lines (24 Dec 2026; the owner: "Future sessions should retrieve relevant lessons
+    automatically and apply them to new situations."). A lesson is evidence for judgment, never a rule."""
+    rows = lessons_rows()
+    if not rows:
+        return None
+    cells = [[c.strip() for c in r.strip("|").split("|")] for r in rows]
+    return {"lessons": len(rows), "newest": ["%s: %s" % (c[0], c[1][:150]) for c in cells[:5] if len(c) > 1],
+            "read": "ops/strategy/lessons/INDEX.md (one line each) | python3 ops/loopctl.py lessons WORD [WORD ...]",
+            "use": "before a look, a stop statement or a new kind of attempt, search the word that names it; a lesson "
+                   "is evidence for judgment: it holds back no prepared step and it is not a rule"}
+
+
 # ---------------------------------------------------------------- v5.2 (21 Dec 2026): THE CONSTRAINT
 # Owner, 21 Dec 2026: "Identify the largest constraint preventing business growth, concentrate resources on
 # overcoming it, measure the results, and repeat whenever the constraint changes." "High volume directed toward the
@@ -2893,6 +2918,9 @@ def main():
             if isinstance(st.get("strategy"), dict):
                 st["strategy"]["brief"] = strategy_brief(d, now)
         st["ledger"] = ledger_brief(ledger_load())
+        lb_ = lessons_brief()
+        if lb_:
+            st["lessons"] = lb_
         cv_ = constraint_view(d, now, a.cloud, a.run or holder_ or None)
         if cv_:
             st = dict([("constraint", cv_)] + list(st.items()))
@@ -3812,6 +3840,17 @@ def main():
              "already_had_a_task": [s_["pr"] for s_ in usv_["stuck"] if s_["task"]],
              "how": "python3 ops/loopctl.py unshipped prints RE-CUT ON MAIN; read ANNEX build and ANNEX review first"
                     + ("; %d at once: IN A ROW (its last part)" % len(added_) if len(added_) > 1 else "")})
+
+    if cmd == "lessons":
+        words_ = [w.lower() for w in args]
+        rows_ = [r for r in lessons_rows() if all(w in r.lower() for w in words_)]
+        led_l_ = [e for e in ledger_load()["entries"] if isinstance(e, dict)]
+        hits_ = [{"id": e.get("id"), "status": e.get("status"), "result": short(e.get("result") or "", 200)}
+                 for e in led_l_ if words_ and all(w in json.dumps(e, ensure_ascii=False).lower() for w in words_)]
+        out({"words": words_, "lessons": [[c.strip() for c in r.strip("|").split("|")][:4] for r in rows_],
+             "ledger": hits_[:12],
+             "how": "ops/strategy/lessons/INDEX.md, one line each; add a line when something is learned, correct and date a "
+                    "line when the evidence changes. A lesson is evidence for judgment, not a rule."})
 
     if cmd == "ledger":
         led_ = ledger_load()
