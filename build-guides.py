@@ -32330,6 +32330,27 @@ SHARE_GUIDES = (
     # siblings over the holidays.
     "tour-assisted-living-holiday-week-evanston",
 )
+# 24 Dec 2026 (ESCG worker ACQ-1633, research
+# ops/research/audience-and-channels-2026-12-24.md on ops/operator-state): a
+# family rarely decides alone, so the same line stands on every guide where a
+# decision is shared: the library's categories for choosing and checking a
+# community, costs and paying with Medicaid, the guides on moving, and the
+# family-meeting guide. Same words, same tag (ref=sib), nothing collected,
+# nothing new counted.
+SHARE_CATEGORIES = ("Checking a community", "Costs", "Paying with Medicaid")
+SHARE_EXTRA = (
+    "family-meeting-parent-care-siblings-illinois",
+    "how-long-to-move-into-assisted-living-illinois",
+    "parent-belongings-moving-assisted-living-evanston",
+    "parent-move-in-with-you-or-assisted-living-illinois",
+    "moving-parent-to-illinois-from-another-state",
+    "talk-to-parent-about-assisted-living-illinois",
+)
+
+
+def shares(slug):
+    return (slug in SHARE_GUIDES or slug in SHARE_EXTRA
+            or (slug in CARDS and CARDS[slug][0] in SHARE_CATEGORIES))
 
 def share_card(g, head):
     """SHARE CARDS (ACQ-392, 1 Dec 2026): a pasted guide link showed the
@@ -32392,7 +32413,7 @@ def build_guide(g):
                      '<a href="/?ref=%s#assessment">Which care fits? 6 '
                      'questions</a> &mdash; about two minutes, no email.</p>'
                      % tag)
-    if g["slug"] in SHARE_GUIDES:
+    if shares(g["slug"]):
         url = "%s/guides/%s/?ref=sib" % (SITE, g["slug"])
         msg = ("I found this and thought it would help us talk it over: "
                "%s %s" % (strip_tags(g["h1"]), url))
