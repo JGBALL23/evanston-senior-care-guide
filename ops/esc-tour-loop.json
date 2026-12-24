@@ -515,21 +515,6 @@
    "found_utc": "2026-12-24T01:15Z",
    "not_before_utc": "2026-12-24T16:00Z",
    "waiting_for": "PR #477 merged or closed (open and clean at 24 Dec 01:3xZ; the daily cut is at 14:00Z and the merge about 15:10Z). Then ready: cut from the new main."
-  },
-  {
-   "id": "ACQ-1592",
-   "task": "Verify the corrections to parent-on-dialysis-assisted-living-or-nursing-home-illinois",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:parent-on-dialysis-assisted-living-or-nursing-home-illinois:83be571",
-   "priority": 1,
-   "evidence": "drafts commit 83be571",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-24T02:55Z"
   }
  ],
  "completed": [
@@ -41729,6 +41714,28 @@
    },
    "done_utc": "2026-12-24T02:55Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1592",
+   "task": "Verify the corrections to parent-on-dialysis-assisted-living-or-nursing-home-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-on-dialysis-assisted-living-or-nursing-home-illinois:83be571",
+   "priority": 1,
+   "evidence": "drafts commit 83be571",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-24T02:55Z",
+   "result": "Independent reader (second agent, fresh context) checked every sentence drafts 83be571 changed in the dialysis page against Medicare.gov dialysis, ambulance and ESRD pages and the HFS transport page, fetched 2026-12-24: all 4 corrections and 5 additions hold in scope; quotecheck 8/8 FOUND, 7 cited pages readable. Packet now ends 'Corrections verified'; the page qualifies for the publish package.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/parent-on-dialysis-assisted-living-or-nursing-home-illinois.md"
+   },
+   "done_utc": "2026-12-24T02:57Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -41739,7 +41746,7 @@
   "picked": "none",
   "why": "Worked: planned search and demand (+0), model lens re-read against the private table, follow-up pool checked; stopped: no-worthwhile-work; resume: next Search Console read, an owner answer or a reply"
  },
- "last_verified_action": "ACQ-1591 done 2026-12-24T02:55Z: Applied all 4 required corrections and 5 recommended additions from the packet in one drafts commit 83be571 (one new source: Medicare.gov ESRD basics page, fet…",
+ "last_verified_action": "ACQ-1592 done 2026-12-24T02:57Z: Independent reader (second agent, fresh context) checked every sentence drafts 83be571 changed in the dialysis page against Medicare.gov dialysis, ambulance an…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42825,19 +42832,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdYoruTpscy8aJWfyQ",
-   "utc": "2026-12-24T02:55Z",
+   "utc": "2026-12-24T02:57Z",
    "since_utc": "2026-12-24T02:42Z",
    "stock_ready_start": 33,
-   "productive_min": 9,
+   "productive_min": 11,
    "time_s": {
     "planning": 222,
-    "tasks": 585
+    "tasks": 700
    },
-   "mark_utc": "2026-12-24T02:55:27Z",
+   "mark_utc": "2026-12-24T02:57:22Z",
    "deliverables": [
     "guide:drafts 8c6641b",
     "review_packet:ops/reviews/parent-on-dialysis-assisted-living-or-nursing-home-illinois.md",
-    "correction:drafts 83be571"
+    "correction:drafts 83be571",
+    "verification:ops/reviews/parent-on-dialysis-assisted-living-or-nursing-home-illinois.md"
    ]
   },
   "monitor": {
