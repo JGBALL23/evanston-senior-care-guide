@@ -32415,9 +32415,12 @@ def build_guide(g):
                      % tag)
     if shares(g["slug"]):
         url = "%s/guides/%s/?ref=sib" % (SITE, g["slug"])
+        # 24 Dec 2026 (per ops/reviews/live/sibling-line.md): the title is
+        # unescaped, so an apostrophe in it reaches the message as a character,
+        # never as the entity &rsquo;.
         msg = ("I found this and thought it would help us talk it over: "
-               "%s %s" % (strip_tags(g["h1"]), url))
-        subj = quote("For us to read: " + strip_tags(g["h1"]), safe="")
+               "%s %s" % (unescape(strip_tags(g["h1"])), url))
+        subj = quote("For us to read: " + unescape(strip_tags(g["h1"])), safe="")
         body = quote(msg, safe="")
         extra.append('<p class="bridge__go">Deciding with a brother or sister? '
                      'Send them this page by <a href="mailto:?subject=%s&amp;'
