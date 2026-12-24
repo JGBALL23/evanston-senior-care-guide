@@ -493,25 +493,6 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
-  },
-  {
-   "id": "ACQ-1624",
-   "task": "Publish package: port the verified guide report-illinois-home-care-agency (drafts 348f131) to a new publish batch cut from main, run the build, the five checks and the quotation checker, and open one review pull request for the next daily package.",
-   "workstream": "publish",
-   "lane": "publish",
-   "source": "plan",
-   "key": "publish:report-illinois-home-care-agency",
-   "evidence": "ops/reviews/report-illinois-home-care-agency.md (24 Dec 2026): 'Verdict: publish-ready after corrections', 'Corrections verified 2026-12-24'; the page is on drafts 348f131 and not on main dff9dff; open publish batch #384 is held for owner line D (precedent #479 cut from main, 24 Dec).",
-   "expected_tour_acquisition_value": "Search Console read of 23 Dec shows home care agency reporting queries (22 impressions) with no live page answering them; a live page brings search visitors with a family at a care decision and links them to the Evanston pages.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "One review pull request 'Publish batch: 1 guide' against main with the page ported word for word from drafts 348f131 (except limits of main), build and checks passing, quotecheck all found; controller/package/batch and the publish lane's open_prs set.",
-   "score": 6.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-24T20:50Z"
   }
  ],
  "completed": [
@@ -42524,6 +42505,57 @@
     "ref": "ops/operator/answerers.md; ops/research/keeper-accuracy-audit-2026-12-24.md"
    },
    "done_utc": "2026-12-24T20:47Z"
+  },
+  {
+   "id": "ACQ-1625",
+   "task": "Verify the publish port of report-illinois-home-care-agency (claude/publish-batch-20261224-2 b795dec) by an independent reader",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "verify:report-illinois-home-care-agency:b795dec",
+   "priority": 1,
+   "evidence": "ops/reviews/report-illinois-home-care-agency.md; branch claude/publish-batch-20261224-2 b795dec",
+   "expected_tour_acquisition_value": "No sentence ships before a second reader verified it; the publish pull request can go into the next package.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A Reader check heading in the packet for b795dec ending Corrections verified or Reopened.",
+   "status": "done",
+   "found_utc": "2026-12-24T20:54Z",
+   "result": "Independent reader agent checked every sentence publish commit b795dec changed against drafts 348f131 (description, one US spelling, card blurb, related lists); quotecheck 7/7 found, 9 cited pages read; all internal links on main. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/report-illinois-home-care-agency.md"
+   },
+   "done_utc": "2026-12-24T20:58Z",
+   "minutes": 5
+  },
+  {
+   "id": "ACQ-1624",
+   "task": "Publish package: port the verified guide report-illinois-home-care-agency (drafts 348f131) to a new publish batch cut from main, run the build, the five checks and the quotation checker, and open one review pull request for the next daily package.",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish:report-illinois-home-care-agency",
+   "evidence": "ops/reviews/report-illinois-home-care-agency.md (24 Dec 2026): 'Verdict: publish-ready after corrections', 'Corrections verified 2026-12-24'; the page is on drafts 348f131 and not on main dff9dff; open publish batch #384 is held for owner line D (precedent #479 cut from main, 24 Dec).",
+   "expected_tour_acquisition_value": "Search Console read of 23 Dec shows home care agency reporting queries (22 impressions) with no live page answering them; a live page brings search visitors with a family at a care decision and links them to the Evanston pages.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "One review pull request 'Publish batch: 1 guide' against main with the page ported word for word from drafts 348f131 (except limits of main), build and checks passing, quotecheck all found; controller/package/batch and the publish lane's open_prs set.",
+   "score": 6.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-24T20:50Z",
+   "result": "Publish batch PR #488 opened against main from claude/publish-batch-20261224-2 (cut from main dff9dff, not stacked on #384 held for line D): report-illinois-home-care-agency ported word for word from drafts 348f131, except description shortened to 151 characters and one US spelling, both reader-verified (ACQ-1625). Related from the facility complaint and Home Care Ombudsman guides. Build 148 URLs; test.js 838/838; check-guides 11512/0; this page's citations all 200 (14 403s on other live pages, pre-existing); quotecheck 7/7.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #488"
+   },
+   "lesson": "check-citations.sh writes .ilga-bundle.pem into the work tree while it runs; run the checks after committing, or exclude it, so it never enters a commit.",
+   "done_utc": "2026-12-24T21:01Z"
   }
  ],
  "blocked": [],
@@ -42534,7 +42566,7 @@
   "picked": "ACQ-1619 done, ACQ-1620 done, ACQ-1621 done, ACQ-1617 done, ACQ-1622 done, ACQ-1623 done, ACQ-1618 done",
   "why": "Worked: PRs #486 and #487 reader-verified, answerers table and keeper audit with 4 notes, 1 town check prepared; stopped: context-full; resume: now, next session"
  },
- "last_verified_action": "ACQ-1618 done 2026-12-24T20:47Z: (1) ops/operator/verify_funnel.py --by-organisation added (organisations only); ops/operator/answerers.md written: 37 open answerers (42 less those closed for …",
+ "last_verified_action": "ACQ-1624 done 2026-12-24T21:01Z: Publish batch PR #488 opened against main from claude/publish-batch-20261224-2 (cut from main dff9dff, not stacked on #384 held for line D): report-illinois-ho…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43620,17 +43652,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeT19A2rAvWQeUwmo2",
-   "utc": "2026-12-24T20:50Z",
+   "utc": "2026-12-24T21:01Z",
    "since_utc": "2026-12-24T20:49Z",
    "stock_ready_start": 34,
    "time_s": {
-    "planning": 97
+    "planning": 97,
+    "tasks": 628
    },
-   "mark_utc": "2026-12-24T20:50:37Z",
-   "current": {
-    "what": "ACQ-1624",
-    "since_utc": "2026-12-24T20:50Z"
-   }
+   "mark_utc": "2026-12-24T21:01:05Z",
+   "productive_min": 5,
+   "deliverables": [
+    "verification:ops/reviews/report-illinois-home-care-agency.md",
+    "publish_pr:PR #488"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
@@ -55041,7 +55075,7 @@
     477,
     478
    ],
-   "batch": 479,
+   "batch": 488,
    "accuracy": null,
    "out": [
     {
@@ -55417,8 +55451,10 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     488
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T20:50Z",
     "last_plan_result": "24 Dec 21:0xZ: ops/reviews read against drafts and main: report-illinois-home-care-agency (drafts 348f131) carries publish-ready after corrections and Corrections verified, not on main dff9dff, not in an open batch; +1 publish task (new batch from main, #384 held for line D). No other qualifying pa…",
