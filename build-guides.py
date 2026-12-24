@@ -19873,9 +19873,11 @@ GUIDES = [
         "reviewed": "2026-12-12",
         "title": "Can an Illinois Assisted Living Give Your Parent's Medications?",
         "h1": "Can an Illinois assisted living give my parent&rsquo;s medications, including insulin?",
-        "desc": ("Illinois law sets three levels of medication help in assisted "
-                 "living, says who may give medications, and has a rule for "
-                 "insulin injections. What to ask."),
+        # 24 Dec 2026 (ESCG worker ACQ-1632): the description gives the answer first. One change on this page, so
+        # the Search Console read 28 days later means something.
+        "desc": ("It depends on the community: Illinois makes medication help "
+                 "optional in licensed assisted living. Who may give medications, "
+                 "the insulin rule, and what to ask."),
         "intent": "can assisted living give medications insulin Illinois",
         "answer": ("It depends on what the community offers. Under the Illinois "
                    "Assisted Living and Shared Housing Act, medication reminders, "
@@ -21247,9 +21249,11 @@ GUIDES = [
         "reviewed": "2026-12-13",
         "title": "Can Mom Still Come and Go From an Illinois Assisted Living?",
         "h1": "Can my parent still come and go, keep a car and have visitors in an Illinois assisted living?",
-        "desc": ("What Illinois law protects for an assisted living resident, what "
-                 "each community sets in its own contract, and tour questions on "
-                 "cars, guests and signing out."),
+        # 24 Dec 2026 (ESCG worker ACQ-1632): the description gives the answer first. One change on this page, so
+        # the Search Console read 28 days later means something.
+        "desc": ("In licensed Illinois assisted living, a resident keeps the right to "
+                 "24-hour access and to privacy with visitors; cars and signing "
+                 "out are set by each contract."),
         "intent": "can you come and go as you please in assisted living",
         "answer": ("For a licensed assisted living or shared housing "
                    "establishment (not a Supportive Living community, which "
@@ -21465,9 +21469,11 @@ GUIDES = [
         "reviewed": "2026-12-13",
         "title": "What Must Every Illinois Assisted Living Provide?",
         "h1": "What must every Illinois assisted living provide, and what can cost extra?",
-        "desc": ("The six services Illinois requires of every licensed assisted "
-                 "living, what the rules say about meals and the apartment, and "
-                 "how to spot the extras on a quote."),
+        # 24 Dec 2026 (ESCG worker ACQ-1632): the description gives the answer first. One change on this page, so
+        # the Search Console read 28 days later means something.
+        "desc": ("Every licensed Illinois assisted living must provide 3 meals a day, "
+                 "housekeeping, laundry, 24-hour security, an emergency call "
+                 "system and daily-living help."),
         "intent": "what services are included in assisted living",
         "answer": ("Illinois law lists six &ldquo;mandatory services&rdquo; that "
                    "every licensed assisted living and shared housing "
@@ -24676,7 +24682,9 @@ GUIDES = [
                            "the Illinois Department of Public Health&rsquo;s "
                            "complaint hotline hours, read on 19 December 2026, "
                            "and Elderwerks Educational Services&rsquo;, read on 22 December 2026"),
-        "title": "Who to Call in Skokie When a Parent Needs Help",
+        # 24 Dec 2026 (ESCG worker ACQ-1632): the title carries the words of the search it is shown for, skokie senior services. One change on this page, so
+        # the Search Console read 28 days later means something.
+        "title": "Skokie Senior Services: Who to Call When a Parent Needs Help",
         "h1": "Who to call in Skokie when an older parent needs help",
         "desc": ("Public offices that help Skokie families with an older "
                  "parent: Village human services, Niles Township, the Senior "
@@ -25890,7 +25898,9 @@ GUIDES = [
         "slug": "senior-transportation-evanston",
         "reviewed": "2026-12-24",
         "listed": "2026-12-18",
-        "title": "Rides for a Parent Who No Longer Drives in Evanston",
+        # 24 Dec 2026 (ESCG worker ACQ-1632): the title carries senior transportation, words the page never used. One change on this page, so
+        # the Search Console read 28 days later means something.
+        "title": "Senior Transportation in Evanston: Rides When a Parent Stops Driving",
         "h1": "My parent in Evanston has stopped driving. How do they get to the doctor and the shops?",
         "desc": ("Pace ADA paratransit, Medicaid rides to appointments, Access Evanston "
                  "taxi coupons and debit card, free and reduced transit fares, and when "
