@@ -493,6 +493,36 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
+  },
+  {
+   "id": "ACQ-1597",
+   "task": "MEDICAID RIDES, THE PRIOR-APPROVAL STEP. The State agency's transportation office answered the verify question em-1223v01 on 24 Dec (ops/state.json, P-em-1223v01): the Medicaid passage on /guides/senior-transportation-evanston/ is correct as written, and it named the step a family can miss: a member in fee-for-service Medicaid arranges the ride, and the trip needs prior approval through the agency's prior-approval vendor (the page already names the vendor and its number). An email is not a source the guide cites. Find the sentence on the agency's own Non-Emergency Transportation pages, or on the vendor's page the guide already cites, that says prior approval is needed and who asks for it (the member, the ride provider or the medical office), and add one or two plain sentences to the passage with that page as the source: what to do before booking, and what the page says happens to a trip that was not approved first, only as far as the official page says it. If no official page says it, change nothing and say so in the result. Then read the Medicaid rides lines in the other guides that describe this step (the dialysis guide published 24 Dec, the who-to-call pages) and bring them in line with the same sentence.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "supervisor",
+   "key": "medicaid-rides-prior-approval-20261224",
+   "priority": 2,
+   "evidence": "ops/state.json actions P-em-1223v01 and A-em-1223v01r1 (24 Dec 15:25Z and 15:48Z): a person at the office confirmed the passage and added the prior-approval step. The first email had asked exactly this: 'If families often miss a step here, a line back would let me add it.'",
+   "expected_tour_acquisition_value": "A family on Medicaid that books a ride without approval can lose the trip; the page that tells them the step first is the one a caseworker or a discharge planner can hand on. Accuracy confirmed by the agency itself is what the guide is trusted for.",
+   "executor": "worker (a pull request; the supervising session merges by the merge rule)",
+   "done_when": "The passage carries the prior-approval step with an official page as its source and the other guides say the same, in a pull request; or the result says that no official page states it and nothing was changed.",
+   "status": "ready",
+   "found_utc": "2026-12-24T15:56Z"
+  },
+  {
+   "id": "ACQ-1598",
+   "task": "NEW TRIER TOWNSHIP, THE FACTS BY AN ALLOWED ROUTE. The read asked for in ops/proposals/walled-read-new-trier-2026-12-23.md was refused by the supervising session's permission layer on 24 Dec (ops/operator/walled-sites.md, last section) and is not retried. RECORDS CORRECTED the same day: the reply recorded on 22 Dec as P-em-1217t01 was another organisation's (now P-em-1217a03 and A-em-1217a03r1); the Township (em-1217t01, sent 17 Dec to its General Assistance office) has NOT answered and has had no follow-up. Its one follow-up (the owner, 22 Dec: 'Allow one relevant follow-up to organizations that haven't answered.') may ask what the read was for. Prepare it for the operator's round of Mon 28 Dec, in the thread of the first email, from the Gmail address: say plainly that the guide's Wilmette and Winnetka pages would like to tell an older resident's family what the Township offers them (rides or a taxi discount, escorted medical trips, emergency or General Assistance, services for older residents) and which number to call; that its website does not let the guide's page checker read it, so the guide would rather ask than guess; and ask for two or three lines or the brochure it hands out. No statement about the Township that is not on a page a session could read; the default line; no credibility line (local government); one link at most. Also look for the same facts on official pages that do not refuse readers (the villages' own pages, the county's, the Area Agency on Aging's): a fact found there may go onto the two town pages with that page as its source. Nothing about the Township goes onto a page from memory or from a page nobody could read.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "new-trier-township-facts-20261224",
+   "priority": 3,
+   "evidence": "The mailbox, read 24 Dec: the thread of em-1217t01 holds our email of 17 Dec alone. ops/state.json: E-em-1217t01 is the only action left with the Township's domain after the correction. ops/operator/walled-sites.md, section '24 Dec 2026: one read refused'.",
+   "expected_tour_acquisition_value": "The Township's General Assistance and senior services staff meet Wilmette and Winnetka families at the moment they ask for help; a specific, honest question gives the office a reason to answer, and its answer is a fact two town pages can stand on.",
+   "executor": "worker (the follow-up item in ops/growth.json and its file; the operator sends)",
+   "done_when": "A follow-up item for em-1217t01 with status ready and not_before 2026-12-28T14:30Z stands in ops/growth.json with its file, or the result says why none is right; and any Township fact found on a readable official page is on the two town pages with its source in a pull request.",
+   "status": "ready",
+   "found_utc": "2026-12-24T15:56Z"
   }
  ],
  "completed": [
