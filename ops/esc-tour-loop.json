@@ -42903,23 +42903,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScj9CBPhYxwBZkbBuf",
-   "utc": "2026-12-24T14:01Z",
+   "utc": "2026-12-24T14:02Z",
    "since_utc": "2026-12-24T12:12Z",
    "stock_ready_start": 33,
-   "productive_min": 28,
+   "productive_min": 29,
    "deliverables": [
     "data:ops/operator/NEXT.md section 1; ops/growth.json ready",
     "stock:congregation +5 (ready 38 of 384)",
     "lab:partners built packet:ops/proposals/congregation-care-questions-2026-12-24.md",
-    "publish_pr:#480"
+    "publish_pr:#480",
+    "project:PJ08 measure"
    ],
    "time_s": {
     "tasks": 2800,
     "planning": 2233,
     "stock": 1406,
-    "lab": 113
+    "lab": 113,
+    "projects": 69
    },
-   "mark_utc": "2026-12-24T14:01:12Z",
+   "mark_utc": "2026-12-24T14:02:21Z",
    "stock_ready_last": 38
   },
   "monitor": {
@@ -74534,7 +74536,7 @@
     "metric": "Replies and placements after an offer of the sheet; downloads of the sheet; genuine visitors and tour-form views with a referrer tag.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). By the scoreboard 11 referral emails sent since 18 Nov (the operator's action log holds 13 completed email actions, one of them to a local publication), 0 replies from an organization, 0 placements (ops/cloud.json scoreboard.totals and outside_links). By the records the emails asked organizations to list the guide and linked its home page (ops/state.json outreach.tags; ops/cloud.json outside_links.method); nothing in the records shows an offer of something an office can hand to a family. On 25 Nov the operator held the one allowed follow-up: \"no new content since 18 Nov that would add something useful (a bare reminder would be spam); revisit when a new verified resource ships\" (ops/state.json, P-OUT-FOLLOWUP). The who-to-call page (pull request #106, not yet live when this was written) is the content for such a sheet. The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: an office passes on a printed sheet of local numbers more readily than it adds a link. The kill rule tests it.",
     "plan": "1. A one-page printable of the who-to-call page: the same numbers, each with its source and the date checked, and the standard disclosure line; offered the way the tour checklist is offered. 2. A short page for professionals: what the guide is, the two printables, the disclosure. 3. Follow-up drafts that offer the sheet, through the operator and within his limits. 4. Measure replies, downloads and tagged visitors.",
-    "next_step": "Next: the operator uses the pj08 offers in replies as they allow; on 24 Dec read the PDF's fetches (Netlify totals, the monitor's pdf_opens) and the referrer-tagged visits from the 17-24 Dec week against the zero before.",
+    "next_step": "Next: on 31 Dec apply the kill rule. Count the sheet offers in the operator's replies from 17 to 31 Dec (state.json actions). Read Netlify's 24 hours for genuine and pj08-tagged fetches of the move-out notice PDF. If there are fewer than 20 offers, say so, and the rule is read at 20.",
     "kill_when": "By 31 Dec 2026: 20 offers of the sheet made and no reply, no placement and no tagged visitor.",
     "id": "PJ08",
     "status": "waiting",
@@ -74678,10 +74680,16 @@
       "run": "cse_014eaiSbEBdSLwMaLHKhbv9o",
       "result": "17 Dec 2026: package #357 was merged 16 Dec (supervisor note in controller/package/previous), and /downloads/assisted-living-move-out-notice-checklist.pdf now answers 206 on the live site (checked today), so the sheet is live and can be handed out. The prepared offers are ops/proposals/pj08-*.md (advice-ask-grant, desk-copy-sheet, discovery-question, hand-over-moments, offer-template-spin).",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-24T14:02Z",
+      "run": "cse_014eaiScj9CBPhYxwBZkbBuf",
+      "result": "24 Dec 14:0xZ read (Netlify observability, read-only). The plan only keeps 24 hours, so the window was clamped to 23 Dec 14:01Z to 24 Dec 14:00Z. The 17-23 Dec part of the week cannot be read from Netlify any more; the monitors' scoreboard rows carry no per-PDF count. In the readable 24 hours the move-out notice checklist (/downloads/assisted-living-move-out-notice-checklist.pdf) was fetched 2 times, at 15:25:01Z and 15:33:03Z on 23 Dec. Both times every other PDF was fetched in the same second, right after the #473 deploy, so these are the publish task's live check, not families. Genuine fetches: 0. Fetches with a pj08 tag: 0. The only tagged PDF fetches are two of the Evanston who-to-call sheet (ref fz-4544X39 and fz-4543g, 23 Dec 15:48-15:50Z). Other PDFs in the same 24 hours: the tour checklist 17, the who-to-call sheet 9, the holiday first steps 7, the tour sheet 6; most come in the same same-second batches. state.json: 4 PJ08 first emails (11 Dec), no reply recorded that names the sheet. Result so far: 0 replies, 0 placements and 0 tagged visitors from the sheet. For the kill rule of 31 Dec: count the offers of the sheet in the operator's replies to then (state.json), and read Netlify on 31 Dec for that day's 24 hours.",
+      "stage": "measure"
      }
     ],
-    "updated_utc": "2026-12-17T15:02Z",
-    "not_before_utc": "2026-12-24T14:00Z",
+    "updated_utc": "2026-12-24T14:02Z",
+    "not_before_utc": "2026-12-31T15:00Z",
     "priority": 1
    },
    {
