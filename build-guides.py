@@ -30368,6 +30368,9 @@ GUIDES = [
         "bridge": ("A list of Winnetka offices can point you to the right desk; "
                    "it cannot say how much help your parent needs each day."),
         "reviewed": "2026-12-22",
+        "figures_except": ("the Winnetka-Northfield Public Library District&rsquo;s "
+                           "home delivery details and number, read from its own page "
+                           "on 24 December 2026"),
         "title": "Who to Call in Winnetka When a Parent Needs Help",
         "h1": "Who to call in Winnetka when an older parent needs help",
         "desc": ("Public offices for Winnetka families with an older parent: "
@@ -30472,7 +30475,10 @@ GUIDES = [
                 "visit the library for any reason.&rdquo; It adds: &ldquo;Items "
                 "are delivered weekly depending on staff availability.&rdquo; "
                 "To sign up, fill in the form on the library&rsquo;s Home "
-                "Delivery page; for questions it gives "
+                "Delivery page, which asks for the cardholder&rsquo;s library "
+                "card number; the library says: &ldquo;After submission, library "
+                "staff will contact you by phone or email with next "
+                "steps.&rdquo; For questions it gives "
                 '<a href="tel:+18473865273">847-386-5273</a>.</p>',
             ]),
             ("Your parent may be unsafe, abused, neglected or exploited", [
