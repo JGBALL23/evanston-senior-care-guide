@@ -495,22 +495,6 @@
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
   },
   {
-   "id": "ACQ-1627",
-   "task": "SENIOR LIVING COMMUNITIES: CHECKS PREPARED FOR THE OWNER, AND THE ANSWERERS COUNTED BY OFFICE. (1) The owner's list of 24 Dec of whom to ask to check a line includes senior living communities. Our live pages already carry facts about Evanston's communities from public records (the licensed-list page, /assisted-living-evanston/, the memory care and nursing home pages). For each community named on a LIVE page, other than Westminster Place and its Highlands (never contacted: the owner, 8 Dec): the one or two facts only the community can confirm as current (the telephone number families should call, whether its memory care programme is as the State's list names it, a fact its own site words unclearly), the sentence as the page prints it with the page's address, the public general mailbox or contact form the community prints (never a person), and the text of one check. Every such text carries the employment sentence and the default line (disclosure-policy.md, section 2: the pages it links name Westminster Place; and the recipient is another community). NOTHING IS SENT and nothing is put in a round: the items go into ops/growth.json with status hold and holder owner, in one file ops/proposals/community-checks-2026-12-24.md, because a message to another community touches the owner's employer (his reserved decisions of 22 Dec); the supervising session puts the one decision to him in the daily update. No held draft page (line D) is used or linked. (2) ops/operator/verify_funnel.py --by-organisation groups by mail domain, so eight answers from different State offices stand under one name: group by the thread of the first email (its tag), keep the mail-domain count beside it, and write ops/operator/answerers.md again; replace the sentence that calls the lesson file's table a rule (it is a starting point for judgment; the five notes it held were restored on 24 Dec).",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "supervisor",
-   "key": "community-checks-prepared-20261224",
-   "priority": 2,
-   "evidence": "owner_decisions 2026-12-24T20:48Z (his list; 'Every verification request must have genuine editorial value.'). ops/research/evanston-community-register-2026-12.md. python3 -I ops/operator/verify_funnel.py, 24 Dec: 61 answers from 52 organisations and 42 mail domains; --by-organisation shows 37 rows by domain.",
-   "expected_tour_acquisition_value": "The communities are where a choosing family ends up; a fact about each that the community itself has confirmed makes the local pages the most accurate there are, and it is the first conversation with the organisations any later way of earning would involve. Whether to start it is the owner's.",
-   "executor": "worker (the file and the held items; nothing sent)",
-   "done_when": "ops/proposals/community-checks-2026-12-24.md holds one prepared check for each community named on a live page except the owner's employer, each item on hold for the owner in ops/growth.json; answerers.md is written again by thread with the mail-domain count beside it.",
-   "status": "ready",
-   "found_utc": "2026-12-24T21:39Z",
-   "progress": "24 Dec 2026 (cse_014eaiSf3scpLm3ecZUYqzhj): part (1) done: ops/proposals/community-checks-2026-12-24.md holds the three communities the live pages name besides Westminster Place (Mather Evanston, Three Crowns Park, Trulee Evanston), their lines and the prepared text, three growth items on hold for the owner (cc-1228m/t/r); routes: Mather prints only telephones on its main contact page (residence site not read), Three Crowns and Trulee answer 403 here. Part (2), answerers.md by thread, not reached."
-  },
-  {
    "id": "ACQ-1630",
    "task": "PAGES BY NEED THAT NAME LOCAL SERVICES: WHICH ONES FAMILIES LOOK FOR, BUILT IN THAT ORDER. The check of one line is held by supply (ops/research/named-organisations-2026-12-24.md: eight organisations left on 147 pages). The supply is pages a family needs that name local services, and the owner's list of 24 Dec names where to look: hospitals and rehabilitation centres (its own task today), government agencies, townships and municipalities, libraries, religious organisations, senior centres, caregiver organisations, healthcare professionals, nonprofits, community organisations. Candidates, none decided: senior centres near Evanston and what each offers and costs; where to borrow a wheelchair, walker or shower chair (loan closets at townships, congregations and service clubs); memory cafes and dementia programmes by host; congregations' care programmes open to non-members (parish nurses, friendly visitors, rides); free tax help and benefits enrolment at libraries and senior centres (January to April); geriatric and memory clinics and how a first appointment is made; the Social Security and other public offices a family in Evanston deals with. (1) Rank them by evidence that families look: Search Console queries and impressions, the questions read in the Facebook groups, the replies of organisations (what the families they help ask), the questions under the guide's posts. Say which have no evidence. (2) Build the first two under the routine with its reader, each line read on the organisation's own page that day, nothing ranked or recommended, no senior living community named (those pages are the owner's). (3) For every organisation a page newly names: its check, dated for after the page is live. A page is built because a family needs it; it is never built to have someone to write to, and where the evidence says nobody looks, it is not built.",
    "workstream": "build",
@@ -42960,6 +42944,29 @@
     "ref": "PR #492"
    },
    "done_utc": "2026-12-24T23:11Z"
+  },
+  {
+   "id": "ACQ-1627",
+   "task": "SENIOR LIVING COMMUNITIES: CHECKS PREPARED FOR THE OWNER, AND THE ANSWERERS COUNTED BY OFFICE. (1) The owner's list of 24 Dec of whom to ask to check a line includes senior living communities. Our live pages already carry facts about Evanston's communities from public records (the licensed-list page, /assisted-living-evanston/, the memory care and nursing home pages). For each community named on a LIVE page, other than Westminster Place and its Highlands (never contacted: the owner, 8 Dec): the one or two facts only the community can confirm as current (the telephone number families should call, whether its memory care programme is as the State's list names it, a fact its own site words unclearly), the sentence as the page prints it with the page's address, the public general mailbox or contact form the community prints (never a person), and the text of one check. Every such text carries the employment sentence and the default line (disclosure-policy.md, section 2: the pages it links name Westminster Place; and the recipient is another community). NOTHING IS SENT and nothing is put in a round: the items go into ops/growth.json with status hold and holder owner, in one file ops/proposals/community-checks-2026-12-24.md, because a message to another community touches the owner's employer (his reserved decisions of 22 Dec); the supervising session puts the one decision to him in the daily update. No held draft page (line D) is used or linked. (2) ops/operator/verify_funnel.py --by-organisation groups by mail domain, so eight answers from different State offices stand under one name: group by the thread of the first email (its tag), keep the mail-domain count beside it, and write ops/operator/answerers.md again; replace the sentence that calls the lesson file's table a rule (it is a starting point for judgment; the five notes it held were restored on 24 Dec).",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "community-checks-prepared-20261224",
+   "priority": 2,
+   "evidence": "owner_decisions 2026-12-24T20:48Z (his list; 'Every verification request must have genuine editorial value.'). ops/research/evanston-community-register-2026-12.md. python3 -I ops/operator/verify_funnel.py, 24 Dec: 61 answers from 52 organisations and 42 mail domains; --by-organisation shows 37 rows by domain.",
+   "expected_tour_acquisition_value": "The communities are where a choosing family ends up; a fact about each that the community itself has confirmed makes the local pages the most accurate there are, and it is the first conversation with the organisations any later way of earning would involve. Whether to start it is the owner's.",
+   "executor": "worker (the file and the held items; nothing sent)",
+   "done_when": "ops/proposals/community-checks-2026-12-24.md holds one prepared check for each community named on a live page except the owner's employer, each item on hold for the owner in ops/growth.json; answerers.md is written again by thread with the mail-domain count beside it.",
+   "status": "done",
+   "found_utc": "2026-12-24T21:39Z",
+   "progress": "24 Dec 2026 (cse_014eaiSf3scpLm3ecZUYqzhj): part (1) done: ops/proposals/community-checks-2026-12-24.md holds the three communities the live pages name besides Westminster Place (Mather Evanston, Three Crowns Park, Trulee Evanston), their lines and the prepared text, three growth items on hold for the owner (cc-1228m/t/r); routes: Mather prints only telephones on its main contact page (residence site not read), Three Crowns and Trulee answer 403 here. Part (2), answerers.md by thread, not reached.",
+   "result": "(1) ops/proposals/community-checks-2026-12-24.md: the three communities the live pages name besides Westminster Place (Mather Evanston, Three Crowns Park, Trulee Evanston), each line as printed, what only the community can confirm, the prepared text with the employment sentence and the default line; three growth items on hold for the owner (cc-1228m/t/r); routes: Mather's main contact page prints only telephones, Three Crowns and Trulee answer 403 here. (2) verify_funnel.py --by-thread added: 46 answered threads from 36 mail domains (14 threads share a domain); answerers.md now carries the by-thread table beside the by-domain one, and the sentence calling the lesson table a rule is replaced.",
+   "deliverable": {
+    "type": "data",
+    "ref": "ops/operator/answerers.md; ops/proposals/community-checks-2026-12-24.md"
+   },
+   "done_utc": "2026-12-24T23:12Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -42970,7 +42977,7 @@
   "picked": "none (play:EMAIL-VERIFY-LINE step; discover:markets empty)",
   "why": "Worked: verify-line pool (3) Evanston hospitals read, 0 genuine checks; lab markets, no uncovered group; stopped: no-worthwhile-work; resume: 25 Dec 00:43Z sweeps"
  },
- "last_verified_action": "ACQ-1632 done 2026-12-24T23:11Z: PR #492 (a309600, correction 96d07b7): one change on each of five pages at 6.5 to 11.5 with baselines from the Search Console read of 23 Dec (titles: Skokie Se…",
+ "last_verified_action": "ACQ-1627 done 2026-12-24T23:12Z: (1) ops/proposals/community-checks-2026-12-24.md: the three communities the live pages name besides Westminster Place (Mather Evanston, Three Crowns Park, Trul…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -44060,7 +44067,7 @@
    "utc": "2026-12-24T23:12Z",
    "since_utc": "2026-12-24T21:57Z",
    "stock_ready_start": 39,
-   "productive_min": 29,
+   "productive_min": 32,
    "deliverables": [
     "review_packet:ops/reviews/for-organizations.md",
     "verification:ops/reviews/for-organizations.md",
@@ -44075,16 +44082,13 @@
     "verification:ops/reviews/live/closing-by-stage.md",
     "pr:PR #491",
     "verification:ops/reviews/live/titles-query-words.md",
-    "pr:PR #492"
+    "pr:PR #492",
+    "data:ops/operator/answerers.md; ops/proposals/community-checks-2026-12-24.md"
    ],
    "time_s": {
-    "tasks": 4491
+    "tasks": 4547
    },
-   "mark_utc": "2026-12-24T23:11:51Z",
-   "current": {
-    "what": "ACQ-1627",
-    "since_utc": "2026-12-24T23:10Z"
-   }
+   "mark_utc": "2026-12-24T23:12:47Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"

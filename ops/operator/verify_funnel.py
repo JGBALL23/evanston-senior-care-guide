@@ -51,7 +51,7 @@ def t(s):
     except Exception: return None
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--json', action='store_true'); ap.add_argument('--since'); ap.add_argument('--list'); ap.add_argument('--by-organisation', action='store_true')
+    ap = argparse.ArgumentParser(); ap.add_argument('--json', action='store_true'); ap.add_argument('--since'); ap.add_argument('--list'); ap.add_argument('--by-organisation', action='store_true'); ap.add_argument('--by-thread', action='store_true')
     ap.add_argument('--state', default='ops/state.json'); ap.add_argument('--growth', default='ops/growth.json'); ap.add_argument('--cloud', default='ops/cloud.json')
     a = ap.parse_args()
     st = json.load(open(a.state, encoding='utf-8')); g = json.load(open(a.growth, encoding='utf-8'))
@@ -121,6 +121,8 @@ def main():
                     check_answers_that_improved_a_page=improved, public_pages_that_list_us=(sb.get('outside_links') or {}).get('placements_live'),
                     days=days, qualified_visits=tot['qualified_visits'], visits_from_other_sites=tot['from_other_sites'],
                     assessment_starts=tot['assessment_starts'], tour_form_views=tot['tour_form_views'], inquiries=tot['tour_requests'])
+    if a.by_thread:
+        by_thread(a, st, g, E, answered_email); return
     if a.by_organisation:
         by_organisation(a, st, g, per_tag, E, P, OURS, answered_email); return
     if a.list:
@@ -195,5 +197,32 @@ def by_organisation(a, st, g, per_tag, E, P, OURS, answered_email):
     print('organisations that answered and are not closed:', len(rows))
     for r in rows:
         print('%(domain_sha256)s | %(org)s | %(cls)s | first %(first_approach)s %(first_day)s | answers %(answers)d, %(hours_to_first_answer)s h, %(answer_did)s | we wrote after: %(we_wrote_after_last_answer)s | keeps: %(keeps)s | next: %(next_step)s %(next_day)s | watched %(watched)s | visits %(visits_on_tags)d' % r)
+
+
+def by_thread(a, st, g, E, answered_email):
+    """24 Dec 2026 (ESCG worker ACQ-1627 part 2): one row per answered thread, keyed by the tag of the email that was
+    answered, so that several offices behind one mail domain (State agencies) each stand under their own name. Beside
+    each row: how many answered threads share its mail domain. Names come from ops/growth.json 'org' by tag
+    (organisations only)."""
+    closed = set((st.get('outreach') or {}).get('closed_for_good') or [])
+    org = {}
+    for x in g.get('ready', []):
+        if isinstance(x, dict) and x.get('tag') and x.get('org'): org.setdefault(x['tag'], (x['org'], x.get('class')))
+    byid = {e['id']: e for e in E}
+    dom_n = collections.Counter(p.get('domain_sha256') for p in answered_email.values())
+    rows = []
+    for eid, p in answered_email.items():
+        e = byid.get(eid)
+        if not e or p.get('domain_sha256') in closed: continue
+        nm, cl = org.get(e.get('tag'), ('(name not on file)', None))
+        h = round((t(p['utc']) - e['_t']).total_seconds() / 3600.0, 1) if e['_t'] and t(p['utc']) else None
+        rows.append(dict(tag=e.get('tag'), org=nm, cls=cl, approach=e['_ap'], first_day=e['utc'][:10], hours_to_answer=h,
+                         answer_did=outcome(p.get('kind')), domain_sha256=p.get('domain_sha256'),
+                         answered_threads_on_domain=dom_n.get(p.get('domain_sha256'), 0)))
+    rows.sort(key=lambda r: r['first_day'])
+    if a.json: print(json.dumps(rows, indent=1, ensure_ascii=False)); return
+    print('answered threads (not closed for good):', len(rows), '| mail domains:', len({r['domain_sha256'] for r in rows}))
+    for r in rows:
+        print('%(tag)s | %(org)s | %(cls)s | %(approach)s %(first_day)s | %(hours_to_answer)s h | %(answer_did)s | threads on this domain: %(answered_threads_on_domain)d' % r)
 
 if __name__ == '__main__': main()

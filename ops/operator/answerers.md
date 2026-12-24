@@ -4,7 +4,63 @@ Made by the ESCG worker, session cse_014eaiScE4hrUeb8wF9prcnf (task ACQ-1618), f
 
 37 organisations answered and are not closed for good (the 42 of the lesson file less those on closed_for_good). What they keep: resource page 7, directory 2, newsletter 7, desk 9, nothing 11, unreadable 1. Visits on their tags: 0 for every one. Watched pages (ops/research/placement_watch.json): 10 of them, 3 added today (Northwestern HR senior care, the Clerk's Probate Division, Skokie Library community resources).
 
-Changes to the prepared steps made today (ops/growth.json): nfa-0108, nfa-0109, nfa-0110, nfa-0111, nfa-0114 set to hold (businesses that keep nothing for families: the lesson's rule for a business is to answer its questions and offer nothing more); nfa-0104 and nfa-0107 (the City senior-services desk and a State representative's district desk) moved to 5 Jan 2027, after the first nfa answers are read.
+Changes to the prepared steps made today (ops/growth.json): nfa-0108, nfa-0109, nfa-0110, nfa-0111, nfa-0114 set to hold (businesses that keep nothing for families; the lesson file's table suggested answering a business's questions and offering nothing more. That table is a starting point for judgment, not a rule, and the five notes were restored on 24 Dec); nfa-0104 and nfa-0107 (the City senior-services desk and a State representative's district desk) moved to 5 Jan 2027, after the first nfa answers are read.
+
+
+## By thread (24 Dec 2026, ESCG worker cse_014eaiSf3scpLm3ecZUYqzhj, ACQ-1627 part 2)
+
+`python3 -I ops/operator/verify_funnel.py --by-thread`: one row per answered thread, keyed by the tag of the email that was answered. Several offices behind one mail domain (State agencies, the City) each stand under their own name here. The last column counts the answered threads that share that mail domain: 46 threads from 36 mail domains. Organisations only; no person is named.
+
+| Thread tag | Organisation | Class | First email (approach, day) | Hours to answer | What the answer was | Answered threads on its mail domain |
+|---|---|---|---|---|---|---|
+| em-1207vc | Illinois Department on Aging, Senior HelpLine | verify-our-line | VERIFY-LINE 2026-12-07 | 1.4 | confirmed | 8 |
+| em-1207vl | Solid Waste Agency of Northern Cook County (SWANCC) | verify-our-line | VERIFY-LINE 2026-12-07 | 1.9 | correction | 1 |
+| em-1207q | Office of State Rep. Kevin Olickal, IL House District 16 (office address on its contact page) | 2 | OFFER 2026-12-07 | 1.8 | will share or keep | 1 |
+| em-1207vn | Chicago Department of Family and Support Services, Senior Services | verify-our-line | VERIFY-LINE 2026-12-07 | 25.7 | addition | 2 |
+| em-1201c | (name not on file) | - | OTHER 2026-12-07 | 31.9 | will share or keep | 1 |
+| em-1207ve | City of Evanston 311 Center (for the General Assistance Office line) | verify-our-line | VERIFY-LINE 2026-12-07 | 54.6 | confirmed | 1 |
+| em-1207vb | North Shore Senior Center, Caregiver Resource Center (Niles) | verify-our-line | FOLLOW-UP: VERIFY-LINE 2026-12-07 | 198.7 | correction | 1 |
+| em-1208e | Chicago 48th Ward Office (Edgewater; general address on its Office Info page) | elected office | OFFER 2026-12-08 | 0.2 | will share or keep | 1 |
+| em-1209vac | Illinois Department of Public Health (Hearing instrument information/complaints line 217-524-2396) | verify-our-line | VERIFY-LINE 2026-12-08 | 0.6 | addition | 8 |
+| em-1209vaf | Progress Center for Independent Living (Center for Independent Living for suburban Cook County (free services, benefits help, housing help, SHIP counselling)) | verify-our-line | VERIFY-LINE 2026-12-08 | 3.9 | addition | 1 |
+| em-1209vag | Northwestern Medicine – Mesulam Institute for Cognitive Neurology and Alzheimer’s Disease (Feinberg School of Medicine) (Monthly virtual family/care-partner support groups (PPA, FTD, younger-onset); regional Alzheimer’s assistance center) | verify-our-line | VERIFY-LINE 2026-12-08 | 6.2 | confirmed | 2 |
+| em-1210p07 | Chicago 49th Ward Service Office (Seniors page) | resource-page | OFFER 2026-12-08 | 6.9 | will share or keep | 1 |
+| em-1207vi | Illinois Department on Aging, Home Care Ombudsman Program | verify-our-line | VERIFY-LINE 2026-12-08 | 26.3 | addition | 8 |
+| em-1209w07 | Wilmette Park District, Mallinckrodt Center | - | VERIFY-NEW-LISTING 2026-12-09 | 0.8 | confirmed | 1 |
+| em-1207vj | Illinois HFS, Supportive Living Program | verify-our-line | VERIFY-LINE 2026-12-09 | 1.6 | addition | 8 |
+| em-1209g01 | Office of State Rep. Robyn Gabel, IL House District 18 (Evanston, Winnetka, part of Wilmette) | elected office | OFFER 2026-12-09 | 2.5 | will share or keep | 2 |
+| em-1209val | Circuit Court of Cook County (Probate Court Clerk (physician's report form for guardianship)) | verify-our-line | VERIFY-LINE 2026-12-09 | 25.5 | asked or deferred | 1 |
+| em-1209vad | Illinois Deaf and Hard of Hearing Commission (Hearing aid information page (trial period, financial-help referrals)) | verify-our-line | VERIFY-LINE 2026-12-09 | 29.4 | addition | 8 |
+| em-1209w06 | Village of Winnetka | - | VERIFY-NEW-LISTING 2026-12-09 | 166.9 | will share or keep | 1 |
+| em-1209vap | Illinois Department of Public Health (Health Care Worker Registry) | verify-our-line | VERIFY-LINE 2026-12-10 | 0.1 | confirmed | 8 |
+| em-1210w03 | Solid Waste Agency of Lake County (SWALCO), permanent household chemical collection facility, Gurnee | verify-our-line | VERIFY-LINE 2026-12-10 | 0.2 | correction | 1 |
+| em-1210s24 | Seraphic Home Health | home care | OFFER 2026-12-10 | 0.8 | asked or deferred | 1 |
+| em-1210s17 | Ziing Elderly Care (Affordable Home Caregiving Services) | home care | PERMISSION-ASK 2026-12-10 | 0.6 | will share or keep | 1 |
+| em-1210w04 | Habitat Health (PACE at Annie's Place, South Side Chicago, and Stella's Place, East St. Louis) | verify-our-line | VERIFY-LINE 2026-12-10 | 3.0 | correction | 1 |
+| em-1210w02 | Illinois Department of Public Health, Toxicology Program (Division of Environmental Health; mercury spill line) | verify-our-line | VERIFY-LINE 2026-12-10 | 5.4 | addition | 8 |
+| em-1211L10 | Palatine Public Library District, Adult Services (Community Cares) | library | OFFER 2026-12-11 | 1.1 | asked or deferred | 1 |
+| em-1211f05 | Joy of Downsizing, Evanston | follow-up | FOLLOW-UP: VERIFY-LINE 2026-12-11 | 78.2 | confirmed | 1 |
+| em-1215r06 | SAM Group IL (Senior Active Men), Evanston | retiree and older adults' club | OPEN-QUESTION 2026-12-15 | 0.7 | no | 1 |
+| em-1214q03 | Skokie Public Library (Community Resources: Older Adults) | follow-up | FOLLOW-UP: OWN-PAGE-QUESTION 2026-12-15 | 29.5 | asked or deferred | 1 |
+| em-1216q09 | Office of State Rep. Robyn Gabel, IL House District 18 (Evanston, Winnetka, part of Wilmette) | follow-up | FOLLOW-UP: OPEN-QUESTION 2026-12-16 | 0.6 | asked or deferred | 2 |
+| em-1215q07 | Maine Township (General Assistance page, Senior section) | follow-up | FOLLOW-UP: OWN-PAGE-QUESTION 2026-12-16 | 0.8 | asked or deferred | 1 |
+| em-1216z06 | Chicago Department of Family and Support Services, Senior Services (SHIP counselling; follow-up in the 7 Dec thread, which it answered on 8 Dec) | follow-up | FOLLOW-UP: OPEN-QUESTION 2026-12-16 | 4.4 | asked or deferred | 2 |
+| em-1216z03 | Illinois Department on Aging, Office of the State Long-Term Care Ombudsman (follow-up in the 7 Dec thread) | follow-up | FOLLOW-UP: OPEN-QUESTION 2026-12-16 | 5.9 | asked or deferred | 8 |
+| hol-fu-poulos-ev | Poulos Black P.C., Evanston | holiday follow-up | FOLLOW-UP: OFFER 2026-12-17 | 3.0 | thanks or other | 1 |
+| em-1217a03 | Chicago Housing Authority, Senior Services (Resident Service Coordination in senior buildings) | senior apartments and resident services | OPEN-QUESTION 2026-12-17 | 119.0 | invited or listed us | 1 |
+| em-1222a02 | Elderwerks Educational Services, Palatine (nonprofit senior living guidance) | care manager | OPEN-QUESTION 2026-12-18 | 23.9 | asked or deferred | 1 |
+| em-1218v01 | Illinois Department of Insurance, General Information & Consumer Insurance | verify-our-line | VERIFY-LINE 2026-12-18 | 74.1 | confirmed | 1 |
+| em-1217r02 | Osher Lifelong Learning Institute (OLLI) at Northwestern, Evanston and Chicago campuses | retiree and older adults' club | OPEN-QUESTION 2026-12-21 | 0.1 | no | 2 |
+| em-1215n13 | North Center Neighbors Association, Chicago (North Center) | neighbourhood association | OPEN-QUESTION 2026-12-21 | 2.8 | asked or deferred | 1 |
+| em-1217u02 | Inclusive Funeral Care, Andersonville, Chicago | funeral home | OPEN-QUESTION 2026-12-22 | 0.1 | asked or deferred | 1 |
+| em-1222d01 | Downtown Evanston Residents Association (DERA), Evanston | neighbourhood association | OPEN-QUESTION 2026-12-22 | 21.3 | asked or deferred | 1 |
+| em-1223v02 | Pace Suburban Bus, Passenger Services (ADA Paratransit) | verify-our-line | VERIFY-LINE 2026-12-23 | 0.0 | asked or deferred | 1 |
+| em-1215g02 | St. Luke's Lutheran Church, Care for Members (Home Visitors), Park Ridge | congregation | OWN-PAGE-QUESTION 2026-12-23 | 1.9 | asked or deferred | 1 |
+| em-1217c04 | Winnetka Bible Church, Winnetka | congregation | OWN-PAGE-QUESTION 2026-12-23 | 2.5 | no | 1 |
+| em-1217a01 | Cornerstone Anglican Church, Cornerstone Edgewater nursing-home ministry | congregation | OWN-PAGE-QUESTION 2026-12-23 | 2.9 | asked or deferred | 1 |
+| em-1223v01 | Illinois Department of Healthcare and Family Services, Non-Emergency Transportation mailbox | verify-our-line | VERIFY-LINE 2026-12-23 | 23.7 | addition | 1 |
+
+## By mail domain (as written earlier on 24 Dec)
 
 | Organisation | Class | First email (approach, day) | Hours to answer | What the answer was | We wrote after | Keeps | Prepared next step (day) | Fits? | Watched |
 |---|---|---|---|---|---|---|---|---|---|
