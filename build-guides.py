@@ -229,6 +229,8 @@ SRC = {
                 'https://hfs.illinois.gov/medicalprograms/slf/residentfactsheet.html'),
     "hfs_nemt": ('Illinois HFS — Medical Transportation (Non-Emergency)',
                  'https://hfs.illinois.gov/medicalclients/medicaltransportationnonemergency.html'),
+    "hfs_nemt_handbook": ('Illinois HFS — Handbook for Providers of Transportation Services (March 2024), Chapter 207: Authorization for Non-Emergency Transportation',
+                          'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/transportationhandbook.pdf'),
     "hfs_hcbs": ('Illinois HFS — Home and Community Based Services waivers',
                  'https://hfs.illinois.gov/medicalclients/hcbs.html'),
     "hfs_slp_admission_2026": ('Illinois HFS Provider Notice, 8 May 2026 — Supportive Living Program Medicaid Admission Requirements',
@@ -2804,7 +2806,7 @@ GUIDES = [
                    "<strong>group care credit</strong> calculated from their own income, "
                    "and keeps a personal needs allowance of <strong>" + F["pna"] +
                    " a month</strong>."),
-        "sources": srcs("hfs_slf", "hfs_slp", "hfs_rb", "hfs_rb_2027", "hfs_slp_admission_2026", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025", "hfs_nemt", "mambulance", "mcompare_ma", "slp_pac_5_501a", "slp_hfs_notice_dcu_u65"),
+        "sources": srcs("hfs_slf", "hfs_slp", "hfs_rb", "hfs_rb_2027", "hfs_slp_admission_2026", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025", "hfs_nemt", "hfs_nemt_handbook", "mambulance", "mcompare_ma", "slp_pac_5_501a", "slp_hfs_notice_dcu_u65"),
         "body": [
             ("What it is, and what it is not", [
                 "<p>A Supportive Living facility is not the same thing as a private-pay "
@@ -2837,7 +2839,14 @@ GUIDES = [
                 "1-855-828-4995, where you key in the Medicaid Recipient "
                 "Identification Number (RIN) or ask to be transferred to a live "
                 "agent; for other help it gives the email address "
-                "HFS.Transportation@illinois.gov. Original Medicare is narrower. "
+                "HFS.Transportation@illinois.gov. HFS&rsquo;s handbook for "
+                "transportation providers adds that a fee-for-service trip needs "
+                "Transdev&rsquo;s prior authorization (PA) first, and that your parent, "
+                "someone they name to speak for them, the ride company or the medical "
+                "office can ask for it; "
+                '<a href="/guides/senior-transportation-evanston/">our guide to rides '
+                "for a parent who no longer drives</a> sets out how far ahead to ask. "
+                "Original Medicare is narrower. "
                 "Medicare.gov&rsquo;s page on ambulance services under Part B "
                 "says that in some cases Medicare may pay &ldquo;for medically necessary, "
                 "non-emergency ambulance transportation if you have a written order "
@@ -25795,7 +25804,7 @@ GUIDES = [
     },
     {
         "slug": "senior-transportation-evanston",
-        "reviewed": "2026-12-23",
+        "reviewed": "2026-12-24",
         "listed": "2026-12-18",
         "title": "Rides for a Parent Who No Longer Drives in Evanston",
         "h1": "My parent in Evanston has stopped driving. How do they get to the doctor and the shops?",
@@ -25810,7 +25819,8 @@ GUIDES = [
                    "for riders certified by the Northern Illinois Transit Authority "
                    "(NITA); a parent in an Illinois Medicaid managed care plan books rides "
                    "to medical appointments through the plan, and one on fee-for-service "
-                   "Medicaid gets a list of ride providers from Transdev; the "
+                   "Medicaid gets a list of ride providers from Transdev and needs "
+                   "Transdev&rsquo;s prior authorization for the trip; the "
                    "City&rsquo;s Access Evanston program offers $5 taxi coupons or a "
                    "City-matched transportation debit card to enrolled residents; NITA "
                    "gives reduced fares to riders 65 and over and free rides to those "
@@ -25820,7 +25830,7 @@ GUIDES = [
                    "costs and may need prior approval)."),
         "sources": srcs("nita_accessible_transit", "nita_fares",
                         "idoa_benefit_access_ridefree", "idoa_benefit_access_faq",
-                        "evanston_access", "hfs_nemt", "mambulance", "mcompare_ma", "pace_ada_guide"),
+                        "evanston_access", "hfs_nemt", "hfs_nemt_handbook", "mambulance", "mcompare_ma", "pace_ada_guide"),
         "body": [
             ("Pace ADA paratransit, and how a parent gets certified", [
                 "<p>NITA describes ADA paratransit as &ldquo;a shared ride, advanced "
@@ -25906,6 +25916,26 @@ GUIDES = [
                 "877-725-0569. HFS is plain about what that call does: &ldquo;Transdev "
                 "does not schedule transportation but can provide a list of providers "
                 "to contact.&rdquo;</p>",
+                "<p><strong>Before booking a fee-for-service ride, get the trip approved.</strong> "
+                "HFS&rsquo;s handbook for transportation providers says: &ldquo;PA is required "
+                "for NEMT services to and from a source of medical care covered by the "
+                "Department&rsquo;s Medical Programs.&rdquo; PA means prior authorization, "
+                "and HFS contracts with Transdev to decide those requests. Your parent does "
+                "not have to make the call alone: &ldquo;To request a PA, a customer or "
+                "their designated representative, transportation provider, or medical "
+                "provider should contact Transdev.&rdquo; Ask early, because &ldquo;Requests "
+                "for PAs must be made at least seven (7) business days prior to the date "
+                "the transportation service is needed.&rdquo; The handbook gives "
+                "Transdev&rsquo;s Participant Line as 877-725-0569, Monday through Friday, "
+                "8 AM to 5 PM, excluding major holidays; for repeat trips to the same "
+                "place more than three times a month (dialysis, for example), it describes "
+                "a standing approval. If a trip could not be approved beforehand, the "
+                "handbook says &ldquo;post authorization must be requested&rdquo;, and a "
+                "request sent to Transdev more than 30 calendar days after the trip is "
+                "denied. It also says an approval &ldquo;does not include any determination "
+                "of the patient&rsquo;s eligibility and does not guarantee payment.&rdquo; "
+                "A parent in a managed care plan follows the plan&rsquo;s own rules, "
+                "through the number on the membership card.</p>",
                 "<p>HFS says a parent in managed care will have had an enrollment "
                 "packet and a membership card from the plan. If you know your parent "
                 "is in a plan but not which one, HFS gives an automated line, "
@@ -30573,7 +30603,7 @@ GUIDES = [
                    "its own route to non-emergency rides. Whether an assisted living "
                    "or a nursing home is right turns on the care your parent needs, "
                    "so ask each one how it handles dialysis days."),
-        "sources": srcs("medicare_dialysis", "mambulance", "hfs_nemt",
+        "sources": srcs("medicare_dialysis", "mambulance", "hfs_nemt", "hfs_nemt_handbook",
                         "medicare_dfc_checklist", "mcompare", "idph_al_div",
                         "medicare_esrd_basics"),
         "body": [
@@ -30662,6 +30692,26 @@ GUIDES = [
                 "live agent. For more help, HFS gives an email address, "
                 '<a href="mailto:HFS.Transportation@illinois.gov">HFS.Transportation@illinois.gov</a>.'
                 "</p>",
+                "<p><strong>Before booking a fee-for-service ride, get the trip approved.</strong> "
+                "HFS&rsquo;s handbook for transportation providers says: &ldquo;PA is required "
+                "for NEMT services to and from a source of medical care covered by the "
+                "Department&rsquo;s Medical Programs.&rdquo; PA means prior authorization, "
+                "and HFS contracts with Transdev to decide those requests. Your parent does "
+                "not have to make the call alone: &ldquo;To request a PA, a customer or "
+                "their designated representative, transportation provider, or medical "
+                "provider should contact Transdev.&rdquo; Ask early, because &ldquo;Requests "
+                "for PAs must be made at least seven (7) business days prior to the date "
+                "the transportation service is needed.&rdquo; The handbook gives "
+                "Transdev&rsquo;s Participant Line as 877-725-0569, Monday through Friday, "
+                "8 AM to 5 PM, excluding major holidays; for repeat trips to the same "
+                "place more than three times a month (dialysis, for example), it describes "
+                "a standing approval. If a trip could not be approved beforehand, the "
+                "handbook says &ldquo;post authorization must be requested&rdquo;, and a "
+                "request sent to Transdev more than 30 calendar days after the trip is "
+                "denied. It also says an approval &ldquo;does not include any determination "
+                "of the patient&rsquo;s eligibility and does not guarantee payment.&rdquo; "
+                "A parent in a managed care plan follows the plan&rsquo;s own rules, "
+                "through the number on the membership card.</p>",
                 "<p><strong>Ask the dialysis facility.</strong> Medicare&rsquo;s "
                 "checklist for choosing a dialysis facility includes the question "
                 "&ldquo;Can you help me if I have transportation problems?&rdquo;, "
