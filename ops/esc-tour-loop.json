@@ -529,40 +529,6 @@
    "found_utc": "2026-12-24T16:07Z"
   },
   {
-   "id": "ACQ-1603",
-   "task": "COMPLAINT PAGE, THE LOOKUP SEARCHER. /guides/illinois-care-facility-complaint/ draws searches for looking up a facility's complaints ('idph complaint lookup', 13 impressions, position 20.6) besides filing one; its link to /guides/check-illinois-inspection-records/ (the guide for checking a facility's record before choosing) sits only in the last section, about three quarters down. Add one sentence at the end of the answer box pointing a reader who wants to look up a facility's record to that guide. No new claim, no figure. One review PR against main, reader-verified.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:complaint-page-lookup-pointer",
-   "evidence": "Make's Search Console read of 23 Dec 2026 (period 23 Nov-20 Dec, ops/research/gsc-2026-12-23-make.md): the page 244 impressions, 1 click, position 28.0; query 'idph complaint lookup' 13 impressions, 1 click, 20.6; 'idph complaint form' 4, 'idph complaint hotline' 6. Built page on main dff9dff: the only link to check-illinois-inspection-records is at character 16,782 of 22,932.",
-   "expected_tour_acquisition_value": "A family looking up a facility's complaints is often choosing between facilities; the record guide is the one that serves that decision and leads on to the local record pages and the tour path.",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "A review PR adds the pointer, checks pass, an independent reader verified it; or the result says why not.",
-   "score": 6.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-24T16:12Z"
-  },
-  {
-   "id": "ACQ-1604",
-   "task": "Verify the pointer added to illinois-care-facility-complaint (commit 8f64d5c on claude/complaint-page-lookup-pointer, PR #484)",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:illinois-care-facility-complaint:8f64d5c",
-   "priority": 1,
-   "evidence": "commit 8f64d5c (ACQ-1603)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-24T16:13Z"
-  },
-  {
    "id": "ACQ-1605",
    "task": "Verify the corrections to senior-transportation-evanston and parent-on-dialysis-assisted-living-or-nursing-home-illinois (commit 28ba6f2, PR #482)",
    "workstream": "build",
@@ -42033,6 +41999,53 @@
     "ref": "ops/reviews/live/evanston-who-to-call.md"
    },
    "done_utc": "2026-12-24T16:14Z"
+  },
+  {
+   "id": "ACQ-1604",
+   "task": "Verify the pointer added to illinois-care-facility-complaint (commit 8f64d5c on claude/complaint-page-lookup-pointer, PR #484)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-care-facility-complaint:8f64d5c",
+   "priority": 1,
+   "evidence": "commit 8f64d5c (ACQ-1603)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-24T16:13Z",
+   "result": "Reader check of 8f64d5c by a fresh agent: Corrections verified (1 claim, 0 defects; link text matches the linked guide's heading; page 9 of 9 quotations found). Its one note, not a defect: for assisted living the record guide's method is to ask the community for its latest state survey, so 'look up' fits loosely; the linked page says so plainly.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-care-facility-complaint.md"
+   },
+   "done_utc": "2026-12-24T16:15Z"
+  },
+  {
+   "id": "ACQ-1603",
+   "task": "COMPLAINT PAGE, THE LOOKUP SEARCHER. /guides/illinois-care-facility-complaint/ draws searches for looking up a facility's complaints ('idph complaint lookup', 13 impressions, position 20.6) besides filing one; its link to /guides/check-illinois-inspection-records/ (the guide for checking a facility's record before choosing) sits only in the last section, about three quarters down. Add one sentence at the end of the answer box pointing a reader who wants to look up a facility's record to that guide. No new claim, no figure. One review PR against main, reader-verified.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:complaint-page-lookup-pointer",
+   "evidence": "Make's Search Console read of 23 Dec 2026 (period 23 Nov-20 Dec, ops/research/gsc-2026-12-23-make.md): the page 244 impressions, 1 click, position 28.0; query 'idph complaint lookup' 13 impressions, 1 click, 20.6; 'idph complaint form' 4, 'idph complaint hotline' 6. Built page on main dff9dff: the only link to check-illinois-inspection-records is at character 16,782 of 22,932.",
+   "expected_tour_acquisition_value": "A family looking up a facility's complaints is often choosing between facilities; the record guide is the one that serves that decision and leads on to the local record pages and the tour path.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review PR adds the pointer, checks pass, an independent reader verified it; or the result says why not.",
+   "score": 6.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-24T16:12Z",
+   "result": "PR #484: one sentence at the end of the complaint guide's answer box points a reader who wants to look up a facility's inspection record to /guides/check-illinois-inspection-records/. Evidence: Make's Search Console read of 23 Dec (page 244 impressions, 1 click, position 28.0; 'idph complaint lookup' 13 impressions, position 20.6); the only earlier link was about three quarters down the page. Checks: build ok, test.js 838/838, check-guides 11436/0, quotecheck 9/9; reader verified (ACQ-1604). Before-number for the next read: the page's clicks (1) and the record guide's impressions (11, position 11.2).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #484"
+   },
+   "done_utc": "2026-12-24T16:15Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -42043,7 +42056,7 @@
   "picked": "ACQ-1588 done, ACQ-1596 done",
   "why": "Worked: 4 congregation emails stocked; PR #481 (local next step, 9 page-one guides); PJ03/PJ06/PJ22 steps; lab look; stopped: no-worthwhile-work; resume: 16:35Z lens"
  },
- "last_verified_action": "ACQ-1602 done 2026-12-24T16:14Z: Reader check of 5c44f61 (Evanston who-to-call rides section): Corrections verified; 1 quotation, 7 claims, 0 scope defects; the four sources answered 200 to th…",
+ "last_verified_action": "ACQ-1603 done 2026-12-24T16:15Z: PR #484: one sentence at the end of the complaint guide's answer box points a reader who wants to look up a facility's inspection record to /guides/check-illin…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43129,24 +43142,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaf26GXTnB7VsfGHoi",
-   "utc": "2026-12-24T16:14Z",
+   "utc": "2026-12-24T16:15Z",
    "since_utc": "2026-12-24T15:57Z",
    "stock_ready_start": 35,
-   "current": {
-    "what": "ACQ-1603",
-    "since_utc": "2026-12-24T16:12Z"
-   },
    "deliverables": [
     "email_draft:ops/proposals/followup-new-trier-township-2026-12-28.md (growth.json fu-1228t01)",
     "verification:ops/reviews/live/ (three packets), PR #482",
     "verification:ops/reviews/live/senior-transportation-evanston.md, ops/reviews/live/parent-on-dialysis-assisted-living-or…",
-    "verification:ops/reviews/live/evanston-who-to-call.md"
+    "verification:ops/reviews/live/evanston-who-to-call.md",
+    "verification:ops/reviews/live/illinois-care-facility-complaint.md",
+    "pr:PR #484"
    ],
    "time_s": {
-    "tasks": 814,
+    "tasks": 830,
     "planning": 258
    },
-   "mark_utc": "2026-12-24T16:14:52Z"
+   "mark_utc": "2026-12-24T16:15:08Z",
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
