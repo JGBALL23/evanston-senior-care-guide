@@ -85,3 +85,30 @@ I checked commit 43cb5d7 on branch claude/medicaid-rides-prior-approval, in a fr
 Reopened: the cancellation sentence narrows handbook 207.3 ("If the customer learns of an appointment cancellation prior to the trip, every effort should be made to contact Transdev and cancel the request") to "before the day". Replace it with: "If you learn before the trip that the appointment has been cancelled, the handbook asks that every effort be made to contact Transdev and cancel the request." The same paragraph on senior-transportation-evanston carries the same sentence.
 
 Reader: agent in cse_014eaiSaf26GXTnB7VsfGHoi
+
+## Reader check 2026-12-24
+
+I checked commit 28ba6f2 on branch claude/medicaid-rides-prior-approval, in a fresh clone at /tmp/reader-parent-on-dialysis-assisted-living-or-nursing-home-illinois. The commit changes one paragraph ("Before booking a fee-for-service ride, get the trip approved."). build-guides.py carries the same text as the built index.html.
+
+- quotecheck.py: 17 of 17 quotations FOUND, 0 NEAR MATCH, 0 NOT FOUND, 8 cited pages, 0 unreadable. The two new quotations (11 and 12) are among the 17. The one short term not found, "no longer improving", is in the "Related guides" blurb, which this commit did not change.
+- I downloaded the handbook PDF myself today (HTTP 200, footer "Date: March 11, 2024") and read 207.2.1, 207.3 and 207.4.2 (pp. 23 to 26).
+- The changed sentences contain no links. The paragraph's tel: links were already there and are unchanged. The handbook URL returns 200.
+
+- "It also asks for the pick-up address and phone number, the appointment date and time, the doctor's name and the general reason for the visit, the destination's name, address and phone number, any reason your parent cannot use public or other transportation, whether they use a walker, wheelchair or cane, and whether they can travel alone or need an attendant."
+  - Source (207.2.1 Single Trip Requests): "When submitting a single trip request, Transdev will ask: ... Pick up address and phone number. The appointment date and time. The doctor's name and general reason for the doctor visit. The name of the office/clinic/hospital destination. The address and phone number of the destination. If there is a medical or non-medical reason why the customer cannot use public or other transportation. If the customer uses a walker, wheelchair, or cane. If the customer can travel alone or needs an attendant."
+  - Same scope. The list belongs to single-trip requests, and the sentence follows the single-trip and RIN sentences. The only item left out is "Customer name", which is trivial. The recommended addition from the previous check is applied.
+- "If your parent learns before the trip that the appointment has been cancelled, the handbook says 'every effort should be made to contact Transdev and cancel the request.'"
+  - Source (207.3 Prior Authorization Changes): "If the customer learns of an appointment cancellation prior to the trip, every effort should be made to contact Transdev and cancel the request."
+  - Same scope. The time is "before the trip", as in the source, so the "before the day" narrowing from the previous check is gone. The quotation is exact. The defect reopened in the previous check is closed.
+- "To change or correct an approval: 'When a change or correction to a PA is necessary, Transdev must be contacted via telephone.'"
+  - Source (207.3 Prior Authorization Changes): "When a change or correction to a PA is necessary, Transdev must be contacted via telephone."
+  - Same scope. The source applies to every PA, single or standing, and the guide does not narrow it. It does not conflict with "Standing PA requests are not accepted by telephone" (207.2.2), because that sentence is about new standing requests, not changes to an approval.
+- "HFS itself considers a later request, sent by the ride company, only in two narrow cases: a Medicaid application still pending on the day of the trip (then within 90 calendar days of the approval notice), or a parent who did not tell the ride company they had Medicaid (then within six months of the trip, with the bills or collection letters the ride company mailed your parent each month attached)."
+  - Source (207.4.2 Post Authorization Requests after 30 Calendar Days): "Providers must submit the post authorization requests to the Department ... A letter from the provider must accompany the completed form to indicate which exception applies to the request:"
+  - Source (exception a): "...approval of the application had not been issued as of the date of service. In such a case, the post authorization request must be received by the Department no later than ninety (90) calendar days following the date of the Agency's Notice of Decision approving the application."
+  - Source (exception b): "The customer did not inform the provider of his or her eligibility for one of the Department's Medical Programs. In such a case, the post authorization request must be received by HFS no later than six (6) months following the date of service. The request will be considered for PA only if the provider's dated, private pay bill or collection correspondence, that was addressed and mailed to the customer each month following the date of service, is attached to the request."
+  - Same scope. The section lists exactly two exceptions, and the provider submits the request. The figures (90 calendar days, six months, monthly bills) are correct. The recommended addition for exception (b) from the previous check is applied.
+
+Corrections verified
+
+Reader: agent in cse_014eaiSaf26GXTnB7VsfGHoi

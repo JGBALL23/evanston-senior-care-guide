@@ -529,34 +529,19 @@
    "found_utc": "2026-12-24T16:07Z"
   },
   {
-   "id": "ACQ-1605",
-   "task": "Verify the corrections to senior-transportation-evanston and parent-on-dialysis-assisted-living-or-nursing-home-illinois (commit 28ba6f2, PR #482)",
+   "id": "ACQ-1607",
+   "task": "Verify the correction to evanston-who-to-call (commit d98f24c on claude/evanston-who-to-call-rides, PR #483)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify-live:senior-transportation-evanston:28ba6f2",
+   "key": "verify-live:evanston-who-to-call:d98f24c",
    "priority": 1,
-   "evidence": "commit 28ba6f2 on claude/medicaid-rides-prior-approval",
+   "evidence": "commit d98f24c",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-24T16:14Z"
-  },
-  {
-   "id": "ACQ-1606",
-   "task": "Verify the additions to evanston-who-to-call (commit dbf002a on claude/evanston-who-to-call-rides, PR #483)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify-live:evanston-who-to-call:dbf002a",
-   "priority": 1,
-   "evidence": "commit dbf002a on claude/evanston-who-to-call-rides",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-24T16:14Z"
+   "found_utc": "2026-12-24T16:19Z"
   }
  ],
  "completed": [
@@ -42046,6 +42031,49 @@
    },
    "done_utc": "2026-12-24T16:15Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1605",
+   "task": "Verify the corrections to senior-transportation-evanston and parent-on-dialysis-assisted-living-or-nursing-home-illinois (commit 28ba6f2, PR #482)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:senior-transportation-evanston:28ba6f2",
+   "priority": 1,
+   "evidence": "commit 28ba6f2 on claude/medicaid-rides-prior-approval",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-24T16:14Z",
+   "result": "Reader check of 28ba6f2 by two fresh agents: Corrections verified on both pages (transportation: 2 quotations, 9 claims, 0 defects; dialysis: 17 of 17 quotations found, 0 defects). The cancellation sentence now follows handbook 207.3; the changes-by-phone quote, the single-trip list (207.2.1) and both late-request cases (207.4.2 a and b) match in scope. PR #482 (three guides) is fully verified: 7882b71 + 43cb5d7 + 28ba6f2.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #482; ops/reviews/live/senior-transportation-evanston.md, parent-on-dialysis-assisted-living-or-nursing-home-illinois.md, illinois-supportive-living-program.md"
+   },
+   "done_utc": "2026-12-24T16:19Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-1606",
+   "task": "Verify the additions to evanston-who-to-call (commit dbf002a on claude/evanston-who-to-call-rides, PR #483)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:evanston-who-to-call:dbf002a",
+   "priority": 1,
+   "evidence": "commit dbf002a on claude/evanston-who-to-call-rides",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-24T16:14Z",
+   "result": "Reader check of dbf002a: the Access Evanston sentence holds; reopened the NITA sentence (free rides are on CTA, Metra and Pace fixed-route services only; paratransit keeps its fare). Corrected with the reader's addition (ADA certified riders ride free on fixed routes) in d98f24c on PR #483, checked against NITA's two pages by curl; its check is a new task.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/evanston-who-to-call.md"
+   },
+   "done_utc": "2026-12-24T16:19Z"
   }
  ],
  "blocked": [],
@@ -42056,7 +42084,7 @@
   "picked": "ACQ-1588 done, ACQ-1596 done",
   "why": "Worked: 4 congregation emails stocked; PR #481 (local next step, 9 page-one guides); PJ03/PJ06/PJ22 steps; lab look; stopped: no-worthwhile-work; resume: 16:35Z lens"
  },
- "last_verified_action": "ACQ-1603 done 2026-12-24T16:15Z: PR #484: one sentence at the end of the complaint guide's answer box points a reader who wants to look up a facility's inspection record to /guides/check-illin…",
+ "last_verified_action": "ACQ-1606 done 2026-12-24T16:19Z: Reader check of dbf002a: the Access Evanston sentence holds; reopened the NITA sentence (free rides are on CTA, Metra and Pace fixed-route services only; parat…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43142,7 +43170,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaf26GXTnB7VsfGHoi",
-   "utc": "2026-12-24T16:15Z",
+   "utc": "2026-12-24T16:19Z",
    "since_utc": "2026-12-24T15:57Z",
    "stock_ready_start": 35,
    "deliverables": [
@@ -43151,14 +43179,16 @@
     "verification:ops/reviews/live/senior-transportation-evanston.md, ops/reviews/live/parent-on-dialysis-assisted-living-or…",
     "verification:ops/reviews/live/evanston-who-to-call.md",
     "verification:ops/reviews/live/illinois-care-facility-complaint.md",
-    "pr:PR #484"
+    "pr:PR #484",
+    "verification:PR #482; ops/reviews/live/senior-transportation-evanston.md, parent-on-dialysis-assisted-living-or-nursing…",
+    "verification:ops/reviews/live/evanston-who-to-call.md"
    ],
    "time_s": {
-    "tasks": 830,
+    "tasks": 1062,
     "planning": 258
    },
-   "mark_utc": "2026-12-24T16:15:08Z",
-   "productive_min": 3
+   "mark_utc": "2026-12-24T16:19:00Z",
+   "productive_min": 7
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
