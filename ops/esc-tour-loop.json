@@ -585,8 +585,10 @@
    "expected_tour_acquisition_value": "Without a daily row nobody can tell whether a change brought families; every early evaluation point of the path (15 and 31 Jan) reads these rows.",
    "executor": "worker",
    "done_when": "The six rows are filled or say why not; the monitor annex carries the way; the scorecard prints 28 of 28 days read on the next day; completions are on the scoreboard or the reason they cannot be is written.",
-   "status": "ready",
-   "found_utc": "2026-12-24T23:44Z"
+   "status": "blocked",
+   "found_utc": "2026-12-24T23:44Z",
+   "blocked_reason": "(1) Rows 19 to 23 Dec cannot be filled: Netlify keeps 24 hours on this plan (get-counts for 19 Dec answered 'window out of bounds', 24 Dec). Each row's note now says so; nulls stand, so the scorecard cannot print 28 of 28 until those days leave the 28-day window. The 24 Dec row has today's totals in its note for the night watch. (2) ops/procedure/monitor.md is a checked annex (its code is in the core), and a worker edit would stop every later session. The method (stylesheet loads as the visit estimate, referrer shares scaled to it, /t/ totals for steps, the read inside retention by the night watch) is a proposal for the supervising session at ops/improve/proposals/scoreboard-daily-row-2026-12-24.md. (3) The completion and community-click counts on the scoreboard are not done: the beacon URLs were not among the top 60 browser URLs, and they are next for a session that reads /t/ totals by URL filter.",
+   "progress": "24 Dec 2026 (cse_014eaiSbcPcXfd4J8zpr9eVe): retention verified; 24 Dec totals read; method proposed; (3) open."
   },
   {
    "id": "ACQ-1652",
@@ -44244,19 +44246,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbcPcXfd4J8zpr9eVe",
-   "utc": "2026-12-24T23:49Z",
+   "utc": "2026-12-24T23:51Z",
    "since_utc": "2026-12-24T23:21Z",
    "stock_ready_start": 41,
    "time_s": {
-    "tasks": 1727
+    "tasks": 1844
    },
-   "mark_utc": "2026-12-24T23:49:47Z",
+   "mark_utc": "2026-12-24T23:51:44Z",
    "productive_min": 5,
    "deliverables": [
     "verification:ops/reviews/live/illinois-benefit-access-program.md",
     "publish_pr:PR #495",
     "verdict:does-medicare-pay-for-senior-care"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-1651",
+    "since_utc": "2026-12-24T23:50Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
