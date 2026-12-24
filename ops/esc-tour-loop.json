@@ -525,21 +525,6 @@
    "found_utc": "2026-12-24T21:54Z"
   },
   {
-   "id": "ACQ-1631",
-   "task": "WHAT A GUIDE ENDS WITH SHOULD FIT WHERE ITS READER IS. Read ops/research/conversion-path-2026-12-24.md first (a research read of 24 Dec on the owner's message of that day: 'Customer psychology and conversion analysis'). FACTS from it, checked against main: all 143 guides end in the same block (the six questions), whatever the reader's stage; 6 of the 49 guides on assisted living, memory care or touring link the page that compares Evanston's assisted living; the guides for a family in discharge week end in the six questions too. Two changes, both in the closing section that build-guides.py writes (give it a per-guide choice; the default stays exactly as it is): (A) DECISION-STAGE GUIDES (tour-assisted-living-holiday-week-evanston, licensed-assisted-living-evanston-idph-list, how-long-to-move-into-assisted-living-illinois, assisted-living-quote-checklist-illinois, assisted-living-move-in-specials-illinois, who-qualifies-for-assisted-living-illinois, memory-care-evanston, illinois-memory-care-assisted-living): the block offers the local page first, in words that say what is on it and nothing more ('Ready to compare places in Evanston? One page: the state's list of licensed communities, costs with their sources, six questions for every tour and a printable checklist. No sign-up.'; button to /assisted-living-evanston/), with the six questions as a text link below; and that page joins 'Related guides' on the assisted-living and memory-care guides that lack it. (B) CRISIS GUIDES (hospital-discharge-not-safe-to-go-home, medicare-fast-appeal-hospital-rehab-discharge, rehab-hospital-or-nursing-home-rehab-medicare): the block offers what a family with days needs: how to check an Evanston nursing home or rehabilitation unit on Medicare's Care Compare (/guides/nursing-homes-evanston/) and the public offices that answer in discharge week (/guides/evanston-who-to-call/); when the page of who to call at each hospital is live, it stands there too. WHAT THIS DOES NOT TOUCH: the tour form, the six questions and their result, tracking, the consent and privacy texts, any sentence about Westminster Place, the home page; no community is named in a block. WHOSE RULE: the owner's word of 16 Dec names the form and the assessment ('Do not redesign the form or assessment based on the current conversion data.'); it does not hold routing or wording on guides, and notes that read it as holding 'the tour path' were wider than his words (ops/research/lab-other-asks-2026-12-21.md, the project line of PJ05): say so there in one line each, change nothing else. (C) ALSO, NO NEW TRACKING: the scoreboard and the daily read show three totals the site already counts and nobody reads (clicks to the community's own site, results shown, direct tour-form views). NOT IN THIS TASK: the sentence on every guide that invites to the six questions (the research's item C) is put to the owner by the supervising session, because it is the assessment's own invitation.",
-   "workstream": "build",
-   "lane": "conversion",
-   "source": "supervisor",
-   "key": "closing-blocks-by-stage-20261224",
-   "priority": 1,
-   "evidence": "ops/research/conversion-path-2026-12-24.md, sections 1 to 4 (the live build read 24 Dec): 80 of 85 qualified visitors in 28 days never start the questions; local decision searches 324 impressions, 0 clicks; 26 of 36 search clicks landed on statewide guides; /assisted-living-evanston/ has 0 search clicks and 9 inbound guide links. The owner, 16 Dec (owner_decisions 2026-12-16T22:50Z), scoped in ops/operator/NEXT.md to 'the tour form or the six questions'.",
-   "expected_tour_acquisition_value": "A reader who already knows the level reaches the one page that carries the disclosed ask instead of being sent back to a quiz; a family in discharge week reaches places and telephones. Read by tour-form views in 28 days (the research's own bar: 11 or more would be visible against 6) and by requests to the linked pages in the totals.",
-   "executor": "worker (a pull request under the routine; the supervising session reads it as built and merges)",
-   "done_when": "A reader-verified pull request carries (A), (B) and the three totals, the default block unchanged on every other guide and every suite green; the two notes carry their one-line correction; the ledger has an entry for this play with its measure and what would undo it (git revert of the one commit).",
-   "status": "ready",
-   "found_utc": "2026-12-24T22:09Z"
-  },
-  {
    "id": "ACQ-1632",
    "task": "THE WORDS FAMILIES TYPE, IN THE TITLES OF PAGES THAT ALREADY STAND AT 4 TO 30. Read ops/research/audience-and-channels-2026-12-24.md, section 4, first (a research read of 24 Dec on the owner's message of that day: 'High-intent SEO opportunities'), and check each figure against the newest Search Console read in the records before using it. FACT from it: directories hold every head term and the guide stands at 53 to 91 there; a click in the next 60 days can come from pages that already stand between 4 and 30 and whose title does not carry the words of the search they are shown for. Candidates it names: the Skokie who-to-call page (about 11.5; shown for 'skokie senior services'; its title says 'Who to Call in Skokie'); the rides page (about 8.7; never says 'senior transportation'); adult day care (29.9) and respite (21.9), where a sourced cost figure belongs in the title and the first line; the four Illinois decision pages at 6.5 to 7.6 (what assisted living must provide, night staffing, come and go, medication help: 139 impressions, 1 click), where the question and the year belong in the title and the answer in the first 40 words. For each page: the search it is shown for and its numbers from the records; the present title, description and first line; the proposed ones (nothing a page does not support; no 'best', no promise, no year the page was not reviewed in); one change per page, so that the read 28 days later means something. Under the routine with its reader. Leave the home page, the tour form, the six questions and every page that names a community as they are.",
    "workstream": "build",
@@ -585,21 +570,6 @@
    "found_utc": "2026-12-24T23:00Z"
   },
   {
-   "id": "ACQ-1642",
-   "task": "Verify the closing-step correction of commit 9ce6b18 (PR #491)",
-   "workstream": "build",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:closing-by-stage:9ce6b18",
-   "priority": 1,
-   "evidence": "ops/reviews/live/closing-by-stage.md, reopened line; correction 9ce6b18",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent started inside the session)",
-   "done_when": "the changed sentence re-read; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-24T23:06Z"
-  },
-  {
    "id": "ACQ-1643",
    "task": "Verify the sibling-line sentences commit 0db278d (branch claude/sibling-line-shared-decisions-20261224, PR #493) adds to 61 guides",
    "workstream": "build",
@@ -613,6 +583,21 @@
    "done_when": "the added line read on its pages; packet ops/reviews/live/sibling-line.md with its last line",
    "status": "ready",
    "found_utc": "2026-12-24T23:06Z"
+  },
+  {
+   "id": "ACQ-1644",
+   "task": "Verify the medication description correction of commit 96d07b7 (PR #492)",
+   "workstream": "build",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:titles-query-words:96d07b7",
+   "priority": 1,
+   "evidence": "ops/reviews/live/titles-query-words.md; correction 96d07b7",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent started inside the session)",
+   "done_when": "the changed sentence re-read; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-24T23:09Z"
   }
  ],
  "completed": [
@@ -42914,6 +42899,51 @@
     "ref": "ops/reviews/live/titles-query-words.md"
    },
    "done_utc": "2026-12-24T23:00Z"
+  },
+  {
+   "id": "ACQ-1642",
+   "task": "Verify the closing-step correction of commit 9ce6b18 (PR #491)",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:closing-by-stage:9ce6b18",
+   "priority": 1,
+   "evidence": "ops/reviews/live/closing-by-stage.md, reopened line; correction 9ce6b18",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent started inside the session)",
+   "done_when": "the changed sentence re-read; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-24T23:06Z",
+   "result": "Third reader checked 9ce6b18 on PR #491: the crisis block now says the who-to-call page lists the offices 'with hours for some of them'; matches the page on main (hours for HelpLine, Levy, APS, IDPH; none for City Senior Services, City ombudsman, SLP hotline) and the HelpLine page today. Quotecheck 95/95 on the three pages. Corrections verified.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/closing-by-stage.md"
+   },
+   "done_utc": "2026-12-24T23:09Z"
+  },
+  {
+   "id": "ACQ-1631",
+   "task": "WHAT A GUIDE ENDS WITH SHOULD FIT WHERE ITS READER IS. Read ops/research/conversion-path-2026-12-24.md first (a research read of 24 Dec on the owner's message of that day: 'Customer psychology and conversion analysis'). FACTS from it, checked against main: all 143 guides end in the same block (the six questions), whatever the reader's stage; 6 of the 49 guides on assisted living, memory care or touring link the page that compares Evanston's assisted living; the guides for a family in discharge week end in the six questions too. Two changes, both in the closing section that build-guides.py writes (give it a per-guide choice; the default stays exactly as it is): (A) DECISION-STAGE GUIDES (tour-assisted-living-holiday-week-evanston, licensed-assisted-living-evanston-idph-list, how-long-to-move-into-assisted-living-illinois, assisted-living-quote-checklist-illinois, assisted-living-move-in-specials-illinois, who-qualifies-for-assisted-living-illinois, memory-care-evanston, illinois-memory-care-assisted-living): the block offers the local page first, in words that say what is on it and nothing more ('Ready to compare places in Evanston? One page: the state's list of licensed communities, costs with their sources, six questions for every tour and a printable checklist. No sign-up.'; button to /assisted-living-evanston/), with the six questions as a text link below; and that page joins 'Related guides' on the assisted-living and memory-care guides that lack it. (B) CRISIS GUIDES (hospital-discharge-not-safe-to-go-home, medicare-fast-appeal-hospital-rehab-discharge, rehab-hospital-or-nursing-home-rehab-medicare): the block offers what a family with days needs: how to check an Evanston nursing home or rehabilitation unit on Medicare's Care Compare (/guides/nursing-homes-evanston/) and the public offices that answer in discharge week (/guides/evanston-who-to-call/); when the page of who to call at each hospital is live, it stands there too. WHAT THIS DOES NOT TOUCH: the tour form, the six questions and their result, tracking, the consent and privacy texts, any sentence about Westminster Place, the home page; no community is named in a block. WHOSE RULE: the owner's word of 16 Dec names the form and the assessment ('Do not redesign the form or assessment based on the current conversion data.'); it does not hold routing or wording on guides, and notes that read it as holding 'the tour path' were wider than his words (ops/research/lab-other-asks-2026-12-21.md, the project line of PJ05): say so there in one line each, change nothing else. (C) ALSO, NO NEW TRACKING: the scoreboard and the daily read show three totals the site already counts and nobody reads (clicks to the community's own site, results shown, direct tour-form views). NOT IN THIS TASK: the sentence on every guide that invites to the six questions (the research's item C) is put to the owner by the supervising session, because it is the assessment's own invitation.",
+   "workstream": "build",
+   "lane": "conversion",
+   "source": "supervisor",
+   "key": "closing-blocks-by-stage-20261224",
+   "priority": 1,
+   "evidence": "ops/research/conversion-path-2026-12-24.md, sections 1 to 4 (the live build read 24 Dec): 80 of 85 qualified visitors in 28 days never start the questions; local decision searches 324 impressions, 0 clicks; 26 of 36 search clicks landed on statewide guides; /assisted-living-evanston/ has 0 search clicks and 9 inbound guide links. The owner, 16 Dec (owner_decisions 2026-12-16T22:50Z), scoped in ops/operator/NEXT.md to 'the tour form or the six questions'.",
+   "expected_tour_acquisition_value": "A reader who already knows the level reaches the one page that carries the disclosed ask instead of being sent back to a quiz; a family in discharge week reaches places and telephones. Read by tour-form views in 28 days (the research's own bar: 11 or more would be visible against 6) and by requests to the linked pages in the totals.",
+   "executor": "worker (a pull request under the routine; the supervising session reads it as built and merges)",
+   "done_when": "A reader-verified pull request carries (A), (B) and the three totals, the default block unchanged on every other guide and every suite green; the two notes carry their one-line correction; the ledger has an entry for this play with its measure and what would undo it (git revert of the one commit).",
+   "status": "done",
+   "found_utc": "2026-12-24T22:09Z",
+   "result": "PR #491 (f13e68a, corrections 68ba195 and 9ce6b18): 8 decision-stage guides close with 'Ready to compare places in Evanston?' and a plain link to /assisted-living-evanston/; 3 discharge-week guides with 'If the discharge is days away' linking nursing-homes-evanston and evanston-who-to-call; assessment block unchanged (the gate forbids a second button and the assessment's checks are not the worker's to change: the deviation is stated in the PR). Three reader rounds, corrections verified. Notes corrected in one line each (lab-other-asks file, PJ05 log). (C) totals not done: Netlify observability keeps 24 hours here and the daily row's conventions are the monitor's. Disclosure question on /assisted-living-evanston/ links put to the owner in the PR. Ledger CLOSING-BY-STAGE with read and undo.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #491"
+   },
+   "done_utc": "2026-12-24T23:09Z"
   }
  ],
  "blocked": [],
@@ -42924,7 +42954,7 @@
   "picked": "none (play:EMAIL-VERIFY-LINE step; discover:markets empty)",
   "why": "Worked: verify-line pool (3) Evanston hospitals read, 0 genuine checks; lab markets, no uncovered group; stopped: no-worthwhile-work; resume: 25 Dec 00:43Z sweeps"
  },
- "last_verified_action": "ACQ-1640 done 2026-12-24T23:00Z: Independent reader checked the 5 changed titles and descriptions of a309600 (PR #492): four hold against their pages' sources (Act sections 10 and 70, resident…",
+ "last_verified_action": "ACQ-1631 done 2026-12-24T23:09Z: PR #491 (f13e68a, corrections 68ba195 and 9ce6b18): 8 decision-stage guides close with 'Ready to compare places in Evanston?' and a plain link to /assisted-liv…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -44011,7 +44041,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf3scpLm3ecZUYqzhj",
-   "utc": "2026-12-24T23:07Z",
+   "utc": "2026-12-24T23:10Z",
    "since_utc": "2026-12-24T21:57Z",
    "stock_ready_start": 39,
    "productive_min": 29,
@@ -44025,15 +44055,17 @@
     "publish_pr:PR #490",
     "review_packet:ops/reviews/live/closing-by-stage.md",
     "verification:ops/reviews/live/closing-by-stage.md",
-    "review_packet:ops/reviews/live/titles-query-words.md"
+    "review_packet:ops/reviews/live/titles-query-words.md",
+    "verification:ops/reviews/live/closing-by-stage.md",
+    "pr:PR #491"
    ],
    "time_s": {
-    "tasks": 3803
+    "tasks": 4334
    },
-   "mark_utc": "2026-12-24T23:00:23Z",
+   "mark_utc": "2026-12-24T23:09:14Z",
    "current": {
-    "what": "ACQ-1633",
-    "since_utc": "2026-12-24T22:54Z"
+    "what": "ACQ-1644",
+    "since_utc": "2026-12-24T23:09Z"
    }
   },
   "monitor": {

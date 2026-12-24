@@ -66,3 +66,15 @@ Recommended additions A to D of the first review remain open (not defects).
 Quotations checked: 191. Claims scope-checked: 9. Scope defects: 0. Corrections required: 1.
 Reopened: crisis block on hospital-discharge-not-safe-to-go-home, medicare-fast-appeal-hospital-rehab-discharge and rehab-hospital-or-nursing-home-rehab-medicare says the who-to-call page lists "the hours each one gives", but that page gives no hours for City of Evanston Senior Services, the City ombudsman hotline or the SLP complaint hotline; replace with "lists the public offices and statewide lines, with hours for some of them; some answer only on weekdays, so check the hours before you call."
 Reader: agent in cse_014eaiSf3scpLm3ecZUYqzhj
+
+## Reader check 2026-12-24 (commit 9ce6b18)
+
+Independent reader, clone /tmp/reader-closing-3 at claude/closing-by-stage-20261224 9ce6b18 (no file of the repository changed, nothing committed or pushed). The commit changes one source line in build-guides.py (closing_stage_block) and the same sentence in the three built pages; nothing else. quotecheck.py run on hospital-discharge-not-safe-to-go-home (40/40 FOUND, 6 cited pages, 0 unreadable), medicare-fast-appeal-hospital-rehab-discharge (35/35 FOUND, 5 cited pages, 0 unreadable; the one NOT FOUND short term, "no longer improving", is in a Related guides card, outside this commit and not a quotation of a source) and rehab-hospital-or-nursing-home-rehab-medicare (20/20 FOUND, 5 cited pages, 0 unreadable); whole output read; 0 NEAR MATCH. The changed sentence holds no quotation, figure or deadline. Links /guides/evanston-who-to-call/ and /guides/nursing-homes-evanston/ exist on main.
+
+- Crisis block, all 3 guides: "Who to call in Evanston when a parent needs help lists the public offices and statewide lines, with hours for some of them; some answer only on weekdays, so check the hours before you call." Source: /guides/evanston-who-to-call/ on main, "Short answer" and "Not sure where to start": hours are given for the Senior HelpLine ("Monday to Friday 8:30 a.m. to 5:00 p.m."), Levy Senior Center ("8:30 a.m. to 8 p.m. Monday to Friday"), Adult Protective Services ("24-hour") and the IDPH hotline 800-252-4343 ("Available 24 hours a day - 7 days per week" on the form, weekday hours on its complaints page); none for City of Evanston Senior Services (847-866-2919), the City ombudsman hotline (847-448-8696) or the HFS SLP Complaint Hotline (1-844-528-8444). The Department on Aging's cited HelpLine page (ilaging.illinois.gov/resources/helpline-main.html), fetched today: "call our Senior HelpLine at 1-800-252-8966, Monday through Friday, from 8:30 a.m. to 5:00 p.m." Same scope: "hours for some of them" and "some answer only on weekdays" now match the page.
+
+Recommended additions A to D of the first review remain open (not defects).
+
+Quotations checked: 95. Claims scope-checked: 1. Scope defects: 0. Corrections required: 0.
+Corrections verified
+Reader: agent in cse_014eaiSf3scpLm3ecZUYqzhj
