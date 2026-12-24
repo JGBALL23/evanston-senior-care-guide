@@ -514,19 +514,19 @@
    "found_utc": "2026-12-24T17:16Z"
   },
   {
-   "id": "ACQ-1610",
-   "task": "Verify the correction to parent-hoarding-unsafe-home-illinois (commit 61df90a on claude/accuracy-20261224)",
+   "id": "ACQ-1611",
+   "task": "Verify the correction to parent-hoarding-unsafe-home-illinois (commit 4e5c3c4 on claude/accuracy-20261224)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:parent-hoarding-unsafe-home-illinois:61df90a",
+   "key": "verify-live:parent-hoarding-unsafe-home-illinois:4e5c3c4",
    "priority": 1,
-   "evidence": "commit 61df90a on claude/accuracy-20261224 (ACQ-1609)",
+   "evidence": "commit 4e5c3c4 on claude/accuracy-20261224 (ACQ-1609; ACQ-1610 reopened one sentence)",
    "expected_tour_acquisition_value": "quality gate before the correction enters the daily package",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-24T17:20Z"
+   "found_utc": "2026-12-24T17:24Z"
   }
  ],
  "completed": [
@@ -42162,6 +42162,33 @@
    "lesson": "ftp.ilga.gov (public file repository) serves statutes and the Administrative Code to curl with the proxy bundle plus ops/certs; www.ilga.gov JCAR pages answer Access Denied to automated clients.",
    "done_utc": "2026-12-24T16:44Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1610",
+   "task": "Verify the correction to parent-hoarding-unsafe-home-illinois (commit 61df90a on claude/accuracy-20261224)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:parent-hoarding-unsafe-home-illinois:61df90a",
+   "priority": 1,
+   "evidence": "commit 61df90a on claude/accuracy-20261224 (ACQ-1609)",
+   "expected_tour_acquisition_value": "quality gate before the correction enters the daily package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-24T17:20Z",
+   "result": "Reader agent checked the sentences of 61df90a: both quotations exact and the 9 am hours rightly tied to Evanston and Niles Township, but one SCOPE DEFECT (person): the guide said the provider takes reports for 'adults', its page limits them to adults 60 or older and adults 18-59 with a disability. Reopened; fixed in 4e5c3c4 with the reader's sentence; the stray .ilga-bundle.pem the citation script wrote was removed. Check of 4e5c3c4 queued as ACQ-1611.",
+   "verdicts": [
+    "Reopened"
+   ],
+   "sources": [
+    "https://www.metrofamily.org/aps/"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/parent-hoarding-unsafe-home-illinois.md"
+   },
+   "done_utc": "2026-12-24T17:24Z"
   }
  ],
  "blocked": [],
@@ -42172,7 +42199,7 @@
   "picked": "ACQ-1608 done",
   "why": "Worked: demand topic (Illinois assisted living contract, responsible party) added to drafts DEMAND.md; lab built ops/tools/ilga.sh; stopped: no-worthwhile-work; resume: new Search Console read or reply"
  },
- "last_verified_action": "ACQ-1608 done 2026-12-24T16:44Z: Added one Open topic to DEMAND.md on drafts (commit 98d78fa, pushed 24 Dec outside the routine window): what an Illinois assisted living contract must include …",
+ "last_verified_action": "ACQ-1610 done 2026-12-24T17:24Z: Reader agent checked the sentences of 61df90a: both quotations exact and the 9 am hours rightly tied to Evanston and Niles Township, but one SCOPE DEFECT (pers…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43258,19 +43285,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaX5778zpeDRK667vo",
-   "utc": "2026-12-24T17:22Z",
+   "utc": "2026-12-24T17:24Z",
    "since_utc": "2026-12-24T17:12Z",
    "stock_ready_start": 36,
    "time_s": {
     "planning": 69,
-    "stock": 526
+    "stock": 526,
+    "tasks": 127
    },
-   "mark_utc": "2026-12-24T17:21:55Z",
+   "mark_utc": "2026-12-24T17:24:02Z",
    "stock_ready_last": 37,
    "productive_min": 1,
    "deliverables": [
-    "stock:verify-our-line follow-up +1 (ready 37 of 207)"
-   ]
+    "stock:verify-our-line follow-up +1 (ready 37 of 207)",
+    "verification:ops/reviews/live/parent-hoarding-unsafe-home-illinois.md"
+   ],
+   "current": {
+    "what": "ACQ-1611",
+    "since_utc": "2026-12-24T17:24Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
