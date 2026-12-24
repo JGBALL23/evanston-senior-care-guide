@@ -515,21 +515,6 @@
    "found_utc": "2026-12-24T01:15Z",
    "not_before_utc": "2026-12-24T16:00Z",
    "waiting_for": "PR #477 merged or closed (open and clean at 24 Dec 01:3xZ; the daily cut is at 14:00Z and the merge about 15:10Z). Then ready: cut from the new main."
-  },
-  {
-   "id": "ACQ-1594",
-   "task": "READY POST TEXTS WITHOUT A DAY. ops/growth.json holds post texts with status ready whose day passed weeks ago and that the operator's table (ops/operator/NEXT.md, section 1) no longer carries: two for Edgewater Chicago Neighborhood News (fb-edg-1205b and fb-edg-1212; venues says the group is joined and takes posts, and it has never had one), fb-rp-1214, fb-lf-1207b, fb-wnk-1206, three for the Evanston/Skokie group behind its pending post, two for the Highland Park group (venues says it takes no such post) and several without a group. For each one: if its venue is open (member, takes posts, nothing pending there) and its sources still read as quoted, give it a row in the table on the first open day and say in the row what the operator re-reads that day; if it can no longer go (venue not eligible, text out of season, replaced by a later text), set it to status hold with the reason in one line. The table has no row for 24 or 25 Dec: the supervising session posts fb-edg-1212 at the day block of 24 Dec if the group's rules and the text's sources read clean that hour, so plan from 26 Dec and leave that item's record to the operator. One post a day and one per group in seven days are the operator's working pace, not limits: when two venues are open on a day, both may have a row.",
-   "workstream": "operator-stock",
-   "lane": "distribution",
-   "source": "supervisor",
-   "key": "ready-post-texts-without-a-day-20261224",
-   "priority": 2,
-   "evidence": "ops/state.json venues, read 24 Dec: Edgewater Chicago Neighborhood News is member true, eligible true, 6.9K members, and no post of the guide stands in posts for it; its two texts are ready since 1 Dec with days of 5 and 12 Dec. The constraint record names the number of venues as what holds the town-group play (ledger FB-LINK-POSTS), and town posts brought the most visits per attempt. growth.json, 24 Dec: 33 post texts with status ready, 13 of them with a day before 23 Dec.",
-   "expected_tour_acquisition_value": "A venue of 6.9K neighbours next to Evanston that has never seen the guide, and a table whose every row can be shipped on its day; a text that cannot go no longer counts as stock.",
-   "executor": "worker (the operator's table and growth.json)",
-   "done_when": "Every post text with status ready has either a row with a day in NEXT.md section 1 or status hold with a one-line reason, and the table says so in a dated line.",
-   "status": "ready",
-   "found_utc": "2026-12-24T09:49Z"
   }
  ],
  "completed": [
@@ -41777,6 +41762,29 @@
    },
    "done_utc": "2026-12-24T03:04Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1594",
+   "task": "READY POST TEXTS WITHOUT A DAY. ops/growth.json holds post texts with status ready whose day passed weeks ago and that the operator's table (ops/operator/NEXT.md, section 1) no longer carries: two for Edgewater Chicago Neighborhood News (fb-edg-1205b and fb-edg-1212; venues says the group is joined and takes posts, and it has never had one), fb-rp-1214, fb-lf-1207b, fb-wnk-1206, three for the Evanston/Skokie group behind its pending post, two for the Highland Park group (venues says it takes no such post) and several without a group. For each one: if its venue is open (member, takes posts, nothing pending there) and its sources still read as quoted, give it a row in the table on the first open day and say in the row what the operator re-reads that day; if it can no longer go (venue not eligible, text out of season, replaced by a later text), set it to status hold with the reason in one line. The table has no row for 24 or 25 Dec: the supervising session posts fb-edg-1212 at the day block of 24 Dec if the group's rules and the text's sources read clean that hour, so plan from 26 Dec and leave that item's record to the operator. One post a day and one per group in seven days are the operator's working pace, not limits: when two venues are open on a day, both may have a row.",
+   "workstream": "operator-stock",
+   "lane": "distribution",
+   "source": "supervisor",
+   "key": "ready-post-texts-without-a-day-20261224",
+   "priority": 2,
+   "evidence": "ops/state.json venues, read 24 Dec: Edgewater Chicago Neighborhood News is member true, eligible true, 6.9K members, and no post of the guide stands in posts for it; its two texts are ready since 1 Dec with days of 5 and 12 Dec. The constraint record names the number of venues as what holds the town-group play (ledger FB-LINK-POSTS), and town posts brought the most visits per attempt. growth.json, 24 Dec: 33 post texts with status ready, 13 of them with a day before 23 Dec.",
+   "expected_tour_acquisition_value": "A venue of 6.9K neighbours next to Evanston that has never seen the guide, and a table whose every row can be shipped on its day; a text that cannot go no longer counts as stock.",
+   "executor": "worker (the operator's table and growth.json)",
+   "done_when": "Every post text with status ready has either a row with a day in NEXT.md section 1 or status hold with a one-line reason, and the table says so in a dated line.",
+   "status": "done",
+   "found_utc": "2026-12-24T09:49Z",
+   "result": "Sorted all 32 ready post texts in growth.json against state.json venues and posts (read 24 Dec) and NEXT.md section 1. 10 already had rows. 8 got dated rows, each group 7 days apart and no week over seven: fb-edg-1205b on Thu 31 Dec in Edgewater (only if the supervising session's fb-edg-1212 goes up today), rate-nsh-0105 on 5 Jan, rate-wil-0111 on 11 Jan, P-DRIVE on 13 Jan (Winnetka), P-JAN-ALZ on 18 Jan (Wilmette), P-CHECKLIST-RESIDENTS on 19 Jan, P-JAN-S09-L1 on 20 Jan (or earlier on a winter-weather day), P-MC-EV-LAUNCH on 25 Jan (Wilmette). Each row says what the operator re-reads that day. Landings checked 24 Dec: driving, dementia (coverage heading live) and memory-care pages answer 200 with the required text. 14 set to hold, each with a one-line reason: out of season or past not_after (fb-lf-1207b, fb-evsk-1216r, fb-evsk-1209a), venue not eligible (fb-hp-1204, fb-hp-1211, P-WGV-GLENVIEW, P-WINTER-SKO), venue pending since 2 Dec (fb-evsk-wtc, P-WINTER), wrong template for Rogers Park (fb-rp-1214), no slot before its not_after (fb-wnk-1206), replaced (hol-nsh-1226), and two one-to-one texts only the owner can send. fb-edg-1212 is left to the supervising session. There's a dated line in the table.",
+   "deliverable": {
+    "type": "data",
+    "ref": "ops/operator/NEXT.md section 1; ops/growth.json ready"
+   },
+   "lesson": "When stock is dated by slot, recheck it against not_after and venue state each week. Otherwise ready counts include texts that can't go (14 of 32 here).",
+   "done_utc": "2026-12-24T12:15Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -41787,7 +41795,7 @@
   "picked": "none",
   "why": "Worked: night-watch monitor (site 4/4, 0 tour requests, 0 new org replies, PRs unchanged); stopped: outside operating window; resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1593 done 2026-12-24T03:04Z: Opened review PR #479 'Publish batch: 1 guide (parent on dialysis)' from claude/publish-batch-20261224-1, cut from main (not stacked on #384, which is held for…",
+ "last_verified_action": "ACQ-1594 done 2026-12-24T12:15Z: Sorted all 32 ready post texts in growth.json against state.json venues and posts (read 24 Dec) and NEXT.md section 1. 10 already had rows. 8 got dated rows, e…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42873,9 +42881,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScj9CBPhYxwBZkbBuf",
-   "utc": "2026-12-24T12:12Z",
+   "utc": "2026-12-24T12:15Z",
    "since_utc": "2026-12-24T12:12Z",
-   "stock_ready_start": 33
+   "stock_ready_start": 33,
+   "productive_min": 3,
+   "deliverables": [
+    "data:ops/operator/NEXT.md section 1; ops/growth.json ready"
+   ],
+   "time_s": {
+    "tasks": 193
+   },
+   "mark_utc": "2026-12-24T12:15:13Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
