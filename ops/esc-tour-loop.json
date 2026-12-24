@@ -493,6 +493,28 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
+  },
+  {
+   "id": "ACQ-1588",
+   "task": "LOCAL NEXT STEP ON PAGE-ONE DECISION GUIDES (live-page improvement, review PR against main, after PR #477 has merged or closed; never stacked on it). Opportunity map S11. In a clone of main, re-read the newest Search Console read and pick the live decision-stage assisted living guides that sit at positions 1 to 12 and carry no link to /assisted-living-evanston/ or /guides/licensed-assisted-living-evanston-idph-list/ (on 24 Dec: medication help, smokes, come-and-go, staffing at night, camera, what Illinois assisted living must provide, hospice in assisted living, doctors, dementia behaviour, younger-onset dementia). Add one true sentence each, placed where the reader is weighing a community, pointing a family near Evanston to the State's licensed list for Evanston (and the who-to-call page where it fits), in the wording #477 shipped. No ranking, no community named, no Westminster Place mention. Build and checks pass; an independent reader checks every changed sentence; open the review PR and record it in planner/lanes[id=conversion]/open_prs.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "map_item": "S11",
+   "source": "plan",
+   "key": "conversion:local-next-step-page-one-guides",
+   "evidence": "Make Search Console read 23 Dec 18:56Z (23 Nov-20 Dec) vs 16 Dec read: 35 newly seen pages at positions 3.5-11.5, 433 impressions, 8 clicks (ops/research/gsc-2026-12-23-make.md, gsc-2026-12-16-make.md). curl of 12 live guides 24 Dec 01:2xZ: 12/12 have tour and assessment links, 1/12 links the local assisted living page or the licensed list. PR #477 (ACQ-1580) covers five other must-move guides.",
+   "expected_tour_acquisition_value": "Readers who reach page-one decision guides from search and live near Evanston get a local, neutral next step (the State's list, then the tour path); internal links from pages that rank on page one also support /assisted-living-evanston/ (position 72.7).",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Review PR open against main with one verified sentence per chosen guide, build and checks green, independent reader verdict recorded; or a verdict that the newest read no longer shows these pages on page one.",
+   "score": 3.0,
+   "status": "waiting_on_data",
+   "priority": 2,
+   "found_utc": "2026-12-24T01:15Z",
+   "not_before_utc": "2026-12-24T16:00Z",
+   "waiting_for": "PR #477 merged or closed (open and clean at 24 Dec 01:3xZ; the daily cut is at 14:00Z and the merge about 15:10Z). Then ready: cut from the new main."
   }
  ],
  "completed": [
@@ -41580,6 +41602,42 @@
    ],
    "done_utc": "2026-12-23T20:45Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1587",
+   "task": "Scout SC3 (our own numbers), weekly run of 24 Dec: compare the Make Search Console read of 23 Dec 18:56Z (23 Nov-20 Dec) page by page with the read of 16 Dec (16 Nov-13 Dec), and the scoreboard, for anything the map does not hold; put every candidate through the discovery gate.",
+   "workstream": "search",
+   "lane": "search",
+   "scout": "SC3",
+   "source": "scout",
+   "key": "scout:SC3:20261224",
+   "evidence": "ops/research/gsc-2026-12-16-make.md and gsc-2026-12-23-make.md (Make reads); ops/cloud.json scoreboard; loopctl outcomes --days 28 (24 Dec 01:1xZ)",
+   "expected_tour_acquisition_value": "Finds which pages search is starting to show to families at a decision, so effort goes to the pages that can end in a tour request.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "Every page whose impressions moved by 20 or more, and every page first seen, has a verdict (new map item, already in hand, or drop with reason); the scout's dates and log updated by the cadence rule.",
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-24T01:14Z",
+   "result": "Make Search Console read of 23 Dec 18:56Z (23 Nov-20 Dec) compared page by page with the 16 Dec read. FACT: 28-day clicks 22 -> 36; last full week 16 clicks vs 9 the week before, impressions 1,444 vs 1,598. FACT: 35 pages first seen (most published 14-21 Dec), every one at position 3.5 to 11.5: 433 impressions, 8 clicks; decision-stage assisted living guides reach page one within days, while /assisted-living-evanston/ doubled impressions (167 -> 313) at position 72.7. FACT: the Medicare explainer fell 1,631 -> 969 impressions (position 37.9 -> 45.7). Verdicts: S11 added (page-one decision guides with no local next step: 11 of 12 checked by curl lack a link to the local page or the licensed list) -> ACQ-1588, waiting for #477; Medicare explainer DROP (national readers); local and PJ30 pages in hand. UNKNOWN: whether these readers convert (line C).",
+   "verdicts": {
+    "S11": "act (ACQ-1588)",
+    "medicare-explainer-drop": "drop: national readers, SEARCH-STATEWIDE",
+    "assisted-living-evanston": "in hand: LOCAL-INTENT, owner line D",
+    "complaint-and-BAP-growth": "in hand: PJ30 read about 30 Dec"
+   },
+   "sources": [
+    "ops/research/gsc-2026-12-23-make.md",
+    "ops/research/gsc-2026-12-16-make.md",
+    "curl of 12 live guides 24 Dec 01:2xZ",
+    "gh api pulls/477 24 Dec 01:3xZ"
+   ],
+   "lesson": "New decision-stage guides are shown on page one within about a week; their reach is statewide, so their value to the constraint depends on a local next step and on line C to measure it.",
+   "deliverable": {
+    "type": "map_item",
+    "ref": "S11"
+   },
+   "done_utc": "2026-12-24T01:15Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -41590,7 +41648,7 @@
   "picked": "none (plan:partnerships +0, plan:distribution +0, discover:calendar empty)",
   "why": "Worked: planned partnerships and distribution (+0), calendar lab look (General Enrollment Period recorded, not built); stopped: no-worthwhile-work; resume: Search Console read after 27 Dec, sends from 28 Dec or the 14:00Z package"
  },
- "last_verified_action": "ACQ-1494 done 2026-12-23T20:45Z: +48 h read of hol-wil-1221 (Wilmette holiday post, 21 Dec). It was first read at 15:46Z by cse_014eaiSePUokr7LhxCtA9EbF (PJ15 log) and confirmed here: Netlify …",
+ "last_verified_action": "ACQ-1587 done 2026-12-24T01:15Z: Make Search Console read of 23 Dec 18:56Z (23 Nov-20 Dec) compared page by page with the 16 Dec read. FACT: 28-day clicks 22 -> 36; last full week 16 clicks vs…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42238,6 +42296,14 @@
     "note": "2026-12-17 (cse_014eaiSbEBdSLwMaLHKhbv9o, explore channels:town-senior-pages-licensed-list-1217): the official senior pages of Glenview (/625/Senior-Services), Lincolnwood (/464), Morton Grove, Niles (/197, /1281), Wilmette (wilmette.gov /341, /175, /176), Niles Township and Northfield Township were read. None links IDPH's Facility Lookup or any licensed assisted living list; Niles links only dph.illinois.gov's home page. Glenview's page says, re-read by curl today, 'Directories of nursing facilities, retirement homes, and a guide to selecting home health care organizations' (offered, not linked). WATCH: reopen when PR #384 (the state's list for the towns around Evanston) is live on main; then one asset-led suggestion per village, Glenview and Morton Grove first (Morton Grove shows a senior-services email and a contact form). | 2026-12-08 (ACQ-757): the six sites unread on 7 Dec re-tried with a Chrome user agent and the CA bundle plus ops/certs: senatorfine.com, senatorram.com, senatorlauramurphy.com, nbparks.org/programs/seniors/ and winnetkacommunityhouse.org reset the connection on curl, and WebFetch got HTTP 503 for nbparks, senatorfine and Winnetka Community House; New Trier Township /senior-services returned 403 (bot protection). Nothing read, so no verdict on content and no contact written. WATCH: reopen when a session with a real browser (the supervising session's Chrome) can read them; refusals not retried. | 2026-12-07 (SC6 / ACQ-733, ACQ-736): source: em-1207q produced a credit and link on a State representative's seniors page within about two hours (ops/state.json outreach.proofs). ACQ-733 read 54 offices: 10 such pages, none complete; 8 emails or form messages prepared (em-1210p01-08, growth.json, class resource-page); statewide page illinois-who-to-call built on drafts (ACQ-734) for offices outside Evanston. Measure: pages listing the guide (1 on 7 Dec). Recheck the six unreachable sites (two Senate offices, Senate 28, New Trier Township, Northbrook Park District, Winnetka Community House) in a later round.",
     "checked_utc": "2026-12-08T06:15Z",
     "source": "ACQ-733"
+   },
+   {
+    "id": "S11",
+    "class": "live decision-stage assisted living guides that Google now shows on page one (positions 4 to 9) but that give a reader in or near Evanston no local next step besides the tour (no link to /assisted-living-evanston/ or the licensed list)",
+    "status": "queued",
+    "lane": "conversion",
+    "note": "2026-12-24 (cse_014eaiSdhk8bnJeSuNtLf9wN, SC3 ACQ-1587): source Make Search Console read of 23 Dec 18:56Z (23 Nov-20 Dec) against the 16 Dec read: 35 pages first seen, all at positions 3.5 to 11.5, 433 impressions, 8 clicks. curl of 12 of them on the live site 24 Dec 01:2xZ: all carry the tour and assessment links; 1 of 12 links /assisted-living-evanston/ or the licensed IDPH list. PR #477 adds local record links to five must-move guides (closing, involuntary move-out, wants to leave, money runs out, move-in specials); the others (medication help, smokes, come-and-go, staffing at night, camera, what must be provided, hospice, doctors, dementia behaviour, younger-onset) are the candidates. Task waits for #477's merge so that the same kind of sentence is not stacked.",
+    "checked_utc": "2026-12-24T01:15Z"
    }
   ],
   "channel_yield": [
@@ -42405,10 +42471,10 @@
      "name": "Our own numbers",
      "question": "What do the site's own records point to that is not on the map?",
      "evidence": "The scoreboard in ops/cloud.json, per-tag results, referring sites not seen before, the weekly Search Console read once the session operator records it, replies and auto-replies.",
-     "interval_days": 7,
-     "last_run_utc": "2026-12-17T01:43Z",
-     "next_due_utc": "2026-12-24T01:43Z",
-     "last_result": "ACQ-1258 (17 Dec): 6 candidates from the 16 Dec Search Console read, scoreboard and outside_links: Medicare-and-nursing-home query cluster (~225 impressions; served by does-medicare-pay-for-senior-care, title already names nursing homes), advance directive form queries (page already ladder-tuned ACQ-844/846), near-page-one pages (ACQ-987 project), Illinois assisted living ombudsman (built ACQ-1215), assisted living Evanston cluster (prepared changes for 29 Dec) all already on the map or in hand; memory-care queries naming Evanston (80 impressions) REOPEN S3. 1 reopened, interval 7."
+     "interval_days": 3.5,
+     "last_run_utc": "2026-12-24T01:15Z",
+     "next_due_utc": "2026-12-27T13:15Z",
+     "last_result": "ACQ-1587 (24 Dec): 23 Dec read vs 16 Dec read. 35 pages first seen, all at positions 3.5-11.5 (433 impressions, 8 clicks): decision-stage assisted living guides reach page one within days. 28-day clicks 22->36; last full week 16 vs 9. Candidates: (1) page-one guides lacking a local next step -> S11 added; (2) Medicare explainer fell 1631->969 impressions, pos 37.9->45.7 -> drop (national readers, SEARCH-STATEWIDE); (3) /assisted-living-evanston/ 167->313 impressions, pos 72.7 flat -> in hand (LOCAL-INTENT, owner line D); (4) care-facility-complaint 114->244, BAP 438->518 -> in hand (PJ30, read ~30 Dec). 1 added, interval 7->3.5."
     },
     {
      "id": "SC4",
@@ -42597,7 +42663,8 @@
     "2026-12-17T01:43Z SC3 (ACQ-1258): 6 candidates, 0 new, 1 reopened (S3: memory-care queries naming Evanston, 80 impressions in the 16 Dec read); interval 14->7",
     "2026-12-20 SC5 (ACQ-1456): 3 changed (I02a done, S6 done, D-estate-sales act); 0 reopened to open; 7 unchanged after check.",
     "2026-12-20T22:13Z SC4 (ACQ-1465): 3 candidates, 0 passed (dropped library-group class; variation of used-up financial/tax class; Expo 7 May 2027 outside window, L22a watch). Interval 14->28.",
-    "2026-12-22T21:18Z SC1 ACQ-1540: 0 added, 0 reopened; second empty run in a row, interval 30 -> 60 days"
+    "2026-12-22T21:18Z SC1 ACQ-1540: 0 added, 0 reopened; second empty run in a row, interval 30 -> 60 days",
+    "2026-12-24T01:15Z SC3 ACQ-1587: 4 candidates, 1 passed (S11 local next step on page-one decision guides); Medicare explainer drop dropped (national); local and PJ30 pages already in hand. Interval 7->3.5."
    ]
   }
  },
@@ -42667,9 +42734,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdhk8bnJeSuNtLf9wN",
-   "utc": "2026-12-24T01:12Z",
+   "utc": "2026-12-24T01:16Z",
    "since_utc": "2026-12-24T01:12Z",
-   "stock_ready_start": 33
+   "stock_ready_start": 33,
+   "time_s": {
+    "tasks": 232
+   },
+   "mark_utc": "2026-12-24T01:15:52Z",
+   "productive_min": 1,
+   "deliverables": [
+    "map_item:S11"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-23T20:15Z"
