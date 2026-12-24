@@ -42903,14 +42903,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdMANcYEwcJLcakuHB",
-   "utc": "2026-12-24T14:28Z",
+   "utc": "2026-12-24T14:32Z",
    "since_utc": "2026-12-24T14:27Z",
    "stock_ready_start": 39,
    "time_s": {
-    "planning": 65
+    "planning": 126,
+    "lab: nothing found": 182
    },
-   "mark_utc": "2026-12-24T14:28:05Z",
-   "productive_min": 0
+   "mark_utc": "2026-12-24T14:32:08Z",
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
@@ -54587,9 +54588,9 @@
     ],
     "owner_open": 11,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-24T02:12Z",
-    "last_plan_result": "24 Dec 02:2xZ: the launch payload carries the Search Console read of 23 Dec 18:56Z (period 23 Nov-20 Dec), the same read the 01:16Z search pass weighed; no newer read, no new query or defect, so no candidate on new evidence.",
-    "last_plan_run": "cse_014eaiSfEAkaCJYfdKZeF2Ee"
+    "last_planned_utc": "2026-12-24T14:29Z",
+    "last_plan_result": "Search Console read of 23 Dec 18:56Z (23 Nov-20 Dec, also in this run's payload) already planned at 02:12Z and by SC3 ACQ-1587 (S11 -> ACQ-1588, due 16:00Z after #477). Local decision queries (assisted living/memory care/nursing home + evanston) sit at positions 53-91; their pages wait on owner lin…",
+    "last_plan_run": "cse_014eaiSdMANcYEwcJLcakuHB"
    },
    {
     "id": "technical",
@@ -55119,6 +55120,7 @@
    }
   ],
   "log": [
+   "2026-12-24T14:29Z search +0: Search Console read of 23 Dec 18:56Z (23 Nov-20 Dec, also in this run's payload) already planned at 02:12Z and by SC3 ACQ-1587 (S11 -> ACQ-1588, due 16:00Z aft…",
    "2026-12-24T12:17Z partnerships +0: 24 Dec 12:1xZ: second by lane_visitors (11). No new map verdict since 03:27Z. The 4 ACT items already have handoffs or wait on their read (PJ14 read due 14:00Z…",
    "2026-12-24T12:17Z distribution +0: 24 Dec 12:1xZ: ranked first by 28-day lane_visitors (17). New since the 03:27Z pass: hol-rp-1223 approved, and 4 congregation replies to the 23 Dec first conta…",
    "2026-12-24T03:27Z partnerships +0: 24 Dec 03:3xZ: second by lane_visitors (11). No new organization reply or map verdict since the 01:16Z pass; the 4 ACT items already have handoffs or wait on t…",
@@ -55157,8 +55159,7 @@
    "2026-12-23T12:15Z distribution +0: 23 Dec 12:2xZ: ranked first by 28-day lane_visitors (23). Evidence read: growth.json post_text stock (ready through 12 Jan in the joined groups, the 23 Dec slo…",
    "2026-12-23T03:13Z partnerships +0: 23 Dec 03:1xZ: second by lane_visitors (11). No ACT map item open (open_items empty); #461 unshipped and #428 held already carry the lane; Gmail read-only chec…",
    "2026-12-23T03:13Z distribution +0: 23 Dec 03:1xZ: ranked first by 28-day lane_visitors (26). Evidence unchanged since the 01:17Z plan: growth.json holds post texts for the open group slots to ea…",
-   "2026-12-23T02:18Z demand +0: 23 Dec 02:4xZ: looked for family questions tied to the 1 Jan 2027 changes (web search: assisted living rules in force 1 Jan 2027). Found the electronic-monitor…",
-   "2026-12-23T02:17Z technical +0: 23 Dec 02:3xZ: new evidence was main's 00:17Z package merge (#463-#466). Crawl of the live site: 145 sitemap URLs all 200 and identical to main's sitemap.xml; …"
+   "2026-12-23T02:18Z demand +0: 23 Dec 02:4xZ: looked for family questions tied to the 1 Jan 2027 changes (web search: assisted living rules in force 1 Jan 2027). Found the electronic-monitor…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -75939,10 +75940,10 @@
      "marker": null
     },
     "channels": {
-     "last_utc": "2026-12-23T19:02Z",
-     "run": "cse_014eaiSeD9DFGcamxiLDtUPw",
+     "last_utc": "2026-12-24T14:32Z",
+     "run": "cse_014eaiSdMANcYEwcJLcakuHB",
      "project": null,
-     "result": "Lab look, 23 Dec 2026 (cse_014eaiSeD9DFGcamxiLDtUPw), lens channels, own question: which non-commercial pages do families see in Google results for local decision searches ('memory care Evanston IL', 'assisted living Evanston IL', 'senior living options Evanston', 'Evanston senior resources assisted living help choosing', 'North Shore Illinois senior care resources list'), and does any carry a resource list whose keeper is not yet in our records? Read today by a reader agent: first-page results are almost all lead-selling directories and communities' own sites; no discussion thread surfaced. …",
+     "result": "Lab look 24 Dec 2026, lens channels, own question: are there families near Evanston who must choose care now because a home is closing (closure watch, last read 14 Dec)? Sources read today: patch.com (8 town editions), evanstonnow.com, evanstonroundtable.com, journal-topics.com, getstarpro.com deactivated-homes list (updated 2 Dec 2026), data.cms.gov (429). Candidates weighed: (1) an operator packet sending the live closing guide to the ombudsman and township serving a closing home: no closing found, so nothing to send; (2) a correction if a live guide named the Evanston mental-health drop-in…",
      "marker": null
     },
     "partners": {
@@ -76031,6 +76032,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-24T14:32Z",
+     "run": "cse_014eaiSdMANcYEwcJLcakuHB",
+     "lens": "channels",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 3,
+     "quick": true,
+     "result": "Lab look 24 Dec 2026, lens channels, own question: are there families near Evanston who must choose care now because a home is closing (closure watch, last read 14 Dec)? Sources read today: patch.com (8 town editions), evanstonnow.com, evanstonroundtable.com, journal-topics.com, getstarpro.com deactivated-homes list (updated 2 Dec 2026), data.cms.gov (429). Candidates weighed: (1) an operator packet sending the live closing guide to the ombudsman and township serving a closing home: no closing found, so nothing to send; (2) a correction if a live guide named the Evanston mental-health drop-in service that closes 29 Dec: no page on main or drafts names it, so no defect; (3) a home sold and rebranded in Mar 2026: no resident moves reported, snippet only. Verdict: empty sprint. Nothing passes; WATCH kept, recorded in ops/research/closure-watch-2026-12-13.md. Reopens on the CMS change-of-ownership file of about mid-Jan 2027 or news of a closing."
+    },
     {
      "utc": "2026-12-24T12:45Z",
      "run": "cse_014eaiScj9CBPhYxwBZkbBuf",
@@ -76772,18 +76785,6 @@
      "minutes": 0,
      "quick": true,
      "result": "LAB LOOK, lens retrospective (records lens), 21 Dec 2026 ~20:40Z, session cse_014eaiSfBMq8bCWKiLMHqJKP. Own question: has any evidence changed since the four empty sessions of 17:38-20:20Z today that would justify a new move before the reads of 22-28 Dec? Read this session: loopctl status; ledger (all 30 entries, DISCHARGE, EASIER-LOCAL-SEARCHES, HOME-CARE-STATE-LIST in full); planner/projects PJ01-PJ33 next steps and dates; outcomes --days 28 (101 qualified visitors, 6 tour-form views, 0 inquiries, 43 org replies, 2 placements); ops/research/decision-search-map.md; the routine payload's Search Console read (16 Nov-13 Dec) against main's sitemap (da6ff65, 137 URLs); git log of the loop branch. Candidates weighed: (1) an 'assisted living responsible party' section (13 impr., pos 31.5): national query, no local family reached; no. (2) lift /guides/illinois-benefit-access-program/ (5 clicks, pos 18): PJ30 already holds the pages-near-page-one test, read 23 Dec; a second change would spoil that read; no. (3) fill operator stock for 23 Dec (short 17): every class is marked as having given nothing; PJ12's one-question replies are read 22 Dec and decide which frame to write; writing now repeats a frame awaiting its read; no. (4) revenue models (objective 3): ledger MODEL is needs-owner with its recommendation prepared; nothing new to add without his answer; no. (5) local memory care / AL options / nursing homes (189 local impressions): owner line D; no. Verdict: empty sprint, said plainly. No evidence has changed since the last session; every live project has a read date between 22 Dec and 13 Jan; main is unchanged."
-    },
-    {
-     "utc": "2026-12-21T19:58Z",
-     "run": "cse_014eaiScHSNEHmGF1NyoyP8y",
-     "lens": "markets",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lens markets (families nobody near here serves well), records look, 21 Dec 2026. Read today: the routine-fire payload (Search Console 16 Nov-13 Dec, 170 queries, 93 pages); main's _dist/guides (134 guides) by name and full-text grep; ops/esc-tour-loop.json (frontier and completed tasks) by grep; the ledger. Candidates weighed: 1. Low-income families needing memory care (Medicaid / SLP dementia settings): covered by illinois-supportive-living-program, pay-for-memory-care-illinois, assisted-living-evanston (20 SLP dementia settings line). Not new. 2. LGBTQ parents choosing assisted living: lgbtq-parent-assisted-living-illinois is live. Not new. 3. Parent needing dialysis in assisted living: no guide, but no query in the payload and no reply or post asking it. Needs evidence. 4. Ageing parents of an adult child with a developmental disability: no guide; no query evidence; outside senior-living core. Needs evidence. 5. Low vision: explored 3-4 Dec (frontier record). Not new. 6. Spanish-speaking and other-language families: ledger OTHER-LANGUAGES needs-owner. Verdict: empty sprint. No group found with evidence of an unmet need that a page or packet this week would answer; the largest gap remains LOCAL-INTENT ranking (assisted-living-evanston position 71), which waits for the 23 Dec Search Console read."
     }
    ],
    "lenses": [
@@ -76934,9 +76935,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
-    "empty_minutes": 0,
-    "last_utc": "2026-12-24T12:45Z",
+    "empty_streak": 1,
+    "empty_minutes": 3,
+    "last_utc": "2026-12-24T14:32Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
