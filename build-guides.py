@@ -33801,7 +33801,9 @@ def build_for_orgs():
 
     items = []
     for f, t, what, slug in FOR_ORGS_SHEETS:
-        frm = (" From the guide %s." % guide_link(slug)) if slug else ""
+        frm = (" From the guide %s" % guide_link(slug)) if slug else ""
+        if frm and not frm.endswith("?</a>"):
+            frm += "."
         items.append('<li><a href="/downloads/%s">%s</a> (one-page PDF). %s%s</li>'
                      % (f, t, what, frm))
     sec.append(("Printable sheets", [
