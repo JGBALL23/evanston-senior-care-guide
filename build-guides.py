@@ -33784,6 +33784,12 @@ def build_index():
               'when a parent needs help</a> lists them, with a '
               '<a href="/downloads/evanston-who-to-call.pdf">one-page printable '
               'sheet</a>.</p>\n'
+            # 24 Dec 2026 (ACQ-1626): the page for the organizations that pass
+            # a family on, with words to copy and every printable sheet.
+            + '<p class="topics__lead">Sharing these guides with families? '
+              '<a href="/for-organizations/">For organizations</a> has words to '
+              'copy, the printable sheets and which page fits which '
+              'situation.</p>\n'
             + library_toolbar()
             + cards
             + '<p class="lib__more-wrap"><button type="button" '
@@ -33945,8 +33951,301 @@ def build_sourcing():
     for heading, paras in SOURCING_BODY:
         parts.append('<section class="res__block">\n<h2 class="res__h">%s</h2>\n%s\n</section>\n'
                      % (heading, "\n".join(paras)))
+    # 24 Dec 2026 (ACQ-1626): organizations that share the guides find the
+    # words, the sheets and how corrections work on one page.
+    parts.append('<p>Sharing the guides with the families you serve? See '
+                 '<a href="/for-organizations/">For organizations</a>.</p>\n')
     parts.append('<p><a href="/guides/">Back to the care guides</a></p>\n')
     parts.append(FOOT)
+    return "".join(parts)
+
+
+# --------------------------------------------------------------------------
+# FOR ORGANIZATIONS (added 24 Dec 2026, ESCG worker ACQ-1626; the owner, that
+# day: "Make sharing our resources as effortless as possible for
+# organizations."). /for-organizations/ is for the people who pass a family
+# on: a librarian, a hospital or senior center social worker, a parish
+# nurse, an office that keeps a resource page. It gathers what they need to
+# share the guide in one place: words ready to copy, the printable sheets,
+# which page fits which situation, and how to tell us a line is wrong.
+# - It is a general page (ops/operator/disclosure-policy.md, section 2: "A
+#   link to any other guide or printable is a general communication"): it
+#   does not name Westminster Place, links no tour request and does not
+#   link the tour checklist, whose next step is the tour request. Its
+#   footer is the default line alone (foot_disclosure).
+# - The descriptions to copy make no claim the site does not already make:
+#   free, plain English, no email or sign-up, every figure dated and
+#   sourced, no ranking of communities, the default disclosure line.
+# - No form, no new tracking, no logos, and no organization is named as a
+#   user. The copy buttons are a progressive enhancement: they ship hidden
+#   and the small script below reveals them where the browser can copy;
+#   without it the text can still be selected. Nothing is stored or sent.
+# - Every guide named here is looked up in GUIDES by its slug, so a guide
+#   that is renamed keeps its current title here and one that is removed
+#   stops the build.
+# It is not a guide: no GUIDES entry and no card. It is in the sitemap.
+# --------------------------------------------------------------------------
+FOR_ORGS_URL = SITE + "/for-organizations/"
+FOR_ORGS_TITLE = "For organizations: sharing these guides with the families you help"
+
+FOR_ORGS_COPY = [
+    ("One line",
+     "Evanston Senior Care Guide: free, plain-English guides for families of "
+     "older adults in Evanston, Illinois. No email or sign-up."),
+    ("About 30 words",
+     "Evanston Senior Care Guide has free, plain-English guides for families "
+     "of older adults in Evanston and across Illinois: what care costs, what "
+     "Medicare and Medicaid pay, and who to call. No sign-up."),
+    ("About 60 words",
+     "Evanston Senior Care Guide has free, plain-English guides for families "
+     "of older adults in Evanston and across Illinois: what care costs, what "
+     "Medicare and Medicaid pay, and who to call. Every figure is read from a "
+     "government or survey source and dated. It does not rank or recommend "
+     "senior living communities. It is an independent educational resource "
+     "and currently receives no referral fees or commissions."),
+]
+
+# (file, title, what it is for, guide slug behind it)
+FOR_ORGS_SHEETS = [
+    ("evanston-who-to-call.pdf", "Who to call in Evanston",
+     "Evanston&rsquo;s public offices and the statewide hotlines on one page, "
+     "for a desk, a waiting room or a family&rsquo;s refrigerator.",
+     "evanston-who-to-call"),
+    ("hospital-discharge-questions.pdf", "Before the discharge day",
+     "Questions for an Illinois family whose parent may go from the hospital "
+     "to a nursing home or rehab, with the guide behind each line.",
+     "hospital-discharge-not-safe-to-go-home"),
+    ("senior-living-planner.pdf", "Planning a move to senior living",
+     "A one-page planner for the decisions a family makes before a move: "
+     "which setting, what it costs, which kind of contract, what to get in "
+     "writing. Not tied to one town.",
+     None),
+    ("about-my-parent-tour-sheet.pdf", "About my parent",
+     "A page a family fills in once, with a parent&rsquo;s daily help and "
+     "treatments, and takes to every assisted living visit.",
+     "how-long-to-move-into-assisted-living-illinois"),
+    ("holiday-visit-first-steps.pdf", "Changes noticed on a visit: first steps",
+     "For a family that saw changes in a parent and wants to note them and "
+     "take them to the doctor.",
+     "noticed-changes-in-parent-holiday-visit"),
+    ("assisted-living-move-out-notice-checklist.pdf",
+     "A move-out notice from assisted living",
+     "An Illinois checklist for a family whose parent was told to move out "
+     "of an assisted living or shared housing establishment licensed by the "
+     "Illinois Department of Public Health; Supportive Living settings and "
+     "nursing homes follow other rules.",
+     "illinois-assisted-living-involuntary-move-out"),
+    ("assisted-living-rate-letter-checklist.pdf",
+     "A rate increase letter from assisted living",
+     "An Illinois checklist for a family whose parent&rsquo;s assisted living "
+     "or shared housing establishment, licensed by the Illinois Department of "
+     "Public Health, raised the rate; Supportive Living settings and nursing "
+     "homes follow other rules.",
+     "illinois-assisted-living-rate-increase"),
+]
+
+# (the question a family brings, guide slugs, sheet file or None). Taken from
+# ops/proposals/for-professionals-by-situation.md on the loop branch, with
+# the two checklists added.
+FOR_ORGS_SITUATIONS = [
+    # (the question in the guide's own words, guide slugs, sheet file or None,
+    # a note on whom the rules cover or None). 24 Dec 2026, per
+    # ops/reviews/for-organizations.md: the questions are the guide's own
+    # words, so they carry no quotation marks; the abuse line is split by
+    # setting, and the two assisted living lines say which homes they cover.
+    ("Who do we call first?", ["evanston-who-to-call", "illinois-who-to-call"],
+     "evanston-who-to-call.pdf", None),
+    ("The hospital says Mom can go home, and we don&rsquo;t think she&rsquo;s "
+     "safe.", ["hospital-discharge-not-safe-to-go-home"],
+     "hospital-discharge-questions.pdf", None),
+    ("Will Medicare pay for rehab, and for how long?",
+     ["nursing-homes-evanston"], None, None),
+    ("Medicare is paying and the family thinks the hospital or rehab stay is "
+     "ending too soon.", ["medicare-fast-appeal-hospital-rehab-discharge"], None, None),
+    ("Rehab is ending and Mom can&rsquo;t go home: how is a long stay paid?",
+     ["nursing-homes-evanston", "illinois-medicaid-long-term-care"], None, None),
+    ("Does Medicare pay for assisted living or a nursing home?",
+     ["does-medicare-pay-for-senior-care"], None, None),
+    ("Will Medicare send a nurse or aide home?",
+     ["medicare-home-health-care"], None, None),
+    ("What does hospice at home cover?",
+     ["medicare-hospice-benefit-explained"], None, None),
+    ("Dad has dementia: what must a memory care unit provide?",
+     ["illinois-memory-care-assisted-living"], None, None),
+    ("The money will run out: how does Medicaid pay?",
+     ["illinois-medicaid-long-term-care"], None, None),
+    ("Mom is already in assisted living and her money is running out.",
+     ["assisted-living-money-runs-out-illinois"], None, None),
+    ("The assisted living says Dad has to move out.",
+     ["illinois-assisted-living-involuntary-move-out"],
+     "assisted-living-move-out-notice-checklist.pdf",
+     "an assisted living licensed by the Illinois Department of Public "
+     "Health; a Supportive Living setting follows other rules"),
+    ("The assisted living raised Mom&rsquo;s rate.",
+     ["illinois-assisted-living-rate-increase"],
+     "assisted-living-rate-letter-checklist.pdf",
+     "an assisted living licensed by the Illinois Department of Public "
+     "Health; Supportive Living and nursing homes follow other rules"),
+    ("Someone who lives at home may be abused or neglected.",
+     ["illinois-elder-abuse-reporting"], None,
+     "for adults 60 or older, and adults 18 to 59 with disabilities, living "
+     "in the community"),
+    ("The worry is the care in a nursing home or assisted living.",
+     ["illinois-care-facility-complaint"], None, None),
+]
+
+FOR_ORGS_SCRIPT = """<script>
+(function () {
+  if (!navigator.clipboard || !navigator.clipboard.writeText) return;
+  document.querySelectorAll("button[data-copy]").forEach(function (b) {
+    var src = document.getElementById(b.getAttribute("data-copy"));
+    if (!src) return;
+    var label = b.textContent;
+    b.hidden = false;
+    b.addEventListener("click", function () {
+      navigator.clipboard.writeText(src.textContent.replace(/\\s+/g, " ").trim()).then(function () {
+        b.textContent = "Copied";
+        setTimeout(function () { b.textContent = label; }, 2000);
+      }, function () {});
+    });
+  });
+})();
+</script>
+"""
+
+
+def guide_by_slug(slug):
+    for g in GUIDES:
+        if g["slug"] == slug:
+            return g
+    raise SystemExit("for-organizations: no guide with slug %s" % slug)
+
+
+def guide_link(slug):
+    g = guide_by_slug(slug)
+    return '<a href="/guides/%s/">%s</a>' % (slug, g["h1"] if "h1" in g else g["title"])
+
+
+def copy_box(n, label, text):
+    return ('<div class="aside">\n<p class="aside__label">%s</p>\n'
+            '<p id="copy-%d">%s</p>\n'
+            '<p><button type="button" class="btn btn--quiet" data-copy="copy-%d" '
+            'hidden>Copy this text</button></p>\n</div>\n' % (label, n, text, n))
+
+
+def build_for_orgs():
+    canon = FOR_ORGS_URL
+    sheets = {f: t for f, t, _, _ in FOR_ORGS_SHEETS}
+    for f in sheets:
+        assert os.path.isfile(os.path.join("_dist", "downloads", f)), "missing sheet " + f
+    jsonld = ('<script type="application/ld+json">\n{\n'
+              '  "@context": "https://schema.org",\n'
+              '  "@type": "WebPage",\n'
+              '  "name": %s,\n'
+              '  "url": %s,\n'
+              '  "inLanguage": "en-US",\n'
+              '  "isAccessibleForFree": true\n}\n</script>') % (js(FOR_ORGS_TITLE), js(canon))
+    parts = [HEAD.format(
+        title=FOR_ORGS_TITLE,
+        desc=("For libraries, hospitals, senior centers, congregations and offices "
+              "that help families of older adults: words to copy, free printable "
+              "sheets, and which guide fits which situation. Nothing to sign up for."),
+        canon=canon, site=SITE, jsonld=jsonld, wrapcls="narrow")]
+    parts.append('<p class="eyebrow"><a href="/guides/">Care Guides</a>'
+                 ' &middot; For organizations</p>\n')
+    parts.append('<h1 class="h2">%s</h1>\n' % FOR_ORGS_TITLE)
+    parts.append('<p class="topics__lead">If you work with families of older adults '
+                 'in or near Evanston, at a library, a hospital, a senior center, a '
+                 'congregation or an office that keeps a resource page, everything '
+                 'you need to share these guides is on this page. You do not need '
+                 'to ask first.</p>\n')
+
+    sec = []
+    sec.append(("What the guide is", [
+        "<p>Evanston Senior Care Guide explains assisted living, memory care, "
+        "independent living and nursing care in Evanston, IL: costs, how "
+        "families pay, and who to call. Each guide is a short, plain-English "
+        "answer to something families ask when a parent needs more help, and "
+        "every figure in them is read from a government or survey source and "
+        "dated. The guides are free, with no email or sign-up.</p>",
+        "<p>The guides do not rank or recommend senior living communities. "
+        "They are educational and are not medical, legal or financial "
+        "advice.</p>",
+        "<p>Evanston Senior Care Guide is an independent educational resource "
+        "and currently receives no referral fees or commissions.</p>",
+    ]))
+
+    copy = ["<p>Use any of these as they are, on a resource page, in a "
+            "newsletter or on a handout.</p>"]
+    for i, (label, text) in enumerate(FOR_ORGS_COPY, 1):
+        copy.append(copy_box(i, label, text))
+    copy.append(copy_box(len(FOR_ORGS_COPY) + 1, "Link text and address",
+                         "Evanston Senior Care Guide: "
+                         "https://evanstonseniorcareguide.com/guides/"))
+    copy.append("<p>On a printed handout, the address alone is enough: "
+                "evanstonseniorcareguide.com. To send people straight to the "
+                "local phone numbers, use "
+                "https://evanstonseniorcareguide.com/guides/evanston-who-to-call/.</p>")
+    sec.append(("Words ready to copy", copy))
+
+    items = []
+    for f, t, what, slug in FOR_ORGS_SHEETS:
+        frm = (" From the guide %s" % guide_link(slug)) if slug else ""
+        if frm and not frm.endswith("?</a>"):
+            frm += "."
+        items.append('<li><a href="/downloads/%s">%s</a> (one-page PDF). %s%s</li>'
+                     % (f, t, what, frm))
+    sec.append(("Printable sheets", [
+        "<p>Each sheet is one page, says only what the site&rsquo;s live "
+        "guides say, and names its sources or the guides behind it. You may print them, hand them out and link to them without "
+        "asking and without credit.</p>",
+        '<ul class="related__list">\n' + "\n".join(items) + "\n</ul>",
+    ]))
+
+    items = []
+    for q, slugs, sheet, cover in FOR_ORGS_SITUATIONS:
+        line = '<li><strong>%s</strong> %s' % (q, " and ".join(guide_link(s) for s in slugs))
+        if sheet:
+            line += ' (sheet: <a href="/downloads/%s">%s</a>)' % (sheet, sheets[sheet])
+        if cover:
+            line += ' (%s)' % cover
+        items.append(line + ("</li>" if line.endswith("?</a>") else ".</li>"))
+    sec.append(("Which page to give a family", [
+        "<p>Sorted by the question a family brings you. Each one is a free "
+        "page a family can read tonight.</p>",
+        '<ul class="related__list">\n' + "\n".join(items) + "\n</ul>",
+    ]))
+
+    sec.append(("If a line about your service is wrong", [
+        "<p>If a guide describes your organization&rsquo;s service and a line "
+        "is wrong or out of date, write to "
+        "<a href=\"mailto:hello@evanstonseniorcareguide.com\">hello@evanstonseniorcareguide.com</a> "
+        "with the page and the line. Your own published page is the source "
+        "for your own service: the line is checked against it and the guide is "
+        "corrected.</p>",
+        "<p>If you keep your own resource page for families, you can also ask "
+        "us to check its phone numbers and figures against the offices&rsquo; "
+        "own published pages, and we will tell you what we find.</p>",
+    ]))
+
+    sec.append(("What we do not ask", [
+        "<p>No link, listing or credit is asked in return, and nothing is "
+        "charged. The guide never says or implies that an organization uses, "
+        "approves or recommends it, and it does not name the organizations "
+        "that share it.</p>",
+    ]))
+
+    sec.append(("Who makes the guide", [
+        "<p>Joseph Gonzales is the author and publisher of Evanston Senior "
+        "Care Guide. <a href=\"/#about\">Who made this guide</a> &middot; %s</p>"
+        % METHOD_LINK,
+    ]))
+
+    for heading, paras in sec:
+        parts.append('<section class="res__block">\n<h2 class="res__h">%s</h2>\n%s\n</section>\n'
+                     % (heading, "\n".join(paras)))
+    parts.append('<p><a href="/guides/">Back to the care guides</a></p>\n')
+    parts.append(FOOT.replace("</body>", FOR_ORGS_SCRIPT + "</body>"))
     return "".join(parts)
 
 
@@ -33962,6 +34261,9 @@ def build_sitemap():
     urls += [(SITE + "/guides/%s/" % g["slug"], "0.7", "yearly", reviewed_iso(g))
              for g in GUIDES]
     urls.append((SITE + "/assisted-living-evanston/", "0.8", "monthly", "2026-11-21"))
+    # 24 Dec 2026 (ACQ-1626): the page for organizations; its date is the day
+    # it was written, and it does not move with the newest guide.
+    urls.append((FOR_ORGS_URL, "0.5", "yearly", "2026-12-24"))
     urls.append((SITE + "/privacy.html", "0.3", "yearly", newest))
     body = "".join(
         "  <url>\n    <loc>%s</loc>\n    <lastmod>%s</lastmod>\n"
@@ -34155,12 +34457,17 @@ def main():
     p = os.path.join(d, "index.html")
     io.open(p, "w", encoding="utf-8", newline="").write(foot_disclosure(build_sourcing()))
     print("  %-42s %6d bytes" % ("/sourcing/", os.path.getsize(p)))
+    d = os.path.join("_dist", "for-organizations")
+    os.makedirs(d, exist_ok=True)
+    p = os.path.join(d, "index.html")
+    io.open(p, "w", encoding="utf-8", newline="").write(foot_disclosure(build_for_orgs()))
+    print("  %-42s %6d bytes" % ("/for-organizations/", os.path.getsize(p)))
     p = os.path.join(OUT, "index.html")
     io.open(p, "w", encoding="utf-8", newline="").write(foot_disclosure(build_index()))
     print("  %-42s %6d bytes" % ("/guides/", os.path.getsize(p)))
     io.open("_dist/sitemap.xml", "w", encoding="utf-8", newline="").write(build_sitemap())
     io.open("sitemap.xml", "w", encoding="utf-8", newline="").write(build_sitemap())
-    print("  sitemap.xml regenerated with %d URLs" % (len(GUIDES) + 4))
+    print("  sitemap.xml regenerated with %d URLs" % (len(GUIDES) + 5))
 
 
 if __name__ == "__main__":

@@ -2098,10 +2098,36 @@ if (fs.existsSync(ROUTINE)) {
     /drafts/.test(rt) && !/git push[^\n]*\bmain\b/.test(rt));
 }
 
+/* 24 Dec 2026 (ESCG worker ACQ-1626): + 5, not + 4. The page for
+   organizations (/for-organizations/) is a fifth page that is not a guide
+   and is listed in the sitemap; the checks after this one hold it there and
+   keep it a general page. */
 check("sitemap has one url per page",
-  (sitemap.match(/<url>/g) || []).length === SLUGS.length + 4,
+  (sitemap.match(/<url>/g) || []).length === SLUGS.length + 5,
   (sitemap.match(/<url>/g) || []).length + " urls for "
     + SLUGS.length + " guides");
+(function forOrganizations() {
+  /* 24 Dec 2026 (ESCG worker ACQ-1626): the page for organizations exists,
+     is in the sitemap, is linked from the guide index and the methodology
+     page, is a general page (no Westminster Place, no tour link, default
+     footer line alone), links only sheets that exist and asks for nothing. */
+  const f = path.join(DIST, "for-organizations", "index.html");
+  const h = fs.existsSync(f) ? read(f) : "";
+  check("for organizations: page built", h.length > 0);
+  check("for organizations: in the sitemap",
+    sitemap.indexOf("https://evanstonseniorcareguide.com/for-organizations/") !== -1);
+  check("for organizations: linked from the guide index and the methodology page",
+    read(path.join(DIST, "guides", "index.html")).indexOf('href="/for-organizations/"') !== -1 &&
+    read(path.join(DIST, "sourcing", "index.html")).indexOf('href="/for-organizations/"') !== -1);
+  check("for organizations: general page, default footer line alone",
+    !/westminster/i.test(h) && !/href="[^"]*(tour=form|#plan-visit)/.test(h) &&
+    flat(h).indexOf("<p>Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.</p>") !== -1);
+  const sheets = (h.match(/href="\/downloads\/[^"]+"/g) || []).map((a) => a.slice(7, -1));
+  check("for organizations: every sheet it links exists",
+    sheets.length >= 7 && sheets.every((s) => fs.existsSync(path.join(DIST, s))), sheets.join(" "));
+  check("for organizations: no form and no tour checklist link",
+    !/<form\b/i.test(h) && h.indexOf("senior-living-tour-checklist.pdf") === -1);
+})();
 check("local assisted living landing page is canonical and disclosed", (() => {
   const localPath = path.join(DIST, "assisted-living-evanston", "index.html");
   const local = read(localPath);
