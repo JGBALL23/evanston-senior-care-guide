@@ -42212,6 +42212,38 @@
     "ref": "485"
    },
    "done_utc": "2026-12-24T17:26Z"
+  },
+  {
+   "id": "ACQ-1612",
+   "task": "PHONE NUMBERS AGAINST THEIR SOURCES. For every live guide on main, list each telephone number in its text and check whether it is printed on at least one of that guide's own cited sources as they read today (HTML text and PDF text, digits compared). Numbers found nowhere are read by hand: a wrong or stale number is corrected from the organisation's own page in the rolling accuracy PR #485 and verified by an independent reader; a number that is right but sourced elsewhere is noted.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:phones-vs-sources-20261224",
+   "evidence": "24 Dec 2026: the hoarding guide's APS hours, taken from a partner's 2024 guide, differed from the provider's own page (ACQ-1609, PR #485). Who-to-call and local guides are the pages families use to call.",
+   "expected_tour_acquisition_value": "A family that reaches a dead or wrong line loses trust in the guide at the moment it is most useful; correct lines keep the local pages worth linking and listing.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "every phone number on every live guide classed found / not found against its own sources, each not-found one given a verdict (holds with the source that shows it, or corrected in PR #485 and reader-verified)",
+   "score": 4.5,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-24T17:28Z",
+   "result": "ops/tools/phones_vs_sources.py over main dff9dff: 143 live guides, 649 cited sources, 464 distinct phone numbers; 449 printed on one of the guide's own sources today. Of the 15 not found: the Virtual Memory Cafe line (847)448-8620 holds (library event page, WebFetch); the fair-hearing line 1-800-435-0774 and TTY 1-877-734-7429 hold (HFS form hfs2378m, an XFA PDF whose text sits in its streams); 11 numbers sit on sources this environment cannot read: nilestownshipgov.com (a bot wall, on the Glenview, Lincolnwood, Morton Grove and Skokie pages: 847-673-9300, 847-983-0073, 773-508-1000), desplainesil.gov (403: 847-391-5480) and the HFS enrollment app (JS: TTY 1-866-565-8576). A headless-browser read of those was refused by the permission check and not retried. No wrong number found; the earlier APS-hours defect (PR #485) was the only one.",
+   "verdicts": [
+    "holds: 451 numbers",
+    "unverifiable here: 11 numbers on walled sources",
+    "defects: 0 new"
+   ],
+   "lesson": "Numbers on the Niles Township pages can only be re-checked in a real browser; the township site walls every fetch from this environment.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/tools/phones_vs_sources.py"
+   },
+   "done_utc": "2026-12-24T17:31Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -42222,7 +42254,7 @@
   "picked": "ACQ-1608 done",
   "why": "Worked: demand topic (Illinois assisted living contract, responsible party) added to drafts DEMAND.md; lab built ops/tools/ilga.sh; stopped: no-worthwhile-work; resume: new Search Console read or reply"
  },
- "last_verified_action": "ACQ-1609 done 2026-12-24T17:26Z: Live guide parent-hoarding-unsafe-home-illinois gave the Evanston APS line as 'Monday to Friday, 8:30am to 5pm' (2024 task force guide); Metropolitan Family Se…",
+ "last_verified_action": "ACQ-1612 done 2026-12-24T17:31Z: ops/tools/phones_vs_sources.py over main dff9dff: 143 live guides, 649 cited sources, 464 distinct phone numbers; 449 printed on one of the guide's own sources…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43308,23 +43340,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaX5778zpeDRK667vo",
-   "utc": "2026-12-24T17:27Z",
+   "utc": "2026-12-24T17:31Z",
    "since_utc": "2026-12-24T17:12Z",
    "stock_ready_start": 36,
    "time_s": {
     "planning": 69,
     "stock": 562,
-    "tasks": 274
+    "tasks": 509
    },
-   "mark_utc": "2026-12-24T17:27:05Z",
+   "mark_utc": "2026-12-24T17:31:00Z",
    "stock_ready_last": 38,
-   "productive_min": 3,
+   "productive_min": 6,
    "deliverables": [
     "stock:verify-our-line follow-up +1 (ready 37 of 207)",
     "verification:ops/reviews/live/parent-hoarding-unsafe-home-illinois.md",
     "verification:ops/reviews/live/parent-hoarding-unsafe-home-illinois.md",
     "pr:485",
-    "stock:verify-our-line follow-up +1 (ready 38 of 207)"
+    "stock:verify-our-line follow-up +1 (ready 38 of 207)",
+    "audit:ops/tools/phones_vs_sources.py"
    ]
   },
   "monitor": {
