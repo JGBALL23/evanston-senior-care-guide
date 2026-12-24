@@ -87,7 +87,7 @@ Senior living communities are not part of this: those pages are the owner's to r
 | First email, by what it did | ops/state.json actions | 592 |
 | Answer from a person, and hours to it | actions of type reply | 60 answers, 42 organisations |
 | What the answer did to a page | the reply's record and its pull request | 12 of 24 answers to a check |
-| Told what the page says now | our reply in the thread | every correction since 7 Dec |
+| Told what the page says now | our reply in the thread | 2 of 4 corrections were told after the change was live; 2 were told it was coming and not told again |
 | One next step | ops/growth.json, ops/operator/answerers.md | 18 prepared, from 29 Dec |
 | A public page that names or links us | ops/research/placement_watch.py | 2 |
 | Links Google counts | Search Console, links report | 0 |
