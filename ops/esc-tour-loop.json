@@ -538,6 +538,21 @@
    "done_when": "The short answer of the prepaid-funeral guide reads as short paragraphs with unchanged facts, reader-verified, in a pull request for the next package; the result names any other guide mended the same way.",
    "status": "ready",
    "found_utc": "2026-12-24T20:11Z"
+  },
+  {
+   "id": "ACQ-1621",
+   "task": "Verify the corrections to illinois-medicaid-prepaid-funeral at commit 49695f7 on claude/short-answer-paragraphs-20261224 (two sentences reopened by the first reader check)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-prepaid-funeral:49695f7",
+   "priority": 1,
+   "evidence": "commit 49695f75e7bb294faf56188ae1c81a88e84da27f; packet ops/reviews/live/illinois-medicaid-prepaid-funeral.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent in this session)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-24T20:25Z"
   }
  ],
  "completed": [
@@ -42391,6 +42406,32 @@
    },
    "done_utc": "2026-12-24T19:14Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1620",
+   "task": "Verify the corrections to illinois-medicaid-prepaid-funeral and illinois-medicaid-pending-nursing-home (short answers split into paragraphs) at commit 9c538ea on claude/short-answer-paragraphs-20261224",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:prepaid-funeral-pending:9c538ea",
+   "priority": 1,
+   "evidence": "commit 9c538eac1db759fd0923557257f5fea7b01390df on claude/short-answer-paragraphs-20261224 (ACQ-1619)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent in this session)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-24T20:21Z",
+   "result": "Independent reader agents checked commit 9c538ea. illinois-medicaid-pending-nursing-home: Corrections verified (3 changed quotations FOUND, same scope; a pre-existing NOT FOUND quotation outside the changed text, 'to receive official information about this application', could not be re-read because the cited ABE page shows a downtime page today: re-read when ABE is back). illinois-medicaid-prepaid-funeral: Reopened on two sentences (no antecedent for 'either kind'; the 2012 no-limit rule lost its year). Both corrected in 49695f7 and sent to a fresh reader (ACQ-1621). The reader also found a temporary certificate bundle committed by mistake; removed in 44bd512.",
+   "verdicts": {
+    "illinois-medicaid-pending-nursing-home": "Corrections verified",
+    "illinois-medicaid-prepaid-funeral": "Reopened, corrected in 49695f7"
+   },
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-medicaid-pending-nursing-home.md; ops/reviews/live/illinois-medicaid-prepaid-funeral.md"
+   },
+   "lesson": "Splitting one long sentence can strip a later clause of the year or subject an earlier clause gave it; re-read each new paragraph alone.",
+   "done_utc": "2026-12-24T20:26Z"
   }
  ],
  "blocked": [],
@@ -42401,7 +42442,7 @@
   "picked": "none",
   "why": "Worked: technical and conversion planned +0 (clean live crawl, main checks pass); stopped: no-worthwhile-work; resume: owner line D/MODEL or the Search Console read ending after 27 Dec"
  },
- "last_verified_action": "ACQ-1616 done 2026-12-24T19:14Z: Independent reader (agent in this session) re-read every sentence changed by drafts 348f131 against its source (IDPH complaint page, 2021 complaint form, IDPH …",
+ "last_verified_action": "ACQ-1620 done 2026-12-24T20:26Z: Independent reader agents checked commit 9c538ea. illinois-medicaid-pending-nursing-home: Corrections verified (3 changed quotations FOUND, same scope; a pre-e…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43487,9 +43528,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScE4hrUeb8wF9prcnf",
-   "utc": "2026-12-24T20:12Z",
+   "utc": "2026-12-24T20:26Z",
    "since_utc": "2026-12-24T20:12Z",
-   "stock_ready_start": 38
+   "stock_ready_start": 38,
+   "current": {
+    "what": "ACQ-1621",
+    "since_utc": "2026-12-24T20:25Z"
+   },
+   "deliverables": [
+    "verification:ops/reviews/live/illinois-medicaid-pending-nursing-home.md; ops/reviews/live/illinois-medicaid-prepaid-fun…"
+   ],
+   "time_s": {
+    "tasks": 854
+   },
+   "mark_utc": "2026-12-24T20:26:14Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"

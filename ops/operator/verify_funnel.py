@@ -15,6 +15,9 @@ Usage (from the root of a checkout of ops/operator-state):
   python3 -I ops/operator/verify_funnel.py --since 2026-12-28   only emails sent from that day
   python3 -I ops/operator/verify_funnel.py --list VERIFY-LINE   each email of one approach, answered or not
   python3 -I ops/operator/verify_funnel.py --json
+  python3 -I ops/operator/verify_funnel.py --by-organisation [--json]   one row per organisation that answered and is
+      not closed: first email's approach and day, hours to the answer, what the answer did, whether we answered,
+      the next prepared item and its day, its watched page, visits on its tags (organisations only, never a person)
 What the lesson is and how it is applied: ops/strategy/lessons/2026-12-24-verification-led-acquisition.md
 """
 import json, re, sys, collections, datetime as dt, statistics, argparse
@@ -48,7 +51,7 @@ def t(s):
     except Exception: return None
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--json', action='store_true'); ap.add_argument('--since'); ap.add_argument('--list')
+    ap = argparse.ArgumentParser(); ap.add_argument('--json', action='store_true'); ap.add_argument('--since'); ap.add_argument('--list'); ap.add_argument('--by-organisation', action='store_true')
     ap.add_argument('--state', default='ops/state.json'); ap.add_argument('--growth', default='ops/growth.json'); ap.add_argument('--cloud', default='ops/cloud.json')
     a = ap.parse_args()
     st = json.load(open(a.state, encoding='utf-8')); g = json.load(open(a.growth, encoding='utf-8'))
@@ -114,6 +117,8 @@ def main():
                     check_answers_that_improved_a_page=improved, public_pages_that_list_us=(sb.get('outside_links') or {}).get('placements_live'),
                     days=days, qualified_visits=tot['qualified_visits'], visits_from_other_sites=tot['from_other_sites'],
                     assessment_starts=tot['assessment_starts'], tour_form_views=tot['tour_form_views'], inquiries=tot['tour_requests'])
+    if a.by_organisation:
+        by_organisation(a, st, g, per_tag, E, P, OURS, answered_email); return
     if a.list:
         for e in E:
             if e['_ap'] == a.list: print(e['id'], e['utc'], e['_cls'], '| answered' if e['id'] in answered_email else '', '|', (e.get('kind') or '')[:110])
@@ -128,4 +133,60 @@ def main():
     print('THE JOURNEY: %(emails)d emails -> %(answers_from_people)d answers from people (%(organisations_that_answered)d organisations) -> %(check_answers_that_improved_a_page)d of %(check_answers)d check answers improved a page -> %(public_pages_that_list_us)s public pages list us' % J)
     print('             last %(days)d days: %(qualified_visits)d qualified visits, %(visits_from_other_sites)d from other sites, %(assessment_starts)d assessment starts, %(tour_form_views)d tour-form views, %(inquiries)d inquiries' % J)
     print('             (links Google counts: read in Search Console; which channel a tour-form view came from is not recorded)')
+def _dh(url):
+    import hashlib, urllib.parse
+    if not url: return None
+    h = (urllib.parse.urlparse(url).hostname or '').lower()
+    if h.startswith('www.'): h = h[4:]
+    return hashlib.sha256(h.encode()).hexdigest()[:16]
+
+def by_organisation(a, st, g, per_tag, E, P, OURS, answered_email):
+    """One row per organisation (domain hash) that answered and is not closed for good. Names come from ops/growth.json
+    'org' (organisations only); what each keeps for families comes from ops/operator/answerers_keeps.json when a
+    session has read the organisation's own page (else 'not read yet')."""
+    closed = set((st.get('outreach') or {}).get('closed_for_good') or [])
+    try: keeps = json.load(open('ops/operator/answerers_keeps.json', encoding='utf-8')).get('by_domain', {})
+    except Exception: keeps = {}
+    try: watch = json.load(open('ops/research/placement_watch.json', encoding='utf-8')).get('pages', [])
+    except Exception: watch = []
+    items = [x for x in g.get('ready', []) if isinstance(x, dict)]
+    name = {}
+    for x in items:
+        if x.get('domain_sha256') and x.get('org'): name.setdefault(x['domain_sha256'], (x['org'], x.get('class')))
+    rows = []
+    doms = []
+    for p in P:
+        d = p.get('domain_sha256')
+        if d and d not in doms: doms.append(d)
+    for d in doms:
+        if d in closed: continue
+        mine = sorted([e for e in E if e.get('domain_sha256') == d], key=lambda z: z['utc'])
+        theirs = sorted([p for p in P if p.get('domain_sha256') == d], key=lambda z: z['utc'])
+        first = mine[0] if mine else None
+        ans = [(eid, p) for eid, p in answered_email.items() if p.get('domain_sha256') == d]
+        h = None
+        if ans:
+            eid, p = min(ans, key=lambda z: z[1]['utc'])
+            e = next((z for z in E if z['id'] == eid), None)
+            if e and e['_t'] and t(p['utc']): h = round((t(p['utc']) - e['_t']).total_seconds() / 3600.0, 1)
+        last_theirs = theirs[-1]['utc'] if theirs else ''
+        ours_after = [o for o in OURS if o.get('domain_sha256') == d and o.get('utc', '') >= last_theirs]
+        tags = {e.get('tag') for e in mine} - {None}
+        nxt = sorted([x for x in items if (x.get('domain_sha256') == d or x.get('follow_up_to') in tags) and x.get('status') in ('ready', 'hold')], key=lambda z: z.get('not_before_utc') or '')
+        visits = sum(int((per_tag.get(tg) or {}).get('genuine_visits') or (per_tag.get(tg) or {}).get('visits') or 0) for tg in tags if isinstance(per_tag.get(tg), dict))
+        w = [x.get('id') for x in watch if (x.get('tag') and x.get('tag') in tags) or _dh(x.get('url')) == d or x.get('id') in (keeps.get(d) or {}).get('watch_ids', [])]
+        nm, cl = name.get(d, ('(name not on file)', None))
+        rows.append(dict(domain_sha256=d, org=nm, cls=cl, first_approach=first['_ap'] if first else None, first_day=first['utc'][:10] if first else None,
+                         emails=len(mine), answers=len(theirs), hours_to_first_answer=h,
+                         answer_did=outcome(theirs[0].get('kind')) if theirs else None, last_answer=last_theirs[:10],
+                         we_wrote_after_last_answer=bool(ours_after),
+                         keeps=(keeps.get(d) or {}).get('keeps', 'not read yet'), keeper_page=(keeps.get(d) or {}).get('page'),
+                         next_step=(nxt[0].get('class') or nxt[0].get('type')) + ': ' + (nxt[0].get('frame') or nxt[0].get('subject') or '')[:80] if nxt else None,
+                         next_day=(nxt[0].get('not_before_utc') or '')[:10] if nxt else None, next_status=nxt[0].get('status') if nxt else None,
+                         watched=w, visits_on_tags=visits))
+    if a.json: print(json.dumps(rows, indent=1, ensure_ascii=False)); return
+    print('organisations that answered and are not closed:', len(rows))
+    for r in rows:
+        print('%(domain_sha256)s | %(org)s | %(cls)s | first %(first_approach)s %(first_day)s | answers %(answers)d, %(hours_to_first_answer)s h, %(answer_did)s | we wrote after: %(we_wrote_after_last_answer)s | keeps: %(keeps)s | next: %(next_step)s %(next_day)s | watched %(watched)s | visits %(visits_on_tags)d' % r)
+
 if __name__ == '__main__': main()
