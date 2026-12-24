@@ -30797,10 +30797,13 @@ GUIDES = [
                    "information. Saint Francis Hospital in Evanston says a patient "
                    "has the right to be involved in the discharge plan and to file "
                    "a grievance if they feel they are being discharged too early. "
-                   "If your parent has Original Medicare and you think the "
-                   "discharge is too soon, the notice called the Important Message "
-                   "from Medicare explains how to ask for a fast appeal, no later "
-                   "than the day of the scheduled discharge."),
+                   "If your parent is in the hospital on Medicare (Original "
+                   "Medicare or a Medicare health plan such as Medicare Advantage) "
+                   "and you think the discharge is too soon, the notice called the "
+                   "Important Message from Medicare explains how to ask for a fast "
+                   "appeal, no later than the day of the scheduled discharge; "
+                   "Medicare.gov adds that in a Medicare Advantage Plan you can "
+                   "also ask your plan for an appeal, under different rules."),
         "sources": srcs("endeavor_patient_rights", "endeavor_patient_experience",
                         "endeavor_financial_assistance", "endeavor_evanston",
                         "endeavor_skokie", "endeavor_glenbrook",
