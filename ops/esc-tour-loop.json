@@ -493,6 +493,25 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
+  },
+  {
+   "id": "ACQ-1608",
+   "task": "Add the demand topic 'What must an Illinois assisted living contract include, and should I sign it as my parent's responsible party?' to DEMAND.md Open on drafts",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:assisted-living-contract-responsible-party-illinois",
+   "evidence": "Search Console read 2026-12-23 (period 2026-11-23..2026-12-20, Make payload): 'assisted living responsible party' 13 impressions, position 31.5; 'care home terms and conditions' 6 impressions, position 92. DEMAND.md Done line of 2026-11-23: the responsible-party guide was drafted for nursing homes only because extension to assisted living could not be verified. Read 2026-12-24: 210 ILCS 9/90 (ftp.ilga.gov, P.A. 104-191, eff. 1-1-26) lists the 20 required contract elements, including item (12) the resident's designated representative, and Title 77 Part 295 sections on ftp.ilga.gov contain no guarantor or responsible-party rule (scan of 57 sections). No guide on drafts covers the assisted living contract.",
+   "expected_tour_acquisition_value": "Reaches families at the contract-signing step of an assisted living move (decision stage); more search impressions and clicks for a query the site already shows for at position 31.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "One Open entry in DEMAND.md on drafts with evidence types and dates, the existing guides it is not covered by, and the official sources found; committed and pushed outside 10:45-13:15 UTC.",
+   "score": 9.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-24T16:44Z"
   }
  ],
  "completed": [
@@ -43193,9 +43212,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdvLALJnzDzPdjth9g",
-   "utc": "2026-12-24T16:42Z",
+   "utc": "2026-12-24T16:44Z",
    "since_utc": "2026-12-24T16:42Z",
-   "stock_ready_start": 36
+   "stock_ready_start": 36,
+   "current": {
+    "what": "plan:demand",
+    "since_utc": "2026-12-24T16:42Z"
+   },
+   "time_s": {
+    "planning": 138
+   },
+   "mark_utc": "2026-12-24T16:44:18Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
@@ -54915,9 +54942,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-24T02:12Z",
-    "last_plan_result": "24 Dec 02:2xZ: no demand evidence newer than the 23:13Z pass: the only Search Console read is 23 Dec 18:56Z (already weighed); top unanswered query clusters (Medicare and assisted living, FIDE-SNP, benefit access) map to live guides already on the sitemap.",
-    "last_plan_run": "cse_014eaiSfEAkaCJYfdKZeF2Ee"
+    "last_planned_utc": "2026-12-24T16:44Z",
+    "last_plan_result": "24 Dec 17:1xZ: new evidence this session: 210 ILCS 9/90 read on ftp.ilga.gov and Part 295 scanned (no guarantor rule; designated representative only) closes the gap DEMAND.md noted on 23 Nov; with 'assisted living responsible party' (13 imp, pos 31.5) one topic passed. Other query clusters map to l…",
+    "last_plan_run": "cse_014eaiSdvLALJnzDzPdjth9g"
    },
    {
     "id": "search",
@@ -55477,6 +55504,7 @@
    }
   ],
   "log": [
+   "2026-12-24T16:44Z demand +1: 24 Dec 17:1xZ: new evidence this session: 210 ILCS 9/90 read on ftp.ilga.gov and Part 295 scanned (no guarantor rule; designated representative only) closes th…",
    "2026-12-24T16:12Z search +1: 24 Dec 16:2xZ: the 23 Dec read again, page by query: 'idph complaint lookup' (13 imp, pos 20.6) lands on the complaint page, whose only link to the record-chec…",
    "2026-12-24T16:07Z build +1: 24 Dec 16:2xZ: new evidence this session: none of 16 who-to-call pages links the live transportation guide and Evanston's page has no rides section (grep of ma…",
    "2026-12-24T14:58Z partnerships +0: 24 Dec 15:1xZ: second by lane_visitors (11). R1, R8, R12 wait on their reads; no new organisation reply or map verdict since 12:17Z (last recorded replies are …",
@@ -55515,8 +55543,7 @@
    "2026-12-23T17:28Z distribution +0: 23 Dec 17:3xZ: first by 28-day lane_visitors (23). Since the 12:15Z pass no new evidence: no new post result on the scoreboard (monitor not due until 20:28Z), …",
    "2026-12-23T15:38Z search +0: 23 Dec 15:4xZ: crawled all 146 sitemap URLs live: every page 200 at its own canonical with one h1; only findings are titles over 70 characters (the site-wide '…",
    "2026-12-23T13:13Z build +0: 23 Dec 13:2xZ: build PRs #468 and #471 (Winnetka) wait for today's 14:00Z cut; ledger TOWN-PAGES next town (Northfield) is judged against the 23 Dec Search Con…",
-   "2026-12-23T13:13Z search +0: 23 Dec 13:2xZ: fire payload again carries the 16 Dec Search Console read (period to 13 Dec), superseded by the 19 Dec read on file; main is d35d50f (package of…",
-   "2026-12-23T12:15Z partnerships +0: 23 Dec 12:2xZ: second by lane_visitors (11, tied with search; partnerships comes first by outcome incl. replies). Map items with verdict ACT read: D-weak-ties …"
+   "2026-12-23T13:13Z search +0: 23 Dec 13:2xZ: fire payload again carries the 16 Dec Search Console read (period to 13 Dec), superseded by the 19 Dec read on file; main is d35d50f (package of…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
