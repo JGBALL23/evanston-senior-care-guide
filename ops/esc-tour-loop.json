@@ -544,21 +544,6 @@
    "progress": "24 Dec 2026 (cse_014eaiSbcPcXfd4J8zpr9eVe): blocked; no read attempted past the bot check."
   },
   {
-   "id": "ACQ-1648",
-   "task": "THE LARGEST FAMILY OF SEARCHES THE SITE IS SHOWN FOR HAS NO PAGE OF ITS OWN: MEDICARE AND ASSISTED LIVING. FACT (Search Console, 28 days to 23 Dec, ops/cloud.json): the searches 'does medicare pay for assisted living' and its variants bring about 510 impressions at positions 15 to 81 and no click; the Illinois form ('does medicare pay for assisted living in illinois') stands at 59 to 74; all are answered by one broad page, /guides/does-medicare-pay-for-senior-care/ (969 impressions in 28 days, position 45.7, no click). A family that asks this is working out how to pay for a place: it is a deciding family. BUILD, under the routine with its reader: a page that answers exactly that question for Illinois in its first 40 words (Medicare does not pay for the room, the meals or the help of assisted living; what Medicare does pay for while someone lives there: doctor visits, therapy, home health and hospice under their own rules; what does pay in Illinois: the Supportive Living Program for those who qualify for Medicaid, long-term care insurance, veterans' benefits, private funds), each statement from medicare.gov, cms.gov, hfs.illinois.gov or the statute, with the year; the searcher's own words in the title and the first heading ('Does Medicare pay for assisted living in Illinois?'); then the three or four variants a family types next, each answered in two sentences with its source ('how much', 'does Medicaid', 'memory care', 'independent living'). Link it from the broad page's first screen and from the payment tool's guides; its closing step is the decision block. A second page only where a variant needs its own answer (Medicaid and assisted living in Illinois may already be the Supportive Living page: link, do not repeat). A research read of the same evening (ops/research, 'illinois-search-clusters') follows; start from the facts above and correct against it when it is on file.",
-   "workstream": "build",
-   "lane": "search",
-   "source": "supervisor",
-   "key": "medicare-assisted-living-illinois-20261224",
-   "priority": 1,
-   "evidence": "ops/cloud.json scoreboard.search_console_queries (read 23 Dec): medicare assisted living 100 impressions at 54.7; how much does medicare pay for assisted living 70 at 67.6; does medicare cover assisted living 61 at 29.4; does medicare pay for assisted living in illinois 40 at 74.4; and nine more variants. ops/research/gsc-2026-12-24-chrome.md: in the week to 22 Dec thirteen variants, none better than 58.8. The owner, 24 Dec 17:23 Chicago, names 'insufficient qualified family traffic' and high-intent searches without a click as weaknesses to work on.",
-   "expected_tour_acquisition_value": "The one large family of deciding searches where the site is already shown and loses only by not answering in the searcher's words; an Illinois answer can stand in the first ten for the Illinois forms within weeks, as the Illinois question pages do (positions 5 to 10).",
-   "executor": "worker (a pull request under the routine; the supervising session reads it as built and merges)",
-   "done_when": "The page is in a reader-verified pull request with its sources, linked from the broad page and the payment guides; its baseline (the variants, impressions and positions of the read of 23 Dec) is in the ledger with the read dates at 28 and 56 days.",
-   "status": "ready",
-   "found_utc": "2026-12-24T23:44Z"
-  },
-  {
    "id": "ACQ-1649",
    "task": "THE ONE SEARCH ENGINE THAT WORKS IS A PAGE THAT ANSWERS AN ILLINOIS FAMILY'S QUESTION FROM THE RULE: BUILD MORE OF THEM, THE NEAREST TO A DECISION FIRST. FACT (ops/research/gsc-2026-12-24-chrome.md): in the week to 22 Dec, 14 of the site's 16 clicks came from such pages standing at places 5 to 10 (a parent who smokes, help with medication, night staffing, a camera in the room, a community that is closing, hospice inside assisted living, move-in specials); about forty pages stood in the first ten places. ESTIMATE: one such page brings one to two clicks a month once it is there. The path in ops/strategy/trajectory.json assumes 30 to 45 verified pages a month; the owner removed the page limit on 22 Dec and kept the standard ('Maintain factual accuracy, independent verification, originality, genuine usefulness, and quality standards.'). DO: (1) a build order of the next forty questions: an Illinois family's own words; the rule or official page that answers it; whether a decision is near (moving in, moving out, paying, a discharge, a contract, a closing); none that a live guide already answers. Sources of questions: the searches on file that have no page, the State's assisted living and nursing home rules read section by section, the ombudsman's complaint categories, the questions under the guide's posts and in the groups, the research read of this evening when it is on file. (2) Build them in that order under the routine with its reader, as many a day as verification allows without loss of accuracy; each ends with the closing step that fits its reader's stage and carries the sibling line where a decision is shared. (3) After each Search Console read: pages in the first ten, pages with a click, and the pages that fell out, in the ledger. A page that names a senior living community is the owner's (line D) and is not built here.",
    "workstream": "build",
@@ -43132,6 +43117,35 @@
    },
    "done_utc": "2026-12-24T23:48Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1648",
+   "task": "THE LARGEST FAMILY OF SEARCHES THE SITE IS SHOWN FOR HAS NO PAGE OF ITS OWN: MEDICARE AND ASSISTED LIVING. FACT (Search Console, 28 days to 23 Dec, ops/cloud.json): the searches 'does medicare pay for assisted living' and its variants bring about 510 impressions at positions 15 to 81 and no click; the Illinois form ('does medicare pay for assisted living in illinois') stands at 59 to 74; all are answered by one broad page, /guides/does-medicare-pay-for-senior-care/ (969 impressions in 28 days, position 45.7, no click). A family that asks this is working out how to pay for a place: it is a deciding family. BUILD, under the routine with its reader: a page that answers exactly that question for Illinois in its first 40 words (Medicare does not pay for the room, the meals or the help of assisted living; what Medicare does pay for while someone lives there: doctor visits, therapy, home health and hospice under their own rules; what does pay in Illinois: the Supportive Living Program for those who qualify for Medicaid, long-term care insurance, veterans' benefits, private funds), each statement from medicare.gov, cms.gov, hfs.illinois.gov or the statute, with the year; the searcher's own words in the title and the first heading ('Does Medicare pay for assisted living in Illinois?'); then the three or four variants a family types next, each answered in two sentences with its source ('how much', 'does Medicaid', 'memory care', 'independent living'). Link it from the broad page's first screen and from the payment tool's guides; its closing step is the decision block. A second page only where a variant needs its own answer (Medicaid and assisted living in Illinois may already be the Supportive Living page: link, do not repeat). A research read of the same evening (ops/research, 'illinois-search-clusters') follows; start from the facts above and correct against it when it is on file.",
+   "workstream": "build",
+   "lane": "search",
+   "source": "supervisor",
+   "key": "medicare-assisted-living-illinois-20261224",
+   "priority": 1,
+   "evidence": "ops/cloud.json scoreboard.search_console_queries (read 23 Dec): medicare assisted living 100 impressions at 54.7; how much does medicare pay for assisted living 70 at 67.6; does medicare cover assisted living 61 at 29.4; does medicare pay for assisted living in illinois 40 at 74.4; and nine more variants. ops/research/gsc-2026-12-24-chrome.md: in the week to 22 Dec thirteen variants, none better than 58.8. The owner, 24 Dec 17:23 Chicago, names 'insufficient qualified family traffic' and high-intent searches without a click as weaknesses to work on.",
+   "expected_tour_acquisition_value": "The one large family of deciding searches where the site is already shown and loses only by not answering in the searcher's words; an Illinois answer can stand in the first ten for the Illinois forms within weeks, as the Illinois question pages do (positions 5 to 10).",
+   "executor": "worker (a pull request under the routine; the supervising session reads it as built and merges)",
+   "done_when": "The page is in a reader-verified pull request with its sources, linked from the broad page and the payment guides; its baseline (the variants, impressions and positions of the read of 23 Dec) is in the ledger with the read dates at 28 and 56 days.",
+   "status": "dropped",
+   "found_utc": "2026-12-24T23:44Z",
+   "result": "DROP (near-duplicate; ANNEX build, Build (1)). FACT, read in main's build-guides.py on 24 Dec 2026: the live guide does-medicare-pay-for-senior-care is already titled 'Does Medicare Pay for Assisted Living or a Nursing Home in Illinois?', its h1 reads 'Does Medicare pay for assisted living or nursing home care in Illinois?', its description opens 'Medicare pays $0 for assisted living in Illinois', and it has sections for each variant the task names: 'Who pays for assisted living instead of Medicare?', 'What Medicare still pays for if your parent lives in assisted living', 'Does Medicare Part B pay...', 'Does a Medicare Advantage plan pay...', 'Does Medicare pay for memory care...', 'Does Medicare pay for assisted living in Illinois?'. A second page on the same question would compete with it for the same searches. FACT: package #480 (merged and live 24 Dec 15:36Z) carried #474, which moved those six assisted-living sections up to follow the short answer, so the 23 Dec positions (15 to 81) were read before the page's present form. HYPOTHESIS: the page is held down because nursing-home and skilled-care sections (5 of 11) are mixed into an assisted-living answer. WHAT WOULD REOPEN IT: the Search Console read at 28 days after 24 Dec (about 21 Jan 2027) shows the assisted-living variants still beyond position 15 for this page. Then the better test is to split the nursing-home and skilled-nursing sections into their own page and leave this one as the assisted-living answer, not to add a third page. Recommendation for the supervising session, not a rule.",
+   "verdicts": [
+    "DROP: near-duplicate of does-medicare-pay-for-senior-care"
+   ],
+   "sources": [
+    "build-guides.py on main (8158c6e), does-medicare-pay-for-senior-care"
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "does-medicare-pay-for-senior-care"
+   },
+   "lesson": "Check a live page's title and section headings for the searcher's exact words before asking for a new page; a query with no click may already have its page.",
+   "done_utc": "2026-12-24T23:49Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -43142,7 +43156,7 @@
   "picked": "ACQ-1626 done, ACQ-1628 done, ACQ-1629 done, ACQ-1631 done, ACQ-1632 done, ACQ-1627 done, ACQ-1634 done, ACQ-1635 done, ACQ-1636 done, ACQ-1637 done, ACQ-1638 done, ACQ-1639 done, ACQ-1640 done, ACQ-1642 done, ACQ-1643 done, ACQ-1644 done, ACQ-1645 done, ACQ-1630 ready (ranked list done), ACQ-1633 ready ((2) PR #493, (3) ranked), ACQ-1641 ready (needs a browser)",
   "why": "Worked: 6 reader-verified review PRs (#489 for-organizations page, #490 hospital who-to-call guide, #491 closing by stage, #492 titles, #493 sibling line) and 2 form checks for 28 Dec; stopped: context-full; resume: ready tasks ACQ-1630, ACQ-1633, ACQ-1641"
  },
- "last_verified_action": "ACQ-1646 done 2026-12-24T23:48Z: Second package of 24 Dec cut as PR #495 (branch claude/package-20261224-2, head 61ac0e2): #488, #481, #482, #483, #484, #485, #487, #489, #490, #491, #492, #49…",
+ "last_verified_action": "ACQ-1648 dropped 2026-12-24T23:49Z: DROP (near-duplicate; ANNEX build, Build (1)). FACT, read in main's build-guides.py on 24 Dec 2026: the live guide does-medicare-pay-for-senior-care is already…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -44234,13 +44248,14 @@
    "since_utc": "2026-12-24T23:21Z",
    "stock_ready_start": 41,
    "time_s": {
-    "tasks": 1668
+    "tasks": 1727
    },
-   "mark_utc": "2026-12-24T23:48:48Z",
-   "productive_min": 4,
+   "mark_utc": "2026-12-24T23:49:47Z",
+   "productive_min": 5,
    "deliverables": [
     "verification:ops/reviews/live/illinois-benefit-access-program.md",
-    "publish_pr:PR #495"
+    "publish_pr:PR #495",
+    "verdict:does-medicare-pay-for-senior-care"
    ]
   },
   "monitor": {
