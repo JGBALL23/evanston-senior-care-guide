@@ -42670,14 +42670,12 @@
    "utc": "2026-12-24T00:44Z",
    "since_utc": "2026-12-24T00:42Z",
    "stock_ready_start": 33,
-   "current": {
-    "what": "plan:distribution",
-    "since_utc": "2026-12-24T00:43Z"
-   },
    "time_s": {
-    "planning": 118
+    "planning": 118,
+    "lab: nothing found": 17
    },
-   "mark_utc": "2026-12-24T00:43:58Z"
+   "mark_utc": "2026-12-24T00:44:15Z",
+   "productive_min": 0
   },
   "monitor": {
    "last_utc": "2026-12-23T20:15Z"
@@ -75592,10 +75590,10 @@
      "marker": null
     },
     "calendar": {
-     "last_utc": "2026-12-23T14:03Z",
-     "run": "cse_014eaiScLnH8yrxSeRQJKyvc",
+     "last_utc": "2026-12-24T00:44Z",
+     "run": "cse_014eaiSd3yGujq8yL35GG8bj",
      "project": null,
-     "result": "Calendar lens, 23 Dec 2026 (14:0xZ to 14:1xZ), cse_014eaiScLnH8yrxSeRQJKyvc. Question: which dated moment in the next 75 days leaves a live page wrong or a family need unplanned? Sources read today: ilaging.illinois.gov/benefitsaccess.html and its eligibility FAQ page (200): income limits $33,562 / $44,533 / $55,500, 'Income limit increase effective 1/1/2020', no 2027 change posted; the live guide illinois-benefit-access-program (the site's best search page, 438 impressions at position 18 in the 16 Dec read) prints the same figures. medicare.gov/basics/costs/help/drug-costs (200): Extra Help …",
+     "result": "LAB LOOK, lens calendar, 24 Dec 2026, session cse_014eaiSd3yGujq8yL35GG8bj. Question: which dated moment in the next 75 days has no asset or plan of ours? Read today: strategy/calendar (20 moments; the 1 Jan figures, MA OEP, tax season, advance-directive registry, Alzheimer's treatment coverage, Endeavor/Aetna, Lunar New Year, CJE and library dates all already have a task, PR or banked post), the queue's dated waits (ACQ-394, 456, 810, 887, 927, 1018, 1050, 1401, 1402), main's _dist guides by grep, and medicare.gov (when-does-medicare-coverage-start). FOUND one uncovered moment: the Medicare …",
      "marker": null
     },
     "assets": {
@@ -75705,6 +75703,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-24T00:44Z",
+     "run": "cse_014eaiSd3yGujq8yL35GG8bj",
+     "lens": "calendar",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "LAB LOOK, lens calendar, 24 Dec 2026, session cse_014eaiSd3yGujq8yL35GG8bj. Question: which dated moment in the next 75 days has no asset or plan of ours? Read today: strategy/calendar (20 moments; the 1 Jan figures, MA OEP, tax season, advance-directive registry, Alzheimer's treatment coverage, Endeavor/Aetna, Lunar New Year, CJE and library dates all already have a task, PR or banked post), the queue's dated waits (ACQ-394, 456, 810, 887, 927, 1018, 1050, 1401, 1402), main's _dist guides by grep, and medicare.gov (when-does-medicare-coverage-start). FOUND one uncovered moment: the Medicare General Enrollment Period, 1 Jan to 31 Mar (FACT, medicare.gov, read today); no live guide names it. Added to strategy/calendar with source. NOT BUILT: HYPOTHESIS that it seldom ends in a senior-living inquiry near Evanston, so it is potential, not progress against the constraint; reopen on a Search Console query for Part B sign-up or late penalty reaching our pages, or an adviser's ask. No project."
+    },
     {
      "utc": "2026-12-24T00:13Z",
      "run": "cse_014eaiSdMjMrkHKyTPxqiqjr",
@@ -76444,20 +76454,6 @@
      "minutes": 1,
      "quick": false,
      "result": "Lab look, lens conversion, 21 Dec 2026 (worker cse_014eaiSdjmuozFw39yFCgq1S). Source that could double: search (13 measured qualified visitors in 28 days; the Medicare guide alone has 1,631 impressions at average position 37.9, 0 clicks). Landing walked live today on an iPhone 13 profile (Playwright, 200, no console errors, no horizontal overflow): /guides/does-medicare-pay-for-senior-care/ is 4,608 words and 39.6 phone screens. Assessment links at 2.5 and 4.9 screens; tour checklist 28.8 and 'Ask about a tour here' at 29.0 screens. The five sections that answer the page's biggest query group (who pays for assisted living, Part B, Medicare Advantage, memory care, Illinois; screens 28.1 to 31.4) sit after 25 screens of skilled-nursing detail. Outside look the same day: the three top-ranking pages for these queries (Humana, NCOA, Healthline) answer assisted living first and give a cost figure; the missing cost answer was built as review PR #452. Candidate recorded, not built: move the assisted-living questions up to follow the short answer (the tour ask moves with them), as an experiment read on Search Console clicks for the assisted-living query group 28 days after merge. Not built today because #452 changes the same section and is pending in the package (one change to an element at a time). Enough views to judge the ask here: about 30 genuine visits from search to this page; today 0 measured."
-    },
-    {
-     "utc": "2026-12-21T17:00Z",
-     "run": "cse_014eaiSee59djErFHPgTMW6m",
-     "lens": "channels",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/strategy/LEDGER.json"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": false,
-     "result": "Lens channels, 21 Dec 2026. Read: ledger (29 approaches), routine payload Search Console queries (16 Nov-13 Dec), decision-search map, outcomes --days 28 (101 qualified visitors, 6 tour-form views, 0 inquiries). Part 1 (a family-read page not naming the guide): every such class is exhausted-market in the ledger (EMAIL-VERIFY-LINE, 41 written) or waits on line D for the local page it would point to. Part 2 (a way of reaching choosing families never tried in any form): paid search on local care-type searches (assisted living / memory care / dementia care + Evanston), where organic pages sit at average positions 55-90 with 0 clicks. It needs his money and an ad account, so it is written for him: ledger PAID-LOCAL-SEARCH needs-owner; the recommendation (what, worth, cost, smallest step, stop rule) is in the private table, never here."
     }
    ],
    "lenses": [
@@ -76608,9 +76604,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 8,
+    "empty_streak": 9,
     "empty_minutes": 1,
-    "last_utc": "2026-12-24T00:13Z",
+    "last_utc": "2026-12-24T00:44Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -81691,6 +81687,13 @@
      "when": "Wed 20 Jan 2027, 19:00-20:00, virtual (also: Dementia Caregiver Support Group, virtual, second Monday monthly: 11 Jan and 8 Feb 2027)",
      "what": "Wilmette Public Library hosts the Alzheimer's Association program \"Managing Money: A Caregiver's Guide to Finances\" (\"the financial impact of caregiving and the importance of early planning ... recognize and avoid financial abuse and fraud ... assess financial and legal needs\"): North Shore family caregivers at a planning moment. Matching live guides: illinois-power-of-attorney-for-property, elderly-parent-scammed-illinois, pay-for-memory-care-illinois. Use: a line in a Wilmette-group post text already booked for January (rate-wil-0111 or hol-wil-0104) pointing to the free program and the guide, if the operator's writer finds it fits; not a new email (the library was written to on 17 Dec). Also Northbrook Public Library Estate Planning basics, Thu 14 Jan 2027 14:00 (visit.northbrook.info/event/16543187; presenter not read).",
      "source": "wilmette.libnet.info/event/17821536 and /event/17508493 (library calendar data read 18 Dec 2026 by the worker)"
+    },
+    {
+     "id": "medicare-general-enrollment",
+     "when": "1 January to 31 March, every year",
+     "what": "people past their Initial Enrollment Period who never took Part B (or premium Part A) can sign up; coverage starts the month after sign-up; a late enrollment penalty may apply",
+     "source": "medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start, read 24 Dec 2026",
+     "note": "24 Dec 2026 (calendar lens, cse_014eaiSd3yGujq8yL35GG8bj): no live guide on main names the General Enrollment Period (grep of _dist). Judged low against THE CONSTRAINT: it rarely ends in a senior-living decision near Evanston. Reopen if a Search Console read shows Part B sign-up or late-penalty queries reaching our pages, or an adviser asks for it; then one sentence in does-medicare-pay-for-senior-care or the Medicare Savings Program guide (state buy-in) as a review PR."
     }
    ]
   },
