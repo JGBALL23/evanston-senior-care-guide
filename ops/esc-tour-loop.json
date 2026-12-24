@@ -517,19 +517,19 @@
    "waiting_for": "PR #477 merged or closed (open and clean at 24 Dec 01:3xZ; the daily cut is at 14:00Z and the merge about 15:10Z). Then ready: cut from the new main."
   },
   {
-   "id": "ACQ-1591",
-   "task": "Correct parent-on-dialysis-assisted-living-or-nursing-home-illinois: apply the 4 required corrections and 5 recommended additions of its packet in one commit",
+   "id": "ACQ-1592",
+   "task": "Verify the corrections to parent-on-dialysis-assisted-living-or-nursing-home-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "correct:parent-on-dialysis-assisted-living-or-nursing-home-illinois:1",
+   "key": "verify:parent-on-dialysis-assisted-living-or-nursing-home-illinois:83be571",
    "priority": 1,
-   "evidence": "ops/reviews/parent-on-dialysis-assisted-living-or-nursing-home-illinois.md (reader agent, 2026-12-24)",
+   "evidence": "drafts commit 83be571",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "one drafts commit with every correction and addition, checks passing, packet line added, verify task queued",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-24T02:52Z"
+   "found_utc": "2026-12-24T02:55Z"
   }
  ],
  "completed": [
@@ -41707,6 +41707,28 @@
     "ref": "ops/reviews/parent-on-dialysis-assisted-living-or-nursing-home-illinois.md"
    },
    "done_utc": "2026-12-24T02:52Z"
+  },
+  {
+   "id": "ACQ-1591",
+   "task": "Correct parent-on-dialysis-assisted-living-or-nursing-home-illinois: apply the 4 required corrections and 5 recommended additions of its packet in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:parent-on-dialysis-assisted-living-or-nursing-home-illinois:1",
+   "priority": 1,
+   "evidence": "ops/reviews/parent-on-dialysis-assisted-living-or-nursing-home-illinois.md (reader agent, 2026-12-24)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one drafts commit with every correction and addition, checks passing, packet line added, verify task queued",
+   "status": "done",
+   "found_utc": "2026-12-24T02:52Z",
+   "result": "Applied all 4 required corrections and 5 recommended additions from the packet in one drafts commit 83be571 (one new source: Medicare.gov ESRD basics page, fetched 2026-12-24). Checks: build 86 URLs; test.js 669/669; check-guides.js 5122/0; 246 citations resolve; mobile-nav skipped; quotecheck 8/8 FOUND. Verify task ACQ-1592 queued for an independent reader.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts 83be571"
+   },
+   "done_utc": "2026-12-24T02:55Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -41717,7 +41739,7 @@
   "picked": "none",
   "why": "Worked: planned search and demand (+0), model lens re-read against the private table, follow-up pool checked; stopped: no-worthwhile-work; resume: next Search Console read, an owner answer or a reply"
  },
- "last_verified_action": "ACQ-1590 done 2026-12-24T02:52Z: Independent reader (agent, fresh context) reviewed the dialysis page at drafts 8c6641b: 8 quotations FOUND, 33 claims scope-checked, 4 scope defects (cost and …",
+ "last_verified_action": "ACQ-1591 done 2026-12-24T02:55Z: Applied all 4 required corrections and 5 recommended additions from the packet in one drafts commit 83be571 (one new source: Medicare.gov ESRD basics page, fet…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42803,23 +42825,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdYoruTpscy8aJWfyQ",
-   "utc": "2026-12-24T02:52Z",
+   "utc": "2026-12-24T02:55Z",
    "since_utc": "2026-12-24T02:42Z",
    "stock_ready_start": 33,
-   "productive_min": 6,
+   "productive_min": 9,
    "time_s": {
     "planning": 222,
-    "tasks": 381
+    "tasks": 585
    },
-   "mark_utc": "2026-12-24T02:52:03Z",
+   "mark_utc": "2026-12-24T02:55:27Z",
    "deliverables": [
     "guide:drafts 8c6641b",
-    "review_packet:ops/reviews/parent-on-dialysis-assisted-living-or-nursing-home-illinois.md"
-   ],
-   "current": {
-    "what": "plan:build",
-    "since_utc": "2026-12-24T02:51Z"
-   }
+    "review_packet:ops/reviews/parent-on-dialysis-assisted-living-or-nursing-home-illinois.md",
+    "correction:drafts 83be571"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-23T20:15Z"
