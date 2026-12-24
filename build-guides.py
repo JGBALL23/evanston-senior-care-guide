@@ -270,6 +270,12 @@ SRC = {
     "nita_accessible_transit": ('Northern Illinois Transit Authority \u2014 Accessible '
                                 'transit and ADA Paratransit certification',
                                 'https://nita.illinois.gov/riders/accessible-transit'),
+    # Added 23 Dec 2026 (ESCG worker ACQ-1574) for the senior-transportation
+    # guide: Pace's own ADA Paratransit Customer Guide (updated 27 Oct 2026),
+    # cited for Pace's own booking lines and rules, read that day.
+    "pace_ada_guide": ('Pace Suburban Bus \u2014 ADA Paratransit Services Customer '
+                       'Guide (updated October 27, 2026)',
+                       'https://www.pacebus.com/sites/default/files/2026-12/2026%20ADA%20Paratransit%20Customer%20Guide%20-%20Revised%2010-27-26%20-%20ENGLISH.pdf'),
     "hacc_evanston": ('Housing Authority of Cook County \u2014 senior apartments in '
                       'Evanston',
                       'https://thehacc.org/property/ann-rainey-apartments/'),
@@ -25748,7 +25754,8 @@ GUIDES = [
     },
     {
         "slug": "senior-transportation-evanston",
-        "reviewed": "2026-12-18",
+        "reviewed": "2026-12-23",
+        "listed": "2026-12-18",
         "title": "Rides for a Parent Who No Longer Drives in Evanston",
         "h1": "My parent in Evanston has stopped driving. How do they get to the doctor and the shops?",
         "desc": ("Pace ADA paratransit, Medicaid rides to appointments, Access Evanston "
@@ -25772,7 +25779,7 @@ GUIDES = [
                    "costs and may need prior approval)."),
         "sources": srcs("nita_accessible_transit", "nita_fares",
                         "idoa_benefit_access_ridefree", "idoa_benefit_access_faq",
-                        "evanston_access", "hfs_nemt", "mambulance", "mcompare_ma"),
+                        "evanston_access", "hfs_nemt", "mambulance", "mcompare_ma", "pace_ada_guide"),
         "body": [
             ("Pace ADA paratransit, and how a parent gets certified", [
                 "<p>NITA describes ADA paratransit as &ldquo;a shared ride, advanced "
@@ -25785,11 +25792,45 @@ GUIDES = [
                 "service runs on the same days and hours as the buses and trains in "
                 "the area, and only within three-quarters of a mile of a CTA or Pace "
                 "bus route or a CTA train station.</p>",
+                "<p>To book a ride, Pace&rsquo;s ADA Paratransit Customer Guide "
+                "(updated October 27, 2026) says riders &ldquo;should call the carrier "
+                "listed in the service area where their trip will begin&rdquo;, and "
+                "that they &ldquo;can, at the same time, schedule their return trip, "
+                "if needed.&rdquo; Its contact list gives 800-554-7599 for North Cook "
+                "County and 866-926-9631 for the City of Chicago; it names areas, not "
+                "towns. Pace&rsquo;s assistance line, 800-606-1282, is available 24/7, "
+                "and its Option 4 is &ldquo;ADA, Tap or Rap Information&rdquo;. For "
+                "suburban service, reservations are taken from 6 a.m. to 6 p.m. on "
+                "weekdays and from 8 a.m. to 5 p.m. on weekends and holidays; for City "
+                "of Chicago service, &ldquo;reservations are accepted from 6 a.m. to 6 "
+                "p.m., daily, including weekends and holidays.&rdquo; A trip between the suburbs "
+                "and Chicago may mean changing vehicles: &ldquo;Riders are responsible "
+                "for arranging multiple trips if travel requires a transfer between "
+                "Suburban and City of Chicago areas or between Suburban areas.&rdquo; "
+                "The guide&rsquo;s transfer points between Chicago and North Cook "
+                "County include the CTA Red Line Howard Station and Old Orchard in "
+                "Skokie; tell both carriers about the transfer when you book. The guide "
+                "adds: &ldquo;Please note only a one-way fare is required when "
+                "connecting to another service area.&rdquo;</p>",
                 "<p>The fare: &ldquo;Traditional ADA Paratransit service continues at "
                 "$3.25 per ride and eligible riders may take as many ADA Paratransit "
                 "trips as they wish.&rdquo; The same page adds: &ldquo;ADA certified "
                 "riders can continue to ride free on CTA, Metra, and Pace fixed "
                 "routes.&rdquo;</p>",
+                "<p>If you ride along: Pace&rsquo;s customer guide says &ldquo;A "
+                "customer also may ride with one companion, such as a friend or family "
+                "member.&rdquo; and &ldquo;Each companion is required to pay the same "
+                "cash fare as the ADA Paratransit eligible customer.&rdquo; A personal "
+                "care attendant rides free only if NITA has certified your parent to "
+                "travel with one: &ldquo;One PCA can ride with an ADA-eligible customer "
+                "if the customer has been certified by NITA to ride with a PCA. The PCA "
+                "is not charged a fare.&rdquo; &ldquo;Customers traveling with a PCA "
+                "and/or companion must reserve space for them when calling to schedule "
+                "their own ride.&rdquo; Two more rules from the same guide: "
+                "&ldquo;Customers must cancel their trip at least 2 hours before the "
+                "scheduled pick-up time to avoid the trip being classified as a "
+                "late-canceled trip.&rdquo; and &ldquo;An exact fare is required; "
+                "drivers cannot make change.&rdquo;</p>",
                 "<p>Age alone does not qualify a parent: NITA certifies riders by "
                 "their ability to use the regular buses and trains. To apply, call "
                 "NITA&rsquo;s ADA Paratransit Certification program at 312-663-HELP "
@@ -25875,7 +25916,9 @@ GUIDES = [
                 "household with income above $35,000. The City lists Pace paratransit ticket purchases among "
                 "the uses. &ldquo;For security reasons, transportation debit cards "
                 "must be picked up in-person by the cardholder; debit cards will not "
-                "be mailed.&rdquo;</p>",
+                "be mailed.&rdquo; There is no fee for the card, but &ldquo;program "
+                "users will need to load at least $5 of their own money on the card at "
+                "the time they pick it up in order to activate the card.&rdquo;</p>",
                 "<p>The page gives these income bands only for a one-person "
                 "household, so for a couple ask the City&rsquo;s Senior Services on "
                 "847-866-2919 or aging@cityofevanston.org. "
@@ -25912,7 +25955,10 @@ GUIDES = [
                 "approved.&rdquo; Once found eligible, complete NITA&rsquo;s Ride "
                 "Free application. <a href=\"/guides/illinois-benefit-access-program/\">"
                 "The Benefit Access guide</a> covers the application; the Senior "
-                "HelpLine is 1-800-252-8966.</p>",
+                "HelpLine is 1-800-252-8966. For the permit itself, NITA says: "
+                "&ldquo;Approximately two months before your permit&rsquo;s expiration "
+                "date, you will receive a renewal notice in the mail with a renewal "
+                "application on the back side of the notice.&rdquo;</p>",
             ]),
             ("When Medicare pays for a ride", [
                 "<p>Medicare.gov&rsquo;s ambulance page gives the rules for Original "
@@ -33381,7 +33427,7 @@ SOURCING_BODY = [
         "programs and contacts, the Village of Winnetka for its own "
         "services, the U.S. Office of Personnel Management for its own "
         "federal pay tables, the "
-        "HHS Office of Inspector General for its own advisory opinions, plus the CareScout Cost of Care Survey for "
+        "HHS Office of Inspector General for its own advisory opinions, Pace Suburban Bus for its own ADA paratransit booking lines and rules, plus the CareScout Cost of Care Survey for "
         "typical "
         "prices. A check in the site&rsquo;s build refuses any other website "
         "in a guide&rsquo;s list of sources, with two exceptions.</p>",
