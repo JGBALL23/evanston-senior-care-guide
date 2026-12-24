@@ -2366,30 +2366,33 @@ GUIDES = [
         "sources": srcs("mcosts", "msnf", "jimmo", "mltc", "mstatus", "mstatusfast",
                         "mjoin", "msep", "mpartb", "mparta", "mpartd", "medigap_how", "mhha",
                         "mhospice", "mcaregiver_training", "m_and_you_2027", "cms_guide_faq", "medicare_cog", "mcompare_ma", "mpace", "hfs_slf",
-                        "cms_bp7_hh", "hfs_pace_zip", "hfs_ltc_clients", "carescout"),
+                        "cms_bp7_hh", "hfs_pace_zip", "hfs_ltc_clients", "carescout", "va_aa"),
         "body": [
-            ("Skilled care or custodial care: the line that decides whether Medicare pays", [
-                "<p>Medicare divides care into <em>skilled</em> and <em>custodial</em>, "
-                "and that single distinction decides whether it pays anything at all.</p>",
-                "<p><strong>Skilled care</strong> is nursing or therapy that, in "
-                "Medicare's words, can only be safely and effectively performed by, "
-                "or under the supervision of, professionals or technical personnel — intravenous "
-                "medication, wound care, physical therapy after a fracture. "
-                "<strong>Custodial care</strong> is help with bathing, dressing, eating, "
-                "getting to the toilet, medication reminders and supervision.</p>",
-                "<p>Medicare pays for skilled care, short-term, under conditions listed "
-                "below. It pays <strong>nothing</strong> toward custodial care, however "
-                "much of it someone needs and however long they paid into the system. "
-                "Assisted living is custodial care. That is the whole reason Medicare "
-                "does not cover it.</p>",
-                "<p><strong>It is not the building that decides this — it is the stay.</strong> "
-                "The same nursing home room can be covered one month and not the next. "
-                "A qualifying short-term rehabilitation stay in a Medicare-certified "
-                "facility is covered. If that same resident stays on in that same bed "
-                "because they can no longer live alone, the stay has become long-term "
-                "custodial care and Medicare pays none of it. Families who were told "
-                "\"Medicare is covering mom’s nursing home\" are almost always "
-                "describing the first situation and planning for the second.</p>",
+            ("Who pays for assisted living instead of Medicare?", [
+                "<p>Three realistic sources. Private funds, including savings, pension "
+                "income and the proceeds of a house. A long-term care insurance policy, "
+                "if one was bought years ago. Or Illinois Medicaid, through the "
+                '<a href="/guides/illinois-supportive-living-program/">Supportive Living '
+                "Program</a>, which does pay for care in approved settings.</p>",
+                "<p>A parent who is a veteran, or a veteran&rsquo;s surviving spouse, "
+                "and who already gets a VA pension may add to that income: VA.gov says "
+                "&ldquo;VA Aid and Attendance or Housebound benefits provide monthly "
+                "payments added to the amount of a monthly VA pension for qualified "
+                "Veterans and survivors.&rdquo; One way to qualify is needing "
+                "&ldquo;another person to help you perform daily activities, like "
+                "bathing, feeding, and dressing&rdquo;. VA.gov&rsquo;s page does not "
+                "say how the money must be spent. See "
+                '<a href="/guides/va-aid-and-attendance-benefit/">the guide to VA Aid '
+                "and Attendance</a>.</p>",
+                "<p>What that private payment runs to: the CareScout 2025 Cost of Care "
+                "Survey puts the Illinois median for assisted living in a private "
+                "one-bedroom at <strong>" + F["al_median"] + " a month</strong> "
+                "(" + F["al_annual"] + " a year, based on 12 months of care). That is a "
+                "statewide median, not an Evanston price, and Medicare pays none of it. "
+                "For the Chicago-area figure, what a quote should include and the costs "
+                "that come after move-in, see "
+                '<a href="/guides/assisted-living-cost-illinois/">What assisted living '
+                "actually costs in Evanston and Illinois</a>.</p>",
             ]),
             ("What Medicare still pays for if your parent lives in assisted living", [
                 "<p>Medicare does not pay the assisted living bill. Medicare.gov&rsquo;s "
@@ -2419,7 +2422,8 @@ GUIDES = [
                 "Medicare.gov says most Medicare Advantage plans include Part D.</li>"
                 "<li><strong>Home health (Parts A and B).</strong> Part-time or "
                 "intermittent skilled nursing and therapy for someone who is "
-                "&ldquo;homebound&rdquo; in Medicare&rsquo;s sense. The same page says "
+                "&ldquo;homebound&rdquo; in Medicare&rsquo;s sense. Medicare.gov&rsquo;s home "
+                "health services page says "
                 "Medicare does not pay for &ldquo;Custodial or personal care that helps "
                 "you with daily living activities (like bathing, dressing, or using the "
                 "bathroom), when this is the only care you need&rdquo;. The conditions "
@@ -2483,6 +2487,95 @@ GUIDES = [
                 "health plan, Medicare.gov says on its Part B page that the plan "
                 "&ldquo;may have different rules. But your plan must give you at least "
                 "the same coverage as Original Medicare.&rdquo;</p>",
+            ]),
+            ("Does Medicare Part B pay for assisted living?", [
+                "<p>No. Part B is Medicare&rsquo;s medical insurance: it helps pay for the "
+                "doctor visits, therapy, equipment and other medically necessary services "
+                "listed above. Assisted living itself is long-term care, and "
+                "Medicare.gov&rsquo;s long-term care page says Medicare doesn&rsquo;t pay "
+                "for long-term care.</p>",
+            ]),
+            ("Does a Medicare Advantage plan pay for assisted living?", [
+                "<p>Medicare.gov says Medicare Advantage plans must cover all medically "
+                "necessary services that Original Medicare covers, and &ldquo;may also "
+                "offer extra benefits that Original Medicare doesn't cover &ndash; like "
+                "some vision, hearing and dental services.&rdquo; Its long-term care page "
+                "says Medicare and most health insurance don&rsquo;t pay for long-term "
+                "care services. Extra benefits differ from plan to plan, so ask your "
+                "parent&rsquo;s plan, in writing, whether it offers anything toward help "
+                "with daily activities and what it costs, before counting on it.</p>",
+            ]),
+            ("Does Medicare pay for memory care or assisted living for dementia?", [
+                "<p>Not for the care itself. Memory care is help with daily living and "
+                "supervision, which is long-term care, and the answer is the same as for "
+                "assisted living. What Part B does cover is a "
+                "separate visit to review a person&rsquo;s cognitive function: Medicare.gov "
+                "says it covers a visit with a health care provider to &ldquo;establish or "
+                "confirm a diagnosis like dementia or Alzheimer's disease, and develop a "
+                "care plan.&rdquo; Under Original Medicare, Medicare.gov gives the cost as "
+                "20% of the Medicare-approved amount, after the Part B deductible; a "
+                "Medicare Advantage plan may have different out-of-pocket costs.</p>",
+            ]),
+            ("Does Medicare pay for assisted living in Illinois?", [
+                "<p>No. Medicare.gov&rsquo;s long-term care page gives its answer with no "
+                "state exception, and points instead to Medicaid, &ldquo;if you meet "
+                "eligibility requirements in your state&rdquo;, or to private long-term "
+                "care insurance. In Illinois, these are the programs to look at:</p>",
+                "<ul class=\"res__list\">"
+                "<li><strong>Illinois Medicaid&rsquo;s Supportive Living Program</strong> "
+                "is for people 65 or older, or 22 to 64 with a physical disability, who "
+                "would otherwise need nursing facility care. HFS says every resident has a "
+                "monthly room and board charge. A resident covered by Medicaid also has a "
+                "patient liability (group care credit) toward the cost of care, worked out "
+                "from their income, and Medicaid pays the remainder; a Medicaid-eligible "
+                "resident keeps " + F["pna"] + " a month as a personal needs allowance. "
+                "For a resident who pays privately, HFS says certified providers can "
+                "charge a different rate. See "
+                '<a href="/guides/illinois-supportive-living-program/">Illinois Supportive '
+                "Living Program, explained</a></li>"
+                "<li><strong>PACE</strong>, which Medicare.gov describes as a Medicare "
+                "and/or Medicaid program, available in some states, that helps eligible "
+                "older adults who need nursing home-level care meet their health care "
+                "needs in the community. Your parent must live in the service area of a "
+                "PACE organization, and HFS&rsquo;s PACE zip code list, read on 28 "
+                "November 2026, includes none of Evanston&rsquo;s residential zip codes "
+                "(60201, 60202, 60203, 60208), so a parent living in Evanston cannot "
+                "join yet. See "
+                '<a href="/guides/illinois-pace-program/">What is PACE, and can a parent '
+                "in Evanston use it?</a></li>"
+                "<li><strong>Illinois Medicaid long-term care</strong>, for a parent who "
+                "needs nursing home care: "
+                '<a href="/guides/illinois-medicaid-long-term-care/">How Illinois Medicaid '
+                "pays for long-term care, and what spend-down means</a>; and, for what "
+                "the state can claim after a parent dies, "
+                '<a href="/guides/illinois-medicaid-estate-recovery/">Illinois Medicaid '
+                "estate recovery: what HFS can claim, and from whom</a></li>"
+                "<li><strong>VA care</strong>, for a parent who is a veteran: "
+                '<a href="/guides/va-nursing-home-and-respite-care/">Can the VA provide '
+                "nursing home care, or give a family caregiver a break?</a></li></ul>",
+            ]),
+            ("Skilled care or custodial care: the line that decides whether Medicare pays", [
+                "<p>Medicare divides care into <em>skilled</em> and <em>custodial</em>, "
+                "and that single distinction decides whether it pays anything at all.</p>",
+                "<p><strong>Skilled care</strong> is nursing or therapy that, in "
+                "Medicare's words, can only be safely and effectively performed by, "
+                "or under the supervision of, professionals or technical personnel — intravenous "
+                "medication, wound care, physical therapy after a fracture. "
+                "<strong>Custodial care</strong> is help with bathing, dressing, eating, "
+                "getting to the toilet, medication reminders and supervision.</p>",
+                "<p>Medicare pays for skilled care, short-term, under conditions listed "
+                "below. It pays <strong>nothing</strong> toward custodial care, however "
+                "much of it someone needs and however long they paid into the system. "
+                "Assisted living is custodial care. That is the whole reason Medicare "
+                "does not cover it.</p>",
+                "<p><strong>It is not the building that decides this — it is the stay.</strong> "
+                "The same nursing home room can be covered one month and not the next. "
+                "A qualifying short-term rehabilitation stay in a Medicare-certified "
+                "facility is covered. If that same resident stays on in that same bed "
+                "because they can no longer live alone, the stay has become long-term "
+                "custodial care and Medicare pays none of it. Families who were told "
+                "\"Medicare is covering mom’s nursing home\" are almost always "
+                "describing the first situation and planning for the second.</p>",
             ]),
             ("Six conditions for Medicare to cover a skilled nursing stay", [
                 "<p>Medicare requires every one of these for a skilled nursing stay to "
@@ -2672,88 +2765,6 @@ GUIDES = [
                 "state&rsquo;s counselors: see "
                 '<a href="/guides/illinois-senior-health-insurance-program/">Who '
                 "helps my parent choose a Medicare plan for free in Illinois?</a>.</p>",
-            ]),
-            ("Who pays for assisted living instead of Medicare?", [
-                "<p>Three realistic sources. Private funds, including savings, pension "
-                "income and the proceeds of a house. A long-term care insurance policy, "
-                "if one was bought years ago. Or Illinois Medicaid, through the "
-                '<a href="/guides/illinois-supportive-living-program/">Supportive Living '
-                "Program</a>, which does pay for care in approved settings.</p>",
-                "<p>What that private payment runs to: the CareScout 2025 Cost of Care "
-                "Survey puts the Illinois median for assisted living in a private "
-                "one-bedroom at <strong>" + F["al_median"] + " a month</strong> "
-                "(" + F["al_annual"] + " a year, based on 12 months of care). That is a "
-                "statewide median, not an Evanston price, and Medicare pays none of it. "
-                "For the Chicago-area figure, what a quote should include and the costs "
-                "that come after move-in, see "
-                '<a href="/guides/assisted-living-cost-illinois/">What assisted living '
-                "actually costs in Evanston and Illinois</a>.</p>",
-            ]),
-            ("Does Medicare Part B pay for assisted living?", [
-                "<p>No. Part B is Medicare&rsquo;s medical insurance: it helps pay for the "
-                "doctor visits, therapy, equipment and other medically necessary services "
-                "listed above. Assisted living itself is long-term care, and "
-                "Medicare.gov&rsquo;s long-term care page says Medicare doesn&rsquo;t pay "
-                "for long-term care.</p>",
-            ]),
-            ("Does a Medicare Advantage plan pay for assisted living?", [
-                "<p>Medicare.gov says Medicare Advantage plans must cover all medically "
-                "necessary services that Original Medicare covers, and &ldquo;may also "
-                "offer extra benefits that Original Medicare doesn't cover &ndash; like "
-                "some vision, hearing and dental services.&rdquo; Its long-term care page "
-                "says Medicare and most health insurance don&rsquo;t pay for long-term "
-                "care services. Extra benefits differ from plan to plan, so ask your "
-                "parent&rsquo;s plan, in writing, whether it offers anything toward help "
-                "with daily activities and what it costs, before counting on it.</p>",
-            ]),
-            ("Does Medicare pay for memory care or assisted living for dementia?", [
-                "<p>Not for the care itself. Memory care is help with daily living and "
-                "supervision, which is long-term care, and the answer is the same as for "
-                "assisted living. What Part B does cover is a "
-                "separate visit to review a person&rsquo;s cognitive function: Medicare.gov "
-                "says it covers a visit with a health care provider to &ldquo;establish or "
-                "confirm a diagnosis like dementia or Alzheimer's disease, and develop a "
-                "care plan.&rdquo; Under Original Medicare, Medicare.gov gives the cost as "
-                "20% of the Medicare-approved amount, after the Part B deductible; a "
-                "Medicare Advantage plan may have different out-of-pocket costs.</p>",
-            ]),
-            ("Does Medicare pay for assisted living in Illinois?", [
-                "<p>No. Medicare.gov&rsquo;s long-term care page gives its answer with no "
-                "state exception, and points instead to Medicaid, &ldquo;if you meet "
-                "eligibility requirements in your state&rdquo;, or to private long-term "
-                "care insurance. In Illinois, these are the programs to look at:</p>",
-                "<ul class=\"res__list\">"
-                "<li><strong>Illinois Medicaid&rsquo;s Supportive Living Program</strong> "
-                "is for people 65 or older, or 22 to 64 with a physical disability, who "
-                "would otherwise need nursing facility care. HFS says every resident has a "
-                "monthly room and board charge. A resident covered by Medicaid also has a "
-                "patient liability (group care credit) toward the cost of care, worked out "
-                "from their income, and Medicaid pays the remainder; a Medicaid-eligible "
-                "resident keeps " + F["pna"] + " a month as a personal needs allowance. "
-                "For a resident who pays privately, HFS says certified providers can "
-                "charge a different rate. See "
-                '<a href="/guides/illinois-supportive-living-program/">Illinois Supportive '
-                "Living Program, explained</a></li>"
-                "<li><strong>PACE</strong>, which Medicare.gov describes as a Medicare "
-                "and/or Medicaid program, available in some states, that helps eligible "
-                "older adults who need nursing home-level care meet their health care "
-                "needs in the community. Your parent must live in the service area of a "
-                "PACE organization, and HFS&rsquo;s PACE zip code list, read on 28 "
-                "November 2026, includes none of Evanston&rsquo;s residential zip codes "
-                "(60201, 60202, 60203, 60208), so a parent living in Evanston cannot "
-                "join yet. See "
-                '<a href="/guides/illinois-pace-program/">What is PACE, and can a parent '
-                "in Evanston use it?</a></li>"
-                "<li><strong>Illinois Medicaid long-term care</strong>, for a parent who "
-                "needs nursing home care: "
-                '<a href="/guides/illinois-medicaid-long-term-care/">How Illinois Medicaid '
-                "pays for long-term care, and what spend-down means</a>; and, for what "
-                "the state can claim after a parent dies, "
-                '<a href="/guides/illinois-medicaid-estate-recovery/">Illinois Medicaid '
-                "estate recovery: what HFS can claim, and from whom</a></li>"
-                "<li><strong>VA care</strong>, for a parent who is a veteran: "
-                '<a href="/guides/va-nursing-home-and-respite-care/">Can the VA provide '
-                "nursing home care, or give a family caregiver a break?</a></li></ul>",
             ]),
         ],
     },
