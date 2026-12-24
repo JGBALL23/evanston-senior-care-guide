@@ -42734,9 +42734,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbSW3JqD7BKWTcB3fP",
-   "utc": "2026-12-24T01:42Z",
+   "utc": "2026-12-24T01:45Z",
    "since_utc": "2026-12-24T01:42Z",
-   "stock_ready_start": 33
+   "stock_ready_start": 33,
+   "time_s": {
+    "planning": 126,
+    "lab: nothing found": 60
+   },
+   "mark_utc": "2026-12-24T01:45:06Z",
+   "productive_min": 0
   },
   "monitor": {
    "last_utc": "2026-12-23T20:15Z"
@@ -54346,11 +54352,11 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-23T21:13Z",
-    "last_plan_result": "Checked every ops/reviews packet that says publish-ready against main's _dist/guides (fetched 23 Dec): 13 not on main; they are the owner-held line D community and record pages (assisted-living, memory care, nursing homes, life plan, Highlands, Norwood Court, near-Evanston IDPH list), root pages al…",
+    "last_planned_utc": "2026-12-24T01:44Z",
+    "last_plan_result": "ops/reviews and drafts read 24 Dec: the one drafts page not on main (licensed-assisted-living-near-evanston-idph-list) is already in batch #384 held for owner line D; no other publish-ready packet; nothing to batch",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request",
-    "last_plan_run": "cse_014eaiSc39dQwFXawj6dXa3F"
+    "last_plan_run": "cse_014eaiSbSW3JqD7BKWTcB3fP"
    },
    {
     "id": "demand",
@@ -54411,9 +54417,9 @@
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-23T21:13Z",
-    "last_plan_result": "Crawl of the live site 23 Dec 21:2xZ: sitemap 200 with 146 URLs, all 146 return 200; 19 further internal link targets (assets, PDFs) all 200; robots.txt allows all but /t/ and names the sitemap. No defect on a page visitors reach, so no PR: clean crawl is a complete result.",
-    "last_plan_run": "cse_014eaiSc39dQwFXawj6dXa3F"
+    "last_planned_utc": "2026-12-24T01:43Z",
+    "last_plan_result": "Crawl of live site 24 Dec 01:50Z: sitemap 146 URLs all 200 with no redirects, robots.txt consistent, 13 other internal links all 200, 654 outbound links: 529 OK, 2 'dead' are font preconnects (not links), 10 x 403 and 1 x 429 bot blocks, 112 ilga.gov links unreachable from this sandbox (proxy, know…",
+    "last_plan_run": "cse_014eaiSbSW3JqD7BKWTcB3fP"
    },
    {
     "id": "conversion",
@@ -54925,6 +54931,8 @@
    }
   ],
   "log": [
+   "2026-12-24T01:44Z publish +0: ops/reviews and drafts read 24 Dec: the one drafts page not on main (licensed-assisted-living-near-evanston-idph-list) is already in batch #384 held for owner …",
+   "2026-12-24T01:43Z technical +0: Crawl of live site 24 Dec 01:50Z: sitemap 146 URLs all 200 with no redirects, robots.txt consistent, 13 other internal links all 200, 654 outbound links: 529 O…",
    "2026-12-24T01:16Z search +0: 24 Dec 01:2xZ: the only new evidence since 21:44Z is this session's SC3 page comparison (23 Dec read vs 16 Dec); its one survivor went to the conversion lane a…",
    "2026-12-24T01:16Z partnerships +0: 24 Dec 01:2xZ: inbox (metadata only) since the 00:43Z pass: no new message (newest organisation message 22:14Z, already weighed; newest of all a Make notice 22…",
    "2026-12-24T00:43Z distribution +0: 24 Dec 00:5xZ: no new distribution evidence since the 22:13Z pass (no new reply, no new Search Console read; scoreboard 28 days: 23 Facebook visitors, 0 inquir…",
@@ -54962,9 +54970,7 @@
    "2026-12-23T00:47Z search +0: Ranked third (12 search visitors). No Search Console read newer than 19 Dec (the fire payload's read is of 16 Dec, older). Decision-search map's ten gaps re-re…",
    "2026-12-23T00:45Z distribution +0: Ranked second (26 Facebook visitors in 28 days). Map: L1 posting runs through the operator at its cap (NEXT.md holds dated posts to 28 Dec); W1 and the neighbo…",
    "2026-12-23T00:45Z partnerships +0: Ranked first by outcomes --days 28 (11 referral visitors, 49 org replies, 2 live placements). Read the four ACT items: D-weak-ties (em-1208c sent 8 Dec, no rep…",
-   "2026-12-22T23:28Z demand +0: 22 Dec 23:28Z: Search Console read of 16 Dec (unchanged since the demand plan at 18:57Z) checked against main's slugs and DEMAND.md: queries with 10+ impressio…",
-   "2026-12-22T22:42Z conversion +0: 22 Dec 22:5xZ: outcomes 28d unchanged since 00:57Z pass (98 qualified, 6 tour-form views, 5 assessment starts, 0 inquiries; monitor 20:43Z); form and assessmen…",
-   "2026-12-22T22:42Z publish +0: 22 Dec 22:5xZ: drafts tip 476bda8 (DEMAND.md only since 01:00Z); _dist/guides on drafts vs main differ only by licensed-assisted-living-near-evanston-idph-list…"
+   "2026-12-22T23:28Z demand +0: 22 Dec 23:28Z: Search Console read of 16 Dec (unchanged since the demand plan at 18:57Z) checked against main's slugs and DEMAND.md: queries with 10+ impressio…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -75809,10 +75815,10 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-23T15:01Z",
-     "run": "cse_014eaiScGamsfcJBS2QYDq67",
+     "last_utc": "2026-12-24T01:45Z",
+     "run": "cse_014eaiSbSW3JqD7BKWTcB3fP",
      "project": null,
-     "result": "Lens assumptions, 23 Dec 2026 14:5xZ-15:0xZ, cse_014eaiScGamsfcJBS2QYDq67. Taken: assumption 20 (keepers place what fits a process they already run, not a favour asked of a desk), because its answer decides how every remaining email and follow-up is framed. What shows it false: a placement found on a watched page that came from a plain request. Looked today: placement_watch.py over all 16 watched pages, every one HTTP 200 (ward-48, 429 on 21 Dec, now readable). Placements seen: 2 of 16, the same two (State representative's office and 2-1-1, both known since 14 Dec); none of the other 14 names…",
+     "result": "LENS assumptions. Assumption taken: the low positions of the local decision searches (Search Console read of 23 Dec 18:56Z, 23 Nov-20 Dec: 'memory care evanston il' 24 impressions at 78.1, 'assisted living cost evanston il' 47 at 72.9, 'dementia care evanston il' 20 at 90.7, /assisted-living-evanston/ 313 at 72.7) are not caused by a technical fault. What would show it false: a sitemap URL not answering 200, a redirect, a canonical pointing elsewhere, a noindex, a broken internal link, dead outbound sources. Records and sources read today: https://evanstonseniorcareguide.com/sitemap.xml and r…",
      "marker": null
     },
     "operations": {
@@ -75831,6 +75837,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-24T01:45Z",
+     "run": "cse_014eaiSbSW3JqD7BKWTcB3fP",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "LENS assumptions. Assumption taken: the low positions of the local decision searches (Search Console read of 23 Dec 18:56Z, 23 Nov-20 Dec: 'memory care evanston il' 24 impressions at 78.1, 'assisted living cost evanston il' 47 at 72.9, 'dementia care evanston il' 20 at 90.7, /assisted-living-evanston/ 313 at 72.7) are not caused by a technical fault. What would show it false: a sitemap URL not answering 200, a redirect, a canonical pointing elsewhere, a noindex, a broken internal link, dead outbound sources. Records and sources read today: https://evanstonseniorcareguide.com/sitemap.xml and robots.txt; all 146 sitemap pages fetched; 13 further internal links; 654 outbound links on those pages (hosts incl. medicare.gov, cms.gov, illinois.gov, dph.illinois.gov, va.gov); ops/research/decision-search-map.md rows 11, 12, 25; completed tasks on does-medicare-pay-for-senior-care (PR #474 pending) and assisted-living-evanston (#407, #432 pending). Candidates weighed: (1) technical fix for indexability: none needed, every check passed; (2) a live-page change to /assisted-living-evanston/ for the cost query: already in #407 in the package, a second change to the same element is barred until it ships; (3) another change to does-medicare-pay-for-senior-care (969 impressions, position 45.7, 0 clicks): #474 reorder pending, measure first; (4) privacy.html lacks a meta description: cosmetic, fails gate (4). Verdict: assumption holds (keep). Nothing built; the gap is content and authority, held at owner line D and the directories play. Added as assumption 17 in ops/GROWTH-LOOP.md."
+    },
     {
      "utc": "2026-12-24T01:18Z",
      "run": "cse_014eaiSdhk8bnJeSuNtLf9wN",
@@ -76568,18 +76586,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lab look, 21 Dec 2026 (cse_014eaiSegwnXkaazQuzdkg4d). Lens offered: search-demand. Question taken: does the newest Search Console read show a cluster that no live project covers, and has the town-page play (TOWN-PAGES, GEOGRAPHY) produced its first search signal? Read today. Records: ops/research/gsc-2026-12-20-chrome.md (newest read on file; owner's browser, 24-hour view of 19-20 Dec); the launch payload's Make read (dated 16 Dec, period 16 Nov-13 Dec, older than the 19 Dec read already used by ACQ-1403); ops/research/lab-town-search-gap-2026-12-18.md; ledger entries TOWN-PAGES, GEOGRAPHY, LOCAL-INTENT, SEARCH-STATEWIDE, EASIER-LOCAL-SEARCHES; the queue (ACQ-1399, ACQ-1485, ACQ-1072, ACQ-1435). Outside: the live site by curl (eight town pages: evanston, skokie, morton-grove, wilmette, glenview, lincolnwood, northbrook, rogers-park-west-ridge who-to-call, all 200); web search results pages for 'skokie senior services' and 'wilmette senior services help for elderly parent' (hosts shown: bbb.org, caring.com, care.com, visitingangels.com, thekey.com, patch.com, cityofevanston.org, mortongroveil.org, juf.org, sencarta.com, amadaseniorcare.com, homehelpershomecare.com). Candidates weighed: 1. Town pages beyond Evanston: the 20 Dec read has the first non-Evanston town queries ('skokie senior services' position 11.0, 'help at home skokie' 27.0; one impression each). The play's test is out; all eight pages are live. Building more town pages now would add to a play that has not yet been read. Recorded as evidence in ledger TOWN-PAGES and GEOGRAPHY (GEOGRAPHY untested -> running). Next read: 23 Dec. 2. Evanston care-type searches (19 of 56 queries in the 24-hour view, all at positions 23-98): covered by the community pages waiting on the owner's board line 1 (ACQ-1435, PRs #435/#436) and by experiment ACQ-1399. Nothing a worker may add without his answer. 3. National Medicare / assisted living cluster (the payload's largest: 'does medicare cover assisted living' 148 impressions at 33.7; the page at 37.9 with 1,631 impressions): covered by PJ01, PJ30 and ACQ-1485 (waiting on PR #452). A second change before that reading would spoil it. 4. Benefit Access Program and license-plate queries (best clicked page, 438 impressions, 5 clicks, position 18): covered by lab-calendar-bap-2026-12-18 and PJ30. No cluster with real impressions is left uncovered by a live project or a pending owner decision. Verdict: empty sprint, said plainly. The one new fact (first Skokie search impressions) is recorded in the ledger; everything else waits on the 23 Dec read, on merges in the daily cut, or on the owner."
-    },
-    {
-     "utc": "2026-12-21T17:58Z",
-     "run": "cse_014eaiSerocUiJQR9HBBrGMt",
-     "lens": "assets",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 1,
-     "quick": true,
-     "result": "Lens assets, 21 Dec 2026. Evidence: Search Console page table 16 Nov-13 Dec (Make payload), live titles fetched today, task history. Pages inside the top 10 with no clicks: illinois-parent-unsafe-driving-family-report (49 impressions, position 5.9), illinois-nursing-home-bed-hold-hospitalization (27, 6.6; title already changed in PR #386), how-long-to-move-into-assisted-living-illinois (13, 6.1), incontinence-supplies-medicare-medicaid-illinois (26, 8.7). The live titles and descriptions already match the page and the likely query. At these impression counts, zero clicks is within chance (about 1 to 2 clicks expected), and none of these pages is a senior-living decision page. Changing a title here would be the cosmetic rewording the gate rules out. The top click page (benefit-access-program) already covers the licence-plate queries (PR #394). For new formats and routes, the bundles for advisers already exist (NOTE-FOR-ADVISERS, ACQ-1402, waiting for the 1 Jan figures). No project found."
     }
    ],
    "lenses": [
@@ -76730,9 +76736,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 10,
+    "empty_streak": 11,
     "empty_minutes": 1,
-    "last_utc": "2026-12-24T01:18Z",
+    "last_utc": "2026-12-24T01:45Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
