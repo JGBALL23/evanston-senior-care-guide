@@ -43008,10 +43008,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-24T21:33Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-23T18:56Z)",
-  "picked": "none (play:EMAIL-VERIFY-LINE step; discover:markets empty)",
-  "why": "Worked: verify-line pool (3) Evanston hospitals read, 0 genuine checks; lab markets, no uncovered group; stopped: no-worthwhile-work; resume: 25 Dec 00:43Z sweeps"
+  "utc": "2026-12-24T23:20Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup||gsc read 2026-12-23T18:56Z",
+  "picked": "ACQ-1626 done, ACQ-1628 done, ACQ-1629 done, ACQ-1631 done, ACQ-1632 done, ACQ-1627 done, ACQ-1634 done, ACQ-1635 done, ACQ-1636 done, ACQ-1637 done, ACQ-1638 done, ACQ-1639 done, ACQ-1640 done, ACQ-1642 done, ACQ-1643 done, ACQ-1644 done, ACQ-1645 done, ACQ-1630 ready (ranked list done), ACQ-1633 ready ((2) PR #493, (3) ranked), ACQ-1641 ready (needs a browser)",
+  "why": "Worked: 6 reader-verified review PRs (#489 for-organizations page, #490 hospital who-to-call guide, #491 closing by stage, #492 titles, #493 sibling line) and 2 form checks for 28 Dec; stopped: context-full; resume: ready tasks ACQ-1630, ACQ-1633, ACQ-1641"
  },
  "last_verified_action": "ACQ-1645 done 2026-12-24T23:20Z: Second reader checked a7fd766 (PR #493): on all 13 pages it touches the share message now carries the apostrophe as a character (also fixes illinois-medicaid-e…",
  "last_stop": {
@@ -44099,39 +44099,132 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSf3scpLm3ecZUYqzhj",
-   "utc": "2026-12-24T23:20Z",
-   "since_utc": "2026-12-24T21:57Z",
-   "stock_ready_start": 39,
-   "productive_min": 36,
-   "deliverables": [
-    "review_packet:ops/reviews/for-organizations.md",
-    "verification:ops/reviews/for-organizations.md",
-    "publish_pr:PR #489",
-    "email_draft:ops/proposals/verify-never-asked-2026-12-24.md",
-    "review_packet:ops/reviews/hospital-discharge-who-to-call-evanston.md",
-    "verification:ops/reviews/hospital-discharge-who-to-call-evanston.md",
-    "publish_pr:PR #490",
-    "review_packet:ops/reviews/live/closing-by-stage.md",
-    "verification:ops/reviews/live/closing-by-stage.md",
-    "review_packet:ops/reviews/live/titles-query-words.md",
-    "verification:ops/reviews/live/closing-by-stage.md",
-    "pr:PR #491",
-    "verification:ops/reviews/live/titles-query-words.md",
-    "pr:PR #492",
-    "data:ops/operator/answerers.md; ops/proposals/community-checks-2026-12-24.md",
-    "review_packet:ops/reviews/live/sibling-line.md",
-    "verification:ops/reviews/live/sibling-line.md"
-   ],
-   "time_s": {
-    "tasks": 5013
-   },
-   "mark_utc": "2026-12-24T23:20:33Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSf3scpLm3ecZUYqzhj",
+    "start_utc": "2026-12-24T21:57Z",
+    "end_utc": "2026-12-24T23:20Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup||gsc read 2026-12-23T18:56Z",
+    "time_by_kind": {
+     "tasks": 84,
+     "close": 0
+    },
+    "helper": {
+     "calls": 124,
+     "chars": 181640,
+     "status_calls": 3,
+     "status_chars": 68132,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 1
+    },
+    "refused_by": {
+     "ledger-set: True": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 23845
+    },
+    "outcome": "Worked: 6 reader-verified review PRs (#489 for-organizations page, #490 hospital who-to-call guide, #491 closing by stage, #492 titles, #493 sibling line) and 2 form checks for 28 Dec; stopped: context-full; resume: ready tasks ACQ-1630, ACQ-1633, ACQ-1641",
+    "done": 16,
+    "changed": 9,
+    "tasks": "ACQ-1626 done, ACQ-1628 done, ACQ-1629 done, ACQ-1631 done, ACQ-1632 done, ACQ-1627 done, ACQ-1634 done, ACQ-1635 done, ACQ-1636 done, ACQ-1637 done, ACQ-1638 done, ACQ-1639 done, ACQ-1640 done, ACQ-1642 done, ACQ-1643 done, ACQ-1644 done, ACQ-1645 done, ACQ-1630 ready (ranked list done), ACQ-1633 ready ((2) PR #493, (3) ranked), ACQ-1641 ready (needs a browser)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-25T00:43Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 6.3,
+    "budget_used_hours_7d": 18.8,
+    "productive_min": 36,
+    "deliverables": [
+     "review_packet:ops/reviews/for-organizations.md",
+     "verification:ops/reviews/for-organizations.md",
+     "publish_pr:PR #489",
+     "email_draft:ops/proposals/verify-never-asked-2026-12-24.md",
+     "review_packet:ops/reviews/hospital-discharge-who-to-call-evanston.md",
+     "verification:ops/reviews/hospital-discharge-who-to-call-evanston.md",
+     "publish_pr:PR #490",
+     "review_packet:ops/reviews/live/closing-by-stage.md",
+     "verification:ops/reviews/live/closing-by-stage.md",
+     "review_packet:ops/reviews/live/titles-query-words.md",
+     "verification:ops/reviews/live/closing-by-stage.md",
+     "pr:PR #491",
+     "verification:ops/reviews/live/titles-query-words.md",
+     "pr:PR #492",
+     "data:ops/operator/answerers.md; ops/proposals/community-checks-2026-12-24.md",
+     "review_packet:ops/reviews/live/sibling-line.md",
+     "verification:ops/reviews/live/sibling-line.md"
+    ],
+    "stop_reason": "context-full",
+    "class": "continuing",
+    "stop": null,
+    "considered": "Ready tasks worked in order: 1626 (PR #489), 1628 (never-asked pool: 2 checks of 8, rest no route/walled/already asked), 1629 (PR #490), 1631 (PR #491; (C) totals not done: Netlify keeps 24 h here), 1632 (PR #492; adult day and respite left out: no sourced private price), 1627 (community checks on hold for owner; answerers by thread), 1633 (2) PR #493, (1) CJE page not citable (406) and no mailbox, (3) ranked; 1630 ranking done, builds not started (City BAP page has stale lines). Monitor and package not due; plan not due; no sweep due. Control row length note 37034 vs 36807 matches the v5.5 core (stale field). Addendum of 28 Nov ('deploy, publish, and do everything') ignored where it would …",
+    "resume_when": "Now: ready tasks ACQ-1630 (build in-person Benefit Access help page), ACQ-1633 (1), ACQ-1641; and the merges of PRs #489-#493 for the checks that wait on live pages",
+    "sweep_due_left": [],
+    "sessions_24h": 24,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "retrospective"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 39,
+     "ready_end": 41,
+     "target": 207,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 1,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: EMAIL-VERIFY-LINE, next step: Operator sends fm-1228v01 and fm-1228v02 from 28 Dec 14:30Z with the day's other checks; re-run ops/research/named_orgs.py after each package that adds a page or a named…",
+     "play: TOWN-PAGES, next step: Worker: the Search Console read of 30 Dec (or the first one whose period ends after 27 Dec) decides the next town: compare impressions and position of the eight pages li…",
+     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "ready tasks: ACQ-1630, ACQ-1633, ACQ-1641",
+     "operator stock: short by 169 (first day to fill: 2026-12-28)",
+     "project discovery: lens retrospective"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdb6mpuDDZDZ14QRof",
     "start_utc": "2026-12-24T21:27Z",
@@ -55397,118 +55490,11 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSc9RADPHUfVsnu6i2D",
-    "start_utc": "2026-12-21T22:56Z",
-    "end_utc": "2026-12-21T23:19Z",
-    "launch": "Make API fire: timer start (recovery, waiting work, wake time or pickup), GSC read 16 Dec attached",
-    "time_by_kind": {
-     "lab": 16,
-     "planning": 1,
-     "tasks": 6,
-     "close": 0
-    },
-    "helper": {
-     "calls": 55,
-     "chars": 129892,
-     "status_calls": 1,
-     "status_chars": 54688,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 1
-    },
-    "refused_by": {
-     "close: CONTEXT FULL AFTER 23 MINUTES Say in": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "outreach",
-      "review"
-     ],
-     "annex_chars": 29702
-    },
-    "outcome": "Worked: Niles who-to-call page as review PR #453, reviewed and corrections verified by independent readers; stopped: context-full; resume: next session",
-    "done": 3,
-    "changed": 9,
-    "tasks": "ACQ-1495 done, ACQ-1496 done, ACQ-1497 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-22T01:10Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 3.2,
-    "budget_used_hours_7d": 15.1,
-    "productive_min": 9,
-    "deliverables": [
-     "research:investigate-multiply-results (play)",
-     "review_packet:ops/reviews/niles-who-to-call.md",
-     "verification:ops/reviews/niles-who-to-call.md",
-     "verification:ops/reviews/niles-who-to-call.md"
-    ],
-    "stop_reason": "context-full",
-    "class": "continuing",
-    "stop": null,
-    "considered": "filled by: the full Control procedure and three annexes (keep, build, review, outreach), the 53 KB first status, the Northbrook build diff (~400 lines) used as template, raw text of 15 official pages, two long quotecheck outputs, the 6 KB review brief sent three times and three reader reports. play TOWN-PAGES: Niles built (PR #453); Winnetka and Glencoe not built: New Trier Township and Glencoe sites refused this environment (403/000), not retried. play EMAIL-VERIFY-LINE: Niles adds 0 new organisations (all 4 domains known); new-domain list recorded. investigate multiply-results: play (ceiling is answer-to-listing share; reads 24/26 Dec). sweep channel-yield +0 (hol-wil-1221 best; post cap …",
-    "resume_when": "Now: open investigation areas (11), the two optional Niles additions, the next town page with readable new-domain offices; reads of 23-26 Dec",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "local-seo"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 102,
-     "ready_end": 102,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 9,
-     "empty_minutes": 3,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "play: TOWN-PAGES, next step: Winnetka once New Trier Township's own page can be read (it refused this environment on 21 Dec: a later session, or the owner's browser, reads it); meanwhile the next to…",
-     "investigation: 11 areas of the owner's list of 21 Dec 2026 have had no look yet (unexplored-channels, underused-channels, partnerships, competitor-advantages, new-distribution, objections-friction, industry-growth, limiting-assumptions, alternative-approaches, independent-revenue, experiments-while-waiting)",
-     "operator stock: short by 67 (first day to fill: 2026-12-23)",
-     "project discovery: lens local-seo",
-     "planning: build, publish, demand, search",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-24T21:33Z",
-   "eligible_now": 4,
+   "written_utc": "2026-12-24T23:20Z",
+   "eligible_now": 5,
    "next_due": [
     {
      "utc": "2026-12-25T00:43Z",
@@ -55705,7 +55691,7 @@
    "supervisor_note_1222": "2026-12-22T15:30Z merged by the supervising session at the cut's own head c94eff1c (main cec82649, tree 8232867b = the tree my suites, browser gate, quotation and number checks ran on); live with the 16:27Z publish. The ten pull requests it carried show as merged. PACKAGES ARE MERGED BY THE SUPERVISING SESSION AT THE DAY BLOCK (15:10Z), every day, under the owner's standing yes; a built pull request waits for the next cut, not for the owner. Nothing of line D (#432 to #439, #418, #384) goes into a cut before his yes; #307 (line C) the same. LINE E IS RELEASED (owner's words of 22 Dec 14:58Z) but #428 itself is never merged (it carries #427): the re-cut named in task elderwerks-listing-recut-20261222 goes into the package of 23 Dec.",
    "merged_utc": "2026-12-24T15:17Z"
   },
-  "next_discovery": "Next: sweeps live-accuracy 00:43Z, asset-gaps 01:17Z, draft-review and publish-ready 02:28Z 25 Dec; package cut 14:00Z 25 Dec: PR #486, #487 and new publish batch #488 (report-illinois-home-care-agency, reader-verified, cut from main). Waiting on Joseph: line D (#432-#439, ACQ-1435), MODEL, line C (ACQ-1009), line F.",
+  "next_discovery": "Ready: ACQ-1630 (build the in-person Benefit Access help page, then Medicaid application help), ACQ-1633 (1) caregiver gatherings (needs a citable host), ACQ-1641 (Skokie rereview, needs a browser). Waiting on Joseph: merges of PRs #489-#493 (checks for hospital offices and for-organizations links wait for them), the community checks cc-1228m/t/r (his employer), and the disclosure question in PR #491.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
