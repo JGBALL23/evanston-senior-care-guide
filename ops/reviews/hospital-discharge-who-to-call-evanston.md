@@ -58,3 +58,14 @@ Verdict: publish-ready after corrections (one scope defect: the short answer lim
 Reader: agent in cse_014eaiSf3scpLm3ecZUYqzhj
 
 Corrections applied: claude/hospital-discharge-who-to-call-20261224 9a8d159, 2026-12-24, cse_014eaiSf3scpLm3ecZUYqzhj. Both required corrections (the short answer's fast appeal scope; .ilga-bundle.pem removed). Recommended additions not applied in this round.
+
+## Reader check 2026-12-24
+
+Branch claude/hospital-discharge-who-to-call-20261224, commit 9a8d159, read in /tmp/reader-hospital-2. quotecheck.py: 6 quotations, 6 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 12 cited pages, 0 unreadable. Medicare.gov fast appeals page fetched fresh today. No link changed in the commit; origin/main (8158c6e) is an ancestor of the branch.
+
+- Short answer, changed sentence: "If your parent is in the hospital on Medicare (Original Medicare or a Medicare health plan such as Medicare Advantage) and you think the discharge is too soon, the notice called the Important Message from Medicare explains how to ask for a fast appeal, no later than the day of the scheduled discharge; Medicare.gov adds that in a Medicare Advantage Plan you can also ask your plan for an appeal, under different rules." Source, Fast appeals, "How do I ask for a fast appeal?": "In a hospital: Follow the directions on the Important Message from Medicare no later than the day you're scheduled to be discharged from the hospital." and "If you're in a Medicare Advantage Plan, you can ask your plan for an appeal, but different rules apply."; "What will happen during the BFCC-QIO's review?": "In a hospital: The BFCC-QIO will notify the hospital. If you have a Medicare health plan, the BFCC-QIO will notify your plan and the hospital." Same scope (in a hospital; Original Medicare and Medicare health plans; MA plan appeal stated as an additional route under different rules). Rendered index.html carries the same text as build-guides.py.
+- Commit contents: .ilga-bundle.pem deleted in 9a8d159 (2,872 lines removed); not present in the clone. Same as required.
+- Recommended additions 1 to 5 of the review are not applied in this round (not defects; still open as Improve).
+
+Corrections verified
+Reader: agent in cse_014eaiSf3scpLm3ecZUYqzhj

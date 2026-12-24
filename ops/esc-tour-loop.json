@@ -510,21 +510,6 @@
    "found_utc": "2026-12-24T21:39Z"
   },
   {
-   "id": "ACQ-1629",
-   "task": "WHO TO CALL AT EACH HOSPITAL NEAR EVANSTON WHEN A DISCHARGE IS COMING: A PAGE FOR THE FAMILY, AND THE FIRST CHECKS TO HOSPITALS. Why: the ledger entry DISCHARGE has had no route since 22 Nov ('the people who prepare a discharge are reached in person or through paid services'), and today's session found that no live page names either Evanston hospital, so there is no line of theirs to check. The reader comes first: a family told on a Tuesday that a parent leaves on Thursday needs four numbers and does not know they exist: the hospital's care management or social work office, its patient relations or patient advocate line, its financial assistance office, and the Medicare line for a fast appeal of a discharge (the guide's fast-appeal page has the rule; this page has the local numbers). Build it under the routine with its reader, for the hospitals a family near Evanston is most likely in (Evanston Hospital, Saint Francis in Evanston, Skokie Hospital, Glenbrook, Highland Park, Swedish, Lutheran General; add or drop by what their own pages support): for each, only what the hospital's own pages print today (office name, number, hours, what the office does, what the patient's rights page says about the discharge plan), each with its source and read date; then the rule in three sentences with links to the guide's own pages (fast appeal, not safe to go home, rehabilitation hospital or nursing home, Medicaid pending, the discharge questions sheet). No ranking, no opinion about any hospital, no medical advice, nothing about any senior living community; if a hospital prints no number for an office, say so and give the main line. Today's reads are in the ledger (EMAIL-VERIFY-LINE, volume.now): Endeavor Health's patient rights page and Saint Francis's Case Management Department number. WHEN IT IS LIVE: for each hospital office the page names that publishes a role mailbox or a form taking a name and an email address only, one check in the answered shape (our line about your office, quoted; is it right), entered in ops/growth.json for the first sending day after the page is live. Endeavor had one request by form on 22 Dec under DIRECTORIES (read 5 Jan): its check waits for that read. A hospital without a published route is left; nobody is telephoned.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "supervisor",
-   "key": "hospital-who-to-call-page-20261224",
-   "priority": 1,
-   "evidence": "Ledger DISCHARGE (running, 'Not read yet', no route found on 22 Nov and 15 Dec). Ledger EMAIL-VERIFY-LINE volume.now, 24 Dec 21:32Z: the two Evanston hospitals' own pages carry reader-useful lines and no live page names either. Search Console (read 23 Dec): the hospital-to-nursing-home guides already stand on page one or two (ops/research/ranked-but-never-sent-2026-12-14.md: Medicaid pending 5.4, fast appeal 5.9, bed hold 10.7). The hypothesis of DISCHARGE: 'A family told that a parent cannot go home decides within days.'",
-   "expected_tour_acquisition_value": "The family at the fastest decision in senior care gets the numbers it needs on one page, next to the pages that already rank; and the offices that prepare discharges get the one kind of email they answer, about their own line. If one care-management office keeps the page or the discharge questions sheet, the guide stands where families decide within days.",
-   "executor": "worker (a pull request under the routine; the supervising session reads it as built, merges and sends)",
-   "done_when": "The page is in a reader-verified pull request, every number matched to the hospital's own page by the routine; the checks are in ops/growth.json dated for after it is live, or the reason each hospital has none is recorded; the ledger entry DISCHARGE names this as its test with what would count as working (an answer from a discharge-related office; a hospital page or desk that keeps the sheet).",
-   "status": "ready",
-   "found_utc": "2026-12-24T21:54Z"
-  },
-  {
    "id": "ACQ-1630",
    "task": "PAGES BY NEED THAT NAME LOCAL SERVICES: WHICH ONES FAMILIES LOOK FOR, BUILT IN THAT ORDER. The check of one line is held by supply (ops/research/named-organisations-2026-12-24.md: eight organisations left on 147 pages). The supply is pages a family needs that name local services, and the owner's list of 24 Dec names where to look: hospitals and rehabilitation centres (its own task today), government agencies, townships and municipalities, libraries, religious organisations, senior centres, caregiver organisations, healthcare professionals, nonprofits, community organisations. Candidates, none decided: senior centres near Evanston and what each offers and costs; where to borrow a wheelchair, walker or shower chair (loan closets at townships, congregations and service clubs); memory cafes and dementia programmes by host; congregations' care programmes open to non-members (parish nurses, friendly visitors, rides); free tax help and benefits enrolment at libraries and senior centres (January to April); geriatric and memory clinics and how a first appointment is made; the Social Security and other public offices a family in Evanston deals with. (1) Rank them by evidence that families look: Search Console queries and impressions, the questions read in the Facebook groups, the replies of organisations (what the families they help ask), the questions under the guide's posts. Say which have no evidence. (2) Build the first two under the routine with its reader, each line read on the organisation's own page that day, nothing ranked or recommended, no senior living community named (those pages are the owner's). (3) For every organisation a page newly names: its check, dated for after the page is live. A page is built because a family needs it; it is never built to have someone to write to, and where the evidence says nobody looks, it is not built.",
    "workstream": "build",
@@ -583,21 +568,6 @@
    "done_when": "(1) and (2) are in reader-verified pull requests with the checks for (1) dated; (3) stands in the ranked list of the pages-by-need task with its evidence.",
    "status": "ready",
    "found_utc": "2026-12-24T22:09Z"
-  },
-  {
-   "id": "ACQ-1637",
-   "task": "Verify the corrections to hospital-discharge-who-to-call-evanston (commit 9a8d159)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:hospital-discharge-who-to-call-evanston:9a8d159",
-   "priority": 1,
-   "evidence": "ops/reviews/hospital-discharge-who-to-call-evanston.md; corrections in 9a8d159",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent started inside the session)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-24T22:37Z"
   },
   {
    "id": "ACQ-1638",
@@ -42795,6 +42765,52 @@
    },
    "done_utc": "2026-12-24T22:37Z",
    "minutes": 9
+  },
+  {
+   "id": "ACQ-1637",
+   "task": "Verify the corrections to hospital-discharge-who-to-call-evanston (commit 9a8d159)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:hospital-discharge-who-to-call-evanston:9a8d159",
+   "priority": 1,
+   "evidence": "ops/reviews/hospital-discharge-who-to-call-evanston.md; corrections in 9a8d159",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent started inside the session)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-24T22:37Z",
+   "result": "Second independent reader checked the one sentence 9a8d159 changed (fast appeal scope: Original Medicare or a Medicare health plan; Medicare Advantage plan appeal under different rules) against Medicare.gov's fast appeals page today, three supporting sentences; .ilga-bundle.pem removed. Corrections verified. Five recommended additions remain for a later round.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/hospital-discharge-who-to-call-evanston.md"
+   },
+   "done_utc": "2026-12-24T22:40Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-1629",
+   "task": "WHO TO CALL AT EACH HOSPITAL NEAR EVANSTON WHEN A DISCHARGE IS COMING: A PAGE FOR THE FAMILY, AND THE FIRST CHECKS TO HOSPITALS. Why: the ledger entry DISCHARGE has had no route since 22 Nov ('the people who prepare a discharge are reached in person or through paid services'), and today's session found that no live page names either Evanston hospital, so there is no line of theirs to check. The reader comes first: a family told on a Tuesday that a parent leaves on Thursday needs four numbers and does not know they exist: the hospital's care management or social work office, its patient relations or patient advocate line, its financial assistance office, and the Medicare line for a fast appeal of a discharge (the guide's fast-appeal page has the rule; this page has the local numbers). Build it under the routine with its reader, for the hospitals a family near Evanston is most likely in (Evanston Hospital, Saint Francis in Evanston, Skokie Hospital, Glenbrook, Highland Park, Swedish, Lutheran General; add or drop by what their own pages support): for each, only what the hospital's own pages print today (office name, number, hours, what the office does, what the patient's rights page says about the discharge plan), each with its source and read date; then the rule in three sentences with links to the guide's own pages (fast appeal, not safe to go home, rehabilitation hospital or nursing home, Medicaid pending, the discharge questions sheet). No ranking, no opinion about any hospital, no medical advice, nothing about any senior living community; if a hospital prints no number for an office, say so and give the main line. Today's reads are in the ledger (EMAIL-VERIFY-LINE, volume.now): Endeavor Health's patient rights page and Saint Francis's Case Management Department number. WHEN IT IS LIVE: for each hospital office the page names that publishes a role mailbox or a form taking a name and an email address only, one check in the answered shape (our line about your office, quoted; is it right), entered in ops/growth.json for the first sending day after the page is live. Endeavor had one request by form on 22 Dec under DIRECTORIES (read 5 Jan): its check waits for that read. A hospital without a published route is left; nobody is telephoned.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "supervisor",
+   "key": "hospital-who-to-call-page-20261224",
+   "priority": 1,
+   "evidence": "Ledger DISCHARGE (running, 'Not read yet', no route found on 22 Nov and 15 Dec). Ledger EMAIL-VERIFY-LINE volume.now, 24 Dec 21:32Z: the two Evanston hospitals' own pages carry reader-useful lines and no live page names either. Search Console (read 23 Dec): the hospital-to-nursing-home guides already stand on page one or two (ops/research/ranked-but-never-sent-2026-12-14.md: Medicaid pending 5.4, fast appeal 5.9, bed hold 10.7). The hypothesis of DISCHARGE: 'A family told that a parent cannot go home decides within days.'",
+   "expected_tour_acquisition_value": "The family at the fastest decision in senior care gets the numbers it needs on one page, next to the pages that already rank; and the offices that prepare discharges get the one kind of email they answer, about their own line. If one care-management office keeps the page or the discharge questions sheet, the guide stands where families decide within days.",
+   "executor": "worker (a pull request under the routine; the supervising session reads it as built, merges and sends)",
+   "done_when": "The page is in a reader-verified pull request, every number matched to the hospital's own page by the routine; the checks are in ops/growth.json dated for after it is live, or the reason each hospital has none is recorded; the ledger entry DISCHARGE names this as its test with what would count as working (an answer from a discharge-related office; a hospital page or desk that keeps the sheet).",
+   "status": "done",
+   "found_utc": "2026-12-24T21:54Z",
+   "result": "Built /guides/hospital-discharge-who-to-call-evanston/ (PR #490): six hospitals (Endeavor Evanston, Skokie, Glenbrook, Highland Park, Swedish; Saint Francis Evanston), only what each prints on its own pages 24 Dec (main line; social services or case management where printed, absent for Evanston and Skokie and said so; patient experience; financial assistance), both systems' discharge rights quoted, Medicare discharge checklist, fast appeal with its scope, links to the discharge guides and sheet. Lutheran General left out (pages not reached). Reader: publish-ready after 2 corrections, applied 9a8d159, verified. Checks green; quotecheck 6/6. Hospital checks: none entered yet; they wait for the page to be live (Endeavor's also for its 5 Jan read); Saint Francis prints no role mailbox.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #490"
+   },
+   "done_utc": "2026-12-24T22:40Z"
   }
  ],
  "blocked": [],
@@ -42805,7 +42821,7 @@
   "picked": "none (play:EMAIL-VERIFY-LINE step; discover:markets empty)",
   "why": "Worked: verify-line pool (3) Evanston hospitals read, 0 genuine checks; lab markets, no uncovered group; stopped: no-worthwhile-work; resume: 25 Dec 00:43Z sweeps"
  },
- "last_verified_action": "ACQ-1636 done 2026-12-24T22:37Z: Independent reader (agent in this session) reviewed hospital-discharge-who-to-call-evanston at b68da74: 6 quotations all FOUND, 12 cited pages read today, ever…",
+ "last_verified_action": "ACQ-1629 done 2026-12-24T22:40Z: Built /guides/hospital-discharge-who-to-call-evanston/ (PR #490): six hospitals (Endeavor Evanston, Skokie, Glenbrook, Highland Park, Swedish; Saint Francis Ev…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43892,24 +43908,26 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf3scpLm3ecZUYqzhj",
-   "utc": "2026-12-24T22:38Z",
+   "utc": "2026-12-24T22:40Z",
    "since_utc": "2026-12-24T21:57Z",
    "stock_ready_start": 39,
-   "productive_min": 13,
+   "productive_min": 16,
    "deliverables": [
     "review_packet:ops/reviews/for-organizations.md",
     "verification:ops/reviews/for-organizations.md",
     "publish_pr:PR #489",
     "email_draft:ops/proposals/verify-never-asked-2026-12-24.md",
-    "review_packet:ops/reviews/hospital-discharge-who-to-call-evanston.md"
+    "review_packet:ops/reviews/hospital-discharge-who-to-call-evanston.md",
+    "verification:ops/reviews/hospital-discharge-who-to-call-evanston.md",
+    "publish_pr:PR #490"
    ],
    "time_s": {
-    "tasks": 2447
+    "tasks": 2589
    },
-   "mark_utc": "2026-12-24T22:37:47Z",
+   "mark_utc": "2026-12-24T22:40:09Z",
    "current": {
-    "what": "ACQ-1637",
-    "since_utc": "2026-12-24T22:37Z"
+    "what": "ACQ-1638",
+    "since_utc": "2026-12-24T22:40Z"
    }
   },
   "monitor": {
@@ -55692,9 +55710,11 @@
      483,
      486,
      487,
-     489
+     489,
+     490,
+     491
     ],
-    "owner_open": 5,
+    "owner_open": 7,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T18:58Z",
     "last_plan_result": "Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry for licensed agencies: +1 build. Other non-local queries (advance directive, POA, Medicare and assisted living, look-back penalty, dental, …",
