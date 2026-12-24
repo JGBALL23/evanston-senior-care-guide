@@ -568,6 +568,51 @@
    "done_when": "ops/research holds the ranked list with its evidence and the pages not worth building; the first two pages are in reader-verified pull requests with their checks dated; the ledger entry EMAIL-VERIFY-LINE names the next page and what would stop the series (pages that bring neither readers nor answers).",
    "status": "ready",
    "found_utc": "2026-12-24T21:54Z"
+  },
+  {
+   "id": "ACQ-1631",
+   "task": "WHAT A GUIDE ENDS WITH SHOULD FIT WHERE ITS READER IS. Read ops/research/conversion-path-2026-12-24.md first (a research read of 24 Dec on the owner's message of that day: 'Customer psychology and conversion analysis'). FACTS from it, checked against main: all 143 guides end in the same block (the six questions), whatever the reader's stage; 6 of the 49 guides on assisted living, memory care or touring link the page that compares Evanston's assisted living; the guides for a family in discharge week end in the six questions too. Two changes, both in the closing section that build-guides.py writes (give it a per-guide choice; the default stays exactly as it is): (A) DECISION-STAGE GUIDES (tour-assisted-living-holiday-week-evanston, licensed-assisted-living-evanston-idph-list, how-long-to-move-into-assisted-living-illinois, assisted-living-quote-checklist-illinois, assisted-living-move-in-specials-illinois, who-qualifies-for-assisted-living-illinois, memory-care-evanston, illinois-memory-care-assisted-living): the block offers the local page first, in words that say what is on it and nothing more ('Ready to compare places in Evanston? One page: the state's list of licensed communities, costs with their sources, six questions for every tour and a printable checklist. No sign-up.'; button to /assisted-living-evanston/), with the six questions as a text link below; and that page joins 'Related guides' on the assisted-living and memory-care guides that lack it. (B) CRISIS GUIDES (hospital-discharge-not-safe-to-go-home, medicare-fast-appeal-hospital-rehab-discharge, rehab-hospital-or-nursing-home-rehab-medicare): the block offers what a family with days needs: how to check an Evanston nursing home or rehabilitation unit on Medicare's Care Compare (/guides/nursing-homes-evanston/) and the public offices that answer in discharge week (/guides/evanston-who-to-call/); when the page of who to call at each hospital is live, it stands there too. WHAT THIS DOES NOT TOUCH: the tour form, the six questions and their result, tracking, the consent and privacy texts, any sentence about Westminster Place, the home page; no community is named in a block. WHOSE RULE: the owner's word of 16 Dec names the form and the assessment ('Do not redesign the form or assessment based on the current conversion data.'); it does not hold routing or wording on guides, and notes that read it as holding 'the tour path' were wider than his words (ops/research/lab-other-asks-2026-12-21.md, the project line of PJ05): say so there in one line each, change nothing else. (C) ALSO, NO NEW TRACKING: the scoreboard and the daily read show three totals the site already counts and nobody reads (clicks to the community's own site, results shown, direct tour-form views). NOT IN THIS TASK: the sentence on every guide that invites to the six questions (the research's item C) is put to the owner by the supervising session, because it is the assessment's own invitation.",
+   "workstream": "build",
+   "lane": "conversion",
+   "source": "supervisor",
+   "key": "closing-blocks-by-stage-20261224",
+   "priority": 1,
+   "evidence": "ops/research/conversion-path-2026-12-24.md, sections 1 to 4 (the live build read 24 Dec): 80 of 85 qualified visitors in 28 days never start the questions; local decision searches 324 impressions, 0 clicks; 26 of 36 search clicks landed on statewide guides; /assisted-living-evanston/ has 0 search clicks and 9 inbound guide links. The owner, 16 Dec (owner_decisions 2026-12-16T22:50Z), scoped in ops/operator/NEXT.md to 'the tour form or the six questions'.",
+   "expected_tour_acquisition_value": "A reader who already knows the level reaches the one page that carries the disclosed ask instead of being sent back to a quiz; a family in discharge week reaches places and telephones. Read by tour-form views in 28 days (the research's own bar: 11 or more would be visible against 6) and by requests to the linked pages in the totals.",
+   "executor": "worker (a pull request under the routine; the supervising session reads it as built and merges)",
+   "done_when": "A reader-verified pull request carries (A), (B) and the three totals, the default block unchanged on every other guide and every suite green; the two notes carry their one-line correction; the ledger has an entry for this play with its measure and what would undo it (git revert of the one commit).",
+   "status": "ready",
+   "found_utc": "2026-12-24T22:09Z"
+  },
+  {
+   "id": "ACQ-1632",
+   "task": "THE WORDS FAMILIES TYPE, IN THE TITLES OF PAGES THAT ALREADY STAND AT 4 TO 30. Read ops/research/audience-and-channels-2026-12-24.md, section 4, first (a research read of 24 Dec on the owner's message of that day: 'High-intent SEO opportunities'), and check each figure against the newest Search Console read in the records before using it. FACT from it: directories hold every head term and the guide stands at 53 to 91 there; a click in the next 60 days can come from pages that already stand between 4 and 30 and whose title does not carry the words of the search they are shown for. Candidates it names: the Skokie who-to-call page (about 11.5; shown for 'skokie senior services'; its title says 'Who to Call in Skokie'); the rides page (about 8.7; never says 'senior transportation'); adult day care (29.9) and respite (21.9), where a sourced cost figure belongs in the title and the first line; the four Illinois decision pages at 6.5 to 7.6 (what assisted living must provide, night staffing, come and go, medication help: 139 impressions, 1 click), where the question and the year belong in the title and the answer in the first 40 words. For each page: the search it is shown for and its numbers from the records; the present title, description and first line; the proposed ones (nothing a page does not support; no 'best', no promise, no year the page was not reviewed in); one change per page, so that the read 28 days later means something. Under the routine with its reader. Leave the home page, the tour form, the six questions and every page that names a community as they are.",
+   "workstream": "build",
+   "lane": "search",
+   "source": "supervisor",
+   "key": "titles-clickthrough-pass-20261224",
+   "priority": 1,
+   "evidence": "ops/research/audience-and-channels-2026-12-24.md section 4 (24 Dec). Search Console, 28 days to 23 Dec: 36 clicks on 5,607 impressions, average position 31.8; local decision searches near position 75 with no click. The owner, 31 Oct, priority 2 of the search phase: internal linking and titles and descriptions.",
+   "expected_tour_acquisition_value": "The research's estimate is 10 to 25 more clicks in 30 days from pages that already rank, several of them local (Skokie, rides, adult day, respite): the cheapest readers the site can win before the local pages are decided. Read page by page in Search Console at 28 days.",
+   "executor": "worker (a pull request under the routine; the supervising session reads it as built and merges)",
+   "done_when": "A reader-verified pull request carries the changed titles, descriptions and first lines with a table of before, after and each page's baseline (impressions, clicks, position, the search); the ledger has the play with its read date and what would undo it.",
+   "status": "ready",
+   "found_utc": "2026-12-24T22:09Z"
+  },
+  {
+   "id": "ACQ-1633",
+   "task": "THREE SMALL THINGS FROM THE RESEARCH OF 24 DEC (ops/research/audience-and-channels-2026-12-24.md, sections 3 and 5), each under the routine with its reader. (1) CAREGIVER GATHERINGS THAT ALREADY MEET: the live page on caregiver support groups in Evanston gets each standing gathering near Evanston with its host, place and next dates as the host's own page prints them (the research names one at the Evanston library with dates in January, March and May 2027, and one in Morton Grove): read each on the host's page today; then one check per host in the answered shape, dated for after the line is live. A date line is re-read each quarter or it comes off. (2) THE LINE 'send this to a brother or sister' (tag sib) stands on the assessment's result and six guides; a family rarely decides alone. Put it on every guide where a decision is shared (assisted living, memory care, paying, moving, the family-meeting guide), in the same words, with nothing collected and no new tracking; read by visits tagged sib at 28 days. (3) A CANDIDATE FOR THE PAGES BY NEED (task verify-supply-pages-by-need-20261224): who helps with a nursing-home Medicaid application in Cook County, free and paid; the research found only general pages for that search, four of the guide's Medicaid pages stand at 8.6 to 18.9, and each office it would name is a check. Rank it with the others; build it only if the evidence puts it among the first two.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "supervisor",
+   "key": "gatherings-sibling-line-20261224",
+   "priority": 2,
+   "evidence": "ops/research/audience-and-channels-2026-12-24.md (24 Dec): sections 3 (channels not in the ledger) and 5 (ranking: verified caregiver gatherings 5 to 10 visits; the sibling line 5 to 10 more deciders in 30 days; both ESTIMATES on untested assumptions). python3 -I ops/operator/verify_funnel.py: checks answered 46 in 100.",
+   "expected_tour_acquisition_value": "Gatherings put the guide's line in front of hosts who meet caregivers every month, in the email they answer; the sibling line brings the second decider to the same page; both cost one small pull request.",
+   "executor": "worker (pull requests under the routine)",
+   "done_when": "(1) and (2) are in reader-verified pull requests with the checks for (1) dated; (3) stands in the ranked list of the pages-by-need task with its evidence.",
+   "status": "ready",
+   "found_utc": "2026-12-24T22:09Z"
   }
  ],
  "completed": [
