@@ -43224,9 +43224,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaX5778zpeDRK667vo",
-   "utc": "2026-12-24T17:12Z",
+   "utc": "2026-12-24T17:13Z",
    "since_utc": "2026-12-24T17:12Z",
-   "stock_ready_start": 36
+   "stock_ready_start": 36,
+   "time_s": {
+    "planning": 69
+   },
+   "mark_utc": "2026-12-24T17:13:09Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
@@ -55047,9 +55051,9 @@
     "open_prs": [],
     "owner_open": 33,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-24T14:58Z",
-    "last_plan_result": "24 Dec 15:1xZ: first by 28-day lane_visitors (17). Map items of the lane (W1, L1, D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry) unchanged since the 12:17Z pass; post texts are stocked to 12 Jan (19 ready); no new reply or measured visit since the 08:43Z monitor. No candid…",
-    "last_plan_run": "cse_014eaiSdbgVnzRpvYkNLuMbq"
+    "last_planned_utc": "2026-12-24T17:13Z",
+    "last_plan_result": "24 Dec 17:2xZ: first by 28-day lane_visitors (17). Nothing new since the 14:58Z pass: no operator commit after 15:56Z, no new post read or map verdict; the posts are stocked to 5 Jan and the next reads are dated (ACQ-1073 27 Dec, ACQ-1402 11 Jan). No candidate with new evidence.",
+    "last_plan_run": "cse_014eaiSaX5778zpeDRK667vo"
    },
    {
     "id": "partnerships",
@@ -55063,9 +55067,9 @@
     "open_prs": [],
     "owner_open": 7,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-24T14:58Z",
-    "last_plan_result": "24 Dec 15:1xZ: second by lane_visitors (11). R1, R8, R12 wait on their reads; no new organisation reply or map verdict since 12:17Z (last recorded replies are the 23 Dec congregation answers, already answered). Nothing new passes the gate.",
-    "last_plan_run": "cse_014eaiSdbgVnzRpvYkNLuMbq"
+    "last_planned_utc": "2026-12-24T17:13Z",
+    "last_plan_result": "24 Dec 17:2xZ: second by lane_visitors (11). No new organisation reply recorded in ops/state.json since the 14:58Z pass (last operator commit 15:56Z); Township follow-up fu-1228t01 already ready for 28 Dec (ACQ-1598); ACQ-1401 waits for 1 Jan. No candidate with new evidence.",
+    "last_plan_run": "cse_014eaiSaX5778zpeDRK667vo"
    }
   ],
   "outcomes": [
@@ -55526,6 +55530,8 @@
    }
   ],
   "log": [
+   "2026-12-24T17:13Z partnerships +0: 24 Dec 17:2xZ: second by lane_visitors (11). No new organisation reply recorded in ops/state.json since the 14:58Z pass (last operator commit 15:56Z); Township…",
+   "2026-12-24T17:13Z distribution +0: 24 Dec 17:2xZ: first by 28-day lane_visitors (17). Nothing new since the 14:58Z pass: no operator commit after 15:56Z, no new post read or map verdict; the pos…",
    "2026-12-24T16:44Z demand +1: 24 Dec 17:1xZ: new evidence this session: 210 ILCS 9/90 read on ftp.ilga.gov and Part 295 scanned (no guarantor rule; designated representative only) closes th…",
    "2026-12-24T16:12Z search +1: 24 Dec 16:2xZ: the 23 Dec read again, page by query: 'idph complaint lookup' (13 imp, pos 20.6) lands on the complaint page, whose only link to the record-chec…",
    "2026-12-24T16:07Z build +1: 24 Dec 16:2xZ: new evidence this session: none of 16 who-to-call pages links the live transportation guide and Evanston's page has no rides section (grep of ma…",
@@ -55563,9 +55569,7 @@
    "2026-12-23T18:28Z search +0: 23 Dec 18:4xZ: no Search Console read newer than 19 Dec on file; the fire payload carries the 16 Dec read (older). Medicare/assisted-living queries already in …",
    "2026-12-23T17:28Z partnerships +0: 23 Dec 17:3xZ: second by outcome. Gmail read-only since 12:15Z: 4 organisation messages (2 auto-acknowledgements, 1 canned transit redirect that does not answe…",
    "2026-12-23T17:28Z distribution +0: 23 Dec 17:3xZ: first by 28-day lane_visitors (23). Since the 12:15Z pass no new evidence: no new post result on the scoreboard (monitor not due until 20:28Z), …",
-   "2026-12-23T15:38Z search +0: 23 Dec 15:4xZ: crawled all 146 sitemap URLs live: every page 200 at its own canonical with one h1; only findings are titles over 70 characters (the site-wide '…",
-   "2026-12-23T13:13Z build +0: 23 Dec 13:2xZ: build PRs #468 and #471 (Winnetka) wait for today's 14:00Z cut; ledger TOWN-PAGES next town (Northfield) is judged against the 23 Dec Search Con…",
-   "2026-12-23T13:13Z search +0: 23 Dec 13:2xZ: fire payload again carries the 16 Dec Search Console read (period to 13 Dec), superseded by the 19 Dec read on file; main is d35d50f (package of…"
+   "2026-12-23T15:38Z search +0: 23 Dec 15:4xZ: crawled all 146 sitemap URLs live: every page 200 at its own canonical with one h1; only findings are titles over 70 characters (the site-wide '…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
