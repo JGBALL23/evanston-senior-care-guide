@@ -613,6 +613,21 @@
    "done_when": "(1) and (2) are in reader-verified pull requests with the checks for (1) dated; (3) stands in the ranked list of the pages-by-need task with its evidence.",
    "status": "ready",
    "found_utc": "2026-12-24T22:09Z"
+  },
+  {
+   "id": "ACQ-1635",
+   "task": "Verify the corrections to for-organizations (PR #489, commits fce589c and 02e3a81)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:for-organizations:02e3a81",
+   "priority": 1,
+   "evidence": "ops/reviews/for-organizations.md, corrections applied fce589c and 02e3a81 on claude/for-organizations-page-20261224",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent started inside the session)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-24T22:15Z"
   }
  ],
  "completed": [
@@ -42676,6 +42691,31 @@
    },
    "lesson": "check-citations.sh writes .ilga-bundle.pem into the work tree while it runs; run the checks after committing, or exclude it, so it never enters a commit.",
    "done_utc": "2026-12-24T21:01Z"
+  },
+  {
+   "id": "ACQ-1634",
+   "task": "Review for-organizations under the review rules (PR #489, branch claude/for-organizations-page-20261224, commit 99b6d08)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:for-organizations",
+   "priority": 1,
+   "evidence": "Build commit 99b6d08 on claude/for-organizations-page-20261224 (PR #489), ACQ-1626, cse_014eaiSf3scpLm3ecZUYqzhj",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent started inside the session)",
+   "done_when": "packet at ops/reviews/for-organizations.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-24T22:15Z",
+   "result": "Independent reader (agent in this session) reviewed /for-organizations/ at 99b6d08 (PR #489): 12 quotations NOT FOUND (the guide's own family questions in quotation marks: no source), 5 scope defects (abuse line covers only adults living in the community; the move-out and rate checklists cover IDPH-licensed assisted living and shared housing, not Supportive Living or nursing homes), 3 recommended additions. Counts: quotations 12, claims 34, scope defects 5, corrections 17. Verdict: publish-ready after corrections. All corrections and additions applied in fce589c and 02e3a81; the check of the changed sentences is ACQ-1635.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/for-organizations.md"
+   },
+   "done_utc": "2026-12-24T22:15Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -42686,7 +42726,7 @@
   "picked": "none (play:EMAIL-VERIFY-LINE step; discover:markets empty)",
   "why": "Worked: verify-line pool (3) Evanston hospitals read, 0 genuine checks; lab markets, no uncovered group; stopped: no-worthwhile-work; resume: 25 Dec 00:43Z sweeps"
  },
- "last_verified_action": "ACQ-1624 done 2026-12-24T21:01Z: Publish batch PR #488 opened against main from claude/publish-batch-20261224-2 (cut from main dff9dff, not stacked on #384 held for line D): report-illinois-ho…",
+ "last_verified_action": "ACQ-1634 done 2026-12-24T22:15Z: Independent reader (agent in this session) reviewed /for-organizations/ at 99b6d08 (PR #489): 12 quotations NOT FOUND (the guide's own family questions in quot…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43773,9 +43813,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf3scpLm3ecZUYqzhj",
-   "utc": "2026-12-24T21:57Z",
+   "utc": "2026-12-24T22:15Z",
    "since_utc": "2026-12-24T21:57Z",
-   "stock_ready_start": 39
+   "stock_ready_start": 39,
+   "productive_min": 1,
+   "deliverables": [
+    "review_packet:ops/reviews/for-organizations.md"
+   ],
+   "time_s": {
+    "tasks": 1138
+   },
+   "mark_utc": "2026-12-24T22:15:58Z",
+   "current": {
+    "what": "ACQ-1635",
+    "since_utc": "2026-12-24T22:15Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
@@ -55556,9 +55608,10 @@
      482,
      483,
      486,
-     487
+     487,
+     489
     ],
-    "owner_open": 4,
+    "owner_open": 5,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T18:58Z",
     "last_plan_result": "Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry for licensed agencies: +1 build. Other non-local queries (advance directive, POA, Medicare and assisted living, look-back penalty, dental, …",
