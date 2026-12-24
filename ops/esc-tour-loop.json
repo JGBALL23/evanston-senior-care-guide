@@ -493,40 +493,6 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
-  },
-  {
-   "id": "ACQ-1600",
-   "task": "EVANSTON WHO-TO-CALL: ADD RIDES. The Evanston who-to-call page (live, reviewed 2026-12-15) has ten sections and none on getting a parent to the doctor or the shops; no town page links the live guide /guides/senior-transportation-evanston/ (built HTML of all 16 who-to-call pages on main dff9dff, grep 24 Dec). Add one short section 'Your parent has stopped driving' naming the four routes the transportation guide covers (Pace ADA paratransit via NITA certification, Medicaid rides through the plan or Transdev, Access Evanston taxi coupons or debit card, reduced and free fares), each sentence sourced to a page the transportation guide already cites, and a link to that guide. One review PR against main, reader-verified.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:evanston-who-to-call-rides",
-   "evidence": "main dff9dff, 24 Dec 2026: grep of _dist/guides/*-who-to-call/index.html: 0 of 16 link senior-transportation-evanston; evanston-who-to-call contains no 'ride'. RTA Transportation Guide Northwest Cook 2026 (read 24 Dec) lists Evanston's subsidized taxi and debit card programs. State agency's verify reply of 24 Dec (em-1223v01) confirmed the transportation guide's Medicaid passage.",
-   "expected_tour_acquisition_value": "The Evanston who-to-call page is the local page families and referral offices are sent to; rides to appointments are a first practical question when a parent stops driving, and a missing answer there is a missing next step. Routes visitors into a live guide that ends at the tour path.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "A review PR against main adds the rides section with sources and the link, all checks and quotecheck pass, and an independent reader verified the changed sentences; or the result says why not.",
-   "score": 6.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-24T16:07Z"
-  },
-  {
-   "id": "ACQ-1607",
-   "task": "Verify the correction to evanston-who-to-call (commit d98f24c on claude/evanston-who-to-call-rides, PR #483)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify-live:evanston-who-to-call:d98f24c",
-   "priority": 1,
-   "evidence": "commit d98f24c",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-24T16:19Z"
   }
  ],
  "completed": [
@@ -42085,6 +42051,52 @@
     "ref": "PR #482"
    },
    "done_utc": "2026-12-24T16:19Z"
+  },
+  {
+   "id": "ACQ-1607",
+   "task": "Verify the correction to evanston-who-to-call (commit d98f24c on claude/evanston-who-to-call-rides, PR #483)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:evanston-who-to-call:d98f24c",
+   "priority": 1,
+   "evidence": "commit d98f24c",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-24T16:19Z",
+   "result": "Reader check of d98f24c by a fresh agent: Corrections verified (4 claims, 0 defects; NITA's two pages 200). PR #483 is verified through its three commits (5c44f61, dbf002a, d98f24c).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/evanston-who-to-call.md"
+   },
+   "done_utc": "2026-12-24T16:21Z"
+  },
+  {
+   "id": "ACQ-1600",
+   "task": "EVANSTON WHO-TO-CALL: ADD RIDES. The Evanston who-to-call page (live, reviewed 2026-12-15) has ten sections and none on getting a parent to the doctor or the shops; no town page links the live guide /guides/senior-transportation-evanston/ (built HTML of all 16 who-to-call pages on main dff9dff, grep 24 Dec). Add one short section 'Your parent has stopped driving' naming the four routes the transportation guide covers (Pace ADA paratransit via NITA certification, Medicaid rides through the plan or Transdev, Access Evanston taxi coupons or debit card, reduced and free fares), each sentence sourced to a page the transportation guide already cites, and a link to that guide. One review PR against main, reader-verified.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:evanston-who-to-call-rides",
+   "evidence": "main dff9dff, 24 Dec 2026: grep of _dist/guides/*-who-to-call/index.html: 0 of 16 link senior-transportation-evanston; evanston-who-to-call contains no 'ride'. RTA Transportation Guide Northwest Cook 2026 (read 24 Dec) lists Evanston's subsidized taxi and debit card programs. State agency's verify reply of 24 Dec (em-1223v01) confirmed the transportation guide's Medicaid passage.",
+   "expected_tour_acquisition_value": "The Evanston who-to-call page is the local page families and referral offices are sent to; rides to appointments are a first practical question when a parent stops driving, and a missing answer there is a missing next step. Routes visitors into a live guide that ends at the tour path.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review PR against main adds the rides section with sources and the link, all checks and quotecheck pass, and an independent reader verified the changed sentences; or the result says why not.",
+   "score": 6.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-24T16:07Z",
+   "result": "PR #483: the Evanston who-to-call page gets a section 'Your parent has stopped driving' (Pace ADA paratransit with NITA certification; Medicaid rides through the plan or Transdev's provider list; Access Evanston's Subsidized Transportation Program, for residents 65+ or under 65 with a disability who meet income requirements, with the City's zip-code sentence; NITA free rides on fixed routes for Benefit Access enrollees and ADA certified riders, reduced fares for other riders 65+) and a link to the live transportation guide, which no town page linked before. Sources the transportation guide already cites; no figure; reviewed date kept. Checks: test.js 838/838, check-guides 11436/0, quotecheck 22/22. Three reader rounds (additions applied, one scope defect fixed); verified. Before-number: the transportation guide's visits from the Evanston page = 0 (no link existed).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #483"
+   },
+   "done_utc": "2026-12-24T16:21Z"
   }
  ],
  "blocked": [],
@@ -42095,7 +42107,7 @@
   "picked": "ACQ-1588 done, ACQ-1596 done",
   "why": "Worked: 4 congregation emails stocked; PR #481 (local next step, 9 page-one guides); PJ03/PJ06/PJ22 steps; lab look; stopped: no-worthwhile-work; resume: 16:35Z lens"
  },
- "last_verified_action": "ACQ-1597 done 2026-12-24T16:19Z: The prior-authorization step is on the transportation guide (new paragraph, answer box, reviewed 2026-12-24) and the dialysis guide, with one sentence and a li…",
+ "last_verified_action": "ACQ-1600 done 2026-12-24T16:21Z: PR #483: the Evanston who-to-call page gets a section 'Your parent has stopped driving' (Pace ADA paratransit with NITA certification; Medicaid rides through t…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43181,7 +43193,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaf26GXTnB7VsfGHoi",
-   "utc": "2026-12-24T16:20Z",
+   "utc": "2026-12-24T16:21Z",
    "since_utc": "2026-12-24T15:57Z",
    "stock_ready_start": 35,
    "deliverables": [
@@ -43194,14 +43206,17 @@
     "verification:PR #482; ops/reviews/live/senior-transportation-evanston.md, parent-on-dialysis-assisted-living-or-nursing…",
     "verification:ops/reviews/live/evanston-who-to-call.md",
     "pr:PR #482",
-    "lab:search-demand built pr:482, pr:483, pr:484"
+    "lab:search-demand built pr:482, pr:483, pr:484",
+    "verification:ops/reviews/live/evanston-who-to-call.md",
+    "pr:PR #483"
    ],
    "time_s": {
-    "tasks": 1095,
+    "tasks": 1185,
     "planning": 258,
-    "lab": 25
+    "lab": 25,
+    "lab: nothing found": 1
    },
-   "mark_utc": "2026-12-24T16:19:58Z",
+   "mark_utc": "2026-12-24T16:21:29Z",
    "productive_min": 8
   },
   "monitor": {
@@ -76335,10 +76350,10 @@
      "marker": null
     },
     "experiments": {
-     "last_utc": "2026-12-23T21:14Z",
-     "run": "cse_014eaiSc39dQwFXawj6dXa3F",
+     "last_utc": "2026-12-24T16:21Z",
+     "run": "cse_014eaiSaf26GXTnB7VsfGHoi",
      "project": null,
-     "result": "Lab look, 23 Dec 2026 (experiments lens), on the Search Console read of 23 Dec (period 23 Nov to 20 Dec, delivered in this session's launch payload) and a crawl of the live site today. Interim readings only, no read date has come: EASIER-LOCAL-SEARCHES (ACQ-1399): 'caregiver support evanston' 10 impressions at position 22.9 (baseline 22 on 19 Dec), /guides/evanston-respite-care/ 37 impressions at 21.9, no click; the support-groups page and its links (PR #478) are too new to show; read stays 16 Jan 2027. WHO-HELPS-CHOOSE: no adviser query in the read; read after 4 Jan. Medicare assisted-living…",
+     "result": "Lens experiments, 24 Dec 2026: read every row of ops/experiments.md for a read date that has come. Only X10 (one follow-up to resource-page offices) was due today: 4 follow-ups sent of 9 planned, 2 answers from a person, 0 placements among them (placement_watch.py today: 16 pages, 2 placements, both outside this test), 0 tagged visits. Verdict written in the row: answer rule met, placement rule not; method kept under EMAIL-VERIFY-LINE; no more of this test (pool used). The rest wait for their dates: X04 about 30 Dec, X03 31 Dec, X06 4 Jan, X13 28 days after live, X07 by 28 Feb. Nothing to bui…",
      "marker": null
     },
     "local-seo": {
@@ -76392,6 +76407,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-24T16:21Z",
+     "run": "cse_014eaiSaf26GXTnB7VsfGHoi",
+     "lens": "experiments",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens experiments, 24 Dec 2026: read every row of ops/experiments.md for a read date that has come. Only X10 (one follow-up to resource-page offices) was due today: 4 follow-ups sent of 9 planned, 2 answers from a person, 0 placements among them (placement_watch.py today: 16 pages, 2 placements, both outside this test), 0 tagged visits. Verdict written in the row: answer rule met, placement rule not; method kept under EMAIL-VERIFY-LINE; no more of this test (pool used). The rest wait for their dates: X04 about 30 Dec, X03 31 Dec, X06 4 Jan, X13 28 days after live, X07 by 28 Feb. Nothing to build from this read."
+    },
     {
      "utc": "2026-12-24T16:19Z",
      "run": "cse_014eaiSaf26GXTnB7VsfGHoi",
@@ -77137,18 +77164,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Assumptions lens, 21 Dec 2026 (cse_014eaiSejoC5dW5k7YhrWcFY). Assumption taken: the pages that already earn search clicks hand the reader on to the tour path (if false, every search gain is wasted and conversion work on guides would come first). What would show it false: a click-earning page with no route to the assessment, checklist or tour form. Looked today at the live pages of the four guides with clicks in the 16 Nov-13 Dec read (illinois-benefit-access-program 5 clicks, illinois-medicaid-estate-recovery 2, illinois-nursing-home-preadmission-screening 1, illinois-care-facility-complaint 1): each carries 6 to 10 links into the path (assessment with its g- tag, tour questions; estate-recovery and complaint also the checklist PDF and the tour form). Decision: KEEP. Nothing changes in the work; the open question stays audience fit (benefit-access readers are mostly not at a care decision), already in lab-calendar-bap-2026-12-18.md and F85. No project, no task."
-    },
-    {
-     "utc": "2026-12-21T21:30Z",
-     "run": "cse_014eaiSev745yVHUQD6g9ZXt",
-     "lens": "open-field",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 2,
-     "quick": true,
-     "result": "Lab look 21 Dec 2026 21:3xZ, lens open-field (cse_014eaiSev745yVHUQD6g9ZXt). Question taken from ledger TOUR-ASK 'unexplored': what else a family could ask for besides a tour. Read today: eldercare.acl.gov, ageoptions.org/contact (both re-read by this session), ilaging.illinois.gov i-a, nssc.org counselling, acl.gov toolkit, aplaceformom.com (home and its 2025 survey), carescout.com. Finding: every service offers 'talk to a person' first (call/text/chat/email), commercial ones add quiz/cost tool; none asks for a tour first. Candidates: (a) a question ask: changes what the site collects, so not mine to propose; (b) a pointer to the free public lines beside the tour ask: held by the owner's 16 Dec word until 25 genuine tour-form views; (c) cost tool: exists already. Verdict: empty sprint; evidence filed in ops/research/lab-other-asks-2026-12-21.md and ledger TOUR-ASK for the 25-view review."
     }
    ],
    "lenses": [
@@ -77299,9 +77314,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
+    "empty_streak": 1,
     "empty_minutes": 0,
-    "last_utc": "2026-12-24T16:19Z",
+    "last_utc": "2026-12-24T16:21Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
