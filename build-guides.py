@@ -172,6 +172,16 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    "dph_complaints": ('Illinois Department of Public Health \u2014 File a Health Care Complaint',
+                       'https://dph.illinois.gov/topics-services/health-care-regulation/complaints.html'),
+    "dph_complaint_form": ('Illinois Department of Public Health \u2014 Health Care Facilities Complaint Form (PDF)',
+                           'https://dph.illinois.gov/content/dam/soi/en/web/idph/forms/topics-services/health-care-regulation/complaints/healthcarefacilitycomplaintform20210625.pdf'),
+    "dph_placement": ('Illinois Department of Public Health \u2014 Home Services/Home Nursing Placement',
+                      'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/home-services-nursing-placement.html'),
+    "dph_home_health": ('Illinois Department of Public Health \u2014 Home Health Agencies',
+                        'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/home-health.html'),
+    "medicare_complaints": ('Medicare.gov \u2014 Filing a complaint',
+                            'https://www.medicare.gov/providers-services/claims-appeals-complaints/complaints'),
     "win_police": ('Village of Winnetka \u2014 Police Department',
                    'https://www.villageofwinnetka.org/198/Police'),
     "win_faq": ('Village of Winnetka \u2014 Frequently Asked Questions (Police and Fire)',
@@ -30755,6 +30765,177 @@ GUIDES = [
             ]),
         ],
     },
+
+    {
+        "slug": "report-illinois-home-care-agency",
+        "bridge": ("Knowing where to report a home care agency is a different "
+                   "question from knowing whether care at home is still the right "
+                   "level of care for your parent."),
+        "reviewed": "2026-12-24",
+        "title": "How to Report an Illinois Home Care Agency: IDPH, Ombudsman or APS",
+        "h1": "How do you report a home care agency in Illinois?",
+        "desc": ("How to report a licensed home care agency to IDPH in Illinois, "
+                 "and when the Home Care Ombudsman or Adult Protective Services is "
+                 "the right line instead."),
+        "intent": "how-to / safety",
+        "answer": ("<strong>A complaint about a licensed home care agency goes to the "
+                   "Illinois Department of Public Health (IDPH).</strong> Its Central "
+                   "Complaint Registry hotline is <strong>800-252-4343</strong>, and a "
+                   "complaint can also be made online, by mail, by fax or by email. "
+                   "IDPH says complaints may be filed by patients, family members, "
+                   "caregivers, staff or advocacy groups, and that &ldquo;Complaints "
+                   "may be filed anonymously.&rdquo; Suspected abuse, neglect or "
+                   "exploitation of an older person at home is a separate report, to "
+                   "the Department on Aging&rsquo;s Adult Protective Services hotline, "
+                   "<strong>1-866-800-1409</strong>."),
+        "sources": srcs("dph_complaints", "dph_complaint_form", "dph_home_services",
+                        "dph_home_health", "dph_placement", "dph_home_services_faq", "medicare_complaints",
+                        "idoa_hco", "idoa_aps_program"),
+        "body": [
+            ("Which kind of agency it is", [
+                "<p>IDPH licenses three kinds of home care agency, plus placement "
+                "agencies, and families often do not know which one is in the house. "
+                "A <strong>home "
+                "services</strong> agency sends help with daily living: IDPH lists "
+                "assistance with activities of daily living, housekeeping, personal "
+                "laundry and companionship, and says plainly that &ldquo;Home "
+                "services are not medical.&rdquo; A <strong>home health</strong> "
+                "agency, in IDPH&rsquo;s description, provides skilled nursing "
+                "services and at least one other home health service, under a plan "
+                "of treatment prescribed by a physician, podiatrist or health care "
+                "professional. <strong>Home nursing</strong> agencies are the third "
+                "kind, licensed under the same Illinois act. If you are not sure "
+                "which license your parent&rsquo;s agency holds, ask it; IDPH&rsquo;s "
+                "pages for home health and home services agencies each link to a "
+                "directory of licensed agencies. A <strong>placement</strong> agency "
+                "is different again: IDPH describes a home services placement agency "
+                "as one that places workers who provide home services as employees of "
+                "the client, and it licenses home nursing placement agencies too.</p>",
+                "<p>The answer matters less than families fear. IDPH&rsquo;s pages "
+                "for home services, home health and placement agencies all send "
+                "anyone with a complaint to the same complaint section of its "
+                "website.</p>",
+            ]),
+            ("How to file with IDPH", [
+                "<p>IDPH&rsquo;s complaint page lists five ways to file:</p>"
+                "<ul>"
+                "<li><strong>Phone:</strong> the Central Complaint Registry "
+                "hotline, 800-252-4343, Monday to Friday, 8:30 a.m. to 4:30 p.m. "
+                "(TTY 800-547-0466). IDPH&rsquo;s current complaint form lists the "
+                "same number as available 24 hours a day, 7 days a week.</li>"
+                "<li><strong>Online:</strong> through the OHCR Portal, by "
+                "selecting File a Complaint.</li>"
+                "<li><strong>Mail:</strong> the Health Care Facilities Complaint "
+                "Form, to the Office of Health Care Regulation, Central Complaint "
+                "Registry, 525 W. Jefferson St., Ground Floor, Springfield, IL "
+                "62761-0001.</li>"
+                "<li><strong>Fax:</strong> the same form, to 217-524-8885.</li>"
+                "<li><strong>Email:</strong> the same form, to "
+                "DPH.CCR@illinois.gov.</li>"
+                "</ul>",
+                "<p>The form itself says that forms sent after 4:30 p.m. are not "
+                "seen until the next business day, and that if a person&rsquo;s "
+                "immediate health or safety is at risk you should call 800-252-4343 "
+                "to speak with an IDPH representative. If your parent is in "
+                "immediate danger, call 911 first.</p>",
+            ]),
+            ("What to have ready", [
+                "<p>IDPH says it needs to know &ldquo;the who, what, when, where "
+                "and how.&rdquo; For a home care agency that means: your "
+                "parent&rsquo;s name, the agency&rsquo;s name and city, the "
+                "caregivers involved, what happened and when, how your parent was "
+                "harmed or could have been harmed, and how the agency responded "
+                "when you raised it. Write down dates of missed visits and keep "
+                "copies of any care plan or schedule the agency gave you.</p>",
+                "<p>On your own name, IDPH states: &ldquo;The identity of the "
+                "complainant is not disclosed to the facility by the "
+                "Department.&rdquo; You may give a name, address and phone number, "
+                "and IDPH says that information is required if you want written "
+                "notice that the complaint was received and of the outcome of the "
+                "investigation. The form adds that without an address the complaint "
+                "is filed as anonymous and no response will be available.</p>",
+            ]),
+            ("What happens next", [
+                "<p>IDPH says all complaints are logged and reviewed, and that "
+                "&ldquo;Complaints are investigated on a priority basis.&rdquo; "
+                "In its words, &ldquo;Depending on the nature, scope, and severity "
+                "of the complaint allegations, the investigation may take from a "
+                "few days or weeks, to several months.&rdquo; The form asks you to "
+                "allow up to 120 days for the written response.</p>",
+                "<p>To check on a complaint about a home care agency, IDPH gives "
+                "its Division of Health Care Facilities and Programs, 217-782-7412, "
+                "for complaints that are not about long-term care; it notes this is "
+                "not a toll-free call. Have the agency&rsquo;s name and location, "
+                "and your complaint number if you were given one.</p>",
+            ]),
+            ("If Medicare pays for the home health care", [
+                "<p>For a home health agency, Medicare.gov&rsquo;s complaint page "
+                "starts one step earlier: &ldquo;Call the home health agency and "
+                "ask to speak to the administrator.&rdquo; If that does not resolve "
+                "it, the page says to call your state home health hotline, and "
+                "that the agency should give you that number when services start. "
+                "In Illinois, IDPH&rsquo;s complaint page lists home health agencies "
+                "among the providers its Central Complaint Registry covers, at "
+                "800-252-4343. "
+                "For a problem with the quality of care itself from a Medicare "
+                "provider, such as a drug error, the same page names the "
+                "Beneficiary and Family Centered Care Quality Improvement "
+                "Organization (BFCC-QIO), run for Medicare by Commence Health or "
+                "Acentra depending on the state, and says 1-800-MEDICARE "
+                "(1-800-633-4227) can give you the contact for your State Survey "
+                "Agency. If your parent is in a Medicare health or drug plan and the "
+                "problem is with the plan itself, the same page says to use the "
+                "Medicare Complaint Form or follow the instructions in the "
+                "plan&rsquo;s membership materials. What Medicare covers at home is "
+                "in <a href=\"/guides/medicare-home-health-care/\">Does Medicare "
+                "pay for home health care?</a></p>",
+            ]),
+            ("When a different line is the right one", [
+                "<p><strong>Abuse, neglect or exploitation.</strong> The Illinois "
+                "Department on Aging runs a statewide, 24-hour Adult Protective "
+                "Services hotline, 1-866-800-1409 (Illinois Relay 711), for "
+                "suspected abuse, neglect, exploitation and self-neglect of an "
+                "older person living in the community. IDPH&rsquo;s own licensing "
+                "pages point agencies to the same hotline for abuse, neglect and "
+                "financial exploitation. See "
+                "<a href=\"/guides/illinois-elder-abuse-reporting/\">what to do "
+                "about suspected elder abuse at home</a>.</p>",
+                "<p><strong>Care arranged through a Medicaid waiver or a dual "
+                "eligible plan.</strong> The Department on Aging&rsquo;s Home Care "
+                "Ombudsman Program helps people whose in-home services come through "
+                "a Dual Eligible Special Needs Plan or certain Home and Community "
+                "Based Services waivers, including with a grievance against an "
+                "in-home service provider. Call the Senior HelpLine, "
+                "1-800-252-8966, press 4 and ask for a Home Care Ombudsman; more in "
+                "<a href=\"/guides/illinois-home-care-ombudsman-program/\">what to "
+                "do when in-home care isn&rsquo;t working</a>.</p>",
+                "<p><strong>A caregiver you hired yourself.</strong> A person hired "
+                "directly is not an agency, so the agency route does not fit, though "
+                "if a licensed placement agency found the caregiver, that agency can "
+                "be reported to IDPH in the same way; "
+                "<a href=\"/guides/illinois-home-caregiver-background-check/\">is "
+                "it safe to hire a caregiver directly?</a> covers the checks "
+                "Illinois tells families to make.</p>",
+                "<p><strong>An assisted living or nursing home.</strong> That is a "
+                "facility complaint, covered in "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to "
+                "report a problem at an Illinois care facility</a>.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>A complaint can fix a missed visit or a careless caregiver. It "
+                "cannot tell you whether your parent now needs more help than an "
+                "agency visit can give. "
+                "<a href=\"/guides/home-care-or-assisted-living-illinois/\">Home "
+                "care or assisted living?</a> sets out how families weigh that, and "
+                "the free <a href=\"/\">six-question assessment</a> on this site "
+                "asks for no name, no email and no phone number, and keeps your "
+                "answers on your device.</p>",
+                "<p>This page names no agency and recommends none. It is general "
+                "information, not legal advice.</p>",
+            ]),
+        ],
+    },
+
 ]
 
 
@@ -31135,6 +31316,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # Report an Illinois home care agency (ESCG worker ACQ-1613, 24 Dec 2026).
+    "report-illinois-home-care-agency": [
+        "illinois-care-facility-complaint",
+        "illinois-home-care-ombudsman-program",
+        "illinois-home-caregiver-background-check"],
     # Parent on dialysis (ESCG worker ACQ-1589, 24 Dec 2026).
     "parent-on-dialysis-assisted-living-or-nursing-home-illinois": [
         "does-medicare-pay-for-senior-care",
@@ -31359,10 +31545,12 @@ RELATED = {
         "illinois-medicaid-pending-nursing-home"],
     # 13 Dec 2026 (ESCG worker ACQ-939): the LGBTQ parent guide replaces
     # illinois-elder-abuse-reporting here (it keeps five other inbound links).
+    # 24 Dec 2026 (ESCG worker ACQ-1624): names the home care agency
+    # reporting guide in place of resident rights (which keeps 7 inbound).
     "illinois-care-facility-complaint": [
         "illinois-who-to-call",
         "lgbtq-parent-assisted-living-illinois",
-        "illinois-nursing-home-resident-rights"],
+        "report-illinois-home-care-agency"],
     # 12 Dec 2026 (ESCG worker ACQ-898): the prepaid funeral guide replaces
     # illinois-medicaid-long-term-care here (it keeps five other inbound links).
     "illinois-medicaid-estate-recovery": [
@@ -31425,8 +31613,10 @@ RELATED = {
         "illinois-care-facility-complaint",
         "illinois-nursing-home-resident-rights",
         "illinois-assisted-living-involuntary-move-out"],
+    # 24 Dec 2026 (ESCG worker ACQ-1624): names the home care agency
+    # reporting guide in place of the elder-abuse guide (which keeps 16 inbound).
     "illinois-home-care-ombudsman-program": [
-        "illinois-elder-abuse-reporting",
+        "report-illinois-home-care-agency",
         "evanston-who-to-call",
         "medicare-home-health-care"],
     "illinois-advance-directive-power-of-attorney": [
@@ -32511,6 +32701,12 @@ def category_count(cat):
 
 
 CARDS = {
+    "report-illinois-home-care-agency": (
+        "Staying at home",
+        "How do you report a home care agency in Illinois?",
+        "The state complaint line for licensed home health, home services "
+        "and home nursing agencies, what to have ready, and when the Home "
+        "Care Ombudsman or Adult Protective Services is the right call."),
     "parent-on-dialysis-assisted-living-or-nursing-home-illinois": (
         "Medicare",
         "Parent on dialysis: assisted living or nursing home?",
