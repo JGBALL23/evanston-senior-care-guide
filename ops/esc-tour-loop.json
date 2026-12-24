@@ -41767,10 +41767,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-24T03:28Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup||gsc read 2026-12-23T18:56Z",
-  "picked": "none",
-  "why": "Worked: planned distribution and partnerships, +0 (no new evidence); stopped: no-worthwhile-work (window closes 04:00Z); resume: window opens 12:00Z"
+  "utc": "2026-12-24T04:01Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "none (monitor pass only)",
+  "why": "Worked: night-watch monitor (site 4/4 ok, 0 tour requests, 1 new org reply, no merges); stopped: time (operating window closed 04:00Z); resume: window opens 2026-12-24T12:00Z"
  },
  "last_verified_action": "ACQ-1593 done 2026-12-24T03:04Z: Opened review PR #479 'Publish batch: 1 guide (parent on dialysis)' from claude/publish-batch-20261224-1, cut from main (not stacked on #384, which is held for…",
  "last_stop": {
@@ -42857,19 +42857,102 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScTpx1WiiF2uuph1xP",
-   "utc": "2026-12-24T03:59Z",
-   "since_utc": "2026-12-24T03:57Z",
-   "stock_ready_start": 33,
-   "time_s": {
-    "monitor": 122
-   },
-   "mark_utc": "2026-12-24T03:59:02Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-24T03:59Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScTpx1WiiF2uuph1xP",
+    "start_utc": "2026-12-24T03:57Z",
+    "end_utc": "2026-12-24T04:01Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "monitor": 2,
+     "close": 2
+    },
+    "helper": {
+     "calls": 13,
+     "chars": 72641,
+     "status_calls": 4,
+     "status_chars": 51720,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 1
+    },
+    "refused_by": {
+     "close: TIME IS NOT UP this session has": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "monitor",
+      "outreach"
+     ],
+     "annex_chars": 13494
+    },
+    "outcome": "Worked: night-watch monitor (site 4/4 ok, 0 tour requests, 1 new org reply, no merges); stopped: time (operating window closed 04:00Z); resume: window opens 2026-12-24T12:00Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none (monitor pass only)",
+    "next": "no",
+    "wake_minutes": 268,
+    "next_due_utc": "2026-12-24T08:15Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.4,
+    "budget_used_hours_7d": 13.7,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "time",
+    "class": "monitor-only",
+    "stop": null,
+    "considered": "monitor due: done (site, Netlify totals, both mailboxes, PRs, live.json, GSC payload already recorded). Reply help: the 3 new messages need no answer (a decline and two thanks). Stock batch: outreach annex read, not started; the operating window closed at 04:00Z and status then showed stock not due and work_now false. Plays EMAIL-VERIFY-LINE, TOWN-PAGES, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE, HOME-CARE-STATE-LIST: next steps are dated (operator sends 28 Dec, GSC reads after 27 Dec and 4 Jan, IDPH re-read 1 Jan). Control row flag: Procedure field length 37034 vs verified core 36807, for the supervising session.",
+    "resume_when": "night watch 2026-12-24T08:59Z; operating window opens 2026-12-24T12:00Z (stock for 24 Dec short; package cut 14:00Z)",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": "the usage reserve is in its last quarter (kept for monitoring, the daily package and ready tasks)"
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 33,
+     "ready_end": 33,
+     "target": 384,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": false
+   },
    {
     "run": "cse_014eaiSau7RGAVzLDCu5ZRUP",
     "start_utc": "2026-12-24T03:27Z",
@@ -54001,158 +54084,19 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdkDx5Ha7xjL7bPrH4",
-    "start_utc": "2026-12-21T15:27Z",
-    "end_utc": "2026-12-21T15:36Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "time_by_kind": {
-     "tasks": 8,
-     "lab": 1,
-     "close": 1
-    },
-    "helper": {
-     "calls": 57,
-     "chars": 168388,
-     "status_calls": 5,
-     "status_chars": 101875,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 1
-    },
-    "refused_by": {
-     "close: THE STOP STANDARD owner 18 Dec 2026": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "outreach"
-     ],
-     "annex_chars": 22273
-    },
-    "outcome": "Worked: PRs #450 (derived footnote-exception list) and #451 (checklist contact duties), 19 adviser offers prepared; stopped: no-worthwhile-work; resume: 16:11Z operations lens",
-    "done": 3,
-    "changed": 6,
-    "tasks": "ACQ-1390 done (PR #450); ACQ-1458 done (PR #451); ACQ-1481 dropped; ACQ-1402 waiting_on_data (19 offers nfa-0101..0119)",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-21T16:11Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 1.7,
-    "budget_used_hours_7d": 16.7,
-    "productive_min": 6,
-    "deliverables": [
-     "pr:450",
-     "lab:partners built task:ACQ-1402",
-     "verdict:ACQ-1481",
-     "pr:451"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "class": "productive-then-exhausted",
-    "stop": {
-     "reconsidered": "By the numbers the constraint is reach, not output: Search Console (read 16 and 19 Dec) gives about 1 click a day; local Evanston queries (assisted living, memory and dementia care Evanston IL) sit at positions 55 to 90 while national Medicare queries bring the impressions; placements are 2 of 16 watched pages (placement_watch.py run today, unchanged); every outreach class in stock is marked used up, verify-our-line since today. Approaches weighed this session: advisers who meet many families (built: 19 in-thread offers of the 1 January page, ACQ-1402); build-pipeline throughput (PR #450 derives one shared list; deriving the publishers' sentence dropped on evidence, ACQ-1481); the three unt…",
-     "open": {
-      "operator stock": {
-       "basis": "low-value",
-       "why": "The first short day is Thu 24 Dec (Christmas Eve), then the holiday week; 22 and 23 Dec are full (50 each), 19 adviser offers are queued for 29 Dec-8 Jan, and every class in stock is marked used up (no reply from a pers…"
-      },
-      "project discovery": {
-       "basis": "external-event",
-       "why": "Partners lens done this session (built ACQ-1402). The experiments lens reads running experiments whose data comes later: PJ15 holiday follow-ups on 5 Jan, NOTE-FOR-ADVISERS after the 29 Dec-8 Jan sends, EASIER-LOCAL-SEA…"
-      },
-      "planning": {
-       "basis": "external-event",
-       "why": "plan.due is false (pipeline at its low-water mark with 16 tasks waiting on data); the search lane's input is the Search Console read, newest 19 Dec, already planned from, next read due 23 Dec; the sweep angles freshness…"
-      },
-      "backlog discovery": {
-       "basis": "external-event",
-       "why": "The fallback's quality avenue ran at 14:59Z today (top landing pages, 0 added) and the channels avenue's pool is the used-up classes above; the needs avenue's next evidence is the 23 Dec Search Console read. Nothing new…"
-      }
-     }
-    },
-    "considered": "rechecks ACQ-1390/1402 ready, ACQ-1458 live after deploy; event waits ACQ-848, ACQ-1009, ACQ-1435 still on Joseph/supervisor; owner_decisions all applied; lab lens partners (placement_watch 2/16, built ACQ-1402 offers); technical lane ACQ-1481 dropped; stock skipped: holiday week, classes used up; monitor not due (08:57Z)",
-    "resume_when": "16:11Z project discovery (operations lens), 17:13Z sweeps freshness and competitor-gaps, the 23 Dec Search Console read, replies to the adviser offers",
-    "sweep_due_left": [],
-    "sessions_24h": 25,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-21T15:36Z",
-      "run": "cse_014eaiSdkDx5Ha7xjL7bPrH4",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "partners",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "experiments"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 106,
-     "ready_end": 125,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "task:ACQ-1402"
-     ]
-    },
-    "next_work": [
-     "operator stock: short by 44 (first day to fill: 2026-12-24)",
-     "project discovery: lens experiments",
-     "planning: build, publish, demand, search",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-24T03:28Z",
-   "eligible_now": 4,
+   "written_utc": "2026-12-24T04:01Z",
+   "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-24T04:00Z",
-     "what": "night watch: monitoring pass"
-    },
-    {
-     "utc": "2026-12-24T08:15Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-12-24T08:15Z",
      "what": "sweep angle operator-next"
+    },
+    {
+     "utc": "2026-12-24T08:59Z",
+     "what": "night watch: monitoring pass"
     },
     {
      "utc": "2026-12-24T12:00Z",
@@ -54165,6 +54109,10 @@
     {
      "utc": "2026-12-24T13:17Z",
      "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-24T14:00Z",
+     "what": "project step"
     }
    ]
   },
@@ -82241,5 +82189,5 @@
   "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026.",
   "revised_note_1222": "The time split (about 80, 15 and 5 per cent; written on 26 Nov 2026 as an owner rule of 17 Nov, a sentence found in no record of his words) was retired entirely by the owner on 22 Dec 2026, 15:34 Chicago: \"Retire the 80/15/5 allocation entirely. Dynamically allocate effort according to the highest-impact business constraint.\" The plan holds no share of time, percentage or fixed order of kinds of work; strategy/constraint says what holds the business back and work is ranked against it. Set by the supervising session on his word."
  },
- "next_discovery": "Next: night watch 04:00Z; window opens 12:00Z with operator stock for 28 Dec, the partners lab lens and backlog discovery all open; the 14:00Z cut should carry PR #479 (dialysis guide). Waiting on Joseph: lines A, C, D, F and the way of earning (private board), ACQ-1009, ACQ-1435."
+ "next_discovery": "Night watch at 08:59Z; window opens 12:00Z: operator stock for 24 Dec is short (5 dated), package cut 14:00Z, sweep operator-next 08:15Z. Waiting on Joseph: package lines A, C, D, F, G and ACQ-1009, ACQ-1435."
 }
