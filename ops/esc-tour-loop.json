@@ -43346,9 +43346,10 @@
    "time_s": {
     "planning": 69,
     "stock": 562,
-    "tasks": 509
+    "tasks": 509,
+    "lab": 23
    },
-   "mark_utc": "2026-12-24T17:31:00Z",
+   "mark_utc": "2026-12-24T17:31:23Z",
    "stock_ready_last": 38,
    "productive_min": 6,
    "deliverables": [
@@ -43357,7 +43358,8 @@
     "verification:ops/reviews/live/parent-hoarding-unsafe-home-illinois.md",
     "pr:485",
     "stock:verify-our-line follow-up +1 (ready 38 of 207)",
-    "audit:ops/tools/phones_vs_sources.py"
+    "audit:ops/tools/phones_vs_sources.py",
+    "lab:operations built pr:485, task:ACQ-1612"
    ]
   },
   "monitor": {
@@ -76592,10 +76594,10 @@
      "marker": null
     },
     "operations": {
-     "last_utc": "2026-12-24T16:46Z",
-     "run": "cse_014eaiSdvLALJnzDzPdjth9g",
+     "last_utc": "2026-12-24T17:31Z",
+     "run": "cse_014eaiSaX5778zpeDRK667vo",
      "project": null,
-     "result": "Lens operations, 24 Dec. Judging the last change: planner/improve/log's newest entry (22 Dec, question-no-link read) was a read, not a change to keep or undo; nothing of the last day to reverse. The cost found in this session: reading the Illinois statute for a demand topic took six failed calls (WebFetch 403 on www.ilga.gov, curl exit 60 without the Sectigo intermediate, JCAR pages answering Access Denied, guessed section names 404) before using what ops/research/ilga-reading-route-2026-12-01.md already says. The knowledge existed but no tool or method line carried it. Built ops/tools/ilga.s…",
+     "result": "Question of my own, in place of the offered lens local-seo (whose evidence, the Search Console read of 23 Dec, was already planned by SC3 and three passes today; the next read is due 30 Dec): do the lines that send a family to a named service still hold today, and which of the organisations we named are owed the one follow-up? Looked: (1) EMAIL-VERIFY-LINE pool (2), never counted before: 165 single-email organisations unanswered; about 9 named on a live page; 2 follow-ups written (fu-1228c01 CJE SeniorLife, fu-1229m01 Metropolitan Family Services after #485). (2) That check found a wrong line…",
      "marker": null
     },
     "model": {
@@ -76607,6 +76609,21 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-24T17:31Z",
+     "run": "cse_014eaiSaX5778zpeDRK667vo",
+     "lens": "operations",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:485",
+      "task:ACQ-1612"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "Question of my own, in place of the offered lens local-seo (whose evidence, the Search Console read of 23 Dec, was already planned by SC3 and three passes today; the next read is due 30 Dec): do the lines that send a family to a named service still hold today, and which of the organisations we named are owed the one follow-up? Looked: (1) EMAIL-VERIFY-LINE pool (2), never counted before: 165 single-email organisations unanswered; about 9 named on a live page; 2 follow-ups written (fu-1228c01 CJE SeniorLife, fu-1229m01 Metropolitan Family Services after #485). (2) That check found a wrong line: the hoarding guide's Evanston APS hours (8:30 vs the provider's own 9 am) and a missing age scope; corrected from the provider's page, reader-verified twice, PR #485. (3) Generalised as a tool: ops/tools/phones_vs_sources.py, 464 numbers on 143 live guides against their own sources: 451 hold, 11 sit on walled sites (Niles Township, Des Plaines, the HFS app), 0 new defects. Strategy moved: EMAIL-VERIFY-LINE's ceiling is now a number (pool 2 is about 9, grows only with new live pages naming organisations); the play's next step is tied to each package that names an organisation."
+    },
     {
      "utc": "2026-12-24T16:46Z",
      "run": "cse_014eaiSdvLALJnzDzPdjth9g",
@@ -77354,18 +77371,6 @@
      "minutes": 0,
      "quick": false,
      "result": "{\"lens\":\"experiments\",\"question\":\"Has the condition ACQ-1401 (HOME-CARE-STATE-LIST) waits for arrived: IDPH's flyer under P.A. 104-0666, or a current official list of licensed home services agencies?\",\"read\":[\"IDPH Home Services Agencies page (22 Dec)\",\"IDPH Home Services FAQ (22 Dec)\",\"data.illinois.gov 9miz-pbzm metadata and rows (22 Dec)\"],\"result\":\"No flyer published. The IDPH-linked directory was refreshed 16 Nov 2026 (not Oct 2024 as noted 19 Dec): 1,244 rows, 291 with a lapsed expiry date; 159 agencies in Evanston and 15 nearby towns, 129 unexpired. The list is usable only with a verify-with-IDPH caveat; the experiment still waits for the flyer. Report: ops/research/home-care-directory-freshness-2026-12-22.md\",\"project\":\"none\"}"
-    },
-    {
-     "utc": "2026-12-22T02:17Z",
-     "run": "cse_014eaiSdyomkk4eLDpC7goAX",
-     "lens": "local-seo",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lab look, lens local-seo, 22 Dec 2026 (cse_014eaiSdyomkk4eLDpC7goAX). Read today through a research sub-agent (web search results; DuckDuckGo blocked by a bot check, Bing returned off-topic results): first results for three local queries with impressions for this site. (1) 'caregiver support evanston': home-care franchises (thekey, Visiting Angels, Home Instead, Right at Home, a local agency), plus three nonprofit/government pages: Unitarian Church of Evanston's caregiver support group (no outside resource list), the City of Evanston's Dementia Friendly Evanston Resources page (a long list of outside links), North Shore Senior Center's caregiver page (no links list); findhelp.org. (2) 'dementia senior care advisor evanston il': care.com, home-care franchises, A Place for Mom, memorycarefacilities.net; no nonprofit page. (3) 'assisted living evanston il': ten commercial directories (Seniorly, seniorliving.org, CareScout, US News, Yelp, A Place for Mom, seniorguidance, familyassets, Mirador); no nonprofit page. The guide was not seen for any of them. FACT (repository): the only page-one list that links outside resources (City's Dementia Friendly page) was already written to in the E-1118 thread (growth.json, Nov 2026), is a source of illinois-memory-care-assisted-living, and underlies ACQ-1399 (caregiver support page, due 22 Dec 15:00Z). The advisor query is covered by WHO-HELPS-CHOOSE (PR #429); the assisted living query by COMPETITOR-ADVANTAGES (21-22 Dec) and line D. Result: nothing new to build or prepare; no task added. Would reopen: a reply from the City's list keepers, the Search Console read of 23 Dec, or ACQ-1399's read."
     }
    ],
    "lenses": [
@@ -77518,7 +77523,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-24T16:46Z",
+    "last_utc": "2026-12-24T17:31Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
