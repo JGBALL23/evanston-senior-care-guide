@@ -507,7 +507,8 @@
    "executor": "worker (the file and the held items; nothing sent)",
    "done_when": "ops/proposals/community-checks-2026-12-24.md holds one prepared check for each community named on a live page except the owner's employer, each item on hold for the owner in ops/growth.json; answerers.md is written again by thread with the mail-domain count beside it.",
    "status": "ready",
-   "found_utc": "2026-12-24T21:39Z"
+   "found_utc": "2026-12-24T21:39Z",
+   "progress": "24 Dec 2026 (cse_014eaiSf3scpLm3ecZUYqzhj): part (1) done: ops/proposals/community-checks-2026-12-24.md holds the three communities the live pages name besides Westminster Place (Mather Evanston, Three Crowns Park, Trulee Evanston), their lines and the prepared text, three growth items on hold for the owner (cc-1228m/t/r); routes: Mather prints only telephones on its main contact page (residence site not read), Three Crowns and Trulee answer 403 here. Part (2), answerers.md by thread, not reached."
   },
   {
    "id": "ACQ-1630",
@@ -523,21 +524,6 @@
    "done_when": "ops/research holds the ranked list with its evidence and the pages not worth building; the first two pages are in reader-verified pull requests with their checks dated; the ledger entry EMAIL-VERIFY-LINE names the next page and what would stop the series (pages that bring neither readers nor answers).",
    "status": "ready",
    "found_utc": "2026-12-24T21:54Z"
-  },
-  {
-   "id": "ACQ-1632",
-   "task": "THE WORDS FAMILIES TYPE, IN THE TITLES OF PAGES THAT ALREADY STAND AT 4 TO 30. Read ops/research/audience-and-channels-2026-12-24.md, section 4, first (a research read of 24 Dec on the owner's message of that day: 'High-intent SEO opportunities'), and check each figure against the newest Search Console read in the records before using it. FACT from it: directories hold every head term and the guide stands at 53 to 91 there; a click in the next 60 days can come from pages that already stand between 4 and 30 and whose title does not carry the words of the search they are shown for. Candidates it names: the Skokie who-to-call page (about 11.5; shown for 'skokie senior services'; its title says 'Who to Call in Skokie'); the rides page (about 8.7; never says 'senior transportation'); adult day care (29.9) and respite (21.9), where a sourced cost figure belongs in the title and the first line; the four Illinois decision pages at 6.5 to 7.6 (what assisted living must provide, night staffing, come and go, medication help: 139 impressions, 1 click), where the question and the year belong in the title and the answer in the first 40 words. For each page: the search it is shown for and its numbers from the records; the present title, description and first line; the proposed ones (nothing a page does not support; no 'best', no promise, no year the page was not reviewed in); one change per page, so that the read 28 days later means something. Under the routine with its reader. Leave the home page, the tour form, the six questions and every page that names a community as they are.",
-   "workstream": "build",
-   "lane": "search",
-   "source": "supervisor",
-   "key": "titles-clickthrough-pass-20261224",
-   "priority": 1,
-   "evidence": "ops/research/audience-and-channels-2026-12-24.md section 4 (24 Dec). Search Console, 28 days to 23 Dec: 36 clicks on 5,607 impressions, average position 31.8; local decision searches near position 75 with no click. The owner, 31 Oct, priority 2 of the search phase: internal linking and titles and descriptions.",
-   "expected_tour_acquisition_value": "The research's estimate is 10 to 25 more clicks in 30 days from pages that already rank, several of them local (Skokie, rides, adult day, respite): the cheapest readers the site can win before the local pages are decided. Read page by page in Search Console at 28 days.",
-   "executor": "worker (a pull request under the routine; the supervising session reads it as built and merges)",
-   "done_when": "A reader-verified pull request carries the changed titles, descriptions and first lines with a table of before, after and each page's baseline (impressions, clicks, position, the search); the ledger has the play with its read date and what would undo it.",
-   "status": "ready",
-   "found_utc": "2026-12-24T22:09Z"
   },
   {
    "id": "ACQ-1633",
@@ -583,21 +569,6 @@
    "done_when": "the added line read on its pages; packet ops/reviews/live/sibling-line.md with its last line",
    "status": "ready",
    "found_utc": "2026-12-24T23:06Z"
-  },
-  {
-   "id": "ACQ-1644",
-   "task": "Verify the medication description correction of commit 96d07b7 (PR #492)",
-   "workstream": "build",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:titles-query-words:96d07b7",
-   "priority": 1,
-   "evidence": "ops/reviews/live/titles-query-words.md; correction 96d07b7",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent started inside the session)",
-   "done_when": "the changed sentence re-read; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-24T23:09Z"
   }
  ],
  "completed": [
@@ -42944,6 +42915,51 @@
     "ref": "PR #491"
    },
    "done_utc": "2026-12-24T23:09Z"
+  },
+  {
+   "id": "ACQ-1644",
+   "task": "Verify the medication description correction of commit 96d07b7 (PR #492)",
+   "workstream": "build",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:titles-query-words:96d07b7",
+   "priority": 1,
+   "evidence": "ops/reviews/live/titles-query-words.md; correction 96d07b7",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent started inside the session)",
+   "done_when": "the changed sentence re-read; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-24T23:09Z",
+   "result": "Second reader checked 96d07b7 (PR #492): the medication description now says 'licensed assisted living', matching Act sections 70 and 10 read today; 14/14 quotations FOUND. Corrections verified.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/titles-query-words.md"
+   },
+   "done_utc": "2026-12-24T23:11Z"
+  },
+  {
+   "id": "ACQ-1632",
+   "task": "THE WORDS FAMILIES TYPE, IN THE TITLES OF PAGES THAT ALREADY STAND AT 4 TO 30. Read ops/research/audience-and-channels-2026-12-24.md, section 4, first (a research read of 24 Dec on the owner's message of that day: 'High-intent SEO opportunities'), and check each figure against the newest Search Console read in the records before using it. FACT from it: directories hold every head term and the guide stands at 53 to 91 there; a click in the next 60 days can come from pages that already stand between 4 and 30 and whose title does not carry the words of the search they are shown for. Candidates it names: the Skokie who-to-call page (about 11.5; shown for 'skokie senior services'; its title says 'Who to Call in Skokie'); the rides page (about 8.7; never says 'senior transportation'); adult day care (29.9) and respite (21.9), where a sourced cost figure belongs in the title and the first line; the four Illinois decision pages at 6.5 to 7.6 (what assisted living must provide, night staffing, come and go, medication help: 139 impressions, 1 click), where the question and the year belong in the title and the answer in the first 40 words. For each page: the search it is shown for and its numbers from the records; the present title, description and first line; the proposed ones (nothing a page does not support; no 'best', no promise, no year the page was not reviewed in); one change per page, so that the read 28 days later means something. Under the routine with its reader. Leave the home page, the tour form, the six questions and every page that names a community as they are.",
+   "workstream": "build",
+   "lane": "search",
+   "source": "supervisor",
+   "key": "titles-clickthrough-pass-20261224",
+   "priority": 1,
+   "evidence": "ops/research/audience-and-channels-2026-12-24.md section 4 (24 Dec). Search Console, 28 days to 23 Dec: 36 clicks on 5,607 impressions, average position 31.8; local decision searches near position 75 with no click. The owner, 31 Oct, priority 2 of the search phase: internal linking and titles and descriptions.",
+   "expected_tour_acquisition_value": "The research's estimate is 10 to 25 more clicks in 30 days from pages that already rank, several of them local (Skokie, rides, adult day, respite): the cheapest readers the site can win before the local pages are decided. Read page by page in Search Console at 28 days.",
+   "executor": "worker (a pull request under the routine; the supervising session reads it as built and merges)",
+   "done_when": "A reader-verified pull request carries the changed titles, descriptions and first lines with a table of before, after and each page's baseline (impressions, clicks, position, the search); the ledger has the play with its read date and what would undo it.",
+   "status": "done",
+   "found_utc": "2026-12-24T22:09Z",
+   "result": "PR #492 (a309600, correction 96d07b7): one change on each of five pages at 6.5 to 11.5 with baselines from the Search Console read of 23 Dec (titles: Skokie Senior Services; Senior Transportation in Evanston; descriptions that give the answer first: medication help (licensed), come and go, what assisted living must provide). Adult day and respite left out: no sourced private-pay price (the State waiver rate is not a price); night staffing's description already answers. Reader: publish-ready after 1 correction, applied and verified. Ledger TITLES-QUERY-WORDS with the 28-day read and undo.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #492"
+   },
+   "done_utc": "2026-12-24T23:11Z"
   }
  ],
  "blocked": [],
@@ -42954,7 +42970,7 @@
   "picked": "none (play:EMAIL-VERIFY-LINE step; discover:markets empty)",
   "why": "Worked: verify-line pool (3) Evanston hospitals read, 0 genuine checks; lab markets, no uncovered group; stopped: no-worthwhile-work; resume: 25 Dec 00:43Z sweeps"
  },
- "last_verified_action": "ACQ-1631 done 2026-12-24T23:09Z: PR #491 (f13e68a, corrections 68ba195 and 9ce6b18): 8 decision-stage guides close with 'Ready to compare places in Evanston?' and a plain link to /assisted-liv…",
+ "last_verified_action": "ACQ-1632 done 2026-12-24T23:11Z: PR #492 (a309600, correction 96d07b7): one change on each of five pages at 6.5 to 11.5 with baselines from the Search Console read of 23 Dec (titles: Skokie Se…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -44041,7 +44057,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf3scpLm3ecZUYqzhj",
-   "utc": "2026-12-24T23:10Z",
+   "utc": "2026-12-24T23:12Z",
    "since_utc": "2026-12-24T21:57Z",
    "stock_ready_start": 39,
    "productive_min": 29,
@@ -44057,15 +44073,17 @@
     "verification:ops/reviews/live/closing-by-stage.md",
     "review_packet:ops/reviews/live/titles-query-words.md",
     "verification:ops/reviews/live/closing-by-stage.md",
-    "pr:PR #491"
+    "pr:PR #491",
+    "verification:ops/reviews/live/titles-query-words.md",
+    "pr:PR #492"
    ],
    "time_s": {
-    "tasks": 4334
+    "tasks": 4491
    },
-   "mark_utc": "2026-12-24T23:09:14Z",
+   "mark_utc": "2026-12-24T23:11:51Z",
    "current": {
-    "what": "ACQ-1644",
-    "since_utc": "2026-12-24T23:09Z"
+    "what": "ACQ-1627",
+    "since_utc": "2026-12-24T23:10Z"
    }
   },
   "monitor": {

@@ -48,3 +48,16 @@ Quotations in the changed sentences: 0. Quotecheck results on the five pages: 15
 Quotations checked: 154. Claims scope-checked: 13. Scope defects: 1. Corrections required: 1.
 Verdict: publish-ready after corrections. One scope defect: the medication-page description must say "licensed" assisted living, because Section 70 covers only establishments licensed under the Act and supportive living is excluded. The other four changed sentences hold. The unverified Niles Township quotations on skokie-who-to-call are pre-existing body text and go to rereview:skokie-who-to-call.
 Reader: agent in cse_014eaiSf3scpLm3ecZUYqzhj
+
+## Reader check 2026-12-24
+
+Commit 96d07b7 on claude/titles-query-words-20261224, read in a fresh clone at /tmp/reader-titles-2 (no repository file changed). quotecheck.py on assisted-living-medication-help-illinois: 14 quotations, 14 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 5 cited pages, 0 unreadable; read in full. The changed sentence holds no quotation and no link. 210 ILCS 9/70 and 9/10 were fetched again today (not from cache): Section 70 source line "(Source: P.A. 103-886, eff. 8-9-24; 104-589, eff. 7-24-26.)", wording unchanged.
+
+- Changed sentence (meta description, og:description and JSON-LD description in _dist, and `desc` in build-guides.py, all three copies identical, 158 characters): "It depends on the community: Illinois makes medication help optional in licensed assisted living. Who may give medications, the insulin rule, and what to ask." Source: 210 ILCS 9/70, heading "Sec. 70. Service requirements.": "An establishment must provide all mandatory services and may provide optional services, including medication reminders, supervision of self-administered medication and medication administration"; 210 ILCS 9/10, heading "Sec. 10. Definitions.", "Assisted living establishment" or "establishment" "does not mean any of the following: ... (12) A supportive living facility as described in Section 5-5.01a of the Illinois Public Aid Code." Same scope: the sentence now limits the optional-service rule to licensed assisted living (Illinois, state law, any payer), which is what Section 70 covers, and it matches the page body ("These rules apply to assisted living establishments licensed under the Assisted Living and Shared Housing Act ... if your parent lives in a supportive living facility, this guide does not cover what applies there"). The Act also covers shared housing, so the sentence is narrower than the source, never wider. Correction 1 is applied word for word.
+- Second sentence of the description, "Who may give medications, the insulin rule, and what to ask.": unchanged by 96d07b7; points to the sections "Who may give the medications" and "Insulin" (9/70, 9/75). Same scope.
+- Links (d): the canonical URL is unchanged and the page exists on origin/main. The old wording "optional service in assisted living" appears nowhere else in the branch (_dist, build-guides.py). No other file carries the description.
+- Advice (e): "it depends on the community" is right for a family touring licensed assisted living; supportive living families are told in the body that the guide does not cover them. Recommended additions: none.
+
+Quotations checked: 14. Claims scope-checked: 2. Scope defects: 0. Corrections required: 0.
+Corrections verified
+Reader: agent in cse_014eaiSf3scpLm3ecZUYqzhj
