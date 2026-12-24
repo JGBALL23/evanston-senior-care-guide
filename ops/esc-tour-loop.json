@@ -493,21 +493,6 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
-  },
-  {
-   "id": "ACQ-1614",
-   "task": "Review report-illinois-home-care-agency under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:report-illinois-home-care-agency",
-   "priority": 1,
-   "evidence": "drafts commit 20ce038 (ACQ-1613)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/report-illinois-home-care-agency.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-24T19:05Z"
   }
  ],
  "completed": [
@@ -42295,6 +42280,28 @@
     "ref": "drafts 20ce038"
    },
    "done_utc": "2026-12-24T19:06Z"
+  },
+  {
+   "id": "ACQ-1614",
+   "task": "Review report-illinois-home-care-agency under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:report-illinois-home-care-agency",
+   "priority": 1,
+   "evidence": "drafts commit 20ce038 (ACQ-1613)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/report-illinois-home-care-agency.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-24T19:05Z",
+   "result": "Independent reader (agent in this session) reviewed report-illinois-home-care-agency at drafts 20ce038: quotations 7 found, 32 claims scope-checked, 0 scope defects, 1 correction required (the 2018 complaint form link is superseded by IDPH's 2021 form), 4 recommended additions (placement agencies, Medicare Advantage plan complaints, Illinois's home health hotline is IDPH's, the form's 24/7 hours). Verdict: publish-ready after corrections. Packet at ops/reviews/report-illinois-home-care-agency.md.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/report-illinois-home-care-agency.md"
+   },
+   "done_utc": "2026-12-24T19:10Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -42305,7 +42312,7 @@
   "picked": "none",
   "why": "Worked: planned distribution and partnerships +0, lab look empty, no new evidence since 17:59Z; stopped: no-worthwhile-work; resume: next Search Console read, a reply, or 20:43Z monitor"
  },
- "last_verified_action": "ACQ-1613 done 2026-12-24T19:06Z: Built the guide report-illinois-home-care-agency on drafts (commit 20ce038): the IDPH Central Complaint Registry for licensed home health, home services and ho…",
+ "last_verified_action": "ACQ-1614 done 2026-12-24T19:10Z: Independent reader (agent in this session) reviewed report-illinois-home-care-agency at drafts 20ce038: quotations 7 found, 32 claims scope-checked, 0 scope de…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43391,21 +43398,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbj4wQcYyJGLYSyCUb",
-   "utc": "2026-12-24T19:06Z",
+   "utc": "2026-12-24T19:10Z",
    "since_utc": "2026-12-24T18:57Z",
    "stock_ready_start": 38,
    "time_s": {
     "planning": 123,
-    "tasks": 470
+    "tasks": 711
    },
-   "mark_utc": "2026-12-24T19:06:53Z",
-   "current": {
-    "what": "ACQ-1614",
-    "since_utc": "2026-12-24T19:06Z"
-   },
+   "mark_utc": "2026-12-24T19:10:54Z",
    "deliverables": [
-    "guide:drafts 20ce038"
-   ]
+    "guide:drafts 20ce038",
+    "review_packet:ops/reviews/report-illinois-home-care-agency.md"
+   ],
+   "productive_min": 5
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
