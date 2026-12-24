@@ -19818,8 +19818,8 @@ GUIDES = [
         "h1": "Can an Illinois assisted living give my parent&rsquo;s medications, including insulin?",
         # 24 Dec 2026 (ESCG worker ACQ-1632): the description gives the answer first. One change on this page, so
         # the Search Console read 28 days later means something.
-        "desc": ("It depends on the community: Illinois makes medication help an "
-                 "optional service in assisted living. Who may give medications, "
+        "desc": ("It depends on the community: Illinois makes medication help "
+                 "optional in licensed assisted living. Who may give medications, "
                  "the insulin rule, and what to ask."),
         "intent": "can assisted living give medications insulin Illinois",
         "answer": ("It depends on what the community offers. Under the Illinois "
