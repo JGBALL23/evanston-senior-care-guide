@@ -33642,12 +33642,16 @@ FOR_ORGS_SHEETS = [
     ("assisted-living-move-out-notice-checklist.pdf",
      "A move-out notice from assisted living",
      "An Illinois checklist for a family whose parent was told to move out "
-     "of an assisted living community.",
+     "of an assisted living or shared housing establishment licensed by the "
+     "Illinois Department of Public Health; Supportive Living settings and "
+     "nursing homes follow other rules.",
      "illinois-assisted-living-involuntary-move-out"),
     ("assisted-living-rate-letter-checklist.pdf",
      "A rate increase letter from assisted living",
      "An Illinois checklist for a family whose parent&rsquo;s assisted living "
-     "raised the rate.",
+     "or shared housing establishment, licensed by the Illinois Department of "
+     "Public Health, raised the rate; Supportive Living settings and nursing "
+     "homes follow other rules.",
      "illinois-assisted-living-rate-increase"),
 ]
 
@@ -33655,33 +33659,50 @@ FOR_ORGS_SHEETS = [
 # ops/proposals/for-professionals-by-situation.md on the loop branch, with
 # the two checklists added.
 FOR_ORGS_SITUATIONS = [
-    ("&ldquo;Who do we call first?&rdquo;", ["evanston-who-to-call"],
-     "evanston-who-to-call.pdf"),
-    ("&ldquo;The hospital says Mom can go home, and we don&rsquo;t think "
-     "she&rsquo;s safe.&rdquo;", ["hospital-discharge-not-safe-to-go-home"],
-     "hospital-discharge-questions.pdf"),
-    ("&ldquo;Will Medicare pay for rehab, and for how long?&rdquo;",
-     ["nursing-homes-evanston"], None),
-    ("&ldquo;Rehab is ending and Mom can&rsquo;t go home: how is a long stay "
-     "paid?&rdquo;", ["nursing-homes-evanston", "illinois-medicaid-long-term-care"], None),
-    ("&ldquo;Does Medicare pay for assisted living or a nursing home?&rdquo;",
-     ["does-medicare-pay-for-senior-care"], None),
-    ("&ldquo;Will Medicare send a nurse or aide home?&rdquo;",
-     ["medicare-home-health-care"], None),
-    ("&ldquo;What does hospice at home cover?&rdquo;",
-     ["medicare-hospice-benefit-explained"], None),
-    ("&ldquo;Dad has dementia: what must a memory care unit provide?&rdquo;",
-     ["illinois-memory-care-assisted-living"], None),
-    ("&ldquo;The money will run out: how does Medicaid pay?&rdquo;",
-     ["illinois-medicaid-long-term-care"], None),
-    ("&ldquo;The assisted living says Dad has to move out.&rdquo;",
+    # (the question in the guide's own words, guide slugs, sheet file or None,
+    # a note on whom the rules cover or None). 24 Dec 2026, per
+    # ops/reviews/for-organizations.md: the questions are the guide's own
+    # words, so they carry no quotation marks; the abuse line is split by
+    # setting, and the two assisted living lines say which homes they cover.
+    ("Who do we call first?", ["evanston-who-to-call", "illinois-who-to-call"],
+     "evanston-who-to-call.pdf", None),
+    ("The hospital says Mom can go home, and we don&rsquo;t think she&rsquo;s "
+     "safe.", ["hospital-discharge-not-safe-to-go-home"],
+     "hospital-discharge-questions.pdf", None),
+    ("Will Medicare pay for rehab, and for how long?",
+     ["nursing-homes-evanston"], None, None),
+    ("Medicare is paying and the family thinks the hospital or rehab stay is "
+     "ending too soon.", ["medicare-fast-appeal-hospital-rehab-discharge"], None, None),
+    ("Rehab is ending and Mom can&rsquo;t go home: how is a long stay paid?",
+     ["nursing-homes-evanston", "illinois-medicaid-long-term-care"], None, None),
+    ("Does Medicare pay for assisted living or a nursing home?",
+     ["does-medicare-pay-for-senior-care"], None, None),
+    ("Will Medicare send a nurse or aide home?",
+     ["medicare-home-health-care"], None, None),
+    ("What does hospice at home cover?",
+     ["medicare-hospice-benefit-explained"], None, None),
+    ("Dad has dementia: what must a memory care unit provide?",
+     ["illinois-memory-care-assisted-living"], None, None),
+    ("The money will run out: how does Medicaid pay?",
+     ["illinois-medicaid-long-term-care"], None, None),
+    ("Mom is already in assisted living and her money is running out.",
+     ["assisted-living-money-runs-out-illinois"], None, None),
+    ("The assisted living says Dad has to move out.",
      ["illinois-assisted-living-involuntary-move-out"],
-     "assisted-living-move-out-notice-checklist.pdf"),
-    ("&ldquo;The assisted living raised Mom&rsquo;s rate.&rdquo;",
+     "assisted-living-move-out-notice-checklist.pdf",
+     "an assisted living licensed by the Illinois Department of Public "
+     "Health; a Supportive Living setting follows other rules"),
+    ("The assisted living raised Mom&rsquo;s rate.",
      ["illinois-assisted-living-rate-increase"],
-     "assisted-living-rate-letter-checklist.pdf"),
-    ("&ldquo;I&rsquo;m worried someone is being neglected.&rdquo;",
-     ["illinois-elder-abuse-reporting"], None),
+     "assisted-living-rate-letter-checklist.pdf",
+     "an assisted living licensed by the Illinois Department of Public "
+     "Health; Supportive Living and nursing homes follow other rules"),
+    ("Someone who lives at home may be abused or neglected.",
+     ["illinois-elder-abuse-reporting"], None,
+     "for adults 60 or older, and adults 18 to 59 with disabilities, living "
+     "in the community"),
+    ("The worry is the care in a nursing home or assisted living.",
+     ["illinois-care-facility-complaint"], None, None),
 ]
 
 FOR_ORGS_SCRIPT = """<script>
@@ -33791,11 +33812,13 @@ def build_for_orgs():
     ]))
 
     items = []
-    for q, slugs, sheet in FOR_ORGS_SITUATIONS:
-        line = '<li>%s %s' % (q, " and ".join(guide_link(s) for s in slugs))
+    for q, slugs, sheet, cover in FOR_ORGS_SITUATIONS:
+        line = '<li><strong>%s</strong> %s' % (q, " and ".join(guide_link(s) for s in slugs))
         if sheet:
             line += ' (sheet: <a href="/downloads/%s">%s</a>)' % (sheet, sheets[sheet])
-        items.append(line + ".</li>")
+        if cover:
+            line += ' (%s)' % cover
+        items.append(line + ("</li>" if line.endswith("?</a>") else ".</li>"))
     sec.append(("Which page to give a family", [
         "<p>Sorted by the question a family brings you. Each one is a free "
         "page a family can read tonight.</p>",
