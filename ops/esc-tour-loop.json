@@ -43020,6 +43020,36 @@
    },
    "done_utc": "2026-12-24T23:20Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1646",
+   "task": "Verify the corrections to illinois-benefit-access-program (PR #494, commit e2c5f5d on claude/benefit-access-in-person-20261224): the one added paragraph on in-person Benefit Access help in Skokie, Niles and Maine Township, and the footnote date",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-benefit-access-program:e2c5f5d",
+   "priority": 1,
+   "evidence": "PR #494, commit e2c5f5d",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "independent reader agent in this session",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-24T23:35Z",
+   "result": "Independent reader agent checked every sentence that commit e2c5f5d (PR #494) changed in illinois-benefit-access-program: quotecheck 19/19 FOUND; the Skokie, Niles and Maine Township lines each match their own pages as read 24 Dec 2026; the scope holds (Skokie residents only, as the guide says; the other two pages give no residency rule and the guide tells families to ask); links exist on main; the footnote date is right. Packet line: Corrections verified.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "https://www.skokie.org/1536/Benefit-Access-Assistance",
+    "https://www.vniles.com/197/Senior-Services",
+    "https://www.mainetown.com/departments/general_assistance/index.php"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-benefit-access-program.md"
+   },
+   "done_utc": "2026-12-24T23:37Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -43030,7 +43060,7 @@
   "picked": "ACQ-1626 done, ACQ-1628 done, ACQ-1629 done, ACQ-1631 done, ACQ-1632 done, ACQ-1627 done, ACQ-1634 done, ACQ-1635 done, ACQ-1636 done, ACQ-1637 done, ACQ-1638 done, ACQ-1639 done, ACQ-1640 done, ACQ-1642 done, ACQ-1643 done, ACQ-1644 done, ACQ-1645 done, ACQ-1630 ready (ranked list done), ACQ-1633 ready ((2) PR #493, (3) ranked), ACQ-1641 ready (needs a browser)",
   "why": "Worked: 6 reader-verified review PRs (#489 for-organizations page, #490 hospital who-to-call guide, #491 closing by stage, #492 titles, #493 sibling line) and 2 form checks for 28 Dec; stopped: context-full; resume: ready tasks ACQ-1630, ACQ-1633, ACQ-1641"
  },
- "last_verified_action": "ACQ-1645 done 2026-12-24T23:20Z: Second reader checked a7fd766 (PR #493): on all 13 pages it touches the share message now carries the apostrophe as a character (also fixes illinois-medicaid-e…",
+ "last_verified_action": "ACQ-1646 done 2026-12-24T23:37Z: Independent reader agent checked every sentence that commit e2c5f5d (PR #494) changed in illinois-benefit-access-program: quotecheck 19/19 FOUND; the Skokie, N…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -44117,17 +44147,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbcPcXfd4J8zpr9eVe",
-   "utc": "2026-12-24T23:22Z",
+   "utc": "2026-12-24T23:38Z",
    "since_utc": "2026-12-24T23:21Z",
    "stock_ready_start": 41,
-   "current": {
-    "what": "ACQ-1641",
-    "since_utc": "2026-12-24T23:22Z"
-   },
    "time_s": {
-    "tasks": 110
+    "tasks": 1015
    },
-   "mark_utc": "2026-12-24T23:22:50Z"
+   "mark_utc": "2026-12-24T23:37:55Z",
+   "productive_min": 3,
+   "deliverables": [
+    "verification:ops/reviews/live/illinois-benefit-access-program.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
@@ -56009,9 +56039,10 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      307,
-     485
+     485,
+     494
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T19:44Z",
     "last_plan_result": "24 Dec 19:5xZ: live sitemap 147 URLs all 200; 166 internal links/assets all 200 (sourcing/ outside the sitemap by design, as found 23 Dec); main dff9dff (package #480 merged 15:17Z): test.js 838/838, check-guides.js 11436/0, check-mobile-nav pass. No defect on a page visitors reach: clean crawl is …",
