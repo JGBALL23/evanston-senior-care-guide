@@ -142,3 +142,16 @@ Reopened: short answer paragraph 2, "Either kind of contract" now has no anteced
 
 Reader: agent in cse_014eaiScE4hrUeb8wF9prcnf
 Corrections applied: claude/short-answer-paragraphs-20261224 49695f7, 2026-12-24, cse_014eaiScE4hrUeb8wF9prcnf
+
+## Reader check 2026-12-24
+
+Commit 49695f75 (branch claude/short-answer-paragraphs-20261224) changes two sentences in the short answer, in build-guides.py and _dist alike. No quotation changed. quotecheck today: 37 quotations, 37 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 16 cited pages, 0 unreadable. The one short term not found ("spend-down") is link text in "Related guides" and is not a quotation. The page's href set is the same as on origin/main. PM 07-02-08-f was fetched again today.
+
+- "Either kind of contract, funded with cash or by the irrevocable assignment of a life insurance policy, must name the State as the remainder beneficiary, up to the amount of medical assistance paid, and list the goods and services and their price." Source: HFS changes page, under "Issue: Funeral and Burial", Current Rule: "Irrevocable prepaid funeral burial contracts funded with cash are exempt ..." / "No limits are placed on prepaid funeral burial contracts funded by the irrevocable assignment of life insurance." / "To be exempt, either type of contract must name the State as the remainder beneficiary (up to the amount of medical assistance paid) and specify the goods and services to be provided and their price." Same scope. Both kinds of contract are named, as the source means them, and the sentence still sits inside the paragraph that opens with the 2012 HFS rules. The text matches the correction the earlier check required.
+- "Life insurance: the rules HFS changed in 2012 placed no limit on a contract funded by the irrevocable assignment of a life insurance policy, but IDHS now applies the same $8,434 cap to a contract funded by assigning an existing life insurance policy to a funeral home." Sources: HFS changes page, under "Issue: Funeral and Burial", Current Rule: "No limits are placed on prepaid funeral burial contracts funded by the irrevocable assignment of life insurance." (dated by the HFS LTC page: "Additional changes took effect July 1, 2012 ..."); IDHS PM 07-02-08-f, "Existing Life Insurance Irrevocably Assigned to a Funeral Home to Fund an Irrevocable Prepaid Burial Contract": "As of 05/27/2022, an individual can irrevocably assign an existing life insurance policy to a funeral home/funeral director ..." and "Exempt $8,434 of an irrevocable prepaid burial contract." Same scope. The no-limit rule is now tied to 2012, and the current $8,434 cap is limited to existing policies, as in PM 07-02-08-f. The next sentence still covers policies bought with the contract (PM 07-02-08-d). The text matches the required correction.
+
+Quotations checked (changed sentences): 0 (none changed; 37/37 FOUND page-wide). Claims scope-checked: 2. Scope defects: 0. Corrections required: 0.
+Reader: independent reader agent, cse_014eaiScE4hrUeb8wF9prcnf
+Corrections verified
+
+Reader: agent in cse_014eaiScE4hrUeb8wF9prcnf
