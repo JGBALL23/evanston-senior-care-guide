@@ -493,28 +493,6 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
-  },
-  {
-   "id": "ACQ-1588",
-   "task": "LOCAL NEXT STEP ON PAGE-ONE DECISION GUIDES (live-page improvement, review PR against main, after PR #477 has merged or closed; never stacked on it). Opportunity map S11. In a clone of main, re-read the newest Search Console read and pick the live decision-stage assisted living guides that sit at positions 1 to 12 and carry no link to /assisted-living-evanston/ or /guides/licensed-assisted-living-evanston-idph-list/ (on 24 Dec: medication help, smokes, come-and-go, staffing at night, camera, what Illinois assisted living must provide, hospice in assisted living, doctors, dementia behaviour, younger-onset dementia). Add one true sentence each, placed where the reader is weighing a community, pointing a family near Evanston to the State's licensed list for Evanston (and the who-to-call page where it fits), in the wording #477 shipped. No ranking, no community named, no Westminster Place mention. Build and checks pass; an independent reader checks every changed sentence; open the review PR and record it in planner/lanes[id=conversion]/open_prs.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "map_item": "S11",
-   "source": "plan",
-   "key": "conversion:local-next-step-page-one-guides",
-   "evidence": "Make Search Console read 23 Dec 18:56Z (23 Nov-20 Dec) vs 16 Dec read: 35 newly seen pages at positions 3.5-11.5, 433 impressions, 8 clicks (ops/research/gsc-2026-12-23-make.md, gsc-2026-12-16-make.md). curl of 12 live guides 24 Dec 01:2xZ: 12/12 have tour and assessment links, 1/12 links the local assisted living page or the licensed list. PR #477 (ACQ-1580) covers five other must-move guides.",
-   "expected_tour_acquisition_value": "Readers who reach page-one decision guides from search and live near Evanston get a local, neutral next step (the State's list, then the tour path); internal links from pages that rank on page one also support /assisted-living-evanston/ (position 72.7).",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "Review PR open against main with one verified sentence per chosen guide, build and checks green, independent reader verdict recorded; or a verdict that the newest read no longer shows these pages on page one.",
-   "score": 3.0,
-   "status": "waiting_on_data",
-   "priority": 2,
-   "found_utc": "2026-12-24T01:15Z",
-   "not_before_utc": "2026-12-24T16:00Z",
-   "waiting_for": "PR #477 merged or closed (open and clean at 24 Dec 01:3xZ; the daily cut is at 14:00Z and the merge about 15:10Z). Then ready: cut from the new main."
   }
  ],
  "completed": [
@@ -41806,6 +41784,62 @@
     "ref": "#480"
    },
    "done_utc": "2026-12-24T14:01Z"
+  },
+  {
+   "id": "ACQ-1596",
+   "task": "Verify the local next-step sentences added to nine live guides (commit 7b67a8d on claude/local-next-step-page-one)",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "verify-live:local-next-step-page-one:7b67a8d",
+   "priority": 1,
+   "evidence": "commit 7b67a8d on claude/local-next-step-page-one (ACQ-1588)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-24T15:29Z",
+   "result": "Verified by an independent reader agent with a fresh context: 9 changed paragraphs, 13 link claims scope-checked, 0 scope defects, 0 corrections; quotation checker 207/207 FOUND page-wide (none in changed sentences). Verdict: publish-ready. Packet ops/reviews/live/local-next-step-page-one.md.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/local-next-step-page-one.md"
+   },
+   "done_utc": "2026-12-24T15:32Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-1588",
+   "task": "LOCAL NEXT STEP ON PAGE-ONE DECISION GUIDES (live-page improvement, review PR against main, after PR #477 has merged or closed; never stacked on it). Opportunity map S11. In a clone of main, re-read the newest Search Console read and pick the live decision-stage assisted living guides that sit at positions 1 to 12 and carry no link to /assisted-living-evanston/ or /guides/licensed-assisted-living-evanston-idph-list/ (on 24 Dec: medication help, smokes, come-and-go, staffing at night, camera, what Illinois assisted living must provide, hospice in assisted living, doctors, dementia behaviour, younger-onset dementia). Add one true sentence each, placed where the reader is weighing a community, pointing a family near Evanston to the State's licensed list for Evanston (and the who-to-call page where it fits), in the wording #477 shipped. No ranking, no community named, no Westminster Place mention. Build and checks pass; an independent reader checks every changed sentence; open the review PR and record it in planner/lanes[id=conversion]/open_prs.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "map_item": "S11",
+   "source": "plan",
+   "key": "conversion:local-next-step-page-one-guides",
+   "evidence": "Make Search Console read 23 Dec 18:56Z (23 Nov-20 Dec) vs 16 Dec read: 35 newly seen pages at positions 3.5-11.5, 433 impressions, 8 clicks (ops/research/gsc-2026-12-23-make.md, gsc-2026-12-16-make.md). curl of 12 live guides 24 Dec 01:2xZ: 12/12 have tour and assessment links, 1/12 links the local assisted living page or the licensed list. PR #477 (ACQ-1580) covers five other must-move guides.",
+   "expected_tour_acquisition_value": "Readers who reach page-one decision guides from search and live near Evanston get a local, neutral next step (the State's list, then the tour path); internal links from pages that rank on page one also support /assisted-living-evanston/ (position 72.7).",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Review PR open against main with one verified sentence per chosen guide, build and checks green, independent reader verdict recorded; or a verdict that the newest read no longer shows these pages on page one.",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-24T01:15Z",
+   "not_before_utc": "2026-12-24T16:00Z",
+   "waiting_for": "PR #477 merged or closed (open and clean at 24 Dec 01:3xZ; the daily cut is at 14:00Z and the merge about 15:10Z). Then ready: cut from the new main.",
+   "note": "PR #477 merged 15:17Z on 24 Dec (gh api); condition met",
+   "result": "Verified: no defects. Ten candidate guides at positions 5.2-11.4 in the 23 Dec Search Console read were checked; 9 had no link to the Evanston record pages (medication help already links the list). Each of the 9 got one sentence, in #477's wording, at the end of its tour or 'before you choose' section, pointing to the IDPH licensed list for Evanston (the dementia pages also link memory care in Evanston; the smoking page also links nursing homes). No community named, no figure, no reviewed date changed; sitemap and index unchanged. Build 147 URLs, test.js 838/838, check-guides 11436/0, citations 17 dead (none added). Independent reader (agent): 13 link claims, 0 defects, publish-ready. Review PR #481 opened against main; it goes into the 25 Dec package.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #481 (claude/local-next-step-page-one, 7b67a8d)"
+   },
+   "sources": [
+    "Make Search Console read 2026-12-23T18:56Z (23 Nov-20 Dec)",
+    "built pages on main dff9dff, curl/grep 24 Dec"
+   ],
+   "lesson": "After a link change merges, the same wording can be applied to the other page-one pages of its kind in one PR with one reader check.",
+   "done_utc": "2026-12-24T15:32Z"
   }
  ],
  "blocked": [],
@@ -41816,7 +41850,7 @@
   "picked": "none (no ready task); projects PJ14 parked, PJ12 failed, PJ33 waiting",
   "why": "Worked: sweeps +0, search plan +0, closure-watch lab look empty, PJ14 parked, PJ12 failed on stop rule, PJ33 waiting; stopped: no-worthwhile-work; resume: 16:00Z ACQ-1588 after #477"
  },
- "last_verified_action": "ACQ-1595 done 2026-12-24T14:01Z: Package 24 Dec cut: PR #480 (claude/package-20261224, head 2ea4448, from main 9a1335e) merges #479 (dialysis guide, publish batch), #474, #475, #476, #477 and …",
+ "last_verified_action": "ACQ-1588 done 2026-12-24T15:32Z: Verified: no defects. Ten candidate guides at positions 5.2-11.4 in the 23 Dec Search Console read were checked; 9 had no link to the Evanston record pages (me…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42903,18 +42937,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdbgVnzRpvYkNLuMbq",
-   "utc": "2026-12-24T15:21Z",
+   "utc": "2026-12-24T15:32Z",
    "since_utc": "2026-12-24T14:57Z",
    "stock_ready_start": 39,
    "time_s": {
     "planning": 90,
-    "stock": 1399
+    "stock": 1399,
+    "tasks": 636
    },
-   "mark_utc": "2026-12-24T15:21:49Z",
+   "mark_utc": "2026-12-24T15:32:25Z",
    "stock_ready_last": 43,
-   "productive_min": 1,
+   "productive_min": 4,
    "deliverables": [
-    "stock:congregation +4 (ready 43 of 384)"
+    "stock:congregation +4 (ready 43 of 384)",
+    "verification:ops/reviews/live/local-next-step-page-one.md",
+    "pr:PR #481 (claude/local-next-step-page-one, 7b67a8d)"
    ]
   },
   "monitor": {
@@ -54634,9 +54671,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     477
+     477,
+     481
     ],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-23T23:13Z",
     "last_plan_result": "23 Dec 23:2xZ: 28-day scoreboard 93 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries; no defect reported; owner's 16 Dec rule holds the form and assessment until 25 genuine form views; PR #477 (conversion) is already open; line C (arrival channel on form views) waits for him.…",
