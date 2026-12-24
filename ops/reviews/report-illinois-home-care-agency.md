@@ -57,3 +57,4 @@ These are not defects and do not block publish-ready. Apply them as Improve edit
 Quotations checked: 7. Claims scope-checked: 32. Scope defects: 0. Corrections required: 1.
 Verdict: publish-ready after corrections. Replace the superseded 2018 complaint-form link with the 2021 form IDPH links today. No scope defect is open.
 Reader: agent in cse_014eaiSbj4wQcYyJGLYSyCUb
+Corrections applied: drafts 348f131, 2026-12-24, cse_014eaiSbj4wQcYyJGLYSyCUb
