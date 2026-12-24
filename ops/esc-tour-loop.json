@@ -43652,9 +43652,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdb6mpuDDZDZ14QRof",
-   "utc": "2026-12-24T21:27Z",
+   "utc": "2026-12-24T21:32Z",
    "since_utc": "2026-12-24T21:27Z",
-   "stock_ready_start": 34
+   "stock_ready_start": 34,
+   "productive_min": 1,
+   "time_s": {
+    "lab: nothing found": 316
+   },
+   "mark_utc": "2026-12-24T21:32:16Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
@@ -76930,10 +76935,10 @@
      "marker": null
     },
     "markets": {
-     "last_utc": "2026-12-23T23:45Z",
-     "run": "cse_014eaiSdMBcNk7dS5mGDmvq8",
+     "last_utc": "2026-12-24T21:32Z",
+     "run": "cse_014eaiSdb6mpuDDZDZ14QRof",
      "project": null,
-     "result": "Lab look, lens markets, 23 Dec 2026 (cse_014eaiSdMBcNk7dS5mGDmvq8). Family: parents in their 70s and 80s near Evanston who still care at home for an adult son or daughter with a developmental disability, and who cannot settle their own move to senior living until the child has a plan. Read today: web results for the family question (University of Illinois news bureau study: fewer than half of such parents have a long-term plan and over 39 percent named getting information as the main obstacle; Daily Herald 2020 feature; ICI Minnesota futures-planning article; Lurie Children's future-planning …",
+     "result": "Lab look, lens markets, 24 Dec 21:3xZ (cse_014eaiSdb6mpuDDZDZ14QRof). Own question: which families at the moment of choosing near Evanston have no page? Group tested: households where the caregiving parent is suddenly in hospital or has died and the other parent cannot be alone (a classic trigger of a move). Evidence read today: UC Davis study via search (52% of spousal caregivers only somewhat prepared for their own hospitalisation; search result, not cited); 320 ILCS 10 emergency respite definition; main's build-guides.py. Finding: evanston-respite-care already has the section 'If the careg…",
      "marker": null
     },
     "experiments": {
@@ -76994,6 +76999,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-24T21:32Z",
+     "run": "cse_014eaiSdb6mpuDDZDZ14QRof",
+     "lens": "markets",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lab look, lens markets, 24 Dec 21:3xZ (cse_014eaiSdb6mpuDDZDZ14QRof). Own question: which families at the moment of choosing near Evanston have no page? Group tested: households where the caregiving parent is suddenly in hospital or has died and the other parent cannot be alone (a classic trigger of a move). Evidence read today: UC Davis study via search (52% of spousal caregivers only somewhat prepared for their own hospitalisation; search result, not cited); 320 ILCS 10 emergency respite definition; main's build-guides.py. Finding: evanston-respite-care already has the section 'If the caregiver is suddenly sick or in the hospital' (Respite Program Act definition, CCU, Senior HelpLine); parent-living-alone-lonely covers the widowed parent; couple-different-care-needs the couple. Also scanned coverage for developmental disability (aging parents of adult children: covered), deaf, low vision, limited English, veterans, LGBTQ, far-away families: all have pages. No group found without a page; no project. Reopens: a Search Console query or a public family question naming a situation no slug covers."
+    },
     {
      "utc": "2026-12-24T21:02Z",
      "run": "cse_014eaiSeT19A2rAvWQeUwmo2",
@@ -77740,20 +77757,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens conversion, 22 Dec 2026 16:1xZ (cse_014eaiSfBVGQLrBbYDcqy2XX). Source that would double: Facebook link posts (26 of 98 qualified visitors in 28 days, the largest attributed source). Walked on an iPhone 13 viewport (Playwright, live site) from the five current or next Facebook/search landings: pets-assisted-living-illinois, assisted-living-staffing-night-illinois (the 27/28 Dec posts), noticed-changes-in-parent-holiday-visit (29 Dec), does-medicare-pay-for-senior-care (largest search page), va-caregiver-support-program. FACT: on every one the first phone screen carries \"Tour questions\" and \"6 questions\"/\"Start assessment\"; a tagged bridge \"Which care fits? 6 questions\" (ref g-<topic>) sits 1,000-1,700 px down; pages are 14-40 screens long. Medicare page also carries the tour checklist and \"Ask about a tour here\" at about 19,000 px. No clear fault on the path to fix (BUILD WHAT YOU FIND does not apply). FACT: nav and body links to /#assessment and /#tour drop the arrival ref, so a tour-form view still cannot be tied to its post: that is owner line C (arrival channel), already on his board, not re-raised. UNKNOWN: whether the ask converts; 6 tour-form views in 28 days are far too few. Enough to judge: the owner's own reviews at 25, 50 and 100 genuine tour-form views; at today's rate 25 views is about 3-4 months away, so volume to the landings (posts, search) moves the judgement date, not page changes. No project."
-    },
-    {
-     "utc": "2026-12-22T15:32Z",
-     "run": "cse_014eaiSdrLJpFidyULufmuAQ",
-     "lens": "channels",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1520"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": false,
-     "result": "LAB LOOK, lens channels, 22 Dec 2026, session cse_014eaiSdrLJpFidyULufmuAQ. Question taken: which way of reaching families who are choosing now has a first test that can go out this week, given that the 14:58Z look (lens partners) found every ranking family-resource page already asked or watched. Sources read today: the five town pages in package #460 (branch claude/package-20261222 build) and their 15 outside domains (pool-check); westdeerfieldtownship.org senior-services, home and contact pages; shieldstownship.com contact, assistance and social-services pages; desplainesil.gov (403); Netlify observability for the last 24 hours kept (browser class, urls_with_query top 100; tag counts for fb-lf-1215); Gmail (guide mailbox) for replies to em-1218v01-v03; ops/state.json FB group register for Park Ridge, Des Plaines, Niles, Highland Park, Deerfield. Findings: (1) FACT: the Tuesday local ad in Glenview - Northbrook Neighbors (tue-gvnb-1222, posted today, 66.1K members, never posted to before) shows about 5 browser page requests on three tagged landings within hours (Northbrook and Glenview who-to-call pages, the holiday-visit guide), against 0 browser landings for fb-lf-1215 on its second day. HYPOTHESIS: large groups with a designated ad day and a town page as landing are the remaining volume of FB-LINK-POSTS; the group register shows no other eligible large group in the area (Niles and Park Ridge groups outside his area or sale/private; Highland Park and Deerfield groups ban promotion), so ten times needs new groups or other designated-ad-day venues, which the register says do not exist today. (2) The new town pages' named organisations give one verify email (em-1228v01, built), the rest already written to or with no route. (3) Untried channels weighed against the ledger: business profile, video, audio, Q&A and forums all have dated frontier verdicts with nothing changed; EASIER-LOCAL-SEARCHES is queued as an experiment and its pages wait on the daily page limit (three used today). Verdict: one item built (em-1228v01), one fact recorded for the operator's play (FB-LINK-POSTS); no new channel with a first test this week that does not need the owner. What would reopen: the +48 h read of tue-gvnb-1222 on 24 Dec (if it brings an assessment start or a tour-form view, the designated-ad-day format becomes the play to scale, and the question becomes which groups farther out in the ground GEOGRAPHY covers allow it)."
     }
    ],
    "lenses": [
@@ -77904,9 +77907,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
+    "empty_streak": 1,
     "empty_minutes": 0,
-    "last_utc": "2026-12-24T21:02Z",
+    "last_utc": "2026-12-24T21:32Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
