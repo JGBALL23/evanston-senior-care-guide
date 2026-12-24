@@ -542,19 +542,19 @@
    "found_utc": "2026-12-24T23:00Z"
   },
   {
-   "id": "ACQ-1643",
-   "task": "Verify the sibling-line sentences commit 0db278d (branch claude/sibling-line-shared-decisions-20261224, PR #493) adds to 61 guides",
+   "id": "ACQ-1645",
+   "task": "Verify the share-line correction of commit a7fd766 on the 13 pages whose titles carry an apostrophe",
    "workstream": "build",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:sibling-line:0db278d",
+   "key": "verify-live:sibling-line:unescape",
    "priority": 1,
-   "evidence": "ACQ-1633 (2) build commit 0db278d",
+   "evidence": "ops/reviews/live/sibling-line.md R1; correction on claude/sibling-line-shared-decisions-20261224",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (independent reader agent started inside the session)",
-   "done_when": "the added line read on its pages; packet ops/reviews/live/sibling-line.md with its last line",
+   "done_when": "the message text read on each of the 13 pages; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-24T23:06Z"
+   "found_utc": "2026-12-24T23:16Z"
   }
  ],
  "completed": [
@@ -42969,6 +42969,30 @@
    },
    "done_utc": "2026-12-24T23:12Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1643",
+   "task": "Verify the sibling-line sentences commit 0db278d (branch claude/sibling-line-shared-decisions-20261224, PR #493) adds to 61 guides",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:sibling-line:0db278d",
+   "priority": 1,
+   "evidence": "ACQ-1633 (2) build commit 0db278d",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent started inside the session)",
+   "done_when": "the added line read on its pages; packet ops/reviews/live/sibling-line.md with its last line",
+   "status": "done",
+   "found_utc": "2026-12-24T23:06Z",
+   "result": "Independent reader checked the sib line added by 0db278d on 61 guides (PR #493): links carry each page's own address with ref=sib, plain mailto/sms, 'this site sees nothing' holds; 1148 quotations on those pages are in unchanged text. One required correction: on 12 pages the message text showed the literal '&rsquo;' (the title was not unescaped); also fixes the same defect already on main on illinois-medicaid-estate-recovery. Verdict: publish-ready after corrections; applied, its check follows. Side notes in the packet: the State's ABE help page is temporarily unavailable (life-insurance guide, re-read when back).",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/live/sibling-line.md"
+   },
+   "done_utc": "2026-12-24T23:14Z"
   }
  ],
  "blocked": [],
@@ -42979,7 +43003,7 @@
   "picked": "none (play:EMAIL-VERIFY-LINE step; discover:markets empty)",
   "why": "Worked: verify-line pool (3) Evanston hospitals read, 0 genuine checks; lab markets, no uncovered group; stopped: no-worthwhile-work; resume: 25 Dec 00:43Z sweeps"
  },
- "last_verified_action": "ACQ-1627 done 2026-12-24T23:12Z: (1) ops/proposals/community-checks-2026-12-24.md: the three communities the live pages name besides Westminster Place (Mather Evanston, Three Crowns Park, Trul…",
+ "last_verified_action": "ACQ-1643 done 2026-12-24T23:14Z: Independent reader checked the sib line added by 0db278d on 61 guides (PR #493): links carry each page's own address with ref=sib, plain mailto/sms, 'this site…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -44066,7 +44090,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf3scpLm3ecZUYqzhj",
-   "utc": "2026-12-24T23:12Z",
+   "utc": "2026-12-24T23:17Z",
    "since_utc": "2026-12-24T21:57Z",
    "stock_ready_start": 39,
    "productive_min": 32,
@@ -44085,12 +44109,17 @@
     "pr:PR #491",
     "verification:ops/reviews/live/titles-query-words.md",
     "pr:PR #492",
-    "data:ops/operator/answerers.md; ops/proposals/community-checks-2026-12-24.md"
+    "data:ops/operator/answerers.md; ops/proposals/community-checks-2026-12-24.md",
+    "review_packet:ops/reviews/live/sibling-line.md"
    ],
    "time_s": {
-    "tasks": 4567
+    "tasks": 4660
    },
-   "mark_utc": "2026-12-24T23:13:07Z"
+   "mark_utc": "2026-12-24T23:14:40Z",
+   "current": {
+    "what": "ACQ-1645",
+    "since_utc": "2026-12-24T23:17Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
