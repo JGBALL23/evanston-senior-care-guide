@@ -515,6 +515,21 @@
    "found_utc": "2026-12-24T01:15Z",
    "not_before_utc": "2026-12-24T16:00Z",
    "waiting_for": "PR #477 merged or closed (open and clean at 24 Dec 01:3xZ; the daily cut is at 14:00Z and the merge about 15:10Z). Then ready: cut from the new main."
+  },
+  {
+   "id": "ACQ-1590",
+   "task": "Review parent-on-dialysis-assisted-living-or-nursing-home-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-on-dialysis-assisted-living-or-nursing-home-illinois",
+   "priority": 1,
+   "evidence": "drafts commit 8c6641b",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-on-dialysis-assisted-living-or-nursing-home-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-24T02:47Z"
   }
  ],
  "completed": [
@@ -41638,6 +41653,39 @@
    },
    "done_utc": "2026-12-24T01:15Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1589",
+   "task": "Build guide: parent on kidney dialysis, assisted living or nursing home near Evanston, rides and what Medicare pays (DEMAND topic added by the worker 2026-12-22, open over 30 hours, not written by the 6 AM routine)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:dialysis-assisted-living-illinois",
+   "evidence": "DEMAND.md ## Open line added by the ESCG worker 2026-12-22 (question families asked in public, national caregiver forum, 2026-12-22; search-presence gap 2026-12-22); no guide on main or drafts covers dialysis (grep of build-guides.py 2026-12-24)",
+   "expected_tour_acquisition_value": "decision-stage page for a family choosing between assisted living and a nursing home for a parent on dialysis; ends at the assessment",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "page committed to drafts with the five checks and the quotation checker passing, DEMAND line moved to Done, review task queued",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-24T02:44Z",
+   "result": "Built parent-on-dialysis-assisted-living-or-nursing-home-illinois on drafts (8c6641b) from the worker's DEMAND topic of 2026-12-22, open over 30 hours and not written by the 6 AM routine; line moved to Done. Sources fetched and read 2026-12-24: Medicare.gov dialysis services and ambulance services pages, HFS non-emergency medical transportation page, Medicare dialysis-facility checklist PDF, Care Compare, IDPH Assisted Living page. Checks: build 86 URLs; test.js 669/669; check-guides.js 5122 passed 0 failed; all 245 citations resolve; mobile-nav SKIPPED (websockets not installed); quotecheck 8/8 FOUND. Refused: any claim on whether Illinois law lets an assisted living accept a dialysis resident (the statute host is outside drafts' citation gate), so the page says no source read settles it and gives questions to ask. Independent review queued as ACQ-1590.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "drafts 8c6641b"
+   },
+   "sources": [
+    "https://www.medicare.gov/coverage/dialysis-services-supplies",
+    "https://www.medicare.gov/coverage/ambulance-services",
+    "https://hfs.illinois.gov/medicalclients/medicaltransportationnonemergency.html",
+    "https://www.medicare.gov/care-compare/en/assets/resources/dialysis-facility/DFC_checklist_11-26-19_508.pdf",
+    "https://dph.illinois.gov/topics-services/health-care-regulation/assisted-living.html"
+   ],
+   "done_utc": "2026-12-24T02:48Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -41648,7 +41696,7 @@
   "picked": "none",
   "why": "Worked: planned search and demand (+0), model lens re-read against the private table, follow-up pool checked; stopped: no-worthwhile-work; resume: next Search Console read, an owner answer or a reply"
  },
- "last_verified_action": "ACQ-1587 done 2026-12-24T01:15Z: Make Search Console read of 23 Dec 18:56Z (23 Nov-20 Dec) compared page by page with the 16 Dec read. FACT: 28-day clicks 22 -> 36; last full week 16 clicks vs…",
+ "last_verified_action": "ACQ-1589 done 2026-12-24T02:48Z: Built parent-on-dialysis-assisted-living-or-nursing-home-illinois on drafts (8c6641b) from the worker's DEMAND topic of 2026-12-22, open over 30 hours and not …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42734,9 +42782,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdYoruTpscy8aJWfyQ",
-   "utc": "2026-12-24T02:42Z",
+   "utc": "2026-12-24T02:48Z",
    "since_utc": "2026-12-24T02:42Z",
-   "stock_ready_start": 33
+   "stock_ready_start": 33,
+   "productive_min": 6,
+   "time_s": {
+    "planning": 37,
+    "tasks": 332
+   },
+   "mark_utc": "2026-12-24T02:48:09Z",
+   "deliverables": [
+    "guide:drafts 8c6641b"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-23T20:15Z"
@@ -54334,7 +54391,7 @@
     "open_prs": [
      476
     ],
-    "owner_open": 8,
+    "owner_open": 2,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-23T21:44Z",
     "last_plan_result": "Uncovered queries in the 23 Dec read are statewide (advance directive form, estate POA, FIDE-SNP, BAP) and each has a live guide already; SEARCH-STATEWIDE is a failed hypothesis for reaching local families; no new asset passes the gate.",
@@ -55002,9 +55059,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-23T14:58Z",
-    "next_check_utc": "2026-12-24T02:58Z",
-    "last_result": "Only qualifying drafts page, licensed-assisted-living-near-evanston-idph-list, is in open batch #384 (head 5d5bfdb, held for owner line D, conflicts with main). #384's copy is AHEAD of drafts (adds the probationary-licence status and 210 ILCS 9/40 text verified by reader); drafts has not changed si…",
+    "last_checked_utc": "2026-12-24T02:42Z",
+    "next_check_utc": "2026-12-24T14:42Z",
+    "last_result": "Only qualifying drafts page (idph-list) is in open batch #384, held for owner line D (excluded); drafts text unchanged since last check (drafts HEAD 476bda8 touches DEMAND.md only). Nothing to package.",
     "last_added": 0
    },
    {
@@ -55017,9 +55074,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-23T14:58Z",
-    "next_check_utc": "2026-12-24T02:58Z",
-    "last_result": "drafts has 1 page not on main (licensed-assisted-living-near-evanston-idph-list); its packet exists with counts, verdict and 'Corrections verified' (agent reader). No page lacks a packet.",
+    "last_checked_utc": "2026-12-24T02:42Z",
+    "next_check_utc": "2026-12-24T14:42Z",
+    "last_result": "drafts vs main slug diff today: 1 page not on main (licensed-assisted-living-near-evanston-idph-list), packet exists with counts, verdict and Corrections verified. No page lacks a packet.",
     "last_added": 0
    },
    {
@@ -55191,6 +55248,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-24T02:42Z publish-ready +0: Only qualifying drafts page (idph-list) is in open batch #384, held for owner line D (excluded); drafts text unchanged since last check (drafts HEAD 476bda8 to…",
+   "2026-12-24T02:42Z draft-review +0: drafts vs main slug diff today: 1 page not on main (licensed-assisted-living-near-evanston-idph-list), packet exists with counts, verdict and Corrections verif…",
    "2026-12-24T01:17Z asset-gaps +0: 24 Dec 01:2xZ: new evidence is the 23 Dec read compared with 16 Dec (SC3 ACQ-1587): 35 new decision-stage guides at positions 3.5-11.5 within days, so decision…",
    "2026-12-23T22:43Z channel-yield +0: 23 Dec 22:5xZ: outcomes 17-23 Dec: 20 qualified visitors where separated (fb 0, referral 1, search 1), 0 tour-form views, 0 inquiries; 5 of 7 days not separate…",
    "2026-12-23T17:57Z search-console +0: Checked the fire payload's Search Console block: read=2026-12-16T19:11Z, period 16 Nov to 13 Dec, older than the newest read on file (2026-12-19T15:31Z, 20 Nov…",
@@ -55248,9 +55307,7 @@
    "2026-12-19T19:03Z search-console +0: 19 Dec read (supervising session, gsc-2026-12-19-chrome.md, 20 Nov-17 Dec) is newer than the 16 Dec read. Local queries: all 24 placed on ops/research/decision…",
    "2026-12-19T14:57Z demand-questions +0: 19 Dec 15:0xZ: drafts DEMAND.md ## Open still holds the same 3 topics (help-refusal, Evanston lease before a move, staying home alone in winter) = the lane's t…",
    "2026-12-19T14:34Z live-accuracy +0: 19 Dec 14:5xZ: quotecheck --all on main 25d2e8b (build reproduces main byte for byte): 121 guides, all quotations FOUND except 7 guides. None is a source chang…",
-   "2026-12-19T14:33Z asset-gaps +0: 19 Dec 14:3xZ: Search Console read unchanged (16 Dec, to 13 Dec; also in this session's launch payload). Re-checked the payload's query clusters with 8+ impres…",
-   "2026-12-19T13:28Z operator-next +0: 19 Dec 13:4xZ: read state.json and growth.json changes since 18 Dec 17:32Z. hol-nsh-1218b approved and live 18 Dec (comment 22:10Z), +48h read 20 Dec 22:10Z; f…",
-   "2026-12-19T13:00Z publish-ready +0: 19 Dec 13:2xZ: only qualifying page licensed-assisted-living-near-evanston-idph-list is in open Publish batch PR #384 (head 6707a31, open, unmerged); drafts te…"
+   "2026-12-19T14:33Z asset-gaps +0: 19 Dec 14:3xZ: Search Console read unchanged (16 Dec, to 13 Dec; also in this session's launch payload). Re-checked the payload's query clusters with 8+ impres…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
