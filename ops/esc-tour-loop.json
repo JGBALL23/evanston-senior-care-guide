@@ -493,6 +493,25 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
+  },
+  {
+   "id": "ACQ-1613",
+   "task": "Build a guide: how to report or complain about an Illinois licensed home care agency (home health, home services, home nursing) to IDPH, and when the Home Care Ombudsman or Adult Protective Services is the right line instead",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:report-illinois-home-care-agency",
+   "evidence": "Search Console read of 23 Dec 2026 (period 2026-11-23..2026-12-20): 'home care agency reporting' 16 impressions, position 79.4; 'home care reporting' 6 impressions, position 86.0. Live pages checked 24 Dec: illinois-home-care-ombudsman-program, illinois-care-facility-complaint and illinois-elder-abuse-reporting do not name the IDPH Central Complaint Registry for licensed home care agencies. Official sources: IDPH complaints page and complaint form; 77 Ill. Adm. Code 245 (complaints to the Central Complaint Registry).",
+   "expected_tour_acquisition_value": "Reaches families whose parent's home care is failing, a common moment before a move to assisted living; the guide bridges to the assessment and the Evanston options page.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide on drafts passing ROUTINE.md Step 5's five checks and the quotation checker, DEMAND.md Done line, review task queued",
+   "score": 3.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-24T18:58Z"
   }
  ],
  "completed": [
@@ -43340,9 +43359,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbj4wQcYyJGLYSyCUb",
-   "utc": "2026-12-24T18:57Z",
+   "utc": "2026-12-24T18:58Z",
    "since_utc": "2026-12-24T18:57Z",
-   "stock_ready_start": 38
+   "stock_ready_start": 38,
+   "time_s": {
+    "planning": 110
+   },
+   "mark_utc": "2026-12-24T18:58:50Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
@@ -55107,10 +55130,10 @@
     ],
     "owner_open": 4,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-24T16:07Z",
-    "last_plan_result": "24 Dec 16:2xZ: new evidence this session: none of 16 who-to-call pages links the live transportation guide and Evanston's page has no rides section (grep of main dff9dff built HTML); RTA 2026 Northwest Cook travel guide read. Passed: ACQ-1600 (Evanston rides section, PR). Not added: rides lines on …",
+    "last_planned_utc": "2026-12-24T18:58Z",
+    "last_plan_result": "Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry for licensed agencies: +1 build. Other non-local queries (advance directive, POA, Medicare and assisted living, look-back penalty, dental, …",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSaf26GXTnB7VsfGHoi"
+    "last_plan_run": "cse_014eaiSbj4wQcYyJGLYSyCUb"
    },
    {
     "id": "publish",
@@ -55709,6 +55732,7 @@
    }
   ],
   "log": [
+   "2026-12-24T18:58Z build +1: Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry…",
    "2026-12-24T18:28Z partnerships +0: 24 Dec 18:4xZ: second by lane_visitors (11). No organisation reply recorded in ops/state.json since the 14:58Z pass; congregation batch em-1224cg01-05 (12:45Z)…",
    "2026-12-24T18:28Z distribution +0: 24 Dec 18:4xZ: first by 28-day lane_visitors (17). No new evidence since the 17:13Z pass: no operator commit with a send, reply or post read after 17:27Z (only…",
    "2026-12-24T17:13Z partnerships +0: 24 Dec 17:2xZ: second by lane_visitors (11). No new organisation reply recorded in ops/state.json since the 14:58Z pass (last operator commit 15:56Z); Township…",
@@ -55747,8 +55771,7 @@
    "2026-12-23T19:30Z build +0: 23 Dec 19:4xZ: the read the 18:28Z plan waited for is on file. 16 town pages are on main (incl. Highland Park, Lake Forest, Des Plaines, Park Ridge, Niles, Dee…",
    "2026-12-23T19:30Z search +0: 23 Dec 19:4xZ, with the Make read of 23 Dec (to 20 Dec) on file: local decision queries (assisted living, memory care, nursing home + Evanston) all at 65-91 wi…",
    "2026-12-23T18:28Z build +0: 23 Dec 18:4xZ: Winnetka page live 15:16Z (#471); next town waits on the 23 Dec Search Console read, not on file; #476 unshipped awaits the cut. Nothing new to …",
-   "2026-12-23T18:28Z search +0: 23 Dec 18:4xZ: no Search Console read newer than 19 Dec on file; the fire payload carries the 16 Dec read (older). Medicare/assisted-living queries already in …",
-   "2026-12-23T17:28Z partnerships +0: 23 Dec 17:3xZ: second by outcome. Gmail read-only since 12:15Z: 4 organisation messages (2 auto-acknowledgements, 1 canned transit redirect that does not answe…"
+   "2026-12-23T18:28Z search +0: 23 Dec 18:4xZ: no Search Console read newer than 19 Dec on file; the fire payload carries the 16 Dec read (older). Medicare/assisted-living queries already in …"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
