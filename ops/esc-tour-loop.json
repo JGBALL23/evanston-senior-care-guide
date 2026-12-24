@@ -41736,6 +41736,32 @@
    },
    "done_utc": "2026-12-24T02:57Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1593",
+   "task": "Publish package: parent-on-dialysis-assisted-living-or-nursing-home-illinois (corrections verified 2026-12-24)",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish-batch:20261224-1",
+   "priority": 1,
+   "evidence": "packet ops/reviews/parent-on-dialysis-assisted-living-or-nursing-home-illinois.md with counts, verdict publish-ready after corrections and Corrections verified",
+   "expected_tour_acquisition_value": "turns a verified draft into a live decision-stage page",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one review pull request against main with the page ported, five checks and quotecheck, never merged",
+   "impact": 4,
+   "confidence": 4,
+   "effort": 2,
+   "score": 8.0,
+   "status": "done",
+   "found_utc": "2026-12-24T03:04Z",
+   "result": "Opened review PR #479 'Publish batch: 1 guide (parent on dialysis)' from claude/publish-batch-20261224-1, cut from main (not stacked on #384, which is held for owner line D, excluded and conflicting). Ported from drafts 83be571; title cut to 68 chars and description to 149 for main's gates; RELATED: stroke and Medicare guides now name it (two inbound required). Checks: build 147 URLs; test.js 838/838; check-guides.js 11436/0; this page's 7 citations 200, 4 unrelated pre-existing 403s on township/city sites; mobile-nav skipped; quotecheck 8/8. Never merged; goes to the next daily cut.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#479"
+   },
+   "done_utc": "2026-12-24T03:04Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -41746,7 +41772,7 @@
   "picked": "none",
   "why": "Worked: planned search and demand (+0), model lens re-read against the private table, follow-up pool checked; stopped: no-worthwhile-work; resume: next Search Console read, an owner answer or a reply"
  },
- "last_verified_action": "ACQ-1592 done 2026-12-24T02:57Z: Independent reader (second agent, fresh context) checked every sentence drafts 83be571 changed in the dialysis page against Medicare.gov dialysis, ambulance an…",
+ "last_verified_action": "ACQ-1593 done 2026-12-24T03:04Z: Opened review PR #479 'Publish batch: 1 guide (parent on dialysis)' from claude/publish-batch-20261224-1, cut from main (not stacked on #384, which is held for…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -42832,20 +42858,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdYoruTpscy8aJWfyQ",
-   "utc": "2026-12-24T03:03Z",
+   "utc": "2026-12-24T03:04Z",
    "since_utc": "2026-12-24T02:42Z",
    "stock_ready_start": 33,
    "productive_min": 11,
    "time_s": {
     "planning": 222,
-    "tasks": 700
+    "tasks": 1106
    },
-   "mark_utc": "2026-12-24T02:57:22Z",
+   "mark_utc": "2026-12-24T03:04:08Z",
    "deliverables": [
     "guide:drafts 8c6641b",
     "review_packet:ops/reviews/parent-on-dialysis-assisted-living-or-nursing-home-illinois.md",
     "correction:drafts 83be571",
-    "verification:ops/reviews/parent-on-dialysis-assisted-living-or-nursing-home-illinois.md"
+    "verification:ops/reviews/parent-on-dialysis-assisted-living-or-nursing-home-illinois.md",
+    "publish_pr:#479"
    ]
   },
   "monitor": {
