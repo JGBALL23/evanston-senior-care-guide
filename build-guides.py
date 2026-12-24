@@ -32401,7 +32401,7 @@ def closing_stage_block(g):
                 'look up an Evanston nursing home or skilled nursing facility on '
                 'Medicare&rsquo;s Care Compare and in the state&rsquo;s records. '
                 '<a href="/guides/evanston-who-to-call/">%s</a> lists the public '
-                'offices and statewide lines with the hours each one gives; some '
+                'offices and statewide lines, with hours for some of them; some '
                 'answer only on weekdays, so check the hours before you '
                 'call.</p>\n</section>\n'
                 % (CARDS["nursing-homes-evanston"][1], CARDS["evanston-who-to-call"][1]))
