@@ -182,6 +182,28 @@ SRC = {
                         'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/home-health.html'),
     "medicare_complaints": ('Medicare.gov \u2014 Filing a complaint',
                             'https://www.medicare.gov/providers-services/claims-appeals-complaints/complaints'),
+    # Hospitals near Evanston, each for its own offices, numbers and patient
+    # rights only (ESCG worker ACQ-1629, read 24 Dec 2026).
+    "endeavor_patient_experience": ('Endeavor Health \u2014 Patient Experience and Advocacy',
+                                    'https://www.endeavorhealth.org/patients-visitors/patient-services/patient-experience'),
+    "endeavor_patient_rights": ('Endeavor Health \u2014 Patient rights and responsibilities',
+                                'https://www.endeavorhealth.org/policies/patient-rights-and-responsibilities'),
+    "endeavor_financial_assistance": ('Endeavor Health \u2014 Financial assistance',
+                                      'https://www.endeavorhealth.org/patients-visitors/billing-insurance/financial-assistance'),
+    "endeavor_evanston": ('Endeavor Health \u2014 Evanston Hospital',
+                          'https://www.endeavorhealth.org/locations/evanston-hospital'),
+    "endeavor_skokie": ('Endeavor Health \u2014 Skokie Hospital',
+                        'https://www.endeavorhealth.org/locations/skokie-hospital'),
+    "endeavor_glenbrook": ('Endeavor Health \u2014 Glenbrook Hospital',
+                           'https://www.endeavorhealth.org/locations/glenbrook-hospital'),
+    "endeavor_highland_park": ('Endeavor Health \u2014 Highland Park Hospital',
+                               'https://www.endeavorhealth.org/locations/highland-park-hospital'),
+    "endeavor_swedish": ('Endeavor Health \u2014 Swedish Hospital',
+                         'https://www.endeavorhealth.org/locations/swedish-hospital'),
+    "sfh_rights": ('Saint Francis Hospital, Evanston \u2014 Patient rights and responsibilities',
+                   'https://saintfrancisevanston.org/patients-visitors/patient-rights-responsibilities/'),
+    "sfh_financial": ('Saint Francis Hospital, Evanston \u2014 Financial assistance',
+                      'https://saintfrancisevanston.org/financial-assistance/'),
     "win_police": ('Village of Winnetka \u2014 Police Department',
                    'https://www.villageofwinnetka.org/198/Police'),
     "win_faq": ('Village of Winnetka \u2014 Frequently Asked Questions (Police and Fire)',
@@ -31162,6 +31184,143 @@ GUIDES = [
         ],
     },
 
+    {
+        "slug": "hospital-discharge-who-to-call-evanston",
+        "bridge": ("These numbers get you to the people planning the discharge; "
+                   "they cannot tell you what kind of care your parent needs next."),
+        "reviewed": "2026-12-24",
+        "title": "Who to Call at the Hospital When a Parent's Discharge Is Coming",
+        "h1": "Who to call at a hospital near Evanston when a parent&rsquo;s discharge is coming",
+        "desc": ("Case management, social services, patient experience and "
+                 "financial assistance numbers at hospitals near Evanston, and "
+                 "the Medicare fast appeal."),
+        "intent": "local / first call",
+        "answer": ("<strong>Ask for the hospital&rsquo;s case management or social "
+                   "services staff as soon as you hear a discharge date.</strong> "
+                   "They plan the discharge. Endeavor Health, which runs Evanston, "
+                   "Skokie, Glenbrook, Highland Park and Swedish hospitals, says a "
+                   "patient has the right to receive instructions about the care "
+                   "needed after discharge, including names and contact "
+                   "information. Saint Francis Hospital in Evanston says a patient "
+                   "has the right to be involved in the discharge plan and to file "
+                   "a grievance if they feel they are being discharged too early. "
+                   "If your parent is in the hospital on Medicare (Original "
+                   "Medicare or a Medicare health plan such as Medicare Advantage) "
+                   "and you think the discharge is too soon, the notice called the "
+                   "Important Message from Medicare explains how to ask for a fast "
+                   "appeal, no later than the day of the scheduled discharge; "
+                   "Medicare.gov adds that in a Medicare Advantage Plan you can "
+                   "also ask your plan for an appeal, under different rules."),
+        "sources": srcs("endeavor_patient_rights", "endeavor_patient_experience",
+                        "endeavor_financial_assistance", "endeavor_evanston",
+                        "endeavor_skokie", "endeavor_glenbrook",
+                        "endeavor_highland_park", "endeavor_swedish",
+                        "sfh_rights", "sfh_financial", "medicare_fast_appeals",
+                        "medicare_discharge_checklist"),
+        "body": [
+            ("Four kinds of office, and what each is for", [
+                "<p>Medicare&rsquo;s discharge planning checklist says that during a "
+                "stay in a hospital, nursing home or other care setting, "
+                "&ldquo;your doctor and the staff will work with you to plan for "
+                "your discharge&rdquo;, and that a family member or friend who may "
+                "be helping is one of the &ldquo;important members of the planning "
+                "team.&rdquo;</p>",
+                "<p>At a hospital, <strong>case management or social services</strong> "
+                "staff work on that plan with the patient and family: where your "
+                "parent goes next and what help is arranged. <strong>Patient experience</strong> "
+                "(called patient relations or patient advocacy at some hospitals) "
+                "takes concerns and complaints about care. <strong>Financial "
+                "assistance</strong> handles help with the hospital bill. The "
+                "hospital&rsquo;s <strong>main line</strong> reaches any of them "
+                "when a page gives no direct number. The numbers below are the "
+                "ones each hospital prints on its own pages; this page does not "
+                "rank or recommend any hospital.</p>",
+            ]),
+            ("Evanston Hospital (Endeavor Health)", [
+                "<p>2650 Ridge Ave., Evanston. Main line %s. Patient Experience "
+                "and Advocacy: %s. Endeavor&rsquo;s financial assistance page "
+                "gives %s for Evanston, Glenbrook, Highland Park and Skokie "
+                "hospitals. The hospital&rsquo;s own page does not print a case "
+                "management or social services number; ask for it through the "
+                "main line or the nursing unit.</p>"
+                % ('<a href="tel:+18475702000">(847) 570-2000</a>', '<a href="tel:+18475701536">(847) 570-1536</a>', '<a href="tel:+18475705000">(847) 570-5000</a>'),
+            ]),
+            ("Skokie Hospital (Endeavor Health)", [
+                "<p>9600 Gross Point Rd., Skokie. Main line %s. Patient Experience "
+                "and Advocacy: %s. Financial assistance: %s. The hospital&rsquo;s "
+                "own page does not print a case management or social services "
+                "number; ask for it through the main line or the nursing "
+                "unit.</p>" % ('<a href="tel:+18476779600">(847) 677-9600</a>', '<a href="tel:+18479336531">(847) 933-6531</a>', '<a href="tel:+18475705000">(847) 570-5000</a>'),
+            ]),
+            ("Glenbrook Hospital (Endeavor Health)", [
+                "<p>2100 Pfingsten Rd., Glenview. Main line %s. Social services: "
+                "%s. Patient Experience and Advocacy: %s. Financial assistance: "
+                "%s.</p>" % ('<a href="tel:+18476575800">(847) 657-5800</a>', '<a href="tel:+18475702091">(847) 570-2091</a>', '<a href="tel:+18476575603">(847) 657-5603</a>', '<a href="tel:+18475705000">(847) 570-5000</a>'),
+            ]),
+            ("Highland Park Hospital (Endeavor Health)", [
+                "<p>777 Park Ave. West, Highland Park. Main line %s. Social "
+                "services: %s. Patient relations: %s. Financial assistance: "
+                "%s.</p>" % ('<a href="tel:+18474328000">(847) 432-8000</a>', '<a href="tel:+18475702091">(847) 570-2091</a>', '<a href="tel:+18474802882">(847) 480-2882</a>', '<a href="tel:+18475705000">(847) 570-5000</a>'),
+            ]),
+            ("Swedish Hospital (Endeavor Health)", [
+                "<p>5140 N. California Ave., Chicago. General information %s. "
+                "Social services: %s, ext. 1607; the hospital says its social "
+                "services team is made up of licensed social workers. Patient "
+                "Experience and Advocacy: %s. Financial assistance: %s.</p>"
+                % ('<a href="tel:+17738788200">(773) 878-8200</a>', '<a href="tel:+17738788200">(773) 878-8200</a>', '<a href="tel:+17732932273">(773) 293-2273</a>', '<a href="tel:+17739893841">(773) 989-3841</a>'),
+            ]),
+            ("Saint Francis Hospital, Evanston", [
+                "<p>355 Ridge Avenue, Evanston. Main line %s. Its patient rights "
+                "page gives the Case Management Department&rsquo;s number, %s, "
+                "for information about advance health care directives. To file "
+                "a grievance, it says you may write, call or visit the hospital "
+                "at 355 Ridge Avenue or %s, and that the grievance committee "
+                "will send a written response within seven business days. "
+                "Patient Financial Services: %s.</p>"
+                % ('<a href="tel:+18473164000">847-316-4000</a>', '<a href="tel:+18473162230">847-316-2230</a>', '<a href="tel:+18473164000">847-316-4000</a>', '<a href="tel:+17739903289">773-990-3289</a>'),
+            ]),
+            ("Your parent&rsquo;s rights in the discharge", [
+                "<p>Endeavor Health&rsquo;s patient rights page says: &ldquo;You "
+                "have the right to receive instructions regarding any "
+                "post-discharge or post-procedure care, treatment or services and "
+                "provider follow-up appointment(s) you may need including names "
+                "and contact information.&rdquo; It also says a complaint can go "
+                "to the Illinois Department of Public Health, %s.</p>" % '<a href="tel:+18002524343">(800) 252-4343</a>',
+                "<p>Saint Francis Hospital&rsquo;s page says: &ldquo;You have the "
+                "right to be involved in the development and implementation of "
+                "your discharge plan. Upon your request, a friend or family member "
+                "may be provided this information also. You have the right to "
+                "file a grievance if you feel you are being discharged too "
+                "early.&rdquo;</p>",
+            ]),
+            ("If Medicare is paying and the discharge seems too soon", [
+                "<p>Medicare.gov says you &ldquo;may have the right to ask for a "
+                "fast appeal if you think your services are ending too soon (or "
+                "that you&rsquo;re being discharged too soon)&rdquo; from a "
+                "hospital, a skilled nursing facility and some other providers. "
+                "In a hospital, it says to follow the directions on the Important "
+                "Message from Medicare &ldquo;no later than the day you&rsquo;re "
+                "scheduled to be discharged from the hospital.&rdquo; In a "
+                "Medicare Advantage plan, Medicare.gov says you can ask your plan "
+                "for an appeal, but different rules apply. "
+                '<a href="/guides/medicare-fast-appeal-hospital-rehab-discharge/">How '
+                "the fast appeal works</a> has the details.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                '<p>If you think your parent cannot safely go home, see <a '
+                'href="/guides/hospital-discharge-not-safe-to-go-home/">what to do '
+                "when the hospital says your parent is ready to leave</a>. If the "
+                'next step is rehab, see <a href="/guides/rehab-hospital-or-nursing-home-rehab-medicare/">rehab '
+                "hospital or nursing home rehab</a>; if Medicaid will pay for a "
+                'nursing home, see <a href="/guides/illinois-medicaid-pending-nursing-home/">Medicaid '
+                'pending</a>. The one-page <a href="/downloads/hospital-discharge-questions.pdf">discharge '
+                "questions sheet</a> lists what to ask before the day.</p>",
+                "<p>Numbers and addresses are as printed on each hospital&rsquo;s "
+                "own pages on 24 December 2026; hospitals can change them, so the "
+                "sources below link to each page.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -31547,6 +31706,11 @@ RELATED = {
         "illinois-care-facility-complaint",
         "illinois-home-care-ombudsman-program",
         "illinois-home-caregiver-background-check"],
+    # 24 Dec 2026 (ESCG worker ACQ-1629).
+    "hospital-discharge-who-to-call-evanston": [
+        "hospital-discharge-not-safe-to-go-home",
+        "medicare-fast-appeal-hospital-rehab-discharge",
+        "illinois-medicaid-pending-nursing-home"],
     # Parent on dialysis (ESCG worker ACQ-1589, 24 Dec 2026).
     "parent-on-dialysis-assisted-living-or-nursing-home-illinois": [
         "does-medicare-pay-for-senior-care",
@@ -31961,7 +32125,9 @@ RELATED = {
         "memory-care-evanston",
         "couple-different-care-needs-assisted-living-illinois"],
     "hospital-discharge-not-safe-to-go-home": [
-        "parent-keeps-falling-at-home-illinois",
+        # 24 Dec 2026 (ESCG worker ACQ-1629): the hospital who-to-call page
+        # replaces the falls guide here (it keeps three inbound links).
+        "hospital-discharge-who-to-call-evanston",
         "rehab-hospital-or-nursing-home-rehab-medicare",
         # 17 Dec 2026 (ESCG worker ACQ-1241): the heart failure guide replaces
         # home-care-or-assisted-living-illinois here (it keeps seven other inbound links).
@@ -32029,7 +32195,9 @@ RELATED = {
         # 18 Dec 2026 (ESCG worker ACQ-1311): the stroke guide replaces
         # does-medicare-pay-for-senior-care here (it keeps four inbound links).
         "stroke-assisted-living-or-nursing-home-illinois",
-        "medicare-fast-appeal-hospital-rehab-discharge",
+        # 24 Dec 2026 (ESCG worker ACQ-1629): the hospital who-to-call page
+        # replaces the fast appeal guide here (the new page names it).
+        "hospital-discharge-who-to-call-evanston",
         "hospital-discharge-not-safe-to-go-home"],
     # 2026-11-30: adult day care guide (publish batch 20261130-1); named from
     # the Community Care Program and home-care-or-assisted-living guides.
@@ -33022,6 +33190,11 @@ CARDS = {
         "The state complaint line for licensed home health, home services "
         "and home nursing agencies, what to have ready, and when the Home "
         "Care Ombudsman or Adult Protective Services is the right call."),
+    "hospital-discharge-who-to-call-evanston": (
+        "Getting oriented",
+        "Who to call at the hospital when a discharge is coming",
+        "Case management, social services, patient experience and financial assistance numbers at hospitals near Evanston, as each prints them.",
+    ),
     "parent-on-dialysis-assisted-living-or-nursing-home-illinois": (
         "Medicare",
         "Parent on dialysis: assisted living or nursing home?",
