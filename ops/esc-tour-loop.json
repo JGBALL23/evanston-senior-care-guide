@@ -42937,21 +42937,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdbgVnzRpvYkNLuMbq",
-   "utc": "2026-12-24T15:32Z",
+   "utc": "2026-12-24T15:33Z",
    "since_utc": "2026-12-24T14:57Z",
    "stock_ready_start": 39,
    "time_s": {
     "planning": 90,
     "stock": 1399,
-    "tasks": 636
+    "tasks": 636,
+    "projects": 63
    },
-   "mark_utc": "2026-12-24T15:32:25Z",
+   "mark_utc": "2026-12-24T15:33:28Z",
    "stock_ready_last": 43,
    "productive_min": 4,
    "deliverables": [
     "stock:congregation +4 (ready 43 of 384)",
     "verification:ops/reviews/live/local-next-step-page-one.md",
-    "pr:PR #481 (claude/local-next-step-page-one, 7b67a8d)"
+    "pr:PR #481 (claude/local-next-step-page-one, 7b67a8d)",
+    "project:PJ03 execute"
    ]
   },
   "monitor": {
@@ -74147,7 +74149,7 @@
     "metric": "Genuine visitors per post by ref tag, checklist opens and tour-form views from them; posts removed or declined.",
     "why": "Scoreboard 23-26 Nov 2026: Facebook brought 16 of 25 genuine visitors; no other channel has produced a measured visitor. Frontier F05 left it on watch for operator supply.",
     "plan": "1 Investigate: which group posts brought visitors (ref tags), what each group's rules allow, which questions families ask there. 2 Strategy: a four-week calendar per town of genuinely useful posts answering real questions, each pointing to one sourced guide, within group rules. 3 Build: the post texts as prepared items for the outreach operator. 4 Execute only through the operator; measure each post; drop what does not work.",
-    "next_step": "tue-gvnb-1222 +48 h read at 24 Dec ~15:30Z and hol-rp-1223 +48 h read at 25 Dec (tagged landings, onward steps; Netlify site e25a95a5-7a87-4d1c-bae7-8c35d496dded); hol-wil-1221 +7 day read 28 Dec 16:07Z; the decision on posts after 18 Dec stays with the supervising session (ACQ-848)",
+    "next_step": "hol-rp-1223 +48 h read on 25 Dec ~16:30Z from the monitor's scoreboard rows and Netlify's last 24 h (tagged landings, onward steps); hol-wil-1221 +7 day read 28 Dec 16:07Z; the decision on posts after 18 Dec stays with the supervising session (ACQ-848)",
     "kill_when": "Four weeks of calendar with fewer than 10 genuine visitors in total, or group rules that forbid it.",
     "stage": "execute",
     "status": "waiting",
@@ -74285,10 +74287,16 @@
       "run": "cse_014eaiSeMXyKcw5MgptZZpz9",
       "result": "hol-wil-1221 +48 h read, 23 Dec 2026 16:3xZ (cse_014eaiSeMXyKcw5MgptZZpz9). Netlify observability, site e25a95a5-..., window 22 Dec 16:28Z to 23 Dec 16:27Z (the 24 hours the host keeps; hours 0-24 are gone). FACT: requests to /?ref=hol-wil-1221 or to the landed beacon with that tag, any user-agent class: 0. Browser urls_with_query top 100 (reaches count 1): no hol-wil-1221 address; referrer top 30: no facebook referrer at all in the window. Total to date: up to 4 genuine visitors, all on day one (21 Dec monitor note: 4 distinct facebook click ids followed by page requests); onward steps by tag (assessment, tour form) not separable in what is kept, none seen in hours 24-48; 0 tour requests. Beside it in the same window: hol-rp-1223 (Rogers Park, today) 1 browser landing with fbclid on the holiday-week tour guide; email follow-up tags (hol-fu-*, em-12xx) bring more browser page requests than any post in this window. Pattern across the last four post reads (hol-lf-1213, fb-lf-1215, hol-nsh-1218b, hol-wil-1221): 0-4 visitors each, all within the first day, no onward step. The decision on posts after 18 Dec stays with the supervising session (ACQ-848); +7 day read 28 Dec.",
       "stage": "execute"
+     },
+     {
+      "utc": "2026-12-24T15:33Z",
+      "run": "cse_014eaiSdbgVnzRpvYkNLuMbq",
+      "result": "24 Dec 15:4xZ read of tue-gvnb-1222 (+48 h): nothing to measure. The post was declined by the group on 22 Dec and never resubmitted (state.json, tue_gvnb_1222 DONE 23 Dec 00:27Z). Netlify observability (browser requests, URLs with query; retention clamps the window to 23 Dec 15:33Z - 24 Dec 15:40Z): no ?ref=tue-gvnb-1222 landing among the top 60 URLs. Tagged landings seen in that window came from the holiday follow-up emails (hol-fu-bgpd-ss 8 requests, hol-fu-apda-il 8, hol-fu-oflaw 5) and em-1214b (6 + 6), i.e. email, not Facebook. FACT: this team's Netlify logs hold 24 hours only, so a +48 h read has to be taken from the monitor's daily scoreboard rows, not from Netlify directly.",
+      "stage": "execute"
      }
     ],
-    "not_before_utc": "2026-12-24T15:30Z",
-    "updated_utc": "2026-12-23T16:28Z"
+    "not_before_utc": "2026-12-25T16:30Z",
+    "updated_utc": "2026-12-24T15:33Z"
    },
    {
     "id": "PJ04",
