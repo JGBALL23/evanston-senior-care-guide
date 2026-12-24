@@ -43340,9 +43340,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScmoBXKyuRXTQk71jX",
-   "utc": "2026-12-24T17:57Z",
+   "utc": "2026-12-24T17:59Z",
    "since_utc": "2026-12-24T17:57Z",
-   "stock_ready_start": 38
+   "stock_ready_start": 38,
+   "productive_min": 2,
+   "time_s": {
+    "planning": 75,
+    "lab: nothing found": 85
+   },
+   "mark_utc": "2026-12-24T17:59:40Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"
@@ -55825,9 +55831,9 @@
     "evidence": "The operator's Search Console record in state.json and scoreboard.search_console.",
     "output": "Demand topics for queries with no page; a title or description fix task for a low click-through page (search lane capacity permitting). No new read is a one-line result.",
     "why": "Real queries are the strongest demand evidence the site can get.",
-    "last_checked_utc": "2026-12-23T17:57Z",
-    "next_check_utc": "2026-12-24T17:57Z",
-    "last_result": "Checked the fire payload's Search Console block: read=2026-12-16T19:11Z, period 16 Nov to 13 Dec, older than the newest read on file (2026-12-19T15:31Z, 20 Nov to 17 Dec). No newer read exists, so no query or page could be re-placed on evidence not already used; nothing passed the gate, nothing was…",
+    "last_checked_utc": "2026-12-24T17:58Z",
+    "next_check_utc": "2026-12-25T17:58Z",
+    "last_result": "Payload read 2026-12-23T18:56Z (23 Nov-20 Dec) is the newest on file and was already used today by ACQ-1072, ACQ-1588, ACQ-1603, ACQ-1608. Rechecked the remaining clusters: Medicare+assisted living (~700 impressions, pos 30-75) is served by does-medicare-pay-for-senior-care with PR #474 pending, so…",
     "last_added": 0
    },
    {
@@ -55938,6 +55944,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-24T17:58Z search-console +0: Payload read 2026-12-23T18:56Z (23 Nov-20 Dec) is the newest on file and was already used today by ACQ-1072, ACQ-1588, ACQ-1603, ACQ-1608. Rechecked the remain…",
    "2026-12-24T14:28Z publish-ready +0: Qualifying pages: idph-list (open batch #384, held for owner line D) and parent-on-dialysis (open batch #479, ported from drafts 83be571 = current drafts HEAD;…",
    "2026-12-24T14:28Z draft-review +0: drafts vs main _dist/guides slug diff on 24 Dec: 2 pages not on main (licensed-assisted-living-near-evanston-idph-list, parent-on-dialysis-assisted-living-or-n…",
    "2026-12-24T14:02Z demand-questions +0: 24 Dec 14:0xZ: two public-question searches in family wording. (1) A parent's Social Security check and spend-down in Illinois assisted living: results were be…",
@@ -55996,8 +56003,7 @@
    "2026-12-20T13:30Z draft-review +0: drafts 0f1e780 vs main: two guide pages not on main; licensed-assisted-living-near-evanston-idph-list (packet, corrections verified, in #384) and parent-refuse…",
    "2026-12-20T13:27Z search-presence +0: 20 Dec 13:3xZ, research web-search index, 3 searches: respite care for elderly parent Evanston, memory care evanston il, Northbrook senior services who to call…",
    "2026-12-20T12:26Z operator-next +0: 20 Dec 12:4xZ: re-read state.json and growth.json changes since the 19 Dec 13:4xZ pass. Only commit fba1a33 (supervisor daily check, 09:57Z) touched them: log …",
-   "2026-12-20T02:13Z asset-gaps +0: 20 Dec 02:3xZ: no Search Console read newer than the 19 Dec Chrome read (already swept 14:33Z and by the 00:49Z build plan). New tonight: Netlify totals 19 Dec…",
-   "2026-12-20T00:47Z publish-ready +0: The only qualifying drafts page (licensed-assisted-living-near-evanston-idph-list) is already in open publish batch #384, held for the owner (line D). No other…"
+   "2026-12-20T02:13Z asset-gaps +0: 20 Dec 02:3xZ: no Search Console read newer than the 19 Dec Chrome read (already swept 14:33Z and by the 00:49Z build plan). New tonight: Netlify totals 19 Dec…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -76578,10 +76584,10 @@
      "marker": null
     },
     "local-seo": {
-     "last_utc": "2026-12-23T21:44Z",
-     "run": "cse_014eaiSbJ3JpttGCHUuy4xPj",
+     "last_utc": "2026-12-24T17:59Z",
+     "run": "cse_014eaiScmoBXKyuRXTQk71jX",
      "project": null,
-     "result": "Lens local-seo, 23 Dec. Evidence: Make Search Console read of 23 Dec (23 Nov to 20 Dec, fact): local decision queries all sit at positions 53 to 91 with 0 clicks: 'assisted living cost evanston il' 47 impressions at 72.9; 'memory care evanston il' 24 at 78.1; 'dementia care evanston il' 20 at 90.7; 'nursing home(s) evanston il' 16 and 15 at 80 to 85; 'ccrc evanston il' 8 and 'life care community evanston il' 7 at 65 to 73; /assisted-living-evanston/ 313 impressions at 72.7. /guides/nursing-homes-evanston/ shows only 1 impression although its own queries have 31 (fact; hypothesis: Google serve…",
+     "result": "Lens local-seo, 24 Dec 2026 (cse_014eaiScmoBXKyuRXTQk71jX). Look made today outside the repository. Sources read today: web results page for \"adult day care Evanston IL\" (caring.com, bbb.org, epl.org, cje.net, care.com, cityofevanston.org); web results page for \"memory care Evanston IL\" (aplaceformom.com, caring.com, seniorly.com, alzheimers.net, visitingangels.com, assistedlivingmagazine.com, cityofevanston.org); epl.org community organizations directory (HTTP 404 on both the category and the root path today, curl); Make Search Console read of 23 Dec (ops/research/gsc-2026-12-23-make.md). Ca…",
      "marker": "2026-12-23T18:56Z"
     },
     "retrospective": {
@@ -76628,6 +76634,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-24T17:59Z",
+     "run": "cse_014eaiScmoBXKyuRXTQk71jX",
+     "lens": "local-seo",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens local-seo, 24 Dec 2026 (cse_014eaiScmoBXKyuRXTQk71jX). Look made today outside the repository. Sources read today: web results page for \"adult day care Evanston IL\" (caring.com, bbb.org, epl.org, cje.net, care.com, cityofevanston.org); web results page for \"memory care Evanston IL\" (aplaceformom.com, caring.com, seniorly.com, alzheimers.net, visitingangels.com, assistedlivingmagazine.com, cityofevanston.org); epl.org community organizations directory (HTTP 404 on both the category and the root path today, curl); Make Search Console read of 23 Dec (ops/research/gsc-2026-12-23-make.md). Candidates weighed: 1) Adult day near Evanston: FACT the first page is thin (one national directory, BBB category lists, the library's directory, the provider's own pages; no editorial local answer). Our /guides/adult-day-care-evanston/ had 18 impressions at position 29.9 in the 23 Dec read. It is the \"ten_times\" of EASIER-LOCAL-SEARCHES, whose scale_when (respite or groups page moving) has not been met; the read that decides it is the first one ending after 27 Dec. Recorded as evidence for that play, not built. 2) Memory care Evanston: FACT page one is held by three national directories and a home-care franchise; not weak. /guides/memory-care-evanston/ went live 22 Dec, after the read's window. Nothing to build before a read. 3) Evanston Public Library community organizations directory as a listing route: FACT its pages answer 404 today (the search index still lists them). DROP for now; reopen if the library republishes a directory. Verdict: empty sprint. The weak first page found (adult day) belongs to a running experiment whose own scale rule waits for the next Search Console read; nothing new was worth building today."
+    },
     {
      "utc": "2026-12-24T17:31Z",
      "run": "cse_014eaiSaX5778zpeDRK667vo",
@@ -77376,20 +77394,6 @@
      "minutes": 0,
      "quick": true,
      "result": "LAB LOOK, lens model (How this becomes a business), 22 Dec 2026, session cse_014eaiSeVDarDwgGDU12NpTm. Worked in the private table (row of 22 Dec on revenue independent of community money, the owner's employer and local traffic); only that the look was made is recorded here. Sources read today (through a sub-agent, then weighed here): ftc.gov (Endorsement Guides FAQ on affiliate disclosure); ui.awin.com (two merchant program pages); flexoffers.com (two program pages); harvardhealth.org/licensing; shrm.org (caregiving benefits article); aarp.org (Community Challenge 2026 eligibility); evanstonforever.org (Fall 2025 grant RFP). Candidates weighed: (1) affiliate links on the statewide product pages: open to a small site, but near-zero yield at today's traffic and a commercial link on pages presented as independent, which is the owner's call; (2) content licensing to employers and health systems: a version of the services path he deferred on 19 Dec; (3) grants: closed to for-profit entities and individuals on both programs read. Verdict: empty sprint. No way of earning here is independent of the main constraint (families reaching the guide) or of his choice among the paths already in the private table; nothing built, nothing proposed to anyone."
-    },
-    {
-     "utc": "2026-12-22T02:47Z",
-     "run": "cse_014eaiSdBaARqyYEjgUMYrtr",
-     "lens": "experiments",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/research/home-care-directory-freshness-2026-12-22.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": false,
-     "result": "{\"lens\":\"experiments\",\"question\":\"Has the condition ACQ-1401 (HOME-CARE-STATE-LIST) waits for arrived: IDPH's flyer under P.A. 104-0666, or a current official list of licensed home services agencies?\",\"read\":[\"IDPH Home Services Agencies page (22 Dec)\",\"IDPH Home Services FAQ (22 Dec)\",\"data.illinois.gov 9miz-pbzm metadata and rows (22 Dec)\"],\"result\":\"No flyer published. The IDPH-linked directory was refreshed 16 Nov 2026 (not Oct 2024 as noted 19 Dec): 1,244 rows, 291 with a lapsed expiry date; 159 agencies in Evanston and 15 nearby towns, 129 unexpired. The list is usable only with a verify-with-IDPH caveat; the experiment still waits for the flyer. Report: ops/research/home-care-directory-freshness-2026-12-22.md\",\"project\":\"none\"}"
     }
    ],
    "lenses": [
@@ -77540,9 +77544,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
+    "empty_streak": 1,
     "empty_minutes": 0,
-    "last_utc": "2026-12-24T17:31Z",
+    "last_utc": "2026-12-24T17:59Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
