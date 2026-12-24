@@ -544,21 +544,6 @@
    "progress": "24 Dec 2026 (cse_014eaiSbcPcXfd4J8zpr9eVe): blocked; no read attempted past the bot check."
   },
   {
-   "id": "ACQ-1646",
-   "task": "CUT A SECOND PACKAGE TODAY, NOW. The owner, 24 Dec 17:23 Chicago: 'Begin immediately. Your response should include actual work completed alongside your strategy.' Take the review pull requests that are open, reader-verified and not held: #482, #483, #484, #485, #487, #488 (the publish batch), #489, #490, #491, #492, #493. #481 says 'review only': take it only if nothing it links is a held page, and say which it is. By the package routine: each at its verified head; where two of them change the same lines of build-guides.py, resolve by hand and read every page the resolution touched again as built; all suites and the browser gate on the final tree; controller/package and the first line of owner_review_needed written as for the morning's package. OUT as always: line D (#384, #418, #432 to #439), line C (#307), #77, #76, #17. The supervising session reads the package by the full merge rule and merges it tonight. One package a day was the supervising session's scheduling and never the owner's rule (ops/GOVERNANCE.md, the registers of 22 Dec).",
-   "workstream": "publish",
-   "lane": "publish",
-   "source": "supervisor",
-   "key": "package-evening-20261224",
-   "priority": 1,
-   "evidence": "State branch aa15abea (24 Dec 23:20Z): six reader-verified review pull requests from this evening's session (#489 to #493) and six from the day (#482 to #485, #487, #488). The owner's message of 24 Dec 17:23 Chicago (owner_decisions, same day).",
-   "expected_tour_acquisition_value": "The page of who to call at each hospital, guide endings by the reader's stage, search words in five titles, the sibling line on 61 guides and the page for organisations are live tonight instead of tomorrow morning: each is an answer to a weakness the owner named (no click from decision searches, few routes to an ask, two listings from 52 answering organisations).",
-   "executor": "worker (the pull request; the supervising session merges)",
-   "done_when": "One package pull request is open with its test record, or the reason a pull request stayed out is written; nothing is merged by the worker.",
-   "status": "ready",
-   "found_utc": "2026-12-24T23:29Z"
-  },
-  {
    "id": "ACQ-1648",
    "task": "THE LARGEST FAMILY OF SEARCHES THE SITE IS SHOWN FOR HAS NO PAGE OF ITS OWN: MEDICARE AND ASSISTED LIVING. FACT (Search Console, 28 days to 23 Dec, ops/cloud.json): the searches 'does medicare pay for assisted living' and its variants bring about 510 impressions at positions 15 to 81 and no click; the Illinois form ('does medicare pay for assisted living in illinois') stands at 59 to 74; all are answered by one broad page, /guides/does-medicare-pay-for-senior-care/ (969 impressions in 28 days, position 45.7, no click). A family that asks this is working out how to pay for a place: it is a deciding family. BUILD, under the routine with its reader: a page that answers exactly that question for Illinois in its first 40 words (Medicare does not pay for the room, the meals or the help of assisted living; what Medicare does pay for while someone lives there: doctor visits, therapy, home health and hospice under their own rules; what does pay in Illinois: the Supportive Living Program for those who qualify for Medicaid, long-term care insurance, veterans' benefits, private funds), each statement from medicare.gov, cms.gov, hfs.illinois.gov or the statute, with the year; the searcher's own words in the title and the first heading ('Does Medicare pay for assisted living in Illinois?'); then the three or four variants a family types next, each answered in two sentences with its source ('how much', 'does Medicaid', 'memory care', 'independent living'). Link it from the broad page's first screen and from the payment tool's guides; its closing step is the decision block. A second page only where a variant needs its own answer (Medicaid and assisted living in Illinois may already be the Supportive Living page: link, do not repeat). A research read of the same evening (ops/research, 'illinois-search-clusters') follows; start from the facts above and correct against it when it is on file.",
    "workstream": "build",
@@ -43125,6 +43110,28 @@
    },
    "done_utc": "2026-12-24T23:37Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1646",
+   "task": "CUT A SECOND PACKAGE TODAY, NOW. The owner, 24 Dec 17:23 Chicago: 'Begin immediately. Your response should include actual work completed alongside your strategy.' Take the review pull requests that are open, reader-verified and not held: #482, #483, #484, #485, #487, #488 (the publish batch), #489, #490, #491, #492, #493. #481 says 'review only': take it only if nothing it links is a held page, and say which it is. By the package routine: each at its verified head; where two of them change the same lines of build-guides.py, resolve by hand and read every page the resolution touched again as built; all suites and the browser gate on the final tree; controller/package and the first line of owner_review_needed written as for the morning's package. OUT as always: line D (#384, #418, #432 to #439), line C (#307), #77, #76, #17. The supervising session reads the package by the full merge rule and merges it tonight. One package a day was the supervising session's scheduling and never the owner's rule (ops/GOVERNANCE.md, the registers of 22 Dec).",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "supervisor",
+   "key": "package-evening-20261224",
+   "priority": 1,
+   "evidence": "State branch aa15abea (24 Dec 23:20Z): six reader-verified review pull requests from this evening's session (#489 to #493) and six from the day (#482 to #485, #487, #488). The owner's message of 24 Dec 17:23 Chicago (owner_decisions, same day).",
+   "expected_tour_acquisition_value": "The page of who to call at each hospital, guide endings by the reader's stage, search words in five titles, the sibling line on 61 guides and the page for organisations are live tonight instead of tomorrow morning: each is an answer to a weakness the owner named (no click from decision searches, few routes to an ask, two listings from 52 answering organisations).",
+   "executor": "worker (the pull request; the supervising session merges)",
+   "done_when": "One package pull request is open with its test record, or the reason a pull request stayed out is written; nothing is merged by the worker.",
+   "status": "done",
+   "found_utc": "2026-12-24T23:29Z",
+   "result": "Second package of 24 Dec cut as PR #495 (branch claude/package-20261224-2, head 61ac0e2): #488, #481, #482, #483, #484, #485, #487, #489, #490, #491, #492, #493 and #494 (#494 was verified this session), each at its verified head. #490 conflicted with #488 in build-guides.py: a union of additions on both sides (SRC, GUIDES, related, cards), resolved by hand and rebuilt; both new pages are byte-identical to their own branches' builds. #481 links only live pages (/assisted-living-evanston/ and the record pages already on main), no held page. The disclosure question that #491/#481 raise is under 'Look at these'. All suites pass: build 150 URLs with git status empty; test.js 838/838; check-guides 11595/0; paying_nav and pay_plan pass; 9 mjs and 10 py pass; direct_inquiry 29/29; browser gate 381/381. Not run here: browser-test.mjs (Windows Edge path). OUT: line D, line C, #77, #76, #17. controller/package and owner_review_needed line 1 rewritten. Not merged by the worker.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #495"
+   },
+   "done_utc": "2026-12-24T23:48Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -43135,7 +43142,7 @@
   "picked": "ACQ-1626 done, ACQ-1628 done, ACQ-1629 done, ACQ-1631 done, ACQ-1632 done, ACQ-1627 done, ACQ-1634 done, ACQ-1635 done, ACQ-1636 done, ACQ-1637 done, ACQ-1638 done, ACQ-1639 done, ACQ-1640 done, ACQ-1642 done, ACQ-1643 done, ACQ-1644 done, ACQ-1645 done, ACQ-1630 ready (ranked list done), ACQ-1633 ready ((2) PR #493, (3) ranked), ACQ-1641 ready (needs a browser)",
   "why": "Worked: 6 reader-verified review PRs (#489 for-organizations page, #490 hospital who-to-call guide, #491 closing by stage, #492 titles, #493 sibling line) and 2 form checks for 28 Dec; stopped: context-full; resume: ready tasks ACQ-1630, ACQ-1633, ACQ-1641"
  },
- "last_verified_action": "ACQ-1646 done 2026-12-24T23:37Z: Independent reader agent checked every sentence that commit e2c5f5d (PR #494) changed in illinois-benefit-access-program: quotecheck 19/19 FOUND; the Skokie, N…",
+ "last_verified_action": "ACQ-1646 done 2026-12-24T23:48Z: Second package of 24 Dec cut as PR #495 (branch claude/package-20261224-2, head 61ac0e2): #488, #481, #482, #483, #484, #485, #487, #489, #490, #491, #492, #49…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43170,6 +43177,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
+  "PACKAGE 24 Dec, evening (one merge, about 10 minutes): merge #495. It holds two new guides (report a home care agency; who to call at a hospital near Evanston when a discharge is coming), a page for organizations, and ten changes to live guides (#481 to #494, every one checked by an independent automated reader). LOOK AT THIS FIRST: #491 and #481 link /assisted-living-evanston/ from decision guides without the employment sentence, as six live guides already do. Whether that link needs the sentence is your call; 'package without #491 and #481' leaves them out. After the merge nothing else is needed: the publish task takes it live.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "C. Tag by arrival channel (a) the two tour-form views and (b) the payment tool's start and finish: the tour-form beacons and the payment tool beacons get the same ?s=<channel> the other tour-path beacons already carry, so each can be read by the post or email that brought the family (the goal's number 2). Yes = the code of C (ACQ-1009: two app.js beacon calls, two test.js tracking lines re-pinned; built and passing 13 Dec) and of #307 (paying-nav.js; left out of today's package because the privacy notice would otherwise be untrue), plus ONE changed sentence in the privacy notice's list ('How visits are counted'), which would then read word for word: “The same one-word note of how you arrived is also attached when you start the questions, open the tour questions, click the tour checklist link, finish the questions, open the tour-inquiry form, submit the form, start or finish the payment navigator, or click through to Westminster Place.” Nothing else in the notice changes; no new data, no cookie, no field or consent change. 1 minute. Tried: every other tour-path step is already tagged; stopped by: what the privacy notice says is yours. Checked 15 Dec (ACQ-1076): with C, every tour-path step carries the note; nothing else needs a change to the notice.",
   "D. THE COMMUNITY PAGES, PREPARED FOR YOUR REVIEW (your words of 19 Dec: 'Prepare the widened Line D community comparison pages for my review before publication.'). All are drafts, none is published, and each stays out of every package until you say yes to it by name: #432 the four licensed Evanston establishments side by side on /assisted-living-evanston/; #433 memory care in Evanston; #434 the eight Evanston nursing homes with Medicare's record; #435 and #436 a record page by community name (Highlands at Westminster Place; Trulee Evanston); #437 what each community publishes about price; #438 life plan communities in Evanston; and the two older ones, #418 and #384. #439 (prepared by another assistant under your account) is held the same way: nobody merges, closes or edits it without your word. Each draft has a one-screen note with your choices in ops/reviews/owner/. The page of all communities (ACQ-1435) waits for your answers: its design (#439's cards built from the verified register, or #439 as it is); what a page says where it names Ten Twenty Grove; whether clicks to each community's own site are counted (one new line in the privacy notice); the referrer header; approval once per template instead of once per page; a community's name in a page's address and heading. One fact for #433 and #435: Westminster Place's own page (read 20 Dec) places its memory care in the Foster Pavilion of the McGaw Care Center; with your word the pages can say that instead of 'ask which license covers it'. CHECKED 20 Dec by the supervising session: every record cell of #432, #433, #435, #436, #418 and #384 against the State's lookup, #434's eight nursing homes against CMS's own data, and every quotation and dollar figure of #432, #437 and #438 against the communities' own pages: all match, nothing to correct. Recommendation: yes page by page, the license-status row left out of the first set. About 20 minutes for the set. The audit's question that goes with it: do record and comparison pages count against your daily limit on new pages once you have approved their template? Recommendation: no; each still passes the daily review before it publishes, every State-record cell matched by the supervising session's own read. Stopped by: what your site says about your employer and its neighbours is yours.",
@@ -44222,16 +44230,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbcPcXfd4J8zpr9eVe",
-   "utc": "2026-12-24T23:38Z",
+   "utc": "2026-12-24T23:48Z",
    "since_utc": "2026-12-24T23:21Z",
    "stock_ready_start": 41,
    "time_s": {
-    "tasks": 1015
+    "tasks": 1668
    },
-   "mark_utc": "2026-12-24T23:37:55Z",
-   "productive_min": 3,
+   "mark_utc": "2026-12-24T23:48:48Z",
+   "productive_min": 4,
    "deliverables": [
-    "verification:ops/reviews/live/illinois-benefit-access-program.md"
+    "verification:ops/reviews/live/illinois-benefit-access-program.md",
+    "publish_pr:PR #495"
    ]
   },
   "monitor": {
@@ -55656,20 +55665,27 @@
   },
   "procedure": "v5 (14 Dec 2026): the text of v4.4.1 in a core (the Airtable field, 28,860 characters) and annexes (ops/procedure, printed per step with `annex NAME`); helper 4.12.1. Before it: v4.3.3 with the daily package and the independent reader (25 Nov 2026 15:29Z: a reviewer agent inside the session checks what the session wrote, so a check no l",
   "package": {
-   "pr": 480,
-   "branch": "claude/package-20261224",
-   "head": "2ea44485ad81028a78c7d59e5dcabbe77701b2fd",
-   "cut_utc": "2026-12-24T14:0xZ",
+   "pr": 495,
+   "branch": "claude/package-20261224-2",
+   "head": "61ac0e2c6a8a841064964a8f4f1178b207c11b0f",
+   "cut_utc": "2026-12-24T23:48Z",
    "contains": [
-    479,
-    474,
-    475,
-    476,
-    477,
-    478
+    488,
+    481,
+    482,
+    483,
+    484,
+    485,
+    487,
+    489,
+    490,
+    491,
+    492,
+    493,
+    494
    ],
    "batch": 488,
-   "accuracy": null,
+   "accuracy": 485,
    "out": [
     {
      "n": 384,
@@ -55716,8 +55732,8 @@
      "why": "line C (excluded)"
     }
    ],
-   "cut_by": "cse_014eaiScj9CBPhYxwBZkbBuf",
-   "checks": "build 147 URLs, git status empty; test.js 838/838; check-guides 11436/0; test_paying_nav 1046494/0; direct_inquiry 29/29; tools tests 9 mjs + 10 py pass; browser gate 381/381; 0 suites not run",
+   "cut_by": "cse_014eaiSbcPcXfd4J8zpr9eVe",
+   "checks": "build 150 URLs, git status empty; test.js 838/838; check-guides 11595/0; test_paying_nav 1046494/0; test_pay_plan 706670/0; direct_inquiry 29/29; tools tests 9 mjs + 10 py pass; browser gate 381/381; not run here: browser-test.mjs (Windows Edge path)",
    "excluded": [
     307,
     384,
@@ -55820,8 +55836,7 @@
    },
    "released_1220": "#444 (hello@ as the public contact in every page footer and on the sourcing page) left the excluded list at 2026-12-20T22:20Z: gates 1 (19:27Z), 2 (19:42Z) and 5 (17:35:47Z) of ops/operator/sender-transition.md are recorded as passed (owner_decisions 2026-12-20T16:43Z). It goes into the next cut (queue task with the key package-444-hello-20261220). #445 (the privacy notice's removal address; the audit's branch claude/privacy-contact-hello) is released by the same gates (owner_decisions 2026-12-20T17:32Z) but STAYS ON THE EXCLUDED LIST so that no cut carries it: the supervising session merges it as its own pull request right after the package of 21 Dec, in the same publish. #445's head is 963d312c since 2026-12-20T22:24Z: one commit of the supervising session, in which the dated note in the page's source says 'the earlier Gmail address' instead of spelling it; the visible notice is unchanged, staged/privacy.html and _dist/privacy.html are byte-identical and node test.js passes 838 of 838. A 'hold 445' of the owner, or #445 closed by him, before the day block of 21 Dec stops the merge.",
    "released_1221": "#445 (the privacy notice's removal address) was merged by the supervising session as its own pull request at 2026-12-21T15:21Z, right after package #449 (15:16Z); both are live since 15:34Z. It leaves the excluded list. No 'hold 445' was on record (owner_decisions read at 15:11Z and 15:20Z).",
-   "supervisor_note_1222": "2026-12-22T15:30Z merged by the supervising session at the cut's own head c94eff1c (main cec82649, tree 8232867b = the tree my suites, browser gate, quotation and number checks ran on); live with the 16:27Z publish. The ten pull requests it carried show as merged. PACKAGES ARE MERGED BY THE SUPERVISING SESSION AT THE DAY BLOCK (15:10Z), every day, under the owner's standing yes; a built pull request waits for the next cut, not for the owner. Nothing of line D (#432 to #439, #418, #384) goes into a cut before his yes; #307 (line C) the same. LINE E IS RELEASED (owner's words of 22 Dec 14:58Z) but #428 itself is never merged (it carries #427): the re-cut named in task elderwerks-listing-recut-20261222 goes into the package of 23 Dec.",
-   "merged_utc": "2026-12-24T15:17Z"
+   "supervisor_note_1222": "2026-12-22T15:30Z merged by the supervising session at the cut's own head c94eff1c (main cec82649, tree 8232867b = the tree my suites, browser gate, quotation and number checks ran on); live with the 16:27Z publish. The ten pull requests it carried show as merged. PACKAGES ARE MERGED BY THE SUPERVISING SESSION AT THE DAY BLOCK (15:10Z), every day, under the owner's standing yes; a built pull request waits for the next cut, not for the owner. Nothing of line D (#432 to #439, #418, #384) goes into a cut before his yes; #307 (line C) the same. LINE E IS RELEASED (owner's words of 22 Dec 14:58Z) but #428 itself is never merged (it carries #427): the re-cut named in task elderwerks-listing-recut-20261222 goes into the package of 23 Dec."
   },
   "next_discovery": "Ready: ACQ-1630 (build the in-person Benefit Access help page, then Medicaid application help), ACQ-1633 (1) caregiver gatherings (needs a citable host), ACQ-1641 (Skokie rereview, needs a browser). Waiting on Joseph: merges of PRs #489-#493 (checks for hospital offices and for-organizations links wait for them), the community checks cc-1228m/t/r (his employer), and the disclosure question in PR #491.",
   "addenda": [
@@ -56050,7 +56065,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     488
+     495
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
