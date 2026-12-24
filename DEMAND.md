@@ -9,7 +9,7 @@ anyone's post, or anything personal. This repository is public.
 When a draft is written for a topic, move it to **Done** with the date.
 
 ## Open
-(none yet: the ESCG worker built the last open topic on 2026-12-24)
+- What must my parent's Illinois assisted living contract include, and should I sign it as the responsible party? Evidence: Search Console query with impressions for this site, 2026-12-23 read (period 2026-11-23 to 2026-12-20); Search Console query with impressions for this site (care home terms and conditions), same read; question families asked in public, national caregiver Q&A forum, 2023-10-12 (as recorded under Done, 2026-11-23). Sources found: 210 ILCS 9/90 (Assisted Living and Shared Housing Act, contents of the establishment contract, 20 required elements including the resident's designated representative; P.A. 104-191, eff. 1-1-26) and 77 Ill. Adm. Code 295. Not covered by: illinois-nursing-home-responsible-party (nursing homes only), assisted-living-quote-checklist-illinois. Added by the ESCG worker 2026-12-24.
 
 ## Done
 - My parent is on kidney dialysis (or about to start it): can they live in an Illinois assisted living or memory care community near Evanston, or does it have to be a nursing home, and how do they get to dialysis three times a week and what does Medicare pay for (treatments, rides)? Evidence: question families asked in public, national family-caregiver forum, 2026-12-22. Built by the ESCG worker 2026-12-24 as parent-on-dialysis-assisted-living-or-nursing-home-illinois (cse_014eaiSdYoruTpscy8aJWfyQ).
