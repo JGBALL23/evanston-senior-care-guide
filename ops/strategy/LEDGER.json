@@ -1297,6 +1297,106 @@
    "updated_utc": "2026-12-24T20:47Z",
    "updated_by": "cse_014eaiScE4hrUeb8wF9prcnf",
    "first_utc": "2026-12-24T20:07Z"
+  },
+  {
+   "id": "CLOSING-BY-STAGE",
+   "approach": "A closing step that fits the reader's stage, above the unchanged assessment block: decision-stage guides link the local comparison page; discharge-week guides link the nursing home check and who to call",
+   "status": "running",
+   "hypothesis": "A reader who already knows the level reaches the page that carries the disclosed ask instead of being sent back to a quiz; a family in discharge week reaches places and telephones.",
+   "tried": "24 Dec 2026 (ACQ-1631, cse_014eaiSf3scpLm3ecZUYqzhj): built on 11 guides as PR #491 (f13e68a, corrections 68ba195).",
+   "result": "Not live yet.",
+   "why": "ops/research/conversion-path-2026-12-24.md: 80 of 85 qualified visitors in 28 days never start the questions; every guide ended in the same block.",
+   "unknown": "Whether tour-form views rise above 6 in 28 days (the research's bar: 11 or more).",
+   "reopen_when": "Running.",
+   "sources": "PR #491; ops/reviews/live/closing-by-stage.md",
+   "volume": {
+    "attempt": "One closing section on one guide whose reader is at a known stage.",
+    "now": "11 guides in PR #491, not merged.",
+    "result": "None yet.",
+    "ceiling": {
+     "what": "The merge of PR #491.",
+     "held_by": "owner"
+    },
+    "ten_times": "More guides classified by stage once the first 11 are read; the supply is the library itself.",
+    "scale_when": "Tour-form views in 28 days after the merge reach 11 or more, or requests to the linked pages from these guides rise.",
+    "stop_when": "28 days after merge with no change in tour-form views or linked-page requests: revert f13e68a and 68ba195.",
+    "next_step": "Read tour-form views and requests to /assisted-living-evanston/, /guides/nursing-homes-evanston/ and /guides/evanston-who-to-call/ 28 days after the merge. Undo: git revert of the PR's commits.",
+    "who": "worker",
+    "blocked_by": "PR #491 merge",
+    "updated_utc": "2026-12-24T22:54Z",
+    "changes": [
+     {
+      "utc": "2026-12-24T22:54Z",
+      "by": "cse_014eaiSf3scpLm3ecZUYqzhj",
+      "keys": [
+       "attempt",
+       "blocked_by",
+       "ceiling",
+       "next_step",
+       "now",
+       "result",
+       "scale_when",
+       "stop_when",
+       "ten_times",
+       "who"
+      ]
+     }
+    ]
+   },
+   "updated_utc": "2026-12-24T22:54Z",
+   "updated_by": "cse_014eaiSf3scpLm3ecZUYqzhj",
+   "first_utc": "2026-12-24T22:54Z",
+   "running_since_utc": "2026-12-24T22:54Z"
+  },
+  {
+   "id": "TITLES-QUERY-WORDS",
+   "approach": "The words families type, in the titles and descriptions of pages already standing at 4 to 30",
+   "status": "running",
+   "hypothesis": "A page already on the first or second results page wins clicks when its title carries the words of the search, or its description the answer.",
+   "tried": "24 Dec 2026 (ACQ-1632, cse_014eaiSf3scpLm3ecZUYqzhj): five pages, one change each, PR #492 (a309600). Baseline Search Console 23 Nov-20 Dec: skokie-who-to-call 10 impr 0 clicks 11.5; senior-transportation-evanston 10/0/8.7; medication-help 51/1/6.5; come-and-go 31/0/7.1; must-provide 27/0/7.6.",
+   "result": "Not live yet.",
+   "why": "ops/research/audience-and-channels-2026-12-24.md section 4: directories hold the head terms; clicks in 60 days can come from pages at 4 to 30.",
+   "unknown": "Whether one change moves click-through at these impression counts (10 to 51 in 28 days).",
+   "reopen_when": "Running.",
+   "sources": "PR #492",
+   "volume": {
+    "attempt": "One title or description change on one page already at 4 to 30, read 28 days later.",
+    "now": "5 pages in PR #492, not merged.",
+    "result": "None yet.",
+    "ceiling": {
+     "what": "The merge of PR #492; then the number of pages at 4 to 30 whose title lacks the search words.",
+     "held_by": "owner"
+    },
+    "ten_times": "Ten times needs Search Console query-by-page data for each page (the Make read gives queries and pages separately).",
+    "scale_when": "At least two of the five pages gain clicks in the 28 days after merge at similar impressions.",
+    "stop_when": "No page gains a click in 28 days: revert a309600.",
+    "next_step": "Read the five pages' clicks and positions in the first Search Console read 28 days after the merge. Undo: git revert a309600.",
+    "who": "worker",
+    "blocked_by": "PR #492 merge",
+    "updated_utc": "2026-12-24T22:54Z",
+    "changes": [
+     {
+      "utc": "2026-12-24T22:54Z",
+      "by": "cse_014eaiSf3scpLm3ecZUYqzhj",
+      "keys": [
+       "attempt",
+       "blocked_by",
+       "ceiling",
+       "next_step",
+       "now",
+       "result",
+       "scale_when",
+       "stop_when",
+       "ten_times",
+       "who"
+      ]
+     }
+    ]
+   },
+   "updated_utc": "2026-12-24T22:54Z",
+   "updated_by": "cse_014eaiSf3scpLm3ecZUYqzhj",
+   "first_utc": "2026-12-24T22:54Z",
+   "running_since_utc": "2026-12-24T22:54Z"
   }
  ]
 }

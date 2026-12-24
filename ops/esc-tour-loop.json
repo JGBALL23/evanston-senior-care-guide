@@ -570,19 +570,34 @@
    "found_utc": "2026-12-24T22:09Z"
   },
   {
-   "id": "ACQ-1638",
-   "task": "Verify the closing-step sentences commit f13e68a (branch claude/closing-by-stage-20261224) adds to 11 live guides",
+   "id": "ACQ-1639",
+   "task": "Verify the corrections to the closing steps (PR #491, commit 68ba195)",
    "workstream": "build",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:closing-by-stage:f13e68a",
+   "key": "verify-live:closing-by-stage:68ba195",
    "priority": 1,
-   "evidence": "ACQ-1631 build commit f13e68a",
+   "evidence": "ops/reviews/live/closing-by-stage.md; corrections in 68ba195",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (independent reader agent started inside the session)",
-   "done_when": "each changed sentence re-read against the page it describes; packet ops/reviews/live/closing-by-stage.md with its last line",
+   "done_when": "each changed sentence re-read; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-24T22:37Z"
+   "found_utc": "2026-12-24T22:53Z"
+  },
+  {
+   "id": "ACQ-1640",
+   "task": "Verify the title and description changes of commit a309600 (branch claude/titles-query-words-20261224) against each page's own text",
+   "workstream": "build",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:titles-query-words:a309600",
+   "priority": 1,
+   "evidence": "ACQ-1632 build commit a309600",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent started inside the session)",
+   "done_when": "each changed title and description re-read against its page; packet ops/reviews/live/titles-query-words.md with its last line",
+   "status": "ready",
+   "found_utc": "2026-12-24T22:53Z"
   }
  ],
  "completed": [
@@ -42811,6 +42826,31 @@
     "ref": "PR #490"
    },
    "done_utc": "2026-12-24T22:40Z"
+  },
+  {
+   "id": "ACQ-1638",
+   "task": "Verify the closing-step sentences commit f13e68a (branch claude/closing-by-stage-20261224) adds to 11 live guides",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:closing-by-stage:f13e68a",
+   "priority": 1,
+   "evidence": "ACQ-1631 build commit f13e68a",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent started inside the session)",
+   "done_when": "each changed sentence re-read against the page it describes; packet ops/reviews/live/closing-by-stage.md with its last line",
+   "status": "done",
+   "found_utc": "2026-12-24T22:37Z",
+   "result": "Independent reader checked the closing-step sentences of f13e68a (PR #491) on 11 guides: 191 quotations on those pages all FOUND, none in the new sections; 3 scope defects and 1 wrong description (the local page links the licensed list and gives only the statewide median, not an Evanston price; the nursing homes page covers nursing homes and skilled nursing facilities, not rehab units; the who-to-call lines do not all answer now). Verdict: publish-ready after corrections (4). All applied; their check is the next task.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/live/closing-by-stage.md"
+   },
+   "done_utc": "2026-12-24T22:52Z",
+   "minutes": 13
   }
  ],
  "blocked": [],
@@ -42821,7 +42861,7 @@
   "picked": "none (play:EMAIL-VERIFY-LINE step; discover:markets empty)",
   "why": "Worked: verify-line pool (3) Evanston hospitals read, 0 genuine checks; lab markets, no uncovered group; stopped: no-worthwhile-work; resume: 25 Dec 00:43Z sweeps"
  },
- "last_verified_action": "ACQ-1629 done 2026-12-24T22:40Z: Built /guides/hospital-discharge-who-to-call-evanston/ (PR #490): six hospitals (Endeavor Evanston, Skokie, Glenbrook, Highland Park, Swedish; Saint Francis Ev…",
+ "last_verified_action": "ACQ-1638 done 2026-12-24T22:52Z: Independent reader checked the closing-step sentences of f13e68a (PR #491) on 11 guides: 191 quotations on those pages all FOUND, none in the new sections; 3 s…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43908,10 +43948,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf3scpLm3ecZUYqzhj",
-   "utc": "2026-12-24T22:40Z",
+   "utc": "2026-12-24T22:54Z",
    "since_utc": "2026-12-24T21:57Z",
    "stock_ready_start": 39,
-   "productive_min": 16,
+   "productive_min": 29,
    "deliverables": [
     "review_packet:ops/reviews/for-organizations.md",
     "verification:ops/reviews/for-organizations.md",
@@ -43919,15 +43959,16 @@
     "email_draft:ops/proposals/verify-never-asked-2026-12-24.md",
     "review_packet:ops/reviews/hospital-discharge-who-to-call-evanston.md",
     "verification:ops/reviews/hospital-discharge-who-to-call-evanston.md",
-    "publish_pr:PR #490"
+    "publish_pr:PR #490",
+    "review_packet:ops/reviews/live/closing-by-stage.md"
    ],
    "time_s": {
-    "tasks": 2589
+    "tasks": 3355
    },
-   "mark_utc": "2026-12-24T22:40:09Z",
+   "mark_utc": "2026-12-24T22:52:55Z",
    "current": {
-    "what": "ACQ-1638",
-    "since_utc": "2026-12-24T22:40Z"
+    "what": "ACQ-1639",
+    "since_utc": "2026-12-24T22:53Z"
    }
   },
   "monitor": {
@@ -55712,9 +55753,10 @@
      487,
      489,
      490,
-     491
+     491,
+     492
     ],
-    "owner_open": 7,
+    "owner_open": 8,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T18:58Z",
     "last_plan_result": "Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry for licensed agencies: +1 build. Other non-local queries (advance directive, POA, Medicare and assisted living, look-back penalty, dental, …",

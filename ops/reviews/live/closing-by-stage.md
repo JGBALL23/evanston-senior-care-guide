@@ -1,0 +1,53 @@
+# Reader review: closing-by-stage (commit f13e68a, branch claude/closing-by-stage-20261224)
+
+Independent reader, 24 December 2026. Clone: /tmp/reader-closing (no file changed, nothing committed or pushed).
+
+## What the commit changed
+
+Two blocks of new sentences, built from `closing_stage_block()` in build-guides.py, placed above the assessment block:
+
+- DECISION block, on 8 guides (tour-assisted-living-holiday-week-evanston, licensed-assisted-living-evanston-idph-list, how-long-to-move-into-assisted-living-illinois, assisted-living-quote-checklist-illinois, assisted-living-move-in-specials-illinois, who-qualifies-for-assisted-living-illinois, memory-care-evanston, illinois-memory-care-assisted-living):
+  "Ready to compare places in Evanston?" / "One page: the Evanston assisted living communities in the state's licensing lookup, costs with their sources, six questions for every tour and a printable checklist. No sign-up." / link "Compare assisted living in Evanston" -> /assisted-living-evanston/
+- CRISIS block, on 3 guides (hospital-discharge-not-safe-to-go-home, medicare-fast-appeal-hospital-rehab-discharge, rehab-hospital-or-nursing-home-rehab-medicare):
+  "If the discharge is days away" / "Nursing homes and short-term rehab in Evanston shows how to check an Evanston nursing home or rehab unit on Medicare's Care Compare. Who to call in Evanston when a parent needs help lists the public offices and statewide lines that answer now."
+
+The new sentences contain no quotation, figure or deadline. Their claims are about what the linked pages hold, so the sources are those pages on main (read from origin/main _dist) plus the official pages those pages cite.
+
+## Quotecheck
+
+quotecheck.py run on all 11 slugs, whole output read. 191 quotations, 191 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 0 unreadable cited pages. None of them is in the new sections. One short term is NOT FOUND, outside this commit: "no longer improving" on medicare-fast-appeal-hospital-rehab-discharge. It is in a Related guides card that describes another guide, and it is not a quotation of a cited source. It is not part of this review.
+
+## Table
+
+| # | Guide's claim (new sentence) | Guide's scope | Source's scope (page and heading) | Result |
+|---|---|---|---|---|
+| 1 | The page holds "the Evanston assisted living communities in the state's licensing lookup" | Evanston, licensed assisted living | /assisted-living-evanston/ on main, "Start here": "The state's own record: the four assisted living establishments IDPH's licensing lookup lists in Evanston", which is a link to /guides/licensed-assisted-living-evanston-idph-list/. The page does not list them; the only community it names is Westminster Place. | WRONG: the page links to the list and does not hold it. On licensed-assisted-living-evanston-idph-list the sentence sends the reader away from the list they are already reading, to a page that links back. Correction 1. |
+| 2 | "costs with their sources" | Read under "compare places in Evanston", so Evanston costs | Same page, "What does assisted living cost in Evanston?": the one figure is "an Illinois statewide median of $6,219 per month for assisted living, its monthly rate for a private, one-bedroom unit ... That is not an Evanston quote". | SCOPE DEFECT (place): one Illinois statewide median is described as Evanston costs. Correction 2. |
+| 3 | "six questions for every tour" | Any tour | Same page, "Six questions to take on every tour": six questions | same |
+| 4 | "a printable checklist" | Any reader | Same page, same heading: "Download the free senior living tour checklist" -> /downloads/senior-living-tour-checklist.pdf (a PDF, present on main) | same |
+| 5 | "No sign-up." | Any reader | Same page: "No email is required to download it." The six-question assessment "asks for no contact details". The tour inquiry form is optional. | same (see Recommended addition C) |
+| 6 | Link /assisted-living-evanston/, text "Compare assisted living in Evanston" | All 8 decision guides | On main; the h1 is "Assisted living in Evanston, Illinois: how to compare your options" | same |
+| 7 | Nursing homes page "shows how to check an Evanston nursing home or rehab unit on Medicare's Care Compare" | Setting: nursing home or any "rehab unit". On rehab-hospital-or-nursing-home-rehab-medicare that includes an inpatient rehabilitation facility. | /guides/nursing-homes-evanston/ on main, "How to check an Evanston nursing home before you choose": "Look up each Evanston facility you are considering on Care Compare, Medicare's tool for nursing homes and skilled nursing facilities", plus the IDPH records and the 24-hour Nursing Home Hotline. The page covers skilled nursing facilities and nursing homes only, not inpatient rehabilitation facilities. | SCOPE DEFECT (setting): "rehab unit" reaches past what the page covers. Correction 3. |
+| 8 | Who-to-call page "lists the public offices and statewide lines that answer now" | Time: now, for a family in discharge week. The commit lands 24 December, and 25 December 2026 is a Friday state holiday. | /guides/evanston-who-to-call/ on main, "Short answer" and "Not sure where to start": "Senior HelpLine, 1-800-252-8966, Monday to Friday 8:30 a.m. to 5:00 p.m." The Illinois Department on Aging HelpLine page, read today by quotecheck (heading "How Can We Help"), says: "If you need assistance, call our Senior HelpLine at 1-800-252-8966, Monday through Friday, from 8:30 a.m. to 5:00 p.m." Levy Senior Center lists weekday office hours. Only Adult Protective Services and the IDPH hotline are given as 24-hour, and IDPH's complaints page also lists weekday hours for that number. | SCOPE DEFECT (time): most of the listed offices do not answer "now" on evenings, weekends or holidays. Correction 4. |
+| 9 | Links /guides/nursing-homes-evanston/ and /guides/evanston-who-to-call/, with their texts | 3 crisis guides | Both on main. The h1s are "Nursing homes and short-term rehab in Evanston: what to check and what Medicare pays" and "Who to call in Evanston when an older parent needs help". | same |
+
+## Required corrections
+
+1. Decision block, first item (row 1). The source is /assisted-living-evanston/, "Start here": "The state's own record: the four assisted living establishments IDPH's licensing lookup lists in Evanston" (a link to the list guide). Corrected sentence on 7 guides: "One page: a link to the Evanston assisted living establishments in the state's licensing lookup, the Illinois statewide median cost with its source (not an Evanston price), six questions for every tour and a printable checklist. No sign-up." On licensed-assisted-living-evanston-idph-list, drop the first item: "One page: the Illinois statewide median cost with its source (not an Evanston price), six questions for every tour and a printable checklist. No sign-up."
+2. Decision block, "costs with their sources" (row 2, scope: place). The source is /assisted-living-evanston/, "What does assisted living cost in Evanston?": "reports an Illinois statewide median of $6,219 per month for assisted living, its monthly rate for a private, one-bedroom unit ... That is not an Evanston quote". The fix is in the corrected sentences under Correction 1.
+3. Crisis block, first sentence (row 7, scope: setting). The source is /guides/nursing-homes-evanston/, "How to check an Evanston nursing home before you choose": "Look up each Evanston facility you are considering on Care Compare, Medicare's tool for nursing homes and skilled nursing facilities." Corrected sentence: "<a href="/guides/nursing-homes-evanston/">Nursing homes and short-term rehab in Evanston</a> shows how to look up an Evanston nursing home or skilled nursing facility on Medicare's Care Compare and in the state's records."
+4. Crisis block, second sentence (row 8, scope: time). The source is the Illinois Department on Aging Senior HelpLine page, "How Can We Help": "If you need assistance, call our Senior HelpLine at 1-800-252-8966, Monday through Friday, from 8:30 a.m. to 5:00 p.m." The who-to-call page gives the same hours. Corrected sentence: "<a href="/guides/evanston-who-to-call/">Who to call in Evanston when a parent needs help</a> lists the public offices and statewide lines with the hours each one gives; some answer only on weekdays, so check the hours before you call."
+
+## Recommended additions (not defects; apply them as Improve items, to be verified by a later session)
+
+A. Rehab-hospital-or-nursing-home-rehab-medicare, crisis block. This reader may be choosing an inpatient rehabilitation facility. Source: Medicare, "Your Discharge Planning Checklist" (medicare.gov/publications/11376), FOUND by quotecheck on that guide. It names Care Compare as the tool "to compare the quality of home health agencies, nursing homes, dialysis facilities, inpatient rehabilitation facilities, and hospitals". Scope: people with Medicare leaving a hospital, federal. Suggested: "Care Compare also lists inpatient rehabilitation facilities."
+B. All 3 crisis guides, for a parent in a Medicare Advantage Plan. Source: Medicare.gov, "Skilled nursing facility (SNF) care", read today. Under Costs: "If you're in a Medicare Advantage Plan, you may be charged copayments during the first 20 days. Check with your plan for more information." Under Who's eligible: "Medicare Advantage Plans may also waive the 3-day minimum inpatient hospital stay. Contact your plan for more information." Scope: Medicare Advantage enrollees only. Suggested: "If your parent is in a Medicare Advantage Plan, call the plan too: its costs and rules for a skilled nursing stay can differ."
+C. All 8 decision guides. The linked page puts one community, Westminster Place, near its top, and the guide's author works there. Source: /assisted-living-evanston/, "Start here": "Westminster Place is one Evanston option, not the only one. The person who runs this independent guide works there." Scope: that page. Suggested: add to the block "It names one community, where the author of this guide works, and says so."
+D. memory-care-evanston and illinois-memory-care-assisted-living. The block speaks only of assisted living. The linked page has a section "If your parent may need memory care in Evanston". Suggested: mention that section to memory care readers.
+
+Quotations checked: 191 (quotecheck, all FOUND; 0 in the changed sentences). Claims scope-checked: 9. Scope defects: 3. Corrections required: 4.
+Verdict: publish-ready after corrections
+
+Reader: agent in cse_014eaiSf3scpLm3ecZUYqzhj
+
+Corrections applied: claude/closing-by-stage-20261224 68ba195, 2026-12-24, cse_014eaiSf3scpLm3ecZUYqzhj. All 4 required corrections. Recommended additions not applied in this round; the disclosure one is put to the owner in PR #491.
