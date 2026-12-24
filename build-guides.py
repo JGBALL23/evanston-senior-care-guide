@@ -1949,6 +1949,14 @@ SRC = {
                       'https://www.cityofevanston.org/departments/community_development/housing_grants/landlord_tenant_resources/rlto_ordinance.php'),
     "evanston_lt_resources": ('City of Evanston \u2014 Landlord & Tenant Resources',
                               'https://www.cityofevanston.org/departments/community_development/housing_grants/landlord_tenant_resources/index.php'),
+    # Parent on dialysis and the choice of a care setting, read 2026-12-24
+    # (ESCG worker ACQ-1589).
+    "medicare_dialysis": ('Medicare.gov \u2014 Dialysis services & supplies',
+                          'https://www.medicare.gov/coverage/dialysis-services-supplies'),
+    "medicare_dfc_checklist": ('Medicare.gov \u2014 Checklist to help you choose a dialysis facility (PDF)',
+                               'https://www.medicare.gov/care-compare/en/assets/resources/dialysis-facility/DFC_checklist_11-26-19_508.pdf'),
+    "medicare_esrd_basics": ('Medicare.gov \u2014 End-Stage Renal Disease (ESRD)',
+                             'https://www.medicare.gov/basics/end-stage-renal-disease'),
 }
 
 
@@ -30421,6 +30429,208 @@ GUIDES = [
         ],
         "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
+    {
+        "slug": "parent-on-dialysis-assisted-living-or-nursing-home-illinois",
+        "reviewed": "2026-12-24",
+        "bridge": ("Knowing how dialysis is paid for and reached does not tell you "
+                   "how much help your parent needs on the other four days of the "
+                   "week, which is what decides the setting."),
+        "title": "Parent on Dialysis: Assisted Living or Nursing Home? Rides and Costs",
+        "h1": "My parent is on dialysis: assisted living or a nursing home, getting to treatment, and what Medicare pays",
+        "desc": ("What Medicare covers for dialysis, when it pays for an ambulance "
+                 "to treatment, Illinois Medicaid rides, and what to ask a care "
+                 "setting near Evanston."),
+        "intent": "parent on dialysis assisted living or nursing home illinois / dialysis transportation medicare / assisted living dialysis evanston",
+        "answer": ("<strong>Medicare covers dialysis for a parent with kidney "
+                   "failure; the harder questions are the rides and the help "
+                   "between treatments.</strong> For a person with End-Stage Renal "
+                   "Disease, Medicare Part B helps cover outpatient dialysis in a "
+                   "Medicare-certified dialysis facility or at home, generally three "
+                   "hemodialysis treatments a week, and with Original Medicare, for "
+                   "dialysis in a dialysis facility, after the Part B deductible you "
+                   "pay 20% of the Medicare-approved amount; a Medicare Advantage Plan "
+                   "or a Medigap policy can change that. Medicare Part B covers an "
+                   "ambulance from home to and from the nearest dialysis facility "
+                   "only when travelling in any other vehicle could endanger your "
+                   "parent&rsquo;s health. Illinois Medicaid has "
+                   "its own route to non-emergency rides. Whether an assisted living "
+                   "or a nursing home is right turns on the care your parent needs, "
+                   "so ask each one how it handles dialysis days."),
+        "sources": srcs("medicare_dialysis", "mambulance", "hfs_nemt",
+                        "medicare_dfc_checklist", "mcompare", "idph_al_div",
+                        "medicare_esrd_basics"),
+        "body": [
+            ("What Medicare pays for dialysis", [
+                "<p>Medicare.gov describes End-Stage Renal Disease (ESRD) as "
+                "permanent kidney failure that requires dialysis or a kidney "
+                "transplant. With Original Medicare, it says you need both Part A "
+                "and Part B to get the full benefits available under Medicare for "
+                "people with ESRD.</p>",
+                "<ul class=\"res__list\">"
+                "<li><strong>Part A</strong> covers inpatient dialysis treatments "
+                "when your parent is in a hospital.</li>"
+                "<li><strong>Part B</strong> helps cover outpatient dialysis "
+                "treatments and doctors&rsquo; services in a Medicare-certified "
+                "dialysis facility or at home (Medicare.gov says this includes "
+                "dialysis treatments for acute kidney injury), home dialysis "
+                "training for your parent and the person helping, if your parent "
+                "is a candidate for home dialysis (a Medicare-certified home "
+                "dialysis training facility must provide it), home dialysis "
+                "equipment and "
+                "supplies, certain home support services from the dialysis "
+                "facility, and drugs for outpatient and home dialysis.</li>"
+                "</ul>",
+                "<p>How often: &ldquo;Generally 3 hemodialysis (or equivalent "
+                "peritoneal dialysis) treatments each week if you have "
+                "ESRD.&rdquo; What you pay for dialysis in a dialysis facility: "
+                "after the Part B deductible, 20% of the Medicare-approved amount, "
+                "and your parent keeps paying the monthly Part B premium (and Part "
+                "D, if they have it). A Medicare Advantage Plan or a Medigap policy "
+                "can change those costs, so read the plan materials. For dialysis "
+                "in a hospital, Part A pays after you pay the hospital inpatient "
+                "deductible. Medicare.gov says people with ESRD can choose either "
+                "Original Medicare or a Medicare Advantage Plan; its "
+                '<a href="https://www.medicare.gov/basics/end-stage-renal-disease">page '
+                "for people with ESRD</a> explains the choice. Medicare.gov "
+                "adds: &ldquo;Your dialysis facility must provide these items and "
+                "services, either directly or through an arrangement with another "
+                "provider.&rdquo;</p>",
+                "<p>Medicare does not cover paid dialysis aides to help with home "
+                "dialysis, lost pay during home dialysis training, a place to stay "
+                "during treatment, or blood for home dialysis unless it is part of "
+                "a doctor&rsquo;s service.</p>",
+            ]),
+            ("Getting to dialysis three times a week", [
+                "<p><strong>An ambulance, only in one case.</strong> Medicare.gov "
+                "says: &ldquo;Part B only covers ambulance services from your home "
+                "to and from the nearest dialysis facility when traveling in any "
+                "other vehicle could endanger your health.&rdquo; For a "
+                "non-emergency ride, its ambulance page says Medicare may pay in "
+                "some cases if you have a written order from your doctor or other "
+                "health care provider that says the ambulance transportation is "
+                "medically necessary, and it gives as its example that "
+                "&ldquo;someone with End-Stage Renal Disease (ESRD) may need a "
+                "medically necessary ambulance transport from their home to and "
+                "from a dialysis facility.&rdquo; With Original Medicare, after the "
+                "Part B deductible you pay 20% of the Medicare-approved amount; "
+                "Medicare&rsquo;s ambulance page does not give the cost in a "
+                "Medicare Advantage Plan, so check the plan&rsquo;s materials. For "
+                "a non-emergency ride, the ambulance company must give you an "
+                "Advance Beneficiary Notice of Noncoverage (ABN) when it believes "
+                "Medicare may not pay for that service.</p>",
+                "<p><strong>Prior authorization for regular rides.</strong> The same "
+                "page describes a Medicare demonstration for people who get "
+                "scheduled, non-emergency ambulance rides for 3 or more round trips "
+                "in a 10-day period, or at least once a week for 3 weeks or more. "
+                "The ambulance company may ask Medicare for prior authorization "
+                "before the fourth round trip in a 30-day period. If the request "
+                "is not approved and the rides continue, Medicare will deny the "
+                "claim and the ambulance company may bill your parent for all "
+                "charges. Either your parent or the ambulance company may request "
+                "prior authorization. Medicare&rsquo;s number is "
+                '<a href="tel:+18006334227">1-800-633-4227</a> (TTY 1-877-486-2048).</p>',
+                "<p><strong>A parent with Illinois Medicaid.</strong> The Department "
+                "of Healthcare and Family Services (HFS) says a parent in a Medicaid "
+                "managed care plan should call the number on the back of the "
+                "plan&rsquo;s membership card to schedule transportation, and that "
+                "each plan has its own requirements. A parent on Medicaid but not "
+                "in a managed care plan (fee-for-service) can visit "
+                "www.netspap.com or call Transdev at "
+                '<a href="tel:+18777250569">877-725-0569</a>; HFS notes that '
+                "&ldquo;Transdev does not schedule transportation but can provide a "
+                "list of providers to contact.&rdquo; If you do not know which "
+                "plan your parent is in, HFS gives an automated line, "
+                '<a href="tel:+18558284995">1-855-828-4995</a>, where you key in '
+                "the Medicaid Recipient Identification Number (RIN) or ask for a "
+                "live agent. For more help, HFS gives an email address, "
+                '<a href="mailto:HFS.Transportation@illinois.gov">HFS.Transportation@illinois.gov</a>.'
+                "</p>",
+                "<p><strong>Ask the dialysis facility.</strong> Medicare&rsquo;s "
+                "checklist for choosing a dialysis facility includes the question "
+                "&ldquo;Can you help me if I have transportation problems?&rdquo;, "
+                "along with whether the facility is conveniently located, how far "
+                "it is from the drop-off area to the front door, and whom to call "
+                "to find out if the facility has closed due to bad weather.</p>",
+            ]),
+            ("Assisted living, memory care or a nursing home?", [
+                "<p>Medicare&rsquo;s dialysis coverage is for the treatment. Whether "
+                "Medicare pays anything toward the place your parent lives is a "
+                "separate question, which "
+                '<a href="/guides/does-medicare-pay-for-senior-care/">does Medicare '
+                "pay for assisted living or nursing home care?</a> answers. The choice of setting rests on the "
+                "help your parent needs every day, not on the dialysis alone. "
+                '<a href="/guides/levels-of-senior-care-explained/">Assisted living, '
+                "memory care, skilled nursing and rehabilitation</a> sets out the "
+                "differences.</p>",
+                "<p>In Illinois, assisted living and shared housing establishments "
+                "are licensed and surveyed by the Illinois Department of Public "
+                "Health: &ldquo;The Division of Assisted Living is responsible for "
+                "all state licensure and survey processes for Assisted Living and "
+                "Shared Housing establishments.&rdquo; Its page links the list of "
+                "establishments and the law and rules they work under, and "
+                '<a href="/guides/check-illinois-inspection-records/">checking '
+                "Illinois inspection records</a> shows how to look a setting up. "
+                "No source this guide read says whether a given assisted living "
+                "will accept a resident on dialysis; that is a question for each "
+                "establishment, in writing.</p>",
+                "<p>Questions worth asking any assisted living, memory care setting "
+                "or nursing home, on a visit:</p>",
+                "<ul class=\"res__list\">"
+                "<li>Do you have residents on dialysis now, and which dialysis "
+                "facilities do they go to?</li>"
+                "<li>Who arranges the rides three times a week, who pays for them, "
+                "and does anyone go with a resident who needs help?</li>"
+                "<li>What happens on a dialysis day: meals around the schedule, "
+                "help when my parent comes back tired, and who watches the access "
+                "site?</li>"
+                "<li>How do you follow a kidney diet and fluid limits the "
+                "dialysis team sets?</li>"
+                "<li>Would home dialysis be possible here? Medicare&rsquo;s page "
+                "covers dialysis at home; ask the dialysis facility and Medicare "
+                "whether your parent&rsquo;s apartment or room would qualify.</li>"
+                "<li>What does the contract say about extra charges for this help, "
+                "and what would make you ask my parent to move?</li>"
+                "</ul>",
+                "<p>For price and contract questions more broadly, see "
+                '<a href="/guides/assisted-living-quote-checklist-illinois/">the '
+                "assisted living quote checklist</a>.</p>",
+            ]),
+            ("Choosing the dialysis facility", [
+                "<p>Medicare&rsquo;s checklist starts with your parent&rsquo;s "
+                "kidney doctor: what type of dialysis they recommend and why, "
+                "&ldquo;Which dialysis facilities do you refer people to?&rdquo;, "
+                "and what they can tell you about dialysis at home. It then says to "
+                "look at the information on dialysis facility quality on "
+                "Medicare.gov, where "
+                '<a href="https://www.medicare.gov/care-compare/">Care Compare</a> '
+                "covers dialysis facilities, and to visit the ones you are "
+                "considering. On the visit, it suggests asking how many nurses and "
+                "technicians work on each shift and how many patients they care "
+                "for at a time, what the hours are and whether they change during "
+                "the holidays, and whether the facility offers home dialysis "
+                "options.</p>",
+                "<p>When the dialysis facility and the place your parent will live "
+                "are chosen together, the distance and the ride between them are "
+                "part of the decision.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>If a hospital stay is what brought dialysis into the picture, "
+                '<a href="/guides/hospital-discharge-not-safe-to-go-home/">when the '
+                "hospital says your parent is ready but home is not safe</a> covers "
+                "the discharge. For public lines that can help, see "
+                '<a href="/guides/illinois-who-to-call/">who to call in Illinois when '
+                "an older parent needs help</a>. If you are still working out which "
+                'level of care your parent needs, the free <a href="/">six-question '
+                "assessment</a> on this site walks through that question and shows "
+                "its reasoning. It asks for no name, no email and no phone number, "
+                "and your answers never leave your device.</p>",
+                "<p>This page names no dialysis facility and no care setting, and "
+                "recommends none. It is general information, not medical advice: "
+                "your parent&rsquo;s kidney doctor and dialysis team decide the "
+                "treatment.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -30801,6 +31011,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # Parent on dialysis (ESCG worker ACQ-1589, 24 Dec 2026).
+    "parent-on-dialysis-assisted-living-or-nursing-home-illinois": [
+        "does-medicare-pay-for-senior-care",
+        "who-qualifies-for-assisted-living-illinois",
+        "senior-transportation-evanston"],
     # Winnetka who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
     "winnetka-who-to-call": [
         "wilmette-who-to-call",
@@ -30972,9 +31187,11 @@ RELATED = {
     # guide (replacing medicare-guide-model-dementia-care, which keeps 4
     # inbound) and from the Extra Help guide (replacing
     # illinois-senior-health-insurance-program, which keeps 5).
+    # 24 Dec 2026 (ESCG worker ACQ-1589): names the dialysis guide in place of
+    # the equipment guide (which keeps 3 inbound).
     "does-medicare-pay-for-senior-care": [
         "parent-dental-dentures-medicare-medicaid-illinois",
-        "medicare-durable-medical-equipment-coverage",
+        "parent-on-dialysis-assisted-living-or-nursing-home-illinois",
         "medicare-fast-appeal-hospital-rehab-discharge"],
     "illinois-supportive-living-program": [
         "illinois-pace-program",
@@ -31701,10 +31918,12 @@ RELATED = {
     # guide (replacing does-medicare-pay-for-senior-care, which keeps four
     # inbound) and the heart failure guide (replacing the medication-help
     # guide, which keeps three).
+    # 24 Dec 2026 (ESCG worker ACQ-1589): names the dialysis guide in place of
+    # who-qualifies (which keeps 3 inbound).
     "stroke-assisted-living-or-nursing-home-illinois": [
         "rehab-hospital-or-nursing-home-rehab-medicare",
         "hospital-discharge-not-safe-to-go-home",
-        "who-qualifies-for-assisted-living-illinois"],
+        "parent-on-dialysis-assisted-living-or-nursing-home-illinois"],
     # 16 Dec 2026 (ESCG worker ACQ-1160): the hoarding guide, named from the
     # elder-abuse guide (replacing illinois-home-care-ombudsman-program, which
     # keeps 2 inbound) and from evanston-who-to-call (replacing
@@ -32162,6 +32381,11 @@ def category_count(cat):
 
 
 CARDS = {
+    "parent-on-dialysis-assisted-living-or-nursing-home-illinois": (
+        "Medicare",
+        "Parent on dialysis: assisted living or nursing home?",
+        "What Medicare pays for dialysis, when it pays for an ambulance to "
+        "treatment, Medicaid rides, and what to ask a care setting."),
     "caregiver-support-groups-evanston": (
         "Staying at home",
         "Caregiver support groups and memory cafés near Evanston",
