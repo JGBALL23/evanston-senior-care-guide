@@ -493,40 +493,6 @@
    "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
    "found_utc": "2026-12-22T20:52Z",
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
-  },
-  {
-   "id": "ACQ-1609",
-   "task": "LIVE CORRECTION, APS HOURS. /guides/parent-hoarding-unsafe-home-illinois/ (live, reviewed 16 Dec 2026) says Metropolitan Family Services' Adult Protective Services line 312-986-4332 is 'listed for Monday to Friday, 8:30am to 5pm', from the Skokie Hoarding Task Force's 2024 guide. Metropolitan Family Services' own APS page, read 24 Dec 2026 (https://www.metrofamily.org/aps/), gives 'City of Evanston and Niles Township 312-986-4332 (M-F 9 am to 5 pm)' and 'City of Chicago 312-986-4332 (M-F 8:30 am to 5 pm)'. Correct the hours for Evanston and Niles Township from the provider's own page in a review pull request against main (branch claude/accuracy-20261224), cite the page, re-check the rest of the paragraph against it, and have the commit verified by an independent reader.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "plan",
-   "key": "correct-live:parent-hoarding-unsafe-home-illinois:aps-hours",
-   "evidence": "Live page on main dff9dff read 24 Dec 2026; https://www.metrofamily.org/aps/ read with curl 24 Dec 2026 (HTTP 200); found while counting EMAIL-VERIFY-LINE pool 2 (ops/tools/followup_pool.py, 24 Dec).",
-   "expected_tour_acquisition_value": "A family calling Adult Protective Services for an Evanston parent at 8:30 would find the line closed; a wrong number or hour on a live page costs trust. The corrected line is also the specific, relevant question for the one follow-up to the provider (em-1217a04).",
-   "impact": 2,
-   "confidence": 5,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main open with the corrected sentence and its source, the five checks and the quotation checker passing, and the commit verified by an independent reader",
-   "score": 10.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-24T17:16Z"
-  },
-  {
-   "id": "ACQ-1611",
-   "task": "Verify the correction to parent-hoarding-unsafe-home-illinois (commit 4e5c3c4 on claude/accuracy-20261224)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:parent-hoarding-unsafe-home-illinois:4e5c3c4",
-   "priority": 1,
-   "evidence": "commit 4e5c3c4 on claude/accuracy-20261224 (ACQ-1609; ACQ-1610 reopened one sentence)",
-   "expected_tour_acquisition_value": "quality gate before the correction enters the daily package",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-24T17:24Z"
   }
  ],
  "completed": [
@@ -42189,6 +42155,63 @@
     "ref": "ops/reviews/live/parent-hoarding-unsafe-home-illinois.md"
    },
    "done_utc": "2026-12-24T17:24Z"
+  },
+  {
+   "id": "ACQ-1611",
+   "task": "Verify the correction to parent-hoarding-unsafe-home-illinois (commit 4e5c3c4 on claude/accuracy-20261224)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:parent-hoarding-unsafe-home-illinois:4e5c3c4",
+   "priority": 1,
+   "evidence": "commit 4e5c3c4 on claude/accuracy-20261224 (ACQ-1609; ACQ-1610 reopened one sentence)",
+   "expected_tour_acquisition_value": "quality gate before the correction enters the daily package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-24T17:24Z",
+   "result": "Second reader agent checked 4e5c3c4: the sentence now limits Metropolitan Family Services' APS to adults 60 or older and adults 18-59 with a disability in the City of Evanston and Niles Township, hours M-F 9 am to 5 pm, both quotations exact under their headings on https://www.metrofamily.org/aps/ (HTTP 200); quotecheck 20/20; the stray certificate file is gone. Corrections verified.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "https://www.metrofamily.org/aps/"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/parent-hoarding-unsafe-home-illinois.md"
+   },
+   "done_utc": "2026-12-24T17:26Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1609",
+   "task": "LIVE CORRECTION, APS HOURS. /guides/parent-hoarding-unsafe-home-illinois/ (live, reviewed 16 Dec 2026) says Metropolitan Family Services' Adult Protective Services line 312-986-4332 is 'listed for Monday to Friday, 8:30am to 5pm', from the Skokie Hoarding Task Force's 2024 guide. Metropolitan Family Services' own APS page, read 24 Dec 2026 (https://www.metrofamily.org/aps/), gives 'City of Evanston and Niles Township 312-986-4332 (M-F 9 am to 5 pm)' and 'City of Chicago 312-986-4332 (M-F 8:30 am to 5 pm)'. Correct the hours for Evanston and Niles Township from the provider's own page in a review pull request against main (branch claude/accuracy-20261224), cite the page, re-check the rest of the paragraph against it, and have the commit verified by an independent reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "correct-live:parent-hoarding-unsafe-home-illinois:aps-hours",
+   "evidence": "Live page on main dff9dff read 24 Dec 2026; https://www.metrofamily.org/aps/ read with curl 24 Dec 2026 (HTTP 200); found while counting EMAIL-VERIFY-LINE pool 2 (ops/tools/followup_pool.py, 24 Dec).",
+   "expected_tour_acquisition_value": "A family calling Adult Protective Services for an Evanston parent at 8:30 would find the line closed; a wrong number or hour on a live page costs trust. The corrected line is also the specific, relevant question for the one follow-up to the provider (em-1217a04).",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the corrected sentence and its source, the five checks and the quotation checker passing, and the commit verified by an independent reader",
+   "score": 10.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-24T17:16Z",
+   "result": "Live guide parent-hoarding-unsafe-home-illinois gave the Evanston APS line as 'Monday to Friday, 8:30am to 5pm' (2024 task force guide); Metropolitan Family Services' own APS page (read 24 Dec) gives M-F 9 am to 5 pm for the City of Evanston and Niles Township (8:30 am is Chicago's) and limits reports to adults 60+ and adults 18-59 with a disability. Corrected from the provider's page (61df90a, then 4e5c3c4 after the reader's scope finding), source and figures_except added, OWN_SERVICE_SOURCES gains metrofamily.org/aps/ for this guide only (Tests changed). Review PR #485 against main (claude/accuracy-20261224). test.js 838/838, check-guides 11436/0, quotecheck 20/20; check-citations: 15 failures, all 403/429 refusals of pages already on main, the new source answers 200; mobile-nav skipped (no websockets). Verified by an independent reader (ACQ-1610 reopened, ACQ-1611 verified).",
+   "lesson": "A provider's own page can differ from a partner's printed guide on hours; for a call line a family uses, cite the provider's own page. check-citations.sh leaves .ilga-bundle.pem in the clone: never git add -A in a site clone.",
+   "sources": [
+    "https://www.metrofamily.org/aps/"
+   ],
+   "deliverable": {
+    "type": "pr",
+    "ref": "485"
+   },
+   "done_utc": "2026-12-24T17:26Z"
   }
  ],
  "blocked": [],
@@ -42199,7 +42222,7 @@
   "picked": "ACQ-1608 done",
   "why": "Worked: demand topic (Illinois assisted living contract, responsible party) added to drafts DEMAND.md; lab built ops/tools/ilga.sh; stopped: no-worthwhile-work; resume: new Search Console read or reply"
  },
- "last_verified_action": "ACQ-1610 done 2026-12-24T17:24Z: Reader agent checked the sentences of 61df90a: both quotations exact and the 9 am hours rightly tied to Evanston and Niles Township, but one SCOPE DEFECT (pers…",
+ "last_verified_action": "ACQ-1609 done 2026-12-24T17:26Z: Live guide parent-hoarding-unsafe-home-illinois gave the Evanston APS line as 'Monday to Friday, 8:30am to 5pm' (2024 task force guide); Metropolitan Family Se…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -43285,25 +43308,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaX5778zpeDRK667vo",
-   "utc": "2026-12-24T17:24Z",
+   "utc": "2026-12-24T17:26Z",
    "since_utc": "2026-12-24T17:12Z",
    "stock_ready_start": 36,
    "time_s": {
     "planning": 69,
     "stock": 526,
-    "tasks": 127
+    "tasks": 274
    },
-   "mark_utc": "2026-12-24T17:24:02Z",
+   "mark_utc": "2026-12-24T17:26:29Z",
    "stock_ready_last": 37,
-   "productive_min": 1,
+   "productive_min": 3,
    "deliverables": [
     "stock:verify-our-line follow-up +1 (ready 37 of 207)",
-    "verification:ops/reviews/live/parent-hoarding-unsafe-home-illinois.md"
-   ],
-   "current": {
-    "what": "ACQ-1611",
-    "since_utc": "2026-12-24T17:24Z"
-   }
+    "verification:ops/reviews/live/parent-hoarding-unsafe-home-illinois.md",
+    "verification:ops/reviews/live/parent-hoarding-unsafe-home-illinois.md",
+    "pr:485"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-24T08:43Z"

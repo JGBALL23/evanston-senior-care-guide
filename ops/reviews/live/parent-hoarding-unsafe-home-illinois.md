@@ -19,3 +19,14 @@ Reopened: the Metropolitan Family Services sentence says the agency takes report
 Reader: agent in cse_014eaiSaX5778zpeDRK667vo
 
 Correction applied: commit 4e5c3c4 on claude/accuracy-20261224, 24 Dec 2026, cse_014eaiSaX5778zpeDRK667vo (the reopened sentence; the stray .ilga-bundle.pem removed).
+
+## Reader check 2026-12-24
+
+Independent reader, clone of claude/accuracy-20261224 at 4e5c3c4. quotecheck: 20 quotations, 20 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 5 cited pages, 0 unreadable. I fetched https://www.metrofamily.org/aps/ myself (HTTP 200); the text below matches what it serves today.
+
+- "Metropolitan Family Services' own APS page, read on 24 December 2026, says it takes reports for adults aged 60 or older, and adults aged 18 to 59 with a disability, living in "the City of Evanston and Niles Township", and gives the hours of that line for them as "M-F 9 am to 5 pm"." Source: metrofamily.org/aps/, under "Abuse, Neglect and Exploitation, and Self-Neglect Can Happen to Anyone.": "Metropolitan Family Services responds to reports of abuse, neglect and exploitation, and self-neglect of adults age 60 years or older and adults with a disability ages 18-59 living in the City of Evanston and Niles Township and the South Side of Chicago."; under "WHERE DO YOU CALL?": "City of Evanston and Niles Township 312-986-4332 (M-F 9 am to 5 pm)". Same scope: the person scope (60 or older; 18 to 59 with a disability) now appears in the same sentence, the place scope is Evanston and Niles Township, and the hours are those of that line, not the Chicago line (8:30 am). Both quotations are exact. The build-guides.py source and the _dist page carry the same wording. The sentences around it are unchanged, and the Sources link (https://www.metrofamily.org/aps/) is unchanged and resolves.
+- Outside the page text: .ilga-bundle.pem has been removed from the branch. The only .pem left in the tree, certs/sectigo-public-server-authentication-ca-ov-r40.pem, is also on main, so this branch did not add it.
+
+Corrections verified
+
+Reader: agent in cse_014eaiSaX5778zpeDRK667vo
