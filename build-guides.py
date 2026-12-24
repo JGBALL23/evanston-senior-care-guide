@@ -644,6 +644,10 @@ SRC = {
                              'https://ilaging.illinois.gov/protectionadvocacy/abuse-after-report.html'),
     "cje_hoarding_guide": ('Skokie Hoarding Task Force — Hoarding Task Force Guide (2024, published by CJE SeniorLife)',
                           'https://cje.net/wp-content/uploads/2024/08/Hoarding-Task-Force-Field-Guide-2024.pdf'),
+    # 24 Dec 2026 (ESCG worker ACQ-1609): the provider's own APS page, for its
+    # own service area and hours only (gate: OWN_SERVICE_SOURCES).
+    "mfs_aps": ('Metropolitan Family Services — Adult Protective Services',
+                'https://www.metrofamily.org/aps/'),
     "idoa_aps_definitions": ('Illinois Department on Aging — APS Definitions',
                             'https://ilaging.illinois.gov/protectionadvocacy/aps-definitions.html'),
     "idoa_aps_program": ('Illinois Department on Aging — Adult Protective Services (APS)',
@@ -26405,7 +26409,14 @@ GUIDES = [
                    "endangered.&rdquo; A parent who is able to decide can also "
                    "say no to help."),
         "sources": srcs("cje_hoarding_guide", "idoa_self_neglect_brochure",
-                        "idoa_abuse_reporting", "idoa_aps_after_report"),
+                        "idoa_abuse_reporting", "idoa_aps_after_report",
+                        "mfs_aps"),
+        # 24 Dec 2026 (ESCG worker ACQ-1609): the APS line's hours for Evanston
+        # and Niles Township come from Metropolitan Family Services' own APS
+        # page (9 am, not the 2024 task force guide's 8:30am, which its page
+        # gives for the City of Chicago).
+        "figures_except": ("the hours of Metropolitan Family Services&rsquo; "
+                           "APS line, read from its own APS page on 24 December 2026"),
         "body": [
             ("What the local task force's guide says to look for", [
                 "<p>The Skokie Hoarding Task Force&rsquo;s 2024 guide, published "
@@ -26449,9 +26460,12 @@ GUIDES = [
                 "other questions about adults aged 60 or older, CJE SeniorLife "
                 "at 773-508-1000 and North Shore Senior Center at 847-864-3721. "
                 "For Adult Protective Services it names Metropolitan Family "
-                "Services, whose area includes Evanston and Skokie: its APS line, "
-                "312-986-4332, is listed for Monday to Friday, 8:30am to 5pm, "
-                "and its Skokie office at 847-425-7500. Outside those hours the "
+                "Services, with its APS line, 312-986-4332, and its Skokie "
+                "office at 847-425-7500. Metropolitan Family Services&rsquo; own "
+                "APS page, read on 24 December 2026, says it takes reports for "
+                "adults living in &ldquo;the City of Evanston and Niles "
+                "Township&rdquo; and gives the hours of that line for them as "
+                "&ldquo;M-F 9 am to 5 pm&rdquo;. Outside those hours the "
                 "state&rsquo;s 24-hour hotline below is the number.</p>",
                 "<p>Not sure it is serious enough? The task force guide says "
                 "&ldquo;It is always useful to call (without giving the "

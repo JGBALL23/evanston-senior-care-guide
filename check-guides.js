@@ -259,7 +259,11 @@ const OWN_SERVICE_SOURCES = {
   // the steps it advises, never a medical or legal statement. Proposed by the
   // ESCG worker (ACQ-1160) under the owner's rule of 15 Dec 2026 as a named
   // check change in its review pull request.
-  "parent-hoarding-unsafe-home-illinois": ["cje.net/wp-content/uploads/2024/08/Hoarding-Task-Force-Field-Guide-2024.pdf"],
+  // 24 Dec 2026 (ESCG worker ACQ-1609): Metropolitan Family Services, the Adult
+  // Protective Services provider for Evanston and Niles Township, its own APS page
+  // for its own service area and hours only. Named under 'Tests changed'.
+  "parent-hoarding-unsafe-home-illinois": ["cje.net/wp-content/uploads/2024/08/Hoarding-Task-Force-Field-Guide-2024.pdf",
+    "metrofamily.org/aps/"],
   // Alzheimer's Association: the 24/7 Helpline and its support groups only
   // (its help-support pages), never its statistics or research pages.
   "illinois-memory-care-assisted-living": ["alz.org/help-support/"],
