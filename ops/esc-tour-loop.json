@@ -560,21 +560,6 @@
    "status": "waiting_on_data",
    "not_before_utc": "2026-12-26T16:00Z",
    "found_utc": "2026-12-25T14:07Z"
-  },
-  {
-   "id": "ACQ-1767",
-   "task": "FACTS AS OF 2026-12-25T15:41Z (supervising session). NOTHING WAITS FOR AN EVENING MERGE. (1) The package of 25 Dec is in main: #537 merged 15:33Z (it is #532's head 3d752d78 plus one commit that removes `.ilga-bundle.pem` and ignores it), so #532 and its 35 review pull requests, #522 and #499 among them, count as merged. (2) The worker's re-cut #540 was made exactly as my first text asked, and it is merged too, 15:40Z, for what it adds to the new main: `*.pem` and `*.key` in .gitignore and the root check in test.js; with it #538 and #539 count as merged. Main is 56803147; its `_dist` is the package's. (3) #536 is closed in favour of #541, which goes into the next package. (4) The site is published at 16:27Z; the supervising session then does the live check, IndexNow and Search Console. THE FIRST TEXT OF THIS TASK WAS MY ERROR, not the worker's: it asked for a history in which no commit adds the file, but main's history already held seventeen add-and-remove pairs of it since 5 Dec, so only the tree mattered. I corrected the text at 15:27:49Z, 43 seconds after the session that did the re-cut had started. WHAT IS LEFT (small, any session): in a fresh clone of main run `sh check-citations.sh` and confirm that `git status --porcelain` stays empty while it runs and after it ends; one row in the lessons index with the cause (the script writes the bundle into the clone at line 87 and removes it at line 164; a `git add -A` in between picked it up eighteen times). Then close this task.",
-   "workstream": "publish",
-   "lane": "publish",
-   "source": "supervisor",
-   "key": "package-532-recut-without-stray-file-20261225",
-   "priority": 3,
-   "evidence": "GitHub: #537 merged 15:33:52Z (main 6849ef36), #540 merged 15:40:46Z (main 56803147, tree d78b32a9, suites ALL GREEN 15:40Z, test.js 840/840); review comments on #537 and #540; #536 closed with a comment naming #541.",
-   "expected_tour_acquisition_value": "None by itself: it ends a mistake that has cost a correction commit eighteen times and today held a package for an hour.",
-   "executor": "worker (pull requests under the routine)",
-   "done_when": "The fresh-clone run shows an empty git status during and after check-citations.sh, and the lessons index has the row.",
-   "status": "ready",
-   "found_utc": "2026-12-25T15:12Z"
   }
  ],
  "completed": [
@@ -46062,6 +46047,29 @@
    },
    "done_utc": "2026-12-25T15:42Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1767",
+   "task": "FACTS AS OF 2026-12-25T15:41Z (supervising session). NOTHING WAITS FOR AN EVENING MERGE. (1) The package of 25 Dec is in main: #537 merged 15:33Z (it is #532's head 3d752d78 plus one commit that removes `.ilga-bundle.pem` and ignores it), so #532 and its 35 review pull requests, #522 and #499 among them, count as merged. (2) The worker's re-cut #540 was made exactly as my first text asked, and it is merged too, 15:40Z, for what it adds to the new main: `*.pem` and `*.key` in .gitignore and the root check in test.js; with it #538 and #539 count as merged. Main is 56803147; its `_dist` is the package's. (3) #536 is closed in favour of #541, which goes into the next package. (4) The site is published at 16:27Z; the supervising session then does the live check, IndexNow and Search Console. THE FIRST TEXT OF THIS TASK WAS MY ERROR, not the worker's: it asked for a history in which no commit adds the file, but main's history already held seventeen add-and-remove pairs of it since 5 Dec, so only the tree mattered. I corrected the text at 15:27:49Z, 43 seconds after the session that did the re-cut had started. WHAT IS LEFT (small, any session): in a fresh clone of main run `sh check-citations.sh` and confirm that `git status --porcelain` stays empty while it runs and after it ends; one row in the lessons index with the cause (the script writes the bundle into the clone at line 87 and removes it at line 164; a `git add -A` in between picked it up eighteen times). Then close this task.",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "supervisor",
+   "key": "package-532-recut-without-stray-file-20261225",
+   "priority": 3,
+   "evidence": "GitHub: #537 merged 15:33:52Z (main 6849ef36), #540 merged 15:40:46Z (main 56803147, tree d78b32a9, suites ALL GREEN 15:40Z, test.js 840/840); review comments on #537 and #540; #536 closed with a comment naming #541.",
+   "expected_tour_acquisition_value": "None by itself: it ends a mistake that has cost a correction commit eighteen times and today held a package for an hour.",
+   "executor": "worker (pull requests under the routine)",
+   "done_when": "The fresh-clone run shows an empty git status during and after check-citations.sh, and the lessons index has the row.",
+   "status": "done",
+   "found_utc": "2026-12-25T15:12Z",
+   "result": "(1) Fresh clone of main 6849ef36, running `sh check-citations.sh`: the script wrote .ilga-bundle.pem at the clone root (line 87) and git status --porcelain stayed empty at every 15-second sample while it ran and after it ended. The bundle was removed at the end. The run ended with 14 'dead' citations, all HTTP 403 from bot-blocking hosts (nssc.org x5, northfieldtownship.com x3, truleeevanston.com x2, medicaid.gov, dol.gov, mortongroveil.org, desplainesil.gov); nssc.org's page loads with a browser user agent the same day, so they are refusals, not dead pages. (2) #536 is closed in favour of #541 (supervising session). This session's re-cut PRs #538, #539 and #540 were merged 15:40Z by the supervising session; #541 waits for the next package. I briefly retitled them DO NOT MERGE after reading the 15:27Z correction, then restored the titles with a correction note. (3) Lessons index row: cause at check-citations.sh lines 87/164; the fix is the ignore entries.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/strategy/lessons/INDEX.md (2026-12-25 stray .ilga-bundle.pem row); PRs 538-541"
+   },
+   "lesson": "Read the queue again before a long task and again before acting on its result: the supervising session corrected this task 15 minutes after it was cut, while the re-cut was being built.",
+   "done_utc": "2026-12-25T15:43Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -46072,7 +46080,7 @@
   "picked": "ACQ-1764 done, ACQ-1765 done (reopened), ACQ-1766 done (verified)",
   "why": "Worked: row 35 restraints answer as PR #536 (reader-verified after one scope fix); demand and technical +0; crawl clean; PJ13 and PJ28 read; verify pool empty; lab local-seo empty; stopped: no-worthwhile-work; resume: new GSC read or merges"
  },
- "last_verified_action": "ACQ-1768 done 2026-12-25T15:42Z: Independent reader agent checked the sentences commit 39e67415 changed on the who-to-call sheet (caregiver row) against nssc.org's Caregiver Support page and t…",
+ "last_verified_action": "ACQ-1767 done 2026-12-25T15:43Z: (1) Fresh clone of main 6849ef36, running `sh check-citations.sh`: the script wrote .ilga-bundle.pem at the clone root (line 87) and git status --porcelain sta…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -47160,17 +47168,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScD6AyizyZmwD47WRm",
-   "utc": "2026-12-25T15:42Z",
+   "utc": "2026-12-25T15:43Z",
    "since_utc": "2026-12-25T15:27Z",
    "stock_ready_start": 41,
    "time_s": {
-    "tasks": 941
+    "tasks": 989
    },
-   "mark_utc": "2026-12-25T15:42:41Z",
+   "mark_utc": "2026-12-25T15:43:29Z",
    "productive_min": 2,
    "deliverables": [
     "pr:542",
-    "verification:ops/reviews/live/evanston-who-to-call.md (Reader check 2026-12-25, commit 39e67415)"
+    "verification:ops/reviews/live/evanston-who-to-call.md (Reader check 2026-12-25, commit 39e67415)",
+    "verification:ops/strategy/lessons/INDEX.md (2026-12-25 stray .ilga-bundle.pem row); PRs 538-541"
    ]
   },
   "monitor": {
