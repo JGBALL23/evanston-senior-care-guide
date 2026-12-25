@@ -641,6 +641,25 @@
    "found_utc": "2026-12-25T23:27Z",
    "not_before_utc": "2026-12-26T14:00Z",
    "note": "25 Dec 23:3xZ (cse_014eaiSdindUWXQ3LzjxsLSA): the statute this page rests on is on ilga.gov, which answers nothing to this environment (curl HTTP 000); ilga.gov is also not an allowed citation host on drafts, so the page would go as a review pull request against main (where ilga.gov is allowed). Retry from a session that can open ilga.gov."
+  },
+  {
+   "id": "ACQ-1794",
+   "task": "BUILD (demand study 2, row 8): 'A hospital bill or insurance denial looks wrong: who helps for free?' A statewide guide on drafts from the Illinois Department of Insurance's consumer pages (complaints; external review of a denied claim), the Department on Aging's SHIP pages (Medicare claims help) and medicare.gov (how to appeal a Medicare decision). The Attorney General's Health Care Bureau is not an allowed citation host on drafts and is left out unless an allowed page names it. Check first that no live or drafts page covers it. Under ROUTINE.md on drafts, one independent reader, corrections verified.",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:parent-bill-or-denial-free-help-illinois",
+   "evidence": "ops/research/demand-study-2-2026-12-25.md row 8 (family question; best answer today a state page; our pages cover it only in part: illinois-senior-health-insurance-program, medicare-fast-appeal-hospital-rehab-discharge)",
+   "expected_tour_acquisition_value": "Search: a family's own Illinois question with no page of ours answering it; measured as impressions, place and clicks at 28 days (ILLINOIS-RULE-QUESTIONS). By itself it brings no local inquiry.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the page passes the five checks and the quotation checker on drafts, an independent reader's packet with counts and verdict exists, and its corrections are verified",
+   "score": 3.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-25T23:44Z"
   }
  ],
  "completed": [
@@ -47737,9 +47756,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCos6dvEsELUES7K3",
-   "utc": "2026-12-25T23:42Z",
+   "utc": "2026-12-25T23:44Z",
    "since_utc": "2026-12-25T23:42Z",
-   "stock_ready_start": 56
+   "stock_ready_start": 56,
+   "current": {
+    "what": "plan:build",
+    "since_utc": "2026-12-25T23:42Z"
+   },
+   "time_s": {
+    "planning": 152
+   },
+   "mark_utc": "2026-12-25T23:44:32Z"
   },
   "monitor": {
    "last_utc": "2026-12-25T19:43Z"
@@ -59403,9 +59430,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-25T23:27Z",
-    "last_plan_result": "25 Dec (cse_014eaiSdindUWXQ3LzjxsLSA): from demand study 2 (ops/research/demand-study-2-2026-12-25.md): rows 1, 3, 5 built this session (drafts; #549 carries 1 and 5); rows 2, 4, 9 queued as ACQ-1787..1789 (official source named for each); row 7 is an improvement to a live page, queued in technical…",
-    "last_plan_run": "cse_014eaiSdindUWXQ3LzjxsLSA"
+    "last_planned_utc": "2026-12-25T23:44Z",
+    "last_plan_result": "25 Dec 23:5xZ: demand study 2 rows left: 2, 4, 6 need ilga.gov (TLS fails from here; waiting), 11 and 12 need IDHS and ilsos.gov (no connection today); row 8 sources (insurance.illinois.gov, ilaging, medicare.gov) are allowed on drafts: +1 ACQ-1794.",
+    "last_plan_run": "cse_014eaiSeCos6dvEsELUES7K3"
    },
    {
     "id": "search",
@@ -59961,6 +59988,7 @@
    }
   ],
   "log": [
+   "2026-12-25T23:44Z demand +1: 25 Dec 23:5xZ: demand study 2 rows left: 2, 4, 6 need ilga.gov (TLS fails from here; waiting), 11 and 12 need IDHS and ilsos.gov (no connection today); row 8 s…",
    "2026-12-25T23:27Z demand +3: 25 Dec (cse_014eaiSdindUWXQ3LzjxsLSA): from demand study 2 (ops/research/demand-study-2-2026-12-25.md): rows 1, 3, 5 built this session (drafts; #549 carries 1…",
    "2026-12-25T21:58Z search +0: 25 Dec 22:0xZ: this launch carries the same Search Console read (23 Dec, 23 Nov-20 Dec) worked at 12:52Z, 17:28Z and 20:28Z; the newer chrome read of 24 Dec (t…",
    "2026-12-25T21:58Z distribution +0: 25 Dec 22:0xZ: ranked first by lane_visitors (17). Evidence named by the lane unchanged since the 20:28Z pass: last monitor 19:43Z, no new visitor rows, no new…",
@@ -59999,8 +60027,7 @@
    "2026-12-24T14:29Z search +0: Search Console read of 23 Dec 18:56Z (23 Nov-20 Dec, also in this run's payload) already planned at 02:12Z and by SC3 ACQ-1587 (S11 -> ACQ-1588, due 16:00Z aft…",
    "2026-12-24T12:17Z partnerships +0: 24 Dec 12:1xZ: second by lane_visitors (11). No new map verdict since 03:27Z. The 4 ACT items already have handoffs or wait on their read (PJ14 read due 14:00Z…",
    "2026-12-24T12:17Z distribution +0: 24 Dec 12:1xZ: ranked first by 28-day lane_visitors (17). New since the 03:27Z pass: hol-rp-1223 approved, and 4 congregation replies to the 23 Dec first conta…",
-   "2026-12-24T03:27Z partnerships +0: 24 Dec 03:3xZ: second by lane_visitors (11). No new organization reply or map verdict since the 01:16Z pass; the 4 ACT items already have handoffs or wait on t…",
-   "2026-12-24T03:27Z distribution +0: 24 Dec 03:3xZ: ranked first by 28-day lane_visitors (23). Since the 00:43Z pass the only new evidence is the dialysis guide (PR #479, built 02:48Z); it is not …"
+   "2026-12-24T03:27Z partnerships +0: 24 Dec 03:3xZ: second by lane_visitors (11). No new organization reply or map verdict since the 01:16Z pass; the 4 ACT items already have handoffs or wait on t…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
