@@ -31346,8 +31346,8 @@ GUIDES = [
         "reviewed": "2026-12-25",
         "title": "Nursing Home Discharge in Illinois: Help Finding the Next Place",
         "h1": "The nursing home is discharging Dad: must anyone help find the next place, and can we visit first?",
-        "desc": ("When an Illinois nursing home or the state moves a resident out: a "
-                 "written discussion, counseling, the state's help and 3 visits."),
+        "desc": ("Illinois law: an involuntary discharge brings a written discussion "
+                 "and counseling; the state's help and 3 visits also come when the state moves a resident."),
         "intent": "worry / nursing home discharge",
         "answer": ("<strong>Yes, when the nursing home or the state starts the "
                    "move.</strong> Under the Illinois Nursing Home Care Act, for an "
@@ -31388,7 +31388,8 @@ GUIDES = [
                 "the facility starts, and also one the Department itself makes "
                 "under Section 3-415: for example when a home operates without a "
                 "license, is closing without adequate arrangements made at least 30 "
-                "days ahead, or faces an emergency, or when the facility asks for "
+                "days ahead, or when the Department finds an emergency that requires "
+                "an immediate move, or when the facility asks for "
                 "the Department&rsquo;s help and the resident consents.</p>",
                 "<p>The same section says &ldquo;Residents shall be involved in "
                 "planning the transfer or discharge and shall choose among the "
@@ -34086,8 +34087,8 @@ CARDS = {
     "nursing-home-discharge-next-place-illinois": (
         "Checking a community",
         "Nursing home discharge: help finding the next place",
-        "When the home or the state starts the move: the written discussion, "
-        "counseling, the state's help and three visits."),
+        "Involuntary discharge: the written discussion and counseling. When the "
+        "home or the state starts the move: the state's help and three visits."),
 }
 
 
