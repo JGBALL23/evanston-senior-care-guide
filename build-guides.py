@@ -19592,8 +19592,9 @@ GUIDES = [
                 "staffing levels shall be maintained until the license has been "
                 "obtained and the transfer of the facility operations "
                 "occurs.&rdquo;</p>",
-                "<p>When the sale follows the state&rsquo;s final order suspending "
-                "or revoking the license, Section 2-104.1 adds that the new owner, "
+                "<p>When a privately owned nursing home is sold to another private "
+                "owner after the state&rsquo;s final order suspending or revoking "
+                "its license, Section 2-104.1 adds that the new owner, "
                 "&ldquo;if the Department so determines, shall thoroughly evaluate "
                 "the condition and needs of each resident as if each resident were "
                 "being newly admitted to the facility.&rdquo; That evaluation "
