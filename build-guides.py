@@ -31340,8 +31340,9 @@ GUIDES = [
                    "available to pay for services there, except for contracts in a "
                    "state demonstration project. Illinois Medicaid&rsquo;s route to "
                    "assisted-living-style care is the <strong>Supportive Living "
-                   "Program</strong>: Medicaid pays for the services, and the "
-                   "resident pays room and board."),
+                   "Program</strong>: the resident pays room and board and, in most "
+                   "cases, a monthly share of the cost of care from their own income, "
+                   "and Medicaid pays the rest."),
         "sources": srcs("ilcs_al_90_cur", "ilcs_al_10_repo", "hfs_slp", "hfs_slf",
                         "hfs_rb_2027"),
         "body": [
@@ -31379,14 +31380,22 @@ GUIDES = [
                 "(PNA) each month to the provider for lodging and meals.&rdquo; "
                 "From 1 January 2027, HFS&rsquo;s notice of 7 December 2026 sets "
                 "the room and board amount for a single occupancy apartment at "
-                "&ldquo;$909.00 per resident per month&rdquo;. Most residents also "
+                "&ldquo;$909.00 per resident per month&rdquo;, and for a double "
+                "occupancy apartment at &ldquo;$652.00 per resident per "
+                "month&rdquo;. Most residents also "
                 "owe a share of the cost of care worked out from their income; "
                 "<a href=\"/guides/illinois-supportive-living-program/\">the "
-                "Supportive Living guide</a> shows how HFS calculates it.</p>",
+                "Supportive Living guide</a> shows how HFS calculates it. A parent "
+                "not yet on Medicaid can still live in a Supportive Living site: the "
+                "fact sheet says &ldquo;Certified providers can charge a different "
+                "rate for private pay residents&rdquo;.</p>",
             ]),
             ("What this means if a parent&rsquo;s money will run out", [
-                "<p>Medicaid will not start paying a licensed assisted living "
-                "bill when savings run low. The Medicaid choices are a "
+                "<p>Outside contracts in the Department on Aging&rsquo;s "
+                "Comprehensive Care in Residential Settings Demonstration Project, "
+                "which Section 90(16) excludes, Medicaid will not start paying a "
+                "licensed assisted living bill when savings run low. The Medicaid "
+                "choices are a "
                 "Supportive Living site, which means a move, or nursing home care "
                 "under Medicaid if your parent needs it; "
                 "<a href=\"/guides/illinois-medicaid-long-term-care/\">the "
