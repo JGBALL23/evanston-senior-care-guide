@@ -1443,6 +1443,15 @@ SRC = {
                             'https://hfs.illinois.gov/medicalproviders/notices/notice.prn120830b.html'),
     "va_dementia_sleep": ('VA \u2014 Dementia caregiver topics: Sleep, Illness and Pain',
                           'https://www.dementia.cindrr.research.va.gov/caregiver_topics/problem_behaviors/sleep_illness_pain.asp'),
+    # 25 Dec 2026 (ESCG worker ACQ-1649, build-order row 3): the discharge
+    # notice clock when an HFS action is appealed, and the general 30-day
+    # notice, read on ftp.ilga.gov 25 Dec 2026.
+    "ilcs_nh_3_406": ('Nursing Home Care Act, 210 ILCS 45/3-406 \u2014 notice period when '
+                      'the discharge results from an action by HFS',
+                      'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K3-406.html'),
+    "ilcs_nh_3_402": ('Nursing Home Care Act, 210 ILCS 45/3-402 \u2014 minimum written notice '
+                      'of an involuntary transfer or discharge',
+                      'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K3-402.html'),
     "hfs_140_523": ('Illinois HFS rule, 89 Ill. Adm. Code 140.523 — Bed Reserves',
                     'https://www.ilga.gov/ftp/JCAR/AdminCode/089/089001400E05230R.html'),
     "ilcs_nh_3_401_1": ('Nursing Home Care Act, 210 ILCS 45/3-401.1 — Medicaid recipients '
@@ -19045,7 +19054,8 @@ GUIDES = [
         "bridge": ("Renewing Medicaid is a different task from qualifying for it "
                    "the first time, and it comes around again at least once a year "
                    "whether or not anything in your parent's situation has changed."),
-        "reviewed": "2026-12-09",
+        "reviewed": "2026-12-25",
+        "listed": "2026-12-09",
         "title": "Renewing Illinois Medicaid for Long-Term Care: Forms and Deadlines",
         "h1": "How to renew Illinois Medicaid for long-term care, and what happens if you miss it",
         "desc": ("How Illinois Medicaid renewal (redetermination) works for a parent in a "
@@ -19064,7 +19074,7 @@ GUIDES = [
                    "case and handle the renewal directly."),
         "sources": srcs("hfs_renewingmymedicaid", "hfs_staying_system",
                         "hfs_ltc_renewal_notice", "hfs_guide_faqs", "hfs_hr1_notices",
-                        "hfs_reinstatement_2023"),
+                        "hfs_reinstatement_2023", "ilcs_nh_3_406", "ilcs_nh_3_402"),
         "body": [
             ("Renewal happens every year, and HFS calls it a redetermination", [
                 "<p>Getting approved for Illinois Medicaid is not the end of the "
@@ -19161,6 +19171,25 @@ GUIDES = [
                 "assistance, the DHS helpline at 1-800-843-6154) to ask whether "
                 "the case can be reinstated, "
                 "and tell the facility&rsquo;s business office.</p>",
+                "<p>If the nursing home then gives notice that your parent must "
+                "leave because HFS ended or changed their Medicaid, an appeal of "
+                "the HFS decision also holds back the nursing home&rsquo;s "
+                "notice. Section 3-406 of the Nursing Home Care Act says that "
+                "when a discharge is &ldquo;the result of an action by the "
+                "Department of Healthcare and Family Services&rdquo; about a "
+                "Medicaid recipient and a hearing request is filed with HFS, "
+                "&ldquo;the 21-day written notice period shall not begin until a "
+                "final decision in the matter is rendered by the Department of "
+                "Healthcare and Family Services&rdquo;, or by a court, &ldquo;and "
+                "notice of that final decision is received by the resident and "
+                "the facility.&rdquo; That section speaks of 21 days, while "
+                "Section 3-402 sets &ldquo;a minimum written notice of 30 "
+                "days&rdquo; for an involuntary discharge in general; this guide "
+                "did not find which period HFS and the Department of Public "
+                "Health apply in this case, so ask the long-term care ombudsman "
+                "or HFS before you count the days. This is the rule for nursing "
+                "homes; it is not the rule for assisted living or Supportive "
+                "Living.</p>",
             ]),
             ("Who can renew it for your parent", [
                 "<p>A family member does not have to wait for a crisis to get "
