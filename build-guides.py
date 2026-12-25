@@ -2012,6 +2012,8 @@ SRC = {
                              'https://webapps.illinois.gov/AGE/OmbudsmanSearch'),
     "iac_295_1080": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.1080 — Waivers (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A10800R.html'),
+    "ilcs_45_2_106": ('Nursing Home Care Act, 210 ILCS 45/2-106 — Restraints (current text, ILGA file repository)',
+                      'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K2-106.html'),
     "ilcs_45_2_106_1": ('Nursing Home Care Act, 210 ILCS 45/2-106.1 — Drug treatment',
                         'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K2-106.1.htm'),
     "iac_295_6010": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.6010 — Abuse, neglect and financial exploitation prevention and reporting (assisted living and shared housing)',
@@ -5801,7 +5803,7 @@ GUIDES = [
                    "ombudsman for the complete list. It speaks of long-term care "
                    "facilities and does not say which of these rights apply in "
                    "assisted living, so ask the ombudsman about that too."),
-        "sources": srcs("idoa_resident_rights_brochure", "idoa_ombudsman", "ilcs_nh_3_401", "ilcs_nh_3_407", "ilcs_nh_2_216", "ilcs_45_2_106_1", "ilcs_45_2_103", "ilcs_al_95_cur", "ilcs_45_1_113"),
+        "sources": srcs("idoa_resident_rights_brochure", "idoa_ombudsman", "ilcs_nh_3_401", "ilcs_nh_3_407", "ilcs_nh_2_216", "ilcs_45_2_106_1", "ilcs_45_2_106", "ilcs_45_2_103", "ilcs_al_95_cur", "ilcs_45_1_113"),
         "body": [
             ("Where this list comes from", [
                 "<p>Every nursing home and long-term care facility resident "
@@ -5871,6 +5873,41 @@ GUIDES = [
                 "medication for your parent&rsquo;s behavior, ask for that discussion "
                 "and the form before anyone agrees. This section of the Act is about "
                 "nursing homes.</p>",
+                # 25 Dec 2026 (ESCG worker, play ILLINOIS-RULE-QUESTIONS, build order
+                # row 35): 210 ILCS 45/2-106, read on ftp.ilga.gov that day (text before
+                # and after P.A. 104-465; the amendment, eff. 7-1-27, changes only the
+                # name of the advocacy body in subsection (e)).
+                "<p><strong>Restraints and bed rails.</strong> Under the Nursing Home Care "
+                "Act, a restraint is either physical or chemical; a chemical restraint is "
+                "&ldquo;any drug used for discipline or convenience and not required to treat "
+                "medical symptoms&rdquo;. &ldquo;Neither restraints nor confinements shall be "
+                "employed for the purpose of punishment or for the convenience of any facility "
+                "personnel&rdquo;, and none may be used &ldquo;except as ordered by a physician "
+                "who documents the need for such restraints or confinements in the resident's "
+                "clinical record.&rdquo; A restraint also needs &ldquo;the informed consent of "
+                "the resident, the resident's guardian, or other authorized "
+                "representative&rdquo;, may be used &ldquo;only for specific periods&rdquo; "
+                "and only as &ldquo;the least restrictive means necessary&rdquo;, and only "
+                "after the home has consulted health professionals such as occupational or "
+                "physical therapists and tried less restrictive measures first. In an "
+                "emergency, restraints may be used for brief periods so that medical treatment "
+                "can go ahead, unless the home has notice that your parent has validly refused "
+                "that treatment. &ldquo;A restraint may be applied only by a person trained in "
+                "the application of the particular type of restraint.&rdquo;</p>",
+                "<p>Bed rails and gait belts used for positioning &ldquo;shall not be "
+                "considered to be physical restraints for purposes of this Act unless the "
+                "device is used to restrain or otherwise limit the patient's freedom to "
+                "move.&rdquo; A positioning device that is not a restraint still has to meet the Act: it must be requested "
+                "by the resident (or, if the resident cannot consent, by the guardian or "
+                "authorized representative), or the resident&rsquo;s need for it must be "
+                "physically demonstrated and documented in the care plan, and that need is "
+                "looked at again in every comprehensive assessment. Each time a period of "
+                "restraint begins, your parent must be told of the right to have a person or "
+                "organization of their choosing notified, including the Guardianship and "
+                "Advocacy Commission; if your parent so chooses, &ldquo;the facility shall make "
+                "the notification within 24 hours&rdquo;. Public Act 104-465 renames that body "
+                "the Department of Disability Advocacy and Guardianship from 1 July 2027; the "
+                "rest of the section is unchanged.</p>",
                 "<p>On privacy, the brochure says medical and personal care "
                 "information is private, staff must knock before entering a "
                 "resident's room, and the facility may not give information "
