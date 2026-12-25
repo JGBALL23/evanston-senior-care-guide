@@ -533,6 +533,8 @@ SRC = {
     "iac_al_1010": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.1010 — '
                     'transfer of ownership of an assisted living or shared housing establishment',
                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A10100R.html'),
+    "iac_al_1030": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.1030 \u2014 information the Department makes available to the public',
+                    'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A10300R.html'),
     "iac_al_1020": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.1020 — '
                     'information to be made available to the resident',
                     'https://ilga.gov/ftp/JCAR/AdminCode/077/077002950A10200R.html'),
@@ -22032,6 +22034,8 @@ GUIDES = [
                    "parent needs assisted living, or more or less care than "
                    "that, comes first."),
         "reviewed": "2026-12-13",
+        "figures_except": ("the copying-fee threshold of 20 pages, read from 77 Ill. "
+                           "Adm. Code 295.1030 on 24 December 2026"),
         "title": "What Must Every Illinois Assisted Living Provide?",
         "h1": "What must every Illinois assisted living provide, and what can cost extra?",
         # 24 Dec 2026 (ESCG worker ACQ-1632): the description gives the answer first. One change on this page, so
@@ -22055,7 +22059,7 @@ GUIDES = [
         "sources": srcs("ilcs_al_10_repo", "iac_295_4020_mand", "iac_295_8000_food",
                         "iac_295_9005_units", "iac_295_9010_al_bath",
                         "iac_295_9020_sh_bath", "iac_295_2030", "ilcs_al_70_cur",
-                        "iac_295_200", "ilcs_al_75_cur"),
+                        "iac_295_200", "ilcs_al_75_cur", "iac_al_1020", "ilcs_al_90_current", "iac_al_1030"),
         "body": [
             ("The six services every licensed assisted living must provide", [
                 "<p>Licensed assisted living and shared housing establishments "
@@ -22250,6 +22254,62 @@ GUIDES = [
                 '<a href="/guides/illinois-assisted-living-involuntary-move-out/">when '
                 "an Illinois assisted living asks a resident to move out</a> explains "
                 "the notice and appeal.</p>",
+            ]),
+            ("What the assisted living must give or show you when your parent is accepted", [
+                "<p>The Department of Public Health&rsquo;s rule, 77 Ill. Adm. Code "
+                "295.1020, says: &ldquo;Each establishment shall provide a resident "
+                "or representative with the following information at the time the "
+                "resident is accepted into the establishment&rdquo;. Its list:</p>",
+                "<ul class=\"res__list\">"
+                "<li>&ldquo;A copy of current resident policies or a resident "
+                "handbook&rdquo;;</li>"
+                "<li>&ldquo;Whether each unit has independent heating and cooling "
+                "controls and their location&rdquo;;</li>"
+                "<li>&ldquo;The establishment's policy concerning response to "
+                "medical emergency situations&rdquo;;</li>"
+                "<li>&ldquo;Whether the establishment provides therapeutic "
+                "diets.&rdquo;</li></ul>",
+                "<p>The same Section then lists &ldquo;The current telephone numbers "
+                "for&rdquo; the Department of Public Health&rsquo;s Office of Health "
+                "Care Regulation and Assisted Living Complaint Registry, the "
+                "Department on Aging Senior Helpline, the Department on Aging "
+                "Long-Term Care Ombudsman Program, and 911 or other local emergency "
+                "response. The Section does not say whether these numbers are handed "
+                "to you or posted, so ask where they are. It also says the license &ldquo;shall be posted in public "
+                "view in the establishment&rdquo;, and that the establishment "
+                "&ldquo;shall make available for review the results of the most "
+                "recent Department survey and any statement of correction currently "
+                "in effect&rdquo;, and any waiver or variance in effect. And the "
+                "contract rule says: &ldquo;A copy of the establishment contract "
+                "shall be given to the resident or the resident&rsquo;s "
+                "representative.&rdquo; The rule adds: &ldquo;An establishment contract "
+                "that has been signed shall be maintained on the premises throughout "
+                "the resident's residency at the establishment.&rdquo;</p>",
+                "<p>If anything on the first list is missing when your parent is "
+                "accepted, ask for it in writing; ask to see the license, the most "
+                "recent survey results and any waiver or variance, before the move "
+                "if you can.</p>",
+            ]),
+            ("Who owns and runs it, and what the state will tell you", [
+                "<p>Illinois&rsquo;s Assisted Living and Shared Housing Act, Section "
+                "90, lists what a contract between an establishment and a resident "
+                "must contain. Among the items: &ldquo;the name and mailing address of "
+                "the owner or owners of the establishment&rdquo;, &ldquo;the name and "
+                "mailing address of the managing agent of the establishment&rdquo; if "
+                "it is different from the owner, and &ldquo;the name and address of "
+                "at least one natural person who is authorized to accept service on "
+                "behalf of the owners and managing agent&rdquo;. Read those lines of "
+                "the contract before your parent signs.</p>",
+                "<p>The state will also answer. The Department of Public "
+                "Health&rsquo;s rule, 77 Ill. Adm. Code 295.1030, says: "
+                "&ldquo;Individuals may request information from the Department "
+                "concerning an establishment by submitting a written request to the "
+                "Department and paying reasonable copying fees for documents in "
+                "excess of 20 pages.&rdquo; The information may include ownership, "
+                "licensure status, frequency of complaints, disposition of "
+                "substantiated complaints and disciplinary actions. The rule adds: "
+                "&ldquo;Other information shall be available from the Department "
+                "through the Freedom of Information Act.&rdquo;</p>",
             ]),
             ("Questions to ask on the tour", [
                 "<ul>"
