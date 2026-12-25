@@ -3162,7 +3162,7 @@ GUIDES = [
                 "filed with the Department on Aging. On 25 December 2026 this guide could not find "
                 "the list of distressed facilities linked from the department&rsquo;s nursing home pages, so if you "
                 "are choosing a nursing home, ask the department or the ombudsman program "
-                "for the latest list and whether the home is on it. These rules do not apply "
+                "for the latest list and whether the home is on it. The distressed-facility rules do not apply "
                 "to homes run by or under the Illinois Department of Veterans "
                 "Affairs.</p>",
                 "<p>Note the scope limit honestly: Care Compare covers nursing homes "
