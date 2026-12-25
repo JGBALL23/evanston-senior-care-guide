@@ -577,6 +577,40 @@
    "status": "waiting_on_data",
    "not_before_utc": "2026-12-26T16:00Z",
    "found_utc": "2026-12-25T14:07Z"
+  },
+  {
+   "id": "ACQ-1764",
+   "task": "Row 35 of the rule-question build order (ops/research/build-order-2026-12-24.md): 'Can a nursing home use bed rails or restraints on Mom?' answered on the live guide illinois-nursing-home-resident-rights from 210 ILCS 45/2-106 (current text; P.A. 104-465 only renames the advocacy body, eff. 1 Jul 2027). Review PR against main from claude/<name>, checked by an independent reader.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "rule-questions:row35-restraints",
+   "evidence": "build-order-2026-12-24.md row 35 (0 hits for 'restrain' or 'bed rail' on the page); ftp.ilga.gov 210 ILCS 45/2-106 read 25 Dec 2026 (text before and after P.A. 104-465; Source line 104-465 eff. 7-1-27); ledger ILLINOIS-RULE-QUESTIONS next_step.",
+   "expected_tour_acquisition_value": "A family question about a parent's care in an Illinois nursing home answered from the rule on a page already indexed: the kind of page that brought 14 of 16 search clicks in the week to 22 Dec.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a review PR against main adds the 2-106 answer and source; quotecheck FOUND for every quotation; independent reader's packet says verified (or the reopened defects are corrected and verified)",
+   "score": 4.5,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-25T14:47Z"
+  },
+  {
+   "id": "ACQ-1765",
+   "task": "Verify the addition to illinois-nursing-home-resident-rights (210 ILCS 45/2-106), commit 23fba1c on claude/restraints-2-106-20261225",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-resident-rights:23fba1c",
+   "priority": 1,
+   "evidence": "commit 23fba1c (ACQ-1764)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-25T14:57Z"
   }
  ],
  "completed": [
@@ -47035,12 +47069,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaq64prQCZpwUyfaZY",
-   "utc": "2026-12-25T14:44Z",
+   "utc": "2026-12-25T15:00Z",
    "since_utc": "2026-12-25T14:42Z",
    "stock_ready_start": 41,
    "current": {
-    "what": "plan:technical",
-    "since_utc": "2026-12-25T14:44Z"
+    "what": "ACQ-1764",
+    "since_utc": "2026-12-25T14:57Z"
    },
    "time_s": {
     "planning": 126
