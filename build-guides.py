@@ -24207,11 +24207,14 @@ GUIDES = [
                 "provide, or if it does not have enough staff with the right "
                 "skills to provide them. The same section says only adults may be "
                 "accepted.</p>",
-                "<p>Age comes from the Act&rsquo;s definition, not from Section 75. "
-                "Section 10 defines an assisted living establishment as a place "
+                "<p>Section 75 sets no age beyond adulthood; the 55-or-older figure "
+                "comes from the Act&rsquo;s definitions in Section 10, which defines an "
+                "assisted living establishment as a place "
                 "where sleeping accommodations are provided for at least 3 "
                 "unrelated adults, &ldquo;at least 80% of whom are 55 years of age "
-                "or older&rdquo;. That sets a share for the building, not a minimum "
+                "or older&rdquo;, and gives a shared housing establishment (a "
+                "residence for 16 or fewer persons) the same share. That sets a share "
+                "for the building, not a minimum "
                 "age for each resident, so a parent under 55 is not ruled out by "
                 "the definition alone; ask the community whether it can take a "
                 "younger resident and still meet that share.</p>",
