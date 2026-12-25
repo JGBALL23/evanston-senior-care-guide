@@ -440,6 +440,15 @@ SRC = {
                            'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K90.html'),
     # 25 Dec 2026 (ESCG worker ACQ-1653): termination of residency, read on
     # ftp.ilga.gov 25 Dec 2026; (a) sets the resident's own notice to leave.
+    # 25 Dec 2026 (ESCG worker, build order row 32): read with ops/tools/ilga.sh.
+    "ilcs_al_92_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/92 \u2014 incident and accident reporting (current text, ILGA file repository)',
+                       'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K92.html'),
+    "iac_295_2050": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2050 \u2014 '
+                     'Incident and Accident Reporting (assisted living and shared housing)',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20500R.html'),
+    "iac_295_4000": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.4000 \u2014 '
+                     'Mandatory Services (assisted living and shared housing)',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950D40000R.html'),
     "iac_295_2010": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2010 \u2014 '
                      'Termination of Residency (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20100R.html'),
@@ -3771,7 +3780,7 @@ GUIDES = [
         "bridge": ("Some concerns are a problem with the care being given. Others are a "
                "sign the setting itself no longer matches what your parent needs. "
                "Those two look alike from the outside."),
-        "reviewed": "2026-11-25",
+        "reviewed": "2026-12-25",
         "listed": "2026-10-23",
         "title": "Report an Illinois Nursing Home or Assisted Living: Ombudsman or IDPH",
         "h1": "How to report a problem at an Illinois care facility",
@@ -3791,7 +3800,8 @@ GUIDES = [
                    "before choosing it, see "
                    '<a href="/guides/check-illinois-inspection-records/">how to check an '
                    "Illinois care community&rsquo;s inspection record</a>."),
-        "sources": srcs("idoa_ombudsman", "idoa_ombudsman_contact", "evanston_ombudsman", "idph_ccr", "idph_ccr_form", "hfs_slf", "idoa_aps_program", "pa_104_0674", "hb4700_status", "pa_104_0778", "hb4868_status"),
+        "sources": srcs("idoa_ombudsman", "idoa_ombudsman_contact", "evanston_ombudsman", "idph_ccr", "idph_ccr_form", "hfs_slf", "idoa_aps_program", "pa_104_0674", "hb4700_status", "pa_104_0778", "hb4868_status",
+                        "ilcs_al_92_cur", "iac_295_2050", "iac_295_4000", "iac_295_2030"),
         "body": [
             ("Two kinds of help, and when to use each", [
                 "<p>Families searching for how to complain about a care community "
@@ -3885,6 +3895,40 @@ GUIDES = [
                 "section is part of the Nursing Home Care Act and says nothing about "
                 "assisted living, and the facility&rsquo;s report is its own: a family "
                 "with a concern still uses the hotline or the form above.</p>",
+                # 25 Dec 2026 (ESCG worker, build order row 32): 210 ILCS 9/92
+                # (P.A. 104-209, eff. 1-1-26), 77 Ill. Adm. Code 295.2050,
+                # 295.4000(h) and 295.2030(b)(5), read that day on ftp.ilga.gov.
+                "<p><strong>In assisted living and shared housing</strong>, a "
+                "reporting duty already applies (read on 25 December 2026). "
+                "Section 92 of the Assisted Living and Shared Housing Act, in "
+                "the text in force since 1 January 2026, says: &ldquo;An "
+                "establishment must report to the Department any incident or "
+                "accident that results in significant physical harm or injury "
+                "to a resident or any situation where a resident requires "
+                "outside emergent medical treatment as a direct result of an "
+                "incident or accident.&rdquo; It adds: &ldquo;A change in a "
+                "resident's condition that is due to health or medical decline "
+                "is not a reportable incident or accident.&rdquo; The "
+                "department&rsquo;s code for these establishments (77 Ill. Adm. "
+                "Code 295.2050, last amended in 2023) says the report goes to "
+                "its Division of Assisted Living &ldquo;within 24 hours after "
+                "the occurrence of the incident or accident&rdquo; and that the "
+                "establishment keeps a copy for one year.</p>",
+                "<p>On telling the family, the same code says the establishment "
+                "&ldquo;shall monitor and have a reporting procedure in place "
+                "for notifying a relative or other individual in an emergency "
+                "situation, significant change in resident's condition, or "
+                "termination of residency&rdquo; (295.4000(h)), and the "
+                "contract must include &ldquo;The establishment's policy "
+                "concerning notification of a relative or other individual in "
+                "an emergency, significant change in the resident's condition, "
+                "or termination of residency&rdquo; (295.2030(b)(5)). Neither "
+                "sets a time limit for telling the family, so read that part of "
+                "your parent&rsquo;s contract, and after a fall ask the "
+                "establishment whether it reported the fall to the department. "
+                "As with a nursing home, the establishment&rsquo;s report is its "
+                "own: a family with a concern uses the hotline or the form "
+                "above.</p>",
             ]),
             ("If your parent is in a supportive living facility", [
                 "<p>A supportive living facility under Illinois&rsquo;s Supportive "
