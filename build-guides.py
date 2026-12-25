@@ -21732,7 +21732,7 @@ GUIDES = [
                 "an Illinois assisted living asks a resident to move out</a> explains "
                 "the notice and appeal.</p>",
             ]),
-            ("What the assisted living must give you on move-in day", [
+            ("What the assisted living must give or show you when your parent is accepted", [
                 "<p>The Department of Public Health&rsquo;s rule, 77 Ill. Adm. Code "
                 "295.1020, says: &ldquo;Each establishment shall provide a resident "
                 "or representative with the following information at the time the "
@@ -21751,17 +21751,21 @@ GUIDES = [
                 "Care Regulation and Assisted Living Complaint Registry, the "
                 "Department on Aging Senior Helpline, the Department on Aging "
                 "Long-Term Care Ombudsman Program, and 911 or other local emergency "
-                "response. It also says the license &ldquo;shall be posted in public "
+                "response. The Section does not say whether these numbers are handed "
+                "to you or posted, so ask where they are. It also says the license &ldquo;shall be posted in public "
                 "view in the establishment&rdquo;, and that the establishment "
                 "&ldquo;shall make available for review the results of the most "
                 "recent Department survey and any statement of correction currently "
                 "in effect&rdquo;, and any waiver or variance in effect. And the "
                 "contract rule says: &ldquo;A copy of the establishment contract "
                 "shall be given to the resident or the resident&rsquo;s "
-                "representative.&rdquo;</p>",
-                "<p>Keep the handbook and the contract together. If anything on this "
-                "list is missing on move-in day, ask for it in writing; the survey "
-                "results are worth reading before the move, too.</p>",
+                "representative.&rdquo; The rule adds: &ldquo;An establishment contract "
+                "that has been signed shall be maintained on the premises throughout "
+                "the resident's residency at the establishment.&rdquo;</p>",
+                "<p>If anything on the first list is missing when your parent is "
+                "accepted, ask for it in writing; ask to see the license, the most "
+                "recent survey results and any waiver or variance, before the move "
+                "if you can.</p>",
             ]),
             ("Questions to ask on the tour", [
                 "<ul>"
