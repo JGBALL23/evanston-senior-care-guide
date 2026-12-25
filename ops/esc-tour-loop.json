@@ -625,6 +625,22 @@
    "found_utc": "2026-12-25T00:40Z",
    "blocked_by": "the sheet's own rules collide: test_who_to_call_pdf.py requires every number on the guide page to be on the sheet, and the sheet must stay one page; the plain row (each number with the area the State gives it for, plus the center's warning) needs about 230 characters, and three attempts above about 180 characters pushed the sheet to two pages or split a number across lines",
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
+  },
+  {
+   "id": "ACQ-1711",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "key": "after-merge:495",
+   "title": "Package #495 merged: confirm contents live and recorded",
+   "task": "Package #495 merged 2026-12-25T00:16Z (gh api pulls/495 merged_at 00:16:33Z). Contains 488, 481, 482, 483, 484, 485, 487, 489, 490, 491, 492, 493, 494: all thirteen show closed+merged at 00:16:34-35Z (monitor 25 Dec 07:59Z). ops/live.json: the publish task deployed 7fd3d5e (= main) at 00:31Z, 62 pages checked; the monitor compared /guides/assisted-living-cost-illinois/ with main's _dist (equal except Netlify's URL rewriting). Merged numbers already cleared from the lanes' open_prs. Confirm each contained PR, record them, clear controller/package batch/accuracy where they name one of them, sort out the owner_review_needed lines that described the package's contents, and check live.json for a held commit.",
+   "done_when": "contained PRs confirmed merged and recorded; batch and accuracy cleared; owner_review_needed lines about #495 updated; one added page confirmed live",
+   "workstream": "technical",
+   "evidence": "gh api pulls/481-495 merged true (00:16Z 25 Dec); ops/live.json main 7fd3d5e4 published 00:31Z; monitor cse_014eaiSdz6tNFSetkb14G2CF",
+   "expected_tour_acquisition_value": "confirms the owner's merged pages are live for families",
+   "executor": "worker (research and preparation only)",
+   "status": "ready",
+   "found_utc": "2026-12-25T07:59Z"
   }
  ],
  "completed": [
@@ -45741,12 +45757,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdz6tNFSetkb14G2CF",
-   "utc": "2026-12-25T07:57Z",
+   "utc": "2026-12-25T07:59Z",
    "since_utc": "2026-12-25T07:57Z",
-   "stock_ready_start": 41
+   "stock_ready_start": 41,
+   "time_s": {
+    "monitor": 173
+   },
+   "mark_utc": "2026-12-25T07:59:53Z"
   },
   "monitor": {
-   "last_utc": "2026-12-24T20:37Z"
+   "last_utc": "2026-12-25T07:59Z"
   },
   "sessions": [
    {
@@ -57174,7 +57194,8 @@
    },
    "released_1220": "#444 (hello@ as the public contact in every page footer and on the sourcing page) left the excluded list at 2026-12-20T22:20Z: gates 1 (19:27Z), 2 (19:42Z) and 5 (17:35:47Z) of ops/operator/sender-transition.md are recorded as passed (owner_decisions 2026-12-20T16:43Z). It goes into the next cut (queue task with the key package-444-hello-20261220). #445 (the privacy notice's removal address; the audit's branch claude/privacy-contact-hello) is released by the same gates (owner_decisions 2026-12-20T17:32Z) but STAYS ON THE EXCLUDED LIST so that no cut carries it: the supervising session merges it as its own pull request right after the package of 21 Dec, in the same publish. #445's head is 963d312c since 2026-12-20T22:24Z: one commit of the supervising session, in which the dated note in the page's source says 'the earlier Gmail address' instead of spelling it; the visible notice is unchanged, staged/privacy.html and _dist/privacy.html are byte-identical and node test.js passes 838 of 838. A 'hold 445' of the owner, or #445 closed by him, before the day block of 21 Dec stops the merge.",
    "released_1221": "#445 (the privacy notice's removal address) was merged by the supervising session as its own pull request at 2026-12-21T15:21Z, right after package #449 (15:16Z); both are live since 15:34Z. It leaves the excluded list. No 'hold 445' was on record (owner_decisions read at 15:11Z and 15:20Z).",
-   "supervisor_note_1222": "2026-12-22T15:30Z merged by the supervising session at the cut's own head c94eff1c (main cec82649, tree 8232867b = the tree my suites, browser gate, quotation and number checks ran on); live with the 16:27Z publish. The ten pull requests it carried show as merged. PACKAGES ARE MERGED BY THE SUPERVISING SESSION AT THE DAY BLOCK (15:10Z), every day, under the owner's standing yes; a built pull request waits for the next cut, not for the owner. Nothing of line D (#432 to #439, #418, #384) goes into a cut before his yes; #307 (line C) the same. LINE E IS RELEASED (owner's words of 22 Dec 14:58Z) but #428 itself is never merged (it carries #427): the re-cut named in task elderwerks-listing-recut-20261222 goes into the package of 23 Dec."
+   "supervisor_note_1222": "2026-12-22T15:30Z merged by the supervising session at the cut's own head c94eff1c (main cec82649, tree 8232867b = the tree my suites, browser gate, quotation and number checks ran on); live with the 16:27Z publish. The ten pull requests it carried show as merged. PACKAGES ARE MERGED BY THE SUPERVISING SESSION AT THE DAY BLOCK (15:10Z), every day, under the owner's standing yes; a built pull request waits for the next cut, not for the owner. Nothing of line D (#432 to #439, #418, #384) goes into a cut before his yes; #307 (line C) the same. LINE E IS RELEASED (owner's words of 22 Dec 14:58Z) but #428 itself is never merged (it carries #427): the re-cut named in task elderwerks-listing-recut-20261222 goes into the package of 23 Dec.",
+   "merged_utc": "2026-12-25T00:16Z"
   },
   "next_discovery": "Next: ACQ-1649 row 21 (distressed facilities list) and rows 23 onward; row 10 waits on #496. ACQ-1659 part (2), the Medicare page split, is not started. Review PRs #512 to #515 wait for the merge review, and the daily package is cut at 14:00Z.",
   "addenda": [
@@ -57375,15 +57396,6 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     482,
-     483,
-     486,
-     487,
-     489,
-     490,
-     491,
-     492,
-     493,
      498,
      499,
      500,
@@ -57423,10 +57435,8 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     495
-    ],
-    "owner_open": 1,
+    "open_prs": [],
+    "owner_open": 0,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T20:50Z",
     "last_plan_result": "24 Dec 21:0xZ: ops/reviews read against drafts and main: report-illinois-home-care-agency (drafts 348f131) carries publish-ready after corrections and Corrections verified, not on main dff9dff, not in an open batch; +1 publish task (new batch from main, #384 held for line D). No other qualifying pa…",
@@ -57469,10 +57479,9 @@
      436,
      437,
      438,
-     484,
      497
     ],
-    "owner_open": 13,
+    "owner_open": 9,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T16:12Z",
     "last_plan_result": "24 Dec 16:2xZ: the 23 Dec read again, page by query: 'idph complaint lookup' (13 imp, pos 20.6) lands on the complaint page, whose only link to the record-checking guide sits three quarters down; ACQ-1603 adds a first-screen pointer. Other clusters (Medicare and assisted living, VA caregiver, benef…",
@@ -57489,11 +57498,9 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      307,
-     485,
-     494,
      496
     ],
-    "owner_open": 4,
+    "owner_open": 2,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T19:44Z",
     "last_plan_result": "24 Dec 19:5xZ: live sitemap 147 URLs all 200; 166 internal links/assets all 200 (sourcing/ outside the sitemap by design, as found 23 Dec); main dff9dff (package #480 merged 15:17Z): test.js 838/838, check-guides.js 11436/0, check-mobile-nav pass. No defect on a page visitors reach: clean crawl is …",
@@ -57508,10 +57515,8 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [
-     481
-    ],
-    "owner_open": 2,
+    "open_prs": [],
+    "owner_open": 0,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T19:44Z",
     "last_plan_result": "24 Dec 19:5xZ: outcomes 28d: 85 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries; below the owner's 25-view review point, so no step is redesigned from these numbers; #477 and #481 already pending in the package; no tracking defect found in today's crawl or checks. Nothing pa…",
@@ -57528,7 +57533,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [],
-    "owner_open": 33,
+    "owner_open": 18,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T18:28Z",
     "last_plan_result": "24 Dec 18:4xZ: first by 28-day lane_visitors (17). No new evidence since the 17:13Z pass: no operator commit with a send, reply or post read after 17:27Z (only stock items fu-1228c01, fu-1229m01); stocked posts run to 5 Jan; nothing new to gate.",
@@ -57544,7 +57549,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [],
-    "owner_open": 7,
+    "owner_open": 12,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T18:28Z",
     "last_plan_result": "24 Dec 18:4xZ: second by lane_visitors (11). No organisation reply recorded in ops/state.json since the 14:58Z pass; congregation batch em-1224cg01-05 (12:45Z) awaits its sends and 7-day read; nothing new to gate.",
