@@ -599,21 +599,6 @@
    "found_utc": "2026-12-25T22:38Z"
   },
   {
-   "id": "ACQ-1780",
-   "task": "Review illinois-tax-on-parent-retirement-income under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:illinois-tax-on-parent-retirement-income",
-   "priority": 1,
-   "evidence": "build commit 93e56dd on drafts (ACQ-1777)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/illinois-tax-on-parent-retirement-income.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-25T23:02Z"
-  },
-  {
    "id": "ACQ-1781",
    "task": "READER CHECK OF PULL REQUEST #548, THEN THE PACKAGE. The audit session built it on 25 Dec on the owner's request of that day (owner_decisions 2026-12-25T22:22Z). WHAT IT IS: one line under the navigation of every guide (152 pages), the same on each: 'Choosing assisted living in Evanston? How to compare: licenses, costs and tour questions', linking /assisted-living-evanston/, which is live. It names no community, changes nothing about Westminster Place or a disclosure, and counts nothing. WHY: a reader who arrives on a guide from a search never sees the homepage, and a guide's first screen said nothing about choosing a place in Evanston; 33 of 39 search clicks in the 28 days to 22 Dec landed on guides. CHECK: (1) the line promises only what the local page holds, read against that page today; (2) it reads well on a phone at 320, 375 and 390 wide and does not push the short answer off the first screen of a short guide; (3) the browser tests, which the audit did not run; (4) node test.js and node check-guides.js on the branch rebased on main. If a reader finds a fault, fix it on the branch. NOT PART OF THIS: draft #546 (owner's review), which stays out of every package.",
    "workstream": "conversion",
@@ -627,6 +612,21 @@
    "done_when": "#548 has passed two readers and the browser tests and is in a package, or a reader's fault is recorded with the reason it stays out.",
    "status": "ready",
    "found_utc": "2026-12-25T23:20Z"
+  },
+  {
+   "id": "ACQ-1782",
+   "task": "Verify the corrections to illinois-tax-on-parent-retirement-income",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:illinois-tax-on-parent-retirement-income:c11e189",
+   "priority": 1,
+   "evidence": "correction commit c11e189 on drafts",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-25T23:06Z"
   }
  ],
  "completed": [
@@ -46360,6 +46360,28 @@
     "ref": "PR #547"
    },
    "done_utc": "2026-12-25T23:05Z"
+  },
+  {
+   "id": "ACQ-1780",
+   "task": "Review illinois-tax-on-parent-retirement-income under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:illinois-tax-on-parent-retirement-income",
+   "priority": 1,
+   "evidence": "build commit 93e56dd on drafts (ACQ-1777)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/illinois-tax-on-parent-retirement-income.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-25T23:02Z",
+   "result": "Independent reader (fresh agent) reviewed illinois-tax-on-parent-retirement-income at drafts 93e56dd: Quotations checked 8, claims scope-checked 19, scope defects 1, corrections required 1. Verdict: publish-ready after corrections. Packet ops/reviews/illinois-tax-on-parent-retirement-income.md.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/illinois-tax-on-parent-retirement-income.md"
+   },
+   "done_utc": "2026-12-25T23:06Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -46370,7 +46392,7 @@
   "picked": "none",
   "why": "Worked: X11 directory read recorded, distribution and search planned +0; stopped: no-worthwhile-work; resume: SC read after 27 Dec, a reply, an owner decision or the 26 Dec package"
  },
- "last_verified_action": "ACQ-1776 done 2026-12-25T23:05Z: All 8 candidates screened (ops/research/local-need-pages-screen-2026-12-25.md). Built: free and low-cost legal help for an older parent in Cook County, PR #547…",
+ "last_verified_action": "ACQ-1780 done 2026-12-25T23:06Z: Independent reader (fresh agent) reviewed illinois-tax-on-parent-retirement-income at drafts 93e56dd: Quotations checked 8, claims scope-checked 19, scope defe…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -47458,23 +47480,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdindUWXQ3LzjxsLSA",
-   "utc": "2026-12-25T23:05Z",
+   "utc": "2026-12-25T23:06Z",
    "since_utc": "2026-12-25T22:27Z",
    "stock_ready_start": 50,
    "time_s": {
-    "tasks": 2148,
+    "tasks": 2205,
     "planning": 144
    },
-   "mark_utc": "2026-12-25T23:05:12Z",
-   "productive_min": 4,
+   "mark_utc": "2026-12-25T23:06:09Z",
+   "productive_min": 7,
    "deliverables": [
     "review_packet:ops/reviews/free-legal-help-older-parent-cook-county.md",
     "verification:ops/reviews/free-legal-help-older-parent-cook-county.md",
-    "publish_pr:PR #547"
+    "publish_pr:PR #547",
+    "review_packet:ops/reviews/illinois-tax-on-parent-retirement-income.md"
    ],
    "current": {
-    "what": "ACQ-1780",
-    "since_utc": "2026-12-25T23:03Z"
+    "what": "ACQ-1782",
+    "since_utc": "2026-12-25T23:06Z"
    }
   },
   "monitor": {
