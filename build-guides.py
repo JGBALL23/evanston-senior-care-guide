@@ -21043,7 +21043,8 @@ GUIDES = [
         "bridge": ("Whether the aide can come with your parent is one question; "
                    "whether assisted living with an aide is the right level of "
                    "care for your parent is another."),
-        "reviewed": "2026-12-13",
+        "reviewed": "2026-12-25",
+        "listed": "2026-12-13",
         "title": "Keeping a Private Caregiver in Illinois Assisted Living",
         "h1": "Can my parent keep a private caregiver after moving into an Illinois assisted living?",
         "desc": ("Illinois assisted living contracts must affirm a resident&rsquo;s "
@@ -21063,7 +21064,8 @@ GUIDES = [
                    "community for its policy in writing before you sign."),
         "sources": srcs("iac_295_2030", "iac_295_6000", "iac_295_4010",
                         "iac_295_2000", "iac_295_3040", "idoa_ccp",
-                        "idoa_ccrs", "pa_104_0666"),
+                        "idoa_ccrs", "pa_104_0666", "ilcs_al_75_cur",
+                        "ilcs_al_80_cur", "ilcs_al_95_cur"),
         "body": [
             ("What the Illinois rules say about care your parent arranges", [
                 "<p>The rules for licensed assisted living and shared housing "
@@ -21164,6 +21166,75 @@ GUIDES = [
                 "employer. If the caregiver who helps your parent now is a "
                 "licensed nurse, ask the community how these rules apply to the "
                 "care that nurse gives.</p>",
+            ]),
+            ("If the community says: hire a private sitter or move out", [
+                "<p>Some families hear this after a fall, a hospital stay or a "
+                "change in memory: the community says your parent now needs more "
+                "help or supervision than its staff can give, and that the family "
+                "must pay for a private sitter or companion or find another place. "
+                "The Assisted Living and Shared Housing Act does not use the word "
+                "sitter. These rules of the Act apply to licensed assisted living "
+                "and shared housing establishments.</p>",
+                "<p><strong>When services are no longer enough.</strong> Section "
+                "75 of the Act says: &ldquo;Residency shall be terminated when "
+                "services available to the resident in the establishment are no "
+                "longer adequate to meet the needs of the resident.&rdquo; It goes "
+                "on: &ldquo;The establishment shall notify the resident and the "
+                "resident&rsquo;s representative, if any, when there is a "
+                "significant change in the resident&rsquo;s condition that affects "
+                "the establishment&rsquo;s ability to meet the resident&rsquo;s "
+                "needs. The requirements of subsection (c) of Section 80 shall "
+                "then apply.&rdquo; Section 80(c) says: &ldquo;The establishment "
+                "shall attempt to resolve with the resident or the resident&rsquo;s "
+                "representative, if any, circumstances that if not remedied have "
+                "the potential of resulting in an involuntary termination of "
+                "residency and shall document those efforts in the resident&rsquo;s "
+                "file.&rdquo; In an emergency, as the Act defines it, that step "
+                "can be waived. The Act does not say what such an attempt must "
+                "offer, and it does not say that a sitter is one of the "
+                "answers.</p>",
+                "<p><strong>One sitter is not the paid-caregiver bar.</strong> "
+                "Section 75 of the Act lists the same condition as the rule quoted "
+                "above, with the same exceptions: needing &ldquo;the assistance of more "
+                "than one paid caregiver at any given time with an activity of "
+                "daily living&rdquo;: two paid people helping at the same moment. "
+                "The Act does not say whether a private aide your family pays "
+                "counts as one of them. If the community says that condition "
+                "applies to your parent, ask it to say in writing which part of "
+                "Section 75 it relies on.</p>",
+                "<p><strong>Your parent can say no, and is told what follows.</strong> "
+                "Section 95 lists among the resident&rsquo;s rights &ldquo;the right "
+                "to refuse services and to be advised of the consequences of that "
+                "refusal&rdquo; and &ldquo;the right of access and the right to copy "
+                "the resident&rsquo;s personal files maintained by the "
+                "establishment&rdquo;, so your parent, or the representative the "
+                "file names, can ask to see the record of what the community has "
+                "tried. Under Section 80, residency is ended involuntarily only for "
+                "the reasons it lists, with a written notice "
+                "30 days ahead (except in an emergency) that states the reason and "
+                "the right to appeal, and a request for a hearing stops the "
+                "termination until the Illinois Department of Public Health "
+                "decides. "
+                "<a href=\"/guides/illinois-assisted-living-involuntary-move-out/\">"
+                "The guide to when an Illinois assisted living can ask a resident "
+                "to leave</a> sets out that notice, the 10-day hearing form and "
+                "what the community may not do while you wait.</p>",
+                "<p><strong>If the community calls it an emergency.</strong> Since 1 "
+                "January 2026, Section 80 says an establishment that is able to "
+                "safely care for the resident may not start a termination for an "
+                "emergency when &ldquo;the emergency can be negated by changes in "
+                "activities, health care, personal care, or available rooming "
+                "accommodations, consistent with the license and services of the "
+                "establishment.&rdquo; The Act does not say whether care your "
+                "family pays for counts as such a change; ask the community, in "
+                "writing, why the changes it can make would not be enough.</p>",
+                "<p>If you hire someone while you weigh the choice, the rest of this "
+                "guide applies: the aide&rsquo;s pay is on top of the "
+                "community&rsquo;s charges, and the contract and service plan are "
+                "where to set out who does what. If you disagree with the "
+                "community, the complaint process and the Long-Term Care Ombudsman "
+                "Program that every contract must name (below) are where to "
+                "start.</p>",
             ]),
             ("Put it in the contract and the service plan", [
                 "<p>Look for the outside-provider statement in the contract itself "
