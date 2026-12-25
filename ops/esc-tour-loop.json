@@ -577,40 +577,6 @@
    "status": "waiting_on_data",
    "not_before_utc": "2026-12-26T16:00Z",
    "found_utc": "2026-12-25T14:07Z"
-  },
-  {
-   "id": "ACQ-1764",
-   "task": "Row 35 of the rule-question build order (ops/research/build-order-2026-12-24.md): 'Can a nursing home use bed rails or restraints on Mom?' answered on the live guide illinois-nursing-home-resident-rights from 210 ILCS 45/2-106 (current text; P.A. 104-465 only renames the advocacy body, eff. 1 Jul 2027). Review PR against main from claude/<name>, checked by an independent reader.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "rule-questions:row35-restraints",
-   "evidence": "build-order-2026-12-24.md row 35 (0 hits for 'restrain' or 'bed rail' on the page); ftp.ilga.gov 210 ILCS 45/2-106 read 25 Dec 2026 (text before and after P.A. 104-465; Source line 104-465 eff. 7-1-27); ledger ILLINOIS-RULE-QUESTIONS next_step.",
-   "expected_tour_acquisition_value": "A family question about a parent's care in an Illinois nursing home answered from the rule on a page already indexed: the kind of page that brought 14 of 16 search clicks in the week to 22 Dec.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "a review PR against main adds the 2-106 answer and source; quotecheck FOUND for every quotation; independent reader's packet says verified (or the reopened defects are corrected and verified)",
-   "score": 4.5,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-25T14:47Z"
-  },
-  {
-   "id": "ACQ-1765",
-   "task": "Verify the addition to illinois-nursing-home-resident-rights (210 ILCS 45/2-106), commit 23fba1c on claude/restraints-2-106-20261225",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:illinois-nursing-home-resident-rights:23fba1c",
-   "priority": 1,
-   "evidence": "commit 23fba1c (ACQ-1764)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-25T14:57Z"
   }
  ],
  "completed": [
@@ -45970,6 +45936,85 @@
    },
    "done_utc": "2026-12-25T14:16Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1765",
+   "task": "Verify the addition to illinois-nursing-home-resident-rights (210 ILCS 45/2-106), commit 23fba1c on claude/restraints-2-106-20261225",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-resident-rights:23fba1c",
+   "priority": 1,
+   "evidence": "commit 23fba1c (ACQ-1764)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T14:57Z",
+   "result": "Independent reader agent checked 23fba1c: 9 new quotations FOUND; 1 scope defect (Nursing Home Care Act rules stated without its nursing-home-only scope, 1-113(9),(10); assisted living bans restraints, 9/95(8)). Reopened; corrected in c30ee73 and re-verified under ACQ-1766.",
+   "verdicts": [
+    "reopened: scope"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-nursing-home-resident-rights.md"
+   },
+   "done_utc": "2026-12-25T15:05Z"
+  },
+  {
+   "id": "ACQ-1766",
+   "task": "Verify the correction to illinois-nursing-home-resident-rights (210 ILCS 45/2-106), commit c30ee73 on claude/restraints-2-106-20261225",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-resident-rights:c30ee73",
+   "priority": 1,
+   "evidence": "commit c30ee73 (ACQ-1765 reopened)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T15:01Z",
+   "result": "Independent reader agent checked c30ee73: 2 quotations FOUND, 3 claims scope-checked, 0 defects. Corrections verified. Recommended addition open: 89 Ill. Adm. Code 146.250(e)(9), supportive living's right to be free of physical restraints.",
+   "verdicts": [
+    "verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-nursing-home-resident-rights.md"
+   },
+   "done_utc": "2026-12-25T15:05Z"
+  },
+  {
+   "id": "ACQ-1764",
+   "task": "Row 35 of the rule-question build order (ops/research/build-order-2026-12-24.md): 'Can a nursing home use bed rails or restraints on Mom?' answered on the live guide illinois-nursing-home-resident-rights from 210 ILCS 45/2-106 (current text; P.A. 104-465 only renames the advocacy body, eff. 1 Jul 2027). Review PR against main from claude/<name>, checked by an independent reader.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "rule-questions:row35-restraints",
+   "evidence": "build-order-2026-12-24.md row 35 (0 hits for 'restrain' or 'bed rail' on the page); ftp.ilga.gov 210 ILCS 45/2-106 read 25 Dec 2026 (text before and after P.A. 104-465; Source line 104-465 eff. 7-1-27); ledger ILLINOIS-RULE-QUESTIONS next_step.",
+   "expected_tour_acquisition_value": "A family question about a parent's care in an Illinois nursing home answered from the rule on a page already indexed: the kind of page that brought 14 of 16 search clicks in the week to 22 Dec.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a review PR against main adds the 2-106 answer and source; quotecheck FOUND for every quotation; independent reader's packet says verified (or the reopened defects are corrected and verified)",
+   "score": 4.5,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-25T14:47Z",
+   "result": "Row 35 built: two paragraphs on restraints and bed rails on illinois-nursing-home-resident-rights from 210 ILCS 45/2-106 (read on ftp.ilga.gov 25 Dec; P.A. 104-465 Article 10, eff. 1 Jul 2027, changes only the advocacy body's name in (e), checked word by word). Scope: nursing homes only (1-113); assisted living right to be free of restraints (9/95(8)). PR #536 (stacked on #532), commits 23fba1c and c30ee73. Checks: test.js 838/838, check-guides 11977/0, quotecheck 38/38; reader verified after one scope correction.",
+   "sources": [
+    "https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K2-106.html",
+    "https://ftp.ilga.gov/Public%20Acts/104/104-0465.htm"
+   ],
+   "lesson": "A Public Act noted 'before amendment' in ILCS can be a conforming rename with a later date: a word diff of the two texts settles it in minutes.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "536"
+   },
+   "done_utc": "2026-12-25T15:05Z",
+   "minutes": 9
   }
  ],
  "blocked": [],
@@ -45980,7 +46025,7 @@
   "picked": "ACQ-1659 done; ACQ-1630 done; ACQ-1720-1728, 1730-1758, 1760-1763 done (reviews, corrections, verifies); ACQ-1729 dropped (#524 duplicate of #499); ACQ-1741 done (#528); ACQ-1753 done (package #532); ACQ-1759 waiting_on_data",
   "why": "Worked: Medicare split #522, Cook County Medicaid help #523, 13 rule answers #525-#535, fix #528; package #532 cut twice (35 PRs, all suites pass); stopped: no-worthwhile-work; resume: after #532 merges"
  },
- "last_verified_action": "ACQ-1763 done 2026-12-25T14:16Z: Independent reader (agent in this session) checked 19952cc (PR #535): both changed sentences hold against 210 ILCS 175/5 and 175/15(a) read today; 36/36 quotat…",
+ "last_verified_action": "ACQ-1764 done 2026-12-25T15:05Z: Row 35 built: two paragraphs on restraints and bed rails on illinois-nursing-home-resident-rights from 210 ILCS 45/2-106 (read on ftp.ilga.gov 25 Dec; P.A. 104…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -47069,17 +47114,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaq64prQCZpwUyfaZY",
-   "utc": "2026-12-25T15:00Z",
+   "utc": "2026-12-25T15:05Z",
    "since_utc": "2026-12-25T14:42Z",
    "stock_ready_start": 41,
-   "current": {
-    "what": "ACQ-1764",
-    "since_utc": "2026-12-25T14:57Z"
-   },
    "time_s": {
-    "planning": 126
+    "planning": 126,
+    "tasks": 1288
    },
-   "mark_utc": "2026-12-25T14:44:06Z"
+   "mark_utc": "2026-12-25T15:05:34Z",
+   "deliverables": [
+    "verification:ops/reviews/live/illinois-nursing-home-resident-rights.md",
+    "verification:ops/reviews/live/illinois-nursing-home-resident-rights.md",
+    "pr:536"
+   ],
+   "productive_min": 9
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
@@ -58796,9 +58844,10 @@
      436,
      437,
      438,
-     497
+     497,
+     536
     ],
-    "owner_open": 9,
+    "owner_open": 10,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-25T12:52Z",
     "last_plan_result": "Read gsc-2026-12-24-chrome.md and the 28-day read: the zero-click pages with impressions are already in review (#492, #497 titles and descriptions for 12 pages; #522 the Medicare cluster, 969 impressions). The local choosing searches (138 impressions in the week, none better than 54) wait on line D…",
