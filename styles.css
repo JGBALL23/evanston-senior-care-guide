@@ -2935,3 +2935,17 @@ main { overflow-wrap: break-word; }
 .paynav__call-row > summary::before { float: left; margin: 6px 10px 0 0; }
 .paynav__call-row > summary .paynav__res-title { display: inline; margin-right: 10px; }
 .paynav__call-row > summary .paynav__phone { display: inline-block; }
+
+/* ---------- THE STRAP (25 Dec 2026) ----------
+   One line under the navigation of every guide: what the site helps with
+   and where to go. A plain link; nothing is counted or stored. */
+.strap { background: var(--navy, #001e44); }
+.strap a {
+  display: block; padding: 11px 20px; text-align: center; text-decoration: none;
+  color: #fff; font-size: 15.5px; line-height: 1.4;
+}
+.strap strong { color: var(--sun-2, #f6cf83); font-weight: 600; }
+.strap a:hover, .strap a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+.strap a:focus-visible { outline: 3px solid var(--sun, #e8bb64); outline-offset: -3px; }
+@media (max-width: 480px) { .strap a { font-size: 14.5px; padding: 10px 14px; } }
+@media print { .strap { display: none; } }
