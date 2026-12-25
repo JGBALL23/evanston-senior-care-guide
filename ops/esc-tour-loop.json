@@ -636,6 +636,21 @@
    "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/assisted-living-quote-checklist-illinois.md",
    "status": "ready",
    "found_utc": "2026-12-25T00:39Z"
+  },
+  {
+   "id": "ACQ-1667",
+   "task": "THE CAREGIVER ROW OF THE EVANSTON WHO-TO-CALL SHEET IS HARD TO READ ON PAPER. It ends '(center says our line was not accurate)'. The guide's page says it in full (the centre wrote on 15 Dec that the guide's line about its resource centre was not accurate); on the one-page sheet a reader cannot tell whose line is meant or which number to trust. DO, as a review pull request with an independent reader: re-read the centre's own caregiver page and the Department's list today; the row leads with the number the centre itself gives and says in plain words what the State's list shows, or leaves the State's numbers to the guide's page if the row cannot say it cleanly in two lines; regenerate with tools/who_to_call_sheet.mjs; run tools/test_who_to_call_pdf.py and every suite. The guide's own paragraph changes only if today's read shows it is out of date. The sheet stays one page and every other line stays as it is.",
+   "workstream": "improve",
+   "lane": "improve",
+   "source": "supervisor",
+   "key": "who-to-call-sheet-caregiver-row-20261225",
+   "priority": 2,
+   "evidence": "tools/who_to_call_sheet.mjs, the caregiver row (read by the supervising session on 25 Dec); the guide's paragraph on /guides/evanston-who-to-call/ ('the center told this guide on 15 December 2026 that the guide's line about its resource center was not accurate'). The sheet is the one the page for organisations offers first.",
+   "expected_tour_acquisition_value": "The sheet is what an organisation hands to a family: a row a reader cannot follow costs the trust the sheet exists to earn.",
+   "executor": "worker (pull requests under the routine)",
+   "done_when": "A reader-verified pull request with the plainer row, the sheet still one page, tests green.",
+   "status": "ready",
+   "found_utc": "2026-12-25T00:40Z"
   }
  ],
  "completed": [
