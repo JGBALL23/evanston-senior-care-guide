@@ -177,8 +177,6 @@ SRC = {
     # costs and how to reach it (OWN_SERVICE_SOURCES), never a rule of law.
     "lac_how_help": ('Legal Aid Chicago \u2014 How Can We Help?, read 25 Dec 2026',
                      'https://www.legalaidchicago.org/get-help/how-can-we-help/'),
-    "lac_eligible": ('Legal Aid Chicago \u2014 Am I Eligible for Legal Aid?, read 25 Dec 2026',
-                     'https://www.legalaidchicago.org/get-help/am-i-eligible-for-legal-aid/'),
     "lac_apply": ('Legal Aid Chicago \u2014 How Do I Apply for Legal Aid?, read 25 Dec 2026',
                   'https://www.legalaidchicago.org/get-help/how-do-i-apply-for-legal-aid/'),
     "cdel_qualify_request": ('Center for Disability and Elder Law \u2014 How to Qualify & Request Help, read 25 Dec 2026',
@@ -197,8 +195,6 @@ SRC = {
                 'https://gac.illinois.gov/las.html'),
     "gac_osg": ('Illinois Guardianship and Advocacy Commission \u2014 Office of State Guardian',
                 'https://gac.illinois.gov/osg.html'),
-    "idoa_legal": ('Illinois Department on Aging \u2014 Legal Assistance',
-                   'https://ilaging.illinois.gov/programs/legalassistance.html'),
     "ag_senior": ('Illinois Attorney General \u2014 Senior Advocacy',
                   'https://www.illinoisattorneygeneral.gov/rights-of-the-people/senior-advocacy/'),
     "dph_complaints": ('Illinois Department of Public Health \u2014 File a Health Care Complaint',
