@@ -47316,9 +47316,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSePAhrhqSwj5CEHPvV",
-   "utc": "2026-12-25T21:12Z",
+   "utc": "2026-12-25T21:14Z",
    "since_utc": "2026-12-25T21:12Z",
-   "stock_ready_start": 46
+   "stock_ready_start": 46,
+   "productive_min": 0,
+   "time_s": {
+    "lab: nothing found": 145
+   },
+   "mark_utc": "2026-12-25T21:14:25Z"
   },
   "monitor": {
    "last_utc": "2026-12-25T19:43Z"
@@ -80466,10 +80471,10 @@
      "marker": null
     },
     "conversion": {
-     "last_utc": "2026-12-24T15:35Z",
-     "run": "cse_014eaiSdbgVnzRpvYkNLuMbq",
+     "last_utc": "2026-12-25T21:14Z",
+     "run": "cse_014eaiSePAhrhqSwj5CEHPvV",
      "project": null,
-     "result": "LENS conversion, 24 Dec 15:4xZ. Source chosen: email. In Netlify's last 24 h (browser, URLs with query) the commonest tagged landings were the holiday follow-ups on /guides/noticed-changes-in-parent-holiday-visit/ (hol-fu-bgpd-ss 8, hol-fu-apda-il 8, hol-fu-oflaw 5 requests) and em-1214b (levels-of-care 6, home-care-or-assisted-living 6); ?tour=form had 2 browser requests. Walked the holiday-visit page with Playwright at 390 px and 1280 px today (live, 200): page 12,361 px tall on a phone; tour links only in the nav (/#tour) and at 9,173 px (74% down) via the holiday-week touring guide; the c…",
+     "result": "LENS conversion, 25 Dec 2026 21:3xZ (cse_014eaiSePAhrhqSwj5CEHPvV). New ground: the three earlier walks (23 Dec x2, 24 Dec) covered the search landings, home and the holiday page; this one walked the six town 'who to call' pages that the keeper-accuracy notes and verify-line emails link to (Evanston, Park Ridge, Skokie, Morton Grove, Rogers Park/West Ridge, Illinois), live, Playwright at 390 px and 1280 px. FACT: all 200, no horizontal overflow, no script errors. FACT: the six-question assessment sits in the first 1,200-4,200 px on a phone; 'Ask about a tour here' sits 65-77% down on five pag…",
      "marker": null
     },
     "competitors": {
@@ -80544,6 +80549,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-25T21:14Z",
+     "run": "cse_014eaiSePAhrhqSwj5CEHPvV",
+     "lens": "conversion",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "LENS conversion, 25 Dec 2026 21:3xZ (cse_014eaiSePAhrhqSwj5CEHPvV). New ground: the three earlier walks (23 Dec x2, 24 Dec) covered the search landings, home and the holiday page; this one walked the six town 'who to call' pages that the keeper-accuracy notes and verify-line emails link to (Evanston, Park Ridge, Skokie, Morton Grove, Rogers Park/West Ridge, Illinois), live, Playwright at 390 px and 1280 px. FACT: all 200, no horizontal overflow, no script errors. FACT: the six-question assessment sits in the first 1,200-4,200 px on a phone; 'Ask about a tour here' sits 65-77% down on five pages (Evanston 14,804 of 19,341 px) and is absent from the statewide page. HYPOTHESIS: readers sent by an office's page are at the 'who do I call' stage, so the assessment, not the tour, is the right first ask there; moving the tour ask would be a conversion change argued from 6 views, which the owner ruled out on 16 Dec (review at 25, 50, 100 genuine tour-form views; 2 on record). Nothing clearly at fault, nothing built. Enough to judge the ask: 25 genuine tour-form views."
+    },
     {
      "utc": "2026-12-25T20:46Z",
      "run": "cse_014eaiScHCjKUtkPn6yAgm8E",
@@ -81283,18 +81300,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens experiments, 22 Dec 2026 22:5xZ. Sources read this session: ops/experiments.md (rows X02-X15, read dates), ops/state.json (actions E-em-1215k01..04, outreach.replies_by_version, orgs_contacted, bounces), Gmail search of the four organisations' domains since 14 Dec (4 threads, sent message only), live page /guides/parent-limited-english-interpreter-illinois/ (200) and main's git log (published 12 Dec, a975329), python3 ops/loopctl.py outcomes --days 28. Candidates weighed: (1) X12 read due 22 Dec: read, 0 of 4 replies at +7 days, kept to its 5 Jan / 9 Jan reads (recorded in the row). (2) X10 office follow-ups read 24 Dec and X02/em-1217 first-contact question frame read 24 Dec: not due, nothing to read early. (3) X03 g-* assessment starts read 31 Dec, X06 4 Jan: not due. (4) Next version of a winning test: no test is winning; the only frame with answers (one question about a public office's own page) has its pool used up per STATUS.stock.used_up (township, library, resource-page all screened 17-18 Dec). Verdict: an empty sprint. One read made (X12), no next version to build because nothing measured is winning; the next reads are 24 Dec (X10, X02/em-1217) and 31 Dec (X03)."
-    },
-    {
-     "utc": "2026-12-22T22:17Z",
-     "run": "cse_014eaiSavYVP7b6hd6NecMZc",
-     "lens": "local-seo",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 1,
-     "quick": true,
-     "result": "LOOK (22 Dec 2026, own question under lens local-seo / play HOME-CARE-STATE-LIST): can the licensed-home-care page be built now, ahead of 1 Jan 2027, when families asking an assisted living \"whom do you recommend?\" start meeting the licensed-only rule (P.A. 104-0666)? Sources read today by a research agent: IDPH Home Health page (dph.illinois.gov .../health-care-facilities/home-health.html), Home Services and Home Nursing pages, Assisted Living page, IDPH news releases and site search: no flyer, no notice, no memo on the Act (newest files dated 2024). Web: only the Act itself (my.ilga.gov 104-0666), HCAOA newsletter 4 Aug 2026 (\"Effective Jan. 1, 2027\"; IDPH to \"develop and publish a one-page consumer flyer\") and an Illinois House Democrats release 10 Jun 2026. No family-facing explanation from news outlets, the home care council or the assisted living association. CANDIDATES: (1) build the page now from the statute alone - rejected today: the page must follow the verification method the flyer will set, and the statute is on ilga.gov, which drafts' check-guides.js does not accept (method note); (2) keep the play's trigger - kept: re-read on or after 1 Jan. FACT: the gap is still open (no local or family-facing page). Nothing built; play next step unchanged."
     }
    ],
    "lenses": [
@@ -81445,9 +81450,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
+    "empty_streak": 1,
     "empty_minutes": 0,
-    "last_utc": "2026-12-25T20:46Z",
+    "last_utc": "2026-12-25T21:14Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
