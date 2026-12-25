@@ -2026,6 +2026,8 @@ SRC = {
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-113.htm'),
     "ilcs_45_2_103": ('Nursing Home Care Act, 210 ILCS 45/2-103 — Personal property',
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K2-103.htm'),
+    "iac_295_7000": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.7000 — Resident records (assisted living and shared housing)',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950G70000R.html'),
     "iac_295_3040": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.3040 \u2014 Health Care Worker Background Check (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950C30400R.html'),
     "idoa_ccrs": ('Illinois Department on Aging \u2014 Comprehensive Care in Residential Settings',
@@ -22007,6 +22009,7 @@ GUIDES = [
                    "day-to-day help your parent needs is a different one, and "
                    "it decides whether assisted living fits at all."),
         "reviewed": "2026-12-13",
+        "figures_except": ("the record-keeping periods, read from 77 Ill. Adm. Code 295.7000 on 25 December 2026"),
         "title": "Can Mom Still Come and Go From an Illinois Assisted Living?",
         "h1": "Can my parent still come and go, keep a car and have visitors in an Illinois assisted living?",
         # 24 Dec 2026 (ESCG worker ACQ-1632): the description gives the answer first. One change on this page, so
@@ -22035,7 +22038,7 @@ GUIDES = [
         "sources": srcs("ilcs_al_95_cur", "pa_104_0191", "iac_295_6000_rights",
                         "iac_al_2030", "iac_295_4020_security", "iac_295_4060",
                         "iac_295_200", "idoa_resident_rights_brochure",
-                        "idoa_ltc_rights_page"),
+                        "idoa_ltc_rights_page", "iac_295_7000"),
         "body": [
             ("What Illinois law protects for every assisted living resident", [
                 "<p>Licensed assisted living and shared housing establishments "
@@ -22157,6 +22160,29 @@ GUIDES = [
                 "href=\"/guides/illinois-memory-care-assisted-living/\">guide "
                 "to what Illinois requires of memory care</a> sets out the "
                 "state&rsquo;s other requirements for these programs.</p>",
+            ]),
+            # 25 Dec 2026 (ESCG worker, play ILLINOIS-RULE-QUESTIONS, build order
+            # rows 37 and 40): 210 ILCS 9/95 and 77 Ill. Adm. Code 295.7000, read that day.
+            ("Your parent&rsquo;s file: who can see it, and how long it is kept", [
+                "<p>The Act lists among every resident&rsquo;s rights &ldquo;the right to "
+                "confidentiality of the resident's medical records&rdquo; and &ldquo;the "
+                "right of access and the right to copy the resident's personal files "
+                "maintained by the establishment&rdquo;. The state&rsquo;s rules say the "
+                "resident&rsquo;s record must be &ldquo;Confidential and only released "
+                "with written permission from the resident or the representative, or as "
+                "otherwise provided by law&rdquo;, and &ldquo;Available for review by the "
+                "resident or the resident's representative during normal business hours "
+                "or at a time agreed upon by the resident and the manager.&rdquo; The "
+                "rules name the resident and the resident&rsquo;s representative; for "
+                "anyone else, the record is released with written permission from one of "
+                "them or as the law otherwise allows.</p>",
+                "<p>Among other things the record holds the contract, notes of the "
+                "assessments, the service plan, notes of known accidents, incidents or "
+                "injuries, and any negotiated risk agreement. The rules say it is "
+                "&ldquo;Retained for 3 years from the date of termination of "
+                "residency&rdquo;, and that contracts and related documents are kept "
+                "&ldquo;until three years after the date the contract is "
+                "terminated.&rdquo;</p>",
             ]),
             ("If a right is not respected", [
                 "<p>Section 95 gives &ldquo;the right to uncensored access to "
