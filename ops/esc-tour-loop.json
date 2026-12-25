@@ -46034,17 +46034,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScDH5y768xSb8jMbkq",
-   "utc": "2026-12-25T12:51Z",
+   "utc": "2026-12-25T12:52Z",
    "since_utc": "2026-12-25T12:36Z",
    "stock_ready_start": 41,
    "current": {
-    "what": "ACQ-1722",
-    "since_utc": "2026-12-25T12:51Z"
+    "what": "plan:build",
+    "since_utc": "2026-12-25T12:52Z"
    },
    "time_s": {
-    "tasks": 941
+    "tasks": 941,
+    "planning": 38
    },
-   "mark_utc": "2026-12-25T12:51:41Z",
+   "mark_utc": "2026-12-25T12:52:19Z",
    "deliverables": [
     "review_packet:ops/reviews/does-medicare-pay-for-senior-care-pr522.md"
    ]
@@ -57624,10 +57625,10 @@
     ],
     "owner_open": 28,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-24T18:58Z",
-    "last_plan_result": "Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry for licensed agencies: +1 build. Other non-local queries (advance directive, POA, Medicare and assisted living, look-back penalty, dental, …",
+    "last_planned_utc": "2026-12-25T12:52Z",
+    "last_plan_result": "Build lane: 24 unshipped review PRs (#498-#521) plus #522 and #523 from this session wait for the 14:00Z cut; the next page of the pages-by-need series stays inside ACQ-1630 (item 3, caregiver gatherings, has no citable host: cje.net answers 406). Under THE CONSTRAINT more pages add potential, not …",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSbj4wQcYyJGLYSyCUb"
+    "last_plan_run": "cse_014eaiScDH5y768xSb8jMbkq"
    },
    {
     "id": "publish",
@@ -57687,9 +57688,9 @@
     ],
     "owner_open": 9,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-24T16:12Z",
-    "last_plan_result": "24 Dec 16:2xZ: the 23 Dec read again, page by query: 'idph complaint lookup' (13 imp, pos 20.6) lands on the complaint page, whose only link to the record-checking guide sits three quarters down; ACQ-1603 adds a first-screen pointer. Other clusters (Medicare and assisted living, VA caregiver, benef…",
-    "last_plan_run": "cse_014eaiSaf26GXTnB7VsfGHoi"
+    "last_planned_utc": "2026-12-25T12:52Z",
+    "last_plan_result": "Read gsc-2026-12-24-chrome.md and the 28-day read: the zero-click pages with impressions are already in review (#492, #497 titles and descriptions for 12 pages; #522 the Medicare cluster, 969 impressions). The local choosing searches (138 impressions in the week, none better than 54) wait on line D…",
+    "last_plan_run": "cse_014eaiScDH5y768xSb8jMbkq"
    },
    {
     "id": "technical",
@@ -58218,6 +58219,8 @@
    }
   ],
   "log": [
+   "2026-12-25T12:52Z build +0: Build lane: 24 unshipped review PRs (#498-#521) plus #522 and #523 from this session wait for the 14:00Z cut; the next page of the pages-by-need series stays i…",
+   "2026-12-25T12:52Z search +0: Read gsc-2026-12-24-chrome.md and the 28-day read: the zero-click pages with impressions are already in review (#492, #497 titles and descriptions for 12 pages…",
    "2026-12-24T20:50Z publish +1: 24 Dec 21:0xZ: ops/reviews read against drafts and main: report-illinois-home-care-agency (drafts 348f131) carries publish-ready after corrections and Correcti…",
    "2026-12-24T19:44Z conversion +0: 24 Dec 19:5xZ: outcomes 28d: 85 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries; below the owner's 25-view review point, so no step is …",
    "2026-12-24T19:44Z technical +0: 24 Dec 19:5xZ: live sitemap 147 URLs all 200; 166 internal links/assets all 200 (sourcing/ outside the sitemap by design, as found 23 Dec); main dff9dff (packa…",
@@ -58255,9 +58258,7 @@
    "2026-12-23T21:13Z publish +0: Checked every ops/reviews packet that says publish-ready against main's _dist/guides (fetched 23 Dec): 13 not on main; they are the owner-held line D community…",
    "2026-12-23T21:13Z technical +0: Crawl of the live site 23 Dec 21:2xZ: sitemap 200 with 146 URLs, all 146 return 200; 19 further internal link targets (assets, PDFs) all 200; robots.txt allows…",
    "2026-12-23T20:20Z demand +0: 23 Dec 20:2xZ: every query of 3+ impressions in the 23 Dec read checked against guide slugs on main and drafts and DEMAND.md: memory care accepting Medicaid (p…",
-   "2026-12-23T20:20Z search +0: 23 Dec 20:2xZ, new Make read 18:56Z (23 Nov-20 Dec, page rows): high-impression pages with few clicks checked against their live titles and descriptions: does-…",
-   "2026-12-23T20:18Z distribution +0: 23 Dec 20:3xZ: the only new local asset since the last pass is the Winnetka who-to-call page (live 15:32Z), which already has its operator handoffs (email_draf…",
-   "2026-12-23T20:18Z partnerships +1: 23 Dec 20:3xZ: read today's 5 person replies (monitor). One needs a reply: faith-community outreach lead answered the families question (advocacy with staff, v…"
+   "2026-12-23T20:20Z search +0: 23 Dec 20:2xZ, new Make read 18:56Z (23 Nov-20 Dec, page rows): high-impression pages with few clicks checked against their live titles and descriptions: does-…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
