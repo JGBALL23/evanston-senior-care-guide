@@ -601,21 +601,6 @@
    "note": "25 Dec (cse_014eaiSdindUWXQ3LzjxsLSA): #548 passed two independent readers and the browser suite (check-mobile-nav.py 14168 passed, 0 failed; test.js 840/840; check-guides.js 12131/0): ops/reviews/pr-548.md. What remains is the package: the next daily cut (26 Dec 14:00Z) takes #548."
   },
   {
-   "id": "ACQ-1786",
-   "task": "Verify the corrections to illinois-medicaid-immigrant-parent-care",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:illinois-medicaid-immigrant-parent-care:1a3fac7",
-   "priority": 1,
-   "evidence": "correction commit 1a3fac7 on drafts",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-25T23:26Z"
-  },
-  {
    "id": "ACQ-1787",
    "task": "BUILD (demand study 2, row 2): 'Dad died: how do we get death certificates and settle his things without probate?' A statewide guide from IDPH's death records page and the small estate affidavit statute on ilga.gov (read the statute itself; ILAO only as a lead, never a source for law). Check first that no live or drafts page covers it. Under ROUTINE.md on drafts, one independent reader, corrections verified.",
    "workstream": "demand",
@@ -46553,6 +46538,27 @@
     "ref": "ops/reviews/illinois-medicaid-immigrant-parent-care.md"
    },
    "done_utc": "2026-12-25T23:26Z"
+  },
+  {
+   "id": "ACQ-1786",
+   "task": "Verify the corrections to illinois-medicaid-immigrant-parent-care",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:illinois-medicaid-immigrant-parent-care:1a3fac7",
+   "priority": 1,
+   "evidence": "correction commit 1a3fac7 on drafts",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T23:26Z",
+   "result": "Two reader checks by fresh agents: 1a3fac7 verified corrections 1-2 and three additions but reopened one sentence (an FY25 FAQ reason quoted as a current Marketplace rule); dropped and the fee-for-service rehab case added in drafts 1d44dbc; second check: Corrections verified, 8/8 quotations found. Open for later: the Immigrant Family Resource Program number differs between two HFS pages.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/illinois-medicaid-immigrant-parent-care.md"
+   },
+   "done_utc": "2026-12-25T23:31Z"
   }
  ],
  "blocked": [],
@@ -46563,7 +46569,7 @@
   "picked": "none",
   "why": "Worked: X11 directory read recorded, distribution and search planned +0; stopped: no-worthwhile-work; resume: SC read after 27 Dec, a reply, an owner decision or the 26 Dec package"
  },
- "last_verified_action": "ACQ-1785 done 2026-12-25T23:26Z: Independent reader (fresh agent) reviewed illinois-medicaid-immigrant-parent-care at drafts 7550672: Quotations checked 5, claims scope-checked 15, scope defec…",
+ "last_verified_action": "ACQ-1786 done 2026-12-25T23:31Z: Two reader checks by fresh agents: 1a3fac7 verified corrections 1-2 and three additions but reopened one sentence (an FY25 FAQ reason quoted as a current Marke…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -47651,14 +47657,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdindUWXQ3LzjxsLSA",
-   "utc": "2026-12-25T23:29Z",
+   "utc": "2026-12-25T23:31Z",
    "since_utc": "2026-12-25T22:27Z",
    "stock_ready_start": 50,
    "time_s": {
-    "tasks": 3427,
+    "tasks": 3648,
     "planning": 206
    },
-   "mark_utc": "2026-12-25T23:27:33Z",
+   "mark_utc": "2026-12-25T23:31:14Z",
    "productive_min": 21,
    "deliverables": [
     "review_packet:ops/reviews/free-legal-help-older-parent-cook-county.md",
@@ -47669,7 +47675,8 @@
     "review_packet:ops/reviews/leave-nursing-home-go-home-medicaid-illinois.md",
     "verification:ops/reviews/leave-nursing-home-go-home-medicaid-illinois.md",
     "research_report:ops/research/demand-study-2-2026-12-25.md; drafts c11e189, c81886c",
-    "review_packet:ops/reviews/illinois-medicaid-immigrant-parent-care.md"
+    "review_packet:ops/reviews/illinois-medicaid-immigrant-parent-care.md",
+    "verification:ops/reviews/illinois-medicaid-immigrant-parent-care.md"
    ],
    "current": {
     "what": "ACQ-1790",
