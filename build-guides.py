@@ -21520,6 +21520,7 @@ GUIDES = [
                    "parent needs assisted living, or more or less care than "
                    "that, comes first."),
         "reviewed": "2026-12-13",
+        "figures_except": ("the disaster-plan figures, read from 77 Ill. Adm. Code 295.2040 on 25 December 2026"),
         "title": "What Must Every Illinois Assisted Living Provide?",
         "h1": "What must every Illinois assisted living provide, and what can cost extra?",
         # 24 Dec 2026 (ESCG worker ACQ-1632): the description gives the answer first. One change on this page, so
@@ -21636,9 +21637,13 @@ GUIDES = [
             ("Power cuts, cold snaps and heat waves: the plan it must have", [
                 "<p>Every licensed assisted living and shared housing establishment "
                 "must have &ldquo;a written plan for protection of all persons in the "
-                "event of disasters&rdquo;, and the rule counts &ldquo;a lack of essential "
-                "resources such as electrical power&rdquo; as a disaster. The plan must "
-                "&ldquo;address power outages&rdquo;, and it must provide for moving "
+                "event of disasters&rdquo;, and the rule counts an occurrence caused by "
+                "&ldquo;a lack of essential resources such as electrical power&rdquo; as a "
+                "disaster when it &ldquo;poses a threat to the safety and welfare of "
+                "residents, personnel, and others present in the establishment&rdquo;. The "
+                "plan must address the physical and cognitive needs of residents, be "
+                "revised whenever a resident with unusual needs is admitted, and "
+                "&ldquo;address power outages&rdquo;; it must also provide for moving "
                 "residents out for a while &ldquo;any time the temperature in "
                 "residents' bedrooms falls below&rdquo; 55&deg;F for 12 hours or more "
                 "because of a mechanical problem or a loss of power in the building. For "
@@ -21649,7 +21654,10 @@ GUIDES = [
                 "them at night, and says each new resident is shown the emergency and "
                 "evacuation plans &ldquo;within 10 days after the resident's "
                 "arrival&rdquo;, with the orientation signed by the resident or their "
-                "representative. On a tour, ask to see the plan&rsquo;s section on a "
+                "representative. Drill evaluations are kept for one year. After a disaster "
+                "that needs a hospital, the police, the fire department or the coroner, "
+                "the establishment must send the Department of Public Health a "
+                "preliminary report. On a tour, ask to see the plan&rsquo;s section on a "
                 "power cut and on cold bedrooms, and ask when the last night drill "
                 "was.</p>",
             ]),
