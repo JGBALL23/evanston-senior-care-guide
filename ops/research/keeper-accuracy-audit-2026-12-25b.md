@@ -5,7 +5,7 @@ Ledger KEEPER-ACCURACY-NOTE, next step "audit keeper pages ... until 15 notes ex
 - Batches A and B: the rest of the unanswered pool (followup_pool.py) whose organisations could keep a resource page (congregations, a dementia nonprofit, a memory practice, a low-vision agency, veterans offices, a college 55+ programme, a neighbourhood association, a social club, a PACE organisation). **0 items checkable**: 7 keep no outside-services page, 5 sites refused the reader (Chicago Lighthouse resource guide, Lake Street Church, Winnetka Presbyterian, Hollywood-North Park CA, VAC Lake County; Lawndale partly). The unanswered pool is now used up for this play.
 - Batches C and D: village, city and library keepers with no email from the guide (ops/state.json actions by domain hash; Gmail in:sent checked for the three used). **3 pages with definite findings**: Village of Deerfield (5 dead links: Patty Turner Center x4, Going Places), Village of Northbrook (EHRS and RTA links dead; plus two care-community items not used, because the guide does not vouch for communities), Glenview Public Library (SHIP described with the former name Medicare+Choice). Glencoe Library and Village of Glencoe unreadable; Wilmette, Highland Park, Lincolnwood, Park Ridge, Winnetka-Northfield Library: no definite finding; Village of Winnetka keeps no seniors page.
 
-The worker re-read every item used in a note itself on 25 Dec (keeper page and primary page; statuses as in the tables). Notes: ops/proposals/keeper-accuracy-notes-2026-12-25b.md (an-1228dfd, an-1228gpl, an-1228nbk). Notes ready for the test: 9 of 15.
+The worker re-read every item used in a note itself on 25 Dec (keeper page and primary page; statuses as in the tables). Notes: ops/proposals/keeper-accuracy-notes-2026-12-25b.md (an-1228dfd, an-1228gpl, an-1228nbk). Notes ready for the test: 9 of 15 after batches A-D; 10 of 15 after E-F (below).
 
 LESSON (evidence, not a rule): keeper pages with checkable outside items are mostly municipal and library pages; nonprofits and congregations rarely keep one, and about half of all sites refuse automated readers, so a batch of eight gives about one note.
 
@@ -278,6 +278,119 @@ Items checked: 11
 | Going Places: "Other locations must be within a five-mile radius of the Township." | Could not verify: the Township page gives no radius. It says "we're able to take you to other locations for your treatments and physical therapy" and "Non-medical Trips May be Available, too" (three days in advance). | https://westdeerfieldtownship.org/transportation-program/ | 200 |
 
 Matched: Going Places phone "847.945.0614, ext. 310" matches "CALL (847) 945-0614 Ext. 310 – to schedule a trip". The programme name "Going Places", run by West Deerfield Township, matches, as do pre-registration and medical-appointment rides to area hospitals. The "visit the Township online [http://www.westdeerfieldtownship.org/]" link (also /489/West-Deerfield-Township) resolves through 301 -> 301 to https://westdeerfieldtownship.org/ (200). Naming note, not a finding: the Village calls it "Patty Turner Senior Center", while the Park District's page title is "Patty Turner Center (PTC)". The Village's own Taxi Subsidy Program was skipped as a keeper department.
+
+---
+
+
+# Fourth round, same session: batches E (suburbs) and F (Chicago North Side wards)
+
+13 more keepers. Batch F: 6 of 7 ward sites refused the reader; the 46th Ward page (Golden Diners 'nearly 70 sites' against DFSS 'Approximately 50') is not used: the worker's own re-read got 429 (not retried) and the office has already had two emails. Batch E: Lake Bluff Transportation page, Senior Car hours (8:45 against Dickinson Hall's 9:00) re-read by the worker, note an-1228lbf; Lincolnshire's own 'Information for Seniors' menu link is 404 (not used: no page of the guide for that town); Des Plaines, Park Ridge Library, Golf, Bannockburn unreadable; Kenilworth's two outside agencies unreadable. Notes ready: 10 of 15.
+
+# Batch E
+
+# Audit batch E (read 25 Dec 2026, one reader: curl -sL -A "Mozilla/5.0")
+
+## 1. City of Des Plaines: https://www.desplaines.org (redirects to https://www.desplainesil.gov/)
+Unreadable: HTTP 403 "Access Denied" (Akamai edge, errors.edgesuite.net reference). I could not reach a seniors page. Items checked: 0.
+
+## 2. Village of Lake Bluff (lakebluff.org)
+The site has no menu item for seniors. A site search (https://www.lakebluff.org/search?q=senior) found three pages that deal with seniors:
+- https://www.lakebluff.org/residents/transportation ("Senior Transportation Options" section)
+- https://www.lakebluff.org/government/advisory-boards/78-senior-resources-commission
+- https://www.lakebluff.org/departments-services/finance-department/56-senior-property-tax-rebate (this is the Village's own rebate program, so I skipped it. I checked only the outside referral it gives.)
+
+The outside service on these pages is Dickinson Hall, the Lake Forest-Lake Bluff Senior Center, which the City of Lake Forest runs.
+
+### 2a. https://www.lakebluff.org/residents/transportation (HTTP 200)
+Items checked: 7
+| item on the keeper page (quoted as printed) | what the primary source says today (quoted) | primary source URL | HTTP status |
+|---|---|---|---|
+| "Senior Car: Drivers are available on weekdays from 8:45 a.m. - 3:00 p.m." | "Our friendly, professional drivers are available Monday-Friday from 9:00 am to 3:00 pm for local appointments, errands, and visits to Dickinson Hall." (**hours changed**) | https://www.cityoflakeforest.com/departments/dickinson_hall/senior_resources.php | 200 |
+| "A handy coupon for 10 rides can be purchased from Dickinson Hall." | Could not verify: the senior center's page does not mention a 10-ride coupon. It says "Rides cost $3 each way, or $2 each way for those enrolled in the Benefits Access Program." | same | 200 |
+| "Taxi Vouchers: Subsidized taxi service is offered for residents age 65 and over who do not drive." | Could not verify the "who do not drive" condition. The source says only "a $3 off ride coupon for seniors (65+)". | same | 200 |
+| Ride-scheduling contact: a named staff member's direct line and email (not quoted here because it is a private individual's contact) | Could not verify. The center now says "To reserve a ride, please call (847) 234-2209." (the center's main line), and it gives a different staff line for taxi coupons. | same | 200 |
+
+### 2b. https://www.lakebluff.org/government/advisory-boards/78-senior-resources-commission (HTTP 200)
+Items checked: 2 (meeting schedule and place, composition). Staff liaison contact not quoted.
+No mismatches.
+
+### 2c. https://www.lakebluff.org/departments-services/finance-department/56-senior-property-tax-rebate (HTTP 200)
+Items checked: 1 ("Lake Forest/Lake Bluff Senior Center (847-234-2209)").
+No mismatches.
+
+Matched: Senior Car "Rides are $3 each way" and "Tips are not accepted" ("Rides cost $3 each way"; "Tipping is not allowed"). Taxi "Trips must begin and end within the Lake Forest High School district", "coupons worth $3 off fare", "Sixteen coupons per 30-day period" ("within the Lake Forest High School District 115 only", "$3 off ride coupon", "16 coupons in a 30-day period"). Commission "Every two months on the 2nd Thursday at 1:00 p.m. (Dickinson Hall, 100 E. Old Mill Road, Lake Forest)" and "7 members, 5 from the City of Lake Forest and 2 from the Village of Lake Bluff" (https://www.cityoflakeforest.com/government/boards_and_commissions/senior_resources_commission.php, 200: "meets every two months, on the second Thursday, at 1:00 pm at Dickinson Hall, 100 East Old Mill Road"; "seven ... five from Lake Forest and two from Lake Bluff"). Senior Center "(847-234-2209)" (Dickinson Hall home page, 200: "100 E. Old Mill Road, Lake Forest, IL 60045 (847) 234-2209").
+
+## 3. Village of Kenilworth: https://www.vok.org/2198/Social-Youth-Services-Resources (HTTP 200)
+Note: villageofkenilworth.org (HTTP 200) is not the Village's site. It is a generic WordPress page with only a history, beach and park page. A web search identified the official site as vok.org (CivicPlus). It has no seniors page of its own. The "Senior Resources" tab sits on the Police "Social / Youth Services Resources" page, which I found through the site map (https://www.vok.org/sitemap). The CivicPlus site search loads its results by script, so curl got no results from it.
+Items checked: 2 entities (8 data points). The Senior Resources tab lists the North Shore Senior Center, and the General Township Resources tab lists New Trier Township.
+| item on the keeper page (quoted as printed) | what the primary source says today (quoted) | primary source URL | HTTP status |
+|---|---|---|---|
+| "North Shore Senior Center [http://www.nssc.org/] Visit the Website 161 Northfield Road Northfield, IL 60093 Phone: 847-784-6000 [info@nssc.org] Email" | Could not verify: the site was unreadable (Cloudflare "Attention Required!" block page) | http://www.nssc.org/ | 403 |
+| "New Trier Township [http://www.newtriertownship.com/] Visit the Website 739 Elm Street Winnetka, IL 60093 Phone: 847-446-8202 Fax: 847-446-1743 [nttinfo@ameritech.net] Email" | Could not verify: the site was unreadable (Cloudflare "Attention Required!" block page) | http://www.newtriertownship.com/ | 403 |
+Matched: none (nothing could be verified).
+
+## 4. Village of Lincolnshire (lincolnshireil.gov)
+No seniors page found. The site menu ("I Want To > Find") links "Information for Seniors" to https://www.lincolnshireil.gov/i-want-to/find/information-for-seniors, which returns **HTTP 404 "Article not found"**. The link on the site's own search results page returns the same 404. I also searched the site (component/finder) for "senior", "Vernon Township", "aging", "elderly" and "older adults". None of these returned another seniors or caregiver page.
+Items checked: 0. Finding: the seniors menu item on every page of the site is a dead link (404).
+
+## 5. Park Ridge Public Library: https://www.parkridgelibrary.org/
+Unreadable: TLS/connection reset (curl error 35 "Recv failure: Connection reset by peer", HTTP 000). Items checked: 0.
+
+## 6. Village of Golf / Village of Bannockburn
+- Village of Golf, https://www.villageofgolf.us (redirects to https://villageofgolf.us/): Unreadable, connection reset (curl error 35, HTTP 000).
+- Village of Bannockburn, https://www.bannockburn.org/: Unreadable, HTTP 403 "Forbidden".
+I could not tell which of the two keeps a seniors page. Items checked: 0.
+
+---
+
+# Batch F
+
+# Audit batch F: Chicago wards 40, 46, 39, 41, 45, 44, 43
+
+Fetched 25 Dec 2026 with curl -sL -A "Mozilla/5.0". Each site was tried with one reader only. When a site refused, I did not try another route.
+
+## 40th Ward. https://40thward.org/city-services/seniors-veterans-disabled-people/
+Domain: 40thward.org. chicago.gov/ward40 links to https://40thward.org.
+Items checked: 0
+Unreadable: HTTP 403 "Forbidden" page, no redirect.
+
+## 46th Ward. https://www.46thward.com/senior-resources
+Domain: 46thward.com. HTTP 200, no redirect.
+Items checked: 19
+
+| item on the keeper page (quoted as printed) | what the primary source says today (quoted) | primary source URL | HTTP status |
+|---|---|---|---|
+| Golden Diners: "Hot, nutritious lunches are served to older adults (over 60 years of age) at nearly 70 community sites each weekday throughout Chicago." | "Where: Approximately 50 community sites throughout the City of Chicago". The page does not mention weekday or daily service. | https://www.chicago.gov/city/en/depts/fss/supp_info/golden_diners_program.html | 200 |
+| Golden Diners eligibility: "older adults (over 60 years of age)" | "Who Can Participate: Adults age 60 and older, and spouses of any age" | https://www.chicago.gov/city/en/depts/fss/supp_info/golden_diners_program.html | 200 |
+| SARFS eligibility: "Senior citizens,60 years or older, who meet HUD income eligibility guidelines. For example, $58,250 maximum for a family or household of 2", "Owners or renters (with landlord's permission), living in single family homes or multi-family buildings from1-4 units" | Could not verify. The city's SARFS pages return 404 today. The DOH homeowner services page no longer lists SARFS among its programs; it lists "Home Repair Program", "Emergency Heating Repair Program" and others. The program may have ended, but I could not confirm this. | https://www.chicago.gov/city/en/depts/doh/provdrs/homeowners/svcs/sarfs.html (404); https://www.chicago.gov/sarfs (404 "Not Found"); https://www.chicago.gov/city/en/depts/doh/provdrs/homeowners/svcs.html (200) | 404 / 404 / 200 |
+| SARFS "TO APPLY CALL" line: a named staff member's extension. The page does not name the agency. The number is not reproduced here. | Could not verify. The page names no agency, and the city's SARFS page is 404. | n/a | n/a |
+
+Matched: the Metropolitan Family Services link https://www.metrofamily.org/programs-and-services/emotional-wellness/senior-services/ (200, no redirect). The "intake line at 773-371-3745" matches the North Community Center intake, "773-371-3745", at https://www.metrofamily.org/intake/ (200). The programme names and descriptions match the MFS page word for word: Adult Protective Services ("seniors ages 60 and older"), Family Caregiver Support ("seniors older than 60"), Grandparents Raising Grandchildren, Older Caregivers Project, Senior Counseling, and Senior Homeowners Program ("age 60 or older"). The DFSS link https://www.chicago.gov/city/en/depts/fss/provdrs/senior.html is 200. Its "312-744-4016 (Monday through Friday, 9 a.m. to 5 p.m.)" and "Aging@CityofChicago.org" match "Senior Services Hotline 312-744-4016 Monday through Friday 9:00 a.m. to 5:00 p.m." and "Aging@CityofChicago.org". The Golden Diners link is 200 and still on topic. I skipped the medicareplans.com link because it is a private business; it returned 403 anyway.
+
+## 39th Ward. https://aldermannugent.com/ (no seniors page found)
+Domain: aldermannugent.com, from directory listings; chicago.gov/ward39 does not link to a ward website.
+Items checked: 0
+Unreadable: https://aldermannugent.com/ redirects to https://www.aldermannugent.com/ and returns HTTP 403 with a "Checking Your Request" bot check, so I could not reach the site's navigation to find a seniors page. The campaign domain samanthanugent39.com returned HTTP 429 "Too Many Requests". Search results showed no seniors page for this ward.
+
+## 41st Ward. https://chicago41.com/ (no seniors page found)
+Domain: chicago41.com, from the Councilmatic listing. This domain is unconfirmed: chicago.gov/ward41 does not link to a ward website.
+Items checked: 0
+Unreadable: https://chicago41.com/ redirects to https://www.chicago41.com/ and returns HTTP 403 "Checking Your Request". Search results showed no seniors page for this ward.
+
+## 45th Ward. https://www.aldermangardiner.com/senior-resources-details
+Domain: aldermangardiner.com.
+Items checked: 0
+Unreadable: HTTP 403 "Checking Your Request". The same happened at https://aldermangardiner.com/senior-resources, which redirects to https://www.aldermangardiner.com/senior-resources and returns 403.
+
+## 44th Ward. https://www.44thward.org/resources/seniors/
+Domain: 44thward.org.
+Items checked: 0
+Unreadable: HTTP 403, a Cloudflare "Attention Required! ... Sorry, you have been blocked" page.
+
+## 43rd Ward. https://ward43.org/ (no seniors page found)
+Domain: ward43.org.
+Items checked: 0
+Unreadable: https://ward43.org/ redirects to https://www.ward43.org/ and returns HTTP 403 "Checking Your Request". Search results showed no seniors page on ward43.org.
 
 ---
 

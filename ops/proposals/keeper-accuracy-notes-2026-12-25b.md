@@ -69,3 +69,23 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
+
+## an-1228lbf
+
+```
+Hello,
+
+While reading the Village's Transportation page, I noticed that the Senior Car details differ from what Dickinson Hall's own page now says. Nothing needs an answer; I am only passing it on.
+
+Your page says: "Drivers are available on weekdays from 8:45 a.m. - 3:00 p.m." Dickinson Hall's Senior Resources page says drivers "are available Monday-Friday from 9:00 am to 3:00 pm", and "To reserve a ride, please call (847) 234-2209." It also lists a $2 fare for those enrolled in the Benefits Access Program.
+https://www.cityoflakeforest.com/departments/dickinson_hall/senior_resources.php
+
+Our page for Lake Forest and Lake Bluff families is free to link or adapt, without asking: https://evanstonseniorcareguide.com/guides/lake-forest-who-to-call/?ref=an-1228lbf
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
