@@ -576,6 +576,21 @@
    "done_when": "each changed sentence re-read; packet line added",
    "status": "ready",
    "found_utc": "2026-12-25T14:02Z"
+  },
+  {
+   "id": "ACQ-1755",
+   "task": "Verify the addition to assisted-living-come-and-go-illinois (commit d212820)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:assisted-living-come-and-go-illinois:d212820",
+   "priority": 1,
+   "evidence": "commit d212820 on claude/al-records-20261225",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-25T14:03Z"
   }
  ],
  "completed": [
@@ -46822,7 +46837,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScDH5y768xSb8jMbkq",
-   "utc": "2026-12-25T14:02Z",
+   "utc": "2026-12-25T14:04Z",
    "since_utc": "2026-12-25T12:36Z",
    "stock_ready_start": 41,
    "time_s": {
@@ -46871,8 +46886,8 @@
    ],
    "productive_min": 17,
    "current": {
-    "what": "ACQ-1754",
-    "since_utc": "2026-12-25T14:02Z"
+    "what": "ACQ-1755",
+    "since_utc": "2026-12-25T14:04Z"
    }
   },
   "monitor": {
@@ -58573,9 +58588,10 @@
      529,
      530,
      531,
-     533
+     533,
+     534
     ],
-    "owner_open": 11,
+    "owner_open": 12,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T19:44Z",
     "last_plan_result": "24 Dec 19:5xZ: live sitemap 147 URLs all 200; 166 internal links/assets all 200 (sourcing/ outside the sitemap by design, as found 23 Dec); main dff9dff (package #480 merged 15:17Z): test.js 838/838, check-guides.js 11436/0, check-mobile-nav pass. No defect on a page visitors reach: clean crawl is …",
