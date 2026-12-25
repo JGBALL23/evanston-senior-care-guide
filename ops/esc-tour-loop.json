@@ -529,22 +529,6 @@
    "progress": "25 Dec 2026 (cse_014eaiScrJYie3ruGcqUqrth): not started. Every note points to /for-organizations/, which is PR #489 inside package #495 and not live (checked 25 Dec). A note that names a page that is not live cannot be stocked as ready. Re-check after the next package cut (26 Dec 14:00Z): if #495 is merged, write the notes for 28 Dec; if not, write them with not_before set to the day after the page is live."
   },
   {
-   "id": "ACQ-1659",
-   "task": "THE PAYER QUESTION IS WHERE THE IMPRESSIONS ARE AND NO CLICK COMES: ONE PAGE PER QUESTION, THE ANSWER IN THE TITLE AND IN THE FIRST FORTY WORDS. FACT (ops/research/illinois-search-clusters-2026-12-24.md, section 1; the live file; the Search Console read): /guides/does-medicare-pay-for-senior-care/ had 969 impressions, 0 clicks, position 45.7; its title runs 68 characters, its short answer is one paragraph of 209 words, and its Illinois heading comes after about 1,700 words; thirteen assisted-living wordings had 548 impressions and no click. Your drop of ACQ-1648 was right that the title already asks the question. The research's reading (a HYPOTHESIS, to be read at 28 days): the page fights a national head held by large publishers and reaches Illinois late, and this site wins with one page per question. FACT: this site prints the Supportive Living allowance as $120 (89 Ill. Adm. Code 120.61), where two of the pages that are returned for the Illinois wording still print $90. DO, each as its own review pull request against main with an independent reader, in this order: (1) a new page 'Does Medicaid pay for assisted living in Illinois?' (the research's first build: the Act's contract statement, the Supportive Living pages this site already cites, the allowance); (2) the live Medicare page keeps its address and its inbound links and is cut to assisted living alone, with a title and first forty words as the research proposes or better, and the skilled-stay half moves to a new page on Medicare and a nursing home (the 100-day rule; the 2027 figures re-read on Medicare.gov the day you write); (3) a new page on what Medicare still covers for a resident of assisted living; (4) the Illinois wording of the Medicare question as its own short page only if (1) to (3) leave it unanswered. The split may move present positions: write the live page's baseline and its queries in the pull request so the read at 28 days means something. Figures are re-read on the official page the day of writing (the research read some pages from copies weeks old). Nothing here names a community.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "supervisor",
-   "key": "payer-pages-medicare-medicaid-20261225",
-   "priority": 1,
-   "evidence": "ops/research/illinois-search-clusters-2026-12-24.md, sections 1 and 4 (94 sources; search results are the research tool's own index, not Google's). ops/research/gsc-2026-12-24-chrome.md. ops/cloud.json search_console_pages. python3 ops/operator/scorecard.py, line 2 (Medicare and assisted living: 514 impressions, 0 clicks).",
-   "expected_tour_acquisition_value": "The largest block of impressions the site has and its only cluster with no click; a family asking who pays is weeks from a decision, and the Medicaid answer leads to the Supportive Living guide, which already stands at 9.0.",
-   "executor": "worker (pull requests under the routine)",
-   "done_when": "Pull requests for (1) to (3) are reader-verified, each with its baseline written; the ledger has the play with its measure (clicks and position of the payer pages at 28 and 56 days) and what would stop it (the split pages stand lower at 56 days than the one page did).",
-   "status": "ready",
-   "found_utc": "2026-12-25T00:30Z",
-   "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): (1) done: 'Does Medicaid pay for assisted living in Illinois?' is review PR #503 (new page; reviewed 8627bc7 publish-ready after corrections, corrected fb02826, reader verified), with its baseline in the body (does-medicare-pay-for-senior-care 969 impressions, 0 clicks, 45.7; Supportive Living guide 9.0). The allowance is printed as $120 from HFS's fact sheet. Left: (2) the live Medicare page cut to assisted living alone, with the skilled-stay half moved to a new nursing home page (the 2027 figures re-read on Medicare.gov the day it is written); (3) a new page on what Medicare still covers in assisted living; (4) only if (1) to (3) leave it unanswered. The ledger play and its measure are still to be written once (2) and (3) are in review. | 25 Dec (cse_014eaiSbxmxWMLXFaE9SWfQM): (3) not built alone: the live Medicare page already has the section 'What Medicare still pays for if your parent lives in assisted living', so a separate page before (2) would be a near-duplicate (build rule 1). (2) and (3) are one change: do them together in one session with a full BUILD_MINUTES ahead (the page split, the new nursing home page with the 2027 figures read that day, the assisted-living coverage page; baseline in the PR). Sources read today for (3), on file for that session: Medicare.gov long-term-care, home-health-services, hospice-care ('in your home or other facility where you live, like an assisted living facility'), doctor services, Part B; 77 Ill. Adm. Code 295.2000(c)(13) (5 or more skilled nursing visits per week, 3 weeks) and (h) (right to choose their health care provider). FACT for the session that does (2): check-guides.js pins about 25 assertions to this page under 'OWNER FINDING 3' and 'OWNER FINDING 4' (18 Oct 2026: skilled vs custodial, the 3-day rule, Jimmo, no improvement standard) plus FIG $1,736/$217/$17,360 and its date at line ~1704. Moving the skilled half moves those to the new page: re-pin each to the new page with a dated comment, loosen none, and list them under 'Tests changed' and in the package's 'Look at these' since they encode the owner's findings. index.html links the page by its address (keep the address). | 25 Dec (cse_014eaiScDH5y768xSb8jMbkq): (2) done as review PR #522 (branch claude/medicare-split-20261225, commit 3fe4ec4): the live page keeps its address and is cut to assisted living (title 'Does Medicare Pay for Assisted Living? $0, and What It Still Covers'); its five skilled-stay sections moved word for word to the new does-medicare-pay-for-nursing-home-care; 2027 figures re-read on Medicare.gov that day ($1,776; $222); tests re-pinned, none loosened, listed under Tests changed; baseline in the PR body. (3) answered on the cut live page itself (a separate page would be a near-duplicate). (4) not needed: the Illinois wording keeps its section on the live page. Independent readers: ACQ-1720, ACQ-1721 (agents in this session)."
-  },
-  {
    "id": "ACQ-1662",
    "task": "YOUR METHOD FOR THE DAILY ROW IS ADOPTED: USE IT AT EVERY MONITORING PASS, THEN FINISH PART (3). The supervising session read ops/improve/proposals/scoreboard-daily-row-2026-12-24.md and adopts it as the way step b of ANNEX monitor is done under the privacy rule (the method line in STATUS.methods says so; the annex itself does not change, because step b already asks for these counts and 'null' stays for what truly could not be read). At each pass, for its own window, add to the row of the Chicago day: visits = browser-class requests for /styles.css; sources = the referrer shares of browser-class HTML requests scaled to that number; steps = the /t/ totals. Each is written as an estimate, never as clicks and never as a person. Add one sentence to scoreboard.note in ops/cloud.json: from 24 Dec 2026 the visits figure is the stylesheet-load estimate and the series breaks there (cached repeat loads are missed; a crawler that loads the stylesheet is counted). The rows of 19 to 23 Dec stay null: Netlify keeps 24 hours. THEN part (3) of ACQ-1651, which this task takes over: read the /t/ totals for 24 and 25 Dec by URL filter, one URL at a time (results shown, community clicks, direct tour-form views, assessment completions), enter them, and say which counts the scoreboard now carries so that line 4 of ops/operator/scorecard.py can print completions. Nothing new is collected; no client, country or user-agent list is read.",
    "workstream": "monitor",
@@ -579,34 +563,19 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1729",
-   "task": "Verify the addition to illinois-nursing-home-resident-rights (PR #524, commit 09f3ca6)",
+   "id": "ACQ-1732",
+   "task": "Verify the addition to illinois-long-term-care-ombudsman (commit b1d3f2a)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:illinois-nursing-home-resident-rights:09f3ca6",
+   "key": "verify-live:illinois-long-term-care-ombudsman:b1d3f2a",
    "priority": 1,
-   "evidence": "PR #524 commit 09f3ca6",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-25T13:02Z"
-  },
-  {
-   "id": "ACQ-1731",
-   "task": "Verify the third-round corrections to does-medicare-pay-for-nursing-home-care (PR #522, commit bc42344)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:medicare-split:bc42344",
-   "priority": 1,
-   "evidence": "commit bc42344",
+   "evidence": "commit b1d3f2a on claude/consumer-choice-20261225",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-25T13:03Z"
+   "found_utc": "2026-12-25T13:05Z"
   }
  ],
  "completed": [
@@ -45170,6 +45139,78 @@
    },
    "done_utc": "2026-12-25T13:03Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1729",
+   "task": "Verify the addition to illinois-nursing-home-resident-rights (PR #524, commit 09f3ca6)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-resident-rights:09f3ca6",
+   "priority": 1,
+   "evidence": "PR #524 commit 09f3ca6",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "dropped",
+   "found_utc": "2026-12-25T13:02Z",
+   "result": "Reader (agent in this session) reopened #524 (heading narrowed identified offenders to registered offenders; advice gave the family a right the Act gives the resident or guardian; the assisted-living exclusion needs 1-113). It also found that row 27 is already answered and verified in #499 (commit 1a454be, ACQ-1649). #524 is a duplicate: retitled DO NOT MERGE (duplicate of #499), left out of every package; no correction will be made.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "524"
+   },
+   "lesson": "Before answering a build-order row, search the open PRs' patches for its statute: the row's 'none on file' and the ledger's next step had gone stale after earlier sessions answered rows inside other PRs.",
+   "done_utc": "2026-12-25T13:06Z"
+  },
+  {
+   "id": "ACQ-1731",
+   "task": "Verify the third-round corrections to does-medicare-pay-for-nursing-home-care (PR #522, commit bc42344)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:medicare-split:bc42344",
+   "priority": 1,
+   "evidence": "commit bc42344",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T13:03Z",
+   "result": "Independent reader (agent in this session) checked bc42344 on does-medicare-pay-for-nursing-home-care: both changed sentences hold (21/21 quotations found, 14 cited pages read): Corrections verified. With the assisted living page's 'Corrections verified' on 8676060, every commit on PR #522 has passed an independent reader.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "bc42344"
+   },
+   "done_utc": "2026-12-25T13:06Z"
+  },
+  {
+   "id": "ACQ-1659",
+   "task": "THE PAYER QUESTION IS WHERE THE IMPRESSIONS ARE AND NO CLICK COMES: ONE PAGE PER QUESTION, THE ANSWER IN THE TITLE AND IN THE FIRST FORTY WORDS. FACT (ops/research/illinois-search-clusters-2026-12-24.md, section 1; the live file; the Search Console read): /guides/does-medicare-pay-for-senior-care/ had 969 impressions, 0 clicks, position 45.7; its title runs 68 characters, its short answer is one paragraph of 209 words, and its Illinois heading comes after about 1,700 words; thirteen assisted-living wordings had 548 impressions and no click. Your drop of ACQ-1648 was right that the title already asks the question. The research's reading (a HYPOTHESIS, to be read at 28 days): the page fights a national head held by large publishers and reaches Illinois late, and this site wins with one page per question. FACT: this site prints the Supportive Living allowance as $120 (89 Ill. Adm. Code 120.61), where two of the pages that are returned for the Illinois wording still print $90. DO, each as its own review pull request against main with an independent reader, in this order: (1) a new page 'Does Medicaid pay for assisted living in Illinois?' (the research's first build: the Act's contract statement, the Supportive Living pages this site already cites, the allowance); (2) the live Medicare page keeps its address and its inbound links and is cut to assisted living alone, with a title and first forty words as the research proposes or better, and the skilled-stay half moves to a new page on Medicare and a nursing home (the 100-day rule; the 2027 figures re-read on Medicare.gov the day you write); (3) a new page on what Medicare still covers for a resident of assisted living; (4) the Illinois wording of the Medicare question as its own short page only if (1) to (3) leave it unanswered. The split may move present positions: write the live page's baseline and its queries in the pull request so the read at 28 days means something. Figures are re-read on the official page the day of writing (the research read some pages from copies weeks old). Nothing here names a community.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "supervisor",
+   "key": "payer-pages-medicare-medicaid-20261225",
+   "priority": 1,
+   "evidence": "ops/research/illinois-search-clusters-2026-12-24.md, sections 1 and 4 (94 sources; search results are the research tool's own index, not Google's). ops/research/gsc-2026-12-24-chrome.md. ops/cloud.json search_console_pages. python3 ops/operator/scorecard.py, line 2 (Medicare and assisted living: 514 impressions, 0 clicks).",
+   "expected_tour_acquisition_value": "The largest block of impressions the site has and its only cluster with no click; a family asking who pays is weeks from a decision, and the Medicaid answer leads to the Supportive Living guide, which already stands at 9.0.",
+   "executor": "worker (pull requests under the routine)",
+   "done_when": "Pull requests for (1) to (3) are reader-verified, each with its baseline written; the ledger has the play with its measure (clicks and position of the payer pages at 28 and 56 days) and what would stop it (the split pages stand lower at 56 days than the one page did).",
+   "status": "done",
+   "found_utc": "2026-12-25T00:30Z",
+   "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): (1) done: 'Does Medicaid pay for assisted living in Illinois?' is review PR #503 (new page; reviewed 8627bc7 publish-ready after corrections, corrected fb02826, reader verified), with its baseline in the body (does-medicare-pay-for-senior-care 969 impressions, 0 clicks, 45.7; Supportive Living guide 9.0). The allowance is printed as $120 from HFS's fact sheet. Left: (2) the live Medicare page cut to assisted living alone, with the skilled-stay half moved to a new nursing home page (the 2027 figures re-read on Medicare.gov the day it is written); (3) a new page on what Medicare still covers in assisted living; (4) only if (1) to (3) leave it unanswered. The ledger play and its measure are still to be written once (2) and (3) are in review. | 25 Dec (cse_014eaiSbxmxWMLXFaE9SWfQM): (3) not built alone: the live Medicare page already has the section 'What Medicare still pays for if your parent lives in assisted living', so a separate page before (2) would be a near-duplicate (build rule 1). (2) and (3) are one change: do them together in one session with a full BUILD_MINUTES ahead (the page split, the new nursing home page with the 2027 figures read that day, the assisted-living coverage page; baseline in the PR). Sources read today for (3), on file for that session: Medicare.gov long-term-care, home-health-services, hospice-care ('in your home or other facility where you live, like an assisted living facility'), doctor services, Part B; 77 Ill. Adm. Code 295.2000(c)(13) (5 or more skilled nursing visits per week, 3 weeks) and (h) (right to choose their health care provider). FACT for the session that does (2): check-guides.js pins about 25 assertions to this page under 'OWNER FINDING 3' and 'OWNER FINDING 4' (18 Oct 2026: skilled vs custodial, the 3-day rule, Jimmo, no improvement standard) plus FIG $1,736/$217/$17,360 and its date at line ~1704. Moving the skilled half moves those to the new page: re-pin each to the new page with a dated comment, loosen none, and list them under 'Tests changed' and in the package's 'Look at these' since they encode the owner's findings. index.html links the page by its address (keep the address). | 25 Dec (cse_014eaiScDH5y768xSb8jMbkq): (2) done as review PR #522 (branch claude/medicare-split-20261225, commit 3fe4ec4): the live page keeps its address and is cut to assisted living (title 'Does Medicare Pay for Assisted Living? $0, and What It Still Covers'); its five skilled-stay sections moved word for word to the new does-medicare-pay-for-nursing-home-care; 2027 figures re-read on Medicare.gov that day ($1,776; $222); tests re-pinned, none loosened, listed under Tests changed; baseline in the PR body. (3) answered on the cut live page itself (a separate page would be a near-duplicate). (4) not needed: the Illinois wording keeps its section on the live page. Independent readers: ACQ-1720, ACQ-1721 (agents in this session).",
+   "result": "Payer-page series done for (1) to (3): (1) #503 (earlier session). (2)+(3) PR #522: the live Medicare page keeps its address and inbound links and is cut to assisted living (title 'Does Medicare Pay for Assisted Living? $0, and What It Still Covers', answer and covered care in the first 40 words); the skilled-stay half moved to the new does-medicare-pay-for-nursing-home-care ('Does Medicare Pay for a Nursing Home? The 100-Day Rule'), 2027 figures re-read on Medicare.gov 25 Dec. Readers found 12 defects in the moved and cut text, several of them live since October (seven conditions, not six; the 2-day notice and noon-the-day-before deadline; Original Medicare scope of costs); all corrected over three rounds and verified (final commit bc42344). Tests re-pinned, none loosened, listed under Tests changed. (4) not needed. Baseline and stop rule in the PR body; ledger play PAYER-PAGES holds the measure (clicks and position at 28 and 56 days).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "522"
+   },
+   "lesson": "Moving text word for word between pages is the moment to review it again: the live page carried ten defects its earlier audits had passed.",
+   "done_utc": "2026-12-25T13:06Z"
   }
  ],
  "blocked": [],
@@ -45180,7 +45221,7 @@
   "picked": "ACQ-1711 done; ACQ-1712 done; ACQ-1713 done; ACQ-1714 done (reopened, corrected); ACQ-1715 done; ACQ-1716 done (reopened, corrected); ACQ-1717 done (corrected); ACQ-1718 done; ACQ-1719 done; ACQ-1649 done; ACQ-1660 done; ACQ-1659 ready (progress noted)",
   "why": "Worked: #495 confirmed live; ten flagged quotations stand at their sources; 3 Illinois rule answers as reader-verified PRs #519-#521; stopped: context-full; resume: package cut 14:00Z"
  },
- "last_verified_action": "ACQ-1730 done 2026-12-25T13:03Z: Applied in bc42344: the out-of-pocket SNF appeal sentence now opens 'For such a stay' (the 2009-2025, good-cause stays) with the source's curly apostrophe; add…",
+ "last_verified_action": "ACQ-1659 done 2026-12-25T13:06Z: Payer-page series done for (1) to (3): (1) #503 (earlier session). (2)+(3) PR #522: the live Medicare page keeps its address and inbound links and is cut to as…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -46268,14 +46309,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScDH5y768xSb8jMbkq",
-   "utc": "2026-12-25T13:03Z",
+   "utc": "2026-12-25T13:06Z",
    "since_utc": "2026-12-25T12:36Z",
    "stock_ready_start": 41,
    "time_s": {
-    "tasks": 1584,
+    "tasks": 1803,
     "planning": 38
    },
-   "mark_utc": "2026-12-25T13:03:02Z",
+   "mark_utc": "2026-12-25T13:06:41Z",
    "deliverables": [
     "review_packet:ops/reviews/does-medicare-pay-for-senior-care-pr522.md",
     "review_packet:ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md",
@@ -46287,12 +46328,15 @@
     "verification:78ea592",
     "correction:8676060",
     "verification:8676060",
-    "correction:bc42344"
+    "correction:bc42344",
+    "verification:524",
+    "verification:bc42344",
+    "pr:522"
    ],
    "productive_min": 4,
    "current": {
-    "what": "ACQ-1729",
-    "since_utc": "2026-12-25T13:03Z"
+    "what": "ACQ-1732",
+    "since_utc": "2026-12-25T13:05Z"
    }
   },
   "monitor": {
@@ -57591,7 +57635,8 @@
     423,
     429,
     440,
-    427
+    427,
+    524
    ],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": [],
@@ -57949,10 +57994,9 @@
     "open_prs": [
      307,
      496,
-     523,
-     524
+     523
     ],
-    "owner_open": 4,
+    "owner_open": 3,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T19:44Z",
     "last_plan_result": "24 Dec 19:5xZ: live sitemap 147 URLs all 200; 166 internal links/assets all 200 (sourcing/ outside the sitemap by design, as found 23 Dec); main dff9dff (package #480 merged 15:17Z): test.js 838/838, check-guides.js 11436/0, check-mobile-nav pass. No defect on a page visitors reach: clean crawl is …",
