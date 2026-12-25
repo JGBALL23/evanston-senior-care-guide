@@ -625,6 +625,21 @@
    "found_utc": "2026-12-25T00:40Z",
    "blocked_by": "the sheet's own rules collide: test_who_to_call_pdf.py requires every number on the guide page to be on the sheet, and the sheet must stay one page; the plain row (each number with the area the State gives it for, plus the center's warning) needs about 230 characters, and three attempts above about 180 characters pushed the sheet to two pages or split a number across lines",
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
+  },
+  {
+   "id": "ACQ-1691",
+   "task": "Verify the addition to medicare-hospice-benefit-explained (paragraph 'If your parent is on Illinois Medicaid in a nursing home') at commit 69ce6ea on branch claude/hospice-nursing-home-medicaid-20261225: each changed sentence re-read against its source (89 Ill. Adm. Code 140.469 on ftp.ilga.gov) under the review rules.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:medicare-hospice-benefit-explained:69ce6ea",
+   "priority": 1,
+   "evidence": "Build commit 69ce6ea (ACQ-1660 merged order item 12, M11).",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/medicare-hospice-benefit-explained.md",
+   "status": "ready",
+   "found_utc": "2026-12-25T02:07Z"
   }
  ],
  "completed": [
@@ -45226,7 +45241,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSakfuHKZFisxb8Zw6S",
-   "utc": "2026-12-25T02:06Z",
+   "utc": "2026-12-25T02:07Z",
    "since_utc": "2026-12-25T01:18Z",
    "stock_ready_start": 41,
    "productive_min": 43,
@@ -45245,7 +45260,11 @@
    "time_s": {
     "tasks": 2917
    },
-   "mark_utc": "2026-12-25T02:06:37Z"
+   "mark_utc": "2026-12-25T02:06:37Z",
+   "current": {
+    "what": "ACQ-1691",
+    "since_utc": "2026-12-25T02:07Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
