@@ -1448,6 +1448,15 @@ SRC = {
     "ilcs_nh_3_401_1": ('Nursing Home Care Act, 210 ILCS 45/3-401.1 — Medicaid recipients '
                         'and applicants, including a hospital stay of 10 days or less',
                         'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K3-401.1.htm'),
+    # Nursing Home Care Act, read on ftp.ilga.gov 25 Dec 2026 (ESCG worker ACQ-1660).
+    "ilcs_nh_3_408": ('Nursing Home Care Act, 210 ILCS 45/3-408 \u2014 discussion of a planned involuntary transfer or discharge',
+                      'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K3-408.html'),
+    "ilcs_nh_3_409": ('Nursing Home Care Act, 210 ILCS 45/3-409 \u2014 counseling before a transfer or discharge',
+                      'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K3-409.html'),
+    "ilcs_nh_3_417": ('Nursing Home Care Act, 210 ILCS 45/3-417 \u2014 transfer or discharge; alternative placements',
+                      'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K3-417.html'),
+    "ilcs_nh_2_111": ('Nursing Home Care Act, 210 ILCS 45/2-111 \u2014 discharge on the resident\u2019s written notice',
+                      'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K2-111.html'),
     "ilcs_nh_3_403": ('Nursing Home Care Act, 210 ILCS 45/3-403 — contents of a transfer '
                       'or discharge notice',
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K3-403.htm'),
@@ -31321,6 +31330,102 @@ GUIDES = [
             ]),
         ],
     },
+    # 25 Dec 2026 (ESCG worker ACQ-1660, merged order items 8 and 9, rows 7
+    # and 9 of ops/research/build-order-2026-12-24.md): the help owed before an
+    # involuntary nursing home discharge, and signing out; every source read on
+    # ftp.ilga.gov on 25 Dec 2026.
+    {
+        "slug": "nursing-home-discharge-next-place-illinois",
+        "bridge": ("Knowing what help the law promises before a move is one "
+                   "question; knowing what kind of place your parent needs next "
+                   "is another."),
+        "reviewed": "2026-12-25",
+        "title": "Nursing Home Discharge in Illinois: Help Finding the Next Place",
+        "h1": "The nursing home is discharging Dad: must anyone help find the next place, and can we visit first?",
+        "desc": ("Illinois law: a discussion summarized in writing, counseling, help "
+                 "from the state, your parent's choice of placement and 3 visits."),
+        "intent": "worry / nursing home discharge",
+        "answer": ("<strong>Yes, when the discharge is the nursing home&rsquo;s "
+                   "decision.</strong> Under the Illinois Nursing Home Care Act, "
+                   "the planned move must be discussed with your parent and the "
+                   "discussion summarized in writing; the facility must offer "
+                   "counseling; and the Illinois Department of Public Health must "
+                   "offer relocation help, including information on other places. "
+                   "Your parent chooses among the available placements and "
+                   "&ldquo;shall be allowed 3 visits to potential alternative "
+                   "placements prior to removal&rdquo;, except where that is "
+                   "medically contraindicated or an immediate move requires fewer."),
+        "sources": srcs("ilcs_nh_3_408", "ilcs_nh_3_409", "ilcs_nh_3_417",
+                        "ilcs_nh_2_111"),
+        "body": [
+            ("Before the move: a discussion, in writing", [
+                "<p>Section 3-408 of the Nursing Home Care Act says: &ldquo;The "
+                "planned involuntary transfer or discharge shall be discussed with "
+                "the resident, the resident&rsquo;s representative and person or "
+                "agency responsible for the resident&rsquo;s placement, maintenance, "
+                "and care in the facility.&rdquo; The discussion includes the "
+                "administrator or the administrator&rsquo;s designee, and "
+                "&ldquo;The content of the discussion and explanation shall be "
+                "summarized in writing and shall include the names of the "
+                "individuals involved in the discussions and made a part of the "
+                "resident&rsquo;s clinical record.&rdquo;</p>",
+                "<p>Section 3-409 adds: &ldquo;The facility shall offer the resident "
+                "counseling services before the transfer or discharge of the "
+                "resident.&rdquo; If no one has offered either, ask the "
+                "administrator for the discussion and the written summary.</p>",
+            ]),
+            ("Help finding the next place", [
+                "<p>Section 3-417 says: &ldquo;The Department shall offer transfer "
+                "or discharge and relocation assistance to residents transferred or "
+                "discharged under Sections 3-401 through 3-415, including "
+                "information on available alternative placements.&rdquo; The "
+                "Department is the Illinois Department of Public Health, and those "
+                "sections are the Act&rsquo;s rules for a transfer or discharge "
+                "the facility starts.</p>",
+                "<p>The same section says &ldquo;Residents shall be involved in "
+                "planning the transfer or discharge and shall choose among the "
+                "available alternative placements&rdquo;, except that in an "
+                "emergency that makes this impossible the Department may make a "
+                "temporary placement until a final one can be arranged. It goes on: "
+                "&ldquo;No resident may be forced to remain in a temporary or "
+                "permanent placement.&rdquo; Where the Department makes or takes "
+                "part in the relocation decision, &ldquo;consideration shall be "
+                "given to proximity to the resident&rsquo;s relatives and "
+                "friends.&rdquo;</p>",
+            ]),
+            ("Three visits before the move", [
+                "<p>Section 3-417 also says: &ldquo;The resident shall be allowed 3 "
+                "visits to potential alternative placements prior to removal, "
+                "except where medically contraindicated or where the need for "
+                "immediate transfer or discharge requires reduction in the number "
+                "of visits.&rdquo; The Act gives the visits to the resident; it "
+                "does not say who arranges or pays for the trips, so ask the "
+                "facility and the Department how the visits will be made.</p>",
+                "<p>To look up the places you are offered, "
+                "<a href=\"/guides/illinois-nursing-home-resident-rights/\">the "
+                "guide to Illinois nursing home resident rights</a> covers the "
+                "written notice and the right to appeal a discharge, and "
+                "<a href=\"/guides/illinois-long-term-care-ombudsman/\">the guide "
+                "to the Long-Term Care Ombudsman</a> explains who can help a "
+                "resident speak up.</p>",
+            ]),
+            ("If your parent wants to leave instead", [
+                "<p>A move your parent chooses follows a different rule. Section "
+                "2-111 says: &ldquo;A resident may be discharged from a facility "
+                "after he gives the administrator, a physician, or a nurse of the "
+                "facility written notice of his desire to be discharged.&rdquo; If "
+                "a guardian has been appointed, &ldquo;the resident shall be "
+                "discharged upon written consent of his guardian&rdquo;, unless a "
+                "court orders otherwise. The section also says that &ldquo;upon "
+                "the resident&rsquo;s discharge, the facility is relieved from any "
+                "responsibility for the resident&rsquo;s care, safety or "
+                "well-being.&rdquo; So before your parent signs out, settle where "
+                "the care will come from. If you are weighing that, the "
+                "<a href=\"/\">six questions on the home page</a> help you think "
+                "about the level of care.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -31701,6 +31806,13 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # 25 Dec 2026 (ESCG worker ACQ-1660): help before a nursing home discharge;
+    # named from the responsible-party guide (was the resident rights guide,
+    # 7 inbound) and the Evanston nursing homes page (was the Medicare guide, 6).
+    "nursing-home-discharge-next-place-illinois": [
+        "illinois-nursing-home-resident-rights",
+        "illinois-long-term-care-ombudsman",
+        "illinois-nursing-home-bed-hold-hospitalization"],
     # Report an Illinois home care agency (ESCG worker ACQ-1613, 24 Dec 2026).
     "report-illinois-home-care-agency": [
         "illinois-care-facility-complaint",
@@ -31867,7 +31979,7 @@ RELATED = {
         "winnetka-who-to-call",
         "illinois-elder-abuse-reporting"],
     "nursing-homes-evanston": [
-        "does-medicare-pay-for-senior-care",
+        "nursing-home-discharge-next-place-illinois",
         "check-illinois-inspection-records",
         "illinois-nursing-home-resident-rights"],
     "illinois-power-of-attorney-for-property": [
@@ -32084,7 +32196,7 @@ RELATED = {
         # rate-increase guide here (it keeps two other inbound links).
         "illinois-long-term-care-ombudsman"],
     "illinois-nursing-home-responsible-party": [
-        "illinois-nursing-home-resident-rights",
+        "nursing-home-discharge-next-place-illinois",
         "illinois-nursing-home-bed-hold-hospitalization",
         "illinois-medicaid-redetermination-renewal"],
     "illinois-medicaid-pending-nursing-home": [
@@ -32968,6 +33080,7 @@ def share_card(g, head):
 # revert the commit that adds this.
 # --------------------------------------------------------------------------
 CLOSING_STAGE = {
+    "nursing-home-discharge-next-place-illinois": "crisis",
     "tour-assisted-living-holiday-week-evanston": "decision",
     "licensed-assisted-living-evanston-idph-list": "decision",
     "how-long-to-move-into-assisted-living-illinois": "decision",
@@ -33959,6 +34072,11 @@ CARDS = {
         "A free senior living adviser: who pays them?",
         "How one placement agency was paid, in the federal OIG's words, "
         "the questions to ask any helper and the free public lines."),
+    "nursing-home-discharge-next-place-illinois": (
+        "Checking a community",
+        "Nursing home discharge: help finding the next place",
+        "The written discussion, counseling, the state's help and three visits "
+        "the Illinois Act gives a resident."),
 }
 
 
