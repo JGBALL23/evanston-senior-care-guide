@@ -623,21 +623,6 @@
    "found_utc": "2026-12-25T00:30Z"
   },
   {
-   "id": "ACQ-1664",
-   "task": "Verify the addition to illinois-assisted-living-involuntary-move-out (commit 1ad4dcb on claude/sudden-decline-72h-20261225): the 72-hour rule of 77 Ill. Adm. Code 295.1060(e).",
-   "workstream": "build",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-assisted-living-involuntary-move-out:1ad4dcb",
-   "priority": 1,
-   "evidence": "commit 1ad4dcb on claude/sudden-decline-72h-20261225 (ACQ-1649, build-order row 6)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent)",
-   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
-   "status": "ready",
-   "found_utc": "2026-12-25T00:36Z"
-  },
-  {
    "id": "ACQ-1665",
    "task": "Verify the corrections to illinois-nursing-home-resident-rights (commit 18066f3 on claude/unpaid-bill-steps-20261225): the unpaid-bill steps of 210 ILCS 45/3-401(d) and 3-407.",
    "workstream": "build",
@@ -43423,6 +43408,33 @@
     "ref": "ops/reviews/live/illinois-nursing-home-resident-rights.md"
    },
    "done_utc": "2026-12-25T00:37Z"
+  },
+  {
+   "id": "ACQ-1664",
+   "task": "Verify the addition to illinois-assisted-living-involuntary-move-out (commit 1ad4dcb on claude/sudden-decline-72h-20261225): the 72-hour rule of 77 Ill. Adm. Code 295.1060(e).",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-assisted-living-involuntary-move-out:1ad4dcb",
+   "priority": 1,
+   "evidence": "commit 1ad4dcb on claude/sudden-decline-72h-20261225 (ACQ-1649, build-order row 6)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
+   "status": "done",
+   "found_utc": "2026-12-25T00:36Z",
+   "result": "Reader agent checked commit 1ad4dcb (72-hour rule, 295.1060(e), on illinois-assisted-living-involuntary-move-out): quotations 15/15 found, both new quotations exact, scope same (Illinois licensed assisted living and shared housing, any payer; presented as a fine rule with no move date), advice sound, no corrections, no recommended additions. Corrections verified. Note from the reader: the rule's fine amounts ($500/$1,000) differ from the Act's current ceiling (9/135(b), not to exceed $3,000); the page gives no amounts. Review PR #498 opened.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "ops/reviews/live/illinois-assisted-living-involuntary-move-out.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #498"
+   },
+   "done_utc": "2026-12-25T00:38Z"
   }
  ],
  "blocked": [],
@@ -43433,7 +43445,7 @@
   "picked": "ACQ-1653 done (PR #496); ACQ-1654, 1655, 1656, 1657, 1658 done (reader checks); ACQ-1650 done (PR #497); ACQ-1633 done; ACQ-1649 ready (row 1 built on drafts); ACQ-1652 waiting_on_data",
   "why": "Worked: live correction PR #496 (295.2010 notice), titles PR #497 (7 pages), discharge-hearing guide on drafts, all reader-verified; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1663 done 2026-12-25T00:37Z: Reader agent checked commit a3d9c90 (unpaid-bill steps on illinois-nursing-home-resident-rights). Quotations 16/16 found; 1 scope defect: the 3-401(d) steps re…",
+ "last_verified_action": "ACQ-1664 done 2026-12-25T00:38Z: Reader agent checked commit 1ad4dcb (72-hour rule, 295.1060(e), on illinois-assisted-living-involuntary-move-out): quotations 15/15 found, both new quotations …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -44521,21 +44533,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScb9jN1NTRKnTTZEb8",
-   "utc": "2026-12-25T00:37Z",
+   "utc": "2026-12-25T00:39Z",
    "since_utc": "2026-12-25T00:28Z",
    "stock_ready_start": 41,
    "productive_min": 1,
    "deliverables": [
     "verdict:PR #496",
-    "verification:ops/reviews/live/illinois-nursing-home-resident-rights.md"
+    "verification:ops/reviews/live/illinois-nursing-home-resident-rights.md",
+    "verification:PR #498"
    ],
    "time_s": {
-    "tasks": 579
+    "tasks": 655
    },
-   "mark_utc": "2026-12-25T00:37:39Z",
+   "mark_utc": "2026-12-25T00:38:55Z",
    "current": {
-    "what": "ACQ-1664",
-    "since_utc": "2026-12-25T00:36Z"
+    "what": "ACQ-1665",
+    "since_utc": "2026-12-25T00:38Z"
    }
   },
   "monitor": {
@@ -56157,9 +56170,10 @@
      490,
      491,
      492,
-     493
+     493,
+     498
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T18:58Z",
     "last_plan_result": "Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry for licensed agencies: +1 build. Other non-local queries (advance directive, POA, Medicare and assisted living, look-back penalty, dental, …",
