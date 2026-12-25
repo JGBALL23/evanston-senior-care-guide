@@ -563,21 +563,6 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1751",
-   "task": "Verify the corrections to what-illinois-assisted-living-must-provide (commit a98c31b)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:what-illinois-assisted-living-must-provide:a98c31b",
-   "priority": 1,
-   "evidence": "commit a98c31b on claude/al-disaster-plan-20261225",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-25T13:35Z"
-  },
-  {
    "id": "ACQ-1752",
    "task": "Verify the corrections to illinois-nursing-home-resident-rights (commit c0e5775)",
    "workstream": "technical",
@@ -45667,6 +45652,30 @@
     "ref": "5f52e0d"
    },
    "done_utc": "2026-12-25T13:35Z"
+  },
+  {
+   "id": "ACQ-1751",
+   "task": "Verify the corrections to what-illinois-assisted-living-must-provide (commit a98c31b)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:what-illinois-assisted-living-must-provide:a98c31b",
+   "priority": 1,
+   "evidence": "commit a98c31b on claude/al-disaster-plan-20261225",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T13:35Z",
+   "result": "Independent reader (agent in this session) checked a98c31b (PR #531): both reopened points closed and the new sentences hold against 295.2040 read today; 38/38 quotations found. Corrections verified. Open recommended addition for a later session: the 72-hour preliminary report and the seven-day full account of 295.2040(i).",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "a98c31b"
+   },
+   "done_utc": "2026-12-25T13:37Z"
   }
  ],
  "blocked": [],
@@ -45677,7 +45686,7 @@
   "picked": "ACQ-1711 done; ACQ-1712 done; ACQ-1713 done; ACQ-1714 done (reopened, corrected); ACQ-1715 done; ACQ-1716 done (reopened, corrected); ACQ-1717 done (corrected); ACQ-1718 done; ACQ-1719 done; ACQ-1649 done; ACQ-1660 done; ACQ-1659 ready (progress noted)",
   "why": "Worked: #495 confirmed live; ten flagged quotations stand at their sources; 3 Illinois rule answers as reader-verified PRs #519-#521; stopped: context-full; resume: package cut 14:00Z"
  },
- "last_verified_action": "ACQ-1748 done 2026-12-25T13:35Z: Independent reader (agent in this session) checked 5f52e0d (PR #530): all changed sentences hold against 295.1090 and 210 ILCS 45/3-702 read today; 15/15 quota…",
+ "last_verified_action": "ACQ-1751 done 2026-12-25T13:37Z: Independent reader (agent in this session) checked a98c31b (PR #531): both reopened points closed and the new sentences hold against 295.2040 read today; 38/38…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -46765,15 +46774,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScDH5y768xSb8jMbkq",
-   "utc": "2026-12-25T13:35Z",
+   "utc": "2026-12-25T13:37Z",
    "since_utc": "2026-12-25T12:36Z",
    "stock_ready_start": 41,
    "time_s": {
-    "tasks": 3422,
+    "tasks": 3579,
     "planning": 95,
     "lab: nothing found": 36
    },
-   "mark_utc": "2026-12-25T13:35:13Z",
+   "mark_utc": "2026-12-25T13:37:50Z",
    "deliverables": [
     "review_packet:ops/reviews/does-medicare-pay-for-senior-care-pr522.md",
     "review_packet:ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md",
@@ -46807,11 +46816,12 @@
     "verification:7988f91",
     "correction:a98c31b",
     "correction:c0e5775",
-    "verification:5f52e0d"
+    "verification:5f52e0d",
+    "verification:a98c31b"
    ],
    "productive_min": 12,
    "current": {
-    "what": "ACQ-1751",
+    "what": "ACQ-1752",
     "since_utc": "2026-12-25T13:35Z"
    }
   },
