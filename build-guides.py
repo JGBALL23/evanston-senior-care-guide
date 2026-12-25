@@ -3720,7 +3720,7 @@ GUIDES = [
         "listed": "2026-10-23",
 # 25 Dec 2026 (ESCG worker ACQ-1650): the title carries the words of the search idph complaint hotline. One change on this page, so
         # the Search Console read 28 days later means something.
-        "title": "IDPH Complaint Hotline or Ombudsman: Report an Illinois Care Facility",
+        "title": "IDPH Complaint Hotline or Ombudsman: Nursing Home, Assisted Living",
         "h1": "How to report a problem at an Illinois care facility",
         "desc": ("A problem at an Illinois nursing home or assisted living? The "
                  "Ombudsman advocates for the resident; IDPH's "
@@ -7426,9 +7426,9 @@ GUIDES = [
         "h1": "Illinois Benefit Access Program: free transit and a cheaper license plate",
 # 25 Dec 2026 (ESCG worker ACQ-1650): the description answers the application searches: apply online, up to 8 weeks. One change on this page, so
         # the Search Console read 28 days later means something.
-        "desc": ("Free transit rides and a discounted license plate sticker for "
+        "desc": ("Free transit rides and a discounted plate sticker for "
                  "qualifying Illinois seniors and people with disabilities. Apply "
-                 "online; allow up to 8 weeks."),
+                 "online; a decision can take up to 8 weeks."),
         "intent": "benefits assistance",
         "answer": ("<strong>Yes &mdash; the Illinois Department on Aging runs "
                    "the Benefit Access Program</strong>, which gives "
@@ -20594,9 +20594,9 @@ GUIDES = [
         "h1": "Planning a move to senior living with no family nearby: who decides and signs in Illinois",
 # 25 Dec 2026 (ESCG worker ACQ-1650): the description gives the answer first. One change on this page, so
         # the Search Console read 28 days later means something.
-        "desc": ("Without an advance directive, Illinois law ranks who may be "
+        "desc": ("No advance directive? Illinois law ranks who may be "
                  "your health care surrogate, family before a close "
-                 "friend. A power of attorney lets you choose."),
+                 "friend. A health care power of attorney lets you choose."),
         "intent": "no family senior living who signs power of attorney close friend solo ager Illinois",
         "answer": ("If you cannot make health care decisions and have no advance "
                    "directive, Illinois law lets a health care surrogate be "
