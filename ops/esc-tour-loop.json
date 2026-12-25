@@ -47216,15 +47216,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdyKzpubvLWt4CbmhX",
-   "utc": "2026-12-25T15:53Z",
+   "utc": "2026-12-25T15:55Z",
    "since_utc": "2026-12-25T15:50Z",
    "stock_ready_start": 41,
-   "productive_min": 3,
+   "productive_min": 4,
    "time_s": {
     "planning": 177,
-    "lab: nothing found": 47
+    "lab: nothing found": 47,
+    "projects": 80
    },
-   "mark_utc": "2026-12-25T15:53:44Z"
+   "mark_utc": "2026-12-25T15:55:04Z",
+   "deliverables": [
+    "project:PJ03 execute"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
@@ -78508,7 +78512,7 @@
     "metric": "Genuine visitors per post by ref tag, checklist opens and tour-form views from them; posts removed or declined.",
     "why": "Scoreboard 23-26 Nov 2026: Facebook brought 16 of 25 genuine visitors; no other channel has produced a measured visitor. Frontier F05 left it on watch for operator supply.",
     "plan": "1 Investigate: which group posts brought visitors (ref tags), what each group's rules allow, which questions families ask there. 2 Strategy: a four-week calendar per town of genuinely useful posts answering real questions, each pointing to one sourced guide, within group rules. 3 Build: the post texts as prepared items for the outreach operator. 4 Execute only through the operator; measure each post; drop what does not work.",
-    "next_step": "hol-rp-1223 +48 h read on 25 Dec ~16:30Z from the monitor's scoreboard rows and Netlify's last 24 h (tagged landings, onward steps); hol-wil-1221 +7 day read 28 Dec 16:07Z; the decision on posts after 18 Dec stays with the supervising session (ACQ-848)",
+    "next_step": "hol-wil-1221 +7 day read 28 Dec 16:07Z; hol-rp-1223 +7 day read 30 Dec ~16:30Z from cloud.json metrics.per_tag (Netlify keeps 24 h only); the decision on posts after 18 Dec stays with the supervising session (ACQ-848)",
     "kill_when": "Four weeks of calendar with fewer than 10 genuine visitors in total, or group rules that forbid it.",
     "stage": "execute",
     "status": "waiting",
@@ -78652,10 +78656,16 @@
       "run": "cse_014eaiSdbgVnzRpvYkNLuMbq",
       "result": "24 Dec 15:4xZ read of tue-gvnb-1222 (+48 h): nothing to measure. The post was declined by the group on 22 Dec and never resubmitted (state.json, tue_gvnb_1222 DONE 23 Dec 00:27Z). Netlify observability (browser requests, URLs with query; retention clamps the window to 23 Dec 15:33Z - 24 Dec 15:40Z): no ?ref=tue-gvnb-1222 landing among the top 60 URLs. Tagged landings seen in that window came from the holiday follow-up emails (hol-fu-bgpd-ss 8 requests, hol-fu-apda-il 8, hol-fu-oflaw 5) and em-1214b (6 + 6), i.e. email, not Facebook. FACT: this team's Netlify logs hold 24 hours only, so a +48 h read has to be taken from the monitor's daily scoreboard rows, not from Netlify directly.",
       "stage": "execute"
+     },
+     {
+      "utc": "2026-12-25T15:55Z",
+      "run": "cse_014eaiSdyKzpubvLWt4CbmhX",
+      "result": "hol-rp-1223 +48 h read, 25 Dec 2026 15:5xZ (cse_014eaiSdyKzpubvLWt4CbmhX). Netlify observability, site e25a95a5-..., window 24 Dec 15:55Z to 25 Dec 15:54Z (the 24 hours the host keeps; hours 0 to 24 after approval are gone). FACT: requests to /guides/tour-assisted-living-holiday-week-evanston/?ref=hol-rp-1223, to /?ref=hol-rp-1223 and to /t/landed.txt?s=hol-rp-1223, any user-agent class: 0. The filter was checked on the untagged landing guide in the same window: 11 requests, none browser-class (ai-agent 4, tooling 4, other 3). The post's day-one landings were not read at +24 h, so the total is unknown; in hours 24 to 48 it brought nothing. One member comment (thanks) by 24 Dec 21:58Z. No onward step by this tag in what is kept.",
+      "stage": "execute"
      }
     ],
-    "not_before_utc": "2026-12-25T16:30Z",
-    "updated_utc": "2026-12-24T15:33Z"
+    "not_before_utc": "2026-12-28T16:07Z",
+    "updated_utc": "2026-12-25T15:55Z"
    },
    {
     "id": "PJ04",
