@@ -28438,7 +28438,8 @@ GUIDES = [
         "bridge": ("Working out what is still owed on the lease is a separate "
                    "question from working out what level of care your parent "
                    "actually needs."),
-        "reviewed": "2026-12-21",
+        "reviewed": "2026-12-25",
+        "listed": "2026-12-21",
         "title": "A Parent's Evanston Lease and a Move Into Care: What Is Owed",
         "h1": ("My parent rents in Evanston and has to move into assisted "
                "living or a nursing home before the lease ends. Do we still "
@@ -28467,7 +28468,8 @@ GUIDES = [
                    "returned within 21 days after move-out. This page explains "
                    "published rules; it is not legal advice."),
         "sources": srcs("ilga_735_9_213_1", "ilga_hb5292_status", "ilga_hb5292_text",
-                        "evanston_rlto", "evanston_lt_resources"),
+                        "evanston_rlto", "evanston_lt_resources",
+                        "iac_295_2010", "iac_295_2030", "ilcs_al_90_cur"),
         "body": [
             ("Does the rent stop when your parent moves out?", [
                 "<p>Not automatically. A lease is a contract for a set term, "
@@ -28583,6 +28585,30 @@ GUIDES = [
                 "the City-contracted landlord-tenant services above, before "
                 "agreeing to pay rent for the rest of the term or before "
                 "clearing the apartment.</p>",
+                # 25 Dec 2026 (ESCG worker ACQ-1649 row 10): 77 Ill. Adm. Code
+                # 295.2010(a)(2) and 295.2030(b)(3) and 210 ILCS 9/90(20), read
+                # that day on ftp.ilga.gov.
+                "<p>If your parent was living in a licensed assisted living "
+                "or shared housing establishment in Illinois, there is a "
+                "rule. The State&rsquo;s code for those establishments says: "
+                "&ldquo;Upon a resident's death and removal of the resident's "
+                "property from the unit, the lease agreement shall "
+                "terminate.&rdquo; (77 Ill. Adm. Code 295.2010(a)(2)). It ties "
+                "the end of the lease to both, so ask the establishment in "
+                "writing when it counts the belongings as removed. On what "
+                "comes back, the same code says the establishment contract "
+                "shall include &ldquo;The establishment's policy for refunding "
+                "fees, charges, or deposits&rdquo; (295.2030(b)(3)), and the "
+                "Assisted Living and Shared Housing Act requires the contract "
+                "to state whether the establishment charges a community fee "
+                "&ldquo;and, if so, the amount of the fee and whether it is "
+                "refundable&rdquo; (210 ILCS 9/90(20)). Neither sets an amount "
+                "or a deadline for a refund, so the answer is in your "
+                "parent&rsquo;s own contract: read its refund section before "
+                "paying a final bill, and ask for any refund in writing. "
+                "These rules are for assisted living and shared housing only; "
+                "they do not cover an ordinary apartment lease or a nursing "
+                "home.</p>",
             ]),
             ("Practical steps that do not depend on the answer", [
                 "<p>None of these is a legal rule; they are the steps that "
