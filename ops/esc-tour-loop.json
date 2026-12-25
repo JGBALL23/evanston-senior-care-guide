@@ -627,19 +627,19 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1698",
-   "task": "Verify the changes to illinois-nursing-home-responsible-party (commit 2af8bd4 on branch claude/nursing-home-contract-rules-20261225): the assisted living representative paragraph (77 Ill. Adm. Code 295.6030) and the additions R1 to R4 and the two wording nits from 210 ILCS 45/2-202.",
+   "id": "ACQ-1699",
+   "task": "Verify the corrections to illinois-nursing-home-responsible-party (commit 1471ea1 on branch claude/nursing-home-contract-rules-20261225): K1, K2, A1 and A2.",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify-live:illinois-nursing-home-responsible-party:2af8bd4",
+   "key": "verify-live:illinois-nursing-home-responsible-party:1471ea1",
    "priority": 1,
-   "evidence": "Commit 2af8bd4 (row 18 of the build order and the packet's recommended additions, task ACQ-1649).",
+   "evidence": "Correction commit 1471ea1 per ops/reviews/live/illinois-nursing-home-responsible-party.md.",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (independent reader agent)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-25T02:53Z"
+   "found_utc": "2026-12-25T02:57Z"
   }
  ],
  "completed": [
@@ -44339,6 +44339,34 @@
    },
    "done_utc": "2026-12-25T02:52Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1698",
+   "task": "Verify the changes to illinois-nursing-home-responsible-party (commit 2af8bd4 on branch claude/nursing-home-contract-rules-20261225): the assisted living representative paragraph (77 Ill. Adm. Code 295.6030) and the additions R1 to R4 and the two wording nits from 210 ILCS 45/2-202.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-responsible-party:2af8bd4",
+   "priority": 1,
+   "evidence": "Commit 2af8bd4 (row 18 of the build order and the packet's recommended additions, task ACQ-1649).",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T02:53Z",
+   "result": "Reader agent checked 2af8bd4 (295.6030 representative paragraph and R1 to R4) on illinois-nursing-home-responsible-party: 40/40 quotations found, 12 claims scope-checked, 1 scope defect (K2: the authority 295.6030(b) recognizes read as if a health care agent or surrogate may sign the contract) and one wording correction (K1: payee policy). Reopened. Corrected with additions A1 and A2 in 1471ea1; check queued.",
+   "verdicts": [
+    "reopened"
+   ],
+   "sources": [
+    "ops/reviews/live/illinois-nursing-home-responsible-party.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-nursing-home-responsible-party.md"
+   },
+   "done_utc": "2026-12-25T02:57Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -44349,7 +44377,7 @@
   "picked": "ACQ-1681 done(reopened), ACQ-1682 done, ACQ-1683 done, ACQ-1684 done(reopened), ACQ-1685 done, ACQ-1686 done, ACQ-1687 done(reopened), ACQ-1688 done, ACQ-1689 done, ACQ-1690 done, ACQ-1691 done(reopened), ACQ-1692 done; ACQ-1649, ACQ-1660, ACQ-1630 progress (ready); ACQ-1659 untouched (ready)",
   "why": "Worked: 5 new reader-verified review PRs (#507-#511): Q6 sitter-or-move, hospital-stay charges (first Part 146 source), nursing home discharge help, Medicaid denial appeal, hospice Medicaid add-on; stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-1697 done 2026-12-25T02:52Z: Reader agent checked 20f485f (new section on 210 ILCS 45/2-202) on illinois-nursing-home-responsible-party: 34/34 quotations found (7 new), 11 claims scope-che…",
+ "last_verified_action": "ACQ-1698 done 2026-12-25T02:57Z: Reader agent checked 2af8bd4 (295.6030 representative paragraph and R1 to R4) on illinois-nursing-home-responsible-party: 40/40 quotations found, 12 claims sco…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -45437,24 +45465,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdTxQk6unRMP18iPUc",
-   "utc": "2026-12-25T02:53Z",
+   "utc": "2026-12-25T02:57Z",
    "since_utc": "2026-12-25T02:15Z",
    "stock_ready_start": 41,
-   "productive_min": 21,
+   "productive_min": 25,
    "deliverables": [
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
     "verification:ops/reviews/live/parent-nursing-home-assisted-living-closing-illinois.md",
     "verification:ops/reviews/live/parent-nursing-home-assisted-living-closing-illinois.md",
     "verification:ops/reviews/live/parent-nursing-home-assisted-living-closing-illinois.md",
+    "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
     "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md"
    ],
    "time_s": {
-    "tasks": 2238
+    "tasks": 2543
    },
-   "mark_utc": "2026-12-25T02:52:18Z",
+   "mark_utc": "2026-12-25T02:57:23Z",
    "current": {
-    "what": "ACQ-1698",
-    "since_utc": "2026-12-25T02:53Z"
+    "what": "ACQ-1699",
+    "since_utc": "2026-12-25T02:57Z"
    }
   },
   "monitor": {
