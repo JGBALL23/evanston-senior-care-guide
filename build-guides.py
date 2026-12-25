@@ -698,6 +698,9 @@ SRC = {
                  'https://hfs.illinois.gov/medicalclients/medicaltransportationnonemergency.html'),
     "medicare_dfc_checklist": ('Medicare.gov \u2014 Checklist to help you choose a dialysis facility (PDF)',
                                'https://www.medicare.gov/care-compare/en/assets/resources/dialysis-facility/DFC_checklist_11-26-19_508.pdf'),
+    # Nursing home discharge hearing timeline, read 2026-12-25 (ESCG worker).
+    "idph_itd_form": ('Illinois Department of Public Health \u2014 Notice of Involuntary Transfer or Discharge and Opportunity for Hearing for Nursing Home Residents (form, PDF)',
+                      'https://dph.illinois.gov/content/dam/soi/en/web/idph/forms/topics-services/health-care-regulation/nursing-homes/itd-form.pdf'),
 }
 
 
@@ -14449,6 +14452,151 @@ GUIDES = [
         ],
     },
 
+    {
+        "slug": "illinois-nursing-home-discharge-hearing-timeline",
+        "bridge": ("Knowing the hearing timetable is a different question from "
+                   "knowing what level of care your parent will need wherever "
+                   "she lives next."),
+        "reviewed": "2026-12-25",
+        "title": "Illinois Nursing Home Discharge Appeal: Hearing Date and Earliest Move",
+        "h1": "Your parent appealed an Illinois nursing home discharge notice: when is the hearing, and how soon could she have to leave?",
+        "desc": ("The Illinois Department of Public Health's own nursing home "
+                 "discharge notice gives the timetable: 10 days to ask for a "
+                 "hearing, a hearing within 10 days of the request, and what "
+                 "happens if the decision goes against your parent."),
+        "intent": "worry / resident rights",
+        "answer": ("<strong>The hearing is held within 10 days of the request, and "
+                   "if the decision goes against your parent the notice says she "
+                   "generally will not have to leave before 30 days have passed "
+                   "from when she received the original notice.</strong> Both "
+                   "points are printed on the Illinois Department of Public "
+                   "Health&rsquo;s (IDPH) form for nursing home residents: "
+                   "&ldquo;If you request a hearing, it will be held not later "
+                   "than 10 days after your request, and you generally will not "
+                   "be transferred or discharged during that time.&rdquo; The "
+                   "request itself must be filed within 10 days of receiving the "
+                   "notice. The form says &ldquo;generally&rdquo; and does not "
+                   "list the exceptions on its appeal page, so ask IDPH&rsquo;s "
+                   "hearing office or the long-term care ombudsman what applies "
+                   "to your parent."),
+        "sources": srcs("idph_itd_form", "idph_nursing_homes", "idoa_ombudsman",
+                        "idoa_ombudsman_contact"),
+        "body": [
+            ("The form this timetable comes from", [
+                "<p>A nursing home in Illinois that wants to move a resident out "
+                "against her wishes uses a state form: IDPH&rsquo;s <em>Notice of "
+                "Involuntary Transfer or Discharge and Opportunity for Hearing for "
+                "Nursing Home Residents</em>. IDPH lists it by that name on its "
+                "Nursing Homes page, and the version read for this guide is "
+                "marked 6/26. The form is for nursing homes; it says that "
+                "assisted living forms are on IDPH&rsquo;s website, and the "
+                "assisted living process is covered in a separate guide linked "
+                "below.</p>",
+                "<p>The form has two versions of the reasons, one for a facility "
+                "acting under federal regulations and one for a private-pay, "
+                "state-licensed facility acting under the Nursing Home Care Act. "
+                "The appeal rights are the same for both. In the form&rsquo;s "
+                "words: &ldquo;Regardless of whether the facility&rsquo;s "
+                "proposed action is under federal regulations or state law, you "
+                "have the right to appeal the decision to transfer or discharge "
+                "you.&rdquo;</p>",
+                "<p>The notice your parent received should show the effective "
+                "date of the proposed transfer or discharge, the reason, and the "
+                "name of the person who will supervise the move, because the "
+                "form has a line for each. Near the top it also has a box marked "
+                "&ldquo;Emergency transfer or discharge&rdquo; with yes and no. "
+                "Check which is ticked: the timetable below is what the form "
+                "says will &ldquo;generally&rdquo; happen, and the form does not "
+                "explain on its appeal page what changes in an emergency.</p>",
+            ]),
+            ("Step one: the request, within 10 days of the notice", [
+                "<p>The form states that a resident who thinks she should not "
+                "have to leave &ldquo;may file a Request for Hearing with the "
+                "Illinois Department of Public Health within 10 days after "
+                "receiving the notice.&rdquo; The Request for Hearing page is "
+                "attached to the notice. It goes to IDPH, Division of "
+                "Administrative Hearing Review, 535 W. Jefferson St., "
+                "Springfield, IL 62761, by email to DPH.AdminHearings@illinois.gov "
+                "or by fax to 630-954-3502.</p>",
+                "<p>If you have already appealed, keep a copy of what you sent "
+                "and note the date it went. The form lists two numbers for "
+                "questions, IDPH Administrative Hearing Review at "
+                "<strong>217-557-9592</strong> or <strong>217-557-5688</strong>; "
+                "that is the office to ask whether your request arrived.</p>",
+            ]),
+            ("Step two: the hearing, within 10 days of the request", [
+                "<p>The appeal page of the form says: &ldquo;If you request a "
+                "hearing, it will be held not later than 10 days after your "
+                "request, and you generally will not be transferred or "
+                "discharged during that time.&rdquo; The Request for Hearing "
+                "page puts it from the family&rsquo;s side, as a request for a "
+                "hearing within 10 days of IDPH receiving it.</p>",
+                "<p>So the clock for the hearing starts with the request, not "
+                "with the notice. The form gives a deadline for the hearing; it "
+                "does not give one for the written decision on its appeal page, "
+                "so ask the hearing office when the decision will be sent and "
+                "how.</p>",
+            ]),
+            ("If the decision goes against your parent: the earliest date", [
+                "<p>The form&rsquo;s next sentence covers a hearing that is "
+                "lost: &ldquo;If the decision following the hearing is not in "
+                "your favor, you generally will not be transferred or discharged "
+                "prior to the expiration of 30 days following receipt of the "
+                "original Notice of Transfer or Discharge.&rdquo;</p>",
+                "<p>Two things follow from those words. The 30 days are counted "
+                "from when your parent received the original notice, not from "
+                "the hearing or the decision. And the form describes the "
+                "earliest point before which she generally will not be moved, "
+                "not a date the facility must use. The exact day depends on the "
+                "dates on your parent&rsquo;s own papers; this guide does not "
+                "calculate it for you. Ask the hearing office or the ombudsman "
+                "what applies to her.</p>",
+                "<p>If the decision is in your parent&rsquo;s favour, the form "
+                "does not describe what happens next on its appeal page. Ask the "
+                "hearing office and keep the decision with her papers.</p>",
+            ]),
+            ("Who helps with an appeal", [
+                "<p>The Illinois Long-Term Care Ombudsman Program, run by the "
+                "Illinois Department on Aging, lists &ldquo;Involuntary "
+                "transfers or discharges&rdquo; among the reasons to contact an "
+                "ombudsman. It describes itself as a &ldquo;resident-directed "
+                "advocacy program&rdquo;, says the services are free of charge, "
+                "and says ombudsmen may not disclose information without the "
+                "individual&rsquo;s permission. Friends and relatives of "
+                "residents are among the people it serves.</p>",
+                "<p>To reach one, call the Department on Aging&rsquo;s "
+                "<strong>Senior HelpLine at 1-800-252-8966 (711 TRS)</strong>, "
+                "email Aging.SLTCOProgram@illinois.gov, or find the regional "
+                "program for your area through the Department&rsquo;s site. "
+                "The discharge notice itself gives the same Senior Helpline "
+                "number for finding a local ombudsman, and it says a copy of "
+                "the notice goes to the long-term care ombudsman.</p>",
+                "<p>This guide reports what the state&rsquo;s form says. It is "
+                "not legal advice, and it does not tell you whether to appeal "
+                "or what to argue.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>For the wider list of rights a nursing home resident keeps, "
+                "including the reasons a facility can give for a discharge, see "
+                '<a href="/guides/illinois-nursing-home-resident-rights/">What '
+                "rights does your parent have in an Illinois nursing home or "
+                "care facility?</a> If your parent lives in assisted living "
+                "rather than a nursing home, the notice and appeal are on a "
+                "different form: "
+                '<a href="/guides/illinois-assisted-living-involuntary-move-out/">Can '
+                "an Illinois assisted living make your parent move out?</a> To "
+                "report a problem with care rather than appeal a notice, see "
+                '<a href="/guides/illinois-care-facility-complaint/">How to '
+                "report a problem at an Illinois care facility</a>.</p>",
+                "<p>If a move may follow the hearing, the free "
+                '<a href="/">six-question assessment</a> on this site can help '
+                "you think through what level of care fits your parent now. It "
+                "asks for no name, no email and no phone number, and your "
+                "answers never leave your device.</p>",
+            ]),
+        ],
+    },
+
 ]
 
 
@@ -15248,6 +15396,11 @@ CARDS = {
         "Memory care in Evanston, IL: check, compare and pay",
         "How Illinois licenses memory care, where to check an Evanston setting "
         "in the state's record and Care Compare, who pays, and whom to call."),
+    "illinois-nursing-home-discharge-hearing-timeline": (
+        "Checking a community",
+        "Appealed a nursing home discharge? The hearing timetable",
+        "IDPH's own notice form: 10 days to ask for a hearing, a hearing "
+        "within 10 days of the request, and the earliest move if it is lost."),
 }
 
 
