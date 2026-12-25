@@ -627,21 +627,6 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1685",
-   "task": "Verify the corrections to assisted-living-hospital-stay-charges-illinois (commit 0c60254 on branch claude/assisted-living-hospital-stay-charges-20261225).",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:assisted-living-hospital-stay-charges-illinois:0c60254",
-   "priority": 1,
-   "evidence": "Correction commit 0c60254 per ops/reviews/assisted-living-hospital-stay-charges-illinois.md.",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-25T01:44Z"
-  },
-  {
    "id": "ACQ-1686",
    "task": "Review nursing-home-discharge-next-place-illinois under the review rules (new page, commit 66ccecf on branch claude/nursing-home-discharge-next-place-20261225).",
    "workstream": "build",
@@ -43990,6 +43975,34 @@
    },
    "done_utc": "2026-12-25T01:44Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1685",
+   "task": "Verify the corrections to assisted-living-hospital-stay-charges-illinois (commit 0c60254 on branch claude/assisted-living-hospital-stay-charges-20261225).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:assisted-living-hospital-stay-charges-illinois:0c60254",
+   "priority": 1,
+   "evidence": "Correction commit 0c60254 per ops/reviews/assisted-living-hospital-stay-charges-illinois.md.",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T01:44Z",
+   "result": "Reader agent checked 0c60254 on assisted-living-hospital-stay-charges-illinois: 'per State fiscal year' in description and card, the notice-rule wording and the private-pay Supportive Living sentence (146.240(b)(2)) all hold; quotecheck 19/19 plus short term; 5 sources fetched. Corrections verified. Review PR #508 opened (new page, merged order item 3).",
+   "verdicts": [
+    "corrections verified"
+   ],
+   "sources": [
+    "ops/reviews/assisted-living-hospital-stay-charges-illinois.md"
+   ],
+   "deliverable": {
+    "type": "pr",
+    "ref": "508"
+   },
+   "done_utc": "2026-12-25T01:47Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -44000,7 +44013,7 @@
   "picked": "ACQ-1661 done; ACQ-1663 to ACQ-1680 reader tasks done (4 reopened and corrected); ACQ-1651 dropped (taken over); ACQ-1662 waiting_on_data (25 Dec row); ACQ-1667 blocked (one-page and all-numbers rules collide); ACQ-1649, ACQ-1659, ACQ-1660 progress recorded, still ready",
   "why": "Worked: 9 reader-verified review PRs (#498-#506) answering Illinois rule questions, incl. new Medicaid payer page #503; #496 needs no re-cut; 24 Dec scoreboard row; stopped: context-full; resume: next session continues the build order"
  },
- "last_verified_action": "ACQ-1684 done 2026-12-25T01:44Z: Reader agent checked 9892be3: five corrections mostly hold (Medicaid scope of the 30-day rule, licensed-establishment scope of the fee notice, State fiscal yea…",
+ "last_verified_action": "ACQ-1685 done 2026-12-25T01:47Z: Reader agent checked 0c60254 on assisted-living-hospital-stay-charges-illinois: 'per State fiscal year' in description and card, the notice-rule wording and th…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -45088,23 +45101,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSakfuHKZFisxb8Zw6S",
-   "utc": "2026-12-25T01:45Z",
+   "utc": "2026-12-25T01:47Z",
    "since_utc": "2026-12-25T01:18Z",
    "stock_ready_start": 41,
-   "productive_min": 21,
+   "productive_min": 25,
    "deliverables": [
     "verification:ops/reviews/live/private-caregiver-in-assisted-living-illinois.md",
     "pr:507",
     "review_packet:ops/reviews/assisted-living-hospital-stay-charges-illinois.md",
-    "verification:ops/reviews/assisted-living-hospital-stay-charges-illinois.md"
+    "verification:ops/reviews/assisted-living-hospital-stay-charges-illinois.md",
+    "pr:508"
    ],
    "time_s": {
-    "tasks": 1642
+    "tasks": 1772
    },
-   "mark_utc": "2026-12-25T01:45:22Z",
+   "mark_utc": "2026-12-25T01:47:32Z",
    "current": {
-    "what": "ACQ-1685",
-    "since_utc": "2026-12-25T01:44Z"
+    "what": "ACQ-1686",
+    "since_utc": "2026-12-25T01:47Z"
    }
   },
   "monitor": {
@@ -56861,9 +56875,10 @@
      504,
      505,
      506,
-     507
+     507,
+     508
     ],
-    "owner_open": 13,
+    "owner_open": 14,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T18:58Z",
     "last_plan_result": "Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry for licensed agencies: +1 build. Other non-local queries (advance directive, POA, Medicare and assisted living, look-back penalty, dental, …",

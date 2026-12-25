@@ -130,3 +130,30 @@ Checked commit 9892be3 on claude/assisted-living-hospital-stay-charges-20261225 
 Reopened: "per fiscal year" in the meta/og/JSON-LD description and in the related-guide blurb on three pages must read "per State fiscal year" (146.225(f)). The new 146.225(b) paragraph must also say plainly that neither the Part 295 notice rule nor 146.225(b) covers a Supportive Living resident who pays privately, whose charges are set by the contract's "Arrangements for payment" (146.240(b)(2)).
 Reader: agent in cse_014eaiSakfuHKZFisxb8Zw6S
 Corrections applied: 0c60254, 2026-12-25, cse_014eaiSakfuHKZFisxb8Zw6S (both reopened points)
+
+## Reader check 2026-12-25
+
+Checked commit 0c60254 on claude/assisted-living-hospital-stay-charges-20261225 in a fresh clone at /tmp/reader-assisted-living-hospital-stay-charges-illinois. No repository file was changed.
+- Checker: 19 quotations, 19 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 1 short term ("Arrangements for payment", found), 5 cited pages, 0 unreadable. I read the whole output.
+- I fetched 89 IAC 146.225, 146.240, 146.255, 77 IAC 295.2030 and 210 ILCS 9/80 myself today. All five returned HTTP 200.
+- Links: the commit adds no new link targets. The related-guide links in the changed lines resolve on origin/main. The one exception is the link to this page, which is new on this branch.
+- Leftovers: no "per fiscal year" or "30 days a year" remains for this guide in build-guides.py or _dist.
+
+- **Meta, og and JSON-LD description**: "In Supportive Living, Medicaid pays up to 30 days per State fiscal year."
+  - Source: 89 IAC 146.225 "Reimbursement for Medicaid Residents" (f): "Payment shall be made by the Department for up to 30 days per State fiscal year during a Medicaid resident's temporary absence from the SLP".
+  - Same scope: payer (Medicaid), setting (Supportive Living) and year (State fiscal year) are all named.
+- **Related-guide blurb**: "What the contract must say about days away, and the Medicaid 30 days per State fiscal year in Supportive Living."
+  - It appears on assisted-living-move-in-specials-illinois, illinois-nursing-home-bed-hold-hospitalization and the /guides/ index card.
+  - Source: 146.225(f), as above.
+  - Same scope.
+- **Section "If the care your parent needs changes after the hospital"**: "That 30-day notice rule is in Part 295 and covers licensed assisted living and shared housing."
+  - Source: 77 IAC Part 295, "Assisted Living and Shared Housing Establishment Code", 295.2030 "Establishment Contracts" (b)(4).
+  - Same scope. The word "notice" now separates this rule from the 146.225(f) absence rule.
+- **Same section**: "Neither rule covers a Supportive Living resident who pays privately: every Supportive Living resident contract must include "Arrangements for payment", and for a resident who pays privately that is where the charges are set."
+  - Source: 89 IAC 146.240 "Resident Contract" (b): "The resident contract shall include, but not be limited to, the following: ... 2) Arrangements for payment;". This applies to every SLF resident.
+  - The "neither rule" part rests on two scopes. Part 295 covers licensed establishments only. 146.225 is headed "Reimbursement for Medicaid Residents".
+  - Same scope. The quotation is FOUND. The private-pay gap is now stated plainly in the same sentence and tied to a requirement that covers every resident.
+- **Recommended additions** from the review (146.255(b) notice and appeal; 295.2030(a)(16)) are still not applied. They remain open for a later session and do not bar publish-ready.
+
+Corrections verified
+Reader: agent in cse_014eaiSakfuHKZFisxb8Zw6S
