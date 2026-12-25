@@ -561,21 +561,6 @@
    "found_utc": "2026-12-25T00:40Z",
    "blocked_by": "the sheet's own rules collide: test_who_to_call_pdf.py requires every number on the guide page to be on the sheet, and the sheet must stay one page; the plain row (each number with the area the State gives it for, plus the center's warning) needs about 230 characters, and three attempts above about 180 characters pushed the sheet to two pages or split a number across lines",
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
-  },
-  {
-   "id": "ACQ-1741",
-   "task": "Fix PR #504 so tools/test_discharge_questions_pdf.py passes: it moves illinois-nursing-home-bed-hold-hospitalization to reviewed 2026-12-25, while tools/discharge_questions_sheet.mjs (key B) still prints 16 December 2026 and the hospital discharge questions PDF carries that date. Re-pin the sheet date with a dated comment and rebuild the PDF the way its earlier commits did, or keep the guide reviewed date and add figures_except instead, whichever the sheet rule allows; then the suites again.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "fix-pr:504",
-   "priority": 1,
-   "evidence": "package dry run 25 Dec 13:20Z: test_discharge_questions_pdf FAIL reviewed date matches the guide: illinois-nursing-home-bed-hold-hospitalization; passes on main and on #508, #499, #512",
-   "expected_tour_acquisition_value": "lets #504 (hearing within 10 days after a discharge) into the next package",
-   "executor": "worker (research and preparation only)",
-   "done_when": "#504 passes every suite",
-   "status": "ready",
-   "found_utc": "2026-12-25T13:24Z"
   }
  ],
  "completed": [
@@ -45422,6 +45407,28 @@
    },
    "done_utc": "2026-12-25T13:17Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1741",
+   "task": "Fix PR #504 so tools/test_discharge_questions_pdf.py passes: it moves illinois-nursing-home-bed-hold-hospitalization to reviewed 2026-12-25, while tools/discharge_questions_sheet.mjs (key B) still prints 16 December 2026 and the hospital discharge questions PDF carries that date. Re-pin the sheet date with a dated comment and rebuild the PDF the way its earlier commits did, or keep the guide reviewed date and add figures_except instead, whichever the sheet rule allows; then the suites again.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "fix-pr:504",
+   "priority": 1,
+   "evidence": "package dry run 25 Dec 13:20Z: test_discharge_questions_pdf FAIL reviewed date matches the guide: illinois-nursing-home-bed-hold-hospitalization; passes on main and on #508, #499, #512",
+   "expected_tour_acquisition_value": "lets #504 (hearing within 10 days after a discharge) into the next package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "#504 passes every suite",
+   "status": "done",
+   "found_utc": "2026-12-25T13:24Z",
+   "result": "PR #528 (branch claude/fix-504-sheet-date-20261225 = #504 + one commit): tools/discharge_questions_sheet.mjs key B prints 25 December 2026 for the bed-hold guide as #504 sets it, and the PDF is regenerated with the sheet script (as 5656cbd did). test_discharge_questions_pdf 0 failures; test.js 838/838; check-guides 11595/0. The package carries #528 in place of #504.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "528"
+   },
+   "done_utc": "2026-12-25T13:24Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -45432,7 +45439,7 @@
   "picked": "ACQ-1711 done; ACQ-1712 done; ACQ-1713 done; ACQ-1714 done (reopened, corrected); ACQ-1715 done; ACQ-1716 done (reopened, corrected); ACQ-1717 done (corrected); ACQ-1718 done; ACQ-1719 done; ACQ-1649 done; ACQ-1660 done; ACQ-1659 ready (progress noted)",
   "why": "Worked: #495 confirmed live; ten flagged quotations stand at their sources; 3 Illinois rule answers as reader-verified PRs #519-#521; stopped: context-full; resume: package cut 14:00Z"
  },
- "last_verified_action": "ACQ-1740 done 2026-12-25T13:17Z: Independent reader (agent in this session) checked d4289e6 (PR #527): both corrections hold (quotation punctuation, footnote date) and the 24-hour addition mat…",
+ "last_verified_action": "ACQ-1741 done 2026-12-25T13:24Z: PR #528 (branch claude/fix-504-sheet-date-20261225 = #504 + one commit): tools/discharge_questions_sheet.mjs key B prints 25 December 2026 for the bed-hold gui…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -46524,10 +46531,10 @@
    "since_utc": "2026-12-25T12:36Z",
    "stock_ready_start": 41,
    "time_s": {
-    "tasks": 2442,
+    "tasks": 2892,
     "planning": 38
    },
-   "mark_utc": "2026-12-25T13:17:20Z",
+   "mark_utc": "2026-12-25T13:24:50Z",
    "deliverables": [
     "review_packet:ops/reviews/does-medicare-pay-for-senior-care-pr522.md",
     "review_packet:ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md",
@@ -46551,9 +46558,10 @@
     "correction:d4289e6",
     "verification:4347e86",
     "verification:9c5af4a",
-    "verification:d4289e6"
+    "verification:d4289e6",
+    "pr:528"
    ],
-   "productive_min": 10
+   "productive_min": 11
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
@@ -58213,9 +58221,10 @@
      523,
      525,
      526,
-     527
+     527,
+     528
     ],
-    "owner_open": 6,
+    "owner_open": 7,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T19:44Z",
     "last_plan_result": "24 Dec 19:5xZ: live sitemap 147 URLs all 200; 166 internal links/assets all 200 (sourcing/ outside the sitemap by design, as found 23 Dec); main dff9dff (package #480 merged 15:17Z): test.js 838/838, check-guides.js 11436/0, check-mobile-nav pass. No defect on a page visitors reach: clean crawl is …",
