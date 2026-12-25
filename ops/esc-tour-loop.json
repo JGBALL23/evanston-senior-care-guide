@@ -620,6 +620,36 @@
    "done_when": "the sentence is checked against 295.2010 as it reads today; corrected and reader-verified, or 'holds' with the source sentence",
    "status": "ready",
    "found_utc": "2026-12-25T00:00Z"
+  },
+  {
+   "id": "ACQ-1654",
+   "workstream": "build",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (independent reader agent)",
+   "task": "Review illinois-nursing-home-discharge-hearing-timeline under the review rules",
+   "lane": "build",
+   "key": "review:illinois-nursing-home-discharge-hearing-timeline",
+   "evidence": "drafts 9c8a550 (build commit, ACQ-1649)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "done_when": "packet at ops/reviews/illinois-nursing-home-discharge-hearing-timeline.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-25T00:10Z"
+  },
+  {
+   "id": "ACQ-1655",
+   "workstream": "build",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (independent reader agent)",
+   "task": "Verify the corrections to parent-wants-to-leave-assisted-living-illinois (commit 6c5b447 on claude/accuracy-20261225)",
+   "lane": "technical",
+   "key": "verify-live:parent-wants-to-leave-assisted-living-illinois:6c5b447",
+   "evidence": "claude/accuracy-20261225 6c5b447 (ACQ-1653)",
+   "expected_tour_acquisition_value": "accuracy of a live page before its correction enters the package",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-25T00:10Z"
   }
  ],
  "completed": [
@@ -44262,9 +44292,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScrJYie3ruGcqUqrth",
-   "utc": "2026-12-25T00:01Z",
+   "utc": "2026-12-25T00:10Z",
    "since_utc": "2026-12-25T00:01Z",
-   "stock_ready_start": 41
+   "stock_ready_start": 41,
+   "current": {
+    "what": "ACQ-1654",
+    "since_utc": "2026-12-25T00:10Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
