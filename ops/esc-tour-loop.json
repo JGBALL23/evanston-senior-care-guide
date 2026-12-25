@@ -640,6 +640,21 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-25T03:29Z"
+  },
+  {
+   "id": "ACQ-1706",
+   "task": "Verify the sentences commit 0f6ef8d on claude/relocate-within-20261225 (PR #518) added to illinois-memory-care-assisted-living",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:illinois-memory-care-assisted-living:0f6ef8d",
+   "priority": 1,
+   "evidence": "PR #518, commit 0f6ef8d (build order row 24, ACQ-1649)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-25T03:30Z"
   }
  ],
  "completed": [
@@ -45626,7 +45641,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdxpF23jggkXHpVbQb",
-   "utc": "2026-12-25T03:29Z",
+   "utc": "2026-12-25T03:30Z",
    "since_utc": "2026-12-25T03:16Z",
    "stock_ready_start": 41,
    "time_s": {
@@ -45638,8 +45653,8 @@
     "verification:ops/reviews/live/check-illinois-inspection-records.md; PR #516"
    ],
    "current": {
-    "what": "ACQ-1705",
-    "since_utc": "2026-12-25T03:29Z"
+    "what": "ACQ-1706",
+    "since_utc": "2026-12-25T03:30Z"
    }
   },
   "monitor": {
@@ -57346,9 +57361,10 @@
      514,
      515,
      516,
-     517
+     517,
+     518
     ],
-    "owner_open": 23,
+    "owner_open": 24,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T18:58Z",
     "last_plan_result": "Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry for licensed agencies: +1 build. Other non-local queries (advance directive, POA, Medicare and assisted living, look-back penalty, dental, …",
