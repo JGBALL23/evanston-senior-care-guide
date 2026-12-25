@@ -47352,17 +47352,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdindUWXQ3LzjxsLSA",
-   "utc": "2026-12-25T22:28Z",
+   "utc": "2026-12-25T22:30Z",
    "since_utc": "2026-12-25T22:27Z",
    "stock_ready_start": 50,
-   "current": {
-    "what": "ACQ-1775",
-    "since_utc": "2026-12-25T22:27Z"
-   },
    "time_s": {
-    "tasks": 60
+    "tasks": 60,
+    "planning": 144
    },
-   "mark_utc": "2026-12-25T22:28:00Z"
+   "mark_utc": "2026-12-25T22:30:24Z",
+   "productive_min": 0
   },
   "monitor": {
    "last_utc": "2026-12-25T19:43Z"
@@ -59741,9 +59739,9 @@
     "evidence": "cloud.json metrics (per_tag) and scoreboard; state.json actions (the operator's posting plan and cap); opportunity_map channel_yield.",
     "output": "The final post text for the operator's next slot in that channel (step 8b), a similar venue added to the map with its own evidence, or the verdict that the channel is at its cap. Deliverable type post_text or map_item.",
     "why": "Local posts are the only channel with measured visitors so far.",
-    "last_checked_utc": "2026-12-23T22:43Z",
-    "next_check_utc": "2026-12-25T22:43Z",
-    "last_result": "23 Dec 22:5xZ: outcomes 17-23 Dec: 20 qualified visitors where separated (fb 0, referral 1, search 1), 0 tour-form views, 0 inquiries; 5 of 7 days not separated (19-23 Dec null; raw referrers fb 3 on 20 Dec, 4 click ids on 21 Dec from hol-wil-1221). Live /t/ beacons answer 200 (curl 22:5xZ), so the…",
+    "last_checked_utc": "2026-12-25T22:30Z",
+    "next_check_utc": "2026-12-27T22:30Z",
+    "last_result": "25 Dec 22:4xZ: outcomes 19-25 Dec: 8 qualified visitors where separated (fb 0, referral 0, search 2, other 6), 0 tour-form views, 0 assessment starts, 0 inquiries; 6 of 7 days not separated yet (raw referrers 19-21 Dec: fb 7, search 74 page requests, not visitors). No channel produced a tour-form v…",
     "last_added": 0
    },
    {
@@ -59869,6 +59867,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-25T22:30Z channel-yield +0: 25 Dec 22:4xZ: outcomes 19-25 Dec: 8 qualified visitors where separated (fb 0, referral 0, search 2, other 6), 0 tour-form views, 0 assessment starts, 0 inquir…",
    "2026-12-25T17:58Z search-console +0: 25 Dec 18:0xZ: this launch's payload carries the Search Console read of 23 Dec (period 23 Nov-20 Dec); the newest read on file is 24 Dec 23:36Z and the 17:28Z …",
    "2026-12-25T17:31Z operator-next +0: 25 Dec 17:3xZ: NEXT.md UPDATE written. 24 Dec block shipped (8 sends, 1 bounce; cg01/cg02 rolled to 28 Dec). Defect found and fixed: 7 post rows sat minutes in…",
    "2026-12-25T17:29Z demand-questions +0: 25 Dec 17:5xZ: three public-question searches in family wording (an Illinois mother's first steps toward assisted living after the holidays; memory care waitli…",
@@ -59927,8 +59926,7 @@
    "2026-12-21T01:44Z live-accuracy +0: main d8b03b6 vs 544adc8: 36 guides changed (#442 package). quotecheck on all 36: 27 all FOUND. 9 with NOT FOUND, every one explained by fetching, none by a sou…",
    "2026-12-21T01:12Z publish-ready +0: Qualifying pages: parent-home-alone-winter-heat-illinois is in open PR #446 (clean, ported from drafts 4303290 = drafts head, unchanged since); idph-list stays…",
    "2026-12-21T01:12Z draft-review +0: drafts 4303290 vs main d8b03b6 (slugs in build-guides.py): two guides not on main. parent-home-alone-winter-heat-illinois has packet (ACQ-1467), corrections ve…",
-   "2026-12-21T01:12Z draft-review +0: x",
-   "2026-12-20T18:42Z search-console +0: 20 Dec 18:4xZ: newest Search Console read is still 19 Dec (supervising session, 20 Nov-17 Dec), already placed on the decision-search map by ACQ-1403. The read…"
+   "2026-12-21T01:12Z draft-review +0: x"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
