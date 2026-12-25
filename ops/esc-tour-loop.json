@@ -561,6 +561,21 @@
    "found_utc": "2026-12-25T00:40Z",
    "blocked_by": "the sheet's own rules collide: test_who_to_call_pdf.py requires every number on the guide page to be on the sheet, and the sheet must stay one page; the plain row (each number with the area the State gives it for, plus the center's warning) needs about 230 characters, and three attempts above about 180 characters pushed the sheet to two pages or split a number across lines",
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
+  },
+  {
+   "id": "ACQ-1754",
+   "task": "Verify the addition to illinois-nursing-home-resident-rights (belongings, commit ea8f476)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-resident-rights:ea8f476",
+   "priority": 1,
+   "evidence": "commit ea8f476 on claude/nh-belongings-20261225",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-25T14:02Z"
   }
  ],
  "completed": [
@@ -46807,7 +46822,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScDH5y768xSb8jMbkq",
-   "utc": "2026-12-25T14:01Z",
+   "utc": "2026-12-25T14:02Z",
    "since_utc": "2026-12-25T12:36Z",
    "stock_ready_start": 41,
    "time_s": {
@@ -46854,7 +46869,11 @@
     "verification:c0e5775",
     "publish_pr:532"
    ],
-   "productive_min": 17
+   "productive_min": 17,
+   "current": {
+    "what": "ACQ-1754",
+    "since_utc": "2026-12-25T14:02Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
@@ -58553,9 +58572,10 @@
      528,
      529,
      530,
-     531
+     531,
+     533
     ],
-    "owner_open": 10,
+    "owner_open": 11,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T19:44Z",
     "last_plan_result": "24 Dec 19:5xZ: live sitemap 147 URLs all 200; 166 internal links/assets all 200 (sourcing/ outside the sitemap by design, as found 23 Dec); main dff9dff (package #480 merged 15:17Z): test.js 838/838, check-guides.js 11436/0, check-mobile-nav pass. No defect on a page visitors reach: clean crawl is …",
