@@ -127,7 +127,7 @@
    "approach": "Emails that ask an organisation to check one line about its own service on our page",
    "status": "running",
    "hypothesis": "A question about them, small enough to answer, starts a conversation with an office families call first.",
-   "tried": "41 such emails by 17 Dec 2026. 20 Dec: the reopen condition fired twice; every organisation those pages name already written to, screened or closed. 22 Dec (cse_014eaiSdrLJpFidyULufmuAQ): the five town pages of #458/#460 (Niles, Park Ridge, Des Plaines, Highland Park, Lake Forest) cite 15 outside domains; 12 already written to or screened; 3 new: West Deerfield Township drafted (em-1228v01, 28 Dec, send only when the page is live), Shields Township no route (form demanding a telephone number), Des Plaines Human Services walled (403).",
+   "tried": "41 such emails by 17 Dec 2026. 20 Dec: the reopen condition fired twice; every organisation those pages name already written to, screened or closed. 22 Dec (cse_014eaiSdrLJpFidyULufmuAQ): the five town pages of #458/#460 (Niles, Park Ridge, Des Plaines, Highland Park, Lake Forest) cite 15 outside domains; 12 already written to or screened; 3 new: West Deerfield Township drafted (em-1228v01, 28 Dec, send only when the page is live), Shields Township no route (form demanding a telephone number), Des Plaines Human Services walled (403). 25 Dec 2026 (cse_014eaiScDH5y768xSb8jMbkq, ACQ-1630 page 2): PR #523 adds to the live Medicaid long-term care guide who helps with a nursing home Medicaid application in Cook County (Legal Aid Chicago; the ISBA Illinois Lawyer Finder referral line), each line read on its own page that day and reader-checked; AgeOptions and CARPLS were not named (bot-verification walls). New organisations named: Legal Aid Chicago (its long-term care ombudsman role already named on another guide) and the ISBA: each one's check is due after #523 is live. NEXT PAGE of the series: caregiver gatherings near Evanston (ranked 3), held by supply: cje.net answers 406 to the citation script and its event page prints no mailbox. SERIES STOP RULE: two pages live for 28 days that bring neither search clicks nor an answer to their checks.",
    "result": "Counted again 24 Dec 2026 (python3 -I ops/operator/verify_funnel.py): 18 of 39 delivered first checks answered by a person (46 in 100), 4 of 6 checks before a new listing, against 7 of 183 offers (4 in 100) and 8 of 129 open questions (6 in 100). 11 of the 18 answers added to a page or corrected it. FACT: two public pages list the guide; 11 visits from other sites in 28 days. Search Console's links report displayed no outside link on 24 Dec; that report is incomplete, so this is not a count of links (the owner, 24 Dec).",
    "why": "It works as a way to be answered and as a way to make a page right; by itself it has not yet brought a family. Running again on the owner's word of 24 Dec 2026: 'Identify additional organizations whose information genuinely benefits our readers. Never manufacture a verification request or imply an endorsement.' The supply is grown by lines that help a reader (ops/strategy/lessons/2026-12-24-verification-led-acquisition.md, sections 3 and 5), not waited for.",
    "unknown": "How many local services the town pages can name for their readers' sake (the first batch counts it). Whether a check by contact form is answered like one by email (test X18). How often an answer becomes a listing or a link when the next step fits what the organisation keeps (test X16).",
@@ -135,11 +135,11 @@
    "unexplored": "From answer to placement (entry ANSWER-TO-PLACEMENT).",
    "sources": "ops/strategy/lessons/2026-12-24-verification-led-acquisition.md; ops/operator/verify_funnel.py; ops/GROWTH-LOOP.md assumptions 7 and 9; planner/projects PJ12; ops/research/placement_watch.py",
    "first_utc": "2026-12-18T00:00Z",
-   "updated_utc": "2026-12-24T22:18Z",
-   "updated_by": "cse_014eaiSf3scpLm3ecZUYqzhj",
+   "updated_utc": "2026-12-25T12:57Z",
+   "updated_by": "cse_014eaiScDH5y768xSb8jMbkq",
    "volume": {
     "attempt": "One first email asking an organisation to check one line about its own service on a live page (one operator slot; the worker drafts it).",
-    "now": "24 Dec 2026 22:4xZ, worker cse_014eaiSf3scpLm3ecZUYqzhj (ACQ-1628), the never-asked pool of 8: every line re-read on the organisation's own page holds; 2 checks prepared as form items for 28 Dec (fm-1228v01 Park Ridge Park District, CAPTCHA; fm-1228v02 Housing Authority of Cook County); 6 give no check: no role mailbox or form (Alzheimer's Association Illinois chapter, Village of Deerfield, Village of Wilmette), walled (Des Plaines), form demands a telephone number (Shields Township), already asked and answered on 9 Dec under its mail domain wilpark.org (Wilmette Park District). So the pool gave 2 checks of 8. EARLIER THE SAME DAY: 24 Dec 2026 21:3xZ, worker cse_014eaiSdb6mpuDDZDZ14QRof, pool (3), the two Evanston hospitals: no live page names either. Their own pages, read today, carry reader-useful lines: Endeavor Health's patient rights page gives Evanston Hospital's Patient Experience line and the right to post-discharge instructions with names and contacts; Saint Francis Hospital (Prime Healthcare) gives its Case Management Department number, the right to be involved in the discharge plan and a grievance route with a written answer in seven business days. Neither can take a check now: Endeavor had one request by its form on 22 Dec under DIRECTORIES (read 5 Jan; no second request before it), and Saint Francis prints no role mailbox (growth.json orgs: DROP, no general address). Pool (2) reread against main: caregiver support, respite (emergency respite included), meals, care coordination and transport already name the Evanston services. Batch result: 0 checks.",
+    "now": "25 Dec 2026, worker cse_014eaiScDH5y768xSb8jMbkq: #523 names 2 organisations for checks after it is live (Legal Aid Chicago, ISBA Lawyer Finder).",
     "result": "19 of 41 answered (about 4 in 10); 2 public pages list the guide; about 10 visits from other sites in all.",
     "ceiling": {
      "what": "The number of local services our pages name for their readers' sake. Pool (1): organisations newly named on a town page or a page by need. Pool (2): of the 165 unanswered single-email organisations, those whose own service a town page comes to name (9 on 24 Dec). Pool (3): the helpers at the moment of choosing that print no role mailbox, reached by their contact form.",
@@ -150,18 +150,8 @@
     "scale_when": "At least 1 in 10 answers becomes a public listing or link, or a check brings a correction on a page that ranks for a local decision search.",
     "stop_when": "The next 20 answers bring no listing or link and no page of theirs changes.",
     "risks": "An organisation asked twice; a line about its service that is wrong on our page when it reads it.",
-    "updated_utc": "2026-12-24T22:18Z",
+    "updated_utc": "2026-12-25T12:57Z",
     "changes": [
-     {
-      "utc": "2026-12-24T17:27Z",
-      "by": "cse_014eaiSaX5778zpeDRK667vo",
-      "keys": [
-       "ceiling",
-       "next_step",
-       "now",
-       "who"
-      ]
-     },
      {
       "utc": "2026-12-24T20:07Z",
       "by": "supervising session",
@@ -215,6 +205,13 @@
      {
       "utc": "2026-12-24T22:18Z",
       "by": "cse_014eaiSf3scpLm3ecZUYqzhj",
+      "keys": [
+       "now"
+      ]
+     },
+     {
+      "utc": "2026-12-25T12:57Z",
+      "by": "cse_014eaiScDH5y768xSb8jMbkq",
       "keys": [
        "now"
       ]
@@ -1529,6 +1526,57 @@
    "updated_by": "cse_014eaiSbxmxWMLXFaE9SWfQM",
    "first_utc": "2026-12-25T00:16Z",
    "running_since_utc": "2026-12-25T00:16Z"
+  },
+  {
+   "id": "PAYER-PAGES",
+   "approach": "One page per payer question (Medicare and assisted living; Medicare and a nursing home; Medicaid and assisted living in Illinois), the answer in the title and the first forty words",
+   "status": "running",
+   "hypothesis": "HYPOTHESIS (ops/research/illinois-search-clusters-2026-12-24.md): the single Medicare page fought a national head held by large publishers and reached Illinois at word 1,700; narrow Illinois pages are where this site's clicks come from.",
+   "tried": "25 Dec 2026: #503 (new 'Does Medicaid pay for assisted living in Illinois?', reader verified); #522 (the live Medicare page cut to assisted living, keeping its address; its skilled-stay half moved to the new does-medicare-pay-for-nursing-home-care; both pages reviewed by independent readers; 12 corrections and 12 additions applied, many of them defects in the text live since October, among them 'six conditions' where Medicare.gov lists seven and 'weeks instead of days' against a 2-day notice).",
+   "result": "Baseline FACT (Search Console, 20 Nov to 17 Dec 2026): does-medicare-pay-for-senior-care 969 impressions, 0 clicks, position 45.7; thirteen assisted-living wordings 548 impressions, 0 clicks; two nursing-home queries 49 impressions. Nothing measured yet: the pages are not live.",
+   "why": "The largest block of impressions the site has, and the only cluster with no click.",
+   "unknown": "Whether the split moves the live page's position up or down; whether the new pages are indexed within 28 days.",
+   "reopen_when": "Running.",
+   "unexplored": "The Illinois wording of the Medicare question as its own page: not built, its section stays on the live page.",
+   "sources": "ACQ-1659; PR #503, #522; ops/reviews/does-medicare-pay-for-*-pr522.md",
+   "volume": {
+    "attempt": "One payer page (new or cut) with its baseline written in its pull request.",
+    "now": "3 pages in review (#503, #522 two pages), 25 Dec 2026.",
+    "result": "none yet (not live)",
+    "ceiling": {
+     "what": "merge of #503 and #522 (daily package)",
+     "held_by": "operator"
+    },
+    "ten_times": "Ten payer questions with impressions (Search Console queries for VA, long-term care insurance, life insurance, reverse mortgage on care): each is an existing guide; the multiplier is in ranking, not in more pages.",
+    "next_step": "Read clicks and position of the three payer pages 28 days after merge (a Search Console read dated after the merge + 28 days)",
+    "who": "worker",
+    "scale_when": "The split pages together have more clicks and a better position at 28 days than the one page had.",
+    "stop_when": "The split pages stand lower at 56 days than the one page did: reverse the split.",
+    "risks": "The split may cost the live page its present positions for the cover/pay wordings.",
+    "updated_utc": "2026-12-25T12:57Z",
+    "changes": [
+     {
+      "utc": "2026-12-25T12:57Z",
+      "by": "cse_014eaiScDH5y768xSb8jMbkq",
+      "keys": [
+       "attempt",
+       "ceiling",
+       "next_step",
+       "now",
+       "result",
+       "risks",
+       "scale_when",
+       "stop_when",
+       "ten_times",
+       "who"
+      ]
+     }
+    ]
+   },
+   "updated_utc": "2026-12-25T12:57Z",
+   "updated_by": "cse_014eaiScDH5y768xSb8jMbkq",
+   "first_utc": "2026-12-25T12:57Z",
+   "running_since_utc": "2026-12-25T12:57Z"
   }
  ]
 }
