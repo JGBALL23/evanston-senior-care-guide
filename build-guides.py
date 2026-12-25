@@ -172,6 +172,15 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # Ported from drafts with illinois-medicaid-immigrant-parent-care (ESCG worker ACQ-1777, 25 Dec 2026).
+    "hfs_noncitizen_changes": ('Illinois HFS \u2014 Medicaid Changes (If You do NOT have United States Citizenship)',
+                               'https://hfs.illinois.gov/medicalclients/medicaidguide/changes.html'),
+    "hfs_immigrant_benefits": ('Illinois HFS \u2014 Health Benefits for Immigrants',
+                               'https://hfs.illinois.gov/medicalclients/healthbenefitsforimmigrants.html'),
+    "hfs_hbis": ('Illinois HFS \u2014 Health Benefits for Immigrant Seniors',
+                 'https://hfs.illinois.gov/medicalclients/healthbenefitsforimmigrants/healthbenefitsforimmigrantseniors.html'),
+    "hfs_hbis_faq": ('Illinois HFS \u2014 Health Benefits for Immigrant Adults and Seniors: Frequently Asked Questions',
+                     'https://hfs.illinois.gov/medicalclients/healthbenefitsforimmigrants/healthbenefitsforimmigrantseniors/hbiafaq.html'),
     # Ported from drafts with leave-nursing-home-go-home-medicaid-illinois (ESCG worker ACQ-1777, 25 Dec 2026).
     "hfs_mfp_home": ('Illinois HFS \u2014 Pathways to Community Living (Money Follows the Person)',
                      'https://hfs.illinois.gov/medicalprograms/mfp.html'),
@@ -33795,6 +33804,112 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "illinois-medicaid-immigrant-parent-care",
+        "reviewed": "2026-12-25",
+        "title": "Can Illinois Medicaid Pay for an Immigrant Parent's Care in 2026?",
+        "h1": "My parent is not a U.S. citizen. Can Illinois Medicaid still pay for their care?",
+        "desc": ("Who HFS says stays eligible for federally funded Medicaid from 1 October "
+                 "2026, who does not, Emergency Medicaid, and the paused program for "
+                 "immigrant seniors."),
+        "intent": "illinois medicaid immigrant parent noncitizen green card refugee nursing home hbis october 2026",
+        "bridge": ("Whether Medicaid can pay is a different question from what level of "
+                   "care your parent needs now."),
+        "answer": ("<strong>It depends on your parent&rsquo;s immigration status, and the "
+                   "rules changed on 1 October 2026.</strong> HFS says a new federal law, HR "
+                   "1, means some noncitizens, including refugees, asylees, humanitarian "
+                   "parolees and survivors of domestic violence or human trafficking, no "
+                   "longer qualify for federally funded Medicaid, though they may still "
+                   "receive Emergency Medicaid, which pays only for care during a serious "
+                   "medical emergency. It names the groups that remain eligible, "
+                   "among them naturalized citizens, lawful permanent residents who have met "
+                   "or are exempt from the five-year eligibility bar, certain Cuban and "
+                   "Haitian entrants, COFA migrants, and people enrolled in a state-funded "
+                   "program such as Health Benefits for Immigrant Seniors (HBIS). HFS says "
+                   "enrollment in HBIS has been paused, and its HBIS questions page says "
+                   "long-term care, including nursing facility care, is not covered."),
+        "sources": srcs("hfs_noncitizen_changes", "hfs_immigrant_benefits", "hfs_hbis", "hfs_hbis_faq"),
+        "body": [
+            ("What changed on 1 October 2026", [
+                "<p>HFS says: &ldquo;A new federal law, HR 1, makes significant changes "
+                "to Medicaid eligibility for many noncitizens.&rdquo; and &ldquo;These "
+                "changes are required under federal law and are not changes initiated by "
+                "the State of Illinois.&rdquo; Its page says some noncitizens, including "
+                "but not limited to refugees, asylees, humanitarian parolees, and "
+                "survivors of domestic violence or human trafficking, will no longer "
+                "qualify for federally funded Medicaid, and: &ldquo;Individuals in these "
+                "groups may still receive Emergency Medicaid, but not regular, full-scope "
+                "benefits.&rdquo; The same page says of Emergency Medicaid: &ldquo;This "
+                "program only pays for care during a serious medical emergency. Emergency "
+                "Medicaid does not cover regular doctor visits, prescriptions, or ongoing "
+                "treatment.&rdquo;</p>",
+                "<p>The groups HFS lists as remaining eligible are naturalized citizens; "
+                "lawful permanent residents who have met or are exempt from the "
+                "five-year eligibility bar; certain Cuban and Haitian entrants; COFA "
+                "migrants (from the Marshall Islands, Micronesia or Palau); children under "
+                "19 and pregnant people; and individuals enrolled in a state-funded "
+                "program, including AATV, VTTC and HBIS. HFS&rsquo;s Medicaid changes page "
+                "gives, as an example of a group not subject to the five-year bar, "
+                "refugees, asylees and trafficking survivors who adjust to lawful "
+                "permanent resident status from that status. A parent who has had a green "
+                "card for less than five years and is not exempt from the bar is not on "
+                "that list.</p>",
+            ]),
+            ("Health Benefits for Immigrant Seniors (HBIS)", [
+                "<p>HFS says the State of Illinois &ldquo;in 2020 committed to providing "
+                "medical coverage to seniors regardless of their immigration status&rdquo;, "
+                "and that the HBIS program continues to operate and provide coverage for "
+                "enrollees aged 65 and over. But: &ldquo;Enrollment into the HBIS program "
+                "has been paused. Do not submit new applications.&rdquo; HFS says people "
+                "enrolled in a state-funded program like HBIS are not affected by the HR 1 "
+                "federal changes.</p>",
+                "<p>HFS lists the requirements that those now covered met: 65 or older, an "
+                "Illinois resident, an undocumented immigrant (including individuals in a "
+                "Temporary Protected Status), income at or below the 2022 limits it "
+                "gives, and assets below $17,500. HBIS enrollees go through a yearly "
+                "redetermination, as Medicaid customers do. On long-term care, HFS&rsquo;s "
+                "HBIS questions page says: &ldquo;Long term care services, including "
+                "nursing facility and home and community-based waiver services, are not "
+                "covered.&rdquo; For an enrollee in a managed care organization, it says "
+                "medically necessary post-acute rehabilitation is covered in a nursing "
+                "facility for no more than 90 days per episode, with prior authorization "
+                "from the plan; for an enrollee in fee-for-service, it says post-acute "
+                "rehabilitation is covered only in an acute or rehabilitation hospital "
+                "setting.</p>",
+            ]),
+            ("What to do now", [
+                "<p>HFS urges customers to update their contact information and "
+                "immigration status on file with the state right away, through "
+                "&ldquo;Manage My Case&rdquo; at abe.illinois.gov, and to watch their mail: "
+                "it says it mailed notices to noncitizen customers in July and August 2026 "
+                "and planned another for September 2026. The August notice, as HFS&rsquo;s "
+                "Health Benefits for Immigrants page reproduces it, says: &ldquo;If you "
+                "have questions about this letter, please call the All Kids Unit "
+                "toll-free at 1-877-805-5312 (TTY: 1-877-204-1012).&rdquo; Among the ways "
+                "to send updated immigration documents, it lists the ABE Customer Call "
+                'Center, <a href="tel:+18008436154">1-800-843-6154</a>.</p>',
+                "<p>For questions about whether using a program could affect a current or "
+                "future request to change immigration status (public charge), the HBIS "
+                "page points to Protecting Immigrant Families Illinois "
+                "(pifillinois@legalcouncil.org) and the Immigrant Family Resource Program, "
+                '<a href="tel:+18554377669">1-855-437-7669</a>.</p>',
+                "<p>This guide reports what HFS publishes. It is not legal or immigration "
+                "advice, and it does not say whether your parent qualifies.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>For how Illinois Medicaid pays for a nursing home once a parent is "
+                "eligible, see "
+                '<a href="/guides/illinois-medicaid-long-term-care/">Illinois Medicaid '
+                "for long-term care</a>; for the yearly paperwork, "
+                '<a href="/guides/illinois-medicaid-redetermination-renewal/">Medicaid '
+                "renewal in Illinois</a>.</p>",
+                "<p>Whatever pays, the free "
+                '<a href="/">six-question assessment</a> on this site can help you think '
+                "through what level of care fits your parent now. It asks for no name, no "
+                "email and no phone number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -34175,6 +34290,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # illinois-medicaid-immigrant-parent-care (ported 25 Dec 2026, ESCG worker ACQ-1777).
+    "illinois-medicaid-immigrant-parent-care": [
+        "illinois-medicaid-long-term-care",
+        "illinois-medicaid-redetermination-renewal",
+        "illinois-medicaid-denied-appeal"],
     # leave-nursing-home-go-home-medicaid-illinois (ported 25 Dec 2026, ESCG worker ACQ-1777).
     "leave-nursing-home-go-home-medicaid-illinois": [
         "illinois-community-care-program",
@@ -34695,10 +34815,11 @@ RELATED = {
         "elderly-parent-refuses-to-bathe-illinois",
         "home-modifications-stair-lift-ramp-illinois",
         "parent-move-in-with-you-or-assisted-living-illinois"],
+    # 25 Dec 2026 (ESCG worker ACQ-1777): illinois-medicaid-immigrant-parent-care replaces illinois-senior-health-insurance-program here.
     "moving-parent-to-illinois-from-another-state": [
         "tour-assisted-living-holiday-week-evanston",
         "illinois-nursing-home-preadmission-screening",
-        "illinois-senior-health-insurance-program"],
+        "illinois-medicaid-immigrant-parent-care"],
     # (13 Dec 2026, ESCG worker: the holiday-week touring guide above replaces
     # illinois-medicaid-long-term-care, which keeps six inbound links.)
     "medicare-guide-model-dementia-care": [
@@ -34984,9 +35105,10 @@ RELATED = {
         "licensed-assisted-living-evanston-idph-list"],
     # Language help, ported 2026-12-12 (ESCG worker ACQ-880): named from the
     # Medicare authorization and nursing home resident rights guides.
+    # 25 Dec 2026 (ESCG worker ACQ-1777): illinois-medicaid-immigrant-parent-care replaces illinois-nursing-home-resident-rights here.
     "parent-limited-english-interpreter-illinois": [
         "levels-of-senior-care-explained",
-        "illinois-nursing-home-resident-rights",
+        "illinois-medicaid-immigrant-parent-care",
         "assisted-living-quote-checklist-illinois"],
     # Hospice in assisted living guide, 12 Dec 2026 (ESCG worker ACQ-881):
     # named from the Medicare hospice guide and the move-out guide.
@@ -36551,6 +36673,11 @@ CARDS = {
         "On Medicaid in a nursing home and wants to go home?",
         "Pathways to Community Living: who can use it, the 90-day rule, the "
         "transition coordinator and the Cook County Colbert evaluation."),
+    "illinois-medicaid-immigrant-parent-care": (
+        "Paying with Medicaid",
+        "Parent not a U.S. citizen? Medicaid after October 2026",
+        "Who stays eligible for federally funded Medicaid, Emergency Medicaid, "
+        "and the paused Health Benefits for Immigrant Seniors program."),
 }
 
 
