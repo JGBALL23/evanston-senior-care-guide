@@ -46193,10 +46193,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-25T18:42Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Make; the payload's gsc read of 23 Dec is already recorded)",
-  "picked": "ACQ-1771 done, ACQ-1772 done, ACQ-1773 done",
-  "why": "Worked: Northfield town page built, reviewed by two readers, review PR #544; one verify-our-line follow-up stocked for 28 Dec; stopped: context-full; resume: next session continues the stock for 28 Dec"
+  "utc": "2026-12-25T18:49Z",
+  "event": "Make controller: completion of cse_014eaiScNRWCLRvVGwz2obsK",
+  "picked": "none",
+  "why": "Worked: screened last town candidates (all dropped), verify-line recheck (no new route), model lens; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec or a merge"
  },
  "last_verified_action": "ACQ-1771 done 2026-12-25T18:41Z: Built /guides/northfield-who-to-call/ on claude/town-northfield-20261225 (d36b06e, corrected debe75d): North Shore Senior Center, HelpLine, Northfield Township…",
  "last_stop": {
@@ -47285,21 +47285,159 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbypiARwefiSZhGc1h",
-   "utc": "2026-12-25T18:48Z",
-   "since_utc": "2026-12-25T18:43Z",
-   "stock_ready_start": 44,
-   "productive_min": 0,
-   "time_s": {
-    "planning": 202,
-    "lab: nothing found": 117
-   },
-   "mark_utc": "2026-12-25T18:48:19Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbypiARwefiSZhGc1h",
+    "start_utc": "2026-12-25T18:43Z",
+    "end_utc": "2026-12-25T18:49Z",
+    "launch": "completion of cse_014eaiScNRWCLRvVGwz2obsK",
+    "time_by_kind": {
+     "planning": 3,
+     "lab: nothing found": 2,
+     "stock: nothing found": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 31,
+     "chars": 136912,
+     "status_calls": 3,
+     "status_chars": 67748,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 2
+    },
+    "refused_by": {
+     "close: OPERATOR STOCK is short by 166 the": 1,
+     "stock-batch (annex not read)": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 22273
+    },
+    "outcome": "Worked: screened last town candidates (all dropped), verify-line recheck (no new route), model lens; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec or a merge",
+    "done": 0,
+    "changed": 4,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-25T19:59Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 3.8,
+    "budget_used_hours_7d": 22.7,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "class": "searched-nothing",
+    "stop": {
+     "reconsidered": "What holds the business back (constraint kind demand, 28 days to 25 Dec): 92 qualified visitors (search 12, Facebook 17, referral 11), 6 tour-form views, 5 assessment starts, 0 inquiries, 2 live placements; Search Console to 22 Dec 39 clicks, 5,970 impressions, local decision searches at position 54 or worse with no click. The plays that reach a family at a decision (community pages of line D, the smaller ask, line C channel tag, local press, the neighbourhood network, paid local search, the way of earning) wait on the owner. This session worked the worker's plays: TOWN-PAGES (screened the three named remaining towns on their own sources: Highwood near-duplicate of the live Highland Park pa…",
+     "open": {
+      "play": {
+       "basis": "external-event",
+       "why": "Every worker play's next step is dated: town pages and search plays read the first Search Console read whose period ends after 27 Dec; HOME-CARE-STATE-LIST re-reads IDPH on 1 Jan; EMAIL-VERIFY-LINE waits for a newly mer…"
+      },
+      "operator stock": {
+       "basis": "needs-evidence",
+       "why": "The verify-our-line pool from live pages is used up (named_orgs.py today: Park Ridge police social services has no role route; the rest are federal or state sources or already in threads), and 33 other classes are recor…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "The model lens was taken today on the private table: the supervising session's rows of 25 Dec (path, first paid test with sample, questions for counsel and HR) are complete and wait for his yes. The seekers and open-fie…"
+      },
+      "planning": {
+       "basis": "low-value",
+       "why": "Build was planned this session (+0, town pool used up). Every other lane was planned within the last four hours today on the same evidence (partnerships 18:41Z, demand and distribution 16:59Z, search 17:28Z, conversion …"
+      },
+      "backlog discovery": {
+       "basis": "low-value",
+       "why": "The project-discovery look replaces the fallback avenues this session, and the frontier has no open question; the 40 recent avenues are all inside their 14-day windows with no new evidence named."
+      }
+     },
+     "constraint": {
+      "ten_times": "Town Facebook posts and verify-our-line emails have brought the most per attempt. Ten times the verify-our-line volume needs ten times the named local services on live pages: the town pool is used up, so it needs the owner's yes on line D (community pages) or a wider geography after the post-27 Dec read shows town pag…",
+      "next_best": "Screening towns beyond the North Shore (GEOGRAPHY) for new who-to-call pages: not taken today because those families are less likely to choose near Evanston and the post-27 Dec read will say whether town pages rank at all.",
+      "worthwhile_when": "A Search Console read whose period ends after 27 Dec; a merge of #544 or other town or guide pages that name new local services; an owner answer on line D, the first paid test, line C or line F; an organisation's reply in Gmail."
+     }
+    },
+    "considered": "build planned +0 (Highwood, Golf, Edgewater screened and dropped); TOWN-PAGES play step recorded; verify-our-line stock empty (Park Ridge police no route); lab model lens (private rows current, no project); other lanes planned earlier today with no new evidence; monitor next 19:59Z",
+    "resume_when": "monitor due 19:59Z; Search Console read after 27 Dec; a merge of #544; an owner answer; an organisation reply",
+    "sweep_due_left": [],
+    "sessions_24h": 24,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-25T18:49Z",
+      "run": "cse_014eaiSbypiARwefiSZhGc1h",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "model",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "seekers"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 44,
+     "ready_end": 44,
+     "target": 207,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 2,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: EMAIL-VERIFY-LINE, next step: Operator sends fm-1228v01 and fm-1228v02 from 28 Dec 14:30Z. Worker: re-run named_orgs.py after each package that adds a named local service (town pages, pages by need) …",
+     "play: TOWN-PAGES, next step: Worker: at the Search Console read whose period ends after 27 Dec, compare impressions and position of the pages live by 21 Dec; a page at 10 or better with impressions …",
+     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "play: ILLINOIS-RULE-QUESTIONS, next step: Worker: a fresh list of Illinois rule questions from the first Search Console read whose period ends after 27 Dec, or from questions families ask in public (the 23 Dec r…",
+     "play: PAYER-PAGES, next step: Read clicks and position of the three payer pages 28 days after merge (a Search Console read dated after the merge + 28 days)",
+     "operator stock: short by 166 (first day to fill: 2026-12-28)",
+     "project discovery: lens seekers",
+     "planning: publish, demand, search, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScNRWCLRvVGwz2obsK",
     "start_utc": "2026-12-25T18:27Z",
@@ -58343,153 +58481,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdJVPgXfdGDDUnZ8t1",
-    "start_utc": "2026-12-22T17:26Z",
-    "end_utc": "2026-12-22T17:31Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc payload of 16 Dec read)",
-    "time_by_kind": {
-     "lab": 5,
-     "close": 0
-    },
-    "helper": {
-     "calls": 20,
-     "chars": 127006,
-     "status_calls": 1,
-     "status_chars": 54748,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 4
-    },
-    "refused_by": {
-     "close: OPERATOR STOCK is short by 34 the": 2,
-     "close: LOOK BEFORE YOU SAY THERE IS NOTHING": 1,
-     "close: THE STOP STANDARD owner 18 Dec 2026": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "keep"
-     ],
-     "annex_chars": 5857
-    },
-    "outcome": "Worked: Deerfield source pack for the 23 Dec town-page slot and a lab look on what it reaches; stopped: no-worthwhile-work; resume: 23 Dec 12:00Z guide slot or the 23 Dec Search Console read",
-    "done": 0,
-    "changed": 3,
-    "tasks": "play:TOWN-PAGES step done; discover:assets recorded",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-22T18:27Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 2.7,
-    "budget_used_hours_7d": 16.2,
-    "productive_min": 4,
-    "deliverables": [
-     "lab:assets built packet:ops/research/town-deerfield-sources-2026-12-22.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "class": "productive-then-exhausted",
-    "stop": {
-     "reconsidered": "The constraint (too few deciding families reach the guide) and the three plays the worker can execute: TOWN-PAGES (today's three guide slots used; Deerfield source pack prepared for the 23 Dec slot), EMAIL-VERIFY-LINE (Deerfield's outside domains already written to, stocked or screened), HOME-CARE-STATE-LIST (its source is read on or after 1 Jan). The fire payload's Search Console data is the 16 Dec read, older than the 19 Dec read on file: no new evidence for the search lane. Numbers (28 days to 22 Dec): 98 qualified visitors, 6 tour-form views, 0 inquiries; the plays that reach deciding families wait on the owner's lines A, C, D, F and MODEL.",
-     "open": {
-      "play": {
-       "basis": "resource-limit",
-       "why": "TOWN-PAGES' next build needs a new-guide slot (the owner's three a day are used for 22 Dec Chicago); its step today, the Deerfield source pack, is done and committed. EMAIL-VERIFY-LINE: pool-check of Deerfield's domains…"
-      },
-      "operator stock": {
-       "basis": "low-value",
-       "why": "23 and 24 Dec are full (50 each); 28 Dec has 16 and four more days remain to fill it. Every class has a recorded empty screen in the last ten days and no new list, route or page has appeared since; the one new page comi…"
-      },
-      "project discovery": {
-       "basis": "low-value",
-       "why": "the suggested lens (what is already built; top-10 pages without clicks) was worked by the supervising session's Search Console reads of 19 and 20 Dec and ACQ-492/ACQ-1485 hold the title tests; the payload's data is the …"
-      },
-      "planning": {
-       "basis": "low-value",
-       "why": "every lane was planned in the last 17 hours (search 16:05Z and distribution 16:04Z today) with no new evidence since; a pass would re-read the same evidence."
-      },
-      "backlog discovery": {
-       "basis": "needs-evidence",
-       "why": "all thirteen areas of the owner's list have had their look (investigation.open is empty); the frontier is not due. The next new evidence is the 23 Dec Search Console read and the 24/26 Dec placement reads."
-      }
-     },
-     "constraint": {
-      "ten_times": "Ten times the town pages needs the owner's daily guide limit raised or merges of the chained PRs #453-#458; that ceiling is his.",
-      "next_best": "Screening one more used-up stock class (congregations north of Evanston) for 28 Dec: its last screen on 18 Dec gave nothing and no new list or route exists, so its expected value today is near zero; the Deerfield build itself must wait for the 23 Dec slot.",
-      "worthwhile_when": "23 Dec 12:00Z (new guide slot), the Search Console read of 23 Dec, or a reply/merge."
-     }
-    },
-    "considered": "TOWN-PAGES: Deerfield sources read and filed; EMAIL-VERIFY-LINE: pool-check found no new domains; Deerfield FB groups ban promotion; HOME-CARE-STATE-LIST: not before 1 Jan; plan lanes: all planned within 17h, no new evidence; stock: 23-24 Dec full, classes used up without new route; payload GSC older than file",
-    "resume_when": "23 Dec 12:00Z new-guide slot (Deerfield build), Search Console read of 23 Dec, or a merge/reply",
-    "sweep_due_left": [],
-    "sessions_24h": 30,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-22T17:31Z",
-      "run": "cse_014eaiSdJVPgXfdGDDUnZ8t1",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "assets",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "search-demand"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 135,
-     "ready_end": 135,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "packet:ops/research/town-deerfield-sources-2026-12-22.md"
-     ]
-    },
-    "next_work": [
-     "play: EMAIL-VERIFY-LINE, next step: worker: with each new town page built under TOWN-PAGES (from 23 Dec: Deerfield and the next towns), run pool-check on its outside domains the same day and draft a verify…",
-     "play: TOWN-PAGES, next step: From 23 Dec 06:00 Chicago: build Deerfield from the source pack ops/research/town-deerfield-sources-2026-12-22.md (prepared 22 Dec; re-read each fact on the office's pag…",
-     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
-     "operator stock: short by 34 (first day to fill: 2026-12-28)",
-     "project discovery: lens search-demand",
-     "planning: build, publish, demand, search",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-25T18:42Z",
+   "written_utc": "2026-12-25T18:49Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -81466,14 +81461,6 @@
    "since_utc": "2026-12-11T23:06Z",
    "log": [
     {
-     "utc": "2026-12-13T03:23Z",
-     "run": "cse_014eaiSf7ZNZU6f38xHVDBQr",
-     "class": "physician, audiology or therapy practice",
-     "added": 5,
-     "ready": 225,
-     "note": "13 Dec 2026: 5 first contacts, 4 for 16 Dec and 1 for 17 Dec (question frame, no link): Hearing Wellness Centers, Thomson Memory & Attention, Nexus Health (house calls), Illinois Mobile Foot Care, At HomeHealth. About forty practices read; five already in the stock; eight walled. ops/proposals/prac…"
-    },
-    {
      "utc": "2026-12-13T03:32Z",
      "run": "cse_014eaiSf7ZNZU6f38xHVDBQr",
      "class": "financial and tax",
@@ -82146,6 +82133,15 @@
      "added": 1,
      "ready": 44,
      "note": "1 follow-up for Mon 28 Dec (fu-1228nf1, Village of Northfield in the em-1210c63 thread), pointing to the new /guides/northfield-who-to-call/; requires the page live"
+    },
+    {
+     "utc": "2026-12-25T18:49Z",
+     "run": "cse_014eaiSbypiARwefiSZhGc1h",
+     "class": "verify-our-line",
+     "added": 0,
+     "empty": true,
+     "ready": 44,
+     "note": "25 Dec 19:1xZ: named_orgs.py on main (155 pages, 32 never-asked domains): the one new local organisation, City of Park Ridge Police Social Services, prints no role address or general form (phone and one named staff member); the rest are federal or state sources or already in threads. Town-page supp…"
     }
    ],
    "rest_max_hours": 3,
@@ -83118,8 +83114,8 @@
     },
     "93b69c4c7155f928": {
      "v": "no route",
-     "c": "resource-page",
-     "utc": "2026-12-14"
+     "c": "verify-our-line",
+     "utc": "2026-12-25"
     },
     "4d46a8182aebeb57": {
      "v": "wrong domain",
@@ -83785,9 +83781,9 @@
     },
     "verify-our-line": {
      "class": "verify-our-line",
-     "used_up_utc": "2026-12-25T15:08Z",
-     "tries": 6,
-     "note": "named_orgs.py over 155 built pages (25 Dec, package head): 33 domains never asked; the local ones were screened before (Winnetka, Deerfield, Des Plaines, Lincolnwood, Park Ridge, Shields, Chicago DFSS), written to (Wilmette, epl.org), or a…"
+     "used_up_utc": "2026-12-25T18:49Z",
+     "tries": 7,
+     "note": "25 Dec 19:1xZ: named_orgs.py on main (155 pages, 32 never-asked domains): the one new local organisation, City of Park Ridge Police Social Services, prints no role address or general form (phone and one named staff member); the rest are fe…"
     },
     "north-side-older-adult-programme": {
      "class": "north-side older-adult programme",
@@ -87339,5 +87335,5 @@
   "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026.",
   "revised_note_1222": "The time split (about 80, 15 and 5 per cent; written on 26 Nov 2026 as an owner rule of 17 Nov, a sentence found in no record of his words) was retired entirely by the owner on 22 Dec 2026, 15:34 Chicago: \"Retire the 80/15/5 allocation entirely. Dynamically allocate effort according to the highest-impact business constraint.\" The plan holds no share of time, percentage or fixed order of kinds of work; strategy/constraint says what holds the business back and work is ranked against it. Set by the supervising session on his word."
  },
- "next_discovery": "Next due: monitor 25 Dec 19:59Z, the operator stock for Mon 28 Dec (still short; fu-1228nf1 added, to go once PR #544 is live), PR #544 (Northfield town page) in the 26 Dec package, and the first Search Console read ending after 27 Dec for the town, rule-question and easier-search plays. Waiting on Joseph: lines C, D, F, the way of earning and the press essay, as on his board."
+ "next_discovery": "Next due: monitor 25 Dec 19:59Z, sweep channel-yield 22:43Z, package cut 26 Dec 14:00Z with PR #544 (Northfield). Town-page and verify-line supply used up on 25 Dec (Highwood, Golf, Edgewater dropped; Park Ridge police no route): both reopen at the Search Console read whose period ends after 27 Dec or when a merged page names a new local service. Waiting on Joseph: line D community pages, line C channel tag, line F smaller ask, the first paid test in the private table."
 }
