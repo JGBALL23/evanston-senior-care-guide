@@ -121,6 +121,8 @@ SRC = {
                                'https://hfs.illinois.gov/medicalclients/healthbenefitsforimmigrants.html'),
     "hfs_hbis": ('Illinois HFS \u2014 Health Benefits for Immigrant Seniors',
                  'https://hfs.illinois.gov/medicalclients/healthbenefitsforimmigrants/healthbenefitsforimmigrantseniors.html'),
+    "hfs_hbis_faq": ('Illinois HFS \u2014 Health Benefits for Immigrant Adults and Seniors: Frequently Asked Questions',
+                     'https://hfs.illinois.gov/medicalclients/healthbenefitsforimmigrants/healthbenefitsforimmigrantseniors/hbiafaq.html'),
     # Pathways to Community Living guide (ESCG worker ACQ-1777, 25 Dec 2026).
     "hfs_mfp_home": ('Illinois HFS \u2014 Pathways to Community Living (Money Follows the Person)',
                      'https://hfs.illinois.gov/medicalprograms/mfp.html'),
@@ -14886,13 +14888,15 @@ GUIDES = [
                    "1, means some noncitizens, including refugees, asylees, humanitarian "
                    "parolees and survivors of domestic violence or human trafficking, no "
                    "longer qualify for federally funded Medicaid, though they may still "
-                   "receive Emergency Medicaid. It names the groups that remain eligible, "
+                   "receive Emergency Medicaid, which pays only for care during a serious "
+                   "medical emergency. It names the groups that remain eligible, "
                    "among them naturalized citizens, lawful permanent residents who have met "
                    "or are exempt from the five-year eligibility bar, certain Cuban and "
                    "Haitian entrants, COFA migrants, and people enrolled in a state-funded "
                    "program such as Health Benefits for Immigrant Seniors (HBIS). HFS says "
-                   "enrolment in HBIS has been paused."),
-        "sources": srcs("hfs_noncitizen_changes", "hfs_immigrant_benefits", "hfs_hbis"),
+                   "enrollment in HBIS has been paused, and its HBIS questions page says "
+                   "long-term care, including nursing facility care, is not covered."),
+        "sources": srcs("hfs_noncitizen_changes", "hfs_immigrant_benefits", "hfs_hbis", "hfs_hbis_faq"),
         "body": [
             ("What changed on 1 October 2026", [
                 "<p>HFS says: &ldquo;A new federal law, HR 1, makes significant changes "
@@ -14903,7 +14907,10 @@ GUIDES = [
                 "survivors of domestic violence or human trafficking, will no longer "
                 "qualify for federally funded Medicaid, and: &ldquo;Individuals in these "
                 "groups may still receive Emergency Medicaid, but not regular, full-scope "
-                "benefits.&rdquo;</p>",
+                "benefits.&rdquo; The same page says of Emergency Medicaid: &ldquo;This "
+                "program only pays for care during a serious medical emergency. Emergency "
+                "Medicaid does not cover regular doctor visits, prescriptions, or ongoing "
+                "treatment.&rdquo;</p>",
                 "<p>The groups HFS lists as remaining eligible are naturalized citizens; "
                 "lawful permanent residents who have met or are exempt from the "
                 "five-year eligibility bar; certain Cuban and Haitian entrants; COFA "
@@ -14912,7 +14919,11 @@ GUIDES = [
                 "program, including AATV, VTTC and HBIS. HFS&rsquo;s Medicaid changes page "
                 "gives, as an example of a group not subject to the five-year bar, "
                 "refugees, asylees and trafficking survivors who adjust to lawful "
-                "permanent resident status from that status.</p>",
+                "permanent resident status from that status. A parent who has had a green "
+                "card for less than five years and is not exempt from the bar is not on "
+                "that list; HFS&rsquo;s HBIS questions page says lawful permanent "
+                "residents &ldquo;qualify for alternative health care coverage that is "
+                "subsidized on the Health Insurance Marketplace.&rdquo;</p>",
             ]),
             ("Health Benefits for Immigrant Seniors (HBIS)", [
                 "<p>HFS says the State of Illinois &ldquo;in 2020 committed to providing "
@@ -14926,20 +14937,25 @@ GUIDES = [
                 "Illinois resident, an undocumented immigrant (including individuals in a "
                 "Temporary Protected Status), income at or below the 2022 limits it "
                 "gives, and assets below $17,500. HBIS enrollees go through a yearly "
-                "redetermination, as Medicaid customers do. The examples of covered "
-                "services on the HBIS page (primary care, prescription drugs, dental and "
-                "vision services, transportation and others) do not mention nursing home "
-                "or other long-term care, and HFS says that list is not complete; ask HFS "
-                "before counting on it for long-term care.</p>",
+                "redetermination, as Medicaid customers do. On long-term care, HFS&rsquo;s "
+                "HBIS questions page says: &ldquo;Long term care services, including "
+                "nursing facility and home and community-based waiver services, are not "
+                "covered.&rdquo; For an enrollee in a managed care organization, it says "
+                "medically necessary post-acute rehabilitation is covered in a nursing "
+                "facility for no more than 90 days per episode, with prior authorization "
+                "from the plan.</p>",
             ]),
             ("What to do now", [
                 "<p>HFS urges customers to update their contact information and "
                 "immigration status on file with the state right away, through "
                 "&ldquo;Manage My Case&rdquo; at abe.illinois.gov, and to watch their mail: "
                 "it says it mailed notices to noncitizen customers in July and August 2026 "
-                "and planned another for September 2026. For Medicaid questions, its "
-                "Health Benefits for Immigrants page gives the ABE Customer Call Center, "
-                '<a href="tel:+18008436154">1-800-843-6154</a>.</p>',
+                "and planned another for September 2026. The August notice, as HFS&rsquo;s "
+                "Health Benefits for Immigrants page reproduces it, says: &ldquo;If you "
+                "have questions about this letter, please call the All Kids Unit "
+                "toll-free at 1-877-805-5312 (TTY: 1-877-204-1012).&rdquo; Among the ways "
+                "to send updated immigration documents, it lists the ABE Customer Call "
+                'Center, <a href="tel:+18008436154">1-800-843-6154</a>.</p>',
                 "<p>For questions about whether using a program could affect a current or "
                 "future request to change immigration status (public charge), the HBIS "
                 "page points to Protecting Immigrant Families Illinois "
