@@ -10468,7 +10468,7 @@ GUIDES = [
                    "about their program to the agency that licenses them. Those are "
                    "the facts you can check before a tour."),
         "sources": srcs("idph_alz_plan", "idph_al_div", "evanston_dementia",
-                        "alz_helpline", "idph_ltc_report_2025"),
+                        "alz_helpline", "idph_ltc_report_2025", "iac_295_6000_rights"),
         "body": [
             ("Who licenses memory care in Illinois assisted living", [
                 "<p>IDPH&rsquo;s Division of Assisted Living is "
@@ -10558,6 +10558,18 @@ GUIDES = [
                 "<li>What does the establishment contract say my parent will pay, and "
                 "what changes the price?</li>"
                 "</ul>",
+                # 2026-12-25 (ESCG worker ACQ-1649, build order row 24): a move within
+                # the establishment, 77 Ill. Adm. Code 295.6000(a)(10).
+                "<p><strong>A move to another apartment, or to the memory care "
+                "area.</strong> IDPH&rsquo;s resident rights rule for assisted living and "
+                "shared housing establishments lists, among the rights no resident "
+                "forfeits, &ldquo;The right to request to relocate or refuse to relocate "
+                "within the facility based upon the resident&rsquo;s needs, desires, and "
+                "availability of such options&rdquo;. It is a right of the resident, and it "
+                "is tied to need and to what is available, so it is not a promise of a "
+                "particular apartment. If a move within the building is proposed, ask "
+                "for the reason in writing and which of your parent&rsquo;s needs it is "
+                "meant to meet.</p>",
             ]),
             ("If private pay is not possible, and when to plan", [
                 "<p>Because assisted living memory care is private pay through an "
