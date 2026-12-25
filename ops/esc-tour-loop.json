@@ -623,19 +623,19 @@
    "found_utc": "2026-12-25T00:40Z"
   },
   {
-   "id": "ACQ-1668",
-   "task": "Verify the addition to illinois-medicaid-redetermination-renewal (commit 54aa5b3 on claude/hfs-appeal-discharge-clock-20261225): the HFS-appeal notice rule of 210 ILCS 45/3-406 and 3-402.",
+   "id": "ACQ-1669",
+   "task": "Verify the who-to-call sheet's caregiver row (commit 3b536ac on claude/who-to-call-caregiver-row-20261225; page evanston-who-to-call).",
    "workstream": "build",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:illinois-medicaid-redetermination-renewal:54aa5b3",
+   "key": "verify-live:evanston-who-to-call:3b536ac",
    "priority": 1,
-   "evidence": "commit 54aa5b3 on claude/hfs-appeal-discharge-clock-20261225 (ACQ-1649, build-order row 3)",
+   "evidence": "commit 3b536ac on claude/who-to-call-caregiver-row-20261225 (ACQ-1667)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (independent reader agent)",
-   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-medicaid-redetermination-renewal.md",
+   "done_when": "the changed row re-read against nssc.org and the Department's list; packet line added at ops/reviews/live/evanston-who-to-call.md",
    "status": "ready",
-   "found_utc": "2026-12-25T00:43Z"
+   "found_utc": "2026-12-25T00:50Z"
   }
  ],
  "completed": [
@@ -43513,6 +43513,34 @@
     "ref": "PR #500"
    },
    "done_utc": "2026-12-25T00:42Z"
+  },
+  {
+   "id": "ACQ-1668",
+   "task": "Verify the addition to illinois-medicaid-redetermination-renewal (commit 54aa5b3 on claude/hfs-appeal-discharge-clock-20261225): the HFS-appeal notice rule of 210 ILCS 45/3-406 and 3-402.",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-redetermination-renewal:54aa5b3",
+   "priority": 1,
+   "evidence": "commit 54aa5b3 on claude/hfs-appeal-discharge-clock-20261225 (ACQ-1649, build-order row 3)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-medicaid-redetermination-renewal.md",
+   "status": "done",
+   "found_utc": "2026-12-25T00:43Z",
+   "result": "Reader agent checked commit 54aa5b3 (HFS-appeal discharge clock on illinois-medicaid-redetermination-renewal): quotecheck 20/20, 8 pages read; 3-406 and 3-402 quotations exact, scope same (Illinois nursing home, Medicaid resident, discharge caused by an HFS action with an HFS hearing request); the 'did not find' sentence holds (77 Ill. Adm. Code 300.3300(h) repeats the 21-day wording). No corrections. Recommended additions for a later pass: cite 1-113; the 10-day IDPH hearing request of 3-403(c)/3-404 with 300.3300(m); an official HFS source for the appeal deadline. Corrections verified. Review PR #501 opened.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "ops/reviews/live/illinois-medicaid-redetermination-renewal.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #501"
+   },
+   "done_utc": "2026-12-25T00:47Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -43523,7 +43551,7 @@
   "picked": "ACQ-1653 done (PR #496); ACQ-1654, 1655, 1656, 1657, 1658 done (reader checks); ACQ-1650 done (PR #497); ACQ-1633 done; ACQ-1649 ready (row 1 built on drafts); ACQ-1652 waiting_on_data",
   "why": "Worked: live correction PR #496 (295.2010 notice), titles PR #497 (7 pages), discharge-hearing guide on drafts, all reader-verified; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1666 done 2026-12-25T00:42Z: Reader agent checked commit 69ea371 (negotiated risk paragraph on assisted-living-quote-checklist-illinois): quotecheck 32/32, 13 pages read; the 7 new quotati…",
+ "last_verified_action": "ACQ-1668 done 2026-12-25T00:47Z: Reader agent checked commit 54aa5b3 (HFS-appeal discharge clock on illinois-medicaid-redetermination-renewal): quotecheck 20/20, 8 pages read; 3-406 and 3-402 …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -44611,25 +44639,26 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScb9jN1NTRKnTTZEb8",
-   "utc": "2026-12-25T00:44Z",
+   "utc": "2026-12-25T00:51Z",
    "since_utc": "2026-12-25T00:28Z",
    "stock_ready_start": 41,
-   "productive_min": 3,
+   "productive_min": 7,
    "deliverables": [
     "verdict:PR #496",
     "verification:ops/reviews/live/illinois-nursing-home-resident-rights.md",
     "verification:PR #498",
     "verification:PR #499",
     "none:ACQ-1662",
-    "verification:PR #500"
+    "verification:PR #500",
+    "verification:PR #501"
    ],
    "time_s": {
-    "tasks": 893
+    "tasks": 1195
    },
-   "mark_utc": "2026-12-25T00:42:53Z",
+   "mark_utc": "2026-12-25T00:47:55Z",
    "current": {
-    "what": "ACQ-1668",
-    "since_utc": "2026-12-25T00:44Z"
+    "what": "ACQ-1669",
+    "since_utc": "2026-12-25T00:51Z"
    }
   },
   "monitor": {
@@ -56254,9 +56283,10 @@
      493,
      498,
      499,
-     500
+     500,
+     501
     ],
-    "owner_open": 6,
+    "owner_open": 7,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T18:58Z",
     "last_plan_result": "Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry for licensed agencies: +1 build. Other non-local queries (advance directive, POA, Medicare and assisted living, look-back penalty, dental, …",
