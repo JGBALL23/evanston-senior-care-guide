@@ -504,6 +504,9 @@ SRC = {
     "ilcs_al_10": ('Assisted Living and Shared Housing Act, 210 ILCS 9/10 — '
                    'definitions',
                    'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K10.htm'),
+    "ilcs_al_32": ('Assisted Living and Shared Housing Act, 210 ILCS 9/32 — floating '
+                   'license',
+                   'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K32.html'),
     "ilcs_al_110": ('Assisted Living and Shared Housing Act, 210 ILCS 9/110 — powers '
                     'and duties of the Department',
                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K110.htm'),
@@ -4395,7 +4398,7 @@ GUIDES = [
         # which is the one that says Medicare does not pay for it.
         "sources": srcs("idph_al_div", "medicare_ltc", "carescout", "nita_fares",
                         "evanston_access", "hacc_evanston", "hacc_waitlist_2021", "hacc_home",
-                        "idor_tax_relief", "irs_p523", "ilhs_home", "ilhs_about", "ilcs_ptc_15_170", "ilcs_ptc_15_172"),
+                        "idor_tax_relief", "irs_p523", "ilhs_home", "ilhs_about", "ilcs_ptc_15_170", "ilcs_ptc_15_172", "ilcs_al_32"),
         "body": [
             ("What you are actually buying", [
                 "<p>Three things, and it helps to price them separately.</p>"
@@ -4429,7 +4432,24 @@ GUIDES = [
                 "state inspection records that exist for assisted living and nursing "
                 "facilities do not exist in the same form here, so the usual way of "
                 "checking a care community does not apply. Ask any community exactly "
-                "what it is licensed as, and for which parts of its campus.</p>"
+                "what it is licensed as, and for which parts of its campus.</p>",
+                # 2026-12-25 (ESCG worker ACQ-1649, build order row 23): the floating
+                # license of 210 ILCS 9/32.
+                "<p><strong>If the building says an apartment can be &ldquo;licensed&rdquo;."
+                "</strong> Illinois&rsquo;s Assisted Living and Shared Housing Act allows a "
+                "&ldquo;floating license&rdquo; for some of the apartments in a building "
+                "where 80% of the residents are at least 55, that is operated as housing for "
+                "the elderly and that meets the Act&rsquo;s construction and operating "
+                "standards. The Act says: &ldquo;Designation as a licensed unit may be "
+                "temporary to accommodate a resident&rsquo;s changing needs without "
+                "requiring the resident to move.&rdquo; It also says &ldquo;Establishments "
+                "may only provide services under this Act in the individual living units "
+                "designated as licensed units&rdquo;, and that such a building &ldquo;must "
+                "keep a current written list of those units designated under the floating "
+                "license.&rdquo; An apartment can be designated only if it and its resident "
+                "meet the Act&rsquo;s requirements. So if your parent may need care later, "
+                "ask whether the building has a floating license, whether their apartment "
+                "could be designated, and what the services would cost.</p>"
             ]),
             ("What it costs, and the figure this guide will not give you", [
                 "<p>The CareScout Cost of Care Survey is the source this site uses "
