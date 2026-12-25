@@ -47216,18 +47216,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdyKzpubvLWt4CbmhX",
-   "utc": "2026-12-25T15:52Z",
+   "utc": "2026-12-25T15:53Z",
    "since_utc": "2026-12-25T15:50Z",
    "stock_ready_start": 41,
-   "productive_min": 2,
-   "current": {
-    "what": "plan:conversion",
-    "since_utc": "2026-12-25T15:52Z"
-   },
+   "productive_min": 3,
    "time_s": {
-    "planning": 177
+    "planning": 177,
+    "lab: nothing found": 47
    },
-   "mark_utc": "2026-12-25T15:52:57Z"
+   "mark_utc": "2026-12-25T15:53:44Z"
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
@@ -80458,10 +80455,10 @@
      "marker": "2026-12-24T23:36Z"
     },
     "retrospective": {
-     "last_utc": "2026-12-24T00:13Z",
-     "run": "cse_014eaiSdMjMrkHKyTPxqiqjr",
+     "last_utc": "2026-12-25T15:53Z",
+     "run": "cse_014eaiSdyKzpubvLWt4CbmhX",
      "project": null,
-     "result": "# Retrospective, 24 Dec 2026 (00:1x UTC), lens retrospective Worker cse_014eaiSdMjMrkHKyTPxqiqjr. A records lens: read today `loopctl status --full`, `ledger`, `outcomes --days 28`, planner/projects (20 live), ops/state.json outreach.replies_by_version, ops/research/gsc-2026-12-16-make.md and gsc-2026-12-23-make.md, high-intent-local-searches-2026-12-21.md, retrospective-2026-12-14.md and -17.md. ## FACT - Local decision searches (a care type, a community kind or cost with \"evanston\"), computed the same way from both Make reads: 16 Dec read (16 Nov to 13 Dec): 14 queries, 144 impressions, 0 c…",
+     "result": "Lens retrospective, read 25 Dec 2026 16:0xZ from the ledger (36 entries), STATUS.constraint and outcomes --days 28. FACT: what worked shares one shape: the guide asks a local organisation about its own service, or gives a town its own who-to-call page (verify-line emails about 46% answered vs about 5% for offers; town pages brought the first page-level impressions beyond Evanston and a State representative's citation; the two live placements came from answers). What failed shares the other: a statewide or national explainer (search grows on national Medicare questions, not local decisions), a…",
      "marker": null
     },
     "seekers": {
@@ -80501,6 +80498,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-25T15:53Z",
+     "run": "cse_014eaiSdyKzpubvLWt4CbmhX",
+     "lens": "retrospective",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens retrospective, read 25 Dec 2026 16:0xZ from the ledger (36 entries), STATUS.constraint and outcomes --days 28. FACT: what worked shares one shape: the guide asks a local organisation about its own service, or gives a town its own who-to-call page (verify-line emails about 46% answered vs about 5% for offers; town pages brought the first page-level impressions beyond Evanston and a State representative's citation; the two live placements came from answers). What failed shares the other: a statewide or national explainer (search grows on national Medicare questions, not local decisions), and a cold offer of a page. FACT: 0 genuine inquiries in 28 days from 92 qualified visitors and 6 tour-form views. Operator slots: the stocked items to 30 Dec are verify-line checks and follow-ups plus the in-thread adviser-note offers to organisations that already answered (not the failed cold-offer class), so the slots already sit with the stronger shape. Ranking projects by tour requests to expect: every project that could plausibly end in a family's inquiry at the moment of choosing (community-name and local-intent pages, the press essay, the neighbourhood network, the smaller ask beside the tour, paid local search) is held by an owner decision; the rest are reads due 26 Dec to 5 Jan. 18 projects live, so none is parked (rule: more than twenty). What next month should do differently is the constraint statement already written: owner decisions and the way of earning first. HYPOTHESIS: a new project from this lens would duplicate STATUS.constraint; no project started. Would reopen: a measured result in the reads of 26 to 30 Dec, or an owner answer on line C, D or F."
+    },
     {
      "utc": "2026-12-25T15:09Z",
      "run": "cse_014eaiSaq64prQCZpwUyfaZY",
@@ -81243,20 +81252,6 @@
      "minutes": 0,
      "quick": false,
      "result": "Lens search-demand, 22 Dec 2026. Sources read today: evanstonseniorcareguide.com/sitemap.xml; ten live pages (assisted-living-evanston, /guides/, pay-for-memory-care-illinois, illinois-memory-care-assisted-living, dementia-evaluation-parent-illinois, evanston-who-to-call, nursing-homes-evanston, evanston-respite-care, medicare-guide-model-dementia-care, parent-with-dementia-wandering-missing-illinois); the five town who-to-call pages merged today; main's build-guides.py RELATED and LOCAL_AL_GUIDES; the Search Console payload of this launch (16 Nov-13 Dec) and the 19/20 Dec reads on file; ops/research/decision-search-map.md; the open pull requests. Candidates weighed: (1) the local memory-care cluster (72 impressions, 0 clicks; map gaps 1 and 5): its page went live today with only two inbound links -> built PR #463 (four topical guides link it), reader verified. (2) the five new town pages: 2 to 4 inbound links each, meet the site's two-inbound rule -> nothing to do. (3) nursing-homes-evanston (48 local impressions): list of homes is owner line D (#434) -> held. (4) assisted-living-evanston (61): Westminster Place presentation -> owner. (5) statewide near-page-one pages (preadmission screening 10.7, estate recovery 8.2): titles and descriptions changed in ACQ-987/990/1392 and under measurement; no new read since -> wait for the 23 Dec read. Verdict: one gap built (PR #463); the rest wait on owner line D or on the next Search Console read."
-    },
-    {
-     "utc": "2026-12-22T17:30Z",
-     "run": "cse_014eaiSdJVPgXfdGDDUnZ8t1",
-     "lens": "assets",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/research/town-deerfield-sources-2026-12-22.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": false,
-     "result": "Lab look, own question under lens \"assets\" (22 Dec 2026): what will the next town page (Deerfield, built from the source pack ops/research/town-deerfield-sources-2026-12-22.md) actually reach? FACT: its three outside domains are already written to, stocked or screened (pool-check today: deerfield.il.us screened 13 Dec no route; westdeerfieldtownship.org stocked em-1228v01; ageguide.org shipped em-1215s02), so it opens no verify-our-line send. FACT: the Highland Park/Deerfield/Northbrook groups ban promotion (ops/research/fb-groups-not-joined-2026-12-21.md line 18), so it gets no group landing. So Deerfield's value rests only on search for \"deerfield senior services\" and on the 28 Dec West Deerfield email (which can point to it once live). HYPOTHESIS: Glencoe and Winnetka (New Trier Township) would carry more per slot, since their offices are not yet written to, but their pages refuse scripted reads (403). Recommendation recorded in the TOWN-PAGES next step: build Deerfield on 23 Dec (the source pack is ready and the West Deerfield email of 28 Dec gains a matching page), and treat it as the last town whose only route is search until the 30 Dec read shows town-page clicks. Built: the source pack (step on play TOWN-PAGES)."
     }
    ],
    "lenses": [
@@ -81407,9 +81402,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 3,
+    "empty_streak": 4,
     "empty_minutes": 0,
-    "last_utc": "2026-12-25T15:09Z",
+    "last_utc": "2026-12-25T15:53Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
