@@ -625,21 +625,6 @@
    "found_utc": "2026-12-25T00:40Z",
    "blocked_by": "the sheet's own rules collide: test_who_to_call_pdf.py requires every number on the guide page to be on the sheet, and the sheet must stay one page; the plain row (each number with the area the State gives it for, plus the center's warning) needs about 230 characters, and three attempts above about 180 characters pushed the sheet to two pages or split a number across lines",
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
-  },
-  {
-   "id": "ACQ-1680",
-   "task": "Verify the corrections to illinois-medicaid-long-term-care (commit bfad3ad on claude/medicaid-temporary-stay-home-20261225): the six-month home allowance of 89 Ill. Adm. Code 120.61(f)(8).",
-   "workstream": "build",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-medicaid-long-term-care:bfad3ad",
-   "priority": 1,
-   "evidence": "commit bfad3ad on claude/medicaid-temporary-stay-home-20261225 (ACQ-1660, merged order item 7 (M5))",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent)",
-   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-medicaid-long-term-care.md",
-   "status": "ready",
-   "found_utc": "2026-12-25T01:15Z"
   }
  ],
  "completed": [
@@ -43838,6 +43823,31 @@
     "ref": "ops/reviews/live/illinois-medicaid-long-term-care.md"
    },
    "done_utc": "2026-12-25T01:15Z"
+  },
+  {
+   "id": "ACQ-1680",
+   "task": "Verify the corrections to illinois-medicaid-long-term-care (commit bfad3ad on claude/medicaid-temporary-stay-home-20261225): the six-month home allowance of 89 Ill. Adm. Code 120.61(f)(8).",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-long-term-care:bfad3ad",
+   "priority": 1,
+   "evidence": "commit bfad3ad on claude/medicaid-temporary-stay-home-20261225 (ACQ-1660, merged order item 7 (M5))",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-medicaid-long-term-care.md",
+   "status": "done",
+   "found_utc": "2026-12-25T01:15Z",
+   "result": "Reader agent: corrections verified on illinois-medicaid-long-term-care (bfad3ad; household shelter maximum). Review PR #506 opened. 4 older ABE quotations to re-run when abe.illinois.gov is back.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #506"
+   },
+   "done_utc": "2026-12-25T01:17Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -43848,7 +43858,7 @@
   "picked": "ACQ-1653 done (PR #496); ACQ-1654, 1655, 1656, 1657, 1658 done (reader checks); ACQ-1650 done (PR #497); ACQ-1633 done; ACQ-1649 ready (row 1 built on drafts); ACQ-1652 waiting_on_data",
   "why": "Worked: live correction PR #496 (295.2010 notice), titles PR #497 (7 pages), discharge-hearing guide on drafts, all reader-verified; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1678 done 2026-12-25T01:15Z: Reader agent checked fc34381: 'can be less than the actual rent' holds; reopened on the shared-home sentence, which left out 113.248(b)'s 'The shelter maximum …",
+ "last_verified_action": "ACQ-1680 done 2026-12-25T01:17Z: Reader agent: corrections verified on illinois-medicaid-long-term-care (bfad3ad; household shelter maximum). Review PR #506 opened. 4 older ABE quotations to r…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -44936,10 +44946,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScb9jN1NTRKnTTZEb8",
-   "utc": "2026-12-25T01:15Z",
+   "utc": "2026-12-25T01:17Z",
    "since_utc": "2026-12-25T00:28Z",
    "stock_ready_start": 41,
-   "productive_min": 13,
+   "productive_min": 15,
    "deliverables": [
     "verdict:PR #496",
     "verification:ops/reviews/live/illinois-nursing-home-resident-rights.md",
@@ -44958,16 +44968,13 @@
     "review_packet:ops/reviews/live/who-qualifies-for-assisted-living-illinois.md",
     "verification:PR #504",
     "verification:PR #505",
-    "verification:ops/reviews/live/illinois-medicaid-long-term-care.md"
+    "verification:ops/reviews/live/illinois-medicaid-long-term-care.md",
+    "verification:PR #506"
    ],
    "time_s": {
-    "tasks": 2826
+    "tasks": 2957
    },
-   "mark_utc": "2026-12-25T01:15:06Z",
-   "current": {
-    "what": "ACQ-1680",
-    "since_utc": "2026-12-25T01:15Z"
-   }
+   "mark_utc": "2026-12-25T01:17:17Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
@@ -56596,9 +56603,10 @@
      502,
      503,
      504,
-     505
+     505,
+     506
     ],
-    "owner_open": 11,
+    "owner_open": 12,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T18:58Z",
     "last_plan_result": "Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry for licensed agencies: +1 build. Other non-local queries (advance directive, POA, Medicare and assisted living, look-back penalty, dental, …",

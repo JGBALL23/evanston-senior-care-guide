@@ -248,3 +248,15 @@ Reopened: the new shared-home sentence leaves out 113.248(b)'s "The shelter maxi
 Reader: agent in cse_014eaiScb9jN1NTRKnTTZEb8
 
 Corrections applied: claude/medicaid-temporary-stay-home-20261225 bfad3ad, 2026-12-25, cse_014eaiScb9jN1NTRKnTTZEb8 (the household shelter maximum sentence of 113.248(b)).
+
+## Reader check 2026-12-25 (bfad3ad)
+
+Independent reader (did not write the text). I read commit bfad3ad on claude/medicaid-temporary-stay-home-20261225 in a fresh clone at /tmp/reader4-illinois-medicaid-long-term-care and changed no repository file. The commit changes one sentence in the six-month home allowance paragraph under "The personal needs allowance". build-guides.py and _dist agree: a rebuild in a scratch copy leaves no diff. The commit adds or changes no link. The paragraph's 113.248 citation (https://ftp.ilga.gov/JCAR/AdminCode/089/089001130D02480R.html) is not on main yet because earlier commits on this branch added it; I fetched it today and it returns 200. quotecheck found 27 quotations: 23 FOUND, 0 NEAR MATCH, 4 NOT FOUND, with 18 cited pages and 0 unreadable. The new quotation (no. 27) is FOUND. The 4 NOT FOUND are the ABE application quotations under "How to apply", which this commit does not touch (see the checks above). I also fetched 113.248 myself today and read it ("Amended at 19 Ill. Reg. 1052, effective January 26, 1995").
+
+- "When the home is shared, the same section says the rent counted "is determined on an equal share basis among all the members of the shared household" and that "The shelter maximum applies to the household, not to the shares of the individual household members."" Source: 89 Ill. Adm. Code 113.248 (Shelter), subsection (b) "Rent": "The maximum rental allowance, exclusive of utilities, heat, water and furnishings, is the actual cost of rent, not to exceed $97.00. When a client shares a living arrangement, the amount budgeted as rent is determined on an equal share basis among all the members of the shared household. The shelter maximum applies to the household, not to the shares of the individual household members." Both quotations match the source word for word. The scope is the same: rent under the AABD MANG standard, which 120.61(f)(8)(C)(i) brings into the Illinois Medicaid nursing-facility resident's six-month home deduction, applied to a shared home. The $97.00 cap now reads as the household's total and not a per-person cap, so the reopening item of the fc34381 check is fixed exactly as it was worded. Nothing else in the sentence or paragraph changed.
+- Recommended additions still open from the 1dbdc29 check (not defects): 113.249 utility proration among household members and the county allowances (Cook for Evanston); 120.61(f)(4) family allowance.
+- Quotations checked: 1 (FOUND). Claims scope-checked: 2. Scope defects: 0. Corrections required: 0.
+Reader: independent agent, reader check of bfad3ad
+Corrections verified
+
+Reader: agent in cse_014eaiScb9jN1NTRKnTTZEb8
