@@ -561,21 +561,6 @@
    "found_utc": "2026-12-25T00:40Z",
    "blocked_by": "the sheet's own rules collide: test_who_to_call_pdf.py requires every number on the guide page to be on the sheet, and the sheet must stay one page; the plain row (each number with the area the State gives it for, plus the center's warning) needs about 230 characters, and three attempts above about 180 characters pushed the sheet to two pages or split a number across lines",
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
-  },
-  {
-   "id": "ACQ-1752",
-   "task": "Verify the corrections to illinois-nursing-home-resident-rights (commit c0e5775)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-nursing-home-resident-rights:c0e5775",
-   "priority": 1,
-   "evidence": "commit c0e5775 on claude/psychotropic-consent-20261225",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-25T13:35Z"
   }
  ],
  "completed": [
@@ -45676,6 +45661,31 @@
     "ref": "a98c31b"
    },
    "done_utc": "2026-12-25T13:37Z"
+  },
+  {
+   "id": "ACQ-1752",
+   "task": "Verify the corrections to illinois-nursing-home-resident-rights (commit c0e5775)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-resident-rights:c0e5775",
+   "priority": 1,
+   "evidence": "commit c0e5775 on claude/psychotropic-consent-20261225",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T13:35Z",
+   "result": "Independent reader (agent in this session) checked c0e5775 (PR #529): both (b-10) sentences now hold (surrogate refusal; documented risk with the non-drug options; copies to resident or surrogate, IDPH and the ombudsman; the right to appeal); 14/14 quotations found. Corrections verified.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "c0e5775"
+   },
+   "done_utc": "2026-12-25T13:39Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -45686,7 +45696,7 @@
   "picked": "ACQ-1711 done; ACQ-1712 done; ACQ-1713 done; ACQ-1714 done (reopened, corrected); ACQ-1715 done; ACQ-1716 done (reopened, corrected); ACQ-1717 done (corrected); ACQ-1718 done; ACQ-1719 done; ACQ-1649 done; ACQ-1660 done; ACQ-1659 ready (progress noted)",
   "why": "Worked: #495 confirmed live; ten flagged quotations stand at their sources; 3 Illinois rule answers as reader-verified PRs #519-#521; stopped: context-full; resume: package cut 14:00Z"
  },
- "last_verified_action": "ACQ-1751 done 2026-12-25T13:37Z: Independent reader (agent in this session) checked a98c31b (PR #531): both reopened points closed and the new sentences hold against 295.2040 read today; 38/38…",
+ "last_verified_action": "ACQ-1752 done 2026-12-25T13:39Z: Independent reader (agent in this session) checked c0e5775 (PR #529): both (b-10) sentences now hold (surrogate refusal; documented risk with the non-drug opti…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -46774,15 +46784,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScDH5y768xSb8jMbkq",
-   "utc": "2026-12-25T13:37Z",
+   "utc": "2026-12-25T13:39Z",
    "since_utc": "2026-12-25T12:36Z",
    "stock_ready_start": 41,
    "time_s": {
-    "tasks": 3579,
+    "tasks": 3664,
     "planning": 95,
     "lab: nothing found": 36
    },
-   "mark_utc": "2026-12-25T13:37:50Z",
+   "mark_utc": "2026-12-25T13:39:15Z",
    "deliverables": [
     "review_packet:ops/reviews/does-medicare-pay-for-senior-care-pr522.md",
     "review_packet:ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md",
@@ -46817,13 +46827,10 @@
     "correction:a98c31b",
     "correction:c0e5775",
     "verification:5f52e0d",
-    "verification:a98c31b"
+    "verification:a98c31b",
+    "verification:c0e5775"
    ],
-   "productive_min": 12,
-   "current": {
-    "what": "ACQ-1752",
-    "since_utc": "2026-12-25T13:35Z"
-   }
+   "productive_min": 16
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
