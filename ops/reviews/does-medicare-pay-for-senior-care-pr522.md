@@ -108,3 +108,6 @@ Commit 78ea592, branch claude/medicare-split-20261225, read in /tmp/reader-does-
 Links: no new link in the changed sentences; /guides/does-medicare-pay-for-nursing-home-care/ is not on origin/main and is added on this branch, so the two pages must ship together; the other guide links in these paragraphs resolve on main.
 
 Reopened: the HFS 3191 sentence ("For a parent with a spouse at home, HFS points to its HFS 3191 brochure ...") narrows to a spouse-at-home case a pointer HFS gives every nursing-home Medicaid applicant, and has no final period; replace with "HFS's Long Term Care page says to read its HFS 3191 brochure, “Nursing Home Services & Information for Couples”, which it says explains in detail the steps you must take to determine eligibility."
+
+Reader: agent in cse_014eaiScDH5y768xSb8jMbkq
+Corrections applied: claude/medicare-split-20261225 8676060, 2026-12-25, cse_014eaiScDH5y768xSb8jMbkq (the reopened sentences and the additions of the reader check of 78ea592)

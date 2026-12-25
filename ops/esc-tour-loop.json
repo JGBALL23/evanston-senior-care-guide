@@ -579,19 +579,19 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1724",
-   "task": "Verify the corrections to does-medicare-pay-for-senior-care and does-medicare-pay-for-nursing-home-care (PR #522, commit 78ea592)",
+   "id": "ACQ-1728",
+   "task": "Verify the second-round corrections to both Medicare pages (PR #522, commit 8676060)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:medicare-split:78ea592",
+   "key": "verify:medicare-split:8676060",
    "priority": 1,
-   "evidence": "commit 78ea592 on claude/medicare-split-20261225",
+   "evidence": "commit 8676060",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-25T12:54Z"
+   "found_utc": "2026-12-25T12:59Z"
   }
  ],
  "completed": [
@@ -45054,6 +45054,56 @@
    },
    "lesson": "A page that names a paid service is scoped to the exact channel the price belongs to (the $25 is the phone referral's first half-hour, not the whole directory).",
    "done_utc": "2026-12-25T12:58Z"
+  },
+  {
+   "id": "ACQ-1724",
+   "task": "Verify the corrections to does-medicare-pay-for-senior-care and does-medicare-pay-for-nursing-home-care (PR #522, commit 78ea592)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:medicare-split:78ea592",
+   "priority": 1,
+   "evidence": "commit 78ea592 on claude/medicare-split-20261225",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T12:54Z",
+   "result": "Independent readers (two agents in this session) checked the sentences 78ea592 changed on both #522 pages. Assisted living page: 10 of 11 changed sentences hold, 27/27 quotations found; reopened: the HFS 3191 pointer narrowed to a spouse-at-home case (HFS gives it to every applicant); addition: the ACO 3-day waiver. Nursing home page: 20/20 quotations found, all other changes hold; reopened: (1) 'different rules apply' is Fast appeals' hospital sentence used for a SNF discharge (scope); (2) 'the only ways around that' states a closed list the source does not give; addition: the retrospective appeal for families who paid out of pocket. Fixes go in one commit with one more verify.",
+   "verdicts": [
+    "Reopened"
+   ],
+   "sources": [
+    "ops/reviews/does-medicare-pay-for-senior-care-pr522.md",
+    "ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "78ea592"
+   },
+   "done_utc": "2026-12-25T12:58Z"
+  },
+  {
+   "id": "ACQ-1727",
+   "task": "Second correction round on PR #522 (both Medicare pages): the three reopened sentences and two additions of the 78ea592 reader checks",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:medicare-split:78ea592",
+   "priority": 1,
+   "evidence": "Reader check 2026-12-25 in ops/reviews/does-medicare-pay-for-*-pr522.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit; one verify task",
+   "status": "done",
+   "found_utc": "2026-12-25T12:58Z",
+   "result": "Second round applied in 8676060 (PR #522): AL page HFS 3191 pointer rescoped to every applicant, ACO 3-day waiver added; NH page closed-list sentence replaced, the MA fast-reconsideration sentence rescoped to the SNF setting, the out-of-pocket retrospective appeal added. Checks 838/838, 11672/11672; quotecheck 28/28 and 21/21.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "8676060"
+   },
+   "done_utc": "2026-12-25T12:59Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -45064,7 +45114,7 @@
   "picked": "ACQ-1711 done; ACQ-1712 done; ACQ-1713 done; ACQ-1714 done (reopened, corrected); ACQ-1715 done; ACQ-1716 done (reopened, corrected); ACQ-1717 done (corrected); ACQ-1718 done; ACQ-1719 done; ACQ-1649 done; ACQ-1660 done; ACQ-1659 ready (progress noted)",
   "why": "Worked: #495 confirmed live; ten flagged quotations stand at their sources; 3 Illinois rule answers as reader-verified PRs #519-#521; stopped: context-full; resume: package cut 14:00Z"
  },
- "last_verified_action": "ACQ-1630 done 2026-12-25T12:58Z: Series of pages by need that name local services: (1) ranked list in ops/research/pages-by-need-ranked-2026-12-24.md (earlier session). (2) Page 1 is PR #494 (…",
+ "last_verified_action": "ACQ-1727 done 2026-12-25T12:59Z: Second round applied in 8676060 (PR #522): AL page HFS 3191 pointer rescoped to every applicant, ACO 3-day waiver added; NH page closed-list sentence replaced,…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -46152,14 +46202,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScDH5y768xSb8jMbkq",
-   "utc": "2026-12-25T12:58Z",
+   "utc": "2026-12-25T12:59Z",
    "since_utc": "2026-12-25T12:36Z",
    "stock_ready_start": 41,
    "time_s": {
-    "tasks": 1314,
+    "tasks": 1362,
     "planning": 38
    },
-   "mark_utc": "2026-12-25T12:58:32Z",
+   "mark_utc": "2026-12-25T12:59:20Z",
    "deliverables": [
     "review_packet:ops/reviews/does-medicare-pay-for-senior-care-pr522.md",
     "review_packet:ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md",
@@ -46167,12 +46217,14 @@
     "verification:ops/reviews/live/illinois-medicaid-long-term-care.md",
     "correction:4534dca",
     "verification:ops/reviews/live/illinois-medicaid-long-term-care.md",
-    "pr:523"
+    "pr:523",
+    "verification:78ea592",
+    "correction:8676060"
    ],
-   "productive_min": 3,
+   "productive_min": 4,
    "current": {
-    "what": "play:ILLINOIS-RULE-QUESTIONS",
-    "since_utc": "2026-12-25T12:57Z"
+    "what": "ACQ-1728",
+    "since_utc": "2026-12-25T12:59Z"
    }
   },
   "monitor": {

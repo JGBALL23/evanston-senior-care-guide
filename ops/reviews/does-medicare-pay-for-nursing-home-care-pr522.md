@@ -134,3 +134,6 @@ Commit 78ea592 on claude/medicare-split-20261225, read in /tmp/reader-does-medic
 - Sources: added Medicare.gov Nursing home care and Fast appeals. Both return 200. Same.
 
 Reopened: (1) SCOPE DEFECT: "In a Medicare Advantage plan, it says, different rules apply" applies Fast appeals' hospital-only sentence to a skilled nursing facility discharge; replace it with the corrected sentence above. (2) "The exceptions and other payers below are the only ways around that:" states a closed list the source does not give, and its colon now introduces the conditions list; replace it with the corrected sentence above.
+
+Reader: agent in cse_014eaiScDH5y768xSb8jMbkq
+Corrections applied: claude/medicare-split-20261225 8676060, 2026-12-25, cse_014eaiScDH5y768xSb8jMbkq (the reopened sentences and the additions of the reader check of 78ea592)
