@@ -416,9 +416,12 @@ const FIG = {
   "$6,219": "assisted-living-cost-illinois",
   "$8,304": "assisted-living-cost-illinois",
   "$9,216": "assisted-living-cost-illinois",
-  "$1,736": "does-medicare-pay-for-senior-care",
-  "$217": "does-medicare-pay-for-senior-care",
-  "$17,360": "does-medicare-pay-for-senior-care",
+  /* 25 Dec 2026 (ESCG worker ACQ-1659): re-pinned from does-medicare-pay-for-senior-care
+     to does-medicare-pay-for-nursing-home-care, where the skilled-stay costs now live
+     (figures re-read on Medicare.gov's SNF and costs pages that day). */
+  "$1,736": "does-medicare-pay-for-nursing-home-care",
+  "$217": "does-medicare-pay-for-nursing-home-care",
+  "$17,360": "does-medicare-pay-for-nursing-home-care",
   "$120": "illinois-supportive-living-program",
   "$874": "illinois-supportive-living-program",
   "$625.50": "illinois-supportive-living-program",
@@ -959,7 +962,17 @@ check("styles.css: the tour button's one rule is scoped and only centres its lab
   (ilCss.match(/tour-cta[^{]*\{[^}]*\}/g) || []).length === 1);
 
 /* ---- OWNER FINDING 3, 2026-10-18: skilled coverage is not custodial ---- */
-const med = page["does-medicare-pay-for-senior-care"];
+/* 25 Dec 2026 (ESCG worker ACQ-1659): the skilled-stay sections moved, word for word,
+   from does-medicare-pay-for-senior-care (now about assisted living alone) to the new
+   does-medicare-pay-for-nursing-home-care, so every check of findings 3 and 4 is
+   re-pinned to that page. No check was removed or loosened. The assisted living page
+   must still say assisted living is custodial and pays $0: pinned just below. */
+const med = page["does-medicare-pay-for-nursing-home-care"];
+const medAL = page["does-medicare-pay-for-senior-care"];
+check("the assisted living Medicare page still says Medicare pays $0 and why",
+  flat(medAL).indexOf("Medicare pays $0 toward assisted living") !== -1 &&
+  lc(medAL).indexOf("assisted living is custodial care") !== -1 &&
+  medAL.indexOf('href="/guides/does-medicare-pay-for-nursing-home-care/"') !== -1);
 check("custodial care is named in the answer", lc(med).indexOf("long-term custodial") !== -1);
 /* 2026-11-26: re-pinned to Medicare.gov's own definition. The page attributed
    "licensed professionals" to Medicare; the SNF care page says "professionals or
@@ -1708,8 +1721,12 @@ const ORIGINAL_UNCHANGED = [
    extended that day with Part B caregiver training (Medicare.gov coverage page and
    Medicare & You 2027, pp. 37 and 39, read 5 Dec 2026), so its reviewed date moved;
    its "listed" date stays 2026-10-18. ESCG worker ACQ-423. */
+/* 25 Dec 2026: re-pinned from 5 December 2026 to 25 December 2026. The guide was cut
+   to assisted living alone that day and its skilled-stay half moved to
+   does-medicare-pay-for-nursing-home-care (ESCG worker ACQ-1659); its "listed" date
+   stays 2026-10-18. */
 check("the Medicare guide is dated the day it was re-verified",
-  dates[SLUGS.indexOf("does-medicare-pay-for-senior-care")] === "5 December 2026",
+  dates[SLUGS.indexOf("does-medicare-pay-for-senior-care")] === "25 December 2026",
   String(dates[SLUGS.indexOf("does-medicare-pay-for-senior-care")]));
 check("the original five that were not re-verified keep their 2026-10-18 date",
   ORIGINAL_UNCHANGED.every((s) => dates[SLUGS.indexOf(s)] === "18 October 2026"),
