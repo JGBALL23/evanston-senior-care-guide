@@ -643,25 +643,6 @@
    "note": "25 Dec 23:3xZ (cse_014eaiSdindUWXQ3LzjxsLSA): the statute this page rests on is on ilga.gov, which answers nothing to this environment (curl HTTP 000); ilga.gov is also not an allowed citation host on drafts, so the page would go as a review pull request against main (where ilga.gov is allowed). Retry from a session that can open ilga.gov."
   },
   {
-   "id": "ACQ-1789",
-   "task": "BUILD (demand study 2, row 9): 'I have just been made Mom's guardian: what must I file, and what training?' From the Guardianship and Advocacy Commission's forms and trainings pages (gac.illinois.gov) and the Cook County probate division's own pages. Check against illinois-parent-refuses-to-move-guardianship (it covers getting guardianship, not what follows). Drafts, ROUTINE.md, one independent reader.",
-   "workstream": "demand",
-   "lane": "demand",
-   "source": "plan",
-   "key": "demand:new-guardian-duties-illinois",
-   "evidence": "ops/research/demand-study-2-2026-12-25.md row 9 (gac.illinois.gov forms and trainings, read 25 Dec by the study's reader)",
-   "expected_tour_acquisition_value": "Search: a family's own Illinois question with no good answer today; measured as impressions, place and clicks at 28 days (ILLINOIS-RULE-QUESTIONS). By itself it brings no local inquiry.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "the page (or the review pull request) passes the five checks and the quotation checker, an independent reader's packet with counts and verdict exists, and its corrections are verified",
-   "score": 4.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-25T23:27Z"
-  },
-  {
    "id": "ACQ-1792",
    "task": "Verify PR #551 (va-aid-and-attendance-benefit: free help from accredited VSO representatives and Illinois' Veteran Service Officers; when a fee is allowed), demand study 2 row 10",
    "workstream": "technical",
@@ -673,21 +654,6 @@
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source by an independent reader; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-25T23:36Z"
-  },
-  {
-   "id": "ACQ-1793",
-   "task": "Verify the corrections to new-guardian-of-parent-illinois",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:new-guardian-of-parent-illinois:af72949",
-   "priority": 1,
-   "evidence": "correction commit af72949 on drafts",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-25T23:36Z"
   }
@@ -46620,6 +46586,53 @@
     "ref": "ops/reviews/new-guardian-of-parent-illinois.md"
    },
    "done_utc": "2026-12-25T23:36Z"
+  },
+  {
+   "id": "ACQ-1793",
+   "task": "Verify the corrections to new-guardian-of-parent-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:new-guardian-of-parent-illinois:af72949",
+   "priority": 1,
+   "evidence": "correction commit af72949 on drafts",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T23:36Z",
+   "result": "Independent reader (fresh agent) checked the six sentences changed by drafts af72949 on new-guardian-of-parent-illinois: all same scope, 9/9 quotations found. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/new-guardian-of-parent-illinois.md"
+   },
+   "done_utc": "2026-12-25T23:38Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1789",
+   "task": "BUILD (demand study 2, row 9): 'I have just been made Mom's guardian: what must I file, and what training?' From the Guardianship and Advocacy Commission's forms and trainings pages (gac.illinois.gov) and the Cook County probate division's own pages. Check against illinois-parent-refuses-to-move-guardianship (it covers getting guardianship, not what follows). Drafts, ROUTINE.md, one independent reader.",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:new-guardian-duties-illinois",
+   "evidence": "ops/research/demand-study-2-2026-12-25.md row 9 (gac.illinois.gov forms and trainings, read 25 Dec by the study's reader)",
+   "expected_tour_acquisition_value": "Search: a family's own Illinois question with no good answer today; measured as impressions, place and clicks at 28 days (ILLINOIS-RULE-QUESTIONS). By itself it brings no local inquiry.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the page (or the review pull request) passes the five checks and the quotation checker, an independent reader's packet with counts and verdict exists, and its corrections are verified",
+   "score": 4.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-25T23:27Z",
+   "result": "Built new-guardian-of-parent-illinois on drafts (ff7b818) from the Guardianship and Advocacy Commission's forms, trainings, fact sheet and resources pages (read 25 Dec): duties of a guardian of the person and of the estate, the training certificate, the annual report, placement, short-term and standby guardian forms, Cook County accounting help. Reviewed by a fresh reader (2 scope corrections), corrected (af72949), verified. Ported into publish batch #549.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "drafts af72949; PR #549"
+   },
+   "done_utc": "2026-12-25T23:38Z"
   }
  ],
  "blocked": [],
@@ -46630,7 +46643,7 @@
   "picked": "none",
   "why": "Worked: X11 directory read recorded, distribution and search planned +0; stopped: no-worthwhile-work; resume: SC read after 27 Dec, a reply, an owner decision or the 26 Dec package"
  },
- "last_verified_action": "ACQ-1791 done 2026-12-25T23:36Z: Independent reader (fresh agent) reviewed new-guardian-of-parent-illinois at drafts ff7b818: Quotations checked 8, claims scope-checked 27, scope defects 2, co…",
+ "last_verified_action": "ACQ-1789 done 2026-12-25T23:38Z: Built new-guardian-of-parent-illinois on drafts (ff7b818) from the Guardianship and Advocacy Commission's forms, trainings, fact sheet and resources pages (rea…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -47718,15 +47731,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdindUWXQ3LzjxsLSA",
-   "utc": "2026-12-25T23:37Z",
+   "utc": "2026-12-25T23:39Z",
    "since_utc": "2026-12-25T22:27Z",
    "stock_ready_start": 50,
    "time_s": {
-    "tasks": 3979,
+    "tasks": 4107,
     "planning": 206
    },
-   "mark_utc": "2026-12-25T23:36:45Z",
-   "productive_min": 21,
+   "mark_utc": "2026-12-25T23:38:53Z",
+   "productive_min": 23,
    "deliverables": [
     "review_packet:ops/reviews/free-legal-help-older-parent-cook-county.md",
     "verification:ops/reviews/free-legal-help-older-parent-cook-county.md",
@@ -47739,12 +47752,10 @@
     "review_packet:ops/reviews/illinois-medicaid-immigrant-parent-care.md",
     "verification:ops/reviews/illinois-medicaid-immigrant-parent-care.md",
     "pr:PR #550",
-    "review_packet:ops/reviews/new-guardian-of-parent-illinois.md"
-   ],
-   "current": {
-    "what": "ACQ-1793",
-    "since_utc": "2026-12-25T23:37Z"
-   }
+    "review_packet:ops/reviews/new-guardian-of-parent-illinois.md",
+    "verification:ops/reviews/new-guardian-of-parent-illinois.md",
+    "guide:drafts af72949; PR #549"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-25T19:43Z"

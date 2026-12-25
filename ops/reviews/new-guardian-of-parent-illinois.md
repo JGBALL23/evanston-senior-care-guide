@@ -60,3 +60,17 @@ Quotations checked: 8. Claims scope-checked: 27. Scope defects: 2. Corrections r
 Verdict: publish-ready after corrections
 Reader: agent in cse_014eaiSdindUWXQ3LzjxsLSA
 Corrections applied: drafts af72949, 2026-12-25, cse_014eaiSdindUWXQ3LzjxsLSA (corrections 1-2; additions: successor guardian, Cook County probate forms link; not applied: SSA payee, TTY numbers, webinar date)
+
+## Reader check 2026-12-25
+
+Branch drafts, commit af72949, read in a fresh clone. quotecheck.py: 9 quotations, 9 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 4 cited pages, 0 unreadable. I fetched forms.html, guardianshiptrainings.html and resourcesforguardians.html myself (each HTTP 200). The commit adds no links; the Cook County clerk forms page the Commission links returns HTTP 200.
+
+- "The court that appointed you oversees you, and the State publishes forms and an online training for this." Source: Guardianship Trainings page, heading Guardianship Trainings: "The Office of State Guardian offers two distinct trainings for guardians, one for guardians of the person and one for guardians of the estate." You take each one through a web link (register with an email address, or "click here" to watch without registering). The page states no cost. The "free" claim, which applied only to public guardians, is gone. Same scope.
+- "It offers a training for each kind of guardian, with a certificate you can file with the court." Source: same page: "Upon completion of each training, you will be provided with a certificate that you can file with the court." Same scope (any guardian; the certificate requires registration, which the body says).
+- "For a guardian of the person it publishes forms for the annual report, a placement in a residential facility, a short-term guardian and a standby guardian; ..." Source: forms.html, heading Forms for a "Guardian of a Person" to Use (Annual Report Form, Placement Petition, Short-term Guardian Form, Standby Guardian Form). Same scope: the claim is now limited to a guardian of the person.
+- "... a guardian of the estate is pointed to the sample accounting forms on the county circuit clerk's website." Source: Resources for Guardians, heading Resources for Guardians of the Estate: "Sample forms for accountings can be found on the circuit clerk's website for the county of probate and should be used when available." Same scope (estate guardian, any Illinois county).
+- "It adds: "A court may also appoint a successor guardian if a guardian is unwilling or unable to perform his duties."" Source: Guardianship Fact Sheet, heading INITIATING THE LEGAL PROCESS, same words (quotecheck FOUND). Same scope: any Illinois guardianship. The sentence follows "If the guardianship should change", so it does not read as limited to the section's Cook County estate heading.
+- "The Commission's forms page also links probate forms for Cook County." Source: forms.html, heading Probate Forms: links "Cook County" (with DuPage and Will County) to the Clerk of the Circuit Court of Cook County forms page (HTTP 200). Same scope: Cook County probate cases, which covers an Evanston reader.
+
+Corrections verified
+Reader: agent in cse_014eaiSdindUWXQ3LzjxsLSA
