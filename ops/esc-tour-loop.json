@@ -579,19 +579,19 @@
    "found_utc": "2026-12-25T14:07Z"
   },
   {
-   "id": "ACQ-1761",
-   "task": "Verify the corrections to assisted-living-come-and-go-illinois (essential support person, commit a82fdf3)",
+   "id": "ACQ-1763",
+   "task": "Verify the third-round corrections to assisted-living-come-and-go-illinois (commit 19952cc)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:assisted-living-come-and-go-illinois:a82fdf3",
+   "key": "verify-live:assisted-living-come-and-go-illinois:19952cc",
    "priority": 1,
-   "evidence": "commit a82fdf3",
+   "evidence": "commit 19952cc",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-25T14:09Z"
+   "found_utc": "2026-12-25T14:13Z"
   }
  ],
  "completed": [
@@ -45879,6 +45879,53 @@
     "ref": "8d89f5d"
    },
    "done_utc": "2026-12-25T14:09Z"
+  },
+  {
+   "id": "ACQ-1761",
+   "task": "Verify the corrections to assisted-living-come-and-go-illinois (essential support person, commit a82fdf3)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:assisted-living-come-and-go-illinois:a82fdf3",
+   "priority": 1,
+   "evidence": "commit a82fdf3",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T14:09Z",
+   "result": "Independent reader (agent in this session) checked a82fdf3 (PR #535): three corrections hold; reopened: 175/5 says a guardian of the person; 175/15(a) statewide visitation policy has no time limit (not only outside a disaster).",
+   "verdicts": [
+    "Reopened"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "a82fdf3"
+   },
+   "done_utc": "2026-12-25T14:13Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-1762",
+   "task": "Third round on PR #535: guardian of the person; statewide visitation policy without a time limit",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "correct-live:assisted-living-come-and-go-illinois:a82fdf3",
+   "priority": 1,
+   "evidence": "ops/reviews/live/assisted-living-come-and-go-illinois.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit; one verify",
+   "status": "done",
+   "found_utc": "2026-12-25T14:13Z",
+   "result": "Applied in 19952cc (PR #535): 'a guardian of the person'; the statewide visitation policy sentence without a time limit, with the essential support it must allow for.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "19952cc"
+   },
+   "done_utc": "2026-12-25T14:13Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -45889,7 +45936,7 @@
   "picked": "ACQ-1711 done; ACQ-1712 done; ACQ-1713 done; ACQ-1714 done (reopened, corrected); ACQ-1715 done; ACQ-1716 done (reopened, corrected); ACQ-1717 done (corrected); ACQ-1718 done; ACQ-1719 done; ACQ-1649 done; ACQ-1660 done; ACQ-1659 ready (progress noted)",
   "why": "Worked: #495 confirmed live; ten flagged quotations stand at their sources; 3 Illinois rule answers as reader-verified PRs #519-#521; stopped: context-full; resume: package cut 14:00Z"
  },
- "last_verified_action": "ACQ-1758 done 2026-12-25T14:09Z: Independent reader (agent in this session) checked 8d89f5d (PR #533): the nursing home scope (1-113) and the assisted living rule 9/95(1) hold; no theft proced…",
+ "last_verified_action": "ACQ-1762 done 2026-12-25T14:13Z: Applied in 19952cc (PR #535): 'a guardian of the person'; the statewide visitation policy sentence without a time limit, with the essential support it must all…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -46978,15 +47025,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScDH5y768xSb8jMbkq",
-   "utc": "2026-12-25T14:09Z",
+   "utc": "2026-12-25T14:13Z",
    "since_utc": "2026-12-25T12:36Z",
    "stock_ready_start": 41,
    "time_s": {
-    "tasks": 5472,
+    "tasks": 5700,
     "planning": 95,
     "lab: nothing found": 36
    },
-   "mark_utc": "2026-12-25T14:09:23Z",
+   "mark_utc": "2026-12-25T14:13:11Z",
    "deliverables": [
     "review_packet:ops/reviews/does-medicare-pay-for-senior-care-pr522.md",
     "review_packet:ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md",
@@ -47029,12 +47076,14 @@
     "review_packet:ops/reviews/live/assisted-living-come-and-go-illinois.md",
     "review_packet:ops/reviews/live/assisted-living-come-and-go-illinois.md",
     "correction:a82fdf3",
-    "verification:8d89f5d"
+    "verification:8d89f5d",
+    "verification:a82fdf3",
+    "correction:19952cc"
    ],
-   "productive_min": 19,
+   "productive_min": 23,
    "current": {
-    "what": "ACQ-1761",
-    "since_utc": "2026-12-25T14:09Z"
+    "what": "ACQ-1763",
+    "since_utc": "2026-12-25T14:13Z"
    }
   },
   "monitor": {
