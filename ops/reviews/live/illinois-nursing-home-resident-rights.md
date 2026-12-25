@@ -59,3 +59,7 @@ Independent reader, commit a3d9c90 on claude/unpaid-bill-steps-20261225 (clone /
 
 Quotations checked: 6 (changed). Claims scope-checked: 7. Scope defects: 1. Corrections required: 1.
 Reopened: 3-401(d) steps are presented for every unpaid nursing-home bill; the source's limit "This subsection does not apply to those residents whose care is provided for under the Illinois Public Aid Code" must be in the opening sentence, with a plain statement that the Act does not set out these steps for Medicaid residents (corrected sentence above); also remove the stray .ilga-bundle.pem from the commit.
+
+Reader: agent in cse_014eaiScb9jN1NTRKnTTZEb8
+
+Corrections applied: claude/unpaid-bill-steps-20261225 18066f3, 2026-12-25, cse_014eaiScb9jN1NTRKnTTZEb8 (opening sentence carries the Public Aid Code limit and says the Act does not set out these steps for those residents; the repeated limit later in the paragraph removed; .ilga-bundle.pem removed).

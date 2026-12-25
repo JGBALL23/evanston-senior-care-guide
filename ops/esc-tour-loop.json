@@ -623,21 +623,6 @@
    "found_utc": "2026-12-25T00:30Z"
   },
   {
-   "id": "ACQ-1663",
-   "task": "Verify the addition to illinois-nursing-home-resident-rights (commit a3d9c90 on claude/unpaid-bill-steps-20261225): the unpaid-bill steps of 210 ILCS 45/3-401(d) and 3-407.",
-   "workstream": "build",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-nursing-home-resident-rights:a3d9c90",
-   "priority": 1,
-   "evidence": "commit a3d9c90 on claude/unpaid-bill-steps-20261225 (ACQ-1649, build-order row 4)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent)",
-   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-nursing-home-resident-rights.md",
-   "status": "ready",
-   "found_utc": "2026-12-25T00:34Z"
-  },
-  {
    "id": "ACQ-1664",
    "task": "Verify the addition to illinois-assisted-living-involuntary-move-out (commit 1ad4dcb on claude/sudden-decline-72h-20261225): the 72-hour rule of 77 Ill. Adm. Code 295.1060(e).",
    "workstream": "build",
@@ -651,6 +636,21 @@
    "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
    "status": "ready",
    "found_utc": "2026-12-25T00:36Z"
+  },
+  {
+   "id": "ACQ-1665",
+   "task": "Verify the corrections to illinois-nursing-home-resident-rights (commit 18066f3 on claude/unpaid-bill-steps-20261225): the unpaid-bill steps of 210 ILCS 45/3-401(d) and 3-407.",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-resident-rights:18066f3",
+   "priority": 1,
+   "evidence": "commit 18066f3 on claude/unpaid-bill-steps-20261225 (ACQ-1649, build-order row 4)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-nursing-home-resident-rights.md",
+   "status": "ready",
+   "found_utc": "2026-12-25T00:37Z"
   }
  ],
  "completed": [
@@ -43396,6 +43396,33 @@
    },
    "done_utc": "2026-12-25T00:35Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1663",
+   "task": "Verify the addition to illinois-nursing-home-resident-rights (commit a3d9c90 on claude/unpaid-bill-steps-20261225): the unpaid-bill steps of 210 ILCS 45/3-401(d) and 3-407.",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-resident-rights:a3d9c90",
+   "priority": 1,
+   "evidence": "commit a3d9c90 on claude/unpaid-bill-steps-20261225 (ACQ-1649, build-order row 4)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-nursing-home-resident-rights.md",
+   "status": "done",
+   "found_utc": "2026-12-25T00:34Z",
+   "result": "Reader agent checked commit a3d9c90 (unpaid-bill steps on illinois-nursing-home-resident-rights). Quotations 16/16 found; 1 scope defect: the 3-401(d) steps read as the rule for every resident while the Public Aid Code limit came four sentences later. Also a stray .ilga-bundle.pem in the commit. Both fixed in 18066f3 (opening sentence carries the limit; bundle removed); suites pass, quotecheck 16/16. The corrections go to one more reader check (verify-live:illinois-nursing-home-resident-rights:18066f3). Reader's recommended additions (3-401.1(a); 42 CFR 483.15(c)(1)(i)(E), eCFR is not an allowed host) are noted in the packet for a later pass.",
+   "verdicts": [
+    "Reopened, corrected in 18066f3"
+   ],
+   "sources": [
+    "ops/reviews/live/illinois-nursing-home-resident-rights.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-nursing-home-resident-rights.md"
+   },
+   "done_utc": "2026-12-25T00:37Z"
   }
  ],
  "blocked": [],
@@ -43406,7 +43433,7 @@
   "picked": "ACQ-1653 done (PR #496); ACQ-1654, 1655, 1656, 1657, 1658 done (reader checks); ACQ-1650 done (PR #497); ACQ-1633 done; ACQ-1649 ready (row 1 built on drafts); ACQ-1652 waiting_on_data",
   "why": "Worked: live correction PR #496 (295.2010 notice), titles PR #497 (7 pages), discharge-hearing guide on drafts, all reader-verified; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1661 done 2026-12-25T00:35Z: VERDICT: no re-cut needed. FACT (25 Dec, this session): GitHub reports #496 mergeable, state clean. In a fresh clone of main 7fd3d5e (package 495 merged), git …",
+ "last_verified_action": "ACQ-1663 done 2026-12-25T00:37Z: Reader agent checked commit a3d9c90 (unpaid-bill steps on illinois-nursing-home-resident-rights). Quotations 16/16 found; 1 scope defect: the 3-401(d) steps re…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -44494,17 +44521,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScb9jN1NTRKnTTZEb8",
-   "utc": "2026-12-25T00:36Z",
+   "utc": "2026-12-25T00:37Z",
    "since_utc": "2026-12-25T00:28Z",
    "stock_ready_start": 41,
    "productive_min": 1,
    "deliverables": [
-    "verdict:PR #496"
+    "verdict:PR #496",
+    "verification:ops/reviews/live/illinois-nursing-home-resident-rights.md"
    ],
    "time_s": {
-    "tasks": 445
+    "tasks": 579
    },
-   "mark_utc": "2026-12-25T00:35:25Z",
+   "mark_utc": "2026-12-25T00:37:39Z",
    "current": {
     "what": "ACQ-1664",
     "since_utc": "2026-12-25T00:36Z"
