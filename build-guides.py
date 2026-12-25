@@ -31321,6 +31321,85 @@ GUIDES = [
             ]),
         ],
     },
+    # 25 Dec 2026 (ESCG worker ACQ-1659, part 1; ops/research/illinois-search-clusters-2026-12-24.md):
+    # the payer question as its own page, every source read on 25 Dec 2026.
+    {
+        "slug": "does-medicaid-pay-for-assisted-living-illinois",
+        "bridge": ("Who pays is one question; whether assisted living, Supportive "
+                   "Living or a nursing home is the right setting for your parent "
+                   "is another."),
+        "reviewed": "2026-12-25",
+        "title": "Does Medicaid Pay for Assisted Living in Illinois?",
+        "h1": "Does Medicaid pay for assisted living in Illinois?",
+        "desc": ("Not in a licensed Illinois assisted living: its contract must say so. "
+                 "Medicaid pays for care in Supportive Living; residents pay room and board."),
+        "intent": "paying / Medicaid",
+        "answer": ("<strong>Not in a licensed assisted living establishment.</strong> "
+                   "Illinois law requires its contract to state that medical "
+                   "assistance under the Illinois Public Aid Code (Medicaid) is not "
+                   "available to pay for services there, except for contracts in a "
+                   "state demonstration project. Illinois Medicaid&rsquo;s route to "
+                   "assisted-living-style care is the <strong>Supportive Living "
+                   "Program</strong>: Medicaid pays for the services, and the "
+                   "resident pays room and board."),
+        "sources": srcs("ilcs_al_90_cur", "ilcs_al_10_repo", "hfs_slp", "hfs_slf",
+                        "hfs_rb_2027"),
+        "body": [
+            ("What the law says about licensed assisted living", [
+                "<p>The Assisted Living and Shared Housing Act lists what every "
+                "assisted living contract must contain. Section 90(16) requires "
+                "&ldquo;a statement that medical assistance under Article V or "
+                "Article VI of the Illinois Public Aid Code is not available for "
+                "payment for services provided in an establishment, excluding "
+                "contracts executed with residents residing in licensed "
+                "establishments participating in the Department on Aging's "
+                "Comprehensive Care in Residential Settings Demonstration "
+                "Project&rdquo;. So unless the contract is one of that "
+                "project&rsquo;s, the contract itself tells you Medicaid will not "
+                "pay the assisted living bill.</p>",
+                "<p>The same Act keeps the two settings apart. Its definitions "
+                "say an assisted living establishment does not mean &ldquo;A "
+                "supportive living facility as described in Section 5-5.01a of "
+                "the Illinois Public Aid Code&rdquo;, and HFS&rsquo;s fact sheet "
+                "says certified Supportive Living providers are exempt from the "
+                "&ldquo;Assisted Living and Shared Housing Act&rdquo;.</p>",
+            ]),
+            ("Where Illinois Medicaid does pay: Supportive Living", [
+                "<p>HFS says the state &ldquo;developed the Supportive Living "
+                "Program (SLP) as an alternative to nursing home care for "
+                "low-income older persons and persons with physical disabilities "
+                "under Medicaid&rdquo;, and that &ldquo;The resident is responsible "
+                "for paying the cost of room and board at the facility.&rdquo; Its "
+                "fact sheet describes the program as serving older persons "
+                "(65 +) or persons with physical disabilities (ages 22-64) "
+                "&ldquo;who would otherwise need nursing facility care&rdquo;.</p>",
+                "<p>The money works in two parts. The fact sheet says "
+                "&ldquo;Each Medicaid-eligible resident must have income equal to "
+                "or greater than the current SSI and must contribute all but $120 "
+                "(PNA) each month to the provider for lodging and meals.&rdquo; "
+                "From 1 January 2027, HFS&rsquo;s notice of 7 December 2026 sets "
+                "the room and board amount for a single occupancy apartment at "
+                "&ldquo;$909.00 per resident per month&rdquo;. Most residents also "
+                "owe a share of the cost of care worked out from their income; "
+                "<a href=\"/guides/illinois-supportive-living-program/\">the "
+                "Supportive Living guide</a> shows how HFS calculates it.</p>",
+            ]),
+            ("What this means if a parent&rsquo;s money will run out", [
+                "<p>Medicaid will not start paying a licensed assisted living "
+                "bill when savings run low. The Medicaid choices are a "
+                "Supportive Living site, which means a move, or nursing home care "
+                "under Medicaid if your parent needs it; "
+                "<a href=\"/guides/illinois-medicaid-long-term-care/\">the "
+                "long-term care Medicaid guide</a> explains that route and "
+                "<a href=\"/guides/assisted-living-money-runs-out-illinois/\">what "
+                "to do when assisted living money runs out</a> covers the steps "
+                "in order. For questions about Supportive Living, the fact sheet "
+                "gives HFS&rsquo;s Bureau of Long-Term Care at "
+                "<strong>217-782-0545</strong> or <strong>844-528-8444</strong> "
+                "(toll free).</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -31701,6 +31780,13 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # 25 Dec 2026 (ESCG worker ACQ-1659): the Medicaid payer page; named from the
+    # money-runs-out guide (was the move-out guide, 10 inbound) and the Supportive
+    # Living guide (was the memory care payment guide, 4 inbound).
+    "does-medicaid-pay-for-assisted-living-illinois": [
+        "illinois-supportive-living-program",
+        "illinois-medicaid-long-term-care",
+        "assisted-living-money-runs-out-illinois"],
     # Report an Illinois home care agency (ESCG worker ACQ-1613, 24 Dec 2026).
     "report-illinois-home-care-agency": [
         "illinois-care-facility-complaint",
@@ -31898,7 +31984,7 @@ RELATED = {
         "medicare-fast-appeal-hospital-rehab-discharge"],
     "illinois-supportive-living-program": [
         "illinois-pace-program",
-        "pay-for-memory-care-illinois",
+        "does-medicaid-pay-for-assisted-living-illinois",
         "parent-serious-mental-illness-care-illinois"],
     # 11 Dec 2026 (ESCG worker ACQ-851): the closing guide replaces the
     # complaint guide here (the complaint guide keeps four other inbound links).
@@ -32244,7 +32330,7 @@ RELATED = {
         "what-illinois-assisted-living-must-provide"],
     "assisted-living-money-runs-out-illinois": [
         "reverse-mortgage-parent-assisted-living-nursing-home",
-        "illinois-assisted-living-involuntary-move-out",
+        "does-medicaid-pay-for-assisted-living-illinois",
         "illinois-medicaid-look-back-period"],
     # 12 Dec 2026 (ESCG worker ACQ-874): the medication guide replaces illinois-memory-care-assisted-living
     # here (it keeps five other inbound links).
@@ -33959,6 +34045,11 @@ CARDS = {
         "A free senior living adviser: who pays them?",
         "How one placement agency was paid, in the federal OIG's words, "
         "the questions to ask any helper and the free public lines."),
+    "does-medicaid-pay-for-assisted-living-illinois": (
+        "Paying with Medicaid",
+        "Does Medicaid pay for assisted living in Illinois?",
+        "Not in a licensed assisted living; where Illinois Medicaid does pay, "
+        "and what the resident still pays."),
 }
 
 
