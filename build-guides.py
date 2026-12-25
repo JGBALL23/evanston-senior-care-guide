@@ -1448,6 +1448,8 @@ SRC = {
     "ilcs_nh_3_422": ('Nursing Home Care Act, 210 ILCS 45/3-422 \u2014 hearing requested '
                       'after a transfer or discharge',
                       'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K3-422.html'),
+    "ilcs_nh_1_109": ('Nursing Home Care Act, 210 ILCS 45/1-109 \u2014 "Department" defined',
+                      'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K1-109.html'),
     "hfs_140_523": ('Illinois HFS rule, 89 Ill. Adm. Code 140.523 — Bed Reserves',
                     'https://www.ilga.gov/ftp/JCAR/AdminCode/089/089001400E05230R.html'),
     "ilcs_nh_3_401_1": ('Nursing Home Care Act, 210 ILCS 45/3-401.1 — Medicaid recipients '
@@ -13116,7 +13118,7 @@ GUIDES = [
                    "resident, CMS&rsquo;s guidance says this applies &ldquo;even if the residents have "
                    "outstanding Medicaid balances.&rdquo;"),
         "sources": srcs("cms_appendix_pp_232", "hfs_bedreserve_2012", "hfs_140_523",
-                        "ilcs_nh_3_401_1", "ilcs_nh_3_403", "ilcs_nh_3_422", "idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman"),
+                        "ilcs_nh_3_401_1", "ilcs_nh_3_403", "ilcs_nh_3_422", "ilcs_nh_1_109", "idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman"),
         "body": [
             ("The facility must give you written notice of its bed-hold policy", [
                 "<p>CMS&rsquo;s guidance to surveyors on 42 CFR 483.15(d) says "
@@ -13320,16 +13322,15 @@ GUIDES = [
                 "says: &ldquo;Within 10 days following transfer or discharge, the "
                 "facility or any resident transferred or discharged may send a "
                 "written request to the Department for a hearing under Section "
-                "3-703 to challenge the transfer or discharge.&rdquo; It adds that "
+                "3-703 to challenge the transfer or discharge.&rdquo; It adds: "
                 "&ldquo;The Department shall hold the hearing within 30 days of "
-                "receipt of the request&rdquo;, that &ldquo;No resident transferred "
-                "or discharged may be held liable for the charge for care which "
-                "would have been made had the resident remained in the "
-                "facility&rdquo;, and that &ldquo;The Department shall assist the "
-                "resident in returning to the facility if assistance is "
-                "requested.&rdquo; The 10 days run from the move, so call the "
-                "ombudsman at once if a facility will not take your parent "
-                "back.</p>",
+                "receipt of the request.&rdquo; In the Act, &ldquo;Department&rdquo; "
+                "means the Department of Public Health (Section 1-109). Section "
+                "3-422 does not say whether, for a parent the facility will not take "
+                "back from the hospital, the 10 days count from the hospital trip or "
+                "from the refusal. So send the written request to the Illinois "
+                "Department of Public Health as soon as the facility refuses, and "
+                "ask the ombudsman to help with it.</p>",
             ]),
             ("Who to call if the facility will not cooperate", [
                 "<p>The Illinois Department on Aging describes its Long-Term "
