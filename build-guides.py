@@ -31342,10 +31342,11 @@ GUIDES = [
         "title": "Paying Assisted Living During a Hospital Stay in Illinois",
         "h1": "Do we keep paying assisted living while Mom is in the hospital? What Illinois rules say",
         "desc": ("In licensed Illinois assisted living the contract sets the charge for "
-                 "days away. In Supportive Living, Medicaid pays up to 30 days a year."),
+                 "days away. In Supportive Living, Medicaid pays up to 30 days per fiscal year."),
         "intent": "paying / hospital stay",
-        "answer": ("<strong>In a licensed assisted living, the contract decides; in "
-                   "Supportive Living, a 30-day rule applies.</strong> For a licensed "
+        "answer": ("<strong>In a licensed assisted living, the contract decides; for "
+                   "a Medicaid resident in Supportive Living, a 30-day rule "
+                   "applies.</strong> For a licensed "
                    "Illinois assisted living or shared housing establishment, the "
                    "rules read for this guide do not set a charge for days away: "
                    "they require the contract to state &ldquo;any fee or charge for "
@@ -31377,7 +31378,8 @@ GUIDES = [
                 "a copy, and ask for its answer on the hospital days in writing.</p>",
             ]),
             ("If the care your parent needs changes after the hospital", [
-                "<p>The contract must also state &ldquo;The establishment&rsquo;s "
+                "<p>In a licensed assisted living or shared housing establishment, "
+                "the contract must also state &ldquo;The establishment&rsquo;s "
                 "responsibility to provide at least 30 days written notice before "
                 "the effective date of any change in a fee or charge.&rdquo; The "
                 "same item goes on: &ldquo;A licensee is not required to provide 30 "
@@ -31387,6 +31389,13 @@ GUIDES = [
                 "for that help can start without the 30 days&rsquo; notice, as long "
                 "as the change in needs is documented in the service plan. Ask to "
                 "see the updated service plan before you agree to a new rate.</p>",
+                "<p>That 30-day rule is in Part 295 and covers licensed assisted "
+                "living and shared housing. For a Medicaid resident of a Supportive "
+                "Living facility, HFS&rsquo;s rule says the payment rate the facility "
+                "receives from the Department for services &ldquo;shall constitute "
+                "the full and complete charge for services rendered&rdquo;, and "
+                "&ldquo;Additional payment, other than patient credits authorized "
+                "by the Department, may not be accepted.&rdquo;</p>",
             ]),
             ("Coming back from the hospital", [
                 "<p>Since 1 January 2026, Section 80 of the Assisted Living and "
@@ -31410,7 +31419,7 @@ GUIDES = [
                 "to leave</a> explains the written notice and how to ask for a "
                 "hearing.</p>",
             ]),
-            ("In Supportive Living: Medicaid pays for up to 30 days a year", [
+            ("In Supportive Living: Medicaid pays for up to 30 days per State fiscal year", [
                 "<p>Supportive Living facilities are certified by the Illinois "
                 "Department of Healthcare and Family Services (HFS) under Part 146 "
                 "of Title 89 of the Illinois Administrative Code, not licensed as "
@@ -31455,10 +31464,12 @@ GUIDES = [
                 "The rules above differ.</li>"
                 "<li>What does the contract say is charged for the days my parent "
                 "is in hospital, and is any of it refunded?</li>"
-                "<li>In Supportive Living: how many of the 30 days has my parent "
-                "already used, and what is the facility&rsquo;s policy if the stay "
+                "<li>In Supportive Living, if Medicaid pays: how many of the 30 days "
+                "has my parent already used this State fiscal year, and what is the "
+                "facility&rsquo;s policy if the stay "
                 "runs longer or ends in a nursing home?</li>"
-                "<li>If my parent will need more help on return, what will it cost, "
+                "<li>In a licensed assisted living: if my parent will need more help "
+                "on return, what will it cost, "
                 "and may we see the updated service plan?</li>"
                 "</ul>",
                 "<p>If your parent goes from hospital to a nursing home for a short "
@@ -34119,8 +34130,8 @@ CARDS = {
     "assisted-living-hospital-stay-charges-illinois": (
         "Costs",
         "Paying assisted living during a hospital stay",
-        "What the contract must say about days away, and Supportive Living's "
-        "30 days a year."),
+        "What the contract must say about days away, and the Medicaid 30 days "
+        "per fiscal year in Supportive Living."),
 }
 
 
