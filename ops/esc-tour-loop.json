@@ -590,7 +590,7 @@
    "done_when": "The build order holds the merged list with its evidence; the next six pages are in reader-verified pull requests against main; nothing in the queue waits on the drafts gate.",
    "status": "ready",
    "found_utc": "2026-12-25T00:30Z",
-   "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): (1) route taken: rows 4, 6, 17 and 3 went as live-page additions in review pull requests against main (#499, #498, #500, #501, each reader-verified), and the research's rank 1 as a new page on claude/medicaid-assisted-living-illinois-20261225 (under review, ACQ-1670). Nothing in the queue waits on the drafts gate. (2) merged: the section 'Merged order, 25 Dec 2026' of ops/research/build-order-2026-12-24.md holds one list, with overlaps named (Q1=row 10, Q2=row 14, Q5=row 17, Q7 close to row 24, Q16 twin of row 2) and the next thirteen in order, nearest decision first (Q6 private sitter or move out; Q7 and row 24 memory care move; row 14 hospital-stay charges; row 10 after #496; Q13; M1; M4 and M5; rows 7, 9, 2 with Q16; M8; M11; Q12). Left for done_when: the next six of that list as reader-verified pull requests. | 25 Dec (cse_014eaiSakfuHKZFisxb8Zw6S): of the merged list's next thirteen, items 1 (PR #507), 3 (new page assisted-living-hospital-stay-charges-illinois) and 8 and 9 together (new page nursing-home-discharge-next-place-illinois) were built this session. Items 6 (M1) and 7 (M4) are already on main, so no page is needed. Items 2, 10 and 13 and M5 are in #502, #504, #505 and #506. With #502, #504, #505, #506, #507 and the two new pages, the next six are reader-verified PRs once the two new pages' checks close. Left: item 4 (after #496), item 5 (check its overlap with #503 first), items 11 and 12. See the update at the end of ops/research/build-order-2026-12-24.md. | Later in the same session: item 11 (M8) became a new page, illinois-medicaid-denied-appeal, reader verified. Rows 7 and 9 are PR #509, M8 is PR #510."
+   "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): (1) route taken: rows 4, 6, 17 and 3 went as live-page additions in review pull requests against main (#499, #498, #500, #501, each reader-verified), and the research's rank 1 as a new page on claude/medicaid-assisted-living-illinois-20261225 (under review, ACQ-1670). Nothing in the queue waits on the drafts gate. (2) merged: the section 'Merged order, 25 Dec 2026' of ops/research/build-order-2026-12-24.md holds one list, with overlaps named (Q1=row 10, Q2=row 14, Q5=row 17, Q7 close to row 24, Q16 twin of row 2) and the next thirteen in order, nearest decision first (Q6 private sitter or move out; Q7 and row 24 memory care move; row 14 hospital-stay charges; row 10 after #496; Q13; M1; M4 and M5; rows 7, 9, 2 with Q16; M8; M11; Q12). Left for done_when: the next six of that list as reader-verified pull requests. | 25 Dec (cse_014eaiSakfuHKZFisxb8Zw6S): of the merged list's next thirteen, items 1 (PR #507), 3 (new page assisted-living-hospital-stay-charges-illinois) and 8 and 9 together (new page nursing-home-discharge-next-place-illinois) were built this session. Items 6 (M1) and 7 (M4) are already on main, so no page is needed. Items 2, 10 and 13 and M5 are in #502, #504, #505 and #506. With #502, #504, #505, #506, #507 and the two new pages, the next six are reader-verified PRs once the two new pages' checks close. Left: item 4 (after #496), item 5 (check its overlap with #503 first), items 11 and 12. See the update at the end of ops/research/build-order-2026-12-24.md. | Later in the same session: item 11 (M8) became a new page, illinois-medicaid-denied-appeal, reader verified. Rows 7 and 9 are PR #509, M8 is PR #510. Item 12 (M11): a paragraph on medicare-hospice-benefit-explained (140.469(e)), PR #511. Left: item 4 (after #496), item 5 (check #503 first)."
   },
   {
    "id": "ACQ-1662",
@@ -625,21 +625,6 @@
    "found_utc": "2026-12-25T00:40Z",
    "blocked_by": "the sheet's own rules collide: test_who_to_call_pdf.py requires every number on the guide page to be on the sheet, and the sheet must stay one page; the plain row (each number with the area the State gives it for, plus the center's warning) needs about 230 characters, and three attempts above about 180 characters pushed the sheet to two pages or split a number across lines",
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
-  },
-  {
-   "id": "ACQ-1692",
-   "task": "Verify the correction to medicare-hospice-benefit-explained (paragraph 'If your parent is on Illinois Medicaid in a nursing home') at commit c7c4366 on branch claude/hospice-nursing-home-medicaid-20261225: each changed sentence re-read against its source (89 Ill. Adm. Code 140.469 on ftp.ilga.gov) under the review rules.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify-live:medicare-hospice-benefit-explained:c7c4366",
-   "priority": 1,
-   "evidence": "Build commit c7c4366 (ACQ-1660 merged order item 12, M11).",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent)",
-   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/medicare-hospice-benefit-explained.md",
-   "status": "ready",
-   "found_utc": "2026-12-25T02:11Z"
   }
  ],
  "completed": [
@@ -44171,6 +44156,34 @@
    },
    "done_utc": "2026-12-25T02:11Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1692",
+   "task": "Verify the correction to medicare-hospice-benefit-explained (paragraph 'If your parent is on Illinois Medicaid in a nursing home') at commit c7c4366 on branch claude/hospice-nursing-home-medicaid-20261225: each changed sentence re-read against its source (89 Ill. Adm. Code 140.469 on ftp.ilga.gov) under the review rules.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:medicare-hospice-benefit-explained:c7c4366",
+   "priority": 1,
+   "evidence": "Build commit c7c4366 (ACQ-1660 merged order item 12, M11).",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/medicare-hospice-benefit-explained.md",
+   "status": "done",
+   "found_utc": "2026-12-25T02:11Z",
+   "result": "Reader agent checked c7c4366 on medicare-hospice-benefit-explained: the payer-scope correction holds against 140.469(a) to (i); quotecheck 2/2. Corrections verified. Review PR #511 opened (M11).",
+   "verdicts": [
+    "corrections verified"
+   ],
+   "sources": [
+    "ops/reviews/live/medicare-hospice-benefit-explained.md"
+   ],
+   "deliverable": {
+    "type": "pr",
+    "ref": "511"
+   },
+   "done_utc": "2026-12-25T02:13Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -44181,7 +44194,7 @@
   "picked": "ACQ-1661 done; ACQ-1663 to ACQ-1680 reader tasks done (4 reopened and corrected); ACQ-1651 dropped (taken over); ACQ-1662 waiting_on_data (25 Dec row); ACQ-1667 blocked (one-page and all-numbers rules collide); ACQ-1649, ACQ-1659, ACQ-1660 progress recorded, still ready",
   "why": "Worked: 9 reader-verified review PRs (#498-#506) answering Illinois rule questions, incl. new Medicaid payer page #503; #496 needs no re-cut; 24 Dec scoreboard row; stopped: context-full; resume: next session continues the build order"
  },
- "last_verified_action": "ACQ-1691 done 2026-12-25T02:11Z: Reader agent checked 69ce6ea (Illinois Medicaid hospice add-on paragraph on medicare-hospice-benefit-explained, M11): quotation exact, ICF/SNF gloss holds, 140…",
+ "last_verified_action": "ACQ-1692 done 2026-12-25T02:13Z: Reader agent checked c7c4366 on medicare-hospice-benefit-explained: the payer-scope correction holds against 140.469(a) to (i); quotecheck 2/2. Corrections ver…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -45269,10 +45282,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSakfuHKZFisxb8Zw6S",
-   "utc": "2026-12-25T02:11Z",
+   "utc": "2026-12-25T02:13Z",
    "since_utc": "2026-12-25T01:18Z",
    "stock_ready_start": 41,
-   "productive_min": 47,
+   "productive_min": 50,
    "deliverables": [
     "verification:ops/reviews/live/private-caregiver-in-assisted-living-illinois.md",
     "pr:507",
@@ -45284,16 +45297,13 @@
     "pr:509",
     "review_packet:ops/reviews/illinois-medicaid-denied-appeal.md",
     "pr:510",
-    "verification:ops/reviews/live/medicare-hospice-benefit-explained.md"
+    "verification:ops/reviews/live/medicare-hospice-benefit-explained.md",
+    "pr:511"
    ],
    "time_s": {
-    "tasks": 3188
+    "tasks": 3343
    },
-   "mark_utc": "2026-12-25T02:11:08Z",
-   "current": {
-    "what": "ACQ-1692",
-    "since_utc": "2026-12-25T02:11Z"
-   }
+   "mark_utc": "2026-12-25T02:13:43Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
@@ -57052,9 +57062,10 @@
      507,
      508,
      509,
-     510
+     510,
+     511
     ],
-    "owner_open": 16,
+    "owner_open": 17,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T18:58Z",
     "last_plan_result": "Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry for licensed agencies: +1 build. Other non-local queries (advance directive, POA, Medicare and assisted living, look-back penalty, dental, …",
