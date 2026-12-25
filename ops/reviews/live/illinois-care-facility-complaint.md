@@ -230,3 +230,6 @@ Quotations checked: 5 in the changed sentences (14 FOUND on the page). Claims sc
 Reader: agent (independent reader, 25 Dec 2026)
 
 Reopened: under "In assisted living: what the establishment must do, and how fast IDPH looks", the complaint-timetable sentence and the findings sentence do not say they are the assisted living rule (nursing homes: findings within 10 days under 210 ILCS 45/3-702(e)); "other complaints within 30 days" implies an on-site visit the rule (295.1090(b)-(c)) does not promise; "with the right to appeal" implies the complainant's right where the rule names no one; and the new figures carry no 25 December 2026 read date while the page says every figure was read 25 November 2026. Corrected sentences above.
+
+Reader: agent in cse_014eaiScDH5y768xSb8jMbkq
+Corrections applied: claude/al-abuse-report-20261225 5f52e0d, 2026-12-25, cse_014eaiScDH5y768xSb8jMbkq (3 corrections, 1 addition)
