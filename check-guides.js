@@ -259,6 +259,15 @@ function isPrimarySource(href) {
 const ELDERWERKS_OWN = ["elderwerks.org/about/default.aspx", "elderwerks.org/default.aspx",
   "elderwerks.org/list.aspx", "elderwerks.org/contact.aspx"];
 const OWN_SERVICE_SOURCES = {
+  // Legal Aid Chicago and the Illinois State Bar Association's Illinois Lawyer
+  // Finder: each one's own pages, for its own service, who it serves, what it
+  // costs to use and how to reach it, never a rule or a statement of law. Added
+  // 25 Dec 2026 by the ESCG worker (ACQ-1630) under the owner's source rule of
+  // 15 Dec 2026; named under 'Tests changed' in its review pull request; drop
+  // this entry and the paragraph "Free and low-cost help with the application in
+  // Cook County" to leave it out.
+  "illinois-medicaid-long-term-care": ["legalaidchicago.org/get-help/",
+    "isba.org/public/illinoislawyerfinder", "isba.org/public/phonereferral"],
   // Hospitals near Evanston (Endeavor Health and Saint Francis Hospital,
   // Evanston): each hospital's own offices, numbers, addresses and its own
   // patient rights page, never a medical, quality or statistical statement.
@@ -416,9 +425,12 @@ const FIG = {
   "$6,219": "assisted-living-cost-illinois",
   "$8,304": "assisted-living-cost-illinois",
   "$9,216": "assisted-living-cost-illinois",
-  "$1,736": "does-medicare-pay-for-senior-care",
-  "$217": "does-medicare-pay-for-senior-care",
-  "$17,360": "does-medicare-pay-for-senior-care",
+  /* 25 Dec 2026 (ESCG worker ACQ-1659): re-pinned from does-medicare-pay-for-senior-care
+     to does-medicare-pay-for-nursing-home-care, where the skilled-stay costs now live
+     (figures re-read on Medicare.gov's SNF and costs pages that day). */
+  "$1,736": "does-medicare-pay-for-nursing-home-care",
+  "$217": "does-medicare-pay-for-nursing-home-care",
+  "$17,360": "does-medicare-pay-for-nursing-home-care",
   "$120": "illinois-supportive-living-program",
   "$874": "illinois-supportive-living-program",
   "$625.50": "illinois-supportive-living-program",
@@ -716,8 +728,13 @@ check("IL guide: a shared phone number is flagged as not the community's, on one
    spouse's age of 65 and the end of yearly reapplication in Cook County from
    35 ILCS 200/15-170, read on 13 December 2026, so the
    footnote names that exception as well. Nothing else in the check changes. */
+/* Re-pinned 2026-12-25 (ESCG worker ACQ-1649; reader check of 25 Dec 2026 in
+   ops/reviews/live/independent-living-evanston.md, correction 2): the guide now
+   states the floating license's 80% and age 55 from 210 ILCS 9/32, read on
+   25 December 2026, so the footnote names that exception as well. Nothing else
+   in the check changes. */
 check("IL guide: the sources footnote says the listing-website figures did not come from the listed sources",
-  /Every figure on this page was read from the source listed above on 6 November 2026, except the listing-website figures under &ldquo;Looking in Evanston&rdquo;, which were read from those websites the same day, the IRS figures under &ldquo;If the house will pay for the move&rdquo;, read from IRS Publication 523 on 5 December 2026, the ILHousingSearch.org call-center number and hours, read from that site on 7 December 2026, and the spouse&rsquo;s age of 65 and the end of yearly reapplication in Cook County in the Property Tax Code, read from 35 ILCS 200\/15-170 on 13 December 2026\./.test(ilFlat));
+  /Every figure on this page was read from the source listed above on 6 November 2026, except the listing-website figures under &ldquo;Looking in Evanston&rdquo;, which were read from those websites the same day, the IRS figures under &ldquo;If the house will pay for the move&rdquo;, read from IRS Publication 523 on 5 December 2026, the ILHousingSearch.org call-center number and hours, read from that site on 7 December 2026, and the spouse&rsquo;s age of 65 and the end of yearly reapplication in Cook County in the Property Tax Code, read from 35 ILCS 200\/15-170 on 13 December 2026, and the 80% of residents aged 55 or older for a floating license, read from the Assisted Living and Shared Housing Act, 210 ILCS 9\/32, on 25 December 2026\./.test(ilFlat));
 /* Re-pinned 2026-11-27 (accuracy audit ops/reviews/live/assisted-living-cost-illinois.md C1):
    the cost guide's Trulee Evanston prices were read on 12 Nov 2026, not on its
    4 Nov review date, so its footnote now names that exception too. Still exact:
@@ -821,8 +838,11 @@ check("Benefit Access guide: the sources footnote dates the license plate fee fi
   /Every figure on this page was read from the source listed above on 25 November 2026, except the license plate fee figures \(\$10 and \$24\), read on 18 December 2026, and the Skokie, Niles and Maine Township office details, read on 24 December 2026\./.test(flat(page["illinois-benefit-access-program"])));
 check("home care guide: the sources footnote dates the wage rules to 16 December 2026",
   /Every figure on this page was read from the source listed above on 27 November 2026, except the federal and Illinois wage rules in the section on round-the-clock care at home, read from the Department of Labor pages on 16 December 2026\./.test(flat(page["home-care-or-assisted-living-illinois"])));
-check("fast-appeal guide: the sources footnote dates the City of Chicago SHIP help line to 17 December 2026",
-  /Every figure on this page was read from the source listed above on 29 November 2026, except the City of Chicago&rsquo;s SHIP help line, read from the City of Chicago page on 17 December 2026\./.test(flat(page["medicare-fast-appeal-hospital-rehab-discharge"])));
+// 24 Dec 2026 (ESCG worker ACQ-1649, row 5 of the build order): the footnote also
+// dates the Illinois five-day and two-day notices of 210 ILCS 45/3-401.1(a-5)(3),
+// added as a new section, read on 24 December 2026. The SHIP date is pinned as before.
+check("fast-appeal guide: the sources footnote dates the City of Chicago SHIP help line to 17 December 2026 and the Illinois five-day and two-day notices to 24 December 2026",
+  /Every figure on this page was read from the source listed above on 29 November 2026, except the City of Chicago&rsquo;s SHIP help line, read from the City of Chicago page on 17 December 2026, and the Illinois five-day and two-day notices, read from 210 ILCS 45\/3-401\.1 on 24 December 2026\./.test(flat(page["medicare-fast-appeal-hospital-rehab-discharge"])));
 check("medical-equipment guide: the sources footnote dates the home oxygen figures to 15 December 2026",
   /Every figure on this page was read from the source listed above on 17 November 2026, except the home oxygen figures, read from Medicare\.gov&rsquo;s oxygen page on 15 December 2026\./.test(flat(page["medicare-durable-medical-equipment-coverage"])));
 check("meals guide: the sources footnote dates the City of Evanston group-dining details to 15 December 2026",
@@ -951,7 +971,17 @@ check("styles.css: the tour button's one rule is scoped and only centres its lab
   (ilCss.match(/tour-cta[^{]*\{[^}]*\}/g) || []).length === 1);
 
 /* ---- OWNER FINDING 3, 2026-10-18: skilled coverage is not custodial ---- */
-const med = page["does-medicare-pay-for-senior-care"];
+/* 25 Dec 2026 (ESCG worker ACQ-1659): the skilled-stay sections moved, word for word,
+   from does-medicare-pay-for-senior-care (now about assisted living alone) to the new
+   does-medicare-pay-for-nursing-home-care, so every check of findings 3 and 4 is
+   re-pinned to that page. No check was removed or loosened. The assisted living page
+   must still say assisted living is custodial and pays $0: pinned just below. */
+const med = page["does-medicare-pay-for-nursing-home-care"];
+const medAL = page["does-medicare-pay-for-senior-care"];
+check("the assisted living Medicare page still says Medicare pays $0 and why",
+  flat(medAL).indexOf("Medicare pays $0 toward assisted living") !== -1 &&
+  lc(medAL).indexOf("assisted living is custodial care") !== -1 &&
+  medAL.indexOf('href="/guides/does-medicare-pay-for-nursing-home-care/"') !== -1);
 check("custodial care is named in the answer", lc(med).indexOf("long-term custodial") !== -1);
 /* 2026-11-26: re-pinned to Medicare.gov's own definition. The page attributed
    "licensed professionals" to Medicare; the SNF care page says "professionals or
@@ -1700,8 +1730,12 @@ const ORIGINAL_UNCHANGED = [
    extended that day with Part B caregiver training (Medicare.gov coverage page and
    Medicare & You 2027, pp. 37 and 39, read 5 Dec 2026), so its reviewed date moved;
    its "listed" date stays 2026-10-18. ESCG worker ACQ-423. */
+/* 25 Dec 2026: re-pinned from 5 December 2026 to 25 December 2026. The guide was cut
+   to assisted living alone that day and its skilled-stay half moved to
+   does-medicare-pay-for-nursing-home-care (ESCG worker ACQ-1659); its "listed" date
+   stays 2026-10-18. */
 check("the Medicare guide is dated the day it was re-verified",
-  dates[SLUGS.indexOf("does-medicare-pay-for-senior-care")] === "5 December 2026",
+  dates[SLUGS.indexOf("does-medicare-pay-for-senior-care")] === "25 December 2026",
   String(dates[SLUGS.indexOf("does-medicare-pay-for-senior-care")]));
 check("the original five that were not re-verified keep their 2026-10-18 date",
   ORIGINAL_UNCHANGED.every((s) => dates[SLUGS.indexOf(s)] === "18 October 2026"),
