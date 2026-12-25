@@ -4375,7 +4375,9 @@ GUIDES = [
                            "spouse&rsquo;s age of 65 and the end of yearly "
                            "reapplication in Cook County in the Property Tax "
                            "Code, read from 35 ILCS 200/15-170 on 13 December "
-                           "2026"),
+                           "2026, and the 80% of residents aged 55 or older for a "
+                           "floating license, read from the Assisted Living and "
+                           "Shared Housing Act, 210 ILCS 9/32, on 25 December 2026"),
         # The tour line's "how a request is handled" link lands here.
         "section_ids": {"Two ways to go from here": "two-ways"},
         "after_section": {"Visiting, and what a brochure cannot tell you": TOUR_CHECKLIST},
@@ -4447,7 +4449,11 @@ GUIDES = [
                 "designated as licensed units&rdquo;, and that such a building &ldquo;must "
                 "keep a current written list of those units designated under the floating "
                 "license.&rdquo; An apartment can be designated only if it and its resident "
-                "meet the Act&rsquo;s requirements. So if your parent may need care later, "
+                "meet the requirements of the Act and its rules. All mandatory services must "
+                "be made available to residents of licensed apartments. If a resident wants "
+                "services in an apartment that is not licensed and the apartment qualifies, "
+                "the building must tell the resident that it has to be licensed, and the "
+                "Act&rsquo;s requirements met, before services can be given there. So if your parent may need care later, "
                 "ask whether the building has a floating license, whether their apartment "
                 "could be designated, and what the services would cost.</p>"
             ]),
