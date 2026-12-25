@@ -1,0 +1,321 @@
+#!/usr/bin/env python3
+"""Writes /senior-living-evanston/index.html from data/evanston-communities.json.
+
+DRAFT FOR THE OWNER'S REVIEW (25 Dec 2026). The page names every senior
+community with an Evanston address, by kind of care, so it is his decision
+(his words of 19 Dec 2026: "Prepare the widened Line D community comparison
+pages for my review before publication."). It is never built into a package
+until he says yes to it by name.
+
+What the page is, and what it is not:
+- One card per community in each kind of care it offers, in alphabetical
+  order. The same facts for every community of a kind, each from the public
+  record or the community's own site, with the day it was read.
+- No ranking, no score, no "best", no recommendation, no price. The owner,
+  5 Dec 2026: communities are never ranked or recommended.
+- Each card links to the community's own contact or tour page. Westminster
+  Place also has this guide's own request form, with the disclosure the site
+  already uses.
+- Nothing is counted that the site does not count today. Counting a click to
+  a community's own site is a separate proposal (the privacy notice is his).
+
+Run from the repository root:  python3 tools/build_hub.py
+Then python3 build-guides.py copies it to _dist (SHARED_ASSETS).
+"""
+import io, json, os, sys
+
+SITE = "https://evanstonseniorcareguide.com"
+SLUG = "senior-living-evanston"
+OUT = os.path.join(SLUG, "index.html")
+DATA = os.path.join("data", "evanston-communities.json")
+
+TITLE = "Senior Living in Evanston, IL: Communities by Kind of Care"
+DESC = ("The 16 senior communities with an Evanston address, by kind of care: "
+        "assisted living, memory care, independent living, nursing homes and "
+        "affordable senior apartments. Public records, no ranking, no sign-up.")
+
+# kind key -> (anchor, heading, short label for the chips)
+KINDS = [
+    ("assisted", "assisted-living", "Assisted living", "Assisted living"),
+    ("memory", "memory-care", "Memory care", "Memory care"),
+    ("independent", "independent-living", "Independent living and 55+ apartments", "Independent living"),
+    ("nursing", "nursing-homes", "Nursing homes and short-term rehab", "Nursing home or rehab"),
+    ("affordable", "affordable-senior-apartments", "Affordable senior apartments", "Affordable apartments"),
+]
+
+# A deeper page for a kind is linked only when it exists in the build, so the
+# page never points at a draft that has not been published.
+DEEPER = {
+    "assisted": [("assisted-living-evanston/index.html", "/assisted-living-evanston/",
+                  "How to compare assisted living in Evanston: licenses, costs and tour questions")],
+    "memory": [("guides/memory-care-evanston/index.html", "/guides/memory-care-evanston/",
+                "Memory care in Evanston: how to check, compare and pay")],
+    "independent": [("guides/independent-living-evanston/index.html", "/guides/independent-living-evanston/",
+                     "Independent living in Evanston: what it is and what to ask"),
+                    ("guides/life-plan-communities-evanston/index.html", "/guides/life-plan-communities-evanston/",
+                     "Life plan communities in Evanston: what each one says")],
+    "nursing": [("guides/nursing-homes-evanston/index.html", "/guides/nursing-homes-evanston/",
+                 "Nursing homes and short-term rehab in Evanston: what to check and what Medicare pays")],
+    "affordable": [],
+}
+PRICES = ("guides/assisted-living-cost-evanston/index.html", "/guides/assisted-living-cost-evanston/",
+          "What each Evanston community publishes about price")
+
+NAV = """<nav class="nav" aria-label="Primary">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="Evanston Senior Care Guide, home">
+      <span class="brand__mark" aria-hidden="true">
+        <img class="brand__logo" src="/favicon-180.png" width="34" height="34"
+             alt="" decoding="async" />
+      </span>
+      <span class="brand__text">
+        <span class="brand__name">Evanston Senior Care</span>
+        <span class="brand__sub">Evanston, Illinois</span>
+      </span>
+    </a>
+    <div class="nav__links">
+      <a href="/senior-living-evanston/" aria-current="page">Communities</a>
+      <a href="/#cost">Costs</a>
+      <a href="/#paying-nav"><span class="nav__long">Paying for care</span><span class="nav__short">How to pay</span></a>
+      <a href="/#tour">Tour questions</a>
+      <a href="/guides/">Care Guides</a>
+      <button class="nav__toggle" id="navToggle" type="button"
+              aria-expanded="false" aria-controls="navMenu">
+        <span class="nav__toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        Menu
+      </button>
+      <a class="nav__cta" href="/#assessment"><span class="nav__cta-long">Which care fits?</span><span class="nav__cta-short">6 questions</span></a>
+    </div>
+  </div>
+  <div class="nav__menu" id="navMenu" hidden>
+    <div class="wrap">
+      <a href="/">Home</a>
+      <a href="/senior-living-evanston/">Evanston communities</a>
+      <a href="/#cost">Costs</a>
+      <a href="/#paying-nav">Paying for care</a>
+      <a href="/#tour">Tour questions</a>
+      <a href="/#levels">Levels of living &amp; care</a>
+      <a href="/guides/">Care Guides</a>
+      <a href="/#assessment">Start assessment</a>
+    </div>
+  </div>
+</nav>"""
+
+
+def facts(kind, c, read):
+    k = c["kinds"][kind]
+    if kind == "assisted":
+        name = k.get("record_name")
+        rec = (" The State&rsquo;s record is under the name %s." % name) if name else ""
+        return ("On the State&rsquo;s list of licensed assisted living establishments. "
+                "%s. Alzheimer&rsquo;s Special Care Program: %s.%s"
+                % (k["units"][0].upper() + k["units"][1:], k["program"], rec),
+                "Illinois Department of Public Health lookup, read %s" % read["idph"])
+    if kind == "memory":
+        return ("The State&rsquo;s assisted living record lists an Alzheimer&rsquo;s Special "
+                "Care Program here: %s." % k["units"],
+                "Illinois Department of Public Health lookup, read %s" % read["idph"])
+    if kind == "nursing":
+        only = " Certified for Medicare only." if k.get("medicare_only") else ""
+        return ("Medicare&rsquo;s overall rating: %d of 5. %d certified beds.%s"
+                % (k["rating"], k["beds"], only),
+                "Medicare&rsquo;s data of %s, read %s" % (read["cms_data"], read["cms"]))
+    if kind == "independent":
+        return (k["fact"], "Its own site, read %s" % read["own_sites"])
+    if kind == "affordable":
+        src = "HUD&rsquo;s record" if k.get("source") == "hud" else "The Housing Authority of Cook County&rsquo;s page"
+        return (k["fact"], "%s, read %s" % (src, read["hud"]))
+    raise SystemExit("unknown kind " + kind)
+
+
+def card(kind, c, read):
+    fact, src = facts(kind, c, read)
+    out = ['      <li class="place" id="%s-%s">' % (kind, c["slug"]),
+           '        <h3 class="place__name">%s%s</h3>' % (c["name"], "*" if c.get("employer") else ("&dagger;" if c.get("group_note") else "")),
+           '        <p class="place__addr">%s, Evanston</p>' % c["address"],
+           '        <p class="place__fact">%s</p>' % fact,
+           '        <p class="place__src">%s.</p>' % src]
+    if c.get("address_note") and kind in ("assisted", "nursing") and not c.get("employer"):
+        out.append('        <p class="place__src">%s</p>' % c["address_note"])
+    acts = []
+    if c.get("contact"):
+        acts.append('<a class="place__go" href="%s" target="_blank" rel="noopener">%s <span aria-hidden="true">&#8599;</span></a>'
+                    % (c["contact"]["url"], c["contact"]["label"]))
+    elif c.get("phone_record"):
+        acts.append('<span class="place__tel">Telephone on HUD&rsquo;s record: %s</span>' % c["phone_record"])
+    if c.get("employer"):
+        # ?tour=form is the plain shortcut: a recognised interest (?tour=assisted) would be counted as a guide's
+        # pathway (app.js, FUNNEL.guideTour), which this page is not.
+        acts.append('<a class="place__go place__go--form" href="/?tour=form#plan-visit">Ask about a tour through this guide</a>')
+    if acts:
+        out.append('        <p class="place__acts">%s</p>' % "\n          ".join(acts))
+    out.append('      </li>')
+    return "\n".join(out)
+
+
+INTRO = {
+    "assisted": "Illinois licenses assisted living. These are the establishments on the State&rsquo;s list with an Evanston address.",
+    "memory": ("On the State&rsquo;s assisted living record, memory care shows as an Alzheimer&rsquo;s Special Care Program. "
+               "These are the Evanston establishments whose record lists one. A nursing home can also have a dementia "
+               "unit: ask each place which license its memory care is under."),
+    "independent": ("Housing with services, not care. It has no state care license that this guide could find, so each line "
+                    "below is what the community says about itself."),
+    "nursing": ("The eight Evanston nursing homes on Medicare&rsquo;s list. The overall rating is Medicare&rsquo;s own, from one to "
+                "five stars; it changes, so read each record on Care Compare before you decide."),
+    "affordable": ("Apartments with federal rent assistance for older people; one of the four also houses people with "
+                   "disabilities. Ask each one whether it is taking applications and how its waiting list works."),
+}
+
+
+def build():
+    d = json.load(io.open(DATA, encoding="utf-8"))
+    read = d["read"]
+    comms = sorted(d["communities"], key=lambda c: c["name"].lower().replace("the ", "", 1) if c["name"].lower().startswith("the ") else c["name"].lower())
+    n = len(comms)
+    count = {k: sum(1 for c in comms if k in c["kinds"]) for k, _, _, _ in KINDS}
+
+    chips = "\n".join('      <a class="kinds__chip" href="#%s">%s <span>%d</span></a>' % (anchor, short, count[k])
+                      for k, anchor, _, short in KINDS)
+    sections = []
+    for k, anchor, heading, _ in KINDS:
+        deeper = [(href, label) for path, href, label in DEEPER[k] if os.path.isfile(os.path.join("_dist", path))]
+        if k == "assisted" and os.path.isfile(os.path.join("_dist", PRICES[0])):
+            deeper.append((PRICES[1], PRICES[2]))
+        more = ""
+        if deeper:
+            more = ('    <p class="kind__more">Going deeper: %s.</p>\n'
+                    % "; ".join('<a href="%s">%s</a>' % (h, l) for h, l in deeper))
+        cards = "\n".join(card(k, c, read) for c in comms if k in c["kinds"])
+        extra = ""
+        if k == "memory":
+            extra = ('    <p class="kind__note">Westminster Place and ALIYA of Evanston also describe memory care on their own '
+                     'sites. Neither appears with an Alzheimer&rsquo;s Special Care Program on the State&rsquo;s assisted living '
+                     'lookup read %s, so ask each one how its memory care is licensed.</p>\n' % read["idph"])
+        sections.append(
+            '  <section class="kind" id="%s" aria-labelledby="%s-h">\n'
+            '    <h2 class="kind__h" id="%s-h">%s <span class="kind__n">%d in Evanston</span></h2>\n'
+            '    <p class="kind__intro">%s</p>\n%s'
+            '    <ul class="places">\n%s\n    </ul>\n%s'
+            '  </section>' % (anchor, anchor, anchor, heading, count[k], INTRO[k], more, cards, extra))
+
+    jsonld = {
+        "@context": "https://schema.org", "@type": "CollectionPage",
+        "name": TITLE, "description": DESC, "url": "%s/%s/" % (SITE, SLUG),
+        "inLanguage": "en-US", "isAccessibleForFree": True,
+        "about": {"@type": "Thing", "name": "Senior living communities in Evanston, Illinois"},
+        "author": {"@type": "Person", "name": "Joseph Gonzales",
+                   "description": "Creator of Evanston Senior Care Guide, an independent educational resource for families near Evanston, Illinois."},
+        "publishingPrinciples": SITE + "/sourcing/",
+        "mainEntity": {"@type": "ItemList", "numberOfItems": n,
+                       "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": c["name"].replace("&rsquo;", "'")}
+                                           for i, c in enumerate(comms)]},
+    }
+    src_items = "\n".join(
+        '        <li>%s</li>' % (('<a href="%s" target="_blank" rel="noopener">%s</a>' % (s["url"], s["label"])) if s.get("url") else s["label"])
+        for key, s in d["sources"].items())
+
+    page = """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="max-image-preview:large" />
+<title>%(title)s | Evanston Senior Care Guide</title>
+<meta name="description" content="%(desc)s" />
+<meta name="theme-color" content="#001e44" />
+<link rel="canonical" href="%(site)s/%(slug)s/" />
+<meta property="og:title" content="%(title)s" />
+<meta property="og:description" content="%(desc)s" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="%(site)s/%(slug)s/" />
+<meta property="og:site_name" content="Evanston Senior Care Guide" />
+<meta property="og:image" content="%(site)s/og-card.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Evanston Senior Care Guide: senior living communities in Evanston, by kind of care." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="%(site)s/og-card.png" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/styles.css" />
+<script type="application/ld+json">
+%(jsonld)s
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+%(nav)s
+<main class="band" id="main">
+  <div class="wrap hub">
+    <p class="eyebrow"><a href="/">Evanston Senior Care Guide</a> &middot; Evanston communities</p>
+    <h1 class="h2">Senior living in Evanston, Illinois: the communities, by kind of care</h1>
+    <p class="hub__dek">%(n_word)s places with an Evanston address, each with what the public record or its own site says and a link to its own contact page. Alphabetical, the same facts for every place of a kind, nothing ranked.</p>
+    <nav class="kinds" aria-label="Kinds of care on this page">
+%(chips)s
+    </nav>
+    <p class="hub__key">Not sure which kind of care fits? <a href="/#assessment">Six questions, about two minutes</a>. No name, no email and no phone number.</p>
+    <p class="hub__key">* I work at Westminster Place and run this guide independently. <a href="#independent-disclosure">Read the disclosure.</a> &dagger; Ten Twenty Grove is listed among the locations on Presbyterian Living&rsquo;s website, which also carries Westminster Place.</p>
+
+%(sections)s
+
+  <section class="kind" id="plan-your-visits" aria-labelledby="visits-h">
+    <h2 class="kind__h" id="visits-h">Before you visit</h2>
+    <p class="kind__intro">Ask each place three things before you go: whether it is taking new residents at the level of care you need, how long the wait is, and what the full monthly price includes. Then take the same questions to every visit.</p>
+    <p><a class="btn btn--dark" href="/downloads/senior-living-tour-checklist.pdf" download="Senior-Living-Tour-Checklist.pdf">Download the one-page tour checklist</a></p>
+    <p class="visit__fine">A PDF to print. No email or sign-up. <a href="/#cost">What each kind of care costs in Illinois</a> &middot; <a href="/#paying-nav">Programs that may help pay</a></p>
+  </section>
+
+  <section class="res__block" id="independent-disclosure">
+    <h2 class="res__h">One of these is where I work</h2>
+    <p><strong>Disclosure:</strong> I work at Westminster Place, but independently created this guide. This is not Westminster's official website, and I receive no referral fees from Westminster Place. Other communities may suit your family better; the state's facility lookup is a neutral place to find alternatives. If you use this site's tour inquiry form, read its disclosure and consent before sending any details.</p>
+    <p>Westminster Place is the only community here with a request form on this guide. Every other link on a card opens that community&rsquo;s own site.</p>
+  </section>
+
+  <section class="res__block">
+    <h2 class="res__h">How this list was made, and what is not on it</h2>
+    <p>Assisted living comes from the State&rsquo;s licensing lookup, nursing homes from Medicare&rsquo;s own data, affordable apartments from HUD and the Housing Authority of Cook County, and independent living from each community&rsquo;s own site, because Illinois keeps no record of it. The State&rsquo;s Supportive Living list for Cook County names no Evanston setting.</p>
+    <p>A place is listed when a record or its own site gives it an Evanston address. The assisted living and nursing home sections follow the State&rsquo;s and Medicare&rsquo;s lists in full as of the dates below. Independent living and affordable apartments have no single public list, so those sections hold the places found and checked so far and may not be complete. A place is not judged, scored or recommended. If something here is wrong or missing, write to <a href="mailto:hello@evanstonseniorcareguide.com">hello@evanstonseniorcareguide.com</a>.</p>
+    <ul class="res__list">
+%(src_items)s
+    </ul>
+    <p class="visit__fine">State and Medicare records read %(idph)s and %(cms)s; communities&rsquo; own sites read %(own)s. Licenses, ratings, services and availability change; verify each directly. Educational information, not medical, legal or financial advice.</p>
+    <p class="visit__fine"><a href="/sourcing/">How these guides are researched, written and checked</a></p>
+  </section>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot__name">Evanston Senior Care Guide</p>
+    <p>Evanston Senior Care Guide is an independent educational resource
+      and currently receives no referral fees or commissions. It is not a
+      Westminster Place website and does not speak for Westminster Place.
+      Nothing is passed to them unless you tick the
+      permission box on the tour form.</p>
+    <p class="foot__fine">These guides are educational and are not medical,
+      legal or financial advice. Confirm anything that matters with the agency,
+      plan or provider directly. <a class="foot__link" href="/privacy.html">Privacy
+      notice</a></p>
+  </div>
+</footer>
+
+<script src="/nav.js"></script>
+</body>
+</html>
+""" % {
+        "title": TITLE, "desc": DESC, "site": SITE, "slug": SLUG, "nav": NAV,
+        "jsonld": json.dumps(jsonld, indent=2, ensure_ascii=False),
+        "n_word": {16: "Sixteen"}.get(n, str(n)), "chips": chips,
+        "sections": "\n\n".join(sections), "src_items": src_items,
+        "idph": read["idph"], "cms": read["cms"], "own": read["own_sites"],
+    }
+    os.makedirs(SLUG, exist_ok=True)
+    io.open(OUT, "w", encoding="utf-8", newline="\n").write(page)
+    print("wrote %s: %d communities; %s" % (OUT, n, ", ".join("%s %d" % (k, count[k]) for k, _, _, _ in KINDS)))
+
+
+if __name__ == "__main__":
+    build()

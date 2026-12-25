@@ -370,6 +370,16 @@ const WP_LINES = {
 const WP_GENERAL = { label: "General Inquiries",
                      tel: "8475703422", display: "(847) 570-3422" };
 
+/* The section of /senior-living-evanston/ for each care level (front-door
+   proposal of 25 Dec 2026). */
+const HUB_ANCHOR = {
+  independent: "independent-living",
+  assisted: "assisted-living",
+  memory: "memory-care",
+  skilled: "nursing-homes",
+  rehab: "nursing-homes",
+};
+
 function westminsterLine(levelId) {
   return WP_LINES[levelId] || WP_GENERAL;
 }
@@ -954,6 +964,14 @@ function renderResult() {
 
       <section class="res__block local">
         <h4 class="res__h">Considering ${esc(level.name.toLowerCase())} in Evanston?</h4>
+        ${/* Front-door proposal of 25 Dec 2026 (owner's review): the result
+             named one community, the one where the author works. It now
+             points first to the page of Evanston communities of this
+             kind; the Westminster Place card below is unchanged. */ ""}
+        <p class="local__all"><a href="/senior-living-evanston/#${HUB_ANCHOR[level.id] || ""}">See
+          the Evanston communities for ${esc(level.name.toLowerCase())}</a>, in
+          alphabetical order, with the same public facts for each. Westminster
+          Place, below, is the one where I work.</p>
 
         <div class="wp">
           <p class="wp__name">Westminster Place</p>

@@ -2154,8 +2154,86 @@ if (fs.existsSync(ROUTINE)) {
    organizations (/for-organizations/) is a fifth page that is not a guide
    and is listed in the sitemap; the checks after this one hold it there and
    keep it a general page. */
+/* 25 Dec 2026 (front-door proposal, owner's review). The page of Evanston
+   communities is built by tools/build_hub.py from data/evanston-communities.json.
+   These hold it to that data and to the rules the owner has set: nothing
+   ranked (alphabetical order inside each kind of care), the approved
+   disclosure wording on the page, Westminster Place marked on every card
+   that names it, and the homepage's counts equal to the data's. */
+(function evanstonCommunities() {
+  const rootHub = path.join(__dirname, "senior-living-evanston", "index.html");
+  const distHub = path.join(DIST, "senior-living-evanston", "index.html");
+  if (!fs.existsSync(rootHub) || !fs.existsSync(distHub)) {
+    check("Evanston communities page is built", false, "missing");
+    return;
+  }
+  const hub = read(distHub);
+  const data = JSON.parse(read(path.join(__dirname, "data", "evanston-communities.json")));
+  const KINDS = [["assisted", "assisted-living"], ["memory", "memory-care"],
+    ["independent", "independent-living"], ["nursing", "nursing-homes"],
+    ["affordable", "affordable-senior-apartments"]];
+  const sortKey = (n) => n.replace(/^The /, "").toLowerCase();
+  const section = (id) => {
+    const at = hub.indexOf('<section class="kind" id="' + id + '"');
+    if (at < 0) return "";
+    const end = hub.indexOf("</section>", at);
+    return hub.slice(at, end);
+  };
+  const bad = [];
+  const counts = {};
+  for (const [kind, id] of KINDS) {
+    const want = data.communities.filter((c) => c.kinds[kind]).map((c) => c.name);
+    counts[kind] = want.length;
+    const sec = section(id);
+    const got = (sec.match(/<h3 class="place__name">([^<*]+)/g) || [])
+      .map((m) => m.replace(/<h3 class="place__name">/, "").replace(/&dagger;/, "").trim());
+    const sorted = want.slice().sort((a, b) => sortKey(a).localeCompare(sortKey(b)));
+    if (JSON.stringify(got) !== JSON.stringify(sorted)) bad.push(id + ": " + got.join(", "));
+  }
+  check("Evanston communities page: same places as the data, alphabetical in each kind",
+    bad.length === 0, bad.slice(0, 3).join(" | "));
+  check("Evanston communities page: same file in the repository and the build",
+    read(rootHub) === hub);
+  check("Evanston communities page: one h1, canonical, disclosure and sources",
+    (hub.match(/<h1[\s>]/g) || []).length === 1 &&
+    hub.includes('rel="canonical" href="https://evanstonseniorcareguide.com/senior-living-evanston/"') &&
+    hub.includes("I work at Westminster Place") &&
+    hub.includes("currently receives no referral fees or commissions") &&
+    hub.includes("Illinois Department of Public Health") &&
+    hub.includes("Care Compare"));
+  const wp = (hub.match(/<h3 class="place__name">Westminster Place[^<]*/g) || []);
+  check("Evanston communities page: Westminster Place is marked on every card that names it",
+    wp.length >= 1 && wp.every((m) => m.endsWith("*")), wp.length + " cards");
+  check("Evanston communities page: no ranking or recommending words",
+    !/\b(best|top-rated|top rated|recommended|we recommend|our pick|#1)\b/i.test(
+      hub.replace(/<script[\s\S]*?<\/script>/g, "").replace(/never[^.]*\./gi, "")
+         .replace(/not[^.]*recommended[^.]*\./gi, "")));
+  const ext = hub.match(/<a [^>]*href="https?:\/\/(?!evanstonseniorcareguide\.com)[^>]*>/g) || [];
+  check("Evanston communities page: every outside link opens safely (rel noopener)",
+    ext.length > 0 && ext.every((a) => /rel="[^"]*noopener/.test(a)), ext.length + " links");
+  const home = read(path.join(DIST, "index.html"));
+  const tile = (label) => {
+    const m = home.match(new RegExp(label + " <span>(\\d+) "));
+    return m ? Number(m[1]) : -1;
+  };
+  check("homepage tiles carry the data's counts",
+    tile("Assisted living") === counts.assisted && tile("Memory care") === counts.memory &&
+    tile("Independent living") === counts.independent &&
+    tile("Nursing home or rehab") === counts.nursing,
+    [tile("Assisted living"), tile("Memory care"), tile("Independent living"),
+      tile("Nursing home or rehab")].join("/") + " against " +
+      [counts.assisted, counts.memory, counts.independent, counts.nursing].join("/"));
+  const guidePages = SLUGS.map((s) => read(path.join(DIST, "guides", s, "index.html")));
+  check("every guide names the communities page under its navigation and its short answer",
+    guidePages.every((h) => h.includes('<aside class="strap"') &&
+      h.includes('bridge__go--find') && h.includes('href="/senior-living-evanston/')));
+})();
+
+/* 25 Dec 2026 (front-door proposal, owner's review): + 6. The page of every
+   Evanston community (/senior-living-evanston/) is a sixth page that is not
+   a guide and is listed in the sitemap. */
 check("sitemap has one url per page",
-  (sitemap.match(/<url>/g) || []).length === SLUGS.length + 5,
+  (sitemap.match(/<url>/g) || []).length === SLUGS.length + 6,
   (sitemap.match(/<url>/g) || []).length + " urls for "
     + SLUGS.length + " guides");
 (function forOrganizations() {

@@ -4,13 +4,13 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="robots" content="max-image-preview:large" />
-<title>Evanston Assisted Living &amp; Memory Care — independent living to nursing care</title>
-<meta name="description" content="Assisted living, memory care, independent living and nursing care in Evanston, IL: costs, how families pay, and a free tour checklist. No email or sign-up." />
+<title>Senior Living in Evanston, IL: Independent Living to Nursing Care, Side by Side</title>
+<meta name="description" content="Independent living, assisted living, memory care and nursing homes in Evanston, IL, side by side from public records, with costs and tour questions. No sign-up." />
 <!-- Google Search Console ownership (owner-approved 17 Nov 2026); verification only, no tracking script. -->
 <meta name="google-site-verification" content="QumhYw13edTQCRhUFdw87jgAqzg7E7QPP9BiqDL-51Q" />
 <meta name="theme-color" content="#001e44" />
 <meta property="og:title" content="Evanston Senior Care Guide" />
-<meta property="og:description" content="Assisted living, memory care, independent living and nursing care in Evanston, IL: costs, how families pay, and a free tour checklist. No email or sign-up." />
+<meta property="og:description" content="Independent living, assisted living, memory care and nursing homes in Evanston, IL, side by side from public records, with costs and tour questions. No sign-up." />
 <meta property="og:type" content="website" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -90,7 +90,7 @@
       </span>
     </a>
     <div class="nav__links">
-      <a href="#levels">Levels of living</a>
+      <a href="/senior-living-evanston/">Communities</a>
       <a href="#cost">Costs</a>
       <a href="#paying-nav"><span class="nav__long">Paying for care</span><span class="nav__short">How to pay</span></a>
       <a href="#tour">Tour questions</a>
@@ -106,10 +106,11 @@
   <div class="nav__menu" id="navMenu" hidden>
     <div class="wrap">
       <a href="/">Home</a>
-      <a href="/#levels">Levels of living &amp; care</a>
+      <a href="/senior-living-evanston/">Evanston communities</a>
       <a href="/#cost">Costs</a>
       <a href="/#paying-nav">Paying for care</a>
       <a href="/#tour">Tour questions</a>
+      <a href="/#levels">Levels of living &amp; care</a>
       <a href="/guides/">Care Guides</a>
       <a href="/#assessment">Start assessment</a>
     </div>
@@ -117,30 +118,33 @@
   <div class="nav__progress" id="navProgress" aria-hidden="true"></div>
 </nav>
 
-<!-- ============ HERO: one question, one button ============ -->
-<header class="hero hero--simple" id="top">
+<!-- ============ HERO: the family's task, and one choice ============
+     Proposal of 25 Dec 2026 (owner's review). The page opened on the six
+     questions; it now opens on what a family came to do, find senior living
+     in Evanston, and asks which kind. The six questions stay one tap away
+     for a family that does not know the kind yet. The counts are those of
+     data/evanston-communities.json; test.js holds the two together. -->
+<header class="hero hero--simple hero--find" id="top">
   <div class="hero__glow" aria-hidden="true"></div>
   <div class="hero__grid" aria-hidden="true"></div>
   <div class="wrap hero__inner">
     <p class="kicker"><span class="kicker__dot"></span>Evanston Senior Care Guide</p>
     <h1 class="hero__title">
-      Not sure what kind of help
-      <em>you or someone you love</em> needs?
+      Find senior living in <em>Evanston</em>.
     </h1>
-    <p class="hero__lede">Answer 6 quick questions. Get a clear starting point.</p>
-    <p class="hero__meta hero__meta--lead">Free. Private. No email needed to see
-      your result.</p>
-    <div class="hero__actions">
-      <a class="btn btn--primary btn--xl" href="#assessment" data-beacon="hero-cta">
-        Start the 6 questions
-        <svg class="btn__arrow" viewBox="0 0 20 20" width="19" height="19" aria-hidden="true">
-          <path d="M4 10h11M11 6l4 4-4 4" stroke="currentColor" stroke-width="1.9"
-                fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </a>
+    <p class="hero__lede">See Evanston&rsquo;s communities side by side, what each kind of care costs, and what to ask on a visit.</p>
+    <p class="hero__ask" id="find-label">What are you looking for?</p>
+    <div class="find" role="group" aria-labelledby="find-label">
+      <a class="find__opt" href="/senior-living-evanston/#assisted-living">Assisted living <span>4 licensed in Evanston</span></a>
+      <a class="find__opt" href="/senior-living-evanston/#memory-care">Memory care <span>3 state-listed programs</span></a>
+      <a class="find__opt" href="/senior-living-evanston/#independent-living">Independent living <span>7 communities</span></a>
+      <a class="find__opt" href="/senior-living-evanston/#nursing-homes">Nursing home or rehab <span>8 on Medicare&rsquo;s list</span></a>
+      <a class="find__opt find__opt--unsure" href="#assessment" data-beacon="hero-cta">Not sure which kind? <span>Answer 6 questions. About two minutes.</span></a>
     </div>
-    <p class="hero__skip">Already know what you want?
-      <a href="/assisted-living-evanston/">Assisted living in Evanston</a> &middot;
+    <p class="hero__meta hero__meta--lead">Free and independent. No sign-up, and nobody
+      calls you unless you ask a community to.</p>
+    <p class="hero__skip">Also here:
+      <a href="/senior-living-evanston/#affordable-senior-apartments">Affordable senior apartments</a> &middot;
       <a href="#cost">See costs</a> &middot;
       <a href="#paying-nav">How people pay</a> &middot;
       <a href="/?tour=form#plan-visit">Ask about a tour</a></p>
@@ -152,17 +156,17 @@
 <!-- ============ HOW IT WORKS ============ -->
 <section class="band band--air steps" id="how" aria-labelledby="how-title">
   <div class="wrap narrow">
-    <h2 class="h2" id="how-title">How this works</h2>
+    <h2 class="h2" id="how-title">How this guide helps you choose</h2>
     <ol class="steps__list">
       <li><span class="steps__n" aria-hidden="true">1</span>
-        <p><strong>Answer 6 questions</strong> about daily life. About two minutes.</p></li>
+        <p><strong>See who is here.</strong> <a href="/senior-living-evanston/">Evanston&rsquo;s communities</a>, by kind of care, each with its address and its own contact page.</p></li>
       <li><span class="steps__n" aria-hidden="true">2</span>
-        <p><strong>See which kind of care fits,</strong> and why.</p></li>
+        <p><strong>Check before you visit.</strong> The State&rsquo;s license record, Medicare&rsquo;s ratings, and what each kind of care costs. <a href="/assisted-living-evanston/">How to compare assisted living in Evanston</a>.</p></li>
       <li><span class="steps__n" aria-hidden="true">3</span>
-        <p><strong>See what it costs,</strong> and how people pay for it.</p></li>
+        <p><strong>Visit with the same questions.</strong> A one-page checklist to take on every tour.</p></li>
     </ol>
-    <p class="steps__then">Then, only if you want, ask one Evanston community
-      about a tour.</p>
+    <p class="steps__then">Not sure which kind of care fits? Start with the six
+      questions below. Nothing is ranked, and nothing is for sale.</p>
   </div>
 </section>
 
@@ -669,7 +673,7 @@
 
         <p class="src__h">What this site does not do</p>
         <ul class="src__list">
-          <li>No community is ranked, scored or compared. The assessment returns a level of care and nothing else.</li>
+          <li>No community is ranked or scored. Where communities are listed side by side, each has the same facts from the same public sources, in alphabetical order. The assessment returns a level of care and nothing else.</li>
           <li>Nobody pays to influence a result. There is no advertising, no
             sponsorship, and no referral fee from any community &mdash; including
             Westminster Place, where I work.</li>
