@@ -507,6 +507,9 @@ SRC = {
     "ilcs_al_110": ('Assisted Living and Shared Housing Act, 210 ILCS 9/110 — powers '
                     'and duties of the Department',
                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K110.htm'),
+    "iac_al_1010": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.1010 — '
+                    'transfer of ownership of an assisted living or shared housing establishment',
+                    'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A10100R.html'),
     "iac_al_1020": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.1020 — '
                     'information to be made available to the resident',
                     'https://ilga.gov/ftp/JCAR/AdminCode/077/077002950A10200R.html'),
@@ -19426,6 +19429,8 @@ GUIDES = [
                    "what level of care your parent needs in the next place, and "
                    "that is worth knowing before you start visiting."),
         "reviewed": "2026-12-11",
+        "figures_except": ("the transfer-of-ownership rule for assisted living, read "
+                           "from 77 Ill. Adm. Code 295.1010 on 24 December 2026"),
         "title": "Parent's Nursing Home or Assisted Living Is Closing in Illinois",
         "h1": "Your parent&rsquo;s nursing home or assisted living is closing: what Illinois requires and what to do first",
         "desc": ("When an Illinois nursing home or assisted living chooses to "
@@ -19447,7 +19452,7 @@ GUIDES = [
                    "<strong>1-800-252-8966</strong>."),
         "sources": srcs("ilcs_nh_3_423", "ilcs_al_100_cur", "pa_104_0509", "ilcs_al_95_cur",
                         "idoa_ltcop_closures", "idoa_ombudsman", "idoa_ombudsman_regions",
-                        "evanston_ombudsman"),
+                        "evanston_ombudsman", "iac_al_1010"),
         "body": [
             ("How much notice the home must give", [
                 "<p>Illinois sets the notice in two different laws, one for "
@@ -19544,6 +19549,29 @@ GUIDES = [
                 "living, <a href=\"/guides/illinois-assisted-living-involuntary-move-out/\">"
                 "the guide to an assisted living asking a parent to move out</a> "
                 "covers the notice and appeal rules.</p>",
+            ]),
+            ("If an assisted living is being sold instead of closing", [
+                "<p>A sale is not a closure, and Illinois&rsquo;s Assisted Living "
+                "and Shared Housing Establishment Code has its own section on it, "
+                "Section 295.1010, Transfer of Ownership. It says: &ldquo;An "
+                "establishment license is not transferable or applicable to any "
+                "location, establishment, management agent or ownership other than "
+                "that indicated on the application and license.&rdquo; The new "
+                "owner &ldquo;must obtain a new probationary license&rdquo; and must "
+                "notify the Illinois Department of Public Health of the transfer and "
+                "apply for a new license &ldquo;at least 30 days prior to final "
+                "transfer.&rdquo; The seller must also notify the Department at "
+                "least 30 days before the final transfer, and &ldquo;shall remain "
+                "responsible for the operation of the establishment until such time "
+                "as a probationary license is issued to the transferee.&rdquo;</p>",
+                "<p>For residents, the Section says one thing: &ldquo;The residents "
+                "shall be informed of any transfer of ownership of the "
+                "establishment.&rdquo; It sets no number of days for telling "
+                "residents, and it does not say whether your parent&rsquo;s contract "
+                "carries over to the new owner. Ask the community in writing who "
+                "will hold the license, whether the contract, the monthly rate and "
+                "the services stay the same, and when the change takes effect. If "
+                "the answers worry you, call the ombudsman, as below.</p>",
             ]),
             ("Call the ombudsman on the first day", [
                 "<p>The long-term care ombudsman is free and works for residents, "
