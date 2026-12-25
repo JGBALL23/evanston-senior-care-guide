@@ -2003,6 +2003,8 @@ SRC = {
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K2-214.htm'),
     "ltco_consumer_choice": ('Illinois Long Term Care Ombudsman — Consumer Choice (facility search)',
                              'https://webapps.illinois.gov/AGE/OmbudsmanSearch'),
+    "iac_295_1080": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.1080 — Waivers (assisted living and shared housing)',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A10800R.html'),
     "iac_295_3040": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.3040 \u2014 Health Care Worker Background Check (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950C30400R.html'),
     "idoa_ccrs": ('Illinois Department on Aging \u2014 Comprehensive Care in Residential Settings',
@@ -18590,7 +18592,8 @@ GUIDES = [
                    "order with the same facts from the state&rsquo;s record for each. "
                    "This page does not rank, rate or recommend any of them, and the "
                    "lookup itself is always the current record."),
-        "sources": srcs("idph_al_div", "idph_llcs_lookup", "idph_alz_plan", "hfs_slf"),
+        "sources": srcs("idph_al_div", "idph_llcs_lookup", "idph_alz_plan", "hfs_slf",
+                        "iac_295_1080", "iac_295_1020_ftp"),
         "body": [
             ("The four establishments on the state&rsquo;s record", [
                 "<p>Read from IDPH&rsquo;s Facility Lookup, facility type Assisted "
@@ -18634,6 +18637,25 @@ GUIDES = [
                 "that all establishments are required to submit an annual renewal "
                 "application. A license date can change after this page was read, "
                 "so check the lookup before you rely on one.</p>",
+                # 25 Dec 2026 (ESCG worker, play ILLINOIS-RULE-QUESTIONS, build order
+                # row 30): 77 Ill. Adm. Code 295.1080 and 295.1020(e), read that day.
+                "<p><strong>If an establishment says it has a &ldquo;waiver&rdquo;.</strong> "
+                "A waiver here is permission from IDPH to depart from a rule of the "
+                "state&rsquo;s assisted living code. The rule on waivers says: &ldquo;The "
+                "Department may grant a waiver from this Part if the licensee or "
+                "applicant can demonstrate that an alternative is available to ensure "
+                "the residents' health, safety, and welfare.&rdquo; The request names the "
+                "rule and the alternative; IDPH may limit how long a waiver lasts, and "
+                "it withdraws one if, among other reasons, the establishment does not "
+                "keep its conditions or IDPH finds residents are not protected by it. "
+                "The rule on what an establishment must make available to residents "
+                "says it &ldquo;shall make available for review any waiver or "
+                "variance currently in effect.&rdquo; The same rule says it shall make "
+                "available for review &ldquo;the results of the most recent Department "
+                "survey and any statement of correction currently in effect.&rdquo; That "
+                "rule speaks of residents; it does not say whether an establishment must "
+                "show a waiver to a family before a move. Before a move, ask to read it "
+                "anyway, and ask which rule it covers.</p>",
             ]),
             ("How to read each record yourself", [
                 "<p>Open IDPH&rsquo;s "
