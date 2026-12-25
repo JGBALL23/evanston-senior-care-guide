@@ -981,6 +981,9 @@ SRC = {
                                      '11376-your-discharge-planning-checklist.pdf'),
     "medicare_appeals_original": ('Medicare.gov — Appeals in Original Medicare',
                                   'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare'),
+    # 25 Dec 2026 (ESCG worker ACQ-1723, per ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md).
+    "mnhcare": ('Medicare.gov — Nursing home care',
+                'https://www.medicare.gov/coverage/nursing-home-care'),
     "medicare_fast_appeals": ('Medicare.gov — Fast appeals',
                               'https://www.medicare.gov/providers-services/'
                               'claims-appeals-complaints/appeals/fast-appeals'),
@@ -2501,7 +2504,7 @@ GUIDES = [
                 "<li><strong>Hospital stays (Part A).</strong> Part A &ldquo;helps pay for "
                 "inpatient care you get in hospitals, critical access hospitals, and "
                 "skilled nursing facilities.&rdquo; Whether a nursing stay after the "
-                "hospital is covered depends on six conditions, set out in "
+                "hospital is covered depends on seven conditions, set out in "
                 '<a href="/guides/does-medicare-pay-for-nursing-home-care/">Does Medicare '
                 "pay for a nursing home?</a></li></ul>",
                 "<p><strong>Training for you, the family caregiver (Part B).</strong> "
@@ -2538,9 +2541,14 @@ GUIDES = [
                 '<a href="/guides/medicare-guide-model-dementia-care/">Does Medicare '
                 "help with dementia care and respite for a parent at home?</a></p>",
                 "<p>If your parent is in a Medicare Advantage Plan or another Medicare "
-                "health plan, Medicare.gov says on its Part B page that the plan "
-                "&ldquo;may have different rules. But your plan must give you at least "
-                "the same coverage as Original Medicare.&rdquo;</p>",
+                "health plan, Medicare.gov says on its Part B page that, for Part B "
+                "services, the plan &ldquo;may have different rules. But your plan must "
+                "give you at least the same coverage as Original Medicare.&rdquo; Hospice "
+                "is different: Medicare.gov&rsquo;s hospice page says that for a parent in "
+                "such a plan, &ldquo;Original Medicare will cover everything you need "
+                "related to your terminal illness once your hospice benefit starts, even "
+                "if you stay in your plan.&rdquo; For home health, Medicare.gov says to "
+                "check with the plan.</p>",
             ]),
             ("Does Medicare Part B pay for assisted living?", [
                 "<p>No. Part B is Medicare&rsquo;s medical insurance: it helps pay for the "
@@ -2584,15 +2592,17 @@ GUIDES = [
                 "from their income, and Medicaid pays the remainder; a Medicaid-eligible "
                 "resident keeps " + F["pna"] + " a month as a personal needs allowance. "
                 "For a resident who pays privately, HFS says certified providers can "
-                "charge a different rate. See "
+                "charge a different rate. For questions, HFS&rsquo;s fact sheet gives "
+                "its Bureau of Long-Term Care: 217-782-0545 or 844-528-8444 (toll "
+                "free). See "
                 '<a href="/guides/illinois-supportive-living-program/">Illinois Supportive '
                 "Living Program, explained</a></li>"
                 "<li><strong>PACE</strong>, which Medicare.gov describes as a Medicare "
                 "and/or Medicaid program, available in some states, that helps eligible "
                 "older adults who need nursing home-level care meet their health care "
                 "needs in the community. Your parent must live in the service area of a "
-                "PACE organization, and HFS&rsquo;s PACE zip code list, read on 28 "
-                "November 2026, includes none of Evanston&rsquo;s residential zip codes "
+                "PACE organization, and HFS&rsquo;s PACE zip code list, read on 25 "
+                "December 2026, includes none of Evanston&rsquo;s residential zip codes "
                 "(60201, 60202, 60203, 60208), so a parent living in Evanston cannot "
                 "join yet. See "
                 '<a href="/guides/illinois-pace-program/">What is PACE, and can a parent '
@@ -2603,7 +2613,9 @@ GUIDES = [
                 "pays for long-term care, and what spend-down means</a>; and, for what "
                 "the state can claim after a parent dies, "
                 '<a href="/guides/illinois-medicaid-estate-recovery/">Illinois Medicaid '
-                "estate recovery: what HFS can claim, and from whom</a></li>"
+                "estate recovery: what HFS can claim, and from whom</a>. For a parent "
+                "with a spouse at home, HFS points to its HFS 3191 brochure, "
+                "&ldquo;Nursing Home Services &amp; Information for Couples&rdquo;</li>"
                 "<li><strong>VA care</strong>, for a parent who is a veteran: "
                 '<a href="/guides/va-nursing-home-and-respite-care/">Can the VA provide '
                 "nursing home care, or give a family caregiver a break?</a></li></ul>",
@@ -2612,12 +2624,20 @@ GUIDES = [
                 "<p>Only for a short <em>skilled</em> stay. Medicare divides care into "
                 "skilled care, nursing or therapy that only professionals or technical "
                 "personnel can safely give, and custodial care, help with bathing, "
-                "dressing, eating and getting to the toilet. Assisted living is custodial "
+                "dressing and using the bathroom. Assisted living is custodial "
                 "care, which is why Medicare does not cover it, and a long nursing home "
-                "stay for the same kind of help is not covered either. A skilled stay in "
-                "a Medicare-certified facility after a qualifying inpatient hospital stay "
-                "can be covered, with a daily charge from day 21 and nothing from day "
-                "101. The conditions, the 2026 and 2027 costs, what to do if coverage is "
+                "stay for the same kind of help is not covered either. Under Original "
+                "Medicare, a skilled stay in a Medicare-certified facility after a "
+                "qualifying inpatient hospital stay can be covered for up to 100 days: no "
+                "daily charge for days 1 to 20 after the Part A deductible, a daily charge "
+                "for days 21 to 100, and from day 101 Medicare.gov says &ldquo;You pay all "
+                "costs.&rdquo; A parent in a Medicare Advantage Plan &ldquo;may be charged "
+                "copayments during the first 20 days&rdquo;, and Medicare.gov says these "
+                "plans &ldquo;may also waive the 3-day minimum inpatient hospital "
+                "stay&rdquo;; check with the plan. Without a 3-day inpatient stay, "
+                "Medicare.gov says to ask whether care can be given in another setting, "
+                "such as home health care, or whether another program, such as Medicaid "
+                "or veterans&rsquo; benefits, can cover the skilled nursing stay. The conditions, the 2026 and 2027 costs, what to do if coverage is "
                 "cut short and how to change a Medicare plan before a move are in "
                 '<a href="/guides/does-medicare-pay-for-nursing-home-care/">Does Medicare '
                 "pay for a nursing home? The 100-day rule</a>.</p>",
@@ -31167,7 +31187,7 @@ GUIDES = [
                    "pay for assisted living?</a>"),
         "sources": srcs("mcosts", "msnf", "jimmo", "mltc", "mstatus", "mstatusfast",
                         "mjoin", "msep", "mparta", "medigap_how", "mcompare_ma",
-                        "hfs_ltc_clients"),
+                        "hfs_ltc_clients", "mnhcare", "medicare_fast_appeals"),
         "body": [
             ("Skilled care or custodial care: the line that decides whether Medicare pays", [
                 "<p>Medicare divides care into <em>skilled</em> and <em>custodial</em>, "
@@ -31179,8 +31199,9 @@ GUIDES = [
                 "<strong>Custodial care</strong> is help with bathing, dressing, eating, "
                 "getting to the toilet, medication reminders and supervision.</p>",
                 "<p>Medicare pays for skilled care, short-term, under conditions listed "
-                "below. It pays <strong>nothing</strong> toward custodial care, however "
-                "much of it someone needs and however long they paid into the system. "
+                "below. It pays <strong>nothing</strong> toward custodial care when that "
+                "is the only care someone needs, however "
+                "much of it they need and however long they paid into the system. "
                 "Assisted living is custodial care. That is the whole reason Medicare "
                 "does not cover it.</p>",
                 "<p><strong>It is not the building that decides this — it is the stay.</strong> "
@@ -31191,11 +31212,19 @@ GUIDES = [
                 "custodial care and Medicare pays none of it. Families who were told "
                 "\"Medicare is covering mom’s nursing home\" are almost always "
                 "describing the first situation and planning for the second.</p>",
+                "<p>Two things still hold during a long custodial stay. Medicare.gov&rsquo;s "
+                "nursing home care page says Part B covers doctor visits and physical, "
+                "speech or occupational therapy even while your parent lives in a nursing "
+                "home. And if your parent is in a Medicare Advantage Plan or another "
+                "Medicare health plan, the same page says to check with the plan to see "
+                "if it covers nursing home care: &ldquo;Usually, plans don't help pay for "
+                "this care unless the nursing home has a contract with the plan.&rdquo;</p>",
             ]),
-            ("Six conditions for Medicare to cover a skilled nursing stay", [
+            ("Seven conditions for Medicare to cover a skilled nursing stay", [
                 "<p>Medicare requires every one of these for a skilled nursing stay to "
-                "be covered. One missing condition is enough to make the whole stay "
-                "private-pay:</p>",
+                "be covered. One missing condition is enough for Original Medicare to pay "
+                "none of the stay. The exceptions and other payers below are the only "
+                "ways around that:</p>",
                 "<ul class=\"res__list\">"
                 "<li><strong>Part A, with days left in the benefit period</strong> to use</li>"
                 "<li>A <strong>qualifying inpatient hospital stay</strong> — at least "
@@ -31207,8 +31236,13 @@ GUIDES = [
                 "is needed</li>"
                 "<li>The care given in a <strong>Medicare-certified</strong> skilled "
                 "nursing facility</li>"
-                "<li>Skilled services for a condition treated during that hospital stay, "
-                "or one that arose while being treated for it</li></ul>",
+                "<li>A need for skilled nursing care or therapy to improve or maintain "
+                "your parent&rsquo;s current condition, or to prevent or delay it from "
+                "getting worse</li>"
+                "<li>Skilled services for an ongoing condition that was also treated "
+                "during that hospital stay (even if it was not the reason for admission), "
+                "or for a new condition that started while getting skilled nursing "
+                "facility care for that ongoing condition</li></ul>",
                 "<p><strong>The trap inside the hospital-stay condition.</strong> Hours spent "
                 "under observation or in the emergency room do not count toward the three "
                 "days, even if your parent was in a hospital bed overnight. A family can "
@@ -31228,6 +31262,14 @@ GUIDES = [
                 "leaving: by following the instructions on the notice or, without the "
                 "notice, through the local BFCC-QIO, the organization that decides "
                 "these appeals.</p>",
+                "<p>Medicare.gov&rsquo;s pages on this appeal are for Original Medicare "
+                "and do not say what applies in a Medicare Advantage plan. A parent in a "
+                "plan should ask the plan how a change from inpatient to observation can "
+                "be appealed. For an older Original Medicare stay, from 1 January 2009 to "
+                "13 February 2025, whose status was changed to outpatient, Medicare.gov "
+                "says: &ldquo;Retrospective patient status appeal requests received after "
+                "January 2, 2026, will be denied unless you or your representative "
+                "establishes good cause for filing late.&rdquo;</p>",
                 "<p>Two exceptions exist. A doctor in an Accountable Care Organization "
                 "with a Skilled Nursing Facility 3-Day Rule Waiver may not need the three "
                 "days, and Medicare Advantage plans may waive it too. Medicare.gov's "
@@ -31243,8 +31285,10 @@ GUIDES = [
             ("What a covered skilled nursing stay costs in 2026 and 2027", [
                 "<p>These are the costs of a <em>qualifying skilled</em> stay only. "
                 "Nothing below applies to long-term custodial care, assisted living or "
-                "memory care, where the Medicare share is zero. On a covered stay, Part A "
-                "pays on this schedule:</p>",
+                "memory care, where the Medicare share is zero. On a covered stay in "
+                "Original Medicare, Part A pays on this schedule (in a Medicare Advantage "
+                "plan, Medicare.gov says your parent may be charged copayments during the "
+                "first 20 days, so check with the plan):</p>",
                 "<ul class=\"res__list\">"
                 "<li><strong>Days 1&ndash;20:</strong> Medicare.gov&rsquo;s skilled "
                 "nursing facility page says &ldquo;You pay $0 each day after you pay "
@@ -31254,24 +31298,35 @@ GUIDES = [
                 "<li><strong>Days 21&ndash;100:</strong> " + F["snf_coins"] +
                 " each day in 2026 (" + F["snf_coins_2027"] + " in 2027)</li>"
                 "<li><strong>Day 101 and beyond:</strong> you pay all costs</li></ul>",
-                "<p>You do not pay the Part A deductible twice. If it was already paid "
-                "during the hospital stay in the same benefit period, it is not charged "
-                "again for the skilled nursing stay.</p>",
-                "<p>Run the arithmetic before you rely on the 100 days. A full run of "
+                "<p>You do not pay the Part A deductible twice in the same benefit "
+                "period: if it was already paid during the hospital stay in that benefit "
+                "period, it is not charged again for the skilled nursing stay. A new "
+                "benefit period brings a new deductible, so it can be owed more than once "
+                "in a year.</p>",
+                "<p>Run the arithmetic before you rely on the 100 days. In Original "
+                "Medicare, a full run of "
                 "days 21 to 100 costs 80 &times; " + F["snf_coins"] + " = <strong>" + F["snf_total_80"] + " in daily "
                 "coinsurance</strong> in 2026 (80 &times; " + F["snf_coins_2027"] + " = " + F["snf_total_80_2027"] + " in 2027). "
                 "That is this guide&rsquo;s arithmetic from Medicare.gov&rsquo;s daily rates above, before any "
                 "Part A deductible still owed, and coverage stops entirely at day 101.</p>",
                 "<p>If your parent has a Medicare Advantage plan rather than Original "
                 "Medicare, the rules differ — some plans charge copayments during the "
-                "first 20 days. Ask the plan directly, in writing.</p>",
+                "first 20 days. Ask the plan directly, in writing. Medicare.gov&rsquo;s "
+                "comparison page also says that in a plan &ldquo;You may need to get "
+                "approval (prior authorization) from your plan before it covers certain "
+                "services or supplies.&rdquo;</p>",
             ]),
             ("Coverage can end early — but not just because someone stopped improving", [
                 "<p>Coverage can stop before day 100, and you may be told the reason "
                 "is that your parent <em>has stopped improving</em>. "
                 "<strong>That is not the standard.</strong></p>",
                 "<p>Under the <em>Jimmo v. Sebelius</em> settlement, CMS confirmed there "
-                "is no &ldquo;Improvement Standard&rdquo;. Coverage does not turn on "
+                "is no &ldquo;Improvement Standard&rdquo;. The CMS fact sheet is about "
+                "claims decided by Medicare contractors in Original Medicare, and it does "
+                "not mention Medicare Advantage plans; for a parent in a plan, "
+                "Medicare.gov&rsquo;s comparison page says plans must cover all medically "
+                "necessary services that Original Medicare covers, so ask the plan in "
+                "writing how it applies this. Coverage does not turn on "
                 "whether someone has potential to get better. It turns on whether they "
                 "need skilled care. Skilled nursing and skilled therapy are covered "
                 "where those services are needed to <strong>maintain</strong> the "
@@ -31283,12 +31338,21 @@ GUIDES = [
                 "needs can be delivered safely and effectively by non-skilled staff, or "
                 "when the 100 covered days in the benefit period run out. That is a "
                 "different test, and it is the correct one.</p>",
-                "<p>So the practical move is two sentences long. Ask the discharge "
+                "<p>So the practical move is short. Ask the discharge "
                 "planner on day one what length of covered stay is expected, and ask to "
                 "be told in writing the moment that assessment changes. If the reason "
                 "given is that your parent is no longer improving, say the word "
                 "<em>Jimmo</em>, ask for the decision in writing, and ask how to appeal. "
-                "A written notice is what gives you weeks instead of days.</p>",
+                "Medicare.gov says the facility should give your parent a &ldquo;Notice "
+                "of Medicare Non-Coverage&rdquo; at least 2 days before covered services "
+                "end, and that a fast appeal is asked for by following that notice "
+                "&ldquo;no later than noon the day before the termination date listed on "
+                "the notice.&rdquo; In a Medicare Advantage plan, it says, different rules "
+                "apply, and a plan member who misses the deadline for a fast appeal "
+                "&ldquo;can request a fast reconsideration from your plan, but services "
+                "will only be covered if there's a decision issued in your favor.&rdquo; "
+                '<a href="/guides/medicare-fast-appeal-hospital-rehab-discharge/">The '
+                "guide to fast appeals</a> walks through both.</p>",
             ]),
             ("Choosing or changing a Medicare plan when a move may be coming", [
                 "<p>Medicare.gov sets the dates. During the Open Enrollment Period, "
@@ -31315,6 +31379,10 @@ GUIDES = [
                 "your trial right period.&rdquo; That trial right period is a single "
                 "12 months, and Medicare.gov describes it for someone who drops a "
                 "Medigap policy to join a Medicare Advantage Plan for the first time. "
+                "If the old policy is no longer sold, the same page says: &ldquo;If it "
+                "isn't available, you can buy certain Medigap policies depending on "
+                "state law and whether you're new to Medicare on our after January 1, "
+                "2020.&rdquo; "
                 "For a parent who never had a Medigap policy, the same page says "
                 "that one who joined a Medicare Advantage Plan when first eligible "
                 "for Medicare Part A at 65 &ldquo;can buy certain Medigap policies "
@@ -31341,7 +31409,11 @@ GUIDES = [
                 "new Medicare Advantage plan in that time is enrolled in Original "
                 "Medicare when the old plan drops them. A move to a new address "
                 "that is still in the plan&rsquo;s area but brings new plan options "
-                "opens a window to switch as well.</p>",
+                "opens a window to switch as well. The same window covers a parent in "
+                "Original Medicare with a stand-alone Medicare drug plan who moves out of "
+                "that plan&rsquo;s service area: Medicare.gov lists the choice to "
+                "&ldquo;Switch to a new Medicare Advantage Plan (with or without drug "
+                "coverage) or Medicare drug plan.&rdquo;</p>",
                 "<p>These address-move windows are for someone already in a plan. "
                 "The pages cited here list no window tied to the move for a parent "
                 "in Original Medicare with no plan who moves within the U.S. to "
@@ -33381,7 +33453,7 @@ CARDS = {
     "does-medicare-pay-for-nursing-home-care": (
         "Medicare",
         "Does Medicare pay for a nursing home? The 100-day rule",
-        "The six conditions for a covered skilled stay, what days 1 to 100 "
+        "The seven conditions for a covered skilled stay, what days 1 to 100 "
         "cost, and why “no longer improving” is not by itself a reason for "
         "coverage to end."),
     "illinois-supportive-living-program": (
