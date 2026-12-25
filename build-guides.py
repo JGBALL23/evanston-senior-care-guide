@@ -31334,14 +31334,17 @@ GUIDES = [
         "reviewed": "2026-12-25",
         "title": "Illinois Medicaid Denied? How to Appeal, and the 60-Day Deadline",
         "h1": "Medicaid denied my parent in Illinois: how do we appeal, and by when?",
-        "desc": ("Illinois Medicaid denial: 60 days from the date of the notice to "
-                 "appeal, the ways to ask for a hearing, and what to send if papers were missing."),
+        "desc": ("Illinois Medicaid application denied by IDHS: 60 days from the date of "
+                 "the notice to appeal, how to ask for a hearing, and what to send if papers were missing."),
         "intent": "paying / Medicaid appeal",
-        "answer": ("<strong>Within 60 days.</strong> The Illinois Department of "
-                   "Human Services says that for a decision about cash assistance "
-                   "or Medicaid, &ldquo;you must appeal within 60 days&rdquo;, "
-                   "counted from the Date of Notice printed on the top of the "
-                   "notice. If the denial was because information the State asked "
+        "answer": ("<strong>Within 60 days, when the decision was made by the "
+                   "Illinois Department of Human Services on your parent&rsquo;s "
+                   "Medicaid application or case.</strong> IDHS says that for a "
+                   "decision about cash assistance or Medicaid, &ldquo;you must "
+                   "appeal within 60 days&rdquo;, counted from the Date of Notice "
+                   "printed on the top of the notice. Neither source used here covers "
+                   "a Medicaid health plan refusing a service, which has its own "
+                   "process and is not covered by this guide. If the denial was because information the State asked "
                    "for was not sent, HFS says: &ldquo;You have 60 days from the "
                    "date of the denial letter to send in the missing "
                    "information.&rdquo; The application is then re-opened."),
@@ -31350,7 +31353,9 @@ GUIDES = [
             ("First, read why it was denied", [
                 "<p>HFS&rsquo;s guide for people who have applied says: &ldquo;If "
                 "you are denied Medicaid, you will get a letter in the mail telling "
-                "you why.&rdquo; Two reasons have their own next step.</p>",
+                "you why.&rdquo; HFS gives a separate next step when the denial was "
+                "because information was missing. For any denial you think is "
+                "wrong, you can appeal.</p>",
                 "<p><strong>Information was missing.</strong> HFS says: &ldquo;If "
                 "you are denied because you did not send in information the State "
                 "requested: You have 60 days from the date of the denial letter to "
@@ -31376,7 +31381,11 @@ GUIDES = [
             ]),
             ("How to ask for a hearing", [
                 "<p>The brochure says &ldquo;you or your Approved Representative "
-                "can&rdquo; appeal in these ways:</p>",
+                "can&rdquo; appeal in these ways, where &ldquo;you&rdquo; means your "
+                "parent, whose case it is. A son or daughter files as the "
+                "parent&rsquo;s representative, and at the hearing the brochure "
+                "allows &ldquo;a representative who you have authorized in writing "
+                "to represent you&rdquo;:</p>",
                 '<ul class="res__list">'
                 "<li>Online, through ABE at abe.illinois.gov, after linking an ABE "
                 "account to the case; or through a Manage My Case account.</li>"
@@ -31415,7 +31424,8 @@ GUIDES = [
                 "decision.</p>",
                 "<p>For the hearing it says to bring &ldquo;all records or receipts "
                 "or papers that might help you prove IDHS is wrong&rdquo;, and that "
-                "you or your representative can examine and get copies of the "
+                "your parent, or a representative your parent has authorized, can "
+                "examine and get copies of the "
                 "papers in the IDHS case record before and during the hearing.</p>",
                 "<p>If your parent is in a nursing home while this goes on, "
                 "<a href=\"/guides/illinois-medicaid-pending-nursing-home/\">the "
