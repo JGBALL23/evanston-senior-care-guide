@@ -1443,6 +1443,11 @@ SRC = {
                             'https://hfs.illinois.gov/medicalproviders/notices/notice.prn120830b.html'),
     "va_dementia_sleep": ('VA \u2014 Dementia caregiver topics: Sleep, Illness and Pain',
                           'https://www.dementia.cindrr.research.va.gov/caregiver_topics/problem_behaviors/sleep_illness_pain.asp'),
+    # 25 Dec 2026 (ESCG worker ACQ-1660, merged order item 10, row 2): a hearing
+    # after the move, read on ftp.ilga.gov that day.
+    "ilcs_nh_3_422": ('Nursing Home Care Act, 210 ILCS 45/3-422 \u2014 hearing requested '
+                      'after a transfer or discharge',
+                      'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K3-422.html'),
     "hfs_140_523": ('Illinois HFS rule, 89 Ill. Adm. Code 140.523 — Bed Reserves',
                     'https://www.ilga.gov/ftp/JCAR/AdminCode/089/089001400E05230R.html'),
     "ilcs_nh_3_401_1": ('Nursing Home Care Act, 210 ILCS 45/3-401.1 — Medicaid recipients '
@@ -13069,7 +13074,7 @@ GUIDES = [
         "bridge": ("Getting your parent&rsquo;s bed back after a hospital stay is a "
                    "different question from knowing whether this nursing home is "
                    "still the right level of care for them going forward."),
-        "reviewed": "2026-12-16",
+        "reviewed": "2026-12-25",
         "listed": "2026-11-29",
         "title": "Nursing Home Bed-Hold in Illinois: Your Parent Goes to the Hospital",
         "h1": "My parent is in a nursing home and went to the hospital. Will they hold the bed, who pays, and do they have to take my parent back?",
@@ -13111,7 +13116,7 @@ GUIDES = [
                    "resident, CMS&rsquo;s guidance says this applies &ldquo;even if the residents have "
                    "outstanding Medicaid balances.&rdquo;"),
         "sources": srcs("cms_appendix_pp_232", "hfs_bedreserve_2012", "hfs_140_523",
-                        "ilcs_nh_3_401_1", "ilcs_nh_3_403", "idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman"),
+                        "ilcs_nh_3_401_1", "ilcs_nh_3_403", "ilcs_nh_3_422", "idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman"),
         "body": [
             ("The facility must give you written notice of its bed-hold policy", [
                 "<p>CMS&rsquo;s guidance to surveyors on 42 CFR 483.15(d) says "
@@ -13310,6 +13315,21 @@ GUIDES = [
                 "transferred for acute care)&rdquo; meets one of the first four "
                 "grounds above (welfare, improved health, danger to safety, or "
                 "danger to the health of individuals in the facility).</p>",
+                "<p>If your parent has already been moved out, Illinois law still "
+                "allows a challenge. Section 3-422 of the Nursing Home Care Act "
+                "says: &ldquo;Within 10 days following transfer or discharge, the "
+                "facility or any resident transferred or discharged may send a "
+                "written request to the Department for a hearing under Section "
+                "3-703 to challenge the transfer or discharge.&rdquo; It adds that "
+                "&ldquo;The Department shall hold the hearing within 30 days of "
+                "receipt of the request&rdquo;, that &ldquo;No resident transferred "
+                "or discharged may be held liable for the charge for care which "
+                "would have been made had the resident remained in the "
+                "facility&rdquo;, and that &ldquo;The Department shall assist the "
+                "resident in returning to the facility if assistance is "
+                "requested.&rdquo; The 10 days run from the move, so call the "
+                "ombudsman at once if a facility will not take your parent "
+                "back.</p>",
             ]),
             ("Who to call if the facility will not cooperate", [
                 "<p>The Illinois Department on Aging describes its Long-Term "
