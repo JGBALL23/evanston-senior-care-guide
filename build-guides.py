@@ -31802,9 +31802,10 @@ GUIDES = [
                    "in Northfield, has case managers for eligible people, after "
                    "an assessment; that line is 847-784-6040. Inside the "
                    "Village, the Northfield Police Department keeps a Help List "
-                   "of residents who are elderly or disabled, and in dangerously "
-                   "hot or cold weather a dispatcher calls each of them; its "
-                   "non-emergency number is 847-446-2131. For suspected abuse, "
+                   "for residents who are elderly or disabled and have special "
+                   "medical conditions and who enroll, and in dangerously hot or "
+                   "cold weather a dispatcher calls every resident on the list; "
+                   "its non-emergency number is 847-446-2131. For suspected abuse, "
                    "neglect or exploitation of an older person living in the "
                    "community, the statewide, 24-hour Adult Protective Services "
                    "Hotline is 1-866-800-1409; for a parent in a nursing home, "
@@ -31832,8 +31833,9 @@ GUIDES = [
                 "trained volunteers give free benefits counseling, including "
                 "the Senior Health Insurance Program (SHIP) for Medicare "
                 "questions.</p>",
-                "<p><strong>State-funded help at home.</strong> The center also "
-                "lists the state&rsquo;s Community Care Program, which it says "
+                "<p><strong>Help at home through the Community Care "
+                "Program.</strong> The center also lists the Community Care "
+                "Program, which it says "
                 "&ldquo;provides eligible older adults with comprehensive care "
                 "coordination&rdquo;, with help in the home. Among the "
                 "conditions its page lists are &ldquo;60 years old or "
@@ -31851,7 +31853,9 @@ GUIDES = [
                 "<p><strong>Northfield Township.</strong> The township says it "
                 "represents &ldquo;most of Northbrook, Glenview and part of "
                 "Northfield&rdquo;, so ask first whether your parent&rsquo;s "
-                "address is inside it. For residents, it says &ldquo;Both general "
+                "address is inside it (New Trier Township&rsquo;s own site could "
+                "not be read here on 25 December 2026, so it is not described). "
+                "For residents, it says &ldquo;Both general "
                 "and emergency financial assistance are administered according "
                 "to guidelines adopted by Northfield Township and the State of "
                 "Illinois.&rdquo; Its page also lists help with utility bills "
@@ -31891,7 +31895,8 @@ GUIDES = [
                 "<p><strong>Blood pressure checks and CPR.</strong> The Village "
                 "says &ldquo;The Fire-Rescue Department offers free blood pressure "
                 "screenings for all residents.&rdquo; It also offers CPR training "
-                "&ldquo;at no cost&rdquo;; for a class, call "
+                "&ldquo;at no cost&rdquo;, though the Village says there is a $7 "
+                "charge for a physical certification card; for a class, call "
                 '<a href="tel:+18474413800">847-441-3800</a>.</p>',
                 "<p><strong>Library books at home.</strong> The "
                 "Winnetka-Northfield Public Library District says: &ldquo;Home "
@@ -31934,17 +31939,27 @@ GUIDES = [
                 "facility in suburban Cook County, the Department&rsquo;s list of "
                 "regional Long-Term Care Ombudsman programs gives Legal Aid "
                 'Chicago, <a href="tel:+18884018200">(888) 401-8200</a>, for '
-                "&ldquo;Suburban Cook County (Except the City of Evanston)&rdquo;.</p>",
+                "&ldquo;Suburban Cook County (Except the City of Evanston)&rdquo;. "
+                "For a facility in the City of Evanston, the same list gives the "
+                "City of Evanston&rsquo;s program, "
+                '<a href="tel:+18474488696">(847) 448-8696</a>.</p>',
             ]),
             ("Rides, memory loss and a break for the caregiver", [
                 "<p><strong>Rides to the doctor or dentist.</strong> North Shore "
-                "Senior Center runs an Escorted Transportation Service. It says "
+                "Senior Center runs an Escorted Transportation Service for "
+                "&ldquo;independent older adults age 60+ and individuals with "
+                "disabilities age 18&ndash;59&rdquo;. It says "
                 "&ldquo;There are no fees for this service&rdquo; and &ldquo;ETS "
                 "is open to residents of Northfield and New Trier "
                 "townships&rdquo;. The service "
                 "is for &ldquo;appointments scheduled between 9 a.m. and 3:30 "
                 "p.m.&rdquo;, Monday through Friday, and &ldquo;At least 7 days "
-                "advance notice is required.&rdquo; Register on "
+                "advance notice is required.&rdquo; Rides go only to places "
+                "inside the center&rsquo;s boundaries, from Half Day Road in "
+                "Highland Park to Howard Street in Evanston; the center says "
+                "&ldquo;Lake Forest Hospital, Lutheran General Hospital, and "
+                "Northwestern Memorial Hospital&rdquo; are outside its service "
+                "area. Register on "
                 '<a href="tel:+18472426257">847-242-6257</a>; registered riders '
                 'request rides on <a href="tel:+18477846053">847-784-6053</a>. '
                 "The center says &ldquo;ETS drivers cannot accommodate "
@@ -31966,7 +31981,10 @@ GUIDES = [
                 '<a href="tel:+18477846041">847-784-6041</a>. Its adult day '
                 "program for people with memory loss takes enrollment forms at "
                 "1779 Winnetka Road in Northfield; call "
-                '<a href="tel:+18472426250">847-242-6250</a>. Its page lists a '
+                '<a href="tel:+18472426250">847-242-6250</a>. The center says '
+                "that once it has the application forms &ldquo;and the medical "
+                "report from your primary care doctor&rdquo;, it schedules an "
+                "interview. Its page lists a "
                 "morning or afternoon at $100 a day and a full day at $150, and "
                 "says &ldquo;To secure a spot, a 1-month payment in advance is "
                 "required.&rdquo;</p>",
