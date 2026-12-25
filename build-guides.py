@@ -3718,7 +3718,9 @@ GUIDES = [
                "Those two look alike from the outside."),
         "reviewed": "2026-11-25",
         "listed": "2026-10-23",
-        "title": "Report an Illinois Nursing Home or Assisted Living: Ombudsman or IDPH",
+# 25 Dec 2026 (ESCG worker ACQ-1650): the title carries the words of the search idph complaint hotline. One change on this page, so
+        # the Search Console read 28 days later means something.
+        "title": "IDPH Complaint Hotline or Ombudsman: Report an Illinois Care Facility",
         "h1": "How to report a problem at an Illinois care facility",
         "desc": ("A problem at an Illinois nursing home or assisted living? The "
                  "Ombudsman advocates for the resident; IDPH's "
@@ -3908,8 +3910,10 @@ GUIDES = [
         "listed": "2026-10-24",
         "title": "Illinois Medicaid Estate Recovery: What HFS Can Claim, and From Whom",
         "h1": "Will Illinois take my parent&rsquo;s house after Medicaid pays for care?",
-        "desc": ("Illinois Medicaid estate recovery: HFS claims only against a "
-                 "recipient's estate, never heirs' own money, and not the first "
+# 25 Dec 2026 (ESCG worker ACQ-1650): the description answers the page's question, the house, first. One change on this page, so
+        # the Search Console read 28 days later means something.
+        "desc": ("Illinois Medicaid estate recovery does not take the house "
+                 "automatically or bill the family, and cannot touch the first "
                  "$25,000 for deaths since July 2022."),
         "intent": "worry / paying for care",
         "answer": ("Illinois Medicaid estate recovery is a claim Illinois HFS can "
@@ -7420,9 +7424,11 @@ GUIDES = [
                            "18 December 2026"),
         "title": "Illinois Benefit Access Program: License Plate Discount, Free Rides",
         "h1": "Illinois Benefit Access Program: free transit and a cheaper license plate",
-        "desc": ("Illinois Benefit Access: a license plate sticker discount and free "
-                 "transit rides for qualifying seniors and people with disabilities. "
-                 "Who qualifies."),
+# 25 Dec 2026 (ESCG worker ACQ-1650): the description answers the application searches: apply online, up to 8 weeks. One change on this page, so
+        # the Search Console read 28 days later means something.
+        "desc": ("Free transit rides and a discounted license plate sticker for "
+                 "qualifying Illinois seniors and people with disabilities. Apply "
+                 "online; allow up to 8 weeks."),
         "intent": "benefits assistance",
         "answer": ("<strong>Yes &mdash; the Illinois Department on Aging runs "
                    "the Benefit Access Program</strong>, which gives "
@@ -9221,9 +9227,11 @@ GUIDES = [
         "listed": "2026-11-27",
         "title": "Medicaid Pending in an Illinois Nursing Home: Who Pays, How Long",
         "h1": "My parent is in an Illinois nursing home and Medicaid is still pending. What happens now?",
-        "desc": ("How long Illinois has to decide a long-term care Medicaid "
-                 "application, what Provisional Eligibility is, and what your "
-                 "parent may owe while it is pending."),
+# 25 Dec 2026 (ESCG worker ACQ-1650): the description gives the answer first. One change on this page, so
+        # the Search Console read 28 days later means something.
+        "desc": ("Illinois is meant to decide most long-term care Medicaid "
+                 "applications in 45 days; if it runs late, HFS can let the "
+                 "nursing home bill Medicaid before deciding."),
         "intent": "admission / Medicaid",
         "answer": ("<strong>Illinois is meant to decide most long-term care "
                    "Medicaid applications within 45 days, and when the state "
@@ -20584,9 +20592,11 @@ GUIDES = [
         "reviewed": "2026-12-12",
         "title": "Senior Living With No Family Nearby: Who Decides and Signs in Illinois",
         "h1": "Planning a move to senior living with no family nearby: who decides and signs in Illinois",
-        "desc": ("No spouse or children close by? Who makes health care "
-                 "decisions in Illinois if you cannot, where a close friend "
-                 "stands, and what to settle before you tour."),
+# 25 Dec 2026 (ESCG worker ACQ-1650): the description gives the answer first. One change on this page, so
+        # the Search Console read 28 days later means something.
+        "desc": ("Without an advance directive, Illinois law ranks who may be "
+                 "your health care surrogate, family before a close "
+                 "friend. A power of attorney lets you choose."),
         "intent": "no family senior living who signs power of attorney close friend solo ager Illinois",
         "answer": ("If you cannot make health care decisions and have no advance "
                    "directive, Illinois law lets a health care surrogate be "
@@ -23573,9 +23583,11 @@ GUIDES = [
         "reviewed": "2026-12-15",
         "title": "Do Illinois Assisted Living Communities Have Doctors?",
         "h1": "Do assisted living communities in Illinois have their own doctors, and can our parent keep their own?",
-        "desc": ("Illinois law does not require a doctor on staff. Your parent "
-                 "keeps their own doctor, and the family arranges the "
-                 "assessments the law requires."),
+# 25 Dec 2026 (ESCG worker ACQ-1650): the description answers the title's question: whether a doctor visits is up to each community. One change on this page, so
+        # the Search Console read 28 days later means something.
+        "desc": ("Illinois law does not require a doctor on staff; whether one "
+                 "visits is up to each community. Your parent keeps the right to "
+                 "choose their own doctor."),
         "intent": "do assisted living facilities have doctors keep own doctor wound care illinois",
         "bridge": ("Knowing who provides medical care in assisted living is a "
                    "different question from knowing whether assisted living is "
@@ -25243,7 +25255,9 @@ GUIDES = [
                    "different question from knowing what level of care your parent "
                    "needs now."),
         "reviewed": "2026-12-16",
-        "title": "Illinois Long-Term Care Ombudsman: Who to Call in Evanston and Cook",
+# 25 Dec 2026 (ESCG worker ACQ-1650): the title carries the words of the search illinois assisted living ombudsman. One change on this page, so
+        # the Search Console read 28 days later means something.
+        "title": "Illinois Long-Term Care Ombudsman: Assisted Living and Nursing Homes",
         "h1": "Who is the ombudsman for my parent's nursing home or assisted living in Illinois?",
         "desc": ("A free Illinois advocate for nursing home and assisted living "
                  "residents. The regional office for Evanston, suburban Cook, "
