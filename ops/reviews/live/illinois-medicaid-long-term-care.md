@@ -208,3 +208,7 @@ Scope of the source, 120.61 opening: "This Section applies to persons residing i
 - Quotations checked: 2 (both FOUND; 24 on the page by the checker, 4 NOT FOUND in unchanged sentences from the ABE outage). Claims scope-checked: 6. Scope defects: 2. Corrections required: 4.
 Reader: independent agent, reader check of 9ea3f1b
 Reopened: the lead sentence and the closing instruction of the new six-month home allowance paragraph state it for every parent expecting to go home, but 120.61(f)(8) limits it to a parent with no spouse or dependent children at home and a physician-certified return within six months; "HFS's AABD MANG standard" should be the AABD MANG standard of 89 Ill. Adm. Code 113.248/113.249 (DHS); footnote has a doubled "and"
+
+Reader: agent in cse_014eaiScb9jN1NTRKnTTZEb8
+
+Corrections applied: claude/medicaid-temporary-stay-home-20261225 1dbdc29, 2026-12-25, cse_014eaiScb9jN1NTRKnTTZEb8 (corrections 1 to 4; additions: the $97.00 cap of 113.248, read that day, and a pointer to the spousal allowances for a parent with a spouse at home).
