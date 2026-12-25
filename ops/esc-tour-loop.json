@@ -579,19 +579,34 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1728",
-   "task": "Verify the second-round corrections to both Medicare pages (PR #522, commit 8676060)",
-   "workstream": "build",
-   "lane": "build",
+   "id": "ACQ-1729",
+   "task": "Verify the addition to illinois-nursing-home-resident-rights (PR #524, commit 09f3ca6)",
+   "workstream": "technical",
+   "lane": "technical",
    "source": "followup",
-   "key": "verify:medicare-split:8676060",
+   "key": "verify-live:illinois-nursing-home-resident-rights:09f3ca6",
    "priority": 1,
-   "evidence": "commit 8676060",
+   "evidence": "PR #524 commit 09f3ca6",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-25T12:59Z"
+   "found_utc": "2026-12-25T13:02Z"
+  },
+  {
+   "id": "ACQ-1731",
+   "task": "Verify the third-round corrections to does-medicare-pay-for-nursing-home-care (PR #522, commit bc42344)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:medicare-split:bc42344",
+   "priority": 1,
+   "evidence": "commit bc42344",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-25T13:03Z"
   }
  ],
  "completed": [
@@ -45104,6 +45119,57 @@
    },
    "done_utc": "2026-12-25T12:59Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1728",
+   "task": "Verify the second-round corrections to both Medicare pages (PR #522, commit 8676060)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:medicare-split:8676060",
+   "priority": 1,
+   "evidence": "commit 8676060",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T12:59Z",
+   "result": "Readers (two agents in this session) checked 8676060 on both #522 pages. Assisted living page: both changed sentences hold, 28/28 quotations found: Corrections verified. Nursing home page: 21/21 found; two of three changed sentences hold; reopened: the out-of-pocket SNF appeal sentence lacks the 2009-2025 and good-cause limit in its own sentence (and the source uses a curly apostrophe); addition: say that Medicare.gov gives no route for an Original Medicare SNF resident who misses the noon deadline, and to ask the BFCC-QIO on the notice.",
+   "verdicts": [
+    "Corrections verified (senior-care)",
+    "Reopened (nursing-home-care)"
+   ],
+   "sources": [
+    "ops/reviews/does-medicare-pay-for-senior-care-pr522.md",
+    "ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "8676060"
+   },
+   "done_utc": "2026-12-25T13:02Z"
+  },
+  {
+   "id": "ACQ-1730",
+   "task": "Third correction round on PR #522 nursing home page (reader check of 8676060)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:medicare-split:8676060",
+   "priority": 1,
+   "evidence": "Reader check of 8676060 in ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit; one verify",
+   "status": "done",
+   "found_utc": "2026-12-25T13:03Z",
+   "result": "Applied in bc42344: the out-of-pocket SNF appeal sentence now opens 'For such a stay' (the 2009-2025, good-cause stays) with the source's curly apostrophe; added that Medicare.gov's fast appeals page gives no route for an Original Medicare SNF resident after the noon deadline, so ask the BFCC-QIO on the notice. 838/838, 11672/11672, 21/21 found.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "bc42344"
+   },
+   "done_utc": "2026-12-25T13:03Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -45114,7 +45180,7 @@
   "picked": "ACQ-1711 done; ACQ-1712 done; ACQ-1713 done; ACQ-1714 done (reopened, corrected); ACQ-1715 done; ACQ-1716 done (reopened, corrected); ACQ-1717 done (corrected); ACQ-1718 done; ACQ-1719 done; ACQ-1649 done; ACQ-1660 done; ACQ-1659 ready (progress noted)",
   "why": "Worked: #495 confirmed live; ten flagged quotations stand at their sources; 3 Illinois rule answers as reader-verified PRs #519-#521; stopped: context-full; resume: package cut 14:00Z"
  },
- "last_verified_action": "ACQ-1727 done 2026-12-25T12:59Z: Second round applied in 8676060 (PR #522): AL page HFS 3191 pointer rescoped to every applicant, ACO 3-day waiver added; NH page closed-list sentence replaced,…",
+ "last_verified_action": "ACQ-1730 done 2026-12-25T13:03Z: Applied in bc42344: the out-of-pocket SNF appeal sentence now opens 'For such a stay' (the 2009-2025, good-cause stays) with the source's curly apostrophe; add…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -46202,14 +46268,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScDH5y768xSb8jMbkq",
-   "utc": "2026-12-25T12:59Z",
+   "utc": "2026-12-25T13:03Z",
    "since_utc": "2026-12-25T12:36Z",
    "stock_ready_start": 41,
    "time_s": {
-    "tasks": 1362,
+    "tasks": 1584,
     "planning": 38
    },
-   "mark_utc": "2026-12-25T12:59:20Z",
+   "mark_utc": "2026-12-25T13:03:02Z",
    "deliverables": [
     "review_packet:ops/reviews/does-medicare-pay-for-senior-care-pr522.md",
     "review_packet:ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md",
@@ -46219,12 +46285,14 @@
     "verification:ops/reviews/live/illinois-medicaid-long-term-care.md",
     "pr:523",
     "verification:78ea592",
-    "correction:8676060"
+    "correction:8676060",
+    "verification:8676060",
+    "correction:bc42344"
    ],
    "productive_min": 4,
    "current": {
-    "what": "ACQ-1728",
-    "since_utc": "2026-12-25T12:59Z"
+    "what": "ACQ-1729",
+    "since_utc": "2026-12-25T13:03Z"
    }
   },
   "monitor": {
@@ -57881,9 +57949,10 @@
     "open_prs": [
      307,
      496,
-     523
+     523,
+     524
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T19:44Z",
     "last_plan_result": "24 Dec 19:5xZ: live sitemap 147 URLs all 200; 166 internal links/assets all 200 (sourcing/ outside the sitemap by design, as found 23 Dec); main dff9dff (package #480 merged 15:17Z): test.js 838/838, check-guides.js 11436/0, check-mobile-nav pass. No defect on a page visitors reach: clean crawl is …",
