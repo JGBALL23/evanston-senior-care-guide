@@ -45941,10 +45941,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-25T12:35Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc payload of 23 Dec read)",
-  "picked": "ACQ-1711 done; ACQ-1712 done; ACQ-1713 done; ACQ-1714 done (reopened, corrected); ACQ-1715 done; ACQ-1716 done (reopened, corrected); ACQ-1717 done (corrected); ACQ-1718 done; ACQ-1719 done; ACQ-1649 done; ACQ-1660 done; ACQ-1659 ready (progress noted)",
-  "why": "Worked: #495 confirmed live; ten flagged quotations stand at their sources; 3 Illinois rule answers as reader-verified PRs #519-#521; stopped: context-full; resume: package cut 14:00Z"
+  "utc": "2026-12-25T14:22Z",
+  "event": "Make controller: completion of cse_014eaiSbxmxWMLXFaE9SWfQM",
+  "picked": "ACQ-1659 done; ACQ-1630 done; ACQ-1720-1728, 1730-1758, 1760-1763 done (reviews, corrections, verifies); ACQ-1729 dropped (#524 duplicate of #499); ACQ-1741 done (#528); ACQ-1753 done (package #532); ACQ-1759 waiting_on_data",
+  "why": "Worked: Medicare split #522, Cook County Medicaid help #523, 13 rule answers #525-#535, fix #528; package #532 cut twice (35 PRs, all suites pass); stopped: no-worthwhile-work; resume: after #532 merges"
  },
  "last_verified_action": "ACQ-1763 done 2026-12-25T14:16Z: Independent reader (agent in this session) checked 19952cc (PR #535): both changed sentences hold against 210 ILCS 175/5 and 175/15(a) read today; 36/36 quotat…",
  "last_stop": {
@@ -47034,69 +47034,202 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScDH5y768xSb8jMbkq",
-   "utc": "2026-12-25T14:21Z",
-   "since_utc": "2026-12-25T12:36Z",
-   "stock_ready_start": 41,
-   "time_s": {
-    "tasks": 5878,
-    "planning": 95,
-    "lab: nothing found": 36
-   },
-   "mark_utc": "2026-12-25T14:16:09Z",
-   "deliverables": [
-    "review_packet:ops/reviews/does-medicare-pay-for-senior-care-pr522.md",
-    "review_packet:ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md",
-    "correction:78ea592",
-    "verification:ops/reviews/live/illinois-medicaid-long-term-care.md",
-    "correction:4534dca",
-    "verification:ops/reviews/live/illinois-medicaid-long-term-care.md",
-    "pr:523",
-    "verification:78ea592",
-    "correction:8676060",
-    "verification:8676060",
-    "correction:bc42344",
-    "verification:524",
-    "verification:bc42344",
-    "pr:522",
-    "review_packet:ops/reviews/live/illinois-long-term-care-ombudsman.md",
-    "correction:4347e86",
-    "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
-    "correction:9c5af4a",
-    "verification:ops/reviews/live/levels-of-senior-care-explained.md",
-    "correction:d4289e6",
-    "verification:4347e86",
-    "verification:9c5af4a",
-    "verification:d4289e6",
-    "pr:528",
-    "verification:ops/reviews/live/illinois-nursing-home-resident-rights.md",
-    "correction:7988f91",
-    "verification:ops/reviews/live/illinois-care-facility-complaint.md",
-    "correction:5f52e0d",
-    "verification:ops/reviews/live/what-illinois-assisted-living-must-provide.md",
-    "verification:7988f91",
-    "correction:a98c31b",
-    "correction:c0e5775",
-    "verification:5f52e0d",
-    "verification:a98c31b",
-    "verification:c0e5775",
-    "publish_pr:532",
-    "verification:ea8f476",
-    "correction:8d89f5d",
-    "review_packet:ops/reviews/live/assisted-living-come-and-go-illinois.md",
-    "review_packet:ops/reviews/live/assisted-living-come-and-go-illinois.md",
-    "correction:a82fdf3",
-    "verification:8d89f5d",
-    "verification:a82fdf3",
-    "correction:19952cc",
-    "verification:19952cc"
-   ],
-   "productive_min": 26
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScDH5y768xSb8jMbkq",
+    "start_utc": "2026-12-25T12:36Z",
+    "end_utc": "2026-12-25T14:22Z",
+    "launch": "completion of cse_014eaiSbxmxWMLXFaE9SWfQM",
+    "time_by_kind": {
+     "tasks": 98,
+     "planning": 2,
+     "lab: nothing found": 1,
+     "close": 6
+    },
+    "helper": {
+     "calls": 259,
+     "chars": 252510,
+     "status_calls": 6,
+     "status_chars": 82224,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 3
+    },
+    "refused_by": {
+     "ledger-set: True": 1,
+     "close: OPERATOR STOCK is short by 169 the": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "outreach",
+      "package",
+      "review"
+     ],
+     "annex_chars": 48915
+    },
+    "outcome": "Worked: Medicare split #522, Cook County Medicaid help #523, 13 rule answers #525-#535, fix #528; package #532 cut twice (35 PRs, all suites pass); stopped: no-worthwhile-work; resume: after #532 merges",
+    "done": 44,
+    "changed": 62,
+    "tasks": "ACQ-1659 done; ACQ-1630 done; ACQ-1720-1728, 1730-1758, 1760-1763 done (reviews, corrections, verifies); ACQ-1729 dropped (#524 duplicate of #499); ACQ-1741 done (#528); ACQ-1753 done (package #532); ACQ-1759 waiting_on_data",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-25T15:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 2.2,
+    "budget_used_hours_7d": 23.7,
+    "productive_min": 26,
+    "deliverables": [
+     "review_packet:ops/reviews/does-medicare-pay-for-senior-care-pr522.md",
+     "review_packet:ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md",
+     "correction:78ea592",
+     "verification:ops/reviews/live/illinois-medicaid-long-term-care.md",
+     "correction:4534dca",
+     "verification:ops/reviews/live/illinois-medicaid-long-term-care.md",
+     "pr:523",
+     "verification:78ea592",
+     "correction:8676060",
+     "verification:8676060",
+     "correction:bc42344",
+     "verification:524",
+     "verification:bc42344",
+     "pr:522",
+     "review_packet:ops/reviews/live/illinois-long-term-care-ombudsman.md",
+     "correction:4347e86",
+     "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
+     "correction:9c5af4a",
+     "verification:ops/reviews/live/levels-of-senior-care-explained.md",
+     "correction:d4289e6",
+     "verification:4347e86",
+     "verification:9c5af4a",
+     "verification:d4289e6",
+     "pr:528",
+     "verification:ops/reviews/live/illinois-nursing-home-resident-rights.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "What holds the business back by the numbers (STATUS.constraint, 28 days to 25 Dec): 92 qualified visitors, 6 tour-form views, 0 inquiries; Search Console 5,970 impressions, 39 clicks, position 30.6; 14 of last week's 16 clicks came from narrow Illinois rule pages at positions 5-10, while the local choosing searches (138 impressions) sit at 54-96 and their pages (line D) wait for the owner. This session put 35 reader-verified pull requests into one package (#532), cut twice inside the window: the Medicare split (#522, correcting live errors), the Cook County Medicaid help (#523), 13 new rule answers (#525-#535) and the fix that lets #504 in (#528). Weighed: more rule pages before #532 is liv…",
+     "open": {
+      "play": {
+       "basis": "external-event",
+       "why": "Every play the worker can execute has been advanced today: ILLINOIS-RULE-QUESTIONS has all 40 build-order rows answered or accounted for except row 35 (its statute shows a pending amendment, P.A. 104-465, to be read fir…"
+      },
+      "operator stock": {
+       "basis": "low-value",
+       "why": "Stock is short by 169, but the classes with supply are used up: the organisations this session's pages newly name were duplicate-checked (Legal Aid Chicago asked twice already: DROP; ISBA referral line: WATCH until #523…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "One lab look was done today (search-demand, recorded): no new project, because the Medicare cluster is answered by #522 and the local searches wait on line D. The next lens (local-seo) depends on the same line D pages h…"
+      },
+      "planning": {
+       "basis": "low-value",
+       "why": "Planned four lanes this session (search, build, distribution, partnerships: 0 each, with reasons); the remaining plannable lanes (publish, demand, technical, conversion) have their work inside #532, and conversion chang…"
+      },
+      "sweep angles": {
+       "basis": "external-event",
+       "why": "The due angles (asset-gaps, live-accuracy, page-ladder, publish-ready, draft-review, seasonal) all read the state of main and drafts, which changes when #532 merges today; sweeping before then would rank pages already i…"
+      },
+      "backlog discovery": {
+       "basis": "external-event",
+       "why": "Backlog discovery's avenues (needs, search, quality) were covered by the lab look and the 26 rule answers built today; its next real evidence is the Search Console read after #532 is live and the readers' recorded addit…"
+      }
+     },
+     "constraint": {
+      "ten_times": "The rule-question play brought the most per attempt (one-question Illinois pages at positions 5-10 bring 14 of 16 weekly clicks). Ten times as many means about ten reader-verified answers a day; today gave 13 new ones plus 22 from earlier sessions. The ceiling now is the daily merge, held by the supervising session un…",
+      "next_best": "Row 35 (nursing home restraints, 210 ILCS 45/2-106): not built because ILGA shows the text before amendment by P.A. 104-465, and a guide sentence must give the rule in force. Its value is too low today against the risk of printing a rule that is about to change.",
+      "worthwhile_when": "#532 merged and live (it carries 35 pull requests); the first Search Console read 28 days after that; the owner's answer on line D (local community pages) or C (tracking); P.A. 104-465's amended 2-106 and its effective date read; a reply from an organisation named on a live page."
+     }
+    },
+    "considered": "build: ACQ-1659 (PR #522, 3 reader rounds) and ACQ-1630 (PR #523); play ILLINOIS-RULE-QUESTIONS rows 25-40 (#525-#527, #529-#531, #533-#535; row 26 in #516, 27 in #499 so #524 duplicate, 28 already live, 35 held for P.A. 104-465); plan: search, build, distribution, partnerships +0 each with reasons; lab search-demand (no new project); outreach duplicate check (Legal Aid Chicago DROP, ISBA WATCH); package cut 14:01Z and second cut 14:20Z; skipped: line D/C lanes (waiting on Joseph by name)",
+    "resume_when": "#532 merged and live (supervising session, about 15:10Z), then the readers' additions and row 35; the 28-day Search Console read after the merge",
+    "sweep_due_left": [
+     "asset-gaps",
+     "demand-questions",
+     "draft-review",
+     "live-accuracy",
+     "operator-next",
+     "page-ladder",
+     "publish-ready",
+     "seasonal"
+    ],
+    "sessions_24h": 22,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-25T14:22Z",
+      "run": "cse_014eaiScDH5y768xSb8jMbkq",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "search-demand",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "local-seo"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 41,
+     "ready_end": 41,
+     "target": 207,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 2,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: EMAIL-VERIFY-LINE, next step: Operator sends fm-1228v01 and fm-1228v02 from 28 Dec 14:30Z with the day's other checks; re-run ops/research/named_orgs.py after each package that adds a page or a named…",
+     "play: TOWN-PAGES, next step: Worker: the Search Console read of 30 Dec (or the first one whose period ends after 27 Dec) decides the next town: compare impressions and position of the eight pages li…",
+     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "play: ILLINOIS-RULE-QUESTIONS, next step: Worker: row 35 after reading P.A. 104-465's amended 2-106 and its effective date; then a fresh list of Illinois rule questions from Search Console queries or forum quest…",
+     "play: PAYER-PAGES, next step: Read clicks and position of the three payer pages 28 days after merge (a Search Console read dated after the merge + 28 days)",
+     "operator stock: short by 169 (first day to fill: 2026-12-28)",
+     "project discovery: lens local-seo",
+     "planning: publish, demand, technical, conversion",
+     "sweep angles: asset-gaps, demand-questions, draft-review, live-accuracy, operator-next, page-ladder",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbxmxWMLXFaE9SWfQM",
     "start_utc": "2026-12-25T12:12Z",
@@ -58086,167 +58219,12 @@
     },
     "next_work": [],
     "discovery_room": false
-   },
-   {
-    "run": "cse_014eaiSbVpyGf5Z9WxhEDY7Y",
-    "start_utc": "2026-12-22T03:41Z",
-    "end_utc": "2026-12-22T03:44Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "time_by_kind": {
-     "monitor": 2,
-     "close": 1
-    },
-    "helper": {
-     "calls": 11,
-     "chars": 76865,
-     "status_calls": 1,
-     "status_chars": 40202,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 4
-    },
-    "refused_by": {
-     "close: OPERATOR STOCK is short by 31 the": 1,
-     "close: THE STOP STANDARD owner 18 Dec 2026": 2,
-     "close: HIS LIST COMES BEFORE THAT CONCLUSION The": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "monitor"
-     ],
-     "annex_chars": 9811
-    },
-    "outcome": "Worked: night-watch monitor (site ok, 0 tour requests, no new replies); stopped: window closing 04:00Z; resume: window opens 2026-12-22T12:00Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 299,
-    "next_due_utc": "2026-12-22T08:13Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 4.7,
-    "budget_used_hours_7d": 14.6,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "class": "monitor-only",
-    "stop": {
-     "reconsidered": "Constraint unchanged since the 21 Dec status: families reach the guide (Search Console 16 Nov-13 Dec: ~5,800 impressions, ~20 clicks; 24 Google-referred requests tonight) but tour requests stay at 0 (Gmail check tonight: 0). Weighed: the Des Plaines town page (TOWN-PAGES play, ACQ-1510), the operator stock for 24 Dec, the three uninvestigated areas of Joseph's list, and planning. All are worthwhile, but this session started 16 minutes before the operating window closed (04:00Z); outside the window only the night-watch monitor is eligible, which this session completed.",
-     "open": {
-      "play": {
-       "basis": "resource-limit",
-       "why": "TOWN-PAGES next step is dated from 22 Dec 06:00 Chicago (12:00Z) and is a 75-minute build; EMAIL-VERIFY-LINE waits on a new live line (external); HOME-CARE-STATE-LIST waits on 1 Jan 2027 (external). Operating window clo…"
-      },
-      "investigation": {
-       "basis": "resource-limit",
-       "why": "One proper look at an area (unexplored-channels, alternative-approaches, independent-revenue) needs real reading time; 16 minutes to the window close would give a skimmed look, which the procedure ranks below one proper…"
-      },
-      "ready tasks": {
-       "basis": "resource-limit",
-       "why": "ACQ-1510 is a build task (BUILD_MINUTES 75) for the 22 Dec 06:00 Chicago guide slot; it cannot start or finish before the window closes."
-      },
-      "operator stock": {
-       "basis": "resource-limit",
-       "why": "22 and 23 Dec are full (50/50); 24 Dec is short by 31, sends at 14:30Z on 24 Dec, so the first session after 12:00Z on 22 Dec has two days to fill it. A batch of 10-15 takes ~40 minutes of reading."
-      },
-      "project discovery": {
-       "basis": "resource-limit",
-       "why": "Lens model is strategy work (private table) needing a full pass; not eligible outside the window."
-      },
-      "planning": {
-       "basis": "resource-limit",
-       "why": "plan.due was false at status; lanes build/publish/demand/search can be planned after 12:00Z."
-      },
-      "backlog discovery": {
-       "basis": "resource-limit",
-       "why": "Same window limit; the next session after 12:00Z takes it if nothing ranks higher."
-      }
-     },
-     "constraint": {
-      "ten_times": "Ten times the inquiry-producing attempts means more local pages (town who-to-call pages) and more placements on pages families read; the build slot and the operator's 50/day ceiling hold that volume, the latter Joseph's.",
-      "next_best": "ACQ-1510 Des Plaines page at 12:00Z, then the 24 Dec stock batch, then one of the three open areas.",
-      "worthwhile_when": "The operating window opens at 2026-12-22T12:00Z (06:00 Chicago), when the Des Plaines build slot, the 24 Dec stock batch and the owner's three open areas all become eligible again."
-     }
-    },
-    "considered": "monitor done; ready ACQ-1510 (build, 75 min, slot 12:00Z); stock 24 Dec short 31; 3 open areas of the owner's list; plays dated or external; window closes 04:00Z, 16 min after start; PRs 384/435/436 dirty = known source conflict",
-    "resume_when": "operating window opens 2026-12-22T12:00Z; sweep operator-next 08:13Z; monitor 08:58Z",
-    "sweep_due_left": [],
-    "sessions_24h": 31,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-22T03:44Z",
-      "run": "cse_014eaiSbVpyGf5Z9WxhEDY7Y",
-      "explorations": 0,
-      "avenue_classes": [],
-      "tasks_added": 0,
-      "skipped": "time: this session started 16 minutes before the operating window closed (04:00Z); a proper look at one of the three open areas cannot be done well in that time and only the night watch is eligible a…",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "model"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 138,
-     "ready_end": 138,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "play: EMAIL-VERIFY-LINE, next step: Wait for a new line on a live page naming an organisation not yet written to (the Niles page, PR #453, adds 0; Des Plaines town page, TOWN-PAGES, may add some): run ops/…",
-     "play: TOWN-PAGES, next step: From 22 Dec 06:00 Chicago (a new guide slot): build Des Plaines from the source pack ops/research/town-des-plaines-sources-2026-12-21.md (5 offices confirmed on their ow…",
-     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
-     "investigation: 3 areas of the owner's list of 21 Dec 2026 have had no look yet (unexplored-channels, alternative-approaches, independent-revenue)",
-     "ready tasks: ACQ-1510",
-     "operator stock: short by 31 (first day to fill: 2026-12-24)",
-     "project discovery: lens model",
-     "planning: build, publish, demand, search",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-25T12:35Z",
-   "eligible_now": 13,
+   "written_utc": "2026-12-25T14:22Z",
+   "eligible_now": 12,
    "next_due": [
-    {
-     "utc": "2026-12-25T14:00Z",
-     "what": "daily package cut"
-    },
-    {
-     "utc": "2026-12-25T14:02Z",
-     "what": "sweep angle demand-questions"
-    },
     {
      "utc": "2026-12-25T15:00Z",
      "what": "project step"
@@ -58262,6 +58240,14 @@
     {
      "utc": "2026-12-25T19:59Z",
      "what": "monitor"
+    },
+    {
+     "utc": "2026-12-25T22:43Z",
+     "what": "sweep angle channel-yield"
+    },
+    {
+     "utc": "2026-12-26T03:30Z",
+     "what": "ACQ-1662"
     }
    ]
   },
@@ -58478,7 +58464,7 @@
    "released_1221": "#445 (the privacy notice's removal address) was merged by the supervising session as its own pull request at 2026-12-21T15:21Z, right after package #449 (15:16Z); both are live since 15:34Z. It leaves the excluded list. No 'hold 445' was on record (owner_decisions read at 15:11Z and 15:20Z).",
    "supervisor_note_1222": "2026-12-22T15:30Z merged by the supervising session at the cut's own head c94eff1c (main cec82649, tree 8232867b = the tree my suites, browser gate, quotation and number checks ran on); live with the 16:27Z publish. The ten pull requests it carried show as merged. PACKAGES ARE MERGED BY THE SUPERVISING SESSION AT THE DAY BLOCK (15:10Z), every day, under the owner's standing yes; a built pull request waits for the next cut, not for the owner. Nothing of line D (#432 to #439, #418, #384) goes into a cut before his yes; #307 (line C) the same. LINE E IS RELEASED (owner's words of 22 Dec 14:58Z) but #428 itself is never merged (it carries #427): the re-cut named in task elderwerks-listing-recut-20261222 goes into the package of 23 Dec."
   },
-  "next_discovery": "14:00Z: the daily package cut (PRs #497-#517 and #519-#521, all reader-verified at their heads; #518 is a marked duplicate). Then ACQ-1659 parts 2 and 3 with a full build window, and build-order rows 25-30. Waiting on Joseph: lines A, C, D, F, H, I, J of owner_review_needed.",
+  "next_discovery": "Package #532 (35 reader-verified pull requests, cut twice on 25 Dec, last head 3d752d78) waits for the supervising session merge at about 15:10Z; after it is live: the readers recorded additions (ACQ-1759 and the notes in ops/reviews/live), row 35 after reading P.A. 104-465, and the 28-day Search Console read for PAYER-PAGES and the rule pages. Waiting on Joseph: lines A, C, D, F, H, I, J.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
