@@ -1887,6 +1887,8 @@ SRC = {
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950F60100R.html'),
     "iac_295_1090": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.1090 — Complaints (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A10900R.html'),
+    "ilcs_45_3_702": ('Nursing Home Care Act, 210 ILCS 45/3-702 — Complaints and investigations',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K3-702.htm'),
     "iac_295_3040": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.3040 \u2014 Health Care Worker Background Check (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950C30400R.html'),
     "idoa_ccrs": ('Illinois Department on Aging \u2014 Comprehensive Care in Residential Settings',
@@ -3776,6 +3778,7 @@ GUIDES = [
                "sign the setting itself no longer matches what your parent needs. "
                "Those two look alike from the outside."),
         "reviewed": "2026-11-25",
+        "figures_except": ("the assisted living and nursing home complaint timetables, read from 77 Ill. Adm. Code 295.6010 and 295.1090 and 210 ILCS 45/3-702 on 25 December 2026"),
         "listed": "2026-10-23",
         "title": "Report an Illinois Nursing Home or Assisted Living: Ombudsman or IDPH",
         "h1": "How to report a problem at an Illinois care facility",
@@ -3795,7 +3798,7 @@ GUIDES = [
                    "before choosing it, see "
                    '<a href="/guides/check-illinois-inspection-records/">how to check an '
                    "Illinois care community&rsquo;s inspection record</a>."),
-        "sources": srcs("idoa_ombudsman", "idoa_ombudsman_contact", "evanston_ombudsman", "idph_ccr", "idph_ccr_form", "hfs_slf", "idoa_aps_program", "pa_104_0674", "hb4700_status", "pa_104_0778", "hb4868_status", "iac_295_6010", "iac_295_1090"),
+        "sources": srcs("idoa_ombudsman", "idoa_ombudsman_contact", "evanston_ombudsman", "idph_ccr", "idph_ccr_form", "hfs_slf", "idoa_aps_program", "pa_104_0674", "hb4700_status", "pa_104_0778", "hb4868_status", "iac_295_6010", "iac_295_1090", "ilcs_45_3_702"),
         "body": [
             ("Two kinds of help, and when to use each", [
                 "<p>Families searching for how to complain about a care community "
@@ -3902,15 +3905,24 @@ GUIDES = [
                 "after the initial report&rdquo;, and send that report to the Department. "
                 "An employee or volunteer it reasonably believes was the perpetrator "
                 "&ldquo;shall be removed from direct contact with residents.&rdquo;</p>",
-                "<p>For a complaint you make yourself, the rule on complaints says the "
-                "Department &ldquo;will conduct an on-site investigation ... of all "
-                "complaints alleging abuse or neglect within seven days after the "
-                "receipt of the complaint&rdquo;, and within 24 hours when a "
-                "resident&rsquo;s life or safety is in imminent danger; other complaints "
-                "within 30 days. It informs the person who complained, and the "
-                "establishment, of its findings in writing within 20 days after it "
-                "decides, with the right to appeal. If someone is in danger now, call "
-                "911 first.</p>",
+                "<p>For a complaint you make about an assisted living or shared housing "
+                "establishment, its rule on complaints says the Department &ldquo;will "
+                "conduct an on-site investigation ... of all complaints alleging abuse or "
+                "neglect within seven days after the receipt of the complaint&rdquo;, and "
+                "within 24 hours when a resident&rsquo;s life or safety is in imminent "
+                "danger. Other complaints are investigated within 30 days, which may be "
+                "done by record review or telephone interviews instead of a visit. For "
+                "assisted living the rule says the Department tells the complainant and "
+                "the establishment its findings in writing within 20 days after it "
+                "decides, in a notice that includes a statement of the right to "
+                "appeal.</p>",
+                "<p>For a nursing home, the Nursing Home Care Act sets the same 7-day, "
+                "24-hour and 30-day limits for investigating, and says the Department "
+                "&ldquo;shall inform the complainant of its findings within 10 days of its "
+                "determination&rdquo;. A complainant who is dissatisfied with the "
+                "determination or the investigation may ask for a hearing, in writing, "
+                "within 30 days after the findings are mailed. If someone is in danger "
+                "now, call 911 first.</p>",
             ]),
             ("If your parent is in a supportive living facility", [
                 "<p>A supportive living facility under Illinois&rsquo;s Supportive "
