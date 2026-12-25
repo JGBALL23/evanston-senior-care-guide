@@ -607,21 +607,6 @@
    "found_utc": "2026-12-24T23:44Z"
   },
   {
-   "id": "ACQ-1656",
-   "workstream": "build",
-   "source": "followup",
-   "priority": 1,
-   "executor": "worker (independent reader agent)",
-   "task": "Verify the corrections to illinois-nursing-home-discharge-hearing-timeline (drafts 79bbb6f)",
-   "lane": "build",
-   "key": "verify:illinois-nursing-home-discharge-hearing-timeline:79bbb6f",
-   "evidence": "drafts 79bbb6f per the review packet",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-25T00:15Z"
-  },
-  {
    "id": "ACQ-1657",
    "workstream": "build",
    "source": "followup",
@@ -43243,6 +43228,27 @@
     "ref": "ops/reviews/illinois-nursing-home-discharge-hearing-timeline.md"
    },
    "done_utc": "2026-12-25T00:14Z"
+  },
+  {
+   "id": "ACQ-1656",
+   "workstream": "build",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (independent reader agent)",
+   "task": "Verify the corrections to illinois-nursing-home-discharge-hearing-timeline (drafts 79bbb6f)",
+   "lane": "build",
+   "key": "verify:illinois-nursing-home-discharge-hearing-timeline:79bbb6f",
+   "evidence": "drafts 79bbb6f per the review packet",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T00:15Z",
+   "result": "Reader agent checked every sentence drafts 79bbb6f changed (3 corrections, additions R1 to R3) against the IDPH form (6/26) and Nursing Homes page: 6/6 quotations found; scope matches. Corrections verified. The page now qualifies for the next publish batch (publish-ready after corrections, corrections verified).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/illinois-nursing-home-discharge-hearing-timeline.md"
+   },
+   "done_utc": "2026-12-25T00:17Z"
   }
  ],
  "blocked": [],
@@ -43253,7 +43259,7 @@
   "picked": "ACQ-1641 blocked; ACQ-1647 done; ACQ-1646 done (PR #495); ACQ-1648 dropped (near-duplicate); ACQ-1651 blocked (retention; method proposed); ACQ-1630 progress (PR #494); ACQ-1649 part 1 done; ACQ-1653 added",
   "why": "Worked: second package of 24 Dec cut as PR #495 (13 verified PRs); Benefit Access in-person help PR #494 reader-verified; build order of 40 questions on file; stopped: context-full; resume: next ready task (ACQ-1653 audit, ACQ-1649 builds)"
  },
- "last_verified_action": "ACQ-1654 done 2026-12-25T00:14Z: Independent reader agent reviewed drafts 9c8a550: 6/6 quotations FOUND; packet counts: Quotations checked 8, claims scope-checked 17, scope defects 1, correcti…",
+ "last_verified_action": "ACQ-1656 done 2026-12-25T00:17Z: Reader agent checked every sentence drafts 79bbb6f changed (3 corrections, additions R1 to R3) against the IDPH form (6/26) and Nursing Homes page: 6/6 quotati…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -44341,7 +44347,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScrJYie3ruGcqUqrth",
-   "utc": "2026-12-25T00:15Z",
+   "utc": "2026-12-25T00:17Z",
    "since_utc": "2026-12-25T00:01Z",
    "stock_ready_start": 41,
    "current": {
@@ -44351,12 +44357,13 @@
    "deliverables": [
     "verification:ops/reviews/live/parent-wants-to-leave-assisted-living-illinois.md",
     "correction:PR 496",
-    "review_packet:ops/reviews/illinois-nursing-home-discharge-hearing-timeline.md"
+    "review_packet:ops/reviews/illinois-nursing-home-discharge-hearing-timeline.md",
+    "verification:ops/reviews/illinois-nursing-home-discharge-hearing-timeline.md"
    ],
    "time_s": {
-    "tasks": 814
+    "tasks": 1001
    },
-   "mark_utc": "2026-12-25T00:14:34Z"
+   "mark_utc": "2026-12-25T00:17:41Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
@@ -56121,7 +56128,7 @@
      492,
      493
     ],
-    "owner_open": 9,
+    "owner_open": 3,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T18:58Z",
     "last_plan_result": "Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry for licensed agencies: +1 build. Other non-local queries (advance directive, POA, Medicare and assisted living, look-back penalty, dental, …",

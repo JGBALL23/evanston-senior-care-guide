@@ -1397,6 +1397,54 @@
    "updated_by": "cse_014eaiSf3scpLm3ecZUYqzhj",
    "first_utc": "2026-12-24T22:54Z",
    "running_since_utc": "2026-12-24T22:54Z"
+  },
+  {
+   "id": "ILLINOIS-RULE-QUESTIONS",
+   "approach": "Pages that answer an Illinois family's own question about a parent's place or care from the rule itself, nearest to a decision first",
+   "status": "running",
+   "hypothesis": "Pages answering an Illinois family's question from the statute or rule stand in the first ten and bring clicks (14 of 16 clicks in the week to 22 Dec came from such pages at places 5 to 10).",
+   "tried": "25 Dec 2026 (ACQ-1649, cse_014eaiScrJYie3ruGcqUqrth): build order of 40 questions (ops/research/build-order-2026-12-24.md); page 1 of the first six built on drafts (illinois-nursing-home-discharge-hearing-timeline, 9c8a550, corrected 79bbb6f); row 8 became a correction to a live page (PR #496).",
+   "result": "Not live yet.",
+   "why": "ops/research/gsc-2026-12-24-chrome.md; ops/cloud.json search_console_pages (23 Dec): 36 pages, 921 impressions, 12 clicks, weighted position 15.6.",
+   "unknown": "Whether new pages on a young domain reach the first ten for questions with no impressions on file (most of the 40 rows have none).",
+   "reopen_when": "Running.",
+   "sources": "ops/research/build-order-2026-12-24.md",
+   "volume": {
+    "attempt": "One reader-verified page answering one row of the build order",
+    "now": "1 page on drafts (row 1); rows 4, 6, 10, 17 next",
+    "result": "None yet.",
+    "ceiling": {
+     "what": "Verification capacity per session, and publishing: drafts pages reach main only through the publish batch the owner merges",
+     "held_by": "owner"
+    },
+    "ten_times": "Ten times means about ten pages a day: reader agents make it possible inside sessions; the owner's merge of publish batches is the limit.",
+    "scale_when": "Pages from this series stand in the first ten at the first Search Console read 28 days after they go live.",
+    "stop_when": "Pages that stand in the first ten for 56 days and bring no click.",
+    "next_step": "Build row 4 (nursing-home discharge over an unpaid bill) on drafts under the routine with its reader; drafts cannot cite ilga.gov (check-guides.js host list), so rows that rest only on statute text need IDPH or ombudsman pages, or a review PR against main.",
+    "who": "worker",
+    "updated_utc": "2026-12-25T00:16Z",
+    "changes": [
+     {
+      "utc": "2026-12-25T00:16Z",
+      "by": "cse_014eaiScrJYie3ruGcqUqrth",
+      "keys": [
+       "attempt",
+       "ceiling",
+       "next_step",
+       "now",
+       "result",
+       "scale_when",
+       "stop_when",
+       "ten_times",
+       "who"
+      ]
+     }
+    ]
+   },
+   "updated_utc": "2026-12-25T00:16Z",
+   "updated_by": "cse_014eaiScrJYie3ruGcqUqrth",
+   "first_utc": "2026-12-25T00:16Z",
+   "running_since_utc": "2026-12-25T00:16Z"
   }
  ]
 }
