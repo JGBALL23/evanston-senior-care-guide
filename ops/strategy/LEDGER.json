@@ -135,11 +135,11 @@
    "unexplored": "From answer to placement (entry ANSWER-TO-PLACEMENT).",
    "sources": "ops/strategy/lessons/2026-12-24-verification-led-acquisition.md; ops/operator/verify_funnel.py; ops/GROWTH-LOOP.md assumptions 7 and 9; planner/projects PJ12; ops/research/placement_watch.py",
    "first_utc": "2026-12-18T00:00Z",
-   "updated_utc": "2026-12-25T13:25Z",
-   "updated_by": "cse_014eaiScDH5y768xSb8jMbkq",
+   "updated_utc": "2026-12-25T15:52Z",
+   "updated_by": "cse_014eaiSdyKzpubvLWt4CbmhX",
    "volume": {
     "attempt": "One first email asking an organisation to check one line about its own service on a live page (one operator slot; the worker drafts it).",
-    "now": "25 Dec 2026, worker cse_014eaiScDH5y768xSb8jMbkq: #523 names 2 organisations for checks after it is live (Legal Aid Chicago, ISBA Lawyer Finder).",
+    "now": "25 Dec 2026 15:55Z, worker cse_014eaiSdyKzpubvLWt4CbmhX: named_orgs.py re-run on main 5680314 after the package of 25 Dec: 158 pages, 101 outside domains, 34 never asked; nothing new to ask (ops/research/named-organisations-2026-12-25.md). ISBA Lawyer Finder line is on main but not yet on the live page at 15:52Z.",
     "result": "19 of 41 answered (about 4 in 10); 2 public pages list the guide; about 10 visits from other sites in all.",
     "ceiling": {
      "what": "The number of local services our pages name for their readers' sake. Pool (1): organisations newly named on a town page or a page by need. Pool (2): of the 165 unanswered single-email organisations, those whose own service a town page comes to name (9 on 24 Dec). Pool (3): the helpers at the moment of choosing that print no role mailbox, reached by their contact form.",
@@ -150,20 +150,8 @@
     "scale_when": "At least 1 in 10 answers becomes a public listing or link, or a check brings a correction on a page that ranks for a local decision search.",
     "stop_when": "The next 20 answers bring no listing or link and no page of theirs changes.",
     "risks": "An organisation asked twice; a line about its service that is wrong on our page when it reads it.",
-    "updated_utc": "2026-12-25T12:57Z",
+    "updated_utc": "2026-12-25T15:52Z",
     "changes": [
-     {
-      "utc": "2026-12-24T20:07Z",
-      "by": "supervising session",
-      "keys": [
-       "ceiling",
-       "next_step",
-       "now",
-       "scale_when",
-       "stop_when",
-       "ten_times"
-      ]
-     },
      {
       "utc": "2026-12-24T20:38Z",
       "by": "cse_014eaiScE4hrUeb8wF9prcnf",
@@ -215,9 +203,17 @@
       "keys": [
        "now"
       ]
+     },
+     {
+      "utc": "2026-12-25T15:52Z",
+      "by": "cse_014eaiSdyKzpubvLWt4CbmhX",
+      "keys": [
+       "next_step",
+       "now"
+      ]
      }
     ],
-    "next_step": "Operator sends fm-1228v01 and fm-1228v02 from 28 Dec 14:30Z with the day's other checks; re-run ops/research/named_orgs.py after each package that adds a page or a named service and enter new names the same day (match mail domains as well as web domains).",
+    "next_step": "Operator sends fm-1228v01 and fm-1228v02 from 28 Dec 14:30Z. Worker: once /guides/illinois-medicaid-long-term-care/ shows the ISBA Lawyer Finder line live, prepare the ISBA check (Legal Aid Chicago stays DROP: asked twice); re-run named_orgs.py after each package that adds a named local service.",
     "who": "worker"
    },
    "running_since_utc": "2026-12-24T20:07Z",
