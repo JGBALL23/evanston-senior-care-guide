@@ -608,21 +608,6 @@
    "found_utc": "2026-12-25T00:30Z"
   },
   {
-   "id": "ACQ-1661",
-   "task": "A FACTUAL CORRECTION WAITS BEHIND A MERGE: RE-CUT IT AND PACKAGE IT TONIGHT. Pull request 496 corrects a live page (the 30 days' written notice a resident gives to leave assisted living, 77 Ill. Adm. Code 295.2010; the page said the rules set none). It was cut from main before package 495 was merged (00:16Z 25 Dec, merge 7fd3d5e), so its generated files no longer fit main. DO: re-cut 496 on today's main (python3 ops/loopctl.py unshipped; ANNEX build and ANNEX review), have the reader confirm the re-cut, and cut one package with it. Add 497 (titles, second pass) when its reader task ACQ-1658 is done, and the next publish batch if its packet is ready. The supervising session merges at its check of 09:40Z, so the correction is live at the first publish of the morning. A wrong line about a notice period is the kind of error a family acts on: it goes before new pages.",
-   "workstream": "publish",
-   "lane": "publish",
-   "source": "supervisor",
-   "key": "package-accuracy-496-20261225",
-   "priority": 1,
-   "evidence": "Pull request 496 (head 6c5b447, base 8158c6e; reader verified, ACQ-1655). Main is 7fd3d5e since 00:16Z 25 Dec. Pull request 497 (c323503; reader task ACQ-1658).",
-   "expected_tour_acquisition_value": "Accuracy on a live page a family may act on; and the titles pass reaches the pages that are shown in the first ten and not clicked.",
-   "executor": "worker (pull requests under the routine)",
-   "done_when": "A package pull request with the re-cut 496 (and 497 if verified) is open, green and reader-verified before 09:30Z on 25 Dec.",
-   "status": "ready",
-   "found_utc": "2026-12-25T00:30Z"
-  },
-  {
    "id": "ACQ-1662",
    "task": "YOUR METHOD FOR THE DAILY ROW IS ADOPTED: USE IT AT EVERY MONITORING PASS, THEN FINISH PART (3). The supervising session read ops/improve/proposals/scoreboard-daily-row-2026-12-24.md and adopts it as the way step b of ANNEX monitor is done under the privacy rule (the method line in STATUS.methods says so; the annex itself does not change, because step b already asks for these counts and 'null' stays for what truly could not be read). At each pass, for its own window, add to the row of the Chicago day: visits = browser-class requests for /styles.css; sources = the referrer shares of browser-class HTML requests scaled to that number; steps = the /t/ totals. Each is written as an estimate, never as clicks and never as a person. Add one sentence to scoreboard.note in ops/cloud.json: from 24 Dec 2026 the visits figure is the stylesheet-load estimate and the series breaks there (cached repeat loads are missed; a crawler that loads the stylesheet is counted). The rows of 19 to 23 Dec stay null: Netlify keeps 24 hours. THEN part (3) of ACQ-1651, which this task takes over: read the /t/ totals for 24 and 25 Dec by URL filter, one URL at a time (results shown, community clicks, direct tour-form views, assessment completions), enter them, and say which counts the scoreboard now carries so that line 4 of ops/operator/scorecard.py can print completions. Nothing new is collected; no client, country or user-agent list is read.",
    "workstream": "monitor",
@@ -43366,6 +43351,36 @@
     "ref": "PR 497"
    },
    "done_utc": "2026-12-25T00:25Z"
+  },
+  {
+   "id": "ACQ-1661",
+   "task": "A FACTUAL CORRECTION WAITS BEHIND A MERGE: RE-CUT IT AND PACKAGE IT TONIGHT. Pull request 496 corrects a live page (the 30 days' written notice a resident gives to leave assisted living, 77 Ill. Adm. Code 295.2010; the page said the rules set none). It was cut from main before package 495 was merged (00:16Z 25 Dec, merge 7fd3d5e), so its generated files no longer fit main. DO: re-cut 496 on today's main (python3 ops/loopctl.py unshipped; ANNEX build and ANNEX review), have the reader confirm the re-cut, and cut one package with it. Add 497 (titles, second pass) when its reader task ACQ-1658 is done, and the next publish batch if its packet is ready. The supervising session merges at its check of 09:40Z, so the correction is live at the first publish of the morning. A wrong line about a notice period is the kind of error a family acts on: it goes before new pages.",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "supervisor",
+   "key": "package-accuracy-496-20261225",
+   "priority": 1,
+   "evidence": "Pull request 496 (head 6c5b447, base 8158c6e; reader verified, ACQ-1655). Main is 7fd3d5e since 00:16Z 25 Dec. Pull request 497 (c323503; reader task ACQ-1658).",
+   "expected_tour_acquisition_value": "Accuracy on a live page a family may act on; and the titles pass reaches the pages that are shown in the first ten and not clicked.",
+   "executor": "worker (pull requests under the routine)",
+   "done_when": "A package pull request with the re-cut 496 (and 497 if verified) is open, green and reader-verified before 09:30Z on 25 Dec.",
+   "status": "done",
+   "found_utc": "2026-12-25T00:30Z",
+   "result": "VERDICT: no re-cut needed. FACT (25 Dec, this session): GitHub reports #496 mergeable, state clean. In a fresh clone of main 7fd3d5e (package 495 merged), git merge of claude/accuracy-20261225 auto-merged build-guides.py, sitemap.xml and _dist/sitemap.xml; python build-guides.py then left git status empty; node test.js 838/838; node check-guides.js 11595 passed, 0 failed. So the generated files of #496 do fit today's main and the page text is unchanged: #496 can be merged as it stands, alone or inside a package. PACKAGE: not cut in this session. STATUS.package says due false, window 14:00-15:00 UTC, next 2026-12-25T14:00Z, and ANNEX package says 'Outside the window never cut'; the helper decides. The 14:00Z cut takes #496 (and #497 once ACQ-1658 is done). If the correction is to be live at the 09:40Z check, the supervising session can merge #496 by itself: it is reader-verified (ops/reviews/live/parent-wants-to-leave-assisted-living-illinois.md) and clean against main.",
+   "verdicts": [
+    "#496: mergeable as it stands; no re-cut"
+   ],
+   "sources": [
+    "gh api pulls/496 (mergeable_state clean)",
+    "local merge test on main 7fd3d5e"
+   ],
+   "lesson": "Check mergeability and a rebuild on current main before re-cutting: a package merge does not always invalidate a pull request's generated files.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR #496"
+   },
+   "done_utc": "2026-12-25T00:35Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -43376,7 +43391,7 @@
   "picked": "ACQ-1653 done (PR #496); ACQ-1654, 1655, 1656, 1657, 1658 done (reader checks); ACQ-1650 done (PR #497); ACQ-1633 done; ACQ-1649 ready (row 1 built on drafts); ACQ-1652 waiting_on_data",
   "why": "Worked: live correction PR #496 (295.2010 notice), titles PR #497 (7 pages), discharge-hearing guide on drafts, all reader-verified; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1650 done 2026-12-25T00:25Z: PR #497 (claude/titles-second-pass-20261225, 698764c + c323503): one title or description change on 7 live pages in or near the first ten without clicks (docto…",
+ "last_verified_action": "ACQ-1661 done 2026-12-25T00:35Z: VERDICT: no re-cut needed. FACT (25 Dec, this session): GitHub reports #496 mergeable, state clean. In a fresh clone of main 7fd3d5e (package 495 merged), git …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -44464,9 +44479,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScb9jN1NTRKnTTZEb8",
-   "utc": "2026-12-25T00:34Z",
+   "utc": "2026-12-25T00:35Z",
    "since_utc": "2026-12-25T00:28Z",
-   "stock_ready_start": 41
+   "stock_ready_start": 41,
+   "productive_min": 1,
+   "deliverables": [
+    "verdict:PR #496"
+   ],
+   "time_s": {
+    "tasks": 445
+   },
+   "mark_utc": "2026-12-25T00:35:25Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
