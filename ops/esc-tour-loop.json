@@ -47216,9 +47216,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScJD1AbEZ1dhTrvEPS",
-   "utc": "2026-12-25T17:57Z",
+   "utc": "2026-12-25T17:58Z",
    "since_utc": "2026-12-25T17:57Z",
-   "stock_ready_start": 43
+   "stock_ready_start": 43,
+   "productive_min": 1,
+   "time_s": {
+    "planning": 96
+   },
+   "mark_utc": "2026-12-25T17:58:36Z"
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
@@ -59683,9 +59688,9 @@
     "evidence": "The operator's Search Console record in state.json and scoreboard.search_console.",
     "output": "Demand topics for queries with no page; a title or description fix task for a low click-through page (search lane capacity permitting). No new read is a one-line result.",
     "why": "Real queries are the strongest demand evidence the site can get.",
-    "last_checked_utc": "2026-12-24T17:58Z",
-    "next_check_utc": "2026-12-25T17:58Z",
-    "last_result": "Payload read 2026-12-23T18:56Z (23 Nov-20 Dec) is the newest on file and was already used today by ACQ-1072, ACQ-1588, ACQ-1603, ACQ-1608. Rechecked the remaining clusters: Medicare+assisted living (~700 impressions, pos 30-75) is served by does-medicare-pay-for-senior-care with PR #474 pending, so…",
+    "last_checked_utc": "2026-12-25T17:58Z",
+    "next_check_utc": "2026-12-26T17:58Z",
+    "last_result": "25 Dec 18:0xZ: this launch's payload carries the Search Console read of 23 Dec (period 23 Nov-20 Dec); the newest read on file is 24 Dec 23:36Z and the 17:28Z search plan already used the 23 Dec read. No newer read: nothing new to map. Build order of 40 Illinois rule questions checked against PRs #…",
     "last_added": 0
    },
    {
@@ -59796,6 +59801,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-25T17:58Z search-console +0: 25 Dec 18:0xZ: this launch's payload carries the Search Console read of 23 Dec (period 23 Nov-20 Dec); the newest read on file is 24 Dec 23:36Z and the 17:28Z …",
    "2026-12-25T17:31Z operator-next +0: 25 Dec 17:3xZ: NEXT.md UPDATE written. 24 Dec block shipped (8 sends, 1 bounce; cg01/cg02 rolled to 28 Dec). Defect found and fixed: 7 post rows sat minutes in…",
    "2026-12-25T17:29Z demand-questions +0: 25 Dec 17:5xZ: three public-question searches in family wording (an Illinois mother's first steps toward assisted living after the holidays; memory care waitli…",
    "2026-12-25T16:31Z live-accuracy +0: 25 Dec: the two live pages with the most impressions after the Medicare page checked against their sources today. illinois-benefit-access-program: age, disabil…",
@@ -59854,8 +59860,7 @@
    "2026-12-21T01:12Z publish-ready +0: Qualifying pages: parent-home-alone-winter-heat-illinois is in open PR #446 (clean, ported from drafts 4303290 = drafts head, unchanged since); idph-list stays…",
    "2026-12-21T01:12Z draft-review +0: drafts 4303290 vs main d8b03b6 (slugs in build-guides.py): two guides not on main. parent-home-alone-winter-heat-illinois has packet (ACQ-1467), corrections ve…",
    "2026-12-21T01:12Z draft-review +0: x",
-   "2026-12-20T18:42Z search-console +0: 20 Dec 18:4xZ: newest Search Console read is still 19 Dec (supervising session, 20 Nov-17 Dec), already placed on the decision-search map by ACQ-1403. The read…",
-   "2026-12-20T14:30Z demand-questions +0: 20 Dec 14:4xZ: DEMAND.md Open on drafts holds 2 of 3 (one slot free). A sub-agent ran 8 searches in family wording; it saw no public forum questions, only offi…"
+   "2026-12-20T18:42Z search-console +0: 20 Dec 18:4xZ: newest Search Console read is still 19 Dec (supervising session, 20 Nov-17 Dec), already placed on the decision-search map by ACQ-1403. The read…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
