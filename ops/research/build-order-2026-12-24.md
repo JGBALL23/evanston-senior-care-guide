@@ -98,3 +98,10 @@ Next, in this order:
 Then the remaining rows above (5, 11 to 13, 15, 16, 18 to 20, 22 to 40) in their order, and Q3, Q4, Q8 to Q11, Q15, Q17 to Q25, M2, M3, M6, M7, M9, M10, M12 to M15 after them. Before a page says "not found", the Act and Part 295 are read with ops/tools/ilga.sh (or the Sectigo route in ilga-reading-route-2026-12-01.md), as ACQ-1660 asks.
 
 Route for each: an addition to the live page that already answers the neighbouring question, when one exists (rows 4, 6, 17 and 3 went that way and needed no new page). Otherwise a new page, as a review pull request against main with an independent reader.
+
+### Update 25 Dec 2026 (cse_014eaiSakfuHKZFisxb8Zw6S)
+- Item 1 (Q6, private sitter or move out): added to the live page private-caregiver-in-assisted-living-illinois (Act 75(e), 80(c), 80(g)(2), 95(2), 95(11)). Review PR #507, reader verified.
+- Item 3 (row 14 / Q2, charges during a hospital stay): new page assisted-living-hospital-stay-charges-illinois on branch claude/assisted-living-hospital-stay-charges-20261225. It covers licensed assisted living (295.2030(b)) and Supportive Living (89 Ill. Adm. Code 146.225(f): HFS pays for up to 30 days per State fiscal year of a Medicaid resident's temporary absence). No live page cited Part 146 before this one.
+- Items 8 and 9 (rows 7 and 9): new page nursing-home-discharge-next-place-illinois (45/3-408, 3-409, 3-417, 2-111) on branch claude/nursing-home-discharge-next-place-20261225.
+- Item 6 (M1) and item 7 (M4) are already answered on main: illinois-medicaid-long-term-care carries the CSRA and CSMNA for 2026 and 2027 and the personal needs allowance. No page is needed. Item 2 is #502, item 10 is #504 (3-422), item 13 is #505, and M5 is #506.
+- Left: item 4 (row 10, after #496 merges) and item 5 (Q13, whose overlap with #503 should be checked first). After those come items 11 (M8) and 12 (M11).
