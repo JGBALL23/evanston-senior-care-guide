@@ -114,4 +114,5 @@ Route for each: an addition to the live page that already answers the neighbouri
 - Rows 11, 12, 13 (an assisted living or nursing home sold or converted: 77 Ill. Adm. Code 295.1010; 210 ILCS 45/3-112, 45/2-104.1, 9/145): two sections on parent-nursing-home-assisted-living-closing-illinois, PR #513.
 - Rows 15, 16, 18 (the nursing home contract under 210 ILCS 45/2-202; the assisted living representative under 295.6030): additions to illinois-nursing-home-responsible-party, PR #514.
 - Row 20 (what an assisted living must give or show at acceptance, 295.1020, 295.2030(c)-(d)): a section on what-illinois-assisted-living-must-provide, PR #515.
-- Next in order: row 10 after #496 merges; row 19, then rows 22 onward.
+- Row 19 (ownership, 210 ILCS 9/90(2)-(4); the written request, 295.1030): added to the same page, PR #515.
+- Next in order: row 10 after #496 merges; rows 22 onward.
