@@ -47035,9 +47035,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaq64prQCZpwUyfaZY",
-   "utc": "2026-12-25T14:42Z",
+   "utc": "2026-12-25T14:44Z",
    "since_utc": "2026-12-25T14:42Z",
-   "stock_ready_start": 41
+   "stock_ready_start": 41,
+   "current": {
+    "what": "plan:technical",
+    "since_utc": "2026-12-25T14:44Z"
+   },
+   "time_s": {
+    "planning": 126
+   },
+   "mark_utc": "2026-12-25T14:44:06Z"
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
@@ -58732,9 +58740,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-24T19:06Z",
-    "last_plan_result": "Search Console read of 23 Dec (non-local queries with impressions) checked against guide slugs on drafts and main and DEMAND.md: home care agency reporting built directly as a guide (ACQ-1613); assisted living responsible party already open in DEMAND.md; every other query (advance directive and POA…",
-    "last_plan_run": "cse_014eaiSbj4wQcYyJGLYSyCUb"
+    "last_planned_utc": "2026-12-25T14:44Z",
+    "last_plan_result": "Search Console queries in this launch's payload (read 23 Dec, 23 Nov-20 Dec; 180 queries) checked against 150 live sitemap URLs and drafts DEMAND.md: every family-question query maps to a live guide (Medicare/assisted living, advance directive, POA, benefit access, FIDE-SNP, ombudsman, preadmission…",
+    "last_plan_run": "cse_014eaiSaq64prQCZpwUyfaZY"
    },
    {
     "id": "search",
@@ -58788,9 +58796,9 @@
     ],
     "owner_open": 13,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-24T19:44Z",
-    "last_plan_result": "24 Dec 19:5xZ: live sitemap 147 URLs all 200; 166 internal links/assets all 200 (sourcing/ outside the sitemap by design, as found 23 Dec); main dff9dff (package #480 merged 15:17Z): test.js 838/838, check-guides.js 11436/0, check-mobile-nav pass. No defect on a page visitors reach: clean crawl is …",
-    "last_plan_run": "cse_014eaiSbsUDYpfzjTLzLdyUt"
+    "last_planned_utc": "2026-12-25T14:44Z",
+    "last_plan_result": "Crawl of the live site 25 Dec 14:50Z: 150 sitemap URLs all 200; every internal href/src on them resolves 200. Outbound non-200: fonts preconnect roots (expected), dol.gov and desplainesil.gov 403 to scripts (bot blocks; medicaid.gov PDF 200 via curl), ilga.gov unreachable from this sandbox (TLS/tim…",
+    "last_plan_run": "cse_014eaiSaq64prQCZpwUyfaZY"
    },
    {
     "id": "conversion",
@@ -59300,6 +59308,8 @@
    }
   ],
   "log": [
+   "2026-12-25T14:44Z technical +0: Crawl of the live site 25 Dec 14:50Z: 150 sitemap URLs all 200; every internal href/src on them resolves 200. Outbound non-200: fonts preconnect roots (expecte…",
+   "2026-12-25T14:44Z demand +0: Search Console queries in this launch's payload (read 23 Dec, 23 Nov-20 Dec; 180 queries) checked against 150 live sitemap URLs and drafts DEMAND.md: every fam…",
    "2026-12-25T13:25Z partnerships +0: Lane owner_open 12 at the operator; no map item with an ACT verdict is open (open_items empty); the organisations this session's pages name are covered by the …",
    "2026-12-25T13:25Z distribution +0: Lane evidence read (channel_yield, lane owner_open 18): the operator already holds 18 open distribution items; more post texts add stock the operator cannot sh…",
    "2026-12-25T12:52Z build +0: Build lane: 24 unshipped review PRs (#498-#521) plus #522 and #523 from this session wait for the 14:00Z cut; the next page of the pages-by-need series stays i…",
@@ -59337,9 +59347,7 @@
    "2026-12-23T22:13Z distribution +0: 23 Dec 22:2xZ: no new distribution evidence since the 21:44Z pass: town-group posts stocked to 5 Jan (FB-LINK-POSTS exhausted-market), hol-rp-1223 pending admi…",
    "2026-12-23T22:13Z partnerships +0: 23 Dec 22:2xZ: inbox since the 21:44Z pass read (metadata and first lines only): three organisation answers to today's round, one a no (congregation, closed fo…",
    "2026-12-23T21:44Z build +0: Uncovered queries in the 23 Dec read are statewide (advance directive form, estate POA, FIDE-SNP, BAP) and each has a live guide already; SEARCH-STATEWIDE is a…",
-   "2026-12-23T21:44Z search +0: Make GSC read of 23 Dec (to 20 Dec): every local decision query (assisted living cost, memory care, dementia care, nursing homes, CCRC with Evanston) has a pag…",
-   "2026-12-23T21:13Z publish +0: Checked every ops/reviews packet that says publish-ready against main's _dist/guides (fetched 23 Dec): 13 not on main; they are the owner-held line D community…",
-   "2026-12-23T21:13Z technical +0: Crawl of the live site 23 Dec 21:2xZ: sitemap 200 with 146 URLs, all 146 return 200; 19 further internal link targets (assets, PDFs) all 200; robots.txt allows…"
+   "2026-12-23T21:44Z search +0: Make GSC read of 23 Dec (to 20 Dec): every local decision query (assisted living cost, memory care, dementia care, nursing homes, CCRC with Evanston) has a pag…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
