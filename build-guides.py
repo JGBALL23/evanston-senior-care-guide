@@ -1455,6 +1455,10 @@ SRC = {
                       'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K3-409.html'),
     "ilcs_nh_3_417": ('Nursing Home Care Act, 210 ILCS 45/3-417 \u2014 transfer or discharge; alternative placements',
                       'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K3-417.html'),
+    "ilcs_nh_3_415": ('Nursing Home Care Act, 210 ILCS 45/3-415 \u2014 transfer or discharge by the Department',
+                      'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K3-415.html'),
+    "ilcs_nh_1_109": ('Nursing Home Care Act, 210 ILCS 45/1-109 \u2014 definition of Department',
+                      'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K1-109.html'),
     "ilcs_nh_2_111": ('Nursing Home Care Act, 210 ILCS 45/2-111 \u2014 discharge on the resident\u2019s written notice',
                       'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K2-111.html'),
     "ilcs_nh_3_403": ('Nursing Home Care Act, 210 ILCS 45/3-403 — contents of a transfer '
@@ -31342,12 +31346,12 @@ GUIDES = [
         "reviewed": "2026-12-25",
         "title": "Nursing Home Discharge in Illinois: Help Finding the Next Place",
         "h1": "The nursing home is discharging Dad: must anyone help find the next place, and can we visit first?",
-        "desc": ("Illinois law: a discussion summarized in writing, counseling, help "
-                 "from the state, your parent's choice of placement and 3 visits."),
+        "desc": ("When an Illinois nursing home or the state moves a resident out: a "
+                 "written discussion, counseling, the state's help and 3 visits."),
         "intent": "worry / nursing home discharge",
-        "answer": ("<strong>Yes, when the discharge is the nursing home&rsquo;s "
-                   "decision.</strong> Under the Illinois Nursing Home Care Act, "
-                   "the planned move must be discussed with your parent and the "
+        "answer": ("<strong>Yes, when the nursing home or the state starts the "
+                   "move.</strong> Under the Illinois Nursing Home Care Act, for an "
+                   "involuntary transfer or discharge the planned move must be discussed with your parent and the "
                    "discussion summarized in writing; the facility must offer "
                    "counseling; and the Illinois Department of Public Health must "
                    "offer relocation help, including information on other places. "
@@ -31356,7 +31360,7 @@ GUIDES = [
                    "placements prior to removal&rdquo;, except where that is "
                    "medically contraindicated or an immediate move requires fewer."),
         "sources": srcs("ilcs_nh_3_408", "ilcs_nh_3_409", "ilcs_nh_3_417",
-                        "ilcs_nh_2_111"),
+                        "ilcs_nh_2_111", "ilcs_nh_3_415", "ilcs_nh_1_109"),
         "body": [
             ("Before the move: a discussion, in writing", [
                 "<p>Section 3-408 of the Nursing Home Care Act says: &ldquo;The "
@@ -31379,9 +31383,13 @@ GUIDES = [
                 "or discharge and relocation assistance to residents transferred or "
                 "discharged under Sections 3-401 through 3-415, including "
                 "information on available alternative placements.&rdquo; The "
-                "Department is the Illinois Department of Public Health, and those "
-                "sections are the Act&rsquo;s rules for a transfer or discharge "
-                "the facility starts.</p>",
+                "Act says &ldquo;&lsquo;Department&rsquo; means the Department of "
+                "Public Health.&rdquo; Those sections cover a transfer or discharge "
+                "the facility starts, and also one the Department itself makes "
+                "under Section 3-415: for example when a home operates without a "
+                "license, is closing without adequate arrangements made at least 30 "
+                "days ahead, or faces an emergency, or when the facility asks for "
+                "the Department&rsquo;s help and the resident consents.</p>",
                 "<p>The same section says &ldquo;Residents shall be involved in "
                 "planning the transfer or discharge and shall choose among the "
                 "available alternative placements&rdquo;, except that in an "
@@ -31402,7 +31410,10 @@ GUIDES = [
                 "does not say who arranges or pays for the trips, so ask the "
                 "facility and the Department how the visits will be made.</p>",
                 "<p>To look up the places you are offered, "
-                "<a href=\"/guides/illinois-nursing-home-resident-rights/\">the "
+                "<a href=\"/guides/nursing-homes-evanston/\">the guide to nursing "
+                "homes in Evanston</a> shows how to use Medicare&rsquo;s Care "
+                "Compare and the state&rsquo;s records. "
+                "<a href=\"/guides/illinois-nursing-home-resident-rights/\">The "
                 "guide to Illinois nursing home resident rights</a> covers the "
                 "written notice and the right to appeal a discharge, and "
                 "<a href=\"/guides/illinois-long-term-care-ombudsman/\">the guide "
@@ -31416,8 +31427,8 @@ GUIDES = [
                 "facility written notice of his desire to be discharged.&rdquo; If "
                 "a guardian has been appointed, &ldquo;the resident shall be "
                 "discharged upon written consent of his guardian&rdquo;, unless a "
-                "court orders otherwise. The section also says that &ldquo;upon "
-                "the resident&rsquo;s discharge, the facility is relieved from any "
+                "court orders otherwise. The section goes on: &ldquo;In such cases, "
+                "upon the resident&rsquo;s discharge, the facility is relieved from any "
                 "responsibility for the resident&rsquo;s care, safety or "
                 "well-being.&rdquo; So before your parent signs out, settle where "
                 "the care will come from. If you are weighing that, the "
@@ -34075,8 +34086,8 @@ CARDS = {
     "nursing-home-discharge-next-place-illinois": (
         "Checking a community",
         "Nursing home discharge: help finding the next place",
-        "The written discussion, counseling, the state's help and three visits "
-        "the Illinois Act gives a resident."),
+        "When the home or the state starts the move: the written discussion, "
+        "counseling, the state's help and three visits."),
 }
 
 
