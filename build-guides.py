@@ -507,6 +507,8 @@ SRC = {
     "ilcs_al_110": ('Assisted Living and Shared Housing Act, 210 ILCS 9/110 — powers '
                     'and duties of the Department',
                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K110.htm'),
+    "iac_al_800": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.800 \u2014 probationary license for an assisted living or shared housing establishment',
+                   'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A08000R.html'),
     "iac_al_1010": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.1010 — '
                     'transfer of ownership of an assisted living or shared housing establishment',
                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A10100R.html'),
@@ -19435,9 +19437,9 @@ GUIDES = [
                    "what level of care your parent needs in the next place, and "
                    "that is worth knowing before you start visiting."),
         "reviewed": "2026-12-11",
-        "figures_except": ("the rules on a sale or conversion, read from 77 Ill. Adm. "
-                           "Code 295.1010 and 210 ILCS 45/3-112, 45/2-104.1 and 9/145 on "
-                           "24 December 2026"),
+        "figures_except": ("the rules on a sale, a conversion and a probationary "
+                           "license, read from 77 Ill. Adm. Code 295.1010 and 295.800 and "
+                           "210 ILCS 45/3-112, 45/2-104.1 and 9/145 on 24 December 2026"),
         "title": "Parent's Nursing Home or Assisted Living Is Closing in Illinois",
         "h1": "Your parent&rsquo;s nursing home or assisted living is closing: what Illinois requires and what to do first",
         "desc": ("When an Illinois nursing home or assisted living chooses to "
@@ -19459,7 +19461,7 @@ GUIDES = [
                    "<strong>1-800-252-8966</strong>."),
         "sources": srcs("ilcs_nh_3_423", "ilcs_al_100_cur", "pa_104_0509", "ilcs_al_95_cur",
                         "idoa_ltcop_closures", "idoa_ombudsman", "idoa_ombudsman_regions",
-                        "evanston_ombudsman", "iac_al_1010", "ilcs_nh_3_112", "ilcs_nh_2_104_1", "ilcs_al_145"),
+                        "evanston_ombudsman", "iac_al_1010", "iac_al_800", "ilcs_nh_3_112", "ilcs_nh_2_104_1", "ilcs_al_145"),
         "body": [
             ("How much notice the home must give", [
                 "<p>Illinois sets the notice in two different laws, one for "
@@ -19579,6 +19581,20 @@ GUIDES = [
                 "will hold the license, whether the contract, the monthly rate and "
                 "the services stay the same, and when the change takes effect. If "
                 "the answers worry you, call the ombudsman, as below.</p>",
+                "<p>A probationary license is also what a new establishment gets, "
+                "so you may see one on a tour. The Department&rsquo;s rule, 77 Ill. "
+                "Adm. Code 295.800, lists circumstances in which one is issued, "
+                "including that &ldquo;The applicant has not been previously licensed "
+                "under the Act&rdquo; and a transfer of ownership. It says: &ldquo;A "
+                "probationary license shall be valid for 120 days unless sooner "
+                "suspended or revoked&rdquo;. Within 30 days before it ends, the "
+                "Department &ldquo;shall fully and completely review the "
+                "establishment&rdquo; and, if the establishment meets the "
+                "requirements, issues a regular license. If it does not meet them "
+                "but &ldquo;has made substantial progress&rdquo;, the license may be "
+                "renewed once, for no more than 120 more days. The rule does not say "
+                "that a probationary license is a sign of poor care; ask the "
+                "establishment why it holds one and when its review is due.</p>",
             ]),
             ("If a nursing home is being sold, or turned into assisted living", [
                 "<p>For a nursing home licensed under the Nursing Home Care Act, "
