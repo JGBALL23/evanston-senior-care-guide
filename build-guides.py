@@ -1813,6 +1813,8 @@ SRC = {
     # 104-509 (eff. 1-1-27), which adds the State Long Term Care Ombudsman to
     # those who get the notice. The ombudsman manual's Chapter 1200 (07/2021)
     # describes what ombudsmen do when a facility closes.
+    "iac_al_6030": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.6030 \u2014 resident\u2019s representative in assisted living',
+                    'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950F60300R.html'),
     "ilcs_nh_2_202": ('Nursing Home Care Act, 210 ILCS 45/2-202 \u2014 the written admission contract',
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K2-202.htm'),
     "ilcs_nh_3_423": ('Nursing Home Care Act, 210 ILCS 45/3-423 \u2014 notice before a facility closes',
@@ -9099,7 +9101,7 @@ GUIDES = [
                    "its own words."),
         "sources": srcs("cms_qso2514_nh", "medicare_nh_guide", "idoa_resident_rights_brochure",
                         "ilcs_al_90_current", "iac_295_2030",
-                        "idoa_ltc_rights_page", "ilcs_al_85_cur", "ilcs_nh_2_202"),
+                        "idoa_ltc_rights_page", "ilcs_al_85_cur", "ilcs_nh_2_202", "iac_al_6030"),
         "body": [
             ("The federal rule, in the regulation's own words", [
                 "<p>The requirement sits in the Medicare and Medicaid "
@@ -9225,28 +9227,42 @@ GUIDES = [
                 "previous contract, or when the source of payment for the "
                 "resident's care changes from private to public funds or from "
                 "public to private funds&rdquo;. So when your parent moves from "
-                "paying privately to Medicaid, or back, a new written contract is "
-                "signed.</p>",
+                "paying privately to Medicaid, or back, a new written contract must "
+                "be signed.</p>",
                 "<p>The Section lists who signs with the home, &ldquo;in order of "
                 "priority&rdquo;: first your parent; then your parent&rsquo;s "
                 "guardian, if any, or agent under a power of attorney, if any; then "
                 "&ldquo;a member of the person's immediate family.&rdquo; It also "
                 "says: &ldquo;An adult person shall be presumed to have the capacity "
                 "to contract for admission to a long term care facility&rdquo;, "
-                "unless a court has found otherwise or such a petition is pending. "
+                "unless a court has found that the person has a disability under "
+                "the Probate Act, or a petition asking a court to find that is "
+                "pending. "
                 "Signing as a family member under this Section is a different "
                 "question from signing as a guarantor, which the rules above "
-                "address.</p>",
+                "address. Before you sign, read the line the Section requires the "
+                "contract to fill in: it must specify &ldquo;the sources liable for "
+                "payments due under the contract&rdquo;. The contract must also "
+                "&ldquo;designate the name of the resident's representative, if "
+                "any&rdquo;, and your parent gives the home a copy of the written "
+                "agreement that authorizes the representative to inspect and copy "
+                "your parent&rsquo;s records and to sign the contract for your "
+                "parent.</p>",
                 "<p>Before the contract, the home must give your parent, and the "
                 "guardian if there is one, &ldquo;written notice of the licensee's "
                 "policy regarding discharge of a resident whose private funds for "
-                "payment of care are exhausted.&rdquo; Ask for that notice before "
-                "anyone signs, and keep it. The Section also says: &ldquo;A resident "
+                "payment of care are exhausted.&rdquo; If your parent&rsquo;s care "
+                "is paid by Medicaid, the home must also give a copy of its policy "
+                "on making itself your parent&rsquo;s Social Security representative "
+                "payee as a condition of the contract. Ask for these before anyone "
+                "signs, and keep them. The Section also says: &ldquo;A resident "
                 "shall not be discharged or transferred at the expiration of the "
                 "term of a contract, except as provided in Sections 3-401 through "
                 "3-423.&rdquo; At admission, a copy of the contract goes to your "
                 "parent, the guardian if any, &ldquo;and any other person who "
-                "executed the contract.&rdquo;</p>",
+                "executed the contract.&rdquo; If someone other than your parent "
+                "pays from their own money, the Section says the contract is made "
+                "available to that person too.</p>",
             ]),
             ("If the contract is for assisted living, not a nursing home", [
                 "<p>CMS&rsquo;s guidance says the federal rule above, 42 CFR "
@@ -9291,6 +9307,25 @@ GUIDES = [
                 "sign it. Later changes need both sides&rsquo; agreement: the rule "
                 "says &ldquo;Any modifications to the contract shall be made in "
                 "writing and signed by both parties.&rdquo;</p>",
+                "<p>Who can be that representative if your parent never signed a "
+                "power of attorney? The Department of Public Health&rsquo;s rule, 77 "
+                "Ill. Adm. Code 295.6030, says: &ldquo;Designation of a "
+                "resident's representative may be accomplished through the "
+                "Illinois Power of Attorney Act, pursuant to the guardianship "
+                "process under the Probate Act of 1975, or pursuant to an executed "
+                "designation of representative form specified by the "
+                "Department.&rdquo; A designation on the Department&rsquo;s form "
+                "must be in writing and signed by your parent, given to the "
+                "establishment, and &ldquo;The resident must be competent at the "
+                "time of the designation.&rdquo; The establishment must also "
+                "recognize a court-appointed guardian, an agent under a health care "
+                "power of attorney, or &ldquo;a surrogate decision maker appointed "
+                "in accordance with the Health Care Surrogate Act.&rdquo; The rule "
+                "adds: &ldquo;If a resident is not able to communicate his or her "
+                "own needs in any manner, the resident's representative must reside "
+                "in the establishment and have a prior relationship to the "
+                "resident.&rdquo; Ask the establishment for the Department&rsquo;s "
+                "form while your parent can still sign it.</p>",
                 "<p>If the establishment insists, help is named in the contract "
                 "itself: the rule requires every assisted living contract to give "
                 "notice of the Department on Aging&rsquo;s Senior Helpline and the "
