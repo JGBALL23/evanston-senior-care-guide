@@ -33593,9 +33593,12 @@ GUIDES = [
                    "hotline gives free advice by phone to low- and moderate-income Cook "
                    "County residents; and Chicago Volunteer Legal Services takes "
                    "guardianship, probate, wills and advance directives. For a lawyer you "
-                   "pay, the Chicago Bar Association&rsquo;s referral service charges $30 "
-                   "at the first consultation. None of them decides your parent&rsquo;s "
-                   "case on the phone: each screens first."),
+                   "pay, the lawyer the Chicago Bar Association&rsquo;s referral service "
+                   "sends you to collects $30 at the first consultation for the service, "
+                   "and may also charge for their own time. Legal Aid Chicago, the Center "
+                   "for Disability and Elder Law and CVLS each screen first before they "
+                   "take a case; the CARPLS hotline gives advice by phone and says it often "
+                   "resolves issues in a single call."),
         "sources": srcs("lac_how_help", "lac_eligible", "lac_apply", "cdel_legal_help",
                         "cdel_qualify_request", "carpls_hotline", "cvls_what", "cvls_how",
                         "cba_lrs", "ilao_seniors", "gac_las", "gac_osg", "idoa_legal",
@@ -33620,9 +33623,15 @@ GUIDES = [
                 '<a href="tel:+13123411070">312-341-1070</a>. &ldquo;The intake line '
                 "accepts calls weekdays beginning at 8 a.m.&rdquo; It takes a limited "
                 "number of calls each day, so it suggests calling early, and it does "
-                "not accept requests for help by email.</p>",
+                "not accept requests for help by email. On the phone, its intake staff "
+                "ask questions to check eligibility first, and it says: &ldquo;We "
+                "provide free telephone interpreters for all other languages.&rdquo; "
+                "Legal Aid Chicago does not take probate (wills and estates), though "
+                "it does powers of attorney and Transfer on Death Instruments for "
+                "property; for a will, CDEL and CVLS below list wills among their "
+                "cases.</p>",
                 "<p><strong>The Center for Disability and Elder Law (CDEL).</strong> "
-                "Applicants must live in Chicago or suburban Cook County, and "
+                "In general, applicants must live in Chicago or suburban Cook County, and "
                 "&ldquo;Applicants must be at least 60 years of age or live with a "
                 "permanent disability.&rdquo; It generally gives priority to "
                 "applicants with limited assets and income, and says applicants above "
@@ -33658,7 +33667,8 @@ GUIDES = [
                 "decide whether CVLS can help and, if so, set an appointment; "
                 "&ldquo;A CVLS attorney will review your case and reach out within "
                 "four weeks.&rdquo; It also says: &ldquo;If you have a court date "
-                "scheduled before we contact you, you MUST attend.&rdquo; The two "
+                "scheduled before we contact you, you MUST attend. Tell the judge you "
+                "are trying to find an attorney, and ask for a continuance.&rdquo; The two "
                 "pages read for this guide do not state an income limit.</p>",
             ]),
             ("A lawyer you pay: the bar association&rsquo;s referral service", [
@@ -33696,10 +33706,11 @@ GUIDES = [
                 "programs, community placements, and nursing homes.&rdquo; The issues "
                 "it names include admission and discharge from hospitalization and "
                 "refusal of unwanted services. The Commission&rsquo;s Office of State "
-                "Guardian handles &ldquo;the personal, financial, and legal affairs of "
+                "Guardian serves as guardian for its wards (its page says it serves "
+                "&ldquo;nearly 5,000 adult disabled wards&rdquo;) and for them handles "
+                "&ldquo;the personal, financial, and legal affairs of "
                 "developmentally disabled, mentally ill and elderly persons with "
-                "disabilities&rdquo;, and its page links to an online intake "
-                "form.</p>",
+                "disabilities&rdquo;; its page links to an online intake form.</p>",
                 "<p><strong>The Illinois Attorney General.</strong> &ldquo;The "
                 "Attorney General provides a Senior Citizens Consumer Fraud "
                 "Helpline.&rdquo; Call "
@@ -33707,11 +33718,18 @@ GUIDES = [
                 "seniorhelpline@ilag.gov. The office says it protects Illinois seniors "
                 "&ldquo;by taking legal action against those who prey on "
                 "seniors&rdquo;; it is the state&rsquo;s office, not a lawyer of your "
-                "parent&rsquo;s own.</p>",
+                "parent&rsquo;s own. To report abuse, neglect or exploitation, the same "
+                "page gives the 24-hour Illinois Elder Abuse Hotline, "
+                '<a href="tel:+18668001409">1-866-800-1409</a>, for an older person '
+                "living in the community, and the Department of Public Health, "
+                '<a href="tel:+18002524343">1-800-252-4343</a>, for an older person '
+                "living in a long-term care facility.</p>",
             ]),
             ("Before you call", [
-                "<p>Each of these organizations screens a caller before it takes a "
-                "case, and each page above names its own limits on who it serves. "
+                "<p>Legal Aid Chicago, the Center for Disability and Elder Law and CVLS "
+                "each screen an applicant before taking a case, and each names its own "
+                "limits on who it serves; CARPLS gives advice, not representation in "
+                "court. "
                 "CVLS asks clients to bring any court papers, leases, contracts or "
                 "other paperwork related to the matter, and the names and addresses "
                 "of the people involved. This guide lists what each organization says "
