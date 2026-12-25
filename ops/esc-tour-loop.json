@@ -544,21 +544,6 @@
    "progress": "24 Dec 2026 (cse_014eaiSbcPcXfd4J8zpr9eVe): part (1) done: ops/research/build-order-2026-12-24.md (40 questions; first six: rows 8, 1, 4, 6, 10, 17). 25 Dec 2026 (cse_014eaiScrJYie3ruGcqUqrth): row 8 became a correction to the live page parent-wants-to-leave-assisted-living-illinois (ACQ-1653, PR #496, reader verified). Row 1 built on drafts as illinois-nursing-home-discharge-hearing-timeline (9c8a550; packet publish-ready after corrections; corrections 79bbb6f verified by a reader agent): ready for the next publish batch. FACT: drafts' check-guides.js has no ilga.gov among its allowed hosts (main added it on 4 Nov), so row 1 rests on IDPH's own notice form and leaves out 3-413's 34th-day rule; every other row of the build order rests on ILGA text. Ledger ILLINOIS-RULE-QUESTIONS holds the play. Next: row 4 (unpaid bill), which needs a source other than ILGA on drafts, or the owner's decision to bring drafts' gates level with main."
   },
   {
-   "id": "ACQ-1650",
-   "task": "A SECOND PASS ON TITLES: PAGES IN THE FIRST TEN PLACES THAT ARE SHOWN AND NOT CLICKED. The first pass (pull request 492) changed five pages. The read of 24 Dec (ops/research/gsc-2026-12-24-chrome.md) names more that stood in the first ten in the week to 22 Dec with impressions and no click: assisted-living-come-and-go-illinois (33 at 7.6), what-illinois-assisted-living-must-provide (32 at 8.9), assisted-living-doctors-illinois (32 at 9.8), illinois-long-term-care-ombudsman (44 at 9.0), illinois-medicaid-pending-nursing-home (22 at 5.1), parent-serious-mental-illness-care-illinois (20 at 7.8), illinois-medicaid-estate-recovery (16 at 7.6), senior-living-no-family-nearby-illinois (15 at 4.0), illinois-supportive-living-program (14 at 6.9); and two shown often further down: illinois-care-facility-complaint (180 at 30.7) and illinois-benefit-access-program (118 at 16.5). Leave out any page the first pass already changed. For each: the search it is shown for, from the records; the present title, description and first line; the proposed ones in the searcher's words with the answer in the description; one change per page; nothing a page does not support. Under the routine with its reader; baselines in the ledger entry of the first pass; read at 28 days.",
-   "workstream": "build",
-   "lane": "search",
-   "source": "supervisor",
-   "key": "titles-first-ten-no-click-20261224",
-   "priority": 2,
-   "evidence": "ops/research/gsc-2026-12-24-chrome.md, section 'In the first ten places without a click that week'. Ledger entry of pull request 492 (TITLES-QUERY-WORDS).",
-   "expected_tour_acquisition_value": "Clicks from places the site already holds: at positions 5 to 10 a title in the searcher's words is the difference between two in a hundred and five.",
-   "executor": "worker (a pull request under the routine)",
-   "done_when": "A reader-verified pull request with the table of before and after and each page's baseline; the ledger entry extended.",
-   "status": "ready",
-   "found_utc": "2026-12-24T23:44Z"
-  },
-  {
    "id": "ACQ-1651",
    "task": "THE SCOREBOARD'S DAILY ROW HAS BEEN UNREAD SINCE 19 DEC, AND THE OWNER NOW READS A SCORECARD FROM IT EVERY DAY. FACT (ops/cloud.json scoreboard.daily): the rows of 19 to 24 Dec carry no qualified visits, no assessment starts and no tour-form views ('not separated'), so `python3 ops/operator/scorecard.py` prints '21 of 28 days read'. FACT: the same rows carry 22, 10 and 42 page requests with a search referrer for 19 to 21 Dec, while Search Console counts 3, 2 and 3 clicks from Google on those days (ops/research/gsc-2026-12-24-chrome.md): whatever those requests are, they are not Google's visitors. DO, inside the privacy rule (Netlify's totals only; never request logs, never one visit's path; nothing new collected): (1) fill the six rows from the totals as far as they can be read, and say what cannot be; (2) write in ops/procedure/monitor.md the way a day's row is completed in the same pass every day (which totals, which classes count as a qualified visit, how a crawler with a search referrer is kept out), so that no day is left 'not separated'; (3) put on the scoreboard the three counts the site already keeps and nobody reads, if pull request 491 did not: results shown (the assessment's completions), clicks to the community's own site, tour-form views that came direct; then change line 4 of the scorecard to read completions; (4) keep `scoreboard.family_inquiries` (a list of date and kind only, never a name or a question) for the day a family writes. No change to what the site sends or stores.",
    "workstream": "monitor",
@@ -589,21 +574,6 @@
    "done_when": "Every keeper has a note in ops/growth.json for 28 Dec or a recorded reason why not; placement_watch.json holds each keeper's page with the two read dates; the ledger entry ANSWER-TO-PLACEMENT says how many notes went and what would count as working (a listing read on a page by 31 Jan).",
    "status": "ready",
    "found_utc": "2026-12-24T23:44Z"
-  },
-  {
-   "id": "ACQ-1658",
-   "workstream": "build",
-   "source": "followup",
-   "priority": 1,
-   "executor": "worker (independent reader agent)",
-   "task": "Verify the corrections of commit c323503 on claude/titles-second-pass-20261225",
-   "lane": "search",
-   "key": "verify-live:titles-second-pass:c323503",
-   "evidence": "claude/titles-second-pass-20261225 c323503",
-   "expected_tour_acquisition_value": "no title or description says what its page does not",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-25T00:22Z"
   }
  ],
  "completed": [
@@ -43277,6 +43247,48 @@
    },
    "done_utc": "2026-12-25T00:22Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1658",
+   "workstream": "build",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (independent reader agent)",
+   "task": "Verify the corrections of commit c323503 on claude/titles-second-pass-20261225",
+   "lane": "search",
+   "key": "verify-live:titles-second-pass:c323503",
+   "evidence": "claude/titles-second-pass-20261225 c323503",
+   "expected_tour_acquisition_value": "no title or description says what its page does not",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T00:22Z",
+   "result": "Corrections c323503 verified by a reader agent (55 quotations found, 0 scope defects).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/titles-second-pass-20261225.md"
+   },
+   "done_utc": "2026-12-25T00:25Z"
+  },
+  {
+   "id": "ACQ-1650",
+   "task": "A SECOND PASS ON TITLES: PAGES IN THE FIRST TEN PLACES THAT ARE SHOWN AND NOT CLICKED. The first pass (pull request 492) changed five pages. The read of 24 Dec (ops/research/gsc-2026-12-24-chrome.md) names more that stood in the first ten in the week to 22 Dec with impressions and no click: assisted-living-come-and-go-illinois (33 at 7.6), what-illinois-assisted-living-must-provide (32 at 8.9), assisted-living-doctors-illinois (32 at 9.8), illinois-long-term-care-ombudsman (44 at 9.0), illinois-medicaid-pending-nursing-home (22 at 5.1), parent-serious-mental-illness-care-illinois (20 at 7.8), illinois-medicaid-estate-recovery (16 at 7.6), senior-living-no-family-nearby-illinois (15 at 4.0), illinois-supportive-living-program (14 at 6.9); and two shown often further down: illinois-care-facility-complaint (180 at 30.7) and illinois-benefit-access-program (118 at 16.5). Leave out any page the first pass already changed. For each: the search it is shown for, from the records; the present title, description and first line; the proposed ones in the searcher's words with the answer in the description; one change per page; nothing a page does not support. Under the routine with its reader; baselines in the ledger entry of the first pass; read at 28 days.",
+   "workstream": "build",
+   "lane": "search",
+   "source": "supervisor",
+   "key": "titles-first-ten-no-click-20261224",
+   "priority": 2,
+   "evidence": "ops/research/gsc-2026-12-24-chrome.md, section 'In the first ten places without a click that week'. Ledger entry of pull request 492 (TITLES-QUERY-WORDS).",
+   "expected_tour_acquisition_value": "Clicks from places the site already holds: at positions 5 to 10 a title in the searcher's words is the difference between two in a hundred and five.",
+   "executor": "worker (a pull request under the routine)",
+   "done_when": "A reader-verified pull request with the table of before and after and each page's baseline; the ledger entry extended.",
+   "status": "done",
+   "found_utc": "2026-12-24T23:44Z",
+   "result": "PR #497 (claude/titles-second-pass-20261225, 698764c + c323503): one title or description change on 7 live pages in or near the first ten without clicks (doctors, ombudsman, Medicaid pending, estate recovery, no family nearby, complaint, Benefit Access), table of before/after with Search Console baselines in the body. Left out: serious mental illness and supportive living (answer already first, no query on file). Reader: 3 scope defects found and corrected, then Corrections verified. Checks: test.js 838/838, check-guides 11436/0. Read at the first Search Console read 28 days after merge.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR 497"
+   },
+   "done_utc": "2026-12-25T00:25Z"
   }
  ],
  "blocked": [],
@@ -43287,7 +43299,7 @@
   "picked": "ACQ-1641 blocked; ACQ-1647 done; ACQ-1646 done (PR #495); ACQ-1648 dropped (near-duplicate); ACQ-1651 blocked (retention; method proposed); ACQ-1630 progress (PR #494); ACQ-1649 part 1 done; ACQ-1653 added",
   "why": "Worked: second package of 24 Dec cut as PR #495 (13 verified PRs); Benefit Access in-person help PR #494 reader-verified; build order of 40 questions on file; stopped: context-full; resume: next ready task (ACQ-1653 audit, ACQ-1649 builds)"
  },
- "last_verified_action": "ACQ-1633 done 2026-12-25T00:22Z: (1) Caregiver gatherings: an agent read CJE SeniorLife's own page (cje.net, The Care Collective: Evanston Public Library, Falcon Room, 26 Jan, 23 Mar, 25 May 2…",
+ "last_verified_action": "ACQ-1650 done 2026-12-25T00:25Z: PR #497 (claude/titles-second-pass-20261225, 698764c + c323503): one title or description change on 7 live pages in or near the first ten without clicks (docto…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -44375,7 +44387,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScrJYie3ruGcqUqrth",
-   "utc": "2026-12-25T00:22Z",
+   "utc": "2026-12-25T00:25Z",
    "since_utc": "2026-12-25T00:01Z",
    "stock_ready_start": 41,
    "deliverables": [
@@ -44384,12 +44396,14 @@
     "review_packet:ops/reviews/illinois-nursing-home-discharge-hearing-timeline.md",
     "verification:ops/reviews/illinois-nursing-home-discharge-hearing-timeline.md",
     "verification:ops/reviews/live/titles-second-pass-20261225.md",
-    "verdict:ops/research/pages-by-need-ranked-2026-12-24.md; PR 493"
+    "verdict:ops/research/pages-by-need-ranked-2026-12-24.md; PR 493",
+    "verification:ops/reviews/live/titles-second-pass-20261225.md",
+    "pr:PR 497"
    ],
    "time_s": {
-    "tasks": 1305
+    "tasks": 1443
    },
-   "mark_utc": "2026-12-25T00:22:45Z",
+   "mark_utc": "2026-12-25T00:25:03Z",
    "productive_min": 3
   },
   "monitor": {
@@ -56218,9 +56232,10 @@
      436,
      437,
      438,
-     484
+     484,
+     497
     ],
-    "owner_open": 12,
+    "owner_open": 13,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T16:12Z",
     "last_plan_result": "24 Dec 16:2xZ: the 23 Dec read again, page by query: 'idph complaint lookup' (13 imp, pos 20.6) lands on the complaint page, whose only link to the record-checking guide sits three quarters down; ACQ-1603 adds a first-screen pointer. Other clusters (Medicare and assisted living, VA caregiver, benef…",

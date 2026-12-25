@@ -1353,7 +1353,7 @@
    "approach": "The words families type, in the titles and descriptions of pages already standing at 4 to 30",
    "status": "running",
    "hypothesis": "A page already on the first or second results page wins clicks when its title carries the words of the search, or its description the answer.",
-   "tried": "24 Dec 2026 (ACQ-1632, cse_014eaiSf3scpLm3ecZUYqzhj): five pages, one change each, PR #492 (a309600). Baseline Search Console 23 Nov-20 Dec: skokie-who-to-call 10 impr 0 clicks 11.5; senior-transportation-evanston 10/0/8.7; medication-help 51/1/6.5; come-and-go 31/0/7.1; must-provide 27/0/7.6.",
+   "tried": "24 Dec 2026 (ACQ-1632, cse_014eaiSf3scpLm3ecZUYqzhj): five pages, one change each, PR #492 (a309600). Baseline Search Console 23 Nov-20 Dec: skokie-who-to-call 10 impr 0 clicks 11.5; senior-transportation-evanston 10/0/8.7; medication-help 51/1/6.5; come-and-go 31/0/7.1; must-provide 27/0/7.6. 25 Dec 2026 (ACQ-1650, cse_014eaiScrJYie3ruGcqUqrth): second pass, seven pages, PR #497 (698764c, c323503). Baseline 28 days to 20 Dec: doctors 14/0/6.4; ombudsman 18/0/10.3; medicaid-pending 34/0/14.3; estate-recovery 120/1/8.6; no-family 7/0/4.0; complaint 244/1/28.0; benefit-access 518/5/18.7.",
    "result": "Not live yet.",
    "why": "ops/research/audience-and-channels-2026-12-24.md section 4: directories hold the head terms; clicks in 60 days can come from pages at 4 to 30.",
    "unknown": "Whether one change moves click-through at these impression counts (10 to 51 in 28 days).",
@@ -1361,7 +1361,7 @@
    "sources": "PR #492",
    "volume": {
     "attempt": "One title or description change on one page already at 4 to 30, read 28 days later.",
-    "now": "5 pages in PR #492, not merged.",
+    "now": "12 pages in PRs #492 (5) and #497 (7), neither merged.",
     "result": "None yet.",
     "ceiling": {
      "what": "The merge of PR #492; then the number of pages at 4 to 30 whose title lacks the search words.",
@@ -1370,10 +1370,10 @@
     "ten_times": "Ten times needs Search Console query-by-page data for each page (the Make read gives queries and pages separately).",
     "scale_when": "At least two of the five pages gain clicks in the 28 days after merge at similar impressions.",
     "stop_when": "No page gains a click in 28 days: revert a309600.",
-    "next_step": "Read the five pages' clicks and positions in the first Search Console read 28 days after the merge. Undo: git revert a309600.",
+    "next_step": "Read the twelve pages' clicks and positions in the first Search Console read 28 days after each merge. Undo: git revert a309600; git revert c323503 698764c.",
     "who": "worker",
-    "blocked_by": "PR #492 merge",
-    "updated_utc": "2026-12-24T22:54Z",
+    "blocked_by": "PR #492 and #497 merges",
+    "updated_utc": "2026-12-25T00:25Z",
     "changes": [
      {
       "utc": "2026-12-24T22:54Z",
@@ -1390,11 +1390,20 @@
        "ten_times",
        "who"
       ]
+     },
+     {
+      "utc": "2026-12-25T00:25Z",
+      "by": "cse_014eaiScrJYie3ruGcqUqrth",
+      "keys": [
+       "blocked_by",
+       "next_step",
+       "now"
+      ]
      }
     ]
    },
-   "updated_utc": "2026-12-24T22:54Z",
-   "updated_by": "cse_014eaiSf3scpLm3ecZUYqzhj",
+   "updated_utc": "2026-12-25T00:25Z",
+   "updated_by": "cse_014eaiScrJYie3ruGcqUqrth",
    "first_utc": "2026-12-24T22:54Z",
    "running_since_utc": "2026-12-24T22:54Z"
   },
@@ -1420,9 +1429,9 @@
     "ten_times": "Ten times means about ten pages a day: reader agents make it possible inside sessions; the owner's merge of publish batches is the limit.",
     "scale_when": "Pages from this series stand in the first ten at the first Search Console read 28 days after they go live.",
     "stop_when": "Pages that stand in the first ten for 56 days and bring no click.",
-    "next_step": "Build row 4 (nursing-home discharge over an unpaid bill) on drafts under the routine with its reader; drafts cannot cite ilga.gov (check-guides.js host list), so rows that rest only on statute text need IDPH or ombudsman pages, or a review PR against main.",
+    "next_step": "Next session: pick the next row an illinois.gov page (IDPH forms and pages, ombudsman) answers in full, or, once ilga.gov is allowed on drafts, row 6 (72-hour rule, 295.1060(e)) and row 17 (negotiated risk). Row 4 (unpaid bill) is now partly answered on the row-1 page (the state version's pay-and-stay line).",
     "who": "worker",
-    "updated_utc": "2026-12-25T00:16Z",
+    "updated_utc": "2026-12-25T00:23Z",
     "changes": [
      {
       "utc": "2026-12-25T00:16Z",
@@ -1438,10 +1447,19 @@
        "ten_times",
        "who"
       ]
+     },
+     {
+      "utc": "2026-12-25T00:23Z",
+      "by": "cse_014eaiScrJYie3ruGcqUqrth",
+      "keys": [
+       "blocked_by",
+       "next_step"
+      ]
      }
-    ]
+    ],
+    "blocked_by": "FACT: drafts' check-guides.js PRIMARY_HOSTS has no ilga.gov; main added it on 4 Nov 2026 (comment at check-guides.js line 62 on main). 39 of the 40 rows rest on 210 ILCS 9, 210 ILCS 45 or 77 Ill. Adm. Code 295, all on ilga.gov. The worker may not edit gates on drafts. Smallest step for the owner or the supervising session: add ilga.gov to drafts' PRIMARY_HOSTS as on main (the precedent is irs.gov, added on drafts on 1 Dec as on main by #104). Until then the worker builds rows that an IDPH, HFS or Department on Aging page answers."
    },
-   "updated_utc": "2026-12-25T00:16Z",
+   "updated_utc": "2026-12-25T00:23Z",
    "updated_by": "cse_014eaiScrJYie3ruGcqUqrth",
    "first_utc": "2026-12-25T00:16Z",
    "running_since_utc": "2026-12-25T00:16Z"
