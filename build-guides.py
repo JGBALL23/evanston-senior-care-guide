@@ -1883,6 +1883,10 @@ SRC = {
     # Department on Aging's CCRS page, 13 December 2026.
     "iac_295_6000": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.6000 \u2014 Resident Rights (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950F60000R.html'),
+    "iac_295_6010": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.6010 — Abuse, neglect and financial exploitation prevention and reporting (assisted living and shared housing)',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950F60100R.html'),
+    "iac_295_1090": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.1090 — Complaints (assisted living and shared housing)',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A10900R.html'),
     "iac_295_3040": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.3040 \u2014 Health Care Worker Background Check (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950C30400R.html'),
     "idoa_ccrs": ('Illinois Department on Aging \u2014 Comprehensive Care in Residential Settings',
@@ -3791,7 +3795,7 @@ GUIDES = [
                    "before choosing it, see "
                    '<a href="/guides/check-illinois-inspection-records/">how to check an '
                    "Illinois care community&rsquo;s inspection record</a>."),
-        "sources": srcs("idoa_ombudsman", "idoa_ombudsman_contact", "evanston_ombudsman", "idph_ccr", "idph_ccr_form", "hfs_slf", "idoa_aps_program", "pa_104_0674", "hb4700_status", "pa_104_0778", "hb4868_status"),
+        "sources": srcs("idoa_ombudsman", "idoa_ombudsman_contact", "evanston_ombudsman", "idph_ccr", "idph_ccr_form", "hfs_slf", "idoa_aps_program", "pa_104_0674", "hb4700_status", "pa_104_0778", "hb4868_status", "iac_295_6010", "iac_295_1090"),
         "body": [
             ("Two kinds of help, and when to use each", [
                 "<p>Families searching for how to complain about a care community "
@@ -3885,6 +3889,28 @@ GUIDES = [
                 "section is part of the Nursing Home Care Act and says nothing about "
                 "assisted living, and the facility&rsquo;s report is its own: a family "
                 "with a concern still uses the hotline or the form above.</p>",
+            ]),
+            # 25 Dec 2026 (ESCG worker, play ILLINOIS-RULE-QUESTIONS, build order
+            # row 33): 77 Ill. Adm. Code 295.6010 and 295.1090, read that day.
+            ("In assisted living: what the establishment must do, and how fast IDPH looks", [
+                "<p>For a licensed assisted living or shared housing establishment, the "
+                "state&rsquo;s rules set out both sides. When the establishment &ldquo;has "
+                "a reasonable belief that a resident has been the victim of abuse, "
+                "neglect, or financial exploitation&rdquo;, it must notify the Department "
+                "of Public Health &ldquo;within 24 hours after receiving the "
+                "allegation&rdquo;, investigate and write a report &ldquo;within 14 days "
+                "after the initial report&rdquo;, and send that report to the Department. "
+                "An employee or volunteer it reasonably believes was the perpetrator "
+                "&ldquo;shall be removed from direct contact with residents.&rdquo;</p>",
+                "<p>For a complaint you make yourself, the rule on complaints says the "
+                "Department &ldquo;will conduct an on-site investigation ... of all "
+                "complaints alleging abuse or neglect within seven days after the "
+                "receipt of the complaint&rdquo;, and within 24 hours when a "
+                "resident&rsquo;s life or safety is in imminent danger; other complaints "
+                "within 30 days. It informs the person who complained, and the "
+                "establishment, of its findings in writing within 20 days after it "
+                "decides, with the right to appeal. If someone is in danger now, call "
+                "911 first.</p>",
             ]),
             ("If your parent is in a supportive living facility", [
                 "<p>A supportive living facility under Illinois&rsquo;s Supportive "
