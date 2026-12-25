@@ -560,40 +560,6 @@
    "status": "waiting_on_data",
    "not_before_utc": "2026-12-26T16:00Z",
    "found_utc": "2026-12-25T14:07Z"
-  },
-  {
-   "id": "ACQ-1771",
-   "task": "TOWN-PAGES: build the Northfield who-to-call page (Village of Northfield police Help List, key box, special-needs profile, Smart911, Fire-Rescue screenings; Northfield Township assistance and Dial-A-Ride; North Shore Senior Center, whose main campus is in Northfield; state lines) as a review pull request against main, on the pattern of the Winnetka page",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "town:northfield",
-   "evidence": "Ledger TOWN-PAGES next_step names Northfield village (northfieldil.org 200) as the next candidate; Make Search Console read of 23 Dec (23 Nov to 20 Dec): town pages beyond Evanston entered at positions 10 to 15 within days (morton-grove 13.1, skokie 11.5). Glencoe was screened first on 25 Dec: villageofglencoe.org 403, so not buildable.",
-   "expected_tour_acquisition_value": "a local first-call page for Northfield families (qualified local reach) and new verify-our-line lines for the Village of Northfield, which no page named before (the supply of checks, owner 24 Dec)",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "page built on claude/town-northfield-20261225 with the five checks and quotecheck all found, reviewed by an independent reader, pull request opened against main",
-   "score": 3.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-25T18:33Z"
-  },
-  {
-   "id": "ACQ-1772",
-   "task": "Review northfield-who-to-call under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:northfield-who-to-call",
-   "priority": 1,
-   "evidence": "build commit d36b06e on claude/town-northfield-20261225",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/northfield-who-to-call.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-25T18:33Z"
   }
  ],
  "completed": [
@@ -46152,6 +46118,76 @@
    },
    "lesson": "A drafts page ported to main needs a RELATED entry and 2 inbound guides (main's build rule, which drafts' older build does not have): pick swaps from guides with many inbound links and let the reader check them.",
    "done_utc": "2026-12-25T15:49Z"
+  },
+  {
+   "id": "ACQ-1772",
+   "task": "Review northfield-who-to-call under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:northfield-who-to-call",
+   "priority": 1,
+   "evidence": "build commit d36b06e on claude/town-northfield-20261225",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/northfield-who-to-call.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-25T18:33Z",
+   "result": "Independent reader (agent in this session) reviewed northfield-who-to-call at d36b06e: 34 quotations found, 63 claims scope-checked, 1 scope defect (short answer implied every older resident is on the Help List), 7 recommended additions. Verdict: publish-ready after corrections. Correction and additions 1-6 applied in debe75d on the branch; 37/37 quotations found after.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/northfield-who-to-call.md"
+   },
+   "done_utc": "2026-12-25T18:39Z",
+   "minutes": 6
+  },
+  {
+   "id": "ACQ-1773",
+   "task": "Verify the corrections to northfield-who-to-call (commit debe75d on claude/town-northfield-20261225)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:northfield-who-to-call:debe75d",
+   "priority": 1,
+   "evidence": "commit debe75d",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T18:39Z",
+   "result": "Second independent reader (agent in this session) checked every sentence debe75d changed on northfield-who-to-call: the Help List scope correction and additions 1-4 and 6 match their sources today; 37/37 quotations found. Corrections verified. Open recommended addition 5 (which township serves the rest of Northfield) cannot be sourced while New Trier Township's site refuses automated reading.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/northfield-who-to-call.md"
+   },
+   "done_utc": "2026-12-25T18:41Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-1771",
+   "task": "TOWN-PAGES: build the Northfield who-to-call page (Village of Northfield police Help List, key box, special-needs profile, Smart911, Fire-Rescue screenings; Northfield Township assistance and Dial-A-Ride; North Shore Senior Center, whose main campus is in Northfield; state lines) as a review pull request against main, on the pattern of the Winnetka page",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "town:northfield",
+   "evidence": "Ledger TOWN-PAGES next_step names Northfield village (northfieldil.org 200) as the next candidate; Make Search Console read of 23 Dec (23 Nov to 20 Dec): town pages beyond Evanston entered at positions 10 to 15 within days (morton-grove 13.1, skokie 11.5). Glencoe was screened first on 25 Dec: villageofglencoe.org 403, so not buildable.",
+   "expected_tour_acquisition_value": "a local first-call page for Northfield families (qualified local reach) and new verify-our-line lines for the Village of Northfield, which no page named before (the supply of checks, owner 24 Dec)",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "page built on claude/town-northfield-20261225 with the five checks and quotecheck all found, reviewed by an independent reader, pull request opened against main",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-25T18:33Z",
+   "result": "Built /guides/northfield-who-to-call/ on claude/town-northfield-20261225 (d36b06e, corrected debe75d): North Shore Senior Center, HelpLine, Northfield Township assistance and Dial-A-Ride, the Village police Help List, Key Box, Special Needs Awareness Profile, Smart911, Fire-Rescue screenings and CPR, library home delivery, state abuse and ombudsman lines. Five checks pass (test.js 840/840, check-guides.js 12054/0, 15/15 cited URLs 200; mobile-nav skipped, no browser); quotecheck 37/37. Reviewed and corrections verified by two independent readers. Review PR #544 against main (not merged). Glencoe was screened first and dropped: village and township sites 403. Follow-up fu-1228nf1 to the Village stocked for 28 Dec, to go only when the page is live.",
+   "lesson": "Town pages are buildable in one session where the village site reads; the reader's scope check caught the short answer overstating who is on the Help List.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #544"
+   },
+   "done_utc": "2026-12-25T18:41Z"
   }
  ],
  "blocked": [],
@@ -46162,7 +46198,7 @@
   "picked": "none",
   "why": "Worked: search-console sweep +0 (no newer read), build order checked complete (40 of 40), one assumptions lab look; stopped: no-worthwhile-work; resume: first Search Console read ending after 27 Dec"
  },
- "last_verified_action": "ACQ-1769 done 2026-12-25T15:49Z: Publish batch PR #543 (branch claude/publish-batch-20261225-1, commit 1c39776b on main 56803147) ports illinois-nursing-home-discharge-hearing-timeline from dr…",
+ "last_verified_action": "ACQ-1771 done 2026-12-25T18:41Z: Built /guides/northfield-who-to-call/ on claude/town-northfield-20261225 (d36b06e, corrected debe75d): North Shore Senior Center, HelpLine, Northfield Township…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -47250,13 +47286,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScNRWCLRvVGwz2obsK",
-   "utc": "2026-12-25T18:35Z",
+   "utc": "2026-12-25T18:41Z",
    "since_utc": "2026-12-25T18:27Z",
    "stock_ready_start": 43,
-   "current": {
-    "what": "ACQ-1772",
-    "since_utc": "2026-12-25T18:33Z"
-   }
+   "time_s": {
+    "planning": 575,
+    "tasks": 241,
+    "stock": 76
+   },
+   "mark_utc": "2026-12-25T18:41:52Z",
+   "productive_min": 9,
+   "deliverables": [
+    "review_packet:ops/reviews/northfield-who-to-call.md",
+    "stock:verify-our-line follow-up +1 (ready 44 of 207)",
+    "verification:ops/reviews/northfield-who-to-call.md",
+    "publish_pr:PR #544"
+   ],
+   "stock_ready_last": 44
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
@@ -58954,14 +59000,15 @@
      519,
      520,
      521,
-     522
+     522,
+     544
     ],
-    "owner_open": 28,
+    "owner_open": 29,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-25T12:52Z",
-    "last_plan_result": "Build lane: 24 unshipped review PRs (#498-#521) plus #522 and #523 from this session wait for the 14:00Z cut; the next page of the pages-by-need series stays inside ACQ-1630 (item 3, caregiver gatherings, has no citable host: cje.net answers 406). Under THE CONSTRAINT more pages add potential, not …",
+    "last_planned_utc": "2026-12-25T18:36Z",
+    "last_plan_result": "Ranked against the constraint: town pages are the one worker-executable play that adds new local services our pages name (the supply of verify-our-line checks, owner 24 Dec) and local first-call reach (23 Dec Make read: morton-grove 13.1, skokie 11.5 within days). Glencoe screened first: villageofg…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiScDH5y768xSb8jMbkq"
+    "last_plan_run": "cse_014eaiScNRWCLRvVGwz2obsK"
    },
    {
     "id": "publish",
@@ -59104,9 +59151,9 @@
     "open_prs": [],
     "owner_open": 12,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-25T17:28Z",
-    "last_plan_result": "25 Dec 17:4xZ: map items with verdict ACT in referral classes (D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry, R14) all have completed tasks and growth.json items; answerers-to-listings is ACQ-1652 (28 Dec); EMAIL-VERIFY-LINE pool of never-asked organisations is empty (name…",
-    "last_plan_run": "cse_014eaiSbVxuAqdTD22pRU6k5"
+    "last_planned_utc": "2026-12-25T18:41Z",
+    "last_plan_result": "Gathered: ACQ-1652 (ask the answering organisations that keep a place for families) is queued for 26 Dec; verify-our-line pool was used up on 25 Dec until a page names a new local service. This session's new page names the Village of Northfield's own services, so its one allowed follow-up was stock…",
+    "last_plan_run": "cse_014eaiScNRWCLRvVGwz2obsK"
    }
   ],
   "outcomes": [
@@ -59567,6 +59614,8 @@
    }
   ],
   "log": [
+   "2026-12-25T18:41Z partnerships +0: Gathered: ACQ-1652 (ask the answering organisations that keep a place for families) is queued for 26 Dec; verify-our-line pool was used up on 25 Dec until a pa…",
+   "2026-12-25T18:36Z build +1: Ranked against the constraint: town pages are the one worker-executable play that adds new local services our pages name (the supply of verify-our-line checks,…",
    "2026-12-25T17:28Z partnerships +0: 25 Dec 17:4xZ: map items with verdict ACT in referral classes (D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry, R14) all have completed…",
    "2026-12-25T17:28Z search +0: 25 Dec 17:3xZ: read Search Console in this launch's payload (read 23 Dec, 23 Nov-20 Dec) and the 24 Dec read in outcomes. Zero-click pages with impressions: do…",
    "2026-12-25T16:59Z distribution +0: Distribution leads lane_visitors (17 in 28 days, Facebook). FB-LINK-POSTS is exhausted-market with posts stocked to 5 Jan; the seven-town group admin was asked…",
@@ -59604,9 +59653,7 @@
    "2026-12-24T01:44Z publish +0: ops/reviews and drafts read 24 Dec: the one drafts page not on main (licensed-assisted-living-near-evanston-idph-list) is already in batch #384 held for owner …",
    "2026-12-24T01:43Z technical +0: Crawl of live site 24 Dec 01:50Z: sitemap 146 URLs all 200 with no redirects, robots.txt consistent, 13 other internal links all 200, 654 outbound links: 529 O…",
    "2026-12-24T01:16Z search +0: 24 Dec 01:2xZ: the only new evidence since 21:44Z is this session's SC3 page comparison (23 Dec read vs 16 Dec); its one survivor went to the conversion lane a…",
-   "2026-12-24T01:16Z partnerships +0: 24 Dec 01:2xZ: inbox (metadata only) since the 00:43Z pass: no new message (newest organisation message 22:14Z, already weighed; newest of all a Make notice 22…",
-   "2026-12-24T00:43Z distribution +0: 24 Dec 00:5xZ: no new distribution evidence since the 22:13Z pass (no new reply, no new Search Console read; scoreboard 28 days: 23 Facebook visitors, 0 inquir…",
-   "2026-12-24T00:43Z partnerships +0: 24 Dec 00:5xZ: inbox since the 22:13Z pass read (metadata and first lines only): one new organisation message, a congregation's acknowledgement at 22:14Z of th…"
+   "2026-12-24T01:16Z partnerships +0: 24 Dec 01:2xZ: inbox (metadata only) since the 00:43Z pass: no new message (newest organisation message 22:14Z, already weighed; newest of all a Make notice 22…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -81468,15 +81515,6 @@
    "since_utc": "2026-12-11T23:06Z",
    "log": [
     {
-     "utc": "2026-12-13T02:37Z",
-     "run": "cse_014eaiSf7ZNZU6f38xHVDBQr",
-     "class": "library",
-     "added": 0,
-     "empty": true,
-     "ready": 220,
-     "note": "13 Dec 2026: a research agent read the older-adult pages of about 40 park districts, public libraries, villages, townships and senior centers in Evanston, the North Shore and the far North Side. Thirteen qualified on their own pages, but pool-check found every one already written to, in the stock, …"
-    },
-    {
      "utc": "2026-12-13T03:23Z",
      "run": "cse_014eaiSf7ZNZU6f38xHVDBQr",
      "class": "physician, audiology or therapy practice",
@@ -82149,6 +82187,14 @@
      "added": 2,
      "ready": 43,
      "note": "2 items for Mon 28 Dec: em-1228sf01 (Saint Francis Hospital, never written to) and fu-1228st01 (Endeavor stroke group follow-up), both to /guides/hospital-discharge-who-to-call-evanston/ (live 25 Dec); facts re-read on the hospitals' pages today; disclosure_check, similarity_guard and stock_check p…"
+    },
+    {
+     "utc": "2026-12-25T18:40Z",
+     "run": "cse_014eaiScNRWCLRvVGwz2obsK",
+     "class": "verify-our-line follow-up",
+     "added": 1,
+     "ready": 44,
+     "note": "1 follow-up for Mon 28 Dec (fu-1228nf1, Village of Northfield in the em-1210c63 thread), pointing to the new /guides/northfield-who-to-call/; requires the page live"
     }
    ],
    "rest_max_hours": 3,
