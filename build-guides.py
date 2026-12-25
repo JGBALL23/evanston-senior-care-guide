@@ -443,6 +443,11 @@ SRC = {
     "iac_295_2010": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2010 \u2014 '
                      'Termination of Residency (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20100R.html'),
+    # 25 Dec 2026 (ESCG worker ACQ-1649, build-order row 6): remedies and
+    # fines, read on ftp.ilga.gov 25 Dec 2026; (e) holds the 72-hour rule.
+    "iac_295_1060": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.1060 \u2014 '
+                     'Remedies and sanctions (assisted living and shared housing)',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A10600R.html'),
     "iac_295_2030": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2030 \u2014 '
                      'Establishment Contracts (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20300R.html'),
@@ -8853,7 +8858,7 @@ GUIDES = [
         "bridge": ("Knowing the notice and appeal process is a different question "
                "from knowing whether your parent actually needs a higher level of "
                "care than this community can give."),
-        "reviewed": "2026-12-13",
+        "reviewed": "2026-12-25",
         "listed": "2026-11-23",
         "title": "Illinois Assisted Living Eviction: 30 Days' Notice and Appeal",
         "h1": "Can an Illinois assisted living make your parent move out, and how much notice must it give?",
@@ -8880,7 +8885,7 @@ GUIDES = [
                    "which it says is &ldquo;appropriate for nursing homes and "
                    "assisted living&rdquo;, lists four reasons a facility can make "
                    "a resident leave &mdash; see below."),
-        "sources": srcs("idph_al_itr_form", "idoa_ltc_rights_page", "idoa_resident_rights_brochure", "idph_al_div", "idoa_ombudsman", "idoa_ombudsman_contact", "evanston_ombudsman",
+        "sources": srcs("iac_295_1060", "idph_al_itr_form", "idoa_ltc_rights_page", "idoa_resident_rights_brochure", "idph_al_div", "idoa_ombudsman", "idoa_ombudsman_contact", "evanston_ombudsman",
                         "ilcs_al_75_cur", "ilcs_al_80_cur", "ilcs_al_95_cur", "pa_104_0191",
                         "hfs_slp", "hfs_slp_resident"),
         "body": [
@@ -8990,6 +8995,26 @@ GUIDES = [
                 "<p>In an emergency, the 30-day period of the written notice can be "
                 "waived; the Act defines an emergency as imminent danger of death or "
                 "serious physical harm to a resident.</p>",
+                "<p><strong>After a sudden decline.</strong> IDPH&rsquo;s rules "
+                "(77 Ill. Adm. Code 295.1060(e)) fine an establishment that cares "
+                "for a resident whose needs exceed those the Act allows, but say it "
+                "&ldquo;shall not be found in violation if a sudden change in a "
+                "resident's condition, making the resident ineligible for "
+                "residency, has occurred within the last 72 hours, the "
+                "establishment is actively attempting to find placement for the "
+                "resident in an alternative care setting, and the establishment "
+                "has initiated involuntary termination of residency "
+                "proceedings.&rdquo; It counts as &ldquo;actively attempting&rdquo; "
+                "when the establishment is helping the resident find another "
+                "placement and &ldquo;A reasonable relocation plan is in place, "
+                "including a time frame and provision of services in the "
+                "interim.&rdquo; The rule is about when the establishment is "
+                "fined. It sets no date by which your parent has to move, and "
+                "it assumes the establishment has already started the "
+                "involuntary termination process described above. If you are "
+                "told after a decline that your parent must leave within days, "
+                "ask to see the relocation plan and its time frame, and call the "
+                "ombudsman.</p>",
                 "<p><strong>Before the move.</strong> The establishment must try "
                 "to resolve the problem with the resident or their representative "
                 "and record that it tried, except in an emergency. It must also "
