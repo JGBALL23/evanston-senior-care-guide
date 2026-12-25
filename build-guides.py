@@ -125,6 +125,8 @@ SRC = {
                             'https://hfs.illinois.gov/medicalprograms/mfp/transition.html'),
     "hfs_mfp_colbert": ('Illinois HFS \u2014 Colbert v Quinn',
                         'https://hfs.illinois.gov/medicalprograms/mfp/colbert.html'),
+    "hfs_mfp_referral": ('Illinois HFS \u2014 Facility Transition Referral',
+                         'https://mfp.hfs.illinois.gov/mfpreferral.aspx'),
     # Retirement-income tax guide (ESCG worker ACQ-1777, 25 Dec 2026).
     "idor_pension": ('Illinois Department of Revenue \u2014 Social Security benefits and certain retirement plans',
                      'https://tax.illinois.gov/individuals/pension.html'),
@@ -14757,17 +14759,20 @@ GUIDES = [
                    "what level of care your parent will need after it."),
         "answer": ("<strong>It may: Illinois runs a program for this.</strong> HFS says "
                    "its Pathways to Community Living program, developed under the federal "
-                   "Money Follows the Person demonstration, is available to people over 60, "
-                   "people with physical disabilities, people with mental illness and "
-                   "people with developmental or intellectual disabilities who now live in "
-                   "a nursing home (or an ICF/DD), have lived there for at least 90 days, "
-                   "receive or are eligible for Medicaid, choose to move back to the "
-                   "community and can have their needs met safely there. A transition "
-                   "coordinator helps find housing, makes a service plan and helps with the "
-                   "move. For nursing home residents with disabilities in Cook County, HFS "
-                   "also takes referrals for an evaluation under the Colbert consent decree."),
+                   "Money Follows the Person demonstration, considers people over 60, people "
+                   "with physical disabilities, people with mental illness and people with "
+                   "developmental or intellectual disabilities who now live in a nursing "
+                   "home (or an ICF/DD), have lived there for at least 90 days, receive or "
+                   "are eligible for Medicaid, choose to move back to the community and "
+                   "can have their needs met safely there; HFS says people who meet these "
+                   "conditions may be eligible to participate. A transition coordinator "
+                   "helps find housing, makes a service plan and helps with the move. For "
+                   "someone in a nursing facility in Cook County, which includes Evanston, "
+                   "HFS&rsquo;s referral page says not to use its online form but to make "
+                   "the referral to the Comprehensive Program Hotline instead, the program "
+                   "that carries out the Colbert and Williams consent decrees."),
         "sources": srcs("hfs_mfp_home", "hfs_mfp_overview", "hfs_mfp_participants",
-                        "hfs_mfp_coordinator", "hfs_mfp_colbert"),
+                        "hfs_mfp_coordinator", "hfs_mfp_colbert", "hfs_mfp_referral"),
         "body": [
             ("Who can use Pathways to Community Living", [
                 "<p>HFS says the program &ldquo;provides individuals choices about where "
@@ -14801,7 +14806,7 @@ GUIDES = [
                 "reviews cases before and after a move.</p>",
             ]),
             ("A parent in a Cook County nursing home: the Colbert evaluation", [
-                "<p>Evanston is in Cook County, where a second route exists. HFS says the "
+                "<p>Evanston is in Cook County, and for Cook County the route is different. HFS says the "
                 "lawsuit Colbert versus Quinn was filed &ldquo;On behalf of a class of "
                 "Illinois residents with disabilities living in nursing facilities in Cook "
                 "County, Illinois&rdquo;, and settled on December 20, 2012, when a "
@@ -14809,21 +14814,36 @@ GUIDES = [
                 "Its page says: &ldquo;To submit a referral for an evaluation of Cook "
                 "County Nursing Home residents under the Colbert Consent Decree please "
                 "visit the MFP Referral Web page.&rdquo;</p>",
-                "<p>The Colbert page does not say on its own who in the class qualifies "
-                "for a move; it points to a fact sheet and other documents (PDF files) "
-                "for that. The evaluation is the step that decides.</p>",
+                "<p>That referral page, in turn, says under &ldquo;In Cook County:&rdquo;: "
+                "&ldquo;If this referral is for someone currently living in a nursing "
+                "facility in Cook County, do not complete the referral form below. "
+                "Instead, please click on the following link and make the referral to "
+                "the Comprehensive Program Hotline&rdquo;. It says that once the referral "
+                "is made, staff working with the Comprehensive Program (Colbert and "
+                "Williams Consent Decrees) will be in contact. The Colbert page does not "
+                "say on its own who in the class qualifies for a move; it points to a "
+                "fact sheet and other documents (PDF files) for that.</p>",
             ]),
             ("How to start, and what to ask first", [
-                "<p>HFS offers an online referral form on its website for Pathways, and "
-                "the same referral page is the one its Colbert page points to. The "
-                "participants page also links an email address for the program, "
-                "HFS.MFP@illinois.gov, and HFS&rsquo;s brochures and FAQs.</p>",
+                "<p><strong>A parent in a Cook County nursing facility</strong> (Evanston, "
+                "Skokie and the rest of the county): start from HFS&rsquo;s Facility "
+                "Transition Referral page and follow its link to the Comprehensive "
+                "Program Hotline, as that page says; do not fill in its online form. "
+                "<strong>A parent in a nursing facility outside Cook County</strong>: "
+                "the same page&rsquo;s online form is the first step, and it says someone "
+                "from one of the agencies that work with people returning to the "
+                "community will contact you to discuss Medicaid eligibility and the "
+                "assessment process. &ldquo;This referral form is only a first "
+                "step.&rdquo;</p>",
+                "<p>The participants page also links an email address for the program, "
+                "HFS.MFP@illinois.gov, and points to the Additional Information page for "
+                "HFS&rsquo;s brochures and FAQs.</p>",
                 "<p>Some of HFS&rsquo;s Pathways pages have not been brought up to date: "
                 "the main page gives a count &ldquo;As of January 7, 2015&rdquo;, and the "
                 "overview says the federal demonstration was extended &ldquo;until "
-                "September 2016&rdquo;. They do not say whether referrals are taken today, "
-                "so ask HFS that first, and ask what services and housing are available "
-                "where your parent would live.</p>",
+                "September 2016&rdquo;. The referral page itself is in use, so when you "
+                "make the referral, ask what services and housing are available where "
+                "your parent would live.</p>",
                 "<p>This guide reports what HFS publishes about the program. It does not "
                 "say whether your parent will qualify, and it is not legal advice.</p>",
             ]),
