@@ -595,21 +595,6 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1715",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "priority": 1,
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "task": "Verify the correction to parent-lease-moving-into-care-evanston (commit e329b2b on claude/al-death-lease-20261225, PR #519)",
-   "key": "verify-live:parent-lease-moving-into-care-evanston:e329b2b",
-   "evidence": "commit e329b2b",
-   "status": "ready",
-   "found_utc": "2026-12-25T12:25Z"
-  },
-  {
    "id": "ACQ-1716",
    "workstream": "technical",
    "lane": "technical",
@@ -623,6 +608,21 @@
    "evidence": "commit 7c5469f",
    "status": "ready",
    "found_utc": "2026-12-25T12:25Z"
+  },
+  {
+   "id": "ACQ-1717",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "task": "Verify the addition to assisted-living-medication-help-illinois: flu and pneumonia shots (commit 768553fecec0173ee3b64ef20ac8537b5e31c0cd on claude/al-vaccinations-20261225; build order row 31)",
+   "key": "verify-live:assisted-living-medication-help-illinois:768553f",
+   "evidence": "commit 768553f",
+   "status": "ready",
+   "found_utc": "2026-12-25T12:28Z"
   }
  ],
  "completed": [
@@ -44786,6 +44786,31 @@
    },
    "done_utc": "2026-12-25T12:25Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1715",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "task": "Verify the correction to parent-lease-moving-into-care-evanston (commit e329b2b on claude/al-death-lease-20261225, PR #519)",
+   "key": "verify-live:parent-lease-moving-into-care-evanston:e329b2b",
+   "evidence": "commit e329b2b",
+   "status": "done",
+   "found_utc": "2026-12-25T12:25Z",
+   "result": "Reader (agent in cse_014eaiSbxmxWMLXFaE9SWfQM) checked e329b2b: 13/13 quotations found; the corrected 295.2030(c) sentence matches the source and its scope (resident or the representative designated in writing or by a court, 210 ILCS 9/10); 0 defects. Corrections verified. PR #519 (6c5e9ba, d933f6f, e329b2b) is verified at its head and ready for the package.",
+   "verdicts": [
+    "corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR 519"
+   },
+   "done_utc": "2026-12-25T12:28Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -44796,7 +44821,7 @@
   "picked": "ACQ-1711 ready (added)",
   "why": "Night watch: monitoring only; package #495 found merged and live, after-merge:495 queued; stopped: no-worthwhile-work (window closed); resume: operating window 12:00Z"
  },
- "last_verified_action": "ACQ-1714 done 2026-12-25T12:25Z: Reader (agent in cse_014eaiSbxmxWMLXFaE9SWfQM) checked d933f6f: 13/13 quotations found; 4 changed sentences scope-checked; 1 scope defect: 295.2030(c) gives th…",
+ "last_verified_action": "ACQ-1715 done 2026-12-25T12:28Z: Reader (agent in cse_014eaiSbxmxWMLXFaE9SWfQM) checked e329b2b: 13/13 quotations found; the corrected 295.2030(c) sentence matches the source and its scope (re…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -45884,7 +45909,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbxmxWMLXFaE9SWfQM",
-   "utc": "2026-12-25T12:25Z",
+   "utc": "2026-12-25T12:28Z",
    "since_utc": "2026-12-25T12:12Z",
    "stock_ready_start": 41,
    "deliverables": [
@@ -45893,16 +45918,17 @@
     "verification:ops/reviews/live/parent-lease-moving-into-care-evanston.md",
     "pr:PR 519",
     "pr:PR 519",
-    "verification:ops/reviews/live/parent-lease-moving-into-care-evanston.md"
+    "verification:ops/reviews/live/parent-lease-moving-into-care-evanston.md",
+    "verification:PR 519"
    ],
    "time_s": {
-    "tasks": 825
+    "tasks": 970
    },
-   "mark_utc": "2026-12-25T12:25:45Z",
-   "productive_min": 4,
+   "mark_utc": "2026-12-25T12:28:10Z",
+   "productive_min": 7,
    "current": {
-    "what": "ACQ-1715",
-    "since_utc": "2026-12-25T12:25Z"
+    "what": "ACQ-1717",
+    "since_utc": "2026-12-25T12:28Z"
    }
   },
   "monitor": {
@@ -57493,9 +57519,11 @@
      516,
      517,
      518,
-     519
+     519,
+     520,
+     521
     ],
-    "owner_open": 25,
+    "owner_open": 27,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T18:58Z",
     "last_plan_result": "Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry for licensed agencies: +1 build. Other non-local queries (advance directive, POA, Medicare and assisted living, look-back penalty, dental, …",

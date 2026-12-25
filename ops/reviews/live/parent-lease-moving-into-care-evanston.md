@@ -60,3 +60,14 @@ Quotations checked: 3 (new). Claims scope-checked: 4. Scope defects: 1. Correcti
 Reopened: 295.2030(c) is quoted exactly but used out of scope. It gives the copy to the resident or the resident's written or court-designated representative during the residency, not to the family or the estate after a death. Replace the sentence with the corrected sentence above.
 Reader: agent in cse_014eaiSbxmxWMLXFaE9SWfQM
 Correction applied: e329b2b, 2026-12-25, cse_014eaiSbxmxWMLXFaE9SWfQM (the reader's corrected 295.2030(c) sentence, word for word)
+
+## Reader check 2026-12-25 (commit e329b2b)
+
+Commit e329b2b0c37fb3fc30013bda8d6aac23b8edfc1c, branch claude/al-death-lease-20261225, read in /tmp/reader-parent-lease-moving-into-care-evanston-3. No file of the repository was changed. quotecheck.py: 13 of 13 found, 0 near matches, 0 not found, 0 cited pages unreadable. I fetched 77 Ill. Adm. Code 295.2030 and 210 ILCS 9/10 myself (ILGA CA bundle). Section 295.2030 does not mention a death, an estate or the family. The commit changes one sentence in build-guides.py and the same sentence in _dist (the two match). It adds no link. The branch differs from main only by 6c5e9ba, d933f6f and e329b2b.
+
+- Changed sentence: "If you cannot find the contract, look among your parent's papers and ask whoever held their power of attorney or was named their representative: the code says "A copy of the establishment contract shall be given to the resident or the resident's representative." (295.2030(c)). That section does not say the establishment must give a copy to the family or the estate after a death, so ask the establishment for one in writing." Sources: 77 Ill. Adm. Code 295.2030 "Establishment Contracts", (c): "A copy of the establishment contract shall be given to the resident or the resident's representative." 210 ILCS 9/10 "Definitions": "Resident's representative" means a person ... "designated in writing by a resident or a court to be his or her representative. This designation may be accomplished through the Illinois Power of Attorney Act, pursuant to the guardianship process under the Probate Act of 1975, or pursuant to an executed designation of representative form specified by the Department." Same scope. The quotation is exact. The guide now points to the people the rule names: the resident's papers, and whoever held the power of attorney or was named the representative. It also says plainly that the section does not cover the family or the estate after a death, which is true of 295.2030 as it reads today. The advice to ask the establishment in writing is a request, not a claimed right. The sentence is word for word the corrected sentence from the previous check.
+
+Quotations checked: 1. Claims scope-checked: 2. Scope defects: 0. Corrections required: 0.
+Corrections verified
+Reader: agent in cse_014eaiSbxmxWMLXFaE9SWfQM
+Corrections verified: 2026-12-25, agent in cse_014eaiSbxmxWMLXFaE9SWfQM (e329b2b; PR #519 head)
