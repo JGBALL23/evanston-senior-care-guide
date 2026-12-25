@@ -226,3 +226,15 @@ Verdict: publish-ready after corrections
 
 Reader: agent in cse_014eaiScDH5y768xSb8jMbkq
 Corrections applied: claude/al-waiver-20261225 9c5af4a, 2026-12-25, cse_014eaiScDH5y768xSb8jMbkq (the correction and the addition)
+
+## Reader check 2026-12-25
+
+Checked commit 9c5af4a on claude/al-waiver-20261225 in a clean clone at /tmp/reader-licensed-assisted-living-evanston-idph-list. No repository file was changed. The commit changes one passage, the end of the waiver paragraph under "What the record shows, and what it does not", and build-guides.py and the built page carry the same text. Quotecheck: 4 quotations, 4 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 6 cited pages, 0 unreadable. I fetched 77 Ill. Adm. Code 295.1020 myself today from ftp.ilga.gov (200, with the verified ilga chain bundle) and read it whole, (a) to (e). The changed sentences contain no links.
+
+- "The same rule says it shall make available for review "the results of the most recent Department survey and any statement of correction currently in effect."" Source: 295.1020, "Information to Be Made Available to the Resident by the Licensee": "d) The establishment shall make available for review the results of the most recent Department survey and any statement of correction currently in effect." FOUND word for word. It is the same Section as the waiver quotation, and the next sentence of the guide limits that Section to residents. Same scope.
+- "That rule speaks of residents; it does not say whether an establishment must show a waiver to a family before a move." Source: the same Section's heading, "Information to Be Made Available to the Resident by the Licensee", and (a): "Each establishment shall provide a resident or representative with the following information at the time the resident is accepted into the establishment". (d) and (e) do not say who besides a resident may review. The sentence covers both quoted duties ("That rule") and says plainly that the case before a move is not covered. Same scope. This is the required correction, applied as worded.
+- "Before a move, ask to read it anyway, and ask which rule it covers." Source: 295.1020(e): "The establishment shall make available for review any waiver or variance currently in effect." This is now advice to ask, not a right, and it follows the sentence that says the rule does not cover a family before a move. Same scope.
+
+Corrections verified
+
+Reader: agent in cse_014eaiScDH5y768xSb8jMbkq

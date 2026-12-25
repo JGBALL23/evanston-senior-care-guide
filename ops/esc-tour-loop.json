@@ -563,49 +563,19 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1734",
-   "task": "Verify the addition to levels-of-senior-care-explained (commit 1fb1763)",
+   "id": "ACQ-1740",
+   "task": "Verify the corrections to levels-of-senior-care-explained (PR #527, commit d4289e6)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:levels-of-senior-care-explained:1fb1763",
+   "key": "verify-live:levels-of-senior-care-explained:d4289e6",
    "priority": 1,
-   "evidence": "commit 1fb1763 on claude/shared-housing-20261225",
+   "evidence": "commit d4289e6",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-25T13:10Z"
-  },
-  {
-   "id": "ACQ-1736",
-   "task": "Verify the corrections to illinois-long-term-care-ombudsman (PR #525, commit 4347e86)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-long-term-care-ombudsman:4347e86",
-   "priority": 1,
-   "evidence": "commit 4347e86",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-25T13:10Z"
-  },
-  {
-   "id": "ACQ-1738",
-   "task": "Verify the corrections to licensed-assisted-living-evanston-idph-list (PR #526, commit 9c5af4a)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:licensed-assisted-living-evanston-idph-list:9c5af4a",
-   "priority": 1,
-   "evidence": "commit 9c5af4a",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-25T13:11Z"
+   "found_utc": "2026-12-25T13:14Z"
   }
  ],
  "completed": [
@@ -45333,6 +45303,100 @@
    },
    "done_utc": "2026-12-25T13:11Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1734",
+   "task": "Verify the addition to levels-of-senior-care-explained (commit 1fb1763)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:levels-of-senior-care-explained:1fb1763",
+   "priority": 1,
+   "evidence": "commit 1fb1763 on claude/shared-housing-20261225",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T13:10Z",
+   "result": "Independent reader (agent in this session) checked 1fb1763 (PR #527): 8/8 quotations found; 7 claims scope-checked; 0 scope defects; 2 corrections: a period inside the quotation marks where the source has a semicolon; the footer says every figure was read 18 October 2026 though the shared housing figures were read 25 December. Addition: help available 24 hours per day, if needed. Reopened.",
+   "verdicts": [
+    "Reopened"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/levels-of-senior-care-explained.md"
+   },
+   "done_utc": "2026-12-25T13:13Z"
+  },
+  {
+   "id": "ACQ-1739",
+   "task": "Correct the shared housing paragraph of levels-of-senior-care-explained on PR #527 (2 corrections, 1 addition)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "correct-live:levels-of-senior-care-explained:1fb1763",
+   "priority": 1,
+   "evidence": "ops/reviews/live/levels-of-senior-care-explained.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit; one verify",
+   "status": "done",
+   "found_utc": "2026-12-25T13:13Z",
+   "result": "Applied in d4289e6 (PR #527): the second 210 ILCS 9/10 quotation closes before the source's semicolon; added help 'available 24 hours per day, if needed'; figures_except names the shared housing definition read 25 Dec 2026 (the reviewed date stays, pinned for this original guide).",
+   "deliverable": {
+    "type": "correction",
+    "ref": "d4289e6"
+   },
+   "done_utc": "2026-12-25T13:14Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-1736",
+   "task": "Verify the corrections to illinois-long-term-care-ombudsman (PR #525, commit 4347e86)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-long-term-care-ombudsman:4347e86",
+   "priority": 1,
+   "evidence": "commit 4347e86",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T13:10Z",
+   "result": "Independent reader (agent in this session) checked 4347e86 (PR #525): all five changed sentences hold against 20 ILCS 105/4.04(a)(2),(2.5),(2.7),(c-5) and 210 ILCS 45/2-214 read today, and the Consumer Choice site (zip 60201, 11 facility pages). 22/22 quotations found. Corrections verified.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "4347e86"
+   },
+   "done_utc": "2026-12-25T13:14Z"
+  },
+  {
+   "id": "ACQ-1738",
+   "task": "Verify the corrections to licensed-assisted-living-evanston-idph-list (PR #526, commit 9c5af4a)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:licensed-assisted-living-evanston-idph-list:9c5af4a",
+   "priority": 1,
+   "evidence": "commit 9c5af4a",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T13:11Z",
+   "result": "Independent reader (agent in this session) checked 9c5af4a (PR #526): the three changed sentences hold against 295.1020 read today; 4/4 quotations found. Corrections verified.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "9c5af4a"
+   },
+   "done_utc": "2026-12-25T13:14Z"
   }
  ],
  "blocked": [],
@@ -45343,7 +45407,7 @@
   "picked": "ACQ-1711 done; ACQ-1712 done; ACQ-1713 done; ACQ-1714 done (reopened, corrected); ACQ-1715 done; ACQ-1716 done (reopened, corrected); ACQ-1717 done (corrected); ACQ-1718 done; ACQ-1719 done; ACQ-1649 done; ACQ-1660 done; ACQ-1659 ready (progress noted)",
   "why": "Worked: #495 confirmed live; ten flagged quotations stand at their sources; 3 Illinois rule answers as reader-verified PRs #519-#521; stopped: context-full; resume: package cut 14:00Z"
  },
- "last_verified_action": "ACQ-1737 done 2026-12-25T13:11Z: Applied in 9c5af4a (PR #526): the 295.1020 sentence now says the rule speaks of residents and does not say whether a waiver must be shown to a family before a …",
+ "last_verified_action": "ACQ-1738 done 2026-12-25T13:14Z: Independent reader (agent in this session) checked 9c5af4a (PR #526): the three changed sentences hold against 295.1020 read today; 4/4 quotations found. Corre…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -46431,14 +46495,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScDH5y768xSb8jMbkq",
-   "utc": "2026-12-25T13:11Z",
+   "utc": "2026-12-25T13:14Z",
    "since_utc": "2026-12-25T12:36Z",
    "stock_ready_start": 41,
    "time_s": {
-    "tasks": 2096,
+    "tasks": 2247,
     "planning": 38
    },
-   "mark_utc": "2026-12-25T13:11:34Z",
+   "mark_utc": "2026-12-25T13:14:05Z",
    "deliverables": [
     "review_packet:ops/reviews/does-medicare-pay-for-senior-care-pr522.md",
     "review_packet:ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md",
@@ -46457,12 +46521,16 @@
     "review_packet:ops/reviews/live/illinois-long-term-care-ombudsman.md",
     "correction:4347e86",
     "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
-    "correction:9c5af4a"
+    "correction:9c5af4a",
+    "verification:ops/reviews/live/levels-of-senior-care-explained.md",
+    "correction:d4289e6",
+    "verification:4347e86",
+    "verification:9c5af4a"
    ],
-   "productive_min": 6,
+   "productive_min": 7,
    "current": {
-    "what": "ACQ-1738",
-    "since_utc": "2026-12-25T13:11Z"
+    "what": "ACQ-1740",
+    "since_utc": "2026-12-25T13:14Z"
    }
   },
   "monitor": {
