@@ -5878,7 +5878,9 @@ GUIDES = [
                 # and after P.A. 104-465; the amendment, eff. 7-1-27, changes only the
                 # name of the advocacy body in subsection (e)).
                 "<p><strong>Restraints and bed rails.</strong> Under the Nursing Home Care "
-                "Act, a restraint is either physical or chemical; a chemical restraint is "
+                "Act, which covers Illinois nursing homes but not assisted living, shared "
+                "housing or supportive living facilities, a restraint is either physical or "
+                "chemical; a chemical restraint is "
                 "&ldquo;any drug used for discipline or convenience and not required to treat "
                 "medical symptoms&rdquo;. &ldquo;Neither restraints nor confinements shall be "
                 "employed for the purpose of punishment or for the convenience of any facility "
@@ -5907,7 +5909,10 @@ GUIDES = [
                 "Advocacy Commission; if your parent so chooses, &ldquo;the facility shall make "
                 "the notification within 24 hours&rdquo;. Public Act 104-465 renames that body "
                 "the Department of Disability Advocacy and Guardianship from 1 July 2027; the "
-                "rest of the section is unchanged.</p>",
+                "rest of the section is unchanged. Assisted living is different: the Assisted "
+                "Living and Shared Housing Act gives every resident &ldquo;the right to be free "
+                "of chemical and physical restraints&rdquo;, with none of the exceptions "
+                "above.</p>",
                 "<p>On privacy, the brochure says medical and personal care "
                 "information is private, staff must knock before entering a "
                 "resident's room, and the facility may not give information "
