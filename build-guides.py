@@ -446,9 +446,6 @@ SRC = {
     "iac_295_2050": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2050 \u2014 '
                      'Incident and Accident Reporting (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20500R.html'),
-    "iac_295_4000": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.4000 \u2014 '
-                     'Mandatory Services (assisted living and shared housing)',
-                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950D40000R.html'),
     "iac_295_2010": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2010 \u2014 '
                      'Termination of Residency (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20100R.html'),
@@ -3801,7 +3798,7 @@ GUIDES = [
                    '<a href="/guides/check-illinois-inspection-records/">how to check an '
                    "Illinois care community&rsquo;s inspection record</a>."),
         "sources": srcs("idoa_ombudsman", "idoa_ombudsman_contact", "evanston_ombudsman", "idph_ccr", "idph_ccr_form", "hfs_slf", "idoa_aps_program", "pa_104_0674", "hb4700_status", "pa_104_0778", "hb4868_status",
-                        "ilcs_al_92_cur", "iac_295_2050", "iac_295_4000", "iac_295_2030"),
+                        "ilcs_al_92_cur", "iac_295_2050", "iac_al_4000", "iac_295_2030"),
         "body": [
             ("Two kinds of help, and when to use each", [
                 "<p>Families searching for how to complain about a care community "
@@ -3913,7 +3910,11 @@ GUIDES = [
                 "Code 295.2050, last amended in 2023) says the report goes to "
                 "its Division of Assisted Living &ldquo;within 24 hours after "
                 "the occurrence of the incident or accident&rdquo; and that the "
-                "establishment keeps a copy for one year.</p>",
+                "establishment keeps a copy for one year. The code&rsquo;s test is "
+                "wider than the Act&rsquo;s: it says &ldquo;For the purposes of "
+                "this Section, &quot;serious&quot; means any incident or "
+                "accident that causes physical or emotional harm or injury to a "
+                "resident.&rdquo;</p>",
                 "<p>On telling the family, the same code says the establishment "
                 "&ldquo;shall monitor and have a reporting procedure in place "
                 "for notifying a relative or other individual in an emergency "
