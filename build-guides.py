@@ -14640,8 +14640,11 @@ GUIDES = [
                    "employee benefit plans (including 401(k) plans and railroad "
                    "retirement), Individual Retirement Accounts and self-employed "
                    "retirement plans, Social Security, and government retirement and "
-                   "government disability plans, among others. Income that is not from a "
-                   "qualified employee benefit plan cannot be subtracted. Federal tax is "
+                   "government disability plans, among others. Publication 120 says income "
+                   "that is not from a qualified employee benefit plan cannot be "
+                   "subtracted, such as third-party sick pay and payments from deferred "
+                   "compensation and disability plans that are not government plans. "
+                   "Federal tax is "
                    "a separate question: the IRS says Social Security benefits may be "
                    "partly taxable, depending on your other income."),
         "sources": srcs("idor_pension", "idor_pub120", "irs_tc423", "irs_p915"),
@@ -14682,20 +14685,33 @@ GUIDES = [
                 "<p>When a parent subtracts retirement income on Line 5, Publication 120 "
                 "says a copy of pages 1 and 2 of the federal return is attached to "
                 "support the subtraction for income from qualified employee benefit "
-                "plans, including 401(k), and railroad retirement, among others.</p>",
+                "plans, including 401(k), and railroad retirement, among others. If "
+                "federal Lines 4b, 5b and 6b do not clearly identify the Social Security "
+                "benefits and retirement income reported on Line 5, it says a copy of "
+                "Form 1099-R or Form SSA-1099 must be attached as well.</p>",
+                "<p>A parent who receives a beneficiary share of payments from certain "
+                "retirement plans through an estate or trust, reported on Schedule "
+                "K-1-T, does not include it on Line 5; the Department&rsquo;s page "
+                "points to the Schedule M instructions for that case.</p>",
             ]),
             ("Federal tax on Social Security is a separate question", [
                 "<p>The IRS says that if Social Security was a parent&rsquo;s only "
-                "income, the benefits may not be taxable. It also says: &ldquo;Your "
+                "income, the benefits may not be taxable, and that on a joint return a "
+                "spouse&rsquo;s income is added even if the spouse received no "
+                "benefits. It also says: &ldquo;Your "
                 "benefits won't be taxable unless the sum of your modified adjusted "
                 "gross income (MAGI) plus one half of your benefits received in the tax "
                 "year is more than the base amount for your filing status.&rdquo; "
                 "Publication 915 (2026) gives the base amount as $25,000 for a single "
-                "filer and $32,000 for a married couple filing jointly, and says: "
+                "filer and $32,000 for a married couple filing jointly ($0 for a parent "
+                "who is married filing separately and lived with the spouse at any time "
+                "during 2026), and says: "
                 "&ldquo;Generally, up to 50% of your benefits will be taxable.&rdquo; "
                 "It says up to 85% can be taxable when one-half of the benefits plus "
                 "all other income is more than $34,000 ($44,000 for a married couple "
-                "filing jointly). Whatever share is federally taxed is the share "
+                "filing jointly), or when the parent is married filing separately and "
+                "lived with the spouse at any time during 2026. Whatever share is "
+                "federally taxed is the share "
                 "Illinois then lets your parent subtract.</p>",
                 "<p>This guide reports what the Department of Revenue and the IRS "
                 "publish. It is not tax advice, and the forms and line numbers above "
