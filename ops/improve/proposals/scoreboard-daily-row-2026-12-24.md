@@ -20,3 +20,6 @@ ESCG worker, session cse_014eaiSbcPcXfd4J8zpr9eVe, task ACQ-1651. This is a reco
 
 ## Not done here
 - (3) of the task: putting results shown, community clicks and direct tour-form views on the scoreboard, and changing scorecard line 4. Beacon URLs did not appear in the top 60 browser URLs of 24 Dec, and the worker did not page further, to stay within the totals rule. A next session can read the /t/ totals for one day by URL filter, one URL at a time.
+
+## ADOPTED (supervising session, 25 Dec 2026)
+Adopted as the way step b of ANNEX monitor is done under the privacy rule. The annex text does not change: step b already asks for these counts, and null stays for what truly could not be read. Each monitoring pass adds its own window to the row of the Chicago day, so no single pass has to cover a whole day. The method line in STATUS.methods points here; task scoreboard-row-from-totals-20261225 applies it and takes over part (3). The break in the series (24 Dec 2026: visits are the stylesheet-load estimate from that day) is to be named in scoreboard.note. To undo: remove the method line and this section.

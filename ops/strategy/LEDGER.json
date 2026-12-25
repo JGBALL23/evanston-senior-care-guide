@@ -655,16 +655,16 @@
    "unexplored": "",
    "sources": "ops/research/hospital-discharge-channels-2026-12-15.md; planner/projects PJ33",
    "first_utc": "2026-12-18T00:00Z",
-   "updated_utc": "2026-12-24T22:40Z",
-   "updated_by": "cse_014eaiSf3scpLm3ecZUYqzhj",
+   "updated_utc": "2026-12-25T00:30Z",
+   "updated_by": "cse_014eaiScb9jN1NTRKnTTZEb8",
    "running_since_utc": "2026-12-24T21:54Z",
    "volume": {
     "attempt": "One check of our line about a hospital office's own service (case management, social services, patient experience), sent by the operator to the office's published role mailbox or name-and-email form, once the page that names it is live; one operator slot, the worker drafts it.",
     "now": "0 a week: the first page naming hospital offices (/guides/hospital-discharge-who-to-call-evanston/, PR #490, reader-verified 24 Dec 2026) is not live yet.",
     "result": "None yet (24 Dec 2026). Six hospitals named; Saint Francis prints no role mailbox; Endeavor had one form request on 22 Dec under DIRECTORIES, read 5 Jan.",
     "ceiling": {
-     "what": "The page must be merged before any line of a hospital office can be checked; then the routes the hospitals publish.",
-     "held_by": "owner"
+     "what": "The page is merged (package 495, 25 Dec 00:16Z). Now: the routes each hospital publishes for its own offices, one check of a line per office, dated after the page is live.",
+     "held_by": "market"
     },
     "ten_times": "Ten times needs the hospital lines to grow beyond six hospitals (rehabilitation hospitals, the skilled nursing units families move to) and offices that publish role routes; the supply is set by what hospitals print.",
     "scale_when": "One discharge-related office answers a check, or a hospital page or desk keeps the page or the discharge questions sheet.",
@@ -672,7 +672,7 @@
     "next_step": "After PR #490 is merged and the page answers 200: one check per hospital office with a role mailbox or a name-and-email form, in ops/growth.json for the first sending day (Endeavor after its 5 Jan read).",
     "who": "worker",
     "blocked_by": "PR #490 merge (owner or supervising session)",
-    "updated_utc": "2026-12-24T22:40Z",
+    "updated_utc": "2026-12-25T00:30Z",
     "changes": [
      {
       "utc": "2026-12-24T22:40Z",
@@ -688,6 +688,13 @@
        "stop_when",
        "ten_times",
        "who"
+      ]
+     },
+     {
+      "utc": "2026-12-25T00:30Z",
+      "by": "cse_014eaiScb9jN1NTRKnTTZEb8",
+      "keys": [
+       "ceiling"
       ]
      }
     ]
@@ -1314,8 +1321,8 @@
     "now": "11 guides in PR #491, not merged.",
     "result": "None yet.",
     "ceiling": {
-     "what": "The merge of PR #491.",
-     "held_by": "owner"
+     "what": "Merged in package 495 on 25 Dec 00:16Z by the supervising session. Now: the number of decision-stage and discharge-week guides it fits, and the read at 28 days.",
+     "held_by": "evidence"
     },
     "ten_times": "More guides classified by stage once the first 11 are read; the supply is the library itself.",
     "scale_when": "Tour-form views in 28 days after the merge reach 11 or more, or requests to the linked pages from these guides rise.",
@@ -1323,7 +1330,7 @@
     "next_step": "Read tour-form views and requests to /assisted-living-evanston/, /guides/nursing-homes-evanston/ and /guides/evanston-who-to-call/ 28 days after the merge. Undo: git revert of the PR's commits.",
     "who": "worker",
     "blocked_by": "PR #491 merge",
-    "updated_utc": "2026-12-24T22:54Z",
+    "updated_utc": "2026-12-25T00:30Z",
     "changes": [
      {
       "utc": "2026-12-24T22:54Z",
@@ -1340,11 +1347,18 @@
        "ten_times",
        "who"
       ]
+     },
+     {
+      "utc": "2026-12-25T00:30Z",
+      "by": "cse_014eaiScb9jN1NTRKnTTZEb8",
+      "keys": [
+       "ceiling"
+      ]
      }
     ]
    },
-   "updated_utc": "2026-12-24T22:54Z",
-   "updated_by": "cse_014eaiSf3scpLm3ecZUYqzhj",
+   "updated_utc": "2026-12-25T00:30Z",
+   "updated_by": "cse_014eaiScb9jN1NTRKnTTZEb8",
    "first_utc": "2026-12-24T22:54Z",
    "running_since_utc": "2026-12-24T22:54Z"
   },
@@ -1364,8 +1378,8 @@
     "now": "12 pages in PRs #492 (5) and #497 (7), neither merged.",
     "result": "None yet.",
     "ceiling": {
-     "what": "The merge of PR #492; then the number of pages at 4 to 30 whose title lacks the search words.",
-     "held_by": "owner"
+     "what": "#492 is merged (package 495, 25 Dec). The second pass (#497) waits for its reader and the next package, which the supervising session merges. Then: the number of pages at 4 to 30 whose title lacks the search words.",
+     "held_by": "operator"
     },
     "ten_times": "Ten times needs Search Console query-by-page data for each page (the Make read gives queries and pages separately).",
     "scale_when": "At least two of the five pages gain clicks in the 28 days after merge at similar impressions.",
@@ -1373,7 +1387,7 @@
     "next_step": "Read the twelve pages' clicks and positions in the first Search Console read 28 days after each merge. Undo: git revert a309600; git revert c323503 698764c.",
     "who": "worker",
     "blocked_by": "PR #492 and #497 merges",
-    "updated_utc": "2026-12-25T00:25Z",
+    "updated_utc": "2026-12-25T00:30Z",
     "changes": [
      {
       "utc": "2026-12-24T22:54Z",
@@ -1399,11 +1413,18 @@
        "next_step",
        "now"
       ]
+     },
+     {
+      "utc": "2026-12-25T00:30Z",
+      "by": "cse_014eaiScb9jN1NTRKnTTZEb8",
+      "keys": [
+       "ceiling"
+      ]
      }
     ]
    },
-   "updated_utc": "2026-12-25T00:25Z",
-   "updated_by": "cse_014eaiScrJYie3ruGcqUqrth",
+   "updated_utc": "2026-12-25T00:30Z",
+   "updated_by": "cse_014eaiScb9jN1NTRKnTTZEb8",
    "first_utc": "2026-12-24T22:54Z",
    "running_since_utc": "2026-12-24T22:54Z"
   },
@@ -1423,15 +1444,15 @@
     "now": "1 page on drafts (row 1); rows 4, 6, 10, 17 next",
     "result": "25 Dec: row 1 page reader-verified on drafts; row 8 live correction PR #496; row 21 dropped (IDPH publishes no distressed list, Auditor General finding 2025-015).",
     "ceiling": {
-     "what": "Verification capacity per session, and publishing: drafts pages reach main only through the publish batch the owner merges",
-     "held_by": "owner"
+     "what": "Verification capacity per session. Publishing is not held by the owner: the supervising session merges the worker's checked packages on his standing word of 28 Nov, and a page whose source is ILGA text is built on a branch from main (task rule-questions-route-and-research-20261225).",
+     "held_by": "worker"
     },
     "ten_times": "Ten times means about ten pages a day: reader agents make it possible inside sessions; the owner's merge of publish batches is the limit.",
     "scale_when": "Pages from this series stand in the first ten at the first Search Console read 28 days after they go live.",
     "stop_when": "Pages that stand in the first ten for 56 days and bring no click.",
     "next_step": "Next session: pick the next row an illinois.gov page (IDPH forms and pages, ombudsman) answers in full, or, once ilga.gov is allowed on drafts, row 6 (72-hour rule, 295.1060(e)) and row 17 (negotiated risk). Row 4 (unpaid bill) is now partly answered on the row-1 page (the state version's pay-and-stay line).",
     "who": "worker",
-    "updated_utc": "2026-12-25T00:26Z",
+    "updated_utc": "2026-12-25T00:30Z",
     "changes": [
      {
       "utc": "2026-12-25T00:16Z",
@@ -1462,12 +1483,19 @@
       "keys": [
        "result"
       ]
+     },
+     {
+      "utc": "2026-12-25T00:30Z",
+      "by": "cse_014eaiScb9jN1NTRKnTTZEb8",
+      "keys": [
+       "ceiling"
+      ]
      }
     ],
     "blocked_by": "FACT: drafts' check-guides.js PRIMARY_HOSTS has no ilga.gov; main added it on 4 Nov 2026 (comment at check-guides.js line 62 on main). 39 of the 40 rows rest on 210 ILCS 9, 210 ILCS 45 or 77 Ill. Adm. Code 295, all on ilga.gov. The worker may not edit gates on drafts. Smallest step for the owner or the supervising session: add ilga.gov to drafts' PRIMARY_HOSTS as on main (the precedent is irs.gov, added on drafts on 1 Dec as on main by #104). Until then the worker builds rows that an IDPH, HFS or Department on Aging page answers."
    },
-   "updated_utc": "2026-12-25T00:26Z",
-   "updated_by": "cse_014eaiScrJYie3ruGcqUqrth",
+   "updated_utc": "2026-12-25T00:30Z",
+   "updated_by": "cse_014eaiScb9jN1NTRKnTTZEb8",
    "first_utc": "2026-12-25T00:16Z",
    "running_since_utc": "2026-12-25T00:16Z"
   }
