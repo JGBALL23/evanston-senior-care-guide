@@ -46532,9 +46532,9 @@
    "stock_ready_start": 41,
    "time_s": {
     "tasks": 2892,
-    "planning": 38
+    "planning": 95
    },
-   "mark_utc": "2026-12-25T13:24:50Z",
+   "mark_utc": "2026-12-25T13:25:47Z",
    "deliverables": [
     "review_packet:ops/reviews/does-medicare-pay-for-senior-care-pr522.md",
     "review_packet:ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md",
@@ -46561,7 +46561,11 @@
     "verification:d4289e6",
     "pr:528"
    ],
-   "productive_min": 11
+   "productive_min": 11,
+   "current": {
+    "what": "plan:partnerships",
+    "since_utc": "2026-12-25T13:25Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
@@ -58259,9 +58263,9 @@
     "open_prs": [],
     "owner_open": 18,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-24T18:28Z",
-    "last_plan_result": "24 Dec 18:4xZ: first by 28-day lane_visitors (17). No new evidence since the 17:13Z pass: no operator commit with a send, reply or post read after 17:27Z (only stock items fu-1228c01, fu-1229m01); stocked posts run to 5 Jan; nothing new to gate.",
-    "last_plan_run": "cse_014eaiSeGaZxCquxt4qJJLTD"
+    "last_planned_utc": "2026-12-25T13:25Z",
+    "last_plan_result": "Lane evidence read (channel_yield, lane owner_open 18): the operator already holds 18 open distribution items; more post texts add stock the operator cannot ship. Stock is short by 169 for 28 Dec, but in verify checks, not posts: #523 names 2 organisations, Legal Aid Chicago already asked twice (DR…",
+    "last_plan_run": "cse_014eaiScDH5y768xSb8jMbkq"
    },
    {
     "id": "partnerships",
@@ -58275,9 +58279,9 @@
     "open_prs": [],
     "owner_open": 12,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-24T18:28Z",
-    "last_plan_result": "24 Dec 18:4xZ: second by lane_visitors (11). No organisation reply recorded in ops/state.json since the 14:58Z pass; congregation batch em-1224cg01-05 (12:45Z) awaits its sends and 7-day read; nothing new to gate.",
-    "last_plan_run": "cse_014eaiSeGaZxCquxt4qJJLTD"
+    "last_planned_utc": "2026-12-25T13:25Z",
+    "last_plan_result": "Lane owner_open 12 at the operator; no map item with an ACT verdict is open (open_items empty); the organisations this session's pages name are covered by the duplicate check above. 0 added.",
+    "last_plan_run": "cse_014eaiScDH5y768xSb8jMbkq"
    }
   ],
   "outcomes": [
@@ -58738,6 +58742,8 @@
    }
   ],
   "log": [
+   "2026-12-25T13:25Z partnerships +0: Lane owner_open 12 at the operator; no map item with an ACT verdict is open (open_items empty); the organisations this session's pages name are covered by the …",
+   "2026-12-25T13:25Z distribution +0: Lane evidence read (channel_yield, lane owner_open 18): the operator already holds 18 open distribution items; more post texts add stock the operator cannot sh…",
    "2026-12-25T12:52Z build +0: Build lane: 24 unshipped review PRs (#498-#521) plus #522 and #523 from this session wait for the 14:00Z cut; the next page of the pages-by-need series stays i…",
    "2026-12-25T12:52Z search +0: Read gsc-2026-12-24-chrome.md and the 28-day read: the zero-click pages with impressions are already in review (#492, #497 titles and descriptions for 12 pages…",
    "2026-12-24T20:50Z publish +1: 24 Dec 21:0xZ: ops/reviews read against drafts and main: report-illinois-home-care-agency (drafts 348f131) carries publish-ready after corrections and Correcti…",
@@ -58775,9 +58781,7 @@
    "2026-12-23T21:44Z build +0: Uncovered queries in the 23 Dec read are statewide (advance directive form, estate POA, FIDE-SNP, BAP) and each has a live guide already; SEARCH-STATEWIDE is a…",
    "2026-12-23T21:44Z search +0: Make GSC read of 23 Dec (to 20 Dec): every local decision query (assisted living cost, memory care, dementia care, nursing homes, CCRC with Evanston) has a pag…",
    "2026-12-23T21:13Z publish +0: Checked every ops/reviews packet that says publish-ready against main's _dist/guides (fetched 23 Dec): 13 not on main; they are the owner-held line D community…",
-   "2026-12-23T21:13Z technical +0: Crawl of the live site 23 Dec 21:2xZ: sitemap 200 with 146 URLs, all 146 return 200; 19 further internal link targets (assets, PDFs) all 200; robots.txt allows…",
-   "2026-12-23T20:20Z demand +0: 23 Dec 20:2xZ: every query of 3+ impressions in the 23 Dec read checked against guide slugs on main and drafts and DEMAND.md: memory care accepting Medicaid (p…",
-   "2026-12-23T20:20Z search +0: 23 Dec 20:2xZ, new Make read 18:56Z (23 Nov-20 Dec, page rows): high-impression pages with few clicks checked against their live titles and descriptions: does-…"
+   "2026-12-23T21:13Z technical +0: Crawl of the live site 23 Dec 21:2xZ: sitemap 200 with 146 URLs, all 146 return 200; 19 further internal link targets (assets, PDFs) all 200; robots.txt allows…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
