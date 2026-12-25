@@ -172,6 +172,19 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # Ported from drafts with leave-nursing-home-go-home-medicaid-illinois (ESCG worker ACQ-1777, 25 Dec 2026).
+    "hfs_mfp_home": ('Illinois HFS \u2014 Pathways to Community Living (Money Follows the Person)',
+                     'https://hfs.illinois.gov/medicalprograms/mfp.html'),
+    "hfs_mfp_overview": ('Illinois HFS \u2014 Pathways to Community Living: Overview',
+                         'https://hfs.illinois.gov/medicalprograms/mfp/overview.html'),
+    "hfs_mfp_participants": ('Illinois HFS \u2014 Pathways to Community Living: Information for Participants',
+                             'https://hfs.illinois.gov/medicalprograms/mfp/participants.html'),
+    "hfs_mfp_coordinator": ('Illinois HFS \u2014 Pathways to Community Living: Transition Coordinator',
+                            'https://hfs.illinois.gov/medicalprograms/mfp/transition.html'),
+    "hfs_mfp_colbert": ('Illinois HFS \u2014 Colbert v Quinn',
+                        'https://hfs.illinois.gov/medicalprograms/mfp/colbert.html'),
+    "hfs_mfp_referral": ('Illinois HFS \u2014 Facility Transition Referral',
+                         'https://mfp.hfs.illinois.gov/mfpreferral.aspx'),
     # Ported from drafts with illinois-tax-on-parent-retirement-income (ESCG worker ACQ-1777, 25 Dec 2026).
     "idor_pension": ('Illinois Department of Revenue \u2014 Social Security benefits and certain retirement plans',
                      'https://tax.illinois.gov/individuals/pension.html'),
@@ -33665,6 +33678,123 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "leave-nursing-home-go-home-medicaid-illinois",
+        "reviewed": "2026-12-25",
+        "title": "Leaving an Illinois Nursing Home on Medicaid: Pathways Program",
+        "h1": "My parent is on Medicaid in an Illinois nursing home and wants to go home. Will the state help them move out?",
+        "desc": ("Illinois' Pathways to Community Living: who can use it, the 90-day rule, "
+                 "the transition coordinator, and the different route for a Cook County "
+                 "nursing home."),
+        "intent": "leave nursing home medicaid illinois go home pathways to community living money follows the person colbert",
+        "bridge": ("Whether the state will help with a move is a different question from "
+                   "what level of care your parent will need after it."),
+        "answer": ("<strong>It may: Illinois runs a program for this.</strong> HFS says "
+                   "its Pathways to Community Living program, developed under the federal "
+                   "Money Follows the Person demonstration, considers people over 60, people "
+                   "with physical disabilities, people with mental illness and people with "
+                   "developmental or intellectual disabilities who now live in a nursing "
+                   "home (or an ICF/DD), have lived there for at least 90 days, receive or "
+                   "are eligible for Medicaid, choose to move back to the community and "
+                   "can have their needs met safely there; HFS says people who meet these "
+                   "conditions may be eligible to participate. A transition coordinator "
+                   "helps find housing, makes a service plan and helps with the move. For "
+                   "someone in a nursing facility in Cook County, which includes Evanston, "
+                   "HFS&rsquo;s referral page says not to use its online form but to make "
+                   "the referral to the Comprehensive Program Hotline instead; staff working "
+                   "with the Comprehensive Program (the Colbert and Williams consent "
+                   "decrees) then make contact."),
+        "sources": srcs("hfs_mfp_home", "hfs_mfp_overview", "hfs_mfp_participants",
+                        "hfs_mfp_coordinator", "hfs_mfp_colbert", "hfs_mfp_referral"),
+        "body": [
+            ("Who can use Pathways to Community Living", [
+                "<p>HFS says the program &ldquo;provides individuals choices about where "
+                "they can live, as well as assistance with community supports and "
+                "services.&rdquo; Its participants page says Pathways is available to "
+                "individuals who are over age 60, individuals with physical disabilities, "
+                "persons with mental illness, and individuals with developmental or "
+                "intellectual disabilities, and that &ldquo;The individual must also "
+                "currently reside in a long term care facility (nursing home) or "
+                "Intermediate Care Facility for Persons with Developmental Disabilities "
+                "(ICF/DD).&rdquo;</p>",
+                "<p>To be considered, the page says an individual must have resided in "
+                "the facility for at least 90 days, be currently receiving or be eligible "
+                "for Medicaid, be interested in moving back to the community and choose "
+                "to do so, and be able to have their needs met appropriately and safely "
+                "in the community. It adds: &ldquo;Individuals who meet these "
+                "requirements may be eligible to participate.&rdquo; So meeting the list "
+                "is a start, not a promise.</p>",
+            ]),
+            ("What the transition coordinator does", [
+                "<p>HFS says: &ldquo;A trained transition coordinator can help you "
+                "determine if you are eligible and if a community move is right for "
+                "you.&rdquo; For a participant, the coordinator gives one-on-one support "
+                "before the move and for one year after it, and works with the person to "
+                "find qualified community housing, to create an individualized service "
+                "plan based on their needs, and to assist with the move.</p>",
+                "<p>The coordinators are affiliated with agencies contracted to the state "
+                "of Illinois, and HFS says they assess each person&rsquo;s ability to live "
+                "safely in the community with available supports and services. The "
+                "University of Illinois at Chicago College of Nursing trains them and "
+                "reviews cases before and after a move.</p>",
+            ]),
+            ("A parent in a Cook County nursing home: the Colbert evaluation", [
+                "<p>If your parent&rsquo;s nursing home is in Cook County (Evanston&rsquo;s nursing homes are), the route is different from the rest of the state. HFS says the "
+                "lawsuit Colbert versus Quinn was filed &ldquo;On behalf of a class of "
+                "Illinois residents with disabilities living in nursing facilities in Cook "
+                "County, Illinois&rdquo;, and settled on December 20, 2012, when a "
+                "consent decree was issued. HFS is the lead agency for carrying it out. "
+                "Its page says: &ldquo;To submit a referral for an evaluation of Cook "
+                "County Nursing Home residents under the Colbert Consent Decree please "
+                "visit the MFP Referral Web page.&rdquo;</p>",
+                "<p>That referral page, in turn, says under &ldquo;In Cook County:&rdquo;: "
+                "&ldquo;If this referral is for someone currently living in a nursing "
+                "facility in Cook County, do not complete the referral form below. "
+                "Instead, please click on the following link and make the referral to "
+                "the Comprehensive Program Hotline&rdquo;. It says that once the referral "
+                "is made, staff working with the Comprehensive Program (Colbert and "
+                "Williams Consent Decrees) will be in contact. The Colbert page does not "
+                "say on its own who in the class qualifies for a move; it points to a "
+                "fact sheet and other documents (PDF files) for that.</p>",
+            ]),
+            ("How to start, and what to ask first", [
+                "<p><strong>A parent in a Cook County nursing facility</strong> (Evanston, "
+                "Skokie and the rest of the county): start from HFS&rsquo;s Facility "
+                "Transition Referral page and follow its link to the Comprehensive "
+                "Program Hotline, as that page says; do not fill in its online form. "
+                "<strong>A parent in a nursing facility outside Cook County</strong>: "
+                "the same page&rsquo;s online form is the first step, and it says someone "
+                "from one of the agencies that work with people returning to the "
+                "community will contact you to discuss Medicaid eligibility and the "
+                "assessment process. &ldquo;This referral form is only a first "
+                "step.&rdquo;</p>",
+                "<p>The participants page also links an email address for the program, "
+                "HFS.MFP@illinois.gov, and points to the Additional Information page for "
+                "HFS&rsquo;s brochures and FAQs.</p>",
+                "<p>Some of HFS&rsquo;s Pathways pages have not been brought up to date: "
+                "the main page gives a count &ldquo;As of January 7, 2015&rdquo;, and the "
+                "overview says the federal demonstration was extended &ldquo;until "
+                "September 2016&rdquo;. The referral page itself is in use, so when you "
+                "make the referral, ask what services and housing are available where "
+                "your parent would live.</p>",
+                "<p>This guide reports what HFS publishes about the program. It does not "
+                "say whether your parent will qualify, and it is not legal advice.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>If a move is coming because a nursing home wants your parent to "
+                "leave rather than because your parent wants to go, see "
+                '<a href="/guides/illinois-nursing-home-resident-rights/">what rights a '
+                "parent keeps in an Illinois nursing home</a>. For help at "
+                "home paid by the state, see "
+                '<a href="/guides/illinois-community-care-program/">the Illinois Community '
+                "Care Program</a>.</p>",
+                "<p>Before a move home, the free "
+                '<a href="/">six-question assessment</a> on this site can help you think '
+                "through what level of care fits your parent now. It asks for no name, no "
+                "email and no phone number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -34045,6 +34175,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # leave-nursing-home-go-home-medicaid-illinois (ported 25 Dec 2026, ESCG worker ACQ-1777).
+    "leave-nursing-home-go-home-medicaid-illinois": [
+        "illinois-community-care-program",
+        "nursing-home-discharge-next-place-illinois",
+        "illinois-medicaid-long-term-care"],
     # illinois-tax-on-parent-retirement-income (ported 25 Dec 2026, ESCG worker ACQ-1777).
     "illinois-tax-on-parent-retirement-income": [
         "assisted-living-tax-deduction-parent",
@@ -34076,10 +34211,11 @@ RELATED = {
     # 25 Dec 2026 (ESCG worker ACQ-1769): the discharge hearing timetable page is
     # this page's reader's next question; it replaces the nursing home rights
     # guide here (5 inbound, 5 after this change).
+    # 25 Dec 2026 (ESCG worker ACQ-1777): leave-nursing-home-go-home-medicaid-illinois replaces illinois-nursing-home-bed-hold-hospitalization here.
     "nursing-home-discharge-next-place-illinois": [
         "illinois-nursing-home-discharge-hearing-timeline",
         "illinois-long-term-care-ombudsman",
-        "illinois-nursing-home-bed-hold-hospitalization"],
+        "leave-nursing-home-go-home-medicaid-illinois"],
     # 25 Dec 2026 (ESCG worker ACQ-1660): appealing a Medicaid denial; named from
     # the Medicaid-pending guide (was the long-term care guide, 6 inbound) and the
     # renewal guide (was the Supportive Living guide, 6 inbound).
@@ -34334,10 +34470,11 @@ RELATED = {
         "adult-day-care-medicare-illinois-va"],
     # 19 Dec 2026 (ESCG worker ACQ-1402): the 1 January 2027 changes page
     # replaces illinois-medicaid-estate-recovery here (it keeps 3 inbound).
+    # 25 Dec 2026 (ESCG worker ACQ-1777): leave-nursing-home-go-home-medicaid-illinois replaces illinois-medicaid-pending-nursing-home here.
     "illinois-medicaid-long-term-care": [
         "new-year-changes-older-parents-illinois",
         "illinois-medicaid-redetermination-renewal",
-        "illinois-medicaid-pending-nursing-home"],
+        "leave-nursing-home-go-home-medicaid-illinois"],
     # 13 Dec 2026 (ESCG worker ACQ-939): the LGBTQ parent guide replaces
     # illinois-elder-abuse-reporting here (it keeps five other inbound links).
     # 24 Dec 2026 (ESCG worker ACQ-1624): names the home care agency
@@ -36409,6 +36546,11 @@ CARDS = {
         "Does Illinois tax a parent's retirement income?",
         "What a retiree subtracts on Form IL-1040, what cannot be subtracted, "
         "and federal tax on Social Security for 2026."),
+    "leave-nursing-home-go-home-medicaid-illinois": (
+        "Paying with Medicaid",
+        "On Medicaid in a nursing home and wants to go home?",
+        "Pathways to Community Living: who can use it, the 90-day rule, the "
+        "transition coordinator and the Cook County Colbert evaluation."),
 }
 
 
