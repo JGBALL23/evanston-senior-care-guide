@@ -18320,8 +18320,12 @@ GUIDES = [
                 "keep its conditions or IDPH finds residents are not protected by it. "
                 "The rule on what an establishment must make available to residents "
                 "says it &ldquo;shall make available for review any waiver or "
-                "variance currently in effect.&rdquo; Before a move, ask to read it, and "
-                "ask which rule it covers.</p>",
+                "variance currently in effect.&rdquo; The same rule says it shall make "
+                "available for review &ldquo;the results of the most recent Department "
+                "survey and any statement of correction currently in effect.&rdquo; That "
+                "rule speaks of residents; it does not say whether an establishment must "
+                "show a waiver to a family before a move. Before a move, ask to read it "
+                "anyway, and ask which rule it covers.</p>",
             ]),
             ("How to read each record yourself", [
                 "<p>Open IDPH&rsquo;s "
