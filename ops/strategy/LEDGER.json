@@ -1433,7 +1433,7 @@
    "approach": "Pages that answer an Illinois family's own question about a parent's place or care from the rule itself, nearest to a decision first",
    "status": "running",
    "hypothesis": "Pages answering an Illinois family's question from the statute or rule stand in the first ten and bring clicks (14 of 16 clicks in the week to 22 Dec came from such pages at places 5 to 10).",
-   "tried": "25 Dec 2026 (ACQ-1649, cse_014eaiScrJYie3ruGcqUqrth): build order of 40 questions (ops/research/build-order-2026-12-24.md); page 1 of the first six built on drafts (illinois-nursing-home-discharge-hearing-timeline, 9c8a550, corrected 79bbb6f); row 8 became a correction to a live page (PR #496).",
+   "tried": "25 Dec 2026 (ACQ-1649, cse_014eaiScrJYie3ruGcqUqrth): build order of 40 questions (ops/research/build-order-2026-12-24.md); page 1 of the first six built on drafts (illinois-nursing-home-discharge-hearing-timeline, 9c8a550, corrected 79bbb6f); row 8 became a correction to a live page (PR #496). 25 Dec 2026 (cse_014eaiScb9jN1NTRKnTTZEb8): by the main-branch route, rows 4 (#499), 6 (#498), 17 (#500), 3 (#501), merged items 2 (#502) and the Medicaid payer page (#503), each reader-verified; three more in reader checks (3-422 hearing after a move, the six-month home allowance, the age rule). Readers reopened 4 of 9 first drafts for scope: the scope check is the step that holds quality.",
    "result": "Not live yet.",
    "why": "ops/research/gsc-2026-12-24-chrome.md; ops/cloud.json search_console_pages (23 Dec): 36 pages, 921 impressions, 12 clicks, weighted position 15.6.",
    "unknown": "Whether new pages on a young domain reach the first ten for questions with no impressions on file (most of the 40 rows have none).",
@@ -1441,8 +1441,8 @@
    "sources": "ops/research/build-order-2026-12-24.md",
    "volume": {
     "attempt": "One reader-verified page answering one row of the build order",
-    "now": "1 page on drafts (row 1); rows 4, 6, 10, 17 next",
-    "result": "25 Dec: row 1 page reader-verified on drafts; row 8 live correction PR #496; row 21 dropped (IDPH publishes no distressed list, Auditor General finding 2025-015).",
+    "now": "1 page on drafts (row 1), 1 live correction (#496), 6 review PRs (#498 to #503) and 3 in reader checks, 25 Dec",
+    "result": "25 Dec: 9 reader-verified or in-check answers to rows of the merged build order in one session; none live yet. Q6 (private sitter), row 14 (days away) and M4 (the $60 allowance) were found already answered by live pages and dropped from the order.",
     "ceiling": {
      "what": "Verification capacity per session. Publishing is not held by the owner: the supervising session merges the worker's checked packages on his standing word of 28 Nov, and a page whose source is ILGA text is built on a branch from main (task rule-questions-route-and-research-20261225).",
      "held_by": "worker"
@@ -1450,9 +1450,9 @@
     "ten_times": "Ten times means about ten pages a day: reader agents make it possible inside sessions; the owner's merge of publish batches is the limit.",
     "scale_when": "Pages from this series stand in the first ten at the first Search Console read 28 days after they go live.",
     "stop_when": "Pages that stand in the first ten for 56 days and bring no click.",
-    "next_step": "Next session: pick the next row an illinois.gov page (IDPH forms and pages, ombudsman) answers in full, or, once ilga.gov is allowed on drafts, row 6 (72-hour rule, 295.1060(e)) and row 17 (negotiated risk). Row 4 (unpaid bill) is now partly answered on the row-1 page (the state version's pay-and-stay line).",
+    "next_step": "After the owner's or supervisor's merge of #496 and #499: row 10 (needs iac_295_2010 from #496) and rows 7 and 9 (resident-rights page, held by #499). Meanwhile Q13 (assisted living or Supportive Living), M8 (Medicaid denial appeal) and M11 (hospice in a Medicaid nursing home) as new pages or additions, and ACQ-1659 parts (2) and (3), the Medicare page split.",
     "who": "worker",
-    "updated_utc": "2026-12-25T00:30Z",
+    "updated_utc": "2026-12-25T01:11Z",
     "changes": [
      {
       "utc": "2026-12-25T00:16Z",
@@ -1490,11 +1490,27 @@
       "keys": [
        "ceiling"
       ]
+     },
+     {
+      "utc": "2026-12-25T01:11Z",
+      "by": "cse_014eaiScb9jN1NTRKnTTZEb8",
+      "keys": [
+       "next_step",
+       "now",
+       "result"
+      ]
+     },
+     {
+      "utc": "2026-12-25T01:11Z",
+      "by": "cse_014eaiScb9jN1NTRKnTTZEb8",
+      "keys": [
+       "result"
+      ]
      }
     ],
     "blocked_by": "FACT: drafts' check-guides.js PRIMARY_HOSTS has no ilga.gov; main added it on 4 Nov 2026 (comment at check-guides.js line 62 on main). 39 of the 40 rows rest on 210 ILCS 9, 210 ILCS 45 or 77 Ill. Adm. Code 295, all on ilga.gov. The worker may not edit gates on drafts. Smallest step for the owner or the supervising session: add ilga.gov to drafts' PRIMARY_HOSTS as on main (the precedent is irs.gov, added on drafts on 1 Dec as on main by #104). Until then the worker builds rows that an IDPH, HFS or Department on Aging page answers."
    },
-   "updated_utc": "2026-12-25T00:30Z",
+   "updated_utc": "2026-12-25T01:11Z",
    "updated_by": "cse_014eaiScb9jN1NTRKnTTZEb8",
    "first_utc": "2026-12-25T00:16Z",
    "running_since_utc": "2026-12-25T00:16Z"
