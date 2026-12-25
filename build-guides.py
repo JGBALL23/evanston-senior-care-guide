@@ -2613,9 +2613,10 @@ GUIDES = [
                 "pays for long-term care, and what spend-down means</a>; and, for what "
                 "the state can claim after a parent dies, "
                 '<a href="/guides/illinois-medicaid-estate-recovery/">Illinois Medicaid '
-                "estate recovery: what HFS can claim, and from whom</a>. For a parent "
-                "with a spouse at home, HFS points to its HFS 3191 brochure, "
-                "&ldquo;Nursing Home Services &amp; Information for Couples&rdquo;</li>"
+                "estate recovery: what HFS can claim, and from whom</a>. HFS&rsquo;s Long "
+                "Term Care page says to read its HFS 3191 brochure, &ldquo;Nursing Home "
+                "Services &amp; Information for Couples&rdquo;, which it says explains in "
+                "detail the steps you must take to determine eligibility.</li>"
                 "<li><strong>VA care</strong>, for a parent who is a veteran: "
                 '<a href="/guides/va-nursing-home-and-respite-care/">Can the VA provide '
                 "nursing home care, or give a family caregiver a break?</a></li></ul>",
@@ -2634,7 +2635,10 @@ GUIDES = [
                 "costs.&rdquo; A parent in a Medicare Advantage Plan &ldquo;may be charged "
                 "copayments during the first 20 days&rdquo;, and Medicare.gov says these "
                 "plans &ldquo;may also waive the 3-day minimum inpatient hospital "
-                "stay&rdquo;; check with the plan. Without a 3-day inpatient stay, "
+                "stay&rdquo;; check with the plan. In Original Medicare, Medicare.gov says "
+                "the 3-day stay may not be needed if your parent&rsquo;s doctor takes part "
+                "in an Accountable Care Organization approved for a &ldquo;Skilled Nursing "
+                "Facility 3-Day Rule Waiver.&rdquo; Without a 3-day inpatient stay, "
                 "Medicare.gov says to ask whether care can be given in another setting, "
                 "such as home health care, or whether another program, such as Medicaid "
                 "or veterans&rsquo; benefits, can cover the skilled nursing stay. The conditions, the 2026 and 2027 costs, what to do if coverage is "
@@ -31223,8 +31227,8 @@ GUIDES = [
             ("Seven conditions for Medicare to cover a skilled nursing stay", [
                 "<p>Medicare requires every one of these for a skilled nursing stay to "
                 "be covered. One missing condition is enough for Original Medicare to pay "
-                "none of the stay. The exceptions and other payers below are the only "
-                "ways around that:</p>",
+                "none of the stay; the exceptions and other programs described after "
+                "this list may still help. The conditions are:</p>",
                 "<ul class=\"res__list\">"
                 "<li><strong>Part A, with days left in the benefit period</strong> to use</li>"
                 "<li>A <strong>qualifying inpatient hospital stay</strong> — at least "
@@ -31269,7 +31273,10 @@ GUIDES = [
                 "13 February 2025, whose status was changed to outpatient, Medicare.gov "
                 "says: &ldquo;Retrospective patient status appeal requests received after "
                 "January 2, 2026, will be denied unless you or your representative "
-                "establishes good cause for filing late.&rdquo;</p>",
+                "establishes good cause for filing late.&rdquo; It also says: &ldquo;If you "
+                "or a family member paid out-of-pocket for skilled nursing facility (SNF) "
+                "services because you didn't have a qualifying inpatient hospital stay, "
+                "you may also be eligible to file an appeal for those services.&rdquo;</p>",
                 "<p>Two exceptions exist. A doctor in an Accountable Care Organization "
                 "with a Skilled Nursing Facility 3-Day Rule Waiver may not need the three "
                 "days, and Medicare Advantage plans may waive it too. Medicare.gov's "
@@ -31347,9 +31354,9 @@ GUIDES = [
                 "of Medicare Non-Coverage&rdquo; at least 2 days before covered services "
                 "end, and that a fast appeal is asked for by following that notice "
                 "&ldquo;no later than noon the day before the termination date listed on "
-                "the notice.&rdquo; In a Medicare Advantage plan, it says, different rules "
-                "apply, and a plan member who misses the deadline for a fast appeal "
-                "&ldquo;can request a fast reconsideration from your plan, but services "
+                "the notice.&rdquo; For a parent in a Medicare Advantage or other Medicare "
+                "health plan, Medicare.gov says that one who misses the deadline for a "
+                "fast appeal from the BFCC-QIO &ldquo;can request a fast reconsideration from your plan, but services "
                 "will only be covered if there's a decision issued in your favor.&rdquo; "
                 '<a href="/guides/medicare-fast-appeal-hospital-rehab-discharge/">The '
                 "guide to fast appeals</a> walks through both.</p>",
