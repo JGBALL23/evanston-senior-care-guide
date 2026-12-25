@@ -495,22 +495,6 @@
    "blocked": "22 Dec 20:5xZ (cse_014eaiSbdqfcnxitTR3vQ16g): a re-cut cannot ship #427 by itself. Two things hold it: (1) ACQ-1448: the IDPH hotline appears inside a word-for-word quotation as 800-252-4343 while the printable prints 1-800-252-4343, and tools/test_who_to_call_pdf.py compares strings, so the gate fails on any cut; the fix is a one-line test change (compare digits, no leading 1), a gate decision for the supervising session. (2) Since #460, check-guides.js derives the footnote-exception list from figures_except, so a re-cut must give the three who-to-call entries figures_except rather than retype the list (mechanical, no sentence changes). Reopens when the supervising session decides the test line; then re-cut from main word for word, independent reader, quotation checker."
   },
   {
-   "id": "ACQ-1630",
-   "task": "PAGES BY NEED THAT NAME LOCAL SERVICES: WHICH ONES FAMILIES LOOK FOR, BUILT IN THAT ORDER. The check of one line is held by supply (ops/research/named-organisations-2026-12-24.md: eight organisations left on 147 pages). The supply is pages a family needs that name local services, and the owner's list of 24 Dec names where to look: hospitals and rehabilitation centres (its own task today), government agencies, townships and municipalities, libraries, religious organisations, senior centres, caregiver organisations, healthcare professionals, nonprofits, community organisations. Candidates, none decided: senior centres near Evanston and what each offers and costs; where to borrow a wheelchair, walker or shower chair (loan closets at townships, congregations and service clubs); memory cafes and dementia programmes by host; congregations' care programmes open to non-members (parish nurses, friendly visitors, rides); free tax help and benefits enrolment at libraries and senior centres (January to April); geriatric and memory clinics and how a first appointment is made; the Social Security and other public offices a family in Evanston deals with. (1) Rank them by evidence that families look: Search Console queries and impressions, the questions read in the Facebook groups, the replies of organisations (what the families they help ask), the questions under the guide's posts. Say which have no evidence. (2) Build the first two under the routine with its reader, each line read on the organisation's own page that day, nothing ranked or recommended, no senior living community named (those pages are the owner's). (3) For every organisation a page newly names: its check, dated for after the page is live. A page is built because a family needs it; it is never built to have someone to write to, and where the evidence says nobody looks, it is not built.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "supervisor",
-   "key": "verify-supply-pages-by-need-20261224",
-   "priority": 2,
-   "evidence": "python3 -I ops/research/named_orgs.py, 24 Dec 2026: 8 named and never asked. Controller record of 24 Dec 21:33Z: a session closed 'no-worthwhile-work' after finding 0 genuine checks, while the helper counts the operator's stock as short. python3 -I ops/operator/verify_funnel.py: checks 46 in 100, offers 4, open questions 6; the question about a congregation's own page 8 in 100.",
-   "expected_tour_acquisition_value": "Each page serves a family at a need the site does not answer yet, and each organisation it names is a conversation in the shape that is answered; ten such pages are the 'about four hundred lines' the ledger's ten-times note asks for, built for readers.",
-   "executor": "worker (research, then pull requests under the routine)",
-   "done_when": "ops/research holds the ranked list with its evidence and the pages not worth building; the first two pages are in reader-verified pull requests with their checks dated; the ledger entry EMAIL-VERIFY-LINE names the next page and what would stop the series (pages that bring neither readers nor answers).",
-   "status": "ready",
-   "found_utc": "2026-12-24T21:54Z",
-   "progress": "24 Dec 2026 (cse_014eaiSf3scpLm3ecZUYqzhj): part (1) done: ops/research/pages-by-need-ranked-2026-12-24.md (1. in-person Benefit Access help near Evanston; 2. nursing-home Medicaid application help in Cook County; 3. caregiver gatherings; 4. memory clinics; five candidates without evidence). Part (2) not started: first read for page 1 found the City of Evanston's Benefit Access page carries stale lines (2020/2021 income rules; 'Applications are available at the front desk' beside 'Paper applications are not available'): read it with care, and the Skokie, Niles and Lake Forest offices are already named on their town pages. | 24 Dec 2026 (cse_014eaiSbcPcXfd4J8zpr9eVe): page 1 built as an addition to the live Benefit Access guide instead of a new page (a separate page would be a near-duplicate of the guide that already holds the impressions): PR #494, the Skokie Human Services, Niles Senior Center and Maine Township lines, each read on its own page that day, reader-verified (ACQ-1647), in package #495. New organisations named: Maine Township (Skokie and Niles were already on their town pages); its check is due after #495 is live. Page 2 (nursing-home Medicaid application help in Cook County) not started. | 25 Dec 2026 (cse_014eaiSakfuHKZFisxb8Zw6S): page 2 (free and paid help with a nursing home Medicaid application in Cook County) not started. FACT: main's citation gate (check-guides.js PRIMARY_HOSTS, 38 hosts read today) has no host for the organisations a family would be sent to (AgeOptions, Legal Aid Chicago, CARPLS); only illinois.gov pages (the DHS FCRC caseworker, which the Medicaid pending guide already names) can be cited. Next: a page that names only what illinois.gov pages say, or a review PR against main that adds one host with the evidence (as dhs.state.il.us was added on 16 Dec, ACQ-1164). The worker judges which is worth it."
-  },
-  {
    "id": "ACQ-1641",
    "task": "Rereview skokie-who-to-call: 8 Niles Township quotations could not be read on 24 Dec (nilestownshipgov.com serves a bot check to automated readers); read them in a browser or remove what cannot be verified",
    "workstream": "build",
@@ -608,21 +592,6 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-25T12:54Z"
-  },
-  {
-   "id": "ACQ-1726",
-   "task": "Verify the corrections to illinois-medicaid-long-term-care (PR #523, commit 4534dca)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-medicaid-long-term-care:4534dca",
-   "priority": 1,
-   "evidence": "commit 4534dca on claude/medicaid-ltc-help-cook-20261225",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-25T12:56Z"
   }
  ],
  "completed": [
@@ -45035,6 +45004,56 @@
    },
    "done_utc": "2026-12-25T12:56Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1726",
+   "task": "Verify the corrections to illinois-medicaid-long-term-care (PR #523, commit 4534dca)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-long-term-care:4534dca",
+   "priority": 1,
+   "evidence": "commit 4534dca on claude/medicaid-ltc-help-cook-20261225",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T12:56Z",
+   "result": "Independent reader (agent in this session) checked commit 4534dca (PR #523): every changed sentence holds against its source read today; 6 quotations found; 9 claims scope-checked; 0 scope defects; 0 corrections. 'Corrections verified'. The 4 older ABE quotations stay NOT FOUND because abe.illinois.gov is offline; re-run when it is back.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "ops/reviews/live/illinois-medicaid-long-term-care.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-medicaid-long-term-care.md"
+   },
+   "done_utc": "2026-12-25T12:58Z"
+  },
+  {
+   "id": "ACQ-1630",
+   "task": "PAGES BY NEED THAT NAME LOCAL SERVICES: WHICH ONES FAMILIES LOOK FOR, BUILT IN THAT ORDER. The check of one line is held by supply (ops/research/named-organisations-2026-12-24.md: eight organisations left on 147 pages). The supply is pages a family needs that name local services, and the owner's list of 24 Dec names where to look: hospitals and rehabilitation centres (its own task today), government agencies, townships and municipalities, libraries, religious organisations, senior centres, caregiver organisations, healthcare professionals, nonprofits, community organisations. Candidates, none decided: senior centres near Evanston and what each offers and costs; where to borrow a wheelchair, walker or shower chair (loan closets at townships, congregations and service clubs); memory cafes and dementia programmes by host; congregations' care programmes open to non-members (parish nurses, friendly visitors, rides); free tax help and benefits enrolment at libraries and senior centres (January to April); geriatric and memory clinics and how a first appointment is made; the Social Security and other public offices a family in Evanston deals with. (1) Rank them by evidence that families look: Search Console queries and impressions, the questions read in the Facebook groups, the replies of organisations (what the families they help ask), the questions under the guide's posts. Say which have no evidence. (2) Build the first two under the routine with its reader, each line read on the organisation's own page that day, nothing ranked or recommended, no senior living community named (those pages are the owner's). (3) For every organisation a page newly names: its check, dated for after the page is live. A page is built because a family needs it; it is never built to have someone to write to, and where the evidence says nobody looks, it is not built.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "supervisor",
+   "key": "verify-supply-pages-by-need-20261224",
+   "priority": 2,
+   "evidence": "python3 -I ops/research/named_orgs.py, 24 Dec 2026: 8 named and never asked. Controller record of 24 Dec 21:33Z: a session closed 'no-worthwhile-work' after finding 0 genuine checks, while the helper counts the operator's stock as short. python3 -I ops/operator/verify_funnel.py: checks 46 in 100, offers 4, open questions 6; the question about a congregation's own page 8 in 100.",
+   "expected_tour_acquisition_value": "Each page serves a family at a need the site does not answer yet, and each organisation it names is a conversation in the shape that is answered; ten such pages are the 'about four hundred lines' the ledger's ten-times note asks for, built for readers.",
+   "executor": "worker (research, then pull requests under the routine)",
+   "done_when": "ops/research holds the ranked list with its evidence and the pages not worth building; the first two pages are in reader-verified pull requests with their checks dated; the ledger entry EMAIL-VERIFY-LINE names the next page and what would stop the series (pages that bring neither readers nor answers).",
+   "status": "done",
+   "found_utc": "2026-12-24T21:54Z",
+   "progress": "24 Dec 2026 (cse_014eaiSf3scpLm3ecZUYqzhj): part (1) done: ops/research/pages-by-need-ranked-2026-12-24.md (1. in-person Benefit Access help near Evanston; 2. nursing-home Medicaid application help in Cook County; 3. caregiver gatherings; 4. memory clinics; five candidates without evidence). Part (2) not started: first read for page 1 found the City of Evanston's Benefit Access page carries stale lines (2020/2021 income rules; 'Applications are available at the front desk' beside 'Paper applications are not available'): read it with care, and the Skokie, Niles and Lake Forest offices are already named on their town pages. | 24 Dec 2026 (cse_014eaiSbcPcXfd4J8zpr9eVe): page 1 built as an addition to the live Benefit Access guide instead of a new page (a separate page would be a near-duplicate of the guide that already holds the impressions): PR #494, the Skokie Human Services, Niles Senior Center and Maine Township lines, each read on its own page that day, reader-verified (ACQ-1647), in package #495. New organisations named: Maine Township (Skokie and Niles were already on their town pages); its check is due after #495 is live. Page 2 (nursing-home Medicaid application help in Cook County) not started. | 25 Dec 2026 (cse_014eaiSakfuHKZFisxb8Zw6S): page 2 (free and paid help with a nursing home Medicaid application in Cook County) not started. FACT: main's citation gate (check-guides.js PRIMARY_HOSTS, 38 hosts read today) has no host for the organisations a family would be sent to (AgeOptions, Legal Aid Chicago, CARPLS); only illinois.gov pages (the DHS FCRC caseworker, which the Medicaid pending guide already names) can be cited. Next: a page that names only what illinois.gov pages say, or a review PR against main that adds one host with the evidence (as dhs.state.il.us was added on 16 Dec, ACQ-1164). The worker judges which is worth it.",
+   "result": "Series of pages by need that name local services: (1) ranked list in ops/research/pages-by-need-ranked-2026-12-24.md (earlier session). (2) Page 1 is PR #494 (Benefit Access help offices, reader verified, earlier session). Page 2 is PR #523 (this session): who helps with a nursing home Medicaid application in Cook County, added to the live Medicaid long-term care guide rather than built as a near-duplicate page. It names Legal Aid Chicago and the ISBA Illinois Lawyer Finder referral line, each line read on its own page on 25 Dec, reviewed, corrected (3 fixes, 2 additions) and verified ('Corrections verified', 4534dca). AgeOptions and CARPLS could not be read (bot walls), so they are not named. (3) Organisations newly named: Legal Aid Chicago and the ISBA; their checks are due after #523 is live. Ledger EMAIL-VERIFY-LINE names the next page (caregiver gatherings, held: cje.net answers 406) and the stop rule (two pages live 28 days with neither clicks nor answers).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "523"
+   },
+   "lesson": "A page that names a paid service is scoped to the exact channel the price belongs to (the $25 is the phone referral's first half-hour, not the whole directory).",
+   "done_utc": "2026-12-25T12:58Z"
   }
  ],
  "blocked": [],
@@ -45045,7 +45064,7 @@
   "picked": "ACQ-1711 done; ACQ-1712 done; ACQ-1713 done; ACQ-1714 done (reopened, corrected); ACQ-1715 done; ACQ-1716 done (reopened, corrected); ACQ-1717 done (corrected); ACQ-1718 done; ACQ-1719 done; ACQ-1649 done; ACQ-1660 done; ACQ-1659 ready (progress noted)",
   "why": "Worked: #495 confirmed live; ten flagged quotations stand at their sources; 3 Illinois rule answers as reader-verified PRs #519-#521; stopped: context-full; resume: package cut 14:00Z"
  },
- "last_verified_action": "ACQ-1725 done 2026-12-25T12:56Z: Applied in one commit (4534dca, PR #523) the reader's 3 corrections (Legal Aid Chicago's LSC categories; the ISBA $25 rate scoped to the phone referral line's …",
+ "last_verified_action": "ACQ-1630 done 2026-12-25T12:58Z: Series of pages by need that name local services: (1) ranked list in ops/research/pages-by-need-ranked-2026-12-24.md (earlier session). (2) Page 1 is PR #494 (…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -46133,25 +46152,27 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScDH5y768xSb8jMbkq",
-   "utc": "2026-12-25T12:57Z",
+   "utc": "2026-12-25T12:58Z",
    "since_utc": "2026-12-25T12:36Z",
    "stock_ready_start": 41,
    "time_s": {
-    "tasks": 1171,
+    "tasks": 1314,
     "planning": 38
    },
-   "mark_utc": "2026-12-25T12:56:09Z",
+   "mark_utc": "2026-12-25T12:58:32Z",
    "deliverables": [
     "review_packet:ops/reviews/does-medicare-pay-for-senior-care-pr522.md",
     "review_packet:ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md",
     "correction:78ea592",
     "verification:ops/reviews/live/illinois-medicaid-long-term-care.md",
-    "correction:4534dca"
+    "correction:4534dca",
+    "verification:ops/reviews/live/illinois-medicaid-long-term-care.md",
+    "pr:523"
    ],
    "productive_min": 3,
    "current": {
-    "what": "ACQ-1726",
-    "since_utc": "2026-12-25T12:56Z"
+    "what": "play:ILLINOIS-RULE-QUESTIONS",
+    "since_utc": "2026-12-25T12:57Z"
    }
   },
   "monitor": {
