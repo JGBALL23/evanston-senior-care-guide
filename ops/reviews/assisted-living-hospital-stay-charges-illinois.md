@@ -90,3 +90,43 @@ Quotations checked: 17. Claims scope-checked: 35. Scope defects: 5. Corrections 
 Verdict: publish-ready after corrections (all 17 quotations are FOUND and every link resolves, but there are five open scope defects. Two pieces of Supportive Living advice are not limited to Medicaid residents or to the State fiscal year. Two pieces of licensed assisted living advice, on the 30-day notice and charges for more help, are not limited to licensed establishments. Corrections 1-5 close them.)
 Reader: agent in cse_014eaiSakfuHKZFisxb8Zw6S
 Corrections applied: claude/assisted-living-hospital-stay-charges-20261225 9892be3, 2026-12-25, cse_014eaiSakfuHKZFisxb8Zw6S (corrections 1 to 5; recommended additions not applied)
+
+## Reader check 2026-12-25
+
+Checked commit 9892be3 on claude/assisted-living-hospital-stay-charges-20261225 in a fresh clone at /tmp/reader-assisted-living-hospital-stay-charges-illinois. I changed no repository file. Checker result: 19 quotations, 19 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 5 cited pages, 0 unreadable. I read the whole output. I fetched 89 IAC 146.225, 146.240, 146.255, 77 IAC 295.2030 and 210 ILCS 9/80 myself today, and all returned HTTP 200. The commit adds no links. Every internal link on the page resolves on origin/main.
+
+- **Meta, og and JSON-LD description**: "In Supportive Living, Medicaid pays up to 30 days per fiscal year."
+  - Source: 89 IAC 146.225 "Reimbursement for Medicaid Residents" (f): "up to 30 days per State fiscal year during a Medicaid resident's temporary absence".
+  - Still wrong. The year is not named. "per fiscal year" drops "State", so a reader cannot tell whose fiscal year it is (the facility's, or Illinois's, which runs 1 July to 30 June). Correction 3 asked for "per State fiscal year". Fix: "In Supportive Living, Medicaid pays up to 30 days per State fiscal year of a Medicaid resident's absence."
+- **Short answer**: "In a licensed assisted living, the contract decides; for a Medicaid resident in Supportive Living, a 30-day rule applies."
+  - Source: 146.225 "Reimbursement for Medicaid Residents" (f), quoted above.
+  - Same scope.
+- **Section "If the care your parent needs changes after the hospital", first sentence**: "In a licensed assisted living or shared housing establishment, the contract must also state "The establishment's responsibility to provide at least 30 days written notice before the effective date of any change in a fee or charge.""
+  - Source: 77 IAC 295.2030 "Establishment Contracts" (b)(4), in the Assisted Living and Shared Housing Establishment Code.
+  - Same scope. The next two sentences of the paragraph, on (b)(4)'s exception and the service plan, now sit inside that licensed-establishment scope.
+- **New paragraph, first sentence**: "That 30-day rule is in Part 295 and covers licensed assisted living and shared housing."
+  - Source: Part 295, "Assisted Living and Shared Housing Establishment Code".
+  - Same scope. Optional clarity fix: write "That 30-day notice rule", because the short answer also calls the Supportive Living absence rule "a 30-day rule".
+- **New paragraph, second sentence**: "For a Medicaid resident of a Supportive Living facility, HFS's rule says the payment rate the facility receives from the Department for services "shall constitute the full and complete charge for services rendered", and "Additional payment, other than patient credits authorized by the Department, may not be accepted.""
+  - Source: 146.225 "Reimbursement for Medicaid Residents" (b): "The payment rate received by the SLP from the Department for services provided in accordance with Section 146.230 shall constitute the full and complete charge for services rendered. Additional payment, other than patient credits authorized by the Department, may not be accepted."
+  - Both quotations are FOUND, and the Medicaid scope matches.
+  - Still wrong under rule (b): the section now covers licensed establishments and Medicaid Supportive Living residents, but it does not say plainly that neither rule covers a Supportive Living resident who pays privately. Fix: add "Neither rule covers a Supportive Living resident who pays privately; for them, the contract's "Arrangements for payment" sets what is charged."
+  - Source for the fix: 89 IAC 146.240 "Resident Contract" (b)(2), "Arrangements for payment", which applies to every SLF resident contract.
+- **H2**: "In Supportive Living: Medicaid pays for up to 30 days per State fiscal year"
+  - Source: 146.225(f), quoted above.
+  - Same scope.
+- **Ask list, third item**: "In Supportive Living, if Medicaid pays: how many of the 30 days has my parent already used this State fiscal year, and what is the facility's policy if the stay runs longer or ends in a nursing home?"
+  - Sources: 146.225(f), quoted above; 146.240 "Resident Contract" (b)(8), "The SLF's policy regarding temporary absences from the facility, including absences due to a resident's admission to a nursing facility".
+  - Same scope. The policy question applies to every resident, and the wording lets a private payer still ask it.
+- **Ask list, fourth item**: "In a licensed assisted living: if my parent will need more help on return, what will it cost, and may we see the updated service plan?"
+  - Source: 295.2030(b)(4), quoted above.
+  - Same scope.
+- **Related-guide blurb**: "What the contract must say about days away, and the Medicaid 30 days per fiscal year in Supportive Living."
+  - It appears on assisted-living-move-in-specials-illinois, illinois-nursing-home-bed-hold-hospitalization and the /guides/ index.
+  - Source: 146.225(f), quoted above.
+  - Still wrong, for the same reason as the description. Fix: "per State fiscal year".
+- **Recommended additions** (146.255(b) notice and appeal; 295.2030(a)(16)) were not applied. They remain open for a later session and do not bar publish-ready.
+
+Reopened: "per fiscal year" in the meta/og/JSON-LD description and in the related-guide blurb on three pages must read "per State fiscal year" (146.225(f)). The new 146.225(b) paragraph must also say plainly that neither the Part 295 notice rule nor 146.225(b) covers a Supportive Living resident who pays privately, whose charges are set by the contract's "Arrangements for payment" (146.240(b)(2)).
+Reader: agent in cse_014eaiSakfuHKZFisxb8Zw6S
+Corrections applied: 0c60254, 2026-12-25, cse_014eaiSakfuHKZFisxb8Zw6S (both reopened points)
