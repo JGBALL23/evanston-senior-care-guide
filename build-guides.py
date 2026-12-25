@@ -3252,6 +3252,7 @@ GUIDES = [
 
     {
         "slug": "levels-of-senior-care-explained",
+        "figures_except": ("the shared housing definition (16 or fewer persons, at least 80% aged 55 or older), read on 25 December 2026"),
         "bridge": ("Definitions are the easy half. Working out which of these four "
                "describes your own parent, with their particular habits and recent "
                "changes, is the harder one."),
@@ -3287,7 +3288,9 @@ GUIDES = [
                 "persons, at least 80% of whom are 55 years of age or older and who are "
                 "unrelated to the owners and one manager of the residence&rdquo;, with "
                 "services &ldquo;consistent with a social model that is based on the "
-                "premise that the resident's unit is his or her own home.&rdquo; If a "
+                "premise that the resident's unit is his or her own home&rdquo;, and with "
+                "help for people who need assistance with daily activities "
+                "&ldquo;available 24 hours per day, if needed&rdquo;. If a "
                 "small house calls itself shared housing, ask to see its license, "
                 "and see "
                 '<a href="/guides/licensed-assisted-living-evanston-idph-list/">the '
