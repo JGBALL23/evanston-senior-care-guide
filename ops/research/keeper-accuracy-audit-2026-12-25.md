@@ -63,3 +63,72 @@ Items checked: 7 (Senior Housing Database link; DFSS resident guide link; "Chica
 | "Click here to send an email to request free home-delivered meals for a homebound senior." (mailto:seniormeals@cityofchicago.org) | Could not verify: the address is not on the DFSS meals page, which says "An in-home assessment is conducted by a case manager to determine eligibility" and "please contact the City of Chicago Senior Services Information and Assistance Call Center at 312-744-4016." | https://www.chicago.gov/city/en/depts/fss/provdrs/senior/svcs/home-delivered-meals.html | 200 |
 
 Matched: the CDEL link resolves (200), and the case types listed match CDEL's "Types of Cases Include: Adult Guardianship Collections and Consumer Debt Divorce Power of Attorney ... Simple Will ... Landlord/Tenant Homeownership and Real Estate Tax". Aside, out of scope: the page's "Legal Aid Chicago Phone: 312-341-1070" entry links to https://www.carpls.org, the same URL as the CARPLS entry.
+
+
+---
+
+# Second batch (25 Dec 2026): library, park-district and nonprofit keepers of the unanswered pool
+
+Read by a research agent with one reader, no second route after a refusal. Five of eight sites refused it and were not read. The worker re-read the two Center of Concern items used in the note (keeper page, alz.org helpline page, Elk Grove Township social services page; all 200, 25 Dec). Little Brothers' one finding (a dead City link) is small and was not used.
+
+# Keeper audit 3 - older adult / caregiver resource pages (fetched 2026-12-25)
+
+Reader used throughout: curl (one attempt per site; Indian Trails retried once with the same reader). Sites that returned a block, a bot check or a refusal were recorded as unreadable and not retried with any other tool.
+
+## 1. Indian Trails Public Library District - https://indiantrailslibrary.org/services/adults/homebound-low-vision-services
+Items checked: 0
+Unreadable. The TLS connection was reset by the site during the handshake, twice. The site was not tried by any other route.
+
+## 2. Glenview Park District - https://glenviewparks.org/facilities/the-east-wing-glenview-senior-center/
+Items checked: 0
+Unreadable. HTTP 403 "Attention Required! | Cloudflare" (bot block).
+
+## 3. Prospect Heights Park District - https://phparks.org/active-adults/
+Items checked: 0
+No finding. The page (HTTP 200) lists only the district's own Active Adults trips, newsletters and program guides. It has no outside services for older adults or caregivers.
+
+## 4. Center of Concern - https://centerofconcern.org/resources/ (also checked: https://centerofconcern.org/older-adult-services/ and https://centerofconcern.org/seniorask/)
+Items checked: 31
+Matched: AgeOptions 708-383-0258; Elderwerks 855-462-0100; Illinois Department on Aging, IDHS Senior Farmers' Market Nutrition Program and Commodity Supplemental Food Program links; BenefitsCheckUp; Barrington / Pace Dial-A-Ride 800-451-4599 (Pace reservations line); Elk Grove Township transportation "Free, lift-equipped rides for residents 55+", 224-265-6115; Maine Township 847-297-2510, its lift van and its subsidized taxi for low-income residents with disabilities; Wheeling Township transportation 847-259-7743; Older Adult Home Modification Program 847-969-0561; Advocate Lutheran General senior services link; Niles Family Services 847-588-8460 and Asbury Court 847-228-1500 (numbers only).
+
+| item on the keeper page (quoted as printed) | what the primary source says today (quoted) | primary source URL | HTTP status |
+|---|---|---|---|
+| "Alzheimer's Association – 24 hour help line, www.communityresourcefinder.org , 800-282-3900" | "Free 24/7 Alzheimer's & Dementia Helpline \| Call 800.272.3900" | https://www.alz.org/help-support/resources/helpline | 200 |
+| same item, link "www.communityresourcefinder.org" | Not reachable: "upstream connect error or disconnect/reset before headers ... connection timeout" | http://www.communityresourcefinder.org/ | 503 |
+| "Elk Grove Township Social Services 847-437-0300, elkgrovetownship.com/social-service" | "contact Elk Grove Township Social Services 224-265-6111" (link redirects to /social-services/) | https://elkgrovetownship.com/social-services/ | 200 |
+| "Wheeling Township Social Services 847-459-2600, wheelingil.gov/160/Social-Services-Division" | The link opens the Village of Wheeling page "Social Services \| Wheeling, IL", not Wheeling Township: "Phone: 847-459-2606". Wheeling Township's own page: "For questions or appointments call (847) 259-7730" | http://wheelingil.gov/160/Social-Services-Division ; https://www.wheelingtownship.com/Senior-Disability-Services | 200 ; 200 |
+| "Schaumburg Township – Dial-A-Ride for residents 55+ and adults with disabilities, 847-285-4541" | The township transportation page gives "Hours of Operation Monday – Friday, 8:30 – 3:30pm 847-882-1929". 847-285-4541 and "Dial-A-Ride" do not appear on it. Age matches: "seniors (age 55+) and people with disabilities* (age 18+)" | https://schaumburgtownship.org/services/transportation/ | 200 |
+| "Catholic Charities Affordable Senior Housing catholiccharities.net/affordable-housing/affordable-housingfor-seniors" | "Page not found - Catholic Charities" | https://www.catholiccharities.net/affordable-housing/affordable-housingfor-seniors | 404 |
+| "Niles Family Services, 847-588-8460, vniles.com/259/Family-Services" | The number matches the Niles page ("Contact Info 847-588-8460"), but the keeper's hyperlink points to https://centerofconcern.org/, not vniles.com | https://www.vniles.com/259/Family-Services | 200 |
+| "Asbury Court, 847-228-1500 , asburycampus.com" | The number appears on asburycampus.com, but the keeper's hyperlinks for both the number and the URL point to https://centerofconcern.org/ | https://asburycampus.com/ | 200 |
+| "Summit of Uptown, 847-665-1854" | Only "847-825-1161" appears on the community's page. 847-665-1854 is not shown | https://www.arborcompany.com/locations/illinois/park-ridge-summit-of-uptown | 200 |
+| "Trualta – Online resource for caregivers, www.trualta.com , 800-214-5815" | Could not verify: no phone number appears on the page ("For Caregivers - Trualta") | https://www.trualta.com/ | 200 |
+| "AARP – Virtual Ethel Circles for women 60+, ... www.aarpethel.com" | Redirects to ethel.aarp.org ("Join our Ethel Circle today!"). Could not verify "60+" | https://ethel.aarp.org/ | 200 |
+| "Niles Township Social Services – 847-673-9300, nilestownshipgov.com/167/Social-Services-Office" | Could not verify: bot check ("Just a moment...") | https://nilestownshipgov.com/167/Social-Services-Office | 200 (challenge) |
+| "New Trier Township – Discounted taxi service and escorted transportation for eligible older adults ..., 847-446-8202" / "New Trier Township Resident Services 847-446-8202" | Unreadable: Cloudflare "Attention Required!" | https://www.newtriertownship.com/31/Resident-Services | 403 |
+| "Northfield Township – Discounted taxi coupons for income-eligible adults 65+ ..., 847-724-8300" / "Northfield Township Human Services 847-724-8300" | Unreadable: Cloudflare "Attention Required!" | http://northfieldtownship.com/ | 403 |
+| "Hanover Township – Dial-A-Bus for residents 55+ and adults with disabilities ..., 630-483-5656" | Unreadable: "Access Denied" | https://www.hanover-township.org/departments/aging-services/transportation | 403 |
+| "Palatine Township – Curb-to-curb transportation for residents 60+ and adults with disabilities, 847-358-6907" | Unreadable: "Forbidden" | https://palatinetownship-il.gov/services/transportation-department/ | 403 |
+| "County SAGE – sageusa.org/what-we-do/national-lgbt-housing-initiative" | Unreadable: Cloudflare "Attention Required!" | http://sageusa.org/what-we-do/national-lgbt-housing-initiative | 403 |
+| "RRF Foundation for Aging – www.rrf.org" | Unreadable: "Not Acceptable!" | http://www.rrf.org/ | 406 |
+| Brain Boosters: "Please visit Park Ridge Library or call 847-825-3123" (older-adult-services page) | Not reachable: "upstream connect error ... connection timeout" | http://www.parkridgelibrary.org/ | 503 |
+
+## 5. Deerfield Public Library - https://www.deerfieldlibrary.org/
+Items checked: 0
+Unreadable. HTTP 403 Cloudflare challenge ("Just a moment...") on the home page, so no seniors / Memory Cafe page could be reached.
+
+## 6. Rebuilding Together North Suburban Chicago - https://www.rebuildingtogethernsc.org/
+Items checked: 0
+Unreadable. The site served a bot interstitial ("One moment, please..." with a script that reloads the page).
+
+## 7. The Village Chicago - https://thevillagechicago.org/
+Items checked: 0
+Unreadable. HTTP 403 "Attention Required! | Cloudflare".
+
+## 8. Little Brothers - Friends of the Elderly, Chicago - https://lbfechicago.org/programs/additional-programs/
+Items checked: 1
+The other pages checked (/programs/, /programs/refer-a-senior/, /contact-us/) list only LBFE's own programs, at 312-455-1000.
+
+| item on the keeper page (quoted as printed) | what the primary source says today (quoted) | primary source URL | HTTP status |
+|---|---|---|---|
+| "We connect them with community resources such as local cooling and warming centers" (link) | Dead link: the City of Chicago server returns 404 | https://www.chicago.gov/city/en/depts/fss/provdrs/serv/svcs/how_to_find_weatherreliefinchicago.html | 404 |

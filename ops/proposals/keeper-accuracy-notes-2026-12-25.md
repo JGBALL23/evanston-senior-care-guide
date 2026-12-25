@@ -26,3 +26,30 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
+
+## an-1228coc: Center of Concern, Park Ridge
+
+- Send: reply in the thread of em-1217g01 (its ONE follow-up; first email 17 Dec, unanswered). Follow-up: no credibility line, P.S. kept.
+- Keeper page: https://centerofconcern.org/resources/
+- disclosure_check (email) PASS; similarity_guard none held.
+
+```
+Hello again,
+
+While reading your Resources page, I noticed two numbers that the services' own pages now give differently. Nothing needs an answer; I am only passing it on.
+
+Your page lists the Alzheimer's Association 24-hour help line as 800-282-3900. The Association's own page says: "Call Our 24/7 Helpline 800.272.3900".
+https://www.alz.org/help-support/resources/helpline
+
+Your page lists Elk Grove Township Social Services at 847-437-0300. The Township's Social Services page says: "contact Elk Grove Township Social Services 224-265-6111".
+https://elkgrovetownship.com/social-services/
+
+Our page for Park Ridge families is free to link or adapt, without asking: https://evanstonseniorcareguide.com/guides/park-ridge-who-to-call/?ref=an-1228coc
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
