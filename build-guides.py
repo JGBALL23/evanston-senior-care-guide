@@ -1448,6 +1448,14 @@ SRC = {
     "ilcs_nh_3_401_1": ('Nursing Home Care Act, 210 ILCS 45/3-401.1 — Medicaid recipients '
                         'and applicants, including a hospital stay of 10 days or less',
                         'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K3-401.1.htm'),
+    # 25 Dec 2026 (ESCG worker ACQ-1649, build-order row 4): the unpaid-bill
+    # steps and the right to pay and stay, read on ftp.ilga.gov 25 Dec 2026.
+    "ilcs_nh_3_401": ('Nursing Home Care Act, 210 ILCS 45/3-401 \u2014 reasons for '
+                      'involuntary transfer or discharge, including late payment or nonpayment',
+                      'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K3-401.html'),
+    "ilcs_nh_3_407": ('Nursing Home Care Act, 210 ILCS 45/3-407 \u2014 the right to redeem '
+                      'when nonpayment is the reason',
+                      'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K3-407.html'),
     "ilcs_nh_3_403": ('Nursing Home Care Act, 210 ILCS 45/3-403 — contents of a transfer '
                       'or discharge notice',
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K3-403.htm'),
@@ -5578,7 +5586,7 @@ GUIDES = [
         "bridge": ("Knowing what rights your parent has on paper is a "
                "different question from knowing whether the facility "
                "they are in is still the right level of care for them."),
-        "reviewed": "2026-11-26",
+        "reviewed": "2026-12-25",
         "listed": "2026-11-17",
         "title": "What Rights Does Your Parent Have in an Illinois Care Facility?",
         "h1": "What rights does your parent have in an Illinois nursing home or care facility?",
@@ -5598,7 +5606,8 @@ GUIDES = [
                    "ombudsman for the complete list. It speaks of long-term care "
                    "facilities and does not say which of these rights apply in "
                    "assisted living, so ask the ombudsman about that too."),
-        "sources": srcs("idoa_resident_rights_brochure", "idoa_ombudsman"),
+        "sources": srcs("idoa_resident_rights_brochure", "idoa_ombudsman",
+                        "ilcs_nh_3_401", "ilcs_nh_3_407"),
         "body": [
             ("Where this list comes from", [
                 "<p>Every nursing home and long-term care facility resident "
@@ -5680,6 +5689,30 @@ GUIDES = [
                 "directs anyone needing help with an involuntary discharge "
                 "notice to call the Illinois Department on Aging at "
                 "<strong>1-800-252-8966</strong>.</p>",
+                "<p>For an unpaid bill at a nursing home, the Nursing Home "
+                "Care Act sets out the steps in Section 3-401(d). &ldquo;If "
+                "payment is not received within 45 days after submission of a "
+                "bill, a facility may send a notice to the resident and "
+                "responsible party requesting payment within 30 days.&rdquo; "
+                "If payment is not received within those 30 days, it may then "
+                "begin a discharge &ldquo;by sending a notice of transfer or "
+                "discharge to the resident and responsible party by registered "
+                "or certified mail.&rdquo; That notice must say that the "
+                "responsible party has the right to pay the bill in full up to "
+                "the date of the move, and the Act states: &ldquo;Such payment "
+                "shall terminate the transfer or discharge proceedings.&rdquo; "
+                "Section 3-407 gives the resident the same right "
+                "&ldquo;to redeem up to the date that the discharge or "
+                "transfer is to be made and then shall have the right to "
+                "remain in the facility.&rdquo; Two limits are in the text "
+                "itself: the unpaid-bill reason applies &ldquo;except as "
+                "prohibited by Titles XVIII and XIX of the federal Social "
+                "Security Act&rdquo; (the Medicare and Medicaid titles), and "
+                "subsection (d) &ldquo;does not apply to those "
+                "residents whose care is provided for under the Illinois "
+                "Public Aid Code.&rdquo; If your parent&rsquo;s care is paid "
+                "by Medicaid, or an application is pending, ask the ombudsman "
+                "which rules apply before you pay or sign anything.</p>",
                 "<p>On returning after a hospital stay, the brochure says "
                 "that in most cases a Medicaid resident must be allowed to "
                 "return to the facility after a hospital stay, even with a "
