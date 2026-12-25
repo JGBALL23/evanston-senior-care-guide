@@ -947,6 +947,9 @@ SRC = {
                        'https://hfs.illinois.gov/medicalclients/medicaidguide/manage.html'),
     # Read 16 Dec 2026 (ESCG worker ACQ-1198): what to do while an
     # application is pending (checking its status, not applying again).
+    # IDHS appeals brochure, read 25 Dec 2026 (ESCG worker ACQ-1660).
+    "idhs_377": ('Illinois DHS \u2014 377: Appeals and Fair Hearings For Those Receiving Cash, SNAP, or Medical Assistance',
+                 'https://www.dhs.state.il.us/page.aspx?item=32119'),
     "hfs_mcg_after": ('Illinois HFS — Medicaid Customer Guide: After Applying',
                       'https://hfs.illinois.gov/medicalclients/medicaidguide/afterapplying.html'),
     "abe_apply_form": ('ABE.Illinois.gov — Apply for benefits (application: Approved Representative '
@@ -31994,6 +31997,121 @@ GUIDES = [
             ]),
         ],
     },
+    # 25 Dec 2026 (ESCG worker ACQ-1660, merged order item 11, M8 of
+    # ops/research/illinois-search-clusters-2026-12-24.md): appealing a Medicaid
+    # denial; IDHS 377 and HFS's After Applying page read on 25 Dec 2026.
+    {
+        "slug": "illinois-medicaid-denied-appeal",
+        "bridge": ("How to appeal is one question; whether the care your parent "
+                   "is waiting for is the right kind of care is another."),
+        "reviewed": "2026-12-25",
+        "title": "Illinois Medicaid Denied? How to Appeal, and the 60-Day Deadline",
+        "h1": "Medicaid denied my parent in Illinois: how do we appeal, and by when?",
+        "desc": ("Illinois Medicaid application denied by IDHS: 60 days from the date of "
+                 "the notice to appeal, how to ask for a hearing, and what to send if papers were missing."),
+        "intent": "paying / Medicaid appeal",
+        "answer": ("<strong>Within 60 days, when the decision was made by the "
+                   "Illinois Department of Human Services on your parent&rsquo;s "
+                   "Medicaid application or case.</strong> IDHS says that for a "
+                   "decision about cash assistance or Medicaid, &ldquo;you must "
+                   "appeal within 60 days&rdquo;, counted from the Date of Notice "
+                   "printed on the top of the notice. Neither source used here covers "
+                   "a Medicaid health plan refusing a service, which has its own "
+                   "process and is not covered by this guide. If the denial was because information the State asked "
+                   "for was not sent, HFS says: &ldquo;You have 60 days from the "
+                   "date of the denial letter to send in the missing "
+                   "information.&rdquo; The application is then re-opened."),
+        "sources": srcs("idhs_377", "hfs_mcg_after"),
+        "body": [
+            ("First, read why it was denied", [
+                "<p>HFS&rsquo;s guide for people who have applied says: &ldquo;If "
+                "you are denied Medicaid, you will get a letter in the mail telling "
+                "you why.&rdquo; HFS gives a separate next step when the denial was "
+                "because information was missing. For any denial you think is "
+                "wrong, you can appeal.</p>",
+                "<p><strong>Information was missing.</strong> HFS says: &ldquo;If "
+                "you are denied because you did not send in information the State "
+                "requested: You have 60 days from the date of the denial letter to "
+                "send in the missing information. Your application will be "
+                "re-opened and processed.&rdquo; It adds: &ldquo;If you miss this "
+                "60-day window, you will have to reapply.&rdquo;</p>",
+                "<p><strong>Any other reason you think is wrong.</strong> HFS says: "
+                "&ldquo;If you are appealing a decision, you must do so within 60 "
+                "days of the date on the decision letter. The last page of the "
+                "denial notice shows instructions on where to file an "
+                "appeal.&rdquo;</p>",
+            ]),
+            ("The deadline", [
+                "<p>The Department of Human Services&rsquo; appeals brochure (IDHS "
+                "377) says you can appeal any decision IDHS makes about your case "
+                "that you think is wrong, including when an application is turned "
+                "down, but &ldquo;you must appeal within a certain time from the "
+                "Date of Notice. The Date of Notice is printed on the top of all "
+                "IDHS notices.&rdquo; For Medicaid: &ldquo;If you are appealing a "
+                "decision about cash assistance or Medicaid, you must appeal within "
+                "60 days.&rdquo; It also says: &ldquo;If you are appealing a delay "
+                "or failure to make a decision, there is no time limit.&rdquo;</p>",
+            ]),
+            ("How to ask for a hearing", [
+                "<p>The brochure says &ldquo;you or your Approved Representative "
+                "can&rdquo; appeal in these ways, where &ldquo;you&rdquo; means your "
+                "parent, whose case it is. A son or daughter files as the "
+                "parent&rsquo;s representative, and at the hearing the brochure "
+                "allows &ldquo;a representative who you have authorized in writing "
+                "to represent you&rdquo;:</p>",
+                '<ul class="res__list">'
+                "<li>Online, through ABE at abe.illinois.gov, after linking an ABE "
+                "account to the case; or through a Manage My Case account.</li>"
+                "<li>By a letter requesting a hearing, or a Notice of Appeal Form "
+                "from the local IDHS office, sent by email to DHS.BAH@Illinois.gov, "
+                "by fax to 312-793-3387, or by mail to the Illinois Department of "
+                "Human Services Bureau of Hearings, 69 W. Washington, 4th Floor, "
+                "Chicago, Illinois 60602.</li>"
+                "<li>By calling toll free 1-800-435-0774 (voice) or 1-877-734-7429 "
+                "(TTY), Monday through Friday, between 8:30 am and 4:45 pm.</li>"
+                "<li>By taking the letter or form to the local IDHS office, where, "
+                "the brochure says, staff will help you fill it out.</li>"
+                "</ul>",
+                "<p>Whichever way you use, keep a copy and note the date you "
+                "sent it.</p>",
+            ]),
+            ("If coverage is being cut back or stopped", [
+                "<p>The brochure says IDHS will mail a written notice at least 10 "
+                "days before benefits are cut back or stopped, and: &ldquo;You will "
+                "continue to receive your benefits if you request a hearing on or "
+                "before the date your benefits are to be cut back or stopped. The "
+                "notice telling you about IDHS&rsquo; decision will give you the "
+                "date by which you must appeal to have your benefits "
+                "continued.&rdquo; Its warning about repaying what was received "
+                "during the appeal names cash and SNAP benefits; it does not say "
+                "the same of medical assistance.</p>",
+            ]),
+            ("What happens after you appeal", [
+                "<p>The brochure says someone from the local IDHS office will review "
+                "the appeal and ask you to an informal meeting, often by telephone. "
+                "&ldquo;This meeting is not a hearing.&rdquo; It adds: &ldquo;No "
+                "matter what is said at this meeting, unless you sign a Request to "
+                "Withdraw Appeal, you still have the right to a hearing before a "
+                "hearing officer.&rdquo; If you go on, you get a notice of the "
+                "hearing date and a Statement of Facts listing the reasons for the "
+                "decision.</p>",
+                "<p>For the hearing it says to bring &ldquo;all records or receipts "
+                "or papers that might help you prove IDHS is wrong&rdquo;, and that "
+                "your parent, or a representative your parent has authorized, can "
+                "examine and get copies of the "
+                "papers in the IDHS case record before and during the hearing.</p>",
+                "<p>If your parent is in a nursing home while this goes on, "
+                "<a href=\"/guides/illinois-medicaid-pending-nursing-home/\">the "
+                "guide to a nursing home stay while Medicaid is pending</a> covers "
+                "what may be owed meanwhile, and "
+                "<a href=\"/guides/illinois-medicaid-long-term-care/\">the guide "
+                "to Illinois Medicaid for long-term care</a> covers the rules the "
+                "decision applies. If you are still weighing what care your parent "
+                "needs, the <a href=\"/\">six questions on the home page</a> help "
+                "you think about the level of care.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -32395,6 +32513,13 @@ RELATED = {
         "illinois-nursing-home-resident-rights",
         "illinois-long-term-care-ombudsman",
         "illinois-nursing-home-bed-hold-hospitalization"],
+    # 25 Dec 2026 (ESCG worker ACQ-1660): appealing a Medicaid denial; named from
+    # the Medicaid-pending guide (was the long-term care guide, 6 inbound) and the
+    # renewal guide (was the Supportive Living guide, 6 inbound).
+    "illinois-medicaid-denied-appeal": [
+        "illinois-medicaid-pending-nursing-home",
+        "illinois-medicaid-redetermination-renewal",
+        "illinois-medicaid-long-term-care"],
     # Report an Illinois home care agency (ESCG worker ACQ-1613, 24 Dec 2026).
     "report-illinois-home-care-agency": [
         "illinois-care-facility-complaint",
@@ -32782,7 +32907,7 @@ RELATED = {
         "illinois-nursing-home-bed-hold-hospitalization",
         "illinois-medicaid-redetermination-renewal"],
     "illinois-medicaid-pending-nursing-home": [
-        "illinois-medicaid-long-term-care",
+        "illinois-medicaid-denied-appeal",
         "moving-parent-to-illinois-from-another-state",
         "illinois-nursing-home-preadmission-screening"],
     "illinois-money-management-program": [
@@ -33092,7 +33217,7 @@ RELATED = {
     "illinois-medicaid-redetermination-renewal": [
         "illinois-medicaid-long-term-care",
         "illinois-medicaid-pending-nursing-home",
-        "illinois-supportive-living-program"],
+        "illinois-medicaid-denied-appeal"],
     # Family meeting, ported 2026-12-11 (ESCG worker ACQ-842): named from the
     # holiday-visit and parent-refuses-to-move guides.
     # 13 Dec 2026 (ESCG worker): the holiday-week touring guide replaces
@@ -34669,6 +34794,11 @@ CARDS = {
         "Nursing home discharge: help finding the next place",
         "Involuntary discharge: the written discussion and counseling. When the "
         "home or the state starts the move: the state's help and three visits."),
+    "illinois-medicaid-denied-appeal": (
+        "Paying with Medicaid",
+        "Medicaid denied: how to appeal, and by when",
+        "The 60-day deadline, the ways to ask for a hearing, and the 60 days to "
+        "send missing papers."),
 }
 
 
