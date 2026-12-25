@@ -1813,6 +1813,8 @@ SRC = {
     # 104-509 (eff. 1-1-27), which adds the State Long Term Care Ombudsman to
     # those who get the notice. The ombudsman manual's Chapter 1200 (07/2021)
     # describes what ombudsmen do when a facility closes.
+    "ilcs_nh_2_202": ('Nursing Home Care Act, 210 ILCS 45/2-202 \u2014 the written admission contract',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K2-202.htm'),
     "ilcs_nh_3_423": ('Nursing Home Care Act, 210 ILCS 45/3-423 \u2014 notice before a facility closes',
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K3-423.htm'),
     "ilcs_al_100_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/100 \u2014 notice of closure (current text and text from 1 January 2027, ILGA file repository)',
@@ -9097,7 +9099,7 @@ GUIDES = [
                    "its own words."),
         "sources": srcs("cms_qso2514_nh", "medicare_nh_guide", "idoa_resident_rights_brochure",
                         "ilcs_al_90_current", "iac_295_2030",
-                        "idoa_ltc_rights_page", "ilcs_al_85_cur"),
+                        "idoa_ltc_rights_page", "ilcs_al_85_cur", "ilcs_nh_2_202"),
         "body": [
             ("The federal rule, in the regulation's own words", [
                 "<p>The requirement sits in the Medicare and Medicaid "
@@ -9215,6 +9217,36 @@ GUIDES = [
                 "Complaint Registry at 800-252-4343.&rdquo; Medicare&rsquo;s guide "
                 "for nursing homes in Medicare and Medicaid adds: &ldquo;File a "
                 "complaint with the State Survey Agency&rdquo;.</p>",
+            ]),
+            ("When Illinois requires a new nursing home contract, and who signs it", [
+                "<p>Illinois&rsquo;s Nursing Home Care Act, Section 2-202, says when "
+                "a written contract must be signed: &ldquo;Before a person is "
+                "admitted to a facility, or at the expiration of the period of "
+                "previous contract, or when the source of payment for the "
+                "resident's care changes from private to public funds or from "
+                "public to private funds&rdquo;. So when your parent moves from "
+                "paying privately to Medicaid, or back, a new written contract is "
+                "signed.</p>",
+                "<p>The Section lists who signs with the home, &ldquo;in order of "
+                "priority&rdquo;: first your parent; then your parent&rsquo;s "
+                "guardian, if any, or agent under a power of attorney, if any; then "
+                "&ldquo;a member of the person's immediate family.&rdquo; It also "
+                "says: &ldquo;An adult person shall be presumed to have the capacity "
+                "to contract for admission to a long term care facility&rdquo;, "
+                "unless a court has found otherwise or such a petition is pending. "
+                "Signing as a family member under this Section is a different "
+                "question from signing as a guarantor, which the rules above "
+                "address.</p>",
+                "<p>Before the contract, the home must give your parent, and the "
+                "guardian if there is one, &ldquo;written notice of the licensee's "
+                "policy regarding discharge of a resident whose private funds for "
+                "payment of care are exhausted.&rdquo; Ask for that notice before "
+                "anyone signs, and keep it. The Section also says: &ldquo;A resident "
+                "shall not be discharged or transferred at the expiration of the "
+                "term of a contract, except as provided in Sections 3-401 through "
+                "3-423.&rdquo; At admission, a copy of the contract goes to your "
+                "parent, the guardian if any, &ldquo;and any other person who "
+                "executed the contract.&rdquo;</p>",
             ]),
             ("If the contract is for assisted living, not a nursing home", [
                 "<p>CMS&rsquo;s guidance says the federal rule above, 42 CFR "
