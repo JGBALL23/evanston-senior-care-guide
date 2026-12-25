@@ -10032,7 +10032,9 @@ GUIDES = [
                "run out."),
         "reviewed": "2026-11-29",
         "figures_except": ("the City of Chicago&rsquo;s SHIP help line, read "
-                           "from the City of Chicago page on 17 December 2026"),
+                           "from the City of Chicago page on 17 December 2026, and "
+                           "the Illinois five-day and two-day notices, read from "
+                           "210 ILCS 45/3-401.1 on 24 December 2026"),
         "listed": "2026-11-23",
         "title": "Discharged Too Soon? How a Medicare Fast Appeal Works",
         "h1": "My parent is being discharged from the hospital or from rehab too soon. Can we appeal?",
@@ -10054,7 +10056,7 @@ GUIDES = [
                    "than noon the day before the termination date listed on the "
                    "notice.&rdquo; The notice your parent is given tells you how to "
                    "ask."),
-        "sources": srcs("medicare_fast_appeals", "medicare_discharge_checklist", "medicare_obs_status_appeal", "medicare_obs_retro_appeal", "chicago_fss_ship"),
+        "sources": srcs("medicare_fast_appeals", "medicare_discharge_checklist", "medicare_obs_status_appeal", "medicare_obs_retro_appeal", "chicago_fss_ship", "ilcs_nh_3_401_1"),
         "body": [
             ("Two settings, two notices", [
                 "<p>Everything turns on a written notice, and which one your "
@@ -10117,6 +10119,39 @@ GUIDES = [
                 "appeal, but different rules apply.&rdquo; Read the notice your "
                 "parent was given, and ask the plan which route applies before "
                 "the deadline passes.</p>",
+            ]),
+            ("In Illinois: five days&rsquo; warning in some nursing homes", [
+                "<p>An Illinois law adds a warning for one case. Section 3-401.1 "
+                "of the Nursing Home Care Act covers a nursing home &ldquo;of "
+                "which only a distinct part is certified to participate in the "
+                "Medical Assistance Program&rdquo; (Illinois Medicaid). Such a home "
+                "may refuse to keep a resident who lives in the part that does not "
+                "take Medicaid, and who cannot pay for care there without Medicaid, "
+                "only if it meets three conditions. One of them applies "
+                "&ldquo;in circumstances where the Medicare coverage is ending "
+                "prior to the full 100-day benefit period&rdquo;: the home must "
+                "tell the resident and the resident&rsquo;s representative "
+                "&ldquo;that the resident's Medicare coverage will likely end in 5 "
+                "days.&rdquo; The Section goes on: &ldquo;This notification shall "
+                "specify that the resident shall not be required to move under "
+                "this Section until these 5 days are up.&rdquo;</p>",
+                "<p>The warning can be shorter in two cases. &ldquo;In cases where "
+                "the facility is notified in a shorter time frame than 5 days by a "
+                "managed care organization or the time frame is shorter than 5 days "
+                "due to inaccurate reporting by an outside entity, the facility "
+                "must provide a minimum of 2 days' notification.&rdquo; The other "
+                "two conditions are a written explanation, given no later than at "
+                "admission and at each contract renewal, that the home may "
+                "discharge a resident who can no longer pay without Medicaid, and "
+                "a written acknowledgment that it was received.</p>",
+                "<p>This Illinois warning sits beside Medicare&rsquo;s own Notice "
+                "of Medicare Non-Coverage and the fast-appeal deadline above; it "
+                "does not replace them. The Section ties it to the distinct-part "
+                "case alone, so if your parent&rsquo;s Medicare rehab days are "
+                "ending, ask the home whether the part of the building your parent "
+                "is in takes Medicaid. For the reasons a home may give for asking a "
+                "resident to leave, and the right to appeal, see <a href=\"/guides/illinois-nursing-home-resident-rights/\">"
+                "your parent&rsquo;s rights in an Illinois nursing home</a>.</p>",
             ]),
             ("Who to call", [
                 "<p>The appeal goes to the BFCC-QIO, which Medicare's checklist "
