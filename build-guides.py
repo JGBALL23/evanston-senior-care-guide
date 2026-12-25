@@ -1883,6 +1883,10 @@ SRC = {
     # Department on Aging's CCRS page, 13 December 2026.
     "iac_295_6000": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.6000 \u2014 Resident Rights (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950F60000R.html'),
+    "ilcs_45_2_214": ('Nursing Home Care Act, 210 ILCS 45/2-214 — Consumer Choice Information Reports',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K2-214.htm'),
+    "ltco_consumer_choice": ('Illinois Long Term Care Ombudsman — Consumer Choice (facility search)',
+                             'https://webapps.illinois.gov/AGE/OmbudsmanSearch'),
     "iac_295_3040": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.3040 \u2014 Health Care Worker Background Check (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950C30400R.html'),
     "idoa_ccrs": ('Illinois Department on Aging \u2014 Comprehensive Care in Residential Settings',
@@ -25417,7 +25421,7 @@ GUIDES = [
                    "call the Senior HelpLine at <strong>1-800-252-8966</strong> "
                    "(711 TRS)."),
         "sources": srcs("idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman",
-                        "ilcs_aoa_404"),
+                        "ilcs_aoa_404", "ilcs_45_2_214", "ltco_consumer_choice"),
         "body": [
             ("What the ombudsman does", [
                 "<p>The Illinois Department on Aging describes the Long-Term Care "
@@ -25507,6 +25511,39 @@ GUIDES = [
                 "waivers, the Department runs a separate program for that: see "
                 '<a href="/guides/illinois-home-care-ombudsman-program/">the Illinois '
                 "Home Care Ombudsman</a>, which explains who it serves.</p>",
+            ]),
+            # 25 Dec 2026 (ESCG worker, play ILLINOIS-RULE-QUESTIONS, build order
+            # row 25): 20 ILCS 105/4.04(c-5) and 210 ILCS 45/2-214 read on ilga.gov,
+            # the ombudsman's Consumer Choice website read that day.
+            ("Comparing facilities before a move: the Consumer Choice reports", [
+                "<p>The ombudsman&rsquo;s office also keeps reports a family can read "
+                "before choosing. Illinois law tells the Office of State Long Term Care "
+                "Ombudsman to create a Consumer Choice Information Report form &ldquo;to "
+                "be completed by all licensed long term care facilities to aid "
+                "Illinoisans and their families in making informed choices about long "
+                "term care&rdquo;, to keep a database of the reports, and to make the "
+                "information accessible to the public on the Internet. The law lists "
+                "what the database covers: medical care, services and treatment; "
+                "special services and amenities; staffing; facility statistics and "
+                "resident demographics; ownership and administration; safety and "
+                "security; meals and nutrition; rooms, furnishings and equipment; and "
+                "family, volunteer and visitation provisions.</p>",
+                "<p>For a nursing home, the Nursing Home Care Act says every facility "
+                "&ldquo;shall complete a Consumer Choice Information Report and shall "
+                "file it with the Office of State Long Term Care Ombudsman "
+                "electronically&rdquo;, that &ldquo;The Report shall be filed "
+                "annually&rdquo;, and that it &ldquo;must be completed by the facility in "
+                "full.&rdquo; The Act also says the Department of Public Health checks "
+                "that a facility&rsquo;s current report was submitted when it inspects "
+                "the facility.</p>",
+                "<p>The ombudsman&rsquo;s Consumer Choice website, which it says "
+                "&ldquo;is designed to help you find a long-term care facility that "
+                "meets your needs and preferences&rdquo;, starts from your parent&rsquo;s "
+                "zip code or county. What a report says is the facility&rsquo;s own "
+                "account of itself, and this guide does not rank any facility. For the "
+                "state&rsquo;s inspection findings, see "
+                '<a href="/guides/check-illinois-inspection-records/">how to check an '
+                "Illinois facility&rsquo;s inspection records</a>.</p>",
             ]),
             ("What this guide could not verify", [
                 "<p>The Department&rsquo;s regional list names areas, not towns: it "
