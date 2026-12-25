@@ -936,6 +936,12 @@ SRC = {
     "abe_apply_form": ('ABE.Illinois.gov — Apply for benefits (application: Approved Representative '
                        'and signature sections)',
                        'https://abe.illinois.gov/access/jsp/access/ABApplyWithoutAccount.jsp'),
+    # 25 Dec 2026 (ESCG worker ACQ-1630): organisations' own pages, for their own
+    # services, who they serve and how to reach them only.
+    "lac_get_help": ('Legal Aid Chicago — Get Help',
+                     'https://legalaidchicago.org/get-help/'),
+    "isba_finder": ('Illinois State Bar Association — Illinois Lawyer Finder',
+                    'https://www.isba.org/public/illinoislawyerfinder'),
     "hfs_renewing": ('Illinois HFS — Renewing My Medicaid',
                      'https://hfs.illinois.gov/healthchoice/renewingmymedicaid.html'),
     "il_89iac_120_381": ('89 Ill. Adm. Code 120.381 — Exempt Resources (HFS rule)',
@@ -3495,7 +3501,7 @@ GUIDES = [
         # each from its source read that day. The rest of the page was not
         # re-read in full that day, so the reviewed date stays.
         "reviewed": "2026-11-25",
-        "figures_except": ("the 2027 cut in retroactive coverage, read on 28 November 2026; the house, "
+        "figures_except": ("Legal Aid Chicago’s and the Illinois State Bar Association’s own lines on their services, read on 25 December 2026; the 2027 cut in retroactive coverage, read on 28 November 2026; the house, "
                            "savings and renewal figures, read on 4 December 2026; and the two 2027 "
                            "spousal standards, read from HFS’s notice of 7 December 2026 on 16 December 2026"),
         # Joined the library on this date; re-read in full on the review date above
@@ -3526,7 +3532,8 @@ GUIDES = [
                         "hfs_mcg_apply", "hfs_mcg_manage", "abe_apply_form",
                         "il_89iac_120_381", "il_89iac_120_385", "il_89iac_120_382",
                         "il_89iac_120_384",
-                        "hfs_renewing"),
+                        "hfs_renewing", "lac_get_help", "lac_how_we_help", "lac_eligible",
+                        "isba_finder"),
         "body": [
             ("What Illinois Medicaid actually pays for", [
                 "<p>Medicaid is not one single long-term-care benefit. The Illinois "
@@ -3587,6 +3594,29 @@ GUIDES = [
                 "fill in once and forget. Expect to provide income and asset "
                 "documentation, and expect a caseworker, not a website, to tell you "
                 "exactly what is required in your parent's case.</p>",
+                # 25 Dec 2026 (ESCG worker ACQ-1630, page 2 of the pages-by-need
+                # series): who helps with the application in Cook County, each line
+                # read on the organisation's own page that day.
+                "<p><strong>Free and low-cost help with the application in Cook "
+                "County.</strong> For a parent who lives in Chicago or suburban Cook "
+                "County, which includes Evanston, Legal Aid Chicago says it "
+                "&ldquo;provides free legal assistance in civil cases to people living "
+                "in Chicago and suburban Cook County&rdquo;, and its list of the "
+                "benefits it helps with includes &ldquo;Medical Assistance (Medicaid, "
+                "Medicare)&rdquo;. It is for people with low incomes: its eligibility "
+                "page says &ldquo;Persons with limited assets and income at or below "
+                "150 percent of the federal poverty level are financially eligible for "
+                "services&rdquo;, and that it has higher income limits for some groups, "
+                "seniors among them, without giving those limits. To ask for help, it "
+                "says to apply online or call 312-341-1070, and that &ldquo;All Legal "
+                "Aid Chicago services are free.&rdquo; It does not take requests for "
+                "help by email. A family ready to pay a lawyer can use the Illinois "
+                "State Bar Association&rsquo;s Illinois Lawyer Finder, which says: "
+                "&ldquo;Call and receive a 30-minute consultation with a lawyer in "
+                "your area for no more than $25.&rdquo; Its page does not list fields "
+                "of law, so ask for a lawyer who handles Medicaid applications for "
+                "nursing home care. This guide does not rank or recommend any lawyer "
+                "or office.</p>",
                 "<p>Do not wait to apply. HFS says retroactive coverage lets medical "
                 "care be paid for up to a certain amount of time before the application "
                 "date, and that &ldquo;Effective January 1, 2027, retroactive coverage "

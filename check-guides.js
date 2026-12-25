@@ -259,6 +259,15 @@ function isPrimarySource(href) {
 const ELDERWERKS_OWN = ["elderwerks.org/about/default.aspx", "elderwerks.org/default.aspx",
   "elderwerks.org/list.aspx", "elderwerks.org/contact.aspx"];
 const OWN_SERVICE_SOURCES = {
+  // Legal Aid Chicago and the Illinois State Bar Association's Illinois Lawyer
+  // Finder: each one's own pages, for its own service, who it serves, what it
+  // costs to use and how to reach it, never a rule or a statement of law. Added
+  // 25 Dec 2026 by the ESCG worker (ACQ-1630) under the owner's source rule of
+  // 15 Dec 2026; named under 'Tests changed' in its review pull request; drop
+  // this entry and the paragraph "Free and low-cost help with the application in
+  // Cook County" to leave it out.
+  "illinois-medicaid-long-term-care": ["legalaidchicago.org/get-help/",
+    "isba.org/public/illinoislawyerfinder"],
   // Hospitals near Evanston (Endeavor Health and Saint Francis Hospital,
   // Evanston): each hospital's own offices, numbers, addresses and its own
   // patient rights page, never a medical, quality or statistical statement.
