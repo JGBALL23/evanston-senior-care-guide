@@ -31273,9 +31273,10 @@ GUIDES = [
                 "13 February 2025, whose status was changed to outpatient, Medicare.gov "
                 "says: &ldquo;Retrospective patient status appeal requests received after "
                 "January 2, 2026, will be denied unless you or your representative "
-                "establishes good cause for filing late.&rdquo; It also says: &ldquo;If you "
-                "or a family member paid out-of-pocket for skilled nursing facility (SNF) "
-                "services because you didn't have a qualifying inpatient hospital stay, "
+                "establishes good cause for filing late.&rdquo; For such a stay, Medicare.gov "
+                "also says: &ldquo;If you or a family member paid out-of-pocket for "
+                "skilled nursing facility (SNF) services because you didn&rsquo;t have a "
+                "qualifying inpatient hospital stay, "
                 "you may also be eligible to file an appeal for those services.&rdquo;</p>",
                 "<p>Two exceptions exist. A doctor in an Accountable Care Organization "
                 "with a Skilled Nursing Facility 3-Day Rule Waiver may not need the three "
@@ -31358,6 +31359,9 @@ GUIDES = [
                 "health plan, Medicare.gov says that one who misses the deadline for a "
                 "fast appeal from the BFCC-QIO &ldquo;can request a fast reconsideration from your plan, but services "
                 "will only be covered if there's a decision issued in your favor.&rdquo; "
+                "For a parent in Original Medicare leaving a skilled nursing facility, "
+                "Medicare.gov&rsquo;s fast appeals page does not say what can be done "
+                "after the noon deadline is missed; ask the BFCC-QIO named on the notice. "
                 '<a href="/guides/medicare-fast-appeal-hospital-rehab-discharge/">The '
                 "guide to fast appeals</a> walks through both.</p>",
             ]),
