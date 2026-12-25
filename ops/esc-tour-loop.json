@@ -636,6 +636,21 @@
    "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-nursing-home-resident-rights.md",
    "status": "ready",
    "found_utc": "2026-12-25T00:34Z"
+  },
+  {
+   "id": "ACQ-1664",
+   "task": "Verify the addition to illinois-assisted-living-involuntary-move-out (commit 1ad4dcb on claude/sudden-decline-72h-20261225): the 72-hour rule of 77 Ill. Adm. Code 295.1060(e).",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-assisted-living-involuntary-move-out:1ad4dcb",
+   "priority": 1,
+   "evidence": "commit 1ad4dcb on claude/sudden-decline-72h-20261225 (ACQ-1649, build-order row 6)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
+   "status": "ready",
+   "found_utc": "2026-12-25T00:36Z"
   }
  ],
  "completed": [
@@ -44479,7 +44494,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScb9jN1NTRKnTTZEb8",
-   "utc": "2026-12-25T00:35Z",
+   "utc": "2026-12-25T00:36Z",
    "since_utc": "2026-12-25T00:28Z",
    "stock_ready_start": 41,
    "productive_min": 1,
@@ -44489,7 +44504,11 @@
    "time_s": {
     "tasks": 445
    },
-   "mark_utc": "2026-12-25T00:35:25Z"
+   "mark_utc": "2026-12-25T00:35:25Z",
+   "current": {
+    "what": "ACQ-1664",
+    "since_utc": "2026-12-25T00:36Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
