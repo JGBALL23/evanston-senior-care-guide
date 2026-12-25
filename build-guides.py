@@ -937,6 +937,8 @@ SRC = {
     # income rule, read on ftp.ilga.gov that day; (f)(8) is the six-month home allowance.
     "il_89iac_120_61": ('89 Ill. Adm. Code 120.61 \u2014 Long Term Care (HFS rule)',
                         'https://ftp.ilga.gov/JCAR/AdminCode/089/089001200C00610R.html'),
+    "il_89iac_113_248": ('89 Ill. Adm. Code 113.248 \u2014 Shelter (AABD MANG standard; DHS rule)',
+                         'https://ftp.ilga.gov/JCAR/AdminCode/089/089001130D02480R.html'),
     "il_89iac_120_381": ('89 Ill. Adm. Code 120.381 — Exempt Resources (HFS rule)',
                          'https://ftp.ilga.gov/JCAR/AdminCode/089/089001200H03810R.html'),
     "il_89iac_120_382": ('89 Ill. Adm. Code 120.382 — Resource Disregard (HFS rule)',
@@ -3495,10 +3497,10 @@ GUIDES = [
         # re-read in full that day, so the reviewed date stays.
         "reviewed": "2026-11-25",
         "figures_except": ("the 2027 cut in retroactive coverage, read on 28 November 2026; the house, "
-                           "savings and renewal figures, read on 4 December 2026; and the two 2027 "
+                           "savings and renewal figures, read on 4 December 2026; the two 2027 "
                            "spousal standards, read from HFS’s notice of 7 December 2026 on 16 December 2026; "
                            "and the six-month home allowance, read from 89 Ill. Adm. Code 120.61 "
-                           "on 25 December 2026"),
+                           "and 113.248 on 25 December 2026"),
         # Joined the library on this date; re-read in full on the review date above
         # (accuracy audit, 25 Nov 2026). Keeps the library-level dates where they were.
         # 14 Dec 2026 (ESCG worker, project PJ30): title, description and the first
@@ -3525,7 +3527,7 @@ GUIDES = [
         "sources": srcs("hfs_ltc_clients", "hfs_ltc_providers", "hfs_spenddown",
                         "hfs_spousal2026", "hfs_spousal2027", "hfs_pna2024", "hfs_elderly", "hfs_fed_medicaid_faq",
                         "hfs_mcg_apply", "hfs_mcg_manage", "abe_apply_form",
-                        "il_89iac_120_381", "il_89iac_120_385", "il_89iac_120_61", "il_89iac_120_382",
+                        "il_89iac_120_381", "il_89iac_120_385", "il_89iac_120_61", "il_89iac_113_248", "il_89iac_120_382",
                         "il_89iac_120_384",
                         "hfs_renewing"),
         "body": [
@@ -3729,18 +3731,27 @@ GUIDES = [
                 "determined to be eligible for Medical Assistance.&rdquo; Ask the "
                 "nursing facility's business office or the DHS caseworker whether a "
                 "later change applies before relying on that figure.</p>",
-                "<p>A parent who expects to go home again can keep more. HFS&rsquo;s "
-                "long term care rule, 89 Ill. Adm. Code 120.61(f)(8), allows "
+                "<p>A parent on Medicaid in a nursing home who has no spouse or "
+                "dependent children at home, and whose doctor expects them to return "
+                "home within six months, may keep more of their income to hold on to "
+                "the home. HFS&rsquo;s long term care rule, 89 Ill. Adm. Code "
+                "120.61(f)(8), allows "
                 "&ldquo;Amounts to maintain a residence in the community for up to "
                 "six months&rdquo; when the person has no spouse or dependent children "
                 "in the home and &ldquo;a physician has certified that the stay in the "
                 "facility is temporary and the individual is expected to return home "
                 "within six months&rdquo;. The amount is not the actual rent: the rule "
                 "bases it on the rent or property expense and the utility expenses "
-                "that HFS&rsquo;s AABD MANG standard would allow if the person were "
-                "at home. If your parent&rsquo;s stay is meant to be short, ask the "
-                "doctor about the certification and ask the DHS caseworker to apply "
-                "this deduction.</p>",
+                "that the AABD MANG standard (89 Ill. Adm. Code 113.248 and 113.249) "
+                "would allow if the person were at home. Section 113.248 sets the "
+                "rent part as &ldquo;the actual cost of rent, not to exceed "
+                "$97.00&rdquo;, and the same limit for property expenses on a home "
+                "the person owns; utilities are counted separately. If your parent "
+                "has no spouse or dependent children at home and is expected to "
+                "return home within six months, ask the doctor to certify that the "
+                "stay is temporary, and ask the DHS caseworker to apply this "
+                "deduction. For a parent with a spouse at home, the spousal "
+                "allowances above are the rule to ask about.</p>",
             ]),
             ("After approval: renewal", [
                 "<p>Approval is not the end of the paperwork. HFS&rsquo;s renewal page "
