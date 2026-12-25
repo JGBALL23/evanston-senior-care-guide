@@ -560,6 +560,25 @@
    "status": "waiting_on_data",
    "not_before_utc": "2026-12-26T16:00Z",
    "found_utc": "2026-12-25T14:07Z"
+  },
+  {
+   "id": "ACQ-1774",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "key": "after-merge:532",
+   "title": "Package #532 and re-cut #540 merged: confirm contents live and recorded",
+   "task": "Package #532 merged 2026-12-25T15:33:52Z and re-cut #540 at 15:40:45Z (gh api). Contains 497-535 except the OUT items (504, 518, ...): GitHub shows each closed and merged at 15:33:52-53Z; 537-539 merged with #540. ops/live.json: main 5680314 published 16:31Z, 47 pages checked. Merged numbers cleared from the lanes' open_prs by the monitor. Confirm each contained PR, clear controller/package batch/accuracy where they name one of them, sort out the owner_review_needed lines that described the package, confirm one added page live against main's _dist, and check live.json for a held commit.",
+   "done_when": "contained PRs confirmed merged and recorded; batch and accuracy cleared; owner_review_needed lines about #532 updated; one added page confirmed live",
+   "workstream": "technical",
+   "evidence": "gh api pulls/497-540 (25 Dec 19:43Z); ops/live.json main 56803147 published 16:31Z; monitor cse_014eaiSe2Xjh7PoEpEZFTgsm",
+   "expected_tour_acquisition_value": "confirms the owner's merged pages are live for families",
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "status": "ready",
+   "found_utc": "2026-12-25T19:43Z"
   }
  ],
  "completed": [
@@ -47286,12 +47305,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe2Xjh7PoEpEZFTgsm",
-   "utc": "2026-12-25T19:42Z",
+   "utc": "2026-12-25T19:43Z",
    "since_utc": "2026-12-25T19:42Z",
-   "stock_ready_start": 44
+   "stock_ready_start": 44,
+   "time_s": {
+    "monitor": 115
+   },
+   "mark_utc": "2026-12-25T19:43:55Z"
   },
   "monitor": {
-   "last_utc": "2026-12-25T07:59Z"
+   "last_utc": "2026-12-25T19:43Z"
   },
   "sessions": [
    {
@@ -58720,7 +58743,9 @@
    },
    "released_1220": "#444 (hello@ as the public contact in every page footer and on the sourcing page) left the excluded list at 2026-12-20T22:20Z: gates 1 (19:27Z), 2 (19:42Z) and 5 (17:35:47Z) of ops/operator/sender-transition.md are recorded as passed (owner_decisions 2026-12-20T16:43Z). It goes into the next cut (queue task with the key package-444-hello-20261220). #445 (the privacy notice's removal address; the audit's branch claude/privacy-contact-hello) is released by the same gates (owner_decisions 2026-12-20T17:32Z) but STAYS ON THE EXCLUDED LIST so that no cut carries it: the supervising session merges it as its own pull request right after the package of 21 Dec, in the same publish. #445's head is 963d312c since 2026-12-20T22:24Z: one commit of the supervising session, in which the dated note in the page's source says 'the earlier Gmail address' instead of spelling it; the visible notice is unchanged, staged/privacy.html and _dist/privacy.html are byte-identical and node test.js passes 838 of 838. A 'hold 445' of the owner, or #445 closed by him, before the day block of 21 Dec stops the merge.",
    "released_1221": "#445 (the privacy notice's removal address) was merged by the supervising session as its own pull request at 2026-12-21T15:21Z, right after package #449 (15:16Z); both are live since 15:34Z. It leaves the excluded list. No 'hold 445' was on record (owner_decisions read at 15:11Z and 15:20Z).",
-   "supervisor_note_1222": "2026-12-22T15:30Z merged by the supervising session at the cut's own head c94eff1c (main cec82649, tree 8232867b = the tree my suites, browser gate, quotation and number checks ran on); live with the 16:27Z publish. The ten pull requests it carried show as merged. PACKAGES ARE MERGED BY THE SUPERVISING SESSION AT THE DAY BLOCK (15:10Z), every day, under the owner's standing yes; a built pull request waits for the next cut, not for the owner. Nothing of line D (#432 to #439, #418, #384) goes into a cut before his yes; #307 (line C) the same. LINE E IS RELEASED (owner's words of 22 Dec 14:58Z) but #428 itself is never merged (it carries #427): the re-cut named in task elderwerks-listing-recut-20261222 goes into the package of 23 Dec."
+   "supervisor_note_1222": "2026-12-22T15:30Z merged by the supervising session at the cut's own head c94eff1c (main cec82649, tree 8232867b = the tree my suites, browser gate, quotation and number checks ran on); live with the 16:27Z publish. The ten pull requests it carried show as merged. PACKAGES ARE MERGED BY THE SUPERVISING SESSION AT THE DAY BLOCK (15:10Z), every day, under the owner's standing yes; a built pull request waits for the next cut, not for the owner. Nothing of line D (#432 to #439, #418, #384) goes into a cut before his yes; #307 (line C) the same. LINE E IS RELEASED (owner's words of 22 Dec 14:58Z) but #428 itself is never merged (it carries #427): the re-cut named in task elderwerks-listing-recut-20261222 goes into the package of 23 Dec.",
+   "merged_utc": "2026-12-25T15:33Z",
+   "recut_merged_note": "#540 (re-cut of 25 Dec: 4 new guides, Medicare split; carried #537-#539) merged 2026-12-25T15:40:45Z; live with the 16:31Z publish (ops/live.json main 5680314). Recorded by monitor cse_014eaiSe2Xjh7PoEpEZFTgsm."
   },
   "next_discovery": "Next due: monitor at 19:59Z; the first Search Console read whose period ends after 27 Dec reopens town pages, easier local searches and rule questions; 28 Dec sends test the keeper accuracy notes. Waiting on Joseph: lines C, D, F, the way of earning, the local-press essay and the neighbourhood network.",
   "addenda": [
@@ -58921,31 +58946,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     498,
-     499,
-     500,
-     501,
-     502,
-     503,
-     504,
-     505,
-     506,
-     507,
-     508,
-     509,
-     510,
-     511,
-     512,
-     513,
-     514,
-     515,
-     516,
-     517,
      518,
-     519,
-     520,
-     521,
-     522,
      544
     ],
     "owner_open": 29,
@@ -59010,11 +59011,9 @@
      435,
      436,
      437,
-     438,
-     497,
-     536
+     438
     ],
-    "owner_open": 10,
+    "owner_open": 8,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-25T17:28Z",
     "last_plan_result": "25 Dec 17:3xZ: read Search Console in this launch's payload (read 23 Dec, 23 Nov-20 Dec) and the 24 Dec read in outcomes. Zero-click pages with impressions: does-medicare-pay-for-senior-care (969) is cut and split in #522, payer pages #503; titles of 7 pages in #497 and 5 in #492 wait their 28-day …",
@@ -59031,21 +59030,9 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      307,
-     496,
-     523,
-     525,
-     526,
-     527,
-     528,
-     529,
-     530,
-     531,
-     533,
-     534,
-     535,
      542
     ],
-    "owner_open": 14,
+    "owner_open": 2,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-25T14:44Z",
     "last_plan_result": "Crawl of the live site 25 Dec 14:50Z: 150 sitemap URLs all 200; every internal href/src on them resolves 200. Outbound non-200: fonts preconnect roots (expected), dol.gov and desplainesil.gov 403 to scripts (bot blocks; medicaid.gov PDF 200 via curl), ilga.gov unreachable from this sandbox (TLS/tim…",
@@ -59102,6 +59089,24 @@
    }
   ],
   "outcomes": [
+   {
+    "to": "2026-12-25",
+    "days": 7,
+    "days_with_rows": 7,
+    "qualified_visitors": 8,
+    "by_source": {
+     "facebook": 0,
+     "referral": 0,
+     "search": 2,
+     "other": 6
+    },
+    "inquiries": 0,
+    "tour_form_views": 0,
+    "org_replies_total": 56,
+    "placements_live_total": 2,
+    "tours_confirmed": "unverified",
+    "recorded_utc": "2026-12-25T19:43Z"
+   },
    {
     "to": "2026-12-23",
     "days": 7,
@@ -59538,24 +59543,6 @@
     "placements_live_total": 0,
     "tours_confirmed": "unverified",
     "recorded_utc": "2026-11-24T18:25Z"
-   },
-   {
-    "to": "2026-11-23",
-    "days": 7,
-    "days_with_rows": 2,
-    "qualified_visitors": 5,
-    "by_source": {
-     "facebook": 5,
-     "referral": 0,
-     "search": 0,
-     "other": 0
-    },
-    "inquiries": 0,
-    "tour_form_views": 0,
-    "org_replies_total": 0,
-    "placements_live_total": 0,
-    "tours_confirmed": "unverified",
-    "recorded_utc": "2026-11-23T15:25Z"
    }
   ],
   "log": [
