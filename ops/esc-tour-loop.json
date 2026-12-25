@@ -47114,18 +47114,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaq64prQCZpwUyfaZY",
-   "utc": "2026-12-25T15:05Z",
+   "utc": "2026-12-25T15:07Z",
    "since_utc": "2026-12-25T14:42Z",
    "stock_ready_start": 41,
    "time_s": {
     "planning": 126,
-    "tasks": 1288
+    "tasks": 1288,
+    "projects": 97
    },
-   "mark_utc": "2026-12-25T15:05:34Z",
+   "mark_utc": "2026-12-25T15:07:11Z",
    "deliverables": [
     "verification:ops/reviews/live/illinois-nursing-home-resident-rights.md",
     "verification:ops/reviews/live/illinois-nursing-home-resident-rights.md",
-    "pr:536"
+    "pr:536",
+    "project:PJ13 measure",
+    "project:PJ28 distribution"
    ],
    "productive_min": 9
   },
@@ -79247,7 +79250,7 @@
     "metric": "Pages of the site Bing shows for site:evanstonseniorcareguide.com (baseline 0, 10 Dec 2026); bingbot requests and bing.com or duckduckgo.com referrers in Netlify's 24-hour log.",
     "why": "10 Dec 2026: bing.com shows no page of the site for site: and 'There are no results' for the quoted name; 3 Dec 2026 (F380): DuckDuckGo 0 results for site: and absent from its top 10 for the two queries where Google ranks the guide 7.6 and 13.6; 27 Nov 2026 (F17): last IndexNow submission 18 Nov (33 URLs), main now has 87 sitemap URLs; the IndexNow key file is live (200, 10 Dec). The decision drafted on S10 on 27 Nov was never put in front of anyone.",
     "plan": "1 (10 Dec, done): the exact IndexNow submission of main's 87 sitemap URLs prepared for the supervising session (ops/proposals/indexnow-2026-12-10.md and .json) and the line put in tomorrow's package. 2 The supervising session submits (free, no account) and, if the owner agrees, adds the same step to the publish-after-merge task. 3 Read at +7 and +14 days after an accepted submission: Bing site: count, bingbot and Bing/DDG referrers. 4 Still 0 at +14 days: one ONLY YOU line for the Bing Webmaster Tools sign-in, then stop.",
-    "next_step": "Next read 25 Dec 2026 (+14 days): Bing site: count, bingbot count, Bing/DDG referrers, and the five-question answer panel; if Bing still shows 0 pages, the kill rule applies: one ONLY YOU line for Bing Webmaster Tools sign-in, then stop.",
+    "next_step": "Package cut of 26 Dec 14:00Z: one ONLY YOU line (Bing Webmaster Tools sign-in with the sitemap). Then stop the project (kill rule), unless a monitoring pass finds bingbot or Bing/DDG referrers in Netlify's log first.",
     "kill_when": "14 days after an accepted IndexNow submission Bing still shows no page of the site: record it, one Webmaster Tools line for the owner, stop.",
     "stage": "measure",
     "priority": 2,
@@ -79278,11 +79281,17 @@
       "run": "cse_014eaiScAxgJM2DEpqHjaG4Q",
       "result": "Read 18 Dec 2026 (+7 days after the accepted IndexNow submission of 11 Dec), artifact this record: bing.com 'site:evanstonseniorcareguide.com' (US, en-US, automated client) shows no page of the site and falls back to unrelated results (YouTube help pages), i.e. 0 pages (baseline 0); bing.com quoted name 'Evanston Senior Care Guide': the site absent from the top 9 (directories and the City's pages hold them). Netlify 24-hour log (site e25a95a5, to 01:57Z): bingbot/2.0 made 61 requests with 0 errors, so Bing crawls but does not show; no bing.com or duckduckgo.com referrer in the top 30 referrers (Google appears). DuckDuckGo html endpoint returned no result list to this client (unreadable, not zero). The answer-panel half of the step (five questions of ops/research/assumption-families-start-on-google-2026-12-11.md) was not run this session.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-25T15:07Z",
+      "run": "cse_014eaiSaq64prQCZpwUyfaZY",
+      "result": "+14-day read, 25 Dec 2026 15:10Z (worker): bing.com queried by script for site:evanstonseniorcareguide.com, \"evanstonseniorcareguide.com\" and \"Evanston Senior Care Guide\": no result in any of the three names the site (Bing answers scripted clients with loosely related results, so this is a strong sign, not a count; the quoted brand name returning the city's and Wikipedia's pages and not the guide agrees with the 10 Dec baseline of 0). DuckDuckGo's html endpoint answered 202 with no results page (unreadable). bingbot requests and Bing/DDG referrers not read this session (Netlify's 24-hour log; no Netlify read made). Kill rule met on the evidence there is: one ONLY YOU line for the owner, Bing Webmaster Tools sign-in (his Microsoft account; free; it shows the index state and accepts the sitemap), goes into the next package cut, then the project stops.",
+      "stage": "measure"
      }
     ],
     "lens": "local-seo",
-    "not_before_utc": "2026-12-25T15:00Z",
-    "updated_utc": "2026-12-18T01:57Z"
+    "not_before_utc": "2026-12-26T14:00Z",
+    "updated_utc": "2026-12-25T15:07Z"
    },
    {
     "name": "From a kind reply to a listing: offices that keep a residents' resource page",
@@ -79905,7 +79914,7 @@
     "metric": "Genuine visitors to the new guide after it is live, by source; its tour-path steps (assessment starts, tour-form views, tour requests); Search Console impressions for its queries in Make's weekly read. Baseline 0 (page not built).",
     "why": "12 Dec 2026: Census ACS 2020-2024 table B09020 for Evanston city (Census Reporter): 5,042 of 14,153 residents 65+ live alone (36%). Web results 12 Dec 2026 for a solo ager's question (who signs, power of attorney, emergency contact, Illinois): national magazines and Illinois Legal Aid Online's power-of-attorney pages; a 2025 Society of Actuaries survey of solo agers (37% have a medical power of attorney, 31% a financial one); no Illinois or Evanston page answers the senior-living decision for someone without family. No guide on main or drafts and no record in this repository covers the segment (parent-living-alone-lonely-illinois is written for the adult child about loneliness). Unlike every other segment here the reader is the person who tours.",
     "plan": "1 Build the guide on drafts under ROUTINE.md (ACQ-901), independent reader, corrections verified. 2 It enters the next publish batch once its packet is verified. 3 When live: IndexNow and a Search Console request via NEXT.md OTHER; a one-question email (ask, don't offer) to the offices that meet older adults living alone (senior centre, township and Area Agency on Aging lines already in the record are checked by domain hash first) only after the page is live. 4 Read visitors and tags 28 days after it is live.",
-    "next_step": "Next: the operator ships em-1218L01 from 18 Dec once the page answers 200; read replies and em-1218L01 and page visitors at +7 days (25 Dec).",
+    "next_step": "Read at the first Search Console read whose period ends after 3 Jan 2027: the page's impressions, clicks and queries (does any name living alone or no family); any reply to em-1218L01. Kill rule unchanged (eight weeks live, fewer than 5 genuine visitors and no query naming the situation).",
     "kill_when": "Eight weeks after the page is live with fewer than 5 genuine visitors and no Search Console query naming the situation: record why and stop.",
     "id": "PJ28",
     "status": "waiting",
@@ -79936,11 +79945,17 @@
       "run": "cse_014eaiSf8eMr19XW9fB52qaK",
       "result": "13 Dec 2026: step 3 prepared ahead of go-live: one-question email em-1218L01 to Little Brothers - Friends of the Elderly Chicago (visiting programmes for people 70+ living alone; fact and general address read on its own pages today), with the solo-ager page tagged; not before 18 Dec 14:30Z, only once the page answers 200 (batch #279). Packet ops/proposals/pj28-solo-ager-question-2026-12-13.md. Of nine candidate organisations of the class, one qualified (three sites expired or parked, two did not resolve, two no older-adult programme, one unreadable, one a home-care seller): the class near Evanston is thin, so this is read with the questions class, not as a test of its own.",
       "stage": "distribution"
+     },
+     {
+      "utc": "2026-12-25T15:07Z",
+      "run": "cse_014eaiSaq64prQCZpwUyfaZY",
+      "result": "+7-day read, 25 Dec 2026 (worker): em-1218L01 (sent 18 Dec 15:32Z, ops/state.json) has no reply on record in ops/state.json. The page senior-living-no-family-nearby-illinois: Search Console read of 23 Dec (23 Nov-20 Dec) shows 7 impressions, 0 clicks, average position 4.0 (ops/cloud.json search_console_pages). Visitors to the page not readable for 19-23 Dec (Netlify keeps 24 hours; lesson of 25 Dec). FACT: it ranks near the top for the few searches it shows for; UNKNOWN: whether those searchers are solo agers near Evanston.",
+      "stage": "distribution"
      }
     ],
     "lens": "markets",
-    "not_before_utc": "2026-12-25T15:00Z",
-    "updated_utc": "2026-12-13T05:53Z"
+    "not_before_utc": "2027-01-05T15:00Z",
+    "updated_utc": "2026-12-25T15:07Z"
    },
    {
     "name": "Cameras in assisted living rooms: the new Illinois right, answered for families",
