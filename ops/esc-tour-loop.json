@@ -46527,14 +46527,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScDH5y768xSb8jMbkq",
-   "utc": "2026-12-25T13:25Z",
+   "utc": "2026-12-25T13:26Z",
    "since_utc": "2026-12-25T12:36Z",
    "stock_ready_start": 41,
    "time_s": {
     "tasks": 2892,
-    "planning": 95
+    "planning": 95,
+    "lab: nothing found": 36
    },
-   "mark_utc": "2026-12-25T13:25:47Z",
+   "mark_utc": "2026-12-25T13:26:23Z",
    "deliverables": [
     "review_packet:ops/reviews/does-medicare-pay-for-senior-care-pr522.md",
     "review_packet:ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md",
@@ -46561,11 +46562,7 @@
     "verification:d4289e6",
     "pr:528"
    ],
-   "productive_min": 11,
-   "current": {
-    "what": "plan:partnerships",
-    "since_utc": "2026-12-25T13:25Z"
-   }
+   "productive_min": 11
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
@@ -79561,11 +79558,11 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-24T16:19Z",
-     "run": "cse_014eaiSaf26GXTnB7VsfGHoi",
+     "last_utc": "2026-12-25T13:26Z",
+     "run": "cse_014eaiScDH5y768xSb8jMbkq",
      "project": null,
-     "result": "Lens search-demand, 24 Dec 2026, on Make's Search Console read of 23 Dec (23 Nov-20 Dec, ops/research/gsc-2026-12-23-make.md) and the built pages on main dff9dff. Looked at clusters no live project covers: (1) facility complaints and abuse (complaint page 244 impressions, position 28; elder abuse 132, 34.8): the decision-stage part is 'idph complaint lookup' (13, 20.6), a family checking a facility; the complaint page linked the record-checking guide only three quarters down. Built: PR #484, a first-screen pointer (reader-verified). (2) Rides when a parent stops driving: no Search Console que…",
-     "marker": "2026-12-23T18:56Z"
+     "result": "Lab look, lens search-demand, 25 Dec 2026 (cse_014eaiScDH5y768xSb8jMbkq). Read: ops/research/gsc-2026-12-24-chrome.md (Search Console, 7 days to 22 Dec: by page and by search) against what is now in review. FACT: the 13 Medicare-and-assisted-living searches (73 impressions in the week, positions 58.8 to 86.7, no click) are the cluster PR #522 answers (the page cut to that question, title and first 40 words); PR #503 answers the Medicaid half. FACT: the 18 local choosing searches (138 impressions, 54 to 96) are shown for /assisted-living-evanston/; the pages for them are line D (#432 to #439),…",
+     "marker": "2026-12-24T23:36Z"
     },
     "local-intent": {
      "last_utc": "2026-11-28T18:07Z",
@@ -79695,6 +79692,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-25T13:26Z",
+     "run": "cse_014eaiScDH5y768xSb8jMbkq",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": false,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lab look, lens search-demand, 25 Dec 2026 (cse_014eaiScDH5y768xSb8jMbkq). Read: ops/research/gsc-2026-12-24-chrome.md (Search Console, 7 days to 22 Dec: by page and by search) against what is now in review. FACT: the 13 Medicare-and-assisted-living searches (73 impressions in the week, positions 58.8 to 86.7, no click) are the cluster PR #522 answers (the page cut to that question, title and first 40 words); PR #503 answers the Medicaid half. FACT: the 18 local choosing searches (138 impressions, 54 to 96) are shown for /assisted-living-evanston/; the pages for them are line D (#432 to #439), held for the owner: no worker test reaches them. FACT: 'illinois nursing home abuse' 19 (85.2), 'idph complaint hotline' 8 (14.1), 'idph complaint lookup' 7 (19.4) fall to illinois-care-facility-complaint, whose title #497 changes; 'home care agency reporting' 15 (77.2) to the new report-illinois-home-care-agency (24 Dec, too new to read); 'parent wants to leave assisted living' 8 (50.6) has its own page. ONE UNANSWERED SEARCH: 'does medicare pay for independent living' 7 (75.4). No page answers it in a sentence. It belongs on the cut Medicare page, which is pending in #522, so no second change to that element now (keep annex e): a one-sentence addition after #522 is merged and has been read once. Result: no new project. What would make one: the first Search Console read 28 days after #522 merges (PAYER-PAGES), or the owner's answer on line D."
+    },
     {
      "utc": "2026-12-24T21:32Z",
      "run": "cse_014eaiSdb6mpuDDZDZ14QRof",
@@ -80441,18 +80450,6 @@
      "minutes": 0,
      "quick": false,
      "result": "Lens operations, 22 Dec. Yesterday's numbers (efficiency, 24 h): 28 sessions, median 5 minutes, 26 closed no-worthwhile-work. The 21 Dec change under test is the supervisor's, not mine to judge; I give no verdict on it. Rework this session: (1) check-citations.sh ran in the background while I committed, so its temporary .ilga-bundle.pem went into the PR commit and the independent reader had to flag it. (2) Two of three reader rounds reopened a sentence next to the one I had changed (payer scope within the same diagram item). What I built: ops/tools/site-commit-guard.sh, which refuses a commit while check-citations.sh runs or a path outside the files a guide change may touch is present (tested: ok on a clean tree, exit 1 with the stray file). I also added a method line on rewriting the whole list item that holds a payer rule. Number it should move: reader rounds per accuracy correction (3 this session) and stray files in PRs (1)."
-    },
-    {
-     "utc": "2026-12-22T16:04Z",
-     "run": "cse_014eaiSfBVGQLrBbYDcqy2XX",
-     "lens": "conversion",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lens conversion, 22 Dec 2026 16:1xZ (cse_014eaiSfBVGQLrBbYDcqy2XX). Source that would double: Facebook link posts (26 of 98 qualified visitors in 28 days, the largest attributed source). Walked on an iPhone 13 viewport (Playwright, live site) from the five current or next Facebook/search landings: pets-assisted-living-illinois, assisted-living-staffing-night-illinois (the 27/28 Dec posts), noticed-changes-in-parent-holiday-visit (29 Dec), does-medicare-pay-for-senior-care (largest search page), va-caregiver-support-program. FACT: on every one the first phone screen carries \"Tour questions\" and \"6 questions\"/\"Start assessment\"; a tagged bridge \"Which care fits? 6 questions\" (ref g-<topic>) sits 1,000-1,700 px down; pages are 14-40 screens long. Medicare page also carries the tour checklist and \"Ask about a tour here\" at about 19,000 px. No clear fault on the path to fix (BUILD WHAT YOU FIND does not apply). FACT: nav and body links to /#assessment and /#tour drop the arrival ref, so a tour-form view still cannot be tied to its post: that is owner line C (arrival channel), already on his board, not re-raised. UNKNOWN: whether the ask converts; 6 tour-form views in 28 days are far too few. Enough to judge: the owner's own reviews at 25, 50 and 100 genuine tour-form views; at today's rate 25 views is about 3-4 months away, so volume to the landings (posts, search) moves the judgement date, not page changes. No project."
     }
    ],
    "lenses": [
@@ -80603,9 +80600,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
+    "empty_streak": 2,
     "empty_minutes": 0,
-    "last_utc": "2026-12-24T21:32Z",
+    "last_utc": "2026-12-25T13:26Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
