@@ -595,21 +595,6 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1720",
-   "task": "Review does-medicare-pay-for-senior-care under the review rules (PR #522, branch claude/medicare-split-20261225, commit 3fe4ec4)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:does-medicare-pay-for-senior-care:3fe4ec4",
-   "priority": 1,
-   "evidence": "PR #522 commit 3fe4ec4 (ACQ-1659 split)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/does-medicare-pay-for-senior-care-pr522.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-25T12:45Z"
-  },
-  {
    "id": "ACQ-1721",
    "task": "Review does-medicare-pay-for-nursing-home-care under the review rules (PR #522, branch claude/medicare-split-20261225, commit 3fe4ec4)",
    "workstream": "build",
@@ -623,6 +608,21 @@
    "done_when": "packet at ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-12-25T12:45Z"
+  },
+  {
+   "id": "ACQ-1722",
+   "task": "Verify the addition to illinois-medicaid-long-term-care (PR #523, commit 1a781fd on claude/medicaid-ltc-help-cook-20261225)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-long-term-care:1a781fd",
+   "priority": 1,
+   "evidence": "PR #523 commit 1a781fd (ACQ-1630 page 2)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-25T12:51Z"
   }
  ],
  "completed": [
@@ -44909,6 +44909,33 @@
    },
    "done_utc": "2026-12-25T12:35Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1720",
+   "task": "Review does-medicare-pay-for-senior-care under the review rules (PR #522, branch claude/medicare-split-20261225, commit 3fe4ec4)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:does-medicare-pay-for-senior-care:3fe4ec4",
+   "priority": 1,
+   "evidence": "PR #522 commit 3fe4ec4 (ACQ-1659 split)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/does-medicare-pay-for-senior-care-pr522.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-25T12:45Z",
+   "result": "Independent reader (agent in this session) reviewed does-medicare-pay-for-senior-care at 3fe4ec4 (PR #522). Quotations 22/22 found, 19 cited pages read; claims scope-checked 47; scope defects 2 (the Medicare Advantage sentence read as covering hospice and home health; the short skilled-stay sentence gave Original Medicare's schedule to everyone and 'nothing from day 101' could be misread). Verdict: publish-ready after corrections. Five recommended additions. Corrections to be applied in one commit with the nursing-home page's, then one verify.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "sources": [
+    "ops/reviews/does-medicare-pay-for-senior-care-pr522.md"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/does-medicare-pay-for-senior-care-pr522.md"
+   },
+   "done_utc": "2026-12-25T12:51Z"
   }
  ],
  "blocked": [],
@@ -44919,7 +44946,7 @@
   "picked": "ACQ-1711 done; ACQ-1712 done; ACQ-1713 done; ACQ-1714 done (reopened, corrected); ACQ-1715 done; ACQ-1716 done (reopened, corrected); ACQ-1717 done (corrected); ACQ-1718 done; ACQ-1719 done; ACQ-1649 done; ACQ-1660 done; ACQ-1659 ready (progress noted)",
   "why": "Worked: #495 confirmed live; ten flagged quotations stand at their sources; 3 Illinois rule answers as reader-verified PRs #519-#521; stopped: context-full; resume: package cut 14:00Z"
  },
- "last_verified_action": "ACQ-1719 done 2026-12-25T12:35Z: Reader (agent in cse_014eaiSbxmxWMLXFaE9SWfQM) checked c520f72: 19/19 found; both scope corrections and both additions match 210 ILCS 9/76, 45/2-213 and 45/1-1…",
+ "last_verified_action": "ACQ-1720 done 2026-12-25T12:51Z: Independent reader (agent in this session) reviewed does-medicare-pay-for-senior-care at 3fe4ec4 (PR #522). Quotations 22/22 found, 19 cited pages read; claims…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -46007,17 +46034,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScDH5y768xSb8jMbkq",
-   "utc": "2026-12-25T12:46Z",
+   "utc": "2026-12-25T12:51Z",
    "since_utc": "2026-12-25T12:36Z",
    "stock_ready_start": 41,
    "current": {
-    "what": "ACQ-1721",
-    "since_utc": "2026-12-25T12:45Z"
+    "what": "ACQ-1722",
+    "since_utc": "2026-12-25T12:51Z"
    },
    "time_s": {
-    "tasks": 641
+    "tasks": 941
    },
-   "mark_utc": "2026-12-25T12:46:41Z"
+   "mark_utc": "2026-12-25T12:51:41Z",
+   "deliverables": [
+    "review_packet:ops/reviews/does-medicare-pay-for-senior-care-pr522.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
