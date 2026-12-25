@@ -615,9 +615,11 @@
    "executor": "worker (research and preparation only)",
    "done_when": "the page (or the review pull request) passes the five checks and the quotation checker, an independent reader's packet with counts and verdict exists, and its corrections are verified",
    "score": 4.0,
-   "status": "ready",
+   "status": "waiting_on_data",
    "priority": 2,
-   "found_utc": "2026-12-25T23:27Z"
+   "found_utc": "2026-12-25T23:27Z",
+   "not_before_utc": "2026-12-26T14:00Z",
+   "note": "25 Dec 23:3xZ (cse_014eaiSdindUWXQ3LzjxsLSA): the statute this page rests on is on ilga.gov, which answers nothing to this environment (curl HTTP 000); ilga.gov is also not an allowed citation host on drafts, so the page would go as a review pull request against main (where ilga.gov is allowed). Retry from a session that can open ilga.gov."
   },
   {
    "id": "ACQ-1788",
@@ -634,9 +636,11 @@
    "executor": "worker (research and preparation only)",
    "done_when": "the page (or the review pull request) passes the five checks and the quotation checker, an independent reader's packet with counts and verdict exists, and its corrections are verified",
    "score": 4.0,
-   "status": "ready",
+   "status": "waiting_on_data",
    "priority": 2,
-   "found_utc": "2026-12-25T23:27Z"
+   "found_utc": "2026-12-25T23:27Z",
+   "not_before_utc": "2026-12-26T14:00Z",
+   "note": "25 Dec 23:3xZ (cse_014eaiSdindUWXQ3LzjxsLSA): the statute this page rests on is on ilga.gov, which answers nothing to this environment (curl HTTP 000); ilga.gov is also not an allowed citation host on drafts, so the page would go as a review pull request against main (where ilga.gov is allowed). Retry from a session that can open ilga.gov."
   },
   {
    "id": "ACQ-1789",
@@ -671,6 +675,21 @@
    "done_when": "packet at ops/reviews/new-guardian-of-parent-illinois.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-12-25T23:33Z"
+  },
+  {
+   "id": "ACQ-1792",
+   "task": "Verify PR #551 (va-aid-and-attendance-benefit: free help from accredited VSO representatives and Illinois' Veteran Service Officers; when a fee is allowed), demand study 2 row 10",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:va-aid-and-attendance-benefit:3d1e1a4",
+   "priority": 1,
+   "evidence": "commit 3d1e1a4 on claude/va-free-help-20261225, PR #551",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source by an independent reader; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-25T23:36Z"
   }
  ],
  "completed": [
@@ -47678,14 +47697,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdindUWXQ3LzjxsLSA",
-   "utc": "2026-12-25T23:33Z",
+   "utc": "2026-12-25T23:36Z",
    "since_utc": "2026-12-25T22:27Z",
    "stock_ready_start": 50,
    "time_s": {
-    "tasks": 3709,
+    "tasks": 3829,
     "planning": 206
    },
-   "mark_utc": "2026-12-25T23:32:15Z",
+   "mark_utc": "2026-12-25T23:34:15Z",
    "productive_min": 21,
    "deliverables": [
     "review_packet:ops/reviews/free-legal-help-older-parent-cook-county.md",
@@ -47701,8 +47720,8 @@
     "pr:PR #550"
    ],
    "current": {
-    "what": "ACQ-1791",
-    "since_utc": "2026-12-25T23:33Z"
+    "what": "ACQ-1792",
+    "since_utc": "2026-12-25T23:36Z"
    }
   },
   "monitor": {
@@ -59441,9 +59460,10 @@
     "open_prs": [
      307,
      542,
-     550
+     550,
+     551
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-25T19:45Z",
     "last_plan_result": "After the 15:33-15:40Z merge of #532/#540 (live 16:31Z): crawl of the live sitemap 155 URLs all 200, sitemap equals main's _dist, robots ok, 15 linked non-sitemap internal targets all 200, no broken internal link; main test.js 840/840, check-guides 11977/0. No defect, nothing to fix.",
