@@ -46644,10 +46644,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-25T21:59Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 23 Dec, period to 20 Dec)",
-  "picked": "none",
-  "why": "Worked: X11 directory read recorded, distribution and search planned +0; stopped: no-worthwhile-work; resume: SC read after 27 Dec, a reply, an owner decision or the 26 Dec package"
+  "utc": "2026-12-25T23:41Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Make API fire with GSC payload read 2026-12-23)",
+  "picked": "ACQ-1775 blocked (privacy notice outside worker limits; procedure page prepared); ACQ-1776 done; ACQ-1777 done; ACQ-1778 done; ACQ-1779 done; ACQ-1780 done; ACQ-1781 waiting_on_data (two readers passed; package cut 26 Dec); ACQ-1782 done; ACQ-1783 done; ACQ-1784 done; ACQ-1785 done; ACQ-1786 done; ACQ-1787 waiting_on_data (ilga.gov unreachable); ACQ-1788 waiting_on_data (ilga.gov unreachable); ACQ-1789 done; ACQ-1790 done; ACQ-1791 done; ACQ-1792 done; ACQ-1793 done",
+  "why": "Worked: legal-help page PR #547 + 6 verify items; demand study 2; 4 statewide guides reviewed, verified, in publish batch #549; live improvements #550, #551; #548 two readers pass; stopped: context-full; resume: next session continues"
  },
  "last_verified_action": "ACQ-1792 done 2026-12-25T23:40Z: PR #551: two independent reader checks. 3d1e1a4 reopened on one clause (the IDVA page links to a county list and a support-request form rather than listing off…",
  "last_stop": {
@@ -47736,38 +47736,134 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdindUWXQ3LzjxsLSA",
-   "utc": "2026-12-25T23:41Z",
-   "since_utc": "2026-12-25T22:27Z",
-   "stock_ready_start": 50,
-   "time_s": {
-    "tasks": 4231,
-    "planning": 206
-   },
-   "mark_utc": "2026-12-25T23:40:57Z",
-   "productive_min": 23,
-   "deliverables": [
-    "review_packet:ops/reviews/free-legal-help-older-parent-cook-county.md",
-    "verification:ops/reviews/free-legal-help-older-parent-cook-county.md",
-    "publish_pr:PR #547",
-    "review_packet:ops/reviews/illinois-tax-on-parent-retirement-income.md",
-    "verification:ops/reviews/illinois-tax-on-parent-retirement-income.md",
-    "review_packet:ops/reviews/leave-nursing-home-go-home-medicaid-illinois.md",
-    "verification:ops/reviews/leave-nursing-home-go-home-medicaid-illinois.md",
-    "research_report:ops/research/demand-study-2-2026-12-25.md; drafts c11e189, c81886c",
-    "review_packet:ops/reviews/illinois-medicaid-immigrant-parent-care.md",
-    "verification:ops/reviews/illinois-medicaid-immigrant-parent-care.md",
-    "pr:PR #550",
-    "review_packet:ops/reviews/new-guardian-of-parent-illinois.md",
-    "verification:ops/reviews/new-guardian-of-parent-illinois.md",
-    "guide:drafts af72949; PR #549",
-    "verification:ops/reviews/live/va-aid-and-attendance-benefit.md; PR #551"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-25T19:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdindUWXQ3LzjxsLSA",
+    "start_utc": "2026-12-25T22:27Z",
+    "end_utc": "2026-12-25T23:41Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (Make API fire with GSC payload read 2026-12-23)",
+    "time_by_kind": {
+     "tasks": 71,
+     "planning": 3,
+     "close": 0
+    },
+    "helper": {
+     "calls": 141,
+     "chars": 204281,
+     "status_calls": 3,
+     "status_chars": 68286,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach",
+      "package",
+      "review"
+     ],
+     "annex_chars": 39598
+    },
+    "outcome": "Worked: legal-help page PR #547 + 6 verify items; demand study 2; 4 statewide guides reviewed, verified, in publish batch #549; live improvements #550, #551; #548 two readers pass; stopped: context-full; resume: next session continues",
+    "done": 15,
+    "changed": 22,
+    "tasks": "ACQ-1775 blocked (privacy notice outside worker limits; procedure page prepared); ACQ-1776 done; ACQ-1777 done; ACQ-1778 done; ACQ-1779 done; ACQ-1780 done; ACQ-1781 waiting_on_data (two readers passed; package cut 26 Dec); ACQ-1782 done; ACQ-1783 done; ACQ-1784 done; ACQ-1785 done; ACQ-1786 done; ACQ-1787 waiting_on_data (ilga.gov unreachable); ACQ-1788 waiting_on_data (ilga.gov unreachable); ACQ-1789 done; ACQ-1790 done; ACQ-1791 done; ACQ-1792 done; ACQ-1793 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-26T03:30Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 6.0,
+    "budget_used_hours_7d": 24.0,
+    "productive_min": 23,
+    "deliverables": [
+     "review_packet:ops/reviews/free-legal-help-older-parent-cook-county.md",
+     "verification:ops/reviews/free-legal-help-older-parent-cook-county.md",
+     "publish_pr:PR #547",
+     "review_packet:ops/reviews/illinois-tax-on-parent-retirement-income.md",
+     "verification:ops/reviews/illinois-tax-on-parent-retirement-income.md",
+     "review_packet:ops/reviews/leave-nursing-home-go-home-medicaid-illinois.md",
+     "verification:ops/reviews/leave-nursing-home-go-home-medicaid-illinois.md",
+     "research_report:ops/research/demand-study-2-2026-12-25.md; drafts c11e189, c81886c",
+     "review_packet:ops/reviews/illinois-medicaid-immigrant-parent-care.md",
+     "verification:ops/reviews/illinois-medicaid-immigrant-parent-care.md",
+     "pr:PR #550",
+     "review_packet:ops/reviews/new-guardian-of-parent-illinois.md",
+     "verification:ops/reviews/new-guardian-of-parent-illinois.md",
+     "guide:drafts af72949; PR #549",
+     "verification:ops/reviews/live/va-aid-and-attendance-benefit.md; PR #551"
+    ],
+    "stop_reason": "context-full",
+    "class": "continuing",
+    "stop": null,
+    "considered": "filled by: 16 independent reader agents' reports, 6 research agents' reports and full guide-source edits across four branches. Worked: both ready tasks, sweep channel-yield (+0: 6 of 7 days not separated; no channel produced a tour-form view), plan demand (+3) and technical (+1) from study 2, the supervisor's ACQ-1777 and ACQ-1781. Skipped: monitor (not due, last 19:43Z); package (not due; next cut 26 Dec 14:00Z); frontier (not due); lanes waiting on Joseph (line F, line D, way of earning) not touched; ACQ-1787/1788 blocked by ilga.gov refusing this environment.",
+    "resume_when": "now: the next session continues with study-2 rows 6, 8, 10 and the ready list; ACQ-1787/1788 when ilga.gov can be opened; the 26 Dec 14:00Z package cut",
+    "sweep_due_left": [],
+    "sessions_24h": 24,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "assets"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 50,
+     "ready_end": 56,
+     "target": 207,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 2,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: EMAIL-VERIFY-LINE, next step: Owner merges #547 (in the next package); then the operator sends em-1228lh01..06; who: owner, then operator",
+     "play: TOWN-PAGES, next step: Worker: at the Search Console read whose period ends after 27 Dec, compare impressions and position of the pages live by 21 Dec; a page at 10 or better with impressions …",
+     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "play: ILLINOIS-RULE-QUESTIONS, next step: Build row 1 (does Illinois tax a parent's retirement income), then rows 3, 5, 2 in that order; who: worker",
+     "play: PAYER-PAGES, next step: Read clicks and position of the three payer pages 28 days after merge (a Search Console read dated after the merge + 28 days)",
+     "operator stock: short by 154 (first day to fill: 2026-12-28)",
+     "project discovery: lens assets",
+     "planning: build, publish, search, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeddMLgA5Dz6sWrdx2",
     "start_utc": "2026-12-25T21:57Z",
@@ -58811,170 +58907,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbdqfcnxitTR3vQ16g",
-    "start_utc": "2026-12-22T20:41Z",
-    "end_utc": "2026-12-22T20:53Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "time_by_kind": {
-     "monitor": 3,
-     "tasks": 5,
-     "planning": 2,
-     "lab: nothing found": 3,
-     "close": 1
-    },
-    "helper": {
-     "calls": 53,
-     "chars": 108331,
-     "status_calls": 2,
-     "status_chars": 58283,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 4
-    },
-    "refused_by": {
-     "start (annex not read)": 3,
-     "close: THE STOP STANDARD owner 18 Dec 2026": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "keep",
-      "monitor",
-      "outreach"
-     ],
-     "annex_chars": 19351
-    },
-    "outcome": "Worked: monitor (package #460 live, 2 org replies), after-merge, reply for housing office, 2 senior-building emails; stopped: no-worthwhile-work; resume: replies, 23 Dec cut",
-    "done": 5,
-    "changed": 9,
-    "tasks": "ACQ-1536 done, ACQ-1534 done, ACQ-1535 done, ACQ-1537 done, ACQ-1538 blocked",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-22T21:28Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 3.7,
-    "budget_used_hours_7d": 15.9,
-    "productive_min": 0,
-    "deliverables": [
-     "verification:PR #460",
-     "verdict:PR #427",
-     "verdict:PR #428",
-     "email_draft:ops/proposals/senior-building-resource-share-2026-12-22.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "class": "productive-then-exhausted",
-    "stop": {
-     "reconsidered": "Today by the numbers (outcomes, 28 days to 22 Dec): 98 qualified visitors, 6 tour-form views, 0 inquiries, 2 live placements; Search Console 19 Dec: 5,720 impressions, 30 clicks, local decision searches at positions 55-90. The constraint stands: families choosing care near Evanston do not reach the guide, and the plays that reach them at the decision (community and record pages #432-#438/#418/#439, local press, neighbourhood network, a smaller ask, paid local search, a way of earning) wait on the owner's lines D, F, C, MODEL. This session worked what was not held: the monitor (package #460 merged and live), the after-merge, two refresh checks that found a test-file conflict (OUT), a reply t…",
-     "open": {
-      "play": {
-       "basis": "external-event",
-       "why": "EMAIL-VERIFY-LINE and TOWN-PAGES wait for #465 (Deerfield) to go live after the 23 Dec cut; WHO-HELPS-CHOOSE waits for the first Search Console read after 4 Jan; HOME-CARE-STATE-LIST waits for IDPH's page on or after 1 …"
-      },
-      "unshipped work": {
-       "basis": "owner-approval",
-       "why": "#427 fails tools/test_who_to_call_pdf.py on any cut (quotation 800-252-4343 vs sheet 1-800-252-4343): a gate change for the supervising session (ACQ-1448, ACQ-1538 blocked with the one-line fix named)."
-      },
-      "operator stock": {
-       "basis": "low-value",
-       "why": "All 34 referral classes in stock.used_up gave nothing on their last batch; more of the same frame is the busywork the owner ruled out. The only class with new evidence today (senior buildings, resource-share frame) was …"
-      },
-      "project discovery": {
-       "basis": "low-value",
-       "why": "Calendar lens looked at properly this session (every dated moment in 75 days has an asset or a dated task; ilsos.gov and the Assessor unreachable). open-field next: no new evidence since the last open-field look; the ne…"
-      },
-      "planning": {
-       "basis": "needs-evidence",
-       "why": "partnerships (+1) and distribution (+0) planned this session. build/search/demand: no Search Console read newer than 19 Dec (the decision-search map was re-placed at that read) and the local decision gaps that need no o…"
-      },
-      "backlog discovery": {
-       "basis": "needs-evidence",
-       "why": "Thirteen investigation areas done; the ledger's open plays are listed above with their reopen events. New evidence comes from tomorrow's reads (replies to em-1222cha and em-1224sb01/02, the holiday-post read, the packag…"
-      }
-     },
-     "constraint": {
-      "ten_times": "Ten times the attempts that reach deciding families means the community/record pages live (owner line D) and a measured arrival channel on the tour form (line C); both are his, recommended in owner_review_needed with the evidence.",
-      "next_best": "Placements on pages that deciding families' advisers read: the housing office's coordinators (reply prepared), the two senior-building managers (24 Dec), Elderwerks listing #461 in the 23 Dec cut.",
-      "worthwhile_when": "A reply to em-1222cha or em-1224sb01/02, #465 or #461 live (then pool-check and verify-line emails), a new Search Console read, the owner's answer on D, C, F or MODEL, or the supervising session's test decision for #427."
-     }
-    },
-    "considered": "monitor a-h done; keep: event waits ACQ-1009/ACQ-1435 unchanged (owner); plan partnerships +1 (ACQ-1537 worked: 2 ACT, 11 DROP), distribution +0 (posts stocked to 5 Jan); lab calendar: empty (all dated moments covered, ilsos/Assessor unreachable); unshipped #427: recut ACQ-1538 blocked on ACQ-1448 test decision; stock: only class with new evidence screened; skipped build/search/demand/publish planning: no Search Console read after 19 Dec",
-    "resume_when": "SC1 21:28Z; replies to em-1222cha/em-1224sb01-02; hol-wil-1221 read 23 Dec 21:00Z; 23 Dec 14:00Z package cut",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-22T20:53Z",
-      "run": "cse_014eaiSbdqfcnxitTR3vQ16g",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "calendar",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "open-field"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 89,
-     "ready_end": 91,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 1,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "play: EMAIL-VERIFY-LINE, next step: worker: with each new town page built under TOWN-PAGES (from 23 Dec: Deerfield and the next towns), run pool-check on its outside domains the same day and draft a verify…",
-     "play: TOWN-PAGES, next step: supervising session: #465 (Deerfield) goes into the next daily cut. Worker: once #465 is live, run pool-check on deerfield.il.us and morainetownship.org and draft verify…",
-     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
-     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
-     "unshipped work: 1 verified pull requests cannot merge until they are cut again from main (#427)",
-     "operator stock: short by 78 (first day to fill: 2026-12-24)",
-     "project discovery: lens open-field",
-     "planning: build, publish, demand, search",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-25T21:59Z",
+   "written_utc": "2026-12-25T23:41Z",
    "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-25T22:43Z",
-     "what": "sweep angle channel-yield"
-    },
     {
      "utc": "2026-12-26T03:30Z",
      "what": "ACQ-1662"
@@ -58994,6 +58932,10 @@
     {
      "utc": "2026-12-26T04:30Z",
      "what": "sweep angle publish-ready"
+    },
+    {
+     "utc": "2026-12-26T04:31Z",
+     "what": "sweep angle live-accuracy"
     }
    ]
   },
