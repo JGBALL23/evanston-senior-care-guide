@@ -626,21 +626,6 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1671",
-   "task": "Verify the addition to illinois-memory-care-assisted-living (commit a30f70f on claude/memory-care-move-right-20261225): the right to request or refuse a move within the facility, 295.6000(a)(10).",
-   "workstream": "build",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-memory-care-assisted-living:a30f70f",
-   "priority": 1,
-   "evidence": "commit a30f70f on claude/memory-care-move-right-20261225 (ACQ-1660, merged order item 2)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent)",
-   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-memory-care-assisted-living.md",
-   "status": "ready",
-   "found_utc": "2026-12-25T01:01Z"
-  },
-  {
    "id": "ACQ-1672",
    "task": "Verify the addition to illinois-medicaid-long-term-care (commit 9ea3f1b on claude/medicaid-temporary-stay-home-20261225): the six-month home allowance of 89 Ill. Adm. Code 120.61(f)(8).",
    "workstream": "build",
@@ -43629,6 +43614,33 @@
     "ref": "ops/reviews/does-medicaid-pay-for-assisted-living-illinois.md"
    },
    "done_utc": "2026-12-25T01:04Z"
+  },
+  {
+   "id": "ACQ-1671",
+   "task": "Verify the addition to illinois-memory-care-assisted-living (commit a30f70f on claude/memory-care-move-right-20261225): the right to request or refuse a move within the facility, 295.6000(a)(10).",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-memory-care-assisted-living:a30f70f",
+   "priority": 1,
+   "evidence": "commit a30f70f on claude/memory-care-move-right-20261225 (ACQ-1660, merged order item 2)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-memory-care-assisted-living.md",
+   "status": "done",
+   "found_utc": "2026-12-25T01:01Z",
+   "result": "Reader agent checked a30f70f (memory care move right, 295.6000(a)(10), on illinois-memory-care-assisted-living): quotecheck 16/16, 7 pages; quotation exact, scope same (Illinois assisted living and shared housing, any payer, a move within the establishment); the out-of-building sentence matches 295.6000(a)(23); no corrections. Recommended for later: 295.6000(a)(5), (a)(21); 295.4060(c). Corrections verified. Review PR #502 opened.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "ops/reviews/live/illinois-memory-care-assisted-living.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #502"
+   },
+   "done_utc": "2026-12-25T01:04Z"
   }
  ],
  "blocked": [],
@@ -43639,7 +43651,7 @@
   "picked": "ACQ-1653 done (PR #496); ACQ-1654, 1655, 1656, 1657, 1658 done (reader checks); ACQ-1650 done (PR #497); ACQ-1633 done; ACQ-1649 ready (row 1 built on drafts); ACQ-1652 waiting_on_data",
   "why": "Worked: live correction PR #496 (295.2010 notice), titles PR #497 (7 pages), discharge-hearing guide on drafts, all reader-verified; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1670 done 2026-12-25T01:04Z: Reader agent reviewed does-medicaid-pay-for-assisted-living-illinois at 8627bc7: quotations 8/8, 5 sources read, figures and links hold; 2 scope defects (the a…",
+ "last_verified_action": "ACQ-1671 done 2026-12-25T01:04Z: Reader agent checked a30f70f (memory care move right, 295.6000(a)(10), on illinois-memory-care-assisted-living): quotecheck 16/16, 7 pages; quotation exact, sc…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -44740,12 +44752,13 @@
     "verification:PR #500",
     "verification:PR #501",
     "verification:ops/reviews/live/evanston-who-to-call.md",
-    "review_packet:ops/reviews/does-medicaid-pay-for-assisted-living-illinois.md"
+    "review_packet:ops/reviews/does-medicaid-pay-for-assisted-living-illinois.md",
+    "verification:PR #502"
    ],
    "time_s": {
-    "tasks": 2163
+    "tasks": 2208
    },
-   "mark_utc": "2026-12-25T01:04:03Z",
+   "mark_utc": "2026-12-25T01:04:48Z",
    "current": {
     "what": "ACQ-1673",
     "since_utc": "2026-12-25T01:04Z"
@@ -56374,9 +56387,10 @@
      498,
      499,
      500,
-     501
+     501,
+     502
     ],
-    "owner_open": 7,
+    "owner_open": 8,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T18:58Z",
     "last_plan_result": "Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry for licensed agencies: +1 build. Other non-local queries (advance directive, POA, Medicare and assisted living, look-back penalty, dental, …",
