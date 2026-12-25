@@ -14486,15 +14486,21 @@ GUIDES = [
                 "<p>A nursing home in Illinois that wants to move a resident out "
                 "against her wishes uses a state form: IDPH&rsquo;s <em>Notice of "
                 "Involuntary Transfer or Discharge and Opportunity for Hearing for "
-                "Nursing Home Residents</em>. IDPH lists it by that name on its "
-                "Nursing Homes page, and the version read for this guide is "
+                "Nursing Home Residents</em>. IDPH lists it on its Nursing Homes page "
+                "as the Notice of Involuntary Transfer or Discharge and Opportunity "
+                "for Hearing Form, and the version read for this guide is "
                 "marked 6/26. The form is for nursing homes; it says that "
                 "assisted living forms are on IDPH&rsquo;s website, and the "
                 "assisted living process is covered in a separate guide linked "
                 "below.</p>",
-                "<p>The form has two versions of the reasons, one for a facility "
-                "acting under federal regulations and one for a private-pay, "
-                "state-licensed facility acting under the Nursing Home Care Act. "
+                "<p>The form has two versions of the reasons: one for a federally "
+                "certified or federally funded facility (one that takes Medicare or "
+                "Medicaid residents, including homes that also take private-pay "
+                "residents) acting under federal regulations, and one for a "
+                "state-licensed facility that admits only private-pay residents, "
+                "acting under the Nursing Home Care Act. A parent who pays privately "
+                "in a home that also takes Medicare or Medicaid falls under the "
+                "federal version. "
                 "The appeal rights are the same for both. In the form&rsquo;s "
                 "words: &ldquo;Regardless of whether the facility&rsquo;s "
                 "proposed action is under federal regulations or state law, you "
@@ -14504,7 +14510,7 @@ GUIDES = [
                 "date of the proposed transfer or discharge, the reason, and the "
                 "name of the person who will supervise the move, because the "
                 "form has a line for each. Near the top it also has a box marked "
-                "&ldquo;Emergency transfer or discharge&rdquo; with yes and no. "
+                "&ldquo;EMERGENCY TRANSFER OR DISCHARGE&rdquo; with YES and NO. "
                 "Check which is ticked: the timetable below is what the form "
                 "says will &ldquo;generally&rdquo; happen, and the form does not "
                 "explain on its appeal page what changes in an emergency.</p>",
@@ -14523,6 +14529,17 @@ GUIDES = [
                 "questions, IDPH Administrative Hearing Review at "
                 "<strong>217-557-9592</strong> or <strong>217-557-5688</strong>; "
                 "that is the office to ask whether your request arrived.</p>",
+                "<p>A family member can file it: the Request for Hearing page has "
+                "lines for the printed name and signature of the person asking for the "
+                "hearing and for that person&rsquo;s relationship to the resident.</p>",
+                "<p>Two lines appear only in the form&rsquo;s version for a facility "
+                "that admits only private-pay residents. The responsible party has the "
+                "right to pay the bill in full up to the date set for the move, and the "
+                "resident then has the right to remain. And the resident is responsible "
+                "for finding shelter and health care, and may ask IDPH for relocation "
+                "help, including information on other placements. The federal version "
+                "says instead that the facility will prepare the resident for a safe "
+                "and orderly move.</p>",
             ]),
             ("Step two: the hearing, within 10 days of the request", [
                 "<p>The appeal page of the form says: &ldquo;If you request a "
