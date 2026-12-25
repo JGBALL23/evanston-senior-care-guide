@@ -511,22 +511,6 @@
    "progress": "24 Dec 2026 (cse_014eaiSf3scpLm3ecZUYqzhj): part (1) done: ops/research/pages-by-need-ranked-2026-12-24.md (1. in-person Benefit Access help near Evanston; 2. nursing-home Medicaid application help in Cook County; 3. caregiver gatherings; 4. memory clinics; five candidates without evidence). Part (2) not started: first read for page 1 found the City of Evanston's Benefit Access page carries stale lines (2020/2021 income rules; 'Applications are available at the front desk' beside 'Paper applications are not available'): read it with care, and the Skokie, Niles and Lake Forest offices are already named on their town pages. | 24 Dec 2026 (cse_014eaiSbcPcXfd4J8zpr9eVe): page 1 built as an addition to the live Benefit Access guide instead of a new page (a separate page would be a near-duplicate of the guide that already holds the impressions): PR #494, the Skokie Human Services, Niles Senior Center and Maine Township lines, each read on its own page that day, reader-verified (ACQ-1647), in package #495. New organisations named: Maine Township (Skokie and Niles were already on their town pages); its check is due after #495 is live. Page 2 (nursing-home Medicaid application help in Cook County) not started."
   },
   {
-   "id": "ACQ-1633",
-   "task": "THREE SMALL THINGS FROM THE RESEARCH OF 24 DEC (ops/research/audience-and-channels-2026-12-24.md, sections 3 and 5), each under the routine with its reader. (1) CAREGIVER GATHERINGS THAT ALREADY MEET: the live page on caregiver support groups in Evanston gets each standing gathering near Evanston with its host, place and next dates as the host's own page prints them (the research names one at the Evanston library with dates in January, March and May 2027, and one in Morton Grove): read each on the host's page today; then one check per host in the answered shape, dated for after the line is live. A date line is re-read each quarter or it comes off. (2) THE LINE 'send this to a brother or sister' (tag sib) stands on the assessment's result and six guides; a family rarely decides alone. Put it on every guide where a decision is shared (assisted living, memory care, paying, moving, the family-meeting guide), in the same words, with nothing collected and no new tracking; read by visits tagged sib at 28 days. (3) A CANDIDATE FOR THE PAGES BY NEED (task verify-supply-pages-by-need-20261224): who helps with a nursing-home Medicaid application in Cook County, free and paid; the research found only general pages for that search, four of the guide's Medicaid pages stand at 8.6 to 18.9, and each office it would name is a check. Rank it with the others; build it only if the evidence puts it among the first two.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "supervisor",
-   "key": "gatherings-sibling-line-20261224",
-   "priority": 2,
-   "evidence": "ops/research/audience-and-channels-2026-12-24.md (24 Dec): sections 3 (channels not in the ledger) and 5 (ranking: verified caregiver gatherings 5 to 10 visits; the sibling line 5 to 10 more deciders in 30 days; both ESTIMATES on untested assumptions). python3 -I ops/operator/verify_funnel.py: checks answered 46 in 100.",
-   "expected_tour_acquisition_value": "Gatherings put the guide's line in front of hosts who meet caregivers every month, in the email they answer; the sibling line brings the second decider to the same page; both cost one small pull request.",
-   "executor": "worker (pull requests under the routine)",
-   "done_when": "(1) and (2) are in reader-verified pull requests with the checks for (1) dated; (3) stands in the ranked list of the pages-by-need task with its evidence.",
-   "status": "ready",
-   "found_utc": "2026-12-24T22:09Z",
-   "progress": "24 Dec 2026 (cse_014eaiSf3scpLm3ecZUYqzhj): (2) built as PR #493 (0db278d: the sib line on 67 guides), reader check ACQ-1643. (3) ranked in ops/research/pages-by-need-ranked-2026-12-24.md (second of four, after in-person Benefit Access help). (1) read: CJE SeniorLife's page (WebFetch 24 Dec) lists The Care Collective at the Evanston Public Library, Falcon Room, 26 Jan, 23 Mar and 25 May 2027, 10:30 am-12 pm, registration encouraged, drop-ins welcome; cje.net answers 406 to curl (the citation check would fail) and prints no mailbox for the event (telephone only), so the line needs a citable host and its check has no route; the Morton Grove AARP event (17 Nov) has passed. Not yet built."
-  },
-  {
    "id": "ACQ-1641",
    "task": "Rereview skokie-who-to-call: 8 Niles Township quotations could not be read on 24 Dec (nilestownshipgov.com serves a bot check to automated readers); read them in a browser or remove what cannot be verified",
    "workstream": "build",
@@ -557,7 +541,7 @@
    "done_when": "The build order is on file with its evidence; the first six pages are in reader-verified pull requests; the ledger has the play with its measure (pages in the first ten at each read) and what would stop it (pages that stand in the first ten for 56 days and bring no click).",
    "status": "ready",
    "found_utc": "2026-12-24T23:44Z",
-   "progress": "24 Dec 2026 (cse_014eaiSbcPcXfd4J8zpr9eVe): part (1) done: ops/research/build-order-2026-12-24.md, 40 questions ranked nearest to a decision first, each with its Illinois rule (210 ILCS 9, 77 Ill. Adm. Code 295, 210 ILCS 45 Art. II and III Part 4, read on ftp.ilga.gov 24 Dec by a research agent) and its search evidence (most rows: none on file); 41 candidates rejected as covered. First six: row 8 (notice to leave assisted living; also a likely error on a live page, now its own audit task), 1 (nursing-home discharge appeal), 4 (discharge over an unpaid bill), 6 (sudden decline in assisted living), 10 (death in assisted living: rent and refund), 17 (negotiated risk agreements). The research agent wrote the table, so each row's rule is to be re-read when its page is built. Part (2), the builds, has not started."
+   "progress": "24 Dec 2026 (cse_014eaiSbcPcXfd4J8zpr9eVe): part (1) done: ops/research/build-order-2026-12-24.md (40 questions; first six: rows 8, 1, 4, 6, 10, 17). 25 Dec 2026 (cse_014eaiScrJYie3ruGcqUqrth): row 8 became a correction to the live page parent-wants-to-leave-assisted-living-illinois (ACQ-1653, PR #496, reader verified). Row 1 built on drafts as illinois-nursing-home-discharge-hearing-timeline (9c8a550; packet publish-ready after corrections; corrections 79bbb6f verified by a reader agent): ready for the next publish batch. FACT: drafts' check-guides.js has no ilga.gov among its allowed hosts (main added it on 4 Nov), so row 1 rests on IDPH's own notice form and leaves out 3-413's 34th-day rule; every other row of the build order rests on ILGA text. Ledger ILLINOIS-RULE-QUESTIONS holds the play. Next: row 4 (unpaid bill), which needs a source other than ILGA on drafts, or the owner's decision to bring drafts' gates level with main."
   },
   {
    "id": "ACQ-1650",
@@ -607,19 +591,19 @@
    "found_utc": "2026-12-24T23:44Z"
   },
   {
-   "id": "ACQ-1657",
+   "id": "ACQ-1658",
    "workstream": "build",
    "source": "followup",
    "priority": 1,
    "executor": "worker (independent reader agent)",
-   "task": "Verify the title and description changes of commit 698764c on claude/titles-second-pass-20261225 (7 live pages)",
+   "task": "Verify the corrections of commit c323503 on claude/titles-second-pass-20261225",
    "lane": "search",
-   "key": "verify-live:titles-second-pass:698764c",
-   "evidence": "claude/titles-second-pass-20261225 698764c (ACQ-1650)",
+   "key": "verify-live:titles-second-pass:c323503",
+   "evidence": "claude/titles-second-pass-20261225 c323503",
    "expected_tour_acquisition_value": "no title or description says what its page does not",
-   "done_when": "each changed title or description checked against its page's own text; packet line added",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-25T00:15Z"
+   "found_utc": "2026-12-25T00:22Z"
   }
  ],
  "completed": [
@@ -43249,6 +43233,50 @@
     "ref": "ops/reviews/illinois-nursing-home-discharge-hearing-timeline.md"
    },
    "done_utc": "2026-12-25T00:17Z"
+  },
+  {
+   "id": "ACQ-1657",
+   "workstream": "build",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (independent reader agent)",
+   "task": "Verify the title and description changes of commit 698764c on claude/titles-second-pass-20261225 (7 live pages)",
+   "lane": "search",
+   "key": "verify-live:titles-second-pass:698764c",
+   "evidence": "claude/titles-second-pass-20261225 698764c (ACQ-1650)",
+   "expected_tour_acquisition_value": "no title or description says what its page does not",
+   "done_when": "each changed title or description checked against its page's own text; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T00:15Z",
+   "result": "Reader agent checked the 7 title/description changes of 698764c against each page and its sources: 15 claims scope-checked, 3 scope defects (no-family: health care power of attorney; complaint title too broad; Benefit Access 8 weeks is the decision). Verdict: publish-ready after corrections. Corrections applied in c323503.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/titles-second-pass-20261225.md"
+   },
+   "done_utc": "2026-12-25T00:22Z"
+  },
+  {
+   "id": "ACQ-1633",
+   "task": "THREE SMALL THINGS FROM THE RESEARCH OF 24 DEC (ops/research/audience-and-channels-2026-12-24.md, sections 3 and 5), each under the routine with its reader. (1) CAREGIVER GATHERINGS THAT ALREADY MEET: the live page on caregiver support groups in Evanston gets each standing gathering near Evanston with its host, place and next dates as the host's own page prints them (the research names one at the Evanston library with dates in January, March and May 2027, and one in Morton Grove): read each on the host's page today; then one check per host in the answered shape, dated for after the line is live. A date line is re-read each quarter or it comes off. (2) THE LINE 'send this to a brother or sister' (tag sib) stands on the assessment's result and six guides; a family rarely decides alone. Put it on every guide where a decision is shared (assisted living, memory care, paying, moving, the family-meeting guide), in the same words, with nothing collected and no new tracking; read by visits tagged sib at 28 days. (3) A CANDIDATE FOR THE PAGES BY NEED (task verify-supply-pages-by-need-20261224): who helps with a nursing-home Medicaid application in Cook County, free and paid; the research found only general pages for that search, four of the guide's Medicaid pages stand at 8.6 to 18.9, and each office it would name is a check. Rank it with the others; build it only if the evidence puts it among the first two.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "supervisor",
+   "key": "gatherings-sibling-line-20261224",
+   "priority": 2,
+   "evidence": "ops/research/audience-and-channels-2026-12-24.md (24 Dec): sections 3 (channels not in the ledger) and 5 (ranking: verified caregiver gatherings 5 to 10 visits; the sibling line 5 to 10 more deciders in 30 days; both ESTIMATES on untested assumptions). python3 -I ops/operator/verify_funnel.py: checks answered 46 in 100.",
+   "expected_tour_acquisition_value": "Gatherings put the guide's line in front of hosts who meet caregivers every month, in the email they answer; the sibling line brings the second decider to the same page; both cost one small pull request.",
+   "executor": "worker (pull requests under the routine)",
+   "done_when": "(1) and (2) are in reader-verified pull requests with the checks for (1) dated; (3) stands in the ranked list of the pages-by-need task with its evidence.",
+   "status": "done",
+   "found_utc": "2026-12-24T22:09Z",
+   "progress": "24 Dec 2026 (cse_014eaiSf3scpLm3ecZUYqzhj): (2) built as PR #493 (0db278d: the sib line on 67 guides), reader check ACQ-1643. (3) ranked in ops/research/pages-by-need-ranked-2026-12-24.md (second of four, after in-person Benefit Access help). (1) read: CJE SeniorLife's page (WebFetch 24 Dec) lists The Care Collective at the Evanston Public Library, Falcon Room, 26 Jan, 23 Mar and 25 May 2027, 10:30 am-12 pm, registration encouraged, drop-ins welcome; cje.net answers 406 to curl (the citation check would fail) and prints no mailbox for the event (telephone only), so the line needs a citable host and its check has no route; the Morton Grove AARP event (17 Nov) has passed. Not yet built.",
+   "result": "(1) Caregiver gatherings: an agent read CJE SeniorLife's own page (cje.net, The Care Collective: Evanston Public Library, Falcon Room, 26 Jan, 23 Mar, 25 May 2027, 10:30) and the library's event listing on 25 Dec 2026: the live page caregiver-support-groups-evanston already lists the Care Collective with the same dates (from CJE's flyer, read 23 Dec). No other standing gathering near Evanston has a future date on its host's own page (library events, NSSC, Skokie, Morton Grove, AARP Careversations searched); the Morton Grove Careversations of 17 Nov is past. Nothing to add; the host check for that line belongs to the operator stock once the line is checked quarterly. (2) The sibling line is PR #493, in package #495. (3) Nursing-home Medicaid application help in Cook County already stands second in ops/research/pages-by-need-ranked-2026-12-24.md with its evidence. Possible small later improvement: cite CJE's canonical event page beside the flyer (it names the room).",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "ops/research/pages-by-need-ranked-2026-12-24.md; PR 493"
+   },
+   "done_utc": "2026-12-25T00:22Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -43259,7 +43287,7 @@
   "picked": "ACQ-1641 blocked; ACQ-1647 done; ACQ-1646 done (PR #495); ACQ-1648 dropped (near-duplicate); ACQ-1651 blocked (retention; method proposed); ACQ-1630 progress (PR #494); ACQ-1649 part 1 done; ACQ-1653 added",
   "why": "Worked: second package of 24 Dec cut as PR #495 (13 verified PRs); Benefit Access in-person help PR #494 reader-verified; build order of 40 questions on file; stopped: context-full; resume: next ready task (ACQ-1653 audit, ACQ-1649 builds)"
  },
- "last_verified_action": "ACQ-1656 done 2026-12-25T00:17Z: Reader agent checked every sentence drafts 79bbb6f changed (3 corrections, additions R1 to R3) against the IDPH form (6/26) and Nursing Homes page: 6/6 quotati…",
+ "last_verified_action": "ACQ-1633 done 2026-12-25T00:22Z: (1) Caregiver gatherings: an agent read CJE SeniorLife's own page (cje.net, The Care Collective: Evanston Public Library, Falcon Room, 26 Jan, 23 Mar, 25 May 2…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -44347,23 +44375,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScrJYie3ruGcqUqrth",
-   "utc": "2026-12-25T00:17Z",
+   "utc": "2026-12-25T00:22Z",
    "since_utc": "2026-12-25T00:01Z",
    "stock_ready_start": 41,
-   "current": {
-    "what": "ACQ-1650",
-    "since_utc": "2026-12-25T00:11Z"
-   },
    "deliverables": [
     "verification:ops/reviews/live/parent-wants-to-leave-assisted-living-illinois.md",
     "correction:PR 496",
     "review_packet:ops/reviews/illinois-nursing-home-discharge-hearing-timeline.md",
-    "verification:ops/reviews/illinois-nursing-home-discharge-hearing-timeline.md"
+    "verification:ops/reviews/illinois-nursing-home-discharge-hearing-timeline.md",
+    "verification:ops/reviews/live/titles-second-pass-20261225.md",
+    "verdict:ops/research/pages-by-need-ranked-2026-12-24.md; PR 493"
    ],
    "time_s": {
-    "tasks": 1001
+    "tasks": 1305
    },
-   "mark_utc": "2026-12-25T00:17:41Z"
+   "mark_utc": "2026-12-25T00:22:45Z",
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
