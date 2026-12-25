@@ -108,3 +108,9 @@ Route for each: an addition to the live page that already answers the neighbouri
 - Item 12 (M11): a paragraph on medicare-hospice-benefit-explained (89 Ill. Adm. Code 140.469(e)), PR #511.
 - Item 5 (Q13): already answered on main by illinois-supportive-living-program ("What it is, and what it is not") and by #503: no page.
 - Left: item 4 (row 10, after #496 merges). Items 11 (M8, #510) and 12 (M11, #511) are done.
+
+### Update 25 Dec 2026 (cse_014eaiSdTxQk6unRMP18iPUc)
+- Row 5 (the Illinois five-day warning, 210 ILCS 45/3-401.1(a-5)(3)): a section on medicare-fast-appeal-hospital-rehab-discharge, PR #512.
+- Rows 11, 12, 13 (an assisted living or nursing home sold or converted: 77 Ill. Adm. Code 295.1010; 210 ILCS 45/3-112, 45/2-104.1, 9/145): two sections on parent-nursing-home-assisted-living-closing-illinois, PR #513.
+- Rows 15, 16, 18 (the nursing home contract under 210 ILCS 45/2-202; the assisted living representative under 295.6030): additions to illinois-nursing-home-responsible-party, PR #514.
+- Next in order: row 10 after #496 merges; rows 19, 20, 22 onward.
