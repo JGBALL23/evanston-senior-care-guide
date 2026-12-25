@@ -1170,7 +1170,7 @@
   "recorded_utc": "2026-11-19T20:24Z"
  },
  "scoreboard": {
-  "note": "one row per Chicago day; each hourly run adds its window; null = could not be read. 2026-11-22 row starts at the 16:25Z-17:25Z window (earlier windows that day logged 0 genuine). From 16 Dec 2026 (rule VISITORS' PRIVACY) the rows hold VISITS read from Netlify topk totals, not visitors: genuine_visitors and by_source keep their names, but a reader who loads a page twice counts twice and a cloud crawler with an ordinary browser agent may slip in. Rows before 16 Dec counted distinct visitors from request detail; the series breaks there.",
+  "note": "one row per Chicago day; each hourly run adds its window; null = could not be read. 2026-11-22 row starts at the 16:25Z-17:25Z window (earlier windows that day logged 0 genuine). From 16 Dec 2026 (rule VISITORS' PRIVACY) the rows hold VISITS read from Netlify topk totals, not visitors: genuine_visitors and by_source keep their names, but a reader who loads a page twice counts twice and a cloud crawler with an ordinary browser agent may slip in. Rows before 16 Dec counted distinct visitors from request detail; the series breaks there. From 24 Dec 2026 the visits figure is the stylesheet-load estimate (browser-class requests for /styles.css; method in ops/improve/proposals/scoreboard-daily-row-2026-12-24.md) and the series breaks there: cached repeat loads are missed and a crawler that loads the stylesheet is counted. by_source is the referrer share of browser-class HTML requests scaled to that estimate, and the step counts are /t/ beacon totals of browser-class requests; each is an estimate, never clicks or people. assessment_completions (the /t/assessment-completed.txt total) is on the rows from 24 Dec.",
   "daily": [
    {
     "date_chicago": "2026-11-22",
@@ -1656,18 +1656,20 @@
    },
    {
     "date_chicago": "2026-12-24",
-    "genuine_visitors": null,
+    "genuine_visitors": 8,
     "by_source": {
-     "facebook": null,
-     "referral": null,
-     "search": null,
-     "other": null
+     "facebook": 0,
+     "referral": 0,
+     "search": 2,
+     "other": 6
     },
-    "checklist_opens": null,
-    "assessment_starts": null,
-    "tour_form_views": null,
+    "checklist_opens": 0,
+    "assessment_starts": 0,
+    "tour_form_views": 0,
     "tour_requests": 0,
-    "note": "21:57 23 Dec-02:4x 24 Dec Chicago (night watch cse_014eaiSdB69zAU4Ry8j6GeUX, Netlify totals): 302 requests (crawler 146, ai-agent 109, browser 23, tooling 10, other 8, page-preview 6); 302 GET, 0 POST (0 tour-form submissions); referrers: own pages only (?ref=g-moveout home page as referrer of 14 requests, home 7, a guide 3); no external referrer recorded; browser html loads spread over guides (elder-abuse reporting 4, va-caregiver 2, home 2, others 1 each); 0 tour-form views seen, 0 tour requests (both mailboxes). Genuine visitors not separated: null. | 02:43-14:38 Chicago (cse_014eaiScE4hrUeb8wF9prcnf, Netlify totals): 2,035 requests (other 893, tooling 386, crawler 274, ai-agent 234, browser 158, page-preview 90); all GET, 0 POST (0 tour-form submissions); referrers: none 1,920, own pages and a deploy preview most of the rest, google.com 18, mail.google.com 5, a Facebook post tag (fb-edg-1212) 4+1 browser html loads, an email tag on the prepaid-funeral page (em-1223ifc) 4+1; browser html loads spread over home 16, VA caregiver 6, elder-abuse reporting 3, New Year changes 3, others 1-2; no ?tour=form view seen among browser html loads; 0 tour requests (Gmail, 3 days). Genuine visitors not separated: null. | 06:00Z-00:00Z (cse_014eaiSbcPcXfd4J8zpr9eVe, Netlify totals): browser 204 of 2813 requests; browser html by referrer: none 78, google 26, own pages 18, facebook 1; styles.css 8 (ESTIMATE of asset-loading visits, see ops/improve/proposals/scoreboard-daily-row-2026-12-24.md); 0 browser POST. Not entered as genuine_visitors: the night watch completes the day."
+    "note": "21:57 23 Dec-02:4x 24 Dec Chicago (night watch cse_014eaiSdB69zAU4Ry8j6GeUX, Netlify totals): 302 requests (crawler 146, ai-agent 109, browser 23, tooling 10, other 8, page-preview 6); 302 GET, 0 POST (0 tour-form submissions); referrers: own pages only (?ref=g-moveout home page as referrer of 14 requests, home 7, a guide 3); no external referrer recorded; browser html loads spread over guides (elder-abuse reporting 4, va-caregiver 2, home 2, others 1 each); 0 tour-form views seen, 0 tour requests (both mailboxes). Genuine visitors not separated: null. | 02:43-14:38 Chicago (cse_014eaiScE4hrUeb8wF9prcnf, Netlify totals): 2,035 requests (other 893, tooling 386, crawler 274, ai-agent 234, browser 158, page-preview 90); all GET, 0 POST (0 tour-form submissions); referrers: none 1,920, own pages and a deploy preview most of the rest, google.com 18, mail.google.com 5, a Facebook post tag (fb-edg-1212) 4+1 browser html loads, an email tag on the prepaid-funeral page (em-1223ifc) 4+1; browser html loads spread over home 16, VA caregiver 6, elder-abuse reporting 3, New Year changes 3, others 1-2; no ?tour=form view seen among browser html loads; 0 tour requests (Gmail, 3 days). Genuine visitors not separated: null. | 06:00Z-00:00Z (cse_014eaiSbcPcXfd4J8zpr9eVe, Netlify totals): browser 204 of 2813 requests; browser html by referrer: none 78, google 26, own pages 18, facebook 1; styles.css 8 (ESTIMATE of asset-loading visits, see ops/improve/proposals/scoreboard-daily-row-2026-12-24.md); 0 browser POST. Not entered as genuine_visitors: the night watch completes the day.",
+    "assessment_completions": 0,
+    "estimate": "ESTIMATE (method of ops/improve/proposals/scoreboard-daily-row-2026-12-24.md, adopted 25 Dec): window 06:00Z 24 Dec to 00:40Z 25 Dec (read 25 Dec, cse_014eaiScb9jN1NTRKnTTZEb8, Netlify totals only). visits = 8 browser-class requests for /styles.css (also tooling 13, other 5, crawler 2, not counted). sources = referrer shares of 126 browser-class HTML requests (no referrer 80, google.com 27, the site's own pages 18, facebook.com 1) scaled to 8 on the 108 that are not the site's own: search 2, other 6, facebook 0 (rounded; 1 facebook request is 0.07 of a visit). steps = /t/ beacon totals of browser-class requests: landed 1, viewed-costs 1; assessment-started, assessment-completed, plan-visit-form-view, direct-inquiry-form-view, plan-visit-saved, inquiry-submitted, checklist-click, state-directory-click, westminster-website-click, viewed-tour-questions 0 each. Every beacon URL also had about 5 requests from non-browser agents (automated checks), not counted. Counts of requests, never of people. A later pass adds only requests after 2026-12-25T00:40Z to this row, so nothing is counted twice."
    }
   ],
   "totals": {

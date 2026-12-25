@@ -38,7 +38,7 @@ def window(daily, days, end=None):
     if end: rows = [r for r in rows if r["date_chicago"] <= end]
     rows = rows[-days:]
     out = {"from": rows[0]["date_chicago"] if rows else None, "to": rows[-1]["date_chicago"] if rows else None}
-    for k in ("genuine_visitors", "assessment_starts", "tour_form_views", "tour_requests", "checklist_opens"):
+    for k in ("genuine_visitors", "assessment_starts", "assessment_completions", "tour_form_views", "tour_requests", "checklist_opens"):
         vals = [r.get(k) for r in rows]
         out[k] = sum(v for v in vals if isinstance(v, (int, float)))
         out[k + "_days_read"] = sum(1 for v in vals if isinstance(v, (int, float)))
@@ -94,7 +94,7 @@ def main():
          local["impressions"], local["clicks"], local["position"], local["queries"], med["impressions"], med["clicks"], med["position"], first_ten, with_click, (pg.get("read_utc") or "unread")[:10]),
      "3. Distribution relationships: %s pages of other organisations list the guide (each read on the page); %s organisations have answered an email (%s messages); visits from other sites in 28 days: %s." % (
          listings, j.get("organisations_that_answered", "unread"), j.get("answers_from_people", "unread"), j.get("visits_from_other_sites", "unread")),
-     "4. Assessment: %s starts in 28 days%s; completions are counted by the site and not yet on the scoreboard." % (w["assessment_starts"], unread("assessment_starts")),
+     "4. Assessment: %s starts in 28 days%s; %s completions (on the scoreboard from 24 Dec 2026, %s of %s days read)." % (w["assessment_starts"], unread("assessment_starts"), w["assessment_completions"], w["assessment_completions_days_read"], w["days"]),
      "5. Genuine inquiries: %s in all (tour requests %s, family questions by email %s); the first objective is ten." % (inquiries_total, tours_all, len(fam)),
      "6. Tours and move-ins: none recorded (a tour or a move-in counts only when the owner or the community confirms it).",
      "7. Prospective paying customers: " + money + ".",

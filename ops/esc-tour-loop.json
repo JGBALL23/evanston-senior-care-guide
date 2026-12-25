@@ -544,23 +544,6 @@
    "progress": "24 Dec 2026 (cse_014eaiSbcPcXfd4J8zpr9eVe): part (1) done: ops/research/build-order-2026-12-24.md (40 questions; first six: rows 8, 1, 4, 6, 10, 17). 25 Dec 2026 (cse_014eaiScrJYie3ruGcqUqrth): row 8 became a correction to the live page parent-wants-to-leave-assisted-living-illinois (ACQ-1653, PR #496, reader verified). Row 1 built on drafts as illinois-nursing-home-discharge-hearing-timeline (9c8a550; packet publish-ready after corrections; corrections 79bbb6f verified by a reader agent): ready for the next publish batch. FACT: drafts' check-guides.js has no ilga.gov among its allowed hosts (main added it on 4 Nov), so row 1 rests on IDPH's own notice form and leaves out 3-413's 34th-day rule; every other row of the build order rests on ILGA text. Ledger ILLINOIS-RULE-QUESTIONS holds the play. Next: row 4 (unpaid bill), which needs a source other than ILGA on drafts, or the owner's decision to bring drafts' gates level with main."
   },
   {
-   "id": "ACQ-1651",
-   "task": "THE SCOREBOARD'S DAILY ROW HAS BEEN UNREAD SINCE 19 DEC, AND THE OWNER NOW READS A SCORECARD FROM IT EVERY DAY. FACT (ops/cloud.json scoreboard.daily): the rows of 19 to 24 Dec carry no qualified visits, no assessment starts and no tour-form views ('not separated'), so `python3 ops/operator/scorecard.py` prints '21 of 28 days read'. FACT: the same rows carry 22, 10 and 42 page requests with a search referrer for 19 to 21 Dec, while Search Console counts 3, 2 and 3 clicks from Google on those days (ops/research/gsc-2026-12-24-chrome.md): whatever those requests are, they are not Google's visitors. DO, inside the privacy rule (Netlify's totals only; never request logs, never one visit's path; nothing new collected): (1) fill the six rows from the totals as far as they can be read, and say what cannot be; (2) write in ops/procedure/monitor.md the way a day's row is completed in the same pass every day (which totals, which classes count as a qualified visit, how a crawler with a search referrer is kept out), so that no day is left 'not separated'; (3) put on the scoreboard the three counts the site already keeps and nobody reads, if pull request 491 did not: results shown (the assessment's completions), clicks to the community's own site, tour-form views that came direct; then change line 4 of the scorecard to read completions; (4) keep `scoreboard.family_inquiries` (a list of date and kind only, never a name or a question) for the day a family writes. No change to what the site sends or stores.",
-   "workstream": "monitor",
-   "lane": "measurement",
-   "source": "supervisor",
-   "key": "scoreboard-rows-complete-20261224",
-   "priority": 1,
-   "evidence": "python3 ops/operator/scorecard.py (24 Dec): '85 qualified visits on the scoreboard (21 of 28 days read)', 'Assessment: 5 starts in 28 days (22 of 28 days read)'. The owner, 24 Dec 17:23 Chicago: 'Maintain a concise, continuously updated business scorecard' and 'Continuously compare actual performance against that trajectory.'",
-   "expected_tour_acquisition_value": "Without a daily row nobody can tell whether a change brought families; every early evaluation point of the path (15 and 31 Jan) reads these rows.",
-   "executor": "worker",
-   "done_when": "The six rows are filled or say why not; the monitor annex carries the way; the scorecard prints 28 of 28 days read on the next day; completions are on the scoreboard or the reason they cannot be is written.",
-   "status": "blocked",
-   "found_utc": "2026-12-24T23:44Z",
-   "blocked_reason": "(1) Rows 19 to 23 Dec cannot be filled: Netlify keeps 24 hours on this plan (get-counts for 19 Dec answered 'window out of bounds', 24 Dec). Each row's note now says so; nulls stand, so the scorecard cannot print 28 of 28 until those days leave the 28-day window. The 24 Dec row has today's totals in its note for the night watch. (2) ops/procedure/monitor.md is a checked annex (its code is in the core), and a worker edit would stop every later session. The method (stylesheet loads as the visit estimate, referrer shares scaled to it, /t/ totals for steps, the read inside retention by the night watch) is a proposal for the supervising session at ops/improve/proposals/scoreboard-daily-row-2026-12-24.md. (3) The completion and community-click counts on the scoreboard are not done: the beacon URLs were not among the top 60 browser URLs, and they are next for a session that reads /t/ totals by URL filter.",
-   "progress": "24 Dec 2026 (cse_014eaiSbcPcXfd4J8zpr9eVe): retention verified; 24 Dec totals read; method proposed; (3) open."
-  },
-  {
    "id": "ACQ-1652",
    "task": "FIFTY-TWO ORGANISATIONS ANSWERED AND TWO LIST THE GUIDE: ASK THE ONES THAT KEEP A PLACE FOR FAMILIES, ONCE, WITH THE PAGE THAT MAKES IT EASY. FACT (ops/operator/answerers.md): 37 answering organisations are not closed; 25 keep something a family sees (a resource page 7, a directory 2, a newsletter 7, a desk 9). FACT: until today the guide had no page for an organisation that wants to share it; pull request 489 is that page (words to copy, the sheets, which page for which situation, how to report a wrong line). The owner, 24 Dec: 'Make sharing our resources as effortless as possible for organizations.' and, the same evening, names '52 responding organizations producing only two confirmed external listings' as a weakness to work on. DO, for the first sending day after that page is live (Monday 28 Dec): one note in each keeper's own thread, written for that organisation: what its answer changed on the page (the line, in one sentence); the page for organisations with the one thing that fits what it keeps (the words for a resource page, the paragraph for a newsletter, the sheet for a desk); that nothing is asked in return and nothing is promised; the default line. Bring the notes already prepared for 29 Dec (nfa) into the same round where their thread is ready, and write the missing ones; an organisation that said no or asked not to be written to gets none; a thread about a regulator's request, a complaint or a text under the owner's name is left to the supervising session. Each is an item for the operator in ops/growth.json with its thread. THEN THE READ: every keeper's public page in ops/research/placement_watch.json, read on 15 and 31 Jan; a page that lists the guide is entered in scoreboard.outside_links the day it is read, so that the scorecard's line 3 moves only on a page that was seen.",
    "workstream": "partnerships",
@@ -619,8 +602,10 @@
    "expected_tour_acquisition_value": "Every later decision reads this row: a day that is not read inside 24 hours is lost for good.",
    "executor": "worker",
    "done_when": "The rows of 24 and 25 Dec carry a visits estimate with its sources and the step totals, each labelled as an estimate; scoreboard.note names the break; the scorecard prints completions or the task's result says why it cannot; ACQ-1651 is closed as taken over.",
-   "status": "ready",
-   "found_utc": "2026-12-25T00:30Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-25T00:30Z",
+   "not_before_utc": "2026-12-26T03:30Z",
+   "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): the 24 Dec row carries the method's estimates for 06:00Z 24 Dec to 00:40Z 25 Dec: visits 8 (browser /styles.css), sources search 2, other 6, facebook 0 (scaled referrer shares of 126 browser HTML requests), steps from /t/ totals of browser-class requests (landed 1, viewed-costs 1, every other step 0 incl. assessment-completed, plan-visit-form-view, direct-inquiry-form-view, inquiry-submitted); each labelled ESTIMATE. Non-browser agents hit every beacon about 5 times (automated checks), not counted. scoreboard.note names the 24 Dec break. scorecard.py line 4 now prints completions (new row field assessment_completions). ACQ-1651 closed as taken over. Left: the 25 Dec Chicago row, which starts at 06:00Z 25 Dec and cannot be read before; the monitoring passes of 25 Dec add their windows by the method, and this task is finished once that row carries them (read it late on 25 Dec Chicago, before Netlify's 24-hour retention passes)."
   },
   {
    "id": "ACQ-1666",
@@ -43478,6 +43463,29 @@
    },
    "done_utc": "2026-12-25T00:39Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1651",
+   "task": "THE SCOREBOARD'S DAILY ROW HAS BEEN UNREAD SINCE 19 DEC, AND THE OWNER NOW READS A SCORECARD FROM IT EVERY DAY. FACT (ops/cloud.json scoreboard.daily): the rows of 19 to 24 Dec carry no qualified visits, no assessment starts and no tour-form views ('not separated'), so `python3 ops/operator/scorecard.py` prints '21 of 28 days read'. FACT: the same rows carry 22, 10 and 42 page requests with a search referrer for 19 to 21 Dec, while Search Console counts 3, 2 and 3 clicks from Google on those days (ops/research/gsc-2026-12-24-chrome.md): whatever those requests are, they are not Google's visitors. DO, inside the privacy rule (Netlify's totals only; never request logs, never one visit's path; nothing new collected): (1) fill the six rows from the totals as far as they can be read, and say what cannot be; (2) write in ops/procedure/monitor.md the way a day's row is completed in the same pass every day (which totals, which classes count as a qualified visit, how a crawler with a search referrer is kept out), so that no day is left 'not separated'; (3) put on the scoreboard the three counts the site already keeps and nobody reads, if pull request 491 did not: results shown (the assessment's completions), clicks to the community's own site, tour-form views that came direct; then change line 4 of the scorecard to read completions; (4) keep `scoreboard.family_inquiries` (a list of date and kind only, never a name or a question) for the day a family writes. No change to what the site sends or stores.",
+   "workstream": "monitor",
+   "lane": "measurement",
+   "source": "supervisor",
+   "key": "scoreboard-rows-complete-20261224",
+   "priority": 1,
+   "evidence": "python3 ops/operator/scorecard.py (24 Dec): '85 qualified visits on the scoreboard (21 of 28 days read)', 'Assessment: 5 starts in 28 days (22 of 28 days read)'. The owner, 24 Dec 17:23 Chicago: 'Maintain a concise, continuously updated business scorecard' and 'Continuously compare actual performance against that trajectory.'",
+   "expected_tour_acquisition_value": "Without a daily row nobody can tell whether a change brought families; every early evaluation point of the path (15 and 31 Jan) reads these rows.",
+   "executor": "worker",
+   "done_when": "The six rows are filled or say why not; the monitor annex carries the way; the scorecard prints 28 of 28 days read on the next day; completions are on the scoreboard or the reason they cannot be is written.",
+   "status": "dropped",
+   "found_utc": "2026-12-24T23:44Z",
+   "blocked_reason": "(1) Rows 19 to 23 Dec cannot be filled: Netlify keeps 24 hours on this plan (get-counts for 19 Dec answered 'window out of bounds', 24 Dec). Each row's note now says so; nulls stand, so the scorecard cannot print 28 of 28 until those days leave the 28-day window. The 24 Dec row has today's totals in its note for the night watch. (2) ops/procedure/monitor.md is a checked annex (its code is in the core), and a worker edit would stop every later session. The method (stylesheet loads as the visit estimate, referrer shares scaled to it, /t/ totals for steps, the read inside retention by the night watch) is a proposal for the supervising session at ops/improve/proposals/scoreboard-daily-row-2026-12-24.md. (3) The completion and community-click counts on the scoreboard are not done: the beacon URLs were not among the top 60 browser URLs, and they are next for a session that reads /t/ totals by URL filter.",
+   "progress": "24 Dec 2026 (cse_014eaiSbcPcXfd4J8zpr9eVe): retention verified; 24 Dec totals read; method proposed; (3) open.",
+   "result": "Closed as taken over by ACQ-1662 (supervising session, 25 Dec): its part (3), the /t/ totals by URL and scorecard line 4, was done there on 25 Dec by cse_014eaiScb9jN1NTRKnTTZEb8.",
+   "deliverable": {
+    "type": "none",
+    "ref": "ACQ-1662"
+   },
+   "done_utc": "2026-12-25T00:42Z"
   }
  ],
  "blocked": [],
@@ -43488,7 +43496,7 @@
   "picked": "ACQ-1653 done (PR #496); ACQ-1654, 1655, 1656, 1657, 1658 done (reader checks); ACQ-1650 done (PR #497); ACQ-1633 done; ACQ-1649 ready (row 1 built on drafts); ACQ-1652 waiting_on_data",
   "why": "Worked: live correction PR #496 (295.2010 notice), titles PR #497 (7 pages), discharge-hearing guide on drafts, all reader-verified; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1665 done 2026-12-25T00:39Z: Reader agent checked corrections 18066f3 on illinois-nursing-home-resident-rights: quotecheck 16/16; opening sentence now carries the Public Aid Code limit and…",
+ "last_verified_action": "ACQ-1651 dropped 2026-12-25T00:42Z: Closed as taken over by ACQ-1662 (supervising session, 25 Dec): its part (3), the /t/ totals by URL and scorecard line 4, was done there on 25 Dec by cse_014ea…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -44576,7 +44584,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScb9jN1NTRKnTTZEb8",
-   "utc": "2026-12-25T00:39Z",
+   "utc": "2026-12-25T00:42Z",
    "since_utc": "2026-12-25T00:28Z",
    "stock_ready_start": 41,
    "productive_min": 3,
@@ -44584,12 +44592,17 @@
     "verdict:PR #496",
     "verification:ops/reviews/live/illinois-nursing-home-resident-rights.md",
     "verification:PR #498",
-    "verification:PR #499"
+    "verification:PR #499",
+    "none:ACQ-1662"
    ],
    "time_s": {
-    "tasks": 718
+    "tasks": 845
    },
-   "mark_utc": "2026-12-25T00:39:58Z"
+   "mark_utc": "2026-12-25T00:42:05Z",
+   "current": {
+    "what": "ACQ-1662",
+    "since_utc": "2026-12-25T00:42Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
