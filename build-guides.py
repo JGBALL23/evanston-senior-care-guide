@@ -14999,14 +14999,16 @@ GUIDES = [
         "bridge": ("Knowing what the court expects of a guardian is a different question "
                    "from knowing what level of care your parent needs now."),
         "answer": ("<strong>The court that appointed you oversees you, and the State "
-                   "publishes forms and free training for this.</strong> The Illinois "
+                   "publishes forms and an online training for this.</strong> The Illinois "
                    "Guardianship and Advocacy Commission says a guardian of the person may "
                    "be required to submit an annual report to the court, and that a "
                    "guardian of the estate must file inventories of the ward&rsquo;s assets "
                    "and periodic accounts. It offers a training for each kind of guardian, "
-                   "with a certificate you can file with the court, and forms for the annual "
-                   "report, a placement in a residential facility, a short-term guardian and "
-                   "a standby guardian. Your court order and the county&rsquo;s probate "
+                   "with a certificate you can file with the court. For a guardian of the "
+                   "person it publishes forms for the annual report, a placement in a "
+                   "residential facility, a short-term guardian and a standby guardian; a "
+                   "guardian of the estate is pointed to the sample accounting forms on the "
+                   "county circuit clerk&rsquo;s website. Your court order and the county&rsquo;s probate "
                    "court say what applies to you."),
         "sources": srcs("gac_factsheet", "gac_forms", "gac_trainings", "gac_resources"),
         "body": [
@@ -15067,7 +15069,10 @@ GUIDES = [
                 '<a href="tel:+18662748023">1-866-274-8023</a>.</p>',
                 "<p>If the guardianship should change, the fact sheet says a petition for "
                 "modification or termination can be filed, and the judge may then end the "
-                "guardianship or modify the guardian&rsquo;s duties.</p>",
+                "guardianship or modify the guardian&rsquo;s duties. It adds: &ldquo;A court "
+                "may also appoint a successor guardian if a guardian is unwilling or unable "
+                "to perform his duties.&rdquo; The Commission&rsquo;s forms page also links "
+                "probate forms for Cook County.</p>",
                 "<p>This guide reports what the Commission publishes. It is not legal "
                 "advice; your court order says what you must file and when.</p>",
             ]),
