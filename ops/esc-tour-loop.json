@@ -627,22 +627,6 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1711",
-   "lane": "technical",
-   "source": "followup",
-   "priority": 1,
-   "key": "after-merge:495",
-   "title": "Package #495 merged: confirm contents live and recorded",
-   "task": "Package #495 merged 2026-12-25T00:16Z (gh api pulls/495 merged_at 00:16:33Z). Contains 488, 481, 482, 483, 484, 485, 487, 489, 490, 491, 492, 493, 494: all thirteen show closed+merged at 00:16:34-35Z (monitor 25 Dec 07:59Z). ops/live.json: the publish task deployed 7fd3d5e (= main) at 00:31Z, 62 pages checked; the monitor compared /guides/assisted-living-cost-illinois/ with main's _dist (equal except Netlify's URL rewriting). Merged numbers already cleared from the lanes' open_prs. Confirm each contained PR, record them, clear controller/package batch/accuracy where they name one of them, sort out the owner_review_needed lines that described the package's contents, and check live.json for a held commit.",
-   "done_when": "contained PRs confirmed merged and recorded; batch and accuracy cleared; owner_review_needed lines about #495 updated; one added page confirmed live",
-   "workstream": "technical",
-   "evidence": "gh api pulls/481-495 merged true (00:16Z 25 Dec); ops/live.json main 7fd3d5e4 published 00:31Z; monitor cse_014eaiSdz6tNFSetkb14G2CF",
-   "expected_tour_acquisition_value": "confirms the owner's merged pages are live for families",
-   "executor": "worker (research and preparation only)",
-   "status": "ready",
-   "found_utc": "2026-12-25T07:59Z"
-  },
-  {
    "id": "ACQ-1712",
    "task": "TEN PASSAGES ON FOUR LIVE GUIDES ARE NOT FOUND IN THEIR SOURCES AS FETCHED TODAY: RE-READ EACH AT ITS SOURCE. The supervising session's own check of 25 Dec (quotations, telephone numbers and dollar figures against a fresh fetch of every cited source, ILGA read through the certificate bundle) matches everything on these pages except: (1) illinois-benefit-access-program: 'instead of the fee otherwise provided'; '65 years of age or older before January 1 of the current year' (both cited to an ilga.gov Documents address that the check cannot reach: read the section with ops/tools/ilga.sh and, if the cited address no longer serves, cite the one that does); 'may take up to 8 weeks, depending on documentation'; the figure '$0'. (2) senior-transportation-evanston: 'ADA certified riders can continue to ride free on CTA, Metra, and Pace fixed routes'; 'After you meet the Part B deductible, you pay 20% of the Medicare-approved amount'. (3) parent-on-dialysis-assisted-living-or-nursing-home-illinois: 'no longer improving'. (4) parent-hoarding-unsafe-home-illinois: 'Hoarding can fall under the self-neglect category only when the hoarding behavior ...' (twice) and 'problems such as homelessness, alcoholism, substance abuse or hoarding do not in and of them...'. A miss can be the checker's (a PDF, a page built by script) or the source's (the office changed its words). DO: open each source and find the passage. Where it stands word for word, write that in ops/reviews/live/<slug>.md with the day. Where the source now says it differently or no longer says it, correct the page in a review pull request with an independent reader, quoting today's words. Nothing else on these pages changes.",
    "workstream": "improve",
@@ -44674,6 +44658,33 @@
    },
    "done_utc": "2026-12-25T03:44Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1711",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "key": "after-merge:495",
+   "title": "Package #495 merged: confirm contents live and recorded",
+   "task": "Package #495 merged 2026-12-25T00:16Z (gh api pulls/495 merged_at 00:16:33Z). Contains 488, 481, 482, 483, 484, 485, 487, 489, 490, 491, 492, 493, 494: all thirteen show closed+merged at 00:16:34-35Z (monitor 25 Dec 07:59Z). ops/live.json: the publish task deployed 7fd3d5e (= main) at 00:31Z, 62 pages checked; the monitor compared /guides/assisted-living-cost-illinois/ with main's _dist (equal except Netlify's URL rewriting). Merged numbers already cleared from the lanes' open_prs. Confirm each contained PR, record them, clear controller/package batch/accuracy where they name one of them, sort out the owner_review_needed lines that described the package's contents, and check live.json for a held commit.",
+   "done_when": "contained PRs confirmed merged and recorded; batch and accuracy cleared; owner_review_needed lines about #495 updated; one added page confirmed live",
+   "workstream": "technical",
+   "evidence": "gh api pulls/481-495 merged true (00:16Z 25 Dec); ops/live.json main 7fd3d5e4 published 00:31Z; monitor cse_014eaiSdz6tNFSetkb14G2CF",
+   "expected_tour_acquisition_value": "confirms the owner's merged pages are live for families",
+   "executor": "worker (research and preparation only)",
+   "status": "done",
+   "found_utc": "2026-12-25T07:59Z",
+   "result": "Confirmed 25 Dec (gh api): #495 merged 00:16:33Z and all 13 contained PRs (488, 481-485, 487, 489-494) closed+merged 00:16:34-35Z. ops/live.json: 7fd3d5e (main after #495) published 00:31Z. Live checks today, HTTP 200: /guides/report-illinois-home-care-agency/ (#488), /guides/hospital-discharge-who-to-call-evanston/ (#490, title matches), /for-organizations/ (#489). controller/package batch (488) and accuracy (485) cleared; merged_utc recorded; publish lane open_prs already empty. owner_review_needed had no line describing #495 (the PACKAGE line was already gone): nothing to change. Held commit: main is now 1454eb4 (#496, merged by the owner 09:47Z, the parent-wants-to-leave correction), not yet in live.json; the live page still shows the pre-#496 text (2 vs 3 '30 day' mentions). Not an error: the publish-after-merge task's first hourly look of the day is 12:27Z; the next monitor checks it.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "controller/package; PR 495"
+   },
+   "sources": [
+    "gh api pulls/481-496",
+    "ops/live.json",
+    "https://evanstonseniorcareguide.com/guides/hospital-discharge-who-to-call-evanston/"
+   ],
+   "done_utc": "2026-12-25T12:13Z"
   }
  ],
  "blocked": [],
@@ -44684,7 +44695,7 @@
   "picked": "ACQ-1711 ready (added)",
   "why": "Night watch: monitoring only; package #495 found merged and live, after-merge:495 queued; stopped: no-worthwhile-work (window closed); resume: operating window 12:00Z"
  },
- "last_verified_action": "ACQ-1710 done 2026-12-25T03:44Z: Independent reader agent checked 2119c3e on PR #516: the veterans' homes sentence now names only the distressed-facility rules, matching 3-304.2(j); 3-304.1 ha…",
+ "last_verified_action": "ACQ-1711 done 2026-12-25T12:13Z: Confirmed 25 Dec (gh api): #495 merged 00:16:33Z and all 13 contained PRs (488, 481-485, 487, 489-494) closed+merged 00:16:34-35Z. ops/live.json: 7fd3d5e (main…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -45772,9 +45783,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbxmxWMLXFaE9SWfQM",
-   "utc": "2026-12-25T12:12Z",
+   "utc": "2026-12-25T12:13Z",
    "since_utc": "2026-12-25T12:12Z",
-   "stock_ready_start": 41
+   "stock_ready_start": 41,
+   "deliverables": [
+    "verification:controller/package; PR 495"
+   ],
+   "time_s": {
+    "tasks": 71
+   },
+   "mark_utc": "2026-12-25T12:13:11Z"
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
@@ -56989,8 +57007,8 @@
     493,
     494
    ],
-   "batch": 488,
-   "accuracy": 485,
+   "batch": null,
+   "accuracy": null,
    "out": [
     {
      "n": 384,
