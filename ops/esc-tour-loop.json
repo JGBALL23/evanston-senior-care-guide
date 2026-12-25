@@ -627,19 +627,19 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1691",
-   "task": "Verify the addition to medicare-hospice-benefit-explained (paragraph 'If your parent is on Illinois Medicaid in a nursing home') at commit 69ce6ea on branch claude/hospice-nursing-home-medicaid-20261225: each changed sentence re-read against its source (89 Ill. Adm. Code 140.469 on ftp.ilga.gov) under the review rules.",
+   "id": "ACQ-1692",
+   "task": "Verify the correction to medicare-hospice-benefit-explained (paragraph 'If your parent is on Illinois Medicaid in a nursing home') at commit c7c4366 on branch claude/hospice-nursing-home-medicaid-20261225: each changed sentence re-read against its source (89 Ill. Adm. Code 140.469 on ftp.ilga.gov) under the review rules.",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify-live:medicare-hospice-benefit-explained:69ce6ea",
+   "key": "verify-live:medicare-hospice-benefit-explained:c7c4366",
    "priority": 1,
-   "evidence": "Build commit 69ce6ea (ACQ-1660 merged order item 12, M11).",
+   "evidence": "Build commit c7c4366 (ACQ-1660 merged order item 12, M11).",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (independent reader agent)",
    "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/medicare-hospice-benefit-explained.md",
    "status": "ready",
-   "found_utc": "2026-12-25T02:07Z"
+   "found_utc": "2026-12-25T02:11Z"
   }
  ],
  "completed": [
@@ -44143,6 +44143,34 @@
    },
    "done_utc": "2026-12-25T02:06Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1691",
+   "task": "Verify the addition to medicare-hospice-benefit-explained (paragraph 'If your parent is on Illinois Medicaid in a nursing home') at commit 69ce6ea on branch claude/hospice-nursing-home-medicaid-20261225: each changed sentence re-read against its source (89 Ill. Adm. Code 140.469 on ftp.ilga.gov) under the review rules.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:medicare-hospice-benefit-explained:69ce6ea",
+   "priority": 1,
+   "evidence": "Build commit 69ce6ea (ACQ-1660 merged order item 12, M11).",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/medicare-hospice-benefit-explained.md",
+   "status": "done",
+   "found_utc": "2026-12-25T02:07Z",
+   "result": "Reader agent checked 69ce6ea (Illinois Medicaid hospice add-on paragraph on medicare-hospice-benefit-explained, M11): quotation exact, ICF/SNF gloss holds, 140.469 read in full. Reopened on one payer-scope defect (the rule covers payments the Department makes; not a Medicare-paid hospice or a Medicaid health plan). Corrected in c7c4366; check queued. Recommended addition: 42 CFR 418.112(c) written agreement.",
+   "verdicts": [
+    "reopened"
+   ],
+   "sources": [
+    "ops/reviews/live/medicare-hospice-benefit-explained.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/medicare-hospice-benefit-explained.md"
+   },
+   "done_utc": "2026-12-25T02:11Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -44153,7 +44181,7 @@
   "picked": "ACQ-1661 done; ACQ-1663 to ACQ-1680 reader tasks done (4 reopened and corrected); ACQ-1651 dropped (taken over); ACQ-1662 waiting_on_data (25 Dec row); ACQ-1667 blocked (one-page and all-numbers rules collide); ACQ-1649, ACQ-1659, ACQ-1660 progress recorded, still ready",
   "why": "Worked: 9 reader-verified review PRs (#498-#506) answering Illinois rule questions, incl. new Medicaid payer page #503; #496 needs no re-cut; 24 Dec scoreboard row; stopped: context-full; resume: next session continues the build order"
  },
- "last_verified_action": "ACQ-1690 done 2026-12-25T02:06Z: Reader agent checked bf6e23a on illinois-medicaid-denied-appeal: IDHS-only scope, the parent as appellant and record holder, the HFS sentence all hold; quotech…",
+ "last_verified_action": "ACQ-1691 done 2026-12-25T02:11Z: Reader agent checked 69ce6ea (Illinois Medicaid hospice add-on paragraph on medicare-hospice-benefit-explained, M11): quotation exact, ICF/SNF gloss holds, 140…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -45241,10 +45269,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSakfuHKZFisxb8Zw6S",
-   "utc": "2026-12-25T02:07Z",
+   "utc": "2026-12-25T02:11Z",
    "since_utc": "2026-12-25T01:18Z",
    "stock_ready_start": 41,
-   "productive_min": 43,
+   "productive_min": 47,
    "deliverables": [
     "verification:ops/reviews/live/private-caregiver-in-assisted-living-illinois.md",
     "pr:507",
@@ -45255,15 +45283,16 @@
     "verification:ops/reviews/nursing-home-discharge-next-place-illinois.md",
     "pr:509",
     "review_packet:ops/reviews/illinois-medicaid-denied-appeal.md",
-    "pr:510"
+    "pr:510",
+    "verification:ops/reviews/live/medicare-hospice-benefit-explained.md"
    ],
    "time_s": {
-    "tasks": 2917
+    "tasks": 3188
    },
-   "mark_utc": "2026-12-25T02:06:37Z",
+   "mark_utc": "2026-12-25T02:11:08Z",
    "current": {
-    "what": "ACQ-1691",
-    "since_utc": "2026-12-25T02:07Z"
+    "what": "ACQ-1692",
+    "since_utc": "2026-12-25T02:11Z"
    }
   },
   "monitor": {
