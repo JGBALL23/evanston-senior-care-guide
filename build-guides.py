@@ -31342,7 +31342,7 @@ GUIDES = [
         "title": "Paying Assisted Living During a Hospital Stay in Illinois",
         "h1": "Do we keep paying assisted living while Mom is in the hospital? What Illinois rules say",
         "desc": ("In licensed Illinois assisted living the contract sets the charge for "
-                 "days away. In Supportive Living, Medicaid pays up to 30 days per fiscal year."),
+                 "days away. In Supportive Living, Medicaid pays up to 30 days per State fiscal year."),
         "intent": "paying / hospital stay",
         "answer": ("<strong>In a licensed assisted living, the contract decides; for "
                    "a Medicaid resident in Supportive Living, a 30-day rule "
@@ -31389,13 +31389,17 @@ GUIDES = [
                 "for that help can start without the 30 days&rsquo; notice, as long "
                 "as the change in needs is documented in the service plan. Ask to "
                 "see the updated service plan before you agree to a new rate.</p>",
-                "<p>That 30-day rule is in Part 295 and covers licensed assisted "
+                "<p>That 30-day notice rule is in Part 295 and covers licensed assisted "
                 "living and shared housing. For a Medicaid resident of a Supportive "
                 "Living facility, HFS&rsquo;s rule says the payment rate the facility "
                 "receives from the Department for services &ldquo;shall constitute "
                 "the full and complete charge for services rendered&rdquo;, and "
                 "&ldquo;Additional payment, other than patient credits authorized "
-                "by the Department, may not be accepted.&rdquo;</p>",
+                "by the Department, may not be accepted.&rdquo; Neither rule covers a "
+                "Supportive Living resident who pays privately: every Supportive "
+                "Living resident contract must include &ldquo;Arrangements for "
+                "payment&rdquo;, and for a resident who pays privately that is where "
+                "the charges are set.</p>",
             ]),
             ("Coming back from the hospital", [
                 "<p>Since 1 January 2026, Section 80 of the Assisted Living and "
@@ -34131,7 +34135,7 @@ CARDS = {
         "Costs",
         "Paying assisted living during a hospital stay",
         "What the contract must say about days away, and the Medicaid 30 days "
-        "per fiscal year in Supportive Living."),
+        "per State fiscal year in Supportive Living."),
 }
 
 
