@@ -576,6 +576,21 @@
    "done_when": "each changed sentence re-read; packet line added",
    "status": "ready",
    "found_utc": "2026-12-25T13:05Z"
+  },
+  {
+   "id": "ACQ-1733",
+   "task": "Verify the addition to licensed-assisted-living-evanston-idph-list (commit 4d8cb81)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:licensed-assisted-living-evanston-idph-list:4d8cb81",
+   "priority": 1,
+   "evidence": "commit 4d8cb81 on claude/al-waiver-20261225",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-25T13:08Z"
   }
  ],
  "completed": [
@@ -46309,7 +46324,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScDH5y768xSb8jMbkq",
-   "utc": "2026-12-25T13:06Z",
+   "utc": "2026-12-25T13:08Z",
    "since_utc": "2026-12-25T12:36Z",
    "stock_ready_start": 41,
    "time_s": {
@@ -46335,8 +46350,8 @@
    ],
    "productive_min": 4,
    "current": {
-    "what": "ACQ-1732",
-    "since_utc": "2026-12-25T13:05Z"
+    "what": "ACQ-1733",
+    "since_utc": "2026-12-25T13:08Z"
    }
   },
   "monitor": {
@@ -57994,9 +58009,11 @@
     "open_prs": [
      307,
      496,
-     523
+     523,
+     525,
+     526
     ],
-    "owner_open": 3,
+    "owner_open": 5,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T19:44Z",
     "last_plan_result": "24 Dec 19:5xZ: live sitemap 147 URLs all 200; 166 internal links/assets all 200 (sourcing/ outside the sitemap by design, as found 23 Dec); main dff9dff (package #480 merged 15:17Z): test.js 838/838, check-guides.js 11436/0, check-mobile-nav pass. No defect on a page visitors reach: clean crawl is …",
