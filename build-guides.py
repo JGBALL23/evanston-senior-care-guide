@@ -15119,7 +15119,9 @@ GUIDES = [
                    "(SHIP) is free: the Department on Aging says its counselors are trained to "
                    "&ldquo;Organize and assist in filing Medicare and Medicare Supplement "
                    "claims.&rdquo; Call 1-800-252-8966 (711 TRS). A Medicare decision is appealed "
-                   "through Medicare&rsquo;s own process, by the date on the notice. If the denial "
+                   "through Medicare&rsquo;s own process: with Original Medicare, by the date in "
+                   "the Medicare Summary Notice; with a Medicare Advantage plan, within 65 days "
+                   "from the date on the plan&rsquo;s initial denial notice. If the denial "
                    "comes from a private health insurer regulated in Illinois, the Illinois "
                    "Department of Insurance takes written complaints, and after the insurer&rsquo;s "
                    "own appeal it may offer an independent external review, which it says costs "
@@ -15166,7 +15168,10 @@ GUIDES = [
                 "did not collect the deductible and coinsurance owed at the time. If no claim "
                 "was filed, it says to ask the provider to file one, and that Medicare claims "
                 "must be filed no later than 12 months (or 1 full calendar year) after the "
-                "date of service unless an exception applies.</p>",
+                "date of service unless an exception applies. If the provider still has not filed "
+                "it, Medicare.gov says to call 1-800-MEDICARE and ask for the exact time limit for "
+                "that service, and, if the limit is close, to file the claim yourself with the "
+                "Patient Request for Medical Payment form (CMS-1490S).</p>",
                 "<p><strong>If your parent is in the QMB program.</strong> Medicare.gov says of "
                 "the Qualified Medicare Beneficiary program: &ldquo;Medicare providers "
                 "aren&rsquo;t allowed to bill you for services and items Medicare covers, "
@@ -15177,7 +15182,7 @@ GUIDES = [
                 "<a href=\"/guides/illinois-medicare-savings-program/\">the Illinois Medicare "
                 "Savings Programs guide</a>.</p>",
             ]),
-            ("Appealing a Medicare decision: the deadline is on the notice", [
+            ("Appealing a Medicare decision: the deadline starts from the notice", [
                 "<p><strong>Original Medicare.</strong> The first level is called a "
                 "Redetermination, and it starts from the Medicare Summary Notice (MSN): "
                 "&ldquo;You must file your appeal by the date in the MSN.&rdquo; Medicare.gov "
@@ -15187,14 +15192,21 @@ GUIDES = [
                 "next one.</p>",
                 "<p><strong>A Medicare Advantage plan.</strong> Medicare.gov says you, your "
                 "representative, or your doctor or health care provider must file an appeal "
-                "within 65 days from the date on the initial denial notice sent by the plan. "
+                "within 65 days from the date on the initial denial notice sent by the plan; "
+                "if the deadline is missed, a reason for filing late must be given. "
                 "If your parent&rsquo;s health could be seriously harmed by waiting the "
                 "standard 30 days, ask the plan for a fast appeal; the plan must decide within "
                 "72 hours if it determines, or the doctor tells it, that waiting may seriously "
                 "jeopardize your parent&rsquo;s life, health, or ability to regain maximum "
-                "function. A drug plan has its own process, described in its materials.</p>",
-                "<p>If a hospital, nursing home or home health agency says Medicare-covered "
-                "services are ending too soon, that is a separate, faster appeal: see "
+                "function. A drug plan has its own process, described in its materials. In PACE "
+                "(the Program of All-Inclusive Care for the Elderly), Medicare.gov says appeal "
+                "rights are different and the PACE organization gives them in writing; in a "
+                "Medicare Cost plan, services got outside the plan&rsquo;s network are appealed "
+                "through the Original Medicare process.</p>",
+                "<p>If a hospital, skilled nursing facility, home health agency, comprehensive "
+                "outpatient rehabilitation facility or hospice says your parent&rsquo;s "
+                "Medicare-covered services are ending too soon, Medicare.gov says that is a "
+                "separate fast appeal: see "
                 "<a href=\"/guides/medicare-fast-appeal-hospital-rehab-discharge/\">the "
                 "Medicare fast appeal guide</a>.</p>",
             ]),
@@ -15219,7 +15231,10 @@ GUIDES = [
                 "care, health care setting and length of treatment. The deadline: &ldquo;You "
                 "must file your external review within 4 months of receipt of your final "
                 "adverse benefit determination (denial) from the health carrier.&rdquo; For an "
-                "expedited review, your parent&rsquo;s provider completes a certification form. The Department&rsquo;s "
+                "expedited review, your parent&rsquo;s provider completes a certification form, and the "
+                "Department says: &ldquo;Internal appeal and external review rights are exhausted at "
+                "the same time in expedited circumstances.&rdquo; A family member who files for your parent uses the "
+                "Department&rsquo;s Appointment of Authorized Representative form. The Department&rsquo;s "
                 "external review staff are on <a href=\"tel:+18778504740\">877-850-4740</a>. "
                 "This route does not apply to coverage through Medicare or Medicaid.</p>",
             ]),
@@ -15228,7 +15243,7 @@ GUIDES = [
                 "<a href=\"/guides/illinois-senior-health-insurance-program/\">who helps a "
                 "parent choose a Medicare plan for free</a>. This guide reports what the "
                 "agencies publish; it is not legal or insurance advice, and the notice your "
-                "parent received sets the deadline that applies.</p>",
+                "parent received sets or starts the deadline that applies.</p>",
                 "<p>If a bill has made you wonder whether your parent&rsquo;s care should change, "
                 "the free <a href=\"/\">six-question assessment</a> on this site can help you "
                 "think through what level of care fits your parent now. It asks for no name, "
