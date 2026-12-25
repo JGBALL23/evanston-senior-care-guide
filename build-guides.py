@@ -3268,7 +3268,7 @@ GUIDES = [
                    "nursing</strong> is licensed nursing care around the clock. "
                    "<strong>Short-term rehabilitation</strong> is therapy after a hospital "
                    "stay, measured in weeks, with going home as the goal."),
-        "sources": srcs("carescout", "msnf", "idph", "mirf", "idoa_ccp", "hfs_slp"),
+        "sources": srcs("carescout", "msnf", "idph", "mirf", "idoa_ccp", "hfs_slp", "ilcs_al_10"),
         "body": [
             ("Assisted living", [
                 "<p>Hands-on help with the things that happen every day — bathing, "
@@ -3278,6 +3278,20 @@ GUIDES = [
                 "different.</p>",
                 "<p>Illinois median: <strong>" + F["al_median"] + " a month</strong>. "
                 "Medicare does not cover it.</p>",
+                # 25 Dec 2026 (ESCG worker, play ILLINOIS-RULE-QUESTIONS, build order
+                # row 29): 210 ILCS 9/10, read on ilga.gov that day.
+                "<p><strong>Shared housing</strong> is a smaller kind of residence "
+                "defined in the same Illinois law, the Assisted Living and Shared "
+                "Housing Act. It defines a shared housing establishment as &ldquo;a "
+                "publicly or privately operated free-standing residence for 16 or fewer "
+                "persons, at least 80% of whom are 55 years of age or older and who are "
+                "unrelated to the owners and one manager of the residence&rdquo;, with "
+                "services &ldquo;consistent with a social model that is based on the "
+                "premise that the resident's unit is his or her own home.&rdquo; If a "
+                "small house calls itself shared housing, ask to see its license, "
+                "and see "
+                '<a href="/guides/licensed-assisted-living-evanston-idph-list/">the '
+                "state&rsquo;s list of licensed establishments in Evanston</a>.</p>",
             ]),
             ("Memory care", [
                 "<p>Structured support for significant memory or cognitive change, "
