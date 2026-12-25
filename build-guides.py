@@ -438,6 +438,11 @@ SRC = {
                            'contents of the contract (as amended by P.A. 104-191, '
                            'effective 1 January 2026)',
                            'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K90.html'),
+    # 25 Dec 2026 (ESCG worker ACQ-1653): termination of residency, read on
+    # ftp.ilga.gov 25 Dec 2026; (a) sets the resident's own notice to leave.
+    "iac_295_2010": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2010 \u2014 '
+                     'Termination of Residency (assisted living and shared housing)',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20100R.html'),
     "iac_295_2030": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2030 \u2014 '
                      'Establishment Contracts (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20300R.html'),
@@ -23378,7 +23383,8 @@ GUIDES = [
         "bridge": ("Whether to stay, adjust or move is easier to settle once you "
                    "know what level of care your parent needs now, which may have "
                    "changed since the move."),
-        "reviewed": "2026-12-14",
+        "reviewed": "2026-12-25",
+        "listed": "2026-12-14",
         "title": "My Parent Wants to Leave Assisted Living: What to Do First (Illinois)",
         "h1": "My parent moved into assisted living and wants to leave: what to do first in Illinois",
         "desc": ("A parent who hates assisted living or keeps asking to go home: "
@@ -23391,14 +23397,16 @@ GUIDES = [
                    "not really the house.</strong> In Illinois, an assisted living "
                    "establishment&rsquo;s contract must describe how it can be "
                    "terminated and the establishment&rsquo;s policy for refunding "
-                   "fees, charges or deposits, so read those parts first: the "
-                   "contract-contents sections of the Act and the state rule read for "
-                   "this guide do not set a notice period for a resident who chooses "
-                   "to leave. The Long-Term Care Ombudsman Program is free: call the "
+                   "fees, charges or deposits, so read those parts first. The state "
+                   "rule on ending residency lets a resident or their representative "
+                   "end it by giving the establishment 30 days&rsquo; written notice, "
+                   "or at once, after notice, for neglect, abuse, financial "
+                   "exploitation or imminent danger caused by the establishment. "
+                   "The Long-Term Care Ombudsman Program is free: call the "
                    "Illinois Department on Aging&rsquo;s Senior HelpLine, "
                    "1-800-252-8966, or in Evanston the City&rsquo;s Ombudsman "
                    "Hotline, 847-448-8696."),
-        "sources": srcs("ilcs_al_90_cur", "iac_295_2030", "ilcs_al_95_cur",
+        "sources": srcs("ilcs_al_90_cur", "iac_295_2010", "iac_295_2030", "ilcs_al_95_cur",
                         "ilcs_al_80_cur", "ilcs_al_10_cur", "idoa_ombudsman",
                         "evanston_ombudsman", "idph_ccr", "idph_ccr_form", "idph_al_div",
                         "va_dementia_residential", "va_dementia_wandering"),
@@ -23452,9 +23460,17 @@ GUIDES = [
                 "Act&rsquo;s definitions say a supportive living facility is not an "
                 "assisted living establishment under it, so a parent in supportive "
                 "living has other rules: ask the facility and the ombudsman.</p>",
-                "<p>This guide did not find a notice period for a resident who "
-                "chooses to leave, or a refund amount, in the Act&rsquo;s Section 90 "
-                "or in Section 295.2030, so look for both in the contract. Before your "
+                "<p>The state rule&rsquo;s section on ending residency, Section 295.2010, "
+                "says: &ldquo;A resident or resident's representative may terminate "
+                "residency by providing 30 day's written notice to the "
+                "licensee.&rdquo; It also lets a resident or representative end "
+                "residency &ldquo;immediately after notice to the establishment due "
+                "to any of the following: neglect, abuse, financial exploitation or "
+                "imminent danger of life, health, or safety that is caused by the "
+                "establishment.&rdquo; This guide did not find a refund amount in the "
+                "Act&rsquo;s Section 90 or in Section 295.2030, so look for it in the "
+                "contract, and check whether the contract asks for more notice than "
+                "the rule does. Before your "
                 "parent gives notice, find the termination clause, the notice it "
                 "asks for, how the last month is charged, and what is refunded and "
                 "when, and get any answer you rely on in writing.</p>",
