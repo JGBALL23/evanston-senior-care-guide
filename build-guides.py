@@ -5217,8 +5217,9 @@ GUIDES = [
                 "Department of Veterans&rsquo; Affairs says: &ldquo;Our VSOs are trained "
                 "and accredited by the US Department of Veterans Affairs to provide free "
                 "assistance to veterans and their dependents and survivors.&rdquo; That "
-                "includes applying for federal and state benefits; its Veteran Service "
-                "Officers page lists the offices.</p>",
+                "includes applying for federal and state benefits. Its Veteran Service "
+                "Officers page links to a county list of its offices and to a VSO "
+                "Support Request form for asking a VSO to contact you.</p>",
                 "<p>Aid and Attendance or Housebound specifically also needs VA Form "
                 "21-2680, &ldquo;Examination for Housebound Status or Permanent Need for "
                 "Regular Aid and Attendance,&rdquo; completed in part by a medical "
