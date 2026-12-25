@@ -627,21 +627,6 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1674",
-   "task": "Verify the addition to illinois-nursing-home-bed-hold-hospitalization (commit eeb8ee0 on claude/after-discharge-hearing-20261225): the hearing after a transfer or discharge, 210 ILCS 45/3-422.",
-   "workstream": "build",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-nursing-home-bed-hold-hospitalization:eeb8ee0",
-   "priority": 1,
-   "evidence": "commit eeb8ee0 on claude/after-discharge-hearing-20261225 (ACQ-1660, merged order item 10 (row 2))",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent)",
-   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md",
-   "status": "ready",
-   "found_utc": "2026-12-25T01:05Z"
-  },
-  {
    "id": "ACQ-1675",
    "task": "Verify the corrections to illinois-medicaid-long-term-care (commit 1dbdc29 on claude/medicaid-temporary-stay-home-20261225): the six-month home allowance of 89 Ill. Adm. Code 120.61(f)(8).",
    "workstream": "build",
@@ -670,6 +655,21 @@
    "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/who-qualifies-for-assisted-living-illinois.md",
    "status": "ready",
    "found_utc": "2026-12-25T01:08Z"
+  },
+  {
+   "id": "ACQ-1677",
+   "task": "Verify the corrections to illinois-nursing-home-bed-hold-hospitalization (commit 3faab2b on claude/after-discharge-hearing-20261225): the hearing after a transfer or discharge, 210 ILCS 45/3-422.",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-bed-hold-hospitalization:3faab2b",
+   "priority": 1,
+   "evidence": "commit 3faab2b on claude/after-discharge-hearing-20261225 (ACQ-1660, merged order item 10 (row 2))",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md",
+   "status": "ready",
+   "found_utc": "2026-12-25T01:09Z"
   }
  ],
  "completed": [
@@ -43711,6 +43711,33 @@
     "ref": "PR #503"
    },
    "done_utc": "2026-12-25T01:07Z"
+  },
+  {
+   "id": "ACQ-1674",
+   "task": "Verify the addition to illinois-nursing-home-bed-hold-hospitalization (commit eeb8ee0 on claude/after-discharge-hearing-20261225): the hearing after a transfer or discharge, 210 ILCS 45/3-422.",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-bed-hold-hospitalization:eeb8ee0",
+   "priority": 1,
+   "evidence": "commit eeb8ee0 on claude/after-discharge-hearing-20261225 (ACQ-1660, merged order item 10 (row 2))",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md",
+   "status": "done",
+   "found_utc": "2026-12-25T01:05Z",
+   "result": "Reader agent checked eeb8ee0 (3-422 hearing after a move, bed-hold guide): 51/51 quotations found; reopened with 3 scope defects (the 'not liable for the charge' and 'Department shall assist' sentences quoted without their hearing and Court of Claims context; '10 days run from the move' applied to a refused readmission, where 3-422 does not say when the 10 days start, and the written request to IDPH not named). Corrected in 3faab2b: the two sentences removed; the advice now says what the section leaves open and to send the written request to the Illinois Department of Public Health (1-109 cited) as soon as the facility refuses. quotecheck 49/49, suites pass. Next: reader check of 3faab2b.",
+   "verdicts": [
+    "Reopened, corrected in 3faab2b"
+   ],
+   "sources": [
+    "ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md"
+   },
+   "done_utc": "2026-12-25T01:09Z"
   }
  ],
  "blocked": [],
@@ -43721,7 +43748,7 @@
   "picked": "ACQ-1653 done (PR #496); ACQ-1654, 1655, 1656, 1657, 1658 done (reader checks); ACQ-1650 done (PR #497); ACQ-1633 done; ACQ-1649 ready (row 1 built on drafts); ACQ-1652 waiting_on_data",
   "why": "Worked: live correction PR #496 (295.2010 notice), titles PR #497 (7 pages), discharge-hearing guide on drafts, all reader-verified; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1673 done 2026-12-25T01:07Z: Reader agent checked fb02826 (corrections to does-medicaid-pay-for-assisted-living-illinois): quotecheck 10/10, 5 pages; both scope defects closed (share of co…",
+ "last_verified_action": "ACQ-1674 done 2026-12-25T01:09Z: Reader agent checked eeb8ee0 (3-422 hearing after a move, bed-hold guide): 51/51 quotations found; reopened with 3 scope defects (the 'not liable for the charg…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -44825,12 +44852,13 @@
     "review_packet:ops/reviews/does-medicaid-pay-for-assisted-living-illinois.md",
     "verification:PR #502",
     "verification:ops/reviews/live/illinois-medicaid-long-term-care.md",
-    "verification:PR #503"
+    "verification:PR #503",
+    "verification:ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md"
    ],
    "time_s": {
-    "tasks": 2391
+    "tasks": 2517
    },
-   "mark_utc": "2026-12-25T01:07:51Z",
+   "mark_utc": "2026-12-25T01:09:57Z",
    "current": {
     "what": "ACQ-1676",
     "since_utc": "2026-12-25T01:09Z"
