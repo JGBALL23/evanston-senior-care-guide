@@ -656,25 +656,6 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-25T23:27Z"
-  },
-  {
-   "id": "ACQ-1790",
-   "task": "IMPROVE (demand study 2, row 7): the live illinois-care-facility-complaint guide covers care facilities; IDPH's complaints page also takes complaints about hospitals, hospices and dialysis units (800-252-4343; anonymous allowed; insurance billing to the Department of Insurance). A small review pull request against main adding that section, read on dph.illinois.gov that day, with its reader check.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "plan",
-   "key": "demand:complain-hospital-hospice-dialysis-illinois",
-   "evidence": "ops/research/demand-study-2-2026-12-25.md row 7 (dph.illinois.gov complaints page, 25 Dec)",
-   "expected_tour_acquisition_value": "Search: a family's own Illinois question with no good answer today; measured as impressions, place and clicks at 28 days (ILLINOIS-RULE-QUESTIONS). By itself it brings no local inquiry.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "the page (or the review pull request) passes the five checks and the quotation checker, an independent reader's packet with counts and verdict exists, and its corrections are verified",
-   "score": 6.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-25T23:27Z"
   }
  ],
  "completed": [
@@ -46559,6 +46540,31 @@
     "ref": "ops/reviews/illinois-medicaid-immigrant-parent-care.md"
    },
    "done_utc": "2026-12-25T23:31Z"
+  },
+  {
+   "id": "ACQ-1790",
+   "task": "IMPROVE (demand study 2, row 7): the live illinois-care-facility-complaint guide covers care facilities; IDPH's complaints page also takes complaints about hospitals, hospices and dialysis units (800-252-4343; anonymous allowed; insurance billing to the Department of Insurance). A small review pull request against main adding that section, read on dph.illinois.gov that day, with its reader check.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "demand:complain-hospital-hospice-dialysis-illinois",
+   "evidence": "ops/research/demand-study-2-2026-12-25.md row 7 (dph.illinois.gov complaints page, 25 Dec)",
+   "expected_tour_acquisition_value": "Search: a family's own Illinois question with no good answer today; measured as impressions, place and clicks at 28 days (ILLINOIS-RULE-QUESTIONS). By itself it brings no local inquiry.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the page (or the review pull request) passes the five checks and the quotation checker, an independent reader's packet with counts and verdict exists, and its corrections are verified",
+   "score": 6.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-25T23:27Z",
+   "result": "PR #550: two paragraphs added to the live illinois-care-facility-complaint guide (hospital, hospice and dialysis complaints through IDPH's registry, the OHCR portal, the non-long-term-care status line; where insurance, Medicare billing and licensing concerns go), read on IDPH's complaints page 25 Dec. Suites green, quotecheck 22/22. Independent reader: 0 scope defects, Corrections verified; three recommended additions (fraud unit, what the status call needs, VA facilities) left for an Improve pass.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #550"
+   },
+   "done_utc": "2026-12-25T23:32Z"
   }
  ],
  "blocked": [],
@@ -46569,7 +46575,7 @@
   "picked": "none",
   "why": "Worked: X11 directory read recorded, distribution and search planned +0; stopped: no-worthwhile-work; resume: SC read after 27 Dec, a reply, an owner decision or the 26 Dec package"
  },
- "last_verified_action": "ACQ-1786 done 2026-12-25T23:31Z: Two reader checks by fresh agents: 1a3fac7 verified corrections 1-2 and three additions but reopened one sentence (an FY25 FAQ reason quoted as a current Marke…",
+ "last_verified_action": "ACQ-1790 done 2026-12-25T23:32Z: PR #550: two paragraphs added to the live illinois-care-facility-complaint guide (hospital, hospice and dialysis complaints through IDPH's registry, the OHCR p…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -47657,14 +47663,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdindUWXQ3LzjxsLSA",
-   "utc": "2026-12-25T23:31Z",
+   "utc": "2026-12-25T23:32Z",
    "since_utc": "2026-12-25T22:27Z",
    "stock_ready_start": 50,
    "time_s": {
-    "tasks": 3648,
+    "tasks": 3709,
     "planning": 206
    },
-   "mark_utc": "2026-12-25T23:31:14Z",
+   "mark_utc": "2026-12-25T23:32:15Z",
    "productive_min": 21,
    "deliverables": [
     "review_packet:ops/reviews/free-legal-help-older-parent-cook-county.md",
@@ -47676,11 +47682,12 @@
     "verification:ops/reviews/leave-nursing-home-go-home-medicaid-illinois.md",
     "research_report:ops/research/demand-study-2-2026-12-25.md; drafts c11e189, c81886c",
     "review_packet:ops/reviews/illinois-medicaid-immigrant-parent-care.md",
-    "verification:ops/reviews/illinois-medicaid-immigrant-parent-care.md"
+    "verification:ops/reviews/illinois-medicaid-immigrant-parent-care.md",
+    "pr:PR #550"
    ],
    "current": {
-    "what": "ACQ-1790",
-    "since_utc": "2026-12-25T23:27Z"
+    "what": "ACQ-1789",
+    "since_utc": "2026-12-25T23:32Z"
    }
   },
   "monitor": {
