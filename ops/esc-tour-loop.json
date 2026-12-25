@@ -627,19 +627,19 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1700",
-   "task": "Verify the addition to what-illinois-assisted-living-must-provide (commit 636d2a8 on branch claude/assisted-living-move-in-day-20261225): the new section on what an assisted living must give on move-in day, 77 Ill. Adm. Code 295.1020.",
+   "id": "ACQ-1701",
+   "task": "Verify the corrections to what-illinois-assisted-living-must-provide (commit 101342a on branch claude/assisted-living-move-in-day-20261225): corrections 1 to 3 and the 295.2030(d) addition.",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify-live:what-illinois-assisted-living-must-provide:636d2a8",
+   "key": "verify-live:what-illinois-assisted-living-must-provide:101342a",
    "priority": 1,
-   "evidence": "Commit 636d2a8 (row 20 of ops/research/build-order-2026-12-24.md, task ACQ-1649).",
+   "evidence": "Correction commit 101342a per ops/reviews/live/what-illinois-assisted-living-must-provide.md.",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (independent reader agent)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-25T03:02Z"
+   "found_utc": "2026-12-25T03:06Z"
   }
  ],
  "completed": [
@@ -44394,6 +44394,34 @@
     "ref": "ops/reviews/live/illinois-nursing-home-responsible-party.md"
    },
    "done_utc": "2026-12-25T03:01Z"
+  },
+  {
+   "id": "ACQ-1700",
+   "task": "Verify the addition to what-illinois-assisted-living-must-provide (commit 636d2a8 on branch claude/assisted-living-move-in-day-20261225): the new section on what an assisted living must give on move-in day, 77 Ill. Adm. Code 295.1020.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:what-illinois-assisted-living-must-provide:636d2a8",
+   "priority": 1,
+   "evidence": "Commit 636d2a8 (row 20 of ops/research/build-order-2026-12-24.md, task ACQ-1649).",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T03:02Z",
+   "result": "Reader agent checked 636d2a8 (295.1020 section) on what-illinois-assisted-living-must-provide: 42/42 quotations found, 12 claims scope-checked, 2 scope defects (the timing is 'at the time the resident is accepted', not move-in day; the phone numbers, license, survey and waivers are posted or available for review, not handed over). Reopened. Corrected with the 295.2030(d) addition in 101342a; check queued.",
+   "verdicts": [
+    "reopened"
+   ],
+   "sources": [
+    "ops/reviews/live/what-illinois-assisted-living-must-provide.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/what-illinois-assisted-living-must-provide.md"
+   },
+   "done_utc": "2026-12-25T03:06Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -44404,7 +44432,7 @@
   "picked": "ACQ-1681 done(reopened), ACQ-1682 done, ACQ-1683 done, ACQ-1684 done(reopened), ACQ-1685 done, ACQ-1686 done, ACQ-1687 done(reopened), ACQ-1688 done, ACQ-1689 done, ACQ-1690 done, ACQ-1691 done(reopened), ACQ-1692 done; ACQ-1649, ACQ-1660, ACQ-1630 progress (ready); ACQ-1659 untouched (ready)",
   "why": "Worked: 5 new reader-verified review PRs (#507-#511): Q6 sitter-or-move, hospital-stay charges (first Part 146 source), nursing home discharge help, Medicaid denial appeal, hospice Medicaid add-on; stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-1699 done 2026-12-25T03:01Z: Reader agent checked 1471ea1 (K1, K2, A1, A2) on illinois-nursing-home-responsible-party: 44/44 quotations found, 6 claims scope-checked, 0 scope defects. Corr…",
+ "last_verified_action": "ACQ-1700 done 2026-12-25T03:06Z: Reader agent checked 636d2a8 (295.1020 section) on what-illinois-assisted-living-must-provide: 42/42 quotations found, 12 claims scope-checked, 2 scope defects…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -45492,10 +45520,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdTxQk6unRMP18iPUc",
-   "utc": "2026-12-25T03:02Z",
+   "utc": "2026-12-25T03:06Z",
    "since_utc": "2026-12-25T02:15Z",
    "stock_ready_start": 41,
-   "productive_min": 26,
+   "productive_min": 30,
    "deliverables": [
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
     "verification:ops/reviews/live/parent-nursing-home-assisted-living-closing-illinois.md",
@@ -45503,15 +45531,16 @@
     "verification:ops/reviews/live/parent-nursing-home-assisted-living-closing-illinois.md",
     "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
     "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
-    "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md"
+    "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
+    "verification:ops/reviews/live/what-illinois-assisted-living-must-provide.md"
    ],
    "time_s": {
-    "tasks": 2784
+    "tasks": 3082
    },
-   "mark_utc": "2026-12-25T03:01:24Z",
+   "mark_utc": "2026-12-25T03:06:22Z",
    "current": {
-    "what": "ACQ-1700",
-    "since_utc": "2026-12-25T03:02Z"
+    "what": "ACQ-1701",
+    "since_utc": "2026-12-25T03:06Z"
    }
   },
   "monitor": {
