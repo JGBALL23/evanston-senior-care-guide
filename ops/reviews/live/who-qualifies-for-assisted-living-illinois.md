@@ -24,3 +24,7 @@ Scope of this review: the sentences commit f0e5397 changed. These are the new Se
 
 Quotations checked: 1. Claims scope-checked: 7. Scope defects: 0. Corrections required: 1.
 Verdict: publish-ready after corrections. The sentence "Age comes from the Act's definition, not from Section 75" contradicts Section 75(b) ("Only adults may be accepted for residency") and must be reworded as in Correction 1. Every other changed sentence matches its source and scope today.
+
+Reader: agent in cse_014eaiScb9jN1NTRKnTTZEb8
+
+Corrections applied: claude/assisted-living-age-rule-20261225 514fc21, 2026-12-25, cse_014eaiScb9jN1NTRKnTTZEb8 (correction 1; addition: shared housing has the same share, Section 10).
