@@ -47216,19 +47216,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbVxuAqdTD22pRU6k5",
-   "utc": "2026-12-25T17:35Z",
+   "utc": "2026-12-25T17:37Z",
    "since_utc": "2026-12-25T17:27Z",
    "stock_ready_start": 41,
    "time_s": {
     "planning": 243,
-    "stock": 272
+    "stock": 272,
+    "lab": 94
    },
-   "mark_utc": "2026-12-25T17:35:35Z",
+   "mark_utc": "2026-12-25T17:37:09Z",
    "productive_min": 3,
    "stock_ready_last": 43,
    "deliverables": [
-    "stock:verify-our-line +2 (ready 43 of 207)"
-   ]
+    "stock:verify-our-line +2 (ready 43 of 207)",
+    "lab:operations built packet:ops/tools/post_gap_check.py"
+   ],
+   "current": {
+    "what": "lab:operations",
+    "since_utc": "2026-12-25T17:36Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
@@ -80502,10 +80508,10 @@
      "marker": null
     },
     "operations": {
-     "last_utc": "2026-12-24T17:31Z",
-     "run": "cse_014eaiSaX5778zpeDRK667vo",
+     "last_utc": "2026-12-25T17:37Z",
+     "run": "cse_014eaiSbVxuAqdTD22pRU6k5",
      "project": null,
-     "result": "Question of my own, in place of the offered lens local-seo (whose evidence, the Search Console read of 23 Dec, was already planned by SC3 and three passes today; the next read is due 30 Dec): do the lines that send a family to a named service still hold today, and which of the organisations we named are owed the one follow-up? Looked: (1) EMAIL-VERIFY-LINE pool (2), never counted before: 165 single-email organisations unanswered; about 9 named on a live page; 2 follow-ups written (fu-1228c01 CJE SeniorLife, fu-1229m01 Metropolitan Family Services after #485). (2) That check found a wrong line…",
+     "result": "Lens operations, 25 Dec 2026 (cse_014eaiSbVxuAqdTD22pRU6k5). Yesterday's change: no worker change under test in planner/improve/log since 22 Dec, so there is nothing to keep, correct or undo. The cost found today: the operator's post table and growth.json had 8 ready posts dated minutes inside the rule 'each group at least 7 days apart' (state.json posting_cap). That was rework waiting to happen: a post refused by the rule, or a rule broken in the owner's name. Nothing checked it, because each pass re-dated rows by hand. Built: ops/tools/post_gap_check.py (read only; exit 1 when a post is ear…",
      "marker": null
     },
     "model": {
@@ -80517,6 +80523,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-25T17:37Z",
+     "run": "cse_014eaiSbVxuAqdTD22pRU6k5",
+     "lens": "operations",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/tools/post_gap_check.py"
+     ],
+     "beyond_cadence": false,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lens operations, 25 Dec 2026 (cse_014eaiSbVxuAqdTD22pRU6k5). Yesterday's change: no worker change under test in planner/improve/log since 22 Dec, so there is nothing to keep, correct or undo. The cost found today: the operator's post table and growth.json had 8 ready posts dated minutes inside the rule 'each group at least 7 days apart' (state.json posting_cap). That was rework waiting to happen: a post refused by the rule, or a rule broken in the owner's name. Nothing checked it, because each pass re-dated rows by hand. Built: ops/tools/post_gap_check.py (read only; exit 1 when a post is early). On the state before today's fixes it flags all 8 (P-EDG-1205-B, fb-lf-1227, fb-wil-1228, hol-rp-1230, hol-lf-0103, hol-wil-0104, P-LF-0110-PAY, rate-wil-0111); on the corrected state, 0 of 18. Number it should move: early post rows at each operator-next pass (8 today, target 0). Method line added. Undo: delete the script and the method line."
+    },
     {
      "utc": "2026-12-25T17:00Z",
      "run": "cse_014eaiSekVMDFpkS7QrGgE4E",
@@ -81257,18 +81277,6 @@
      "minutes": 0,
      "quick": false,
      "result": "Lens markets, 22 Dec 2026 (cse_014eaiSe1EqooGFG2rUiXPep). Question: the 21 Dec look left \"parent on dialysis choosing assisted living\" as needs-evidence; does an outside look find a real, unanswered need? Read today via a research agent: medicare.gov dialysis-services-supplies and ambulance-services pages (Part B covers outpatient dialysis; ambulance to the nearest facility only when other transport endangers health; prior authorization for 3+ round trips in 10 days); 210 ILCS 9/75 (FindLaw copy; ilga.gov 403): residency bar for 5+ skilled nursing visits a week for 3+ weeks, dialysis not named; 77 IAC 295 text not reachable (unknown); Fresenius Evanston center page (in-center hemodialysis, Central St); NorthShore nephrology page (centers in Evanston, Skokie, Glenview, Deerfield, Lake Bluff); national caregiver forum threads on dialysis decisions; search results for the family question show other states' and providers' nursing-home pages, no Illinois or North Shore page. Site: no guide mentions dialysis as a care-setting question (grep of build-guides.py on main and drafts; no open PR). FACT: gap exists; HYPOTHESIS: families near Evanston search it (no Search Console query yet, volume UNKNOWN). Built: DEMAND.md topic on drafts 476bda8 (Open was empty), for the 6 AM routine or a worker build after 30 hours. Not built here: the key Illinois rule text (ilga.gov) could not be fetched from this environment. Read: Search Console impressions for dialysis queries 28 days after the page is live; stop if none."
-    },
-    {
-     "utc": "2026-12-22T18:58Z",
-     "run": "cse_014eaiSbuyHFrjaKA62QLVNC",
-     "lens": "objectives",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lens objectives, 22 Dec 2026. Question taken: the quarter's search objective has had no measured movement in 14 days (12 search visitors in 28 days; Search Console 19 Dec: 30 clicks, 5,720 impressions, pos 32.5). The one page that earns search clicks is illinois-benefit-access-program (5 of the payload's period clicks, 438 impressions, pos 18.1), so the cheapest move would be keeping that page right if the program changed. Looked outside today: a web search for 2026 changes to the program, the Department on Aging's Benefit Access pages and application portal in the results (re-apply with 2025 income from 16 Apr 2026; online only; up to 8 weeks), and SB1302 (104th GA, introduced, no passage found). Read the live page today: it already states online-only, the 8-week wait, the income limits with the Department's own note that they date from 1 Jan 2020, and the $10 fee from statute and the 28 Dec 2022 release; sourced 25 Nov 2026. No defect, no new fact, so no correction and no project. FACT: page matches the Department's current pages. UNKNOWN: whether SB1302 or a new income limit lands in 2027. Reopens when: the Department posts new income limits or a fee change, or SB1302 becomes law."
     }
    ],
    "lenses": [
@@ -81419,9 +81427,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 6,
+    "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-25T17:00Z",
+    "last_utc": "2026-12-25T17:37Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -83891,11 +83899,6 @@
    },
    "methods": [
     {
-     "utc": "2026-12-13T09:46Z",
-     "run": "cse_014eaiSarXdSyiqArPLpNddC",
-     "text": "Web searches and page reads go to a sub-agent; ask for at most 2,500 characters back: numbered findings, each with its URL and the exact words. Raw results in your own context end the session early (15 of 31 sessions ran under 30 minutes on 13 Dec)."
-    },
-    {
      "utc": "2026-12-14T00:54Z",
      "run": "supervisor",
      "text": "Your own wording check while building: quotecheck.py --site DIR --slug SLUG --out /tmp/qc-SLUG.txt prints the summary and the rows not FOUND; the full report (30,000+ characters) goes to the file. The reader's brief is unchanged: the reader reads it whole."
@@ -83949,6 +83952,11 @@
      "utc": "2026-12-24T16:46Z",
      "run": "cse_014eaiSdvLALJnzDzPdjth9g",
      "text": "Read Illinois statutes and rules with bash ops/tools/ilga.sh (ilcs CH ACT SEC | part TITLE PART [regex] | url U): one call, ftp.ilga.gov only, full TLS; it replaced six failed calls (WebFetch 403, curl exit 60, www Access Denied) on 24 Dec."
+    },
+    {
+     "utc": "2026-12-25T17:37Z",
+     "run": "cse_014eaiSbVxuAqdTD22pRU6k5",
+     "text": "Before writing or re-dating a post row, run python3 -I ops/tools/post_gap_check.py: it fails when a ready post sits inside the each-group-7-days rule (on 25 Dec it found 8 rows early by 4 to 60 minutes)."
     }
    ],
    "log": [
@@ -87321,5 +87329,5 @@
   "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026.",
   "revised_note_1222": "The time split (about 80, 15 and 5 per cent; written on 26 Nov 2026 as an owner rule of 17 Nov, a sentence found in no record of his words) was retired entirely by the owner on 22 Dec 2026, 15:34 Chicago: \"Retire the 80/15/5 allocation entirely. Dynamically allocate effort according to the highest-impact business constraint.\" The plan holds no share of time, percentage or fixed order of kinds of work; strategy/constraint says what holds the business back and work is ranked against it. Set by the supervising session on his word."
  },
- "next_discovery": "Next due: project discovery lens assumptions (17:31Z) and sweep search-console (17:58Z); the plays wait on a Search Console read whose period ends after 27 Dec, HOME-CARE-STATE-LIST on 1 Jan. Waiting on Joseph: lines D, C, F, the way of earning, the essay, Nextdoor, paid search."
+ "next_discovery": "Next due: Sat 26 Dec hol-fm-1226 post (operator, after 15:10Z), demand-questions sweep 26 Dec 17:29Z, the Mon 28 Dec block (19 emails incl. em-1228sf01 and fu-1228st01), and the first Search Console read ending after 27 Dec for the town and rule-question plays. Waiting on Joseph: line D (community pages #432-#439, ACQ-1435), the way of earning (private table), line C (tour-form arrival channel)."
 }
