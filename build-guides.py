@@ -1883,6 +1883,8 @@ SRC = {
     # Department on Aging's CCRS page, 13 December 2026.
     "iac_295_6000": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.6000 \u2014 Resident Rights (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950F60000R.html'),
+    "ilcs_45_2_216": ('Nursing Home Care Act, 210 ILCS 45/2-216 — Notification of identified offenders',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K2-216.htm'),
     "iac_295_3040": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.3040 \u2014 Health Care Worker Background Check (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950C30400R.html'),
     "idoa_ccrs": ('Illinois Department on Aging \u2014 Comprehensive Care in Residential Settings',
@@ -5603,7 +5605,7 @@ GUIDES = [
                    "ombudsman for the complete list. It speaks of long-term care "
                    "facilities and does not say which of these rights apply in "
                    "assisted living, so ask the ombudsman about that too."),
-        "sources": srcs("idoa_resident_rights_brochure", "idoa_ombudsman"),
+        "sources": srcs("idoa_resident_rights_brochure", "idoa_ombudsman", "ilcs_45_2_216"),
         "body": [
             ("Where this list comes from", [
                 "<p>Every nursing home and long-term care facility resident "
@@ -5646,6 +5648,23 @@ GUIDES = [
                 "are private unless a doctor has ordered limited visits for "
                 "medical reasons, and a married couple has the right to "
                 "share a room if one is available.</p>",
+                # 25 Dec 2026 (ESCG worker, play ILLINOIS-RULE-QUESTIONS, build order
+                # row 27): 210 ILCS 45/2-216, read on ilga.gov that day.
+                "<p><strong>Asking whether a resident is a registered offender.</strong> "
+                "Illinois&rsquo;s Nursing Home Care Act says every licensed nursing home "
+                "must give every prospective and current resident and resident&rsquo;s "
+                "guardian &ldquo;a written notice, prescribed by the Illinois Department "
+                "of Public Health, advising the resident, guardian, or employee of his or "
+                "her right to ask whether any residents of the facility are identified "
+                "offenders.&rdquo; The Act says the notice &ldquo;shall also be "
+                "prominently posted within every licensed facility&rdquo;, and that it "
+                "must say &ldquo;information regarding registered sex offenders may be "
+                "obtained from the Illinois State Police website&rdquo; and that "
+                "information on people serving parole or mandatory supervised release "
+                "is on the Illinois Department of Corrections website. Before the move, "
+                "you can ask the admissions office for that notice and ask the question "
+                "it describes. This section of the Act is about nursing homes; it does "
+                "not cover assisted living.</p>",
             ]),
             ("Money, contracts and what the facility cannot do with either", [
                 "<p>A resident has the right to manage their own money, and "
