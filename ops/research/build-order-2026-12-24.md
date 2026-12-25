@@ -106,4 +106,5 @@ Route for each: an addition to the live page that already answers the neighbouri
 - Item 6 (M1) and item 7 (M4) are already answered on main: illinois-medicaid-long-term-care carries the CSRA and CSMNA for 2026 and 2027 and the personal needs allowance. No page is needed. Item 2 is #502, item 10 is #504 (3-422), item 13 is #505, and M5 is #506.
 - Item 11 (M8): new page illinois-medicaid-denied-appeal (IDHS 377, HFS After Applying), PR #510. Items 8 and 9: PR #509.
 - Item 12 (M11): a paragraph on medicare-hospice-benefit-explained (89 Ill. Adm. Code 140.469(e)), PR #511.
-- Left: item 4 (row 10, after #496 merges) and item 5 (Q13, whose overlap with #503 should be checked first). After those come items 11 (M8) and 12 (M11).
+- Item 5 (Q13): already answered on main by illinois-supportive-living-program ("What it is, and what it is not") and by #503: no page.
+- Left: item 4 (row 10, after #496 merges). Items 11 (M8, #510) and 12 (M11, #511) are done.
