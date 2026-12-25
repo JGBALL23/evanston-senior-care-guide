@@ -607,19 +607,34 @@
    "found_utc": "2026-12-24T23:44Z"
   },
   {
-   "id": "ACQ-1654",
+   "id": "ACQ-1656",
    "workstream": "build",
    "source": "followup",
    "priority": 1,
    "executor": "worker (independent reader agent)",
-   "task": "Review illinois-nursing-home-discharge-hearing-timeline under the review rules",
+   "task": "Verify the corrections to illinois-nursing-home-discharge-hearing-timeline (drafts 79bbb6f)",
    "lane": "build",
-   "key": "review:illinois-nursing-home-discharge-hearing-timeline",
-   "evidence": "drafts 9c8a550 (build commit, ACQ-1649)",
+   "key": "verify:illinois-nursing-home-discharge-hearing-timeline:79bbb6f",
+   "evidence": "drafts 79bbb6f per the review packet",
    "expected_tour_acquisition_value": "quality gate before publication",
-   "done_when": "packet at ops/reviews/illinois-nursing-home-discharge-hearing-timeline.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-25T00:10Z"
+   "found_utc": "2026-12-25T00:15Z"
+  },
+  {
+   "id": "ACQ-1657",
+   "workstream": "build",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (independent reader agent)",
+   "task": "Verify the title and description changes of commit 698764c on claude/titles-second-pass-20261225 (7 live pages)",
+   "lane": "search",
+   "key": "verify-live:titles-second-pass:698764c",
+   "evidence": "claude/titles-second-pass-20261225 698764c (ACQ-1650)",
+   "expected_tour_acquisition_value": "no title or description says what its page does not",
+   "done_when": "each changed title or description checked against its page's own text; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-25T00:15Z"
   }
  ],
  "completed": [
@@ -43207,6 +43222,27 @@
    },
    "lesson": "The 24 Dec rule-by-rule read of 77 Ill. Adm. Code 295 found a wrong 'could not find' sentence on a live page; such sentences are worth re-reading against the full Part, not only the sections a guide first read.",
    "done_utc": "2026-12-25T00:13Z"
+  },
+  {
+   "id": "ACQ-1654",
+   "workstream": "build",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (independent reader agent)",
+   "task": "Review illinois-nursing-home-discharge-hearing-timeline under the review rules",
+   "lane": "build",
+   "key": "review:illinois-nursing-home-discharge-hearing-timeline",
+   "evidence": "drafts 9c8a550 (build commit, ACQ-1649)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "done_when": "packet at ops/reviews/illinois-nursing-home-discharge-hearing-timeline.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-25T00:10Z",
+   "result": "Independent reader agent reviewed drafts 9c8a550: 6/6 quotations FOUND; packet counts: Quotations checked 8, claims scope-checked 17, scope defects 1, corrections required 3; Verdict: publish-ready after corrections. 4 recommended additions.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/illinois-nursing-home-discharge-hearing-timeline.md"
+   },
+   "done_utc": "2026-12-25T00:14Z"
   }
  ],
  "blocked": [],
@@ -43217,7 +43253,7 @@
   "picked": "ACQ-1641 blocked; ACQ-1647 done; ACQ-1646 done (PR #495); ACQ-1648 dropped (near-duplicate); ACQ-1651 blocked (retention; method proposed); ACQ-1630 progress (PR #494); ACQ-1649 part 1 done; ACQ-1653 added",
   "why": "Worked: second package of 24 Dec cut as PR #495 (13 verified PRs); Benefit Access in-person help PR #494 reader-verified; build order of 40 questions on file; stopped: context-full; resume: next ready task (ACQ-1653 audit, ACQ-1649 builds)"
  },
- "last_verified_action": "ACQ-1653 done 2026-12-25T00:13Z: FACT: 77 Ill. Adm. Code 295.2010(a)(3), read on ftp.ilga.gov 25 Dec 2026, sets 30 days' written notice for a resident who leaves; (a)(1) allows leaving immedia…",
+ "last_verified_action": "ACQ-1654 done 2026-12-25T00:14Z: Independent reader agent reviewed drafts 9c8a550: 6/6 quotations FOUND; packet counts: Quotations checked 8, claims scope-checked 17, scope defects 1, correcti…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -44305,7 +44341,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScrJYie3ruGcqUqrth",
-   "utc": "2026-12-25T00:13Z",
+   "utc": "2026-12-25T00:15Z",
    "since_utc": "2026-12-25T00:01Z",
    "stock_ready_start": 41,
    "current": {
@@ -44314,12 +44350,13 @@
    },
    "deliverables": [
     "verification:ops/reviews/live/parent-wants-to-leave-assisted-living-illinois.md",
-    "correction:PR 496"
+    "correction:PR 496",
+    "review_packet:ops/reviews/illinois-nursing-home-discharge-hearing-timeline.md"
    ],
    "time_s": {
-    "tasks": 727
+    "tasks": 814
    },
-   "mark_utc": "2026-12-25T00:13:07Z"
+   "mark_utc": "2026-12-25T00:14:34Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
