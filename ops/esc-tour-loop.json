@@ -563,36 +563,6 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1756",
-   "task": "Verify the addition to assisted-living-come-and-go-illinois (essential support person, commit f189bd8)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:assisted-living-come-and-go-illinois:f189bd8",
-   "priority": 1,
-   "evidence": "commit f189bd8 on claude/essential-support-person-20261225",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-25T14:05Z"
-  },
-  {
-   "id": "ACQ-1758",
-   "task": "Verify the corrections to illinois-nursing-home-resident-rights (belongings, commit 8d89f5d)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-nursing-home-resident-rights:8d89f5d",
-   "priority": 1,
-   "evidence": "commit 8d89f5d",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-25T14:06Z"
-  },
-  {
    "id": "ACQ-1759",
    "task": "Improve assisted-living-come-and-go-illinois with the three recommended additions of the d212820 review (representative per 295.200; financial records 295.7000(e); closed records off-site), after #534 is merged",
    "workstream": "technical",
@@ -607,6 +577,21 @@
    "status": "waiting_on_data",
    "not_before_utc": "2026-12-26T16:00Z",
    "found_utc": "2026-12-25T14:07Z"
+  },
+  {
+   "id": "ACQ-1761",
+   "task": "Verify the corrections to assisted-living-come-and-go-illinois (essential support person, commit a82fdf3)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:assisted-living-come-and-go-illinois:a82fdf3",
+   "priority": 1,
+   "evidence": "commit a82fdf3",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-25T14:09Z"
   }
  ],
  "completed": [
@@ -45824,6 +45809,76 @@
     "ref": "ops/reviews/live/assisted-living-come-and-go-illinois.md"
    },
    "done_utc": "2026-12-25T14:07Z"
+  },
+  {
+   "id": "ACQ-1756",
+   "task": "Verify the addition to assisted-living-come-and-go-illinois (essential support person, commit f189bd8)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:assisted-living-come-and-go-illinois:f189bd8",
+   "priority": 1,
+   "evidence": "commit f189bd8 on claude/essential-support-person-20261225",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T14:05Z",
+   "result": "Independent reader (agent in this session) reviewed f189bd8 (PR #535): 4 new quotations exact; 3 scope defects (295.2080 leaves Section 75 in control on conflict; in a declared disaster even essential support persons may be restricted, with access required when they follow safety protocols; the daily call rule is nursing homes only) and a stale read date. Three recommended additions. Verdict: publish-ready after corrections.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/live/assisted-living-come-and-go-illinois.md"
+   },
+   "done_utc": "2026-12-25T14:08Z"
+  },
+  {
+   "id": "ACQ-1760",
+   "task": "Correct the essential support person section on PR #535 (4 corrections, 3 additions)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "correct-live:assisted-living-come-and-go-illinois:f189bd8",
+   "priority": 1,
+   "evidence": "ops/reviews/live/assisted-living-come-and-go-illinois.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit; one verify",
+   "status": "done",
+   "found_utc": "2026-12-25T14:08Z",
+   "result": "Applied in a82fdf3 (PR #535): 295.2080's conflict sentence (Section 75 controls); in a declared disaster the Department sets when visitors, essential support persons among them, may be restricted, with access for those who follow its safety protocols and help to name one; the daily call rule marked nursing homes only; a resident includes a person seeking admission and a guardian or agent; the statewide visitation policy; figures_except dates the read.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "a82fdf3"
+   },
+   "done_utc": "2026-12-25T14:09Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-1758",
+   "task": "Verify the corrections to illinois-nursing-home-resident-rights (belongings, commit 8d89f5d)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-resident-rights:8d89f5d",
+   "priority": 1,
+   "evidence": "commit 8d89f5d",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T14:06Z",
+   "result": "Independent reader (agent in this session) checked 8d89f5d (PR #533): the nursing home scope (1-113) and the assisted living rule 9/95(1) hold; no theft procedure in the Assisted Living Act (searched all 58 sections); 15/15 quotations found. Corrections verified. Recommended additions left for a later session: supportive living rules 89 Ill. Adm. Code 146.250 e)17) and 146.305 e); the federal 42 CFR 483.12(c)(1) rule needs a citation host decision.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "8d89f5d"
+   },
+   "done_utc": "2026-12-25T14:09Z"
   }
  ],
  "blocked": [],
@@ -45834,7 +45889,7 @@
   "picked": "ACQ-1711 done; ACQ-1712 done; ACQ-1713 done; ACQ-1714 done (reopened, corrected); ACQ-1715 done; ACQ-1716 done (reopened, corrected); ACQ-1717 done (corrected); ACQ-1718 done; ACQ-1719 done; ACQ-1649 done; ACQ-1660 done; ACQ-1659 ready (progress noted)",
   "why": "Worked: #495 confirmed live; ten flagged quotations stand at their sources; 3 Illinois rule answers as reader-verified PRs #519-#521; stopped: context-full; resume: package cut 14:00Z"
  },
- "last_verified_action": "ACQ-1755 done 2026-12-25T14:07Z: Independent reader (agent in this session) reviewed d212820 (PR #534): 6 new quotations found, 10 claims scope-checked, 0 defects. Verdict: publish-ready. Reco…",
+ "last_verified_action": "ACQ-1758 done 2026-12-25T14:09Z: Independent reader (agent in this session) checked 8d89f5d (PR #533): the nursing home scope (1-113) and the assisted living rule 9/95(1) hold; no theft proced…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -46923,15 +46978,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScDH5y768xSb8jMbkq",
-   "utc": "2026-12-25T14:07Z",
+   "utc": "2026-12-25T14:09Z",
    "since_utc": "2026-12-25T12:36Z",
    "stock_ready_start": 41,
    "time_s": {
-    "tasks": 5332,
+    "tasks": 5472,
     "planning": 95,
     "lab: nothing found": 36
    },
-   "mark_utc": "2026-12-25T14:07:03Z",
+   "mark_utc": "2026-12-25T14:09:23Z",
    "deliverables": [
     "review_packet:ops/reviews/does-medicare-pay-for-senior-care-pr522.md",
     "review_packet:ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md",
@@ -46971,12 +47026,15 @@
     "publish_pr:532",
     "verification:ea8f476",
     "correction:8d89f5d",
-    "review_packet:ops/reviews/live/assisted-living-come-and-go-illinois.md"
+    "review_packet:ops/reviews/live/assisted-living-come-and-go-illinois.md",
+    "review_packet:ops/reviews/live/assisted-living-come-and-go-illinois.md",
+    "correction:a82fdf3",
+    "verification:8d89f5d"
    ],
-   "productive_min": 18,
+   "productive_min": 19,
    "current": {
-    "what": "ACQ-1758",
-    "since_utc": "2026-12-25T14:06Z"
+    "what": "ACQ-1761",
+    "since_utc": "2026-12-25T14:09Z"
    }
   },
   "monitor": {
