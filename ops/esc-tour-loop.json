@@ -607,21 +607,6 @@
    "found_utc": "2026-12-24T23:44Z"
   },
   {
-   "id": "ACQ-1653",
-   "task": "Accuracy check on the live guide parent-wants-to-leave-assisted-living-illinois: the build-order research of 24 Dec (ops/research/build-order-2026-12-24.md, row 8) reports that the page says the rules set no notice period for a resident who chooses to leave, while 77 Ill. Adm. Code 295.2010(a) appears to set 30 days' written notice, or immediate leaving for neglect, abuse, exploitation or danger caused by the establishment. Read 295.2010 on ilga.gov today; if it holds, correct the page in the rolling accuracy pull request under Improve with a reader check.",
-   "workstream": "build",
-   "lane": "technical",
-   "source": "followup",
-   "key": "audit:parent-wants-to-leave-assisted-living-illinois:295-2010",
-   "priority": 1,
-   "evidence": "ops/research/build-order-2026-12-24.md row 8 (research agent, 24 Dec 2026): 77 Ill. Adm. Code 295.2010(a) read on ftp.ilga.gov",
-   "expected_tour_acquisition_value": "accuracy of a live page a family acts on when it decides to move a parent out",
-   "executor": "worker",
-   "done_when": "the sentence is checked against 295.2010 as it reads today; corrected and reader-verified, or 'holds' with the source sentence",
-   "status": "ready",
-   "found_utc": "2026-12-25T00:00Z"
-  },
-  {
    "id": "ACQ-1654",
    "workstream": "build",
    "source": "followup",
@@ -633,21 +618,6 @@
    "evidence": "drafts 9c8a550 (build commit, ACQ-1649)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "done_when": "packet at ops/reviews/illinois-nursing-home-discharge-hearing-timeline.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-25T00:10Z"
-  },
-  {
-   "id": "ACQ-1655",
-   "workstream": "build",
-   "source": "followup",
-   "priority": 1,
-   "executor": "worker (independent reader agent)",
-   "task": "Verify the corrections to parent-wants-to-leave-assisted-living-illinois (commit 6c5b447 on claude/accuracy-20261225)",
-   "lane": "technical",
-   "key": "verify-live:parent-wants-to-leave-assisted-living-illinois:6c5b447",
-   "evidence": "claude/accuracy-20261225 6c5b447 (ACQ-1653)",
-   "expected_tour_acquisition_value": "accuracy of a live page before its correction enters the package",
-   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-25T00:10Z"
   }
@@ -43194,6 +43164,49 @@
    "lesson": "Check a live page's title and section headings for the searcher's exact words before asking for a new page; a query with no click may already have its page.",
    "done_utc": "2026-12-24T23:49Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1655",
+   "workstream": "build",
+   "source": "followup",
+   "priority": 1,
+   "executor": "worker (independent reader agent)",
+   "task": "Verify the corrections to parent-wants-to-leave-assisted-living-illinois (commit 6c5b447 on claude/accuracy-20261225)",
+   "lane": "technical",
+   "key": "verify-live:parent-wants-to-leave-assisted-living-illinois:6c5b447",
+   "evidence": "claude/accuracy-20261225 6c5b447 (ACQ-1653)",
+   "expected_tour_acquisition_value": "accuracy of a live page before its correction enters the package",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T00:10Z",
+   "result": "Reader agent checked the two changed sentences of commit 6c5b447 (claude/accuracy-20261225) against 77 Ill. Adm. Code 295.2010 read 25 Dec 2026: wording exact (18/18 FOUND), scope same (Illinois assisted living and shared housing, resident or representative), 'no refund amount' still holds (Section 90(20), 295.2030). Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/parent-wants-to-leave-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-25T00:13Z"
+  },
+  {
+   "id": "ACQ-1653",
+   "task": "Accuracy check on the live guide parent-wants-to-leave-assisted-living-illinois: the build-order research of 24 Dec (ops/research/build-order-2026-12-24.md, row 8) reports that the page says the rules set no notice period for a resident who chooses to leave, while 77 Ill. Adm. Code 295.2010(a) appears to set 30 days' written notice, or immediate leaving for neglect, abuse, exploitation or danger caused by the establishment. Read 295.2010 on ilga.gov today; if it holds, correct the page in the rolling accuracy pull request under Improve with a reader check.",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "audit:parent-wants-to-leave-assisted-living-illinois:295-2010",
+   "priority": 1,
+   "evidence": "ops/research/build-order-2026-12-24.md row 8 (research agent, 24 Dec 2026): 77 Ill. Adm. Code 295.2010(a) read on ftp.ilga.gov",
+   "expected_tour_acquisition_value": "accuracy of a live page a family acts on when it decides to move a parent out",
+   "executor": "worker",
+   "done_when": "the sentence is checked against 295.2010 as it reads today; corrected and reader-verified, or 'holds' with the source sentence",
+   "status": "done",
+   "found_utc": "2026-12-25T00:00Z",
+   "result": "FACT: 77 Ill. Adm. Code 295.2010(a)(3), read on ftp.ilga.gov 25 Dec 2026, sets 30 days' written notice for a resident who leaves; (a)(1) allows leaving immediately after notice for neglect, abuse, exploitation or danger caused by the establishment. The live page said no notice period was set. Corrected in commit 6c5b447 on claude/accuracy-20261225 (short answer, one body paragraph, new SRC iac_295_2010, reviewed 2026-12-25 with listed 2026-12-14). Checks: test.js 838/838, check-guides 11436/0, quotecheck 18/18, citations: new source 200 (19 unrelated hosts refuse this environment). Independent reader: Corrections verified. Review PR #496 against main (not in package #495; for the next package cut).",
+   "deliverable": {
+    "type": "correction",
+    "ref": "PR 496"
+   },
+   "lesson": "The 24 Dec rule-by-rule read of 77 Ill. Adm. Code 295 found a wrong 'could not find' sentence on a live page; such sentences are worth re-reading against the full Part, not only the sections a guide first read.",
+   "done_utc": "2026-12-25T00:13Z"
   }
  ],
  "blocked": [],
@@ -43204,7 +43217,7 @@
   "picked": "ACQ-1641 blocked; ACQ-1647 done; ACQ-1646 done (PR #495); ACQ-1648 dropped (near-duplicate); ACQ-1651 blocked (retention; method proposed); ACQ-1630 progress (PR #494); ACQ-1649 part 1 done; ACQ-1653 added",
   "why": "Worked: second package of 24 Dec cut as PR #495 (13 verified PRs); Benefit Access in-person help PR #494 reader-verified; build order of 40 questions on file; stopped: context-full; resume: next ready task (ACQ-1653 audit, ACQ-1649 builds)"
  },
- "last_verified_action": "ACQ-1648 dropped 2026-12-24T23:49Z: DROP (near-duplicate; ANNEX build, Build (1)). FACT, read in main's build-guides.py on 24 Dec 2026: the live guide does-medicare-pay-for-senior-care is already…",
+ "last_verified_action": "ACQ-1653 done 2026-12-25T00:13Z: FACT: 77 Ill. Adm. Code 295.2010(a)(3), read on ftp.ilga.gov 25 Dec 2026, sets 30 days' written notice for a resident who leaves; (a)(1) allows leaving immedia…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -44292,13 +44305,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScrJYie3ruGcqUqrth",
-   "utc": "2026-12-25T00:10Z",
+   "utc": "2026-12-25T00:13Z",
    "since_utc": "2026-12-25T00:01Z",
    "stock_ready_start": 41,
    "current": {
-    "what": "ACQ-1654",
-    "since_utc": "2026-12-25T00:10Z"
-   }
+    "what": "ACQ-1650",
+    "since_utc": "2026-12-25T00:11Z"
+   },
+   "deliverables": [
+    "verification:ops/reviews/live/parent-wants-to-leave-assisted-living-illinois.md",
+    "correction:PR 496"
+   ],
+   "time_s": {
+    "tasks": 727
+   },
+   "mark_utc": "2026-12-25T00:13:07Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
@@ -56146,9 +56167,10 @@
     "open_prs": [
      307,
      485,
-     494
+     494,
+     496
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T19:44Z",
     "last_plan_result": "24 Dec 19:5xZ: live sitemap 147 URLs all 200; 166 internal links/assets all 200 (sourcing/ outside the sitemap by design, as found 23 Dec); main dff9dff (package #480 merged 15:17Z): test.js 838/838, check-guides.js 11436/0, check-mobile-nav pass. No defect on a page visitors reach: clean crawl is …",
