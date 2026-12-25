@@ -188,3 +188,41 @@ Checked commit c6aa4bb on claude/licensed-list-memory-care-recut (the re-cut of 
 Reader: independent reader subagent, 2026-12-18
 Corrections verified
 Reader: agent in cse_014eaiSbpPBjMbej5UWtqsEa
+
+## Reader review of commit 4d8cb81 (2026-12-25)
+
+Commit 4d8cb81 on claude/al-waiver-20261225. Reviewed 2026-12-25 by an independent reader in a clean clone at /tmp/reader-licensed-assisted-living-evanston-idph-list. No repository file was changed. Against origin/main the branch changes only this commit. It adds one paragraph, "If an establishment says it has a "waiver".", at the end of "What the record shows, and what it does not", in build-guides.py and in the built page, and the two copies match. It also adds two sources: the new SRC key iac_295_1080 and the existing key iac_295_1020_ftp.
+
+Quotecheck: 3 quotations, 3 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 6 cited pages, 0 unreadable. I fetched both new sources myself today from ftp.ilga.gov, using the verified ilga chain bundle, and both returned 200. I read each section whole: 77 Ill. Adm. Code 295.1080 "Waivers", subsections (a) to (g), and 295.1020 "Information to Be Made Available to the Resident by the Licensee", subsections (a) to (e).
+
+| # | Guide's claim | Guide's scope | Source's scope (heading) | Result |
+|---|---|---|---|---|
+| 1 | "A waiver here is permission from IDPH to depart from a rule of the state's assisted living code." | The licensed ALSH establishments on this list, Illinois | 295.1080(a) "waiver from this Part" (Part 295, Assisted Living and Shared Housing Establishment Code); (b)(3) "The specific Section of this Part for which the applicant is requesting a waiver" | same |
+| 2 | Quotation: "The Department may grant a waiver from this Part if the licensee or applicant can demonstrate that an alternative is available to ensure the residents' health, safety, and welfare." | A licensed establishment, Illinois | 295.1080(a), licensee or applicant, Illinois ALSH. FOUND word for word, including the straight apostrophe | same |
+| 3 | "The request names the rule and the alternative" | A waiver request | 295.1080(b)(3) the specific Section, (b)(5) "An alternative that ensures that the health, safety, and welfare of residents are protected". The request must also give the reasons ((b)(4)), which the guide leaves out without claiming the list is complete | same |
+| 4 | "IDPH may limit how long a waiver lasts" | Any waiver | 295.1080(g) "The Department may limit the time period that a waiver is in effect." | same |
+| 5 | "it withdraws one if, among other reasons, the establishment does not keep its conditions or IDPH finds residents are not protected by it" | Any waiver | 295.1080(f) "The Department shall withdraw a waiver if: 1) A licensee does not comply with the conditions of the waiver as approved by the Department; 2) The Department determines that the health, safety, or welfare of residents is not protected by the waiver; ..." The other two grounds, (3) and (4), are covered by "among other reasons" | same |
+| 6 | Quotation: the establishment "shall make available for review any waiver or variance currently in effect." | "The rule on what an establishment must make available to residents" | 295.1020(e), under the Section heading "Information to Be Made Available to the Resident by the Licensee". FOUND word for word | same, as worded: the guide's own sentence limits it to residents |
+| 7 | Instruction: "Before a move, ask to read it, and ask which rule it covers." | A family that has not yet moved in (a prospective resident) | 295.1020 speaks of what is made available "to the Resident". (a) speaks of "the time the resident is accepted". (e) does not say whether a waiver must be shown to someone who is not yet a resident. Nothing in the paragraph says that case is open | SCOPE DEFECT (person: resident vs a family before a move). The instruction sits right after the residents' rule and reads as an entitlement before a move, but the source does not give one. Corrected sentence below |
+| 8 | Unchanged quotation: "This is a state licensure program with no federal oversight, as the residents in both assisted living and memory care areas are private pay through an establishment contract." | The Illinois ALSH licensing program | IDPH Alzheimer's plan 2026–2029, "Assisted Living Facilities", Illinois ALSH. FOUND | same |
+| 9 | New source links: 077002950A10800R.html (295.1080) and 077002950A10200R.html (295.1020) | n/a | Both return 200 today and are the sections their labels name. iac_295_1020_ftp is already used on main. The new paragraph has no internal links | same |
+
+## Required corrections
+
+1. In the waiver paragraph (build-guides.py and the built page), change:
+   "The rule on what an establishment must make available to residents says it "shall make available for review any waiver or variance currently in effect." Before a move, ask to read it, and ask which rule it covers."
+   to:
+   "The rule on what an establishment must make available to residents says it "shall make available for review any waiver or variance currently in effect." That rule speaks of residents; it does not say whether an establishment must show a waiver to a family before a move. Before a move, ask to read it anyway, and ask which rule it covers."
+   Source (77 Ill. Adm. Code 295.1020, "Information to Be Made Available to the Resident by the Licensee"): "e) The establishment shall make available for review any waiver or variance currently in effect." Subsection (a) of the same Section: "Each establishment shall provide a resident or representative with the following information at the time the resident is accepted into the establishment".
+   Why: the guide addresses a family before a move. The source states the duty for residents only, so the guide must say plainly that the source does not cover the case before a move.
+
+## Recommended additions
+
+1. In the same paragraph, tell the family that the same Section also covers the survey results. Suggested: "The same rule says it "shall make available for review the results of the most recent Department survey and any statement of correction currently in effect."" Source and scope: 295.1020(d), the same Section and heading, Illinois ALSH establishments, residents (the same limit as correction 1 applies). This tells the family what else to ask for on the same visit, and the page already points to the survey reports.
+
+Quotations checked: 3. Claims scope-checked: 9. Scope defects: 1. Corrections required: 1.
+Reader: independent reader subagent, 2026-12-25
+Verdict: publish-ready after corrections
+
+Reader: agent in cse_014eaiScDH5y768xSb8jMbkq
+Corrections applied: claude/al-waiver-20261225 9c5af4a, 2026-12-25, cse_014eaiScDH5y768xSb8jMbkq (the correction and the addition)
