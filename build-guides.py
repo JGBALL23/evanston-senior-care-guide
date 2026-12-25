@@ -2022,6 +2022,10 @@ SRC = {
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K3-702.htm'),
     "iac_295_2040": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2040 — Disaster preparedness (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20400R.html'),
+    "ilcs_45_1_113": ('Nursing Home Care Act, 210 ILCS 45/1-113 — Facility (what the Act covers and excludes)',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-113.htm'),
+    "ilcs_45_2_103": ('Nursing Home Care Act, 210 ILCS 45/2-103 — Personal property',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K2-103.htm'),
     "iac_295_3040": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.3040 \u2014 Health Care Worker Background Check (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950C30400R.html'),
     "idoa_ccrs": ('Illinois Department on Aging \u2014 Comprehensive Care in Residential Settings',
@@ -5785,7 +5789,7 @@ GUIDES = [
                    "ombudsman for the complete list. It speaks of long-term care "
                    "facilities and does not say which of these rights apply in "
                    "assisted living, so ask the ombudsman about that too."),
-        "sources": srcs("idoa_resident_rights_brochure", "idoa_ombudsman", "ilcs_nh_3_401", "ilcs_nh_3_407", "ilcs_nh_2_216", "ilcs_45_2_106_1"),
+        "sources": srcs("idoa_resident_rights_brochure", "idoa_ombudsman", "ilcs_nh_3_401", "ilcs_nh_3_407", "ilcs_nh_2_216", "ilcs_45_2_106_1", "ilcs_45_2_103", "ilcs_al_95_cur", "ilcs_45_1_113"),
         "body": [
             ("Where this list comes from", [
                 "<p>Every nursing home and long-term care facility resident "
@@ -5964,6 +5968,28 @@ GUIDES = [
                 "or mandatory supervised release is on the Illinois Department of "
                 "Corrections website. If you are choosing a nursing home and have not been "
                 "given the notice, ask for it.</p>",
+                # 25 Dec 2026 (ESCG worker, play ILLINOIS-RULE-QUESTIONS, build order
+                # row 36): 210 ILCS 45/2-103, read on ilga.gov that day.
+                "<p><strong>Belongings that go missing.</strong> The Nursing Home Care "
+                "Act, which covers Illinois nursing homes but not assisted living, shared "
+                "housing or supportive living facilities, says a nursing home resident "
+                "&ldquo;shall be permitted to retain and use or wear "
+                "his personal property in his immediate living quarters, unless deemed "
+                "medically inappropriate by a physician and so documented in the "
+                "resident's clinical record.&rdquo; The home must provide adequate "
+                "storage and &ldquo;a means of safeguarding small items of value&rdquo; "
+                "that the resident can reach every day, and &ldquo;shall make reasonable "
+                "efforts to prevent loss and theft of residents' property&rdquo;, such as "
+                "staff training, labeling and frequent inventories. It &ldquo;shall "
+                "develop procedures for investigating complaints concerning theft of "
+                "residents' property and shall promptly investigate all such "
+                "complaints.&rdquo; If hearing aids, glasses or jewelry keep "
+                "disappearing, ask the administrator in writing for the theft "
+                "procedure and for the investigation of your complaint. Assisted living "
+                "has its own rule: the Assisted Living and Shared Housing Act gives every "
+                "resident &ldquo;the right to retain and use personal property and a place "
+                "to store personal items that is locked and secure&rdquo;; that Act does "
+                "not set out a theft procedure.</p>",
             ]),
             ("If a right is not being respected", [
                 "<p>The brochure's own suggested order is: write down what "
