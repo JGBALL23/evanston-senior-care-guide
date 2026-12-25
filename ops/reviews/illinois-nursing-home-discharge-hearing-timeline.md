@@ -82,3 +82,16 @@ Checked drafts 79bbb6f in a fresh clone (/tmp/reader-illinois-nursing-home-disch
 
 Corrections verified
 Reader: agent in cse_014eaiScrJYie3ruGcqUqrth
+
+## Reader check 2026-12-25 (publish commit 1c39776b)
+
+Checked commit 1c39776b on branch claude/publish-batch-20261225-1 in a fresh clone (/tmp/reader-illinois-nursing-home-discharge-hearing-timeline-3); no repository file changed. Against drafts 79bbb6f the page body changes in two sentences (the meta description and one spelling). The commit also adds the guide's card blurb to the library and to two related lists, and gives the page a related list. quotecheck.py: 6 quotations, 6 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 2 short terms, 0 not found; 4 cited pages, 0 unreadable. The IDPH form PDF returns 200 today. Every internal link on the rendered page (6 guides, /guides/, /sourcing/, /, privacy.html, and the anchors #assessment, #about, #cost, #levels, #paying-nav, #tour) resolves on origin/main.
+
+- Description: "IDPH's nursing home discharge notice: 10 days to ask for a hearing, a hearing within 10 days of the request, and what happens if your parent loses." Source: IDPH form (Notice of Involuntary Transfer or Discharge and Opportunity for Hearing for Nursing Home Residents, 6/26), APPEAL RIGHTS: "you may file a Request for Hearing with the Illinois Department of Public Health within 10 days after receiving the notice. If you request a hearing, it will be held not later than 10 days after your request ... If the decision following the hearing is not in your favor, you generally will not be transferred or discharged prior to the expiration of 30 days following receipt of the original Notice of Transfer or Discharge." Same scope (IDPH nursing-home form, the resident, both proceedings). It narrows nothing that the earlier description said.
+- "If the decision is in your parent's favor, the form does not describe what happens next on its appeal page." (only "favour" changed to "favor") Source: APPEAL RIGHTS (p.3) covers only a decision "not in your favor". Same scope, and the "does not describe" sentence still holds today.
+- Card blurb (library, and the related lists on illinois-long-term-care-ombudsman and nursing-home-discharge-next-place-illinois): "IDPH's own notice form: 10 days to ask for a hearing, a hearing within 10 days of the request, and the earliest move if it is lost." Source: the same APPEAL RIGHTS sentences. Same scope (IDPH nursing-home form). "The earliest move" points to the page's section, which keeps the form's "generally".
+- Card title "Appealed a nursing home discharge? The hearing timetable": names IDPH in its blurb and sits only on this Illinois site's pages. Same scope.
+- New page's related list (nursing-home-discharge-next-place-illinois, illinois-nursing-home-resident-rights, illinois-long-term-care-ombudsman): all three exist on main, and their link texts and blurbs are main's own CARDS entries. The ombudsman page's list drops the assisted living move-out guide for this one, and the next-place page's list drops the resident rights guide for this one. Both new links resolve to this page, and the guides they replace stay linked from elsewhere. No claim changed.
+
+Corrections verified
+Reader: agent in cse_014eaiScD6AyizyZmwD47WRm (publish batch PR #543).

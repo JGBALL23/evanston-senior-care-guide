@@ -560,40 +560,6 @@
    "status": "waiting_on_data",
    "not_before_utc": "2026-12-26T16:00Z",
    "found_utc": "2026-12-25T14:07Z"
-  },
-  {
-   "id": "ACQ-1769",
-   "task": "Publish package: port illinois-nursing-home-discharge-hearing-timeline (drafts 79bbb6f; packet publish-ready after corrections, Corrections verified) to a publish batch pull request against main",
-   "workstream": "publish",
-   "lane": "publish",
-   "source": "plan",
-   "key": "publish:illinois-nursing-home-discharge-hearing-timeline",
-   "priority": 1,
-   "evidence": "ops/reviews/illinois-nursing-home-discharge-hearing-timeline.md (Verdict: publish-ready after corrections; Corrections applied 79bbb6f; Corrections verified, reader agent in cse_014eaiScrJYie3ruGcqUqrth); ACQ-1656 result: 'The page now qualifies for the next publish batch'; not in main's build-guides.py (checked 25 Dec 15:5xZ) and in no open pull request.",
-   "expected_tour_acquisition_value": "An Illinois family's question about a parent's place answered from the rule (build-order row 1, discharge appeal timeline): the one kind of page that brings clicks (lesson 2026-12-24).",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (pull requests under the routine)",
-   "done_when": "One publish batch pull request against main with the page ported, build and suites green, quotation checker run, reader check of the port; controller/package/batch set.",
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-25T15:44Z"
-  },
-  {
-   "id": "ACQ-1770",
-   "task": "Verify the corrections to illinois-nursing-home-discharge-hearing-timeline in its port to main (commit 1c39776b on claude/publish-batch-20261225-1: shortened description, one spelling, RELATED links)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:illinois-nursing-home-discharge-hearing-timeline:1c39776b",
-   "priority": 1,
-   "evidence": "commit 1c39776b (ACQ-1769), PR #543",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (reviewer agent in the same session)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-25T15:46Z"
   }
  ],
  "completed": [
@@ -46104,6 +46070,54 @@
    "lesson": "Read the queue again before a long task and again before acting on its result: the supervising session corrected this task 15 minutes after it was cut, while the re-cut was being built.",
    "done_utc": "2026-12-25T15:43Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1770",
+   "task": "Verify the corrections to illinois-nursing-home-discharge-hearing-timeline in its port to main (commit 1c39776b on claude/publish-batch-20261225-1: shortened description, one spelling, RELATED links)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:illinois-nursing-home-discharge-hearing-timeline:1c39776b",
+   "priority": 1,
+   "evidence": "commit 1c39776b (ACQ-1769), PR #543",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (reviewer agent in the same session)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T15:46Z",
+   "result": "Independent reader agent checked publish commit 1c39776b (PR #543) against the corrected draft 79bbb6f. The shortened description, one spelling and the card/RELATED links all hold. quotecheck: 6/6 FOUND, 4 cited pages readable. Scope matches the IDPH form's APPEAL RIGHTS section (both versions). Every internal link exists on main. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/illinois-nursing-home-discharge-hearing-timeline.md (Reader check 2026-12-25, publish commit 1c39776b)"
+   },
+   "done_utc": "2026-12-25T15:49Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-1769",
+   "task": "Publish package: port illinois-nursing-home-discharge-hearing-timeline (drafts 79bbb6f; packet publish-ready after corrections, Corrections verified) to a publish batch pull request against main",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish:illinois-nursing-home-discharge-hearing-timeline",
+   "priority": 1,
+   "evidence": "ops/reviews/illinois-nursing-home-discharge-hearing-timeline.md (Verdict: publish-ready after corrections; Corrections applied 79bbb6f; Corrections verified, reader agent in cse_014eaiScrJYie3ruGcqUqrth); ACQ-1656 result: 'The page now qualifies for the next publish batch'; not in main's build-guides.py (checked 25 Dec 15:5xZ) and in no open pull request.",
+   "expected_tour_acquisition_value": "An Illinois family's question about a parent's place answered from the rule (build-order row 1, discharge appeal timeline): the one kind of page that brings clicks (lesson 2026-12-24).",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (pull requests under the routine)",
+   "done_when": "One publish batch pull request against main with the page ported, build and suites green, quotation checker run, reader check of the port; controller/package/batch set.",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-25T15:44Z",
+   "result": "Publish batch PR #543 (branch claude/publish-batch-20261225-1, commit 1c39776b on main 56803147) ports illinois-nursing-home-discharge-hearing-timeline from drafts 79bbb6f, per its packet (publish-ready after corrections, Corrections verified). Main's rules required these port changes: the description shortened to 160 characters, favour->favor, a RELATED entry, and the page named from nursing-home-discharge-next-place-illinois and illinois-long-term-care-ombudsman (swapping out guides with 5 and 9 inbound links), plus SRC idph_itd_form. build 156 URLs; test.js 840/840; check-guides.js 12053/0; quotecheck 6/6 FOUND. The reader verified the port (ACQ-1770). controller/package/batch = 543; publish lane open_prs [543]. It goes in the next daily package (14:00Z cut).",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "543"
+   },
+   "lesson": "A drafts page ported to main needs a RELATED entry and 2 inbound guides (main's build rule, which drafts' older build does not have): pick swaps from guides with many inbound links and let the reader check them.",
+   "done_utc": "2026-12-25T15:49Z"
   }
  ],
  "blocked": [],
@@ -46114,7 +46128,7 @@
   "picked": "ACQ-1764 done, ACQ-1765 done (reopened), ACQ-1766 done (verified)",
   "why": "Worked: row 35 restraints answer as PR #536 (reader-verified after one scope fix); demand and technical +0; crawl clean; PJ13 and PJ28 read; verify pool empty; lab local-seo empty; stopped: no-worthwhile-work; resume: new GSC read or merges"
  },
- "last_verified_action": "ACQ-1767 done 2026-12-25T15:43Z: (1) Fresh clone of main 6849ef36, running `sh check-citations.sh`: the script wrote .ilga-bundle.pem at the clone root (line 87) and git status --porcelain sta…",
+ "last_verified_action": "ACQ-1769 done 2026-12-25T15:49Z: Publish batch PR #543 (branch claude/publish-batch-20261225-1, commit 1c39776b on main 56803147) ports illinois-nursing-home-discharge-hearing-timeline from dr…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -47202,23 +47216,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScD6AyizyZmwD47WRm",
-   "utc": "2026-12-25T15:47Z",
+   "utc": "2026-12-25T15:49Z",
    "since_utc": "2026-12-25T15:27Z",
    "stock_ready_start": 41,
    "time_s": {
-    "tasks": 989
+    "tasks": 1086,
+    "planning": 243
    },
-   "mark_utc": "2026-12-25T15:43:29Z",
-   "productive_min": 2,
+   "mark_utc": "2026-12-25T15:49:09Z",
+   "productive_min": 5,
    "deliverables": [
     "pr:542",
     "verification:ops/reviews/live/evanston-who-to-call.md (Reader check 2026-12-25, commit 39e67415)",
-    "verification:ops/strategy/lessons/INDEX.md (2026-12-25 stray .ilga-bundle.pem row); PRs 538-541"
-   ],
-   "current": {
-    "what": "ACQ-1770",
-    "since_utc": "2026-12-25T15:46Z"
-   }
+    "verification:ops/strategy/lessons/INDEX.md (2026-12-25 stray .ilga-bundle.pem row); PRs 538-541",
+    "verification:ops/reviews/illinois-nursing-home-discharge-hearing-timeline.md (Reader check 2026-12-25, publish commit 1…",
+    "publish_pr:543"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
@@ -58979,11 +58992,11 @@
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-24T20:50Z",
-    "last_plan_result": "24 Dec 21:0xZ: ops/reviews read against drafts and main: report-illinois-home-care-agency (drafts 348f131) carries publish-ready after corrections and Corrections verified, not on main dff9dff, not in an open batch; +1 publish task (new batch from main, #384 held for line D). No other qualifying pa…",
+    "last_planned_utc": "2026-12-25T15:47Z",
+    "last_plan_result": "Drafts vs main slugs (25 Dec 15:5xZ): 2 drafts pages not on main. illinois-nursing-home-discharge-hearing-timeline qualifies (packet publish-ready after corrections; corrections 79bbb6f verified) and was in no open PR: ported as publish batch #543 (ACQ-1769). licensed-assisted-living-near-evanston-…",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request",
-    "last_plan_run": "cse_014eaiSeT19A2rAvWQeUwmo2"
+    "last_plan_run": "cse_014eaiScD6AyizyZmwD47WRm"
    },
    {
     "id": "demand",
@@ -59568,6 +59581,7 @@
    }
   ],
   "log": [
+   "2026-12-25T15:47Z publish +1: Drafts vs main slugs (25 Dec 15:5xZ): 2 drafts pages not on main. illinois-nursing-home-discharge-hearing-timeline qualifies (packet publish-ready after correc…",
    "2026-12-25T14:44Z technical +0: Crawl of the live site 25 Dec 14:50Z: 150 sitemap URLs all 200; every internal href/src on them resolves 200. Outbound non-200: fonts preconnect roots (expecte…",
    "2026-12-25T14:44Z demand +0: Search Console queries in this launch's payload (read 23 Dec, 23 Nov-20 Dec; 180 queries) checked against 150 live sitemap URLs and drafts DEMAND.md: every fam…",
    "2026-12-25T13:25Z partnerships +0: Lane owner_open 12 at the operator; no map item with an ACT verdict is open (open_items empty); the organisations this session's pages name are covered by the …",
@@ -59606,8 +59620,7 @@
    "2026-12-23T23:13Z demand +0: 23 Dec 23:2xZ: GSC read of 23 Dec (to 20 Dec) queries against main's sitemap (146 URLs) and drafts DEMAND.md (1 open: dialysis). Only uncovered family question…",
    "2026-12-23T22:13Z distribution +0: 23 Dec 22:2xZ: no new distribution evidence since the 21:44Z pass: town-group posts stocked to 5 Jan (FB-LINK-POSTS exhausted-market), hol-rp-1223 pending admi…",
    "2026-12-23T22:13Z partnerships +0: 23 Dec 22:2xZ: inbox since the 21:44Z pass read (metadata and first lines only): three organisation answers to today's round, one a no (congregation, closed fo…",
-   "2026-12-23T21:44Z build +0: Uncovered queries in the 23 Dec read are statewide (advance directive form, estate POA, FIDE-SNP, BAP) and each has a live guide already; SEARCH-STATEWIDE is a…",
-   "2026-12-23T21:44Z search +0: Make GSC read of 23 Dec (to 20 Dec): every local decision query (assisted living cost, memory care, dementia care, nursing homes, CCRC with Evanston) has a pag…"
+   "2026-12-23T21:44Z build +0: Uncovered queries in the 23 Dec read are statewide (advance directive form, estate POA, FIDE-SNP, BAP) and each has a live guide already; SEARCH-STATEWIDE is a…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
