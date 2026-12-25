@@ -438,6 +438,14 @@ SRC = {
                            'contents of the contract (as amended by P.A. 104-191, '
                            'effective 1 January 2026)',
                            'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K90.html'),
+    # 25 Dec 2026 (ESCG worker ACQ-1649, build-order row 17): negotiated risk
+    # agreements and the physician's assessment, read on ftp.ilga.gov that day.
+    "iac_295_2070": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2070 \u2014 '
+                     'Negotiated Risk Agreement (assisted living and shared housing)',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20700R.html'),
+    "iac_295_4000": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.4000 \u2014 '
+                     'Physician\u2019s assessment (assisted living and shared housing)',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950D40000R.html'),
     "iac_295_2030": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2030 \u2014 '
                      'Establishment Contracts (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20300R.html'),
@@ -14532,7 +14540,8 @@ GUIDES = [
         "bridge": ("A complete quote tells you what a community will charge; it "
                    "cannot tell you which level of care your parent needs in the "
                    "first place."),
-        "reviewed": "2026-12-01",
+        "reviewed": "2026-12-25",
+        "listed": "2026-12-01",
         "title": "Is This Assisted Living Quote Complete? A Checklist",
         "h1": "Is this assisted living quote complete? A checklist to take before you sign",
         # port: shortened to main's 160-character limit; the same words
@@ -14554,7 +14563,8 @@ GUIDES = [
         "sources": srcs("idoa_resident_rights_brochure", "idoa_ltc_rights_page",
                         "idoa_state_federal_book", "idph_al_div", "idph_al_itr_form",
                         "idoa_ombudsman", "medicare_ltc_cov",
-                        "ilcs_al_90_current", "iac_295_2030", "iac_295_4010"),
+                        "ilcs_al_90_current", "iac_295_2030", "iac_295_4010",
+                        "ilcs_al_10_repo", "iac_295_2070", "iac_295_4000"),
         "body": [
             ("What the state says the contract must show", [
                 "<p>Families usually get a price in pieces: a monthly figure on a "
@@ -14600,6 +14610,31 @@ GUIDES = [
                 "for refunding fees, charges, or deposits&rdquo;. These are the rules "
                 "for assisted living and shared housing establishments licensed under "
                 "that Act.</p>",
+                "<p>Some communities also ask a family to sign a "
+                "<strong>negotiated risk agreement</strong>. The Act defines "
+                "negotiated risk as &ldquo;the process by which a resident, or his "
+                "or her representative, may formally negotiate with providers what "
+                "risks each are willing and unwilling to assume in service "
+                "provision and the resident's living environment.&rdquo; Under "
+                "Section 295.2070 of Part 295, the agreement, if there is one, is "
+                "signed by the resident or the resident&rsquo;s representative and "
+                "the licensee, and describes the problem it covers, &ldquo;The "
+                "choices available to the resident, as well as the major risks and "
+                "consequences associated with each choice&rdquo;, what was agreed, "
+                "each side&rsquo;s responsibilities and &ldquo;A time frame for "
+                "review.&rdquo; The same rule sets its limits: &ldquo;A negotiated "
+                "risk agreement shall be limited to a resident's individual care "
+                "and personal environment&rdquo;, it &ldquo;shall not create a risk "
+                "to the health, safety, or welfare of other residents and shall not "
+                "infringe upon the rights of other residents&rdquo;, and it "
+                "&ldquo;shall not waive the requirements of this Part.&rdquo; It can "
+                "be renegotiated at any time during the stay, and Section 295.4000 "
+                "says that when a physician&rsquo;s assessment is done under Part "
+                "295, &ldquo;all current negotiated risk agreements shall be "
+                "renegotiated as necessary.&rdquo; Read one before signing, and ask "
+                "the community to point to the risk and the choice it is about. If "
+                "it seems to give up a protection the rules require, ask the "
+                "ombudsman before your parent or you sign it.</p>",
             ]),
             ("The checklist: is everything in writing?", [
                 "<p>Print this page and take it to the last conversation before a "
