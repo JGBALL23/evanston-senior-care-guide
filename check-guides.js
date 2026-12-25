@@ -220,6 +220,12 @@ const PRIMARY_HOSTS = [
   // District, a unit of local government, cited on its own site for its own
   // home delivery service. Named under Tests changed in the review pull request.
   "wnpld.org",            // Winnetka-Northfield library, its own services only
+  // northfieldil.org added 2026-12-25 by the ESCG worker (TOWN-PAGES,
+  // cse_014eaiScNRWCLRvVGwz2obsK) under the owner's source rule of 15 Dec 2026:
+  // the Village of Northfield, a unit of local government, cited on its own
+  // site for its own police and fire services. Named under Tests changed in
+  // the review pull request.
+  "northfieldil.org",     // Village of Northfield, its own services only
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
@@ -2639,6 +2645,8 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "pacebus.com": "Pace Suburban Bus",
     // 24 Dec 2026 (ESCG worker ACQ-1617): wnpld.org joined PRIMARY_HOSTS.
     "wnpld.org": "Winnetka-Northfield Public Library District",
+    // 25 Dec 2026 (ESCG worker, TOWN-PAGES): northfieldil.org joined PRIMARY_HOSTS.
+    "northfieldil.org": "Village of Northfield",
   };
   const unnamed = PRIMARY_HOSTS.filter((d) => !NAMED[d] || mt.indexOf(NAMED[d]) === -1);
   check("methodology page names every kind of source the gate lets through", unnamed.length === 0, unnamed.join(" "));

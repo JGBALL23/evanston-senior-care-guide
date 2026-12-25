@@ -217,6 +217,19 @@ SRC = {
     # cited for its own service only, read that day.
     "wnpld_delivery": ('Winnetka-Northfield Public Library District \u2014 Home Delivery',
                        'https://www.wnpld.org/home-delivery'),
+    # Added 25 Dec 2026 (ESCG worker play TOWN-PAGES, cse_014eaiScNRWCLRvVGwz2obsK)
+    # for the Northfield page: the Village of Northfield's own Public Safety and
+    # Smart911 pages and the Police Department's Help List enrollment sheet, cited
+    # for the Village's own services only; the library district's Northfield
+    # branch page for its own address and number. Read that day.
+    "nf_safety": ('Village of Northfield \u2014 Public Safety',
+                  'https://www.northfieldil.org/188/Public-Safety'),
+    "nf_helplist": ('Village of Northfield \u2014 Police Department, Help List enrollment information (PDF)',
+                    'https://www.northfieldil.org/DocumentCenter/View/584'),
+    "nf_smart911": ('Village of Northfield \u2014 Smart911',
+                    'https://www.northfieldil.org/smart911'),
+    "wnpld_northfield": ('Winnetka-Northfield Public Library District \u2014 Northfield Library',
+                         'https://www.wnpld.org/branch/northfield-library'),
     # Memory care in Evanston landing page, read 2026-12-22.
     "medicare_nh_choosing_page": ('Medicare.gov \u2014 How do I choose a nursing home?',
                                   'https://www.medicare.gov/providers-services/original-medicare/nursing-homes/choosing'),
@@ -2012,6 +2025,8 @@ SRC = {
                              'https://webapps.illinois.gov/AGE/OmbudsmanSearch'),
     "iac_295_1080": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.1080 — Waivers (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A10800R.html'),
+    "ilcs_45_2_106": ('Nursing Home Care Act, 210 ILCS 45/2-106 — Restraints (current text, ILGA file repository)',
+                      'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K2-106.html'),
     "ilcs_45_2_106_1": ('Nursing Home Care Act, 210 ILCS 45/2-106.1 — Drug treatment',
                         'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K2-106.1.htm'),
     "iac_295_6010": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.6010 — Abuse, neglect and financial exploitation prevention and reporting (assisted living and shared housing)',
@@ -2170,6 +2185,8 @@ SRC = {
                                'https://www.medicare.gov/care-compare/en/assets/resources/dialysis-facility/DFC_checklist_11-26-19_508.pdf'),
     "medicare_esrd_basics": ('Medicare.gov \u2014 End-Stage Renal Disease (ESRD)',
                              'https://www.medicare.gov/basics/end-stage-renal-disease'),
+    "idph_itd_form": ('Illinois Department of Public Health \u2014 Notice of Involuntary Transfer or Discharge and Opportunity for Hearing for Nursing Home Residents (form, PDF)',
+                      'https://dph.illinois.gov/content/dam/soi/en/web/idph/forms/topics-services/health-care-regulation/nursing-homes/itd-form.pdf'),
 }
 
 
@@ -5801,7 +5818,7 @@ GUIDES = [
                    "ombudsman for the complete list. It speaks of long-term care "
                    "facilities and does not say which of these rights apply in "
                    "assisted living, so ask the ombudsman about that too."),
-        "sources": srcs("idoa_resident_rights_brochure", "idoa_ombudsman", "ilcs_nh_3_401", "ilcs_nh_3_407", "ilcs_nh_2_216", "ilcs_45_2_106_1", "ilcs_45_2_103", "ilcs_al_95_cur", "ilcs_45_1_113"),
+        "sources": srcs("idoa_resident_rights_brochure", "idoa_ombudsman", "ilcs_nh_3_401", "ilcs_nh_3_407", "ilcs_nh_2_216", "ilcs_45_2_106_1", "ilcs_45_2_106", "ilcs_45_2_103", "ilcs_al_95_cur", "ilcs_45_1_113"),
         "body": [
             ("Where this list comes from", [
                 "<p>Every nursing home and long-term care facility resident "
@@ -5871,6 +5888,46 @@ GUIDES = [
                 "medication for your parent&rsquo;s behavior, ask for that discussion "
                 "and the form before anyone agrees. This section of the Act is about "
                 "nursing homes.</p>",
+                # 25 Dec 2026 (ESCG worker, play ILLINOIS-RULE-QUESTIONS, build order
+                # row 35): 210 ILCS 45/2-106, read on ftp.ilga.gov that day (text before
+                # and after P.A. 104-465; the amendment, eff. 7-1-27, changes only the
+                # name of the advocacy body in subsection (e)).
+                "<p><strong>Restraints and bed rails.</strong> Under the Nursing Home Care "
+                "Act, which covers Illinois nursing homes but not assisted living, shared "
+                "housing or supportive living facilities, a restraint is either physical or "
+                "chemical; a chemical restraint is "
+                "&ldquo;any drug used for discipline or convenience and not required to treat "
+                "medical symptoms&rdquo;. &ldquo;Neither restraints nor confinements shall be "
+                "employed for the purpose of punishment or for the convenience of any facility "
+                "personnel&rdquo;, and none may be used &ldquo;except as ordered by a physician "
+                "who documents the need for such restraints or confinements in the resident's "
+                "clinical record.&rdquo; A restraint also needs &ldquo;the informed consent of "
+                "the resident, the resident's guardian, or other authorized "
+                "representative&rdquo;, may be used &ldquo;only for specific periods&rdquo; "
+                "and only as &ldquo;the least restrictive means necessary&rdquo;, and only "
+                "after the home has consulted health professionals such as occupational or "
+                "physical therapists and tried less restrictive measures first. In an "
+                "emergency, restraints may be used for brief periods so that medical treatment "
+                "can go ahead, unless the home has notice that your parent has validly refused "
+                "that treatment. &ldquo;A restraint may be applied only by a person trained in "
+                "the application of the particular type of restraint.&rdquo;</p>",
+                "<p>Bed rails and gait belts used for positioning &ldquo;shall not be "
+                "considered to be physical restraints for purposes of this Act unless the "
+                "device is used to restrain or otherwise limit the patient's freedom to "
+                "move.&rdquo; A positioning device that is not a restraint still has to meet the Act: it must be requested "
+                "by the resident (or, if the resident cannot consent, by the guardian or "
+                "authorized representative), or the resident&rsquo;s need for it must be "
+                "physically demonstrated and documented in the care plan, and that need is "
+                "looked at again in every comprehensive assessment. Each time a period of "
+                "restraint begins, your parent must be told of the right to have a person or "
+                "organization of their choosing notified, including the Guardianship and "
+                "Advocacy Commission; if your parent so chooses, &ldquo;the facility shall make "
+                "the notification within 24 hours&rdquo;. Public Act 104-465 renames that body "
+                "the Department of Disability Advocacy and Guardianship from 1 July 2027; the "
+                "rest of the section is unchanged. Assisted living is different: the Assisted "
+                "Living and Shared Housing Act gives every resident &ldquo;the right to be free "
+                "of chemical and physical restraints&rdquo;, with none of the exceptions "
+                "above.</p>",
                 "<p>On privacy, the brochure says medical and personal care "
                 "information is private, staff must knock before entering a "
                 "resident's room, and the facility may not give information "
@@ -31761,6 +31818,248 @@ GUIDES = [
         ],
         "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
+    # Who to call in Northfield, 25 Dec 2026 (ESCG worker play TOWN-PAGES,
+    # cse_014eaiScNRWCLRvVGwz2obsK), on the pattern of the Winnetka page.
+    # Sources read that day: the Village of Northfield's Public Safety and
+    # Smart911 pages and its Police Department's Help List enrollment sheet;
+    # Northfield Township's Financial Assistance and What is Township
+    # Government? pages; the library district's Home Delivery and Northfield
+    # Library pages; North Shore Senior Center's pages and the Department on
+    # Aging pages the Winnetka page uses. New Trier Township's own site refused
+    # automated reading, so it is not described. Offices and role numbers
+    # only; no person is named.
+    {
+        "slug": "northfield-who-to-call",
+        "bridge": ("A list of Northfield offices can point you to the right desk; "
+                   "it cannot say how much help your parent needs each day."),
+        "reviewed": "2026-12-25",
+        "title": "Who to Call in Northfield When a Parent Needs Help",
+        "h1": "Who to call in Northfield when an older parent needs help",
+        "desc": ("Public offices for Northfield families with an older parent: "
+                 "North Shore Senior Center, the police Help List, Northfield "
+                 "Township and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For most first questions about an older parent in "
+                   "Northfield, start with North Shore Senior Center, "
+                   "847-784-6000, or the state&rsquo;s Senior HelpLine, "
+                   "1-800-252-8966.</strong> The center, at 161 Northfield Road "
+                   "in Northfield, has case managers for eligible people, after "
+                   "an assessment; that line is 847-784-6040. Inside the "
+                   "Village, the Northfield Police Department keeps a Help List "
+                   "for residents who are elderly or disabled and have special "
+                   "medical conditions and who enroll, and in dangerously hot or "
+                   "cold weather a dispatcher calls every resident on the list; "
+                   "its non-emergency number is 847-446-2131. For suspected abuse, "
+                   "neglect or exploitation of an older person living in the "
+                   "community, the statewide, 24-hour Adult Protective Services "
+                   "Hotline is 1-866-800-1409; for a parent in a nursing home, "
+                   "the state&rsquo;s line is the Illinois Department of Public "
+                   "Health&rsquo;s Nursing Home Complaint Hotline, "
+                   "1-800-252-4343."),
+        "sources": srcs("nssc_support", "nssc_caregiver", "nssc_memory",
+                        "nssc_how", "nf_safety", "nf_helplist", "nf_smart911",
+                        "nft_financial", "nft_about", "wnpld_delivery",
+                        "wnpld_northfield", "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>North Shore Senior Center case management.</strong> "
+                "The center says: &ldquo;Our case managers can assist eligible "
+                "individuals with various facets of community support.&rdquo; "
+                "It lists applying for benefits, help in the home, "
+                "home-delivered meals and access to medical care among the "
+                "usual needs, and says the program &ldquo;requires an "
+                "assessment to determine an individual&rsquo;s needs before a "
+                "plan of care can be implemented.&rdquo; Call "
+                '<a href="tel:+18477846040">847-784-6040</a>. The center&rsquo;s '
+                'main line is <a href="tel:+18477846000">847-784-6000</a>, at '
+                "161 Northfield Road, Northfield. On the same page it says its "
+                "trained volunteers give free benefits counseling, including "
+                "the Senior Health Insurance Program (SHIP) for Medicare "
+                "questions.</p>",
+                "<p><strong>Help at home through the Community Care "
+                "Program.</strong> The center also lists the Community Care "
+                "Program, which it says "
+                "&ldquo;provides eligible older adults with comprehensive care "
+                "coordination&rdquo;, with help in the home. Among the "
+                "conditions its page lists are &ldquo;60 years old or "
+                "older&rdquo;, &ldquo;A resident of Illinois&rdquo; and "
+                "&ldquo;non-exempt assets of $17,500 or less&rdquo;, and an "
+                "assessed need for long-term care. The center adds that "
+                "&ldquo;CCP also may provide for adult day services&rdquo;; "
+                "call 847-784-6040.</p>",
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+                "<p><strong>Northfield Township.</strong> The township says it "
+                "represents &ldquo;most of Northbrook, Glenview and part of "
+                "Northfield&rdquo;, so ask first whether your parent&rsquo;s "
+                "address is inside it (New Trier Township&rsquo;s own site could "
+                "not be read here on 25 December 2026, so it is not described). "
+                "For residents, it says &ldquo;Both general "
+                "and emergency financial assistance are administered according "
+                "to guidelines adopted by Northfield Township and the State of "
+                "Illinois.&rdquo; Its page also lists help with utility bills "
+                "for low-income households, by appointment. Call "
+                '<a href="tel:+18477248300">847-724-8300</a>.</p>',
+            ]),
+            ("A parent who lives alone, or has memory loss", [
+                "<p><strong>The police Help List.</strong> The Village of "
+                "Northfield says: &ldquo;The Police Department maintains a Help "
+                "List for residents who are elderly or disabled and have special "
+                "medical conditions.&rdquo; It adds: &ldquo;During dangerously "
+                "hot or cold weather, a Police Dispatcher will call every "
+                "resident on the Help List to conduct a well-being check.&rdquo; "
+                "The enrollment sheet is mailed or dropped off at the Police "
+                "Department, 350 Walnut Avenue. On it your parent chooses whether "
+                "to leave a house key with the police, and whether an officer may "
+                "knock, or enter the home to check on them, when a call goes "
+                "unanswered. The non-emergency number is "
+                '<a href="tel:+18474462131">847-446-2131</a>.</p>',
+                "<p><strong>A spare key.</strong> Under the Village&rsquo;s Key "
+                "Box Program, &ldquo;you can leave a spare key to your home or "
+                "vehicle with the Police Department.&rdquo; The Village says "
+                "&ldquo;Keys are stored in a secure lock box and can only be "
+                "released to those approved by the key-owner with proper "
+                "identification.&rdquo;</p>",
+                "<p><strong>A parent who may wander.</strong> The Village says: "
+                "&ldquo;Individuals, parents, guardians, and caregivers can "
+                "complete a Special Needs Awareness Profile which provides public "
+                "safety personnel with important information about a special "
+                "needs person when responding to a specific address.&rdquo; The "
+                "form is on the Village&rsquo;s Public Safety page.</p>",
+                "<p><strong>What 911 sees.</strong> The Village says Smart911 "
+                "&ldquo;allows Northfield residents to create a Safety Profile for "
+                "their household that includes any information they want first "
+                "responders to have in the event of an emergency&rdquo;, such as "
+                "medical conditions and emergency contacts.</p>",
+                "<p><strong>Blood pressure checks and CPR.</strong> The Village "
+                "says &ldquo;The Fire-Rescue Department offers free blood pressure "
+                "screenings for all residents.&rdquo; It also offers CPR training "
+                "&ldquo;at no cost&rdquo;, though the Village says there is a $7 "
+                "charge for a physical certification card; for a class, call "
+                '<a href="tel:+18474413800">847-441-3800</a>.</p>',
+                "<p><strong>Library books at home.</strong> The "
+                "Winnetka-Northfield Public Library District says: &ldquo;Home "
+                "delivery of library materials is available to all "
+                "Winnetka-Northfield Public Library District cardholders in good "
+                "standing, with priority given to individuals who are unable to "
+                "visit the library for any reason.&rdquo; To sign up, fill in the "
+                "form on the library&rsquo;s Home Delivery page; the library says: "
+                "&ldquo;After submission, library staff will contact you by phone "
+                "or email with next steps.&rdquo; For questions it gives "
+                '<a href="tel:+18473865273">847-386-5273</a>. The Northfield '
+                "Library is at 1785 Orchard Lane, "
+                '<a href="tel:+18474465990">847-446-5990</a>.</p>',
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>The Department on Aging says: &ldquo;To report suspected "
+                "abuse, neglect, exploitation of and self-neglect of an older "
+                "person, call the statewide, 24-hour Adult Protective Services "
+                'Hotline&rdquo;: <a href="tel:+18668001409">1-866-800-1409</a>. '
+                "On the same page it says APS covers &ldquo;adults age 60 or older, "
+                "and adults age 18-59 with disabilities living in the "
+                "community&rdquo;. For a parent who lives in a nursing facility, "
+                "the Department&rsquo;s Report Abuse page says to call the "
+                "Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and Family "
+                "Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. That page '
+                "names no separate line for a parent in assisted living; the "
+                "care-facility guide above covers where to report a problem "
+                "there. "
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in suburban Cook County, the Department&rsquo;s list of "
+                "regional Long-Term Care Ombudsman programs gives Legal Aid "
+                'Chicago, <a href="tel:+18884018200">(888) 401-8200</a>, for '
+                "&ldquo;Suburban Cook County (Except the City of Evanston)&rdquo;. "
+                "For a facility in the City of Evanston, the same list gives the "
+                "City of Evanston&rsquo;s program, "
+                '<a href="tel:+18474488696">(847) 448-8696</a>.</p>',
+            ]),
+            ("Rides, memory loss and a break for the caregiver", [
+                "<p><strong>Rides to the doctor or dentist.</strong> North Shore "
+                "Senior Center runs an Escorted Transportation Service for "
+                "&ldquo;independent older adults age 60+ and individuals with "
+                "disabilities age 18&ndash;59&rdquo;. It says "
+                "&ldquo;There are no fees for this service&rdquo; and &ldquo;ETS "
+                "is open to residents of Northfield and New Trier "
+                "townships&rdquo;. The service "
+                "is for &ldquo;appointments scheduled between 9 a.m. and 3:30 "
+                "p.m.&rdquo;, Monday through Friday, and &ldquo;At least 7 days "
+                "advance notice is required.&rdquo; Rides go only to places "
+                "inside the center&rsquo;s boundaries, from Half Day Road in "
+                "Highland Park to Howard Street in Evanston; the center says "
+                "&ldquo;Lake Forest Hospital, Lutheran General Hospital, and "
+                "Northwestern Memorial Hospital&rdquo; are outside its service "
+                "area. Register on "
+                '<a href="tel:+18472426257">847-242-6257</a>; registered riders '
+                'request rides on <a href="tel:+18477846053">847-784-6053</a>. '
+                "The center says &ldquo;ETS drivers cannot accommodate "
+                "wheelchairs&rdquo; and that the service &ldquo;is intended for "
+                "the occasional appointment&rdquo;.</p>",
+                "<p><strong>Taxi coupons.</strong> Northfield Township says its "
+                "Dial-A-Ride &ldquo;provides discount coupons to Northfield "
+                "Township income-eligible residents with permanent disabilities "
+                "(age 18 and over) and income-eligible senior citizens (age 65 "
+                "and over) for use with participating taxicab companies.&rdquo; "
+                "It adds: &ldquo;Travel is not restricted to within the Northfield "
+                "Township boundaries.&rdquo; Ask on "
+                '<a href="tel:+18477248300">847-724-8300</a>.</p>',
+                "<p><strong>Memory loss.</strong> The center&rsquo;s Memory "
+                "Caf&eacute; is &ldquo;a friendly, and supportive space for people "
+                "with memory loss and their care partners&rdquo;, and "
+                "&ldquo;meets on the second Monday of every month&rdquo;; to "
+                "register, the center gives caregiversupport@nssc.org or "
+                '<a href="tel:+18477846041">847-784-6041</a>. Its adult day '
+                "program for people with memory loss takes enrollment forms at "
+                "1779 Winnetka Road in Northfield; call "
+                '<a href="tel:+18472426250">847-242-6250</a>. The center says '
+                "that once it has the application forms &ldquo;and the medical "
+                "report from your primary care doctor&rdquo;, it schedules an "
+                "interview. Its page lists a "
+                "morning or afternoon at $100 a day and a full day at $150, and "
+                "says &ldquo;To secure a spot, a 1-month payment in advance is "
+                "required.&rdquo;</p>",
+                "<p><strong>A break for the family caregiver.</strong> The "
+                "center describes respite as in-home assistance, adult day "
+                "service for people living with memory loss, or a brief stay "
+                "in a nursing facility. Among its "
+                "conditions, the person cared for must &ldquo;reside in Evanston, or the townships of Maine, "
+                "New Trier, Niles, or Northfield&rdquo; and have had a "
+                "comprehensive care coordination assessment with the center in "
+                "the past 12 months. Its Caregiver Support line is "
+                '<a href="tel:+18477846041">847-784-6041</a>, or '
+                "caregiversupport@nssc.org.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices next door, see "
+                '<a href="/guides/winnetka-who-to-call/">who to call in '
+                'Winnetka</a>, <a href="/guides/glenview-who-to-call/">who to '
+                'call in Glenview</a> and <a href="/guides/northbrook-who-to-call/">who '
+                "to call in Northbrook</a>. Numbers and hours are as printed on "
+                "each office&rsquo;s own page on 25 December 2026; offices can "
+                "change them, so the sources below link to each page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
     {
         "slug": "parent-on-dialysis-assisted-living-or-nursing-home-illinois",
         "reviewed": "2026-12-24",
@@ -33086,6 +33385,166 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "illinois-nursing-home-discharge-hearing-timeline",
+        "bridge": ("Knowing the hearing timetable is a different question from "
+                   "knowing what level of care your parent will need wherever "
+                   "she lives next."),
+        "reviewed": "2026-12-25",
+        "title": "Illinois Nursing Home Discharge Appeal: Hearing Date and Earliest Move",
+        "h1": "Your parent appealed an Illinois nursing home discharge notice: when is the hearing, and how soon could she have to leave?",
+        "desc": ("IDPH's nursing home discharge notice: 10 days to ask for a "
+                 "hearing, a hearing within 10 days of the request, and what "
+                 "happens if your parent loses."),
+        "intent": "worry / resident rights",
+        "answer": ("<strong>The hearing is held within 10 days of the request, and "
+                   "if the decision goes against your parent the notice says she "
+                   "generally will not have to leave before 30 days have passed "
+                   "from when she received the original notice.</strong> Both "
+                   "points are printed on the Illinois Department of Public "
+                   "Health&rsquo;s (IDPH) form for nursing home residents: "
+                   "&ldquo;If you request a hearing, it will be held not later "
+                   "than 10 days after your request, and you generally will not "
+                   "be transferred or discharged during that time.&rdquo; The "
+                   "request itself must be filed within 10 days of receiving the "
+                   "notice. The form says &ldquo;generally&rdquo; and does not "
+                   "list the exceptions on its appeal page, so ask IDPH&rsquo;s "
+                   "hearing office or the long-term care ombudsman what applies "
+                   "to your parent."),
+        "sources": srcs("idph_itd_form", "idph_nursing_homes", "idoa_ombudsman",
+                        "idoa_ombudsman_contact"),
+        "body": [
+            ("The form this timetable comes from", [
+                "<p>A nursing home in Illinois that wants to move a resident out "
+                "against her wishes uses a state form: IDPH&rsquo;s <em>Notice of "
+                "Involuntary Transfer or Discharge and Opportunity for Hearing for "
+                "Nursing Home Residents</em>. IDPH lists it on its Nursing Homes page "
+                "as the Notice of Involuntary Transfer or Discharge and Opportunity "
+                "for Hearing Form, and the version read for this guide is "
+                "marked 6/26. The form is for nursing homes; it says that "
+                "assisted living forms are on IDPH&rsquo;s website, and the "
+                "assisted living process is covered in a separate guide linked "
+                "below.</p>",
+                "<p>The form has two versions of the reasons: one for a federally "
+                "certified or federally funded facility (one that takes Medicare or "
+                "Medicaid residents, including homes that also take private-pay "
+                "residents) acting under federal regulations, and one for a "
+                "state-licensed facility that admits only private-pay residents, "
+                "acting under the Nursing Home Care Act. A parent who pays privately "
+                "in a home that also takes Medicare or Medicaid falls under the "
+                "federal version. "
+                "The appeal rights are the same for both. In the form&rsquo;s "
+                "words: &ldquo;Regardless of whether the facility&rsquo;s "
+                "proposed action is under federal regulations or state law, you "
+                "have the right to appeal the decision to transfer or discharge "
+                "you.&rdquo;</p>",
+                "<p>The notice your parent received should show the effective "
+                "date of the proposed transfer or discharge, the reason, and the "
+                "name of the person who will supervise the move, because the "
+                "form has a line for each. Near the top it also has a box marked "
+                "&ldquo;EMERGENCY TRANSFER OR DISCHARGE&rdquo; with YES and NO. "
+                "Check which is ticked: the timetable below is what the form "
+                "says will &ldquo;generally&rdquo; happen, and the form does not "
+                "explain on its appeal page what changes in an emergency.</p>",
+            ]),
+            ("Step one: the request, within 10 days of the notice", [
+                "<p>The form states that a resident who thinks she should not "
+                "have to leave &ldquo;may file a Request for Hearing with the "
+                "Illinois Department of Public Health within 10 days after "
+                "receiving the notice.&rdquo; The Request for Hearing page is "
+                "attached to the notice. It goes to IDPH, Division of "
+                "Administrative Hearing Review, 535 W. Jefferson St., "
+                "Springfield, IL 62761, by email to DPH.AdminHearings@illinois.gov "
+                "or by fax to 630-954-3502.</p>",
+                "<p>If you have already appealed, keep a copy of what you sent "
+                "and note the date it went. The form lists two numbers for "
+                "questions, IDPH Administrative Hearing Review at "
+                "<strong>217-557-9592</strong> or <strong>217-557-5688</strong>; "
+                "that is the office to ask whether your request arrived.</p>",
+                "<p>A family member can file it: the Request for Hearing page has "
+                "lines for the printed name and signature of the person asking for the "
+                "hearing and for that person&rsquo;s relationship to the resident.</p>",
+                "<p>Two lines appear only in the form&rsquo;s version for a facility "
+                "that admits only private-pay residents. The responsible party has the "
+                "right to pay the bill in full up to the date set for the move, and the "
+                "resident then has the right to remain. And the resident is responsible "
+                "for finding shelter and health care, and may ask IDPH for relocation "
+                "help, including information on other placements. The federal version "
+                "says instead that the facility will prepare the resident for a safe "
+                "and orderly move.</p>",
+            ]),
+            ("Step two: the hearing, within 10 days of the request", [
+                "<p>The appeal page of the form says: &ldquo;If you request a "
+                "hearing, it will be held not later than 10 days after your "
+                "request, and you generally will not be transferred or "
+                "discharged during that time.&rdquo; The Request for Hearing "
+                "page puts it from the family&rsquo;s side, as a request for a "
+                "hearing within 10 days of IDPH receiving it.</p>",
+                "<p>So the clock for the hearing starts with the request, not "
+                "with the notice. The form gives a deadline for the hearing; it "
+                "does not give one for the written decision on its appeal page, "
+                "so ask the hearing office when the decision will be sent and "
+                "how.</p>",
+            ]),
+            ("If the decision goes against your parent: the earliest date", [
+                "<p>The form&rsquo;s next sentence covers a hearing that is "
+                "lost: &ldquo;If the decision following the hearing is not in "
+                "your favor, you generally will not be transferred or discharged "
+                "prior to the expiration of 30 days following receipt of the "
+                "original Notice of Transfer or Discharge.&rdquo;</p>",
+                "<p>Two things follow from those words. The 30 days are counted "
+                "from when your parent received the original notice, not from "
+                "the hearing or the decision. And the form describes the "
+                "earliest point before which she generally will not be moved, "
+                "not a date the facility must use. The exact day depends on the "
+                "dates on your parent&rsquo;s own papers; this guide does not "
+                "calculate it for you. Ask the hearing office or the ombudsman "
+                "what applies to her.</p>",
+                "<p>If the decision is in your parent&rsquo;s favor, the form "
+                "does not describe what happens next on its appeal page. Ask the "
+                "hearing office and keep the decision with her papers.</p>",
+            ]),
+            ("Who helps with an appeal", [
+                "<p>The Illinois Long-Term Care Ombudsman Program, run by the "
+                "Illinois Department on Aging, lists &ldquo;Involuntary "
+                "transfers or discharges&rdquo; among the reasons to contact an "
+                "ombudsman. It describes itself as a &ldquo;resident-directed "
+                "advocacy program&rdquo;, says the services are free of charge, "
+                "and says ombudsmen may not disclose information without the "
+                "individual&rsquo;s permission. Friends and relatives of "
+                "residents are among the people it serves.</p>",
+                "<p>To reach one, call the Department on Aging&rsquo;s "
+                "<strong>Senior HelpLine at 1-800-252-8966 (711 TRS)</strong>, "
+                "email Aging.SLTCOProgram@illinois.gov, or find the regional "
+                "program for your area through the Department&rsquo;s site. "
+                "The discharge notice itself gives the same Senior Helpline "
+                "number for finding a local ombudsman, and it says a copy of "
+                "the notice goes to the long-term care ombudsman.</p>",
+                "<p>This guide reports what the state&rsquo;s form says. It is "
+                "not legal advice, and it does not tell you whether to appeal "
+                "or what to argue.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>For the wider list of rights a nursing home resident keeps, "
+                "including the reasons a facility can give for a discharge, see "
+                '<a href="/guides/illinois-nursing-home-resident-rights/">What '
+                "rights does your parent have in an Illinois nursing home or "
+                "care facility?</a> If your parent lives in assisted living "
+                "rather than a nursing home, the notice and appeal are on a "
+                "different form: "
+                '<a href="/guides/illinois-assisted-living-involuntary-move-out/">Can '
+                "an Illinois assisted living make your parent move out?</a> To "
+                "report a problem with care rather than appeal a notice, see "
+                '<a href="/guides/illinois-care-facility-complaint/">How to '
+                "report a problem at an Illinois care facility</a>.</p>",
+                "<p>If a move may follow the hearing, the free "
+                '<a href="/">six-question assessment</a> on this site can help '
+                "you think through what level of care fits your parent now. It "
+                "asks for no name, no email and no phone number, and your "
+                "answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -33466,6 +33925,12 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # 25 Dec 2026 (ESCG worker ACQ-1769): the nursing home discharge hearing
+    # timetable; named from the next-place guide and the ombudsman guide.
+    "illinois-nursing-home-discharge-hearing-timeline": [
+        "nursing-home-discharge-next-place-illinois",
+        "illinois-nursing-home-resident-rights",
+        "illinois-long-term-care-ombudsman"],
     # 25 Dec 2026 (ESCG worker ACQ-1659): the Medicaid payer page; named from the
     # money-runs-out guide (was the move-out guide, 10 inbound) and the Supportive
     # Living guide (was the memory care payment guide, 4 inbound).
@@ -33483,8 +33948,11 @@ RELATED = {
     # 25 Dec 2026 (ESCG worker ACQ-1660): help before a nursing home discharge;
     # named from the responsible-party guide (was the resident rights guide,
     # 7 inbound) and the Evanston nursing homes page (was the Medicare guide, 6).
+    # 25 Dec 2026 (ESCG worker ACQ-1769): the discharge hearing timetable page is
+    # this page's reader's next question; it replaces the nursing home rights
+    # guide here (5 inbound, 5 after this change).
     "nursing-home-discharge-next-place-illinois": [
-        "illinois-nursing-home-resident-rights",
+        "illinois-nursing-home-discharge-hearing-timeline",
         "illinois-long-term-care-ombudsman",
         "illinois-nursing-home-bed-hold-hospitalization"],
     # 25 Dec 2026 (ESCG worker ACQ-1660): appealing a Medicaid denial; named from
@@ -33515,11 +33983,19 @@ RELATED = {
         "does-medicare-pay-for-senior-care",
         "who-qualifies-for-assisted-living-illinois",
         "senior-transportation-evanston"],
+    # Northfield who-to-call (ESCG worker play TOWN-PAGES, 25 Dec 2026).
+    "northfield-who-to-call": [
+        "winnetka-who-to-call",
+        "northbrook-who-to-call",
+        "illinois-elder-abuse-reporting"],
     # Winnetka who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
+    # 25 Dec 2026 (ESCG worker, TOWN-PAGES): Northfield, next door, replaces
+    # illinois-elder-abuse-reporting here (the build's RELATED check confirms
+    # that guide keeps its inbound links).
     "winnetka-who-to-call": [
         "wilmette-who-to-call",
         "glenview-who-to-call",
-        "illinois-elder-abuse-reporting"],
+        "northfield-who-to-call"],
     # Caregiver support groups near Evanston (ESCG worker ACQ-1399, 22 Dec 2026):
     # named from the caregiver-program guide (in place of the respite guide, still
     # named by three) and from the dementia-evaluation guide (in place of the
@@ -33580,10 +34056,14 @@ RELATED = {
     # 22 Dec 2026 (ESCG worker): Highland Park, Northbrook's neighbour to the
     # east, replaces the Evanston transportation guide here (the build's
     # RELATED check confirms that guide keeps its inbound links).
+    # 25 Dec 2026 (ESCG worker, TOWN-PAGES): Northfield, which shares
+    # Northfield Township with Northbrook, replaces
+    # illinois-elder-abuse-reporting here (the build's RELATED check confirms
+    # that guide keeps its inbound links).
     "northbrook-who-to-call": [
         "highland-park-who-to-call",
         "lake-forest-who-to-call",
-        "illinois-elder-abuse-reporting"],
+        "northfield-who-to-call"],
     # Talking to a parent, ported 2026-12-13 (ESCG worker ACQ-922): named from
     # the holiday-visit and parent-refuses-to-move guides.
     # 14 Dec 2026 (ESCG worker ACQ-928): the parent-wants-to-leave guide
@@ -33798,10 +34278,12 @@ RELATED = {
         "illinois-medicaid-prepaid-funeral",
         "illinois-medicaid-estate-recovery",
         "selling-parents-house-illinois-medicaid"],
+    # 25 Dec 2026 (ESCG worker ACQ-1769): the discharge hearing timetable page
+    # replaces the assisted living move-out guide here (9 inbound, 8 after).
     "illinois-long-term-care-ombudsman": [
         "illinois-care-facility-complaint",
         "illinois-nursing-home-resident-rights",
-        "illinois-assisted-living-involuntary-move-out"],
+        "illinois-nursing-home-discharge-hearing-timeline"],
     # 24 Dec 2026 (ESCG worker ACQ-1624): names the home care agency
     # reporting guide in place of the elder-abuse guide (which keeps 16 inbound).
     "illinois-home-care-ombudsman-program": [
@@ -35055,6 +35537,11 @@ CARDS = {
         "Respite care in Evanston",
         "Where an Evanston family caregiver can get a break: the local "
         "Caregiver Resource Center, adult day, hospice and VA respite."),
+    "northfield-who-to-call": (
+        "Getting oriented",
+        "Who to call in Northfield when a parent needs help",
+        "North Shore Senior Center, the police Help List and key box, "
+        "Northfield Township, the Senior HelpLine and abuse reporting."),
     "winnetka-who-to-call": (
         "Getting oriented",
         "Who to call in Winnetka when a parent needs help",
@@ -35785,6 +36272,11 @@ CARDS = {
         "Medicaid denied: how to appeal, and by when",
         "The 60-day deadline, the ways to ask for a hearing, and the 60 days to "
         "send missing papers."),
+    "illinois-nursing-home-discharge-hearing-timeline": (
+        "Checking a community",
+        "Appealed a nursing home discharge? The hearing timetable",
+        "IDPH's own notice form: 10 days to ask for a hearing, a hearing "
+        "within 10 days of the request, and the earliest move if it is lost."),
 }
 
 
@@ -35995,7 +36487,7 @@ SOURCING_BODY = [
         "the Northbrook Public Library, the Niles-Maine District Library and the Housing Authority of Cook County, the City of Chicago for "
         "its own senior services, North Shore Senior Center for its own "
         "programs and contacts, the Village of Winnetka for its own "
-        "services, the Winnetka-Northfield Public Library District for its own "
+        "services, the Village of Northfield for its own services, the Winnetka-Northfield Public Library District for its own "
         "home delivery, the U.S. Office of Personnel Management for its own "
         "federal pay tables, the "
         "HHS Office of Inspector General for its own advisory opinions, Pace Suburban Bus for its own ADA paratransit booking lines and rules, plus the CareScout Cost of Care Survey for "

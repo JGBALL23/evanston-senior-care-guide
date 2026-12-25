@@ -31,7 +31,8 @@ export const OUT = join(ROOT, "_dist", "downloads", "evanston-who-to-call.pdf");
 export const CHECKED = "8 December 2026";
 // 15 Dec 2026 (ACQ-1128, reader check C): the caregiver row was read on the
 // state list on its own date.
-export const CHECKED_CRC = "15 Dec";
+// 25 Dec 2026 (ESCG worker ACQ-1667): the caregiver row and the state's list re-read.
+export const CHECKED_CRC = "25 Dec";
 export const REF = "sheet-wtc";
 const SITE = "https://evanstonseniorcareguide.com";
 export const GUIDE_URL = `${SITE}/guides/evanston-who-to-call/?ref=${REF}`;
@@ -112,7 +113,11 @@ export const ROWS = [
     // 15 Dec 2026 (ESCG worker ACQ-1131, owner's yes to nssc.org that day):
     // the center's own Caregiver Support line leads; the state's listings follow.
     ["North Shore Senior Center – Caregiver Support", "847-784-6041", "+18477846041",
-     "The center's own line: respite, counseling, groups. State list: Northfield office 847-784-6000; Niles 847-864-3721 (center says our line was not accurate); AgeOptions 708-383-0258.", ["nssc", "crc2"]],
+     // 25 Dec 2026 (ESCG worker ACQ-1667, decision of the supervising session that day, way (a)):
+     // the paper sheet prints the line that is right for an Evanston caregiver and the area
+     // agency; the State's other two listings (one the center says is not accurate, one for
+     // other townships) are left to the guide's page (nssc and crc2 re-read 25 Dec 2026).
+     "Call this line first: respite, counseling, groups. AgeOptions, for all of suburban Cook: 708-383-0258. The State's list shows other numbers; the guide explains them.", ["nssc", "crc2"]],
   ]],
 ];
 
