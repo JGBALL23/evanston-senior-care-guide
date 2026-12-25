@@ -47216,14 +47216,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbVxuAqdTD22pRU6k5",
-   "utc": "2026-12-25T17:32Z",
+   "utc": "2026-12-25T17:35Z",
    "since_utc": "2026-12-25T17:27Z",
    "stock_ready_start": 41,
    "time_s": {
-    "planning": 243
+    "planning": 243,
+    "stock": 272
    },
-   "mark_utc": "2026-12-25T17:31:03Z",
-   "productive_min": 1
+   "mark_utc": "2026-12-25T17:35:35Z",
+   "productive_min": 3,
+   "stock_ready_last": 43,
+   "deliverables": [
+    "stock:verify-our-line +2 (ready 43 of 207)"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
@@ -81444,15 +81449,6 @@
     {
      "utc": "2026-12-13T02:37Z",
      "run": "cse_014eaiSf7ZNZU6f38xHVDBQr",
-     "class": "employer benefits desk",
-     "added": 0,
-     "empty": true,
-     "ready": 220,
-     "note": "13 Dec 2026: a research agent read about 45 employers' own HR and benefits pages in Evanston, the North Shore and the far North Side (universities, colleges, cities and villages, libraries, school and park districts, hospitals). Ten printed a role address with a family or EAP sentence, but pool-che…"
-    },
-    {
-     "utc": "2026-12-13T02:37Z",
-     "run": "cse_014eaiSf7ZNZU6f38xHVDBQr",
      "class": "library",
      "added": 0,
      "empty": true,
@@ -82124,6 +82120,14 @@
      "empty": true,
      "ready": 41,
      "note": "named_orgs.py over 155 built pages (25 Dec, package head): 33 domains never asked; the local ones were screened before (Winnetka, Deerfield, Des Plaines, Lincolnwood, Park Ridge, Shields, Chicago DFSS), written to (Wilmette, epl.org), or aliases: evanstonlibrary.bibliocommons.com is the library (ep…"
+    },
+    {
+     "utc": "2026-12-25T17:35Z",
+     "run": "cse_014eaiSbVxuAqdTD22pRU6k5",
+     "class": "verify-our-line",
+     "added": 2,
+     "ready": 43,
+     "note": "2 items for Mon 28 Dec: em-1228sf01 (Saint Francis Hospital, never written to) and fu-1228st01 (Endeavor stroke group follow-up), both to /guides/hospital-discharge-who-to-call-evanston/ (live 25 Dec); facts re-read on the hospitals' pages today; disclosure_check, similarity_guard and stock_check p…"
     }
    ],
    "rest_max_hours": 3,
