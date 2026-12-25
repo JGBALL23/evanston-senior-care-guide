@@ -217,6 +217,19 @@ SRC = {
     # cited for its own service only, read that day.
     "wnpld_delivery": ('Winnetka-Northfield Public Library District \u2014 Home Delivery',
                        'https://www.wnpld.org/home-delivery'),
+    # Added 25 Dec 2026 (ESCG worker play TOWN-PAGES, cse_014eaiScNRWCLRvVGwz2obsK)
+    # for the Northfield page: the Village of Northfield's own Public Safety and
+    # Smart911 pages and the Police Department's Help List enrollment sheet, cited
+    # for the Village's own services only; the library district's Northfield
+    # branch page for its own address and number. Read that day.
+    "nf_safety": ('Village of Northfield \u2014 Public Safety',
+                  'https://www.northfieldil.org/188/Public-Safety'),
+    "nf_helplist": ('Village of Northfield \u2014 Police Department, Help List enrollment information (PDF)',
+                    'https://www.northfieldil.org/DocumentCenter/View/584'),
+    "nf_smart911": ('Village of Northfield \u2014 Smart911',
+                    'https://www.northfieldil.org/smart911'),
+    "wnpld_northfield": ('Winnetka-Northfield Public Library District \u2014 Northfield Library',
+                         'https://www.wnpld.org/branch/northfield-library'),
     # Memory care in Evanston landing page, read 2026-12-22.
     "medicare_nh_choosing_page": ('Medicare.gov \u2014 How do I choose a nursing home?',
                                   'https://www.medicare.gov/providers-services/original-medicare/nursing-homes/choosing'),
@@ -31805,6 +31818,248 @@ GUIDES = [
         ],
         "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
+    # Who to call in Northfield, 25 Dec 2026 (ESCG worker play TOWN-PAGES,
+    # cse_014eaiScNRWCLRvVGwz2obsK), on the pattern of the Winnetka page.
+    # Sources read that day: the Village of Northfield's Public Safety and
+    # Smart911 pages and its Police Department's Help List enrollment sheet;
+    # Northfield Township's Financial Assistance and What is Township
+    # Government? pages; the library district's Home Delivery and Northfield
+    # Library pages; North Shore Senior Center's pages and the Department on
+    # Aging pages the Winnetka page uses. New Trier Township's own site refused
+    # automated reading, so it is not described. Offices and role numbers
+    # only; no person is named.
+    {
+        "slug": "northfield-who-to-call",
+        "bridge": ("A list of Northfield offices can point you to the right desk; "
+                   "it cannot say how much help your parent needs each day."),
+        "reviewed": "2026-12-25",
+        "title": "Who to Call in Northfield When a Parent Needs Help",
+        "h1": "Who to call in Northfield when an older parent needs help",
+        "desc": ("Public offices for Northfield families with an older parent: "
+                 "North Shore Senior Center, the police Help List, Northfield "
+                 "Township and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For most first questions about an older parent in "
+                   "Northfield, start with North Shore Senior Center, "
+                   "847-784-6000, or the state&rsquo;s Senior HelpLine, "
+                   "1-800-252-8966.</strong> The center, at 161 Northfield Road "
+                   "in Northfield, has case managers for eligible people, after "
+                   "an assessment; that line is 847-784-6040. Inside the "
+                   "Village, the Northfield Police Department keeps a Help List "
+                   "for residents who are elderly or disabled and have special "
+                   "medical conditions and who enroll, and in dangerously hot or "
+                   "cold weather a dispatcher calls every resident on the list; "
+                   "its non-emergency number is 847-446-2131. For suspected abuse, "
+                   "neglect or exploitation of an older person living in the "
+                   "community, the statewide, 24-hour Adult Protective Services "
+                   "Hotline is 1-866-800-1409; for a parent in a nursing home, "
+                   "the state&rsquo;s line is the Illinois Department of Public "
+                   "Health&rsquo;s Nursing Home Complaint Hotline, "
+                   "1-800-252-4343."),
+        "sources": srcs("nssc_support", "nssc_caregiver", "nssc_memory",
+                        "nssc_how", "nf_safety", "nf_helplist", "nf_smart911",
+                        "nft_financial", "nft_about", "wnpld_delivery",
+                        "wnpld_northfield", "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>North Shore Senior Center case management.</strong> "
+                "The center says: &ldquo;Our case managers can assist eligible "
+                "individuals with various facets of community support.&rdquo; "
+                "It lists applying for benefits, help in the home, "
+                "home-delivered meals and access to medical care among the "
+                "usual needs, and says the program &ldquo;requires an "
+                "assessment to determine an individual&rsquo;s needs before a "
+                "plan of care can be implemented.&rdquo; Call "
+                '<a href="tel:+18477846040">847-784-6040</a>. The center&rsquo;s '
+                'main line is <a href="tel:+18477846000">847-784-6000</a>, at '
+                "161 Northfield Road, Northfield. On the same page it says its "
+                "trained volunteers give free benefits counseling, including "
+                "the Senior Health Insurance Program (SHIP) for Medicare "
+                "questions.</p>",
+                "<p><strong>Help at home through the Community Care "
+                "Program.</strong> The center also lists the Community Care "
+                "Program, which it says "
+                "&ldquo;provides eligible older adults with comprehensive care "
+                "coordination&rdquo;, with help in the home. Among the "
+                "conditions its page lists are &ldquo;60 years old or "
+                "older&rdquo;, &ldquo;A resident of Illinois&rdquo; and "
+                "&ldquo;non-exempt assets of $17,500 or less&rdquo;, and an "
+                "assessed need for long-term care. The center adds that "
+                "&ldquo;CCP also may provide for adult day services&rdquo;; "
+                "call 847-784-6040.</p>",
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+                "<p><strong>Northfield Township.</strong> The township says it "
+                "represents &ldquo;most of Northbrook, Glenview and part of "
+                "Northfield&rdquo;, so ask first whether your parent&rsquo;s "
+                "address is inside it (New Trier Township&rsquo;s own site could "
+                "not be read here on 25 December 2026, so it is not described). "
+                "For residents, it says &ldquo;Both general "
+                "and emergency financial assistance are administered according "
+                "to guidelines adopted by Northfield Township and the State of "
+                "Illinois.&rdquo; Its page also lists help with utility bills "
+                "for low-income households, by appointment. Call "
+                '<a href="tel:+18477248300">847-724-8300</a>.</p>',
+            ]),
+            ("A parent who lives alone, or has memory loss", [
+                "<p><strong>The police Help List.</strong> The Village of "
+                "Northfield says: &ldquo;The Police Department maintains a Help "
+                "List for residents who are elderly or disabled and have special "
+                "medical conditions.&rdquo; It adds: &ldquo;During dangerously "
+                "hot or cold weather, a Police Dispatcher will call every "
+                "resident on the Help List to conduct a well-being check.&rdquo; "
+                "The enrollment sheet is mailed or dropped off at the Police "
+                "Department, 350 Walnut Avenue. On it your parent chooses whether "
+                "to leave a house key with the police, and whether an officer may "
+                "knock, or enter the home to check on them, when a call goes "
+                "unanswered. The non-emergency number is "
+                '<a href="tel:+18474462131">847-446-2131</a>.</p>',
+                "<p><strong>A spare key.</strong> Under the Village&rsquo;s Key "
+                "Box Program, &ldquo;you can leave a spare key to your home or "
+                "vehicle with the Police Department.&rdquo; The Village says "
+                "&ldquo;Keys are stored in a secure lock box and can only be "
+                "released to those approved by the key-owner with proper "
+                "identification.&rdquo;</p>",
+                "<p><strong>A parent who may wander.</strong> The Village says: "
+                "&ldquo;Individuals, parents, guardians, and caregivers can "
+                "complete a Special Needs Awareness Profile which provides public "
+                "safety personnel with important information about a special "
+                "needs person when responding to a specific address.&rdquo; The "
+                "form is on the Village&rsquo;s Public Safety page.</p>",
+                "<p><strong>What 911 sees.</strong> The Village says Smart911 "
+                "&ldquo;allows Northfield residents to create a Safety Profile for "
+                "their household that includes any information they want first "
+                "responders to have in the event of an emergency&rdquo;, such as "
+                "medical conditions and emergency contacts.</p>",
+                "<p><strong>Blood pressure checks and CPR.</strong> The Village "
+                "says &ldquo;The Fire-Rescue Department offers free blood pressure "
+                "screenings for all residents.&rdquo; It also offers CPR training "
+                "&ldquo;at no cost&rdquo;, though the Village says there is a $7 "
+                "charge for a physical certification card; for a class, call "
+                '<a href="tel:+18474413800">847-441-3800</a>.</p>',
+                "<p><strong>Library books at home.</strong> The "
+                "Winnetka-Northfield Public Library District says: &ldquo;Home "
+                "delivery of library materials is available to all "
+                "Winnetka-Northfield Public Library District cardholders in good "
+                "standing, with priority given to individuals who are unable to "
+                "visit the library for any reason.&rdquo; To sign up, fill in the "
+                "form on the library&rsquo;s Home Delivery page; the library says: "
+                "&ldquo;After submission, library staff will contact you by phone "
+                "or email with next steps.&rdquo; For questions it gives "
+                '<a href="tel:+18473865273">847-386-5273</a>. The Northfield '
+                "Library is at 1785 Orchard Lane, "
+                '<a href="tel:+18474465990">847-446-5990</a>.</p>',
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>The Department on Aging says: &ldquo;To report suspected "
+                "abuse, neglect, exploitation of and self-neglect of an older "
+                "person, call the statewide, 24-hour Adult Protective Services "
+                'Hotline&rdquo;: <a href="tel:+18668001409">1-866-800-1409</a>. '
+                "On the same page it says APS covers &ldquo;adults age 60 or older, "
+                "and adults age 18-59 with disabilities living in the "
+                "community&rdquo;. For a parent who lives in a nursing facility, "
+                "the Department&rsquo;s Report Abuse page says to call the "
+                "Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and Family "
+                "Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. That page '
+                "names no separate line for a parent in assisted living; the "
+                "care-facility guide above covers where to report a problem "
+                "there. "
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in suburban Cook County, the Department&rsquo;s list of "
+                "regional Long-Term Care Ombudsman programs gives Legal Aid "
+                'Chicago, <a href="tel:+18884018200">(888) 401-8200</a>, for '
+                "&ldquo;Suburban Cook County (Except the City of Evanston)&rdquo;. "
+                "For a facility in the City of Evanston, the same list gives the "
+                "City of Evanston&rsquo;s program, "
+                '<a href="tel:+18474488696">(847) 448-8696</a>.</p>',
+            ]),
+            ("Rides, memory loss and a break for the caregiver", [
+                "<p><strong>Rides to the doctor or dentist.</strong> North Shore "
+                "Senior Center runs an Escorted Transportation Service for "
+                "&ldquo;independent older adults age 60+ and individuals with "
+                "disabilities age 18&ndash;59&rdquo;. It says "
+                "&ldquo;There are no fees for this service&rdquo; and &ldquo;ETS "
+                "is open to residents of Northfield and New Trier "
+                "townships&rdquo;. The service "
+                "is for &ldquo;appointments scheduled between 9 a.m. and 3:30 "
+                "p.m.&rdquo;, Monday through Friday, and &ldquo;At least 7 days "
+                "advance notice is required.&rdquo; Rides go only to places "
+                "inside the center&rsquo;s boundaries, from Half Day Road in "
+                "Highland Park to Howard Street in Evanston; the center says "
+                "&ldquo;Lake Forest Hospital, Lutheran General Hospital, and "
+                "Northwestern Memorial Hospital&rdquo; are outside its service "
+                "area. Register on "
+                '<a href="tel:+18472426257">847-242-6257</a>; registered riders '
+                'request rides on <a href="tel:+18477846053">847-784-6053</a>. '
+                "The center says &ldquo;ETS drivers cannot accommodate "
+                "wheelchairs&rdquo; and that the service &ldquo;is intended for "
+                "the occasional appointment&rdquo;.</p>",
+                "<p><strong>Taxi coupons.</strong> Northfield Township says its "
+                "Dial-A-Ride &ldquo;provides discount coupons to Northfield "
+                "Township income-eligible residents with permanent disabilities "
+                "(age 18 and over) and income-eligible senior citizens (age 65 "
+                "and over) for use with participating taxicab companies.&rdquo; "
+                "It adds: &ldquo;Travel is not restricted to within the Northfield "
+                "Township boundaries.&rdquo; Ask on "
+                '<a href="tel:+18477248300">847-724-8300</a>.</p>',
+                "<p><strong>Memory loss.</strong> The center&rsquo;s Memory "
+                "Caf&eacute; is &ldquo;a friendly, and supportive space for people "
+                "with memory loss and their care partners&rdquo;, and "
+                "&ldquo;meets on the second Monday of every month&rdquo;; to "
+                "register, the center gives caregiversupport@nssc.org or "
+                '<a href="tel:+18477846041">847-784-6041</a>. Its adult day '
+                "program for people with memory loss takes enrollment forms at "
+                "1779 Winnetka Road in Northfield; call "
+                '<a href="tel:+18472426250">847-242-6250</a>. The center says '
+                "that once it has the application forms &ldquo;and the medical "
+                "report from your primary care doctor&rdquo;, it schedules an "
+                "interview. Its page lists a "
+                "morning or afternoon at $100 a day and a full day at $150, and "
+                "says &ldquo;To secure a spot, a 1-month payment in advance is "
+                "required.&rdquo;</p>",
+                "<p><strong>A break for the family caregiver.</strong> The "
+                "center describes respite as in-home assistance, adult day "
+                "service for people living with memory loss, or a brief stay "
+                "in a nursing facility. Among its "
+                "conditions, the person cared for must &ldquo;reside in Evanston, or the townships of Maine, "
+                "New Trier, Niles, or Northfield&rdquo; and have had a "
+                "comprehensive care coordination assessment with the center in "
+                "the past 12 months. Its Caregiver Support line is "
+                '<a href="tel:+18477846041">847-784-6041</a>, or '
+                "caregiversupport@nssc.org.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the offices next door, see "
+                '<a href="/guides/winnetka-who-to-call/">who to call in '
+                'Winnetka</a>, <a href="/guides/glenview-who-to-call/">who to '
+                'call in Glenview</a> and <a href="/guides/northbrook-who-to-call/">who '
+                "to call in Northbrook</a>. Numbers and hours are as printed on "
+                "each office&rsquo;s own page on 25 December 2026; offices can "
+                "change them, so the sources below link to each page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
     {
         "slug": "parent-on-dialysis-assisted-living-or-nursing-home-illinois",
         "reviewed": "2026-12-24",
@@ -33728,11 +33983,19 @@ RELATED = {
         "does-medicare-pay-for-senior-care",
         "who-qualifies-for-assisted-living-illinois",
         "senior-transportation-evanston"],
+    # Northfield who-to-call (ESCG worker play TOWN-PAGES, 25 Dec 2026).
+    "northfield-who-to-call": [
+        "winnetka-who-to-call",
+        "northbrook-who-to-call",
+        "illinois-elder-abuse-reporting"],
     # Winnetka who-to-call (ESCG worker play TOWN-PAGES, 22 Dec 2026).
+    # 25 Dec 2026 (ESCG worker, TOWN-PAGES): Northfield, next door, replaces
+    # illinois-elder-abuse-reporting here (the build's RELATED check confirms
+    # that guide keeps its inbound links).
     "winnetka-who-to-call": [
         "wilmette-who-to-call",
         "glenview-who-to-call",
-        "illinois-elder-abuse-reporting"],
+        "northfield-who-to-call"],
     # Caregiver support groups near Evanston (ESCG worker ACQ-1399, 22 Dec 2026):
     # named from the caregiver-program guide (in place of the respite guide, still
     # named by three) and from the dementia-evaluation guide (in place of the
@@ -33793,10 +34056,14 @@ RELATED = {
     # 22 Dec 2026 (ESCG worker): Highland Park, Northbrook's neighbour to the
     # east, replaces the Evanston transportation guide here (the build's
     # RELATED check confirms that guide keeps its inbound links).
+    # 25 Dec 2026 (ESCG worker, TOWN-PAGES): Northfield, which shares
+    # Northfield Township with Northbrook, replaces
+    # illinois-elder-abuse-reporting here (the build's RELATED check confirms
+    # that guide keeps its inbound links).
     "northbrook-who-to-call": [
         "highland-park-who-to-call",
         "lake-forest-who-to-call",
-        "illinois-elder-abuse-reporting"],
+        "northfield-who-to-call"],
     # Talking to a parent, ported 2026-12-13 (ESCG worker ACQ-922): named from
     # the holiday-visit and parent-refuses-to-move guides.
     # 14 Dec 2026 (ESCG worker ACQ-928): the parent-wants-to-leave guide
@@ -35270,6 +35537,11 @@ CARDS = {
         "Respite care in Evanston",
         "Where an Evanston family caregiver can get a break: the local "
         "Caregiver Resource Center, adult day, hospice and VA respite."),
+    "northfield-who-to-call": (
+        "Getting oriented",
+        "Who to call in Northfield when a parent needs help",
+        "North Shore Senior Center, the police Help List and key box, "
+        "Northfield Township, the Senior HelpLine and abuse reporting."),
     "winnetka-who-to-call": (
         "Getting oriented",
         "Who to call in Winnetka when a parent needs help",
@@ -36215,7 +36487,7 @@ SOURCING_BODY = [
         "the Northbrook Public Library, the Niles-Maine District Library and the Housing Authority of Cook County, the City of Chicago for "
         "its own senior services, North Shore Senior Center for its own "
         "programs and contacts, the Village of Winnetka for its own "
-        "services, the Winnetka-Northfield Public Library District for its own "
+        "services, the Village of Northfield for its own services, the Winnetka-Northfield Public Library District for its own "
         "home delivery, the U.S. Office of Personnel Management for its own "
         "federal pay tables, the "
         "HHS Office of Inspector General for its own advisory opinions, Pace Suburban Bus for its own ADA paratransit booking lines and rules, plus the CareScout Cost of Care Survey for "
