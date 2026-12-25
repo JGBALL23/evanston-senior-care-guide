@@ -47216,9 +47216,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdwpDTpPcWorM5krVz",
-   "utc": "2026-12-25T16:27Z",
+   "utc": "2026-12-25T16:30Z",
    "since_utc": "2026-12-25T16:27Z",
-   "stock_ready_start": 41
+   "stock_ready_start": 41,
+   "productive_min": 3,
+   "time_s": {
+    "planning": 186
+   },
+   "mark_utc": "2026-12-25T16:30:06Z"
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
@@ -59758,10 +59763,10 @@
     "evidence": "strategy/calendar/moments; the official page for each date as it reads today; Search Console queries from the same weeks; public questions from that season in earlier years (kind of venue and date only); the calendar scout's findings (SC4).",
     "output": "Per moment at most one task: a page built on drafts (lane build) or a sourced addition to a live page (review pull request), and one post text or handoff prepared for the operator under step 8's rules. Add newly found dated moments to strategy/calendar/moments with their source. A moment with a page and a post ready is a one-line result.",
     "why": "Demand follows the calendar, and work prepared ahead is reused every year.",
-    "next_check_utc": "2026-12-25T12:23Z",
-    "last_checked_utc": "2026-12-18T12:23Z",
+    "next_check_utc": "2027-01-01T16:30Z",
+    "last_checked_utc": "2026-12-25T16:30Z",
     "last_added": 0,
-    "last_result": "Checked strategy/calendar/moments for 18 Dec-1 Feb: holiday visits (live guide; PJ15/PJ21 posts), MA OEP 1 Jan and Endeavor-Aetna (banked posts P-JAN-MAOEP, P-JAN-AETNA), new-year figures (ACQ-043/201/213 done), tax season (ACQ-887 waits for IRS 2026-return editions, 21 Dec), winter weather (P-WINT…"
+    "last_result": "25 Dec: moments to 8 Feb checked on their official pages today. Tax season: irs.gov p502 and p501 still 'For use in preparing 2025 Returns' (ACQ-887 stays dated 5 Jan). Advance directive registry (1 Jan): search found the statute only, no Secretary of State launch notice; ilsos.gov unreachable here…"
    },
    {
     "id": "operator-next",
@@ -59780,6 +59785,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-25T16:30Z seasonal +0: 25 Dec: moments to 8 Feb checked on their official pages today. Tax season: irs.gov p502 and p501 still 'For use in preparing 2025 Returns' (ACQ-887 stays date…",
    "2026-12-25T15:57Z asset-gaps +0: New evidence since the 24 Dec 13:1xZ pass: the Chrome Search Console read of 24 Dec 23:36Z (16-22 Dec, 165 searches, ops/research/gsc-2026-12-24-chrome.md). Ea…",
    "2026-12-25T15:56Z page-ladder +0: Fifth ladder pass on Make's read of 23 Dec (23 Nov-20 Dec, 120 pages) with the 7-day page table of the 24 Dec Chrome read: strategy/ladder/pages rewritten (122…",
    "2026-12-24T17:58Z search-console +0: Payload read 2026-12-23T18:56Z (23 Nov-20 Dec) is the newest on file and was already used today by ACQ-1072, ACQ-1588, ACQ-1603, ACQ-1608. Rechecked the remain…",
@@ -59838,8 +59844,7 @@
    "2026-12-20T14:02Z asset-gaps +0: 20 Dec 14:1xZ: evidence unchanged since the 02:3xZ sweep: newest Search Console read is still 19 Dec (ops/research/gsc-2026-12-19-chrome.md, already swept); 08…",
    "2026-12-20T13:38Z site-health +0: Clean, 20 Dec 13:4xZ: live sitemap 124 URLs all HTTP 200 with a phone agent, the same as main 544adc8's sitemap.xml (only the new #441 page, not yet merged, is…",
    "2026-12-20T13:30Z publish-ready +1: parent-refuses-help-at-home-self-neglect-illinois qualifies (publish-ready after corrections, Corrections verified 20 Dec) and is in no open PR; licensed-assis…",
-   "2026-12-20T13:30Z draft-review +0: drafts 0f1e780 vs main: two guide pages not on main; licensed-assisted-living-near-evanston-idph-list (packet, corrections verified, in #384) and parent-refuse…",
-   "2026-12-20T13:27Z search-presence +0: 20 Dec 13:3xZ, research web-search index, 3 searches: respite care for elderly parent Evanston, memory care evanston il, Northbrook senior services who to call…"
+   "2026-12-20T13:30Z draft-review +0: drafts 0f1e780 vs main: two guide pages not on main; licensed-assisted-living-near-evanston-idph-list (packet, corrections verified, in #384) and parent-refuse…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -86922,7 +86927,8 @@
     {
      "id": "county-senior-exemptions",
      "when": "application period set by the Cook County Assessor each year, usually in spring",
-     "what": "senior and senior-freeze exemptions"
+     "what": "senior and senior-freeze exemptions",
+     "note": "25 Dec 2026 (seasonal sweep, cse_014eaiSdwpDTpPcWorM5krVz): no guide answers what happens to these exemptions when a parent moves into a licensed facility; topic added to DEMAND.md Open on drafts (e31d12d). tax.illinois.gov PIO-74 read; ilga.gov and cookcountyassessoril.gov return 403 here, so the statute and the Assessor's 2027 dates need a reader who can open them."
     },
     {
      "id": "older-americans-month",
