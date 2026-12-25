@@ -65,3 +65,10 @@ Key: A9 = 210 ILCS 9 (Assisted Living and Shared Housing Act), https://ftp.ilga.
 - The rules' resident-rights list (R 295.6000) lags the Act (A9 95, P.A. 104-191): it has no item 16. Rows cite the Act where they differ.
 - Citation route: ftp.ilga.gov is ILGA's public file repository, read with the Sectigo intermediate (ilga-reading-route-2026-12-01.md). That note says an ilga.gov citation needs the supervising session's browser check before merging.
 - No senior living community is named or ranked here, and no private person is named.
+
+## Worked on 25 Dec 2026 (cse_014eaiScrJYie3ruGcqUqrth)
+
+- Row 8: it was a correction to a live page, not a new page. PR #496 changes parent-wants-to-leave-assisted-living-illinois to 295.2010(a). A reader verified it.
+- Row 1: built on drafts as illinois-nursing-home-discharge-hearing-timeline (9c8a550, corrected 79bbb6f, reader verified). It rests on IDPH's notice form (6/26) because drafts does not allow ilga.gov, so 3-413's 34th-day rule is not on the page yet.
+- Row 4: the row-1 page now carries the form's state-version line on paying the bill and staying. That covers part of row 4.
+- Row 21: not buildable as asked. FACT: IDPH publishes no distressed facilities list. The Illinois Auditor General's compliance examination of IDPH for the two years to 30 June 2025 (finding 2025-015, auditor.illinois.gov) says IDPH did not adopt criteria or publish the quarterly list, a finding repeated since the period ended 30 June 2015. IDPH's site has only 2015 to 2018 advisory board minutes on draft rules (Section 300.185). Its "Quarterly Reports of Nursing Home Violators" is a different list. A page could say that no list exists, citing the Auditor General, and explain the violator reports and CMS's Special Focus Facility list instead. That is a different question, and it is left to the ranking.
