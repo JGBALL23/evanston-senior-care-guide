@@ -641,6 +641,21 @@
    "executor": "worker (research and preparation only)",
    "status": "ready",
    "found_utc": "2026-12-25T07:59Z"
+  },
+  {
+   "id": "ACQ-1712",
+   "task": "TEN PASSAGES ON FOUR LIVE GUIDES ARE NOT FOUND IN THEIR SOURCES AS FETCHED TODAY: RE-READ EACH AT ITS SOURCE. The supervising session's own check of 25 Dec (quotations, telephone numbers and dollar figures against a fresh fetch of every cited source, ILGA read through the certificate bundle) matches everything on these pages except: (1) illinois-benefit-access-program: 'instead of the fee otherwise provided'; '65 years of age or older before January 1 of the current year' (both cited to an ilga.gov Documents address that the check cannot reach: read the section with ops/tools/ilga.sh and, if the cited address no longer serves, cite the one that does); 'may take up to 8 weeks, depending on documentation'; the figure '$0'. (2) senior-transportation-evanston: 'ADA certified riders can continue to ride free on CTA, Metra, and Pace fixed routes'; 'After you meet the Part B deductible, you pay 20% of the Medicare-approved amount'. (3) parent-on-dialysis-assisted-living-or-nursing-home-illinois: 'no longer improving'. (4) parent-hoarding-unsafe-home-illinois: 'Hoarding can fall under the self-neglect category only when the hoarding behavior ...' (twice) and 'problems such as homelessness, alcoholism, substance abuse or hoarding do not in and of them...'. A miss can be the checker's (a PDF, a page built by script) or the source's (the office changed its words). DO: open each source and find the passage. Where it stands word for word, write that in ops/reviews/live/<slug>.md with the day. Where the source now says it differently or no longer says it, correct the page in a review pull request with an independent reader, quoting today's words. Nothing else on these pages changes.",
+   "workstream": "improve",
+   "lane": "improve",
+   "source": "supervisor",
+   "key": "reverify-unmatched-quotations-20261225",
+   "priority": 1,
+   "evidence": "tools qcheck of the supervising session on main 1454eb4, 25 Dec 09:49Z: benefit access 4 not matched (8 of 9 sources read), transportation 2 (10 of 10), dialysis 1 (7 of 8), hoarding 3 (5 of 5); the Supportive Living and complaint guides 0 not matched once ILGA was readable. All ten stood on main before package 495.",
+   "expected_tour_acquisition_value": "A quoted office that has changed its words is the kind of error that costs the guide the trust of the offices that answer it and of the family that acts on it.",
+   "executor": "worker (pull requests under the routine)",
+   "done_when": "Each of the ten is recorded as standing word for word at its source on a named day, or is corrected in a reader-verified pull request.",
+   "status": "ready",
+   "found_utc": "2026-12-25T09:50Z"
   }
  ],
  "completed": [
