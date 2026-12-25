@@ -267,7 +267,7 @@ const OWN_SERVICE_SOURCES = {
   // this entry and the paragraph "Free and low-cost help with the application in
   // Cook County" to leave it out.
   "illinois-medicaid-long-term-care": ["legalaidchicago.org/get-help/",
-    "isba.org/public/illinoislawyerfinder"],
+    "isba.org/public/illinoislawyerfinder", "isba.org/public/phonereferral"],
   // Hospitals near Evanston (Endeavor Health and Saint Francis Hospital,
   // Evanston): each hospital's own offices, numbers, addresses and its own
   // patient rights page, never a medical, quality or statistical statement.

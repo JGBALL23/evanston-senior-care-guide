@@ -942,6 +942,10 @@ SRC = {
                      'https://legalaidchicago.org/get-help/'),
     "isba_finder": ('Illinois State Bar Association — Illinois Lawyer Finder',
                     'https://www.isba.org/public/illinoislawyerfinder'),
+    "isba_phone": ('Illinois State Bar Association — Illinois Lawyer Finder Phone Referral Service',
+                   'https://www.isba.org/public/phonereferral'),
+    "isba_search": ('Illinois State Bar Association — Illinois Lawyer Finder search (practice areas)',
+                    'https://www.isba.org/public/illinoislawyerfinder/search'),
     "hfs_renewing": ('Illinois HFS — Renewing My Medicaid',
                      'https://hfs.illinois.gov/healthchoice/renewingmymedicaid.html'),
     "il_89iac_120_381": ('89 Ill. Adm. Code 120.381 — Exempt Resources (HFS rule)',
@@ -3533,7 +3537,7 @@ GUIDES = [
                         "il_89iac_120_381", "il_89iac_120_385", "il_89iac_120_382",
                         "il_89iac_120_384",
                         "hfs_renewing", "lac_get_help", "lac_how_we_help", "lac_eligible",
-                        "isba_finder"),
+                        "isba_finder", "isba_phone", "isba_search"),
         "body": [
             ("What Illinois Medicaid actually pays for", [
                 "<p>Medicaid is not one single long-term-care benefit. The Illinois "
@@ -3607,15 +3611,27 @@ GUIDES = [
                 "page says &ldquo;Persons with limited assets and income at or below "
                 "150 percent of the federal poverty level are financially eligible for "
                 "services&rdquo;, and that it has higher income limits for some groups, "
-                "seniors among them, without giving those limits. To ask for help, it "
+                "seniors among them, without giving those limits. Because it is funded "
+                "by the Legal Services Corporation, the same page says &ldquo;our "
+                "clients must also fit one of the following categories&rdquo;, among "
+                "them a U.S. citizen or a lawful permanent resident. Its list of what it "
+                "helps with also includes &ldquo;Rights of long term care residents in "
+                "suburban Cook and Lake County&rdquo;. To ask for help, it "
                 "says to apply online or call 312-341-1070, and that &ldquo;All Legal "
                 "Aid Chicago services are free.&rdquo; It does not take requests for "
-                "help by email. A family ready to pay a lawyer can use the Illinois "
-                "State Bar Association&rsquo;s Illinois Lawyer Finder, which says: "
-                "&ldquo;Call and receive a 30-minute consultation with a lawyer in "
-                "your area for no more than $25.&rdquo; Its page does not list fields "
-                "of law, so ask for a lawyer who handles Medicaid applications for "
-                "nursing home care. This guide does not rank or recommend any lawyer "
+                "help by email. A family ready to pay a lawyer can call the Illinois "
+                "State Bar Association&rsquo;s Illinois Lawyer Finder referral line, "
+                "which says: &ldquo;Call and receive a 30-minute consultation with a "
+                "lawyer in your area for no more than $25.&rdquo; Its phone referral "
+                "page gives the number, 217-525-5297, Monday to Friday between 9:00 and "
+                "3:00, and says: &ldquo;Be sure you tell the lawyer you were referred by "
+                "the Lawyer Referral Service so you will receive the special rate for the "
+                "first half-hour.&rdquo; After that, it says, &ldquo;be sure to discuss "
+                "the fee for further services&rdquo;, and neither you nor the lawyer is "
+                "obliged to go on. Its online search lists practice areas, among them "
+                "&ldquo;Government Benefits/Medicaid &amp; Medicare&rdquo; and &ldquo;Elder "
+                "Law&rdquo;; on the phone, ask for a lawyer who handles Medicaid "
+                "applications for nursing home care. This guide does not rank or recommend any lawyer "
                 "or office.</p>",
                 "<p>Do not wait to apply. HFS says retroactive coverage lets medical "
                 "care be paid for up to a certain amount of time before the application "
