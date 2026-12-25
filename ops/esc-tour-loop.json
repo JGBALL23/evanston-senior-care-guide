@@ -619,23 +619,10 @@
    "expected_tour_acquisition_value": "The sheet is what an organisation hands to a family: a row a reader cannot follow costs the trust the sheet exists to earn.",
    "executor": "worker (pull requests under the routine)",
    "done_when": "A reader-verified pull request with the plainer row, the sheet still one page, tests green.",
-   "status": "ready",
-   "found_utc": "2026-12-25T00:40Z"
-  },
-  {
-   "id": "ACQ-1669",
-   "task": "Verify the who-to-call sheet's caregiver row (commit 3b536ac on claude/who-to-call-caregiver-row-20261225; page evanston-who-to-call).",
-   "workstream": "build",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:evanston-who-to-call:3b536ac",
-   "priority": 1,
-   "evidence": "commit 3b536ac on claude/who-to-call-caregiver-row-20261225 (ACQ-1667)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent)",
-   "done_when": "the changed row re-read against nssc.org and the Department's list; packet line added at ops/reviews/live/evanston-who-to-call.md",
-   "status": "ready",
-   "found_utc": "2026-12-25T00:50Z"
+   "status": "blocked",
+   "found_utc": "2026-12-25T00:40Z",
+   "blocked_by": "the sheet's own rules collide: test_who_to_call_pdf.py requires every number on the guide page to be on the sheet, and the sheet must stay one page; the plain row (each number with the area the State gives it for, plus the center's warning) needs about 230 characters, and three attempts above about 180 characters pushed the sheet to two pages or split a number across lines",
+   "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   }
  ],
  "completed": [
@@ -43541,6 +43528,34 @@
    },
    "done_utc": "2026-12-25T00:47Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1669",
+   "task": "Verify the who-to-call sheet's caregiver row (commit 3b536ac on claude/who-to-call-caregiver-row-20261225; page evanston-who-to-call).",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:evanston-who-to-call:3b536ac",
+   "priority": 1,
+   "evidence": "commit 3b536ac on claude/who-to-call-caregiver-row-20261225 (ACQ-1667)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "the changed row re-read against nssc.org and the Department's list; packet line added at ops/reviews/live/evanston-who-to-call.md",
+   "status": "done",
+   "found_utc": "2026-12-25T00:50Z",
+   "result": "Reader agent checked 3b536ac (who-to-call sheet, caregiver row): reopened. One scope defect: the row printed the State's three numbers without the areas the State gives each for (Northfield 847-784-6000 is for Maine, New Trier & Northfield Townships, not Evanston) and dropped the center's 15 Dec warning about the Niles listing. Everything else holds (numbers on their sources today, 25 Dec date, links). Not corrected in this session: see ACQ-1667.",
+   "verdicts": [
+    "Reopened"
+   ],
+   "sources": [
+    "ops/reviews/live/evanston-who-to-call.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/evanston-who-to-call.md"
+   },
+   "done_utc": "2026-12-25T00:54Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -43551,7 +43566,7 @@
   "picked": "ACQ-1653 done (PR #496); ACQ-1654, 1655, 1656, 1657, 1658 done (reader checks); ACQ-1650 done (PR #497); ACQ-1633 done; ACQ-1649 ready (row 1 built on drafts); ACQ-1652 waiting_on_data",
   "why": "Worked: live correction PR #496 (295.2010 notice), titles PR #497 (7 pages), discharge-hearing guide on drafts, all reader-verified; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1668 done 2026-12-25T00:47Z: Reader agent checked commit 54aa5b3 (HFS-appeal discharge clock on illinois-medicaid-redetermination-renewal): quotecheck 20/20, 8 pages read; 3-406 and 3-402 …",
+ "last_verified_action": "ACQ-1669 done 2026-12-25T00:54Z: Reader agent checked 3b536ac (who-to-call sheet, caregiver row): reopened. One scope defect: the row printed the State's three numbers without the areas the St…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -44639,10 +44654,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScb9jN1NTRKnTTZEb8",
-   "utc": "2026-12-25T00:51Z",
+   "utc": "2026-12-25T00:54Z",
    "since_utc": "2026-12-25T00:28Z",
    "stock_ready_start": 41,
-   "productive_min": 7,
+   "productive_min": 10,
    "deliverables": [
     "verdict:PR #496",
     "verification:ops/reviews/live/illinois-nursing-home-resident-rights.md",
@@ -44650,16 +44665,13 @@
     "verification:PR #499",
     "none:ACQ-1662",
     "verification:PR #500",
-    "verification:PR #501"
+    "verification:PR #501",
+    "verification:ops/reviews/live/evanston-who-to-call.md"
    ],
    "time_s": {
-    "tasks": 1195
+    "tasks": 1575
    },
-   "mark_utc": "2026-12-25T00:47:55Z",
-   "current": {
-    "what": "ACQ-1669",
-    "since_utc": "2026-12-25T00:51Z"
-   }
+   "mark_utc": "2026-12-25T00:54:15Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
