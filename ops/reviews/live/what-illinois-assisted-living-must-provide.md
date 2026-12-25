@@ -148,3 +148,6 @@ Recommended additions (Improve; not a bar to publish-ready):
 Quotations checked: 37 (5 in the changed sentences, plus 1 short term). Claims scope-checked: 10. Scope defects: 1. Corrections required: 2.
 Reader: independent reader, cse_014eaiScDH5y768xSb8jMbkq
 Reopened: the disaster-definition sentence drops 295.2040(a)'s limit "that poses a threat to the safety and welfare of residents, personnel, and others present in the establishment" (scope defect), and the fine print still dates every figure to 13 December 2026 though the new 295.2040 figures were read on 25 December 2026.
+
+Reader: agent in cse_014eaiScDH5y768xSb8jMbkq
+Corrections applied: claude/al-disaster-plan-20261225 a98c31b, 2026-12-25, cse_014eaiScDH5y768xSb8jMbkq

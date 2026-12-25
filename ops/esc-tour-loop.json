@@ -563,49 +563,34 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1744",
-   "task": "Verify the addition to what-illinois-assisted-living-must-provide (commit 2d585df)",
+   "id": "ACQ-1751",
+   "task": "Verify the corrections to what-illinois-assisted-living-must-provide (commit a98c31b)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:what-illinois-assisted-living-must-provide:2d585df",
+   "key": "verify-live:what-illinois-assisted-living-must-provide:a98c31b",
    "priority": 1,
-   "evidence": "commit 2d585df on claude/al-disaster-plan-20261225",
+   "evidence": "commit a98c31b on claude/al-disaster-plan-20261225",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-25T13:30Z"
+   "found_utc": "2026-12-25T13:35Z"
   },
   {
-   "id": "ACQ-1746",
-   "task": "Verify the corrections to illinois-nursing-home-resident-rights (PR #529, commit 7988f91)",
+   "id": "ACQ-1752",
+   "task": "Verify the corrections to illinois-nursing-home-resident-rights (commit c0e5775)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:illinois-nursing-home-resident-rights:7988f91",
+   "key": "verify-live:illinois-nursing-home-resident-rights:c0e5775",
    "priority": 1,
-   "evidence": "commit 7988f91",
+   "evidence": "commit c0e5775 on claude/psychotropic-consent-20261225",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-25T13:31Z"
-  },
-  {
-   "id": "ACQ-1748",
-   "task": "Verify the corrections to illinois-care-facility-complaint (PR #530, commit 5f52e0d)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-care-facility-complaint:5f52e0d",
-   "priority": 1,
-   "evidence": "commit 5f52e0d",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-25T13:32Z"
+   "found_utc": "2026-12-25T13:35Z"
   }
  ],
  "completed": [
@@ -45566,6 +45551,122 @@
    },
    "done_utc": "2026-12-25T13:32Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1744",
+   "task": "Verify the addition to what-illinois-assisted-living-must-provide (commit 2d585df)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:what-illinois-assisted-living-must-provide:2d585df",
+   "priority": 1,
+   "evidence": "commit 2d585df on claude/al-disaster-plan-20261225",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T13:30Z",
+   "result": "Independent reader (agent in this session) checked 2d585df (PR #531): 37/37 quotations found; 10 claims scope-checked; 1 scope defect (power loss counts as a disaster only when it poses a threat to residents and others); the footnote dates every figure to 13 Dec though 295.2040 was read 25 Dec. Additions: plan revised for residents with unusual needs; disaster reports to IDPH. Reopened.",
+   "verdicts": [
+    "Reopened"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/what-illinois-assisted-living-must-provide.md"
+   },
+   "done_utc": "2026-12-25T13:34Z"
+  },
+  {
+   "id": "ACQ-1746",
+   "task": "Verify the corrections to illinois-nursing-home-resident-rights (PR #529, commit 7988f91)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-resident-rights:7988f91",
+   "priority": 1,
+   "evidence": "commit 7988f91",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T13:31Z",
+   "result": "Independent reader (agent in this session) checked 7988f91 (PR #529): the consent-end correction and the written-consent addition hold; reopened: the (b-10) sentence must also cover a refusal by the surrogate decision maker, and must include the duty to inform of the right to appeal to the Department and to describe the non-drug options tried.",
+   "verdicts": [
+    "Reopened"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "7988f91"
+   },
+   "done_utc": "2026-12-25T13:34Z"
+  },
+  {
+   "id": "ACQ-1749",
+   "task": "Correct the disaster plan section on PR #531 (2 corrections, 2 additions)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "correct-live:what-illinois-assisted-living-must-provide:2d585df",
+   "priority": 1,
+   "evidence": "reader check in ops/reviews/live",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit; one verify",
+   "status": "done",
+   "found_utc": "2026-12-25T13:34Z",
+   "result": "Applied in a98c31b (PR #531): disaster definition with its threat limit; plan addresses residents' physical and cognitive needs and is revised when a resident with unusual needs is admitted; drill evaluations kept a year; preliminary report to IDPH after a disaster needing hospital, police, fire or coroner; figures_except dates the 295.2040 read 25 Dec.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "a98c31b"
+   },
+   "done_utc": "2026-12-25T13:35Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-1750",
+   "task": "Second correction of the psychotropic consent paragraph on PR #529 (b-10)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "correct-live:illinois-nursing-home-resident-rights:7988f91",
+   "priority": 1,
+   "evidence": "reader check in ops/reviews/live",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit; one verify",
+   "status": "done",
+   "found_utc": "2026-12-25T13:34Z",
+   "result": "Applied in c0e5775 (PR #529): (b-10) now covers a refusal by the parent or the surrogate, the documentation of non-drug options tried, and the duty to tell of the right to appeal to the Department.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "c0e5775"
+   },
+   "done_utc": "2026-12-25T13:35Z",
+   "minutes": 0
+  },
+  {
+   "id": "ACQ-1748",
+   "task": "Verify the corrections to illinois-care-facility-complaint (PR #530, commit 5f52e0d)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-care-facility-complaint:5f52e0d",
+   "priority": 1,
+   "evidence": "commit 5f52e0d",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T13:32Z",
+   "result": "Independent reader (agent in this session) checked 5f52e0d (PR #530): all changed sentences hold against 295.1090 and 210 ILCS 45/3-702 read today; 15/15 quotations found. Corrections verified. Recommended additions left for a later session: name nursing homes in the section heading; a copy of findings to another person (3-702(e)); longer limits in a public health emergency (3-702(d)).",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "5f52e0d"
+   },
+   "done_utc": "2026-12-25T13:35Z"
   }
  ],
  "blocked": [],
@@ -45576,7 +45677,7 @@
   "picked": "ACQ-1711 done; ACQ-1712 done; ACQ-1713 done; ACQ-1714 done (reopened, corrected); ACQ-1715 done; ACQ-1716 done (reopened, corrected); ACQ-1717 done (corrected); ACQ-1718 done; ACQ-1719 done; ACQ-1649 done; ACQ-1660 done; ACQ-1659 ready (progress noted)",
   "why": "Worked: #495 confirmed live; ten flagged quotations stand at their sources; 3 Illinois rule answers as reader-verified PRs #519-#521; stopped: context-full; resume: package cut 14:00Z"
  },
- "last_verified_action": "ACQ-1747 done 2026-12-25T13:32Z: Applied in 5f52e0d (PR #530): the complaint timetable and findings sentences now say they are the assisted living rule, other complaints may be investigated by…",
+ "last_verified_action": "ACQ-1748 done 2026-12-25T13:35Z: Independent reader (agent in this session) checked 5f52e0d (PR #530): all changed sentences hold against 295.1090 and 210 ILCS 45/3-702 read today; 15/15 quota…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -46664,15 +46765,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScDH5y768xSb8jMbkq",
-   "utc": "2026-12-25T13:32Z",
+   "utc": "2026-12-25T13:35Z",
    "since_utc": "2026-12-25T12:36Z",
    "stock_ready_start": 41,
    "time_s": {
-    "tasks": 3250,
+    "tasks": 3422,
     "planning": 95,
     "lab: nothing found": 36
    },
-   "mark_utc": "2026-12-25T13:32:21Z",
+   "mark_utc": "2026-12-25T13:35:13Z",
    "deliverables": [
     "review_packet:ops/reviews/does-medicare-pay-for-senior-care-pr522.md",
     "review_packet:ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md",
@@ -46701,12 +46802,17 @@
     "verification:ops/reviews/live/illinois-nursing-home-resident-rights.md",
     "correction:7988f91",
     "verification:ops/reviews/live/illinois-care-facility-complaint.md",
-    "correction:5f52e0d"
+    "correction:5f52e0d",
+    "verification:ops/reviews/live/what-illinois-assisted-living-must-provide.md",
+    "verification:7988f91",
+    "correction:a98c31b",
+    "correction:c0e5775",
+    "verification:5f52e0d"
    ],
-   "productive_min": 11,
+   "productive_min": 12,
    "current": {
-    "what": "ACQ-1748",
-    "since_utc": "2026-12-25T13:32Z"
+    "what": "ACQ-1751",
+    "since_utc": "2026-12-25T13:35Z"
    }
   },
   "monitor": {
