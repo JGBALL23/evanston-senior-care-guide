@@ -1816,6 +1816,12 @@ SRC = {
     # 104-509 (eff. 1-1-27), which adds the State Long Term Care Ombudsman to
     # those who get the notice. The ombudsman manual's Chapter 1200 (07/2021)
     # describes what ombudsmen do when a facility closes.
+    "ilcs_nh_3_112": ('Nursing Home Care Act, 210 ILCS 45/3-112 \u2014 transfer of ownership and the transition plan',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K3-112.htm'),
+    "ilcs_nh_2_104_1": ('Nursing Home Care Act, 210 ILCS 45/2-104.1 \u2014 resident evaluations after a transfer that follows a suspension or revocation',
+                        'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K2-104.1.htm'),
+    "ilcs_al_145": ('Assisted Living and Shared Housing Act, 210 ILCS 9/145 \u2014 conversion of facilities',
+                    'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K145.htm'),
     "ilcs_nh_3_423": ('Nursing Home Care Act, 210 ILCS 45/3-423 \u2014 notice before a facility closes',
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K3-423.htm'),
     "ilcs_al_100_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/100 \u2014 notice of closure (current text and text from 1 January 2027, ILGA file repository)',
@@ -19429,8 +19435,9 @@ GUIDES = [
                    "what level of care your parent needs in the next place, and "
                    "that is worth knowing before you start visiting."),
         "reviewed": "2026-12-11",
-        "figures_except": ("the transfer-of-ownership rule for assisted living, read "
-                           "from 77 Ill. Adm. Code 295.1010 on 24 December 2026"),
+        "figures_except": ("the rules on a sale or conversion, read from 77 Ill. Adm. "
+                           "Code 295.1010 and 210 ILCS 45/3-112, 45/2-104.1 and 9/145 on "
+                           "24 December 2026"),
         "title": "Parent's Nursing Home or Assisted Living Is Closing in Illinois",
         "h1": "Your parent&rsquo;s nursing home or assisted living is closing: what Illinois requires and what to do first",
         "desc": ("When an Illinois nursing home or assisted living chooses to "
@@ -19452,7 +19459,7 @@ GUIDES = [
                    "<strong>1-800-252-8966</strong>."),
         "sources": srcs("ilcs_nh_3_423", "ilcs_al_100_cur", "pa_104_0509", "ilcs_al_95_cur",
                         "idoa_ltcop_closures", "idoa_ombudsman", "idoa_ombudsman_regions",
-                        "evanston_ombudsman", "iac_al_1010"),
+                        "evanston_ombudsman", "iac_al_1010", "ilcs_nh_3_112", "ilcs_nh_2_104_1", "ilcs_al_145"),
         "body": [
             ("How much notice the home must give", [
                 "<p>Illinois sets the notice in two different laws, one for "
@@ -19572,6 +19579,37 @@ GUIDES = [
                 "will hold the license, whether the contract, the monthly rate and "
                 "the services stay the same, and when the change takes effect. If "
                 "the answers worry you, call the ombudsman, as below.</p>",
+            ]),
+            ("If a nursing home is being sold, or turned into assisted living", [
+                "<p>For a nursing home licensed under the Nursing Home Care Act, "
+                "Section 3-112 sets the same 30-day notices to the Illinois "
+                "Department of Public Health: the new owner &ldquo;must obtain a new "
+                "probationary license&rdquo;, and the seller &ldquo;shall remain "
+                "responsible for the operation of the facility until such time as a "
+                "license is issued to the transferee.&rdquo; The new owner must also "
+                "give the Department a transition plan, signed by both sides, with "
+                "&ldquo;a detailed explanation of how resident care and appropriate "
+                "staffing levels shall be maintained until the license has been "
+                "obtained and the transfer of the facility operations "
+                "occurs.&rdquo;</p>",
+                "<p>When the sale follows the state&rsquo;s final order suspending "
+                "or revoking the license, Section 2-104.1 adds that the new owner, "
+                "&ldquo;if the Department so determines, shall thoroughly evaluate "
+                "the condition and needs of each resident as if each resident were "
+                "being newly admitted to the facility.&rdquo; That evaluation "
+                "includes a review of the medical record and a physical examination "
+                "&ldquo;within 30 days after the transfer of ownership.&rdquo; The "
+                "Section applies only when the Department so decides, so ask the "
+                "new owner whether it has.</p>",
+                "<p>A nursing home may also convert to an assisted living license. "
+                "Section 145 of the Assisted Living and Shared Housing Act says a "
+                "facility that converts, &ldquo;in whole or in part, shall follow "
+                "the requirements in the Nursing Home Care Act&rdquo; and its rules "
+                "&ldquo;regarding voluntary closure and notice to residents.&rdquo; "
+                "For a nursing home, that is the 60 days&rsquo; notice of Section "
+                "3-423 described above. Section 145 does not say whether a resident "
+                "may stay on once the building is licensed as assisted living; ask "
+                "the home in writing, and call the ombudsman.</p>",
             ]),
             ("Call the ombudsman on the first day", [
                 "<p>The long-term care ombudsman is free and works for residents, "
