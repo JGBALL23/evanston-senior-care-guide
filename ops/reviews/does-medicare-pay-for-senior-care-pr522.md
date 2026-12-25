@@ -86,3 +86,5 @@ Quotations checked: 22. Claims scope-checked: 47. Scope defects: 2. Corrections 
 Verdict: publish-ready after corrections
 
 Reader: agent in cse_014eaiScDH5y768xSb8jMbkq
+
+Corrections applied: claude/medicare-split-20261225 78ea592, 2026-12-25, cse_014eaiScDH5y768xSb8jMbkq (every correction and every recommended addition)

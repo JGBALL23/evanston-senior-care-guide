@@ -595,34 +595,34 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1721",
-   "task": "Review does-medicare-pay-for-nursing-home-care under the review rules (PR #522, branch claude/medicare-split-20261225, commit 3fe4ec4)",
+   "id": "ACQ-1724",
+   "task": "Verify the corrections to does-medicare-pay-for-senior-care and does-medicare-pay-for-nursing-home-care (PR #522, commit 78ea592)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:does-medicare-pay-for-nursing-home-care:3fe4ec4",
+   "key": "verify:medicare-split:78ea592",
    "priority": 1,
-   "evidence": "PR #522 commit 3fe4ec4 (ACQ-1659 split)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-25T12:45Z"
-  },
-  {
-   "id": "ACQ-1722",
-   "task": "Verify the addition to illinois-medicaid-long-term-care (PR #523, commit 1a781fd on claude/medicaid-ltc-help-cook-20261225)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-medicaid-long-term-care:1a781fd",
-   "priority": 1,
-   "evidence": "PR #523 commit 1a781fd (ACQ-1630 page 2)",
+   "evidence": "commit 78ea592 on claude/medicare-split-20261225",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-25T12:51Z"
+   "found_utc": "2026-12-25T12:54Z"
+  },
+  {
+   "id": "ACQ-1726",
+   "task": "Verify the corrections to illinois-medicaid-long-term-care (PR #523, commit 4534dca)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-long-term-care:4534dca",
+   "priority": 1,
+   "evidence": "commit 4534dca on claude/medicaid-ltc-help-cook-20261225",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-25T12:56Z"
   }
  ],
  "completed": [
@@ -44936,6 +44936,105 @@
     "ref": "ops/reviews/does-medicare-pay-for-senior-care-pr522.md"
    },
    "done_utc": "2026-12-25T12:51Z"
+  },
+  {
+   "id": "ACQ-1721",
+   "task": "Review does-medicare-pay-for-nursing-home-care under the review rules (PR #522, branch claude/medicare-split-20261225, commit 3fe4ec4)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:does-medicare-pay-for-nursing-home-care:3fe4ec4",
+   "priority": 1,
+   "evidence": "PR #522 commit 3fe4ec4 (ACQ-1659 split)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-25T12:45Z",
+   "result": "Independent reader (agent in this session) reviewed does-medicare-pay-for-nursing-home-care at 3fe4ec4 (PR #522). Quotations 16/16 found, 12 cited pages read; claims scope-checked 35; scope defects 7; corrections required 10 (among them: Medicare.gov lists seven SNF conditions, not six; 'a written notice gives you weeks instead of days' contradicts the 2-day notice and the noon-the-day-before appeal deadline; cost lines not scoped to Original Medicare). This text moved word for word from the live page, so these defects are live on main today. Verdict: publish-ready after corrections; seven recommended additions.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "sources": [
+    "ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md"
+   },
+   "lesson": "Text that moves word for word between pages gets a fresh review: the old live page had ten defects that its earlier audits had not caught.",
+   "done_utc": "2026-12-25T12:52Z"
+  },
+  {
+   "id": "ACQ-1723",
+   "task": "Correct does-medicare-pay-for-senior-care and does-medicare-pay-for-nursing-home-care on PR #522: every correction and recommended addition of both packets in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:medicare-split:3fe4ec4",
+   "priority": 1,
+   "evidence": "ops/reviews/does-medicare-pay-for-senior-care-pr522.md (2 corrections, 5 additions); ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md (10 corrections, 7 additions)",
+   "expected_tour_acquisition_value": "the live Medicare text carries wrong advice (six conditions for seven; 'weeks instead of days' against a 2-day notice); fixing it before the split ships",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one correction commit on claude/medicare-split-20261225 with all checks passing; verify task added",
+   "status": "done",
+   "found_utc": "2026-12-25T12:52Z",
+   "result": "Applied in one commit (78ea592 on claude/medicare-split-20261225, PR #522) every correction and recommended addition of both reader packets: nursing home page C1-C10 (custodial scope; seven SNF conditions, not six; the condition rule; Original Medicare scope of costs and arithmetic; deductible per benefit period; MA notes on status appeal and Jimmo; the 2-day notice and noon-the-day-before deadline replacing 'weeks instead of days'; diagram read date) and A1-A7; assisted living page C1-C2 and A1-A5. New source mnhcare (Medicare.gov nursing home care). Checks: 838/838, 11672/11672; quotecheck 27/27 and 20/20.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "78ea592"
+   },
+   "done_utc": "2026-12-25T12:54Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-1722",
+   "task": "Verify the addition to illinois-medicaid-long-term-care (PR #523, commit 1a781fd on claude/medicaid-ltc-help-cook-20261225)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-long-term-care:1a781fd",
+   "priority": 1,
+   "evidence": "PR #523 commit 1a781fd (ACQ-1630 page 2)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T12:51Z",
+   "result": "Independent reader (agent in this session) checked the paragraph of 1a781fd (PR #523): 5/5 new quotations found; claims scope-checked 12; scope defects 2 (Legal Aid Chicago's eligibility stated without its LSC citizenship/immigration categories; the ISBA $25 rate shown for the whole Lawyer Finder instead of the phone referral's first half-hour); 1 wrong statement ('does not list fields of law': its search lists Government Benefits/Medicaid & Medicare and Elder Law). Verdict: publish-ready after corrections; two recommended additions. Corrections follow in one commit and one verify.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "sources": [
+    "ops/reviews/live/illinois-medicaid-long-term-care.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-medicaid-long-term-care.md"
+   },
+   "done_utc": "2026-12-25T12:55Z"
+  },
+  {
+   "id": "ACQ-1725",
+   "task": "Correct the Cook County help paragraph of illinois-medicaid-long-term-care on PR #523 per the reader's check (3 corrections, 2 additions)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "correct-live:illinois-medicaid-long-term-care:1a781fd",
+   "priority": 1,
+   "evidence": "ops/reviews/live/illinois-medicaid-long-term-care.md, Review 2026-12-25 (1a781fd)",
+   "expected_tour_acquisition_value": "a family is sent to the right free or paid help with the right expectations",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one correction commit on claude/medicaid-ltc-help-cook-20261225 with checks passing; verify task added",
+   "status": "done",
+   "found_utc": "2026-12-25T12:55Z",
+   "result": "Applied in one commit (4534dca, PR #523) the reader's 3 corrections (Legal Aid Chicago's LSC categories; the ISBA $25 rate scoped to the phone referral line's first half-hour with 217-525-5297; the Lawyer Finder's practice areas) and 2 additions (long-term care residents' rights; fee after the half-hour). New sources isba_phone, isba_search; check-guides.js entry extended to isba.org/public/phonereferral. Checks 838/838, 11596/11596; all new quotations found.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "4534dca"
+   },
+   "done_utc": "2026-12-25T12:56Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -44946,7 +45045,7 @@
   "picked": "ACQ-1711 done; ACQ-1712 done; ACQ-1713 done; ACQ-1714 done (reopened, corrected); ACQ-1715 done; ACQ-1716 done (reopened, corrected); ACQ-1717 done (corrected); ACQ-1718 done; ACQ-1719 done; ACQ-1649 done; ACQ-1660 done; ACQ-1659 ready (progress noted)",
   "why": "Worked: #495 confirmed live; ten flagged quotations stand at their sources; 3 Illinois rule answers as reader-verified PRs #519-#521; stopped: context-full; resume: package cut 14:00Z"
  },
- "last_verified_action": "ACQ-1720 done 2026-12-25T12:51Z: Independent reader (agent in this session) reviewed does-medicare-pay-for-senior-care at 3fe4ec4 (PR #522). Quotations 22/22 found, 19 cited pages read; claims…",
+ "last_verified_action": "ACQ-1725 done 2026-12-25T12:56Z: Applied in one commit (4534dca, PR #523) the reader's 3 corrections (Legal Aid Chicago's LSC categories; the ISBA $25 rate scoped to the phone referral line's …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -46034,21 +46133,26 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScDH5y768xSb8jMbkq",
-   "utc": "2026-12-25T12:52Z",
+   "utc": "2026-12-25T12:56Z",
    "since_utc": "2026-12-25T12:36Z",
    "stock_ready_start": 41,
-   "current": {
-    "what": "plan:build",
-    "since_utc": "2026-12-25T12:52Z"
-   },
    "time_s": {
-    "tasks": 941,
+    "tasks": 1171,
     "planning": 38
    },
-   "mark_utc": "2026-12-25T12:52:19Z",
+   "mark_utc": "2026-12-25T12:56:09Z",
    "deliverables": [
-    "review_packet:ops/reviews/does-medicare-pay-for-senior-care-pr522.md"
-   ]
+    "review_packet:ops/reviews/does-medicare-pay-for-senior-care-pr522.md",
+    "review_packet:ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md",
+    "correction:78ea592",
+    "verification:ops/reviews/live/illinois-medicaid-long-term-care.md",
+    "correction:4534dca"
+   ],
+   "productive_min": 3,
+   "current": {
+    "what": "ACQ-1726",
+    "since_utc": "2026-12-25T12:56Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
@@ -57703,9 +57807,10 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      307,
-     496
+     496,
+     523
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T19:44Z",
     "last_plan_result": "24 Dec 19:5xZ: live sitemap 147 URLs all 200; 166 internal links/assets all 200 (sourcing/ outside the sitemap by design, as found 23 Dec); main dff9dff (package #480 merged 15:17Z): test.js 838/838, check-guides.js 11436/0, check-mobile-nav pass. No defect on a page visitors reach: clean crawl is …",

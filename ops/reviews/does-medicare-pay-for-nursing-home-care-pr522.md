@@ -102,3 +102,7 @@ A7. MA member who misses the SNF fast-appeal deadline. Fast appeals: "If you mis
 
 Quotations checked: 16. Claims scope-checked: 35. Scope defects: 7. Corrections required: 10.
 Verdict: publish-ready after corrections. All 16 quotations are word-for-word FOUND (or, for "spend-down", the linked guide's own term). The page is not publish-ready as it stands for four reasons: seven scope defects (C1, C3, C4, C5, C6, C7, C9) are open; the eligibility list leaves out one of Medicare.gov's seven conditions (C2); the figure's read date contradicts the page footer (C8); and the "weeks instead of days" advice contradicts Medicare.gov's 2-day notice and noon-the-day-before deadline (C10).
+
+Reader: agent in cse_014eaiScDH5y768xSb8jMbkq
+
+Corrections applied: claude/medicare-split-20261225 78ea592, 2026-12-25, cse_014eaiScDH5y768xSb8jMbkq (every correction and every recommended addition)
