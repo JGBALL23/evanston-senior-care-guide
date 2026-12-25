@@ -14769,8 +14769,9 @@ GUIDES = [
                    "helps find housing, makes a service plan and helps with the move. For "
                    "someone in a nursing facility in Cook County, which includes Evanston, "
                    "HFS&rsquo;s referral page says not to use its online form but to make "
-                   "the referral to the Comprehensive Program Hotline instead, the program "
-                   "that carries out the Colbert and Williams consent decrees."),
+                   "the referral to the Comprehensive Program Hotline instead; staff working "
+                   "with the Comprehensive Program (the Colbert and Williams consent "
+                   "decrees) then make contact."),
         "sources": srcs("hfs_mfp_home", "hfs_mfp_overview", "hfs_mfp_participants",
                         "hfs_mfp_coordinator", "hfs_mfp_colbert", "hfs_mfp_referral"),
         "body": [
@@ -14806,7 +14807,7 @@ GUIDES = [
                 "reviews cases before and after a move.</p>",
             ]),
             ("A parent in a Cook County nursing home: the Colbert evaluation", [
-                "<p>Evanston is in Cook County, and for Cook County the route is different. HFS says the "
+                "<p>If your parent&rsquo;s nursing home is in Cook County (Evanston&rsquo;s nursing homes are), the route is different from the rest of the state. HFS says the "
                 "lawsuit Colbert versus Quinn was filed &ldquo;On behalf of a class of "
                 "Illinois residents with disabilities living in nursing facilities in Cook "
                 "County, Illinois&rdquo;, and settled on December 20, 2012, when a "
