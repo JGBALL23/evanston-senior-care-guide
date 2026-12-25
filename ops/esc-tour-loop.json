@@ -43169,10 +43169,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-24T23:20Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup||gsc read 2026-12-23T18:56Z",
-  "picked": "ACQ-1626 done, ACQ-1628 done, ACQ-1629 done, ACQ-1631 done, ACQ-1632 done, ACQ-1627 done, ACQ-1634 done, ACQ-1635 done, ACQ-1636 done, ACQ-1637 done, ACQ-1638 done, ACQ-1639 done, ACQ-1640 done, ACQ-1642 done, ACQ-1643 done, ACQ-1644 done, ACQ-1645 done, ACQ-1630 ready (ranked list done), ACQ-1633 ready ((2) PR #493, (3) ranked), ACQ-1641 ready (needs a browser)",
-  "why": "Worked: 6 reader-verified review PRs (#489 for-organizations page, #490 hospital who-to-call guide, #491 closing by stage, #492 titles, #493 sibling line) and 2 form checks for 28 Dec; stopped: context-full; resume: ready tasks ACQ-1630, ACQ-1633, ACQ-1641"
+  "utc": "2026-12-25T00:00Z",
+  "event": "Make controller: completion of cse_014eaiSf3scpLm3ecZUYqzhj",
+  "picked": "ACQ-1641 blocked; ACQ-1647 done; ACQ-1646 done (PR #495); ACQ-1648 dropped (near-duplicate); ACQ-1651 blocked (retention; method proposed); ACQ-1630 progress (PR #494); ACQ-1649 part 1 done; ACQ-1653 added",
+  "why": "Worked: second package of 24 Dec cut as PR #495 (13 verified PRs); Benefit Access in-person help PR #494 reader-verified; build order of 40 questions on file; stopped: context-full; resume: next ready task (ACQ-1653 audit, ACQ-1649 builds)"
  },
  "last_verified_action": "ACQ-1648 dropped 2026-12-24T23:49Z: DROP (near-duplicate; ANNEX build, Build (1)). FACT, read in main's build-guides.py on 24 Dec 2026: the live guide does-medicare-pay-for-senior-care is already…",
  "last_stop": {
@@ -44261,29 +44261,118 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbcPcXfd4J8zpr9eVe",
-   "utc": "2026-12-25T00:00Z",
-   "since_utc": "2026-12-24T23:21Z",
-   "stock_ready_start": 41,
-   "time_s": {
-    "tasks": 1844
-   },
-   "mark_utc": "2026-12-24T23:51:44Z",
-   "productive_min": 5,
-   "deliverables": [
-    "verification:ops/reviews/live/illinois-benefit-access-program.md",
-    "publish_pr:PR #495",
-    "verdict:does-medicare-pay-for-senior-care"
-   ],
-   "current": {
-    "what": "ACQ-1651",
-    "since_utc": "2026-12-24T23:50Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbcPcXfd4J8zpr9eVe",
+    "start_utc": "2026-12-24T23:21Z",
+    "end_utc": "2026-12-25T00:00Z",
+    "launch": "completion of cse_014eaiSf3scpLm3ecZUYqzhj",
+    "time_by_kind": {
+     "tasks": 31,
+     "close": 9
+    },
+    "helper": {
+     "calls": 58,
+     "chars": 140419,
+     "status_calls": 3,
+     "status_chars": 68114,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "outreach",
+      "package",
+      "review"
+     ],
+     "annex_chars": 33741
+    },
+    "outcome": "Worked: second package of 24 Dec cut as PR #495 (13 verified PRs); Benefit Access in-person help PR #494 reader-verified; build order of 40 questions on file; stopped: context-full; resume: next ready task (ACQ-1653 audit, ACQ-1649 builds)",
+    "done": 3,
+    "changed": 7,
+    "tasks": "ACQ-1641 blocked; ACQ-1647 done; ACQ-1646 done (PR #495); ACQ-1648 dropped (near-duplicate); ACQ-1651 blocked (retention; method proposed); ACQ-1630 progress (PR #494); ACQ-1649 part 1 done; ACQ-1653 added",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-25T00:43Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 6.9,
+    "budget_used_hours_7d": 19.1,
+    "productive_min": 5,
+    "deliverables": [
+     "verification:ops/reviews/live/illinois-benefit-access-program.md",
+     "publish_pr:PR #495",
+     "verdict:does-medicare-pay-for-senior-care"
+    ],
+    "stop_reason": "context-full",
+    "class": "continuing",
+    "stop": null,
+    "considered": "filled by: the package cut (13 PR merges, conflict resolution, all suites), two reader agents' reports, Netlify totals output and the procedure texts. Worked: ACQ-1641 (bot check, blocked), ACQ-1630 (page 1 as PR #494), ACQ-1646 package, ACQ-1648 (dropped), ACQ-1651 (blocked), ACQ-1649 part 1. Not reached: ACQ-1650 titles pass, ACQ-1652 notes for 28 Dec, ACQ-1633 (1), ACQ-1653 audit, ACQ-1649 builds.",
+    "resume_when": "now: ready tasks remain (ACQ-1653, ACQ-1649 part 2, ACQ-1650, ACQ-1652) inside the working window",
+    "sweep_due_left": [],
+    "sessions_24h": 24,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "search-demand",
+      "local-seo"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 41,
+     "ready_end": 41,
+     "target": 207,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 1,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: EMAIL-VERIFY-LINE, next step: Operator sends fm-1228v01 and fm-1228v02 from 28 Dec 14:30Z with the day's other checks; re-run ops/research/named_orgs.py after each package that adds a page or a named…",
+     "play: TOWN-PAGES, next step: Worker: the Search Console read of 30 Dec (or the first one whose period ends after 27 Dec) decides the next town: compare impressions and position of the eight pages li…",
+     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "ready tasks: ACQ-1649, ACQ-1652, ACQ-1653, ACQ-1630, ACQ-1633, ACQ-1650",
+     "operator stock: short by 169 (first day to fill: 2026-12-28)",
+     "project discovery: lens search-demand, local-seo"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSf3scpLm3ecZUYqzhj",
     "start_utc": "2026-12-24T21:57Z",
@@ -55522,157 +55611,11 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSar66GEM5MAjuuNX5J",
-    "start_utc": "2026-12-21T23:20Z",
-    "end_utc": "2026-12-21T23:39Z",
-    "launch": "completion of cse_014eaiSc9RADPHUfVsnu6i2D",
-    "time_by_kind": {
-     "lab": 6,
-     "planning": 0,
-     "tasks": 13,
-     "close": 1
-    },
-    "helper": {
-     "calls": 45,
-     "chars": 226543,
-     "status_calls": 3,
-     "status_chars": 116955,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 2
-    },
-    "refused_by": {
-     "investigate: ": 1,
-     "close: OPERATOR STOCK is short by 67 the": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "review"
-     ],
-     "annex_chars": 26019
-    },
-    "outcome": "Worked: Park Ridge who-to-call built, reviewed, corrected and verified as PR #454 (carries Niles #453); one investigation area recorded; stopped: no-worthwhile-work; resume: 22 Dec next town page",
-    "done": 2,
-    "changed": 6,
-    "tasks": "ACQ-1498 done, ACQ-1499 done",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-22T01:10Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 3.5,
-    "budget_used_hours_7d": 15.4,
-    "productive_min": 10,
-    "deliverables": [
-     "review_packet:ops/reviews/park-ridge-who-to-call.md",
-     "verification:ops/reviews/park-ridge-who-to-call.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "class": "productive-then-exhausted",
-    "stop": {
-     "reconsidered": "The constraint is demand: 101 qualified visitors in 28 days, 6 tour-form views, 0 inquiries; local decision searches sit at positions 55-90; the plays that reach a family at the moment of choosing (community-name and comparison pages #432-#438, local press, Nextdoor, the arrival tag on the tour form, the way of earning) all wait on Joseph. This session executed the one play the worker holds (TOWN-PAGES: Park Ridge built, independently reviewed, corrected and verified as PR #454, which also carries Niles #453) and took one real look at his list (objections-friction: the documented family objection is the call flood from referral sites, which the guide's anonymous assessment already answers; …",
-     "open": {
-      "play": {
-       "basis": "resource-limit",
-       "why": "TOWN-PAGES is the only play the worker can execute, and the owner's limit of three new guides a Chicago day is used for 21 Dec (#452, #453, #454). The next town (Des Plaines, then Highland Park or Glencoe) is due from 2…"
-      },
-      "investigation": {
-       "basis": "low-value",
-       "why": "One area (objections-friction) looked at properly this session with sources read today; a second skimmed look in the same session would repeat the previous sessions' reads of 21 Dec (high-intent-searches, multiply-resul…"
-      },
-      "operator stock": {
-       "basis": "low-value",
-       "why": "22 Dec is fully stocked (50) and 24 Dec is a holiday. The pools near Evanston are recorded used up for almost every class, EMAIL-OFFER failed its hypothesis and EMAIL-VERIFY-LINE needs a live line: the new Park Ridge an…"
-      },
-      "project discovery": {
-       "basis": "needs-evidence",
-       "why": "The lenses that bear on the constraint need the Search Console read of 23 Dec (local-seo lens) or the owner's answers on lines C and D; nothing new has arrived since the 21 Dec passes, so a look today would restate them."
-      },
-      "planning": {
-       "basis": "needs-evidence",
-       "why": "Build and search planned this session (+0: no Search Console read after 19/20 Dec, DEMAND unchanged); every other lane was planned on 21 Dec with +0 and no new evidence has arrived since. The next evidence is the 23 Dec…"
-      },
-      "backlog discovery": {
-       "basis": "needs-evidence",
-       "why": "The backlog avenues (search gaps, channels, quality, frontier) were swept on 21 Dec by earlier sessions with nothing new; the open items wait on the owner (ACQ-848, ACQ-1009, ACQ-1435) or on dated reads (24, 26, 28 Dec)."
-      }
-     },
-     "constraint": {
-      "ten_times": "Town Facebook posts brought the most visitors per attempt (34 of 57 in 26 days); ten times as many need new groups and new post texts, which wait on Joseph (five groups not joined; his yes on posts after 18 Dec, ACQ-848). Town pages are capped by his three-a-day limit; the decision-stage plays wait on his lines C and …",
-      "next_best": "A batch of verify-our-line emails to the Park Ridge and Niles offices named on the new pages: not taken because the lines are not live until #453/#454 merge, and a verify email about an unpublished page asks the office to check something it cannot see.",
-      "worthwhile_when": "#453/#454 merged (verify-line emails become possible); the Chicago day turns (22 Dec 06:00Z: next town page); the Search Console read of 23 Dec; Joseph's answers on lines C/D or ACQ-848; any organisation reply or tour request."
-     }
-    },
-    "considered": "Play TOWN-PAGES: Park Ridge built (PR #454); day cap of three new guides reached. Investigation objections-friction: nothing, reopen at the 25-view review. Plan build +0, search +0 (no new Search Console read). Event waits ACQ-848, ACQ-1009, ACQ-1435: waiting on Joseph, unchanged. Stock: 22 Dec full, cold pools used up, verify-line targets need #453/#454 live. Lab local-seo and project discovery: need the 23 Dec read.",
-    "resume_when": "22 Dec 06:00Z Chicago day turns (next town page: Des Plaines); merge of #453/#454; Search Console read of 23 Dec; owner answers on lines C/D or ACQ-848",
-    "sweep_due_left": [],
-    "sessions_24h": 30,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-21T23:39Z",
-      "run": "cse_014eaiSar66GEM5MAjuuNX5J",
-      "explorations": 0,
-      "avenue_classes": [],
-      "tasks_added": 0,
-      "skipped": "Backlog avenues swept on 21 Dec with nothing new; their open items wait on Joseph or on reads dated 23-28 Dec",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "local-seo"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 102,
-     "ready_end": 102,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 9,
-     "empty_minutes": 3,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "play: TOWN-PAGES, next step: From 22 Dec (Chicago): Des Plaines (Maine Township, already answered; the township's pages read for Park Ridge on 21 Dec carry over), then Highland Park or Glencoe; Winn…",
-     "investigation: 10 areas of the owner's list of 21 Dec 2026 have had no look yet (unexplored-channels, underused-channels, partnerships, competitor-advantages, new-distribution, industry-growth, limiting-assumptions, alternative-approaches, independent-revenue, experiments-while-waiting)",
-     "operator stock: short by 67 (first day to fill: 2026-12-23)",
-     "project discovery: lens local-seo",
-     "planning: publish, demand, technical, conversion",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-24T23:20Z",
-   "eligible_now": 5,
+   "written_utc": "2026-12-25T00:00Z",
+   "eligible_now": 8,
    "next_due": [
     {
      "utc": "2026-12-25T00:43Z",
@@ -84042,5 +83985,5 @@
   "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026.",
   "revised_note_1222": "The time split (about 80, 15 and 5 per cent; written on 26 Nov 2026 as an owner rule of 17 Nov, a sentence found in no record of his words) was retired entirely by the owner on 22 Dec 2026, 15:34 Chicago: \"Retire the 80/15/5 allocation entirely. Dynamically allocate effort according to the highest-impact business constraint.\" The plan holds no share of time, percentage or fixed order of kinds of work; strategy/constraint says what holds the business back and work is ranked against it. Set by the supervising session on his word."
  },
- "next_discovery": "Next: sweeps live-accuracy 00:43Z, asset-gaps 01:17Z, draft-review and publish-ready 02:28Z 25 Dec; 28 Dec congregation and verify-line answers; Search Console read ending after 27 Dec for TOWN-PAGES; 5 Jan DIRECTORIES read decides the Evanston-hospitals section of the discharge guide. Waiting on Joseph: line C (ACQ-1009), line D / hub (ACQ-1435), F, MODEL."
+ "next_discovery": "Ready now: ACQ-1653 (a likely notice-period error on a live guide, 295.2010), ACQ-1649 builds from the 40-question order, ACQ-1650 titles, ACQ-1652 notes for 28 Dec. Waiting on Joseph: package #495 (and the #491/#481 disclosure question), lines A, C, D, F, H, I."
 }
