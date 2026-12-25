@@ -9101,7 +9101,7 @@ GUIDES = [
                    "its own words."),
         "sources": srcs("cms_qso2514_nh", "medicare_nh_guide", "idoa_resident_rights_brochure",
                         "ilcs_al_90_current", "iac_295_2030",
-                        "idoa_ltc_rights_page", "ilcs_al_85_cur", "ilcs_nh_2_202", "iac_al_6030"),
+                        "idoa_ltc_rights_page", "ilcs_al_85_cur", "ilcs_nh_2_202", "iac_al_6030", "ilcs_al_10_cur", "ilcs_al_75_cur"),
         "body": [
             ("The federal rule, in the regulation's own words", [
                 "<p>The requirement sits in the Medicare and Medicaid "
@@ -9252,9 +9252,9 @@ GUIDES = [
                 "guardian if there is one, &ldquo;written notice of the licensee's "
                 "policy regarding discharge of a resident whose private funds for "
                 "payment of care are exhausted.&rdquo; If your parent&rsquo;s care "
-                "is paid by Medicaid, the home must also give a copy of its policy "
-                "on making itself your parent&rsquo;s Social Security representative "
-                "payee as a condition of the contract. Ask for these before anyone "
+                "is paid by Medicaid, the home must also give &ldquo;a copy of the "
+                "licensee's policy regarding the assignment of Social Security "
+                "representative payee status as a condition of the contract&rdquo;. Ask for these before anyone "
                 "signs, and keep them. The Section also says: &ldquo;A resident "
                 "shall not be discharged or transferred at the expiration of the "
                 "term of a contract, except as provided in Sections 3-401 through "
@@ -9317,14 +9317,24 @@ GUIDES = [
                 "Department.&rdquo; A designation on the Department&rsquo;s form "
                 "must be in writing and signed by your parent, given to the "
                 "establishment, and &ldquo;The resident must be competent at the "
-                "time of the designation.&rdquo; The establishment must also "
-                "recognize a court-appointed guardian, an agent under a health care "
-                "power of attorney, or &ldquo;a surrogate decision maker appointed "
-                "in accordance with the Health Care Surrogate Act.&rdquo; The rule "
+                "time of the designation.&rdquo; The Act defines the representative "
+                "as a person &ldquo;designated in writing by a resident or a "
+                "court&rdquo;, and not the owner, an agent or an employee of the "
+                "establishment unless related to the resident. Beside the "
+                "representative, the rule says the establishment &ldquo;shall "
+                "recognize the authority of&rdquo; a legally appointed guardian, an "
+                "agent under the Powers of Attorney for Health Care Law, or &ldquo;a "
+                "surrogate decision maker appointed in accordance with the Health "
+                "Care Surrogate Act.&rdquo; Neither the rule nor the Act says that a "
+                "health care agent or a surrogate may sign the assisted living "
+                "contract, so ask the establishment in writing what that person may "
+                "sign. The rule "
                 "adds: &ldquo;If a resident is not able to communicate his or her "
                 "own needs in any manner, the resident's representative must reside "
                 "in the establishment and have a prior relationship to the "
-                "resident.&rdquo; Ask the establishment for the Department&rsquo;s "
+                "resident.&rdquo; Section 75 of the Act says such a person shall "
+                "not be accepted for residency unless that representative &ldquo;has been "
+                "appointed to direct the provision of services&rdquo;. Ask the establishment for the Department&rsquo;s "
                 "form while your parent can still sign it.</p>",
                 "<p>If the establishment insists, help is named in the contract "
                 "itself: the rule requires every assisted living contract to give "
