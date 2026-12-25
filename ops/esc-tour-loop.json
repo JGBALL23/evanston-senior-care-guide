@@ -47316,17 +47316,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe2Xjh7PoEpEZFTgsm",
-   "utc": "2026-12-25T19:44Z",
+   "utc": "2026-12-25T19:45Z",
    "since_utc": "2026-12-25T19:42Z",
    "stock_ready_start": 44,
    "time_s": {
     "monitor": 115,
-    "tasks": 26
+    "tasks": 26,
+    "planning": 73
    },
-   "mark_utc": "2026-12-25T19:44:21Z",
+   "mark_utc": "2026-12-25T19:45:34Z",
    "deliverables": [
     "verification:PR #532, PR #540"
-   ]
+   ],
+   "current": {
+    "what": "plan:technical",
+    "since_utc": "2026-12-25T19:45Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-25T19:43Z"
@@ -59049,9 +59054,9 @@
     ],
     "owner_open": 2,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-25T14:44Z",
-    "last_plan_result": "Crawl of the live site 25 Dec 14:50Z: 150 sitemap URLs all 200; every internal href/src on them resolves 200. Outbound non-200: fonts preconnect roots (expected), dol.gov and desplainesil.gov 403 to scripts (bot blocks; medicaid.gov PDF 200 via curl), ilga.gov unreachable from this sandbox (TLS/tim…",
-    "last_plan_run": "cse_014eaiSaq64prQCZpwUyfaZY"
+    "last_planned_utc": "2026-12-25T19:45Z",
+    "last_plan_result": "After the 15:33-15:40Z merge of #532/#540 (live 16:31Z): crawl of the live sitemap 155 URLs all 200, sitemap equals main's _dist, robots ok, 15 linked non-sitemap internal targets all 200, no broken internal link; main test.js 840/840, check-guides 11977/0. No defect, nothing to fix.",
+    "last_plan_run": "cse_014eaiSe2Xjh7PoEpEZFTgsm"
    },
    {
     "id": "conversion",
@@ -59561,6 +59566,7 @@
    }
   ],
   "log": [
+   "2026-12-25T19:45Z technical +0: After the 15:33-15:40Z merge of #532/#540 (live 16:31Z): crawl of the live sitemap 155 URLs all 200, sitemap equals main's _dist, robots ok, 15 linked non-site…",
    "2026-12-25T18:46Z build +0: Screened the last named town-page candidates on their own sources (Highwood: no senior page, Moraine Township and Highland Park fire already on the live Highla…",
    "2026-12-25T18:41Z partnerships +0: Gathered: ACQ-1652 (ask the answering organisations that keep a place for families) is queued for 26 Dec; verify-our-line pool was used up on 25 Dec until a pa…",
    "2026-12-25T18:36Z build +1: Ranked against the constraint: town pages are the one worker-executable play that adds new local services our pages name (the supply of verify-our-line checks,…",
@@ -59599,8 +59605,7 @@
    "2026-12-24T02:12Z demand +0: 24 Dec 02:2xZ: no demand evidence newer than the 23:13Z pass: the only Search Console read is 23 Dec 18:56Z (already weighed); top unanswered query clusters (M…",
    "2026-12-24T02:12Z search +0: 24 Dec 02:2xZ: the launch payload carries the Search Console read of 23 Dec 18:56Z (period 23 Nov-20 Dec), the same read the 01:16Z search pass weighed; no new…",
    "2026-12-24T01:44Z publish +0: ops/reviews and drafts read 24 Dec: the one drafts page not on main (licensed-assisted-living-near-evanston-idph-list) is already in batch #384 held for owner …",
-   "2026-12-24T01:43Z technical +0: Crawl of live site 24 Dec 01:50Z: sitemap 146 URLs all 200 with no redirects, robots.txt consistent, 13 other internal links all 200, 654 outbound links: 529 O…",
-   "2026-12-24T01:16Z search +0: 24 Dec 01:2xZ: the only new evidence since 21:44Z is this session's SC3 page comparison (23 Dec read vs 16 Dec); its one survivor went to the conversion lane a…"
+   "2026-12-24T01:43Z technical +0: Crawl of live site 24 Dec 01:50Z: sitemap 146 URLs all 200 with no redirects, robots.txt consistent, 13 other internal links all 200, 654 outbound links: 529 O…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
