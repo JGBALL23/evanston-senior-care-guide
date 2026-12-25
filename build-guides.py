@@ -21499,10 +21499,11 @@ GUIDES = [
                 "&ldquo;A facility must explain to a resident or the resident's "
                 "representative what a primary essential support person and a secondary "
                 "essential support person are.&rdquo; In the Act, a resident includes a "
-                "person seeking admission, and a guardian or an agent under a power of "
-                "attorney, so the designation can be made before move-in. Outside a "
-                "disaster, the Department must set one statewide visitation policy for "
-                "all these facilities.</p>",
+                "person seeking admission, and a guardian of the person or an agent "
+                "under a power of attorney, so the designation can be made before "
+                "move-in. The Department must also set one statewide visitation policy "
+                "for all these facilities, and that policy must allow for the support an "
+                "essential support person gives.</p>",
                 "<p>The state&rsquo;s assisted living rules add: &ldquo;An establishment "
                 "shall comply with the Essential Support Person Act.&rdquo; The same rule "
                 "says that where the Act conflicts with the activities-of-daily-living "
