@@ -44,7 +44,7 @@ MEDICARE = """<figure class="dia" aria-labelledby="diaMedH">
     pays <strong>nothing at all</strong>.</li>
 </ul>
 <figcaption class="dia__cap">Band widths are the real day counts. Figures from
-  Medicare.gov, read 18 October 2026.</figcaption>
+  Medicare.gov, read 25 December 2026.</figcaption>
 </figure>"""
 
 LEVELS = """<figure class="dia" aria-labelledby="diaLevH">
