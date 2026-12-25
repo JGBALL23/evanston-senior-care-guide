@@ -561,6 +561,21 @@
    "found_utc": "2026-12-25T00:40Z",
    "blocked_by": "the sheet's own rules collide: test_who_to_call_pdf.py requires every number on the guide page to be on the sheet, and the sheet must stay one page; the plain row (each number with the area the State gives it for, plus the center's warning) needs about 230 characters, and three attempts above about 180 characters pushed the sheet to two pages or split a number across lines",
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
+  },
+  {
+   "id": "ACQ-1741",
+   "task": "Fix PR #504 so tools/test_discharge_questions_pdf.py passes: it moves illinois-nursing-home-bed-hold-hospitalization to reviewed 2026-12-25, while tools/discharge_questions_sheet.mjs (key B) still prints 16 December 2026 and the hospital discharge questions PDF carries that date. Re-pin the sheet date with a dated comment and rebuild the PDF the way its earlier commits did, or keep the guide reviewed date and add figures_except instead, whichever the sheet rule allows; then the suites again.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "fix-pr:504",
+   "priority": 1,
+   "evidence": "package dry run 25 Dec 13:20Z: test_discharge_questions_pdf FAIL reviewed date matches the guide: illinois-nursing-home-bed-hold-hospitalization; passes on main and on #508, #499, #512",
+   "expected_tour_acquisition_value": "lets #504 (hearing within 10 days after a discharge) into the next package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "#504 passes every suite",
+   "status": "ready",
+   "found_utc": "2026-12-25T13:24Z"
   }
  ],
  "completed": [
@@ -46505,7 +46520,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScDH5y768xSb8jMbkq",
-   "utc": "2026-12-25T13:17Z",
+   "utc": "2026-12-25T13:24Z",
    "since_utc": "2026-12-25T12:36Z",
    "stock_ready_start": 41,
    "time_s": {
