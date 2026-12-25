@@ -47320,10 +47320,14 @@
    "since_utc": "2026-12-25T20:27Z",
    "stock_ready_start": 44,
    "time_s": {
-    "planning": 85
+    "planning": 85,
+    "lab": 1101
    },
-   "mark_utc": "2026-12-25T20:28:25Z",
-   "productive_min": 10
+   "mark_utc": "2026-12-25T20:46:46Z",
+   "productive_min": 10,
+   "deliverables": [
+    "lab:channels built packet:ops/proposals/keeper-accuracy-notes-2026-12-25.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-25T19:43Z"
@@ -80447,10 +80451,10 @@
      "marker": null
     },
     "channels": {
-     "last_utc": "2026-12-24T14:32Z",
-     "run": "cse_014eaiSdMANcYEwcJLcakuHB",
+     "last_utc": "2026-12-25T20:46Z",
+     "run": "cse_014eaiScHCjKUtkPn6yAgm8E",
      "project": null,
-     "result": "Lab look 24 Dec 2026, lens channels, own question: are there families near Evanston who must choose care now because a home is closing (closure watch, last read 14 Dec)? Sources read today: patch.com (8 town editions), evanstonnow.com, evanstonroundtable.com, journal-topics.com, getstarpro.com deactivated-homes list (updated 2 Dec 2026), data.cms.gov (429). Candidates weighed: (1) an operator packet sending the live closing guide to the ombudsman and township serving a closing home: no closing found, so nothing to send; (2) a correction if a live guide named the Evanston mental-health drop-in…",
+     "result": "LENS channels, 25 Dec 2026. Q1 (a page families near Evanston already read that does not name the guide, and the one thing its keeper needs): 16 keeper pages in the unanswered one-email pool read against primary sources (followup_pool.py; elected and ward offices, libraries, park districts, nonprofits). FACT: 5 of 8 elected offices keep no seniors page; 6 of 16 keeper sites refused automated readers and were not read. FACT: two readable pages carry a line their own source contradicts: the 50th Ward's garbage-discount rule (City Utility Billing ties it to the sewer exemption, not the Senior Fr…",
      "marker": null
     },
     "partners": {
@@ -80539,6 +80543,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-25T20:46Z",
+     "run": "cse_014eaiScHCjKUtkPn6yAgm8E",
+     "lens": "channels",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/proposals/keeper-accuracy-notes-2026-12-25.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "LENS channels, 25 Dec 2026. Q1 (a page families near Evanston already read that does not name the guide, and the one thing its keeper needs): 16 keeper pages in the unanswered one-email pool read against primary sources (followup_pool.py; elected and ward offices, libraries, park districts, nonprofits). FACT: 5 of 8 elected offices keep no seniors page; 6 of 16 keeper sites refused automated readers and were not read. FACT: two readable pages carry a line their own source contradicts: the 50th Ward's garbage-discount rule (City Utility Billing ties it to the sewer exemption, not the Senior Freeze) and Center of Concern's resources page (Alzheimer's Association helpline printed 800-282-3900 for 800.272.3900; an Elk Grove Township number out of date; 5 more). BUILT: two accuracy notes as each office's one follow-up (an-1228c50, an-1228coc, from 28 Dec), checked by disclosure_check and similarity_guard, findings re-read by the worker. KEEPER-ACCURACY-NOTE now has 6 of the 15 notes its test needs. Q2 (an untried way to reach choosing families this week): none found that the ledger does not already hold; HYPOTHESIS: the richer keeper pages (townships, libraries, senior centres) sit behind bot walls, so the next 9 notes need either a human reader or the readable keepers in the answered pool's neighbours."
+    },
     {
      "utc": "2026-12-25T19:46Z",
      "run": "cse_014eaiSe2Xjh7PoEpEZFTgsm",
@@ -81276,18 +81294,6 @@
      "minutes": 1,
      "quick": true,
      "result": "LOOK (22 Dec 2026, own question under lens local-seo / play HOME-CARE-STATE-LIST): can the licensed-home-care page be built now, ahead of 1 Jan 2027, when families asking an assisted living \"whom do you recommend?\" start meeting the licensed-only rule (P.A. 104-0666)? Sources read today by a research agent: IDPH Home Health page (dph.illinois.gov .../health-care-facilities/home-health.html), Home Services and Home Nursing pages, Assisted Living page, IDPH news releases and site search: no flyer, no notice, no memo on the Act (newest files dated 2024). Web: only the Act itself (my.ilga.gov 104-0666), HCAOA newsletter 4 Aug 2026 (\"Effective Jan. 1, 2027\"; IDPH to \"develop and publish a one-page consumer flyer\") and an Illinois House Democrats release 10 Jun 2026. No family-facing explanation from news outlets, the home care council or the assisted living association. CANDIDATES: (1) build the page now from the statute alone - rejected today: the page must follow the verification method the flyer will set, and the statute is on ilga.gov, which drafts' check-guides.js does not accept (method note); (2) keep the play's trigger - kept: re-read on or after 1 Jan. FACT: the gap is still open (no local or family-facing page). Nothing built; play next step unchanged."
-    },
-    {
-     "utc": "2026-12-22T21:43Z",
-     "run": "cse_014eaiSd6r9gtaUKcFSuKjAm",
-     "lens": "assumptions",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 1,
-     "quick": true,
-     "result": "Lens assumptions, 22 Dec 2026. Assumption taken: page one for the local decision search \"assisted living cost Evanston IL\" is owned by directories, so the guide's own local page (/assisted-living-evanston/, Make read of 16 Dec: 167 impressions, position about 71) cannot climb by worker-side edits; the path is neutral pages of record (COMMUNITY-NAME, owner line D). What would show it false: a non-directory local or small independent page on page one today. Looked (web search, today): every result is a directory (seniorliving.org, caring.com, seniorly.com, aplaceformom.com) except one small programmatic cost-range site on a pages.dev address. The directories disagree on the Evanston monthly figure by about USD 2,000 (roughly 3,900 to 5,900). Decision: KEEP. The one small site shows a new domain can surface with a page built around a named-town cost range, which is the same kind of page as the held drafts; no new worker step follows, because the next step on that path is the owner's yes on line D. Fact: page-one hosts today. Hypothesis: the small site ranks on its cost-range framing. Unknown: its durability. No new assumption added."
     }
    ],
    "lenses": [
@@ -81438,9 +81444,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 4,
-    "empty_minutes": 2,
-    "last_utc": "2026-12-25T19:46Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-25T20:46Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
