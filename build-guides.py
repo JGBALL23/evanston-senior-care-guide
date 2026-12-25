@@ -172,6 +172,38 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    "dph_complaints": ('Illinois Department of Public Health \u2014 File a Health Care Complaint',
+                       'https://dph.illinois.gov/topics-services/health-care-regulation/complaints.html'),
+    "dph_complaint_form": ('Illinois Department of Public Health \u2014 Health Care Facilities Complaint Form (PDF)',
+                           'https://dph.illinois.gov/content/dam/soi/en/web/idph/forms/topics-services/health-care-regulation/complaints/healthcarefacilitycomplaintform20210625.pdf'),
+    "dph_placement": ('Illinois Department of Public Health \u2014 Home Services/Home Nursing Placement',
+                      'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/home-services-nursing-placement.html'),
+    "dph_home_health": ('Illinois Department of Public Health \u2014 Home Health Agencies',
+                        'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/home-health.html'),
+    "medicare_complaints": ('Medicare.gov \u2014 Filing a complaint',
+                            'https://www.medicare.gov/providers-services/claims-appeals-complaints/complaints'),
+    # Hospitals near Evanston, each for its own offices, numbers and patient
+    # rights only (ESCG worker ACQ-1629, read 24 Dec 2026).
+    "endeavor_patient_experience": ('Endeavor Health \u2014 Patient Experience and Advocacy',
+                                    'https://www.endeavorhealth.org/patients-visitors/patient-services/patient-experience'),
+    "endeavor_patient_rights": ('Endeavor Health \u2014 Patient rights and responsibilities',
+                                'https://www.endeavorhealth.org/policies/patient-rights-and-responsibilities'),
+    "endeavor_financial_assistance": ('Endeavor Health \u2014 Financial assistance',
+                                      'https://www.endeavorhealth.org/patients-visitors/billing-insurance/financial-assistance'),
+    "endeavor_evanston": ('Endeavor Health \u2014 Evanston Hospital',
+                          'https://www.endeavorhealth.org/locations/evanston-hospital'),
+    "endeavor_skokie": ('Endeavor Health \u2014 Skokie Hospital',
+                        'https://www.endeavorhealth.org/locations/skokie-hospital'),
+    "endeavor_glenbrook": ('Endeavor Health \u2014 Glenbrook Hospital',
+                           'https://www.endeavorhealth.org/locations/glenbrook-hospital'),
+    "endeavor_highland_park": ('Endeavor Health \u2014 Highland Park Hospital',
+                               'https://www.endeavorhealth.org/locations/highland-park-hospital'),
+    "endeavor_swedish": ('Endeavor Health \u2014 Swedish Hospital',
+                         'https://www.endeavorhealth.org/locations/swedish-hospital'),
+    "sfh_rights": ('Saint Francis Hospital, Evanston \u2014 Patient rights and responsibilities',
+                   'https://saintfrancisevanston.org/patients-visitors/patient-rights-responsibilities/'),
+    "sfh_financial": ('Saint Francis Hospital, Evanston \u2014 Financial assistance',
+                      'https://saintfrancisevanston.org/financial-assistance/'),
     "win_police": ('Village of Winnetka \u2014 Police Department',
                    'https://www.villageofwinnetka.org/198/Police'),
     "win_faq": ('Village of Winnetka \u2014 Frequently Asked Questions (Police and Fire)',
@@ -180,6 +212,11 @@ SRC = {
                    'https://www.villageofwinnetka.org/422/Walk-In-Services'),
     "win_meds": ('Village of Winnetka \u2014 Expired/Unused Medications',
                  'https://www.villageofwinnetka.org/424/ExpiredUnused-Medications'),
+    # Added 24 Dec 2026 (ESCG worker ACQ-1617) for the Winnetka page: the
+    # Winnetka-Northfield Public Library District's own Home Delivery page,
+    # cited for its own service only, read that day.
+    "wnpld_delivery": ('Winnetka-Northfield Public Library District \u2014 Home Delivery',
+                       'https://www.wnpld.org/home-delivery'),
     # Memory care in Evanston landing page, read 2026-12-22.
     "medicare_nh_choosing_page": ('Medicare.gov \u2014 How do I choose a nursing home?',
                                   'https://www.medicare.gov/providers-services/original-medicare/nursing-homes/choosing'),
@@ -229,6 +266,8 @@ SRC = {
                 'https://hfs.illinois.gov/medicalprograms/slf/residentfactsheet.html'),
     "hfs_nemt": ('Illinois HFS — Medical Transportation (Non-Emergency)',
                  'https://hfs.illinois.gov/medicalclients/medicaltransportationnonemergency.html'),
+    "hfs_nemt_handbook": ('Illinois HFS — Handbook for Providers of Transportation Services (March 2024), Chapter 207: Authorization for Non-Emergency Transportation',
+                          'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/transportationhandbook.pdf'),
     "hfs_hcbs": ('Illinois HFS — Home and Community Based Services waivers',
                  'https://hfs.illinois.gov/medicalclients/hcbs.html'),
     "hfs_slp_admission_2026": ('Illinois HFS Provider Notice, 8 May 2026 — Supportive Living Program Medicaid Admission Requirements',
@@ -644,6 +683,10 @@ SRC = {
                              'https://ilaging.illinois.gov/protectionadvocacy/abuse-after-report.html'),
     "cje_hoarding_guide": ('Skokie Hoarding Task Force — Hoarding Task Force Guide (2024, published by CJE SeniorLife)',
                           'https://cje.net/wp-content/uploads/2024/08/Hoarding-Task-Force-Field-Guide-2024.pdf'),
+    # 24 Dec 2026 (ESCG worker ACQ-1609): the provider's own APS page, for its
+    # own service area and hours only (gate: OWN_SERVICE_SOURCES).
+    "mfs_aps": ('Metropolitan Family Services — Adult Protective Services',
+                'https://www.metrofamily.org/aps/'),
     "idoa_aps_definitions": ('Illinois Department on Aging — APS Definitions',
                             'https://ilaging.illinois.gov/protectionadvocacy/aps-definitions.html'),
     "idoa_aps_program": ('Illinois Department on Aging — Adult Protective Services (APS)',
@@ -2804,7 +2847,7 @@ GUIDES = [
                    "<strong>group care credit</strong> calculated from their own income, "
                    "and keeps a personal needs allowance of <strong>" + F["pna"] +
                    " a month</strong>."),
-        "sources": srcs("hfs_slf", "hfs_slp", "hfs_rb", "hfs_rb_2027", "hfs_slp_admission_2026", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025", "hfs_nemt", "mambulance", "mcompare_ma", "slp_pac_5_501a", "slp_hfs_notice_dcu_u65"),
+        "sources": srcs("hfs_slf", "hfs_slp", "hfs_rb", "hfs_rb_2027", "hfs_slp_admission_2026", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025", "hfs_nemt", "hfs_nemt_handbook", "mambulance", "mcompare_ma", "slp_pac_5_501a", "slp_hfs_notice_dcu_u65"),
         "body": [
             ("What it is, and what it is not", [
                 "<p>A Supportive Living facility is not the same thing as a private-pay "
@@ -2837,7 +2880,14 @@ GUIDES = [
                 "1-855-828-4995, where you key in the Medicaid Recipient "
                 "Identification Number (RIN) or ask to be transferred to a live "
                 "agent; for other help it gives the email address "
-                "HFS.Transportation@illinois.gov. Original Medicare is narrower. "
+                "HFS.Transportation@illinois.gov. HFS&rsquo;s handbook for "
+                "transportation providers adds that a fee-for-service trip needs "
+                "Transdev&rsquo;s prior authorization (PA) first, and that your parent, "
+                "someone they name to speak for them, the ride company or the medical "
+                "office can ask for it; "
+                '<a href="/guides/senior-transportation-evanston/">our guide to rides '
+                "for a parent who no longer drives</a> sets out how far ahead to ask. "
+                "Original Medicare is narrower. "
                 "Medicare.gov&rsquo;s page on ambulance services under Part B "
                 "says that in some cases Medicare may pay &ldquo;for medically necessary, "
                 "non-emergency ambulance transportation if you have a written order "
@@ -3732,7 +3782,10 @@ GUIDES = [
                    "Central Complaint Registry</strong> is the state regulator that "
                    "investigates facilities &mdash; call <strong>800-252-4343</strong>, "
                    "Monday&ndash;Friday 8:30 a.m. to 4:30 p.m. You do not have to choose "
-                   "just one."),
+                   "just one. If you want to look up a facility&rsquo;s inspection record "
+                   "before choosing it, see "
+                   '<a href="/guides/check-illinois-inspection-records/">how to check an '
+                   "Illinois care community&rsquo;s inspection record</a>."),
         "sources": srcs("idoa_ombudsman", "idoa_ombudsman_contact", "evanston_ombudsman", "idph_ccr", "idph_ccr_form", "hfs_slf", "idoa_aps_program", "pa_104_0674", "hb4700_status", "pa_104_0778", "hb4868_status"),
         "body": [
             ("Two kinds of help, and when to use each", [
@@ -7416,8 +7469,11 @@ GUIDES = [
         "listed": "2026-11-17",
         # 2026-12-18 (ACQ-1309): the plate fee figures ($10, $24) were read on
         # 18 December 2026, after the review date.
+        # 2026-12-24 (ACQ-1630): the in-person help offices in Skokie, Niles and
+        # Maine Township were read on their own pages on 24 December 2026.
         "figures_except": ("the license plate fee figures ($10 and $24), read on "
-                           "18 December 2026"),
+                           "18 December 2026, and the Skokie, Niles and Maine Township "
+                           "office details, read on 24 December 2026"),
         "title": "Illinois Benefit Access Program: License Plate Discount, Free Rides",
         "h1": "Illinois Benefit Access Program: free transit and a cheaper license plate",
         "desc": ("Illinois Benefit Access: a license plate sticker discount and free "
@@ -7444,7 +7500,8 @@ GUIDES = [
                    "eligibility can take up to eight weeks to determine."),
         "sources": srcs("idoa_benefit_access", "idoa_benefit_access_faq",
                         "idoa_benefit_access_ridefree", "evanston_senior_social_services",
-                        "ilcs_plate_fee_seniors", "idoa_plate_fee_2022"),
+                        "ilcs_plate_fee_seniors", "idoa_plate_fee_2022",
+                        "skokie_benefit_access", "niles_senior_services", "maine_ga"),
         "body": [
             ("What the program actually gives you", [
                 "<p>The Illinois Department on Aging describes Benefit "
@@ -7586,6 +7643,26 @@ GUIDES = [
                 "aging@cityofevanston.org. "
                 '<a href="/guides/evanston-who-to-call/">Who to call in '
                 "Evanston</a> lists other local offices for older adults.</p>",
+                "<p><strong>Near Evanston, help in person.</strong> The Village of "
+                "Skokie&rsquo;s Human Services Division &ldquo;provides "
+                "appointment-based assistance for Skokie residents applying for the "
+                "Benefit Access Program&rdquo;; call "
+                '<a href="tel:+18479338208">847-933-8208</a> for an appointment. '
+                "The Village of Niles&rsquo;s Senior Services page lists Benefit "
+                "Access among the Niles Senior Center&rsquo;s services, at 999 Civic "
+                "Center Drive, "
+                '<a href="tel:+18475888420">847-588-8420</a>, Monday to Friday '
+                "8:30 a.m. to 5 p.m. Maine Township, whose office is at 1700 Ballard "
+                "Road in Park Ridge, says of the program: &ldquo;No paper applications "
+                "are available. Please call us to schedule your appointment and obtain "
+                "a list of documents needed.&rdquo; Its main number is "
+                '<a href="tel:+18472972510">847-297-2510</a>. Skokie&rsquo;s help is '
+                "for Skokie residents; before going to Niles or Maine Township, ask "
+                "whether your parent&rsquo;s address is one they serve. The "
+                '<a href="/guides/skokie-who-to-call/">Skokie</a>, '
+                '<a href="/guides/niles-who-to-call/">Niles</a> and '
+                '<a href="/guides/park-ridge-who-to-call/">Park Ridge</a> pages list '
+                "the other local offices for older adults.</p>",
                 "<p>If the real question is whether your parent can still "
                 "get around safely enough for a free bus or train ride to "
                 'matter, the <a href="/">free six-question assessment</a> '
@@ -12086,7 +12163,7 @@ GUIDES = [
                    "<a href=\"/downloads/evanston-who-to-call.pdf\">one-page "
                    "printable sheet</a>."),
         "sources": srcs("idph_ccr", "idph_ccr_form", "progresscil_home", "progresscil_services", "progresscil_faq",
-                        "evanston_senior_services", "evanston_senior_resources",
+                        "evanston_senior_services", "evanston_senior_resources", "evanston_access", "nita_accessible_transit", "nita_fares", "hfs_nemt",
                         "levy_center", "idoa_helpline", "idoa_ccp",
                         "idoa_aps_program", "idoa_abuse_reporting",
                         "evanston_ombudsman", "evanston_dementia",
@@ -12250,6 +12327,29 @@ GUIDES = [
                 "the snow shoveling program as a way of circumventing City "
                 "requirements regarding snow removal on rental "
                 "properties.&rdquo;</p>"
+            ]),
+            # 24 Dec 2026 (ESCG worker ACQ-1600): rides, with the link to the live transportation guide; no figure added.
+            ("Your parent has stopped driving", [
+                "<p>Getting to the doctor and the shops has its own programs, each "
+                "with its own rules. Pace runs ADA paratransit for riders the "
+                "Northern Illinois Transit Authority (NITA) has certified. A parent "
+                "on Illinois Medicaid gets rides to medical appointments through "
+                "the managed care plan, or, if not in a plan, from the providers "
+                "on the list the State&rsquo;s vendor, Transdev, gives out. The "
+                "City&rsquo;s Access Evanston program includes a Subsidized "
+                "Transportation Program, listed for residents 65 and over, or under "
+                "65 with a disability, who meet its income requirements; the "
+                "City&rsquo;s page also says: &ldquo;The Access Evanston Program is "
+                "available to individuals residing in zip codes 60201 and "
+                "60202.&rdquo; NITA gives free rides on CTA, Metra and Pace "
+                "fixed-route services to riders enrolled in the state&rsquo;s "
+                "Benefit Access Program, and reduced fares on CTA, Metra and Pace "
+                "buses and trains to other riders 65 and over; riders certified for "
+                "ADA paratransit also ride free on those fixed routes, while a "
+                "paratransit trip itself has a fare. "
+                '<a href="/guides/senior-transportation-evanston/">Rides for a '
+                "parent who no longer drives in Evanston</a> sets out who "
+                "qualifies for each, what it costs and whom to call.</p>",
             ]),
             ("Help for you, the caregiver", [
                 "<p>The Illinois Department on Aging says there is a Caregiver "
@@ -19797,6 +19897,9 @@ GUIDES = [
                 "recent state survey; the public inspection records it describes, "
                 "Medicare Care Compare and the state&rsquo;s quarterly reports of "
                 "nursing home violators, cover nursing homes only.</p>",
+                "<p>If you are touring in Evanston, <a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a> are on "
+                "this site.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>The <a href=\"/guides/assisted-living-quote-checklist-illinois/\">"
@@ -19816,9 +19919,11 @@ GUIDES = [
         "reviewed": "2026-12-12",
         "title": "Can an Illinois Assisted Living Give Your Parent's Medications?",
         "h1": "Can an Illinois assisted living give my parent&rsquo;s medications, including insulin?",
-        "desc": ("Illinois law sets three levels of medication help in assisted "
-                 "living, says who may give medications, and has a rule for "
-                 "insulin injections. What to ask."),
+        # 24 Dec 2026 (ESCG worker ACQ-1632): the description gives the answer first. One change on this page, so
+        # the Search Console read 28 days later means something.
+        "desc": ("It depends on the community: Illinois makes medication help "
+                 "optional in licensed assisted living. Who may give medications, "
+                 "the insulin rule, and what to ask."),
         "intent": "can assisted living give medications insulin Illinois",
         "answer": ("It depends on what the community offers. Under the Illinois "
                    "Assisted Living and Shared Housing Act, medication reminders, "
@@ -20306,6 +20411,9 @@ GUIDES = [
                 "</ul>",
                 "<p>Ask every community the same questions, so the answers can be "
                 "compared side by side. <a href=\"/downloads/senior-living-tour-checklist.pdf\">The printable tour checklist</a> gives each of up to three communities its own column.</p>",
+                "<p>If you are touring in Evanston, <a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a> are on "
+                "this site.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p><a href=\"/guides/levels-of-senior-care-explained/\">The levels of "
@@ -21187,9 +21295,11 @@ GUIDES = [
         "reviewed": "2026-12-13",
         "title": "Can Mom Still Come and Go From an Illinois Assisted Living?",
         "h1": "Can my parent still come and go, keep a car and have visitors in an Illinois assisted living?",
-        "desc": ("What Illinois law protects for an assisted living resident, what "
-                 "each community sets in its own contract, and tour questions on "
-                 "cars, guests and signing out."),
+        # 24 Dec 2026 (ESCG worker ACQ-1632): the description gives the answer first. One change on this page, so
+        # the Search Console read 28 days later means something.
+        "desc": ("In licensed Illinois assisted living, a resident keeps the right to "
+                 "24-hour access and to privacy with visitors; cars and signing "
+                 "out are set by each contract."),
         "intent": "can you come and go as you please in assisted living",
         "answer": ("For a licensed assisted living or shared housing "
                    "establishment (not a Supportive Living community, which "
@@ -21382,6 +21492,9 @@ GUIDES = [
                 "</ul>",
                 "<p>Ask the same questions at every community you visit, so "
                 "the answers can be compared side by side.</p>",
+                "<p>If you are touring in Evanston, <a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a> are on "
+                "this site.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>The <a href=\"/guides/assisted-living-quote-checklist-illinois/\">"
@@ -21402,9 +21515,11 @@ GUIDES = [
         "reviewed": "2026-12-13",
         "title": "What Must Every Illinois Assisted Living Provide?",
         "h1": "What must every Illinois assisted living provide, and what can cost extra?",
-        "desc": ("The six services Illinois requires of every licensed assisted "
-                 "living, what the rules say about meals and the apartment, and "
-                 "how to spot the extras on a quote."),
+        # 24 Dec 2026 (ESCG worker ACQ-1632): the description gives the answer first. One change on this page, so
+        # the Search Console read 28 days later means something.
+        "desc": ("Every licensed Illinois assisted living must provide 3 meals a day, "
+                 "housekeeping, laundry, 24-hour security, an emergency call "
+                 "system and daily-living help."),
         "intent": "what services are included in assisted living",
         "answer": ("Illinois law lists six &ldquo;mandatory services&rdquo; that "
                    "every licensed assisted living and shared housing "
@@ -21636,6 +21751,9 @@ GUIDES = [
                 "</ul>",
                 "<p>Ask the same questions at every community you visit, so the "
                 "answers can be compared side by side.</p>",
+                "<p>If you are touring in Evanston, <a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a> are on "
+                "this site.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>The <a href=\"/guides/assisted-living-quote-checklist-illinois/\">"
@@ -22174,6 +22292,10 @@ GUIDES = [
                 "href=\"/guides/illinois-memory-care-assisted-living/\">The memory "
                 "care guide</a> explains the training and disclosure Illinois "
                 "requires.</p>",
+                "<p>If you are looking in Evanston, this site has "
+                "<a href=\"/guides/memory-care-evanston/\">how to check memory care in Evanston</a> "
+                "and <a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a>.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p><a href=\"/guides/levels-of-senior-care-explained/\">The levels "
@@ -23230,6 +23352,9 @@ GUIDES = [
                 "complaint about an Illinois care facility</a> explains the state "
                 "routes. This page explains Illinois law in plain words from the "
                 "sources listed below; it is not legal advice.</p>",
+                "<p>If you are touring in Evanston, <a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a> are on "
+                "this site.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p><a href=\"/guides/what-illinois-assisted-living-must-provide/\">What "
@@ -23717,6 +23842,9 @@ GUIDES = [
                 "assessment</a> on this site walks through that question. It "
                 "asks for no name, no email and no phone number to see results, "
                 "and your answers never leave your device.</p>",
+                "<p>If you are touring in Evanston, <a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a> are on "
+                "this site.</p>",
             ]),
         ],
     },
@@ -23789,6 +23917,10 @@ GUIDES = [
                 "Illinois requires of memory care in an assisted living "
                 "community</a> covers the state&rsquo;s training and disclosure "
                 "rules to check at the same visit.</p>",
+                "<p>If you are looking in Evanston, this site has "
+                "<a href=\"/guides/memory-care-evanston/\">how to check memory care in Evanston</a> "
+                "and <a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a>.</p>",
             ]),
             ("Medicare: when it starts before 65, and what it will not pay for", [
                 "<p>Medicare.gov says that someone under 65 with a disability "
@@ -24419,6 +24551,12 @@ GUIDES = [
                 "Ombudsman Program is free. This page explains Illinois rules in "
                 "plain words from the sources listed below; it is not legal "
                 "advice.</p>",
+                "<p>If you are looking in Evanston, this site has "
+                "<a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">the assisted living and shared housing "
+                "establishments IDPH&rsquo;s lookup lists in Evanston</a>, "
+                "<a href=\"/guides/memory-care-evanston/\">how to check memory care in Evanston</a> "
+                "and <a href=\"/guides/nursing-homes-evanston/\">how to check a nursing home in "
+                "Evanston</a>.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p><a href=\"/guides/what-illinois-assisted-living-must-provide/\">What "
@@ -24590,7 +24728,9 @@ GUIDES = [
                            "the Illinois Department of Public Health&rsquo;s "
                            "complaint hotline hours, read on 19 December 2026, "
                            "and Elderwerks Educational Services&rsquo;, read on 22 December 2026"),
-        "title": "Who to Call in Skokie When a Parent Needs Help",
+        # 24 Dec 2026 (ESCG worker ACQ-1632): the title carries the words of the search it is shown for, skokie senior services. One change on this page, so
+        # the Search Console read 28 days later means something.
+        "title": "Skokie Senior Services: Who to Call When a Parent Needs Help",
         "h1": "Who to call in Skokie when an older parent needs help",
         "desc": ("Public offices that help Skokie families with an older "
                  "parent: Village human services, Niles Township, the Senior "
@@ -25802,9 +25942,11 @@ GUIDES = [
     },
     {
         "slug": "senior-transportation-evanston",
-        "reviewed": "2026-12-23",
+        "reviewed": "2026-12-24",
         "listed": "2026-12-18",
-        "title": "Rides for a Parent Who No Longer Drives in Evanston",
+        # 24 Dec 2026 (ESCG worker ACQ-1632): the title carries senior transportation, words the page never used. One change on this page, so
+        # the Search Console read 28 days later means something.
+        "title": "Senior Transportation in Evanston: Rides When a Parent Stops Driving",
         "h1": "My parent in Evanston has stopped driving. How do they get to the doctor and the shops?",
         "desc": ("Pace ADA paratransit, Medicaid rides to appointments, Access Evanston "
                  "taxi coupons and debit card, free and reduced transit fares, and when "
@@ -25817,7 +25959,8 @@ GUIDES = [
                    "for riders certified by the Northern Illinois Transit Authority "
                    "(NITA); a parent in an Illinois Medicaid managed care plan books rides "
                    "to medical appointments through the plan, and one on fee-for-service "
-                   "Medicaid gets a list of ride providers from Transdev; the "
+                   "Medicaid gets a list of ride providers from Transdev and needs "
+                   "Transdev&rsquo;s prior authorization for the trip; the "
                    "City&rsquo;s Access Evanston program offers $5 taxi coupons or a "
                    "City-matched transportation debit card to enrolled residents; NITA "
                    "gives reduced fares to riders 65 and over and free rides to those "
@@ -25827,7 +25970,7 @@ GUIDES = [
                    "costs and may need prior approval)."),
         "sources": srcs("nita_accessible_transit", "nita_fares",
                         "idoa_benefit_access_ridefree", "idoa_benefit_access_faq",
-                        "evanston_access", "hfs_nemt", "mambulance", "mcompare_ma", "pace_ada_guide"),
+                        "evanston_access", "hfs_nemt", "hfs_nemt_handbook", "mambulance", "mcompare_ma", "pace_ada_guide"),
         "body": [
             ("Pace ADA paratransit, and how a parent gets certified", [
                 "<p>NITA describes ADA paratransit as &ldquo;a shared ride, advanced "
@@ -25913,6 +26056,50 @@ GUIDES = [
                 "877-725-0569. HFS is plain about what that call does: &ldquo;Transdev "
                 "does not schedule transportation but can provide a list of providers "
                 "to contact.&rdquo;</p>",
+                "<p><strong>Before booking a fee-for-service ride, get the trip approved.</strong> "
+                "HFS&rsquo;s handbook for transportation providers says: &ldquo;PA is required "
+                "for NEMT services to and from a source of medical care covered by the "
+                "Department&rsquo;s Medical Programs.&rdquo; PA means prior authorization, "
+                "and HFS contracts with Transdev to decide those requests. Your parent does "
+                "not have to make the call alone: &ldquo;To request a PA, a customer or "
+                "their designated representative, transportation provider, or medical "
+                "provider should contact Transdev.&rdquo; Ask early, because &ldquo;Requests "
+                "for PAs must be made at least seven (7) business days prior to the date "
+                "the transportation service is needed.&rdquo; For a single trip, the "
+                "handbook gives Transdev&rsquo;s Participant Line, 877-725-0569, Monday "
+                "through Friday, 8 AM to 5 PM, excluding major holidays. If you call for "
+                "your parent, Transdev asks for their Recipient Identification Number "
+                "(RIN) and for &ldquo;The customer&rsquo;s authorization to speak with the "
+                "person calling for them, if that is the situation.&rdquo; It also asks "
+                "for the pick-up address and phone number, the appointment date and time, "
+                "the doctor&rsquo;s name and the general reason for the visit, the "
+                "destination&rsquo;s name, address and phone number, any reason your "
+                "parent cannot use public or other transportation, whether they use a "
+                "walker, wheelchair or cane, and whether they can travel alone or need an "
+                "attendant. Repeat trips "
+                "to the same place more than three times a month (dialysis, for example) "
+                "can have a standing approval, but &ldquo;Standing PA requests are not "
+                "accepted by telephone.&rdquo; The handbook says they may be faxed to "
+                "630-873-1450 or sent by the ride company through Transdev&rsquo;s "
+                "PassPORT portal, with the medical documentation, at least seven business "
+                "days before the treatments begin. If your parent learns before the trip "
+                "that the appointment has been cancelled, the handbook says &ldquo;every "
+                "effort should be made to contact Transdev and cancel the request.&rdquo; "
+                "To change or correct an approval: &ldquo;When a change or correction to "
+                "a PA is necessary, Transdev must be contacted via telephone.&rdquo; If a "
+                "trip could not be approved beforehand, the handbook says "
+                "&ldquo;post authorization must be requested&rdquo;, and a request sent "
+                "to Transdev more than 30 calendar days after the trip is denied; HFS "
+                "itself considers a later request, sent by the ride company, only in "
+                "two narrow cases: a Medicaid application still pending on the day of the "
+                "trip (then within 90 calendar days of the approval notice), or a parent "
+                "who did not tell the ride company they had Medicaid (then within six "
+                "months of the trip, with the bills or collection letters the ride "
+                "company mailed your parent each month attached). It "
+                "also says an approval &ldquo;does not include any determination "
+                "of the patient&rsquo;s eligibility and does not guarantee payment.&rdquo; "
+                "A parent in a managed care plan follows the plan&rsquo;s own rules, "
+                "through the number on the membership card.</p>",
                 "<p>HFS says a parent in managed care will have had an enrollment "
                 "packet and a membership card from the plan. If you know your parent "
                 "is in a plan but not which one, HFS gives an automated line, "
@@ -26412,7 +26599,14 @@ GUIDES = [
                    "endangered.&rdquo; A parent who is able to decide can also "
                    "say no to help."),
         "sources": srcs("cje_hoarding_guide", "idoa_self_neglect_brochure",
-                        "idoa_abuse_reporting", "idoa_aps_after_report"),
+                        "idoa_abuse_reporting", "idoa_aps_after_report",
+                        "mfs_aps"),
+        # 24 Dec 2026 (ESCG worker ACQ-1609): the APS line's hours for Evanston
+        # and Niles Township come from Metropolitan Family Services' own APS
+        # page (9 am, not the 2024 task force guide's 8:30am, which its page
+        # gives for the City of Chicago).
+        "figures_except": ("the hours of Metropolitan Family Services&rsquo; "
+                           "APS line, read from its own APS page on 24 December 2026"),
         "body": [
             ("What the local task force's guide says to look for", [
                 "<p>The Skokie Hoarding Task Force&rsquo;s 2024 guide, published "
@@ -26456,9 +26650,13 @@ GUIDES = [
                 "other questions about adults aged 60 or older, CJE SeniorLife "
                 "at 773-508-1000 and North Shore Senior Center at 847-864-3721. "
                 "For Adult Protective Services it names Metropolitan Family "
-                "Services, whose area includes Evanston and Skokie: its APS line, "
-                "312-986-4332, is listed for Monday to Friday, 8:30am to 5pm, "
-                "and its Skokie office at 847-425-7500. Outside those hours the "
+                "Services, with its APS line, 312-986-4332, and its Skokie "
+                "office at 847-425-7500. Metropolitan Family Services&rsquo; own "
+                "APS page, read on 24 December 2026, says it takes reports for "
+                "adults aged 60 or older, and adults aged 18 to 59 with a "
+                "disability, living in &ldquo;the City of Evanston and Niles "
+                "Township&rdquo;, and gives the hours of that line for them as "
+                "&ldquo;M-F 9 am to 5 pm&rdquo;. Outside those hours the "
                 "state&rsquo;s 24-hour hotline below is the number.</p>",
                 "<p>Not sure it is serious enough? The task force guide says "
                 "&ldquo;It is always useful to call (without giving the "
@@ -30370,6 +30568,9 @@ GUIDES = [
         "bridge": ("A list of Winnetka offices can point you to the right desk; "
                    "it cannot say how much help your parent needs each day."),
         "reviewed": "2026-12-22",
+        "figures_except": ("the Winnetka-Northfield Public Library District&rsquo;s "
+                           "home delivery details and number, read from its own page "
+                           "on 24 December 2026"),
         "title": "Who to Call in Winnetka When a Parent Needs Help",
         "h1": "Who to call in Winnetka when an older parent needs help",
         "desc": ("Public offices for Winnetka families with an older parent: "
@@ -30393,7 +30594,7 @@ GUIDES = [
                    "Complaint Hotline, 1-800-252-4343."),
         "sources": srcs("nssc_support", "nssc_caregiver", "nssc_memory",
                         "nssc_how", "win_police", "win_faq", "win_walkin",
-                        "win_meds", "idoa_helpline", "idoa_aps_program",
+                        "win_meds", "wnpld_delivery", "idoa_helpline", "idoa_aps_program",
                         "idoa_abuse_reporting", "idoa_ombudsman_regions"),
         "body": [
             ("Not sure where to start", [
@@ -30466,6 +30667,19 @@ GUIDES = [
                 "medications.&rdquo; For liquid medication, the Village says "
                 "to &ldquo;check with your prescribing pharmacy&rdquo; for a "
                 "place that accepts it.</p>",
+                "<p><strong>Library books at home.</strong> The "
+                "Winnetka-Northfield Public Library District says: &ldquo;Home "
+                "delivery of library materials is available to all "
+                "Winnetka-Northfield Public Library District cardholders in good "
+                "standing, with priority given to individuals who are unable to "
+                "visit the library for any reason.&rdquo; It adds: &ldquo;Items "
+                "are delivered weekly depending on staff availability.&rdquo; "
+                "To sign up, fill in the form on the library&rsquo;s Home "
+                "Delivery page, which asks for the cardholder&rsquo;s library "
+                "card number; the library says: &ldquo;After submission, library "
+                "staff will contact you by phone or email with next "
+                "steps.&rdquo; For questions it gives "
+                '<a href="tel:+18473865273">847-386-5273</a>.</p>',
             ]),
             ("Your parent may be unsafe, abused, neglected or exploited", [
                 "<p>If someone is in danger right now, call 911 first.</p>",
@@ -30580,7 +30794,7 @@ GUIDES = [
                    "its own route to non-emergency rides. Whether an assisted living "
                    "or a nursing home is right turns on the care your parent needs, "
                    "so ask each one how it handles dialysis days."),
-        "sources": srcs("medicare_dialysis", "mambulance", "hfs_nemt",
+        "sources": srcs("medicare_dialysis", "mambulance", "hfs_nemt", "hfs_nemt_handbook",
                         "medicare_dfc_checklist", "mcompare", "idph_al_div",
                         "medicare_esrd_basics"),
         "body": [
@@ -30669,6 +30883,50 @@ GUIDES = [
                 "live agent. For more help, HFS gives an email address, "
                 '<a href="mailto:HFS.Transportation@illinois.gov">HFS.Transportation@illinois.gov</a>.'
                 "</p>",
+                "<p><strong>Before booking a fee-for-service ride, get the trip approved.</strong> "
+                "HFS&rsquo;s handbook for transportation providers says: &ldquo;PA is required "
+                "for NEMT services to and from a source of medical care covered by the "
+                "Department&rsquo;s Medical Programs.&rdquo; PA means prior authorization, "
+                "and HFS contracts with Transdev to decide those requests. Your parent does "
+                "not have to make the call alone: &ldquo;To request a PA, a customer or "
+                "their designated representative, transportation provider, or medical "
+                "provider should contact Transdev.&rdquo; Ask early, because &ldquo;Requests "
+                "for PAs must be made at least seven (7) business days prior to the date "
+                "the transportation service is needed.&rdquo; For a single trip, the "
+                "handbook gives Transdev&rsquo;s Participant Line, 877-725-0569, Monday "
+                "through Friday, 8 AM to 5 PM, excluding major holidays. If you call for "
+                "your parent, Transdev asks for their Recipient Identification Number "
+                "(RIN) and for &ldquo;The customer&rsquo;s authorization to speak with the "
+                "person calling for them, if that is the situation.&rdquo; It also asks "
+                "for the pick-up address and phone number, the appointment date and time, "
+                "the doctor&rsquo;s name and the general reason for the visit, the "
+                "destination&rsquo;s name, address and phone number, any reason your "
+                "parent cannot use public or other transportation, whether they use a "
+                "walker, wheelchair or cane, and whether they can travel alone or need an "
+                "attendant. Repeat trips "
+                "to the same place more than three times a month (dialysis, for example) "
+                "can have a standing approval, but &ldquo;Standing PA requests are not "
+                "accepted by telephone.&rdquo; The handbook says they may be faxed to "
+                "630-873-1450 or sent by the ride company through Transdev&rsquo;s "
+                "PassPORT portal, with the medical documentation, at least seven business "
+                "days before the treatments begin. If your parent learns before the trip "
+                "that the appointment has been cancelled, the handbook says &ldquo;every "
+                "effort should be made to contact Transdev and cancel the request.&rdquo; "
+                "To change or correct an approval: &ldquo;When a change or correction to "
+                "a PA is necessary, Transdev must be contacted via telephone.&rdquo; If a "
+                "trip could not be approved beforehand, the handbook says "
+                "&ldquo;post authorization must be requested&rdquo;, and a request sent "
+                "to Transdev more than 30 calendar days after the trip is denied; HFS "
+                "itself considers a later request, sent by the ride company, only in "
+                "two narrow cases: a Medicaid application still pending on the day of the "
+                "trip (then within 90 calendar days of the approval notice), or a parent "
+                "who did not tell the ride company they had Medicaid (then within six "
+                "months of the trip, with the bills or collection letters the ride "
+                "company mailed your parent each month attached). It "
+                "also says an approval &ldquo;does not include any determination "
+                "of the patient&rsquo;s eligibility and does not guarantee payment.&rdquo; "
+                "A parent in a managed care plan follows the plan&rsquo;s own rules, "
+                "through the number on the membership card.</p>",
                 "<p><strong>Ask the dialysis facility.</strong> Medicare&rsquo;s "
                 "checklist for choosing a dialysis facility includes the question "
                 "&ldquo;Can you help me if I have transportation problems?&rdquo;, "
@@ -30752,6 +31010,314 @@ GUIDES = [
                 "recommends none. It is general information, not medical advice: "
                 "your parent&rsquo;s kidney doctor and dialysis team decide the "
                 "treatment.</p>",
+            ]),
+        ],
+    },
+
+    {
+        "slug": "report-illinois-home-care-agency",
+        "bridge": ("Knowing where to report a home care agency is a different "
+                   "question from knowing whether care at home is still the right "
+                   "level of care for your parent."),
+        "reviewed": "2026-12-24",
+        "title": "How to Report an Illinois Home Care Agency: IDPH, Ombudsman or APS",
+        "h1": "How do you report a home care agency in Illinois?",
+        "desc": ("How to report a licensed home care agency to IDPH in Illinois, "
+                 "and when the Home Care Ombudsman or Adult Protective Services is "
+                 "the right line instead."),
+        "intent": "how-to / safety",
+        "answer": ("<strong>A complaint about a licensed home care agency goes to the "
+                   "Illinois Department of Public Health (IDPH).</strong> Its Central "
+                   "Complaint Registry hotline is <strong>800-252-4343</strong>, and a "
+                   "complaint can also be made online, by mail, by fax or by email. "
+                   "IDPH says complaints may be filed by patients, family members, "
+                   "caregivers, staff or advocacy groups, and that &ldquo;Complaints "
+                   "may be filed anonymously.&rdquo; Suspected abuse, neglect or "
+                   "exploitation of an older person at home is a separate report, to "
+                   "the Department on Aging&rsquo;s Adult Protective Services hotline, "
+                   "<strong>1-866-800-1409</strong>."),
+        "sources": srcs("dph_complaints", "dph_complaint_form", "dph_home_services",
+                        "dph_home_health", "dph_placement", "dph_home_services_faq", "medicare_complaints",
+                        "idoa_hco", "idoa_aps_program"),
+        "body": [
+            ("Which kind of agency it is", [
+                "<p>IDPH licenses three kinds of home care agency, plus placement "
+                "agencies, and families often do not know which one is in the house. "
+                "A <strong>home "
+                "services</strong> agency sends help with daily living: IDPH lists "
+                "assistance with activities of daily living, housekeeping, personal "
+                "laundry and companionship, and says plainly that &ldquo;Home "
+                "services are not medical.&rdquo; A <strong>home health</strong> "
+                "agency, in IDPH&rsquo;s description, provides skilled nursing "
+                "services and at least one other home health service, under a plan "
+                "of treatment prescribed by a physician, podiatrist or health care "
+                "professional. <strong>Home nursing</strong> agencies are the third "
+                "kind, licensed under the same Illinois act. If you are not sure "
+                "which license your parent&rsquo;s agency holds, ask it; IDPH&rsquo;s "
+                "pages for home health and home services agencies each link to a "
+                "directory of licensed agencies. A <strong>placement</strong> agency "
+                "is different again: IDPH describes a home services placement agency "
+                "as one that places workers who provide home services as employees of "
+                "the client, and it licenses home nursing placement agencies too.</p>",
+                "<p>The answer matters less than families fear. IDPH&rsquo;s pages "
+                "for home services, home health and placement agencies all send "
+                "anyone with a complaint to the same complaint section of its "
+                "website.</p>",
+            ]),
+            ("How to file with IDPH", [
+                "<p>IDPH&rsquo;s complaint page lists five ways to file:</p>"
+                "<ul>"
+                "<li><strong>Phone:</strong> the Central Complaint Registry "
+                "hotline, 800-252-4343, Monday to Friday, 8:30 a.m. to 4:30 p.m. "
+                "(TTY 800-547-0466). IDPH&rsquo;s current complaint form lists the "
+                "same number as available 24 hours a day, 7 days a week.</li>"
+                "<li><strong>Online:</strong> through the OHCR Portal, by "
+                "selecting File a Complaint.</li>"
+                "<li><strong>Mail:</strong> the Health Care Facilities Complaint "
+                "Form, to the Office of Health Care Regulation, Central Complaint "
+                "Registry, 525 W. Jefferson St., Ground Floor, Springfield, IL "
+                "62761-0001.</li>"
+                "<li><strong>Fax:</strong> the same form, to 217-524-8885.</li>"
+                "<li><strong>Email:</strong> the same form, to "
+                "DPH.CCR@illinois.gov.</li>"
+                "</ul>",
+                "<p>The form itself says that forms sent after 4:30 p.m. are not "
+                "seen until the next business day, and that if a person&rsquo;s "
+                "immediate health or safety is at risk you should call 800-252-4343 "
+                "to speak with an IDPH representative. If your parent is in "
+                "immediate danger, call 911 first.</p>",
+            ]),
+            ("What to have ready", [
+                "<p>IDPH says it needs to know &ldquo;the who, what, when, where "
+                "and how.&rdquo; For a home care agency that means: your "
+                "parent&rsquo;s name, the agency&rsquo;s name and city, the "
+                "caregivers involved, what happened and when, how your parent was "
+                "harmed or could have been harmed, and how the agency responded "
+                "when you raised it. Write down dates of missed visits and keep "
+                "copies of any care plan or schedule the agency gave you.</p>",
+                "<p>On your own name, IDPH states: &ldquo;The identity of the "
+                "complainant is not disclosed to the facility by the "
+                "Department.&rdquo; You may give a name, address and phone number, "
+                "and IDPH says that information is required if you want written "
+                "notice that the complaint was received and of the outcome of the "
+                "investigation. The form adds that without an address the complaint "
+                "is filed as anonymous and no response will be available.</p>",
+            ]),
+            ("What happens next", [
+                "<p>IDPH says all complaints are logged and reviewed, and that "
+                "&ldquo;Complaints are investigated on a priority basis.&rdquo; "
+                "In its words, &ldquo;Depending on the nature, scope, and severity "
+                "of the complaint allegations, the investigation may take from a "
+                "few days or weeks, to several months.&rdquo; The form asks you to "
+                "allow up to 120 days for the written response.</p>",
+                "<p>To check on a complaint about a home care agency, IDPH gives "
+                "its Division of Health Care Facilities and Programs, 217-782-7412, "
+                "for complaints that are not about long-term care; it notes this is "
+                "not a toll-free call. Have the agency&rsquo;s name and location, "
+                "and your complaint number if you were given one.</p>",
+            ]),
+            ("If Medicare pays for the home health care", [
+                "<p>For a home health agency, Medicare.gov&rsquo;s complaint page "
+                "starts one step earlier: &ldquo;Call the home health agency and "
+                "ask to speak to the administrator.&rdquo; If that does not resolve "
+                "it, the page says to call your state home health hotline, and "
+                "that the agency should give you that number when services start. "
+                "In Illinois, IDPH&rsquo;s complaint page lists home health agencies "
+                "among the providers its Central Complaint Registry covers, at "
+                "800-252-4343. "
+                "For a problem with the quality of care itself from a Medicare "
+                "provider, such as a drug error, the same page names the "
+                "Beneficiary and Family Centered Care Quality Improvement "
+                "Organization (BFCC-QIO), run for Medicare by Commence Health or "
+                "Acentra depending on the state, and says 1-800-MEDICARE "
+                "(1-800-633-4227) can give you the contact for your State Survey "
+                "Agency. If your parent is in a Medicare health or drug plan and the "
+                "problem is with the plan itself, the same page says to use the "
+                "Medicare Complaint Form or follow the instructions in the "
+                "plan&rsquo;s membership materials. What Medicare covers at home is "
+                "in <a href=\"/guides/medicare-home-health-care/\">Does Medicare "
+                "pay for home health care?</a></p>",
+            ]),
+            ("When a different line is the right one", [
+                "<p><strong>Abuse, neglect or exploitation.</strong> The Illinois "
+                "Department on Aging runs a statewide, 24-hour Adult Protective "
+                "Services hotline, 1-866-800-1409 (Illinois Relay 711), for "
+                "suspected abuse, neglect, exploitation and self-neglect of an "
+                "older person living in the community. IDPH&rsquo;s own licensing "
+                "pages point agencies to the same hotline for abuse, neglect and "
+                "financial exploitation. See "
+                "<a href=\"/guides/illinois-elder-abuse-reporting/\">what to do "
+                "about suspected elder abuse at home</a>.</p>",
+                "<p><strong>Care arranged through a Medicaid waiver or a dual "
+                "eligible plan.</strong> The Department on Aging&rsquo;s Home Care "
+                "Ombudsman Program helps people whose in-home services come through "
+                "a Dual Eligible Special Needs Plan or certain Home and Community "
+                "Based Services waivers, including with a grievance against an "
+                "in-home service provider. Call the Senior HelpLine, "
+                "1-800-252-8966, press 4 and ask for a Home Care Ombudsman; more in "
+                "<a href=\"/guides/illinois-home-care-ombudsman-program/\">what to "
+                "do when in-home care isn&rsquo;t working</a>.</p>",
+                "<p><strong>A caregiver you hired yourself.</strong> A person hired "
+                "directly is not an agency, so the agency route does not fit, though "
+                "if a licensed placement agency found the caregiver, that agency can "
+                "be reported to IDPH in the same way; "
+                "<a href=\"/guides/illinois-home-caregiver-background-check/\">is "
+                "it safe to hire a caregiver directly?</a> covers the checks "
+                "Illinois tells families to make.</p>",
+                "<p><strong>An assisted living or nursing home.</strong> That is a "
+                "facility complaint, covered in "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to "
+                "report a problem at an Illinois care facility</a>.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>A complaint can fix a missed visit or a careless caregiver. It "
+                "cannot tell you whether your parent now needs more help than an "
+                "agency visit can give. "
+                "<a href=\"/guides/home-care-or-assisted-living-illinois/\">Home "
+                "care or assisted living?</a> sets out how families weigh that, and "
+                "the free <a href=\"/\">six-question assessment</a> on this site "
+                "asks for no name, no email and no phone number, and keeps your "
+                "answers on your device.</p>",
+                "<p>This page names no agency and recommends none. It is general "
+                "information, not legal advice.</p>",
+            ]),
+        ],
+    },
+
+    {
+        "slug": "hospital-discharge-who-to-call-evanston",
+        "bridge": ("These numbers get you to the people planning the discharge; "
+                   "they cannot tell you what kind of care your parent needs next."),
+        "reviewed": "2026-12-24",
+        "title": "Who to Call at the Hospital When a Parent's Discharge Is Coming",
+        "h1": "Who to call at a hospital near Evanston when a parent&rsquo;s discharge is coming",
+        "desc": ("Case management, social services, patient experience and "
+                 "financial assistance numbers at hospitals near Evanston, and "
+                 "the Medicare fast appeal."),
+        "intent": "local / first call",
+        "answer": ("<strong>Ask for the hospital&rsquo;s case management or social "
+                   "services staff as soon as you hear a discharge date.</strong> "
+                   "They plan the discharge. Endeavor Health, which runs Evanston, "
+                   "Skokie, Glenbrook, Highland Park and Swedish hospitals, says a "
+                   "patient has the right to receive instructions about the care "
+                   "needed after discharge, including names and contact "
+                   "information. Saint Francis Hospital in Evanston says a patient "
+                   "has the right to be involved in the discharge plan and to file "
+                   "a grievance if they feel they are being discharged too early. "
+                   "If your parent is in the hospital on Medicare (Original "
+                   "Medicare or a Medicare health plan such as Medicare Advantage) "
+                   "and you think the discharge is too soon, the notice called the "
+                   "Important Message from Medicare explains how to ask for a fast "
+                   "appeal, no later than the day of the scheduled discharge; "
+                   "Medicare.gov adds that in a Medicare Advantage Plan you can "
+                   "also ask your plan for an appeal, under different rules."),
+        "sources": srcs("endeavor_patient_rights", "endeavor_patient_experience",
+                        "endeavor_financial_assistance", "endeavor_evanston",
+                        "endeavor_skokie", "endeavor_glenbrook",
+                        "endeavor_highland_park", "endeavor_swedish",
+                        "sfh_rights", "sfh_financial", "medicare_fast_appeals",
+                        "medicare_discharge_checklist"),
+        "body": [
+            ("Four kinds of office, and what each is for", [
+                "<p>Medicare&rsquo;s discharge planning checklist says that during a "
+                "stay in a hospital, nursing home or other care setting, "
+                "&ldquo;your doctor and the staff will work with you to plan for "
+                "your discharge&rdquo;, and that a family member or friend who may "
+                "be helping is one of the &ldquo;important members of the planning "
+                "team.&rdquo;</p>",
+                "<p>At a hospital, <strong>case management or social services</strong> "
+                "staff work on that plan with the patient and family: where your "
+                "parent goes next and what help is arranged. <strong>Patient experience</strong> "
+                "(called patient relations or patient advocacy at some hospitals) "
+                "takes concerns and complaints about care. <strong>Financial "
+                "assistance</strong> handles help with the hospital bill. The "
+                "hospital&rsquo;s <strong>main line</strong> reaches any of them "
+                "when a page gives no direct number. The numbers below are the "
+                "ones each hospital prints on its own pages; this page does not "
+                "rank or recommend any hospital.</p>",
+            ]),
+            ("Evanston Hospital (Endeavor Health)", [
+                "<p>2650 Ridge Ave., Evanston. Main line %s. Patient Experience "
+                "and Advocacy: %s. Endeavor&rsquo;s financial assistance page "
+                "gives %s for Evanston, Glenbrook, Highland Park and Skokie "
+                "hospitals. The hospital&rsquo;s own page does not print a case "
+                "management or social services number; ask for it through the "
+                "main line or the nursing unit.</p>"
+                % ('<a href="tel:+18475702000">(847) 570-2000</a>', '<a href="tel:+18475701536">(847) 570-1536</a>', '<a href="tel:+18475705000">(847) 570-5000</a>'),
+            ]),
+            ("Skokie Hospital (Endeavor Health)", [
+                "<p>9600 Gross Point Rd., Skokie. Main line %s. Patient Experience "
+                "and Advocacy: %s. Financial assistance: %s. The hospital&rsquo;s "
+                "own page does not print a case management or social services "
+                "number; ask for it through the main line or the nursing "
+                "unit.</p>" % ('<a href="tel:+18476779600">(847) 677-9600</a>', '<a href="tel:+18479336531">(847) 933-6531</a>', '<a href="tel:+18475705000">(847) 570-5000</a>'),
+            ]),
+            ("Glenbrook Hospital (Endeavor Health)", [
+                "<p>2100 Pfingsten Rd., Glenview. Main line %s. Social services: "
+                "%s. Patient Experience and Advocacy: %s. Financial assistance: "
+                "%s.</p>" % ('<a href="tel:+18476575800">(847) 657-5800</a>', '<a href="tel:+18475702091">(847) 570-2091</a>', '<a href="tel:+18476575603">(847) 657-5603</a>', '<a href="tel:+18475705000">(847) 570-5000</a>'),
+            ]),
+            ("Highland Park Hospital (Endeavor Health)", [
+                "<p>777 Park Ave. West, Highland Park. Main line %s. Social "
+                "services: %s. Patient relations: %s. Financial assistance: "
+                "%s.</p>" % ('<a href="tel:+18474328000">(847) 432-8000</a>', '<a href="tel:+18475702091">(847) 570-2091</a>', '<a href="tel:+18474802882">(847) 480-2882</a>', '<a href="tel:+18475705000">(847) 570-5000</a>'),
+            ]),
+            ("Swedish Hospital (Endeavor Health)", [
+                "<p>5140 N. California Ave., Chicago. General information %s. "
+                "Social services: %s, ext. 1607; the hospital says its social "
+                "services team is made up of licensed social workers. Patient "
+                "Experience and Advocacy: %s. Financial assistance: %s.</p>"
+                % ('<a href="tel:+17738788200">(773) 878-8200</a>', '<a href="tel:+17738788200">(773) 878-8200</a>', '<a href="tel:+17732932273">(773) 293-2273</a>', '<a href="tel:+17739893841">(773) 989-3841</a>'),
+            ]),
+            ("Saint Francis Hospital, Evanston", [
+                "<p>355 Ridge Avenue, Evanston. Main line %s. Its patient rights "
+                "page gives the Case Management Department&rsquo;s number, %s, "
+                "for information about advance health care directives. To file "
+                "a grievance, it says you may write, call or visit the hospital "
+                "at 355 Ridge Avenue or %s, and that the grievance committee "
+                "will send a written response within seven business days. "
+                "Patient Financial Services: %s.</p>"
+                % ('<a href="tel:+18473164000">847-316-4000</a>', '<a href="tel:+18473162230">847-316-2230</a>', '<a href="tel:+18473164000">847-316-4000</a>', '<a href="tel:+17739903289">773-990-3289</a>'),
+            ]),
+            ("Your parent&rsquo;s rights in the discharge", [
+                "<p>Endeavor Health&rsquo;s patient rights page says: &ldquo;You "
+                "have the right to receive instructions regarding any "
+                "post-discharge or post-procedure care, treatment or services and "
+                "provider follow-up appointment(s) you may need including names "
+                "and contact information.&rdquo; It also says a complaint can go "
+                "to the Illinois Department of Public Health, %s.</p>" % '<a href="tel:+18002524343">(800) 252-4343</a>',
+                "<p>Saint Francis Hospital&rsquo;s page says: &ldquo;You have the "
+                "right to be involved in the development and implementation of "
+                "your discharge plan. Upon your request, a friend or family member "
+                "may be provided this information also. You have the right to "
+                "file a grievance if you feel you are being discharged too "
+                "early.&rdquo;</p>",
+            ]),
+            ("If Medicare is paying and the discharge seems too soon", [
+                "<p>Medicare.gov says you &ldquo;may have the right to ask for a "
+                "fast appeal if you think your services are ending too soon (or "
+                "that you&rsquo;re being discharged too soon)&rdquo; from a "
+                "hospital, a skilled nursing facility and some other providers. "
+                "In a hospital, it says to follow the directions on the Important "
+                "Message from Medicare &ldquo;no later than the day you&rsquo;re "
+                "scheduled to be discharged from the hospital.&rdquo; In a "
+                "Medicare Advantage plan, Medicare.gov says you can ask your plan "
+                "for an appeal, but different rules apply. "
+                '<a href="/guides/medicare-fast-appeal-hospital-rehab-discharge/">How '
+                "the fast appeal works</a> has the details.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                '<p>If you think your parent cannot safely go home, see <a '
+                'href="/guides/hospital-discharge-not-safe-to-go-home/">what to do '
+                "when the hospital says your parent is ready to leave</a>. If the "
+                'next step is rehab, see <a href="/guides/rehab-hospital-or-nursing-home-rehab-medicare/">rehab '
+                "hospital or nursing home rehab</a>; if Medicaid will pay for a "
+                'nursing home, see <a href="/guides/illinois-medicaid-pending-nursing-home/">Medicaid '
+                'pending</a>. The one-page <a href="/downloads/hospital-discharge-questions.pdf">discharge '
+                "questions sheet</a> lists what to ask before the day.</p>",
+                "<p>Numbers and addresses are as printed on each hospital&rsquo;s "
+                "own pages on 24 December 2026; hospitals can change them, so the "
+                "sources below link to each page.</p>",
             ]),
         ],
     },
@@ -31135,6 +31701,16 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # Report an Illinois home care agency (ESCG worker ACQ-1613, 24 Dec 2026).
+    "report-illinois-home-care-agency": [
+        "illinois-care-facility-complaint",
+        "illinois-home-care-ombudsman-program",
+        "illinois-home-caregiver-background-check"],
+    # 24 Dec 2026 (ESCG worker ACQ-1629).
+    "hospital-discharge-who-to-call-evanston": [
+        "hospital-discharge-not-safe-to-go-home",
+        "medicare-fast-appeal-hospital-rehab-discharge",
+        "illinois-medicaid-pending-nursing-home"],
     # Parent on dialysis (ESCG worker ACQ-1589, 24 Dec 2026).
     "parent-on-dialysis-assisted-living-or-nursing-home-illinois": [
         "does-medicare-pay-for-senior-care",
@@ -31359,10 +31935,12 @@ RELATED = {
         "illinois-medicaid-pending-nursing-home"],
     # 13 Dec 2026 (ESCG worker ACQ-939): the LGBTQ parent guide replaces
     # illinois-elder-abuse-reporting here (it keeps five other inbound links).
+    # 24 Dec 2026 (ESCG worker ACQ-1624): names the home care agency
+    # reporting guide in place of resident rights (which keeps 7 inbound).
     "illinois-care-facility-complaint": [
         "illinois-who-to-call",
         "lgbtq-parent-assisted-living-illinois",
-        "illinois-nursing-home-resident-rights"],
+        "report-illinois-home-care-agency"],
     # 12 Dec 2026 (ESCG worker ACQ-898): the prepaid funeral guide replaces
     # illinois-medicaid-long-term-care here (it keeps five other inbound links).
     "illinois-medicaid-estate-recovery": [
@@ -31425,8 +32003,10 @@ RELATED = {
         "illinois-care-facility-complaint",
         "illinois-nursing-home-resident-rights",
         "illinois-assisted-living-involuntary-move-out"],
+    # 24 Dec 2026 (ESCG worker ACQ-1624): names the home care agency
+    # reporting guide in place of the elder-abuse guide (which keeps 16 inbound).
     "illinois-home-care-ombudsman-program": [
-        "illinois-elder-abuse-reporting",
+        "report-illinois-home-care-agency",
         "evanston-who-to-call",
         "medicare-home-health-care"],
     "illinois-advance-directive-power-of-attorney": [
@@ -31545,7 +32125,9 @@ RELATED = {
         "memory-care-evanston",
         "couple-different-care-needs-assisted-living-illinois"],
     "hospital-discharge-not-safe-to-go-home": [
-        "parent-keeps-falling-at-home-illinois",
+        # 24 Dec 2026 (ESCG worker ACQ-1629): the hospital who-to-call page
+        # replaces the falls guide here (it keeps three inbound links).
+        "hospital-discharge-who-to-call-evanston",
         "rehab-hospital-or-nursing-home-rehab-medicare",
         # 17 Dec 2026 (ESCG worker ACQ-1241): the heart failure guide replaces
         # home-care-or-assisted-living-illinois here (it keeps seven other inbound links).
@@ -31613,7 +32195,9 @@ RELATED = {
         # 18 Dec 2026 (ESCG worker ACQ-1311): the stroke guide replaces
         # does-medicare-pay-for-senior-care here (it keeps four inbound links).
         "stroke-assisted-living-or-nursing-home-illinois",
-        "medicare-fast-appeal-hospital-rehab-discharge",
+        # 24 Dec 2026 (ESCG worker ACQ-1629): the hospital who-to-call page
+        # replaces the fast appeal guide here (the new page names it).
+        "hospital-discharge-who-to-call-evanston",
         "hospital-discharge-not-safe-to-go-home"],
     # 2026-11-30: adult day care guide (publish batch 20261130-1); named from
     # the Community Care Program and home-care-or-assisted-living guides.
@@ -32330,6 +32914,27 @@ SHARE_GUIDES = (
     # siblings over the holidays.
     "tour-assisted-living-holiday-week-evanston",
 )
+# 24 Dec 2026 (ESCG worker ACQ-1633, research
+# ops/research/audience-and-channels-2026-12-24.md on ops/operator-state): a
+# family rarely decides alone, so the same line stands on every guide where a
+# decision is shared: the library's categories for choosing and checking a
+# community, costs and paying with Medicaid, the guides on moving, and the
+# family-meeting guide. Same words, same tag (ref=sib), nothing collected,
+# nothing new counted.
+SHARE_CATEGORIES = ("Checking a community", "Costs", "Paying with Medicaid")
+SHARE_EXTRA = (
+    "family-meeting-parent-care-siblings-illinois",
+    "how-long-to-move-into-assisted-living-illinois",
+    "parent-belongings-moving-assisted-living-evanston",
+    "parent-move-in-with-you-or-assisted-living-illinois",
+    "moving-parent-to-illinois-from-another-state",
+    "talk-to-parent-about-assisted-living-illinois",
+)
+
+
+def shares(slug):
+    return (slug in SHARE_GUIDES or slug in SHARE_EXTRA
+            or (slug in CARDS and CARDS[slug][0] in SHARE_CATEGORIES))
 
 def share_card(g, head):
     """SHARE CARDS (ACQ-392, 1 Dec 2026): a pasted guide link showed the
@@ -32346,6 +32951,66 @@ def share_card(g, head):
     return re.sub(r'(<meta property="og:image:alt" content=")[^"]*(")',
                   lambda m: m.group(1) + alt.replace('"', "&quot;") + m.group(2),
                   head)
+
+
+# --------------------------------------------------------------------------
+# CLOSING BY STAGE — 24 Dec 2026 (ESCG worker ACQ-1631; research
+# ops/research/conversion-path-2026-12-24.md on ops/operator-state). Every
+# guide ended in the same block, the six questions, whatever the reader's
+# stage. Two kinds of guide now get one more step just above it:
+# - DECISION: a family already comparing assisted living or memory care
+#   near Evanston. The step names the local page and says what is on it,
+#   nothing more; the page itself carries its own disclosure.
+# - CRISIS: a family in discharge week, with days to choose. The step names
+#   the two live pages that give places to check and telephones.
+# The assessment block below it is unchanged (check-guides.js holds it on
+# every guide). No community is named here; nothing new is counted. To undo:
+# revert the commit that adds this.
+# --------------------------------------------------------------------------
+CLOSING_STAGE = {
+    "tour-assisted-living-holiday-week-evanston": "decision",
+    "licensed-assisted-living-evanston-idph-list": "decision",
+    "how-long-to-move-into-assisted-living-illinois": "decision",
+    "assisted-living-quote-checklist-illinois": "decision",
+    "assisted-living-move-in-specials-illinois": "decision",
+    "who-qualifies-for-assisted-living-illinois": "decision",
+    "memory-care-evanston": "decision",
+    "illinois-memory-care-assisted-living": "decision",
+    "hospital-discharge-not-safe-to-go-home": "crisis",
+    "medicare-fast-appeal-hospital-rehab-discharge": "crisis",
+    "rehab-hospital-or-nursing-home-rehab-medicare": "crisis",
+}
+
+
+def closing_stage_block(g):
+    stage = CLOSING_STAGE.get(g["slug"])
+    if stage == "decision":
+        # 24 Dec 2026, per ops/reviews/live/closing-by-stage.md: the page
+        # links the licensed list (it does not hold it), and its one cost
+        # figure is the Illinois statewide median, not an Evanston price. The
+        # licensed-list guide itself is not sent back to the list.
+        first = ("" if g["slug"] == "licensed-assisted-living-evanston-idph-list"
+                 else "a link to the Evanston assisted living establishments in "
+                      "the state&rsquo;s licensing lookup, ")
+        return ('<section class="res__block">\n'
+                '<h2 class="res__h">Ready to compare places in Evanston?</h2>\n'
+                '<p>One page: %sthe Illinois statewide median cost with its '
+                'source (not an Evanston price), six questions for every tour '
+                'and a printable checklist. No sign-up.</p>\n' % first
+                + '<p><a href="%s">Compare assisted living in Evanston</a></p>\n'
+                '</section>\n' % LOCAL_AL_HREF)
+    if stage == "crisis":
+        return ('<section class="res__block">\n'
+                '<h2 class="res__h">If the discharge is days away</h2>\n'
+                '<p><a href="/guides/nursing-homes-evanston/">%s</a> shows how to '
+                'look up an Evanston nursing home or skilled nursing facility on '
+                'Medicare&rsquo;s Care Compare and in the state&rsquo;s records. '
+                '<a href="/guides/evanston-who-to-call/">%s</a> lists the public '
+                'offices and statewide lines, with hours for some of them; some '
+                'answer only on weekdays, so check the hours before you '
+                'call.</p>\n</section>\n'
+                % (CARDS["nursing-homes-evanston"][1], CARDS["evanston-who-to-call"][1]))
+    return ""
 
 
 def build_guide(g):
@@ -32392,11 +33057,14 @@ def build_guide(g):
                      '<a href="/?ref=%s#assessment">Which care fits? 6 '
                      'questions</a> &mdash; about two minutes, no email.</p>'
                      % tag)
-    if g["slug"] in SHARE_GUIDES:
+    if shares(g["slug"]):
         url = "%s/guides/%s/?ref=sib" % (SITE, g["slug"])
+        # 24 Dec 2026 (per ops/reviews/live/sibling-line.md): the title is
+        # unescaped, so an apostrophe in it reaches the message as a character,
+        # never as the entity &rsquo;.
         msg = ("I found this and thought it would help us talk it over: "
-               "%s %s" % (strip_tags(g["h1"]), url))
-        subj = quote("For us to read: " + strip_tags(g["h1"]), safe="")
+               "%s %s" % (unescape(strip_tags(g["h1"])), url))
+        subj = quote("For us to read: " + unescape(strip_tags(g["h1"])), safe="")
         body = quote(msg, safe="")
         extra.append('<p class="bridge__go">Deciding with a brother or sister? '
                      'Send them this page by <a href="mailto:?subject=%s&amp;'
@@ -32431,6 +33099,11 @@ def build_guide(g):
             parts.append(bridge_block(g) + "\n")
     parts.append(sources_block(g) + "\n")
     parts.append(related(g) + "\n")
+    # Optional (24 Dec 2026, ESCG worker ACQ-1631): a closing step that fits
+    # where the reader is, just above the assessment block, which stays
+    # exactly as it is on every guide. A guide not in CLOSING_STAGE renders
+    # exactly as before.
+    parts.append(closing_stage_block(g))
     parts.append('<section class="res__block plan plan--primary">\n'
                  '<h2 class="res__h plan__h">Not sure which level of care applies?</h2>\n'
                  '<p class="plan__lead">Six questions, about two minutes. It asks for no '
@@ -32511,6 +33184,17 @@ def category_count(cat):
 
 
 CARDS = {
+    "report-illinois-home-care-agency": (
+        "Staying at home",
+        "How do you report a home care agency in Illinois?",
+        "The state complaint line for licensed home health, home services "
+        "and home nursing agencies, what to have ready, and when the Home "
+        "Care Ombudsman or Adult Protective Services is the right call."),
+    "hospital-discharge-who-to-call-evanston": (
+        "Getting oriented",
+        "Who to call at the hospital when a discharge is coming",
+        "Case management, social services, patient experience and financial assistance numbers at hospitals near Evanston, as each prints them.",
+    ),
     "parent-on-dialysis-assisted-living-or-nursing-home-illinois": (
         "Medicare",
         "Parent on dialysis: assisted living or nursing home?",
@@ -33396,6 +34080,12 @@ def build_index():
               'when a parent needs help</a> lists them, with a '
               '<a href="/downloads/evanston-who-to-call.pdf">one-page printable '
               'sheet</a>.</p>\n'
+            # 24 Dec 2026 (ACQ-1626): the page for the organizations that pass
+            # a family on, with words to copy and every printable sheet.
+            + '<p class="topics__lead">Sharing these guides with families? '
+              '<a href="/for-organizations/">For organizations</a> has words to '
+              'copy, the printable sheets and which page fits which '
+              'situation.</p>\n'
             + library_toolbar()
             + cards
             + '<p class="lib__more-wrap"><button type="button" '
@@ -33479,7 +34169,8 @@ SOURCING_BODY = [
         "the Northbrook Public Library, the Niles-Maine District Library and the Housing Authority of Cook County, the City of Chicago for "
         "its own senior services, North Shore Senior Center for its own "
         "programs and contacts, the Village of Winnetka for its own "
-        "services, the U.S. Office of Personnel Management for its own "
+        "services, the Winnetka-Northfield Public Library District for its own "
+        "home delivery, the U.S. Office of Personnel Management for its own "
         "federal pay tables, the "
         "HHS Office of Inspector General for its own advisory opinions, Pace Suburban Bus for its own ADA paratransit booking lines and rules, plus the CareScout Cost of Care Survey for "
         "typical "
@@ -33556,8 +34247,301 @@ def build_sourcing():
     for heading, paras in SOURCING_BODY:
         parts.append('<section class="res__block">\n<h2 class="res__h">%s</h2>\n%s\n</section>\n'
                      % (heading, "\n".join(paras)))
+    # 24 Dec 2026 (ACQ-1626): organizations that share the guides find the
+    # words, the sheets and how corrections work on one page.
+    parts.append('<p>Sharing the guides with the families you serve? See '
+                 '<a href="/for-organizations/">For organizations</a>.</p>\n')
     parts.append('<p><a href="/guides/">Back to the care guides</a></p>\n')
     parts.append(FOOT)
+    return "".join(parts)
+
+
+# --------------------------------------------------------------------------
+# FOR ORGANIZATIONS (added 24 Dec 2026, ESCG worker ACQ-1626; the owner, that
+# day: "Make sharing our resources as effortless as possible for
+# organizations."). /for-organizations/ is for the people who pass a family
+# on: a librarian, a hospital or senior center social worker, a parish
+# nurse, an office that keeps a resource page. It gathers what they need to
+# share the guide in one place: words ready to copy, the printable sheets,
+# which page fits which situation, and how to tell us a line is wrong.
+# - It is a general page (ops/operator/disclosure-policy.md, section 2: "A
+#   link to any other guide or printable is a general communication"): it
+#   does not name Westminster Place, links no tour request and does not
+#   link the tour checklist, whose next step is the tour request. Its
+#   footer is the default line alone (foot_disclosure).
+# - The descriptions to copy make no claim the site does not already make:
+#   free, plain English, no email or sign-up, every figure dated and
+#   sourced, no ranking of communities, the default disclosure line.
+# - No form, no new tracking, no logos, and no organization is named as a
+#   user. The copy buttons are a progressive enhancement: they ship hidden
+#   and the small script below reveals them where the browser can copy;
+#   without it the text can still be selected. Nothing is stored or sent.
+# - Every guide named here is looked up in GUIDES by its slug, so a guide
+#   that is renamed keeps its current title here and one that is removed
+#   stops the build.
+# It is not a guide: no GUIDES entry and no card. It is in the sitemap.
+# --------------------------------------------------------------------------
+FOR_ORGS_URL = SITE + "/for-organizations/"
+FOR_ORGS_TITLE = "For organizations: sharing these guides with the families you help"
+
+FOR_ORGS_COPY = [
+    ("One line",
+     "Evanston Senior Care Guide: free, plain-English guides for families of "
+     "older adults in Evanston, Illinois. No email or sign-up."),
+    ("About 30 words",
+     "Evanston Senior Care Guide has free, plain-English guides for families "
+     "of older adults in Evanston and across Illinois: what care costs, what "
+     "Medicare and Medicaid pay, and who to call. No sign-up."),
+    ("About 60 words",
+     "Evanston Senior Care Guide has free, plain-English guides for families "
+     "of older adults in Evanston and across Illinois: what care costs, what "
+     "Medicare and Medicaid pay, and who to call. Every figure is read from a "
+     "government or survey source and dated. It does not rank or recommend "
+     "senior living communities. It is an independent educational resource "
+     "and currently receives no referral fees or commissions."),
+]
+
+# (file, title, what it is for, guide slug behind it)
+FOR_ORGS_SHEETS = [
+    ("evanston-who-to-call.pdf", "Who to call in Evanston",
+     "Evanston&rsquo;s public offices and the statewide hotlines on one page, "
+     "for a desk, a waiting room or a family&rsquo;s refrigerator.",
+     "evanston-who-to-call"),
+    ("hospital-discharge-questions.pdf", "Before the discharge day",
+     "Questions for an Illinois family whose parent may go from the hospital "
+     "to a nursing home or rehab, with the guide behind each line.",
+     "hospital-discharge-not-safe-to-go-home"),
+    ("senior-living-planner.pdf", "Planning a move to senior living",
+     "A one-page planner for the decisions a family makes before a move: "
+     "which setting, what it costs, which kind of contract, what to get in "
+     "writing. Not tied to one town.",
+     None),
+    ("about-my-parent-tour-sheet.pdf", "About my parent",
+     "A page a family fills in once, with a parent&rsquo;s daily help and "
+     "treatments, and takes to every assisted living visit.",
+     "how-long-to-move-into-assisted-living-illinois"),
+    ("holiday-visit-first-steps.pdf", "Changes noticed on a visit: first steps",
+     "For a family that saw changes in a parent and wants to note them and "
+     "take them to the doctor.",
+     "noticed-changes-in-parent-holiday-visit"),
+    ("assisted-living-move-out-notice-checklist.pdf",
+     "A move-out notice from assisted living",
+     "An Illinois checklist for a family whose parent was told to move out "
+     "of an assisted living or shared housing establishment licensed by the "
+     "Illinois Department of Public Health; Supportive Living settings and "
+     "nursing homes follow other rules.",
+     "illinois-assisted-living-involuntary-move-out"),
+    ("assisted-living-rate-letter-checklist.pdf",
+     "A rate increase letter from assisted living",
+     "An Illinois checklist for a family whose parent&rsquo;s assisted living "
+     "or shared housing establishment, licensed by the Illinois Department of "
+     "Public Health, raised the rate; Supportive Living settings and nursing "
+     "homes follow other rules.",
+     "illinois-assisted-living-rate-increase"),
+]
+
+# (the question a family brings, guide slugs, sheet file or None). Taken from
+# ops/proposals/for-professionals-by-situation.md on the loop branch, with
+# the two checklists added.
+FOR_ORGS_SITUATIONS = [
+    # (the question in the guide's own words, guide slugs, sheet file or None,
+    # a note on whom the rules cover or None). 24 Dec 2026, per
+    # ops/reviews/for-organizations.md: the questions are the guide's own
+    # words, so they carry no quotation marks; the abuse line is split by
+    # setting, and the two assisted living lines say which homes they cover.
+    ("Who do we call first?", ["evanston-who-to-call", "illinois-who-to-call"],
+     "evanston-who-to-call.pdf", None),
+    ("The hospital says Mom can go home, and we don&rsquo;t think she&rsquo;s "
+     "safe.", ["hospital-discharge-not-safe-to-go-home"],
+     "hospital-discharge-questions.pdf", None),
+    ("Will Medicare pay for rehab, and for how long?",
+     ["nursing-homes-evanston"], None, None),
+    ("Medicare is paying and the family thinks the hospital or rehab stay is "
+     "ending too soon.", ["medicare-fast-appeal-hospital-rehab-discharge"], None, None),
+    ("Rehab is ending and Mom can&rsquo;t go home: how is a long stay paid?",
+     ["nursing-homes-evanston", "illinois-medicaid-long-term-care"], None, None),
+    ("Does Medicare pay for assisted living or a nursing home?",
+     ["does-medicare-pay-for-senior-care"], None, None),
+    ("Will Medicare send a nurse or aide home?",
+     ["medicare-home-health-care"], None, None),
+    ("What does hospice at home cover?",
+     ["medicare-hospice-benefit-explained"], None, None),
+    ("Dad has dementia: what must a memory care unit provide?",
+     ["illinois-memory-care-assisted-living"], None, None),
+    ("The money will run out: how does Medicaid pay?",
+     ["illinois-medicaid-long-term-care"], None, None),
+    ("Mom is already in assisted living and her money is running out.",
+     ["assisted-living-money-runs-out-illinois"], None, None),
+    ("The assisted living says Dad has to move out.",
+     ["illinois-assisted-living-involuntary-move-out"],
+     "assisted-living-move-out-notice-checklist.pdf",
+     "an assisted living licensed by the Illinois Department of Public "
+     "Health; a Supportive Living setting follows other rules"),
+    ("The assisted living raised Mom&rsquo;s rate.",
+     ["illinois-assisted-living-rate-increase"],
+     "assisted-living-rate-letter-checklist.pdf",
+     "an assisted living licensed by the Illinois Department of Public "
+     "Health; Supportive Living and nursing homes follow other rules"),
+    ("Someone who lives at home may be abused or neglected.",
+     ["illinois-elder-abuse-reporting"], None,
+     "for adults 60 or older, and adults 18 to 59 with disabilities, living "
+     "in the community"),
+    ("The worry is the care in a nursing home or assisted living.",
+     ["illinois-care-facility-complaint"], None, None),
+]
+
+FOR_ORGS_SCRIPT = """<script>
+(function () {
+  if (!navigator.clipboard || !navigator.clipboard.writeText) return;
+  document.querySelectorAll("button[data-copy]").forEach(function (b) {
+    var src = document.getElementById(b.getAttribute("data-copy"));
+    if (!src) return;
+    var label = b.textContent;
+    b.hidden = false;
+    b.addEventListener("click", function () {
+      navigator.clipboard.writeText(src.textContent.replace(/\\s+/g, " ").trim()).then(function () {
+        b.textContent = "Copied";
+        setTimeout(function () { b.textContent = label; }, 2000);
+      }, function () {});
+    });
+  });
+})();
+</script>
+"""
+
+
+def guide_by_slug(slug):
+    for g in GUIDES:
+        if g["slug"] == slug:
+            return g
+    raise SystemExit("for-organizations: no guide with slug %s" % slug)
+
+
+def guide_link(slug):
+    g = guide_by_slug(slug)
+    return '<a href="/guides/%s/">%s</a>' % (slug, g["h1"] if "h1" in g else g["title"])
+
+
+def copy_box(n, label, text):
+    return ('<div class="aside">\n<p class="aside__label">%s</p>\n'
+            '<p id="copy-%d">%s</p>\n'
+            '<p><button type="button" class="btn btn--quiet" data-copy="copy-%d" '
+            'hidden>Copy this text</button></p>\n</div>\n' % (label, n, text, n))
+
+
+def build_for_orgs():
+    canon = FOR_ORGS_URL
+    sheets = {f: t for f, t, _, _ in FOR_ORGS_SHEETS}
+    for f in sheets:
+        assert os.path.isfile(os.path.join("_dist", "downloads", f)), "missing sheet " + f
+    jsonld = ('<script type="application/ld+json">\n{\n'
+              '  "@context": "https://schema.org",\n'
+              '  "@type": "WebPage",\n'
+              '  "name": %s,\n'
+              '  "url": %s,\n'
+              '  "inLanguage": "en-US",\n'
+              '  "isAccessibleForFree": true\n}\n</script>') % (js(FOR_ORGS_TITLE), js(canon))
+    parts = [HEAD.format(
+        title=FOR_ORGS_TITLE,
+        desc=("For libraries, hospitals, senior centers, congregations and offices "
+              "that help families of older adults: words to copy, free printable "
+              "sheets, and which guide fits which situation. Nothing to sign up for."),
+        canon=canon, site=SITE, jsonld=jsonld, wrapcls="narrow")]
+    parts.append('<p class="eyebrow"><a href="/guides/">Care Guides</a>'
+                 ' &middot; For organizations</p>\n')
+    parts.append('<h1 class="h2">%s</h1>\n' % FOR_ORGS_TITLE)
+    parts.append('<p class="topics__lead">If you work with families of older adults '
+                 'in or near Evanston, at a library, a hospital, a senior center, a '
+                 'congregation or an office that keeps a resource page, everything '
+                 'you need to share these guides is on this page. You do not need '
+                 'to ask first.</p>\n')
+
+    sec = []
+    sec.append(("What the guide is", [
+        "<p>Evanston Senior Care Guide explains assisted living, memory care, "
+        "independent living and nursing care in Evanston, IL: costs, how "
+        "families pay, and who to call. Each guide is a short, plain-English "
+        "answer to something families ask when a parent needs more help, and "
+        "every figure in them is read from a government or survey source and "
+        "dated. The guides are free, with no email or sign-up.</p>",
+        "<p>The guides do not rank or recommend senior living communities. "
+        "They are educational and are not medical, legal or financial "
+        "advice.</p>",
+        "<p>Evanston Senior Care Guide is an independent educational resource "
+        "and currently receives no referral fees or commissions.</p>",
+    ]))
+
+    copy = ["<p>Use any of these as they are, on a resource page, in a "
+            "newsletter or on a handout.</p>"]
+    for i, (label, text) in enumerate(FOR_ORGS_COPY, 1):
+        copy.append(copy_box(i, label, text))
+    copy.append(copy_box(len(FOR_ORGS_COPY) + 1, "Link text and address",
+                         "Evanston Senior Care Guide: "
+                         "https://evanstonseniorcareguide.com/guides/"))
+    copy.append("<p>On a printed handout, the address alone is enough: "
+                "evanstonseniorcareguide.com. To send people straight to the "
+                "local phone numbers, use "
+                "https://evanstonseniorcareguide.com/guides/evanston-who-to-call/.</p>")
+    sec.append(("Words ready to copy", copy))
+
+    items = []
+    for f, t, what, slug in FOR_ORGS_SHEETS:
+        frm = (" From the guide %s" % guide_link(slug)) if slug else ""
+        if frm and not frm.endswith("?</a>"):
+            frm += "."
+        items.append('<li><a href="/downloads/%s">%s</a> (one-page PDF). %s%s</li>'
+                     % (f, t, what, frm))
+    sec.append(("Printable sheets", [
+        "<p>Each sheet is one page, says only what the site&rsquo;s live "
+        "guides say, and names its sources or the guides behind it. You may print them, hand them out and link to them without "
+        "asking and without credit.</p>",
+        '<ul class="related__list">\n' + "\n".join(items) + "\n</ul>",
+    ]))
+
+    items = []
+    for q, slugs, sheet, cover in FOR_ORGS_SITUATIONS:
+        line = '<li><strong>%s</strong> %s' % (q, " and ".join(guide_link(s) for s in slugs))
+        if sheet:
+            line += ' (sheet: <a href="/downloads/%s">%s</a>)' % (sheet, sheets[sheet])
+        if cover:
+            line += ' (%s)' % cover
+        items.append(line + ("</li>" if line.endswith("?</a>") else ".</li>"))
+    sec.append(("Which page to give a family", [
+        "<p>Sorted by the question a family brings you. Each one is a free "
+        "page a family can read tonight.</p>",
+        '<ul class="related__list">\n' + "\n".join(items) + "\n</ul>",
+    ]))
+
+    sec.append(("If a line about your service is wrong", [
+        "<p>If a guide describes your organization&rsquo;s service and a line "
+        "is wrong or out of date, write to "
+        "<a href=\"mailto:hello@evanstonseniorcareguide.com\">hello@evanstonseniorcareguide.com</a> "
+        "with the page and the line. Your own published page is the source "
+        "for your own service: the line is checked against it and the guide is "
+        "corrected.</p>",
+        "<p>If you keep your own resource page for families, you can also ask "
+        "us to check its phone numbers and figures against the offices&rsquo; "
+        "own published pages, and we will tell you what we find.</p>",
+    ]))
+
+    sec.append(("What we do not ask", [
+        "<p>No link, listing or credit is asked in return, and nothing is "
+        "charged. The guide never says or implies that an organization uses, "
+        "approves or recommends it, and it does not name the organizations "
+        "that share it.</p>",
+    ]))
+
+    sec.append(("Who makes the guide", [
+        "<p>Joseph Gonzales is the author and publisher of Evanston Senior "
+        "Care Guide. <a href=\"/#about\">Who made this guide</a> &middot; %s</p>"
+        % METHOD_LINK,
+    ]))
+
+    for heading, paras in sec:
+        parts.append('<section class="res__block">\n<h2 class="res__h">%s</h2>\n%s\n</section>\n'
+                     % (heading, "\n".join(paras)))
+    parts.append('<p><a href="/guides/">Back to the care guides</a></p>\n')
+    parts.append(FOOT.replace("</body>", FOR_ORGS_SCRIPT + "</body>"))
     return "".join(parts)
 
 
@@ -33573,6 +34557,9 @@ def build_sitemap():
     urls += [(SITE + "/guides/%s/" % g["slug"], "0.7", "yearly", reviewed_iso(g))
              for g in GUIDES]
     urls.append((SITE + "/assisted-living-evanston/", "0.8", "monthly", "2026-11-21"))
+    # 24 Dec 2026 (ACQ-1626): the page for organizations; its date is the day
+    # it was written, and it does not move with the newest guide.
+    urls.append((FOR_ORGS_URL, "0.5", "yearly", "2026-12-24"))
     urls.append((SITE + "/privacy.html", "0.3", "yearly", newest))
     body = "".join(
         "  <url>\n    <loc>%s</loc>\n    <lastmod>%s</lastmod>\n"
@@ -33766,12 +34753,17 @@ def main():
     p = os.path.join(d, "index.html")
     io.open(p, "w", encoding="utf-8", newline="").write(foot_disclosure(build_sourcing()))
     print("  %-42s %6d bytes" % ("/sourcing/", os.path.getsize(p)))
+    d = os.path.join("_dist", "for-organizations")
+    os.makedirs(d, exist_ok=True)
+    p = os.path.join(d, "index.html")
+    io.open(p, "w", encoding="utf-8", newline="").write(foot_disclosure(build_for_orgs()))
+    print("  %-42s %6d bytes" % ("/for-organizations/", os.path.getsize(p)))
     p = os.path.join(OUT, "index.html")
     io.open(p, "w", encoding="utf-8", newline="").write(foot_disclosure(build_index()))
     print("  %-42s %6d bytes" % ("/guides/", os.path.getsize(p)))
     io.open("_dist/sitemap.xml", "w", encoding="utf-8", newline="").write(build_sitemap())
     io.open("sitemap.xml", "w", encoding="utf-8", newline="").write(build_sitemap())
-    print("  sitemap.xml regenerated with %d URLs" % (len(GUIDES) + 4))
+    print("  sitemap.xml regenerated with %d URLs" % (len(GUIDES) + 5))
 
 
 if __name__ == "__main__":

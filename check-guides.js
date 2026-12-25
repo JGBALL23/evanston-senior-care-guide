@@ -215,6 +215,11 @@ const PRIMARY_HOSTS = [
   // rules (its ADA Paratransit Customer Guide). Named under Tests changed in
   // the review pull request.
   "pacebus.com",          // Pace's own services, their own text only
+  // wnpld.org added 2026-12-24 by the ESCG worker (ACQ-1617) under the
+  // owner's source rule of 15 Dec 2026: the Winnetka-Northfield Public Library
+  // District, a unit of local government, cited on its own site for its own
+  // home delivery service. Named under Tests changed in the review pull request.
+  "wnpld.org",            // Winnetka-Northfield library, its own services only
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
@@ -254,12 +259,25 @@ function isPrimarySource(href) {
 const ELDERWERKS_OWN = ["elderwerks.org/about/default.aspx", "elderwerks.org/default.aspx",
   "elderwerks.org/list.aspx", "elderwerks.org/contact.aspx"];
 const OWN_SERVICE_SOURCES = {
+  // Hospitals near Evanston (Endeavor Health and Saint Francis Hospital,
+  // Evanston): each hospital's own offices, numbers, addresses and its own
+  // patient rights page, never a medical, quality or statistical statement.
+  // Added 24 Dec 2026 by the ESCG worker (ACQ-1629); named under 'Tests
+  // changed' in its review pull request; drop this entry and the guide to
+  // leave it out.
+  "hospital-discharge-who-to-call-evanston": [
+    "endeavorhealth.org/patients-visitors/", "endeavorhealth.org/policies/patient-rights-and-responsibilities",
+    "endeavorhealth.org/locations/", "saintfrancisevanston.org/"],
   // Skokie Hoarding Task Force (City of Evanston a member): its own 2024 guide,
   // published by CJE SeniorLife, for who the task force is, how to reach it and
   // the steps it advises, never a medical or legal statement. Proposed by the
   // ESCG worker (ACQ-1160) under the owner's rule of 15 Dec 2026 as a named
   // check change in its review pull request.
-  "parent-hoarding-unsafe-home-illinois": ["cje.net/wp-content/uploads/2024/08/Hoarding-Task-Force-Field-Guide-2024.pdf"],
+  // 24 Dec 2026 (ESCG worker ACQ-1609): Metropolitan Family Services, the Adult
+  // Protective Services provider for Evanston and Niles Township, its own APS page
+  // for its own service area and hours only. Named under 'Tests changed'.
+  "parent-hoarding-unsafe-home-illinois": ["cje.net/wp-content/uploads/2024/08/Hoarding-Task-Force-Field-Guide-2024.pdf",
+    "metrofamily.org/aps/"],
   // Alzheimer's Association: the 24/7 Helpline and its support groups only
   // (its help-support pages), never its statistics or research pages.
   "illinois-memory-care-assisted-living": ["alz.org/help-support/"],
@@ -796,8 +814,11 @@ check("the guides whose entry carries figures_except, and no other, carry a foot
    exception; the list is joined with commas and a final "and". */
 check("Skokie who-to-call: the sources footnote dates North Shore Senior Center's figures to 18 December 2026, IDPH's complaint hotline hours to 19 December 2026 and Elderwerks' line to 22 December 2026",
   /Every figure on this page was read from the source listed above on 15 December 2026, except North Shore Senior Center&rsquo;s, read on 18 December 2026, the Illinois Department of Public Health&rsquo;s complaint hotline hours, read on 19 December 2026, and Elderwerks Educational Services&rsquo;, read on 22 December 2026\./.test(flat(page["skokie-who-to-call"])));
-check("Benefit Access guide: the sources footnote dates the license plate fee figures to 18 December 2026",
-  /Every figure on this page was read from the source listed above on 25 November 2026, except the license plate fee figures \(\$10 and \$24\), read on 18 December 2026\./.test(flat(page["illinois-benefit-access-program"])));
+// 24 Dec 2026 (ESCG worker ACQ-1630): the footnote also dates the Skokie, Niles
+// and Maine Township office details added under "Where this fits", read on their
+// own pages on 24 December 2026. The plate fee date is pinned as before.
+check("Benefit Access guide: the sources footnote dates the license plate fee figures to 18 December 2026 and the Skokie, Niles and Maine Township office details to 24 December 2026",
+  /Every figure on this page was read from the source listed above on 25 November 2026, except the license plate fee figures \(\$10 and \$24\), read on 18 December 2026, and the Skokie, Niles and Maine Township office details, read on 24 December 2026\./.test(flat(page["illinois-benefit-access-program"])));
 check("home care guide: the sources footnote dates the wage rules to 16 December 2026",
   /Every figure on this page was read from the source listed above on 27 November 2026, except the federal and Illinois wage rules in the section on round-the-clock care at home, read from the Department of Labor pages on 16 December 2026\./.test(flat(page["home-care-or-assisted-living-illinois"])));
 check("fast-appeal guide: the sources footnote dates the City of Chicago SHIP help line to 17 December 2026",
@@ -2089,10 +2110,36 @@ if (fs.existsSync(ROUTINE)) {
     /drafts/.test(rt) && !/git push[^\n]*\bmain\b/.test(rt));
 }
 
+/* 24 Dec 2026 (ESCG worker ACQ-1626): + 5, not + 4. The page for
+   organizations (/for-organizations/) is a fifth page that is not a guide
+   and is listed in the sitemap; the checks after this one hold it there and
+   keep it a general page. */
 check("sitemap has one url per page",
-  (sitemap.match(/<url>/g) || []).length === SLUGS.length + 4,
+  (sitemap.match(/<url>/g) || []).length === SLUGS.length + 5,
   (sitemap.match(/<url>/g) || []).length + " urls for "
     + SLUGS.length + " guides");
+(function forOrganizations() {
+  /* 24 Dec 2026 (ESCG worker ACQ-1626): the page for organizations exists,
+     is in the sitemap, is linked from the guide index and the methodology
+     page, is a general page (no Westminster Place, no tour link, default
+     footer line alone), links only sheets that exist and asks for nothing. */
+  const f = path.join(DIST, "for-organizations", "index.html");
+  const h = fs.existsSync(f) ? read(f) : "";
+  check("for organizations: page built", h.length > 0);
+  check("for organizations: in the sitemap",
+    sitemap.indexOf("https://evanstonseniorcareguide.com/for-organizations/") !== -1);
+  check("for organizations: linked from the guide index and the methodology page",
+    read(path.join(DIST, "guides", "index.html")).indexOf('href="/for-organizations/"') !== -1 &&
+    read(path.join(DIST, "sourcing", "index.html")).indexOf('href="/for-organizations/"') !== -1);
+  check("for organizations: general page, default footer line alone",
+    !/westminster/i.test(h) && !/href="[^"]*(tour=form|#plan-visit)/.test(h) &&
+    flat(h).indexOf("<p>Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.</p>") !== -1);
+  const sheets = (h.match(/href="\/downloads\/[^"]+"/g) || []).map((a) => a.slice(7, -1));
+  check("for organizations: every sheet it links exists",
+    sheets.length >= 7 && sheets.every((s) => fs.existsSync(path.join(DIST, s))), sheets.join(" "));
+  check("for organizations: no form and no tour checklist link",
+    !/<form\b/i.test(h) && h.indexOf("senior-living-tour-checklist.pdf") === -1);
+})();
 check("local assisted living landing page is canonical and disclosed", (() => {
   const localPath = path.join(DIST, "assisted-living-evanston", "index.html");
   const local = read(localPath);
@@ -2120,9 +2167,19 @@ const LOCAL_AL = ["assisted-living-cost-illinois", "levels-of-senior-care-explai
   "does-medicare-pay-for-senior-care",
   "licensed-assisted-living-evanston-idph-list", "evanston-respite-care",
   "illinois-memory-care-assisted-living", "home-care-or-assisted-living-illinois"];
+/* 24 Dec 2026 (ESCG worker ACQ-1631): the decision-stage guides of
+   CLOSING_STAGE in build-guides.py close with one more plain link to the
+   local page, just above the unchanged assessment block. Each of them has
+   exactly one link more than before; every other guide is unchanged. */
+const LOCAL_AL_CLOSING = ["tour-assisted-living-holiday-week-evanston",
+  "licensed-assisted-living-evanston-idph-list", "how-long-to-move-into-assisted-living-illinois",
+  "assisted-living-quote-checklist-illinois", "assisted-living-move-in-specials-illinois",
+  "who-qualifies-for-assisted-living-illinois", "memory-care-evanston",
+  "illinois-memory-care-assisted-living"];
 SLUGS.forEach((s) => {
   const n = (page[s].match(/href="\/assisted-living-evanston\/"/g) || []).length;
-  check("local assisted living link: " + s, n === (LOCAL_AL.includes(s) ? 1 : 0), n + " links");
+  check("local assisted living link: " + s,
+    n === (LOCAL_AL.includes(s) ? 1 : 0) + (LOCAL_AL_CLOSING.includes(s) ? 1 : 0), n + " links");
 });
 check("guides index links every guide",
   SLUGS.every((s) => indexPage.indexOf("/guides/" + s + "/") !== -1));
@@ -2546,6 +2603,8 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "oig.hhs.gov": "HHS Office of Inspector General",
     // 23 Dec 2026 (ESCG worker ACQ-1574): pacebus.com joined PRIMARY_HOSTS.
     "pacebus.com": "Pace Suburban Bus",
+    // 24 Dec 2026 (ESCG worker ACQ-1617): wnpld.org joined PRIMARY_HOSTS.
+    "wnpld.org": "Winnetka-Northfield Public Library District",
   };
   const unnamed = PRIMARY_HOSTS.filter((d) => !NAMED[d] || mt.indexOf(NAMED[d]) === -1);
   check("methodology page names every kind of source the gate lets through", unnamed.length === 0, unnamed.join(" "));
