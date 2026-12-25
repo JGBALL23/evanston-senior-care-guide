@@ -546,25 +546,6 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): the 24 Dec row carries the method's estimates for 06:00Z 24 Dec to 00:40Z 25 Dec: visits 8 (browser /styles.css), sources search 2, other 6, facebook 0 (scaled referrer shares of 126 browser HTML requests), steps from /t/ totals of browser-class requests (landed 1, viewed-costs 1, every other step 0 incl. assessment-completed, plan-visit-form-view, direct-inquiry-form-view, inquiry-submitted); each labelled ESTIMATE. Non-browser agents hit every beacon about 5 times (automated checks), not counted. scoreboard.note names the 24 Dec break. scorecard.py line 4 now prints completions (new row field assessment_completions). ACQ-1651 closed as taken over. Left: the 25 Dec Chicago row, which starts at 06:00Z 25 Dec and cannot be read before; the monitoring passes of 25 Dec add their windows by the method, and this task is finished once that row carries them (read it late on 25 Dec Chicago, before Netlify's 24-hour retention passes)."
   },
   {
-   "id": "ACQ-1667",
-   "task": "THE CAREGIVER ROW OF THE EVANSTON WHO-TO-CALL SHEET IS HARD TO READ ON PAPER. It ends '(center says our line was not accurate)'. The guide's page says it in full (the centre wrote on 15 Dec that the guide's line about its resource centre was not accurate); on the one-page sheet a reader cannot tell whose line is meant or which number to trust. DO, as a review pull request with an independent reader: re-read the centre's own caregiver page and the Department's list today; the row leads with the number the centre itself gives and says in plain words what the State's list shows, or leaves the State's numbers to the guide's page if the row cannot say it cleanly in two lines; regenerate with tools/who_to_call_sheet.mjs; run tools/test_who_to_call_pdf.py and every suite. The guide's own paragraph changes only if today's read shows it is out of date. The sheet stays one page and every other line stays as it is.",
-   "workstream": "improve",
-   "lane": "improve",
-   "source": "supervisor",
-   "key": "who-to-call-sheet-caregiver-row-20261225",
-   "priority": 2,
-   "evidence": "tools/who_to_call_sheet.mjs, the caregiver row (read by the supervising session on 25 Dec); the guide's paragraph on /guides/evanston-who-to-call/ ('the center told this guide on 15 December 2026 that the guide's line about its resource center was not accurate'). The sheet is the one the page for organisations offers first.",
-   "expected_tour_acquisition_value": "The sheet is what an organisation hands to a family: a row a reader cannot follow costs the trust the sheet exists to earn.",
-   "executor": "worker (pull requests under the routine)",
-   "done_when": "A reader-verified pull request with the plainer row, the sheet still one page, tests green.",
-   "status": "ready",
-   "found_utc": "2026-12-25T00:40Z",
-   "blocked_by": "",
-   "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own.",
-   "decision": "DECISION of the supervising session, 2026-12-25T15:24Z: way (a), in its narrow form. The printed sheet is what a caregiver keeps by the phone: it carries the one line that is right for an Evanston caregiver and the area agency, and it does not print a number that its own office says is listed wrongly, or a number that serves other townships. ROW TEXT (about 165 characters; change words only as far as one page with the type size unchanged requires): 'Call this line first: respite, counseling, groups. AgeOptions, for all of suburban Cook: 708-383-0258. The State's list shows other numbers; the guide explains them.' TEST: in tools/test_who_to_call_pdf.py add one named list of the numbers the guide page explains and the sheet does not print, each with its reason and the date: 847-864-3721 (the State lists it for Evanston and Niles Townships; the center says that listing is not accurate) and 847-784-6000 (the State lists it for Maine, New Trier and Northfield Townships, not for Evanston). The rule stays as it is for every other number; the list is named under 'Tests changed'. THE GUIDE PAGE keeps all four numbers and says for which townships the State gives each, with the center's warning; if a township is missing there, add it in the same pull request. Reader check as before, then the pull request joins the next package. NOT (b): smaller type on a sheet made for older readers is the wrong trade. NOT (c): a second row for numbers that are not the right call for an Evanston address spends the page on what the reader should not dial.",
-   "progress_supervisor": "unblocked 2026-12-25T15:24Z by the decision above; branch claude/who-to-call-caregiver-row-20261225 (3b536ac) is the starting point"
-  },
-  {
    "id": "ACQ-1759",
    "task": "Improve assisted-living-come-and-go-illinois with the three recommended additions of the d212820 review (representative per 295.200; financial records 295.7000(e); closed records off-site), after #534 is merged",
    "workstream": "technical",
@@ -46032,6 +46013,55 @@
    },
    "done_utc": "2026-12-25T15:05Z",
    "minutes": 9
+  },
+  {
+   "id": "ACQ-1667",
+   "task": "THE CAREGIVER ROW OF THE EVANSTON WHO-TO-CALL SHEET IS HARD TO READ ON PAPER. It ends '(center says our line was not accurate)'. The guide's page says it in full (the centre wrote on 15 Dec that the guide's line about its resource centre was not accurate); on the one-page sheet a reader cannot tell whose line is meant or which number to trust. DO, as a review pull request with an independent reader: re-read the centre's own caregiver page and the Department's list today; the row leads with the number the centre itself gives and says in plain words what the State's list shows, or leaves the State's numbers to the guide's page if the row cannot say it cleanly in two lines; regenerate with tools/who_to_call_sheet.mjs; run tools/test_who_to_call_pdf.py and every suite. The guide's own paragraph changes only if today's read shows it is out of date. The sheet stays one page and every other line stays as it is.",
+   "workstream": "improve",
+   "lane": "improve",
+   "source": "supervisor",
+   "key": "who-to-call-sheet-caregiver-row-20261225",
+   "priority": 2,
+   "evidence": "tools/who_to_call_sheet.mjs, the caregiver row (read by the supervising session on 25 Dec); the guide's paragraph on /guides/evanston-who-to-call/ ('the center told this guide on 15 December 2026 that the guide's line about its resource center was not accurate'). The sheet is the one the page for organisations offers first.",
+   "expected_tour_acquisition_value": "The sheet is what an organisation hands to a family: a row a reader cannot follow costs the trust the sheet exists to earn.",
+   "executor": "worker (pull requests under the routine)",
+   "done_when": "A reader-verified pull request with the plainer row, the sheet still one page, tests green.",
+   "status": "done",
+   "found_utc": "2026-12-25T00:40Z",
+   "blocked_by": "",
+   "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own.",
+   "decision": "DECISION of the supervising session, 2026-12-25T15:24Z: way (a), in its narrow form. The printed sheet is what a caregiver keeps by the phone: it carries the one line that is right for an Evanston caregiver and the area agency, and it does not print a number that its own office says is listed wrongly, or a number that serves other townships. ROW TEXT (about 165 characters; change words only as far as one page with the type size unchanged requires): 'Call this line first: respite, counseling, groups. AgeOptions, for all of suburban Cook: 708-383-0258. The State's list shows other numbers; the guide explains them.' TEST: in tools/test_who_to_call_pdf.py add one named list of the numbers the guide page explains and the sheet does not print, each with its reason and the date: 847-864-3721 (the State lists it for Evanston and Niles Townships; the center says that listing is not accurate) and 847-784-6000 (the State lists it for Maine, New Trier and Northfield Townships, not for Evanston). The rule stays as it is for every other number; the list is named under 'Tests changed'. THE GUIDE PAGE keeps all four numbers and says for which townships the State gives each, with the center's warning; if a township is missing there, add it in the same pull request. Reader check as before, then the pull request joins the next package. NOT (b): smaller type on a sheet made for older readers is the wrong trade. NOT (c): a second row for numbers that are not the right call for an Evanston address spends the page on what the reader should not dial.",
+   "progress_supervisor": "unblocked 2026-12-25T15:24Z by the decision above; branch claude/who-to-call-caregiver-row-20261225 (3b536ac) is the starting point",
+   "result": "Done as review PR #542 (branch claude/who-to-call-caregiver-row-20261225-v3, head 1ce6a585 on main 6849ef3), using decision (a) of the supervising session word for word. The sheet's caregiver row now reads: 'Call this line first: respite, counseling, groups. AgeOptions, for all of suburban Cook: 708-383-0258. The State's list shows other numbers; the guide explains them.' Sources re-read 25 Dec: nssc.org 847.784.6041; crc2 has Niles 847-864-3721 (Evanston & Niles Twps), Northfield 847-784-6000 (Maine, New Trier & Northfield Twps) and AgeOptions 708-383-0258 (all suburban Cook). The guide page is unchanged, since it already gives each number with its townships and the center's warning. Tests changed: GUIDE_EXPLAINS_SHEET_OMITS in tools/test_who_to_call_pdf.py. The sheet is still one page. test_who_to_call_pdf 0 failures; test.js 838/838; check-guides.js 11977/0. Reader verified it (ACQ-1768). The old branch -v2 holds the pre-rebase commit 39e67415.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "542"
+   },
+   "lesson": "A branch cut before a package merge is pushed again under a new name after the rebase (never force); the PDF regenerates with the same text and different bytes, so commit the verified one.",
+   "done_utc": "2026-12-25T15:42Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-1768",
+   "task": "Verify the corrections to evanston-who-to-call (who-to-call sheet caregiver row, commit 39e67415 on claude/who-to-call-caregiver-row-20261225-v2)",
+   "workstream": "improve",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:evanston-who-to-call:39e67415",
+   "priority": 1,
+   "evidence": "commit 39e67415 (ACQ-1667)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (reviewer agent in the same session)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T15:42Z",
+   "result": "Independent reader agent checked the sentences commit 39e67415 changed on the who-to-call sheet (caregiver row) against nssc.org's Caregiver Support page and the Department on Aging's crc2 list, both fetched 25 Dec 2026: 0 quotations, 5 claims scope-checked, 0 scope defects, 0 corrections required. Last line: Corrections verified. One recommended addition stays open, and it does not block: the row says respite without who qualifies (60+ or dementia/degenerative condition, per the center's page).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/evanston-who-to-call.md (Reader check 2026-12-25, commit 39e67415)"
+   },
+   "done_utc": "2026-12-25T15:42Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -46042,7 +46072,7 @@
   "picked": "ACQ-1764 done, ACQ-1765 done (reopened), ACQ-1766 done (verified)",
   "why": "Worked: row 35 restraints answer as PR #536 (reader-verified after one scope fix); demand and technical +0; crawl clean; PJ13 and PJ28 read; verify pool empty; lab local-seo empty; stopped: no-worthwhile-work; resume: new GSC read or merges"
  },
- "last_verified_action": "ACQ-1764 done 2026-12-25T15:05Z: Row 35 built: two paragraphs on restraints and bed rails on illinois-nursing-home-resident-rights from 210 ILCS 45/2-106 (read on ftp.ilga.gov 25 Dec; P.A. 104…",
+ "last_verified_action": "ACQ-1768 done 2026-12-25T15:42Z: Independent reader agent checked the sentences commit 39e67415 changed on the who-to-call sheet (caregiver row) against nssc.org's Caregiver Support page and t…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -47130,13 +47160,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScD6AyizyZmwD47WRm",
-   "utc": "2026-12-25T15:27Z",
+   "utc": "2026-12-25T15:42Z",
    "since_utc": "2026-12-25T15:27Z",
    "stock_ready_start": 41,
    "time_s": {
-    "tasks": 858
+    "tasks": 941
    },
-   "mark_utc": "2026-12-25T15:41:18Z"
+   "mark_utc": "2026-12-25T15:42:41Z",
+   "productive_min": 2,
+   "deliverables": [
+    "pr:542",
+    "verification:ops/reviews/live/evanston-who-to-call.md (Reader check 2026-12-25, commit 39e67415)"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
@@ -58969,9 +59004,10 @@
      531,
      533,
      534,
-     535
+     535,
+     542
     ],
-    "owner_open": 13,
+    "owner_open": 14,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-25T14:44Z",
     "last_plan_result": "Crawl of the live site 25 Dec 14:50Z: 150 sitemap URLs all 200; every internal href/src on them resolves 200. Outbound non-200: fonts preconnect roots (expected), dol.gov and desplainesil.gov 403 to scripts (bot blocks; medicaid.gov PDF 200 via curl), ilga.gov unreachable from this sandbox (TLS/tim…",
