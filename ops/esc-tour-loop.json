@@ -582,13 +582,13 @@
   },
   {
    "id": "ACQ-1767",
-   "task": "CORRECTED BY THE SUPERVISING SESSION, 2026-12-25T15:27Z: NO RE-CUT OF PACKAGE 532. My first text asked for a rebuilt package so that no commit reaching main ever adds `.ilga-bundle.pem`. That premise was wrong: main's history already holds seventeen add-and-remove pairs of this file since 5 Dec (git log --full-history origin/main --diff-filter=AD -- '*.pem'), so the only bar is that main's tree never holds it. The supervising session removes the file itself in one commit on top of package 532 (branch claude/package-20261225-clean), adds `.ilga-bundle.pem` and `.cites.txt` to .gitignore in the same commit, and merges that by the full merge rule; pull request 532 and its 35 review pull requests then count as merged. WHAT IS LEFT FOR THE WORKER (small, in any session, after the merge): (1) in a fresh clone of main run `sh check-citations.sh` and confirm that `git status --porcelain` stays empty while it runs and after it ends (the cause of the eighteen stray commits: the script writes .ilga-bundle.pem into the clone at line 87 and removes it only at its end, line 164, and a `git add -A` in between picked it up; the ignore entries are the fix); (2) pull request 536 carries the file at its head and needs no change: a merge keeps the deletion; (3) one row in the lessons index with the cause. Nothing else.",
+   "task": "FACTS AS OF 2026-12-25T15:41Z (supervising session). NOTHING WAITS FOR AN EVENING MERGE. (1) The package of 25 Dec is in main: #537 merged 15:33Z (it is #532's head 3d752d78 plus one commit that removes `.ilga-bundle.pem` and ignores it), so #532 and its 35 review pull requests, #522 and #499 among them, count as merged. (2) The worker's re-cut #540 was made exactly as my first text asked, and it is merged too, 15:40Z, for what it adds to the new main: `*.pem` and `*.key` in .gitignore and the root check in test.js; with it #538 and #539 count as merged. Main is 56803147; its `_dist` is the package's. (3) #536 is closed in favour of #541, which goes into the next package. (4) The site is published at 16:27Z; the supervising session then does the live check, IndexNow and Search Console. THE FIRST TEXT OF THIS TASK WAS MY ERROR, not the worker's: it asked for a history in which no commit adds the file, but main's history already held seventeen add-and-remove pairs of it since 5 Dec, so only the tree mattered. I corrected the text at 15:27:49Z, 43 seconds after the session that did the re-cut had started. WHAT IS LEFT (small, any session): in a fresh clone of main run `sh check-citations.sh` and confirm that `git status --porcelain` stays empty while it runs and after it ends; one row in the lessons index with the cause (the script writes the bundle into the clone at line 87 and removes it at line 164; a `git add -A` in between picked it up eighteen times). Then close this task.",
    "workstream": "publish",
    "lane": "publish",
    "source": "supervisor",
    "key": "package-532-recut-without-stray-file-20261225",
    "priority": 3,
-   "evidence": "git log --full-history origin/main --diff-filter=AD --name-status -- '*.pem' (seventeen pairs, 5 to 24 Dec); check-citations.sh lines 87 and 164; .gitignore line 44 ignores .cite-count but not the bundle.",
+   "evidence": "GitHub: #537 merged 15:33:52Z (main 6849ef36), #540 merged 15:40:46Z (main 56803147, tree d78b32a9, suites ALL GREEN 15:40Z, test.js 840/840); review comments on #537 and #540; #536 closed with a comment naming #541.",
    "expected_tour_acquisition_value": "None by itself: it ends a mistake that has cost a correction commit eighteen times and today held a package for an hour.",
    "executor": "worker (pull requests under the routine)",
    "done_when": "The fresh-clone run shows an empty git status during and after check-citations.sh, and the lessons index has the row.",
@@ -47135,9 +47135,9 @@
    "since_utc": "2026-12-25T15:27Z",
    "stock_ready_start": 41,
    "time_s": {
-    "tasks": 48
+    "tasks": 858
    },
-   "mark_utc": "2026-12-25T15:27:48Z"
+   "mark_utc": "2026-12-25T15:41:18Z"
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
