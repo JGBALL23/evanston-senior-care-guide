@@ -595,21 +595,6 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1716",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "priority": 1,
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "task": "Verify the addition to illinois-care-facility-complaint: assisted living incident reporting and family notice (commit 7c5469f on claude/al-incident-report-20261225; build order row 32)",
-   "key": "verify-live:illinois-care-facility-complaint:7c5469f",
-   "evidence": "commit 7c5469f",
-   "status": "ready",
-   "found_utc": "2026-12-25T12:25Z"
-  },
-  {
    "id": "ACQ-1717",
    "workstream": "technical",
    "lane": "technical",
@@ -623,6 +608,21 @@
    "evidence": "commit 768553f",
    "status": "ready",
    "found_utc": "2026-12-25T12:28Z"
+  },
+  {
+   "id": "ACQ-1718",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "task": "Verify the correction to illinois-care-facility-complaint (commit 9dec42a on claude/al-incident-report-20261225, PR #520)",
+   "key": "verify-live:illinois-care-facility-complaint:9dec42a",
+   "evidence": "commit 9dec42a",
+   "status": "ready",
+   "found_utc": "2026-12-25T12:30Z"
   }
  ],
  "completed": [
@@ -44811,6 +44811,30 @@
    },
    "done_utc": "2026-12-25T12:28Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1716",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "task": "Verify the addition to illinois-care-facility-complaint: assisted living incident reporting and family notice (commit 7c5469f on claude/al-incident-report-20261225; build order row 32)",
+   "key": "verify-live:illinois-care-facility-complaint:7c5469f",
+   "evidence": "commit 7c5469f",
+   "status": "done",
+   "found_utc": "2026-12-25T12:25Z",
+   "result": "Reader (agent in cse_014eaiSbxmxWMLXFaE9SWfQM) checked 7c5469f: 14/14 found, 6 new quotations word for word, 9 claims scope-checked, 0 scope defects, 1 correction (the 295.4000 source entry was labelled Mandatory Services; it is Physician's Assessment). Reopened. Corrected in 9dec42a by citing the existing key iac_al_4000; recommended addition 1 (295.2050(a) 'serious') applied; addition 2 (300.690) not applied, section not reachable today. Check of 9dec42a is the next task.",
+   "verdicts": [
+    "reopened: 1 correction"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-care-facility-complaint.md"
+   },
+   "done_utc": "2026-12-25T12:30Z"
   }
  ],
  "blocked": [],
@@ -44821,7 +44845,7 @@
   "picked": "ACQ-1711 ready (added)",
   "why": "Night watch: monitoring only; package #495 found merged and live, after-merge:495 queued; stopped: no-worthwhile-work (window closed); resume: operating window 12:00Z"
  },
- "last_verified_action": "ACQ-1715 done 2026-12-25T12:28Z: Reader (agent in cse_014eaiSbxmxWMLXFaE9SWfQM) checked e329b2b: 13/13 quotations found; the corrected 295.2030(c) sentence matches the source and its scope (re…",
+ "last_verified_action": "ACQ-1716 done 2026-12-25T12:30Z: Reader (agent in cse_014eaiSbxmxWMLXFaE9SWfQM) checked 7c5469f: 14/14 found, 6 new quotations word for word, 9 claims scope-checked, 0 scope defects, 1 correct…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -45909,7 +45933,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbxmxWMLXFaE9SWfQM",
-   "utc": "2026-12-25T12:28Z",
+   "utc": "2026-12-25T12:30Z",
    "since_utc": "2026-12-25T12:12Z",
    "stock_ready_start": 41,
    "deliverables": [
@@ -45919,16 +45943,17 @@
     "pr:PR 519",
     "pr:PR 519",
     "verification:ops/reviews/live/parent-lease-moving-into-care-evanston.md",
-    "verification:PR 519"
+    "verification:PR 519",
+    "verification:ops/reviews/live/illinois-care-facility-complaint.md"
    ],
    "time_s": {
-    "tasks": 970
+    "tasks": 1114
    },
-   "mark_utc": "2026-12-25T12:28:10Z",
+   "mark_utc": "2026-12-25T12:30:34Z",
    "productive_min": 7,
    "current": {
-    "what": "ACQ-1717",
-    "since_utc": "2026-12-25T12:28Z"
+    "what": "ACQ-1718",
+    "since_utc": "2026-12-25T12:30Z"
    }
   },
   "monitor": {
