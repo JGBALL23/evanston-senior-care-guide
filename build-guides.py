@@ -24173,7 +24173,8 @@ GUIDES = [
         "slug": "who-qualifies-for-assisted-living-illinois",
         "bridge": ("The law says whom an assisted living may not take; it does not "
                    "tell you which kind of care fits your parent today."),
-        "reviewed": "2026-12-15",
+        "reviewed": "2026-12-25",
+        "listed": "2026-12-15",
         "title": "Does My Parent Qualify for Assisted Living in Illinois?",
         "h1": "Does my parent qualify for assisted living in Illinois? Who an assisted living may accept and keep",
         "desc": ("Illinois law lists the needs an assisted living may not accept or "
@@ -24195,7 +24196,7 @@ GUIDES = [
                    "nurse completes an assessment of your parent&rsquo;s physical, "
                    "cognitive and psychosocial condition."),
         "sources": srcs("ilcs_al_75_cur", "ilcs_al_15_cur", "iac_al_4000",
-                        "ilcs_al_150"),
+                        "ilcs_al_150", "ilcs_al_10_repo"),
         "body": [
             ("The first test: can this establishment meet the need?", [
                 "<p>Section 75 of the Act applies to licensed assisted living and "
@@ -24206,6 +24207,14 @@ GUIDES = [
                 "provide, or if it does not have enough staff with the right "
                 "skills to provide them. The same section says only adults may be "
                 "accepted.</p>",
+                "<p>Age comes from the Act&rsquo;s definition, not from Section 75. "
+                "Section 10 defines an assisted living establishment as a place "
+                "where sleeping accommodations are provided for at least 3 "
+                "unrelated adults, &ldquo;at least 80% of whom are 55 years of age "
+                "or older&rdquo;. That sets a share for the building, not a minimum "
+                "age for each resident, so a parent under 55 is not ruled out by "
+                "the definition alone; ask the community whether it can take a "
+                "younger resident and still meet that share.</p>",
                 "<p>So two establishments can answer the same family differently: "
                 "each has to judge whether it can meet your parent&rsquo;s needs "
                 "with the services and staff it has.</p>",
