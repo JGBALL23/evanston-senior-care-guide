@@ -1883,6 +1883,16 @@ SRC = {
     # Department on Aging's CCRS page, 13 December 2026.
     "iac_295_6000": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.6000 \u2014 Resident Rights (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950F60000R.html'),
+    "ilcs_esp_5": ('Essential Support Person Act, 210 ILCS 175/5 — Definitions',
+                   'https://www.ilga.gov/Documents/legislation/ilcs/documents/021001750K5.htm'),
+    "ilcs_esp_10": ('Essential Support Person Act, 210 ILCS 175/10 — Essential support persons',
+                    'https://www.ilga.gov/Documents/legislation/ilcs/documents/021001750K10.htm'),
+    "ilcs_esp_15": ('Essential Support Person Act, 210 ILCS 175/15 — Statewide policy; disaster declaration',
+                    'https://www.ilga.gov/Documents/legislation/ilcs/documents/021001750K15.htm'),
+    "iac_295_2080": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2080 — Essential support persons (assisted living and shared housing)',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20800R.html'),
+    "ilcs_45_2_108_5": ('Nursing Home Care Act, 210 ILCS 45/2-108.5 — Resident phone call or video call during a declared disaster',
+                        'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K2-108.5.htm'),
     "iac_295_3040": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.3040 \u2014 Health Care Worker Background Check (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950C30400R.html'),
     "idoa_ccrs": ('Illinois Department on Aging \u2014 Comprehensive Care in Residential Settings',
@@ -21326,7 +21336,8 @@ GUIDES = [
         "sources": srcs("ilcs_al_95_cur", "pa_104_0191", "iac_295_6000_rights",
                         "iac_al_2030", "iac_295_4020_security", "iac_295_4060",
                         "iac_295_200", "idoa_resident_rights_brochure",
-                        "idoa_ltc_rights_page"),
+                        "idoa_ltc_rights_page", "ilcs_esp_5", "ilcs_esp_10", "ilcs_esp_15",
+                        "iac_295_2080", "ilcs_45_2_108_5"),
         "body": [
             ("What Illinois law protects for every assisted living resident", [
                 "<p>Licensed assisted living and shared housing establishments "
@@ -21472,6 +21483,34 @@ GUIDES = [
                 "Illinois Department of Public Health&rdquo; and &ldquo;IDPH will "
                 "investigate your grievance and issue a citation if a violation "
                 "has been found.&rdquo;</p>",
+            ]),
+            # 25 Dec 2026 (ESCG worker, play ILLINOIS-RULE-QUESTIONS, build order
+            # row 39): 210 ILCS 175/5, 10 and 15; 77 Ill. Adm. Code 295.2080;
+            # 210 ILCS 45/2-108.5, read that day.
+            ("If visits are restricted: the essential support person", [
+                "<p>Illinois&rsquo;s Essential Support Person Act covers assisted living "
+                "and shared housing establishments, nursing homes and other licensed "
+                "facilities. It says a resident or the resident&rsquo;s representative "
+                "&ldquo;may designate a primary essential support person and a secondary "
+                "essential support person who shall have access to the resident despite "
+                "general visitation restrictions imposed on other visitors&rdquo;, as long "
+                "as they follow the Department of Public Health&rsquo;s rules, and that "
+                "&ldquo;A facility must explain to a resident or the resident's "
+                "representative what a primary essential support person and a secondary "
+                "essential support person are.&rdquo; The state&rsquo;s assisted living "
+                "rules add: &ldquo;An establishment shall comply with the Essential "
+                "Support Person Act.&rdquo; If the Governor declares a disaster for a "
+                "public health emergency, the Act has the Department set the "
+                "requirements for access, including when a facility may restrict "
+                "visitors.</p>",
+                "<p>For a nursing home during a disaster declared by the Governor, the "
+                "Nursing Home Care Act adds that, on request, the home &ldquo;shall make "
+                "every reasonable effort to facilitate at least one phone call or video "
+                "call between a resident and a single family member of the resident each "
+                "day&rdquo;, unless that could endanger residents or staff or take "
+                "resources away from direct care. Before a move, ask the community how "
+                "your parent names an essential support person, and do it on move-in "
+                "day.</p>",
             ]),
             ("Questions to ask on the tour", [
                 "<ul>"
