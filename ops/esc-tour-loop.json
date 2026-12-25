@@ -595,23 +595,25 @@
    "expected_tour_acquisition_value": "Every guide reader is told once, on the first screen, that the site helps a family choose assisted living in Evanston. Read afterwards: visits to /assisted-living-evanston/ that come from inside the site, in the daily totals already kept, against the days before.",
    "executor": "worker (reader check and any fix on the branch), then the supervising session's package",
    "done_when": "#548 has passed two readers and the browser tests and is in a package, or a reader's fault is recorded with the reason it stays out.",
-   "status": "ready",
-   "found_utc": "2026-12-25T23:20Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-25T23:20Z",
+   "not_before_utc": "2026-12-26T14:00Z",
+   "note": "25 Dec (cse_014eaiSdindUWXQ3LzjxsLSA): #548 passed two independent readers and the browser suite (check-mobile-nav.py 14168 passed, 0 failed; test.js 840/840; check-guides.js 12131/0): ops/reviews/pr-548.md. What remains is the package: the next daily cut (26 Dec 14:00Z) takes #548."
   },
   {
-   "id": "ACQ-1785",
-   "task": "Review illinois-medicaid-immigrant-parent-care under the review rules",
+   "id": "ACQ-1786",
+   "task": "Verify the corrections to illinois-medicaid-immigrant-parent-care",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:illinois-medicaid-immigrant-parent-care",
+   "key": "verify:illinois-medicaid-immigrant-parent-care:1a3fac7",
    "priority": 1,
-   "evidence": "build commit 7550672 on drafts (ACQ-1777)",
+   "evidence": "correction commit 1a3fac7 on drafts",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/illinois-medicaid-immigrant-parent-care.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-25T23:21Z"
+   "found_utc": "2026-12-25T23:26Z"
   }
  ],
  "completed": [
@@ -46454,6 +46456,27 @@
     "ref": "ops/research/demand-study-2-2026-12-25.md; drafts c11e189, c81886c"
    },
    "done_utc": "2026-12-25T23:19Z"
+  },
+  {
+   "id": "ACQ-1785",
+   "task": "Review illinois-medicaid-immigrant-parent-care under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:illinois-medicaid-immigrant-parent-care",
+   "priority": 1,
+   "evidence": "build commit 7550672 on drafts (ACQ-1777)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/illinois-medicaid-immigrant-parent-care.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-25T23:21Z",
+   "result": "Independent reader (fresh agent) reviewed illinois-medicaid-immigrant-parent-care at drafts 7550672: Quotations checked 5, claims scope-checked 15, scope defects 1, corrections required 2 (HBIS does not cover long-term care per HFS's FAQ; the phone number's scope). Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/illinois-medicaid-immigrant-parent-care.md"
+   },
+   "done_utc": "2026-12-25T23:26Z"
   }
  ],
  "blocked": [],
@@ -46464,7 +46487,7 @@
   "picked": "none",
   "why": "Worked: X11 directory read recorded, distribution and search planned +0; stopped: no-worthwhile-work; resume: SC read after 27 Dec, a reply, an owner decision or the 26 Dec package"
  },
- "last_verified_action": "ACQ-1777 done 2026-12-25T23:19Z: Demand study 2 written: ops/research/demand-study-2-2026-12-25.md (two fresh readers: official question lists of IDoA, HFS, IDPH, Attorney General, GAC, ILAO; …",
+ "last_verified_action": "ACQ-1785 done 2026-12-25T23:26Z: Independent reader (fresh agent) reviewed illinois-medicaid-immigrant-parent-care at drafts 7550672: Quotations checked 5, claims scope-checked 15, scope defec…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -47552,14 +47575,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdindUWXQ3LzjxsLSA",
-   "utc": "2026-12-25T23:23Z",
+   "utc": "2026-12-25T23:26Z",
    "since_utc": "2026-12-25T22:27Z",
    "stock_ready_start": 50,
    "time_s": {
-    "tasks": 2997,
+    "tasks": 3427,
     "planning": 144
    },
-   "mark_utc": "2026-12-25T23:19:21Z",
+   "mark_utc": "2026-12-25T23:26:31Z",
    "productive_min": 21,
    "deliverables": [
     "review_packet:ops/reviews/free-legal-help-older-parent-cook-county.md",
@@ -47569,11 +47592,12 @@
     "verification:ops/reviews/illinois-tax-on-parent-retirement-income.md",
     "review_packet:ops/reviews/leave-nursing-home-go-home-medicaid-illinois.md",
     "verification:ops/reviews/leave-nursing-home-go-home-medicaid-illinois.md",
-    "research_report:ops/research/demand-study-2-2026-12-25.md; drafts c11e189, c81886c"
+    "research_report:ops/research/demand-study-2-2026-12-25.md; drafts c11e189, c81886c",
+    "review_packet:ops/reviews/illinois-medicaid-immigrant-parent-care.md"
    ],
    "current": {
-    "what": "ACQ-1781",
-    "since_utc": "2026-12-25T23:23Z"
+    "what": "ACQ-1786",
+    "since_utc": "2026-12-25T23:26Z"
    }
   },
   "monitor": {
