@@ -563,21 +563,6 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1754",
-   "task": "Verify the addition to illinois-nursing-home-resident-rights (belongings, commit ea8f476)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-nursing-home-resident-rights:ea8f476",
-   "priority": 1,
-   "evidence": "commit ea8f476 on claude/nh-belongings-20261225",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-25T14:02Z"
-  },
-  {
    "id": "ACQ-1755",
    "task": "Verify the addition to assisted-living-come-and-go-illinois (commit d212820)",
    "workstream": "technical",
@@ -591,6 +576,36 @@
    "done_when": "each changed sentence re-read; packet line added",
    "status": "ready",
    "found_utc": "2026-12-25T14:03Z"
+  },
+  {
+   "id": "ACQ-1756",
+   "task": "Verify the addition to assisted-living-come-and-go-illinois (essential support person, commit f189bd8)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:assisted-living-come-and-go-illinois:f189bd8",
+   "priority": 1,
+   "evidence": "commit f189bd8 on claude/essential-support-person-20261225",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-25T14:05Z"
+  },
+  {
+   "id": "ACQ-1758",
+   "task": "Verify the corrections to illinois-nursing-home-resident-rights (belongings, commit 8d89f5d)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-resident-rights:8d89f5d",
+   "priority": 1,
+   "evidence": "commit 8d89f5d",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-25T14:06Z"
   }
  ],
  "completed": [
@@ -45738,6 +45753,52 @@
    },
    "done_utc": "2026-12-25T14:01Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1754",
+   "task": "Verify the addition to illinois-nursing-home-resident-rights (belongings, commit ea8f476)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-resident-rights:ea8f476",
+   "priority": 1,
+   "evidence": "commit ea8f476 on claude/nh-belongings-20261225",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T14:02Z",
+   "result": "Independent reader (agent in this session) checked ea8f476 (PR #533): 4 new quotations exact; 1 scope defect: 2-103 is the Nursing Home Care Act, which excludes assisted living, shared housing and supportive living (1-113(9),(10)); the paragraph must say so and give assisted living its own rule, 210 ILCS 9/95(1). Addition (federal, certified homes): 42 CFR 483.12(c)(1). Reopened.",
+   "verdicts": [
+    "Reopened"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ea8f476"
+   },
+   "done_utc": "2026-12-25T14:05Z"
+  },
+  {
+   "id": "ACQ-1757",
+   "task": "Correct the belongings paragraph on PR #533 (nursing homes only; assisted living rule 9/95(1))",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "correct-live:illinois-nursing-home-resident-rights:ea8f476",
+   "priority": 1,
+   "evidence": "ops/reviews/live/illinois-nursing-home-resident-rights.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit; one verify",
+   "status": "done",
+   "found_utc": "2026-12-25T14:05Z",
+   "result": "Applied in 8d89f5d (PR #533): the paragraph now says the Nursing Home Care Act covers nursing homes, not assisted living, shared housing or supportive living (1-113, cited), and gives assisted living's own rule 210 ILCS 9/95(1). The federal 42 CFR 483.12(c)(1) addition is not applied: its host is not allowed by the citation gate.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "8d89f5d"
+   },
+   "done_utc": "2026-12-25T14:06Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -45748,7 +45809,7 @@
   "picked": "ACQ-1711 done; ACQ-1712 done; ACQ-1713 done; ACQ-1714 done (reopened, corrected); ACQ-1715 done; ACQ-1716 done (reopened, corrected); ACQ-1717 done (corrected); ACQ-1718 done; ACQ-1719 done; ACQ-1649 done; ACQ-1660 done; ACQ-1659 ready (progress noted)",
   "why": "Worked: #495 confirmed live; ten flagged quotations stand at their sources; 3 Illinois rule answers as reader-verified PRs #519-#521; stopped: context-full; resume: package cut 14:00Z"
  },
- "last_verified_action": "ACQ-1753 done 2026-12-25T14:01Z: Package #532 (claude/package-20261225, head f708872f) cut at 14:01Z: 32 pull requests (#497-#503, #505-#517, #519-#523, #525-#531, and #528 carrying #504). Con…",
+ "last_verified_action": "ACQ-1757 done 2026-12-25T14:06Z: Applied in 8d89f5d (PR #533): the paragraph now says the Nursing Home Care Act covers nursing homes, not assisted living, shared housing or supportive living (…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -46837,15 +46898,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScDH5y768xSb8jMbkq",
-   "utc": "2026-12-25T14:04Z",
+   "utc": "2026-12-25T14:06Z",
    "since_utc": "2026-12-25T12:36Z",
    "stock_ready_start": 41,
    "time_s": {
-    "tasks": 4989,
+    "tasks": 5286,
     "planning": 95,
     "lab: nothing found": 36
    },
-   "mark_utc": "2026-12-25T14:01:20Z",
+   "mark_utc": "2026-12-25T14:06:17Z",
    "deliverables": [
     "review_packet:ops/reviews/does-medicare-pay-for-senior-care-pr522.md",
     "review_packet:ops/reviews/does-medicare-pay-for-nursing-home-care-pr522.md",
@@ -46882,12 +46943,14 @@
     "verification:5f52e0d",
     "verification:a98c31b",
     "verification:c0e5775",
-    "publish_pr:532"
+    "publish_pr:532",
+    "verification:ea8f476",
+    "correction:8d89f5d"
    ],
-   "productive_min": 17,
+   "productive_min": 18,
    "current": {
-    "what": "ACQ-1755",
-    "since_utc": "2026-12-25T14:04Z"
+    "what": "ACQ-1758",
+    "since_utc": "2026-12-25T14:06Z"
    }
   },
   "monitor": {
@@ -58589,9 +58652,10 @@
      530,
      531,
      533,
-     534
+     534,
+     535
     ],
-    "owner_open": 12,
+    "owner_open": 13,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T19:44Z",
     "last_plan_result": "24 Dec 19:5xZ: live sitemap 147 URLs all 200; 166 internal links/assets all 200 (sourcing/ outside the sitemap by design, as found 23 Dec); main dff9dff (package #480 merged 15:17Z): test.js 838/838, check-guides.js 11436/0, check-mobile-nav pass. No defect on a page visitors reach: clean crawl is …",
