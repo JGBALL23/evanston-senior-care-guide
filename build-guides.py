@@ -1602,6 +1602,14 @@ SRC = {
                                 'https://www.dementia.cindrr.research.va.gov/DEMENTIACINDRR/caregiver_topics/caregiver_support/residential_care.asp'),
     "va_dementia_wandering": ('VA Dementia Caregiver Web Support \u2014 Wandering and hoarding',
                               'https://www.dementia.cindrr.research.va.gov/DEMENTIACINDRR/caregiver_topics/problem_behaviors/wandering_hoarding.asp'),
+    # Supportive Living Program rules, 89 Ill. Adm. Code 146 Subpart B, read on
+    # ftp.ilga.gov 25 Dec 2026 (ESCG worker ACQ-1660).
+    "iac_146_225": ('Illinois Administrative Code, 89 Ill. Adm. Code 146.225 \u2014 Supportive Living Program reimbursement for Medicaid residents, including temporary absence',
+                    'https://ftp.ilga.gov/JCAR/AdminCode/089/089001460B02250R.html'),
+    "iac_146_240": ('Illinois Administrative Code, 89 Ill. Adm. Code 146.240 \u2014 Supportive Living Program resident contract',
+                    'https://ftp.ilga.gov/JCAR/AdminCode/089/089001460B02400R.html'),
+    "iac_146_255": ('Illinois Administrative Code, 89 Ill. Adm. Code 146.255 \u2014 Supportive Living Program discharge',
+                    'https://ftp.ilga.gov/JCAR/AdminCode/089/089001460B02550R.html'),
     "iac_al_2030": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2030 \u2014 establishment contracts',
                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20300R.html'),
     # Move-out guide, 1 Dec 2026 (ESCG worker ACQ-350): the Act's own text on
@@ -31712,6 +31720,163 @@ GUIDES = [
             ]),
         ],
     },
+    # 25 Dec 2026 (ESCG worker ACQ-1660, merged order item 3, Q2/row 14 of
+    # ops/research/build-order-2026-12-24.md): charges while a resident is in
+    # hospital, licensed assisted living and Supportive Living; every source
+    # read on ftp.ilga.gov on 25 Dec 2026.
+    {
+        "slug": "assisted-living-hospital-stay-charges-illinois",
+        "bridge": ("What the bill says while your parent is away is one question; "
+                   "whether the same place can still meet your parent&rsquo;s needs "
+                   "on the way back is another."),
+        "reviewed": "2026-12-25",
+        "title": "Paying Assisted Living During a Hospital Stay in Illinois",
+        "h1": "Do we keep paying assisted living while Mom is in the hospital? What Illinois rules say",
+        "desc": ("In licensed Illinois assisted living the contract sets the charge for "
+                 "days away. In Supportive Living, Medicaid pays up to 30 days per State fiscal year."),
+        "intent": "paying / hospital stay",
+        "answer": ("<strong>In a licensed assisted living, the contract decides; for "
+                   "a Medicaid resident in Supportive Living, a 30-day rule "
+                   "applies.</strong> For a licensed "
+                   "Illinois assisted living or shared housing establishment, the "
+                   "rules read for this guide do not set a charge for days away: "
+                   "they require the contract to state &ldquo;any fee or charge for "
+                   "any days a resident is absent from the establishment&rdquo; and "
+                   "the refund policy. In a Supportive Living facility, the Illinois "
+                   "Department of Healthcare and Family Services pays for up to 30 "
+                   "days per State fiscal year of a Medicaid resident&rsquo;s "
+                   "temporary absence, such as a hospital stay, and the resident "
+                   "keeps paying room and board."),
+        "sources": srcs("iac_al_2030", "ilcs_al_80_cur", "iac_146_225",
+                        "iac_146_240", "iac_146_255"),
+        "body": [
+            ("In a licensed assisted living: read the contract", [
+                "<p>Licensed assisted living and shared housing establishments in "
+                "Illinois follow Part 295 of the Illinois Administrative Code. Its "
+                "section on establishment contracts says the contract shall also "
+                "include &ldquo;The amount and purpose of any fee, charge, and "
+                "deposit, including any fee or charge for any days a resident is "
+                "absent from the establishment&rdquo; and &ldquo;The "
+                "establishment&rsquo;s policy for refunding fees, charges, or "
+                "deposits&rdquo;. The rule makes the community write the charge "
+                "down; it does not say what the charge must be, or that any part of "
+                "the monthly rate stops while your parent is in hospital. So the "
+                "first place to look is the contract your parent signed, with its "
+                "attachments.</p>",
+                "<p>The same rule says &ldquo;A copy of the establishment contract "
+                "shall be given to the resident or the resident&rsquo;s "
+                "representative.&rdquo; If you cannot find it, ask the community for "
+                "a copy, and ask for its answer on the hospital days in writing.</p>",
+            ]),
+            ("If the care your parent needs changes after the hospital", [
+                "<p>In a licensed assisted living or shared housing establishment, "
+                "the contract must also state &ldquo;The establishment&rsquo;s "
+                "responsibility to provide at least 30 days written notice before "
+                "the effective date of any change in a fee or charge.&rdquo; The "
+                "same item goes on: &ldquo;A licensee is not required to provide 30 "
+                "days written notice of increase to a resident whose service needs "
+                "change, as documented in the resident&rsquo;s service plan&rdquo;. "
+                "So if your parent comes back needing more help, a higher charge "
+                "for that help can start without the 30 days&rsquo; notice, as long "
+                "as the change in needs is documented in the service plan. Ask to "
+                "see the updated service plan before you agree to a new rate.</p>",
+                "<p>That 30-day notice rule is in Part 295 and covers licensed assisted "
+                "living and shared housing. For a Medicaid resident of a Supportive "
+                "Living facility, HFS&rsquo;s rule says the payment rate the facility "
+                "receives from the Department for services &ldquo;shall constitute "
+                "the full and complete charge for services rendered&rdquo;, and "
+                "&ldquo;Additional payment, other than patient credits authorized "
+                "by the Department, may not be accepted.&rdquo; Neither rule covers a "
+                "Supportive Living resident who pays privately: every Supportive "
+                "Living resident contract must include &ldquo;Arrangements for "
+                "payment&rdquo;, and for a resident who pays privately that is where "
+                "the charges are set.</p>",
+            ]),
+            ("Coming back from the hospital", [
+                "<p>Since 1 January 2026, Section 80 of the Assisted Living and "
+                "Shared Housing Act says an establishment may not start a "
+                "termination of residency for an emergency if it is able to safely "
+                "care for the resident and &ldquo;the resident has been hospitalized "
+                "and the resident&rsquo;s physician, the establishment&rsquo;s "
+                "manager, and the establishment&rsquo;s director of nursing state "
+                "that returning to the establishment would not create an imminent "
+                "danger of death or serious physical harm to the resident&rdquo;.</p>",
+                "<p>If the dispute is about an establishment&rsquo;s "
+                "&ldquo;failure to readmit the resident following hospitalization, "
+                "other medical leave of absence, or other absence&rdquo;, and the "
+                "Illinois Department of Public Health finds that the termination "
+                "does not meet the Act, the Act says the Department &ldquo;shall "
+                "order the immediate readmission of the resident to the "
+                "establishment unless a condition which would have allowed transfer "
+                "or discharge develops within that time frame.&rdquo; "
+                "<a href=\"/guides/illinois-assisted-living-involuntary-move-out/\">"
+                "The guide to when an Illinois assisted living can ask a resident "
+                "to leave</a> explains the written notice and how to ask for a "
+                "hearing.</p>",
+            ]),
+            ("In Supportive Living: Medicaid pays for up to 30 days per State fiscal year", [
+                "<p>Supportive Living facilities are certified by the Illinois "
+                "Department of Healthcare and Family Services (HFS) under Part 146 "
+                "of Title 89 of the Illinois Administrative Code, not licensed as "
+                "assisted living. Its reimbursement section says: &ldquo;Payment "
+                "shall be made by the Department for up to 30 days per State fiscal "
+                "year during a Medicaid resident&rsquo;s temporary absence from the "
+                "SLP when the absence is due to situations such as hospitalizations "
+                "or vacations. The resident shall continue to be responsible for "
+                "room and board charges during any absence.&rdquo; That rule is "
+                "for Medicaid residents; it does not say what a resident who pays "
+                "privately is charged.</p>",
+                "<p>The same section counts the days: &ldquo;The day a resident is "
+                "transferred to the hospital is the first day of the temporary "
+                "absence.&rdquo; And: &ldquo;The day before resident returns to the "
+                "SLP is the last day of the temporary absence.&rdquo; Past those 30 "
+                "days, &ldquo;By agreement between the SLP and a resident, an SLP "
+                "may continue to hold an apartment when a resident has exceeded the "
+                "30 days payable by the Department.&rdquo;</p>",
+                "<p>If your parent goes from the hospital into a nursing home, the "
+                "rule is different: &ldquo;The Department does not pay for temporary "
+                "absence due to admission to a long-term care facility.&rdquo; It "
+                "adds that the facility then discharges the resident from the "
+                "Department&rsquo;s database, and that &ldquo;An SLP may choose to "
+                "hold an apartment while a resident is in a long-term care "
+                "facility.&rdquo;</p>",
+                "<p>Every Supportive Living resident contract must include "
+                "&ldquo;The SLF&rsquo;s policy regarding temporary absences from "
+                "the facility, including absences due to a resident&rsquo;s "
+                "admission to a nursing facility&rdquo;. And the discharge section "
+                "says: &ldquo;A temporary absence shall not be considered a basis for "
+                "an involuntary discharge of a Medicaid-eligible resident until the "
+                "Department has stopped payment pursuant to Section "
+                "146.225(f).&rdquo; "
+                "<a href=\"/guides/illinois-supportive-living-program/\">The guide "
+                "to the Supportive Living Program</a> explains how the program "
+                "works.</p>",
+            ]),
+            ("What to ask this week", [
+                '<ul class="res__list">'
+                "<li>Which kind of place is this: a licensed assisted living or "
+                "shared housing establishment, or a Supportive Living facility? "
+                "The rules above differ.</li>"
+                "<li>What does the contract say is charged for the days my parent "
+                "is in hospital, and is any of it refunded?</li>"
+                "<li>In Supportive Living, if Medicaid pays: how many of the 30 days "
+                "has my parent already used this State fiscal year, and what is the "
+                "facility&rsquo;s policy if the stay "
+                "runs longer or ends in a nursing home?</li>"
+                "<li>In a licensed assisted living: if my parent will need more help "
+                "on return, what will it cost, "
+                "and may we see the updated service plan?</li>"
+                "</ul>",
+                "<p>If your parent goes from hospital to a nursing home for a short "
+                "stay, "
+                "<a href=\"/guides/illinois-nursing-home-bed-hold-hospitalization/\">"
+                "the guide to nursing home bed holds during a hospital stay</a> "
+                "covers the other direction. If the hospital stay has changed what "
+                "your parent needs, the <a href=\"/\">six questions on the home "
+                "page</a> help you think about the level of care.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -32099,6 +32264,13 @@ RELATED = {
         "illinois-supportive-living-program",
         "illinois-medicaid-long-term-care",
         "assisted-living-money-runs-out-illinois"],
+    # 25 Dec 2026 (ESCG worker ACQ-1660): hospital-stay charges in assisted living;
+    # named from the nursing home bed-hold guide (was the nursing home rights guide,
+    # 7 inbound) and the move-in specials guide (was the quote checklist, 6 inbound).
+    "assisted-living-hospital-stay-charges-illinois": [
+        "illinois-nursing-home-bed-hold-hospitalization",
+        "illinois-supportive-living-program",
+        "assisted-living-come-and-go-illinois"],
     # Report an Illinois home care agency (ESCG worker ACQ-1613, 24 Dec 2026).
     "report-illinois-home-care-agency": [
         "illinois-care-facility-complaint",
@@ -32568,7 +32740,7 @@ RELATED = {
         "parent-losing-sight-medicare-va-illinois",
         "parent-home-alone-winter-heat-illinois"],
     "illinois-nursing-home-bed-hold-hospitalization": [
-        "illinois-nursing-home-resident-rights",
+        "assisted-living-hospital-stay-charges-illinois",
         "hospital-discharge-not-safe-to-go-home",
         # 16 Dec 2026 (ESCG worker ACQ-1215): the ombudsman guide replaces the
         # complaint guide here (it keeps six other inbound links).
@@ -32938,7 +33110,7 @@ RELATED = {
     # Move-in specials guide, 13 Dec 2026 (ESCG worker ACQ-968): named from
     # the rate-increase guide and the cost guide.
     "assisted-living-move-in-specials-illinois": [
-        "assisted-living-quote-checklist-illinois",
+        "assisted-living-hospital-stay-charges-illinois",
         "illinois-assisted-living-rate-increase",
         "assisted-living-cost-illinois"],
     # Camera guide, 14 Dec 2026 (ESCG worker, PJ29): named from the private
@@ -34362,6 +34534,11 @@ CARDS = {
         "Does Medicaid pay for assisted living in Illinois?",
         "Not in a licensed assisted living; where Illinois Medicaid does pay, "
         "and what the resident still pays."),
+    "assisted-living-hospital-stay-charges-illinois": (
+        "Costs",
+        "Paying assisted living during a hospital stay",
+        "What the contract must say about days away, and the Medicaid 30 days "
+        "per State fiscal year in Supportive Living."),
 }
 
 
