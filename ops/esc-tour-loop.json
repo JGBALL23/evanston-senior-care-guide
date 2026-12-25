@@ -47114,15 +47114,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaq64prQCZpwUyfaZY",
-   "utc": "2026-12-25T15:07Z",
+   "utc": "2026-12-25T15:08Z",
    "since_utc": "2026-12-25T14:42Z",
    "stock_ready_start": 41,
    "time_s": {
     "planning": 126,
     "tasks": 1288,
-    "projects": 97
+    "projects": 97,
+    "stock: nothing found": 93
    },
-   "mark_utc": "2026-12-25T15:07:11Z",
+   "mark_utc": "2026-12-25T15:08:44Z",
    "deliverables": [
     "verification:ops/reviews/live/illinois-nursing-home-resident-rights.md",
     "verification:ops/reviews/live/illinois-nursing-home-resident-rights.md",
@@ -81295,14 +81296,6 @@
    "since_utc": "2026-12-11T23:06Z",
    "log": [
     {
-     "utc": "2026-12-12T15:01Z",
-     "run": "cse_014eaiScHoSKKwGoJ3RSdEg4",
-     "class": "physician, audiology or therapy practice",
-     "added": 1,
-     "ready": 218,
-     "note": "1 one-question email (in-home speech therapist, North Shore) for Wed 16 Dec, no link; audiology practices near Evanston print phones or forms only, one Northbrook concierge practice left out (no tie to older adults on its page): class close to used up"
-    },
-    {
      "utc": "2026-12-13T02:37Z",
      "run": "cse_014eaiSf7ZNZU6f38xHVDBQr",
      "class": "employer benefits desk",
@@ -81976,6 +81969,15 @@
      "added": 1,
      "ready": 38,
      "note": "1 conditional follow-up for Tue 29 Dec (fu-1229m01, Metropolitan Family Services, /guides/parent-hoarding-unsafe-home-illinois/, only once PR #485 is live)."
+    },
+    {
+     "utc": "2026-12-25T15:08Z",
+     "run": "cse_014eaiSaq64prQCZpwUyfaZY",
+     "class": "verify-our-line",
+     "added": 0,
+     "empty": true,
+     "ready": 41,
+     "note": "named_orgs.py over 155 built pages (25 Dec, package head): 33 domains never asked; the local ones were screened before (Winnetka, Deerfield, Des Plaines, Lincolnwood, Park Ridge, Shields, Chicago DFSS), written to (Wilmette, epl.org), or aliases: evanstonlibrary.bibliocommons.com is the library (ep…"
     }
    ],
    "rest_max_hours": 3,
@@ -83450,6 +83452,16 @@
      "v": "no route",
      "c": "local news",
      "utc": "2026-12-23"
+    },
+    "b5d57516e137fb98": {
+     "v": "wrong domain",
+     "c": "verify-our-line",
+     "utc": "2026-12-25"
+    },
+    "cd3b8eb2b4128312": {
+     "v": "wrong domain",
+     "c": "verify-our-line",
+     "utc": "2026-12-25"
     }
    },
    "classes": {
@@ -83605,9 +83617,9 @@
     },
     "verify-our-line": {
      "class": "verify-our-line",
-     "used_up_utc": "2026-12-21T14:02Z",
-     "tries": 5,
-     "note": "21 Dec 14:0xZ: screened the organisations named on the four pages in package #449 (live after today's merge). Northbrook who-to-call names the Village of Northbrook (on record, written to), Northfield Township (northfieldtownship.com, dupl…"
+     "used_up_utc": "2026-12-25T15:08Z",
+     "tries": 6,
+     "note": "named_orgs.py over 155 built pages (25 Dec, package head): 33 domains never asked; the local ones were screened before (Winnetka, Deerfield, Des Plaines, Lincolnwood, Park Ridge, Shields, Chicago DFSS), written to (Wilmette, epl.org), or a…"
     },
     "north-side-older-adult-programme": {
      "class": "north-side older-adult programme",
