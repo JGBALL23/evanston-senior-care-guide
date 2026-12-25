@@ -2012,6 +2012,8 @@ SRC = {
                              'https://webapps.illinois.gov/AGE/OmbudsmanSearch'),
     "iac_295_1080": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.1080 — Waivers (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A10800R.html'),
+    "ilcs_45_2_106_1": ('Nursing Home Care Act, 210 ILCS 45/2-106.1 — Drug treatment',
+                        'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K2-106.1.htm'),
     "iac_295_3040": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.3040 \u2014 Health Care Worker Background Check (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950C30400R.html'),
     "idoa_ccrs": ('Illinois Department on Aging \u2014 Comprehensive Care in Residential Settings',
@@ -5745,8 +5747,7 @@ GUIDES = [
                    "ombudsman for the complete list. It speaks of long-term care "
                    "facilities and does not say which of these rights apply in "
                    "assisted living, so ask the ombudsman about that too."),
-        "sources": srcs("idoa_resident_rights_brochure", "idoa_ombudsman",
-                        "ilcs_nh_3_401", "ilcs_nh_3_407", "ilcs_nh_2_216"),
+        "sources": srcs("idoa_resident_rights_brochure", "idoa_ombudsman", "ilcs_nh_3_401", "ilcs_nh_3_407", "ilcs_nh_2_216", "ilcs_45_2_106_1"),
         "body": [
             ("Where this list comes from", [
                 "<p>Every nursing home and long-term care facility resident "
@@ -5781,6 +5782,41 @@ GUIDES = [
                 "brochure also lists the right to make a Durable Power of "
                 "Attorney for Health Care, a Living Will, a Declaration for "
                 "Mental Health, and a Do Not Resuscitate order.</p>",
+                # 25 Dec 2026 (ESCG worker, play ILLINOIS-RULE-QUESTIONS, build order
+                # row 34): 210 ILCS 45/2-106.1, read on ilga.gov that day.
+                "<p><strong>Psychotropic medication needs consent.</strong> Illinois&rsquo;s "
+                "Nursing Home Care Act says a resident &ldquo;shall not be given "
+                "unnecessary drugs&rdquo;, and: &ldquo;Except in the case of an emergency, "
+                "psychotropic medication shall not be administered without the informed "
+                "consent of the resident or the resident's surrogate decision "
+                "maker.&rdquo; It counts as psychotropic a medication used for "
+                "&ldquo;psychotropic, antidepressant, antimanic, or antianxiety behavior "
+                "modification or behavior management purposes&rdquo;. In an emergency the "
+                "home must &ldquo;document the alleged emergency in detail&rdquo; and give "
+                "that documentation to the resident and the resident&rsquo;s "
+                "representative. Consent is sought from the resident, or by a "
+                "court-appointed guardian of the person if there is one; without a "
+                "guardian, from a health care agent under a power of attorney who has "
+                "authority to consent; and only if neither is available and the doctor "
+                "finds your parent lacks capacity to decide, from an attorney-in-fact "
+                "under a Mental Health Treatment Preference Declaration or the "
+                "resident&rsquo;s representative. The Act requires a discussion of risks "
+                "and benefits with the doctor, a pharmacist or a nurse, on the "
+                "state&rsquo;s standard consent forms; the consent must be &ldquo;in "
+                "writing&rdquo;; and a consent lasts at most until the type of medication "
+                "changes, the dose, dose range or schedule changes in a way the original "
+                "consent did not include, or your parent&rsquo;s care plan changes. A home "
+                "may not deny your parent continued residency because your parent, or "
+                "you as their surrogate decision maker, refused the medication, unless it "
+                "can show the refusal puts your parent, staff, other residents or "
+                "visitors at risk. It must then document that risk in detail, including "
+                "the non-drug options it tried and why they did not work; give that to "
+                "your parent or their surrogate, to the Department of Public Health and "
+                "to the State Long Term Care Ombudsman; and tell your parent or their "
+                "surrogate of the right to appeal to the Department. If the home proposes a "
+                "medication for your parent&rsquo;s behavior, ask for that discussion "
+                "and the form before anyone agrees. This section of the Act is about "
+                "nursing homes.</p>",
                 "<p>On privacy, the brochure says medical and personal care "
                 "information is private, staff must knock before entering a "
                 "resident's room, and the facility may not give information "
