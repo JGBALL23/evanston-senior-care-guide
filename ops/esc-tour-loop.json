@@ -47216,14 +47216,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScJD1AbEZ1dhTrvEPS",
-   "utc": "2026-12-25T17:58Z",
+   "utc": "2026-12-25T18:00Z",
    "since_utc": "2026-12-25T17:57Z",
    "stock_ready_start": 43,
-   "productive_min": 1,
+   "productive_min": 2,
    "time_s": {
-    "planning": 96
+    "planning": 96,
+    "lab: nothing found": 76
    },
-   "mark_utc": "2026-12-25T17:58:36Z"
+   "mark_utc": "2026-12-25T17:59:52Z"
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
@@ -80492,10 +80493,10 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-24T01:45Z",
-     "run": "cse_014eaiSbSW3JqD7BKWTcB3fP",
+     "last_utc": "2026-12-25T17:59Z",
+     "run": "cse_014eaiScJD1AbEZ1dhTrvEPS",
      "project": null,
-     "result": "LENS assumptions. Assumption taken: the low positions of the local decision searches (Search Console read of 23 Dec 18:56Z, 23 Nov-20 Dec: 'memory care evanston il' 24 impressions at 78.1, 'assisted living cost evanston il' 47 at 72.9, 'dementia care evanston il' 20 at 90.7, /assisted-living-evanston/ 313 at 72.7) are not caused by a technical fault. What would show it false: a sitemap URL not answering 200, a redirect, a canonical pointing elsewhere, a noindex, a broken internal link, dead outbound sources. Records and sources read today: https://evanstonseniorcareguide.com/sitemap.xml and r…",
+     "result": "Lens assumptions, 25 Dec 2026 (cse_014eaiScJD1AbEZ1dhTrvEPS). Taken: assumption 5, \"more guides bring more tours\", because today's whole build order (40 Illinois rule questions, about 30 answers in review or live) rests on it. Would show it false: guide readers who never reach a tour-path step. Looked at ops/cloud.json scoreboard.daily notes 16-24 Dec. FACT: about 20-25 browser home-page loads carried a guide's g-* tag from 18 to 24 Dec (page loads, not visitors). FACT: on the readable days after 16 Dec (17, 18, 24 Dec) there were 0 assessment starts and 0 genuine tour-form views; 19-23 Dec a…",
      "marker": null
     },
     "operations": {
@@ -80514,6 +80515,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-25T17:59Z",
+     "run": "cse_014eaiScJD1AbEZ1dhTrvEPS",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens assumptions, 25 Dec 2026 (cse_014eaiScJD1AbEZ1dhTrvEPS). Taken: assumption 5, \"more guides bring more tours\", because today's whole build order (40 Illinois rule questions, about 30 answers in review or live) rests on it. Would show it false: guide readers who never reach a tour-path step. Looked at ops/cloud.json scoreboard.daily notes 16-24 Dec. FACT: about 20-25 browser home-page loads carried a guide's g-* tag from 18 to 24 Dec (page loads, not visitors). FACT: on the readable days after 16 Dec (17, 18, 24 Dec) there were 0 assessment starts and 0 genuine tour-form views; 19-23 Dec are unreadable. Decision: CHANGE in part. Guides do pass readers to the home page; the loss happens after it. HYPOTHESIS: for a reader who comes from a guide, the home page asks for too much (the assessment or a tour). That is the owner's held line F (a smaller ask) and line C (arrival channel on the form view). The form and the assessment are not redesigned (owner, 16 Dec). Nothing was built: the evidence goes to his held lines, and GROWTH-LOOP.md assumption 5 now carries this reading. Re-read at the next readable week."
+    },
     {
      "utc": "2026-12-25T17:37Z",
      "run": "cse_014eaiSbVxuAqdTD22pRU6k5",
@@ -81254,20 +81267,6 @@
      "minutes": 0,
      "quick": false,
      "result": "Lab look 22 Dec (retrospective lens, with a look outside today). Record: the outreach classes in planner/stock are all marked used up (34 classes, last on 22 Dec); 98 qualified visitors in 28 days, 0 inquiries; the two live placements came from verify-our-line answers; town pages and local guides are the assets that open new verify lines. Outside today (web search, one index): 'respite care Evanston IL' is held by Care.com, a senior-housing directory and home-care franchises; 'memory care Evanston IL' by A Place for Mom, Seniorly, Caring.com and similar directories. The library's community organisations directory, which still shows in results, answers 404 (curl), as lab-partners-2026-12-22 already found. Glencoe Village and New Trier Township still answer 403, so the next town pages stay blocked; Winnetka's village site answers 200 but its township does not. Candidate moves: none new. The two that fit the record were executed this session: the caregiver support groups page (less-contested local search, hosts to verify once live; PR #464) and the Deerfield town page (PR #465). What would reopen: #464/#465 live (verify lines to their hosts), a Search Console read after 23 Dec, or New Trier/Glencoe pages readable."
-    },
-    {
-     "utc": "2026-12-22T19:30Z",
-     "run": "cse_014eaiSe1EqooGFG2rUiXPep",
-     "lens": "markets",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/research/lab-markets-dialysis-2026-12-22.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": false,
-     "result": "Lens markets, 22 Dec 2026 (cse_014eaiSe1EqooGFG2rUiXPep). Question: the 21 Dec look left \"parent on dialysis choosing assisted living\" as needs-evidence; does an outside look find a real, unanswered need? Read today via a research agent: medicare.gov dialysis-services-supplies and ambulance-services pages (Part B covers outpatient dialysis; ambulance to the nearest facility only when other transport endangers health; prior authorization for 3+ round trips in 10 days); 210 ILCS 9/75 (FindLaw copy; ilga.gov 403): residency bar for 5+ skilled nursing visits a week for 3+ weeks, dialysis not named; 77 IAC 295 text not reachable (unknown); Fresenius Evanston center page (in-center hemodialysis, Central St); NorthShore nephrology page (centers in Evanston, Skokie, Glenview, Deerfield, Lake Bluff); national caregiver forum threads on dialysis decisions; search results for the family question show other states' and providers' nursing-home pages, no Illinois or North Shore page. Site: no guide mentions dialysis as a care-setting question (grep of build-guides.py on main and drafts; no open PR). FACT: gap exists; HYPOTHESIS: families near Evanston search it (no Search Console query yet, volume UNKNOWN). Built: DEMAND.md topic on drafts 476bda8 (Open was empty), for the 6 AM routine or a worker build after 30 hours. Not built here: the key Illinois rule text (ilga.gov) could not be fetched from this environment. Read: Search Console impressions for dialysis queries 28 days after the page is live; stop if none."
     }
    ],
    "lenses": [
@@ -81418,9 +81417,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
+    "empty_streak": 1,
     "empty_minutes": 0,
-    "last_utc": "2026-12-25T17:37Z",
+    "last_utc": "2026-12-25T17:59Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
