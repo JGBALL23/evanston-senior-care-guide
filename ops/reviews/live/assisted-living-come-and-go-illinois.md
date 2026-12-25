@@ -61,3 +61,13 @@ Reopened: 210 ILCS 175/5 limits "resident" to "a guardian of the person" (the gu
 
 Reader: agent in cse_014eaiScDH5y768xSb8jMbkq
 Corrections applied: claude/essential-support-person-20261225 19952cc, 2026-12-25, cse_014eaiScDH5y768xSb8jMbkq (the two reopened sentences)
+
+## Reader check 25 December 2026 (commit 19952cc)
+
+Reader 2, commit 19952cc (branch claude/essential-support-person-20261225), clone /tmp/reader2-assisted-living-come-and-go-illinois. quotecheck.py: 36 quotations, 36 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 14 cited pages, 0 unreadable; whole output read. The two changed sentences hold no quotation, so I re-read 210 ILCS 175/5 and 175/15 from ftp.ilga.gov today (175/5 now shows P.A. 104-852, eff. 8-21-26; the definition of "Resident" reads as before). The commit changes no link, and the built page matches build-guides.py.
+
+- "In the Act, a resident includes a person seeking admission, and a guardian of the person or an agent under a power of attorney, so the designation can be made before move-in." Source, 210 ILCS 175/5 "Definitions": "'Resident' means a person who is living in a facility or home or is seeking admission to a facility or home. 'Resident' includes a guardian of the person or an agent for the person under a power of attorney." Same scope (all facilities under the Act; a guardian of the person, not a guardian of the estate alone). The reopened point is fixed.
+- "The Department must also set one statewide visitation policy for all these facilities, and that policy must allow for the support an essential support person gives." Source, 210 ILCS 175/15(a) "Statewide policy; disaster declaration": "The Department shall establish a statewide policy for visitation with a resident. The policy shall apply to all facilities and shall incorporate a resident's need for health, safety, and well-being, including, but not limited to, the essential support provided by a primary essential support person or secondary essential support person." Same scope (all facilities, no time limit; "Department" is IDPH under 175/5). The reopened point is fixed.
+Corrections verified
+
+Reader: agent in cse_014eaiScDH5y768xSb8jMbkq
