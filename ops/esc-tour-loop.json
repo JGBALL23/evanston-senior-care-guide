@@ -626,21 +626,6 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1670",
-   "task": "Review does-medicaid-pay-for-assisted-living-illinois under the review rules (commit 8627bc7 on claude/medicaid-assisted-living-illinois-20261225).",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:does-medicaid-pay-for-assisted-living-illinois",
-   "priority": 1,
-   "evidence": "commit 8627bc7 on claude/medicaid-assisted-living-illinois-20261225 (ACQ-1659 part 1)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent)",
-   "done_when": "packet at ops/reviews/does-medicaid-pay-for-assisted-living-illinois.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-25T00:59Z"
-  },
-  {
    "id": "ACQ-1671",
    "task": "Verify the addition to illinois-memory-care-assisted-living (commit a30f70f on claude/memory-care-move-right-20261225): the right to request or refuse a move within the facility, 295.6000(a)(10).",
    "workstream": "build",
@@ -654,6 +639,36 @@
    "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-memory-care-assisted-living.md",
    "status": "ready",
    "found_utc": "2026-12-25T01:01Z"
+  },
+  {
+   "id": "ACQ-1672",
+   "task": "Verify the addition to illinois-medicaid-long-term-care (commit 9ea3f1b on claude/medicaid-temporary-stay-home-20261225): the six-month home allowance of 89 Ill. Adm. Code 120.61(f)(8).",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-long-term-care:9ea3f1b",
+   "priority": 1,
+   "evidence": "commit 9ea3f1b on claude/medicaid-temporary-stay-home-20261225 (ACQ-1660, merged order item 7 (M5))",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-medicaid-long-term-care.md",
+   "status": "ready",
+   "found_utc": "2026-12-25T01:03Z"
+  },
+  {
+   "id": "ACQ-1673",
+   "task": "Verify the corrections to does-medicaid-pay-for-assisted-living-illinois (commit fb02826 on claude/medicaid-assisted-living-illinois-20261225).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:does-medicaid-pay-for-assisted-living-illinois:fb02826",
+   "priority": 1,
+   "evidence": "commit fb02826 (corrections per ops/reviews/does-medicaid-pay-for-assisted-living-illinois.md)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-25T01:04Z"
   }
  ],
  "completed": [
@@ -43587,6 +43602,33 @@
    },
    "done_utc": "2026-12-25T00:54Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1670",
+   "task": "Review does-medicaid-pay-for-assisted-living-illinois under the review rules (commit 8627bc7 on claude/medicaid-assisted-living-illinois-20261225).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:does-medicaid-pay-for-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "commit 8627bc7 on claude/medicaid-assisted-living-illinois-20261225 (ACQ-1659 part 1)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "packet at ops/reviews/does-medicaid-pay-for-assisted-living-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-25T00:59Z",
+   "result": "Reader agent reviewed does-medicaid-pay-for-assisted-living-illinois at 8627bc7: quotations 8/8, 5 sources read, figures and links hold; 2 scope defects (the answer left out the resident's monthly share of the cost of care; the money-runs-out sentence dropped the statute's CCRS exception). Verdict: publish-ready after corrections. Both fixed in fb02826, with two recommended additions (double occupancy $652.00; private pay in Supportive Living); quotecheck 10/10, suites pass. CCRS as a named third choice not added (the Department on Aging's site list is dated 2024; not read here). Next: a reader check of fb02826 (verify:does-medicaid-pay-for-assisted-living-illinois:fb02826).",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "sources": [
+    "ops/reviews/does-medicaid-pay-for-assisted-living-illinois.md"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/does-medicaid-pay-for-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-25T01:04Z"
   }
  ],
  "blocked": [],
@@ -43597,7 +43639,7 @@
   "picked": "ACQ-1653 done (PR #496); ACQ-1654, 1655, 1656, 1657, 1658 done (reader checks); ACQ-1650 done (PR #497); ACQ-1633 done; ACQ-1649 ready (row 1 built on drafts); ACQ-1652 waiting_on_data",
   "why": "Worked: live correction PR #496 (295.2010 notice), titles PR #497 (7 pages), discharge-hearing guide on drafts, all reader-verified; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1669 done 2026-12-25T00:54Z: Reader agent checked 3b536ac (who-to-call sheet, caregiver row): reopened. One scope defect: the row printed the State's three numbers without the areas the St…",
+ "last_verified_action": "ACQ-1670 done 2026-12-25T01:04Z: Reader agent reviewed does-medicaid-pay-for-assisted-living-illinois at 8627bc7: quotations 8/8, 5 sources read, figures and links hold; 2 scope defects (the a…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -44685,7 +44727,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScb9jN1NTRKnTTZEb8",
-   "utc": "2026-12-25T01:01Z",
+   "utc": "2026-12-25T01:04Z",
    "since_utc": "2026-12-25T00:28Z",
    "stock_ready_start": 41,
    "productive_min": 10,
@@ -44697,15 +44739,16 @@
     "none:ACQ-1662",
     "verification:PR #500",
     "verification:PR #501",
-    "verification:ops/reviews/live/evanston-who-to-call.md"
+    "verification:ops/reviews/live/evanston-who-to-call.md",
+    "review_packet:ops/reviews/does-medicaid-pay-for-assisted-living-illinois.md"
    ],
    "time_s": {
-    "tasks": 1923
+    "tasks": 2163
    },
-   "mark_utc": "2026-12-25T01:00:03Z",
+   "mark_utc": "2026-12-25T01:04:03Z",
    "current": {
-    "what": "ACQ-1671",
-    "since_utc": "2026-12-25T01:01Z"
+    "what": "ACQ-1673",
+    "since_utc": "2026-12-25T01:04Z"
    }
   },
   "monitor": {
