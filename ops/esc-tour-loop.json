@@ -560,6 +560,40 @@
    "status": "waiting_on_data",
    "not_before_utc": "2026-12-26T16:00Z",
    "found_utc": "2026-12-25T14:07Z"
+  },
+  {
+   "id": "ACQ-1769",
+   "task": "Publish package: port illinois-nursing-home-discharge-hearing-timeline (drafts 79bbb6f; packet publish-ready after corrections, Corrections verified) to a publish batch pull request against main",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish:illinois-nursing-home-discharge-hearing-timeline",
+   "priority": 1,
+   "evidence": "ops/reviews/illinois-nursing-home-discharge-hearing-timeline.md (Verdict: publish-ready after corrections; Corrections applied 79bbb6f; Corrections verified, reader agent in cse_014eaiScrJYie3ruGcqUqrth); ACQ-1656 result: 'The page now qualifies for the next publish batch'; not in main's build-guides.py (checked 25 Dec 15:5xZ) and in no open pull request.",
+   "expected_tour_acquisition_value": "An Illinois family's question about a parent's place answered from the rule (build-order row 1, discharge appeal timeline): the one kind of page that brings clicks (lesson 2026-12-24).",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (pull requests under the routine)",
+   "done_when": "One publish batch pull request against main with the page ported, build and suites green, quotation checker run, reader check of the port; controller/package/batch set.",
+   "score": 6.0,
+   "status": "ready",
+   "found_utc": "2026-12-25T15:44Z"
+  },
+  {
+   "id": "ACQ-1770",
+   "task": "Verify the corrections to illinois-nursing-home-discharge-hearing-timeline in its port to main (commit 1c39776b on claude/publish-batch-20261225-1: shortened description, one spelling, RELATED links)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:illinois-nursing-home-discharge-hearing-timeline:1c39776b",
+   "priority": 1,
+   "evidence": "commit 1c39776b (ACQ-1769), PR #543",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (reviewer agent in the same session)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-25T15:46Z"
   }
  ],
  "completed": [
@@ -47168,7 +47202,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScD6AyizyZmwD47WRm",
-   "utc": "2026-12-25T15:43Z",
+   "utc": "2026-12-25T15:47Z",
    "since_utc": "2026-12-25T15:27Z",
    "stock_ready_start": 41,
    "time_s": {
@@ -47180,7 +47214,11 @@
     "pr:542",
     "verification:ops/reviews/live/evanston-who-to-call.md (Reader check 2026-12-25, commit 39e67415)",
     "verification:ops/strategy/lessons/INDEX.md (2026-12-25 stray .ilga-bundle.pem row); PRs 538-541"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-1770",
+    "since_utc": "2026-12-25T15:46Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
@@ -58524,7 +58562,7 @@
     534,
     535
    ],
-   "batch": null,
+   "batch": 543,
    "accuracy": null,
    "out": [
     {
@@ -58937,7 +58975,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     532
+     543
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
