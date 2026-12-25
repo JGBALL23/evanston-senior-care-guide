@@ -2216,8 +2216,17 @@ const LOCAL_AL_CLOSING = ["tour-assisted-living-holiday-week-evanston",
   "assisted-living-quote-checklist-illinois", "assisted-living-move-in-specials-illinois",
   "who-qualifies-for-assisted-living-illinois", "memory-care-evanston",
   "illinois-memory-care-assisted-living"];
+/* 25 Dec 2026 (audit session): every guide also carries the strap, one line
+   under its navigation that links the local page (STRAP in build-guides.py).
+   The strap is the same on every guide, so it is counted on its own and
+   left out of the per-guide count, which is unchanged. */
+const STRAP_RE = /<aside class="strap"[^>]*><a href="\/assisted-living-evanston\/">[\s\S]*?<\/aside>/;
+check("every guide carries the strap once, before its main content",
+  SLUGS.every((s) => (page[s].match(/<aside class="strap"/g) || []).length === 1 &&
+    STRAP_RE.test(page[s]) &&
+    page[s].indexOf('<aside class="strap"') < page[s].indexOf('<main class="band" id="main">')));
 SLUGS.forEach((s) => {
-  const n = (page[s].match(/href="\/assisted-living-evanston\/"/g) || []).length;
+  const n = (page[s].replace(STRAP_RE, "").match(/href="\/assisted-living-evanston\/"/g) || []).length;
   check("local assisted living link: " + s,
     n === (LOCAL_AL.includes(s) ? 1 : 0) + (LOCAL_AL_CLOSING.includes(s) ? 1 : 0), n + " links");
 });

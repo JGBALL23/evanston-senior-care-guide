@@ -33862,6 +33862,19 @@ LOCAL_AL_GUIDES = [
 ]
 LOCAL_AL_HREF = "/assisted-living-evanston/"
 
+# 25 Dec 2026 (audit session, on the owner's positioning request of that
+# day). A reader who arrives on a guide from a search never sees the
+# homepage, and nothing on a guide's first screen said this site helps a
+# family choose a place in Evanston. One line under the navigation of every
+# guide now says so and links the local page, in that page's own words. It
+# links only a page that is already live and promises only what that page
+# holds; it names no community and changes nothing about Westminster Place.
+MAIN_OPEN = '<main class="band" id="main">'
+STRAP = ('<aside class="strap" aria-label="What this site helps with">'
+         '<a href="%s"><strong>Choosing assisted living in Evanston?</strong> '
+         'How to compare: licenses, costs and tour questions '
+         '<span aria-hidden="true">&rarr;</span></a></aside>\n' % LOCAL_AL_HREF)
+
 
 def local_al_line(g):
     if g["slug"] not in LOCAL_AL_GUIDES:
@@ -35300,6 +35313,9 @@ def build_guide(g):
     parts = [share_card(g, HEAD.format(title=g["title"], desc=strip_tags(g["desc"]),
                          canon=canon, site=SITE, jsonld=article_jsonld(g, canon),
                          wrapcls="narrow"))]
+    # The strap (see STRAP above): one line under the navigation.
+    assert parts[0].count(MAIN_OPEN) == 1, g["slug"]
+    parts[0] = parts[0].replace(MAIN_OPEN, STRAP + MAIN_OPEN)
     # SITE NAME ON THE FIRST SCREEN (ESCG worker, 1 Dec 2026, strategy note
     # L13): under 480px the nav hides the wordmark (styles.css), so a phone
     # reader arriving on a guide from a post or a search saw no name for the
