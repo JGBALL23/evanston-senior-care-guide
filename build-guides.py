@@ -10553,7 +10553,7 @@ GUIDES = [
         "slug": "illinois-memory-care-assisted-living",
         "bridge": ("Knowing what Illinois requires of a memory care setting is a "
                    "different question from knowing whether your parent needs one yet."),
-        "reviewed": "2026-12-07",
+        "reviewed": "2026-12-25",
         "listed": "2026-11-26",
         "title": "Memory Care in Illinois Assisted Living: What the State Requires",
         "h1": "What does Illinois require of memory care in an assisted living community?",
@@ -10574,7 +10574,7 @@ GUIDES = [
                    "about their program to the agency that licenses them. Those are "
                    "the facts you can check before a tour."),
         "sources": srcs("idph_alz_plan", "idph_al_div", "evanston_dementia",
-                        "alz_helpline", "idph_ltc_report_2025"),
+                        "alz_helpline", "idph_ltc_report_2025", "iac_295_6000"),
         "body": [
             ("Who licenses memory care in Illinois assisted living", [
                 "<p>IDPH&rsquo;s Division of Assisted Living is "
@@ -10664,6 +10664,21 @@ GUIDES = [
                 "<li>What does the establishment contract say my parent will pay, and "
                 "what changes the price?</li>"
                 "</ul>",
+            ]),
+            ("If the community proposes a move to its memory care unit", [
+                "<p>IDPH&rsquo;s resident rights rule for assisted living (77 "
+                "Ill. Adm. Code 295.6000) lists &ldquo;The right to request to "
+                "relocate or refuse to relocate within the facility based upon "
+                "the resident's needs, desires, and availability of such "
+                "options&rdquo;. The right is tied to those three things, so it "
+                "does not settle every case on its own. If the community says "
+                "your parent&rsquo;s needs can no longer be met where they live, "
+                "ask it to put the reason in writing. A move out of the "
+                "establishment altogether needs the written notice and the right "
+                "to appeal described in "
+                "<a href=\"/guides/illinois-assisted-living-involuntary-move-out/\">the "
+                "guide to when an Illinois assisted living can ask a resident to "
+                "leave</a>.</p>",
             ]),
             ("If private pay is not possible, and when to plan", [
                 "<p>Because assisted living memory care is private pay through an "
