@@ -489,6 +489,12 @@ SRC = {
     "ilcs_nh_3_210": ('Nursing Home Care Act, 210 ILCS 45/3-210 — records a facility '
                       'keeps for public inspection',
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K3-210.htm'),
+    "ilcs_nh_3_304_2": ('Nursing Home Care Act, 210 ILCS 45/3-304.2 — designation of '
+                        'distressed facilities',
+                        'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K3-304.2.html'),
+    "ilcs_nh_3_304_1": ('Nursing Home Care Act, 210 ILCS 45/3-304.1 — information the '
+                        'Department must publish on the web',
+                        'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K3-304.1.html'),
     "ilcs_nh_aa": ('Nursing Home Care Act, 210 ILCS 45/1-128.5 — Type “AA” '
                    'violation',
                    'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-128.5.htm'),
@@ -3059,7 +3065,7 @@ GUIDES = [
                    "to show you its most recent state survey. Illinois rules require it "
                    "to make the results available for residents to review, so ask "
                    "before your parent becomes one."),
-        "sources": srcs("mcompare", "cms_five_star", "cms_five_star_tug", "medicare_choose_nh", "cms_sff_list", "idoa_ombudsman", "idph_nh", "idph_nh_quarterly", "ilcs_nh_3_210",
+        "sources": srcs("mcompare", "cms_five_star", "cms_five_star_tug", "medicare_choose_nh", "cms_sff_list", "idoa_ombudsman", "idph_nh", "idph_nh_quarterly", "ilcs_nh_3_210", "ilcs_nh_3_304_2", "ilcs_nh_3_304_1",
                         "ilcs_nh_aa", "ilcs_nh_a", "ilcs_nh_b", "ilcs_nh_c",
                         "ilcs_al_10", "idph_al_div", "ilcs_al_110", "iac_al_1020",
                         "ilcs_alz_15", "idph_ltc_report_2025"),
@@ -3133,6 +3139,26 @@ GUIDES = [
                 "Administration on Aging, and local groups to find out more about the "
                 "nursing home.&rdquo; In Illinois the ombudsman is the Department on "
                 "Aging&rsquo;s program named above.</p>",
+                # 2026-12-25 (ESCG worker ACQ-1649, build order row 21): Illinois's own
+                # list of distressed facilities, from 210 ILCS 45/3-304.2 and 3-304.1(a)(11).
+                "<p><strong>Illinois keeps a list of its own.</strong> The Nursing Home "
+                "Care Act tells the Illinois Department of Public Health to &ldquo;publish "
+                "a list of distressed facilities quarterly&rdquo;, and a separate quarterly "
+                "list of distressed nursing homes that are not Medicaid-certified. It adds: "
+                "&ldquo;No facility shall be identified as a distressed facility unless it "
+                "has committed a violation or deficiency that has harmed a resident.&rdquo; "
+                "A listed home may hire an independent consultant to help it improve; "
+                "&ldquo;If the distressed facility does not seek the assistance of an "
+                "independent consultant, the Department shall place a monitor in the "
+                "facility, depending on the Department&rsquo;s assessment of the condition "
+                "of the facility.&rdquo; The Act also lists &ldquo;distressed "
+                "facilities&rdquo; among the nursing home information the department must "
+                "make available on the web. On 25 December 2026 this guide could not find "
+                "the list linked from the department&rsquo;s nursing home pages, so if you "
+                "are choosing a nursing home, ask the department or the ombudsman program "
+                "for the latest list and whether the home is on it. These rules do not apply "
+                "to homes run by or under the Illinois Department of Veterans "
+                "Affairs.</p>",
                 "<p>Note the scope limit honestly: Care Compare covers nursing homes "
                 "certified by Medicare or Medicaid. "
                 "Assisted living is licensed by the state rather than Medicare-certified, "
