@@ -560,25 +560,6 @@
    "status": "waiting_on_data",
    "not_before_utc": "2026-12-26T16:00Z",
    "found_utc": "2026-12-25T14:07Z"
-  },
-  {
-   "id": "ACQ-1774",
-   "lane": "technical",
-   "source": "followup",
-   "priority": 1,
-   "key": "after-merge:532",
-   "title": "Package #532 and re-cut #540 merged: confirm contents live and recorded",
-   "task": "Package #532 merged 2026-12-25T15:33:52Z and re-cut #540 at 15:40:45Z (gh api). Contains 497-535 except the OUT items (504, 518, ...): GitHub shows each closed and merged at 15:33:52-53Z; 537-539 merged with #540. ops/live.json: main 5680314 published 16:31Z, 47 pages checked. Merged numbers cleared from the lanes' open_prs by the monitor. Confirm each contained PR, clear controller/package batch/accuracy where they name one of them, sort out the owner_review_needed lines that described the package, confirm one added page live against main's _dist, and check live.json for a held commit.",
-   "done_when": "contained PRs confirmed merged and recorded; batch and accuracy cleared; owner_review_needed lines about #532 updated; one added page confirmed live",
-   "workstream": "technical",
-   "evidence": "gh api pulls/497-540 (25 Dec 19:43Z); ops/live.json main 56803147 published 16:31Z; monitor cse_014eaiSe2Xjh7PoEpEZFTgsm",
-   "expected_tour_acquisition_value": "confirms the owner's merged pages are live for families",
-   "executor": "worker (research and preparation only)",
-   "impact": 2,
-   "confidence": 5,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-25T19:43Z"
   }
  ],
  "completed": [
@@ -46207,6 +46188,36 @@
     "ref": "PR #544"
    },
    "done_utc": "2026-12-25T18:41Z"
+  },
+  {
+   "id": "ACQ-1774",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "key": "after-merge:532",
+   "title": "Package #532 and re-cut #540 merged: confirm contents live and recorded",
+   "task": "Package #532 merged 2026-12-25T15:33:52Z and re-cut #540 at 15:40:45Z (gh api). Contains 497-535 except the OUT items (504, 518, ...): GitHub shows each closed and merged at 15:33:52-53Z; 537-539 merged with #540. ops/live.json: main 5680314 published 16:31Z, 47 pages checked. Merged numbers cleared from the lanes' open_prs by the monitor. Confirm each contained PR, clear controller/package batch/accuracy where they name one of them, sort out the owner_review_needed lines that described the package, confirm one added page live against main's _dist, and check live.json for a held commit.",
+   "done_when": "contained PRs confirmed merged and recorded; batch and accuracy cleared; owner_review_needed lines about #532 updated; one added page confirmed live",
+   "workstream": "technical",
+   "evidence": "gh api pulls/497-540 (25 Dec 19:43Z); ops/live.json main 56803147 published 16:31Z; monitor cse_014eaiSe2Xjh7PoEpEZFTgsm",
+   "expected_tour_acquisition_value": "confirms the owner's merged pages are live for families",
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-25T19:43Z",
+   "result": "Confirmed 25 Dec 19:4xZ (gh api): package #532 merged 15:33:52Z; all 35 PRs in controller/package/contains (497-535 less the OUT items) show closed+merged at 15:33:52-53Z; #537 merged 15:33:51Z; re-cut #540 merged 15:40:45Z with #538 and #539 (15:40:47Z). OUT items: #504 shows merged (carried by #528, as the cut said); #518 duplicate still open (DO NOT MERGE, not ours to close); line D/C PRs (#307, #384, #418, #432-#439) open and excluded. Monitor removed every merged number from the lanes' open_prs. controller/package/batch #543 is still open (publish batch, not merged): kept; accuracy was already null. No owner_review_needed line described #532's contents, so none changed. ops/live.json: main 56803147 (= origin/main) published 16:31Z by the publish-after-merge task, 47 pages checked, no held commit. Live check: /guides/does-medicare-pay-for-nursing-home-care/ (added by #538) equals main's _dist except quote style in the footer link (Netlify's rewriting).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #532, PR #540"
+   },
+   "sources": [
+    "gh api pulls/497-540",
+    "ops/live.json",
+    "https://evanstonseniorcareguide.com/guides/does-medicare-pay-for-nursing-home-care/"
+   ],
+   "done_utc": "2026-12-25T19:44Z"
   }
  ],
  "blocked": [],
@@ -46217,7 +46228,7 @@
   "picked": "none",
   "why": "Worked: reconsidered plays, lab (seekers, empty), stock and planning; nothing new since today's plans. stopped: no-worthwhile-work; resume: Search Console read after 27 Dec, an owner answer, or 28 Dec replies"
  },
- "last_verified_action": "ACQ-1771 done 2026-12-25T18:41Z: Built /guides/northfield-who-to-call/ on claude/town-northfield-20261225 (d36b06e, corrected debe75d): North Shore Senior Center, HelpLine, Northfield Township…",
+ "last_verified_action": "ACQ-1774 done 2026-12-25T19:44Z: Confirmed 25 Dec 19:4xZ (gh api): package #532 merged 15:33:52Z; all 35 PRs in controller/package/contains (497-535 less the OUT items) show closed+merged at 1…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -47305,13 +47316,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe2Xjh7PoEpEZFTgsm",
-   "utc": "2026-12-25T19:43Z",
+   "utc": "2026-12-25T19:44Z",
    "since_utc": "2026-12-25T19:42Z",
    "stock_ready_start": 44,
    "time_s": {
-    "monitor": 115
+    "monitor": 115,
+    "tasks": 26
    },
-   "mark_utc": "2026-12-25T19:43:55Z"
+   "mark_utc": "2026-12-25T19:44:21Z",
+   "deliverables": [
+    "verification:PR #532, PR #540"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-25T19:43Z"
