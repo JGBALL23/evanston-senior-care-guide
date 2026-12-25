@@ -21308,6 +21308,7 @@ GUIDES = [
                    "day-to-day help your parent needs is a different one, and "
                    "it decides whether assisted living fits at all."),
         "reviewed": "2026-12-13",
+        "figures_except": ("the essential support person rules, read from 210 ILCS 175, 77 Ill. Adm. Code 295.2080 and 210 ILCS 45/2-108.5 on 25 December 2026"),
         "title": "Can Mom Still Come and Go From an Illinois Assisted Living?",
         "h1": "Can my parent still come and go, keep a car and have visitors in an Illinois assisted living?",
         # 24 Dec 2026 (ESCG worker ACQ-1632): the description gives the answer first. One change on this page, so
@@ -21497,20 +21498,33 @@ GUIDES = [
                 "as they follow the Department of Public Health&rsquo;s rules, and that "
                 "&ldquo;A facility must explain to a resident or the resident's "
                 "representative what a primary essential support person and a secondary "
-                "essential support person are.&rdquo; The state&rsquo;s assisted living "
-                "rules add: &ldquo;An establishment shall comply with the Essential "
-                "Support Person Act.&rdquo; If the Governor declares a disaster for a "
-                "public health emergency, the Act has the Department set the "
-                "requirements for access, including when a facility may restrict "
-                "visitors.</p>",
-                "<p>For a nursing home during a disaster declared by the Governor, the "
-                "Nursing Home Care Act adds that, on request, the home &ldquo;shall make "
-                "every reasonable effort to facilitate at least one phone call or video "
-                "call between a resident and a single family member of the resident each "
-                "day&rdquo;, unless that could endanger residents or staff or take "
-                "resources away from direct care. Before a move, ask the community how "
-                "your parent names an essential support person, and do it on move-in "
-                "day.</p>",
+                "essential support person are.&rdquo; In the Act, a resident includes a "
+                "person seeking admission, and a guardian or an agent under a power of "
+                "attorney, so the designation can be made before move-in. Outside a "
+                "disaster, the Department must set one statewide visitation policy for "
+                "all these facilities.</p>",
+                "<p>The state&rsquo;s assisted living rules add: &ldquo;An establishment "
+                "shall comply with the Essential Support Person Act.&rdquo; The same rule "
+                "says that where the Act conflicts with the activities-of-daily-living "
+                "provisions of Section 75 of the Assisted Living and Shared Housing Act, "
+                "Section 75 controls.</p>",
+                "<p>If the Governor declares a disaster for a public health emergency, "
+                "the Act has the Department set the requirements for access, including "
+                "the circumstances, if any, under which a facility may restrict visitors, "
+                "essential support persons among them. Those requirements must allow "
+                "access by an essential support person who complies with the "
+                "Department&rsquo;s safety protocols, and if no primary essential support "
+                "person has been named, staff must work with the resident or their "
+                "representative, a family member or a Long Term Care Ombudsman to "
+                "identify one.</p>",
+                "<p>For a nursing home only (the assisted living law has no matching "
+                "rule), the Nursing Home Care Act adds that during a disaster declared by "
+                "the Governor, on request, the home &ldquo;shall make every reasonable "
+                "effort to facilitate at least one phone call or video call between a "
+                "resident and a single family member of the resident each day&rdquo;, "
+                "unless that could endanger residents or staff or take resources away "
+                "from direct care. Before a move, ask the community how your parent names "
+                "an essential support person.</p>",
             ]),
             ("Questions to ask on the tour", [
                 "<ul>"
