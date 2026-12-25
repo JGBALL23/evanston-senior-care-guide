@@ -1,0 +1,35 @@
+# Reader review: parent-nursing-home-assisted-living-closing-illinois
+
+Scope of this review: the sentences commit c244d54 (branch claude/assisted-living-sale-20261225) changed: the new section "If an assisted living is being sold instead of closing" (two paragraphs), the new Sources entry for 77 Ill. Adm. Code 295.1010, and the changed "read from the source" fine-print line. Read 25 December 2026 in a fresh clone at /tmp/reader-parent-nursing-home-assisted-living-closing-illinois. No file of the repository was changed.
+
+quotecheck: 27 quotations, 27 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 9 cited pages, 0 unreadable. The five quotations in the changed text are numbers 16 to 20, all FOUND. I also fetched 77 Ill. Adm. Code 295.1010 myself (ftp.ilga.gov/JCAR/AdminCode/077/077002950A10100R.html, HTTP 200). Its text is unchanged from what the guide quotes: Section 295.1010 Transfer of Ownership, subsections a) to e), in Part 295, Assisted Living and Shared Housing Establishment Code, Title 77, Chapter I: Department of Public Health. I compared it with its statute, 210 ILCS 9/50.
+
+## Table
+
+| # | Guide's claim | Guide's scope | Source's scope (heading) | Result |
+|---|---|---|---|---|
+| 1 | "An establishment license is not transferable or applicable to any location, establishment, management agent or ownership other than that indicated on the application and license." (Q16) | An Illinois assisted living being sold (section heading) | Licensed assisted living and shared housing establishments in Illinois (295.1010 a), Part 295) | same. The guide covers assisted living only, a subset of the source's scope, and says so in its heading |
+| 2 | New owner "must obtain a new probationary license" (Q17) | Buyer of an Illinois assisted living | "the transferee" when ownership "is transferred from the person named in the license to any other person" (295.1010 b) | same |
+| 3 | New owner must notify IDPH and apply for a new license "at least 30 days prior to final transfer." (Q18; figure: 30 days) | Buyer, Illinois assisted living | Transferee (295.1010 b; Section 50(a) of the Act). The "Department" in Chapter I is the Department of Public Health | same |
+| 4 | Seller must notify the Department at least 30 days before the final transfer (paraphrase; figure: 30 days) | Seller, Illinois assisted living | "The transferor shall notify the Department at least 30 days prior to final transfer." (295.1010 c) | same |
+| 5 | Seller "shall remain responsible for the operation of the establishment until such time as a probationary license is issued to the transferee." (Q19) | Seller, Illinois assisted living | Transferor (295.1010 c). The statute 9/50(b) says "a license" rather than "a probationary license", and the guide quotes the rule and names the rule | same |
+| 6 | "The residents shall be informed of any transfer of ownership of the establishment." (Q20), introduced as the only thing the Section says for residents | Residents of an Illinois assisted living being sold | Residents of the establishment (295.1010 e). Subsections a) to d) are about the license, the Department and penalties, not about residents | same |
+| 7 | "It sets no number of days for telling residents" (a could-not-find claim) | 295.1010 | 295.1010 e) has no time limit. The 30-day periods in b) and c) are notices to the Department | same; true as the page reads today |
+| 8 | "it does not say whether your parent's contract carries over to the new owner" (a could-not-find claim) | 295.1010 | Nothing in 295.1010 a) to e) addresses resident contracts. d) says the new license "shall be subject to any agreements made by the previous owner and approved by the Department to remedy the violation", which means agreements with the Department on violations, not resident contracts | same; true as the page reads today |
+| 9 | Instruction: ask the community in writing who will hold the license, whether the contract, rate and services stay the same, and when the change takes effect | Family of an assisted living resident | Not a source claim. It follows from 295.1010 a) and e) and is consistent with 210 ILCS 9/90 | sound advice for the reader addressed |
+| 10 | Instruction: "If the answers worry you, call the ombudsman, as below." | Family of an assisted living resident | The ombudsman serves assisted living residents (the Department on Aging LTCOP page, already cited, lists assisted living). The "below" section exists on the page | same |
+| 11 | Sources link: 77 Ill. Adm. Code 295.1010 | n/a | The link resolves (HTTP 200) to the quoted text. No internal links were added. Every internal guide link on the page exists on origin/main (7fd3d5e4, an ancestor of the branch) | ok |
+| 12 | Fine print: the transfer-of-ownership rule was "read from 77 Ill. Adm. Code 295.1010 on 24 December 2026" | n/a | Re-read 25 December 2026, text unchanged | ok |
+
+## Required corrections
+
+None. All five changed quotations match the source exactly, and each one is used within the source's scope: Illinois, an assisted living or shared housing establishment, and the right party (transferee, transferor or residents).
+
+## Recommended additions (not defects; apply as Improve, verified by a later session)
+
+1. A nursing home being sold. The page addresses families of nursing home residents too, but the new section covers assisted living only. A reader whose parent's nursing home is being sold gets no rule. Source: 210 ILCS 45/3-112 (Nursing Home Care Act), scope: Illinois nursing homes licensed under that Act. (a) "Whenever ownership of a facility is transferred from the person named in the license to any other person, the transferee must obtain a new probationary license. The transferee shall notify the Department of the transfer and apply for a new license at least 30 days prior to final transfer." (c) "The transferee shall submit to the Department a transition plan, signed by both the transferee and the transferor, that includes, at a minimum, a detailed explanation of how resident care and appropriate staffing levels shall be maintained until the license has been obtained and the transfer of the facility operations occurs." Suggested sentence: one line saying that for a nursing home the Nursing Home Care Act, Section 3-112, sets the same 30-day notices to the Department and also requires a transition plan on care and staffing, with a citation.
+2. The contract question. The guide tells families to ask whether the contract stays the same. 210 ILCS 9/90 (scope: every Illinois assisted living or shared housing establishment contract) requires the contract to include "(2) the name and mailing address of the owner or owners of the establishment" and "(10) a description of the process through which the contract may be modified, amended, or terminated". Suggested sentence: tell the family to check that section of the parent's contract against what the new owner proposes.
+
+Quotations checked: 5. Claims scope-checked: 12. Scope defects: 0. Corrections required: 0.
+Verdict: publish-ready
+Reader: agent in cse_014eaiSdTxQk6unRMP18iPUc
