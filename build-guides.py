@@ -14921,9 +14921,7 @@ GUIDES = [
                 "refugees, asylees and trafficking survivors who adjust to lawful "
                 "permanent resident status from that status. A parent who has had a green "
                 "card for less than five years and is not exempt from the bar is not on "
-                "that list; HFS&rsquo;s HBIS questions page says lawful permanent "
-                "residents &ldquo;qualify for alternative health care coverage that is "
-                "subsidized on the Health Insurance Marketplace.&rdquo;</p>",
+                "that list.</p>",
             ]),
             ("Health Benefits for Immigrant Seniors (HBIS)", [
                 "<p>HFS says the State of Illinois &ldquo;in 2020 committed to providing "
@@ -14943,7 +14941,9 @@ GUIDES = [
                 "covered.&rdquo; For an enrollee in a managed care organization, it says "
                 "medically necessary post-acute rehabilitation is covered in a nursing "
                 "facility for no more than 90 days per episode, with prior authorization "
-                "from the plan.</p>",
+                "from the plan; for an enrollee in fee-for-service, it says post-acute "
+                "rehabilitation is covered only in an acute or rehabilitation hospital "
+                "setting.</p>",
             ]),
             ("What to do now", [
                 "<p>HFS urges customers to update their contact information and "
