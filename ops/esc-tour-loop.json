@@ -597,6 +597,21 @@
    "done_when": "#548 has passed two readers and the browser tests and is in a package, or a reader's fault is recorded with the reason it stays out.",
    "status": "ready",
    "found_utc": "2026-12-25T23:20Z"
+  },
+  {
+   "id": "ACQ-1785",
+   "task": "Review illinois-medicaid-immigrant-parent-care under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:illinois-medicaid-immigrant-parent-care",
+   "priority": 1,
+   "evidence": "build commit 7550672 on drafts (ACQ-1777)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/illinois-medicaid-immigrant-parent-care.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-25T23:21Z"
   }
  ],
  "completed": [
@@ -47537,7 +47552,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdindUWXQ3LzjxsLSA",
-   "utc": "2026-12-25T23:19Z",
+   "utc": "2026-12-25T23:21Z",
    "since_utc": "2026-12-25T22:27Z",
    "stock_ready_start": 50,
    "time_s": {
@@ -47555,7 +47570,11 @@
     "review_packet:ops/reviews/leave-nursing-home-go-home-medicaid-illinois.md",
     "verification:ops/reviews/leave-nursing-home-go-home-medicaid-illinois.md",
     "research_report:ops/research/demand-study-2-2026-12-25.md; drafts c11e189, c81886c"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-1785",
+    "since_utc": "2026-12-25T23:21Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-25T19:43Z"
