@@ -950,6 +950,9 @@ SRC = {
     # IDHS appeals brochure, read 25 Dec 2026 (ESCG worker ACQ-1660).
     "idhs_377": ('Illinois DHS \u2014 377: Appeals and Fair Hearings For Those Receiving Cash, SNAP, or Medical Assistance',
                  'https://www.dhs.state.il.us/page.aspx?item=32119'),
+    # HFS hospice payment rule, read on ftp.ilga.gov 25 Dec 2026 (ESCG worker ACQ-1660).
+    "iac_140_469": ('Illinois Administrative Code, 89 Ill. Adm. Code 140.469 \u2014 hospice services (Medicaid payment)',
+                    'https://ftp.ilga.gov/JCAR/AdminCode/089/089001400D04690R.html'),
     "hfs_mcg_after": ('Illinois HFS — Medicaid Customer Guide: After Applying',
                       'https://hfs.illinois.gov/medicalclients/medicaidguide/afterapplying.html'),
     "abe_apply_form": ('ABE.Illinois.gov — Apply for benefits (application: Approved Representative '
@@ -4284,7 +4287,7 @@ GUIDES = [
                    "lives in a facility (a short inpatient or respite stay the hospice team "
                    "arranges is the exception), or anything meant to cure the terminal "
                    "illness."),
-        "sources": srcs("mhospice", "mcosts"),
+        "sources": srcs("mhospice", "mcosts", "iac_140_469"),
         "body": [
             ("What the hospice benefit actually pays for", [
                 "<p>Medicare describes hospice as &ldquo;end-of-life care for people with "
@@ -4392,6 +4395,27 @@ GUIDES = [
                 "applies here as with a skilled nursing stay: it is not the address that "
                 "decides what is covered, it is whether the hospice benefit has been "
                 "elected and the services were arranged by the hospice team.</p>",
+                "<p><strong>If your parent is on Illinois Medicaid in a nursing "
+                "home.</strong> The Illinois Department of Healthcare and Family "
+                "Services&rsquo; rule on paying hospices says: &ldquo;When the "
+                "individual resides in an ICF or SNF facility, the Department shall "
+                "provide payment of an add-on amount to the hospice on routine home "
+                "care and continuous home care days. The add-on amount will "
+                "constitute a portion of the facility rate the State would be "
+                "responsible for as mandated by 42 CFR 418.1 through "
+                "418.205.&rdquo; An ICF or SNF is an intermediate care or skilled "
+                "nursing facility. So when your parent elects hospice while Illinois "
+                "Medicaid is paying for the nursing home, this HFS rule has the "
+                "Department pay the hospice an add-on, a portion of the facility "
+                "rate the State would otherwise pay, on routine and continuous home "
+                "care days. The rule speaks only of payments the Department itself "
+                "makes. It does not say what applies when Medicare, rather than "
+                "Medicaid, is paying the hospice for its care, or when your "
+                "parent&rsquo;s Medicaid comes through a Medicaid health plan, and "
+                "it does not say what your parent&rsquo;s own monthly share becomes. "
+                "So ask the hospice which program is paying it, and ask the nursing "
+                "home and the hospice, in writing, who pays the nursing home once "
+                "hospice starts.</p>",
                 "<p>Benefit periods run in a fixed pattern: two 90-day periods, then an "
                 "unlimited number of 60-day periods, with recertification required before "
                 "each one past the first six months. Your parent can also change which "
