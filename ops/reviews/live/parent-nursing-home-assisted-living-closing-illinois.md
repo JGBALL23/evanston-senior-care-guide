@@ -60,3 +60,16 @@ Quotations checked: 7. Claims scope-checked: 10. Scope defects: 1. Corrections r
 Reopened: the 2-104.1 sentence drops the source's limit to "a private facility ... transferred to another private owner"; correct it to "When a privately owned nursing home is sold to another private owner after the state's final order suspending or revoking its license, ..."
 Reader: agent in cse_014eaiSdTxQk6unRMP18iPUc
 Corrections applied: 92e16c8, 2026-12-25, cse_014eaiSdTxQk6unRMP18iPUc (the 2-104.1 sentence; recommended additions not applied)
+
+## Reader check 2026-12-25 (commit 92e16c8)
+
+Scope: the one sentence commit 92e16c8 (branch claude/assisted-living-sale-20261225) changed, in _dist/guides/parent-nursing-home-assisted-living-closing-illinois/index.html and the same string in build-guides.py (identical text in both). Fresh clone at /tmp/reader-parent-nursing-home-assisted-living-closing-illinois; no repository file changed. quotecheck: 33 quotations, 33 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 12 cited pages, 0 unreadable (my own fetch of ftp.ilga.gov failed on TLS from this sandbox; the checker read the 2-104.1 page today and printed the text around the quotation). No links changed; the fine-print date line is unchanged.
+
+- "When a privately owned nursing home is sold to another private owner after the state's final order suspending or revoking its license, Section 2-104.1 adds that the new owner, "if the Department so determines, shall thoroughly evaluate the condition and needs of each resident as if each resident were being newly admitted to the facility."" -- Source, 210 ILCS 45/2-104.1 (Sec. 2-104.1, no sub-heading): "Whenever ownership of a private facility is transferred to another private owner following a final order for a suspension or revocation of the facility's license, the new owner, if the Department so determines, shall thoroughly evaluate the condition and needs of each resident as if each resident were being newly admitted to the facility." Same scope: private facility, sold to a private owner, after a final suspension or revocation order, Illinois NHCA, only if the Department so determines. Quotation exact (FOUND). The scope defect from the previous check is closed.
+- Unchanged sentences that inherit this case, re-read for scope: "That evaluation includes a review of the medical record and a physical examination "within 30 days after the transfer of ownership."" and "The Section applies only when the Department so decides, so ask the new owner whether it has." -- Source, 2-104.1: "The evaluation shall include a review of the medical record and the conduct of a physical examination of each resident which shall be performed within 30 days after the transfer of ownership." Same scope (now limited by the corrected sentence before them); figure 30 days exact.
+
+Quotations checked: 2. Claims scope-checked: 3. Scope defects: 0. Corrections required: 0.
+Recommended additions from the previous check (3-112(c) transition-plan acceptance; 210 ILCS 9/75(a) on staying after a conversion; 210 ILCS 9/90 contract items) remain unapplied; they are not defects.
+Reader: independent reader, cse_014eaiSdTxQk6unRMP18iPUc
+Corrections verified
+Reader: agent in cse_014eaiSdTxQk6unRMP18iPUc

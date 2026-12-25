@@ -625,21 +625,6 @@
    "found_utc": "2026-12-25T00:40Z",
    "blocked_by": "the sheet's own rules collide: test_who_to_call_pdf.py requires every number on the guide page to be on the sheet, and the sheet must stay one page; the plain row (each number with the area the State gives it for, plus the center's warning) needs about 230 characters, and three attempts above about 180 characters pushed the sheet to two pages or split a number across lines",
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
-  },
-  {
-   "id": "ACQ-1696",
-   "task": "Verify the addition to parent-nursing-home-assisted-living-closing-illinois (commit 92e16c8 on branch claude/assisted-living-sale-20261225): the corrected 2-104.1 sentence.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify-live:parent-nursing-home-assisted-living-closing-illinois:92e16c8",
-   "priority": 1,
-   "evidence": "Commit 92e16c8 on claude/assisted-living-sale-20261225 (rows 12 and 13 of ops/research/build-order-2026-12-24.md, task ACQ-1649).",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-25T02:43Z"
   }
  ],
  "completed": [
@@ -44283,6 +44268,34 @@
    },
    "done_utc": "2026-12-25T02:43Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1696",
+   "task": "Verify the addition to parent-nursing-home-assisted-living-closing-illinois (commit 92e16c8 on branch claude/assisted-living-sale-20261225): the corrected 2-104.1 sentence.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:parent-nursing-home-assisted-living-closing-illinois:92e16c8",
+   "priority": 1,
+   "evidence": "Commit 92e16c8 on claude/assisted-living-sale-20261225 (rows 12 and 13 of ops/research/build-order-2026-12-24.md, task ACQ-1649).",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T02:43Z",
+   "result": "Reader agent checked 92e16c8 (the corrected 2-104.1 sentence) on parent-nursing-home-assisted-living-closing-illinois: 33/33 quotations found, 0 scope defects. Corrections verified. Review PR #513 opened (rows 11, 12 and 13 of the build order).",
+   "verdicts": [
+    "verified"
+   ],
+   "sources": [
+    "ops/reviews/live/parent-nursing-home-assisted-living-closing-illinois.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/parent-nursing-home-assisted-living-closing-illinois.md"
+   },
+   "done_utc": "2026-12-25T02:45Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -44293,7 +44306,7 @@
   "picked": "ACQ-1681 done(reopened), ACQ-1682 done, ACQ-1683 done, ACQ-1684 done(reopened), ACQ-1685 done, ACQ-1686 done, ACQ-1687 done(reopened), ACQ-1688 done, ACQ-1689 done, ACQ-1690 done, ACQ-1691 done(reopened), ACQ-1692 done; ACQ-1649, ACQ-1660, ACQ-1630 progress (ready); ACQ-1659 untouched (ready)",
   "why": "Worked: 5 new reader-verified review PRs (#507-#511): Q6 sitter-or-move, hospital-stay charges (first Part 146 source), nursing home discharge help, Medicaid denial appeal, hospice Medicaid add-on; stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-1695 done 2026-12-25T02:43Z: Reader agent checked 5ce56c6 (nursing home sold or converted: 210 ILCS 45/3-112, 45/2-104.1, 9/145): 7 new quotations found (33/33 on the page), 10 claims scop…",
+ "last_verified_action": "ACQ-1696 done 2026-12-25T02:45Z: Reader agent checked 92e16c8 (the corrected 2-104.1 sentence) on parent-nursing-home-assisted-living-closing-illinois: 33/33 quotations found, 0 scope defects.…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -45381,23 +45394,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdTxQk6unRMP18iPUc",
-   "utc": "2026-12-25T02:43Z",
+   "utc": "2026-12-25T02:45Z",
    "since_utc": "2026-12-25T02:15Z",
    "stock_ready_start": 41,
-   "productive_min": 14,
+   "productive_min": 17,
    "deliverables": [
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
+    "verification:ops/reviews/live/parent-nursing-home-assisted-living-closing-illinois.md",
     "verification:ops/reviews/live/parent-nursing-home-assisted-living-closing-illinois.md",
     "verification:ops/reviews/live/parent-nursing-home-assisted-living-closing-illinois.md"
    ],
    "time_s": {
-    "tasks": 1731
+    "tasks": 1856
    },
-   "mark_utc": "2026-12-25T02:43:51Z",
-   "current": {
-    "what": "ACQ-1696",
-    "since_utc": "2026-12-25T02:43Z"
-   }
+   "mark_utc": "2026-12-25T02:45:56Z"
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
@@ -57135,9 +57145,10 @@
      509,
      510,
      511,
-     512
+     512,
+     513
     ],
-    "owner_open": 18,
+    "owner_open": 19,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-24T18:58Z",
     "last_plan_result": "Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry for licensed agencies: +1 build. Other non-local queries (advance directive, POA, Medicare and assisted living, look-back penalty, dental, …",
