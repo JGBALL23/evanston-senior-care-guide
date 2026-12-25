@@ -654,6 +654,21 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-25T01:04Z"
+  },
+  {
+   "id": "ACQ-1674",
+   "task": "Verify the addition to illinois-nursing-home-bed-hold-hospitalization (commit eeb8ee0 on claude/after-discharge-hearing-20261225): the hearing after a transfer or discharge, 210 ILCS 45/3-422.",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-bed-hold-hospitalization:eeb8ee0",
+   "priority": 1,
+   "evidence": "commit eeb8ee0 on claude/after-discharge-hearing-20261225 (ACQ-1660, merged order item 10 (row 2))",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md",
+   "status": "ready",
+   "found_utc": "2026-12-25T01:05Z"
   }
  ],
  "completed": [
@@ -44739,7 +44754,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScb9jN1NTRKnTTZEb8",
-   "utc": "2026-12-25T01:04Z",
+   "utc": "2026-12-25T01:06Z",
    "since_utc": "2026-12-25T00:28Z",
    "stock_ready_start": 41,
    "productive_min": 10,
@@ -44760,8 +44775,8 @@
    },
    "mark_utc": "2026-12-25T01:04:48Z",
    "current": {
-    "what": "ACQ-1673",
-    "since_utc": "2026-12-25T01:04Z"
+    "what": "ACQ-1674",
+    "since_utc": "2026-12-25T01:06Z"
    }
   },
   "monitor": {
