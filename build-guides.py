@@ -21536,7 +21536,7 @@ GUIDES = [
         "sources": srcs("ilcs_al_10_repo", "iac_295_4020_mand", "iac_295_8000_food",
                         "iac_295_9005_units", "iac_295_9010_al_bath",
                         "iac_295_9020_sh_bath", "iac_295_2030", "ilcs_al_70_cur",
-                        "iac_295_200", "ilcs_al_75_cur"),
+                        "iac_295_200", "ilcs_al_75_cur", "iac_al_1020"),
         "body": [
             ("The six services every licensed assisted living must provide", [
                 "<p>Licensed assisted living and shared housing establishments "
@@ -21731,6 +21731,37 @@ GUIDES = [
                 '<a href="/guides/illinois-assisted-living-involuntary-move-out/">when '
                 "an Illinois assisted living asks a resident to move out</a> explains "
                 "the notice and appeal.</p>",
+            ]),
+            ("What the assisted living must give you on move-in day", [
+                "<p>The Department of Public Health&rsquo;s rule, 77 Ill. Adm. Code "
+                "295.1020, says: &ldquo;Each establishment shall provide a resident "
+                "or representative with the following information at the time the "
+                "resident is accepted into the establishment&rdquo;. Its list:</p>",
+                "<ul class=\"res__list\">"
+                "<li>&ldquo;A copy of current resident policies or a resident "
+                "handbook&rdquo;;</li>"
+                "<li>&ldquo;Whether each unit has independent heating and cooling "
+                "controls and their location&rdquo;;</li>"
+                "<li>&ldquo;The establishment's policy concerning response to "
+                "medical emergency situations&rdquo;;</li>"
+                "<li>&ldquo;Whether the establishment provides therapeutic "
+                "diets.&rdquo;</li></ul>",
+                "<p>The same Section then lists &ldquo;The current telephone numbers "
+                "for&rdquo; the Department of Public Health&rsquo;s Office of Health "
+                "Care Regulation and Assisted Living Complaint Registry, the "
+                "Department on Aging Senior Helpline, the Department on Aging "
+                "Long-Term Care Ombudsman Program, and 911 or other local emergency "
+                "response. It also says the license &ldquo;shall be posted in public "
+                "view in the establishment&rdquo;, and that the establishment "
+                "&ldquo;shall make available for review the results of the most "
+                "recent Department survey and any statement of correction currently "
+                "in effect&rdquo;, and any waiver or variance in effect. And the "
+                "contract rule says: &ldquo;A copy of the establishment contract "
+                "shall be given to the resident or the resident&rsquo;s "
+                "representative.&rdquo;</p>",
+                "<p>Keep the handbook and the contract together. If anything on this "
+                "list is missing on move-in day, ask for it in writing; the survey "
+                "results are worth reading before the move, too.</p>",
             ]),
             ("Questions to ask on the tour", [
                 "<ul>"
