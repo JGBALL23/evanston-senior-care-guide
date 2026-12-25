@@ -172,6 +172,15 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # Ported from drafts with new-guardian-of-parent-illinois (ESCG worker ACQ-1777, 25 Dec 2026).
+    "gac_forms": ('Illinois Guardianship and Advocacy Commission \u2014 Forms (Guardian of a Person)',
+                  'https://gac.illinois.gov/forms.html'),
+    "gac_trainings": ('Illinois Guardianship and Advocacy Commission \u2014 Guardianship Trainings',
+                      'https://gac.illinois.gov/osg/guardianshiptrainings.html'),
+    "gac_factsheet": ('Illinois Guardianship and Advocacy Commission \u2014 Guardianship Fact Sheet',
+                      'https://gac.illinois.gov/osg/guardianship-fact-sheet.html'),
+    "gac_resources": ('Illinois Guardianship and Advocacy Commission \u2014 Resources for Guardians',
+                      'https://gac.illinois.gov/resourcesforguardians.html'),
     # Ported from drafts with illinois-medicaid-immigrant-parent-care (ESCG worker ACQ-1777, 25 Dec 2026).
     "hfs_noncitizen_changes": ('Illinois HFS \u2014 Medicaid Changes (If You do NOT have United States Citizenship)',
                                'https://hfs.illinois.gov/medicalclients/medicaidguide/changes.html'),
@@ -33910,6 +33919,109 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "new-guardian-of-parent-illinois",
+        "reviewed": "2026-12-25",
+        "title": "Just Appointed Your Parent's Guardian in Illinois? What Comes Next",
+        "h1": "I have just been appointed my parent's guardian in Illinois. What do I have to file, and is there training?",
+        "desc": ("The Illinois Guardianship and Advocacy Commission's forms and training for a "
+                 "new guardian: annual report, accounts, placement, short-term and standby "
+                 "guardians."),
+        "intent": "new guardian illinois what to file annual report training certificate placement petition short-term standby guardian",
+        "bridge": ("Knowing what the court expects of a guardian is a different question "
+                   "from knowing what level of care your parent needs now."),
+        "answer": ("<strong>The court that appointed you oversees you, and the State "
+                   "publishes forms and an online training for this.</strong> The Illinois "
+                   "Guardianship and Advocacy Commission says a guardian of the person may "
+                   "be required to submit an annual report to the court, and that a "
+                   "guardian of the estate must file inventories of the ward&rsquo;s assets "
+                   "and periodic accounts. It offers a training for each kind of guardian, "
+                   "with a certificate you can file with the court. For a guardian of the "
+                   "person it publishes forms for the annual report, a placement in a "
+                   "residential facility, a short-term guardian and a standby guardian; a "
+                   "guardian of the estate is pointed to the sample accounting forms on the "
+                   "county circuit clerk&rsquo;s website. Your court order and the county&rsquo;s probate "
+                   "court say what applies to you."),
+        "sources": srcs("gac_factsheet", "gac_forms", "gac_trainings", "gac_resources"),
+        "body": [
+            ("Two kinds of guardian, two kinds of duty", [
+                "<p>The Commission&rsquo;s fact sheet says a guardian of the person makes "
+                "decisions about medical treatment, residential placement, social "
+                "services and other needs, and a guardian of the estate makes decisions, "
+                "subject to court supervision, about the ward&rsquo;s funds. It says: "
+                "&ldquo;A person guardian also may be required to submit an annual report "
+                "to the court concerning the services provided to the ward and the status "
+                "of the ward's personal care.&rdquo; and &ldquo;Estate guardians must file "
+                "inventories of the ward's assets and periodic accounting of estate "
+                "receipts and disbursements.&rdquo; It adds that all estate expenditures "
+                "are subject to court review, and that the guardian may be held "
+                "accountable for estate assets improperly managed.</p>",
+            ]),
+            ("The training, and its certificate", [
+                "<p>The Commission&rsquo;s Office of State Guardian says it &ldquo;offers "
+                "two distinct trainings for guardians, one for guardians of the person and "
+                "one for guardians of the estate.&rdquo; and &ldquo;Upon completion of each "
+                "training, you will be provided with a certificate that you can file with "
+                "the court.&rdquo; To get the certificate you register with an email "
+                "address; each training can also be watched without registering, but then "
+                "no certificate is given.</p>",
+            ]),
+            ("The forms the Commission publishes for a guardian of the person", [
+                "<p><strong>Annual report.</strong> The Commission describes its form as "
+                "&ldquo;A report form detailing the ward&rsquo;s condition, living "
+                "arrangement, and services provided&rdquo; that should be filed annually "
+                "with the court; it may be attached to the most recent care plan.</p>",
+                "<p><strong>Placement.</strong> It provides a petition and draft order "
+                "&ldquo;to facilitate placement of a ward in a residential "
+                "facility.&rdquo;</p>",
+                "<p><strong>A short-term guardian.</strong> The guardian may appoint in "
+                "writing, without court approval, a short-term guardian to take over the "
+                "guardian&rsquo;s duties, to the extent provided in Section 11a-18.3, each "
+                "time the guardian is unavailable or unable to carry them out. That person "
+                "can act &ldquo;for a cumulative total of 60 days during any 12 month "
+                "period.&rdquo;</p>",
+                "<p><strong>A standby guardian.</strong> The guardian may designate in any "
+                "written document, including a will, a person qualified to be appointed "
+                "as standby guardian or successor standby guardian; the Commission says a "
+                "standby guardian is someone the court has appointed to act when the "
+                "guardian dies or is no longer willing or able to make and carry out "
+                "day-to-day care decisions. It also provides a petition and order for "
+                "naming a successor guardian.</p>",
+                "<p><strong>When the ward dies.</strong> &ldquo;Guardianship terminates "
+                "upon death of the ward.&rdquo; The Commission attaches a petition to "
+                "notify the court and close the case.</p>",
+            ]),
+            ("For an estate guardian in Cook County", [
+                "<p>For annual accountings, the Commission&rsquo;s resources page says "
+                "sample forms can be found on the circuit clerk&rsquo;s website for the "
+                "county of probate and should be used when available. Under Cook County "
+                "Specific Resources it links a webinar on guardianship inventories and "
+                "accounts in Cook County, shared by Chicago Volunteer Legal Services. The "
+                "Commission&rsquo;s number on that page is "
+                '<a href="tel:+18662748023">1-866-274-8023</a>.</p>',
+                "<p>If the guardianship should change, the fact sheet says a petition for "
+                "modification or termination can be filed, and the judge may then end the "
+                "guardianship or modify the guardian&rsquo;s duties. It adds: &ldquo;A court "
+                "may also appoint a successor guardian if a guardian is unwilling or unable "
+                "to perform his duties.&rdquo; The Commission&rsquo;s forms page also links "
+                "probate forms for Cook County.</p>",
+                "<p>This guide reports what the Commission publishes. It is not legal "
+                "advice; your court order says what you must file and when.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>For how guardianship is sought in the first place, see "
+                '<a href="/guides/illinois-parent-refuses-to-move-guardianship/">when a '
+                "parent refuses to move and guardianship comes up</a>; for the documents "
+                "that can make it unnecessary, "
+                '<a href="/guides/illinois-power-of-attorney-for-property/">the Illinois '
+                "power of attorney for property</a>.</p>",
+                "<p>If a placement decision is in front of you, the free "
+                '<a href="/">six-question assessment</a> on this site can help you think '
+                "through what level of care fits your parent now. It asks for no name, no "
+                "email and no phone number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -34290,6 +34402,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # new-guardian-of-parent-illinois (ported 25 Dec 2026, ESCG worker ACQ-1777).
+    "new-guardian-of-parent-illinois": [
+        "illinois-parent-refuses-to-move-guardianship",
+        "illinois-power-of-attorney-for-property",
+        "illinois-advance-directive-power-of-attorney"],
     # illinois-medicaid-immigrant-parent-care (ported 25 Dec 2026, ESCG worker ACQ-1777).
     "illinois-medicaid-immigrant-parent-care": [
         "illinois-medicaid-long-term-care",
@@ -35251,8 +35368,9 @@ RELATED = {
     # the bathing guide (replacing home-care-or-assisted-living-illinois,
     # which keeps six inbound) and the elder abuse reporting guide (replacing
     # the parent-refuses-to-move guide, which keeps four).
+    # 25 Dec 2026 (ESCG worker ACQ-1777): new-guardian-of-parent-illinois replaces illinois-elder-abuse-reporting here.
     "parent-refuses-help-at-home-self-neglect-illinois": [
-        "illinois-elder-abuse-reporting",
+        "new-guardian-of-parent-illinois",
         "illinois-parent-refuses-to-move-guardianship",
         "home-care-or-assisted-living-illinois"],
     # Who-qualifies guide, 15 Dec 2026 (ESCG worker ACQ-1056): named from the
@@ -35309,8 +35427,9 @@ RELATED = {
     # elder-abuse guide (replacing illinois-home-care-ombudsman-program, which
     # keeps 2 inbound) and from evanston-who-to-call (replacing
     # illinois-parent-unsafe-driving-family-report, which keeps 2).
+    # 25 Dec 2026 (ESCG worker ACQ-1777): new-guardian-of-parent-illinois replaces illinois-elder-abuse-reporting here.
     "parent-hoarding-unsafe-home-illinois": [
-        "illinois-elder-abuse-reporting",
+        "new-guardian-of-parent-illinois",
         "illinois-parent-refuses-to-move-guardianship",
         "parent-belongings-moving-assisted-living-evanston"],
     # 16 Dec 2026 (ESCG worker ACQ-1164): the drinking guide, named from
@@ -36678,6 +36797,11 @@ CARDS = {
         "Parent not a U.S. citizen? Medicaid after October 2026",
         "Who stays eligible for federally funded Medicaid, Emergency Medicaid, "
         "and the paused Health Benefits for Immigrant Seniors program."),
+    "new-guardian-of-parent-illinois": (
+        "Legal and planning",
+        "Just appointed your parent's guardian?",
+        "The annual report, inventories and accounts, the free training and its "
+        "certificate, placement, short-term and standby guardians."),
 }
 
 
