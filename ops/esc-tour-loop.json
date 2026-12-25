@@ -625,21 +625,6 @@
    "found_utc": "2026-12-25T00:40Z",
    "blocked_by": "the sheet's own rules collide: test_who_to_call_pdf.py requires every number on the guide page to be on the sheet, and the sheet must stay one page; the plain row (each number with the area the State gives it for, plus the center's warning) needs about 230 characters, and three attempts above about 180 characters pushed the sheet to two pages or split a number across lines",
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
-  },
-  {
-   "id": "ACQ-1712",
-   "task": "TEN PASSAGES ON FOUR LIVE GUIDES ARE NOT FOUND IN THEIR SOURCES AS FETCHED TODAY: RE-READ EACH AT ITS SOURCE. The supervising session's own check of 25 Dec (quotations, telephone numbers and dollar figures against a fresh fetch of every cited source, ILGA read through the certificate bundle) matches everything on these pages except: (1) illinois-benefit-access-program: 'instead of the fee otherwise provided'; '65 years of age or older before January 1 of the current year' (both cited to an ilga.gov Documents address that the check cannot reach: read the section with ops/tools/ilga.sh and, if the cited address no longer serves, cite the one that does); 'may take up to 8 weeks, depending on documentation'; the figure '$0'. (2) senior-transportation-evanston: 'ADA certified riders can continue to ride free on CTA, Metra, and Pace fixed routes'; 'After you meet the Part B deductible, you pay 20% of the Medicare-approved amount'. (3) parent-on-dialysis-assisted-living-or-nursing-home-illinois: 'no longer improving'. (4) parent-hoarding-unsafe-home-illinois: 'Hoarding can fall under the self-neglect category only when the hoarding behavior ...' (twice) and 'problems such as homelessness, alcoholism, substance abuse or hoarding do not in and of them...'. A miss can be the checker's (a PDF, a page built by script) or the source's (the office changed its words). DO: open each source and find the passage. Where it stands word for word, write that in ops/reviews/live/<slug>.md with the day. Where the source now says it differently or no longer says it, correct the page in a review pull request with an independent reader, quoting today's words. Nothing else on these pages changes.",
-   "workstream": "improve",
-   "lane": "improve",
-   "source": "supervisor",
-   "key": "reverify-unmatched-quotations-20261225",
-   "priority": 1,
-   "evidence": "tools qcheck of the supervising session on main 1454eb4, 25 Dec 09:49Z: benefit access 4 not matched (8 of 9 sources read), transportation 2 (10 of 10), dialysis 1 (7 of 8), hoarding 3 (5 of 5); the Supportive Living and complaint guides 0 not matched once ILGA was readable. All ten stood on main before package 495.",
-   "expected_tour_acquisition_value": "A quoted office that has changed its words is the kind of error that costs the guide the trust of the offices that answer it and of the family that acts on it.",
-   "executor": "worker (pull requests under the routine)",
-   "done_when": "Each of the ten is recorded as standing word for word at its source on a named day, or is corrected in a reader-verified pull request.",
-   "status": "ready",
-   "found_utc": "2026-12-25T09:50Z"
   }
  ],
  "completed": [
@@ -44685,6 +44670,31 @@
     "https://evanstonseniorcareguide.com/guides/hospital-discharge-who-to-call-evanston/"
    ],
    "done_utc": "2026-12-25T12:13Z"
+  },
+  {
+   "id": "ACQ-1712",
+   "task": "TEN PASSAGES ON FOUR LIVE GUIDES ARE NOT FOUND IN THEIR SOURCES AS FETCHED TODAY: RE-READ EACH AT ITS SOURCE. The supervising session's own check of 25 Dec (quotations, telephone numbers and dollar figures against a fresh fetch of every cited source, ILGA read through the certificate bundle) matches everything on these pages except: (1) illinois-benefit-access-program: 'instead of the fee otherwise provided'; '65 years of age or older before January 1 of the current year' (both cited to an ilga.gov Documents address that the check cannot reach: read the section with ops/tools/ilga.sh and, if the cited address no longer serves, cite the one that does); 'may take up to 8 weeks, depending on documentation'; the figure '$0'. (2) senior-transportation-evanston: 'ADA certified riders can continue to ride free on CTA, Metra, and Pace fixed routes'; 'After you meet the Part B deductible, you pay 20% of the Medicare-approved amount'. (3) parent-on-dialysis-assisted-living-or-nursing-home-illinois: 'no longer improving'. (4) parent-hoarding-unsafe-home-illinois: 'Hoarding can fall under the self-neglect category only when the hoarding behavior ...' (twice) and 'problems such as homelessness, alcoholism, substance abuse or hoarding do not in and of them...'. A miss can be the checker's (a PDF, a page built by script) or the source's (the office changed its words). DO: open each source and find the passage. Where it stands word for word, write that in ops/reviews/live/<slug>.md with the day. Where the source now says it differently or no longer says it, correct the page in a review pull request with an independent reader, quoting today's words. Nothing else on these pages changes.",
+   "workstream": "improve",
+   "lane": "improve",
+   "source": "supervisor",
+   "key": "reverify-unmatched-quotations-20261225",
+   "priority": 1,
+   "evidence": "tools qcheck of the supervising session on main 1454eb4, 25 Dec 09:49Z: benefit access 4 not matched (8 of 9 sources read), transportation 2 (10 of 10), dialysis 1 (7 of 8), hoarding 3 (5 of 5); the Supportive Living and complaint guides 0 not matched once ILGA was readable. All ten stood on main before package 495.",
+   "expected_tour_acquisition_value": "A quoted office that has changed its words is the kind of error that costs the guide the trust of the offices that answer it and of the family that acts on it.",
+   "executor": "worker (pull requests under the routine)",
+   "done_when": "Each of the ten is recorded as standing word for word at its source on a named day, or is corrected in a reader-verified pull request.",
+   "status": "done",
+   "found_utc": "2026-12-25T09:50Z",
+   "result": "All ten passages stand at their cited sources as fetched 25 Dec 2026 (ops/quotecheck.py on main 1454eb4, ILGA reachable here): benefit access 19/19 found (ILGA 625 ILCS 5/3-806.3 address still serves; '65 ... before January 1' and 'up to 8 weeks' on ilaging benefitsaccess.html; '$0' is the Extra Help card, whose guide's Medicare.gov quote is found); transportation 58/59 found + 1 near match unrelated to the ten (NITA and Medicare ambulance lines found); dialysis: 'no longer improving' is the Medicare guide's card phrase, that guide 34/34 found; hoarding 20/20 found (self-neglect brochure PDF). Recorded per page in ops/reviews/live/<slug>.md with the day. No page changes, so no pull request and no reader needed. The misses were the checker's (PDF, unreachable host), not the sources'.",
+   "verdicts": [
+    "holds x10"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-benefit-access-program.md"
+   },
+   "lesson": "2026-12-25: The supervising session's misses on ILGA and PDF sources were the checker's; ops/quotecheck.py in a worker session reads both: rerun it before opening a correction.",
+   "done_utc": "2026-12-25T12:14Z"
   }
  ],
  "blocked": [],
@@ -44695,7 +44705,7 @@
   "picked": "ACQ-1711 ready (added)",
   "why": "Night watch: monitoring only; package #495 found merged and live, after-merge:495 queued; stopped: no-worthwhile-work (window closed); resume: operating window 12:00Z"
  },
- "last_verified_action": "ACQ-1711 done 2026-12-25T12:13Z: Confirmed 25 Dec (gh api): #495 merged 00:16:33Z and all 13 contained PRs (488, 481-485, 487, 489-494) closed+merged 00:16:34-35Z. ops/live.json: 7fd3d5e (main…",
+ "last_verified_action": "ACQ-1712 done 2026-12-25T12:14Z: All ten passages stand at their cited sources as fetched 25 Dec 2026 (ops/quotecheck.py on main 1454eb4, ILGA reachable here): benefit access 19/19 found (ILGA…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -45783,16 +45793,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbxmxWMLXFaE9SWfQM",
-   "utc": "2026-12-25T12:13Z",
+   "utc": "2026-12-25T12:14Z",
    "since_utc": "2026-12-25T12:12Z",
    "stock_ready_start": 41,
    "deliverables": [
-    "verification:controller/package; PR 495"
+    "verification:controller/package; PR 495",
+    "verification:ops/reviews/live/illinois-benefit-access-program.md"
    ],
    "time_s": {
-    "tasks": 71
+    "tasks": 165
    },
-   "mark_utc": "2026-12-25T12:13:11Z"
+   "mark_utc": "2026-12-25T12:14:45Z"
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"

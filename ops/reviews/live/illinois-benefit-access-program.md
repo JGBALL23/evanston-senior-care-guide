@@ -160,3 +160,12 @@ Independent reader (did not write the text), commit e2c5f5d on claude/benefit-ac
 
 Corrections verified
 Reader: agent in cse_014eaiSbcPcXfd4J8zpr9eVe
+
+
+## Re-check of unmatched passages, 25 Dec 2026 (ACQ-1712, run cse_014eaiSbxmxWMLXFaE9SWfQM)
+Main 1454eb4. Each passage the supervising session's check of 25 Dec did not match, re-read today at its cited source with ops/quotecheck.py (ILGA reachable from this environment):
+- "instead of the fee otherwise provided": stands word for word, 25 Dec 2026, at https://www.ilga.gov/Documents/legislation/ilcs/documents/062500050K3-806.3.htm (625 ILCS 5/3-806.3; the cited address still serves). No change.
+- "65 years of age or older before January 1 of the current year": stands word for word, 25 Dec 2026, at https://ilaging.illinois.gov/benefitsaccess.html under 'Age Requirements'. No change.
+- "may take up to 8 weeks, depending on documentation.": stands word for word, 25 Dec 2026, at https://ilaging.illinois.gov/benefitsaccess.html under 'Important Notes' ('Processing times to determine eligibility ...'). No change.
+- '$0': appears only in the related-guide card for /guides/medicare-extra-help-prescription-drug-costs/; that guide quotes Medicare.gov 'pay $0 for each covered drug', found today at https://www.medicare.gov/basics/costs/help/drug-costs. No change.
+Result: holds; nothing on this page changes. The earlier misses were the checker's (PDF text and a page it could not reach), not the sources'.

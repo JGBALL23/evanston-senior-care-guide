@@ -30,3 +30,10 @@ Independent reader, clone of claude/accuracy-20261224 at 4e5c3c4. quotecheck: 20
 Corrections verified
 
 Reader: agent in cse_014eaiSaX5778zpeDRK667vo
+
+
+## Re-check of unmatched passages, 25 Dec 2026 (ACQ-1712, run cse_014eaiSbxmxWMLXFaE9SWfQM)
+Main 1454eb4. Each passage the supervising session's check of 25 Dec did not match, re-read today at its cited source with ops/quotecheck.py (ILGA reachable from this environment):
+- "Hoarding can fall under the self-neglect category only when the hoarding behavior and situation meets the threshold in which the person is endangered" (both places): stands word for word, 25 Dec 2026, in the Department on Aging's self-neglect brochure, https://ilaging.illinois.gov/content/dam/soi/en/web/aging/engage/documents/engage2change-self-neglect-brochure.pdf. No change.
+- "problems such as homelessness, alcoholism, substance abuse or hoarding do not in and of themselves rise to the danger levels that would allow for APS to intervene.": stands word for word, 25 Dec 2026, in the same brochure. No change.
+Result: holds; nothing on this page changes. The earlier misses were the checker's (PDF text and a page it could not reach), not the sources'.

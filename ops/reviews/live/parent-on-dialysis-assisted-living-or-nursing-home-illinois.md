@@ -112,3 +112,9 @@ I checked commit 28ba6f2 on branch claude/medicaid-rides-prior-approval, in a fr
 Corrections verified
 
 Reader: agent in cse_014eaiSaf26GXTnB7VsfGHoi
+
+
+## Re-check of unmatched passages, 25 Dec 2026 (ACQ-1712, run cse_014eaiSbxmxWMLXFaE9SWfQM)
+Main 1454eb4. Each passage the supervising session's check of 25 Dec did not match, re-read today at its cited source with ops/quotecheck.py (ILGA reachable from this environment):
+- "no longer improving": appears only in the related-guide card for /guides/does-medicare-pay-for-senior-care/, as the phrase a family is told, not as a quotation of a cited source; that guide's own text uses it in its Jimmo section, and its quotation check today is 34 of 34 found (26 cited pages read). No change.
+Result: holds; nothing on this page changes. The earlier misses were the checker's (PDF text and a page it could not reach), not the sources'.

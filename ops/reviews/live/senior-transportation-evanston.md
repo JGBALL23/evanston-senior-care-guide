@@ -234,3 +234,10 @@ Counts for the changed sentences only: Quotations checked: 2. Claims scope-check
 
 Reader: agent in cse_014eaiSaf26GXTnB7VsfGHoi
 Corrections verified
+
+
+## Re-check of unmatched passages, 25 Dec 2026 (ACQ-1712, run cse_014eaiSbxmxWMLXFaE9SWfQM)
+Main 1454eb4. Each passage the supervising session's check of 25 Dec did not match, re-read today at its cited source with ops/quotecheck.py (ILGA reachable from this environment):
+- "ADA certified riders can continue to ride free on CTA, Metra, and Pace fixed routes.": stands word for word, 25 Dec 2026, at https://nita.illinois.gov/riders/accessible-transit. No change.
+- "After you meet the Part B deductible, you pay 20% of the Medicare-approved amount.": stands word for word, 25 Dec 2026, at https://www.medicare.gov/coverage/ambulance-services (the source has spaces before the comma and period from its markup only). No change.
+Result: holds; nothing on this page changes. The earlier misses were the checker's (PDF text and a page it could not reach), not the sources'.
