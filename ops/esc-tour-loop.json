@@ -47216,14 +47216,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdwpDTpPcWorM5krVz",
-   "utc": "2026-12-25T16:30Z",
+   "utc": "2026-12-25T16:31Z",
    "since_utc": "2026-12-25T16:27Z",
    "stock_ready_start": 41,
-   "productive_min": 3,
+   "productive_min": 5,
    "time_s": {
-    "planning": 186
+    "planning": 250,
+    "lab: nothing found": 0
    },
-   "mark_utc": "2026-12-25T16:30:06Z"
+   "mark_utc": "2026-12-25T16:31:10Z"
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
@@ -59596,9 +59597,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-24T14:28Z",
-    "next_check_utc": "2026-12-25T02:28Z",
-    "last_result": "Qualifying pages: idph-list (open batch #384, held for owner line D) and parent-on-dialysis (open batch #479, ported from drafts 83be571 = current drafts HEAD; no change since port). Package #480 open. Nothing to package.",
+    "last_checked_utc": "2026-12-25T16:30Z",
+    "next_check_utc": "2026-12-26T04:30Z",
+    "last_result": "25 Dec: of the 2 drafts-only pages, the hearing timetable page is in publish batch PR #543 (cut today) and licensed-assisted-living-near-evanston-idph-list (packet publish-ready) is PR #384 inside owner line D, out of every package until his yes by name. Nothing to package.",
     "last_added": 0
    },
    {
@@ -59611,9 +59612,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-24T14:28Z",
-    "next_check_utc": "2026-12-25T02:28Z",
-    "last_result": "drafts vs main _dist/guides slug diff on 24 Dec: 2 pages not on main (licensed-assisted-living-near-evanston-idph-list, parent-on-dialysis-assisted-living-or-nursing-home-illinois); both have packets in ops/reviews with verdict and Corrections verified. No page lacks a packet.",
+    "last_checked_utc": "2026-12-25T16:30Z",
+    "next_check_utc": "2026-12-26T04:30Z",
+    "last_result": "25 Dec: drafts has 85 slugs, main 150; 2 drafts-only pages (illinois-nursing-home-discharge-hearing-timeline, licensed-assisted-living-near-evanston-idph-list) and both have packets in ops/reviews/. Nothing to review.",
     "last_added": 0
    },
    {
@@ -59626,9 +59627,9 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-24T12:43Z",
-    "next_check_utc": "2026-12-25T00:43Z",
-    "last_result": "24 Dec 12:4xZ: quotecheck on main 9a1335e (#473 merged 23 Dec) for the 10 guides #473 changed. The 4 whose sources all load (caregiver-support-groups-evanston, evanston-, wilmette-, winnetka-who-to-call) are 104 of 104 FOUND; estate-recovery 15/15 and prepaid-funeral 37/37. Each of those two has 1 …",
+    "last_checked_utc": "2026-12-25T16:31Z",
+    "next_check_utc": "2026-12-26T04:31Z",
+    "last_result": "25 Dec: the two live pages with the most impressions after the Medicare page checked against their sources today. illinois-benefit-access-program: age, disability, income limits (33,562 / 44,533 / 55,500), 8-week processing and 10-business-day plate discount match ilaging.illinois.gov/benefitsacces…",
     "last_added": 0
    },
    {
@@ -59785,6 +59786,9 @@
    }
   ],
   "sweep_log": [
+   "2026-12-25T16:31Z live-accuracy +0: 25 Dec: the two live pages with the most impressions after the Medicare page checked against their sources today. illinois-benefit-access-program: age, disabil…",
+   "2026-12-25T16:30Z publish-ready +0: 25 Dec: of the 2 drafts-only pages, the hearing timetable page is in publish batch PR #543 (cut today) and licensed-assisted-living-near-evanston-idph-list (pa…",
+   "2026-12-25T16:30Z draft-review +0: 25 Dec: drafts has 85 slugs, main 150; 2 drafts-only pages (illinois-nursing-home-discharge-hearing-timeline, licensed-assisted-living-near-evanston-idph-list)…",
    "2026-12-25T16:30Z seasonal +0: 25 Dec: moments to 8 Feb checked on their official pages today. Tax season: irs.gov p502 and p501 still 'For use in preparing 2025 Returns' (ACQ-887 stays date…",
    "2026-12-25T15:57Z asset-gaps +0: New evidence since the 24 Dec 13:1xZ pass: the Chrome Search Console read of 24 Dec 23:36Z (16-22 Dec, 165 searches, ops/research/gsc-2026-12-24-chrome.md). Ea…",
    "2026-12-25T15:56Z page-ladder +0: Fifth ladder pass on Make's read of 23 Dec (23 Nov-20 Dec, 120 pages) with the 7-day page table of the 24 Dec Chrome read: strategy/ladder/pages rewritten (122…",
@@ -59841,10 +59845,7 @@
    "2026-12-20T18:42Z search-console +0: 20 Dec 18:4xZ: newest Search Console read is still 19 Dec (supervising session, 20 Nov-17 Dec), already placed on the decision-search map by ACQ-1403. The read…",
    "2026-12-20T14:30Z demand-questions +0: 20 Dec 14:4xZ: DEMAND.md Open on drafts holds 2 of 3 (one slot free). A sub-agent ran 8 searches in family wording; it saw no public forum questions, only offi…",
    "2026-12-20T14:07Z live-accuracy +0: 20 Dec 14:1xZ: main 544adc8 changed 23 guides since the 19 Dec check (25d2e8b); quotecheck on those 23: 19 all FOUND (incl. #425's witness sentence on the adva…",
-   "2026-12-20T14:02Z asset-gaps +0: 20 Dec 14:1xZ: evidence unchanged since the 02:3xZ sweep: newest Search Console read is still 19 Dec (ops/research/gsc-2026-12-19-chrome.md, already swept); 08…",
-   "2026-12-20T13:38Z site-health +0: Clean, 20 Dec 13:4xZ: live sitemap 124 URLs all HTTP 200 with a phone agent, the same as main 544adc8's sitemap.xml (only the new #441 page, not yet merged, is…",
-   "2026-12-20T13:30Z publish-ready +1: parent-refuses-help-at-home-self-neglect-illinois qualifies (publish-ready after corrections, Corrections verified 20 Dec) and is in no open PR; licensed-assis…",
-   "2026-12-20T13:30Z draft-review +0: drafts 0f1e780 vs main: two guide pages not on main; licensed-assisted-living-near-evanston-idph-list (packet, corrections verified, in #384) and parent-refuse…"
+   "2026-12-20T14:02Z asset-gaps +0: 20 Dec 14:1xZ: evidence unchanged since the 02:3xZ sweep: newest Search Console read is still 19 Dec (ops/research/gsc-2026-12-19-chrome.md, already swept); 08…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -80385,10 +80386,10 @@
      "marker": null
     },
     "calendar": {
-     "last_utc": "2026-12-24T00:44Z",
-     "run": "cse_014eaiSd3yGujq8yL35GG8bj",
+     "last_utc": "2026-12-25T16:31Z",
+     "run": "cse_014eaiSdwpDTpPcWorM5krVz",
      "project": null,
-     "result": "LAB LOOK, lens calendar, 24 Dec 2026, session cse_014eaiSd3yGujq8yL35GG8bj. Question: which dated moment in the next 75 days has no asset or plan of ours? Read today: strategy/calendar (20 moments; the 1 Jan figures, MA OEP, tax season, advance-directive registry, Alzheimer's treatment coverage, Endeavor/Aetna, Lunar New Year, CJE and library dates all already have a task, PR or banked post), the queue's dated waits (ACQ-394, 456, 810, 887, 927, 1018, 1050, 1401, 1402), main's _dist guides by grep, and medicare.gov (when-does-medicare-coverage-start). FOUND one uncovered moment: the Medicare …",
+     "result": "Lens calendar (dated moments in the next 75 days), 25 Dec 2026. Sources read today: irs.gov/publications/p502 and /p501 (both still 'For use in preparing 2025 Returns'); tax.illinois.gov property tax relief page PIO-74 (senior homestead exemption, assessment freeze, PTAX-340 every year, Cook County annual application); a web search for the Illinois advance directive registry (statute 15 ILCS 305/34 with the 1 Jan 2027 date; no Secretary of State launch notice; ilsos.gov unreachable here); a web search for 35 ILCS 200/15-170 (a subsection keeps the senior homestead exemption for a qualifying p…",
      "marker": null
     },
     "assets": {
@@ -80498,6 +80499,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-25T16:31Z",
+     "run": "cse_014eaiSdwpDTpPcWorM5krVz",
+     "lens": "calendar",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens calendar (dated moments in the next 75 days), 25 Dec 2026. Sources read today: irs.gov/publications/p502 and /p501 (both still 'For use in preparing 2025 Returns'); tax.illinois.gov property tax relief page PIO-74 (senior homestead exemption, assessment freeze, PTAX-340 every year, Cook County annual application); a web search for the Illinois advance directive registry (statute 15 ILCS 305/34 with the 1 Jan 2027 date; no Secretary of State launch notice; ilsos.gov unreachable here); a web search for 35 ILCS 200/15-170 (a subsection keeps the senior homestead exemption for a qualifying person who becomes a resident of a licensed assisted living or nursing facility, on conditions about the empty house); Google autocomplete for senior exemption and homestead-exemption-nursing-home searches; ilga.gov and cookcountyassessoril.gov (403 from this environment). Candidates weighed: (1) tax-season update of the tax-deduction guide: waits for the IRS 2026-return editions, already ACQ-887 dated 5 Jan; (2) January post on the advance directive registry: no launch notice, keeps waiting; (3) the exemptions question at the moment a parent moves into care: no guide answers it, it is a State rule, families meet it in the spring application season; added to DEMAND.md Open (drafts e31d12d) for the 6 AM routine, with the warning that the statute must be read on ilga.gov first; (4) a project on property-tax season as a channel: rejected, a property-tax page brings homeowners staying at home, not families at a care decision; only the move-into-care slice serves the constraint. Verdict: no new project; one demand topic queued for the guide routine; the other moments are already dated work."
+    },
     {
      "utc": "2026-12-25T15:53Z",
      "run": "cse_014eaiSdyKzpubvLWt4CbmhX",
@@ -81238,20 +81251,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lab look, 22 Dec 2026 (cse_014eaiSdaV4oWkStHu5LSyBS), lens competitors, narrowed to one question: what meets a family who searches for a dementia adviser or memory care in Evanston today, and what does the guide lack on that path? Read first: lab-competitors-placement-advisors-2026-12-19.md, competitor-post-click-steps-2026-12-14.md, lab-family-questions-2026-12-20.md, ledger WHO-HELPS-CHOOSE. Read today outside the repository: 1. Web search \"dementia senior care advisor Evanston IL\" (results page): caring.com (Evanston memory care list, free \"Family Advisor\"), alzheimers.net (local \"Senior Living Advisors\"), seniorly.com (now redirects 308 to carescout.com; a named local advisor), care.com, visitingangels.com, thekey.com, cityofevanston.org (Dementia Friendly Evanston resources, already in ops/research/placement_watch.json), epl.org directory. The guide does not appear. 2. Web search \"memory care Evanston IL how to choose tour\": aplaceformom.com, caring.com, carescout/seniorly, seniorhousingnet.com (\"Talk to a local advisor for free\"), arborcompany.com (two North Shore posts), an unofficial pages.dev cost site. The guide does not appear. 3. arborcompany.com, \"How to Evaluate Senior Care Options for a Parent on the North Shore\" (dated 26 Aug 2026), opened: steps = a two-to-three-week log of needs before any tour, compare care levels, family consensus, talk with the parent, evaluate communities, one small next step. Paths to a visit: \"Schedule a Tour\" in header, sidebar, footer and closing banner; phone; downloadable guides; cost calculator; living-options quiz; blog email signup. 4. seniorly.com Evanston memory care page: 308 redirect to carescout.com (not followed; the brand change is the finding). Candidates weighed: (a) A printable two-to-three-week needs log a family keeps before touring. FACT: no guide title and no /downloads file of the guide is such a log (guides index and sitemap read today). HYPOTHESIS: it would be used by families at the point of deciding; UNKNOWN: any search or reply evidence for it (the 16 Dec Search Console read names no such query). Not built: one community's blog is not demand evidence; it goes nowhere until a query, a reply or an operator ask names it. (b) Answering the local adviser search: WHO-HELPS-CHOOSE is live since 21 Dec (ledger corrected this session); read at the first Search Console read after 4 Jan. (c) Cost calculator, quiz, tour checklist, downloadable guides: all live here already (14 Dec file). Verdict: empty sprint, nothing built. What would reopen (a): a Search Console query, an organisation's reply or a family question naming a log or \"is it time\" before a tour."
-    },
-    {
-     "utc": "2026-12-22T18:10Z",
-     "run": "cse_014eaiSc6bVmYUCi96RU38Z4",
-     "lens": "search-demand",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:463"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": false,
-     "result": "Lens search-demand, 22 Dec 2026. Sources read today: evanstonseniorcareguide.com/sitemap.xml; ten live pages (assisted-living-evanston, /guides/, pay-for-memory-care-illinois, illinois-memory-care-assisted-living, dementia-evaluation-parent-illinois, evanston-who-to-call, nursing-homes-evanston, evanston-respite-care, medicare-guide-model-dementia-care, parent-with-dementia-wandering-missing-illinois); the five town who-to-call pages merged today; main's build-guides.py RELATED and LOCAL_AL_GUIDES; the Search Console payload of this launch (16 Nov-13 Dec) and the 19/20 Dec reads on file; ops/research/decision-search-map.md; the open pull requests. Candidates weighed: (1) the local memory-care cluster (72 impressions, 0 clicks; map gaps 1 and 5): its page went live today with only two inbound links -> built PR #463 (four topical guides link it), reader verified. (2) the five new town pages: 2 to 4 inbound links each, meet the site's two-inbound rule -> nothing to do. (3) nursing-homes-evanston (48 local impressions): list of homes is owner line D (#434) -> held. (4) assisted-living-evanston (61): Westminster Place presentation -> owner. (5) statewide near-page-one pages (preadmission screening 10.7, estate recovery 8.2): titles and descriptions changed in ACQ-987/990/1392 and under measurement; no new read since -> wait for the 23 Dec read. Verdict: one gap built (PR #463); the rest wait on owner line D or on the next Search Console read."
     }
    ],
    "lenses": [
@@ -81402,9 +81401,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 4,
+    "empty_streak": 5,
     "empty_minutes": 0,
-    "last_utc": "2026-12-25T15:53Z",
+    "last_utc": "2026-12-25T16:31Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
