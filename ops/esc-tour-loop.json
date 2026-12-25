@@ -593,21 +593,6 @@
    "found_utc": "2026-12-25T00:40Z",
    "blocked_by": "the sheet's own rules collide: test_who_to_call_pdf.py requires every number on the guide page to be on the sheet, and the sheet must stay one page; the plain row (each number with the area the State gives it for, plus the center's warning) needs about 230 characters, and three attempts above about 180 characters pushed the sheet to two pages or split a number across lines",
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
-  },
-  {
-   "id": "ACQ-1719",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "priority": 1,
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "task": "Verify the corrections to assisted-living-medication-help-illinois (commit c520f72 on claude/al-vaccinations-20261225, PR #521)",
-   "key": "verify-live:assisted-living-medication-help-illinois:c520f72",
-   "evidence": "commit c520f72",
-   "status": "ready",
-   "found_utc": "2026-12-25T12:32Z"
   }
  ],
  "completed": [
@@ -44869,17 +44854,42 @@
     "ref": "ops/reviews/live/assisted-living-medication-help-illinois.md"
    },
    "done_utc": "2026-12-25T12:32Z"
+  },
+  {
+   "id": "ACQ-1719",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "task": "Verify the corrections to assisted-living-medication-help-illinois (commit c520f72 on claude/al-vaccinations-20261225, PR #521)",
+   "key": "verify-live:assisted-living-medication-help-illinois:c520f72",
+   "evidence": "commit c520f72",
+   "status": "done",
+   "found_utc": "2026-12-25T12:32Z",
+   "result": "Reader (agent in cse_014eaiSbxmxWMLXFaE9SWfQM) checked c520f72: 19/19 found; both scope corrections and both additions match 210 ILCS 9/76, 45/2-213 and 45/1-113; 0 defects. Corrections verified: PR #521 verified at its head.",
+   "verdicts": [
+    "corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR 521"
+   },
+   "done_utc": "2026-12-25T12:35Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-25T08:00Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-1711 ready (added)",
-  "why": "Night watch: monitoring only; package #495 found merged and live, after-merge:495 queued; stopped: no-worthwhile-work (window closed); resume: operating window 12:00Z"
+  "utc": "2026-12-25T12:35Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc payload of 23 Dec read)",
+  "picked": "ACQ-1711 done; ACQ-1712 done; ACQ-1713 done; ACQ-1714 done (reopened, corrected); ACQ-1715 done; ACQ-1716 done (reopened, corrected); ACQ-1717 done (corrected); ACQ-1718 done; ACQ-1719 done; ACQ-1649 done; ACQ-1660 done; ACQ-1659 ready (progress noted)",
+  "why": "Worked: #495 confirmed live; ten flagged quotations stand at their sources; 3 Illinois rule answers as reader-verified PRs #519-#521; stopped: context-full; resume: package cut 14:00Z"
  },
- "last_verified_action": "ACQ-1717 done 2026-12-25T12:32Z: Reader (agent in cse_014eaiSbxmxWMLXFaE9SWfQM) checked 768553f: 19/19 found, 16 claims scope-checked, 2 scope defects (76(a) does not say arranging is left to …",
+ "last_verified_action": "ACQ-1719 done 2026-12-25T12:35Z: Reader (agent in cse_014eaiSbxmxWMLXFaE9SWfQM) checked c520f72: 19/19 found; both scope corrections and both additions match 210 ILCS 9/76, 45/2-213 and 45/1-1…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -45966,36 +45976,140 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbxmxWMLXFaE9SWfQM",
-   "utc": "2026-12-25T12:32Z",
-   "since_utc": "2026-12-25T12:12Z",
-   "stock_ready_start": 41,
-   "deliverables": [
-    "verification:controller/package; PR 495",
-    "verification:ops/reviews/live/illinois-benefit-access-program.md",
-    "verification:ops/reviews/live/parent-lease-moving-into-care-evanston.md",
-    "pr:PR 519",
-    "pr:PR 519",
-    "verification:ops/reviews/live/parent-lease-moving-into-care-evanston.md",
-    "verification:PR 519",
-    "verification:ops/reviews/live/illinois-care-facility-complaint.md",
-    "verification:PR 520",
-    "verification:ops/reviews/live/assisted-living-medication-help-illinois.md"
-   ],
-   "time_s": {
-    "tasks": 1245
-   },
-   "mark_utc": "2026-12-25T12:32:45Z",
-   "productive_min": 10,
-   "current": {
-    "what": "ACQ-1719",
-    "since_utc": "2026-12-25T12:32Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbxmxWMLXFaE9SWfQM",
+    "start_utc": "2026-12-25T12:12Z",
+    "end_utc": "2026-12-25T12:35Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc payload of 23 Dec read)",
+    "time_by_kind": {
+     "tasks": 23,
+     "close": 0
+    },
+    "helper": {
+     "calls": 76,
+     "chars": 166858,
+     "status_calls": 3,
+     "status_chars": 70993,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 3
+    },
+    "refused_by": {
+     "start (annex not read)": 2,
+     "close: CONTEXT FULL AFTER 23 MINUTES Say in": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "package",
+      "review"
+     ],
+     "annex_chars": 30058
+    },
+    "outcome": "Worked: #495 confirmed live; ten flagged quotations stand at their sources; 3 Illinois rule answers as reader-verified PRs #519-#521; stopped: context-full; resume: package cut 14:00Z",
+    "done": 10,
+    "changed": 6,
+    "tasks": "ACQ-1711 done; ACQ-1712 done; ACQ-1713 done; ACQ-1714 done (reopened, corrected); ACQ-1715 done; ACQ-1716 done (reopened, corrected); ACQ-1717 done (corrected); ACQ-1718 done; ACQ-1719 done; ACQ-1649 done; ACQ-1660 done; ACQ-1659 ready (progress noted)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-25T14:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 0.4,
+    "budget_used_hours_7d": 22.0,
+    "productive_min": 13,
+    "deliverables": [
+     "verification:controller/package; PR 495",
+     "verification:ops/reviews/live/illinois-benefit-access-program.md",
+     "verification:ops/reviews/live/parent-lease-moving-into-care-evanston.md",
+     "pr:PR 519",
+     "pr:PR 519",
+     "verification:ops/reviews/live/parent-lease-moving-into-care-evanston.md",
+     "verification:PR 519",
+     "verification:ops/reviews/live/illinois-care-facility-complaint.md",
+     "verification:PR 520",
+     "verification:ops/reviews/live/assisted-living-medication-help-illinois.md",
+     "verification:PR 521"
+    ],
+    "stop_reason": "context-full",
+    "class": "continuing",
+    "stop": null,
+    "considered": "filled by: the Control row procedure (37,000 characters) and four annexes (35,000), the status output (61,000, read in parts), three build-guides.py guide blocks printed whole, eight raw ILGA and Medicare.gov texts, the merged build order, and seven reader reports of 2,000-3,000 characters each. Lanes: build: rows 10, 31, 32 as PRs #519-#521, each reader-verified; ACQ-1659 parts 2-3 left for a session with a fresh context and full build window (near-duplicate risk; ~25 owner-finding assertions to re-pin); ACQ-1630 page 2 not started (citation-gate hosts, worker's call open); technical: #495 and #496 confirmed live; improve: ACQ-1712 ten passages hold; package: not due until 14:00Z, left to …",
+    "resume_when": "2026-12-25T14:00Z daily package cut (PRs #497-#517, #519-#521), then ACQ-1659 and rows 25-30",
+    "sweep_due_left": [
+     "asset-gaps",
+     "draft-review",
+     "live-accuracy",
+     "operator-next",
+     "page-ladder",
+     "publish-ready",
+     "seasonal"
+    ],
+    "sessions_24h": 22,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "search-demand",
+      "local-seo"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 41,
+     "ready_end": 41,
+     "target": 207,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 1,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: EMAIL-VERIFY-LINE, next step: Operator sends fm-1228v01 and fm-1228v02 from 28 Dec 14:30Z with the day's other checks; re-run ops/research/named_orgs.py after each package that adds a page or a named…",
+     "play: TOWN-PAGES, next step: Worker: the Search Console read of 30 Dec (or the first one whose period ends after 27 Dec) decides the next town: compare impressions and position of the eight pages li…",
+     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "play: ILLINOIS-RULE-QUESTIONS, next step: Worker: rows 25 to 30 of the build order (Consumer Choice report, chain and ownership listing, sex offender notice, assisted living background checks, shared housing, wa…",
+     "ready tasks: ACQ-1659, ACQ-1630",
+     "operator stock: short by 169 (first day to fill: 2026-12-28)",
+     "project discovery: lens search-demand, local-seo",
+     "planning: build, publish, demand, search",
+     "sweep angles: asset-gaps, draft-review, live-accuracy, operator-next, page-ladder, publish-ready",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdz6tNFSetkb14G2CF",
     "start_utc": "2026-12-25T07:57Z",
@@ -57005,171 +57119,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdr2DMeNyYujC92gS2",
-    "start_utc": "2026-12-22T03:12Z",
-    "end_utc": "2026-12-22T03:15Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc payload, read of 16 Dec)",
-    "time_by_kind": {
-     "planning": 1,
-     "lab": 2,
-     "close": 0
-    },
-    "helper": {
-     "calls": 25,
-     "chars": 182662,
-     "status_calls": 3,
-     "status_chars": 118482,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 2
-    },
-    "refused_by": {
-     "close: OPERATOR STOCK is short by 31 the": 1,
-     "close: backlog discovery is due and this session": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "keep"
-     ],
-     "annex_chars": 5857
-    },
-    "outcome": "Worked: queued Des Plaines town page (ACQ-1510) for the 22 Dec slot; one look (limiting-assumptions); stopped: no-worthwhile-work; resume: 22 Dec 12:00Z window",
-    "done": 0,
-    "changed": 1,
-    "tasks": "ACQ-1510 ready (not before 2026-12-22T13:15Z)",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-22T04:00Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 4.6,
-    "budget_used_hours_7d": 14.8,
-    "productive_min": 1,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "class": "searched-nothing",
-    "stop": {
-     "reconsidered": "Constraint (demand: too few deciding families reach the guide). Plays the worker can execute now: TOWN-PAGES (Des Plaines) is held by the owner's three-new-guides-a-day limit until the 22 Dec Chicago slot, so it is queued as ACQ-1510 for 13:15Z; EMAIL-VERIFY-LINE waits for a new live line (Niles adds 0; Des Plaines may add some after it is built); HOME-CARE-STATE-LIST waits for 1 Jan 2027. Plan lanes: build planned here (+1); search, distribution, partnerships, technical, conversion, publish and demand were all planned between 23:25Z and 02:44Z tonight with +0 on the same evidence (main unchanged da6ff65, newest Search Console read 19 Dec; this launch's payload repeats the older 16 Dec read…",
-     "open": {
-      "play": {
-       "basis": "owner-approval",
-       "why": "TOWN-PAGES next step (Des Plaines) is held by the owner's three-guides-a-day limit for 21 Dec Chicago and is queued as ACQ-1510 from 13:15Z; EMAIL-VERIFY-LINE waits for a new live line; HOME-CARE-STATE-LIST waits for 1 …"
-      },
-      "investigation": {
-       "basis": "resource-limit",
-       "why": "limiting-assumptions looked at properly this session (outcome nothing); the three still open need fresh sources each and the operating window closes at 04:00Z; the 12:00Z window has room for one proper look."
-      },
-      "ready tasks": {
-       "basis": "owner-approval",
-       "why": "The only ready task, ACQ-1510, is a new guide and must wait for the 22 Dec Chicago guide slot (owner's daily limit) and the 10:45-13:15Z drafts window; it carries not_before 13:15Z."
-      },
-      "operator stock": {
-       "basis": "low-value",
-       "why": "Every class is listed used_up (gave nothing 13-21 Dec); 22 and 23 Dec are full at 50, three sending days are enough, 24 Dec is Christmas Eve, and the 21 Dec stop rule and mailbox hold govern sends; more of the same clas…"
-      },
-      "project discovery": {
-       "basis": "needs-evidence",
-       "why": "The model lens needs the owner's choice of a way of earning (4 days waiting, private table) and his employer's rules; a new reading tonight would repeat the work already on file."
-      },
-      "planning": {
-       "basis": "needs-evidence",
-       "why": "build planned here (+1); every other lane was planned between 23:25Z and 02:44Z tonight with +0 on the same evidence; nothing new (no merge, no Search Console read, no reply) since."
-      },
-      "backlog discovery": {
-       "basis": "needs-evidence",
-       "why": "991 frontier questions explored; a grep of loop file and ledger shows each channel I could name already examined; the next new evidence is the 14:00Z package merge and the 23 Dec Search Console read."
-      }
-     },
-     "constraint": {
-      "ten_times": "Ten times the town pages takes about 14 more towns at three guides a day (owner's ceiling) and the Search Console reads of 23 and 30 Dec to show whether they rank; ten times the placements takes his answers on lines D and E.",
-      "next_best": "Build Des Plaines (ACQ-1510) in the 22 Dec slot, then one proper look at an open investigation area in the morning window.",
-      "worthwhile_when": "22 Dec 12:00Z window opens: ACQ-1510 from 13:15Z, the 14:00Z package cut, and the Search Console read of 23 Dec."
-     }
-    },
-    "considered": "plan:build +1 (ACQ-1510); other lanes planned tonight +0 on unchanged evidence; investigate limiting-assumptions: nothing; stock 24 Dec low-value (classes used up, two days full); owner_decisions 2026-12-22T00:08Z worker part (5) already done by ACQ-1500/1501/1502, applied left for the supervising session; event waits ACQ-848, ACQ-1009, ACQ-1435 unchanged (owner); monitor not due (20:58Z); package next 14:00Z",
-    "resume_when": "22 Dec 12:00Z operating window: ACQ-1510 from 13:15Z, package cut 14:00Z, Search Console read 23 Dec",
-    "sweep_due_left": [],
-    "sessions_24h": 30,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-22T03:15Z",
-      "run": "cse_014eaiSdr2DMeNyYujC92gS2",
-      "explorations": 0,
-      "avenue_classes": [],
-      "tasks_added": 0,
-      "skipped": "real lack of applicable avenues: needs, search, channels and quality avenues were each explored between 17 and 22 Dec (20 recent keys incl. search-local-decision-queries-1221, quality-package-1221-li…",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "model"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 138,
-     "ready_end": 138,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "play: EMAIL-VERIFY-LINE, next step: Wait for a new line on a live page naming an organisation not yet written to (the Niles page, PR #453, adds 0; Des Plaines town page, TOWN-PAGES, may add some): run ops/…",
-     "play: TOWN-PAGES, next step: From 22 Dec 06:00 Chicago (a new guide slot): build Des Plaines from the source pack ops/research/town-des-plaines-sources-2026-12-21.md (5 offices confirmed on their ow…",
-     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
-     "investigation: 3 areas of the owner's list of 21 Dec 2026 have had no look yet (unexplored-channels, alternative-approaches, independent-revenue)",
-     "ready tasks: ACQ-1510",
-     "operator stock: short by 31 (first day to fill: 2026-12-24)",
-     "project discovery: lens model",
-     "planning: publish, demand, search, technical",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-25T08:00Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-25T12:35Z",
+   "eligible_now": 13,
    "next_due": [
-    {
-     "utc": "2026-12-25T12:00Z",
-     "what": "operating window opens"
-    },
-    {
-     "utc": "2026-12-25T12:22Z",
-     "what": "sweep angle page-ladder"
-    },
-    {
-     "utc": "2026-12-25T12:23Z",
-     "what": "sweep angle seasonal"
-    },
     {
      "utc": "2026-12-25T14:00Z",
      "what": "daily package cut"
@@ -57181,6 +57136,18 @@
     {
      "utc": "2026-12-25T15:00Z",
      "what": "project step"
+    },
+    {
+     "utc": "2026-12-25T17:31Z",
+     "what": "project discovery: lens operations"
+    },
+    {
+     "utc": "2026-12-25T17:58Z",
+     "what": "sweep angle search-console"
+    },
+    {
+     "utc": "2026-12-25T19:59Z",
+     "what": "monitor"
     }
    ]
   },
@@ -57360,7 +57327,7 @@
    "supervisor_note_1222": "2026-12-22T15:30Z merged by the supervising session at the cut's own head c94eff1c (main cec82649, tree 8232867b = the tree my suites, browser gate, quotation and number checks ran on); live with the 16:27Z publish. The ten pull requests it carried show as merged. PACKAGES ARE MERGED BY THE SUPERVISING SESSION AT THE DAY BLOCK (15:10Z), every day, under the owner's standing yes; a built pull request waits for the next cut, not for the owner. Nothing of line D (#432 to #439, #418, #384) goes into a cut before his yes; #307 (line C) the same. LINE E IS RELEASED (owner's words of 22 Dec 14:58Z) but #428 itself is never merged (it carries #427): the re-cut named in task elderwerks-listing-recut-20261222 goes into the package of 23 Dec.",
    "merged_utc": "2026-12-25T00:16Z"
   },
-  "next_discovery": "Window opens 12:00Z: ACQ-1711 (after-merge:495) first, then sweeps page-ladder, seasonal, demand-questions and the 14:00Z package cut. Waiting on Joseph: lines A, C, D, F, H, I, J of owner_review_needed.",
+  "next_discovery": "14:00Z: the daily package cut (PRs #497-#517 and #519-#521, all reader-verified at their heads; #518 is a marked duplicate). Then ACQ-1659 parts 2 and 3 with a full build window, and build-order rows 25-30. Waiting on Joseph: lines A, C, D, F, H, I, J of owner_review_needed.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
