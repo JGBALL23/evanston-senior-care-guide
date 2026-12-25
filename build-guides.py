@@ -3970,6 +3970,25 @@ GUIDES = [
                 "may file anonymously or leave contact information to receive written "
                 "notice of the outcome. Describing who, what, when, where and how gives "
                 "investigators the most to work with.</p>",
+                # 25 Dec 2026 (ESCG worker ACQ-1790, demand study 2 row 7): the same
+                # registry for a hospital, hospice or dialysis unit, read on IDPH's
+                # complaints page that day.
+                "<p><strong>A hospital, hospice or dialysis unit.</strong> The same "
+                "registry takes complaints about other health care providers. IDPH&rsquo;s "
+                "complaints page says the complaints submitted through its site are "
+                "limited to &ldquo;hospitals, home health agencies, hospices, end-stage "
+                "renal dialysis units, ambulatory surgical treatment centers&rdquo; and "
+                "other providers it lists; for those, a complaint can also be filed online "
+                "through the department&rsquo;s OHCR Portal, as well as by the hotline or "
+                "the form. To check on a complaint that is not about long-term care, the "
+                "page gives the Division of Health Care Facilities and Programs at "
+                "217-782-7412, which it says is not a toll-free call.</p>",
+                "<p>The same page sends some concerns elsewhere: insurance billing issues "
+                "to the Illinois Department of Insurance at 877-527-9431 or 866-445-5364; "
+                "Medicare billing problems to a Medicare Customer Services Representative "
+                "at 800-633-4227 or to the Department of Insurance at 800-548-9034; and "
+                "issues with licensed personnel to the Illinois Department of Financial "
+                "and Professional Regulation at 312-814-6910.</p>",
                 "<p><strong>From 1 January 2027</strong>, Illinois nursing homes also "
                 "have a reporting duty of their own (the Act and the bill&rsquo;s "
                 "status page were read on 17 December 2026). Public Act 104-0778 adds "
