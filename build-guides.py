@@ -440,6 +440,11 @@ SRC = {
                            'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K90.html'),
     # 25 Dec 2026 (ESCG worker ACQ-1653): termination of residency, read on
     # ftp.ilga.gov 25 Dec 2026; (a) sets the resident's own notice to leave.
+    # 25 Dec 2026 (ESCG worker, build order row 31): read with ops/tools/ilga.sh.
+    "ilcs_al_76_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/76 \u2014 vaccinations (current text, ILGA file repository)',
+                       'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K76.html'),
+    "ilcs_nh_2_213_cur": ('Nursing Home Care Act, 210 ILCS 45/2-213 \u2014 vaccinations (current text, ILGA file repository)',
+                          'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K2-213.html'),
     "iac_295_2010": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2010 \u2014 '
                      'Termination of Residency (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20100R.html'),
@@ -19921,7 +19926,8 @@ GUIDES = [
         "slug": "assisted-living-medication-help-illinois",
         "bridge": ("Which level of medication help your parent needs is part of a "
                    "larger question: which level of care fits now."),
-        "reviewed": "2026-12-12",
+        "reviewed": "2026-12-25",
+        "listed": "2026-12-12",
         "title": "Can an Illinois Assisted Living Give Your Parent's Medications?",
         "h1": "Can an Illinois assisted living give my parent&rsquo;s medications, including insulin?",
         # 24 Dec 2026 (ESCG worker ACQ-1632): the description gives the answer first. One change on this page, so
@@ -19944,7 +19950,8 @@ GUIDES = [
                    "not accepted unless the injections are self-administered or "
                    "given by a licensed health care professional."),
         "sources": srcs("ilcs_al_70_cur", "pa_104_0589_med", "iac_295_5000",
-                        "ilcs_al_75_cur", "ilcs_al_10_repo"),
+                        "ilcs_al_75_cur", "ilcs_al_10_repo", "ilcs_al_76_cur",
+                        "ilcs_nh_2_213_cur"),
         "body": [
             ("Three levels of help, and all are optional", [
                 "<p>These rules apply to assisted living establishments licensed "
@@ -20044,6 +20051,43 @@ GUIDES = [
                 "a separate medication record that shows, among other things, the "
                 "date and time each dose is scheduled and actually given.</p>",
             ]),
+            # 25 Dec 2026 (ESCG worker, build order row 31): 210 ILCS 9/76
+            # (P.A. 103-844, eff. 7-1-25) and 210 ILCS 45/2-213 (P.A. 104-234,
+            # eff. 8-15-25), read that day on ftp.ilga.gov.
+            ("Flu and pneumonia shots", [
+                "<p>Whether the establishment must arrange your parent&rsquo;s "
+                "flu shot depends on the level of medication help it offers. "
+                "Section 76 of the Act says an assisted living or shared "
+                "housing establishment &ldquo;that provides medication "
+                "administration as an optional service shall annually "
+                "administer or arrange for administration of a vaccination "
+                "against influenza to each resident&rdquo;, &ldquo;unless the "
+                "vaccination is medically contraindicated or the resident has "
+                "refused the vaccine.&rdquo; For residents 65 and over it sets a "
+                "date: &ldquo;Influenza vaccinations for all residents age 65 or "
+                "over shall be completed by November 30 of each year or as soon "
+                "as practicable if vaccine supplies are not available before "
+                "November 1.&rdquo; The same establishment must also administer "
+                "or arrange a pneumococcal (pneumonia) vaccination for each "
+                "resident 65 or over who has not had it, unless the resident "
+                "refuses or it is medically contraindicated, and must record "
+                "in the resident&rsquo;s medication record whether the flu shot "
+                "was given, arranged, refused or contraindicated.</p>",
+                "<p>An establishment that does <strong>not</strong> offer "
+                "medication administration has a smaller duty: before "
+                "admission it &ldquo;shall advise the prospective resident to "
+                "consult a physician to determine whether the prospective "
+                "resident should obtain a vaccination against pneumococcal "
+                "pneumonia or influenza, or both.&rdquo; There, arranging the "
+                "shots is left to your parent, the family and the doctor. In "
+                "an Illinois nursing home the rule is the first kind for every "
+                "facility: Section 2-213 of the Nursing Home Care Act says "
+                "&ldquo;A facility shall annually administer or arrange for "
+                "administration of a vaccination against influenza to each "
+                "resident&rdquo;, with the same November 30 date for residents "
+                "65 and over, and a pneumococcal vaccination for each resident "
+                "who has not had it.</p>",
+            ]),
             ("Questions to ask on the tour", [
                 "<ul>"
                 "<li>Which of the three levels do you offer: reminders, supervision "
@@ -20055,6 +20099,8 @@ GUIDES = [
                 "and when?</li>"
                 "<li>What does each level cost, and is it in the written quote?</li>"
                 "<li>Who orders refills, and from which pharmacy?</li>"
+                "<li>Do you arrange the yearly flu shot and the pneumonia shot, "
+                "and how will we know it was given?</li>"
                 "<li>May we see how a dose is recorded?</li>"
                 "</ul>",
                 "<p>Ask the same questions at every community you visit, so the "
