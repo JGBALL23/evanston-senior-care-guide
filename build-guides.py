@@ -489,6 +489,9 @@ SRC = {
     "ilcs_nh_3_210": ('Nursing Home Care Act, 210 ILCS 45/3-210 — records a facility '
                       'keeps for public inspection',
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K3-210.htm'),
+    "ilcs_nh_2_216": ('Nursing Home Care Act, 210 ILCS 45/2-216 — notification of '
+                      'identified offenders',
+                      'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K2-216.html'),
     "ilcs_nh_aa": ('Nursing Home Care Act, 210 ILCS 45/1-128.5 — Type “AA” '
                    'violation',
                    'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-128.5.htm'),
@@ -5607,7 +5610,7 @@ GUIDES = [
                    "facilities and does not say which of these rights apply in "
                    "assisted living, so ask the ombudsman about that too."),
         "sources": srcs("idoa_resident_rights_brochure", "idoa_ombudsman",
-                        "ilcs_nh_3_401", "ilcs_nh_3_407"),
+                        "ilcs_nh_3_401", "ilcs_nh_3_407", "ilcs_nh_2_216"),
         "body": [
             ("Where this list comes from", [
                 "<p>Every nursing home and long-term care facility resident "
@@ -5738,6 +5741,19 @@ GUIDES = [
                 "brochure states the facility &ldquo;may not threaten or "
                 "punish you in any way for asserting your rights or "
                 "presenting grievances.&rdquo;</p>",
+                # 2026-12-25 (ESCG worker ACQ-1649, build order row 27): 210 ILCS 45/2-216.
+                "<p><strong>Asking whether other residents are identified "
+                "offenders.</strong> The Nursing Home Care Act requires every licensed "
+                "facility to give &ldquo;every prospective and current resident and "
+                "resident&rsquo;s guardian&rdquo; a written notice, prescribed by the "
+                "Illinois Department of Public Health, of the &ldquo;right to ask whether "
+                "any residents of the facility are identified offenders.&rdquo; The notice "
+                "must also be &ldquo;prominently posted within every licensed "
+                "facility.&rdquo; It says that information on registered sex offenders is on "
+                "the Illinois State Police website, and that information on people on parole "
+                "or mandatory supervised release is on the Illinois Department of "
+                "Corrections website. If you are choosing a nursing home and have not been "
+                "given the notice, ask for it.</p>",
             ]),
             ("If a right is not being respected", [
                 "<p>The brochure's own suggested order is: write down what "
