@@ -172,6 +172,15 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # Ported from drafts with illinois-tax-on-parent-retirement-income (ESCG worker ACQ-1777, 25 Dec 2026).
+    "idor_pension": ('Illinois Department of Revenue \u2014 Social Security benefits and certain retirement plans',
+                     'https://tax.illinois.gov/individuals/pension.html'),
+    "idor_pub120": ('Illinois Department of Revenue \u2014 Publication 120, Retirement Income (December 2025)',
+                    'https://tax.illinois.gov/research/publications/pubs/retirement-income.html'),
+    "irs_tc423": ('IRS \u2014 Topic no. 423, Social Security and equivalent Railroad Retirement benefits',
+                  'https://www.irs.gov/taxtopics/tc423'),
+    "irs_p915": ('IRS \u2014 Publication 915 (2026), Social Security and Equivalent Railroad Retirement Benefits',
+                 'https://www.irs.gov/publications/p915'),
     "dph_complaints": ('Illinois Department of Public Health \u2014 File a Health Care Complaint',
                        'https://dph.illinois.gov/topics-services/health-care-regulation/complaints.html'),
     "dph_complaint_form": ('Illinois Department of Public Health \u2014 Health Care Facilities Complaint Form (PDF)',
@@ -33545,6 +33554,117 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "illinois-tax-on-parent-retirement-income",
+        "reviewed": "2026-12-25",
+        "title": "Does Illinois Tax a Parent's Social Security, Pension or IRA?",
+        "h1": "Does Illinois tax my parent's Social Security, pension or IRA withdrawals?",
+        "desc": ("What the Illinois Department of Revenue lets a retiree subtract on "
+                 "Form IL-1040, what it does not, and how federal tax on Social "
+                 "Security works for 2026."),
+        "intent": "does illinois tax social security pension ira retirement income parent",
+        "bridge": ("Knowing what the state taxes is a different question from knowing "
+                   "what kind of care the money will need to pay for."),
+        "answer": ("<strong>For most retirement income, no.</strong> The Illinois "
+                   "Department of Revenue lets a taxpayer subtract, on Form IL-1040, "
+                   "Line 5, the federally taxed Social Security and retirement income "
+                   "included in their adjusted gross income that came from qualified "
+                   "employee benefit plans (including 401(k) plans and railroad "
+                   "retirement), Individual Retirement Accounts and self-employed "
+                   "retirement plans, Social Security, and government retirement and "
+                   "government disability plans, among others. Publication 120 says income "
+                   "that is not from a qualified employee benefit plan cannot be "
+                   "subtracted, such as third-party sick pay and payments from deferred "
+                   "compensation and disability plans that are not government plans. "
+                   "Federal tax is "
+                   "a separate question: the IRS says Social Security benefits may be "
+                   "partly taxable, depending on your other income."),
+        "sources": srcs("idor_pension", "idor_pub120", "irs_tc423", "irs_p915"),
+        "body": [
+            ("What Illinois lets a retiree subtract", [
+                "<p>Illinois starts from the federal figure. The Department of "
+                "Revenue&rsquo;s page says: &ldquo;You may subtract the amount of "
+                "federally taxed Social Security and retirement income included in your "
+                "adjusted gross income on Form IL-1040, Line 1, that you received "
+                "from&rdquo; a list of sources. Publication 120 (December 2025) makes "
+                "the same point and adds that it is the federally taxed portion, "
+                "&ldquo;(not the gross amount)&rdquo;. The sources it lists include:</p>",
+                "<ul><li>a qualified employee benefit plan, including 401(k) plans;</li>"
+                "<li>railroad retirement income;</li>"
+                "<li>an Individual Retirement Account (IRA), including amounts rolled "
+                "over to a Roth IRA, or a self-employed retirement (SEP) plan;</li>"
+                "<li>Social Security benefits;</li>"
+                "<li>a government retirement and government disability plan, including "
+                "military plans;</li>"
+                "<li>a state or local governmental deferred compensation plan paid "
+                "under IRC Section 457.</li></ul>",
+                "<p>Publication 120 also says: &ldquo;You may include early "
+                "distributions from qualified plans and IRAs.&rdquo; None of the "
+                "Department&rsquo;s pages read for this guide sets an age for the "
+                "subtraction. A qualified employee benefit plan is one defined in "
+                "Internal Revenue Code Sections 402 through 408, and the publication "
+                "says: &ldquo;If you do not know whether your employee benefit plan is "
+                "qualified, check with your employer.&rdquo;</p>",
+            ]),
+            ("What Illinois does not let you subtract", [
+                "<p>Publication 120 says you may not subtract &ldquo;income that is not "
+                "from a qualified employee benefit plan&rdquo;, which it says includes "
+                "income received as third-party sick pay, or from deferred compensation "
+                "and disability plans that are not government plans. It also excludes "
+                "ordinary income from a qualified retirement plan for which the "
+                "taxpayer elected the &ldquo;Special 10-Year Averaging Method&rdquo; on "
+                "U.S. Form 4972.</p>",
+                "<p>When a parent subtracts retirement income on Line 5, Publication 120 "
+                "says a copy of pages 1 and 2 of the federal return is attached to "
+                "support the subtraction for income from qualified employee benefit "
+                "plans, including 401(k), and railroad retirement, among others. If "
+                "federal Lines 4b, 5b and 6b do not clearly identify the Social Security "
+                "benefits and retirement income reported on Line 5, it says a copy of "
+                "Form 1099-R or Form SSA-1099 must be attached as well.</p>",
+                "<p>A parent who receives a beneficiary share of payments from certain "
+                "retirement plans through an estate or trust, reported on Schedule "
+                "K-1-T, does not include it on Line 5; the Department&rsquo;s page "
+                "points to the Schedule M instructions for that case.</p>",
+            ]),
+            ("Federal tax on Social Security is a separate question", [
+                "<p>The IRS says that if Social Security was a parent&rsquo;s only "
+                "income, the benefits may not be taxable, and that on a joint return a "
+                "spouse&rsquo;s income is added even if the spouse received no "
+                "benefits. It also says: &ldquo;Your "
+                "benefits won't be taxable unless the sum of your modified adjusted "
+                "gross income (MAGI) plus one half of your benefits received in the tax "
+                "year is more than the base amount for your filing status.&rdquo; "
+                "Publication 915 (2026) gives the base amount as $25,000 for a single "
+                "filer and $32,000 for a married couple filing jointly ($0 for a parent "
+                "who is married filing separately and lived with the spouse at any time "
+                "during 2026), and says: "
+                "&ldquo;Generally, up to 50% of your benefits will be taxable.&rdquo; "
+                "It says up to 85% can be taxable when one-half of the benefits plus "
+                "all other income is more than $34,000 ($44,000 for a married couple "
+                "filing jointly), or when the parent is married filing separately and "
+                "lived with the spouse at any time during 2026. Whatever share is "
+                "federally taxed is the share "
+                "Illinois then lets your parent subtract.</p>",
+                "<p>This guide reports what the Department of Revenue and the IRS "
+                "publish. It is not tax advice, and the forms and line numbers above "
+                "are the ones these pages give for the current return. For a "
+                "parent&rsquo;s own return, the Department of Revenue and the IRS are "
+                "the bodies that answer.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>Whether a parent&rsquo;s assisted living or memory care costs can be "
+                "deducted as medical expenses is a federal question of its own: see "
+                '<a href="/guides/assisted-living-tax-deduction-parent/">Can we deduct '
+                "our parent&rsquo;s assisted living or memory care costs?</a></p>",
+                "<p>If the question behind the taxes is how long the money will cover "
+                "care, the free "
+                '<a href="/">six-question assessment</a> on this site can help you '
+                "think through what level of care fits your parent now. It asks for no "
+                "name, no email and no phone number, and your answers never leave your "
+                "device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -33925,6 +34045,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # illinois-tax-on-parent-retirement-income (ported 25 Dec 2026, ESCG worker ACQ-1777).
+    "illinois-tax-on-parent-retirement-income": [
+        "assisted-living-tax-deduction-parent",
+        "assisted-living-cost-illinois",
+        "senior-care-cost-calculator"],
     # 25 Dec 2026 (ESCG worker ACQ-1769): the nursing home discharge hearing
     # timetable; named from the next-place guide and the ombudsman guide.
     "illinois-nursing-home-discharge-hearing-timeline": [
@@ -34171,10 +34296,11 @@ RELATED = {
     # illinois-senior-health-insurance-program, which keeps 5).
     # 24 Dec 2026 (ESCG worker ACQ-1589): names the dialysis guide in place of
     # the equipment guide (which keeps 3 inbound).
+    # 25 Dec 2026 (ESCG worker ACQ-1777): illinois-tax-on-parent-retirement-income replaces medicare-fast-appeal-hospital-rehab-discharge here.
     "does-medicare-pay-for-senior-care": [
         "parent-dental-dentures-medicare-medicaid-illinois",
         "parent-on-dialysis-assisted-living-or-nursing-home-illinois",
-        "medicare-fast-appeal-hospital-rehab-discharge"],
+        "illinois-tax-on-parent-retirement-income"],
     "illinois-supportive-living-program": [
         "illinois-pace-program",
         "does-medicaid-pay-for-assisted-living-illinois",
@@ -34489,8 +34615,9 @@ RELATED = {
         "parent-living-alone-lonely-illinois",
         "va-veteran-directed-care-program",
         "adult-day-care-evanston"],
+    # 25 Dec 2026 (ESCG worker ACQ-1777): illinois-tax-on-parent-retirement-income replaces assisted-living-cost-illinois here.
     "assisted-living-tax-deduction-parent": [
-        "assisted-living-cost-illinois",
+        "illinois-tax-on-parent-retirement-income",
         "long-term-care-insurance-assisted-living-illinois",
         "senior-care-cost-calculator"],
     # 12 Dec 2026 (ESCG worker ACQ-869): the staffing guide replaces assisted-living-money-runs-out-illinois
@@ -36277,6 +36404,11 @@ CARDS = {
         "Appealed a nursing home discharge? The hearing timetable",
         "IDPH's own notice form: 10 days to ask for a hearing, a hearing "
         "within 10 days of the request, and the earliest move if it is lost."),
+    "illinois-tax-on-parent-retirement-income": (
+        "Costs",
+        "Does Illinois tax a parent's retirement income?",
+        "What a retiree subtracts on Form IL-1040, what cannot be subtracted, "
+        "and federal tax on Social Security for 2026."),
 }
 
 
