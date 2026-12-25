@@ -172,6 +172,35 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # Free and low-cost legal help page (ESCG worker ACQ-1776, 25 Dec 2026):
+    # each organisation's own page, for its own service, who it serves, what it
+    # costs and how to reach it (OWN_SERVICE_SOURCES), never a rule of law.
+    "lac_how_help": ('Legal Aid Chicago \u2014 How Can We Help?, read 25 Dec 2026',
+                     'https://www.legalaidchicago.org/get-help/how-can-we-help/'),
+    "lac_eligible": ('Legal Aid Chicago \u2014 Am I Eligible for Legal Aid?, read 25 Dec 2026',
+                     'https://www.legalaidchicago.org/get-help/am-i-eligible-for-legal-aid/'),
+    "lac_apply": ('Legal Aid Chicago \u2014 How Do I Apply for Legal Aid?, read 25 Dec 2026',
+                  'https://www.legalaidchicago.org/get-help/how-do-i-apply-for-legal-aid/'),
+    "cdel_qualify_request": ('Center for Disability and Elder Law \u2014 How to Qualify & Request Help, read 25 Dec 2026',
+                             'https://www.cdelaw.org/how-to-qualify-request-help'),
+    "carpls_hotline": ('CARPLS \u2014 Cook County Legal Hotline, read 25 Dec 2026',
+                       'https://carpls.org/services/cook-county-hotline/'),
+    "cvls_what": ('Chicago Volunteer Legal Services \u2014 What We Do, read 25 Dec 2026',
+                  'https://www.cvls.org/get-legal-help/what-we-do/'),
+    "cvls_how": ('Chicago Volunteer Legal Services \u2014 How to Obtain Our Help, read 25 Dec 2026',
+                 'https://www.cvls.org/get-legal-help/how-to-obtain-our-help/'),
+    "cba_lrs": ('The Chicago Bar Association \u2014 Lawyer Referral Service, read 25 Dec 2026',
+                'https://www.chicagobar.org/CBA/Legal_Help_for_the_Public/Lawyer_Referral_Service.aspx'),
+    "ilao_seniors": ('Illinois Legal Aid Online \u2014 Senior (60 years or older), read 25 Dec 2026',
+                     'https://www.illinoislegalaid.org/legal-information/population/senior-60-years-or-older'),
+    "gac_las": ('Illinois Guardianship and Advocacy Commission \u2014 Legal Advocacy Service',
+                'https://gac.illinois.gov/las.html'),
+    "gac_osg": ('Illinois Guardianship and Advocacy Commission \u2014 Office of State Guardian',
+                'https://gac.illinois.gov/osg.html'),
+    "idoa_legal": ('Illinois Department on Aging \u2014 Legal Assistance',
+                   'https://ilaging.illinois.gov/programs/legalassistance.html'),
+    "ag_senior": ('Illinois Attorney General \u2014 Senior Advocacy',
+                  'https://www.illinoisattorneygeneral.gov/rights-of-the-people/senior-advocacy/'),
     "dph_complaints": ('Illinois Department of Public Health \u2014 File a Health Care Complaint',
                        'https://dph.illinois.gov/topics-services/health-care-regulation/complaints.html'),
     "dph_complaint_form": ('Illinois Department of Public Health \u2014 Health Care Facilities Complaint Form (PDF)',
@@ -33545,6 +33574,167 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "free-legal-help-older-parent-cook-county",
+        "reviewed": "2026-12-25",
+        "title": "Free and Low-Cost Legal Help for an Older Parent in Cook County",
+        "h1": "Where can an older parent in Evanston or Cook County get free or low-cost legal help?",
+        "desc": ("Legal aid, elder law help, a free advice hotline, volunteer lawyers, the bar's "
+                 "$30 referral and the state offices, as each describes itself."),
+        "intent": "free legal help seniors cook county legal aid elderly power of attorney guardianship medicaid evanston",
+        "bridge": ("Finding someone to help with the paperwork is a different question "
+                   "from knowing what level of care your parent needs now."),
+        "answer": ("<strong>Four nonprofits in Cook County give older adults free or "
+                   "low-cost legal help, and each has its own rules.</strong> Legal Aid "
+                   "Chicago serves Chicago and suburban Cook County and says all its "
+                   "services are free, with higher income limits for seniors; the Center "
+                   "for Disability and Elder Law serves people 60 and over (or with a "
+                   "permanent disability) in Chicago and suburban Cook County; the CARPLS "
+                   "hotline gives free advice by phone to low- and moderate-income Cook "
+                   "County residents; and Chicago Volunteer Legal Services takes "
+                   "guardianship, probate, wills and advance directives. For a lawyer you "
+                   "pay, the Chicago Bar Association&rsquo;s referral service charges $30 "
+                   "at the first consultation. None of them decides your parent&rsquo;s "
+                   "case on the phone: each screens first."),
+        "sources": srcs("lac_how_help", "lac_eligible", "lac_apply", "cdel_legal_help",
+                        "cdel_qualify_request", "carpls_hotline", "cvls_what", "cvls_how",
+                        "cba_lrs", "ilao_seniors", "gac_las", "gac_osg", "idoa_legal",
+                        "ag_senior"),
+        "body": [
+            ("Free legal aid: Legal Aid Chicago and the Center for Disability and Elder Law", [
+                "<p><strong>Legal Aid Chicago.</strong> Its service area is "
+                "&ldquo;Chicago and Suburban Cook County&rdquo;, and it says: "
+                "&ldquo;All Legal Aid Chicago services are free.&rdquo; People with "
+                "limited assets and income at or below 150 percent of the federal "
+                "poverty level are financially eligible, and it says &ldquo;We have "
+                "higher income limits for homeowners at risk of foreclosure, seniors, "
+                "veterans&rdquo; and some other groups. Because it is funded by the "
+                "Legal Services Corporation, clients must also be U.S. citizens or in "
+                "one of the immigration categories its page lists. The matters it "
+                "lists include financial exploitation of older adults, power of "
+                "attorney for financial or property matters, Medicaid and Medicare, "
+                "healthcare power of attorney and living wills, and the rights of "
+                "long-term care residents in suburban Cook and Lake County.</p>",
+                "<p>To apply, its online application &ldquo;is available 24/7&rdquo;, "
+                "or call its Client Screening Unit at "
+                '<a href="tel:+13123411070">312-341-1070</a>. &ldquo;The intake line '
+                "accepts calls weekdays beginning at 8 a.m.&rdquo; It takes a limited "
+                "number of calls each day, so it suggests calling early, and it does "
+                "not accept requests for help by email.</p>",
+                "<p><strong>The Center for Disability and Elder Law (CDEL).</strong> "
+                "Applicants must live in Chicago or suburban Cook County, and "
+                "&ldquo;Applicants must be at least 60 years of age or live with a "
+                "permanent disability.&rdquo; It generally gives priority to "
+                "applicants with limited assets and income, and says applicants above "
+                "250% of the federal poverty level may still qualify under other "
+                "funding. Its cases include adult guardianship, power of attorney for "
+                "health care and property, living wills, simple wills and Transfer on "
+                "Death Instruments, landlord and tenant matters, and consumer debt; it "
+                "also helps people who file an adult guardianship case themselves. For "
+                "adult guardianship it offers help to higher earning households, with "
+                "fees on a sliding scale based on income. Call "
+                '<a href="tel:+13123761880">312.376.1880</a> between 9:00 am and '
+                "12:00 pm, Monday through Friday; some matters, guardianship among "
+                "them, can also be applied for online.</p>",
+            ]),
+            ("Free advice by phone, and volunteer lawyers", [
+                "<p><strong>The CARPLS Cook County Legal Hotline.</strong> CARPLS "
+                "says: &ldquo;We serve low- and moderate-income residents of Cook "
+                "County.&rdquo; The cost is free, and its list of issues includes "
+                "guardianship, estates, public benefits, health care, landlord-tenant "
+                "and consumer debt. It is advice, not a lawyer in court: "
+                "&ldquo;CARPLS attorneys give free legal advice; our attorneys do not "
+                "represent clients in the courtroom.&rdquo; If a case needs a lawyer "
+                "in court, its attorneys try to refer the caller to an organization "
+                "that may help. Call "
+                '<a href="tel:+13127389200">(312) 738-9200</a>, Monday to Friday, 9 '
+                "a.m. to 4:30 p.m.</p>",
+                "<p><strong>Chicago Volunteer Legal Services (CVLS).</strong> Its list "
+                "of cases includes minor and adult guardianship, probate assistance, "
+                "wills and advance directives, rescue fraud, tenant eviction and "
+                "consumer problems; it does not take fee-generating matters. Apply "
+                "online, go to one of its legal clinics, or call "
+                '<a href="tel:+13123321624">312-332-1624</a>. Its intake specialists '
+                "decide whether CVLS can help and, if so, set an appointment; "
+                "&ldquo;A CVLS attorney will review your case and reach out within "
+                "four weeks.&rdquo; It also says: &ldquo;If you have a court date "
+                "scheduled before we contact you, you MUST attend.&rdquo; The two "
+                "pages read for this guide do not state an income limit.</p>",
+            ]),
+            ("A lawyer you pay: the bar association&rsquo;s referral service", [
+                "<p>&ldquo;The Lawyer Referral Service is a non-profit public service "
+                "of the Chicago Bar Association.&rdquo; It refers callers to a lawyer "
+                "in Cook County or the surrounding counties; its areas include estate "
+                "planning, with will drafting, trusts, probate and will contests. If "
+                "you meet the lawyer it refers, &ldquo;the lawyer will collect $30 at "
+                "the initial consultation&rdquo;, and the lawyer may charge for their "
+                "time, which should be discussed before the meeting. There is no "
+                "obligation to go beyond the first contact. Call "
+                '<a href="tel:+13125542001">(312) 554-2001</a> or ask for a referral '
+                "online.</p>",
+            ]),
+            ("Information and forms, and the state&rsquo;s own offices", [
+                "<p><strong>Illinois Legal Aid Online</strong> has a section for "
+                "seniors (60 or older) with plain explanations and easy forms on, "
+                "among other things, the Medicaid spend-down, nursing home financing, "
+                "nursing home residents&rsquo; rights, wills and the Transfer on "
+                "Death Instrument. It is information, not a lawyer for your "
+                "case.</p>",
+                "<p><strong>The Illinois Department on Aging.</strong> &ldquo;The "
+                "Illinois Department on Aging provides funding to local Area Agencies "
+                "on Aging (AAA) to contract with legal aid representatives throughout "
+                "the State.&rdquo; To learn what is available locally, it says to "
+                "contact the local Area Agency on Aging through its map tool; its "
+                "Senior HelpLine is "
+                '<a href="tel:+18002528966">1-800-252-8966</a>.</p>',
+                "<p><strong>The Illinois Guardianship and Advocacy Commission.</strong> "
+                "Its Legal Advocacy Service gives eligible children and adults with a "
+                "disability legal advice and representation to protect their rights "
+                "under Illinois&rsquo; mental health laws, and says: &ldquo;LAS "
+                "attorneys provide needed assistance to persons with disabilities in "
+                "a variety of settings: mental health facilities, residential "
+                "programs, community placements, and nursing homes.&rdquo; The issues "
+                "it names include admission and discharge from hospitalization and "
+                "refusal of unwanted services. The Commission&rsquo;s Office of State "
+                "Guardian handles &ldquo;the personal, financial, and legal affairs of "
+                "developmentally disabled, mentally ill and elderly persons with "
+                "disabilities&rdquo;, and its page links to an online intake "
+                "form.</p>",
+                "<p><strong>The Illinois Attorney General.</strong> &ldquo;The "
+                "Attorney General provides a Senior Citizens Consumer Fraud "
+                "Helpline.&rdquo; Call "
+                '<a href="tel:+18002435377">1-800-243-5377</a> or email '
+                "seniorhelpline@ilag.gov. The office says it protects Illinois seniors "
+                "&ldquo;by taking legal action against those who prey on "
+                "seniors&rdquo;; it is the state&rsquo;s office, not a lawyer of your "
+                "parent&rsquo;s own.</p>",
+            ]),
+            ("Before you call", [
+                "<p>Each of these organizations screens a caller before it takes a "
+                "case, and each page above names its own limits on who it serves. "
+                "CVLS asks clients to bring any court papers, leases, contracts or "
+                "other paperwork related to the matter, and the names and addresses "
+                "of the people involved. This guide lists what each organization says "
+                "about itself; it does not recommend one over another, and it is not "
+                "legal advice.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>For the documents themselves, see "
+                '<a href="/guides/illinois-advance-directive-power-of-attorney/">Illinois '
+                "advance directives and power of attorney</a>; for a parent who will "
+                "not accept help, "
+                '<a href="/guides/illinois-parent-refuses-to-move-guardianship/">when '
+                "guardianship comes up</a>; and if money has been taken, "
+                '<a href="/guides/elderly-parent-scammed-illinois/">what to do when a '
+                "parent has been scammed</a>.</p>",
+                "<p>If the legal question comes with a care decision, the free "
+                '<a href="/">six-question assessment</a> on this site can help you '
+                "think through what level of care fits your parent now. It asks for "
+                "no name, no email and no phone number, and your answers never leave "
+                "your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -33925,6 +34115,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # Free and low-cost legal help (ESCG worker ACQ-1776, 25 Dec 2026).
+    "free-legal-help-older-parent-cook-county": [
+        "illinois-advance-directive-power-of-attorney",
+        "illinois-parent-refuses-to-move-guardianship",
+        "elderly-parent-scammed-illinois"],
     # 25 Dec 2026 (ESCG worker ACQ-1769): the nursing home discharge hearing
     # timetable; named from the next-place guide and the ombudsman guide.
     "illinois-nursing-home-discharge-hearing-timeline": [
@@ -34149,9 +34344,10 @@ RELATED = {
         "nursing-home-discharge-next-place-illinois",
         "check-illinois-inspection-records",
         "does-medicare-pay-for-nursing-home-care"],
+    # 25 Dec 2026 (ESCG worker ACQ-1776): the legal-help page replaces the Medicare authorization guide here (it keeps 2 inbound).
     "illinois-power-of-attorney-for-property": [
         "senior-living-no-family-nearby-illinois",
-        "call-medicare-for-parent-authorization",
+        "free-legal-help-older-parent-cook-county",
         "illinois-nursing-home-responsible-party"],
     # 2026-11-30: the care cost calculator replaces the Medicare guide here
     # (the Medicare guide is still named from other guides).
@@ -34376,8 +34572,9 @@ RELATED = {
         "illinois-advance-directive-power-of-attorney",
         "elderly-parent-scammed-illinois",
         "illinois-elder-abuse-reporting"],
+    # 25 Dec 2026 (ESCG worker ACQ-1776): the legal-help page replaces the elder-abuse reporting guide here (it keeps 14 inbound).
     "elderly-parent-scammed-illinois": [
-        "illinois-elder-abuse-reporting",
+        "free-legal-help-older-parent-cook-county",
         "illinois-money-management-program",
         "illinois-power-of-attorney-for-property"],
     # 13 Dec 2026 (ESCG worker ACQ-922): the guide on talking to a parent
@@ -36277,6 +36474,11 @@ CARDS = {
         "Appealed a nursing home discharge? The hearing timetable",
         "IDPH's own notice form: 10 days to ask for a hearing, a hearing "
         "within 10 days of the request, and the earliest move if it is lost."),
+    "free-legal-help-older-parent-cook-county": (
+        "Legal and planning",
+        "Free or low-cost legal help for an older parent",
+        "Legal aid, an elder law center, a free advice hotline, volunteer lawyers "
+        "and the bar's $30 referral, in Cook County."),
 }
 
 
@@ -36487,7 +36689,7 @@ SOURCING_BODY = [
         "the Northbrook Public Library, the Niles-Maine District Library and the Housing Authority of Cook County, the City of Chicago for "
         "its own senior services, North Shore Senior Center for its own "
         "programs and contacts, the Village of Winnetka for its own "
-        "services, the Village of Northfield for its own services, the Winnetka-Northfield Public Library District for its own "
+        "services, the Village of Northfield for its own services, the Illinois Attorney General for its own senior helpline, the Winnetka-Northfield Public Library District for its own "
         "home delivery, the U.S. Office of Personnel Management for its own "
         "federal pay tables, the "
         "HHS Office of Inspector General for its own advisory opinions, Pace Suburban Bus for its own ADA paratransit booking lines and rules, plus the CareScout Cost of Care Survey for "
