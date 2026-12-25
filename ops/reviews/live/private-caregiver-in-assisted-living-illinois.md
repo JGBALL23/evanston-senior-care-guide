@@ -117,3 +117,14 @@ Reader: independent reader agent, 25 Dec 2026
 Verdict: publish-ready after corrections (one person-scope defect: the right to see and copy the resident's file is the resident's under 210 ILCS 9/95(11), and the guide gives it to the representative as well).
 Reader: agent in cse_014eaiSakfuHKZFisxb8Zw6S
 Corrections applied: claude/private-sitter-or-move-20261225 149337c, 2026-12-25, cse_014eaiSakfuHKZFisxb8Zw6S (the required person-scope correction; recommended additions 1 to 5 not applied)
+
+## Reader check 2026-12-25
+
+Commit 149337c (branch claude/private-sitter-or-move-20261225), checked by an independent reader in a fresh clone at /tmp/reader-private-caregiver-in-assisted-living-illinois; no repository file changed. Quotecheck: 34 quotations, 34 found, 0 NEAR MATCH, 0 NOT FOUND; 11 cited pages, 0 unreadable. 210 ILCS 9/95 and 9/10 read myself today from ftp.ilga.gov. build-guides.py and the _dist page carry the same text; origin/main is contained in the branch; link /guides/illinois-assisted-living-involuntary-move-out/ exists on main.
+
+- "Section 95 lists among the resident's rights "the right to refuse services and to be advised of the consequences of that refusal" and "the right of access and the right to copy the resident's personal files maintained by the establishment", so your parent can ask to see and copy the record of what the community has tried." / Source, 210 ILCS 9/95, "Sec. 95. Resident rights.": "nor shall a resident forfeit any of the following rights: ... (2) the right to refuse services and to be advised of the consequences of that refusal; ... (11) the right of access and the right to copy the resident's personal files maintained by the establishment" / same scope (person: the resident; setting: Illinois establishment under the Act). Both quotations FOUND word for word.
+- "The Act gives that right to the resident; it does not say whether the resident's representative has it too." / Source, same section: the rights in Sec. 95 are rights a "resident" shall not forfeit; Sec. 10 defines "Resident's representative" but no section of the Act gives the representative a right of access to or copy of the resident's files / same scope; the "does not say" sentence holds today.
+- Note, not a bar: the commit applied the first half of the reviewer's corrected sentence and left out its second half (77 Ill. Adm. Code 295.6000(a)(14), "Resident Rights": "The release of a record shall be by written consent of the resident or the resident's representative"). The text now on the page is correct in scope without it; carry that clause as a Recommended addition with additions 1 to 5.
+
+Corrections verified
+Reader: agent in cse_014eaiSakfuHKZFisxb8Zw6S
