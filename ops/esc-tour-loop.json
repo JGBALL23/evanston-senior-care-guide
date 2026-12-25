@@ -614,19 +614,19 @@
    "found_utc": "2026-12-25T22:38Z"
   },
   {
-   "id": "ACQ-1778",
-   "task": "Review free-legal-help-older-parent-cook-county under the review rules",
+   "id": "ACQ-1779",
+   "task": "Verify the corrections to free-legal-help-older-parent-cook-county",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:free-legal-help-older-parent-cook-county",
+   "key": "verify:free-legal-help-older-parent-cook-county:c7f124b",
    "priority": 1,
-   "evidence": "build commit 60d06f0 on claude/legal-help-older-parent-cook-county (ACQ-1776)",
+   "evidence": "correction commit c7f124b on claude/legal-help-older-parent-cook-county",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/free-legal-help-older-parent-cook-county.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-25T22:49Z"
+   "found_utc": "2026-12-25T22:53Z"
   }
  ],
  "completed": [
@@ -46285,6 +46285,27 @@
     "https://evanstonseniorcareguide.com/guides/does-medicare-pay-for-nursing-home-care/"
    ],
    "done_utc": "2026-12-25T19:44Z"
+  },
+  {
+   "id": "ACQ-1778",
+   "task": "Review free-legal-help-older-parent-cook-county under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:free-legal-help-older-parent-cook-county",
+   "priority": 1,
+   "evidence": "build commit 60d06f0 on claude/legal-help-older-parent-cook-county (ACQ-1776)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/free-legal-help-older-parent-cook-county.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-25T22:49Z",
+   "result": "Independent reader (agent in this session, fresh context) reviewed free-legal-help-older-parent-cook-county at 60d06f0: Quotations checked 17, claims scope-checked 35, scope defects 3, corrections required 3. Verdict: publish-ready after corrections. Packet: ops/reviews/free-legal-help-older-parent-cook-county.md.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/free-legal-help-older-parent-cook-county.md"
+   },
+   "done_utc": "2026-12-25T22:53Z"
   }
  ],
  "blocked": [],
@@ -46295,7 +46316,7 @@
   "picked": "none",
   "why": "Worked: X11 directory read recorded, distribution and search planned +0; stopped: no-worthwhile-work; resume: SC read after 27 Dec, a reply, an owner decision or the 26 Dec package"
  },
- "last_verified_action": "ACQ-1774 done 2026-12-25T19:44Z: Confirmed 25 Dec 19:4xZ (gh api): package #532 merged 15:33:52Z; all 35 PRs in controller/package/contains (497-535 less the OUT items) show closed+merged at 1…",
+ "last_verified_action": "ACQ-1778 done 2026-12-25T22:53Z: Independent reader (agent in this session, fresh context) reviewed free-legal-help-older-parent-cook-county at 60d06f0: Quotations checked 17, claims scope-che…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -47383,19 +47404,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdindUWXQ3LzjxsLSA",
-   "utc": "2026-12-25T22:49Z",
+   "utc": "2026-12-25T22:53Z",
    "since_utc": "2026-12-25T22:27Z",
    "stock_ready_start": 50,
    "time_s": {
-    "tasks": 141,
+    "tasks": 1447,
     "planning": 144
    },
-   "mark_utc": "2026-12-25T22:31:45Z",
+   "mark_utc": "2026-12-25T22:53:31Z",
    "productive_min": 0,
    "current": {
-    "what": "ACQ-1778",
-    "since_utc": "2026-12-25T22:49Z"
-   }
+    "what": "ACQ-1779",
+    "since_utc": "2026-12-25T22:53Z"
+   },
+   "deliverables": [
+    "review_packet:ops/reviews/free-legal-help-older-parent-cook-county.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-25T19:43Z"
