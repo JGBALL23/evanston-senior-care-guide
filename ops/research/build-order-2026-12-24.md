@@ -72,3 +72,29 @@ Key: A9 = 210 ILCS 9 (Assisted Living and Shared Housing Act), https://ftp.ilga.
 - Row 1: built on drafts as illinois-nursing-home-discharge-hearing-timeline (9c8a550, corrected 79bbb6f, reader verified). It rests on IDPH's notice form (6/26) because drafts does not allow ilga.gov, so 3-413's 34th-day rule is not on the page yet.
 - Row 4: the row-1 page now carries the form's state-version line on paying the bill and staying. That covers part of row 4.
 - Row 21: not buildable as asked. FACT: IDPH publishes no distressed facilities list. The Illinois Auditor General's compliance examination of IDPH for the two years to 30 June 2025 (finding 2025-015, auditor.illinois.gov) says IDPH did not adopt criteria or publish the quarterly list, a finding repeated since the period ended 30 June 2015. IDPH's site has only 2015 to 2018 advisory board minutes on draft rules (Section 300.185). Its "Quarterly Reports of Nursing Home Violators" is a different list. A page could say that no list exists, citing the Auditor General, and explain the violator reports and CMS's Special Focus Facility list instead. That is a different question, and it is left to the ranking.
+
+## Merged order, 25 Dec 2026 (cse_014eaiScb9jN1NTRKnTTZEb8, task ACQ-1660)
+
+One list. It merges sections 2 and 3 of ops/research/illinois-search-clusters-2026-12-24.md (Q = its assisted living rows, M = its Medicaid rows) into the rows above. A question already in this file keeps its row number. The order puts the nearest decision first. All of it is [H] until each page's Search Console read.
+
+Overlaps (the same question in both files): Q1 = row 10; Q2 = row 14; Q5 = row 17; Q7 is close to row 24 (the move inside the building); Q16 is the assisted living twin of row 2. Q20 and Q21 sit next to rows 32 and 33.
+
+Done or in review (25 Dec): row 8 (#496), row 1 (drafts), row 4 (#499), row 6 (#498), row 17 (#500), row 3 (#501), and the research's rank 1, does-medicaid-pay-for-assisted-living-illinois (branch claude/medicaid-assisted-living-illinois-20261225, under review). Every one was built as a live-page addition or a review pull request against main, by the route ACQ-1660 sets. None waits on the drafts gate.
+
+Next, in this order:
+1. Q6: "they say hire a private sitter or move out" (Act s.75(c)(4), s.95). Family has days.
+2. Q7 with row 24: a pressed move to memory care or another unit (Code 295.6000(a)(10)).
+3. Row 14 / Q2: charges while a resident is in the hospital (Code 295.2030(b)(2)). Its nursing home twin stands at 6.5.
+4. Row 10 / Q1: rent and refund after a death (Code 295.2010(a)(2), 295.2030(b)(3)). It is built after #496 merges, because both need the entry iac_295_2010.
+5. Q13: assisted living or Supportive Living (Act s.10; the State's facility table).
+6. M1: what the spouse at home keeps in 2027. The figures disagree across sources: re-read HFS's notice the day the page is written.
+7. M4: how much of a parent's Social Security a Medicaid nursing home takes (89 Ill. Adm. Code 120.61: "$60 per month"). M5, rent kept for six months on a temporary stay, goes on the same page.
+8. Row 7: relocation help and three visits before a nursing home discharge (A45 3-408, 3-409, 3-417).
+9. Row 9: signing out of a nursing home (A45 2-111).
+10. Row 2 with Q16: an emergency discharge, and readmission after the hospital (A45 3-402, 3-422; Act s.95(16)).
+11. M8: a Medicaid denial and its 60-day appeal (IDHS 377).
+12. M11: who pays the nursing home once hospice starts (89 Ill. Adm. Code 140.469(e)).
+13. Q12: whether someone under 55 can move in (Act s.10).
+Then the remaining rows above (5, 11 to 13, 15, 16, 18 to 20, 22 to 40) in their order, and Q3, Q4, Q8 to Q11, Q15, Q17 to Q25, M2, M3, M6, M7, M9, M10, M12 to M15 after them. Before a page says "not found", the Act and Part 295 are read with ops/tools/ilga.sh (or the Sectigo route in ilga-reading-route-2026-12-01.md), as ACQ-1660 asks.
+
+Route for each: an addition to the live page that already answers the neighbouring question, when one exists (rows 4, 6, 17 and 3 went that way and needed no new page). Otherwise a new page, as a review pull request against main with an independent reader.
