@@ -639,6 +639,21 @@
    "done_when": "packet at ops/reviews/does-medicaid-pay-for-assisted-living-illinois.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-12-25T00:59Z"
+  },
+  {
+   "id": "ACQ-1671",
+   "task": "Verify the addition to illinois-memory-care-assisted-living (commit a30f70f on claude/memory-care-move-right-20261225): the right to request or refuse a move within the facility, 295.6000(a)(10).",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-memory-care-assisted-living:a30f70f",
+   "priority": 1,
+   "evidence": "commit a30f70f on claude/memory-care-move-right-20261225 (ACQ-1660, merged order item 2)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-memory-care-assisted-living.md",
+   "status": "ready",
+   "found_utc": "2026-12-25T01:01Z"
   }
  ],
  "completed": [
@@ -44670,7 +44685,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScb9jN1NTRKnTTZEb8",
-   "utc": "2026-12-25T01:00Z",
+   "utc": "2026-12-25T01:01Z",
    "since_utc": "2026-12-25T00:28Z",
    "stock_ready_start": 41,
    "productive_min": 10,
@@ -44689,8 +44704,8 @@
    },
    "mark_utc": "2026-12-25T01:00:03Z",
    "current": {
-    "what": "ACQ-1660",
-    "since_utc": "2026-12-25T01:00Z"
+    "what": "ACQ-1671",
+    "since_utc": "2026-12-25T01:01Z"
    }
   },
   "monitor": {
