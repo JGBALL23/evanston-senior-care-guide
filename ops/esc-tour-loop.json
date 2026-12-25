@@ -625,21 +625,6 @@
    "found_utc": "2026-12-25T00:40Z",
    "blocked_by": "the sheet's own rules collide: test_who_to_call_pdf.py requires every number on the guide page to be on the sheet, and the sheet must stay one page; the plain row (each number with the area the State gives it for, plus the center's warning) needs about 230 characters, and three attempts above about 180 characters pushed the sheet to two pages or split a number across lines",
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
-  },
-  {
-   "id": "ACQ-1708",
-   "task": "Verify the sentences commits 99877fb and 285fdb7 on claude/floating-license-20261225 (PR #517) changed in independent-living-evanston",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify-live:independent-living-evanston:99877fb",
-   "priority": 1,
-   "evidence": "PR #517, commits 99877fb and 285fdb7 (corrections per reader check of 25 Dec)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-25T03:33Z"
   }
  ],
  "completed": [
@@ -44592,6 +44577,28 @@
     "ref": "ops/reviews/live/illinois-nursing-home-resident-rights.md; PR #499"
    },
    "done_utc": "2026-12-25T03:35Z"
+  },
+  {
+   "id": "ACQ-1708",
+   "task": "Verify the sentences commits 99877fb and 285fdb7 on claude/floating-license-20261225 (PR #517) changed in independent-living-evanston",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:independent-living-evanston:99877fb",
+   "priority": 1,
+   "evidence": "PR #517, commits 99877fb and 285fdb7 (corrections per reader check of 25 Dec)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T03:33Z",
+   "result": "Independent reader agent checked 99877fb and 285fdb7 on PR #517 (independent-living-evanston, floating license): both corrections and both recommended additions match 210 ILCS 9/32 read on ftp.ilga.gov, scope same; the test re-pin only follows the new footnote. Corrections required: 0. Last line: Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/independent-living-evanston.md; PR #517"
+   },
+   "done_utc": "2026-12-25T03:36Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -44602,7 +44609,7 @@
   "picked": "ACQ-1693 done, ACQ-1694 done, ACQ-1695 done (reopened, corrected), ACQ-1696 done, ACQ-1697 done, ACQ-1698 done (reopened, corrected), ACQ-1699 done, ACQ-1700 done (reopened, corrected), ACQ-1701 done, ACQ-1702 done, ACQ-1703 done; ACQ-1649 ready (progress recorded); ACQ-1659, ACQ-1660, ACQ-1630 not started",
   "why": "Worked: 9 rows of the Illinois rule-questions build order answered as live-page additions in 4 reader-verified review PRs (#512 to #515); stopped: context-full; resume: next session continues with row 10 after #496 merges, then row 21"
  },
- "last_verified_action": "ACQ-1707 done 2026-12-25T03:35Z: Independent reader agent checked 1a454be on PR #499 (identified-offender notice, 210 ILCS 45/2-216, on illinois-nursing-home-resident-rights): 19 of 19 quotati…",
+ "last_verified_action": "ACQ-1708 done 2026-12-25T03:36Z: Independent reader agent checked 99877fb and 285fdb7 on PR #517 (independent-living-evanston, floating license): both corrections and both recommended addition…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -45690,24 +45697,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdxpF23jggkXHpVbQb",
-   "utc": "2026-12-25T03:35Z",
+   "utc": "2026-12-25T03:36Z",
    "since_utc": "2026-12-25T03:16Z",
    "stock_ready_start": 41,
    "time_s": {
-    "tasks": 1170
+    "tasks": 1253
    },
-   "mark_utc": "2026-12-25T03:35:30Z",
-   "productive_min": 4,
+   "mark_utc": "2026-12-25T03:36:53Z",
+   "productive_min": 7,
    "deliverables": [
     "verification:ops/reviews/live/check-illinois-inspection-records.md; PR #516",
     "verification:ops/reviews/live/independent-living-evanston.md; PR #517",
     "verification:ops/reviews/live/illinois-memory-care-assisted-living.md; PR #518",
-    "verification:ops/reviews/live/illinois-nursing-home-resident-rights.md; PR #499"
-   ],
-   "current": {
-    "what": "ACQ-1708",
-    "since_utc": "2026-12-25T03:34Z"
-   }
+    "verification:ops/reviews/live/illinois-nursing-home-resident-rights.md; PR #499",
+    "verification:ops/reviews/live/independent-living-evanston.md; PR #517"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-24T20:37Z"
