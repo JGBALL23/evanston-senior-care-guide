@@ -28,3 +28,16 @@ Verdict: publish-ready after corrections. The sentence "Age comes from the Act's
 Reader: agent in cse_014eaiScb9jN1NTRKnTTZEb8
 
 Corrections applied: claude/assisted-living-age-rule-20261225 514fc21, 2026-12-25, cse_014eaiScb9jN1NTRKnTTZEb8 (correction 1; addition: shared housing has the same share, Section 10).
+
+## Reader check 2026-12-25
+
+Checked: commit 514fc21, branch claude/assisted-living-age-rule-20261225. quotecheck.py found 6 of 6 quotations (0 NEAR MATCH, 0 NOT FOUND, 0 of 5 cited pages unreadable). I fetched 210 ILCS 9/10 and 9/75 myself today. The changed paragraph is the same in build-guides.py and _dist. It contains no links.
+
+- "Section 75 sets no age beyond adulthood; the 55-or-older figure comes from the Act's definitions in Section 10, which defines an assisted living establishment as a place where sleeping accommodations are provided for at least 3 unrelated adults, "at least 80% of whom are 55 years of age or older"," : 210 ILCS 9/75, Sec. 75 Residency requirements, "(b) Only adults may be accepted for residency." No other age appears in Sec. 75. 210 ILCS 9/10, Sec. 10 Definitions, "Assisted living establishment": "...sleeping accommodations are provided for at least 3 unrelated adults, at least 80% of whom are 55 years of age or older..." Same scope (Illinois licensed assisted living). The quotation is FOUND and exact. Correction 1 is resolved: the sentence no longer contradicts 75(b).
+- "...and gives a shared housing establishment (a residence for 16 or fewer persons) the same share." : 210 ILCS 9/10, Sec. 10 Definitions: "'Shared housing establishment' or 'establishment' means a publicly or privately operated free-standing residence for 16 or fewer persons, at least 80% of whom are 55 years of age or older and who are unrelated to the owners and one manager of the residence". Same scope (Illinois shared housing establishments). The figures 16 and 80%/55 match the source today. The shared housing addition is verified.
+- "That sets a share for the building, not a minimum age for each resident, so a parent under 55 is not ruled out by the definition alone; ask the community whether it can take a younger resident and still meet that share." (unchanged wording, now covers both types) : the same two Sec. 10 definitions both set the share among the residents of the establishment, and Sec. 75(b) is the only per-person age rule. Same scope for assisted living and for shared housing.
+- Open from the earlier packet and outside this check: the recommended supportive living clause (Sec. 10(12) excludes supportive living facilities) was not applied in 514fc21. It is an Improve item, not a defect.
+
+Corrections verified
+
+Reader: agent in cse_014eaiScb9jN1NTRKnTTZEb8

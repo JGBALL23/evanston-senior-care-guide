@@ -168,3 +168,16 @@ Reopened: three scope defects in the new 3-422 paragraph: the "No resident ... h
 Reader: agent in cse_014eaiScb9jN1NTRKnTTZEb8
 
 Corrections applied: claude/after-discharge-hearing-20261225 3faab2b, 2026-12-25, cse_014eaiScb9jN1NTRKnTTZEb8 (defects 1 and 2: the two sentences removed rather than given their hearing context, since the page is about bed-hold charges; defect 3: the 10-day sentence rewritten as the reader proposed, with 1-109 as a source).
+
+## Reader check 2026-12-25 (commit 3faab2b)
+
+Commit 3faab2b on claude/after-discharge-hearing-20261225, fresh clone /tmp/reader2-illinois-nursing-home-bed-hold-hospitalization; nothing in the repository changed. quotecheck on the branch page: 49 quotations, 49 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 4 short terms, 0 not found; 10 cited pages, 0 unreadable. 210 ILCS 45/3-422 and 1-109 were also fetched directly (HTTP 200) and read in full. build-guides.py and _dist index.html carry the same text. Links (d): the only new link, https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K1-109.html, returns 200 and is Sec. 1-109; every internal link and home-page anchor on the page exists on origin/main.
+
+- "It adds: "The Department shall hold the hearing within 30 days of receipt of the request."" Source: 210 ILCS 45/3-422, sentence 2, word for word, directly after the 10-day request sentence. Same scope (the hearing requested after a transfer or discharge under 3-422). Quotation FOUND.
+- "In the Act, "Department" means the Department of Public Health (Section 1-109)." Source: 210 ILCS 45/1-109: "Sec. 1-109. "Department" means the Department of Public Health." Same scope (Nursing Home Care Act, Illinois). The source entry "Nursing Home Care Act, 210 ILCS 45/1-109 — "Department" defined" matches the page.
+- "Section 3-422 does not say whether, for a parent the facility will not take back from the hospital, the 10 days count from the hospital trip or from the refusal." Source: 3-422: "Within 10 days following transfer or discharge, the facility or any resident transferred or discharged may send a written request to the Department ..."; nowhere does the section say when the 10 days start for a resident refused readmission from a hospital. The "could not find" sentence holds against the full section as it reads today. Same scope.
+- "So send the written request to the Illinois Department of Public Health as soon as the facility refuses, and ask the ombudsman to help with it." Source: 3-422 (the step is "a written request to the Department", i.e. Public Health per 1-109); IDoA ombudsman page, "Who the Long-Term Care Ombudsman Program Serves": "Long-Term Care Ombudsmen make every reasonable effort to assist, empower, represent and intervene on behalf of the resident." Same scope (Illinois resident refused return; written request to IDPH named; acting at once is safe under either reading of the start date). Advice (e) now names the step the section requires and to whom.
+- Removed sentences ("No resident transferred or discharged may be held liable ..." and "The Department shall assist the resident in returning ...") no longer appear on the page or in build-guides.py, so the two context defects are closed by removal; the old "The 10 days run from the move" sentence is gone.
+Corrections verified
+
+Reader: agent in cse_014eaiScb9jN1NTRKnTTZEb8
