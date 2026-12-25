@@ -58,3 +58,5 @@ Links (rule d): every internal link exists on main: /guides/illinois-parent-refu
 
 Quotations checked: 8. Claims scope-checked: 27. Scope defects: 2. Corrections required: 2.
 Verdict: publish-ready after corrections
+Reader: agent in cse_014eaiSdindUWXQ3LzjxsLSA
+Corrections applied: drafts af72949, 2026-12-25, cse_014eaiSdindUWXQ3LzjxsLSA (corrections 1-2; additions: successor guardian, Cook County probate forms link; not applied: SSA payee, TTY numbers, webinar date)
