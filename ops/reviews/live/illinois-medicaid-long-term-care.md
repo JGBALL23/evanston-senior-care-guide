@@ -229,3 +229,7 @@ Independent reader (did not write the text). Read commit 1dbdc29 on claude/medic
 - Quotations checked: 3 in the changed paragraph (all FOUND; 25 on the page by the checker, 4 NOT FOUND in unchanged ABE sentences from the outage). Claims scope-checked: 7. Scope defects: 0. Corrections required: 1.
 Reader: independent agent, reader check of 1dbdc29
 Reopened: "The amount is not the actual rent" contradicts 113.248(b) "the actual cost of rent, not to exceed $97.00", quoted in the next sentence; change to "The amount can be less than the actual rent:"
+
+Reader: agent in cse_014eaiScb9jN1NTRKnTTZEb8
+
+Corrections applied: claude/medicaid-temporary-stay-home-20261225 fc34381, 2026-12-25, cse_014eaiScb9jN1NTRKnTTZEb8 ("can be less than the actual rent"; addition 1, the equal-share rule of 113.248(b)).
