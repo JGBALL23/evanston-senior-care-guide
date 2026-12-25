@@ -2914,6 +2914,39 @@ check("the two notification tails are mutually exclusive",
   }
 }
 
+/* 25 Dec 2026 (ACQ-1767): a certificate bundle written while reading ILGA
+   reached the root of the repository twice (PR 462 on 22 Dec, PR 522 on
+   25 Dec). Every tracked entry at the root must be one of the known ones;
+   a new root file is added to this list on purpose, in the same commit. */
+{
+  const KNOWN_ROOT = new Set([
+  ".gitattributes", ".gitignore", ".inqtest.py", ".prodtrace.py", "ACQUISITION-EXECUTION.md", "ACQUISITION-PLAN.md",
+  "ENV-SETUP.md", "INQUIRY-E2E-TEST-PLAN.md", "LAUNCH-CHECKLIST.md", "PLAN-VISIT-READINESS.md", "ROUTINE.md", "SIMPLE-FIRST.md",
+  "TOP-PRIORITIES.md", "VISIT-ATTRIBUTION.md", "WHAT-I-CAN-PROVE.md", "_dist", "_headers", "app.js",
+  "assessment.js", "assisted-living-evanston", "browser-test.mjs", "build-guides.py", "build-visual-proposal.py", "calc.js",
+  "certs", "check-citations.sh", "check-guides.js", "check-mobile-nav.py", "claim-audit.mjs", "data",
+  "diagrams.py", "favicon-180.png", "favicon-32.png", "favicon-512.png", "favicon.ico", "fixtures",
+  "guides.js", "index.html", "nav.js", "netlify.toml", "netlify", "og-card.png",
+  "outputs-five-guides.md", "pay-plan-data.js", "pay-plan-figures.js", "pay-plan.js", "paying-nav.js", "probe-costs.mjs",
+  "probe-routing.mjs", "research", "robots.txt", "share-cards", "shoot-plan.mjs", "shot-desktop.png",
+  "shot-mobile-375.png", "shot-mobile-390.png", "shot-mobile-430.png", "shot-mobile.png", "shots.mjs", "sitemap.xml",
+  "staged", "styles.css", "t", "test.js", "tools", "v-cost-desktop.png",
+  "v-cost-mobile.png", "v-hero-desktop.png", "v-hero-mobile.png", "v-levels-desktop.png", "v-plan-desktop.png", "v-plan-mobile.png",
+  "v-plan-saved-mobile.png", "v-quiz-desktop.png", "v-result-mobile.png", "v-westminster-mobile.png"
+  ]);
+  let tracked = null;
+  try {
+    tracked = require("child_process").execFileSync("git", ["ls-files", "-z"], { encoding: "utf8" })
+      .split("\0").filter(Boolean).map((p) => p.split("/")[0]);
+  } catch (e) { tracked = null; }
+  const roots = tracked ? Array.from(new Set(tracked))
+    : require("fs").readdirSync(".").filter((n) => n !== ".git" && n !== "node_modules");
+  const unknown = roots.filter((n) => !KNOWN_ROOT.has(n));
+  check("repository: every tracked root entry is a known one", unknown.length === 0, unknown.join(" "));
+  check("repository: no certificate or key file at the root", !roots.some((n) => /\.(pem|key|p12|pfx|crt)$/i.test(n)),
+    roots.filter((n) => /\.(pem|key|p12|pfx|crt)$/i.test(n)).join(" "));
+}
+
 const total = checks.length;
 const passed = checks.filter(Boolean).length;
 console.log("\n" + passed + "/" + total + " passed");
