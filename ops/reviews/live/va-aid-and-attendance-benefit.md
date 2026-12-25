@@ -87,3 +87,15 @@ Independent reader (check of 3d1e1a4, Improve: free help and fees); branch claud
 
 Quotations checked: 2 (changed). Claims scope-checked: 5. Scope defects: 0. Corrections required: 1.
 Reopened: "its Veteran Service Officers page lists the offices" is not what the cited page does; it links to the VSO Locator County List and a VSO Support Request form. Replace with the corrected sentence above.
+
+## Reader check 2026-12-25 (second, of 4d9fe7f)
+
+Independent reader; branch claude/va-free-help-20261225 at 4d9fe7f, cloned to /tmp/reader-va-aid-and-attendance-benefit-v2. `quotecheck.py --slug va-aid-and-attendance-benefit`: 12 quotations, 12 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 9 cited pages, 0 unreadable. Changed: build-guides.py and _dist page, one paragraph under "How to apply" (the last clause split into two sentences); built page matches build source. IDVA Veteran Service Officers page, its VSO Locator County List and its VSO Support Request page fetched 25 Dec 2026 (all 200).
+
+- "That includes applying for federal and state benefits." / IDVA Veteran Service Officers, "Find a Veteran Service Officer": "This includes not only applying for federal and state benefits but also providing resources related to the following: Compensation and Pension ..." Same scope (IDVA VSOs, Illinois; "That" refers to the quoted free assistance to veterans, dependents and survivors in the sentence before).
+- "Its Veteran Service Officers page links to a county list of its offices and to a VSO Support Request form for asking a VSO to contact you." / IDVA Veteran Service Officers, "Find a Veteran Service Officer": "To contact a VSO click here for VSO Lookup . Use our VSO Support Request to be contacted by a VSO." The "VSO Lookup" link goes to https://veterans.illinois.gov/serviceoffices/vso-locator-countylist.html ("VSO Locator County List ... The following are the Veteran Service Office locations in Illinois. Not all services are offered at each location."); the "VSO Support Request" link goes to https://veterans.illinois.gov/serviceoffices/vso-support-request, a request form whose office choices include "Cook/Evanston". Same scope (Illinois, IDVA VSOs, any veteran, dependent or survivor); the earlier defect ("lists the offices") is gone, and the recommended addition (VSO Support Request) is in. No link was added by this commit, so (d) is unchanged from the previous check.
+- Advice (e): right for the family of an Illinois veteran or surviving spouse; a family that cannot travel now knows it can ask to be called. Nothing further left out.
+
+Quotations checked: 12. Claims scope-checked: 2. Scope defects: 0. Corrections required: 0.
+Corrections verified
+Reader: agent in cse_014eaiSdindUWXQ3LzjxsLSA
