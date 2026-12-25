@@ -1883,6 +1883,8 @@ SRC = {
     # Department on Aging's CCRS page, 13 December 2026.
     "iac_295_6000": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.6000 \u2014 Resident Rights (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950F60000R.html'),
+    "iac_295_2040": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2040 — Disaster preparedness (assisted living and shared housing)',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20400R.html'),
     "iac_295_3040": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.3040 \u2014 Health Care Worker Background Check (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950C30400R.html'),
     "idoa_ccrs": ('Illinois Department on Aging \u2014 Comprehensive Care in Residential Settings',
@@ -21541,7 +21543,7 @@ GUIDES = [
         "sources": srcs("ilcs_al_10_repo", "iac_295_4020_mand", "iac_295_8000_food",
                         "iac_295_9005_units", "iac_295_9010_al_bath",
                         "iac_295_9020_sh_bath", "iac_295_2030", "ilcs_al_70_cur",
-                        "iac_295_200", "ilcs_al_75_cur"),
+                        "iac_295_200", "ilcs_al_75_cur", "iac_295_2040"),
         "body": [
             ("The six services every licensed assisted living must provide", [
                 "<p>Licensed assisted living and shared housing establishments "
@@ -21628,6 +21630,28 @@ GUIDES = [
                 "housing establishments shall provide at least one tub and/or "
                 "shower for every six residents and one operational toilet and "
                 "one sink for every four residents.&rdquo;</p>",
+            ]),
+            # 25 Dec 2026 (ESCG worker, play ILLINOIS-RULE-QUESTIONS, build order
+            # row 38): 77 Ill. Adm. Code 295.2040, read on ftp.ilga.gov that day.
+            ("Power cuts, cold snaps and heat waves: the plan it must have", [
+                "<p>Every licensed assisted living and shared housing establishment "
+                "must have &ldquo;a written plan for protection of all persons in the "
+                "event of disasters&rdquo;, and the rule counts &ldquo;a lack of essential "
+                "resources such as electrical power&rdquo; as a disaster. The plan must "
+                "&ldquo;address power outages&rdquo;, and it must provide for moving "
+                "residents out for a while &ldquo;any time the temperature in "
+                "residents' bedrooms falls below&rdquo; 55&deg;F for 12 hours or more "
+                "because of a mechanical problem or a loss of power in the building. For "
+                "heat, it must provide for residents&rsquo; health, safety and comfort "
+                "when the heat index inside their living, dining, activity or sleeping "
+                "areas passes 80&deg;F.</p>",
+                "<p>The rule also asks for at least six drills a year, at least two of "
+                "them at night, and says each new resident is shown the emergency and "
+                "evacuation plans &ldquo;within 10 days after the resident's "
+                "arrival&rdquo;, with the orientation signed by the resident or their "
+                "representative. On a tour, ask to see the plan&rsquo;s section on a "
+                "power cut and on cold bedrooms, and ask when the last night drill "
+                "was.</p>",
             ]),
             ("What can cost extra, and where the contract must say so", [
                 "<p>Section 70 of the Act says: &ldquo;An establishment must "
