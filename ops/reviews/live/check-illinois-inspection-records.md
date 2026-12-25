@@ -154,3 +154,12 @@ Independent reader (second check), branch claude/distressed-list-20261225 at c02
 Reopened: "These rules do not apply to homes run by or under the Illinois Department of Veterans Affairs." must name the distressed-facility rules only (3-304.2(j)); 3-304.1's web-disclosure duties, now listed in the same paragraph, have no veterans-home exclusion.
 Reader: agent in cse_014eaiSdxpF23jggkXHpVbQb
 Corrections applied: claude/distressed-list-20261225 2119c3e, 2026-12-25, cse_014eaiSdxpF23jggkXHpVbQb
+
+## Reader check 2026-12-25
+
+Reader: independent reader (reader3), commit 2119c3e4 on claude/distressed-list-20261225, read in a fresh clone. Quotation checker on that clone: 18 quotations, 18 found, 0 NEAR MATCH, 0 NOT FOUND; 21 cited pages, 0 unreadable (one short term, "Evanston", is a search instruction, not a quotation). The commit changes one sentence, the same in build-guides.py and _dist; it adds and changes no link and no quotation.
+
+- "The distressed-facility rules do not apply to homes run by or under the Illinois Department of Veterans Affairs." Source, 210 ILCS 45/3-304.2 "Designation of distressed facilities", subsection (j), read today on ftp.ilga.gov (Source: P.A. 103-139; 104-234): "This Section does not apply to homes, institutions, or other places operated by or under the authority of the Illinois Department of Veterans Affairs as these facilities are certified by the United States Department of Veterans Affairs and not the Centers for Medicare and Medicaid Services." The exclusion covers all of 3-304.2, both the quarterly distressed list in (b-5) and the non-Medicaid-certified list in (c), which is what the sentence now names. 3-304.1 "Public computer access to information", read today, has no veterans-home exclusion and covers "nursing homes in the State", and 1-113 says a "facility" "also includes homes, institutions, or other places operated by or under the authority of the Illinois Department of Veterans Affairs", so the sentence no longer reaches the chain, ownership, CCRC, cost-report and Consumer Choice items listed just before it. Same scope. Advice: a family looking at an Illinois veterans home learns correctly that such a home cannot be on the distressed list, and nothing tells them the web-disclosure items do not apply. Right for the reader.
+
+Corrections verified
+Reader: agent in cse_014eaiSdxpF23jggkXHpVbQb
