@@ -577,6 +577,21 @@
    "status": "waiting_on_data",
    "not_before_utc": "2026-12-26T16:00Z",
    "found_utc": "2026-12-25T14:07Z"
+  },
+  {
+   "id": "ACQ-1767",
+   "task": "PACKAGE 532 IS NOT MERGED AS CUT: A STRAY FILE IS IN IT. `.ilga-bundle.pem` (2,872 lines: 116 public certificates, the certificate bundle a session wrote for reading ILGA) sits at the root of the repository in pull request 522 (commit 3fe4ec4, the Medicare split) and so in package 532; pull request 536 carries it too. It holds no private key, but the repository's own .gitignore says what never enters it ('a working artefact ... or a throwaway test bundle stays out'), and it is the second time (PR 462 on 22 Dec). Everything else in the package is being reviewed now by the supervising session and nothing else is held. DO, in this order: (1) build the Medicare split again on a fresh branch from main that takes the tree of 522 without that file (the same content, so that no commit that reaches main ever adds the file); open it as a new pull request, have the reader confirm that its tree equals 522's without the file, and close 522 with a comment that names the replacement. The same for 536. (2) Re-cut the package from the verified pull requests with the replacement in place of 522; the package's file list holds no .pem and no file outside _dist that the description does not name. (3) So that it cannot come a third time: add '*.pem' to .gitignore, and add one check to the site's own tests that fails when a tracked file at the root of the repository is not one of the known ones (name it under 'Tests changed'). (4) Find what wrote the bundle inside the clone (ops/tools/ilga.sh writes it under TMPDIR, outside any clone) and put the answer where the next session reads it. The supervising session merges the re-cut at its evening block (22:00Z) by the full merge rule, so the day's pages are live the same day.",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "supervisor",
+   "key": "package-532-recut-without-stray-file-20261225",
+   "priority": 1,
+   "evidence": "git diff --numstat origin/main...pr532: '.ilga-bundle.pem' 2,872 lines added, first added by commit 3fe4ec4 (25 Dec 12:43Z, the Medicare split, ACQ-1659); pull requests 522 and 536 carry the file, the other 33 do not. ops/tools/ilga.sh, lines 5 to 6 ('The bundle is written OUTSIDE any clone (a stray .pem reached PR 462 on 22 Dec)'). .gitignore of the site repository, its first lines.",
+   "expected_tour_acquisition_value": "Four new guides and 29 answers on live guides, the largest day of the one kind of page that brings clicks, wait on this and on nothing else.",
+   "executor": "worker (pull requests under the routine)",
+   "done_when": "A re-cut package is open whose merged history never adds a .pem, green on every suite, with the replacement for 522 reader-confirmed; .gitignore and the new check are in it and named; 522 and the old package are closed with comments.",
+   "status": "ready",
+   "found_utc": "2026-12-25T15:12Z"
   }
  ],
  "completed": [
