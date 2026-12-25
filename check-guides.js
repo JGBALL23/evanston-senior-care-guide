@@ -821,8 +821,11 @@ check("Benefit Access guide: the sources footnote dates the license plate fee fi
   /Every figure on this page was read from the source listed above on 25 November 2026, except the license plate fee figures \(\$10 and \$24\), read on 18 December 2026, and the Skokie, Niles and Maine Township office details, read on 24 December 2026\./.test(flat(page["illinois-benefit-access-program"])));
 check("home care guide: the sources footnote dates the wage rules to 16 December 2026",
   /Every figure on this page was read from the source listed above on 27 November 2026, except the federal and Illinois wage rules in the section on round-the-clock care at home, read from the Department of Labor pages on 16 December 2026\./.test(flat(page["home-care-or-assisted-living-illinois"])));
-check("fast-appeal guide: the sources footnote dates the City of Chicago SHIP help line to 17 December 2026",
-  /Every figure on this page was read from the source listed above on 29 November 2026, except the City of Chicago&rsquo;s SHIP help line, read from the City of Chicago page on 17 December 2026\./.test(flat(page["medicare-fast-appeal-hospital-rehab-discharge"])));
+// 24 Dec 2026 (ESCG worker ACQ-1649, row 5 of the build order): the footnote also
+// dates the Illinois five-day and two-day notices of 210 ILCS 45/3-401.1(a-5)(3),
+// added as a new section, read on 24 December 2026. The SHIP date is pinned as before.
+check("fast-appeal guide: the sources footnote dates the City of Chicago SHIP help line to 17 December 2026 and the Illinois five-day and two-day notices to 24 December 2026",
+  /Every figure on this page was read from the source listed above on 29 November 2026, except the City of Chicago&rsquo;s SHIP help line, read from the City of Chicago page on 17 December 2026, and the Illinois five-day and two-day notices, read from 210 ILCS 45\/3-401\.1 on 24 December 2026\./.test(flat(page["medicare-fast-appeal-hospital-rehab-discharge"])));
 check("medical-equipment guide: the sources footnote dates the home oxygen figures to 15 December 2026",
   /Every figure on this page was read from the source listed above on 17 November 2026, except the home oxygen figures, read from Medicare\.gov&rsquo;s oxygen page on 15 December 2026\./.test(flat(page["medicare-durable-medical-equipment-coverage"])));
 check("meals guide: the sources footnote dates the City of Evanston group-dining details to 15 December 2026",
