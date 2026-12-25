@@ -101,8 +101,10 @@ SLP = """<figure class="dia" aria-labelledby="diaSlpH">
 </figure>"""
 
 DIAGRAMS = {
-    ("does-medicare-pay-for-senior-care",
-     "What a covered skilled nursing stay costs in 2026"): MEDICARE,
+    # 25 Dec 2026 (ESCG worker ACQ-1659): moved with its section to the new
+    # skilled-stay page, whose heading now names both years.
+    ("does-medicare-pay-for-nursing-home-care",
+     "What a covered skilled nursing stay costs in 2026 and 2027"): MEDICARE,
     ("levels-of-senior-care-explained", None): LEVELS,
     ("illinois-supportive-living-program",
      "How the money actually works"): SLP,
