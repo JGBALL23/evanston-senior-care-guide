@@ -627,19 +627,19 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1686",
-   "task": "Review nursing-home-discharge-next-place-illinois under the review rules (new page, commit 66ccecf on branch claude/nursing-home-discharge-next-place-20261225).",
+   "id": "ACQ-1687",
+   "task": "Verify the corrections to nursing-home-discharge-next-place-illinois (commit 66474c2 on branch claude/nursing-home-discharge-next-place-20261225).",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:nursing-home-discharge-next-place-illinois",
+   "key": "verify:nursing-home-discharge-next-place-illinois:66474c2",
    "priority": 1,
-   "evidence": "Build commit 66ccecf (ACQ-1660 merged order item 3, items 8 and 9, rows 7 and 9).",
+   "evidence": "Correction commit 66474c2 per ops/reviews/nursing-home-discharge-next-place-illinois.md.",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (independent reader agent)",
-   "done_when": "packet at ops/reviews/nursing-home-discharge-next-place-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-25T01:44Z"
+   "found_utc": "2026-12-25T01:49Z"
   }
  ],
  "completed": [
@@ -44003,6 +44003,34 @@
    },
    "done_utc": "2026-12-25T01:47Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1686",
+   "task": "Review nursing-home-discharge-next-place-illinois under the review rules (new page, commit 66ccecf on branch claude/nursing-home-discharge-next-place-20261225).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:nursing-home-discharge-next-place-illinois",
+   "priority": 1,
+   "evidence": "Build commit 66ccecf (ACQ-1660 merged order item 3, items 8 and 9, rows 7 and 9).",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "packet at ops/reviews/nursing-home-discharge-next-place-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-25T01:44Z",
+   "result": "Reader agent reviewed nursing-home-discharge-next-place-illinois at 66ccecf (rows 7 and 9): quotations 12/12, 4 sources plus 1-109, 1-113, 3-401, 3-402, 3-413 to 3-416 read. Publish-ready after corrections: 5 scope defects (3-401 to 3-415 include the Department's own moves under 3-415; answer, description and card narrowed to the facility; 'In such cases' dropped from 2-111) and one advice correction (look-up link). All six applied in 66474c2; check queued.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "sources": [
+    "ops/reviews/nursing-home-discharge-next-place-illinois.md"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/nursing-home-discharge-next-place-illinois.md"
+   },
+   "done_utc": "2026-12-25T01:49Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -44013,7 +44041,7 @@
   "picked": "ACQ-1661 done; ACQ-1663 to ACQ-1680 reader tasks done (4 reopened and corrected); ACQ-1651 dropped (taken over); ACQ-1662 waiting_on_data (25 Dec row); ACQ-1667 blocked (one-page and all-numbers rules collide); ACQ-1649, ACQ-1659, ACQ-1660 progress recorded, still ready",
   "why": "Worked: 9 reader-verified review PRs (#498-#506) answering Illinois rule questions, incl. new Medicaid payer page #503; #496 needs no re-cut; 24 Dec scoreboard row; stopped: context-full; resume: next session continues the build order"
  },
- "last_verified_action": "ACQ-1685 done 2026-12-25T01:47Z: Reader agent checked 0c60254 on assisted-living-hospital-stay-charges-illinois: 'per State fiscal year' in description and card, the notice-rule wording and th…",
+ "last_verified_action": "ACQ-1686 done 2026-12-25T01:49Z: Reader agent reviewed nursing-home-discharge-next-place-illinois at 66ccecf (rows 7 and 9): quotations 12/12, 4 sources plus 1-109, 1-113, 3-401, 3-402, 3-413 …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -45101,24 +45129,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSakfuHKZFisxb8Zw6S",
-   "utc": "2026-12-25T01:47Z",
+   "utc": "2026-12-25T01:49Z",
    "since_utc": "2026-12-25T01:18Z",
    "stock_ready_start": 41,
-   "productive_min": 25,
+   "productive_min": 28,
    "deliverables": [
     "verification:ops/reviews/live/private-caregiver-in-assisted-living-illinois.md",
     "pr:507",
     "review_packet:ops/reviews/assisted-living-hospital-stay-charges-illinois.md",
     "verification:ops/reviews/assisted-living-hospital-stay-charges-illinois.md",
-    "pr:508"
+    "pr:508",
+    "review_packet:ops/reviews/nursing-home-discharge-next-place-illinois.md"
    ],
    "time_s": {
-    "tasks": 1772
+    "tasks": 1894
    },
-   "mark_utc": "2026-12-25T01:47:32Z",
+   "mark_utc": "2026-12-25T01:49:34Z",
    "current": {
-    "what": "ACQ-1686",
-    "since_utc": "2026-12-25T01:47Z"
+    "what": "ACQ-1687",
+    "since_utc": "2026-12-25T01:49Z"
    }
   },
   "monitor": {
