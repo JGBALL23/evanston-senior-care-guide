@@ -61,6 +61,14 @@ housing_nums = set(PHONE.findall(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", _ho
 outside_text = guide_text.replace(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", _housing.group(1))), " ") if _housing else guide_text
 only_housing = {n for n in housing_nums if n not in set(PHONE.findall(outside_text))}
 guide_nums_for_sheet = guide_nums - only_housing
+# 25 Dec 2026 (ESCG worker ACQ-1667, decision (a) of the supervising session that day): numbers the
+# guide page explains and the one-page sheet does not print, each with its reason. Every other
+# number keeps the rule "every number on the guide page is on the sheet".
+GUIDE_EXPLAINS_SHEET_OMITS = {
+    "847-864-3721": "25 Dec 2026: the State's list gives it for Evanston and Niles Townships; the center says that listing is not accurate",
+    "847-784-6000": "25 Dec 2026: the State's list gives it for Maine, New Trier and Northfield Townships, not for Evanston",
+}
+guide_nums_for_sheet = {n for n in guide_nums_for_sheet if n not in GUIDE_EXPLAINS_SHEET_OMITS}
 
 
 # 20 Dec 2026 (ACQ-1452, decision on #427 by the supervising session): numbers are compared by
