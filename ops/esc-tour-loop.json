@@ -627,21 +627,6 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1707",
-   "task": "Verify the sentences commit 1a454be on claude/unpaid-bill-steps-20261225 (PR #499) added to illinois-nursing-home-resident-rights",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify-live:illinois-nursing-home-resident-rights:1a454be",
-   "priority": 1,
-   "evidence": "PR #499, commit 1a454be (build order row 27, ACQ-1649)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-25T03:31Z"
-  },
-  {
    "id": "ACQ-1708",
    "task": "Verify the sentences commits 99877fb and 285fdb7 on claude/floating-license-20261225 (PR #517) changed in independent-living-evanston",
    "workstream": "build",
@@ -44586,6 +44571,27 @@
    },
    "lesson": "Before building a build-order row, grep every open PR branch's build-guides.py for the source's section number, not only the guide's phrasing.",
    "done_utc": "2026-12-25T03:34Z"
+  },
+  {
+   "id": "ACQ-1707",
+   "task": "Verify the sentences commit 1a454be on claude/unpaid-bill-steps-20261225 (PR #499) added to illinois-nursing-home-resident-rights",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-resident-rights:1a454be",
+   "priority": 1,
+   "evidence": "PR #499, commit 1a454be (build order row 27, ACQ-1649)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T03:31Z",
+   "result": "Independent reader agent checked 1a454be on PR #499 (identified-offender notice, 210 ILCS 45/2-216, on illinois-nursing-home-resident-rights): 19 of 19 quotations FOUND, the 3 new ones exact against the statute read on ftp.ilga.gov, scope same (Nursing Home Care Act facilities, prospective resident or guardian), links and review date hold. Corrections required: 0. Last line: Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-nursing-home-resident-rights.md; PR #499"
+   },
+   "done_utc": "2026-12-25T03:35Z"
   }
  ],
  "blocked": [],
@@ -44596,7 +44602,7 @@
   "picked": "ACQ-1693 done, ACQ-1694 done, ACQ-1695 done (reopened, corrected), ACQ-1696 done, ACQ-1697 done, ACQ-1698 done (reopened, corrected), ACQ-1699 done, ACQ-1700 done (reopened, corrected), ACQ-1701 done, ACQ-1702 done, ACQ-1703 done; ACQ-1649 ready (progress recorded); ACQ-1659, ACQ-1660, ACQ-1630 not started",
   "why": "Worked: 9 rows of the Illinois rule-questions build order answered as live-page additions in 4 reader-verified review PRs (#512 to #515); stopped: context-full; resume: next session continues with row 10 after #496 merges, then row 21"
  },
- "last_verified_action": "ACQ-1706 done 2026-12-25T03:34Z: Independent reader agent checked 0f6ef8d (PR #518): quotation exact and in scope, but Reopened (review date left at 7 Dec) and found the same right already quo…",
+ "last_verified_action": "ACQ-1707 done 2026-12-25T03:35Z: Independent reader agent checked 1a454be on PR #499 (identified-offender notice, 210 ILCS 45/2-216, on illinois-nursing-home-resident-rights): 19 of 19 quotati…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -45684,18 +45690,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdxpF23jggkXHpVbQb",
-   "utc": "2026-12-25T03:34Z",
+   "utc": "2026-12-25T03:35Z",
    "since_utc": "2026-12-25T03:16Z",
    "stock_ready_start": 41,
    "time_s": {
-    "tasks": 1086
+    "tasks": 1170
    },
-   "mark_utc": "2026-12-25T03:34:06Z",
+   "mark_utc": "2026-12-25T03:35:30Z",
    "productive_min": 4,
    "deliverables": [
     "verification:ops/reviews/live/check-illinois-inspection-records.md; PR #516",
     "verification:ops/reviews/live/independent-living-evanston.md; PR #517",
-    "verification:ops/reviews/live/illinois-memory-care-assisted-living.md; PR #518"
+    "verification:ops/reviews/live/illinois-memory-care-assisted-living.md; PR #518",
+    "verification:ops/reviews/live/illinois-nursing-home-resident-rights.md; PR #499"
    ],
    "current": {
     "what": "ACQ-1708",
