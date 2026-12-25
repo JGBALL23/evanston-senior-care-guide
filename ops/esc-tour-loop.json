@@ -627,19 +627,19 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1695",
-   "task": "Verify the addition to parent-nursing-home-assisted-living-closing-illinois (commit 5ce56c6 on branch claude/assisted-living-sale-20261225): the new section on a nursing home sold or converted (210 ILCS 45/3-112, 45/2-104.1, 9/145) and the footnote.",
+   "id": "ACQ-1696",
+   "task": "Verify the addition to parent-nursing-home-assisted-living-closing-illinois (commit 92e16c8 on branch claude/assisted-living-sale-20261225): the corrected 2-104.1 sentence.",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify-live:parent-nursing-home-assisted-living-closing-illinois:5ce56c6",
+   "key": "verify-live:parent-nursing-home-assisted-living-closing-illinois:92e16c8",
    "priority": 1,
-   "evidence": "Commit 5ce56c6 on claude/assisted-living-sale-20261225 (rows 12 and 13 of ops/research/build-order-2026-12-24.md, task ACQ-1649).",
+   "evidence": "Commit 92e16c8 on claude/assisted-living-sale-20261225 (rows 12 and 13 of ops/research/build-order-2026-12-24.md, task ACQ-1649).",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (independent reader agent)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-25T02:40Z"
+   "found_utc": "2026-12-25T02:43Z"
   }
  ],
  "completed": [
@@ -44255,6 +44255,34 @@
    },
    "done_utc": "2026-12-25T02:38Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-1695",
+   "task": "Verify the addition to parent-nursing-home-assisted-living-closing-illinois (commit 5ce56c6 on branch claude/assisted-living-sale-20261225): the new section on a nursing home sold or converted (210 ILCS 45/3-112, 45/2-104.1, 9/145) and the footnote.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:parent-nursing-home-assisted-living-closing-illinois:5ce56c6",
+   "priority": 1,
+   "evidence": "Commit 5ce56c6 on claude/assisted-living-sale-20261225 (rows 12 and 13 of ops/research/build-order-2026-12-24.md, task ACQ-1649).",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T02:40Z",
+   "result": "Reader agent checked 5ce56c6 (nursing home sold or converted: 210 ILCS 45/3-112, 45/2-104.1, 9/145): 7 new quotations found (33/33 on the page), 10 claims scope-checked, 1 scope defect. Reopened: the 2-104.1 sentence dropped the private-to-private limit. Corrected in 92e16c8, check queued.",
+   "verdicts": [
+    "reopened"
+   ],
+   "sources": [
+    "ops/reviews/live/parent-nursing-home-assisted-living-closing-illinois.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/parent-nursing-home-assisted-living-closing-illinois.md"
+   },
+   "done_utc": "2026-12-25T02:43Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -44265,7 +44293,7 @@
   "picked": "ACQ-1681 done(reopened), ACQ-1682 done, ACQ-1683 done, ACQ-1684 done(reopened), ACQ-1685 done, ACQ-1686 done, ACQ-1687 done(reopened), ACQ-1688 done, ACQ-1689 done, ACQ-1690 done, ACQ-1691 done(reopened), ACQ-1692 done; ACQ-1649, ACQ-1660, ACQ-1630 progress (ready); ACQ-1659 untouched (ready)",
   "why": "Worked: 5 new reader-verified review PRs (#507-#511): Q6 sitter-or-move, hospital-stay charges (first Part 146 source), nursing home discharge help, Medicaid denial appeal, hospice Medicaid add-on; stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-1694 done 2026-12-25T02:38Z: Reader agent reviewed c244d54 (new section on an assisted living being sold, 77 Ill. Adm. Code 295.1010) on parent-nursing-home-assisted-living-closing-illinoi…",
+ "last_verified_action": "ACQ-1695 done 2026-12-25T02:43Z: Reader agent checked 5ce56c6 (nursing home sold or converted: 210 ILCS 45/3-112, 45/2-104.1, 9/145): 7 new quotations found (33/33 on the page), 10 claims scop…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -45353,21 +45381,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdTxQk6unRMP18iPUc",
-   "utc": "2026-12-25T02:42Z",
+   "utc": "2026-12-25T02:43Z",
    "since_utc": "2026-12-25T02:15Z",
    "stock_ready_start": 41,
-   "productive_min": 10,
+   "productive_min": 14,
    "deliverables": [
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
+    "verification:ops/reviews/live/parent-nursing-home-assisted-living-closing-illinois.md",
     "verification:ops/reviews/live/parent-nursing-home-assisted-living-closing-illinois.md"
    ],
    "time_s": {
-    "tasks": 1388
+    "tasks": 1731
    },
-   "mark_utc": "2026-12-25T02:38:08Z",
+   "mark_utc": "2026-12-25T02:43:51Z",
    "current": {
-    "what": "ACQ-1695",
-    "since_utc": "2026-12-25T02:40Z"
+    "what": "ACQ-1696",
+    "since_utc": "2026-12-25T02:43Z"
    }
   },
   "monitor": {
