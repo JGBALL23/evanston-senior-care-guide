@@ -63,3 +63,17 @@ Reopened: 3-401(d) steps are presented for every unpaid nursing-home bill; the s
 Reader: agent in cse_014eaiScb9jN1NTRKnTTZEb8
 
 Corrections applied: claude/unpaid-bill-steps-20261225 18066f3, 2026-12-25, cse_014eaiScb9jN1NTRKnTTZEb8 (opening sentence carries the Public Aid Code limit and says the Act does not set out these steps for those residents; the repeated limit later in the paragraph removed; .ilga-bundle.pem removed).
+
+## Reader check 2026-12-25 (corrections in 18066f3)
+
+Independent reader, commit 18066f3 on claude/unpaid-bill-steps-20261225 (clone /tmp/reader-illinois-nursing-home-resident-rights; main fetched today). quotecheck: 16/16 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 4 cited pages, 0 unreadable. Read myself 25 Dec 2026: 210 ILCS 45/3-401 (ftp.ilga.gov, Source P.A. 104-191, eff. 1-1-26) and 3-407 (P.A. 81-223). The changed text adds no link; the page's internal links (/guides/illinois-care-facility-complaint/, /guides/illinois-nursing-home-bed-hold-hospitalization/, /guides/nursing-homes-evanston/, /guides/parent-limited-english-interpreter-illinois/, /sourcing/, /privacy.html) all exist on main. .ilga-bundle.pem is deleted in this commit and absent from the tree. _dist and build-guides.py carry the same text.
+
+- "For an unpaid bill at a nursing home, Section 3-401(d) of the Nursing Home Care Act sets out the steps below for a resident whose care is not paid under the Illinois Public Aid Code (Medicaid): the Act says the subsection "does not apply to those residents whose care is provided for under the Illinois Public Aid Code," and it does not set out these steps for them." Source (Sec. 3-401, item (d) paragraph): "This subsection does not apply to those residents whose care is provided for under the Illinois Public Aid Code." Quotation FOUND (only the closing period is replaced by a comma to fit the sentence; no word changed). Same scope: the payer limit now stands in the opening sentence, and the guide says plainly the Act does not set out these steps for Public Aid Code residents, which matches the source's silence. "(Medicaid)" is a fair gloss for nursing-home care under the Public Aid Code.
+- "One more limit is in the text itself: the unpaid-bill reason applies "except as prohibited by Titles XVIII and XIX of the federal Social Security Act" (the Medicare and Medicaid titles)." Source (Sec. 3-401 (d)): "(d) for either late payment or nonpayment for the resident's stay, except as prohibited by Titles XVIII and XIX of the federal Social Security Act." FOUND; same scope; Titles XVIII and XIX are Medicare and Medicaid. The repeated Public Aid Code limit is gone, with nothing lost.
+- Unchanged sentences of the paragraph re-read against the source as it reads today: 45 days / 30 days, registered or certified mail, right to pay in full up to the move date, "Such payment shall terminate the transfer or discharge proceedings.", 3-407 redemption: all FOUND, same scope now that the opening sentence carries the payer limit. Closing advice (Medicaid or pending application: ask the ombudsman before paying or signing) holds.
+- Not a bar: the recommended additions from the previous check (210 ILCS 45/3-401.1(a); 42 CFR 483.15(c)(1)(i)(E)) are not in this commit; they remain for a later Improve session.
+
+Quotations checked: 2 (changed). Claims scope-checked: 4. Scope defects: 0. Corrections required: 0.
+Corrections verified
+
+Reader: agent in cse_014eaiScb9jN1NTRKnTTZEb8
