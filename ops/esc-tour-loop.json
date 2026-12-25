@@ -560,6 +560,40 @@
    "status": "waiting_on_data",
    "not_before_utc": "2026-12-26T16:00Z",
    "found_utc": "2026-12-25T14:07Z"
+  },
+  {
+   "id": "ACQ-1771",
+   "task": "TOWN-PAGES: build the Northfield who-to-call page (Village of Northfield police Help List, key box, special-needs profile, Smart911, Fire-Rescue screenings; Northfield Township assistance and Dial-A-Ride; North Shore Senior Center, whose main campus is in Northfield; state lines) as a review pull request against main, on the pattern of the Winnetka page",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "town:northfield",
+   "evidence": "Ledger TOWN-PAGES next_step names Northfield village (northfieldil.org 200) as the next candidate; Make Search Console read of 23 Dec (23 Nov to 20 Dec): town pages beyond Evanston entered at positions 10 to 15 within days (morton-grove 13.1, skokie 11.5). Glencoe was screened first on 25 Dec: villageofglencoe.org 403, so not buildable.",
+   "expected_tour_acquisition_value": "a local first-call page for Northfield families (qualified local reach) and new verify-our-line lines for the Village of Northfield, which no page named before (the supply of checks, owner 24 Dec)",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "page built on claude/town-northfield-20261225 with the five checks and quotecheck all found, reviewed by an independent reader, pull request opened against main",
+   "score": 3.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-25T18:33Z"
+  },
+  {
+   "id": "ACQ-1772",
+   "task": "Review northfield-who-to-call under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:northfield-who-to-call",
+   "priority": 1,
+   "evidence": "build commit d36b06e on claude/town-northfield-20261225",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/northfield-who-to-call.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-25T18:33Z"
   }
  ],
  "completed": [
@@ -47216,9 +47250,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScNRWCLRvVGwz2obsK",
-   "utc": "2026-12-25T18:27Z",
+   "utc": "2026-12-25T18:35Z",
    "since_utc": "2026-12-25T18:27Z",
-   "stock_ready_start": 43
+   "stock_ready_start": 43,
+   "current": {
+    "what": "ACQ-1772",
+    "since_utc": "2026-12-25T18:33Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-25T07:59Z"
