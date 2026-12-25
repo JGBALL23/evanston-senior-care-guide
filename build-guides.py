@@ -739,6 +739,19 @@ SRC = {
     "medicare_dfc_checklist": ('Medicare.gov \u2014 Checklist to help you choose a dialysis facility (PDF)',
                                'https://www.medicare.gov/care-compare/en/assets/resources/dialysis-facility/DFC_checklist_11-26-19_508.pdf'),
     # Nursing home discharge hearing timeline, read 2026-12-25 (ESCG worker).
+    # Bill or denial looks wrong: free help, read 2026-12-25 (ESCG worker ACQ-1794).
+    "idoi_external_review": ('Illinois Department of Insurance \u2014 How to File an External Review',
+                             'https://idoi.illinois.gov/consumers/file-an-external-review.html'),
+    "mc_appeals": ('Medicare.gov \u2014 Filing an appeal',
+                   'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals'),
+    "mc_appeals_om": ('Medicare.gov \u2014 Appeals in Original Medicare',
+                      'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare'),
+    "mc_appeals_plans": ('Medicare.gov \u2014 Appeals in Medicare health plans',
+                         'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/medicare-health-plans'),
+    "mc_claims": ('Medicare.gov \u2014 Filing a claim',
+                  'https://www.medicare.gov/providers-services/claims-appeals-complaints/claims'),
+    "mc_msp_basics": ('Medicare.gov \u2014 Medicare Savings Programs (2026 limits)',
+                      'https://www.medicare.gov/basics/costs/help/medicare-savings-programs'),
     "idph_itd_form": ('Illinois Department of Public Health \u2014 Notice of Involuntary Transfer or Discharge and Opportunity for Hearing for Nursing Home Residents (form, PDF)',
                       'https://dph.illinois.gov/content/dam/soi/en/web/idph/forms/topics-services/health-care-regulation/nursing-homes/itd-form.pdf'),
 }
@@ -15090,6 +15103,139 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "parent-medical-bill-or-insurance-denial-free-help-illinois",
+        "reviewed": "2026-12-25",
+        "title": "A Bill or Insurance Denial for Your Parent Looks Wrong? Free Help in Illinois",
+        "h1": "My parent's medical bill or insurance denial looks wrong. Who helps for free in Illinois?",
+        "desc": ("Free help when a parent's bill or denial looks wrong: SHIP for Medicare, "
+                 "Medicare's appeal steps and deadlines, and the Illinois Department of "
+                 "Insurance for private health insurance."),
+        "intent": "medical bill wrong insurance denied claim appeal free help illinois parent medicare ship external review department of insurance complaint",
+        "bridge": ("Sorting out a bill is a different question from knowing whether the care "
+                   "behind it is still the right level of care for your parent."),
+        "answer": ("<strong>Who helps depends on what pays for your parent&rsquo;s care.</strong> "
+                   "If your parent has Medicare, the Illinois Senior Health Insurance Program "
+                   "(SHIP) is free: the Department on Aging says its counselors are trained to "
+                   "&ldquo;Organize and assist in filing Medicare and Medicare Supplement "
+                   "claims.&rdquo; Call 1-800-252-8966 (711 TRS). A Medicare decision is appealed "
+                   "through Medicare&rsquo;s own process, by the date on the notice. If the denial "
+                   "comes from a private health insurer regulated in Illinois, the Illinois "
+                   "Department of Insurance takes written complaints, and after the insurer&rsquo;s "
+                   "own appeal it may offer an independent external review, which it says costs "
+                   "the consumer nothing."),
+        "sources": srcs("idoa_ship_about", "mc_appeals", "mc_appeals_om", "mc_appeals_plans",
+                        "mc_claims", "mc_msp_basics", "idoi_complaints", "idoi_external_review"),
+        "body": [
+            ("First: what pays for the care on the bill?", [
+                "<p>Every route below starts from the same question: is the bill or denial "
+                "from Original Medicare, from a Medicare Advantage or other Medicare health "
+                "plan, from a Medicare drug plan, or from a private health insurer? The "
+                "notice, the plan card or the bill itself usually names it. The Illinois "
+                "Department of Insurance says not all health plans fall under its "
+                "jurisdiction, and lists among those that may be referred elsewhere coverage "
+                "&ldquo;through Medicare, Medicaid, Federal Employees Health Benefits Program, "
+                "Tricare or other military coverage&rdquo;, self-insured employer, union, church "
+                "or non-federal governmental plans, and group plans issued in another state. "
+                "So for most parents on Medicare, the appeal goes through Medicare, and the "
+                "free help is SHIP. This guide does not cover Medicaid appeals; a Medicaid "
+                "notice says how to ask for a review of its decision.</p>",
+            ]),
+            ("If your parent has Medicare: SHIP, free", [
+                "<p>The Illinois Department on Aging describes SHIP as &ldquo;a free statewide "
+                "health insurance counseling service for Medicare beneficiaries and their "
+                "caregivers.&rdquo; It says &ldquo;SHIP is not affiliated with any insurance "
+                "company.&rdquo; and that its counselors are trained to &ldquo;Organize and "
+                "assist in filing Medicare and Medicare Supplement claims.&rdquo; Its mission "
+                "statement says individual counseling sessions provide an effective way to "
+                "approach specific problems with claims. The number on the Department&rsquo;s "
+                "pages is <a href=\"tel:+18002528966\">1-800-252-8966</a> (711 TRS).</p>",
+                "<p>Medicare.gov names SHIP as the help for an appeal too: &ldquo;SHIPs are "
+                "state programs that get money from the federal government to give free local "
+                "health insurance counseling to people with Medicare.&rdquo; It adds that a "
+                "trusted family member or friend can be appointed as a representative. "
+                "Medicare also takes calls itself on 1-800-MEDICARE (1-800-633-4227; TTY "
+                "1-877-486-2048).</p>",
+            ]),
+            ("Why a Medicare bill may have arrived", [
+                "<p>Medicare.gov says that with Original Medicare &ldquo;the law requires your "
+                "doctor, provider, or supplier to file Medicare claims for covered services "
+                "and supplies you get.&rdquo; It lists reasons a bill can still come: the "
+                "provider does not accept assignment, opted out of Medicare and entered into a "
+                "private contract with your parent, gave services Medicare does not cover, or "
+                "did not collect the deductible and coinsurance owed at the time. If no claim "
+                "was filed, it says to ask the provider to file one, and that Medicare claims "
+                "must be filed no later than 12 months (or 1 full calendar year) after the "
+                "date of service unless an exception applies.</p>",
+                "<p><strong>If your parent is in the QMB program.</strong> Medicare.gov says of "
+                "the Qualified Medicare Beneficiary program: &ldquo;Medicare providers "
+                "aren&rsquo;t allowed to bill you for services and items Medicare covers, "
+                "including deductibles, coinsurance, and copayments.&rdquo; It says a bill may "
+                "still come for a small Medicaid copayment, if one applies, and that your "
+                "parent should show both the Medicare card and the Medicaid or QMB card each "
+                "time they get care. For who qualifies in Illinois, see "
+                "<a href=\"/guides/illinois-medicare-savings-program/\">the Illinois Medicare "
+                "Savings Programs guide</a>.</p>",
+            ]),
+            ("Appealing a Medicare decision: the deadline is on the notice", [
+                "<p><strong>Original Medicare.</strong> The first level is called a "
+                "Redetermination, and it starts from the Medicare Summary Notice (MSN): "
+                "&ldquo;You must file your appeal by the date in the MSN.&rdquo; Medicare.gov "
+                "says a late appeal may still be decided if you can show good cause, such as "
+                "an illness that delayed it. The decision generally comes within 60 days. "
+                "There are 5 levels of appeal, and each decision letter says how to go to the "
+                "next one.</p>",
+                "<p><strong>A Medicare Advantage plan.</strong> Medicare.gov says you, your "
+                "representative, or your doctor or health care provider must file an appeal "
+                "within 65 days from the date on the initial denial notice sent by the plan. "
+                "If your parent&rsquo;s health could be seriously harmed by waiting the "
+                "standard 30 days, ask the plan for a fast appeal; the plan must decide within "
+                "72 hours if it determines, or the doctor tells it, that waiting may seriously "
+                "jeopardize your parent&rsquo;s life, health, or ability to regain maximum "
+                "function. A drug plan has its own process, described in its materials.</p>",
+                "<p>If a hospital, nursing home or home health agency says Medicare-covered "
+                "services are ending too soon, that is a separate, faster appeal: see "
+                "<a href=\"/guides/medicare-fast-appeal-hospital-rehab-discharge/\">the "
+                "Medicare fast appeal guide</a>.</p>",
+            ]),
+            ("If the insurer is a private health plan regulated in Illinois", [
+                "<p><strong>A complaint.</strong> The Department of Insurance says it handles "
+                "most insurance complaints, including health and HMO, and that complaints may "
+                "include coverage issues and claim disputes. Before filing, it asks you to "
+                "contact the insurance company or agent, note who you spoke to, the date and "
+                "what was said, and keep copies of all written communications. Its Consumer "
+                "Assistance line is <a href=\"tel:+18664455364\">(866) 445-5364</a>, but "
+                "complaints must be submitted in writing: online at the IDOI Help Center, by "
+                "email to DOI.complaints@illinois.gov, or by mail. It says &ldquo;Illinois law "
+                "allows 21 days for an insurer or agent to respond to a complaint.&rdquo; and "
+                "asks you to allow four to six weeks for its investigation. It cannot act as "
+                "your lawyer, give legal advice or make medical judgments.</p>",
+                "<p><strong>An external review of a denial.</strong> If your parent completes "
+                "the insurer&rsquo;s internal appeal and is still denied, the Department says "
+                "your parent may be eligible for an independent medical review by an "
+                "Independent Review Organization it approves, and: &ldquo;In Illinois there is "
+                "no cost to the consumer to file an external review.&rdquo; Denials that "
+                "involve medical judgment are eligible, including medical necessity, level of "
+                "care, health care setting and length of treatment. The deadline: &ldquo;You "
+                "must file your external review within 4 months of receipt of your final "
+                "adverse benefit determination (denial) from the health carrier.&rdquo; For an "
+                "expedited review, your parent&rsquo;s provider completes a certification form. The Department&rsquo;s "
+                "external review staff are on <a href=\"tel:+18778504740\">877-850-4740</a>. "
+                "This route does not apply to coverage through Medicare or Medicaid.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>For what SHIP does for a parent choosing a plan, see "
+                "<a href=\"/guides/illinois-senior-health-insurance-program/\">who helps a "
+                "parent choose a Medicare plan for free</a>. This guide reports what the "
+                "agencies publish; it is not legal or insurance advice, and the notice your "
+                "parent received sets the deadline that applies.</p>",
+                "<p>If a bill has made you wonder whether your parent&rsquo;s care should change, "
+                "the free <a href=\"/\">six-question assessment</a> on this site can help you "
+                "think through what level of care fits your parent now. It asks for no name, "
+                "no email and no phone number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 
 ]
 
@@ -15910,6 +16056,11 @@ CARDS = {
         "Parent not a U.S. citizen? Medicaid after October 2026",
         "Who stays eligible for federally funded Medicaid, Emergency Medicaid, "
         "and the paused Health Benefits for Immigrant Seniors program."),
+    "parent-medical-bill-or-insurance-denial-free-help-illinois": (
+        "Medicare",
+        "A bill or denial looks wrong?",
+        "Free help from SHIP for Medicare, Medicare's appeal deadlines, and the "
+        "Department of Insurance for private health plans."),
     "new-guardian-of-parent-illinois": (
         "Legal and planning",
         "Just appointed your parent's guardian?",
