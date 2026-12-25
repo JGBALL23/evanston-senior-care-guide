@@ -627,19 +627,19 @@
    "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): nssc.org caregiver page and the Department's crc2 list re-read (numbers unchanged: 847-784-6041 own line; Niles 847-864-3721 for Evanston & Niles Townships; Northfield 847-784-6000 for Maine, New Trier & Northfield; AgeOptions 708-383-0258 for all of suburban Cook). Branch claude/who-to-call-caregiver-row-20261225 (3b536ac) has a shorter row ('State list (the guide explains): ...') that passes every suite, but the reader reopened it (ops/reviews/live/evanston-who-to-call.md): it drops the areas and the warning. No pull request opened. Ways forward, for the supervising session: (a) a test change, named under Tests changed, letting the sheet send the State's numbers to the guide page; (b) a smaller type size for that one row's note; (c) moving the State's numbers to a second caregiver row. Each changes the sheet's layout or a test, which this session did not do on its own."
   },
   {
-   "id": "ACQ-1713",
-   "task": "Verify the corrections to parent-lease-moving-into-care-evanston: the added paragraph on rent and refund after a death in Illinois assisted living (commit 6c5e9ba on claude/al-death-lease-20261225)",
+   "id": "ACQ-1714",
+   "task": "Verify the corrections to parent-lease-moving-into-care-evanston: the three recommended additions (commit d933f6f on claude/al-death-lease-20261225, PR #519)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:parent-lease-moving-into-care-evanston:6c5e9ba",
+   "key": "verify-live:parent-lease-moving-into-care-evanston:d933f6f",
    "priority": 1,
-   "evidence": "commit 6c5e9ba on claude/al-death-lease-20261225 (ACQ-1649 row 10)",
+   "evidence": "commit d933f6f on claude/al-death-lease-20261225",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-25T12:18Z"
+   "found_utc": "2026-12-25T12:22Z"
   }
  ],
  "completed": [
@@ -44710,6 +44710,30 @@
    },
    "lesson": "2026-12-25: The supervising session's misses on ILGA and PDF sources were the checker's; ops/quotecheck.py in a worker session reads both: rerun it before opening a correction.",
    "done_utc": "2026-12-25T12:14Z"
+  },
+  {
+   "id": "ACQ-1713",
+   "task": "Verify the corrections to parent-lease-moving-into-care-evanston: the added paragraph on rent and refund after a death in Illinois assisted living (commit 6c5e9ba on claude/al-death-lease-20261225)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:parent-lease-moving-into-care-evanston:6c5e9ba",
+   "priority": 1,
+   "evidence": "commit 6c5e9ba on claude/al-death-lease-20261225 (ACQ-1649 row 10)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-25T12:18Z",
+   "result": "Independent reader (agent in cse_014eaiSbxmxWMLXFaE9SWfQM) checked commit 6c5e9ba on claude/al-death-lease-20261225 (PR #519): 10 quotations found, 10 claims scope-checked, 0 scope defects, 0 corrections; Verdict: publish-ready. It re-read HB5292 status and the Evanston figures for the footer date: unchanged. Three recommended additions (90(20) refund conditions, 295.2030(c), 295.2030(f)) applied in d933f6f and sent to one verify (next task). Citation run: 650 of 665 resolve; the 15 failures are 403 bot blocks and one 500 on other pages, none on this page.",
+   "verdicts": [
+    "publish-ready"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/parent-lease-moving-into-care-evanston.md"
+   },
+   "done_utc": "2026-12-25T12:22Z"
   }
  ],
  "blocked": [],
@@ -44720,7 +44744,7 @@
   "picked": "ACQ-1711 ready (added)",
   "why": "Night watch: monitoring only; package #495 found merged and live, after-merge:495 queued; stopped: no-worthwhile-work (window closed); resume: operating window 12:00Z"
  },
- "last_verified_action": "ACQ-1712 done 2026-12-25T12:14Z: All ten passages stand at their cited sources as fetched 25 Dec 2026 (ops/quotecheck.py on main 1454eb4, ILGA reachable here): benefit access 19/19 found (ILGA…",
+ "last_verified_action": "ACQ-1713 done 2026-12-25T12:22Z: Independent reader (agent in cse_014eaiSbxmxWMLXFaE9SWfQM) checked commit 6c5e9ba on claude/al-death-lease-20261225 (PR #519): 10 quotations found, 10 claims s…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -45808,20 +45832,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbxmxWMLXFaE9SWfQM",
-   "utc": "2026-12-25T12:20Z",
+   "utc": "2026-12-25T12:22Z",
    "since_utc": "2026-12-25T12:12Z",
    "stock_ready_start": 41,
    "deliverables": [
     "verification:controller/package; PR 495",
-    "verification:ops/reviews/live/illinois-benefit-access-program.md"
+    "verification:ops/reviews/live/illinois-benefit-access-program.md",
+    "verification:ops/reviews/live/parent-lease-moving-into-care-evanston.md"
    ],
    "time_s": {
-    "tasks": 526
+    "tasks": 615
    },
-   "mark_utc": "2026-12-25T12:20:46Z",
+   "mark_utc": "2026-12-25T12:22:15Z",
    "current": {
-    "what": "ACQ-1659",
-    "since_utc": "2026-12-25T12:19Z"
+    "what": "ACQ-1714",
+    "since_utc": "2026-12-25T12:22Z"
    }
   },
   "monitor": {

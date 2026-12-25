@@ -43,3 +43,6 @@ None.
 
 Quotations checked: 10. Claims scope-checked: 10. Scope defects: 0. Corrections required: 0.
 Verdict: publish-ready
+Reader: agent in cse_014eaiSbxmxWMLXFaE9SWfQM
+Corrections verified: 2026-12-25, agent in cse_014eaiSbxmxWMLXFaE9SWfQM (commit 6c5e9ba, PR #519)
+Recommended additions applied: 2026-12-25, commit d933f6f, cse_014eaiSbxmxWMLXFaE9SWfQM
