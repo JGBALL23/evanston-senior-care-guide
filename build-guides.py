@@ -3177,7 +3177,7 @@ GUIDES = [
         "sources": srcs("mcompare", "cms_five_star", "cms_five_star_tug", "medicare_choose_nh", "cms_sff_list", "idoa_ombudsman", "idph_nh", "idph_nh_quarterly", "ilcs_nh_3_210", "ilcs_nh_3_304_2", "ilcs_nh_3_304_1",
                         "ilcs_nh_aa", "ilcs_nh_a", "ilcs_nh_b", "ilcs_nh_c",
                         "ilcs_al_10", "idph_al_div", "ilcs_al_110", "iac_al_1020",
-                        "ilcs_alz_15", "idph_ltc_report_2025"),
+                        "ilcs_alz_15", "idph_ltc_report_2025", "hfs_slp"),
         "body": [
             ("Start with what each part is licensed as", [
                 "<p>Illinois licenses nursing homes and assisted living under "
@@ -3306,7 +3306,11 @@ GUIDES = [
                 "Public Health licenses it, and the law calls for an unannounced state "
                 "visit to each establishment every year. Check that the community "
                 "appears on the department&rsquo;s online list of licensed establishments, "
-                "linked from its assisted living page. Then ask to see its most recent "
+                "linked from its assisted living page. A supportive living community, "
+                "Illinois&rsquo;s Medicaid alternative to nursing home care, is not "
+                "licensed under that law and will not be on that list; the Illinois "
+                "Department of Healthcare and Family Services runs the Supportive Living "
+                "Program. Then ask to see its most recent "
                 "state survey results and any statement of correction still in "
                 "effect. Illinois rules require it to make these available for review. "
                 "The rule is written for residents, so a community may not have to "
@@ -3363,8 +3367,10 @@ GUIDES = [
                 "violation type tells you which you are reading.</li>"
                 "<li><strong>Check whether it recurred.</strong> Correction is normal. "
                 "Repetition is the problem.</li>"
-                "<li><strong>Read absence carefully.</strong> A community missing from "
-                "one quarter&rsquo;s report had no state action listed that quarter. "
+                # 26 Dec 2026 (ESCG worker ACQ-1818, per ops/reviews/check-a-place-yourself.md):
+                # the quarterly report covers nursing homes only; supportive living added above.
+                "<li><strong>Read absence carefully.</strong> A nursing home missing from "
+                "one quarter&rsquo;s report of violators had no state action listed that quarter. "
                 "That is not the same as a clean record.</li>"
                 "<li><strong>Take it with you.</strong> Print the record and ask the "
                 "community about a specific finding on your visit. How they answer tells "
@@ -37971,6 +37977,12 @@ FOR_ORGS_SHEETS = [
      "Illinois Department of Public Health; Supportive Living settings and "
      "nursing homes follow other rules.",
      "illinois-assisted-living-involuntary-move-out"),
+    ("check-a-place-yourself.pdf",
+     "How to check a nursing home or assisted living yourself",
+     "For the family that asks which place is good: where each kind of "
+     "place&rsquo;s public record is and how to read it, in the guide&rsquo;s "
+     "own words. Names no place and recommends none.",
+     "check-illinois-inspection-records"),
     ("assisted-living-rate-letter-checklist.pdf",
      "A rate increase letter from assisted living",
      "An Illinois checklist for a family whose parent&rsquo;s assisted living "
