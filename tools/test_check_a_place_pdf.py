@@ -58,6 +58,9 @@ check("guide link carries ref=sheet-check", m["url"] == "https://evanstonseniorc
       and ('href="' + m["url"] + '"') in sheet)
 check("no form, script or tracking on the sheet", not re.search(r"<form|<input|<script|<img|mailto:", sheet, re.I))
 check("the page for organisations links the sheet", os.path.exists(ORGS) and 'href="/downloads/check-a-place-yourself.pdf"' in open(ORGS, encoding="utf-8").read())
+# 26 Dec 2026 (ESCG worker ACQ-1824): the Evanston page links the sheet beside its own sheet and the tour checklist.
+HUB = os.path.join(ROOT, "_dist", "senior-living-evanston", "index.html")
+check("the Evanston page links the sheet", os.path.exists(HUB) and 'href="/downloads/check-a-place-yourself.pdf"' in open(HUB, encoding="utf-8").read())
 raw = open(PDF, "rb").read() if os.path.exists(PDF) else b""
 t = raw.decode("latin1")
 check("the PDF is published", len(raw) > 0)
