@@ -1,0 +1,25 @@
+# The first five active distributors: one fitted step each (ACQ-1830, 26 Dec 2026)
+
+Written by the ESCG worker (cse_014eaiSeWiPJDaPxLMirbF6P). Prepared for the outreach operator; nothing was sent by the worker. Organisations only; no person is named. The owner, 26 Dec 2026: "Prioritize getting our first five active distributors" and "Treat these as milestones, not operating restrictions." A marker, never a cap.
+
+WHERE THE RECORD SHOWS INTEREST (python3 -I ops/operator/verify_funnel.py --by-organisation, 26 Dec): 5 of 37 answering organisations have landings on their tags; 1 in two or more weeks. Every one of those landings is on the tag of an email to the office, so it cannot be told from the office's own click (FACT: the tool says so). Scorecard milestone line, 26 Dec: 1 of 5.
+
+THE CHANGE: where a prepared note offers a page a family should hold, it now carries two links: the office's own reading (the email's tag, as before) and a separate link "for a family" tagged fd-<note number>. A visit on fd-* comes from a link the organisation passed on or placed. The privacy notice already covers this: "A tag names the link, not you", for links "in a newsletter or bulletin item, on a printable sheet ... or anywhere else we pass a link on" (read on the live notice 26 Dec 2026). A printed sheet keeps its own tag (sheet-wtc, sheet-check, and card-* once #559 merges), which is already a family's.
+
+| Organisation (keeps) | Record | Fitted step | Family-facing tag | Status |
+|---|---|---|---|---|
+| North Shore Senior Center, Caregiver Resource Center (desk) | landings 7, 15, 18 Dec (two weeks); correction live | ans-0112 (28 Dec, in thread em-1207vb): the Evanston page with a family link; the live check-a-place sheet (#558, merged) named among the sheets; the desk question of ACQ-1819 in place of the yes-or-no note question (one question) | fd-0112; sheet-check, sheet-wtc on paper | ready, operator |
+| Chicago DFSS, Senior Services / SHIP counselling (unreadable) | landing 8 Dec | nfa-0107 (29 Dec, thread em-1216z06): the January-changes page plus the same page "to pass on to a client" | fd-0107 | ready, operator |
+| Office of State Rep. Kevin Olickal (resource page; lists the guide since 7 Dec, untagged link to /guides/) | landing 8 Dec | ans-0103 (28 Dec, thread em-1207q): the Evanston page with the link "for constituents" if the office adds it to its Seniors & Older Adults page | fd-0103 (its current link arrives as the site's name, staterepkevinolickal.com, which is already a family's) | ready, operator |
+| Northwestern University HR Well-being, Senior & Adult Care (resource page) | landing 17 Dec | none now. Reason: answerers.md (24 Dec) gives it an accuracy note only if a number, programme or link on its page stops matching the source (ACQ-1618 part 2); its page is watched from 24 Dec (placement_watch northwestern-hr-senior-care). A link it adds would show as the site's name. Reopens: the watch finds a stale line or a listing. | (referrer name) | recorded reason |
+| Evanston Church of God, Senior Adult Ministry (keeps nothing) | landings 4 and 6 Dec, the days after our 4 Dec email | none now. Reason: it keeps nothing a family sees, and the holiday follow-up went 17 Dec; the landings follow our email and are most likely the office's. Reopens: an answer from it. | - | recorded reason |
+| 2-1-1 Metro Chicago (directory; listing 98001918 live since 11 Dec) | landings 8 and 9 Dec, while the listing was being reviewed | none needed. The listing's link carries ls-1205a, and a listing is read by people searching the database, so that tag is already a family's (the December landings came before it was live and are most likely 2-1-1's own review). | ls-1205a | recorded reason |
+| City of Park Ridge Police Department, Social Services (desk) | who-to-call sheet opens (sheet-wtc 15, 16, 20 Dec) after em-1215x04 of 15 Dec | none now. Reason: the holiday follow-up went 23 Dec, under seven days ago; the sheet it holds already carries its own tag. Reopens: its answer, or 30 Dec with the desk card once #559 merges. | sheet-wtc | recorded reason |
+
+NOT INCLUDED, by the owner's hold of 26 Dec: distribution offers to hospital and rehabilitation discharge staff.
+
+THE OTHER DESKS (next, under the same rule): every prepared note in ops/proposals/answerers-to-listings-2026-12-28.md whose page a family would hold can take the same second link. Done here for the three named organisations with a prepared note; the rest are the next step of this play.
+
+MEASURE: fd-* landings in the daily rows of ops/cloud.json (totals only), read with verify_funnel.py --by-organisation from 29 Dec; the scorecard milestone line counts an organisation once its links bring visits in two or more weeks. The milestone did not move today: nothing has been sent since the change (sends from 28 Dec).
+
+CHECKS: disclosure_check.py PASS for ans-0112 (reply), ans-0103 (reply), nfa-0107 (email, it keeps its P.S.); similarity_guard.py 0 held of 3 pairs. /senior-living-evanston/ answered 200 and /downloads/check-a-place-yourself.pdf answered 200 on 26 Dec 2026, so the main texts apply.

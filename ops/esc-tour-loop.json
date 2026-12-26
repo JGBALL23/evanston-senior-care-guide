@@ -753,21 +753,6 @@
    "waiting_for": "#559 on main and the two card PDFs live"
   },
   {
-   "id": "ACQ-1830",
-   "task": "THE FIRST FIVE ACTIVE DISTRIBUTORS: START WHERE THE RECORD ALREADY SHOWS INTEREST. The owner, 26 Dec: 'Prioritize getting our first five active distributors' and 'Treat these as milestones, not operating restrictions.' A marker to reach, never a cap and never a reason to stop at five. The corrected report (verify_funnel.py --by-organisation) shows whose links have already brought visits: North Shore Senior Center's Caregiver Resource Center (three days, two weeks; it keeps a desk), Chicago's Department of Family and Support Services, Northwestern's HR Well-being page, the office of the State representative that lists the guide, and an Evanston congregation; beside them the 2-1-1 listing (two days) and a Park Ridge social worker's office (who-to-call sheet opens). Take these first, then the other desks. For each, the step that fits what it keeps (the lesson of 24 Dec), now with what was built on 26 Dec: the sheet for its town or situation with its own line, the desk card (#559), the sheet 'How to check a nursing home or assisted living yourself' (#558), and the one fitted question (ACQ-1819). The message may say that a version with the organisation's own name can be made if it asks for one; it is made only on its explicit request (the personalized-sheet task). WHAT A FAMILY HOLDS CARRIES ITS OWN TAG: the sheet, the card or the link an organisation places has a tag different from the tag on the email to the office, so that a visit on it is a family's and the office's own clicks are not counted as distribution. NOT INCLUDED, by the owner's hold of 26 Dec: distribution offers to hospital and rehabilitation discharge staff.",
-   "workstream": "distribution",
-   "lane": "distribution",
-   "source": "audit",
-   "key": "first-five-active-distributors-20261226",
-   "priority": 1,
-   "evidence": "verify_funnel.py --by-organisation, 26 Dec (after the fix): 5 of 37 organisations with landings on their tags, 1 in two or more weeks. Daily rows: ls-1205a (the 2-1-1 listing) 8 and 9 Dec; sheet-wtc 15, 16 and 20 Dec. Placements live: 2.",
-   "expected_tour_acquisition_value": "An organisation that hands the page on week after week is the route to the first ten family inquiries that does not depend on search. Read in the scorecard's milestone line.",
-   "executor": "worker (the texts, the tags, the records) and the supervising session (what is sent)",
-   "done_when": "Each of the organisations named has its fitted step with a family-facing tag, or a recorded reason; the scorecard's milestone line moves or the note says why not.",
-   "status": "ready",
-   "found_utc": "2026-12-26T16:20Z"
-  },
-  {
    "id": "ACQ-1831",
    "task": "A PERSONALIZED SHEET ON AN ORGANISATION'S EXPLICIT REQUEST. The owner, 26 Dec: 'Yes to personalized sheets when explicitly requested and authorized by the organization. Preserve our independence and disclosures, and avoid implying endorsements or partnerships that don't exist.' Build it as an option of the sheet tools, with tests: (1) the organisation's name and its own line, as it confirmed them, in a 'from' line; (2) the words that the sheet was prepared at its request; (3) the default disclosure unchanged and in full; (4) a tag of its own on the sheet's link and QR code, so a family's visit is told from the office's; (5) the 'checked on' and 'good through' dates. NEVER on such a sheet: 'partner', 'in partnership with', 'recommended by', 'endorsed by', a logo the organisation did not send for this purpose, or any sentence that speaks for the organisation. BEFORE ONE IS MADE: the organisation's request in writing, kept with the sheet's record (who asked, the day, the tag); its authorization is that request, and a second line of its own approving the finished sheet before it is used. A session never proposes money, referrals in exchange or any arrangement: those remain the owner's. Two readers on the first one made.",
    "workstream": "build",
@@ -47480,6 +47465,29 @@
    },
    "done_utc": "2026-12-26T15:35Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1830",
+   "task": "THE FIRST FIVE ACTIVE DISTRIBUTORS: START WHERE THE RECORD ALREADY SHOWS INTEREST. The owner, 26 Dec: 'Prioritize getting our first five active distributors' and 'Treat these as milestones, not operating restrictions.' A marker to reach, never a cap and never a reason to stop at five. The corrected report (verify_funnel.py --by-organisation) shows whose links have already brought visits: North Shore Senior Center's Caregiver Resource Center (three days, two weeks; it keeps a desk), Chicago's Department of Family and Support Services, Northwestern's HR Well-being page, the office of the State representative that lists the guide, and an Evanston congregation; beside them the 2-1-1 listing (two days) and a Park Ridge social worker's office (who-to-call sheet opens). Take these first, then the other desks. For each, the step that fits what it keeps (the lesson of 24 Dec), now with what was built on 26 Dec: the sheet for its town or situation with its own line, the desk card (#559), the sheet 'How to check a nursing home or assisted living yourself' (#558), and the one fitted question (ACQ-1819). The message may say that a version with the organisation's own name can be made if it asks for one; it is made only on its explicit request (the personalized-sheet task). WHAT A FAMILY HOLDS CARRIES ITS OWN TAG: the sheet, the card or the link an organisation places has a tag different from the tag on the email to the office, so that a visit on it is a family's and the office's own clicks are not counted as distribution. NOT INCLUDED, by the owner's hold of 26 Dec: distribution offers to hospital and rehabilitation discharge staff.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "audit",
+   "key": "first-five-active-distributors-20261226",
+   "priority": 1,
+   "evidence": "verify_funnel.py --by-organisation, 26 Dec (after the fix): 5 of 37 organisations with landings on their tags, 1 in two or more weeks. Daily rows: ls-1205a (the 2-1-1 listing) 8 and 9 Dec; sheet-wtc 15, 16 and 20 Dec. Placements live: 2.",
+   "expected_tour_acquisition_value": "An organisation that hands the page on week after week is the route to the first ten family inquiries that does not depend on search. Read in the scorecard's milestone line.",
+   "executor": "worker (the texts, the tags, the records) and the supervising session (what is sent)",
+   "done_when": "Each of the organisations named has its fitted step with a family-facing tag, or a recorded reason; the scorecard's milestone line moves or the note says why not.",
+   "status": "done",
+   "found_utc": "2026-12-26T16:20Z",
+   "result": "Seven named organisations each have a fitted step or a recorded reason (ops/proposals/first-five-distributors-2026-12-26.md). Three prepared notes now carry a separate family-facing link: ans-0112 North Shore Senior Center (fd-0112, plus the live check-a-place sheet and the ACQ-1819 desk question in place of the yes-or-no note question), ans-0103 Rep. Olickal's office (fd-0103), nfa-0107 Chicago DFSS (fd-0107); the email's own tag stays for the office's reading. Recorded reasons: Northwestern HR (accuracy note only, page watched), Evanston Church of God (keeps nothing; landings follow our email), 2-1-1 (listing tag ls-1205a is already a family's), Park Ridge PD Social Services (followed up 23 Dec; sheet carries its own tag). disclosure_check PASS x3, similarity_guard 0 held. Milestone line unchanged (1 of 5): nothing sent since the change; sends from 28 Dec.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/first-five-distributors-2026-12-26.md"
+   },
+   "lesson": "A tag on an email's link counts the office; the link an organisation passes on needs its own tag (fd-*), offered as a second link in the same note.",
+   "done_utc": "2026-12-26T16:00Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -47490,7 +47498,7 @@
   "picked": "ACQ-1817 done, ACQ-1825 done, ACQ-1828 done (reopened 3, fixed in cfddbb7), ACQ-1829 done, ACQ-1826 waiting_on_data, ACQ-1827 waiting_on_data",
   "why": "Worked: desk cards and dated sheets built, read twice and verified (PR #559); stopped: no-worthwhile-work; resume: #559 merge or 17:29Z angle"
  },
- "last_verified_action": "ACQ-1829 done 2026-12-26T15:35Z: Independent reader agent checked cfddbb7: the four changed sentences (discharge sheet's /for-organizations/ line; the Medicare Advantage sentence on the discha…",
+ "last_verified_action": "ACQ-1830 done 2026-12-26T16:00Z: Seven named organisations each have a fitted step or a recorded reason (ops/proposals/first-five-distributors-2026-12-26.md). Three prepared notes now carry a …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48588,9 +48596,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeWiPJDaPxLMirbF6P",
-   "utc": "2026-12-26T15:57Z",
+   "utc": "2026-12-26T16:00Z",
    "since_utc": "2026-12-26T15:57Z",
-   "stock_ready_start": 62
+   "stock_ready_start": 62,
+   "productive_min": 4,
+   "deliverables": [
+    "email_draft:ops/proposals/first-five-distributors-2026-12-26.md"
+   ],
+   "time_s": {
+    "tasks": 231
+   },
+   "mark_utc": "2026-12-26T16:00:51Z"
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"

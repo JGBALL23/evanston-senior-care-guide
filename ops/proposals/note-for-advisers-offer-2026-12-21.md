@@ -140,7 +140,7 @@ P.S. If you would rather I not write again, reply no.
 
 ### nfa-0107: Chicago Department of Family and Support Services, Senior Services
 
-Send: reply in the thread of em-1216z06
+Send: reply in the thread of em-1216z06. 26 Dec (ACQ-1830): family link fd-0107 added
 
 ```
 Hello again,
@@ -148,6 +148,8 @@ Hello again,
 Thank you for the detail on SHIP counselling in December. For counsellors fielding January questions, the year's changes are on one page with their official sources: the Part B premium ($209.40) and deductible ($292), Extra Help's $0 premium and deductible and its $5.80 and $14.40 copays, and the Medicare Savings Program resource standards in CMS's 2027 bulletin.
 
 https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illinois/?ref=nfa-0107
+
+To pass on to a client, the same page: https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illinois/?ref=fd-0107
 
 Would your team want a short dated note whenever figures like these change? Say yes and I'll send the next; no reply means none.
 

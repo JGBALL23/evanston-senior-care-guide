@@ -104,7 +104,7 @@ Evanston Senior Care Guide
 
 ### ans-0103: Office of State Rep. Kevin Olickal, IL House District 16
 
-Send: reply in the thread of em-1207q; not before 2026-12-28T14:30Z; keeps: resource page; folds in nfa-0103
+Send: reply in the thread of em-1207q; not before 2026-12-28T14:30Z; keeps: resource page; folds in nfa-0103. 26 Dec (ACQ-1830): family link fd-0103 added (the office's own reading stays on ans-0103)
 
 ```
 Hello again,
@@ -113,6 +113,8 @@ Thank you again for adding the statewide numbers to your Seniors & Older Adults 
 
 For a constituent whose family is choosing assisted living, memory care or a nursing home nearby, there is now one page that sorts Evanston by kind of care and points to the public lists:
 https://evanstonseniorcareguide.com/senior-living-evanston/?ref=ans-0103
+If you add it to your Seniors & Older Adults page, this link is the one for constituents:
+https://evanstonseniorcareguide.com/senior-living-evanston/?ref=fd-0103
 
 Link text and short descriptions for a resource page are ready to copy on our page for organizations:
 https://evanstonseniorcareguide.com/for-organizations/?ref=ans-0103
@@ -486,7 +488,7 @@ Evanston Senior Care Guide
 
 ### ans-0112: North Shore Senior Center, Caregiver Resource Center
 
-Send: reply in the thread of em-1207vb; not before 2026-12-28T14:30Z; keeps: desk; folds in nfa-0115
+Send: reply in the thread of em-1207vb; not before 2026-12-28T14:30Z; keeps: desk; folds in nfa-0115. 26 Dec (ACQ-1830): family link fd-0112 added, the check-a-place sheet named, and the desk question of ACQ-1819 in place of the yes-or-no note question
 
 ```
 Hello again,
@@ -495,13 +497,15 @@ Since your correction, our Evanston respite and who-to-call pages give your Care
 
 For a caregiver who has reached the point of choosing a place, this page sorts senior living in Evanston by kind of care, with the public lists to check each one:
 https://evanstonseniorcareguide.com/senior-living-evanston/?ref=ans-0112
+If you pass a link on to a family, this one is for them:
+https://evanstonseniorcareguide.com/senior-living-evanston/?ref=fd-0112
 
-For your caregiver staff, printable sheets (the discharge day, a move-out notice, a planner for a move) are free to hand out here:
+For your caregiver staff, printable sheets (the discharge day, a planner for a move, and a new one on checking a nursing home or assisted living from public records) are free to hand out here:
 https://evanstonseniorcareguide.com/for-organizations/?ref=ans-0112
 
 We also put January's Medicare and Medicaid changes on one page:
 https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illinois/?ref=ans-0112
-If you'd like a short dated note when something like that changes, say yes; without one I won't send it.
+One question, only if you have a minute: when a family asks you where to start with senior living, what do you hand them or tell them today?
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -516,12 +520,12 @@ Hello again,
 
 Since your correction, our Evanston respite and who-to-call pages give your Caregiver Support line and mailbox, citing your own caregiver page.
 
-For your caregiver staff, printable sheets (the discharge day, a move-out notice, a planner for a move) are free to hand out here:
+For your caregiver staff, printable sheets (the discharge day, a planner for a move, and a new one on checking a nursing home or assisted living from public records) are free to hand out here:
 https://evanstonseniorcareguide.com/for-organizations/?ref=ans-0112
 
 We also put January's Medicare and Medicaid changes on one page:
 https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illinois/?ref=ans-0112
-If you'd like a short dated note when something like that changes, say yes; without one I won't send it.
+One question, only if you have a minute: when a family asks you where to start with senior living, what do you hand them or tell them today?
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
