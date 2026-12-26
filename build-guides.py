@@ -33913,8 +33913,18 @@ GUIDES = [
                 "<p>For questions about whether using a program could affect a current or "
                 "future request to change immigration status (public charge), the HBIS "
                 "page points to Protecting Immigrant Families Illinois "
-                "(pifillinois@legalcouncil.org) and the Immigrant Family Resource Program, "
-                '<a href="tel:+18554377669">1-855-437-7669</a>.</p>',
+                "(pifillinois@legalcouncil.org) and the Immigrant Family Resource Program. "
+                "To reach that program, HFS&rsquo;s Health Benefits for Immigrants page "
+                "says: &ldquo;you can call the Illinois Coalition for Immigrant and Refugee "
+                "Rights (ICIRR) hotline and ask to be connected to an Immigrant Family "
+                "Resource Program (IFRP) partner at "
+                '<a href="tel:+18554357693">1-855-435-7693</a>&rdquo;. The HBIS page '
+                "prints a different number for the program, 1-855-437-7669. The Health "
+                "Benefits for Immigrants page gives 1-855-435-7693 as above, and gives it "
+                "again for ICIRR&rsquo;s Family Support Network; for an HBIS enrollee&rsquo;s "
+                "questions about rights and responsibilities in the yearly redetermination, "
+                "it says &ldquo;you can also call the Immigrant Family Resource Program at "
+                '<a href="tel:+13127937120">312-793-7120</a>&rdquo;.</p>',
                 "<p>This guide reports what HFS publishes. It is not legal or immigration "
                 "advice, and it does not say whether your parent qualifies.</p>",
             ]),
