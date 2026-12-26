@@ -1035,7 +1035,6 @@
   ]
  },
  "log": [
-  "2026-12-04 worker: F700 New Trier Extension in orgs as watch (no instructor-proposal route readable)",
   "2026-12-04 worker: F721 Sounds Good! Choir (Good Memories, Evanston) proposal em-1211g ready for the operator",
   "2026-12-04T09:35Z worker cse_014eaiSbcjSX3eRNbA8Dc6fv: PJ08 planner offer ready for SUAA NEIU chapter (em-1210u, new class retiree associations), ops/proposals/suaa-neiu-chapter-planner.md",
   "2026-12-04T10:01Z ESCG worker (F774): the 19 unsent first referrer emails in ops/proposals now carry subjects of five words or fewer (Dietrich, Spin Sucks: one to five words, one call to action); each file keeps its earlier subject on a line marked not part of the email. Use the new Subject line when sending; replies and tagged visits of the next 15 sends are compared with the 23 sent 17 Nov-3 Dec (kill 31 Dec).",
@@ -1078,7 +1077,8 @@
    "by": "cse_014eaiScwLQZz6cy1GwqXWcC",
    "what": "ACQ-1652: 15 answerer notes ans-0101..0115 ready (28 Dec to 5 Jan), 8 nfa notes folded in and marked superseded; 10 keepers without a note, reasons in ops/proposals/answerers-to-listings-2026-12-28.md"
   },
-  "2026-12-26T16:25Z ESCG worker cse_014eaiScHteNNaCw6nFC8pZ9: ACQ-1814, two post texts for /senior-living-evanston/ (P-HUB-EVSK, P-HUB-RP), disclosure_check fb PASS, status ready"
+  "2026-12-26T16:25Z ESCG worker cse_014eaiScHteNNaCw6nFC8pZ9: ACQ-1814, two post texts for /senior-living-evanston/ (P-HUB-EVSK, P-HUB-RP), disclosure_check fb PASS, status ready",
+  "2026-12-26T16:29Z ESCG worker cse_014eaiScHteNNaCw6nFC8pZ9: ACQ-1811, em-1228nem01 (care manager, Evanston, never written) ready for 28 Dec; em-1129d superseded"
  ],
  "ready": [
   {
@@ -2055,7 +2055,7 @@
    "type": "email_draft",
    "org": "Northshore Eldercare Management (care manager, Evanston; published general address; prepared 29 Nov, queued 3 Dec)",
    "for": "operator",
-   "status": "hold",
+   "status": "superseded",
    "created_utc": "2026-12-03T02:47Z",
    "tag": "em-1129d",
    "domain_sha256": "a2f76b40ca1b3bd4",
@@ -2065,7 +2065,9 @@
    "chars": 778,
    "words": 112,
    "credibility": true,
-   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center",
+   "superseded_by": "em-1228nem01",
+   "note_1226": "26 Dec 2026 (cse_014eaiScHteNNaCw6nFC8pZ9, ACQ-1811): the site answers again; never sent; replaced by em-1228nem01 (the Evanston page, one question)."
   },
   {
    "type": "email_draft",
@@ -21662,6 +21664,34 @@
    "not_after_utc": "2027-01-31T23:00Z",
    "text": "Rogers Park families looking at senior living for a parent next door in Evanston: before you book a tour, look each place up on the public record. Both lists are free to search.\n\n1. Assisted living and memory care: the Illinois Department of Public Health licenses assisted living. Its list shows 4 licensed establishments with an Evanston address, and its record lists an Alzheimer's Special Care Program (memory care) at 3 of them (read 19 December). Source: https://llcs.dph.illinois.gov/s/facility-lookup\n2. Nursing homes and short-term rehab: Medicare's list shows 8 nursing homes with an Evanston address, each with Medicare's own star rating (read 25 December). Ratings change, so read the current record before you decide. Source: https://www.medicare.gov/care-compare/\n3. Then ask each place three things before you go: whether it is taking new residents at the level of care you need, how long the wait is, and what the full monthly price includes.\n\nThe free page I wrote puts both lists and what to check for each kind of care in one place. Nothing on it is ranked.\n\nI run Evanston Senior Care Guide, an independent educational resource; it currently receives no referral fees or commissions.\n\nhttps://evanstonseniorcareguide.com/senior-living-evanston/?ref=fb-rp-0107-sle",
    "chars": 1283
+  },
+  {
+   "type": "email_draft",
+   "for": "operator",
+   "status": "ready",
+   "class": "high-intent referrer: care manager",
+   "org": "Northshore Eldercare Management, Inc. (geriatric care management, Evanston)",
+   "tag": "em-1228nem01",
+   "route": "email: the general address under 'General Contact Information' on its own Contact page (index.asp?menu=9, read 26 Dec 2026); the operator copies it from that page",
+   "domain_sha256": "03f413d886095f00",
+   "subject": "A free page for Evanston families choosing senior living",
+   "not_before_utc": "2026-12-28T14:30Z",
+   "not_after_utc": "2027-01-15T23:00Z",
+   "weekend_ok": false,
+   "page": "/senior-living-evanston/",
+   "file": "ops/proposals/northshore-eldercare-management.md",
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center",
+   "follow_up": false,
+   "duplicate_check": "26 Dec 2026: Gmail in:anywhere (both mailboxes) for nseldercare.com, ns-eldercare.com and the name: none; state.json actions for the domain hash: none; growth.json: only the never-sent em-1129d (site down 3 Dec), now superseded",
+   "claims_checked": "26 Dec 2026: the quotation 'assures them that everything is just fine' is on its home page (clients.imworks.com/ns-eldercare.com/index.asp, 200); the page description matches live /senior-living-evanston/ (200): State's list for assisted living and memory care, Medicare's for nursing homes, counts with an Evanston address, three before-you-go questions, 'does not judge, score or recommend any place'",
+   "question": "the fitted question for a business that meets families (ACQ-1819): is there anything that would keep you from putting a page like this in a client's folder?",
+   "checks": "disclosure_check --kind email PASS (general: the page names no community and links no tour request while the named page is held); similarity_guard ok against the 17 other items dated 28 Dec (153 pairs)",
+   "measure": "a reply from a person within 14 days; em-1228nem01 visits; what it answers goes to the table in ops/research/professionals-hand-it-on-unprompted-2026-12-26.md",
+   "source": "ACQ-1811, ESCG worker cse_014eaiScHteNNaCw6nFC8pZ9, 2026-12-26",
+   "created_utc": "2026-12-26T16:29Z",
+   "chars": 1029,
+   "text": "Hello Northshore Eldercare Management team,\n\nYour site says families often call when an elderly parent \"assures them that everything is just fine.\" For the families who then come to choosing a place in Evanston, I made a free page for that step: for assisted living, memory care and nursing homes, where the State's or Medicare's public list is, how many places it shows with an Evanston address, and what to ask each one before a visit. It ranks and recommends nothing.\n\nhttps://evanstonseniorcareguide.com/senior-living-evanston/?ref=em-1228nem01\n\nOne question, if you have a minute: is there anything that would keep you from putting a page like this in a client's folder?\n\nEvanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.\n\nJoseph Gonzales\nEvanston Senior Care Guide\nPublicly cited by the Office of Illinois State Representative Kevin Olickal.\nhttps://staterepkevinolickal.com/seniors-older-adults/\n\nP.S. If you would rather I not write again, reply no."
   }
  ]
 }
