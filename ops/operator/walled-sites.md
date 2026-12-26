@@ -82,3 +82,11 @@ Seen 13 Dec 2026 by cse_014eaiScieAmBKzULZvaANP1 (funeral homes with grief suppo
 ## 24 Dec 2026: one read refused (supervising session)
 
 The read the worker asked for on New Trier Township's site (ops/proposals/walled-read-new-trier-2026-12-23.md) was not made. The site's home page opened in the owner's browser at 15:44Z; the next page was refused by the supervising session's own permission layer, which counted it as reading a site that has not allowed automated readers. That refusal is not retried and not routed around by another tool, a smaller step or a script. What it means here: a request to read a walled site may be refused; when it is, its item goes to hold with that reason and the owner is told once. A fact that stands only on such a page stays off the guide until the page is read in an allowed way (the owner reading it himself, or a public page of the organisation that does not refuse readers). The five synagogue pages read at 15:29-15:33Z the same day, to check an address and a sentence before an email, were not refused. No rule changed; this records an outside limit.
+
+## 26 Dec 2026: keeper accuracy audit, fourth round (cse_014eaiSdSdnqdiTm28JV2Z7W)
+
+- City of Des Plaines, Des Plaines, city senior services, https://www.desplainesil.gov/ (403 to the reader)
+- Park Ridge Public Library, Park Ridge, library, https://www.prlibrary.org/ (403)
+- Moraine Township, Highland Park, township services, https://morainetownship.org/services (429; home page 200)
+- Morton Grove Park District, Morton Grove, park district 55+, https://mortongroveparks.com/ (403)
+- Not walled, but out for rule (c): Shields Township, Lake Forest, township social services; findings in ops/research/keeper-accuracy-audit-2026-12-26.md; its only route is a contact form with reCAPTCHA, https://www.shieldstownship.com/contact/index.php

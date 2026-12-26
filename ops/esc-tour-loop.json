@@ -49036,20 +49036,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdSdnqdiTm28JV2Z7W",
-   "utc": "2026-12-26T20:33Z",
+   "utc": "2026-12-26T20:34Z",
    "since_utc": "2026-12-26T19:57Z",
    "stock_ready_start": 65,
    "time_s": {
     "planning": 71,
     "tasks": 2099,
-    "monitor": 18
+    "monitor": 18,
+    "lab": 69
    },
-   "mark_utc": "2026-12-26T20:33:28Z",
-   "productive_min": 6,
+   "mark_utc": "2026-12-26T20:34:37Z",
+   "productive_min": 7,
    "deliverables": [
     "data:ops/cloud.json scoreboard.daily[2026-12-26].tags_active",
     "verdict:PR 518",
-    "verification:ops/live.json dc96495"
+    "verification:ops/live.json dc96495",
+    "lab:channels built packet:ops/proposals/keeper-accuracy-notes-2026-12-26.md"
    ]
   },
   "monitor": {
@@ -81984,10 +81986,10 @@
      "marker": null
     },
     "channels": {
-     "last_utc": "2026-12-25T20:46Z",
-     "run": "cse_014eaiScHCjKUtkPn6yAgm8E",
+     "last_utc": "2026-12-26T20:34Z",
+     "run": "cse_014eaiSdSdnqdiTm28JV2Z7W",
      "project": null,
-     "result": "LENS channels, 25 Dec 2026. Q1 (a page families near Evanston already read that does not name the guide, and the one thing its keeper needs): 16 keeper pages in the unanswered one-email pool read against primary sources (followup_pool.py; elected and ward offices, libraries, park districts, nonprofits). FACT: 5 of 8 elected offices keep no seniors page; 6 of 16 keeper sites refused automated readers and were not read. FACT: two readable pages carry a line their own source contradicts: the 50th Ward's garbage-discount rule (City Utility Billing ties it to the sewer exemption, not the Senior Fr…",
+     "result": "Lens channels, part 1 (pages families near Evanston already read that do not name the guide, and the one thing their keeper needs): 9 keeper pages never audited before were read against primary sources on 26 Dec by two readers (Maine, Moraine, Shields and Niles townships; City of Des Plaines; Park Ridge Library; Park Ridge, Wilmette and Morton Grove park districts). The thing a keeper needs is its own page made right: Maine Township (an office that answered by a person on 16 Dec) gets accuracy note an-1228mtw on its Benefit Access sheet (age rule incomplete against ilaging.illinois.gov; incom…",
      "marker": null
     },
     "partners": {
@@ -82076,6 +82078,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-26T20:34Z",
+     "run": "cse_014eaiSdSdnqdiTm28JV2Z7W",
+     "lens": "channels",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/proposals/keeper-accuracy-notes-2026-12-26.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lens channels, part 1 (pages families near Evanston already read that do not name the guide, and the one thing their keeper needs): 9 keeper pages never audited before were read against primary sources on 26 Dec by two readers (Maine, Moraine, Shields and Niles townships; City of Des Plaines; Park Ridge Library; Park Ridge, Wilmette and Morton Grove park districts). The thing a keeper needs is its own page made right: Maine Township (an office that answered by a person on 16 Dec) gets accuracy note an-1228mtw on its Benefit Access sheet (age rule incomplete against ilaging.illinois.gov; income year 2024 against 'last closed tax year'), stocked for 28 Dec. Shields Township has 4 definite findings (dead Dickinson Hall link; Family Service of Lake County merged into Josselyn in 2023; Faith in Action renamed Partners in Aging) but only a reCAPTCHA form: out for the operator's rule (c), recorded as evidence. 4 of 9 sites refused automated readers (not read around). Part 2 (a way of reaching choosing families not tried in any form): read the ledger's 37 approaches; every channel the worker can execute alone is in it (directories, discharge, printables, people whose work moves, answer engines, newsletters, employer pages, other languages, paid search, press, Nextdoor). The unblocked one was DISCHARGE: PR #490 merged 25 Dec, so its ledger entry was moved from blocked to running (Saint Francis check stocked, Endeavor after 5 Jan). No untried channel with a first test this week that needs neither the owner nor money was found."
+    },
     {
      "utc": "2026-12-26T19:27Z",
      "run": "cse_014eaiSePGANvstXCPGf1V6P",
@@ -82813,21 +82829,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lab look, lens experiments (\"Read, decide, next version\"), 23 Dec 2026 16:3x-16:4xZ, cse_014eaiSeMXyKcw5MgptZZpz9. Tests read: (1) PJ03 hol-wil-1221 at +48 h (see PJ03 log): 0 tagged requests in hours 24-48, total up to 4 visitors, all day one, no onward step. (2) X15 holiday follow-ups, the visit side, from today's sends: Netlify browser-class urls_with_query (22 Dec 16:28Z-23 Dec 16:27Z) puts five hol-fu-* addresses among the top site URLs (apda-il 8, oflaw 5, bgpd-ss 5, libtwp 1, warren-sc 1). Request logs: every one fell 15:48-15:56Z, minutes after the sending block, each tag in a burst of 4-8 requests inside about one second, no referrer; request detail of two: 54.87.168.185 (AWS, Ashburn, Chrome 139 on Windows) and 209.222.82.233 (MSIE 8 on Windows 7). FACT: these are mail-security link scanners classed 'browser' by the host, not people; 0 genuine visits from today's holiday follow-ups so far. LESSON (a method, not a rule): a tagged email link counts as a visitor only when a request with that tag comes outside a sub-second burst at send time and is followed by page assets or a beacon; raw browser-class counts of em-/hol-fu- tags overstate. Decision: X15 keeps its stop rule as written (replies are its number); nothing built, because the next versions of both tests depend on replies (Gmail, operator) and the supervising session's ACQ-848 decision, not on anything the worker can ship today. Empty sprint, nothing built."
-    },
-    {
-     "utc": "2026-12-23T15:56Z",
-     "run": "cse_014eaiSePUokr7LhxCtA9EbF",
-     "lens": "local-seo",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:475",
-      "task:ACQ-1572"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": false,
-     "result": "Lab look, lens local-seo, 23 Dec 2026 (web search, today's results pages; not Google's own SERP). (1) 'dementia care evanston il' (Search Console 19 Dec read: 11 impressions, pos 90): first page held by home-care franchises (Visiting Angels, Home Instead, TheKey), national directories (A Place for Mom twice, Caring.com, Seniorly, alzheimers.net, Care.com) and the City's two Dementia Friendly pages; strong, not enterable by a page change. (2) 'assisted living cost evanston il' (28 impressions, pos 73.6): seniorliving.org (5 results), Caring.com (4), Seniorly, A Place for Mom; strong. (3) 'memory cafe evanston il': weak first page (Evanston Public Library pages and events, the City's resources page, dfamerica.org's café directory, juf.org/CJE events); no national directory. Our live page caregiver-support-groups-evanston answers it but lacked CJE SeniorLife's Care Collective at the Main Library, which the results page lists. Built: review PR #475 adding that section from CJE's own flyer (read 23 Dec), reader-verified (ACQ-1572). Outside link worth most: the library's and the City's dementia pages (both already sources; their keepers were written before: City Senior Services on hold under the one-follow-up rule; the library has only a form; CJE's email route answers with an unmonitored-mailbox auto-reply, em-1215s01)."
     }
    ],
    "lenses": [
@@ -82980,7 +82981,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-26T19:27Z",
+    "last_utc": "2026-12-26T20:34Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
