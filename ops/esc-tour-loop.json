@@ -638,24 +638,6 @@
    "done_when": "drafts commit applying the correction, the same text on #549's branch, both checked by an independent reader with 'Corrections verified' in the packet",
    "status": "ready",
    "found_utc": "2026-12-26T00:37Z"
-  },
-  {
-   "id": "ACQ-1805",
-   "task": "Verify the corrections to illinois-medicaid-immigrant-parent-care (drafts fcb04ab)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:illinois-medicaid-immigrant-parent-care:fcb04ab",
-   "priority": 1,
-   "evidence": "drafts fcb04ab (ACQ-1804)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-26T00:44Z"
   }
  ],
  "completed": [
@@ -46909,6 +46891,30 @@
    },
    "done_utc": "2026-12-26T00:44Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1805",
+   "task": "Verify the corrections to illinois-medicaid-immigrant-parent-care (drafts fcb04ab)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:illinois-medicaid-immigrant-parent-care:fcb04ab",
+   "priority": 1,
+   "evidence": "drafts fcb04ab (ACQ-1804)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-26T00:44Z",
+   "result": "Independent reader (agent in this session) checked drafts fcb04ab: 10/10 quotations found, 4/4 cited pages read; 1-855-437-7669 (HBIS page, Public Charge), 1-855-435-7693 (Health Benefits for Immigrants page, August notice and HBIS Managed Care) and 312-793-7120 (Coverage Renewals, HBIS redetermination) each in the source's scope. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/illinois-medicaid-immigrant-parent-care.md (Reader check 2026-12-26, commit fcb04ab)"
+   },
+   "done_utc": "2026-12-26T00:48Z"
   }
  ],
  "blocked": [],
@@ -46919,7 +46925,7 @@
   "picked": "ACQ-1794 done; ACQ-1795 done; ACQ-1796 done; ACQ-1788 done (PR #552); ACQ-1797 done; ACQ-1799 done (reopened, fixed); ACQ-1800 done; ACQ-1798 done (PR #553); ACQ-1801 done; ACQ-1802 done; ACQ-1787 waiting_on_data to 1 Jan 2027",
   "why": "Worked: 3 reader-verified guides (bill-or-denial in batch #549; PR #552 hospital caregiver; PR #553 blocked visits); stopped: context-full; resume: next session continues"
  },
- "last_verified_action": "ACQ-1804 done 2026-12-26T00:44Z: Independent reader (agent in this session) checked drafts 813e4ec: 9/9 quotations found; the ICIRR hotline quotation (1-855-435-7693) holds in scope; reopened …",
+ "last_verified_action": "ACQ-1805 done 2026-12-26T00:48Z: Independent reader (agent in this session) checked drafts fcb04ab: 10/10 quotations found, 4/4 cited pages read; 1-855-437-7669 (HBIS page, Public Charge), 1-8…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48007,22 +48013,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeShXka678teKpyvVw",
-   "utc": "2026-12-26T00:44Z",
+   "utc": "2026-12-26T00:50Z",
    "since_utc": "2026-12-26T00:33Z",
    "stock_ready_start": 56,
    "time_s": {
     "planning": 135,
-    "tasks": 538
+    "tasks": 780,
+    "stock": 7
    },
-   "mark_utc": "2026-12-26T00:44:13Z",
-   "productive_min": 4,
+   "mark_utc": "2026-12-26T00:48:22Z",
+   "productive_min": 7,
    "deliverables": [
-    "verification:ops/reviews/illinois-medicaid-immigrant-parent-care.md (Reader check 2026-12-26)"
+    "verification:ops/reviews/illinois-medicaid-immigrant-parent-care.md (Reader check 2026-12-26)",
+    "verification:ops/reviews/illinois-medicaid-immigrant-parent-care.md (Reader check 2026-12-26, commit fcb04ab)",
+    "stock:verify-our-line +1 (ready 57 of 207)"
    ],
-   "current": {
-    "what": "ACQ-1805",
-    "since_utc": "2026-12-26T00:44Z"
-   }
+   "stock_ready_last": 57
   },
   "monitor": {
    "last_utc": "2026-12-25T19:43Z"
@@ -82123,14 +82129,6 @@
    "since_utc": "2026-12-11T23:06Z",
    "log": [
     {
-     "utc": "2026-12-13T03:57Z",
-     "run": "cse_014eaiScieAmBKzULZvaANP1",
-     "class": "retiree and older adults' club",
-     "added": 1,
-     "ready": 231,
-     "note": "1 email (em-1217r01, Northwestern Emeriti Organization) for Thu 17 Dec, question frame, no link; NTRA already in stock, Loyola retirees print no address, IRTA locals and Skokie retired educators have no own site."
-    },
-    {
      "utc": "2026-12-13T04:02Z",
      "run": "cse_014eaiScieAmBKzULZvaANP1",
      "class": "funeral home",
@@ -82803,6 +82801,14 @@
      "added": 1,
      "ready": 50,
      "note": "1 more first-email accuracy note (an-1228lbf) from 13 keepers (suburbs, Chicago wards); 6 of 7 ward sites refuse readers"
+    },
+    {
+     "utc": "2026-12-26T00:48Z",
+     "run": "cse_014eaiSeShXka678teKpyvVw",
+     "class": "verify-our-line",
+     "added": 1,
+     "ready": 57,
+     "note": "1 item (em-1228ic01, ICIRR) for Mon 28 Dec, page illinois-medicaid-immigrant-parent-care, conditional on #549 with fcb04ab live; pool-checked the other organisations named on #549's five pages: all written to before (GAC, HFS, IDOI, Aging, illinois.gov) except IDOR, which prints no address (no rout…"
     }
    ],
    "rest_max_hours": 3,
@@ -84287,6 +84293,11 @@
      "v": "wrong domain",
      "c": "verify-our-line",
      "utc": "2026-12-25"
+    },
+    "069109b315080a8b": {
+     "v": "no route",
+     "c": "verify-our-line",
+     "utc": "2026-12-26"
     }
    },
    "classes": {

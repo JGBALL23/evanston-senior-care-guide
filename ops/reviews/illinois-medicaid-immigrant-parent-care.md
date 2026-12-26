@@ -97,3 +97,14 @@ Reopened: the new sentence says HFS's Health Benefits for Immigrants page gives 
 Reader: agent in cse_014eaiSeShXka678teKpyvVw
 
 Corrections applied: drafts fcb04ab, 2026-12-26, cse_014eaiSeShXka678teKpyvVw (the corrected sentence of the Reader check above, word for word).
+
+## Reader check 2026-12-26 (commit fcb04ab)
+
+Commit fcb04ab on branch drafts, read in /tmp/reader-illinois-medicaid-immigrant-parent-care by an independent reader; no repository file changed. quotecheck.py: 10 quotations, 10 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 1 short term (0 not found); 4 cited pages, 0 unreadable. I fetched the HFS Health Benefits for Immigrants page (IMM) and the HBIS page myself (HTTP 200, 26 Dec 2026). The commit changes one paragraph in "What to do now"; build-guides.py and _dist make the same change; the only new link is tel:+13127937120, which matches the printed number; no internal link added.
+
+- "The HBIS page prints a different number for the program, 1-855-437-7669." Source: HBIS, "Public Charge": "... or call the Immigrant Family Resource Program at 1-855-437-7669." Same scope (the program's number as the HBIS page prints it).
+- "The Health Benefits for Immigrants page gives 1-855-435-7693 as above, and gives it again for ICIRR's Family Support Network;" Sources: IMM, August 2026 notice, "Where can you go for help ?": "... ask to be connected to an Immigrant Family Resource Program (IFRP) partner at 1-855-435-7693"; IMM, "HBIS Managed Care": "You can also contact ICIRR's Family Support Network at 1-855-435-7693." Same scope.
+- "for an HBIS enrollee's questions about rights and responsibilities in the yearly redetermination, it says 'you can also call the Immigrant Family Resource Program at 312-793-7120'." Source: IMM, "State Healthcare Coverage Programs for Immigrants", "2024 HBIS program changes", "Coverage Renewals" ("HFS conducts yearly redeterminations for HBIS enrollees ..."): "For more information about your rights and responsibilities regarding the redetermination process, you can also call the Immigrant Family Resource Program at 312-793-7120 to find a list of community service agencies serving immigrants nearest you." Quotation exact (FOUND). Same scope (HBIS enrollees, yearly redetermination), stated in the sentence. Matches the corrected sentence of the previous Reader check word for word.
+
+Corrections verified
+Reader: agent in cse_014eaiSeShXka678teKpyvVw
