@@ -48020,17 +48020,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf7QCoaNw4TjtrvTZx",
-   "utc": "2026-12-26T01:58Z",
+   "utc": "2026-12-26T02:00Z",
    "since_utc": "2026-12-26T01:57Z",
    "stock_ready_start": 57,
-   "current": {
-    "what": "plan:conversion",
-    "since_utc": "2026-12-26T01:58Z"
-   },
    "time_s": {
-    "planning": 68
+    "planning": 68,
+    "lab: nothing found": 112
    },
-   "mark_utc": "2026-12-26T01:58:08Z"
+   "mark_utc": "2026-12-26T02:00:00Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-25T19:43Z"
@@ -81159,10 +81157,10 @@
      "marker": null
     },
     "markets": {
-     "last_utc": "2026-12-24T21:32Z",
-     "run": "cse_014eaiSdb6mpuDDZDZ14QRof",
+     "last_utc": "2026-12-26T02:00Z",
+     "run": "cse_014eaiSf7QCoaNw4TjtrvTZx",
      "project": null,
-     "result": "Lab look, lens markets, 24 Dec 21:3xZ (cse_014eaiSdb6mpuDDZDZ14QRof). Own question: which families at the moment of choosing near Evanston have no page? Group tested: households where the caregiving parent is suddenly in hospital or has died and the other parent cannot be alone (a classic trigger of a move). Evidence read today: UC Davis study via search (52% of spousal caregivers only somewhat prepared for their own hospitalisation; search result, not cited); 320 ILCS 10 emergency respite definition; main's build-guides.py. Finding: evanston-respite-care already has the section 'If the careg…",
+     "result": "Lab look, markets lens, 26 Dec 2026 (cse_014eaiSf7QCoaNw4TjtrvTZx). Own narrowing: older parents already living in an independent (often subsidized) senior apartment building near Evanston who now need more help than the building gives. Sources read today: web results for 'parent in senior apartment building needs more care assisted living next step Illinois' (provider blogs: Arbor Company Glenview/Highland Park/Park Ridge, A Place for Mom, Caring.com, Brookdale; Shirley Ryan AbilityLab assisted living list; Illinois Legal Aid Online health page); web results for Evanston Section 202 building…",
      "marker": null
     },
     "experiments": {
@@ -81223,6 +81221,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-26T02:00Z",
+     "run": "cse_014eaiSf7QCoaNw4TjtrvTZx",
+     "lens": "markets",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "quick": true,
+     "result": "Lab look, markets lens, 26 Dec 2026 (cse_014eaiSf7QCoaNw4TjtrvTZx). Own narrowing: older parents already living in an independent (often subsidized) senior apartment building near Evanston who now need more help than the building gives. Sources read today: web results for 'parent in senior apartment building needs more care assisted living next step Illinois' (provider blogs: Arbor Company Glenview/Highland Park/Park Ridge, A Place for Mom, Caring.com, Brookdale; Shirley Ryan AbilityLab assisted living list; Illinois Legal Aid Online health page); web results for Evanston Section 202 buildings and HUD's Service Coordinator program pages (hud.gov program description; directory listings for 1900 Sherman Ave and Ebenezer Primm Towers, 1001 Emerson); news and trade pieces on seniors asked to leave senior apartments (KOMO News 84-year-old asked to move out of low-income senior housing; Buildium on residents in failing health; KFF Health News on assisted living move-outs); lssi.org Shore Line Place page (200); cityofevanston.org housing document and epl.org housing directory (both 404 today); our live independent-living-evanston page (HACC building passage). Candidates weighed: (1) a page 'Parent in an Illinois senior apartment needs more help: services in place, Supportive Living, what the lease allows' - the group is real but small (a handful of subsidized senior buildings in Evanston, a few hundred units), almost all low-income, so the next step is Community Care Program services or the Supportive Living Program, both already live pages (illinois-community-care-program, illinois-supportive-living-program, assisted-living-money-runs-out-illinois); no Search Console query for it in the 23 Dec read; the public questions found are national news, not local family questions; its path to a tour request or an earning relationship is weak. (2) Service coordinators of those buildings as a channel: already screened 12-13 Dec (ops/proposals/senior-housing-question-2026-12-12.md, senior-housing-and-pta-questions-2026-12-13.md), the class 'senior apartments' is in the stock record. (3) Working adult children needing time off: looked 16 Dec (needs-time-off-work-care-parent-illinois), no new evidence today. Verdict: empty sprint. Nothing built: the need is answered by three live pages, the group is small and low on the four numbers, and the channel was already worked. Reopen if a Search Console read shows queries about senior apartments or HUD buildings and more care, or a building's service coordinator replies asking for such a page."
+    },
     {
      "utc": "2026-12-26T01:30Z",
      "run": "cse_014eaiSdVK1oZywYHFjbLVvs",
@@ -81959,21 +81969,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens conversion, 23 Dec 01:45Z UTC. Walked the three commonest landings in the 16 Dec Search Console read (/guides/does-medicare-pay-for-senior-care/, /guides/va-caregiver-support-program/, /guides/illinois-benefit-access-program/) on a phone (iPhone 13 profile) and a 1366px laptop, each to the assessment and to /?tour=form#plan-visit. FACT: all 200, no horizontal overflow, no script errors; the assessment opens at the top of the home page; the tour form shows with 6 visible fields and its no-details-needed explanation. FACT: on the Medicare guide the only tour link sits near the end (about 74% down the page on a phone); the VA and Benefit Access guides carry assessment links only, no tour link. HYPOTHESIS: these three landings bring benefit seekers, not families choosing a community, so doubling them moves visitors, not tour-form views; a tour ask added there would be a conversion change argued from 6 views, which the owner ruled out on 16 Dec (review at 25, 50 and 100 genuine tour-form views). Enough views to judge the ask: the owner's 25 genuine tour-form views first. Nothing clearly at fault, nothing built: an empty sprint."
-    },
-    {
-     "utc": "2026-12-23T01:19Z",
-     "run": "cse_014eaiSciTkjo8HcNsc3RXAZ",
-     "lens": "channels",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:471",
-      "packet:ops/proposals/walled-read-new-trier-2026-12-23.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 2,
-     "quick": false,
-     "result": "LAB LOOK, lens channels, 23 Dec 2026 (cse_014eaiSciTkjo8HcNsc3RXAZ). Question of my own inside the lens: when a family looks for help with an older parent in Winnetka (and the New Trier towns), what do they find, and which keeper's page could carry us? Sources read today: web search \"Winnetka IL senior services help for elderly parent\" (results: private home-care agencies, caring.com, care.com, a Patch photo caption on North Shore Senior Center; no public office page); web search on New Trier Township senior services (third-party listings: Dial-A-Ride ride discount, escorted medical rides, Township-funded benefits help; the Township's own site 403 to curl, Chrome UA and WebFetch); the Village of Winnetka's Police, FAQ, Resources, Walk-In, Medications, Sharps, Vacation Watch, Knox Box and Transit pages (all 200; no senior page, no taxi subsidy). FACT: the local results page for this search holds no public who-to-call page, so the Winnetka page (#471) fills a real gap; HYPOTHESIS: it can rank for '[town] senior services' as Skokie began to (positions 11 and 27 on 20 Dec). Candidate moves: (1) BUILT: the Winnetka who-to-call page, reviewed and verified, PR #471; (2) BUILT: verify-our-line reply to the Village's communications office em-1224w07 (answered us 16 Dec), to go when the page is live; (3) BUILT: a walled read request for the supervising session (New Trier Township's Dial-A-Ride, escorted rides, assistance pages) that would let Wilmette and Winnetka name the Township and open Glencoe and Kenilworth; ops/proposals/walled-read-new-trier-2026-12-23.md, NEXT.md section 4, growth.json. (4) Not taken: a Northfield page (Northfield Township and North Shore Senior Center already on the Northbrook page: near-duplicate risk until the 23 and 30 Dec reads say town pages are found). Read date: the Search Console read nearest 30 Dec for 'winnetka senior services' and the town pages; stop rule: as TOWN-PAGES stop_when (no click, listing or post visitor from any town page beyond Evanston by the read nearest 13 Jan 2027)."
     }
    ],
    "lenses": [
@@ -82124,9 +82119,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 5,
-    "empty_minutes": 0,
-    "last_utc": "2026-12-26T01:30Z",
+    "empty_streak": 6,
+    "empty_minutes": 1,
+    "last_utc": "2026-12-26T02:00Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
