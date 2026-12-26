@@ -118,7 +118,7 @@ h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: 17pt; line-hei
 <div class="t">Scan to open the guide and its current one-page sheet, or type<br><a class="site" href="${url}">${esc(shown).replace(/\//g, "/<wbr>")}</a></div></div>
 <p class="dates"><b>Checked on</b> ${esc(c.checked)}. <b>Good through</b> ${esc(c.good)}. ${esc(LINK_LINE)}</p>
 <div class="box"><h2>What this is</h2>
-<p>${esc(c.basis)} No sign-up, no form, nothing sold. Educational only, not legal or medical advice.</p>
+<p>${esc(c.basis)} No sign-up needed. Educational only, not legal or medical advice.</p>
 <p>${esc(DEFAULT_LINE)}</p></div>
 </body></html>`;
 }

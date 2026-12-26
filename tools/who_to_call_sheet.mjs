@@ -176,7 +176,7 @@ ${sections}
   <div class="r"><a class="site" href="${GUIDE_URL}">evanstonseniorcareguide.com</a><br>
   Free, sourced guides on senior care. The full version of this sheet, &ldquo;Who to call in Evanston,&rdquo; says what each office does, eligibility and the next step.<br>
   <div class="box"><b>Checked on</b> ${CHECKED}. <b>Good through</b> ${GOOD_THROUGH}. ${esc(LINK_LINE)}<br>
-  <b>What this is.</b> Every number is from the public pages listed at left, dated above. No sign-up needed and nothing sold on this sheet; the tour line below is the only link to a form, and it is optional.
+  <b>What this is.</b> Every number is from the public pages listed at left, dated above. No sign-up needed.
   Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication. It ranks no community. Educational only, not legal or medical advice.</div>
   <a class="tour" href="${TOUR_URI}">${esc(TOUR_LINE)}</a></div>
 </div>

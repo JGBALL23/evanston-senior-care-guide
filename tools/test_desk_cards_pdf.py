@@ -7,8 +7,8 @@ card), and says SKIP for that one check otherwise. Checks, for each card in
 tools/desk_cards.mjs: one 4.25 x 5.5 inch page under 200 KB that poppler
 reads with no warnings; it prints the question /for-organizations/ prints,
 Checked on and Good through (the sheet's own dates), the LINK_LINE of
-tools/sheet_dates.mjs, a "What this is" box with "No sign-up, no
-form, nothing sold." and the default disclosure word for word; it names no
+tools/sheet_dates.mjs, a "What this is" box with "No sign-up
+needed." (the words of the re-cut of 26 Dec 2026) and the default disclosure word for word; it names no
 community and prints no phone number; its link and its QR code open the
 guide page with the card's own ref tag, and that page offers the sheet;
 /for-organizations/ offers the card. For each sheet: it prints Checked on
@@ -85,7 +85,10 @@ for c in M["cards"]:
     check("Checked on is the sheet's date", "Checked on %s." % c["checked"] in t, c["checked"])
     check("Good through is the sheet's date", "Good through %s." % c["good"] in t, c["good"])
     check("the line on the current one", LINK_LINE in t)
-    check("a What this is box", "WHAT THIS IS" in t and "No sign-up, no form, nothing sold." in t)
+    # 26 Dec 2026 (re-cut of #559 on main 330cc454, supervising session's review):
+    # "No sign-up, no form, nothing sold." became "No sign-up needed."; what the
+    # guide says about selling is the owner's to word.
+    check("a What this is box", "WHAT THIS IS" in t and "No sign-up needed." in t)
     check("the default disclosure, word for word", DEFAULT_LINE in t)
     check("names no community", not re.search(r"westminster|presbyterian|trulee|three crowns|mather|king home|merion", t, re.I))
     check("no phone number", not re.search(r"\d{3}-\d{3}-\d{4}", t))
@@ -121,7 +124,9 @@ for f, checked, good in M["sheets"]:
     check(f + ": the line on where the current one is", line in t)
     if line == ORGS_LINE:
         check(f + ": /for-organizations/ offers it", ('href="/downloads/%s"' % f) in forg)
-    check(f + ": a What this is box", "What this is." in t and "No sign-up needed and nothing sold on this sheet; the tour line below is the only link to a form, and it is optional." in t)
+    # 26 Dec 2026 (re-cut of #559): the box ends "No sign-up needed."; the sentence on
+    # selling and on how the tour line is offered is the owner's to word.
+    check(f + ": a What this is box", "What this is." in t and "No sign-up needed." in t and "nothing sold" not in t)
 
 print(("PASS" if not fails else "FAIL") + " test_desk_cards_pdf: %d failure(s)" % fails)
 sys.exit(1 if fails else 0)
