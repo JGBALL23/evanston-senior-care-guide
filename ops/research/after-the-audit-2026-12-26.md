@@ -12,7 +12,7 @@ Every post on record (ops/state.json posts) beside the visits the tag record hol
 |---|---|---|
 | Tour checklist | 7 (Rogers Park), 4 (Lake Forest), 2 (North Shore, the operator's record of 15 Nov; one possibly the owner's own visit), 1 (Glenview, declined) | Checklist opens: 2 on 15 Nov by the operator's record, 1 on 29 Nov. Tour-question views on both checklist days |
 | The six questions | 7, 5, 4, 3, 3 | No assessment start |
-| A link to a guide | 1 to 3; 4 or more for the family-meeting post of 26 Dec | None |
+| A link to a guide | 1 to 3; 4 or more arrivals from Facebook on the page of the family-meeting post of 26 Dec, which was still with the group's admins at the last look (15:35Z): to be confirmed as members' at the operator's evening pass | None |
 | A question with no link | not measurable by visits | |
 
 The plan for 27 Dec to 8 Jan, the busy fortnight, held five guide links and no checklist until 19 Jan, because assumption 12 had read the checklist posts as 0. Changed in ops/operator/NEXT.md section 1, inside the owner's limits (one post a day, one per group in seven days, seven in seven days):
