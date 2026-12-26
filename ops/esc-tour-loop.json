@@ -47680,7 +47680,8 @@
     "ref": "ops/cloud.json scoreboard, ops/operator/verify_funnel.py, ops/operator/metrics_check.py"
    },
    "done_utc": "2026-12-26T17:44Z",
-   "minutes": 3
+   "minutes": 3,
+   "correction": "26 Dec 18:1xZ (same session, lab operations): the window was then aligned to the helper's instead (28 Chicago days ending today, a date without a row unread), and scorecard.py with it: all four reports say 108 on 26 Dec, not 109."
   },
   {
    "id": "ACQ-1838",
@@ -48823,23 +48824,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbyAGH61nqh5ySWa3T",
-   "utc": "2026-12-26T17:46Z",
+   "utc": "2026-12-26T17:49Z",
    "since_utc": "2026-12-26T17:42Z",
    "stock_ready_start": 63,
    "time_s": {
     "tasks": 244,
-    "planning": 86
+    "planning": 86,
+    "lab": 141
    },
-   "mark_utc": "2026-12-26T17:47:30Z",
-   "productive_min": 5,
+   "mark_utc": "2026-12-26T17:49:51Z",
+   "productive_min": 7,
    "deliverables": [
     "data:ops/cloud.json scoreboard, ops/operator/verify_funnel.py, ops/operator/metrics_check.py",
-    "research_report:ops/research/reread-per-tag-decisions-2026-12-26.md"
-   ],
-   "current": {
-    "what": "plan:technical",
-    "since_utc": "2026-12-26T17:46Z"
-   }
+    "research_report:ops/research/reread-per-tag-decisions-2026-12-26.md",
+    "lab:operations built packet:ops/improve/proposals/2026-12-26-fb-tags-and-one-window.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"
@@ -81874,10 +81873,10 @@
      "marker": null
     },
     "operations": {
-     "last_utc": "2026-12-25T17:37Z",
-     "run": "cse_014eaiSbVxuAqdTD22pRU6k5",
+     "last_utc": "2026-12-26T17:49Z",
+     "run": "cse_014eaiSbyAGH61nqh5ySWa3T",
      "project": null,
-     "result": "Lens operations, 25 Dec 2026 (cse_014eaiSbVxuAqdTD22pRU6k5). Yesterday's change: no worker change under test in planner/improve/log since 22 Dec, so there is nothing to keep, correct or undo. The cost found today: the operator's post table and growth.json had 8 ready posts dated minutes inside the rule 'each group at least 7 days apart' (state.json posting_cap). That was rework waiting to happen: a post refused by the rule, or a rule broken in the owner's name. Nothing checked it, because each pass re-dated rows by hand. Built: ops/tools/post_gap_check.py (read only; exit 1 when a post is ear…",
+     "result": "Lab look, lens operations, 26 Dec 2026 17:5x-18:1xZ, cse_014eaiSbyAGH61nqh5ySWa3T. Yesterday's change judged: none in planner/improve/log under test since 23 Dec. Costliest habit of the last day found in this session's own work: four reports gave '28 days' three meanings (helper and verify_funnel 108, metrics_check and scorecard 109), so every number in a report had to be reconciled by hand before use (ACQ-1837 itself spent a third of its time on it). Fixed: verify_funnel, metrics_check and scorecard now use the helper's window (28 Chicago days ending today, a date without a row counted unrea…",
      "marker": null
     },
     "model": {
@@ -81889,6 +81888,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-26T17:49Z",
+     "run": "cse_014eaiSbyAGH61nqh5ySWa3T",
+     "lens": "operations",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/improve/proposals/2026-12-26-fb-tags-and-one-window.md"
+     ],
+     "beyond_cadence": false,
+     "minutes": 1,
+     "quick": false,
+     "result": "Lab look, lens operations, 26 Dec 2026 17:5x-18:1xZ, cse_014eaiSbyAGH61nqh5ySWa3T. Yesterday's change judged: none in planner/improve/log under test since 23 Dec. Costliest habit of the last day found in this session's own work: four reports gave '28 days' three meanings (helper and verify_funnel 108, metrics_check and scorecard 109), so every number in a report had to be reconciled by hand before use (ACQ-1837 itself spent a third of its time on it). Fixed: verify_funnel, metrics_check and scorecard now use the helper's window (28 Chicago days ending today, a date without a row counted unread); all say 108 on 26 Dec and the 'two-reports' warning is gone. Second finding, proposed not built: the checks' tag pattern lacks fb-, so Facebook post landings are invisible to them, and adding it naively counts two zero-visit rows as landings (ops/improve/proposals/2026-12-26-fb-tags-and-one-window.md). Efficiency read: 25 sessions in 24 h, 16 of them closed no-worthwhile-work, status 32.6K characters per call."
+    },
     {
      "utc": "2026-12-26T17:17Z",
      "run": "cse_014eaiSaYdN7qKUmFcvCoYaa",
@@ -82624,18 +82637,6 @@
      "minutes": 0,
      "quick": true,
      "result": "23 Dec 14:4xZ, lens open-field. Transfers weighed: (1) how booked-visit businesses win a first visit (open houses with dated RSVPs): a neutral calendar of North Shore community open houses would name communities, which is Line D and waits for the owner; (2) the week before first contact: families look up a named community's record, cost and reviews; the record pages (#432 to #438, hub #439, ACQ-1435) already exist and wait for the owner's yes by name; (3) a decision trigger outside care (Cook County senior exemptions and the senior freeze, which reach every older homeowner): already cited in live guides and in ops/research (lab-calendar-2026-12-18, illinois-2027-laws-gap-scan). No idea found that is in no file and testable today without the owner. The look converges on the stated constraint: the plays that reach families at a decision wait for the owner's lines C, D, F and the way of earning."
-    },
-    {
-     "utc": "2026-12-23T14:03Z",
-     "run": "cse_014eaiScLnH8yrxSeRQJKyvc",
-     "lens": "calendar",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 1,
-     "quick": true,
-     "result": "Calendar lens, 23 Dec 2026 (14:0xZ to 14:1xZ), cse_014eaiScLnH8yrxSeRQJKyvc. Question: which dated moment in the next 75 days leaves a live page wrong or a family need unplanned? Sources read today: ilaging.illinois.gov/benefitsaccess.html and its eligibility FAQ page (200): income limits $33,562 / $44,533 / $55,500, 'Income limit increase effective 1/1/2020', no 2027 change posted; the live guide illinois-benefit-access-program (the site's best search page, 438 impressions at position 18 in the 16 Dec read) prints the same figures. medicare.gov/basics/costs/help/drug-costs (200): Extra Help 2027 figures ($5.80, $14.40, $2,400 cap, $4.90 QMB) equal those on the two live guides that print them. cookcountyassessoril.gov/exemptions (200): still the 2026 season (applications after 15 May 2026 as certificates of error; office reopens 28 Dec); the 2027 filing period is not posted, so the banked post P-TAX-EXEMPT stays on its watch. evanstonseniorcareguide.com sitemap crawl (145 pages, all 200). Candidates weighed: (1) a 1 January correction on the Benefit Access page: none needed, figures current; (2) Extra Help / Part D cap 2027: already on 2027 figures; (3) Cook County senior exemption season post: its trigger (the Assessor's 2027 dates) has not happened; (4) other 1 January figures (Medicare Part A/B, SNF coinsurance, HFS room and board, spousal standards): already printed beside the 2026 ones in build-guides.py (ACQ-043, ACQ-201, ACQ-213). Verdict: empty sprint. The dated moments of the next 75 days are covered by live pages or by banked items waiting for their official trigger; nothing to build that would move a number."
     }
    ],
    "lenses": [
@@ -82786,9 +82787,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
+    "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-26T17:17Z",
+    "last_utc": "2026-12-26T17:49Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },

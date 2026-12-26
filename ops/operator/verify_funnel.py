@@ -124,10 +124,14 @@ def main():
                       tags_with_visits_on_file=r['tagged'], tagged_visits=r['visits'], tour_path_steps=r['steps'])
     def journey(days=28):
         sb = cloud.get('scoreboard') or {}; rows = sb.get('daily') or []
-        # 26 Dec 2026 (ACQ-1837): one definition of '28 days' for every report: the 28 Chicago days ending on the newest
-        # daily row (ops/operator/metrics_check.py uses the same). It was the 28 UTC days ending today, which left a day out.
-        newest = max((str(r.get('date_chicago', '')) for r in rows if isinstance(r, dict)), default='')
-        end = dt.date.fromisoformat(newest) if newest else dt.date.today()
+        # 26 Dec 2026 (ACQ-1837): one definition of '28 days' for every report, the helper's (ops/loopctl.py
+        # outcomes_view): the 28 Chicago days ending on today's Chicago date, a day without a row counted as unread.
+        # It was the 28 UTC days ending today; ops/operator/metrics_check.py uses the same window.
+        try:
+            from zoneinfo import ZoneInfo
+            end = dt.datetime.now(ZoneInfo('America/Chicago')).date()
+        except Exception:
+            end = (dt.datetime.utcnow() - dt.timedelta(hours=6)).date()
         cut = (end - dt.timedelta(days=days - 1)).isoformat()
         tot = collections.Counter()
         for r in rows if isinstance(rows, list) else []:

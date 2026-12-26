@@ -39,17 +39,26 @@ def journey():
     except Exception: return {}
 
 def window(daily, days, end=None):
-    """Sums over the last `days` Chicago dates that have a row; a None is an unread day for that count."""
+    """Sums over the `days` Chicago dates ending on `end` (default: today's Chicago date); a None is an unread day for
+    that count. 26 Dec 2026 (ACQ-1837): one window for every report, the helper's (ops/loopctl.py outcomes_view),
+    verify_funnel.py's and metrics_check.py's. It was the last `days` rows, which reached back past a day with no row."""
+    import datetime as _d
     rows = sorted([r for r in daily if r.get("date_chicago")], key=lambda r: r["date_chicago"])
-    if end: rows = [r for r in rows if r["date_chicago"] <= end]
-    rows = rows[-days:]
+    if not end:
+        try:
+            from zoneinfo import ZoneInfo
+            end = _d.datetime.now(ZoneInfo("America/Chicago")).date().isoformat()
+        except Exception:
+            end = (_d.datetime.utcnow() - _d.timedelta(hours=6)).date().isoformat()
+    cut = (_d.date.fromisoformat(end) - _d.timedelta(days=days - 1)).isoformat()
+    rows = [r for r in rows if cut <= r["date_chicago"] <= end]
     out = {"from": rows[0]["date_chicago"] if rows else None, "to": rows[-1]["date_chicago"] if rows else None}
     for k in ("genuine_visitors", "assessment_starts", "assessment_completions", "tour_form_views", "tour_requests", "checklist_opens",
               "evanston_page_loads", "community_site_clicks"):
         vals = [r.get(k) for r in rows]
         out[k] = sum(v for v in vals if isinstance(v, (int, float)))
         out[k + "_days_read"] = sum(1 for v in vals if isinstance(v, (int, float)))
-    out["days"] = len(rows)
+    out["days"] = days   # a date with no row is a day not read (ACQ-1837)
     return out
 
 def agg(queries, test):

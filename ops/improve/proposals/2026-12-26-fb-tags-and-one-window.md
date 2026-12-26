@@ -1,0 +1,9 @@
+# Facebook tags in the measurement checks, and one 28-day window (26 Dec 2026)
+
+Worker session cse_014eaiSbyAGH61nqh5ySWa3T, lab lens operations, after ACQ-1837 and ACQ-1838.
+
+## Done in this session (inside the monitoring files)
+One window for "28 days": `ops/operator/verify_funnel.py` (journey), `ops/operator/metrics_check.py` and `ops/operator/scorecard.py` (window) now use the helper's own window (`ops/loopctl.py outcomes_view`): the 28 Chicago days ending on today's Chicago date, a date with no row counted as unread. Before: the helper and verify_funnel said 108 (two different calendars that happened to agree today), metrics_check and the scorecard said 109 (the last 28 rows, which reach back past a missing day). Now all four say 108 on 26 Dec, and the scorecard says "21 of 28 days read" instead of "of 27". Undo: restore the three files from the commit before this one.
+
+## For the supervising session (not changed: it alters what your checks report)
+`metrics_check.py` and `verify_funnel.py` match tags with `(em|ls|sheet|card|hol|hsp|tue|uby)-`: Facebook post tags (`fb-`) never reach `landings_by_tag`. Measured: adding `fb-` finds 13 post tags in the day notes (fb-rp-1122 23 Nov, fb-lkf-1129 29 Nov, fb-wnk-1201 1 Dec, fb-edg-1212 24 Dec, and others). But two of them are false landings under the note parser: fb-rp-1130 (30 Nov: '0 beacons of any kind; ... 9 fbclid' fetches) and fb-evsk-1202 (2 Dec: '0 beacons; ... 2 browser fbclid fetches'). So `fb-` was not added here. Recommendation: add `fb-` together with `fbclid|0 beacons|0 genuine` in NOT_A_VISIT, or better, wait for tags_active on each row (ACQ-1820), which makes the note parser unnecessary from that day on. Number it should move: post tags with a recorded landing visible to the checks, 0 today. Test: `--selftest` plus a made-up row naming an fb tag beside '0 beacons'.
