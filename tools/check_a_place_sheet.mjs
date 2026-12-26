@@ -48,7 +48,9 @@ export const SENTENCES = [
   ["The Department’s Nursing Home Hotline, 800-252-4343, runs 24 hours a day.", N],
   ["The Illinois Department of Public Health licenses it, and the law calls for an unannounced state visit to each establishment every year.", I],
   ["Check that the community appears on the department’s online list of licensed establishments, linked from its assisted living page.", I],
+  ["A supportive living community, Illinois’s Medicaid alternative to nursing home care, is not licensed under that law and will not be on that list; the Illinois Department of Healthcare and Family Services runs the Supportive Living Program.", I],
   ["Then ask to see its most recent state survey results and any statement of correction still in effect.", I],
+  ["Illinois rules require it to make these available for review.", I],
   ["The rule is written for residents, so a community may not have to show a family before move-in.", I],
   ["Ask anyway, and ask how each finding was corrected.", I],
   ["Ask which license it operates under, and check that record as above.", I],
@@ -59,7 +61,7 @@ export const SENTENCES = [
   ["A finding from four years ago under different management is weaker evidence than one from last quarter.", I],
   ["Correction is normal.", I],
   ["Repetition is the problem.", I],
-  ["A community missing from one quarter’s report had no state action listed that quarter.", I],
+  ["A nursing home missing from one quarter’s report of violators had no state action listed that quarter.", I],
   ["That is not the same as a clean record.", I],
   ["Print the record and ask the community about a specific finding on your visit.", I],
   ["How they answer tells you as much as the finding did.", I],
@@ -108,21 +110,21 @@ ${list("quarterly")}
 <p>${s(8)}</p>
 
 <h2>ASSISTED LIVING</h2>
-<p>${s(9, 10)}</p>
+<p>${s(9, 10, 11)}</p>
 ${list("assisted")}
-<p>${s(11, 12, 13)}</p>
+<p>${s(12, 13, 14, 15)}</p>
 
 <h2>MEMORY CARE</h2>
-<p>${s(14, 15, 16)}</p>
+<p>${s(16, 17, 18)}</p>
 
 <h2>INDEPENDENT LIVING</h2>
-<p>${s(17, 18)}</p>
+<p>${s(19, 20)}</p>
 
 <h2>READING A RECORD</h2>
-<p><span class="tick"></span>${s(19)}</p>
-<p><span class="tick"></span>${s(20, 21)}</p>
+<p><span class="tick"></span>${s(21)}</p>
 <p><span class="tick"></span>${s(22, 23)}</p>
 <p><span class="tick"></span>${s(24, 25)}</p>
+<p><span class="tick"></span>${s(26, 27)}</p>
 
 <div class="foot">
   <a class="site" href="${GUIDE_URL}">evanstonseniorcareguide.com/guides/${GUIDE}</a><br>
