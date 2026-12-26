@@ -226,6 +226,11 @@ const PRIMARY_HOSTS = [
   // site for its own police and fire services. Named under Tests changed in
   // the review pull request.
   "northfieldil.org",     // Village of Northfield, its own services only
+  // illinoisattorneygeneral.gov added 2026-12-25 by the ESCG worker (ACQ-1776)
+  // under the owner's source rule of 15 Dec 2026: the Illinois Attorney
+  // General, a state office, cited on its own site for its own Senior Citizens
+  // Consumer Fraud Helpline. Named under Tests changed in the review pull request.
+  "illinoisattorneygeneral.gov", // Illinois Attorney General, its own helpline only
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
@@ -382,6 +387,19 @@ const OWN_SERVICE_SOURCES = {
     // phone only. Named under 'Tests changed' in its review pull request;
     // drop this path and the section that cites it to leave it out.
     "cje.net/wp-content/uploads/2026/06/1622_ADS_CareCollective"],
+
+  // Free and low-cost legal help page (ESCG worker ACQ-1776, 25 Dec 2026):
+  // Legal Aid Chicago, the Center for Disability and Elder Law, CARPLS, Chicago
+  // Volunteer Legal Services, the Chicago Bar Association's Lawyer Referral
+  // Service and Illinois Legal Aid Online, each one's own pages, for its own
+  // service, who it serves, what it costs and how to reach it, never a rule or
+  // a statement of law. Named under 'Tests changed' in its review pull
+  // request; drop this entry and the guide to leave it out.
+  "free-legal-help-older-parent-cook-county": ["legalaidchicago.org/get-help/",
+    "cdelaw.org/legal-help", "cdelaw.org/how-to-qualify-request-help",
+    "carpls.org/services/cook-county-hotline/", "cvls.org/get-legal-help/",
+    "chicagobar.org/CBA/Legal_Help_for_the_Public/Lawyer_Referral_Service.aspx",
+    "illinoislegalaid.org/legal-information/population/senior-60-years-or-older"],
 };
 function isOwnServiceSource(slug, href) {
   const m = /^https?:\/\/([^/"?#]+)(\/[^"?#]*)?/.exec(String(href).replace(/^href="/, ""));
@@ -2647,6 +2665,8 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "wnpld.org": "Winnetka-Northfield Public Library District",
     // 25 Dec 2026 (ESCG worker, TOWN-PAGES): northfieldil.org joined PRIMARY_HOSTS.
     "northfieldil.org": "Village of Northfield",
+    // 25 Dec 2026 (ESCG worker ACQ-1776): illinoisattorneygeneral.gov joined PRIMARY_HOSTS.
+    "illinoisattorneygeneral.gov": "Illinois Attorney General",
   };
   const unnamed = PRIMARY_HOSTS.filter((d) => !NAMED[d] || mt.indexOf(NAMED[d]) === -1);
   check("methodology page names every kind of source the gate lets through", unnamed.length === 0, unnamed.join(" "));
