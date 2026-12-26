@@ -190,7 +190,11 @@ INTRO_HELD = {
 }
 HELD_OWN = {"assisted": [("/guides/licensed-assisted-living-evanston-idph-list/",
                           "guides/licensed-assisted-living-evanston-idph-list/index.html",
-                          "Licensed assisted living in Evanston: the State&rsquo;s list")]}
+                          "Licensed assisted living in Evanston: the State&rsquo;s list")],
+            # 26 Dec 2026 (ESCG worker ACQ-1841): the memory care visit questions, one printable page.
+            "memory": [("/downloads/memory-care-visit-questions.pdf",
+                        "downloads/memory-care-visit-questions.pdf",
+                        "Questions to ask on a memory care visit, with the Illinois rule behind each (one-page PDF)")]}
 HELD_PUBLIC = {"assisted": ("idph", "The State&rsquo;s facility lookup (Illinois Department of Public Health)"),
                "memory": ("idph", "The State&rsquo;s facility lookup (Illinois Department of Public Health)"),
                "nursing": ("care_compare", "Medicare Care Compare (search Evanston, IL, and choose nursing homes)")}

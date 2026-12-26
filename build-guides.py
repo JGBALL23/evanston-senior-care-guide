@@ -30191,11 +30191,14 @@ GUIDES = [
         "bridge": ("Knowing how memory care is licensed and checked in Evanston "
                    "does not settle whether your parent needs it yet, or whether "
                    "assisted living or more help at home would still do."),
-        "title": "Memory Care in Evanston, IL: How to Check, Compare and Pay",
-        "h1": "Memory care in Evanston, IL: how to check, compare and pay",
-        "desc": ("How Illinois licenses memory care, how to check an Evanston "
-                 "setting in the state's lookup and Medicare Care Compare, who "
-                 "pays, and whom to call."),
+        "title": "Memory Care Facilities in Evanston, IL: How to Check, Compare and Pay",
+        # 26 Dec 2026 (ESCG worker ACQ-1842): title, first heading and description in the
+        # words families type (41 of 62 memory care showings 18-25 Dec also say facility,
+        # facilities, community or communities; Search Console, read by the audit session).
+        "h1": "Memory care facilities in Evanston, IL: how to check, compare and pay",
+        "desc": ("How Illinois licenses memory care facilities and communities, how to "
+                 "check one in Evanston in the state's lookup or Care Compare, who pays, "
+                 "and whom to call."),
         "intent": "memory care evanston il / dementia care evanston / alzheimer's care evanston",
         "answer": ("<strong>Check the state&rsquo;s record first, then visit with "
                    "questions the record cannot answer.</strong> Memory care in an "
@@ -30240,7 +30243,15 @@ GUIDES = [
                 "of initial dementia training and three hours of annual dementia "
                 "training thereafter&rdquo;, and Alzheimer&rsquo;s services "
                 "supervisors in assisted living facilities must take &ldquo;12 "
-                "hours of annual dementia training&rdquo;. And Illinois has an "
+                "hours of annual dementia training&rdquo;. "
+                # 26 Dec 2026 (ESCG worker, recommended addition of
+                # ops/reviews/memory-care-visit-questions.md): the plan sets the same
+                # hours in skilled nursing facilities (a requirement of state law it reports).
+                "IDPH&rsquo;s plan says the same training is required of staff "
+                "serving people with dementia in a skilled nursing facility that "
+                "provides Alzheimer&rsquo;s or dementia services, and the same 12 "
+                "hours of Alzheimer&rsquo;s services supervisors in skilled nursing "
+                "facilities. And Illinois has an "
                 "Alzheimer&rsquo;s Disease and Related Dementias Special Care "
                 "Disclosure Act that &ldquo;requires licensed residential care "
                 "settings that provide specialized care to individuals with dementia "
@@ -30338,6 +30349,14 @@ GUIDES = [
                 "non-medication approaches as a first attempt to respond to "
                 "behavioral symptoms.</li>"
                 "</ul>",
+                # 26 Dec 2026 (ESCG worker ACQ-1841): the questions above, with the
+                # Illinois rule behind each, as a one-page printable
+                # (tools/memory_care_visit_sheet.mjs; test tools/test_memory_care_visit_pdf.py).
+                "<p>To take these questions on a visit, with the Illinois rule "
+                "behind each one and room for the answers, "
+                '<a href="/downloads/memory-care-visit-questions.pdf" '
+                'download="Memory-Care-Visit-Questions.pdf">print the one-page '
+                "memory care visit questions</a> (PDF, no email or sign-up).</p>",
                 "<p>For a fuller list of what to ask about price and contract terms, "
                 "see "
                 '<a href="/guides/assisted-living-quote-checklist-illinois/">the '
