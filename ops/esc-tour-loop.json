@@ -699,6 +699,36 @@
    "found_utc": "2026-12-26T15:17Z",
    "not_before_utc": "2026-12-27T15:30Z",
    "waiting_for": "#559 on main and the two card PDFs live"
+  },
+  {
+   "id": "ACQ-1837",
+   "task": "CLOSE THE GAPS THE MEASUREMENT CHECKS NAME. The owner, 26 Dec: 'Missing data must never silently become zero.' ops/operator/metrics_check.py now runs with every scorecard. Its warnings of 26 Dec, each with what would clear it: (1) unwatched-tags: 18 tags with a landing in the daily rows are not among the 29 the monitor reads: read every tag that has been given out, and write tags_active into each daily row (ACQ-1820) so the record no longer lives in prose. (2) search-period: the lists of pages and of searches carry no period: store the period with each list when it is read. (3) outreach-total: the scoreboard's totals say 593 emails and 56 answers, the record of actions says 592 and 61: find which is right and make one follow from the other. (4) two-reports: verify_funnel.py and the scorecard mean different windows by '28 days': one definition. (5) mixed-methods: the daily visits series changed its way of counting on 16 and 24 Dec, and 5 of the 8 days from 16 to 23 Dec were never read; those days cannot be recovered from the host (24 hours kept): mark them lost in the scoreboard's note rather than leaving a gap that sums as nothing, and keep one method from here on. (6) When a new report is written, it reads the daily rows, never metrics.per_tag, which is the current window only; say so beside per_tag in cloud.json. Run the checks before a number is used to decide anything; an ERROR means the number is not to be used as printed.",
+   "workstream": "monitor",
+   "lane": "measurement",
+   "source": "audit",
+   "key": "close-measurement-gaps-20261226",
+   "priority": 1,
+   "evidence": "python3 ops/operator/metrics_check.py, 26 Dec: 0 errors, 11 warnings. ops/research/metrics-audit-2026-12-26.md.",
+   "expected_tour_acquisition_value": "Decisions rest on what was read. The report of 24 Dec that said no organisation had brought a visit was wrong, and a strategy was being built on it.",
+   "executor": "worker (the monitor and the scoreboard) and the supervising session (its own reports)",
+   "done_when": "The checks print no warning that has a fix, and the note says which gaps are permanent.",
+   "status": "ready",
+   "found_utc": "2026-12-26T18:10Z"
+  },
+  {
+   "id": "ACQ-1838",
+   "task": "RE-READ THE DECISIONS THAT RESTED ON metrics.per_tag. The owner, 26 Dec: 'Reevaluate any previous strategic decisions affected by incorrect measurements.' metrics.per_tag holds the current monitoring window only; read days later it shows 0 for any tag, whatever the tag brought. Known uses: ops/GROWTH-LOOP.md rule 12 (12 Dec: 'reads 0 genuine visitors for the checklist posts fb-rp-1122 and fb-lkf-1129', posts of 23 and 29 Nov, read on 12 Dec; the daily notes name both tags on their days); ops/operator/NEXT.md, the Rogers Park note of 12 Dec and the yield check of 17 Dec; the numbered-against-prose post test in ops/growth.json ('genuine visitors per tag at +48 h and at +7 days, read from cloud.json metrics.per_tag'); any ledger entry whose result cites a tag's count. For each: read what the daily rows say (ops/operator/metrics_check.py holds landings_by_tag; the campaigns block holds the 24- and 48-hour reads made at the time), then write beside the decision one of three words with the evidence: STANDS, UNPROVEN, or REVERSED. A decision that is unproven is not thereby wrong: say what would prove it. Do not stop a channel while re-reading it.",
+   "workstream": "strategy",
+   "lane": "measurement",
+   "source": "audit",
+   "key": "reread-decisions-on-per-tag-20261226",
+   "priority": 2,
+   "evidence": "ops/cloud.json: metrics.window_utc is one window; fb-edg-1212, a post of 12 Dec, is named with page loads in the row of 24 Dec. ops/research/metrics-audit-2026-12-26.md, 'Decisions to re-read'.",
+   "expected_tour_acquisition_value": "Which posts and hooks bring families is decided from what they brought, not from a window that had already closed.",
+   "executor": "worker (the reading) and the supervising session (the ledger and its own notes)",
+   "done_when": "Each named decision carries STANDS, UNPROVEN or REVERSED with its evidence.",
+   "status": "ready",
+   "found_utc": "2026-12-26T18:10Z"
   }
  ],
  "completed": [
@@ -86978,6 +87008,25 @@
    "applied": {
     "supervising session": "2026-12-26T15:53Z: read in full during the day block (it reached the branch at 15:44Z, while the package's pages were being announced). THE HOLD, for the operator: no message that offers a sheet, a card or a page to hand to families leaves for hospital or rehabilitation discharge staff until he says he has verified his employer's policies; at every round each item for that class is read for such an offer before it is sent, and a plain check of an organisation's own line goes on as his rules of 22 and 24 Dec allow. THE FIRST FIVE: at the round of Monday 28 Dec the organisations whose links already brought visits come first (task ACQ-1830), one note each. A personalized sheet is made only on an organisation's written request (task ACQ-1831). THE REPORT THAT SAID ZERO: the journey script was started by the supervising session on 24 Dec and its by-organisation sum, added that day, read a field the record does not have; the audit's correction is read and the supervising session uses the daily rows from here on."
    }
+  },
+  {
+   "utc": "2026-12-26T17:20Z",
+   "source": "the owner, in the audit chat (Sat 26 Dec 2026, 11:20 Chicago)",
+   "for": "supervising session and worker",
+   "recorded_by": "Claude, the audit session",
+   "note": "His sentences as he wrote them, all of them.",
+   "words": [
+    "Good catch.",
+    "Given that a broken report materially affected our understanding of the business, independently audit every metric that influences business decisions, including traffic, conversions, outreach, referrals, search performance and attribution.",
+    "Reconcile the reports against their underlying records.",
+    "Add automated checks that detect missing fields, contradictory totals and false zeros.",
+    "Missing data must never silently become zero.",
+    "Reevaluate any previous strategic decisions affected by incorrect measurements.",
+    "Distinguish recurring link activity from confirmed distribution and genuine family visits.",
+    "Continue acquisition and publication alongside this audit.",
+    "Do not pause productive work."
+   ],
+   "means": "The audit session's reading, not his words. It adds no rule for anyone's work; it changes what the reports print. (1) AUDITED (ops/research/metrics-audit-2026-12-26.md): the scorecard, verify_funnel.py and the scoreboard in ops/cloud.json, against each other and against the daily rows. Not reconciled, and said so: the host's own logs beyond 24 hours, Search Console itself, and the mailbox counts, which a session cannot re-read after the fact. (2) FOUND: no figure was wrong by much, several meant less than they said. Visits in the last 28 days were counted three different ways and 6 days were never read, so 'about three visitors a day' was the audit's own unsupported sentence. Two reports gave different '28 days'. 'Organisations that answered' is 52 offices, 42 mail domains or 37 not closed. 36 of 39 search clicks are on a page on file, 28 of them on statewide and national guides, 2 on local pages, 6 on the homepage; the audit had said 33. The scoreboard's totals say 593 emails and 56 answers where the record of actions says 592 and 61. 18 tags with a landing are not among the tags the monitor reads. (3) CHANGED: ops/operator/metrics_check.py (new, with a self-test) finds missing fields, totals that contradict each other and zeros that stand for 'not read'; it runs with every scorecard and its line is printed there. The scorecard and verify_funnel.py print 'unread' where a source was not read. (4) THREE KINDS KEPT APART in the scorecard: link activity (a landing on an email's tag, which may be the office itself), confirmed distribution (our link read on their own page or record), family visits (a landing on the tag of a sheet, a card or a listed link). The first milestone counts only the last two together. Today: link activity 5 organisations, 1 in two weeks; confirmed distribution 2; family visits on 2 tags, none in two weeks; so 0 of 5, not the 1 of 5 the audit printed at 15:38Z. (5) DECISIONS TO RE-READ (task in the queue): every rule or choice that cited metrics.per_tag, which holds the current window only. Nothing is paused meanwhile."
   }
  ],
  "strategy": {

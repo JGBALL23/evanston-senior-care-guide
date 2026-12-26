@@ -72,9 +72,20 @@ def main():
     first_ten = sum(1 for p in pages if p.get("position", 99) <= 10 and p.get("impressions", 0) >= 5)
     with_click = sum(1 for p in pages if p.get("clicks", 0) > 0)
     listings = len((sb.get("outside_links") or {}).get("listings") or []) or j.get("public_pages_that_list_us")
-    fam = [x for x in (sb.get("family_inquiries") or []) if isinstance(x, dict)]
-    tours_all = sum(r.get("tour_requests") or 0 for r in daily)
-    inquiries_total = tours_all + len(fam)
+    # 26 Dec 2026 (audit; owner: "Missing data must never silently become zero"). A figure whose source was not read
+    # prints as "unread". rd() is the 28-day sum or "unread"; the inquiry counts say how much of their record was read.
+    rd = lambda k: w[k] if w[k + "_days_read"] else "unread"
+    fam_list = sb.get("family_inquiries")
+    fam = [x for x in (fam_list or []) if isinstance(x, dict)]
+    tour_vals = [r.get("tour_requests") for r in daily]
+    tours_read = sum(1 for v in tour_vals if isinstance(v, (int, float)))
+    tours_all = sum(v for v in tour_vals if isinstance(v, (int, float)))
+    inquiries_known = bool(tours_read) and isinstance(fam_list, list)
+    inquiries_total = (tours_all + len(fam)) if inquiries_known else "unread"
+    methods = [d for d in ("2026-12-16", "2026-12-24") if w["from"] and w["from"] < d <= (w["to"] or "")]
+    mixed = (" (counted %d different ways in this window, so not one series: see the measurement checks)" % (len(methods) + 1)) if methods else ""
+    lists_read = bool(qs.get("queries"))
+    lv = lambda d, k: d[k] if lists_read else "unread"
     money = sb.get("money_note") or "kept in the private table (row BUSINESS SCORECARD, PRIVATE LINES)"
     today = datetime.datetime.now(datetime.timezone.utc)
     # the path: the current month if it has a row, otherwise the next one that has
@@ -95,14 +106,16 @@ def main():
     l7 = sc.get("last_7_days") or {}; p7 = sc.get("the_7_days_before") or {}
     week = (", %s in the last 7 days against %s the week before" % (l7.get("clicks"), p7.get("clicks"))) if l7 and p7 else ""
     lines = [
-     "1. Qualified family traffic: %s search clicks in 28 days (Search Console, %s%s); %s qualified visits on the scoreboard%s." % (
-         sc.get("clicks", "unread"), sc.get("period", "period unread"), week, w["genuine_visitors"], unread("genuine_visitors")),
+     "1. Qualified family traffic: %s search clicks in 28 days (Search Console, %s%s); %s qualified visits on the scoreboard%s%s." % (
+         sc.get("clicks", "unread"), sc.get("period", "period unread"), week, rd("genuine_visitors"), unread("genuine_visitors"), mixed),
      "2. High-intent search: families choosing a place near Evanston: %s impressions, %s clicks, position %s (%s searches on file); Medicare and assisted living: %s impressions, %s clicks, position %s; pages in the first ten places: %s, pages with a click: %s (lists read %s)." % (
-         local["impressions"], local["clicks"], local["position"], local["queries"], med["impressions"], med["clicks"], med["position"], first_ten, with_click, (pg.get("read_utc") or "unread")[:10]),
+         lv(local, "impressions"), lv(local, "clicks"), lv(local, "position"), lv(local, "queries"), lv(med, "impressions"), lv(med, "clicks"), lv(med, "position"),
+         first_ten if pages else "unread", with_click if pages else "unread", (pg.get("read_utc") or "unread")[:10]),
      "3. Distribution relationships: %s pages of other organisations list the guide (each read on the page); %s organisations have answered an email (%s messages); visits from other sites in 28 days: %s." % (
          listings, j.get("organisations_that_answered", "unread"), j.get("answers_from_people", "unread"), j.get("visits_from_other_sites", "unread")),
-     "4. Assessment: %s starts in 28 days%s; %s completions (on the scoreboard from 24 Dec 2026, %s of %s days read)." % (w["assessment_starts"], unread("assessment_starts"), w["assessment_completions"], w["assessment_completions_days_read"], w["days"]),
-     "5. Genuine inquiries: %s in all (tour requests %s, family questions by email %s); the first objective is ten." % (inquiries_total, tours_all, len(fam)),
+     "4. Assessment: %s starts in 28 days%s; %s completions (on the scoreboard from 24 Dec 2026, %s of %s days read)." % (rd("assessment_starts"), unread("assessment_starts"), rd("assessment_completions"), w["assessment_completions_days_read"], w["days"]),
+     "5. Genuine inquiries: %s in all (tour requests %s, read on %s of %s days; family questions by email %s); the first objective is ten." % (
+         inquiries_total, tours_all if tours_read else "unread", tours_read, len(tour_vals), len(fam) if isinstance(fam_list, list) else "unread"),
      "6. Tours and move-ins: none recorded (a tour or a move-in counts only when the owner or the community confirms it).",
      "7. Prospective paying customers: " + money + ".",
      "8. Revenue, expenses and profit: " + money + ".",
@@ -111,16 +124,19 @@ def main():
          ("With the owner's two decisions (path B) the month would read: inquiries %s, clicks from families choosing near Evanston %s." % (B.get("inquiries_total"), B.get("local_decision_clicks_28d"))) if B else ""),
     ]
     # The owner's three questions (25 Dec 2026), from the numbers above.
-    lc = local["clicks"] or 0
-    steps = (w["assessment_starts"] or 0) + (w["tour_form_views"] or 0)
+    lc = local["clicks"] if lists_read else None
+    steps_read = bool(w["assessment_starts_days_read"] and w["tour_form_views_days_read"])
+    steps = (w["assessment_starts"] + w["tour_form_views"]) if steps_read else None
     page_loads = ("%s in 28 days%s" % (w["evanston_page_loads"], unread("evanston_page_loads"))) if w["evanston_page_loads_days_read"] else "not on the scoreboard yet"
     site_clicks = ("%s in 28 days%s" % (w["community_site_clicks"], unread("community_site_clicks"))) if w["community_site_clicks_days_read"] else "not counted (the page that names communities is held)"
-    if not (qs.get("queries") or []):
+    if not lists_read:
         reading = "the search lists are unread, so the first question cannot be read."
+    elif lc and steps is None:
+        reading = "choosing families arrive (%s clicks) and the next steps were not read, so conversion cannot be read." % lc
     elif lc == 0:
         reading = ("the limit is traffic. Families choosing a place near Evanston are not reaching the site (%s impressions, no click, position %s), "
                    "so conversion cannot be judged yet: the visitors who do arrive came for a rule or a benefit." % (local["impressions"], local["position"]))
-    elif steps == 0 and inquiries_total == 0:
+    elif steps == 0 and inquiries_total == 0 and inquiries_known:
         reading = "the limit is conversion. Choosing families arrive (%s clicks in the period) and none has taken a next step." % lc
     else:
         reading = "choosing families arrive (%s clicks) and some take a next step (%s assessment starts and tour-form views in 28 days); compare each with last week and look at where they stop." % (lc, steps)
@@ -143,24 +159,35 @@ def main():
     # An organisation is counted here when its tags show landings in two or more weeks (verify_funnel.py
     # --by-organisation). That is the nearest thing the records hold to "active"; it is not yet proof of a family,
     # because a tag on an email link cannot tell the office from a family. The definition is the audit's, his to change.
+    # 26 Dec 2026, later the same day. The owner: "Distinguish recurring link activity from confirmed distribution and
+    # genuine family visits." So the first milestone counts only confirmed distribution whose family-facing link
+    # (a sheet, a desk card, a listed link) brought visits in two or more weeks; link activity is shown beside it and
+    # never counted as distribution. The measurement checks run with every scorecard.
     try:
-        rows = json.loads(subprocess.run([sys.executable, "-I", os.path.join(HERE, "verify_funnel.py"), "--by-organisation", "--json"],
-                                         capture_output=True, text=True, timeout=120).stdout)
-        active = "%s of 5" % sum(1 for r in rows if (r.get("weeks_with_a_landing") or 0) >= 2)
-        landed = sum(1 for r in rows if r.get("landing_days"))
+        mc = json.loads(subprocess.run([sys.executable, "-I", os.path.join(HERE, "metrics_check.py"), "--json"], capture_output=True, text=True, timeout=300).stdout)
+        k3, found = mc["three_kinds"], mc["findings"]
+        la, cd, fv = k3["link_activity"], k3["confirmed_distribution"], k3["family_visits"]
+        u = lambda v: "unread" if v is None else v
+        kinds = ("KEPT APART: link activity (a landing on an email's tag, which may be the office itself): %s organisations, %s in two or more weeks; "
+                 "confirmed distribution (our link read on their own page or record): %s; family visits (a landing on the tag of a sheet, a card or a listed link): "
+                 "%s tags, %s in two or more weeks." % (u(la["organisations_with_a_landing"]), u(la["in_two_or_more_weeks"]),
+                                                       u(cd["placements_read_on_the_organisation_s_own_page"]), fv["family_facing_tags_with_a_landing"], fv["in_two_or_more_weeks"]))
+        active = "%s of 5" % fv["in_two_or_more_weeks"]
+        errs = [f for f in found if f["level"] == "ERROR"]
+        checks = "MEASUREMENT CHECKS: %d errors, %d warnings (python3 ops/operator/metrics_check.py)%s" % (
+            len(errs), len(found) - len(errs), (". First error: " + errs[0]["text"]) if errs else ".")
     except Exception:
-        active, landed = "unread of 5", "unread"
-    milestones = ("MILESTONES (owner, 26 Dec 2026; markers, not limits): organisations whose links brought a visit in two or more weeks: %s "
-                  "(%s have brought one or more; a visit on an email's link may be the office itself); genuine family inquiries: %s of 10; "
-                  "first paying customer: not yet." % (active, landed, inquiries_total))
+        kinds, active, checks = "KEPT APART: unread (the measurement checks did not run).", "unread of 5", "MEASUREMENT CHECKS: DID NOT RUN. Treat every figure above as unchecked."
+    milestones = ("MILESTONES (owner, 26 Dec 2026; markers, not limits): active distributors %s (confirmed distribution whose family-facing link brought visits in two or more weeks); "
+                  "genuine family inquiries: %s of 10; first paying customer: not yet. %s\n%s" % (active, inquiries_total, kinds, checks))
     three = [
      "THE THREE QUESTIONS (owner, 25 Dec 2026), read every week:",
      "A. Are we attracting families actively looking for senior living? Searches of a family choosing a place near Evanston: %s impressions, %s clicks, position %s (%s searches on file)%s%s." % (
-         local["impressions"], local["clicks"], local["position"], local["queries"],
+         lv(local, "impressions"), lv(local, "clicks"), lv(local, "position"), lv(local, "queries"),
          ("; all search clicks: %s in the last 7 days against %s the week before" % (l7.get("clicks"), p7.get("clicks"))) if l7 and p7 else "",
          "; sent by other organisations: %s visits from other sites in 28 days, %s pages that list the guide" % (j.get("visits_from_other_sites", "unread"), listings)),
      "B. Are those families exploring and taking a next step? Loads of /senior-living-evanston/: %s; assessment starts %s, completions %s; tour-form views %s; clicks on to a community's own site: %s; inquiries %s. Handed on by others, week by week: %s." % (
-         page_loads, w["assessment_starts"], w["assessment_completions"], w["tour_form_views"], site_clicks, inquiries_total, handed_on),
+         page_loads, rd("assessment_starts"), rd("assessment_completions"), rd("tour_form_views"), site_clicks, inquiries_total, handed_on),
      "C. Can that demand become sustainable revenue? " + money + ".",
      "Reading (an aid, not a verdict): " + reading,
      milestones,

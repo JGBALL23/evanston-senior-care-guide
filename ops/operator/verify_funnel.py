@@ -126,9 +126,13 @@ def main():
         tot = collections.Counter()
         for r in rows if isinstance(rows, list) else []:
             if str(r.get('date_chicago', '')) < cut: continue
+            # 26 Dec 2026 (audit): a day that was not read is counted as unread, never added as 0.
+            if r.get('genuine_visitors') is None: tot['unread_days_visits'] += 1
             tot['qualified_visits'] += int(r.get('genuine_visitors') or 0)
             tot['from_other_sites'] += int((r.get('by_source') or {}).get('referral') or 0)
-            for k in ('assessment_starts', 'tour_form_views', 'tour_requests'): tot[k] += int(r.get(k) or 0)
+            for k in ('assessment_starts', 'tour_form_views', 'tour_requests'):
+                if r.get(k) is None: tot['unread_days_' + k] += 1
+                tot[k] += int(r.get(k) or 0)
         improved = sum(v['outcomes'].get('correction', 0) + v['outcomes'].get('addition', 0) for k, v in out.items() if 'VERIFY' in k)
         check_answers = sum(v['answered'] for k, v in out.items() if 'VERIFY' in k)
         domains = len({p.get('domain_sha256') for p in P})
@@ -139,7 +143,9 @@ def main():
                     check_answers=check_answers,
                     check_answers_that_improved_a_page=improved, public_pages_that_list_us=(sb.get('outside_links') or {}).get('placements_live'),
                     days=days, qualified_visits=tot['qualified_visits'], visits_from_other_sites=tot['from_other_sites'],
-                    assessment_starts=tot['assessment_starts'], tour_form_views=tot['tour_form_views'], inquiries=tot['tour_requests'])
+                    assessment_starts=tot['assessment_starts'], tour_form_views=tot['tour_form_views'], inquiries=tot['tour_requests'],
+                    days_not_read={'visits': tot['unread_days_visits'], 'assessment_starts': tot['unread_days_assessment_starts'],
+                                   'tour_form_views': tot['unread_days_tour_form_views'], 'tour_requests': tot['unread_days_tour_requests']})
     if a.by_thread:
         by_thread(a, st, g, E, answered_email); return
     if a.by_organisation:
