@@ -675,6 +675,21 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-26T00:24Z"
+  },
+  {
+   "id": "ACQ-1801",
+   "task": "Review blocked-from-visiting-elderly-parent-illinois (PR #553) under the review rules",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "followup",
+   "key": "review:blocked-from-visiting-elderly-parent-illinois",
+   "priority": 1,
+   "evidence": "PR #553, branch claude/blocked-visit-parent-20261226 at 03af908 (ACQ-1798 build)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/blocked-from-visiting-elderly-parent-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-26T00:25Z"
   }
  ],
  "completed": [
@@ -47883,7 +47898,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCos6dvEsELUES7K3",
-   "utc": "2026-12-26T00:24Z",
+   "utc": "2026-12-26T00:25Z",
    "since_utc": "2026-12-25T23:42Z",
    "stock_ready_start": 56,
    "time_s": {
@@ -47901,8 +47916,8 @@
     "verification:ops/reviews/hospital-caregiver-designation-illinois.md"
    ],
    "current": {
-    "what": "ACQ-1800",
-    "since_utc": "2026-12-26T00:24Z"
+    "what": "ACQ-1801",
+    "since_utc": "2026-12-26T00:25Z"
    }
   },
   "monitor": {
@@ -59565,9 +59580,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 24,
     "open_prs": [
-     552
+     552,
+     553
     ],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-25T23:44Z",
     "last_plan_result": "25 Dec 23:5xZ: demand study 2 rows left: 2, 4, 6 need ilga.gov (TLS fails from here; waiting), 11 and 12 need IDHS and ilsos.gov (no connection today); row 8 sources (insurance.illinois.gov, ilaging, medicare.gov) are allowed on drafts: +1 ACQ-1794.",
