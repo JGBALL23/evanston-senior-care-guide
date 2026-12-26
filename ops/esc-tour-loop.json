@@ -761,6 +761,24 @@
    "found_utc": "2026-12-26T18:56Z",
    "not_before_utc": "2027-01-03T00:00Z",
    "progress": "26 Dec 2026 (cse_014eaiSePGANvstXCPGf1V6P): (1) done in review PR #565, commit 1fc4df2: title 'Memory Care Facilities in Evanston, IL: How to Check, Compare and Pay', first heading and description ('memory care facilities and communities'); guide checks pass; checked by an independent reader (ops/reviews/memory-care-evanston-title.md: Corrections verified). (2) NOT done: the sentence on /assisted-living-evanston/ is the one PR #564 adds; it is edited once #564 is merged (not stacked on another session's PR). LEFT: (2) after #564 merges; the next two Search Console reads (period ending after the merge) for the six searches and the two 'near me' searches."
+  },
+  {
+   "id": "ACQ-1850",
+   "task": "Verify the corrections to desk-card-check-a-place (commit 59886ce on claude/desk-card-check-a-place-20261226, PR #568)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:desk-card-check-a-place:59886ce",
+   "priority": 1,
+   "evidence": "ops/reviews/desk-card-check-a-place.md C1, C2; commit 59886ce",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "ready",
+   "found_utc": "2026-12-26T23:11Z"
   }
  ],
  "completed": [
@@ -47953,6 +47971,34 @@
    },
    "done_utc": "2026-12-26T22:30Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1849",
+   "task": "Review desk-card-check-a-place under the review rules: the check-a-place desk card, the dates and What this is box on check-a-place-yourself.pdf and senior-living-evanston-where-to-look.pdf, the sheet's download link on /guides/check-illinois-inspection-records/ and the two /for-organizations/ lines, at commit 62bde5f on branch claude/desk-card-check-a-place-20261226.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:desk-card-check-a-place",
+   "priority": 1,
+   "evidence": "build commit 62bde5f on claude/desk-card-check-a-place-20261226 (ACQ-1826, cse_014eaiSbBvxBM78zqZKUdxHV)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/desk-card-check-a-place.md with its counts and verdict",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-26T23:04Z",
+   "result": "Independent reader (agent in this session) reviewed PR #568 at 62bde5f: packet ops/reviews/desk-card-check-a-place.md. Quotations checked: 0. Claims scope-checked: 22. Scope defects: 1. Corrections required: 2. Verdict: publish-ready after corrections. C1 (card overstated the sheet's scope) and C2 (download note source) applied in 59886ce; R1 not applied (sheet prints only live-guide sentences). Corrections go to a second reader (verify task).",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/desk-card-check-a-place.md"
+   },
+   "done_utc": "2026-12-26T23:11Z",
+   "minutes": 7
   }
  ],
  "blocked": [],
@@ -47963,7 +48009,7 @@
   "picked": "ACQ-1827 waiting_on_owner; ACQ-1848 done",
   "why": "Worked: #559 re-cut on main as #567, reader-verified; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec or merge of #567"
  },
- "last_verified_action": "ACQ-1848 done 2026-12-26T22:30Z: An independent reader (a fresh agent in this session) checked the four changed sentences in commit 146cfa8 on claude/desk-cards-recut-20261226: on both cards '…",
+ "last_verified_action": "ACQ-1849 done 2026-12-26T23:11Z: Independent reader (agent in this session) reviewed PR #568 at 62bde5f: packet ops/reviews/desk-card-check-a-place.md. Quotations checked: 0. Claims scope-chec…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49061,9 +49107,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbBvxBM78zqZKUdxHV",
-   "utc": "2026-12-26T22:57Z",
+   "utc": "2026-12-26T23:11Z",
    "since_utc": "2026-12-26T22:57Z",
-   "stock_ready_start": 65
+   "stock_ready_start": 65,
+   "productive_min": 7,
+   "deliverables": [
+    "review_packet:ops/reviews/desk-card-check-a-place.md"
+   ],
+   "time_s": {
+    "tasks": 845
+   },
+   "mark_utc": "2026-12-26T23:11:05Z",
+   "current": {
+    "what": "ACQ-1850",
+    "since_utc": "2026-12-26T23:11Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-26T20:31Z"
@@ -60483,9 +60541,8 @@
     "plan_cooldown_hours": 12,
     "open_prs": [
      518,
-     559,
      560,
-     562
+     568
     ],
     "owner_open": 11,
     "cooldown_until_utc": "",
