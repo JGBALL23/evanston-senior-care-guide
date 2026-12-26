@@ -48757,17 +48757,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXpH4c8wvMTRiQejY",
-   "utc": "2026-12-26T16:51Z",
+   "utc": "2026-12-26T16:54Z",
    "since_utc": "2026-12-26T16:49Z",
    "stock_ready_start": 63,
-   "current": {
-    "what": "plan:publish",
-    "since_utc": "2026-12-26T16:51Z"
-   },
    "time_s": {
-    "planning": 136
+    "planning": 136,
+    "lab": 161
    },
-   "mark_utc": "2026-12-26T16:51:16Z"
+   "mark_utc": "2026-12-26T16:53:57Z",
+   "productive_min": 1,
+   "deliverables": [
+    "lab:assumptions built packet:ops/research/assumption-other-visits-are-families-2026-12-26.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"
@@ -81815,10 +81816,10 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-25T17:59Z",
-     "run": "cse_014eaiScJD1AbEZ1dhTrvEPS",
+     "last_utc": "2026-12-26T16:53Z",
+     "run": "cse_014eaiSbXpH4c8wvMTRiQejY",
      "project": null,
-     "result": "Lens assumptions, 25 Dec 2026 (cse_014eaiScJD1AbEZ1dhTrvEPS). Taken: assumption 5, \"more guides bring more tours\", because today's whole build order (40 Illinois rule questions, about 30 answers in review or live) rests on it. Would show it false: guide readers who never reach a tour-path step. Looked at ops/cloud.json scoreboard.daily notes 16-24 Dec. FACT: about 20-25 browser home-page loads carried a guide's g-* tag from 18 to 24 Dec (page loads, not visitors). FACT: on the readable days after 16 Dec (17, 18, 24 Dec) there were 0 assessment starts and 0 genuine tour-form views; 19-23 Dec a…",
+     "result": "{\"result\": \"Assumption 24 (new): the visits counted as 'other' are families. Read one hourly timeseries of browser-class /styles.css loads (Netlify totals, 25 Dec 17:00Z to 26 Dec 16:52Z): 26 loads, 13 of them in the three hours when packages went live and were checked (25 Dec 19Z, 26 Dec 14Z, 15Z). CHANGED as a hypothesis: part of 'other' (63% of the 28-day qualified count) may be our own live checks; who cannot be confirmed inside the privacy rule. Written: ops/research/assumption-other-visits-are-families-2026-12-26.md, assumption 24 in ops/GROWTH-LOOP.md, proposal ops/improve/proposals/20…",
      "marker": null
     },
     "operations": {
@@ -81837,6 +81838,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-26T16:53Z",
+     "run": "cse_014eaiSbXpH4c8wvMTRiQejY",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/research/assumption-other-visits-are-families-2026-12-26.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "{\"result\": \"Assumption 24 (new): the visits counted as 'other' are families. Read one hourly timeseries of browser-class /styles.css loads (Netlify totals, 25 Dec 17:00Z to 26 Dec 16:52Z): 26 loads, 13 of them in the three hours when packages went live and were checked (25 Dec 19Z, 26 Dec 14Z, 15Z). CHANGED as a hypothesis: part of 'other' (63% of the 28-day qualified count) may be our own live checks; who cannot be confirmed inside the privacy rule. Written: ops/research/assumption-other-visits-are-families-2026-12-26.md, assumption 24 in ops/GROWTH-LOOP.md, proposal ops/improve/proposals/2026-12-26-mark-own-live-checks.md for the supervising session (mark own browser checks with a qa- tag or use curl). Re-read at the next three package days.\"}"
+    },
     {
      "utc": "2026-12-26T15:36Z",
      "run": "cse_014eaiSbmWHWCG5ty9DP5rBH",
@@ -82570,18 +82585,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Retrospective lens, 23 Dec 2026 (sources opened this session: planner/projects with logs, ops/esc-tour-loop.json constraint evidence, the routine payload's Search Console read 16 Nov-13 Dec). FACT: 0 tour requests and 0 inquiries across all 20 live projects; 6 tour-form views in 28 days, none attributable to a project (line C unanswered). FACT, what worked shares one shape: a question about the recipient's own line or page (verify-our-line, 15 of 35 answered; one-question follow-ups 5 of 26) beats an offer (6 of 105) and a holiday follow-up (1 of about 41); the 2 live placements came from the former. FACT, search: local decision queries sit far off page one in the payload read (assisted living evanston il pos 63.8, assisted living cost evanston il 73.6, memory care evanston il 73.1, memory care facilities evanston il 77.2, alzheimer's care evanston il 85.6, dementia care evanston il 90.2; /assisted-living-evanston/ 167 impressions pos 71.1, 0 clicks) while statewide Medicare pages hold the impressions (does-medicare-pay-for-senior-care 1,631, pos 37.9, 0 clicks). HYPOTHESIS: the projects most likely to yield a tour request are those that put local community and care-type pages in front of deciding families: PJ06 and the held community pages (owner line D), then PJ17 (rate letters arrive in January, families already paying for assisted living), then PJ30 and PJ15; least likely: PJ13 (Bing index), PJ29 (cameras), PJ22 (private aide). Next month should do differently: spend operator slots on verify-our-line questions and placements, not offers or reminder follow-ups; judge projects by tour-form views once line C is answered. No project parked: 20 live, not more than twenty. No new project: every candidate found leads back to line D or line C, which are the owner's."
-    },
-    {
-     "utc": "2026-12-23T12:17Z",
-     "run": "cse_014eaiSaz9mkpktxfEA64RLN",
-     "lens": "markets",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lab look, 23 Dec 2026 (cse_014eaiSaz9mkpktxfEA64RLN), lens markets: which families near Evanston have a need no local page answers. Evidence: the 28-day query and page rows in this launch's payload (the 16 Dec read, period 16 Nov to 13 Dec) and the live build on main d35d50f0 (142 guides). Groups tested. (1) Memory and dementia care in Evanston: about 51 impressions at positions 67 to 90. Already covered by LOCAL-INTENT; its pages (#432 to #437) wait on owner line D, so nothing new here. (2) Veterans' families: the VA caregiver family of queries, and /guides/va-caregiver-support-program/ with 593 impressions at position 51 and 0 clicks. The live page already routes to Lovell FHCC's caregiver support and names the Evanston clinic's caregiver group with its schedule. No local gap; its rank is a statewide competition problem, not a missing answer. (3) Out-of-state Medicare questions (Florida 11, California 5): not within reach. Result: no project, an empty sprint, said plainly. What would reopen it: a query group with local intent and no live or held page at the 23 Dec Search Console read."
     }
    ],
    "lenses": [
@@ -82732,9 +82735,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 11,
-    "empty_minutes": 2,
-    "last_utc": "2026-12-26T15:36Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-26T16:53Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
