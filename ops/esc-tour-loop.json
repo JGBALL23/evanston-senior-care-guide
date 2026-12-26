@@ -49060,7 +49060,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdBPkdUxWcgiu3UtRP",
-   "utc": "2026-12-26T22:30Z",
+   "utc": "2026-12-26T22:31Z",
    "since_utc": "2026-12-26T22:27Z",
    "stock_ready_start": 65,
    "productive_min": 3,
@@ -49068,9 +49068,14 @@
     "verification:ops/reviews/desk-cards.md; PR #567"
    ],
    "time_s": {
-    "tasks": 231
+    "tasks": 231,
+    "planning": 32
    },
-   "mark_utc": "2026-12-26T22:30:51Z"
+   "mark_utc": "2026-12-26T22:31:23Z",
+   "current": {
+    "what": "plan:search",
+    "since_utc": "2026-12-26T22:31Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-26T20:31Z"
@@ -60554,9 +60559,9 @@
     ],
     "owner_open": 9,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-26T21:28Z",
-    "last_plan_result": "Read the Search Console rows in this start's payload (period 23 Nov to 20 Dec, read 23 Dec: older than the 24 Dec read already on file and acted on). Candidates: FIDE SNP guide (302 showings, place 19.8, no click): its title and description already name FIDE SNP, D-SNP and MMAI as the searches do; …",
-    "last_plan_run": "cse_014eaiSbufS6FxDeESThDDRy"
+    "last_planned_utc": "2026-12-26T22:31Z",
+    "last_plan_result": "26 Dec 22:3xZ: I compared the launch payload's Search Console read (read 23 Dec, period 23 Nov to 20 Dec) with the newest read on file (24 Dec, period 25 Nov to 22 Dec). The payload is older, so it is no new evidence. Its top queries (medicare assisted living 100 impressions at position 55, how muc…",
+    "last_plan_run": "cse_014eaiSdBPkdUxWcgiu3UtRP"
    },
    {
     "id": "technical",
@@ -61088,6 +61093,7 @@
    }
   ],
   "log": [
+   "2026-12-26T22:31Z search +0: 26 Dec 22:3xZ: I compared the launch payload's Search Console read (read 23 Dec, period 23 Nov to 20 Dec) with the newest read on file (24 Dec, period 25 Nov t…",
    "2026-12-26T21:58Z partnerships +0: 26 Dec 22:0xZ: ranked by org replies. Since the 16:29Z pass no new organisation reply recorded in state.json, no new act item; ACQ-1811 (Evanston page to the p…",
    "2026-12-26T21:58Z distribution +0: 26 Dec 22:0xZ: ranked first by lane_visitors (22). Since the 19:58Z pass: no monitor pass (last 20:31Z, no new visitor rows), no new map item, every act item (…",
    "2026-12-26T21:28Z build +0: Checked the payload's searches without a matching page against the 192 guides on main (build-guides.py, main of 26 Dec): 'assisted living responsible party' (1…",
@@ -61126,8 +61132,7 @@
    "2026-12-25T18:41Z partnerships +0: Gathered: ACQ-1652 (ask the answering organisations that keep a place for families) is queued for 26 Dec; verify-our-line pool was used up on 25 Dec until a pa…",
    "2026-12-25T18:36Z build +1: Ranked against the constraint: town pages are the one worker-executable play that adds new local services our pages name (the supply of verify-our-line checks,…",
    "2026-12-25T17:28Z partnerships +0: 25 Dec 17:4xZ: map items with verdict ACT in referral classes (D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry, R14) all have completed…",
-   "2026-12-25T17:28Z search +0: 25 Dec 17:3xZ: read Search Console in this launch's payload (read 23 Dec, 23 Nov-20 Dec) and the 24 Dec read in outcomes. Zero-click pages with impressions: do…",
-   "2026-12-25T16:59Z distribution +0: Distribution leads lane_visitors (17 in 28 days, Facebook). FB-LINK-POSTS is exhausted-market with posts stocked to 5 Jan; the seven-town group admin was asked…"
+   "2026-12-25T17:28Z search +0: 25 Dec 17:3xZ: read Search Console in this launch's payload (read 23 Dec, 23 Nov-20 Dec) and the 24 Dec read in outcomes. Zero-click pages with impressions: do…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
