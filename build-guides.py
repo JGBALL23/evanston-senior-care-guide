@@ -33604,7 +33604,7 @@ HEAD = """<!DOCTYPE html>
       </span>
     </a>
     <div class="nav__links">
-      <a href="/#levels">Levels of living</a>
+      <a href="/senior-living-evanston/">Find a community</a>
       <a href="/#cost">Costs</a>
       <a href="/#paying-nav"><span class="nav__long">Paying for care</span><span class="nav__short">How to pay</span></a>
       <a href="/#tour">Tour questions</a>
@@ -33620,10 +33620,11 @@ HEAD = """<!DOCTYPE html>
   <div class="nav__menu" id="navMenu" hidden>
     <div class="wrap">
       <a href="/">Home</a>
-      <a href="/#levels">Levels of living &amp; care</a>
+      <a href="/senior-living-evanston/">Senior living in Evanston</a>
       <a href="/#cost">Costs</a>
       <a href="/#paying-nav">Paying for care</a>
       <a href="/#tour">Tour questions</a>
+      <a href="/#levels">Levels of living &amp; care</a>
       <a href="/guides/">Care Guides</a>
       <a href="/#assessment">Start assessment</a>
     </div>
@@ -33861,19 +33862,6 @@ LOCAL_AL_GUIDES = [
 
 ]
 LOCAL_AL_HREF = "/assisted-living-evanston/"
-
-# 25 Dec 2026 (audit session, on the owner's positioning request of that
-# day). A reader who arrives on a guide from a search never sees the
-# homepage, and nothing on a guide's first screen said this site helps a
-# family choose a place in Evanston. One line under the navigation of every
-# guide now says so and links the local page, in that page's own words. It
-# links only a page that is already live and promises only what that page
-# holds; it names no community and changes nothing about Westminster Place.
-MAIN_OPEN = '<main class="band" id="main">'
-STRAP = ('<aside class="strap" aria-label="What this site helps with">'
-         '<a href="%s"><strong>Choosing assisted living in Evanston?</strong> '
-         'How to compare: licenses, costs and tour questions '
-         '<span aria-hidden="true">&rarr;</span></a></aside>\n' % LOCAL_AL_HREF)
 
 
 def local_al_line(g):
@@ -35083,6 +35071,52 @@ def bridge_block(g):
             '</aside>' % text)
 
 
+# FRONT DOOR (proposal of 25 Dec 2026, owner's review; not live until he
+# approves it). Most readers arrive on a guide and never see the homepage, so
+# every guide names, straight under its short answer, what this site is for:
+# finding a senior living community in Evanston. One plain link to the page
+# of Evanston communities (/senior-living-evanston/), worded for the
+# stage the guide's category puts the reader in. It promises only what that
+# page holds: the communities, by kind of care, with public facts.
+HUB_HREF = "/senior-living-evanston/"
+FIND_BY_CATEGORY = {
+    "Medicare": ("Need a nursing home or rehab in Evanston?",
+                 "Where Medicare lists the eight in town, and what to check",
+                 "#nursing-homes"),
+    "Costs": ("Pricing a place in Evanston?",
+              "Start with the kind of care, then ask each place for its own price sheet", ""),
+    "Staying at home": ("If home stops being enough:",
+                        "senior living in Evanston, by kind of care", ""),
+    "Checking a community": ("Checking a place in Evanston?",
+                             "Where the public lists are, by kind of care", ""),
+}
+FIND_DEFAULT = ("Looking for a place in Evanston?",
+                "Start with the kind of care", "")
+
+
+MAIN_OPEN = '<main class="band" id="main">'
+STRAP = ('<aside class="strap" aria-label="What this site is for">'
+         '<a href="%s"><strong>Find senior living in Evanston.</strong> '
+         'Start with the kind of care '
+         '<span aria-hidden="true">&rarr;</span></a></aside>\n' % HUB_HREF)
+
+
+def find_line(g):
+    lead, text, anchor = FIND_BY_CATEGORY.get(CARDS[g["slug"]][0], FIND_DEFAULT)
+    return ('<p class="bridge__go bridge__go--find">%s <a href="%s%s">%s</a>.</p>'
+            % (lead, HUB_HREF, anchor, text))
+
+
+def closing_find_block(g):
+    return ('<section class="res__block">\n'
+            '<h2 class="res__h">Looking at senior living in Evanston?</h2>\n'
+            '<p>One page sorts senior living in Evanston by kind of care: where '
+            'the public list is for each, this guide&rsquo;s own page on it, '
+            'and what to check before a visit. No sign-up.</p>\n'
+            '<p><a href="%s">Senior living in Evanston, by kind of care</a></p>\n'
+            '</section>\n' % HUB_HREF)
+
+
 # Guides that get a named next step under the short answer, with the ref
 # tag the assessment's start beacon then carries (ACQ-333; note S16).
 ANSWER_NEXT = {
@@ -35313,7 +35347,9 @@ def build_guide(g):
     parts = [share_card(g, HEAD.format(title=g["title"], desc=strip_tags(g["desc"]),
                          canon=canon, site=SITE, jsonld=article_jsonld(g, canon),
                          wrapcls="narrow"))]
-    # The strap (see STRAP above): one line under the navigation.
+    # FRONT DOOR (proposal of 25 Dec 2026, owner's review): one line under the
+    # navigation of every guide saying what this site is for and where to go,
+    # for the reader who arrives from a search and never sees the homepage.
     assert parts[0].count(MAIN_OPEN) == 1, g["slug"]
     parts[0] = parts[0].replace(MAIN_OPEN, STRAP + MAIN_OPEN)
     # SITE NAME ON THE FIRST SCREEN (ESCG worker, 1 Dec 2026, strategy note
@@ -35349,7 +35385,7 @@ def build_guide(g):
     # site collects, stores and sends nothing. The ref tag only names where
     # the click came from, as every other ref tag on the site does.
     tag = ANSWER_NEXT.get(g["slug"])
-    extra = []
+    extra = [find_line(g)]
     if tag:
         extra.append('<p class="bridge__go">Not sure which kind of care fits? '
                      '<a href="/?ref=%s#assessment">Which care fits? 6 '
@@ -35401,7 +35437,7 @@ def build_guide(g):
     # where the reader is, just above the assessment block, which stays
     # exactly as it is on every guide. A guide not in CLOSING_STAGE renders
     # exactly as before.
-    parts.append(closing_stage_block(g))
+    parts.append(closing_stage_block(g) or closing_find_block(g))
     parts.append('<section class="res__block plan plan--primary">\n'
                  '<h2 class="res__h plan__h">Not sure which level of care applies?</h2>\n'
                  '<p class="plan__lead">Six questions, about two minutes. It asks for no '
@@ -36891,6 +36927,9 @@ def build_sitemap():
     urls += [(SITE + "/guides/%s/" % g["slug"], "0.7", "yearly", reviewed_iso(g))
              for g in GUIDES]
     urls.append((SITE + "/assisted-living-evanston/", "0.8", "monthly", "2026-11-21"))
+    # 25 Dec 2026, front-door proposal: the page of every Evanston community.
+    # Its date is the day its records were last read (data/evanston-communities.json).
+    urls.append((SITE + "/senior-living-evanston/", "0.9", "monthly", "2026-12-25"))
     # 24 Dec 2026 (ACQ-1626): the page for organizations; its date is the day
     # it was written, and it does not move with the newest guide.
     urls.append((FOR_ORGS_URL, "0.5", "yearly", "2026-12-24"))
@@ -36946,7 +36985,10 @@ def write_indexnow_key():
 SHARED_ASSETS = ["styles.css", "app.js", "assessment.js", "nav.js",
                  "guides.js", "index.html", "paying-nav.js", "calc.js",
                  "pay-plan-data.js", "pay-plan.js", "pay-plan-figures.js",
-                 "assisted-living-evanston/index.html"]
+                 "assisted-living-evanston/index.html",
+                 # 25 Dec 2026, front-door proposal (owner's review): the page
+                 # of every Evanston community, written by tools/build_hub.py.
+                 "senior-living-evanston/index.html"]
 
 
 def write_pay_plan_figures():
@@ -37097,7 +37139,7 @@ def main():
     print("  %-42s %6d bytes" % ("/guides/", os.path.getsize(p)))
     io.open("_dist/sitemap.xml", "w", encoding="utf-8", newline="").write(build_sitemap())
     io.open("sitemap.xml", "w", encoding="utf-8", newline="").write(build_sitemap())
-    print("  sitemap.xml regenerated with %d URLs" % (len(GUIDES) + 5))
+    print("  sitemap.xml regenerated with %d URLs" % (len(GUIDES) + 6))
 
 
 if __name__ == "__main__":
