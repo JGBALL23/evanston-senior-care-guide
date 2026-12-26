@@ -1,7 +1,7 @@
 /* Real browser test over the Chrome DevTools Protocol.
    Run:  node --experimental-websocket browser-test.mjs <url>
 
-   Drives actual Edge: clicks through all six questions, captures every
+   Drives actual Edge or Chrome (findBrowser below): clicks through all six questions, captures every
    console message and every network request, screenshots mobile and
    desktop, and asserts the funnel beacons genuinely fired.
    Nothing here is simulated. */
@@ -9,12 +9,40 @@
 const URL_UNDER_TEST = process.argv[2] || "https://evanston-senior-care-guide.netlify.app/";
 const WIDTH = Number(process.argv[3]) || 390;
 const PORT = 9333 + (WIDTH % 7);
-const EDGE = "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe";
 
 import { spawn } from "node:child_process";
-import { writeFileSync, mkdtempSync } from "node:fs";
-import { tmpdir } from "node:os";
+import { writeFileSync, mkdtempSync, existsSync, readdirSync } from "node:fs";
+import { tmpdir, homedir } from "node:os";
 import { join } from "node:path";
+
+/* 26 Dec 2026: the browser was fixed to Edge on Windows, so the script
+   could not run anywhere else. It now finds one the way
+   tools/simple_first_check.mjs does: BROWSER_BIN first, then the usual
+   Edge and Chrome installs, then a Playwright browser. */
+function findBrowser() {
+  const cands = [process.env.BROWSER_BIN,
+    "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+    "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe",
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge",
+    "/usr/bin/google-chrome", "/usr/bin/google-chrome-stable", "/usr/bin/chromium", "/usr/bin/chromium-browser",
+    "/snap/bin/chromium"].filter(Boolean);
+  for (const c of cands) if (existsSync(c)) return c;
+  for (const base of ["/opt/pw-browsers", join(homedir(), ".cache", "ms-playwright")]) {
+    try {
+      for (const d of readdirSync(base)) {
+        for (const tail of ["chrome-linux64/chrome", "chrome-linux/chrome", "chrome-mac/Chromium.app/Contents/MacOS/Chromium", "chrome-win/chrome.exe"]) {
+          const f = join(base, d, tail);
+          if (existsSync(f)) return f;
+        }
+      }
+    } catch { /* not there */ }
+  }
+  return null;
+}
+const EDGE = findBrowser();
+if (!EDGE) { console.error("HARNESS ERROR: no Edge or Chrome found (set BROWSER_BIN)"); process.exit(2); }
 
 const results = [];
 const check = (name, ok, detail = "") => {
@@ -28,6 +56,7 @@ const edge = spawn(EDGE, [
   `--remote-debugging-port=${PORT}`,
   `--user-data-dir=${profile}`,
   "--disable-gpu", "--no-first-run", "--no-default-browser-check",
+  ...(process.platform === "linux" ? ["--no-sandbox"] : []),
   "--hide-scrollbars", "--mute-audio"
 ], { stdio: "ignore" });
 
@@ -122,6 +151,24 @@ async function main() {
     return r.result.value;
   };
 
+  /* 26 Dec 2026: the assessment now opens on one step before question 1,
+     "who are these questions for?" (two buttons, data-aud). The scenarios
+     below are written for a family helping a parent, so that step is
+     answered "parent" wherever it shows; the answers that follow are
+     unchanged. */
+  const chooseParent = async () => {
+    const shown = await evaluate("Boolean(document.querySelector('#assessment [data-aud=\"parent\"], [data-aud=\"parent\"]'))");
+    if (shown) {
+      await evaluate("document.querySelector('[data-aud=\"parent\"]').click()");
+      await sleep(260);
+    }
+    return shown;
+  };
+  const clickOpt = async (pick) => {
+    await chooseParent();
+    await evaluate(`document.querySelectorAll('.opt')[${pick}].click()`);
+  };
+
   /* ---- 1. page loaded and rendered ---- */
   const title = await evaluate("document.title");
   check("page loads", typeof title === "string" && title.includes("Evanston"), title.slice(0, 48));
@@ -130,6 +177,8 @@ async function main() {
   check("tracking: landed beacon fired", landedFired);
 
   /* ---- 2. first question rendered by app.js ---- */
+  const audienceShown = await chooseParent();
+  check("assessment opens on the who-is-this-for step", audienceShown);
   const q1 = await evaluate("document.querySelector('.q__text')?.textContent || ''");
   check("assessment renders question 1", q1.length > 20, q1.slice(0, 46) + "…");
 
@@ -148,7 +197,7 @@ async function main() {
      "Left the stove on, wanders" → must reach Memory Care.          */
   const scenario = [2, 3, 1, 3, 0, 3];
   for (const pick of scenario) {
-    await evaluate(`document.querySelectorAll('.opt')[${pick}].click()`);
+    await clickOpt(pick);
     await sleep(260);
   }
   const resultName = await evaluate("document.querySelector('.res__name')?.textContent || ''");
@@ -256,7 +305,7 @@ async function main() {
   await page.send("Page.navigate", { url: URL_UNDER_TEST });
   await sleep(3000);
   for (const pick of [2, 0, 1, 1, 0, 2]) {
-    await evaluate(`document.querySelectorAll('.opt')[${pick}].click()`);
+    await clickOpt(pick);
     await sleep(230);
   }
   const sourcedBlock = (await evaluate(
@@ -469,7 +518,7 @@ async function main() {
   await sleep(400);
   const rehab = [2, 0, 1, 1, 1, 2];
   for (const pick of rehab) {
-    await evaluate(`document.querySelectorAll('.opt')[${pick}].click()`);
+    await clickOpt(pick);
     await sleep(220);
   }
   const second = await evaluate("document.querySelector('.res__name')?.textContent || ''");
@@ -681,7 +730,7 @@ async function main() {
   await page.send("Page.navigate", { url: URL_UNDER_TEST });
   await sleep(3000);
   for (const pick of [2, 0, 1, 1, 0, 2]) {
-    await evaluate(`document.querySelectorAll('.opt')[${pick}].click()`);
+    await clickOpt(pick);
     await sleep(240);
   }
 
@@ -751,7 +800,7 @@ async function main() {
     await page.send("Page.navigate", { url: URL_UNDER_TEST });
     await sleep(3000);
     for (const pick of [2, 0, 1, 1, 0, 2]) {
-      await evaluate(`document.querySelectorAll('.opt')[${pick}].click()`);
+      await clickOpt(pick);
       await sleep(240);
     }
 
