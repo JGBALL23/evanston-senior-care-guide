@@ -751,21 +751,6 @@
    "found_utc": "2026-12-26T15:17Z",
    "not_before_utc": "2026-12-27T15:30Z",
    "waiting_for": "#559 on main and the two card PDFs live"
-  },
-  {
-   "id": "ACQ-1829",
-   "task": "Verify the corrections to desk-cards (PR #559, branch claude/desk-cards-20261226, commit cfddbb7)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:desk-cards:cfddbb7",
-   "priority": 1,
-   "evidence": "ops/reviews/desk-cards.md; correction commit cfddbb7",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-26T15:32Z"
   }
  ],
  "completed": [
@@ -47443,6 +47428,28 @@
    },
    "done_utc": "2026-12-26T15:32Z",
    "minutes": 9
+  },
+  {
+   "id": "ACQ-1829",
+   "task": "Verify the corrections to desk-cards (PR #559, branch claude/desk-cards-20261226, commit cfddbb7)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:desk-cards:cfddbb7",
+   "priority": 1,
+   "evidence": "ops/reviews/desk-cards.md; correction commit cfddbb7",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-26T15:32Z",
+   "result": "Independent reader agent checked cfddbb7: the four changed sentences (discharge sheet's /for-organizations/ line; the Medicare Advantage sentence on the discharge card; the who-to-call lead and box) verified against Medicare.gov Fast appeals, the IDoA pages and the live /for-organizations/. Corrections verified; all four PDFs one page. PR #559 is publish-ready for the next package cut; merged locally with main dc96495 it builds clean (check-guides 12750/0, test.js 840/840, desk-card test PASS). Open, not blocking: missed-deadline line on the discharge card; 'Public offices' in the who-to-call lead.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/desk-cards.md"
+   },
+   "done_utc": "2026-12-26T15:35Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -47453,7 +47460,7 @@
   "picked": "ACQ-1815 done (package PR #556); ACQ-1781 done; ACQ-1816 done (PR #557); ACQ-1821 done (#555 review); ACQ-1818 done (PR #558); ACQ-1822 done; ACQ-1823 done; ACQ-1819 waiting_on_data (31 Dec); ACQ-1820 waiting_on_data (20:30Z monitor); ACQ-1824 waiting_on_data (after the merge); PJ13 and PJ31 steps recorded; ACQ-1817 left ready",
   "why": "Worked: package 26 Dec (#556) cut 4 times: 7 guides, Evanston front door #557 (reader fix verified), sheets #555 and #558 (2 readers); stopped: context-full; resume: now, ACQ-1817"
  },
- "last_verified_action": "ACQ-1828 done 2026-12-26T15:32Z: Independent reader agent checked dfab19b: C1-C8 and R1's first sentence verified; reopened on three points: the discharge sheet's new link line was false there…",
+ "last_verified_action": "ACQ-1829 done 2026-12-26T15:35Z: Independent reader agent checked cfddbb7: the four changed sentences (discharge sheet's /for-organizations/ line; the Medicare Advantage sentence on the discha…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48552,24 +48559,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbmWHWCG5ty9DP5rBH",
-   "utc": "2026-12-26T15:32Z",
+   "utc": "2026-12-26T15:35Z",
    "since_utc": "2026-12-26T15:02Z",
    "stock_ready_start": 62,
-   "productive_min": 22,
+   "productive_min": 25,
    "deliverables": [
     "pr:#559",
     "review_packet:ops/reviews/desk-cards.md",
+    "verification:ops/reviews/desk-cards.md",
     "verification:ops/reviews/desk-cards.md"
    ],
    "time_s": {
-    "tasks": 1853,
+    "tasks": 1992,
     "planning": 1
    },
-   "mark_utc": "2026-12-26T15:32:54Z",
-   "current": {
-    "what": "ACQ-1829",
-    "since_utc": "2026-12-26T15:32Z"
-   }
+   "mark_utc": "2026-12-26T15:35:13Z"
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"
