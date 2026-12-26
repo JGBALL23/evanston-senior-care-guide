@@ -33,7 +33,7 @@ import { createRequire } from "node:module";
 import { writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { goodThrough, oldestDay, LINK_LINE } from "./sheet_dates.mjs";
+import { goodThrough, oldestDay, ORGS_LINE } from "./sheet_dates.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const OUT = join(ROOT, "_dist", "downloads", "hospital-discharge-questions.pdf");
@@ -148,7 +148,7 @@ p { margin: 0 0 2.5pt; }
   <div class="l"><div>The guides behind each line (each cites its official sources):</div><ol>${guides}</ol></div>
   <div class="r"><a class="site" href="${guideUrl("D")}">evanstonseniorcareguide.com</a><br>
   Free, sourced guides on senior care for families in Evanston and the North Shore.<br>
-  <span class="dates"><b>Checked on</b> ${CHECKED}. <b>Good through</b> ${GOOD_THROUGH}. ${esc(LINK_LINE)}</span>
+  <span class="dates"><b>Checked on</b> ${CHECKED}. <b>Good through</b> ${GOOD_THROUGH}. ${esc(ORGS_LINE)}</span>
   <div class="box"><b>What this is.</b> Every line is from one of the site&rsquo;s dated guides, each citing its official sources. No sign-up needed and nothing sold on this sheet; the tour line below is the only link to a form, and it is optional.
   Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication. It ranks no community. Educational only, not legal or medical advice.</div>
   <a class="tour" href="${TOUR_URI}">${esc(TOUR_LINE)}</a></div>

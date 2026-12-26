@@ -23,6 +23,7 @@ DIST = os.path.join(ROOT, "_dist")
 DEFAULT_LINE = ("Evanston Senior Care Guide is an independent educational resource "
                 "and currently receives no referral fees or commissions.")
 LINK_LINE = "The link opens the guide page, which always carries the current sheet."
+ORGS_LINE = "The current sheet is always at evanstonseniorcareguide.com/for-organizations/."
 fails = 0
 
 
@@ -114,7 +115,12 @@ for f, checked, good in M["sheets"]:
     want = fmt(oldest + timedelta(days=M["good_days"]))
     check(f + ": Good through is the oldest check plus %d days" % M["good_days"], good == want, (good, want))
     check(f + ": prints Checked on and Good through", ("Checked on %s." % fmt(oldest)) in t and ("Good through %s." % good) in t)
-    check(f + ": the line on the current one", LINK_LINE in t)
+    # Reader check 26 Dec 2026: the discharge sheet's own link opens a guide that
+    # does not offer the sheet, so it names /for-organizations/, which does.
+    line = ORGS_LINE if f == "hospital-discharge-questions.pdf" else LINK_LINE
+    check(f + ": the line on where the current one is", line in t)
+    if line == ORGS_LINE:
+        check(f + ": /for-organizations/ offers it", ('href="/downloads/%s"' % f) in forg)
     check(f + ": a What this is box", "What this is." in t and "No sign-up needed and nothing sold on this sheet; the tour line below is the only link to a form, and it is optional." in t)
 
 print(("PASS" if not fails else "FAIL") + " test_desk_cards_pdf: %d failure(s)" % fails)
