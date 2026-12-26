@@ -14987,9 +14987,12 @@ GUIDES = [
                 "Rights (ICIRR) hotline and ask to be connected to an Immigrant Family "
                 "Resource Program (IFRP) partner at "
                 '<a href="tel:+18554357693">1-855-435-7693</a>&rdquo;. The HBIS page '
-                "prints a different number for the program, 1-855-437-7669; this guide "
-                "gives the one on HFS&rsquo;s Health Benefits for Immigrants page, which "
-                "also gives it for ICIRR&rsquo;s Family Support Network.</p>",
+                "prints a different number for the program, 1-855-437-7669. The Health "
+                "Benefits for Immigrants page gives 1-855-435-7693 as above, and gives it "
+                "again for ICIRR&rsquo;s Family Support Network; for an HBIS enrollee&rsquo;s "
+                "questions about rights and responsibilities in the yearly redetermination, "
+                "it says &ldquo;you can also call the Immigrant Family Resource Program at "
+                '<a href="tel:+13127937120">312-793-7120</a>&rdquo;.</p>',
                 "<p>This guide reports what HFS publishes. It is not legal or immigration "
                 "advice, and it does not say whether your parent qualifies.</p>",
             ]),
