@@ -75,7 +75,7 @@ export const CARDS = [
   {
     name: "check-a-place",
     question: "Which place is good?",
-    what: "Where each kind of place\u2019s public record is in Illinois and how to read it, on one free page. It names no place and recommends none.",
+    what: "Where an Illinois nursing home\u2019s or assisted living\u2019s public record is and how to read it, on one free page. It names no place and recommends none.",
     slug: "check-illinois-inspection-records",
     ref: "card-check",
     sheet: "check-a-place-yourself.pdf",

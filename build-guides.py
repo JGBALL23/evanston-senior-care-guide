@@ -2411,7 +2411,8 @@ CHECK_A_PLACE_SHEET = (
     'stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/>'
     '<path d="M5 20h14"/></svg>Print these steps on one page</a>'
     '<span class="dl-cta__note">A one-page PDF of where each record is and '
-    'how to read it, from this page. No email or sign-up.</span></p>')
+    'how to read it, from this page and the site&rsquo;s nursing home '
+    'guide. No email or sign-up.</span></p>')
 
 # The one-page printable of the holiday-visit guide (project PJ15, step 3,
 # 12 Dec 2026): the same quiet download link as the who-to-call sheet, for a
