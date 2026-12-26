@@ -47526,6 +47526,32 @@
    },
    "done_utc": "2026-12-26T16:18Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-1833",
+   "task": "THE OTHER DESKS: the family-facing link in the remaining answerer notes. Following ACQ-1830, every prepared ans- note for 28 Dec to 11 Jan that offers the Evanston page for a family gets a second link with its own tag (fd-01xx) beside the office's own reading tag (ans-01xx), so a visit through a link the organisation passes on or places is counted apart from the office's click. Nothing else in the text changes; disclosure_check and similarity_guard run again on every changed text.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "distribution:family-tags-answerer-notes-20261226",
+   "evidence": "ACQ-1830 (26 Dec 2026): verify_funnel.py --by-organisation, 5 of 37 answering organisations with landings, all on email tags that cannot tell the office from a family; ops/proposals/answerers-to-listings-2026-12-28.md holds 15 notes, 2 changed so far.",
+   "expected_tour_acquisition_value": "Shows which organisations actually pass the guide on to families (the first-five milestone), so effort goes to the desks that distribute.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Every remaining ans- note that offers the Evanston page carries its fd- link, or a recorded reason; checks pass; growth.json items carry family_tag.",
+   "score": 12.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-26T16:18Z",
+   "result": "11 more answerer notes (ans-0101, 0102, 0104 to 0110, 0113, 0114) carry a family-facing Evanston-page link tagged fd-01xx beside the office's ans- link. ans-0111 and ans-0115 are unchanged because they offer only sheets, which carry their own tags. disclosure_check PASS on 28 texts; similarity_guard 0 held of 105 pairs; growth.json items carry family_tag. Read from 29 Dec: fd-* landings per organisation (verify_funnel --by-organisation).",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/answerers-to-listings-2026-12-28.md"
+   },
+   "done_utc": "2026-12-26T16:19Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -47536,7 +47562,7 @@
   "picked": "ACQ-1817 done, ACQ-1825 done, ACQ-1828 done (reopened 3, fixed in cfddbb7), ACQ-1829 done, ACQ-1826 waiting_on_data, ACQ-1827 waiting_on_data",
   "why": "Worked: desk cards and dated sheets built, read twice and verified (PR #559); stopped: no-worthwhile-work; resume: #559 merge or 17:29Z angle"
  },
- "last_verified_action": "ACQ-1832 done 2026-12-26T16:18Z: The reader check of 209f138 reopened 1 of 3 sentences: the 295.200 representative sentence dropped the Illinois Power of Attorney Act and Probate Act limit. Th…",
+ "last_verified_action": "ACQ-1833 done 2026-12-26T16:19Z: 11 more answerer notes (ans-0101, 0102, 0104 to 0110, 0113, 0114) carry a family-facing Evanston-page link tagged fd-01xx beside the office's ans- link. ans-01…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48634,20 +48660,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeWiPJDaPxLMirbF6P",
-   "utc": "2026-12-26T16:18Z",
+   "utc": "2026-12-26T16:19Z",
    "since_utc": "2026-12-26T15:57Z",
    "stock_ready_start": 62,
-   "productive_min": 13,
+   "productive_min": 14,
    "deliverables": [
     "email_draft:ops/proposals/first-five-distributors-2026-12-26.md",
     "pr:560",
     "pr:561",
-    "verification:ops/reviews/live/assisted-living-come-and-go-illinois.md"
+    "verification:ops/reviews/live/assisted-living-come-and-go-illinois.md",
+    "email_draft:ops/proposals/answerers-to-listings-2026-12-28.md"
    ],
    "time_s": {
-    "tasks": 1270
+    "tasks": 1299,
+    "planning": 34
    },
-   "mark_utc": "2026-12-26T16:18:10Z"
+   "mark_utc": "2026-12-26T16:19:13Z"
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"
@@ -60274,9 +60302,9 @@
     "open_prs": [],
     "owner_open": 18,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-26T15:17Z",
-    "last_plan_result": "26 Dec 15:2xZ: read ACQ-1811, 1819, 1820 and the stock (every class used up; 9 desks among the answerers, 0 visits on their tags). Passed: the desk card in the next prepared message to each desk (ACQ-1827, waits for #559 on main); no extra message. Failed: new outreach classes (none with fresh evid…",
-    "last_plan_run": "cse_014eaiSbmWHWCG5ty9DP5rBH"
+    "last_planned_utc": "2026-12-26T16:18Z",
+    "last_plan_result": "Looked at the next step of the first-five play (ACQ-1830): 13 answerer notes for 28 Dec onward still offer the Evanston page only on the email's tag. One task passed (ACQ-1833). Nothing else was added: the open distribution items wait on sends from 28 Dec.",
+    "last_plan_run": "cse_014eaiSeWiPJDaPxLMirbF6P"
    },
    {
     "id": "partnerships",
@@ -60753,6 +60781,7 @@
    }
   ],
   "log": [
+   "2026-12-26T16:18Z distribution +1: Looked at the next step of the first-five play (ACQ-1830): 13 answerer notes for 28 Dec onward still offer the Evanston page only on the email's tag. One task …",
    "2026-12-26T15:17Z distribution +1: 26 Dec 15:2xZ: read ACQ-1811, 1819, 1820 and the stock (every class used up; 9 desks among the answerers, 0 visits on their tags). Passed: the desk card in the…",
    "2026-12-26T15:16Z build +1: 26 Dec 15:2xZ: looked at what #559 left out (sheets of #555 and #558 not on main, so not stacked; tour checklist card needs the employment sentence: decision n…",
    "2026-12-26T13:13Z build +0: 26 Dec 13:3xZ: 0 lane visitors. Payload Search Console read is the 23 Dec read (23 Nov-20 Dec) planned five times already. The local decision searches with imp…",
@@ -60791,8 +60820,7 @@
    "2026-12-24T19:44Z conversion +0: 24 Dec 19:5xZ: outcomes 28d: 85 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries; below the owner's 25-view review point, so no step is …",
    "2026-12-24T19:44Z technical +0: 24 Dec 19:5xZ: live sitemap 147 URLs all 200; 166 internal links/assets all 200 (sourcing/ outside the sitemap by design, as found 23 Dec); main dff9dff (packa…",
    "2026-12-24T19:06Z demand +0: Search Console read of 23 Dec (non-local queries with impressions) checked against guide slugs on drafts and main and DEMAND.md: home care agency reporting bui…",
-   "2026-12-24T18:58Z build +1: Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry…",
-   "2026-12-24T18:28Z partnerships +0: 24 Dec 18:4xZ: second by lane_visitors (11). No organisation reply recorded in ops/state.json since the 14:58Z pass; congregation batch em-1224cg01-05 (12:45Z)…"
+   "2026-12-24T18:58Z build +1: Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,

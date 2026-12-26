@@ -23,3 +23,7 @@ THE OTHER DESKS (next, under the same rule): every prepared note in ops/proposal
 MEASURE: fd-* landings in the daily rows of ops/cloud.json (totals only), read with verify_funnel.py --by-organisation from 29 Dec; the scorecard milestone line counts an organisation once its links bring visits in two or more weeks. The milestone did not move today: nothing has been sent since the change (sends from 28 Dec).
 
 CHECKS: disclosure_check.py PASS for ans-0112 (reply), ans-0103 (reply), nfa-0107 (email, it keeps its P.S.); similarity_guard.py 0 held of 3 pairs. /senior-living-evanston/ answered 200 and /downloads/check-a-place-yourself.pdf answered 200 on 26 Dec 2026, so the main texts apply.
+
+## The other desks (ACQ-1833, 26 Dec 2026)
+
+The 11 other notes in ops/proposals/answerers-to-listings-2026-12-28.md whose main text offers the Evanston page now carry the same second link, "If you pass it on to a family, this link is the one for them", tagged fd-<note number>: ans-0101, 0102, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0113, 0114. The variants for when the Evanston page is not live are unchanged; the page answered 200 on 26 Dec, so those variants are not expected to be used. ans-0111 (Palatine library desk) and ans-0115 (CHA senior services desk) offer no family page, only the sheets on /for-organizations/, and a printed sheet already carries its own tag, so they are unchanged. Checks: disclosure_check PASS on all 28 texts (reply); similarity_guard 0 held of 105 pairs (main texts).
