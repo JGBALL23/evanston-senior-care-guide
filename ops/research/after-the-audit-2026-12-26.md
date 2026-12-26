@@ -29,6 +29,25 @@ Search Console, 25 Nov to 22 Dec: 11 searches for memory and dementia care in Ev
 
 Queued: a one-page memory care tour checklist, a line in the home page's tour section to the Evanston page, checklist posts for January (task tour-checklists-and-memory-care-20261226).
 
+### Read again at the source, 26 Dec 19:05Z
+
+Both pages are in Google's index (URL inspection, 18:38Z): the memory care page, and the Evanston page, which Google fetched 19 minutes after it went live.
+
+| What | Figure |
+|---|---|
+| The memory care page, its first days (22 to 25 Dec) | 20 showings, place 44 on average, no click |
+| The same searches on the older page | place 73 to 84 |
+| Where the new page stands highest | "dementia care evanston il" 23, "memory care evanston" 24, "memory care facilities evanston il" 42 |
+| Searches with "memory care", 18 to 25 Dec | 62 showings; 41 of them also say facility, facilities, community or communities |
+| The guide's title, first heading and description | none of those four words (the text has them 16 times) |
+| "memory care near me", "memory care facilities near me" | 11 showings since 25 Nov at place 21, on /assisted-living-evanston/: the nearest any choosing search stands to the first page |
+
+FACT: where Google shows the new page it stands 20 to 40 places above the old one. HYPOTHESIS, not shown yet: the links of #564 and the family's own words in the title carry it further. No click is to be expected before the first page. What a family typing "memory care facilities" wants is the places by name, and that is the owner's hold. Queued: the wording (task memory-care-family-words-20261226).
+
+### Looked at and left: eight guides in the first ten places that nobody clicks
+
+Eight statewide guides were shown 312 times at place 6 to 10 and not clicked once (unsafe driving 53, what assisted living must provide 44, supportive living 44, ombudsman 44, come and go 41, doctors 32, bed hold 28, incontinence supplies 26). Read page by page in Search Console: it names the search for 13 of the 312 showings, and most of those 13 stand at place 28 to 88. The other 299 come from searches too rare for Google to name, and on the first page they arrive in bursts of a few days. There is no search to write a title for, so no task was made of it.
+
 ## Measurement, finished or handed on
 
 | Issue | State |
