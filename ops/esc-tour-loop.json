@@ -711,21 +711,6 @@
    "found_utc": "2026-12-26T15:00Z"
   },
   {
-   "id": "ACQ-1825",
-   "task": "Review desk-cards (PR #559, branch claude/desk-cards-20261226, commit febc375: the two desk cards, the Checked on / Good through lines and What this is boxes on the who-to-call and discharge-questions sheets, and the paragraph on /for-organizations/) under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:desk-cards",
-   "priority": 1,
-   "evidence": "build commit febc375 on claude/desk-cards-20261226 (PR #559), ESCG worker ACQ-1817, cse_014eaiSbmWHWCG5ty9DP5rBH",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/desk-cards.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-26T15:16Z"
-  },
-  {
    "id": "ACQ-1826",
    "task": "DESK CARDS FOR THE NEXT TWO SHEETS. Once #559 (desk cards, tools/desk_cards.mjs) and the sheets of #555 (senior-living-evanston-where-to-look.pdf) and #558 (check-a-place-yourself.pdf) are on main: add a CARDS entry for each (the question in the family's words as the page that offers the sheet prints it, its own card- ref tag, Checked on / Good through from the sheet's own dates via tools/sheet_dates.mjs, the What this is box), add the dates line and box to those two sheets, offer the cards on /for-organizations/, extend tools/test_desk_cards_pdf.py; one review pull request cut from main, then the independent reader. The Evanston card leads to /senior-living-evanston/, which names communities: check it against ops/operator/disclosure-policy.md (rule 2) before building, and if the employment sentence would be needed, record that as a decision instead of building that card.",
    "workstream": "build",
@@ -47400,6 +47385,27 @@
    "lesson": "A QR code can be generated offline with a vendored MIT encoder and verified in the test by decoding a 300 dpi render with zxingcpp; the who-to-call sheet has almost no vertical room, and a footer box fits only after widening the right column.",
    "done_utc": "2026-12-26T15:15Z",
    "minutes": 13
+  },
+  {
+   "id": "ACQ-1825",
+   "task": "Review desk-cards (PR #559, branch claude/desk-cards-20261226, commit febc375: the two desk cards, the Checked on / Good through lines and What this is boxes on the who-to-call and discharge-questions sheets, and the paragraph on /for-organizations/) under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:desk-cards",
+   "priority": 1,
+   "evidence": "build commit febc375 on claude/desk-cards-20261226 (PR #559), ESCG worker ACQ-1817, cse_014eaiSbmWHWCG5ty9DP5rBH",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/desk-cards.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-26T15:16Z",
+   "result": "Independent reader agent (fresh context) reviewed desk-cards at febc375 (PR #559): dates (8 Dec->8 Mar 2027; 26 Nov->24 Feb 2027) right, QR codes decode to the tagged links, pages 200 live, disclosure word for word, no community named. Quotations 0, claims 20, scope defects 1, corrections 8: C1 'Evanston's public offices' (three are not); C2/C3 three numbers read on Department on Aging pages, not the office's own; C4/C5 the code opens the guide page that carries the sheet, not the sheet; C6 (scope) discharge card must say Illinois, hospital to nursing home or rehab; C7/C8 'no form' sits above the tour-form line on the sheets. One recommended addition (Medicare fast-appeal deadline on the discharge card). Verdict publish-ready after corrections. Packet ops/reviews/desk-cards.md.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/desk-cards.md"
+   },
+   "done_utc": "2026-12-26T15:21Z"
   }
  ],
  "blocked": [],
@@ -47410,7 +47416,7 @@
   "picked": "ACQ-1815 done (package PR #556); ACQ-1781 done; ACQ-1816 done (PR #557); ACQ-1821 done (#555 review); ACQ-1818 done (PR #558); ACQ-1822 done; ACQ-1823 done; ACQ-1819 waiting_on_data (31 Dec); ACQ-1820 waiting_on_data (20:30Z monitor); ACQ-1824 waiting_on_data (after the merge); PJ13 and PJ31 steps recorded; ACQ-1817 left ready",
   "why": "Worked: package 26 Dec (#556) cut 4 times: 7 guides, Evanston front door #557 (reader fix verified), sheets #555 and #558 (2 readers); stopped: context-full; resume: now, ACQ-1817"
  },
- "last_verified_action": "ACQ-1817 done 2026-12-26T15:15Z: Built and opened review PR #559 (branch claude/desk-cards-20261226, commit febc375, cut from main a06c535): desk cards (4.25x5.5 in) for the who-to-call and di…",
+ "last_verified_action": "ACQ-1825 done 2026-12-26T15:21Z: Independent reader agent (fresh context) reviewed desk-cards at febc375 (PR #559): dates (8 Dec->8 Mar 2027; 26 Nov->24 Feb 2027) right, QR codes decode to the…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48509,18 +48515,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbmWHWCG5ty9DP5rBH",
-   "utc": "2026-12-26T15:17Z",
+   "utc": "2026-12-26T15:21Z",
    "since_utc": "2026-12-26T15:02Z",
    "stock_ready_start": 62,
    "productive_min": 13,
    "deliverables": [
-    "pr:#559"
+    "pr:#559",
+    "review_packet:ops/reviews/desk-cards.md"
    ],
    "time_s": {
-    "tasks": 942,
+    "tasks": 1174,
     "planning": 1
    },
-   "mark_utc": "2026-12-26T15:17:43Z",
+   "mark_utc": "2026-12-26T15:21:35Z",
    "current": {
     "what": "plan:distribution",
     "since_utc": "2026-12-26T15:17Z"
