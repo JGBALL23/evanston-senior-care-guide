@@ -636,11 +636,26 @@
    "executor": "worker (research and preparation only)",
    "done_when": "the page (or the review pull request) passes the five checks and the quotation checker, an independent reader's packet with counts and verdict exists, and its corrections are verified",
    "score": 4.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-25T23:27Z",
    "not_before_utc": "2026-12-26T14:00Z",
-   "note": "25 Dec 23:3xZ (cse_014eaiSdindUWXQ3LzjxsLSA): the statute this page rests on is on ilga.gov, which answers nothing to this environment (curl HTTP 000); ilga.gov is also not an allowed citation host on drafts, so the page would go as a review pull request against main (where ilga.gov is allowed). Retry from a session that can open ilga.gov."
+   "note": "26 Dec 00:0xZ (cse_014eaiSeCos6dvEsELUES7K3): ilga.gov readable through the repository route (ops/tools/ilga.sh, ftp.ilga.gov with the Sectigo intermediate, full TLS validation); built as a review pull request against main."
+  },
+  {
+   "id": "ACQ-1797",
+   "task": "Review hospital-caregiver-designation-illinois (PR #552) under the review rules",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "followup",
+   "key": "review:hospital-caregiver-designation-illinois",
+   "priority": 1,
+   "evidence": "PR #552, branch claude/hospital-caregiver-designation-20261226 at a6d9278 (ACQ-1788 build)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/hospital-caregiver-designation-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-26T00:16Z"
   }
  ],
  "completed": [
@@ -47806,21 +47821,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCos6dvEsELUES7K3",
-   "utc": "2026-12-26T00:06Z",
+   "utc": "2026-12-26T00:16Z",
    "since_utc": "2026-12-25T23:42Z",
    "stock_ready_start": 56,
    "time_s": {
     "planning": 152,
     "lab: nothing found": 426,
-    "tasks": 380
+    "tasks": 1471
    },
-   "mark_utc": "2026-12-25T23:57:58Z",
+   "mark_utc": "2026-12-26T00:16:09Z",
    "productive_min": 4,
    "deliverables": [
     "review_packet:ops/reviews/parent-medical-bill-or-insurance-denial-free-help-illinois.md",
     "verification:ops/reviews/parent-medical-bill-or-insurance-denial-free-help-illinois.md",
     "guide:drafts b34ed07"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-1788",
+    "since_utc": "2026-12-26T00:16Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-25T19:43Z"
@@ -59481,8 +59500,10 @@
     "outcome": "drafts written, guides Joseph publishes, then search impressions, clicks and search visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 24,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     552
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-25T23:44Z",
     "last_plan_result": "25 Dec 23:5xZ: demand study 2 rows left: 2, 4, 6 need ilga.gov (TLS fails from here; waiting), 11 and 12 need IDHS and ilsos.gov (no connection today); row 8 sources (insurance.illinois.gov, ilaging, medicare.gov) are allowed on drafts: +1 ACQ-1794.",
