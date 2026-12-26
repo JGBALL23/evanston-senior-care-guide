@@ -169,14 +169,14 @@ h2 { font-weight: 600; font-size: 9.5pt; letter-spacing: .06em; color: #8a5a12; 
 .tour { text-decoration: underline; text-underline-offset: 2px; }
 </style></head><body>
 <h1>Who to call in Evanston when an older parent needs help</h1>
-<p class="lead">Public offices that handle each situation for an Evanston address. Every number was read on the office&rsquo;s own page on ${CHECKED} (the caregiver row on its page and the state&rsquo;s list, ${CHECKED_CRC} 2026); offices can change them.</p>
+<p class="lead">Public offices that handle each situation for an Evanston address. Every number was read on the office&rsquo;s own page or the Illinois Department on Aging&rsquo;s on ${CHECKED} (the caregiver row, ${CHECKED_CRC} 2026); offices can change them.</p>
 ${sections}
 <div class="foot">
   <div class="l"><div>Sources (checked ${CHECKED}; caregiver row ${CHECKED_CRC}):</div><ol>${sources}</ol></div>
   <div class="r"><a class="site" href="${GUIDE_URL}">evanstonseniorcareguide.com</a><br>
   Free, sourced guides on senior care. The full version of this sheet, &ldquo;Who to call in Evanston,&rdquo; says what each office does, eligibility and the next step.<br>
   <div class="box"><b>Checked on</b> ${CHECKED}. <b>Good through</b> ${GOOD_THROUGH}. ${esc(LINK_LINE)}<br>
-  <b>What this is.</b> Every number is from an official public page, the office&rsquo;s own or the Illinois Department on Aging&rsquo;s, dated above. No sign-up needed and nothing sold on this sheet; the tour line below is the only link to a form, and it is optional.
+  <b>What this is.</b> Every number is from the public pages listed at left, dated above. No sign-up needed and nothing sold on this sheet; the tour line below is the only link to a form, and it is optional.
   Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication. It ranks no community. Educational only, not legal or medical advice.</div>
   <a class="tour" href="${TOUR_URI}">${esc(TOUR_LINE)}</a></div>
 </div>

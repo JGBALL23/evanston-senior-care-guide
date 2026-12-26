@@ -12,6 +12,10 @@
 
 export const GOOD_DAYS = 90;
 export const LINK_LINE = "The link opens the guide page, which always carries the current sheet.";
+// For a sheet whose printed link opens a guide that does not offer the sheet
+// (reader check of 26 Dec 2026, ops/reviews/desk-cards.md): where the current
+// copy always is instead.
+export const ORGS_LINE = "The current sheet is always at evanstonseniorcareguide.com/for-organizations/.";
 
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July",
   "August", "September", "October", "November", "December"];

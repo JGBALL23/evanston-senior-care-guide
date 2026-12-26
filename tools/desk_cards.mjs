@@ -59,7 +59,7 @@ export const CARDS = [
     question: "The hospital says Mom can go home, and we don\u2019t think she\u2019s safe.",
     what: "Questions for an Illinois family whose parent may go from the hospital to a nursing home or rehab, to ask before the discharge day, on one free page.",
     // Reader review 26 Dec 2026 (ops/reviews/desk-cards.md, R1): Medicare.gov, Fast appeals.
-    extra: "On Medicare in the hospital and think it is too soon? Follow the Important Message from Medicare no later than the scheduled discharge day. In a Medicare Advantage plan, different rules apply.",
+    extra: "On Medicare in the hospital and think it is too soon? Follow the Important Message from Medicare no later than the scheduled discharge day. In a Medicare Advantage plan, you can also ask the plan for an appeal, but different rules apply.",
     slug: "hospital-discharge-who-to-call-evanston",
     ref: "card-dc",
     sheet: "hospital-discharge-questions.pdf",
@@ -97,7 +97,7 @@ body { font-family: "Inter", sans-serif; color: #1d2a33; font-size: 8.6pt; line-
 a { color: inherit; text-decoration: none; }
 .brand { font-weight: 600; font-size: 8pt; letter-spacing: .06em; color: #8a5a12; text-transform: uppercase; margin: 0 0 6pt; }
 h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: 17pt; line-height: 1.15; margin: 0 0 5pt; color: #12324a; }
-.long h1 { font-size: 14.5pt; } .long .what { font-size: 8.6pt; margin-bottom: 6pt; } .long .code svg { width: 1.3in; height: 1.3in; } .long .code { margin-bottom: 6pt; }
+.long h1 { font-size: 14pt; } .long .extra { font-size: 7.6pt; } .long .box { padding: 4pt 6pt; } .long .what { font-size: 8.6pt; margin-bottom: 6pt; } .long .code svg { width: 1.25in; height: 1.25in; } .long .code { margin-bottom: 6pt; }
 .extra { margin: -4pt 0 8pt; font-size: 8pt; color: #3c4a55; }
 .what { margin: 0 0 8pt; color: #3c4a55; font-size: 9.4pt; }
 .code { display: flex; gap: 10pt; align-items: center; margin: 0 0 8pt; }
