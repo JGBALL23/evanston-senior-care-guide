@@ -68,7 +68,7 @@ export const SENTENCES = [
   /* 22 */ "The same plan describes skilled nursing facilities as “Medicare, Medicaid, and private pay.”, but for long-term care Medicare.gov says Medicare doesn’t pay, “including care in a nursing home or in the community”, and that you may be eligible for long-term care through Medicaid if you meet your state’s eligibility requirements.",
   /* 23 */ "The Supportive Living Program is a Medicaid HCBS waiver, so it is the other setting where public money can come in; IDPH’s plan adds that “The resident is responsible for paying the cost of room and board to the SLP provider.”",
   /* 24 */ "The Department on Aging describes it as a vital connection point, linking people aged 60 and older and their caregivers to local resources and support services in their communities.",
-  /* 25 */ "The plan sets the same training for staff serving people with dementia in a skilled nursing facility that provides Alzheimer’s or dementia services, and the same 12 hours for Alzheimer’s services supervisors in skilled nursing facilities.",
+  /* 25 */ "IDPH’s plan says the same training is required of staff serving people with dementia in a skilled nursing facility that provides Alzheimer’s or dementia services, and the same 12 hours of Alzheimer’s services supervisors in skilled nursing facilities.",
 ];
 // Where each public record is, as the guide links it.
 export const LISTS = {

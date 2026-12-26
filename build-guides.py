@@ -30215,11 +30215,11 @@ GUIDES = [
                 "hours of annual dementia training&rdquo;. "
                 # 26 Dec 2026 (ESCG worker, recommended addition of
                 # ops/reviews/memory-care-visit-questions.md): the plan sets the same
-                # hours in skilled nursing facilities.
-                "The plan sets the same training for staff serving people with "
-                "dementia in a skilled nursing facility that provides "
-                "Alzheimer&rsquo;s or dementia services, and the same 12 hours for "
-                "Alzheimer&rsquo;s services supervisors in skilled nursing "
+                # hours in skilled nursing facilities (a requirement of state law it reports).
+                "IDPH&rsquo;s plan says the same training is required of staff "
+                "serving people with dementia in a skilled nursing facility that "
+                "provides Alzheimer&rsquo;s or dementia services, and the same 12 "
+                "hours of Alzheimer&rsquo;s services supervisors in skilled nursing "
                 "facilities. And Illinois has an "
                 "Alzheimer&rsquo;s Disease and Related Dementias Special Care "
                 "Disclosure Act that &ldquo;requires licensed residential care "
