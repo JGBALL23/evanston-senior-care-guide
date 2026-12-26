@@ -274,7 +274,7 @@ def build():
                        "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": c["name"].replace("&rsquo;", "'")}
                                            for i, c in enumerate(comms)]},
     }
-    held_sources = ("idph", "cms", "care_compare", "hfs")
+    held_sources = ("idph", "cms", "care_compare", "hfs", "idph_life_care")
     src_items = "\n".join(
         '        <li>%s</li>' % (('<a href="%s" target="_blank" rel="noopener">%s</a>' % (s["url"], s["label"])) if s.get("url") else s["label"])
         for key, s in d["sources"].items() if not held or key in held_sources)
@@ -342,7 +342,7 @@ def build():
 
   <section class="res__block">
     <h2 class="res__h">How this list was made, and what is not on it</h2>
-    <p>Assisted living comes from the State&rsquo;s licensing lookup, nursing homes from Medicare&rsquo;s own data, affordable apartments from HUD and the Housing Authority of Cook County, and independent living from each community&rsquo;s own site, because Illinois keeps no record of it. The State&rsquo;s Supportive Living list for Cook County names no Evanston setting.</p>
+    <p>Assisted living comes from the State&rsquo;s licensing lookup, nursing homes from Medicare&rsquo;s own data, affordable apartments from HUD and the Housing Authority of Cook County, and independent living from each community&rsquo;s own site: independent living has no state care license that this guide could find, so no state list covers it. A community that sells a life care contract (an entrance fee paired with personal, nursing or medical care) needs a permit from the Illinois Department of Public Health, which its Life Care Program confirms on request. The State&rsquo;s Supportive Living list for Cook County names no Evanston setting.</p>
     <p>A place is listed when a record or its own site gives it an Evanston address. The assisted living and nursing home sections follow the State&rsquo;s and Medicare&rsquo;s lists in full as of the dates below. Independent living and affordable apartments have no single public list, so those sections hold the places found and checked so far and may not be complete. A place is not judged, scored or recommended. If something here is wrong or missing, write to <a href="mailto:hello@evanstonseniorcareguide.com">hello@evanstonseniorcareguide.com</a>.</p>
     <ul class="res__list">
 %(src_items)s
@@ -393,7 +393,10 @@ def build():
         page = held_once(page, r'<h2 class="res__h">How this list was made, and what is not on it</h2>.*?(?=\n    <ul class="res__list">\n        <li>)',
                          '<h2 class="res__h">How this page was made</h2>\n'
                          '    <p>The counts come from two public lists: the State&rsquo;s licensing lookup for assisted living, and '
-                         'Medicare&rsquo;s own data for nursing homes. Illinois keeps no record of independent living. The '
+                         'Medicare&rsquo;s own data for nursing homes. Illinois has no care license for independent living that this guide '
+                         'could find, so no state list covers it; a community that sells a life care contract (an entrance fee '
+                         'paired with personal, nursing or medical care) needs a permit from the Illinois Department of Public '
+                         'Health, which its Life Care Program confirms on request. The '
                          'State&rsquo;s Supportive Living list for Cook County names no Evanston setting.</p>\n'
                          '    <p>This page does not judge, score or recommend any place. If something here is wrong, write to '
                          '<a href="mailto:hello@evanstonseniorcareguide.com">hello@evanstonseniorcareguide.com</a>.</p>')
