@@ -699,21 +699,6 @@
    "found_utc": "2026-12-26T15:17Z",
    "not_before_utc": "2026-12-27T15:30Z",
    "waiting_for": "#559 on main and the two card PDFs live"
-  },
-  {
-   "id": "ACQ-1838",
-   "task": "RE-READ THE DECISIONS THAT RESTED ON metrics.per_tag. The owner, 26 Dec: 'Reevaluate any previous strategic decisions affected by incorrect measurements.' metrics.per_tag holds the current monitoring window only; read days later it shows 0 for any tag, whatever the tag brought. Known uses: ops/GROWTH-LOOP.md rule 12 (12 Dec: 'reads 0 genuine visitors for the checklist posts fb-rp-1122 and fb-lkf-1129', posts of 23 and 29 Nov, read on 12 Dec; the daily notes name both tags on their days); ops/operator/NEXT.md, the Rogers Park note of 12 Dec and the yield check of 17 Dec; the numbered-against-prose post test in ops/growth.json ('genuine visitors per tag at +48 h and at +7 days, read from cloud.json metrics.per_tag'); any ledger entry whose result cites a tag's count. For each: read what the daily rows say (ops/operator/metrics_check.py holds landings_by_tag; the campaigns block holds the 24- and 48-hour reads made at the time), then write beside the decision one of three words with the evidence: STANDS, UNPROVEN, or REVERSED. A decision that is unproven is not thereby wrong: say what would prove it. Do not stop a channel while re-reading it.",
-   "workstream": "strategy",
-   "lane": "measurement",
-   "source": "audit",
-   "key": "reread-decisions-on-per-tag-20261226",
-   "priority": 2,
-   "evidence": "ops/cloud.json: metrics.window_utc is one window; fb-edg-1212, a post of 12 Dec, is named with page loads in the row of 24 Dec. ops/research/metrics-audit-2026-12-26.md, 'Decisions to re-read'.",
-   "expected_tour_acquisition_value": "Which posts and hooks bring families is decided from what they brought, not from a window that had already closed.",
-   "executor": "worker (the reading) and the supervising session (the ledger and its own notes)",
-   "done_when": "Each named decision carries STANDS, UNPROVEN or REVERSED with its evidence.",
-   "status": "ready",
-   "found_utc": "2026-12-26T18:10Z"
   }
  ],
  "completed": [
@@ -47696,6 +47681,40 @@
    },
    "done_utc": "2026-12-26T17:44Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1838",
+   "task": "RE-READ THE DECISIONS THAT RESTED ON metrics.per_tag. The owner, 26 Dec: 'Reevaluate any previous strategic decisions affected by incorrect measurements.' metrics.per_tag holds the current monitoring window only; read days later it shows 0 for any tag, whatever the tag brought. Known uses: ops/GROWTH-LOOP.md rule 12 (12 Dec: 'reads 0 genuine visitors for the checklist posts fb-rp-1122 and fb-lkf-1129', posts of 23 and 29 Nov, read on 12 Dec; the daily notes name both tags on their days); ops/operator/NEXT.md, the Rogers Park note of 12 Dec and the yield check of 17 Dec; the numbered-against-prose post test in ops/growth.json ('genuine visitors per tag at +48 h and at +7 days, read from cloud.json metrics.per_tag'); any ledger entry whose result cites a tag's count. For each: read what the daily rows say (ops/operator/metrics_check.py holds landings_by_tag; the campaigns block holds the 24- and 48-hour reads made at the time), then write beside the decision one of three words with the evidence: STANDS, UNPROVEN, or REVERSED. A decision that is unproven is not thereby wrong: say what would prove it. Do not stop a channel while re-reading it.",
+   "workstream": "strategy",
+   "lane": "measurement",
+   "source": "audit",
+   "key": "reread-decisions-on-per-tag-20261226",
+   "priority": 2,
+   "evidence": "ops/cloud.json: metrics.window_utc is one window; fb-edg-1212, a post of 12 Dec, is named with page loads in the row of 24 Dec. ops/research/metrics-audit-2026-12-26.md, 'Decisions to re-read'.",
+   "expected_tour_acquisition_value": "Which posts and hooks bring families is decided from what they brought, not from a window that had already closed.",
+   "executor": "worker (the reading) and the supervising session (the ledger and its own notes)",
+   "done_when": "Each named decision carries STANDS, UNPROVEN or REVERSED with its evidence.",
+   "status": "done",
+   "found_utc": "2026-12-26T18:10Z",
+   "result": "Four decisions re-read from the daily rows. Assumption 12 (12 Dec, 'per_tag reads 0 for fb-rp-1122 and fb-lkf-1129'): REVERSED: their days show 7 and 4 visits, among the best posts on file; that the checklist hook leads to a tour step stays UNPROVEN (no step on either tag). Rogers Park skip note (NEXT.md 12 Dec): REVERSED in its evidence, the template A post with sources was the best Rogers Park result; the admins' removal of the Medicare post stands. Yield check of 17 Dec: method STANDS, but writing yields into per_tag loses them; keep them in the day row (ACQ-1820). Numbered vs prose test: UNPROVEN, fb-edg-1212's +48 h days were never read. No ledger entry cites per_tag. Also found: the tag pattern in metrics_check.py and verify_funnel.py lacks fb-, so Facebook tags are absent from the checks' landings (named for the supervising session, not changed). Verdicts written beside assumption 12 in GROWTH-LOOP.md and on the two growth.json test items; NEXT.md (supervising session's notes) not edited, its verdicts are in the report.",
+   "verdicts": {
+    "growth_loop_assumption_12": "REVERSED (0 reading); UNPROVEN (tour step)",
+    "next_md_rogers_park_skip": "REVERSED (evidence)",
+    "next_md_yield_check_storage": "STANDS (method), storage defect",
+    "growth_numbered_vs_prose": "UNPROVEN"
+   },
+   "sources": [
+    "ops/cloud.json scoreboard.daily rows 2026-11-23, 11-29, 12-12, 12-13, 12-24",
+    "ops/esc-tour-loop.json completed tasks citing fb-rp-1122 7 and fb-lkf-1129 4",
+    "ops/research/metrics-audit-2026-12-26.md"
+   ],
+   "lesson": "A count read from a store that is overwritten each window says nothing about an earlier day; a decision cites the day row of the event, and a 0 is checked against it before anything is stopped.",
+   "deliverable": {
+    "type": "research_report",
+    "ref": "ops/research/reread-per-tag-decisions-2026-12-26.md"
+   },
+   "done_utc": "2026-12-26T17:46Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -47706,7 +47725,7 @@
   "picked": "none worked (angle demand-questions +0; lab sprint model, empty)",
   "why": "Worked: demand sweep +0, one model look (private table), every play waits on a read, a date or the owner; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec, an owner answer, or ACQ-1820 at 20:30Z"
  },
- "last_verified_action": "ACQ-1837 done 2026-12-26T17:44Z: Checks went from 11 warnings to 6, 0 errors. Fixed: (2) both search lists now carry their period (2026-11-23..2026-12-20, the Make read of 23 Dec that gave the…",
+ "last_verified_action": "ACQ-1838 done 2026-12-26T17:46Z: Four decisions re-read from the daily rows. Assumption 12 (12 Dec, 'per_tag reads 0 for fb-rp-1122 and fb-lkf-1129'): REVERSED: their days show 7 and 4 visits,…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48804,16 +48823,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbyAGH61nqh5ySWa3T",
-   "utc": "2026-12-26T17:44Z",
+   "utc": "2026-12-26T17:46Z",
    "since_utc": "2026-12-26T17:42Z",
    "stock_ready_start": 63,
    "time_s": {
-    "tasks": 160
+    "tasks": 244
    },
-   "mark_utc": "2026-12-26T17:44:40Z",
-   "productive_min": 3,
+   "mark_utc": "2026-12-26T17:46:04Z",
+   "productive_min": 5,
    "deliverables": [
-    "data:ops/cloud.json scoreboard, ops/operator/verify_funnel.py, ops/operator/metrics_check.py"
+    "data:ops/cloud.json scoreboard, ops/operator/verify_funnel.py, ops/operator/metrics_check.py",
+    "research_report:ops/research/reread-per-tag-decisions-2026-12-26.md"
    ]
   },
   "monitor": {
