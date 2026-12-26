@@ -714,6 +714,21 @@
    "done_when": "The checks print no line 'to put right', and a daily row carries own_checks and tags_active.",
    "status": "ready",
    "found_utc": "2026-12-26T18:00Z"
+  },
+  {
+   "id": "ACQ-1840",
+   "task": "CHOOSING FAMILIES, BY WHAT THEY SEARCH. Search Console, 25 Nov to 22 Dec, read at the source on 26 Dec: all the searches of a family choosing a place near Evanston are now on file (scoreboard.search_console_queries; the list of 23 Dec held 40 of the source's 700 searches, so the scorecard read 14 and 271 showings where there are 34 and 376). FACT, by what the family is looking for: memory and dementia care in Evanston, 11 searches, 150 showings, place 81. Assisted living, 10 searches, 96 showings, place 67. Nursing home and long-term care, 7 searches, 52 showings, place 80 (and 'skilled nursing', 18 more showings at place 78 to 84, which the scorecard's test does not count). Cost: one search, 'assisted living cost evanston il', 51 showings, place 73, the most-shown single search. Senior living, life care, CCRC: 4 searches, 26 showings, place 66. No click on any of them. FACT: Google shows one older page for almost all of them, /assisted-living-evanston/ (347 showings, place 73). The pages written for each kind have barely been shown, and on their first showings they stand far higher: /guides/memory-care-evanston/ place 10, /guides/nursing-homes-evanston/ place 18, /guides/independent-living-evanston/ place 5 (1 showing each). HYPOTHESIS: the specific pages can take these searches once Google reaches them from the page it already shows and from the front door that went live on 26 Dec. DO, inside what is approved (no community is named while the owner's hold stands): (1) read the live /assisted-living-evanston/ and /senior-living-evanston/ as a search engine does: does each link, in the words a family types ('memory care in Evanston', 'nursing homes in Evanston', 'what assisted living costs in Evanston'), to the page for that kind? Add what is missing. (2) For each specific page: title, first heading and first sentence against the searches of its group; put right a title that does not say the kind of care and Evanston. (3) Cost: say which live page answers 'assisted living cost evanston il' with a figure and its source on the first screen; if none does, build one from public figures only, as a review PR. (4) Name for the supervising session the pages to submit for indexing in Search Console at its next read. MEASURE: place and clicks of the five groups at the next two Search Console reads (python3 ops/operator/scorecard.py, question A).",
+   "workstream": "acquisition",
+   "lane": "search",
+   "source": "audit",
+   "key": "choosing-searches-by-group-20261226",
+   "priority": 1,
+   "evidence": "Search Console's own report, domain property, read 26 Dec 2026 17:45Z by the audit session: 700 named searches and 133 pages for 2026-11-25..2026-12-22 (ops/cloud.json scoreboard.search_console_queries and search_console_pages; ops/research/metrics-audit-2026-12-26.md).",
+   "expected_tour_acquisition_value": "About 376 showings a month go to families searching for a place near Evanston and none reaches the site. These are the families the owner asked to be put first on 25 Dec.",
+   "executor": "worker (the pages) and supervising session (merging, the indexing request)",
+   "done_when": "Each of the five groups has a live page whose title and first screen answer it and that the front door and /assisted-living-evanston/ link to in those words; the pages are named for indexing; the next Search Console read is on file.",
+   "status": "ready",
+   "found_utc": "2026-12-26T18:05Z"
   }
  ],
  "completed": [
