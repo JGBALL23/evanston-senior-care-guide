@@ -78,3 +78,25 @@ Kept here as answers come in: kind of organisation, what it hands a family today
 | Day | Kind of organisation | Hands a family today | Lacks | Would stop it |
 |---|---|---|---|---|
 | | | | | |
+
+## Why the report said zero (26 Dec 2026, on the owner's question)
+
+He asked why none of the 26 organisations that keep something for families had brought a tagged visit, and whether the cause was adoption, distribution, tracking, time or the resource.
+
+**The zero was a reporting fault.** `verify_funnel.py --by-organisation` summed `metrics.per_tag`, which holds the current monitoring window only, under a field name that window does not have. It printed 0 for every organisation, on any day. It now reads the daily rows.
+
+What the daily rows show (FACT, 22 Nov to 25 Dec):
+
+- Landings on the tags of 5 of the 37 organisations that answered. One of them, a caregiver resource centre that keeps a desk, on three days in two weeks.
+- Landings on the 2-1-1 listing's tag on 8 and 9 Dec, and on the who-to-call sheet's own tag on 15, 16 and 20 Dec.
+- Several of these visitors went on to the tour questions or the costs.
+
+| His question | Finding | Weight |
+|---|---|---|
+| Tracking | The report was wrong, and is fixed. Three gaps remain: a guide page and a PDF fire no count of their own and are read from the host's totals; a phone app can drop the tag; and a tag on an email's link cannot tell the office that got the email from a family it was passed to | The main cause of the zero |
+| Adoption | Two real placements: a State representative's resource page and the 2-1-1 record. The other 24 keep something for families and have not placed anything of ours | Real |
+| Time | Answers came between 7 and 24 Dec. The steps fitted to what each keeps are dated 29 Dec to 11 Jan. Most were asked to check a line, not to hand anything on | Real |
+| Distribution | Thin where a placement exists: two days on the listing's tag, one on the representative's page | Real, small numbers |
+| The resource | Not shown to be the problem: those who came read on, and the sheet's own tag brought visits | No evidence against it |
+
+What follows: a thing a family holds (a sheet, a card, a listed link) carries its own tag, different from the tag on the email to the office. Then a landing on it is a family's.

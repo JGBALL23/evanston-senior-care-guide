@@ -138,6 +138,21 @@ def main():
             tag_weeks.setdefault(tag, set()).add(age // 7)
     handed_on = ("%s tags active this week, %s in two or more of the last four weeks" % (
         sum(1 for s in tag_weeks.values() if 0 in s), sum(1 for s in tag_weeks.values() if len(s) >= 2))) if tags_read else "not on the scoreboard yet"
+    # Milestones (owner, 26 Dec 2026): "Prioritize getting our first five active distributors, first ten genuine family
+    # inquiries and first paying customer. Treat these as milestones, not operating restrictions." Markers, never limits.
+    # An organisation is counted here when its tags show landings in two or more weeks (verify_funnel.py
+    # --by-organisation). That is the nearest thing the records hold to "active"; it is not yet proof of a family,
+    # because a tag on an email link cannot tell the office from a family. The definition is the audit's, his to change.
+    try:
+        rows = json.loads(subprocess.run([sys.executable, "-I", os.path.join(HERE, "verify_funnel.py"), "--by-organisation", "--json"],
+                                         capture_output=True, text=True, timeout=120).stdout)
+        active = "%s of 5" % sum(1 for r in rows if (r.get("weeks_with_a_landing") or 0) >= 2)
+        landed = sum(1 for r in rows if r.get("landing_days"))
+    except Exception:
+        active, landed = "unread of 5", "unread"
+    milestones = ("MILESTONES (owner, 26 Dec 2026; markers, not limits): organisations whose links brought a visit in two or more weeks: %s "
+                  "(%s have brought one or more; a visit on an email's link may be the office itself); genuine family inquiries: %s of 10; "
+                  "first paying customer: not yet." % (active, landed, inquiries_total))
     three = [
      "THE THREE QUESTIONS (owner, 25 Dec 2026), read every week:",
      "A. Are we attracting families actively looking for senior living? Searches of a family choosing a place near Evanston: %s impressions, %s clicks, position %s (%s searches on file)%s%s." % (
@@ -148,6 +163,7 @@ def main():
          page_loads, w["assessment_starts"], w["assessment_completions"], w["tour_form_views"], site_clicks, inquiries_total, handed_on),
      "C. Can that demand become sustainable revenue? " + money + ".",
      "Reading (an aid, not a verdict): " + reading,
+     milestones,
      "",
     ]
     out = {"as_of_utc": today.strftime("%Y-%m-%dT%H:%MZ"), "three_questions": three[:-1], "lines": lines,

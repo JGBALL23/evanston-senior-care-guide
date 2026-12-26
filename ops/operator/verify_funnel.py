@@ -58,6 +58,25 @@ def main():
     try: cloud = json.load(open(a.cloud, encoding='utf-8'))
     except Exception: cloud = {}
     per_tag = (cloud.get('metrics') or {}).get('per_tag') or {}
+    # 26 Dec 2026 (audit session, on the owner's question why no organisation showed a tagged visit).
+    # metrics.per_tag holds the CURRENT monitoring window only, and its field is 'genuine_visitors'; the sum by
+    # organisation read 'genuine_visits' over it, so it printed 0 for everyone, on any day. The record of earlier days
+    # is the daily rows: tags_active where a row carries it (ACQ-1820), else the tags its note names beside a landing.
+    # A landing on a tag is not proof of a family: a tag on an email link cannot tell the office that received the
+    # email from a family it was passed to. Tags on a sheet, a desk card or a listed link are the ones a family uses.
+    tag_days = collections.defaultdict(set)
+    TAG = re.compile(r'\b((?:em|ls|sheet|hol|hsp|tue|uby)-[a-z0-9-]+)\b')
+    NOT_A_VISIT = re.compile(r'scanner|without beacons?|own check|link preview|mail-link|harness|automated', re.I)
+    for row in ((cloud.get('scoreboard') or {}).get('daily') or []):
+        day = row.get('date_chicago')
+        ta = row.get('tags_active')
+        if ta is not None:
+            for tg in (ta.keys() if isinstance(ta, dict) else ta): tag_days[tg].add(day)
+            continue
+        note = str(row.get('note') or '')
+        for m in TAG.finditer(note):
+            if NOT_A_VISIT.search(note[max(0, m.start() - 70):m.end() + 45]): continue
+            tag_days[m.group(1)].add(day)
     cls = {}
     for x in g.get('ready', []):
         if isinstance(x, dict) and x.get('tag'): cls[x['tag']] = x.get('class')
@@ -124,7 +143,7 @@ def main():
     if a.by_thread:
         by_thread(a, st, g, E, answered_email); return
     if a.by_organisation:
-        by_organisation(a, st, g, per_tag, E, P, OURS, answered_email); return
+        by_organisation(a, st, g, per_tag, E, P, OURS, answered_email, tag_days); return
     if a.list:
         for e in E:
             if e['_ap'] == a.list: print(e['id'], e['utc'], e['_cls'], '| answered' if e['id'] in answered_email else '', '|', (e.get('kind') or '')[:110])
@@ -149,7 +168,7 @@ def _dh(url):
     if h.startswith('www.'): h = h[4:]
     return hashlib.sha256(h.encode()).hexdigest()[:16]
 
-def by_organisation(a, st, g, per_tag, E, P, OURS, answered_email):
+def by_organisation(a, st, g, per_tag, E, P, OURS, answered_email, tag_days=None):
     """One row per organisation (domain hash) that answered and is not closed for good. Names come from ops/growth.json
     'org' (organisations only); what each keeps for families comes from ops/operator/answerers_keeps.json when a
     session has read the organisation's own page (else 'not read yet')."""
@@ -182,7 +201,9 @@ def by_organisation(a, st, g, per_tag, E, P, OURS, answered_email):
         ours_after = [o for o in OURS if o.get('domain_sha256') == d and o.get('utc', '') >= last_theirs]
         tags = {e.get('tag') for e in mine} - {None}
         nxt = sorted([x for x in items if (x.get('domain_sha256') == d or x.get('follow_up_to') in tags) and x.get('status') in ('ready', 'hold')], key=lambda z: z.get('not_before_utc') or '')
-        visits = sum(int((per_tag.get(tg) or {}).get('genuine_visits') or (per_tag.get(tg) or {}).get('visits') or 0) for tg in tags if isinstance(per_tag.get(tg), dict))
+        visits = sum(int((per_tag.get(tg) or {}).get('genuine_visitors') or (per_tag.get(tg) or {}).get('genuine_visits') or (per_tag.get(tg) or {}).get('visits') or 0) for tg in tags if isinstance(per_tag.get(tg), dict))
+        days = sorted({x for tg in tags for x in (tag_days or {}).get(tg, ()) if x})
+        weeks = {tuple(dt.date.fromisoformat(x).isocalendar()[:2]) for x in days}
         w = [x.get('id') for x in watch if (x.get('tag') and x.get('tag') in tags) or _dh(x.get('url')) == d or x.get('id') in (keeps.get(d) or {}).get('watch_ids', [])]
         nm, cl = name.get(d, ('(name not on file)', None))
         rows.append(dict(domain_sha256=d, org=nm, cls=cl, first_approach=first['_ap'] if first else None, first_day=first['utc'][:10] if first else None,
@@ -192,9 +213,14 @@ def by_organisation(a, st, g, per_tag, E, P, OURS, answered_email):
                          keeps=(keeps.get(d) or {}).get('keeps', 'not read yet'), keeper_page=(keeps.get(d) or {}).get('page'),
                          next_step=(nxt[0].get('class') or nxt[0].get('type')) + ': ' + (nxt[0].get('frame') or nxt[0].get('subject') or '')[:80] if nxt else None,
                          next_day=(nxt[0].get('not_before_utc') or '')[:10] if nxt else None, next_status=nxt[0].get('status') if nxt else None,
-                         watched=w, visits_on_tags=visits))
+                         watched=w, visits_on_tags=visits, landing_days=days, weeks_with_a_landing=len(weeks)))
     if a.json: print(json.dumps(rows, indent=1, ensure_ascii=False)); return
     print('organisations that answered and are not closed:', len(rows))
+    landed = [r for r in rows if r['landing_days']]
+    print('landings on their tags, from the daily rows (visits_on_tags is the current window only): %d organisations with one or more days, %d with days in two or more weeks. A tag on an email link cannot tell the office from a family.'
+          % (len(landed), sum(1 for r in landed if r['weeks_with_a_landing'] >= 2)))
+    for r in sorted(landed, key=lambda z: (-z['weeks_with_a_landing'], z['org'] or '')):
+        print('  %s | keeps: %s | days: %s' % (r['org'], r['keeps'], ', '.join(r['landing_days'])))
     for r in rows:
         print('%(domain_sha256)s | %(org)s | %(cls)s | first %(first_approach)s %(first_day)s | answers %(answers)d, %(hours_to_first_answer)s h, %(answer_did)s | we wrote after: %(we_wrote_after_last_answer)s | keeps: %(keeps)s | next: %(next_step)s %(next_day)s | watched %(watched)s | visits %(visits_on_tags)d' % r)
 
