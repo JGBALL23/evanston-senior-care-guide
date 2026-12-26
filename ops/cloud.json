@@ -3416,22 +3416,26 @@
    }
   },
   "outside_links": {
-   "checked_utc": "2026-12-14T01:23Z",
-   "by": "worker lab sprint, lens objectives (cse_014eaiSefyzCP6vqeRWXKhWL)",
+   "checked_utc": "2026-12-26T18:50Z",
+   "by": "ops/research/read_placements.py",
    "placements_live": 2,
    "listings": [
     {
      "page": "https://staterepkevinolickal.com/seniors-older-adults/",
      "kind": "credit and link on a State representative office's older-adults resources page (tag em-1207q)",
      "links_to": "https://evanstonseniorcareguide.com/guides/",
-     "read_today": "curl 14 Dec 2026: HTTP 200, the credit sentence and the link present",
-     "since": "2026-12-07"
+     "read_today": "26 Dec 2026 by ops/research/read_placements.py: HTTP 200, the link present",
+     "since": "2026-12-07",
+     "link_present": true,
+     "read_utc": "2026-12-26T18:50Z"
     },
     {
      "page": "https://211metrochicago.org/search-for-resources/resource/98001918",
      "kind": "resource record in 2-1-1 Metro Chicago (tag ls-1205a)",
-     "read_today": "14 Dec 2026 by 2-1-1's own public API (ops/research/read_211.py): HTTP 200, name 'Evanston Senior Care Guide', the tagged link ?ref=ls-1205a present, modified_at 2026-12-11; the record page itself is script-drawn and did not render in headless Chromium",
-     "since": "2026-12-11"
+     "read_today": "26 Dec 2026 by ops/research/read_placements.py: HTTP 200, the link present, the tagged link ?ref=ls-1205a present",
+     "since": "2026-12-11",
+     "link_present": true,
+     "read_utc": "2026-12-26T18:50Z"
     }
    ],
    "why": "Q1-5's measure (outside pages known to list the guide) still read 0 from the 27 Nov check while two placements were recorded elsewhere (state.json outreach.proofs; owner_decisions 11 Dec). Corrected so the monthly review and metrics read the real baseline.",

@@ -21,7 +21,7 @@ It writes nothing and uses no network. Three levels:
   NOTE   a limit that stays (a method that changed, a day lost for good). The figure stands with the limit named.
 Nothing here is a rule for anyone's work; it reports.
 """
-import json, os, re, subprocess, sys
+import datetime as dt, glob, json, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__)); OPS = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
@@ -33,13 +33,25 @@ BREAKS = (("2026-12-16", "visits from the host's totals instead of distinct visi
           ("2026-12-24", "the stylesheet-load estimate"))
 ESTIMATE_FROM = "2026-12-24"      # from here a visit is a browser-class load of the stylesheet, whoever made it
 TOTALS_ONLY_FROM = "2026-12-16"   # from here no single request is read, so a machine with a browser's name is not told apart
+PLACEMENTS_READ_WITHIN = 14       # days after which "the page lists us" is a memory and not a reading
+START_LIMIT, PAYLOAD_WARN = 65536, 45000   # the platform's limit on a start's text; say so well before it
 
 
 def num(v):
     return isinstance(v, (int, float)) and not isinstance(v, bool)
 
 
-def check(cloud, journey, by_org, state=None, growth=None, ledger=None):
+def last_payload_chars():
+    """Size of the newest Search Console payload, as ops/tools/gsc_payload_to_md.py wrote it down; None when unread."""
+    files = sorted(glob.glob(os.path.join(OPS, "research", "gsc-*-make.md")))
+    try:
+        m = re.search(r"^Payload: (\d+) characters", open(files[-1], encoding="utf-8").read(), re.M) if files else None
+    except OSError:
+        m = None
+    return int(m.group(1)) if m else None
+
+
+def check(cloud, journey, by_org, state=None, growth=None, ledger=None, payload_chars=None, today=None):
     F = []
     add = lambda level, code, text: F.append({"level": level, "code": code, "text": text})
     sb = cloud.get("scoreboard") if isinstance(cloud, dict) else None
@@ -151,6 +163,16 @@ def check(cloud, journey, by_org, state=None, growth=None, ledger=None):
         w28 = sum(r["genuine_visitors"] for r in last if num(r.get("genuine_visitors")))
         if num(journey.get("qualified_visits")) and journey["qualified_visits"] != w28:
             add("WARN", "two-reports", "'Qualified visits in 28 days': verify_funnel.py says %s, the daily rows add to %s. One name, two windows: both must use tagrecord.last_rows." % (journey["qualified_visits"], w28))
+    ol = sb.get("outside_links") or {}
+    if isinstance(ol.get("listings"), list) and ol["listings"]:
+        try: age = ((today or tagrecord.chicago_today()) - dt.date.fromisoformat(str(ol.get("checked_utc") or "")[:10])).days
+        except ValueError: age = None
+        if age is None or age > PLACEMENTS_READ_WITHIN:
+            add("WARN", "placements-stale", "The %d pages that list the guide were last read %s. A placement is confirmed distribution only while the page still carries the link. Run: python3 -I ops/research/read_placements.py, and commit ops/cloud.json."
+                % (len(ol["listings"]), "on %s, %d days ago" % (str(ol.get("checked_utc"))[:10], age) if age is not None else "on no date the record gives"))
+    if num(payload_chars) and payload_chars >= PAYLOAD_WARN:
+        add("WARN", "payload-size", "The Search Console read rides in every timer start. A start takes %d characters and the last read was %d. Past the limit every start is refused and the worker stops. Shorten the read before then, in Make scenario 7147062: raise 'Queries with 3 or more impressions' (module 23's filter) or lower the row limits of modules 22 and 29. A session without Make writes it at the top of ops/operator/NEXT.md."
+            % (START_LIMIT, payload_chars))
     # 6. Tags: the record against the monitoring window, and against what was given out.
     known = tagrecord.registry(growth or {}, state or {}, cloud)
     per_tag = ((cloud.get("metrics") or {}).get("per_tag") or {})
@@ -294,7 +316,7 @@ def selftest():
     growth = {"ready": [{"tag": "fb-a-1", "type": "post_text", "status": "ready", "measure": "visitors (cloud.json metrics.per_tag)"}]}
     got = codes(check(bad, {"emails": 1, "qualified_visits": 99, "organisations_that_answered": 1}, [{"org": "x", "landing_days": ["2026-12-25"], "family_tags": ["fd-9"]}], state, growth, {}))
     want = {"missing-field", "unread-days", "funnel-order", "mixed-methods", "own-checks", "steps-unconfirmed", "search-total", "search-period", "send-without-time",
-            "outreach-total", "answered-many-numbers", "placements-total", "two-reports", "window-is-not-the-record", "per-tag-cited", "unknown-tags", "ledger-behind",
+            "outreach-total", "answered-many-numbers", "placements-total", "placements-stale", "two-reports", "window-is-not-the-record", "per-tag-cited", "unknown-tags", "ledger-behind",
             "family-tag-unseen", "inquiries-unread"}
     assert want <= got, sorted(want - got)
     assert "row-total" in codes(check({"scoreboard": {"daily": [row("2026-12-20", by_source={"search": 5})]}}, None, None))
@@ -310,7 +332,11 @@ def selftest():
     WF, ws = watch({"f": None, "g": 100, "h": 2, "v": 6}, doc); assert "unread" in WF[0]["text"] and len(WF) == 1
     lostrow = {"scoreboard": {"daily": [row("2026-12-24", own_checks=None), row("2026-12-25", own_checks=0), row("2026-12-26")], "family_inquiries": []}}
     cs = codes(check(lostrow, None, None)); assert {"own-checks", "own-checks-lost"} <= cs, cs
-    print("selftest ok: %d kinds of fault found in the made-up records" % (len(want) + 3))
+    read = {"scoreboard": {"daily": [row("2026-12-26", own_checks=0)], "family_inquiries": [], "outside_links": {"checked_utc": "2026-12-20T10:00Z", "listings": [1, 2]}}}
+    day = dt.date(2026, 12, 26)
+    assert "placements-stale" not in codes(check(read, None, None, today=day)) and "placements-stale" in codes(check(read, None, None, today=dt.date(2027, 1, 4)))
+    assert "payload-size" in codes(check(read, None, None, payload_chars=50000, today=day)) and "payload-size" not in codes(check(read, None, None, payload_chars=18000, today=day))
+    print("selftest ok: %d kinds of fault found in the made-up records" % (len(want) + 4))
 
 
 def main():
@@ -321,7 +347,7 @@ def main():
     journey = funnel.get("journey")
     by_org = run("verify_funnel.py", "--by-organisation", "--json")
     C = cloud if isinstance(cloud, dict) else {}
-    F = check(C, journey, by_org, state if isinstance(state, dict) else {"actions": []}, growth, ledger)
+    F = check(C, journey, by_org, state if isinstance(state, dict) else {"actions": []}, growth, ledger, payload_chars=last_payload_chars())
     if growth is None: F.append({"level": "ERROR", "code": "growth-unread", "text": "ops/growth.json could not be read: which tags were given out is unread."})
     kinds = three_kinds(C, by_org, state, growth, ledger)
     figs = figures(C, funnel, kinds); doc = tagrecord.load("decisions_evidence.json", None)
