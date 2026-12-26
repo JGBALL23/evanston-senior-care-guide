@@ -699,40 +699,6 @@
    "found_utc": "2026-12-26T15:17Z",
    "not_before_utc": "2026-12-27T15:30Z",
    "waiting_for": "#559 on main and the two card PDFs live"
-  },
-  {
-   "id": "ACQ-1834",
-   "task": "BUILD (demand study 2, row 11): 'Can my senior parent get SNAP in Illinois?' A statewide guide from IDHS's own SNAP pages (dhs.state.il.us, reachable again on 26 Dec 2026 after refusing automated reading on 25 Dec), built on a branch from main because drafts' citation gate does not allow dhs.state.il.us (main's does). What the rules are for a household with a member aged 60 or over, how to apply, and who helps; independent reader before the pull request is offered.",
-   "workstream": "demand",
-   "lane": "demand",
-   "source": "plan",
-   "key": "demand:senior-parent-snap-illinois",
-   "evidence": "ops/research/demand-study-2-2026-12-25.md row 11 (official question lists and autocomplete, 25 Dec 2026; no live page answers it: main's guides mention SNAP only in passing on Medicaid renewal and appeal pages, grep of _dist on 26 Dec 2026). IDHS SNAP page https://www.dhs.state.il.us/page.aspx?item=30357 returned 200 on 26 Dec 2026 16:4xZ. Ledger ILLINOIS-RULE-QUESTIONS next_step names rows 11 and 12 when IDHS and ilsos.gov answer.",
-   "expected_tour_acquisition_value": "One more Illinois rule-question page in the series that brings most of the site's search clicks (14 of 16 in the week to 22 Dec); search visitors from adult children of low-income parents. It brings no local inquiry by itself.",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "Page built on claude/<name> from main with the five checks and quotecheck all FOUND; independent reader packet at ops/reviews/<slug>.md with counts and verdict; corrections applied and verified; review PR opened against main (never merged).",
-   "score": 2.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-26T16:34Z"
-  },
-  {
-   "id": "ACQ-1836",
-   "task": "Verify the corrections to senior-parent-snap-illinois (commit 0a1fa36 on claude/senior-parent-snap-20261226)",
-   "workstream": "demand",
-   "lane": "demand",
-   "source": "followup",
-   "key": "verify:senior-parent-snap-illinois:0a1fa36",
-   "priority": 1,
-   "evidence": "commit 0a1fa36",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-26T16:44Z"
   }
  ],
  "completed": [
@@ -47635,6 +47601,54 @@
    },
    "done_utc": "2026-12-26T16:44Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-1836",
+   "task": "Verify the corrections to senior-parent-snap-illinois (commit 0a1fa36 on claude/senior-parent-snap-20261226)",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "followup",
+   "key": "verify:senior-parent-snap-illinois:0a1fa36",
+   "priority": 1,
+   "evidence": "commit 0a1fa36",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-26T16:44Z",
+   "result": "Second independent reader (fresh agent in this session) checked every sentence 0a1fa36 changed on senior-parent-snap-illinois: quotecheck 28/28 found, 9 cited pages read, both corrections and the 8 applied additions same scope; Corrections verified. One further recommended addition (ABE online appeals, IDHS item=151531) recorded in the packet.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/senior-parent-snap-illinois.md"
+   },
+   "done_utc": "2026-12-26T16:47Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-1834",
+   "task": "BUILD (demand study 2, row 11): 'Can my senior parent get SNAP in Illinois?' A statewide guide from IDHS's own SNAP pages (dhs.state.il.us, reachable again on 26 Dec 2026 after refusing automated reading on 25 Dec), built on a branch from main because drafts' citation gate does not allow dhs.state.il.us (main's does). What the rules are for a household with a member aged 60 or over, how to apply, and who helps; independent reader before the pull request is offered.",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:senior-parent-snap-illinois",
+   "evidence": "ops/research/demand-study-2-2026-12-25.md row 11 (official question lists and autocomplete, 25 Dec 2026; no live page answers it: main's guides mention SNAP only in passing on Medicaid renewal and appeal pages, grep of _dist on 26 Dec 2026). IDHS SNAP page https://www.dhs.state.il.us/page.aspx?item=30357 returned 200 on 26 Dec 2026 16:4xZ. Ledger ILLINOIS-RULE-QUESTIONS next_step names rows 11 and 12 when IDHS and ilsos.gov answer.",
+   "expected_tour_acquisition_value": "One more Illinois rule-question page in the series that brings most of the site's search clicks (14 of 16 in the week to 22 Dec); search visitors from adult children of low-income parents. It brings no local inquiry by itself.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Page built on claude/<name> from main with the five checks and quotecheck all FOUND; independent reader packet at ops/reviews/<slug>.md with counts and verdict; corrections applied and verified; review PR opened against main (never merged).",
+   "score": 2.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-26T16:34Z",
+   "result": "Built senior-parent-snap-illinois (demand study 2, row 11) on claude/senior-parent-snap-20261226 from main (6a9faa3, corrected 0a1fa36) from eight IDHS pages and HFS's changes page read 26 Dec 2026: 60+/disabled income column ($2,660 for one, card effective Oct 2026; IDHS's main page still shows the Oct 2025 table), elderly medical-bill deduction, applying, expedited SNAP, ABAWD work rule 18-64 and the 2027-2029 period, non-citizen changes of 1 Apr 2026. Reader: 2 scope defects, corrected and verified by a second reader. Review PR #563 against main (not merged). test.js 840/840, check-guides 12826/0, quotecheck 28/28; citations: 18 dead, none on this guide. Row 12 (state ID) still blocked: ilsos.gov gives no connection.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #563"
+   },
+   "lesson": "IDHS pages on dhs.state.il.us answered plain curl on 26 Dec after refusing on 25 Dec: retry a refused host on a later day before treating a row as blocked. IDHS's main SNAP page and its own DHS 124 card disagreed on the income table (Oct 2025 vs Oct 2026): read the dated card, not only the landing page.",
+   "done_utc": "2026-12-26T16:47Z"
   }
  ],
  "blocked": [],
@@ -47645,7 +47659,7 @@
   "picked": "ACQ-1824 done (PR #562); ACQ-1814 done (P-HUB-EVSK, P-HUB-RP); ACQ-1811 progressed (22 referrers dispositioned, em-1228nem01), waiting_on_data to 11 Jan",
   "why": "Worked: Evanston page gets its check-a-place link (PR #562), 2 post texts and 1 referrer email for it, 6 legal-help checks cleared live; stopped: context-full; resume: now, a fresh session continues with stock and planning"
  },
- "last_verified_action": "ACQ-1835 done 2026-12-26T16:44Z: Independent reader (fresh agent in this session) reviewed senior-parent-snap-illinois at 6a9faa3: Quotations checked 23, claims scope-checked 46, scope defects…",
+ "last_verified_action": "ACQ-1834 done 2026-12-26T16:47Z: Built senior-parent-snap-illinois (demand study 2, row 11) on claude/senior-parent-snap-20261226 from main (6a9faa3, corrected 0a1fa36) from eight IDHS pages a…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48743,17 +48757,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSet51zkZB92xTZexhq",
-   "utc": "2026-12-26T16:44Z",
+   "utc": "2026-12-26T16:47Z",
    "since_utc": "2026-12-26T16:32Z",
    "stock_ready_start": 63,
    "time_s": {
     "planning": 130,
-    "tasks": 636
+    "tasks": 819
    },
-   "mark_utc": "2026-12-26T16:44:46Z",
-   "productive_min": 6,
+   "mark_utc": "2026-12-26T16:47:49Z",
+   "productive_min": 10,
    "deliverables": [
-    "review_packet:ops/reviews/senior-parent-snap-illinois.md"
+    "review_packet:ops/reviews/senior-parent-snap-illinois.md",
+    "verification:ops/reviews/senior-parent-snap-illinois.md",
+    "guide:PR #563"
    ]
   },
   "monitor": {
@@ -60256,7 +60272,8 @@
     "plan_cooldown_hours": 24,
     "open_prs": [
      552,
-     553
+     553,
+     563
     ],
     "owner_open": 2,
     "cooldown_until_utc": "",
