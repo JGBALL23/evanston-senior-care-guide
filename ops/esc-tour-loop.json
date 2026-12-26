@@ -48757,9 +48757,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXpH4c8wvMTRiQejY",
-   "utc": "2026-12-26T16:49Z",
+   "utc": "2026-12-26T16:51Z",
    "since_utc": "2026-12-26T16:49Z",
-   "stock_ready_start": 63
+   "stock_ready_start": 63,
+   "current": {
+    "what": "plan:publish",
+    "since_utc": "2026-12-26T16:51Z"
+   },
+   "time_s": {
+    "planning": 136
+   },
+   "mark_utc": "2026-12-26T16:51:16Z"
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"
@@ -60265,11 +60273,11 @@
     ],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-26T01:58Z",
-    "last_plan_result": "drafts (fcb04ab, 26 Dec 00:44Z) vs main: 6 guide pages not on main; 5 are in open publish batch #549 (incl. the 00:44Z IFRP correction), the licensed-list page is in #384 held on owner line D; #543 closed. No unported publish-ready page, nothing to add.",
+    "last_planned_utc": "2026-12-26T16:51Z",
+    "last_plan_result": "26 Dec 17:1xZ: matched every ops/reviews packet marked publish-ready against the live sitemap (166 URLs) and the 38 open pull requests. 18 not in the sitemap: the SNAP guide is #563 (opened this afternoon), the desk cards #559, the personalized sheet #560, the check-a-place link #562; the Evanston …",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request",
-    "last_plan_run": "cse_014eaiSf7QCoaNw4TjtrvTZx"
+    "last_plan_run": "cse_014eaiSbXpH4c8wvMTRiQejY"
    },
    {
     "id": "demand",
@@ -60313,9 +60321,9 @@
     ],
     "owner_open": 8,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-26T12:29Z",
-    "last_plan_result": "26 Dec 12:3xZ: second by lane_visitors (12). The payload's Search Console read is the same one (read 23 Dec, 23 Nov-20 Dec) planned five times on 25-26 Dec with +0; the plays that wait on a read (TOWN-PAGES, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE) need a period ending after 27 Dec. Nothing new to …",
-    "last_plan_run": "cse_014eaiScwLQZz6cy1GwqXWcC"
+    "last_planned_utc": "2026-12-26T16:50Z",
+    "last_plan_result": "26 Dec 17:0xZ: crawled all 166 sitemap URLs live: every one 200, self-canonical, one h1, a description, structured data, no noindex, no duplicate titles; 165 of 166 link to /senior-living-evanston/ (the one without is privacy.html, which has no description and is off-limits to the worker). No verif…",
+    "last_plan_run": "cse_014eaiSbXpH4c8wvMTRiQejY"
    },
    {
     "id": "technical",
@@ -60848,6 +60856,8 @@
    }
   ],
   "log": [
+   "2026-12-26T16:51Z publish +0: 26 Dec 17:1xZ: matched every ops/reviews packet marked publish-ready against the live sitemap (166 URLs) and the 38 open pull requests. 18 not in the sitemap: …",
+   "2026-12-26T16:50Z search +0: 26 Dec 17:0xZ: crawled all 166 sitemap URLs live: every one 200, self-canonical, one h1, a description, structured data, no noindex, no duplicate titles; 165 o…",
    "2026-12-26T16:34Z demand +1: 26 Dec 16:4xZ: read demand study 2's build order against main and the queue: rows 1,3,4,5,6,7,8,9,10 are built or live; row 2 waits for 1 Jan 2027 (ACQ-1787); …",
    "2026-12-26T16:29Z partnerships +0: Ranked first (56 organisation replies in 28 days). Its open work was ACQ-1811's second half, whose condition (the Evanston page live) came true at 15:17Z, so i…",
    "2026-12-26T16:18Z distribution +1: Looked at the next step of the first-five play (ACQ-1830): 13 answerer notes for 28 Dec onward still offer the Evanston page only on the email's tag. One task …",
@@ -60885,9 +60895,7 @@
    "2026-12-25T13:25Z distribution +0: Lane evidence read (channel_yield, lane owner_open 18): the operator already holds 18 open distribution items; more post texts add stock the operator cannot sh…",
    "2026-12-25T12:52Z build +0: Build lane: 24 unshipped review PRs (#498-#521) plus #522 and #523 from this session wait for the 14:00Z cut; the next page of the pages-by-need series stays i…",
    "2026-12-25T12:52Z search +0: Read gsc-2026-12-24-chrome.md and the 28-day read: the zero-click pages with impressions are already in review (#492, #497 titles and descriptions for 12 pages…",
-   "2026-12-24T20:50Z publish +1: 24 Dec 21:0xZ: ops/reviews read against drafts and main: report-illinois-home-care-agency (drafts 348f131) carries publish-ready after corrections and Correcti…",
-   "2026-12-24T19:44Z conversion +0: 24 Dec 19:5xZ: outcomes 28d: 85 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries; below the owner's 25-view review point, so no step is …",
-   "2026-12-24T19:44Z technical +0: 24 Dec 19:5xZ: live sitemap 147 URLs all 200; 166 internal links/assets all 200 (sourcing/ outside the sitemap by design, as found 23 Dec); main dff9dff (packa…"
+   "2026-12-24T20:50Z publish +1: 24 Dec 21:0xZ: ops/reviews read against drafts and main: report-illinois-home-care-agency (drafts 348f131) carries publish-ready after corrections and Correcti…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
