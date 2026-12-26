@@ -20,6 +20,10 @@
 // (as tools/check_a_place_sheet.mjs). No form, no script, no tracking
 // pixel. Its link to the guide carries the ref tag REF.
 //
+// 26 Dec 2026: the cost and HelpLine lines carry the guide's sentences on
+// Medicaid, Supportive Living and the 60-and-older scope, per the independent
+// reader (ops/reviews/memory-care-visit-questions.md on the loop branch).
+//
 // Usage: node tools/memory_care_visit_sheet.mjs [--html out.html]
 // Writes _dist/downloads/memory-care-visit-questions.pdf.
 // Test:  python3 tools/test_memory_care_visit_pdf.py
@@ -61,6 +65,9 @@ export const SENTENCES = [
   /* 19 */ "Whether there are specific policies and procedures for the care of residents with dementia, and whether they use non-medication approaches as a first attempt to respond to behavioral symptoms.",
   /* 20 */ "Medicare.gov is plain: “Medicare doesn’t pay for long-term care”, and you pay all costs for non-covered services, including most long-term care.",
   /* 21 */ "1-800-252-8966 (711 for Illinois Relay), Monday to Friday, 8:30 a.m. to 5:00 p.m.",
+  /* 22 */ "The same plan describes skilled nursing facilities as “Medicare, Medicaid, and private pay.”, but for long-term care Medicare.gov says Medicare doesn’t pay, “including care in a nursing home or in the community”, and that you may be eligible for long-term care through Medicaid if you meet your state’s eligibility requirements.",
+  /* 23 */ "The Supportive Living Program is a Medicaid HCBS waiver, so it is the other setting where public money can come in; IDPH’s plan adds that “The resident is responsible for paying the cost of room and board to the SLP provider.”",
+  /* 24 */ "The Department on Aging describes it as a vital connection point, linking people aged 60 and older and their caregivers to local resources and support services in their communities.",
 ];
 // Where each public record is, as the guide links it.
 export const LISTS = {
@@ -81,7 +88,7 @@ export function html() {
 <style>
 @page { size: Letter; margin: 0.38in 0.55in; }
 * { box-sizing: border-box; }
-body { font-family: "Inter", sans-serif; color: #1d2a33; font-size: 8.7pt; line-height: 1.22; margin: 0; }
+body { font-family: "Inter", sans-serif; color: #1d2a33; font-size: 8.4pt; line-height: 1.2; margin: 0; }
 a { color: inherit; text-decoration: none; }
 h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: 16.5pt; line-height: 1.15; margin: 0 0 3pt; color: #12324a; letter-spacing: -0.01em; }
 .lead { margin: 0 0 5pt; color: #3c4a55; }
@@ -93,7 +100,7 @@ p { margin: 0 0 2.5pt; }
 .ask { font-weight: 600; color: #12324a; }
 .ask--m { font-weight: 400; color: #1d2a33; }
 .rule { color: #3c4a55; padding-left: 13pt; }
-.notes { padding-left: 13pt; color: #7a858c; border-bottom: 1px solid #c9ced2; padding-bottom: 6pt; margin-bottom: 2pt; }
+.notes { padding-left: 13pt; color: #7a858c; border-bottom: 1px solid #c9ced2; padding-bottom: 5pt; margin-bottom: 2pt; }
 .tick { display: inline-block; width: 8pt; height: 8pt; border: 1px solid #12324a; margin-right: 5pt; vertical-align: -1pt; }
 .foot { margin-top: 6pt; border-top: 2px solid #12324a; padding-top: 5pt; font-size: 8.2pt; color: #44525c; }
 .site { color: #12324a; font-size: 9.6pt; font-weight: 600; }
@@ -123,8 +130,8 @@ ${m(18)}
 ${m(19)}
 
 <h2>COST, AND A FIRST CALL</h2>
-<p>${s(20)}</p>
-<p><b>Illinois Senior HelpLine</b>, ${s(21)}</p>
+<p>${s(20, 22, 23)}</p>
+<p><b>Illinois Senior HelpLine</b>, ${s(21, 24)}</p>
 
 <div class="foot">
   <a class="site" href="${GUIDE_URL}">evanstonseniorcareguide.com/guides/${GUIDE}</a><br>
