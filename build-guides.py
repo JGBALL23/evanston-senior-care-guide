@@ -172,6 +172,22 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # Frail Elderly Individual Family Visitation Protection Act (750 ILCS 95) and Probate Act 755 ILCS 5/11a-17,
+    # read on ftp.ilga.gov 26 Dec 2026 (ESCG worker ACQ-1798).
+    "ilcs_visit_1": ('Illinois General Assembly \u2014 750 ILCS 95/1 (Frail Elderly Individual Family Visitation Protection Act, Sec. 1, Short title)',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/075000950K1.htm'),
+    "ilcs_visit_5": ('Illinois General Assembly \u2014 750 ILCS 95/5 (Frail Elderly Individual Family Visitation Protection Act, Sec. 5, Definitions)',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/075000950K5.htm'),
+    "ilcs_visit_10": ('Illinois General Assembly \u2014 750 ILCS 95/10 (Frail Elderly Individual Family Visitation Protection Act, Sec. 10, Visitation with frail elderly individuals)',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/075000950K10.htm'),
+    "ilcs_visit_15": ('Illinois General Assembly \u2014 750 ILCS 95/15 (Frail Elderly Individual Family Visitation Protection Act, Sec. 15, Notice of hospitalization, change in residence, or death)',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/075000950K15.htm'),
+    "ilcs_visit_20": ('Illinois General Assembly \u2014 750 ILCS 95/20 (Frail Elderly Individual Family Visitation Protection Act, Sec. 20, Commencement of proceeding; notice)',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/075000950K20.htm'),
+    "ilcs_visit_25": ('Illinois General Assembly \u2014 750 ILCS 95/25 (Frail Elderly Individual Family Visitation Protection Act, Sec. 25, Applicability)',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/075000950K25.htm'),
+    "ilcs_probate_11a_17": ('Illinois General Assembly \u2014 755 ILCS 5/11a-17 (Probate Act, Duties of personal guardian)',
+                            'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500050K11a-17.htm'),
     "dph_complaints": ('Illinois Department of Public Health \u2014 File a Health Care Complaint',
                        'https://dph.illinois.gov/topics-services/health-care-regulation/complaints.html'),
     "dph_complaint_form": ('Illinois Department of Public Health \u2014 Health Care Facilities Complaint Form (PDF)',
@@ -33545,6 +33561,107 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "blocked-from-visiting-elderly-parent-illinois",
+        "reviewed": "2026-12-26",
+        "title": "Someone Won't Let You Visit Your Elderly Parent? Illinois Law",
+        "h1": "Someone won't let me visit my elderly parent. What can I do in Illinois?",
+        "desc": ("Illinois lets a family member ask a court for visits when a family caregiver "
+                 "or a guardian unreasonably blocks them. Who can ask, what the court weighs."),
+        "intent": "illinois cannot visit elderly parent caregiver blocking visitation petition court guardian kasem law family member",
+        "bridge": ("Getting to see your parent again is a different question from knowing what "
+                   "kind of care your parent needs now."),
+        "answer": ("<strong>Illinois lets you ask a court, in two cases.</strong> If the person "
+                   "keeping you away is a family member who provides in-home care to your "
+                   "parent, the Frail Elderly Individual Family Visitation Protection Act lets a "
+                   "family member file a verified petition, and the court may order the visits "
+                   "it deems reasonable. If your parent has a court-appointed guardian, the "
+                   "Probate Act lets an adult child, spouse, adult grandchild, parent or adult "
+                   "sibling petition the court the same way. In both cases the court will not "
+                   "order visits if your parent has capacity to decide about visits and says they "
+                   "do not want them. This guide reports the statutes; it is not legal advice."),
+        "sources": srcs("ilcs_visit_1", "ilcs_visit_5", "ilcs_visit_10", "ilcs_visit_15",
+                        "ilcs_visit_20", "ilcs_visit_25", "ilcs_probate_11a_17"),
+        "body": [
+            ("When a family caregiver keeps you away", [
+                "<p>The Frail Elderly Individual Family Visitation Protection Act, which the "
+                "statute says may also be referred to as the Kasem/Baksys Visitation Law, took "
+                "effect on 1 January 2019. Its Section 10 says: &ldquo;If a family caregiver "
+                "unreasonably prevents a family member from visiting the frail elderly "
+                "individual, the court, upon a verified petition by the family member, may "
+                "order the family caregiver to permit such visitation as the court deems "
+                "reasonable and appropriate under the circumstances.&rdquo;</p>",
+                "<p>The words have set meanings in the Act. A &ldquo;Family caregiver&rdquo; is "
+                "&ldquo;an adult family member who is a provider of in-home care to a frail "
+                "elderly individual.&rdquo; A family member is the spouse, adult child, adult "
+                "grandchild, or other close relative. A frail elderly individual is an adult "
+                "over 60 whom a court determines to be functionally impaired, because the "
+                "person cannot perform at least 2 activities of daily living without "
+                "substantial human assistance, or because a cognitive or other mental "
+                "impairment means the person needs substantial supervision to avoid a serious "
+                "health or safety hazard. So the Act is about a relative who provides "
+                "in-home care.</p>",
+            ]),
+            ("What the court weighs, and when it says no", [
+                "<p>At the hearing, the court considers the nature and extent of your "
+                "parent&rsquo;s functional impairment, your parent&rsquo;s previously expressed "
+                "preferences about visits with you, the history of visits between you, the "
+                "opinions of family members and the family caregiver, and anything else it "
+                "deems appropriate.</p>",
+                "<p>The court shall not allow visitation if it finds that your parent "
+                "&ldquo;has capacity to evaluate and communicate decisions regarding "
+                "visitation and expresses a desire to not have visitation with the "
+                "petitioner&rdquo;, or that visitation is not in your parent&rsquo;s best "
+                "interests. The court may appoint a guardian ad litem for your parent, and "
+                "must if your parent does not appear at the hearing or cannot because of "
+                "hardship. The petitioner pays the guardian ad litem&rsquo;s court-awarded "
+                "compensation, unless the court grants the petition and finds the family "
+                "caregiver acted maliciously in denying visits, in which case the caregiver "
+                "pays.</p>",
+            ]),
+            ("Filing, notice, and what an order can add", [
+                "<p>The case is brought &ldquo;in the court of the county in which the frail "
+                "elderly individual resides.&rdquo; Your parent and the family caregiver must be "
+                "personally served with the petition and a summons not less than 14 days before "
+                "the hearing, and you must mail notice of the hearing to any other family "
+                "members not less than 14 days before it.</p>",
+                "<p>If the court grants visits, it may also order the family caregiver to use "
+                "reasonable efforts to notify you of your parent&rsquo;s hospitalization, "
+                "admission to a healthcare facility, change in permanent residence, or "
+                "death.</p>",
+            ]),
+            ("If your parent has a guardian, or an agent under a power of attorney", [
+                "<p>Section 25 says the Act does not apply if your parent is under guardianship "
+                "under the Probate Act, or if the family caregiver is acting as agent, or at the "
+                "direction of an agent, under a power of attorney under the Illinois Power of "
+                "Attorney Act.</p>",
+                "<p><strong>A guardian.</strong> The Probate Act, Section 11a-17(g)(2), says: "
+                "&ldquo;If a guardian unreasonably prevents an adult child, spouse, adult "
+                "grandchild, parent, or adult sibling of the ward from visiting the ward, the "
+                "court, upon a verified petition, may order the guardian to permit visitation "
+                "between the ward and the adult child, spouse, adult grandchild, parent, or "
+                "adult sibling.&rdquo; Here too the court shall not allow visitation if your "
+                "parent has capacity to evaluate and communicate decisions about visits and "
+                "expresses a desire not to have visits with you. That subsection does not "
+                "apply to duly appointed public guardians or the State&rsquo;s own guardian "
+                "office.</p>",
+                "<p><strong>An agent under a power of attorney.</strong> This guide does not "
+                "cover that case; the visitation Act says only that it does not apply "
+                "there.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>If you believe your parent is being abused, neglected or exploited, see "
+                '<a href="/guides/illinois-elder-abuse-reporting/">how to report elder abuse '
+                "in Illinois</a>. For how guardianship works, see "
+                '<a href="/guides/illinois-parent-refuses-to-move-guardianship/">when a '
+                "parent refuses to move and guardianship comes up</a>.</p>",
+                "<p>If you are worried about your parent&rsquo;s care, the free "
+                '<a href="/">six-question assessment</a> on this site can help you think '
+                "through what level of care fits your parent now. It asks for no name, no "
+                "email and no phone number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -33925,6 +34042,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # blocked-from-visiting-elderly-parent-illinois (26 Dec 2026, ESCG worker ACQ-1798).
+    "blocked-from-visiting-elderly-parent-illinois": [
+        "illinois-elder-abuse-reporting",
+        "illinois-parent-refuses-to-move-guardianship",
+        "illinois-advance-directive-power-of-attorney"],
     # 25 Dec 2026 (ESCG worker ACQ-1769): the nursing home discharge hearing
     # timetable; named from the next-place guide and the ombudsman guide.
     "illinois-nursing-home-discharge-hearing-timeline": [
@@ -34372,12 +34494,14 @@ RELATED = {
         "illinois-medicaid-denied-appeal",
         "moving-parent-to-illinois-from-another-state",
         "illinois-nursing-home-preadmission-screening"],
+    # 26 Dec 2026 (ESCG worker ACQ-1798): blocked-from-visiting-elderly-parent-illinois replaces illinois-elder-abuse-reporting here (16 inbound before).
     "illinois-money-management-program": [
         "illinois-advance-directive-power-of-attorney",
         "elderly-parent-scammed-illinois",
-        "illinois-elder-abuse-reporting"],
+        "blocked-from-visiting-elderly-parent-illinois"],
+    # 26 Dec 2026 (ESCG worker ACQ-1798): blocked-from-visiting-elderly-parent-illinois replaces illinois-elder-abuse-reporting here (16 inbound before).
     "elderly-parent-scammed-illinois": [
-        "illinois-elder-abuse-reporting",
+        "blocked-from-visiting-elderly-parent-illinois",
         "illinois-money-management-program",
         "illinois-power-of-attorney-for-property"],
     # 13 Dec 2026 (ESCG worker ACQ-922): the guide on talking to a parent
@@ -36277,6 +36401,11 @@ CARDS = {
         "Appealed a nursing home discharge? The hearing timetable",
         "IDPH's own notice form: 10 days to ask for a hearing, a hearing "
         "within 10 days of the request, and the earliest move if it is lost."),
+    "blocked-from-visiting-elderly-parent-illinois": (
+        "Legal and planning",
+        "Someone won't let you visit your parent?",
+        "When a family caregiver or a guardian blocks visits: who can petition, what the "
+        "court weighs, and when it says no."),
 }
 
 
