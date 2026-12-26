@@ -78,3 +78,19 @@ What changed with it:
 - No decision rested on the wrong figure: the first milestone already read 0 of 5, and the evidence watch holds no decision on it.
 - It removes the one reason there was to press the two directory forms that wait on the owner (AgeOptions, findhelp): no directory listing has brought a family yet. They stay as they were. The owner's own measure for directories is a score at 30 and 90 days live (11 Dec); for 2-1-1 that is 10 Jan.
 
+### The same reading, applied to the tour-path steps (19:02Z)
+
+The audit said: tour-form views, 3 certain, up to 5 in the window. "Certain" meant a person and not a machine. It did not mean a family, and read day by day the record does not show one.
+
+| Day | Step on file | Who, by the day's own note |
+|---|---|---|
+| 26 Nov | 1 checklist open | From Facebook: a group member |
+| 28 Nov | 1 assessment, 1 tour-form view | One direct visitor, "possibly the owner checking the release" |
+| 29 Nov | 1 checklist open | From the Lake Forest checklist post: landed, costs, tour questions, checklist |
+| 8 Dec | 3 assessment starts, 3 tour-form views | The day after the verification emails. Of the four daytime visitors, three came on links sent to offices (an email's tag, the directory's link, the office that later listed the guide); one came directly, did the assessment and looked at the form. Who that one was is not on record |
+| 16 Dec | 1 assessment start, 2 tour-form views | The pattern of the automated client left out by hand the day before |
+
+FACT: 6 tour-form views are on file and none can be tied to a family. FACT: the two steps that can be tied to a family's source are the checklist opens of 26 and 29 Nov, both from Facebook posts. UNKNOWN, and it stays unknown under the visitors' privacy rule: who the direct visitor of 8 Dec was.
+
+What follows: the owner's reviews of the tour form (at 25, 50 and 100 genuine views) are further off than "6 on file" reads, and nothing about the form should be concluded from these six. The tour checklist's place at the front of the Facebook plan rests on firmer ground than the audit gave it. No decision changes.
+
