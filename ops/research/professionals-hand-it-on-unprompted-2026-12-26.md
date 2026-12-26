@@ -69,7 +69,7 @@ FACT: the default disclosure is on the site and the sheets. A professional who l
 
 READING: finding it on the sheet, in plain words, protects the professional; finding it later does not. So the approved wording goes on every sheet and card in full, and nothing else is written about it by a session.
 
-The sharpest case is the hospital or rehabilitation discharge planner. What is prepared for them, and why it waits, is in the private table. It is the owner's.
+The sharpest case is the hospital or rehabilitation discharge planner. The risk, and the owner's choices, are in the private table. Until he answers, nothing his rules of 22 and 24 Dec already allow is stopped, including a check of a hospital's own line by its contact form.
 
 ## What they told us
 
