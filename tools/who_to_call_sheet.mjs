@@ -25,6 +25,7 @@ import { createRequire } from "node:module";
 import { writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { goodThrough, LINK_LINE } from "./sheet_dates.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const OUT = join(ROOT, "_dist", "downloads", "evanston-who-to-call.pdf");
@@ -33,6 +34,9 @@ export const CHECKED = "8 December 2026";
 // state list on its own date.
 // 25 Dec 2026 (ESCG worker ACQ-1667): the caregiver row and the state's list re-read.
 export const CHECKED_CRC = "25 Dec";
+// 26 Dec 2026 (ESCG worker ACQ-1817): the sheet says when a desk should fetch
+// a new copy (tools/sheet_dates.mjs); the oldest check date counts.
+export const GOOD_THROUGH = goodThrough(CHECKED);
 export const REF = "sheet-wtc";
 const SITE = "https://evanstonseniorcareguide.com";
 export const GUIDE_URL = `${SITE}/guides/evanston-who-to-call/?ref=${REF}`;
@@ -144,7 +148,7 @@ export function html() {
 <style>
 @page { size: Letter; margin: 0.42in 0.55in; }
 * { box-sizing: border-box; }
-body { font-family: "Inter", sans-serif; color: #1d2a33; font-size: 9.6pt; line-height: 1.24; margin: 0; }
+body { font-family: "Inter", sans-serif; color: #1d2a33; font-size: 9.6pt; line-height: 1.22; margin: 0; }
 a { color: inherit; text-decoration: none; }
 h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: 18pt; line-height: 1.15; margin: 0 0 3pt; color: #12324a; letter-spacing: -0.01em; }
 .lead { margin: 0 0 4pt; color: #3c4a55; }
@@ -155,21 +159,25 @@ h2 { font-weight: 600; font-size: 9.5pt; letter-spacing: .06em; color: #8a5a12; 
 .note { color: #44525c; font-size: 8.4pt; }
 .num { white-space: nowrap; font-size: 12.5pt; font-weight: 600; color: #12324a; min-width: 1.6in; text-align: right; }
 .num sup, li sup { font-size: 6.5pt; font-weight: 400; color: #6b7780; margin-left: 2pt; }
-.foot { margin-top: 7pt; border-top: 2px solid #12324a; padding-top: 6pt; display: flex; gap: 16pt; font-size: 8pt; color: #44525c; }
-.foot .l { flex: 1.1; } .foot .r { flex: 1; }
+.foot { margin-top: 4pt; border-top: 2px solid #12324a; padding-top: 4pt; display: flex; gap: 16pt; font-size: 7.7pt; color: #44525c; }
+.foot .l { flex: 1; } .foot .r { flex: 1.15; }
 .foot ol { list-style: none; padding: 0; margin: 2pt 0 0; }
 .foot li { display: inline; margin: 0 4pt 0 0; }
 .site { color: #12324a; font-size: 9pt; }
+.dates { display: block; margin: 0 0 3pt; } .dates b, .box b { color: #12324a; }
+.box { border: 1px solid #d9d2c3; border-radius: 3pt; padding: 3pt 5pt; margin: 0 0 3pt; }
 .tour { text-decoration: underline; text-underline-offset: 2px; }
 </style></head><body>
 <h1>Who to call in Evanston when an older parent needs help</h1>
-<p class="lead">Public offices that handle each situation for an Evanston address. Every number was read on the office&rsquo;s own page on ${CHECKED} (the caregiver row on its page and the state&rsquo;s list, ${CHECKED_CRC} 2026); offices can change them.</p>
+<p class="lead">Public offices that handle each situation for an Evanston address. Every number was read on the office&rsquo;s own page or the Illinois Department on Aging&rsquo;s on ${CHECKED} (the caregiver row, ${CHECKED_CRC} 2026); offices can change them.</p>
 ${sections}
 <div class="foot">
   <div class="l"><div>Sources (checked ${CHECKED}; caregiver row ${CHECKED_CRC}):</div><ol>${sources}</ol></div>
   <div class="r"><a class="site" href="${GUIDE_URL}">evanstonseniorcareguide.com</a><br>
-  Free, sourced guides on senior care. The full version of this sheet, &ldquo;Who to call in Evanston,&rdquo; says what each office does, eligibility and the next step.<br><br>
-  Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication. It ranks no community. Educational only, not legal or medical advice.<br>
+  Free, sourced guides on senior care. The full version of this sheet, &ldquo;Who to call in Evanston,&rdquo; says what each office does, eligibility and the next step.<br>
+  <div class="box"><b>Checked on</b> ${CHECKED}. <b>Good through</b> ${GOOD_THROUGH}. ${esc(LINK_LINE)}<br>
+  <b>What this is.</b> Every number is from the public pages listed at left, dated above. No sign-up needed.
+  Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication. It ranks no community. Educational only, not legal or medical advice.</div>
   <a class="tour" href="${TOUR_URI}">${esc(TOUR_LINE)}</a></div>
 </div>
 </body></html>`;
