@@ -22404,8 +22404,10 @@ GUIDES = [
                 "anyone else, the record is released with written permission from one of "
                 "them or as the law otherwise allows. Under the rules&rsquo; definitions, a "
                 "family member is the resident&rsquo;s representative only if the resident "
-                "designated them in writing; the rules accept a power of attorney, a "
-                "guardianship or the Department&rsquo;s designation form for this.</p>",
+                "designated them in writing; the rules accept for this a power of "
+                "attorney under the Illinois Power of Attorney Act, a guardianship under "
+                "the Illinois Probate Act of 1975, or the Department&rsquo;s designation "
+                "form.</p>",
                 "<p>Among other things the record holds the contract, notes of the "
                 "assessments, the service plan, notes of known accidents, incidents or "
                 "injuries, and any negotiated risk agreement. The rules say it is "
