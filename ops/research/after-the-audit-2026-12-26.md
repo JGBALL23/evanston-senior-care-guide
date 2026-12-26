@@ -29,7 +29,7 @@ Search Console, 25 Nov to 22 Dec: 11 searches for memory and dementia care in Ev
 
 Queued: a one-page memory care tour checklist, a line in the home page's tour section to the Evanston page, checklist posts for January (task tour-checklists-and-memory-care-20261226).
 
-### Read again at the source, 26 Dec 19:05Z
+### Read again at the source, 26 Dec, about 18:55Z
 
 Both pages are in Google's index (URL inspection, 18:38Z): the memory care page, and the Evanston page, which Google fetched 19 minutes after it went live.
 
