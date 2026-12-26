@@ -25,6 +25,7 @@ import { createRequire } from "node:module";
 import { writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { goodThrough, oldestDay, LINK_LINE } from "./sheet_dates.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const OUT = join(ROOT, "_dist", "downloads", "check-a-place-yourself.pdf");
@@ -36,6 +37,13 @@ export const DISCLOSURE = "Evanston Senior Care Guide is an independent educatio
 
 // [sentence, the guide it is printed on]
 const I = "check-illinois-inspection-records", N = "nursing-homes-evanston";
+// 26 Dec 2026 (ESCG worker ACQ-1826): the reviewed date of each guide behind
+// the lines, as build-guides.py gives it (the test checks them). Checked on is
+// the oldest; Good through counts from it (tools/sheet_dates.mjs). The guide
+// the sheet links offers the sheet, so the sheet prints LINK_LINE.
+export const REVIEWED = { [I]: "3 December 2026", [N]: "13 December 2026" };
+export const CHECKED = oldestDay(...Object.values(REVIEWED));
+export const GOOD_THROUGH = goodThrough(CHECKED);
 export const SENTENCES = [
   ["Illinois licenses nursing homes and assisted living under different laws.", I],
   ["Their records are kept in different places.", I],
@@ -93,8 +101,9 @@ p { margin: 0 0 3pt; }
 .where { margin-top: 2pt; color: #2b3a44; }
 .url { color: #12324a; font-weight: 600; }
 .tick { display: inline-block; width: 8pt; height: 8pt; border: 1px solid #12324a; margin-right: 5pt; vertical-align: -1pt; }
-.foot { margin-top: 12pt; border-top: 2px solid #12324a; padding-top: 6pt; font-size: 8.4pt; color: #44525c; }
+.foot { margin-top: 7pt; border-top: 2px solid #12324a; padding-top: 4pt; font-size: 8.2pt; color: #44525c; }
 .site { color: #12324a; font-size: 9.8pt; font-weight: 600; }
+.box { border: 1px solid #d9d2c3; border-radius: 3pt; padding: 3pt 5pt; margin: 4pt 0 0; } .box b { color: #12324a; }
 </style></head><body>
 <h1>How to check a nursing home or assisted living yourself, from public records</h1>
 <p class="lead">For a family choosing a place in Illinois. From this guide&rsquo;s page &ldquo;How to check an Illinois care community's inspection record&rdquo;. It names no place and recommends none.</p>
@@ -128,8 +137,10 @@ ${list("assisted")}
 
 <div class="foot">
   <a class="site" href="${GUIDE_URL}">evanstonseniorcareguide.com/guides/${GUIDE}</a><br>
-  The page explains the star ratings, the warning symbols, Illinois&rsquo;s violation types and the sources behind every line. Free, no sign-up. Records and rules change; check each place directly.<br><br>
-  ${esc(DISCLOSURE)} Educational only, not medical, legal or financial advice.
+  The page explains the star ratings, the warning symbols, Illinois&rsquo;s violation types and the sources behind every line. Records and rules change; check each place directly.
+  <div class="box"><b>Checked on</b> ${CHECKED}. <b>Good through</b> ${GOOD_THROUGH}. ${esc(LINK_LINE)}<br>
+  <b>What this is.</b> Every line is from one of the site&rsquo;s dated guides, each citing its official sources. No sign-up needed.
+  ${esc(DISCLOSURE)} Educational only, not medical, legal or financial advice.</div>
 </div>
 </body></html>`;
 }

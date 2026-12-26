@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Offline test: the desk cards and the dates on the sheets (ACQ-1817, 26 Dec 2026).
+"""Offline test: the desk cards and the dates on the sheets (ACQ-1817, 26 Dec 2026;
+the check-a-place card and the dates on its sheet and the Evanston sheet, ACQ-1826).
 
 Needs node and poppler-utils (pdfinfo, pdftotext); decodes the QR codes when
 the Python package zxingcpp and Pillow are installed (pdftoppm renders the
@@ -44,9 +45,14 @@ const c = await import(process.argv[1] + '/tools/desk_cards.mjs');
 const w = await import(process.argv[1] + '/tools/who_to_call_sheet.mjs');
 const d = await import(process.argv[1] + '/tools/discharge_questions_sheet.mjs');
 const s = await import(process.argv[1] + '/tools/sheet_dates.mjs');
+const k = await import(process.argv[1] + '/tools/check_a_place_sheet.mjs');
+const e = await import(process.argv[1] + '/tools/evanston_where_to_look_sheet.mjs');
 console.log(JSON.stringify({cards: c.CARDS.map(x => ({...x, url: c.cardUrl(x)})), good_days: s.GOOD_DAYS,
   sheets: [["evanston-who-to-call.pdf", [w.CHECKED], w.GOOD_THROUGH],
-           ["hospital-discharge-questions.pdf", Object.values(d.GUIDES).map(g => g[2]), d.GOOD_THROUGH]]}));
+           ["hospital-discharge-questions.pdf", Object.values(d.GUIDES).map(g => g[2]), d.GOOD_THROUGH],
+           ["check-a-place-yourself.pdf", Object.values(k.REVIEWED), k.GOOD_THROUGH],
+           ["senior-living-evanston-where-to-look.pdf", [e.DATA.read.idph, e.DATA.read.cms], e.GOOD_THROUGH]],
+  reviewed: k.REVIEWED}));
 """
 out = subprocess.run(["node", "--input-type=module", "-e", js, ROOT], capture_output=True, text=True)
 if out.returncode:
@@ -110,6 +116,17 @@ for c in M["cards"]:
             got = [r.text for r in zxingcpp.read_barcodes(Image.open(os.path.join(tmp, png[0])))] if png else []
         check("the QR code opens the same link", got == [c["url"]], got)
 
+# 26 Dec 2026 (ACQ-1826): the check-a-place sheet's dates are the reviewed dates
+# of the guides its lines come from, as build-guides.py gives them.
+src = open(os.path.join(ROOT, "build-guides.py"), encoding="utf-8").read()
+for slug, d in M["reviewed"].items():
+    i = src.find('"slug": "%s"' % slug)
+    m = re.search(r'"reviewed":\s*"(\d{4}-\d{2}-\d{2})"', src[i:]) if i >= 0 else None
+    check("check-a-place: %s reviewed %s as build-guides.py gives it" % (slug, d),
+          m is not None and fmt(datetime.strptime(m.group(1), "%Y-%m-%d")) == d, m and m.group(1))
+# The Evanston page's card is the owner's decision (26 Dec 2026): none is built.
+check("no desk card for /senior-living-evanston/", not any("senior-living-evanston" in c["url"] for c in M["cards"]))
+
 print("sheets")
 for f, checked, good in M["sheets"]:
     pdf = os.path.join(DIST, "downloads", f)
@@ -122,6 +139,12 @@ for f, checked, good in M["sheets"]:
     # does not offer the sheet, so it names /for-organizations/, which does.
     line = ORGS_LINE if f == "hospital-discharge-questions.pdf" else LINK_LINE
     check(f + ": the line on where the current one is", line in t)
+    if f == "check-a-place-yourself.pdf":
+        g = open(os.path.join(DIST, "guides", "check-illinois-inspection-records", "index.html"), encoding="utf-8").read()
+        check(f + ": the guide it links offers it", ('href="/downloads/%s"' % f) in g)
+    if f == "senior-living-evanston-where-to-look.pdf":
+        g = open(os.path.join(DIST, "senior-living-evanston", "index.html"), encoding="utf-8").read()
+        check(f + ": the page it links offers it", ('href="/downloads/%s"' % f) in g)
     if line == ORGS_LINE:
         check(f + ": /for-organizations/ offers it", ('href="/downloads/%s"' % f) in forg)
     # 26 Dec 2026 (re-cut of #559): the box ends "No sign-up needed."; the sentence on
