@@ -204,6 +204,11 @@ def by_organisation(a, st, g, per_tag, E, P, OURS, answered_email, tag_days=None
         visits = sum(int((per_tag.get(tg) or {}).get('genuine_visitors') or (per_tag.get(tg) or {}).get('genuine_visits') or (per_tag.get(tg) or {}).get('visits') or 0) for tg in tags if isinstance(per_tag.get(tg), dict))
         days = sorted({x for tg in tags for x in (tag_days or {}).get(tg, ()) if x})
         weeks = {tuple(dt.date.fromisoformat(x).isocalendar()[:2]) for x in days}
+        # 26 Dec 2026 (ACQ-1830/1833): the link an organisation passes on to a family carries its own tag (an item's
+        # family_tag, fd-*), so its landings are a family's and are counted apart from the email's tags.
+        ftags = {x.get('family_tag') for x in items if x.get('family_tag') and (x.get('domain_sha256') == d or x.get('follow_up_to') in tags)}
+        fdays = sorted({x for tg in ftags for x in (tag_days or {}).get(tg, ()) if x})
+        fweeks = {tuple(dt.date.fromisoformat(x).isocalendar()[:2]) for x in fdays}
         w = [x.get('id') for x in watch if (x.get('tag') and x.get('tag') in tags) or _dh(x.get('url')) == d or x.get('id') in (keeps.get(d) or {}).get('watch_ids', [])]
         nm, cl = name.get(d, ('(name not on file)', None))
         rows.append(dict(domain_sha256=d, org=nm, cls=cl, first_approach=first['_ap'] if first else None, first_day=first['utc'][:10] if first else None,
@@ -213,7 +218,8 @@ def by_organisation(a, st, g, per_tag, E, P, OURS, answered_email, tag_days=None
                          keeps=(keeps.get(d) or {}).get('keeps', 'not read yet'), keeper_page=(keeps.get(d) or {}).get('page'),
                          next_step=(nxt[0].get('class') or nxt[0].get('type')) + ': ' + (nxt[0].get('frame') or nxt[0].get('subject') or '')[:80] if nxt else None,
                          next_day=(nxt[0].get('not_before_utc') or '')[:10] if nxt else None, next_status=nxt[0].get('status') if nxt else None,
-                         watched=w, visits_on_tags=visits, landing_days=days, weeks_with_a_landing=len(weeks)))
+                         watched=w, visits_on_tags=visits, landing_days=days, weeks_with_a_landing=len(weeks),
+                         family_tags=sorted(ftags), family_landing_days=fdays, family_weeks_with_a_landing=len(fweeks)))
     if a.json: print(json.dumps(rows, indent=1, ensure_ascii=False)); return
     print('organisations that answered and are not closed:', len(rows))
     landed = [r for r in rows if r['landing_days']]
@@ -221,6 +227,12 @@ def by_organisation(a, st, g, per_tag, E, P, OURS, answered_email, tag_days=None
           % (len(landed), sum(1 for r in landed if r['weeks_with_a_landing'] >= 2)))
     for r in sorted(landed, key=lambda z: (-z['weeks_with_a_landing'], z['org'] or '')):
         print('  %s | keeps: %s | days: %s' % (r['org'], r['keeps'], ', '.join(r['landing_days'])))
+    fam = [r for r in rows if r['family_tags']]
+    fl = [r for r in fam if r['family_landing_days']]
+    print('family links (fd-*, the link an organisation passes on): %d organisations hold one; %d with landings, %d in two or more weeks.'
+          % (len(fam), len(fl), sum(1 for r in fl if r['family_weeks_with_a_landing'] >= 2)))
+    for r in sorted(fl, key=lambda z: (-z['family_weeks_with_a_landing'], z['org'] or '')):
+        print('  %s | family days: %s' % (r['org'], ', '.join(r['family_landing_days'])))
     for r in rows:
         print('%(domain_sha256)s | %(org)s | %(cls)s | first %(first_approach)s %(first_day)s | answers %(answers)d, %(hours_to_first_answer)s h, %(answer_did)s | we wrote after: %(we_wrote_after_last_answer)s | keeps: %(keeps)s | next: %(next_step)s %(next_day)s | watched %(watched)s | visits %(visits_on_tags)d' % r)
 
