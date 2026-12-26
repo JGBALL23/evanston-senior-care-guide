@@ -661,21 +661,6 @@
    "progress": "Added 26 Dec by plan (distribution). Waits for /senior-living-evanston/ to answer 200 (#554)."
   },
   {
-   "id": "ACQ-1817",
-   "task": "MAKE THE SHEETS STAY WHERE THE WORK HAPPENS. The owner, 26 Dec: 'Make the resource genuinely valuable enough that distributing it makes their own jobs easier.' Three additions to the one-page sheets a desk hands out (who to call by town, the tour checklist, the discharge questions, the Evanston sheet of #555), built and tested like the sheets themselves: (1) A DESK CARD: one small printable per sheet, to stand at a desk or go in a folder's pocket: the question it answers in a family's words, a QR code to the live page, the guide's address, the default disclosure. A professional points at it; nobody has to print a stack. (2) 'CHECKED ON' AND 'GOOD THROUGH' DATES on every sheet and card, with the line 'The link always opens the current one.' The sheet then tells the desk when to fetch a new one, and nobody has to remind it. (3) A SMALL 'WHAT THIS IS' BOX on each: every figure from a public source and dated; no sign-up, no form on the sheet, nothing sold; the default disclosure as approved, in full. No new sentence about the owner's employer: only the approved wording. The QR's link carries a tag for the sheet, as sheet links already do (the privacy notice already says a tag names the link, 'one sheet'). Names no community.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "audit",
-   "key": "sheets-desk-card-good-through-20261226",
-   "priority": 2,
-   "evidence": "ops/operator/answerers.md, 24 Dec: 9 organisations keep a desk; visits on every answerer's tag: 0. ops/research/professionals-hand-it-on-unprompted-2026-12-26.md.",
-   "expected_tour_acquisition_value": "A sheet that sits at the desk and renews itself is handed on without anyone being reminded. Counted by fetches and visits on the sheets' tags, by week.",
-   "executor": "worker (review pull request under the routine)",
-   "done_when": "The desk cards, the dates and the box are built with tests and in a review pull request.",
-   "status": "ready",
-   "found_utc": "2026-12-26T15:10Z"
-  },
-  {
    "id": "ACQ-1819",
    "task": "ONE FITTED QUESTION IN EACH ANSWER ALREADY PLANNED, AND THE ANSWERS KEPT AS EVIDENCE. The owner, 26 Dec: 'Leverage our existing 52 relationships. Investigate their workflows, unmet needs and reasons they might hesitate to recommend us.' Nothing extra is sent: the next message already prepared for each organisation that answered (ops/operator/answerers.md, the prepared steps of 29 Dec to 11 Jan) carries one question, chosen by what the organisation keeps. A DESK: 'When a family asks you where to start with senior living, what do you hand them or tell them today?' A BUSINESS THAT MEETS FAMILIES (home care, elder law, a move manager): 'Is there anything that would keep you from putting a page like this in a client's folder?' A RESOURCE PAGE OR A NEWSLETTER: the question the lesson of 24 Dec already gives it. Never two questions in one message; his rules of 22 and 24 Dec stand (one relevant follow-up, declines and opt-outs for good, no implied endorsement). Keep each answer in a table in ops/research/professionals-hand-it-on-unprompted-2026-12-26.md under 'What they told us': kind of organisation, what it hands a family today, what it lacks, what would stop it, in a few of its own words, no person named. Five answers are enough to change the sheets; do not wait for more.",
    "workstream": "distribution",
@@ -47335,6 +47320,29 @@
     "ref": "PR #558"
    },
    "done_utc": "2026-12-26T15:00Z"
+  },
+  {
+   "id": "ACQ-1817",
+   "task": "MAKE THE SHEETS STAY WHERE THE WORK HAPPENS. The owner, 26 Dec: 'Make the resource genuinely valuable enough that distributing it makes their own jobs easier.' Three additions to the one-page sheets a desk hands out (who to call by town, the tour checklist, the discharge questions, the Evanston sheet of #555), built and tested like the sheets themselves: (1) A DESK CARD: one small printable per sheet, to stand at a desk or go in a folder's pocket: the question it answers in a family's words, a QR code to the live page, the guide's address, the default disclosure. A professional points at it; nobody has to print a stack. (2) 'CHECKED ON' AND 'GOOD THROUGH' DATES on every sheet and card, with the line 'The link always opens the current one.' The sheet then tells the desk when to fetch a new one, and nobody has to remind it. (3) A SMALL 'WHAT THIS IS' BOX on each: every figure from a public source and dated; no sign-up, no form on the sheet, nothing sold; the default disclosure as approved, in full. No new sentence about the owner's employer: only the approved wording. The QR's link carries a tag for the sheet, as sheet links already do (the privacy notice already says a tag names the link, 'one sheet'). Names no community.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "audit",
+   "key": "sheets-desk-card-good-through-20261226",
+   "priority": 2,
+   "evidence": "ops/operator/answerers.md, 24 Dec: 9 organisations keep a desk; visits on every answerer's tag: 0. ops/research/professionals-hand-it-on-unprompted-2026-12-26.md.",
+   "expected_tour_acquisition_value": "A sheet that sits at the desk and renews itself is handed on without anyone being reminded. Counted by fetches and visits on the sheets' tags, by week.",
+   "executor": "worker (review pull request under the routine)",
+   "done_when": "The desk cards, the dates and the box are built with tests and in a review pull request.",
+   "status": "done",
+   "found_utc": "2026-12-26T15:10Z",
+   "result": "Built and opened review PR #559 (branch claude/desk-cards-20261226, commit febc375, cut from main a06c535): desk cards (4.25x5.5 in) for the who-to-call and discharge-questions sheets with the family's question, a QR code to the guide page that offers the sheet (?ref=card-wtc / card-dc; decoded and verified), Checked on / Good through dates (oldest check + 90 days, a proposal in the PR) with 'The link always opens the current one.', and a What this is box with the default disclosure word for word; both sheets carry the dates and box and stay one page; /for-organizations/ offers the cards; new test tools/test_desk_cards_pdf.py (0 failures). Not done here: the tour checklist card (patched PDF; its card leads to a tour request, so the employment sentence would be needed: a decision) and the Evanston sheet of #555 (not on main; no stacking). Suites: test.js 840/840, check-guides 12130/0, simple_first 381/381, all sheet tests PASS; mobile-nav skipped (no websockets); citations: 17 dead from this environment, none added.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#559"
+   },
+   "lesson": "A QR code can be generated offline with a vendored MIT encoder and verified in the test by decoding a 300 dpi render with zxingcpp; the who-to-call sheet has almost no vertical room, and a footer box fits only after widening the right column.",
+   "done_utc": "2026-12-26T15:15Z",
+   "minutes": 13
   }
  ],
  "blocked": [],
@@ -47345,7 +47353,7 @@
   "picked": "ACQ-1815 done (package PR #556); ACQ-1781 done; ACQ-1816 done (PR #557); ACQ-1821 done (#555 review); ACQ-1818 done (PR #558); ACQ-1822 done; ACQ-1823 done; ACQ-1819 waiting_on_data (31 Dec); ACQ-1820 waiting_on_data (20:30Z monitor); ACQ-1824 waiting_on_data (after the merge); PJ13 and PJ31 steps recorded; ACQ-1817 left ready",
   "why": "Worked: package 26 Dec (#556) cut 4 times: 7 guides, Evanston front door #557 (reader fix verified), sheets #555 and #558 (2 readers); stopped: context-full; resume: now, ACQ-1817"
  },
- "last_verified_action": "ACQ-1818 done 2026-12-26T15:00Z: Built and through two readers: PR #558, /downloads/check-a-place-yourself.pdf ('How to check a nursing home or assisted living yourself, from public records'),…",
+ "last_verified_action": "ACQ-1817 done 2026-12-26T15:15Z: Built and opened review PR #559 (branch claude/desk-cards-20261226, commit febc375, cut from main a06c535): desk cards (4.25x5.5 in) for the who-to-call and di…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48444,9 +48452,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbmWHWCG5ty9DP5rBH",
-   "utc": "2026-12-26T15:02Z",
+   "utc": "2026-12-26T15:15Z",
    "since_utc": "2026-12-26T15:02Z",
-   "stock_ready_start": 62
+   "stock_ready_start": 62,
+   "productive_min": 13,
+   "deliverables": [
+    "pr:#559"
+   ],
+   "time_s": {
+    "tasks": 804
+   },
+   "mark_utc": "2026-12-26T15:15:24Z"
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"
@@ -59926,9 +59942,10 @@
      518,
      547,
      555,
-     558
+     558,
+     559
     ],
-    "owner_open": 8,
+    "owner_open": 9,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-26T13:13Z",
     "last_plan_result": "26 Dec 13:3xZ: 0 lane visitors. Payload Search Console read is the 23 Dec read (23 Nov-20 Dec) planned five times already. The local decision searches with impressions (memory care evanston il 24/18/17/17/16 at 68-81; assisted living cost evanston il 47 at 72.9; nursing home(s) evanston il 16/15 at…",
