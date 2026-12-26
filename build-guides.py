@@ -22402,14 +22402,28 @@ GUIDES = [
                 "or at a time agreed upon by the resident and the manager.&rdquo; The "
                 "rules name the resident and the resident&rsquo;s representative; for "
                 "anyone else, the record is released with written permission from one of "
-                "them or as the law otherwise allows.</p>",
+                "them or as the law otherwise allows. Under the rules&rsquo; definitions, a "
+                "family member is the resident&rsquo;s representative only if the resident "
+                "designated them in writing; the rules accept for this a power of "
+                "attorney under the Illinois Power of Attorney Act, a guardianship under "
+                "the Illinois Probate Act of 1975, or the Department&rsquo;s designation "
+                "form.</p>",
                 "<p>Among other things the record holds the contract, notes of the "
                 "assessments, the service plan, notes of known accidents, incidents or "
                 "injuries, and any negotiated risk agreement. The rules say it is "
                 "&ldquo;Retained for 3 years from the date of termination of "
                 "residency&rdquo;, and that contracts and related documents are kept "
                 "&ldquo;until three years after the date the contract is "
-                "terminated.&rdquo;</p>",
+                "terminated.&rdquo; After a move-out, &ldquo;closed records may be "
+                "retained off-site&rdquo;, so ask where the file will be kept.</p>",
+                # 26 Dec 2026 (ESCG worker ACQ-1759): the reader's recommended
+                # additions to d212820 (representative, 295.200; financial records,
+                # 295.7000(e); closed records, 295.7000(d)(4)), read that day.
+                "<p>Money is kept apart. The rules require a resident&rsquo;s financial "
+                "records to be &ldquo;maintained separate from a resident's record&rdquo; "
+                "and &ldquo;accessible only to individuals designated by the "
+                "establishment&rdquo;, so ask the community who can see the billing "
+                "file.</p>",
             ]),
             ("If a right is not respected", [
                 "<p>Section 95 gives &ldquo;the right to uncensored access to "
