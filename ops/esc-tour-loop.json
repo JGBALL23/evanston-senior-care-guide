@@ -47158,6 +47158,28 @@
     "ref": "PR #556"
    },
    "done_utc": "2026-12-26T14:01Z"
+  },
+  {
+   "id": "ACQ-1816",
+   "task": "Verify the corrections to senior-living-evanston (branch claude/front-door-part1-fix-20261226, commit c3a28be, on top of #554)",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "verify:senior-living-evanston:c3a28be",
+   "priority": 1,
+   "evidence": "ops/reviews/senior-living-evanston.md required correction 1; commit c3a28be",
+   "expected_tour_acquisition_value": "quality gate before the owner-approved Evanston front door (#554) can go into the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-26T14:04Z",
+   "result": "Reader's required correction 1 for senior-living-evanston applied on a new review branch claude/front-door-part1-fix-20261226 (c3a28be, on #554's head c968948): the independent living sentence now names IDPH life care permits; IDPH Life Care Facilities Program added to the sources (data file and generator). Source read 26 Dec (HTTP 200). Independent reader agent with a fresh context: 'Corrections verified' (packet ops/reviews/senior-living-evanston.md, Reader check 2026-12-26). Review PR #557 opened; taken into the second cut of the package (#556 head 17d51af). Open for later: names-published sentence at tools/build_hub.py line 345; the two recommended additions.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #557, ops/reviews/senior-living-evanston.md"
+   },
+   "done_utc": "2026-12-26T14:12Z",
+   "minutes": 8
   }
  ],
  "blocked": [],
@@ -47168,7 +47190,7 @@
   "picked": "ACQ-1652 done, ACQ-1807 done, ACQ-1810 done, ACQ-1812 done, ACQ-1808 waiting_on_data, ACQ-1811 waiting_on_data, ACQ-1809 waiting_on_owner, ACQ-1813 waiting_on_owner, ACQ-1814 added waiting_on_data",
   "why": "Worked: 15 answerer notes, #555 Evanston sheet, #554 two readers (1 correction needed), 15 texts repositioned; stopped: no-worthwhile-work; resume: #554 merged or 28 Dec round"
  },
- "last_verified_action": "ACQ-1781 done 2026-12-26T14:01Z: #548 had passed two readers and the browser checks on 25 Dec (ops/reviews/pr-548.md). Rechecked in the package tree today: test.js 840/840, check-guides 12740/…",
+ "last_verified_action": "ACQ-1816 done 2026-12-26T14:12Z: Reader's required correction 1 for senior-living-evanston applied on a new review branch claude/front-door-part1-fix-20261226 (c3a28be, on #554's head c968948)…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -47203,7 +47225,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 26 Dec (one merge, 2 minutes): merge #556. It holds seven new guides (the five of batch #549, free legal help in Cook County #547, naming a caregiver at a hospital #552, when someone blocks visits #553), two additions to live guides (hospital, hospice and dialysis complaints #550; free VA application help #551) and one line under the navigation of every guide pointing a reader to how to compare assisted living in Evanston (#548). Nothing in it changes Westminster Place, the tour form, consent, privacy or tracking. It brings answers families search for and gives every guide reader the local next step. First offered today. After the merge nothing else is needed: the publish task deploys it and notifies you. Out: #554 and #555 until #554's one reader correction is on its branch.",
+  "PACKAGE 26 Dec (one merge, 3 minutes): merge #556. It holds the Evanston front door you approved on 25 Dec (#557 = #554 with its one reader correction: homepage 'Find senior living in Evanston.', 'Find a community' first in the menu, the page /senior-living-evanston/ by kind of care, naming no community), seven new guides (batch #549's five, free legal help in Cook County #547, naming a caregiver at a hospital #552, when someone blocks visits #553), two additions to live guides (#550 hospital/hospice/dialysis complaints, #551 free VA application help) and the line on every guide (#548). LOOK AT: the end of the six questions gains a link to that level's Evanston section above the unchanged Westminster Place card (your words of 25 Dec); leave it out with 'package without #557'. First offered today. After the merge nothing else is needed: the publish task deploys it and notifies you.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "C. Tag by arrival channel (a) the two tour-form views and (b) the payment tool's start and finish: the tour-form beacons and the payment tool beacons get the same ?s=<channel> the other tour-path beacons already carry, so each can be read by the post or email that brought the family (the goal's number 2). Yes = the code of C (ACQ-1009: two app.js beacon calls, two test.js tracking lines re-pinned; built and passing 13 Dec) and of #307 (paying-nav.js; left out of today's package because the privacy notice would otherwise be untrue), plus ONE changed sentence in the privacy notice's list ('How visits are counted'), which would then read word for word: “The same one-word note of how you arrived is also attached when you start the questions, open the tour questions, click the tour checklist link, finish the questions, open the tour-inquiry form, submit the form, start or finish the payment navigator, or click through to Westminster Place.” Nothing else in the notice changes; no new data, no cookie, no field or consent change. 1 minute. Tried: every other tour-path step is already tagged; stopped by: what the privacy notice says is yours. Checked 15 Dec (ACQ-1076): with C, every tour-path step carries the note; nothing else needs a change to the notice.",
   "D. THE COMMUNITY PAGES, PREPARED FOR YOUR REVIEW (your words of 19 Dec: 'Prepare the widened Line D community comparison pages for my review before publication.'). All are drafts, none is published, and each stays out of every package until you say yes to it by name: #432 the four licensed Evanston establishments side by side on /assisted-living-evanston/; #433 memory care in Evanston; #434 the eight Evanston nursing homes with Medicare's record; #435 and #436 a record page by community name (Highlands at Westminster Place; Trulee Evanston); #437 what each community publishes about price; #438 life plan communities in Evanston; and the two older ones, #418 and #384. #439 (prepared by another assistant under your account) is held the same way: nobody merges, closes or edits it without your word. Each draft has a one-screen note with your choices in ops/reviews/owner/. The page of all communities (ACQ-1435) waits for your answers: its design (#439's cards built from the verified register, or #439 as it is); what a page says where it names Ten Twenty Grove; whether clicks to each community's own site are counted (one new line in the privacy notice); the referrer header; approval once per template instead of once per page; a community's name in a page's address and heading. One fact for #433 and #435: Westminster Place's own page (read 20 Dec) places its memory care in the Foster Pavilion of the McGaw Care Center; with your word the pages can say that instead of 'ask which license covers it'. CHECKED 20 Dec by the supervising session: every record cell of #432, #433, #435, #436, #418 and #384 against the State's lookup, #434's eight nursing homes against CMS's own data, and every quotation and dollar figure of #432, #437 and #438 against the communities' own pages: all match, nothing to correct. Recommendation: yes page by page, the license-status row left out of the first set. About 20 minutes for the set. The audit's question that goes with it: do record and comparison pages count against your daily limit on new pages once you have approved their template? Recommendation: no; each still passes the daily review before it publishes, every State-record cell matched by the supervising session's own read. Stopped by: what your site says about your employer and its neighbours is yours. ADDED 25 DEC BY THE AUDIT, ON YOUR REQUEST OF THAT DAY: #546 is the page of all communities, built: sixteen places from the verified register on /senior-living-evanston/, in the site's own design, with a homepage whose headline and first choice are about finding senior living in Evanston, Communities first in the navigation, one line on every guide and a link to the level's communities on the assessment result. It would stand in place of #439's page. It is a draft, out of every package, and waits for your yes by name; the preview with before-and-after screens is in the audit chat. YOUR ANSWER OF 25 DEC (21:22 Chicago): you approved the direction and told us to proceed with the homepage, the navigation, the guides' lines and the result link; those are #554, which goes through the usual package and names no community. You held 'employer-related publication' until you have checked your outside-activity rules: we read that as the page that names communities (#546, now #554 plus the names), which stays a draft. WAITING FOR YOU, NOTHING ELSE: your check of those rules. One sentence from you then releases the named page, or says what it may show.",
@@ -48267,21 +48289,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXzCWoejHYrktHVvX",
-   "utc": "2026-12-26T14:02Z",
+   "utc": "2026-12-26T14:12Z",
    "since_utc": "2026-12-26T13:12Z",
    "stock_ready_start": 62,
    "time_s": {
     "planning": 203,
     "lab: nothing found": 53,
-    "tasks": 2704,
+    "tasks": 3305,
     "projects": 53
    },
-   "mark_utc": "2026-12-26T14:02:13Z",
-   "productive_min": 2,
+   "mark_utc": "2026-12-26T14:12:14Z",
+   "productive_min": 10,
    "deliverables": [
     "publish_pr:PR #556",
     "publish_pr:PR #556",
-    "project:PJ13 measure"
+    "project:PJ13 measure",
+    "verification:PR #557, ops/reviews/senior-living-evanston.md"
    ]
   },
   "monitor": {
@@ -59422,8 +59445,8 @@
   "package": {
    "pr": 556,
    "branch": "claude/package-20261226",
-   "head": "8a445aa5d3a4bc9c6ae271bf1a0dac4dfbee4b35",
-   "cut_utc": "2026-12-26T14:02Z",
+   "head": "17d51afbfd3021afdf92621ab49d744968649c10",
+   "cut_utc": "2026-12-26T14:11Z",
    "contains": [
     549,
     547,
@@ -59431,19 +59454,12 @@
     550,
     551,
     552,
-    553
+    553,
+    557
    ],
    "batch": 549,
    "accuracy": null,
    "out": [
-    {
-     "n": 554,
-     "why": "its reader's one scope defect ('Illinois keeps no record of independent living.') is not corrected on the branch (head c968948 = reviewed commit)"
-    },
-    {
-     "n": 555,
-     "why": "built on #554"
-    },
     {
      "n": 518,
      "why": "duplicate of #502 (DO NOT MERGE)"
@@ -59459,10 +59475,18 @@
     {
      "n": "432-439, 418, 384",
      "why": "line D: waits for the owner by name (excluded)"
+    },
+    {
+     "n": 554,
+     "why": "superseded in this package by #557 (#554 + its reader's correction c3a28be, verified)"
+    },
+    {
+     "n": 555,
+     "why": "one-page Evanston printable: no independent reader check recorded yet"
     }
    ],
    "cut_by": "cse_014eaiSbXzCWoejHYrktHVvX",
-   "checks": "build 165 URLs, second run git status empty; test.js 840/840; check-guides 12740/0; test_paying_nav 1046494/0; direct_inquiry 29/29; tools tests 10 mjs + 11 py pass; check-mobile-nav.py fails identically on main in this environment (harness), a Playwright check at 375 of home and two guides on main and the branch: Menu visible, 45px, opens; not run here: browser-test.mjs (ACQ-1813). Merge resolution: build-guides.py sources and lists unioned; elderly-parent-scammed-illinois related list keeps #547's and #553's guides, illinois-power-of-attorney-for-property (3 inbound) gives its place.",
+   "checks": "second cut 14:11Z: build 166 URLs + build_hub, second run git status empty; test.js 840/840; check-guides 12750/0; simple_first 383/383; test_paying_nav 1046494/0; direct_inquiry 29/29; tools tests 10 mjs + 11 py pass; Playwright 320/375/390 home, hub, a new guide: 200, no sideways scroll, no page error, menu present; check-mobile-nav.py fails identically on main in this environment (harness); not run here: browser-test.mjs (ACQ-1813). Merge resolution: build-guides.py sources and lists unioned; elderly-parent-scammed-illinois related list keeps #547's and #553's guides.",
    "excluded": [
     307,
     384,
@@ -59518,7 +59542,8 @@
     429,
     440,
     427,
-    524
+    524,
+    554
    ],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": [],
@@ -59879,7 +59904,9 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
+    "open_prs": [
+     557
+    ],
     "owner_open": 0,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-26T01:58Z",
