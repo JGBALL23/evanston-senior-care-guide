@@ -35608,10 +35608,13 @@ RELATED = {
         "blocked-from-visiting-elderly-parent-illinois"],
     # 26 Dec 2026 (ESCG worker ACQ-1798): blocked-from-visiting-elderly-parent-illinois replaces illinois-elder-abuse-reporting here (16 inbound before).
     # 25 Dec 2026 (ESCG worker ACQ-1776): the legal-help page replaces the elder-abuse reporting guide here (it keeps 14 inbound).
+    # 26 Dec 2026 (package of 26 Dec, worker cse_014eaiSbXzCWoejHYrktHVvX): #547 and #553 each replaced
+    # illinois-elder-abuse-reporting here; both are kept, and illinois-power-of-attorney-for-property
+    # (three inbound before) gives its place so that every guide keeps two or more.
     "elderly-parent-scammed-illinois": [
         "free-legal-help-older-parent-cook-county",
-        "illinois-money-management-program",
-        "illinois-power-of-attorney-for-property"],
+        "blocked-from-visiting-elderly-parent-illinois",
+        "illinois-money-management-program"],
     # 13 Dec 2026 (ESCG worker ACQ-922): the guide on talking to a parent
     # about assisted living replaces the family-meeting guide here (it keeps
     # two inbound links; the build check holds every guide at two or more).
