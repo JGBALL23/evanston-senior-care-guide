@@ -1,0 +1,67 @@
+#!/usr/bin/env python3
+"""The check-a-place printable (tools/check_a_place_sheet.mjs) says nothing the
+live guides do not: every sentence on it is printed word for word on the guide
+it names, its links are links that guide carries, it names no community and
+recommends none, it carries the default disclosure line and no tour line, and
+it is one US Letter page linked from the page for organisations. Task ACQ-1818,
+26 Dec 2026."""
+import html, json, os, re, subprocess, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PDF = os.path.join(ROOT, "_dist", "downloads", "check-a-place-yourself.pdf")
+ORGS = os.path.join(ROOT, "_dist", "for-organizations", "index.html")
+fails = 0
+
+
+def check(name, ok, detail=""):
+    global fails
+    print(("PASS " if ok else "FAIL ") + name + (" -- " + detail if detail and not ok else ""))
+    if not ok:
+        fails += 1
+
+
+js = ("import('" + os.path.join(ROOT, "tools", "check_a_place_sheet.mjs") + "').then(m => console.log(JSON.stringify("
+      "{html: m.html(), sentences: m.SENTENCES, lists: m.LISTS, url: m.GUIDE_URL, guide: m.GUIDE, disc: m.DISCLOSURE})))")
+r = subprocess.run(["node", "-e", js], capture_output=True, text=True)
+if r.returncode != 0:
+    print("FAIL could not load the generator:", (r.stderr.strip().splitlines() or [""])[-1])
+    print("FAIL test_check_a_place_pdf: 1 failure(s)")
+    sys.exit(1)
+m = json.loads(r.stdout)
+sheet = m["html"]
+norm = lambda t: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t)))
+sheet_text = norm(sheet)
+pages = {}
+def page(slug):
+    if slug not in pages:
+        raw = open(os.path.join(ROOT, "_dist", "guides", slug, "index.html"), encoding="utf-8").read()
+        pages[slug] = (raw, norm(raw))
+    return pages[slug]
+
+for q, slug in m["sentences"]:
+    check("sentence is on %s: %s" % (slug, q[:50]), q in page(slug)[1])
+    check("sentence is on the sheet: " + q[:50], q in sheet_text)
+g_raw, g_text = page(m["guide"])
+for k, (label, url) in m["lists"].items():
+    check("link is one the guide carries: " + url, ('href="' + url + '"') in g_raw)
+    check("link is on the sheet: " + url, url.replace("https://", "") in sheet_text)
+h1 = re.search(r"<h1[^>]*>(.*?)</h1>", g_raw, re.S)
+check("the lead names the guide by its heading", h1 is not None and norm(h1.group(1)).strip() in sheet_text)
+data = json.load(open(os.path.join(ROOT, "data", "evanston-communities.json"), encoding="utf-8")) if os.path.exists(os.path.join(ROOT, "data", "evanston-communities.json")) else {"communities": []}
+for c in data.get("communities", []):
+    name = html.unescape(c["name"])
+    check("names no community: " + name, name not in sheet_text)
+check("no Westminster Place and no tour line", "Westminster" not in sheet and "tour=form" not in sheet)
+check("default disclosure line, once", sheet_text.count(m["disc"]) == 1
+      and m["disc"] == "Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.")
+check("guide link carries ref=sheet-check", m["url"] == "https://evanstonseniorcareguide.com/guides/check-illinois-inspection-records/?ref=sheet-check"
+      and ('href="' + m["url"] + '"') in sheet)
+check("no form, script or tracking on the sheet", not re.search(r"<form|<input|<script|<img|mailto:", sheet, re.I))
+check("the page for organisations links the sheet", os.path.exists(ORGS) and 'href="/downloads/check-a-place-yourself.pdf"' in open(ORGS, encoding="utf-8").read())
+raw = open(PDF, "rb").read() if os.path.exists(PDF) else b""
+t = raw.decode("latin1")
+check("the PDF is published", len(raw) > 0)
+check("one US Letter page under 200 KB", t[:5] == "%PDF-" and len(re.findall(r"/Type\s*/Page(?![a-zA-Z])", t)) == 1
+      and re.search(r"/MediaBox\s*\[\s*0\s+0\s+612\s+792\s*\]", t) is not None and len(raw) < 200 * 1024, str(len(raw)) + " bytes")
+print("FAIL" if fails else "PASS", "test_check_a_place_pdf:", fails, "failure(s)")
+sys.exit(1 if fails else 0)

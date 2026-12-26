@@ -36649,6 +36649,12 @@ FOR_ORGS_SHEETS = [
      "Illinois Department of Public Health; Supportive Living settings and "
      "nursing homes follow other rules.",
      "illinois-assisted-living-involuntary-move-out"),
+    ("check-a-place-yourself.pdf",
+     "How to check a nursing home or assisted living yourself",
+     "For the family that asks which place is good: where each kind of "
+     "place&rsquo;s public record is and how to read it, in the guide&rsquo;s "
+     "own words. Names no place and recommends none.",
+     "check-illinois-inspection-records"),
     ("assisted-living-rate-letter-checklist.pdf",
      "A rate increase letter from assisted living",
      "An Illinois checklist for a family whose parent&rsquo;s assisted living "
