@@ -37,7 +37,7 @@ Not reconciled, and why: the host's logs older than 24 hours are gone for good; 
 |---|---|---|---|
 | Link activity | A landing on the tag of an email | Someone opened our link. It may be the office that got the email | 5 organisations; 1 in two weeks |
 | Confirmed distribution | Our link read on their own page or record, or their written word that they hand a sheet out | The organisation placed it | 2 (a State representative's page, the 2-1-1 record). 14 more organisations have a family link (fd-) in an offer prepared for them: an offer, not a placement |
-| Family visits | A landing on the tag of a listed link, a sheet, a desk card or a family link | A reader of that thing followed it | 1 tag: the 2-1-1 record, 8 and 9 Dec, one of them on to the tour questions. The who-to-call sheet's tag is in doubt: on 15 Dec its address was fetched by an automated client, and from 16 Dec a machine cannot be told from a reader |
+| Family visits | A landing on the tag of a listed link, a sheet, a desk card or a family link | A reader of that thing followed it | CORRECTED the same day, 19:20Z: none on record. The 2-1-1 record's two landings (8 and 9 Dec, one of them on to the tour questions) came before the record was public on 11 Dec: the directory building it, or our own review of it. First written here as "1 tag". The who-to-call sheet's tag is in doubt: on 15 Dec its address was fetched by an automated client, and from 16 Dec a machine cannot be told from a reader |
 
 Apart from all three: 17 posts of ours in public groups have a landing on record. That is reach we made ourselves, not distribution by someone else.
 

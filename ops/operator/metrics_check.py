@@ -194,6 +194,11 @@ def check(cloud, journey, by_org, state=None, growth=None, ledger=None, payload_
     if behind:
         add("WARN", "ledger-behind", "%d landing days in the daily rows are not yet in ops/tag_ledger.json, and the scoreboard keeps %d rows of 35. Run: python3 -I ops/operator/tagrecord.py --fold, and commit the ledger."
             % (behind, len(daily)))
+    recs = ((ledger or {}).get("tags")) or {}
+    undated = sorted(t for t in tags if tagrecord.kind_of(t, known) in tagrecord.FAMILY_KINDS and not (recs.get(t) or {}).get("public_from") and not (recs.get(t) or {}).get("doubt"))
+    if undated:
+        add("WARN", "family-tag-no-date", "%d family-facing tags have a landing on record and no day from which the listing, sheet or link was public (%s). Until that day is written in ops/tag_ledger.json (public_from), a landing on it may be the organisation checking the link, and the reports count it as a family visit."
+            % (len(undated), ", ".join(undated[:4])))
     if by_org is not None:
         nofam = [r for r in by_org if r.get("family_tags")]
         fam_known = [t for r in nofam for t in r["family_tags"] if t not in known]
@@ -211,9 +216,17 @@ def three_kinds(cloud, by_org, state=None, growth=None, ledger=None):
     daily = [r for r in (sb.get("daily") or []) if isinstance(r, dict) and r.get("date_chicago")]
     known = tagrecord.registry(growth or {}, state or {}, cloud)
     tags = tagrecord.landings(daily, known, ledger)
-    doubt = {t for t, rec in (((ledger or {}).get("tags")) or {}).items() if rec.get("doubt")}
+    recs = ((ledger or {}).get("tags")) or {}
+    doubt = {t for t, rec in recs.items() if rec.get("doubt")}
     fam = {t: sorted(d) for t, d in tags.items() if tagrecord.kind_of(t, known) in tagrecord.FAMILY_KINDS}
-    sure = {t: d for t, d in fam.items() if t not in doubt}
+    # A listing, a sheet or a family link can bring a family only from the day it is public (ops/tag_ledger.json,
+    # public_from). A landing before that day is the organisation building or checking it, or our own review. Found on
+    # 26 Dec 2026: the 2-1-1 record's two landings (8 and 9 Dec) came before the record went live (11 Dec) and had been
+    # reported as family visits.
+    early = {t: [d for d in days if d < str((recs.get(t) or {}).get("public_from") or "")] for t, days in fam.items()}
+    early = {t: d for t, d in early.items() if d}
+    sure = {t: [d for d in days if d not in early.get(t, [])] for t, days in fam.items() if t not in doubt}
+    sure = {t: d for t, d in sure.items() if d}
     posts = {t: sorted(d) for t, d in tags.items() if tagrecord.kind_of(t, known) == "post"}
     listed = (sb.get("outside_links") or {}).get("listings")
     return {
@@ -226,6 +239,7 @@ def three_kinds(cloud, by_org, state=None, growth=None, ledger=None):
         "family_visits": {"family_facing_tags_with_a_landing": len(sure), "days_with_a_landing": sum(len(d) for d in sure.values()),
                           "in_two_or_more_weeks": sum(1 for d in sure.values() if tagrecord.weeks(d) >= 2), "tags": sure,
                           "in_doubt": {t: fam[t] for t in fam if t in doubt},
+                          "before_it_was_public": early,
                           "note": "a landing on the tag of a listed link, a sheet, a desk card or the link an organisation passes on, which only a reader of that thing can follow"},
         "our_own_posts": {"post_tags_with_a_landing": len(posts), "note": "group members who followed a post of ours; reach we made ourselves, not distribution by someone else"},
     }
@@ -321,10 +335,15 @@ def selftest():
     assert want <= got, sorted(want - got)
     assert "row-total" in codes(check({"scoreboard": {"daily": [row("2026-12-20", by_source={"search": 5})]}}, None, None))
     assert {"funnel-unread", "actions-unread"} <= codes(check(bad, None, None, {"actions": []}))
-    led = {"tags": {"sheet-a": {"kind": "sheet", "days": {"2026-11-01": None}, "doubt": "same address fetched by a machine"}, "ls-b": {"kind": "listing", "days": {"2026-11-03": 1, "2026-11-12": 1}}}}
+    led = {"tags": {"sheet-a": {"kind": "sheet", "days": {"2026-11-01": None}, "doubt": "same address fetched by a machine"}, "ls-b": {"kind": "listing", "days": {"2026-11-03": 1, "2026-11-12": 1}},
+                    "ls-c": {"kind": "listing", "days": {"2026-11-05": 1}, "public_from": "2026-11-08"}}}
     k = three_kinds({"scoreboard": {"daily": [row("2026-12-07", note="1 landed sheet-a"), row("2026-12-16", note="mail scanner fetched em-c; em-b landed")]}}, None, None, None, led)
     assert k["family_visits"]["tags"] == {"ls-b": ["2026-11-03", "2026-11-12"]} and k["family_visits"]["in_two_or_more_weeks"] == 1 and list(k["family_visits"]["in_doubt"]) == ["sheet-a"]
     assert k["link_activity"]["organisations_with_a_landing"] is None
+    assert k["family_visits"]["before_it_was_public"] == {"ls-c": ["2026-11-05"]} and k["family_visits"]["family_facing_tags_with_a_landing"] == 1
+    assert "family-tag-no-date" in codes(check({"scoreboard": {"daily": [row("2026-12-07", note="1 landed ls-b")], "family_inquiries": []}}, None, None, None, None, led))
+    led["tags"]["ls-b"]["public_from"] = "2026-11-01"
+    assert "family-tag-no-date" not in codes(check({"scoreboard": {"daily": [row("2026-12-07", note="1 landed ls-b")], "family_inquiries": []}}, None, None, None, None, led))
     doc = {"decisions": [{"id": "a", "decision": "x", "rests_on": [{"figure": "f", "was": 0, "moves": "above"}]}, {"id": "b", "decision": "y", "rests_on": [{"figure": "g", "was": 100, "moves": "by_share", "by": 0.3}]},
                          {"id": "c", "decision": "z", "rests_on": [{"figure": "h", "was": 2, "moves": "changes"}, {"figure": "v", "was": 6, "moves": "reaches", "by": 25}]}]}
     WF, ws = watch({"f": 0, "g": 120, "h": 2, "v": 24}, doc); assert not WF, WF
@@ -336,7 +355,7 @@ def selftest():
     day = dt.date(2026, 12, 26)
     assert "placements-stale" not in codes(check(read, None, None, today=day)) and "placements-stale" in codes(check(read, None, None, today=dt.date(2027, 1, 4)))
     assert "payload-size" in codes(check(read, None, None, payload_chars=50000, today=day)) and "payload-size" not in codes(check(read, None, None, payload_chars=18000, today=day))
-    print("selftest ok: %d kinds of fault found in the made-up records" % (len(want) + 4))
+    print("selftest ok: %d kinds of fault found in the made-up records" % (len(want) + 5))
 
 
 def main():
@@ -380,10 +399,10 @@ def main():
                 if f["level"] == lv: print("%-5s %-24s %s" % (f["level"], f["code"], f["text"]))
         fv = kinds["family_visits"]
         print("THREE KINDS, kept apart: link activity %s organisations (%s in two or more weeks); confirmed distribution %s placements (%s family links held, none of them a placement yet); "
-              "family visits on %s family-facing tags (%s in two or more weeks; %s more in doubt)."
+              "family visits on %s family-facing tags (%s in two or more weeks; %s more in doubt; %s with landings only from before the listing was public, which are not a family's)."
               % (kinds["link_activity"]["organisations_with_a_landing"], kinds["link_activity"]["in_two_or_more_weeks"],
                  kinds["confirmed_distribution"]["placements_read_on_the_organisation_s_own_page"], kinds["confirmed_distribution"]["family_links_held_by_organisations"],
-                 fv["family_facing_tags_with_a_landing"], fv["in_two_or_more_weeks"], len(fv["in_doubt"])))
+                 fv["family_facing_tags_with_a_landing"], fv["in_two_or_more_weeks"], len(fv["in_doubt"]), len(fv.get("before_it_was_public") or {})))
     sys.exit(1 if n("ERROR") else 0)
 
 

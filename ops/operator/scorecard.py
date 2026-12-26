@@ -178,7 +178,8 @@ def main():
                  "family visits (a landing on the tag of a listed link, a sheet, a card or a family link): %s tags, %s in two or more weeks%s."
                  % (u(la["organisations_with_a_landing"]), u(la["in_two_or_more_weeks"]), u(cd["placements_read_on_the_organisation_s_own_page"]),
                     u(cd.get("family_links_held_by_organisations")), fv["family_facing_tags_with_a_landing"], fv["in_two_or_more_weeks"],
-                    ("; %d more in doubt (its landings cannot be told from a machine's)" % len(fv["in_doubt"])) if fv.get("in_doubt") else ""))
+                    (("; %d more in doubt (its landings cannot be told from a machine's)" % len(fv["in_doubt"])) if fv.get("in_doubt") else "")
+                    + (("; %d listed link was followed only before the listing was public (the directory building the record, or our review): not a family" % len(fv["before_it_was_public"])) if fv.get("before_it_was_public") else "")))
         active = "%s of 5" % fv["in_two_or_more_weeks"]
         errs = [f for f in found if f["level"] == "ERROR"]
         checks = "MEASUREMENT CHECKS: %d errors, %d to put right, %d standing limits (python3 ops/operator/metrics_check.py)%s" % (
