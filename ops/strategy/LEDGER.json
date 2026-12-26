@@ -662,12 +662,12 @@
    "unexplored": "",
    "sources": "ops/research/hospital-discharge-channels-2026-12-15.md; planner/projects PJ33",
    "first_utc": "2026-12-18T00:00Z",
-   "updated_utc": "2026-12-25T00:30Z",
-   "updated_by": "cse_014eaiScb9jN1NTRKnTTZEb8",
+   "updated_utc": "2026-12-26T20:33Z",
+   "updated_by": "cse_014eaiSdSdnqdiTm28JV2Z7W",
    "running_since_utc": "2026-12-24T21:54Z",
    "volume": {
     "attempt": "One check of our line about a hospital office's own service (case management, social services, patient experience), sent by the operator to the office's published role mailbox or name-and-email form, once the page that names it is live; one operator slot, the worker drafts it.",
-    "now": "0 a week: the first page naming hospital offices (/guides/hospital-discharge-who-to-call-evanston/, PR #490, reader-verified 24 Dec 2026) is not live yet.",
+    "now": "PR #490 merged 25 Dec 2026 00:16Z (gh api, read 26 Dec); /guides/hospital-discharge-who-to-call-evanston/ answers 200 and names Endeavor's five hospitals and Saint Francis (read 26 Dec). One check is stocked: em-1228sf01 (Saint Francis, from 28 Dec, ops/growth.json). Endeavor's offices wait for its 5 Jan read. 0 sent so far.",
     "result": "None yet (24 Dec 2026). Six hospitals named; Saint Francis prints no role mailbox; Endeavor had one form request on 22 Dec under DIRECTORIES, read 5 Jan.",
     "ceiling": {
      "what": "The page is merged (package 495, 25 Dec 00:16Z). Now: the routes each hospital publishes for its own offices, one check of a line per office, dated after the page is live.",
@@ -676,10 +676,10 @@
     "ten_times": "Ten times needs the hospital lines to grow beyond six hospitals (rehabilitation hospitals, the skilled nursing units families move to) and offices that publish role routes; the supply is set by what hospitals print.",
     "scale_when": "One discharge-related office answers a check, or a hospital page or desk keeps the page or the discharge questions sheet.",
     "stop_when": "Every named office with a route has been asked once and none answers in 30 days.",
-    "next_step": "After PR #490 is merged and the page answers 200: one check per hospital office with a role mailbox or a name-and-email form, in ops/growth.json for the first sending day (Endeavor after its 5 Jan read).",
-    "who": "worker",
-    "blocked_by": "PR #490 merge (owner or supervising session)",
-    "updated_utc": "2026-12-25T00:30Z",
+    "next_step": "Operator: send em-1228sf01 from 28 Dec. Worker: on or after 5 Jan 2027, after the Endeavor read, one check per Endeavor office with a role mailbox or name-and-email form; read answers and the page's tagged visits 14 days after each send.",
+    "who": "operator",
+    "blocked_by": "",
+    "updated_utc": "2026-12-26T20:33Z",
     "changes": [
      {
       "utc": "2026-12-24T22:40Z",
@@ -702,6 +702,16 @@
       "by": "cse_014eaiScb9jN1NTRKnTTZEb8",
       "keys": [
        "ceiling"
+      ]
+     },
+     {
+      "utc": "2026-12-26T20:33Z",
+      "by": "cse_014eaiSdSdnqdiTm28JV2Z7W",
+      "keys": [
+       "blocked_by",
+       "next_step",
+       "now",
+       "who"
       ]
      }
     ]
@@ -1490,18 +1500,10 @@
     "ten_times": "Ten times means about ten pages a day: reader agents make it possible inside sessions; the owner's merge of publish batches is the limit.",
     "scale_when": "Pages from this series stand in the first ten at the first Search Console read 28 days after they go live.",
     "stop_when": "Pages that stand in the first ten for 56 days and bring no click.",
-    "next_step": "Row 2 (small estate affidavit) on the amended text from 1 Jan 2027 (ACQ-1787); row 12 when ilsos.gov answers (no connection on 26 Dec); otherwise the first Search Console read 28 days after #549 merges.",
+    "next_step": "Row 2 (small estate affidavit) on the amended text from 1 Jan 2027 (ACQ-1787); row 12 when ilsos.gov answers (no connection on 26 Dec); otherwise the first Search Console read whose period ends on or after 23 Jan 2027 (#549 merged 26 Dec 2026 15:17Z with package #556, live 15:32Z).",
     "who": "worker",
-    "updated_utc": "2026-12-26T16:47Z",
+    "updated_utc": "2026-12-26T20:32Z",
     "changes": [
-     {
-      "utc": "2026-12-25T13:17Z",
-      "by": "cse_014eaiScDH5y768xSb8jMbkq",
-      "keys": [
-       "next_step",
-       "now"
-      ]
-     },
      {
       "utc": "2026-12-25T14:06Z",
       "by": "cse_014eaiScDH5y768xSb8jMbkq",
@@ -1557,12 +1559,19 @@
        "next_step",
        "now"
       ]
+     },
+     {
+      "utc": "2026-12-26T20:32Z",
+      "by": "cse_014eaiSdSdnqdiTm28JV2Z7W",
+      "keys": [
+       "next_step"
+      ]
      }
     ],
     "blocked_by": null
    },
-   "updated_utc": "2026-12-26T16:47Z",
-   "updated_by": "cse_014eaiSet51zkZB92xTZexhq",
+   "updated_utc": "2026-12-26T20:32Z",
+   "updated_by": "cse_014eaiSdSdnqdiTm28JV2Z7W",
    "first_utc": "2026-12-25T00:16Z",
    "running_since_utc": "2026-12-25T00:16Z"
   },

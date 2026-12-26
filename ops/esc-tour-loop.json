@@ -758,36 +758,6 @@
    "found_utc": "2026-12-26T18:56Z",
    "not_before_utc": "2027-01-03T00:00Z",
    "progress": "26 Dec 2026 (cse_014eaiSePGANvstXCPGf1V6P): (1) done in review PR #565, commit 1fc4df2: title 'Memory Care Facilities in Evanston, IL: How to Check, Compare and Pay', first heading and description ('memory care facilities and communities'); guide checks pass; checked by an independent reader (ops/reviews/memory-care-evanston-title.md: Corrections verified). (2) NOT done: the sentence on /assisted-living-evanston/ is the one PR #564 adds; it is edited once #564 is merged (not stacked on another session's PR). LEFT: (2) after #564 merges; the next two Search Console reads (period ending after the merge) for the six searches and the two 'near me' searches."
-  },
-  {
-   "id": "ACQ-1846",
-   "task": "AFTER MERGE OF PACKAGE #556 (merged 26 Dec 15:17Z, live 15:32Z as ops/live.json main dc96495): sort out what it contained (controller/package/contains 547-553, 555, 557, 558: GitHub shows each merged). For each: confirm merged and that its pages are live; remove it from lanes' open_prs (done by the monitor of 20:28Z); finish or close the waiting tasks that waited on these merges (e.g. plays whose next step reads '28 days after #549 merges' get their dated read); set controller/package fields as ANNEX monitor d says.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "after-merge:556",
-   "priority": 1,
-   "evidence": "gh api pulls/556: closed, merged; ops/live.json published_utc 2026-12-26T15:32Z, merges [{pr: 556, merged_at 15:17Z}], 62 pages checked; monitor 26 Dec 20:28Z.",
-   "expected_tour_acquisition_value": "Keeps the work list true after the merge, so waiting plays start their measured reads on the right dates.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "Every PR in contains is confirmed merged and live or named; waiting tasks tied to these merges are updated with dated reads.",
-   "status": "ready",
-   "found_utc": "2026-12-26T20:31Z"
-  },
-  {
-   "id": "ACQ-1847",
-   "task": "REFRESH PR #518 (mergeable_state dirty after package #556 merged 26 Dec 15:17Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; a conflict in a source file goes under OUT in the next package with which two changes collide (ANNEX monitor d).",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "refresh-pr:518:20261226b",
-   "priority": 1,
-   "evidence": "gh api pulls/518 --jq .mergeable_state = dirty, 26 Dec 20:3xZ (it was refreshed by ACQ-1806 at 03:44Z; main moved with #556).",
-   "expected_tour_acquisition_value": "Keeps a verified build-lane pull request mergeable for the next daily cut.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "PR #518 shows mergeable_state clean, or its source conflict is named for the package.",
-   "status": "ready",
-   "found_utc": "2026-12-26T20:31Z"
   }
  ],
  "completed": [
@@ -47915,6 +47885,49 @@
    },
    "lesson": "tags_active is a count of page loads that carried a tag, never of people.",
    "done_utc": "2026-12-26T20:31Z"
+  },
+  {
+   "id": "ACQ-1847",
+   "task": "REFRESH PR #518 (mergeable_state dirty after package #556 merged 26 Dec 15:17Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; a conflict in a source file goes under OUT in the next package with which two changes collide (ANNEX monitor d).",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:518:20261226b",
+   "priority": 1,
+   "evidence": "gh api pulls/518 --jq .mergeable_state = dirty, 26 Dec 20:3xZ (it was refreshed by ACQ-1806 at 03:44Z; main moved with #556).",
+   "expected_tour_acquisition_value": "Keeps a verified build-lane pull request mergeable for the next daily cut.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "PR #518 shows mergeable_state clean, or its source conflict is named for the package.",
+   "status": "done",
+   "found_utc": "2026-12-26T20:31Z",
+   "result": "Merge of origin/main into claude/relocate-within-20261225 (#518) conflicts in a SOURCE file, build-guides.py (and its built page _dist/guides/illinois-memory-care-assisted-living/index.html), so it was aborted and nothing was pushed. Two collisions: (1) the sources list of illinois-memory-care-assisted-living: #518 cites iac_295_6000_rights, main cites iac_295_6000; (2) #518 adds a paragraph on the right to request or refuse a move within the establishment (77 Ill. Adm. Code 295.6000(a)(10)) inside the questions section, while main (from package #556) already carries a new section 'If the community proposes a move to its memory care unit' quoting the same right. FOR THE NEXT PACKAGE, OUT: #518 collides with main's memory-care section of #556 on the same rule; main already says it, so #518 looks superseded on this page; the supervising session decides whether to close it or cut its other pages again from main.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR 518"
+   },
+   "lesson": "A build-lane PR held across a package can be overtaken by the package itself on the same sentence; check main for the same rule before refreshing.",
+   "done_utc": "2026-12-26T20:32Z"
+  },
+  {
+   "id": "ACQ-1846",
+   "task": "AFTER MERGE OF PACKAGE #556 (merged 26 Dec 15:17Z, live 15:32Z as ops/live.json main dc96495): sort out what it contained (controller/package/contains 547-553, 555, 557, 558: GitHub shows each merged). For each: confirm merged and that its pages are live; remove it from lanes' open_prs (done by the monitor of 20:28Z); finish or close the waiting tasks that waited on these merges (e.g. plays whose next step reads '28 days after #549 merges' get their dated read); set controller/package fields as ANNEX monitor d says.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "after-merge:556",
+   "priority": 1,
+   "evidence": "gh api pulls/556: closed, merged; ops/live.json published_utc 2026-12-26T15:32Z, merges [{pr: 556, merged_at 15:17Z}], 62 pages checked; monitor 26 Dec 20:28Z.",
+   "expected_tour_acquisition_value": "Keeps the work list true after the merge, so waiting plays start their measured reads on the right dates.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "Every PR in contains is confirmed merged and live or named; waiting tasks tied to these merges are updated with dated reads.",
+   "status": "done",
+   "found_utc": "2026-12-26T20:31Z",
+   "result": "Package #556 (merged 26 Dec 15:17Z; live 15:32Z, ops/live.json main dc96495): every PR in contains (547, 548, 549, 550, 551, 552, 553, 555, 557, 558) shows closed and merged in gh api. One page per PR fetched live and compared with main's _dist: identical except Netlify's pretty-URL rewrite of the privacy link (/privacy.html to /privacy), so the merge is live. Lanes' open_prs cleaned and package merged_utc set by the monitor. Waiting work tied to these merges: ILLINOIS-RULE-QUESTIONS now dated (#549 merged: read the first Search Console period ending on or after 23 Jan 2027); ACQ-1826/1827 still wait on #559 (open, clean); ACQ-1811 on its own date. Found on the way: DISCHARGE was still marked blocked on #490, which merged on 25 Dec; ledger updated (Saint Francis check stocked, Endeavor after 5 Jan).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/live.json dc96495"
+   },
+   "done_utc": "2026-12-26T20:33Z"
   }
  ],
  "blocked": [],
@@ -47925,7 +47938,7 @@
   "picked": "ACQ-1841 waiting_on_data; ACQ-1842 waiting_on_data; ACQ-1843 done; ACQ-1844 done; ACQ-1845 done",
   "why": "Worked: memory care visit sheet, memory care title and nursing-home training hours in PR #565; four January checklist posts, two dementia-programme emails and a Resource Center offer ready"
  },
- "last_verified_action": "ACQ-1820 done 2026-12-26T20:31Z: Monitor pass of 26 Dec 20:28Z wrote tags_active into the daily row of 2026-12-26 with python3 -I ops/operator/tagrecord.py --row 2026-12-26 --tags '{\"hol-fm-12…",
+ "last_verified_action": "ACQ-1846 done 2026-12-26T20:33Z: Package #556 (merged 26 Dec 15:17Z; live 15:32Z, ops/live.json main dc96495): every PR in contains (547, 548, 549, 550, 551, 552, 553, 555, 557, 558) shows clo…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49023,18 +49036,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdSdnqdiTm28JV2Z7W",
-   "utc": "2026-12-26T20:31Z",
+   "utc": "2026-12-26T20:33Z",
    "since_utc": "2026-12-26T19:57Z",
    "stock_ready_start": 65,
    "time_s": {
     "planning": 71,
-    "tasks": 1986,
+    "tasks": 2099,
     "monitor": 18
    },
-   "mark_utc": "2026-12-26T20:31:35Z",
+   "mark_utc": "2026-12-26T20:33:28Z",
    "productive_min": 6,
    "deliverables": [
-    "data:ops/cloud.json scoreboard.daily[2026-12-26].tags_active"
+    "data:ops/cloud.json scoreboard.daily[2026-12-26].tags_active",
+    "verdict:PR 518",
+    "verification:ops/live.json dc96495"
    ]
   },
   "monitor": {
