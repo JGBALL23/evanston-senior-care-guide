@@ -727,19 +727,19 @@
    "progress": "26 Dec 14:4xZ (cse_014eaiSbXzCWoejHYrktHVvX): checked ops/operator/scorecard.py: it already reads row.tags_active (line 131) and prints the two counts. What remains is writing tags_active into the daily row, which belongs to the monitoring pass (cloud.json conventions, ANNEX monitor); the monitor is not due before 20:28Z (last 08:28Z). Work it at that pass: add tags_active to the row it writes (tags with one or more genuine visits or sheet fetches that day, with the count, from the totals it already reads), then run scorecard.py and finish this task with its two lines."
   },
   {
-   "id": "ACQ-1822",
-   "task": "Review check-a-place-yourself (PR #558, branch claude/check-a-place-sheet-20261226, commit fc66592) under the review rules",
+   "id": "ACQ-1823",
+   "task": "Verify the corrections to check-a-place-yourself and check-illinois-inspection-records (PR #558, commit 368b315)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:check-a-place-yourself",
+   "key": "verify:check-a-place-yourself:368b315",
    "priority": 1,
-   "evidence": "build commit fc66592 (ACQ-1818)",
+   "evidence": "ops/reviews/check-a-place-yourself.md corrections 1-3; commit 368b315",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/check-a-place-yourself.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-26T14:46Z"
+   "found_utc": "2026-12-26T14:52Z"
   }
  ],
  "completed": [
@@ -47284,6 +47284,28 @@
    "done_utc": "2026-12-26T14:40Z",
    "minutes": 29,
    "note": "Renumbered from ACQ-1817 (id taken at the same minute by the audit session)."
+  },
+  {
+   "id": "ACQ-1822",
+   "task": "Review check-a-place-yourself (PR #558, branch claude/check-a-place-sheet-20261226, commit fc66592) under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:check-a-place-yourself",
+   "priority": 1,
+   "evidence": "build commit fc66592 (ACQ-1818)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/check-a-place-yourself.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-26T14:46Z",
+   "result": "Independent reader agent reviewed PR #558's sheet at fc66592: quotations 1, claims 18, scope defects 2, corrections 3; verdict publish-ready after corrections. (1) supportive living is outside 210 ILCS 9/10 and the IDPH list; (2) restore 'Illinois rules require it to make these available for review.'; (3) the quarterly report covers nursing homes. Three recommended additions recorded in the packet.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/check-a-place-yourself.md"
+   },
+   "done_utc": "2026-12-26T14:52Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -47294,7 +47316,7 @@
   "picked": "ACQ-1652 done, ACQ-1807 done, ACQ-1810 done, ACQ-1812 done, ACQ-1808 waiting_on_data, ACQ-1811 waiting_on_data, ACQ-1809 waiting_on_owner, ACQ-1813 waiting_on_owner, ACQ-1814 added waiting_on_data",
   "why": "Worked: 15 answerer notes, #555 Evanston sheet, #554 two readers (1 correction needed), 15 texts repositioned; stopped: no-worthwhile-work; resume: #554 merged or 28 Dec round"
  },
- "last_verified_action": "ACQ-1817 done 2026-12-26T14:40Z: Independent reader agent (fresh context) reviewed #555's one-page printable at 58f693b: every count re-read today (IDPH lookup 4 assisted living, 3 with an Alz…",
+ "last_verified_action": "ACQ-1822 done 2026-12-26T14:52Z: Independent reader agent reviewed PR #558's sheet at fc66592: quotations 1, claims 18, scope defects 2, corrections 3; verdict publish-ready after corrections.…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48393,28 +48415,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXzCWoejHYrktHVvX",
-   "utc": "2026-12-26T14:46Z",
+   "utc": "2026-12-26T14:52Z",
    "since_utc": "2026-12-26T13:12Z",
    "stock_ready_start": 62,
    "time_s": {
     "planning": 203,
     "lab: nothing found": 53,
-    "tasks": 5373,
+    "tasks": 5726,
     "projects": 53
    },
-   "mark_utc": "2026-12-26T14:46:42Z",
-   "productive_min": 39,
+   "mark_utc": "2026-12-26T14:52:35Z",
+   "productive_min": 40,
    "deliverables": [
     "publish_pr:PR #556",
     "publish_pr:PR #556",
     "project:PJ13 measure",
     "verification:PR #557, ops/reviews/senior-living-evanston.md",
-    "review_packet:ops/reviews/evanston-where-to-look-sheet.md"
-   ],
-   "current": {
-    "what": "ACQ-1820",
-    "since_utc": "2026-12-26T14:42Z"
-   }
+    "review_packet:ops/reviews/evanston-where-to-look-sheet.md",
+    "review_packet:ops/reviews/check-a-place-yourself.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"
