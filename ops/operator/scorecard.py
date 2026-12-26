@@ -124,14 +124,28 @@ def main():
         reading = "the limit is conversion. Choosing families arrive (%s clicks in the period) and none has taken a next step." % lc
     else:
         reading = "choosing families arrive (%s clicks) and some take a next step (%s assessment starts and tour-form views in 28 days); compare each with last week and look at where they stop." % (lc, steps)
+    # Recurring distribution (owner, 26 Dec 2026: "Measure actual adoption, recurring distribution"). A daily row may
+    # carry tags_active: the link tags with a genuine visit or a sheet fetch that day. A tag names a link, never a person.
+    tag_weeks, tags_read = {}, False
+    for row in daily:
+        ta = row.get("tags_active")
+        if ta is None: continue
+        try: age = (today.date() - datetime.datetime.strptime(str(row.get("date_chicago")), "%Y-%m-%d").date()).days
+        except Exception: continue
+        if not (0 <= age < 28): continue
+        tags_read = True
+        for tag in (ta.keys() if isinstance(ta, dict) else ta):
+            tag_weeks.setdefault(tag, set()).add(age // 7)
+    handed_on = ("%s tags active this week, %s in two or more of the last four weeks" % (
+        sum(1 for s in tag_weeks.values() if 0 in s), sum(1 for s in tag_weeks.values() if len(s) >= 2))) if tags_read else "not on the scoreboard yet"
     three = [
      "THE THREE QUESTIONS (owner, 25 Dec 2026), read every week:",
      "A. Are we attracting families actively looking for senior living? Searches of a family choosing a place near Evanston: %s impressions, %s clicks, position %s (%s searches on file)%s%s." % (
          local["impressions"], local["clicks"], local["position"], local["queries"],
          ("; all search clicks: %s in the last 7 days against %s the week before" % (l7.get("clicks"), p7.get("clicks"))) if l7 and p7 else "",
          "; sent by other organisations: %s visits from other sites in 28 days, %s pages that list the guide" % (j.get("visits_from_other_sites", "unread"), listings)),
-     "B. Are those families exploring and taking a next step? Loads of /senior-living-evanston/: %s; assessment starts %s, completions %s; tour-form views %s; clicks on to a community's own site: %s; inquiries %s." % (
-         page_loads, w["assessment_starts"], w["assessment_completions"], w["tour_form_views"], site_clicks, inquiries_total),
+     "B. Are those families exploring and taking a next step? Loads of /senior-living-evanston/: %s; assessment starts %s, completions %s; tour-form views %s; clicks on to a community's own site: %s; inquiries %s. Handed on by others, week by week: %s." % (
+         page_loads, w["assessment_starts"], w["assessment_completions"], w["tour_form_views"], site_clicks, inquiries_total, handed_on),
      "C. Can that demand become sustainable revenue? " + money + ".",
      "Reading (an aid, not a verdict): " + reading,
      "",

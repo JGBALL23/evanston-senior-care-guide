@@ -659,6 +659,66 @@
    "priority": 2,
    "found_utc": "2026-12-26T12:28Z",
    "progress": "Added 26 Dec by plan (distribution). Waits for /senior-living-evanston/ to answer 200 (#554)."
+  },
+  {
+   "id": "ACQ-1817",
+   "task": "MAKE THE SHEETS STAY WHERE THE WORK HAPPENS. The owner, 26 Dec: 'Make the resource genuinely valuable enough that distributing it makes their own jobs easier.' Three additions to the one-page sheets a desk hands out (who to call by town, the tour checklist, the discharge questions, the Evanston sheet of #555), built and tested like the sheets themselves: (1) A DESK CARD: one small printable per sheet, to stand at a desk or go in a folder's pocket: the question it answers in a family's words, a QR code to the live page, the guide's address, the default disclosure. A professional points at it; nobody has to print a stack. (2) 'CHECKED ON' AND 'GOOD THROUGH' DATES on every sheet and card, with the line 'The link always opens the current one.' The sheet then tells the desk when to fetch a new one, and nobody has to remind it. (3) A SMALL 'WHAT THIS IS' BOX on each: every figure from a public source and dated; no sign-up, no form on the sheet, nothing sold; the default disclosure as approved, in full. No new sentence about the owner's employer: only the approved wording. The QR's link carries a tag for the sheet, as sheet links already do (the privacy notice already says a tag names the link, 'one sheet'). Names no community.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "audit",
+   "key": "sheets-desk-card-good-through-20261226",
+   "priority": 2,
+   "evidence": "ops/operator/answerers.md, 24 Dec: 9 organisations keep a desk; visits on every answerer's tag: 0. ops/research/professionals-hand-it-on-unprompted-2026-12-26.md.",
+   "expected_tour_acquisition_value": "A sheet that sits at the desk and renews itself is handed on without anyone being reminded. Counted by fetches and visits on the sheets' tags, by week.",
+   "executor": "worker (review pull request under the routine)",
+   "done_when": "The desk cards, the dates and the box are built with tests and in a review pull request.",
+   "status": "ready",
+   "found_utc": "2026-12-26T15:10Z"
+  },
+  {
+   "id": "ACQ-1818",
+   "task": "THE SHEET FOR THE QUESTION A PROFESSIONAL MAY NOT ANSWER: 'Which place is good?' A discharge planner, a helpline or a service coordinator is asked it daily and must not recommend. Published research (Health Affairs, 2017) found that most patients leaving hospital were handed only a list of nursing homes and that staff held back quality information because they believed choice rules forbade it; 42 CFR 482.43(a)(8) tells hospitals to share quality data. One page, in a family's words: 'How to check a nursing home or assisted living yourself, in ten minutes, from public records': Medicare's Care Compare (what the stars are and are not), the State's lookup for a license and its status, the inspection reports and where to read them, and the six things to see on a visit. It names no community and recommends none. Check first which guides and sheets already hold each part, and build the sheet from them rather than writing anew. Every sentence against its source, two readers.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "audit",
+   "key": "sheet-check-a-place-yourself-20261226",
+   "priority": 2,
+   "evidence": "Tyler et al., Health Affairs 36(8), 2017 (https://pmc.ncbi.nlm.nih.gov/articles/PMC5583521); 42 CFR 482.43 (https://www.law.cornell.edu/cfr/text/42/482.43). The lesson of 24 Dec, section 5, item 3: the helpers at the moment of choosing.",
+   "expected_tour_acquisition_value": "The one page a professional can hand over at the moment a family chooses, without recommending anyone. It is also the page a family takes to the Evanston page.",
+   "executor": "worker (review pull request under the routine)",
+   "done_when": "The sheet is built with its test and two readers, linked from the Evanston page and the page for organisations, in a review pull request.",
+   "status": "ready",
+   "found_utc": "2026-12-26T15:10Z"
+  },
+  {
+   "id": "ACQ-1819",
+   "task": "ONE FITTED QUESTION IN EACH ANSWER ALREADY PLANNED, AND THE ANSWERS KEPT AS EVIDENCE. The owner, 26 Dec: 'Leverage our existing 52 relationships. Investigate their workflows, unmet needs and reasons they might hesitate to recommend us.' Nothing extra is sent: the next message already prepared for each organisation that answered (ops/operator/answerers.md, the prepared steps of 29 Dec to 11 Jan) carries one question, chosen by what the organisation keeps. A DESK: 'When a family asks you where to start with senior living, what do you hand them or tell them today?' A BUSINESS THAT MEETS FAMILIES (home care, elder law, a move manager): 'Is there anything that would keep you from putting a page like this in a client's folder?' A RESOURCE PAGE OR A NEWSLETTER: the question the lesson of 24 Dec already gives it. Never two questions in one message; his rules of 22 and 24 Dec stand (one relevant follow-up, declines and opt-outs for good, no implied endorsement). Keep each answer in a table in ops/research/professionals-hand-it-on-unprompted-2026-12-26.md under 'What they told us': kind of organisation, what it hands a family today, what it lacks, what would stop it, in a few of its own words, no person named. Five answers are enough to change the sheets; do not wait for more.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "audit",
+   "key": "one-fitted-question-per-answer-20261226",
+   "priority": 1,
+   "evidence": "The lesson of 24 Dec: a second question to everyone alike did not place us (nine offices asked, three answered, none of the nine pages names the guide). 592 emails, 61 answers. Visits on every answerer's tag: 0.",
+   "expected_tour_acquisition_value": "The workflows, needs and hesitations in the professionals' own words, from messages that were going out anyway.",
+   "executor": "worker (the questions in the prepared texts, the table) and the supervising session (what is sent)",
+   "done_when": "Each prepared message carries its one question, and the table holds what came back.",
+   "status": "ready",
+   "found_utc": "2026-12-26T15:10Z"
+  },
+  {
+   "id": "ACQ-1820",
+   "task": "RECURRING DISTRIBUTION ON THE SCOREBOARD. The owner, 26 Dec: 'Measure actual adoption, recurring distribution, qualified family visits and inquiries.' Today ops/cloud.json keeps each tag's counts for the current window only, so nobody can say whether an organisation sent families in two different weeks. Each daily row of the scoreboard carries tags_active: the tags with one or more genuine visits or sheet fetches that day, with the count (from the totals already read; a tag names a link, never a person). ops/operator/scorecard.py already reads it and prints, under question B: tags active this week, tags active in two or more of the last four weeks, and says 'not on the scoreboard yet' until a row has it. ops/operator/verify_funnel.py --by-organisation can then show the weeks each organisation was active.",
+   "workstream": "monitor",
+   "lane": "measurement",
+   "source": "audit",
+   "key": "scoreboard-tags-active-by-week-20261226",
+   "priority": 2,
+   "evidence": "ops/cloud.json metrics.per_tag, 26 Dec: 29 tags, one window, every count 0. ops/operator/answerers.md: visits on tags 0 for every organisation.",
+   "expected_tour_acquisition_value": "Adoption and recurrence become numbers: which organisations hand the page on, and which keep doing it.",
+   "executor": "worker (the daily scoreboard read)",
+   "done_when": "A daily row carries tags_active and the scorecard prints the two counts.",
+   "status": "ready",
+   "found_utc": "2026-12-26T15:10Z"
   }
  ],
  "completed": [
@@ -86506,6 +86566,26 @@
    "applied": {
     "supervising session": "2026-12-26T09:55Z: the supervising session's own task for the organisations that answered (ACQ-1652) is released for Monday 28 Dec and joined to ACQ-1811, one note per organisation, with the Evanston page as the page to hand a family; a note on what such a message links and which disclosure stands under it is on ACQ-1811. Nothing waits for his employer review except the named page, the check emails to other communities and the prepared paid test."
    }
+  },
+  {
+   "utc": "2026-12-26T14:12Z",
+   "source": "the owner, in the audit chat (Sat 26 Dec 2026, 08:12 Chicago)",
+   "for": "supervising session and worker",
+   "recorded_by": "Claude, the audit session",
+   "note": "His sentences as he wrote them, all of them.",
+   "words": [
+    "Good direction.",
+    "Now investigate what would make discharge planners, social workers, care managers and other professionals repeatedly give our resource to families without us having to remind them.",
+    "Apply the Hormozi principles we've studied.",
+    "Make the resource genuinely valuable enough that distributing it makes their own jobs easier.",
+    "Leverage our existing 52 relationships.",
+    "Investigate their workflows, unmet needs and reasons they might hesitate to recommend us.",
+    "Account for potential concerns about independence and employer affiliation.",
+    "Build and test a repeatable distribution strategy.",
+    "Measure actual adoption, recurring distribution, qualified family visits and inquiries.",
+    "Continue executing everything already authorized."
+   ],
+   "means": "The audit session's reading, not his words. It adds no rule, limit or quota and no new authorization. (1) WHAT WAS FOUND (ops/research/professionals-hand-it-on-unprompted-2026-12-26.md): of the organisations that answered, 26 keep something for families (a desk 9, a resource page 7, a newsletter 7, a directory 2, one unreadable) and none has sent a visit on its tag. The people he names, discharge planners, hospital and rehabilitation social workers and care managers, are almost absent from those who answered. Published research finds that families leaving hospital are mostly handed a bare list of nursing homes, that staff hold back quality information because they believe choice rules forbid it, and that the federal rule since 2019 tells hospitals to share it. (2) THE READING: a professional hands a page on, unprompted and again, when it answers a question the professional is asked daily and may not or cannot answer, when handing it on is safe, when it sits where the work happens, when it is partly the professional's own, and when it renews itself. The lesson of 24 Dec (the step that fits what an organisation keeps) stands; this adds the form of the thing handed on and how recurrence is counted. (3) WHAT THE SESSIONS DO NOW, inside what is already authorized: the tasks added today (a desk card and a dated 'good through' line on the sheets; a sheet for the question a professional may not answer; one fitted question in each answer already planned; the count of tags active by week). (4) HIS TO DECIDE, put to him on 26 Dec: a professional's or organisation's own name on a sheet (co-branding, which the lesson of 24 Dec already leaves to him); writing to hospital and rehabilitation discharge staff before he has checked his employer's outside-activity rules; and the page of the eight Evanston nursing homes with Medicare's ratings, which is the strongest thing for a discharge planner and is part of what he holds."
   }
  ],
  "strategy": {
