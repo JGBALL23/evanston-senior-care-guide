@@ -48020,9 +48020,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf7QCoaNw4TjtrvTZx",
-   "utc": "2026-12-26T01:57Z",
+   "utc": "2026-12-26T01:58Z",
    "since_utc": "2026-12-26T01:57Z",
-   "stock_ready_start": 57
+   "stock_ready_start": 57,
+   "current": {
+    "what": "plan:conversion",
+    "since_utc": "2026-12-26T01:58Z"
+   },
+   "time_s": {
+    "planning": 68
+   },
+   "mark_utc": "2026-12-26T01:58:08Z"
   },
   "monitor": {
    "last_utc": "2026-12-25T19:43Z"
@@ -59666,11 +59674,11 @@
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-25T15:47Z",
-    "last_plan_result": "Drafts vs main slugs (25 Dec 15:5xZ): 2 drafts pages not on main. illinois-nursing-home-discharge-hearing-timeline qualifies (packet publish-ready after corrections; corrections 79bbb6f verified) and was in no open PR: ported as publish batch #543 (ACQ-1769). licensed-assisted-living-near-evanston-…",
+    "last_planned_utc": "2026-12-26T01:58Z",
+    "last_plan_result": "drafts (fcb04ab, 26 Dec 00:44Z) vs main: 6 guide pages not on main; 5 are in open publish batch #549 (incl. the 00:44Z IFRP correction), the licensed-list page is in #384 held on owner line D; #543 closed. No unported publish-ready page, nothing to add.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request",
-    "last_plan_run": "cse_014eaiScD6AyizyZmwD47WRm"
+    "last_plan_run": "cse_014eaiSf7QCoaNw4TjtrvTZx"
    },
    {
     "id": "demand",
@@ -59750,9 +59758,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-25T15:52Z",
-    "last_plan_result": "Read lane evidence (cloud.json via outcomes 28d: 92 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries) and the 4 conversion tasks queued (ACQ-394, 515, 837 waiting on dates; 526 blocked). 6 genuine tour-form views is below the owner's first review point of 25 (16 Dec 2026), so…",
-    "last_plan_run": "cse_014eaiSdyKzpubvLWt4CbmhX",
+    "last_planned_utc": "2026-12-26T01:58Z",
+    "last_plan_result": "outcomes 28d to 25 Dec: 92 qualified, 6 tour-form views, 5 assessment starts, 0 inquiries (unchanged since 15:52Z pass); owner's 25 Dec 22:22Z positioning words are already answered by #546 (held for his yes by name) and #548 (every guide's next-step line, in the package); a second change to the sa…",
+    "last_plan_run": "cse_014eaiSf7QCoaNw4TjtrvTZx",
     "evidence_before_1218": "Genuine visitors measured at each step (cloud.json metrics and scoreboard). A conversion change waits for 30 genuine visitors at that step; tracking fixes are the exception."
    },
    {
@@ -60246,6 +60254,8 @@
    }
   ],
   "log": [
+   "2026-12-26T01:58Z conversion +0: outcomes 28d to 25 Dec: 92 qualified, 6 tour-form views, 5 assessment starts, 0 inquiries (unchanged since 15:52Z pass); owner's 25 Dec 22:22Z positioning word…",
+   "2026-12-26T01:58Z publish +0: drafts (fcb04ab, 26 Dec 00:44Z) vs main: 6 guide pages not on main; 5 are in open publish batch #549 (incl. the 00:44Z IFRP correction), the licensed-list page…",
    "2026-12-26T01:29Z partnerships +0: 26 Dec 01:4xZ: second (11). No organisation reply since the 22:01Z mail read (supervising block). New live since the last pass: package #545 (22:31Z). Northfie…",
    "2026-12-26T01:29Z distribution +0: 26 Dec 01:4xZ: first by 28-day lane_visitors (17). New since the 21:58Z pass: only the supervising evening block (22:36Z): Facebook reads show no new comment, …",
    "2026-12-26T00:35Z demand +0: 26 Dec 00:4xZ: read the 24 Dec Search Console report (gsc-2026-12-24-chrome.md) and demand study 2. Study 2 rows 1,3-10 are built or improved (#549, #550, #551…",
@@ -60283,9 +60293,7 @@
    "2026-12-24T16:44Z demand +1: 24 Dec 17:1xZ: new evidence this session: 210 ILCS 9/90 read on ftp.ilga.gov and Part 295 scanned (no guarantor rule; designated representative only) closes th…",
    "2026-12-24T16:12Z search +1: 24 Dec 16:2xZ: the 23 Dec read again, page by query: 'idph complaint lookup' (13 imp, pos 20.6) lands on the complaint page, whose only link to the record-chec…",
    "2026-12-24T16:07Z build +1: 24 Dec 16:2xZ: new evidence this session: none of 16 who-to-call pages links the live transportation guide and Evanston's page has no rides section (grep of ma…",
-   "2026-12-24T14:58Z partnerships +0: 24 Dec 15:1xZ: second by lane_visitors (11). R1, R8, R12 wait on their reads; no new organisation reply or map verdict since 12:17Z (last recorded replies are …",
-   "2026-12-24T14:58Z distribution +0: 24 Dec 15:1xZ: first by 28-day lane_visitors (17). Map items of the lane (W1, L1, D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry) unch…",
-   "2026-12-24T14:29Z search +0: Search Console read of 23 Dec 18:56Z (23 Nov-20 Dec, also in this run's payload) already planned at 02:12Z and by SC3 ACQ-1587 (S11 -> ACQ-1588, due 16:00Z aft…"
+   "2026-12-24T14:58Z partnerships +0: 24 Dec 15:1xZ: second by lane_visitors (11). R1, R8, R12 wait on their reads; no new organisation reply or map verdict since 12:17Z (last recorded replies are …"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
