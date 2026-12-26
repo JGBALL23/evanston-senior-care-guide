@@ -47848,6 +47848,35 @@
    },
    "done_utc": "2026-12-26T19:02Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1845",
+   "task": "Apply the recommended addition of ops/reviews/memory-care-visit-questions.md to /guides/memory-care-evanston/ and the memory care visit sheet: the IDPH plan sets the same dementia training hours for staff and Alzheimer's services supervisors in skilled nursing facilities; in PR #565; verified by an independent reader.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "addition:memory-care-evanston:snf-training",
+   "priority": 1,
+   "evidence": "IDPH State of Illinois Alzheimer's Disease Plan 2026-2029, 'Dementia-Specific Training Requirements', read 26 Dec 2026; reader packet of 26 Dec",
+   "expected_tour_acquisition_value": "a family touring a nursing home dementia unit asks the right training question",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the sentence is in PR #565 and an independent reader verified it",
+   "status": "done",
+   "found_utc": "2026-12-26T19:20Z",
+   "result": "Recommended addition applied in PR #565: the guide and the sheet's training rule now say IDPH's plan requires the same dementia training in skilled nursing facilities (6 initial and 3 annual hours for staff; 12 annual hours for Alzheimer's services supervisors). First reader check reopened the wording ('The plan sets': the plan reports a law, 410 ILCS 406); reworded in 5ec0e25; second check: Corrections verified. Sheet still one page; all suites pass.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "IDPH State of Illinois Alzheimer's Disease Plan 2026-2029, Dementia-Specific Training Requirements (read 26 Dec 2026)",
+    "ops/reviews/memory-care-visit-questions.md"
+   ],
+   "deliverable": {
+    "type": "correction",
+    "ref": "PR #565 commit 5ec0e25"
+   },
+   "done_utc": "2026-12-26T19:26Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -47858,7 +47887,7 @@
   "picked": "ACQ-1840 waiting_on_data (PR #564); ACQ-1839 waiting_on_data (monitor pass 20:28Z)",
   "why": "Worked: PR #564 links the Evanston memory care, nursing home and cost pages from the page Google shows; stopped: no-worthwhile-work; resume: monitor 20:28Z"
  },
- "last_verified_action": "ACQ-1844 done 2026-12-26T19:02Z: A second independent reader (a fresh agent in this session) checked every sentence changed by sheet commit 4652074 (the Medicaid, Supportive Living and HelpLin…",
+ "last_verified_action": "ACQ-1845 done 2026-12-26T19:26Z: Recommended addition applied in PR #565: the guide and the sheet's training rule now say IDPH's plan requires the same dementia training in skilled nursing fac…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48956,20 +48985,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSePGANvstXCPGf1V6P",
-   "utc": "2026-12-26T19:16Z",
+   "utc": "2026-12-26T19:26Z",
    "since_utc": "2026-12-26T18:42Z",
    "stock_ready_start": 63,
-   "productive_min": 11,
+   "productive_min": 17,
    "deliverables": [
     "review_packet:ops/reviews/memory-care-visit-questions.md",
     "verification:ops/reviews/memory-care-visit-questions.md",
-    "stock:dementia programmes +2 (ready 65 of 207)"
+    "stock:dementia programmes +2 (ready 65 of 207)",
+    "correction:PR #565 commit 5ec0e25"
    ],
    "time_s": {
-    "tasks": 1524,
+    "tasks": 2086,
     "stock": 564
    },
-   "mark_utc": "2026-12-26T19:16:48Z",
+   "mark_utc": "2026-12-26T19:26:10Z",
    "stock_ready_last": 65
   },
   "monitor": {
