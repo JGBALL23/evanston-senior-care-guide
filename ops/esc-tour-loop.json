@@ -48828,14 +48828,18 @@
    "stock_ready_start": 63,
    "time_s": {
     "tasks": 244,
-    "planning": 16
+    "planning": 86
    },
-   "mark_utc": "2026-12-26T17:46:20Z",
+   "mark_utc": "2026-12-26T17:47:30Z",
    "productive_min": 5,
    "deliverables": [
     "data:ops/cloud.json scoreboard, ops/operator/verify_funnel.py, ops/operator/metrics_check.py",
     "research_report:ops/research/reread-per-tag-decisions-2026-12-26.md"
-   ]
+   ],
+   "current": {
+    "what": "plan:technical",
+    "since_utc": "2026-12-26T17:46Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"
@@ -60390,9 +60394,9 @@
     ],
     "owner_open": 4,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-25T19:45Z",
-    "last_plan_result": "After the 15:33-15:40Z merge of #532/#540 (live 16:31Z): crawl of the live sitemap 155 URLs all 200, sitemap equals main's _dist, robots ok, 15 linked non-sitemap internal targets all 200, no broken internal link; main test.js 840/840, check-guides 11977/0. No defect, nothing to fix.",
-    "last_plan_run": "cse_014eaiSe2Xjh7PoEpEZFTgsm"
+    "last_planned_utc": "2026-12-26T17:47Z",
+    "last_plan_result": "26 Dec 17:5xZ, after today's 14:06Z package merge (#556): live sitemap 166 URLs all 200; 19 linked non-sitemap internal targets all 200; robots ok; sitemap equals main's _dist except /sourcing/ (left out by design, build-guides.py SOURCING PAGE) and /privacy.html (not built in _dist, by design); ma…",
+    "last_plan_run": "cse_014eaiSbyAGH61nqh5ySWa3T"
    },
    {
     "id": "conversion",
@@ -60904,6 +60908,7 @@
    }
   ],
   "log": [
+   "2026-12-26T17:47Z technical +0: 26 Dec 17:5xZ, after today's 14:06Z package merge (#556): live sitemap 166 URLs all 200; 19 linked non-sitemap internal targets all 200; robots ok; sitemap equ…",
    "2026-12-26T16:51Z publish +0: 26 Dec 17:1xZ: matched every ops/reviews packet marked publish-ready against the live sitemap (166 URLs) and the 38 open pull requests. 18 not in the sitemap: …",
    "2026-12-26T16:50Z search +0: 26 Dec 17:0xZ: crawled all 166 sitemap URLs live: every one 200, self-canonical, one h1, a description, structured data, no noindex, no duplicate titles; 165 o…",
    "2026-12-26T16:34Z demand +1: 26 Dec 16:4xZ: read demand study 2's build order against main and the queue: rows 1,3,4,5,6,7,8,9,10 are built or live; row 2 waits for 1 Jan 2027 (ACQ-1787); …",
@@ -60942,8 +60947,7 @@
    "2026-12-25T13:25Z partnerships +0: Lane owner_open 12 at the operator; no map item with an ACT verdict is open (open_items empty); the organisations this session's pages name are covered by the …",
    "2026-12-25T13:25Z distribution +0: Lane evidence read (channel_yield, lane owner_open 18): the operator already holds 18 open distribution items; more post texts add stock the operator cannot sh…",
    "2026-12-25T12:52Z build +0: Build lane: 24 unshipped review PRs (#498-#521) plus #522 and #523 from this session wait for the 14:00Z cut; the next page of the pages-by-need series stays i…",
-   "2026-12-25T12:52Z search +0: Read gsc-2026-12-24-chrome.md and the 28-day read: the zero-click pages with impressions are already in review (#492, #497 titles and descriptions for 12 pages…",
-   "2026-12-24T20:50Z publish +1: 24 Dec 21:0xZ: ops/reviews read against drafts and main: report-illinois-home-care-agency (drafts 348f131) carries publish-ready after corrections and Correcti…"
+   "2026-12-25T12:52Z search +0: Read gsc-2026-12-24-chrome.md and the 28-day read: the zero-click pages with impressions are already in review (#492, #497 titles and descriptions for 12 pages…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
