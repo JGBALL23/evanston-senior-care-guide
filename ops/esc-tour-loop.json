@@ -620,24 +620,6 @@
    "found_utc": "2026-12-25T23:27Z",
    "not_before_utc": "2027-01-01T15:00Z",
    "note": "26 Dec 00:2xZ (cse_014eaiSeCos6dvEsELUES7K3): ilga.gov is readable through ops/tools/ilga.sh (ftp.ilga.gov). 755 ILCS 5/25-1, the small estate affidavit this page rests on, is amended by P.A. 104-624 effective 1 Jan 2027 (the compiled text carries both versions); build on the amended text from 1 Jan, as a review pull request against main (ilga.gov is not allowed on drafts)."
-  },
-  {
-   "id": "ACQ-1803",
-   "task": "Correct illinois-medicaid-immigrant-parent-care (open item of its packet, lines 69, 73, 81: 'check which is current'): the Immigrant Family Resource Program number. Read today: the HBIS page prints 1-855-437-7669; HFS's Health Benefits for Immigrants page says to call the ICIRR hotline and ask for an IFRP partner at 1-855-435-7693; ICIRR's own contact page gives its FSN Hotline as 855-435-7693; icirr.org/ifrp prints no number; a web search found no listing of 437-7669. Apply on drafts per the packet, port to publish batch #549 before the 26 Dec 14:00Z cut, and have an independent reader verify.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "correct:illinois-medicaid-immigrant-parent-care:ifrp-number",
-   "priority": 1,
-   "evidence": "ops/reviews/illinois-medicaid-immigrant-parent-care.md lines 69, 73, 81; hfs.illinois.gov healthbenefitsforimmigrants.html and healthbenefitsforimmigrantseniors.html (curl, 26 Dec 2026 00:5xZ); icirr.org/contact and icirr.org/ifrp (web fetch, 26 Dec 2026)",
-   "expected_tour_acquisition_value": "quality gate before publication: a family calling the number on the page reaches the hotline HFS and ICIRR both publish",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "drafts commit applying the correction, the same text on #549's branch, both checked by an independent reader with 'Corrections verified' in the packet",
-   "status": "ready",
-   "found_utc": "2026-12-26T00:37Z"
   }
  ],
  "completed": [
@@ -46915,6 +46897,31 @@
     "ref": "ops/reviews/illinois-medicaid-immigrant-parent-care.md (Reader check 2026-12-26, commit fcb04ab)"
    },
    "done_utc": "2026-12-26T00:48Z"
+  },
+  {
+   "id": "ACQ-1803",
+   "task": "Correct illinois-medicaid-immigrant-parent-care (open item of its packet, lines 69, 73, 81: 'check which is current'): the Immigrant Family Resource Program number. Read today: the HBIS page prints 1-855-437-7669; HFS's Health Benefits for Immigrants page says to call the ICIRR hotline and ask for an IFRP partner at 1-855-435-7693; ICIRR's own contact page gives its FSN Hotline as 855-435-7693; icirr.org/ifrp prints no number; a web search found no listing of 437-7669. Apply on drafts per the packet, port to publish batch #549 before the 26 Dec 14:00Z cut, and have an independent reader verify.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:illinois-medicaid-immigrant-parent-care:ifrp-number",
+   "priority": 1,
+   "evidence": "ops/reviews/illinois-medicaid-immigrant-parent-care.md lines 69, 73, 81; hfs.illinois.gov healthbenefitsforimmigrants.html and healthbenefitsforimmigrantseniors.html (curl, 26 Dec 2026 00:5xZ); icirr.org/contact and icirr.org/ifrp (web fetch, 26 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication: a family calling the number on the page reaches the hotline HFS and ICIRR both publish",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "drafts commit applying the correction, the same text on #549's branch, both checked by an independent reader with 'Corrections verified' in the packet",
+   "status": "done",
+   "found_utc": "2026-12-26T00:37Z",
+   "result": "The packet's open item ('check which is current') settled from HFS's own pages read 26 Dec: the HBIS page prints 1-855-437-7669, the Health Benefits for Immigrants page gives the ICIRR hotline for an IFRP partner as 1-855-435-7693 (ICIRR's contact page agrees) and 312-793-7120 for HBIS redetermination. Applied on drafts 813e4ec, reopened by the reader, corrected word for word as fcb04ab, verified (ACQ-1804, ACQ-1805). Ported to publish batch #549 as 9a4402c with checks (840/840, 12510/0, quotations 10/10); PR body updated for the 26 Dec cut. Without it a family would have called a number that neither ICIRR nor HFS's main page publishes.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts fcb04ab; PR #549 9a4402c"
+   },
+   "lesson": "When two official pages of one agency disagree on a number, quote the one the organisation itself also publishes and name the other; a reader catches a sentence that says 'the one' where the page has more.",
+   "done_utc": "2026-12-26T00:53Z"
   }
  ],
  "blocked": [],
@@ -46925,7 +46932,7 @@
   "picked": "ACQ-1794 done; ACQ-1795 done; ACQ-1796 done; ACQ-1788 done (PR #552); ACQ-1797 done; ACQ-1799 done (reopened, fixed); ACQ-1800 done; ACQ-1798 done (PR #553); ACQ-1801 done; ACQ-1802 done; ACQ-1787 waiting_on_data to 1 Jan 2027",
   "why": "Worked: 3 reader-verified guides (bill-or-denial in batch #549; PR #552 hospital caregiver; PR #553 blocked visits); stopped: context-full; resume: next session continues"
  },
- "last_verified_action": "ACQ-1805 done 2026-12-26T00:48Z: Independent reader (agent in this session) checked drafts fcb04ab: 10/10 quotations found, 4/4 cited pages read; 1-855-437-7669 (HBIS page, Public Charge), 1-8…",
+ "last_verified_action": "ACQ-1803 done 2026-12-26T00:53Z: The packet's open item ('check which is current') settled from HFS's own pages read 26 Dec: the HBIS page prints 1-855-437-7669, the Health Benefits for Immigr…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48013,20 +48020,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeShXka678teKpyvVw",
-   "utc": "2026-12-26T00:50Z",
+   "utc": "2026-12-26T00:53Z",
    "since_utc": "2026-12-26T00:33Z",
    "stock_ready_start": 56,
    "time_s": {
     "planning": 135,
-    "tasks": 780,
+    "tasks": 1065,
     "stock": 7
    },
-   "mark_utc": "2026-12-26T00:48:22Z",
+   "mark_utc": "2026-12-26T00:53:07Z",
    "productive_min": 7,
    "deliverables": [
     "verification:ops/reviews/illinois-medicaid-immigrant-parent-care.md (Reader check 2026-12-26)",
     "verification:ops/reviews/illinois-medicaid-immigrant-parent-care.md (Reader check 2026-12-26, commit fcb04ab)",
-    "stock:verify-our-line +1 (ready 57 of 207)"
+    "stock:verify-our-line +1 (ready 57 of 207)",
+    "correction:drafts fcb04ab; PR #549 9a4402c"
    ],
    "stock_ready_last": 57
   },
