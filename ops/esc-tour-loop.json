@@ -718,6 +718,21 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-26T16:34Z"
+  },
+  {
+   "id": "ACQ-1836",
+   "task": "Verify the corrections to senior-parent-snap-illinois (commit 0a1fa36 on claude/senior-parent-snap-20261226)",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "followup",
+   "key": "verify:senior-parent-snap-illinois:0a1fa36",
+   "priority": 1,
+   "evidence": "commit 0a1fa36",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-26T16:44Z"
   }
  ],
  "completed": [
@@ -47598,6 +47613,28 @@
    "lesson": "No Evanston Facebook group is open while two old posts stay pending; the Evanston page's first posts go to the adjacent-neighbourhood group with sources (Rogers Park) and wait for the Evanston groups.",
    "done_utc": "2026-12-26T16:26Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1835",
+   "task": "Review senior-parent-snap-illinois under the review rules",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "followup",
+   "key": "review:senior-parent-snap-illinois",
+   "priority": 1,
+   "evidence": "Build commit on branch claude/senior-parent-snap-20261226 (from main), ACQ-1834",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/senior-parent-snap-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-26T16:39Z",
+   "result": "Independent reader (fresh agent in this session) reviewed senior-parent-snap-illinois at 6a9faa3: Quotations checked 23, claims scope-checked 46, scope defects 2 (the 1 May 2026 cutoff not limited to ABAWDs; IDHS's 'At this time, no change to cash or medical' line read as current, against HFS's 1 Oct 2026 Medicaid change), corrections required 2, 9 recommended additions. Verdict: publish-ready after corrections. Packet ops/reviews/senior-parent-snap-illinois.md.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/senior-parent-snap-illinois.md"
+   },
+   "done_utc": "2026-12-26T16:44Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -47608,7 +47645,7 @@
   "picked": "ACQ-1824 done (PR #562); ACQ-1814 done (P-HUB-EVSK, P-HUB-RP); ACQ-1811 progressed (22 referrers dispositioned, em-1228nem01), waiting_on_data to 11 Jan",
   "why": "Worked: Evanston page gets its check-a-place link (PR #562), 2 post texts and 1 referrer email for it, 6 legal-help checks cleared live; stopped: context-full; resume: now, a fresh session continues with stock and planning"
  },
- "last_verified_action": "ACQ-1814 done 2026-12-26T16:26Z: Two post texts in ops/growth.json, status ready, both linking /senior-living-evanston/ with a tag, written after the page answered 200 (26 Dec, package #556): …",
+ "last_verified_action": "ACQ-1835 done 2026-12-26T16:44Z: Independent reader (fresh agent in this session) reviewed senior-parent-snap-illinois at 6a9faa3: Quotations checked 23, claims scope-checked 46, scope defects…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48706,13 +48743,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSet51zkZB92xTZexhq",
-   "utc": "2026-12-26T16:34Z",
+   "utc": "2026-12-26T16:44Z",
    "since_utc": "2026-12-26T16:32Z",
    "stock_ready_start": 63,
    "time_s": {
-    "planning": 130
+    "planning": 130,
+    "tasks": 636
    },
-   "mark_utc": "2026-12-26T16:34:10Z"
+   "mark_utc": "2026-12-26T16:44:46Z",
+   "productive_min": 6,
+   "deliverables": [
+    "review_packet:ops/reviews/senior-parent-snap-illinois.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"
