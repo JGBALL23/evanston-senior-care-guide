@@ -26,7 +26,7 @@ Gmail, both mailboxes, 24 Dec: nothing to or from prparks.org or thehacc.org. st
 ```
 Hello,
 
-My free guide for families near Evanston has a page for Park Ridge families with an older parent. On S.T.A.R. it says:
+My free guide helps families near Evanston find senior living, by kind of care, and answer the questions that come with it. It has a page for Park Ridge families with an older parent. On S.T.A.R. it says:
 
 "The Park Ridge Park District says S.T.A.R. (Seniors Together at Recreation) "welcomes everyone age 55 and older", at the Centennial Activity Center, 100 S. Western Avenue, 847-692-3597."
 
@@ -50,7 +50,7 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-My free guide for families near Evanston has a page on independent living. On Ann Rainey Apartments it says:
+My free guide helps families near Evanston find senior living, by kind of care, and answer the questions that come with it. It has a page on independent living. On Ann Rainey Apartments it says:
 
 "The Housing Authority of Cook County subsidizes rent in an income-restricted building in Evanston for people 62 or older on very low incomes. In the units it subsidizes, the resident pays 30% of their income toward rent and the Housing Authority pays the rest."
 

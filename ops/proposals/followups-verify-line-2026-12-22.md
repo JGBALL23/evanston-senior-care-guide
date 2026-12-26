@@ -15,7 +15,7 @@ Each of our sentences was re-read on main's built page, and each source sentence
 ```
 Hello,
 
-A short follow-up to my note of 7 December. My free guide for families near Niles has a page of who to call when an older parent needs help, and it names your Homebound Delivery service. It says:
+A short follow-up to my note of 7 December. My free guide helps families near Niles find senior living, by kind of care, and answer the questions that come with it. It has a page of who to call when an older parent needs help, and it names your Homebound Delivery service. It says:
 
 "The Niles-Maine District Library says Homebound Delivery 'is available for Niles-Maine cardholders who are unable to come to the Library because of a short or long term disability or health problem.' Outreach staff visit on a four-week delivery schedule; to start, fill in the application on the library's Homebound Delivery page."
 

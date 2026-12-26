@@ -10,7 +10,7 @@ Subject: Your hotline on our page about Medicaid for an immigrant parent
 
 Hello,
 
-My free guide for families near Evanston has a page on whether Illinois Medicaid can still pay for an immigrant parent's care after the October 2026 changes. For questions about public charge, it gives your hotline as HFS's Health Benefits for Immigrants page does: "call the Illinois Coalition for Immigrant and Refugee Rights (ICIRR) hotline and ask to be connected to an Immigrant Family Resource Program (IFRP) partner at 1-855-435-7693". HFS's page on Health Benefits for Immigrant Seniors prints a different number for the program, 1-855-437-7669.
+My free guide helps families near Evanston find senior living, by kind of care, and answer the questions that come with it. It has a page on whether Illinois Medicaid can still pay for an immigrant parent's care after the October 2026 changes. For questions about public charge, it gives your hotline as HFS's Health Benefits for Immigrants page does: "call the Illinois Coalition for Immigrant and Refugee Rights (ICIRR) hotline and ask to be connected to an Immigrant Family Resource Program (IFRP) partner at 1-855-435-7693". HFS's page on Health Benefits for Immigrant Seniors prints a different number for the program, 1-855-437-7669.
 
 Is 1-855-435-7693 the right number for an adult child asking about a parent's coverage? A line back would let me say so.
 

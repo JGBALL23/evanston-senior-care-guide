@@ -8,7 +8,7 @@ Subject: CARPLS on our legal-help page: is our line right?
 
 Hello,
 
-My free guide for families near Evanston has a new page on free and low-cost legal help for an older parent in Cook County. On the CARPLS hotline it says:
+My free guide helps families near Evanston find senior living, by kind of care, and answer the questions that come with it. It has a new page on free and low-cost legal help for an older parent in Cook County. On the CARPLS hotline it says:
 
 "We serve low- and moderate-income residents of Cook County." and "CARPLS attorneys give free legal advice; our attorneys do not represent clients in the courtroom." It gives (312) 738-9200, Monday to Friday, 9 a.m. to 4:30 p.m., and lists guardianship, estates, public benefits and health care among the issues you help with.
 
@@ -30,7 +30,7 @@ Subject: CVLS on our legal-help page: is our line right?
 
 Hello,
 
-My free guide for families near Evanston has a new page on free and low-cost legal help for an older parent in Cook County. On CVLS it says:
+My free guide helps families near Evanston find senior living, by kind of care, and answer the questions that come with it. It has a new page on free and low-cost legal help for an older parent in Cook County. On CVLS it says:
 
 Your cases include minor and adult guardianship, probate assistance, and wills and advance directives; families can apply online, go to a legal clinic or call 312-332-1624, and "A CVLS attorney will review your case and reach out within four weeks."
 
@@ -52,7 +52,7 @@ Subject: Your Lawyer Referral Service on our legal-help page
 
 Hello,
 
-My free guide for families near Evanston has a new page on free and low-cost legal help for an older parent in Cook County. On the Lawyer Referral Service it says:
+My free guide helps families near Evanston find senior living, by kind of care, and answer the questions that come with it. It has a new page on free and low-cost legal help for an older parent in Cook County. On the Lawyer Referral Service it says:
 
 "The Lawyer Referral Service is a non-profit public service of the Chicago Bar Association." It says the lawyer you refer collects $30 at the first consultation for the service and may also charge for their own time, and gives (312) 554-2001.
 
@@ -74,7 +74,7 @@ Subject: Your seniors section on our legal-help page
 
 Hello,
 
-My free guide for families near Evanston has a new page on free and low-cost legal help for an older parent in Cook County. On Illinois Legal Aid Online it says:
+My free guide helps families near Evanston find senior living, by kind of care, and answer the questions that come with it. It has a new page on free and low-cost legal help for an older parent in Cook County. On Illinois Legal Aid Online it says:
 
 You have a section for seniors (60 or older) with plain explanations and easy forms on, among other things, the Medicaid spend-down, nursing home financing, nursing home residents' rights, wills and the Transfer on Death Instrument, and that it is information, not a lawyer for the case.
 
@@ -96,7 +96,7 @@ Subject: The Commission on our legal-help page: is our line right?
 
 Hello,
 
-My free guide for families near Evanston has a new page on free and low-cost legal help for an older parent in Cook County. On the Commission it says:
+My free guide helps families near Evanston find senior living, by kind of care, and answer the questions that come with it. It has a new page on free and low-cost legal help for an older parent in Cook County. On the Commission it says:
 
 "LAS attorneys provide needed assistance to persons with disabilities in a variety of settings: mental health facilities, residential programs, community placements, and nursing homes." It also says the Office of State Guardian serves as guardian for its wards and that its page links to an online intake form.
 
@@ -118,7 +118,7 @@ Subject: Your Senior Helpline on our legal-help page
 
 Hello,
 
-My free guide for families near Evanston has a new page on free and low-cost legal help for an older parent in Cook County. On your office it says:
+My free guide helps families near Evanston find senior living, by kind of care, and answer the questions that come with it. It has a new page on free and low-cost legal help for an older parent in Cook County. On your office it says:
 
 "The Attorney General provides a Senior Citizens Consumer Fraud Helpline." It gives 1-800-243-5377, and, from the same Senior Advocacy page, the Illinois Elder Abuse Hotline 1-866-800-1409 for an older person living in the community and the Department of Public Health 1-800-252-4343 for an older person in a long-term care facility.
 

@@ -636,21 +636,6 @@
    "found_utc": "2026-12-26T05:10Z"
   },
   {
-   "id": "ACQ-1810",
-   "task": "WHAT THE GUIDE SAYS IT IS, WHEREVER IT SAYS IT. The owner, 25 Dec: 'Going forward, apply this positioning to SEO, Facebook, outreach, partnerships, website design and future business decisions.' and 'I want finding senior living to become the primary purpose of the business, with educational content supporting that purpose.' Find each place where the guide describes itself in a line: the Facebook post texts in use, the verification and outreach emails' opening and closing lines, listing and resource-page requests, the search titles and descriptions of the pages a choosing family lands on. Where the line describes a library of guides, make it say first what the guide helps a family do (find senior living in Evanston, by kind of care) and then offer the page that fits the reader. Change the next texts sent, not the ones already sent. NEVER: 'we match', 'we arrange tours', 'best', a promise of a list of communities while the named page is held, or anything that implies an endorsement. His rules for verification emails and for disclosure stand unchanged; a text that needs his approval under those rules still needs it.",
-   "workstream": "distribution",
-   "lane": "distribution",
-   "source": "audit",
-   "key": "positioning-one-line-everywhere-20261226",
-   "priority": 2,
-   "evidence": "owner_decisions 2026-12-26T03:22Z; ops/research/positioning-front-door-2026-12-25.md.",
-   "expected_tour_acquisition_value": "A reader of a post or an email learns in one line what the guide helps with, so the people who click are more often families choosing a place.",
-   "executor": "worker and supervising session (each for the texts it sends)",
-   "done_when": "The texts in use lead with what the guide helps a family do, and the ledger says which texts changed.",
-   "status": "ready",
-   "found_utc": "2026-12-26T05:10Z"
-  },
-  {
    "id": "ACQ-1811",
    "task": "THE EVANSTON PAGE TO THE PEOPLE WHO MEET A FAMILY THE WEEK IT DECIDES. The owner, 25 Dec (22:15): 'Now prioritize acquiring families actively searching for facilities.' and 'Continue improving our existing outreach relationships and distribution.' WHY THESE PEOPLE: the industry's own figures put unpaid referrals first among the sources of assisted living and memory care move-ins, and communities name discharge planners and family referrals as their best leads (ops/research/choosing-families-where-they-look-2026-12-26.md). The guide's list of them is ops/research/high-intent-referrers-2026-12-03.md (22 organisations), and the ledger holds every organisation that has answered. WHAT TO DO, once #554 is live: for each of them where his rules allow a message, offer /senior-living-evanston/ and the one-page tour checklist as something to hand a family, in one line that says what the guide helps a family do. His rules stand: one relevant follow-up to an organisation that has not answered; a decline or an opt-out is kept for good; a verification request only where there is a line of theirs to check; no implied endorsement; who sends is unchanged. Start with the organisations that have already answered. WHAT TO COUNT, from records that exist: visits from other sites, pages of other organisations that list the guide, loads of the Evanston page, tour-form views.",
    "workstream": "distribution",
@@ -47093,6 +47078,28 @@
    },
    "done_utc": "2026-12-26T12:25Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1810",
+   "task": "WHAT THE GUIDE SAYS IT IS, WHEREVER IT SAYS IT. The owner, 25 Dec: 'Going forward, apply this positioning to SEO, Facebook, outreach, partnerships, website design and future business decisions.' and 'I want finding senior living to become the primary purpose of the business, with educational content supporting that purpose.' Find each place where the guide describes itself in a line: the Facebook post texts in use, the verification and outreach emails' opening and closing lines, listing and resource-page requests, the search titles and descriptions of the pages a choosing family lands on. Where the line describes a library of guides, make it say first what the guide helps a family do (find senior living in Evanston, by kind of care) and then offer the page that fits the reader. Change the next texts sent, not the ones already sent. NEVER: 'we match', 'we arrange tours', 'best', a promise of a list of communities while the named page is held, or anything that implies an endorsement. His rules for verification emails and for disclosure stand unchanged; a text that needs his approval under those rules still needs it.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "audit",
+   "key": "positioning-one-line-everywhere-20261226",
+   "priority": 2,
+   "evidence": "owner_decisions 2026-12-26T03:22Z; ops/research/positioning-front-door-2026-12-25.md.",
+   "expected_tour_acquisition_value": "A reader of a post or an email learns in one line what the guide helps with, so the people who click are more often families choosing a place.",
+   "executor": "worker and supervising session (each for the texts it sends)",
+   "done_when": "The texts in use lead with what the guide helps a family do, and the ledger says which texts changed.",
+   "status": "done",
+   "found_utc": "2026-12-26T05:10Z",
+   "result": "The self-description sentence changed in 15 prepared, unsent texts (verification, question and follow-up emails and two form messages): it now says first that the guide helps families find senior living, by kind of care; nothing else changed; disclosure_check PASS for all 15; each item marked positioning_edit in ops/growth.json. The 15 new answerer notes (ACQ-1652) were written this way. Facebook posts left as they are: each describes the one page that fits its subject. Site titles and descriptions: #554 (homepage, navigation, guides) and #555 (the sheet). Ledger POSITIONING-FIND-SENIOR-LIVING lists every changed text and what would be measured.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/growth.json positioning_edit (15 items)"
+   },
+   "done_utc": "2026-12-26T12:27Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -47103,7 +47110,7 @@
   "picked": "none (outside operating window)",
   "why": "Worked: night watch ok (site 4/4, 0 tour requests, 0 org replies, PRs unchanged); stopped: time (operating window closed); resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1812 done 2026-12-26T12:25Z: Review pull request #555 (branch claude/evanston-sheet-20261226, commit 58f693b, built on #554): a one-page Letter PDF 'Senior living in Evanston: where to loo…",
+ "last_verified_action": "ACQ-1810 done 2026-12-26T12:27Z: The self-description sentence changed in 15 prepared, unsent texts (verification, question and follow-up emails and two form messages): it now says first that …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48191,18 +48198,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScwLQZz6cy1GwqXWcC",
-   "utc": "2026-12-26T12:25Z",
+   "utc": "2026-12-26T12:27Z",
    "since_utc": "2026-12-26T12:12Z",
    "stock_ready_start": 57,
    "productive_min": 6,
    "deliverables": [
     "email_draft:ops/proposals/answerers-to-listings-2026-12-28.md",
-    "pr:555"
+    "pr:555",
+    "email_draft:ops/growth.json positioning_edit (15 items)"
    ],
    "time_s": {
-    "tasks": 809
+    "tasks": 903
    },
-   "mark_utc": "2026-12-26T12:25:29Z"
+   "mark_utc": "2026-12-26T12:27:03Z"
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"

@@ -17,7 +17,7 @@ Subject: Saint Francis on our discharge page: is our line right?
 ```
 Hello,
 
-My free guide for families near Evanston has a new page on who to call at the hospital when a parent's discharge is coming. On Saint Francis it says:
+My free guide helps families near Evanston find senior living, by kind of care, and answer the questions that come with it. It has a new page on who to call at the hospital when a parent's discharge is coming. On Saint Francis it says:
 
 "Saint Francis Hospital in Evanston says a patient has the right to be involved in the discharge plan and to file a grievance if they feel they are being discharged too early." It gives your main line, 847-316-4000, and the Case Management Department's number, 847-316-2230, as your patient rights page prints them.
 

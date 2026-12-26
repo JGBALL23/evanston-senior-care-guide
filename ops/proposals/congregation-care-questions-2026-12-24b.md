@@ -19,7 +19,7 @@ Hello,
 
 Your ministries page says your Ministers of Care take Holy Communion to the sick and homebound in hospitals, nursing homes and parishioners' homes. Some of those visits may come just as a family is deciding whether a parent can stay at home. When that happens, what do the families ask that is hardest for them to get a plain answer to?
 
-I write a free, independent guide for families weighing senior care around Evanston and the North Shore, and people who make these visits would know better than I do which page is missing. A sentence back would be a real help.
+I write a free, independent guide that helps families around Evanston and the North Shore find senior living, by kind of care, and people who make these visits would know better than I do which page is missing. A sentence back would be a real help.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 

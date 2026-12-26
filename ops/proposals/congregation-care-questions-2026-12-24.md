@@ -19,7 +19,7 @@ Hello,
 
 Your Ministry of Care page says a Minister of Care brings Communion and prayer to parishioners who are homebound. Some of those visits may be to a parishioner whose son or daughter is deciding about assisted living or a nursing home. When that happens, what do the families most often ask that nobody has answered for them?
 
-I write a free, independent guide for families weighing senior care around Evanston and the North Shore, and a parish that visits these homes would know better than I do what to write next. A sentence back would be a real help.
+I write a free, independent guide that helps families around Evanston and the North Shore find senior living, by kind of care, and a parish that visits these homes would know better than I do what to write next. A sentence back would be a real help.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -44,7 +44,7 @@ Hello,
 
 Your stewardship page says the deacons' visitation program pays special attention to serving seniors, and that Stephen Ministry has been relaunched. When an older member's family starts weighing help at home against assisted living, what do they ask your deacons or Stephen Ministers that is hardest to find a straight answer to?
 
-I write a free, independent guide for families weighing senior care around Evanston and the North Shore, and I would rather write what such families actually ask. A sentence back would be a real help.
+I write a free, independent guide that helps families around Evanston and the North Shore find senior living, by kind of care, and I would rather write what such families actually ask. A sentence back would be a real help.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 

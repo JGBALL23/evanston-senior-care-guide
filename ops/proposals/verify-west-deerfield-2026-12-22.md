@@ -23,7 +23,7 @@ Subject: Senior Call for Highland Park residents: is our line right?
 ```
 Hello,
 
-My free guide for families near Evanston has a new page for Highland Park families with an older parent. On the Township it says:
+My free guide helps families near Evanston find senior living, by kind of care, and answer the questions that come with it. It has a new page for Highland Park families with an older parent. On the Township it says:
 
 "West Deerfield Township says: “Seniors, you are not alone.” It asks older residents who think they need help to call 847-945-0614 or come in to the township office, and says it makes a friendly call each business day to any homebound senior who wants someone to check on them."
 
