@@ -597,12 +597,12 @@
    "priority": 2,
    "evidence": "owner_decisions 2026-12-26T03:22Z. The draft is #554 plus the named state; its checks pass (test.js 840/840, check-guides 12,140/0).",
    "expected_tour_acquisition_value": "When he has checked his employer's rules, the named page can go live the same day, with the count that shows which communities families go on to.",
-   "executor": "worker (on the draft's branch; never main)",
+   "executor": "supervising session",
    "done_when": "The draft carries the counting with its privacy line and tests, and every fact has two readers and a date.",
-   "status": "waiting_on_owner",
+   "status": "waiting_on_data",
    "found_utc": "2026-12-26T05:10Z",
    "progress": "26 Dec 2026 (cse_014eaiScwLQZz6cy1GwqXWcC). PART A NOT DONE BY THE WORKER: it adds counting to the site and a line to the privacy notice, and the worker's limits (ROLE AND LIMITS: never change the privacy notice or what the site collects) do not allow it even with the owner's approval of 25 Dec; it is the supervising session's to build. PART B, first reading of the entries that are only independent living or affordable (curl, 26 Dec 12:2xZ): Ann Rainey Apartments (Housing Authority of Cook County page) and Avidor Evanston: the link opens (200) and the page shows the name and the street address. The Merion and Ten Twenty Grove: their sites refuse a plain request (403), so name and address need a reader with a browser. Ebenezer Primm Towers, Evanston Senior Redevelopment, Jacob Blake Manor: no contact link in the data, facts from HUD's record (not re-read here). The four with a State assisted living record and the mixed entries (The Mather, Three Crowns Park, Trulee Evanston, Westminster Place): the State's lookup is a script-only page, not readable by curl. Nothing written to the draft branch: one reader's partial reading is not the two-reader check the task asks for, and the facts are read again on the day the owner releases the page.",
-   "decision": "Supervising session: build part A (the click count and its privacy-notice line) on #546; part B needs a reader with a browser for the State lookup and the two walled sites."
+   "decision": "26 Dec 2026, the supervising session: PART A IS TAKEN by the supervising session (the worker's limits do not allow it; the owner approved the count on 25 Dec: 'I approve aggregate outbound community click counting with the appropriate privacy disclosure, provided no additional personal information is collected.'). It is built on the held draft's branch as designed in ops/research/measurement-community-interest-design-2026-12-19.md, with the one privacy line and its tests, so that his word is all that remains; nothing of it is published before he releases the page, and the privacy line is shown to him with the page. PART B: the State's lookup is read in a browser by the supervising session on the day he releases the page (the facts print with their dates); a community site that refuses a plain request is not read around, its name and address stand on the public register's record."
   },
   {
    "id": "ACQ-1811",
@@ -632,12 +632,12 @@
    "priority": 3,
    "evidence": "Runs of 25 Dec against the live build and against #554, both served locally.",
    "expected_tour_acquisition_value": "None directly. A test that fails on the live site hides a real failure the day one happens.",
-   "executor": "worker",
+   "executor": "supervising session",
    "done_when": "The script passes on the live build or is removed, and the package notes name the browser gates that are run.",
-   "status": "waiting_on_owner",
+   "status": "waiting_on_data",
    "found_utc": "2026-12-26T06:30Z",
    "progress": "26 Dec 2026 (cse_014eaiScwLQZz6cy1GwqXWcC): branch claude/browser-test-audience-20261226 (commit c516400, no pull request opened) makes the script find a browser on any platform and answer the who-is-this-for step; no assertion changed. Run against a local build of main at 390 wide: 76 pass, 22 fail (was 3 pass, then a harness error). The 22 are assertions about the result page's Westminster Place card and its links, the disclosure, the tracking beacons, the trust statement and the plan-visit form: they describe the result page before its current layout. The worker may not change or delete an assertion about the tour form, consent, tracking, the assessment or how Westminster Place is presented, so the rest is a decision for the owner: (a) rewrite those 22 to the result page as it is now, by the supervising session, or (b) retire the script and name tools/simple_first_check.mjs and check-guides.js as the browser gates. CAUTION for whoever runs it: its step 16 submits the real tour form, so run it only against a local build or a deploy preview, never the live site. Until then the gates that run are test.js, check-guides.js and a Playwright walk of the pages at 320 to 390 wide.",
-   "decision": "Owner: (a) rewrite the 22 stale assertions to the current result page, or (b) retire browser-test.mjs and name the gates that replace it. Recommendation: (a) by the supervising session, because the script is the only one that walks the assessment end to end."
+   "decision": "26 Dec 2026, the supervising session: this is not a decision for the owner. Bringing 22 stale assertions of a test script into line with the result page as it is live changes nothing a visitor sees, and no rule of his reserves test maintenance. THE SUPERVISING SESSION TAKES (a): it rewrites the 22 assertions to the live result page from the worker's branch claude/browser-test-audience-20261226 (commit c516400), each one held against the page as built and against the words he approved (the disclosure, the consent sentence, the Westminster Place card), opens a review pull request and has it read before it goes into a package. Until then tools/simple_first_check.mjs and check-guides.js are the gates, as now."
   },
   {
    "id": "ACQ-1814",
