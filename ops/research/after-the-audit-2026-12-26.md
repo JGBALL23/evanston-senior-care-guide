@@ -87,7 +87,7 @@ The audit said: tour-form views, 3 certain, up to 5 in the window. "Certain" mea
 | 26 Nov | 1 checklist open | From Facebook: a group member |
 | 28 Nov | 1 assessment, 1 tour-form view | One direct visitor, "possibly the owner checking the release" |
 | 29 Nov | 1 checklist open | From the Lake Forest checklist post: landed, costs, tour questions, checklist |
-| 8 Dec | 3 assessment starts, 3 tour-form views | The day after the verification emails. Of the four daytime visitors, three came on links sent to offices (an email's tag, the directory's link, the office that later listed the guide); one came directly, did the assessment and looked at the form. Who that one was is not on record |
+| 8 Dec | 3 assessment starts, 3 tour-form views | The day after the verification emails. Of the four daytime visitors, three came on links sent to offices (an email's tag, the directory's link, and the tag of the email to the office that listed the guide on 7 Dec); one came directly, did the assessment and looked at the form. Who that one was is not on record |
 | 16 Dec | 1 assessment start, 2 tour-form views | The pattern of the automated client left out by hand the day before |
 
 FACT: 6 tour-form views are on file and none can be tied to a family. FACT: the two steps that can be tied to a family's source are the checklist opens of 26 and 29 Nov, both from Facebook posts. UNKNOWN, and it stays unknown under the visitors' privacy rule: who the direct visitor of 8 Dec was.
