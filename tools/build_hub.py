@@ -331,6 +331,7 @@ def build():
     <h2 class="kind__h" id="visits-h">Before you visit</h2>
     <p class="kind__intro">Ask each place three things before you go: whether it is taking new residents at the level of care you need, how long the wait is, and what the full monthly price includes. Then take the same questions to every visit.</p>
     <p><a class="btn btn--dark" href="/downloads/senior-living-tour-checklist.pdf" download="Senior-Living-Tour-Checklist.pdf">Download the one-page tour checklist</a></p>
+    <p class="visit__fine"><a href="/downloads/senior-living-evanston-where-to-look.pdf" download="Senior-Living-in-Evanston-Where-to-Look.pdf">This page on one sheet</a>, to print or to hand to a family.</p>
     <p class="visit__fine">A PDF to print. No email or sign-up. <a href="/#cost">What each kind of care costs in Illinois</a> &middot; <a href="/#paying-nav">Programs that may help pay</a></p>
   </section>
 
