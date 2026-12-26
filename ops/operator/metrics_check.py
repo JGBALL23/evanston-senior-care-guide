@@ -209,7 +209,7 @@ def check(cloud, journey, by_org, state=None, growth=None, ledger=None, payload_
     two = sorted(str(p.get("tag")) for p in ((state or {}).get("posts") or []) if isinstance(p, dict) and str(p.get("status") or "").lower().startswith("pending")
                  and (p.get("visible_utc") or "published at once" in str(p.get("note") or "").lower()))
     if two:
-        add("WARN", "post-says-two-things", "%d posts read both pending and visible in ops/state.json (%s). A pending post closes its group to the next one and its visits were not members; a visible one does neither. Only a look at the group settles it: the operator's next Facebook pass corrects the status or the note."
+        add("WARN", "post-says-two-things", "Posts whose record in ops/state.json reads both pending and visible: %d (%s). A pending post closes its group to the next one and its visits were not members; a visible one does neither. Only a look at the group settles it: the operator's next Facebook pass corrects the status or the note."
             % (len(two), ", ".join(two[:4])))
     # 7. Inquiries.
     if "family_inquiries" not in sb or not isinstance(sb.get("family_inquiries"), list):
