@@ -174,6 +174,10 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
 SRC = {
     # Emergency Contact and Caregiver Advise, Record, and Enable Act (210 ILCS 91, as amended by
     # P.A. 104-46, eff. 1-1-26), read on ftp.ilga.gov 26 Dec 2026 (ESCG worker ACQ-1788).
+    "ilcs_care_30": ('Illinois General Assembly \u2014 210 ILCS 91/30 (Emergency Contact and Caregiver Advise, Record, and Enable Act, Sec. 30, No private right of action)',
+                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000910K30.htm'),
+    "ilcs_hla_3": ('Illinois General Assembly \u2014 210 ILCS 85/3 (Hospital Licensing Act, Definitions)',
+                   'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000850K3.htm'),
     "ilcs_care_5": ('Illinois General Assembly \u2014 210 ILCS 91/5 (Emergency Contact and Caregiver Advise, Record, and Enable Act, Sec. 5, Definitions)',
                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000910K5.htm'),
     "ilcs_care_10": ('Illinois General Assembly \u2014 210 ILCS 91/10 (Emergency Contact and Caregiver Advise, Record, and Enable Act, Sec. 10, Opportunity to designate an emergency contact and a caregiver)',
@@ -33564,8 +33568,8 @@ GUIDES = [
         "reviewed": "2026-12-26",
         "title": "Can I Be Named My Parent's Caregiver at an Illinois Hospital?",
         "h1": "Can I be named my parent's caregiver at the hospital in Illinois, so they tell me things?",
-        "desc": ("Illinois hospitals must offer an inpatient the chance to name an emergency "
-                 "contact and a caregiver. What each choice does, and what it does not."),
+        "desc": ("Illinois general acute care hospitals must offer an inpatient the chance to "
+                 "name an emergency contact and a caregiver. What each choice does."),
         "intent": "illinois hospital designate caregiver emergency contact care act discharge notice parent inpatient family told",
         "bridge": ("Being named at the hospital is a different question from knowing what "
                    "level of care your parent will need after it."),
@@ -33580,7 +33584,7 @@ GUIDES = [
                    "does not oblige you to give any care. The choice is your parent&rsquo;s, or "
                    "their legal representative&rsquo;s."),
         "sources": srcs("ilcs_care_5", "ilcs_care_10", "ilcs_care_14", "ilcs_care_15",
-                        "ilcs_care_20", "ilcs_care_25"),
+                        "ilcs_care_20", "ilcs_care_25", "ilcs_care_30", "ilcs_hla_3"),
         "body": [
             ("Two things your parent can name: an emergency contact and a caregiver", [
                 "<p>Section 10 of the Act says that following admission as an inpatient, "
@@ -33595,7 +33599,10 @@ GUIDES = [
                 "information with you.</p>",
                 "<p>The Act covers a hospital that provides general acute care and is "
                 "licensed under the Hospital Licensing Act or operated under the University "
-                "of Illinois Hospital Act. Its definition of &ldquo;Patient&rdquo; is an "
+                "of Illinois Hospital Act. The Hospital Licensing Act&rsquo;s definition of a "
+                "hospital leaves out facilities maintained by the federal government or its "
+                "agencies, so a federal hospital, such as a VA medical center, is outside this "
+                "Act. Its definition of &ldquo;Patient&rdquo; is an "
                 "individual admitted as an inpatient; it excludes a pediatric patient and "
                 "&ldquo;a patient who is not capable of designating a caregiver due to a "
                 "health care condition or other circumstances, as determined by the health "
@@ -33610,6 +33617,10 @@ GUIDES = [
                 "health care provider.&rdquo; The Act defines a legal representative as a "
                 "personal representative having designated legal status, &ldquo;including an "
                 "agent designated through a power of attorney.&rdquo;</p>",
+                "<p>When your parent names you, Section 10(d) says the hospital records your "
+                "relationship to your parent and your name, telephone number and address in the "
+                "medical record, so give staff those details and ask them to confirm they are "
+                "recorded.</p>",
                 "<p>Your parent can change the emergency contact or caregiver at any time, "
                 "and the hospital must record the change. If your parent declines to name "
                 "anyone, the hospital documents that and has no further responsibilities "
@@ -33639,7 +33650,10 @@ GUIDES = [
                 "nursing home and assisted living establishment, so this part does not "
                 "apply when your parent moves from the hospital to one of those.</p>",
                 "<p>The Act also says that if the hospital cannot reach the caregiver, that "
-                "does not delay an appropriate discharge. And: &ldquo;A designation of an "
+                "does not delay an appropriate discharge, and Section 30 says nothing in the Act "
+                "shall delay the provision of care, a discharge or a transfer; it also says the "
+                "Act creates no private right of action against a hospital for attempting to "
+                "contact an emergency contact or for instructing a caregiver. And: &ldquo;A designation of an "
                 "emergency contact or a caregiver by a patient or the patient's legal "
                 "representative does not obligate any individual to provide any after care "
                 "for the patient.&rdquo;</p>",
@@ -36413,7 +36427,7 @@ CARDS = {
     "hospital-caregiver-designation-illinois": (
         "Legal and planning",
         "Named your parent's caregiver at the hospital?",
-        "The emergency contact and caregiver an Illinois inpatient can name, the "
+        "The emergency contact and caregiver an inpatient at an Illinois general acute care hospital can name, the "
         "discharge notice and the discharge plan for a caregiver."),
 }
 
