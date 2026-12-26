@@ -33568,8 +33568,8 @@ GUIDES = [
         "reviewed": "2026-12-26",
         "title": "Can I Be Named My Parent's Caregiver at an Illinois Hospital?",
         "h1": "Can I be named my parent's caregiver at the hospital in Illinois, so they tell me things?",
-        "desc": ("Illinois general acute care hospitals must offer an inpatient the chance to "
-                 "name an emergency contact and a caregiver. What each choice does."),
+        "desc": ("Illinois general acute care hospitals, other than federal ones such as the VA, "
+                 "must offer an inpatient the chance to name an emergency contact and a caregiver."),
         "intent": "illinois hospital designate caregiver emergency contact care act discharge notice parent inpatient family told",
         "bridge": ("Being named at the hospital is a different question from knowing what "
                    "level of care your parent will need after it."),
@@ -33653,7 +33653,11 @@ GUIDES = [
                 "does not delay an appropriate discharge, and Section 30 says nothing in the Act "
                 "shall delay the provision of care, a discharge or a transfer; it also says the "
                 "Act creates no private right of action against a hospital for attempting to "
-                "contact an emergency contact or for instructing a caregiver. And: &ldquo;A designation of an "
+                "contact an emergency contact or for instructing a caregiver, and that a hospital "
+                "&ldquo;shall not be held liable, except for willful or wanton misconduct, for "
+                "services rendered or not rendered by the caregiver to the patient or for the "
+                "hospital's inability to contact, or timeliness in contacting, an emergency "
+                "contact.&rdquo; And: &ldquo;A designation of an "
                 "emergency contact or a caregiver by a patient or the patient's legal "
                 "representative does not obligate any individual to provide any after care "
                 "for the patient.&rdquo;</p>",
@@ -36427,7 +36431,8 @@ CARDS = {
     "hospital-caregiver-designation-illinois": (
         "Legal and planning",
         "Named your parent's caregiver at the hospital?",
-        "The emergency contact and caregiver an inpatient at an Illinois general acute care hospital can name, the "
+        "The emergency contact and caregiver an inpatient at an Illinois general acute care hospital "
+        "(not a VA or other federal hospital) can name, the "
         "discharge notice and the discharge plan for a caregiver."),
 }
 
