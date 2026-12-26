@@ -68,3 +68,15 @@ Verdict: publish-ready after corrections
 Reader: agent in cse_014eaiSbBvxBM78zqZKUdxHV
 
 Corrections applied: claude/desk-card-check-a-place-20261226 59886ce, 26 December 2026, cse_014eaiSbBvxBM78zqZKUdxHV (C1, C2; R1 not applied: the sheet prints only sentences of live guides, so the line would first need a guide that prints it)
+
+## Reader check 26 December 2026
+
+Checked in a fresh clone of claude/desk-card-check-a-place-20261226 at 59886ce (/tmp/reader-desk-card-check-a-place); no file of the repository changed. quotecheck --slug desk-card-check-a-place again printed only "no built page ... ?/? found" (the card is a PDF; read with pdftotext). On the guide the card opens, check-illinois-inspection-records: 18/18 found. The rebuilt card PDF prints the new tools/desk_cards.mjs text; the built guide page prints the new build-guides.py note.
+
+- C1, card: "Where an Illinois nursing home's or assisted living's public record is and how to read it, on one free page. It names no place and recommends none." Source: the sheet's title, "How to check a nursing home or assisted living yourself, from public records", and its sections A NURSING HOME and ASSISTED LIVING (memory care: "check that record as above"; independent living: no state inspection record; supportive living: "not licensed under that law and will not be on that list"). Same scope: the card now claims only nursing homes and assisted living in Illinois, which is what the sheet covers.
+- C2, guide download note on /guides/check-illinois-inspection-records/: "A one-page PDF of where each record is and how to read it, from this page and the site's nursing home guide. No email or sign-up." Source: tools/check_a_place_sheet.mjs SENTENCES, 27 lines from check-illinois-inspection-records and one, "The Department's Nursing Home Hotline, 800-252-4343, runs 24 hours a day.", from nursing-homes-evanston ("Nursing Homes and Short-Term Rehab in Evanston, IL", last reviewed 13 December 2026), where it appears once. IDPH Nursing Homes, today: "The Department's 24-hour a day Nursing Home Hotline (800-252-4343) receives nearly 19,000 calls ...". Same scope: provenance is now stated correctly. Nit, not a defect: the site has about 19 guides on nursing homes, so "the site's Evanston nursing homes guide" would name it more exactly.
+- Links (rule d): /downloads/check-a-place-yourself.pdf, /guides/check-illinois-inspection-records/ and /guides/nursing-homes-evanston/ exist on main; the guide URL with ?ref=card-check returns 200 live.
+- R1 was not applied, and the worker gave a reason (the sheet prints only sentences from live guides). It is still open as an Improve item and does not block publication.
+
+Corrections verified
+Reader: agent in cse_014eaiSbBvxBM78zqZKUdxHV

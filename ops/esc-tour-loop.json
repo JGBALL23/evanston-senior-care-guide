@@ -642,28 +642,6 @@
    "progress": "26 Dec (cse_014eaiSbXzCWoejHYrktHVvX): part 1 done. The 12 prepared notes to answerers dated 29 Dec to 11 Jan were matched to what each organisation keeps (ops/operator/answerers_keeps.json). Business question replaces the yes-or-no note question in nfa-0108, nfa-0109, nfa-0110, nfa-0111, nfa-0114, nfa-0117 (home care x3, PACE, move manager, law firm); desk question in ans-0108 (both variants, replacing its yes-or-no) and ans-0115 (replacing 'Nothing is asked in return.'). Unchanged with the reason: nfa-0102 and nfa-0107 (programme office; unreadable desk), nfa-0113 (resource page: the lesson asks nothing new), ans-0114 (directory: its own listing process). One question per message holds. Notes of 28 Dec left as dated. Part 2 waits for answers: the table 'What they told us' in ops/research/professionals-hand-it-on-unprompted-2026-12-26.md, read from 31 Dec (sends from 29 Dec); five answers are enough to change the sheets."
   },
   {
-   "id": "ACQ-1826",
-   "task": "DESK CARDS FOR THE NEXT TWO SHEETS. Once #559 (desk cards, tools/desk_cards.mjs) and the sheets of #555 (senior-living-evanston-where-to-look.pdf) and #558 (check-a-place-yourself.pdf) are on main: add a CARDS entry for each (the question in the family's words as the page that offers the sheet prints it, its own card- ref tag, Checked on / Good through from the sheet's own dates via tools/sheet_dates.mjs, the What this is box), add the dates line and box to those two sheets, offer the cards on /for-organizations/, extend tools/test_desk_cards_pdf.py; one review pull request cut from main, then the independent reader. The Evanston card leads to /senior-living-evanston/, which names communities: check it against ops/operator/disclosure-policy.md (rule 2) before building, and if the employment sentence would be needed, record that as a decision instead of building that card.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:desk-cards-next-sheets",
-   "priority": 2,
-   "evidence": "PR #559 (26 Dec 2026, ACQ-1817) built cards only for the two sheets on main; #555 and #558 were open and PRs are not stacked; owner 26 Dec 2026 'Make the resource genuinely valuable enough that distributing it makes their own jobs easier.'; ops/operator/answerers.md 24 Dec: 9 organisations keep a desk.",
-   "expected_tour_acquisition_value": "The two sheets closest to a choosing family (where to look in Evanston; how to check a place) stand at the desks that keep a place for families; counted by visits on the card- tags by week (ACQ-1820).",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "Cards, dates and box for both sheets built with tests in one review pull request from main, reviewed by the independent reader.",
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-26T15:16Z",
-   "not_before_utc": "2026-12-26T22:50Z",
-   "waiting_for": "nothing: #567 (the desk cards), #555 and #558 are on main since 26 Dec (see supervising_session_note)",
-   "supervising_session_note": "26 Dec 2026, 22:50Z, the supervising session: WHAT THIS TASK WAITED FOR IS ON MAIN. #555 and #558 went in with package 556 (live 15:32Z); the desk cards are on main as #567 (your re-cut of #559, merged 22:44Z as 5ff78e1d; #559 is closed unmerged, so git log will not show it). TWO THINGS FOR THE BUILD. (1) The box reads 'No sign-up needed.' as in #567; the two phrases left out of #559 stay out until the owner answers. (2) THE EVANSTON CARD IS A DECISION, AS THIS TASK ALREADY SAYS, and here is why, so that it is recorded rightly: today /senior-living-evanston/ names no community, so a link to it is a general communication. But a card is printed and stays on a desk until its Good through date, and when the owner releases the page that names communities, a link to it needs the employment sentence (it would lead to a page whose next step can be the tour request at his employer). So do not build the Evanston card as a general printable: record it as a decision for the owner with the two ways it could go (a card that carries the employment sentence from the first day; or no card until he has decided on the named page), and build the check-a-place card, which has no such question. Like the Evanston sheet's generator, anything built for that page refuses when names_published is true."
-  },
-  {
    "id": "ACQ-1827",
    "task": "THE DESK CARD IN THE NEXT MESSAGE TO EACH DESK. Once #559 is on main and the cards answer at /downloads/desk-card-who-to-call.pdf and /downloads/desk-card-discharge-questions.pdf (curl 200, application/pdf): in the next message already prepared for each organisation that keeps a desk (ops/operator/answerers.md: 9 desks; the prepared steps of 29 Dec to 11 Jan in ops/operator), replace the offer of a stack of sheets by the card that fits its desk (who to call for a senior centre, township or library desk; the discharge card for a hospital, rehabilitation or care-management desk), in one sentence: what it is, that it renews itself through its code, and its link. Nothing extra is sent; one message per organisation stays one; ACQ-1819's one question stays the only question; his rules of 22 and 24 Dec and the default disclosure stand. Record per organisation the card offered and the tag it will show (card-wtc, card-dc), so ACQ-1820's tags_active can count a desk that sends families in two different weeks.",
    "workstream": "distribution",
@@ -763,22 +741,23 @@
    "progress": "26 Dec 2026 (cse_014eaiSePGANvstXCPGf1V6P): (1) done in review PR #565, commit 1fc4df2: title 'Memory Care Facilities in Evanston, IL: How to Check, Compare and Pay', first heading and description ('memory care facilities and communities'); guide checks pass; checked by an independent reader (ops/reviews/memory-care-evanston-title.md: Corrections verified). (2) NOT done: the sentence on /assisted-living-evanston/ is the one PR #564 adds; it is edited once #564 is merged (not stacked on another session's PR). LEFT: (2) after #564 merges; the next two Search Console reads (period ending after the merge) for the six searches and the two 'near me' searches."
   },
   {
-   "id": "ACQ-1850",
-   "task": "Verify the corrections to desk-card-check-a-place (commit 59886ce on claude/desk-card-check-a-place-20261226, PR #568)",
+   "id": "ACQ-1851",
+   "task": "OWNER DECISION: a desk card for /senior-living-evanston/ (the sheet senior-living-evanston-where-to-look.pdf). Today the page names no community, but a printed card stays on a desk until its Good through date, and once the owner releases the named page a link to it needs the employment sentence. Two ways: (a) a card that carries the employment sentence from the first day; (b) no card until he has decided on the named page. Recommendation: (b), because it costs nothing now and the check-a-place card (#568) already serves the 'which place' question with no names.",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:desk-card-check-a-place:59886ce",
-   "priority": 1,
-   "evidence": "ops/reviews/desk-card-check-a-place.md C1, C2; commit 59886ce",
-   "expected_tour_acquisition_value": "quality gate before publication",
+   "key": "decision:desk-card-evanston",
+   "priority": 3,
+   "evidence": "ACQ-1826 supervising_session_note 26 Dec 2026; ops/operator/disclosure-policy.md rule 2; data/evanston-communities.json names_published false",
+   "expected_tour_acquisition_value": "A card at the desks for the page closest to a choosing family, once the disclosure question is settled.",
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
+   "done_when": "The owner chooses (a) or (b); with (a) the card is built in a review PR with the employment sentence.",
    "impact": 3,
-   "confidence": 4,
+   "confidence": 3,
    "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-26T23:11Z"
+   "status": "waiting_on_owner",
+   "found_utc": "2026-12-26T23:12Z",
+   "waiting_for": "His choice (a) or (b) for a desk card to /senior-living-evanston/, in the next package cut."
   }
  ],
  "completed": [
@@ -47999,6 +47978,63 @@
    },
    "done_utc": "2026-12-26T23:11Z",
    "minutes": 7
+  },
+  {
+   "id": "ACQ-1850",
+   "task": "Verify the corrections to desk-card-check-a-place (commit 59886ce on claude/desk-card-check-a-place-20261226, PR #568)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:desk-card-check-a-place:59886ce",
+   "priority": 1,
+   "evidence": "ops/reviews/desk-card-check-a-place.md C1, C2; commit 59886ce",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-26T23:11Z",
+   "result": "Second independent reader (agent in this session) re-read C1 and C2 of 59886ce against the sheet and the two guides (IDPH hotline page re-read live 26 Dec): same scope for both. Packet line: Corrections verified. R1 stays a recommended addition (needs a live guide sentence first). PR #568 is ready for the daily package.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/desk-card-check-a-place.md"
+   },
+   "done_utc": "2026-12-26T23:12Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1826",
+   "task": "DESK CARDS FOR THE NEXT TWO SHEETS. Once #559 (desk cards, tools/desk_cards.mjs) and the sheets of #555 (senior-living-evanston-where-to-look.pdf) and #558 (check-a-place-yourself.pdf) are on main: add a CARDS entry for each (the question in the family's words as the page that offers the sheet prints it, its own card- ref tag, Checked on / Good through from the sheet's own dates via tools/sheet_dates.mjs, the What this is box), add the dates line and box to those two sheets, offer the cards on /for-organizations/, extend tools/test_desk_cards_pdf.py; one review pull request cut from main, then the independent reader. The Evanston card leads to /senior-living-evanston/, which names communities: check it against ops/operator/disclosure-policy.md (rule 2) before building, and if the employment sentence would be needed, record that as a decision instead of building that card.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:desk-cards-next-sheets",
+   "priority": 2,
+   "evidence": "PR #559 (26 Dec 2026, ACQ-1817) built cards only for the two sheets on main; #555 and #558 were open and PRs are not stacked; owner 26 Dec 2026 'Make the resource genuinely valuable enough that distributing it makes their own jobs easier.'; ops/operator/answerers.md 24 Dec: 9 organisations keep a desk.",
+   "expected_tour_acquisition_value": "The two sheets closest to a choosing family (where to look in Evanston; how to check a place) stand at the desks that keep a place for families; counted by visits on the card- tags by week (ACQ-1820).",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Cards, dates and box for both sheets built with tests in one review pull request from main, reviewed by the independent reader.",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-26T15:16Z",
+   "not_before_utc": "2026-12-26T22:50Z",
+   "waiting_for": "nothing: #567 (the desk cards), #555 and #558 are on main since 26 Dec (see supervising_session_note)",
+   "supervising_session_note": "26 Dec 2026, 22:50Z, the supervising session: WHAT THIS TASK WAITED FOR IS ON MAIN. #555 and #558 went in with package 556 (live 15:32Z); the desk cards are on main as #567 (your re-cut of #559, merged 22:44Z as 5ff78e1d; #559 is closed unmerged, so git log will not show it). TWO THINGS FOR THE BUILD. (1) The box reads 'No sign-up needed.' as in #567; the two phrases left out of #559 stay out until the owner answers. (2) THE EVANSTON CARD IS A DECISION, AS THIS TASK ALREADY SAYS, and here is why, so that it is recorded rightly: today /senior-living-evanston/ names no community, so a link to it is a general communication. But a card is printed and stays on a desk until its Good through date, and when the owner releases the page that names communities, a link to it needs the employment sentence (it would lead to a page whose next step can be the tour request at his employer). So do not build the Evanston card as a general printable: record it as a decision for the owner with the two ways it could go (a card that carries the employment sentence from the first day; or no card until he has decided on the named page), and build the check-a-place card, which has no such question. Like the Evanston sheet's generator, anything built for that page refuses when names_published is true.",
+   "result": "PR #568 (claude/desk-card-check-a-place-20261226, cut from main 5ff78e1): desk card 'Which place is good?' for check-a-place-yourself.pdf (code to /guides/check-illinois-inspection-records/?ref=card-check), that guide now offers the sheet, Checked on/Good through and What this is box on check-a-place-yourself.pdf (3 Dec 2026 / 3 Mar 2027) and senior-living-evanston-where-to-look.pdf (19 Dec 2026 / 19 Mar 2027), /for-organizations/ question line and third card, test_desk_cards_pdf extended. Suites: test.js 840/840, check-guides 12826/0, simple_first 383/383, all pdf tests PASS, QR decoded. Reader: publish-ready after corrections; C1, C2 applied (59886ce) and verified. Evanston card NOT built: recorded as an owner decision (ACQ-1851), per the supervising session's note.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "568"
+   },
+   "lesson": "A card's code must open a page that offers its sheet; check-illinois-inspection-records did not, so the build added the download link there (placed after the tour checklist block: check-guides.js compares the first dl-cta on the page with the homepage's).",
+   "done_utc": "2026-12-26T23:12Z"
   }
  ],
  "blocked": [],
@@ -48009,7 +48045,7 @@
   "picked": "ACQ-1827 waiting_on_owner; ACQ-1848 done",
   "why": "Worked: #559 re-cut on main as #567, reader-verified; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec or merge of #567"
  },
- "last_verified_action": "ACQ-1849 done 2026-12-26T23:11Z: Independent reader (agent in this session) reviewed PR #568 at 62bde5f: packet ops/reviews/desk-card-check-a-place.md. Quotations checked: 0. Claims scope-chec…",
+ "last_verified_action": "ACQ-1826 done 2026-12-26T23:12Z: PR #568 (claude/desk-card-check-a-place-20261226, cut from main 5ff78e1): desk card 'Which place is good?' for check-a-place-yourself.pdf (code to /guides/chec…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49107,21 +49143,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbBvxBM78zqZKUdxHV",
-   "utc": "2026-12-26T23:11Z",
+   "utc": "2026-12-26T23:12Z",
    "since_utc": "2026-12-26T22:57Z",
    "stock_ready_start": 65,
-   "productive_min": 7,
+   "productive_min": 9,
    "deliverables": [
-    "review_packet:ops/reviews/desk-card-check-a-place.md"
+    "review_packet:ops/reviews/desk-card-check-a-place.md",
+    "verification:ops/reviews/desk-card-check-a-place.md",
+    "pr:568"
    ],
    "time_s": {
-    "tasks": 845
+    "tasks": 953
    },
-   "mark_utc": "2026-12-26T23:11:05Z",
-   "current": {
-    "what": "ACQ-1850",
-    "since_utc": "2026-12-26T23:11Z"
-   }
+   "mark_utc": "2026-12-26T23:12:53Z"
   },
   "monitor": {
    "last_utc": "2026-12-26T20:31Z"
