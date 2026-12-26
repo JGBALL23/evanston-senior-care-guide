@@ -624,28 +624,6 @@
    "decision": "26 Dec 2026, the supervising session: this is not a decision for the owner. Bringing 22 stale assertions of a test script into line with the result page as it is live changes nothing a visitor sees, and no rule of his reserves test maintenance. THE SUPERVISING SESSION TAKES (a): it rewrites the 22 assertions to the live result page from the worker's branch claude/browser-test-audience-20261226 (commit c516400), each one held against the page as built and against the words he approved (the disclosure, the consent sentence, the Westminster Place card), opens a review pull request and has it read before it goes into a package. Until then tools/simple_first_check.mjs and check-guides.js are the gates, as now."
   },
   {
-   "id": "ACQ-1814",
-   "task": "POST TEXTS THAT SEND A CHOOSING FAMILY TO THE EVANSTON PAGE. Once /senior-living-evanston/ is live (#554), write post texts for the operator for the town groups with the best yield (Evanston first, then Skokie and the North Shore groups in state.json venues): one concrete question a family choosing assisted living, memory care or a nursing home in Evanston can act on this week (for example: check the State's record or Medicare's list before a tour, with the count and the date the page prints), the town in the first sentence, the disclosure the policy gives for a Facebook post, the link last with its tag. Never 'best', 'we match', 'we arrange tours' or a list of communities while the named page is held. Within the operator's posting cap and the venue rules in state.json.",
-   "workstream": "distribution",
-   "lane": "distribution",
-   "source": "plan",
-   "key": "distribution:evanston-page-posts",
-   "evidence": "Constraint evidence (STATUS.constraint, 26 Dec 2026): town Facebook posts brought the most visitors per attempt (34 of 57 qualified visits in the first 26 days). Owner, 25 Dec 22:15 Chicago: 'Now prioritize acquiring families actively searching for facilities.' No ready post text links /senior-living-evanston/ (growth.json, 26 Dec). #554 (open, two readers) creates the page; #555 adds its one-page sheet.",
-   "expected_tour_acquisition_value": "Moves qualified visitors at a decision onto the one page built for them; read as loads of /senior-living-evanston/ (ACQ-1808) and tour-form views by channel.",
-   "impact": 4,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "not_before_utc": null,
-   "done_when": "At least two post texts in ops/growth.json (status ready) for named venues, each passing disclosure_check (kind fb), linking /senior-living-evanston/ with a tag, written only after the page answers 200.",
-   "score": 6.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-26T12:28Z",
-   "progress": "Added 26 Dec by plan (distribution). Waits for /senior-living-evanston/ to answer 200 (#554).",
-   "note": "26 Dec 16:3xZ: condition met: #554 merged 15:17Z and /senior-living-evanston/ answers 200."
-  },
-  {
    "id": "ACQ-1819",
    "task": "ONE FITTED QUESTION IN EACH ANSWER ALREADY PLANNED, AND THE ANSWERS KEPT AS EVIDENCE. The owner, 26 Dec: 'Leverage our existing 52 relationships. Investigate their workflows, unmet needs and reasons they might hesitate to recommend us.' Nothing extra is sent: the next message already prepared for each organisation that answered (ops/operator/answerers.md, the prepared steps of 29 Dec to 11 Jan) carries one question, chosen by what the organisation keeps. A DESK: 'When a family asks you where to start with senior living, what do you hand them or tell them today?' A BUSINESS THAT MEETS FAMILIES (home care, elder law, a move manager): 'Is there anything that would keep you from putting a page like this in a client's folder?' A RESOURCE PAGE OR A NEWSLETTER: the question the lesson of 24 Dec already gives it. Never two questions in one message; his rules of 22 and 24 Dec stand (one relevant follow-up, declines and opt-outs for good, no implied endorsement). Keep each answer in a table in ops/research/professionals-hand-it-on-unprompted-2026-12-26.md under 'What they told us': kind of organisation, what it hands a family today, what it lacks, what would stop it, in a few of its own words, no person named. Five answers are enough to change the sheets; do not wait for more.",
    "workstream": "distribution",
@@ -47565,6 +47543,41 @@
    ],
    "done_utc": "2026-12-26T16:23Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1814",
+   "task": "POST TEXTS THAT SEND A CHOOSING FAMILY TO THE EVANSTON PAGE. Once /senior-living-evanston/ is live (#554), write post texts for the operator for the town groups with the best yield (Evanston first, then Skokie and the North Shore groups in state.json venues): one concrete question a family choosing assisted living, memory care or a nursing home in Evanston can act on this week (for example: check the State's record or Medicare's list before a tour, with the count and the date the page prints), the town in the first sentence, the disclosure the policy gives for a Facebook post, the link last with its tag. Never 'best', 'we match', 'we arrange tours' or a list of communities while the named page is held. Within the operator's posting cap and the venue rules in state.json.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "distribution:evanston-page-posts",
+   "evidence": "Constraint evidence (STATUS.constraint, 26 Dec 2026): town Facebook posts brought the most visitors per attempt (34 of 57 qualified visits in the first 26 days). Owner, 25 Dec 22:15 Chicago: 'Now prioritize acquiring families actively searching for facilities.' No ready post text links /senior-living-evanston/ (growth.json, 26 Dec). #554 (open, two readers) creates the page; #555 adds its one-page sheet.",
+   "expected_tour_acquisition_value": "Moves qualified visitors at a decision onto the one page built for them; read as loads of /senior-living-evanston/ (ACQ-1808) and tour-form views by channel.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "not_before_utc": null,
+   "done_when": "At least two post texts in ops/growth.json (status ready) for named venues, each passing disclosure_check (kind fb), linking /senior-living-evanston/ with a tag, written only after the page answers 200.",
+   "score": 6.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-26T12:28Z",
+   "progress": "Added 26 Dec by plan (distribution). Waits for /senior-living-evanston/ to answer 200 (#554).",
+   "note": "26 Dec 16:3xZ: condition met: #554 merged 15:17Z and /senior-living-evanston/ answers 200.",
+   "result": "Two post texts in ops/growth.json, status ready, both linking /senior-living-evanston/ with a tag, written after the page answered 200 (26 Dec, package #556): P-HUB-EVSK for Evanston/Skokie (Chicago) neighbors, or Everything Evanston, for the first day an Evanston group is open (both have a pending post: fb-evsk-1202 since 2 Dec, Everything Evanston since 13 Nov); P-HUB-RP for Rogers Park News (49.5K members, next to Evanston) on Thu 7 Jan after 16:30Z, with the two source links its rule asks for, row added to ops/operator/NEXT.md. Town in the first sentence; one concrete step (look each place up on the State's list or Medicare's before the tour) with the counts 4, 3 and 8 and the read dates as the live page prints them; no community named, no 'best', no tour claim. disclosure_check --kind fb PASS for both (general case while the named page is held, per the supervising session's note on ACQ-1811). Not posted.",
+   "deliverable": {
+    "type": "post_text",
+    "ref": "ops/growth.json P-HUB-EVSK, P-HUB-RP"
+   },
+   "sources": [
+    "https://evanstonseniorcareguide.com/senior-living-evanston/ (200, 26 Dec)",
+    "https://llcs.dph.illinois.gov/s/facility-lookup (200, 26 Dec)",
+    "https://www.medicare.gov/care-compare/ (200, 26 Dec)"
+   ],
+   "lesson": "No Evanston Facebook group is open while two old posts stay pending; the Evanston page's first posts go to the adjacent-neighbourhood group with sources (Rogers Park) and wait for the Evanston groups.",
+   "done_utc": "2026-12-26T16:26Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -47575,7 +47588,7 @@
   "picked": "ACQ-1830 done, ACQ-1831 done, ACQ-1759 done, ACQ-1832 done, ACQ-1833 done",
   "why": "Worked: family-facing tags on 14 distributor notes, personalized-sheet option PR #560, live-guide records additions PR #561 (reader-verified); stopped: context-full; resume: next session takes operator stock (due, fill first 28 Dec)"
  },
- "last_verified_action": "ACQ-1824 done 2026-12-26T16:23Z: Review PR #562 against main (branch claude/hub-check-a-place-link-20261226, one commit): /senior-living-evanston/ now links /downloads/check-a-place-yourself.p…",
+ "last_verified_action": "ACQ-1814 done 2026-12-26T16:26Z: Two post texts in ops/growth.json, status ready, both linking /senior-living-evanston/ with a tag, written after the page answered 200 (26 Dec, package #556): …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48673,16 +48686,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScHteNNaCw6nFC8pZ9",
-   "utc": "2026-12-26T16:23Z",
+   "utc": "2026-12-26T16:26Z",
    "since_utc": "2026-12-26T16:21Z",
    "stock_ready_start": 62,
    "time_s": {
-    "tasks": 151
+    "tasks": 300
    },
-   "mark_utc": "2026-12-26T16:23:31Z",
-   "productive_min": 2,
+   "mark_utc": "2026-12-26T16:26:00Z",
+   "productive_min": 3,
    "deliverables": [
-    "pr:#562"
+    "pr:#562",
+    "post_text:ops/growth.json P-HUB-EVSK, P-HUB-RP"
    ]
   },
   "monitor": {

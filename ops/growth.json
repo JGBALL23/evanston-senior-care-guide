@@ -1035,7 +1035,6 @@
   ]
  },
  "log": [
-  "2026-12-04 worker: F697 Deerfield: em-1211d prepared (Patty Turner Center Social Services via the Park District general inbox); West Deerfield Township in orgs as hold",
   "2026-12-04 worker: F700 New Trier Extension in orgs as watch (no instructor-proposal route readable)",
   "2026-12-04 worker: F721 Sounds Good! Choir (Good Memories, Evanston) proposal em-1211g ready for the operator",
   "2026-12-04T09:35Z worker cse_014eaiSbcjSX3eRNbA8Dc6fv: PJ08 planner offer ready for SUAA NEIU chapter (em-1210u, new class retiree associations), ops/proposals/suaa-neiu-chapter-planner.md",
@@ -1078,7 +1077,8 @@
    "utc": "2026-12-26T12:17Z",
    "by": "cse_014eaiScwLQZz6cy1GwqXWcC",
    "what": "ACQ-1652: 15 answerer notes ans-0101..0115 ready (28 Dec to 5 Jan), 8 nfa notes folded in and marked superseded; 10 keepers without a note, reasons in ops/proposals/answerers-to-listings-2026-12-28.md"
-  }
+  },
+  "2026-12-26T16:45Z ESCG worker cse_014eaiScHteNNaCw6nFC8pZ9: ACQ-1814, two post texts for /senior-living-evanston/ (P-HUB-EVSK, P-HUB-RP), disclosure_check fb PASS, status ready"
  ],
  "ready": [
   {
@@ -21611,6 +21611,57 @@
    "supersedes": null,
    "measure": "listing seen on the keeper's page at the reads of 15 and 31 Jan 2027; ans- tagged visits",
    "note": "disclosure_check PASS (reply); similarity_guard ok (15 of 15); every 'what your answer changed' sentence read on the live site 26 Dec 2026"
+  },
+  {
+   "type": "post_text",
+   "for": "operator",
+   "status": "ready",
+   "form": "A: text with the link last",
+   "landing": "/senior-living-evanston/",
+   "lane": "distribution",
+   "hook": "choosing a place in Evanston: look each one up on the State's list or Medicare's before the tour (the counts and read dates the live page prints)",
+   "measure": "genuine visitors with the tag at +48 h and +7 days, and assessment starts, tour-form views and tour requests among them (cloud.json metrics.per_tag); loads of /senior-living-evanston/ that day",
+   "claims_checked": "26 Dec 2026 16:4xZ: live /senior-living-evanston/ read by curl (200, package #556 merged 15:17Z). Word for word on the page: 'Illinois licenses assisted living.', 'The State's list shows 4 licensed establishments with an Evanston address (read 19 December 2026)', memory care 'shows as an Alzheimer's Special Care Program. The record lists one at 3 Evanston establishments', 'Medicare's list shows 8 nursing homes with an Evanston address (read 25 December 2026). Each has Medicare's own overall rating, from one to five stars; it changes', and the three before-you-go questions. The two source URLs are the page's own links (both 200 on 26 Dec). The post names no community.",
+   "checks": "disclosure_check.py --kind fb, 26 Dec 2026: PASS. Case C (general): while the named page is held, /senior-living-evanston/ names no community and links no tour request; its own disclosure states the employment where it names Westminster Place (supervising session's note on ACQ-1811, 26 Dec). When the owner releases the named page, a link to it needs the employment sentence: re-check before posting.",
+   "disclosure_case": "C: general (read by curl 2026-12-26)",
+   "disclosure_case_utc": "2026-12-26",
+   "evidence": "Scorecard, 25 Dec: searches by families choosing a place near Evanston 271 impressions, 0 clicks; Facebook is the largest named source of qualified visitors (27 of 101 in 28 days to 21 Dec). The page went live 26 Dec 15:17Z.",
+   "source": "task ACQ-1814, ESCG worker cse_014eaiScHteNNaCw6nFC8pZ9, 2026-12-26",
+   "created_utc": "2026-12-26T16:45Z",
+   "action_id": "P-HUB-EVSK",
+   "venue": "Evanston/Skokie (Chicago) neighbors (group:280339146984145); if that group still has fb-evsk-1202 pending, Everything Evanston (group:535636991652468, Mondays and Fridays) once its own pending post is resolved",
+   "tag": "fb-evsk-<MMDD>-sle",
+   "tag_rule": "replace <MMDD> with the posting date (for Everything Evanston use fb-ee-<MMDD>-sle); lowercase letters, digits and hyphens only, at most 24 characters",
+   "use_when": "the first day an Evanston group is open: fb-evsk-1202 (pending since 2 Dec) is resolved, or Everything Evanston's 13 Nov post is; never beside a pending post; re-read the group's rules that day; within the posting cap",
+   "not_before_utc": "2026-12-27T14:00Z",
+   "not_after_utc": "2027-02-28T23:00Z",
+   "text": "For Evanston families choosing assisted living, memory care or a nursing home for a parent: before you book a tour, look each place up on the public record.\n\nIllinois licenses assisted living, and the State's list shows 4 licensed establishments with an Evanston address; its record lists an Alzheimer's Special Care Program (memory care) at 3 of them. Medicare's list shows 8 nursing homes with an Evanston address, each with Medicare's own star rating. Ratings change, so read the current record before you decide. (The State's list was read on 19 December, Medicare's on 25 December.)\n\nThen ask each place three things before you go: whether it is taking new residents at the level of care you need, how long the wait is, and what the full monthly price includes.\n\nI put where each list is, and what to check for each kind of care, on one free page. Nothing on it is ranked, and it asks for no name or email.\n\nI run Evanston Senior Care Guide, an independent educational resource; it currently receives no referral fees or commissions.\n\nhttps://evanstonseniorcareguide.com/senior-living-evanston/?ref=fb-evsk-MMDD-sle",
+   "chars": 1120
+  },
+  {
+   "type": "post_text",
+   "for": "operator",
+   "status": "ready",
+   "form": "A: text with the link last",
+   "landing": "/senior-living-evanston/",
+   "lane": "distribution",
+   "hook": "choosing a place in Evanston: look each one up on the State's list or Medicare's before the tour (the counts and read dates the live page prints)",
+   "measure": "genuine visitors with the tag at +48 h and +7 days, and assessment starts, tour-form views and tour requests among them (cloud.json metrics.per_tag); loads of /senior-living-evanston/ that day",
+   "claims_checked": "26 Dec 2026 16:4xZ: live /senior-living-evanston/ read by curl (200, package #556 merged 15:17Z). Word for word on the page: 'Illinois licenses assisted living.', 'The State's list shows 4 licensed establishments with an Evanston address (read 19 December 2026)', memory care 'shows as an Alzheimer's Special Care Program. The record lists one at 3 Evanston establishments', 'Medicare's list shows 8 nursing homes with an Evanston address (read 25 December 2026). Each has Medicare's own overall rating, from one to five stars; it changes', and the three before-you-go questions. The two source URLs are the page's own links (both 200 on 26 Dec). The post names no community.",
+   "checks": "disclosure_check.py --kind fb, 26 Dec 2026: PASS. Case C (general): while the named page is held, /senior-living-evanston/ names no community and links no tour request; its own disclosure states the employment where it names Westminster Place (supervising session's note on ACQ-1811, 26 Dec). When the owner releases the named page, a link to it needs the employment sentence: re-check before posting.",
+   "disclosure_case": "C: general (read by curl 2026-12-26)",
+   "disclosure_case_utc": "2026-12-26",
+   "evidence": "Scorecard, 25 Dec: searches by families choosing a place near Evanston 271 impressions, 0 clicks; Facebook is the largest named source of qualified visitors (27 of 101 in 28 days to 21 Dec). The page went live 26 Dec 15:17Z.",
+   "source": "task ACQ-1814, ESCG worker cse_014eaiScHteNNaCw6nFC8pZ9, 2026-12-26",
+   "created_utc": "2026-12-26T16:45Z",
+   "action_id": "P-HUB-RP",
+   "venue": "Rogers Park News (group:RogersParkNeighborhoodNews)",
+   "tag": "fb-rp-0107-sle",
+   "use_when": "Thu 7 Jan 2027 after 16:30Z, only if hol-rp-1223 and hol-rp-1230 are resolved (approved or declined), nothing is pending there and 7 days have passed since the last post; re-read the group's rules that day (verifiable information with sources: the two source links are in the text)",
+   "not_before_utc": "2027-01-07T16:30Z",
+   "not_after_utc": "2027-01-31T23:00Z",
+   "text": "Rogers Park families looking at senior living for a parent next door in Evanston: before you book a tour, look each place up on the public record. Both lists are free to search.\n\n1. Assisted living and memory care: the Illinois Department of Public Health licenses assisted living. Its list shows 4 licensed establishments with an Evanston address, and its record lists an Alzheimer's Special Care Program (memory care) at 3 of them (read 19 December). Source: https://llcs.dph.illinois.gov/s/facility-lookup\n2. Nursing homes and short-term rehab: Medicare's list shows 8 nursing homes with an Evanston address, each with Medicare's own star rating (read 25 December). Ratings change, so read the current record before you decide. Source: https://www.medicare.gov/care-compare/\n3. Then ask each place three things before you go: whether it is taking new residents at the level of care you need, how long the wait is, and what the full monthly price includes.\n\nThe free page I wrote puts both lists and what to check for each kind of care in one place. Nothing on it is ranked.\n\nI run Evanston Senior Care Guide, an independent educational resource; it currently receives no referral fees or commissions.\n\nhttps://evanstonseniorcareguide.com/senior-living-evanston/?ref=fb-rp-0107-sle",
+   "chars": 1283
   }
  ]
 }
