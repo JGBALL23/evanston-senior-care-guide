@@ -48020,16 +48020,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeShXka678teKpyvVw",
-   "utc": "2026-12-26T00:53Z",
+   "utc": "2026-12-26T00:55Z",
    "since_utc": "2026-12-26T00:33Z",
    "stock_ready_start": 56,
    "time_s": {
     "planning": 135,
     "tasks": 1065,
-    "stock": 7
+    "stock": 7,
+    "discovery: nothing found": 130
    },
-   "mark_utc": "2026-12-26T00:53:07Z",
-   "productive_min": 7,
+   "mark_utc": "2026-12-26T00:55:17Z",
+   "productive_min": 9,
    "deliverables": [
     "verification:ops/reviews/illinois-medicaid-immigrant-parent-care.md (Reader check 2026-12-26)",
     "verification:ops/reviews/illinois-medicaid-immigrant-parent-care.md (Reader check 2026-12-26, commit fcb04ab)",
@@ -60570,6 +60571,16 @@
    "empty_streak": 2,
    "log": [
     {
+     "utc": "2026-12-26T00:55Z",
+     "run": "cse_014eaiSeShXka678teKpyvVw",
+     "key": "quality-phone-numbers-vs-sources-1226",
+     "avenue": "quality",
+     "lane": null,
+     "candidates": 63,
+     "added": 0,
+     "result": "26 Dec: new check (ops/tools/phone_check.py) of every phone number in the 152 main guides against their cited pages (728; 198 unreadable from here). 63 numbers not on a readable cited page: 59 rest on unreadable hosts (City of Evanston, townships, IDHS, Des Plaines police), 2 on an XFA PDF (HFS 2378M), 1 consistent (l…"
+    },
+    {
      "utc": "2026-12-25T21:33Z",
      "run": "cse_014eaiSePAhrhqSwj5CEHPvV",
      "key": "quality-guide-vs-keeper-findings-1225",
@@ -62101,17 +62112,6 @@
      "candidates": 1,
      "added": 0,
      "result": "4 Dec 2026: stephenministries.org What Is a Stephen Minister and Stephen Minister Training (modules on long-term care, aging and community resources); episcopalassetmap.org St. Matthew's Evanston lists Stephen Ministry. New referrer class recorded as map item D-stephen-ministry (watch). No proposal: growth.json ready_…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T19:38Z",
-     "run": "cse_014eaiSd1TDdDTmoGaxNTKFB",
-     "key": "frontier-f901",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: nationalmssociety.org MS Navigator and home-care-housing-guide pages return 200 but render by script (no text via curl or web fetch); old housing and chapter paths 404. Housing help appears to run through navigators, not a public link list. Watch: reopens when the housing guide is readable or an MS and sen…",
      "verdict": "watch"
     }
    ],
