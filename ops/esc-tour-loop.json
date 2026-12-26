@@ -512,23 +512,6 @@
    "progress": "24 Dec 2026 (cse_014eaiSbcPcXfd4J8zpr9eVe): blocked; no read attempted past the bot check."
   },
   {
-   "id": "ACQ-1652",
-   "task": "FIFTY-TWO ORGANISATIONS ANSWERED AND TWO LIST THE GUIDE: ASK THE ONES THAT KEEP A PLACE FOR FAMILIES, ONCE, WITH THE PAGE THAT MAKES IT EASY. FACT (ops/operator/answerers.md): 37 answering organisations are not closed; 25 keep something a family sees (a resource page 7, a directory 2, a newsletter 7, a desk 9). FACT: until today the guide had no page for an organisation that wants to share it; pull request 489 is that page (words to copy, the sheets, which page for which situation, how to report a wrong line). The owner, 24 Dec: 'Make sharing our resources as effortless as possible for organizations.' and, the same evening, names '52 responding organizations producing only two confirmed external listings' as a weakness to work on. DO, for the first sending day after that page is live (Monday 28 Dec): one note in each keeper's own thread, written for that organisation: what its answer changed on the page (the line, in one sentence); the page for organisations with the one thing that fits what it keeps (the words for a resource page, the paragraph for a newsletter, the sheet for a desk); that nothing is asked in return and nothing is promised; the default line. Bring the notes already prepared for 29 Dec (nfa) into the same round where their thread is ready, and write the missing ones; an organisation that said no or asked not to be written to gets none; a thread about a regulator's request, a complaint or a text under the owner's name is left to the supervising session. Each is an item for the operator in ops/growth.json with its thread. THEN THE READ: every keeper's public page in ops/research/placement_watch.json, read on 15 and 31 Jan; a page that lists the guide is entered in scoreboard.outside_links the day it is read, so that the scorecard's line 3 moves only on a page that was seen.",
-   "workstream": "partnerships",
-   "lane": "distribution",
-   "source": "supervisor",
-   "key": "answerers-to-listings-20261228",
-   "priority": 1,
-   "evidence": "ops/operator/answerers.md (24 Dec): 37 open answerers, 25 with a place for families; visits on their tags 0. python3 -I ops/operator/verify_funnel.py: 592 emails, 61 answers from 52 organisations, 2 public pages list the guide. ops/strategy/trajectory.json: 4 such pages by 31 Jan on path A.",
-   "expected_tour_acquisition_value": "A listing on a page families already use is the one result of outreach that keeps bringing readers without another email; at one keeper in six to ten, the 25 notes are two to four more listings in January.",
-   "executor": "worker (preparation; the supervising session sends from Gmail's own window)",
-   "done_when": "Every keeper has a note in ops/growth.json for 28 Dec or a recorded reason why not; placement_watch.json holds each keeper's page with the two read dates; the ledger entry ANSWER-TO-PLACEMENT says how many notes went and what would count as working (a listing read on a page by 31 Jan).",
-   "status": "ready",
-   "found_utc": "2026-12-24T23:44Z",
-   "not_before_utc": "",
-   "progress": "26 Dec 2026, the supervising session: /for-organizations/ IS LIVE (package 495 was merged on 25 Dec at 00:16Z and published that morning; the page answered 200 at 09:53Z on 26 Dec), so the reason this task waited is gone. WRITE THE NOTES FOR MONDAY 28 DEC. Two things changed since the task was written. (1) The owner's words of 25 Dec (owner_decisions 2026-12-26T03:22Z and 04:15Z): where a note says what the guide is, it says first what the guide helps a family do (find senior living in Evanston, by kind of care), then offers the page that fits what that organisation keeps. (2) ONE NOTE PER ORGANISATION together with task ACQ-1811: the same note offers the Evanston page (/senior-living-evanston/, once pull request 554 is live) as the page to hand a family that is choosing a place; the note links that page only, not the tour checklist (ACQ-1811, the supervising session's note, point 2). Earlier note of 25 Dec (cse_014eaiScrJYie3ruGcqUqrth): not started, because every note points to /for-organizations/ and it was not live then."
-  },
-  {
    "id": "ACQ-1759",
    "task": "Improve assisted-living-come-and-go-illinois with the three recommended additions of the d212820 review (representative per 295.200; financial records 295.7000(e); closed records off-site), after #534 is merged",
    "workstream": "technical",
@@ -47074,6 +47057,31 @@
     "ref": "PR #518"
    },
    "done_utc": "2026-12-26T03:45Z"
+  },
+  {
+   "id": "ACQ-1652",
+   "task": "FIFTY-TWO ORGANISATIONS ANSWERED AND TWO LIST THE GUIDE: ASK THE ONES THAT KEEP A PLACE FOR FAMILIES, ONCE, WITH THE PAGE THAT MAKES IT EASY. FACT (ops/operator/answerers.md): 37 answering organisations are not closed; 25 keep something a family sees (a resource page 7, a directory 2, a newsletter 7, a desk 9). FACT: until today the guide had no page for an organisation that wants to share it; pull request 489 is that page (words to copy, the sheets, which page for which situation, how to report a wrong line). The owner, 24 Dec: 'Make sharing our resources as effortless as possible for organizations.' and, the same evening, names '52 responding organizations producing only two confirmed external listings' as a weakness to work on. DO, for the first sending day after that page is live (Monday 28 Dec): one note in each keeper's own thread, written for that organisation: what its answer changed on the page (the line, in one sentence); the page for organisations with the one thing that fits what it keeps (the words for a resource page, the paragraph for a newsletter, the sheet for a desk); that nothing is asked in return and nothing is promised; the default line. Bring the notes already prepared for 29 Dec (nfa) into the same round where their thread is ready, and write the missing ones; an organisation that said no or asked not to be written to gets none; a thread about a regulator's request, a complaint or a text under the owner's name is left to the supervising session. Each is an item for the operator in ops/growth.json with its thread. THEN THE READ: every keeper's public page in ops/research/placement_watch.json, read on 15 and 31 Jan; a page that lists the guide is entered in scoreboard.outside_links the day it is read, so that the scorecard's line 3 moves only on a page that was seen.",
+   "workstream": "partnerships",
+   "lane": "distribution",
+   "source": "supervisor",
+   "key": "answerers-to-listings-20261228",
+   "priority": 1,
+   "evidence": "ops/operator/answerers.md (24 Dec): 37 open answerers, 25 with a place for families; visits on their tags 0. python3 -I ops/operator/verify_funnel.py: 592 emails, 61 answers from 52 organisations, 2 public pages list the guide. ops/strategy/trajectory.json: 4 such pages by 31 Jan on path A.",
+   "expected_tour_acquisition_value": "A listing on a page families already use is the one result of outreach that keeps bringing readers without another email; at one keeper in six to ten, the 25 notes are two to four more listings in January.",
+   "executor": "worker (preparation; the supervising session sends from Gmail's own window)",
+   "done_when": "Every keeper has a note in ops/growth.json for 28 Dec or a recorded reason why not; placement_watch.json holds each keeper's page with the two read dates; the ledger entry ANSWER-TO-PLACEMENT says how many notes went and what would count as working (a listing read on a page by 31 Jan).",
+   "status": "done",
+   "found_utc": "2026-12-24T23:44Z",
+   "not_before_utc": "",
+   "progress": "26 Dec 2026, the supervising session: /for-organizations/ IS LIVE (package 495 was merged on 25 Dec at 00:16Z and published that morning; the page answered 200 at 09:53Z on 26 Dec), so the reason this task waited is gone. WRITE THE NOTES FOR MONDAY 28 DEC. Two things changed since the task was written. (1) The owner's words of 25 Dec (owner_decisions 2026-12-26T03:22Z and 04:15Z): where a note says what the guide is, it says first what the guide helps a family do (find senior living in Evanston, by kind of care), then offers the page that fits what that organisation keeps. (2) ONE NOTE PER ORGANISATION together with task ACQ-1811: the same note offers the Evanston page (/senior-living-evanston/, once pull request 554 is live) as the page to hand a family that is choosing a place; the note links that page only, not the tour checklist (ACQ-1811, the supervising session's note, point 2). Earlier note of 25 Dec (cse_014eaiScrJYie3ruGcqUqrth): not started, because every note points to /for-organizations/ and it was not live then.",
+   "result": "15 notes ready for the operator in ops/growth.json (ans-0101..0115; 13 for Mon 28 Dec 14:30Z, one 29 Dec, one 30 Dec, one 5 Jan), one per keeper thread: what its answer changed (each read on the live site today), the Evanston page (#554; a variant without it until it answers 200) and the one thing on /for-organizations/ that fits what it keeps. 8 nfa notes for the same threads folded in and marked superseded. 10 keepers without a note, each with its reason (2-1-1 already lists; IDOI regulator thread left to the supervising session; St. Luke's and Skokie library will write; Winnetka has an open question of 24 Dec; others low value). disclosure_check 15 PASS (reply), similarity_guard 15 ok. placement_watch.json: 7 pages added (26), reads due 15 and 31 Jan. Ledger ANSWER-TO-PLACEMENT updated. Open point for the operator: the Evanston page names the employer in its own disclosure block; the file asks the operator to confirm the policy section 2 reading.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/answerers-to-listings-2026-12-28.md"
+   },
+   "lesson": "A keeper count by mail domain hides which office answered: the Northwestern domain's 'confirmed' came from the dementia institute, not the HR page counted as the keeper. Read the thread before writing to the page's office.",
+   "done_utc": "2026-12-26T12:17Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -47084,7 +47092,7 @@
   "picked": "none (outside operating window)",
   "why": "Worked: night watch ok (site 4/4, 0 tour requests, 0 org replies, PRs unchanged); stopped: time (operating window closed); resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1806 done 2026-12-26T03:45Z: Not refreshed, on purpose. #518 is titled by its own author 'DO NOT MERGE (duplicate of #502)'; #502 is merged (read 26 Dec via gh api). Merging main into a du…",
+ "last_verified_action": "ACQ-1652 done 2026-12-26T12:17Z: 15 notes ready for the operator in ops/growth.json (ans-0101..0115; 13 for Mon 28 Dec 14:30Z, one 29 Dec, one 30 Dec, one 5 Jan), one per keeper thread: what i…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48172,9 +48180,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScwLQZz6cy1GwqXWcC",
-   "utc": "2026-12-26T12:12Z",
+   "utc": "2026-12-26T12:17Z",
    "since_utc": "2026-12-26T12:12Z",
-   "stock_ready_start": 57
+   "stock_ready_start": 57,
+   "productive_min": 6,
+   "deliverables": [
+    "email_draft:ops/proposals/answerers-to-listings-2026-12-28.md"
+   ],
+   "time_s": {
+    "tasks": 347
+   },
+   "mark_utc": "2026-12-26T12:17:47Z"
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"
