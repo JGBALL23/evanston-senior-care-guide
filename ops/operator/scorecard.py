@@ -23,6 +23,8 @@ numbers, with one reading of which of the first two is the limit this week. The 
 import json, os, re, subprocess, sys, datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__)); OPS = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+import tagrecord   # one definition of a tag, of a landing and of '28 days' (26 Dec 2026)
 LOCAL = re.compile(r"evanston|skokie|wilmette|winnetka|kenilworth|glenview|north shore")
 PLACE = re.compile(r"assisted living|memory care|nursing home|senior living|dementia care|alzheimer|life care|ccrc|long term care|independent living")
 MEDAL = re.compile(r"medicare")
@@ -42,16 +44,7 @@ def window(daily, days, end=None):
     """Sums over the `days` Chicago dates ending on `end` (default: today's Chicago date); a None is an unread day for
     that count. 26 Dec 2026 (ACQ-1837): one window for every report, the helper's (ops/loopctl.py outcomes_view),
     verify_funnel.py's and metrics_check.py's. It was the last `days` rows, which reached back past a day with no row."""
-    import datetime as _d
-    rows = sorted([r for r in daily if r.get("date_chicago")], key=lambda r: r["date_chicago"])
-    if not end:
-        try:
-            from zoneinfo import ZoneInfo
-            end = _d.datetime.now(ZoneInfo("America/Chicago")).date().isoformat()
-        except Exception:
-            end = (_d.datetime.utcnow() - _d.timedelta(hours=6)).date().isoformat()
-    cut = (_d.date.fromisoformat(end) - _d.timedelta(days=days - 1)).isoformat()
-    rows = [r for r in rows if cut <= r["date_chicago"] <= end]
+    rows = tagrecord.last_rows(daily, days, end)      # the one definition, shared with verify_funnel.py and metrics_check.py
     out = {"from": rows[0]["date_chicago"] if rows else None, "to": rows[-1]["date_chicago"] if rows else None}
     for k in ("genuine_visitors", "assessment_starts", "assessment_completions", "tour_form_views", "tour_requests", "checklist_opens",
               "evanston_page_loads", "community_site_clicks"):
@@ -174,17 +167,19 @@ def main():
     # never counted as distribution. The measurement checks run with every scorecard.
     try:
         mc = json.loads(subprocess.run([sys.executable, "-I", os.path.join(HERE, "metrics_check.py"), "--json"], capture_output=True, text=True, timeout=300).stdout)
-        k3, found = mc["three_kinds"], mc["findings"]
+        k3, found, cnt = mc["three_kinds"], mc["findings"], mc["counts"]
         la, cd, fv = k3["link_activity"], k3["confirmed_distribution"], k3["family_visits"]
         u = lambda v: "unread" if v is None else v
         kinds = ("KEPT APART: link activity (a landing on an email's tag, which may be the office itself): %s organisations, %s in two or more weeks; "
-                 "confirmed distribution (our link read on their own page or record): %s; family visits (a landing on the tag of a sheet, a card or a listed link): "
-                 "%s tags, %s in two or more weeks." % (u(la["organisations_with_a_landing"]), u(la["in_two_or_more_weeks"]),
-                                                       u(cd["placements_read_on_the_organisation_s_own_page"]), fv["family_facing_tags_with_a_landing"], fv["in_two_or_more_weeks"]))
+                 "confirmed distribution (our link read on their own page or record): %s, and %s more organisations hold a family link that is not yet a placement; "
+                 "family visits (a landing on the tag of a listed link, a sheet, a card or a family link): %s tags, %s in two or more weeks%s."
+                 % (u(la["organisations_with_a_landing"]), u(la["in_two_or_more_weeks"]), u(cd["placements_read_on_the_organisation_s_own_page"]),
+                    u(cd.get("family_links_held_by_organisations")), fv["family_facing_tags_with_a_landing"], fv["in_two_or_more_weeks"],
+                    ("; %d more in doubt (its landings cannot be told from a machine's)" % len(fv["in_doubt"])) if fv.get("in_doubt") else ""))
         active = "%s of 5" % fv["in_two_or_more_weeks"]
         errs = [f for f in found if f["level"] == "ERROR"]
-        checks = "MEASUREMENT CHECKS: %d errors, %d warnings (python3 ops/operator/metrics_check.py)%s" % (
-            len(errs), len(found) - len(errs), (". First error: " + errs[0]["text"]) if errs else ".")
+        checks = "MEASUREMENT CHECKS: %d errors, %d to put right, %d standing limits (python3 ops/operator/metrics_check.py)%s" % (
+            cnt["errors"], cnt["warnings"], cnt["notes"], (". DO NOT DECIDE ON: " + errs[0]["text"]) if errs else ".")
     except Exception:
         kinds, active, checks = "KEPT APART: unread (the measurement checks did not run).", "unread of 5", "MEASUREMENT CHECKS: DID NOT RUN. Treat every figure above as unchecked."
     milestones = ("MILESTONES (owner, 26 Dec 2026; markers, not limits): active distributors %s (confirmed distribution whose family-facing link brought visits in two or more weeks); "
@@ -196,7 +191,7 @@ def main():
          ("; all search clicks: %s in the last 7 days against %s the week before" % (l7.get("clicks"), p7.get("clicks"))) if l7 and p7 else "",
          "; sent by other organisations: %s visits from other sites in 28 days, %s pages that list the guide" % (j.get("visits_from_other_sites", "unread"), listings)),
      "B. Are those families exploring and taking a next step? Loads of /senior-living-evanston/: %s; assessment starts %s, completions %s; tour-form views %s; clicks on to a community's own site: %s; inquiries %s. Handed on by others, week by week: %s." % (
-         page_loads, rd("assessment_starts"), rd("assessment_completions"), rd("tour_form_views"), site_clicks, inquiries_total, handed_on),
+         page_loads, rd("assessment_starts"), "%s (read on %s of %s days)" % (rd("assessment_completions"), w["assessment_completions_days_read"], w["days"]), rd("tour_form_views"), site_clicks, inquiries_total, handed_on),
      "C. Can that demand become sustainable revenue? " + money + ".",
      "Reading (an aid, not a verdict): " + reading,
      milestones,

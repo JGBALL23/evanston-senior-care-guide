@@ -10,46 +10,34 @@ and a strategy was being built on that 0. This script reads the same records the
 figure is missing, where two records disagree, and where a 0 stands for "not read".
 
   python3 ops/operator/metrics_check.py            findings as text; exit 1 when one is an ERROR
-  python3 ops/operator/metrics_check.py --json     the same as JSON
+  python3 ops/operator/metrics_check.py --json     the same as JSON, with the three kinds of visit kept apart
   python3 ops/operator/metrics_check.py --selftest the checks run against made-up faulty records
 
-It writes nothing and uses no network. ERROR: a figure a report prints cannot be trusted as printed.
-WARN: the figure stands, with the limit named. Nothing here is a rule for anyone; it reports.
+It writes nothing and uses no network. Three levels:
+  ERROR  a figure a report prints cannot be trusted as printed. Do not decide on it.
+  WARN   something a session can put right now; the text says what.
+  NOTE   a limit that stays (a method that changed, a day lost for good). The figure stands with the limit named.
+Nothing here is a rule for anyone's work; it reports.
 """
 import json, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__)); OPS = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+import tagrecord
+
 ROW_KEYS = ("genuine_visitors", "by_source", "assessment_starts", "tour_form_views", "tour_requests", "checklist_opens")
 # Days on which the way visits are counted changed (ops/cloud.json, scoreboard.note).
 BREAKS = (("2026-12-16", "visits from the host's totals instead of distinct visitors"),
           ("2026-12-24", "the stylesheet-load estimate"))
-TAG = re.compile(r"\b((?:em|ls|sheet|card|hol|hsp|tue|uby)-[a-z0-9-]+)\b")
-NOT_A_VISIT = re.compile(r"scanner|without beacons?|own check|link preview|mail-link|harness|automated", re.I)
-# What a tag can prove. A tag on an email names the email: the office that received it clicks it too.
-FAMILY_FACING = ("ls-", "sheet-", "card-")
+ESTIMATE_FROM = "2026-12-24"      # from here a visit is a browser-class load of the stylesheet, whoever made it
+TOTALS_ONLY_FROM = "2026-12-16"   # from here no single request is read, so a machine with a browser's name is not told apart
 
 
 def num(v):
     return isinstance(v, (int, float)) and not isinstance(v, bool)
 
 
-def landings_by_tag(daily):
-    """{tag: sorted days with a landing}, from tags_active where a row carries it, else from the row's note."""
-    out = {}
-    for row in daily:
-        day = row.get("date_chicago")
-        ta = row.get("tags_active")
-        if ta is not None:
-            for tg in (ta.keys() if isinstance(ta, dict) else ta): out.setdefault(tg, set()).add(day)
-            continue
-        note = str(row.get("note") or "")
-        for m in TAG.finditer(note):
-            if NOT_A_VISIT.search(note[max(0, m.start() - 70):m.end() + 45]): continue
-            out.setdefault(m.group(1), set()).add(day)
-    return {k: sorted(v) for k, v in out.items()}
-
-
-def check(cloud, journey, by_org):
+def check(cloud, journey, by_org, state=None, growth=None, ledger=None):
     F = []
     add = lambda level, code, text: F.append({"level": level, "code": code, "text": text})
     sb = cloud.get("scoreboard") if isinstance(cloud, dict) else None
@@ -57,18 +45,7 @@ def check(cloud, journey, by_org):
         add("ERROR", "no-scoreboard", "ops/cloud.json has no scoreboard. Every figure taken from it is unread; none of them is zero.")
         return F
     daily = sorted([r for r in (sb.get("daily") or []) if isinstance(r, dict) and r.get("date_chicago")], key=lambda r: r["date_chicago"])
-    # One definition of '28 days' (ACQ-1837, 26 Dec 2026), the helper's (ops/loopctl.py outcomes_view) and
-    # verify_funnel.py's: the 28 Chicago days ending on today's Chicago date. A day without a row is unread, not 0.
-    import datetime as _d
-    try:
-        from zoneinfo import ZoneInfo
-        _today = _d.datetime.now(ZoneInfo("America/Chicago")).date()
-    except Exception:
-        _today = (_d.datetime.utcnow() - _d.timedelta(hours=6)).date()
-    _cut = (_today - _d.timedelta(days=27)).isoformat()
-    last = [r for r in daily if _cut <= r["date_chicago"] <= _today.isoformat()]
-    if daily and not last:
-        last = daily[-28:]   # records older than the window (the self-test's made-up rows): judge what is there
+    last = tagrecord.last_rows(daily, 28)
     if not last:
         add("ERROR", "no-daily-rows", "The scoreboard has no daily rows: traffic and conversions are unread, not zero.")
     # 1. Missing fields and unread days.
@@ -76,9 +53,10 @@ def check(cloud, journey, by_org):
         absent = [r["date_chicago"] for r in last if k not in r]
         if absent:
             add("ERROR", "missing-field", "%s is absent from %d of the last %d daily rows (first on %s). Absent is not zero." % (k, len(absent), len(last), absent[0]))
-        unread = [r["date_chicago"] for r in last if k in r and r[k] is None]
-        if len(unread) > len(last) * 0.25:
-            add("WARN", "unread-days", "%s was not read on %d of the last %d days. A sum over them is a floor, not a total." % (k, len(unread), len(last)))
+    unread = {k: sum(1 for r in last if k in r and r[k] is None) for k in ROW_KEYS}
+    if any(unread.values()):
+        add("NOTE", "unread-days", "Days not read in the last %d: %s. A sum over them is a floor, never a total, and a report says how many days it covers."
+            % (len(last), ", ".join("%s %d" % (k, v) for k, v in unread.items() if v)))
     # 2. Totals that contradict each other inside a row.
     for r in last:
         gv, bs = r.get("genuine_visitors"), r.get("by_source")
@@ -87,7 +65,7 @@ def check(cloud, journey, by_org):
         for a, b in (("tour_requests", "tour_form_views"), ("assessment_completions", "assessment_starts")):
             if num(r.get(a)) and num(r.get(b)) and r[a] > r[b]:
                 add("WARN", "funnel-order", "%s: %s (%s) is larger than %s (%s)." % (r["date_chicago"], a, r[a], b, r[b]))
-    # 3. One sum over several ways of counting.
+    # 3. One sum over several ways of counting, and visits that may be our own.
     crossed = [(d, what) for d, what in BREAKS if last and last[0]["date_chicago"] < d <= last[-1]["date_chicago"]]
     if crossed:
         parts, edges = [], [last[0]["date_chicago"]] + [d for d, _ in crossed] + ["9999"]
@@ -95,11 +73,22 @@ def check(cloud, journey, by_org):
             seg = [r for r in last if edges[i] <= r["date_chicago"] < edges[i + 1]]
             read = [r["genuine_visitors"] for r in seg if num(r.get("genuine_visitors"))]
             parts.append("%s on %d of %d days from %s" % (sum(read), len(read), len(seg), edges[i]))
-        add("WARN", "mixed-methods", "Visits in the last %d days were counted %d different ways (%s). The parts: %s. Their sum is not one series, and a daily average across them means nothing."
+        add("NOTE", "mixed-methods", "Visits in the last %d days were counted %d different ways (%s). The parts: %s. Their sum is not one series, and a daily average or a trend across them means nothing. Search Console's clicks are the one series counted the same way throughout."
             % (len(last), len(crossed) + 1, "; ".join("from %s, %s" % c for c in crossed), "; ".join(parts)))
-    # 4. Search: the total against the lists.
-    sc = (sb.get("search_console") or [None])[0]
-    if not isinstance(sc, dict) or not num(sc.get("clicks")):
+    est = [r for r in last if r["date_chicago"] >= ESTIMATE_FROM and num(r.get("genuine_visitors"))]
+    unmarked = [r for r in est if not num(r.get("own_checks"))]
+    if unmarked:
+        add("WARN", "own-checks", "%d daily rows since %s count every browser-class load of the stylesheet as a visit and carry no own_checks figure, so our own live checks and the owner's visits are in the %d visits they hold. "
+            "Mark our checks (the address already has ?s=test-do-not-count) and write the day's marked loads into the row as own_checks (ops/research/metrics-audit-2026-12-26.md)."
+            % (len(unmarked), ESTIMATE_FROM, sum(r["genuine_visitors"] for r in unmarked)))
+    steps = [(r["date_chicago"], k, r[k]) for r in last if r["date_chicago"] >= TOTALS_ONLY_FROM for k in ("assessment_starts", "tour_form_views") if num(r.get(k)) and r[k] > 0 and not r.get(k + "_checked")]
+    if steps:
+        add("NOTE", "steps-unconfirmed", "Tour-path steps counted since %s (%s) come from totals, which cannot tell a family from a machine with a browser's name; on 15 Dec such a machine fired the same beacons and was left out by hand. Count them as 'up to'."
+            % (TOTALS_ONLY_FROM, ", ".join("%s %s %s" % s for s in steps)))
+    # 4. Search: the total against the lists of the same period.
+    scs = [x for x in (sb.get("search_console") or []) if isinstance(x, dict)]
+    sc = scs[0] if scs else None
+    if not sc or not num(sc.get("clicks")):
         add("ERROR", "search-unread", "The Search Console total is unread. Search clicks are unread, not zero.")
     else:
         for name, obj, key in (("pages", sb.get("search_console_pages"), "pages"), ("searches", sb.get("search_console_queries"), "queries")):
@@ -109,65 +98,108 @@ def check(cloud, journey, by_org):
             miss = sum(1 for x in rows if not num(x.get("clicks")) or not num(x.get("impressions")))
             if miss: add("ERROR", "missing-field", "%d rows of the list of %s lack clicks or impressions. A sum would count them as zero." % (miss, name))
             s = sum(x["clicks"] for x in rows if num(x.get("clicks")))
-            if s > sc["clicks"]:
-                add("ERROR", "search-total", "The list of %s adds to %d clicks; the total says %d." % (name, s, sc["clicks"]))
-            elif name == "pages" and s < sc["clicks"]:
-                add("WARN", "search-partial", "%d of %d search clicks are on a page on file; %d belong to no listed page. A share 'of all clicks' must say so." % (s, sc["clicks"], sc["clicks"] - s))
-            elif name == "searches" and s < sc["clicks"]:
-                add("WARN", "search-partial", "The %d searches on file account for %d of %d clicks. The rest are searches the source does not name; a count over the list says nothing about them." % (len(rows), s, sc["clicks"]))
             if not obj.get("period"):
-                add("WARN", "search-period", "The list of %s carries no period, so it cannot be shown to cover the same days as the total (%s)." % (name, sc.get("period")))
-    # 5. Outreach: two records of one count, and two reports under one name.
+                add("WARN", "search-period", "The list of %s carries no period, so it cannot be shown to cover the same days as the total (%s). Store the period with the list." % (name, sc.get("period")))
+            elif obj["period"] != sc.get("period"):
+                add("WARN", "search-period", "The list of %s covers %s and the total covers %s. A share of the total taken from this list compares different days; read both in one sitting."
+                    % (name, obj["period"], sc.get("period")))
+            elif name == "pages":
+                if s != sc["clicks"]:
+                    add("ERROR" if s > sc["clicks"] else "WARN", "search-total", "Same period, and the list of pages adds to %d clicks where the total says %d." % (s, sc["clicks"]))
+            else:
+                src = obj.get("in_source") if isinstance(obj.get("in_source"), dict) else None
+                if s > sc["clicks"]:
+                    add("ERROR", "search-total", "Same period, and the list of searches adds to %d clicks where the total says %d." % (s, sc["clicks"]))
+                if src and num(src.get("queries")) and num(src.get("impressions")) and num(sc.get("impressions")):
+                    add("NOTE", "search-named-share", "Search Console names the search for %d of %d clicks and %d of %d showings (%d searches); the rest it keeps back as too rare. A count over named searches is a floor."
+                        % (src.get("clicks") or 0, sc["clicks"], src["impressions"], sc["impressions"], src["queries"]))
+                elif not src:
+                    add("WARN", "search-list-partial", "The list of searches holds %d rows and does not say how many the source held. A count taken from it (searches of a family choosing a place) may be the top of a longer list; store in_source with it."
+                        % len(rows))
+    # 5. Outreach: the counters against the record of actions.
     tot = sb.get("totals") or {}
+    acts = [a for a in ((state or {}).get("actions") or []) if isinstance(a, dict)]
+    if state is not None and not acts:
+        add("ERROR", "actions-unread", "ops/state.json holds no actions. Emails and answers are unread, not zero.")
+    if acts:
+        sent = [a for a in acts if a.get("type") == "email" and a.get("status") == "completed" and a.get("utc")]
+        notime = [a.get("id") for a in acts if a.get("type") == "email" and a.get("status") == "completed" and not a.get("utc")]
+        if notime:
+            add("WARN", "send-without-time", "%d email actions are marked completed and have no send time (%s). An email that went out has one: give it, or give the action the status its note describes. Until then it is in no count of emails."
+                % (len(notime), ", ".join(str(x) for x in notime)))
+        for where, val in (("scoreboard totals.referral_emails_sent", tot.get("referral_emails_sent")), ("state.json outreach.sent_total", ((state or {}).get("outreach") or {}).get("sent_total"))):
+            if num(val) and val != len(sent):
+                add("WARN", "outreach-total", "Emails sent: %s says %s; the record holds %d completed emails with a send time." % (where, val, len(sent)))
+        msgs = [a for a in acts if a.get("type") == "reply"]
+        if num(tot.get("org_replies")) and tot["org_replies"] != len(msgs):
+            add("WARN", "outreach-total", "Answers from people: the scoreboard's total says %s; the record holds %d messages." % (tot["org_replies"], len(msgs)))
+        if journey and by_org is not None and num(journey.get("organisations_that_answered")):
+            add("NOTE", "answered-many-numbers", "'Answered' is several numbers, each true of something else: %d messages from people, on %d different emails of ours, from %s offices as the funnel report matches them, %d mail domains, %d not closed. A sentence says which it means."
+                % (len(msgs), len({a.get("tag") for a in msgs}), journey["organisations_that_answered"], len({a.get("domain_sha256") for a in msgs}), len(by_org)))
     if not journey:
         add("ERROR", "funnel-unread", "verify_funnel.py --json gave nothing. Emails, answers and placements are unread, not zero.")
     else:
-        for a, b, what in (("referral_emails_sent", "emails", "emails sent"), ("org_replies", "answers_from_people", "answers from people")):
-            if num(tot.get(a)) and num(journey.get(b)) and tot[a] != journey[b]:
-                add("WARN", "outreach-total", "%s: the scoreboard's total says %s, the record of actions says %s." % (what, tot[a], journey[b]))
         listed = (sb.get("outside_links") or {}).get("listings")
         if isinstance(listed, list) and num(tot.get("placements_live")) and len(listed) != tot["placements_live"]:
             add("ERROR", "placements-total", "Pages that list the guide: %d are named, the total says %s." % (len(listed), tot["placements_live"]))
-        if num(journey.get("organisations_that_answered")) and num(journey.get("mail_domains_that_answered")) and by_org is not None:
-            add("WARN", "three-counts", "'Organisations that answered' is three numbers: %s offices, %s mail domains, %d not closed. A sentence must say which it means."
-                % (journey["organisations_that_answered"], journey["mail_domains_that_answered"], len(by_org)))
         w28 = sum(r["genuine_visitors"] for r in last if num(r.get("genuine_visitors")))
         if num(journey.get("qualified_visits")) and journey["qualified_visits"] != w28:
-            add("WARN", "two-reports", "'Qualified visits in 28 days': verify_funnel.py says %s, the last 28 daily rows add to %s. One name, two windows." % (journey["qualified_visits"], w28))
-    # 6. False zeros by tag: the monitoring window is not the record.
+            add("WARN", "two-reports", "'Qualified visits in 28 days': verify_funnel.py says %s, the daily rows add to %s. One name, two windows: both must use tagrecord.last_rows." % (journey["qualified_visits"], w28))
+    # 6. Tags: the record against the monitoring window, and against what was given out.
+    known = tagrecord.registry(growth or {}, state or {}, cloud)
     per_tag = ((cloud.get("metrics") or {}).get("per_tag") or {})
-    tags = landings_by_tag(daily)
-    unwatched = sorted(t for t in tags if t not in per_tag)
-    if unwatched:
-        add("WARN", "unwatched-tags", "%d tags with a landing in the daily rows are not among the %d tags the monitor reads (for example %s). A tag that is not read is unread, not zero."
-            % (len(unwatched), len(per_tag), ", ".join(unwatched[:3])))
+    rows_only = tagrecord.landings(daily, known)
+    tags = tagrecord.landings(daily, known, ledger)
+    gone = sorted(t for t, v in per_tag.items() if t in tags and isinstance(v, dict) and not v.get("genuine_visitors"))
+    absent = sorted(t for t in tags if t not in per_tag)
+    if gone or absent:
+        add("NOTE", "window-is-not-the-record", "metrics.per_tag is what the last monitoring pass wrote, not a total: %d tags read 0 there and %d are absent from it, and all of them have a landing on record (for example %s). A tag's history is read with ops/operator/tagrecord.py, never from per_tag."
+            % (len(gone), len(absent), ", ".join((gone + absent)[:3])))
+    cited = sum(1 for x in ((growth or {}).get("ready") or []) if isinstance(x, dict) and x.get("status") in ("ready", "hold", "banked")
+                and any("metrics.per_tag" in str(x.get(k) or "") or "cloud.json per_tag" in str(x.get(k) or "") for k in ("measure", "test")))
+    if cited:
+        add("WARN", "per-tag-cited", "%d planned posts and emails name metrics.per_tag as the place their result is read. It would read 0 days later whatever they brought; point them at the tag record." % cited)
+    unknown = tagrecord.unknown_tags(daily, known)
+    if unknown:
+        add("WARN", "unknown-tags", "%d tags in the daily notes were given out by no record (%s). Record each where it was used (ops/state.json or ops/growth.json), or its visits belong to nothing." % (len(unknown), ", ".join(unknown[:4])))
+    behind = sum(1 for t, d in rows_only.items() for day in d if day not in (((ledger or {}).get("tags") or {}).get(t, {}).get("days") or {}))
+    if behind:
+        add("WARN", "ledger-behind", "%d landing days in the daily rows are not yet in ops/tag_ledger.json, and the scoreboard keeps %d rows of 35. Run: python3 -I ops/operator/tagrecord.py --fold, and commit the ledger."
+            % (behind, len(daily)))
     if by_org is not None:
-        fz = [r for r in by_org if r.get("landing_days") and not r.get("visits_on_tags")]
-        if fz:
-            add("WARN", "window-only", "%d organisations read 0 in the current monitoring window and have landings in the daily rows. The window is not the record; a report must read the rows." % len(fz))
+        nofam = [r for r in by_org if r.get("family_tags")]
+        fam_known = [t for r in nofam for t in r["family_tags"] if t not in known]
+        if fam_known:
+            add("ERROR", "family-tag-unseen", "%d family links are held by organisations and are not in the tag record (%s): their landings would read as none." % (len(fam_known), ", ".join(fam_known[:3])))
     # 7. Inquiries.
     if "family_inquiries" not in sb or not isinstance(sb.get("family_inquiries"), list):
         add("ERROR", "inquiries-unread", "The list of family inquiries is absent. Inquiries are unread, not zero.")
     return F
 
 
-def three_kinds(cloud, by_org):
+def three_kinds(cloud, by_org, state=None, growth=None, ledger=None):
     """Link activity, confirmed distribution and family visits, kept apart (owner, 26 Dec 2026)."""
     sb = (cloud.get("scoreboard") or {}) if isinstance(cloud, dict) else {}
     daily = [r for r in (sb.get("daily") or []) if isinstance(r, dict) and r.get("date_chicago")]
-    tags = landings_by_tag(daily)
-    week = lambda d: tuple(__import__("datetime").date.fromisoformat(d).isocalendar()[:2])
-    fam = {t: d for t, d in tags.items() if t.startswith(FAMILY_FACING)}
+    known = tagrecord.registry(growth or {}, state or {}, cloud)
+    tags = tagrecord.landings(daily, known, ledger)
+    doubt = {t for t, rec in (((ledger or {}).get("tags")) or {}).items() if rec.get("doubt")}
+    fam = {t: sorted(d) for t, d in tags.items() if tagrecord.kind_of(t, known) in tagrecord.FAMILY_KINDS}
+    sure = {t: d for t, d in fam.items() if t not in doubt}
+    posts = {t: sorted(d) for t, d in tags.items() if tagrecord.kind_of(t, known) == "post"}
     listed = (sb.get("outside_links") or {}).get("listings")
     return {
         "link_activity": {"organisations_with_a_landing": None if by_org is None else sum(1 for r in by_org if r.get("landing_days")),
                           "in_two_or_more_weeks": None if by_org is None else sum(1 for r in by_org if (r.get("weeks_with_a_landing") or 0) >= 2),
-                          "note": "a landing on an email's tag; it may be the office that received the email"},
+                          "note": "a landing on the tag of an email; it may be the office that received the email"},
         "confirmed_distribution": {"placements_read_on_the_organisation_s_own_page": len(listed) if isinstance(listed, list) else None,
-                                   "note": "a link or record of ours read on the organisation's own page or directory, or its written word that it hands a sheet out"},
-        "family_visits": {"family_facing_tags_with_a_landing": len(fam), "days_with_a_landing": sum(len(d) for d in fam.values()),
-                          "in_two_or_more_weeks": sum(1 for d in fam.values() if len({week(x) for x in d}) >= 2), "tags": fam,
-                          "note": "a landing on the tag of a sheet, a desk card or a listed link, which only a reader of that thing can follow"},
+                                   "family_links_held_by_organisations": None if by_org is None else sum(1 for r in by_org if r.get("family_tags")),
+                                   "note": "our link or record read on the organisation's own page or directory, or its written word that it hands a sheet out. A family link held is an offer made, not yet a placement"},
+        "family_visits": {"family_facing_tags_with_a_landing": len(sure), "days_with_a_landing": sum(len(d) for d in sure.values()),
+                          "in_two_or_more_weeks": sum(1 for d in sure.values() if tagrecord.weeks(d) >= 2), "tags": sure,
+                          "in_doubt": {t: fam[t] for t in fam if t in doubt},
+                          "note": "a landing on the tag of a listed link, a sheet, a desk card or the link an organisation passes on, which only a reader of that thing can follow"},
+        "our_own_posts": {"post_tags_with_a_landing": len(posts), "note": "group members who followed a post of ours; reach we made ourselves, not distribution by someone else"},
     }
 
 
@@ -183,42 +215,55 @@ def selftest():
     row = lambda d, **k: dict(dict(date_chicago=d, genuine_visitors=2, by_source={"search": 2}, assessment_starts=0, tour_form_views=0, tour_requests=0, checklist_opens=0), **k)
     codes = lambda F: {f["code"] for f in F}
     assert "no-scoreboard" in codes(check({}, {}, None))
-    bad = {"scoreboard": {"daily": [row("2026-12-20", by_source={"search": 5}), {"date_chicago": "2026-12-21"}, row("2026-12-22", tour_requests=2),
-                                    row("2026-12-25", note="1 landed on em-x1 today")],
-                          "search_console": [{"clicks": 10, "period": "p"}], "search_console_pages": {"pages": [{"clicks": 12, "impressions": 1}]},
-                          "totals": {"referral_emails_sent": 5, "placements_live": 3}, "outside_links": {"listings": [1]}},
-           "metrics": {"per_tag": {}}}
-    got = codes(check(bad, {"emails": 4, "qualified_visits": 99}, [{"org": "x", "landing_days": ["2026-12-25"], "visits_on_tags": 0}]))
-    want = {"missing-field", "row-total", "funnel-order", "mixed-methods", "search-total", "search-list-unread", "outreach-total", "placements-total",
-            "two-reports", "unwatched-tags", "window-only", "inquiries-unread"}
+    bad = {"scoreboard": {"daily": [row("2026-12-20", by_source={"search": 5}, genuine_visitors=None), {"date_chicago": "2026-12-21"}, row("2026-12-22", tour_requests=2),
+                                    row("2026-12-25", note="1 landed on em-x1 today; ?ref=tue-zz-1225 2 loads", tour_form_views=1)],
+                          "search_console": [{"clicks": 10, "impressions": 100, "period": "p"}],
+                          "search_console_pages": {"period": "p", "pages": [{"clicks": 12, "impressions": 1}]},
+                          "search_console_queries": {"period": "q", "queries": [{"clicks": 1, "impressions": 1}]},
+                          "totals": {"referral_emails_sent": 5, "org_replies": 9, "placements_live": 3}, "outside_links": {"listings": [1]}},
+           "metrics": {"per_tag": {"em-x1": {"genuine_visitors": 0}}}}
+    state = {"actions": [{"type": "email", "status": "completed", "utc": "2026-12-01T10:00Z", "tag": "em-x1"}, {"id": "P-1", "type": "email", "status": "completed"},
+                         {"type": "reply", "utc": "2026-12-02T10:00Z", "tag": "em-x1", "domain_sha256": "d"}], "outreach": {"sent_total": 2}}
+    growth = {"ready": [{"tag": "fb-a-1", "type": "post_text", "status": "ready", "measure": "visitors (cloud.json metrics.per_tag)"}]}
+    got = codes(check(bad, {"emails": 1, "qualified_visits": 99, "organisations_that_answered": 1}, [{"org": "x", "landing_days": ["2026-12-25"], "family_tags": ["fd-9"]}], state, growth, {}))
+    want = {"missing-field", "unread-days", "funnel-order", "mixed-methods", "own-checks", "steps-unconfirmed", "search-total", "search-period", "send-without-time",
+            "outreach-total", "answered-many-numbers", "placements-total", "two-reports", "window-is-not-the-record", "per-tag-cited", "unknown-tags", "ledger-behind",
+            "family-tag-unseen", "inquiries-unread"}
     assert want <= got, sorted(want - got)
-    assert "funnel-unread" in codes(check(bad, None, None))
-    k = three_kinds({"scoreboard": {"daily": [row("2026-12-07", note="1 landed sheet-a"), row("2026-12-15", note="sheet-a again; em-b landed"), row("2026-12-16", note="mail scanner fetched em-c")]}}, None)
-    assert k["family_visits"]["in_two_or_more_weeks"] == 1 and "em-b" not in k["family_visits"]["tags"] and k["link_activity"]["organisations_with_a_landing"] is None
-    print("selftest ok: %d kinds of fault found in the made-up records" % len(want))
+    assert "row-total" in codes(check({"scoreboard": {"daily": [row("2026-12-20", by_source={"search": 5})]}}, None, None))
+    assert {"funnel-unread", "actions-unread"} <= codes(check(bad, None, None, {"actions": []}))
+    led = {"tags": {"sheet-a": {"kind": "sheet", "days": {"2026-11-01": None}, "doubt": "same address fetched by a machine"}, "ls-b": {"kind": "listing", "days": {"2026-11-03": 1, "2026-11-12": 1}}}}
+    k = three_kinds({"scoreboard": {"daily": [row("2026-12-07", note="1 landed sheet-a"), row("2026-12-16", note="mail scanner fetched em-c; em-b landed")]}}, None, None, None, led)
+    assert k["family_visits"]["tags"] == {"ls-b": ["2026-11-03", "2026-11-12"]} and k["family_visits"]["in_two_or_more_weeks"] == 1 and list(k["family_visits"]["in_doubt"]) == ["sheet-a"]
+    assert k["link_activity"]["organisations_with_a_landing"] is None
+    print("selftest ok: %d kinds of fault found in the made-up records" % (len(want) + 3))
 
 
 def main():
     if "--selftest" in sys.argv: return selftest()
-    try:
-        with open(os.path.join(OPS, "cloud.json"), encoding="utf-8") as fh: cloud = json.load(fh)
-    except Exception:
-        cloud = None
+    cloud = tagrecord.load("cloud.json", None)
+    state = tagrecord.load("state.json", None); growth = tagrecord.load("growth.json", None); ledger = tagrecord.read_ledger()
     journey = (run("verify_funnel.py", "--json") or {}).get("journey")
     by_org = run("verify_funnel.py", "--by-organisation", "--json")
-    F = check(cloud if isinstance(cloud, dict) else {}, journey, by_org)
-    kinds = three_kinds(cloud if isinstance(cloud, dict) else {}, by_org)
+    C = cloud if isinstance(cloud, dict) else {}
+    F = check(C, journey, by_org, state if isinstance(state, dict) else {"actions": []}, growth, ledger)
+    if growth is None: F.append({"level": "ERROR", "code": "growth-unread", "text": "ops/growth.json could not be read: which tags were given out is unread."})
+    kinds = three_kinds(C, by_org, state, growth, ledger)
+    n = lambda lv: sum(1 for f in F if f["level"] == lv)
     if "--json" in sys.argv:
-        print(json.dumps({"findings": F, "three_kinds": kinds}, indent=1, ensure_ascii=False))
+        print(json.dumps({"findings": F, "counts": {"errors": n("ERROR"), "warnings": n("WARN"), "notes": n("NOTE")}, "three_kinds": kinds}, indent=1, ensure_ascii=False))
     else:
-        e = sum(1 for f in F if f["level"] == "ERROR")
-        print("MEASUREMENT CHECKS: %d errors, %d warnings." % (e, len(F) - e))
-        for f in sorted(F, key=lambda f: f["level"]): print("%-5s %-18s %s" % (f["level"], f["code"], f["text"]))
-        print("THREE KINDS, kept apart: link activity %s organisations (%s in two or more weeks); confirmed distribution %s placements; family visits on %s family-facing tags (%s in two or more weeks)."
+        print("MEASUREMENT CHECKS: %d errors, %d to put right, %d standing limits." % (n("ERROR"), n("WARN"), n("NOTE")))
+        for lv in ("ERROR", "WARN", "NOTE"):
+            for f in F:
+                if f["level"] == lv: print("%-5s %-24s %s" % (f["level"], f["code"], f["text"]))
+        fv = kinds["family_visits"]
+        print("THREE KINDS, kept apart: link activity %s organisations (%s in two or more weeks); confirmed distribution %s placements (%s family links held, none of them a placement yet); "
+              "family visits on %s family-facing tags (%s in two or more weeks; %s more in doubt)."
               % (kinds["link_activity"]["organisations_with_a_landing"], kinds["link_activity"]["in_two_or_more_weeks"],
-                 kinds["confirmed_distribution"]["placements_read_on_the_organisation_s_own_page"],
-                 kinds["family_visits"]["family_facing_tags_with_a_landing"], kinds["family_visits"]["in_two_or_more_weeks"]))
-    sys.exit(1 if any(f["level"] == "ERROR" for f in F) else 0)
+                 kinds["confirmed_distribution"]["placements_read_on_the_organisation_s_own_page"], kinds["confirmed_distribution"]["family_links_held_by_organisations"],
+                 fv["family_facing_tags_with_a_landing"], fv["in_two_or_more_weeks"], len(fv["in_doubt"])))
+    sys.exit(1 if n("ERROR") else 0)
 
 
 if __name__ == "__main__":

@@ -47,3 +47,7 @@ Nothing.
 - Quiz lead capture (email, name, phone at the end): the assessment stays without it. No new personal data, and the "no name, no email" promise is part of the measured hook.
 - A survey of referrer offices: the one-question discovery email (F674) already does this at the size the channel allows. A longer survey to strangers who have not replied would ask more of them for less.
 - Levesque's selling material (high-ticket offers, the funnel, launches): not relevant. Nothing here is about money.
+
+## Correction, 26 Dec 2026 (audit session)
+
+'The best-measured hook so far: fb-wnk-1201 brought 7' rested on cloud.json metrics.per_tag, which missed November's posts. By the daily rows the tour checklist post fb-rp-1122 also brought 7 (23 Nov) and fb-lkf-1129 4 (29 Nov), with the only checklist open a post has brought; of fb-wnk-1201's 7, two may be the poster's own check. Which hook is best is not established. The tag record is ops/operator/tagrecord.py; ops/research/metrics-audit-2026-12-26.md has the audit.

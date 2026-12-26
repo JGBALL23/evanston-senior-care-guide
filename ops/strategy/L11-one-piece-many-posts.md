@@ -22,3 +22,7 @@ Nothing.
 Video and many platforms: no account or channel beyond the operator's Facebook groups (no new accounts).
 
 Verdict: act.
+
+## Correction, 26 Dec 2026 (audit session)
+
+'fb-wnk-1201 ... the most of any tag' was read from cloud.json metrics.per_tag on 1 Dec, which held no figure for the posts of 22 to 26 Nov. By the daily rows fb-rp-1122 brought 7 on 23 Nov and fb-nsh-1126 5 on 26 Nov. The tag record is ops/operator/tagrecord.py; ops/research/metrics-audit-2026-12-26.md has the audit.

@@ -22,3 +22,7 @@ Nothing.
 Nothing new to apply: the method is already in place.
 
 Verdict: watch (reopens when fb-wnk-1206 and fb-lf-1207b have 48 hours of counts).
+
+## Correction, 26 Dec 2026 (audit session)
+
+The line above that says the Evanston/Skokie, Rogers Park and North Shore tags 'show 0' read cloud.json metrics.per_tag, which began after those posts and is not a total. By the daily rows: fb-rp-1122 brought 7 visits on 23 Nov, fb-nsh-1126 5 on 26 Nov, fb-evsk-1125 3 on 25 Nov. Two posts did not bring 'the only' visitors; five did. The tag record is ops/operator/tagrecord.py; ops/research/metrics-audit-2026-12-26.md has the audit.

@@ -20,7 +20,9 @@ Usage (from the root of a checkout of ops/operator-state):
       the next prepared item and its day, its watched page, visits on its tags (organisations only, never a person)
 What the lesson is and how it is applied: ops/strategy/lessons/2026-12-24-verification-led-acquisition.md
 """
-import json, re, sys, collections, datetime as dt, statistics, argparse
+import json, os, re, sys, collections, datetime as dt, statistics, argparse
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import tagrecord   # one definition of a tag, of a landing and of '28 days' for every report
 
 def approach(kind):
     k = (kind or '').lower()
@@ -64,26 +66,20 @@ def main():
     # is the daily rows: tags_active where a row carries it (ACQ-1820), else the tags its note names beside a landing.
     # A landing on a tag is not proof of a family: a tag on an email link cannot tell the office that received the
     # email from a family it was passed to. Tags on a sheet, a desk card or a listed link are the ones a family uses.
-    tag_days = collections.defaultdict(set)
-    TAG = re.compile(r'\b((?:em|ls|sheet|hol|hsp|tue|uby)-[a-z0-9-]+)\b')
-    NOT_A_VISIT = re.compile(r'scanner|without beacons?|own check|link preview|mail-link|harness|automated', re.I)
-    for row in ((cloud.get('scoreboard') or {}).get('daily') or []):
-        day = row.get('date_chicago')
-        ta = row.get('tags_active')
-        if ta is not None:
-            for tg in (ta.keys() if isinstance(ta, dict) else ta): tag_days[tg].add(day)
-            continue
-        note = str(row.get('note') or '')
-        for m in TAG.finditer(note):
-            if NOT_A_VISIT.search(note[max(0, m.start() - 70):m.end() + 45]): continue
-            tag_days[m.group(1)].add(day)
+    # 26 Dec 2026, later: the tags and their landings come from tagrecord.py, the single definition. The fixed list of
+    # prefixes that stood here could not see fd- (the link an organisation passes on) or fb- (a post), so those tags
+    # would have read "no landing" for ever.
+    known = tagrecord.registry(g, st, cloud)
+    tag_days = {tg: set(d) for tg, d in tagrecord.landings((cloud.get('scoreboard') or {}).get('daily') or [], known, tagrecord.read_ledger()).items()}
     cls = {}
     for x in g.get('ready', []):
         if isinstance(x, dict) and x.get('tag'): cls[x['tag']] = x.get('class')
     A = st['actions']
-    # 26 Dec 2026 (ACQ-1837): a completed email without a time in the record (P-G4) is still an email sent; it is left
-    # out only when --since asks for a date, which it cannot be shown to meet.
-    E = [x for x in A if x.get('type') == 'email' and x.get('status') == 'completed' and ((x.get('utc') and x['utc'] >= a.since) if a.since else True)]
+    # 26 Dec 2026 (audit, correcting ACQ-1837 of the same day): an email that was sent has a send time. The one
+    # 'completed' email action without one (P-G4) says in its own note "no drafts, nothing sent", so it is not a send.
+    # Actions like it are counted apart and printed, never added to the emails and never dropped in silence.
+    E = [x for x in A if x.get('type') == 'email' and x.get('status') == 'completed' and x.get('utc') and (not a.since or x['utc'] >= a.since)]
+    NO_TIME = [x.get('id') for x in A if x.get('type') == 'email' and x.get('status') == 'completed' and not x.get('utc')]
     for e in E: e['_ap'] = approach(e.get('kind')); e['_t'] = t(e.get('utc')); e['_cls'] = cls.get(e.get('tag'))
     bounced = {x.get('tag') for x in A if x.get('type') == 'bounce'}
     P = [x for x in A if x.get('type') == 'reply' and x.get('utc') and (not a.since or x['utc'] >= a.since)]
@@ -92,7 +88,7 @@ def main():
     by_tag = collections.defaultdict(list); by_dom = collections.defaultdict(list)
     for e in E:
         by_tag[e.get('tag')].append(e); by_dom[e.get('domain_sha256')].append(e)
-    rows = collections.defaultdict(lambda: dict(sent=0, bounced=0, answered=0, hours=[], out=collections.Counter(), we_answered=0, tags=set(), visits=0, steps=0, tagged=0))
+    rows = collections.defaultdict(lambda: dict(sent=0, bounced=0, answered=0, hours=[], out=collections.Counter(), we_answered=0, tags=set(), visits=0, steps=0, tagged=0, landed=set(), ldays=0))
     answered_email = {}
     unmatched = 0; unmatched_threads = set()
     for p in P:
@@ -111,6 +107,8 @@ def main():
             h = (t(p['utc']) - e['_t']).total_seconds() / 3600.0
             if h >= 0: r['hours'].append(h)
             if any((o.get('in_reply_to') == p.get('tag') or o.get('tag', '').startswith(p.get('tag', '~'))) and o.get('utc', '') >= p['utc'] for o in OURS) or any(o.get('domain_sha256') == p.get('domain_sha256') and o.get('utc', '') >= p['utc'] for o in OURS): r['we_answered'] += 1
+        if tag_days.get(e.get('tag')) and e.get('tag') not in r['landed']:
+            r['landed'].add(e.get('tag')); r['ldays'] += len(tag_days[e.get('tag')])
         v = per_tag.get(e.get('tag'))
         if isinstance(v, dict):
             r['tagged'] += 1
@@ -121,21 +119,17 @@ def main():
         d = r['sent'] - r['bounced']
         out[k] = dict(sent=r['sent'], delivered=d, answered=r['answered'], per_100=round(100.0 * r['answered'] / d, 1) if d else None,
                       median_hours=round(statistics.median(r['hours']), 1) if r['hours'] else None, outcomes=dict(r['out']), we_answered=r['we_answered'],
-                      tags_with_visits_on_file=r['tagged'], tagged_visits=r['visits'], tour_path_steps=r['steps'])
+                      tags_with_a_landing_on_record=len(r['landed']), landing_days_on_record=r['ldays'],
+                      # the three below are what the last monitoring pass wrote (metrics.per_tag); never read them as a total
+                      tags_in_current_window=r['tagged'], visits_in_current_window=r['visits'], steps_in_current_window=r['steps'])
     def journey(days=28):
-        sb = cloud.get('scoreboard') or {}; rows = sb.get('daily') or []
-        # 26 Dec 2026 (ACQ-1837): one definition of '28 days' for every report, the helper's (ops/loopctl.py
-        # outcomes_view): the 28 Chicago days ending on today's Chicago date, a day without a row counted as unread.
-        # It was the 28 UTC days ending today; ops/operator/metrics_check.py uses the same window.
-        try:
-            from zoneinfo import ZoneInfo
-            end = dt.datetime.now(ZoneInfo('America/Chicago')).date()
-        except Exception:
-            end = (dt.datetime.utcnow() - dt.timedelta(hours=6)).date()
-        cut = (end - dt.timedelta(days=days - 1)).isoformat()
+        sb = cloud.get('scoreboard') or {}
+        # One definition of '28 days' for every report: tagrecord.last_rows (the 28 Chicago days ending on today's
+        # Chicago date, as the helper's outcomes_view counts them; ACQ-1837). With no rows in it, or an unreadable
+        # cloud.json, every visit figure is None: unread, not 0.
+        rows = tagrecord.last_rows(sb.get('daily') if isinstance(sb.get('daily'), list) else [], days)
         tot = collections.Counter()
-        for r in rows if isinstance(rows, list) else []:
-            if str(r.get('date_chicago', '')) < cut: continue
+        for r in rows:
             # 26 Dec 2026 (audit): a day that was not read is counted as unread, never added as 0.
             if r.get('genuine_visitors') is None: tot['unread_days_visits'] += 1
             tot['qualified_visits'] += int(r.get('genuine_visitors') or 0)
@@ -143,6 +137,7 @@ def main():
             for k in ('assessment_starts', 'tour_form_views', 'tour_requests'):
                 if r.get(k) is None: tot['unread_days_' + k] += 1
                 tot[k] += int(r.get(k) or 0)
+        got = lambda k, unread_key: (tot[k] if rows and tot[unread_key] < len(rows) else None)
         improved = sum(v['outcomes'].get('correction', 0) + v['outcomes'].get('addition', 0) for k, v in out.items() if 'VERIFY' in k)
         check_answers = sum(v['answered'] for k, v in out.items() if 'VERIFY' in k)
         domains = len({p.get('domain_sha256') for p in P})
@@ -152,8 +147,11 @@ def main():
                     our_answers_to_people=sum(1 for o in OURS if o.get('type') == 'email_reply'), automatic_replies=len(AUTO), delivery_failures=len(bounced),
                     check_answers=check_answers,
                     check_answers_that_improved_a_page=improved, public_pages_that_list_us=(sb.get('outside_links') or {}).get('placements_live'),
-                    days=days, qualified_visits=tot['qualified_visits'], visits_from_other_sites=tot['from_other_sites'],
-                    assessment_starts=tot['assessment_starts'], tour_form_views=tot['tour_form_views'], inquiries=tot['tour_requests'],
+                    completed_email_actions_without_a_send_time=NO_TIME,
+                    days=days, window=[rows[0]['date_chicago'], rows[-1]['date_chicago']] if rows else None, days_with_a_row=len(rows),
+                    qualified_visits=got('qualified_visits', 'unread_days_visits'), visits_from_other_sites=got('from_other_sites', 'unread_days_visits'),
+                    assessment_starts=got('assessment_starts', 'unread_days_assessment_starts'), tour_form_views=got('tour_form_views', 'unread_days_tour_form_views'),
+                    inquiries=got('tour_requests', 'unread_days_tour_requests'),
                     days_not_read={'visits': tot['unread_days_visits'], 'assessment_starts': tot['unread_days_assessment_starts'],
                                    'tour_form_views': tot['unread_days_tour_form_views'], 'tour_requests': tot['unread_days_tour_requests']})
     if a.by_thread:
@@ -169,10 +167,12 @@ def main():
     print('emails', len(E), '| replies from people', len(P), '| automatic', len(AUTO), '| replies not matched to an email', unmatched)
     print('%-34s %5s %5s %4s %7s %6s  %s' % ('approach', 'sent', 'deliv', 'ans', 'per100', 'med h', 'outcomes of the answers'))
     for k, r in sorted(out.items(), key=lambda z: -z[1]['sent']):
-        print('%-34s %5d %5d %4d %7s %6s  %s | visits on tags %d (steps %d)' % (k[:34], r['sent'], r['delivered'], r['answered'], r['per_100'], r['median_hours'], ', '.join('%s %d' % kv for kv in sorted(r['outcomes'].items(), key=lambda z: -z[1])), r['tagged_visits'], r['tour_path_steps']))
+        print('%-34s %5d %5d %4d %7s %6s  %s | tags with a landing on record %d (%d days)' % (k[:34], r['sent'], r['delivered'], r['answered'], r['per_100'], r['median_hours'], ', '.join('%s %d' % kv for kv in sorted(r['outcomes'].items(), key=lambda z: -z[1])), r['tags_with_a_landing_on_record'], r['landing_days_on_record']))
     print()
     print('THE JOURNEY: %(emails)d emails -> %(answers_from_people)d answers from people (%(organisations_that_answered)d organisations) -> %(check_answers_that_improved_a_page)d of %(check_answers)d check answers improved a page -> %(public_pages_that_list_us)s public pages list us' % J)
-    print('             last %(days)d days: %(qualified_visits)d qualified visits, %(visits_from_other_sites)d from other sites, %(assessment_starts)d assessment starts, %(tour_form_views)d tour-form views, %(inquiries)d inquiries' % J)
+    U = {k: ('unread' if v is None else v) for k, v in J.items()}
+    print('             last %(days)d days (%(days_with_a_row)s with a row, %(window)s): %(qualified_visits)s qualified visits, %(visits_from_other_sites)s from other sites, %(assessment_starts)s assessment starts, %(tour_form_views)s tour-form views, %(inquiries)s inquiries; days not read: %(days_not_read)s' % U)
+    if NO_TIME: print('             not counted as emails: %d completed email actions with no send time on record (%s)' % (len(NO_TIME), ', '.join(str(x) for x in NO_TIME)))
     print('             (which channel a tour-form view came from is not recorded; Search Console\'s links report is incomplete and is not a count of links)')
     print('COUNTS, each a different thing: %(emails)d emails = %(first_contacts)d first contacts (one per organisation written to) + %(follow_ups)d follow-ups; our %(our_answers_to_people)d answers to people are not in that number' % J)
     print('             answers from people: %(answers_from_people)d messages from %(organisations_that_answered)d organisations (%(mail_domains_that_answered)d mail domains: one domain can hold several offices); %(automatic_replies)d automatic replies; %(delivery_failures)d delivery failures' % J)

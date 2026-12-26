@@ -9,7 +9,7 @@ Netlify get-topk urls_with_query outputs of the /t/ beacons (the last 24 hours o
 keeps no more on this plan), and prints:
   1. qualified (genuine) visitors per day window by channel (facebook, referral, search, other);
   2. tour-path steps in the window (totals: the daily rows hold no channel per step);
-  3. per ref tag, every step the monitoring pass attributed to it (metrics.per_tag, all time);
+  3. per ref tag, every step the monitoring pass attributed to it (metrics.per_tag: what the last monitoring pass wrote for each tag, NOT a total; a tag's history is ops/operator/tagrecord.py, corrected 26 Dec 2026);
   4. from beacon files: each step by its one-word arrival note (?s=), and which steps carry no note;
   5. placements: visitors per referring host where the store has them (scoreboard.outside_links);
   6. the unattributed share and what it is made of.
