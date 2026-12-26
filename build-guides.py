@@ -33862,7 +33862,7 @@ GUIDES = [
                    "with help from the ABE Help Line on 1-800-843-6154."),
         "sources": srcs("idhs_snap", "idhs_snap_124", "idhs_snap_124d", "idhs_snap_apply",
                         "idhs_snap_emergency", "idhs_snap_work", "idhs_snap_work_faq",
-                        "idhs_snap_noncitizen"),
+                        "idhs_snap_noncitizen", "hfs_noncitizen_changes"),
         "body": [
             ("The income limits, and which column applies to your parent", [
                 "<p>The Illinois Department of Human Services (IDHS) runs SNAP in Illinois; "
@@ -33929,18 +33929,28 @@ GUIDES = [
                 "income, cash and bank accounts that are less than the rent or mortgage plus "
                 "utility costs; monthly income under $150 with cash and bank accounts of no "
                 "more than $100; or a migrant farm worker in the household with cash and bank "
-                "accounts of no more than $100. Valid identification is needed.</p>",
+                "accounts of no more than $100. Valid identification is needed. &ldquo;If you "
+                "cannot wait to speak to a caseworker, the receptionist will make an appointment "
+                "for you for the next day.&rdquo; For food in the meantime, IDHS&rsquo;s leaflet "
+                "says to call 1-800-843-6154 for the nearest food pantry or soup kitchen, and its "
+                "non-citizen page points to WeGotYouIllinois.org/find-food.</p>",
             ]),
             ("Work rules: a parent aged 60 to 64", [
                 "<p>IDHS says able-bodied adults without dependents aged 18 to 64 who receive "
                 "SNAP and do not qualify for an exemption must meet the work requirement; under "
                 "federal law, dependents means only children aged 13 or younger who live in the "
                 "home. Illinois could not renew its statewide waiver when it expired on "
-                "31 January 2026, and IDHS says people who are not meeting the requirement or "
-                "exempt started losing benefits from 1 May 2026. &ldquo;Adults who are not "
+                "31 January 2026, and IDHS says ABAWDs who are not meeting the work requirement "
+                "and are not otherwise exempt started losing SNAP benefits from 1 May 2026. &ldquo;Adults who are not "
                 "exempt or not meeting the Work Requirement are limited to 3 months of SNAP "
                 "benefits in a fixed 3-year period.&rdquo; IDHS&rsquo;s page gives the current "
-                "period as 1 January 2024 to 31 December 2026.</p>",
+                "period as 1 January 2024 to 31 December 2026. For a parent who lost SNAP under "
+                "this limit, IDHS says: &ldquo;To get SNAP again, you must; Meet the Work "
+                "Requirement for a 30-day period; or Become exempt. Otherwise, you need to wait "
+                "until January 01, 2027 before you may be eligible under the new 3-year period "
+                "of January 01, 2027 through December 31, 2029.&rdquo; IDHS also notes that "
+                "further federal changes, including to who must follow the requirements, will "
+                "be implemented soon.</p>",
                 "<p>IDHS&rsquo;s list of exemptions includes people aged 65 and older, and "
                 "anyone &ldquo;experiencing a physical and/or mental condition that limits "
                 "their ability to work or work the required number of hours.&rdquo; A parent "
@@ -33948,7 +33958,13 @@ GUIDES = [
                 "exemption, and IDHS says: &ldquo;IDHS usually does not need medical records "
                 "unless something is questionable.&rdquo; An exemption can be reported through "
                 "Manage My Case at abe.illinois.gov, on 1-800-843-6154, or at the local office; "
-                "IDHS&rsquo;s screener on the ABE portal helps to see whether one applies.</p>",
+                "IDHS&rsquo;s screener on the ABE portal helps to see whether one applies. "
+                "&ldquo;If the Social Security Administration (SSA) has determined that you are "
+                "disabled, IDHS can confirm that through its system, no request for exemption "
+                "is needed.&rdquo; And for a parent who is subject to the rule but could not "
+                "meet it: &ldquo;If IDHS determines you have a good reason for not meeting the "
+                "Work Requirement, we will not take an action to stop your SNAP benefits.&rdquo; "
+                "The good reason has to be reported to IDHS, by the same routes.</p>",
             ]),
             ("A parent who is not a U.S. citizen: the change from 1 April 2026", [
                 "<p>IDHS says a federal law passed in 2025, H.R. 1, narrowed which non-citizens "
@@ -33959,13 +33975,19 @@ GUIDES = [
                 "active-duty member or their dependent, credited with 40 qualifying quarters of "
                 "work history, or within an exception under PRWORA. IDHS&rsquo;s page also lists "
                 "earlier statuses, such as refugee or asylee, that exempt a permanent resident "
-                "from the 5-year wait.</p>",
+                "from the 5-year wait. &ldquo;An individual is not considered an LPR if they have "
+                "applied to adjust status and have not yet received a decision.&rdquo; If your "
+                "parent lives with citizen family members: &ldquo;In households with mixed "
+                "immigration statuses, SNAP benefits will only be issued to family members who "
+                "are U.S. citizens or hold one of the noncitizen statuses listed above.&rdquo;</p>",
                 "<p>&ldquo;For people currently receiving SNAP, the eligibility change will be "
-                "applied at their next redetermination on or after April 1.&rdquo; IDHS adds: "
-                "&ldquo;At this time, there will not be any changes to any cash or medical "
+                "applied at their next redetermination on or after April 1.&rdquo; On its page "
+                "about the SNAP change from 1 April 2026, IDHS adds: &ldquo;At this time, there will not be any changes to any cash or medical "
                 "benefits that eligible noncitizens receive through the Illinois Department of "
                 "Human Services or the Illinois Department of Healthcare and Family "
-                "Services.&rdquo; It names the Family Support Hotline, 1-855-435-7693, run by "
+                "Services.&rdquo; That statement is about the SNAP change; for Medicaid, HFS now "
+                "says: &ldquo;As of October 1, 2026, some noncitizens will no longer qualify for "
+                "federally funded Medicaid.&rdquo; IDHS names the Family Support Hotline, 1-855-435-7693, run by "
                 "the Illinois Coalition for Immigrant and Refugee Rights, for other support. For "
                 "Medicaid and care, see <a href=\"/guides/illinois-medicaid-immigrant-parent-care/\">"
                 "Illinois Medicaid for an immigrant parent&rsquo;s care</a>.</p>",
@@ -33974,7 +33996,9 @@ GUIDES = [
                 "<p>&ldquo;If your SNAP application is turned down, you can appeal and ask for "
                 "a fair hearing.&rdquo; IDHS&rsquo;s leaflet also lists the right to &ldquo;Be "
                 "notified in writing before your SNAP benefits are reduced or "
-                "terminated&rdquo;. Once approved, your parent must report a move and changes in "
+                "terminated&rdquo;. To ask about an appeal and a fair hearing, the leaflet says to ask "
+                "the caseworker or call IDHS on 1-800-843-6154; the IDHS pages this guide cites "
+                "do not give a deadline for asking, so ask when you call. Once approved, your parent must report a move and changes in "
                 "household size or income, and keep caseworker appointments; eligibility is "
                 "reviewed from time to time. If your parent also has Medicaid, the renewal "
                 "rules differ when a case includes SNAP: see "
