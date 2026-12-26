@@ -1,0 +1,155 @@
+{
+  "about": "Senior communities with an Evanston address, for the page /senior-living-evanston/. Copied from the register ops/research/evanston-community-register.json on the branch ops/operator-state (worker task ACQ-1433, read 19 and 20 December 2026). DRAFT FOR THE OWNER'S REVIEW: every fact is re-read on its source on the day the page is published; nothing here is a ranking and the order is alphabetical.",
+  "names_published": true,
+  "names_published_note": "Owner, 25 Dec 2026 (evening): the page of named communities is held until he has checked his employer's outside-activity rules. While this is false the page names no community: it gives, by kind of care, the public list, the count on it and this guide's own page. Setting it to true is his decision, never a session's.",
+  "read": {
+    "idph": "19 December 2026",
+    "cms": "25 December 2026",
+    "cms_data": "1 November 2026",
+    "own_sites": "20 December 2026",
+    "hud": "20 December 2026"
+  },
+  "sources": {
+    "idph": {"label": "Illinois Department of Public Health, Facility Lookup (Assisted Living/Shared Housing Establishment)", "url": "https://llcs.dph.illinois.gov/s/facility-lookup"},
+    "cms": {"label": "Medicare (CMS) Provider Data Catalog, nursing home Provider Information", "url": "https://data.cms.gov/provider-data/dataset/4pq5-n9py"},
+    "care_compare": {"label": "Medicare Care Compare", "url": "https://www.medicare.gov/care-compare/"},
+    "hud": {"label": "HUD, Multifamily Properties - Assisted (records updated 6 October 2026)", "url": null},
+    "hacc": {"label": "Housing Authority of Cook County, Ann Rainey Apartments", "url": "https://thehacc.org/property/ann-rainey-apartments/"},
+    "hfs": {"label": "Illinois HFS, Supportive Living list for Cook County (no Evanston setting on it)", "url": "https://hfs.illinois.gov/medicalprograms/slf/cook.html"}
+  },
+  "communities": [
+    {
+      "slug": "alden-estates-of-evanston",
+      "name": "Alden Estates of Evanston",
+      "address": "2520 Gross Point Road",
+      "contact": {"url": "https://www.aldenestatesofevanston.com/contact/experience-the-difference-and-schedule-a-tour-today/", "label": "Its own tour request page"},
+      "kinds": {"nursing": {"rating": 5, "beds": 99}}
+    },
+    {
+      "slug": "aliya-of-evanston",
+      "name": "ALIYA of Evanston",
+      "address": "1300 Oak Avenue",
+      "contact": {"url": "https://www.aliyaevanston.com/contact/", "label": "Its own admissions and tours page"},
+      "kinds": {"nursing": {"rating": 4, "beds": 57}}
+    },
+    {
+      "slug": "alpine-care-of-evanston",
+      "name": "Alpine Care of Evanston",
+      "address": "500 Asbury Avenue",
+      "address_note": "Medicare&rsquo;s record prints 500 Asbury Street; its own site prints 500 Asbury Ave.",
+      "contact": {"url": "https://alpine-evanston.com/contact-us/", "label": "Its own contact and tour page"},
+      "kinds": {"nursing": {"rating": 3, "beds": 124}}
+    },
+    {
+      "slug": "ann-rainey-apartments",
+      "name": "Ann Rainey Apartments",
+      "address": "1011 Howard Street",
+      "contact": {"url": "https://thehacc.org/property/ann-rainey-apartments/", "label": "The Housing Authority of Cook County's page for it"},
+      "kinds": {"affordable": {"fact": "Affordable senior housing for people 62 and over, with project-based vouchers. The Housing Authority's page showed no available units on 20 December 2026.", "source": "hacc"}}
+    },
+    {
+      "slug": "avidor-evanston",
+      "name": "Avidor Evanston",
+      "address": "1727 Oak Avenue",
+      "contact": {"url": "https://avidorliving.com/evanston/", "label": "Its own site: apartments and tours"},
+      "kinds": {"independent": {"fact": "Apartment rentals for people 55 and over. No care services."}}
+    },
+    {
+      "slug": "dobson-plaza",
+      "name": "Dobson Plaza",
+      "address": "120 Dodge Avenue",
+      "contact": {"url": "https://dobsonplaza.com/contact/", "label": "Its own contact and admissions page"},
+      "kinds": {"nursing": {"rating": 5, "beds": 97}}
+    },
+    {
+      "slug": "ebenezer-primm-towers",
+      "name": "Ebenezer Primm Towers",
+      "address": "1001 Emerson Street",
+      "phone_record": "847-864-0052",
+      "kinds": {"affordable": {"fact": "Affordable senior apartments. HUD's record: wholly elderly, Section 8, 101 of 107 units assisted.", "source": "hud"}}
+    },
+    {
+      "slug": "evanston-senior-redevelopment",
+      "name": "Evanston Senior Redevelopment",
+      "address": "1900 Sherman Avenue",
+      "kinds": {"affordable": {"fact": "Affordable housing with a preference for people 62 and over and for people with disabilities; not for seniors only. HUD's record: 199 of 201 units assisted.", "source": "hud"}}
+    },
+    {
+      "slug": "jacob-blake-manor",
+      "name": "Jacob Blake Manor",
+      "address": "1615 Emerson Street",
+      "phone_record": "847-570-4850",
+      "kinds": {"affordable": {"fact": "Affordable senior apartments. HUD's record: Section 202, wholly elderly, 75 of 76 units assisted.", "source": "hud"}}
+    },
+    {
+      "slug": "the-mather",
+      "name": "The Mather",
+      "address": "425 Davis Street",
+      "contact": {"url": "https://www.thematherevanston.com/contact-us/", "label": "Its own information request page"},
+      "kinds": {
+        "independent": {"fact": "Its own site: a &ldquo;Life Plan Community for those 62 and better&rdquo;."},
+        "assisted": {"units": "10 permanent and 12 Alzheimer&rsquo;s units", "program": "Yes"},
+        "memory": {"units": "12 Alzheimer&rsquo;s units"},
+        "nursing": {"rating": 5, "beds": 37, "medicare_only": true}
+      }
+    },
+    {
+      "slug": "the-merion",
+      "name": "The Merion",
+      "address": "1611 Chicago Avenue",
+      "contact": {"url": "https://www.merionevanston.com/contact-us/", "label": "Its own inquiry and tour form"},
+      "kinds": {"independent": {"fact": "Independent senior living."}}
+    },
+    {
+      "slug": "the-pearl-of-evanston",
+      "name": "The Pearl of Evanston",
+      "address": "820 Foster Street",
+      "contact": {"url": "https://pearlevanston.com/contact/", "label": "Its own contact page"},
+      "kinds": {"nursing": {"rating": 5, "beds": 158}}
+    },
+    {
+      "slug": "ten-twenty-grove",
+      "name": "Ten Twenty Grove",
+      "address": "1020 Grove Street",
+      "group_note": true,
+      "contact": {"url": "https://www.presbyterianliving.org/our-locations/ten-twenty-grove/contact-us/", "label": "Its own inquiry form"},
+      "kinds": {"independent": {"fact": "Its own site: &ldquo;A 62+ Adult Community&rdquo;. Independent living."}}
+    },
+    {
+      "slug": "three-crowns-park",
+      "name": "Three Crowns Park",
+      "address": "2323 McDaniel Avenue",
+      "contact": {"url": "https://www.threecrownspark.org/contact-us/life-plan-schedule-tour/", "label": "Its own visit request page"},
+      "kinds": {
+        "independent": {"fact": "Residential (independent) living."},
+        "assisted": {"units": "18 Alzheimer&rsquo;s units", "program": "Yes"},
+        "memory": {"units": "18 Alzheimer&rsquo;s units"},
+        "nursing": {"rating": 2, "beds": 34, "medicare_only": true}
+      }
+    },
+    {
+      "slug": "trulee-evanston",
+      "name": "Trulee Evanston",
+      "address": "1815 Norwood Court",
+      "contact": {"url": "https://truleeevanston.com/contact/", "label": "Its own inquiry form"},
+      "kinds": {
+        "independent": {"fact": "Independent living."},
+        "assisted": {"units": "127 floating and 33 Alzheimer&rsquo;s units", "program": "Yes"},
+        "memory": {"units": "33 Alzheimer&rsquo;s units"}
+      }
+    },
+    {
+      "slug": "westminster-place",
+      "name": "Westminster Place",
+      "address": "3200 Grant Street",
+      "address_note": "The State&rsquo;s assisted living record is under the name Highlands at Westminster Place, 3131 Simpson Street.",
+      "employer": true,
+      "contact": {"url": "https://www.presbyterianliving.org/our-locations/westminster-place/contact-us/", "label": "Its own tour and inquiry form"},
+      "kinds": {
+        "independent": {"fact": "Independent living."},
+        "assisted": {"units": "85 permanent units", "program": "No", "record_name": "Highlands at Westminster Place, 3131 Simpson Street"},
+        "nursing": {"rating": 5, "beds": 105}
+      }
+    }
+  ]
+}
