@@ -68,8 +68,18 @@ def steps_tied(sb):
     if not isinstance(sr, dict) or not isinstance(sr.get("tied_to_a_family_source"), dict): return ""
     t = sr["tied_to_a_family_source"]; f = sr.get("on_file") or {}
     part = lambda k, name: "%s %s of %s" % (name, "unread" if t.get(k) is None else t[k], "unread" if f.get(k) is None else f[k])
-    return (" Whose steps (read through %s from each day's note; later days not yet read this way): tied to a family's source, %s, %s, %s."
-            % (sr.get("through", "an unstated day"), part("checklist_opens", "checklist opens"), part("assessment_starts", "assessment starts"), part("tour_form_views", "tour-form views")))
+    # Later days say it themselves where a monitoring pass wrote steps_by_source (tagrecord.py --row DAY --steps ...).
+    later = [r for r in (sb.get("daily") or []) if isinstance(r, dict) and str(r.get("date_chicago", "")) > str(sr.get("through", "")) and isinstance(r.get("steps_by_source"), dict)]
+    since = ""
+    if later:
+        known = tagrecord.registry(tagrecord.load("growth.json", {}), tagrecord.load("state.json", {}), {"scoreboard": sb})
+        def tied(k):
+            got = [(s, n) for r in later for s, n in (r["steps_by_source"].get(k) or {}).items() if isinstance(n, int)]
+            return "%s %d of %d" % (k.replace("_", " "), sum(n for s, n in got if tagrecord.family_source(s, known)), sum(n for s, n in got))
+        since = " Since then, on the %d days whose row gives each step its link: %s." % (len(later), ", ".join(tied(k) for k in ("checklist_opens", "assessment_starts", "tour_form_views")))
+    return (" Whose steps (read through %s from each day's note): tied to a family's source, %s, %s, %s.%s"
+            % (sr.get("through", "an unstated day"), part("checklist_opens", "checklist opens"), part("assessment_starts", "assessment starts"), part("tour_form_views", "tour-form views"),
+               since or " Later days say it themselves once a pass writes each step's link (tagrecord.py --row DAY --steps)."))
 
 
 def main():

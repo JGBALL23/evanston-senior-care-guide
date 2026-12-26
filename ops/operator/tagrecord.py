@@ -162,6 +162,34 @@ def last_rows(daily, days=28, end=None):
     return inside or [r for r in rows if r["date_chicago"] <= end][-days:]
 
 
+STEP_KEYS = ("checklist_opens", "assessment_starts", "tour_form_views", "tour_requests")
+PLAIN_SOURCES = ("search", "facebook", "direct", "other")      # an arrival with no tag: by the referring site, or none
+
+
+def add_steps(row, steps, replace=False):
+    """Writes into a daily row which link each tour-path step came by: {step: {tag or plain source: count}}. The
+    beacons already carry the arrival's tag (s=); this keeps the count per tag that the totals give, nothing about
+    a person. Returns an error text, or None. (Audit, 26 Dec 2026: six tour-form views were on file and nobody could
+    say whether a family had made one.)"""
+    if not isinstance(steps, dict) or any(k not in STEP_KEYS or not isinstance(v, dict) or any(
+            not (s in PLAIN_SOURCES or SHAPE.fullmatch(str(s))) or not isinstance(n, int) or isinstance(n, bool) or n < 0 for s, n in v.items()) for k, v in steps.items()):
+        return '--steps takes {"tour_form_views": {"a tag, or search, facebook, direct, other": whole number}}; the steps are %s' % ", ".join(STEP_KEYS)
+    held = row.get("steps_by_source") if isinstance(row.get("steps_by_source"), dict) else {}
+    for k, v in steps.items():
+        cur = held.get(k) if isinstance(held.get(k), dict) else {}
+        for s, n in v.items(): cur[s] = n if replace else (cur.get(s) or 0) + n
+        held[k] = cur
+    if steps: row["steps_by_source"] = held
+    return None
+
+
+def family_source(src, known=None):
+    """Can a step that came by this source be a family's? Search, a post in a public group, a listed link, a sheet
+    or a family link: yes. An email's tag (the office may be the one clicking), our own checks, direct, other: not
+    known, so not counted as a family's."""
+    return src in ("search", "facebook") or kind_of(src, known) in ("post",) + FAMILY_KINDS
+
+
 def read_ledger():
     return load("tag_ledger.json", {}) or {}
 
@@ -179,6 +207,10 @@ def fold(daily, known, ledger):
 
 
 def selftest():
+    r = {}; assert add_steps(r, {"tour_form_views": {"fb-a-1": 1, "direct": 2}}) is None and add_steps(r, {"tour_form_views": {"fb-a-1": 1}}) is None
+    assert r == {"steps_by_source": {"tour_form_views": {"fb-a-1": 2, "direct": 2}}}, r
+    assert add_steps({}, {"tour_form_views": {"someone@example.org": 1}}) and add_steps({}, {"page_views": {"direct": 1}}) and add_steps({}, {"tour_form_views": {"direct": -1}})
+    assert family_source("search") and family_source("fb-a-1") and family_source("ls-b") and family_source("fd-9") and not family_source("em-x1") and not family_source("direct")
     known = registry({"ready": [{"tag": "nfa-0107", "type": "followup_draft", "family_tag": "fd-0107"}, {"tag": "hol-x-1", "type": "post_text"}]},
                      {"actions": [{"tag": "ls-1", "type": "email"}, {"tag": "ls-1", "type": "listing"}, {"tag": "em-1", "type": "email"}]},
                      {"metrics": {"per_tag": {"sheet-wtc": {}}}})
@@ -220,14 +252,18 @@ def main():
             print('--tags takes {"tag": whole number of landings}'); sys.exit(2)
         ta = row.get("tags_active") if isinstance(row.get("tags_active"), dict) else {}
         for tg, n in tags.items(): ta[tg] = n if replace else (ta.get(tg) or 0) + n
-        row["tags_active"] = ta
+        if arg("--tags") is not None: row["tags_active"] = ta      # no --tags: the tags were not read, and unread is not "none"
+        else: ta = row.get("tags_active")
         if arg("--own-checks") is not None:
             own = int(arg("--own-checks"))
             row["own_checks"] = own if replace else (row.get("own_checks") or 0) + own
+        bad = add_steps(row, json.loads(arg("--steps") or "{}"), replace)
+        if bad: print(bad); sys.exit(2)
         with open(os.path.join(OPS, "cloud.json"), "w", encoding="utf-8", newline="\n") as fh:
             fh.write(json.dumps(cloud, indent=1, ensure_ascii=True) + "\n")      # the file's own formatting
         new = sorted(tg for tg in tags if tg not in known)
-        print("row %s: tags_active %s, own_checks %s%s" % (day, json.dumps(ta, sort_keys=True), row.get("own_checks", "not given"),
+        if row.get("steps_by_source"): print("row %s: steps_by_source %s" % (day, json.dumps(row["steps_by_source"], sort_keys=True)))
+        print("row %s: tags_active %s, own_checks %s%s" % (day, json.dumps(ta, sort_keys=True) if isinstance(ta, dict) else "not read", row.get("own_checks", "not given"),
                                                            ("; no record gave out: " + ", ".join(new)) if new else ""))
         sys.argv.append("--fold")
     if "--fold" in sys.argv:
