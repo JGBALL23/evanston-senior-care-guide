@@ -33,6 +33,7 @@ import { createRequire } from "node:module";
 import { writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { goodThrough, oldestDay, LINK_LINE } from "./sheet_dates.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const OUT = join(ROOT, "_dist", "downloads", "hospital-discharge-questions.pdf");
@@ -55,6 +56,11 @@ export const GUIDES = {
   B: ["illinois-nursing-home-bed-hold-hospitalization", "Bed holds when a nursing home resident goes to the hospital", "25 December 2026"],
   M: ["illinois-medicaid-pending-nursing-home", "When Medicaid is still pending at an Illinois nursing home", "16 December 2026"],
 };
+// 26 Dec 2026 (ESCG worker ACQ-1817): Checked on is the oldest reviewed date of
+// the guides behind the lines (each line is checked word for word against its
+// built guide by the test); Good through counts from it (tools/sheet_dates.mjs).
+export const CHECKED = oldestDay(...Object.values(GUIDES).map((g) => g[2]));
+export const GOOD_THROUGH = goodThrough(CHECKED);
 export const guideUrl = (k) => `${SITE}/guides/${GUIDES[k][0]}/?ref=${REF}`;
 
 // Sentences, each word for word as the named guide's built page prints it.
@@ -109,6 +115,8 @@ p { margin: 0 0 2.5pt; }
 .foot ol { list-style: none; padding: 0; margin: 2pt 0 0; }
 .foot li { display: block; margin: 0 0 1pt; }
 .site { color: #12324a; font-size: 9pt; font-weight: 600; }
+.dates { display: block; margin: 0 0 3pt; } .dates b, .box b { color: #12324a; }
+.box { border: 1px solid #d9d2c3; border-radius: 3pt; padding: 3pt 5pt; margin: 0 0 3pt; }
 .tour { text-decoration: underline; text-underline-offset: 2px; }
 </style></head><body>
 <h1>Before the discharge day: questions for an Illinois family whose parent may go to a nursing home or rehab</h1>
@@ -139,8 +147,10 @@ p { margin: 0 0 2.5pt; }
 <div class="foot">
   <div class="l"><div>The guides behind each line (each cites its official sources):</div><ol>${guides}</ol></div>
   <div class="r"><a class="site" href="${guideUrl("D")}">evanstonseniorcareguide.com</a><br>
-  Free, sourced guides on senior care for families in Evanston and the North Shore.<br><br>
-  Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication. It ranks no community. Educational only, not legal or medical advice.<br>
+  Free, sourced guides on senior care for families in Evanston and the North Shore.<br>
+  <span class="dates"><b>Checked on</b> ${CHECKED}. <b>Good through</b> ${GOOD_THROUGH}. ${esc(LINK_LINE)}</span>
+  <div class="box"><b>What this is.</b> Every line is from one of the site&rsquo;s dated guides, each citing its official sources. No sign-up, no form, nothing sold.
+  Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication. It ranks no community. Educational only, not legal or medical advice.</div>
   <a class="tour" href="${TOUR_URI}">${esc(TOUR_LINE)}</a></div>
 </div>
 </body></html>`;

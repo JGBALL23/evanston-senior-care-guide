@@ -1,0 +1,121 @@
+#!/usr/bin/env python3
+"""Offline test: the desk cards and the dates on the sheets (ACQ-1817, 26 Dec 2026).
+
+Needs node and poppler-utils (pdfinfo, pdftotext); decodes the QR codes when
+the Python package zxingcpp and Pillow are installed (pdftoppm renders the
+card), and says SKIP for that one check otherwise. Checks, for each card in
+tools/desk_cards.mjs: one 4.25 x 5.5 inch page under 200 KB that poppler
+reads with no warnings; it prints the question /for-organizations/ prints,
+Checked on and Good through (the sheet's own dates), the line "The link
+always opens the current one.", a "What this is" box with "No sign-up, no
+form, nothing sold." and the default disclosure word for word; it names no
+community and prints no phone number; its link and its QR code open the
+guide page with the card's own ref tag, and that page offers the sheet;
+/for-organizations/ offers the card. For each sheet: it prints Checked on
+and Good through, and Good through is the oldest check date plus GOOD_DAYS.
+Exit 0 on pass.
+"""
+import json, os, re, subprocess, sys, tempfile
+from datetime import datetime, timedelta
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DIST = os.path.join(ROOT, "_dist")
+DEFAULT_LINE = ("Evanston Senior Care Guide is an independent educational resource "
+                "and currently receives no referral fees or commissions.")
+LINK_LINE = "The link always opens the current one."
+fails = 0
+
+
+def check(name, ok, info=""):
+    global fails
+    print(("  ok    " if ok else "  FAIL  ") + name + (("  (" + str(info) + ")") if info and not ok else ""))
+    if not ok:
+        fails += 1
+
+
+def run(*a):
+    p = subprocess.run(a, capture_output=True, text=True)
+    return p.stdout, p.stderr
+
+
+js = """
+const c = await import(process.argv[1] + '/tools/desk_cards.mjs');
+const w = await import(process.argv[1] + '/tools/who_to_call_sheet.mjs');
+const d = await import(process.argv[1] + '/tools/discharge_questions_sheet.mjs');
+const s = await import(process.argv[1] + '/tools/sheet_dates.mjs');
+console.log(JSON.stringify({cards: c.CARDS.map(x => ({...x, url: c.cardUrl(x)})), good_days: s.GOOD_DAYS,
+  sheets: [["evanston-who-to-call.pdf", [w.CHECKED], w.GOOD_THROUGH],
+           ["hospital-discharge-questions.pdf", Object.values(d.GUIDES).map(g => g[2]), d.GOOD_THROUGH]]}));
+"""
+out = subprocess.run(["node", "--input-type=module", "-e", js, ROOT], capture_output=True, text=True)
+if out.returncode:
+    print(out.stderr)
+    sys.exit("FAIL: could not read tools/desk_cards.mjs")
+M = json.loads(out.stdout)
+day = lambda s: datetime.strptime(s, "%d %B %Y")
+fmt = lambda d: "%d %s" % (d.day, d.strftime("%B %Y"))
+flat = lambda t: re.sub(r"\s+", " ", t.replace("\u00ad", "")).strip()
+forg = open(os.path.join(DIST, "for-organizations", "index.html"), encoding="utf-8").read()
+
+try:
+    import zxingcpp
+    from PIL import Image
+except ImportError:
+    zxingcpp = None
+
+for c in M["cards"]:
+    pdf = os.path.join(DIST, "downloads", "desk-card-%s.pdf" % c["name"])
+    print(c["name"])
+    check("the card is built", os.path.exists(pdf))
+    if not os.path.exists(pdf):
+        continue
+    info, err = run("pdfinfo", pdf)
+    check("poppler reads it with no warnings", err.strip() == "", err.strip()[:200])
+    check("one page", re.search(r"^Pages:\s+1$", info, re.M) is not None)
+    check("4.25 x 5.5 inches", "Page size:       306 x 396 pts" in info)
+    check("under 200 KB", os.path.getsize(pdf) < 200 * 1024, os.path.getsize(pdf))
+    text, err = run("pdftotext", pdf, "-")
+    check("pdftotext reads it with no warnings", err.strip() == "", err.strip()[:200])
+    t = flat(text)
+    q = c["question"]
+    check("the question in the family's words", q in t, q)
+    check("/for-organizations/ asks the same question",
+          q.replace("\u2019", "&rsquo;") in forg or q in forg)
+    check("Checked on is the sheet's date", "Checked on %s." % c["checked"] in t, c["checked"])
+    check("Good through is the sheet's date", "Good through %s." % c["good"] in t, c["good"])
+    check("the line on the current one", LINK_LINE in t)
+    check("a What this is box", "WHAT THIS IS" in t and "No sign-up, no form, nothing sold." in t)
+    check("the default disclosure, word for word", DEFAULT_LINE in t)
+    check("names no community", not re.search(r"westminster|presbyterian|trulee|three crowns|mather|king home|merion", t, re.I))
+    check("no phone number", not re.search(r"\d{3}-\d{3}-\d{4}", t))
+    raw = open(pdf, "rb").read()
+    check("its link is the guide with the card's own tag", c["url"].encode() in raw and
+          c["url"].endswith("/?ref=" + c["ref"]) and c["ref"].startswith("card-"))
+    check("no other link", set(re.findall(rb"https?://[^)\s>]+", raw)) <= {c["url"].encode()},
+          set(re.findall(rb"https?://[^)\s>]+", raw)))
+    page = os.path.join(DIST, "guides", c["slug"], "index.html")
+    check("the guide it opens offers the sheet", os.path.exists(page) and
+          ('href="/downloads/%s"' % c["sheet"]) in open(page, encoding="utf-8").read())
+    check("/for-organizations/ offers the card", ('href="/downloads/desk-card-%s.pdf"' % c["name"]) in forg)
+    if zxingcpp is None:
+        print("  SKIP  the QR code opens the same link (zxingcpp or Pillow not installed)")
+    else:
+        with tempfile.TemporaryDirectory() as tmp:
+            run("pdftoppm", "-r", "300", "-png", pdf, os.path.join(tmp, "c"))
+            png = [f for f in os.listdir(tmp) if f.endswith(".png")]
+            got = [r.text for r in zxingcpp.read_barcodes(Image.open(os.path.join(tmp, png[0])))] if png else []
+        check("the QR code opens the same link", got == [c["url"]], got)
+
+print("sheets")
+for f, checked, good in M["sheets"]:
+    pdf = os.path.join(DIST, "downloads", f)
+    t = flat(run("pdftotext", pdf, "-")[0])
+    oldest = min(day(x) for x in checked)
+    want = fmt(oldest + timedelta(days=M["good_days"]))
+    check(f + ": Good through is the oldest check plus %d days" % M["good_days"], good == want, (good, want))
+    check(f + ": prints Checked on and Good through", ("Checked on %s." % fmt(oldest)) in t and ("Good through %s." % good) in t)
+    check(f + ": the line on the current one", LINK_LINE in t)
+    check(f + ": a What this is box", "What this is." in t and "No sign-up, no form, nothing sold." in t)
+
+print(("PASS" if not fails else "FAIL") + " test_desk_cards_pdf: %d failure(s)" % fails)
+sys.exit(1 if fails else 0)
