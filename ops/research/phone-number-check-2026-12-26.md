@@ -11,3 +11,5 @@ What they are:
 - 1 (the IFRP number) was the case that started the check, and it is corrected.
 
 Verdict: no defect established on a live page today. HYPOTHESIS: a browser read of the unreadable hosts would settle the 59; that is the operator's or the supervising session's to do if wanted (ops/operator/walled-sites.md lists the walled sites).
+
+Also run 26 Dec 01:0xZ on drafts (90 guides, 0 leads) and on the branches of #552 and #553 (their new pages: 0 leads).
