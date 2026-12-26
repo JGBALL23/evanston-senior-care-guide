@@ -170,7 +170,7 @@ Thank you again for offering in December to share the guide with families who co
 
 https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illinois/?ref=nfa-0108
 
-Would a short note like this, only when something changes, help when families ask you? If yes, I'll send the next one; otherwise I won't.
+Is there anything that would keep you from putting a page like this in a client's folder?
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -191,7 +191,7 @@ Thank you for asking in December what the guide does. One example: when rules ch
 
 https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illinois/?ref=nfa-0109
 
-Would a short note when such rules change be useful to your office? A yes and I'll send the next; nothing otherwise.
+Is there anything that would keep you from putting a page like this in a client's folder?
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -212,7 +212,7 @@ Thank you for your interest in the guide in December. Families you serve may ask
 
 https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illinois/?ref=nfa-0110
 
-If a short note each time something like this changes would help, would you like the next one? I'll only send it on a yes.
+Is there anything that would keep you from putting a page like this in a client's folder?
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -233,7 +233,7 @@ Thank you for the update in December on your Illinois PACE programs. Families we
 
 https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illinois/?ref=nfa-0111
 
-Would a short dated note like this be useful to your team as your programs get closer to opening? Say yes for the next one; otherwise I won't send it.
+Is there anything that would keep you from putting a page like this in a client's folder?
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -296,7 +296,7 @@ Thank you again for offering to share the planner with families. Many of the fam
 
 https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illinois/?ref=nfa-0114
 
-Would a short note when figures like these change be useful in your work? A yes and I'll send the next one; otherwise nothing.
+Is there anything that would keep you from putting a page like this in a client's folder?
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -359,7 +359,7 @@ Thank you again for your notes on what families wait too long to do. January bri
 
 https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illinois/?ref=nfa-0117
 
-Would a short dated note like this be useful to your office when such rules change? A yes and I'll send the next; otherwise nothing more.
+Is there anything that would keep you from putting a page like this in a client's folder?
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -410,3 +410,8 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
+
+
+## 26 Dec 2026: one fitted question (ACQ-1819, ESCG worker cse_014eaiSbXzCWoejHYrktHVvX)
+
+On the owner's words of 26 Dec ('Investigate their workflows, unmet needs and reasons they might hesitate to recommend us.'), the yes-or-no question of nfa-0108, nfa-0109, nfa-0110, nfa-0111, nfa-0114 and nfa-0117 (businesses that meet families: home care, PACE, a move manager, a law firm) is replaced by one question: "Is there anything that would keep you from putting a page like this in a client's folder?" Still one question per message. The other notes keep the question they had: programme offices and an unreadable desk (nfa-0102, nfa-0107), a resource page (nfa-0113, for which the lesson of 24 Dec asks nothing new). Answers go to the table 'What they told us' in ops/research/professionals-hand-it-on-unprompted-2026-12-26.md.

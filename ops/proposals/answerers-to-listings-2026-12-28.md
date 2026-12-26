@@ -348,7 +348,7 @@ https://evanstonseniorcareguide.com/for-organizations/?ref=ans-0108
 
 The January changes to Medicaid's retroactive coverage and the Part B premium are on one dated page:
 https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illinois/?ref=ans-0108
-If a short note like this would help when rules change, say yes and I'll send the next one.
+One question, if you have a moment: when a family asks you where to start with senior living, what do you hand them or tell them today?
 
 Nothing else is needed.
 
@@ -370,7 +370,7 @@ https://evanstonseniorcareguide.com/for-organizations/?ref=ans-0108
 
 The January changes to Medicaid's retroactive coverage and the Part B premium are on one dated page:
 https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illinois/?ref=ans-0108
-If a short note like this would help when rules change, say yes and I'll send the next one.
+One question, if you have a moment: when a family asks you where to start with senior living, what do you hand them or tell them today?
 
 Nothing else is needed.
 
@@ -635,7 +635,7 @@ Following the four pages I sent on 22 December for your Resident Services Coordi
 Our page for organizations has every printable one-page sheet (who to call, the hospital discharge day, a move-out notice, a rate increase letter) and a list of which guide answers which question, free to print or forward:
 https://evanstonseniorcareguide.com/for-organizations/?ref=ans-0115
 
-Nothing is asked in return.
+One question, if you have a moment: when a family asks your coordinators where to start with senior living, what do you hand them or tell them today?
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -655,3 +655,8 @@ Evanston Senior Care Guide
 - Pace Suburban Bus, Passenger Services: its reply was a standard redirect that did not answer the question; a note offering pages would ignore the open question: re-asking it is the supervising session's call.
 - St. Luke's Lutheran Church, Park Ridge: its office wrote on 23 Dec that the pastoral team will take the question up after the holidays; a note before then asks twice.
 - Illinois HFS, Non-Emergency Transportation mailbox: we wrote on 24 Dec (under 7 days), its addition on prior approval is not yet on the transport page, and a State Medicaid office does not hand families outside guides: low value.
+
+
+## 26 Dec 2026: one fitted question (ACQ-1819, ESCG worker cse_014eaiSbXzCWoejHYrktHVvX)
+
+The two desks among the notes still to go (ans-0108, State Rep. Gabel's office, both variants; ans-0115, CHA Senior Services) now carry one desk question in place of the yes-or-no note question (ans-0108) or of 'Nothing is asked in return.' (ans-0115): "When a family asks you where to start with senior living, what do you hand them or tell them today?" (for CHA: 'your coordinators'). ans-0114 (Elderwerks, a directory) is unchanged: the step that fits a directory is its own listing process. The notes of 28 Dec (ans-0101..0113 apart from 0108) are not changed: they go Monday as dated and prepared, and were checked by the supervising session's plan of 26 Dec.
