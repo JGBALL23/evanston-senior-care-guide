@@ -636,13 +636,14 @@
    "confidence": 3,
    "effort": 2,
    "executor": "worker (research and preparation only)",
-   "not_before_utc": "2026-12-27T14:00Z",
+   "not_before_utc": null,
    "done_when": "At least two post texts in ops/growth.json (status ready) for named venues, each passing disclosure_check (kind fb), linking /senior-living-evanston/ with a tag, written only after the page answers 200.",
    "score": 6.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-26T12:28Z",
-   "progress": "Added 26 Dec by plan (distribution). Waits for /senior-living-evanston/ to answer 200 (#554)."
+   "progress": "Added 26 Dec by plan (distribution). Waits for /senior-living-evanston/ to answer 200 (#554).",
+   "note": "26 Dec 16:3xZ: condition met: #554 merged 15:17Z and /senior-living-evanston/ answers 200."
   },
   {
    "id": "ACQ-1819",
@@ -677,22 +678,6 @@
    "found_utc": "2026-12-26T15:10Z",
    "not_before_utc": "2026-12-26T20:30Z",
    "progress": "26 Dec 14:4xZ (cse_014eaiSbXzCWoejHYrktHVvX): checked ops/operator/scorecard.py: it already reads row.tags_active (line 131) and prints the two counts. What remains is writing tags_active into the daily row, which belongs to the monitoring pass (cloud.json conventions, ANNEX monitor); the monitor is not due before 20:28Z (last 08:28Z). Work it at that pass: add tags_active to the row it writes (tags with one or more genuine visits or sheet fetches that day, with the count, from the totals it already reads), then run scorecard.py and finish this task with its two lines."
-  },
-  {
-   "id": "ACQ-1824",
-   "task": "Once package #556 is on main: link /downloads/check-a-place-yourself.pdf from /senior-living-evanston/ (tools/build_hub.py, beside the tour checklist and the Evanston sheet), as a small review pull request with its test line; the last part of ACQ-1818's done_when.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "link-check-a-place-from-hub",
-   "priority": 2,
-   "evidence": "ACQ-1818 result; #557 and #558 both in package #556 (26 Dec)",
-   "expected_tour_acquisition_value": "a family on the Evanston choosing page gets the how-to-check sheet beside the lists",
-   "executor": "worker (review pull request under the routine)",
-   "done_when": "review pull request open with the link and a passing test",
-   "status": "waiting_on_data",
-   "not_before_utc": "2026-12-27T12:00Z",
-   "found_utc": "2026-12-26T15:00Z"
   },
   {
    "id": "ACQ-1826",
@@ -47552,6 +47537,34 @@
    },
    "done_utc": "2026-12-26T16:19Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1824",
+   "task": "Once package #556 is on main: link /downloads/check-a-place-yourself.pdf from /senior-living-evanston/ (tools/build_hub.py, beside the tour checklist and the Evanston sheet), as a small review pull request with its test line; the last part of ACQ-1818's done_when.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "link-check-a-place-from-hub",
+   "priority": 2,
+   "evidence": "ACQ-1818 result; #557 and #558 both in package #556 (26 Dec)",
+   "expected_tour_acquisition_value": "a family on the Evanston choosing page gets the how-to-check sheet beside the lists",
+   "executor": "worker (review pull request under the routine)",
+   "done_when": "review pull request open with the link and a passing test",
+   "status": "done",
+   "not_before_utc": null,
+   "found_utc": "2026-12-26T15:00Z",
+   "note": "26 Dec 16:3xZ: condition met: package #556 merged to main 15:17Z, /downloads/check-a-place-yourself.pdf answers 200, /senior-living-evanston/ does not link it yet.",
+   "result": "Review PR #562 against main (branch claude/hub-check-a-place-link-20261226, one commit): /senior-living-evanston/ now links /downloads/check-a-place-yourself.pdf in 'Before you visit', under the page's own sheet and the tour checklist, worded with the sheet's own title and its downloads-list description; names no place. Rebuilt with tools/build_hub.py and build-guides.py. One check added to tools/test_check_a_place_pdf.py ('the Evanston page links the sheet'). On the tree: test.js 840/840, check-guides.js 12750/0, check-mobile-nav pass, both sheet tests 0 failures; check-citations not run (no citation changed). Not merged.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#562"
+   },
+   "sources": [
+    "https://evanstonseniorcareguide.com/senior-living-evanston/ (200, 26 Dec; links only the tour checklist and the Evanston sheet)",
+    "https://evanstonseniorcareguide.com/downloads/check-a-place-yourself.pdf (200, 26 Dec)"
+   ],
+   "done_utc": "2026-12-26T16:23Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -47562,7 +47575,7 @@
   "picked": "ACQ-1830 done, ACQ-1831 done, ACQ-1759 done, ACQ-1832 done, ACQ-1833 done",
   "why": "Worked: family-facing tags on 14 distributor notes, personalized-sheet option PR #560, live-guide records additions PR #561 (reader-verified); stopped: context-full; resume: next session takes operator stock (due, fill first 28 Dec)"
  },
- "last_verified_action": "ACQ-1833 done 2026-12-26T16:19Z: 11 more answerer notes (ans-0101, 0102, 0104 to 0110, 0113, 0114) carry a family-facing Evanston-page link tagged fd-01xx beside the office's ans- link. ans-01…",
+ "last_verified_action": "ACQ-1824 done 2026-12-26T16:23Z: Review PR #562 against main (branch claude/hub-check-a-place-link-20261226, one commit): /senior-living-evanston/ now links /downloads/check-a-place-yourself.p…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48660,9 +48673,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScHteNNaCw6nFC8pZ9",
-   "utc": "2026-12-26T16:21Z",
+   "utc": "2026-12-26T16:23Z",
    "since_utc": "2026-12-26T16:21Z",
-   "stock_ready_start": 62
+   "stock_ready_start": 62,
+   "time_s": {
+    "tasks": 151
+   },
+   "mark_utc": "2026-12-26T16:23:31Z",
+   "productive_min": 2,
+   "deliverables": [
+    "pr:#562"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"
@@ -60131,9 +60152,10 @@
      555,
      558,
      559,
-     560
+     560,
+     562
     ],
-    "owner_open": 10,
+    "owner_open": 11,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-26T15:16Z",
     "last_plan_result": "26 Dec 15:2xZ: looked at what #559 left out (sheets of #555 and #558 not on main, so not stacked; tour checklist card needs the employment sentence: decision named in #559). Passed: desk cards for the #555 and #558 sheets after their merge (ACQ-1826, waiting on the merges). Nothing else passed the …",
