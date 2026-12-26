@@ -190,7 +190,11 @@ INTRO_HELD = {
 }
 HELD_OWN = {"assisted": [("/guides/licensed-assisted-living-evanston-idph-list/",
                           "guides/licensed-assisted-living-evanston-idph-list/index.html",
-                          "Licensed assisted living in Evanston: the State&rsquo;s list")]}
+                          "Licensed assisted living in Evanston: the State&rsquo;s list")],
+            # 26 Dec 2026 (ESCG worker ACQ-1841): the memory care visit questions, one printable page.
+            "memory": [("/downloads/memory-care-visit-questions.pdf",
+                        "downloads/memory-care-visit-questions.pdf",
+                        "Questions to ask on a memory care visit, with the Illinois rule behind each (one-page PDF)")]}
 HELD_PUBLIC = {"assisted": ("idph", "The State&rsquo;s facility lookup (Illinois Department of Public Health)"),
                "memory": ("idph", "The State&rsquo;s facility lookup (Illinois Department of Public Health)"),
                "nursing": ("care_compare", "Medicare Care Compare (search Evanston, IL, and choose nursing homes)")}
@@ -332,6 +336,7 @@ def build():
     <p class="kind__intro">Ask each place three things before you go: whether it is taking new residents at the level of care you need, how long the wait is, and what the full monthly price includes. Then take the same questions to every visit.</p>
     <p><a class="btn btn--dark" href="/downloads/senior-living-tour-checklist.pdf" download="Senior-Living-Tour-Checklist.pdf">Download the one-page tour checklist</a></p>
     <p class="visit__fine"><a href="/downloads/senior-living-evanston-where-to-look.pdf" download="Senior-Living-in-Evanston-Where-to-Look.pdf">This page on one sheet</a>, to print or to hand to a family.</p>
+    <p class="visit__fine"><a href="/downloads/check-a-place-yourself.pdf" download="Check-a-Place-Yourself.pdf">How to check a nursing home or assisted living yourself</a>: where each kind of place&rsquo;s public record is and how to read it, on one sheet.</p>
     <p class="visit__fine">A PDF to print. No email or sign-up. <a href="/#cost">What each kind of care costs in Illinois</a> &middot; <a href="/#paying-nav">Programs that may help pay</a></p>
   </section>
 

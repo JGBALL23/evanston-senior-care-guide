@@ -172,6 +172,23 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # senior-parent-snap-illinois (26 Dec 2026, ESCG worker ACQ-1834): IDHS's own SNAP pages, read 26 Dec 2026.
+    "idhs_snap": ('Illinois DHS \u2014 Supplemental Nutrition Assistance Program (SNAP)',
+                  'https://www.dhs.state.il.us/page.aspx?item=30357'),
+    "idhs_snap_124": ('Illinois DHS \u2014 124: SNAP Program (income and benefit amounts, effective October 2026)',
+                      'https://www.dhs.state.il.us/page.aspx?item=33412'),
+    "idhs_snap_124d": ('Illinois DHS \u2014 124 D: Supplemental Nutrition Assistance Program (SNAP)',
+                       'https://www.dhs.state.il.us/page.aspx?item=45750'),
+    "idhs_snap_apply": ('Illinois DHS \u2014 Cash, SNAP & Medical Assistance: Apply for Benefits',
+                        'https://www.dhs.state.il.us/page.aspx?item=33698'),
+    "idhs_snap_emergency": ('Illinois DHS \u2014 Emergency SNAP Benefits',
+                            'https://www.dhs.state.il.us/page.aspx?item=31767'),
+    "idhs_snap_work": ('Illinois DHS \u2014 SNAP Work Requirements & Exemptions',
+                       'https://www.dhs.state.il.us/page.aspx?item=173985'),
+    "idhs_snap_work_faq": ('Illinois DHS \u2014 SNAP Work Requirements & Exemptions: Frequently Asked Questions',
+                           'https://www.dhs.state.il.us/page.aspx?item=176106'),
+    "idhs_snap_noncitizen": ('Illinois DHS \u2014 SNAP Noncitizen Eligibility Changes',
+                             'https://www.dhs.state.il.us/page.aspx?item=177780'),
     # Frail Elderly Individual Family Visitation Protection Act (750 ILCS 95) and Probate Act 755 ILCS 5/11a-17,
     # read on ftp.ilga.gov 26 Dec 2026 (ESCG worker ACQ-1798).
     "ilcs_visit_1": ('Illinois General Assembly \u2014 750 ILCS 95/1 (Frail Elderly Individual Family Visitation Protection Act, Sec. 1, Short title)',
@@ -22402,14 +22419,28 @@ GUIDES = [
                 "or at a time agreed upon by the resident and the manager.&rdquo; The "
                 "rules name the resident and the resident&rsquo;s representative; for "
                 "anyone else, the record is released with written permission from one of "
-                "them or as the law otherwise allows.</p>",
+                "them or as the law otherwise allows. Under the rules&rsquo; definitions, a "
+                "family member is the resident&rsquo;s representative only if the resident "
+                "designated them in writing; the rules accept for this a power of "
+                "attorney under the Illinois Power of Attorney Act, a guardianship under "
+                "the Illinois Probate Act of 1975, or the Department&rsquo;s designation "
+                "form.</p>",
                 "<p>Among other things the record holds the contract, notes of the "
                 "assessments, the service plan, notes of known accidents, incidents or "
                 "injuries, and any negotiated risk agreement. The rules say it is "
                 "&ldquo;Retained for 3 years from the date of termination of "
                 "residency&rdquo;, and that contracts and related documents are kept "
                 "&ldquo;until three years after the date the contract is "
-                "terminated.&rdquo;</p>",
+                "terminated.&rdquo; After a move-out, &ldquo;closed records may be "
+                "retained off-site&rdquo;, so ask where the file will be kept.</p>",
+                # 26 Dec 2026 (ESCG worker ACQ-1759): the reader's recommended
+                # additions to d212820 (representative, 295.200; financial records,
+                # 295.7000(e); closed records, 295.7000(d)(4)), read that day.
+                "<p>Money is kept apart. The rules require a resident&rsquo;s financial "
+                "records to be &ldquo;maintained separate from a resident's record&rdquo; "
+                "and &ldquo;accessible only to individuals designated by the "
+                "establishment&rdquo;, so ask the community who can see the billing "
+                "file.</p>",
             ]),
             ("If a right is not respected", [
                 "<p>Section 95 gives &ldquo;the right to uncensored access to "
@@ -30160,11 +30191,14 @@ GUIDES = [
         "bridge": ("Knowing how memory care is licensed and checked in Evanston "
                    "does not settle whether your parent needs it yet, or whether "
                    "assisted living or more help at home would still do."),
-        "title": "Memory Care in Evanston, IL: How to Check, Compare and Pay",
-        "h1": "Memory care in Evanston, IL: how to check, compare and pay",
-        "desc": ("How Illinois licenses memory care, how to check an Evanston "
-                 "setting in the state's lookup and Medicare Care Compare, who "
-                 "pays, and whom to call."),
+        "title": "Memory Care Facilities in Evanston, IL: How to Check, Compare and Pay",
+        # 26 Dec 2026 (ESCG worker ACQ-1842): title, first heading and description in the
+        # words families type (41 of 62 memory care showings 18-25 Dec also say facility,
+        # facilities, community or communities; Search Console, read by the audit session).
+        "h1": "Memory care facilities in Evanston, IL: how to check, compare and pay",
+        "desc": ("How Illinois licenses memory care facilities and communities, how to "
+                 "check one in Evanston in the state's lookup or Care Compare, who pays, "
+                 "and whom to call."),
         "intent": "memory care evanston il / dementia care evanston / alzheimer's care evanston",
         "answer": ("<strong>Check the state&rsquo;s record first, then visit with "
                    "questions the record cannot answer.</strong> Memory care in an "
@@ -30209,7 +30243,15 @@ GUIDES = [
                 "of initial dementia training and three hours of annual dementia "
                 "training thereafter&rdquo;, and Alzheimer&rsquo;s services "
                 "supervisors in assisted living facilities must take &ldquo;12 "
-                "hours of annual dementia training&rdquo;. And Illinois has an "
+                "hours of annual dementia training&rdquo;. "
+                # 26 Dec 2026 (ESCG worker, recommended addition of
+                # ops/reviews/memory-care-visit-questions.md): the plan sets the same
+                # hours in skilled nursing facilities (a requirement of state law it reports).
+                "IDPH&rsquo;s plan says the same training is required of staff "
+                "serving people with dementia in a skilled nursing facility that "
+                "provides Alzheimer&rsquo;s or dementia services, and the same 12 "
+                "hours of Alzheimer&rsquo;s services supervisors in skilled nursing "
+                "facilities. And Illinois has an "
                 "Alzheimer&rsquo;s Disease and Related Dementias Special Care "
                 "Disclosure Act that &ldquo;requires licensed residential care "
                 "settings that provide specialized care to individuals with dementia "
@@ -30307,6 +30349,14 @@ GUIDES = [
                 "non-medication approaches as a first attempt to respond to "
                 "behavioral symptoms.</li>"
                 "</ul>",
+                # 26 Dec 2026 (ESCG worker ACQ-1841): the questions above, with the
+                # Illinois rule behind each, as a one-page printable
+                # (tools/memory_care_visit_sheet.mjs; test tools/test_memory_care_visit_pdf.py).
+                "<p>To take these questions on a visit, with the Illinois rule "
+                "behind each one and room for the answers, "
+                '<a href="/downloads/memory-care-visit-questions.pdf" '
+                'download="Memory-Care-Visit-Questions.pdf">print the one-page '
+                "memory care visit questions</a> (PDF, no email or sign-up).</p>",
                 "<p>For a fuller list of what to ask about price and contract terms, "
                 "see "
                 '<a href="/guides/assisted-living-quote-checklist-illinois/">the '
@@ -33822,6 +33872,181 @@ GUIDES = [
         ],
     },
     {
+        "slug": "senior-parent-snap-illinois",
+        "reviewed": "2026-12-26",
+        "title": "Can My Senior Parent Get SNAP Food Help in Illinois?",
+        "h1": "Can my senior parent get SNAP (food assistance) in Illinois?",
+        "desc": ("IDHS's SNAP income limits for a household with someone 60 or over, the medical "
+                 "bills it can count, how to apply, and the 2026 work and non-citizen rules."),
+        "intent": "snap food stamps senior parent illinois elderly 60 income limit link card apply idhs abe medical deduction",
+        "bridge": ("Whether your parent can get help with food is a different question from "
+                   "whether the place they live still gives them the care they need."),
+        "answer": ("<strong>Possibly: IDHS uses a higher income limit for a household with someone "
+                   "aged 60 or over or disabled.</strong> On IDHS&rsquo;s SNAP card effective "
+                   "October 2026, the maximum gross monthly income in the column headed "
+                   "&ldquo;Age 60 and Over or Disabled&rdquo; is $2,660 for a household of one and "
+                   "$3,607 for two, against $2,195 and $2,976 for other households; IDHS says "
+                   "&ldquo;These amounts are only guidelines and do not apply to all "
+                   "households.&rdquo; How much a household gets depends on its size, its income "
+                   "and its allowable expenses, which IDHS says include &ldquo;in some cases the "
+                   "medical bills of anyone in your household who is elderly or has a "
+                   "disability.&rdquo; Your parent can apply online through ABE "
+                   "(abe.illinois.gov), on paper, at an IDHS Family Community Resource Center, or "
+                   "with help from the ABE Help Line on 1-800-843-6154."),
+        "sources": srcs("idhs_snap", "idhs_snap_124", "idhs_snap_124d", "idhs_snap_apply",
+                        "idhs_snap_emergency", "idhs_snap_work", "idhs_snap_work_faq",
+                        "idhs_snap_noncitizen", "hfs_noncitizen_changes"),
+        "body": [
+            ("The income limits, and which column applies to your parent", [
+                "<p>The Illinois Department of Human Services (IDHS) runs SNAP in Illinois; "
+                "benefits are paid on the Illinois Link card. IDHS&rsquo;s card <em>124 - SNAP "
+                "Program</em>, marked effective October 2026, gives two columns of maximum gross "
+                "monthly income by household size. &ldquo;Gross income is your total monthly "
+                "income from all sources before any deductions.&rdquo;</p>",
+                "<ul>"
+                "<li><strong>Column headed &ldquo;Age 60 and Over or Disabled&rdquo;:</strong> "
+                "$2,660 for a household of one, $3,607 for two, $4,554 for three.</li>"
+                "<li><strong>Other households:</strong> $2,195 for one, $2,976 for two, $3,757 "
+                "for three.</li>"
+                "</ul>",
+                "<p>IDHS says &ldquo;These amounts are only guidelines and do not apply to all "
+                "households.&rdquo; IDHS&rsquo;s main SNAP page still shows an older table marked "
+                "&ldquo;(Updated 10/1/2025)&rdquo;, with $2,608 for one person in a household "
+                "with someone aged 60 or older or disabled; the card above is the newer of the "
+                "two. On that main page IDHS also says: &ldquo;The rules are complex, so all of "
+                "the details are not here.&rdquo; It points to its SNAP Eligibility Calculator "
+                "for an estimate, and says the application itself is reviewed by IDHS staff.</p>",
+                "<p>The same card gives the most a household can receive each month: $306 for "
+                "one person and $562 for two, from October 2026. &ldquo;You could receive any "
+                "amount up to or including these amounts.&rdquo; This guide does not work out "
+                "an amount for your parent: IDHS&rsquo;s caseworker does.</p>",
+            ]),
+            ("Who counts in the household, and the medical bills that can count", [
+                "<p>IDHS names the most important factors as income and expenses and &ldquo;the "
+                "number of persons who live and eat together&rdquo;. Its leaflet <em>124 D</em> "
+                "says your household usually includes you and your family, that others who live "
+                "with you may be included, and that your caseworker will tell you who IDHS "
+                "considers part of the household. If your parent lives with you, ask the "
+                "caseworker how IDHS counts your household.</p>",
+                "<p>The leaflet says the caseworker adds up the monthly charges for rent or "
+                "mortgage, property taxes, owners&rsquo; home insurance, utility bills, child "
+                "care, child support payments &ldquo;and in some cases the medical bills of "
+                "anyone in your household who is elderly or has a disability.&rdquo; The "
+                "benefit then depends on the income left after those deductions. IDHS does not "
+                "list on these pages which medical bills count, so ask the caseworker, and "
+                "bring your parent&rsquo;s bills to the interview.</p>",
+                "<p>IDHS&rsquo;s main SNAP page says federal rules keep some people out of SNAP "
+                "whatever their income, for example &ldquo;most boarders, certain "
+                "non-citizens, most strikers, and people who live in certain "
+                "institutions.&rdquo; It does not name the institutions; if your parent lives "
+                "in a care setting, ask IDHS whether that rule applies.</p>",
+            ]),
+            ("How to apply, and what happens next", [
+                "<p>&ldquo;Anyone can apply.&rdquo; IDHS lists four ways: online through the "
+                "Application for Benefits Eligibility (ABE) at abe.illinois.gov; on the paper "
+                "form IL444-2378 B, carried, mailed or faxed to the local Family Community "
+                "Resource Center (IDHS&rsquo;s office locator finds it); in person at that "
+                "office; or with help from the ABE Help Line, 1-800-843-6154 (voice) or 711 "
+                "TTY Relay.</p>",
+                "<p>IDHS asks for proof of identity, proof of residence and Social Security "
+                "numbers for everyone on the application, and other documents depending on the "
+                "circumstances; the leaflet also names pay stubs or proof of other income. "
+                "There is an interview, at the office or by phone: &ldquo;If you are "
+                "physically unable to go to the office, a caseworker will call you on the "
+                "telephone and interview you.&rdquo; The review &ldquo;may take up to 30 "
+                "days&rdquo;, and &ldquo;If IDHS finds you eligible for SNAP benefits, you "
+                "will be covered from the date your signed application is received.&rdquo;</p>",
+                "<p><strong>If there is almost no money for food now.</strong> Expedited, or "
+                "emergency, SNAP benefits &ldquo;are benefits that are ready in 5 days or less "
+                "from the date you apply.&rdquo; IDHS lists three ways to qualify: monthly "
+                "income, cash and bank accounts that are less than the rent or mortgage plus "
+                "utility costs; monthly income under $150 with cash and bank accounts of no "
+                "more than $100; or a migrant farm worker in the household with cash and bank "
+                "accounts of no more than $100. Valid identification is needed. &ldquo;If you "
+                "cannot wait to speak to a caseworker, the receptionist will make an appointment "
+                "for you for the next day.&rdquo; For food in the meantime, IDHS&rsquo;s leaflet "
+                "says to call 1-800-843-6154 for the nearest food pantry or soup kitchen, and its "
+                "non-citizen page points to WeGotYouIllinois.org/find-food.</p>",
+            ]),
+            ("Work rules: a parent aged 60 to 64", [
+                "<p>IDHS says able-bodied adults without dependents aged 18 to 64 who receive "
+                "SNAP and do not qualify for an exemption must meet the work requirement; under "
+                "federal law, dependents means only children aged 13 or younger who live in the "
+                "home. Illinois could not renew its statewide waiver when it expired on "
+                "31 January 2026, and IDHS says ABAWDs who are not meeting the work requirement "
+                "and are not otherwise exempt started losing SNAP benefits from 1 May 2026. &ldquo;Adults who are not "
+                "exempt or not meeting the Work Requirement are limited to 3 months of SNAP "
+                "benefits in a fixed 3-year period.&rdquo; IDHS&rsquo;s page gives the current "
+                "period as 1 January 2024 to 31 December 2026. For a parent who lost SNAP under "
+                "this limit, IDHS says: &ldquo;To get SNAP again, you must; Meet the Work "
+                "Requirement for a 30-day period; or Become exempt. Otherwise, you need to wait "
+                "until January 01, 2027 before you may be eligible under the new 3-year period "
+                "of January 01, 2027 through December 31, 2029.&rdquo; IDHS also notes that "
+                "further federal changes, including to who must follow the requirements, will "
+                "be implemented soon.</p>",
+                "<p>IDHS&rsquo;s list of exemptions includes people aged 65 and older, and "
+                "anyone &ldquo;experiencing a physical and/or mental condition that limits "
+                "their ability to work or work the required number of hours.&rdquo; A parent "
+                "does not need Social Security disability benefits to ask for that medical "
+                "exemption, and IDHS says: &ldquo;IDHS usually does not need medical records "
+                "unless something is questionable.&rdquo; An exemption can be reported through "
+                "Manage My Case at abe.illinois.gov, on 1-800-843-6154, or at the local office; "
+                "IDHS&rsquo;s screener on the ABE portal helps to see whether one applies. "
+                "&ldquo;If the Social Security Administration (SSA) has determined that you are "
+                "disabled, IDHS can confirm that through its system, no request for exemption "
+                "is needed.&rdquo; And for a parent who is subject to the rule but could not "
+                "meet it: &ldquo;If IDHS determines you have a good reason for not meeting the "
+                "Work Requirement, we will not take an action to stop your SNAP benefits.&rdquo; "
+                "The good reason has to be reported to IDHS, by the same routes.</p>",
+            ]),
+            ("A parent who is not a U.S. citizen: the change from 1 April 2026", [
+                "<p>IDHS says a federal law passed in 2025, H.R. 1, narrowed which non-citizens "
+                "can receive SNAP, with the changes taking effect from 1 April 2026. Among the "
+                "groups still eligible are &ldquo;Legal Permanent Residents (LPRs) over the age "
+                "of 18 who have held that legal status for 5 years or more&rdquo;, and permanent "
+                "residents with less than 5 years who are blind or disabled, a U.S. veteran or "
+                "active-duty member or their dependent, credited with 40 qualifying quarters of "
+                "work history, or within an exception under PRWORA. IDHS&rsquo;s page also lists "
+                "earlier statuses, such as refugee or asylee, that exempt a permanent resident "
+                "from the 5-year wait. &ldquo;An individual is not considered an LPR if they have "
+                "applied to adjust status and have not yet received a decision.&rdquo; If your "
+                "parent lives with citizen family members: &ldquo;In households with mixed "
+                "immigration statuses, SNAP benefits will only be issued to family members who "
+                "are U.S. citizens or hold one of the noncitizen statuses listed above.&rdquo;</p>",
+                "<p>&ldquo;For people currently receiving SNAP, the eligibility change will be "
+                "applied at their next redetermination on or after April 1.&rdquo; On its page "
+                "about the SNAP change from 1 April 2026, IDHS adds: &ldquo;At this time, there will not be any changes to any cash or medical "
+                "benefits that eligible noncitizens receive through the Illinois Department of "
+                "Human Services or the Illinois Department of Healthcare and Family "
+                "Services.&rdquo; That statement is about the SNAP change; for Medicaid, HFS now "
+                "says: &ldquo;As of October 1, 2026, some noncitizens will no longer qualify for "
+                "federally funded Medicaid.&rdquo; IDHS names the Family Support Hotline, 1-855-435-7693, run by "
+                "the Illinois Coalition for Immigrant and Refugee Rights, for other support. For "
+                "Medicaid and care, see <a href=\"/guides/illinois-medicaid-immigrant-parent-care/\">"
+                "Illinois Medicaid for an immigrant parent&rsquo;s care</a>.</p>",
+            ]),
+            ("If the answer is no, and keeping SNAP once approved", [
+                "<p>&ldquo;If your SNAP application is turned down, you can appeal and ask for "
+                "a fair hearing.&rdquo; IDHS&rsquo;s leaflet also lists the right to &ldquo;Be "
+                "notified in writing before your SNAP benefits are reduced or "
+                "terminated&rdquo;. To ask about an appeal and a fair hearing, the leaflet says to ask "
+                "the caseworker or call IDHS on 1-800-843-6154; the IDHS pages this guide cites "
+                "do not give a deadline for asking, so ask when you call. Once approved, your parent must report a move and changes in "
+                "household size or income, and keep caseworker appointments; eligibility is "
+                "reviewed from time to time. If your parent also has Medicaid, the renewal "
+                "rules differ when a case includes SNAP: see "
+                "<a href=\"/guides/illinois-medicaid-redetermination-renewal/\">the Illinois "
+                "Medicaid renewal guide</a>. This guide reports what IDHS publishes; it is not "
+                "legal or benefits advice.</p>",
+                "<p>If a tight food budget is one sign that your parent&rsquo;s living "
+                "arrangement is getting harder, the free <a href=\"/\">six-question "
+                "assessment</a> on this site can help you think through what level of care "
+                "fits your parent now. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+            ]),
+        ],
+    },
+    {
         "slug": "hospital-caregiver-designation-illinois",
         "reviewed": "2026-12-26",
         "title": "Can I Be Named My Parent's Caregiver at an Illinois Hospital?",
@@ -35102,6 +35327,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # senior-parent-snap-illinois (26 Dec 2026, ESCG worker ACQ-1834).
+    "senior-parent-snap-illinois": [
+        "illinois-medicare-savings-program",
+        "illinois-medicaid-redetermination-renewal",
+        "illinois-medicaid-immigrant-parent-care"],
     # blocked-from-visiting-elderly-parent-illinois (26 Dec 2026, ESCG worker ACQ-1798).
     "blocked-from-visiting-elderly-parent-illinois": [
         "illinois-elder-abuse-reporting",
@@ -35128,8 +35358,9 @@ RELATED = {
         "illinois-power-of-attorney-for-property",
         "illinois-advance-directive-power-of-attorney"],
     # illinois-medicaid-immigrant-parent-care (ported 25 Dec 2026, ESCG worker ACQ-1777).
+    # 26 Dec 2026 (ESCG worker ACQ-1834): senior-parent-snap-illinois replaces illinois-medicaid-long-term-care here (10 inbound before, 9 after).
     "illinois-medicaid-immigrant-parent-care": [
-        "illinois-medicaid-long-term-care",
+        "senior-parent-snap-illinois",
         "illinois-medicaid-redetermination-renewal",
         "illinois-medicaid-denied-appeal"],
     # leave-nursing-home-go-home-medicaid-illinois (ported 25 Dec 2026, ESCG worker ACQ-1777).
@@ -35909,10 +36140,11 @@ RELATED = {
         "lincolnwood-who-to-call"],
     # Medicaid renewal, ported 2026-12-09 (ESCG worker ACQ-796): named from the
     # Medicaid long-term care and pending-application guides.
+    # 26 Dec 2026 (ESCG worker ACQ-1834): senior-parent-snap-illinois replaces illinois-medicaid-denied-appeal here (3 inbound before, 2 after).
     "illinois-medicaid-redetermination-renewal": [
         "illinois-medicaid-long-term-care",
         "illinois-medicaid-pending-nursing-home",
-        "illinois-medicaid-denied-appeal"],
+        "senior-parent-snap-illinois"],
     # Family meeting, ported 2026-12-11 (ESCG worker ACQ-842): named from the
     # holiday-visit and parent-refuses-to-move guides.
     # 13 Dec 2026 (ESCG worker): the holiday-week touring guide replaces
@@ -36753,6 +36985,11 @@ def category_count(cat):
 
 
 CARDS = {
+    "senior-parent-snap-illinois": (
+        "Costs",
+        "Can your parent get SNAP food help?",
+        "IDHS's income limits for a household with someone 60 or over, the medical bills that "
+        "can count, how to apply, and the 2026 work and non-citizen rules."),
     "report-illinois-home-care-agency": (
         "Staying at home",
         "How do you report a home care agency in Illinois?",
